@@ -773,3 +773,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-11-29	HENRY	SIG-W-20261129-010	NONE	L1-UNKNOWN	NO	NA	NA	NA		HENRY's wave-1 session closed out (PROME message); not in ListAgents
 2026-11-29	FALCON	SIG-W-20261129-010	NONE	IN-FLIGHT	NO	NA	NA	NA		FALCON in PROME's wave 2 (in-process; relayed to PROME by message)
 2026-11-29	VULCAN	SIG-W-20261129-010	NONE	IN-FLIGHT	NO	NA	NA	NA		VULCAN in PROME's wave 2 (in-process; relayed to PROME by message)
+2026-11-29	AEOLUS	SIG-W-20261129-011	NONE	L1-UNKNOWN	NO	NA	NA	NA		AEOLUS wave-1 session closed out (PROME message); not in ListAgents; ROUTINE

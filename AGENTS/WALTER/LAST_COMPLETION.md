@@ -4,7 +4,7 @@ Updated 2026-11-29T18:52:00Z, Claude Code Opus 5.5 (claude-opus-5-5), WALTER ses
 
 ## RESUME — do these first
 
-**Where it stands:** no US session since the 13:00 ET 11/27 close; next session Mon 11/30 (Brent January expires; oil futures reopen 18:00 ET Sunday). **Refresh VIX and S&P before the first reply in market hours.** Research-Intake marked through data/2026-11-29/news.json (collector 13:31Z 11/29). BOARD 2,429. PROME is running desk waves today in this checkout (wave 2 live per PROME message received before 13:47 ET; more this afternoon: OTTO, CRUISE, FERT, WATT, CYPHER; held for Will: FLG, REGINALD, OZK, WAL, GIBBS, TERRY).
+**Where it stands:** no US session since the 13:00 ET 11/27 close; next session Mon 11/30 (Brent January expires; oil futures reopen 18:00 ET Sunday). **Refresh VIX and S&P before the first reply in market hours.** Research-Intake marked through data/2026-11-29/news.json (collector 13:31Z 11/29). BOARD 2,430. PROME is running desk waves today in this checkout (wave 2 live per PROME message received before 13:47 ET; more this afternoon: OTTO, CRUISE, FERT, WATT, CYPHER; held for Will: FLG, REGINALD, OZK, WAL, GIBBS, TERRY).
 
 1. **St. Johns OBSERVED above record (card 007, IMMEDIATE):** Sanford 9.1 ft (record 8.96), DeLand 6.41 (record 6.33) at 17:30Z 11/29, NWPS provisional; NWS: Sanford crest 9.2 tonight, 9.0 to 9.2 all week; DeLand 6.6 early this week. CORAL wakes Monday at its own row (PROME, on CORAL's weekend rule). **Tell PROME at once (it wakes CORAL and AEOLUS) if a warning names an apartment or condo building, or Sanford is observed or forecast at 9.5 ft** (first apartment building in the NWS impact table). Run flood_alerts.py at every boot and closeout.
 2. **United Fidelity (cards 020, 022, 002, 003):** watch the OCC and First Citizens releases (not read), loss-share terms, the parent's notes and preferred, KRE and regional banks at Monday's open, any second failure (search 11/29 found none, search-level). DEWEY's PCA-directive item contradicts PROME's own SYNTHESIS text (PROME's).
@@ -24,7 +24,7 @@ Tier 1 light closeout at 2026-11-29T18:52:00Z; full deferred (two breadcrumbs). 
 
 ## CHANGED
 
-Cards 20261129-001 to -010 (10; 008 to 010 from Will's bookmarks after re-authorization). Commits ac73a48725 (001 to 003), feadb8b27b (004 to 006), b94f39b46c (007), all on origin (safe-push CONFIRMED b94f39b46c); delivery rows reconciled (46 delivered). Corrections R1 COR-20261129-01 and -02; banners on 1127-018, -007, -020. Doorbell rows 12. Messages to PROME: card pointers for live waves, the CORAL wake recommendation (declined by PROME on CORAL's rule), the ai-financing record.
+Cards 20261129-001 to -011 (11; 008 to 010 from Will's bookmarks after re-authorization; 011 California Flood Watches on Will's 14:33 ET 'route the signals' re-check). Commits ac73a48725 (001 to 003), feadb8b27b (004 to 006), b94f39b46c (007), all on origin (safe-push CONFIRMED b94f39b46c); delivery rows reconciled (46 delivered). Corrections R1 COR-20261129-01 and -02; banners on 1127-018, -007, -020. Doorbell rows 12. Messages to PROME: card pointers for live waves, the CORAL wake recommendation (declined by PROME on CORAL's rule), the ai-financing record.
 
 ## RESULT
 
