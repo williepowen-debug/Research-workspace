@@ -51,3 +51,7 @@ receipt_date	correction_id	action	note
 2026-11-27T03:59Z	COR-20261125-22	APPLIED	artifact=AGENTS/BROCK/workbook/KB.tsv#KB-BRK-537; validation_ref=NONE; 
 2026-11-27T03:59Z	COR-20261125-35	NO-OP	scope=BROCK carried no line from card 031. My 11/25 records name the CoreWeave loan only as a forward marker, re-weighted in KB-BRK-541; 
 2026-11-27T03:59Z	COR-20261125-36	NO-OP	scope=BROCK held no CoreWeave 2031 bond price or yield in KB, STATUS or NEXUS_BRIEF before this drain. KB-BRK-541 names coupon and maturity; 
+2026-11-29T06:35Z	COR-20261127-02	APPLIED	artifact=AGENTS/BROCK/workbook/KB.tsv#KB-BRK-544; validation_ref=NONE; 
+2026-11-29T06:35Z	COR-20261127-01	NO-OP	scope=BROCK carried no November SoftBank junk-deal figure from card 20261116-005, nothing to correct; 
+2026-11-29T06:35Z	COR-20261127-03	NO-OP	scope=Russia jet fuel ban and Estonia quote are outside BROCK's domain and no BROCK surface carried them; 
+2026-11-29T06:35Z	COR-20261127-04	NO-OP	scope=carrier count is outside BROCK's domain and no BROCK surface carried it; 

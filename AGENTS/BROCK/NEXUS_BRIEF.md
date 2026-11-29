@@ -3,7 +3,7 @@
 **Status:** 🔴 STAGE 2→3 — substance firming; bank transmission unconfirmed; X1 NOT MET, wrapper NOT ARMED.
 **Domain:** BDCs / private credit / alternative managers / AI-infrastructure lending / PE-insurance links. Insurer exposure belongs to SHADE; EU bank/private-credit seam to HANS.
 **Recent thesis pivots:** ① **GATE-BRK-R2 (a) FIRED ×2** — North Haven PIF 9/25 (Q3 prelim 43.8%, FINAL 43.7% filed 10/26), OCIC 10/2 (Q3 final 29.8%); (b) <25% NOT FIRED on either final; one redemption wave, scored once. Post-fire "latch" rule P13 RULED in force (WQ-563 A, Will 10/31). ② **BRK-02 RESOLVED FALSE 10/2:** Octus industry non-accruals at COST fell 2.02→1.90% in Q2, while rated-universe medians rose. ③ Duration 3→4 on 9/25, registered >5.00% rung met; 10Y 5.10 [Treasury 11/12] above it again, no fifth rung. ④ WQ-363 (Will 10/3): X1 sustained = 3 consecutive HY readings >280.0; HY leg met, wrapper fails. ⑤ WQ-370 keeps OTIC OUT of R2; **standalone GATE-BRK-OTIC REGISTERED 10/15 (WQ-403)**, first grading Q4-2026. ⑥ **10/28 (KB-393–404):** ARCC Q3 software guide NOT MET (FV/cost 0.946, <80 share 7.4%); OCIC Q3 FINAL 29.8% ⇒ R2 (b) NOT FIRED; BRK-22 RESOLVED FALSE ($0.48 held). **ARCC buys Apollo's MFIC at ~75% of NAV on its own account (84.6% with Ares adviser cash)**; MFIC marks ≈ ARCC on 12 shared names, but those are 5% of its book.
-**As of:** 2026-11-26 23:03 ET (BROCK, prome inbox drain 22/22 on Will's 11/26 11:38 ET word: CRMT 8-K/A, KB-BRK-538; NEXUS apartment-holder answer, KB-BRK-539) | STATUS commit: the 2026-11-26 BROCK commit (`git log -1 -- AGENTS/BROCK/STATUS.md`) | Convergence **58/70**, last rescore **9/25**, unchanged. HY 372 [11/24, FRED, LIQUID's]; CCC/BB FELL 6.33 → 6.24 on the +9 bp widening (KB-BRK-535); X1 NOT MET (test (b) wrong sign again); ladder row 10 NOT FIRED.
+**As of:** 2026-11-29 01:37 ET (BROCK catch-up on Will's 11/29 01:07 ET word: inbox 11 of 11; CABO delisting clock, KB-BRK-543; October vehicle 8-Ks, KB-BRK-542) | STATUS commit: the 2026-11-29 BROCK commit (`git log -1 -- AGENTS/BROCK/STATUS.md`) | Convergence **58/70**, last rescore **9/25**, unchanged. HY 377 [11/25, FRED, LIQUID's; the year's high]; CCC/BB 6.215 [11/25] (CCC 1,417 / BB 228); BDC equities ROSE over the same week (BIZD $11.92 [11/20] → $12.49 [11/27 half day]); X1 NOT MET; ladder row 10 NOT FIRED.
 
 ## CROSS-DOMAIN
 
@@ -71,11 +71,11 @@
 | ✅ 11/23 | Backstop #10 FINAL EMPTY; CRMT STD 11/22 read, NOT GRADED | Feed silent to 12:09 ET (KB-BRK-521). |
 | ✅ 11/24 | CRMT Chapter 11 filed; IREN AGM | D:L1232 GRADED, BRK-33 TRUE (KB-BRK-526); AGM nothing to grade (KB-BRK-527). |
 | 12/3 | CRMT rollover-debt documents in agreed form | Missed with no extension = APA termination right. |
-| 11/30 | W3 grade (L183) · BRK-32 STUCK (L716) · Monroe Q4 offer expires | W3 ≥3 of 4 out of reach unless reversed by ruling. |
+| 11/30 | W3 grade (L183) · BRK-32 STUCK (L716) · Monroe Q4 offer expires | W3 cannot withdraw: FSK and CREED's office channel are both final NOT REVERSED (2 of 4). BRK-32 turns on Cliffwater's Q3 demand, not disclosed; its 9/30 semiannual has filed 12/05–12/09 in each of the last four years. |
 | ~12/03–12/07 | BCRED Q4 letter (offer expires 12/1) · Monroe Q4 final | A sub-100% at either FIRES R2 (a) at a third vehicle. |
 | Fri 12/4 | CABO hearing (press-only date) | A ruling or financing names the rescue lender. |
 | 12/07 | GATE-BRK-R2 review | — |
-| ~12/16 | CABO coupon grace ends (INFERRED) | Unpaid = default and cross-default. |
+| ~12/16 | CABO coupon grace ends (INFERRED) · 30-close average under the $2.64 prompt-delisting line ~12/15–12/23 at a flat price (KB-BRK-543) | Unpaid = default and cross-default; delisting = $345.0M convert put (10-Q). Two clocks, one week. Optimum/CSC grace ends the same week (KB-BRK-545). |
 | 12/31 | BRK-25/26/34/35/37 · IE Mackenzie draw end | Letters in PREDICTIONS. |
 
 *FULL schema R3 + amendments 7/9/10/11/12. Content repair replaces the 10/15 live claims; historical observations remain dated in catchups/ and Git. Owner fold completed after final STATUS commit 84e7a03c1; NEXUS consumption remains unverified. Source dates and instrument boundaries survive this summary.*

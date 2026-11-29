@@ -509,3 +509,14 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-26T22:59:48-05:00	SIG-W-20261125-041	noted	INBOX_WALTER	LIQUID DTCC full day: no valid CoreWeave 5Y 11/25, 4Y about +130 bp -> KB-BRK-537
 2026-11-26T22:59:48-05:00	SIG-W-20261125-044	noted	INBOX_WALTER	SARB AI-debt title and 'December redemption data to test private-credit funds' title -> KB-BRK-540; matches registered BCRED/Monroe Q4 reads about 12/04-12/07
 2026-11-26T22:59:48-05:00	SIG-W-20261126-005	noted	INBOX_WALTER	item 1 CoreWeave loan 'wins IG ratings' title, no agency action found; item 3 bank DC loan sales; item 7 BoE FSR AI borrowing -> KB-BRK-541
+2026-11-29T01:35:08-05:00	2026-11-29_from-CREED_L183-leg-2b-final	acted	INBOX_DIRECT	CREED leg 2b FINAL NOT REVERSED (Oct gap 4.27pp, Sep 4.69pp, DQ rising both). With my FSK channel NOT REVERSED, W3's >=3 of 4 is out of reach; recorded STATUS and memo. No reply needed. File left at inbox/ top level: CREED had not committed it at 01:35 ET, so moving it would break CREED's own carve-out-1 commit; consumed by this row, move it at the next session.
+2026-11-29T01:35:08-05:00	SIG-W-20261127-001	info-only	INBOX_WALTER	SoftBank $11B junk deal is the Sept 24 deal, not November; I carried no November figure from card 005.
+2026-11-29T01:35:08-05:00	SIG-W-20261127-002	acted	INBOX_WALTER	FRED HY 377 / CCC 1,417 [11/25]; re-pulled FRED myself: BB 228 -> CCC/BB 6.215 [11/25], W3 channel 4 not at 5.93; 11/26 is a holiday carry bar. Item 9 Kirkland title -> KB-BRK-546.
+2026-11-29T01:35:08-05:00	SIG-W-20261127-008	noted	INBOX_WALTER	Semafor Citi/JPM AI-loan SRT, SoftBank CDS, CoreWeave DDTL claim -> KB-BRK-544 (superseded in part by -010).
+2026-11-29T01:35:08-05:00	SIG-W-20261127-010	noted	INBOX_WALTER	Corrections: CoreWeave six of seven DDTLs parent-guaranteed $13.1B, DDTL 4.0 non-recourse; SoftBank USD CDS 516-535 -> KB-BRK-544.
+2026-11-29T01:35:08-05:00	SIG-W-20261127-012	noted	INBOX_WALTER	CoreWeave $11.0B principal 2027, notes 74-79 YTW ~17%; SoftBank LTV >30% vs 35% trigger; HSBC 85c claim UNVERIFIED, not a BRK-25 count -> KB-BRK-544.
+2026-11-29T01:35:08-05:00	SIG-W-20261127-015	info-only	INBOX_WALTER	Russia jet fuel ban Resolution 1586; outside my domain.
+2026-11-29T01:35:08-05:00	SIG-W-20261127-016	info-only	INBOX_WALTER	Carrier count correction; outside my domain.
+2026-11-29T01:35:08-05:00	SIG-W-20261127-019	noted	INBOX_WALTER	GPU-finance titles (Benzinga 21% bankruptcy odds is ORACLE's) folded into KB-BRK-544 theme; titles only.
+2026-11-29T01:35:08-05:00	SIG-W-20261127-020	noted	INBOX_WALTER	United Fidelity Bank failure 11/27, DIF cost $1.83B -> KB-BRK-546; no BDC/PC link established.
+2026-11-29T01:35:08-05:00	SIG-W-20261127-022	noted	INBOX_WALTER	First Citizens deal terms (asset discount ~$2.6B, brokered deposits excluded, holdco not in deal) -> KB-BRK-546.
