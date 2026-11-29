@@ -8,7 +8,16 @@
 **Maintain first-class tracking on MAJOR RIVER water shortages — especially where they affect SHIPPING / TRADE.** Will confirmed C6 water stays inside AEOLUS (no standalone agent for now) AND named the river→navigation→freight nexus as a priority. Coverage split: **C5 = river NAVIGATION→freight** (Rhine, Mississippi/Ohio; the "affects shipping/trade" leg; current score in STATUS); **C6 = water ALLOCATION** (Colorado reservoirs/shortage-tiers/hydropower). Keep a standing scan on the major navigable trade rivers: **Rhine, Mississippi/Ohio, Yangtze, Danube, Paraná** + Panama chokepoint. An empty river read is a gap to close (the #1 guard applies to this watch).
 *(August trade lines resolved 8/12 → `archive/SCRATCH_ARCHIVE_2026-11-23_august-trade-lines.md`. No live trade instruction stands here; TRADE.md row 1 = not armed.)*
 
-## 🔴 NEXT SESSION — START HERE (2026-11-27 ~10:10 ET close, PROME due-row wake D:L1256, Claude Code Opus 5.5)
+## 🔴 NEXT SESSION — START HERE (2026-11-29 ~13:45 ET close, PROME fix-now session on Will's word 13:29 ET, Claude Code Opus 5.5)
+
+1. **St. Johns (#24):** Sanford 9.1 / DeLand 6.41 OBSERVED above record since 11/28 (KB-344); forecast Sanford 9.2, DeLand 6.6 to 12/04. Tripwire: Sanford 9.5 ft (Sanford Landing Apartments). Read NWPS SNFF1/DLAF1/ASTF1 + the FL alerts command first. CORAL packet 11/29; CORAL wakes 11/30.
+2. **12/02:** AEO-01 grade (season ends 11/30) + hurricane worker proposals #13 in the same pass; C6 Orange if unsigned.
+3. **Mississippi:** re-judge C5 3 or 2 on observed Memphis after 12/07 (forecast +2.5 by 12/07, −4.3 by 12/24; KB-346).
+4. **Carried, not done 11/29:** water/SOURCES.md rotation (77% of read budget, KB-342 residue); alert-pass gaps are named, not closed (KB-348; AEO-08 resolver = PJM postings, no machine read; WATT owns PJM).
+5. Low water ENDED is recorded (KB-343); the grade is spent. Kaub falling (152 cm 11/29 evening): watch only the →5 test.
+Domains spawned this session: none (all reads done directly; logs written in water/, regime/, crops/).
+
+## (prior) NEXT SESSION — START HERE (2026-11-27 ~10:10 ET close, PROME due-row wake D:L1256, Claude Code Opus 5.5)
 
 1. **Florida St. Johns (owed #24):** DeLand 6.21 ft [08:30 ET 11/27], forecast 6.6 from 12/01 held to 12/04 vs 6.33 record (KB-340, ~85% observed record by Sun). CORAL packet sent 11/27; CORAL wakes 11/30. Named-building tripwire for Will's weekend condition: Sanford 9.5 ft (Sanford Landing Apartments), forecast 8.9. Read NWPS DLAF1/SNFF1/ASTF1 first thing.
 2. **Record "European low water ended"** once 11/27 is a complete day (9 of 10 at 11/26; 11/27 partial 201.7, n=64). PEGELONLINE KAUB W.

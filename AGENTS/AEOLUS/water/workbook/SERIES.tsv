@@ -1321,3 +1321,16 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-08-15	panama_max_draft_ft	48.5	feet	ACP-ADVISORY	2026-11-23 14:37 ET	A-22-2026: Neopanamax max authorized draft effective this date (cut)
 2026-09-02	panama_max_draft_ft	48.0	feet	ACP-ADVISORY	2026-11-23 14:37 ET	A-29-2026: Neopanamax max authorized draft effective this date (cut)
 2026-11-22	gatun_elev	86.58	ft	ACP-GATUN-CSV	2026-11-23 14:37 ET	ACP history CSV
+2026-11-27	kaub_daily_mean	197.615	cm	PEGELONLINE-KAUB-W	2026-11-29 13:37 ET	96 of 96 readings; 10th consecutive complete day >=77 (low water ended, KB-AEO-343)
+2026-11-28	kaub_daily_mean	177.594	cm	PEGELONLINE-KAUB-W	2026-11-29 13:37 ET	96 of 96 readings
+2026-11-27	duisburg_daily_mean	409.115	cm	PEGELONLINE-DUISBURG-RUHRORT-W	2026-11-29 13:37 ET	96 of 96 readings
+2026-11-28	duisburg_daily_mean	384.74	cm	PEGELONLINE-DUISBURG-RUHRORT-W	2026-11-29 13:37 ET	96 of 96 readings
+2026-11-26	memphis_utc_day_mean	-5.00	ft	NWPS-MEMT1	2026-11-29 13:37 ET	24 hourly; UTC day
+2026-11-27	memphis_utc_day_mean	-5.65	ft	NWPS-MEMT1	2026-11-29 13:37 ET	24 hourly; UTC day; hourly min -5.79 at 21Z, new autumn low
+2026-11-28	memphis_utc_day_mean	-5.55	ft	NWPS-MEMT1	2026-11-29 13:37 ET	24 hourly; UTC day
+2026-11-24	stlouis_barge_rate	519.6428	pct_tariff	USDA-AMS-GTR	2026-11-29 13:37 ET	= $20.73/ton (benchmark 3.99)
+2026-11-28	mead_elev	1041.34	ft	USBR-921	2026-11-29 13:37 ET	daily
+2026-11-28	powell_elev	3541.35	ft	USBR-919	2026-11-29 13:37 ET	daily
+2026-11-29	sanford_stage	9.1	ft	NWPS-SNFF1	2026-11-29 13:37 ET	12:30 ET provisional; above 8.96 record since 06:15 ET 11/28; forecast crest 9.2 ~01:00 ET 11/30
+2026-11-29	deland_stage	6.41	ft	NWPS-DLAF1	2026-11-29 13:37 ET	12:30 ET provisional; above 6.33 record since 09:00 ET 11/28; forecast 6.6 from ~01:00 ET 12/01
+2026-11-29	astor_stage	4.33	ft	NWPS-ASTF1	2026-11-29 13:37 ET	12:30 ET provisional; record 4.81

@@ -2,10 +2,10 @@
 
 **Purpose:** curated synthesis writeback, rewritten at closeout only when a figure, threshold, or cross-desk send or wait in it changed (NEXUS schema §4.1, WQ-719 A). Compact routing-first variant (NEXUS Amendment 9, Will-approved 7/31). `outbox/` is 🔴-crisis-only.
 
-**Last writeback: 2026-11-27 10:05 ET (PROME due-row wake, D:L1256: NorCal highs confirmed, St. Johns read, KB-338…342; folded with STATUS.)**
+**Last writeback: 2026-11-29 13:42 ET (PROME fix-now session: European low water ENDED recorded, St. Johns observed records, Mississippi autumn low, KB-343…349; folded with STATUS.)**
 **WAITING-FOR:**
-- **11/26:** SA CEC final; NWPS Memphis forecast −5.1 ft · **11/30:** hurricane season end (AEO-01) · **12/02:** C6 Orange window · **12/03:** CAP board · **12/07–08:** MWD vote on the Lower Basin implementing agreements · **12/10:** federal answer in *Nevada v. Burgum*, CPC ENSO, WASDE, NWPS Memphis forecast −6.9 ft · **12/21:** end of NWPS run, −7.8 ft · **~mid-Dec:** December 24-Month Study · **12/17:** CPC seasonal
-- **11/28–12/04:** DeLand observed 6.21 ft [08:30 ET 11/27], forecast 6.6 from 12/01 held to 12/04 vs record 6.33 (KB-340; CORAL packet 11/27) · **by 12/22:** West Coast residual re-read before the 12/23–25 king tides · **11/27 18:00 ET:** Kaub 10th day ≥77 cm (9 of 10 at 11/26) · **12/11:** AEO-18 MWD vote grade · PROME: DOCKET rows for AEO-18/19 and AEO-17's re-date (D:L1250)
+- **11/30:** hurricane season end (AEO-01) · **12/02:** C6 Orange window · **12/03:** CAP board · **12/07–08:** MWD vote on the Lower Basin implementing agreements · **12/10:** federal answer in *Nevada v. Burgum*, CPC ENSO, WASDE · **after 12/07:** re-judge C5 3 or 2 on observed Memphis (forecast +2.5 by 12/07, then −4.3 by 12/24) · **~mid-Dec:** December 24-Month Study · **12/17:** CPC seasonal
+- **to 12/04:** St. Johns OBSERVED above record since 11/28: Sanford 9.1 vs 8.96, DeLand 6.41 vs 6.33 [12:30 ET 11/29]; forecast Sanford 9.2, DeLand 6.6; Sanford Landing Apartments line 9.5 ft not forecast; no warning names an apartment or condo (KB-344; CORAL packet 11/29) · **by 12/22:** West Coast residual re-read before the 12/23–25 king tides · **12/11:** AEO-18 MWD vote grade · PROME: DOCKET rows for AEO-18/19 and AEO-17's re-date (D:L1250)
 
 ---
 
@@ -14,9 +14,9 @@
 - **Deal unsigned [11/23]; MWD votes 12/08** (KB-291/307). Unsigned on 1/1: Secretary sets the split (§5.3.A.3); no new ICS after 12/31 (§5.4); Arizona's banked-water make-whole lapses. Interior's FEIS priority model: **AZ −1,161,018 af · NV −88,982 · CA 0** vs the deal's 760/50/440 (KB-292). ⚠️ The ROD says the model does not decide the split; Arizona disputes it.
 - WQ-704 doc: `research/2026-11-19_lake-mead-jan-1-2027-unsigned-agreement.md`. Routed: TERRY (handoff, no vehicle named), WATT (Hoover capacity).
 
-## 🟠 C5 — RHINE CLEAR, MISSISSIPPI FORECAST LOW (score 4→3, 11/22)
-- **Rhine recovered:** Kaub **117.0 / 140.2 / 180.1**, Duisburg **311.0 / 362.9 / 413.0** [11/19–21]; Contargo (page of 11/19) forecast no surcharge tier from 11/21 (KB-297). **Panama eased:** draft 49.0→**50.0 ft**, slots 34/day (A-42, 11/09); Oct transits 33.19/day; Gatún 86.58 ft [11/22]. **AEO-12 (draft ≤47.0 ft Jan–Apr 2027) 45→55%:** limit = lake minus ~36 ft, so 47.0 needs about 82.1–83.2 ft (KB-312). Routed: CARL, TERRY.
-- **Mississippi:** Memphis −2.57 ft [11/23], **NWPS forecast −6.9 ft by 12/10 and −7.8 by 12/21, still falling**; only ~48 h of rain counted and CPC leans wet (KB-304); levels only, never graded (rule 9/18). St. Louis barge 529.7% = $21.14/t, down 2 weeks and 1.06 times its 5-yr same-week mean (KB-298/302/324). Routed: CARL, TERRY (no vehicle named).
+## 🟠 C5 — RHINE LOW WATER ENDED, MISSISSIPPI AUTUMN LOW OBSERVED (score 3 since 11/22)
+- **Rhine: "European low water ended" RECORDED 11/27** (WQ-741 A: Kaub ≥77 cm daily mean on 10 complete days 11/18–11/27; KB-343); Kaub now falling, 177.6 [11/28], 152 at 19:30 CET 11/29; Contargo (page of 11/19) forecast no surcharge tier from 11/21 (KB-297). **Panama eased:** draft 49.0→**50.0 ft**, slots 34/day (A-42, 11/09); Oct transits 33.19/day; Gatún 86.58 ft [11/22]. **AEO-12 (draft ≤47.0 ft Jan–Apr 2027) 45→55%:** limit = lake minus ~36 ft, so 47.0 needs about 82.1–83.2 ft (KB-312). Routed: CARL, TERRY.
+- **Mississippi:** Memphis observed new autumn low **−5.79 ft [21Z 11/27]**, now −3.99 [11/29]; NWPS full run (16:25Z 11/29) **+2.5 by 12/07, then −4.3 by 12/24**; the 11/23 path to −7.8 is gone; only ~48 h of rain counted (KB-346); levels only, never graded (rule 9/18). St. Louis barge 519.6% = $20.73/t [wk 11/24], easing 3 weeks. Routed: TERRY 11/29 (no investment implication stated).
 
 ## 🟡 ENSO / VORTEX / C1 / C2 / C4
 - **ENSO:** CPC 11/12 historic (RONI ≥2.5) **~60%** for OND/NDJ (from 83/70); weekly Niño-3.4 **+3.3** [18NOV] (KB-309). **Vortex rebuilt:** 10 hPa 60N **+23.22** [11/23 00Z] (KB-309).
@@ -29,13 +29,13 @@
 | C2 | 2 🟡 | SA corn −8.65%, short of −15% |
 | C3 | 2 🟡 | CPC 11/19 still warm; vortex rebuilt |
 | C4 | 2 🟡 | rain and tide not band inputs |
-| C5 | 3 🟠 | Rhine clear; Mississippi forecast low to 12/21 |
+| C5 | 3 🟠 | Rhine low water ended 11/27; Memphis autumn low −5.79, now rising |
 | C6 | 4 🔴 | deal unsigned; Mead path below 1,035 from March |
 **Composite 15/30 · fired 0/6 · moved 1 since 11/19 (C5 4→3).**
 
 ## WHAT NEXUS/PROME SHOULD KNOW
 - **Ownership (Will 11/23, KB-322):** AEOLUS carries El Niño and hurricane-season outlooks; CORAL keeps El Niño's effect on Florida and storms threatening Florida (WALTER routing v0.53). Food-CPI routes to CARL.
-- **Predictions (11/24, Will's WQ-741/743 A):** AEO-17 now reads at the first OND print (NO-VERDICT 1/20/27); AEO-18 MWD vote 50%; AEO-19 FL Dec–Feb rain ≥9.78 in 75%. Rule 'European low water ended' (Kaub ≥77 cm, 10 days) in the charter, 7 of 10 at 11/24.
+- **Predictions (11/24, Will's WQ-741/743 A):** AEO-17 now reads at the first OND print (NO-VERDICT 1/20/27); AEO-18 MWD vote 50%; AEO-19 FL Dec–Feb rain ≥9.78 in 75%. Rule 'European low water ended' (Kaub ≥77 cm, 10 days) RECORDED 11/27 (KB-343).
 - Root independence: C5-Rhine (European basin) · C5-Mississippi (US-interior drought, shared with C2) · ENSO cluster (C1/C2/C3/C5-Panama/C6) · coastal (wind + sea level) are separate roots.
 - **The Hoover consequence does not depend on the signature; the water split does.** Count them as one C6 root, two legs.
 - **Nothing here is a trade**; TERRY holds the WQ-704 handoff and the 11/22 C5 handoff.

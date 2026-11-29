@@ -132,3 +132,6 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-11-21	hdd_30d_midatl	-19.9	pct_vs_1991-2020	CPC-DD-POP-HDD	2026-11-23 15:46 ET	obs 468 norm 584.0 HDD; window ends this date; derived 1991-2020 normal
 2026-11-21	hdd_30d_enc	-31.1	pct_vs_1991-2020	CPC-DD-POP-HDD	2026-11-23 15:46 ET	obs 441 norm 639.9 HDD; window ends this date; derived 1991-2020 normal
 2026-11-21	hdd_7d_conus	-9.3	pct_vs_1991-2020	CPC-DD-POP-HDD	2026-11-23 15:46 ET	obs 113 norm 124.5 HDD; window ends this date; derived 1991-2020 normal
+2026-11-27	hdd_30d_midatl	-21.6	pct_vs_1991-2020	CPC-DD-POP-HDD	2026-11-29 13:37 ET	obs 504 norm 643.0 HDD; window ends this date; derived 1991-2020 normal
+2026-11-27	hdd_30d_enc	-22.2	pct_vs_1991-2020	CPC-DD-POP-HDD	2026-11-29 13:37 ET	obs 553 norm 710.5 HDD; window ends this date; derived 1991-2020 normal
+2026-11-27	hdd_7d_conus	-6.3	pct_vs_1991-2020	CPC-DD-POP-HDD	2026-11-29 13:37 ET	obs 128 norm 136.6 HDD; window ends this date; derived 1991-2020 normal
