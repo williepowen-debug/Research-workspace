@@ -4,7 +4,7 @@
 **Domain:** U.S. consumer financial stress and household transmission; ISHM owns manufacturing/freight, REGINALD bank credit.
 **Thesis version:** v2.6.7
 **Recent thesis pivot:** 11/25 v2.6.7: V5 Gas Squeeze 4→3 on its registered AAA rule (below $4.00 every observed day 11/10–11/25), 53→52/70. 11/06: masking framework's intermediate falsifier CRL-21 MISSED: Ally FY2025 −38.0 bp vs FY2023 at the same age, FY2026 −5.0 bp; outer falsifier CRL-20 at 1%. Mechanism not killed: FY2026 early delinquency is above FY2023, one nine-month reading. Aggregate buffer drawdown (saving 3.8%) stands.
-**As of:** 2026-11-26 15:55 ET | STATUS commit: `df3626112d`
+**As of:** 2026-11-29 01:35 ET | STATUS commit: `140d6f1f80`
 **Position:** No capital authority. Seven paper rows CLOSED 10/28 at the 10/27 opening-print fallback (+$313.57 paper); scoring gates shut, no performance claim.
 
 ## CROSS-DOMAIN
@@ -39,7 +39,7 @@
 |---|---|---|---|---|
 | RED | CRL-29 window rule after the first grade (stepped 30-32 vs rolling vs seasonal match); CARL's stepping was proposed after the 28-30 result | before ~2027-01-27 | Two trusts showed one-month Band A cells | Decides whether EART's already-filed age-31 month counts |
 | BEA | November income/outlays (CRL-32 resolved 11/25; no letter grades this print) | Wed 12/23 08:30 ET | Does the October rebuild survive the rebate dropping out? | Unscored forward view: about 60% the saving rate is ≤3.9% |
-| OTTO / SEC | EART October collection month (+ SDART/BLAST); not filed as of 11/26 | ~11/30 | Existing V2 tiers | September deep 0/4, broad 0/3; October can at most be qualifying month 1 |
+| OTTO / SEC | November collection-month 10-Ds, broad SDART and deep EART (EART October still unfiled 11/29, record only) | mid-December | Existing V2 tiers | October GRADED 11/29: broad SDART 0/3 at SEC, so October is not a qualifying month and V2 holds 4; November is the earliest qualifying month 1 |
 | STUE / FSA | FSA Data Center refresh with 9/30 data (AFT v. ED stipulated to dismissal 11/18, secondary, so no court backlog figure) | ~12/18 | CRL-13 denominator | First public SAVE/RAP counts |
 | STUE | ES-02 / CRL-28 MOHELA complaint read after the payment wave | 2027-01-15 | Student-loan servicing stress | GRADED 11/14 DID_NOT_APPEAR: 60-day avg 23.3/day vs frozen 55; CRL-28 50 → 20%, OPEN |
 | Fed | December meeting | Dec 8–9 | V12 un-fire count | Presser 10/28 read: no easing signal, 0 of 2 |
@@ -75,8 +75,8 @@
 
 ## NEXT DECISION POINT
 
-- **What:** V2 October tier read (EART/SDART 10-Ds) and the Section 301 notice (CRL-23 bearing); then NFP print 2 (V16) and Michigan December. The 11/10 kill-rule divergence sits with Will via PROME (RED's CHG-RED-045 re-review 11/17); CARL proposes nothing.
-- **When:** ~11/30 and 12/01; Fri 12/04.
+- **What:** the Section 301 notice (CRL-23 bearing; not in the Federal Register as of 11/29); then NFP print 2 (V16) and Michigan December. The 11/10 kill-rule divergence sits with Will via PROME (RED's CHG-RED-045 re-review 11/17); CARL proposes nothing.
+- **When:** 12/01; Fri 12/04.
 - **What would falsify the trigger:** card flow fell a second quarter (6.87%), which already weakens the card-credit leg; the official kill still needs a cumulative 100bp decline. No frozen letter changes.
 
 ## FORWARD CATALYSTS
@@ -87,7 +87,7 @@
 | 12/10 | Z.1 / DFA | Descriptive cohort read of who drew down in Q3 |
 | 12/23 08:30 ET | November income and outlays | Unscored saving-rate forward view |
 | 12/04 10:00 ET | Michigan December preliminary | First interviews after the 11/19–20 S&P legs; top-stockholder finances (V14 mechanism); long-run <3.0% is V12's trigger |
-| 11/30 | EART October 10-Ds | V2 tier read |
+| mid-December | SDART/EART November 10-Ds | V2 qualifying month 1 at the earliest |
 | 12/04 | November payrolls | V16 print 2 of 2 |
 | 12/09 | FOMC | V12 un-fire count |
 | 12/16 | November retail | Does the control group hold? |
