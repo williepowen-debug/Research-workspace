@@ -42,6 +42,8 @@
 > ⚠️ **CORRECTION 2026-08-13 (book-vs-thesis reconciliation, Will-ruled slate item #1).** Two rows below carried **false "trimmed" notes** for four weeks. **Neither trim happened.** Both were unit-mismatch artifacts of the 7/16 reconcile — a count of **rows** written into a sentence about a count of **contracts** and labelled as a size decision. **Root rule #7 ("trimming = thesis broken") was NEVER triggered on KRE or HBAN**, and the missing rationale was missing because there was no decision to record. Root cause: the 6/19-vintage ledger self-declared CANONICAL while recording **zero quantities**, so a row-count stood in for a contract-count. **Quantities below are unchanged and broker-sourced; only the false notes are corrected.** Full trace → `reports/2026-08-13_book-vs-thesis-reconciliation.md` §5.
 
 
+> 🧊 **FROZEN 2026-11-29 — not maintained; the position record is FORGE/STATUS.md (position truth is Will's broker). Do not cite these rows as current.**
+
 | Ticker | Strike | Expiry | Qty | Notes |
 |---|---|---|---|---|
 | KRE | $60P | Sep-30-2026 | 2 | ✅ **CLOSED 9/30 — SOLD @ $0.01 ⇒ −$451.48** (FORGE 10/7 reconcile; leg 1 of Will's roll into the Dec-31 $65P below). Not a lapse: the 9/29 "LAPSE ruled (WQ-168 ⑥)" pre-read was overtaken by Will's sell-or-roll practice. Row kept one cycle for the audit trail. |
@@ -50,6 +52,8 @@
 | HBAN | $16P | Oct-16-2026 | 2 (10/14 capture) | **TERMINAL — absent from the 10/22 FORGE capture after expiry.** FORGE D-80: one contract left before 10/15 (proceeds unknown). D-86: the other is absent after expiry; sale, exercise or worthless expiry UNKNOWN. Card `MGMT-HBAN16P-OCT16` / WQ-302 history in git. Closed on this surface 2026-10-22. |
 
 ## Credit / Convergence (LIVE)
+
+> 🧊 **FROZEN 2026-11-29 — not maintained; the position record is FORGE/STATUS.md (position truth is Will's broker). Do not cite these rows as current.**
 
 | Ticker | Strike | Expiry | Qty | Notes |
 |---|---|---|---|---|

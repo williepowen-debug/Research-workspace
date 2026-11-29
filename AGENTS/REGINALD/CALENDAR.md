@@ -1,6 +1,6 @@
 # REGINALD CALENDAR
 
-**Last Updated:** **2026-11-27 12:47 ET: wake D:L1274 (prome-80): Thanksgiving row applied; REG-T-04 exit run 0 through 11/25.** Prior: **2026-11-25 09:14 ET: wake D:L514 (prome-77): Q3 QBP read; REG-03 1.417×, not met; WQ-313 row and Seacoast row (DR-4956 MET) updated.** Prior: **2026-11-24 22:37 ET: wake D:L1235 (prome-77): REG-T-04 FIRED on HY 363 [11/23]; REG-37 and REG-34 RESOLVED TRUE (prediction-dates row); Seacoast row: still no federal declaration 11/24.** Prior: **2026-11-23 12:13 ET: wake D:L1220 (prome-77); REG-36 VOID (WQ-722), REG-T-04 run 2 of 3, HY [11/23] decides it Tue 11/24 (prediction-dates row).** Prior: **2026-11-19 13:42 ET: REG-37 replaces REG-36 as the evaluated HY >350 call (prediction-dates row).** Prior: **2026-11-19 12:12 ET: PROME task letter (prome-36); Seacoast row: state emergency, no federal declaration, watch line NOT MET; REG-36 added.** Prior: **2026-11-18 13:04 ET: PROME task letter (prome-6e); Seacoast flood-county read row added.** Prior: **2026-11-17 08:54 ET: wake (prome-19); D:L798 comment close moved to Wed 12/16 (extended 11/13), row added; closeout rotation 11/17.** Full stamp chain (11/17 back to 11/06 and older pointers) → `archive/CALENDAR_rotation_2026-11-17.md` BLOCK C18, crc32 `b4a07d8f`.
+**Last Updated:** **2026-11-29 14:19 ET: PROME fix-now wave: claims cell made a pointer, prediction count corrected (REG-01 to REG-37, 31 rows), WAL-01/02 marked graded at WAL, weekly funding row read through 11/25.** Prior: **2026-11-27 12:47 ET: wake D:L1274 (prome-80): Thanksgiving row applied; REG-T-04 exit run 0 through 11/25.** Prior: **2026-11-25 09:14 ET: wake D:L514 (prome-77): Q3 QBP read; REG-03 1.417×, not met; WQ-313 row and Seacoast row (DR-4956 MET) updated.** Prior: **2026-11-24 22:37 ET: wake D:L1235 (prome-77): REG-T-04 FIRED on HY 363 [11/23]; REG-37 and REG-34 RESOLVED TRUE (prediction-dates row); Seacoast row: still no federal declaration 11/24.** Prior: **2026-11-23 12:13 ET: wake D:L1220 (prome-77); REG-36 VOID (WQ-722), REG-T-04 run 2 of 3, HY [11/23] decides it Tue 11/24 (prediction-dates row).** Prior: **2026-11-19 13:42 ET: REG-37 replaces REG-36 as the evaluated HY >350 call (prediction-dates row).** Prior: **2026-11-19 12:12 ET: PROME task letter (prome-36); Seacoast row: state emergency, no federal declaration, watch line NOT MET; REG-36 added.** Prior: **2026-11-18 13:04 ET: PROME task letter (prome-6e); Seacoast flood-county read row added.** Prior: **2026-11-17 08:54 ET: wake (prome-19); D:L798 comment close moved to Wed 12/16 (extended 11/13), row added; closeout rotation 11/17.** Full stamp chain (11/17 back to 11/06 and older pointers) → `archive/CALENDAR_rotation_2026-11-17.md` BLOCK C18, crc32 `b4a07d8f`.
 *Stamp chain 9/11 and earlier → `archive/CALENDAR_rotation_2026-09-24.md` (verbatim, crc-stamped).*
 
 ---
@@ -9,7 +9,7 @@
 
 | Frequency | Event | What to Check | Threshold / Signal |
 |-----------|-------|---------------|-------------------|
-| Weekly (Thu) | Initial claims | LABOR-owned weekly print | >300K = all ORANGE banks → RED. **Levels live in `STATUS.md` §THRESHOLD STATUS only** (latest there: 189K [w/e 10/31]). Prior level history rotated verbatim → `archive/CALENDAR_rotation_2026-10-22.md` BLOCK C7, crc32 `9f26c933`. |
+| Weekly (Thu) | Initial claims | LABOR-owned weekly print | >300K = all ORANGE banks → RED. **Levels live in `STATUS.md` §THRESHOLD STATUS only** (not restated here; the 11/29 reader sweep found this cell two prints stale). Prior level history rotated verbatim → `archive/CALENDAR_rotation_2026-10-22.md` BLOCK C7, crc32 `9f26c933`. |
 
 ## ⛔ JULY 2026 — ALL ROWS FIRED AND GRADED; ROTATED 2026-09-02
 
@@ -59,7 +59,7 @@
 
 | Date | Event | What to Check | Threshold / Signal | Who Cares |
 |------|-------|---------------|-------------------|-----------|
-| **Thu 11/12 H.4.1 · Fri 11/13 H.8**, then weekly | WEEKLY FUNDING — H.8 and H.4.1 latest read 11/06 | Small-bank borrowings $309.7B SA [w/e 10/28], +1.5% w/w from revised $305.2B [10/21]; deposits +0.26%, C&I flat and NDFI down. Primary credit $9.219B [Wed 11/04] | Borrowings up, still under the $313.2B [10/14] week, with deposits up more; descriptive, no registered line. Basis → `reports/2026-11-06_close-refresh/REPORT.md` §2. Prior row → `archive/CALENDAR_rotation_2026-10-28.md` BLOCK C15, crc32 `3ec79cb7` | REGINALD; LIQUID via WALTER |
+| **Weekly: H.4.1 Thu, H.8 Fri** (next H.8 Fri 12/04) | WEEKLY FUNDING — read 11/29 through H.4.1 [Wed 11/25] and H.8 [w/e 11/18]: levels → `STATUS.md` §THRESHOLD STATUS; 11/06 read below | Small-bank borrowings $309.7B SA [w/e 10/28], +1.5% w/w from revised $305.2B [10/21]; deposits +0.26%, C&I flat and NDFI down. Primary credit $9.219B [Wed 11/04] | Borrowings up, still under the $313.2B [10/14] week, with deposits up more; descriptive, no registered line. Basis → `reports/2026-11-06_close-refresh/REPORT.md` §2. Prior row → `archive/CALENDAR_rotation_2026-10-28.md` BLOCK C15, crc32 `3ec79cb7` | REGINALD; LIQUID via WALTER |
 | **✅ POSTED (page 'Call Updated: 11/14/2026'; 4,267 filers; downloaded 11/17 → `reports/2026-11-17_Q3-universe-counts/REPORT.md`)** | **FFIEC bulk 9/30 Call Reports** | Is the 9/30 bulk file posted? FFIEC listed 4,267 of 4,268 panel filers on 11/11 | First route for the carried Friedberg and reserve-release (d), (e), (f) counts (CALENDAR 11/07 row), ahead of FDIC BankFind (0 rows 11/11). A schedule, not a guaranteed date | REGINALD; DEWEY 003R full-universe rerun uses the same universe |
 | **Thu 11/26, Thanksgiving** ✅ applied 11/27 (D:L1274: FRED posted an 11/26 HY cell of 377, a forward-fill of 11/25, at ~12:46 ET 11/27: EXCLUDED, bridged; no WAL bar; REG-T-04 exit run 0 through 11/25, REG-T-02 log row 61) | **Consecutive-close counts, non-session** | Any 11/26 HY, WAL, KRE, FLG or VIX bar: EXCLUDED, the run BRIDGES it, it neither counts nor resets. 11/27 is a short session and one close | `registry/NOTES.md` Non-session bars (10/16); VIOLET packet 11/25 agrees (D:L342) | REGINALD; LIQUID rules spread rows |
 | **Mon 11/30** (and when posted) | **United Fidelity plan legs 1 and 8 (WQ-759 A; PROME plan 11/27)** | Leg 1: FDIC P&A agreement and bid summary (bidders, assets the receiver kept), OCC release, First Citizens 8-K. Leg 8: KRE vs SPY and small-bank names at the close, stated cause | Leg 8 opens the spread branch only on KRE more than 3 points under SPY with deposits as the stated cause. Logging otherwise; no gate | REGINALD; HENRY (leg 8), TERRY facts |
@@ -85,9 +85,9 @@
 
 ## PREDICTION CHECKPOINTS
 
-> **Single source of truth: `workbook/PREDICTIONS.tsv`** (REG-01 through **REG-27**, **21 rows** — REG-27 added10/21; REG-24/25 extracted to WAL at promotion).
+> **Single source of truth: `workbook/PREDICTIONS.tsv`** (REG-01 through **REG-37**, **31 rows**, counted 2026-11-29; REG-24/25 extracted to WAL at promotion).
 > Display copy removed 2026-06-26 — read the TSV for confidence and resolve dates.
-> Active Q2-Q3 2026: **WAL-01/02 (formerly REG-24/25) now graded at the WAL agent** → `../WAL/workbook/PREDICTIONS.tsv` (25%/50% post-Stage-2, OPEN to Q3 10-Q) | **REG-26** RESOLVED-DISCONFIRMED 7/21 (history, this ledger).
+> Active Q2-Q3 2026: **WAL-01/02 (formerly REG-24/25) now graded at the WAL agent** → `../WAL/workbook/PREDICTIONS.tsv` (25%/50% post-Stage-2; both RESOLVED-INVALIDATED at the WAL desk, final at the Q3 10-Q 10/30) | **REG-26** RESOLVED-DISCONFIRMED 7/21 (history, this ledger).
 
 ---
 

@@ -180,3 +180,7 @@ My NOTES do **not** fix endpoints: they say "Compare the two breadth measures ov
 
 - **Routed:** WALTER packet `AGENTS/WALTER/inbox/2026-11-16_from-REGINALD_FHLB-Q3-collateral-ratio-for-BOND.md` (BOND's 9/30 ratio and advances). DEWEY was answered by message on the reciprocal-waiver reading (§A2), which DEWEY cites as an open rule question.
 - **Not reached:** FHLB district 10-Q five-largest-borrower tables (these would narrow the "top four" ranking); 12 USC 1831o, 1821(c)(5) and 11 USC 507(a)(9) not opened (recalled; marked); which 2026 amendment added 337.6(e)(4); FFED's own cash; the Q3 SEC panel will be complete after the 11/16 filing deadline (re-run then). No STATUS, threshold, score or prediction edited this session (research only).
+
+---
+
+**Addendum 2026-11-29 14:21 ET (fix-now session; the text above is kept as written):** the OCC's enforcement search now lists a prompt corrective action directive against United Fidelity, **AA-ENF-2026-42 dated 9/17/2026, amended AA-ENF-2026-42A on 9/29/2026, both terminated 11/27/2026** (DEWEY, VERIFIED at the OCC search 11/27; no document posted; skipped in the OCC's 10/22 and 11/24 monthly releases). So written OCC action existed before quarter-end, and section A's line "No PCA or capital directive has ever been published", the conditional 10/30 deemed-notice date (A1-e) and every date in the table keyed to it are **overtaken**: the 12/14 plan date and the rule-automatic rows from 10/30 no longer describe what bound the bank. The bank failed 11/27. Record: KB ML-REG-338.
