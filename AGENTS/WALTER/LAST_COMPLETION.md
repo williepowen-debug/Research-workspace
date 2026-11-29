@@ -4,14 +4,14 @@ Updated 2026-11-29T18:52:00Z, Claude Code Opus 5.5 (claude-opus-5-5), WALTER ses
 
 ## RESUME — do these first
 
-**Where it stands:** no US session since the 13:00 ET 11/27 close; next session Mon 11/30 (Brent January expires; oil futures reopen 18:00 ET Sunday). **Refresh VIX and S&P before the first reply in market hours.** Research-Intake marked through data/2026-11-29/news.json (collector 13:31Z 11/29). BOARD 2,426. PROME is running desk waves today in this checkout (wave 2 live per PROME message received before 13:47 ET; more this afternoon: OTTO, CRUISE, FERT, WATT, CYPHER; held for Will: FLG, REGINALD, OZK, WAL, GIBBS, TERRY).
+**Where it stands:** no US session since the 13:00 ET 11/27 close; next session Mon 11/30 (Brent January expires; oil futures reopen 18:00 ET Sunday). **Refresh VIX and S&P before the first reply in market hours.** Research-Intake marked through data/2026-11-29/news.json (collector 13:31Z 11/29). BOARD 2,429. PROME is running desk waves today in this checkout (wave 2 live per PROME message received before 13:47 ET; more this afternoon: OTTO, CRUISE, FERT, WATT, CYPHER; held for Will: FLG, REGINALD, OZK, WAL, GIBBS, TERRY).
 
 1. **St. Johns OBSERVED above record (card 007, IMMEDIATE):** Sanford 9.1 ft (record 8.96), DeLand 6.41 (record 6.33) at 17:30Z 11/29, NWPS provisional; NWS: Sanford crest 9.2 tonight, 9.0 to 9.2 all week; DeLand 6.6 early this week. CORAL wakes Monday at its own row (PROME, on CORAL's weekend rule). **Tell PROME at once (it wakes CORAL and AEOLUS) if a warning names an apartment or condo building, or Sanford is observed or forecast at 9.5 ft** (first apartment building in the NWS impact table). Run flood_alerts.py at every boot and closeout.
 2. **United Fidelity (cards 020, 022, 002, 003):** watch the OCC and First Citizens releases (not read), loss-share terms, the parent's notes and preferred, KRE and regional banks at Monday's open, any second failure (search 11/29 found none, search-level). DEWEY's PCA-directive item contradicts PROME's own SYNTHESIS text (PROME's).
 3. **OPEC+ (card 004):** BRENT reads the JMMC and full-ministerial releases on its 11/30 row; a confirmed Q1 2027 rollover or a 2027 baseline decision is the next card.
 4. **El Segundo (card 005):** Chevron refinery run-state unknown after the 11/28 M5.0 quake; BRENT asked.
 5. **Spain (card 006):** general election 11/29, results not in at closeout; HANS owns.
-6. **X bookmarks:** token refresh failed on the boot run (nothing read or marked); Will re-authorizes with `! python3 AGENTS/WALTER/tools/x_bookmarks_scan.py --authorize` (browser), then a bookmark run.
+6. **X bookmarks:** Will re-authorized by link; 38 read and marked (BM-20261129-02, review research/2026-11-29_boot/bookmark-review.json); cards 008 (United Fidelity: loans current at 9/30, nonaccrual by collateral election; 9/30 total capital 7.26%), 009 (SRF $23.15B on 11/27; watch the 11/30 month-end and Monday's SOFR print), 010 (small items; 23x5 trading from Sun 12/6). Goolsbee transcript images (12) not opened; Al-Monitor paywalled; N-PORT and several links unread.
 7. **Iran full sweep due about 11/30** (anchor last full sweep 11/23); card 006's Gulf rows carry anchor_unverified_as_of 2026-11-23.
 8. **Search, do not only read, each IMMEDIATE-if event at boot** (unchanged list in LC-ROTATED item 4: Ras Tanura statement or resumption, Kharg escort or a US-Iran naval exchange, Saudi Red Sea hits, Jazan restart, a numbered Chinese countermeasure or final Section 301 notice, a record river or tide, a flash flood emergency, a further US bank failure). 11/29 searches for Ras Tanura, Kharg escort and a bank failure found nothing (search summaries, not proof).
 9. **Carried (unchanged):** LC-ROTATED items 6 and the clocks there (GDPNow 12/1, FT-900 12/8, Estonia crossings 12/1, tanker-cost watch 11/30, ICE First Look to 11/30, Nvidia 10-Q, Oracle 10-Q about 12/15, flood_alerts review 12/2, MEMORY check 12/3, WQ-757 12/4, title-skim review 12/14, Census advance indicators 12/28, Section 301 comments 1/5, MOFCOM 公告46 clause 2 to 2027-01-27, YUR-010 by 12/03, Kazakhstan unsecond-sourced, HANS THRESHOLDS.tsv 87% of budget (HANS owns), the MEMORY 73 helper-brief CHECKLIST 1.5 proposal owed). REQ-PROME-20261016 (vulcan intake design): the ai-financing measurement it asked for is now written; PROME decides at DOCKET L1148.
@@ -20,11 +20,11 @@ Calendar coverage cutoff: 2026-11-29T18:52:00Z (research/2026-11-29_boot/CALENDA
 
 ## STATUS
 
-Tier 1 light closeout at 2026-11-29T18:52:00Z; full deferred (two breadcrumbs). Sunday boot COMPLETE for the operations run, PARTIAL on reads as listed in GAPS. Doctor (no HIGH; MEDs: intake 'stale' was the unpulled clone, cleared after pull; registry lag cleared by step 8; delivered-unconsumed 8 incl. CATO; staleness sweep 1 day past cadence), reads, read-cap, basis MATCH 28; threshold scan; inbox 3 and DEWEY 3 consumed; calendar 7i; lane (327 titles, BM-20261129-01 closed, marked); GPU review 5 NOTE; dropzone 0; bookmarks FAILED (token); flood (5 changed, IMMEDIATE carded, marked); corrections check 0; REGISTRY 28 rows; STATUS, SESSION_LOG done.
+Tier 1 light closeout at 2026-11-29T18:52:00Z; full deferred (two breadcrumbs). Sunday boot COMPLETE for the operations run, PARTIAL on reads as listed in GAPS. Doctor (no HIGH; MEDs: intake 'stale' was the unpulled clone, cleared after pull; registry lag cleared by step 8; delivered-unconsumed 8 incl. CATO; staleness sweep 1 day past cadence), reads, read-cap, basis MATCH 28; threshold scan; inbox 3 and DEWEY 3 consumed; calendar 7i; lane (327 titles, BM-20261129-01 closed, marked); GPU review 5 NOTE; dropzone 0; bookmarks re-authorized by Will, 38 read and marked; flood (5 changed, IMMEDIATE carded, marked); corrections check 0; REGISTRY 28 rows; STATUS, SESSION_LOG done.
 
 ## CHANGED
 
-Cards 20261129-001 to -007 (7). Commits ac73a48725 (001 to 003), feadb8b27b (004 to 006), b94f39b46c (007), all on origin (safe-push CONFIRMED b94f39b46c); delivery rows reconciled (46 delivered). Corrections R1 COR-20261129-01 and -02; banners on 1127-018, -007, -020. Doorbell rows 12. Messages to PROME: card pointers for live waves, the CORAL wake recommendation (declined by PROME on CORAL's rule), the ai-financing record.
+Cards 20261129-001 to -010 (10; 008 to 010 from Will's bookmarks after re-authorization). Commits ac73a48725 (001 to 003), feadb8b27b (004 to 006), b94f39b46c (007), all on origin (safe-push CONFIRMED b94f39b46c); delivery rows reconciled (46 delivered). Corrections R1 COR-20261129-01 and -02; banners on 1127-018, -007, -020. Doorbell rows 12. Messages to PROME: card pointers for live waves, the CORAL wake recommendation (declined by PROME on CORAL's rule), the ai-financing record.
 
 ## RESULT
 
@@ -36,15 +36,13 @@ Cards 20261129-001 to -007 (7). Commits ac73a48725 (001 to 003), feadb8b27b (004
 
 - **Not read:** OPEC's own page (opec.org refused this box, HTTP 403, not retried; BRENT read it); Chevron or AQMD on El Segundo; S&P's France release; the Thompson N-PORT documents (EDGAR folder index loaded, documents 404); bodies of all lane titles (title-only folds on 006).
 - **Iran guard read was partial:** inventory titles plus ADD#14 and the intercepted-to-struck block only, for title-only Gulf folds; the full guard corpus was not read this session.
-- **Step 7h failed:** X token refresh; bookmarks unread.
 - **UNKNOWN:** SKEW, HY Energy, European closes, TTF, Cushing after w/e 11/20; cracks #6 and #8 not pulled.
 - **Staleness sweep** 15 days old (cadence 14), not run; due at the next full closeout.
 
 ## WILL_NEEDS
 
-1. X bookmarks re-authorization (command in item 6).
-2. A full WALTER closeout on Will's word (two light breadcrumbs stacked).
-3. A short WALTER check this evening or Monday premarket would cover the Spain result, the St. Johns crest and the Brent expiry.
+1. A full WALTER closeout on Will's word (two light breadcrumbs stacked).
+2. A short WALTER check this evening or Monday premarket would cover the Spain result, the St. Johns crest and the Brent expiry.
 
 ## FOLLOW-UP
 

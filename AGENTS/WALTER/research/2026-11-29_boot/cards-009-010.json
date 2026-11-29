@@ -1,0 +1,51 @@
+[
+ {
+  "id": "SIG-W-20261129-009",
+  "slug": "Fed-Standing-Repo-Facility-took-23.15B-Fri-Nov-27-vs-near-zero-for-two-weeks-FRED-Treasury-leg-22.75B-SOFR-for-11-27-not-yet-published",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER Sunday boot 2026-11-29, step 7h X bookmarks (@great_martis 11/28, FRED chart image); Rule 9 helper read NY Fed operation results; WALTER FRED pull",
+  "origin": [
+   "NY Fed repo operation results, markets.newyorkfed.org/api/rp/repo/all/results/lastTwoWeeks.json (read by WALTER's Rule 9 helper 11/29): SRF RP 112726 25, $23.15B accepted Fri 11/27; second operation $0",
+   "FRED RPONTSYD (Treasury securities purchased in temporary open market operations): 22.750 [2026-11-27], 0 to 0.102 on 11/12 to 11/25 (WALTER fetch.py pull 11/29)",
+   "X @great_martis 2026-11-28 (FRED chart image, read)"
+  ],
+  "signal_type": "pattern-match",
+  "title": "The Fed's Standing Repo Facility lent $23.15B on Friday Nov 27 (NY Fed operation results; FRED's Treasury-collateral series RPONTSYD shows $22.75B), after $0 to $0.10B every session Nov 12 to Nov 25: the largest take-up in the window, on the half-day after Thanksgiving, three sessions before month-end. Not a registered trigger; SOFR for 11/27 publishes Monday",
+  "body": "# Standing Repo Facility take-up, Friday 27 November 2026\n\n| Series | 11/27 | Prior two weeks | Read |\n|---|---|---|---|\n| NY Fed SRF operation RP 112726 25, accepted | **$23.15B** (second operation that day $0) | $0 to $0.104B, 11/16 to 11/25 | NY Fed results API (Rule 9 helper read) |\n| FRED RPONTSYD (Treasury securities purchased, temporary OMO) | **$22.750B** | 0 to 0.102 (11/12 to 11/25) | FRED via fetch.py (WALTER) |\n| Difference | about $0.40B, most likely non-Treasury (MBS) collateral | | **inference, not checked** |\n\n- **So what:** dealers paid the Fed's facility rate for $23B of overnight cash on a thin post-holiday half-day. LIQUID's last funding read (11/25) had SOFR at IORB +5 bp, SOFR99 at +13, SRF $0. A one-day spike near a holiday and month-end can be calendar plumbing; a repeat at the 11/30 month-end or on Monday's SOFR print (11/27 rate, published 11/30) is what would make it stress. Per a snippet only, end-November 2025 take-up was about $24B (not read), so a seasonal pattern is plausible and unproven.\n- **Not a registered row:** REG-T-08 keys SOFR, not SRF volume; no RED or REG trigger is keyed to SRF take-up.\n- **Do not relay as:** 'the Fed quietly pumped $22.75B' (it is a standing facility counterparties draw on at their initiative; the amount accepted was $23.15B).",
+  "source": "markets.newyorkfed.org repo results (helper read); FRED RPONTSYD (WALTER pull); X @great_martis bookmark",
+  "action": ["LIQUID"],
+  "info": ["BOND", "HENRY", "REGINALD", "RED", "PROME"],
+  "precedence": "PRIORITY",
+  "confidence": 0.85,
+  "confidence_language": "operation result and FRED series read; cause unknown",
+  "cluster": "FED_FRAMEWORK",
+  "domain": "FUNDING_LIQUIDITY",
+  "entities": ["Standing Repo Facility", "NY Fed", "RPONTSYD", "SOFR", "month-end"],
+  "dispatch_note": "PRIORITY: a funding-plumbing outlier the owner has not logged (LIQUID STATUS funding row is 11/25). LIQUID action (FUNDING_LIQUIDITY owner); BOND info (Treasury repo), HENRY, REGINALD info. RED, PROME by BOARD diff.",
+  "route_summary": "SRF $23.15B taken 11/27 (NY Fed; FRED Treasury leg 22.75B) vs ~0 for two weeks; SOFR 11/27 publishes Monday"
+ },
+ {
+  "id": "SIG-W-20261129-010",
+  "slug": "Will-bookmarks-Nov-27-29-small-items-Nasdaq-and-NYSE-Arca-23x5-trading-from-Dec-6-DFC-40B-Hormuz-insurance-unused-38B-Oracle-debt-is-old-news-StL-Fed-PCE-supply-share-Russia-air-alerts",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER Sunday boot 2026-11-29, step 7h X bookmarks (38 new IDs, scan receipt 19:05:11Z); Rule 9 helper verification of three claims",
+  "origin": ["X bookmarks of Will, 11/27 to 11/29 (outlets per row); Rule 9 helper reads: nyse.com/extended-hours-trading, aiweekly.co republish of Bloomberg 4/15/2026, al-monitor.com 11/28 (partial, paywall)"],
+  "signal_type": "context",
+  "title": "Will's bookmarks, small items: Nasdaq and NYSE Arca plan 23-hours-a-day, 5-days-a-week trading from Sun Dec 6 (SEC-approved; NYSE page read; SIP readiness and some rules still pending; not all venues); the US DFC's $40B Hormuz war-risk insurance program is still unused, no policy issued (Al-Monitor 11/28); the '$38B Oracle data-center debt still unsold' post is old news (Bloomberg 4/15/2026: under $1B left); St. Louis Fed: supply shocks explain 88% of above-trend October headline PCE; Russia declared air alerts in 19 regions 11/28",
+  "body": "# Will's bookmarks, 11/27 to 11/29: small items (logging is not scoring)\n\n| combo | Item (source, date) | Read / verdict | Owner |\n|---|---|---|---|\n| combo:HENRY/market-structure | 'Starting December 6, US stocks will trade 23 hours a day, 5 days a week' (@NoLimitGains, 11/28) | **CORRECTED-FRAMING** (helper): Nasdaq and NYSE Arca target Sun 12/6/2026 for 23x5; Nasdaq overnight 21:00-04:00 ET plus day session to 20:00, Sunday 21:00 to Friday 20:00; NYSE Arca adds an overnight session; 'U.S.-listed equities and funds'; SEC approvals (NYSE Arca Feb 2025; Nasdaq 4/10/2026, snippet); launch pending SIP readiness and some rules (Skadden, snippet); Nasdaq PSX and NYSE Texas reportedly not at launch (snippet). Read: nyse.com/extended-hours-trading. Not found by my BOARD search | HENRY |\n| combo:FALCON/war-risk-insurance | 'Nine months into Iran war, why US Hormuz insurance plan is still idle': DFC says its $40B program remains unused, no policy issued (Al-Monitor, 11/28) | **CONFIRMED (partial)**: page paywalled; DFC quote and reasons unread; visible text: London underwriters still sell war cover, ship attacks hit a wartime high in October, US forces help more than 30 vessels a day transit. anchor_unverified_as_of 2026-11-23 | FALCON |\n| combo:VULCAN/ai-debt | 'JPMorgan and MUFG have spent more than six months trying to sell $38 billion in construction debt for Oracle-leased data centers' (@unusual_whales, 11/28) | **OLD NEWS, CORRECTED-FRAMING** (helper): Bloomberg 9/4/2025 and 10/23/2025; Bloomberg 4/15/2026 said under $1B remained to sell ($23.25B Shackelford County TX, $14.75B Port Washington WI; Vantage builds, Oracle leases for Stargate). Read via a 10/12/2026 republish; Bloomberg not fetched | VULCAN |\n| combo:VULCAN/ai-debt | 'Citi and JPMorgan are marketing portfolios of AI-related loans ... HSBC sold its $300 million share of a Stargate loan at about 85 cents' (@DropSiteNews relaying Semafor and Bloomberg, 11/28) | repeat: 20261127-008 and 20261123-008 | VULCAN (info) |\n| combo:VULCAN/ai-financing | Goolsbee, Nov 19 roundtable: 'The oldest rule of financial accounting is nobody hides good news. So the fact that it's not transparent almost by definition means it's not good' (@NickTimiraos, 11/27) | quote from the post text; the twelve transcript images were not opened (partly read) | VULCAN |\n| combo:VULCAN/neocloud | Argentum AI (Chicago, founded 2025): 31 employees, $12B+ contracted, 77,000 GPUs, $5B proposed debt, 344 MW contracted (@rdd147 image, 11/28) | image read; source of the figures not shown; the post's 'Nvidia fraud' line is the poster's own 'no proof' speculation: **do not relay as fraud** | VULCAN |\n| combo:CARL/inflation | St. Louis Fed: October headline PCE 3.8%, core 3.3%; supply shocks 88% of above-trend headline and 73% of core, rising since mid-2025 with energy and tariffs (@stlouisfed, 11/28; chart read) | chart and post read; October PCE levels on 20261127-013 | CARL |\n| combo:OSPREY/russia-air-defence | Russia declared air alerts and reportedly closed airports in 19 regions incl. Moscow, Leningrad, Krasnodar (@osintradar24, 11/28) | post text only; unverified | OSPREY |\n| combo:VIOLET/vol-regime | QQQ closed below its weekly open yet gained 6.99% w/w, a first (@OddStats, 11/28); VIX front-month backwardation as an exit rule (@ZeeContrarian1, 2020 post and 11/28 repeat) | post text, chart read; not checked | VIOLET |\n\n**Repeats (not new):** Citi's $35B risk-weighted-asset error (20261123-008); Allstate outage, now day 6 (20261127-006, -014); the Fed FSR's 'nearly $1 trillion' large-bank AI exposure (20261117-014, -017).",
+  "source": "X bookmarks (Will) 11/27 to 11/29; nyse.com; aiweekly.co (Bloomberg republish); al-monitor.com (partial)",
+  "action": ["HENRY", "FALCON", "VULCAN"],
+  "info": ["CARL", "OSPREY", "VIOLET", "SHADE", "BROCK", "RED", "PROME"],
+  "precedence": "ROUTINE",
+  "confidence": 0.6,
+  "confidence_language": "mixed: verified rows as labelled, others post text only",
+  "cluster": "MISC",
+  "domain": "MARKET_VOL",
+  "entities": ["Nasdaq", "NYSE Arca", "23x5 trading", "DFC", "Hormuz war-risk insurance", "Oracle", "Stargate", "Goolsbee", "Argentum AI", "St. Louis Fed"],
+  "dispatch_note": "ROUTINE small-items fold of Will's bookmarks (step 10.6). ACTION for owners whose row is new and decision-relevant (HENRY market hours, FALCON insurance program, VULCAN AI debt); others info. Iran-cluster row carries anchor_unverified_as_of 2026-11-23. RED, PROME by BOARD diff.",
+  "route_summary": "Bookmarks small items: 23x5 trading from 12/6 (Nasdaq, NYSE Arca), DFC 40B Hormuz cover unused, 38B Oracle debt old news, StL Fed PCE supply share",
+  "extra_fm": {"anchor_unverified_as_of": "2026-11-23"}
+ }
+]

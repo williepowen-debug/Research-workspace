@@ -1,0 +1,140 @@
+[
+ {
+  "id": "SIG-W-20261129-008",
+  "slug": "United-Fidelity-bookmarks-loans-CURRENT-at-9-30-per-management-nonaccrual-by-collateral-election-FDIC-confirms-negative-NIM-13-quarters-brokered-peak-2.53B-9-30-total-capital-7.26pct-undercapitalized",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER Sunday boot 2026-11-29, step 7h X bookmarks (Will re-authorized by link before the scan; scan receipt 2026-11-29T19:05:11Z, 38 new IDs); FDIC BankFind API checks by WALTER",
+  "origin": [
+   "X @SEC_digger 2026-11-02 reply image: United Fidelity management email ('Steven') on the multifamily nonaccrual figure (image read; provenance not verified)",
+   "X @LeylaKuni 2026-11-28, three images of Rebel Cole's LinkedIn post (read)",
+   "X @TimyanBankAlert 2026-11-28, images of OCC Consent Order AA-CE-2023-40 (#2023-031) and Federal Reserve Written Agreement Docket 24-014-WA/RB-HC (read)",
+   "FDIC BankFind financials API, cert 29566, 2023-06-30 to 2026-09-30 (read by WALTER 11/29)",
+   "X bookmarks @KenTumin, @JWPopeo (x2), @onechancefreedm (x2), @commbankerguy, @SueFinkam (Carmel mayor), @lawprofblawg (Pedcor 2021 merger page), @rcwhalen (x2), @DonutShorts, @TheCREReport_ (x2), 11/27 to 11/29"
+  ],
+  "signal_type": "context",
+  "title": "United Fidelity bookmarks (Will, 11/27 to 11/29): a management email posted 11/2 says the multifamily loans were CURRENT at 9/30 and went to nonaccrual through the collateral-dependent fair-value election (not missed payments), which explains $2.14B nonaccrual with almost nothing past due; FDIC data confirm Rebel Cole's figures: net interest margin negative 13 straight quarters from Q3 2023, brokered deposits peaked at $2.53B (46% of deposits), and total risk-based capital fell from 15.09% (6/30) to 7.26% at 9/30, below the 8% adequately-capitalized line, consistent with the 9/17 PCA directive",
+  "body": "# United Fidelity: what Will's bookmarks add (11/27 to 11/29)\n\n## 1. Why the loans went from 'current' to nonaccrual in one quarter\n\n| Claim | Source | Check |\n|---|---|---|\n| 'All these multifamily mortgages are current as of 9/30'; the Call Report instructions require the collateral-dependent election, so provision and charge-offs leave a nonaccrual balance equal to the collateral's fair value from recent appraisals; interest is recognized on a cash basis; the bank 'expects to continue to receive payments' | email signed 'Steven', posted as a reply image by @SEC_digger on 11/2 (who asked about the 'MF N/A figure') | **image read; sender and date NOT verified**. Consistent with the FDIC data below |\n| 9/30 real-estate loans: **nonaccrual $2,159.0M**, 30-89 days past due **$4.0M**, 90+ days **$1.7M** | FDIC API cert 29566 (NARE, P3RE, P9RE) | **CONFIRMED** |\n\nSo the 'zero past dues to failure' puzzle (@commbankerguy) has a mechanical answer: the loans were reclassified on collateral value, not on missed payments. Rebel Cole's guess is that an onsite exam forced the classification (opinion).\n\n## 2. Rebel Cole's analysis (LinkedIn, 11/28, via @LeylaKuni), checked at the FDIC\n\n| Cole's figure | FDIC (cert 29566) |\n|---|---|\n| Net interest margin negative for 13 straight quarters from Q3 2023 | **CONFIRMED**: NIMY -0.19% (Q3 2023) to -0.65% (Q3 2026), negative every quarter |\n| Brokered deposits from $25M to $2.5B, about 46% of deposits at the peak | peak **$2,525.9M at 12/31/2023** of $5,499.9M deposits = **45.9%**; $1,006.5M at 9/30/2026 (the $25M start not checked) |\n| 6/30/2026 leverage 10.2%, total risk-based capital 15.1% | **10.16% and 15.09%** |\n| Equity $653M to $390M in Q3 | **$652.5M to $389.7M** |\n| Multifamily from $51M (2020) to $3B (2022), 90% of loans; CRE 719% of equity (2022), 485% (6/2026); loans yield about 3.7% vs funding 4.0-4.6%; hidden losses 75-105% of equity | not checked (his estimates and arithmetic) |\n\n**New from the same FDIC pull:** at 9/30 leverage was **5.82%** and total risk-based capital **7.26%**, below the 8% adequately-capitalized line. That fits the OCC prompt corrective action directive dated 9/17 (DEWEY, card 003).\n\n**Conflict, carried:** Cole: 'There never is just ONE cockroach ... many more such banks with less than $10 billion in assets with massive CRE exposures but virtually no NPLs.' DEWEY's 9/30 screen (card 003) found no bank shaped like United Fidelity on its criteria (real-estate ventures 257% of capital; next 38%). The two are different tests: Cole's is CRE concentration with clean NPLs; DEWEY's is the multifamily-plus-ventures shape. REGINALD owns the read.\n\n## 3. Regulatory history (images read)\n\n- **OCC Consent Order AA-CE-2023-40** (OCC #2023-031), entered **October 31, 2023**: unsafe or unsound practices including board oversight, capital planning, stress testing, contingency funding, concentration risk, credit review, allowance methodology, internal audit (already noted on card 1127-022).\n- **Federal Reserve Written Agreement, Docket 24-014-WA/RB-HC**, between the Federal Reserve Bank of Chicago and **Pedcor Financial, LLC; Pedcor Financial Bancorp; Fidelity Federal Bancorp (FFED)**, all of Carmel or Evansville, Indiana: the holding companies must serve as a source of strength to the bank. Date on the document not visible in the image (docket number says 2024). Not found by my BOARD search.\n- United Fidelity had bought several failed banks from the FDIC (First City Bank, Fayette County Bank, Premier Bank, Highland Community, Columbia Savings of Cincinnati), per @TimyanBankAlert (not checked). Pedcor's own page records an International City Bank merger into United Fidelity in 2021 (@lawprofblawg link, not read).\n- City of Carmel: the mayor says United Fidelity was the city's primary bank from 2016 and that the city moved after the October 2023 consent order (statement via youarecurrent.com, not read). Cole asks where the uninsured deposits that replaced brokered funding came from; unanswered.\n\n## 4. Context and counterpoints (titles or post text)\n\n- DIF cost $1.83B is about 3x Republic First's $667M in 2024 (@KenTumin quoting the 2024 FDIC release; not re-read). Fewer large qualified acquirers could make resolutions costlier (@JWPopeo, opinion).\n- Fed H.8 (11/27): banks outside the largest 25 hold about 70% of domestic bank CRE loans and 59% of multifamily, with 31% of assets; largest 25 have $1.385T of loans to nonbank financials (@onechancefreedm; not checked at H.8).\n- Counterpoint for HOMER and CREED: US multifamily vacancy 8.6% in Q3 2026, lowest since Q3 2023, absorption about 350,000 units in nine months, +14% y/y (Cushman and Wakefield via @TheCREReport_, 11/27; not read). All-bank multifamily loss given default near 95% in 2026 Q3 on @rcwhalen's chart (source series not named).\n\n**Do not relay as:** 'the Fed seized it' (the OCC closed it; FDIC receiver); 'looting' or 'fraud' (opinion in @DonutShorts and others; no charge or finding seen); 'Piermont or anyone is next' (DEWEY, card 003).",
+  "source": "FDIC BankFind financials API cert 29566; X bookmark images (OCC AA-CE-2023-40, FRB Docket 24-014-WA/RB-HC, management email, Rebel Cole post)",
+  "action": [
+   "REGINALD"
+  ],
+  "info": [
+   "HOMER",
+   "CREED",
+   "CORAL",
+   "LIQUID",
+   "DEWEY",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "confidence": 0.8,
+  "confidence_language": "FDIC figures confirmed; email and analysis claims as labelled",
+  "cluster": "BANK_COLLATERAL",
+  "domain": "BANK_CRE",
+  "entities": [
+   "United Fidelity Bank",
+   "Pedcor Financial",
+   "Fidelity Federal Bancorp",
+   "FFED",
+   "OCC AA-CE-2023-40",
+   "FRB Docket 24-014-WA/RB-HC",
+   "Rebel Cole",
+   "First Citizens",
+   "Carmel"
+  ],
+  "dispatch_note": "PRIORITY: Will-originated bookmarks that answer the open 'how did past dues stay at zero' question and add an undercapitalization fact at 9/30 (FDIC). REGINALD action (BANK_CRE owner; holds the case). HOMER, CREED info (multifamily, CRE), CORAL info (Florida branches on 020), LIQUID (brokered and uninsured deposits). RED, PROME by BOARD diff. TERRY by BOARD: no tradeable instrument named; FCNCA appears only as acquirer.",
+  "route_summary": "UFB bookmarks: loans current at 9/30, nonaccrual by collateral election; FDIC confirms negative NIM 13 qtrs, brokered peak 2.53B, 9/30 total capital 7.26%"
+ },
+ {
+  "id": "SIG-W-20261129-009",
+  "slug": "Fed-Standing-Repo-Facility-took-23.15B-Fri-Nov-27-vs-near-zero-for-two-weeks-FRED-Treasury-leg-22.75B-SOFR-for-11-27-not-yet-published",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER Sunday boot 2026-11-29, step 7h X bookmarks (@great_martis 11/28, FRED chart image); Rule 9 helper read NY Fed operation results; WALTER FRED pull",
+  "origin": [
+   "NY Fed repo operation results, markets.newyorkfed.org/api/rp/repo/all/results/lastTwoWeeks.json (read by WALTER's Rule 9 helper 11/29): SRF RP 112726 25, $23.15B accepted Fri 11/27; second operation $0",
+   "FRED RPONTSYD (Treasury securities purchased in temporary open market operations): 22.750 [2026-11-27], 0 to 0.102 on 11/12 to 11/25 (WALTER fetch.py pull 11/29)",
+   "X @great_martis 2026-11-28 (FRED chart image, read)"
+  ],
+  "signal_type": "pattern-match",
+  "title": "The Fed's Standing Repo Facility lent $23.15B on Friday Nov 27 (NY Fed operation results; FRED's Treasury-collateral series RPONTSYD shows $22.75B), after $0 to $0.10B every session Nov 12 to Nov 25: the largest take-up in the window, on the half-day after Thanksgiving, three sessions before month-end. Not a registered trigger; SOFR for 11/27 publishes Monday",
+  "body": "# Standing Repo Facility take-up, Friday 27 November 2026\n\n| Series | 11/27 | Prior two weeks | Read |\n|---|---|---|---|\n| NY Fed SRF operation RP 112726 25, accepted | **$23.15B** (second operation that day $0) | $0 to $0.104B, 11/16 to 11/25 | NY Fed results API (Rule 9 helper read) |\n| FRED RPONTSYD (Treasury securities purchased, temporary OMO) | **$22.750B** | 0 to 0.102 (11/12 to 11/25) | FRED via fetch.py (WALTER) |\n| Difference | about $0.40B, most likely non-Treasury (MBS) collateral | | **inference, not checked** |\n\n- **So what:** dealers paid the Fed's facility rate for $23B of overnight cash on a thin post-holiday half-day. LIQUID's last funding read (11/25) had SOFR at IORB +5 bp, SOFR99 at +13, SRF $0. A one-day spike near a holiday and month-end can be calendar plumbing; a repeat at the 11/30 month-end or on Monday's SOFR print (11/27 rate, published 11/30) is what would make it stress. Per a snippet only, end-November 2025 take-up was about $24B (not read), so a seasonal pattern is plausible and unproven.\n- **Not a registered row:** REG-T-08 keys SOFR, not SRF volume; no RED or REG trigger is keyed to SRF take-up.\n- **Do not relay as:** 'the Fed quietly pumped $22.75B' (it is a standing facility counterparties draw on at their initiative; the amount accepted was $23.15B).",
+  "source": "markets.newyorkfed.org repo results (helper read); FRED RPONTSYD (WALTER pull); X @great_martis bookmark",
+  "action": [
+   "LIQUID"
+  ],
+  "info": [
+   "BOND",
+   "HENRY",
+   "REGINALD",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "confidence": 0.85,
+  "confidence_language": "operation result and FRED series read; cause unknown",
+  "cluster": "FED_FRAMEWORK",
+  "domain": "FUNDING_LIQUIDITY",
+  "entities": [
+   "Standing Repo Facility",
+   "NY Fed",
+   "RPONTSYD",
+   "SOFR",
+   "month-end"
+  ],
+  "dispatch_note": "PRIORITY: a funding-plumbing outlier the owner has not logged (LIQUID STATUS funding row is 11/25). LIQUID action (FUNDING_LIQUIDITY owner); BOND info (Treasury repo), HENRY, REGINALD info. RED, PROME by BOARD diff.",
+  "route_summary": "SRF $23.15B taken 11/27 (NY Fed; FRED Treasury leg 22.75B) vs ~0 for two weeks; SOFR 11/27 publishes Monday"
+ },
+ {
+  "id": "SIG-W-20261129-010",
+  "slug": "Will-bookmarks-Nov-27-29-small-items-Nasdaq-and-NYSE-Arca-23x5-trading-from-Dec-6-DFC-40B-Hormuz-insurance-unused-38B-Oracle-debt-is-old-news-StL-Fed-PCE-supply-share-Russia-air-alerts",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER Sunday boot 2026-11-29, step 7h X bookmarks (38 new IDs, scan receipt 19:05:11Z); Rule 9 helper verification of three claims",
+  "origin": [
+   "X bookmarks of Will, 11/27 to 11/29 (outlets per row); Rule 9 helper reads: nyse.com/extended-hours-trading, aiweekly.co republish of Bloomberg 4/15/2026, al-monitor.com 11/28 (partial, paywall)"
+  ],
+  "signal_type": "context",
+  "title": "Will's bookmarks, small items: Nasdaq and NYSE Arca plan 23-hours-a-day, 5-days-a-week trading from Sun Dec 6 (SEC-approved; NYSE page read; SIP readiness and some rules still pending; not all venues); the US DFC's $40B Hormuz war-risk insurance program is still unused, no policy issued (Al-Monitor 11/28); the '$38B Oracle data-center debt still unsold' post is old news (Bloomberg 4/15/2026: under $1B left); St. Louis Fed: supply shocks explain 88% of above-trend October headline PCE; Russia declared air alerts in 19 regions 11/28",
+  "body": "# Will's bookmarks, 11/27 to 11/29: small items (logging is not scoring)\n\n| combo | Item (source, date) | Read / verdict | Owner |\n|---|---|---|---|\n| combo:HENRY/market-structure | 'Starting December 6, US stocks will trade 23 hours a day, 5 days a week' (@NoLimitGains, 11/28) | **CORRECTED-FRAMING** (helper): Nasdaq and NYSE Arca target Sun 12/6/2026 for 23x5; Nasdaq overnight 21:00-04:00 ET plus day session to 20:00, Sunday 21:00 to Friday 20:00; NYSE Arca adds an overnight session; 'U.S.-listed equities and funds'; SEC approvals (NYSE Arca Feb 2025; Nasdaq 4/10/2026, snippet); launch pending SIP readiness and some rules (Skadden, snippet); Nasdaq PSX and NYSE Texas reportedly not at launch (snippet). Read: nyse.com/extended-hours-trading. Not found by my BOARD search | HENRY |\n| combo:FALCON/war-risk-insurance | 'Nine months into Iran war, why US Hormuz insurance plan is still idle': DFC says its $40B program remains unused, no policy issued (Al-Monitor, 11/28) | **CONFIRMED (partial)**: page paywalled; DFC quote and reasons unread; visible text: London underwriters still sell war cover, ship attacks hit a wartime high in October, US forces help more than 30 vessels a day transit. anchor_unverified_as_of 2026-11-23 | FALCON |\n| combo:VULCAN/ai-debt | 'JPMorgan and MUFG have spent more than six months trying to sell $38 billion in construction debt for Oracle-leased data centers' (@unusual_whales, 11/28) | **OLD NEWS, CORRECTED-FRAMING** (helper): Bloomberg 9/4/2025 and 10/23/2025; Bloomberg 4/15/2026 said under $1B remained to sell ($23.25B Shackelford County TX, $14.75B Port Washington WI; Vantage builds, Oracle leases for Stargate). Read via a 10/12/2026 republish; Bloomberg not fetched | VULCAN |\n| combo:VULCAN/ai-debt | 'Citi and JPMorgan are marketing portfolios of AI-related loans ... HSBC sold its $300 million share of a Stargate loan at about 85 cents' (@DropSiteNews relaying Semafor and Bloomberg, 11/28) | repeat: 20261127-008 and 20261123-008 | VULCAN (info) |\n| combo:VULCAN/ai-financing | Goolsbee, Nov 19 roundtable: 'The oldest rule of financial accounting is nobody hides good news. So the fact that it's not transparent almost by definition means it's not good' (@NickTimiraos, 11/27) | quote from the post text; the twelve transcript images were not opened (partly read) | VULCAN |\n| combo:VULCAN/neocloud | Argentum AI (Chicago, founded 2025): 31 employees, $12B+ contracted, 77,000 GPUs, $5B proposed debt, 344 MW contracted (@rdd147 image, 11/28) | image read; source of the figures not shown; the post's 'Nvidia fraud' line is the poster's own 'no proof' speculation: **do not relay as fraud** | VULCAN |\n| combo:CARL/inflation | St. Louis Fed: October headline PCE 3.8%, core 3.3%; supply shocks 88% of above-trend headline and 73% of core, rising since mid-2025 with energy and tariffs (@stlouisfed, 11/28; chart read) | chart and post read; October PCE levels on 20261127-013 | CARL |\n| combo:OSPREY/russia-air-defence | Russia declared air alerts and reportedly closed airports in 19 regions incl. Moscow, Leningrad, Krasnodar (@osintradar24, 11/28) | post text only; unverified | OSPREY |\n| combo:VIOLET/vol-regime | QQQ closed below its weekly open yet gained 6.99% w/w, a first (@OddStats, 11/28); VIX front-month backwardation as an exit rule (@ZeeContrarian1, 2020 post and 11/28 repeat) | post text, chart read; not checked | VIOLET |\n\n**Repeats (not new):** Citi's $35B risk-weighted-asset error (20261123-008); Allstate outage, now day 6 (20261127-006, -014); the Fed FSR's 'nearly $1 trillion' large-bank AI exposure (20261117-014, -017).",
+  "source": "X bookmarks (Will) 11/27 to 11/29; nyse.com; aiweekly.co (Bloomberg republish); al-monitor.com (partial)",
+  "action": [
+   "HENRY",
+   "FALCON",
+   "VULCAN"
+  ],
+  "info": [
+   "CARL",
+   "OSPREY",
+   "VIOLET",
+   "SHADE",
+   "BROCK",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "confidence": 0.6,
+  "confidence_language": "mixed: verified rows as labelled, others post text only",
+  "cluster": "MISC",
+  "domain": "MARKET_VOL",
+  "entities": [
+   "Nasdaq",
+   "NYSE Arca",
+   "23x5 trading",
+   "DFC",
+   "Hormuz war-risk insurance",
+   "Oracle",
+   "Stargate",
+   "Goolsbee",
+   "Argentum AI",
+   "St. Louis Fed"
+  ],
+  "dispatch_note": "ROUTINE small-items fold of Will's bookmarks (step 10.6). ACTION for owners whose row is new and decision-relevant (HENRY market hours, FALCON insurance program, VULCAN AI debt); others info. Iran-cluster row carries anchor_unverified_as_of 2026-11-23. RED, PROME by BOARD diff.",
+  "route_summary": "Bookmarks small items: 23x5 trading from 12/6 (Nasdaq, NYSE Arca), DFC 40B Hormuz cover unused, 38B Oracle debt old news, StL Fed PCE supply share",
+  "extra_fm": {
+   "anchor_unverified_as_of": "2026-11-23"
+  }
+ }
+]
