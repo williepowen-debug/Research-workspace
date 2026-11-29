@@ -1,23 +1,12 @@
 # FLG STATUS
 
-**Last Updated:** 2026-11-25 Wednesday — **aged-inbox drain (PROME prome-77): $8.5B geography corrected to the NYC $8.1B; 44 stale KB rows dispositioned; OCC flood-act penalty and FDIC Q3 QBP placed. Nothing graded moved.** Prior: 11/16 inbox drain (who is paying to extend; read cap) · 11/11 catch-up wake (Q3 Call Report re-pulled, no amendment; hiking-Fed read; WQ-477 dropped) · 11/07 Q3 10-Q read (FLG-02, FLG-03 HIT) · 11/02 freshness audit · 11/01 Q3 Call Report ingested · 10/28 owner catch-up (Q3 call, filings, FFIEC Q1/Q2 pull; block rotated 11/01, crc32 `922ec28a`) · 10/23 Q3 print graded · 10/22 fix pass + 8-K sweep · 10/01 T-08 fire · 08/28 first live session.
+**Last Updated:** 2026-11-28 Saturday — **United Fidelity leg 6 (PROME prome-80, WQ-759 A): no Flagstar tie to the Pedcor or Birge & Held sponsors found; the reserve claim is the one read-across. Nothing graded moved; the 11/25 rent-freeze ruling (titles) sits unprocessed in the inbox.** Prior: 11/25 aged-inbox drain ($8.5B geography corrected; 44 stale KB rows; OCC penalty and FDIC Q3 QBP placed) · Prior: 11/16 inbox drain (who is paying to extend; read cap) · 11/11 catch-up wake (Q3 Call Report re-pulled, no amendment; hiking-Fed read; WQ-477 dropped) · 11/07 Q3 10-Q read (FLG-02, FLG-03 HIT) · 11/02 freshness audit · 11/01 Q3 Call Report ingested · 10/28 owner catch-up (Q3 call, filings, FFIEC Q1/Q2 pull; block rotated 11/01, crc32 `922ec28a`) · 10/23 Q3 print graded · 10/22 fix pass + 8-K sweep · 10/01 T-08 fire · 08/28 first live session.
 
 ✅ **FIRST-LIVE-SESSION BANNER STRUCK.** The build banner said every figure here was MIRROR-grade — extracted from REGINALD, never pulled by FLG. **That is no longer true.** FLG pulled its own EDGAR primary this session (10-Q Q2-2026, Flagstar Bank N.A., acc `0000910073-26-000068`, filed 2026-08-06) and re-verified the load-bearing figures first-hand. `CLAUDE.md § FIRST LIVE SESSION` is **SPENT 2026-08-28**. ✅ **The one residual is CLOSED 2026-10-28:** FLG pulled the FFIEC CDR Call Report facsimiles itself; the 2026Q1 and 2026Q2 MI3 rows match to the dollar and SR 07-1 reproduces at **327.52%** (KB-FLG-098). The ten earlier MI3 rows stay MIRROR — `MI3_FLG.tsv` marks this per row.
 
 **Class:** Market domain — print-driven single-name specialist · **Level:** L3 (DAEDALUS bank review 10/22: "L3/M — holds") · **Thesis:** `THESIS.md` **v1.0.6 — THESIS OF RECORD** (v1.0 authored 8/28; Q3 10-Q fold-in 11/07; geography wording 11/25)
 
 ---
-
-## 🟡 SESSION 2026-11-16 — inbox drain, who is paying to extend, read cap (PROME prome-6f, on Will's 13:45 ET word)
-
-**No threshold, kill condition, prediction, trigger date or thesis direction moved. No trade.** No pull and no push (GitHub name lookups failing today, PROME's instruction); worked on the local checkout.
-
-| Item | Result | KB |
-|---|---|---|
-| **Inbox (4)** | DEWEY 003R ×3: LOG, one row, no FLG figure moved. FLG's $10–100B band: QoQ trigger OFF (coverage 115.97% → 116.76%); the $1–10B jump is 69.1% one bank (United Fidelity, about $2.14B of multifamily placed on nonaccrual while current, its own text). DAEDALUS WQ-678: Changelist A none; all 7 Changelist B trims applied to `CLAUDE.md`, C36 in part (boot-card retelling struck, the provenance pointer kept) | 119 |
-| **Due rows** | None due: predictions, triggers and quarter-due clean at boot; every DOCKET row naming FLG is RESOLVED or a tombstone except L810 (charter leg, below) and L554 (NEXUS's, due 11/17) | — |
-| **Who is paying to extend** (logging only) | ① Non-accrual book: Flagstar, holding $1,548M unreserved at appraised value, plus about 42% of NALs still performing; clock = the Q2 review each year; capacity total capital $9,804M (9/30) · ② MF modifications: Flagstar, 1.2–1.5 years added term, runs out about H2-2027 to early 2028; 43.9% of the $471M stock already past due · ③ Rent-regulated option resets: the borrower's cash flow, capacity UNKNOWN; $3.0B resets by about 9/30/27 · ④ 2027 fixed maturities $1,581M: payer UNKNOWN · ⑤ Flagstar itself: 2024 rescue equity ($1.05B, Liberty 77); no outside payer now, it is buying back stock | 120–124 |
-| **Read cap** | `workbook/TRIGGERS.tsv` 86% → 66% of budget, 6 segments moved verbatim with crc32 to `archive/TRIGGERS_NOTES_ARCHIVE_2026-11-16.md`; charter 70% → 67% by the WQ-678 trims (DOCKET L810 FLG leg, ✅ accepted by PROME prome-6f 14:10 ET at the diff, no companion split needed); the 11/07 STATUS block rotated (pointer below) | — |
 
 ## 🟡 SESSION 2026-11-25 — aged-inbox drain (PROME prome-77, WQ-206 class; drain only)
 
@@ -32,6 +21,15 @@
 | **Due rows** | None came due while dark: FLG-01 resolves 2027-03-15; next trigger T-12 2026-12-31 | — |
 
 **Price:** $10.68 intraday 11/25 13:38 ET, +2.40% (`fetch.py`); REGINALD's ladder RED (band $11.39), below since 10/7. Packet: `PROME/inbox/2026-11-25_from-FLG_aged-inbox-drain.md`.
+
+## 🟡 SESSION 2026-11-27/28 — boot status, then United Fidelity leg 6 (PROME prome-80, Will's WQ-759 A)
+
+**No threshold, kill condition, prediction, trigger date or thesis direction moved. No trade, no card.** Boot: predictions, triggers and quarter-due clean; corrections check rc 0.
+
+| Item | Result | KB |
+|---|---|---|
+| **Leg 6: United Fidelity read-across** | Direct tie Flagstar to Pedcor or Birge & Held **NOT FOUND** (EDGAR full text, CIK 910073 all years and legacy CIK 1033012, 0 hits). Sponsors, lien stack, collateral and capital do not carry over. Partly carries over: the collateral-covers-it reserve claim, United Fidelity ACL $6.3M against $2,159M non-accrual and about 41% loss on resolution (REGINALD MIRROR) vs Flagstar's $1,548M of non-accrual with no allowance. Unchecked: the sponsors behind Flagstar's $296M of tax-credit partnership investments (FY2025 10-K). Forward, unscored: ~85% no Flagstar effect through the 10-K. Packet `PROME/inbox/2026-11-27_from-FLG_united-fidelity-leg6-read-across.md` (`c416911fcf`, filed by PROME `a64546826d`); no TERRY packet (negative finding) | 129 |
+| **Inbox: 4 items NOT PROCESSED** (Will assigned leg 6 only) | ⚠️ WALTER **SIG-W-20261125-043: the NYC rent freeze was UPHELD 11/25** (12 headlines; ruling text, judge's reasoning and any appeal NOT read). This is T-12's event and is not yet graded; T-12 still reads 2026-12-31. Also SIG-W-20261127-020 and -022 (the failure, covered by leg 6), REGINALD 11/25 Memo 10.a (+67% YTD loans to mortgage credit intermediaries, LOG) | — |
 
 ## 🔴 START HERE — the thesis moved, and the headline number is still not the actionable one
 
@@ -159,8 +157,10 @@ The 87.5%-payoff / 1.6%-cure split was a single observation at v1.0. It is the e
 
 ## SESSION 2026-11-11 (catch-up wake: Q3 Call Report re-pull, rates, WQ-477 dropped) → rotated verbatim to `archive/STATUS_ARCHIVE_2026-11-25.md` (crc32 `03b58157`)
 
+## SESSION 2026-11-16 (inbox drain, who is paying to extend, read cap) → rotated verbatim to `archive/STATUS_ARCHIVE_2026-11-28.md` (crc32 `2b4ee0ca`)
+
 ---
 
 ## BOTTOM LINE
 
-**Nothing this session changes Flagstar's read: the bear case is still a thin specific reserve ($155M, 5.5% of a $2.8B non-accrual book) leaning on a refinance market for NYC rent-regulated loans that the bank does not control.** One wording fix: the rent freeze binds about $8.1B of NYC loans with mostly rent-regulated units, not the $8.5B New York State figure the thesis quoted. The OCC's $112,000 flood-insurance penalty is a small compliance matter from 2022–24, and the industry's multifamily deterioration in the FDIC's Q3 report is mostly one other bank, United Fidelity; neither moves a grade. **Next wake: the rent-freeze ruling marker 12/31 (press or filings only), then the Q4 release around 1/29/27 and the FY2026 10-K around 3/1/27, where the one read that matters is whether Q4 cures stay high.**
+**Flagstar's read is unchanged: the bear case is a thin specific reserve ($155M, 5.5% of a $2.8B non-accrual book) leaning on a refinance market for NYC rent-regulated loans that the bank does not control.** The United Fidelity failure has no direct tie to Flagstar (no shared sponsor found in any Flagstar filing) and a different kind of book, but it tests the same claim Flagstar makes about $1,548M of unreserved non-accrual loans: that the collateral covers them. **The most important unprocessed item is the 11/25 ruling upholding the NYC rent freeze, known from headlines only: grading T-12 on it, and giving TERRY an input, is the next FLG session.** After that: the Q4 release around 1/29/27 and the FY2026 10-K around 3/1/27, where the read is whether Q4 cures stay high.
