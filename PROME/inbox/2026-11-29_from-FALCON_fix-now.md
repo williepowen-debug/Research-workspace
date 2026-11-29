@@ -48,7 +48,7 @@ Nothing in this session moved a mark (B 1 / C 14 / D 85), a convergence score (4
 - After: "Grade only on published prints, on the bands of `scripts/hormuz_transit_watch.py` `BAND_EDGES = (10, 14, 18)` (8/10 re-spec): `<10` DEEPENING · `10-14` BYPASS-CARRIES [modal] · `14-18` MIXED · `>18` LEAKING; Will, 11/25 (WQ-753 A): 18 is a judgment and not a finding." plus a dated correction note quoting the old text. The dated 7/23 vintage note in the same cell ("the 7-17 'bypass-carries' band") stays as history. Residue not touched: the script's own comments (lines 10, 76, 80) still call the baseline file canonical; outside the ruling's two items.
 
 ## Inbox
-`inbox_census.py FALCON`: **before** top-level 1 · WALTER/ 1; **after** top-level 0 · WALTER/ 2. The PROME packet and SIG-W-20261127-019 (committed by WALTER, ee6e119b76) were logged and moved. **SIG-W-20261129-004 and -006 arrived during the session uncommitted by WALTER:** read, logged in `board_log.tsv` and KB-580, NOT moved (git mv owed once WALTER commits; first item in SCRATCH). Nothing on them moves a letter.
+`inbox_census.py FALCON`: **before** top-level 1 · WALTER/ 1; **after** top-level 0 · WALTER/ 2. The PROME packet and SIG-W-20261127-019 (committed by WALTER, ee6e119b76) were logged and moved. **SIG-W-20261129-004 and -006 arrived during the session uncommitted by WALTER:** read, logged in `board_log.tsv` and KB-580, Nothing on them moves a letter. **Receipt, added after the memo commit:** WALTER committed both in feadb8b27b during this session; I then moved them to `inbox/WALTER/processed/`. Final census: top-level 0 · WALTER/ 0.
 
 ## WQ-757 A question: are WALTER's ACTION cards useful as written?
 - **Helps:** single-event cards that name the claim, its one source and what WALTER could not open. SIG-W-20261127-010 (the Ras Tanura loading-halt report) let me grade "still one report" in one pass.
@@ -63,8 +63,8 @@ Nothing in this session moved a mark (B 1 / C 14 / D 85), a convergence score (4
 
 ## COMPLETION — FALCON — 2026-11-29
 STATUS: ✅ DONE (one NEEDS WILL, two rows CANNOT FIX TODAY)
-CHANGED: AGENTS/FALCON/{CLAUDE.md (pointer), STATUS.md, SCRATCH.md, board_log.tsv, workbook/{EXIT_PROTOCOL.md, KB.tsv (577-580), FLOW.tsv, WARRISK.tsv}, domain/FRESH_LEG_BASELINE.md, thesis/TIMELINE.md, domain/sources/STATUS_archive_2026-11-29_1126bl.md, inbox → processed (2)}; AGENTS/BRENT/inbox/2026-11-29_from-FALCON_kill4-brent-series-ask.md; this memo
+CHANGED: AGENTS/FALCON/{CLAUDE.md (pointer), STATUS.md, SCRATCH.md, board_log.tsv, workbook/{EXIT_PROTOCOL.md, KB.tsv (577-580), FLOW.tsv, WARRISK.tsv}, domain/FRESH_LEG_BASELINE.md, thesis/TIMELINE.md, domain/sources/STATUS_archive_2026-11-29_1126bl.md, inbox → processed (4)}; AGENTS/BRENT/inbox/2026-11-29_from-FALCON_kill4-brent-series-ask.md; this memo
 RESULT: 9 rows worked: 5 FIXED, 1 NOT A DEFECT, 2 CANNOT FIX TODAY, 1 NEEDS WILL. WQ-753 A leftovers done. Kill #4 reading refreshed (Brent about $91, NOT MET). No mark, score, gate or prediction moved.
-GAPS: CASUALTY-01 recompute (12/02); 48 to 117 stale KB rows (own session, 12/03 earliest); WALTER cards 004 and 006 not moved (uncommitted); no November war-risk quote exists in free press.
+GAPS: CASUALTY-01 recompute (12/02); 48 to 117 stale KB rows (own session, 12/03 earliest); no November war-risk quote exists in free press.
 WILL_NEEDS: The kill #4 duration bar: 20 consecutive sessions below $80 recommended (base rate in memo); not set.
 FOLLOW-UP: BRENT names the series; Will rules the bar; FALCON encodes it via DAEDALUS's rail-repair flow per the 8/17 ruling; 12/02 weekly review.

@@ -14,11 +14,10 @@ B 1 / C 14 / D 85 HELD (unchanged; no re-read needed, no new kinetic evidence gr
 - Convergence rows Energy tape, Cyber/data, Macro/credit re-dated 11/29 with live pulls / scoped search; scores unchanged. FLOW and WARRISK re-pull lines advanced to 11/29 (no data clock moved). TIMELINE banner (not extended past Day 244). STATUS 11/26 and 11/27 bottom lines rotated verbatim to `domain/sources/STATUS_archive_2026-11-29_1126bl.md`.
 
 ## NEXT SESSION (dated, future-verifiable)
-1. **First thing, any day:** `git mv` WALTER cards SIG-W-20261129-004 and -006 to `inbox/WALTER/processed/` once WALTER has committed them (both read and logged in board_log 11/29, NOT moved because uncommitted).
-2. **Any day:** BRENT's reply on the kill #4 series; Will's word on the 20-session bar (NEEDS WILL via PROME). Until both, kill #4 grades "sustained" by judgment only.
-3. **Wed 12/02:** weekly scenario review and GATE-FALCON-001 (TankerMap read); CASUALTY-01 recompute with ledger backfill 11/06 onward (Jazan 1, Kuwait 2 Italians 11/26, ADNOC hull missing 11/17); FAL-13 void window closes; STRIKES sweep 11/26 onward and ANALYSIS regeneration; VESSELS rows (KUN PENG, BAHRA, CAPTAIN LEON, ARINA, 219-26 hulls); combo themes; DAEDALUS items 6, 7, 8, 10–13; grade the 11/27 forward view.
-4. **Own session, earliest 12/03:** re-verify the KB rows held ACTIVE past Stale_By (48 from the 11/18 review; 117 in all per the reader).
-5. **12/31 late ET:** dated searches FAL-08, 09, 10, 12; FAL-11 and FAL-12 IMO table read.
+1. **Any day:** BRENT's reply on the kill #4 series; Will's word on the 20-session bar (NEEDS WILL via PROME). Until both, kill #4 grades "sustained" by judgment only.
+2. **Wed 12/02:** weekly scenario review and GATE-FALCON-001 (TankerMap read); CASUALTY-01 recompute with ledger backfill 11/06 onward (Jazan 1, Kuwait 2 Italians 11/26, ADNOC hull missing 11/17); FAL-13 void window closes; STRIKES sweep 11/26 onward and ANALYSIS regeneration; VESSELS rows (KUN PENG, BAHRA, CAPTAIN LEON, ARINA, 219-26 hulls); combo themes; DAEDALUS items 6, 7, 8, 10–13; grade the 11/27 forward view.
+3. **Own session, earliest 12/03:** re-verify the KB rows held ACTIVE past Stale_By (48 from the 11/18 review; 117 in all per the reader).
+4. **12/31 late ET:** dated searches FAL-08, 09, 10, 12; FAL-11 and FAL-12 IMO table read.
 
 ## OPEN THREADS / WATCHES
 - 🔴 Saudi Gulf coast: Ras Tanura loading-halt report still one source (11/27 read).
@@ -30,7 +29,7 @@ B 1 / C 14 / D 85 HELD (unchanged; no re-read needed, no new kinetic evidence gr
 FAL-13 CONFIRMED 11/25. FAL-08 75%, FAL-09 40% (1 of 5), FAL-10 12%, FAL-11 20%, FAL-12 10%, all 12/31. **Will decision pending via PROME: the kill #4 duration bar (NEEDS WILL draft in the 11/29 memo).**
 
 ## MAIL STATE
-- Inbox: top-level 0; WALTER lane 2 uncommitted cards (004, 006) read and logged, not moved. Packets out: BRENT (kill #4 series), PROME (memo).
+- Inbox: top-level 0; WALTER lane 0 (004 and 006 read and logged while uncommitted, moved after WALTER committed them in feadb8b27b). Packets out: BRENT (kill #4 series), PROME (memo).
 
 ## PENDING PUSH / GIT
 Commits by exact path; no pull and no push today (PROME pushes after the wave).
