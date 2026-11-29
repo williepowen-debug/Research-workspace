@@ -335,11 +335,13 @@ def main():
             return 2
 
     registry = rows(THRESHOLDS, "CREED-T")
-    # T-03: level leg SUSPENDED 2026-08-27 (Will-ruled). Grades on legs (b)+(c) BY HAND until a
-    # level is set at n=12. It must not present as a numeric bar in the meantime.
-    LEVEL_SUSPENDED = {"CREED-T-03": "LEVEL LEG SUSPENDED 2026-08-27 (Will-ruled) -- basis re-declared to the "
-                       "QBP nonfarm-nonresidential COMBINED cell; NO replacement level set (n=4 too thin, trap #4). "
-                       "Grades on legs (b) direction + (c) reserve-coverage BY HAND. Level revisit at n=12, header (D)."}
+    # T-03: RE-POINTED 2026-11-29 (WQ-762 A, Will-ruled) to the FDIC charts-workbook non-owner >$250B
+    # series, > 3.40 AND rising AND coverage falling. Its pointer VX-CREED-4.01 still carries the QBP
+    # COMBINED cell (a different series), so a numeric pass would compare the wrong basis: it stays
+    # unscannable and is graded BY HAND. (8/27-11/29 it sat here as a suspended level leg.)
+    LEVEL_SUSPENDED = {"CREED-T-03": "RE-POINTED 2026-11-29 (WQ-762 A, Will-ruled): > 3.40 on the FDIC charts-workbook "
+                       "non-owner >$250B series AND rising AND coverage falling. VX-CREED-4.01 carries the QBP COMBINED "
+                       "cell, not that series, so no numeric pass. Grade BY HAND at the QBP (next ~late Feb 2027)."}
     vectors = load_vectors()
     fired = load_fired()
 
