@@ -1,44 +1,38 @@
 # ORACLE — SCRATCH (canonical session handoff)
 
-**Last updated:** 2026-11-26 (Thu, Thanksgiving) 16:2x ET · **Box:** laptop `WilliePOwen`, Kalshi UNSIGNED (`status` rc=3; signed lane is desktop-only) · Session: Claude Code, Opus 5.5, oracle-47, booted 11:15 ET. Work came from Will's status ask, then PROME prome-80's Thanksgiving tasking (11:39 and 11:52 ET), then Will's own asks ("keep going on the overdue tasks" 12:42 ET; "lets work on whats still open" 15:39 ET; "lets close out" 16:20 ET). Prior live session: 11/18.
+**Last updated:** 2026-11-29 (Sun) 13:4x ET · **Box:** desktop `DESKTOP-BC6EF81`, Kalshi SIGNED (`status` rc=0) · Session: Claude Code, Opus 5.5, spawned by PROME prome-9b for one bounded fix-now session (brief `PROME/reports/2026-11-29_fix-now-waves/BRIEF.md`; Will 13:29 ET "go"). Prior live session: 11/26.
 
-## CHANGES SINCE 11/18
+## CHANGES SINCE 11/26
 
-- The routine ran every weekday except **11/24**. That day the laptop was awake, and all five slots failed on `Could not resolve host: github.com`, inside PROME's recorded outage of 11/23–11/24. It was not sleep.
-- **Fed:** December is near-settled (Kalshi above-4.00 96, PM +25 93.5). January 2027 is near even odds for a second hike (PM 53.5, Kalshi 57).
-- **Iran:** the pause by 11/30 went 42 → 72 with no acknowledged US strike since Qeshm 11/17, while the Gulf war widened. The oil tail is gone: WTI $110 Nov 0.7, spread +96.6.
-- **Nvidia:** the board reinstated Huang as CEO on 11/23 (8-K), and the successor markets resolved. The AI-downturn market whipsawed 8 → 40 → 70 → 12 → 35 → 16 on a book that thinned about 8×.
-- **October CPI:** the market resolved 3.7% on 11/20, on its fallback rule.
+- **A US bank failed 11/27:** United Fidelity Bank, fsb, Evansville IN (FDIC list; 9/30/26 assets $5.92B). The any-bank 12/31 market resolved YES 11/28 02:23Z after a last read of 49 (thin). Relist (11/28): by 12/31 30.0, by 1/31/27 42.0, $1.3K book.
+- **Fed:** 11/27 read +25 94.5, Alert held. Kalshi 94 above 4.00. Futures +24.7bp.
+- **Iran:** pause by 11/30 76.5 (11/27) to 87.5 (11/29), mostly the rule clock; VX-ORC-07 Alert on the CLOB pair +12.0.
+- **Oil:** WTI $110 Nov 0.4; Kalshi Brent 11/30 rungs fell to 3 / 2 (11/29). OPEC+ met 11/29 (BRENT graded it, a1bb550433).
 
-## WHAT I DID (11/26), commits in order
+## WHAT I DID (11/29)
 
-- a89c2f5efe: inbox 9/9 drained; routine backlog 11/13–11/25 graded late (VX-ORC-04 none, -06 Watch touched, -07 🔴 Critical on AI −21.4, -12 Alert held); KB-ORC-143 to 151; `workbook/F1_BRIER.tsv` (bank-failure Brier 0.217, n=5, every miss under-priced a failure); STATUS full rewrite; NEH full-rules PDF read. d802836255: PROME return packet.
-- 120954ff5e: `tools/routine_check.py` now prints band touches and 48h pairs since the last grade (read-only). Owner-TESTED: it reproduced the hand grade and found one Alert pair the hand grade missed (by-11/8 pause −14.0). 7e08f07b72: review ask to DAEDALUS, which is PENDING.
-- d83eceed11 + 9e5d3bafb5, 82f4a16289, 5e239f219b, 09f68a333a, a9141a33e5:
-  - Rolls: senior meeting → 12/31 market; pause 12/31 leg; Hormuz normal 1/31/27 and 6/30/27; Hormuz weekly → week of 11/23.
-  - January FOMC pinned on both venues (KB-ORC-152).
-  - Coverage sweep (KB-ORC-153), with nominations to HAWK, BRENT and VULCAN; INFO packets to BROCK and HENRY.
-- 2c3b0320e6: TRADE.md regenerated (TRADE_MARKS 624 rows); KB-ORC-155 (Nvidia successor resolution), KB-ORC-156 (integrity review); blockade-end 12/31 pinned. 5ed8ac8115, 6cc2f16f07: late Iran pause routing (+30pp) to HAWK and BRENT.
-- fee215bc2a: WQ-295 WATCH_FOR check closed with no proposal (KB-ORC-157); KB-ORC-086 back-sweep clean (158).
-- 49d9dcfbe9, 6e317279f9, f46b13a523: November CPI rungs T3.6 and T3.7 pinned (KB-ORC-159); December oil-leg status recorded (KB-ORC-160, Kalshi $115 settle-max pinned as context); Russian diesel nomination actually sent (KB-ORC-161, correcting the unsent 11/04 note).
-- Closeout commit: HISTORY.tsv refreshed, this file, NEXUS_BRIEF.
+- Graded the 11/27 routine read (VX-ORC-04 none 0.75; -06 no band 18.35; -07 Critical stepped to Alert, then Alert on the Iran pause CLOB pair; -12 Alert HELD 94.5) and refreshed VX-ORC-01/02/03/05/09 from it (they were 24 days old).
+- Bank-failure resolution: watchlist retire record + relist pinned; F-1 row (n=6, mean 0.224); KB-ORC-162.
+- Inbox 8/8 drained: BRENT (Russian diesel 3/31/27 leg pinned as context), HAWK/OSPREY/VULCAN (do-not-pin, recorded), PROME WQ-735 (prices-history works under `research-bot/1.0`; line rewritten), WALTER 007 (BoJ odds, KB-ORC-164) and 019 (CoreWeave odds, KB-ORC-165), PROME reader-sweep list (5 rows dispositioned in the memo).
+- TERRY packet (no investment implication on either finding). STATUS targeted update; NEXUS_BRIEF refreshed. Commits: see the PROME memo.
 
 ## NEXT SESSION (dated, priority-flagged)
 
-- **🔴 Every boot:** `tools/routine_check.py` now prints a BAND-SCAN section. Grade each touch on its VX row, route it per the signal table, then bump the row's Updated.
-- **🔴 Mon 11/30 – Tue 12/1:** the November $110 leg, Hormuz normal by 11/30, the pause by 11/30 (the run completes about 12/1 if no US strike) and Kalshi Brent month-end all resolve. Retire them with resolution records.
-  - **Re-search December WTI $110.** It is absent, breaking the pattern of listing on the 25th.
-  - If it is still absent, VX-ORC-04 goes UNKNOWN and the spread series ends. A substitute leg is Will's call: proposal to PROME (KB-ORC-160).
+- **🔴 Every boot:** `tools/routine_check.py` BAND-SCAN. Grade each touch on its VX row, route it, bump Updated.
+- **🔴 Mon 11/30 – Tue 12/1:** retire with resolution records the November $110 leg, Hormuz normal by 11/30, the pause by 11/30, the Hormuz weekly, the November yield ladders and Kalshi Brent month-end.
+  - **Re-search December WTI $110** (absent through 11/29). If still absent at the 12/1 session, VX-ORC-04 goes UNKNOWN and the spread series ends; a substitute leg is Will's call (proposal to PROME, KB-ORC-160).
   - Also re-search December yield ladders, Hormuz December legs and Kalshi Brent December.
-- **🟠 Replies owed TO ORACLE (no reply = not pinned):** HAWK (Israel–Iran ceasefire, Iran leadership change); BRENT (crude all-time-high pair; Russian diesel); OSPREY (Russian diesel); VULCAN (Anthropic bankruptcy). DAEDALUS: routine_check review.
-- **🟠 Thu 12/3:** coverage sweep due. **12/04:** November U3. **12/09:** FOMC; VX-ORC-12 retires either way. **12/10:** November CPI, scored against the Kalshi mode 3.7 (combo:print-miss-direction).
-- **🟡 Combination reviews:** 11/30 strike-vs-oil, diplomacy-drift, ai-unwind-read · 12/10 bank-book-depth, venue-legal-risk, polymarket-integrity (candidate to close) · 12/11 print-miss-direction.
-- **🟡 12/15:** Kalshi gap-fill quarterly re-check (WQ-305). Open bank-failure instance: add its F-1 row at resolution.
-- **🟡 Still unowned:** WQ-599 daily-grading owner. The same-day routine-grading variant is OFF: it changes WQ-527 C and sits in PROME's ideas list for Will.
+- **🟠 Mon 11/30 routine read:** VX-ORC-12 (Alert held; de-alert needs 2 consecutive reads < 50.0).
+- **🟠 Thu 12/3:** coverage sweep due. **12/04:** November U3. **12/09:** FOMC; VX-ORC-12 retires either way. **12/10:** November CPI vs the Kalshi mode 3.7.
+- **🟡 Combination reviews:** 11/30 strike-vs-oil, diplomacy-drift, ai-unwind-read · 12/10 bank-book-depth, venue-legal-risk, polymarket-integrity · 12/11 print-miss-direction.
+- **🟡 12/15:** Kalshi gap-fill quarterly re-check (WQ-305). Bank-failure relist: add its F-1 row at resolution.
+- **🟡 Replies still owed TO ORACLE:** DAEDALUS (routine_check review). BRENT's crude all-time-high pair: answered DO NOT PIN (11/26).
+- **🟡 Still unowned:** WQ-599 daily-grading owner (open by Will's C ruling, 11/06). Cost seen again: the 11/27 read was graded two days late.
 
 ## CARRY-FORWARD
 
-- **Push state:** before this closeout, every 11/26 commit above was already on origin/master (fetched 16:1x ET: 0 ahead, 0 behind). The closeout commit goes by `scripts/safe-push.sh`.
+- **Push state:** 11/29 commits are LOCAL ONLY by PROME's brief (no pull, no push today; PROME pushes after the wave). Hashes are in the PROME memo `PROME/inbox/2026-11-29_from-ORACLE_fix-now.md`.
+- **Kalshi lane is per box:** desktop `DESKTOP-BC6EF81` SIGNED (rc=0, 11/29); laptop UNSIGNED.
 - **Combination themes (`combo:` in KB Notes):** strike-vs-oil · diplomacy-drift · polymarket-integrity · bank-book-depth · ai-unwind-read · print-miss-direction · venue-legal-risk.
 - **Fed futures method:**
   - December average = 100 − ZQZ26; post-meeting rate = (31 × average − 9 × EFFR) / 22.
@@ -58,7 +52,7 @@
   - Hormuz legs resolve on the IMF PortWatch PRINT (KB-ORC-079). Recession venues use different definitions (KB-ORC-099).
   - NEH: strikes don't count, only a land offensive (KB-ORC-150).
   - Three published σ remain retracted (KB-ORC-064). CME is unreachable: do NOT re-attempt; use Yahoo plus NY Fed EFFR.
-  - Polymarket trades: `data-api.polymarket.com/v2/trades?condition=<conditionId>&limit=500`. `prices-history`: `curl -A "Mozilla/5.0"` with startTs/endTs.
+  - Polymarket trades: `data-api.polymarket.com/v2/trades?condition=<conditionId>&limit=500`. `prices-history`: `curl -A "research-bot/1.0"` with startTs/endTs (honest name tested 2026-11-29: HTTP 200, 73 hourly points on the December +25 leg; WQ-735 switch, PROME packet 11/26).
   - Never `pull --log --force` to log new pins (new 11/26 pins log at the next routine pull). Kalshi `pull` has no double-log guard.
   - **Never type a clock stamp from narrative.** This session wrote stamps 10 to 20 minutes ahead four times, all caught before commit. Run `date` in the same command.
   - **A "nominated"/"sent" note is not a packet:** git-log the recipient's inbox (the 11/04 Russian diesel item, KB-ORC-161).

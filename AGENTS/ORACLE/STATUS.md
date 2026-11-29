@@ -1,7 +1,7 @@
 # ORACLE STATUS
 
 **Live dashboard: prediction-market probabilities, divergences, alerts.**
-**FULL REWRITE 2026-11-26 (Thu, Thanksgiving) 11:5x ET** — laptop `WilliePOwen`, Kalshi UNSIGNED public read, live session on PROME's prome-80 wake. Every figure below is the **2026-11-26T16:40Z** pull unless dated otherwise. US exchanges are shut today, so this is a CONTEXT pull (the 15:15Z routine row is also holiday context, not a gate read). Next gate read: Fri 11/27, routine 10:15 ET. Routine reads 11/13 to 11/25 were graded LATE this session (VX-ORC-04, -06, -07, -12); 11/24 was not read (network outage; laptop awake). **Closeout 2026-11-26 16:2x ET:** later 11/26 reads (January FOMC 17:4xZ, November CPI and oil max 20:4xZ) are in KB-ORC-152 to 161; this dashboard's tables stay the 16:40Z pull.
+**UPDATED 2026-11-29 (Sun) 13:3x ET, desktop `DESKTOP-BC6EF81`, Kalshi SIGNED, fix-now session (PROME prome-9b brief, Will 13:29 ET):** the 11/27 routine read (15:15Z = 10:15 ET, half-day session) is graded (VX-ORC-12 Alert HELD at 94.5; KB-ORC-163); the any-bank failure market resolved YES on United Fidelity Bank (11/27; KB-ORC-162); a Sunday context pull ran 18:33Z (KB-ORC-164 to 166). Alerts 1, 3 and 6 carry those; the tables below stay the 11/26 pull except the rows marked 11/29. **FULL REWRITE 2026-11-26 (Thu, Thanksgiving) 11:5x ET** — laptop `WilliePOwen`, Kalshi UNSIGNED public read, live session on PROME's prome-80 wake. Every figure below is the **2026-11-26T16:40Z** pull unless dated otherwise. US exchanges are shut today, so this is a CONTEXT pull (the 15:15Z routine row is also holiday context, not a gate read). Next gate read: Fri 11/27, routine 10:15 ET. Routine reads 11/13 to 11/25 were graded LATE this session (VX-ORC-04, -06, -07, -12); 11/24 was not read (network outage; laptop awake). **Closeout 2026-11-26 16:2x ET:** later 11/26 reads (January FOMC 17:4xZ, November CPI and oil max 20:4xZ) are in KB-ORC-152 to 161; this dashboard's tables stay the 16:40Z pull.
 
 > **Prices here are a LOG, not a live quote.** Never cite this file as the current price; re-pull. Every figure carries platform/date/depth. Thin books (<$5K liq) are flagged ⚠️ and never marked on one print. Kalshi depth proxy = open interest. "PM" = Polymarket.
 
@@ -9,17 +9,17 @@
 
 ## 🔴 Alerts (read first)
 
-**1. 🟠 DECEMBER FOMC (12/8–12/9): A QUARTER-POINT HIKE IS PRICED AT ABOUT 96; THE HALF-POINT TAIL IS NEARLY GONE.** ORACLE owns this figure (WQ-671 A). PM hold **3.5** (liq $468.1K) · +25 **93.5** (liq $993.2K, vol $13.7M) · +50 or more **2.2** (9.25 on 11/16). Kalshi `KXFED-26DEC` above 4.00 **96** (OI 206.1K) · above 4.25 **4** (OI 179.5K) ⇒ hold 4 / +25 92 / +50 4. Futures `ZQZ26` 95.945, EFFR 3.88 (11/24) ⇒ **+24.7bp** (⚠️ Yahoo last trade on a holiday-dated bar, not a settlement; ⚠️ a size of move, not odds). **HENRY's HEN-63 (70%, registered 11/06) has the same letter as Kalshi above-4.00, so the 26-point gap is real, not a definition difference;** it is news since registration (Kalshi 78 → 96). Hawkish Fed speakers since 11/18 (Williams 11/23, Cook's October dissent) did not move the venues much. VX-ORC-12 Alert held, all reads ≥50. → HENRY, LIQUID, BOND, CARL · KB-ORC-143
+**1. 🟠 DECEMBER FOMC (12/8–12/9): A QUARTER-POINT HIKE IS PRICED AT ABOUT 96; THE HALF-POINT TAIL IS NEARLY GONE.** ORACLE owns this figure (WQ-671 A). PM hold **3.5** (liq $468.1K) · +25 **93.5** (liq $993.2K, vol $13.7M) · +50 or more **2.2** (9.25 on 11/16). Kalshi `KXFED-26DEC` above 4.00 **96** (OI 206.1K) · above 4.25 **4** (OI 179.5K) ⇒ hold 4 / +25 92 / +50 4. Futures `ZQZ26` 95.945, EFFR 3.88 (11/24) ⇒ **+24.7bp** (⚠️ Yahoo last trade on a holiday-dated bar, not a settlement; ⚠️ a size of move, not odds). **HENRY's HEN-63 (70%, registered 11/06) has the same letter as Kalshi above-4.00, so the 26-point gap is real, not a definition difference;** it is news since registration (Kalshi 78 → 96). Hawkish Fed speakers since 11/18 (Williams 11/23, Cook's October dissent) did not move the venues much. VX-ORC-12 Alert held, all reads ≥50. → HENRY, LIQUID, BOND, CARL · KB-ORC-143. **11/27 read (graded 11/29): PM +25 94.5 (liq $1.09M), hold 3.85, +50 1.95; Kalshi 6 / 91 / 3; futures ZQZ26 95.945 ⇒ +24.7bp (same two caveats). GATE-ORC-12: ALERT HELD as of 2026-11-27. Next read Mon 11/30.** KB-ORC-163
 
 **2. 🔴 AI-DOWNTURN MARKET WHIPSAWED ON A THINNED BOOK (VX-ORC-07 Critical).** PM "AI bubble burst in 2026?" 7.85 (11/19) → 39.6 (11/20 read) → CLOB 55 to 70 over the weekend → 11.7 (11/23) → 35.4 (11/25) → **16.0** (liq $26.8K; was $215.7K on 11/19). About $47K traded 11/24–11/26. The swings FOLLOWED the 11/20 AI and chip selloff (WALTER FLASH 20261120-001); they did not lead it. YES needs 3 of 6 named events by 12/31 (NVDA −50% from high, SOXX −40%, OpenAI or Anthropic bankruptcy, OpenAI acquired, H100 rental ≤$1, a big supplier −50%); distance to each not checked (VULCAN, BROCK own the equities). Not marked as a signal; logged. → BROCK, VULCAN, PROME · KB-ORC-144
 
-**3. 🟠 IRAN: THE CROWD NOW EXPECTS A TWO-WEEK PAUSE IN US STRIKES; THE OIL WAR PREMIUM IS GONE.** PM 2-week pause by 11/30 **72.0** (42.0 on 11/18; liq $51.3K, book 71/73). With the last confirmed US strike on 11/17 (Qeshm), the run completes about 12/1, so 72 ≈ 28% on a qualifying US strike before then (INFERRED from the rule). Blockade end by 3/31/27 52.5 · invade 5.5 · war 1.8 · Hormuz normal by 12/31 **2.8** (liq $249.8K) · WTI $110 Nov **0.7** · Kalshi Brent above $95.99 / $97.99 at 11/30 13 / 9. Meanwhile the Gulf war widened (Iranian strike on Bahrain 11/21, Houthi strikes on Riyadh, coalition strike on Hodeidah 11/25, Hormuz tanker claims 11/24; no acknowledged US strike, WALTER sweep 20261123-022). Spread +96.6pp. → HAWK, BRENT, FALCON · KB-ORC-145
+**3. 🟠 IRAN: THE CROWD NOW EXPECTS A TWO-WEEK PAUSE IN US STRIKES; THE OIL WAR PREMIUM IS GONE.** PM 2-week pause by 11/30 **72.0** (42.0 on 11/18; liq $51.3K, book 71/73). With the last confirmed US strike on 11/17 (Qeshm), the run completes about 12/1, so 72 ≈ 28% on a qualifying US strike before then (INFERRED from the rule). Blockade end by 3/31/27 52.5 · invade 5.5 · war 1.8 · Hormuz normal by 12/31 **2.8** (liq $249.8K) · WTI $110 Nov **0.7** · Kalshi Brent above $95.99 / $97.99 at 11/30 13 / 9. Meanwhile the Gulf war widened (Iranian strike on Bahrain 11/21, Houthi strikes on Riyadh, coalition strike on Hodeidah 11/25, Hormuz tanker claims 11/24; no acknowledged US strike, WALTER sweep 20261123-022). Spread +96.6pp. → HAWK, BRENT, FALCON · KB-ORC-145. **11/27 read 76.5; CLOB 73.5 (11/27 19Z) → 85.5 (11/29 08Z) = +12.0 on a $29K to $33K book: VX-ORC-07 ALERT (48h pair), mostly the rule clock as the 14-day run nears completion about 12/1; 87.5 at the 11/29 context pull. → PROME triage · KB-ORC-166**
 
 **4. 🟡 OIL SUPPLY LEG EXPIRES 11/30 WITH NO SUCCESSOR.** The November $110 market ends 11/30; no December $110 market found 11/26. The disruption-vs-supply spread stops at 11/30 unless one lists. Roll owed (VX-ORC-04).
 
 **5. 🟡 OPEC+ MEETS SUN 11/29; NO VENUE PRICES THE DECISION.** Nearest read: Kalshi Brent month-end rungs above (price outcomes, not a meeting outcome). BRENT owns OPEC+. KB-ORC-148
 
-**6. 🟡 BANK FAILURE: STILL TOO THIN TO READ; F-1 SCORE BUILT.** PM any-bank by 12/31 48.5 (59.0 on 11/18; liq $2.8K ⚠️). F-1 Brier for the family 0.217 (n=5) vs 0.250 for a coin flip; every miss under-priced a failure (`workbook/F1_BRIER.tsv`, KB-ORC-146). Not marked, not routed.
+**6. 🟠 BANK FAILURE: THE ANY-BANK MARKET RESOLVED YES ON UNITED FIDELITY BANK (FDIC closing date 11/27).** United Fidelity Bank, fsb, Evansville IN (cert 29566; 9/30/26 assets $5.92B, deposits $5.37B; acquirer First-Citizens) is on the FDIC Failed Bank List; the market closed 2026-11-28T02:23Z. The crowd's last read was 49.0 on a $3.1K book (11/27 15:15Z), never marked under the thin rule. F-1 Brier now 0.224 (n=6) vs 0.250 for a coin flip; all five YES instances were priced 18 to 70 (`workbook/F1_BRIER.tsv`). Relist (created 11/28) prices the next failure by 12/31 at 30.0, by 1/31/27 at 42.0, on $1.3K ⚠️; pinned as the VX-ORC-01 leg. The failure itself is REGINALD/CORAL/CREED work (WQ-759 A). → REGINALD, CORAL, PROME, TERRY · KB-ORC-162
 
 ---
 
@@ -42,7 +42,7 @@
 | US inflation >5% 2026 | PM | 2.7 | +0.1 | −1.8 | $12.0K liq | |
 | Nov U3 `>4.1%` / `>4.2%` | Kalshi | 52 (⚠mid 50) / 16 | +8 / +5 | — | OI 2.5K / 49.2K | prints 12/04 |
 | US credit downgrade 2026 | Kalshi | 2.3 | 0 | — | OI 33.3K | |
-| US bank failure by 12/31 (any) | PM | 48.5 | −5.0 | −8.0 | $2.8K liq ⚠️ | not marked |
+| US bank failure by 12/31 (any) | PM | 48.5 → **RESOLVED YES** | — | — | $2.8K liq ⚠️ | United Fidelity 11/27; relist 30.0 (11/29, $1.3K ⚠️) |
 | Which banks fail EOY (top) | PM | 3.0 | +2.0 | +0.6 | $508 liq ⚠️ | |
 | Major bank bailout <2027 | PM | 3.6 | −0.1 | −0.3 | $1.2K liq ⚠️ | |
 | Hormuz traffic normal by 11/30 | PM | 0.2 | — | −0.2 | $131.6K liq | resolves 11/30 |
@@ -63,11 +63,11 @@
 | US declares war on Iran | PM | 1.8 | +0.2 | $92.9K liq | |
 | Iran ends enrichment by 12/31 | PM | 2.7 | +0.2 | $57.6K liq | |
 | US–Iran deal 2026 (top component) | PM | 5.5 | — | $26.6K liq | |
-| Next US–Iran senior meeting (by-date) | PM | 50.0 | — | $52 liq ⚠️ | leg drained; re-pin owed |
+| US–Iran senior meeting by 12/31 (11/29) | PM | 13.5 | −3.0 | $29.1K liq | re-pinned 11/26 from the drained by-date leg |
 | Bab el-Mandeb closed (top) | PM | 3.9 | −1.6 | $78.0K liq | |
 | Hormuz avg daily end-Nov (top) | PM | 94.0 | +7.5 | $2.9K liq ⚠️ | |
 | Hormuz any-day by 11/30 (top) | PM | 6.0 | −3.5 | $1.2K liq ⚠️ | |
-| Hormuz weekly (wk of 11/9) | PM | RESOLVED | — | — | re-pin owed |
+| Hormuz weekly (wk of 11/23, 11/29) | PM | 4.5 | −39.5 | $174 liq ⚠️ | rolled 11/26; ends 11/30 |
 | Brent >$95.99 / >$97.99 @ 11/30 | Kalshi | 13 / 9 | — | OI 7.4K / 11.9K | day after OPEC+ |
 | OPEC: another exit 2026 | PM | 5.5 | +1.1 | $1.1K liq ⚠️ | |
 | BOJ Dec: hike 25bp | PM | 78.0 | −9.0 | $7.7K liq | → SAM |
@@ -97,7 +97,7 @@
 | Iran | pause by 11/30 72; invade 5.5; war 1.8 | HAWK owns; FALCON grades events | crowd separates Gulf violence from US strikes on Iran | 🟠 KB-ORC-145 |
 | Oil: premium vs shortage | WTI $110 Nov 0.7; Hormuz disruption ~97 | premium ≠ shortage | spread +96.6: disruption priced, supply loss not | 🟡 |
 | AI unwind | AI bubble burst 16.0 after 39.6 / 55–70 / 35.4 swings | BROCK, VULCAN | thin, news-following; not a crowd view | 🟠 KB-ORC-144 |
-| Bank failure | any-bank 48.5 (⚠️ $2.8K liq) | REGINALD | too thin; F-1 says this crowd under-prices failures | 🟡 KB-ORC-146 |
+| Bank failure | 12/31 market RESOLVED YES (United Fidelity 11/27); relist 30.0 (⚠️ $1.3K) | REGINALD | crowd priced 49 before the failure; F-1 n=6, still one-way under-pricing | 🟠 KB-ORC-162 |
 | Recession 2026 | PM 2.8 / Kalshi 3.0 | RED 4–12% (NBER-dated) | structural definitions | 🟡 |
 | Rates (10Y) | Nov rungs thin | BOND/TERRY own | par==DGS10 unconfirmed | 🟡 |
 | Tail sentiment | NEH 92.5; S&P best asset 94.5 | — | — | 🟡 |
@@ -111,7 +111,7 @@
 - ⏳ **Rolls owed (re-search by 12/1):** December WTI $110 (not listed 11/26 20:4xZ, breaking an April-to-November pattern of listing on the 25th; if still absent 12/1, VX-ORC-04 goes UNKNOWN and a substitute leg is Will's call, KB-ORC-160; Kalshi $115 settle-max pinned as context) · Kalshi Brent December (not listed) · 10Y/30Y December ladders and Hormuz December legs (not listed; November's listed 11/03). ✅ **Rolled 11/26:** senior meeting → 12/31 market (17.5) · pause 12/31 leg added (85.5) · blockade end 12/31 leg added (13.8) · Hormuz normal 1/31/27 and 6/30/27 added · Hormuz weekly → week of 11/23 (thin) · January 2027 FOMC pinned on both venues (KB-ORC-152, 154).
 - ✅ **October CPI pin retired 11/26:** resolved 3.7% 11/20 22:41Z on its fallback rule (KB-ORC-151).
 - ✅ **NEH full-rules PDF read 11/26** (KB-ORC-150). ✅ **F-1 Brier built 11/26** (`workbook/F1_BRIER.tsv`).
-- ✅ **Boot check now prints band touches** (`tools/routine_check.py`, 11/26; read-only; DAEDALUS review pending). ⚠️ **The routine still pulls and never grades.** Reads 11/13 to 11/25 were graded only today; the Iran −23.0 pair (11/16 → 11/18) and the AI +31.8 pair (11/19 → 11/20) were Critical when they happened and nobody saw them. WQ-599 (daily-grading owner) is still unowned.
+- ✅ **Boot check now prints band touches** (`tools/routine_check.py`, 11/26; read-only; DAEDALUS review pending). ⚠️ **The routine still pulls and never grades.** Reads 11/13 to 11/25 were graded only on 11/26, and the 11/27 read only on 11/29; the Iran −23.0 pair (11/16 → 11/18) and the AI +31.8 pair (11/19 → 11/20) were Critical when they happened and nobody saw them. WQ-599 (daily-grading owner) is still unowned: open by Will's WQ-599 C ruling of 11/06 (`PROME/WILL_QUEUE.md` row 599, "Unowned items stay open: ORACLE's launcher and alert reader"); assigning an owner is Will's and PROME's, not ORACLE's (reader-sweep row 3, 11/29: not a defect at ORACLE).
 - ⚠️ **11/24 not read:** the laptop was awake, all five slots failed on a network outage (`Could not resolve host: github.com`), not sleep (`SCHEDULED_RUNS.md`).
 - ✅ **Coverage sweep run 11/26** (KB-ORC-153); nominations to HAWK, BRENT, VULCAN; next due 12/03. Russian diesel nomination: never actually sent on 11/04; sent 11/26 to BRENT and OSPREY (KB-ORC-161). Kalshi November CPI rungs 3.6 and 3.7 pinned 11/26 (mode 3.7, prints 12/10; KB-ORC-159). Nvidia successor markets resolved after Huang's 11/23 reinstatement: nothing to pin (KB-ORC-155).
 - ⚠️ **Kalshi lane is per-box:** laptop = UNSIGNED (public data only); signed lane is desktop-only.
@@ -122,7 +122,7 @@
 
 ## BOTTOM LINE
 
-The crowd's picture on 11/26: **a December quarter-point hike is all but settled (about 96)**; **the US is expected to hold off striking Iran for two weeks even as the wider Gulf war heats up, and the oil war premium has gone to under 1%**; **the AI-downturn market is noise on a thin book that followed the equity selloff**. Nothing here differs from what is already priced in a way that suggests a trade (no TERRY packet). The fleet's biggest gap to the crowd is a stale registered forecast (HEN-63), not a crowd error.
+Update 11/29: a US bank failed on 11/27 (United Fidelity Bank, $5.92B assets at 9/30) and the any-bank market resolved YES after pricing it at 49; the December hike read held at 94.5 (11/27), Alert unchanged. The crowd's picture on 11/26: **a December quarter-point hike is all but settled (about 96)**; **the US is expected to hold off striking Iran for two weeks even as the wider Gulf war heats up, and the oil war premium has gone to under 1%**; **the AI-downturn market is noise on a thin book that followed the equity selloff**. Nothing here differs from what is already priced in a way that suggests a trade (no TERRY packet). The fleet's biggest gap to the crowd is a stale registered forecast (HEN-63), not a crowd error.
 
 ---
 
@@ -139,12 +139,11 @@ The crowd's picture on 11/26: **a December quarter-point hike is all but settled
 
 | Date | Event | Instrument | Note |
 |---|---|---|---|
-| Fri 11/27 | Next gate read (routine 10:15 ET) | all pins | — |
-| Sun 11/29 | OPEC+ meeting | no venue market; Kalshi Brent 11/30 rungs 13 / 9 | → BRENT |
+| Mon 11/30 | Next gate read (routine 10:15 ET); 11/27 read graded 11/29 | all pins | — |
 | Mon 11/30 | Kalshi Brent month-end · Hormuz normal by 11/30 · WTI $110 Nov ends | Brent 13 / 9 · Hormuz 0.2 · WTI 0.7 | roll all three |
 | ~Tue 12/1 | 2-week pause run completes if no qualifying US strike since 11/17 (INFERRED) | PM pause by 11/30 72.0 | → HAWK, FALCON |
 | Fri 12/04 | November jobs | Kalshi `KXU3-26NOV` >4.1 52 / >4.2 16 | → LABOR, HENRY |
 | Wed 12/09 | FOMC December | hold 3.5 / +25 93.5 / +50 2.2 (PM); Kalshi 4 / 92 / 4 | VX-ORC-12 Critical = a hike |
 | Thu 12/10 | November CPI (BLS) | Kalshi `KXCPIYOY-26NOV` >3.6 69 / >3.7 25 (mode 3.7) | combo:print-miss-direction point; → HENRY |
 | 2026-12-15 | Kalshi gap-fill quarterly re-check (WQ-305) | KXCREDEFMAX · KXCCDELINQ · KXCCCHGOFF · KXFEDFACILITY | |
-| 2026-12-31 | Bank failure, AI downturn, NEH, war/invade legs resolve | — | F-1 row for the open bank instance |
+| 2026-12-31 | Bank failure relist (11/28 instance), AI downturn, NEH, war/invade legs resolve | — | F-1 row for the open relist instance |
