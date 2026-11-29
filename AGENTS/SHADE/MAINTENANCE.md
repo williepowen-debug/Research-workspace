@@ -307,3 +307,9 @@ Structural-change log for SHADE architecture: docs/scripts/protocol/schema chang
 - `CLAUDE.md` § T-SHADE-01: Will's WQ-756 A ruling encoded (commit `322779b0d5`, lines 101–102; one row added, the construction-check branch sentence repointed). No other charter line changed.
 - Rotated STATUS §0aa (11/26) and §0z (11/20) → `archive/STATUS_ROTATED_SECTIONS_2026-11-29.md` (crc32 `cfd11f41`, `tail -n +5`, recomputed from commit 00c40dfcff lines); STATUS 70% of budget after.
 - New research record `research/CATCHUP_WQ756_GRADE_AND_INBOX_2026-11-29.md` and snapshot `research/L673_CLOSES_END_2026-11-27_read2026-11-29.json`. New combo theme `pension-risk-transfer` in `board_log.tsv`. Retirement scan not rerun (session bounded; last run 11/6).
+
+## 2026-11-29 14:00 — fix-now wave: TRADE surface created, stale lines corrected
+
+- New `TRADE.md`: DECLARED FLAT in ZHAO's form, closing DAEDALUS PR6 ask 2 (packet 2026-09-17; reading A, WQ-358 A). Cites existing letters only; no threshold, consequence or position added.
+- STATUS §10 items 0, 1 ②, 2, 3b, 3c, 3e and §3 #3, §6 NAIC row corrected; REFERENCE §2 FABN row and §3D funding / regulatory rows refreshed to the Q3 deck and the Fall-meeting secondary. NEXUS brief row on DLIC ratio #2 replaced with the 10/29 grade.
+- New research record `research/FIX_NOW_READER_SWEEP_2026-11-29.md`. Retirement scan not rerun (session bounded; last run 11/6).

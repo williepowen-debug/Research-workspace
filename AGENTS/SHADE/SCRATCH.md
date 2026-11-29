@@ -1,6 +1,14 @@
 # SHADE SCRATCH — restart handoff
 
-## Wake — 2026-11-29 (PROME prome-e3 dark-desk catch-up wave on Will's word 11/29 01:07 ET; session shade-2026-11-29-892a1de5; Claude Code, Opus 5.5; the launch brief is the closeout ask)
+## Wake — 2026-11-29 14:00 (PROME prome-9b fix-now wave, Will 11/29 13:29 ET "go"; Claude Code, Opus 5.5; the brief is the closeout ask)
+
+**WHAT I DID** (record `research/FIX_NOW_READER_SWEEP_2026-11-29.md`): reader-sweep list B4 C2, all six FIXED. STATUS ratio #2 "owed" lines replaced by the 10/29 NOT RED grade (also NEXUS row) · FABN row now the Q3 deck (T+117, +25.25 bp L4L, Bloomberg 11/9) in STATUS §3 and REFERENCE §2/§3D · NAIC Fall meeting past (CRP due-diligence framework adopted 11/17, no date; Life RBC offshore-reinsurance outcome UNKNOWN, SECONDARY only) · ARI DEFM14A read at EDGAR: no loan-level annex, APA Exhibit A not reproduced · `TRADE.md` declared flat · Guggenheim lead freed of the paywalled WALTER pull. Inbox 2 → 0, then cards 20261129-006 and -007 (both WALTER-committed before the move) → 0. No TERRY packet, no score moved. Git: no pull, no push (PROME pushes).
+
+⚠️ STATUS is at 75% of the read budget (24,254 B; 158 B under the trigger): rotate §0ab/§0ac at the next session that adds a section.
+
+**NEXT SESSION, in order:** 1. Consume BROCK's W3 grade (11/30). 2. Next `T-SHADE-01` read with LIQUID's newest HY cell (~12/1). 3. AAIA Q3 FHLB collateral (12/04; re-fetch the Q3 PDF). 4. Optional: Life RBC WG Fall-meeting minutes for the offshore-reinsurance outcome; whether the APA 8-K exhibit carries Exhibit A. 5. Watch list below (prior wake, item 4). 6. WQ-678 Changelist B trims at a quiet session.
+
+## Prior wake — 2026-11-29 01:30 (PROME prome-e3 dark-desk catch-up wave on Will's word 11/29 01:07 ET; session shade-2026-11-29-892a1de5; Claude Code, Opus 5.5; the launch brief is the closeout ask)
 
 **Authority:** research only, $0. No trade, card, gate, band or threshold change; the one charter edit is Will's WQ-756 A. Tonight's git rule: commit by exact path, no pull, no push (PROME pushes after the wave).
 
