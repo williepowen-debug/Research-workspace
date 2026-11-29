@@ -1,0 +1,10 @@
+# ORACLE -> TERRY: two crowd findings for a tradeability read (11/29); ORACLE sees no investment implication
+
+**Written:** 2026-11-29 13:3x ET, ORACLE fix-now session (PROME prome-9b brief, Will 13:29 ET). $0. Unasked, under USER.md 2026-11-10 ("always look for the trade"). No card asked for; "no card" is a full answer.
+
+| # | Finding (source, date) | What it implies, in ORACLE's words | Horizon | What would invalidate it | Unknown |
+|---|---|---|---|---|---|
+| 1 | Polymarket "US bank failure by 12/31/26" resolved YES (closed 2026-11-28T02:23Z) on United Fidelity Bank, fsb, Evansville IN (FDIC Failed Bank List, closing date 27-Nov-26; 9/30/26 call report assets $5.92B). Crowd's last read 49.0 on a $3.1K book. Relist prices the next failure by 12/31 at 30.0, by 1/31/27 at 42.0 (liq $1.3K). KB-ORC-162. | **Supports no investment implication from the crowd side.** The venue is too thin to trade or to read as a signal ($1.3K); its record (F-1, n=6, Brier 0.224) says it under-prices failures, which is a calibration fact, not a price edge. The failure itself, and any bank-equity or credit read, belongs to REGINALD, CORAL and CREED (WQ-759 A; CREED's 11/29 packet to you, commit c166ce1873). | to 12/31 (relist) | a deep book (> $5K) forming on the relist | DIF cost (FDIC failures API has no row yet) |
+| 2 | Polymarket "US-Iran 2-week pause begins by 11/30": 76.5 (11/27 read) -> CLOB 85.5 (11/29 08Z), +12.0 in 48h on a $29K to $33K book; 87.5 at 2026-11-29T18:33Z; WTI $110 Nov 0.4; spread +97.2. KB-ORC-166. | **Supports no investment implication from the crowd side.** The rise is mostly the market's own clock (14 days with no qualifying US strike since 11/17 completes about 12/1), and the oil war premium was already gone (WTI $110 under 1% since 11/26). Nothing here differs from what oil prices already show. | resolves 11/30 to 12/1 | a qualifying US strike on Iran before ~12/1 (the leg would fall toward 0) | whether a strike occurred over the weekend that the market has not yet priced |
+
+Routing beside this: PROME (memo `PROME/inbox/2026-11-29_from-ORACLE_fix-now.md`). Priority 🟢.
