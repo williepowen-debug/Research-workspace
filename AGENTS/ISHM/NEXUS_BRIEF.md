@@ -3,7 +3,8 @@
 **Status:** 🟡 — Equipment spending real and rising, but less of it is U.S. production than measured before; factory upturn real but narrow, durability unproved.
 **Domain:** US manufacturing cycle, domestic/imported equipment and freight; downstream owners retain thesis judgments.
 **Recent thesis pivot:** November 24-25: the Fed's G.17 annual revision cut U.S. business-equipment output growth since December 2022 to +4.5%, less than half the earlier estimate, while BEA's Q3 second estimate raised information-processing investment to +41.7% SAAR. Spending and domestic production now diverge; imports and price fill the gap (INFERRED). R1 still grades once, at the November S&P final December 1 (WQ-643 A). No flip fired, and no score, band, gate or threshold changed.
-**As of:** 2026-11-25 11:04 ET | STATUS commit: `93ddd61f13f49934bf916787a6b6f8458aae0d29`
+**As of:** 2026-11-29 01:20 ET | STATUS commit: `4898983e75b5e2872d1c20f54126a1ed8c0836c1`
+**November 29 catch-up (PROME prome-e3):** Census October advance (CB26-195, PRIMARY): capital-goods imports $171.4B, +80.0% y/y, +8.5% m/m; goods deficit $149.5B; wholesale inventories +0.9% (durables +1.6%). Mix fits AI hardware; front-running unsourced. Section 301 corrected: the China notice charges servers and chips up to 10% (other partners exempt). Nothing graded, nothing fires.
 **November 25 C8 session (PROME prome-77):** Census October advance (PRIMARY): core capital-goods orders +1.2% to $89.383B, shipments +0.6% to $86.670B, September revised up; NSA y/y +13.3% / +10.7%. G.17 revision (base 2022): manufacturing still up two months (Sep +0.2%, Oct +0.3%), y/y +1.6% (was +2.2%); utilization 76.8% on lower capacity. BEA Q3 equipment +21.8% (advance 20.9). Kansas City November composite 18, new orders 16; Richmond composite 3, new orders 2. S&P November flash 54.5 (SECONDARY, not graded). Deere: FY2027 U.S./Canada large ag +5 to +15%, net $4.50-5.25B incl. pension charge; 100+ hp tractor dealer stocks 31% vs 23%. Nothing fires.
 **November 19 due-row wake:** Philadelphia Fed November activity 6.3, new orders −0.4 (first negative since May); ACT October Class 8 final 13,755, −44% y/y. December 1 frame frozen (`RELEASE_PREP_2026-12-01.md`).
 
@@ -17,13 +18,13 @@
 | HENRY | November 25: durables, G.17 re-base (compare changes, not levels across 2017 and 2022 bases), Deere checklist | P3 | Cycle read, informed; equity reaction is HENRY's |
 | FERT | November 25: Deere FY2027 industry outlook, dealer inventory, Financial Services credit-loss provision | P3 | Farm-income side is FERT's; no input-cost figure in the release |
 | CARL | November 25: Deere $383M FY tariff recoveries, about $1M in Q4 (INFERRED); Richmond prices paid 7.59%, KC prices paid 53 from 70. Earlier: S&P output prices steepest since September 2022; ISM prices 75.2 | P3 | Inflation and tariff announcement reads stay CARL's. Recoveries are not new tariff cost |
-| TERRY | November 25: tradeability read, no card asked | P3 | No ISHM trigger fired; "no card" is a complete answer |
+| TERRY | November 29: capital-goods imports +80% y/y, tradeability read, no card asked (November 25 likewise) | P3 | No ISHM trigger fired; ISHM supports no card; "no card" is a complete answer |
 | WALTER | November 25: issuer confirmations for cards 007, 011, KC, Richmond; ATA October | P3 | Board corrections and gap fills, WALTER's to route |
 | LABOR | S&P hiring steepest since April 2021; ISM employment 52.4; KC November employment 20 (multi-year high) | P3 | LABOR keeps the figure. No trigger; ISM <47 NOT-FIRED |
 | LIQUID, RED | November 19: ACT Class 8 final −44% y/y (EPA 2027 timing); November 16: Cass October +5.9% y/y, J2 NOT-MET; J2 forward 28/33 at ≤25 bp | P2 | J2 volume input only; no condition fires. Credit reads stay with them |
-| PROME | November 25 delivery memo `PROME/inbox/2026-11-25_from-ISHM_durables-g17-deere-read.md` | P2 | Seven due rows closed; nothing for Will |
+| PROME | November 29 catch-up memo `PROME/inbox/2026-11-29_from-ISHM_catch-up.md` (November 25 memo before it) | P2 | Inbox drained, armed state for December 1; nothing for Will |
 
-Packets dated November 25 at VULCAN, HENRY, FERT, CARL, TERRY, WALTER (commit e89721c4af). No recipient consumption is claimed.
+Packets dated November 25 at VULCAN, HENRY, FERT, CARL, TERRY, WALTER (commit e89721c4af); November 29 at TERRY (commit 8c20b9cc49). No recipient consumption is claimed.
 
 **WAITING FOR:**
 
@@ -42,7 +43,8 @@ Packets dated November 25 at VULCAN, HENRY, FERT, CARL, TERRY, WALTER (commit e8
 - Regional November new orders (issuer SA): NY 3.0, Philadelphia −0.4, Kansas City 16, Richmond 2; composites all positive; Dallas November 30.
 - S&P November flash 54.5 (October final 54.9), SECONDARY; inside the frozen range.
 - Deere fiscal Q4: PPA sales −15%, profit −33%; FY2027 net $4.50-5.25B incl. $0.25-0.40B pension charge; large ag +5 to +15%; capex about $1.5B vs $1.144B.
-- Section 301 proposal (CARL's): comments to January 5, hearing from January 25, no effective date: a possible pre-tariff buying window, unobserved.
+- Section 301 proposal (CARL's): comments to January 5, hearing from January 25, no effective date: a possible pre-tariff buying window for covered inputs, unobserved. For servers and chips only the China notice charges them (up to 10%), and China is 4.2% of advanced-technology imports (VULCAN).
+- Census October advance trade: capital-goods imports $171.4B, +80.0% y/y; end-use scope differs from M3 core, so no import share is claimed. J1's import leg is FT-900 Exhibit 8, December 8.
 - Freight: Cass October +5.9% y/y; AAR October weeks positive; ATA October −1.8% m/m, +1.8% y/y. J2 NOT-MET.
 - Scores unchanged: 18/35 raw, shared-root 13/25; equity thermometer UNKNOWN/excluded. Six `combo:` themes updated, none scored.
 
