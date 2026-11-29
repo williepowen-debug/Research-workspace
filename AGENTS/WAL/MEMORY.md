@@ -1,4 +1,24 @@
-## Session Notes — current handoff, November 27 2026 (United Fidelity read-across, WQ-759 legs 5 and 6)
+## Session Notes — current handoff, November 29 2026 (PROME fix-now session, reader-sweep list)
+
+**⚠️ Open question:** the $99M secured-office credit is still NO-VERDICT, carried to the Q4 call. Unchanged today; this session fixed old and unfinished lines only.
+
+**LAST SESSION (11/29 from 14:08 ET, Claude Code, Opus 5.5, in-process desk session launched by PROME; no pull, no push, PROME pushes after the wave):**
+- Boot: 4 instruction files read to eof with the bounded reader (root 4 pages, AGENTS 1, USER 3, charter 4). Checks: ledger staleness rc 1 (PREDICTIONS oldest clock 10/19, POSITIONS 37d, both expected); KB expiry rc 0; drift rc 0 (the 3 known identities: two "+2.6%" NII-sensitivity hits and the bannered SYNTHESIS_V2 Atlas row, all correct history); predictions due rc 0; corrections rc 0. Price 11/27 close $71.38 (`fetch.py` 11/29 14:10 ET; no session since).
+- Inbox 1 → 0 (PROME reader-sweep packet, moved to processed/); WALTER lane 0.
+- List: row 1 FIXED (POSITIONS.md FROZEN 2026-11-29 banner; GATE-TERRY-ROLL70-EXIT state quoted from PROME/GATES.tsv: RETIRED 11/05; pointers in STATUS, THESIS + CHANGELOG, INDEX, CHARTER_REFERENCE, charter moved to FORGE/STATUS.md). Row 2 CANNOT FIX TODAY (vector review dated first session on/after Tue 12/8; DOCKET row asked of PROME). Row 3 still open (one web search, no index number; asked PROME to register or drop). Row 4 NOT A DEFECT. Row 5 FIXED (11/27 exit-log grade read). Combination watch already in place (step 7c, 7 themes).
+- Unchanged: v2.5 weights, EV, PT, scores, frozen grades, gates.
+
+**NEXT SESSION:**
+1. **Mon 11/30 tape** (plan leg 8, REGINALD/HENRY own it): read WAL against KRE and SPY for the United Fidelity leg 5 tell; review KB-302 again 12/11 (H.8).
+2. **Plaza Continental 12/1 status report and 12/7 hearings** (DEWEY reads, DOCKET L517): apply H1–H11 (KB-297).
+3. **Evidence-based vector/composite review** at the first session on/after Tue 12/8 (carried since 11/04).
+4. **Stupin §523 hearing Wed 12/9 11:00 AM** (KB-255).
+5. **Re-pin WAL-03 and WAL-06** when the Q4 print date is announced.
+6. **Carried:** the hotel franchise finance read (WAL-04), the mid-December FOMC against KB-289, the Makhijani 11/30 date (not re-verified), the 3 drift identities (review by 12/02 baseline date; never edit frozen content).
+
+**Will-only dependencies → STATUS § OPERATOR DEPENDENCIES** (unchanged; none re-asked).
+
+## Prior session notes — November 27 2026 (United Fidelity read-across, WQ-759 legs 5 and 6)
 
 **⚠️ Open question:** the $99M secured-office credit is still NO-VERDICT, carried to the Q4 call. New tonight: the United Fidelity failure has no disclosed path to WAL (sponsor names NOT FOUND in WAL filings; multifamily 0.94% of loans; brokered 6.9% of deposits, well-capitalized). The first market evidence is Mon 11/30.
 
