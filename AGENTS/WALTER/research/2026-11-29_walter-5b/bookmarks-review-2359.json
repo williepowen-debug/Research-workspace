@@ -1,0 +1,21 @@
+{
+  "schema": 2,
+  "staged_at": 1795996452.463293,
+  "items": [
+    {
+      "id": "2127040248966504872",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": "AGENTS/WALTER/research/2026-11-29_walter-5b/cards-015-017.json#SIG-W-20261129-017",
+      "ask_user": null
+    },
+    {
+      "id": "2127048357025886619",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": "AGENTS/WALTER/research/2026-11-29_walter-5b/cards-015-017.json#SIG-W-20261129-017",
+      "ask_user": null
+    }
+  ],
+  "stage_id": "afece194fb0a4c3fb734c6d2e175f500"
+}

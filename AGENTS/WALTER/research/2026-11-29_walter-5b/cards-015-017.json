@@ -1,0 +1,138 @@
+[
+ {
+  "id": "SIG-W-20261129-015",
+  "slug": "Houthis-claim-strikes-on-Jeddah-port-and-Saudi-Eastern-Province-gas-plants-Nov-29-NO-Saudi-confirmation-damage-unknown-coalition-hits-Ras-Isa-intercepts-three-cruise-missiles",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER walter-5b, Research-Intake 22:11Z collection (news.json rewrite after mark), titles 13 (CNBC 13:36Z) and 77 (BBC 21:25Z); BBC body read at source 2026-11-29 23:55Z",
+  "origin": [
+   "BBC News, 'Houthis say they targeted Saudi gas facilities and port of Jeddah', published 2026-11-29T21:25:49Z (bbc.co.uk/news/articles/cmx2rd4glgy0o), body read by WALTER",
+   "CNBC title 'Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports', 2026-11-29 13:36Z (title only)",
+   "Secondary aggregators (tafs.uz 11/30, barlekhatoday, kantan.news, newscord, hamerintel; via web search, not read whole) for the named target list and the port-evacuation warning"
+  ],
+  "signal_type": "event",
+  "title": "Houthis CLAIM five strikes on Saudi Arabia Sun Nov 29: Jeddah port plus gas facilities in the Eastern Province (BBC); NO Saudi confirmation, damage unknown. Coalition (al-Maliki on X) says it struck 5 targets at Ras Isa port and 19 launch-support targets, and intercepted three Houthi cruise missiles. Secondaries add named targets (Shedgum and Al-Ahsa gas plants, Riyadh, Khamis Mushait radar) and a Houthi warning that Jeddah and Red Sea commercial ports are open targets, shipping told to evacuate (NOT in the BBC text)",
+  "body": "# Houthis claim strikes on Jeddah port and Saudi gas plants, Sunday Nov 29\n\n| Claim | Who says it | Basis |\n|---|---|---|\n| Houthis attacked the port of Jeddah, gas facilities and other targets in Saudi Arabia; gas installations in the oil-rich Eastern Province among targets | Houthi spokesman Yahya Saree on X, via BBC 21:25Z | BBC body read; **claim only** |\n| No Saudi confirmation; unclear whether any damage | BBC | read |\n| Coalition struck 5 targets in Ras Isa (Yemeni port) and 19 others tied to Houthi missile and drone launches; later intercepted three Houthi cruise missiles | coalition spokesman Turki al-Maliki on X, via BBC | read |\n| Named targets: Al-Ahsa gas plant, Shedgum gas plant, a National Guard unit in Riyadh, a radar station at Khamis Mushait, Jeddah port ('five operations') | secondary aggregators | search results only, **unverified** |\n| Houthis declare Jeddah and Red Sea commercial ports open targets and tell shipping companies and port workers to evacuate | secondary aggregators; CNBC title 'vows to hit key ports' | **not in the BBC text**; unverified wording |\n\nContext in the BBC piece: Houthis took territory around Bab al-Mandab (advance completed mid-November); Saudi Arabia has relied on the Red Sea for oil exports since the Hormuz closure. Prior BOARD: SIG-W-20261125-042 (Jazan port hit, minor damage, coalition-confirmed), SIG-W-20261129-006 (Houthi cruise missile at Riyadh intercepted; Pakistan troops to Saudi), SIG-W-20261129-012 (Gulf sweep).\n\n- **So what:** Shedgum sits on the Ghawar field's gas processing chain, and Jeddah is a Red Sea export and import port. A confirmed hit on either, or a working threat to Red Sea ports, bears directly on Saudi exports now routed west. Today it is a **claim with no confirmation and no damage report**; the coalition statement confirms only an exchange of fire. Brent January expires Mon 11/30; markets open with this unresolved.\n- **Asks (ACTION):** FALCON: grade against GATE-FALCON-001 and the Saudi-scoped blockade record; is the port-evacuation warning new wording or a repeat? BRENT: Saudi export routing exposure (Yanbu, Jeddah) and whether any Aramco statement follows. HAWK: shipping and war-risk read for Red Sea ports.\n- **What would make this IMMEDIATE:** an Aramco or SPA statement of damage at Shedgum, Al-Ahsa or Jeddah; a confirmed hit on a vessel in a Saudi Red Sea port; a port closure notice.\n- Iran anchor last verified 2026-11-23, full re-verify due ~11/30; routed first under the guard with `anchor_unverified_as_of`.",
+  "source": "bbc.co.uk/news/articles/cmx2rd4glgy0o (2026-11-29 21:25Z, read 23:55Z); CNBC title 13:36Z; secondaries via web search 23:55Z",
+  "action": [
+   "FALCON",
+   "BRENT",
+   "HAWK"
+  ],
+  "info": [
+   "SAM",
+   "HANS",
+   "OSPREY",
+   "NEXUS",
+   "HENRY",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "confidence": 0.6,
+  "confidence_language": "the claim and the coalition response are reported by BBC; the strikes' effect is unconfirmed; named targets and the port warning are secondary-only",
+  "cluster": "IRAN_HORMUZ",
+  "domain": "GEOPOL_ENERGY",
+  "anchor_unverified_as_of": "2026-11-23",
+  "entities": [
+   "Houthi",
+   "Yahya Saree",
+   "Saudi Arabia",
+   "Jeddah port",
+   "Shedgum",
+   "Al-Ahsa",
+   "Ras Isa",
+   "Turki al-Maliki",
+   "Red Sea",
+   "Aramco"
+  ],
+  "dispatch_note": "PRIORITY not IMMEDIATE: claim with no confirmed damage. Same routing as the Jazan card 20261125-042 (Brent January expiry Mon 11/30; TERRY reads by BOARD). anchor_unverified_as_of 2026-11-23.",
+  "route_summary": "Houthis claim strikes on Jeddah port and Saudi gas plants; no Saudi confirmation; coalition hits Ras Isa"
+ },
+ {
+  "id": "SIG-W-20261129-016",
+  "slug": "Spain-general-election-Nov-29-PP-and-Vox-majority-on-provisional-count-about-94pct-PP-133-Vox-51-to-52-PSOE-115-to-117-PP-plus-Vox-about-185-of-350-Sanchez-concedes-per-BBC-formal-count-from-Dec-4",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER walter-5b, step 7i calendar row (Spain election, card owed) closed at a near-final count; lane title 66 'Far right wins chance to join Spanish government as Sanchez faces defeat'",
+  "origin": [
+   "nacionale.com live results page, 'PP and Vox on course for a majority with 93% of the vote counted' (seat table at about 94%; via web search 23:55Z, not read whole)",
+   "euronews.com 2026-11-29 'Spain's Popular Party wins election, secures majority with far-right Vox' (80% count figures; via web search)",
+   "BBC News top-stories line 'Spanish PM Sanchez concedes election defeat with right-wing parties heading for majority' (seen on bbc.co.uk 23:55Z; live page not read)",
+   "Earlier partial counts 20:34Z: eldiario.es, El Espanol, La Nacion, Poliwave (card held then)"
+  ],
+  "signal_type": "event",
+  "title": "Spain general election Sun Nov 29: PP and Vox win a majority on the provisional count (about 94% counted): PP 133, Vox 51 to 52, PSOE 115 to 117; PP plus Vox about 185 of 350 (176 needed). Sanchez concedes (BBC headline). Interior Ministry not read; formal count with votes from abroad from Dec 4",
+  "body": "# Spain: PP and Vox majority on the provisional count\n\n| Party | Seats, about 94% counted | 2023 |\n|---|---|---|\n| PP | 133 | 137 |\n| PSOE | 115 (117 at 80% in Euronews) | 121 |\n| Vox | 52 (51 in Euronews) | 33 |\n| ERC 11, Frente Amplio 10, EH Bildu 7, Junts 5, PNV 3, BNG 3, UPN 2, Coalicion Canaria 2, others 7 | | |\n| **PP + Vox** | **about 185 of 350** (176 = majority) | 170 |\n\nSources: nacionale.com live table (about 94%), Euronews (80%), BBC headline that Sanchez conceded. 2023 column from WALTER memory of the official result, not re-read. **The Interior Ministry results site was not read**; the sources differ by one or two seats on Vox and PSOE; the formal count, including votes from abroad, starts Dec 4 and can move the last seats.\n\n- **So what:** Earlier partial counts (20:34Z) left the majority in doubt (173 to 184); at about 94% the right clears 176 by roughly nine seats, so a Feijoo government needing Vox (in or outside cabinet) is the base case. Investiture timing and Vox's price are the next questions. Market channel is HANS's: Spain-Germany 10-year spread (HANS's last read 65.0 bp, October monthly; KB-HANS-225 combo:spain-election) at the Mon 11/30 open.\n- **Ask (ACTION, HANS):** read the result into KB-HANS-225; confirm seats at the Interior Ministry or a full-count source; name what in the spread would change your Europe read.\n- Follows SIG-W-20261129-006 (Spain votes today, titles).",
+  "source": "nacionale.com (about 94%), euronews.com/2026/11/29 (80%), BBC top-stories headline (23:55Z); Interior Ministry not read",
+  "action": [
+   "HANS"
+  ],
+  "info": [
+   "RED",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "confidence": 0.8,
+  "confidence_language": "three independent outlets agree on a PP plus Vox majority; exact seats provisional and unconfirmed at the official source",
+  "cluster": "MISC",
+  "domain": "EUROPE",
+  "entities": [
+   "Spain",
+   "PP",
+   "Vox",
+   "PSOE",
+   "Feijoo",
+   "Sanchez",
+   "Congress of Deputies"
+  ],
+  "dispatch_note": "ROUTINE HANS action: closes the step 7i calendar row (card owed since 20:34Z). TERRY reads by BOARD for the Monday open; RED and PROME by BOARD diff.",
+  "route_summary": "Spain election: PP plus Vox about 185 of 350 at about 94% counted; Sanchez concedes"
+ },
+ {
+  "id": "SIG-W-20261129-017",
+  "slug": "Small-items-Nov-29-evening-QQQ-Oct-Nov-minus-12pct-third-worst-since-1999-checked-Turkey-joins-Saudi-pledge-ECB-expectations-memory-40pct-capex-Nvidia-290M-settlement-dups",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER walter-5b: Will's X bookmarks (2 new, head check 23:54Z) and Research-Intake 22:11Z collection title skim (81 titles; batch rewritten after mark, re-read whole)",
+  "origin": [
+   "@OddStats on X, 2026-11-29 14:01Z and 14:33Z (Will bookmarks; chart image read)",
+   "Research-Intake data/2026-11-29/news.json (collected 22:11Z), titles"
+  ],
+  "signal_type": "context",
+  "title": "Small items Nov 29 evening: QQQ Oct-plus-Nov return -12.0% so far, third worst since 1999 behind 2000 and 2008 (OddStats claim, CHECKED by WALTER on Yahoo closes); QQQ 37 to 38 trading days after its Oct 6 peak, -14.3%, between the GFC and dot-com paths; Turkey joins Pakistan's pledge to back Saudi Arabia; ECB survey consumer inflation expectations up sharply; TrendForce glass-fiber cloth squeeze lifts PCB prices; Goldman sees memory near 40% of hyperscaler capex in 2028; Nvidia $290M crypto-sales settlement; repeats and dups listed",
+  "body": "# Small items, Nov 29 evening\n\n| Theme | Item | Basis | Owner |\n|---|---|---|---|\n| combo:HENRY/qqq-drawdown | QQQ's October plus November return is -12.0% (Sep 30 close $739.77 to Nov 27 $650.99), **third worst since QQQ began (1999)**, behind 2000 (-29.0%) and 2008 (-25.2%); next is 2018 (-8.8%). To finish better than 2018 QQQ needs about +3.6% on Monday, the last trading day of November, on WALTER's price basis (OddStats says about +3.25%; likely a dividend or close-basis difference) | OddStats 14:01Z; **WALTER checked** on Yahoo daily closes, not dividend-adjusted, 2026-11-29 23:56Z | HENRY |\n| combo:HENRY/qqq-drawdown | Chart: QQQ 38 trading days after the peak, now about -14% vs the dot-com path about -27% and the GFC path about -5% at the same point (stooq data) | OddStats 14:33Z chart read; WALTER: peak Oct 6 close $759.66, Nov 27 -14.3%, 37 sessions after the peak day | HENRY |\n| combo:FALCON/saudi-defence | 'Pakistan and Turkey pledge to support Saudi Arabia against Houthi attacks under defense pact' (AP, 11/27 17:09Z). Turkey is new to the BOARD by my search (Pakistan troops were on 20261129-006) | title only; which pact Turkey is party to not read (do not merge with the Mecca Joint Deterrence Agreement without reading) | FALCON |\n| combo:FALCON/iran-internal | 'IRGC-affiliated Sunni cleric killed in southeastern Iran by unidentified gunmen' (Jerusalem Post, 11/29) | title only | FALCON |\n| combo:HANS/ecb-expectations | 'Euro zone consumers sharply increase inflation expectation, ECB survey shows' (Yahoo/Reuters, 11/27) | title only; figures not read | HANS |\n| combo:VULCAN/memory-input-cost | 'Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028' (TIKR, 11/29); 'AI Demand Squeezes Glass Fiber Cloth Supply and Drives Up PCB Prices, LED display costs +2% QoQ in 4Q26' (TrendForce, 11/24) | titles only | VULCAN |\n| combo:VULCAN/nvidia-legal | 'Nvidia Agrees to Pay $290M to Settle 2018 Crypto-Sales Suit' (FourWeekMBA, 11/29); GPU_FINANCE review closed NOTE: not GPU collateral or depreciation | title only; source not reviewed | VULCAN |\n| combo:WATT/ercot-data-centers | 'ERCOT targets Dec. 10 report on data-center impacts Comal County raised' (comal.news) | title only | WATT |\n| combo:CRUISE/demand | 'Viking Has Already Sold More Than Two-Thirds of Its 2027 Cruise Capacity' | title only | CRUISE |\n\n**Repeats (already carded; event date first carded):** United Fidelity closure x4 titles = 20261127-020; Huang resigns (Fortune, 18 days stale) = 20261112-002; NYC rent freeze upheld x2 = 20261125-043; LA M5.0 quake and Chevron El Segundo flaring x3 = 20261129-005; Walter insurer $12.3B = 20261129-006; Europe gas cold snap = 20261129-006; PJM fast hook-ups (Bloomberg 11/17) = 20261117-024; Microsoft M365 'Code Red' = 20261124-018; ARTEX = 20261119-011; BoE AI warning = 20261126-005 (BoE FSR); Florida Amendment 3 explainer = 20261104-047. PJM Max Gen Alert for Oct 13 (48 days stale) not carded, October event. Houthi Jeddah claim = card 015; Spain result = card 016. All other titles NO-ACTION (batch manifest).",
+  "source": "@OddStats X posts 2026-11-29 (Will bookmarks); Research-Intake news.json 2026-11-29 (22:11Z collection); Yahoo QQQ closes read 23:56Z",
+  "action": [],
+  "info": [
+   "HENRY",
+   "FALCON",
+   "HANS",
+   "VULCAN",
+   "WATT",
+   "CRUISE",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "confidence": 0.7,
+  "confidence_language": "QQQ figures checked against price closes; all other rows are titles only",
+  "cluster": "MISC",
+  "domain": "MISC",
+  "entities": [
+   "QQQ",
+   "OddStats",
+   "Pakistan",
+   "Turkey",
+   "Saudi Arabia",
+   "ECB",
+   "TrendForce",
+   "Goldman Sachs",
+   "Nvidia",
+   "ERCOT",
+   "Viking"
+  ],
+  "dispatch_note": "Small-items fold (charter 10.6), info only, no asks. TERRY reads by BOARD (QQQ base rate ahead of Monday).",
+  "route_summary": "Small items Nov 29 evening: QQQ Oct-Nov third worst since 1999 (checked), Turkey pledge, ECB expectations, memory capex, dups"
+ }
+]

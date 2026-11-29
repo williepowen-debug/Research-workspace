@@ -1,13 +1,30 @@
 {
-  "kind": "fetched",
-  "checked_at": "2026-11-29T20:30:14Z",
-  "items": 0,
+  "kind": "marked",
+  "checked_at": "2026-11-29T23:58:39Z",
+  "items": 2,
   "scan": {
-    "checked_at": "2026-11-29T20:30:14Z",
-    "head_checked_at": "2026-11-29T20:30:14Z",
+    "checked_at": "2026-11-29T23:54:12Z",
+    "head_checked_at": "2026-11-29T23:54:11Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 1
+    "attempts": 3
   },
-  "review_recorded": false
+  "review_recorded": true,
+  "read_counts": {
+    "fully_read": 2
+  },
+  "dispositions": {
+    "FOLD": 2
+  },
+  "follow_ups": [
+    {
+      "id": "2127040248966504872",
+      "ref": "AGENTS/WALTER/research/2026-11-29_walter-5b/cards-015-017.json#SIG-W-20261129-017"
+    },
+    {
+      "id": "2127048357025886619",
+      "ref": "AGENTS/WALTER/research/2026-11-29_walter-5b/cards-015-017.json#SIG-W-20261129-017"
+    }
+  ],
+  "requests": []
 }
