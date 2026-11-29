@@ -1,11 +1,13 @@
 # WALTER — LAST COMPLETION
 
-Updated 2026-11-29T18:52:00Z, Claude Code Opus 5.5 (claude-opus-5-5), WALTER session walter-3c on the desktop, Sunday boot on Will's launch (13:31 ET). **Tier 1 light closeout, full deferred** (second breadcrumb since the 11/27 full closeout). Prior record verbatim at research/2026-11-29_boot/LC-ROTATED.md (the 11/28 03:44:58Z light closeout, and through it the earlier rotations); open items there stay binding unless closed below.
+Updated 2026-11-29T20:34:00Z, Claude Code Opus 5.5 (claude-opus-5-5), WALTER session walter-5b on the desktop, re-boot on Will's launch (15:27 ET) after the host crashed during walter-3c (whose last commit was 67af280a21, 15:20 ET). **Tier 1 light closeout, full deferred: THIRD breadcrumb since the 11/27 full closeout, so a Tier 2 full closeout is now owed (charter trigger).** This file carries walter-3c's 18:52Z record forward with its post-closeout legs added; walter-5b boot receipt research/2026-11-29_walter-5b/BOOT-RECEIPT.md. Prior record verbatim at research/2026-11-29_boot/LC-ROTATED.md (the 11/28 03:44:58Z light closeout, and through it the earlier rotations); open items there stay binding unless closed below.
 
 ## RESUME — do these first
 
 **Where it stands:** no US session since the 13:00 ET 11/27 close; next session Mon 11/30 (Brent January expires; oil futures reopen 18:00 ET Sunday). **Refresh VIX and S&P before the first reply in market hours.** Research-Intake marked through data/2026-11-29/news.json (collector 13:31Z 11/29). BOARD 2,432. PROME is running desk waves today in this checkout (wave 2 live per PROME message received before 13:47 ET; more this afternoon: OTTO, CRUISE, FERT, WATT, CYPHER; held for Will: FLG, REGINALD, OZK, WAL, GIBBS, TERRY).
 
+0. **Spain result card OWED (HANS):** count partial at about 26% by the last search (20:34Z); PP about 128 to 131, PSOE about 114, Vox about 44 to 49; PP+Vox reported 173 to 184 against 176 needed (outlets, Interior Ministry not read). Card at a near-final count; say plainly whether PP+Vox reach 176 and with whom (UPN's 2 seats are counted in some tallies). Spanish bonds trade Mon 11/30.
+0b. **California storm Mon night to Tue (cards 011, 014):** watches only; a Flash Flood Emergency or a record river level is IMMEDIATE (7j).
 1. **St. Johns OBSERVED above record (card 007, IMMEDIATE):** Sanford 9.1 ft (record 8.96), DeLand 6.41 (record 6.33) at 17:30Z 11/29, NWPS provisional; NWS: Sanford crest 9.2 tonight, 9.0 to 9.2 all week; DeLand 6.6 early this week. CORAL wakes Monday at its own row (PROME, on CORAL's weekend rule). **Tell PROME at once (it wakes CORAL and AEOLUS) if a warning names an apartment or condo building, or Sanford is observed or forecast at 9.5 ft** (first apartment building in the NWS impact table). Run flood_alerts.py at every boot and closeout.
 2. **United Fidelity (cards 020, 022, 002, 003):** watch the OCC and First Citizens releases (not read), loss-share terms, the parent's notes and preferred, KRE and regional banks at Monday's open, any second failure (search 11/29 found none, search-level). DEWEY's PCA-directive item contradicts PROME's own SYNTHESIS text (PROME's).
 3. **OPEC+ (card 004):** BRENT reads the JMMC and full-ministerial releases on its 11/30 row; a confirmed Q1 2027 rollover or a 2027 baseline decision is the next card.
@@ -17,7 +19,7 @@ Updated 2026-11-29T18:52:00Z, Claude Code Opus 5.5 (claude-opus-5-5), WALTER ses
 8. **Search, do not only read, each IMMEDIATE-if event at boot** (unchanged list in LC-ROTATED item 4: Ras Tanura statement or resumption, Kharg escort or a US-Iran naval exchange, Saudi Red Sea hits, Jazan restart, a numbered Chinese countermeasure or final Section 301 notice, a record river or tide, a flash flood emergency, a further US bank failure). 11/29 searches for Ras Tanura, Kharg escort and a bank failure found nothing (search summaries, not proof).
 9. **Carried (unchanged):** LC-ROTATED items 6 and the clocks there (GDPNow 12/1, FT-900 12/8, Estonia crossings 12/1, tanker-cost watch 11/30, ICE First Look to 11/30, Nvidia 10-Q, Oracle 10-Q about 12/15, flood_alerts review 12/2, MEMORY check 12/3, WQ-757 12/4, title-skim review 12/14, Census advance indicators 12/28, Section 301 comments 1/5, MOFCOM 公告46 clause 2 to 2027-01-27, YUR-010 by 12/03, Kazakhstan unsecond-sourced, HANS THRESHOLDS.tsv 87% of budget (HANS owns), the MEMORY 73 helper-brief CHECKLIST 1.5 proposal owed). REQ-PROME-20261016 (vulcan intake design): the ai-financing measurement it asked for is now written; PROME decides at DOCKET L1148.
 
-Calendar coverage cutoff: 2026-11-29T18:52:00Z (research/2026-11-29_boot/CALENDAR-RECONCILIATION.tsv: OPEC+ 11/29 owner-completed and carded 004; JMMC/ONOMM release owner-open (BRENT 11/30); China NBS PMI 11/30 01:30Z not yet elapsed; prior 2026-11-28T03:43:19Z).
+Calendar coverage cutoff: 2026-11-29T20:34:00Z (research/2026-11-29_walter-5b/CALENDAR-RECONCILIATION.tsv: Spain election count PUBLISHED-UNREVIEWED partial, card owed; NBS PMI not elapsed. Prior cutoff 2026-11-29T18:52:00Z, research/2026-11-29_boot/CALENDAR-RECONCILIATION.tsv: OPEC+ 11/29 owner-completed and carded 004; JMMC/ONOMM release owner-open (BRENT 11/30); China NBS PMI 11/30 01:30Z not yet elapsed; prior 2026-11-28T03:43:19Z).
 
 ## STATUS
 
@@ -25,7 +27,7 @@ Tier 1 light closeout at 2026-11-29T18:52:00Z; full deferred (two breadcrumbs). 
 
 ## CHANGED
 
-Cards 20261129-001 to -013 (13; 012 Gulf and 013 ECB from the 14:36 ET news sweep; 008 to 010 from Will's bookmarks after re-authorization; 011 California Flood Watches on Will's 14:33 ET 'route the signals' re-check). Commits ac73a48725 (001 to 003), feadb8b27b (004 to 006), b94f39b46c (007), all on origin (safe-push CONFIRMED b94f39b46c); delivery rows reconciled (46 delivered). Corrections R1 COR-20261129-01 and -02; banners on 1127-018, -007, -020. Doorbell rows 12. Messages to PROME: card pointers for live waves, the CORAL wake recommendation (declined by PROME on CORAL's rule), the ai-financing record.
+walter-5b: card 20261129-014 (California Flood Watches widen, ROUTINE AEOLUS), commit 8c19b47528 on origin (pushed by PROME's safe-push in the shared checkout, origin cd4db50b55); SESSION_LOG entry for walter-3c's post-closeout legs; this receipt refreshed. walter-3c: Cards 20261129-001 to -013 (13; 012 Gulf and 013 ECB from the 14:36 ET news sweep; 008 to 010 from Will's bookmarks after re-authorization; 011 California Flood Watches on Will's 14:33 ET 'route the signals' re-check). Commits ac73a48725 (001 to 003), feadb8b27b (004 to 006), b94f39b46c (007), 4eaf9a45bb (008 to 010), fbdb9bca21 (011), 2c3e22a1f5 (012), 757c3b6c82 (013), 67af280a21 (United Fidelity news report for Will), all on origin; delivery rows reconciled (77 of 77 for 20261129 incl. 014). Corrections R1 COR-20261129-01 and -02; banners on 1127-018, -007, -020. Doorbell rows 12. Messages to PROME: card pointers for live waves, the CORAL wake recommendation (declined by PROME on CORAL's rule), the ai-financing record.
 
 ## RESULT
 
@@ -42,7 +44,7 @@ Cards 20261129-001 to -013 (13; 012 Gulf and 013 ECB from the 14:36 ET news swee
 
 ## WILL_NEEDS
 
-1. A full WALTER closeout on Will's word (two light breadcrumbs stacked).
+1. A full WALTER closeout (THREE light breadcrumbs stacked; charter trigger met). Includes the staleness sweep (15 days, cadence 14), memory review and retirement review.
 2. A short WALTER check this evening or Monday premarket would cover the Spain result, the St. Johns crest and the Brent expiry.
 
 ## FOLLOW-UP
@@ -60,18 +62,23 @@ Tier 1 light closeout, walter-3c, desktop, Sunday boot. Publication is not consu
 <!-- CLOSEOUT_RECEIPT_JSON
 {
  "schema": 1,
- "as_of": "2026-11-29T18:52:00Z",
+ "as_of": "2026-11-29T20:34:00Z",
  "next_review": "2026-11-30",
  "publication": [
   {"commit": "ac73a48725", "state": "published", "note": "20261129-001 to -003"},
   {"commit": "feadb8b27b", "state": "published", "note": "20261129-004 to -006"},
-  {"commit": "b94f39b46c", "state": "published", "note": "20261129-007 IMMEDIATE"}
+  {"commit": "b94f39b46c", "state": "published", "note": "20261129-007 IMMEDIATE"},
+  {"commit": "4eaf9a45bb", "state": "published", "note": "20261129-008 to -010"},
+  {"commit": "fbdb9bca21", "state": "published", "note": "20261129-011"},
+  {"commit": "2c3e22a1f5", "state": "published", "note": "20261129-012"},
+  {"commit": "757c3b6c82", "state": "published", "note": "20261129-013"},
+  {"commit": "8c19b47528", "state": "published", "note": "20261129-014 (walter-5b)"}
  ],
  "delivery": {
   "signal_date": "20261129",
-  "total": 46,
-  "delivered": 46,
-  "note": "reconcile_delivery_log --apply after b94f39b46c: 46 pending -> delivered. Delivered is not consumed. RED, PROME INFO by BOARD diff; TERRY by BOARD"
+  "total": 77,
+  "delivered": 77,
+  "note": "reconcile_delivery_log --apply after b94f39b46c (46), then walter-3c's later legs and walter-5b's 014 (3 rows, after cd4db50b55): 77 of 77. Delivered is not consumed. RED, PROME INFO by BOARD diff; TERRY by BOARD"
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
