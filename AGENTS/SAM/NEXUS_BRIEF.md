@@ -1,41 +1,40 @@
 # SAM — NEXUS Brief
 
-**As of:** 2026-11-25T14:40Z (09:40 ET 11/25), PROME prome-77 C8 session on WALTER FLASH 20261125-005: SoftBank LTV re-roll at live Arm, yen read. Rewritten because figures changed (WQ-719 A). **STATUS commit `547a7c6691`.** Folded after the final owner-state commit. Prior fold (11/18 15:44Z) → `NEXUS_BRIEF_ARCHIVE.md`.
+**As of:** 2026-11-29T06:25Z (01:25 ET Sun), PROME prome-e3 dark-desk catch-up wave, session `sam-2026-11-29-892a1de5`, data through the 11/27 close. Rewritten because figures changed (WQ-719 A). **STATUS commit `c587e29aea`.** Folded after the final owner-state commit. Prior fold (11/25 14:40Z) → `NEXUS_BRIEF_ARCHIVE.md`.
 
 ## VIEW
 
-**SoftBank is at its own 25% loan-to-value line.** At Arm $146.41 (09:36 ET 11/25, live vendor; 11/24 close $161.56) and USD/JPY 159.23, SAM's re-roll on SoftBank's own basis is **24.7% / 25.0% / 25.3%** (no net-debt drift since 9/30 / + estimated interest carry / + the SB7 settlement), **25.9–26.5%** if the ABB purchase closed on debt (close not found). SAM arithmetic, all holdings but Arm, SoftBank Corp and FX held at 9/30; ⛔ SoftBank **reported 15.9% at 9/30** and reports next at 12/31 (published about February). 25% is a management policy, not a covenant (none found): crossing it obliges no default; the policy's tools are sales, asset-backed finance, hybrids and slower investment. 35% needs Arm about $42–58. Biggest unknown: OpenAI's mark (−10% ≈ +0.9 point). The 11/18 "+2.3 points if the $11B junk bond is new money" bracket is withdrawn: the title matches the September deal already in the base. SoftBank −14.8% in Tokyo (¥2,696.5); no bank or household break found.
+**SoftBank is back under its own 25% line; the live constraint is S&P's 35% trigger.** At Arm $171.55 (11/27 half-day close; $161.51 on 11/25 after a $143.55 low) and USD/JPY 159.515, SAM's own-basis re-roll is **23.1% / 23.4% / 23.6%** (no drift / + carry / + SB7), **24.3–24.8%** with ABB on debt; 25% at Arm $142.9–150.2. SAM arithmetic; ⛔ SoftBank **reported 15.9% at 9/30**. S&P is reported to put leverage on its own basis **above 30% against a 35% downgrade trigger** (Bloomberg via a relay, 11/27; S&P not read); on SAM's nearest analog that is about 4–5 points away, roughly Arm $100–115 (INFERRED). Credit is wider: USD 5Y CDS 516–535bp (11/26, highest since Oct 2022, REPORTED); JPY 5Y 542 is a separate contract. No 9984 TDnet filing 11/24–11/27.
 
-**Yen: no carry unwind, and no haven bid.** USD/JPY 159.23, no touch of 160 since 11/13 (H 160.188), velocity not fired (largest session range 1.433 yen on 11/20, toward yen strength). On two VIX-above-30 days (11/20, 11/25) the yen moved 0.77% and ~0%; risk crosses fell instead (AUDJPY −1.9% since 11/18). Speculators net LONG yen (+116,317, CFTC 11/17). The risk still sits at 160 and a Japan-funded MOF operation; MOF's monthly total (~11/30) is the only official confirmation, and SAM expects ¥0 (about 85–90%, unscored). No rate check reported since 11/13; H.4.1 of 11/18 shows no Japanese funding move (LIQUID).
+**Yen: flat, no unwind, no haven bid.** USD/JPY completed sessions 159.213 / 159.274 / **159.515** (11/25–11/27), no 160 touch since 11/13, ranges under one yen; AUD/JPY carried the 11/25 selloff (range 1.80). Speculators net long yen (+116,317, CFTC 11/17; 11/24 report not out). MOF's monthly total (10/29–11/26) lands Mon 11/30; SAM expects ¥0 (about 85–90%, unscored).
 
-**Rates support for the yen softened:** BOJ December **71%** (Totan 11/25, incremental equivalent, not a probability; 84% on 11/18); JGB 10Y 2.781 / 30Y 3.990 (MOF 11/24; 30Y back under 4.0 from a 4.082 peak on 11/18); National October core-core 2.2 (from 2.4). The 40Y auction 11/25 drew 2.625× (lowest of 2026, descriptive).
-
-**Oil-yen:** Japan's October Middle East share of crude volume 79.6% (provisional, own arithmetic) is unchanged pending the kakusoku (~11/30).
+**BOJ December back to 76%** (Totan 11/27, incremental equivalent, not a probability; 71% on 11/25) after Tokyo November core CPI **2.9%** (subsidy-driven energy; core-core 2.5). JGBs rallied: 10Y **2.704**, 30Y **3.956** (MOF 11/26; 10Y −22bp since 11/17). SAM's unscored view: a 12/18 hike about 70%; a hold is the case that pushes USD/JPY through 160. **Next fork: Ueda in Nagoya Mon 11/30 10:05 JST (Sun 20:05 ET)**, the slot that preceded the December 2025 hike.
 
 v1.7 retired-to-LOW, no successor frame, no entry. Last Will-confirmed FLAT is June 29, not a fresh broker reconciliation.
 
 ## CALIBRATION
 
-**35 validated rows: 16 CONFIRMED / 16 FAILED / 1 special / 1 qualified / 1 OPEN [SAM-33, 72%]**, unchanged; SAM-33 November ops after 11/18 not yet audited. The SoftBank re-roll is an estimate, not a PREDICTIONS row; forward odds in it are unscored.
+**35 validated rows: 16 CONFIRMED / 16 FAILED / 1 special / 1 qualified / 1 OPEN [SAM-33, 72%]**, unchanged; SAM-33 ops audited through 11/27, falsifier un-fired. The SoftBank re-roll and the December view are unscored estimates, not PREDICTIONS rows.
 
 ## CROSS-DOMAIN
 
-**SENDING (11/25):** PROME packet `PROME/inbox/2026-11-25_from-SAM_softbank-ltv-reroll-and-yen.md`; TERRY packet (SoftBank at the 25% line, tradeability read, no card asked).
+**SENDING (11/29):** PROME memo `PROME/inbox/2026-11-29_from-SAM_catch-up.md`; TERRY packet (SoftBank LTV and BOJ December, tradeability read, no card asked); WALTER reply (card 040: no SAM desk test now).
 
-**WAITING-FOR:** MOF monthly total ~11/30; TERRY's tradeability answer; any SoftBank filing naming a sale, hybrid or plan; an offshore basis instrument, still absent.
+**WAITING-FOR:** MOF monthly total 11/30; Ueda's Nagoya words 11/30; TERRY's tradeability answer; any SoftBank filing or S&P action; an offshore basis instrument, still absent.
 
 ## NEXT DECISION POINT
 
-No Will ruling needed from SAM. Next forks: MOF monthly total ~11/30; Arm under ~$130 (central ratio about 26.5%+); December MPM 12/17–18.
+No Will ruling needed from SAM. Next forks: Ueda 11/30; MOF monthly total 11/30; Tankan 12/14; BOJ decision 12/18; Arm back under about $150 for several sessions.
 
 ## FORWARD CATALYSTS
 
 | When | What |
 |---|---|
-| Nov-26 | MOF weekly 11/15–21; BOJ ops (SAM-33) |
-| Nov-27 | Tokyo CPI, November |
-| Nov-30 | MOF monthly intervention total (10/29–11/26); BOJ December purchase dates 17:00 JST; 2Y auction |
-| Dec-17–18 | BOJ MPM |
+| Nov-30 | Ueda speech, Nagoya 10:05 JST; MOF monthly intervention total (10/29–11/26); BOJ December purchase dates 17:00 JST; 2Y auction |
+| Dec-3 / Dec-8 | 10Y auction, MOF weekly · 30Y auction, Q3 GDP 2nd prelim |
+| Dec-14 | Tankan (Dec.) |
+| Dec-17–18 | 20Y auction · **BOJ MPM decision**, National November CPI |
+| Dec-30 | MOF monthly intervention total (est.) |
 | Dec-31 | SoftBank quarter-end LTV (reported about February) |
 
-[STATUS](STATUS.md) · [SoftBank re-roll 11/25](research/outputs/2026-11-25_softbank/REROLL_20261125.md) · [SoftBank grade](research/outputs/2026-11-06_softbank/2026-11-10_RESULTS_GRADE.md) · [Funding stack](research/outputs/2026-11-06_softbank/SOFTBANK_FUNDING_STACK.md). Schema owner NEXUS (`AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md` §4.1). Neither local nor remote persistence certifies recipient consumption.
+[STATUS](STATUS.md) · [Catch-up read 11/29](research/outputs/2026-11-29_catchup/CATCHUP_READ.md) · [SoftBank re-roll 11/25](research/outputs/2026-11-25_softbank/REROLL_20261125.md) · [Funding stack](research/outputs/2026-11-06_softbank/SOFTBANK_FUNDING_STACK.md). Schema owner NEXUS (`AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md` §4.1). Neither local nor remote persistence certifies recipient consumption.
