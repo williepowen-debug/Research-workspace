@@ -1,6 +1,6 @@
 # Dark-desk catch-up, 2026-11-29: results
 
-**Written:** 2026-11-29 01:55 ET (`date`), PROME context `892a1de5` (prome-e3, desktop). **Authority and brief:** `BRIEF.md` in this folder. Fifteen desk sessions (in-process desk agents, Opus), launched 01:13 to 01:29 ET, the last closed out 01:52 ET. Every memo was read by PROME and filed to `PROME/inbox/processed/2026-11-29_from-<DESK>_catch-up.md`; every launch row on `PROME/state/ORCH_LOG.tsv` has its receipt row (`orch_closeout.py --date 2026-11-29`: 0 pending). The memos hold the detail; this table is the index. Figures are the desks', with their dates; PROME recomputed none of them except where the Checked column says so.
+**Written:** 2026-11-29 01:53 ET (`date`), PROME context `892a1de5` (prome-e3, desktop). **Authority and brief:** `BRIEF.md` in this folder. Fifteen desk sessions (in-process desk agents, Opus), launched 01:13 to 01:29 ET, the last closed out 01:52 ET. Every memo was read by PROME and filed to `PROME/inbox/processed/2026-11-29_from-<DESK>_catch-up.md`; every launch row on `PROME/state/ORCH_LOG.tsv` has its receipt row (`orch_closeout.py --date 2026-11-29`: 0 pending). The memos hold the detail; this table is the index. Figures are the desks', with their dates; PROME recomputed none of them except where the Checked column says so.
 
 | Desk | Dark | Status | What changed | Grades | To TERRY | Checked by PROME |
 |---|---|---|---|---|---|---|
