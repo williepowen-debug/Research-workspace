@@ -63,3 +63,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-25T18:39:36Z	COR-20261117-02	noted	MANUAL	Correction of 20261116-005 item 8 Credit Acceptance part; CRUISE used only the NCLH part of item 8 (KB-CRU-261); receipted NO-OP
 2026-11-29T06:20:26Z	SIG-W-20261127-001	info-only	INBOX_WALTER	Correction of 20261116-005 item 1 (SoftBank junk bonds = Sept deal). CRUISE never logged it. COR-20261127-01 receipted NO-OP
 2026-11-29T06:20:26Z	SIG-W-20261127-019	acted	INBOX_WALTER	CRUISE line: Carnival 8-K 11/27 items 5.02/9.01 read at EDGAR, CEO 2022 grant amended (KB-CRU-271 combo:cruise-governance). Other lines not CRUISE
+2026-11-29T18:55:58Z	PROME-20261129-READER-SWEEP	acted	MANUAL	6 rows worked (B 3, C 3): OPERATORS.md FROZEN; ratings and CARL/FALCON rows refreshed; STATUS Stale_By wording fixed; low-point schedule re-dated to the 10-K; memo PROME/inbox/2026-11-29_from-CRUISE_fix-now.md (KB-CRU-275..277)

@@ -52,3 +52,18 @@ Full read: `research/2026-11-11_catchup/RESULT.md`. Ladder memo archived (CADENC
 - ✅ **`VX-CRU-02` re-spec DONE 10/29 — WQ-532 RULED A** (Will 10/28 23:55 ET, *"532 A approve"*): re-labelled an OBSERVATION line with no colour and no weight; the retired level band is kept in the row's Notes cell. No other vector moved under that ruling. PROME verifies the cells at the artifact (root rule #10).
 - ✅ **WATCH maintenance completed 10/25:** `TRADE.md` now reconciles the refinancing and contract conditions; old text preserved in `domain/sources/TRADE_archive_2026-10-25.md`. NCLH remained WATCH 3 / no card at that date (2 since 11/6, WQ-628 A); CCL retired under WQ-427. Model refresh requires actual Q3 cash/debt/availability; no new endpoint estimate supplied.
 - ✅ **PROME answered all three asks 10/14 ~20:5x ET, each verified at the artifact by CRUISE:** ① **DOCKET L452 RESOLVED** on KB-CRU-149 (`46569038c`), not re-dated. ② **WQ-427 RULED 2026-10-14 21:01 ET — Will verbatim *"Approve 426 and 427"*** (record `PROME/proposals/2026-10-14_wq426-427-RULED.md`, `7c761f28b`): `TRADE.md` row 2 (CCL WATCH, WQ-218 ②) **RETIRED → Rejected / Exited**; row 1 (NCLH) untouched; no position involved. **Recorded here and in `TRADE.md` (root rule #10).** ③ **`WATCH_FOR["CRUISE"]` LANDED** — the seven 10/2 phrases, identical in the live lane (`~/Research-Intake` `4a16fb0`) and the FORGE mirror (`4518cacc6`); both configs load and agree.
+
+---
+
+*Rotated verbatim from `STATUS.md` 2026-11-29 afternoon (fix-now session, read-cap rotate tier):*
+
+## November 25 — aged-inbox drain (no score moved at the latest close)
+
+| Item | Result | Consequence / limit |
+|---|---|---|
+| **Carnival band (`VX-CRU-01`)** | Raw closes vs $33.99: 11/19 $27.57 (−18.89%), **11/20 $26.59 (−21.77%) ORANGE(3)**, 11/23 $27.91 (−17.89%), 11/24 **$28.40 (−16.45%) YELLOW(2)** | ORANGE for one close, a market day (CCL −3.55%, S&P ETF −3.64%, equal-weight ETF −1.98%). State at latest close YELLOW(2), desk 9/20 (10/20 on 11/20 only). 11/24 close is 4.44% above the ORANGE line $27.192. KB-CRU-264 |
+| **Norwegian revolver (L715)** | Reversal window closed Mon 11/23: EDGAR lists no NCLH 8-K 11/14–11/25 (only the 11/16 13G) | NOT SPRUNG stands, provisional until the FY26 10-K (L1074). Press pages not read, so CONDITIONAL. KB-CRU-265 |
+| **Elliott in Norwegian** | 13F-HR (filed 11/16): **17,686,000 shares at 9/30**, up from 14,686,000 at 6/30 (+20.4%), $259.3M | About 3.9% of the class in common stock; the February "above 10%" press figure likely includes swaps a 13F does not show. Holder flow, no business read. KB-CRU-266 |
+| **High-yield spread** | HY OAS 343 bp 11/17, B tier 368 bp (LIQUID's >320 rule MET) | Norwegian is a B-tier issuer; no Norwegian bond spread measured; moves no score. KB-CRU-267 |
+| **Inbox and records** | 4 WALTER cards (KB-CRU-266..268, one not CRUISE's); COR-20261117-02 and COR-20261123-13 receipted NO-OP; WQ-670 A verified as encoded; 8 KB rows past Stale_By retired, 1 re-dated | KB-CRU-269, `inbox/RECEIPT.md`, `research/2026-11-25_drain/` |
+| **Trade read** | No new investment implication: a one-close market-driven ORANGE on a name with no trade path (CCL retired, WQ-427) and an activist adding in Q3 do not change the Norwegian WATCH 2 read | No TERRY packet |
