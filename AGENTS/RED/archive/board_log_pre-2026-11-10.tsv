@@ -1,0 +1,15 @@
+# FROZEN - rows rotated VERBATIM from board_log.tsv by scripts/board_log_append.py --rotate; read-only history. boot.py section 5 reads this file.
+timestamp_read	signal_id	disposition	source	notes
+2026-11-06T18:35	SIG-W-20261106-048	acted	BOARD	Corrects 043; COR-20261106-48 APPLIED to KB-RED-112; Qatar line now paraphrase, denied
+2026-11-06T18:35	SIG-W-20261106-049	noted	BOARD	Michigan prelim 51.0, LR 3.4; interviews end 11/02; KB-RED-111 member; count once
+2026-11-06T18:35	2026-11-06_from-ISHM_october-class8-j2	noted	INBOX_GENERAL	No J2 condition fires; ask none; KB-RED-110 counterevidence, not a credit member
+2026-11-10T10:12	2026-11-09_from-PROME_STATUS-line-78-predates-the-respec	deferred	INBOX_GENERAL	Read 11/09 boot; CHG-045 canon cell fix owed at the 11/11 wake (D:L1064); left in inbox as the pickup
+2026-11-10T10:12	SIG-W-20261106-053	info-only	BOARD	Info-cc; title read at the 11/09 boot, body unread; FALCON graded the Iran set 11/09 (no mark moved); no RED line
+2026-11-10T10:12	SIG-W-20261106-054	info-only	BOARD	Info-cc; title read at the 11/09 boot, body unread; FALCON graded the Iran set 11/09 (no mark moved); no RED line
+2026-11-10T10:12	SIG-W-20261106-055	info-only	BOARD	Info-cc; title read at the 11/09 boot, body unread; FALCON graded the Iran set 11/09 (no mark moved); no RED line
+2026-11-10T10:12	SIG-W-20261106-056	info-only	BOARD	Info-cc; title read at the 11/09 boot, body unread; FALCON graded the Iran set 11/09 (no mark moved); no RED line
+2026-11-10T10:12	SIG-W-20261107-001	info-only	BOARD	Info-cc; title read at the 11/09 boot, body unread; FALCON graded the Iran set 11/09 (no mark moved); no RED line
+2026-11-10T10:12	SIG-W-20261107-002	info-only	BOARD	Info-cc; title read at the 11/09 boot, body unread; FALCON graded the Iran set 11/09 (no mark moved); no RED line
+2026-11-10T10:12	SIG-W-20261107-003	info-only	BOARD	Info-cc; title read at the 11/09 boot, body unread; FALCON graded the Iran set 11/09 (no mark moved); no RED line
+2026-11-10T10:12	SIG-W-20261108-001	info-only	BOARD	Info-cc; title read at the 11/09 boot, body unread; FALCON graded the Iran set 11/09 (no mark moved); no RED line
+2026-11-10T10:12	SIG-W-20261108-002	info-only	BOARD	Info-cc; title read at the 11/09 boot, body unread; FALCON graded the Iran set 11/09 (no mark moved); no RED line

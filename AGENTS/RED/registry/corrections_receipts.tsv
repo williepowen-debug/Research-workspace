@@ -129,3 +129,8 @@ receipt_date	correction_id	action	note
 2026-11-26T16:50Z	COR-20261125-23	NO-OP	scope=S70 2026-11-26 RED info-cc only: kill strings grep of AGENTS/RED found 0 hits so RED never carried the corrected line (instrument check, body not re-read); 
 2026-11-26T16:50Z	COR-20261125-35	APPLIED	artifact=AGENTS/RED/workbook/KB.tsv#KB-RED-109; validation_ref=NONE; 
 2026-11-26T16:50Z	COR-20261125-36	APPLIED	artifact=AGENTS/RED/workbook/KB.tsv#KB-RED-109; validation_ref=NONE; 
+2026-11-29T06:27Z	COR-20261127-01	NO-OP	scope=RED carries no SoftBank 11B November junk-bond claim, grep of RED surfaces 2026-11-29 found none; 
+2026-11-29T06:27Z	COR-20261127-02	NO-OP	scope=RED cites no Mokhber quote, Ras Tanura halt, DDTL guarantee count or SoftBank 542 CDS, KB-RED-109 SoftBank 466/471 is LIQUID DTCC 11/24, a different print; 
+2026-11-29T06:27Z	COR-20261127-03	NO-OP	scope=RED carries no Russia jet fuel ban claim, grep 2026-11-29 found none; 
+2026-11-29T06:27Z	COR-20261127-04	NO-OP	scope=RED carries no US carrier count, grep 2026-11-29 found none; 
+2026-11-29T06:27Z	COR-20261127-05	NO-OP	scope=RED carries no France recession verdict, grep 2026-11-29 found none; 

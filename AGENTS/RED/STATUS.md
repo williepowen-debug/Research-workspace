@@ -1,4 +1,5 @@
 # RED STATUS
+**S71 2026-11-29 01:3x ET (from `date`; desktop, Claude Code Opus 5.5; PROME prome-e3 dark-desk catch-up, session red-2026-11-29-892a1de5; first ending of the day): **HOLD 72 · net-bear 69, unchanged; no hypothesis weight moved.** **VX-RED-006 Zweig thrust RESOLVED-CORRECT** on its letter: SPY 728.32 [11/27 half day] > 683.39 [11/28/2025]; equal weight beat cap weight over the window (RSP +14.0% vs SPY +6.6%); counted once at the next re-derivation (at most −1 Acute, discretionary). **FT-11 window 11/18→11/25 FUNDAMENTAL** (DGS30 −17 / 30s5s +7 / dBE −7 / d2Y −19 / fly +7), no cofire, no weight; 11/19→11/27 unread (H.15 11/27 unposted). **SKEW exit 0 of 4** (145.90 [Cboe 11/27]). **LIQUID confirmed the breadth challenge on composition** (BB ex-tech and AI +28.9bp, 89% of bonds wider, ML-RED-340); the decisive decoupling test is NOT MET through 11/25 and the 11/27 BB cell (an S&P +1.60% day) is armed for ~Mon 11/30. Logged, no weight: United Fidelity Bank failure 11/27 ($5.9B, DIF cost $1.83B; KB-RED-110), SoftBank loan-to-value above 30% vs a 35% downgrade trigger (KB-RED-109). Nvidia 10-Q still unfiled at 01:3x ET 11/29. Tape [FRED]: HY 377 / BB 228 / B 413 / CCC 1,417 / IG 99 [11/25]; VIXCLS 28.29 [11/25], ^VIX 23.81 [11/27 vendor close]; 5y5y 2.14 [11/27]; 30Y 5.24 [11/25].**
 **S70 2026-11-26 11:4x ET (from `date`; laptop, Claude Code Opus 5.5; Will's window, PROME prome-80 task list; not a closeout): **HOLD 72 · net-bear 69, unchanged; no hypothesis weight moved.** **FT-10 outcome GRADED CORRECT** at horizon (30th obs VIXCLS 26.36 [11/24]; window max 35.89 [11/20]); a grade moves no weight; the fire was a tech and gamma tail bid, not war or credit foresight (ML-311). **FT-11 window 11/17→11/24 FUNDAMENTAL** (DGS30 −16 / 30s5s +5 / dBE −9 / d2Y −17 / fly +1), no cofire, no weight; 11/18→11/25 unread (DGS30 11/25 unposted). **VX-RED-021 FLIPPED-BEAR** (55/45 → 30/70) on its letter: HY >320 s=3 and VIXCLS >22 on 7 closes [11/16–11/24]; count written post-print, labelled, did not decide it (ML-RED-338); no hypothesis weight, both legs already executed (FT-02, FT-06). **CHG-RED-057 MODERATE** graded early: Nvidia 10-Q not on EDGAR 11:44 ET; re-review 12/04. **Challenge to PROME's "narrow AI unwind" (ML-RED-337, MODERATE):** BB OAS 183 → 225 and B 339 → 405 [11/12 → 11/24] against HY 320 → 372: broad, not tail; SOFR flat, so "funding untouched" holds. FT-10 operative basis cell: withdrawn 0.79% rate removed (DAEDALUS flag 2). Tape [FRED]: HY 372 / CCC 1,405 / IG 98 [11/24]; SKEW 142.06 [Cboe 11/25]; 5y5y 2.11 [11/24]; claims 189K [11/21].**
 **S70 closeout 2026-11-26 12:4x ET (from `date`; Will's word 12:41 ET): no weight moved after the line above. Added: BB composition, Technology 11.16% of the HYBB proxy [11/25] (KB-RED-117); driver reading "narrow trigger, broad transmission" with PROME's four challenges dispositioned, 1–3 ACCEPTED, 4 IN PART (ML-RED-339); the decisive test is now BB >229 with VIXCLS <35.89, or BB wider on an S&P up day; LIQUID tests flows and composition Fri 11/27 (packet). NEXUS_BRIEF vS70.**
 **The whole prior STATUS (S69 vintage, 29,350 B, crc32 `1264782545`) folded VERBATIM → [`reports/2026-11-26_S70_status_prior_version_folded.md`](reports/2026-11-26_S70_status_prior_version_folded.md); the S69 to S55 headers and every earlier fold pointer are inside it.**
@@ -20,7 +21,7 @@
 | **Soft Landing** | **4%** | −1 S52 MECHANICAL (FT-08 offset) | FT-12 HY <260 s=3 (+2; 74bp away (334 [11/09])) · FT-05 claims >250 (−) · RED-23 RESOLVED CORRECT 11/06, +69.0K, S41 move stands |
 | **Policy Rescue** | **3%** | **−1 S57 DISCRETIONARY** (FOMC 10/28 hold, two hike dissents) | ORACLE December 9: hold 3.5 / +25 85.5 / +50 11.8 [11/11 09:45 ET, KB-ORC-133] — attribution is ORACLE's, not RED's · held S63 (same hawkish root S57 used) |
 
-**Net-bear 69 = Stag 34 + Acute 20 + War 15 · Managed + Rescue 27 · Soft 4 · sum 100.** Trail: S41 58 → S51 60 (discretionary) → S52 63 (FT-08) → S52b 65 (FT-10) → S55 68 (FT-02) → S56 69 (bank tree, pre-stated) → S57 68 (discretionary) → S63 67 (discretionary re-derivation) → **S68 69 (FT-06 exit, mechanical)**. Next re-derivation: after the 12/04 payrolls or any registered fire, whichever is first. The S58 to S60-e input ledgers were consumed by S63 (folded verbatim; see header). **Input ledger for the next re-derivation [S70 2026-11-26], consumed by nothing yet:** the 11/20 risk-off week (VIXCLS 35.89, HY 376, S&P −3.70%, the Nvidia SEC report) and the tier-breadth print (BB 183 → 225, B 339 → 405 [11/12 → 11/24], ML-RED-337) are ONE root, counted once; VX-RED-021's flip is NOT an input (its legs executed via FT-02 and the FT-06 exit).
+**Net-bear 69 = Stag 34 + Acute 20 + War 15 · Managed + Rescue 27 · Soft 4 · sum 100.** Trail: S41 58 → S51 60 (discretionary) → S52 63 (FT-08) → S52b 65 (FT-10) → S55 68 (FT-02) → S56 69 (bank tree, pre-stated) → S57 68 (discretionary) → S63 67 (discretionary re-derivation) → **S68 69 (FT-06 exit, mechanical)**. Next re-derivation: after the 12/04 payrolls or any registered fire, whichever is first. The S58 to S60-e input ledgers were consumed by S63 (folded verbatim; see header). **Input ledger for the next re-derivation [S70 2026-11-26], consumed by nothing yet:** the 11/20 risk-off week (VIXCLS 35.89, HY 376, S&P −3.70%, the Nvidia SEC report) and the tier-breadth print (BB 183 → 225, B 339 → 405 [11/12 → 11/24], ML-RED-337) are ONE root, counted once; VX-RED-021's flip is NOT an input (its legs executed via FT-02 and the FT-06 exit). **Added S71 [2026-11-29]:** VX-RED-006 RESOLVED-CORRECT, one bull datum against Acute's 12-month timeline, at most −1 Acute, discretionary (tree branch A) · United Fidelity Bank failure 11/27 ($5.9B, DIF cost $1.83B, a known-weak name tracked since 11/11; KB-RED-110), a candidate Acute datum, weight to be argued, not assumed · LIQUID's composition result (ML-RED-340) is a measurement of the breadth root already counted, NOT a second input.
 
 **RECESSION NUMBER [published 9/6, DOCKET L272; re-derived S60 2026-11-06]: P(NBER recession BEGINNING in calendar 2026) = 4–12%, NO point estimate** (anti-anchoring disclosure: the crowd's 7.0% was read before any series was pulled; ORACLE's 4.5 and 4.0 were seen before the S60 judgment). ⚠️ Two forces straddle it: the 9/6 table's 'HY >320 with CCC >1100' clause is still met (334, 1,311 [11/09]) and pulls up; October payrolls and a window of 55 days, not 116, pull down, to about 3–9% on window scaling alone. Neither is derived, so the span holds (KB-092, ML-323). Claims 200K [w/e 11/07] (S63 check, no change). Next: 12/04 jobs. Derivation and the ORACLE independence disagreement → [`reports/2026-09-14_S45_status_rotation_folded.md`](reports/2026-09-14_S45_status_rotation_folded.md).
 
@@ -34,24 +35,24 @@
 4. **Vol says hedging, not crash.** SKEW fired (FT-10) while VIX sat 15–17.5 and the curve was in contango. Protection bought ahead of known dates is insurance until VIX confirms.
 5. **Oil flows are recovering under fire.** IEA: Gulf crude exports 13.9 Mb/d in Sept (>75% of prewar). Paper Brent ~105 and OVX 48.6 [10/14] are flat through confirmed sinkings.
 
-**S70 check [2026-11-26]:** point 1 **stronger** (5y5y 2.11 [11/24], lower than at S63's 2.15, through a 7-session VIX >22 run). Point 3 **WEAKENED on breadth**: BB 183 → 225, B 339 → 405 [11/12 → 11/24], IG 89 → 98; the widening is broad, not a CCC tail (ML-RED-337). Point 4 **broken as written**: VIX confirmed (35.89 [11/20]) and FT-10's outcome graded CORRECT. Point 5 split as at S63 (January Brent ~91; flows at a floor, BRENT). Point 2 unchanged.
+**S71 check [2026-11-29]:** point 3 stays WEAKENED: LIQUID measured BB ex-tech and AI +28.9bp, 89% of bonds wider (ML-RED-340). Point 5 unchanged. Others as S70. **S70 check [2026-11-26]:** point 1 **stronger** (5y5y 2.11 [11/24], lower than at S63's 2.15, through a 7-session VIX >22 run). Point 3 **WEAKENED on breadth**: BB 183 → 225, B 339 → 405 [11/12 → 11/24], IG 89 → 98; the widening is broad, not a CCC tail (ML-RED-337). Point 4 **broken as written**: VIX confirmed (35.89 [11/20]) and FT-10's outcome graded CORRECT. Point 5 split as at S63 (January Brent ~91; flows at a floor, BRENT). Point 2 unchanged.
 
 **The counter the bull must answer [as of 2026-11-26]:** HY 372 [11/24], 4bp under the 2026 high of 376 [11/20], with BB and B leading · a Fed weighing a hike into a third 0.3 core print (3-mo 3.66) · CCC 1,405 · AI-infrastructure credit priced as distressed (CoreWeave 5Y 1,314 clean [11/24], 9.75% Oct 2031 at 17.91% [11/25]) while its new loans still clear · Gulf infrastructure attacks continuing (Jazan, BRENT and FALCON).
 
 ## COUNTER-SIGNALS
 
-**Live counter-signal levels [S70 2026-11-26; FRED first-published unless named]:**
+**Live counter-signal levels [S71 2026-11-29; FRED first-published unless named; ICE cells dated 11/26 repeat 11/25 on the Thanksgiving holiday]:**
 
 | Signal | Level | Reads |
 |---|---|---|
-| 5y5y breakeven | 2.11 [11/24] | bull: lowest of the cycle read; no inflation scare in the selloff |
-| 30Y / 10Y / 2Y | 5.30 / 4.91 / 4.63 [11/24] | front-end-led rally since 11/13 (FT-11 FUNDAMENTAL) |
-| HY / BB / B / CCC OAS | 372 / 225 / 405 / 1,405 [11/24] | bear: broad widening (FT-02 exit 72bp away) |
-| IG / BBB OAS | 98 / 122 [11/24] | bear, mild: +9 / +11 since 11/12 |
-| SOFR | 3.94 [11/24] | bull: funding untouched |
-| VIX close / SKEW | 26.36 [11/24] / 142.06 [Cboe 11/25] | bear: 7 closes >22; tail bid eased |
+| 5y5y breakeven | 2.14 [11/27] | bull: near the cycle low; no inflation scare in the selloff |
+| 30Y / 10Y / 2Y | 5.24 / 4.85 / 4.61 [11/25] | front-end-led rally since 11/13 (FT-11 FUNDAMENTAL, four windows) |
+| HY / BB / B / CCC OAS | 377 / 228 / 413 / 1,417 [11/25] | bear: broad widening, LIQUID composition confirms (FT-02 exit 77bp away) |
+| IG OAS | 99 [11/25] | bear, mild: +10 since 11/12 |
+| SOFR | 3.95 [11/25] | bull: funding untouched |
+| VIX close / SKEW | 28.29 [FRED 11/25], 23.81 [vendor 11/27 half day] / 145.90 [Cboe 11/27] | bear, easing: 8 closes >22 through 11/25; 11/27 back toward 23 |
 | Claims | 189K [w/e 11/21] | bull: far from FT-05's 250 |
-| Brent paper | 91.51 [vendor 11/25] | bull for Stag's input-cost leg |
+| Brent paper | 90.84 [BZ=F vendor 11/27] | bull for Stag's input-cost leg (front-month basis; WALTER's January 95.44 settle is a different contract) |
 
 Live per-vector weights are `workbook/VX.tsv` (14 live vectors; VX-RED-021 flipped S70).
 
@@ -59,19 +60,19 @@ Live per-vector weights are `workbook/VX.tsv` (14 live vectors; VX-RED-021 flipp
 
 **Canonical: `registry/FALSIFICATION_TRIGGERS.tsv` (12 rows; columns per `workbook/SCHEMA.tsv`, never counted in prose).** `boot.py` evaluates live at every boot; `base_rate_review.py` prints FT-11's legs; `TRIGGER_OUTCOMES.tsv` grades fires at horizon. State tokens are copied from canon `state` [2026-11-26]; levels dated.
 
-| Row | Canon state | Live reading [S70 2026-11-26; FRED / Cboe, dated] |
+| Row | Canon state | Live reading [S71 2026-11-29; FRED / Cboe, dated] |
 |---|---|---|
 | **FT-01** HY<280 s=3 | ARMED; 0-of-3 · LOG-ONLY (S52 P4) | 372 [11/24]; round trip CLOSED 9/29 |
-| **FT-02** HY>320 s=3 | **FIRED 2026-10-16 obs (EXECUTED 10/21); exit armed <300 s=3; exit 0-of-3 [2026-11-24]** | 376 [11/20] · 363 [11/23] · 372 [11/24]; 72bp from the exit. Outcome ~1/13/2027 (KRE TR <0 over 60 obs from 69.81) |
+| **FT-02** HY>320 s=3 | **FIRED 2026-10-16 obs (EXECUTED 10/21); exit armed <300 s=3; exit 0-of-3 [2026-11-24]** | 363 [11/23] · 372 [11/24] · 377 [11/25]; 77bp from the exit. Outcome ~1/13/2027 (KRE TR <0 over 60 obs from 69.81) |
 | **FT-06** VIX<16 s=5 | **UN-FIRED (exited 2026-11-18 obs); EXIT EXECUTED 2026-11-19; NOT RE-ARMED** | re-arm needs a re-spec (S52 P6); none drafted. 11/26 VIX bar bridged (VIOLET D:L342) |
-| **FT-07** CCC>930 s=1 | FIRING-BANKED | 1,405 [11/24], +475 over the line; base rate = descriptor |
+| **FT-07** CCC>930 s=1 | FIRING-BANKED | 1,417 [11/25], +487 over the line; base rate = descriptor |
 | **FT-08** core CPI 3-mo ≥3.0 s=1 | FIRED 10/14 (EXECUTED) | 3.66 at Oct; exits at 12/10 only on Nov core ≤0.0 (RED-28) |
-| **FT-10** ^SKEW≥150 s=4 | **FIRED 10/14 (EXECUTED); exit 0-of-4 [2026-11-25]; outcome CORRECT graded 2026-11-26** | 142.06 [11/25] reset the 1 of 4 that 139.16 [11/24] opened; 11/26 has no SKEW bar |
-| **FT-11** Δ5 DGS30 ≤−10.2 (classifier) | CLASSIFIED FUNDAMENTAL [11/13-11/20, 11/16-11/23, 11/17-11/24]; no weight; re-armed | 11/17→11/24: −16 / +5 / −9 / −17 / fly +1. Second-path scanner still owed (ML-RED-336) |
-| **FT-12** HY<260 s=3 | ARMED; 0-of-3 | 112bp away |
-| FT-03 / 04 / 05 / 09 | ARMED, clear | Brent 91.51 [vendor 11/25] vs >130 / <75 · claims 189K vs >250 · 5y5y 2.11 vs >2.55 |
+| **FT-10** ^SKEW≥150 s=4 | **FIRED 10/14 (EXECUTED); exit 0-of-4 [2026-11-25]; outcome CORRECT graded 2026-11-26** | 145.90 [11/27]; exit 0 of 4 |
+| **FT-11** Δ5 DGS30 ≤−10.2 (classifier) | CLASSIFIED FUNDAMENTAL [11/13-11/20, 11/16-11/23, 11/17-11/24, 11/18-11/25]; no weight; re-armed | 11/18→11/25: −17 / +7 / −7 / −19 / fly +7. Second-path scanner still owed (ML-RED-336) |
+| **FT-12** HY<260 s=3 | ARMED; 0-of-3 | 117bp away |
+| FT-03 / 04 / 05 / 09 | ARMED, clear | Brent 90.84 [vendor 11/27] vs >130 / <75 · claims 189K [11/21] vs >250 · 5y5y 2.14 [11/27] vs >2.55 |
 
-**Soft watch lines [boot 2026-11-26]:** WL-01 VIX >23 and WL-02 VIX >20 FIRING (26.36 [11/24]) · WL-03 HY ≥280, WL-05/06 CCC >955/>1000 FIRING · WL-09 WAL <74 FIRING (70.76 vendor 11/25) · WL-11 Brent <95 price leg FIRING (flow leg BRENT's) · WL-07 USD/JPY >160 NEAR (159.30) · WL-08 KRE <67 clear (69.83) · WL-10 SPY day clear. Display only, no weight. **Structural bank leg: OZK + EGBN, two names** (CHG-027 DETERIORATION 10/22).
+**Soft watch lines [boot 2026-11-29]:** WL-01 VIX >23 and WL-02 VIX >20 FIRING (23.81 [11/27 vendor]) · WL-03 HY ≥280, WL-05/06 CCC >955/>1000 FIRING · WL-09 WAL <74 FIRING (71.38 vendor 11/27) · WL-11 Brent <95 price leg FIRING (flow leg BRENT's) · WL-07 USD/JPY >160 NEAR (159.51) · WL-08 KRE <67 clear (70.35) · WL-10 SPY day clear. Display only, no weight. **Structural bank leg: OZK + EGBN, two names** (CHG-027 DETERIORATION 10/22).
 
 ---
 
@@ -86,7 +87,7 @@ Live per-vector weights are `workbook/VX.tsv` (14 live vectors; VX-RED-021 flipp
 | **CHG-RED-055** | Self - RED-FT-11 v1.1 classifier (FLOW bran… | MODERATE-STRONG | ACTIVE | 12/15 | The FLOW branch is a shape test that a haven bid reproduces; BOND measured the buyback bid at ~30pct of new long-bond D… |
 | **CHG-RED-057** | PROME and fleet working model - AI funding… | MODERATE | ACTIVE | 12/4 | CURRENT [S70 2026-11-26]: MODERATE unchanged, graded early on available evidence (PROME prome-80 task, D:L1206). No qua… |
 
-*Generated from canon 2026-11-26 by `scripts/status_mirrors.py`: 57 rows, 5 open, 52 RESOLVED*. Do not hand-edit between the markers; `boot.py` §④ lists the open set live.*
+*Generated from canon 2026-11-29 by `scripts/status_mirrors.py`: 57 rows, 5 open, 52 RESOLVED*. Do not hand-edit between the markers; `boot.py` §④ lists the open set live.*
 <!-- /GEN:challenges -->
 
 **Live notes [prose — not a claim about the TSV; resolved-row notes folded S70]:**
@@ -100,10 +101,10 @@ Live per-vector weights are `workbook/VX.tsv` (14 live vectors; VX-RED-021 flipp
 
 ## TOP ADVERSARIAL PRIORITIES (live queue = `SCRATCH.md` § NEXT SESSION; dated headline only, 2026-11-26)
 
-1. 🟡 **Fri 11/27:** VX-RED-006 Zweig grade (SPY close > 683.39 = CORRECT) · FT-11 window 11/18→11/25 once DGS30 11/25 posts · SKEW exit count on the 11/27 bar.
+1. ✅ **Fri 11/27 items done S71 11/29:** VX-RED-006 CORRECT · FT-11 11/18→11/25 FUNDAMENTAL · SKEW exit 0 of 4. Armed: BB 11/27 cell (decoupling test) and FT-11 11/19→11/27, both ~Mon 11/30.
 2. 🟡 **11/30:** CHG-044, CHG-054, CHG-027 close-vs-carry · **12/04** payrolls → next discretionary re-derivation (ledger in § CURRENT ASSESSMENT) and CHG-057 (Nvidia 10-Q deadline).
 3. 🟡 **12/09** FOMC · **12/10** Nov CPI (RED-28) · **12/15** CHG-055, RED-31 · **12/31** RED-25/26/27/30 (⚠️ RED-27's HY <3.95 line is 19bp above the 3.76 high [11/20]) · ~1/28 EGBN Q4.
-4. 🟡 Owed: 22 fleet corrections unreceipted (boot 9e) · FT-11 second-path scanner (ML-RED-336) · ledger staleness on WATCHLINES, OUTCOME_SPEC, VX headers · board_log rotate (61%).
+4. 🟡 Owed: FT-11 second-path scanner (ML-RED-336) · ledger staleness on WATCHLINES, OUTCOME_SPEC, VX headers · CRL-29 window ruling to CARL by 1/20/2027 (deferred S71) · Florida flood case HELD (WQ-742 A, D:L1251).
 5. 🟢 Charter at 58.5% of the 50,000 B desk ceiling (WQ-701); the 10/28 ruling A stands. State-token draft (PR#7, 10/1) CLOSED UNNEEDED S70 → `MAINTENANCE.md` S70.
 
 ---
@@ -111,7 +112,7 @@ Live per-vector weights are `workbook/VX.tsv` (14 live vectors; VX-RED-021 flipp
 ## PREDICTIONS SCORECARD — pointer only (canonical: `workbook/PREDICTIONS.tsv`)
 
 <!-- GEN:tally -->
-**TALLY 2026-11-26 (generated off canon TSV, 31 rows): 14 CORRECT / 11 WRONG / 6 ACTIVE (RED-25 2026-12-31; RED-26 2026-12-31; RED-27 2026-12-31; RED-28 2026-12-10; RED-30 2026-12-31; RED-31 2026-12-15).**
+**TALLY 2026-11-29 (generated off canon TSV, 31 rows): 14 CORRECT / 11 WRONG / 6 ACTIVE (RED-25 2026-12-31; RED-26 2026-12-31; RED-27 2026-12-31; RED-28 2026-12-10; RED-30 2026-12-31; RED-31 2026-12-15).**
 <!-- /GEN:tally -->
 
 Last resolutions: RED-29 WRONG 11/12 · RED-23 CORRECT 11/06 · RED-04 CORRECT 10/01. History and the 10/01 tally note → the S70 fold file.
@@ -119,4 +120,4 @@ Last resolutions: RED-29 WRONG 11/12 · RED-23 CORRECT 11/06 · RED-04 CORRECT 1
 ---
 ## BOTTOM LINE
 
-**HOLD 72 / net-bear 69.** *S70 11/26: the stress of the last two weeks is wider than the fleet's "narrow AI unwind" framing: the middle of the junk-bond market (BB and B) widened about as much as the index, while funding markets did not move. RED's own credit-stress vector flipped bear on its letter, and the SKEW tail-hedge trigger proved right at its horizon; neither moves a weight, because the same two signals were already counted when FT-02 fired and the FT-06 exit executed.* *S69 11/25: the long bond rallied in the week of the chip selloff, led by the front end: a Fed-path and growth repricing, not Treasury buybacks; moves nothing. RED found its own blind spot: the butterfly route added in September has no scanner.* *S68 11/19: the VIX exit completed on its fifth close, so two points moved from managed decline to stagflation, mechanically.* Earlier bottom lines → the S70 fold file.
+**HOLD 72 / net-bear 69.** *S71 11/29: the year-old breadth-thrust signal proved right: the S&P is 6.6% above where it stood when the thrust fired, and the average stock did better still, so the rally was not narrow. That is a low bar and moves nothing now; it is one bull point for the next re-weighing after the 12/04 jobs report. LIQUID confirmed the junk-bond widening is broad, not an AI-only story; the bank failure in Indiana on 11/27 is a known weak bank, logged, not yet weighed.* *S70 11/26: the stress of the last two weeks is wider than the fleet's "narrow AI unwind" framing: the middle of the junk-bond market (BB and B) widened about as much as the index, while funding markets did not move. RED's own credit-stress vector flipped bear on its letter, and the SKEW tail-hedge trigger proved right at its horizon; neither moves a weight, because the same two signals were already counted when FT-02 fired and the FT-06 exit executed.* *S69 11/25: the long bond rallied in the week of the chip selloff, led by the front end: a Fed-path and growth repricing, not Treasury buybacks; moves nothing. RED found its own blind spot: the butterfly route added in September has no scanner.* *S68 11/19: the VIX exit completed on its fifth close, so two points moved from managed decline to stagflation, mechanically.* Earlier bottom lines → the S70 fold file.

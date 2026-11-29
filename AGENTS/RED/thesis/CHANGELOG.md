@@ -4,6 +4,12 @@
 
 ---
 
+## S71 — 2026-11-29 01:3x ET (from `date`; desktop, PROME prome-e3 dark-desk catch-up) — **NO HYPOTHESIS WEIGHT MOVED. HOLD 72 · net-bear 69 unchanged. Registered-object states changed: VX-RED-006 resolved; FT-11 one more window classified.**
+
+- **VX-RED-006 (Zweig thrust), vector only:** Old view: "STRONG 45/55; tracking +12.6% [10/14]; breadth narrowed since August." New view: "RESOLVED-CORRECT on its letter: SPY 728.32 [11/27, half day] > 683.39 [11/28/2025], +6.6%. Breadth broadened, not narrowed, at the window end: RSP +14.0%. Retired. No weight now; one bull datum against Acute's 12-month timeline at the next re-derivation, at most −1 Acute, discretionary (tree branch A). The crash side was never tested."
+- **FT-11:** Old view: "FUNDAMENTAL on three windows to 11/17→11/24; 11/18→11/25 unread." New view: "also FUNDAMENTAL on 11/18→11/25 (−17 / 30s5s +7 / dBE −7 / d2Y −19 / fly +7), clean, no cofire. Banks nothing (Guard 6). 11/19→11/27 unread (H.15 11/27 unposted)."
+- **Breadth (bull steelman point 3):** Old view (S70): "weakened on BB and B moving with the index; LIQUID tests composition 11/27." New view: "LIQUID's composition read holds it for the index (BB ex-tech and AI +28.9bp, 89% wider; ML-RED-340). A measurement of the root already counted, not a second input. Decoupling NOT MET through 11/25; the 11/27 BB cell is the test."
+
 ## S70 — 2026-11-26 11:5x ET (from `date`; laptop, Will's window, PROME prome-80 task list) — **NO HYPOTHESIS WEIGHT MOVED. HOLD 72 · net-bear 69 unchanged. Registered-object states changed: FT-10 outcome graded; FT-11 one more window classified; VX-RED-021 flipped.**
 
 - **FT-10 outcome:** Old view: "UNRESOLVED to ~11/25; condition met at obs 14." New view: "CORRECT at horizon, obs 30 = VIXCLS 26.36 [11/24], window max 35.89 [11/20]. n=1, no weight; a tech and gamma tail bid that vol followed, not war or credit foresight (ML-311)." Exit count 0 of 4 on SKEW 142.06 [11/25].

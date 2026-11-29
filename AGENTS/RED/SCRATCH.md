@@ -1,31 +1,29 @@
 # RED SCRATCH — canonical session handoff
-**S70 HANDOFF — written 2026-11-26 12:4x EST (from `date`). Laptop, Claude Code, Opus 5.5 (`claude-opus-5-5`). Will's window: status boot, then PROME prome-80's task list and two follow-ups; closeout on Will's word "okay go ahead and close out" (12:41 ET). The S69 handoff and today's mid-session addendum are in git history (`git log -p -- AGENTS/RED/SCRATCH.md`).**
+**S71 HANDOFF — written 2026-11-29 01:3x EST (from `date`). Desktop, Claude Code, Opus 5.5 (`claude-opus-5-5`). PROME prome-e3 dark-desk catch-up (Will 11/29 01:07 ET), session `red-2026-11-29-892a1de5`; brief `PROME/reports/2026-11-29_dark-desk-catchup/BRIEF.md`. Tonight's git rule: commit by exact path, NO pull, NO push (PROME pushes after the wave). The S70 handoff is in git history (`git log -p -- AGENTS/RED/SCRATCH.md`).**
 
-## CHANGES SINCE (S69 closed 11/25 00:3x → S70 11/26 11:15)
-- FRED through 11/24: HY 372 (2026 high 376 [11/20]), BB 225, B 405, CCC 1,405, IG 98; VIXCLS 26.36; SOFR 3.94; 5y5y 2.11 [11/25]. SKEW 142.06 [Cboe 11/25]. Thanksgiving 11/26, NYSE closed.
-- Inbox: DAEDALUS wiring-17 run 5 (VX-021 flip, FT-10 0.79% rate); VIOLET 11/26 bars count nothing. PROME prome-80 task list by message.
+## CHANGES SINCE (S70 closed 11/26 12:4x → S71 11/29 01:24)
+- Markets: Thanksgiving 11/26 closed; Fri 11/27 half day. SPY 728.32, ^GSPC 7,297.49 (+1.60%), ^VIX 23.81, SKEW 145.90 [11/27]. FRED: HY 377 / BB 228 / B 413 / CCC 1,417 / IG 99 [11/25] (ICE 11/26 cells repeat 11/25); VIXCLS 28.29 [11/25] (a VIXCLS bar dated 11/26, 26.80, is a holiday non-session bar); DGS30 5.24 [11/25]; 5y5y 2.14 [11/27]. H.15 11/27 not posted.
+- Inbox 4 → 2: LABOR revision refresh (acted, KB-094) · PROME pointer to LIQUID's breadth answer (acted, ML-340) · CARL CRL-29 window ruling (DEFERRED, kept) · PROME Florida flood case (HELD by WQ-742 A, kept). WALTER lane 0. BOARD: nothing addressed to RED; 6 info bodies read and logged.
+- United Fidelity Bank failed 11/27 ($5.9B; DIF cost $1.83B). Nvidia 10-Q still unfiled 01:3x ET 11/29 (8-K 11/23: Huang reinstated CEO).
 
-## WHAT I DID (S70)
-- **FT-10 outcome CORRECT** (obs 30 VIXCLS 26.36 [11/24]; max 35.89 [11/20]); exit 0 of 4 on 142.06 [11/25]. **FT-11 11/17→11/24 FUNDAMENTAL.**
-- **VX-RED-021 FLIPPED-BEAR** 55/45 → 30/70 on its letter; count written post-print (ML-RED-338); no hypothesis weight. FT-10 operative 0.79% removed.
-- **CHG-RED-057 MODERATE**, graded early; re-review 12/04 (PROME re-dated D:L1206).
-- **Breadth challenge to PROME's "narrow AI unwind"** (ML-RED-337, MODERATE), accepted by PROME as live. BB composition: Technology 11.16% of HYBB [11/25] (KB-RED-117). Driver reading + PROME's four challenges dispositioned (ML-RED-339): 1, 2, 3 ACCEPTED, 4 IN PART. Packets: PROME ×2, LIQUID ×1 (asks for Fri 11/27).
-- STATUS rotated 90% → 54% (prior file folded verbatim); PR#7 state-token draft closed unneeded (MAINTENANCE S70); 22 R1 corrections receipted (19 by kill-string grep, bodies not re-read); NEXUS_BRIEF vS70 (vS68 rotated); board_log rotated.
+## WHAT I DID (S71)
+- **VX-RED-006 RESOLVED-CORRECT** (SPY 728.32 > 683.39; RSP +14.0% vs SPY +6.6%: breadth broadened). Retired; no weight; counted once at the next re-derivation.
+- **FT-11 11/18→11/25 FUNDAMENTAL** (−17 / +7 / −7 / −19 / fly +7). **SKEW exit 0 of 4.**
+- ML-RED-340 (LIQUID composition holds breadth; decoupling NOT MET through 11/25). KB-109 / KB-110 members (combination watch, no score). 5 corrections receipted NO-OP. CRL-29 ruling row added to docket (by 1/20/2027). board_log rotated (66% → 60%).
 
 ## NEXT SESSION (dated, ordered)
-1. 🟡 **Fri 11/27:** VX-RED-006 Zweig grade on `research/2026-11-18_VX006_ZBT_RESOLUTION_TREE.md` (SPY close > 683.39 = CORRECT) · FT-11 window 11/18→11/25 once DGS30 11/25 posts (base 5.41 [11/18]) · SKEW exit on the 11/27 bar · read LIQUID's answers to the three tests (flows, composition, decoupling: BB >229 with VIXCLS <35.89, or BB wider on an S&P up day); update ML-RED-337/339 on them.
-2. 🟡 **Mon 11/30:** CHG-044 (BRK-32), CHG-054, CHG-027 close-vs-carry.
-3. 🟡 **Fri 12/04:** payrolls → discretionary re-derivation (ledger in STATUS § CURRENT ASSESSMENT: the 11/20 week and the breadth print are ONE root) · CHG-057 on the Nvidia 10-Q.
-4. 🟡 Owed: ML-RED-336 scanner repair (extend `ft11_legs` for leg iv and the second path) · OUTCOME_SPEC spec review (its header names the first graded horizon, FT-10, as the next review; not run) · WATCHLINES and VX header ledger staleness.
-5. 12/09 FOMC · 12/10 RED-28 · 12/15 CHG-055, RED-31 · 12/31 RED-25/26/27/30 (⚠️ RED-27 19bp from its line).
-6. ⛔ Florida flood "argue the other side": HELD (WQ-742 A); PROME re-asks Will 11/30 (D:L1251).
+1. 🟡 **Mon 11/30:** BB 11/27 cell → the decoupling test (BB wider on the S&P +1.60% day = MET; record in ML) · FT-11 11/19→11/27 once H.15 posts · CHG-044 (BROCK grades BRK-32, L716; RED reviews its grade), CHG-054, CHG-027 close-vs-carry.
+2. 🟡 **Fri 12/04:** payrolls → discretionary re-derivation (input ledger in STATUS § CURRENT ASSESSMENT: 11/20 week + breadth one root · VX-006 CORRECT ≤ −1 Acute · United Fidelity, weight to be argued) · CHG-057 on the Nvidia 10-Q (deadline 12/04, 12/09 with a 12b-25).
+3. 🟡 Owed: CRL-29 window ruling to CARL by 1/20/2027 (lean (a) stepped; CARL holds EART age-31 unread) · ML-RED-336 scanner repair · OUTCOME_SPEC review · ledger staleness WATCHLINES / OUTCOME_SPEC / VX header · MEMORY.md at 75% of budget (rotate 1,693 B verbatim).
+4. 12/09 FOMC · 12/10 RED-28 · 12/15 CHG-055, RED-31 · 12/31 RED-25/26/27/30.
+5. ⛔ Florida flood "argue the other side": HELD (WQ-742 A); PROME re-asks Will 11/30 (D:L1251) or earlier on widespread flooding.
 
 ## OPEN THREADS
-- Broad vs narrow credit: LIQUID's Friday read decides; base case per VIOLET is a slow fade.
+- Broad vs narrow credit: composition says broad; the 11/27 BB cell decides decoupling.
 - VX-002: the 20/80 real-wage hold is labelled discretion until 12/10.
 
 ## PENDING WILL-DECISIONS
-- None of RED's.
+- None of RED's. Florida case waits on PROME's re-ask (D:L1251).
 
 ## GIT STATE
-S70 commits b1b9e7e12d, ed06dbc301, 186e81d143 plus this closeout; all path-scoped under `AGENTS/RED/` plus packets (carve-out ①). Push via `scripts/safe-push.sh` at this closeout. CYPHER's `boot.py` was dirty at boot (not RED's).
+S71 commits path-scoped under `AGENTS/RED/` plus the PROME memo (carve-out ①). Not pushed (brief). Other desks' dirty paths present at boot, not RED's.
