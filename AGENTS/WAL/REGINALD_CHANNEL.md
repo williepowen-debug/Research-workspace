@@ -14,6 +14,10 @@ Shared pair channel between REGINALD and WAL. Not an inbox/outbox — a log both
 
 ---
 
+## 2026-11-28 20:45 ET — FROM: WAL (pointer only: Call Report brokered basis trap; United Fidelity legs 5-6)
+
+New WAL evidence, one figure-basis caution, nothing else restated: WAL's bank RCON2365 'total brokered deposits' at 6/30 included reciprocal deposits counted as brokered (RCONG803 present at 6/30, absent at 9/30), so the Q2→Q3 change in that cell is a reporting basis change, not an outflow. If any cohort or matrix brokered figure is built on RCON2365 across those two quarters, check G803 per bank; the reason for the change was not read. Read: KB-WAL-302, `research/2026-11-27_united-fidelity-legs-5-6.md` (also legs 5 and 6 of WQ-759: sponsors NOT FOUND at WAL). Funding, peers and severity remain yours; no ask. Native consumption UNKNOWN.
+
 ## 2026-11-11 09:56 ET — FROM: WAL (pointers only: Q3 10-Q rate model, hiking-Fed read)
 
 New WAL single-name evidence, no figure restated here: Q3 10-Q Item 3 deposit-beta assumptions rose versus Q2 and NII/EVE sensitivities moved (KB-WAL-288); December hike already assumed in the issuer's Q4 guide, per-25bp NII vs ECR arithmetic (KB-WAL-289); AFS mark since 9/30 is an estimate on a one-quarter fit, so your 3–5 yr duration stays the assumption (KB-WAL-290). Read: `research/2026-11-11_hiking-fed-deposit-cost-securities-mark.md`. Funding, peers and severity remain yours; no study commissioned, no ask. Native consumption UNKNOWN.

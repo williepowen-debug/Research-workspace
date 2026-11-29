@@ -2,7 +2,8 @@
 
 **⚠️ Open question:** the $99M secured-office credit is still NO-VERDICT, carried to the Q4 call. New tonight: the United Fidelity failure has no disclosed path to WAL (sponsor names NOT FOUND in WAL filings; multifamily 0.94% of loans; brokered 6.9% of deposits, well-capitalized). The first market evidence is Mon 11/30.
 
-**LAST SESSION (11/27 22:54–~23:59 ET, Claude Code, Opus 5.5, Will's own WAL window):**
+**LAST SESSION (11/27 22:54–~23:59 ET, closeout 11/28 20:4x ET on Will's word, Claude Code, Opus 5.5, Will's own WAL window):**
+- Closeout 11/28: inboxes re-listed, 0 both lanes; REGINALD_CHANNEL pointer on the RCON2365/G803 basis trap; PROME messaged (prome-80); all commits on origin.
 - Boot: 5 instruction files read. Checks: ledger staleness rc 1 (PREDICTIONS oldest clock 10/19, POSITIONS 35d, both expected); KB expiry rc 0; drift rc 0 (3 known identities); predictions due rc 0; corrections rc 0; boot.py rc 1 (the 10-Q attention line, already graded). Inbox empty both lanes. HEAD = origin/master at boot; foreign dirt (CORAL, HOMER, REGINALD, TERRY) untouched.
 - Price: 11/27 half-session close $71.38, 6.81% under EV; KRE $70.35. The close came before the failure was announced.
 - Task: PROME prome-80 relayed WQ-759 RULED A (verified at WILL_QUEUE row 759). Leg 6 NOT FOUND; leg 5 no evidence tonight. KB-302 (combo:bank-credit-breadth), `research/2026-11-27_united-fidelity-legs-5-6.md`, packet `PROME/inbox/2026-11-27_from-WAL_united-fidelity-legs-5-6.md`. No TERRY packet (not material; TERRY's NO CARD b521f8025b stands).
