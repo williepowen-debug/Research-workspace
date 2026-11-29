@@ -1,5 +1,7 @@
 # SELL-OR-ROLL CARD — OZK Nov-20-2026 $40P ×4 (Fidelity) — pulled forward to before the Q3 print
 
+> **RECORD CLOSED 2026-11-29 14:3x EST (TERRY, fix-now session, PROME reader-sweep row T1).** **Terry verdict:** CLOSED — card record closed: the contract's expiry date (11/20/2026) has passed, so the card has nothing left to manage. **What happened to the ×4 is UNKNOWN and is not inferred**: WQ-428 SELL ×4 was ruled 10/14; no closing fill was seen in its windows; Will's 10/29 capture showed ×4 held; the FORGE mirror last marks it 11/18 intraday (bid $0.05). Market fact only: OZK closed $47.93 on 11/20 (vendor daily bar), 19.8% above the strike. Root rule #10 loop closed as "execution not seen"; Will's broker is the truth. No expiry, sell or roll content (USER.md). Note `../research/2026-11-29_fix-now/NOTE.md` §4.
+
 > **IDENTIFIER NOTE 2026-11-18 (TERRY, PROME packet 2026-11-17 on Will's 20:35 ET word):** the RED challenge this card cites as CHG-RED-052 is **CHG-RED-054** in RED's register (RED renumbered it; source `../inbox/processed/2026-10-14_from-RED_basis-note-accepted-id-054.md`). Identifier only: no level, size, grade or disposition changes.
 
 > **REFUTER NOTE 2026-11-06 10:12 EST (TERRY, book re-grade):** REGINALD `TRADE.md` § 4 lists LABOR's bull-side kill as a refuter for any bank put; it FIRED 11/6 (freeze-thaw v2) and is met. A hiring read, not a layoffs read; REGINALD's bank claim is CRE recognition and no REGINALD score keys on it. No term changes. No hold, sell or roll view (USER.md). Full read: `../research/2026-11-06_regrade/NOTE.md`.
