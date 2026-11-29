@@ -14,7 +14,7 @@ Moved VERBATIM from `CLAUDE.md` on 2026-11-16 (WAL, PROME prome-6f wake; DOCKET 
 | **SCENARIOS.md** | Current valuation block and scenario ranges; prior lineage/May strike analysis linked to a verbatim archive. Any option rebuild is separately scoped. | Probability weights (→ THESIS) |
 | **WEAKNESSES.md** | Living counter-argument — where the bear case fails. | Confirmatory evidence (→ THESIS + KB) |
 | **INDEX.md** | Cold-spawn entry point — file map + current-state tokens (MIRRORS canonical; sync at closeout). | Canonical values (it mirrors, never originates) |
-| **POSITIONS.md** | WAL option legs from broker data (canonical post-split). | Trade rationale, price levels |
+| **POSITIONS.md** | WAL option legs as booked 10/19; FROZEN 2026-11-29, history only (position record → `FORGE/STATUS.md`). | Trade rationale, price levels |
 | **FRAUD/** | The WAL-lensed fraud corpus — LAM/Jefferies litigation, Cantor residual, auditor nexus. Q1-cycle records bannered as records. | Cross-agent fraud ecosystem (→ OTTO First Brands, shared JEF node → `FORGE/research/jefferies/`) |
 | **Q2_GRADING_FRAME / PREPRINT_RECON / EARNINGS_PREP** | 🧊 FROZEN pre-registration + calibration records. Path fixes only, content NEVER. | — |
 | **Q3_PRINT_GRADING_FRAME / Q3_10Q_GRADING_FRAME** (2026-09-24) | Pre-registered Q3 grades. **Until each filing lands: only dated annotations in their final section. After: graded verbatim, never edited.** | — |
@@ -36,7 +36,7 @@ Moved VERBATIM from `CLAUDE.md` on 2026-11-16 (WAL, PROME prome-6f wake; DOCKET 
 | `THESIS.md` + `CHANGELOG.md` | Current thesis + version-pinned history. *(De-versioned 8/20: a version token mirrored here rots on every bump — THESIS.md owns its own version.)* |
 | `SCENARIOS.md` | Current valuation/range block; historical strike analysis is linked in its verbatim archive, not current holdings guidance. |
 | `WEAKNESSES.md` | Living counter-argument — **must be re-folded at every thesis bump** (it went a full version stale after v2.4 and asserted an already-run falsifier was "never-run"). |
-| `POSITIONS.md` | WAL option legs (canonical). **This desk's only trade surface — there is no TRADE.md.** |
+| `POSITIONS.md` | WAL option legs, FROZEN 2026-11-29 as a history table (position record → `FORGE/STATUS.md`). **This desk's only trade surface — there is no TRADE.md.** |
 | `Q2_GRADING_FRAME_2026-07-21.md`, `PREPRINT_RECON_2026-07-17.md`, `EARNINGS_PREP.md` | 🧊 Frozen pre-registration/calibration records. |
 | `Q3_PRINT_GRADING_FRAME_2026-09-24.md` · `Q3_10Q_GRADING_FRAME_2026-09-24.md` | ★ Pre-registered Q3 frames. |
 | `Q3_10Q_RESCORE_RULE_2026-10-22.md` | ★ Will-approved pre-registered weight mapping for the post-10-Q re-score. |

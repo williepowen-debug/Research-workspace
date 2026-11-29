@@ -1,6 +1,6 @@
 # WAL — Compounder with Concentrated CRE Tail Risk
 
-**Last Updated:** **2026-11-26** (withdrawn-peer-figure note in § V3 only; before that 2026-11-04, Q3 Call Report evidence-only fold; v2.5 re-score remains dated 10/30) | **Version:** **v2.5** (dated 2026-10-30) | **EV $76.60 · PT $52-77** · spot vs EV → `STATUS.md` only | **Prior:** v2.4 (Aug 20; EV $75.96, PT $52-76) | v2.3 (Jul 25) | v2.2.1 (Jun 8) | v2.2 (May 21) | v2.1 (May 11) | v2.0 (May 1) | v1.0 (Mar 25)
+**Last Updated:** **2026-11-29** (positions pointer only, CHANGELOG 11/29; 2026-11-26 withdrawn-peer-figure note in § V3 only; before that 2026-11-04, Q3 Call Report evidence-only fold; v2.5 re-score remains dated 10/30) | **Version:** **v2.5** (dated 2026-10-30) | **EV $76.60 · PT $52-77** · spot vs EV → `STATUS.md` only | **Prior:** v2.4 (Aug 20; EV $75.96, PT $52-76) | v2.3 (Jul 25) | v2.2.1 (Jun 8) | v2.2 (May 21) | v2.1 (May 11) | v2.0 (May 1) | v1.0 (Mar 25)
 
 ---
 
@@ -471,7 +471,7 @@ CFO swap remains the tell. Vishal Idnani (JPM FIG, 20yr MD, advised 50+ regional
 
 ## POSITIONS
 
-Current positions: **grep `POSITIONS.md` (canonical) — do not trust any strike list in this file.** *(10/22: the "As of 9/24: 1 leg" note formerly here is stale — legs and accounts changed since; POSITIONS.md alone carries them. The Sep-18 pair finished OTM 9/18.) (The "$85P/$77.5P/$70P/$65P Jun/Sep" list formerly here was May-vintage; Jun-18 + Jul-17 tenors have since cleared — ~~live Sep core is $67.5P+$70P per POSITIONS 6/19~~ (finished OTM 9/18, broker-booked 9/27).)* Strike-by-strike thesis → `SCENARIOS.md` (see its 7/17 position-truth banner).
+Current positions: **`FORGE/STATUS.md` (the position record since 2026-11-29; `POSITIONS.md` is FROZEN as the 10/19 history table) — do not trust any strike list in this file.** *(10/22: the "As of 9/24: 1 leg" note formerly here is stale — legs and accounts changed since; POSITIONS.md alone carries them. The Sep-18 pair finished OTM 9/18.) (The "$85P/$77.5P/$70P/$65P Jun/Sep" list formerly here was May-vintage; Jun-18 + Jul-17 tenors have since cleared — ~~live Sep core is $67.5P+$70P per POSITIONS 6/19~~ (finished OTM 9/18, broker-booked 9/27).)* Strike-by-strike thesis → `SCENARIOS.md` (see its 7/17 position-truth banner).
 
 **Note:** ~~SCENARIOS.md still reflects pre-Q1 probability weights — needs refresh in Wave 1 chunk 2~~ *(9/24: SCENARIOS §EV SUMMARY is v2.4 (8/20); only its strike-by-strike sections are May-vintage — rebuild owed, one leg.)* Original note: (V2 resolved → reduces "raise/regulatory" branch; V3 disconfirmed → reduces "NDFI shock" branch; V1 sharpened to Office → tightens path-1 narrative).
 

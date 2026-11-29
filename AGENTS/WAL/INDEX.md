@@ -21,7 +21,7 @@ Follow CLAUDE.md §Boot: STATUS and current MEMORY in full; THESIS header/calibr
 | MEMORY.md | One current handoff, next steps and source/authority gaps; completed narrative in linked archive |
 | THESIS.md / CHANGELOG.md | Framework and dated changes; weights/targets canonical; the Q3 evidence fold (10/22) and the October 14 FFIEC/V3 fold have no numerical re-mark; the post-Q3 re-score waits for the 10-Q |
 | SCENARIOS.md | Current valuation block; historical lineage/May strike analyses linked to verbatim archive |
-| POSITIONS.md | Canonical WAL identity/qty/source vintage; accepted October 19 Fidelity holdings; new 70P separate from September 29 Robinhood carry; TERRY/Will manage trades |
+| POSITIONS.md | 🧊 FROZEN 2026-11-29: history table of WAL legs as booked 10/19 (Fidelity 10/19, Robinhood 9/29 carry), plus gate-state pointers; the position record is `FORGE/STATUS.md`; TERRY/Will manage trades |
 | workbook/KB.tsv / KB_INDEX.md | Evidence/status/expiry versus generated group navigation; 230–234 FFIEC primary history; 175 SUPERSEDED |
 | workbook/PREDICTIONS.tsv | Registered prediction states/probabilities/deadlines; WAL-01/WAL-02 resolved INVALIDATED final (10/30); WAL-03 to WAL-07 OPEN (registered 11/16, forward Q4) |
 | Q3_10Q_RESCORE_RULE_2026-10-22.md | Pre-registered mapping from each Q3 10-Q outcome to the Bear-medium/Tail weights; applied verbatim after the 10-Q grade; amendable only before the filing |

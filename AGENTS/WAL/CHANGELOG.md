@@ -1,5 +1,9 @@
 # WAL THESIS — CHANGELOG
 
+## 2026-11-29 — pointer only; v2.5 unchanged (no re-mark)
+
+PROME fix-now session (brief `../../PROME/reports/2026-11-29_fix-now-waves/BRIEF.md`, Will 11/29 13:29 ET "go"). **What changed:** THESIS § positions pointer now names `FORGE/STATUS.md` as the position record, because `POSITIONS.md` was FROZEN today as the 10/19 history table under the brief's position-table rule. No version, weight, score, EV, PT or grade moved.
+
 ## 2026-11-26 — withdrawn peer figure noted in THESIS; v2.5 unchanged (no re-mark)
 
 PROME inbox drain (WQ-206 aged-ask drain; Will 11/26 11:38 ET "catching up on any missed signals"). **What changed:** THESIS § V3 "Net V3 read" gains a dated withdrawal note under its May paragraph. REGINALD withdrew its April "Atlas SP $6.9B = 78% of PennyMac" figure on 11/25 (commit c324dddc8f): the table was amount at risk, not loans, and the row was four firms; Atlas alone lent $1,648M of $8,098M repo at 9/30/26. REGINALD also withdrew "transmission lands at Apollo", which was sized on that figure. WAL's current figure is mortgage finance **$7,029M at 9/30/26** (Q3 10-Q Note 4, read by WAL 11/26): all current, $0 special mention or classified, allowance $6.7M (KB-WAL-298). The same correction rides on `FRAUD/STATUS.md` and `FRAUD/SYNTHESIS_V2.md`, and both dead figures are rowed in `workbook/RETIRED_CLAIMS.tsv`. **Unchanged:** v2.5, weights 2/12/49/30/7, EV $76.60, PT $52–77, V3 3/5, composite 13/25, frozen frames and PREDICTIONS. The withdrawn figure never set a weight, and the clean mortgage finance book is a concentration watch, not new credit evidence. Same session: 100 expired KB rows judged row by row; KB297–301 added.

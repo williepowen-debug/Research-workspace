@@ -1,6 +1,6 @@
 # WAL STATUS
 
-**Last Updated: 2026-11-27 23:5x ET — United Fidelity read-across (WQ-759 RULED A, Will 23:40 ET; plan legs 5 and 6, relayed by PROME prome-80): sponsor exposure NOT FOUND, no like book, brokered funding moderate and well-capitalized; no evidence tonight either way. No weight, score, EV or grade change.** Record: KB-302, `research/2026-11-27_united-fidelity-legs-5-6.md`, packet `../../PROME/inbox/2026-11-27_from-WAL_united-fidelity-legs-5-6.md`. *Prior update 2026-11-26 (PROME inbox drain, WQ-206): § CURRENT below; record KB297–301 and its three packets.*
+**Last Updated: 2026-11-29 (fix-now session, PROME brief `PROME/reports/2026-11-29_fix-now-waves/BRIEF.md`): POSITIONS.md FROZEN with its gate state pointed at PROME/GATES.tsv; 11/27 exit-log grade read; vector review dated 12/8. No weight, score, EV, gate or grade change.** Memo `../../PROME/inbox/2026-11-29_from-WAL_fix-now.md`. *Prior update 2026-11-27 23:5x ET — United Fidelity read-across (WQ-759 RULED A, Will 23:40 ET; plan legs 5 and 6, relayed by PROME prome-80): sponsor exposure NOT FOUND, no like book, brokered funding moderate and well-capitalized; no evidence tonight either way. No weight, score, EV or grade change.* Record: KB-302, `research/2026-11-27_united-fidelity-legs-5-6.md`, packet `../../PROME/inbox/2026-11-27_from-WAL_united-fidelity-legs-5-6.md`. *Prior update 2026-11-26 (PROME inbox drain, WQ-206): § CURRENT below; record KB297–301 and its three packets.*
 
 *The 10/22 version of this file is preserved verbatim at `archive/STATUS_before-10-28_2026-10-28.md` (sha256 59f568d3…daca9); earlier history at `archive/STATUS_before-cleanup_2026-10-22.md` and `archive/STATUS_before-Q3-stage1_2026-10-19.md`.*
 
@@ -38,7 +38,7 @@
 
 **Combination watch (7 themes, `combo:` in `workbook/KB.tsv`):** bank-credit-breadth · cantor-collateral-liens (KB-297 added) · cre-refi-rate-pressure (KB-291 updated: KB-300, HY 343) · fraud-ecosystem-names · rate-path-deposit-cost · securities-mark-tbv · **nonbank-mortgage-lenders (opened 11/26, KB-298)**. Charter line added at boot step 7c (class C4: no authority, route or threshold moved).
 
-**Unresolved obligations:** WAL-03 to WAL-07 OPEN; re-pin WAL-03/06 when the Q4 print date is announced. The evidence-based vector/composite review is still owed (carried since 11/04). Will-side items are unchanged (§ OPERATOR DEPENDENCIES). **Next dated triggers:** Tue 12/1 Plaza status report → Mon 12/7 Plaza hearings → Wed 12/9 Stupin §523 hearing → mid-December FOMC → Q4 print (not yet announced).
+**Unresolved obligations:** WAL-03 to WAL-07 OPEN; re-pin WAL-03/06 when the Q4 print date is announced. The evidence-based vector/composite review is still owed (carried since 11/04); dated 11/29 for the first WAL session on or after Tue 12/8 (after the Plaza hearings, before the Q4 print), DOCKET row asked of PROME in `../../PROME/inbox/2026-11-29_from-WAL_fix-now.md`. Will-side items are unchanged (§ OPERATOR DEPENDENCIES). **Next dated triggers:** Tue 12/1 Plaza status report → Mon 12/7 Plaza hearings → Wed 12/9 Stupin §523 hearing → mid-December FOMC → Q4 print (not yet announced).
 
 ## Q3 Call Report, November 4 (dated)
 
@@ -60,7 +60,7 @@ The 10/28–10/30 item table (10-Q grade, WQ-553 amendment, frame dry run, $99M 
 
 ## PRICE
 
-**Price (11/27 half-session close, vendor; boot.py 11/27 22:54 ET): $71.38 (+0.88%)**; SPOT vs EV **−6.81% vs v2.5 EV $76.60**; buffer to 81.90 **+14.74%** (delta/spot). KRE $70.35 (+0.74%). REGINALD's REG-T-02 exit log last row 11/25 (close 70.76): run 0 of 3, FIRED; the 11/27 bar is not yet settled (REGINALD grades; read via boot.py).
+**Price (11/27 half-session close, vendor; boot.py 11/27 22:54 ET): $71.38 (+0.88%)**; SPOT vs EV **−6.81% vs v2.5 EV $76.60**; buffer to 81.90 **+14.74%** (delta/spot). KRE $70.35 (+0.74%). REGINALD's REG-T-02 exit log last row 11/27 (close 71.38, graded 11/28 20:45 ET, Yahoo single witness): NO, run 0 of 3, FIRED (`../REGINALD/registry/REG_T02_EXIT_LOG.tsv`, read 11/29). Price re-checked 11/29 14:10 ET with FORGE `fetch.py`: $71.38 as of 11/27, no session since (markets closed Sunday).
 
 ## JUDGMENT
 
@@ -82,10 +82,10 @@ Q3 credit actuals weaken the near-term bear: NCO 30bps, Office classified $272.7
 
 - **Moreno Valley recorder:** deed-of-trust instrument/APN missing. His 10/13 response: no results unless REGINALD pulled them; a prior targeted owner search found none. Not re-asked. Ontario B1 does not resolve Moreno Valley. DEWEY 10/28 tested all four lien counties: every route is human-only (San Bernardino reCAPTCHA; Riverside public but scripted submissions fail; Los Angeles/Bellflower has no online index); exact searches in `../DEWEY/output/2026-10-28_nano-loans-passive-records-route.md` §2.
 - **FFIEC — source dependency resolved for this assignment:** 11/04 CATO authenticated Q2/Q3 HTTP 200 sources were verified and copied durably by WAL; independent extraction complete. Earlier local HTTP 500/403 attempts and desktop-token observations remain dated history. This result does not certify renewed-token installation on both machines or close PROME's other WQ-31 credential tasks; no credential request is needed to finish this extraction.
-- **NYSCEF index numbers** (WAL v. Jefferies; Point Bonita v. WAL): Will-side browser search offered 10/22, unanswered.
+- **NYSCEF index numbers** (WAL v. Jefferies; Point Bonita v. WAL): Will-side browser search offered 10/22, unanswered. 11/29: one web search of press coverage found no index number (SEARCH-NOT-FOUND); the court's own e-filing search is the route and was not run by automation. Still open; no WILL_QUEUE row (PROME asked in the 11/29 memo whether to register or drop it). No grade waits on it.
 - **Quartr is a subscription gate, not a re-authentication:** on 10/28 the connector was signed in as Will but refused with "Quartr Pro subscription required" (plan: none). Quartr is a paid source Will already DECLINED (WQ-220, preserved in the WQ-298 paid-data ruling), so this item is closed, not owed: the two B2 call transcripts stay B2, and no grade depends on them.
 - **CourtListener:** anonymous API and search now refused (401/403, 10/28). The Makhijani dates need a token, DEWEY's PACER route, or a browser check; not urgent before the 11/30 status conference.
-- **Broker evidence:** the 10/22 capture is marks-only (quantities unchanged vs 10/19). Identities and quantities → `POSITIONS.md`; reconciliation → PROME/ANVIL (FORGE D82/D84/D74/D83). Will manages his own expiries (USER.md § No expiry nagging, 10/20); this desk books dispositions from his captures and sends no reminders.
+- **Broker evidence:** the 10/22 capture is marks-only (quantities unchanged vs 10/19). Identities and quantities → `FORGE/STATUS.md` (`POSITIONS.md` is FROZEN 2026-11-29 as a 10/19 history table); reconciliation → PROME/ANVIL (FORGE D82/D84/D74/D83). Will manages his own expiries (USER.md § No expiry nagging, 10/20); this desk books dispositions from his captures and sends no reminders.
 
 ## CONVERGENCE MATRIX — scores preserved
 
@@ -128,4 +128,4 @@ Composite 13/25; current scenario weights → THESIS. No Call Report-driven chan
 
 ## OWNERS / CONTINUITY
 
-**Positions → `POSITIONS.md` only**; no current mark or P&L mirrored here. TERRY's 65P management card supersedes the old note; the December 16 duty is DISCHARGED. The Fidelity 70P does not inherit the Robinhood guard or stop. Funding, peers and severity → REGINALD reports; no repeat study. The DEWEY 10/14 P&A artifact was consumed: a generic template cannot settle named-loan ownership; Ontario branch unchanged, the other three U. **Delivery:** own report + dated root PROME packet; native owner presence/notification/consumption UNKNOWN unless a session confirms it. Exact-path local commits; foreign work requires pull/push deferral. The NEXUS brief is pinned after the final STATUS commit. Frozen frames and SCENARIOS unchanged.
+**Positions → `FORGE/STATUS.md`** (position truth is Will's broker); `POSITIONS.md` is FROZEN 2026-11-29 as the 10/19 history table, with the gate states it carries pointed at their records. No current mark or P&L mirrored here. TERRY's 65P management card supersedes the old note; the December 16 duty is DISCHARGED. The Fidelity 70P does not inherit the Robinhood guard or stop. Funding, peers and severity → REGINALD reports; no repeat study. The DEWEY 10/14 P&A artifact was consumed: a generic template cannot settle named-loan ownership; Ontario branch unchanged, the other three U. **Delivery:** own report + dated root PROME packet; native owner presence/notification/consumption UNKNOWN unless a session confirms it. Exact-path local commits; foreign work requires pull/push deferral. The NEXUS brief is pinned after the final STATUS commit. Frozen frames and SCENARIOS unchanged.
