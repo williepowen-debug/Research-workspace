@@ -155,3 +155,10 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-25T13:25:31-05:00	SIG-W-20261125-007	noted	INBOX_WALTER	October PCE 3.8 / core 3.3, Q3 GDP 4.3: logged KB-BND-599; HENRY owns the macro read.
 2026-11-25T13:25:31-05:00	SIG-W-20261125-014	noted	INBOX_WALTER	Section 301 update: not BOND.
 2026-11-25T13:25:31-05:00	SIG-W-20261125-015	noted	INBOX_WALTER	CORRECTION China 301: not BOND; COR-20261125-15 receipted NO-OP.
+2026-11-29T01:29:12-05:00	SIG-W-20261125-032	noted	INBOX_WALTER	Ofgem cap +26% Jan-Mar 2027: UK CPI from January, HANS lane; logged sub-threshold KB-BND-607 (combo:global-long-end).
+2026-11-29T01:29:12-05:00	SIG-W-20261125-033	noted	INBOX_WALTER	Owner-answers digest: BOND line matches BOND's 11/25 grades (KB-BND-592 to 597); no new BOND fact.
+2026-11-29T01:29:12-05:00	SIG-W-20261126-005	noted	INBOX_WALTER	Small items 11/26: item 6 ECB October accounts logged KB-BND-607; CoreWeave/SoftBank AI-credit items are VULCAN/BROCK/LIQUID; nothing scored.
+2026-11-29T01:29:12-05:00	SIG-W-20261126-007	noted	INBOX_WALTER	Tokyo Nov CPI core 2.9 (secondary): SAM grades; logged KB-BND-607 (BoJ 12/17-18 correlation leg only).
+2026-11-29T01:29:12-05:00	SIG-W-20261127-001	corrected	INBOX_WALTER	CORRECTION SoftBank junk deal is the 9/24 deal: APPLIED to KB-BND-582 Notes; COR-20261127-01 receipted APPLIED.
+2026-11-29T01:29:12-05:00	SIG-W-20261127-018	noted	INBOX_WALTER	CORRECTION France Q3 verdict + S&P France outlook negative: no BOND row cited card 007 (COR-20261127-05 NO-OP); S&P item logged KB-BND-607; HANS-T-10 is HANS's.
+2026-11-29T01:29:12-05:00	SIG-W-20261127-019	noted	INBOX_WALTER	Small items 11/27 night: combo:BOND/long-end title '5.29%' checked: Treasury 30Y 5.33, 20Y 5.36 [11/27] (KB-BND-602); rest not BOND.

@@ -1,0 +1,8 @@
+[grade] corpus: 45 FRN row(s) EXCLUDED from the 2Y pool (floating-rate notes are not nominal 2Y)
+[grade] ⚠️ TA_WS returned 250 rows = AT CAP. Its date filter is inoperative; this feed is used for RECENT PRINTS ONLY, never for benchmarks.
+[grade] corpus: 360 rows through 2026-09-24 | +16 newer print(s) overlaid from TA_WS
+[grade] ⚠️ 912810UY2 is a REOPENING with a PENDING auction (2026-12-10). The auctioned record dated 2026-11-12 is the ORIGINAL ISSUE, not the pending print — reporting PRE-PRINT bars instead of grading stale results.
+==============================================================================
+PRE-PRINT — no results published yet. Reporting the BARS.
+  29-Year 11-Month  912810UY2  size TBA  tips=No  reopening=Yes  auction 2026-12-10
+  GAP — no rolling history for audit.

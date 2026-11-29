@@ -1,0 +1,21 @@
+[grade] corpus: 45 FRN row(s) EXCLUDED from the 2Y pool (floating-rate notes are not nominal 2Y)
+[grade] ⚠️ TA_WS returned 250 rows = AT CAP. Its date filter is inoperative; this feed is used for RECENT PRINTS ONLY, never for benchmarks.
+[grade] corpus: 360 rows through 2026-09-24 | +16 newer print(s) overlaid from TA_WS
+nominal coupon auctions graded in window: 84
+indirect below own trailing-12 MIN: 9
+   2025-12-22 2-Year   91282CPS4  ind 53.21 vs min 53.65 (-0.44pp)  dlr 12.74 vs max 13.74
+   2026-02-18 20-Year  912810UT3  ind 55.17 vs min 59.47 (-4.30pp)  dlr 17.59 vs max 17.51  CONJUNCT
+   2026-05-12 10-Year  91282CQQ7  ind 63.95 vs min 64.23 (-0.28pp)  dlr 11.98 vs max 16.16
+   2026-09-15 20-Year  912810UX4  ind 52.47 vs min 55.17 (-2.70pp)  dlr 16.85 vs max 17.59
+   2026-09-23 5-Year   91282CRN3  ind 54.31 vs min 59.24 (-4.93pp)  dlr 15.77 vs max 15.61  CONJUNCT
+   2026-10-26 2-Year   91282CRU7  ind 45.68 vs min 53.21 (-7.53pp)  dlr 13.00 vs max 24.12
+   2026-11-09 3-Year   91282CRW3  ind 55.48 vs min 56.50 (-1.02pp)  dlr 9.48 vs max 19.50
+   2026-11-10 10-Year  91282CRX1  ind 61.23 vs min 63.95 (-2.72pp)  dlr 9.77 vs max 13.38
+   2026-11-24 5-Year   91282CRZ6  ind 54.28 vs min 54.31 (-0.03pp)  dlr 9.01 vs max 15.77
+conjunct (below MIN AND dealer above MAX, same auction): 2
+dates the 'below MIN at 2+ auctions inside 30 days' red text is met (count in trailing 30d): 2026-09-23 (2), 2026-11-09 (2), 2026-11-10 (3), 2026-11-24 (4)
+
+HY OAS sessions in window: 261 (FRED cells; a 11/26 holiday cell included if present)
+  > 300: 71 cells; first 2026-02-27, last 2026-11-26
+  > 350: 6 cells; first 2026-11-19, last 2026-11-26
+  max: ('2026-11-25', 377.0)

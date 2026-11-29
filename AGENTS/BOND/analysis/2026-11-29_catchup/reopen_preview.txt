@@ -1,0 +1,35 @@
+[grade] corpus: 45 FRN row(s) EXCLUDED from the 2Y pool (floating-rate notes are not nominal 2Y)
+[grade] ⚠️ TA_WS returned 250 rows = AT CAP. Its date filter is inoperative; this feed is used for RECENT PRINTS ONLY, never for benchmarks.
+[grade] corpus: 360 rows through 2026-09-24 | +16 newer print(s) overlaid from TA_WS
+
+### 91282CRX1 10-Year reopening, auction 2026-12-08 — AUDIT-ONLY PREVIEW, not a freeze
+
+  ROLLING BENCHMARK AUDIT — 10-Year (displayed 2dp)
+    method : trailing-12 SAME-TENOR SAME-TIPS auctions, strictly prior,
+             % of COMPETITIVE ACCEPTED (PD+direct+indirect)
+    window : 2025-12-09 -> 2026-11-10   n=12
+    RAW ROLLING AUDIT: {'ind_min': 61.227335874571196, 'dlr_max': 13.375743757876688, 'btc_min': 2.39, 'p15': 64.33688678357025, 'p15_reopen': 66.32060848335537}
+    BTC        median    2.54 | mean    2.53 | min    2.39 | max    2.77
+    indirect%  median   72.34 | mean   72.11 | min   61.23 | max   81.49
+    dealer%    median    9.14 | mean    8.83 | min    2.54 | max   13.38
+
+    ⇒ COMPOSITION-FAILURE test : indirect < 61.23%  AND  dealer > 13.38%
+    ⇒ COVER-MARKER test        : BTC < 2.39 with composition intact
+    ⇒ I' (MATRIX_V2, 8/27)     : indirect < 64.34%  [P15 linear over the same window, STRICT]  (reopening-only alt 66.32, n=12; POOLED governs)
+  published-2dp: {'ind_min': 61.23, 'dlr_max': 13.38, 'btc_min': 2.39, 'p15': 64.34, 'p15_reopen': 66.32} n_reopen 12
+
+### 912810UY2 30-Year reopening, auction 2026-12-10 — AUDIT-ONLY PREVIEW, not a freeze
+
+  ROLLING BENCHMARK AUDIT — 30-Year (displayed 2dp)
+    method : trailing-12 SAME-TENOR SAME-TIPS auctions, strictly prior,
+             % of COMPETITIVE ACCEPTED (PD+direct+indirect)
+    window : 2025-12-11 -> 2026-11-12   n=12
+    RAW ROLLING AUDIT: {'ind_min': 59.95012259646112, 'dlr_max': 14.743679974032128, 'btc_min': 2.3, 'p15': 63.887349185185585, 'p15_reopen': 61.302927416991864}
+    BTC        median    2.41 | mean    2.44 | min    2.30 | max    2.66
+    indirect%  median   66.81 | mean   68.39 | min   59.95 | max   79.48
+    dealer%    median   11.27 | mean    9.86 | min    2.21 | max   14.74
+
+    ⇒ COMPOSITION-FAILURE test : indirect < 59.95%  AND  dealer > 14.74%
+    ⇒ COVER-MARKER test        : BTC < 2.30 with composition intact
+    ⇒ I' (MATRIX_V2, 8/27)     : indirect < 63.89%  [P15 linear over the same window, STRICT]  (reopening-only alt 61.30, n=12; POOLED governs)
+  published-2dp: {'ind_min': 59.95, 'dlr_max': 14.74, 'btc_min': 2.3, 'p15': 63.89, 'p15_reopen': 61.3} n_reopen 12

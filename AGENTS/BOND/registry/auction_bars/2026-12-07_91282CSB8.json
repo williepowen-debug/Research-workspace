@@ -1,0 +1,14 @@
+{
+  "cusip": "91282CSB8",
+  "auction_date": "2026-12-07",
+  "term": "3-Year",
+  "tips": false,
+  "frozen_on": "2026-11-29",
+  "source": "AGENTS/BOND/analysis/2026-11-29_catchup/grade_91282CSB8_preprint.txt (pre-print run 2026-11-29 01:2x ET, .venv python; CUSIP in TA_WS upcoming, announcement 12/3; no 3Y auction before 12/7, so trailing-12 cannot change); docket/CATALYSTS.tsv",
+  "n": 12,
+  "ind_min": 55.48,
+  "dlr_max": 19.5,
+  "btc_min": 2.53,
+  "p15": 56.92,
+  "p15_reopen": null
+}

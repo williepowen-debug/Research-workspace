@@ -1,17 +1,17 @@
-# BOND receipt — 2026-11-25 13:3x ET, PROME prome-77 due-row wake (DOCKET L1238)
+# BOND receipt — 2026-11-29 01:3x ET, PROME prome-e3 dark-desk catch-up (session bond-2026-11-29-892a1de5)
 
-Task: PROME's task letter (not typed by Will): grade the 10Y TIPS 11/19, 2Y 11/23, 5Y 11/24 and 7Y 11/25 on the bars frozen 11/16 and 11/18 (class C10); read the week; drain the inbox; answer WQ-735 and TERRY's postmortem ask; forward view. Runtime Claude Code, model `claude-opus-5-5`, Linux/WSL laptop. Tools: bash, `.venv` python (yfinance, xlrd), repo scripts, SendMessage (deferred). Failed to connect: desktop-commander, Definite, mtnewswire (not needed). No site refused access.
+Task: one bounded catch-up session on Will's word of 2026-11-29 01:07 ET (common brief `PROME/reports/2026-11-29_dark-desk-catchup/BRIEF.md`): boot, drain the whole inbox, refresh current state, look ahead to about 12/07 (DOCKET L1285, 12/3 wake), reconcile and close; do not pull, do not push. Runtime Claude Code, model `claude-opus-5-5`, Linux/WSL desktop. Tools: bash, `.venv` python, repo scripts, SendMessage (deferred). Failed to connect: Definite, mtnewswire (not needed). No site refused access (TreasuryDirect FRN list timed out once; cached list used, as the grader allows).
 
-| Item | Result | Evidence |
-|---|---|---|
-| Boot | four instruction files read to eof (pages 4/3/1/6); no pull (dirty shared tree, nothing on origin); docket_check rc=0; corrections 4 NO-OP → rc=0; boot_recompute rc=1 (drift, serviced on STATUS/NEXUS/SCRATCH) | boot outputs |
-| Four grades | TIPS clean · 2Y I′ fire · 5Y I′ fire (+OLD indirect −0.03 residual) · 7Y clean; counter 2 → 1 | KB-BND-592 to 596; `analysis/2026-11-25_month-end/` |
-| VX-BND-13 | 2 → 3 by its written note; red-text conflict to PROME | KB-BND-596; VX.tsv |
-| HY 350 | HY function 3 → 4; BND-34 TRUE; composite 18 | KB-BND-597; PREDICTIONS.tsv |
-| Series | Treasury, real, funding, Fed path, ACM/KW, FR2004 (10/21 revision found), custody | KB-BND-598 |
-| WALTER INFO | rates-weekly bundle | KB-BND-599 |
-| Theme | combo:treasury-dealer-exits opened | KB-BND-600 |
-| TERRY | TRY-FIRE-004 BOND share MIXED; no card | KB-BND-601; TERRY packet |
-| WQ-735 | 2 scripts switched, 0 refusals | monitors diff |
-| Inbox | 33 WALTER cards + 4 packets processed; 33 board_log rows | `inbox/WALTER/processed/`, `inbox/processed/` |
-| Stale KB | 10 retired to STALE | KB.tsv |
+| File | Action | Why | Workbook rows | STATUS change | Outbox |
+|---|---|---|---|---|---|
+| inbox/2026-11-25_from-PROME_WQ-750-RULED-A.md | INTEGRATE | Scores stand (no change); row rewrites drafted early | VX-13, VX-02 Current_State | Composite line cites WQ-750 A and the drafts | PROME/inbox/2026-11-29_from-BOND_wq750-row-rewrite-drafts.md |
+| WALTER/SIG-W-20261125-032 | LOG_ONLY | Ofgem cap, UK CPI | KB-BND-607 | none | — |
+| WALTER/SIG-W-20261125-033 | LOG_ONLY | Owner digest; BOND line matches BOND | — | none | — |
+| WALTER/SIG-W-20261126-005 | LOG_ONLY | ECB accounts item | KB-BND-607 | none | — |
+| WALTER/SIG-W-20261126-007 | LOG_ONLY | Tokyo CPI (SAM) | KB-BND-607 | none | — |
+| WALTER/SIG-W-20261127-001 | INTEGRATE (correction) | SoftBank deal is September | KB-BND-582 note; COR-20261127-01 APPLIED | none | — |
+| WALTER/SIG-W-20261127-018 | LOG_ONLY (correction) | France verdict withdrawn; S&P outlook | KB-BND-607; COR-20261127-05 NO-OP | none | — |
+| WALTER/SIG-W-20261127-019 | LOG_ONLY | '5.29%' long-end title checked | KB-BND-602 | none | — |
+| (refresh) | INTEGRATE | Treasury, ICE, FR2004, Fed path, HY primary, December bars | KB-BND-602 to 606; VX-04 | STATUS rewritten | AGENTS/TERRY/inbox/2026-11-29_from-BOND_catch-up-rates-credit-dealers-no-card.md |
+
+Inbox census: before 1 top-level + 7 WALTER; after 0 + 0.

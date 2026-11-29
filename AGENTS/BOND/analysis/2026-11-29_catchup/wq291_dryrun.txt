@@ -1,0 +1,9 @@
+[wq291] PDPOSGSC-G3L6 (SBN2024) n=125 latest as-of 2026-11-18 = $45.931B
+          as-of 2026-10-14  $49.388B
+          as-of 2026-10-21  $47.923B
+          as-of 2026-10-28  $44.974B
+          as-of 2026-11-04  $58.500B
+          as-of 2026-11-11  $56.198B
+          as-of 2026-11-18  $45.931B
+[wq291] PRE as-of 2026-11-18 = $45.931B  ⇒  MET bar = $54.531B (PRE + $8.6B)
+[wq291] rc=3 GAP — as-of 2026-11-25 not published (latest 2026-11-18). Report GAP, never a pass or a fail.
