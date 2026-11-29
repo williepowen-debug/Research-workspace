@@ -30,3 +30,19 @@ So in 2020 the cash came from outside bond buyers and the bank supplied a letter
 5. **Maturity:** the assistant reads 2033; our sample row already says 4.0% for 120 months from 2023. "Mostly due 2028" belongs to the wider Florida list and is CORAL's to check.
 
 No trade recommendation. No level, gate, grade or card moves on this file.
+
+## Addendum 2026-11-29 00:36 ET (`date`): the test in item 3 has been run, and the hypothesis is small
+
+Run by Will's other assistant (`ASSISTANT-RESULTS-5_as-received.md`) and re-pulled by PROME from the FDIC BankFind financials for certificate 29566 at 00:36 ET 11/29 (HTTP 200): every cell of its table matches.
+
+| Quarter end | Financial standby letters of credit issued by the bank | of which conveyed to others | Apartment loans | Brokered deposits |
+|---|---|---|---|---|
+| 12/2020 | $94.9M | $94.0M | $50.7M | $25.5M |
+| 12/2021 | $294.5M | $0 | $717.6M | $224.0M |
+| 9/2022 (peak) | $581.1M | $578.8M | $2,431.1M | $1,596.8M |
+| 12/2022 | $330.1M | $328.9M | $3,008.0M | $1,998.3M |
+| 12/2023 | $208.0M | $205.8M | $3,304.3M | $2,525.9M |
+| 9/2026 | $166.7M | $166.4M | $2,721.6M | $1,006.5M |
+
+- **Item 3 above is downgraded.** The letters fell $414M from their peak ($251M of it in the fourth quarter of 2022) while apartment loans grew by about $3.3B. Moving bond-financed projects onto the bank's books explains roughly an eighth of the growth on the net change. INFERRED limit: the net change can understate deals that were issued and converted inside a quarter, but total letters ever outstanding cap it near $0.5B. Most of the growth was new lending funded by brokered deposits, and that, not the bond conversions, is the main source of the negative margin.
+- **Item 2's inference gains support.** From early 2022 nearly all of the bank's issued letters are reported as "conveyed to others", and the assistant reads the holding company's "issued by another party on the bank's behalf" line at $328.8M for end-2022 against $328.9M conveyed. The 9/30/2026 figures differ ($228.6M against $166.4M), so the two lines are related, not identical. Who the other party is remains UNKNOWN.
