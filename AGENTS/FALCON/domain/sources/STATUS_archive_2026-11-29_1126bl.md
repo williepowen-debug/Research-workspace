@@ -1,0 +1,7 @@
+# FALCON STATUS archive, rotated verbatim 2026-11-29 (fix-now session; STATUS at 99% of read budget)
+
+Source: `STATUS.md` § BOTTOM LINE, as committed before this rotation (git history holds the prior file).
+
+**November 26:** B 1 / C 14 / D 85 hold. A projectile hit Saudi Aramco's Jazan refinery on Thanksgiving Day, started a fire, killed a worker and halted "some operations", per the Saudi Energy Ministry; the coalition blames the Houthis. It is the second confirmed damaging Houthi hit at Jazan in two days, but it is a refinery, which my production rung and FAL-08 exclude by name, and nobody has said which units stopped, for how long, or whether the plant had even restarted since its July shutdown. The crude question is still Yanbu, which was not attacked. Watch for an Aramco or ministry statement naming units or a restart time, and the next coalition strike on Hodeidah.
+
+**November 27:** B 1 / C 14 / D 85 hold. The report that Ras Tanura stopped loading oil after Wednesday's drone attack still rests on one unnamed shipping source quoted by CNN; Aramco and the Saudi government have said nothing about loadings, nobody has declared force majeure, and I found no tanker-tracking read either way. If it is real, the terminal loaded about 3 million barrels a day in October (Kpler), but November's rate is unknown and so is how long any stoppage lasts. My letters would not move even if it were confirmed: terminals are outside my production rung. Watch for a Reuters or Bloomberg tanker-tracking line on Ras Tanura or Ju'aymah, and an Aramco notice to buyers.

@@ -1,35 +1,36 @@
-# FALCON SCRATCH — November 27, 2026 evening, the Ras Tanura loading-halt report (PROME prome-80 C9 commission on WALTER cards SIG-W-20261127-010 and -011), cutoff about 23:31Z 11/27
+# FALCON SCRATCH — November 29, 2026 afternoon, fix-now session (PROME wave, Will's word 13:29 ET), cutoff about 13:50 ET 11/29
 
 ## CURRENT MARKS
-B 1 / C 14 / D 85 HELD (re-read 11/27, KB-572..576); convergence 43/50. Census 7 (i 2 · ii 3 · iii-B 2 · iii-A 0). FAL-13 RESOLVED CONFIRMED 11/25 (void window to 12/02). FAL-08..12 OPEN to 12/31, FAL-09 1 of 5. Scoreboard 4C / 3F / 1P / 0V / 5 OPEN. GATE-FALCON-001 LIVE, leg 2 NOT MET (109.0% at 11/24), override NOT TRIGGERED 11/27, next review_by **12/02**. Thesis-kill 0/7 (Hormuz 1 at 11/22, own run 11/27; bypass HOLDING). Brent: BRENT's. Claude Code, Opus 5.5, Will's laptop.
+B 1 / C 14 / D 85 HELD (unchanged; no re-read needed, no new kinetic evidence graded beyond WALTER titles); convergence 43/50. Census 7. FAL-13 RESOLVED CONFIRMED 11/25 (void window to 12/02). FAL-08..12 OPEN to 12/31, FAL-09 1 of 5. GATE-FALCON-001 LIVE, leg 2 NOT MET (109.0% at 11/24), next review_by **12/02**. Thesis-kill 0/7; kill #4 reading 11/29 BZ=F $90.84 (11/27 half-day close), FRED spot $91.80 (11/24). Brent: BRENT's. Claude Code, Opus 5.5, Will's desktop.
 
-## CHANGES SINCE LAST SESSION (03:40Z 11/27 → 23:31Z 11/27)
-- **Ras Tanura loading halt REPORTED 11/26** by one unnamed shipping source to CNN (Newsquawk 14:05Z); graded at sources 11/27: **STILL ONE REPORT** (KB-572). No Aramco, ministry, force majeure or tracker confirmation; resumption UNKNOWN. Volume baseline 2.95 mb/d Oct 1-25 (Kpler via Asharq), November UNKNOWN (KB-573).
-- US disabled PACIFIC ARCHER 11/26 (enforcement); KUN PENG hit 11/25 (UKMTO 223-26), not a loss; Mokhber and Irani breakout statements REPORTED; carriers two (11/23 record) (KB-576).
+## CHANGES SINCE LAST SESSION (23:31Z 11/27 → 13:50 ET 11/29)
+- WALTER titles only: Al Jazeera 11/27 blockade-disabling item, most likely PACIFIC ARCHER (KB-577); Pakistan troops to Saudi Arabia, a Houthi cruise missile at Riyadh intercepted 11/28, Eisenkot offer (KB-580); OPEC+ 11/29 statement claims shipping plus insurance above one third of cargo value (a claim, not a quote; KB-580).
+- No November war-risk quote and no November in-theater cable cut found by search (KB-579).
 
 ## WHAT I DID THIS SESSION
-- Source table for the Ras Tanura report and letters graded by rule: nothing moves (KB-574; [report](reports/2026-11-27_ras-tanura-loading-halt-grade.md)). Forward view unscored, report §5.
-- **WQ-753 A ENCODED** in `workbook/VX.tsv` (KB-575). Not done (ordinary touch): FRESH_LEG_BASELINE.md row 2 wording and the charter pointer.
-- STATUS: 11/26 header and section and the 11/25 bottom lines rotated verbatim to `domain/sources/STATUS_archive_2026-11-27_1126-section-header-1125bl.md`.
-- Mail: inbox drained, 9 items (1 PROME, 8 WALTER). Corrections COR-20261127-02 APPLIED, -03, -04 NO-OP. Packets BRENT, TERRY (tradeability), PROME (delivery memo).
-- Not done: STRIKES sweep mark stays 11/25 (11/26-11/27 not swept complete; no state-confirmed facility hit found at Ras Tanura); no FIRMS read (cannot see loadings).
+- Reader-sweep list (9 rows) worked; dispositions in `PROME/inbox/2026-11-29_from-FALCON_fix-now.md`.
+- WQ-753 A leftovers DONE: `domain/FRESH_LEG_BASELINE.md` row 2 grading sentence states the script's four bands plus Will's caveat; charter step 5b-2 pointer names the script (pointer only).
+- Kill #4: reading refreshed; status cell corrected (the duration bar is FALCON's to propose per Will 8/17 item ③, not BRENT's); base rate computed (KB-578); bar drafted NEEDS WILL (20 sessions), NOT SET; packet to BRENT asking which series grades the row.
+- Convergence rows Energy tape, Cyber/data, Macro/credit re-dated 11/29 with live pulls / scoped search; scores unchanged. FLOW and WARRISK re-pull lines advanced to 11/29 (no data clock moved). TIMELINE banner (not extended past Day 244). STATUS 11/26 and 11/27 bottom lines rotated verbatim to `domain/sources/STATUS_archive_2026-11-29_1126bl.md`.
 
 ## NEXT SESSION (dated, future-verifiable)
-1. **Any day:** a Reuters or Bloomberg tanker-tracking line on Ras Tanura or Ju'aymah after 11/26; an Aramco notice to lifters or force majeure (FAL-08 route (a)); a state statement of damage at the terminal; Jazan units or restart; a third coalition strike on Hodeidah.
-2. **Wed 12/02:** weekly scenario review and GATE-FALCON-001 (TankerMap read); grade the 11/27 forward view (report §5, unscored); CASUALTY-01 recompute (1 Jazan, 2 Kuwait deaths if in §2 scope); FAL-13 void window closes; STRIKES sweep 11/26 onward and ANALYSIS regeneration; VESSELS rows for KUN PENG, BAHRA, CAPTAIN LEON, ARINA, the 219-26 hulls; combo themes; DAEDALUS items 6, 7, 8, 10–13.
-3. **12/31 late ET:** dated searches FAL-08, 09, 10, 12; FAL-11 and FAL-12 IMO table read.
+1. **First thing, any day:** `git mv` WALTER cards SIG-W-20261129-004 and -006 to `inbox/WALTER/processed/` once WALTER has committed them (both read and logged in board_log 11/29, NOT moved because uncommitted).
+2. **Any day:** BRENT's reply on the kill #4 series; Will's word on the 20-session bar (NEEDS WILL via PROME). Until both, kill #4 grades "sustained" by judgment only.
+3. **Wed 12/02:** weekly scenario review and GATE-FALCON-001 (TankerMap read); CASUALTY-01 recompute with ledger backfill 11/06 onward (Jazan 1, Kuwait 2 Italians 11/26, ADNOC hull missing 11/17); FAL-13 void window closes; STRIKES sweep 11/26 onward and ANALYSIS regeneration; VESSELS rows (KUN PENG, BAHRA, CAPTAIN LEON, ARINA, 219-26 hulls); combo themes; DAEDALUS items 6, 7, 8, 10–13; grade the 11/27 forward view.
+4. **Own session, earliest 12/03:** re-verify the KB rows held ACTIVE past Stale_By (48 from the 11/18 review; 117 in all per the reader).
+5. **12/31 late ET:** dated searches FAL-08, 09, 10, 12; FAL-11 and FAL-12 IMO table read.
 
 ## OPEN THREADS / WATCHES
-- 🔴 Saudi Gulf coast: Ras Tanura loading-halt report unconfirmed; Houthi claims on Ras Tanura 10/27, 10/29, 11/24-25.
-- 🔴 Saudi Red Sea: two confirmed damaging hits at Jazan (port 11/25, refinery 11/26); Yanbu not attacked.
-- 🟠 Blockade: Iranian breakout rhetoric (Mokhber, Irani "escorts"); no escorted sailing confirmed; US enforcement resumed (PACIFIC ARCHER).
-- 🟡 Casualty ratchet recompute 12/02. WARRISK all expired (WQ-298). Yanbu loadings unreadable. TIMELINE stops at Day 244 (11/27 = Day 273).
+- 🔴 Saudi Gulf coast: Ras Tanura loading-halt report still one source (11/27 read).
+- 🔴 Saudi Red Sea: Jazan port 11/25 and refinery 11/26 hits; Yanbu not attacked.
+- 🟠 Blockade enforcement and Iranian breakout rhetoric; Pakistan troop deployment to Saudi (title only).
+- 🟡 Kill #4 duration bar pending Will and BRENT. WARRISK all expired (WQ-298). TIMELINE stops at Day 244 (11/29 = Day 275).
 
 ## PREDICTIONS / DECISIONS
-FAL-13 CONFIRMED 11/25. FAL-08 75%, FAL-09 40% (1 of 5), FAL-10 12%, FAL-11 20%, FAL-12 10%, all 12/31. No Will decision.
+FAL-13 CONFIRMED 11/25. FAL-08 75%, FAL-09 40% (1 of 5), FAL-10 12%, FAL-11 20%, FAL-12 10%, all 12/31. **Will decision pending via PROME: the kill #4 duration bar (NEEDS WILL draft in the 11/29 memo).**
 
 ## MAIL STATE
-- Inbox: clear. WALTER lane: clear (to SIG-W-20261127-016). Outbox: none; packets direct (carve-out ①) to PROME, BRENT, TERRY.
+- Inbox: top-level 0; WALTER lane 2 uncommitted cards (004, 006) read and logged, not moved. Packets out: BRENT (kill #4 series), PROME (memo).
 
 ## PENDING PUSH / GIT
-Commits by exact path; push via safe-push at closeout unless the tree blocks it (other desks' dirty files present at boot: PROME/, AGENTS/OTTO/ — not pulled, not stashed).
+Commits by exact path; no pull and no push today (PROME pushes after the wave).

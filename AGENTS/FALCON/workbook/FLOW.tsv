@@ -1,7 +1,7 @@
 # FALCON current transmission pathways — L807 split completed 2026-10-26. Historical HAWK rows: workbook/FLOW_HAWK_MIGRATED_FROZEN.tsv.
 # Last real data refresh: 2026-10-01
 # Cadence: EVENT-DRIVEN — pathway changes require evidenced mechanism changes; old numerical examples are dated historical evidence, not current measurements.
-# Last re-pull ATTEMPTED: 2026-10-26 — Saudi pumping-station claims unconfirmed; no new proven route shutdown. Latest numerical evidence remains October1. STATUS.md is canonical for current judgments.
+# Last re-pull ATTEMPTED: 2026-11-29 — re-read against November events: Jazan refinery hit 11/26 = FLOW-FALCON-02 class (refinery → products); Ras Tanura loading-halt report 11/26 = FLOW-FALCON-04 class (route), one report, unconfirmed; US blockade enforcement (PACIFIC ARCHER 11/26) = no new pathway. No new mechanism; no pathway figure changed. Prior attempt 2026-10-26: Saudi pumping-station claims unconfirmed; no new proven route shutdown. Latest numerical evidence remains October1. STATUS.md is canonical for current judgments.
 # Conservation: source held 16 rows, not 15: 11 HAWK + 5 FALCON with duplicate FLOW-FALCON-04. Current file 4 unique FALCON rows + frozen HAWK 11 + superseded FALCON04 archive 1 = 16. No record deleted; IDs unchanged.
 # Superseded duplicate retained verbatim at domain/sources/FLOW_FALCON04_SUPERSEDED_2026-10-26.tsv. Original four current rows retained verbatim; date changes in this header do not refresh row examples.
 ID	Name	Speed	Status	Trigger	Current_Position	Pathway	Cross-Agent	Notes

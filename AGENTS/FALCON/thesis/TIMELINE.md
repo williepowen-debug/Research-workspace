@@ -3,6 +3,8 @@
 **Last Updated:** 2026-10-29 (**third FALCON extension** — narrative Sep 9 → **War Day 244**: the pipeline and the strait · D 85 and the hull war · posture before the midterms; branch points, resolution markers and war-day phases REGENERATED; built from FALCON's dated KB/VESSELS/STRIKES records + a 10/27–10/29 day-by-day sweep). *(Prior:* 2026-09-08 (**second FALCON extension** — narrative Jul 28 → **War Day 193**: the long pause · the campaign · the tanker war and the southern salvo; forward branch-points, resolution markers and war-day phases REGENERATED). *(First FALCON rewrite 2026-07-27 extended the inherited HAWK record from Apr 20 through War Day 149.)*
 **View:** War progression **Feb 28 → Oct 29 2026**, with branch points and resolution markers
 
+> ⚠️ **Not extended past War Day 244 (10/29) as of 2026-11-29 (War Day 275).** Do not read this file as current: live state is `STATUS.md`; events since 10/29 are in `workbook/KB.tsv` and `domain/energy-strikes/STRIKES.tsv`. Extension owed, no date set.
+
 **Feb 28 – Apr 20 below is the inherited HAWK record, preserved substantially verbatim — it is accurate resolved history and was not rewritten.** Everything from *"THE LULL"* onward is FALCON-authored.
 
 > **⚠️ Companion:** `THESIS.md` v3.0 holds the current regime call. `STATUS.md` is canonical for marks. This file is the *chronology* — dates and resolution, not interpretation.
