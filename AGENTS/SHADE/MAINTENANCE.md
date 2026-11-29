@@ -301,3 +301,9 @@ Structural-change log for SHADE architecture: docs/scripts/protocol/schema chang
 
 - Rotated STATUS §0w, §0v, the 0u/0t/0r pointer sections, §0m (10/1 rails) and the 11/11 and 11/6 BOTTOM LINE paragraphs → `archive/STATUS_ROTATED_SECTIONS_2026-11-18.md` (crc32 `0550c8dd`, `tail -n +5`, recomputed and matched). STATUS 28,743 → 22,760 B, under the 22,785 B stop. Live 10/1 guards 2 to 4 kept as one line; guard 1 retired (post-pause flows now read).
 - New research record `research/L240_DLIC_Q3_FLOWS_AND_L185_CLOSE_2026-11-18.md`. New combo theme `cyber-life-insurer` in `board_log.tsv`. Retirement scan not rerun (last run 11/6, 12 days).
+
+## 2026-11-29 — catch-up: WQ-756 A charter encode and rotation
+
+- `CLAUDE.md` § T-SHADE-01: Will's WQ-756 A ruling encoded (commit `322779b0d5`, lines 101–102; one row added, the construction-check branch sentence repointed). No other charter line changed.
+- Rotated STATUS §0aa (11/26) and §0z (11/20) → `archive/STATUS_ROTATED_SECTIONS_2026-11-29.md` (crc32 `cfd11f41`, `tail -n +5`, recomputed from commit 00c40dfcff lines); STATUS 70% of budget after.
+- New research record `research/CATCHUP_WQ756_GRADE_AND_INBOX_2026-11-29.md` and snapshot `research/L673_CLOSES_END_2026-11-27_read2026-11-29.json`. New combo theme `pension-risk-transfer` in `board_log.tsv`. Retirement scan not rerun (session bounded; last run 11/6).
