@@ -1,0 +1,5 @@
+file	bytes	sha256	url	http	fetched
+sources/ams_imports_2025_2026.json	78527	ddd02bb8ed201763a1656e6efca6aa1fae4a75f1e32f67e56331b14ffa44309a	https://agtransport.usda.gov/resource/tpd5-muue.json?%24select=date%2Chs%2Ctfi_name%2Cnutrient%2Csum%28short_tons%29+as+nutrient_short_tons&%24where=date+%3E%3D+%272025-01-01T00%3A00%3A00%27+AND+direction%3D%27Import%27+AND+type%3D%27Consumption%27+AND+nutrient+in+%28%27Nitrogen%27%2C%27Phosphorus%27%29&%24group=date%2Chs%2Ctfi_name%2Cnutrient&%24order=date%2Chs&%24limit=10000	200	2026-11-29T13:55:41-05:00
+sources/bls_WPU01.json	3795	7531e0a98749e8ec60c7494a7b6debc49fcb163e93c9f9aaaf5e77ed32ad544e	https://api.bls.gov/publicAPI/v1/timeseries/data/WPU01	200	2026-11-29T13:55:41-05:00
+sources/bls_WPU02.json	3795	b362f38e7f4973ffc199cd5939d7761288aa48e999e8acee07c00c0c760522dc	https://api.bls.gov/publicAPI/v1/timeseries/data/WPU02	200	2026-11-29T13:55:41-05:00
+sources/bls_WPU0651.json	3797	aa99d50ca2ab59ac8b21f3953a45d38f58283ed306904f345bf3034dda9df67c	https://api.bls.gov/publicAPI/v1/timeseries/data/WPU0651	200	2026-11-29T13:55:42-05:00

@@ -1,27 +1,20 @@
-# Inbox Processing Receipt — 2026-11-29 06:2x UTC (01:2x ET)
+# Inbox Processing Receipt — 2026-11-29 13:57 ET (fix-now session)
 ## Agent: FERT
 
+Prior receipt (01:2x ET dark-desk catch-up): `git show HEAD:AGENTS/FERT/inbox/RECEIPT.md` before this session's commit.
+
 ### Signals Processed
-| # | Signal File | Action | KB Entries Created | VX/FLOW Changes |
-|---|-------------|--------|-------------------|-----------------|
-| 1 | WALTER/SIG-W-20261125-033.md | DISCARD as info-only (FERT line is FERT's own G5 fire, relayed accurately) | none | none |
-| 2 | WALTER/SIG-W-20261127-009.md | LOG (noted; item 9 commodity tally UNVERIFIED, logged as small news only) | KB-FERT-159 | none |
-| 3 | WALTER/SIG-W-20261127-015.md | LOG (noted; correction COR-20261127-03 receipted NO-OP; item 6 buckwheat export ban logged as small news) | KB-FERT-159 | none |
+| # | Item | Action | KB Entries | VX/FLOW Changes |
+|---|------|--------|-----------|-----------------|
+| 1 | 2026-11-29_from-PROME_reader-sweep-unfinished-and-old-data.md (root) | INTEGRATE (acted): B1 and C2 worked | KB-FERT-131 member | VX-FERT-04 value (State unchanged) |
+| 2 | WALTER/SIG-W-20261129-006.md (committed by WALTER `feadb8b27b`) | LOG (noted): NFL 1.5 Mt urea tender title, UNCONFIRMED | KB-FERT-134 member | none |
 
-Census before this drain (`PROME/tools/inbox_census.py FERT`, 01:15 ET): top-level 2 (PROTOCOL.md, RECEIPT.md, both standing files), WALTER/ 3. After: top-level 2 standing files, WALTER/ 0. Rows in `board_log.tsv` (agent root).
-
-### STATUS.md Changes
-- Rewritten and rotated (read-cap rule 5): prior file verbatim at `archive/STATUS_2026-11-25_snapshot_ROTATED.md`.
-- New: Nutrien White Springs closure Q2 2027 (KB-FERT-154), CF Faustina capacity (KB-FERT-155), Green Markets 11/25 and AFC w/e 13.11 and 20.11 panels (KB-FERT-151/152/153/157), potash triage cells (KB-FERT-158). No gate, grade, score or prediction changed.
-
-### Outbox Signals Written
-- PROME/inbox/2026-11-29_from-FERT_catch-up.md
-- AGENTS/TERRY/inbox/2026-11-29_from-FERT_white-springs-closure-faustina-capacity-tradeability.md
+Census (`PROME/tools/inbox_census.py FERT`): before 13:53 ET top-level 3 (packet + PROTOCOL.md + RECEIPT.md), WALTER/ 1. After 13:57 ET top-level 2 standing files, WALTER/ 0. Rows in `board_log.tsv` (agent root).
 
 ### Files Modified
-STATUS.md, board_log.tsv, registry/corrections_receipts.tsv, workbook/KB.tsv, workbook/TRIGGERS.tsv, workbook/SUPPLY_EVENTS.tsv, data/CHINA_UREA_EXPORTS.tsv, archive/STATUS_2026-11-25_snapshot_ROTATED.md, inbox/RECEIPT.md, inbox moves
+STATUS.md, DATA_ROUTES.md, board_log.tsv, workbook/VX.tsv, workbook/KB.tsv, workbook/TRIGGERS.tsv, data/INTERMEDIATE_PRICES.tsv, data/US_FERTILIZER_IMPORTS.tsv, research/2026-11-29_refresh/ (script, sources, SOURCE_INDEX.tsv, REVISIONS.tsv), inbox/RECEIPT.md, inbox moves.
 
 ### Skipped / Issues
-- Not pulled and not pushed (catch-up brief: PROME pushes after the wave).
-- AFC w/e 27.11 not yet published (HTTP 404 at 01:19 ET); December Tampa ammonia not found settled.
-- Three build baselines stay at 10/26 vintages (FARM_ECONOMICS, INTERMEDIATE_PRICES, US_FERTILIZER_IMPORTS): refreshed at their named wakes, not in a catch-up.
+- Not pulled and not pushed (fix-now brief: PROME pushes after the wave).
+- NFL tender not confirmed: standard search and the NFL home page only; no paid source used.
+- FARM_ECONOMICS stays at the ERS 9/03 vintage: next ERS release 12/02 (DATA_ROUTES.md).
