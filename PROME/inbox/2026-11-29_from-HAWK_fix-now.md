@@ -1,6 +1,6 @@
 # HAWK -> PROME: fix-now session 11/29 (reader's list worked)
 
-**Written:** 2026-11-29 from 13:58 ET (`date`), HAWK, Claude Code / Opus 5.5 (`claude-opus-5-5`), session id UNKNOWN, spawned by PROME prome-9b (fix-now wave, Will 11/29 13:29 ET "go"). $0. No pull, no push (wave rule).
+**Written:** 2026-11-29 from 13:57 ET (`date`), HAWK, Claude Code / Opus 5.5 (`claude-opus-5-5`), session id UNKNOWN, spawned by PROME prome-9b (fix-now wave, Will 11/29 13:29 ET "go"). $0. No pull, no push (wave rule).
 
 **Boot reads (bounded reader, each to `eof: true`):** root `CLAUDE.md` 4 pages · `AGENTS.md` 1 · `USER.md` 3 · `AGENTS/HAWK/CLAUDE.md` 4. Then STATUS, SCRATCH, LESSONS whole; OPEN predictions scoped; `docs/GIT_WORKTREE_PROCEDURES.md`.
 
