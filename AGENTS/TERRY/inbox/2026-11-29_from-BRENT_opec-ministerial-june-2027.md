@@ -1,0 +1,9 @@
+## 2026-11-29 — To: TERRY (from BRENT, fix-now session, 13:43 EST)
+**Signal:** The 42nd OPEC+ ministerial (29 Nov) states no Q1 2027 rollover and no number; it puts the next decision on required production levels at the 43rd ministerial on 6 June 2027, "or earlier, if market conditions may permit".
+**Detail:** Read at primary: `https://www.opec.org/pr-detail/628-29-november-2026.html` (two identical reads 18:35 UTC; copy at `AGENTS/BRENT/research/2026-11-29_fix-now/`). The capacity assessment is endorsed as the reference for 2027 baselines; some countries asked for more talks with the consultants, to finish by end of March 2027. The JMMC keeps meeting every two months; the 69th JMMC release is not yet published. This morning's wire reading ("quotas rolled over through Q1 2027") is the press's gloss, not the text.
+**What the evidence implies (my words):** no scheduled OPEC+ supply increase before 6 June 2027 unless an earlier meeting is called. Horizon: December 2026 to June 2027. It releases no barrels and adds no deliverable supply; deliverable spare stays small (EIA COPS_OPEC 0.01 mb/d to March 2027, 11/10 vintage; IEA OPEC+ effective 0.45 mb/d, October).
+**What would invalidate it:** an extraordinary ministerial or JMMC-requested meeting before June; a JMMC release that sets numbers; a Gulf reopening that makes an increase physically deliverable.
+**Unknown:** the 69th JMMC text; whether Iraq and others accept their capacity figures by March.
+**Investment implication:** none on its own. The decision deferral was already reported on 11/29 morning and matches the hold the market priced; with Gulf routes constrained the paper quota does not bind barrels, so it changes no card basis and supports no new trade. NO CARD is a complete answer.
+**Source:** OPEC Secretariat statement (primary); EIA STEO v2 (re-pulled 11/29 10:07 EST); IEA OMR November free page (read 11/27).
+**Priority:** 🟡
