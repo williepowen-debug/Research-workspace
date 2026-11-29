@@ -1,8 +1,8 @@
 # BRENT TRADE.md — domain trade surface
 
-**Newer broker evidence, read November 5 evening:** [FORGE/STATUS](../../FORGE/STATUS.md) carries ANVIL's reconcile to Will's Fidelity captures posted November 5 10:01 ET and the Robinhood capture after the close. It supersedes the October 22 and October 30 quantities below where a row says so; originals not viewed here. Marks there are intraday, not closes.
+**Position record (2026-11-29, reader-sweep fix):** [FORGE/STATUS](../../FORGE/STATUS.md) is the position record; its own header gives its reconcile vintage, and position truth is Will's broker. The POSITIONS table below is FROZEN 2026-11-29 (banner there); it is history and is not maintained. The November 5 evening line this replaces is in git history.
 
-**Position evidence reconciled October 26:** superseded by the November 5 line above; verbatim → [rotation](archive/TRADE_rotation_2026-11-14.md) set a.
+**Position evidence reconciled October 26:** superseded; verbatim → [rotation](archive/TRADE_rotation_2026-11-14.md) set a.
 
 **Authority recovered:** WQ192 STAND DOWN remains. WQ386/420 cover only the original VLO share, December observations October15–November19; prior established exits survive. Two added shares' management scope remains UNKNOWN; former scale instruction TERMINAL. The [WQ420 Approved exact insert](../../PROME/proposals/2026-10-11_wq418-420-RULED.md#approved-exact-insert) governs precision and [14:28,14:30) proxy selection; read it completely before any grade. PROME L684 installation acceptance was already complete October14 ([receipt](audits/2026-10-14_consistency-sweep/owner-acceptance-receipt.json)), not a holding grade. Complete decision read paths below remain binding; no new source/holding grade made. October14 USO December screen remains dated research only. [Startup receipt](audits/2026-10-20_startup/receipt.json).
 
@@ -53,6 +53,8 @@ Ideas, not proposals: no size, strike, order or authority. TERRY constructs any 
 - **Three gates, all required at any fire:** (i) BG-02 head clause met on the letter · (ii) **WQ-192 lifted in Will's own words** (a relayed recommendation is not an approval) · (iii) **Will's [Approve] at the fill.**
 
 ## POSITIONS (live)
+
+**FROZEN 2026-11-29 — not maintained; the position record is FORGE/STATUS.md (position truth is Will's broker). Do not cite these rows as current.**
 
 *Latest positions: October 22 secondary transcription, 11:01 ET per Will; subsequent October 23 activity matched below. Derived remaining balances require a later positions capture for confirmation. Original images not viewed here; account continuity inferred, fill clocks/current orders/later changes UNKNOWN. Broker truth off-repo. Keep this heading exact for `scripts/pending_receipts.py`.*
 
