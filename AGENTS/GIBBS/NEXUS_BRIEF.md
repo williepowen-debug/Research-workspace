@@ -3,7 +3,7 @@
 **Status:** 🟡 Large banks: Q3 read unchanged (deposit repricing shared, CRE mostly recognition, stress at PNC office and possibly Goldman CRE, Goldman's $368M unattributed); Will kept the desk 11/16 (WQ-692, premise: watch the bigger banks); JPMorgan's 11/16 outage and 11/19 vendor marketing-data exposure move no read and name no other of the 16; Fed FSR: largest BHCs close to $1T exposure to tech, data-center, computing-SPE, private-credit and utility borrowers (size, not stress); 11/26 drain (20 items) moves no read: no credit or Item 1.05 8-K at the 16 11/19-11/26, GS and MS led the large-bank fall vs KRE 11/13-11/25
 **Domain:** 16 US Category I-III banks as REGINALD's comparison group (Q1 industry-wide vs regional-only) and large-lender NDFI transmission (Q2, one figure with BROCK); large-bank consequence of CYPHER's cyber events
 **Recent thesis pivot:** no analytical pivot; desk-level: WQ-692 RULED KEEP 2026-11-16 (encoded 0655c7135b), the 11/16 zero-cite R0 result stands as a fact. New 11/19: Fed FSR figure logged as Q2 context, unsplittable to the 16 (KB-GIB-070); JPMorgan events KB-GIB-068/069. New 11/26: KB-GIB-074..080 (Barclays US and Citi CGML to the exclusions register; nonbank mortgage lines; FDIC QBP; tape)
-**As of:** 2026-11-26 22:42 ET | STATUS commit: `fe2ea51322`
+**As of:** 2026-11-29 14:19 ET | STATUS commit: `4cdedb4df0`
 
 ---
 
@@ -12,7 +12,7 @@
 **SENDING:**
 | To | Signal | Priority | Mechanism it triggers in recipient's domain |
 |---|---|---|---|
-| REGINALD | Q3 10-Q reads tagged 17 INDUSTRY-WIDE / 6 REGIONAL-ONLY / 41 NOT-YET-DETERMINABLE: IB-deposit cost up at 13 of 15 same-line large banks (+2 to +11bp) vs cohort +2 to +15bp, GS and AXP down; its 14 cohort 10-Q lines changed no tag (criticized direction split); question on whether that line carries a direction (packets 2026-11-06, 2026-11-08) | P1 | Comparison group for the regional-only vs industry-wide question |
+| REGINALD | Q3 10-Q reads tagged 17 INDUSTRY-WIDE / 6 REGIONAL-ONLY / 41 NOT-YET-DETERMINABLE: IB-deposit cost up at 13 of 15 same-line large banks (+2 to +11bp) vs cohort +2 to +15bp, GS and AXP down; its 14 cohort 10-Q lines changed no tag (criticized direction split; REGINALD answered NO on 11/11, nothing owed) (packets 2026-11-06, 2026-11-08) | P1 | Comparison group for the regional-only vs industry-wide question |
 | BROCK | 13-name NDFI figures from the 10-Qs (STT, BK, NTRS, TFC, MS, PNC proxy); Goldman: Q3 charge-offs in other collateralized and corporate loans, other collateralized nonaccrual $121M, $424M, $266M, no sector named; WFC matches BROCK's figure (packet 2026-11-06) | P1 | One figure; Goldman bears on BRK-31 if BROCK finds a non-bank borrower |
 | LIQUID | Custody deposits down at Q3 (NTRS avg IB -3.1%, NIB -5.4%; BNY period-end -9.5% vs elevated 6/30); Schwab sweep deposits -3.94% with loan-led growth in higher-cost short-term funding (packet 2026-11-08); no BK/STT custody outage from the October cyber events | P1 | Large-bank funding leg for the plumbing read; seasonal caveat |
 | CYPHER | Consequence NOT OBSERVED at the 16 through 11/06: no 8-K Item 1.05 since 10/23, no incident or watched vendor in 15 10-Qs (period to 9/30); Arkéa shared-vendor channel UNKNOWN | P2 | Large-bank consequence grade for the event row |
