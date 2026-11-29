@@ -767,3 +767,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-11-29	FERT	SIG-W-20261129-006	NONE	L1-UNKNOWN	NO	NA	NA	NA		absent from my ListAgents at 18:46Z (live: prome-9b only); FERT catch-up spawn closed out 11/29
 2026-11-29	SHADE	SIG-W-20261129-006	NONE	L1-UNKNOWN	NO	NA	NA	NA		absent from my ListAgents at 18:46Z (live: prome-9b only); SHADE catch-up spawn closed out 11/29
 2026-11-29	AEOLUS	SIG-W-20261129-006	NONE	IN-FLIGHT	NO	NA	NA	NA		absent from my ListAgents at 18:46Z (live: prome-9b only); AEOLUS in PROME's live fix-now wave; relayed to PROME by message
+2026-11-29	CORAL	SIG-W-20261129-007	NONE	L1-UNKNOWN	NO	NA	NA	NA		absent from my ListAgents at 18:49Z (live: prome-9b only); CORAL not in PROME's announced waves today; AEOLUS packeted CORAL directly 13:37 ET (10b2bba5b2); wake recommended to PROME by message
