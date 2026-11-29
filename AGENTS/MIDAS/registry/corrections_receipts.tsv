@@ -7,3 +7,4 @@ receipt_date	correction_id	action	note
 2026-11-27T18:08Z	COR-20261123-13	NO-OP	scope=MIDAS cited 20261116-005 item 4 only (KB-282, gold and copper). Item 2 GMI Cloud and FT dates are on no MIDAS surface; 
 2026-11-27T18:08Z	COR-20261124-21	NO-OP	scope=20261124-018 item 8 (CIA and ODNI breach) is outside metals and on no MIDAS surface; 
 2026-11-27T18:08Z	COR-20261127-01	NO-OP	scope=20261116-005 item 1 (SoftBank junk bonds) is on no MIDAS surface. MIDAS cited item 4 only (KB-282); 
+2026-11-29T18:34Z	COR-20261127-03	NO-OP	scope=MIDAS used only item 5 (gold and silver title) of SIG-W-20261127-002 and nothing from 20261126-006 item 2. The corrected Russia jet-fuel and Estonia items carry no MIDAS figure, score or row; 

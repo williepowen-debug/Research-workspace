@@ -1,8 +1,8 @@
 # MIDAS — TRADE
 # LIVE ledger.
-Last real data refresh: 2026-11-05 (issuer GLD close and tonnes, Treasury real 10Y, fund closes; futures MIRROR uncertified).
-Last attention check: 2026-11-06
-Content reconciliation: 2026-11-06 WQ-451 grade (outlook lines below). Earlier: 2026-10-28 catch-up (Fed hold, close refresh, ICSG/First Quantum/BEA checks, WQ-522 retired); no new broker-position reconciliation.
+Last real data refresh: 2026-11-29 (outlook-line table: issuer GLD close and tonnes through 11/25, PRIMARY Treasury real 10Y through 11/27, DXY vendor through 11/27; the October 28 channel table below is history).
+Last attention check: 2026-11-29
+Content reconciliation: 2026-11-29 fix-now session (outlook lines refreshed, three-month lean NEUTRAL since 11/27, position paragraph FROZEN). Earlier: 2026-11-06 WQ-451 grade. Earlier: 2026-10-28 catch-up (Fed hold, close refresh, ICSG/First Quantum/BEA checks, WQ-522 retired); no new broker-position reconciliation.
 
 ## Current scope and status
 
@@ -16,7 +16,9 @@ The former July/August updates, superseded attribution bands and August "trigger
 
 **October 26 supply-context integration:** [Recycling test](shared/research/2026-10-26_recycling-supply-test.md) and [Valterra comparison](shared/research/2026-10-26_SA-refinery-pipeline.md) temper scarcity claims. Palladium’s JM model depends materially on scrap recovery; WPIC’s separate platinum surplus survives a flat-recycling sensitivity, while silver’s April deficit deepens. These are fixed-input sensitivities, not new forecasts. Valterra’s Q3 refinery drop is mainly maintenance timing, with nine-month sales flat and platinum refining up; mine stoppages and Q4 delivery remain risks. Neither report supplies a trade trigger or changes the inherited unfreeze condition.
 
-| Channel | Evidence through the actual source dates | Current implication |
+*October 28 snapshot, kept as history: the current channel reads, scores and bands are in `STATUS.md` (11/25–11/27 closes). Do not cite this table's figures as current.*
+
+| Channel | Evidence through the actual source dates | Implication as of October 28 |
 |---|---|---|
 | Gold M1 | PRIMARY issuer GLD $372.28/$373.51 October 27/28; bullion 1,041.65 t (+0.85) / 1,043.36 t (+1.71); real 10Y 2.64/2.67%. Fed hold 10/28. GCZ26 diagnostic 10/28 $4,051.60, $1.60 above the flip line. | Early supportive flow hint, not a confirmed turn; no entry proposal. M1=4; certified December-settlement source still missing. |
 | Silver M2 | SLV $49.06 October 28, d200 −24.04%, T4/C1/S1; binding GSR 74.75 October 27, diagnostic 75.50 October 28. | ActualM2=1 before the November 1 floor; no source substitution or old GSR-under75 proposal re-armed. |
@@ -27,9 +29,11 @@ Actual composite **4/4/1/4 = 13/20**, scored from the November 2 close, one shar
 
 ## Position context and hedge scope
 
+FROZEN 2026-11-29 — not maintained; the position record is FORGE/STATUS.md (position truth is Will's broker). Do not cite these rows as current.
+
 Last carried evidence: **GLD 18 shares, basis $6,730.67**, `FORGE/STATUS.md` line 25 (Will's 11/10 captures, ANVIL `c4022901e8`; 11/18 capture reconcile shows the same 18), read 2026-11-18. Supersedes the 25 shares (10/22 capture, FORGE `ec5a7058b`) carried to 11/14. Quantity, current weight and "largest position" status have not been revalidated against the current broker book. No claim here that Will is flat; MIDAS's own no-book declaration is separate.
 
-Gold did not reliably hedge equity declines in the saved sample; **its hedge value for a bearish-option book is unestablished**. WQ-451's saved 120-session sample has GLD positive on 2/12 defined equity-stress days. The separate latest20 SPY-down-day diagnostic has 2/11 positive, and is not a regrade of WQ-451. Neither is a bearish-option book P&L test. The frozen October 23 letter retains its original wording; this current scope correction controls interpretation. LIQUIDATION is an instrument classification, not proof of forced selling, margin calls or individual seller motives.
+Gold did not reliably hedge equity declines in the saved sample; **its hedge value for a bearish-option book is unestablished**. WQ-451's saved 120-session sample has GLD positive on 2/12 defined equity-stress days. The separate latest20 SPY-down-day diagnostic has 2/11 positive, and is not a regrade of WQ-451. Neither is a bearish-option book P&L test. Through the November break the L2 count is GLD up on 1 of 6 equity-stress days (KB-286, 11/23). The frozen October 23 letter retains its original wording; this current scope correction controls interpretation. LIQUIDATION is an instrument classification, not proof of forced selling, margin calls or individual seller motives.
 
 ## Existing outlook invalidation lines — retained, not trade triggers
 
@@ -37,14 +41,14 @@ The October 20 outlook uses GLD $379.69 on October 19, with LOW-confidence ASSUM
 
 | Existing line | Latest evidence held | Limit |
 |---|---|---|
-| One-month downside: GLD close **< $360.71** | **CROSSED** at issuer closes $355.78 (October 30) and $359.26 (November 3); $375.49 November 5 | Crossed and recovered. A one-month line, so it withdraws no lean. |
-| One-month upside: GLD close **> $391.08** | $375.49 November 5 | Latest held close is below the line. |
-| Three-month accumulation: trust **< 1,035.70 tonnes** | 1,040.51 tonnes November 5; low 1,037.66 November 3 | Above the line, 1.96 t of room at the low. |
-| Three-month rates: real 10Y **≥ 3.00% on 5 consecutive Treasury prints** | 2.60% November 5 | Latest held print is below the line. |
-| Three-month dollar: DXY **≥ 105 on 5 consecutive closes** | 101.55 November 5, vendor daily mirror | Latest held close is below the line. |
+| One-month downside: GLD close **< $360.71** | **CROSSED** at issuer closes $355.78 (October 30) and $359.26 (November 3), and below it again from November 12; issuer $322.87 on November 20, when the window closed | Window closed. MIDAS-11 HIT, graded 11/27 on the issuer 11/20 row (KB-292). A one-month line, so it withdrew no lean. |
+| One-month upside: GLD close **> $391.08** | Not crossed; window closed November 20 (issuer $322.87) | Window closed, not crossed. |
+| Three-month accumulation: trust **< 1,035.70 tonnes** | **CROSSED** November 20 at 1,034.43 tonnes (issuer); 1,027.88 tonnes November 25 | **Fired: the positive three-month lean is withdrawn to NEUTRAL** (KB-293, 11/27); TERRY sent the withdrawal 11/27. MIDAS-12 untouched. |
+| Three-month rates: real 10Y **≥ 3.00% on 5 consecutive Treasury prints** | PRIMARY high 2.92% (November 16); 2.79% November 27 | Not met; the lean is already neutral. |
+| Three-month dollar: DXY **≥ 105 on 5 consecutive closes** | 20-session high 104.32 (November 23); 104.01 November 27, vendor daily mirror | Not met; the lean is already neutral. |
 | Three-month selling: a **second LIQUIDATION-class day by November 5 AND cumulative tonnes ≤ −20 since September 30** | Window closed November 5, not met: no second LIQUIDATION-class day (October 30 failed the tonnes leg) and −15.19 tonnes since September 30 | Graded at `gold/research/2026-11-06_WQ451-L1-grade.md`. |
 
-If any existing three-month invalidation fires, the standing action is to withdraw the positive lean to neutral and report to PROME/TERRY. This review does not grade an unobserved day or reanchor the outlook.
+If any existing three-month invalidation fires, the standing action is to withdraw the positive lean to neutral and report to PROME/TERRY. **The accumulation line fired on November 20; the lean was withdrawn to NEUTRAL and reported on November 27.** This review does not grade an unobserved day or reanchor the outlook.
 
 ## Inherited unfreeze condition — unchanged
 
