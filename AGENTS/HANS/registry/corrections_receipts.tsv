@@ -29,3 +29,4 @@ receipt_date	correction_id	action	note
 2026-11-29T06:33Z	COR-20261127-05	APPLIED	artifact=AGENTS/HANS/workbook/KB.tsv#KB-HANS-220; validation_ref=AGENTS/HANS/workbook/KB.tsv#KB-HANS-220; 
 2026-11-29T06:33Z	COR-20261127-02	NO-OP	scope=HANS carried only the 11/25 Ras Tanura claim in KB-HANS-218, consistent with the correction, and logs the reported 11/26 loading halt in KB-HANS-222. No CoreWeave or SoftBank figure on any HANS surface; 
 2026-11-29T06:33Z	COR-20261127-03	NO-OP	scope=KB-HANS-218 carries Novak proposing to extend the jet fuel ban, which Resolution 1586 confirms. No April date and no Estonia quote on any HANS surface; 
+2026-11-29T18:48Z	COR-20261129-01	NO-OP	scope=HANS already carried INSEE IR 292 at primary in STATUS line 9 (Q3 -0.2 after Q2 0.0, two negative quarters NOT met), and no HANS surface used the technical-recession wording of card 018 (grep of STATUS, KB and SESSION_LOG 11/29); 

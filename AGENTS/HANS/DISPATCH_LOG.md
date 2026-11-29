@@ -175,4 +175,4 @@
 | → | Packet in their tree | What it says |
 |---|---|---|
 | **TERRY** | `AGENTS/TERRY/inbox/2026-11-29_from-HANS_france-SP-outlook-negative-tradeability.md` | S&P France outlook to negative 11/27, INSEE Q3 -0.2, spread 145.1 [11/27]; slow France-specific widening view, no near-term card trigger; invalidation <135 or a credible Senate budget |
-| **PROME** | `PROME/inbox/2026-11-29_from-HANS_catch-up.md` | COMPLETION, inbox 15 of 15, HNS-14 HIT condition met (locked), HNS-10 and HNS-09 pending 11/30, storage draw, euro HY 368 |
+| **PROME** | `PROME/inbox/processed/2026-11-29_from-HANS_catch-up.md` | COMPLETION, inbox 15 of 15, HNS-14 HIT condition met (locked), HNS-10 and HNS-09 pending 11/30, storage draw, euro HY 368 |

@@ -1,12 +1,14 @@
 # HANS STATUS.md
-**Updated:** 2026-11-29 (Sun, ET by `date`) — **hans-1129, PROME catch-up launch on Will's word of 11/29 01:07 ET (prome-e3): whole-inbox drain 15 of 15 (all WALTER), live refresh to the Fri 11/27 session, S&P France read.** *11/26 STATUS verbatim → `git log -- AGENTS/HANS/STATUS.md`.*
-**Boot 11/29:** rc1 (attention, no BLOCKING) · R1 corrections rc1 → 5 receipted (1 APPLIED, 4 NO-OP) → rc0 · no pull, no push (PROME's brief) · runtime Claude Code, Opus · I own **`EUROPE_MACRO`** (BOND = time-critical backup). **UK leg: MINE.**
+**Updated:** 2026-11-29 13:5x ET (Sun, by `date`) — **hans-1129b, PROME fix-now wave on Will's word of 11/29 13:29 ET: reader-sweep list worked (6 rows), the four 11/11 sovereign rows re-read on the TE basis to the Fri 11/27 session, 15 stale vectors refreshed, France Senate first-part vote read.** Earlier today: hans-1129 catch-up (01:07 ET word). *Prior STATUS verbatim → `git log -- AGENTS/HANS/STATUS.md`.*
+**Boot 11/29 (b):** rc1 (attention, no BLOCKING) · R1 corrections rc1 → COR-20261129-01 receipted NO-OP → rc0 · no pull, no push (PROME's brief) · runtime Claude Code, Opus · I own **`EUROPE_MACRO`** (BOND = time-critical backup). **UK leg: MINE.**
 
 ---
 
 ## 🔴 CARRY FORWARD — the live consequences through **11/26**. **Narrative → `SESSION_LOG.md`** · verbatim → `workbook/`
 
 - 🟠 **FRANCE: S&P CUT THE OUTLOOK TO NEGATIVE FRI 11/27** (A+ affirmed, after the European close; Euronews 11/28 read, Boursorama 11/27 23:34, Reuters via WALTER `-018`; S&P's own release not read). All three agencies now negative. INSEE detailed Q3 (IR 292, 27/11, read): **−0.2% after 0.0%** (flash −0.1); two negative quarters NOT met on INSEE's figures. OAT–Bund **145.1bp, OAT 4.74, Bund 3.29 [i-i 11/27]**, before the news; `T-10` OPEN (exit 0/5). `HNS-14` **HIT condition met — LOCKED**, formal grade at the 11/30 anchor (`KB-220`). `HNS-10` needs ≥175.0 on the 11/30 row (+29.9bp): near-certain MISS. **Forward view:** Monday 11/30 is the first OAT session after the cut; I expect a few bp of widening, not a break toward 175, because the action was widely expected and the spread fell 4.4bp into it. Alternative: a Senate budget setback or a government-fall motion that week, which would put 160+ back in play. Horizon: through the Senate vote in December. Mind-changer: an i-i row over 160 (wrong on calm) or under 135 (the market has fully looked through it).
+- 🟡 **FRANCE BUDGET:** the Senate adopted the revenue part of the 2027 bill **Sun 11/29**; deficit forecast now **−5.1%** of GDP (minister Amiel, 0.1 worse than filed); Socialists voted against and meet PM Lecornu 11/30; **solemn vote on the whole bill 12/09** (Public Sénat, read; `KB-224`). **Spain votes today** (titles via WALTER `-006`; results not read; Spain–Germany 65.0bp Oct monthly; `KB-225`).
+- 🟡 **VECTOR STATES MOVED on refresh (no `HANS-T` threshold moved):** DXY **104.01 [11/27]** puts `VX-2.03` at **ORANGE** on its own bands (crossing date unknown; row unwritten since 10/21; boot's display band differs, named in `KB-223`); German IP **+0.4% YoY [Sept, Destatis 11/06]** puts `VX-8.05` back to **GREEN**. TERRY packet 11/29: no investment implication.
 - 🟠 **GAS: storage drawing about 0.6pp a day for four days while price eased.** EU **65.97% [gas day 11/27]**, draws 0.58 / 0.62 / 0.61 / **0.63pp/d** (11/24–11/27); gap **−18.67pp** to the AGSI 5-yr norm 84.64; `T-08` OPEN, exit 0/5. Germany **52.99% [11/27]** (0.70–0.80pp/d). **TTFZ26 expired 11/27 at 83.20** (bar, vendor-flagged unverified); **F27 84.85 [11/27]** is named front from 11/30 — no close ≥100, L3 not re-fired, L1+L2 OPEN (`KB-221`). **Forward view:** `HNS-12` (≥53.0% on 12/31) needs ≤0.38pp/d from here; at this week's 0.62 it ends near 44.9: unscored view down to ~30% (registered 45%, no re-mark rule). `HNS-16` (close ≥100 by 12/30, 35%) needs +17.9% on F27: view ~35%. Mind-changer: a cold January forecast or a Norwegian or LNG outage.
 - 🟢 **GIE DATA IS NOT BLOCKED.** AGSI+ and ALSI+ return data under the honest name `research-bot/1.0` **with the fleet key** already in `FORGE/tools/market-data/.env` (`AGSI_API_KEY`) and an empty array without it (tested 11/26 12:44 ET, both sites). DEWEY's empty list is the **no-key** case, not the client name. Packet to DEWEY; no new registration needed for HANS.
 - 🟡 **CREDIT:** euro high-yield spread **368bp [11/25]**, a new high since September above 364 [10/23], then **359 [11/26]** (ICE BofA via FRED); US 377 [11/25 and 11/26]. Euro Stoxx banks +2.13% on 11/27 (SX7E 281.07): the credit move is not in bank equity. **Bank FUNDING: NOT SHOWN** (no free bank CDS or senior-spread series). `T-14` NOT-MET; `KB-221` combo:european-credit-funding.
@@ -49,19 +51,20 @@
 
 🔴 **FIVE REFUTATIONS OF MY BELOW-CONSENSUS GROWTH LEG (Sept) — the leg is wrong and the ISM-weakness transmission it fed is dead.** → `KB-HANS-067`
 
-## SOVEREIGN / FX BOARD — LEVELS 2026-11-27 (Friday session; read 11/29). ⚠️ **Rows marked "not re-read" carry an older value.**
+## SOVEREIGN / FX BOARD — LEVELS 2026-11-27 (Friday session; all rows read 11/29). TE = last quote of the session, the registered basis for `T-05`/`T-06`/`T-09`/`T-13`.
 
 | Metric | Level | Band | Source ✓ |
 |---|---|---|---|
-| German 10Y Bund | i-i Bund leg **3.29** [11/27]; ECB AAA **3.305** [11/26] = proxy; TE 3.3202 [11/11, **not re-read**] | **>3.00 watch ✅FIRED** / >3.75 orange · `HNS-08` | i-i · ECB ✓ |
+| German 10Y Bund | **TE 3.2683 [11/27]** (registered basis); i-i Bund leg 3.29 [11/27]; ECB AAA 3.305 [11/26] = proxy | **>3.00 watch ✅FIRED** / >3.75 orange (48.2bp away) · `HNS-08` | TE · i-i · ECB ✓ |
 | France 10Y OAT | **4.74** [i-i 11/27]; ECB monthly Oct 4.890 | >4.50 level leg ✅ MET | i-i ✓ |
 | OAT–Bund spread | **145.1bp** [i-i 11/27]; ECB monthly Oct 147.4 | >100 ✅ MET, **`T-10` OPEN**; exit <90 AND OAT <4.40 ×5 — **0/5** | i-i ✓ |
-| Italy 10Y BTP / BTP–Bund | ECB monthly Oct 4.680 / 126.4bp; daily **not re-read** | >5.50 AND >200 — far | ECB ✓ |
-| UK 10Y gilt | BoE par **5.0986** [11/25]; TE 5.2344 [11/11, **not re-read**] | >5.50 orange | IADB ✓ |
-| **UK 30Y gilt** | TE 5.653 [11/11, **not re-read**]; BoE 20y par 5.4568 [11/25] = proxy, never T-13 | **>6.00 orange** | TE |
+| Italy 10Y BTP / BTP–Bund | **TE 4.3227 / 105.4bp [11/27]**; ECB monthly Oct 4.680 / 126.4bp | >5.50 AND >200 — far | TE · ECB ✓ |
+| UK 10Y gilt | **TE 5.1784 [11/27]** (32.2bp under); BoE par 5.0986 [11/25] = cross-check | >5.50 orange | TE · IADB ✓ |
+| **UK 30Y gilt** | **TE 5.654 [11/27]** quote field (34.6bp under); ⚠️ TE page text says 5.69 (+0.07) the same day, 31bp under; BoE 20y par 5.4568 [11/25] = proxy, never T-13 | **>6.00 orange** — not fired on either | TE |
 | Spain–Germany 10Y | ECB monthly **65.0** [Oct] governs | 80 Yellow | ECB ✓ |
 | BoE Bank Rate | **4.00%** [IADB 11/26] — next due 12/17 | — | BoE ✓ primary |
-| EUR/USD · DXY · GBP/USD | **1.10 · 104.03 · 1.31** | <1.05 watch | Yahoo ✓ 11/27 bars |
+| EUR/USD · DXY · GBP/USD | **1.0972 · 104.01 · 1.3107** | <1.05 watch · DXY `VX-2.03` ORANGE >102 | Yahoo ✓ 11/27 bars |
+| US–German 10Y · Fed–ECB | **166.8bp** (^TNX 4.936 − TE Bund) · **137.5bp** (Fed 3.75–4.00, FRED 11/27) | 150 Yellow (compression) | Yahoo · FRED ✓ |
 
 **Open fires: 6 of 17 thresholds (6 OPEN fire rows; `T-07` carries L2 only since the L3 close 11/20) — `T-02` · `T-05` · `T-07` · `T-08` · `T-10` · `T-16`.** ⚠️ boot's integrity check keys on the threshold, not the tier: an L3 re-fire would NOT print BLOCKING while the L2 row is open; read §[1]'s rung. 🔴 **`T-12` (EUR/USD 3M basis) UNINSTRUMENTED — cannot fire, excluded from any clean-board count.** A clean scan of the 6 daily-scannable rows does not clear the 17.
 
@@ -100,7 +103,8 @@
 
 ---
 
-## 📬 INBOX / CROSS-AGENT FLAGS — **inbox CLEAR 2026-11-29** (15 of 15, all WALTER; dispositions in `board_log.tsv`; one TERRY packet on S&P France; PROME memo). 🔴 **The LIVE flag table is `DISPATCH_LOG.md`, not this line.**
+## 📬 INBOX / CROSS-AGENT FLAGS — **inbox CLEAR 11/29b, 3 of 3** (PROME reader-sweep packet; WALTER `-001` correction, NO-OP, my files already held INSEE; WALTER `-006` small items, read while uncommitted and moved only after WALTER's commit `feadb8b27b`). Dispositions in `board_log.tsv`; TERRY packet on two vector state moves; PROME memo `2026-11-29_from-HANS_fix-now.md`. 🔴 **The LIVE flag table is `DISPATCH_LOG.md`, not this line.**
+**Reader sweep 11/29 rows 5 and 6 (not defects today):** `VX-11.03` split stays owed #14 (a new instrument, outside a fix-now session); `test_hans.py` temp-copy fix stays owed #44, carried at PROME DOCKET L1294 (due 12/02).
 **Combination themes (WQ-622; charter line = `CLAUDE.md` Inbox step 3a), `combo:` in KB Notes:** `european-credit-funding` · `uk-cost-squeeze` · `europe-operational-disruption` · `europe-gas-politics` · `france-growth-fiscal` · `russia-custody-eu-holders`.
 **DAEDALUS WQ-678 Changelist B:** applied M46 (fire state out of the band table) and M47 (FSR obligation met 9/5); declined the other 14 for now — no defect, a charter pass is not this session's work.
 
@@ -114,10 +118,9 @@
 | 33 | **`HNS-09`: UniCredit and Crédit Agricole PENDING, BNP and SocGen INCOMPLETE — formal grade at 11/30** (grader HIT on re-run 11/26) | 11/30 |
 | 43 | **`HNS-10`, `HNS-14` formal grades:** read the i-i 11/30 row; enter `HNS-14` HIT (decided 11/27, `KB-220`); try S&P's own release | 11/30 |
 | 37 | **`KB-004`** (charter cites it): refresh needs the HCOB or S&P text, at the Nov finals | 12/01–12/03 |
-| 38 | **`VX-8.04` TTF/HH ratio still on 10/29 inputs.** Stale vectors with no new print read: `VX-1.08` TIC · `8.05` German IP · `4.07` ECB QT · `4.09` · `7.07` · `11.03` (#14) · `5.01` | 🟠 |
-| 40 | **Still not re-read:** German 10Y on TE/Bundesbank basis (`T-05` carries 3.3202 [11/11]), daily BTP, UK 30Y benchmark (`T-13`), France budget Senate vote | next wake |
+| 38 | **`VX-8.04` TTF/HH ratio still on 10/29 inputs.** Stale vectors with no new print read: `VX-1.08` TIC · `1.09` · `4.07` ECB QT · `4.09` · `7.07` · `11.03` (#14) · `5.01`. (11/29b refreshed `2.01`–`2.03`, `3.01`, `3.03`–`3.06`, `3.08`, `3.09`, `4.03`, `4.06`, `4.08`, `8.03`, `8.05`.) | 🟠 |
+| 46 | **Read Spain's election result** (11/29) and the Mon 11/30 Spain–Germany daily; `KB-225` | 11/30 |
 | 44 | **`test_hans.py` writes into live `CLAUDE.md` and `VX.tsv` and restores them** (PROME relay of DAEDALUS 11/25). Restored clean on the 11/26 run; the risk is a reader during the ~60s run or a crash before `finally`. Move those tests onto temp copies | 🟡 |
-| 45 | `HANS_T_FIRED_LOG` `HANS-F-008` dispatch path: re-point to BOND `processed/` (C4-MOVED, informational) | 🟡 |
 | 29 | `T-15` leg (a) Saudi re-grade (11/26: still NOT-MET, `KB-218`) | 🟠 |
 | 5 | 🟡 **UK 10Y basis:** gate ≥5 verified-close pairs; 3 held (`KB-124`) | accrues |
 | 14 | **Split `VX-HANS-11.03`** into German annual outlay + a real EU issuance series | 🟠 |
