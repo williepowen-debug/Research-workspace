@@ -1,9 +1,9 @@
 # WATT — NEXUS Brief
 
-**Status:** P1/P2/P3/P4 = **3**/5/4/2; **composite 14/20**, unchanged November 25 (P1 de-escalated 5→3 November 5, D:L866 MET). ⚠️ P1 price tape from November 14 11:00 EPT is UNKNOWN: PJM Data Miner 2 refuses the key since 14:12 ET November 16, still at 11:36 ET November 25 (WILL_QUEUE 695).
+**Status:** P1/P2/P3/P4 = **3**/5/4/2; **composite 14/20**, unchanged November 29 (P1 de-escalated 5→3 November 5, D:L866 MET). ⚠️ P1 price tape from November 14 11:00 EPT is UNKNOWN: PJM Data Miner 2 refuses the key since 14:12 ET November 16, still at 01:14 ET November 29 (WILL_QUEUE 695).
 **Domain:** Grid stress → wholesale price → industrial/data-center cost.
 **Thesis refinement:** Distinguish delayed/cancelled forecast load from the generation queue, and planned supply from delivered capacity.
-**As of:** verified 5-min tape to November 12 23:55 EPT; unverified 5-min to 11:00 EPT November 14 (no later tape: DM2 HTTP 401 from 14:12 ET November 16, still November 25); EIA-930 demand to 16Z November 25; emergency postings board read 11:36 ET November 25 (none posted); equities fetch.py 11:39:45 ET November 25 (intraday); AEP Q3 release (October 28) and PJM LAS November 2 CRA review read November 25; DOE index 12:35 ET November 14; FERC eLibrary ER26-3515 and Market Monitor Q3 report read November 14; equipment releases November 11; P3 queue read October 20. **STATUS commit 806f5cbae8.**
+**As of:** verified 5-min tape to November 12 23:55 EPT; unverified 5-min to 11:00 EPT November 14 (no later tape: DM2 HTTP 401 from 14:12 ET November 16, still November 29); EIA-930 demand to 05Z November 29; emergency postings board read 01:18 ET November 29 (none posted); equities fetch.py 01:16 ET November 29 (November 27 half-day closes); PJM November 18 EL26-67 notice and June 18 order read November 29; AEP Q3 release (October 28) and PJM LAS November 2 CRA review read November 25; DOE index 12:35 ET November 14; FERC eLibrary ER26-3515 and Market Monitor Q3 report read November 14; equipment releases November 11; P3 queue read October 20. **STATUS commit d5df8041ad.**
 
 ## CROSS-DOMAIN
 
@@ -47,7 +47,7 @@ November 25 packets: TERRY `AGENTS/TERRY/inbox/2026-11-25_from-WATT_power-sellof
 | PJM / FERC | Action on the amended RBP; docket and requested order date unread | Proposal, not approved. RBP outcome wake closed November 5 |
 | PJM / utilities | Current total active generation queue/transition remainder and large-load verification | Old 212 GW / 1.32× and 250 GW / 1.56× estimates are historical; 168.6 GW is Cycle 1 only. IMM scenario is not an adopted forecast |
 | Issuers / contracts | Nuclear approvals/in-service evidence, hedge shares and firm grid rights | No realized FCF relief or firm capacity removal inferred from announcements/reporting |
-| PJM / FERC | ER26-3515 rehearing requests (filed November 9); EL26-67 responses November 16 / answers December 16 | Qualifying section 205 filing may suspend affected respondent duty; WATT-09 outer November 30 unchanged |
+| PJM / FERC | ER26-3515 rehearing requests (filed November 9); EL26-67 answered November 16 by ER27-531 (fast energization, new large-load services) and ER27-522 (ride-through, operations); answers December 16; FERC order asked within 120 days | **WATT-09 HIT** (KB228): concrete tariff revisions across all four directed areas by PJM's own November 18 letter; filed text unread; cost recovery agreement is the Transmission Owners' filing |
 
 ## VIEW
 
@@ -68,7 +68,7 @@ November 25 packets: TERRY `AGENTS/TERRY/inbox/2026-11-25_from-WATT_power-sellof
 
 ## NEXT DECISION POINT
 
-November 25 C9 read: no score moved, inbox 14 of 14, five corrections receipted. Next: **WATT-09 outer November 30; WATT-13 first boot on/after December 2 (cannot grade while the DM2 key is refused); ERCOT Batch Zero December 10; PJM LAS December 18; WATT-16 December 18; BRA results December 22, WATT-14/15 by December 31; WATT-17 December 31.** No new monitor.
+November 29 catch-up: no score moved, WATT-09 HIT, inbox 9 of 9, two corrections receipted. Next: **WATT-13 first boot on/after December 2 (cannot grade while the DM2 key is refused); ERCOT Batch Zero December 10; PJM LAS December 18; WATT-16 December 18; BRA results December 22, WATT-14/15 by December 31; WATT-17 December 31.** No new monitor.
 
 ## FORWARD CATALYSTS
 
