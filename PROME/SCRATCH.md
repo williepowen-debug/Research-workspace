@@ -33,7 +33,7 @@
 
 ## Open with Will
 <!-- WILLQ-VIEW BEGIN -->
-- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-11-29 · 7 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-762 (—) · WQ-761 (—) · WQ-760 (—) · WQ-728 (—) · WQ-718 (—) · WQ-695 (—) · WQ-687 (—)
+- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-11-29 · 4 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-728 (—) · WQ-718 (—) · WQ-695 (—) · WQ-687 (—)
 <!-- WILLQ-VIEW END -->
 - Parked (his hands): row 687, the laptop tokens. Told Will, his to do, no prompt owed: delete the two token text files from his Windows Desktop and wipe the thumb drive once the laptop is set up.
 
