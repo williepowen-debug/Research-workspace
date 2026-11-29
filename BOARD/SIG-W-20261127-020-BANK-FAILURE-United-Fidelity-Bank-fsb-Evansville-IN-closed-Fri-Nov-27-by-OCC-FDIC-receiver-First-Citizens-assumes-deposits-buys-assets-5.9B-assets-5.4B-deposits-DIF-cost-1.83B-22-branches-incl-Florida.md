@@ -20,6 +20,8 @@ word_count: 468
 dispatch_note: "IMMEDIATE: a named US bank failure, read at the FDIC; the fleet's own tracked case (DOCKET L1126). REGINALD action (BANK_CRE owner), HOMER action (the bank is about 90% of the Q3 multifamily past-due rise), CORAL action (Florida branches and $598M Florida multifamily). TERRY by BOARD and a direct message for tradeability. RED, PROME by BOARD diff."
 event_window: "open"
 ---
+> ⚠️ **PARTIALLY CORRECTED by SIG-W-20261129-002:** the 'What the fleet already holds' row only. United Fidelity is about 89% (not 90%) of the Q3 multifamily deterioration, held in HOMER's MULTIFAMILY workbook (not STATUS); '+21% to $784M' is nine months vs nine months, not Q3 (Q3 ex UF $258M, -24% QoQ). All failure facts stand.
+
 # BANK FAILURE: United Fidelity Bank, fsb, Evansville, Indiana (FDIC cert 29566) was closed Fri Nov 27 by the OCC, with the FDIC as receiver; First-Citizens Bank & Trust (Raleigh) assumes substantially all deposits and buys substantially all assets. $5.9B total assets and $5.4B deposits at 9/30; FDIC estimates the Deposit Insurance Fund cost at $1.83B (about 31% of assets); 22 branches in Indiana, Illinois, FLORIDA, Colorado and the US Virgin Islands reopen as First Citizens. This is the bank the fleet has tracked since Nov 11 (DOCKET L1126)
 
 # United Fidelity Bank, fsb failed, Fri Nov 27 (FDIC primary read)

@@ -20,6 +20,8 @@ word_count: 512
 dispatch_note: "PRIORITY rather than the data-day IMMEDIATE default: a late catch-up of a release with no registered trigger, read at the issuer; owners next read Mon 11/30. ACTION CARL (trade, inflation), ISHM (inventories, imports), REGINALD (8th District lending). RED, PROME by BOARD diff."
 event_window: "open"
 ---
+> ⚠️ **FURTHER CORRECTED by SIG-W-20261129-001:** item 5's 'recession unsupported' half STANDS after all (INSEE IR 292: Q3 -0.2% after Q2 0.0%, no technical recession); the '-0.2% unsupported' half stays withdrawn (the detailed release does show -0.2%).
+
 
 > ⚠️ **PARTIALLY CORRECTED by SIG-W-20261127-018:** item 5's verdict that France's '-0.2% and recession' were unsupported is WITHDRAWN: it tested a Nov 27 claim against INSEE's Oct 30 flash. Reuters (via France 24, 11/27 23:00) says INSEE's Nov 27 detailed release shows a technical recession; INSEE's page not read, so UNVERIFIED.
 

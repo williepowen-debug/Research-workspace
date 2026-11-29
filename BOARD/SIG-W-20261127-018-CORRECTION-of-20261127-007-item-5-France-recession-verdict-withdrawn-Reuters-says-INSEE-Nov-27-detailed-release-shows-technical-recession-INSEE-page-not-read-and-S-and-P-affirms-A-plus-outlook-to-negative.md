@@ -23,6 +23,8 @@ corrects: ["SIG-W-20261127-007"]
 corrects_direction: "007 item 5 CORRECTED-FRAMING verdict WITHDRAWN to UNVERIFIED: Reuters reports INSEE's 11/27 detailed release shows a technical recession; the flash used for the verdict was the wrong release"
 kill_strings: ["-0.2% and 'recession' unsupported by the flash", "not -0.2% recession"]
 ---
+> ⚠️ **CORRECTED by SIG-W-20261129-001:** this card's 'technical recession' is WRONG. INSEE IR 292 (27 Nov, read at insee.fr 11/29): Q3 GDP -0.2% after Q2 0.0%, so two negative quarters are NOT met. The -0.2% figure stands; the S&P half (A+ kept, outlook negative) stands.
+
 # CORRECTION of 20261127-007 item 5: its verdict that '-0.2% and recession' were unsupported rested on INSEE's Oct 30 FLASH (-0.1%, Q2 0.0%) while the Nov 27 DETAILED release was not read; Reuters (via France 24, 23:00) says 'the French economy entered a technical recession, according to INSEE figures released Friday', and the FT titled it 'shrinks 0.2%'. Verdict WITHDRAWN to UNVERIFIED at INSEE (page not found by WALTER). Also Nov 27: S&P affirmed France A+/A-1 and cut the outlook to negative from stable, so all three big agencies now carry a negative outlook
 
 # Correction of SIG-W-20261127-007, item 5, and the S&P action on France
