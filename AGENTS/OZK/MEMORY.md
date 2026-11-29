@@ -67,23 +67,20 @@
 
 **CHANGES SINCE:**
 
-### LATEST (2026-11-27 23:4x ET — OZK, Opus 5.5, Will's own OZK window; boot 22:54 ET, no pull: origin had nothing new, other desks' work uncommitted)
-- Boot clean (price $49.37 asof 11/27, FLNG quiet, corrections rc 0). Then **WQ-759 A legs 5 + 6** at prome-80's request (verified at WILL_QUEUE row 759 + plan): Pedcor / Birge & Held NOT FOUND; affordable loans $303M, LIHTC $589.7M; no repricing evidence → `research/threads/2026-11-27_UFB_LEGS_5_6.md`, packet `PROME/inbox/2026-11-27_from-OZK_ufb-legs-5-6.md`. WALTER cards 020 + 022 left UNPROCESSED in inbox (content used, not drained).
-- Finding: Q3 MC Fig 16 / Fig 18 values come out with pdfminer `extract_pages` by matching `$` labels to MSA labels on the same y (±4); Fig 14's product-type labels do not extract.
-
-### LAST SESSION (2026-11-27 — OZK, Opus 5.5, Claude Code subagent of PROME prome-80 (context c369a3d5, laptop) on Will's 17:59 ET catch-up word; session id not exposed; no pull: tree carried other sessions' uncommitted work)
-- **Inbox drained (3):** PROME WQ-735 11/23 → `flng_watch.py` switched to `research-bot/1.0`, selftest 11/11, live rc 0 (185, none after 12040) · PROME WQ-735 11/26 → `INSIDERS/SELLING.md` l.244 recipe switched; ran once, 200, 473 filings · WALTER SIG-W-20261118-010 (HY 343, LIQUID >320 ×3 MET) → info-only, board_log row.
-- **EFR new:** Dir. East 2 gifts × 1,000 (11/23); Dir. Kenny sold 265 at $48.84 (11/25). Zero buys 7/6 → 11/27. Logged in INSIDERS/STATUS + STATUS.
-- **Sub-notes (D:L588):** FLNG quiet + one press search, empty. Search surfaced OZKAP preferred redeemable on/after 11/15/2026 — unverified at primary, not on any send table.
-- **Short interest:** Nasdaq API no answer to the honest name → unavailable, not worked around; reported to PROME for the 12/07 list.
-- Price $49.37 +0.67% (asof 11/27). Prior session 11/16 (DEWEY/DAEDALUS drain, who-pays thread) → git history of this file.
+### LAST SESSION (2026-11-27 22:54 → 11-28 20:4x ET — OZK, Opus 5.5, Will's own OZK window (direct launch); session id not exposed; no pull needed: origin had nothing new at boot or close)
+- **Boot clean:** price $49.37 (asof 11/27, the last session; nothing traded since), FLNG quiet (185, none after 12040), corrections rc 0, INDEX/THESIS/KB in step.
+- **WQ-759 A legs 5 + 6** (United Fidelity failure; prome-80 cross-session request, verified at WILL_QUEUE row 759 + `PROME/plans/2026-11-27_bank-failure-investigation-PLAN.md`): Pedcor / Birge & Held NOT FOUND; like-kind: affordable loans $303M, LIHTC $589.7M + $245.1M unfunded; no sub-debt repricing evidence; the 1/1/27 call stays a capital choice. → `research/threads/2026-11-27_UFB_LEGS_5_6.md`, packet `PROME/inbox/2026-11-27_from-OZK_ufb-legs-5-6.md` (pushed 09b1277410, SendMessage to prome-80 delivered, read not confirmed). KB-OZK-279 (FAILURE_COMP), REGINALD_CHANNEL top entry, STATUS row. No TERRY packet (negative facts; TERRY holds NO CARD).
+- WALTER 020 + 022 (UFB) content used, cards NOT drained (still in `inbox/WALTER/`). Prior session (11/27 17:59 ET catch-up drain: WQ-735 client name, EFR, sub-notes sweep) → git history of this file.
+- Finding: Q3 MC Fig 16 / Fig 18 values extract with pdfminer `extract_pages` by matching `$` labels to MSA labels on the same y (±4); Fig 14's product-type labels do not extract.
 
 ### NEXT SESSION — existing obligations
-1. Sub-notes call-notice window to 12/22: `flng_watch.py` at every boot, press check mid-Dec (a holder notice need not be public).
-2. **Boston land $105.9M matures Dec 2026:** payoff, extension or title. Watch the special-mention condo credit.
-3. **Q4 print ~1/19/27:** OZK-02/03/04/11/12, invalidation 7, OZK-09 (expect STUCK). Read Q4 RESG repayments as the hike test (KB-277). Refresh OZK-04 roster first (R6).
-4. Short interest: unavailable under the honest name (Nasdaq API, 11/27) until Will rules on PROME's 12/07 list; then read the 11/13 and 11/26 settlements.
-4b. Optional, primary-first: confirm the OZKAP Series A preferred first call date (search summary says dividend dates on/after 11/15/2026) at the prospectus before it enters any surface as fact.
-5. Owed, not urgent: INSIDERS body rebuild · reserve-build re-derivation (R1) · G4 PREDICTIONS_ARCHIVE seed · BROCK to learn of invalidation 8 (flagged to PROME) · optional sweep remediation (`reports/2026-11-02_data_staleness_sweep.md`).
+1. Sub-notes call-notice window to 12/22: `flng_watch.py` at every boot, press check mid-Dec (a holder notice need not be public). Before it, read OZK sub-notes TRACE prints and any December small-bank sub-debt deal (leg 5 tells; thread §Leg 5).
+2. **Mon 11/30:** OZK vs KRE on the first session after the UFB failure (REGINALD owns leg 8; this desk reads the single name only).
+3. **Boston land $105.9M matures Dec 2026:** payoff, extension or title. Watch the special-mention condo credit.
+4. **Q4 print ~1/19/27:** OZK-02/03/04/11/12, invalidation 7, OZK-09 (expect STUCK). Read Q4 RESG repayments as the hike test (KB-277). Refresh OZK-04 roster first (R6). Also check the affordable-housing line and LIHTC note for any impairment (KB-279).
+5. Short interest: unavailable under the honest name (Nasdaq API, 11/27) until Will rules on PROME's 12/07 list; then read the 11/13 and 11/26 settlements.
+6. Optional, primary-first: OZKAP Series A first call date at the prospectus (no redemption notice found; 11/16 dividend scheduled).
+7. Inbox session (when spawned for it): drain WALTER 020 + 022 — content already integrated in KB-279.
+8. Owed, not urgent: KB_INDEX group counts for rows 275–278 · INSIDERS body rebuild · reserve-build re-derivation (R1) · G4 PREDICTIONS_ARCHIVE seed · BROCK to learn of invalidation 8 (flagged to PROME) · optional sweep remediation (`reports/2026-11-02_data_staleness_sweep.md`).
 
 ⛔ D1/OZK-salvage remains RULED-CLOSED. TERRY builds any existing authorized card; Will owns orders. No expiry nagging (Will 10/20). Prediction OPEN is not holding/rolling advice.
