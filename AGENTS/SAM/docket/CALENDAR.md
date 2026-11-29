@@ -19,13 +19,16 @@
 | 🔴 Mon Nov 30 2026 | MOF monthly intervention total (10/29–11/26), date est. | Yen-buying amount | The only official confirmation of any operation around the 11/12 cross | SAM,PROME,BOND,LIQUID |
 | 🟡 Mon Nov 30 2026 | JGB 2Y auction | BTC, tail | Front end. *(OBSERVED)* | SAM,LIQUID |
 | 🟡 Mon Nov 30 2026 | BOJ purchase schedule — December offer dates, 17:00 JST | Dates/sizes vs the quarterly plan (per-auction sizes unchanged in the Oct-30 update, mpr261030c) | SAM-33 check: any fixed-rate or unscheduled purchase, or a size change, is the falsifier class. *(OBSERVED, mpr261030c note 4)* | SAM |
-| 🟠 Mon Nov 30 2026 | BOJ Governor Ueda speech, Nagoya, 10:05 JST (Sun 11/29 20:05 ET); press conference after | December language: names December, wages, or markets as a reason to wait | The 12/1/2025 Nagoya speech preceded the December 2025 hike. Words only, no gate. *(OBSERVED, BOJ calendar 11/29)* | SAM,PROME,HENRY,BOND |
-| 🟡 Thu Dec 3 2026 | JGB 10Y auction · MOF weekly flows (week 11/22–28) | BTC, tail · foreign LT debt net | Descriptive · one-week >¥1.5T selling bar *(auction OBSERVED, MOF 2612e.htm; weekly date INFERRED)* | SAM,LIQUID,BOND |
-| 🟠 Tue Dec 8 2026 | JGB 30Y auction · ESRI Q3 GDP 2nd preliminary 08:50 JST | BTC, tail vs frozen bars · revision | Long-end demand floor test (30Y 11/10 and 20Y 11/18 SOFT) *(OBSERVED)* | SAM,BOND,LIQUID |
+| 🟠 Mon Nov 30 2026 | BOJ Governor Ueda speech, Nagoya business leaders, 10:05 JST (Sun 11/29 20:05 ET); press conference after | December language: names December, wages, or markets as a reason to wait | The 12/1/2025 Nagoya speech preceded the December 2025 hike. Words only, no gate. *(OBSERVED, BOJ calendar 11/29)* | SAM,PROME,HENRY,BOND |
+| 🟡 Thu Dec 3 2026 | JGB 10Y auction | BTC, tail | Descriptive *(OBSERVED, MOF 2612e.htm)* | SAM,LIQUID |
+| 🟡 Thu Dec 3 2026 | MOF weekly portfolio flows, week 11/22-28 | Foreign LT debt net | One-week >¥1.5T selling bar *(Thursday pattern, INFERRED)* | SAM,BOND |
+| 🟠 Tue Dec 8 2026 | JGB 30Y auction | BTC, tail vs frozen bars | Long-end demand floor test (30Y 11/10 and 20Y 11/18 SOFT) *(OBSERVED)* | SAM,BOND,LIQUID |
+| 🟡 Tue Dec 8 2026 | ESRI GDP Jul-Sep 2nd preliminary, 08:50 JST | Revision vs 1st preliminary | Descriptive *(OBSERVED)* | SAM |
 | 🟡 Thu Dec 10 2026 | JGB 5Y auction | BTC, tail | Descriptive *(OBSERVED)* | SAM |
 | 🟠 Mon Dec 14 2026 | BOJ Tankan (Dec.), 08:50 JST | Large-manufacturer DI, price and wage expectations | Input to the 12/18 decision *(OBSERVED, BOJ calendar)* | SAM |
 | 🟠 Thu Dec 17 2026 | JGB 20Y auction (MPM day 1) | BTC, tail vs frozen bars | 20Y 10/20 FIRM, 11/18 SOFT *(OBSERVED)* | SAM,BOND |
-| 🔴 Fri Dec 18 2026 | **BOJ MPM decision (Dec 17–18, no Outlook)** · National CPI November | Hold 1.25% or hike to 1.5%; votes; guidance · 2025-base CPI | Compare with the latest reviewed Totan chart (Dec 76% on 11/27). A policy-rate move is not a SAM-33 capping op *(OBSERVED)* | SAM,PROME,HENRY,BOND,LIQUID |
+| 🔴 Fri Dec 18 2026 | **BOJ MPM decision (Dec 17-18, no Outlook)**, statement time undecided | Hold 1.25% or hike to 1.5%; votes; guidance | Compare with the latest reviewed Totan chart (Dec 76% on 11/27). A policy-rate move is not a SAM-33 capping op *(OBSERVED)* | SAM,PROME,HENRY,BOND,LIQUID |
+| 🟡 Fri Dec 18 2026 | National CPI, November | Headline / core / core-core, 2025 base | 2025-BASE ONLY. Same day as the decision *(OBSERVED)* | SAM |
 | 🟡 Thu Dec 24 2026 | JGB 2Y auction | BTC, tail | Front end after the decision *(OBSERVED)* | SAM,LIQUID |
 | 🟡 Fri Dec 25 2026 | Tokyo CPI, December | 2025 base | *(OBSERVED)* | SAM |
 | 🟡 Mon Dec 28 2026 | BOJ Summary of Opinions, December MPM | Board views on pace | *(OBSERVED)* | SAM |
