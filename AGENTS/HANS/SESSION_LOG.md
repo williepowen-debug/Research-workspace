@@ -20,6 +20,14 @@ This is the twin of the 2026-09-05 `DISPATCH_LOG.md` split: **a whole CATEGORY m
 
 ---
 
+## 🆕 SESSION 2026-11-29 (hans-1129) — PROME catch-up launch on Will's word of 11/29 01:07 ET (prome-e3)
+
+- **No pull, no push** (PROME's brief: several desks in one checkout). Boot rc1; corrections rc1 → 5 receipted → rc0. The corrections CLI refused two `--scope` values for a semicolon, a third time; full stops passed.
+- **S&P France:** the first search (English, "S&P France outlook negative 11/27") returned only 2025 and Fitch items; a French query ("perspective négative ... 27 novembre") found the 11/27–11/28 coverage. Euronews page read raw; Boursorama and Xinhua by title. S&P's own release not tried. HNS-14 is decided by its letter (any outlook lowering in the window is a HIT), but PROME's launch line keeps 11/30 windows PENDING tonight, so the row stays OPEN with a LOCKED note and the conflict goes to PROME in the memo.
+- **INSEE:** WALTER's card -018 withdrew its own "-0.1, not recession" verdict; INSEE IR 292 (read) settles it: -0.2 after 0.0, so the "technical recession" wording in the wires is NOT met on INSEE's own quarterly figures, though an INSEE official used the word.
+- **i-i page** moved to `/marches/spread-oat-bund.html` (301 from the old `/marches/macro/` path); read raw with a regex.
+- **Doc audit caught:** a C3 mismatch on VX-3.07 (the OAT leg I had not updated beside T-10) and two DISPATCH_LOG paths to packets the recipients had since moved to `processed/`. Same two classes as 11/26.
+
 ## 🆕 SESSION 2026-11-26 (hans-1126) — PROME launch on Will's word (prome-80): whole-inbox drain, live refresh, WQ-735
 
 - **Pull refused** on other desks' dirty files (PROME `WQ_LEDGER.crc`, RED brief files); `git fetch` showed origin had nothing newer, so the current checkout was current.

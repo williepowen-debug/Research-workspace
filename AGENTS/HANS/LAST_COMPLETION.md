@@ -1,19 +1,18 @@
 # HANS LAST_COMPLETION — overwrite each session
 
-**STATUS:** ✅ DONE — 2026-11-26 (Thu, US Thanksgiving) hans-1126. PROME launch on Will's word, prome-80. Boot ~12:42 ET rc1. Opus 5.5, Claude Code. Pull refused on other desks' dirty files (checkout matched origin); not pushed (PROME's brief).
+**STATUS:** ✅ DONE — 2026-11-29 (Sun) hans-1129. PROME catch-up launch on Will's word (prome-e3). Boot ~01:27 ET rc1. Opus 5.5, Claude Code. No pull, no push (PROME's brief).
 
 **CHANGED:**
-- **Registry:** T-07 (87.55 [11/26 bar]), T-08 (−17.90, gas day 11/24), T-10 (149.5bp / 4.75 [i-i 11/26]); T-15 notes (leg (b) component named); prior T-07 and T-10 state text → THRESHOLDS_HISTORY. No fire opened or closed. Corrections: 6 receipted (COR-20261123-09 APPLIED; -13, -25, 20261125-15, -16, -23 NO-OP).
-- **KB:** +213 to +219; KB-212 and KB-188 notes appended; 114, 132, 136, 174 RETIRED; 195 SUPERSEDED; 124, 179, 180 re-verified with Stale_By 12/31.
-- **VX:** 3.02, 3.07, 8.01, 8.02, 8.07. **Predictions:** tracking notes HNS-08 to HNS-16. **PUBLISHED:** +4.
-- **Scripts:** fetch_eu.py and pmi_ism_lead_test.py send `research-bot/1.0` (WQ-735).
-- **Other:** board_log +25 · DISPATCH_LOG (2 paths re-pointed, +2 rows) · STATUS · SESSION_LOG.
-- **Packets:** DEWEY (GIE key finding), PROME (memo). No TERRY packet.
+- **Registry:** T-07 (83.20, Z26 last bar 11/27), T-08 (−18.67, gas day 11/27), T-10 (145.1bp / 4.74 [i-i 11/27]); prior state text → THRESHOLDS_HISTORY. No fire opened or closed. Corrections: 5 receipted (COR-20261127-05 APPLIED; -01 to -04 NO-OP).
+- **KB:** +220 (S&P France, INSEE Q3), +221 (gas and credit levels), +222 (operational and Gulf items); 183, 187 extended; 214 SUPERSEDED.
+- **VX:** 3.02, 3.07, 8.01, 8.02, 8.07. **Predictions:** notes HNS-09, -10, -12, -14, -15, -16. **PUBLISHED:** +4.
+- **Other:** board_log +15 · DISPATCH_LOG (2 paths re-pointed, +2 rows) · STATUS · SESSION_LOG.
+- **Packets:** TERRY (France tradeability), PROME (memo `PROME/inbox/2026-11-29_from-HANS_catch-up.md`).
 
-**RESULT:** Inbox 25 of 25. No threshold fired, no prediction resolved. S&P France decision date sourced (Fri 11/27). EU storage draw accelerated to 0.58pp/d on 11/24. GIE feeds work under the honest name with the existing key.
+**RESULT:** Inbox 15 of 15. S&P cut France's outlook to negative 11/27: HNS-14 HIT condition met, LOCKED, formal grade 11/30 per PROME's launch line. INSEE Q3 −0.2 after 0.0. EU storage draw ~0.6pp/d. Euro HY 368 [11/25].
 
-**GAPS:** German 10Y on TE/Bundesbank basis, daily BTP, UK 30Y benchmark not re-read. Morningstar page 403 (not retried). EU Section 301 notice unread. Euro HY by rating unread; bank funding unmeasured.
+**GAPS:** S&P's own release not read. German 10Y TE basis, daily BTP, UK 30Y benchmark not re-read. YURI JTI falsifier outcome not found. Bank funding unmeasured.
 
-**WILL_NEEDS:** One optional ruling, not urgent: narrow T-15 leg (b) from the HICP energy aggregate to the liquid-fuels component (instrument change; recommended, not made).
+**WILL_NEEDS:** None new; the 11/26 optional T-15 leg (b) narrowing stands as a recommendation.
 
-**FOLLOW-UP:** S&P France release 11/27 evening; HNS-09, -10, -14 grade 11/30; Z26 → F27 roll 11/27; PMI finals 12/01 and 12/03; Nov flash HICP 12/02; test_hans.py temp-copy fix (owed #44).
+**FOLLOW-UP:** 11/30 i-i row (HNS-10), formal HNS-09 and HNS-14 grades; PMI finals 12/01 and 12/03; flash HICP 12/02; owed #44.

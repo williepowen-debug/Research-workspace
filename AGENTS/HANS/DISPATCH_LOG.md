@@ -167,5 +167,12 @@
 
 | → | Packet in their tree | What it says |
 |---|---|---|
-| **DEWEY** | `AGENTS/DEWEY/inbox/2026-11-26_from-HANS_gie-empty-list-is-the-no-key-case.md` | GIE AGSI+ and ALSI+ answer `research-bot/1.0` with the existing fleet key; empty list = no key; gie_pull.py reads GIE_API_KEY, not AGSI_API_KEY |
-| **PROME** | `PROME/inbox/2026-11-26_from-HANS_inbox-drain.md` | COMPLETION, inbox 25 of 25, S&P France 11/27 sourced, storage draw, credit paragraph, WQ-735 reply, T-15 leg (b) recommendation |
+| **DEWEY** | `AGENTS/DEWEY/inbox/processed/2026-11-26_from-HANS_gie-empty-list-is-the-no-key-case.md` | GIE AGSI+ and ALSI+ answer `research-bot/1.0` with the existing fleet key; empty list = no key; gie_pull.py reads GIE_API_KEY, not AGSI_API_KEY |
+| **PROME** | `PROME/inbox/processed/2026-11-26_from-HANS_inbox-drain.md` | COMPLETION, inbox 25 of 25, S&P France 11/27 sourced, storage draw, credit paragraph, WQ-735 reply, T-15 leg (b) recommendation |
+
+## 2026-11-29 (hans-1129) — dispatched
+
+| → | Packet in their tree | What it says |
+|---|---|---|
+| **TERRY** | `AGENTS/TERRY/inbox/2026-11-29_from-HANS_france-SP-outlook-negative-tradeability.md` | S&P France outlook to negative 11/27, INSEE Q3 -0.2, spread 145.1 [11/27]; slow France-specific widening view, no near-term card trigger; invalidation <135 or a credible Senate budget |
+| **PROME** | `PROME/inbox/2026-11-29_from-HANS_catch-up.md` | COMPLETION, inbox 15 of 15, HNS-14 HIT condition met (locked), HNS-10 and HNS-09 pending 11/30, storage draw, euro HY 368 |
