@@ -11,6 +11,10 @@ Reverse-chronological log of **structural** changes to CREED's docs, folders, sc
 
 ---
 
+## 2026-11-29 — `scripts/absee_county_screen.py` added (DOCKET L1283, Will's standing Florida-thread permission 2026-11-23)
+
+A county screen over the same ABS-EE tape cache as `absee_office_screen.py` (imports its parsers and misfiled-tape repair). It reads every property of every live loan (the office screen reads the first property only) and places Florida properties by the tape's `propertyCounty`, with a city fallback. Built for one registered row, not a recurring report; re-run only on an amended declaration. Outputs: `research/data/2026-11-29_dr4956_absee_county_*`. Record `catchups/2026-11-29.md`, KB-CREED-140. Also new: `registry/BASE_RATING_T-08a_2026-11-29.md`, the first per-band base-rating memo under THRESHOLDS_NOTES header (D).
+
 ## 2026-11-06 — `PREDICTIONS.tsv` gains the `NO-VERDICT` status token (WQ-626 A wake)
 `PRED-CREED-011` landed in its registered band, and the ledger had no status for that. `NO-VERDICT` is declared in the file's TOKENS header: closed, excluded from Brier, no column change. `RESOLVED-PARTIAL` was not reused because its definition requires a frozen grade card's PARTIAL band, and the fleet scorecard buckets it UNMAPPED, while it reads `NO-VERDICT`.
 

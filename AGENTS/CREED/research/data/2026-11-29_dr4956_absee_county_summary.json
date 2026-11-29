@@ -1,0 +1,270 @@
+{
+ "trusts": 377,
+ "cycle": {
+  "202611": 72,
+  "202612": 1,
+  "202610": 304
+ },
+ "repairs": [
+  {
+   "trust": "BANK 2022-BNK40",
+   "tape_actually_from": "BANK 2021-BNK36",
+   "replaced_with": "20260917"
+  },
+  {
+   "trust": "Wells Fargo Commercial Mortgage Trust 2026-5C10",
+   "tape_actually_from": "Wells Fargo Commercial Mortgage Trust 2024-5C2",
+   "replaced_with": "20260917"
+  }
+ ],
+ "property_rows_all": 25949,
+ "fl_property_rows": 1305,
+ "fl_alloc_balance": 14611794749.78134,
+ "fl_rows_with_propertyCounty": 1274,
+ "fl_rows_not_placed": [
+  867,
+  9182169335.190014
+ ],
+ "by_county": {
+  "Palm Beach": {
+   "group": "declared_IH",
+   "properties": 82,
+   "loans": 90,
+   "trusts": 76,
+   "alloc_balance": 1750695147,
+   "delinquent_alloc": 3211547,
+   "special_servicing_alloc": 3211547,
+   "by_type": {
+    "OF": 905115519,
+    "RT": 283236101,
+    "MU": 211446694,
+    "LO": 170301944,
+    "MF": 96158998,
+    "IN": 55008697,
+    "SS": 15790547,
+    "98": 9436648,
+    "WH": 4200000
+   },
+   "placed_by": {
+    "propertyCounty": 94
+   }
+  },
+  "Broward": {
+   "group": "not_declared",
+   "properties": 98,
+   "loans": 109,
+   "trusts": 92,
+   "alloc_balance": 1549928778,
+   "delinquent_alloc": 8393444,
+   "special_servicing_alloc": 8393444,
+   "by_type": {
+    "OF": 675477176,
+    "MF": 268112500,
+    "RT": 194904452,
+    "LO": 151500092,
+    "SS": 104869491,
+    "IN": 76935271,
+    "MU": 65869934,
+    "WH": 7854864,
+    "MH": 4405000
+   },
+   "placed_by": {
+    "propertyCounty": 124
+   }
+  },
+  "Orange": {
+   "group": "not_declared",
+   "properties": 67,
+   "loans": 69,
+   "trusts": 62,
+   "alloc_balance": 923164453,
+   "delinquent_alloc": 57273555,
+   "special_servicing_alloc": 67419840,
+   "by_type": {
+    "LO": 333124187,
+    "RT": 214218571,
+    "OF": 102184004,
+    "MF": 62228364,
+    "IN": 45757780,
+    "WH": 44924450,
+    "MU": 40700000,
+    "SS": 38065933,
+    "98": 35461164,
+    "": 6500000
+   },
+   "placed_by": {
+    "propertyCounty": 74
+   }
+  },
+  "Volusia": {
+   "group": "not_declared",
+   "properties": 28,
+   "loans": 31,
+   "trusts": 25,
+   "alloc_balance": 331263309,
+   "delinquent_alloc": 0,
+   "special_servicing_alloc": 0,
+   "by_type": {
+    "LO": 131784924,
+    "RT": 113410371,
+    "MF": 50000000,
+    "SS": 16316010,
+    "MH": 13166747,
+    "98": 6050000,
+    "IN": 535257
+   },
+   "placed_by": {
+    "propertyCounty": 32
+   }
+  },
+  "Brevard": {
+   "group": "declared_IH",
+   "properties": 27,
+   "loans": 30,
+   "trusts": 27,
+   "alloc_balance": 314382336,
+   "delinquent_alloc": 24500000,
+   "special_servicing_alloc": 58882037,
+   "by_type": {
+    "LO": 162355407,
+    "MF": 63105831,
+    "RT": 50132407,
+    "OF": 28576412,
+    "MH": 5060000,
+    "MU": 4917288,
+    "IN": 234991
+   },
+   "placed_by": {
+    "propertyCounty": 34
+   }
+  },
+  "Seminole": {
+   "group": "not_declared",
+   "properties": 27,
+   "loans": 24,
+   "trusts": 23,
+   "alloc_balance": 270065861,
+   "delinquent_alloc": 33000000,
+   "special_servicing_alloc": 33000000,
+   "by_type": {
+    "MF": 71289000,
+    "LO": 59618860,
+    "RT": 41041087,
+    "98": 28000000,
+    "OF": 22913403,
+    "WH": 20787692,
+    "IN": 16561885,
+    "SS": 9853935
+   },
+   "placed_by": {
+    "propertyCounty": 27
+   }
+  },
+  "Indian River": {
+   "group": "declared_IH",
+   "properties": 10,
+   "loans": 10,
+   "trusts": 9,
+   "alloc_balance": 92015214,
+   "delinquent_alloc": 0,
+   "special_servicing_alloc": 0,
+   "by_type": {
+    "SS": 32714380,
+    "MH": 31300000,
+    "RT": 23790296,
+    "MU": 4210539
+   },
+   "placed_by": {
+    "propertyCounty": 10
+   }
+  },
+  "St. Lucie": {
+   "group": "declared_IH",
+   "properties": 15,
+   "loans": 18,
+   "trusts": 16,
+   "alloc_balance": 81929894,
+   "delinquent_alloc": 0,
+   "special_servicing_alloc": 0,
+   "by_type": {
+    "SS": 28565879,
+    "LO": 28210642,
+    "MF": 18240000,
+    "MH": 5137028,
+    "RT": 1776345
+   },
+   "placed_by": {
+    "propertyCounty": 22
+   }
+  },
+  "Lake": {
+   "group": "not_declared",
+   "properties": 12,
+   "loans": 12,
+   "trusts": 11,
+   "alloc_balance": 78471233,
+   "delinquent_alloc": 8181997,
+   "special_servicing_alloc": 8181997,
+   "by_type": {
+    "RT": 31896848,
+    "SS": 22946885,
+    "MF": 10010000,
+    "LO": 8000000,
+    "MH": 5617500
+   },
+   "placed_by": {
+    "propertyCounty": 12
+   }
+  },
+  "Martin": {
+   "group": "declared_IH",
+   "properties": 4,
+   "loans": 4,
+   "trusts": 4,
+   "alloc_balance": 19093676,
+   "delinquent_alloc": 0,
+   "special_servicing_alloc": 0,
+   "by_type": {
+    "MH": 8900239,
+    "RT": 7734553,
+    "SS": 2458883
+   },
+   "placed_by": {
+    "propertyCounty": 4
+   }
+  },
+  "Flagler": {
+   "group": "not_declared",
+   "properties": 3,
+   "loans": 3,
+   "trusts": 3,
+   "alloc_balance": 15865513,
+   "delinquent_alloc": 6000000,
+   "special_servicing_alloc": 0,
+   "by_type": {
+    "RT": 6565513,
+    "MH": 6000000,
+    "SS": 3300000
+   },
+   "placed_by": {
+    "propertyCounty": 3
+   }
+  },
+  "Putnam": {
+   "group": "not_declared",
+   "properties": 2,
+   "loans": 2,
+   "trusts": 2,
+   "alloc_balance": 2750000,
+   "delinquent_alloc": 0,
+   "special_servicing_alloc": 0,
+   "by_type": {
+    "MF": 1900000,
+    "RT": 850000
+   },
+   "placed_by": {
+    "propertyCounty": 2
+   }
+  }
+ }
+}
