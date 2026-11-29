@@ -34,7 +34,7 @@ Source and arithmetic: `research/2026-10-25_catchup/RESULT.md`, `calculations.js
 | NCLH Q3 October 29, release 06:30 ET / call 08:30 ET (L714) | `WATCHLIST_NCLH_Q3.md` A–E plus October 25 note: yield/mix, deposits, operating cash, actual liquidity, commitments and implied Q4 | 10-Q may be needed for detail; never fabricate missing release fields. October 15 transaction is subsequent to September 30. |
 | ✅ CRU-11 (L606) — **GRADED FAILED 2026-11-14** | 11/13 close: NCLH +18.63% vs RCL +16.39% cumulative TR from 10/2, spread **+2.23pp** vs ≤ −5pp needed (KB-CRU-253) | Evidence against row 1's bear read on the tape: NCLH outran RCL after its Q3 raise. Conviction stays Will's (WQ-628 A, 2); no card asked; TERRY tradeability read routed via PROME. |
 | NCLH November 17 (L715) | Existing contractual springing-maturity conditions | **Graded 11/17: NOT SPRUNG, provisional** (KB-CRU-258); reversal window closed 11/23 with no NCLH 8-K (EDGAR checked 11/25, KB-CRU-265); 10-K certifies. |
-| Florida port FY26 counts, October–November | Existing physical-volume read | Capacity, passenger movements and local spending remain distinct; no new program. |
+| Florida port FY26 counts, October–November | Existing physical-volume read. **PortMiami FY2026 10,533,854, +23.00% (trade press 11/18, B2; KB-CRU-272)**; Canaveral +6.68% (10/25) | Capacity, passenger movements and local spending remain distinct; no new program. No trade change (2026-11-29). |
 
 ## Cross-Agent Dependencies
 
