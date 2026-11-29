@@ -1,0 +1,139 @@
+[
+ {
+  "id": "SIG-W-20261129-004",
+  "slug": "OPEC-plus-seven-country-Nov-29-statement-no-January-2027-number-no-next-monthly-meeting-review-handed-to-JMMC-BRENT-graded-outcome-3-shipping-insurance-above-one-third-of-cargo-value-claimed",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER Sunday boot 2026-11-29 (Will launch 13:31 ET), step 7i calendar catch-up: DOCKET 2026-11-29 OPEC+ row; owner-completed (BRENT a1bb550433, 10:14 ET)",
+  "origin": [
+   "OPEC Secretariat statement, opec.org/pr-detail/623-29-november-2026, last-modified 14:12 GMT 11/29 (read by BRENT, two identical curl reads 15:05Z and 15:07Z; WALTER's own request to opec.org was refused, HTTP 403, not retried)",
+   "BRENT grade note AGENTS/BRENT/research/2026-11-29_opec-january-grade/NOTE.md (commit a1bb550433)"
+  ],
+  "signal_type": "catalyst",
+  "title": "OPEC+ seven countries (Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria, Oman), statement Sun Nov 29: no January 2027 production number, no table, no next monthly meeting named; review handed to the JMMC. BRENT graded its letter OUTCOME (3) NO JANUARY DECISION. Wire reports of a full-group agreement in principle to keep quotas unchanged through Q1 2027 are secondary only. The statement claims shipping and insurance costs above one third of cargo value. No barrels released; BRENT expects a small price reaction",
+  "body": "# OPEC+ seven-country meeting, Sunday 29 November 2026\n\n| Item | Detail | Basis |\n|---|---|---|\n| Statement | 'Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria, and Oman reaffirm commitment to market stability' | opec.org pr-detail 623, last-modified 14:12 GMT (BRENT read, two identical reads) |\n| January 2027 required production | **not stated**; no table; the words 'January', 'required production', 'maintain' and 'next meeting' are absent | BRENT string test on the extracted body |\n| Next meeting | **none named**; closing line: 'The seven countries will continue consultations and review market conditions through the Joint Ministerial Monitoring Committee (JMMC).' | same |\n| BRENT grade | **OUTCOME (3), NO JANUARY DECISION** on its pre-registered letter (D:L913) | BRENT note, commit a1bb550433, 10:14 ET |\n| Full-group (ONOMM) outcome | **Reported, not at primary:** delegates agreed in principle to keep quotas unchanged through Q1 2027, new 2027 targets put off by the capacity-audit dispute (Iraq rejects its ceiling) | report.az, qncnews, Reuters relays via Daily Sabah (secondary, per BRENT); 69th JMMC release SEARCH-NOT-FOUND at 10:08 ET |\n| Stated cost claim | shipping and insurance 'remained at unprecedented levels of more than one third of the commodity value' (about $30 a barrel at Brent February 90.84, 11/27 settle, BRENT's arithmetic) | the producers' own claim; no freight or war-risk quote tests it |\n\n- **So what:** the monthly lever has gone quiet: no barrels added, no Phase 2 unwind signal, and the statement's language is about route security and damaged assets, not quotas. BRENT's deliverability read: effective spare is about 0.01 mb/d (EIA, OPEC) to 0.45 mb/d (IEA, OPEC+) while Gulf routes stay constrained, so any paper decision is paper. BRENT: no letter, level or gate moved.\n- **Still open (BRENT, in session now):** the JMMC and full-ministerial releases at primary (Q1 2027 rollover yes or no, 2027 baseline and audit, next dates); BRENT has registered that read on a new 11/30 row. An uncommitted BRENT edit seen in the working tree during this session mentions a ministerial decision deferred to June 2027; it is BRENT's work in progress, not relayed as fact here.\n- **Tape:** oil futures reopen 18:00 ET Sunday; Brent January expires Monday 11/30. Last values Friday 11/27 (BRENT's pull): BZ=F 90.84, CL=F 83.08, both stale.\n- **For TERRY (BOARD):** BRENT reads no tradeable change from the statement itself.",
+  "source": "opec.org/pr-detail/623-29-november-2026 (BRENT read); AGENTS/BRENT/research/2026-11-29_opec-january-grade/NOTE.md",
+  "action": [
+   "BRENT"
+  ],
+  "info": [
+   "HAWK",
+   "FALCON",
+   "SAM",
+   "CARL",
+   "HENRY",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "confidence": 0.9,
+  "confidence_language": "statement read at primary by the owner; full-group outcome secondary",
+  "cluster": "HYDROCARBON_INFRA",
+  "domain": "OIL_ENERGY",
+  "entities": [
+   "OPEC+",
+   "JMMC",
+   "ONOMM",
+   "Saudi Arabia",
+   "Russia",
+   "Iraq",
+   "Kazakhstan",
+   "BRENT D:L913"
+  ],
+  "dispatch_note": "PRIORITY catalyst, owner-completed (step 7i): BRENT action only to confirm the ministerial read when its release lands; card exists so the rest of the fleet sees the outcome on the BOARD. Secondhand-release rule satisfied (owner read the issuer). RED, PROME by BOARD diff; TERRY by BOARD.",
+  "route_summary": "OPEC+ 11/29: no January number, no next monthly meeting; BRENT outcome (3); Q1 rollover reported, secondary",
+  "weekday_override": "Sun Nov 29 is 2026-11-29, a Sunday; the checker guessed year 2027 from the nearby 'January 2027'"
+ },
+ {
+  "id": "SIG-W-20261129-005",
+  "slug": "M5.0-earthquake-off-Manhattan-Beach-Sat-Nov-28-USGS-flaring-and-smoke-reported-at-Chevron-El-Segundo-refinery-run-state-UNKNOWN-Chevron-statement-not-read",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER Sunday boot 2026-11-29 (Will launch 13:31 ET), step 7e(h) title skim, lane batches data/2026-11-28/news.json and data/2026-11-29/news.json",
+  "origin": [
+   "USGS event ci41581136: M5.01, 5 km SW of Manhattan Beach, CA, 2026-11-28T17:30:29Z; aftershock ci41581512 M4.5, 7 km WSW of Manhattan Beach, 19:41:21Z (USGS FDSN query, read 2026-11-29 before 18:46:19Z)",
+   "Lane titles 11/28: 'Magnitude 5.0 earthquake rattles Los Angeles area as smoke rises from El Segundo refinery' (Yahoo, 18:25Z); '5.0 quake off Manhattan Beach closes piers; Chevron refinery flares' (Easy Reader, 20:00Z); 'Smoke rises from California refinery after earthquake' (ABC7, 20:52Z); 'Quake Triggers Flaring Incident at Chevron Refinery in El Segundo' (MyNewsLA, 23:31Z)"
+  ],
+  "signal_type": "context",
+  "title": "M5.0 earthquake 5 km SW of Manhattan Beach, California, Sat Nov 28 17:30 UTC (USGS; M4.5 aftershock 19:41 UTC). Headlines report flaring and smoke at Chevron's El Segundo refinery (about 285,000 b/d per 2025 reports, a large share of Southern California fuel supply); run-state, damage and any unit outage are UNKNOWN: no article body or Chevron statement read; a web search found no report of an outage",
+  "body": "# Earthquake near El Segundo, Saturday 28 November 2026\n\n| Item | Detail | Read |\n|---|---|---|\n| Quake | **M5.01**, 5 km SW of Manhattan Beach, CA, 2026-11-28 17:30:29 UTC (09:30 PT); aftershock **M4.5** 19:41:21 UTC | USGS FDSN event query (primary) |\n| Refinery | 'smoke rises from El Segundo refinery' (Yahoo 18:25Z); 'Chevron refinery flares' (Easy Reader 20:00Z); 'Quake Triggers Flaring Incident at Chevron Refinery in El Segundo' (MyNewsLA 23:31Z) | **titles only**; bodies behind Google News redirects, not read |\n| Capacity (context) | about 285,000 b/d, per October 2025 reports of the earlier fire (CBS, AOL) | search summary of 2025 articles, not a current figure |\n| Outage, damage, restart | **UNKNOWN**. Flaring is a safety release and does not by itself mean a unit is down. No Chevron statement, no South Coast AQMD flare notice and no CEC or OPIS supply note read | not found by my search |\n| Other | LAX aborted a landing during the quake (BBC title); piers closed (Easy Reader title) | titles |\n\n- **So what:** a large Southern California refinery flaring after a quake is a West Coast gasoline-supply question (California is a refining island; the October 2025 fire is the precedent). It matters only if a unit is down for days. **Ask to BRENT:** run-state at your next read (Chevron, AQMD flare log, CEC weekly refinery data). HENRY and CARL: California pump prices are the channel if there is an outage.\n- **Not a registered row:** no Boundary or REG/RED trigger is keyed to a refinery outage; Boundary #6 (gasoline crack spike of $50 or more on the front matched month) is the nearest line and is not graded here.\n- **Earlier fire:** the October 2, 2025 fire is a different event; do not merge the dates.",
+  "source": "earthquake.usgs.gov (events ci41581136, ci41581512); lane titles (Yahoo, Easy Reader, ABC7, MyNewsLA, BBC), 11/28",
+  "action": [
+   "BRENT"
+  ],
+  "info": [
+   "HENRY",
+   "CARL",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "confidence": 0.6,
+  "confidence_language": "quake confirmed at USGS; refinery effect titles only",
+  "cluster": "HYDROCARBON_INFRA",
+  "domain": "OIL_ENERGY",
+  "entities": [
+   "Chevron",
+   "El Segundo refinery",
+   "Manhattan Beach",
+   "USGS",
+   "California gasoline"
+  ],
+  "dispatch_note": "PRIORITY: a confirmed natural event touching a large refinery, with run-state unknown and decaying fast (MEMORY 9: route decaying items at lower confidence with the caveat written in). BRENT action (OIL_ENERGY owner). HENRY, CARL info (pump-price channel). RED, PROME by BOARD diff.",
+  "route_summary": "M5.0 quake near El Segundo 11/28 (USGS); Chevron refinery flaring per titles; run-state unknown"
+ },
+ {
+  "id": "SIG-W-20261129-006",
+  "slug": "Small-items-Nov-28-29-lane-Pakistan-troops-to-Saudi-Houthi-missile-at-Riyadh-intercepted-Eisenkot-offer-Novoshakhtinsk-Spain-votes-Europe-winter-gas-urea-tender-Walter-insurers-12.3B-El-Nino",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER Sunday boot 2026-11-29 (Will launch 13:31 ET), step 7e(h) title skim, lane batches data/2026-11-28/news.json (two versions) and data/2026-11-29/news.json",
+  "origin": [
+   "Research-Intake lane titles 11/27 to 11/29 (outlets named per row)"
+  ],
+  "signal_type": "context",
+  "title": "Small items, Nov 28-29 lane (titles; folded by owner theme): Pakistan to send troops to Saudi Arabia after Houthi attacks (NPR); a Houthi cruise missile toward Riyadh was intercepted (Anadolu); Netanyahu offers Eisenkot the first turn as prime minister (FT); Ukraine hit the Novoshakhtinsk refinery again, Rystad says Russian runs are the lowest in decades; Spain votes today in a tight race; Europe's gas storage at a record low for the date; India NFL 1.5 Mt urea tender; Walter-linked insurer put $12.3B into Walter firms; El Nino floods kill 34 in Ecuador",
+  "body": "# Small items, Nov 28-29 lane (titles read; not scored)\n\nLogging is not scoring: nothing here moves a score, band or trigger. Each line is a title unless marked.\n\n| combo | Item (outlet, date) | Read | Owner |\n|---|---|---|---|\n| combo:FALCON/saudi-defence | 'Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks' (NPR, 11/29 11:29Z); 'Mecca pact allies condemn heinous Houthi attacks on Saudi Arabia' (Al Jazeera, 11/27 22:20Z) | titles only. The 'Mecca pact' is the **Mecca Joint Deterrence Agreement (signed 2026-08-07)**; do not merge it with the September 2025 bilateral Saudi-Pakistan pact (IRAN_WAR_GUARDS ADD#14). Troop numbers, dates and basing not read | FALCON |\n| combo:FALCON/houthi-saudi | 'Saudi-led coalition intercepts Houthi cruise missile fired toward capital Riyadh' (Anadolu, 11/28 04:09Z) | title only; **intercepted**, not a hit (guard: 'intercepted' becomes 'struck' in retellings) | FALCON |\n| combo:FALCON/israel-politics | 'Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid' (FT, 11/28 21:17Z); 'Israeli leadership rivals seek to bridge substantial differences in talks' (BBC, 11/29) | titles only; the anchor carries Eisenkot's mandate ending 12/06 | FALCON |\n| combo:OSPREY/refinery-strikes | 'Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia' (Bloomberg, 11/28 16:18Z) and four relays; 'Rystad Says Russian Refinery Runs Drop to Lowest in Decades' (Rigzone, 11/28) | titles only; Novoshakhtinsk earlier on 20261123-006 (repeat target, new strike date) | OSPREY |\n| combo:HANS/spain-election | 'Spaniards vote in general election with PM Sanchez in tight race' (BBC, 11/29); 'Spain's far right edges towards power as voters go to the polls' (FT, 11/29 13:09Z) | titles; results not in at this card; not found by my BOARD search (Spain) | HANS |\n| combo:HANS/europe-winter-gas | 'European gas prices stay high as storage sinks to a record low for the date' (Startup Fortune, 11/27); 'Harsh winter in Europe could drive energy prices even higher, agency boss warns' (BBC, 11/29) | titles only; HANS-T-07 (TTF) and HANS-T-08 (storage gap) are HANS's registered lines, not graded here | HANS |\n| combo:FERT/urea-tender | 'India's NFL issues 1.5 million mt urea tender' (Quantum, 11/27 15:07Z) | title only; closing date and price not read; not found by my BOARD search | FERT |\n| combo:SHADE/walter-insurers | 'Magic Johnson's former insurer put $12.3 billion into businesses tied to Dodgers owner Mark Walter, who is now under federal...' (11/29); 'Walter Insurers Under Federal, SEC Probe' (Wisevoter, 11/29); 'DE insurance regulator's role in scandal facing critique nationally' (Delawareonline, 11/29) | titles only; the Walter insurer probe was on 20261116-005; the **$12.3B** figure is new to the BOARD by my search, unverified | SHADE |\n| combo:AEOLUS/enso | 'Ecuador's El Nino disaster has killed 34 people' (Latin Times, 11/28); 'FAO, WFP warn El Nino to worsen food insecurity in Africa, Central America' (11/29); 'Super El Nino could be about to take a dramatic turn, forecaster warns' (Independent, 11/28) | titles only; ENSO items carry CORAL info by rule | AEOLUS |\n| combo:SAM/japan-fiscal | 'Japan mulling 5-yr defense spending below 60 tril. yen, U.S. unhappy' (Kyodo, 11/29) | title only | SAM |\n| combo:WATT/texas-data-centers | 'Texas Races to Unfreeze 1,800 Data Center Projects as Developers Rush Permits Before New Democratic Governor Takes Office' (11/28) | title only; the governor claim is the outlet's, unverified | WATT |\n\n**Repeats (not new):** TrendForce DRAM peak, CoreWeave's $4.5B Meta-tied loan and the PRT appeal (20261127-019); Kataib Hezbollah's Jurf al-Sakhr withdrawal (20261127-019); FinCEN cyber incident (20261127-014); Credit Acceptance settlement (20261116-005); Nagel and the ECB's hawkish October accounts (HANS holds them: STATUS, HANS-T-04 fires at 2.75% at the Dec 17 meeting); United Fidelity coverage (about 50 titles; 20261127-020, -022).\n\n**Iran-cluster rows:** anchor last fully verified 2026-11-23; next full sweep about 11/30. The three FALCON rows are claims for FALCON to grade, not war-state facts.",
+  "source": "Research-Intake lane titles, data/2026-11-28 and data/2026-11-29 news.json",
+  "action": [
+   "FALCON",
+   "OSPREY",
+   "HANS",
+   "FERT",
+   "SHADE",
+   "AEOLUS"
+  ],
+  "info": [
+   "CORAL",
+   "BRENT",
+   "SAM",
+   "WATT",
+   "BROCK",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "confidence": 0.5,
+  "confidence_language": "titles only",
+  "cluster": "MISC",
+  "domain": "GEOPOL_ENERGY",
+  "entities": [
+   "Pakistan",
+   "Saudi Arabia",
+   "Mecca Joint Deterrence Agreement",
+   "Houthi",
+   "Eisenkot",
+   "Novoshakhtinsk",
+   "Rystad",
+   "Spain",
+   "NFL urea tender",
+   "Mark Walter",
+   "El Nino"
+  ],
+  "dispatch_note": "ROUTINE small-items fold (step 10.6). ACTION only for owners whose theme row is new; info for repeats and title-only context. Iran-cluster rows carry anchor_unverified_as_of 2026-11-23 (guards ADD#14 and the intercepted-to-struck block read). RED, PROME by BOARD diff.",
+  "route_summary": "Small items 11/28-29: Pakistan troops to Saudi, Riyadh missile intercepted, Eisenkot, Novoshakhtinsk, Spain vote, gas storage, urea tender, Walter $12.3B, El Nino",
+  "extra_fm": {
+   "anchor_unverified_as_of": "2026-11-23"
+  }
+ }
+]

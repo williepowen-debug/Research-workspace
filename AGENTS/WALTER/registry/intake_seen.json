@@ -4,13 +4,19 @@
     "fred:MORTGAGE30US:red": "2026-10-22T19:20:42Z",
     "fred:BAMLH0A0HYM2:red": "2026-10-22T19:20:42Z",
     "edgar:CCL_2026_11_27_5_02_9_01_": "2026-11-28T03:39:09Z",
-    "news:NEW_ALERT:data/2026-11-27/news.json": "2026-11-28T03:39:09Z",
-    "news:NEW_WATCH:data/2026-11-27/news.json": "2026-11-27T17:46:12Z",
-    "news:WATCH_HIT:f50c23d161d9": "2026-11-28T03:39:09Z",
-    "news:WATCH_HIT:dbb3e8e68776": "2026-11-28T03:39:09Z"
+    "news:NEW_ALERT:data/2026-11-28/news.json@aeee61009ea5": "2026-11-29T18:47:39Z",
+    "news:NEW_WATCH:data/2026-11-28/news.json@aeee61009ea5": "2026-11-29T18:47:39Z",
+    "news:NEW_ALERT:data/2026-11-28/news.json": "2026-11-29T18:47:39Z",
+    "news:NEW_WATCH:data/2026-11-28/news.json": "2026-11-29T18:47:39Z",
+    "news:WATCH_HIT:b9c9ddce22e9": "2026-11-29T18:47:39Z",
+    "news:NEW_ALERT:data/2026-11-29/news.json": "2026-11-29T18:47:39Z",
+    "news:NEW_WATCH:data/2026-11-29/news.json": "2026-11-29T18:47:39Z",
+    "news:WATCH_HIT:5a0180f2242e": "2026-11-29T18:47:39Z",
+    "news:DEVELOPMENT:9a3a6827c1fe": "2026-11-29T18:47:39Z",
+    "news:WATCH_HIT:d77233041d26": "2026-11-29T18:47:39Z"
   },
-  "updated": "2026-11-28T03:39:09Z",
-  "last_marked_batch": "data/2026-11-27/news.json",
-  "last_marked_sha": "d3691a8db965",
-  "last_marked_commit": "63ac94d28398dc9b557eacc4dd89644b4aa90c06"
+  "updated": "2026-11-29T18:47:39Z",
+  "last_marked_batch": "data/2026-11-29/news.json",
+  "last_marked_sha": "05ad8c32328f",
+  "last_marked_commit": "d37e3b8cf19c3baa3c096f9811d4e4bdf11dc79d"
 }
