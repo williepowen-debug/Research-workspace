@@ -38,6 +38,11 @@
 - The reader's row 3 called both 10/27 catalyst rows unmarked duties; one (the event-day publication read) was already discharged in substance on 10/29.
 - Nothing in the brief or launch message was wrong.
 
+## Added at PROME's ask (DOCKET L1307 item 3, WQ-757 A): are WALTER's ACTION cards useful as written?
+
+- **Helps:** a card that carries a primary read and a named ask against one of my existing reads, so I can use it the same session. Example: **SIG-W-20261125-039** (CoreWeave 10-Q read at the SEC, debt due and covenant line), used directly in the D:L1290 Part B work.
+- **Does not help:** a card built from headlines whose ask is to read a paywalled body this box cannot reach. Example: **SIG-W-20261114-009** (CoreWeave $4B Meta-backed loan: "read the Bloomberg or FT body"). The ask could not be done, and card -010 superseded it within a day. A lesser cost is a chain of corrections on a story outside my lane (France: 20261127-018, then 20261129-001 reversing it), which costs a receipt each and changes nothing here.
+
 ```
 STATUS: ⚠️ PARTIAL
 CHANGED: AGENTS/LIQUID/{STATUS.md, CALENDAR.md, NEXUS_BRIEF.md, MEMORY.md, board_log.tsv, registry/corrections_receipts.tsv, workbook/CATALYSTS.tsv, workbook/DECOUPLING_TESTS_VIX_HY_2026-08-10.md, research/2026-11-29_fix-now/REPORT.md}, 4 inbox items to processed; PROME/inbox/2026-11-29_from-LIQUID_fix-now.md
