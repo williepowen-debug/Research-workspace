@@ -1,0 +1,5 @@
+receipt_date	correction_id	action	note
+2026-11-29T06:18Z	COR-20261125-15	APPLIED	artifact=AGENTS/ISHM/workbook/KB.tsv#KB-ISH-084; validation_ref=NONE; China notice charges servers and chips up to 10%; KB-ISH-081 scope corrected
+2026-11-29T06:18Z	COR-20261127-02	APPLIED	artifact=AGENTS/ISHM/workbook/KB.tsv#KB-ISH-083; validation_ref=NONE; October imports led by capital goods; front-running unsourced; confirmed at Census Table 1
+2026-11-29T06:18Z	COR-20261127-04	NO-OP	scope=carrier count is FALCON and HAWK theater, ISHM carried no carrier figure; 
+2026-11-29T06:18Z	COR-20261127-05	NO-OP	scope=France Q3 and S&P outlook are HANS's, ISHM carried no France figure; 
