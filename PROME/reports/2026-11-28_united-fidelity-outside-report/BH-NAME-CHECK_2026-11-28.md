@@ -36,3 +36,17 @@ Prompted by the outside assistant's reply, pasted by Will 22:54 ET 11/28. Read a
 | Emerson, Indianapolis | $66.81M, two loan sets (one on more than 149 units, one on 100 to 149), two parcels | 208 is Emerson II only | UNKNOWN | NO. The circular shows an Emerson I at the sister bank; the sample row probably covers both phases, so 208 is the wrong divisor |
 
 **"Close to lending to itself"** is a fair direction and not yet established: the stakes are as of 12/31/2020 (carried at $2.9M to $7.8M), the loans are 2022 to 2023, and Northlake's parcel changed hands on 2022-11-23. Whether the bank still held equity when it lent is UNKNOWN until the deeds are read.
+
+## Superseded in part, 2026-11-28 23:19 ET (`date`): DEWEY's county-record session
+
+DEWEY's report `AGENTS/DEWEY/output/2026-11-28_ufb-bh-projects-county-records.md` (memo `PROME/inbox/processed/2026-11-28_from-DEWEY_ufb-county-records-equity-and-loans.md`) replaces these cells above; the text above is left as written.
+
+| Cell above | Now (DEWEY, with its tokens) |
+|---|---|
+| BH Millstone "NOT MATCHED" | Matched: Millstone of Noblesville, 15001 Creek Stone Way, is the sample's Noblesville SI LLC row |
+| Northlake $116.66M, about $335,000 a unit | $69.84M, about $201,000 a unit; the old figure counted a seller refinance and the buyer's purchase loan together |
+| Emerson 208 units | 352 units in two phases; $52.54M (INFERRED), about $150,000 a unit, up to $190,000 if a 2022 refinance was not repaid |
+| Naples debt 1.13 times the 2020 price | The property sold again in 2023 for $30.2M; the bank's 2023 loans are 0.90 times that price |
+| "Whether the bank lent on a project it held equity in" | VERIFIED at the circular for Millstone and Grammercy (PROME re-read the three passages: the sister bank "purchased a participation" in loans "made by United Fidelity Bank (UFB) to the wholly-owned subsidiary" of each, $3.750M and $3.205M; and $1.940M of the sister bank's Emerson I loans "was participated out to UFB") |
+
+All six projects changed hands August 2022 to June 2023 from the original vehicle to a Pedcor-addressed buyer, with a bank purchase loan in the same tract and year at 89% to 93% of the recorded price where one is recorded. No mortgage document was read; whether the bank still held its 2020 stakes at the sales is UNKNOWN.
