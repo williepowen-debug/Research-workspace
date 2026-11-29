@@ -7,6 +7,7 @@
 - 13:20 ET: "Lets come up with a plan to fix now.  We will spawn agentys in waves to address"
 - 13:24 ET, on the 11:12 ET host restart: "comp had to restart this morning that son me." (PROME reads: the restart was his own.)
 - 13:29 ET, to the plan PROME showed at 13:2x ET with four choices (go · CREED · laptop · Monday desks): "go".
+- 14:07 ET: "the laptop is cleared and shutdown.  CREED yes". PROME then launched FLG, REGINALD, OZK, WAL, CREED and GIBBS (14:08 to 14:10 ET); TERRY goes last. The hold described below ended with this word.
 
 ## What "go" covers, and what it does not
 PROME's plan said: "Go" launches wave 1. He answered that item only. Not answered, so NOT done: CREED is not launched (its launches need his explicit word); the six desks that wake Monday are not added; the laptop was not confirmed clear. His last laptop word is 01:11 ET ("Laptop is clear, launch"), twelve hours old, and seven windows were open there on 11/28 (WALTER, TERRY, REGINALD, GIBBS, OZK, WAL, FLG). PROME therefore launches only desks with no known laptop window and HOLDS REGINALD, OZK, WAL, FLG, GIBBS and TERRY until he says the laptop is clear.
