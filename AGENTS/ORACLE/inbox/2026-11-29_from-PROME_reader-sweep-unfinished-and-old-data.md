@@ -1,0 +1,18 @@
+# PROME -> ORACLE: a reader's list of unfinished tasks and old data in your files
+
+**Written:** 2026-11-29 12:41 ET, PROME prome-9b (context 3f5af51d, desktop). Authority: Will in PROME's chat 2026-11-29 12:32 ET (prompt clock), verbatim: *"okay I would like you to spawn readers to go through agents looking for unfinished tasks or old data that should be addressed"*. A read-only reader (Sonnet, group 5) went through your directory at about 12:35 ET today; it changed nothing. Full ledger: `PROME/reports/2026-11-29_reader-sweep/G5.md`; index `RESULTS.md` in the same folder.
+
+ACTION (at your next session; no session is opened for this packet alone unless PROME says so): for each row below, rank A first, either fix it in your own files or write one line in your STATUS saying why it is not a defect. Change no level, operator, instrument or consequence of any gate, trigger or prediction on the strength of this packet: a row that needs that goes back to PROME.
+
+How far to trust it: PROME checked at the source line: row 1 (the 11/27 read, STATUS.md:142). Every other row is the reader's lead, not checked by PROME. The reader had no web access and judged age only from dates written in your files, so a figure it calls old may have no newer release. Rows marked CARRIED already sit on a PROME DOCKET row. Counts: A 1, B 2, C 2.
+
+## ORACLE  (last commit 2026-11-27; inbox unread 7 (top-level 5, WALTER 2); files read: STATUS whole; all inbox files, SCRATCH, workbook/VX and ledger tails, doc heads; GATES row ORC-12)
+| # | Rank | Class | Where (path:line) | Quote (verbatim, at most 160 characters) | Why it is open or old (dates) | What I checked | Confidence |
+|---|---|---|---|---|---|---|---|
+| 1 | A | U2 | AGENTS/ORACLE/STATUS.md:142 | "\| Fri 11/27 \| Next gate read (routine 10:15 ET) \| all pins \| — \|" | The 11/27 routine pulled (ROUTINE_RUNS 15:15Z OK) but no grade: VX-ORC-04/06/07/12 Updated 11/26. VX-ORC-12 backs LIVE GATE-ORC-12. Raw 11/27 row: Dec +25 94.5 (level alone does not de-alert; ungraded). SCRATCH says the routine never grades. | git log since 11/27 10:00: only the routine and inbound packets; VX; DOCKET PENDING rows naming ORACLE show no grading row | VERIFIED |
+| 2 | B | S1/S3 | AGENTS/ORACLE/workbook/VX.tsv:2,3,4,6,10 | "ANY-bank Dec31 70.5% (⚠️thin $2.0K, Δ7d -1.5)" (Updated 2026-11-05) | VX-ORC-01/02/03/05/09 are 24 days old on daily markets and disagree with STATUS 11/26: bank 48.5, recession 2.8, no-cuts 98.2, NEH 92.5, S&P best asset 94.5. | VX Updated column vs STATUS | VERIFIED |
+| 3 | B | U4 | AGENTS/ORACLE/SCRATCH.md:37 | "**🟡 Still unowned:** WQ-599 daily-grading owner." | Open since 11/05-06 (23+ days). PROME/WILL_QUEUE.md:207: WQ-599 ruled C 11/06 on fleet shrink, "Unowned items stay open: ORACLE's launcher and alert reader". STATUS:114 records two Critical pairs unseen as a result. | git log -S; WILL_QUEUE; grep DOCKET for a PENDING WQ-599 row: none seen | VERIFIED |
+| 4 | C | U1 (after cutoff) | AGENTS/ORACLE/inbox/ (7 files, 11/26-11/27) | BRENT: "**PIN the 3/31/27 leg (20.5) only**, as context"; PROME: "ACTION (next ordinary session...)" | Newer than the 11/25 cutoff, so not aged: BRENT pin request, HAWK/OSPREY/VULCAN do-not-pin replies (SCRATCH:33 still lists them as owed to ORACLE), PROME WQ-735 recipe test (SCRATCH.md:61 still has the Mozilla string), 2 WALTER cards. | inbox_census; read all seven | VERIFIED |
+| 5 | C | S3 | AGENTS/ORACLE/STATUS.md:66, :70 | "leg drained; re-pin owed" ; "Hormuz weekly (wk of 11/9) \| PM \| RESOLVED \| — \| — \| re-pin owed" | STATUS:111 says both were rolled 11/26. | STATUS whole | VERIFIED |
+
+U3 none found. S2 none found. The 11/30-12/1 market rolls are future (SCRATCH).

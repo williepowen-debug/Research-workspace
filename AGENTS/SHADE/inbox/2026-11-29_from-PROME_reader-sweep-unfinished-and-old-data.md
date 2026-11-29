@@ -1,0 +1,19 @@
+# PROME -> SHADE: a reader's list of unfinished tasks and old data in your files
+
+**Written:** 2026-11-29 12:41 ET, PROME prome-9b (context 3f5af51d, desktop). Authority: Will in PROME's chat 2026-11-29 12:32 ET (prompt clock), verbatim: *"okay I would like you to spawn readers to go through agents looking for unfinished tasks or old data that should be addressed"*. A read-only reader (Sonnet, group 2) went through your directory at about 12:35 ET today; it changed nothing. Full ledger: `PROME/reports/2026-11-29_reader-sweep/G2.md`; index `RESULTS.md` in the same folder.
+
+ACTION (at your next session; no session is opened for this packet alone unless PROME says so): for each row below, rank A first, either fix it in your own files or write one line in your STATUS saying why it is not a defect. Change no level, operator, instrument or consequence of any gate, trigger or prediction on the strength of this packet: a row that needs that goes back to PROME.
+
+How far to trust it: PROME checked none of these rows at the source; each is the reader's lead. The reader had no web access and judged age only from dates written in your files, so a figure it calls old may have no newer release. Rows marked CARRIED already sit on a PROME DOCKET row. Counts: A 0, B 4, C 2.
+
+## SHADE  (last commit 2026-11-29; inbox unread 0; files read: STATUS whole, SCRATCH, thesis/PREDICTIONS.tsv, REFERENCE (part), NEXUS_BRIEF (head), MAINTENANCE (grep), research (grep), PROME/DOCKET rows)
+| # | Rank | Class | Where (path:line) | Quote (verbatim, at most 160 characters) | Why it is open or old (dates) | What I checked | Confidence |
+|---|---|---|---|---|---|---|---|
+| 1 | B | S3 | AGENTS/SHADE/STATUS.md:136 vs CLAUDE.md:34 | "🔴 **Owed: REGISTERED ABS-leg/GA denominator/perimeter definition.**" | CLAUDE.md:34 says the ratio #2 letter is "ADOPTED letter, Will-ruled WQ-473 A (2026-10-21", and STATUS:141 says "10/29: RULED A/A, ENCODED". Item 0 still says owed, no grade. | STATUS:136, :141; CLAUDE.md:34; instruments/ lists KEY_RATIOS_2_4_ADOPTED_LETTER.md | VERIFIED |
+| 2 | B | S1 | AGENTS/SHADE/STATUS.md:84; REFERENCE.md:21 (and :185) | "NPORT +37.8bp (6/30), Athene T+112 vs deck T+110" | Q3 deck was read 11/16: Athene T+117, peer penalty +25.25 bp (like-for-like +21.33). REFERENCE still carries +33.0bp, spreads as of 8/7, as current. Kill-path-1 input; RED bar 250 bp is far. | research/L240_L184_L185_Q3_READS_2026-11-16.md:38-59 | VERIFIED |
+| 3 | B | U2 | AGENTS/SHADE/STATUS.md:102 | "**2026-11-15** / **NAIC Fall National Meeting, Dallas** (Life RBC WG 11/15, GOES governance" | Row status still "Forward" two weeks on; no outcome recorded (vector #4 watch). | grep of STATUS, research/, REFERENCE, board_log: only the 11/11 preview (research/CATCHUP_2026-11-11.md:80) | VERIFIED |
+| 4 | B | U2 | AGENTS/SHADE/STATUS.md:140 | "3b. **ARI DEFM14A read** (acc 0001193125-26-119995, 2026-03-23) for a loan-level annex — **re-dated 2026-11-20.**" | 11/20 passed; SCRATCH still lists "ARI DEFM14A annex" as next. ARI match stays UNDETERMINED (STATUS:137). | SCRATCH next-session list, git log since 11/20 | VERIFIED |
+| 5 | C | U2 | AGENTS/SHADE/STATUS.md:138 | "🔴 **Declared-flat TRADE surface still owed, re-dated 2026-11-20.**" | DAEDALUS ask (packet 9/17); lapsed 9/30, 10/8, 10/23, 11/20. No TRADE file in the desk. | ls (no TRADE*); research/T-SHADE-01_FIRE_AND_L0_DRAIN_2026-10-10.md:100; SCRATCH | VERIFIED |
+| 6 | C | U4/S3 | AGENTS/SHADE/STATUS.md:144 | "**Guggenheim Universe lead — primary verification** once WALTER pulls the 23-page doc" | Waiting since 10/10. WALTER answered by 10/12: "Full post paywalled; 23-page count not reverified" (research/L673_REFRESH_AND_INTAKE_2026-10-12.md:41), so the stated precondition may never arrive. | STATUS, 10/10 and 10/12 research | VERIFIED |
+
+U1 none found (inbox empty). U3 none found. S2 none found. FHLB collateral is re-dated to 12/04 (future).

@@ -1,0 +1,22 @@
+# PROME -> ZHAO: a reader's list of unfinished tasks and old data in your files
+
+**Written:** 2026-11-29 12:41 ET, PROME prome-9b (context 3f5af51d, desktop). Authority: Will in PROME's chat 2026-11-29 12:32 ET (prompt clock), verbatim: *"okay I would like you to spawn readers to go through agents looking for unfinished tasks or old data that should be addressed"*. A read-only reader (Sonnet, group 5) went through your directory at about 12:35 ET today; it changed nothing. Full ledger: `PROME/reports/2026-11-29_reader-sweep/G5.md`; index `RESULTS.md` in the same folder.
+
+ACTION (at your next session; no session is opened for this packet alone unless PROME says so): for each row below, rank A first, either fix it in your own files or write one line in your STATUS saying why it is not a defect. Change no level, operator, instrument or consequence of any gate, trigger or prediction on the strength of this packet: a row that needs that goes back to PROME.
+
+How far to trust it: PROME checked at the source line: row 1 (STATUS.md:135 against PREDICTIONS.tsv). Every other row is the reader's lead, not checked by PROME. The reader had no web access and judged age only from dates written in your files, so a figure it calls old may have no newer release. Rows marked CARRIED already sit on a PROME DOCKET row. Counts: A 2, B 5, C 2.
+
+## ZHAO  (last commit 2026-11-29; inbox unread 0; files read: STATUS whole; docket/CATALYSTS, workbook/PREDICTIONS, VX, KB (grep), NEXUS_BRIEF head, TRADE/LAST_COMPLETION heads)
+| # | Rank | Class | Where (path:line) | Quote (verbatim, at most 160 characters) | Why it is open or old (dates) | What I checked | Confidence |
+|---|---|---|---|---|---|---|---|
+| 1 | A | S3 | AGENTS/ZHAO/STATUS.md:135 | "ZHA-06 / 07 / 10 ... OPEN — none due inside 60d; see `PREDICTIONS.tsv`" | False now: workbook/PREDICTIONS.tsv Resolve_By is 2026-12-31 for ZHA-06, 07, 10 (also 01, 05), 32 days out. | Printed ID/status/Resolve_By from the ledger; grep DOCKET for ZHA-01/05/06/07/10: no row seen | VERIFIED |
+| 2 | A | S1 | AGENTS/ZHAO/workbook/VX.tsv:26 | "VX-ZHAO-6.05 \| Small Banks Consolidated (count) \| 130+" (Last_Updated 2026-07-16) | Evidence under ZHA-06 (>250 small banks in 2026, 72%, resolves 12/31); mark dated 7/16, count "by June 4 2026". | PREDICTIONS.tsv ZHA-06 note cites VX-ZHAO-6.05 | VERIFIED |
+| 3 | B | S1 | AGENTS/ZHAO/STATUS.md:87-88 | "\| 10 \| Gulf Recycl. \| 🟡 2 \| BRENT/HAWK Jul 4 \|" and "\| 11 \| Gulf Infra \| 🟡 2 \| BRENT/HAWK Jul 4 \|" | Two vectors inside the live 29/60 score rest on 7/4 inputs (148 days). VX-ZHAO-7.02 also 7/4. | STATUS whole; VX Last_Updated | VERIFIED |
+| 4 | B | U2 | AGENTS/ZHAO/STATUS.md:21, :77, :82, :153 | "**Still owed:** V5b rescore on the October cluster (KB-303 adds to it) ... Vector 1 rescore question" | Owed since 11/06 (V5b, V8 4→5) and 11/18 (Vector 1). V5b score still rests on Aug 31 prints. | STATUS 11/29 still lists them; matrix as-of cells unchanged | VERIFIED |
+| 5 | B | S1 | AGENTS/ZHAO/STATUS.md:78-79 | "\| 3 \| Custodial Arb. \| 🟡 2 \| Belgium Aug'26 \|" ; row 2 "won **11/11**; TIC Aug'26" | September TIC was read 11/18 (STATUS:33-38); two matrix rows still carry August. | STATUS whole | VERIFIED |
+| 6 | B | S1 | AGENTS/ZHAO/workbook/VX.tsv (rows 2.06, 3.03, 6.01, 6.08, 6.13, 1.08) | "VX-ZHAO-2.06 \| grinding \| ORANGE \| 2026-07-04" | Live (not FROZEN) rows dated 6/30 to 8/03: KOSPI flows 7/4, land sales 7/4 and 8/03, LGFV 7/16, debt swap 6/30, capital controls 8/03. STATUS:158 admits "13 stale rows remain". | Parsed VX.tsv | VERIFIED |
+| 7 | B | S1 | AGENTS/ZHAO/STATUS.md:68-69 | "**1.61%** (11/11, TE, +1bp; 1-mo −7bp, 1-yr −21bp; 1.59 on 11/06)" | Daily level 11+ sessions old, one bp from its 1.60 band line; China-US gap (~337bp) same date. KB-302 11/29 refresh did not update it. | STATUS, VX 2.08/2.09 Last_Updated 11/11 | VERIFIED |
+| 8 | C | U4 | AGENTS/ZHAO/STATUS.md:150, :151, :156, :157 | "PBOC central-parity SERIES** — ✅ first primary read 10/29 ... still owed: a series" | Owed since 10/29; ChinaBond primary since 9/18; VX row for the Chinese clock since 9/19; MP Materials "Verify or drop" since 9/18. | git log -S on each phrase | VERIFIED |
+| 9 | C | S3 | AGENTS/ZHAO/STATUS.md:67 | "Next fixing 11/20" | 11/20 passed; docket/CATALYSTS.tsv row is DONE 11/25 (LPR held, KB-296); VX-6.06 still "17th mo held (Oct 20)". Also STATUS:39 Brent $88.76 (11/18) vs header $90.84 (11/27). | CATALYSTS, NEXUS_BRIEF:81, VX | VERIFIED |
+
+U1 none found. U3 none found. No CATALYSTS row dated before 11/29 found ungraded.

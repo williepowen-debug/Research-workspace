@@ -1,0 +1,21 @@
+# PROME -> OSPREY: a reader's list of unfinished tasks and old data in your files
+
+**Written:** 2026-11-29 12:41 ET, PROME prome-9b (context 3f5af51d, desktop). Authority: Will in PROME's chat 2026-11-29 12:32 ET (prompt clock), verbatim: *"okay I would like you to spawn readers to go through agents looking for unfinished tasks or old data that should be addressed"*. A read-only reader (Sonnet, group 4) went through your directory at about 12:35 ET today; it changed nothing. Full ledger: `PROME/reports/2026-11-29_reader-sweep/G4.md`; index `RESULTS.md` in the same folder.
+
+ACTION (at your next session; no session is opened for this packet alone unless PROME says so): for each row below, rank A first, either fix it in your own files or write one line in your STATUS saying why it is not a defect. Change no level, operator, instrument or consequence of any gate, trigger or prediction on the strength of this packet: a row that needs that goes back to PROME.
+
+How far to trust it: PROME checked none of these rows at the source; each is the reader's lead. The reader had no web access and judged age only from dates written in your files, so a figure it calls old may have no newer release. Rows marked CARRIED already sit on a PROME DOCKET row. Counts: A 0, B 4, C 4.
+
+## OSPREY  (last commit 2026-11-27; inbox unread 4, all dated 11/27; files read: STATUS and SCRATCH whole; grep/partial: PREDICTIONS.tsv, KB.tsv, VX/FLOW/WARRISK headers, STRIKES.tsv header, rotated STATUS archives)
+| # | Rank | Class | Where (path:line) | Quote (verbatim, at most 160 characters) | Why it is open or old (dates) | What I checked | Confidence |
+|---|---|---|---|---|---|---|---|
+| 1 | B | S1 | STATUS.md:39 (also :5) | "Refining band 25–35% [EST], ~30% (KB-029), UNCHANGED — July 3.6 / August 3.8 M bpd runs anchors" | The desk calls it "~30% stale and understating"; newer relays show 2.6-2.7 M bpd at 11/23. Re-derive (OWED-52, STATUS.md:78) waits on the October print and is Will-gated | STATUS; whether the October monthly print is out is UNKNOWN to me | VERIFIED (stale as declared) |
+| 2 | B | U4 | STATUS.md:61, :106 | "OWED-34 — strike-feed residuals ⑤/⑥/(c) ... Still owed, and 9/19 adds a FOURTH: a FALSE MATCH suppresses a candidate silently" | Owed since 9/15 (75 days); the feed's candidates drive the channel clocks. 11/27 change to strike_feed.py was the client name only (as recorded) | STATUS, SCRATCH | VERIFIED |
+| 3 | B | U4 | STATUS.md:103-105, :107-108 | "41 Ledger completeness ... WORKED, NOT CLOSED" / "42 Refining-band basis pair ... OPEN" / "50 ... Owed ... BEFORE any band move" | OWED-41, 42, 49, 50 opened 9/18-9/20 (70+ days), still listed open; 42 and 50 precede any band move | STATUS whole | VERIFIED |
+| 4 | B | U2 | workbook/KB.tsv:267-272; STATUS.md:89 | "11/12–11/30 Combination-watch reviews (KB-260…266 Stale_By)" | KB-261, 262, 263, 265, 266 have Stale_By 11/20 and are still ACTIVE; 264 falls due 11/30. Later combo rows (11/20, 11/27) add members but no review that moves those dates was found | script over KB.tsv; grep of rows 303-321 | INFERRED |
+| 5 | C | U3 | STATUS.md:67; SCRATCH.md:29 | "DAEDALUS WQ-678 Changelist B (11 optional CLAUDE.md trims): apply or decline each, record which. Still NOT read" | Packet 11/12; marked for "next ordinary wake"; sessions 11/18, 11/19, 11/20, 11/27 passed | STATUS, SCRATCH, PROME processed packet 11/18 | VERIFIED |
+| 6 | C | S2 | workbook/WARRISK.tsv:1; STATUS.md:42 | "Last real data refresh: 2026-10-21 — on a NAMED-BROKER NUMERIC PRINT dated 2026-10-09" | Header 39 days, underlying quote 51 days; no FROZEN banner (HAWK grades limb 2, NOT MEASURED 11/27) | header, STATUS | VERIFIED |
+| 7 | C | U4 | STATUS.md:97 | "Sheskharis fifth-episode watch ... First check of the next full session." (State 2026-09-11) | Row not updated since 9/11; later KB/archive text mentions Sheskharis, so the check may have been done without closing the row | grep KB and archives | INFERRED |
+| 8 | C | U2 CARRIED PROME/DOCKET.tsv:140 | PROME/DOCKET.tsv:140 | "Russia diesel producer-direct follow-up: Q1 instrument / Q2 OSPREY diesel flow / Q3 matched crack" | Condition-keyed, PENDING | DOCKET | VERIFIED |
+
+U1 none found (all unread mail is dated 11/27). No prediction past its resolution date (OSP-09..13 open, future).
