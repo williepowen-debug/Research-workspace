@@ -8,6 +8,10 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-11-29 — TIMELINE only (v1.7 unchanged)
+
+New block 11/19 → 11/27 (catch-up session). Old view: SoftBank on its 25% line at Arm $146.41 (11/25), December 71%. New view: own-basis leverage back to about 23.1–23.6% at Arm $171.55 (11/27), credit wider (USD 5Y CDS 516–535bp, REPORTED), S&P reported above 30% vs a 35% trigger; December 76%; yen flat at 159.5. No thesis, threshold, probability or prediction change. → `../research/outputs/2026-11-29_catchup/CATCHUP_READ.md`.
+
 ## 2026-11-18 — TIMELINE only (v1.7 unchanged)
 
 **TIMELINE:** added the 11/12 → 11/18 resolved block: 160 touched twice without a close; FRBNY Q3 establishes the US leg at ¥79.4B (ESF only, Fed did not intervene); 30Y back above 4.0 with two SOFT long-end auctions; December 84%. **Old view → new view:** "the ~$10.8B reserve-securities shortfall is consistent with a joint US leg" → the US leg was ~$0.5B from US euro reserves, so a repeat operation is read as Japan-funded. No thesis, threshold or prediction change. Source → `research/outputs/2026-11-18_domain-update/DOMAIN_UPDATE.md`.

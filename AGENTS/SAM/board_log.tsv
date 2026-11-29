@@ -398,3 +398,34 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-25T14:20:43+00:00	SIG-W-20261125-006	noted	INBOX_WALTER	Section 301 proposed: Japan at its 15% deal cap; Japan's increment small and not in force before January. HENRY/CARL. No SAM row
 2026-11-25T14:20:43+00:00	SIG-W-20261125-008	noted	INBOX_WALTER	Ras Tanura claim. BRENT/FALCON. No SAM row
 2026-11-25T14:20:43+00:00	SIG-W-20261125-010	noted	INBOX_WALTER	Energy wire (Hodeidah claim, Kazakhstan). BRENT's. WALTER committed it at d6344a7d47 during the drain; moved to processed
+2026-11-29T06:20:48+00:00	SIG-W-20261125-013	acted	INBOX_WALTER	SoftBank 5Y 501 press level: superseded by LIQUID's DTCC read (5Y 466/471 [11/24], 3.5Y 548/555 [11/25]) and USD 5Y 516-535 [11/26] (card 20261127-010). STATUS 11/29 carries them by contract. Catch-up 11/29
+2026-11-29T06:20:48+00:00	SIG-W-20261125-014	noted	INBOX_WALTER	Section 301 dates: VULCAN's. Japan notice up to 15%. No SAM row
+2026-11-29T06:20:48+00:00	SIG-W-20261125-015	noted	INBOX_WALTER	CORRECTION, China 301 scope (ZHAO). COR-20261125-15 receipted NO-OP
+2026-11-29T06:20:48+00:00	SIG-W-20261125-016	noted	INBOX_WALTER	CORRECTION, Brent month (BRENT). COR-20261125-16 receipted NO-OP
+2026-11-29T06:20:48+00:00	SIG-W-20261125-018	acted	INBOX_WALTER	Relays SAM's 25% line (Arm $150.1 central). Re-rolled 11/29 at Arm $171.55 (11/27 close): 23.1/23.4/23.6%, ABB 24.3-24.8%. research/outputs/2026-11-29_catchup
+2026-11-29T06:20:48+00:00	SIG-W-20261125-022	acted	INBOX_WALTER	CORRECTION, CoreWeave 5Y cancelled. SoftBank 5Y inferred 560-600 (n=1) carried in STATUS as LIQUID's. COR-20261125-22 NO-OP
+2026-11-29T06:20:48+00:00	SIG-W-20261125-023	noted	INBOX_WALTER	CORRECTION, Hodeidah (FALCON). NO-OP
+2026-11-29T06:20:48+00:00	SIG-W-20261125-024	noted	INBOX_WALTER	CoreWeave bonds and CCC yield: BROCK/LIQUID. No SAM row
+2026-11-29T06:20:48+00:00	SIG-W-20261125-031	noted	INBOX_WALTER	CoreWeave Meta loan: VULCAN/BROCK
+2026-11-29T06:20:48+00:00	SIG-W-20261125-033	noted	INBOX_WALTER	Owner answers 11/25; none SAM's
+2026-11-29T06:20:48+00:00	SIG-W-20261125-034	noted	INBOX_WALTER	Small items: item 4 'stocks meltdown sinks carry trade' title and item 9 Bank of Korea titles logged combo (KB-SAM-265 note). Carry-trade title not read; own bars show USD/JPY flat 11/25
+2026-11-29T06:20:48+00:00	SIG-W-20261125-035	noted	INBOX_WALTER	CORRECTION, CoreWeave loan. NO-OP
+2026-11-29T06:20:48+00:00	SIG-W-20261125-036	noted	INBOX_WALTER	CORRECTION, CoreWeave bonds. NO-OP
+2026-11-29T06:20:48+00:00	SIG-W-20261125-039	noted	INBOX_WALTER	CoreWeave 10-Q: VULCAN/BROCK/LIQUID
+2026-11-29T06:20:48+00:00	SIG-W-20261125-040	acted	INBOX_WALTER	Co-movement ask answered NO desk test now (reply AGENTS/WALTER/inbox/2026-11-29_from-SAM_co-movement-answer.md): 32 sessions in one selloff cannot separate the chains; the SoftBank discriminator is an OpenAI mark or a prepayment on the $10B loan, read at filings
+2026-11-29T06:20:48+00:00	SIG-W-20261125-041	acted	INBOX_WALTER	LIQUID DTCC full day: SoftBank 3.5Y 548/555, 5Y inferred 560-600 n=1 stands. In STATUS
+2026-11-29T06:20:48+00:00	SIG-W-20261125-042	noted	INBOX_WALTER	Jazan port hit: FALCON/BRENT. Oil-in-yen leg only; no SAM row
+2026-11-29T06:20:48+00:00	SIG-W-20261126-003	noted	INBOX_WALTER	Jazan refinery hit: FALCON/BRENT. Japan crude import share is the SAM leg; no change
+2026-11-29T06:20:48+00:00	SIG-W-20261126-005	noted	INBOX_WALTER	Small items: Bank of Korea +25bp to 3.25% logged combo (KB-SAM-263 note). Rest not SAM's
+2026-11-29T06:20:48+00:00	SIG-W-20261126-007	acted	INBOX_WALTER	Tokyo Nov CPI VERIFIED at e-Stat via cpi_japan.py 11/29: headline 2.8 / core 2.9 / core-core 2.5 (2025 base). STATUS, KB-SAM-263
+2026-11-29T06:20:48+00:00	SIG-W-20261126-008	noted	INBOX_WALTER	Night sweep: USD/JPY 159.22 vendor 03:53Z, Nikkei +1.63%; own completed sessions in STATUS
+2026-11-29T06:20:48+00:00	SIG-W-20261127-001	noted	INBOX_WALTER	CORRECTION of the junk-bond title SAM flagged 11/25. COR-20261127-01 NO-OP (bracket withdrawn 11/25)
+2026-11-29T06:20:48+00:00	SIG-W-20261127-004	noted	INBOX_WALTER	Iran blockade items: FALCON
+2026-11-29T06:20:48+00:00	SIG-W-20261127-008	acted	INBOX_WALTER	SoftBank JPY 5Y CDS 542 (chart) and retail-bond spread about 229bp post-issuance high (chart): REPORTED, in STATUS and KB-SAM-262
+2026-11-29T06:20:48+00:00	SIG-W-20261127-009	noted	INBOX_WALTER	Korea NPS won valuation: logged combo note only
+2026-11-29T06:20:48+00:00	SIG-W-20261127-010	acted	INBOX_WALTER	CORRECTION: SoftBank USD 5Y 516-535 (Bloomberg/Reuters 11/26), 542 is the JPY contract. STATUS carries both by contract. COR-20261127-02 NO-OP
+2026-11-29T06:20:48+00:00	SIG-W-20261127-011	noted	INBOX_WALTER	Gulf follow-up: FALCON/BRENT
+2026-11-29T06:20:48+00:00	SIG-W-20261127-012	acted	INBOX_WALTER	S&P: SoftBank LTV above 30% vs 35% downgrade trigger (The Economy relaying Bloomberg; S&P not read). Logged REPORTED; S&P basis differs from SoftBank's own; SAM's nearest analog gross-of-ABF 30.6% (11/10). TERRY packet
+2026-11-29T06:20:48+00:00	SIG-W-20261127-016	noted	INBOX_WALTER	CORRECTION, carrier count. COR-20261127-04 NO-OP
+2026-11-29T06:20:48+00:00	2026-11-25_from-LIQUID_softbank-cds-dtcc-read	acted	INBOX_DIRECT	SoftBank CDS DTCC levels carried in STATUS as LIQUID's. No reply needed
+2026-11-29T06:20:48+00:00	2026-11-25_from-DAEDALUS_prose-remedy-census-3	acted	INBOX_DIRECT	ACTION done 11/29: December rows (BOJ 12/17-18, Tankan 12/14, CPI 12/18 and 12/25, auctions 12/3-12/24, Ueda 11/30) added to CATALYSTS and CALENDAR. Item 2 not an ask

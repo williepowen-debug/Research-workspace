@@ -1,5 +1,7 @@
 # SAM CALENDAR
 
+**Updated November 29, 2026 01:21 ET (SAM catch-up, PROME prome-e3 wave): Nov-27 Tokyo CPI resolved and removed (e-Stat via `cpi_japan.py`: 2.8 / 2.9 / 2.5, 2025 base). December rows added from primaries read 11/29 (MOF `2612e.htm`, alterations page 404; BOJ calendar, which also lists Ueda in Nagoya 11/30 10:05 JST and the Tankan 12/14) on DAEDALUS's 11/25 flag; in sync with `CATALYSTS.tsv`. The Nov30→Jan25 gap is closed.**
+
 **Updated November 25, 2026 09:28 ET (SAM C8 session, SoftBank re-roll): three rows resolved and removed, in sync with `CATALYSTS.tsv`.** Nov-19 H.4.1 (11/18 levels): no Treasury sale or FIMA borrowing, FIMA repo $1M, official RRP pool $316.7B (−$19.4B), custody $2,544.0B (+$19.8B), none Japan-attributable (LIQUID packet 11/20); MOF weekly 11/8–14 foreign LT debt −¥440.7B. Nov-20 National CPI October, 2025 base: 2.3 / 2.2 / 2.2 (e-Stat via `cpi_japan.py`). Nov-25 40Y auction: BTC 2.625×, highest yield 4.090% (MOF; descriptive, lowest BTC of the four 2026 40Y auctions).
 
 **Updated November 18, 2026 10:41 ET (SAM domain update, PROME L1183): five rows resolved and removed, in sync with `CATALYSTS.tsv`.** Nov-13 FRBNY Q3: US leg ¥79.4B, ESF against euros, the Fed did not intervene (primary). Nov-13 GMO: JPY 3.05B assumed, no SAM consequence. Nov-16 Q3 GDP: −0.1% annualised, 0.0% q/q, consumption −0.3% (ESRI primary). Nov-18 20Y auction: BTC 3.640×, tail 2.6bp → SOFT on the tail leg. Nov-18 October trade: −¥476.5B, crude volume −0.7% y/y, ME share 79.6% (provisional). Detail → `../research/outputs/2026-11-18_domain-update/DOMAIN_UPDATE.md`.
@@ -14,10 +16,20 @@
 
 | Date | Event | What to Check | Threshold / Signal | Who Cares |
 |---|---|---|---|---|
-| 🟡 Fri Nov 27 2026 | Tokyo CPI, November (preliminary) | Headline / core / core-core, 2025 base | 2025-BASE ONLY. *(OBSERVED)* | SAM |
 | 🔴 Mon Nov 30 2026 | MOF monthly intervention total (10/29–11/26), date est. | Yen-buying amount | The only official confirmation of any operation around the 11/12 cross | SAM,PROME,BOND,LIQUID |
 | 🟡 Mon Nov 30 2026 | JGB 2Y auction | BTC, tail | Front end. *(OBSERVED)* | SAM,LIQUID |
 | 🟡 Mon Nov 30 2026 | BOJ purchase schedule — December offer dates, 17:00 JST | Dates/sizes vs the quarterly plan (per-auction sizes unchanged in the Oct-30 update, mpr261030c) | SAM-33 check: any fixed-rate or unscheduled purchase, or a size change, is the falsifier class. *(OBSERVED, mpr261030c note 4)* | SAM |
+| 🟠 Mon Nov 30 2026 | BOJ Governor Ueda speech, Nagoya, 10:05 JST (Sun 11/29 20:05 ET); press conference after | December language: names December, wages, or markets as a reason to wait | The 12/1/2025 Nagoya speech preceded the December 2025 hike. Words only, no gate. *(OBSERVED, BOJ calendar 11/29)* | SAM,PROME,HENRY,BOND |
+| 🟡 Thu Dec 3 2026 | JGB 10Y auction · MOF weekly flows (week 11/22–28) | BTC, tail · foreign LT debt net | Descriptive · one-week >¥1.5T selling bar *(auction OBSERVED, MOF 2612e.htm; weekly date INFERRED)* | SAM,LIQUID,BOND |
+| 🟠 Tue Dec 8 2026 | JGB 30Y auction · ESRI Q3 GDP 2nd preliminary 08:50 JST | BTC, tail vs frozen bars · revision | Long-end demand floor test (30Y 11/10 and 20Y 11/18 SOFT) *(OBSERVED)* | SAM,BOND,LIQUID |
+| 🟡 Thu Dec 10 2026 | JGB 5Y auction | BTC, tail | Descriptive *(OBSERVED)* | SAM |
+| 🟠 Mon Dec 14 2026 | BOJ Tankan (Dec.), 08:50 JST | Large-manufacturer DI, price and wage expectations | Input to the 12/18 decision *(OBSERVED, BOJ calendar)* | SAM |
+| 🟠 Thu Dec 17 2026 | JGB 20Y auction (MPM day 1) | BTC, tail vs frozen bars | 20Y 10/20 FIRM, 11/18 SOFT *(OBSERVED)* | SAM,BOND |
+| 🔴 Fri Dec 18 2026 | **BOJ MPM decision (Dec 17–18, no Outlook)** · National CPI November | Hold 1.25% or hike to 1.5%; votes; guidance · 2025-base CPI | Compare with the latest reviewed Totan chart (Dec 76% on 11/27). A policy-rate move is not a SAM-33 capping op *(OBSERVED)* | SAM,PROME,HENRY,BOND,LIQUID |
+| 🟡 Thu Dec 24 2026 | JGB 2Y auction | BTC, tail | Front end after the decision *(OBSERVED)* | SAM,LIQUID |
+| 🟡 Fri Dec 25 2026 | Tokyo CPI, December | 2025 base | *(OBSERVED)* | SAM |
+| 🟡 Mon Dec 28 2026 | BOJ Summary of Opinions, December MPM | Board views on pace | *(OBSERVED)* | SAM |
+| 🔴 Wed Dec 30 2026 | MOF monthly intervention total (11/27 to about 12/25), date est. | Yen-buying amount | Zero = none in window; RED CH-012 grades on the Dec-30 close *(date and window INFERRED)* | SAM,PROME,BOND,LIQUID |
 | 🟠 Mon Jan 25 2027 | NBIM/GPFG bond-index restructure — expert-group report due (JGB weight 4.6% -> 7.4%) | Does the expert group endorse the JGB leg? Any mandate language on phasing | PROPOSAL, not executed flows: JGB benchmark 4.6% to 7.4%; no tenor-specific allocation or implementation date established. Earlier nothing-lands-in-2026 inference withdrawn. | SAM, BOND, LIQUID |
 
 ---

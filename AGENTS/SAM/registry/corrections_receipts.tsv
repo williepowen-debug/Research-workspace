@@ -45,3 +45,12 @@ receipt_date	correction_id	action	note
 2026-11-25T14:41Z	COR-20261123-04	NO-OP	scope=Bahrain casualty figure, not in any SAM file; 
 2026-11-25T14:41Z	COR-20261123-03	NO-OP	scope=VIX +5 timing correction, SAM cites no VIX leg; 
 2026-11-25T14:41Z	COR-20261123-09	NO-OP	scope=Poland objects, not in any SAM file; 
+2026-11-29T06:20Z	COR-20261125-15	NO-OP	scope=China Section 301 scope is ZHAO and VULCAN's, SAM carries no Section 301 figure; 
+2026-11-29T06:20Z	COR-20261125-16	NO-OP	scope=Brent contract-month sign is BRENT's, SAM's Brent row cites vendor BZ=F with no percentage across the roll; 
+2026-11-29T06:20Z	COR-20261125-22	NO-OP	scope=CoreWeave 5Y cancelled print is LIQUID's, SAM carries SoftBank CDS only at LIQUID's DTCC figures; 
+2026-11-29T06:20Z	COR-20261125-23	NO-OP	scope=Hodeidah report count is FALCON's, no SAM figure; 
+2026-11-29T06:20Z	COR-20261125-35	NO-OP	scope=CoreWeave Meta loan coverage is VULCAN and BROCK's, no SAM figure; 
+2026-11-29T06:20Z	COR-20261125-36	NO-OP	scope=CoreWeave two 2031 bonds is BROCK's, no SAM figure; 
+2026-11-29T06:20Z	COR-20261127-01	NO-OP	scope=SAM withdrew its junk-bond bracket on 11/25 in STATUS and REROLL_20261125.md, nothing further to change; 
+2026-11-29T06:20Z	COR-20261127-02	NO-OP	scope=SAM never carried 542, STATUS 11/29 cites USD 5Y 516 to 535 and JPY 542 as separate contracts; 
+2026-11-29T06:20Z	COR-20261127-04	NO-OP	scope=US carrier count is FALCON's, no SAM figure; 

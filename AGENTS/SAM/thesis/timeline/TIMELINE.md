@@ -1,5 +1,13 @@
 # SAM TIMELINE
 
+## 2026-11-19 → 11-27 — AI credit hits SoftBank's swaps, not the yen; December back to 76%; next fork Ueda in Nagoya 11/30
+
+The AI-credit selloff (VIX above 30 on 11/20 and 11/25) reached Japan through SoftBank, not through the yen. SoftBank's shares fell 14.8% on 11/25 and its dollar default swaps rose to 516–535bp on 11/26, the widest since October 2022 (REPORTED); S&P is reported to put its leverage above 30% against a 35% downgrade trigger. Arm then rebounded to $171.55 by the 11/27 half day, which on this desk's arithmetic takes SoftBank's own-basis leverage back to about 23.1–23.6%, under the 25% line it touched on 11/25. No SoftBank filing appeared. USD/JPY did not move: completed sessions 159.2–159.5, ranges under one yen, the risk-cross AUD/JPY carrying the selloff instead. No haven bid and no unwind signature, again.
+
+Rates moved instead. JGB yields fell sharply (10Y 2.925 → 2.704 from 11/17 to 11/26; 30Y back under 4.0) alongside US yields, while BOJ December pricing dipped to 71% (11/25) and recovered to 76% (11/27) after Tokyo's November core CPI rose to 2.9% on the end of energy subsidies (core-core eased to 2.5). The BOJ bought only on schedule (SAM-33 un-fired through 11/27).
+
+**Forward branch:** Governor Ueda speaks in Nagoya Mon 11/30 10:05 JST, the slot that preceded the December 2025 hike; MOF's monthly intervention total (10/29–11/26) lands the same day. Then the Tankan 12/14 and the decision 12/18. **Thesis consequence:** none. v1.7 retired-to-LOW, no successor, book FLAT. [Catch-up read](../../research/outputs/2026-11-29_catchup/CATCHUP_READ.md) · STATUS for levels.
+
 ## 2026-11-12 → 11-18 — ✅ RESOLVED: 160 touched twice, no close above; the summer operation was Japan's alone; the long end back above 4%
 
 USD/JPY touched 160 in two consecutive completed sessions (11/12 H 160.044, 11/13 H 160.188) and closed under it each time (159.858, 159.686), then held 159.5 through 11/17. The 11/12 touch met a one-minute −0.705 yen drop of unknown cause; the 11/13 pullback was gradual. Katayama's 11/13 warning ("one-sided, rapid moves", close coordination with the US Treasury) is on MOF's transcript; by 11/17 she said nothing on currencies. The New York Fed's Q3 report (11/12) settled a question open since August: the US leg of the 7/31 joint operation was ¥79.4B from the ESF against euros, and the Fed itself did not intervene. Japan's ¥15.4T was the operation. A repeat near 160 should be read as Japan-funded.
