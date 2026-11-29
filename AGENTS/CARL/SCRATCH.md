@@ -1,5 +1,5 @@
 # CARL SCRATCH
-**Last session:** 2026-11-29 01:27–01:45 ET (`date`); Claude Code, Opus 5.5 (claude-opus-5-5), session carl-2026-11-29-892a1de5, spawned by PROME prome-e3 for the dark-desk catch-up (Will 11/29 01:07 ET). Git tonight: commit by exact path, no pull, no push (PROME pushes after the wave).
+**Last session:** 2026-11-29 01:27–01:37 ET (`date`); Claude Code, Opus 5.5 (claude-opus-5-5), session carl-2026-11-29-892a1de5, spawned by PROME prome-e3 for the dark-desk catch-up (Will 11/29 01:07 ET). Git tonight: commit by exact path, no pull, no push (PROME pushes after the wave).
 **Type:** boot, inbox drain (5 → 0), V2 October broad tier at SEC, Black Friday leg, FR check, correction receipts, test_board_gap fix (D:L1294 b), closeout.
 
 **PRIORITY-1:** **Mon 11/30 to Tue 12/01: record the four EART October cells when filed (V2 October already decided NOT qualifying on the broad tier, 11/29); ABS rating actions at agency pages (11/30); Cyber Monday + NRF weekend (12/01); Section 301 China FR text (12/01); JOLTS 12/01; MEMORY dated review 12/01. Then Will's structural review agenda, ROADMAP thread 1.**
