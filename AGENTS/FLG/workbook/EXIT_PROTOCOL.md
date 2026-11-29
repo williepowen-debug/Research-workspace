@@ -24,7 +24,7 @@ Primary: 10-Q Q3-2026; full read `reports/2026-11-07_Q3-2026_10Q_LEG.md`. **No k
 | **K-1** | NAL rate 4.59% → 4.55% (leg 2 direction satisfied) | MF HFI $26,931M → $25,948M, −3.65% (leg 1 not satisfied) | **NOT FIRED, 0 of 2.** Instrument alive, both legs populated | FY2026 10-K ~2027-03-01; earliest possible fire needs two rising quarters, so the Q1-2027 10-Q at the soonest |
 | **K-2** | — | CRE numerator −3.61%, ratio 327.52% → 322.11% (11/01) | **RESOLVED, retained** | Q4 Call Report ~2027-02-14 |
 | **K-3** | Q3 cures $144M = 56.3% of outflow; whole-bank CO/provision 1.13×; ACL flat; formation $273M | H1 cures 1.6%; MF + CRE CO/provision 1.67×; MF + CRE reserve −$24M; specific reserve 5.5%; MF criticized +$483M | **UNSET, re-justified below** | FY2026 10-K ~2027-03-01 |
-| **K-4** | — | RGB 0.0% (Order #58), freeze effective 10/1/26 per the 10-Q | **NOT FIRED**, further from firing. Kenilworth unknown; a vacatur would not fire it, the leg needs ≥ 6.0% at two votes | 2027 RGB vote (T-06) |
+| **K-4** | — | RGB 0.0% (Order #58), freeze effective 10/1/26 per the 10-Q | **NOT FIRED**, further from firing. Kenilworth: freeze UPHELD 11/25, petition dismissed (KB-FLG-130, press; noted 11/29, no condition changed); a vacatur would not have fired it, the leg needs ≥ 6.0% at two votes | 2027 RGB vote (T-06) |
 | **Confirm leg** | Coverage 30.85% < 31.04% | — | ✅ **SATISFIED, FLG-02 HIT.** Thin: 0.19pp, and from the denominator. The registered 31.04% is now spent; any successor level is a rail change, not made here | FY2026 10-K ~2027-03-01, read and recorded against 31.04% |
 | **Formation confirm** | — | Q3 formation $273M, 9M $1,053M | Unchanged, grades H1-2027 ≥ $780M | Q2-2027 10-Q |
 
