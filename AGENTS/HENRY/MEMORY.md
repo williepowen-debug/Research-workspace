@@ -59,7 +59,7 @@
 - **Lesson (own):** a threshold row whose source is blocked froze for 3 weeks while a newer vendor read sat in the same file (line 42). When a named source is refused, write the vendor read into the row with its source named, the same session.
 - **Census Advance Economic Indicators** now in ECON_CALENDAR (next 12/28). FRED posts Thanksgiving cells equal to 11/25 for HY/CCC (holiday repeats, not sessions).
 - `corrections_boot_check.py --scope` refuses ';' in the text: use commas.
-- Inbox 14 → 0. Dashboard refresh still owed (rails + ~22 dated template lines).
+- Inbox 14 → 0, then WALTER SIG-W-20261129-001 arrived 13:39 ET uncommitted by WALTER: read, logged, COR-20261129-01 NO-OP; git mv it next session once WALTER commits. Dashboard refresh still owed (rails + ~22 dated template lines).
 
 ### NEXT SESSION
 
