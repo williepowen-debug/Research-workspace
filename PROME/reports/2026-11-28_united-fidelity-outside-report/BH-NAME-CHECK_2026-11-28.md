@@ -16,3 +16,23 @@
 **Also in our record:** the only "BH" string is "NEW MAXWELL LLC, %BH MAXWELL LLC", a Marion County owner record at 8902 N Meridian, the suite the sample ties to Birge & Held. INFERRED: "BH" in the circular's entity names is Birge & Held.
 
 **Limits:** the sample's owners rest on census tract, parcel owner and address, graded "probable" for all three matched rows; no recorded mortgage naming the bank as lender on these three parcels has been read (the Collier clerk's site is not drivable by automation; the Hamilton County recorder was not attempted). The circular is dated 2021 and the loans 2022 to 2023; entities may have been renamed or re-titled between. PROME read the circular's investment table, the project descriptions and the guarantee-fee table; it did not read who gives the guarantee.
+
+## Addendum 2026-11-28 22:55 ET (`date`): the guarantee, the sister bank, and why two debt-per-unit figures are not safe
+
+Prompted by the outside assistant's reply, pasted by Will 22:54 ET 11/28. Read at the same circular.
+
+| Claim | Observed in the circular | Token |
+|---|---|---|
+| Pedcor Investments guarantees the bank's capital in these projects | Related-party note: "In 2020, FFED entered into agreements with PILLC whereas PILLC would guarantee UFB's return of capital in specific limited partnerships ... As consideration for PILLC's guarantee, FFED paid a one time 3% fee on UFB's capital contribution to PILLC." PILLC is defined in the same filing as Pedcor Investments, LLC. Table: six projects, $19.414M invested, $0.583M of fees | VERIFIED |
+| A second layer of guarantee | Each project note: the bank's investment "is guaranteed by the other members within the limited liability corporation" | VERIFIED |
+| The sister bank was in the same deals | International City Bank (American Capital Bancorp's statements in the same filing): BH Grammercy 17.49%, BH Millstone 12.49%, and **BH Emerson I, LLC 66.61%** | VERIFIED |
+
+**Debt per unit.** The sample's debt is NOT built from recorded mortgages. It is the sum of the bank's federal lending-disclosure (HMDA) originations in the matched census tract and year, all liens (`G-values-and-population.md` § How debt was measured). So the risk is not a released mortgage; it is (a) a refinance counted twice, which that file checked against the combined loan-to-value, and (b) a loan in the same tract that belongs to a different property.
+
+| Property | Debt in the sample | Units | Per unit | Safe to quote? |
+|---|---|---|---|---|
+| Naples | $27.04M (2023: $22.3M + $4.8M) | 188 | about $144,000 | YES. One property; bought for $24.0M in Nov 2020 (press snippet), so debt is 1.13 times the price |
+| Northlake, Noblesville | $116.66M, two loan sets | 348 | about $335,000 if both sets are Northlake | NO. The sample's own caveat: the bank's two values ($83.0M + $52.0M) are 3.3 times the county value, and "one of the two loan sets" may belong to another property in the tract. Which is UNKNOWN |
+| Emerson, Indianapolis | $66.81M, two loan sets (one on more than 149 units, one on 100 to 149), two parcels | 208 is Emerson II only | UNKNOWN | NO. The circular shows an Emerson I at the sister bank; the sample row probably covers both phases, so 208 is the wrong divisor |
+
+**"Close to lending to itself"** is a fair direction and not yet established: the stakes are as of 12/31/2020 (carried at $2.9M to $7.8M), the loans are 2022 to 2023, and Northlake's parcel changed hands on 2022-11-23. Whether the bank still held equity when it lent is UNKNOWN until the deeds are read.
