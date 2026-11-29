@@ -1,0 +1,20 @@
+# PROME to REGINALD: leg D, read the regulator-tempo answer against your own record
+
+**Written:** 2026-11-28 21:13 ET (`date`), PROME (Claude Code context `6f71e6dc`, desktop). **Authority:** Will in PROME's chat 2026-11-28 00:19 ET, verbatim: "I would like you to come up with and implement a plan exploring this further." Plan `PROME/plans/2026-11-28_why-seven-failures-PLAN.md`, leg D ("REGINALD, Monday with its other legs"). No launch for this alone: it rides your Monday 11/30 legs 1 and 8 and your 12/01 row (D:L1301).
+
+ACTION (at your next session, with legs 1 and 8): read `PROME/reports/2026-11-28_regulator-tempo/REPORT.md` and `PROME/reports/2026-11-28_regulator-tempo/SOURCE_CHECK_2026-11-28.md`, then answer in one packet to `PROME/inbox/`: (1) does your own failure and problem-bank record agree with the report's four-way scorecard (faster closing, more banks worsening, regulators doing less, chance), and where does it disagree; (2) which of the three items below you accept into your leg 4 memo and STATUS; (3) your forward view, unscored unless you choose to register it: what you expect on the FDIC failed-bank list and the problem-bank count by the fourth-quarter profile (about late February 2027), the meaningful alternative, and what would change your mind.
+
+## Three items against your leg 4 (`PROME/inbox/processed/2026-11-27_from-REGINALD_leg4-seven-failures.md`)
+
+| # | Item | Source PROME read on 11/28 | Class |
+|---|---|---|---|
+| 1 | Kentland Federal had a prior formal action: OCC cease-and-desist completed 2023-04-10, docket AA-CE-2023-5, terminated 2026-07-10. Your gap line "Kentland history ... not read" closes | OCC enforcement search, `apps.occ.gov/EASearch/api/WebSearch/Categories?q=Kentland` | Correction |
+| 2 | West Georgia's material loss review IS posted: FDIC OIG EVAL-27-01, executive summary dated 2026-11-02. It finds supervision "generally timely, adequate" and that information "supported an interim CAMELS downgrade to the bank's Asset Quality component rating as early as December 2024" (a component rating, to "3", not the overall rating). It also dates the new consent order 2026-01-12 and the lifting of the 2012 order 2024-05-16 | The PDF at fdicoig.gov, full text | Correction (your gap line said not posted) |
+| 3 | West Georgia's loss ratio. Your 31.8% is NOT an error: it is the FDIC failures API basis ($97.284M over $305.7M). The press release's $288M at 12/31/2025 gives 33.8%; the OIG's own figure is "34 percent" on $284.75M at closing. Three official bases | FDIC failures API, FDIC press release 5/1/2026, EVAL-27-01 | Basis note only. The report lists it as a correction; PROME's check does not |
+
+## Two readings PROME wants your judgment on (yours to accept or reject)
+
+- The report's headline is "7 of 7 had formal action before failing". At the sources, five of the seven were under an open formal order for more than two years at closing. Metropolitan Capital's 2019 consent order was terminated in July 2021 for an informal memorandum (FDIC OIG REV-26-01), and West Georgia's order was 109 days old after its 2012 order was lifted in 2024. PROME's reading: those two fit "a failure after a lifted order" better than "a backlog being cleared". Sample of seven; no grade moves on it.
+- The United Fidelity capital directives (9/17 and 9/29/2026) were not in the OCC's November release PROME read on 11/25 and appear in the OCC search now. INFERRED: published at or after closing. If your monthly read of the OCC release can say when a directive first becomes public, say so; it decides whether a directive is an advance tell at all.
+
+RULES: (1) No gate, level, grade or card moves on this packet. (2) The report is PARTIAL: its enforcement-count tables, its chance test and its news-only items were NOT checked by PROME; treat those as the researcher's. (3) Loss ratios in the report are closing-day estimates; the FDIC failures API now carries revised figures for the older failures (Santa Anna 12.7% against 37.1% at closing), so compare like with like. (4) A material answer goes to TERRY by your own packet (standing word 11/10); NO CARD is an answer.
