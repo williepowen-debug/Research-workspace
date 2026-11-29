@@ -6,12 +6,12 @@ Question, options, context and conditions are decision terms. Queue Notes are op
 {
   "schema_version": "decisions-options/3",
   "wq_id": "761",
-  "queue_terms_sha256": "e012f235b658d3e7e2393712793ff8a7d63834e3377f3eba775c8c4a49957a86",
+  "queue_terms_sha256": "fd94dfbb162b7fc7a5893d3a9b41e9e1c9fdf516cd06d2544f09cde181f95a45",
   "choices": [
     {
       "id": "A",
       "label": "Version A for both rows",
-      "meaning": "Foreign-demand row: 4 needs foreign buyers below their 12-auction low AND dealers above their 12-auction high at the same auction. High-yield row: 4 on the spread above 350 bp alone; 5 needs a shown issuance freeze.",
+      "meaning": "Foreign-demand row: 4 needs foreign buyers below their 12-auction low AND dealers above their 12-auction high at the same auction, or the official-holdings leg in the conditions. High-yield row: 4 on the spread above 350 bp alone; 5 needs a shown issuance freeze.",
       "consequence": "Both scores stay where you approved them on 11/25 (3 and 4). BOND rewrites the two cells in one edit."
     },
     {
@@ -38,6 +38,7 @@ Question, options, context and conditions are decision terms. Queue Notes are op
   "conditions": [
     "$0. No trade. Nothing is in force until your word.",
     "The step-down clause is a new consequence and needs your own words, for example: 761 A, with the step-down. PROME recommends adding it.",
+    "Under every option the foreign-demand row also scores 4 when foreign official holdings of Treasuries fall three monthly prints in a row. Today's row already has this leg and both of BOND's versions keep it.",
     "The issuance-freeze leg is UNKNOWN before September 2026, because BOND's issuance log starts then; pulled deals cannot be counted from free sources.",
     "The back-score is not the recorded history: the foreign-demand row sat at 2 from 8/18 to 11/25, a missed update.",
     "PROME did not recompute BOND's back-scores.",
