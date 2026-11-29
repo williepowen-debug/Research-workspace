@@ -23,6 +23,8 @@
 
 - [2026-10-12 ~10:55 ET] **Native Codex CLI queue is supported on this desktop:** `codex queue --thread <UUID> --message <TEXT>` verified by help and successful receipt to PROME's requested thread. Model-exposed tools alone missed this route. Sandbox call failed read-only app-server startup; approved escalation succeeded, no config override. Queue acknowledgment proves notification acceptance only; exact message ID/receipt → `outbox/2026-10-12_to-PROME_desktop-coordination-queue-receipt.md`.
 
+- [2026-11-29] **Short interest from FINRA's own API:** POST `https://api.finra.org/data/group/otcMarket/name/consolidatedShortInterest` with JSON `{"limit":5,"compareFilters":[{"compareType":"EQUAL","fieldName":"symbolCode","fieldValue":"OZK"},{"compareType":"EQUAL","fieldName":"settlementDate","fieldValue":"YYYY-MM-DD"}]}`, client name `research-bot/1.0`: HTTP 200; a date with no settlement returns 204; sorting without the settlementDate EQUAL filter returns 400. Returns the same figures the Nasdaq route did (10/30 control matched KB-278).
+
 **Sources & access (OZK files with the FDIC, not the SEC)**
 - [2026-07-04 · consolidated 2026-09-24] **OZK files 10-K / 10-Q / 8-K AND Section 16 insider forms with the FDIC (cert #110), not the SEC.** Mechanism: a bank registered under Exchange Act §12(i) files with its primary federal banking regulator; the holding company was dissolved in 2017. **There is no *SEC* 10-Q — there IS an FDIC 10-Q** (`raw/Q1_2026_10Q.pdf` cover: "FEDERAL DEPOSIT INSURANCE CORPORATION · FORM 10-Q · FDIC Certificate No. 110"). SEC CIK 0001569650 is OZK's 13F/13G investment-manager arm; CIK 0001038205 (Bank of the Ozarks Inc) has nothing after 2017. **An empty EDGAR CIK is the EXPECTED observation, not evidence of absence** — the 8/23 note that dropped "SEC" closed this desk's best primary for 5 days (→ `LESSONS.md` §"Compressing a Finding Drops Its Qualifier", KB-OZK-228).
 - [2026-10-02] **FDIC FLNG does NOT carry OZK's press releases.** OZK's 9/30 Q3-date release and 10/1 dividend release were both absent from `/api/instflng/cert/110` at 10/2 08:31 ET (newest id still 11981). A quiet FLNG answers only "was an 8-K/10-Q filed?" — never "was anything announced?" For dates/dividends/notices also search GlobeNewswire (ir.ozk.com 403s scripts; WebFetch times out; syndications such as manilatimes.net render). On 10/1 this desk wrote "Q3 date not announced — FLNG quiet" a day after it was announced.
@@ -67,20 +69,21 @@
 
 **CHANGES SINCE:**
 
-### LAST SESSION (2026-11-27 22:54 → 11-28 20:4x ET — OZK, Opus 5.5, Will's own OZK window (direct launch); session id not exposed; no pull needed: origin had nothing new at boot or close)
-- **Boot clean:** price $49.37 (asof 11/27, the last session; nothing traded since), FLNG quiet (185, none after 12040), corrections rc 0, INDEX/THESIS/KB in step.
-- **WQ-759 A legs 5 + 6** (United Fidelity failure; prome-80 cross-session request, verified at WILL_QUEUE row 759 + `PROME/plans/2026-11-27_bank-failure-investigation-PLAN.md`): Pedcor / Birge & Held NOT FOUND; like-kind: affordable loans $303M, LIHTC $589.7M + $245.1M unfunded; no sub-debt repricing evidence; the 1/1/27 call stays a capital choice. → `research/threads/2026-11-27_UFB_LEGS_5_6.md`, packet `PROME/inbox/2026-11-27_from-OZK_ufb-legs-5-6.md` (pushed 09b1277410, SendMessage to prome-80 delivered, read not confirmed). KB-OZK-279 (FAILURE_COMP), REGINALD_CHANNEL top entry, STATUS row. No TERRY packet (negative facts; TERRY holds NO CARD).
-- WALTER 020 + 022 (UFB) content used, cards NOT drained (still in `inbox/WALTER/`). Prior session (11/27 17:59 ET catch-up drain: WQ-735 client name, EFR, sub-notes sweep) → git history of this file.
-- Finding: Q3 MC Fig 16 / Fig 18 values extract with pdfminer `extract_pages` by matching `$` labels to MSA labels on the same y (±4); Fig 14's product-type labels do not extract.
+### LAST SESSION (2026-11-29 14:08 → 14:2x ET — OZK, Opus 5.5, PROME-spawned fix-now session (brief `PROME/reports/2026-11-29_fix-now-waves/BRIEF.md`, Will 13:29 ET "go"); no pull, no push by PROME's instruction)
+- Reader-sweep list (7 rows) worked → memo `PROME/inbox/2026-11-29_from-OZK_fix-now.md`. Nothing graded; no level, band, weight or conviction moved.
+- Position tables in `POSITIONS.md` (§LIVE) and `TRADE.md` (§Now) bannered FROZEN 2026-11-29; rows left as history; no outcome inferred for the Nov-20 $40P.
+- KB status pass: 21 rows SUPERSEDED with pointers (SI chain 160→280, sub notes 213/234→260, RaDD 028/243→245-246, wholesale 044/054→274, Q2 roster 231/233→270, pre-print 249/258/259/261/262, insider 040/142/200→281). Added KB-280 (FINRA SI 11/13) and KB-281 (EFR 11/29). 146 ACTIVE rows remain past Stale_By, mostly Q4-25/Q1-26 dated context.
+- Inbox drained 5 → 0: WALTER 020, 022, 002 (board_log rows), PROME 11/28 outside-report packet (OZK row agrees with this desk), PROME reader-sweep packet. COR-20261129-02 receipted NO-OP.
+- Cross-feed line refreshed (KRE $70.35, 10Y 4.94, 30Y 5.32 [11/27]); REGINALD_CHANNEL top entry (FINRA endpoint note).
 
 ### NEXT SESSION — existing obligations
 1. Sub-notes call-notice window to 12/22: `flng_watch.py` at every boot, press check mid-Dec (a holder notice need not be public). Before it, read OZK sub-notes TRACE prints and any December small-bank sub-debt deal (leg 5 tells; thread §Leg 5).
 2. **Mon 11/30:** OZK vs KRE on the first session after the UFB failure (REGINALD owns leg 8; this desk reads the single name only).
 3. **Boston land $105.9M matures Dec 2026:** payoff, extension or title. Watch the special-mention condo credit.
 4. **Q4 print ~1/19/27:** OZK-02/03/04/11/12, invalidation 7, OZK-09 (expect STUCK). Read Q4 RESG repayments as the hike test (KB-277). Refresh OZK-04 roster first (R6). Also check the affordable-housing line and LIHTC note for any impairment (KB-279).
-5. Short interest: unavailable under the honest name (Nasdaq API, 11/27) until Will rules on PROME's 12/07 list; then read the 11/13 and 11/26 settlements.
+5. Short interest: read the end-November settlement (publishes ~12/9) at FINRA's own API (KB-280 recipe; Findings 11/29).
 6. Optional, primary-first: OZKAP Series A first call date at the prospectus (no redemption notice found; 11/16 dividend scheduled).
-7. Inbox session (when spawned for it): drain WALTER 020 + 022 — content already integrated in KB-279.
-8. Owed, not urgent: KB_INDEX group counts for rows 275–278 · INSIDERS body rebuild · reserve-build re-derivation (R1) · G4 PREDICTIONS_ARCHIVE seed · BROCK to learn of invalidation 8 (flagged to PROME) · optional sweep remediation (`reports/2026-11-02_data_staleness_sweep.md`).
+7. KB: 146 ACTIVE rows past Stale_By remain (11/29 pass marked only clearly superseded rows); KB_INDEX group row-lists lag for rows 264–279.
+8. Owed, not urgent: INSIDERS body rebuild · reserve-build re-derivation (R1) · G4 PREDICTIONS_ARCHIVE seed · BROCK to learn of invalidation 8 (flagged to PROME) · optional sweep remediation (`reports/2026-11-02_data_staleness_sweep.md`).
 
 ⛔ D1/OZK-salvage remains RULED-CLOSED. TERRY builds any existing authorized card; Will owns orders. No expiry nagging (Will 10/20). Prediction OPEN is not holding/rolling advice.

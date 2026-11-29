@@ -15,6 +15,8 @@ Only OZK positions. **Position truth is off-repo (Will/broker direct); `FORGE/ST
 
 ## LIVE — observed in the 2026-10-07 Fidelity capture (holdings only)
 
+> FROZEN 2026-11-29 — not maintained; the position record is FORGE/STATUS.md (position truth is Will's broker). Do not cite these rows as current.
+
 | Line | Qty | Broker basis | Last / value (capture) | Open G/L | Acquired | Management |
 |---|---|---|---|---|---|---|
 | **OZK $40P Nov-20-2026** (Fidelity Traditional IRA, continuity with *****1326 INFERRED) | **4** | **$322.66** | $0.65 / $260 | −$62.66 | **UNKNOWN** — date and price not in a holdings view; "NEW" means new vs the 10/1 mirror, not a verified fill date | **No card** (TERRY `NOTE-OZK40P-NOV20`, "no card unless Will asks"); C5 sell-or-roll card owed by **Wed 11/18** (TERRY) |

@@ -6,6 +6,8 @@
 
 ## Now (2026-10-22)
 
+> FROZEN 2026-11-29 — not maintained; the position record is FORGE/STATUS.md (position truth is Will's broker). Do not cite these rows as current.
+
 | Item | State |
 |---|---|
 | Book | Nov-20 $40P ×4, mark $0.05 / value $20 at 10/22 11:01 ET (FORGE reconcile). Will approved a sell 10/14 (WQ-428); not evidenced in the 10/22 capture. **Will manages his own expiries — this desk sends no expiry or sell reminders** (USER.md 10/20). Detail → `POSITIONS.md` |
