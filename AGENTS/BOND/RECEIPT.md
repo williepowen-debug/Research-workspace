@@ -1,17 +1,11 @@
-# BOND receipt — 2026-11-29 01:3x ET, PROME prome-e3 dark-desk catch-up (session bond-2026-11-29-892a1de5)
+# BOND receipt — 2026-11-29 13:5x ET, PROME prome-9b fix-now wave (Will 13:29 ET)
 
-Task: one bounded catch-up session on Will's word of 2026-11-29 01:07 ET (common brief `PROME/reports/2026-11-29_dark-desk-catchup/BRIEF.md`): boot, drain the whole inbox, refresh current state, look ahead to about 12/07 (DOCKET L1285, 12/3 wake), reconcile and close; do not pull, do not push. Runtime Claude Code, model `claude-opus-5-5`, Linux/WSL desktop. Tools: bash, `.venv` python, repo scripts, SendMessage (deferred). Failed to connect: Definite, mtnewswire (not needed). No site refused access (TreasuryDirect FRN list timed out once; cached list used, as the grader allows).
+Task: one bounded fix-now session (common brief `PROME/reports/2026-11-29_fix-now-waves/BRIEF.md`; launch message from PROME): encode WQ-761 A, reconcile the 12/9 curve-shape lines, work the reader's list, drain the whole inbox; do not pull, do not push. Runtime Claude Code, model `claude-opus-5-5`, Linux/WSL desktop, spawned by PROME as a team agent. Tools: bash, `.venv` python, repo scripts, SendMessage (deferred). MCP servers that failed to connect: Indeed, Definite, mtnewswire (none needed). Site refused or timed out: home.treasury.gov par/real CSV timed out under plain curl (no identity change tried); the 11/29 01:2x ET primary file read by BOND was used (no newer session exists: markets closed since the 11/27 half day).
 
 | File | Action | Why | Workbook rows | STATUS change | Outbox |
 |---|---|---|---|---|---|
-| inbox/2026-11-25_from-PROME_WQ-750-RULED-A.md | INTEGRATE | Scores stand (no change); row rewrites drafted early | VX-13, VX-02 Current_State | Composite line cites WQ-750 A and the drafts | PROME/inbox/2026-11-29_from-BOND_wq750-row-rewrite-drafts.md |
-| WALTER/SIG-W-20261125-032 | LOG_ONLY | Ofgem cap, UK CPI | KB-BND-607 | none | — |
-| WALTER/SIG-W-20261125-033 | LOG_ONLY | Owner digest; BOND line matches BOND | — | none | — |
-| WALTER/SIG-W-20261126-005 | LOG_ONLY | ECB accounts item | KB-BND-607 | none | — |
-| WALTER/SIG-W-20261126-007 | LOG_ONLY | Tokyo CPI (SAM) | KB-BND-607 | none | — |
-| WALTER/SIG-W-20261127-001 | INTEGRATE (correction) | SoftBank deal is September | KB-BND-582 note; COR-20261127-01 APPLIED | none | — |
-| WALTER/SIG-W-20261127-018 | LOG_ONLY (correction) | France verdict withdrawn; S&P outlook | KB-BND-607; COR-20261127-05 NO-OP | none | — |
-| WALTER/SIG-W-20261127-019 | LOG_ONLY | '5.29%' long-end title checked | KB-BND-602 | none | — |
-| (refresh) | INTEGRATE | Treasury, ICE, FR2004, Fed path, HY primary, December bars | KB-BND-602 to 606; VX-04 | STATUS rewritten | AGENTS/TERRY/inbox/2026-11-29_from-BOND_catch-up-rates-credit-dealers-no-card.md |
+| inbox/2026-11-29_from-PROME_WQ-761-RULED-A.md | INTEGRATE (ruling encoded) | Will 11/29 11:54 ET, version A for both rows with the step-down | VX-BND-13, VX-BND-02 thresholds rewritten, scores unchanged (3, 4); 12/9 docket row reconciled | Composite paragraph, matrix rows 2 and 4 | none |
+| inbox/2026-11-29_from-PROME_reader-sweep-unfinished-and-old-data.md | INTEGRATE (6 rows worked) | Reader's leads, each checked at BOND's own file | VX-03, 05, 06, 07, 11, 12, 14, 15, 17, 19 refreshed; FL-BND-11; KB-BND-608 to 610; AUCTION_HEALTH current-state line | Dashboard Bund row, WQ400 gate row, CCC note | none |
+| WALTER/SIG-W-20261129-001 | INTEGRATE (correction) | France not in technical recession (INSEE) | KB-BND-607 item (2) replaced; COR-20261129-01 APPLIED | none | — |
 
-Inbox census: before 1 top-level + 7 WALTER; after 0 + 0.
+Inbox census: before 2 top-level + 1 WALTER; after 0 + 0.

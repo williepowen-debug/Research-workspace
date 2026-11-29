@@ -1,0 +1,21 @@
+=== BOND CDX-basis PROXY (free) — HYG/IEF credit-excess ===
+            HYG/IEF  HYG/IEF_z20  LQD/IEF  LQD/IEF_z20
+Date                                                  
+2026-11-13   0.8545       1.6336   1.1418       0.3642
+2026-11-16   0.8503       0.7152   1.1392      -0.4930
+2026-11-17   0.8476       0.1336   1.1364      -1.2937
+2026-11-18   0.8454      -0.3054   1.1376      -0.7912
+2026-11-19   0.8427      -0.9146   1.1350      -1.4854
+2026-11-20   0.8328      -2.4817   1.1314      -2.1617
+2026-11-23   0.8350      -1.7901   1.1341      -1.2575
+2026-11-24   0.8340      -1.6989   1.1326      -1.5037
+2026-11-25   0.8312      -1.8619   1.1328      -1.3327
+2026-11-27   0.8358      -1.0574   1.1346      -0.7544
+
+HYG/IEF now 0.8358 | 3mo range 0.8312-0.8660 | 8th pctile of 3mo
+20d chg: -1.52% | z20 -1.06
+
+READ: duration-mismatched cash ETF ratio; levels alone cannot establish credit calm.
+      Low ratio z20 with tight cash OAS is a proxy divergence candidate; check duration and persistence.
+Cross-check vs cash: python3 FORGE/tools/market-data/fetch.py fred BAMLH0A0HYM2 --periods 5
+HYG skew-direction leg RETIRED 2026-08-23 (VX-BND-06); true CDX remains unobserved.

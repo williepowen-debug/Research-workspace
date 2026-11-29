@@ -21,3 +21,4 @@ receipt_date	correction_id	action	note
 2026-11-25T18:21Z	COR-20261125-15	NO-OP	scope=China Section 301 chip and server duty: ZHAO and VULCAN figures, no BOND row cites cards 20261125-006 or -014; 
 2026-11-29T06:26Z	COR-20261127-01	APPLIED	artifact=AGENTS/BOND/workbook/KB.tsv#KB-BND-582; validation_ref=AGENTS/BOND/workbook/KB.tsv#KB-BND-346; 
 2026-11-29T06:27Z	COR-20261127-05	NO-OP	scope=France Q3 recession verdict of card 20261127-007 item 5 is a HANS subject and no BOND row cites card 20261127-007, the S and P outlook item is logged sub-threshold at KB-BND-607 from the correction card itself; 
+2026-11-29T18:51Z	COR-20261129-01	APPLIED	artifact=AGENTS/BOND/workbook/KB.tsv#KB-BND-607; validation_ref=NONE; 

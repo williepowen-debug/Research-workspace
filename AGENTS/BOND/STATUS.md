@@ -1,8 +1,8 @@
 # BOND — Status
 
-**Agent:** BOND · **Domain:** US bond-market structure. **Last session update:** 2026-11-29 01:3x ET, PROME prome-e3 dark-desk catch-up (session `bond-2026-11-29-892a1de5`), Claude Code `claude-opus-5-5`, desktop. **Catch-up after 3.5 dark days: HY 377 [11/25], a new 2026 high, five sessions above 350; Treasury yields +8–9bp on the 11/27 half day; FR2004 as-of 11/18 long end −$10.5B; WQ-291 PRE cell pinned ($45.931B, MET bar $54.531B); 3Y 12/7 bars frozen; WQ-750 row drafts to PROME. No score moved (composite 18/35); inbox drained (7 WALTER cards, 1 packet).** Prior STATUS verbatim → `archive/2026-11-29_STATUS_pre-rewrite_11-25-version.md`. **Last real data refresh: 2026-11-29.**
+**Agent:** BOND · **Domain:** US bond-market structure. **Last session update:** 2026-11-29 13:5x ET, PROME prome-9b fix-now wave (Will 13:29 ET), Claude Code `claude-opus-5-5`, desktop: **WQ-761 A encoded** in `workbook/VX.tsv` (VX-BND-13 and VX-BND-02 rewritten to version A with the step-down; scores unchanged 3 and 4) · VX rows refreshed to dated readings · Bund read (WQ400 0 of 36) · FRBNY Q3 FX row disposed · 12/9 curve-shape line reconciled (none registered) · France correction applied. No score moved. Prior session: 2026-11-29 01:3x ET, PROME prome-e3 dark-desk catch-up (session `bond-2026-11-29-892a1de5`). **Catch-up after 3.5 dark days: HY 377 [11/25], a new 2026 high, five sessions above 350; Treasury yields +8–9bp on the 11/27 half day; FR2004 as-of 11/18 long end −$10.5B; WQ-291 PRE cell pinned ($45.931B, MET bar $54.531B); 3Y 12/7 bars frozen; WQ-750 row drafts to PROME. No score moved (composite 18/35); inbox drained (7 WALTER cards, 1 packet).** Prior STATUS verbatim → `archive/2026-11-29_STATUS_pre-rewrite_11-25-version.md`. **Last real data refresh: 2026-11-29.**
 
-Frontiers: Treasury nominal/real **11/27** (half-day session, read 01:2x ET 11/29, KB-BND-602) · 5Y5Y and 10Y breakeven **11/27** · ICE credit via FRED **11/25** (the 11/26 cell is a Thanksgiving carry, KB-BND-603) · TreasuryDirect auctions through **11/25** (7Y) · buyback op **11/17** · PMMS **11/25** · SOFR **11/24** (not re-read 11/29) · ACM **11/25** · KW **11/20** · FR2004 as-of **11/18** (KB-BND-604) · FHLB CFR **9/30/2026** · ECB AAA 10Y **11/24** (not re-read). Evidence: `analysis/2026-11-29_catchup/`; `analysis/2026-11-25_month-end/`.
+Frontiers: Treasury nominal/real **11/27** (half-day session, read 01:2x ET 11/29, KB-BND-602) · 5Y5Y and 10Y breakeven **11/27** · ICE credit via FRED **11/25** (the 11/26 cell is a Thanksgiving carry, KB-BND-603) · TreasuryDirect auctions through **11/25** (7Y) · buyback op **11/17** · PMMS **11/25** · SOFR **11/24** (not re-read 11/29) · ACM **11/25** · KW **11/20** · FR2004 as-of **11/18** (KB-BND-604) · FHLB CFR **9/30/2026** · ECB AAA 10Y **11/24** (not re-read) · Bund 10Y **11/27** (Bundesbank, read 11/29 13:5x ET, KB-BND-609). Evidence: `analysis/2026-11-29_catchup/`; `analysis/2026-11-25_month-end/`.
 
 ## Current judgment
 
@@ -30,7 +30,7 @@ C-36 TWO-PART unchanged; THESIS v1.2.13. **Position FLAT since 10/30** (FORGE 10
 | 5Y5Y forward / 10Y breakeven | 2.14 / 2.15% [11/27] | [CONF MIRROR FRED T5YIFR/T10YIE]; 36bp below 2.50 |
 | ACM 10Y TP / KW 10Y TP | 0.6110% [11/25], −8.1bp over 5 obs / 0.8888% [11/20] | [EST PRIMARY NY Fed / MIRROR FRED]; different models |
 | Fed path | 12/9 +24.7bp in-month, about 99% of +25bp (EFFR 3.88 [11/25]); strip peak 4.595 Aug-2027 (+71.5bp) | [EST CBOT vendor bars of 11/27, not settlement]; December odds are ORACLE's (WQ-671) |
-| HY/CCC/IG OAS | 377 / 1417 / 99bp [11/25]; 372 / 1405 / 98 [11/24]; 363 [11/23]; 376 [11/20]; 352 [11/19] | [CONF MIRROR-WALLED ICE via FRED, read 01:2x ET 11/29]; 11/26 cell = holiday carry |
+| HY/CCC/IG OAS | 377 / 1417 / 99bp [11/25] (CCC 1417 = high of FRED's window from 2023-11-28, KB-BND-610); 372 / 1405 / 98 [11/24]; 363 [11/23]; 376 [11/20]; 352 [11/19] | [CONF MIRROR-WALLED ICE via FRED, read 01:2x ET 11/29]; 11/26 cell = holiday carry |
 | HY vs 350 | above five market sessions (11/19–11/25); 2026 high 377 [11/25] | [EST] |
 | HY primary | week to 11/20 more than $7B; November more than $19B through 11/19; no deals 11/12; no pulled deal named | [EST CAM/Bloomberg repost]; GAP, not zero |
 | VIX | 28.29 [11/25]; vendor 23.81 [11/27] | [EST FRED VIXCLS / vendor]; VIOLET owns the close |
@@ -42,6 +42,7 @@ C-36 TWO-PART unchanged; THESIS v1.2.13. **Position FLAT since 10/30** (FORGE 10
 | Buyback 11/17 20–30Y | offered $4.548B / accepted $1.183B of $6B cap | [CONF PRIMARY FiscalData] |
 | FHLB system | collateralization 3.6, advances $798.4B [9/30/2026] | [CONF PRIMARY CFR Q3] |
 | ECB AAA 10Y | 3.312% [11/24], −11.2bp since 11/17 | [CONF PRIMARY ECB via dm_cross_section]; not re-read |
+| Bund 10Y (fitted) | 3.36% [11/27]; 3.29 [11/6]; high 3.45 [11/16, 11/19] | [CONF PRIMARY Bundesbank BBSIS daily, read 11/29 13:5x ET, KB-BND-609] |
 
 ## Auction grades since 10/20
 
@@ -75,7 +76,7 @@ No tail is computed: Treasury publishes no when-issued yield. **December refundi
 | Credit-equity upgrade (band ≥2 sessions, VIX <20) | NOT MET: VIX 28.29 [11/25], vendor 23.81 [11/27] |
 | CCC escalation | 1417 [11/25] >1200; score 4 held |
 | 30Y ≥5.00 | 116 of 227 2026 sessions, run 100 [Treasury file through 11/27]; 10Y last ≥5.00 on 11/19 |
-| WQ400 Bund disorderly | Not advanced (Bund not read; ECB AAA 10Y fell 11.2bp 11/17–11/24) |
+| WQ400 Bund disorderly | NOT MET: Bund 3.36 [11/27] above 3.25, but the 5-session rise above 17.0bp STRICT at 0 of 36 prospective windows 10/9–11/27 (max +14.0bp, 11/13; KB-BND-609) |
 | F2 buyback carrier | Eight of eight OFF-THE-RUN through 11/17; next 10–20Y op 12/2, 20–30Y 12/8 |
 | F1 / F3 | NOT FIRED at the 11/4 QRA; next read 2/3/2027 |
 
@@ -84,18 +85,18 @@ No tail is computed: Treasury publishes no when-issued yield. **December refundi
 | # | Target /vector | Score | Status | Key evidence | Upgrade condition |
 |---|---|---:|---|---|---|
 | 1 | Long end / duration VX-BND-05 / VX-BND-12 / VX-BND-14 | 5 | 🔴🔴 | 30Y 5.33 [11/27], run 100; real 10Y 2.79; ACM 0.6110 [11/25] | Existing top score |
-| 2 | Treasury auction health VX-BND-01 / VX-BND-08 / VX-BND-13 | 3 | 🟠 | 2Y and 5Y registered I′ fires, 7Y clean; counter 1; VX-BND-13 3 | A registered composition fire resets the counter; second composition failure with a confirmed mechanism leg |
+| 2 | Treasury auction health VX-BND-01 / VX-BND-08 / VX-BND-13 | 3 | 🟠 | 2Y and 5Y registered I′ fires, 7Y clean; counter 1; VX-BND-13 3 (steps down to 2 about 12/24 with no new below-MIN registered print, WQ-761 A) | A registered composition fire resets the counter; second composition failure with a confirmed mechanism leg |
 | 3 | Dealer absorption VX-BND-04 / VX-BND-16 | 2 | 🟡 | As-of 11/18 $139.9B, −10.5 | Two consecutive builds again; red = fresh long-end record + composition failure |
-| 4 | HY function VX-BND-02 / VX-BND-11 | 4 | 🔴 | HY 377 [11/25], above 350 since 11/19; CCC 1417; primary open | Verified pulled-deal cluster with HY >350 |
+| 4 | HY function VX-BND-02 / VX-BND-11 | 4 | 🔴 | HY 377 [11/25], above 350 since 11/19; CCC 1417; primary open | 5 = HY >350 AND a shown freeze: a pulled-deal cluster under the 9/28 definition, or HY weekly issuance under $3B for 2 consecutive weeks (VX-BND-02 rule, WQ-761 A) |
 | 5 | IG function VX-BND-03 / VX-BND-10 | 1 | ⚪ | IG 99 | IG 120 / failed syndication |
 | 6 | CDX/cash VX-BND-06 | 1 | ⚪ | Proxy not re-read; true CDX unobserved | Confirmed fast-layer lead |
 | 7 | Credit-equity VX-BND-07 | 2 | 🟡 | HY above 350 with VIX 28.29 [11/25] | Band held ≥2 sessions with VIX <20 at VIOLET's close |
 
-**Composite 18/35 = 5+3+2+4+1+1+2** (unchanged since 11/25; WQ-750 A, Will 11/25: VX-BND-13 = 3 and VX-BND-02 = 4 stand): one 5, one 4, one 3, two 2, two 1. **Clean-auction counter = 1** (WQ-536 A). Outside composite: VX-BND-13=3, VX-BND-15=2, VX-BND-16=4, VX-BND-17=1, VX-BND-18=2, VX-BND-19=3, VX-BND-20=2. **WQ-750 rewrite drafts** (one rule each for VX-BND-13 and VX-BND-02, with 12-month back-scores) are in `PROME/inbox/2026-11-29_from-BOND_wq750-row-rewrite-drafts.md`. They are not in force until Will's word.
+**Composite 18/35 = 5+3+2+4+1+1+2** (unchanged since 11/25; WQ-750 A, Will 11/25: VX-BND-13 = 3 and VX-BND-02 = 4 stand): one 5, one 4, one 3, two 2, two 1. **Clean-auction counter = 1** (WQ-536 A). Outside composite: VX-BND-13=3, VX-BND-15=2, VX-BND-16=4, VX-BND-17=1, VX-BND-18=2, VX-BND-19=3, VX-BND-20=2. **WQ-761 A (Will 2026-11-29 11:54 ET, verbatim "go with your recs"; record `PROME/proposals/2026-11-29_wq760-761-762-RULED.md`) ENCODED 11/29** in `workbook/VX.tsv`: VX-BND-13 = one rule (3 = indirect below the tenor's trailing-12 MIN at a registered nominal auction inside 30 days; 4 = that plus dealer above its MAX at the same auction, or TIC foreign-official down 3 months; steps down one level when the 30-day window is empty); VX-BND-02 = 4 on HY above 350 at an ICE session close, 5 needs a shown freeze. Both scores unchanged.
 
 ## Exit / falsification
 
-WQ157/WQ291 recommendation MET and executed: the sleeve is flat (TBT sold 10/30). 5Y WQ-291 window graded about 12/3 (bar above); funding window UNGRADED. Thesis falsifier 10Y<4.15 AND 30Y<5.00 for 3 sessions plus a clean refunding: not met (4.94 / 5.33 [11/27]). Position construction is TERRY's. **OPEN predictions: 3** (BND-35 to 37, none DUE; earliest 12/17). BND-34 TRUE 11/19. VX-BND-09 auction tails remain retired.
+WQ157/WQ291 recommendation MET and executed: the sleeve is flat (TBT sold 10/30). 5Y WQ-291 window graded about 12/3 (bar above); funding window UNGRADED. Thesis falsifier 10Y<4.15 AND 30Y<5.00 for 3 sessions plus a clean refunding: not met (4.94 / 5.33 [11/27]). Position construction is TERRY's. **OPEN predictions: 3** (BND-35 to 37, none DUE; earliest 12/17). No 12/9 FOMC curve-shape prediction registered, by decision 11/29 (reason on the 12/9 docket row). BND-34 TRUE 11/19. VX-BND-09 auction tails remain retired.
 
 ## Immediate Catalysts (same event set as docket/CATALYSTS.tsv)
 
@@ -103,7 +104,8 @@ WQ157/WQ291 recommendation MET and executed: the sleeve is flat (TBT sold 10/30)
 |---|---|
 | 12/1 | US sovereign CDS re-test row (re-test only if a primary series appears) |
 | 12/2 | 10–20Y buyback op (F2 read, carried to the 12/3 session) |
-| 12/3 | 🔴 BOND wake after 16:15 ET: WQ-291 grade on FR2004 as-of 11/25 (`wq291_5y_1124_grade.py 45.931`) · freeze 10Y-R 12/8 and 30Y-R 12/10 bars after the announcement (3Y already frozen) · F2 read of 12/2 · 12/9 curve-shape row with a base rate · VX-BND-20 review · PMMS (BND-37) |
+| 12/3 | 🔴 BOND wake after 16:15 ET: WQ-291 grade on FR2004 as-of 11/25 (`wq291_5y_1124_grade.py 45.931`) · freeze 10Y-R 12/8 and 30Y-R 12/10 bars after the announcement (3Y already frozen) · F2 read of 12/2 · VX-BND-20 review · PMMS (BND-37) |
+| 12/5 | BOND tool repair: `closeout_run.py` self-scan of its own transcripts, and HEAD in the freeze digest (C12 FAILED 11/29; committed on PROME's option A) |
 | 12/7, 12/8, 12/10 | 3Y `91282CSB8` · 10Y-R `91282CRX1` · 30Y-R `912810UY2` (then 20Y-R 12/22, 5Y TIPS-R and FRN-R 12/23, 2Y and 5Y 12/28, 7Y 12/29) |
 | 12/8, 12/9 | 20–30Y buyback op · December FOMC + SEP |
 | 12/17 | BND-36 resolves on FR2004 as-of 12/9 · ECB decision · BoJ 12/17–12/18 |
@@ -116,4 +118,4 @@ Docket check 11/29: three December coupons docketed by CUSIP, verified through 1
 
 ## BOTTOM LINE
 
-Junk-bond spreads kept widening while BOND was dark, to 3.77 points on 11/25, the widest this year. Companies are still selling new junk bonds, though: more than $7 billion in the week to 11/20, so this is lenders demanding more pay, not a market that has shut. Treasury yields gave back part of their two-week fall in Friday's half-day session (10-year 4.94%), alongside a firmer bet on a December rate hike and calmer stocks. That looks like the hike path, not a buyers' strike. Dealers cut their holdings of longer Treasuries by $10.5 billion in the week the November auctions settled, calmly. BOND holds no position. The next decisive reads are the 12/3 dealer print, where BOND expects the 5-year kill test not to be met, and the 12/7–12/10 auctions. The 3-year's cut-off lines are already frozen; the 10- and 30-year lines must be frozen after Treasury's 12/3 announcement.
+Junk-bond spreads kept widening while BOND was dark, to 3.77 points on 11/25, the widest this year. Companies are still selling new junk bonds, though: more than $7 billion in the week to 11/20, so this is lenders demanding more pay, not a market that has shut. Treasury yields gave back part of their two-week fall in Friday's half-day session (10-year 4.94%), alongside a firmer bet on a December rate hike and calmer stocks. That looks like the hike path, not a buyers' strike. Dealers cut their holdings of longer Treasuries by $10.5 billion in the week the November auctions settled, calmly. BOND holds no position. The next decisive reads are the 12/3 dealer print, where BOND expects the 5-year kill test not to be met, and the 12/7–12/10 auctions. The 3-year's cut-off lines are already frozen; the 10- and 30-year lines must be frozen after Treasury's 12/3 announcement. Will's 11/29 ruling on how two of BOND's scores are defined is now written into the ledger; neither score moved.
