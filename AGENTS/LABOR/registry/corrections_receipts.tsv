@@ -7,3 +7,7 @@ receipt_date	correction_id	action	note
 2026-11-06T21:49Z	COR-20261106-35	NO-OP	scope=LABOR never carried the 1.05 put/call figure: card 033 logged only for its long-term share line, nothing in STATUS, brief, KB or board_log; 
 2026-11-19T14:27Z	COR-20261117-10	NO-OP	scope=LABOR carries no retail sales or import-price figure in STATUS, KB or NEXUS_BRIEF, and card -004 was disposed info-only; 
 2026-11-26T16:18Z	COR-20261125-15	NO-OP	scope=China Section 301 tariff scope (cards 006 and 014): no LABOR vector, threshold, card or KB row cites either card, and the board_log 006 row was info-only with no LABOR letter; 
+2026-11-29T06:29Z	COR-20261127-02	NO-OP	scope=Iran statements, Ras Tanura loadings, CoreWeave DDTLs, SoftBank CDS and the October import mix (card 010 correcting 004, 005, 007, 008): no LABOR vector, threshold, card, KB row or NEXUS_BRIEF line cites any of them, and card 007 was taken for its Florida line only; 
+2026-11-29T06:29Z	COR-20261127-03	NO-OP	scope=Russia jet fuel ban decree and Estonia quote (card 015): outside the US labor domain, no LABOR surface cites either; 
+2026-11-29T06:29Z	COR-20261127-04	NO-OP	scope=US carrier count in the Gulf (card 016): no LABOR surface carries it; 
+2026-11-29T06:29Z	COR-20261127-05	NO-OP	scope=France Q3 GDP and S&P outlook (card 018 correcting 007 item 5): no LABOR surface carries France, and card 007 was taken for its Florida line only; 
