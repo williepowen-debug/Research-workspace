@@ -28,8 +28,11 @@ def module():
 
 
 def result(m, ledger, title, carry, date):
-    """Replay one candidate: its title plus the carrying tokens as the summary (the feed summaries were not kept)."""
-    r = m.diff({"title": title, "summary": " ".join(carry), "date": D(date)}, ledger)
+    """Replay one candidate: its title plus the carrying tokens as the summary (the feed summaries were not kept).
+    The stand-in summary spells each token as a name (capitalised), as an outlet does: since OWED-45 part 2 a word
+    the CANDIDATE writes in lower case is read as an ordinary word (AC-W8 iii), so a lower-cased stand-in would
+    test the harness, not the feed."""
+    r = m.diff({"title": title, "summary": " ".join(t.capitalize() for t in carry), "date": D(date)}, ledger)
     return r[0], (r[3] if len(r) > 3 else "")
 
 

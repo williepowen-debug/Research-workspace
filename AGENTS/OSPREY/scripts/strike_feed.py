@@ -269,7 +269,23 @@ DF_MAX = 4          # a token shared by >=4 ledger rows is a CATEGORY, not an id
 CAND_RE = r"[a-z\u0430-\u044f\u0451\u0456\u0457\u0454\u04390-9\-]{5,}"
 PROPER_RE = r"[A-Za-z\u0410-\u044f\u0401\u0451\u0406\u0456\u0407\u0457\u0404\u04540-9\-]{5,}"
 
-def load_ledger(path):
+LEX_RE = r"[A-Za-z\u0410-\u044f\u0401\u0451\u0406\u0456\u0407\u0457\u0404\u04540-9\-]{4,}"
+
+def ordinary_words(text):
+    """Words written ENTIRELY in lower case, standalone, in `text` -- the desk's own evidence that a word is an
+    ordinary word, not a name (OWED-45 part 2, 2026-11-29, AC-W8). URLs, file paths, back-ticked spans and single
+    quoted tokens ('rostov') are removed first: those are where a NAME gets written in lower case."""
+    t = re.sub(r"`[^`]*`", " ", text or "")
+    t = re.sub(r"(?<![A-Za-z0-9])['\"\u2018\u201c][a-z0-9\-]+['\"\u2019\u201d](?![A-Za-z0-9])", " ", t)
+    t = re.sub(r"\S*(?:https?://|www\.|/|\\)\S*", " ", t)
+    t = re.sub(r"\S+\.(?:md|tsv|py|json|html?)\b", " ", t)
+    return {w for w in re.findall(LEX_RE, t) if w == w.lower() and w[0].isalpha()}
+
+def is_ordinary(tok, ordinary):
+    """A token is ORDINARY if it, or any hyphen part of 4+ characters, is written in lower case in our record."""
+    return tok in ordinary or any(len(p) >= 4 and p in ordinary for p in tok.split("-"))
+
+def load_ledger(path, lexicon_paths=()):
     """Return (rows, stats). Ledger match tokens are PROPER-NOUN tokens of the raw
     Facility+Region cell, minus any token carried by >= DF_MAX rows.
 
@@ -282,21 +298,31 @@ def load_ledger(path):
     rows, skipped = [], []
     total = 0
     with open(path, encoding="utf-8") as f:
-        for ln in f:
-            if ln.startswith("#") or ln.startswith("strike_id\t") or not ln.strip():
-                continue
-            total += 1
-            c = ln.rstrip("\n").split("\t")
-            if len(c) < 16:
-                skipped.append(f"{(c[0] if c else '?')}: short row ({len(c)} cols)"); continue
-            try: d = dt.date.fromisoformat(c[1][:10])
-            except ValueError:
-                skipped.append(f"{c[0]}: unparseable date {c[1][:12]!r}"); continue
-            cell = c[4] + " " + c[5]
-            words = {w.lower() for w in re.findall(PROPER_RE, cell) if w[0].isupper()} - STOP
-            head = facility_head(c[4])
-            name_words = {w.lower() for w in re.findall(PROPER_RE, head) if w[0].isupper()} - STOP
-            rows.append({"id": c[0], "date": d, "words": words, "name_words": name_words & words, "facility": c[4][:60]})
+        ledger_text = f.read()
+    ordinary = ordinary_words(ledger_text)
+    lex_read, lex_missing = [], []
+    for lp in lexicon_paths:
+        try:
+            with open(lp, encoding="utf-8") as lf:
+                ordinary |= ordinary_words(lf.read())
+            lex_read.append(lp)
+        except OSError:
+            lex_missing.append(lp)
+    for ln in io.StringIO(ledger_text):  # same line semantics as iterating the file (not str.splitlines)
+        if ln.startswith("#") or ln.startswith("strike_id\t") or not ln.strip():
+            continue
+        total += 1
+        c = ln.rstrip("\n").split("\t")
+        if len(c) < 16:
+            skipped.append(f"{(c[0] if c else '?')}: short row ({len(c)} cols)"); continue
+        try: d = dt.date.fromisoformat(c[1][:10])
+        except ValueError:
+            skipped.append(f"{c[0]}: unparseable date {c[1][:12]!r}"); continue
+        cell = c[4] + " " + c[5]
+        words = {w.lower() for w in re.findall(PROPER_RE, cell) if w[0].isupper()} - STOP
+        head = facility_head(c[4])
+        name_words = {w.lower() for w in re.findall(PROPER_RE, head) if w[0].isupper()} - STOP
+        rows.append({"id": c[0], "date": d, "words": words, "name_words": name_words & words, "facility": c[4][:60]})
     df = {}
     for r in rows:
         for w in r["words"]: df[w] = df.get(w, 0) + 1
@@ -304,7 +330,11 @@ def load_ledger(path):
     for r in rows:
         r["words"] = r["words"] - generic
         r["name_words"] = r["name_words"] - generic
-    stats = {"total": total, "usable": len(rows), "skipped": skipped, "generic": sorted(generic)}
+        # OWED-45 part 2 (AC-W8): only an IDENTITY token gives a match strength; an ordinary word gives none.
+        r["ident"] = {w for w in r["words"] if not is_ordinary(w, ordinary)}
+    ord_names = sorted({w for r in rows for w in r["name_words"] - r["ident"]})
+    stats = {"total": total, "usable": len(rows), "skipped": skipped, "generic": sorted(generic),
+             "lexicon": lex_read, "lexicon_missing": lex_missing, "ordinary_name_tokens": ord_names}
     return rows, stats
 
 STOP = {"russia", "russian", "ukraine", "ukrainian", "drone", "drones", "strike", "struck", "attack", "attacks", "refinery", "region", "oblast", "black", "after", "with", "from", "that", "this", "were", "have", "been", "over", "into", "near", "said", "says", "kills", "killed", "military", "forces", "general", "staff", "vessel", "vessels", "cargo", "crude", "terminal", "facility", "facilities", "krasnodar", "leningrad", "waters", "approaches", "district", "republic", "port", "marine"}
@@ -322,6 +352,14 @@ def diff(cand, ledger):
     A <strike_id> result is a CLAIM, not a fact -- it is the row a human does not open,
     so it must carry the evidence for its own match (DAEDALUS review finding (2)).
 
+    OWED-45 part 2 (2026-11-29, same acceptance file, AC-W8..W13): strength counts IDENTITY tokens only
+    (r["ident"]: not written in lower case anywhere in the ledger or the desk's KB, and not in lower case in
+    the candidate's own text). An ordinary word ('unnamed', 'processing', 'fleet') carries no strength even
+    inside the facility name, and does not count toward the two-token rule; it can still NAME a weak
+    near-match. Ranking: strong first, then a facility-name match, then more identity tokens, then more
+    shared whole tokens, then more shared hyphen parts, then ledger order. Hyphen parts of a candidate token ('syzran-based') can only name a
+    weak near-match, never make a match strong (AC-W13).
+
     OWED-45 repair (2026-11-29; acceptance scripts/tests/ACCEPTANCE_OWED45_strike_feed_weak_match.md):
     a match ABSORBS the candidate only when it is STRONG -- at least one shared token is in the row's
     facility NAME (facility_head), or two or more tokens are shared. A single shared token from the
@@ -331,15 +369,21 @@ def diff(cand, ledger):
     one whatever the ledger order; among equals, more shared tokens wins, then ledger order."""
     if not cand["date"]:
         return ("UNDATED", [], "", "")
-    words = set(re.findall(CAND_RE, (cand["title"] + " " + cand["summary"][:600]).lower())) - STOP
+    raw = cand["title"] + " " + cand["summary"][:600]
+    words = set(re.findall(CAND_RE, raw.lower())) - STOP
+    parts = {p for w in words if "-" in w for p in w.split("-") if len(p) >= 5} - words - STOP
+    cand_ordinary = ordinary_words(raw)
     best = None
     for r in ledger:
         if abs((r["date"] - cand["date"]).days) <= 1:
-            shared = words & r["words"]
+            shared = (words | parts) & r["words"]
             if not shared:
                 continue
-            strong = bool(shared & r.get("name_words", set())) or len(shared) >= 2
-            key = (strong, len(shared))
+            ident = (words & r.get("ident", r["words"])) - cand_ordinary
+            name_hit = bool(ident & r.get("name_words", set()))
+            strong = name_hit or len(ident) >= 2
+            # hyphen parts rank last: they may NAME a weak near-match, never decide between rows (AC-W13)
+            key = (strong, name_hit, len(ident), len(words & r["words"]), len(shared))
             if best is None or key > best[0]:
                 best = (key, r["id"], sorted(shared), r["facility"])
     if not best:
@@ -357,7 +401,7 @@ def main():
     try:
         with open(a.config, encoding="utf-8") as cf:
             cfg = json.load(cf)
-        ledger, lstats = load_ledger(os.path.join(ROOT, cfg["ledger"]))
+        ledger, lstats = load_ledger(os.path.join(ROOT, cfg["ledger"]), lexicon_paths=[os.path.join(ROOT, lp) for lp in cfg.get("lexicon", [])])  # OWED-45 part 2
     except Exception as e:
         print(f"strike_feed: cannot read config/ledger: {e}", file=sys.stderr); return 2
     days = a.days or cfg.get("days_back", 10)
@@ -461,8 +505,8 @@ def main():
                 hit = ah + ph + mh + ch
                 match, carry, lfac, weak = diff(it, ledger)
                 if weak:
-                    note = (f"WEAK near-match NOT absorbed: {weak} shares only {','.join(carry)}, not in its facility name | ledger facility: {lfac}"
-                            " — row it, or dismiss it with a reason (OWED-45: a one-token match outside the facility name is not an identity)")
+                    note = (f"WEAK near-match NOT absorbed: {weak} shares only {','.join(carry)}, no identity word in its facility name | ledger facility: {lfac}"
+                            " — row it, or dismiss it with a reason (OWED-45: a Region/prose word, or an ordinary word such as 'unnamed', is not an identity)")
                 elif carry:
                     note = f"matched on: {','.join(carry)} | ledger facility: {lfac} — CLAIM, not a fact: confirm this is the facility in the headline before dismissing"
             out_rows.append([today.isoformat(), it["date"].isoformat() if it["date"] else "", sid, it["title"][:200], it["url"], ",".join(hit[:8]), match, note])
@@ -474,7 +518,7 @@ def main():
     os.makedirs(os.path.join(ROOT, cfg["out_dir"]), exist_ok=True)
     outp = os.path.join(ROOT, cfg["out_dir"], f"FEED_CANDIDATES_{today.isoformat()}.tsv")
     with open(outp, "w", encoding="utf-8", newline="") as f:
-        f.write("# OSPREY strike feed — fetch-and-diff output. NONE = no STRIKES.tsv row within ±1 day sharing a PROPER-NOUN facility/vessel token (df<4) in its facility name, or two such tokens anywhere (a one-token near-match outside the facility name is named in the note as WEAK, OWED-45): a human rows it or dismisses it with a reason. A <strike_id> row is a CLAIM, not a fact — its note carries the tokens that made the match; confirm the named ledger facility is the one in the headline before dismissing. FETCH_FAILED / EMPTY_FEED / PARSER_STALE (title) and BULLETIN_STALE / BULLETIN_UNDATED / BULLETIN_NEWEST_UNSURE (ledger_match) mean the source was NOT read (absent ≠ quiet; stale ≠ quiet; a possibly-newer link not read ≠ quiet).\n")
+        f.write("# OSPREY strike feed — fetch-and-diff output. NONE = no STRIKES.tsv row within ±1 day sharing a PROPER-NOUN facility/vessel token (df<4, and not an ordinary word our records write in lower case) in its facility name, or two such tokens anywhere (a weaker near-match is named in the note as WEAK, OWED-45): a human rows it or dismisses it with a reason. A <strike_id> row is a CLAIM, not a fact — its note carries the tokens that made the match; confirm the named ledger facility is the one in the headline before dismissing. FETCH_FAILED / EMPTY_FEED / PARSER_STALE (title) and BULLETIN_STALE / BULLETIN_UNDATED / BULLETIN_NEWEST_UNSURE (ledger_match) mean the source was NOT read (absent ≠ quiet; stale ≠ quiet; a possibly-newer link not read ≠ quiet).\n")
         w = csv.writer(f, delimiter="\t", lineterminator="\n"); w.writerow(COLS)
         for r in out_rows: w.writerow([str(x).replace("\t", " ") for x in r])
     # The COMMITTED audit trail: one line per <strike_id> match with its carrying evidence.
@@ -485,8 +529,11 @@ def main():
     with open(mp, "w", encoding="utf-8", newline="") as f:
         f.write(f"# OSPREY strike feed — COMMITTED match audit trail, run {today.isoformat()}. One row per candidate the diff absorbed into an existing strike_id.\n")
         f.write(f"# ledger: {lstats['total']} data lines, {lstats['usable']} usable, {len(lstats['skipped'])} skipped" + (f" ({'; '.join(lstats['skipped'])})" if lstats["skipped"] else "") + f"; {len(lstats['generic'])} generic tokens dropped at df>={DF_MAX}: {','.join(lstats['generic'])}\n")
+        f.write("# lexicon (OWED-45 part 2): ledger + " + (", ".join(os.path.relpath(p, ROOT) for p in lstats["lexicon"]) or "nothing else")
+                + (f" (MISSING: {', '.join(os.path.relpath(p, ROOT) for p in lstats['lexicon_missing'])})" if lstats["lexicon_missing"] else "")
+                + f"; {len(lstats['ordinary_name_tokens'])} facility-name tokens read as ORDINARY words (no match strength): {','.join(lstats['ordinary_name_tokens'])}\n")
         f.write("# Each row is a CLAIM. Precision leg of the acceptance test: of N rows here, M confirmed at the named ledger facility.\n")
-        f.write("# A ledger_match of NOT_ABSORBED_WEAK:<strike_id> is NOT an absorption: one shared token outside that row's facility name; the candidate was emitted as NONE (OWED-45, 2026-11-29). Exclude these rows from N.\n")
+        f.write("# A ledger_match of NOT_ABSORBED_WEAK:<strike_id> is NOT an absorption: no identity token in that row's facility name and fewer than two identity tokens shared (a Region/prose word, or an ordinary word); the candidate was emitted as NONE (OWED-45, 2026-11-29). Exclude these rows from N.\n")
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
         w.writerow(["run_date", "pub_date", "source", "title", "url", "ledger_match", "carrying_tokens", "ledger_facility"])
         for r in match_rows: w.writerow([str(x).replace("\t", " ") for x in r])

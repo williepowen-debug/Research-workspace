@@ -21,6 +21,7 @@
 3. **When published:** Palaemon 16–22 and 23–29 Nov (a qualifying in-window tanker voids the C3 kill); advance the ledger mark.
 4. **12/07** OSP-12 · **12/10** C1 leg A · **12/11** earliest C2 re-kill · **12/13** combination review · **12/18** GATE-OSPREY-001, OSP-11 · **by 12/27** §5 re-read.
 5. Next feed run: the WEAK near-match note is new; every NONE row still gets a disposition. Df drift: Syzran/Afipsky/Salavat/YANOS/Petersburg are generic now, so feed rows about them read NONE.
+6. **Feed part 2 (KB-327, 11/29 14:18 ET):** ordinary words give no match weight; first live run is the next boot. Until PROME's second reader passes it, read the ABSORBED rows of the newest MATCHES file at 5b too, not only NONE. Check the MATCHES header line listing ordinary name tokens.
 
 ## OPEN THREADS / WATCHES
 - 🔴 Refinery tempo (16 November rows). 🟠 C2 step-down pending one print. 🟠 Moratorium talk (Putin's Trump claim). 🟡 OWED 42/49/50/52 tied to monthly prints.
