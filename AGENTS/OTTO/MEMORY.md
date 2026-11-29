@@ -1,6 +1,6 @@
 # OTTO MEMORY
 
-**Updated:** 2026-11-27, s049. Boot navigation and continuity; live metrics belong to STATUS/workbooks. Mistake patterns live in boot-read `LESSONS.md`. Prior memory preserved byte-for-byte in `archive/MEMORY_2026-10-19_pre-s031.md`; old entries are history, not pending work.
+**Updated:** 2026-11-29, s050. Boot navigation and continuity; live metrics belong to STATUS/workbooks. Mistake patterns live in boot-read `LESSONS.md`. Prior memory preserved byte-for-byte in `archive/MEMORY_2026-10-19_pre-s031.md`; old entries are history, not pending work.
 
 ## Desk boundaries
 - OTTO owns auto-fraud mechanisms, collateral evidence and identification of exposed counterparties. REGINALD owns bank sizing; BROCK owns CRMT financing grades and BDC marks; TERRY constructs trades and Will decides.
@@ -34,7 +34,11 @@
 
 - EDGAR company filings: read `data.sec.gov/submissions/CIK##########.json` (acceptance times, items, amendments), not the browse-edgar atom feed, which lagged 11/19. Car-Mart claims agent (omniagentsolutions.com/ACM) 403s this box (11/27): blocked, never work around it.
 
-## LAST SESSION — s049, 2026-11-27 (Claude Code, Opus 5.5), PROME prome-80 catch-up after 8 dark days (Will 17:59 ET: desks do not stay dark)
+## LAST SESSION — s050, 2026-11-29 (Claude Code, Opus 5.5), PROME fix-now wave
+- Reader-sweep list (6 rows) worked; memo `PROME/inbox/2026-11-29_from-OTTO_fix-now.md`. Nothing moved. V2's downgrade cell now carries THESIS v1.6's rung; Tier 2 screen PARKED (own gate, not a commission); L5 landed 10/20 (FLEET_MAP), WAL files stay in place (peers reference the path). STATUS rotated to §28, 70%.
+- Lesson already in LESSONS ("rules carry conditions, state carries outcomes"): a mirror cell that says "owed" needs a check at the owner file each closeout; this one ran 24 days stale.
+
+## SESSION BEFORE — s049, 2026-11-27 (Claude Code, Opus 5.5), PROME prome-80 catch-up after 8 dark days (Will 17:59 ET: desks do not stay dark)
 - Inbox 9/9 drained (2 BROCK, 7 WALTER), census 9 → 0; three corrections receipted NO-OP (COR-20261123-13, -20261124-21, -20261127-01).
 - CRMT standstill ended in a prepackaged Chapter 11 on 11/24 (BROCK D:L1232, KB-BRK-526). OTTO re-read the 8-K and the 11/25 8-K/A at EDGAR; the 8-K/A (Nasdaq suspension 12/2) postdated BROCK's packet and BROCK caught it 11/26 (KB-BRK-538). V9 re-coloured by rule: 🔴 4 held on the orderly form, case re-labelled. ML-398/399. TERRY packet: no card from OTTO's leg.
 - Car-Mart claims agent omniagentsolutions.com/ACM returns 403: blocked site, do not retry; servicing motion UNOBSERVED; PACER ask-first.

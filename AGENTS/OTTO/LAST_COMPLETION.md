@@ -1,7 +1,7 @@
-## COMPLETION — OTTO — 2026-11-27 (s049, Claude Code, Opus 5.5) — PROME prome-80 catch-up (Will 17:59 ET: desks do not stay dark)
-STATUS: DONE. Delivery packet PROME/inbox/2026-11-27_from-OTTO_catch-up-crmt-chapter-11-chu-ruling.md. No trade, no paid data.
-CHANGED: STATUS (s049 pointer, V3/V9 cells, CRMT row, timeline; rotation → STATUS_COLD §27, 74% of budget); ML-398–402; board_log 9 rows; corrections receipts 3; inbox 9 → processed; docket files (WINTERKORN run + OTTO calibration line); NEXUS_BRIEF (owed rewrite of CRMT rows); MEMORY; this file. TERRY packet (no card from OTTO's leg).
-RESULT: CRMT Chapter 11 consumed and re-read at EDGAR (8-K and 8-K/A); V9 re-coloured by rule, 🔴 4 held on the orderly form, 32/50 unchanged. Chu ECF 204 read: suppression granted in part, blanket denied; V3 trigger not met. No score, band, gate, threshold or prediction moved.
-GAPS: git pull not run (other desks' dirty tracked files). Car-Mart claims agent 403 (blocked, not retried): ACMAT servicer-termination terms UNOBSERVED; PACER ask-first. Mediation motion Dkt 1510 read by WINTERKORN only. FB first MOR missing from the docket.
-WILL_NEEDS: None decision-class. Blocked-site notice (Omni) for Will via PROME.
-FOLLOW-UP: EART October 10-Ds ~11/30 (OTTO-36 by 12/04); CRMT 12/2–12/3 (BROCK grades first); Manheim 12/07; FB/Chu 12/09; mediation 12/10. WINTERKORN next ≥12/04 (first December run = baseline audit). DOCKET L75 Goodgame 12/04 is adjourned to 2027-05-18 (ECF 203): PROME's row to re-date. No timer, poller or helper left running.
+## COMPLETION — OTTO — 2026-11-29 (s050, Claude Code, Opus 5.5) — PROME fix-now wave (Will 13:29 ET "go")
+STATUS: DONE. Delivery memo PROME/inbox/2026-11-29_from-OTTO_fix-now.md. No trade, no paid data, no score/band/gate/threshold/prediction moved.
+CHANGED: STATUS (s050 pointer, V2/V3/V9 cells, matrix rule line, CRMT row shortened, OTTO-10/-11/-12 de-glued, 12/21 row carries the missing first MOR; rotation → STATUS_COLD §28, 77% → 70%); STALE_PUNCHLIST (#13 PARKED, #14 WAL kept in place, L5 and WAL waits closed); RESEARCH_STATUS (suppression row resolved, Tier 2 PARKED); board_log 1 row; PROME packet → inbox/processed; MEMORY; this file.
+RESULT: Reader-sweep list 6 rows: FIXED 4 (V2 rung mirror, matrix "owed to v1.6" line, Tier 2 screen relabelled, two stale waits), NOT A DEFECT 2 (OTTO-10 dated 12/15, OTTO-12 open to 12/31). Inbox 1 → 0.
+GAPS: No pull, no push (brief). NEXUS_BRIEF not owed (no figure, threshold or send changed).
+WILL_NEEDS: None.
+FOLLOW-UP: Unchanged from s049: EART October 10-Ds ~11/30 (OTTO-36 by 12/04); CRMT 12/2–12/3 (BROCK first); Manheim 12/07; FB/Chu 12/09; mediation 12/10; OTTO-10 ~12/15. WINTERKORN next ≥12/04. No timer, poller or helper left running.

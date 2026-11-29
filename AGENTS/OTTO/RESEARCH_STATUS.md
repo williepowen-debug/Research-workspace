@@ -63,8 +63,8 @@ list — it does **not** own live monitoring snapshots.)*
 |----------|-------|-----------|
 | **HIGH** | **Kollar / Seibold plea transcripts** (unsealing ordered July30) | OTTO-33 re-examine **completed October14**: 68%→60%, recorded in STATUS/PREDICTIONS and the October14 CHANGELOG. Transcripts were not recovered in that pass; subsequent availability remains unverified. Existing court/discovery checks retain scope; no repeat search commissioned by this index repair |
 | **FOLLOW-UP** | **OTTO-11 covering source** | Instrument audit done10/19: consortium alert proxy found, literal prevalence/H2-2026 coverage missing. STUCK; existing11/30/12/31 checks, no forced grade |
-| MEDIUM | Tricolor suppression ruling (ECF 108; hearing 10/7) | Granted in material part = a weaker case for the 1/25/27 trial |
-| LOW | `research/TIER2_FORENSIC_SCREEN_SPEC.md` build | Feasibility gate passed 7/25, no date since: schedule or drop |
+| ✅ RESOLVED | ~~Tricolor suppression ruling (ECF 108; hearing 10/7)~~ | Ruled 11/20, ECF 204, read by OTTO 11/27: granted in part, blanket suppression denied, four text chains (DX 1/2/61/66) out; OTTO reads NOT "material part" (ML-401); trial date holds (STATUS V3) |
+| PARKED | `research/TIER2_FORENSIC_SCREEN_SPEC.md` build | Feasibility gate passed 7/25 (OTTO's own gate, not a commission). Parked, not owed, s050 11/29: panel-widening prerequisite unmet; a build needs a commission (STALE_PUNCHLIST #13) |
 | ✅ RESOLVED | ~~Counts 7–8 securitization list~~ | ECF 149, filed on time 8/28: 11 of ≥13 TAST deals (ML-OTTO-293/294, s028) |
 | ✅ RESOLVED | ~~Entry of the First Brands conversion order~~ | VERIFIED at Dkt 3748, entered 2026-09-01 (read 9/30) |
 | ✅ DONE | ~~Re-key `panel_10d.py` upsert to (deal, collection_period)~~ | s028, `175262ac9` |

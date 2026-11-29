@@ -974,3 +974,33 @@ CRITICAL TIMELINE rows as they stood before the s049 sweep (verbatim):
 | 2027-02-01 (Mon) | James criminal pretrial | 🟠 date holds; Judge Caproni since 11/03; courtroom unverified |
 | 2027-02-09 (Tue) | James criminal trial | 🟠 date holds under an adjournment motion to 6/21/27 (ECF 160, 11/05); government opposes; no ruling |
 | 2027-03-17 (Wed) | Tricolor §341, continued again | 🟡 confirmed; 10:00 CT via Zoom (Dkt 1496, filed 11/09). The 11/11 meeting was not held
+
+## 28. November29 s050 rotation (verbatim; hot STATUS wins)
+
+Rotated at s050 closeout (read-cap 77% → under 70%). s049 boot pointer:
+
+> **s049 (11/27, PROME prome-80 catch-up, OTTO dark 11/19 → 11/27):** No score, band, gate, threshold or prediction moved. **CRMT filed a prepackaged Chapter 11 Tue 11/24** (BROCK D:L1232 graded, KB-BRK-526; 8-K -007671 re-read by OTTO at EDGAR 11/27): sale to Cardinal, which assumes the securitization liabilities; DIP $60M new money + $65M roll-up from the same lenders; $311.6M accelerated and stayed; ACMAT trusts not debtors. 8-K/A -007728 (11/25): Nasdaq suspension at open **Wed 12/2**, no appeal. **V9 re-coloured by the written rule: holds 🔴 4, case re-labelled standstill → Chapter 11 sale** (orderly form; 🔴🔴 is the disorderly path). Open: ACMAT servicer-termination terms, claims-agent site 403 (ML-398/399). TERRY packet: no card from OTTO's leg. OTTO-36's input (EART October 10-Ds) not filed as of 18:04 ET 11/27.
+
+CRITICAL TIMELINE swept row (11/27):
+
+| Date | Event | Status / next read |
+|---|---|---|
+| 11/16–11/22 (swept 11/27) | CRMT bridges 12–14, backstop #10 · First Brands 11/16–11/18 hearings · Chu ECF 108 · FB first MOR | ✅ swept (WINTERKORN 11/27): CRMT chain ended in Ch.11 11/24 (BROCK D:L1232) · **Chu ECF 204 (11/20): suppression GRANTED in part, DENIED in part**, blanket denied, good faith found; four personal and board-member text chains (DX 1, 2, 61, 66) suppressed; OTTO reads NOT "material part" (ML-401) · FB DIP cash-sweep stipulation (Dkt 3953) approved orally 11/24 (Dkt 4137), Evolution motions unruled, Kingsbridge unobserved, D&O to 12/15 · FB first MOR NOT on the docket through Dkt 4154 (11/27), 6 days past due |
+
+SIGNAL DASHBOARD CRMT row as it stood 11/27 (hot row shortened s050):
+
+| Indicator | Value | Status |
+|-----------|-------|--------|
+| **CRMT — prepackaged Chapter 11, filed Tue 11/24** `[CONF 8-K 0001171843-26-007671, accepted 11/24 08:23:23 ET, and 8-K/A -007728 (11/25), both re-read at EDGAR by OTTO 11/27; BROCK KB-BRK-526/538]` | Fourteenth-bridge expiry 11/22 passed with no fifteenth (BROCK D:L1201). SD Texas; sale to Cardinal of substantially all assets incl. ACM Funding, residuals and servicing platform; buyer assumes securitization liabilities; $311.6M accelerated, stayed; DIP $60M new + $65M roll-up, SOFR+10.50%; ACMAT trusts not debtors; trade paid in full; equity "significant or complete loss". Nasdaq suspension at open **12/2**, no appeal. APA walk-away if rollover documents not agreed **12/3**; bidding order ~12/15, sale order ~12/29, outside 2/21/27. ⚠️ Servicer-termination terms in the ACMAT documents UNOBSERVED (claims agent 403 11/27). Not a fraud case; BROCK grades. Bridge rows → cold §27 | 🔴 |
+
+CONVERGENCE MATRIX V3 row as it stood 11/27 (downgrade cell shortened s050; the suppression trigger is resolved NOT met):
+
+| # | Vector | Score (1–5) | Local state | Independence | Key Signal | Upgrade Trigger ↑ · Downgrade ↓ |
+|---|---|:--:|---|---|---|---|
+| V3 | Tricolor criminal + counterparty discovery | **5** | **src: ACTIVE VECTORS "Tricolor Criminal Track" 🔴🔴 ESCALATED** · OBK 🔴🔴 · TFIN 🔴 | Root A | ECF 149 charges 11 of ≥13 TAST deals · 3 cooperators · OBK, TFIN, Ares and AllianceBernstein on file (Rule 2004 is discovery, not accusation) · Chu's defense D&O down to the excess layer (Dkt 1500) · trial 1/25/27. Prior cell cold §26 | ↓ suppression granted in material part (RULED 11/20, ECF 204, read by OTTO 11/27: granted in part, blanket suppression denied, four text chains DX 1/2/61/66 out; OTTO reads NOT met, ML-401; trial date holds) · no new counterparty named by 12/31 (OTTO-33, 70%) ⇒ this leg joins the two dead transmission legs (THESIS risk row) |
+
+CONVERGENCE MATRIX V9 row as it stood 11/27 (Key Signal shortened s050; facts kept in the hot dashboard CRMT row):
+
+| # | Vector | Score (1–5) | Local state | Independence | Key Signal | Upgrade Trigger ↑ · Downgrade ↓ |
+|---|---|:--:|---|---|---|---|
+| V9 | CRMT Chapter 11 sale (was: lender standstill) | **4** | **src: dashboard "CRMT" 🔴** (OTTO's colour) | **Root F**, single name, not a fraud case. BROCK grades each 8-K; BROCK's matrix has no CRMT vector | **Prepackaged Chapter 11 11/24** (BROCK D:L1232 graded, KB-BRK-526): stalking-horse sale, buyer assumes securitization liabilities, DIP new money from the same lenders, ACMAT trusts not debtors; Nasdaq suspension 12/2. Re-coloured 11/27 by the rule (a sale agreement, new money or a petition changes the case): 🔴 held, because the failure came in the orderly form (ML-398) | ↑/↓ a servicer termination notice, the 12/3 rollover documents missed with no extension, or conversion to Chapter 7 changes the case; a sale order with servicing continued changes it the other way. OTTO re-colours only after BROCK's grade, never ahead |
