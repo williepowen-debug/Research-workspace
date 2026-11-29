@@ -36,3 +36,33 @@ One possible overlap, weak: the insured list has CARMEL CITY CENTER I (Carmel, I
 **Limit of the list:** it was built from the management company's name, so a group property run by an outside manager would be missed, and debt coverage is reported for 14 of 71 only.
 
 No trade recommendation. No level, gate, grade or card moves on this file.
+
+## Addendum 2026-11-28 23:18 ET (`date`): year-by-year filings, the hierarchy, and four points where our record differs from the assistant's addendum
+
+Prompted by Will's third paste (23:17 ET 11/28, `ASSISTANT-RESULTS-3_as-received.md`). Read by PROME at the six FR Y-9C files for 12/31/2021 to 9/30/2026 and at `hierarchy.csv`, all in Will's Windows Downloads folder (not copied into the repository).
+
+| Consolidated, $M | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (9 mo.) | Cell |
+|---|---|---|---|---|---|---|---|
+| Total assets | 3,159.5 | 5,964.9 | 6,640.7 | 6,642.1 | 6,566.3 | 6,196.6 | BHCK2170 |
+| Real-estate venture investments | 463.9 | 650.5 | 841.6 | 987.8 | 1,031.1 | 1,040.9 | BHCK3656 |
+| Subordinated notes | 127.3 | 204.2 | 215.0 | 215.6 | 201.2 | 196.6 | BHCK4062 |
+| Notes to trust-preferred trusts | 61.5 | 61.5 | 61.5 | 61.5 | 61.6 | 61.6 | BHCKC699 |
+| Net interest income | 39.5 | 59.0 | −25.0 | −60.1 | −51.5 | −33.1 | BHCK4074 |
+| Pass-through income on partnership investments | 9.5 | 69.7 | 68.7 | 98.5 | 73.7 | 26.6 | BHCK8564 |
+| Net income to the holding company | 28.6 | 168.8 | 26.7 | 19.8 | −30.6 | −232.6 | BHCK4340 |
+| Interest on subordinated notes | not read | not read | not read | 16.0 | 15.8 | 11.5 | BHCK4397 |
+
+All VERIFIED at the cells; the assistant's table matches. Also VERIFIED: the 2024 gain on sale of real-estate investments ($45.0M) and the derivative marks (+$63.9M 2022, −$29.6M 2025, +$45.1M 2026). Not read by PROME: the bank's dividend history, the $173M of capital the parent put into the bank, the $167M of unrealized securities losses, the cross-bank screen.
+
+**Hierarchy (VERIFIED at the file, 36 entities):** Pedcor Financial, LLC, then Pedcor Financial Bancorp, then Fidelity Federal Bancorp, then the bank and its five subsidiaries. Ten statutory trusts dated 2002 to 2006: two under the top company, six under Pedcor Financial Bancorp, two under Fidelity Federal Bancorp. Pedcor Assurance Company (Burlington, Vermont) sits under Fidelity Federal Bancorp. **No sister bank and no American Capital Bancorp appear**, so the debt figures above are this chain's alone: that closes the perimeter question in point 2 of this file. The trust-preferred debt is all from 2002 to 2006 and unchanged since 2021; about $88M of subordinated notes was added in 2022 and 2023.
+
+**Where our record differs from the assistant's addendum**
+
+1. **Pedcor Assurance as the seller of the credit protection is already documented, not an inference.** `PROME/reports/2026-11-11_united-fidelity-follow-up/C-properties-borrowers.md` finding 13 and `F-why-one-quarter.md` § 2: AM Best (2026-03-25, VERIFIED there) says Pedcor Assurance "previously wrote a fair amount of credit derivatives to support its parents' banking operation", discontinued in Q3 2024. The protection was intra-group, so it never moved risk outside the owners.
+2. **The debt per unit figures ($335,000 at Northlake, $321,000 at Emerson) are not safe**, and the caveat about recorded mortgages is on the wrong basis: our debt is federal lending-disclosure originations by census tract (`BH-NAME-CHECK_2026-11-28.md` addendum). Naples ($144,000) stands. DEWEY's county-record session of tonight is testing this.
+3. **"$114M: superseded, found and larger"** mixes perimeters: $113.75M is four note issues of Fidelity Federal Bancorp, documented in our `D-parent-paper-holders.md`; $196.6M is the chain's consolidated total including the bank's $26.9M.
+4. **Its open question 6 is answered:** no firm overlap between the 32 rows and the 71 insured properties (this file, above).
+
+**HOMER's "about 42% or more" now reproduces as a floor (the assistant's arithmetic, re-run by PROME):** asset shortfall $2.22B (FDIC cost plus the bank's equity) to $2.6B (the buyer's discount), less the assistant's $167M of securities losses (not read by PROME), against $3.05B of net loans and $1.03B of real-estate ventures. If the ventures are worth nothing the loans lose 33% to 46%; if the ventures hold half their value, 50% to 63%; if all of it, 67% to 80%. INFERRED. This supersedes the outside report's "not reproduced" and the "11.7% to about 84%" bounds PROME relayed to HOMER and REGINALD at 22:33 ET. Limits: the discount includes the buyer's margin, balances may have moved before closing, and the FDIC's cost is a closing-day estimate.
+
+**New open question, not in our record:** who funded about $16M a year of interest on the subordinated notes after the bank stopped paying dividends (the assistant's statement, not read by PROME), with $0.1M of cash at the top company and every payment needing the Federal Reserve's approval since June 2024.
