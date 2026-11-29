@@ -1,0 +1,323 @@
+{
+ "displayFieldName": "LOCSTRNAME",
+ "fieldAliases": {
+  "FMTPRCLNO": "Formatted Parcel No",
+  "LSTXFRDATE": "Last Transfer Date",
+  "DEEDEDOWNR": "Deeded Owner",
+  "OWNADDRESS": "Owner Address",
+  "LOCADDRESS": "Address",
+  "LOCCITY": "City",
+  "DEEDACRES": "Deeded Acres",
+  "PROPCLASS": "Property Class",
+  "PROPUSE": "Property Use",
+  "AVTOTGROSS": "AV Total Gross",
+  "year_built": "Year Built"
+ },
+ "fields": [
+  {
+   "name": "FMTPRCLNO",
+   "type": "esriFieldTypeString",
+   "alias": "Formatted Parcel No",
+   "length": 22
+  },
+  {
+   "name": "LSTXFRDATE",
+   "type": "esriFieldTypeDate",
+   "alias": "Last Transfer Date",
+   "length": 8
+  },
+  {
+   "name": "DEEDEDOWNR",
+   "type": "esriFieldTypeString",
+   "alias": "Deeded Owner",
+   "length": 4000
+  },
+  {
+   "name": "OWNADDRESS",
+   "type": "esriFieldTypeString",
+   "alias": "Owner Address",
+   "length": 4000
+  },
+  {
+   "name": "LOCADDRESS",
+   "type": "esriFieldTypeString",
+   "alias": "Address",
+   "length": 4000
+  },
+  {
+   "name": "LOCCITY",
+   "type": "esriFieldTypeString",
+   "alias": "City",
+   "length": 50
+  },
+  {
+   "name": "DEEDACRES",
+   "type": "esriFieldTypeDouble",
+   "alias": "Deeded Acres"
+  },
+  {
+   "name": "PROPCLASS",
+   "type": "esriFieldTypeString",
+   "alias": "Property Class",
+   "length": 3
+  },
+  {
+   "name": "PROPUSE",
+   "type": "esriFieldTypeString",
+   "alias": "Property Use",
+   "length": 255
+  },
+  {
+   "name": "AVTOTGROSS",
+   "type": "esriFieldTypeDouble",
+   "alias": "AV Total Gross"
+  },
+  {
+   "name": "year_built",
+   "type": "esriFieldTypeInteger",
+   "alias": "Year Built"
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-31-14-02-009.000",
+    "LSTXFRDATE": 1031702400000,
+    "DEEDEDOWNR": "Copple, Daniel R & Julie A",
+    "OWNADDRESS": "10823 S 700 West",
+    "LOCADDRESS": "1557 Monument St",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 0.0,
+    "PROPCLASS": "401",
+    "PROPUSE": "4-19 family apartments",
+    "AVTOTGROSS": 240600.0,
+    "year_built": 1920
+   }
+  },
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-31-00-00-013.000",
+    "LSTXFRDATE": null,
+    "DEEDEDOWNR": "Noble Manor Apts",
+    "OWNADDRESS": "9615 59th St E",
+    "LOCADDRESS": "780 Noble Run",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 12.92,
+    "PROPCLASS": "403",
+    "PROPUSE": "40 or more family apartments",
+    "AVTOTGROSS": 4579800.0,
+    "year_built": 1973
+   }
+  },
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-31-00-00-015.001",
+    "LSTXFRDATE": 1246406400000,
+    "DEEDEDOWNR": "Noble Manor Investors LP",
+    "OWNADDRESS": "7080 Cherry Creek Blvd",
+    "LOCADDRESS": "780 Noble Run",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 6.7,
+    "PROPCLASS": "403",
+    "PROPUSE": "40 or more family apartments",
+    "AVTOTGROSS": 3405300.0,
+    "year_built": 1976
+   }
+  },
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-31-14-03-021.000",
+    "LSTXFRDATE": 1627344000000,
+    "DEEDEDOWNR": "MFR Harrison LLC",
+    "OWNADDRESS": "176 W Logan St #174",
+    "LOCADDRESS": "444 N 14th St",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 0.0,
+    "PROPCLASS": "401",
+    "PROPUSE": "4-19 family apartments",
+    "AVTOTGROSS": 238600.0,
+    "year_built": 1910
+   }
+  },
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-31-13-08-009.000",
+    "LSTXFRDATE": 1507852800000,
+    "DEEDEDOWNR": "REH Property Holdings LLC",
+    "OWNADDRESS": "411 N 10th St",
+    "LOCADDRESS": "240 N 9th St",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 0.0,
+    "PROPCLASS": "401",
+    "PROPUSE": "4-19 family apartments",
+    "AVTOTGROSS": 347400.0,
+    "year_built": 1900
+   }
+  },
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-31-01-03-011.000",
+    "LSTXFRDATE": 1764115200000,
+    "DEEDEDOWNR": "Lincoln Park Apartments LLC",
+    "OWNADDRESS": "5252 Ivy Hill Dr",
+    "LOCADDRESS": "1152 Evans Ave",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 0.0,
+    "PROPCLASS": "401",
+    "PROPUSE": "4-19 family apartments",
+    "AVTOTGROSS": 665000.0,
+    "year_built": 1965
+   }
+  },
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-31-00-00-014.000",
+    "LSTXFRDATE": 1607904000000,
+    "DEEDEDOWNR": "Noblesport Investors LLC",
+    "OWNADDRESS": "9615 E 59th St",
+    "LOCADDRESS": "780 Noble Run",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 8.17,
+    "PROPCLASS": "403",
+    "PROPUSE": "40 or more family apartments",
+    "AVTOTGROSS": 3135900.0,
+    "year_built": 1980
+   }
+  },
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-32-00-00-001.003",
+    "LSTXFRDATE": 1669161600000,
+    "DEEDEDOWNR": "TB Northlake LLC",
+    "OWNADDRESS": "One Pedcor Square 770 3rd Avenue SW",
+    "LOCADDRESS": "1100 Northlake Dr",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 12.28,
+    "PROPCLASS": "403",
+    "PROPUSE": "40 or more family apartments",
+    "AVTOTGROSS": 17421000.0,
+    "year_built": 1985
+   }
+  },
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-31-00-00-012.001",
+    "LSTXFRDATE": 1425254400000,
+    "DEEDEDOWNR": "Boys & Girls Club of Noblesville Inc",
+    "OWNADDRESS": "1700 Conner St",
+    "LOCADDRESS": "1700 Conner St",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 6.67,
+    "PROPCLASS": "680",
+    "PROPUSE": "Exempt Charity",
+    "AVTOTGROSS": 12368300.0,
+    "year_built": 2003
+   }
+  },
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-31-01-09-002.000",
+    "LSTXFRDATE": 1556841600000,
+    "DEEDEDOWNR": "Buriff, Brian Cody",
+    "OWNADDRESS": "125 Westmont Ln",
+    "LOCADDRESS": "861 N 11th St",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 0.0,
+    "PROPCLASS": "401",
+    "PROPUSE": "4-19 family apartments",
+    "AVTOTGROSS": 158600.0,
+    "year_built": 1950
+   }
+  },
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-31-13-06-015.000",
+    "LSTXFRDATE": 1626307200000,
+    "DEEDEDOWNR": "Xanderco LLC",
+    "OWNADDRESS": "2078 Greenfield Pike",
+    "LOCADDRESS": "210 N 10th St",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 0.35,
+    "PROPCLASS": "402",
+    "PROPUSE": "20-39 family apartments",
+    "AVTOTGROSS": 4669600.0,
+    "year_built": 2021
+   }
+  },
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-31-13-06-001.000",
+    "LSTXFRDATE": 1626307200000,
+    "DEEDEDOWNR": "Xanderco LLC",
+    "OWNADDRESS": "2078 Greenfield Ave",
+    "LOCADDRESS": "260 N 10th St",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 0.34,
+    "PROPCLASS": "402",
+    "PROPUSE": "20-39 family apartments",
+    "AVTOTGROSS": 3753300.0,
+    "year_built": 2021
+   }
+  },
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-32-00-00-001.002",
+    "LSTXFRDATE": 1669161600000,
+    "DEEDEDOWNR": "TB Northlake LLC",
+    "OWNADDRESS": "One Pedcor Square 770 3rd Avenue SW",
+    "LOCADDRESS": "1100 Northlake Dr",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 14.0,
+    "PROPCLASS": "403",
+    "PROPUSE": "40 or more family apartments",
+    "AVTOTGROSS": 23022500.0,
+    "year_built": 1983
+   }
+  },
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-31-00-00-006.001",
+    "LSTXFRDATE": 1496707200000,
+    "DEEDEDOWNR": "M2 CANA LLC",
+    "OWNADDRESS": "PO Box 129",
+    "LOCADDRESS": "1055 N 10th St",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 2.97,
+    "PROPCLASS": "402",
+    "PROPUSE": "20-39 family apartments",
+    "AVTOTGROSS": 1479000.0,
+    "year_built": 1971
+   }
+  },
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-31-00-00-015.000",
+    "LSTXFRDATE": 1607904000000,
+    "DEEDEDOWNR": "Noblesport Investors LLC",
+    "OWNADDRESS": "9615 E 59th St",
+    "LOCADDRESS": "780 Noble Run",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 5.21,
+    "PROPCLASS": "403",
+    "PROPUSE": "40 or more family apartments",
+    "AVTOTGROSS": 2581000.0,
+    "year_built": 1978
+   }
+  },
+  {
+   "attributes": {
+    "FMTPRCLNO": "11-07-31-17-03-009.000",
+    "LSTXFRDATE": 1783987200000,
+    "DEEDEDOWNR": "",
+    "OWNADDRESS": "43 N 12th St",
+    "LOCADDRESS": "1194 Conner St",
+    "LOCCITY": "Noblesville",
+    "DEEDACRES": 0.0,
+    "PROPCLASS": "401",
+    "PROPUSE": "4-19 family apartments",
+    "AVTOTGROSS": 315000.0,
+    "year_built": 1930
+   }
+  }
+ ]
+}

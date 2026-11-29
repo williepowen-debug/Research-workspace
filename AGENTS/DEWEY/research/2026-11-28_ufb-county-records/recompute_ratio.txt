@@ -1,0 +1,8 @@
+source: PROME/reports/2026-11-11_united-fidelity-follow-up/G-matched-properties.csv, strong+probable rows with a county value
+original n 23 debt 1336.32 county value 864.96 HMDA PV 1572.57 debt/value 1.545 debt/PV 0.85
+A: drop Northlake 2022 cash-out refi set (46.815, PV 52.005) debt 1289.5 debt/value 1.491 gap 424.5 debt/PV 0.848
+    Indiana n 8 orig 1.709 -> 1.559
+    Pedcor-addressed n 11 orig 1.701 -> 1.582
+B: also drop Emerson 2022 cash-out refi set (14.275, PV 16.465) debt 1275.23 debt/value 1.474 gap 410.3 debt/PV 0.848
+    Indiana n 8 orig 1.709 -> 1.514
+    Pedcor-addressed n 11 orig 1.701 -> 1.546
