@@ -1,0 +1,13 @@
+HTTP/2 200 
+date: Sun, 29 Nov 2026 15:05:34 GMT
+content-type: text/html; charset=UTF-8
+server: cloudflare
+x-frame-options: SAMEORIGIN
+last-modified: Sun, 29 Nov 2026 14:12:42 GMT
+vary: Accept-Encoding
+cf-cache-status: DYNAMIC
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+cf-ray: a62282e45c55b755-MIA
+alt-svc: h3=":443"; ma=86400
+
