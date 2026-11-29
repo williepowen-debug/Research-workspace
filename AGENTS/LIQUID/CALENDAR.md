@@ -13,8 +13,8 @@ Swap-line tool/letter WITHHELD; ETF issuer histories recoveredOctober14. Prior f
 | 2026-07-31 | Q2 PE/PC tender publications (retroactive 2nd-gate resolver) | modeled: exact criteria/outcome/source limits in machine row |
 | 2026-08-03 | CRWV $2.6B DDTL final allocation -- did it CLEAR, get cut, or get pulled? | ESTIMATED: exact criteria/outcome/source limits in machine row |
 | 2026-08-14 | Q2 10-Q cycle (FSK/OBDC/broader BDC marks) | modeled: exact criteria/outcome/source limits in machine row |
-| 2026-08-24 | DECOUPLING Test B grades — 10-session fresh-extreme race (VIX vs HY) | CONFIRMED: exact criteria/outcome/source limits in machine row |
-| 2026-08-26 | DECOUPLING Test C closes — AI-credit leg on the 8/12 CPI | CONFIRMED: exact criteria/outcome/source limits in machine row |
+| 2026-08-24 | ✅ GRADED 2026-11-29 (97 days late) DECOUPLING-TOWARD-VOL — DECOUPLING Test B grades — 10-session fresh-extreme race (VIX vs HY) | CONFIRMED: exact criteria/outcome/source limits in machine row |
+| 2026-08-26 | OPEN, OVERDUE (window closed 8/26; not graded) — DECOUPLING Test C closes — AI-credit leg on the 8/12 CPI | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-08-26 | 5Y Treasury auction — KB-BND-092 basis-trade adjudication test | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-08-28 | GATE-LIQ-076 review_by — dealer-positioning amplification conjunction (3-leg, 2-of-3 fire) | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-08-28 | T6 LAST GRADEABLE DATA — 30Y benign-bucket (Option C, Will-ruled 8/21) | CONFIRMED: exact criteria/outcome/source limits in machine row |
@@ -50,7 +50,7 @@ Swap-line tool/letter WITHHELD; ETF issuer histories recoveredOctober14. Prior f
 | 2026-10-16 | ✅ SOURCE RECOVERED 2026-10-19 — CFTC TFF as-of October13 | DATA_RELEASE: exact criteria/outcome/source limits in machine row |
 | 2026-10-19 | ✅ MET 2026-10-19 — HY >320 sustained (10/16 cell), 3-of-3 | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
 | 2026-10-28 | October FOMC decision + UK Budget | CONFIRMED: exact criteria/outcome/source limits in machine row |
-| 2026-10-30 | LIQ-04 source coverage reconciliation — monthly BSL CLO AAA evidence still incomplete | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
+| 2026-10-30 | ✅ RECONCILED 2026-11-29 (30 days late; coverage recorded, not graded) — LIQ-04 source coverage reconciliation — monthly BSL CLO AAA evidence still incomplete | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
 | 2026-10-30 | OCIC Q3 final SC TO-I/A (BROCK GATE-BRK-R2 read) | ESTIMATED: exact criteria/outcome/source limits in machine row |
 | 2026-10-30 | ✅ PRICING READ 2026-10-19 — Volta loan SOLD; WQ441 A/B unresolved | ESTIMATED: exact criteria/outcome/source limits in machine row |
 | 2026-11-06 | ✅ RESOLVED S2 2026-10-16 — LIQ-07 window closes | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
@@ -61,8 +61,8 @@ Swap-line tool/letter WITHHELD; ETF issuer histories recoveredOctober14. Prior f
 | 2026-10-22 | ✅ GRADED 2026-10-22 — Treasury5Y TIPS — $26B,CUSIP91282CRR4: real yield2.367%,cover2.41x,indirect62.04%;no failure,tail UNGRADED | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-11-01 | Car-Mart temporary relief through November1 — continuation read (extended 10/20 per 8-K filed 10/21, accession 0001171843-26-006742; was 10/22) | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-10-22 | ✅ READ 2026-10-22 — NY Fed dealer as-ofOctober14 publication;076 W2 MET | CONFIRMED: exact criteria/outcome/source limits in machine row |
-| 2026-10-27 | Brazil event-day US funding/credit/duration publication read | ESTIMATED: exact criteria/outcome/source limits in machine row |
-| 2026-10-27 | Brazil buyback settlement and retained LFT placement — existing follow-through | ESTIMATED: exact criteria/outcome/source limits in machine row |
+| 2026-10-27 | ✅ DISCHARGED 2026-10-29 (marked 11/29) — Brazil event-day US funding/credit/duration publication read | ESTIMATED: exact criteria/outcome/source limits in machine row |
+| 2026-10-27 | OPEN, source failing — Brazil buyback settlement and retained LFT placement — existing follow-through | ESTIMATED: exact criteria/outcome/source limits in machine row |
 | 2026-11-09 | ✅ RESOLVED 2026-11-09 — 3-year note auction, $58B (refunding, 13:00 ET close) | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-11-10 | ✅ RESOLVED 2026-11-10 — 10-year note auction, $42B (refunding, 13:00 ET close) | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-11-12 | ✅ RESOLVED 2026-11-12: BOND CLEAN (BTC 2.36, indirect 68.11%); LIQUID lines not crossed — 30-year bond auction, $25B (refunding, 13:00 ET close) | CONFIRMED: exact criteria/outcome/source limits in machine row |

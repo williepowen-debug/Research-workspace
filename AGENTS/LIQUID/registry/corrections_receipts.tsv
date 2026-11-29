@@ -82,3 +82,6 @@ receipt_date	correction_id	action	note
 2026-11-28T01:33Z	COR-20261127-02	APPLIED	artifact=AGENTS/LIQUID/STATUS.md#1-NOW-credit-SoftBank; validation_ref=AGENTS/LIQUID/research/2026-11-27_crwv-5y-1127-file/OUTPUT.txt#softbank_rows; SoftBank DTCC prints are yen contracts; USD 5Y 516-535 [11/26 relays] kept separate; yen-curve 560-600 inference withdrawn as a USD read
 2026-11-28T01:33Z	COR-20261127-03	NO-OP	scope=Russia jet fuel Resolution 1586 and Estonia quote: no LIQUID claim, STATUS or KB row cites either; 
 2026-11-28T01:33Z	COR-20261127-04	NO-OP	scope=US carrier count two not three: no LIQUID claim, STATUS or KB row cites it; 
+2026-11-29T18:38Z	COR-20261127-05	NO-OP	scope=No LIQUID claim, gate or ledger cites SIG-W-20261127-007 item 5 or any France GDP or rating figure (grep of STATUS, KB and OPEN_MONITORS 11/29). France sovereign is the HANS and BOND lane; 
+2026-11-29T18:39Z	COR-20261129-01	NO-OP	scope=No LIQUID claim cites a France GDP or recession figure (grep 11/29). France sovereign is the HANS and BOND lane; 
+2026-11-29T18:39Z	COR-20261129-02	NO-OP	scope=LIQUID cites only the United Fidelity failure facts (STATUS 1 Funding, secondary credit note), which the correction leaves unchanged. No LIQUID line cites the multifamily share or charge-off figures; 
