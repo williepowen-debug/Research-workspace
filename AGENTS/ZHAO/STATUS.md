@@ -1,11 +1,11 @@
 # ZHAO STATUS
 
-**Updated:** 2026-11-25 11:05 ET (by `date`) — **C8 session (PROME prome-77) on WALTER IMMEDIATE 20261125-006.** ① **US Section 301 'excess capacity' proposal read at USTR** (China, Japan, Singapore, Vietnam, Thailand notices): China up to 20% net of the forced-labor s.301 layer only (2018 duties stack), up to 10% on a 2,122-line annex that every other notice exempts (servers, chips, food, energy), 77 consumer lines exempt (Board of Trade list), 40% alternative; comments 1/5, hearing 1/25 (KB-290, 291). ② China: MFA 'a false proposition', no countermeasure; MOFCOM silent at 10:53 ET (KB-292). ③ **MOFCOM 公告2026年第59号: 46号 clause 2 suspended to 2027-01-27** (KB-293). ④ Chen Jining under CCDI investigation (Xinhua 11/24; KB-294). ⑤ NFRA rural NPL 2.895: watch NOT MET (KB-295); fired rows closed (KB-296). ⑥ Inbox 32 of 32 drained; WQ-735 done; 7 corrections receipted. Prior header → `archive/STATUS_COLD_20261125.md` §ⓐ.
-📌 **NEXT, IN ORDER OF WHAT MATTERS:** ① **Any Chinese numbered answer to the s.301 proposal** (MOFCOM 公告, or a Q&A with a 若/反制 clause; 税委会公告); only an instrument counts. ② **NBS November PMI Mon 11/30: ZHA-23 resolves** (mfg <50.0, 68%) plus the construction tripwire's second print. ③ January cluster, five dates: 1/9 ships and three Chinese 2-month texts · 1/10 BIS stay and 公告2026年第58号 · **1/27 46号 clause 2**; s.301 comments 1/5, hearing 1/25. ④ October TIC ~mid-December (date unconfirmed). **Live 11/25 10:58 ET (boot.py):** USD/CNY 6.66 · fix 6.7088 · USD/KRW 1,348.18 · Brent $89.65 (`BZ=F`, intraday) · aggregate balance HK$54,083M, no HKMA activity · Shanghai Composite −2.03% (fetch.py, inside the global chip selloff, KB-298). Prior → COLD_20261125 §ⓐ.
-🧊 **11/18 header, resume notes, NOV 18 bottom line and three graded calendar rows moved VERBATIM → `archive/STATUS_COLD_20261125.md` §ⓐ–ⓓ** · 11/11 blocks → `…_20261116.md` §ⓐ–ⓕ · 11/10 → `…_20261111.md` · through 11/02 → `…_20261106.md`.
+**Updated:** 2026-11-29 01:23 ET (by `date`) — **catch-up session (PROME prome-e3 wave, Will 11/29 01:07 ET; session zhao-2026-11-29-892a1de5).** ① **China's answer to the US s.301 proposal is still words only, and softer than its 11/17 chip-rule answer:** MOFCOM 11/26 presser 'reserves the right to take necessary measures', no 若…反制, no 公告; it publicly credits the US for exempting the 300亿对300亿 list and wants the Kuala Lumpur arrangement extended again (KB-300). Trade Council met 11/13, agri group 11/23–24 (KB-301). ② **State Council 11/27 put a policy floor under Chinese stocks** (national team, Central Huijin): Shanghai +3.73% to 3,606.49, STAR 50 +15.07% (secondaries); yuan unmoved (KB-302). ③ NBS Jan–Oct industrial profits +16.0%, October +20.1%, carried by electronics (x2.0); cement/glass −46.7%, autos −26% (KB-303). ④ **HK peg off its weak edge:** 1M HIBOR 3.13% (11/27, +54bp since 11/11), USD/HKD 7.8365, HIBOR-SOFR −81.8bp ⇒ `VX-2.04` YELLOW→GREEN; still no HKMA activity (KB-304). ⑤ Vanke asks a 3-year delay on a RMB 1.2B note due 12/15 (KB-305). ⑥ Inbox 16 of 16 drained, 4 corrections receipted. Prior header → `archive/STATUS_COLD_20261129.md` §ⓐ.
+📌 **NEXT, IN ORDER OF WHAT MATTERS:** ① **NBS November PMI, Mon 11/30 09:30 Beijing = Sun 11/29 20:30 ET: ZHA-23 resolves** (mfg <50.0 ⇒ YES, 68%; not published at 01:20 ET 11/29, NBS list newest is October) plus the construction tripwire's second print (V5 cut only if new orders clear 47 with the headline >47.5). ② Any numbered Chinese answer to s.301 (MOFCOM 公告, a 税委会公告, or a Q&A with a 若/反制 clause); a third Kuala Lumpur extension or the $30bn list in force. ③ January cluster: 1/5 s.301 comments · 1/9 ships and three Chinese 2-month texts · 1/10 BIS stay and 公告2026年第58号 · 1/25 hearing · **1/27 46号 clause 2**. ④ October TIC ~mid-December (date unconfirmed). **Live (fetch.py / HKMA API, read 11/29 01:16 ET; markets closed, last sessions 11/27):** USD/CNY 6.6640 (11/27 close) · fix 6.7075 (11/27) · USD/KRW 1,343.53 · USD/HKD 7.8365 · aggregate balance HK$54,114M · Shanghai 3,606.49 (+3.73%) · Hang Seng 22,694.77 (+2.11%) · Brent `BZ=F` $90.84 (11/27, contract label UNKNOWN; BRENT owns the price). Prior → COLD_20261129 §ⓐ.
+🧊 **11/25 header, resume notes and NOV 25 bottom line moved VERBATIM → `archive/STATUS_COLD_20261129.md` §ⓐ–ⓒ** · 11/18 → `…_20261125.md` §ⓐ–ⓓ · 11/11 → `…_20261116.md` · 11/10 → `…_20261111.md` · through 11/02 → `…_20261106.md`.
 **Overall Status:** 🟠 ELEVATED — **29/60** (+1 on 11/06, V5; two-sided shadow 32). **September TIC: China $563.9B; LT −$3.5B, a fourth month of selling, the smallest; 6-month net −$50.2B.** Thesis kill re-specified 10/29 (Belgium leg retired → China flow leg F). Proxy falsified (rho +0.048, n=44); rotation refuted three times.
 
-> 🧊 **READ-CAP rotations (verbatim moves, nothing deleted):** #1 `archive/STATUS_COLD_20260902.md` · #2 `…_20260917.md` · #3 `…_20260918.md` (§①–㉚) · **#4 `…_20260918b.md` (§ⓐ–ⓚ)**. · **#7 `…_20260925.md` (§ⓐ–ⓖ)** · **#8 `…_20261016.md` (§ⓐ–ⓒ)** · **#9 `…_20261106.md` (§ⓐ–ⓘ)** · **#10 `…_20261111.md` (§ⓐ–ⓔ)** · **#11 `…_20261116.md` (§ⓐ–ⓕ)** · **#12 `…_20261117.md` (§ⓐ–ⓒ)** · **#13 `…_20261118.md` (§ⓐ–ⓓ)** · **#14 `…_20261125.md` (§ⓐ–ⓓ)**
+> 🧊 **READ-CAP rotations (verbatim moves, nothing deleted):** #1 `archive/STATUS_COLD_20260902.md` · #2 `…_20260917.md` · #3 `…_20260918.md` (§①–㉚) · **#4 `…_20260918b.md` (§ⓐ–ⓚ)**. · **#7 `…_20260925.md` (§ⓐ–ⓖ)** · **#8 `…_20261016.md` (§ⓐ–ⓒ)** · **#9 `…_20261106.md` (§ⓐ–ⓘ)** · **#10 `…_20261111.md` (§ⓐ–ⓔ)** · **#11 `…_20261116.md` (§ⓐ–ⓕ)** · **#12 `…_20261117.md` (§ⓐ–ⓒ)** · **#13 `…_20261118.md` (§ⓐ–ⓓ)** · **#14 `…_20261125.md` (§ⓐ–ⓓ)** · **#15 `…_20261129.md` (§ⓐ–ⓒ)**
 
 ---
 
@@ -13,12 +13,12 @@
 
 ---
 
-## ▶️ RESUME NOTES (2026-11-25, C8 session, PROME prome-77; packet `PROME/inbox/2026-11-25_from-ZHAO_section-301-china-read.md`. Next: ZHA-23 11/30; any Chinese answer to s.301)
+## ▶️ RESUME NOTES (2026-11-29, catch-up session, PROME prome-e3; memo `PROME/inbox/2026-11-29_from-ZHAO_catch-up.md`. Next: ZHA-23 at the 11/30 print)
 
-- ✅ **Done 11/25:** s.301 China, JP, SG, VN, TH notices read (KB-290, 291) · China response (KB-292) · 46号 extended to 1/27 (KB-293) · Chen Jining (KB-294) · NFRA graded NOT MET, VX-6.15 Q3 written (KB-295) · fired CATALYSTS rows 11/18 to 11/20 closed (KB-296) · combination items (KB-297) · inbox 32 of 32 (board_log 16:01:24Z) · 7 corrections receipted NO-OP · WQ-735: boot.py on `research-bot/1.0`, four sources parse · packets WALTER, VULCAN, CARL, TERRY (no card), MIDAS.
-- **Watch to 12/02:** a MOFCOM spokesman answer or 公告 on s.301 (tell: 若…反制) · a 税委会公告 · China Annex A 'Scope Limitations' column (not read) · China's forced-labor s.301 rate at the FR text (12.5% INFERRED).
-- ⛔ **Access (root Data Hygiene, blocked sites):** MOFCOM's list API and SAMR's news list (HTTP 403, 11/17) are never re-tried; MOFCOM is read from the home page 政策发布 block and its article pages. **New 11/25: ccdi.gov.cn served a CAPTCHA (blacklist type) — never re-tried; CCDI steps are read from Xinhua or the province's own site.** federalregister.gov served its unblock page to a fetch helper 11/25 (not followed; govinfo returned 502 the same minute). Will told via PROME.
-- **Still owed:** V5b rescore on the October cluster · household-loan split and 70-city prices · Vector 1 rescore question · PBOC November operation notices for a net medium-term drain (KB-286) · GACC October copper imports (MIDAS's 11/23 question) · NEXT ACTIONS 12, 15.
+- ✅ **Done 11/29:** inbox 16 of 16 (2 top-level, 14 WALTER; board_log 06:22Z; KB-299) · 4 NAMED corrections receipted NO-OP · MOFCOM 11/26 presser and Trade Council releases read at primary (KB-300, 301) · State Council market support and tape (KB-302) · NBS profits at primary (KB-303) · HKMA series and `VX-2.03/2.04` (KB-304) · combination items incl. Vanke, PBOC FSR, BoK, copper imports (KB-305) · `VX-2.01/2.05` refreshed · TERRY packet on KB-302/300.
+- **Watch to 12/07:** NBS PMI 11/30 (ZHA-23) · a numbered Chinese answer to s.301 · Vanke holder vote on the 12/15 note · WGC October central-bank buying (MIDAS's L822, ~12/04; ZHAO's SAFE gold leg is informed only) · China November trade data (GACC, ~12/07, date unconfirmed).
+- ⛔ **Access (root Data Hygiene, blocked sites):** MOFCOM's list API and SAMR's news list (HTTP 403, 11/17) are never re-tried; MOFCOM is read from its home page and article pages (worked 11/29). ccdi.gov.cn served a CAPTCHA 11/25: never re-tried. gov.cn's news list did not render to a plain client 11/29 (a 404 and a script-built page, not a refusal); the State Council 11/27 text is secondary until read elsewhere.
+- **Still owed:** V5b rescore on the October cluster (KB-303 adds to it) · household-loan split and 70-city prices · Vector 1 rescore question · PBOC November operation notices for a net medium-term drain (KB-286) · MIDAS's US-to-China copper question (totals only, KB-305) · NEXT ACTIONS 12, 15.
 
 ---
 
@@ -45,11 +45,11 @@
 
 | Metric | Value | Threshold | Status | Record |
 |--------|-------|-----------|--------|--------|
-| USD/CNY | **6.6612** (yfinance 11/11 intraday) · CNH **6.6713** · CFETS fix **6.7191** (11/11) · gap20 **+0.681%** · yuan firmed while DXY rose 102.2→102.9 | >7.30 = 🟠 | 🟢 **CORRECT BUT UNINFORMATIVE** | ★ Fix WEAKER than market ⇒ PBOC leans against appreciation: V6 **3·A**, V9 **2·A** (c60 −1.04%) · `VX-2.01/2.10/2.11`, KB-265 |
-| USD/KRW | **1,337.89** (11/11 bar, intraday; 11/10 1,343.84) | >1,500 = BoK selling | 🟢 **EASED THROUGH** | 162 from the line. ⚠️ two 8/3 caveats UNVERIFIED · `VX-2.05`, KB-265 |
-| HK Aggregate Balance | **HK$56,575M** (11/11) | <$45B = 🟡 | 🟢 | No HKMA market activity since 2025-08-15 (+0 through 11/11). USD/HKD **7.8455** (11/11), 0.0045 from the 7.85 edge · `VX-2.03`, ZHA-25 |
-| 1-mo HIBOR | **2.59452%** (11/11) | — | 🟢 | flat on the week · KB-265 |
-| HIBOR-SOFR Spread | **−128.5bps** (HIBOR 11/11 − SOFR 3.88% 11/09, latest published) | worse than −200bps = 🟠 | 🟡 | 72bp from Orange; a Dec hike HIBOR does not follow ⇒ ~−154 · `VX-2.04` |
+| USD/CNY | **6.6640** (yfinance close 11/25, 11/26, 11/27, flat) · CFETS fix **6.7075** (11/27) · gap20 **+0.695%** · flat through the 11/25 chip fall and the 11/27 equity jump | >7.30 = 🟠 | 🟢 **CORRECT BUT UNINFORMATIVE** | ★ Fix WEAKER than market ⇒ PBOC leans against appreciation: V6 **3·A**, V9 **2·A** (c60 −1.13%, boot.py 11/29) · `VX-2.01/2.10/2.11`, KB-302 |
+| USD/KRW | **1,343.53** (11/27 close) · BoK +25bp to 3.25% 11/26 (secondaries; SAM's) | >1,500 = BoK selling | 🟢 **EASED THROUGH** | 156 from the line. ⚠️ two 8/3 caveats UNVERIFIED · `VX-2.05`, KB-305 |
+| HK Aggregate Balance | **HK$54,114M** (11/27; 56,112 on 11/26) | <$45B = 🟡 | 🟢 | No HKMA market activity since 2025-08-15 (+0 through 11/27). USD/HKD **7.8365** (11/27), **0.0135** from the 7.85 edge (was 0.0045 on 11/11) · `VX-2.03`, ZHA-25, KB-304 |
+| 1-mo HIBOR | **3.13214%** (11/27; 2.59452 on 11/11) · overnight **3.60%** | — | 🟢 | +54bp in 12 business days; drivers (month-end/year-end funding, equity inflows) NOT established · KB-304 |
+| HIBOR-SOFR Spread | **−81.8bps** (HIBOR 11/27 − SOFR 3.95% 11/25, latest on FRED) | worse than −200bps = 🟠 | 🟢 **YELLOW→GREEN 11/29 by the letter** (>−100) | carry pressure on the peg's weak side eased; legs one business day apart · `VX-2.04` |
 
 ### Domestic Stress
 
@@ -80,10 +80,10 @@
 | 4 | LGFV/Banks | 🟡 2 | **rural-bank NPL 2.895% Q3-26, rising; the ≥2.9 watch NOT MET** (`VX-6.15`, KB-295); Guizhou/Zhengzhou canaries 🧊; swap Jun'26 |
 | 5 | Property Zombification | 🔴 **5 ↑** | **Oct 31** (KB-227 re-raise leg; prior cut 10/9) |
 | 5b | Domestic Demand / Broad Activity | 🟠 **3** | RatingDog **Aug**, NBS Aug 31 — ⚠️ held; October PMI cluster warrants a rescore, owed |
-| 6 | PBOC currency management (two-way, `VX-2.10`) | 🟢 1 **(shows 3·A)** | fix-vs-market **+0.681%** 11/11 (H.10 + yfinance fill) — fix set WEAKER than market every month since Dec-2025; A-side not counted |
-| 7 | HK Peg Channel | 🟢 1 | **11/11** — spread YELLOW, USD/HKD 7.8455; HELD, rescore if HKMA intervenes |
+| 6 | PBOC currency management (two-way, `VX-2.10`) | 🟢 1 **(shows 3·A)** | fix-vs-market **+0.695%** 11/27 (H.10 + yfinance fill) — fix set WEAKER than market every month since Dec-2025; A-side not counted |
+| 7 | HK Peg Channel | 🟢 1 | **11/27** — spread GREEN (−81.8bp), USD/HKD 7.8365, off the weak edge; HELD, rescore if HKMA intervenes |
 | 8 | LNG/Energy Shock | 🔴 **4** | `VX-8.02` (new 10/29): TTF **€100.72** 10/28 (HANS) · Brent ~$110.7 · Qatar FM into Nov/Dec — 10/22 inputs were worse than the 9/17 score, but Brent reads $97.76 on 11/06 (contract unmatched): **4→5 question weaker, still open** |
-| 9 | USD/CNY pressure (two-way, `VX-2.11`) | 🟢 1 **(shows 2·A)** | fix **−1.04%** over 60 fixes 11/11; A-side not counted |
+| 9 | USD/CNY pressure (two-way, `VX-2.11`) | 🟢 1 **(shows 2·A)** | fix **−1.13%** over 60 fixes 11/27; A-side not counted |
 | 10 | Gulf Recycl. | 🟡 2 | BRENT/HAWK Jul 4 |
 | 11 | Gulf Infra | 🟡 2 | BRENT/HAWK Jul 4 |
 
@@ -119,13 +119,13 @@
 
 | Date | Event | P |
 |------|-------|---|
-| Mon Nov 30 | NBS November PMI: **ZHA-23 resolves** (mfg <50.0, 68%) · construction second print (V5 cut only if new orders clear 47 with the headline >47.5) | 🔴 |
+| Mon Nov 30 (Sun 11/29 20:30 ET) | NBS November PMI: **ZHA-23 resolves** (mfg <50.0, 68%) · construction second print (V5 cut only if new orders clear 47 with the headline >47.5) | 🔴 |
 | Tue 2027-01-05 / Mon 2027-01-25 | US s.301 excess-capacity proposal: comments due / hearing opens (KB-290; CATALYSTS 2027-01-25) | 🟠 |
 | Jan 9 / 10 / 27 | Five China-US clocks, five texts, ⛔ DO-NOT-MERGE: ships and three Chinese 2-month texts (1/9) · BIS stay and 公告2026年第58号 (1/10) · **46号 clause 2 (1/27, 公告2026年第59号)** | 🟠 |
 
 *(The old November-window paragraph, overtaken on its US leg by the 11/05 stay, moved VERBATIM → `archive/STATUS_COLD_20261106.md` §ⓗ. WATT's channel keys on the MOFCOM instrument, not the date.)*
 
-## PREDICTIONS (status Nov 25)
+## PREDICTIONS (status Nov 29)
 
 *(**OPEN rows only** — resolved rows live in `workbook/PREDICTIONS.tsv`.)*
 
@@ -136,7 +136,7 @@
 | ✅ resolved | ZHA-11/12/16/17/18/19/20/21 → `PREDICTIONS.tsv`; rows → `archive/STATUS_COLD_20261111.md` §ⓕ | | |
 | ⛔ ZHA-05 | Regional bank NPL >12% | 55% | **STUCK 10/29**: its 11.6% anchor was a segment figure, so the letter cannot discriminate (KB-220). Successor instrument `VX-6.15`; a new call waits for a base rate |
 | ✅ **ZHA-22** | Sep TIC China LT <0 | 60% | **RESOLVED YES 11/18** (LT −$3,457M), Brier 0.16 (KB-289) |
-| 🆕 **ZHA-23 · 26 · 25** | Nov NBS mfg <50.0 (11/30) · PBOC overnight rate cut from 1.25% by 12/31 · HKMA weak-side intervention by 12/31 | **68 / 12 / 18%** | OPEN — letters `reports/2026-11-06_PREREGISTRATION_ZHA-22-25.md`, `…_ZHA-26.md`. ZHA-24 closed **VOID (premise-mismatch)** on Will's WQ-647 A, no Brier (KB-241) |
+| 🆕 **ZHA-23 · 26 · 25** | Nov NBS mfg <50.0 (11/30) · PBOC overnight rate cut from 1.25% by 12/31 · HKMA weak-side intervention by 12/31 | **68 / 12 / 18%** | OPEN — **ZHA-23 PENDING: print Mon 11/30 09:30 Beijing (Sun 20:30 ET), not out at 11/29 01:20 ET**; ZHA-25's path got longer (USD/HKD 7.8365, KB-304), not re-graded. Letters `reports/2026-11-06_PREREGISTRATION_ZHA-22-25.md`, `…_ZHA-26.md`. ZHA-24 closed **VOID (premise-mismatch)** on Will's WQ-647 A, no Brier (KB-241) |
 
 ---
 
@@ -160,7 +160,7 @@
 
 ## BOTTOM LINE
 
-**NOV 25 — The US proposed a new tariff on Chinese goods, but at the level of the existing truce, and China answered with words, not measures.** USTR's draft (not in force; comments to 1/5, hearing from 1/25) charges Chinese goods up to 20% including the forced-labor duty already paid (about 7.5 points more on most goods if that duty is 12.5%, ZHAO's inference), puts up to 10% on servers, chips, food and energy lines that every other country's notice exempts, and spares 77 consumer lines from the Board of Trade list. The 20% re-creates the truce rate that fell with IEEPA in February; the threat is the 40% alternative. Beijing's foreign ministry called overcapacity 'a false proposition' and asked both sides to keep the leaders' consensus; MOFCOM extended its gallium, germanium, antimony and graphite pause for the US to 1/27. Shanghai's party chief, a Politburo member, is under investigation: no market read separable. *(NOV 18 paragraph → `archive/STATUS_COLD_20261125.md` §ⓓ, verbatim.)*
+**NOV 29 — Beijing is de-escalating on trade and propping up its stock market, while the domestic economy outside AI hardware keeps shrinking.** China's commerce ministry answered the US tariff proposal with protest only, praised the US for sparing the $30bn reciprocal list, and said it wants the Kuala Lumpur truce extended again; the new US-China trade council has started meeting. On 11/27 the State Council ordered state funds to stabilise the market and Shanghai jumped 3.7%. Industrial profits are up 16% this year, but almost all of it is electronics, metals and energy; cement and glass profits are down by half and car makers' by a quarter, and Vanke is asking for a three-year delay on another bond. Hong Kong's currency moved away from its weak limit as interbank rates rose. None of this changes China's Treasury selling, the score (29/60) or a gate. Monday's PMI grades ZHA-23. *(NOV 25 paragraph → `archive/STATUS_COLD_20261129.md` §ⓒ, verbatim.)*
 
 
 ---

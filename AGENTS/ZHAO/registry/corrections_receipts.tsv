@@ -12,3 +12,7 @@ receipt_date	correction_id	action	note
 2026-11-25T16:00Z	COR-20261123-03	NO-OP	scope=ZHAO carries none of the corrected claims: grep of STATUS, NEXUS_BRIEF, TRADE, KB.tsv on 2026-11-25 found no carrier; read at BOARD or inbox card 2026-11-25 C8 session
 2026-11-25T16:00Z	COR-20261123-13	NO-OP	scope=ZHAO carries none of the corrected claims: grep of STATUS, NEXUS_BRIEF, TRADE, KB.tsv on 2026-11-25 found no carrier; read at BOARD or inbox card 2026-11-25 C8 session
 2026-11-25T16:00Z	COR-20261124-21	NO-OP	scope=ZHAO carries none of the corrected claims: grep of STATUS, NEXUS_BRIEF, TRADE, KB.tsv on 2026-11-25 found no carrier; read at BOARD or inbox card 2026-11-25 C8 session
+2026-11-29T06:22Z	COR-20261125-15	NO-OP	scope=Correction relays ZHAO's own 11/25 USTR read, KB-ZHAO-290 already carries the corrected figures and no ZHAO surface carried the superseded wording; 
+2026-11-29T06:22Z	COR-20261127-01	NO-OP	scope=SoftBank junk-bond dating is a SAM and LIQUID theme, no ZHAO KB, VX or STATUS line cited the November framing; 
+2026-11-29T06:22Z	COR-20261127-02	NO-OP	scope=Mokhber, Ras Tanura, CoreWeave DDTL and SoftBank CDS lines are HAWK, BRENT, VULCAN and SAM topics, no ZHAO surface cited the corrected cards; 
+2026-11-29T06:22Z	COR-20261127-04	NO-OP	scope=US carrier count is HAWK and FALCON domain, no ZHAO surface cites it; 

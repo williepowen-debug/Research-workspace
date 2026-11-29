@@ -110,3 +110,17 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-25T16:01:24Z	SIG-W-20261125-005	info-only	INBOX_WALTER	VIX FLASH premarket; tariff listed among causes, none assigned; ZHAO read of 301 in KB-ZHAO-290.
 2026-11-25T16:01:24Z	SIG-W-20261125-006	acted	INBOX_WALTER	Section 301 China notice read at USTR primary (and JP, SG, VN, TH): KB-ZHAO-290 to 292; corrections to WALTER (China 20% net of forced-labor 301 only; Annex A 10% covers servers/chips for China); packets WALTER, VULCAN, CARL, TERRY; PROME memo.
 2026-11-25T16:01:24Z	SIG-W-20261125-014	acted	INBOX_WALTER	VULCAN's TW/MY/KR read holds for those notices; for China the same 2,122-line annex is CHARGED up to 10%, not exempt (KB-ZHAO-290); sent to VULCAN and WALTER.
+2026-11-29T06:22:42Z	SIG-W-20261125-015	info-only	INBOX_WALTER	ZHAO's own 11/25 USTR read relayed as a correction; KB-ZHAO-290 already carries it; correction COR-20261125-15 receipted NO-OP.
+2026-11-29T06:22:42Z	SIG-W-20261125-017	info-only	INBOX_WALTER	ZHAO's own MOFCOM 59 and Chen Jining reads relayed (KB-ZHAO-293, 294); MOFCOM home page 11/29 shows no newer instrument (KB-ZHAO-300).
+2026-11-29T06:22:42Z	SIG-W-20261125-033	info-only	INBOX_WALTER	Other owners' 11/25 grades; nothing on a ZHAO vector.
+2026-11-29T06:22:42Z	SIG-W-20261125-034	noted	INBOX_WALTER	Item 8 QFIN Q3 profit -72% (title) logged in KB-ZHAO-305; rest other owners.
+2026-11-29T06:22:42Z	SIG-W-20261126-005	acted	INBOX_WALTER	Item 8 Vanke 3-year delay request and CGB record-low titles checked: Vanke logged KB-ZHAO-305 (Bloomberg 11/26 via secondaries); CGB 'record' is the 11/06 low repeated. Item 4: MOFCOM 11/26 presser read at primary, no countermeasure (KB-ZHAO-300).
+2026-11-29T06:22:42Z	SIG-W-20261127-001	info-only	INBOX_WALTER	SoftBank junk-bond date correction; SAM/LIQUID theme; COR-20261127-01 receipted NO-OP.
+2026-11-29T06:22:42Z	SIG-W-20261127-005	noted	INBOX_WALTER	Item 4 China INE bids / stockpiling UNVERIFIED, logged KB-ZHAO-305; oil prices BRENT's.
+2026-11-29T06:22:42Z	SIG-W-20261127-008	noted	INBOX_WALTER	Item 6 Blackwell-rack collateral story UNMATCHED, logged KB-ZHAO-305; VULCAN owns.
+2026-11-29T06:22:42Z	SIG-W-20261127-009	noted	INBOX_WALTER	Item 4 Fujian drills: no November source, likely old; combo:ZHAO/taiwan-strait in KB-ZHAO-305. Item 7 Korea NPS framing noted (SAM).
+2026-11-29T06:22:42Z	SIG-W-20261127-010	info-only	INBOX_WALTER	Gulf/CoreWeave/SoftBank corrections; no ZHAO vector; COR-20261127-02 receipted NO-OP.
+2026-11-29T06:22:42Z	SIG-W-20261127-011	noted	INBOX_WALTER	Item 6 Energy Aspects China stockpiling forecast logged KB-ZHAO-305 (attributed forecast, not data).
+2026-11-29T06:22:42Z	SIG-W-20261127-013	info-only	INBOX_WALTER	Item 6: front-running unsourced; ZHAO agrees the s.301 proposal postdates October imports.
+2026-11-29T06:22:42Z	SIG-W-20261127-016	info-only	INBOX_WALTER	Carrier-count correction; HAWK/FALCON domain; COR-20261127-04 receipted NO-OP.
+2026-11-29T06:22:42Z	SIG-W-20261127-019	acted	INBOX_WALTER	ACTION combo:ZHAO/hibor checked at HKMA API: 1M HIBOR 3.13214% 11/27, HIBOR-SOFR -81.8bp, VX-2.04 YELLOW->GREEN, USD/HKD 7.8365 (KB-ZHAO-304). combo:ZHAO/pboc: PBOC FSR 2026 logged KB-ZHAO-305 (secondary).
