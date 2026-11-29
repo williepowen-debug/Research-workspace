@@ -27,7 +27,7 @@ Tier 1 light closeout at 2026-11-29T18:52:00Z; full deferred (two breadcrumbs). 
 
 ## CHANGED
 
-walter-5b: card 20261129-014 (California Flood Watches widen, ROUTINE AEOLUS), commit 8c19b47528 on origin (pushed by PROME's safe-push in the shared checkout, origin cd4db50b55); SESSION_LOG entry for walter-3c's post-closeout legs; this receipt refreshed. walter-3c: Cards 20261129-001 to -013 (13; 012 Gulf and 013 ECB from the 14:36 ET news sweep; 008 to 010 from Will's bookmarks after re-authorization; 011 California Flood Watches on Will's 14:33 ET 'route the signals' re-check). Commits ac73a48725 (001 to 003), feadb8b27b (004 to 006), b94f39b46c (007), 4eaf9a45bb (008 to 010), fbdb9bca21 (011), 2c3e22a1f5 (012), 757c3b6c82 (013), 67af280a21 (United Fidelity news report for Will), all on origin; delivery rows reconciled (77 of 77 for 20261129 incl. 014). Corrections R1 COR-20261129-01 and -02; banners on 1127-018, -007, -020. Doorbell rows 12. Messages to PROME: card pointers for live waves, the CORAL wake recommendation (declined by PROME on CORAL's rule), the ai-financing record.
+walter-5b: card 20261129-014 (California Flood Watches widen, ROUTINE AEOLUS), commit 8c19b47528 on origin (pushed by PROME's safe-push in the shared checkout, origin cd4db50b55); SESSION_LOG entry for walter-3c's post-closeout legs; this receipt refreshed. walter-3c: Cards 20261129-001 to -013 (13; 012 Gulf and 013 ECB from the 14:36 ET news sweep; 008 to 010 from Will's bookmarks after re-authorization; 011 California Flood Watches on Will's 14:33 ET 'route the signals' re-check). Commits ac73a48725 (001 to 003), feadb8b27b (004 to 006), b94f39b46c (007), 4eaf9a45bb (008 to 010), fbdb9bca21 (011), 2c3e22a1f5 (012), 757c3b6c82 (013), 67af280a21 (United Fidelity news report for Will), all on origin; delivery rows reconciled for 20261129 incl. 014, and 015 to 017 after closeout (reconcile commit 13f45c3086). Corrections R1 COR-20261129-01 and -02; banners on 1127-018, -007, -020. Doorbell rows 12. Messages to PROME: card pointers for live waves, the CORAL wake recommendation (declined by PROME on CORAL's rule), the ai-financing record.
 
 ## RESULT
 
@@ -62,7 +62,7 @@ Tier 1 light closeout, walter-3c, desktop, Sunday boot. Publication is not consu
 <!-- CLOSEOUT_RECEIPT_JSON
 {
  "schema": 1,
- "as_of": "2026-11-29T20:34:00Z",
+ "as_of": "2026-11-29T23:59:29Z",
  "next_review": "2026-11-30",
  "publication": [
   {"commit": "ac73a48725", "state": "published", "note": "20261129-001 to -003"},
@@ -72,12 +72,13 @@ Tier 1 light closeout, walter-3c, desktop, Sunday boot. Publication is not consu
   {"commit": "fbdb9bca21", "state": "published", "note": "20261129-011"},
   {"commit": "2c3e22a1f5", "state": "published", "note": "20261129-012"},
   {"commit": "757c3b6c82", "state": "published", "note": "20261129-013"},
-  {"commit": "8c19b47528", "state": "published", "note": "20261129-014 (walter-5b)"}
+  {"commit": "8c19b47528", "state": "published", "note": "20261129-014 (walter-5b)"},
+  {"commit": "2142ef7b4b", "state": "published", "note": "20261129-015 to -017 (walter-5b, after light closeout)"}
  ],
  "delivery": {
   "signal_date": "20261129",
-  "total": 77,
-  "delivered": 77,
+  "total": 92,
+  "delivered": 92,
   "note": "reconcile_delivery_log --apply after b94f39b46c (46), then walter-3c's later legs and walter-5b's 014 (3 rows, after cd4db50b55): 77 of 77. Delivered is not consumed. RED, PROME INFO by BOARD diff; TERRY by BOARD"
  },
  "owner_review": {
