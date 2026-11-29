@@ -776,3 +776,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-11-29	AEOLUS	SIG-W-20261129-011	NONE	L1-UNKNOWN	NO	NA	NA	NA		AEOLUS wave-1 session closed out (PROME message); not in ListAgents; ROUTINE
 2026-11-29	FALCON	SIG-W-20261129-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		FALCON in PROME's wave 2 (in-process); relayed to PROME by message for FALCON; CORRECTED same day: PROME message received before 14:41 ET says no desk session was live (all 28 closed out), so IN-FLIGHT was wrong
 2026-11-29	HANS	SIG-W-20261129-013	NONE	L1-UNKNOWN	NO	NA	NA	NA		no desk session live (PROME message before 14:41 ET); HANS Monday session
+2026-11-29	AEOLUS	SIG-W-20261129-014	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 20:30Z (only prome-85 live); ROUTINE follow-up to 011
