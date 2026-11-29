@@ -53,17 +53,16 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-11-27, PROME prome-80 wake for D:L1272, 12:38–13:4x ET (laptop; Claude Code, Opus 5.5).
+### CHANGES SINCE — 2026-11-29, PROME fix-now session (reader sweep, Will's word 13:29 ET; desktop; Claude Code, Opus 5.5).
 
-- **D:L1272 graded:** FRED HY 11/25 377bp (over 376 by 1bp, 2026 high; since 2024 the high is 461 [2025-04-07]); RSP rose 11/25, marker NOT FIRED. FRED SP500 7,182.78 and VIXCLS 28.29 confirm the 11/25 close. Record `research/2026-11-27_l1272-grade/`.
-- **11/27 half day (vendor):** S&P 7,297.49 (+1.60%), RSP +1.23%, HYG +0.10%, LQD −0.28%; credit did not join. Own unscored "Friday under 7,200 ~55%" MISSED.
-- **FRED VIXCLS has a 2026-11-26 cell (26.80) on a NYSE holiday**; fetch.py's VIX change on 11/27 is against it. Compute VIX changes against the last trading-day settle by hand.
-- **Half-day VIX settles at 13:15 ET**; the 13:13 read still showed a 12:58 stamp.
-- Inbox 3 at boot + 2 mid-session → 0 (ORACLE FOMC, WALTER 003 Jazan refinery, 008 night sweep, 20261127-002 lane, MIDAS copper). TERRY packet sent. KB ML-HEN-252 to -256.
-- **USTR 11/25 Section 301 proposals (14 economies) read at ustr.gov after PROME relayed VULCAN's find:** my own search at 12:4x ET missed it (queried 'November 26', the press date). Search the agency press list by date range, not the reporter's date.
+- **Threshold rows refreshed to dated reads:** SKEW 145.90 [vendor 11/27] YELLOW; USD/JPY NOT FIRED 11/11–11/27 (max +0.65%); Treasury par 11/27 10Y 4.94 / 2Y 4.69 / 30Y 5.33: **30Y back to ORANGE**. TERRY packet sent. KB ML-HEN-257 (CFTC NDX positioning), -258 (par 11/27).
+- **Lesson (own):** a threshold row whose source is blocked froze for 3 weeks while a newer vendor read sat in the same file (line 42). When a named source is refused, write the vendor read into the row with its source named, the same session.
+- **Census Advance Economic Indicators** now in ECON_CALENDAR (next 12/28). FRED posts Thanksgiving cells equal to 11/25 for HY/CCC (holiday repeats, not sessions).
+- `corrections_boot_check.py --scope` refuses ';' in the text: use commas.
+- Inbox 14 → 0. Dashboard refresh still owed (rails + ~22 dated template lines).
 
 ### NEXT SESSION
 
-1. FRED 11/27 cells about Mon 11/30 (SP500, VIXCLS settle, HY level only: RSP rose). The 11/30 session is the first two-leg test; asked PROME for a row.
+1. Mon 11/30: FRED 11/27 cells (SP500, VIXCLS, HY level only); the 11/30 session is the first two-leg test (DOCKET L1305; HY cell about 12/1); MSTR leaves MSCI at the 11/30 close; refresh the Operating Dashboard (same URL).
 2. HEN-65 and payrolls 12/4; FOMC 12/9 (HEN-63 letter 0.70, own view ~85%); CPI 12/10; PCE Nov 12/23. Broadening letter still unregistered (enumerate the middle band first).
-3. LESSONS rotation; dashboard v6 stale; DAEDALUS K38–K52; ECON_CALENDAR rebuild check.
+3. LESSONS rotation; DAEDALUS K38–K52; ECON_CALENDAR rebuild before 12/21.
