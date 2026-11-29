@@ -14,7 +14,8 @@ client (fetch.py) by absolute self-location — the client stays in FORGE.
 Five reads, one verdict line, each fail-LOUD (stderr + rc=2, never fabricated):
   1. PJM emergency-procedures postings — https://emergencyprocedures.pjm.com/
      (public, no key; JSF app but postings are SERVER-RENDERED in the initial
-     HTML, so a plain GET with a browser User-Agent works — verified 2026-07-10).
+     HTML, so a plain GET works — verified 2026-07-10; client name research-bot/1.0
+     since 2026-11-29, WQ-735).
      FLAG-NOT-FIRE: an emergency-class posting prints "REVIEW", this script
      never auto-declares a C3/grid-stress event — that call is AEOLUS/HENRY
      judgment. Routine localized transmission warnings (e.g. Post Contingency
@@ -93,8 +94,10 @@ sys.path.insert(0, str(_FORGE_MD))
 import fetch  # noqa: E402  (eia_pjm_demand, eia_retail_power_price, .env loader)
 
 PJM_EP_URL = "https://emergencyprocedures.pjm.com/"
-BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-              "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
+# Honest client name (WQ-735, Will 2026-11-23; PROME packet 2026-11-25): both
+# sources below passed with it on 2026-11-25. If either later refuses it, do NOT
+# switch back: mark the reading unavailable and tell PROME.
+CLIENT_UA = "research-bot/1.0"
 
 # Emergency-class message types (trip REVIEW / rc=1). Everything else on the
 # postings board is surfaced in the count but treated as routine/local.
@@ -140,7 +143,7 @@ def fetch_pjm_postings():
     failure (never fabricates). postings rows: msg_id, priority, type, when
     (EPT, as posted), region."""
     req = urllib.request.Request(
-        PJM_EP_URL, headers={"User-Agent": BROWSER_UA, "Accept": "text/html"})
+        PJM_EP_URL, headers={"User-Agent": CLIENT_UA, "Accept": "text/html"})
     with urllib.request.urlopen(req, timeout=30) as resp:
         html = resp.read().decode("utf-8", "replace")
 
@@ -210,7 +213,7 @@ def read_wholesale_pjm(rows_back=10):
 
     year = datetime.now(timezone.utc).year
     url = EIA_WHOLESALE_URL.format(year=year)
-    req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA})
+    req = urllib.request.Request(url, headers={"User-Agent": CLIENT_UA})
     with urllib.request.urlopen(req, timeout=30) as resp:
         data = resp.read()
 

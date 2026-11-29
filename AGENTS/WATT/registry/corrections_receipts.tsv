@@ -11,3 +11,5 @@ receipt_date	correction_id	action	note
 2026-11-25T16:43Z	COR-20261120-10	NO-OP	scope=MUFG KARTE leak is CYPHER domain, WATT holds no row or figure on it; 
 2026-11-25T16:43Z	COR-20261123-13	NO-OP	scope=GMI Cloud loan and FT guarantees relay dates, WATT KB carries neither line; 
 2026-11-25T16:43Z	COR-20261124-21	NO-OP	scope=CIA and ODNI OSINT breach is CYPHER domain, no power or grid asset named; 
+2026-11-29T06:22Z	COR-20261127-01	APPLIED	artifact=AGENTS/WATT/workbook/KB.tsv#KB-WATT-229; validation_ref=NONE; 
+2026-11-29T06:22Z	COR-20261127-03	NO-OP	scope=Russia jet fuel resolution and Estonia quote: WATT holds no row or figure on either; 

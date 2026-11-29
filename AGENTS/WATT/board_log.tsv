@@ -168,3 +168,10 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-25T11:45:52-05:00	SIG-W-20261124-018	acted	INBOX_WALTER	Items 4, 14: GPU-loan LTV title, ERCOT Batch Zero Dec 10 6.5 GW, monitor's BRA-delay ask (= KB214, no postponement found) (KB-227).
 2026-11-25T11:45:52-05:00	SIG-W-20261124-021	acted	INBOX_WALTER	Correction (CIA/ODNI): no WATT item; COR-20261124-21 receipted NO-OP.
 2026-11-25T11:45:52-05:00	SIG-W-20261124-023	acted	INBOX_WALTER	Fed G.17 revision: ISHM's; weighed in the AI power demand read via ISHM's packet (KB-225).
+2026-11-29T01:22:09-05:00	SIG-W-20261125-025	acted	INBOX_WALTER	Item 1 Thanksgiving High Wind Warnings NC to NY (AEOLUS's forecast): bulk-system check only; postings board none at 01:14 ET 11/29, EIA-930 normal; no 2026 outage report found (KB-229). Item 4 bank data-centre loan sales: financing, not load (combo:ai-financing).
+2026-11-29T01:22:09-05:00	SIG-W-20261125-033	info-only	INBOX_WALTER	Owner answers 11/25; WATT row is WATT's own 11/25 answer (KB-225), read back unchanged.
+2026-11-29T01:22:09-05:00	SIG-W-20261125-034	acted	INBOX_WALTER	Item 5: PECO default rate +10.1% Dec 1 (11.759 to 12.944 c/kWh proposed, secondaries, PUC approval unconfirmed, data-centre share not established); logged, told CARL (KB-229).
+2026-11-29T01:22:09-05:00	SIG-W-20261125-044	acted	INBOX_WALTER	combo:WATT/data-center-power: Texas permit pause pending ERCOT review (WATT-17, titles, = KB-224 line); Constellation closes 4.4 GW sale to LS Power (title) (KB-229).
+2026-11-29T01:22:09-05:00	SIG-W-20261127-001	acted	INBOX_WALTER	Correction: SoftBank junk-bond title in KB-221 is the September deal, not November; corrected in KB-229; COR-20261127-01 APPLIED.
+2026-11-29T01:22:09-05:00	SIG-W-20261127-002	acted	INBOX_WALTER	Item 10 Thanksgiving storm outages (BBC title): distribution outages, no PJM posting on the board 11/29, no bulk-stress read; logged (KB-229). Other items not WATT's.
+2026-11-29T01:22:09-05:00	SIG-W-20261127-015	info-only	INBOX_WALTER	Correction jet fuel Resolution 1586 and Estonia quote: no WATT row or figure; COR-20261127-03 NO-OP.
