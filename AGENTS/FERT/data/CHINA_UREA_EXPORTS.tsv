@@ -1,4 +1,5 @@
-# Last real data refresh: 2026-10-26
+# Last real data refresh: 2026-11-29 (Jan-Oct cumulative relay row, KB-FERT-157). Prior: 2026-10-26
 # Maintenance: DATA_ROUTES.md; source observation dates are row-specific.
 month	geography	product	value	unit	state	source_authority	published	source	locator	note
 2026-09	China; all destinations	Urea	2450400	metric product tons	MEASURED	MIRROR-WALLED	2026-10-20; 2026-10-23	china_mysteel_20261020.html; china_sci_sina_20261023.html	Longzhong opening export statistic; SCI opening September export statistic	Reported statistic, not primary-verified. 245.04 ten-thousand tons multiplied by 10000. Official Customs portal: requests TLS failure and browser timeout. Two publishers can share one Customs input. Not allocation, ship tracking, product destination arrival or verified YTD.
+2026-01..2026-10 cumulative	China; all destinations	Urea	4920000	metric product tons	MEASURED	MIRROR	2026-11-23	ausfertcorp.com Weekly Update w/e 20.11.2026	Urea section: 4.92 million MT January-October, +900,000 MT y/y, highest for the period since 2016	Cumulative relay, customs source not named by AFC; not primary-verified. October about 1.04 Mt is FERT arithmetic against the about 3.88 Mt Jan-Sep relay sum (KB-FERT-127), mixed bases, INFERRED. KB-FERT-157.
