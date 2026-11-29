@@ -1,6 +1,6 @@
 # BROCK catch-ups — INDEX
 
-**CURRENT:** `catchups/2026-11-29.md` (PROME prome-e3 dark-desk catch-up on Will's 11/29 01:07 ET word: inbox 11 of 11 · W3 cannot withdraw, 2 of 4 channels final NOT REVERSED · BRK-32 worksheet, PENDING 11/30 on Cliffwater · CABO delisting clock ~12/15-12/23, KB-BRK-543 · October vehicle 8-Ks, KB-BRK-542 · Optimum L825 not happened, KB-BRK-545; no score change).
+**CURRENT:** `catchups/2026-11-29.md` (PROME prome-e3 dark-desk catch-up on Will's 11/29 01:07 ET word: inbox 11 of 11 · W3 cannot withdraw, 2 of 4 channels final NOT REVERSED · BRK-32 worksheet, PENDING 11/30 on Cliffwater · CABO delisting clock ~12/15-12/23, KB-BRK-543 · October vehicle 8-Ks, KB-BRK-542 · Optimum L825 not happened, KB-BRK-545; no score change) · **13:42 fix-now section:** 10Y 4.94 [11/27] under the rung, no rescore · 39-name 29.16% [11/27] · BXSL/OBDC Q3 software guide NOT MET · OTIC Q3 final read (KB-BRK-547 to 551).
 
 **Rule (since the 2026-10-02 split):** ONE FILE PER DAY — a later session the same day appends its own `## <time> session` section to that day's file. Each session's narrative — stamps, superseded BOTTOM LINEs, closed calendar rows, pre-grade records — goes to `catchups/YYYY-MM-DD.md`, never into STATUS. Mark the new file CURRENT here and move the previous line to *Superseded*. STATUS keeps only current state.
 

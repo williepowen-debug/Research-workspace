@@ -55,3 +55,4 @@ receipt_date	correction_id	action	note
 2026-11-29T06:35Z	COR-20261127-01	NO-OP	scope=BROCK carried no November SoftBank junk-deal figure from card 20261116-005, nothing to correct; 
 2026-11-29T06:35Z	COR-20261127-03	NO-OP	scope=Russia jet fuel ban and Estonia quote are outside BROCK's domain and no BROCK surface carried them; 
 2026-11-29T06:35Z	COR-20261127-04	NO-OP	scope=carrier count is outside BROCK's domain and no BROCK surface carried it; 
+2026-11-29T18:40Z	COR-20261129-02	NO-OP	scope=BROCK holds only card 020 failure facts (KB-BRK-546 and board_log row SIG-W-20261127-020: closure, First Citizens, DIF cost 1.83B), unchanged by the correction. No 90 percent share, HOMER-STATUS location or +21 percent 784M charge-off figure is in any BROCK file (grep 2026-11-29 ET); 
