@@ -103,5 +103,11 @@ Miami-Dade Sep 2026: −1.82% YoY (2-yr −5.85%) after Aug −5.69% ⇒ charter
 - **11/6 October CPS (context, no grade):** foreign-born labor force 33,121k, +842K in one month (largest Sep→Oct 2007–2026), 2-yr +686K vs Oct-2024; Oct-25 missing so no YoY; the 12/4 November print grades `SDL-01` (`KB-WFD-27`).
 - **11/10 `ENR-02` leg 2 PASSED ⇒ SUSTAINED:** October airline fares 2-yr +23.27% (index 327.822 vs 265.939) after September +26.36%; fare stage live into winter 2026-27; Spirit co-driver; FL demand stage ungraded (`KB-ENR-38`).
 - **11/16 StatCan October ⇒ `ID-01` IDENTIFIED (both months, pre-committed 9/19, PROME-confirmed 9/22):** land−air gap Oct −9.34pp (move −4.62) after Sep −12.41 (move −7.69) vs Aug −4.72; air improved, land worsened, not common-mode. Canadian 2-yr stack Oct −26.88%, BREACHED 12th month. ⚠️ Oct move alone inside the pre-tariff range; weekend-day count ran against it (`KB-CAN-53`).
-- **11/16 NTTO September Preliminary = Advance (revision 0); Florida first-address overseas arrivals Sep −1.21% / YTD −0.68% vs national −4.33% / −5.67%** (`KB-IVF-44`).
+- **11/16 NTTO September Preliminary = Advance (revision 0); Florida first-address overseas arrivals Sep −1.21% / YTD −0.68% vs national −4.33% / −5.67%** (`KB-IVF-47`, renumbered 11/29 from a duplicate IVF-44).
 - **11/16 OFLC FY2026 Q4 ⇒ `MAR-11` CONFIRMED (72%):** H-2A workers certified 435,980 > 425K (+9.55% vs FY25 397,977); Q4 86,144 (+6.42%) after Q3 −4.02%; Florida now the #1 worksite state, 62,425 (`KB-WFD-29`).
+
+## 2026-11-29 — session 43 catch-up (PROME dark-desk wave)
+- **11/27 StatCan Q3 BOP:** Canadians' US travel spending C$6,271M, +8.97% YoY (base effect) / −13.32% 2-yr; annual revision moved Q2 from C$6,513M (+1.2% YoY) to C$6,081M (−5.53% YoY, −19.20% 2-yr) (`KB-CAN-54`).
+- **NTTO October (Preliminary):** overseas −19.31% vs 2019 ⇒ `VX-1.02` CRITICAL unchanged; YoY −7.24% (base effect, Oct-25 strong); Florida −2.71% YoY vs national −7.24% (`KB-IVF-48`).
+- **BTS August:** all three FL airports negative raw (MCO −6.85 / FLL −5.88 / MIA −5.99), index −6.34% ELEVATED, CONFOUNDED; July revised, MIA +0.08% (was −1.47%). `MAR-24` not graded (resolver first pull ≥2027-02-01) (`KB-APT-51`).
+- **Flood sweep question 5 (L1243):** no MARCO instrument measures the flood yet; first county-resolution migration read = FL DOS voter rolls by county (~mid-Dec); no investment implication (`KB-FLI-12`).

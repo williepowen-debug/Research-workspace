@@ -1,34 +1,31 @@
-# MARCO SCRATCH — session 42 (aged-inbox drain, drain-only)
-**Last Updated:** 2026-11-25 13:5x ET — spawned by PROME prome-77 ~13:26 ET (WQ-206 aged ACTION class; MARCO dark since 11/16). Network outage ~13:30–13:36 ET cut the session once; resumed on PROME's message, nothing lost (tree was clean). Closeout on that assignment. Not pushed (PROME pushes).
+# MARCO SCRATCH — session 43 (dark-desk catch-up)
+**Last Updated:** 2026-11-29 01:3x ET — spawned by PROME prome-e3 (session `marco-2026-11-29-892a1de5`) on Will's 11/29 01:07 ET word to catch up dark desks. Bounded; commits by exact path; NOT pulled, NOT pushed (PROME pushes after the wave).
 
-## CHANGES SINCE (11/16 → 11/25)
-- Florida floods: St. Johns record stages (Cocoa, Lake Harney), DeLand forecast 6.3 ft Sat 11/28 vs 6.33 record; **DR-4956-FL declared 11/24** (IA: Brevard, Indian River, Martin, Okeechobee, Palm Beach, St. Lucie; Hardee PA only); second request pending.
-- BLS state October (11/20); FL Realtors October (11/16, CORAL read it); Amendment 3 certification not confirmed anywhere.
-- Section 301 proposal (14 partners, Mexico and Canada not included); Oct PCE / Q3 GDP; HY 343.
+## CHANGES SINCE (11/25 → 11/29)
+- St. Johns: DeLand 6.38 ft vs 6.33 record, Sanford 9.04 ft vs 8.96 record (NWS 23:30 ET 11/28, provisional, per PROME's brief; AEOLUS/CORAL own). Second disaster request (Seminole, Volusia, Broward, Orange, Flagler, Putnam) still pending at CORAL's 00:13Z 11/28 read.
+- Published since: StatCan Q3 BOP (11/27, annual revision to 2023), NTTO October Preliminary, BTS August T-100. Not yet: Banxico October, LVCVA October, MIA own October.
+- United Fidelity Bank failure 11/27 (CORAL: no flood-county overlap) — not MARCO's.
 
 ## WHAT I DID
 | Item | Result |
 |---|---|
-| Inbox | 19 of 19 dispositioned (15 WALTER → board_log + processed; 4 direct → processed). Corrections COR-20261124-21, COR-20261125-15 receipted NO-OP |
-| WQ-735 | 7 scripts switched to `research-bot/1.0`; each ran once and parsed (bts MIA to scratch, banxico ×2, voter-reg, Trends, StatCan, H-2A 435,980 reproduced). No refusal |
-| MAR-25 | Cell 95% → 80% (WQ-112: latest machine-field mark before resolution); as-made 60% recovered at a3b4553884; auditor's 90% was STATUS-prose only — disagreement stated to PROME |
-| `VX-2.06` | NORMAL → ELEVATED: revised Sep +2.21pp, Oct prelim +2.05pp (`KB-WFD-30`) |
-| `VX-FL-02` | Oct condo 8.0 / SF 4.6 (CORAL's cell), CRITICAL unchanged (`KB-FLI-09`) |
-| Docket | 4 passed rows: 2 graded and rolled to November, 2 re-dated with reasons (Amendment 3 cert → ~12/21; CA check → 12/17, close if nothing) |
-| Flood read | `KB-FLI-11` combo:fl-flood-2026 — instruments do not reach declared counties; all prints pre-incident |
-| Combos | `KB-WFD-31` H-1B (TX), `KB-FLI-10` Amendment 3 / special session, `KB-IVF-46` dengue |
-| Held | WQ-678 Changelist A and the WQ-712 brief line: charter edits not made (agent-message instruction) |
+| Inbox | WALTER lane 4 → 0 (board_log rows, `git mv` to processed); top-level 0 → 0 |
+| NTTO Oct | −19.31% vs 2019, `VX-1.02` CRITICAL unchanged; YoY −7.24% base effect; Florida −2.71% (`KB-IVF-48`) |
+| BTS Aug | All three raw negative, index −6.34% ELEVATED, CONFOUNDED; July revised, MIA +0.08% (`KB-APT-51`) |
+| StatCan Q3 | US travel spending −13.32% 2-yr; Q2 revised to −5.53% YoY (was +1.2%) — corrects `KB-CAN-48` (`KB-CAN-54`) |
+| Flood Q5 (L1243) | `KB-FLI-12`: nothing measured; forward view unscored; TERRY: no implication |
+| Housekeeping | KB duplicate IVF-44 → IVF-47 (11/16 row) and cites repointed; allowlist L17–L21 re-verified, expiry → 2027-02-28; STATUS rotated 85% → 70% (`_archive/STATUS_rotated_s43_20261129.md`); docket 2 passed rows pruned, 2 added, sorted |
+| Grades | None. MAR-28, MAR-29, MAR-30 PENDING (prints not out) |
 
 ## NEXT SESSION
-- **Charter lines (needs Will's own word in a MARCO window):** drop "(MANDATORY every session, even no-change)" at CLAUDE.md L57 per WQ-712/719 A (NEXUS's sentence in the PROME packet); WQ-678 A14 (L70 outbox line) and A15 (TOURISM L7); then THESIS/CHANGELOG `ID-01` promotion (touches the guarded version row).
-- 11/28 DeLand vs record · ~11/30 NTTO Oct / BTS Aug / LVCVA Oct (`MAR-30`) · ~12/1 Banxico Oct (`MAR-28`) · 12/3 H-2A court reports · 12/4 Nov CPS (`MAR-29`, `SDL-01`) · 12/4 Realtor.com Nov (`AZ-01`) · 12/17 CA check (close if nothing) · ~12/18 BLS state Nov (`VX-2.06`, 0.05pp margin) · ~12/21 FL Realtors Nov, MIA Oct+Nov reports, Amendment 3 certification.
+- ~11/30 LVCVA October (`MAR-30`, RevPAR YoY < 0) · ~12/1 Banxico October (`MAR-28`, count ≤ −5.00%; line 13,583.6k) · 12/3 H-2A court reports · **12/4 BLS November CPS (`MAR-29`, `SDL-01`, THESIS pre-reg)** · 12/4 Realtor.com Nov (`AZ-01`) · ~mid-Dec FL DOS voter rolls by county, November (first county read for the flood) · 12/17 CA check (close if nothing) · ~12/18 BLS state Nov (`VX-2.06`) · ~12/21 FL Realtors Nov, MIA own Oct+Nov, Amendment 3 certification · ~12/28 NTTO Nov + BTS Sep.
+- Charter lines still HELD for Will's own word in a MARCO window: WQ-712/719 (CLAUDE.md L57 "MANDATORY every session") and WQ-678 A14/A15; then `ID-01` THESIS/CHANGELOG promotion.
 - PREDICTIONS archive pass: move MAR-11 to the resolved set.
 
 ## OPEN THREADS
-- KB duplicate ID `KB-MARCO-IVF-44` (rows 172, 215): renumber the 11/16 NTTO row and repoint STATUS/brief cites.
-- MIA October report: 404 at both FY-folder paths 11/25 (not a refusal) — find the path or wait.
-- Version-drift allowlist L17–L21 expired 11/12 — re-verify or re-date.
-- NV GCB mrrsep/oct2026 path; `h2a_pull.py` needs .venv and ~3 min; `fl_migration_proxies.py` FLDOE leg overdue (Survey 2 ~Dec); `mia_airport_reported.tsv` duplicate rows.
+- MIA October own report: 404 at every known path 11/25 and 11/29 — find the new path or wait for the index.
+- MEMORY.md at 73% of budget (524 B headroom to the rotate trigger) — next lesson added there needs a rotation first.
+- NV GCB path; `h2a_pull.py` needs .venv (~3 min); `fl_migration_proxies.py` FLDOE leg overdue (Survey 2 ~Dec); `mia_airport_reported.tsv` duplicate rows.
 
 ## MAIL
-Inbox empty. Sent: PROME (`PROME/inbox/2026-11-25_from-MARCO_aged-inbox-drain.md`). No TERRY packet (no tradeable finding; reason in the PROME packet). No WALTER signal.
+Inbox empty. Sent: TERRY (`AGENTS/TERRY/inbox/2026-11-29_to-TERRY_MARCO-catch-up-tradeability.md`, four findings, no implication), PROME (`PROME/inbox/2026-11-29_from-MARCO_catch-up.md`). No WALTER signal (no threshold fired).
