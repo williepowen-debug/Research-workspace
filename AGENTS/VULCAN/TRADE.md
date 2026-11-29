@@ -1,48 +1,52 @@
 # VULCAN — TRADE
 
-**Mechanism review as of 2026-10-20T12:58:54-04:00. Position truth is Will/broker; VULCAN does not execute.** One CONDITIONAL thesis is offered to TERRY's concept card (CRWV, below). Any position needs a TERRY card and Will's [Approve] (root rule #5). Prices here are a dated record; re-pull before quoting (root rule #4).
+**Mechanism review as of 2026-11-29T13:47:39-05:00. Last real data refresh: 2026-11-27. Position truth is Will/broker; VULCAN does not execute.** This file carries no position table. Any position needs a TERRY card and Will's [Approve] (root rule #5). Prices here are a dated record; re-pull before quoting (root rule #4).
 
-> ⚠️ **Re-cut 2026-10-15, one day LATE.** It was owed by 10/14 (STATUS ①d) and was missed because that deadline existed only in STATUS prose, with no `docket/CATALYSTS.tsv` row, so boot leg 6 never surfaced it [L-47]. The previous version (2026-08-27) said "every channel = 3, fired-count 0 of 5"; both were wrong by 10/09. It is preserved in git history (`git log -p -- AGENTS/VULCAN/TRADE.md`).
+> Refreshed 2026-11-29 (fix-now session, PROME reader sweep rows V1 and V2). Until today the channel states read as of 10/15 and the five CoreWeave falsifiers had not been graded after the Q3 print, although boot leg 1 had flagged this file stale every boot [L-128]. The 10/15 version and the 10/20 follow-through notes are in git history (`git log -p -- AGENTS/VULCAN/TRADE.md`; last prior commit 8bead407ad).
 
 ## Where each channel stands (canonical scores: `STATUS.md`)
 
-| Ch | Score | Standing rule | State 2026-10-15 | Expression |
+| Ch | Score | Standing rule | State (dated) | Expression |
 |---|:---:|---|---|---|
-| S1 | 3 | capex CUT YoY, or Mag-7 ≥40% AND breadth ≤ −7.5pp | Capex RAISED (TrendForce 9-CSP $957B '26, KB-219); Mag-7 34.81%, breadth −3.68pp [holdings 10/14, dry-run] — **NOT FIRED** | Concentration/vol hedges are **VIOLET's** (Path-B). Nothing from here |
-| S2 | 2 | DRAM/NAND contract −25% QoQ | Contract still rising (4Q fcst +10–15%); equities crashed (SK hynix −31.5% since 10/02) — **NOT FIRED** | None. The equity leg is a thermometer, not the rule (VULCAN-11) |
-| S3 | 3 | grid refusal/curtailment of FIRM contracted DC capacity | FERC rejected curtail-first; no DC curtailment — **NOT FIRED** | **WATT's** surface by design |
-| S4 | 3 | equipment ban / fab cutoff / Taiwan kinetic | TSMC + ASML beat; 11/10 default clocks pending — **NOT FIRED** | Taiwan tail hedge only on a HAWK/ZHAO trigger |
-| **S5** | **4** | new issue +150bp or PULLED (equity IPO withdrawal counts, Will 10/09) · 2nd-jurisdiction IG tariff threshold · developer fails to post | **🔴 FIRED (Firmus plus Volta under October20 B choice, event n=2).** Escalating since: CRWV 2032 notes YTW **15.83%** vs a 9.625% coupon, CDS ~1,059–1,120bp [10/14, LIQUID]; Volta loan talk widened before launch. **SUPERSEDED10/20: Will chose B, Volta+150bpvs preliminary sounding is a second S5 event; separate score proposal pending** | **The only channel with a live candidate — CRWV, below** |
+| S1 | 3 | capex CUT YoY, or Mag-7 ≥40% AND breadth ≤ −7.5pp | Q3 cluster raised or held, no YoY cut (§4b RESOLVED NO-VERDICT 10/30) [KB-335]; slot 12: Mag-7 32.4779%, breadth +4.95pp [SPY fund weight, holdings 11/25], below-yellow [KB-485] — **NOT FIRED** | Concentration/vol hedges are **VIOLET's** (Path-B). Nothing from here |
+| S2 | 2 | DRAM/NAND contract −25% QoQ | No contract decline [11/27]: TrendForce 2027 forecasts DRAM $1.15T (+69%), NAND $419.3B (+29%), contract rises narrowing; memory-core equity −34.2% 1mo is MU only (semi_watch dropped SNDK, L-126) [KB-486] — **NOT FIRED** | None. The equity leg is a thermometer, not the rule (VULCAN-11) |
+| S3 | 3 | grid refusal/curtailment of FIRM contracted DC capacity | No firm capacity removed [to 11/18]: Nebius sites slipped to 1H27, contracts kept [KB-424]; PJM's 11/16 large-load filings are connection and service rules, not curtailment [KB-492] — **NOT FIRED** | **WATT's** surface by design |
+| S4 | 3 | equipment ban / fab cutoff / Taiwan kinetic | Entity List addition, seven Megaspeed entities, effective 11/23 (yellow label, score stays 3) [KB-476]; TSMC cumulative Jan–Oct +43.3% YoY [6-K 11/10, KB-416]; BIS stay and MOFCOM package both run to 2027-01-10 [KB-381/413] — **NOT FIRED** | Taiwan tail hedge only on a HAWK/ZHAO trigger |
+| **S5** | **4** | new issue +150bp or PULLED (equity IPO withdrawal counts, Will 10/09) · 2nd-jurisdiction IG tariff threshold · developer fails to post | **🔴 FIRED 10/09 (n=2: Firmus withdrawal; Volta under WQ-441 B, 10/20).** Since then no pulled or flexed AI-infra deal found [11/27]; CoreWeave's $4.5B Meta-backed loan unlaunched, talk 7% to 7.5% [KB-488]; CoreWeave 5Y CDS 1,314bp clean [11/24, LIQUID]; its unsecured notes YTW about 17% [11/25, vendor marks] [KB-489/491] | **The only channel with a live candidate — CRWV, below** |
 
-## Candidate: CRWV downside (TERRY concept card `AGENTS/TERRY/setups/CRWV_jan15-put-spread_relief-rally-fade_CONCEPT_2026-10-15.md`)
+## CoreWeave (CRWV)
 
-**VULCAN's answer: CONDITIONAL YES.** VULCAN owns the mechanism the card rests on. TERRY owns structure, LIQUID owns the credit levels, and Will decides.
+- **Live card (TERRY's): `AGENTS/TERRY/setups/CRWV_feb19-40-30P_ai-financing-rally-fade_2026-11-24.md`** — APPROVED NOT-FIRED (WQ-745 A, Will 11/25); thesis owner LIQUID; its terms, trigger and sizing are TERRY's and are not restated here.
+- The 10/15 concept card (`AGENTS/TERRY/setups/CRWV_jan15-put-spread_relief-rally-fade_CONCEPT_2026-10-15.md`) is DEAD per TERRY's own verdict line (void on the 10/22 close $55.60 < $58.00).
+- **VULCAN's mechanism verdict: CONDITIONAL YES (10/15), still standing** after the falsifier grading below. VULCAN owns the mechanism; LIQUID owns the credit levels; TERRY owns structure; Will decides.
 
-**The mechanism (filed facts, not tape):** CoreWeave is the cleanest single-name expression of S5. Financing is a major earnings burden (Q2 net interest $640M, operating loss $49M, other income $125M, tax $62M and net loss $626M); similarity between interest and net loss does not establish sole causation. June30 recourse debt was $31.405B versus $3.663B non-recourse, net; some secured facilities carried effective rates of 9–15%, while converts were cheaper. The DDTL5.0→5.5 margin widened100bp within a comparable structure family; this is not a controlled comparison of all contract risks. Three anonymized customers were72% of Q2 revenue; their shares of backlog are undisclosed. No current named contract deferral is established by the older lab-pause reports. The equity is the residual claim beneath costly refinancing. **Updated10/20:**9.625%July2032 fund-evaluation YTW15.15%as-of10/16, not a new-issue quote; other matched tenors worsened [KB-238]. The earlier15.83%10/14 observation remains historical.
+**The mechanism (filed facts at 9/30, Q3 10-Q acc 0001769628-26-000465 and 8-K 11/10) [KB-417/429/491]:** CoreWeave is the cleanest single-name expression of S5. Q3 interest expense $769M (Q3 2025 $283M); recourse debt $41.6B net (12/31/2025 $20.7B), non-recourse $5.27B; principal due $2.43B rest of 2026 and $10.97B in 2027 on $47.5B; six of seven DDTLs parent-guaranteed, about $13.1B (WALTER's read of Note 10). Q3 cash purchases of PP&E $9,441M against operating cash flow $1,975M; the gap was funded by financing ($7,361M inflow). Covenants in compliance; no default. Customers A and B were 24% and 30% of Q3 revenue; RPO $132.3B. The CEO said on 11/10 that CoreWeave will not use the unsecured market "at current yields" [KB-461, secondary report of the call]. The equity is the residual claim beneath costly refinancing.
 
 **Why only conditional:**
-1. **The tape already moved.** −28.3% peak-to-trough (10/06 → 10/14); strict 10 sessions −24.5% [sweep 10/15]. A put bought after that pays for the move already made, which is why the card waits for a relief rally.
-2. **It is one root counted once.** A CRWV short is the same AI-capex/financing root as S1/S3/S5. It is not diversification against any other AI-down idea on the book.
-3. **Squeeze risk is real.** NVDA carries a ~$36B take-or-pay backstop on AI clouds' unsold capacity (KB-124; CoreWeave's share is not separately filed), the CEO memo asserts backlog covers the debt, and the 10/21–10/29 hyperscaler cluster could re-rate it upward fast.
+1. **The tape has already moved.** CRWV $44.15 (+3.71%) at the 11/27 half-day close (`fetch.py`, vendor, read 13:45 ET 11/29; the market is closed today), −51.9% from the $91.72 close of 10/06 (vendor close as shown in TERRY's 11/24 card; percentage my arithmetic).
+2. **It is one root counted once.** A CRWV short is the same AI-capex/financing root as S1/S3/S5, not diversification against any other AI-down idea on the book.
+3. **Squeeze risk is real.** NVDA's guarantee book was $118.0B at Q3 FY27, including the $105B SB Energy cap [KB-454]; a Meta-backed loan clearing inside talk would show lenders open to contract-backed AI debt at the epicentre.
 
-**Falsifiers through 2027-01-15 (any one ⇒ VULCAN withdraws the thesis):**
-- CoreWeave **prices a new unsecured or secured deal at or inside ~10%** all-in (the refinancing window has reopened).
-- CDS back **below ~840bp** (the 10/07 level) on LIQUID's read for 5+ sessions.
-- A **new named take-or-pay contract** from an IG counterparty (MSFT, Meta, Google) that extends backlog, confirmed in an 8-K.
-- The Q3 10-Q (modeled ~11/09, not yet announced) shows the funding gap **closed** without new high-cost debt.
-- **MSFT (10/28) raises capex and names CoreWeave-type third-party capacity as growing.**
+## Falsifiers through 2027-01-15 — results (any one met ⇒ VULCAN withdraws the thesis)
 
-**Confirmers (strengthen, not required):** Volta prices ≥ SOFR+800 or is pulled (S5 n=2, pre-stated 10/15); an OpenAI contract or take-or-pay deferral at CoreWeave; DDTL draws slowing or delay discounts showing up in the Q3 10-Q; a second US AI-infra debt deal pulled.
+Graded 2026-11-29 by the 10/15 wording against the record to 11/27 [KB-490]. **0 of 5 met: two resolved NOT MET, three open to 2027-01-15.**
 
-**Q3 print date:** **not announced by CoreWeave IR** as of 10/15. VULCAN's filing-history model gives 11/05–11/25, typically ~11/09 (n=4, thin). Third-party "Nov 5–16" is consistent with that but unverified.
+| # | Falsifier as written 10/15 | Result | Evidence |
+|---|---|---|---|
+| F1 | CoreWeave **prices a new unsecured or secured deal at or inside ~10%** all-in (the refinancing window has reopened). | **NOT MET to date · OPEN to 2027-01-15** | No CoreWeave deal priced since 10/15 (EDGAR CRWV filings to 11/27: 8-K 11/10 items 2.02/9.01, 10-Q 11/12, Forms 4 and 144). ⚠️ **The $4.5B Meta-backed loan (talk 7% to 7.5%, ~12/04 row) MEETS F1 by its letter if it prices inside ~10%**: a contract-backed structure of the DDTL 4.0 kind, so it prices Meta's contract as much as CoreWeave's credit, but the wording does not exclude it and is not re-worded after the fact |
+| F2 | CDS back **below ~840bp** (the 10/07 level) on LIQUID's read for 5+ sessions. | **NOT MET · OPEN** | 5Y about 1,065bp [11/12], 1,314bp clean [11/24]; 4Y 1,366 to 1,379bp [11/25] (LIQUID) [KB-489] |
+| F3 | A **new named take-or-pay contract** from an IG counterparty (MSFT, Meta, Google) that extends backlog, confirmed in an 8-K. | **NOT MET to date · OPEN** | No item 1.01 8-K since 2026-09-22 (EDGAR swept to 11/27 18:01Z) |
+| F4 | The Q3 10-Q (modeled ~11/09, not yet announced) shows the funding gap **closed** without new high-cost debt. | **RESOLVED NOT MET** (10-Q filed 11/12) | PP&E $9,441M vs operating cash flow $1,975M, financing inflow $7,361M [KB-417]; recourse debt doubled to $41.6B, DDTL 5.5 at SOFR+5.50% $1,555M drawn, OEM financing $6.9B from $3.5B [KB-429]. "High-cost" has no number; the grade does not rest on it |
+| F5 | **MSFT (10/28) raises capex and names CoreWeave-type third-party capacity as growing.** | **RESOLVED NOT MET** | Calendar-2026 capex about $170B vs about $175B in July, a trim attributed to "3P capacity delays" [KB-332, T2 transcript] |
+
+**Confirmers (strengthen, not required), state 11/27:** Volta ≥ SOFR+800 or pulled: NOT MET as written (priced S+650; WQ-441 B is a separate S5-letter reading). An OpenAI contract or take-or-pay deferral at CoreWeave: none found. DDTL draws slowing or delay discounts in the Q3 10-Q: not established in my read [KB-429]. A second US AI-infra debt deal pulled: not graded on my record; LIQUID owns the refusal list.
+
+**Q3 print:** 8-K 11/10, 10-Q 11/12. CoreWeave's next earnings date is not on VULCAN's record.
 
 ## What would move this file next
-1. **10/16 Volta pricing:** a red print makes S5 n=2. The CRWV thesis firms, and S5 4 → 5 goes to Will.
-2. **10/21 META → 10/28 MSFT/GOOGL → ~10/29 AMZN:** the §4b flip. Any capex CUT fires S1. Two "raise and get rewarded" prints falsify the fragility read for this cluster.
-3. **11/10:** the BIS Affiliates Rule and MOFCOM No. 70 default clocks (S4).
+1. **~12/04: CoreWeave $4.5B Meta-backed loan, launch and clearing** (CATALYSTS row): pulled or +150bp over launch talk fires S5's red letter; a clearing inside ~10% meets F1.
+2. **12/04 (12/09 with a Form 12b-25): Nvidia's Q3 FY27 10-Q** — guarantee lines and receivables (STATUS ②).
+3. **2027-01-10:** BIS Affiliates Rule stay and MOFCOM package end (S4).
+4. **2027-01-15:** falsifier window ends (F1–F3).
 
 *Banner-compliant (blueprint §8): live surface; `boot.py` leg 1 runs `ledger_staleness.py --trade` every boot.*
-
-**October20 follow-through:** original Volta formal-launch confirmer remains as written history; B is an explicit retrospective interpretation. Five falsifiers above unchanged. WQ-442 commissions TERRY preparation only (Will October20 approval at PROME queue); VULCAN supplies source-qualified deltas, no sizing/trade approval. QQQ CRWV weight0.120919%[issuer holdings10/19] measures direct fund exposure, not the indirect AI/counterparty root.
-
-**October20 analysis clarification:** [CRWV synthesis](CRWV/2026-10-20_analysis.md) qualifies the prior interest shorthand and broad SPV framing. Existing five falsifiers and conditional verdict unchanged; no new valuation or live trigger grade.

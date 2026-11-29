@@ -12,7 +12,7 @@ VULCAN maintains CoreWeave company evidence here. Start with the current records
 | Sources arranged by question | [Deduplicated reading guide](READING_GUIDE.md) |
 | Current desk scores and obligations | [VULCAN STATUS](../STATUS.md) |
 | Company thesis and five falsifiers | [Canonical VULCAN TRADE](../TRADE.md) |
-| Credit and trade construction | [LIQUID owner sweep](../../LIQUID/research/2026-10-19_sweep/REPORT.md); [TERRY owner card](../../TERRY/setups/CRWV_jan15-put-spread_relief-rally-fade_CONCEPT_2026-10-15.md). Their own dates and qualifications govern. |
+| Credit and trade construction | [LIQUID owner sweep](../../LIQUID/research/2026-10-19_sweep/REPORT.md); TERRY's live card (APPROVED NOT-FIRED, WQ-745 A 11/25): [CRWV Feb-19 40/30 put spread](../../TERRY/setups/CRWV_feb19-40-30P_ai-financing-rally-fade_2026-11-24.md); the [10/15 concept card](../../TERRY/setups/CRWV_jan15-put-spread_relief-rally-fade_CONCEPT_2026-10-15.md) is DEAD per TERRY. Their own dates and qualifications govern. |
 
 ## Company topics
 

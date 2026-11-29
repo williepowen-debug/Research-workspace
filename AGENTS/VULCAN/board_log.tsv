@@ -383,3 +383,14 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-27T13:17:03-05:00	2026-11-25_from-BROCK_named-ai-infra-lines-in-manager-vehicles-9-30	noted	INBOX	Named AI-infra lines in manager vehicles at 9/30, small and near par. Reason: marks predate the November moves; BROCK owns the credit; KB-489 item 3.
 2026-11-27T13:17:03-05:00	2026-11-25_from-LIQUID_crwv-1363-cancelled-ai-cds-one-figure	acted	INBOX	Correction applied to KB-483 notes; one AI-CDS figure set adopted from LIQUID.
 2026-11-27T13:17:03-05:00	2026-11-26_from-ORACLE_anthropic-bankruptcy-market	acted	INBOX	Answered do-not-pin for VULCAN (packet to ORACLE); KB-489 item 5.
+2026-11-29T13:49:10-05:00	2026-11-29_from-PROME_reader-sweep-unfinished-and-old-data	acted	INBOX	Fix-now list V1 to V4 worked this session: TRADE.md refreshed and falsifiers graded (KB-490), THESIS S1 stages 2 and 3, VX and FLOW refreshed; memo PROME/inbox/2026-11-29_from-VULCAN_fix-now.md.
+2026-11-29T13:49:10-05:00	2026-11-29_from-WATT_watt09-hit-pjm-large-load-filings	noted	INBOX	PJM 11/16 section 205 filings logged KB-492; no S3 letter. Reason noted not acted: the 11/30 CATALYSTS row (consume WATT's EL26-67 read) keeps its judgment for its own session per PROME's launch line 4; this packet is the read that session consumes.
+2026-11-29T13:49:10-05:00	SIG-W-20261127-006	info-only	INBOX_WALTER	Cyber and outage cluster; CYPHER's lane; no VULCAN channel.
+2026-11-29T13:49:10-05:00	SIG-W-20261127-008	acted	INBOX_WALTER	CoreWeave DDTL structure and notes, Oracle 6.95% unverified, Mark to Swap logged KB-491 and KB-493; Blackwell collateral story unmatched, S4 band not touched (no government action).
+2026-11-29T13:49:10-05:00	SIG-W-20261127-010	acted	INBOX_WALTER	Correction applied: six of seven DDTLs parent-guaranteed, $13.1B, in KB-491 (COR-20261127-02 APPLIED); SoftBank USD CDS 516 to 535bp in KB-493.
+2026-11-29T13:49:10-05:00	SIG-W-20261127-012	acted	INBOX_WALTER	CoreWeave 10-Q debt facts and 11/25 note marks in KB-491; SoftBank LTV, Oracle FWP, Mark to Swap, Semafor in KB-493; no S5 letter.
+2026-11-29T13:49:10-05:00	SIG-W-20261127-013	noted	INBOX_WALTER	October capital-goods imports +80% y/y logged KB-493. Reason: product detail arrives in the FT-900 on 12/08, an existing row; ISHM owns the series.
+2026-11-29T13:49:10-05:00	SIG-W-20261127-014	info-only	INBOX_WALTER	Cyber follow-up; CYPHER's lane.
+2026-11-29T13:49:10-05:00	SIG-W-20261127-016	info-only	INBOX_WALTER	Carrier-count correction; VULCAN carries no carrier count (COR-20261127-04 NO-OP).
+2026-11-29T13:49:10-05:00	SIG-W-20261127-019	noted	INBOX_WALTER	VULCAN combo titles (Meituan 2027 capex, Synergy Mag-7, Micron CEO, neocloud loan titles) logged KB-493. Reason: titles only and Meituan is not a hyperscaler; no gate implied; odds are ORACLE's.
+2026-11-29T13:49:10-05:00	SIG-W-20261127-021	noted	INBOX_WALTER	NDX futures positioning logged KB-493. Reason: index-positioning context for VIOLET and HENRY, not an S1 leg.

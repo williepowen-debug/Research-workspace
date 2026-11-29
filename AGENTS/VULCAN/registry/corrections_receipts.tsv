@@ -46,3 +46,5 @@ receipt_date	correction_id	action	note
 2026-11-27T18:17Z	COR-20261125-35	NO-OP	scope=no VULCAN record carried card 031 loan lines (KB grepped 11/27); 
 2026-11-27T18:17Z	COR-20261125-36	NO-OP	scope=no VULCAN record carries either CoreWeave 2031 bond figure; 
 2026-11-27T18:17Z	COR-20261127-01	APPLIED	artifact=AGENTS/VULCAN/workbook/KB_GENERAL.tsv#KB-VULCAN-443; validation_ref=NONE; 
+2026-11-29T18:49Z	COR-20261127-02	APPLIED	artifact=AGENTS/VULCAN/CRWV/KB.tsv#KB-VULCAN-491; validation_ref=NONE; 
+2026-11-29T18:49Z	COR-20261127-04	NO-OP	scope=VULCAN carries no US carrier count in any file; 
