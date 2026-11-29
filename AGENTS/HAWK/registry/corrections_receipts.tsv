@@ -43,3 +43,6 @@ receipt_date	correction_id	action	note
 2026-11-26T17:02Z	COR-20261124-21	NO-OP	scope=CIA and ODNI breach is CYPHER's and on no HAWK surface; 
 2026-11-26T17:02Z	COR-20261125-16	NO-OP	scope=HAWK carried no 11/25 Brent figure, and KB-HAWK-550 cites the corrected sign; 
 2026-11-26T17:02Z	COR-20261125-23	NO-OP	scope=HAWK counts one Hodeidah strike in KB-HAWK-550, and no HAWK surface carried two; 
+2026-11-29T18:51Z	COR-20261127-03	APPLIED	artifact=AGENTS/HAWK/workbook/KB.tsv#KB-HAWK-564; validation_ref=NONE; 
+2026-11-29T18:52Z	COR-20261127-02	NO-OP	scope=HAWK surfaces carried none of the corrected lines (Mokhber, zero hour, Ras Tanura, Pacific Archer identity, Brent-grade, SOMO, runs, CoreWeave, SoftBank), corrected readings used directly in KB-HAWK-564; 
+2026-11-29T18:52Z	COR-20261127-04	NO-OP	scope=HAWK surfaces carried no US carrier count, KB-HAWK-564 records two carriers (11/23 record); 
