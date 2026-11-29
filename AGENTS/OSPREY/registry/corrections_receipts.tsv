@@ -10,3 +10,4 @@ receipt_date	correction_id	action	note
 2026-11-27T15:02Z	COR-20261120-12	NO-OP	scope=card 011 attribution and summons lines are YURI and HAWK lanes, OSPREY returns on card 012 (KB-306 to 308) unchanged; 
 2026-11-27T15:02Z	COR-20261125-16	NO-OP	scope=Brent contract-month figure is BRENT's, OSPREY cited no Brent figure from cards 008 or 010; 
 2026-11-27T15:02Z	COR-20261125-23	NO-OP	scope=Hodeidah chronology is FALCON's, outside the Russia-Ukraine theater; 
+2026-11-29T18:56Z	COR-20261127-03	APPLIED	artifact=AGENTS/OSPREY/workbook/KB.tsv#KB-OSPREY-324; validation_ref=NONE; 
