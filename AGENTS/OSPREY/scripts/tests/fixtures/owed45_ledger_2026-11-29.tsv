@@ -1,0 +1,216 @@
+# OWED-45 fixture, extracted 2026-11-29 from domain/energy-strikes/STRIKES.tsv: strike_id, Date, Facility, Region of every data row (other columns padded 'x'). The diff reads only these four.
+strike_id	Date	c2	c3	Facility	Region	c6	c7	c8	c9	c10	c11	c12	c13	c14	c15
+RU-20260223-DRUZHBA1	2026-02-23	x	x	Druzhba-1 pump (Kaleykino)	Tatarstan	x	x	x	x	x	x	x	x	x	x
+RU-20260322-PRIMORSK	2026-03-22	x	x	Primorsk	Leningrad	x	x	x	x	x	x	x	x	x	x
+RU-20260324-USTLUGA	2026-03-24	x	x	Ust-Luga	Leningrad	x	x	x	x	x	x	x	x	x	x
+RU-20260329-PRIMORSK	2026-03-29	x	x	Primorsk	Leningrad	x	x	x	x	x	x	x	x	x	x
+RU-20260406-NOVOROSSIYSK	2026-04-06	x	x	Novorossiysk (Sheskharis)	Krasnodar	x	x	x	x	x	x	x	x	x	x
+RU-20260420-TUAPSE	2026-04-20	x	x	Tuapse	Krasnodar	x	x	x	x	x	x	x	x	x	x
+RU-20260505-KIRISHI	2026-05-05	x	x	Kirishi (KINEF)	Leningrad	x	x	x	x	x	x	x	x	x	x
+RU-20260514-VOLGOGRAD	2026-05-14	x	x	Volgograd (Lukoil)	Volgograd	x	x	x	x	x	x	x	x	x	x
+RU-20260515-RYAZAN	2026-05-15	x	x	Ryazan	Ryazan	x	x	x	x	x	x	x	x	x	x
+RU-20260517-MNPZ	2026-05-17	x	x	Moscow MNPZ (Kapotnya)	Moscow	x	x	x	x	x	x	x	x	x	x
+RU-20260519-YANOS	2026-05-19	x	x	Yaroslavl (YANOS)	Yaroslavl	x	x	x	x	x	x	x	x	x	x
+RU-20260520-NORSI	2026-05-20	x	x	Nizhny Novgorod (NORSI)	Nizhny Novgorod	x	x	x	x	x	x	x	x	x	x
+RU-20260521-UNSPEC	2026-05-21	x	x	(refinery, unspecified)	?	x	x	x	x	x	x	x	x	x	x
+RU-20260531-SARATOV	2026-05-31	x	x	Saratov	Saratov	x	x	x	x	x	x	x	x	x	x
+RU-202605xx-SYZRAN	2026-05-??	x	x	Syzran	Samara	x	x	x	x	x	x	x	x	x	x
+RU-20260610-KUIBYSHEV	2026-06-10	x	x	Kuibyshev	Samara	x	x	x	x	x	x	x	x	x	x
+RU-20260612-TANEKO	2026-06-12	x	x	Taneko (Nizhnekamsk)	Tatarstan	x	x	x	x	x	x	x	x	x	x
+RU-20260612-TAIFNK	2026-06-12	x	x	Taif-NK	Tatarstan	x	x	x	x	x	x	x	x	x	x
+RU-20260612-TOGLIATTI	2026-06-12	x	x	Togliattikauchuk	Samara	x	x	x	x	x	x	x	x	x	x
+RU-20260616-MNPZ	2026-06-16	x	x	Moscow MNPZ (Kapotnya)	Moscow	x	x	x	x	x	x	x	x	x	x
+RU-20260618-MNPZ	2026-06-18	x	x	Moscow MNPZ (Kapotnya)	Moscow	x	x	x	x	x	x	x	x	x	x
+RU-20260618-GUKOVO	2026-06-18	x	x	Gukovo oil depot	Rostov	x	x	x	x	x	x	x	x	x	x
+RU-20260616-POLTAVSKAYA	2026-06-16	x	x	Poltavskaya oil depot	Krasnodar	x	x	x	x	x	x	x	x	x	x
+RU-20260620-TYUMEN	2026-06-20	x	x	Tyumen refinery	Tyumen (W.Siberia)	x	x	x	x	x	x	x	x	x	x
+RU-20260620-HLIBIVKA	2026-06-20	x	x	Hlibivka underground gas storage	Crimea (occupied)	x	x	x	x	x	x	x	x	x	x
+RU-20260523-NOVOROSSIYSK	2026-05-23	x	x	Novorossiysk (Sheskharis) + Grushovaya depot	Krasnodar	x	x	x	x	x	x	x	x	x	x
+RU-20260608-NOVOROSSIYSK	2026-06-08	x	x	Novorossiysk (Sheskharis) / Grushovaya	Krasnodar	x	x	x	x	x	x	x	x	x	x
+RU-20260620-KAVKAZ	2026-06-20	x	x	Port Kavkaz	Krasnodar (Azov/Black Sea)	x	x	x	x	x	x	x	x	x	x
+RU-20260625-PRIMORSK	2026-06-25	x	x	Primorsk	Leningrad	x	x	x	x	x	x	x	x	x	x
+RU-20260704-STPETERSBURG	2026-07-04	x	x	St Petersburg region: PNT oil terminal (Kirovsky) + Baltic port + Vysotsk + Kronstadt naval	Leningrad	x	x	x	x	x	x	x	x	x	x
+RU-20260706-VYSOTSK	2026-07-06	x	x	Vysotsk oil port	Leningrad (Baltic)	x	x	x	x	x	x	x	x	x	x
+RU-20260710-USTLUGA-NOVATEK	2026-07-10	x	x	NOVATEK-Ust-Luga oil/condensate complex	Leningrad (Baltic)	x	x	x	x	x	x	x	x	x	x
+RU-20260616-UFA-NOVOIL	2026-06-16	x	x	Bashneft-Novoil refinery (Ufa hub)	Bashkortostan	x	x	x	x	x	x	x	x	x	x
+RU-20260625-UFA	2026-06-25	x	x	Bashneft-Ufaneftekhim + (prob.) Bashneft-UNPZ (Ufa hub)	Bashkortostan	x	x	x	x	x	x	x	x	x	x
+RU-20260701-UFA	2026-07-01	x	x	Ufa refinery (Bashneft, plant unspecified)	Bashkortostan	x	x	x	x	x	x	x	x	x	x
+RU-20260706-OMSK	2026-07-06	x	x	Omsk refinery	Omsk (W. Siberia)	x	x	x	x	x	x	x	x	x	x
+RU-20260321-SARATOV	2026-03-21	x	x	Saratov refinery	Saratov	x	x	x	x	x	x	x	x	x	x
+RU-20260708-SARATOV	2026-07-08	x	x	Saratov refinery	Saratov	x	x	x	x	x	x	x	x	x	x
+RU-20260712-SYZRAN	2026-07-12	x	x	Syzran refinery	Samara	x	x	x	x	x	x	x	x	x	x
+RU-20260721-CPC-NOVOROSSIYSK	2026-07-21	x	x	CPC Black Sea marine terminal (nr Novorossiysk)	Novorossiysk/Black Sea	x	x	x	x	x	x	x	x	x	x
+RU-20260702-KSTOVO	2026-07-02	x	x	LUKOIL-Nizhegorodnefteorgsintez (Kstovo)	Nizhny Novgorod	x	x	x	x	x	x	x	x	x	x
+RU-20260709-ILSKY	2026-07-09	x	x	Ilsky Oil Refinery	Krasnodar	x	x	x	x	x	x	x	x	x	x
+RU-20260710-TAGANROG	2026-07-10	x	x	Taganrog oil terminal + Azov fuel depot	Rostov	x	x	x	x	x	x	x	x	x	x
+RU-20260713-SALAVAT	2026-07-13	x	x	Gazprom Neftekhim Salavat	Bashkortostan	x	x	x	x	x	x	x	x	x	x
+RU-20260715-BLACKSEA-TANKERS	2026-07-15	x	x	Shadow-fleet tankers (Louise 1, Banda +~20 vessels; +7/17 2 tankers/gas carrier/tug)	Black Sea	x	x	x	x	x	x	x	x	x	x
+RU-20260722-NSOIL-ULYANOVSK	2026-07-22	x	x	NS-Oil Refinery (Novospasskoye)	Ulyanovsk	x	x	x	x	x	x	x	x	x	x
+RU-20260722-TUYMAZY-PUMP	2026-07-22	x	x	Subkhankulovo LPDS (linear production-dispatch station), Tuymazy district — Transneft-Ural trunk-pipeline node [name resolved 9/8; was 'Oil pumping station (Tuymazy)']	Bashkortostan	x	x	x	x	x	x	x	x	x	x
+RU-20260722-ARMAVIR-DEPOT	2026-07-22	x	x	Oil depot (Armavir)	Krasnodar	x	x	x	x	x	x	x	x	x	x
+RU-20260707-KRASNODARSKAYA-GAS	2026-07-07	x	x	Krasnodarskaya compressor station (Blue Stream)	Krasnodar	x	x	x	x	x	x	x	x	x	x
+RU-20260722-SHESKHARIS	2026-07-22	x	x	Sheskharis crude-export terminal (Novorossiysk)	Krasnodar	x	x	x	x	x	x	x	x	x	x
+RU-20260725-TYUMEN	2026-07-25	x	x	Tyumen Oil Refinery	Tyumen (W. Siberia)	x	x	x	x	x	x	x	x	x	x
+RU-20260727-ROSTOV-TERMINAL	2026-07-27	x	x	Export terminal, Rostov-on-Don + Taganrog	Rostov	x	x	x	x	x	x	x	x	x	x
+RU-20260727-SARAPUL-YAROSLAVL	2026-07-27	x	x	Sarapul oil reserve facility (Udmurtia) + Yaroslavl Oblast oil facilities	Udmurtia/Yaroslavl	x	x	x	x	x	x	x	x	x	x
+RU-20260729-PERM-LUKOIL	2026-07-29	x	x	Lukoil-Permnefteorgsintez	Perm	x	x	x	x	x	x	x	x	x	x
+RU-20260729-RYAZAN	2026-07-29	x	x	Ryazan Oil Refinery	Ryazan	x	x	x	x	x	x	x	x	x	x
+RU-20260730-CPC-TANKERS	2026-07-30	x	x	NISSOS SIFNOS (loading at SPM-3) + MARATHI (awaiting berth), CPC Marine Terminal	Black Sea/Novorossiysk	x	x	x	x	x	x	x	x	x	x
+RU-20260719-GOLDEN-LEO	2026-07-19	x	x	Golden Leo (grain cargo ship) — struck 7/19, SANK 7/26	Black Sea off Odesa	x	x	x	x	x	x	x	x	x	x
+RU-20260731-VOLGOGRAD-LUKOIL	2026-07-31	x	x	Lukoil-Volgogradneftepererabotka	Volgograd	x	x	x	x	x	x	x	x	x	x
+RU-20260801-UFANEFTEKHIM	2026-08-01	x	x	Ufaneftekhim	Bashkortostan (Ufa)	x	x	x	x	x	x	x	x	x	x
+RU-20260802-BASHNEFT-UNPZ	2026-08-02	x	x	Bashneft-UNPZ (Ufa Refinery)	Bashkortostan (Ufa)	x	x	x	x	x	x	x	x	x	x
+RU-20260805-BASHNEFT-NOVOIL	2026-08-05	x	x	Bashneft-Novoil	Bashkortostan (Ufa)	x	x	x	x	x	x	x	x	x	x
+RU-20260806-YAROSLAVL-YANOS	2026-08-06	x	x	Slavneft-YANOS (Yaroslavl Refinery)	Yaroslavl	x	x	x	x	x	x	x	x	x	x
+RU-20260808-ILSKY	2026-08-08	x	x	Ilsky Refinery	Krasnodar	x	x	x	x	x	x	x	x	x	x
+RU-20260808-SYZRAN	2026-08-08	x	x	Syzran Refinery	Samara	x	x	x	x	x	x	x	x	x	x
+RU-20260809-SARATOV	2026-08-09	x	x	Saratov Refinery	Saratov	x	x	x	x	x	x	x	x	x	x
+RU-20260810-TANECO-NIZHNEKAMSK	2026-08-10	x	x	Taneco Refinery, Nizhnekamsk	Tatarstan	x	x	x	x	x	x	x	x	x	x
+RU-20260811-ORSK	2026-08-11	x	x	Orsknefteorgsintez	Orenburg (Orsk)	x	x	x	x	x	x	x	x	x	x
+RU-20260812-SHESKHARIS-RESTRIKE	2026-08-12	x	x	Sheskharis complex (RE-STRUCK) + Black Sea Fleet naval base (non-oil, same night)	Novorossiysk, Krasnodar Krai	x	x	x	x	x	x	x	x	x	x
+RU-20260813-SALAVAT	2026-08-13	x	x	Gazprom Neftekhim Salavat	Bashkortostan (Salavat)	x	x	x	x	x	x	x	x	x	x
+RU-20260814-SHESKHARIS-HALT	2026-08-14	x	x	Sheskharis complex	Novorossiysk	x	x	x	x	x	x	x	x	x	x
+RU-20260816-SKIROS-CPC	2026-08-16	x	x	Skiros (Greek-flagged Suezmax, ~1M bbl) — struck AT the CPC marine terminal after loading	Novorossiysk, Krasnodar Krai	x	x	x	x	x	x	x	x	x	x
+RU-20260730-TAMANNEFTEGAZ	2026-07-30	x	x	Tamanneftegaz terminal (OTEKO Group), Port of Taman	Krasnodar Krai (Volna)	x	x	x	x	x	x	x	x	x	x
+RU-20260819-TAMANNEFTEGAZ-RESTRIKE	2026-08-19	x	x	Tamanneftegaz terminal (OTEKO) — RE-STRUCK (storage tanks + infrastructure)	Krasnodar Krai (Volna)	x	x	x	x	x	x	x	x	x	x
+RU-20260819-BASHNEFT-UNPZ-RESTRIKE	2026-08-19	x	x	Bashneft-UNPZ (Ufa Refinery) — AVT-6 unit RE-STRUCK	Bashkortostan (Ufa)	x	x	x	x	x	x	x	x	x	x
+RU-20260820-TANECO-RESTRIKE	2026-08-20	x	x	Taneco Refinery, Nizhnekamsk — RE-STRUCK (multiple hits, fire)	Tatarstan	x	x	x	x	x	x	x	x	x	x
+RU-20260821-PERM-LUKOIL	2026-08-21	x	x	Lukoil Perm refinery (Permnefteorgsintez)	Perm Krai	x	x	x	x	x	x	x	x	x	x
+RU-20260824-SHADOWFLEET-2HULLS	2026-08-24	x	x	Two Russian 'shadow fleet' vessels — a bulk carrier and a tanker	Black Sea / Sea of Azov	x	x	x	x	x	x	x	x	x	x
+RU-20260825-CHEMTANKER-YALTA	2026-08-25	x	x	Hong Kong-flagged chemical tanker	Black Sea (SE of Yalta, Crimea)	x	x	x	x	x	x	x	x	x	x
+RU-20260826-AFIPSKY	2026-08-26	x	x	Afipsky refinery	Krasnodar Krai	x	x	x	x	x	x	x	x	x	x
+RU-20260827-MSC-ULSAN-III	2026-08-27	x	x	MSC Ulsan III (containership)	Black Sea, en route to Turkey	x	x	x	x	x	x	x	x	x	x
+RU-20260827-DOMINICAN-SINKING	2026-08-27	x	x	PROGRESS IV — Dominican Republic-flagged merchant vessel, cargo SUGAR — caught fire and SANK [RESOLVED 9/8; was 'Dominican Republic-flagged vessel']	Black Sea, Romania's EEZ, 20 nm SE of Sfântu Gheorghe (Danube delta)	x	x	x	x	x	x	x	x	x	x
+RU-20260828-YANOS-YAROSLAVL	2026-08-28	x	x	Slavneft-YANOS (Yaroslavl refinery)	Yaroslavl Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260901-UST-LUGA-RESTRIKE	2026-09-01	x	x	Ust-Luga port area — RE-STRUCK	Leningrad Oblast (Baltic)	x	x	x	x	x	x	x	x	x	x
+RU-20260901-OMSKIY-107	2026-09-01	x	x	OMSKIY-107 — Russian-flagged cargo vessel	Black Sea off Novorossiysk; later ran aground off Alaçalı Beach near Istanbul	x	x	x	x	x	x	x	x	x	x
+RU-20260902-BARYON	2026-09-02	x	x	MV BARYON — container ship, IMO 9151412 (Guinea-Bissau flag per Palaemon)	Black Sea, Novorossiysk -> Karachi	x	x	x	x	x	x	x	x	x	x
+RU-20260903-SIREN	2026-09-03	x	x	SIREN — Liberian-flagged CRUDE OIL TANKER, Eurotankers Inc. (Piraeus), built 2009 Samsung HI	Black Sea, underway (position not published)	x	x	x	x	x	x	x	x	x	x
+RU-20260903-NEFRIT-SOCHI	2026-09-03	x	x	NEFRIT — Russian-flagged multipurpose offshore support vessel (oil/gas offshore operations, cargo/personnel, subsea work)	Port of Sochi, Krasnodar Krai	x	x	x	x	x	x	x	x	x	x
+RU-20260904-SOCHI-DEPOTS	2026-09-04	x	x	Sochi fuel depots: Rosneft-Kubannefteprodukt (Adler, ~100 m from Sochi airport) + a Lukoil depot (Sirius)	Sochi / Adler / Sirius, Krasnodar Krai	x	x	x	x	x	x	x	x	x	x
+RU-20260906-RYAZAN	2026-09-06	x	x	Ryazan Oil Refinery (Rosneft)	Ryazan Oblast, ~500 km from Ukraine	x	x	x	x	x	x	x	x	x	x
+RU-20260907-PERM-LUKOIL	2026-09-07	x	x	LUKOIL-Permnefteorgsintez (Perm refinery)	Perm Krai, >1,500 km from Ukraine	x	x	x	x	x	x	x	x	x	x
+RU-20260907-TATARSTAN	2026-09-07	x	x	Tatarstan refinery — FACILITY NOT ESTABLISHED (Nizhnekamsk cluster: Taneco 300 kb/d, Tatneft; TAIF-NK 145 kb/d, independent)	Tatarstan (Nizhnekamsk industrial zone per censor.net footage)	x	x	x	x	x	x	x	x	x	x
+RU-20260908-SARATOV	2026-09-08	x	x	Saratov Oil Refinery (Rosneft) — Russia's oldest, f. 1934	Saratov Oblast, ~460 km from the border	x	x	x	x	x	x	x	x	x	x
+RU-20260906-LADY-MARIIA-MED	2026-09-06	x	x	LADY MARIIA — Russian-flagged ro-ro (MG-Flot; US- and Ukraine-sanctioned; Novorossiysk-Tartus weapons route per HUR) + an unnamed Russian-flagged cargo vessel struck 9/5	Mediterranean Sea near Crete (Oran, Algeria -> Syria)	x	x	x	x	x	x	x	x	x	x
+RU-20260901-RUSSIAN-COUNTER-CARGO	2026-09-01	x	x	Ukraine-bound / Ukrainian-port cargo shipping: 2 dry-cargo vessels at Yuzhny + 1 in open sea (9/1); 2 cargo vessels off Odesa (9/3)	Yuzhny (Pivdennyi) / off Odesa	x	x	x	x	x	x	x	x	x	x
+RU-20260624-KSTOVO-NORSI	2026-06-24	x	x	LUKOIL-Nizhegorodnefteorgsintez (NORSI, Kstovo) — Russia's 4th-largest refinery, 2nd-largest gasoline producer	Nizhny Novgorod Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260801-YANINA-SUNK	2026-08-01	x	x	YANINA — Russian-flagged 962-TEU container ship (FESCO / Rosatom), IMO 9301304	Black Sea, ~130 nm off Novorossiysk, international waters	x	x	x	x	x	x	x	x	x	x
+RU-20260801-BOURDA-TAMAN	2026-08-01	x	x	BOURDA — Liberian-flagged, Greek-owned Aframax, 105,600 dwt, IMO 9312846	Black Sea near Taman (Port of Taman approaches)	x	x	x	x	x	x	x	x	x	x
+RU-20260802-SARATOV	2026-08-02	x	x	Saratov Oil Refinery (Rosneft)	Saratov Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260826-KSTOVO-NORSI	2026-08-26	x	x	LUKOIL-Nizhegorodnefteorgsintez (NORSI, Kstovo) — Russia's 4th-largest refinery, up to ~11% of national gasoline output	Nizhny Novgorod Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260909-NOVOROSSIYSK-OIL-TERMINAL	2026-09-09	x	x	NOVOROSSIYSK FUEL OIL TERMINAL — NAMED 2026-09-15 by Palaemon Maritime (7-13 Sep bulletin). ⛔ NOT Sheskharis, and NOT a crude terminal: this is the PRODUCTS (fuel-oil) terminal.	Novorossiysk, Krasnodar Krai	x	x	x	x	x	x	x	x	x	x
+RU-20260911-SARATOV	2026-09-11	x	x	Saratov Oil Refinery (Rosneft)	Saratov Oblast, ~460 km from the border	x	x	x	x	x	x	x	x	x	x
+RU-20260913-SLAVYANSK-ECO	2026-09-13	x	x	Slavyansk Oil Refinery (Slavyansk ECO LLC) — one of the largest independent refineries in southern Russia	Slavyansk-on-Kuban, Krasnodar Krai	x	x	x	x	x	x	x	x	x	x
+RU-20260913-TANECO	2026-09-13	x	x	TANECO refinery (Tatneft) — among Russia's largest and most modern	Nizhnekamsk, Republic of Tatarstan, ~1,000+ km from Ukraine	x	x	x	x	x	x	x	x	x	x
+RU-20260915-SYZRAN	2026-09-15	x	x	Syzran Oil Refinery (Rosneft)	Syzran, Samara Oblast, ~700 km from Ukraine	x	x	x	x	x	x	x	x	x	x
+RU-20260910-MAKHACHKALA	2026-09-10	x	x	Makhachkala Sea Commercial Port — oil infrastructure	Makhachkala, Republic of Dagestan — ⚠️ CASPIAN SEA, a NEW BASIN for this campaign	x	x	x	x	x	x	x	x	x	x
+RU-20260913-KOMYSH-UNNAMED	2026-09-13	x	x	Unidentified merchant vessel	Komysh Burunska, occupied Crimea	x	x	x	x	x	x	x	x	x	x
+RU-20260917-YANOS-YAROSLAVL	2026-09-17	x	x	Slavneft-YANOS (Yaroslavl refinery / Slavneft-Yaroslavnefteorgsintez) - AVT-3 primary crude unit damaged	Yaroslavl Oblast, ~250 km NE of Moscow	x	x	x	x	x	x	x	x	x	x
+RU-20260908-CPC-SPM	2026-09-08	x	x	CPC (Caspian Pipeline Consortium) Marine Terminal, Yuzhnaya Ozereyevka nr Novorossiysk - loading suspended at SPM-2 and SPM-3	Novorossiysk, Krasnodar Krai (Black Sea)	x	x	x	x	x	x	x	x	x	x
+RU-20260909-NOVY-URENGOY-GCTP	2026-09-09	x	x	Novy Urengoy Gas Condensate Treatment Plant (GCTP)	Yamalo-Nenets AO, Western Siberia — ~3,200 km from Ukraine, a RANGE RECORD for this campaign	x	x	x	x	x	x	x	x	x	x
+RU-20260909-PUROVSKY-GCPP	2026-09-09	x	x	Purovsky Gas Condensate Processing Plant (Novatek)	Yamalo-Nenets AO, Western Siberia	x	x	x	x	x	x	x	x	x	x
+RU-20260911-VOLGOGRAD-AREA	2026-09-11	x	x	Area strike near the Volgograd Oil Refinery (Lukoil-Volgogradneftepererabotka) — ⛔ THE REFINERY ITSELF IS NOT ESTABLISHED AS HIT	Volgograd, Krasnoarmeysky district	x	x	x	x	x	x	x	x	x	x
+RU-20260912-TAGANROG-POL	2026-09-12	x	x	Fuel-and-lubricants (POL) storage tank, Taganrog military airfield	Rostov Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260830-KINEF-KIRISHI	2026-08-30	x	x	KINEF / Kirishinefteorgsintez (Surgutneftegas) — RUSSIA'S SECOND-LARGEST REFINERY after Omsk	Kirishi, Leningrad Oblast (Baltic hinterland; feeds Primorsk and Ust-Luga)	x	x	x	x	x	x	x	x	x	x
+RU-20260912-ARMADA-LEADER	2026-09-12	x	x	ARMADA LEADER — IMO 9260483, Russian-flagged OIL-PRODUCTS TANKER, built 2002, SANCTIONED SHADOW-FLEET UNIT, laden with oil products	Black Sea off Sochi	x	x	x	x	x	x	x	x	x	x
+RU-20260908-TEDY-TUG	2026-09-08	x	x	TEDY — Somali-flagged tug (Mert Marine). Struck off Odesa, then struck TWICE MORE while transiting to Constanta	Off Odesa -> en route Constanta, Black Sea	x	x	x	x	x	x	x	x	x	x
+RU-20260917-TANZANIA-CARGO	2026-09-17	x	x	UNNAMED Tanzania-flagged cargo ship, inbound to a Ukrainian port. ⛔ NAME AND IMO WITHHELD by Ukrainian authorities; crew nationalities also withheld	Black Sea, under way to 'one of Ukraine's ports' — port and territorial waters NOT ESTABLISHED	x	x	x	x	x	x	x	x	x	x
+RU-20260913-SAPPHIRE-SAR	2026-09-13	x	x	SAPPHIRE / Sapfir — Ukrainian STATE SEARCH-AND-RESCUE TUG, conventionally marked as a SAR vessel	A port in Odesa region, Black Sea	x	x	x	x	x	x	x	x	x	x
+RU-20260915-IZMAIL-CHORNOMORSK	2026-09-15	x	x	A TANKER and a FERRY struck at two Ukrainian ports. ⛔ SOURCE CONFLICT ON THE PAIRING: Clearwater places the tanker at Chornomorsk and the ferry at Izmail; the Russian MoD/Sputnik reverses it (tanker at Izmail, claimed carrying fuel and lubricants for Ukrainian forces)	Chornomorsk + Izmail, Ukrainian Black Sea / Danube ports	x	x	x	x	x	x	x	x	x	x
+RU-20260920-MOSCOW-REFINERY	2026-09-20	x	x	Moscow Oil Refinery / Gazpromneft-Moscow (Kapotnya)	Kapotnya, Moscow	x	x	x	x	x	x	x	x	x	x
+RU-20260919-KASPIYSK	2026-09-19	x	x	Kaspiysk port area — TARGET NOT ESTABLISHED (Caspian Flotilla naval base / port)	Kaspiysk, Republic of Dagestan — ⚠️ CASPIAN SEA	x	x	x	x	x	x	x	x	x	x
+RU-20260919-ODESA-VESSELS-RU	2026-09-19	x	x	Dry-cargo and TANKER vessels at Odesa (Russia alleges military supplies) — names NOT established	Odesa, Ukraine (Black Sea)	x	x	x	x	x	x	x	x	x	x
+RU-20260920-ODESA-IZMAIL-RU	2026-09-20	x	x	Izmail port infrastructure + a bulk carrier at Odesa port	Izmail (Danube) + Odesa, Ukraine	x	x	x	x	x	x	x	x	x	x
+RU-20260922-KUIBYSHEV	2026-09-22	x	x	Kuibyshev Oil Refinery	Samara Oblast (~910 km from border)	x	x	x	x	x	x	x	x	x	x
+RU-20260922-BASHNEFT-UNPZ	2026-09-22	x	x	Bashneft-UNPZ (Ufa Refinery)	Bashkortostan (Ufa; ~1,300 km)	x	x	x	x	x	x	x	x	x	x
+RU-20260923-UFA-AREA-UNCONFIRMED	2026-09-23	x	x	Ufa refinery AREA — possibly the adjacent thermal power plant	Bashkortostan (Ufa)	x	x	x	x	x	x	x	x	x	x
+RU-20260923-CARGO-SHIP-RU	2026-09-23	x	x	Commercial cargo ship (name not established); separately Ukrainian border guards evacuated 15 crew from a vessel attacked by Russia in the Black Sea (possibly the same event)	Black Sea / Ukrainian waters	x	x	x	x	x	x	x	x	x	x
+RU-20260924-KAGALNITSKY-DEPOT	2026-09-24	x	x	Kagalnitsky oil depot	Rostov Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260924-NOVOTITAROVSKAYA-DEPOT	2026-09-24	x	x	Novotitarovskaya oil depot	Krasnodar Krai (Dinskoy district)	x	x	x	x	x	x	x	x	x	x
+RU-20260925-NOVOSHAKHTINSK	2026-09-25	x	x	Novoshakhtinsk Oil Products Plant	Rostov Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260925-PERM-LUKOIL	2026-09-25	x	x	Lukoil-Permnefteorgsintez (PNOS)	Perm Krai (~1,450-1,500 km from border)	x	x	x	x	x	x	x	x	x	x
+RU-20260926-ILSKY	2026-09-26	x	x	Ilsky Refinery	Krasnodar Krai (Seversky district)	x	x	x	x	x	x	x	x	x	x
+RU-20260928-KRASNODAR-DEPOTS-x4	2026-09-28	x	x	Four oil depots: Pavlovskaya, Edelweiss-95, Din-Yug-Oil, Angelinskaya	Krasnodar Krai (3 districts per regional HQ)	x	x	x	x	x	x	x	x	x	x
+RU-20260928-BLACK-SEA-TARGET-UNIDENTIFIED	2026-09-28	x	x	'A target in the Black Sea' — not identified	Black Sea	x	x	x	x	x	x	x	x	x	x
+RU-20260927-AROYAT	2026-09-27	x	x	Bulk carrier AROYAT (IMO 9151395, Palau flag; mgr Kiva Marine, Istanbul)	Black Sea (sea area not established), bound for a Russian port	x	x	x	x	x	x	x	x	x	x
+RU-20261002-VOLGOGRAD-LUKOIL	2026-10-02	x	x	Lukoil-Volgogradneftepererabotka (Volgograd refinery)	Volgograd Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20261002-SAMARA-LPDS-PROSVET	2026-10-02	x	x	LPDS 'Samara' (linear production-dispatch station) near Prosvet — trunk-pipeline node: storage + dispatch for four trunk lines (W. Siberia, Tatarstan, Orenburg, Kazakhstan); described as Europe's largest oil tank complex (Meduza)	Samara Oblast (near Prosvet village)	x	x	x	x	x	x	x	x	x	x
+RU-20261006-AFRAMAX-RIO-SOCHI	2026-10-06	x	x	AFRAMAX RIO (name per Mash via Moscow Times; 'Aframax Rea' per Russian Telegram via Kyiv Independent — name CONTESTED) — Liberia-flagged crude tanker (Aframax); on Ukraine's NSDC shadow-fleet sanctions list since 2026-02-12 (not on EU/allied lists); reportedly 95-100 kt oil aboard	Black Sea ~11 km off Sochi (Crimean Wind satellite read: drifting in Russian territorial waters), near Nizhneimeretinskaya Bay	x	x	x	x	x	x	x	x	x	x
+RU-20261008-SALAVAT	2026-10-08	x	x	Gazprom Neftekhim Salavat refinery / petrochemical complex	Salavat, Bashkortostan (~1,400 km from the border)	x	x	x	x	x	x	x	x	x	x
+RU-20260930-UNNAMED-VESSEL	2026-09-30	x	x	Unnamed vessel — 'reportedly a Russian vessel, possibly an oil tanker'; identity and flag NOT established	Black Sea (sea area not established)	x	x	x	x	x	x	x	x	x	x
+RU-20261006-BULGARIA-EEZ-RU	2026-10-06	x	x	ALFA WATAN (Togo flag) — SANK, crew fate unknown; ABLE (Palau flag) — fire, 18 crew rescued by a Bulgarian ferry, 2 seriously injured. Hull types not given. Same day: a Marshall Islands-flagged ship carrying rapeseed oil hit off Odesa (Gov. Kiper: Russian drone; 1 killed, 7 injured)	Black Sea ~112 km off Bulgaria — reportedly inside Bulgaria's EEZ (EEZ, not territorial waters)	x	x	x	x	x	x	x	x	x	x
+RU-20261004-RU-MOD-2-VESSELS	2026-10-04	x	x	Two vessels in the Black Sea (names not established) + a Kyiv bridge, per Russian MoD	Black Sea (sea area not established)	x	x	x	x	x	x	x	x	x	x
+RU-20261005-CARGO-SHIP-RU	2026-10-05	x	x	Cargo ship (name not established) — captain killed	Black Sea	x	x	x	x	x	x	x	x	x	x
+RU-20261006-VOLODARSKAYA-LPDS	2026-10-06	x	x	Volodarskaya LPDS (linear production-dispatch station), Konstantinovo, Ramensky district — products-pipeline depot/dispatch hub (~3 Mt/yr fuel per Ukrainian outlets)	Moscow Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20261008-OMSK	2026-10-08	x	x	Gazprom Neft Omsk refinery — Russia's largest	Omsk Oblast (~2,500 km)	x	x	x	x	x	x	x	x	x	x
+RU-20261009-UKHTA	2026-10-09	x	x	Lukoil-Ukhta refinery (Lukoil-Ukhtaneftepererabotka)	Komi Republic (~1,900 km)	x	x	x	x	x	x	x	x	x	x
+RU-20261009-BELGOROD-DEPOT	2026-10-09	x	x	Oil-products depot north of Belgorod	Belgorod Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20261010-ROSTOV-NZNP-TERMINAL	2026-10-10	x	x	NZNP Oil Loading Terminal (ex-'Yug Rusi' terminal), the Novoshakhtinsk refinery's products-export loading terminal, Zheleznodorozhny district, Rostov-on-Don. Identified by ASTRA OSINT geolocation of residents' footage; the governor does NOT name the site	Rostov Oblast (Rostov-on-Don, Don river port)	x	x	x	x	x	x	x	x	x	x
+RU-20261010-AZOV-PORT-2-VESSELS	2026-10-10	x	x	Two vessels damaged 'in Azov' (names, types, flags NOT given; berth vs roadstead NOT stated). The same post reports a fire at 'warehouse industrial facilities' without saying where	Rostov Oblast (Azov: 'в порту Азов', i.e. IN PORT, per PortNews 10/10 09:44 and Militarnyi 10/10 10:59; berth NOT named)	x	x	x	x	x	x	x	x	x	x
+RU-20261010-SAMARA-LPDS-PROSVET	2026-10-10	x	x	LPDS 'Samara' near Prosvet: the same site as RU-20261002-SAMARA-LPDS-PROSVET	Samara Oblast (near Prosvet)	x	x	x	x	x	x	x	x	x	x
+RU-20261004-ASTRAKHAN-GPZ	2026-10-04	x	x	Astrakhan gas processing plant (gas-condensate processing; produces motor fuels and sulphur)	Astrakhan Oblast (Caspian)	x	x	x	x	x	x	x	x	x	x
+RU-20261013-BULGARIA-COAST-2-VESSELS	2026-10-13	x	x	Two merchant vessels: CHELSEA 3 (Maltese-flagged, Ukrainian-owned CARGO ship, Giresun→Giurgiulesti; damaged, 15 crew rescued to Varna) and a second vessel (unnamed in Militarnyi; a Telegram roundup names dry-cargo AZOV CONCORD — NOT verified) that SANK; 11 crew missing (Kyiv Independent 10/13; PM Radev 'absolutely unacceptable')	Western Black Sea off Bulgaria: Chelsea 3 33 km east of Byala; the second vessel 17 nm east of Cape Shabla; EEZ not stated	x	x	x	x	x	x	x	x	x	x
+RU-20261014-SARATOV-ENERGY-UNIDENTIFIED	2026-10-14	x	x	Unidentified 'energy infrastructure facility' (hit first, per Exilenova+), a Sberbank data centre and a 'logistics terminal' — site names not established	Saratov Oblast (Saratov city area; NASA FIRMS fires in the industrial area per Militarnyi)	x	x	x	x	x	x	x	x	x	x
+RU-20261015-RYAZAN	2026-10-15	x	x	Ryazan Oil Refinery (Rosneft) — the governor says 'an oil refinery'; Reuters, Moscow Times and Meduza name the Ryazan refinery	Ryazan Oblast, ~500 km from Ukraine	x	x	x	x	x	x	x	x	x	x
+RU-20261016-SURGUT-ZSK	2026-10-16	x	x	Surgut Condensate Stabilisation Plant named after V. Chernomyrdin (Surgut ZSK) — PROBABLE: named by Exilenova+/Supernova+ and residents; the governor did not name the enterprise	Surgut district, Khanty-Mansi AO-Yugra (~2,400 km from Ukraine per outlets)	x	x	x	x	x	x	x	x	x	x
+RU-20261018-STPETERSBURG-PNT	2026-10-18	x	x	Petersburg Oil Terminal (AO PNT) — oil-products transshipment/export terminal in the Big Port of St Petersburg; loads SEA TANKERS at deepwater berths 112-A/112-V (40k DWT) and PNT-3/PNT-4 (100k DWT) per the operator's own shipment page (oilterminal.ru, undated); dark and light products, inflow mainly rail + Kirishi diesel pipeline	St Petersburg (Gulf of Finland / Neva Bay seaport)	x	x	x	x	x	x	x	x	x	x
+RU-20261018-RUCHYI-DEPOT	2026-10-18	x	x	Ruchyi oil depot (neftebaza 'Ruchyi') + industrial warehouses, Kolpinsky district per the governor	St Petersburg	x	x	x	x	x	x	x	x	x	x
+RU-20261020-TAMBOV-NIKOLSKOYE-LPDS	2026-10-20	x	x	Nikolskoye linear production-dispatch station (LPDS) — Druzhba trunk-pipeline transit node; identified by Astra from eyewitness footage; the governor said only 'one of the enterprises in the Michurinsky district'	Tambov Oblast, Michurinsky district	x	x	x	x	x	x	x	x	x	x
+RU-20261014-SULINA-YARA-J	2026-10-14	x	x	YARA J — Comoros-flagged chemical/oil tanker, EMPTY of cargo; caught fire	Western Black Sea off Sulina (Danube mouth), Romania	x	x	x	x	x	x	x	x	x	x
+RU-20261015-SULINA-WINE-TRADER	2026-10-15	x	x	WINE TRADER — San Marino-flagged CHEMICAL TANKER, empty; 7 of 12 crew missing (reports differ)	~13 nm SE of Sulina, Romania (Black Sea, Danube approach anchorage)	x	x	x	x	x	x	x	x	x	x
+RU-20261023-CONSTANTA-KHORYV	2026-10-23	x	x	KHORYV (IMO 8138712), Comoros-flagged, built 1983 as an ORE-OIL carrier; carrying ferrous metals from Eregli (Turkey). Sources split on type: United24 says 'civilian tanker', Marine Insight says cargo ship	~13 nm off Constanta, Romania, western Black Sea	x	x	x	x	x	x	x	x	x	x
+RU-20261028-SHABLA-CONTAINERSHIP	2026-10-28	x	x	Unnamed Liberian-flagged containership (minister's description; the same article later says 'bulk carrier'), owner Contships Management (confirmed the attack); Haifa → Constanta	Bulgarian EEZ, ~20 nm off Shabla, western Black Sea	x	x	x	x	x	x	x	x	x	x
+RU-20260409-KRYMSKAYA-LPDS	2026-04-09	x	x	LPDS/NPS "Krymskaya": the 110 kV substation on the station grounds. Operator Chernomortransneft (Transneft).	Krasnodar Krai (Krymsky district)	x	x	x	x	x	x	x	x	x	x
+RU-20260411-KRYMSKAYA-LPDS	2026-04-11	x	x	LPDS "Krymskaya", Transneft	Krasnodar Krai	x	x	x	x	x	x	x	x	x	x
+RU-20260421-SAMARA-LPDS-PROSVET	2026-04-21	x	x	LPDS "Samara", Prosvet. Transneft-Druzhba per the Moscow Times, as relayed in search results; I did not read that at the article.	Samara Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260423-GORKY-LPDS	2026-04-23	x	x	NPS "Gorky", Meshikha village near Kstovo. Operator Transneft–Upper Volga.	Nizhny Novgorod Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260423-NOVOKUIBYSHEVSK-PETROCHEM	2026-04-23	x	x	Novokuibyshevsk Petrochemical Company	Samara Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260429-PERM-LPDS	2026-04-29	x	x	LPDS "Perm", Transneft, not the Lukoil refinery	Perm Krai	x	x	x	x	x	x	x	x	x	x
+RU-20260430-PERM-LPDS	2026-04-30	x	x	Same site	Perm Krai	x	x	x	x	x	x	x	x	x	x
+RU-20260508-PERM-LPDS	2026-05-08	x	x	LPDS + NPS "Perm", Transneft, struck alongside the Lukoil refinery	Perm Krai	x	x	x	x	x	x	x	x	x	x
+RU-20260518-YAROSLAVL3-LPDS	2026-05-18	x	x	NPS "Yaroslavl-3", Transneft	Yaroslavl Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260529-YAROSLAVL3-LPDS	2026-05-29	x	x	NPS "Yaroslavl-3" (named by Exilenova+), Transneft	Yaroslavl Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260524-VTOROVO-LPDS	2026-05-24	x	x	NPS "Vtorovo", Maryinka, Kameshkovsky district. Transneft–Verkhnyaya Volga.	Vladimir Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260531-LAZAREVO-LPDS	2026-05-31	x	x	NPS "Lazarevo". Operator not named in the article; Transneft per the search summary only.	Kirov Oblast (Urzhum district)	x	x	x	x	x	x	x	x	x	x
+RU-20260608-KRASNYYAR-LPDS	2026-06-08	x	x	LPDS "Krasny Yar", Transneft, Zhirnovsky district	Volgograd Oblast (>500 km from the border)	x	x	x	x	x	x	x	x	x	x
+RU-20260608-KRASNOARMEYSK-LPDS	2026-06-08	x	x	NPS "Krasnoarmeysk"/"Krasnoarmiysk". Operator not named. The prm.ua headline wrongly calls it a refinery; the body says pumping station.	Saratov Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260610-VTOROVO-LPDS	2026-06-10	x	x	NPS "Vtorovo" (see #11)	Vladimir Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260610-LOBKOVO-LPDS	2026-06-10	x	x	NPS "Lobkovo"; operator not named	Vladimir Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260613-YEFIMOVKA-LPDS	2026-06-13	x	x	NPS "Yefimovka"/"Efimovka" (central oil preparation and pumping station). Transneft–Privolga.	Volgograd Oblast (Kotovo district)	x	x	x	x	x	x	x	x	x	x
+RU-20260614-PALKINO-LPDS	2026-06-14	x	x	NPS "Palkino", Transneft Baltika	Yaroslavl Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260627-VTOROVO-LPDS	2026-06-27	x	x	NPS "Vtorovo", Transneft-Upper Volga	Vladimir Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260708-CHERKASSY-LPDS	2026-07-08	x	x	LPDS "Cherkassy", Ufa, in the Transneft-Ural system	Bashkortostan (~1,500 km from the border)	x	x	x	x	x	x	x	x	x	x
+RU-20260822-NOVOKUIBYSHEVSK	2026-08-22	x	x	Novokuibyshevsk refinery, Rosneft. Capacity about 8.8 Mt/yr as stated (nameplate, not barrels).	Samara Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20260224-KALEYKINO-2	2026-02-24	x	x	Druzhba-1 pump station (Kaleykino) — SECOND hit while the 2/23 fire was still burning	Tatarstan	x	x	x	x	x	x	x	x	x	x
+RU-20260312-TIKHORETSK	2026-03-12	x	x	Tikhoretsk oil pumping station / transshipment tank farm (Tikhoretsk-Nafta, Transneft)	Krasnodar Krai	x	x	x	x	x	x	x	x	x	x
+RU-20260315-TIKHORETSK-2	2026-03-15	x	x	Tikhoretsk tank farm — second hit in four days	Krasnodar Krai	x	x	x	x	x	x	x	x	x	x
+RU-20260418-TIKHORETSK-3	2026-04-18	x	x	Tikhoretsk tank farm, Kazachya Bukhta district	Krasnodar Krai	x	x	x	x	x	x	x	x	x	x
+RU-20260702-STAROLIKEEVO-NPS	2026-07-02	x	x	NPS 'Starolikeevo', Kstovo district (same night as the Nizhny Novgorod/Kstovo refinery strike)	Nizhny Novgorod Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20261030-NOVOKUIBYSHEVSK	2026-10-30	x	x	Novokuibyshevsk Oil Refinery (Rosneft) — identified by ASTRA from residents' videos and by a satellite image (Schemes/Skhemy) of a large fire; Samara governor Fedorishchev confirms fires at industrial sites, does not name the plant	Samara Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20261031-UFA-NOVOIL	2026-10-31	x	x	Bashneft-Novoil refinery, Ufa — L-35 catalytic reforming unit on fire per ASTRA (preliminary); local chats say two plants may have been hit (unconfirmed)	Bashkortostan (Ufa)	x	x	x	x	x	x	x	x	x	x
+RU-20261101-KSTOVO-NORSI	2026-11-01	x	x	Lukoil-Nizhegorodnefteorgsintez (NORSI), Kstovo — governor Nikitin 11/1 reports 'significant damage' to an UNIDENTIFIED industrial facility after a large drone attack (Moscow Times 11/2); the plant is named by Ukrainian monitoring channels only	Nizhny Novgorod Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20261102-SAMARA-LPDS-PROSVET	2026-11-02	x	x	LPDS 'Samara' near Prosvet (Transneft) — the same site as the 10/02, 10/10 rows; ASTRA identified it from eyewitness photos; NASA satellite imagery shows a large smoke plume	Samara Oblast (near Prosvet)	x	x	x	x	x	x	x	x	x	x
+RU-20261103-YANOS-YAROSLAVL	2026-11-03	x	x	Slavneft-YANOS refinery, Yaroslavl — NAMED by governor Evraev, who said the attack damaged refinery infrastructure and two plant employees took shrapnel wounds; he claims 124 drones shot down over the city	Yaroslavl Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20261105-RYAZAN	2026-11-05	x	x	Ryazan Oil Refinery (Rosneft) — governor Malkov confirms 'fires at industrial facilities in Ryazan' and does NOT name the plant; Astra's OSINT analyst and Militarnyi's geolocation put the fire at the refinery. A Wildberries logistics centre was hit the same night	Ryazan Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20261106-AFIPSKY	2026-11-06	x	x	Afipsky refinery (ForteInvest) — Krasnodar operational HQ confirms a fire 'on the territory of one of the enterprises in Afipsk' and does NOT name it; Astra's OSINT analyst puts the fire in the plant's tank farm with smoke over the main site	Krasnodar Krai (Seversky district)	x	x	x	x	x	x	x	x	x	x
+RU-20261107-SARATOV	2026-11-07	x	x	Saratov refinery (Rosneft) — 'set ablaze' per Exilenova+; governor Busargin reports drone damage to residential buildings in Saratov only, does NOT name the refinery	Saratov Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20261109-KIRISHI-KINEF	2026-11-09	x	x	Kirishinefteorgsintez (KINEF), Kirishi — governor: drones struck 'the industrial zone in Kirishi'; per Kyiv Independent, Drozdenko confirmed a fire on the refinery territory, since extinguished; ASTRA OSINT geolocated footage of the refinery on fire; Exilenova+ and Supernova+ report large explosions; FIRMS hotspots at the facility (per Kyiv Independent, not checked here)	Leningrad Oblast (Kirishi district)	x	x	x	x	x	x	x	x	x	x
+RU-20261111-UST-LUGA-PORT	2026-11-11	x	x	Ust-Luga port zone — governor: drones struck the PORT ZONE of Ust-Luga, fire, a transformer substation in Ust-Luga out of service, three port workers injured. Struck section per ASTRA OSINT: several fires incl. the NORTHERN PRODUCTION/PROCESSING CLUSTER of the NOVATEK-Ust-Luga stable-gas-condensate fractionation and transshipment complex; NASA FIRMS thermal anomalies in the port area and adjacent waters (Militarnyi). ⚠ Terminal identity rests on ONE identification chain (ASTRA; NV.ua, Censor.net, APA relay it); the governor names the port zone, not an operator.	Leningrad Oblast — Ust-Luga, Luga Bay, Gulf of Finland (Baltic coast) — IN C2 GEOGRAPHY (Ust-Luga is named in the 9/24 letter)	x	x	x	x	x	x	x	x	x	x
+RU-20261111-OMSK-GAZPROMNEFT	2026-11-11	x	x	Gazprom Neft Omsk refinery (ONPZ) — residents report a fire near the refinery; ASTRA OSINT confirmed a blaze near the site; air-raid sirens over 8 hours, airspace closed, mobile internet restricted; SSO: drones flew ~3,000 km, the deepest Ukrainian refinery strike so far	Omsk Oblast (Siberia, ~2,500 km from Ukraine)	x	x	x	x	x	x	x	x	x	x
+RU-20261113-VOLGOGRAD-LUKOIL	2026-11-13	x	x	Lukoil-Volgogradneftepererabotka (Volgograd refinery) — governor: fires in and around Volgograd's SOUTHERN INDUSTRIAL ZONE, 4 workers killed, 2 injured; ASTRA identified the refinery from eyewitness photos; Exilenova+ photo of fires (Militarnyi notes some may be flares)	Volgograd Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20261113-SAMARA-LPDS-PROSVET	2026-11-13	x	x	LPDS 'Samara' near Prosvet (Transneft) — the same site as the 10/02, 10/10 and 11/02 rows; General Staff: a fire broke out, several oil storage tanks burning; Ukrinform: tank damage 'preliminarily confirmed'	Samara Oblast (near Prosvet)	x	x	x	x	x	x	x	x	x	x
+RU-20261115-NIZHNEKAMSK-UNESTABLISHED	2026-11-15	x	x	Nizhnekamsk industrial cluster: Nizhnekamsk mayor Radmir Belyayev says an 'industrial facility' was damaged; an apartment building hit, 3 injured (regional health ministry via state media). The General Staff names Nizhnekamskneftekhim (synthetic rubber and plastics) and an unnamed refinery. Two refineries sit in the cluster (TANECO, TAIF-NK); WHICH, if either, is NOT ESTABLISHED	Tatarstan	x	x	x	x	x	x	x	x	x	x
+RU-20261116-ILSKY	2026-11-16	x	x	Ilsky refinery (Kaskad / independent) — General Staff: three primary oil-processing units and the gasoline production complex hit; Militarnyi names AT-4, AT-5 and AT-6 atmospheric distillation units	Krasnodar Krai (Seversky district)	x	x	x	x	x	x	x	x	x	x
+RU-20261116-AZOV-DEPOTS	2026-11-16	x	x	Two oil-products depots in Azov town: Flash Energy (receipt, storage and dispatch of products, 10 tanks, >6,500 m3) and Transit-Express (described as a distribution terminal for light and dark products). Also a gas distribution station (Astra). Fire ~04:00 local	Rostov Oblast (Azov, on the lower Don ~7 km above the Sea of Azov)	x	x	x	x	x	x	x	x	x	x
+RU-20261117-SALAVAT	2026-11-17	x	x	Gazprom Neftekhim Salavat refinery / petrochemical complex — Astra identified the site from eyewitness footage, 'multiple fires and black smoke'; Militarnyi OSINT places the strike in the catalytic cracking and hydrogenation area. Bashkortostan committee: 'All factories are operating as normal and there's no critical damage'	Bashkortostan (Salavat)	x	x	x	x	x	x	x	x	x	x
+RU-20261118-ILSKY	2026-11-18	x	x	Ilsky refinery — General Staff: storage tanks hit; Krasnodar regional emergency centre: 'Falling drone debris sparked fires at two facilities' (facilities not named); Astra (residents) names Afipsky and Ilsky	Krasnodar Krai (Seversky district)	x	x	x	x	x	x	x	x	x	x
+RU-20261118-AFIPSKY	2026-11-18	x	x	Afipsky refinery — General Staff: an oil processing unit hit (preliminary); regional emergency centre: fires at two facilities (unnamed); Astra names Afipsky and Ilsky; four Adygea residents hospitalised after a strike on a settlement under 10 km from Afipsky	Krasnodar Krai (Seversky district)	x	x	x	x	x	x	x	x	x	x
+RU-20261114-SULINA-2-TANKERS	2026-11-14	x	x	Two tankers struck by drones off Sulina, Romanian waters: EVIA PETROL V (Greek-flagged, oil/chemical tanker) 11/14 ~21:10 local ~4 NM ESE of Sulina, fire put out by crew; an unnamed St Kitts and Nevis-flagged oil products tanker (diesel, 14 crew) 11/15 ~02:00 local near Sulina, fires contained before the cargo tanks. Same nights: LARISSA 1 (Palau, cargo) 11/13 and MARSOL (bulk) 11/14	Black Sea (Romanian territorial waters, Sulina approaches)	x	x	x	x	x	x	x	x	x	x
+RU-20261119-KALEYKINO-LPDS	2026-11-19	x	x	LPDS Kaleykino oil pumping station (Transneft-Prikamye), ~5-8 km from Almetyevsk — Exilenova+: fire after the attack; residents: at least 16 blasts; Tatarstan head Minnikhanov's press service (via Ukrinform citing ASTRA): 'a drone attack on oil storage tanks near Almetyevsk', fire contained promptly, debris damaged civilian facilities, no casualties	Tatarstan (near Almetyevsk)	x	x	x	x	x	x	x	x	x	x
+RU-20261121-GOF-SPARTA-II	2026-11-21	x	x	Sparta II (IMO 9160994, MMSI 273394890), ro-ro CARGO ship, registered owner Oboronlogistics (Russian military logistics); US- and Ukraine-sanctioned; Leningrad governor Drozdenko: attacked by two drones in international waters (Moscow Times 11/21); Estonia's Police and Border Guard Board named the ship	Gulf of Finland, about 40-50 km west of Gogland, international waters; drifted into Finnish waters south of Loviisa; towed toward St Petersburg from 11/22	x	x	x	x	x	x	x	x	x	x
+RU-20261123-PERM-LUKOIL	2026-11-23	x	x	Lukoil-Permnefteorgsintez refinery, Perm — identified by Astra from eyewitness footage; fires mainly in the primary oil processing area (Astra)	Perm Krai	x	x	x	x	x	x	x	x	x	x
+RU-20261125-SYZRAN	2026-11-25	x	x	Syzran refinery — General Staff (preliminary): AVT-6 primary unit, sulphur treatment, catalytic reforming, hydrotreating and isomerisation units and two storage tanks hit; large fire	Samara Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20261125-KUIBYSHEV	2026-11-25	x	x	Kuibyshev refinery, Samara — General Staff: AVT-4 and AVT-5 primary units, catalytic reforming unit and two tanks; OSINT (Absolutely Reliable Source, satellite, via Militarnyi 11/26): AVT-4 and reforming damage confirmed, AVT-5 likely; tanks in two yards still burning; a new fire reported on the morning of 11/26 by monitoring channels	Samara Oblast	x	x	x	x	x	x	x	x	x	x
+RU-20261126-SLAVYANSK-ECO	2026-11-26	x	x	Slavyansk ECO refinery, Slavyansk-on-Kuban — the OPERATOR's statement (Neftegaz.RU; Reuters via Moscow Times 11/26): fire; the atmospheric crude distillation unit 'significant damage'; heavy-products storage destroyed; heavy-products and gasoline-fraction pipelines damaged. The plant was already stopped for repairs since a September strike	Krasnodar Krai	x	x	x	x	x	x	x	x	x	x
+RU-20261126-SUBKHANKULOVO-LPDS	2026-11-26	x	x	Subkhankulovo linear production-dispatch station (Transneft), Tuymazinsky district — district head Bulat Musin (via Bashinform): drone debris fell in the industrial zone and started a fire; Militarnyi 11/26: at least four tanks damaged, two still burning	Bashkortostan	x	x	x	x	x	x	x	x	x	x

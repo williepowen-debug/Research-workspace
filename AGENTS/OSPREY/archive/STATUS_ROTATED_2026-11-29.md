@@ -1,0 +1,6 @@
+# OSPREY STATUS rotation 2026-11-29 (osprey-1129 fix-now) — VERBATIM, read-cap rotation
+
+From `STATUS.md` § Current sourced aggregates and limits: the 11/11 and 11/6 PM/AM (+10/29) feed/sweep lines, moved verbatim. crc32 of the moved block (the two lines, each newline-terminated): 1209214559.
+
+- **Feed / sweep (11/11):** `strike_feed.py` 25 rows, NONE 20, NOT_READ 2 (Palaemon read by hand; **Ukrinform 503 = NOT READ**), MATCHED 3; all dispositioned. Palaemon 2–9 Nov read: no counted Black Sea, Azov or Baltic item. +1 row (Ust-Luga). **Mark 11/2 → 11/9 BOUNDED;** 11/10–11 news-only. KB-281.
+- **Feed / sweep (11/6 PM):** re-run 22 rows, NONE 18, NOT_READ 1, MATCHED 2 (both Afipsky, correct); +0 rows; **mark 11/2 BOUNDED**. **Feed / sweep (11/6 AM):** `strike_feed.py` 11/6: 27 rows, all dispositioned; Palaemon 26 Oct–2 Nov read; **mark 11/2 BOUNDED**; 11/3–11/6 news-only; 11/2 NONE rows skipped; FIRMS no tool; Bloomberg and ISW 403. **Prior (10/29):** `strike_feed.py` run 10/29: 28 rows, NONE 26, MATCHED 0, NOT_READ 0; **all 28 dispositioned in the feed file** (git-ignored; MATCHES committed). Palaemon 19–25 Oct read. Name-free EN/RU refinery, depot, port and pipeline queries 10/19→10/29. **Mark 10/25 (BOUNDED);** 10/26–10/29 not certified (Palaemon 26 Oct–1 Nov unpublished). FIRMS not checked (no tool on this host). Bloomberg 403.

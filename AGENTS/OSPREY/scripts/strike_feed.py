@@ -294,35 +294,59 @@ def load_ledger(path):
                 skipped.append(f"{c[0]}: unparseable date {c[1][:12]!r}"); continue
             cell = c[4] + " " + c[5]
             words = {w.lower() for w in re.findall(PROPER_RE, cell) if w[0].isupper()} - STOP
-            rows.append({"id": c[0], "date": d, "words": words, "facility": c[4][:60]})
+            head = facility_head(c[4])
+            name_words = {w.lower() for w in re.findall(PROPER_RE, head) if w[0].isupper()} - STOP
+            rows.append({"id": c[0], "date": d, "words": words, "name_words": name_words & words, "facility": c[4][:60]})
     df = {}
     for r in rows:
         for w in r["words"]: df[w] = df.get(w, 0) + 1
     generic = {w for w, n in df.items() if n >= DF_MAX}
     for r in rows:
         r["words"] = r["words"] - generic
+        r["name_words"] = r["name_words"] - generic
     stats = {"total": total, "usable": len(rows), "skipped": skipped, "generic": sorted(generic)}
     return rows, stats
 
 STOP = {"russia", "russian", "ukraine", "ukrainian", "drone", "drones", "strike", "struck", "attack", "attacks", "refinery", "region", "oblast", "black", "after", "with", "from", "that", "this", "were", "have", "been", "over", "into", "near", "said", "says", "kills", "killed", "military", "forces", "general", "staff", "vessel", "vessels", "cargo", "crude", "terminal", "facility", "facilities", "krasnodar", "leningrad", "waters", "approaches", "district", "republic", "port", "marine"}
 
+FACILITY_HEAD_SEP = r" [—–-] |: |; |\. "
+
+def facility_head(facility):
+    """The facility's NAME: the Facility cell before its first ' — ', ' – ', ' - ', ': ', '; ' or '. '.
+    Parentheses stay (they carry aliases: KINEF, AO PNT, Kapotnya). OWED-45 repair 2026-11-29."""
+    return re.split(FACILITY_HEAD_SEP, facility or "", maxsplit=1)[0]
+
 def diff(cand, ledger):
-    """Return (ledger_match, carrying_tokens, ledger_facility).
+    """Return (ledger_match, carrying_tokens, ledger_facility, weak_near_match_id).
 
     A <strike_id> result is a CLAIM, not a fact -- it is the row a human does not open,
-    so it must carry the evidence for its own match (DAEDALUS review finding (2))."""
+    so it must carry the evidence for its own match (DAEDALUS review finding (2)).
+
+    OWED-45 repair (2026-11-29; acceptance scripts/tests/ACCEPTANCE_OWED45_strike_feed_weak_match.md):
+    a match ABSORBS the candidate only when it is STRONG -- at least one shared token is in the row's
+    facility NAME (facility_head), or two or more tokens are shared. A single shared token from the
+    Facility prose or the Region cell ('crimea', 'finland', 'processing', 'tankers' -- every false
+    absorption on record 9/15-11/27) is WEAK: the candidate stays NONE, so a human dispositions it, and
+    the near-match is returned for the note and the committed audit trail. A strong row beats a weak
+    one whatever the ledger order; among equals, more shared tokens wins, then ledger order."""
     if not cand["date"]:
-        return ("UNDATED", [], "")
+        return ("UNDATED", [], "", "")
     words = set(re.findall(CAND_RE, (cand["title"] + " " + cand["summary"][:600]).lower())) - STOP
     best = None
     for r in ledger:
         if abs((r["date"] - cand["date"]).days) <= 1:
             shared = words & r["words"]
-            if shared and (best is None or len(shared) > best[1]):
-                best = (r["id"], len(shared), sorted(shared), r["facility"])
+            if not shared:
+                continue
+            strong = bool(shared & r.get("name_words", set())) or len(shared) >= 2
+            key = (strong, len(shared))
+            if best is None or key > best[0]:
+                best = (key, r["id"], sorted(shared), r["facility"])
     if not best:
-        return ("NONE", [], "")
-    return (best[0], best[2], best[3])
+        return ("NONE", [], "", "")
+    if not best[0][0]:
+        return ("NONE", best[2], best[3], best[1])
+    return (best[1], best[2], best[3], "")
 
 def main():
     ap = argparse.ArgumentParser()
@@ -423,7 +447,7 @@ def main():
             # freshness is carried by f_label instead (BULLETIN_STALE / BULLETIN_UNDATED count as NOT read).
             if it["date"] and it["date"] < cutoff and not it.get("followed"):
                 continue
-            note, carry, lfac = "", [], ""
+            note, carry, lfac, weak = "", [], "", ""
             text = it["title"] + " " + it["summary"]
             ah, ph, ch, mh = tokens_in(text, atok), tokens_in(text, ptok), tokens_in(text, ctok), tokens_in(text, mtok)
             if it.get("followed"):
@@ -435,18 +459,22 @@ def main():
                 if not (ah or (ph and (ch or mh)) or (mh and ch)):
                     continue
                 hit = ah + ph + mh + ch
-                match, carry, lfac = diff(it, ledger)
-                if carry:
+                match, carry, lfac, weak = diff(it, ledger)
+                if weak:
+                    note = (f"WEAK near-match NOT absorbed: {weak} shares only {','.join(carry)}, not in its facility name | ledger facility: {lfac}"
+                            " — row it, or dismiss it with a reason (OWED-45: a one-token match outside the facility name is not an identity)")
+                elif carry:
                     note = f"matched on: {','.join(carry)} | ledger facility: {lfac} — CLAIM, not a fact: confirm this is the facility in the headline before dismissing"
             out_rows.append([today.isoformat(), it["date"].isoformat() if it["date"] else "", sid, it["title"][:200], it["url"], ",".join(hit[:8]), match, note])
-            if carry:
-                match_rows.append([today.isoformat(), it["date"].isoformat() if it["date"] else "", sid, it["title"][:200], it["url"], match, ",".join(carry), lfac])
+            if carry and not it.get("followed"):
+                match_rows.append([today.isoformat(), it["date"].isoformat() if it["date"] else "", sid, it["title"][:200], it["url"],
+                                   f"NOT_ABSORBED_WEAK:{weak}" if weak else match, ",".join(carry), lfac])
             kept += 1
         summary.append(f"{sid}: {n_index} items, {kept} kept" + (f" (followed: {f_sum})" if followed is not None else ""))
     os.makedirs(os.path.join(ROOT, cfg["out_dir"]), exist_ok=True)
     outp = os.path.join(ROOT, cfg["out_dir"], f"FEED_CANDIDATES_{today.isoformat()}.tsv")
     with open(outp, "w", encoding="utf-8", newline="") as f:
-        f.write("# OSPREY strike feed — fetch-and-diff output. NONE = no STRIKES.tsv row within ±1 day sharing a PROPER-NOUN facility/vessel token (df<4): a human rows it or dismisses it with a reason. A <strike_id> row is a CLAIM, not a fact — its note carries the tokens that made the match; confirm the named ledger facility is the one in the headline before dismissing. FETCH_FAILED / EMPTY_FEED / PARSER_STALE (title) and BULLETIN_STALE / BULLETIN_UNDATED / BULLETIN_NEWEST_UNSURE (ledger_match) mean the source was NOT read (absent ≠ quiet; stale ≠ quiet; a possibly-newer link not read ≠ quiet).\n")
+        f.write("# OSPREY strike feed — fetch-and-diff output. NONE = no STRIKES.tsv row within ±1 day sharing a PROPER-NOUN facility/vessel token (df<4) in its facility name, or two such tokens anywhere (a one-token near-match outside the facility name is named in the note as WEAK, OWED-45): a human rows it or dismisses it with a reason. A <strike_id> row is a CLAIM, not a fact — its note carries the tokens that made the match; confirm the named ledger facility is the one in the headline before dismissing. FETCH_FAILED / EMPTY_FEED / PARSER_STALE (title) and BULLETIN_STALE / BULLETIN_UNDATED / BULLETIN_NEWEST_UNSURE (ledger_match) mean the source was NOT read (absent ≠ quiet; stale ≠ quiet; a possibly-newer link not read ≠ quiet).\n")
         w = csv.writer(f, delimiter="\t", lineterminator="\n"); w.writerow(COLS)
         for r in out_rows: w.writerow([str(x).replace("\t", " ") for x in r])
     # The COMMITTED audit trail: one line per <strike_id> match with its carrying evidence.
@@ -458,13 +486,14 @@ def main():
         f.write(f"# OSPREY strike feed — COMMITTED match audit trail, run {today.isoformat()}. One row per candidate the diff absorbed into an existing strike_id.\n")
         f.write(f"# ledger: {lstats['total']} data lines, {lstats['usable']} usable, {len(lstats['skipped'])} skipped" + (f" ({'; '.join(lstats['skipped'])})" if lstats["skipped"] else "") + f"; {len(lstats['generic'])} generic tokens dropped at df>={DF_MAX}: {','.join(lstats['generic'])}\n")
         f.write("# Each row is a CLAIM. Precision leg of the acceptance test: of N rows here, M confirmed at the named ledger facility.\n")
+        f.write("# A ledger_match of NOT_ABSORBED_WEAK:<strike_id> is NOT an absorption: one shared token outside that row's facility name; the candidate was emitted as NONE (OWED-45, 2026-11-29). Exclude these rows from N.\n")
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
         w.writerow(["run_date", "pub_date", "source", "title", "url", "ledger_match", "carrying_tokens", "ledger_facility"])
         for r in match_rows: w.writerow([str(x).replace("\t", " ") for x in r])
-    none_n = sum(1 for r in out_rows if r[6] == "NONE"); fail_n = sum(1 for r in out_rows if str(r[3]).startswith(NOT_READ_TITLES) or str(r[6]).startswith(NOT_READ_MATCHES))
+    weak_n = sum(1 for r in match_rows if str(r[5]).startswith("NOT_ABSORBED_WEAK:")); none_n = sum(1 for r in out_rows if r[6] == "NONE"); fail_n = sum(1 for r in out_rows if str(r[3]).startswith(NOT_READ_TITLES) or str(r[6]).startswith(NOT_READ_MATCHES))
     if not a.quiet:
         print(f"ledger {lstats['total']} lines, {lstats['usable']} usable, {len(lstats['skipped'])} skipped" + (f" ({'; '.join(lstats['skipped'])})" if lstats["skipped"] else ""))
-        print(f"strike_feed {today}: {len(out_rows)} rows -> {os.path.relpath(outp, ROOT)} | NONE={none_n} NOT_READ={fail_n} MATCHED={len(match_rows)} (audit -> {os.path.relpath(mp, ROOT)}) | " + " · ".join(summary))
+        print(f"strike_feed {today}: {len(out_rows)} rows -> {os.path.relpath(outp, ROOT)} | NONE={none_n} (of which WEAK near-match={weak_n}) NOT_READ={fail_n} MATCHED={len(match_rows) - weak_n} (audit -> {os.path.relpath(mp, ROOT)}) | " + " · ".join(summary))
     return 0
 
 if __name__ == "__main__":

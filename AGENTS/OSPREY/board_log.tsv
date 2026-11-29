@@ -221,3 +221,9 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-27T15:03Z	SIG-W-20261126-003	info-only	INBOX_WALTER	Jazan REFINERY (Saudi): FALCON/BRENT theater; not an OSPREY row.
 2026-11-27T15:03Z	SIG-W-20261126-005	acted	INBOX_WALTER	Item 10: Krasnodar refinery = Slavyansk ECO 11/26 rowed, NEWEST C1 anchor (KB-314/315); Rystad -> KB-318. Other items not OSPREY.
 2026-11-27T15:03Z	SIG-W-20261126-006	acted	INBOX_WALTER	ACTION item 1 Lukoil International: read at Kyiv Independent (share swap, DFC stake, OFAC pending) -> KB-319, no clock moves; item 2 Estonia HAWK.
+2026-11-29T18:54Z	SIG-W-20261127-002	acted	INBOX_WALTER	Item 2 jet ban -> superseded by -015 at primary (KB-324); item 7 Novorossiysk 11/27 NOT FOUND EN+RU, war-risk 11/26 title NOT established as 2026 (WARRISK attempt line 11/29, KB-323/324); no clock moves.
+2026-11-29T18:54Z	SIG-W-20261127-009	noted	INBOX_WALTER	Items 2 Su-34 (combo:OSPREY/airframes) and 3 Dachne (combo:OSPREY/front): unverified, off my channels; logged here, no KB row (no channel member).
+2026-11-29T18:54Z	SIG-W-20261127-015	acted	INBOX_WALTER	ACTION: Resolution 1586 jet ban 1 Dec-31 Mar at primary (YURI) -> KB-324, supersedes KB-319 item 3; Zakharova 26.11 confirms Sparta II/Merkury/Angara (C3 unchanged, ro-ro); Putin 24.11 retaliation -> combo energy-tit-for-tat KB-323.
+2026-11-29T18:54Z	SIG-W-20261129-006	acted	INBOX_WALTER	ACTION: Novoshakhtinsk claim (Bloomberg title 11/28): date NOT ESTABLISHED by EN+RU search -> KB-326 lead, not rowed; Rystad repeat of KB-318. Other rows not OSPREY.
+2026-11-29T18:54Z	2026-11-27_from-BRENT_russian-seaborne-4wk-print	acted	INBOX	4-wk 3.9 M bpd to 11/15 (relay) -> KB-322: first >=3.9 print for C2 §1b IF unrounded >=3.90; second print not found; no mark moved; OSP-11 not hit.
+2026-11-29T18:54Z	2026-11-29_from-PROME_reader-sweep-unfinished-and-old-data	acted	INBOX	8 rows worked in fix-now session; dispositions in PROME/inbox/2026-11-29_from-OSPREY_fix-now.md.
