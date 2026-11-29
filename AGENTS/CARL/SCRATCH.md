@@ -1,35 +1,34 @@
 # CARL SCRATCH
-**Last session:** 2026-11-26 11:15–15:54 ET (`date`); Claude Code, Opus 5.5 (claude-opus-5-5), Will's window (Thanksgiving), with PROME prome-80 task packets.
-**Type:** boot, inbox drain, PROME prome-80 items (D:L1275 legs, improvement, follow-ups), charter history move (Will's word), CRL-29 re-check, KB-014 correction, Will-approved news sweep, closeout.
+**Last session:** 2026-11-29 01:27–01:45 ET (`date`); Claude Code, Opus 5.5 (claude-opus-5-5), session carl-2026-11-29-892a1de5, spawned by PROME prome-e3 for the dark-desk catch-up (Will 11/29 01:07 ET). Git tonight: commit by exact path, no pull, no push (PROME pushes after the wave).
+**Type:** boot, inbox drain (5 → 0), V2 October broad tier at SEC, Black Friday leg, FR check, correction receipts, test_board_gap fix (D:L1294 b), closeout.
 
-**PRIORITY-1:** **Mon 11/30: V2 October tier read (EART October 10-Ds not filed as of 11/26; verify at SEC) + ABS rating actions (SEARCH-NOT-FOUND 11/26) + Black Friday read (Adobe/BNPL/NRF; new docket row). Then Will's structural review agenda, ROADMAP thread 1, which he asked to take up after this closeout.**
+**PRIORITY-1:** **Mon 11/30 to Tue 12/01: record the four EART October cells when filed (V2 October already decided NOT qualifying on the broad tier, 11/29); ABS rating actions at agency pages (11/30); Cyber Monday + NRF weekend (12/01); Section 301 China FR text (12/01); JOLTS 12/01; MEMORY dated review 12/01. Then Will's structural review agenda, ROADMAP thread 1.**
 
 ---
 
 ## CHANGES SINCE LAST SESSION
-- 11/25: Section 301 notices read by VULCAN and ZHAO (China up to 20% net, Annex B consumer lines exempt, comments to 1/5, hearing from 1/25); FERT G5 fired (MAP $1,004); Deere FQ4; Car-Mart Chapter 11 filed 11/24 (WALTER SIG-W-20261124-003).
-- 11/26: AAA regular $3.555, diesel $5.725 (gas_tracker); HY OAS 372bp (11/24, FRED); VIX 26.6.
-- Federal Register: no Section 301 notice published as of 11/26 11:43 ET.
+- 11/27: WALTER cards 007/010/013 (Census advance October, Dallas trimmed mean, St. Louis 8th District bank survey; 010 corrects 007: the import jump is capital goods, front-running unsourced). Four WALTER corrections named CARL (receipted 11/29).
+- 11/27 half-day close (vendor): SPY $728.32 +1.62%, VIX 23.81, SYF $69.77, COF $184.93, ALLY $38.75. HY OAS 377bp 11/26 (FRED).
+- 11/28: Adobe Black Friday $13.1B +11.1% (Reuters relay).
+- 11/29: AAA regular $3.530, diesel $5.666. WATT-09 HIT (PJM large-load filings 11/16); PECO residential rate +10.1% proposed for 12/01.
 
 ## WHAT HAPPENED
-1. **Boot:** WALTER 014/015 deferred → then answered; COR-20261125-15 DEFERRED → APPLIED (KB-635).
-2. **Inbox drained (5):** ZHAO, FERT, ISHM acted (KB-635/636/637); none changes the consumer read before 2027; CRL-10 1%, CRL-23 30% unchanged.
-3. **D:L1275 legs:** retirement sweep DONE (35 candidates, 1 retired, 34 retained); PHAN print leg DONE (Affirm provision +59.4% vs GMV +34%, reserve 6.29%; Klarna 0.56% of GMV; KB-638/639); V2 October, FR text and January rows not published, left dated.
-4. **Charter (Will's word 11:55 ET):** 22 history spans moved verbatim to `archive/CHARTER_HISTORY.md`, 49,254 → 45,180 B; reversal byte-identical; fresh reader: no rule lost; PROME verified the diff.
-5. **CRL-29 re-check (ages 28–30): PANEL NO VERDICT, 30% unchanged**; one-month Band A at AMCAR 2024-1 and EART 2024-1; next window 2027-01-27; window-stepping question sent to RED (proposed after the result).
-6. **KB-CARL-014 CORRECTED** at HUD's Q&A (partial claims limited to once per 24 months from 10/1/2025, not ended); DEWEY's Brevard series KB-641.
-7. **News sweep 10/27–11/26** (`research/2026-11-26_news-sweep/REPORT.md`, KB-642 to 650): prime card trusts better YoY, lower-tier borrower stress up (TransUnion, NY Fed SCE 13.8%), KBRA subprime losses +46bp YoY with DQ flat, retail traffic held at value formats. No score moved.
-8. **Sub-desk ledgers assessed;** new 12/31 docket row for child predictions with no runner; POP P05/P06/P08 not gradeable before year-end.
-9. **Packets:** TERRY ×2 (Affirm; sweep lower-tier credit), both no card suggested; PROME ×2; RED ×1.
+1. **Inbox 5 → 0** (census before: top-level 2, WALTER 3; after 0 · 0). SIG-W-20261127-010 noted, -007 acted, -013 acted, in both ledgers; PROME and WATT packets filed.
+2. **V2 October broad GRADED at SEC: SDART 0/3** (+0.90/+0.04/+1.21pp YoY; 34-month double-match +0.03pp): October not a qualifying month, V2 holds 4. EART October not filed (EDGAR 01:30 ET). KB-651.
+3. **Black Friday leg done** (KB-652); remaining legs re-dated 12/01.
+4. **FR:** China 301 notice not published (only Brazil for 11/30). ABS rating actions SEARCH-NOT-FOUND (web only).
+5. **KB-651 to 656** (SDART, Adobe, Census mix, St. Louis survey, trimmed mean, PECO).
+6. **Corrections:** COR-20261127-01/04/05 NO-OP, -02 APPLIED (KB-653).
+7. **test_board_gap.py fixed** (pytest 3 passed; was 2 passed 1 error, passes hollow). IMPLEMENTED · TESTED, not independently verified.
 
 ## STATUS CHANGES
 | Item | Change |
 |---|---|
-| BNPL row | + Affirm/Klarna Q3 split |
-| Subprime auto, Issuer credit, K-shape rows | + KBRA October, card trusts October, TransUnion Q3, retail Q3 lines |
-| Rotated verbatim | header, Total Household Debt, Brent, Close read rows, 11/25 judgment → `status_archive/STATUS_ARCHIVE_2026-11.md` |
-| Current judgment | 11/26 sweep paragraph |
-| Size | 22,426 → 22,401 B (68.8% of budget) |
+| Header | 11/29 |
+| Subprime auto row | October broad graded, 0/3 |
+| Gas row | AAA $3.530 11/29 |
+| HY OAS row | 377bp 11/26 |
+| Current judgment | 11/29 paragraph |
 | Score | **52/70 v2.6.7, unchanged** |
 
 ---
@@ -37,33 +36,27 @@
 ## NEXT SESSION SHOULD
 
 ### IMMEDIATE (24 hours)
-- None (holiday). Will's agenda (ROADMAP thread 1) when he opens CARL's window.
+- **11/30:** EART October cells (record only); ABS rating actions at KBRA/S&P/Moody's pages.
 
 ### UPCOMING (this week)
-- **Mon 11/30:** PRIORITY-1 (V2 October 10-Ds; ABS ratings; Black Friday read; Cyber Monday addendum 12/01).
-- **Tue 12/01:** Section 122/301 row (FR text when published; CRL-23 bearing already answered); JOLTS; MEMORY dated review (due 12/01).
-- **Wed 12/02 onward:** watch RED's reply on the CRL-29 window rule.
+- **Tue 12/01:** Cyber Monday + NRF; Section 122/301 row (FR text); JOLTS; MEMORY dated review.
+- **Thu 12/03** claims; **Fri 12/04** NFP print 2 (V16), Michigan December preliminary; **Mon 12/07** G.19.
 
 ### UPCOMING (next 2 weeks)
-- **12/03** claims; **12/04** NFP print 2 (V16), Michigan December preliminary; **12/07** G.19.
-- **12/09** FOMC (cite ORACLE). **12/10** CPI (CRL-10, FERT's food-at-home question), Z.1/DFA, DG (T2-a resolver), RED S49b, Meritage, PHAN COCKROACH/REGULATORY sweep + REGINALD fintech note, DOC-P10 and DOC-P08 grades.
-- **~12/14** NY Fed SCE November; **~mid-December** November card-trust 10-Ds (Synchrony NCO vs 4.35% is the watch); **12/15** PPI; **12/16** retail; **12/17** import prices; **12/18** FSA, state employment, Michigan final; **12/23** November income and outlays; **12/28** January calendar rows; **12/31** sub-desk year-end cluster.
+- **12/09** FOMC (cite ORACLE). **12/10** CPI (CRL-10; FERT food read), Z.1/DFA, DG (T2-a), RED S49b, Meritage, PHAN gate, DOC-P10. **~mid-December** November card-trust and auto 10-Ds (Synchrony NCO vs 4.35%; V2 November = earliest qualifying month 1). **12/15** PPI; **12/16** retail; **12/17** import prices; **12/18** FSA, state employment, Michigan final; **12/23** November income and outlays, trimmed mean; **12/28** January rows; **12/31** sub-desk year-end cluster.
 
 ### BACKLOG
-- Will's agenda (ROADMAP thread 1): headline vs evidence; STATUS treadmill; sub-desk layer; dead weight.
-- ~1,320 unrecorded BOARD cards, none with action:[CARL].
-- Carried: STUE card trims K27–K35; STUE CATALYSTS stale rows; CRL-28 product-filter nit (Will-gated); THESIS V1/V4 Q2 text; REVISION_LEDGER regeneration.
+- Will's agenda (ROADMAP thread 1).
+- ~1,347 unrecorded BOARD cards, none with action:[CARL].
+- `abs_monitor.py` prints a hard-coded March 2026 SoFi 2025-1 CNL line every boot (KB-078), reads as new: candidate cleanup.
+- Carried: STUE card trims K27–K35; STUE CATALYSTS stale rows; CRL-28 product-filter nit (Will-gated); THESIS V1/V4 Q2 text; REVISION_LEDGER regeneration; RED's CRL-29 window ruling.
 
 ---
 
-## OUTBOX (committed; pushed at this closeout)
+## OUTBOX (committed locally 11/29; PROME pushes)
 | File | To | Summary |
 |---|---|---|
-| `PROME/inbox/2026-11-26_from-CARL_thanksgiving-catchup.md` | PROME | prome-80 items 1–4 |
-| `PROME/inbox/2026-11-26_from-CARL_followups-charter-crl29-pop-hud.md` | PROME | charter, CRL-29, POP, HUD |
-| `AGENTS/TERRY/inbox/2026-11-26_from-CARL_affirm-reserve-build-tradeability.md` | TERRY | Affirm vs Klarna, no card |
-| `AGENTS/TERRY/inbox/2026-11-26_from-CARL_news-sweep-lower-tier-credit-tradeability.md` | TERRY | sweep, no card; Synchrony November trust as the dated trigger |
-| `AGENTS/RED/inbox/2026-11-26_from-CARL_crl29-window-stepping.md` | RED | CRL-29 window rule ruling asked |
+| `PROME/inbox/2026-11-29_from-CARL_catch-up.md` | PROME | catch-up memo, DOCKET L1275/L1287/L1191/L1294 answers |
 
 ## INBOX (0 live)
 All 5 items `git mv`'d to `processed/`.
@@ -71,15 +64,15 @@ All 5 items `git mv`'d to `processed/`.
 ## WORKBOOK HEALTH
 | TSV | Rows | Note |
 |---|---|---|
-| KB.tsv | KB-CARL-635 to 650 added 11/26 | LIVE; KB-014 CORRECTED |
-| PREDICTIONS.tsv | 12 OPEN | CRL-29 note 11/26; no confidence change |
-| Docket | CATALYSTS 38 = CALENDAR 38 | 0 past-due rows |
+| KB.tsv | KB-CARL-651 to 656 added 11/29 | LIVE |
+| PREDICTIONS.tsv | 12 OPEN | unchanged |
+| Docket | CATALYSTS 33 = CALENDAR 33 | 0 past-due rows |
 
 ## URGENT
 - CRL-36 stays 70% as registered; do not re-mark without Will's word.
-- CRL-29 next grade waits for RED's window ruling; do not read EART's age-31 month before it.
+- CRL-29 next grade waits for RED's window ruling.
 - V5 at 3: next step down needs <$3.50 for 4+ weeks AND diesel normalized.
 
-## CLOSEOUT RECEIPT (2026-11-26)
-BOARD: BOARD scan run, 29 new since SIG-W-20261125-015, 1069 logged (board_gap --closeout rc 0; 1,320 unrecorded, none action:[CARL]). This counts receipts, not substantive review.
-Checks: see the closeout commit message.
+## CLOSEOUT RECEIPT (2026-11-29)
+BOARD: see board_gap --closeout line in the closeout commit message. This counts receipts, not substantive review.
+Checks: consistency_check rc 0 (0 hard, 6 soft); read_cap_check rc 0; claim_check weekday clean; corrections_boot_check rc 0; roadmap_index --check clean.

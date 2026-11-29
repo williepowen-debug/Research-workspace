@@ -58,3 +58,7 @@ receipt_date	correction_id	action	note
 2026-11-25T14:14Z	COR-20261124-21	NO-OP	scope=CIA and ODNI OSINT breach sourcing is not a consumer-credit surface, no CARL row cites it; 
 2026-11-26T16:18Z	COR-20261125-15	DEFERRED	review=2026-12-01; KB-CARL-634 (China 20%, stacking) to be reconciled to the China notice at the 2026-12-01 Section 122/301 docket row; no CARL score or prediction carried the corrected 006/014 claims.
 2026-11-26T16:45Z	COR-20261125-15	APPLIED	artifact=AGENTS/CARL/workbook/KB.tsv#KB-CARL-635; validation_ref=NONE; Applied 2026-11-26 from ZHAO's notice-text packet; supersedes this desk's DEFERRED receipt of 11:18 ET. CRL-23 unchanged (leg C runs through Q4 2026, proposal has no effective date).
+2026-11-29T06:34Z	COR-20261127-01	NO-OP	scope=SoftBank OpenAI junk-bond dating (September deal, not November). No CARL KB row, STATUS line or prediction cites it; 
+2026-11-29T06:34Z	COR-20261127-02	APPLIED	artifact=AGENTS/CARL/workbook/KB.tsv#KB-CARL-653; validation_ref=AGENTS/CARL/board_log.tsv#SIG-W-20261127-010; 
+2026-11-29T06:34Z	COR-20261127-04	NO-OP	scope=Gulf carrier count is two, not three. Naval posture, not a CARL series. No CARL row cites the count; 
+2026-11-29T06:34Z	COR-20261127-05	NO-OP	scope=France Q3 recession framing in 007 item 5 is HANS's. CARL logged nothing from 007 item 5 (KB-651 to 656 cite items 1 to 4 only); 

@@ -23,6 +23,8 @@ def check(name, got, want):
     print(f"  {'✅' if ok else '❌'} {name}: got={got!r} want={want!r}")
     if not ok:
         FAILS.append(name)
+    # pytest collects these functions too: without an assert a wrong value "passes" (2026-11-29, D:L1294 b)
+    assert ok, f"{name}: got={got!r} want={want!r}"
 
 
 def test_action_names():
@@ -40,7 +42,8 @@ def test_action_names():
     check("other desk only", "CARL" in a("WALTER → BRENT · info: SAM"), False)
 
 
-def test_fail_closed(tmp):
+def test_fail_closed(tmp_path):
+    tmp = tmp_path  # pytest fixture name; the script path below passes a Path
     real = board_gap.INDEX
     try:
         board_gap.INDEX = tmp / "nope.md"
@@ -61,12 +64,18 @@ def test_live_clean():
     check("live INDEX returns 0 or 1 (never 2)", board_gap.main() in (0, 1), True)
 
 
-if __name__ == "__main__":
+def _with_tmp(fn):
     import tempfile
-    print("board_gap regression tests")
-    test_action_names()
     with tempfile.TemporaryDirectory() as d:
-        test_fail_closed(Path(d))
-    test_live_clean()
+        fn(Path(d))
+
+
+if __name__ == "__main__":
+    print("board_gap regression tests")
+    for fn in (test_action_names, lambda: _with_tmp(test_fail_closed), test_live_clean):
+        try:
+            fn()
+        except AssertionError:
+            pass  # already recorded in FAILS; keep running the other tests
     print(f"\n{'ALL PASS' if not FAILS else 'FAILURES: ' + ', '.join(FAILS)}")
     sys.exit(1 if FAILS else 0)
