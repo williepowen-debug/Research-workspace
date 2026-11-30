@@ -2,8 +2,8 @@
   "schema": 3,
   "verdict": "FROZEN",
   "baseline": "30be3cca7687125d7a760368a003907187ff1c5a",
-  "head": "d05bd99b9156b2cf312c139d4b5807c185226e9e",
-  "recorded_at": "2026-11-30T00:46:08.019589+00:00",
+  "head": "6456e96dca844ccd25218776776091ece9b35563",
+  "recorded_at": "2026-11-30T00:47:56.304937+00:00",
   "contract": {
     "policy": {
       "language": "argus-path-v1",
@@ -187,7 +187,7 @@
       ]
     },
     "baseline": "30be3cca7687125d7a760368a003907187ff1c5a",
-    "anchor": "d05bd99b9156b2cf312c139d4b5807c185226e9e",
+    "anchor": "6456e96dca844ccd25218776776091ece9b35563",
     "delivered": {
       "AGENTS/AEOLUS/inbox/2026-11-29_from-PROME_reader-sweep-unfinished-and-old-data.md": {
         "sha256": null,
@@ -964,8 +964,10 @@
       },
       "AGENTS/WALTER/inbox/2026-11-29_from-PROME_closeout-memo-answers.md": {
         "sha256": "0ebceab23ad6439502672fc368014d613de8e7fa4ae25844a5234da2b1a4141d",
-        "provenance": "auto (WQ-583 AC6, from-PROME filename): pending at freeze",
-        "versions": {}
+        "provenance": "auto (WQ-583 AC6, PROME commit subject): 17daa8263 PROME -> WALTER: intra-day closeout for the machine switch; SAM and ZH",
+        "versions": {
+          "17daa826372cab92a3cadcd37868a6093726c299": "0ebceab23ad6439502672fc368014d613de8e7fa4ae25844a5234da2b1a4141d"
+        }
       },
       "AGENTS/WALTER/inbox/2026-11-29_from-PROME_reader-sweep-unfinished-and-old-data.md": {
         "sha256": null,
@@ -1021,7 +1023,7 @@
       },
       "PROME/DOCKET.tsv": {
         "sha256": "3876f02eb167b33479ed567e1fbbe18a743c0e0ad623d46663a9b41345dc4e7e",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): e02c1098a PROME: catch-up follow-through item 6: three docket rows corrected; 4ecd6dafd PROME: catch-up follow-through items 5, 7, 9: BOND note, Carnival row,; 40f0d0ada PROME -> RED, BOND, CREED: Will ruled WQ-760 B, 761 A with step-down, ; ffe2802ff PROME -> 41 desks: reader sweep of unfinished tasks and old data (Will; +8 more PROME commits; pending at freeze",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): e02c1098a PROME: catch-up follow-through item 6: three docket rows corrected; 4ecd6dafd PROME: catch-up follow-through items 5, 7, 9: BOND note, Carnival row,; 40f0d0ada PROME -> RED, BOND, CREED: Will ruled WQ-760 B, 761 A with step-down, ; ffe2802ff PROME -> 41 desks: reader sweep of unfinished tasks and old data (Will; +9 more PROME commits",
         "versions": {
           "e02c1098a69507a186e2b882ee9aceac30aeba34": "4eb8c1faa74f6a01d02dfbf168060425a009cb9066e2f266cb7928a0415f07d9",
           "4ecd6dafd9c483d5bcad97cd3ed9737bdee05d3c": "b49799f3a30b2d46ea752ea4ebd4286775964516e17812cfc2a132594a0de835",
@@ -1034,12 +1036,13 @@
           "cd4db50b552982d8e0969d462f74f8afcef92b91": "801effa8b634d73887ffd59fb9dccbc4d534b87f1db9fc9a3636bb87535c8fe4",
           "493ddf627ca0237e82148ce15388fcfc292b6234": "5aeb8dfc8cf08d56d6e4da0a861413de22fda0c6f2df3d5b741ec163b98ace6f",
           "6d2ac911c3592a64361d3dddee72ad6b41f66206": "13382de67bb638074fd2dd66cddcb9aef419c22b335c42d8a8533fe89ba66842",
-          "0c2e85aa22182f78884fe50bfa585d69adda8d9d": "24bdb44bf962041ea1f64dd0a283c41a441412f70daa65889153e0502ad76ad5"
+          "0c2e85aa22182f78884fe50bfa585d69adda8d9d": "24bdb44bf962041ea1f64dd0a283c41a441412f70daa65889153e0502ad76ad5",
+          "17daa826372cab92a3cadcd37868a6093726c299": "3876f02eb167b33479ed567e1fbbe18a743c0e0ad623d46663a9b41345dc4e7e"
         }
       },
       "PROME/SCRATCH.md": {
         "sha256": "e00765161cf09c7eb723937114880e5810b7b13cd71999c7d0712c96f7dac90b",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 90ed2d260 PROME: full boot 11/29 (new context after /clear); session header writ; 9fe6e0fb9 PROME: full boot 11/29 after a host restart; session header written; 40f0d0ada PROME -> RED, BOND, CREED: Will ruled WQ-760 B, 761 A with step-down, ; 267c7e5f7 PROME: fix-now waves closed: WQ-763 and 764 registered; follow-through; +6 more PROME commits; pending at freeze",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 90ed2d260 PROME: full boot 11/29 (new context after /clear); session header writ; 9fe6e0fb9 PROME: full boot 11/29 after a host restart; session header written; 40f0d0ada PROME -> RED, BOND, CREED: Will ruled WQ-760 B, 761 A with step-down, ; 267c7e5f7 PROME: fix-now waves closed: WQ-763 and 764 registered; follow-through; +7 more PROME commits",
         "versions": {
           "90ed2d260498941969ab8f732602f2de76350d0b": "0b2569bf16ee4a04ef82835802920379c8d7a20f233144ff4d193476036d3e94",
           "9fe6e0fb96710a64e0870d8a70bf6de5262e5601": "333d43a13ef72e7bb6fb3c66c4a47b62ef7639c4997845ca219c386003ca1757",
@@ -1050,12 +1053,13 @@
           "cd4db50b552982d8e0969d462f74f8afcef92b91": "48f135d7af978482b260f7f68a037df1b83ce039e347ed939d3a781df7dec7ee",
           "37fce068297a2f1c069645bfdd5922009cbc5e8d": "df492182e0310e64681f57bc4b3abfe8b483fb59989504d5bcd293e42cbb4ee1",
           "eab638f21769e65db873f5b77a9d8b8f02863131": "a0f0bf392c6e7fad4e403c12666ea6a15944f63bca16c29fb231ff86d993a1b3",
-          "d35284b626aa3c42caeff86f5de8700e5d339084": "05c7dae9b7c44a8ce92b495b0f15be943b32828d2d7541c378b910d680ab3b0e"
+          "d35284b626aa3c42caeff86f5de8700e5d339084": "05c7dae9b7c44a8ce92b495b0f15be943b32828d2d7541c378b910d680ab3b0e",
+          "17daa826372cab92a3cadcd37868a6093726c299": "e00765161cf09c7eb723937114880e5810b7b13cd71999c7d0712c96f7dac90b"
         }
       },
       "PROME/WILL_QUEUE.md": {
         "sha256": "08d545c4775e6598b5846f861c92e395d9c5e28995c6c62b7015ba8d45862727",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 40f0d0ada PROME -> RED, BOND, CREED: Will ruled WQ-760 B, 761 A with step-down, ; 267c7e5f7 PROME: fix-now waves closed: WQ-763 and 764 registered; follow-through; c8f1b803a PROME: WQ-765 registered (public repository holds CME files); card wri; d0120b10b PROME: WQ-765 note: Will keeps the repository public for now; B or C s; +7 more PROME commits; pending at freeze",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 40f0d0ada PROME -> RED, BOND, CREED: Will ruled WQ-760 B, 761 A with step-down, ; 267c7e5f7 PROME: fix-now waves closed: WQ-763 and 764 registered; follow-through; c8f1b803a PROME: WQ-765 registered (public repository holds CME files); card wri; d0120b10b PROME: WQ-765 note: Will keeps the repository public for now; B or C s; +8 more PROME commits",
         "versions": {
           "40f0d0ada09f2d02bbf8010d14aeae1f8e5232b2": "78d0c63444a6439e97be359ad8d784dc86f7f9d13f379b12c342ef9833630a49",
           "267c7e5f7670f3ccaec5e0ce8990bc5a95127a00": "a6708d4967a404ac3ddaa02163613a77fd1586ae213982d6e18385ddaa514e20",
@@ -1067,7 +1071,8 @@
           "3e6b21aa8cee5884a1078966d0f4e6691f618cce": "968286c371c0906cb7fa4df4dbbd9e3638681b91ffa2931914b1e50a5b82bc68",
           "40982e7b0865c386b077537ba8c5114a7960b8a2": "35ee874444b96649c5291f9d6d47ad23d31a72a9f6e0b1755abbaa54cf146bef",
           "9e253e2502cf19c14095153cf0ff40f15ef6072b": "4eb996bb37cd76b4e74b36fe206de3c2979d69cae954dbaa43abd61cfab98574",
-          "eab638f21769e65db873f5b77a9d8b8f02863131": "ff1d1825aa31031720f397dddd500c10f510752f5b8a4c6d4ab4598870d6df4e"
+          "eab638f21769e65db873f5b77a9d8b8f02863131": "ff1d1825aa31031720f397dddd500c10f510752f5b8a4c6d4ab4598870d6df4e",
+          "17daa826372cab92a3cadcd37868a6093726c299": "08d545c4775e6598b5846f861c92e395d9c5e28995c6c62b7015ba8d45862727"
         }
       },
       "PROME/inbox/2026-11-29_from-AEOLUS_fix-now.md": {
@@ -1717,7 +1722,7 @@
       },
       "PROME/state/ORCH_INFLIGHT.md": {
         "sha256": "be746fea2150739e3934344e80ef9b54c584c3220192a1e60b0ee5451729dede",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 3ff545dba PROME: ARGUS baseline and review receipt after the 11/29 closeout; ARG; ad4353422 PROME: eight read-only readers launched on Will's word (unfinished tas; ffe2802ff PROME -> 41 desks: reader sweep of unfinished tasks and old data (Will; dd252be5a PROME: fix-now wave 1 launched on Will's go (eight desks); plan and br; +11 more PROME commits; pending at freeze",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 3ff545dba PROME: ARGUS baseline and review receipt after the 11/29 closeout; ARG; ad4353422 PROME: eight read-only readers launched on Will's word (unfinished tas; ffe2802ff PROME -> 41 desks: reader sweep of unfinished tasks and old data (Will; dd252be5a PROME: fix-now wave 1 launched on Will's go (eight desks); plan and br; +12 more PROME commits",
         "versions": {
           "3ff545dba25e7b52640cada1d84aa479c82e2327": "35ad1d214b104b3aebfda2ff637751d691c7d606970d154d68a16235cc9279f7",
           "ad4353422c2da7180500efa1eccdbfdc396d0463": "66c929833a588980f7a85d5d32a0ca088dc5ca2414fbf19c7212617e4550ff0e",
@@ -1733,12 +1738,13 @@
           "ddf23258fe00488ca5140e122ecb8d619cf144a9": "280f5cf353f1235531c8c09c24a0e4311701f6688a12b42d3f4516fef98234de",
           "fe4ddcf1910aed12191edf167f11917c0d8201b5": "8c9889f2cea51fbbc3a1c472aeca74479b06a1063c21799eaa4c69c950e51cd5",
           "6d2ac911c3592a64361d3dddee72ad6b41f66206": "34e815fc20dbb9443722e8e8849f479a771c44df1e25357d869a841dee2a5a61",
-          "813eccf38c0f923bac0e33834b4c6e8f36620901": "c4f0c8910d95230acff3a8ce323afbc405b598724540631319d0f91b7a8b31a5"
+          "813eccf38c0f923bac0e33834b4c6e8f36620901": "c4f0c8910d95230acff3a8ce323afbc405b598724540631319d0f91b7a8b31a5",
+          "17daa826372cab92a3cadcd37868a6093726c299": "be746fea2150739e3934344e80ef9b54c584c3220192a1e60b0ee5451729dede"
         }
       },
       "PROME/state/ORCH_LOG.tsv": {
         "sha256": "c8427b58b857b204a4b442f75b75e110c612c7827d86c14a4466a7a72c00d0ab",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 3ff545dba PROME: ARGUS baseline and review receipt after the 11/29 closeout; ARG; ad4353422 PROME: eight read-only readers launched on Will's word (unfinished tas; ffe2802ff PROME -> 41 desks: reader sweep of unfinished tasks and old data (Will; dd252be5a PROME: fix-now wave 1 launched on Will's go (eight desks); plan and br; +11 more PROME commits; pending at freeze",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 3ff545dba PROME: ARGUS baseline and review receipt after the 11/29 closeout; ARG; ad4353422 PROME: eight read-only readers launched on Will's word (unfinished tas; ffe2802ff PROME -> 41 desks: reader sweep of unfinished tasks and old data (Will; dd252be5a PROME: fix-now wave 1 launched on Will's go (eight desks); plan and br; +12 more PROME commits",
         "versions": {
           "3ff545dba25e7b52640cada1d84aa479c82e2327": "206ad7ad865d4fbfbb4172068a2b9b675b7571aca14d70653fe62a1e4317c5cb",
           "ad4353422c2da7180500efa1eccdbfdc396d0463": "40e45979ff8dcdd31abd73ebd9fc888c9e78d72e109baea2fe9cb134baa0f04e",
@@ -1754,7 +1760,8 @@
           "ddf23258fe00488ca5140e122ecb8d619cf144a9": "34ac6aad2543b4b64e29cba47fb6b8c0f5d93c5432bb54b1e339cd54e8c70f0b",
           "fe4ddcf1910aed12191edf167f11917c0d8201b5": "e51a2cc18340d098f45595202d803cca643276bd58ee452656537dfbd39a1b15",
           "6d2ac911c3592a64361d3dddee72ad6b41f66206": "9794d928d66ec315c6fc5f4fac7084a1a80d40f75847ee139ca795efa1f7fee9",
-          "813eccf38c0f923bac0e33834b4c6e8f36620901": "33767995024561d8f636eda3effd3e220e371cc3bf104052f6fff70afa534b9a"
+          "813eccf38c0f923bac0e33834b4c6e8f36620901": "33767995024561d8f636eda3effd3e220e371cc3bf104052f6fff70afa534b9a",
+          "17daa826372cab92a3cadcd37868a6093726c299": "c8427b58b857b204a4b442f75b75e110c612c7827d86c14a4466a7a72c00d0ab"
         }
       },
       "PROME/state/board_consumed.tsv": {
@@ -1791,7 +1798,53 @@
         "versions": {
           "37fce068297a2f1c069645bfdd5922009cbc5e8d": "35aaab7cb376f2e711e129c7adffe4aa558801f05dfd846f280ff2dad0b09b91",
           "7f3d8dda1c9a37d3a1e5bdf31249869b9081dbc2": "38df2c18fb48616d86e52fe015514dea19ac8806b796f6dab12227bd7598e7fd",
-          "d35284b626aa3c42caeff86f5de8700e5d339084": "523662a7d94d5be19135e4a80f5bfa2cf6b0acc3e709d0fcb37d2ca502b17ac1"
+          "d35284b626aa3c42caeff86f5de8700e5d339084": "523662a7d94d5be19135e4a80f5bfa2cf6b0acc3e709d0fcb37d2ca502b17ac1",
+          "17daa826372cab92a3cadcd37868a6093726c299": "528094e906a5979c400236ba1d6db2060b2465d5b0ec9ad5b90d73e1dd51a628"
+        }
+      },
+      "PROME/inbox/2026-11-29_from-SAM_evening-wake-ueda.md": {
+        "sha256": null,
+        "provenance": "SAM's memo to PROME, committed by SAM this evening; PROME consumed it and moved it to processed/ unchanged at this closeout (the removal side of the move)",
+        "versions": {
+          "d05bd99b9156b2cf312c139d4b5807c185226e9e": "daf1252514fe20ee7f07f7bf9bc60971b3f4af713be89c8d182d728ec0828c6d",
+          "17daa826372cab92a3cadcd37868a6093726c299": null
+        }
+      },
+      "PROME/inbox/processed/2026-11-29_from-SAM_evening-wake-ueda.md": {
+        "sha256": "daf1252514fe20ee7f07f7bf9bc60971b3f4af713be89c8d182d728ec0828c6d",
+        "provenance": "SAM's memo to PROME, bytes unchanged from SAM's own commit; PROME's act is the move after consuming it (inbox drain, Will 2026-10-21)",
+        "versions": {
+          "17daa826372cab92a3cadcd37868a6093726c299": "daf1252514fe20ee7f07f7bf9bc60971b3f4af713be89c8d182d728ec0828c6d"
+        }
+      },
+      "PROME/inbox/2026-11-29_from-WALTER_full-closeout-houthi-wake-and-combo-none.md": {
+        "sha256": null,
+        "provenance": "WALTER's memo to PROME, committed by WALTER this evening; PROME consumed it and moved it to processed/ unchanged at this closeout (the removal side of the move)",
+        "versions": {
+          "6e0d868a5d9bc3ee4866e21fa05458007c6e5059": "74820237577b41995c02edd2c12671e3847a883aa1987fb14a61caaa5d7ee2b6",
+          "17daa826372cab92a3cadcd37868a6093726c299": null
+        }
+      },
+      "PROME/inbox/processed/2026-11-29_from-WALTER_full-closeout-houthi-wake-and-combo-none.md": {
+        "sha256": "74820237577b41995c02edd2c12671e3847a883aa1987fb14a61caaa5d7ee2b6",
+        "provenance": "WALTER's memo to PROME, bytes unchanged from WALTER's own commit; PROME's act is the move after consuming it (inbox drain, Will 2026-10-21)",
+        "versions": {
+          "17daa826372cab92a3cadcd37868a6093726c299": "74820237577b41995c02edd2c12671e3847a883aa1987fb14a61caaa5d7ee2b6"
+        }
+      },
+      "PROME/inbox/2026-11-29_from-ZHAO_evening-wake-nbs-pmi.md": {
+        "sha256": null,
+        "provenance": "ZHAO's memo to PROME, committed by ZHAO this evening; PROME consumed it and moved it to processed/ unchanged at this closeout (the removal side of the move)",
+        "versions": {
+          "bfd6561b19da3a861786739b0013e77ce3b80957": "a4cfb6f736d266abd4008a7ad6bccd5d573f1f065b29f9d04871bd7773f6b953",
+          "17daa826372cab92a3cadcd37868a6093726c299": null
+        }
+      },
+      "PROME/inbox/processed/2026-11-29_from-ZHAO_evening-wake-nbs-pmi.md": {
+        "sha256": "a4cfb6f736d266abd4008a7ad6bccd5d573f1f065b29f9d04871bd7773f6b953",
+        "provenance": "ZHAO's memo to PROME, bytes unchanged from ZHAO's own commit; PROME's act is the move after consuming it (inbox drain, Will 2026-10-21)",
+        "versions": {
+          "17daa826372cab92a3cadcd37868a6093726c299": "a4cfb6f736d266abd4008a7ad6bccd5d573f1f065b29f9d04871bd7773f6b953"
         }
       }
     },
@@ -2016,7 +2069,7 @@
     },
     "reused": {}
   },
-  "contract_sha256": "1e84ec2192803fda3f4a32604fe2af897c3ea3d5057b5443dfaad748c1ede637",
+  "contract_sha256": "0b666580a4a15ddd56538a3f4943c89c91ff206160c95b1e238db40e859803f7",
   "observed": {},
   "inventory": {
     "AGENTS/AEOLUS/NEXUS_BRIEF.md": {
@@ -2617,6 +2670,14 @@
       "pending": [],
       "working_sha256": "d1aec8c91b60cbf86ac8fa4bc1e5f77e1e8521f51b3f8baface2063da0ae5227",
       "commit_sha256": "d1aec8c91b60cbf86ac8fa4bc1e5f77e1e8521f51b3f8baface2063da0ae5227"
+    },
+    "AGENTS/BRENT/inbox/WALTER/SIG-W-20261130-001.md": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
+      ],
+      "pending": [],
+      "working_sha256": "008a11926555f6ba503689948e96c837aa6a63ad60ff1beda18ff4d8dc25d63c",
+      "commit_sha256": "008a11926555f6ba503689948e96c837aa6a63ad60ff1beda18ff4d8dc25d63c"
     },
     "AGENTS/BRENT/inbox/processed/2026-11-29_from-PROME_reader-sweep-unfinished-and-old-data.md": {
       "commits": [
@@ -3463,6 +3524,14 @@
       "working_sha256": "9d33b32d383135d9c9816ccd6575c5dd2eccab33e2d6b764e28c0a9531667a1a",
       "commit_sha256": "9d33b32d383135d9c9816ccd6575c5dd2eccab33e2d6b764e28c0a9531667a1a"
     },
+    "AGENTS/FALCON/inbox/WALTER/SIG-W-20261130-001.md": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
+      ],
+      "pending": [],
+      "working_sha256": "008a11926555f6ba503689948e96c837aa6a63ad60ff1beda18ff4d8dc25d63c",
+      "commit_sha256": "008a11926555f6ba503689948e96c837aa6a63ad60ff1beda18ff4d8dc25d63c"
+    },
     "AGENTS/FALCON/inbox/WALTER/processed/SIG-W-20261127-019.md": {
       "commits": [
         "d39ba740b8656fc074a92a23cb7f790cf24970fe"
@@ -4249,6 +4318,14 @@
       "working_sha256": "9d33b32d383135d9c9816ccd6575c5dd2eccab33e2d6b764e28c0a9531667a1a",
       "commit_sha256": "9d33b32d383135d9c9816ccd6575c5dd2eccab33e2d6b764e28c0a9531667a1a"
     },
+    "AGENTS/HANS/inbox/WALTER/SIG-W-20261130-001.md": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
+      ],
+      "pending": [],
+      "working_sha256": "11bd5bfa14d59216bc415690461d9d29daa9edd6a36e17fa6fdba1da8fbf7d24",
+      "commit_sha256": "11bd5bfa14d59216bc415690461d9d29daa9edd6a36e17fa6fdba1da8fbf7d24"
+    },
     "AGENTS/HANS/inbox/WALTER/processed/SIG-W-20261129-001.md": {
       "commits": [
         "e24ea2cc40e5a1571f00b6a845eefd85caa10bdd"
@@ -4499,6 +4576,14 @@
       "pending": [],
       "working_sha256": "d1aec8c91b60cbf86ac8fa4bc1e5f77e1e8521f51b3f8baface2063da0ae5227",
       "commit_sha256": "d1aec8c91b60cbf86ac8fa4bc1e5f77e1e8521f51b3f8baface2063da0ae5227"
+    },
+    "AGENTS/HAWK/inbox/WALTER/SIG-W-20261130-001.md": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
+      ],
+      "pending": [],
+      "working_sha256": "11bd5bfa14d59216bc415690461d9d29daa9edd6a36e17fa6fdba1da8fbf7d24",
+      "commit_sha256": "11bd5bfa14d59216bc415690461d9d29daa9edd6a36e17fa6fdba1da8fbf7d24"
     },
     "AGENTS/HAWK/inbox/WALTER/processed/SIG-W-20261127-002.md": {
       "commits": [
@@ -5437,6 +5522,14 @@
       "working_sha256": "2dec98cb63da02fcfac840958aee0d9111670a8141b06257edb6d723fc7ade7f",
       "commit_sha256": "2dec98cb63da02fcfac840958aee0d9111670a8141b06257edb6d723fc7ade7f"
     },
+    "AGENTS/LIQUID/inbox/WALTER/SIG-W-20261130-001.md": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
+      ],
+      "pending": [],
+      "working_sha256": "11bd5bfa14d59216bc415690461d9d29daa9edd6a36e17fa6fdba1da8fbf7d24",
+      "commit_sha256": "11bd5bfa14d59216bc415690461d9d29daa9edd6a36e17fa6fdba1da8fbf7d24"
+    },
     "AGENTS/LIQUID/inbox/WALTER/processed/SIG-W-20261127-018.md": {
       "commits": [
         "a30c707c1e8ea16dc7ab2772d3c2d6f83ced61ec"
@@ -5813,6 +5906,14 @@
       "pending": [],
       "working_sha256": "8932dd841d55c4bdfb31a37417bc1e662146437168bcd667ace73d1f6371aa2a",
       "commit_sha256": "8932dd841d55c4bdfb31a37417bc1e662146437168bcd667ace73d1f6371aa2a"
+    },
+    "AGENTS/NEXUS/inbox/WALTER/SIG-W-20261130-001.md": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
+      ],
+      "pending": [],
+      "working_sha256": "11bd5bfa14d59216bc415690461d9d29daa9edd6a36e17fa6fdba1da8fbf7d24",
+      "commit_sha256": "11bd5bfa14d59216bc415690461d9d29daa9edd6a36e17fa6fdba1da8fbf7d24"
     },
     "AGENTS/ORACLE/NEXUS_BRIEF.md": {
       "commits": [
@@ -7010,6 +7111,14 @@
       "pending": [],
       "working_sha256": null,
       "commit_sha256": null
+    },
+    "AGENTS/SAM/inbox/WALTER/SIG-W-20261130-001.md": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
+      ],
+      "pending": [],
+      "working_sha256": "11bd5bfa14d59216bc415690461d9d29daa9edd6a36e17fa6fdba1da8fbf7d24",
+      "commit_sha256": "11bd5bfa14d59216bc415690461d9d29daa9edd6a36e17fa6fdba1da8fbf7d24"
     },
     "AGENTS/SAM/inbox/WALTER/processed/SIG-W-20261129-004.md": {
       "commits": [
@@ -8285,11 +8394,14 @@
         "125e7d0957b1c03f6889d9180ea6eb78c16c701e",
         "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c",
         "31a056d5689fc5e88ddee8bdf0244df99ad219f8",
-        "6e0d868a5d9bc3ee4866e21fa05458007c6e5059"
+        "6e0d868a5d9bc3ee4866e21fa05458007c6e5059",
+        "6456e96dca844ccd25218776776091ece9b35563"
       ],
-      "pending": [],
-      "working_sha256": "6228fc147de5bcde976cfea467c7e0db3e01203ccf485cb0fbe52db24b182e2f",
-      "commit_sha256": "6228fc147de5bcde976cfea467c7e0db3e01203ccf485cb0fbe52db24b182e2f"
+      "pending": [
+        " M"
+      ],
+      "working_sha256": "4a88eb26a7dd8d96ebdc2dc998f53a39364445ecc955a57d61190b7d4c04231b",
+      "commit_sha256": "cc21fe0731f68cd6b9c7a84357729d4451aaa9111a9ad75a35e02243dd8eba71"
     },
     "AGENTS/WALTER/MEMORY.md": {
       "commits": [
@@ -8335,11 +8447,28 @@
         "757c3b6c8239363c8b027fd3326a086fd19b97fe",
         "125e7d0957b1c03f6889d9180ea6eb78c16c701e",
         "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c",
-        "6e0d868a5d9bc3ee4866e21fa05458007c6e5059"
+        "6e0d868a5d9bc3ee4866e21fa05458007c6e5059",
+        "6456e96dca844ccd25218776776091ece9b35563"
       ],
       "pending": [],
-      "working_sha256": "72e705a3314d233b842db8e7294a468045512851b6a298eaa7a123181f66e3de",
-      "commit_sha256": "72e705a3314d233b842db8e7294a468045512851b6a298eaa7a123181f66e3de"
+      "working_sha256": "4c195cbcaa01f8d105072695344a49d4e2d68a9620eb581ba7ca87d0f5a5dc63",
+      "commit_sha256": "4c195cbcaa01f8d105072695344a49d4e2d68a9620eb581ba7ca87d0f5a5dc63"
+    },
+    "AGENTS/WALTER/anchors/IRAN_WAR.md": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
+      ],
+      "pending": [],
+      "working_sha256": "d678ae3dbaf97c2c847475a7d7f35a49ba9c24ae1bf2fd19ef911e0e995c19c3",
+      "commit_sha256": "d678ae3dbaf97c2c847475a7d7f35a49ba9c24ae1bf2fd19ef911e0e995c19c3"
+    },
+    "AGENTS/WALTER/anchors/IRAN_WAR_HISTORY.md": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
+      ],
+      "pending": [],
+      "working_sha256": "5c0bbefa90c9fecf0dec32130c250b6e94c520fb6c1d9221aac61357b10a227f",
+      "commit_sha256": "5c0bbefa90c9fecf0dec32130c250b6e94c520fb6c1d9221aac61357b10a227f"
     },
     "AGENTS/WALTER/inbox/2026-11-27_from-HOMER_card-020-attribution-correction.md": {
       "commits": [
@@ -8350,12 +8479,12 @@
       "commit_sha256": null
     },
     "AGENTS/WALTER/inbox/2026-11-29_from-PROME_closeout-memo-answers.md": {
-      "commits": [],
-      "pending": [
-        "??"
+      "commits": [
+        "17daa826372cab92a3cadcd37868a6093726c299"
       ],
+      "pending": [],
       "working_sha256": "0ebceab23ad6439502672fc368014d613de8e7fa4ae25844a5234da2b1a4141d",
-      "commit_sha256": null
+      "commit_sha256": "0ebceab23ad6439502672fc368014d613de8e7fa4ae25844a5234da2b1a4141d"
     },
     "AGENTS/WALTER/inbox/2026-11-29_from-PROME_reader-sweep-unfinished-and-old-data.md": {
       "commits": [
@@ -8490,21 +8619,21 @@
         "2c3e22a1f5dd12804636f1e01bad241efee20903",
         "757c3b6c8239363c8b027fd3326a086fd19b97fe",
         "8c19b475286e2d1f586c4a49810d13196abda812",
-        "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c"
+        "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c",
+        "6456e96dca844ccd25218776776091ece9b35563"
       ],
       "pending": [],
-      "working_sha256": "65ee16c3311e3cd1155febcb43845351b6a1fb5bbee92a9facf2adac88234bbe",
-      "commit_sha256": "65ee16c3311e3cd1155febcb43845351b6a1fb5bbee92a9facf2adac88234bbe"
+      "working_sha256": "e79147cb2b636f7d79b9a9798b6731e15ef70269177d87e86e1d09ebccce28ca",
+      "commit_sha256": "e79147cb2b636f7d79b9a9798b6731e15ef70269177d87e86e1d09ebccce28ca"
     },
     "AGENTS/WALTER/registry/STALENESS_SWEEP_2026-11-29.tsv": {
       "commits": [
-        "6e0d868a5d9bc3ee4866e21fa05458007c6e5059"
+        "6e0d868a5d9bc3ee4866e21fa05458007c6e5059",
+        "6456e96dca844ccd25218776776091ece9b35563"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "916a3c25bea4d948f2f4e0aa0f7e7c84f0ac28fb0d269822281aca7e3e806226",
-      "commit_sha256": "420a580d00b4d5928739ebcfa4c170c811c65c32d1679cb0a163e1da2e174310"
+      "commit_sha256": "916a3c25bea4d948f2f4e0aa0f7e7c84f0ac28fb0d269822281aca7e3e806226"
     },
     "AGENTS/WALTER/registry/flood_alerts_seen.json": {
       "commits": [
@@ -8781,12 +8910,12 @@
       "commit_sha256": "d1b46619bc5e5b76607412a68e83727ced83a53e7a8f2ac1533f418764da4809"
     },
     "AGENTS/WALTER/research/2026-11-29_walter-5b/PROPOSALS-two-carried.md": {
-      "commits": [],
-      "pending": [
-        "??"
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
       ],
+      "pending": [],
       "working_sha256": "4d2b8d2735779691631598753deb14916f0704305b8553e5b40434f80995be4a",
-      "commit_sha256": null
+      "commit_sha256": "4d2b8d2735779691631598753deb14916f0704305b8553e5b40434f80995be4a"
     },
     "AGENTS/WALTER/research/2026-11-29_walter-5b/bookmarks-review-2359.json": {
       "commits": [
@@ -8844,13 +8973,53 @@
       "working_sha256": "a124b5cfad84817e945b14b70b50eb9ae7a3c4f622e803c7d601dbac25981592",
       "commit_sha256": "a124b5cfad84817e945b14b70b50eb9ae7a3c4f622e803c7d601dbac25981592"
     },
-    "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/SWEEP.md": {
-      "commits": [],
-      "pending": [
-        "??"
+    "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/HELPER-A-kinetic.md": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
       ],
-      "working_sha256": "7b39984155c889ecd7327db14adc81827e3e24a9de4fd3d7c4e012bae4147339",
-      "commit_sha256": null
+      "pending": [],
+      "working_sha256": "20c8ea12b95e2a2721a6926533a602b736ea1870c1ad527f65187e98009279cd",
+      "commit_sha256": "20c8ea12b95e2a2721a6926533a602b736ea1870c1ad527f65187e98009279cd"
+    },
+    "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/HELPER-B-shipping.md": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
+      ],
+      "pending": [],
+      "working_sha256": "450ddb5c0d3053837d06f3bb50b3cfd72268aee1543d0681a44de0dd527d2405",
+      "commit_sha256": "450ddb5c0d3053837d06f3bb50b3cfd72268aee1543d0681a44de0dd527d2405"
+    },
+    "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/HELPER-C-diplomacy.md": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
+      ],
+      "pending": [],
+      "working_sha256": "96ac832c3e85103492ae2de59389cabc1116dcaef105796bb2ac54f989ec18d3",
+      "commit_sha256": "96ac832c3e85103492ae2de59389cabc1116dcaef105796bb2ac54f989ec18d3"
+    },
+    "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/SWEEP.md": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
+      ],
+      "pending": [],
+      "working_sha256": "2388ab01be6e2bb1e5f983b21c3b76ea3a924e37fe6cd9f6ffd96e6ad0318244",
+      "commit_sha256": "2388ab01be6e2bb1e5f983b21c3b76ea3a924e37fe6cd9f6ffd96e6ad0318244"
+    },
+    "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/cards-001.json": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
+      ],
+      "pending": [],
+      "working_sha256": "31cd845d7e0d328d059a66026cf4aa0cebab245b049fa4d56997b12cb3df27ef",
+      "commit_sha256": "31cd845d7e0d328d059a66026cf4aa0cebab245b049fa4d56997b12cb3df27ef"
+    },
+    "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/dispatched-001.json": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
+      ],
+      "pending": [],
+      "working_sha256": "9ce563ee416f9f93b62af3f85232d4eb45e5eb31651b24040b9fec729fea41f9",
+      "commit_sha256": "9ce563ee416f9f93b62af3f85232d4eb45e5eb31651b24040b9fec729fea41f9"
     },
     "AGENTS/WALTER/routed/delivery_log.tsv": {
       "commits": [
@@ -8868,11 +9037,14 @@
         "8c19b475286e2d1f586c4a49810d13196abda812",
         "125e7d0957b1c03f6889d9180ea6eb78c16c701e",
         "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c",
-        "13f45c308678a065b7640173b132f7219da20af1"
+        "13f45c308678a065b7640173b132f7219da20af1",
+        "6456e96dca844ccd25218776776091ece9b35563"
       ],
-      "pending": [],
-      "working_sha256": "ab63f572d5f7eaefeee70f61c79faa5667dabcb83adc58a85947fd0c6780bde1",
-      "commit_sha256": "ab63f572d5f7eaefeee70f61c79faa5667dabcb83adc58a85947fd0c6780bde1"
+      "pending": [
+        " M"
+      ],
+      "working_sha256": "bd34e3ae952d208517a1263f73f5360dff2f1deab4ca69fb16331e3a041f197c",
+      "commit_sha256": "44ec268371247835a3d1b5697b71c959540d9e39eba436c14ebb9904cc297fe4"
     },
     "AGENTS/WALTER/routed/route_log.tsv": {
       "commits": [
@@ -8884,11 +9056,12 @@
         "2c3e22a1f5dd12804636f1e01bad241efee20903",
         "757c3b6c8239363c8b027fd3326a086fd19b97fe",
         "8c19b475286e2d1f586c4a49810d13196abda812",
-        "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c"
+        "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c",
+        "6456e96dca844ccd25218776776091ece9b35563"
       ],
       "pending": [],
-      "working_sha256": "419280d98ee58f252f4646ec823d3da0c88b6869dcfc08fe9503cf6e3dd22143",
-      "commit_sha256": "419280d98ee58f252f4646ec823d3da0c88b6869dcfc08fe9503cf6e3dd22143"
+      "working_sha256": "31c4c626639b05d899c20df3c3e3879c61c48d1303c26b22a7d65aaf5021b5a6",
+      "commit_sha256": "31c4c626639b05d899c20df3c3e3879c61c48d1303c26b22a7d65aaf5021b5a6"
     },
     "AGENTS/WATT/NEXUS_BRIEF.md": {
       "commits": [
@@ -9145,11 +9318,12 @@
         "2c3e22a1f5dd12804636f1e01bad241efee20903",
         "757c3b6c8239363c8b027fd3326a086fd19b97fe",
         "8c19b475286e2d1f586c4a49810d13196abda812",
-        "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c"
+        "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c",
+        "6456e96dca844ccd25218776776091ece9b35563"
       ],
       "pending": [],
-      "working_sha256": "bd30e3b2bf815b4ba7269910bbb4dd9c1f0301befebf6b94384e5606df84290e",
-      "commit_sha256": "bd30e3b2bf815b4ba7269910bbb4dd9c1f0301befebf6b94384e5606df84290e"
+      "working_sha256": "2255f019f4905a24887998eadb1dfc549fbc71a9857eefc41a9be28940c8563e",
+      "commit_sha256": "2255f019f4905a24887998eadb1dfc549fbc71a9857eefc41a9be28940c8563e"
     },
     "BOARD/SIG-W-20261127-007-US-data-catch-up-Census-October-goods-deficit-149.5B-from-135.1B-inventories-up-Dallas-Fed-trimmed-mean-October-2.8-St-Louis-Fed-8th-District-loan-demand-net-minus-30.md": {
       "commits": [
@@ -9311,6 +9485,14 @@
       "working_sha256": "314d796379548cd320df8ba3ea178fef8cea6f29ae3ef1be0050a81c40257b6f",
       "commit_sha256": "314d796379548cd320df8ba3ea178fef8cea6f29ae3ef1be0050a81c40257b6f"
     },
+    "BOARD/SIG-W-20261130-001-Iran-full-sweep-Nov-30-no-acknowledged-US-strike-since-Qeshm-Nov-17-Houthi-Saudi-claims-unconfirmed-coalition-41-targets-IMO-146-Pakistan-troops-to-Saudi-Araghchi-no-new-developments.md": {
+      "commits": [
+        "6456e96dca844ccd25218776776091ece9b35563"
+      ],
+      "pending": [],
+      "working_sha256": "4470785fe730ff2c3760137b862752855d1dd577f82fd2c4d93aaa7e78008446",
+      "commit_sha256": "4470785fe730ff2c3760137b862752855d1dd577f82fd2c4d93aaa7e78008446"
+    },
     "PROME/DOCKET.tsv": {
       "commits": [
         "e02c1098a69507a186e2b882ee9aceac30aeba34",
@@ -9324,13 +9506,12 @@
         "cd4db50b552982d8e0969d462f74f8afcef92b91",
         "493ddf627ca0237e82148ce15388fcfc292b6234",
         "6d2ac911c3592a64361d3dddee72ad6b41f66206",
-        "0c2e85aa22182f78884fe50bfa585d69adda8d9d"
+        "0c2e85aa22182f78884fe50bfa585d69adda8d9d",
+        "17daa826372cab92a3cadcd37868a6093726c299"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "3876f02eb167b33479ed567e1fbbe18a743c0e0ad623d46663a9b41345dc4e7e",
-      "commit_sha256": "24bdb44bf962041ea1f64dd0a283c41a441412f70daa65889153e0502ad76ad5"
+      "commit_sha256": "3876f02eb167b33479ed567e1fbbe18a743c0e0ad623d46663a9b41345dc4e7e"
     },
     "PROME/SCRATCH.md": {
       "commits": [
@@ -9343,13 +9524,12 @@
         "cd4db50b552982d8e0969d462f74f8afcef92b91",
         "37fce068297a2f1c069645bfdd5922009cbc5e8d",
         "eab638f21769e65db873f5b77a9d8b8f02863131",
-        "d35284b626aa3c42caeff86f5de8700e5d339084"
+        "d35284b626aa3c42caeff86f5de8700e5d339084",
+        "17daa826372cab92a3cadcd37868a6093726c299"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "e00765161cf09c7eb723937114880e5810b7b13cd71999c7d0712c96f7dac90b",
-      "commit_sha256": "05c7dae9b7c44a8ce92b495b0f15be943b32828d2d7541c378b910d680ab3b0e"
+      "commit_sha256": "e00765161cf09c7eb723937114880e5810b7b13cd71999c7d0712c96f7dac90b"
     },
     "PROME/WILL_QUEUE.md": {
       "commits": [
@@ -9363,13 +9543,12 @@
         "3e6b21aa8cee5884a1078966d0f4e6691f618cce",
         "40982e7b0865c386b077537ba8c5114a7960b8a2",
         "9e253e2502cf19c14095153cf0ff40f15ef6072b",
-        "eab638f21769e65db873f5b77a9d8b8f02863131"
+        "eab638f21769e65db873f5b77a9d8b8f02863131",
+        "17daa826372cab92a3cadcd37868a6093726c299"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "08d545c4775e6598b5846f861c92e395d9c5e28995c6c62b7015ba8d45862727",
-      "commit_sha256": "ff1d1825aa31031720f397dddd500c10f510752f5b8a4c6d4ab4598870d6df4e"
+      "commit_sha256": "08d545c4775e6598b5846f861c92e395d9c5e28995c6c62b7015ba8d45862727"
     },
     "PROME/inbox/2026-11-29_from-AEOLUS_fix-now.md": {
       "commits": [
@@ -9593,13 +9772,12 @@
     },
     "PROME/inbox/2026-11-29_from-SAM_evening-wake-ueda.md": {
       "commits": [
-        "d05bd99b9156b2cf312c139d4b5807c185226e9e"
+        "d05bd99b9156b2cf312c139d4b5807c185226e9e",
+        "17daa826372cab92a3cadcd37868a6093726c299"
       ],
-      "pending": [
-        " D"
-      ],
+      "pending": [],
       "working_sha256": null,
-      "commit_sha256": "daf1252514fe20ee7f07f7bf9bc60971b3f4af713be89c8d182d728ec0828c6d"
+      "commit_sha256": null
     },
     "PROME/inbox/2026-11-29_from-SHADE_fix-now.md": {
       "commits": [
@@ -9630,13 +9808,12 @@
     },
     "PROME/inbox/2026-11-29_from-WALTER_full-closeout-houthi-wake-and-combo-none.md": {
       "commits": [
-        "6e0d868a5d9bc3ee4866e21fa05458007c6e5059"
+        "6e0d868a5d9bc3ee4866e21fa05458007c6e5059",
+        "17daa826372cab92a3cadcd37868a6093726c299"
       ],
-      "pending": [
-        " D"
-      ],
+      "pending": [],
       "working_sha256": null,
-      "commit_sha256": "74820237577b41995c02edd2c12671e3847a883aa1987fb14a61caaa5d7ee2b6"
+      "commit_sha256": null
     },
     "PROME/inbox/2026-11-29_from-WAL_fix-now.md": {
       "commits": [
@@ -9658,13 +9835,12 @@
     },
     "PROME/inbox/2026-11-29_from-ZHAO_evening-wake-nbs-pmi.md": {
       "commits": [
-        "bfd6561b19da3a861786739b0013e77ce3b80957"
+        "bfd6561b19da3a861786739b0013e77ce3b80957",
+        "17daa826372cab92a3cadcd37868a6093726c299"
       ],
-      "pending": [
-        " D"
-      ],
+      "pending": [],
       "working_sha256": null,
-      "commit_sha256": "a4cfb6f736d266abd4008a7ad6bccd5d573f1f065b29f9d04871bd7773f6b953"
+      "commit_sha256": null
     },
     "PROME/inbox/processed/2026-11-29_from-AEOLUS_fix-now.md": {
       "commits": [
@@ -9859,12 +10035,12 @@
       "commit_sha256": "4227269bb19d749348e4179828f9ef530b55779396f818987c14a256ba504934"
     },
     "PROME/inbox/processed/2026-11-29_from-SAM_evening-wake-ueda.md": {
-      "commits": [],
-      "pending": [
-        "R "
+      "commits": [
+        "17daa826372cab92a3cadcd37868a6093726c299"
       ],
+      "pending": [],
       "working_sha256": "daf1252514fe20ee7f07f7bf9bc60971b3f4af713be89c8d182d728ec0828c6d",
-      "commit_sha256": null
+      "commit_sha256": "daf1252514fe20ee7f07f7bf9bc60971b3f4af713be89c8d182d728ec0828c6d"
     },
     "PROME/inbox/processed/2026-11-29_from-SHADE_fix-now.md": {
       "commits": [
@@ -9891,12 +10067,12 @@
       "commit_sha256": "58267a027f3b5600533e9421f488c463b5852a007988ddfeb5748761e1f56b44"
     },
     "PROME/inbox/processed/2026-11-29_from-WALTER_full-closeout-houthi-wake-and-combo-none.md": {
-      "commits": [],
-      "pending": [
-        "R "
+      "commits": [
+        "17daa826372cab92a3cadcd37868a6093726c299"
       ],
+      "pending": [],
       "working_sha256": "74820237577b41995c02edd2c12671e3847a883aa1987fb14a61caaa5d7ee2b6",
-      "commit_sha256": null
+      "commit_sha256": "74820237577b41995c02edd2c12671e3847a883aa1987fb14a61caaa5d7ee2b6"
     },
     "PROME/inbox/processed/2026-11-29_from-WAL_fix-now.md": {
       "commits": [
@@ -9915,12 +10091,12 @@
       "commit_sha256": "f59a336dbd64058c18d6f61f5919555a785f0064bbf4ae75f6c5806e3b6a7270"
     },
     "PROME/inbox/processed/2026-11-29_from-ZHAO_evening-wake-nbs-pmi.md": {
-      "commits": [],
-      "pending": [
-        "R "
+      "commits": [
+        "17daa826372cab92a3cadcd37868a6093726c299"
       ],
+      "pending": [],
       "working_sha256": "a4cfb6f736d266abd4008a7ad6bccd5d573f1f065b29f9d04871bd7773f6b953",
-      "commit_sha256": null
+      "commit_sha256": "a4cfb6f736d266abd4008a7ad6bccd5d573f1f065b29f9d04871bd7773f6b953"
     },
     "PROME/plans/2026-11-29_fix-now-waves-PLAN.md": {
       "commits": [
@@ -10169,13 +10345,12 @@
         "ddf23258fe00488ca5140e122ecb8d619cf144a9",
         "fe4ddcf1910aed12191edf167f11917c0d8201b5",
         "6d2ac911c3592a64361d3dddee72ad6b41f66206",
-        "813eccf38c0f923bac0e33834b4c6e8f36620901"
+        "813eccf38c0f923bac0e33834b4c6e8f36620901",
+        "17daa826372cab92a3cadcd37868a6093726c299"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "be746fea2150739e3934344e80ef9b54c584c3220192a1e60b0ee5451729dede",
-      "commit_sha256": "c4f0c8910d95230acff3a8ce323afbc405b598724540631319d0f91b7a8b31a5"
+      "commit_sha256": "be746fea2150739e3934344e80ef9b54c584c3220192a1e60b0ee5451729dede"
     },
     "PROME/state/ORCH_LOG.tsv": {
       "commits": [
@@ -10193,13 +10368,12 @@
         "ddf23258fe00488ca5140e122ecb8d619cf144a9",
         "fe4ddcf1910aed12191edf167f11917c0d8201b5",
         "6d2ac911c3592a64361d3dddee72ad6b41f66206",
-        "813eccf38c0f923bac0e33834b4c6e8f36620901"
+        "813eccf38c0f923bac0e33834b4c6e8f36620901",
+        "17daa826372cab92a3cadcd37868a6093726c299"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "c8427b58b857b204a4b442f75b75e110c612c7827d86c14a4466a7a72c00d0ab",
-      "commit_sha256": "33767995024561d8f636eda3effd3e220e371cc3bf104052f6fff70afa534b9a"
+      "commit_sha256": "c8427b58b857b204a4b442f75b75e110c612c7827d86c14a4466a7a72c00d0ab"
     },
     "PROME/state/board_consumed.tsv": {
       "commits": [
@@ -10221,13 +10395,12 @@
       "commits": [
         "37fce068297a2f1c069645bfdd5922009cbc5e8d",
         "7f3d8dda1c9a37d3a1e5bdf31249869b9081dbc2",
-        "d35284b626aa3c42caeff86f5de8700e5d339084"
+        "d35284b626aa3c42caeff86f5de8700e5d339084",
+        "17daa826372cab92a3cadcd37868a6093726c299"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "528094e906a5979c400236ba1d6db2060b2465d5b0ec9ad5b90d73e1dd51a628",
-      "commit_sha256": "523662a7d94d5be19135e4a80f5bfa2cf6b0acc3e709d0fcb37d2ca502b17ac1"
+      "commit_sha256": "528094e906a5979c400236ba1d6db2060b2465d5b0ec9ad5b90d73e1dd51a628"
     },
     "memory/auto/MEMORY.md": {
       "commits": [
@@ -10447,6 +10620,9 @@
     ],
     "AGENTS/BRENT/inbox/WALTER/SIG-W-20261129-015.md": [
       "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c"
+    ],
+    "AGENTS/BRENT/inbox/WALTER/SIG-W-20261130-001.md": [
+      "6456e96dca844ccd25218776776091ece9b35563"
     ],
     "AGENTS/BRENT/refinery_damage/INCIDENTS.tsv": [
       "9e2f7f7a621971a86c65d941c503b39fc48ca8fa"
@@ -10719,6 +10895,9 @@
     "AGENTS/FALCON/inbox/WALTER/SIG-W-20261129-017.md": [
       "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c"
     ],
+    "AGENTS/FALCON/inbox/WALTER/SIG-W-20261130-001.md": [
+      "6456e96dca844ccd25218776776091ece9b35563"
+    ],
     "AGENTS/FALCON/inbox/WALTER/processed/SIG-W-20261127-019.md": [
       "d39ba740b8656fc074a92a23cb7f790cf24970fe"
     ],
@@ -10974,6 +11153,9 @@
     "AGENTS/HANS/inbox/WALTER/SIG-W-20261129-017.md": [
       "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c"
     ],
+    "AGENTS/HANS/inbox/WALTER/SIG-W-20261130-001.md": [
+      "6456e96dca844ccd25218776776091ece9b35563"
+    ],
     "AGENTS/HANS/inbox/WALTER/processed/SIG-W-20261129-001.md": [
       "e24ea2cc40e5a1571f00b6a845eefd85caa10bdd"
     ],
@@ -11059,6 +11241,9 @@
     ],
     "AGENTS/HAWK/inbox/WALTER/SIG-W-20261129-015.md": [
       "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c"
+    ],
+    "AGENTS/HAWK/inbox/WALTER/SIG-W-20261130-001.md": [
+      "6456e96dca844ccd25218776776091ece9b35563"
     ],
     "AGENTS/HAWK/inbox/WALTER/processed/SIG-W-20261127-002.md": [
       "9157c6fb1a84e40ed54878dc808c79559f6dc007"
@@ -11347,6 +11532,9 @@
     "AGENTS/LIQUID/inbox/WALTER/SIG-W-20261129-013.md": [
       "757c3b6c8239363c8b027fd3326a086fd19b97fe"
     ],
+    "AGENTS/LIQUID/inbox/WALTER/SIG-W-20261130-001.md": [
+      "6456e96dca844ccd25218776776091ece9b35563"
+    ],
     "AGENTS/LIQUID/inbox/WALTER/processed/SIG-W-20261127-018.md": [
       "a30c707c1e8ea16dc7ab2772d3c2d6f83ced61ec"
     ],
@@ -11463,6 +11651,9 @@
     ],
     "AGENTS/NEXUS/inbox/WALTER/SIG-W-20261129-015.md": [
       "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c"
+    ],
+    "AGENTS/NEXUS/inbox/WALTER/SIG-W-20261130-001.md": [
+      "6456e96dca844ccd25218776776091ece9b35563"
     ],
     "AGENTS/ORACLE/NEXUS_BRIEF.md": [
       "db3a3a4a388e083fbedc3ae70c09635efe5b822e"
@@ -11833,6 +12024,9 @@
     "AGENTS/SAM/inbox/WALTER/SIG-W-20261129-015.md": [
       "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c",
       "826fc24d5e9b46dd20c52929cb9387532e88130c"
+    ],
+    "AGENTS/SAM/inbox/WALTER/SIG-W-20261130-001.md": [
+      "6456e96dca844ccd25218776776091ece9b35563"
     ],
     "AGENTS/SAM/inbox/WALTER/processed/SIG-W-20261129-004.md": [
       "826fc24d5e9b46dd20c52929cb9387532e88130c"
@@ -12258,16 +12452,6 @@
     "AGENTS/WAL/THESIS.md": [
       "23d86e021cd4157294bb6696a7dd1cc45b9e4306"
     ],
-    "AGENTS/WALTER/LAST_COMPLETION.md": [
-      "5ed2bee06154f8d358e8a126dec844e312a49a78",
-      "4eaf9a45bb6e3a64e5a4072b2b943d70cc29104d",
-      "fbdb9bca21cf5c24008dc689ab453f1c591b57dd",
-      "757c3b6c8239363c8b027fd3326a086fd19b97fe",
-      "125e7d0957b1c03f6889d9180ea6eb78c16c701e",
-      "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c",
-      "31a056d5689fc5e88ddee8bdf0244df99ad219f8",
-      "6e0d868a5d9bc3ee4866e21fa05458007c6e5059"
-    ],
     "AGENTS/WALTER/MEMORY.md": [
       "6e0d868a5d9bc3ee4866e21fa05458007c6e5059"
     ],
@@ -12291,7 +12475,14 @@
       "757c3b6c8239363c8b027fd3326a086fd19b97fe",
       "125e7d0957b1c03f6889d9180ea6eb78c16c701e",
       "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c",
-      "6e0d868a5d9bc3ee4866e21fa05458007c6e5059"
+      "6e0d868a5d9bc3ee4866e21fa05458007c6e5059",
+      "6456e96dca844ccd25218776776091ece9b35563"
+    ],
+    "AGENTS/WALTER/anchors/IRAN_WAR.md": [
+      "6456e96dca844ccd25218776776091ece9b35563"
+    ],
+    "AGENTS/WALTER/anchors/IRAN_WAR_HISTORY.md": [
+      "6456e96dca844ccd25218776776091ece9b35563"
     ],
     "AGENTS/WALTER/inbox/2026-11-27_from-HOMER_card-020-attribution-correction.md": [
       "ac73a48725fdac5652c99f3d165e5a6ba0c9a75b"
@@ -12346,7 +12537,12 @@
       "2c3e22a1f5dd12804636f1e01bad241efee20903",
       "757c3b6c8239363c8b027fd3326a086fd19b97fe",
       "8c19b475286e2d1f586c4a49810d13196abda812",
-      "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c"
+      "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c",
+      "6456e96dca844ccd25218776776091ece9b35563"
+    ],
+    "AGENTS/WALTER/registry/STALENESS_SWEEP_2026-11-29.tsv": [
+      "6e0d868a5d9bc3ee4866e21fa05458007c6e5059",
+      "6456e96dca844ccd25218776776091ece9b35563"
     ],
     "AGENTS/WALTER/registry/flood_alerts_seen.json": [
       "b94f39b46c255def6873ebb5d823da83089ece4f",
@@ -12457,6 +12653,9 @@
     "AGENTS/WALTER/research/2026-11-29_walter-5b/LC-ROTATED.md": [
       "6e0d868a5d9bc3ee4866e21fa05458007c6e5059"
     ],
+    "AGENTS/WALTER/research/2026-11-29_walter-5b/PROPOSALS-two-carried.md": [
+      "6456e96dca844ccd25218776776091ece9b35563"
+    ],
     "AGENTS/WALTER/research/2026-11-29_walter-5b/bookmarks-review-2359.json": [
       "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c"
     ],
@@ -12478,22 +12677,23 @@
     "AGENTS/WALTER/research/2026-11-29_walter-5b/dispatched-015-017.json": [
       "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c"
     ],
-    "AGENTS/WALTER/routed/delivery_log.tsv": [
-      "ac73a48725fdac5652c99f3d165e5a6ba0c9a75b",
-      "feadb8b27b9df9ec36e6209f726561142829831f",
-      "b94f39b46c255def6873ebb5d823da83089ece4f",
-      "5ed2bee06154f8d358e8a126dec844e312a49a78",
-      "4eaf9a45bb6e3a64e5a4072b2b943d70cc29104d",
-      "cac43ab7c39d6214a1a8c1a5c8812ae8bfd4fdfa",
-      "fbdb9bca21cf5c24008dc689ab453f1c591b57dd",
-      "32981084348f997cb1ef2b7ee4591b4e1e93d33b",
-      "2c3e22a1f5dd12804636f1e01bad241efee20903",
-      "757c3b6c8239363c8b027fd3326a086fd19b97fe",
-      "d3804eaac295f9389121e12a8a456da434a5fd3d",
-      "8c19b475286e2d1f586c4a49810d13196abda812",
-      "125e7d0957b1c03f6889d9180ea6eb78c16c701e",
-      "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c",
-      "13f45c308678a065b7640173b132f7219da20af1"
+    "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/HELPER-A-kinetic.md": [
+      "6456e96dca844ccd25218776776091ece9b35563"
+    ],
+    "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/HELPER-B-shipping.md": [
+      "6456e96dca844ccd25218776776091ece9b35563"
+    ],
+    "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/HELPER-C-diplomacy.md": [
+      "6456e96dca844ccd25218776776091ece9b35563"
+    ],
+    "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/SWEEP.md": [
+      "6456e96dca844ccd25218776776091ece9b35563"
+    ],
+    "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/cards-001.json": [
+      "6456e96dca844ccd25218776776091ece9b35563"
+    ],
+    "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/dispatched-001.json": [
+      "6456e96dca844ccd25218776776091ece9b35563"
     ],
     "AGENTS/WALTER/routed/route_log.tsv": [
       "ac73a48725fdac5652c99f3d165e5a6ba0c9a75b",
@@ -12504,7 +12704,8 @@
       "2c3e22a1f5dd12804636f1e01bad241efee20903",
       "757c3b6c8239363c8b027fd3326a086fd19b97fe",
       "8c19b475286e2d1f586c4a49810d13196abda812",
-      "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c"
+      "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c",
+      "6456e96dca844ccd25218776776091ece9b35563"
     ],
     "AGENTS/WATT/NEXUS_BRIEF.md": [
       "02b8c34eef527c878d58564c694d3a54c1719ebd"
@@ -12593,7 +12794,8 @@
       "2c3e22a1f5dd12804636f1e01bad241efee20903",
       "757c3b6c8239363c8b027fd3326a086fd19b97fe",
       "8c19b475286e2d1f586c4a49810d13196abda812",
-      "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c"
+      "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c",
+      "6456e96dca844ccd25218776776091ece9b35563"
     ],
     "BOARD/SIG-W-20261127-007-US-data-catch-up-Census-October-goods-deficit-149.5B-from-135.1B-inventories-up-Dallas-Fed-trimmed-mean-October-2.8-St-Louis-Fed-8th-District-loan-demand-net-minus-30.md": [
       "ac73a48725fdac5652c99f3d165e5a6ba0c9a75b"
@@ -12654,6 +12856,9 @@
     ],
     "BOARD/SIG-W-20261129-017-Small-items-Nov-29-evening-QQQ-Oct-Nov-minus-12pct-third-worst-since-1999-checked-Turkey-joins-Saudi-pledge-ECB-expectations-memory-40pct-capex-Nvidia-290M-settlement-dups.md": [
       "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c"
+    ],
+    "BOARD/SIG-W-20261130-001-Iran-full-sweep-Nov-30-no-acknowledged-US-strike-since-Qeshm-Nov-17-Houthi-Saudi-claims-unconfirmed-coalition-41-targets-IMO-146-Pakistan-troops-to-Saudi-Araghchi-no-new-developments.md": [
+      "6456e96dca844ccd25218776776091ece9b35563"
     ]
   },
   "perimeter": {
@@ -12837,111 +13042,53 @@
     ]
   },
   "foreign_at_freeze": {
-    "AGENTS/WALTER/registry/STALENESS_SWEEP_2026-11-29.tsv": {
+    "AGENTS/WALTER/LAST_COMPLETION.md": {
       "lane": "EXCLUDED",
       "snapshot": {
         "commits": [
-          "6e0d868a5d9bc3ee4866e21fa05458007c6e5059"
+          "5ed2bee06154f8d358e8a126dec844e312a49a78",
+          "4eaf9a45bb6e3a64e5a4072b2b943d70cc29104d",
+          "fbdb9bca21cf5c24008dc689ab453f1c591b57dd",
+          "757c3b6c8239363c8b027fd3326a086fd19b97fe",
+          "125e7d0957b1c03f6889d9180ea6eb78c16c701e",
+          "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c",
+          "31a056d5689fc5e88ddee8bdf0244df99ad219f8",
+          "6e0d868a5d9bc3ee4866e21fa05458007c6e5059",
+          "6456e96dca844ccd25218776776091ece9b35563"
         ],
         "pending": [
           " M"
         ],
-        "working_sha256": "916a3c25bea4d948f2f4e0aa0f7e7c84f0ac28fb0d269822281aca7e3e806226",
-        "commit_sha256": "420a580d00b4d5928739ebcfa4c170c811c65c32d1679cb0a163e1da2e174310"
+        "working_sha256": "4a88eb26a7dd8d96ebdc2dc998f53a39364445ecc955a57d61190b7d4c04231b",
+        "commit_sha256": "cc21fe0731f68cd6b9c7a84357729d4451aaa9111a9ad75a35e02243dd8eba71"
       }
     },
-    "AGENTS/WALTER/research/2026-11-29_walter-5b/PROPOSALS-two-carried.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          "??"
-        ],
-        "working_sha256": "4d2b8d2735779691631598753deb14916f0704305b8553e5b40434f80995be4a",
-        "commit_sha256": null
-      }
-    },
-    "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/SWEEP.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          "??"
-        ],
-        "working_sha256": "7b39984155c889ecd7327db14adc81827e3e24a9de4fd3d7c4e012bae4147339",
-        "commit_sha256": null
-      }
-    },
-    "PROME/inbox/2026-11-29_from-SAM_evening-wake-ueda.md": {
+    "AGENTS/WALTER/routed/delivery_log.tsv": {
       "lane": "EXCLUDED",
       "snapshot": {
         "commits": [
-          "d05bd99b9156b2cf312c139d4b5807c185226e9e"
+          "ac73a48725fdac5652c99f3d165e5a6ba0c9a75b",
+          "feadb8b27b9df9ec36e6209f726561142829831f",
+          "b94f39b46c255def6873ebb5d823da83089ece4f",
+          "5ed2bee06154f8d358e8a126dec844e312a49a78",
+          "4eaf9a45bb6e3a64e5a4072b2b943d70cc29104d",
+          "cac43ab7c39d6214a1a8c1a5c8812ae8bfd4fdfa",
+          "fbdb9bca21cf5c24008dc689ab453f1c591b57dd",
+          "32981084348f997cb1ef2b7ee4591b4e1e93d33b",
+          "2c3e22a1f5dd12804636f1e01bad241efee20903",
+          "757c3b6c8239363c8b027fd3326a086fd19b97fe",
+          "d3804eaac295f9389121e12a8a456da434a5fd3d",
+          "8c19b475286e2d1f586c4a49810d13196abda812",
+          "125e7d0957b1c03f6889d9180ea6eb78c16c701e",
+          "2142ef7b4b46b1dc8d1b7227e8d6b33e2f4ef94c",
+          "13f45c308678a065b7640173b132f7219da20af1",
+          "6456e96dca844ccd25218776776091ece9b35563"
         ],
         "pending": [
-          " D"
+          " M"
         ],
-        "working_sha256": null,
-        "commit_sha256": "daf1252514fe20ee7f07f7bf9bc60971b3f4af713be89c8d182d728ec0828c6d"
-      }
-    },
-    "PROME/inbox/2026-11-29_from-WALTER_full-closeout-houthi-wake-and-combo-none.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [
-          "6e0d868a5d9bc3ee4866e21fa05458007c6e5059"
-        ],
-        "pending": [
-          " D"
-        ],
-        "working_sha256": null,
-        "commit_sha256": "74820237577b41995c02edd2c12671e3847a883aa1987fb14a61caaa5d7ee2b6"
-      }
-    },
-    "PROME/inbox/2026-11-29_from-ZHAO_evening-wake-nbs-pmi.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [
-          "bfd6561b19da3a861786739b0013e77ce3b80957"
-        ],
-        "pending": [
-          " D"
-        ],
-        "working_sha256": null,
-        "commit_sha256": "a4cfb6f736d266abd4008a7ad6bccd5d573f1f065b29f9d04871bd7773f6b953"
-      }
-    },
-    "PROME/inbox/processed/2026-11-29_from-SAM_evening-wake-ueda.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          "R "
-        ],
-        "working_sha256": "daf1252514fe20ee7f07f7bf9bc60971b3f4af713be89c8d182d728ec0828c6d",
-        "commit_sha256": null
-      }
-    },
-    "PROME/inbox/processed/2026-11-29_from-WALTER_full-closeout-houthi-wake-and-combo-none.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          "R "
-        ],
-        "working_sha256": "74820237577b41995c02edd2c12671e3847a883aa1987fb14a61caaa5d7ee2b6",
-        "commit_sha256": null
-      }
-    },
-    "PROME/inbox/processed/2026-11-29_from-ZHAO_evening-wake-nbs-pmi.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          "R "
-        ],
-        "working_sha256": "a4cfb6f736d266abd4008a7ad6bccd5d573f1f065b29f9d04871bd7773f6b953",
-        "commit_sha256": null
+        "working_sha256": "bd34e3ae952d208517a1263f73f5360dff2f1deab4ca69fb16331e3a041f197c",
+        "commit_sha256": "44ec268371247835a3d1b5697b71c959540d9e39eba436c14ebb9904cc297fe4"
       }
     }
   },
@@ -13152,10 +13299,16 @@
     "PROME/state/board_cursor.txt": "61ab1043e1476d84622ded9b74282833017f5a39cd1f7a4ab6f4f49974b3cc71",
     "memory/auto/MEMORY.md": "376f68a552a78f3a79211cb091a81bf5a7839a856892b99ba2010b3cbb64205b",
     "memory/auto/reference_cme_site_blocks_this_box_ip.md": "22a9bf13fff759f77ed08d2f752efcb7ab36e9de1b435c3e92e7439c15651e0d",
-    "memory/2026-11-29.md": "528094e906a5979c400236ba1d6db2060b2465d5b0ec9ad5b90d73e1dd51a628"
+    "memory/2026-11-29.md": "528094e906a5979c400236ba1d6db2060b2465d5b0ec9ad5b90d73e1dd51a628",
+    "PROME/inbox/2026-11-29_from-SAM_evening-wake-ueda.md": null,
+    "PROME/inbox/processed/2026-11-29_from-SAM_evening-wake-ueda.md": "daf1252514fe20ee7f07f7bf9bc60971b3f4af713be89c8d182d728ec0828c6d",
+    "PROME/inbox/2026-11-29_from-WALTER_full-closeout-houthi-wake-and-combo-none.md": null,
+    "PROME/inbox/processed/2026-11-29_from-WALTER_full-closeout-houthi-wake-and-combo-none.md": "74820237577b41995c02edd2c12671e3847a883aa1987fb14a61caaa5d7ee2b6",
+    "PROME/inbox/2026-11-29_from-ZHAO_evening-wake-nbs-pmi.md": null,
+    "PROME/inbox/processed/2026-11-29_from-ZHAO_evening-wake-nbs-pmi.md": "a4cfb6f736d266abd4008a7ad6bccd5d573f1f065b29f9d04871bd7773f6b953"
   },
   "candidate": {
-    "sha": "c143715684dc0e357780355a83bb207e3c0636c1",
+    "sha": "c2493422815b74f7e1b0f4fdb7fdfaba29efc0a0",
     "ref": "refs/prome/argus-candidate",
     "paths": {
       "AGENTS/AEOLUS/inbox/2026-11-29_from-PROME_reader-sweep-unfinished-and-old-data.md": null,
@@ -13364,7 +13517,13 @@
       "PROME/state/board_cursor.txt": "61ab1043e1476d84622ded9b74282833017f5a39cd1f7a4ab6f4f49974b3cc71",
       "memory/auto/MEMORY.md": "376f68a552a78f3a79211cb091a81bf5a7839a856892b99ba2010b3cbb64205b",
       "memory/auto/reference_cme_site_blocks_this_box_ip.md": "22a9bf13fff759f77ed08d2f752efcb7ab36e9de1b435c3e92e7439c15651e0d",
-      "memory/2026-11-29.md": "528094e906a5979c400236ba1d6db2060b2465d5b0ec9ad5b90d73e1dd51a628"
+      "memory/2026-11-29.md": "528094e906a5979c400236ba1d6db2060b2465d5b0ec9ad5b90d73e1dd51a628",
+      "PROME/inbox/2026-11-29_from-SAM_evening-wake-ueda.md": null,
+      "PROME/inbox/processed/2026-11-29_from-SAM_evening-wake-ueda.md": "daf1252514fe20ee7f07f7bf9bc60971b3f4af713be89c8d182d728ec0828c6d",
+      "PROME/inbox/2026-11-29_from-WALTER_full-closeout-houthi-wake-and-combo-none.md": null,
+      "PROME/inbox/processed/2026-11-29_from-WALTER_full-closeout-houthi-wake-and-combo-none.md": "74820237577b41995c02edd2c12671e3847a883aa1987fb14a61caaa5d7ee2b6",
+      "PROME/inbox/2026-11-29_from-ZHAO_evening-wake-nbs-pmi.md": null,
+      "PROME/inbox/processed/2026-11-29_from-ZHAO_evening-wake-nbs-pmi.md": "a4cfb6f736d266abd4008a7ad6bccd5d573f1f065b29f9d04871bd7773f6b953"
     }
   }
 }
