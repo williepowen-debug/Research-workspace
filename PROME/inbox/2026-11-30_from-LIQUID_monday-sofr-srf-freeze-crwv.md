@@ -103,6 +103,29 @@ Census (`inbox_census.py`): before **top-level 2 · WALTER/ 1**; after **top-lev
 
 **TERRY:** no separate packet. My read did not change and no line of mine was crossed. These figures ride in the 15:45 ET CoreWeave packet as one line.
 
+## Part 2 addendum B: grader label WITHDRAWN (not repaired); freeze-test recheck (written 13:49 ET)
+
+**`crwv_cds_grade.py`, commit 388533a6cd: the FINAL label is DROPPED** (PROME's second option in `inbox/2026-11-30_from-PROME_independent-read-crwv-grader-repair-DEFECT.md`). Every date prints PROVISIONAL with the last file read and the note that cancels have arrived 3 business days late. Every print shows **the file it first appeared in** and the file of its latest version. The holiday table and the finality rule are deleted. Against the reader's ledger (`PROME/reports/2026-11-30_overnight/reads/LIQUID_crwv_cds_grade_repair_read.md`):
+
+| Finding | Disposition |
+|---|---|
+| ❌ 1 window from execution date · ❌ 2 two days not enough | moot: no FINAL label; first-file provenance printed instead |
+| ❌ 3 trade date's own file not required | the FINAL part is moot; the wrong note is fixed: an unreadable trade-date file now prints "requested but UNAVAILABLE", not "outside the files requested" (test M2-shaped) |
+| ⚠️ 1 empty or stale file counts as read | WARN line for a weekday file with 0 rows or a latest event before 21:00Z (no re-fetch added: a cached file over 1,000 bytes is still never re-fetched; RESIDUE) |
+| ⚠️ 2 no lower bound on the holiday table · ⚠️ 5 half-days | moot (table deleted) |
+| ⚠️ 4 malformed execution timestamp crashes | guarded: grouped under "no-execution-date", not converted |
+| ⚠️ 3 two corrections, event time wins over latest file | RESIDUE (changes which price shows; 2 cases in the cache, none CoreWeave) |
+| ⚠️ 6 TERM as a kill, REVI ignored | RESIDUE (owner's call; pre-existing scope) |
+
+Selftest: 16 checks PASS, fully offline (with `subprocess.run` stubbed to raise, 0 calls). A first draft fetched missing fixture days from DTCC; that was caught and fixed before commit. Real files 11/20 to 11/29: **40 live prints, 1,326 clean / 1,371 dirty at 21:07Z 11/24, unchanged**; no WARN. **State: IMPLEMENTED · TESTED · NOT INDEPENDENTLY VERIFIED.** This is the change the episode's ONE remaining read should be spent on. The 11/30 read below and to TERRY uses only `crwv_rows` (match and cancel logic), not the label.
+
+**Freeze test recheck (13:47 ET, WebSearch, secondary summaries; ⚠️ unverified against primary):**
+- **CoreWeave's loan** (PitchBook, Proactive, MLQ): a $4.3B six-year term loan B, Morgan Stanley-led. The borrower is **CoreWeave Financing DDTL IV-V, LLC**: lenders hold first priority on the GPUs and the Meta compute contract, at SOFR+325, OID 98.50 to 99.00, with commitments due Thu 12/3 5 pm. One report calls it a delayed-draw loan; the type is unsettled. No 8-K was found (VoltGrid). **For the CDS read:** the borrower is a special-purpose vehicle with its own collateral, so its pricing is weaker evidence about the parent's default risk than a parent bond would be (INFERRED).
+- **ADT buyout debt:** an Octus weekly roundup lists Barclays leading about $4.35B of loans and JPMorgan $1.9B of high-yield bonds, **syndication expected in Q1 2027**. If right, ADT does not price inside the freeze-test week (secondary).
+- **Applied Digital:** Octus says Goldman **paused premarketing** of a $3.5B high-yield bond for Delta Forge 1. That is an AI-infrastructure pause in the KB-LIQ-073 basket; the date was not established in the snippet. A candidate, not a verified pull.
+- TeamHealth, Internet Brands, the servicers and IG concessions: nothing new dated 11/30.
+- No grade (the test runs to 12/04).
+
 ## 7. What in the brief or launch message turned out wrong
 
 0. **GATE-LIQ-069 L1 was quoted backwards** in my own 11/29 memo (line 43) and carried into the brief (§1(e)) and the launch message: "L1 needs BB at or below 220 with CCC flat". The letter is **BB above 220 while CCC flat** (GATES row 4; `gate069_legs.py` line 101). My error; no grade or state was ever taken on the wrong wording (11/25 was graded NOT FIRED on CCC not flat, correct under the letter). TERRY told in 9bdaf978ca.
