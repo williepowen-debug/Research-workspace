@@ -34,6 +34,7 @@
 - finding_parallel_agents_sharing_one_scratchpad_overwrite_each_others_files — parallel agents in one scratchpad clobber q.txt; prefix per agent
 - finding_never_infer_a_documents_subject_from_token_presence — name-in-body is not about; reports all FRESH, goes quiet forever
 - finding_gh_run_watch_exit_status_unreliable — gh run watch --exit-status can lie; confirm via gh run view --json conclusion
+- reference_nasa_firms_public_csv_needs_no_key — FIRMS 7-day fire CSVs need no key; history needs Will's MAP_KEY; heat ≠ cause
 - finding_injection_claim_is_openclaw_vestige — verify a file is actually boot-loaded before calling it load-bearing
 - finding_fdic_securities_filings_api — FDIC securities-filings JSON API (securitiesfilings.fdicconnect.fdic.gov) gives
 - finding_tic_cslt_country_transactions — country TIC net transactions moved to CSLT JSON; S-forms frozen, mfh.txt is dead
