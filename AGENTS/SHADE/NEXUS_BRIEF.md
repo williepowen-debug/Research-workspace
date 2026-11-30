@@ -2,7 +2,7 @@
 
 **Status:** 🟠 Structural/latent insurer-wrapper stress; evidence remains partial.
 **Domain:** PE-owned insurer assets, statutory capital, reinsurance and funding transmission.
-**As of:** 2026-11-29T23:45-05:00 | **STATUS commit:** `b30bf9babc` (PROME prome-54 Sunday-night wave). AAIA Q3 FHLB collateral measured (rows on Fed squeeze and secured substitution); W3 channel 3 NOT REVERSED. Record `research/SUNDAY_NIGHT_W3_CH3_FHLB_COLLATERAL_2026-11-29.md`. Prior fold 11/29 14:05 (`research/FIX_NOW_READER_SWEEP_2026-11-29.md`).
+**As of:** 2026-11-29T23:14-05:00 | **STATUS commit:** `2835f9834d` (PROME prome-54 Sunday-night wave). AAIA Q3 FHLB collateral measured (rows on Fed squeeze and secured substitution); W3 channel 3 NOT REVERSED. Record `research/SUNDAY_NIGHT_W3_CH3_FHLB_COLLATERAL_2026-11-29.md`. Prior fold 11/29 14:05 (`research/FIX_NOW_READER_SWEEP_2026-11-29.md`).
 **Fold:** LAST canonical write after the final STATUS write of this session (schema Amendment 10). No grade, score or threshold changed this session.
 
 | To | Signal | Priority | Mechanism / boundary |
