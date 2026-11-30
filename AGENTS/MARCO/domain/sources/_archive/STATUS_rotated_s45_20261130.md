@@ -1,0 +1,6 @@
+# MARCO STATUS — rotated 2026-11-30 (s45), verbatim
+
+Session-header lines 3–4 as they stood before the s45 write-back:
+
+**This session in one line (s44, 11/29 night):** inbox 2 → 0 (WALTER flood card, PROME reader-sweep packet). **No grade: LVCVA October (MAR-30) and Banxico October (MAR-28) still not posted at 22:5x ET; MAR-29 lands Fri 12/4 08:30 ET.** Reader sweep: five stale VX rows refreshed to October, no band moved (`KB-WFD-32`, `KB-IMG-40`). Flood reconciled to CORAL's 21:30 ET figures and DR-4957-FL (`KB-FLI-13`). WQ-678/712 charter lines HELD again (agent-message channel). TERRY: nothing material.
+**Prior session (s43, 11/29 01:3x ET):** WALTER lane 4 → 0. **Overseas visitors October −19.31% vs 2019 (`VX-1.02` CRITICAL, unchanged); YoY −7.24% is a base effect; Florida −2.71% YoY vs national −7.24%** (`KB-IVF-48`). **BTS August: all three FL airports negative raw again (index −6.34%, ELEVATED, CONFOUNDED); revised July MIA +0.08%** (`KB-APT-51`). **StatCan Q3: Canadians' US travel spending −13.32% 2-yr; annual revision cut Q2 to −5.53% YoY (was +1.2%)** (`KB-CAN-54`). **Flood sweep question 5: nothing measured yet; every MARCO print predates the flood** (`KB-FLI-12`). Banxico Oct, LVCVA Oct not posted: MAR-28/30 PENDING. No grade or band move; TERRY: no implication.

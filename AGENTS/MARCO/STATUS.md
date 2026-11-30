@@ -1,7 +1,7 @@
 # MARCO STATUS
-**Last Updated:** 2026-11-29 22:5x ET (session 44, PROME prome-54 Sunday-night drain, Will 11/29 22:37 ET) | **Thesis:** v3.2 | **Status:** 🟠 ELEVATED
-**This session in one line (s44, 11/29 night):** inbox 2 → 0 (WALTER flood card, PROME reader-sweep packet). **No grade: LVCVA October (MAR-30) and Banxico October (MAR-28) still not posted at 22:5x ET; MAR-29 lands Fri 12/4 08:30 ET.** Reader sweep: five stale VX rows refreshed to October, no band moved (`KB-WFD-32`, `KB-IMG-40`). Flood reconciled to CORAL's 21:30 ET figures and DR-4957-FL (`KB-FLI-13`). WQ-678/712 charter lines HELD again (agent-message channel). TERRY: nothing material.
-**Prior session (s43, 11/29 01:3x ET):** WALTER lane 4 → 0. **Overseas visitors October −19.31% vs 2019 (`VX-1.02` CRITICAL, unchanged); YoY −7.24% is a base effect; Florida −2.71% YoY vs national −7.24%** (`KB-IVF-48`). **BTS August: all three FL airports negative raw again (index −6.34%, ELEVATED, CONFOUNDED); revised July MIA +0.08%** (`KB-APT-51`). **StatCan Q3: Canadians' US travel spending −13.32% 2-yr; annual revision cut Q2 to −5.53% YoY (was +1.2%)** (`KB-CAN-54`). **Flood sweep question 5: nothing measured yet; every MARCO print predates the flood** (`KB-FLI-12`). Banxico Oct, LVCVA Oct not posted: MAR-28/30 PENDING. No grade or band move; TERRY: no implication.
+**Last Updated:** 2026-11-30 12:3x ET (session 45, PROME prome-62 wake; WQ-776 B ruled by Will 12:14 ET) | **Thesis:** v3.2 | **Status:** 🟠 ELEVATED
+**This session in one line (s45, 11/30 midday):** **WQ-776 B: Sanford/Daytona baseline taken (BTS through Aug 2026, posted 11/12; ~73-day lag) ⇒ one post-flood read 2027-03-12 (Nov+Dec); Ian 2022 left no signal on the same measure, SFB is 99% Allegiant ⇒ low power** (`KB-APT-52`; tool blank-cell drop repaired, `KB-APT-53`). **VX-1.03 Sep: −$2.30B trailing 12m, ELEVATED unchanged** (`KB-IVF-49`). LVCVA Oct and Banxico Oct not posted at 12:22–12:23 ET ⇒ MAR-30/28 PENDING. Inbox 2 → 0. TERRY: nothing material.
+**Prior sessions (s43–s44, 11/29):** header lines rotated verbatim → `domain/sources/_archive/STATUS_rotated_s45_20261130.md`.
 
 ## BOTTOM LINE (the desk's judgment now — reviewed10/25 against Phase2 source checks and existing capacity evidence; carried figures retain their dates)
 - **Thesis v3.2, 🟠 ELEVATED — unchanged.** Population movement is still subtracting from US/FL demand through **counts, not dollars**: overseas arrivals **−19.31% vs 2019** (Oct, `VX-1.02` CRITICAL; Sep −22.40%) and the Canadian 2-yr stack **−26.88%** (Oct, 12th month past −25%; Sep −28.72%). Channel 2 stays the highest-conviction transmitting channel; since the 9/8 counter-tariffs the Canadian **land** leg is falling faster than air (`ID-01` IDENTIFIED 11/16; Oct land −28.97% vs air −19.63%).
@@ -53,9 +53,9 @@
 
 | # | Prediction | Timeframe | Conf | Notes (dated per row) |
 |---|-----------|-----------|------|-------|
-| 28 | Banxico Oct count YoY ≤ −5.00% | ~Dec 1 | **58%** | New 11/5. Base 5 of 9 years; line 13,583.6k. PENDING: CE81 newest still Sep at 22:53 ET 11/29 (`tools/banxico_monthly.py`); expected Tue 12/1, hour not verified. |
+| 28 | Banxico Oct count YoY ≤ −5.00% | ~Dec 1 | **58%** | New 11/5. Base 5 of 9 years; line 13,583.6k. PENDING: CE81 newest still Sep at 12:23 ET 11/30 (`tools/banxico_monthly.py`); expected Tue 12/1, hour not verified. |
 | 29 | Nov foreign-born LF YoY above −250K (`SDL-01` NORMAL) | Dec 4 | **90%** ↑ | 11/11 70→90%: Oct 33,121k sits 1,166K above the 31,955K line; worst Oct→Nov fall 2007–24 −252K. Held under 95%: Oct's +842K could partly revert. |
-| 30 | Las Vegas Oct RevPAR YoY below 0.0% | ~Nov 30 | **62%** | New 11/5. No clean base rate. PENDING: LVCVA newest still ES_Sep2026_revised at 22:5x ET 11/29; no release hour stated; NO-VERDICT if not posted by 12/31. |
+| 30 | Las Vegas Oct RevPAR YoY below 0.0% | ~Nov 30 | **62%** | New 11/5. No clean base rate. PENDING: LVCVA newest still ES_Sep2026_revised at 12:22 ET 11/30; no release hour stated; NO-VERDICT if not posted by 12/31. |
 | 31 | Census V2026 FL net domestic migration below zero | ~Dec | **35%** | New 11/5. Window closes before Amendment 3. |
 | 14 | CA produce prices +15% | H2 2026 | **6%** ↓ | **Sep fresh F&V +3.85%** — 4th straight sub-6% print, ~11.2pp below the bar. **Oct-2025 has no BLS value ⇒ only Nov + Dec are gradable.** The row's own 'candidate for FAILED at the Oct/Nov prints if <6%' now runs on November alone. Residual is non-Channel-1 (weather). |
 | 12 | Central America remittances −10% (reversal) | H2 2026 | **8%** ↓↓ | 9/24 35→8% on the central banks' own data: regional Jan–Jul **+7.2%**, July **+3.7%** — decelerating, not reversing; Sep–Dec must average **−16.4%**. Resolver ~late Jan 2027. `KB-REM-08`. |
@@ -73,8 +73,9 @@
 |------|-------|----------|
 | 🟡 **~Mar 2027 (est.)** | **TOUR-03 resolver 1 of 2** — calendar-2026 US–Canada seats vs CY2025 (36.07M); resolver 2 (CY2027) ~Mar 2028 | 🟡 |
 | ✅ **Nov 29** | **Catch-up s43:** NTTO October (`VX-1.02` CRITICAL −19.31%) · BTS August (index −6.34%, CONFOUNDED) · StatCan Q3 BOP (Q2 revised) · flood sweep question 5 (`KB-FLI-12`) | 🟡 |
-| 🟡 **~Nov 30 / ~Dec 1 (est.)** | LVCVA October (`MAR-30`; not posted at 22:5x ET 11/29, newest ES_Sep2026_revised) · Banxico October (`MAR-28`; CE81 newest still Sep at 22:53 ET 11/29) | 🟡 |
-| 🟡 **~Dec 28 (est.)** | NTTO November + BTS September (first post-flood NTTO month) | 🟡 |
+| 🟡 **~Nov 30 / ~Dec 1 (est.)** | LVCVA October (`MAR-30`; not posted at 12:22 ET 11/30) · Banxico October (`MAR-28`; newest Sep at 12:23 ET 11/30) | 🟡 |
+| 🟡 **~Dec 10–14 (est.)** | BTS September (TranStats posts month M in the 2nd week of M+3; `KB-APT-52`) | 🟡 |
+| 🟡 **~Dec 28 (est.)** | NTTO November (first post-flood NTTO month) | 🟡 |
 | 🔴 **Dec 4** | **BLS November CPS — `SDL-01`'s next gradable print (`MAR-29`) + the THESIS pre-reg** (BLS schedule, verified 10/21; Oct-25 missing; carry `KB-WFD-19`) | 🔴 |
 | 🟡 **~Dec → 2027-02** | **`MAR-24` resolver = BTS Q3** on the first pull dated ≥2027-02-01, carrier-adjusted beside raw | 🟡 |
 
@@ -93,7 +94,7 @@
 | Item | Priority |
 |------|----------|
 | 🟠 **CHARTER LINES HELD (11/25 s42; held again 11/29 s44 — PROME's launch message asked for the edit; still an agent message).** WQ-678 Changelist A (DAEDALUS 11/12 packet) and the WQ-712/719 NEXUS_BRIEF 'every session' line (PROME 11/25 brief): both reached MARCO only by agent message, and this session does not edit its own CLAUDE.md on an agent's instruction. Exact text in `PROME/inbox/2026-11-25_from-MARCO_aged-inbox-drain.md`; applies on Will's own word in a MARCO window. Meanwhile the brief follows NEXUS schema §4.1 (rewrite only on change). | 🟠 |
-| 🟡 **READER SWEEP 11/29 (PROME packet, 6 rows) — dispositions:** #1 BOTTOM LINE Sep figures → fixed to October · #2 VX-2.03, FL-01 → refreshed to October (`KB-WFD-32`) · #3 VX-3.02, TX-02, FL-03 → refreshed to October (`KB-IMG-40`); **VX-1.03 (BEA travel, through Aug) NOT refreshed tonight — owed, next session** · #4 charter lines → held, row above · #5 CA re-check date → fixed to 12/17 · #6 VX banner 10/25 → **not a defect**: clock 1 is the oldest live tracked row, and 1.03, 2.04, TX-03, CA-02, NV-01 still carry 10/25. No band moved. | 🟡 |
+| 🟡 **READER SWEEP 11/29 (PROME packet, 6 rows) — dispositions:** #1 BOTTOM LINE Sep figures → fixed to October · #2 VX-2.03, FL-01 → refreshed to October (`KB-WFD-32`) · #3 VX-3.02, TX-02, FL-03 → refreshed to October (`KB-IMG-40`); VX-1.03 refreshed 11/30 s45 to September (−$2.30B, ELEVATED unchanged, `KB-IVF-49`) · #4 charter lines → held, row above · #5 CA re-check date → fixed to 12/17 · #6 VX banner 10/25 → **not a defect**: clock 1 is the oldest live tracked row, and 1.03, 2.04, TX-03, CA-02, NV-01 still carry 10/25. No band moved. | 🟡 |
 | 🟠 **AMENDMENT 3 READ-THROUGH (11/5).** Pull-forward and retention are INFERRED, unmeasured. First check FLHSMV H2 exchanges ~Jan 2027 against H1 +3.0%. Implementing law, DeSantis's requested special session and any court challenge unread. `combo:fl-new-resident-wait` | 🟠 |
 | 🔴 **CHANNEL-1 QUANTITY INSTRUMENTS SPLIT (10/14).** `SDL-01` (foreign-born LF YoY) flipped to **+206K in September ⇒ NORMAL**, while remittances (Sep count −6.27%) and <HS LFPR (Sep 44.3% vs 47.6%) still point down. Conviction HELD; **November CPS (~12/4, est.) is the next gradable print** — rule pre-registered in VX SDL-01 (another decline <250K or increase ⇒ THESIS review 'ongoing outflow' → 'completed level shift'; decline ≥250K ⇒ Sep was noise). `KB-WFD-17` | 🔴 |
 

@@ -87,11 +87,26 @@ def pull(airport, carrier="All", session=None):
         # (which carry a blank or text month) out of the monthly series.
         if len(cells) >= 5 and re.fullmatch(r"(19|20)\d\d", cells[0]) \
                 and re.fullmatch(r"\d{1,2}", cells[1]):
+            # ⚠️ (2026-11-30, WQ-776 read) BTS prints a BLANK international cell for a month
+            # with no international enplanements. Before this fix int("") raised and the
+            # `continue` dropped the whole month, silently, exit 0: DAB lost 206 of 287
+            # months (series appeared to END 2020-02) and SFB 59. MCO/FLL/MIA never carry
+            # a blank, so their baselines were unaffected. Blank counts as 0 ONLY when the
+            # sum identity holds (total == domestic); anything else unparseable now raises.
+            # Same rule for a blank DOMESTIC cell (SFB 2004-11 is international-only).
+            dom_s, intl_s, tot_s = cells[2], cells[3], cells[4]
+            if intl_s == "" and dom_s.isdigit() and tot_s.isdigit() and dom_s == tot_s:
+                intl_s = "0"
+            if dom_s == "" and intl_s.isdigit() and tot_s.isdigit() and intl_s == tot_s:
+                dom_s = "0"
             try:
-                out[(int(cells[0]), int(cells[1]))] = (
-                    int(cells[2]), int(cells[3]), int(cells[4]))
+                vals = (int(dom_s), int(intl_s), int(tot_s))
             except ValueError:
-                continue
+                raise RuntimeError(f"{airport}/{carrier}: unparseable row {cells[:5]} — "
+                                   f"refusing rather than dropping the month silently")
+            if vals[0] + vals[1] != vals[2]:
+                raise RuntimeError(f"{airport}/{carrier}: sum identity fails on {cells[:5]}")
+            out[(int(cells[0]), int(cells[1]))] = vals
     if not out:
         raise RuntimeError(f"{airport}/{carrier}: parsed 0 monthly rows — "
                            f"form layout may have changed; inspect before trusting a cached TSV")
