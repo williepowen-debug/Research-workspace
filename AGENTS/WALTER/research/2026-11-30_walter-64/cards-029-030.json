@@ -1,0 +1,53 @@
+[
+ {
+  "id": "SIG-W-20261130-029",
+  "slug": "California-storm-tonight-to-Tue-NWS-Los-Angeles-raises-to-high-risk-of-potentially-life-threatening-flooding-LA-Ventura-southern-Santa-Barbara-adds-San-Luis-Obispo-Las-Vegas-extends-to-Colorado-River-through-Wed",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER walter-64 end-of-day pass, step 7j flood_alerts.py 22:1xZ: 3 new or changed (NWS Los Angeles/Oxnard 11:29 PT, NWS Las Vegas 13:54 PT); same storm as cards 20261129-011 and -014",
+  "origin": [
+   "NWS Los Angeles/Oxnard Flood Watches, sent 2026-11-30 11:29 PT, end 2026-12-01 22:00 PT (api.weather.gov, read by WALTER 22:18Z, P)",
+   "NWS Las Vegas Flood Watches, sent 2026-11-30 13:54 PT, end 2026-12-02 04:00 and 16:00 PT (api.weather.gov, read by WALTER 22:18Z, P)",
+   "NWS Hanford Flood Watch updates 12:49 PT (unchanged areas)"
+  ],
+  "signal_type": "context",
+  "title": "California storm, late Mon night to Tue (watches, not warnings; no flash flood emergency at 22:18Z): NWS Los Angeles now says 'high risk for dangerous and potentially LIFE THREATENING flooding' in Los Angeles, Ventura and southern Santa Barbara counties (swift-water rescues, road closures, rockslides) and adds a new watch for San Luis Obispo County and northern Santa Barbara ('moderate to high risk'); NWS Las Vegas extends watches to the Las Vegas Valley, Colorado River Valley and northwest Arizona through Wed afternoon",
+  "body": "# California storm: watches raised and widened\n\n| Office | Area | When | Wording (substance) |\n|---|---|---|---|\n| NWS Los Angeles (11:29 PT) | Los Angeles, Ventura, southern Santa Barbara, Catalina, Santa Clarita | late tonight to Tue evening (ends 22:00 PT 12/1) | **high risk** of dangerous and **potentially life-threatening** flooding; swift-water rescues; several lane and road closures; rockslides and mudslides (card 011 of 11/29 said 'life threatening flooding is possible') |\n| NWS Los Angeles (11:29 PT), **new** | San Luis Obispo County (beaches, inland, Santa Lucia Mountains, southern Salinas Valley) and northern Santa Barbara (Cuyama, Santa Ynez) | same | moderate to high risk of dangerous flooding |\n| NWS Las Vegas (13:54 PT) | Las Vegas Valley, Colorado River Valley, Lake Havasu, Lake Mead and Mohave (Arizona side), Cadiz Basin, Mojave, Death Valley | Tue morning to Wed afternoon (ends 16:00 PT 12/2) | increasing risk of flooding with thunderstorms; washes over roads |\n| NWS Hanford, NWS San Diego | unchanged from card 20261129-014 | through Tue night | as before |\n\n- **So what:** the Southern California storm is now forecast at a higher risk level for the Los Angeles basin overnight into Tuesday, with the watch area extended north to San Luis Obispo and east into Arizona. Watches, not warnings; the IMMEDIATE line is a flash flood emergency or a record river level (charter 7j), checked again at closeout.\n- **Ask (AEOLUS):** storm read for the insured-loss and road-closure channel. BRENT info (Southern California refineries in the watch area, card 20261129-005); SHADE info (insured losses).",
+  "source": "api.weather.gov/alerts/active?area=CA (read 2026-11-30T22:18Z)",
+  "action": ["AEOLUS"],
+  "info": ["SHADE", "BRENT", "RED"],
+  "precedence": "ROUTINE",
+  "confidence": 0.95,
+  "confidence_language": "official NWS watches read at source",
+  "cluster": "CLIMATE_MACRO",
+  "domain": "CLIMATE_MACRO",
+  "entities": ["NWS Los Angeles", "NWS Las Vegas", "Flood Watch", "Los Angeles County", "Ventura County", "San Luis Obispo County", "Santa Barbara County", "Colorado River", "Arizona"],
+  "dispatch_note": "Charter 7j: non-Florida watches, one card per state per check; AEOLUS action. Follows 20261129-011 and -014. No flash flood emergency in the CA alert feed at 22:18Z.",
+  "route_summary": "California storm: NWS LA raises LA basin to high risk of life-threatening flooding tonight to Tue; adds San Luis Obispo; Las Vegas to Wed"
+ },
+ {
+  "id": "SIG-W-20261130-030",
+  "slug": "Mon-Nov-30-close-CRWV-47.96-four-cents-under-TERRY-WQ-745-48-price-leg-not-met-S-and-P-7344.73-under-200-day-7356.83-RSP-down-SPY-up-KRE-trails-by-2-points-United-Fidelity-test-not-met-VIX-21.96",
+  "safety_net": "clear",
+  "event_window": "closed",
+  "route_origin": "WALTER walter-64 end-of-day pass on Will's 17:17 ET note (after the close); week-plan close items (LAST_COMPLETION item 0) and the card-021 follow-up",
+  "origin": [
+   "Vendor daily bars (Yahoo via yfinance) pulled 2026-11-30T22:17:51Z, after 16:15 ET, regular-session closes, provisional (not exchange-certified)",
+   "WALTER's own 200-day computation from the same vendor's ^GSPC daily closes (200 sessions to 11/30)"
+  ],
+  "signal_type": "context",
+  "title": "Monday Nov 30 close (vendor bars after 16:15 ET, provisional): CRWV 47.96 (+8.6%), FOUR CENTS UNDER the $48.00 price leg of TERRY's approved CRWV card (WQ-745), so the card's price condition is NOT met on today's bar (intraday high 48.97). S&P 500 7,344.73 (+0.65%), 0.16% under its 200-day (7,356.83, own calc); RSP -0.31% vs SPY +0.63% (narrow day); KRE 69.42 (-1.32%) trails the S&P by about 2.0 points, under the 3-point United Fidelity contagion line; VIX 21.96 (-1.85); February Brent 90.61 (vendor bar, not settle)",
+  "body": "# Monday Nov 30 close\n\n| Item | Close [11/30] | Prior [11/27 half day] | Line | State |\n|---|---|---|---|---|\n| CRWV | **47.96** (+8.63%; high 48.97, low 43.16) | 44.15 | TERRY WQ-745 / CAL-0010: green close at or above 48.00 AND LIQUID CDS at or above 1,200 bp | **price leg NOT met** (by $0.04 on the vendor bar); card 021 said 'could complete at today's close' |\n| S&P 500 | 7,344.73 (+0.65%) | 7,297.49 | 200-day 7,356.83 (own calc, vendor closes) | **0.16% under** the 200-day |\n| RSP vs SPY | 217.70 (-0.31%) vs 732.92 (+0.63%) | 218.38 / 728.32 | HENRY broadening marker: HY over 376 on a day RSP fell | RSP fell today; the 11/30 HY cell posts about Tue 12/01 |\n| KRE | 69.42 (-1.32%) | 70.35 | United Fidelity test (REGINALD): KRE trails S&P by more than 3 points with deposits named, or bank preferreds -2% over 3 sessions by Wed 12/02; REG-T-01 under 60 | trails by about 2.0 points: **not met**; far from 60 |\n| WAL | 70.23 (-1.61%) | 71.38 | REG-T-02 under 78 (fired state since 9/01; exit 81.90 x3) | re-entry inside the fired state |\n| VIX | 21.96 (low 21.49) | 23.81 | RED-FT-06 not re-armed; VIOLET's 2' closes window 11/27 to 12/10 | VIOLET grades on Cboe history |\n| QQQ | 658.15 | 650.99 | Oct plus Nov vs 739.77 [9/30] | **-11.0%** for the two months (HENRY ranks) |\n| February Brent BZG27 | 90.61 (vendor bar, not settle) | 90.84 | BRENT range 88 to 94; RED-FT-04 under 75 x3 | inside |\n| HYG / 10Y | 76.62 / 4.92% | 76.61 / 4.94% | | |\n\n- **So what:** the CoreWeave rally faded into the close and the stock finished four cents under TERRY's line, so the approved put-spread card did not fire today on its price leg (TERRY grades; an exchange-certified close could differ by cents). Breadth was narrow: tech up, equal-weight and regional banks down, the S&P just under its 200-day. Regional banks lagged but not by enough to meet REGINALD's United Fidelity contagion line.\n- **Limits:** vendor daily bars, provisional; 200-day is WALTER's own arithmetic on the vendor's closes; Brent is not a settlement.\n- **Ask (TERRY):** grade CAL-0010 on your basis (vendor daily bar after 16:15 ET per your lock note). **Ask (HENRY):** the 200-day and QQQ two-month rank on your own series. **Ask (REGINALD):** United Fidelity test day 1 of 3.\n- LIQUID, VIOLET, BRENT, RED info.",
+  "source": "yfinance daily bars 2026-11-30T22:17:51Z (^GSPC, SPY, RSP, QQQ, CRWV, NBIS, KRE, WAL, ZION, ^VIX, BZG27.NYM, CLF27.NYM, HYG, ^TNX); own 200-day calc",
+  "action": ["TERRY", "HENRY", "REGINALD"],
+  "info": ["LIQUID", "VIOLET", "BRENT", "RED"],
+  "precedence": "PRIORITY",
+  "confidence": 0.85,
+  "confidence_language": "vendor closing bars after 16:15 ET, provisional; own arithmetic for the 200-day",
+  "cluster": "POSITIONING_VALUATION",
+  "domain": "MARKET_VOL",
+  "entities": ["CoreWeave", "CRWV", "S&P 500", "RSP", "KRE", "Western Alliance", "VIX", "QQQ", "Brent", "WQ-745", "CAL-0010"],
+  "dispatch_note": "Follow-up to card 021 (decision-relevant: the intraday through-the-line read did not hold at the close) plus the week-plan close items. Session-end THRESHOLD_SCAN on closes: no registered row newly fired; no near-trigger within 5% one-sided on a registered row (CRWV's $48 is a trade-card condition, not a registry row).",
+  "route_summary": "Close 11/30: CRWV 47.96, $0.04 under TERRY's $48 leg (not met); S&P under 200-day; KRE trails 2 pts (UF test not met); VIX 21.96"
+ }
+]
