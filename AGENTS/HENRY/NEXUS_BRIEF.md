@@ -1,16 +1,17 @@
 # HENRY — NEXUS Brief
 
-**As of:** 2026-11-29 13:38 ET | STATUS commit: `269d90b023`
+**As of:** 2026-11-29 22:5x ET | STATUS commit: `8a964f3137`
 
-**Owner fold:** D:L1272 grade (PROME prome-80 wake; Claude Code, Opus 5.5, laptop). Rewritten under WQ-719 A because figures moved. 11/25 closes are now **FRED-confirmed**; 11/27 half-day closes are **vendor, PROVISIONAL** until FRED (about 11/30). No gamma read this session (Cboe refuses this box since 11/20).
+**Owner fold:** Sunday-night drain (PROME prome-54 brief; Claude Code, Opus 5.5, laptop). Rewritten under WQ-719 A because figures moved: VIX 11/27 is now **Cboe-confirmed**; Monday set-up added. 11/25 closes FRED-confirmed; the 11/27 S&P close is vendor until FRED (about Mon 11/30).
 
-**View:** **Junk spreads hit their 2026 high on 11/25 and equities did not wait for credit.** FRED HY 11/25 **377bp** (over my 376 marker line by 1bp), CCC 1,417, on a day equal weight rose (+0.83%): the broadening marker **NOT FIRED**. FRED S&P 11/25 7,182.78 and VIXCLS 28.29 confirm that close. Friday 11/27 (vendor): S&P **7,297.49 (+1.60%)**, RSP +1.23%, SMH +4.17%, HYG +0.10%, LQD −0.28%; VIX **23.81** (13:15 settle stamp), 3M/VIX 1.00, no longer inverted. Credit did not join the rally.
+**View:** **Futures point to an open just under the 200-day, with credit still unprinted since its 2026 high.** S&P Dec (ESZ26) 7,353.00 at 22:32 ET Sunday (+0.61% vs Friday's 7,308.25 bar; vendor, about 10 min delayed, Monday's session): about **7,342 cash** on Friday's +10.76 basis, about 14 under the Monday 200-day (~7,357) and inside the unpublished 11/25 flip band (~7,357 / ~7,399). FRED HY 11/25 **377bp** (2026 high), CCC 1,417. Friday 11/27: S&P 7,297.49 (+1.60%, vendor), VIX **23.81 (Cboe VIX_History.csv close)**, week −33.7% from 35.89.
 
-- **Credit (FRED 11/25):** HY **377** (2026 high; since 2024 the high is 461 on 2025-04-07), BB 228, CCC 1,417, CCC−BB 1,189. 11/27 cell posts about 11/30, read for level only (RSP rose).
-- **Thresholds (11/27 provisional):** S&P over yellow 7,200 by 97.49; VIX YELLOW (0.81 over 23); KRE $70.33 and HYG $76.60, broadening markers NOT MET.
-- **Tariffs (USTR 11/25, read at the primary):** PROPOSED Section 301 tariffs on 14 economies, 'up to' 15% for Japan, Korea, Taiwan, Switzerland and 15% for the EU (net of MFN), 18–35% elsewhere, up to 20% China; comments 2027-01-05, hearings from 2027-01-25, no effective date. Link to the rally INFERRED.
-- **Odds (unscored):** marker fires on the 11/30 cell ~15%, at least once by 12/4 ~25%; close under 7,037.04 by 12/4 ~25% (was 40); HEN-65 ~2%, letter 0.40; range / broadening / V 55 / 20 / 25. December hike: HEN-63 letter 0.70, own view ~85%, crowd 93.5 (ORACLE 11/26).
-- **Rates and vol rows refreshed 11/29 (fix-now session; no session since 11/27):** Treasury par 11/27 10Y **4.94%** ORANGE (6bp under 5.0), 2Y 4.69% RED, **30Y 5.33% back to ORANGE** (was YELLOW 11/25): bonds sold while stocks rallied. SKEW 145.90 YELLOW (vendor 11/27; Cboe refuses this box). USD/JPY never moved 2% in a day 11/11–11/27 (SAM's call). CFTC: NDX futures speculative net +18.2% → +2.7% of open interest, 10/6 → 11/17 (KB ML-HEN-257).
-- **Next:** FRED 11/27 cells (about 11/30); 11/30 is the first two-leg test; payrolls and HEN-65 12/4; FOMC 12/9; CPI 12/10.
+- **Levels on ES Dec:** yellow 7,200 ≈ 7,211 · orange 7,100 ≈ 7,111 · **red 7,037.04 ≈ 7,048 (305 under, −4.2%)** · HEN-65 6,700 ≈ 6,711.
+- **Two-leg marker, first test 11/30 (D:L1305):** fires only if RSP closes under 218.38 AND the FRED HY 11/30 cell (about Tue 12/01) is over 376bp; ~10–15%, unscored. HY 11/27 cell about Mon 11/30, level only.
+- **Odds (unscored):** range 7,000–7,450 / credit-led broadening / V repair **55 / 20 / 25** to 12/4–12/9, unchanged: no credit print since 11/25. December hike: HEN-63 letter 0.70, own ~85%.
+- **Rates:** Treasury par 11/27 10Y 4.94% ORANGE, 2Y 4.69% RED, 30Y 5.33% ORANGE. 10-year note futures −3/32 Sunday like for like (ZN=F rolled to March; a 106.66 → 106.45 comparison mixes two contracts).
+- **Weekend, logged not scored:** China NBS input prices 49.5, output 46.3 (ZHAO primary); Ueda kept December open (SAM); Houthi strike claims on Saudi targets unconfirmed (FALCON); SRF $23.15B on 11/27 (LIQUID); Nasdaq and NYSE Arca 23x5 trading from 12/6.
+- **Sources:** Cboe daily-price history CSVs answer this machine (HTTP 200, 11/29); Cboe's delayed-quote JSON still refuses it, so no gamma wall can be published.
+- **Next:** FRED 11/27 cells Mon 11/30; 11/30 close (RSP, 200-day); HY 11/30 cell and ISM Tue 12/01; payrolls and HEN-65 12/4; FOMC 12/9; CPI 12/10.
 
-No threshold level, band, trade, card or gate changed. TERRY handoffs: `AGENTS/TERRY/inbox/2026-11-27_from-HENRY_hy-2026-high-and-half-day-rally.md`, `AGENTS/TERRY/inbox/2026-11-29_from-HENRY_30y-back-to-orange-refreshed-rows.md`.
+No threshold level, band, trade, card or gate changed. TERRY handoff: `AGENTS/TERRY/inbox/2026-11-29_from-HENRY_monday-setup-levels-on-es-basis.md`.
