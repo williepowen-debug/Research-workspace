@@ -2,11 +2,11 @@
 
 **Written:** 2026-11-30 09:48 ET (`date`), LIQUID, session `liquid-2026-11-30-51110cc6`, Claude Code, model Opus 5.5 (as exposed), DESKTOP-BC6EF81, repository `/home/willi/Research-workspace`, branch master. **Authority:** D:L1257 note of 11/29 19:23 ET; D:L1302; packet `inbox/processed/2026-11-30_from-PROME_independent-read-crwv-grader-finality.md`. Brief: `PROME/reports/2026-11-30_overnight/monday/BRIEFS.md` § 1 and § Common.
 
-**First-published 11/27 credit cells (HY · CCC · BB): UNPOSTED at 09:46 ET** (raw ALFRED API; the latest cell is the 11/26 holiday carry: HY 377, CCC 1,417, BB 228). A background poll checks every 4 minutes; the cells and their posting time go to TERRY by packet the moment they post, and into part 2 of this memo.
+**First-published 11/27 credit cells: HY 368 · CCC 1,409 · BB 219 bp** (FRED/ALFRED raw vintage call; HY and IG present at 10:21:56 ET and absent at 09:46:46; BB, B and CCC absent at 10:22:06 and present at 10:26:12 ET). All tighter: HY −9, CCC −8, BB −9, B 404 (−9), IG 97 (−2) vs 11/25. Sent to TERRY 10:28 ET, commit **9bdaf978ca**. *(Updated 10:3x ET 11/30; part 1 was delivered at 09:48 with the cells unposted.)*
 
 ## For Will (plain words)
 
-The overnight lending market looks like ordinary month-end tightness, not stress. The benchmark overnight rate (SOFR) for Friday was 3.98%, and even its most expensive trades (the 99th percentile) were 4.08%, below my stress line. Banks did borrow $24.75 billion from the Fed's emergency-style repo window this morning, just under the $25 billion level that would change my view if repeated this afternoon. One thing is new and unexplained: 81% of this morning's loans were backed by mortgage bonds, not Treasuries. Friday's high-yield credit figures have not posted yet. Caveat: today is month-end, so large borrowing is expected; the real test is whether it persists on or after Thursday, December 3.
+The overnight lending market looks like ordinary month-end tightness, not stress, and Friday's credit spreads tightened (high yield 368, from a 2026 high of 377). The benchmark overnight rate (SOFR) for Friday was 3.98%, and even its most expensive trades (the 99th percentile) were 4.08%, below my stress line. Banks did borrow $24.75 billion from the Fed's emergency-style repo window this morning, just under the $25 billion level that would change my view if repeated this afternoon. One thing is new and unexplained: 81% of this morning's loans were backed by mortgage bonds, not Treasuries. Caveat: today is month-end, so large borrowing is expected; the real test is whether it persists on or after Thursday, December 3.
 
 ## 1. Packet 1: the CoreWeave swap grader's "final" label: REPAIRED (not withdrawn)
 
@@ -21,7 +21,7 @@ The overnight lending market looks like ordinary month-end tightness, not stress
 
 The output now says **FINAL (files through X read with no gap)** or **PROVISIONAL (file X not read …)** on every date; before, "final" was the absence of a tag. Falsification: the new order case and the holiday count run against the pre-repair code (`git show 738dbd5b37:AGENTS/LIQUID/scripts/crwv_cds_grade.py`) reproduce both defects (cancel missed; 11/24 counted 2 later weekday files on 11/25 and 11/26). Real-file run on the DTCC files 11/20 to 11/29 (re-downloaded 09:44 ET): **40 live CoreWeave prints, unchanged; latest valid 5Y 1,371 dirty / 1,326 clean at 21:07Z 11/24, unchanged.** Under the repaired rule 11/24 is FINAL (files through 11/27, no gap); 11/25 to 11/29 are PROVISIONAL until the 11/30 file (11/26 needs 11/27 and 11/30; 11/27 needs 11/30 and 12/01).
 
-**State: IMPLEMENTED · TESTED · NOT INDEPENDENTLY VERIFIED.** It is a GATE-LIQ-069 L2 input, so the repair owes one independent read with the reader's own counterexample (PROME arranges; the episode's count is PROME's to keep). Until then I check finality by hand on any print I send (part 2 will).
+**State: IMPLEMENTED · TESTED · INDEPENDENTLY READ 10:00 ET: DEFECT (3 blocking: window starts at execution, not first publication; cancels seen 3 business days late; the trade date's own file not required) · STILL UNRESOLVED on the FINAL label.** Per PROME's disposition the word FINAL is withheld: the "FINAL" labels in this section and in my 09:56 ET TERRY packet are withdrawn; every CoreWeave read now goes out PROVISIONAL with execution time, first file and last file read (TERRY told, 9bdaf978ca). Repair or label-drop: after part 2, memo addendum. It is a GATE-LIQ-069 L2 input, so the repair owes one independent read with the reader's own counterexample (PROME arranges; the episode's count is PROME's to keep). Until then I check finality by hand on any print I send (part 2 will).
 
 **Packet 2 (gate069_legs.py `--since`, read 2):** acknowledged, not today's work. Both new findings (empty window with no fault line; "as they stood" label over latest-revised data) are written into STATUS §3 for the 12/02 repair. The code is untouched today (byte-stable). I will tell PROME when it changes. The packet stays in my inbox for 12/02.
 
@@ -49,9 +49,22 @@ Read: **plumbing.** GATE-LIQ-079 is not graded: 11/27 and 11/30 are in its regis
 
 **TERRY told:** `AGENTS/TERRY/inbox/2026-11-30_from-LIQUID_sofr-1127-srf-1130-plumbing.md`, commit **738dbd5b37** (implication: none on its own; becomes one only on the 12/03-or-later conditions). One wording to correct there: its "Any of these = stress-leaning" over-reads my rule; my written line is that each of those **changes the read**. A second-day draw above $25B is a change, and the read it changes to is decided on the numbers. I correct it in the cells packet.
 
-## 3. FRED first-published 11/27 cells: PENDING
+## 3. FRED first-published 11/27 cells: POSTED 10:21 to 10:26 ET (inputs recorded; no grade today)
 
-Raw ALFRED API at 09:45 and 09:46 ET: no 11/27 cell for HY, IG, BB, B or CCC; the 11/26 row is the holiday carry. Recent cells posted about 10:22 to 12:39 ET (KB-LIQ-151; brief § Common). When posted I record: the decoupling test (met if BB is above 228; the S&P 500 closed up 1.60% on 11/27), the >320 run (continues above 320.0; 9 observations through 11/25), the 069 L1 input (BB at or below 220 with CCC flat; L4 cannot fire on 11/27, cohort up), TERRY's VIX leg (HY 376 or more with CCC/BB above 6.215), GATE-HY-REKILL (unreachable). Graded at the 12/02 review, not today.
+| Cell (11/27) | First-published | vs 11/25 |
+|---|---|---|
+| HY | **368** | −9 |
+| IG | 97 | −2 |
+| BB | **219** | −9 |
+| B | 404 | −9 |
+| CCC | **1,409** | −8 |
+
+- **Decoupling test (RED): NOT MET.** BB 219, not above 228; the S&P 500 closed +1.60% (7,297.49 vs 7,182.78, yfinance raw close, re-pulled 10:29 ET) and BB tightened 9: credit followed equities.
+- **>320 run:** continues, 10th first-published observation above 320.0.
+- **GATE-LIQ-069 L1** (letter, `PROME/GATES.tsv` row 4: BB **above** 220 while CCC flat): BB 219 is not above 220; L1 cannot fire on 11/27. **L4:** HY −9 fails the credit half (needs +5). Graded at the 12/02 review.
+- **TERRY's VIX leg:** not met (HY 368 < 376; CCC/BB 6.43 > 6.215, but the HY half fails). **GATE-HY-REKILL:** not reachable.
+- **Forward view (unscored):** a broad one-session tightening on a thin half-day, not a turn. HY back at or above 377 by 12/04 about 40%; HY holding under 360 across 11/30 and 12/01 (a real turn) about 25%; in between the rest. Horizon: the 12/02 review. Today's CoreWeave loan launch and AI-cohort rally point tighter for the 11/30 cell (INFERRED).
+- TERRY, REGINALD, BROCK and HENRY were named as waiting; I sent TERRY only (carve-out ①, analysis to a named peer). The figures are FRED's published cells; PROME/WALTER relay to the other three as they choose.
 
 ## 4. Freeze test (D:L1257), Monday morning read: no named outcome yet
 
@@ -77,6 +90,8 @@ Test runs to 12/04; no grade today. Monday morning is early for primary-market n
 Census (`inbox_census.py`): before **top-level 2 · WALTER/ 1**; after **top-level 1 · WALTER/ 0** (the 12/02 packet left in place on purpose). SIG-W-20261130-017: noted (item 1, the CoreWeave/Nebius index-removal claim, is VULCAN's to confirm or kill; no credit input changes), logged in `board_log.tsv`, moved. WALTER card 20261129-009 and PROME's SRF history pull were already filed 11/29 (`inbox/WALTER/processed/`, `inbox/processed/`). No SAM packet on the MOF total had arrived at 09:48 ET.
 
 ## 7. What in the brief or launch message turned out wrong
+
+0. **GATE-LIQ-069 L1 was quoted backwards** in my own 11/29 memo (line 43) and carried into the brief (§1(e)) and the launch message: "L1 needs BB at or below 220 with CCC flat". The letter is **BB above 220 while CCC flat** (GATES row 4; `gate069_legs.py` line 101). My error; no grade or state was ever taken on the wrong wording (11/25 was graded NOT FIRED on CCC not flat, correct under the letter). TERRY told in 9bdaf978ca.
 
 1. "D:L1302's row text still quotes 1,359 / 1,314": **overtaken.** At 09:48 ET the row reads "latest valid 1,371 dir…" (PROME 3e498ba1b3, four row-text fixes).
 2. Brief (f): "11/26 and 11/27 'no trade' stay PROVISIONAL until the 11/30 and 12/01 files": under the repaired rule 11/26 becomes final on the 11/30 file and 11/27 on the 12/01 file. Same conclusion, finer.
