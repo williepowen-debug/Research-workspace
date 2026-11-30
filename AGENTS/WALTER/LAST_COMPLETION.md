@@ -121,7 +121,7 @@ Tier 2 FULL closeout, walter-5b, desktop, Sun 11/29 evening. Publication is not 
 <!-- CLOSEOUT_RECEIPT_JSON
 {
  "schema": 1,
- "as_of": "2026-11-30T00:26:05Z",
+ "as_of": "2026-11-30T00:47:58Z",
  "next_review": "2026-11-30",
  "publication": [
   {"commit": "ac73a48725", "state": "published", "note": "20261129-001 to -003"},
@@ -132,7 +132,8 @@ Tier 2 FULL closeout, walter-5b, desktop, Sun 11/29 evening. Publication is not 
   {"commit": "2c3e22a1f5", "state": "published", "note": "20261129-012"},
   {"commit": "757c3b6c82", "state": "published", "note": "20261129-013"},
   {"commit": "8c19b47528", "state": "published", "note": "20261129-014 (walter-5b)"},
-  {"commit": "2142ef7b4b", "state": "published", "note": "20261129-015 to -017 (walter-5b)"}
+  {"commit": "2142ef7b4b", "state": "published", "note": "20261129-015 to -017 (walter-5b)"},
+  {"commit": "6456e96dca", "state": "published", "note": "20261130-001 Iran full sweep (walter-5b, after full closeout)"}
  ],
  "delivery": {
   "signal_date": "20261129",
@@ -143,10 +144,11 @@ Tier 2 FULL closeout, walter-5b, desktop, Sun 11/29 evening. Publication is not 
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
   "evidence": [
-   {"path": "AGENTS/WALTER/registry/STALENESS_SWEEP_2026-11-29.tsv", "sha256": "420a580d00b4d5928739ebcfa4c170c811c65c32d1679cb0a163e1da2e174310"},
+   {"path": "AGENTS/WALTER/registry/STALENESS_SWEEP_2026-11-29.tsv", "sha256": "916a3c25bea4d948f2f4e0aa0f7e7c84f0ac28fb0d269822281aca7e3e806226"},
    {"path": "AGENTS/WALTER/research/2026-11-29_walter-5b/cards-015-017.json", "sha256": "f0c351e46b3b804f62c1591ad34b1ad85b44d8773d271ebc7601fffb42869d2a"},
    {"path": "AGENTS/WALTER/research/2026-11-29_walter-5b/CALENDAR-RECONCILIATION.tsv", "sha256": "9dab4cc3e286147a8836c8162c6f3677c889860d21d9fda8985735d68a280e99"},
    {"path": "AGENTS/WALTER/research/2026-11-29_walter-5b/bookmarks-review-2359.json", "sha256": "092d152ec249fa8aec0e75f058af5c43d806c052f3d02e2a5c1e5339f17fa3be"},
+   {"path": "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/SWEEP.md", "sha256": "2388ab01be6e2bb1e5f983b21c3b76ea3a924e37fe6cd9f6ffd96e6ad0318244"},
    {"path": "AGENTS/WALTER/research/2026-11-29_walter-5b/BOOT-RECEIPT.md", "sha256": "b68b5b64fd533ce8867a1ed0424d46bdd228161a8276471246ae4386d427c89c"}
   ]
  },
