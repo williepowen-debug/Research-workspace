@@ -1,6 +1,6 @@
 # SAM — NEXUS Brief
 
-**As of:** 2026-11-29T06:25Z (01:25 ET Sun), PROME prome-e3 dark-desk catch-up wave, session `sam-2026-11-29-892a1de5`, data through the 11/27 close. Rewritten because figures changed (WQ-719 A). **STATUS commit `c587e29aea`.** Folded after the final owner-state commit. Prior fold (11/25 14:40Z) → `NEXUS_BRIEF_ARCHIVE.md`.
+**As of:** 2026-11-30T01:59Z (20:59 ET Sun 11/29), PROME prome-54 spawn, DOCKET L1277 phase 2 (laptop), after Ueda's Nagoya text. Rewritten because figures changed (WQ-719 A). **STATUS commit `34ecbfdd34`.** Folded after the final owner-state commit. Prior fold (11/29 06:25Z) → `NEXUS_BRIEF_ARCHIVE.md`.
 
 ## VIEW
 
@@ -8,7 +8,7 @@
 
 **Yen: flat, no unwind, no haven bid.** USD/JPY completed sessions 159.213 / 159.274 / **159.515** (11/25–11/27), no 160 touch since 11/13, ranges under one yen; AUD/JPY carried the 11/25 selloff (range 1.80). Speculators net long yen (+116,317, CFTC 11/17; 11/24 report not out). MOF's monthly total (10/29–11/26) lands Mon 11/30; SAM expects ¥0 (about 85–90%, unscored).
 
-**BOJ December back to 76%** (Totan 11/27, incremental equivalent, not a probability; 71% on 11/25) after Tokyo November core CPI **2.9%** (subsidy-driven energy; core-core 2.5). JGBs rallied: 10Y **2.704**, 30Y **3.956** (MOF 11/26; 10Y −22bp since 11/17). SAM's unscored view: a 12/18 hike about 70%; a hold is the case that pushes USD/JPY through 160. **Next fork: Ueda in Nagoya Mon 11/30 10:05 JST (Sun 20:05 ET)**, the slot that preceded the December 2025 hike.
+**BOJ December back to 76%** (Totan 11/27, incremental equivalent, not a probability; 71% on 11/25) after Tokyo November core CPI **2.9%** (subsidy-driven energy; core-core 2.5). JGBs rallied: 10Y **2.704**, 30Y **3.956** (MOF 11/26; 10Y −22bp since 11/17). 🆕 **Ueda's Nagoya text (BOJ primary, 10:05 JST 11/30) volunteers decisions "at each MPM, including the next meeting"**, calls financial conditions still accommodative after the stock and FX moves, and puts the upside inflation risk first; no date and no "raising" (12/2025's text had both). SAM grades it H1 at the low edge, PROVISIONAL until the press conference: **a 12/18 hike about 85% (was about 70%; unscored)** vs 76% priced. USD/JPY did not react (159.50, vendor 5m 01:50 UTC). A hold is still the case that pushes USD/JPY through 160.
 
 v1.7 retired-to-LOW, no successor frame, no entry. Last Will-confirmed FLAT is June 29, not a fresh broker reconciliation.
 
@@ -18,19 +18,19 @@ v1.7 retired-to-LOW, no successor frame, no entry. Last Will-confirmed FLAT is J
 
 ## CROSS-DOMAIN
 
-**SENDING (11/29):** PROME memo `PROME/inbox/2026-11-29_from-SAM_catch-up.md`; TERRY packet (SoftBank LTV and BOJ December, tradeability read, no card asked); WALTER reply (card 040: no SAM desk test now).
+**SENDING (11/29 evening):** PROME memo `PROME/inbox/2026-11-29_from-SAM_ueda-phase-2.md`; TERRY packet (Ueda text, December, tradeability read, provisional, no card asked).
 
-**WAITING-FOR:** MOF monthly total 11/30; Ueda's Nagoya words 11/30; TERRY's tradeability answer; any SoftBank filing or S&P action; an offshore basis instrument, still absent.
+**WAITING-FOR:** MOF monthly total 11/30 (not out at 20:55 ET); Ueda's press conference 11/30 (governs the band); TERRY's tradeability answer; any SoftBank filing or S&P action; an offshore basis instrument, still absent.
 
 ## NEXT DECISION POINT
 
-No Will ruling needed from SAM. Next forks: Ueda 11/30; MOF monthly total 11/30; Tankan 12/14; BOJ decision 12/18; Arm back under about $150 for several sessions.
+No Will ruling needed from SAM. Next forks: Ueda's press conference 11/30; MOF monthly total 11/30; Tankan 12/14; BOJ decision 12/18; Arm back under about $150 for several sessions.
 
 ## FORWARD CATALYSTS
 
 | When | What |
 |---|---|
-| Nov-30 | Ueda speech, Nagoya 10:05 JST; MOF monthly intervention total (10/29–11/26); BOJ December purchase dates 17:00 JST; 2Y auction |
+| Nov-30 | Ueda press conference (speech text read); MOF monthly intervention total (10/29–11/26); BOJ December purchase dates 17:00 JST; 2Y auction |
 | Dec-3 / Dec-8 | 10Y auction, MOF weekly · 30Y auction, Q3 GDP 2nd prelim |
 | Dec-14 | Tankan (Dec.) |
 | Dec-17–18 | 20Y auction · **BOJ MPM decision**, National November CPI |
