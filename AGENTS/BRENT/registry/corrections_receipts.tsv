@@ -55,3 +55,4 @@ receipt_date	correction_id	action	note
 2026-11-28T00:17Z	COR-20261127-02	APPLIED	artifact=AGENTS/BRENT/research/2026-11-27_ras-tanura/NOTE.md#1. What the reports are; validation_ref=NONE; 
 2026-11-28T00:17Z	COR-20261127-03	APPLIED	artifact=AGENTS/BRENT/SCRATCH.md#NEXT SESSION; validation_ref=NONE; 
 2026-11-28T00:17Z	COR-20261127-04	NO-OP	scope=carrier count is HAWK and FALCON domain and no BRENT figure, row or note cites a carrier count; 
+2026-11-30T03:47Z	COR-20261130-02	NO-OP	scope=Card 009 corrects card 006 denominators (37 pct is seaborne crude share, ton-miles is a Clarksons projection). No BRENT STATUS, THESIS, REGISTRY or CATALYSTS figure carries either value. board_log row 2026-11-29 21:25 records the read.; 

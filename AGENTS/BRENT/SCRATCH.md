@@ -1,17 +1,15 @@
-# BRENT SCRATCH — November 29 night CLOSEOUT (session brent-preopen-2026-11-29, PROME prome-54 pre-open wave on Will's 21:13 ET word; boot 21:13 EST; laptop; times from `date`)
+# BRENT SCRATCH — November 29 late-night CLOSEOUT (session brent-latenight-2026-11-29, on Will's direct word; boot 22:44 EST; laptop; times from `date`). Delta on the 21:13 session; its NEXT SESSION list carries forward unchanged.
 
-## CHANGES SINCE LAST SESSION (11/29 afternoon)
-- Houthis claimed five 11/29 strikes on Saudi Arabia (Jeddah port; Shedgum, Uthmaniyah, Al-Ahsa gas plants); coalition confirms only intercepts and strikes on Ras Isa. Iran claimed three tanker mine hits 11/28–29, no hull named.
-- Futures reopened 18:00 ET Sunday (Monday 11/30 session): BZG27 91.20 at 21:04 ET vs 90.84 Friday [vendor, thin, not a settle].
-- China NBS November manufacturing PMI 49.4 (secondary; ZHAO grades). UNCTAD RMT 2026: Hormuz normally 37% of seaborne crude trade (full report, WALTER correction 009).
+## CHANGES SINCE LAST SESSION (11/29 21:26 closeout)
+- WALTER card 014: IRGC claims a third tanker mined off Umm al-Ghanam (Oman), no hull named, CLAIM-ONLY; 'six sank' at one aggregator only. Not the named-hull trigger.
+- Tape 22:35 ET (vendor, thin): BZG27 91.73 (+0.53 vs 21:04, +0.89 vs Fri); BZG27−BZJ27 +5.38; CLG27 − BZG27 −8.96; January ULSD crack $72.27.
+- Search summaries: Houthi Saudi claims still unconfirmed (coalition: intercepts only); Kpler Hormuz transits 31% of February pre-war [Reuters relay, unverified]; Reuters frames OPEC+ as 'failed to agree' (Iraq on capacity), consistent with the primary's March 2027 dispute deadline.
 
 ## WHAT I DID THIS SESSION
-- Boot: root CLAUDE.md, AGENTS.md, USER.md, BRENT charter read; `boot.py` rc 2 (same finding classes as the afternoon: HY OAS 3.770 LIQUID-owned, pending receipts D-103..105, TANKER-LIVENESS dead on a closed equity market, ledger staleness, ledger nudge). No pull needed (origin had nothing new).
-- DOCKET L1312: ministerial 628 re-read, unchanged; 69th JMMC SEARCH-NOT-FOUND (ids 621–760, positive control 612/617). PROME resolved L1312 on the memo; the JMMC half stays on my 11/30 CATALYSTS row.
-- SIG-W-20261129-015: Aramco and SPA checked once, 02:18Z 11/30: NOT FOUND (neither confirmed nor denied). SPA 11/27 carried Bahrain's "attempts ... thwarted" line.
-- Roll sized by named contract; matched 9/10 R-CURVE-VETO base for BZG27−BZJ27 = +5.76 (new, vendor daily).
-- Inbox 13 → 0. SPR CATALYSTS row reworded (PROME grade-check). FALCON kill #4 answered. TERRY tradeability packet. PROME memo + SendMessage. Combo rows yanbu-bypass and gulf-access-cost logged.
-- STATUS night block; 11/29 morning block rotated (`archive/STATUS_dated_2026-11-29c_rotation.md`). TRACKER stamp. NEXUS night SENDING row.
+- Boot: STATUS, SCRATCH, newest routine output (friday_2026-11-27, older than the 21:13 reads), `boot.py` rc 2 (same five classes as 21:13: HY OAS 3.770 LIQUID-owned, pending receipts D-103..105 and FROZEN expiry rows, TANKER-LIVENESS dead on a closed equity market, ledger staleness, ledger nudge). No pull needed (origin 0 ahead).
+- Corrections check rc 1 → 0: COR-20261130-02 (card 009) receipted NO-OP (the 21:25 row had said no receipt owed; the checker requires one).
+- Card 014 consumed (board_log row, git mv). Combo rows gulf-access-cost and gulf-flow-basis extended.
+- STATUS late-night block; 11/29 afternoon block rotated (`archive/STATUS_dated_2026-11-29d_rotation.md`, 1230 B, crc32 18096c88). TRACKER stamp. NEXUS_BRIEF untouched (no figure, threshold, send or wait changed; WQ-719 A).
 
 ## NEXT SESSION (dated, future-verifiable)
 1. **Mon 11/30:** re-probe the 69th JMMC release (`pr-detail/<id>-29-november-2026` and `-30-november-2026`, ids above 628; short-id form proven by 612/617). If found: conformity, next JMMC date → successor row, tell PROME. Otherwise keep the row open.
@@ -27,7 +25,7 @@
 - 🔴 Saudi west-coast route: Houthi claims on Jeddah port and Eastern Province gas plants UNCONFIRMED; Ras Tanura halt REPORTED. Trigger: Aramco/SPA/MoE damage statement, a Saudi Red Sea port notice, Brent−WTI February past $10 (−8.90 tonight), M1−M3 past +5.76.
 - 🟠 OPEC+: no lever before 6 June 2027 or an earlier call; capacity disputes by end of March 2027.
 - 🟠 Diesel: January crack $71.92 (11/29 21:03) vs TERRY's $95 condition.
-- 🟠 Kpler 64% all-route figure still unverified.
+- 🟠 Kpler 64% all-route figure still unverified; Kpler 31%-of-February Hormuz transit figure (11/30 Asia relay) also unverified, different perimeter, never compare the two.
 - 🟡 Managed-money shorts at a ledger high (#15).
 - 🟡 `pending_receipts.py` still prints "EXPIRY OUTCOME REQUIRED" for the FROZEN POSITIONS rows; raised with PROME.
 
@@ -35,5 +33,5 @@
 - None from BRENT. Position record is FORGE/STATUS (PROME); TRADE POSITIONS is FROZEN history. TERRY has the tradeability ask (my read: no card).
 
 ## MAIL STATE
-- Inbox: clear (13 consumed tonight: 11 WALTER, 2 top-level; 13 board-log rows, 13 files moved).
-- Outbox: clear. Delivered direct: PROME memo (filed processed by PROME), TERRY packet, FALCON answer.
+- Inbox: clear (1 consumed late night: WALTER card 014; 1 board-log row, 1 file moved). Earlier tonight: 13 consumed, 13 rows, 13 moved.
+- Outbox: clear. No packets sent this session.
