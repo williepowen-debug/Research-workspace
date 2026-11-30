@@ -18,3 +18,9 @@ metadata:
 - **CME's terms, as a web search summarised them on 11/29 (not read at CME's site):** personal, non-commercial use only, in the form shown on the website; automated tools to access, copy, harvest or analyze the site are prohibited; use in developing software, including AI, needs CME's written consent. PROME is not a lawyer; this is why a hand-captured settlement is not automatically a clean source either.
 - **The repository is public and holds 18 CME-named data files** (BRENT, October). Will ruled on 11/29 that they stay (WILL_QUEUE row 765, option C). Do not add more.
 - CME's reply, if any, arrives in Will's Gmail; PROME checks for it (DOCKET row dated 2026-12-04).
+
+**Update 2026-11-29 23:20 ET (PROME prome-54), from DAEDALUS's trace of our own records and code (nothing was sent to CME; `PROME/inbox/processed/2026-11-29_from-DAEDALUS_sunday-night.md`, DOCKET L1324):**
+- **Dating corrected again.** CME first refused this machine with the explicit IP-block wording on 2026-09-24 (HENRY's record, VERIFIED by DAEDALUS), not 10/21. Refusals came and went (200s on 10/12, 10/13, 10/26) before the hard block of about 10/26 to 10/28. The "two independent desks" in the first paragraph were two BRENT sessions.
+- **One refusal was worked around in October.** On 2026-10-12 MIDAS answered a CME 403 by retrying with a browser-impersonating library (curl_cffi) and got 200 (`AGENTS/MIDAS/sources/2026-10-12_pgm-followup/cme_retry_access.json`, read by PROME). SAM's 9/09 scripts sent browser-style client names. Under root `CLAUDE.md` § Blocked sites that is evasion. Will was told on 11/29; whether it changes what he wrote to CME is his call.
+- No scheduled job or loop targets CME; the requests were ad hoc, from at least nine desks (one of them DAEDALUS's own 10/08 sweep reader).
+- Cboe is a different case: its history CSV files answer a plain request (HENRY 11/29); the refusal of 11/20 was the delayed-quote endpoint only.
