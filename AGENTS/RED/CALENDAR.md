@@ -51,6 +51,7 @@
 | 🟢 ~1/11 and ~1/13/2027 | RED-FT-08 and RED-FT-02 outcome grades | grade at horizon | never at fire |
 | 🟡 **by Wed 1/20/2027** | CRL-29 (CHG-RED-049) window-stepping ruling owed to CARL before its 1/27 grade | (a) stepped, (b) rolling or (c) other; RED lean (a), not yet ruled | CARL holds the EART age-31 cell unread until the ruling |
 | 🟠 **~Thu 1/28/2027 (EST.)** | EGBN Q4 — CHG-027 re-review after DETERIORATION | same branches; any single-name clause written BEFORE the print (ML-303) | December multifamily wall $265.7M is the test |
+| 🟡 **~Fri 1/29/2027 (EST.)** | Seacoast Q4 2026 release + 12/31 Call Reports (due 1/30) — Florida flood counter-case test (S73) | past dues >1% or NCO >0.16% at Seacoast, or a basin/southeast bank past-due jump = transmission; flat credit with rising modifications while ICE/NFIP show distress = the hiding signature | a named reserve alone is disclosure (Ian 2022 precedent, KB-RED-119) |
 | 🟡 12/30 | SAM-rail CH-012 final grade (MOF 30Y) | pre-written rule | CH-009 closed DISMISSED 10/1 on disorder; the level grind continues |
 | 🟢 12/31 (re-dated S58 from 10/31) | RED-25 re-review (test unrun at 10/31) | NO-VERDICT if still unrun that day, not re-dated again | CHG-051 was RESOLVED 10/14 (six rule changes applied), so no re-review sits here; the FT-08 selectivity note was discharged in that review (future fires +1) |
 | 🟡 12/31 | RED-26 S&P 500 record close, RED-27 HY OAS below 400bp | letters in `workbook/PREDICTIONS.tsv` | RED-26 can resolve TRUE early; one selloff read, not two calls |
