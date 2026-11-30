@@ -58,6 +58,7 @@
 4. "the CoreWeave loan launched": it launched 11/30 (VULCAN line 103); "the CoreWeave loan priced" is banned instead.
 
 **Added (17):** second pass: "a sweetened or flexed loan keeps the CoreWeave card alive"; Monday's narrow breadth as a signal on its own; a US strike on Iran on 11/30, or that there was none, from the betting-market move. First pass (14): "credit has turned" or "the HY high is behind us" on one tightened cell; a VIX settle for 11/30 as known; "the Fed facility loans were a squeeze" or "funding stress", or the mortgage-bond share as explained; "the CoreWeave card fired"; the 1,235 print as final; 1,207 or the 4-year 1,197 as a 5-year trade; 1,326 [11/24] as the latest (beside the kept 1,314); "the CoreWeave loan priced"; the Ghawar flaring as lost crude; a move across the `BZ=F` switch to March as a price change; "Canadian snowbirds are back" or "collapsed this season"; the 12/30 farm wage-rule date as verified; "Americans are emigrating" as a population movement; the "not a December signal" line as confirmed.
+**Narrowed by name in the cell (third pass, plan-read ❌ 4):** the 46th's "any later swap level as a 5-year" now excepts the one executed print of 09:59 ET 11/30 (1,235 clean / 1,281 dirty, PROVISIONAL, LIQUID line 131), citable as a 5-year with that label; any other later level as a 5-year (the 4-year 1,197 included) and the INFERRED 1,207 as a trade stay banned. Ending event: the 11/30 print. Also named there: "HENRY's broadening marker fired" is banned until the first-published 11/30 cell (ending event to come: the 12/01 cell; leg 1 MET 11/30, HENRY line 5). Every other inherited 46th line was checked against today's owner facts and none is contradicted (the CoreWeave card still cannot be entered; the loan is not priced or rated; the Gulf claims remain claims; the 11/26 to 11/29 "no trade" is still not final, LIQUID having dropped the FINAL label).
 **Narrowed or extended, not retired:** "HENRY's broadening marker fired" now reads "before the first-published 11/30 cell (leg 1 alone is not the marker)"; the red-line date list adds 11/30; "United Fidelity's failure ... is contained" as established keeps its 46th wording, with "(T2 is due 12/02)" added; the named-issuers line (narrowed at the 46th base and left under its Retired heading there) is moved back into the main list, still banned.
 
 ## What could not be verified, and how it is left
@@ -81,6 +82,7 @@
 - **BRENT's dollar column switch date** (the December contract's last trade, 12/14) is BRENT's inference, not read at ICE; the candidate does not print the date.
 
 ## Lines of the 46th base left out (history, not guards)
+**Third-pass cuts (to pay for the plan read's six candidate fixes):** the 200-day distance (12.10 under 7,356.83, HENRY); MARCO's airport read (D:L1336); SOFR99−IORB +18; VIO-PRED-11's date; RED's 80% in channel 7 (kept in the central judgment); VULCAN's megacap-tool limit (D:L1304); "(12 since 2024)" in HENRY's count; ORACLE's CoreWeave bankruptcy odds (17.0 on about $85); YUR-010 and the Huang hearing in the calendar; "a clause change is Will's" in Thresholds (kept in the central judgment); the duplicate kill fragment "1,207 or the 4-year 1,197 as a 5-year trade" (now inside the named narrowing).
 **Second-pass cuts (to pay for the five returns):** HNS-10's MISS and OAT-Bund 139.1 bp (D:L1115 RESOLVED); the dollar-column line under WQ-781 A (the ruling record holds it); the HYG gate's 12/04 review date and the euro flash HICP in the calendar; the run above 320; COT's OI share; the FDIC bid-summary clause in channel 7 (kept in Missing links); REGINALD's 40% Seacoast-overlay view and the 2022 household-aid comparison; the gauge and gamma-map lines; the 11/30 VIX bar times; parenthetical reasons on four kill lines (LIQUID's proxy basis, "leg 1 alone is not the marker", HENRY's count) and the event details on the four retirements; the mortgage-bond-history and border-city detail; the Book-state capture wording, shortened.
 Channel detail now only in the snapshot: February Brent $91.20 [21:04 ET 11/29]; the OPEC+ ministerial text detail and FALCON's 1 / 14 / 85 reasons; the Russian jet-fuel ban correction; BOND's settlement figures; the December hike odds (ORACLE crowd 95.5, HENRY about 85%, HEN-63 letter 0.70); the federal-funding lapse odds (the 12/11 date stays in the calendar); CREED-T-04's Trepp series detail and the S4 ruling detail; the Bank of Japan press-conference detail and SAM's December-hold route odds; VIOLET's range and its 2-prime correction; HEN-60; the Nvidia filing detail, VULCAN's on-time odds and its slot-12 note; WATT's 14 of 20; ZHAO's PMI detail and 29 of 60; United Fidelity's size and the FDIC cost estimate (the $1.83B stays in the kill line); DEWEY's weak-bank correction; the St. Johns gauge figures and forecast crests; the two declarations' county detail and RED's counter-case; HAWK's 85%; MIDAS's composite, ratio and copper detail; HOMER's moratorium inference; FERT's urea line. Also cut for size from today's evidence: HENRY's Treasury par yields (2Y 4.74, 10Y 4.93), Spain–Germany 53.7 bp, LIQUID's above-320 run count (10), LIQUID's "HY holding under 360" odds, the mortgage-bond history of large draws, SAM's 60% expectation of a move to about 85%, BOJ December purchase dates, the 11.01% all-destinations comparator, H-2A's 82% at the floor, VULCAN's S5 4 / 15 of 25, the OCC's NR 2026-106 line, TERRY's 01:46 ET flood NO CARD, Will's own CoreWeave put line, KRE's dashboard colour change, the claims figure in channel 2 (kept in the table). No kill-on-sight line is in this list.
 
@@ -117,5 +119,40 @@ No other figure in the brief disagreed with its file.
 - R12. RED's calendar-asymmetry finding is stated in one sentence; its four-part ranking, its odds of 65 / 65 / 80 / 80 and its observables table stay in RED's memo.
 - R13. The candidate does not carry RED's point that SOFR's 99th printed above the facility's 4.00% rate (RED § 1 item 4, INFERRED) or REGINALD's "equity de-rating" label that RED calls post-hoc.
 - R14. Every channel paragraph now runs over the 600 B target; channel 6 longest.
+**Plan-read minor findings, un-fixed (ledger numbering; candidate line):**
+- ⚠️ 8 L6, L10: "under its line" / "LIQUID's line NOT met": the both-operations line (above $25B at both 11/30 operations) is not stated.
+- ⚠️ 9 L6: "wait" has no antecedent; TERRY's lean (wait even if it fires) is not stated.
+- ⚠️ 10 L6, L20: T1 to T4 and "leg 8" undefined; T1's threshold (more than 3 points plus a named cause) not stated.
+- ⚠️ 11 L6 and passim: X1, band H2, S5, W3, BRK-32, 2-prime, M1, C3 undefined; "range view (60 of 100)" does not name the range or the other 40.
+- ⚠️ 12 L16: HENRY's "24 such days" omits the VIX-down condition of the sample.
+- ⚠️ 13 L55: the VIX leg's instrument (Dec-16 30/40 call spread), "outer", "RSP-down branch" and the 376 trigger not restated.
+- ⚠️ 14 L55: "card line 26", "line 77" given without the card's path.
+- ⚠️ 15 L55: D:L1278 cited as the VIX leg's clock, but the row reads RESOLVED 11/30; no live row named for the window to 12/04.
+- ⚠️ 16 L57: 7.619% not reconciled with channel 6's 7.39% to 7.79%; "50 to 149 bp ORANGE" overlaps the unnamed 149 to 150 sliver.
+- ⚠️ 17 L45: "No named pull found" drops LIQUID's AI-side candidates (Applied Digital premarketing paused; Compass postponed).
+- ⚠️ 18 L48: "no barrel lost" reads as established; sources say none confirmed.
+- ⚠️ 19 L22: "half those homes" has no antecedent total; Pinellas (unreached) and Sarasota/Manatee not named among the unmeasured.
+- ⚠️ 20 L22: the airport read named no airports (that sentence was then cut for size in the third pass; no airport line remains).
+- ⚠️ 21 L18: "(one district, one month)" reads as contradicting "two of five".
+- ⚠️ 22 L18: "about 0.90 none labelled by 12/14": none of what (a numbered countermeasure aimed at Section 301) is not said.
+- ⚠️ 23 L8: the Iran-pause market's question and resolve date are not given.
+- ⚠️ 24 L12: GATE-LIQ-069 leg 1's 11/27 result (BB 219, not above 220) and "CCC flat" not stated.
+- ⚠️ 25 L6, L14, L18: times without zone basis (the private-sector index 20:45 ET; the BOJ transcript 12/01 is Tokyo daytime, evening 11/30 ET).
+- ⚠️ 26 L42, L62: what 368 tests is not said.
+- ⚠️ 27 L20: channel 7's title says cyber; no cyber sentence or not-refreshed note.
+- ⚠️ 28 L25: "colours are not owner grades", but the table carries no colours.
+- ⚠️ 29 L70: "DOCKET L247" in the copied Kernel section is the KERNEL vocabulary spec; tie to an activation ruling not visible (copied text, not editable here).
+- ⚠️ 30 L79: the copied Cadence section's "channel paragraphs target ≤600 B" is not met (all eight over; copied text).
+- ⚠️ 31 L79: "Plan/read record above" in the copied Cadence section: the read record is in this PLAN, not above in the file (copied text).
 
 ## Reads
+- **Plan read (1 of budget):** blind coldreader on Sonnet, artifact only (the candidate), 2026-11-30 evening; ledger copied by PROME to `PROME/plans/2026-11-30_heartbeat-47th-plan-read-LEDGER.md` (source `/tmp/.../51110cc6-.../scratchpad/coldread_hb47_plan.md`). Score 54/85 ok, 24 minor, 7 blocking. Pointers 44/46 resolve. Dispositions of the seven blocking findings, each verified at its source before the edit:
+  - ❌ 1 (snapshot path dead): NOT the writer's; **install precondition**: PROME creates `PROME/archive/HEARTBEAT_PREREBASE_SNAPSHOT_2026-11-30b.md` (verbatim 46th base) immediately before the install. Pointer left as written (candidate lines 2 and 76).
+  - ❌ 2 FIXED, line 22: `AGENTS/DEWEY/STATUS.md` does not exist (`ls`); pointer now `AGENTS/DEWEY/output/INDEX.tsv` (exists).
+  - ❌ 3 FIXED, lines 6 and 55: both now state RED's condition, a pull or a postponement past 12/11 (RED memo line 47: "Only a pull, or a postponement past 12/11, leaves the card alive").
+  - ❌ 4 FIXED, line 73: the inherited "any later swap level as a 5-year" narrowed by name (see Kill-on-sight changes); HENRY's marker line also named.
+  - ❌ 5 FIXED, line 61: "FINAL label dropped; independent read 3 of 3 ACCEPT WITH RESIDUE (0 blocking, 7 minor); every print PROVISIONAL by construction" (`PROME/reports/2026-11-30_overnight/reads/LIQUID_crwv_cds_grade_labeldrop_read3.md` line 1; LIQUID memo line 156). Whether LIQUID itself declared the seven minor items as residue was not checked at LIQUID's file; the candidate says only what the read says.
+  - ❌ 6 FIXED, line 42: credit's response to the narrow day is NOT YET OBSERVED; next observation the first-published 11/30 HY cell about 10:20 ET 12/01 against 376 and 368; RED's yield-against-spread point stays in the central judgment as a qualification of Friday's tightening (line 6).
+  - ❌ 7 FIXED, line 22: "no border-city fiscal strain traceable to lost Mexican shoppers (Pharr and Laredo strained for other causes)" (DEWEY dr5 memo line 53).
+  - After the fixes: the three copied sections asserted once each, the book line the generator's, headings equal the live file's, `HEARTBEAT.md` untouched; size by `measure.py` under 22,700 B.
+- **Result read:** not yet run.
