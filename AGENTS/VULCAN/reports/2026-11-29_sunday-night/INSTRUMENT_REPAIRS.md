@@ -36,4 +36,11 @@ Tests: offline `tools/test_mag7_layer.py` on the extracted helper (no download, 
 
 ## Results
 
-Filled in below at the end of the session.
+Code commit 2faa6dc8ac (22:47 ET). Four states, kept apart:
+
+| Repair | IMPLEMENTED | TESTED | INDEPENDENTLY VERIFIED | STILL UNRESOLVED |
+|---|---|---|---|---|
+| R1 semi_watch | yes, 2faa6dc8ac | `tools/test_semi_watch.py` 24 of 24 pass (A1-A6 and the neighbours; A5 checks group means against the pre-repair code on the same frame); the pre-repair `_mean` returns -34.2 (MU alone) for the 11/27 case, so the test can fail; live `--dry-run` 22:44 ET 11/29 read `memory_core_1mo_pct ERR:dropped-SNDK`, notes `dropped=SNDK`, rc 1, nothing written | no (author's tests only) | the vendor has no SNDK closes 11/20-11/27 (yfinance, read 22:45 ET), so the 12/04 row will likely carry ERR for memory core and legacy memory; restoring a number needs either a vendor backfill or a method change (per-ticker windows), which is PROME's |
+| R2 mag7 layer | yes, 2faa6dc8ac | `tools/test_mag7_layer.py` 15 of 15 pass (B1-B4 and the neighbours); live `--dry-run` 22:46 ET (holdings 11/25, nothing written) printed `T2-unpriced:SNDK;T3-unpriced:SNDK;LEGACY-missing:QRVO`; AVGO priced on this run | no | tier pp cells are still partial sums when a member is unpriced (B5, needs a SCHEMA change); the 11/27 slot-12 layer rows stay uncitable for T1/T2/T3 shares and are not rewritten |
+
+The dry-run layer figures (T1 share 40.3% 5d, 48.1% 21d, 53.2% 63d) are a TEST RECEIPT, not a series row: they are off-cadence and are not cited as slot-12 data.

@@ -219,7 +219,7 @@ Outbox filename: `YYYY-MM-DD_to-[target]_[desc].md`. Format: Signal / Detail (2â
 | `docket/CATALYSTS.tsv`, `docket/README.md` | Forward obligations / schema/rationale; archive fired rows by month |
 | `boot.py`, `tools/closeout_check.py` | Ten boot legs / merged root+desk closeout guard (`--selftest` after edits) |
 | `tools/{semi_watch,mag7,tsmc_watch,edgar_watch,gpu_panel}.py` | Instruments described above |
-| `tools/test_edgar_watch.py`, `tools/test_boot_edgar.py` | Offline forecasting and boot wiring regression checks |
+| `tools/test_edgar_watch.py`, `tools/test_boot_edgar.py`, `tools/test_semi_watch.py`, `tools/test_mag7_layer.py` | Offline forecasting, boot wiring and dropped-member (L-126) regression checks |
 | `scripts/{catalyst_countdown,validate_workbook,kb_catalog,crwv_library}.py` | Calendar reader / schema / KB authority / immutable library |
 | `scripts/test_validate_workbook.py`, `scripts/test_kb_catalog.py` | Sandboxed regressions; fixtures never write production ledgers |
 | `board_log.tsv`, `registry/corrections_receipts.tsv`, `inbox/`, `outbox/` | Intake judgments / corrections / durable packets |
