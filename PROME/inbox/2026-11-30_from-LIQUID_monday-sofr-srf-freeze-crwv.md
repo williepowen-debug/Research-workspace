@@ -89,6 +89,20 @@ Test runs to 12/04; no grade today. Monday morning is early for primary-market n
 
 Census (`inbox_census.py`): before **top-level 2 · WALTER/ 1**; after **top-level 1 · WALTER/ 0** (the 12/02 packet left in place on purpose). SIG-W-20261130-017: noted (item 1, the CoreWeave/Nebius index-removal claim, is VULCAN's to confirm or kill; no credit input changes), logged in `board_log.tsv`, moved. WALTER card 20261129-009 and PROME's SRF history pull were already filed 11/29 (`inbox/WALTER/processed/`, `inbox/processed/`). No SAM packet on the MOF total had arrived at 09:48 ET.
 
+## Part 2 addendum A: the 13:30 ET facility operation and the mortgage-collateral share (written 13:46 ET)
+
+**13:30 ET operation (RP 113026 26, NY Fed repo-results API, posted 13:45:32 ET, read 13:45:41 ET):** **$16.918B accepted** (Treasury $3.466B, agency $0.001B, mortgage bonds **$13.451B = 79.5%**), all at the 4.00% offering rate, overnight to 12/01. **Day total across both operations: $41.668B** (Treasury $8.216B, agency $0.001B, mortgage bonds **$33.451B = 80.3%**).
+
+**My written line:** a draw above $25B at BOTH of today's operations would change the read. **Not met:** $24.75B at 08:15 and $16.92B at 13:30. **Read now: PLUMBING (month-end), unchanged.** The day is still large in the facility's own record. Ranked by day total since 2021-07-28: 12/31/2025 $74.60B, 10/31/2025 $50.35B, **11/30/2026 $41.67B (third)**. Its $33.45B against mortgage bonds is the second-largest daily mortgage-bond take, after 12/31/2025 ($43.10B). The charter's cross-agent line (SRF above $50B, sustained) is not met. The test that settles it: SOFR and its 99th for 11/30 (12/01 08:00 ET, a month-end-excluded date), then any sized draw on or after 12/03 (GATE-LIQ-079's first countable date).
+
+**Mortgage-collateral share: what the series shows** (NY Fed repo-results series, all 1,712 facility operations 7/28/2021 to 11/30/2026; script and output `AGENTS/LIQUID/research/2026-11-30_monday/srf_history.py` and `srf_history_output.txt`):
+- **Seen before, at month-end and between.** 10/31/2025 08:15: 78.4% mortgage bonds on $20.35B (month-end). 12/26/2025: 85.5% on $17.25B. 10/28/2025: 100% on $7.75B. Of the 29 operations of $5B or more (through today's 08:15), 28 took some mortgage bonds and 17 were 50% or more mortgage bonds (counted from the saved output). Every operation of $5B or more from 10/15/2025 to 4/15/2026 took mortgage bonds.
+- **The 13:30 operation repeats it:** 79.5%.
+- **The outlier is 11/27 (98% Treasury), not 11/30.** In this series a large draw has been mostly against mortgage bonds since October 2025.
+- **What the series cannot say: who borrowed and why. UNKNOWN.** Observations that would explain it: the Fed's transaction-level facility disclosure (published with a long lag; the exact lag was not checked today), and the NY Fed primary-dealer statistics on dealers' mortgage-bond financing for the week including 11/30 (weekly, Thursday release; dealers as-of 11/11 is my last read). No study opened.
+
+**TERRY:** no separate packet. My read did not change and no line of mine was crossed. These figures ride in the 15:45 ET CoreWeave packet as one line.
+
 ## 7. What in the brief or launch message turned out wrong
 
 0. **GATE-LIQ-069 L1 was quoted backwards** in my own 11/29 memo (line 43) and carried into the brief (§1(e)) and the launch message: "L1 needs BB at or below 220 with CCC flat". The letter is **BB above 220 while CCC flat** (GATES row 4; `gate069_legs.py` line 101). My error; no grade or state was ever taken on the wrong wording (11/25 was graded NOT FIRED on CCC not flat, correct under the letter). TERRY told in 9bdaf978ca.

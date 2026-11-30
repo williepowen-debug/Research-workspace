@@ -1,0 +1,67 @@
+# NY Fed repo-operation results API, all Repo (SRF) operations 2021-07-28 to 2026-11-30; pulled 2026-11-30 13:41 ET; script srf_history.py (MONTH-END = last weekday of the month; holidays not excluded)
+ops 1712 from 2021-07-28 to 2026-11-30
+ops with >= $5B accepted: 29
+2025-06-30 08:15 total   5.08B  Tsy   5.03 Agy  0.03 MBS   0.03  MBS%   0.5  MONTH-END
+2025-06-30 13:30 total   6.00B  Tsy   6.00 Agy  0.00 MBS   0.00  MBS%   0.0  MONTH-END
+2025-09-30 13:30 total   6.00B  Tsy   5.00 Agy  0.00 MBS   1.00  MBS%  16.7  MONTH-END
+2025-10-15 08:15 total   6.75B  Tsy   4.75 Agy  0.00 MBS   2.00  MBS%  29.6  
+2025-10-16 08:15 total   8.35B  Tsy   1.75 Agy  0.00 MBS   6.60  MBS%  79.0  
+2025-10-27 08:15 total   8.40B  Tsy   3.00 Agy  0.00 MBS   5.40  MBS%  64.3  
+2025-10-28 08:15 total   7.75B  Tsy   0.00 Agy  0.00 MBS   7.75  MBS% 100.0  
+2025-10-29 08:15 total  10.23B  Tsy   2.01 Agy  0.01 MBS   8.21  MBS%  80.2  
+2025-10-31 08:15 total  20.35B  Tsy   4.40 Agy  0.00 MBS  15.95  MBS%  78.4  MONTH-END
+2025-10-31 13:30 total  30.00B  Tsy  25.00 Agy  0.00 MBS   5.00  MBS%  16.7  MONTH-END
+2025-11-03 08:15 total  14.75B  Tsy   7.50 Agy  0.00 MBS   7.25  MBS%  49.2  
+2025-11-03 13:30 total   7.25B  Tsy   0.25 Agy  0.00 MBS   7.00  MBS%  96.6  
+2025-11-12 08:15 total   6.05B  Tsy   4.20 Agy  0.00 MBS   1.85  MBS%  30.6  
+2025-11-25 08:15 total  10.60B  Tsy   2.75 Agy  0.00 MBS   7.85  MBS%  74.1  
+2025-11-26 08:15 total  14.00B  Tsy   4.00 Agy  0.00 MBS  10.00  MBS%  71.4  
+2025-11-28 08:15 total  24.40B  Tsy  11.25 Agy  0.00 MBS  13.15  MBS%  53.9  MONTH-END
+2025-12-01 08:15 total  25.00B  Tsy  12.50 Agy  0.00 MBS  12.50  MBS%  50.0  
+2025-12-02 08:15 total   9.25B  Tsy   2.00 Agy  0.00 MBS   7.25  MBS%  78.4  
+2025-12-15 08:15 total  16.80B  Tsy   5.20 Agy  0.00 MBS  11.60  MBS%  69.0  
+2025-12-26 08:15 total  17.25B  Tsy   2.50 Agy  0.00 MBS  14.75  MBS%  85.5  
+2025-12-29 08:15 total  25.95B  Tsy  16.00 Agy  0.00 MBS   9.95  MBS%  38.3  
+2025-12-31 08:15 total  74.60B  Tsy  31.50 Agy  0.00 MBS  43.10  MBS%  57.8  MONTH-END
+2026-01-02 13:30 total  19.80B  Tsy  18.50 Agy  0.00 MBS   1.30  MBS%   6.6  
+2026-02-17 08:15 total  11.00B  Tsy   8.00 Agy  0.00 MBS   3.00  MBS%  27.3  
+2026-02-17 13:30 total  19.50B  Tsy  10.50 Agy  0.00 MBS   9.00  MBS%  46.2  
+2026-03-02 13:30 total   9.00B  Tsy   3.00 Agy  0.00 MBS   6.00  MBS%  66.7  
+2026-04-15 08:15 total  10.46B  Tsy   3.46 Agy  0.00 MBS   7.00  MBS%  66.9  
+2026-11-27 08:15 total  23.15B  Tsy  22.75 Agy  0.00 MBS   0.40  MBS%   1.7  
+2026-11-30 08:15 total  24.75B  Tsy   4.75 Agy  0.00 MBS  20.00  MBS%  80.8  MONTH-END
+
+ops with MBS >= $1B: 33
+2025-09-30 13:30 total   6.00B MBS   1.00 ( 16.7%) MONTH-END
+2025-10-15 08:15 total   6.75B MBS   2.00 ( 29.6%) 
+2025-10-16 08:15 total   8.35B MBS   6.60 ( 79.0%) 
+2025-10-27 08:15 total   8.40B MBS   5.40 ( 64.3%) 
+2025-10-28 08:15 total   7.75B MBS   7.75 (100.0%) 
+2025-10-29 08:15 total  10.23B MBS   8.21 ( 80.2%) 
+2025-10-30 08:15 total   2.20B MBS   1.20 ( 54.5%) 
+2025-10-31 08:15 total  20.35B MBS  15.95 ( 78.4%) MONTH-END
+2025-10-31 13:30 total  30.00B MBS   5.00 ( 16.7%) MONTH-END
+2025-11-03 08:15 total  14.75B MBS   7.25 ( 49.2%) 
+2025-11-03 13:30 total   7.25B MBS   7.00 ( 96.6%) 
+2025-11-04 08:15 total   2.80B MBS   1.40 ( 50.0%) 
+2025-11-07 08:15 total   2.00B MBS   2.00 (100.0%) 
+2025-11-12 08:15 total   6.05B MBS   1.85 ( 30.6%) 
+2025-11-13 08:15 total   3.90B MBS   1.65 ( 42.3%) 
+2025-11-25 08:15 total  10.60B MBS   7.85 ( 74.1%) 
+2025-11-26 08:15 total  14.00B MBS  10.00 ( 71.4%) 
+2025-11-28 08:15 total  24.40B MBS  13.15 ( 53.9%) MONTH-END
+2025-12-01 08:15 total  25.00B MBS  12.50 ( 50.0%) 
+2025-12-02 08:15 total   9.25B MBS   7.25 ( 78.4%) 
+2025-12-15 08:15 total  16.80B MBS  11.60 ( 69.0%) 
+2025-12-16 13:30 total   4.00B MBS   4.00 (100.0%) 
+2025-12-26 08:15 total  17.25B MBS  14.75 ( 85.5%) 
+2025-12-29 08:15 total  25.95B MBS   9.95 ( 38.3%) 
+2025-12-30 08:15 total   3.00B MBS   1.00 ( 33.3%) 
+2025-12-31 08:15 total  74.60B MBS  43.10 ( 57.8%) MONTH-END
+2026-01-02 08:15 total   3.00B MBS   2.00 ( 66.7%) 
+2026-01-02 13:30 total  19.80B MBS   1.30 (  6.6%) 
+2026-02-17 08:15 total  11.00B MBS   3.00 ( 27.3%) 
+2026-02-17 13:30 total  19.50B MBS   9.00 ( 46.2%) 
+2026-03-02 13:30 total   9.00B MBS   6.00 ( 66.7%) 
+2026-04-15 08:15 total  10.46B MBS   7.00 ( 66.9%) 
+2026-11-30 08:15 total  24.75B MBS  20.00 ( 80.8%) MONTH-END
