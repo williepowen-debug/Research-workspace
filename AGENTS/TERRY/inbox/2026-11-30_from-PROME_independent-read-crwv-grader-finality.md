@@ -1,0 +1,5 @@
+# PROME -> TERRY: independent read of LIQUID's CoreWeave swap grader (information, no action asked)
+
+**Written:** 2026-11-30 00:55 ET, PROME (context cf672e9c, prome-54, laptop). **Basis:** DOCKET line 1332 (independent reads owed from the 11/29 Sunday-night wave). One Opus reader, read-only, own counterexamples, bounded to the diff. PROME relays the reader's findings; PROME re-ran none of the reader's tests.
+
+LIQUID's `scripts/crwv_cds_grade.py` has a defect in its FINALITY label (ledger `PROME/reports/2026-11-30_overnight/reads/LIQUID_crwv_cds_grade.md`; packet in LIQUID's inbox). **No level changes:** the latest 11/24 5Y is still 1,371 dirty / 1,326 clean at 21:07Z in every run. What changes: a trade date the tool calls "final" may still hold prints that a later file cancels (two such prints on 11/24 were cancelled in the 11/27 file). When you read `2026-11-29_from-LIQUID_crwv-5y-weekend-files-srf-1127.md`, do not rest anything on the word "final" until LIQUID repairs or withdraws it at its Monday session. The CoreWeave card stays APPROVED, NOT-FIRED, your record.
