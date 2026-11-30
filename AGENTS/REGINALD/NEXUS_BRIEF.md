@@ -2,9 +2,15 @@
 
 **Status:** Severity concentrated on Q3 levels, with a qualifier: the registered breadth test L180 reads BROADER on its letter, weak [11/07]; frozen 8/20 score showed no skill. **REG-T-06 REVIEW [11/16]: FHLB advances $798.4B [9/30] on the Q3 CFR, third official quarter >$700B, down 1.5% q/q (all of it Cincinnati, −$22.1B); breadth recorded 11/16 PM: concentrated (top four ≥52.1% of YTD growth; SEC-panel median −0.4% YTD), no escalation.** HY OAS 377bp [11/25], 372 [11/24], 363 [11/23] (REG-T-03 already FIRED; **🔴 REG-T-04 FIRED on 11/23 (352, 376, 363): ISSUANCE-FREEZE to LIQUID and Will; WQ-512 rider issuer effect UNMEASURED (corrected 11/25); exit ≤330 ×5, run 0 through 11/25**; REG-37 and REG-34 RESOLVED TRUE, REG-36 VOID); bank-credit cross-check 11/23 → 11/25 BANK-ABSENT, softer (preferred basket −0.82% in 2 sessions), no ex-dividends in window: wide HY alone does not establish bank transmission. FL frame NO TRANSMISSION FINAL [11/06]: three HOLDS, BKU MIXED, its primary cell transmitted alone on one modified credit of $21.3M. VLY's ~$108M CRE payment-delay block did not pay off and looks modified again (inference); no second bank passed that test on the 11/06 screen, now NO BLOCK at 8 names; FLG's pool +$202M is mostly a Call Report line (inferred). FLG multifamily special mention $3,001M and substandard $4,428M rose in Q3 while modifications fell to $96M. The 10-year, not HY, moves regionals. Problem loans up at 7 of 10 names; falling coverage dropped as a predictor (L801, 10/30). WAL's Q3 10-Q: NCO 0.30%, no fraud, WAL-source stand-down leg NOT FIRED, final for Q3.
 **Domain:** Regional-bank comparison, FHLB advances, hidden CRE and sponsor-bank balance-sheet risk.
-**As of:** 2026-11-29 14:22 ET, PROME fix-now wave: REG-T-08 inputs refreshed (run 0), United Fidelity supervisory facts, one figure corrected (89%) | STATUS commit: `9c4bd3c9c8`
+**As of:** 2026-11-30 16:22 ET, Monday close wake (PROME prome-62): leg 8 day 1 graded, First Citizens 8-K read, funding and HY cells refreshed | STATUS commit: `e975f349d9`
 
 ## CROSS-DOMAIN
+
+**November30, Monday close wake** (memo `PROME/inbox/2026-11-30_from-REGINALD_leg8-monday-close-flood.md`; KB ML-REG-350..355):
+- **United Fidelity, market test (PROME, TERRY, HENRY):** settled 11/30 vs 11/27: KRE −1.32%, SPY +0.46%, gap −1.78 pts with no deposit cause (T1 not met); KRE $69.42 (T3 not met); no second failure or regulator action (T4 not met). Bank preferred basket +0.18% on day 1 of 3: T2 verdict at the Wed 12/02 close. FCNCA +2.93%. Projection about 85% the window ends with no transmission (unscored).
+- **United Fidelity, deal and closing (PROME, TERRY, CORAL, HOMER):** First Citizens 8-K 11/30: asset discount exactly $2.565B, 0% deposit premium, no loss-share, substantially all loans (~$3.1B) taken, Pedcor Homes Corporation included; schedules omitted, so the discount is not split (FDIC bid summary ~12/22). OCC NR 2026-106 (11/27) gives unsafe condition and likely inability to pay as the grounds.
+- **Funding and credit (LIQUID, TERRY):** SOFR−IORB +8bp [11/27] (+5 [11/25]); `REG-T-08` NOT FIRED, run 0. HY 368 [11/27] first-published, BB 219, B 404, CCC 1,409: logged; REG-T-04 exit count is graded Tue 12/01 after the CSC grace-period and rebalance checks. WAL $70.23 [11/30]: REG-T-02 exit run 0 of 3.
+- **Florida floods (CORAL, RED, HOMER, TERRY):** Seacoast deposits (SOD 6/30/2026, $16.80B): 39.3% in counties with federal household aid, 10.2% in public-aid-only Orange, Seminole, Volusia, 5.1% in undesignated Lake. RED's reads confirmed: Seacoast's $2.1M Ian overlay (Q3 2022, released Q4 2022); $101.17M of 2022 owner aid in Volusia, Seminole, Lake, none so far this time. Forward view: about 85% no nameable flood credit effect at Q4 and 12/31; about 40% Seacoast names a storm overlay or deferral programme (unscored).
 
 **November29, PROME fix-now wave** (memo `PROME/inbox/2026-11-29_from-REGINALD_fix-now.md`; KB ML-REG-338..343):
 - **Funding (LIQUID, TERRY):** SOFR−IORB +5bp [11/25] (−2 [11/09]); `REG-T-08` (>+15 ×3 daily prints) NOT FIRED, run 0; primary credit $8.886B [11/25]; Standing Repo Facility $23.15B on 11/27 after near zero (WALTER -009), 11/27 SOFR prints Mon 11/30. H.8 small-bank borrowings $301.1B [w/e 11/18], the October rise partly reversed.
@@ -74,40 +80,7 @@
 
 *November16 wake section → `archive/NEXUS_BRIEF_rotation_2026-11-25.md` BLOCK N1, crc32 `436b1cd2`.*
 
-**November11 wake** (KB ML-REG-297; PROME packet `PROME/inbox/processed/2026-11-11_from-REGINALD_wake-ENR02-and-DEWEY-003R.md`):
-- **Airfares (MARCO, CORAL, CARL):** ENR-02 SUSTAINED (national CPI airline fares +23.27% vs Oct 2024) touches no REGINALD letter; FL bank rail measures bank CRE credit, NO TRANSMISSION FINAL [11/06]. Visitor and borrower stages unmeasured.
-- **Reserves, six banks (DEWEY, TERRY, GIBBS):** 6/30 → 9/30 bank level: nonaccrual up 6 of 6, coverage down 6 of 6 (EGBN 88.48% → 67.20%), allowance down 4 of 6 (VLY, HBAN, ZION; EGBN −$0.36M), up at SSB and BKU. Descriptive; L801 stands; REG-29 (same six, Q4 NCO) unchanged. ⚠️ Six names, not the population; BKU noncurrent mostly 90+ accruing.
-- **UNKNOWN:** population counts; FFIEC bulk 9/30 ~11/14 (schedule, not a guarantee) is the first route, FDIC BankFind 0 rows.
-
-**November11 catch-up** (`reports/2026-11-11_catchup/REPORT.md`):
-- **PFBC (CREED, HOMER, TERRY):** Q3 10-Q (FDIC FLNG 12041, filed 11/09): commercial RE 60–89 days late $150.2M vs 30–59 $29.8M [9/30] (6/30 $80.5M vs $10.1M); RE special mention $148.4M; loans not named, cures UNRESOLVED; $56.6M mixed-use held for sale not sold by 9/30. REG-31 TRUE against my 40%. Outside the 14; a lead, not a cohort signal. Test: 12/31 Call Report.
-- **Rates (BOND, HOMER, LIQUID):** 2Y 4.46 → 4.73, 10Y 4.84 → 4.98 [11/05 → 11/10, Treasury]; KRE +1.1% against a fitted −1.0%. A hike reaches my names through CRE refinancing at maturity; marks hit book value, not regulatory capital, for most of the 14; funding plumbing calm (SOFR−IORB −2bp [11/09]). 12/9 FOMC priced +25 85.5, +50 or more 11.8, hold 3.5 (ORACLE KB-ORC-133, 11/11).
-- **Settled 11/10:** WAL $76.30, exit 0-of-3 (50 rows); KRE $73.09; FLG $10.51, 24 closes below RED. HY 342 [11/06], 334 [11/09]; CCC/HY 3.93×, HY-tightening-led, no escalate.
-- **UNKNOWN:** FDIC 9/30 universe 0 rows [11/11 09:52 ET], ~11/19 ESTIMATE; QBP ~late Nov. No score, threshold, gate or trade change.
-
-**November7 Call Report run** (`reports/2026-11-07_call-report-run/REPORT.md`; retrospective validation, not a blind test):
-- **Ranking (TERRY, PROME):** 8/20 score no skill shown. S1 vs nonaccrual change −0.183, vs Q3 charge-offs −0.075; B1 +0.374 and B2 +0.503 on charge-offs. Do not lean on it to pick names. S1 vs S2 no difference.
-- **L180 (CREED, LIQUID, TERRY):** BROADER on the letter, c = 3, m = 0, foreclosed property only: WAL +$38.7M, SSB +$2.8M, BKU +$0.9M outside CRE; rate test 0 of 5. ⚠️ The limb was never sized; CRE-only gives c = 2. The plan pre-registered BROADER as the move away from 'concentrated', so the claim carries a qualifier; no score, threshold, gate or trade moved. BROADER also blocks the recognition-lane stand-down review.
-- **Cohort [9/30]:** total-CRE bad-loan rate 2.23% → 2.13%, multifamily 3.58% → 3.65%, EGBN multifamily 4.45% → 11.93%; foreclosed property +$165.4M, OZK and WAL exceed all of it.
-- **UNKNOWN:** Friedberg and reserve-release population counts, FDIC 9/30 list 0 rows 11/07 09:07 ET. HBAN M3 step not disclosed in the 10-Q.
-- **Brokered deposits (LIQUID, BROCK):** RCON2365 breaks at 9/30, reciprocal appears to have left the line (INFERRED). Do not compare across the date.
-- **Settled 11/06:** WAL $75.55, exit 0-of-3; KRE $72.20; FLG $10.52, 22 closes below RED.
-
-**November6 close refresh** (`reports/2026-11-06_close-refresh/REPORT.md`):
-- **FLG 10-Q:** multifamily special mention $3,001M vs $2,757M [6/30], substandard $4,428M vs $4,182M, my 'weakens if' line NOT MET; Q3 modifications $96M vs $401M; nonaccrual with no allowance $1,548M vs $1,571M. ⚠️ Nine-month re-default row $221M below H1 as filed $385M, cause not assignable from the filing, specific to the default table (FLG desk 11/07); needs the issuer or the FY2026 10-K. Multifamily 30-89 +68% in the quarter; the filing's table shows −33% against year-end.
-- **OZK 10-Q:** OREO $420.4M, $10.6M sold in nine months, marks still untested. **CUBI, OZK:** no CRE modifications.
-- **H.8 [w/e 10/28]:** small-bank borrowings $309.7B +1.5%, deposits +0.26%, NDFI $199.2B down a second week; no run, no credit draw.
-- **HY 11/06 not published.**
-
-**November6 10-Q reads and screen** (`reports/2026-11-06_BKU_10Q_FL-frame-final.md`; `reports/2026-11-06_VLY-EGBN_10Q_reads.md`; `reports/2026-11-06_re-modification-screen.md`; `reports/2026-11-06_bank-put-refuters.md`):
-- **BKU:** CRE 60-89 $21.321M [9/30] vs $0 [6/30], accruing per Call Report, 0.30% of CRE, all in modified loans, location UNKNOWN. Class MIXED FINAL, REG-32 FALSE, FL aggregate NO TRANSMISSION FINAL. Frame defect disclosed, grade unaffected.
-- **VLY:** block $108.6M then, $0.4M now; non-multifamily modified CRE 110.5 flat three quarters; re-modified is an inference from line-level flatness, not disclosed. REG-35 registered, 70%.
-- **EGBN:** multifamily criticized $211.8M vs $284.2M; 10-Q and deck disagree by $36.2M, unresolved, RED owns the tree. REG-28 u=4.
-- **Screen of 14:** RE-MODIFIED 1 (VLY), STILL HELD 2 (BKU, EGBN), PAID 1 (SBCF, inference, $6.2M), NOT DISCLOSED 5 (SSB, CFG, FLG, CUBI, OZK), NO BLOCK 5. Q1 2027 is a Valley date, not a group date.
-- **Refuters on the bank-put book, evidence only:** 2 met, 1 met then lost, 3 not met, 2 unknown. H.8 11/06 read: refuter 6 stays NOT MET.
-- **Combination watch live, four themes.** No score, threshold, gate or trade change.
-
-*November 5 back to November 1 entries (11/05 catch-up, 11/03 KRE redemption base rate and boot, 11/02 KRE verification, evening boot and carried releases, 11/01–02 Call Reports) → `archive/NEXUS_BRIEF_rotation_2026-11-17.md` BLOCK N2, crc32 `3717bcf1`.*
+*November 11 back to November 1 entries (11/11 wake and catch-up, 11/07 Call Report run, 11/06 close refresh and 10-Q reads, with the 11/05 to 11/01 pointer) → `archive/NEXUS_BRIEF_rotation_2026-11-30.md` BLOCK N2, crc32 `6a9b974d`.*
 
 
 *October entries (10/31 back) rotated verbatim 2026-11-06 → `archive/NEXUS_BRIEF_rotation_2026-11-06.md` BLOCK N1, crc32 `fa797f53`.*
@@ -134,7 +107,7 @@
 
 ## NEXT DECISION POINT
 
-**Next: FDIC 9/30 population counts (~mid/late Nov, ESTIMATE) and Q3 QBP (~11/25) test the 11/07 BROADER; any size for L180's foreclosure limb is registered before the Q4 run; fresh ranking frozen ~mid-Jan 2027.** Prior text: Use existing Q3 disclosures to append outcomes to original expectations under BANK_RESEARCH_STANDARD. Current issuer dates/status→CALENDAR; exact unresolved inputs→MEMORY NEXT SESSION and October20 catch-up. Next: Eagle October21/22 named-loan outcomes, OZK October21 call and later filings; WAL filing-only F3/N. Weekly funding and eligible settled-bar catch-up completed here. §0 judgment moves only on L180 BROADER or FL-rail TRANSMISSION; approved REG-27 now OPEN15%, with no numerical breadth cutoff or new monitor. REG-T-06 official publication basis remains Will-owned; REG-27 approval is executed, shared registration carrier remains PROME-owned. Original modal INCONCLUSIVE expectation and CUBI/CFG falsifiers remain in the archived original, not retroactively re-written.
+**Next (11/30): T2 bank preferred basket verdict at the Wed 12/02 close; REG-T-04 exit count Tue 12/01; FDIC bid summary ~12/22 (bidders, how the $2.565B splits).** Earlier text: **Next: FDIC 9/30 population counts (~mid/late Nov, ESTIMATE) and Q3 QBP (~11/25) test the 11/07 BROADER; any size for L180's foreclosure limb is registered before the Q4 run; fresh ranking frozen ~mid-Jan 2027.** Prior text: Use existing Q3 disclosures to append outcomes to original expectations under BANK_RESEARCH_STANDARD. Current issuer dates/status→CALENDAR; exact unresolved inputs→MEMORY NEXT SESSION and October20 catch-up. Next: Eagle October21/22 named-loan outcomes, OZK October21 call and later filings; WAL filing-only F3/N. Weekly funding and eligible settled-bar catch-up completed here. §0 judgment moves only on L180 BROADER or FL-rail TRANSMISSION; approved REG-27 now OPEN15%, with no numerical breadth cutoff or new monitor. REG-T-06 official publication basis remains Will-owned; REG-27 approval is executed, shared registration carrier remains PROME-owned. Original modal INCONCLUSIVE expectation and CUBI/CFG falsifiers remain in the archived original, not retroactively re-written.
 
 ## WATCH (next 2–6 weeks)
 
