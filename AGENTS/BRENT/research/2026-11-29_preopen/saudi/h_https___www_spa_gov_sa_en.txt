@@ -1,0 +1,17 @@
+HTTP/2 200 
+date: Mon, 30 Nov 2026 02:18:19 GMT
+content-type: text/html; charset=utf-8
+cache-control: public, max-age=60
+vary: Accept-Encoding
+speculation-rules: "/cdn-cgi/speculation"
+access-control-allow-headers: *
+access-control-allow-methods: *
+expires: Mon, 30 Nov 2026 02:19:19 GMT
+age: 236
+cf-cache-status: HIT
+set-cookie: __cf_bm=sP2UsZOjwoYdjp9i9O_S54PyIee2tVwMFPc76iwA.9E-1796005099.4742608-1.0.1.1-f8u6lCQB_UZoqpdh4UrsMtjJ2cVwVofZGcw2bMkqnRQhIbA098q1yWTD355neqjIwDoCmVWsnJwBP9ICNEkLSyE8pV1CPm0J5AGM0dRxu5UrjRmSIejvL1CQYKqy0aRs; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=spa.gov.sa; Expires=Mon, 30 Nov 2026 02:48:19 GMT
+set-cookie: _cfuvid=ORv3r1Dc2IIv4BGQj1lxdFggnhh464JyOApJEFiCHt4-1796005099.4742608-1.0.1.1-m5NeruMxEOcmoyrZxHsY2zd3SPoDOIPOcfSV.v5hi8I; HttpOnly; SameSite=None; Secure; Path=/; Domain=spa.gov.sa
+server: cloudflare
+cf-ray: a6265c5fbc7e2cf2-RUH
+alt-svc: h3=":443"; ma=86400
+

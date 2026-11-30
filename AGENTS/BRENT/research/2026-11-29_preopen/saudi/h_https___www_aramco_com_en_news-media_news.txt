@@ -1,0 +1,16 @@
+HTTP/2 200 
+content-type: text/html; charset=utf-8
+pragma: no-cache
+etag: W/"9A97213DC7D9B51EFB1027B5A703F245"
+x-frame-options: SAMEORIGIN
+accept-ch: Sec-CH-UA-Full-Version-List,Sec-CH-UA-Platform-Version,Sec-CH-UA-Arch,Sec-CH-UA-Model,Sec-CH-UA-Bitness
+x-content-type-options: nosniff
+x-azure-ref: 20261130T021814Z-15b7bf577fds5z84hC1FTYvh7c0000000hkg000000000pd5
+cache-control: public, max-age=30
+expires: Mon, 30 Nov 2026 02:18:45 GMT
+date: Mon, 30 Nov 2026 02:18:15 GMT
+set-cookie: aramcocom#lang=en; path=/; secure; SameSite=None
+set-cookie: ASP.NET_SessionId=w0xnf5kn2m5dussnxu1plkae; path=/; secure; HttpOnly; SameSite=None
+set-cookie: SC_ANALYTICS_GLOBAL_COOKIE=9cbba7f04b734090a98df459a5cc6c99|False; expires=Thu, 27-Nov-2036 02:18:15 GMT; path=/; secure; HttpOnly; SameSite=None
+strict-transport-security: max-age=31536000 ; includeSubDomains
+
