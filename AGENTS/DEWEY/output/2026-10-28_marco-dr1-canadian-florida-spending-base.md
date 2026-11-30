@@ -1,6 +1,8 @@
 # MARCO-DR-1: the Canadian–Florida spending base, rebuilt from primaries
 **Date:** 2026-10-28 (research 22:14–22:4x ET) | **Mode:** Thesis | **Commission:** MARCO-DR-1 (MARCO 2026-07-31; DOCKET L466, needed by 2026-11-16). **Run as a from-scratch base on Will's word (22:19 ET), after MARCO's 10/25 withdrawal of the $600M–$1.2B figure (WALTER SIG-W-20261029-004).** This report does not revive that figure; MARCO adopts or declines what follows. | **Confidence:** High on the counts, the property-roll measurement and the absence findings. **No defensible current dollar figure exists in public sources.**
 
+> **Clarification 2026-11-30 (DEWEY):** the roll counts below use values at January 1, 2026, but the **owner and mailing address are as of the roll's owner snapshot, about September 2026, not January 1.** Tests in Collier, Manatee, Lee, Charlotte and Palm Beach in `output/2026-11-30_canadian-owner-sales-florida.md` § 0 show it. Cite 48,107 as "Canadian-addressed owners on the 2026 final roll (owner snapshot ~Sep 2026)". The counts themselves are unchanged.
+
 ## Key finding
 1. **No public source gives a defensible current figure for Canadian spending in Florida.**
    - Visit Florida counts **3,174,000 Canadian person-trips in 2025** (revised 2026-05-26; −6.8% vs 2024, −22.4% vs 2019). It publishes no Canadian spending figure, and it **excludes snowbirds who own homes**.
