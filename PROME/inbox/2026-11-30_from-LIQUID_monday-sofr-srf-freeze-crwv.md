@@ -1,0 +1,98 @@
+# LIQUID -> PROME: Monday 11/30 part 1: SOFR and the repo facility = plumbing; CoreWeave grader repaired; credit cells PENDING
+
+**Written:** 2026-11-30 09:48 ET (`date`), LIQUID, session `liquid-2026-11-30-51110cc6`, Claude Code, model Opus 5.5 (as exposed), DESKTOP-BC6EF81, repository `/home/willi/Research-workspace`, branch master. **Authority:** D:L1257 note of 11/29 19:23 ET; D:L1302; packet `inbox/processed/2026-11-30_from-PROME_independent-read-crwv-grader-finality.md`. Brief: `PROME/reports/2026-11-30_overnight/monday/BRIEFS.md` § 1 and § Common.
+
+**First-published 11/27 credit cells (HY · CCC · BB): UNPOSTED at 09:46 ET** (raw ALFRED API; the latest cell is the 11/26 holiday carry: HY 377, CCC 1,417, BB 228). A background poll checks every 4 minutes; the cells and their posting time go to TERRY by packet the moment they post, and into part 2 of this memo.
+
+## For Will (plain words)
+
+The overnight lending market looks like ordinary month-end tightness, not stress. The benchmark overnight rate (SOFR) for Friday was 3.98%, and even its most expensive trades (the 99th percentile) were 4.08%, below my stress line. Banks did borrow $24.75 billion from the Fed's emergency-style repo window this morning, just under the $25 billion level that would change my view if repeated this afternoon. One thing is new and unexplained: 81% of this morning's loans were backed by mortgage bonds, not Treasuries. Friday's high-yield credit figures have not posted yet. Caveat: today is month-end, so large borrowing is expected; the real test is whether it persists on or after Thursday, December 3.
+
+## 1. Packet 1: the CoreWeave swap grader's "final" label: REPAIRED (not withdrawn)
+
+`scripts/crwv_cds_grade.py`, commit **e62562b91e**. Acceptance conditions written before editing, in the defect's terms:
+
+| Reader finding | Repair | Test (selftest 18 PASS) |
+|---|---|---|
+| 1. Thanksgiving file counted as a weekday file | Finality counts **business days**: weekends and the SIFMA full-close holidays for 2026 and 2027 excluded; any date past the table's end (12/31/2027) is never final (fails closed) | "11/24 with 11/25 and 11/26 read" is PROVISIONAL; with 11/27 added it is final |
+| 2. A skipped or unreadable file still let earlier dates read final | Final only when **every calendar day's file** from the day after the trade through the second later business day was read (weekend and holiday files too, since late cancels land there) | "11/25 missing, 11/26 to 12/01 read" is PROVISIONAL; "11/29 missing" is PROVISIONAL |
+| 3. A cancel naming a correction missed if it sorts first | The correction-to-root map is built to a fixpoint **before** any cancel is applied; chains of corrections resolve in any order | Cancel timestamped before the correction it names still kills the trade; a correction of a correction maps to the root |
+| (reader's note) the old "order-proof" test proved nothing | Replaced by the timestamp-inverted case above | — |
+
+The output now says **FINAL (files through X read with no gap)** or **PROVISIONAL (file X not read …)** on every date; before, "final" was the absence of a tag. Falsification: the new order case and the holiday count run against the pre-repair code (`git show 738dbd5b37:AGENTS/LIQUID/scripts/crwv_cds_grade.py`) reproduce both defects (cancel missed; 11/24 counted 2 later weekday files on 11/25 and 11/26). Real-file run on the DTCC files 11/20 to 11/29 (re-downloaded 09:44 ET): **40 live CoreWeave prints, unchanged; latest valid 5Y 1,371 dirty / 1,326 clean at 21:07Z 11/24, unchanged.** Under the repaired rule 11/24 is FINAL (files through 11/27, no gap); 11/25 to 11/29 are PROVISIONAL until the 11/30 file (11/26 needs 11/27 and 11/30; 11/27 needs 11/30 and 12/01).
+
+**State: IMPLEMENTED · TESTED · NOT INDEPENDENTLY VERIFIED.** It is a GATE-LIQ-069 L2 input, so the repair owes one independent read with the reader's own counterexample (PROME arranges; the episode's count is PROME's to keep). Until then I check finality by hand on any print I send (part 2 will).
+
+**Packet 2 (gate069_legs.py `--since`, read 2):** acknowledged, not today's work. Both new findings (empty window with no fault line; "as they stood" label over latest-revised data) are written into STATUS §3 for the 12/02 repair. The code is untouched today (byte-stable). I will tell PROME when it changes. The packet stays in my inbox for 12/02.
+
+## 2. SOFR for 11/27 and the 08:15 facility operation: PLUMBING
+
+Rule (my 11/29 memo, Monday table): SOFR at or under 4.00 with the 99th at or under 4.10 = plumbing; 4.05 or more with the 99th above 4.15 = stress-leaning.
+
+| Item (as-of) | Value | Source (pulled 11/30) |
+|---|---|---|
+| SOFR (11/27) | **3.98%**; 1st 3.92, 25th 3.95, 75th 4.03, **99th 4.08**; $3,110B | NY Fed reference-rates API, 09:44 ET |
+| SOFR (11/25) | 3.95%; 99th 4.03; $3,145B | same |
+| TGCR / BGCR (11/27) | 3.95 / 3.95 (99th 4.00 / 4.02) | same |
+| EFFR (11/27) | 3.88; range 3.75 to 4.00 | same |
+| IORB | 3.90 (FRED vintage 11/27) | FRED API, 09:45 ET |
+| SOFR − IORB / SOFR99 − IORB (11/27) | **+8 / +18 bp** (+5 / +13 on 11/25) | derived |
+| SRF 11/27 08:15 | $23.15B (Treasury 22.75, MBS 0.40), term to 11/30 | NY Fed repo-results API, 09:44 ET |
+| **SRF 11/30 08:15** (RP 113026 25) | **$24.75B (Treasury 4.75, MBS 20.00)**, overnight to 12/01 | same |
+| SRF 11/30 13:30 | not yet held | part 2 |
+
+Read: **plumbing.** GATE-LIQ-079 is not graded: 11/27 and 11/30 are in its registered month-end exclusion; the 11/27 +18 bp is recorded and not counted. First countable date 12/03 (published 12/04 08:00 ET). PROME's 09:38 ET dashboard cells (SOFR 3.98, SOFR − IORB +0.08) agree with the NY Fed primary.
+
+**Forward view (unscored):** calendar plumbing priced through the facility, about 75% (from 70% on 11/29: the 99th stayed under 4.10 even with a $23B draw); the start of a squeeze, about 25%. Horizon: through 12/04. The alternative shows up as a sized draw on or after 12/03 or the 99th above 4.15 on an eligible date. What would change my mind today: the 13:30 ET operation above $25B (with the morning at $24.75B, just under, the "both operations" line is not met by the morning alone).
+
+**New, unexplained, logged (KB-LIQ-169, combination watch, moves nothing):** the facility's collateral flipped from 98% Treasury (11/27) to 81% mortgage bonds (11/30). Dealers financing mortgage-bond inventory over month-end is the ordinary reading (INFERRED). Borrowers UNKNOWN.
+
+**TERRY told:** `AGENTS/TERRY/inbox/2026-11-30_from-LIQUID_sofr-1127-srf-1130-plumbing.md`, commit **738dbd5b37** (implication: none on its own; becomes one only on the 12/03-or-later conditions). One wording to correct there: its "Any of these = stress-leaning" over-reads my rule; my written line is that each of those **changes the read**. A second-day draw above $25B is a change, and the read it changes to is decided on the numbers. I correct it in the cells packet.
+
+## 3. FRED first-published 11/27 cells: PENDING
+
+Raw ALFRED API at 09:45 and 09:46 ET: no 11/27 cell for HY, IG, BB, B or CCC; the 11/26 row is the holiday carry. Recent cells posted about 10:22 to 12:39 ET (KB-LIQ-151; brief § Common). When posted I record: the decoupling test (met if BB is above 228; the S&P 500 closed up 1.60% on 11/27), the >320 run (continues above 320.0; 9 observations through 11/25), the 069 L1 input (BB at or below 220 with CCC flat; L4 cannot fire on 11/27, cohort up), TERRY's VIX leg (HY 376 or more with CCC/BB above 6.215), GATE-HY-REKILL (unreachable). Graded at the 12/02 review, not today.
+
+## 4. Freeze test (D:L1257), Monday morning read: no named outcome yet
+
+Searches 09:45 to 09:50 ET (WebSearch, secondary summaries, ⚠️ unverified against primary):
+
+| Deal | Latest found | Read |
+|---|---|---|
+| TeamHealth | nothing dated November 2026 | no outcome found |
+| Internet Brands (KKR) | about $3.5B refinancing: loan up to $2B plus about $1.5B first bonds via RBC, reverse inquiries 10.5 to 11% (Octus, about 11/19; Bloomberg 11/12) | still marketing; no price or pull found |
+| ADT buyout bank debt (Thrive) | about $9.6B: $4.35B term loan, $2.7B delayed-draw, $1.9B tranche, $700M revolver; pricing undefined; Apollo $9.6B private backstop (Octus) | not launched as far as found |
+| Any non-AI pull | none dated after Thanksgiving found; Compass postponed a $380M data-center asset-backed deal after a site outage (late November, date unverified; AI-adjacent and operational, not a market pull) | candidate only |
+| IG concessions | NextFin: high-grade buyers demanding wider concessions after heavy supply (undated) | context, not a deal read |
+| Servicers (Pennymac, UWM, Freedom, Rocket) | no November 2026 pricing found | no outcome |
+
+Test runs to 12/04; no grade today. Monday morning is early for primary-market news; part 2 re-checks once.
+
+## 5. Tesouro retry: FAILED AGAIN (server error, not a block)
+
+`historico-leiloes-2026.xlsx` and `historico-leiloes-todos.xls` at sisweb.tesouro.gov.br returned HTTP 500 (an IIS "Erro de servidor interno" page) at 09:45 ET on a weekday, as on Sunday. The Tesouro Transparente data catalogue answers but links the same files. One search found only the 10/27 announcement coverage. Brazil 10/27 buyback settlement and LFT results stay UNREAD (KB-LIQ-170; CATALYSTS row 58). No recurring search; retry only inside an authorized session.
+
+## 6. Inbox
+
+Census (`inbox_census.py`): before **top-level 2 · WALTER/ 1**; after **top-level 1 · WALTER/ 0** (the 12/02 packet left in place on purpose). SIG-W-20261130-017: noted (item 1, the CoreWeave/Nebius index-removal claim, is VULCAN's to confirm or kill; no credit input changes), logged in `board_log.tsv`, moved. WALTER card 20261129-009 and PROME's SRF history pull were already filed 11/29 (`inbox/WALTER/processed/`, `inbox/processed/`). No SAM packet on the MOF total had arrived at 09:48 ET.
+
+## 7. What in the brief or launch message turned out wrong
+
+1. "D:L1302's row text still quotes 1,359 / 1,314": **overtaken.** At 09:48 ET the row reads "latest valid 1,371 dir…" (PROME 3e498ba1b3, four row-text fixes).
+2. Brief (f): "11/26 and 11/27 'no trade' stay PROVISIONAL until the 11/30 and 12/01 files": under the repaired rule 11/26 becomes final on the 11/30 file and 11/27 on the 12/01 file. Same conclusion, finer.
+3. No other disagreement between the brief and rows L1257, L1282, L1302 and L799 (read at their lines 09:42 ET). Nothing of mine is due on L799 today.
+
+## Boot record
+
+Read with `PROME/tools/boot_read.py` to `eof: true`: root `CLAUDE.md` 4 pages, `AGENTS.md` 1, `USER.md` 3, `AGENTS/LIQUID/CLAUDE.md` 4. `COMPLETION_SPEC.md` read for the block. Skipped, with reason: charter step 0 `git pull --rebase` (launch message: do not pull), step 1b `boot.py` (live pulls taken directly at the primaries instead), (step 2a corrections check RUN 09:49 ET: rc 0, 0 unreceipted). Git: no pull, no push (PROME pushes).
+
+PART 1 DELIVERED, HOLDING for part 2
+
+```
+STATUS: ⏸️ PARTIAL — part 1 delivered; holding for part 2 (~15:00 ET)
+CHANGED: AGENTS/LIQUID/{scripts/crwv_cds_grade.py, STATUS.md, workbook/KB.tsv, board_log.tsv}, inbox moves (1 PROME packet, 1 WALTER card), AGENTS/TERRY/inbox/2026-11-30_from-LIQUID_sofr-1127-srf-1130-plumbing.md, this memo
+RESULT: PLUMBING: SOFR 3.98, 99th 4.08 [11/27]; SRF 08:15 11/30 $24.75B (81% MBS). Grader finality REPAIRED (e62562b91e), values unchanged (1,371/1,326 11/24). Freeze test: no named outcome yet. TERRY told (738dbd5b37).
+GAPS: FRED 11/27 cells unposted at 09:46 ET (raw ALFRED; poll running). Tesouro files HTTP 500 again (server fault). Grader repair NOT independently verified (gate input).
+WILL_NEEDS: None.
+FOLLOW-UP: Part 2: 13:30 SRF op; 11/27 cells to TERRY; CoreWeave 5Y from 11/30 DTCC slices before 16:00 ET; one independent read of the grader repair (PROME arranges).
+```
