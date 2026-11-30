@@ -1,4 +1,5 @@
 import json,urllib.request,re,sys
+raise SystemExit("DISABLED 2026-11-30: Cboe delayed-quote endpoint refuses this machine since 2026-11-20 (root CLAUDE.md, Blocked sites). One-off 11/2 script; do not re-run or re-point.")
 out=sys.argv[1]
 for u,sym in [("QQQ","QQQ"),("SPX","_SPX")]:
     req=urllib.request.Request(f"https://cdn.cboe.com/api/global/delayed_quotes/options/{sym}.json",headers={"User-Agent":"Mozilla/5.0 (research)"})

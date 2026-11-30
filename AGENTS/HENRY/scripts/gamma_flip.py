@@ -76,6 +76,7 @@ def bsm_gamma(S, K, T, sig, q=Q):
 
 
 CBOE_URL = "https://cdn.cboe.com/api/global/delayed_quotes/options/{}.json"
+CBOE_DELAYED_QUOTES_DISABLED = True  # 2026-11-30: blocked site, see _fetch_cboe
 # Per-underlying config. q = dividend yield; step = flip-search grid in index points;
 # prefix = PUBLISHED.tsv metric prefix (SPX keeps the historical bare names).
 UNDERLYINGS = {
@@ -104,7 +105,17 @@ def _fetch_cboe(today, horizon, band, underlying="SPX"):
     that is not one — do not add that as a fallback.
 
     Returns (spot, opts, err).
+
+    ⛔ DISABLED 2026-11-30 (PROME packet 2026-11-29 stop-cboe-delayed-quote-requests;
+    root CLAUDE.md Data Hygiene, Blocked sites): this endpoint has refused this machine
+    since 2026-11-20 11:34 ET. No request is sent. "auto" falls through to the vendor
+    chain; "cboe" fails. Consequence: --publish refuses every read (it publishes only a
+    Cboe chain), so the published gamma map is UNAVAILABLE until a permitted source
+    exists. Re-enable only on Will's word that the site permits automated access;
+    never with a different client name or address.
     """
+    if CBOE_DELAYED_QUOTES_DISABLED:
+        return None, None, "cboe delayed-quote endpoint DISABLED (blocked since 2026-11-20; no request sent)"
     try:
         req = urllib.request.Request(CBOE_URL.format(UNDERLYINGS[underlying]["cboe"]), headers={"User-Agent": "research-bot/1.0"})  # WQ-735 A (Will 2026-11-23): honest client name
         payload = json.load(urllib.request.urlopen(req, timeout=90))["data"]

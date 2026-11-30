@@ -287,3 +287,10 @@ Will asked for the easy fixes from `reports/2026-10-21_desk-sweep.md`.
 - **Retired to `archive/scripts/`:** `status_figure_manifest.py` (one-off, hardcoded 8/28 figures) and `update_data.py` (writes MARKET_DATA rows with no per-cell basis and a Brent futures bar the capture-basis guard says to leave blank).
 - **`archive/` recreated** with `README.md`; 20 files moved by `git mv` under the root 60-day rule.
 - **Eval case 01 → v1.1:** scenario date pinned so the runner judges staleness against 2026-06-15, not the real clock.
+
+## 2026-11-30 — Cboe delayed-quote requests stopped (PROME packet 2026-11-29 stop-cboe-delayed-quote-requests)
+
+- **Callers found (grep of every `.py`/`.sh` under `AGENTS/HENRY/` for `cboe.com` and `delayed_quote`; positive control: `gamma_flip.py` hit 1):** `scripts/gamma_flip.py` `_fetch_cboe` (reached by `--source auto`, the default, and `--source cboe`; `boot.py` calls it with its own `--source`, default auto) and the one-off `research/2026-11-02_L888/oi_vintage_check.py`. No cron or timer of HENRY's calls either (crontab holds only ORACLE's pull).
+- **Change:** `CBOE_DELAYED_QUOTES_DISABLED = True`; `_fetch_cboe` returns an error before any request is built. `auto` now falls straight to the vendor chain and says why; `cboe` fails. The one-off script exits at import. Tested 16:04 ET 11/30: the function returns "DISABLED … no request sent"; the script exits with its message.
+- **Reads that lose their input:** (1) the PUBLISHED gamma map (`--publish` accepts only a Cboe chain): UNAVAILABLE until a permitted source exists; the vendor chain read continues as an unpublished display. (2) The `_VIX` `last_trade_time` settle-stamp proof (LESSONS [Data] VIX rule): replaced by the Cboe `VIX_History.csv` close (history CSVs still answer a plain request, HENRY 11/29). (3) Chain open-interest vintage checks: UNAVAILABLE.
+- Re-enable only on Will's word that the site permits automated access; never with a different client name or address.
