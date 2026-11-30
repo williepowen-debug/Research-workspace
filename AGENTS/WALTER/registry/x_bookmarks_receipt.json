@@ -1,13 +1,26 @@
 {
-  "kind": "fetched",
-  "checked_at": "2026-11-30T00:58:41Z",
-  "items": 0,
+  "kind": "marked",
+  "checked_at": "2026-11-30T02:09:38Z",
+  "items": 1,
   "scan": {
-    "checked_at": "2026-11-30T00:58:41Z",
-    "head_checked_at": "2026-11-30T00:58:41Z",
+    "checked_at": "2026-11-30T02:08:36Z",
+    "head_checked_at": "2026-11-30T02:08:35Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 1
+    "attempts": 2
   },
-  "review_recorded": false
+  "review_recorded": true,
+  "read_counts": {
+    "fully_read": 1
+  },
+  "dispositions": {
+    "DISPATCH": 1
+  },
+  "follow_ups": [
+    {
+      "id": "2127209786483572799",
+      "ref": "BOARD/SIG-W-20261130-005-Brookdale-Corporate-Center-I-and-II-Brooklyn-Center-MN-lender-owned-office-auction-Nov-30-to-Dec-2-starting-bid-750K-vs-14.3M-2017-sale-earlier-Nov-16-18-listing-at-1.25M.md"
+    }
+  ],
+  "requests": []
 }

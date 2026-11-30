@@ -786,3 +786,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-11-30	CORAL	SIG-W-20261130-002	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 00:59Z (only prome-85, idle); ROUTINE follow-up to IMMEDIATE 007; CORAL Monday session per PROME
 2026-11-30	ZHAO	SIG-W-20261130-003	NONE	IN-FLIGHT	NO	NA	NA	NA		PROME prome-54 phase-2 spawn (ORCH_LOG 5-EVENING-PHASE2); ZHAO uncommitted work in tree grading ZHA-23; not in ListAgents 02:00Z (in-process); PROME told by SendMessage
 2026-11-30	SAM	SIG-W-20261130-004	NONE	L1-UNKNOWN	NO	NA	NA	NA		SAM phase 2 closed 20:5x ET per its own STATUS (commit 34ecbfdd34); not in ListAgents 02:00Z; card relays SAM own read; PROME told by SendMessage
+2026-11-30	CREED	SIG-W-20261130-005	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 02:00Z (prome-54 only); ROUTINE named-case card from Will bookmark
