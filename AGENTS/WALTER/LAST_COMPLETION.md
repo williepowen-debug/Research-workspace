@@ -1,6 +1,17 @@
 # WALTER — LAST COMPLETION
 
+**Light closeout 2026-11-30T03:29:10Z (walter-7d, laptop, Claude Code Opus 5.5 claude-opus-5-5), full deferred, on Will's word 22:28 ET.** Section § LIGHT CLOSEOUT below; the walter-5b record that follows stays binding except where that section closes an item.
+
 Updated 2026-11-30T00:59:50Z (session end; the Tier 2 full closeout ran 2026-11-30T00:26:05Z and its post-closeout work is folded in below), Claude Code Opus 5.5 (claude-opus-5-5), WALTER session walter-5b on the desktop. **Tier 2 FULL closeout** on Will's word (19:22 ET, 'okay lets do the WALTER full close out'). It clears the three light breadcrumbs stacked since the 11/27 full closeout (walter-dd 11/28 03:44:58Z, walter-3c 11/29 18:52:00Z, walter-5b 11/29 20:34:00Z). Boot receipt: research/2026-11-29_walter-5b/BOOT-RECEIPT.md. The prior record is verbatim at research/2026-11-29_walter-5b/LC-ROTATED.md and, through it, the earlier rotations (research/2026-11-29_boot/LC-ROTATED.md). Open items there stay binding unless closed below.
+
+## LIGHT CLOSEOUT 2026-11-30T03:29:10Z (walter-7d) — read with RESUME
+
+- **Boot:** COMPLETE on operations and reads (research/2026-11-30_walter-7d/BOOT-RECEIPT.md). X bookmarks failed on the laptop until Will re-authorized 21:08 ET; 2 bookmarks since, both carded.
+- **Cards 20261130-003 to -013 (11), BOARD 2,449:** 003 China NBS PMI 49.4 (ZHAO primary read af6b59e2f1 matches); 004 Ueda Nagoya text (SAM's read; **press conference about 00:00 ET and MOF monthly total about 05:00 ET NOT read: a fresh SAM session takes them, Monday unless Will asks tonight**; a hike word or a date is a new card); 005 Brookdale MN office auction (CREED case; this round closes 12/02); 006 UNCTAD RMT 2026; 007 tail-hedge backtest (TERRY); 008 correction of 007; 009 STRENGTHEN correction of 006; 010 small items from Will's video (gold drawdown to MIDAS; Huang's Congress week claimed 12/1 to 12/3, VULCAN to confirm); 011 correction of 010 item 6 (Washington Post: Iran used Starlink against US forces; SpaceX denies; Pentagon not aware); 012 small items from an X summary (Tesla-SpaceX merger talks, watch for a December announcement); 013 CRED iQ multifamily reappraisals (HOMER).
+- **Closed from RESUME:** 6b NBS PMI (done, 003); 6 bookmarks are re-authorized on the laptop (the 11/29 batch's unread items in item 6 stay unread).
+- **Still open, new:** Ueda press conference and MOF total (SAM); Tesla-SpaceX announcement watch (HENRY, VULCAN); the $1M-a-day tanker claim (unverified, BRENT); Brent January expiry Monday (BZ=F contract UNKNOWN on the evening pull).
+- **Own errors this session:** three correction cards (008, 009, 011), one stale line on 003 (no card), two typed stamps and one HEAD-read hash, all fixed before or in commit. The 011 miss: my search never tried 'Washington Post' with 'Iran' (MEMORY 28; no new rule).
+- **Deferred to Tier 2:** REGISTRY step 13 (ZHAO, SAM, MIDAS, BRENT changed tonight), NETWORK AWARENESS, MEMORY session note, retirement review.
 
 ## RESUME — do these first
 
@@ -46,7 +57,7 @@ Updated 2026-11-30T00:59:50Z (session end; the Tier 2 full closeout ran 2026-11-
 
    REQ-PROME-20261016 (vulcan intake design, 44 days): PROME decides at DOCKET L1148.
 
-Calendar coverage cutoff: 2026-11-30T00:26:05Z (research/2026-11-29_walter-5b/CALENDAR-RECONCILIATION.tsv: Spain election CARDED 016 at about 94% counted; NBS PMI 11/30 01:30Z not yet elapsed. HENRY ECON_CALENDAR and DOCKET show no other release between 20:34Z and the cutoff. Prior cutoff 2026-11-29T20:34:00Z.)
+Calendar coverage cutoff: 2026-11-30T03:30:02Z (research/2026-11-30_walter-7d/BOOT-RECEIPT.md step 7i: NBS PMI 01:30Z carded 003, ZHAO owner-read; Ueda Nagoya speech 10:05 JST carded 004, SAM owner-read; Ueda press conference and MOF monthly total not yet elapsed. Prior: 2026-11-30T00:26:05Z (research/2026-11-29_walter-5b/CALENDAR-RECONCILIATION.tsv: Spain election CARDED 016 at about 94% counted; NBS PMI 11/30 01:30Z not yet elapsed. HENRY ECON_CALENDAR and DOCKET show no other release between 20:34Z and the cutoff. Prior cutoff 2026-11-29T20:34:00Z.))
 
 ## STATUS
 
@@ -112,6 +123,8 @@ Unchanged. Verbatim at research/2026-11-11_light-closeout/LC-ROTATED.md § OPEN 
 
 ## CLOSEOUT RECEIPT
 
+**Light closeout receipt, walter-7d, 2026-11-30T03:30:02Z:** publication commits 5818bdbdf2, dabf24cd43, 6216b5f1ef, bbecbf5dfe, b3e074352d, 78f43fef40, 014dffe697, 94d792743b, 1220fd364d, 041b7ddd62, 2b77e5d48e (pushed; safe-push CONFIRMED 2b77e5d48e on origin). Delivery: signal date 20261130, 58 of 58 rows delivered after reconcile_delivery_log --apply (49 flipped tonight). Delivered is not consumed. Corrections R1 COR-20261130-01, -02, -03. Flood alerts 03:28:26Z: 0 new. The walter-5b receipt below is kept as written.
+
 Tier 2 FULL closeout, walter-5b, desktop, Sun 11/29 evening. Publication is not consumption.
 - Retirement review: the newly 60-day files only; nothing eligible.
 - Weekday, owner and memory reviews were done by hand as stated. A selected PASS is not the full procedure.
@@ -136,43 +149,146 @@ Tier 2 FULL closeout, walter-5b, desktop, Sun 11/29 evening. Publication is not 
 <!-- CLOSEOUT_RECEIPT_JSON
 {
  "schema": 1,
- "as_of": "2026-11-30T00:58:06Z",
+ "as_of": "2026-11-30T03:30:02Z",
  "next_review": "2026-11-30",
  "publication": [
-  {"commit": "ac73a48725", "state": "published", "note": "20261129-001 to -003"},
-  {"commit": "feadb8b27b", "state": "published", "note": "20261129-004 to -006"},
-  {"commit": "b94f39b46c", "state": "published", "note": "20261129-007 IMMEDIATE"},
-  {"commit": "4eaf9a45bb", "state": "published", "note": "20261129-008 to -010"},
-  {"commit": "fbdb9bca21", "state": "published", "note": "20261129-011"},
-  {"commit": "2c3e22a1f5", "state": "published", "note": "20261129-012"},
-  {"commit": "757c3b6c82", "state": "published", "note": "20261129-013"},
-  {"commit": "8c19b47528", "state": "published", "note": "20261129-014 (walter-5b)"},
-  {"commit": "2142ef7b4b", "state": "published", "note": "20261129-015 to -017 (walter-5b)"},
-  {"commit": "6456e96dca", "state": "published", "note": "20261130-001 Iran full sweep (walter-5b, after full closeout)"},
-  {"commit": "4724820819", "state": "published", "note": "WQ-P1 staleness_sweep.py and WQ-P2 CHECKLIST v0.58 (Will 19:55 ET)"},
-  {"commit": "9083eb0410", "state": "published", "note": "20261130-002 St. Johns update; session-end closeout"}
+  {
+   "commit": "ac73a48725",
+   "state": "published",
+   "note": "20261129-001 to -003"
+  },
+  {
+   "commit": "feadb8b27b",
+   "state": "published",
+   "note": "20261129-004 to -006"
+  },
+  {
+   "commit": "b94f39b46c",
+   "state": "published",
+   "note": "20261129-007 IMMEDIATE"
+  },
+  {
+   "commit": "4eaf9a45bb",
+   "state": "published",
+   "note": "20261129-008 to -010"
+  },
+  {
+   "commit": "fbdb9bca21",
+   "state": "published",
+   "note": "20261129-011"
+  },
+  {
+   "commit": "2c3e22a1f5",
+   "state": "published",
+   "note": "20261129-012"
+  },
+  {
+   "commit": "757c3b6c82",
+   "state": "published",
+   "note": "20261129-013"
+  },
+  {
+   "commit": "8c19b47528",
+   "state": "published",
+   "note": "20261129-014 (walter-5b)"
+  },
+  {
+   "commit": "2142ef7b4b",
+   "state": "published",
+   "note": "20261129-015 to -017 (walter-5b)"
+  },
+  {
+   "commit": "6456e96dca",
+   "state": "published",
+   "note": "20261130-001 Iran full sweep (walter-5b, after full closeout)"
+  },
+  {
+   "commit": "4724820819",
+   "state": "published",
+   "note": "WQ-P1 staleness_sweep.py and WQ-P2 CHECKLIST v0.58 (Will 19:55 ET)"
+  },
+  {
+   "commit": "9083eb0410",
+   "state": "published",
+   "note": "20261130-002 St. Johns update; session-end closeout"
+  },
+  {
+   "commit": "5818bdbdf2",
+   "state": "published",
+   "note": "20261130-003 and -004 (walter-7d)"
+  },
+  {
+   "commit": "bbecbf5dfe",
+   "state": "published",
+   "note": "20261130-005"
+  },
+  {
+   "commit": "b3e074352d",
+   "state": "published",
+   "note": "20261130-006 and -007"
+  },
+  {
+   "commit": "78f43fef40",
+   "state": "published",
+   "note": "20261130-008 correction"
+  },
+  {
+   "commit": "014dffe697",
+   "state": "published",
+   "note": "20261130-009 correction"
+  },
+  {
+   "commit": "94d792743b",
+   "state": "published",
+   "note": "20261130-010"
+  },
+  {
+   "commit": "1220fd364d",
+   "state": "published",
+   "note": "20261130-011 correction"
+  },
+  {
+   "commit": "041b7ddd62",
+   "state": "published",
+   "note": "20261130-012"
+  },
+  {
+   "commit": "2b77e5d48e",
+   "state": "published",
+   "note": "20261130-013; light closeout STATUS and SESSION_LOG"
+  }
  ],
  "delivery": {
-  "signal_date": "20261129",
-  "total": 92,
-  "delivered": 92,
-  "note": "reconcile_delivery_log --apply after 2142ef7b4b (15 rows, commit 13f45c3086): 92 of 92. Delivered is not consumed. RED, PROME INFO by BOARD diff; TERRY by BOARD"
+  "signal_date": "20261130",
+  "total": 58,
+  "delivered": 58,
+  "note": "reconcile_delivery_log --apply after 2b77e5d48e (49 rows flipped): 58 of 58. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD"
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
   "evidence": [
-   {"path": "AGENTS/WALTER/registry/STALENESS_SWEEP_2026-11-29.tsv", "sha256": "0c7428345031cf1658fd26f6d50e7581c65117c695709f9893277080951bd3b1"},
-   {"path": "AGENTS/WALTER/research/2026-11-29_walter-5b/cards-015-017.json", "sha256": "f0c351e46b3b804f62c1591ad34b1ad85b44d8773d271ebc7601fffb42869d2a"},
-   {"path": "AGENTS/WALTER/research/2026-11-29_walter-5b/CALENDAR-RECONCILIATION.tsv", "sha256": "9dab4cc3e286147a8836c8162c6f3677c889860d21d9fda8985735d68a280e99"},
-   {"path": "AGENTS/WALTER/research/2026-11-29_walter-5b/bookmarks-review-2359.json", "sha256": "092d152ec249fa8aec0e75f058af5c43d806c052f3d02e2a5c1e5339f17fa3be"},
-   {"path": "AGENTS/WALTER/research/2026-11-30_iran-full-sweep/SWEEP.md", "sha256": "2388ab01be6e2bb1e5f983b21c3b76ea3a924e37fe6cd9f6ffd96e6ad0318244"},
-   {"path": "AGENTS/WALTER/research/2026-11-29_walter-5b/BOOT-RECEIPT.md", "sha256": "b68b5b64fd533ce8867a1ed0424d46bdd228161a8276471246ae4386d427c89c"}
+   {
+    "path": "AGENTS/WALTER/research/2026-11-30_walter-7d/BOOT-RECEIPT.md",
+    "sha256": "777c20f59d0eabf28264a130c83bab0ad30988b6c4a96ae3ed39a80c570032f6"
+   },
+   {
+    "path": "AGENTS/WALTER/research/2026-11-30_walter-7d/UNCTAD-RMT2026-full-text.txt",
+    "sha256": "5013e8b541bc0dfc7d598d423ad63672299fa9a61eaed540b2374bb4a327aa8d"
+   },
+   {
+    "path": "AGENTS/WALTER/research/2026-11-30_walter-7d/cards-010.json",
+    "sha256": "698e83d89ec826a64702a2122b208f432ac67b3b476251c135d6ac87d0274ef1"
+   },
+   {
+    "path": "AGENTS/WALTER/research/2026-11-30_walter-7d/cards-012.json",
+    "sha256": "4422110037a5d3d029c475f18a96a359c062bc904795d8a9b91cdce94bfb2d53"
+   }
   ]
  },
  "procedure": {
-  "tier": "full",
-  "boot": "walter-5b re-boot 2026-11-29 15:27 ET on Will's launch after a host crash during walter-3c",
-  "session": "walter-3c loose ends, cards 014 to 017, intake and bookmark catch-up, staleness sweep, REGISTRY step 13, STATUS re-cut, MEMORY rotation, PROME packet"
+  "tier": "light",
+  "boot": "walter-7d boot 2026-11-29 20:55 ET on Will's launch, laptop",
+  "session": "cards 20261130-003 to -013 incl. three own corrections; bookmarks re-authorized; light closeout on Will's word 22:28 ET"
  }
 }
 END_CLOSEOUT_RECEIPT -->
