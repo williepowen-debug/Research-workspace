@@ -9,7 +9,7 @@ Nothing tonight is worth a trade. Five desks asked: the Bank of Japan looks set 
 ## Inbox counts (`PROME/tools/inbox_census.py TERRY`)
 
 - **Before (22:39 ET):** top level 4 · WALTER/ 0 · WILL/ 0.
-- **After:** top level 3 · WALTER/ 0 · WILL/ 0. Five moves to `processed/` declared `consume:TERRY` (four in `2159fac142`; MIDAS's 22:46 follow-up once MIDAS committed it, `1e01b51345`). The three left arrived mid-session, FALCON's (22:45 ET), HAWK's cross-war read (22:47 ET) and VIOLET's 2' grade (about 22:50 ET): **all read whole and answered (NO CARD), but no author had committed its packet**, so I left them at their paths rather than break the authors' own commits (carve-out 1). Consumption is declared in my follow-up commit messages; file them to `processed/` at the next TERRY session once the authors' commits exist. BOARD: 2 action signals new since SIG-W-20261127-020 (SIG-W-20261130-007, -008), both logged in `board_log.tsv`.
+- **After:** top level 3 · WALTER/ 0 · WILL/ 0. Six moves to `processed/` declared `consume:TERRY` (four in `2159fac142`; MIDAS's follow-up and FALCON's once their authors committed them, `1e01b51345`, `fce89247f4`). The three left arrived mid-session, HAWK's cross-war read (22:47 ET), VIOLET's 2' grade (about 22:50 ET) and HENRY's Monday level map (about 22:48 ET): **all read whole and answered (NO CARD), but no author had committed its packet**, so I left them at their paths rather than break the authors' own commits (carve-out 1). Consumption is declared in my follow-up commit messages; file them to `processed/` at the next TERRY session once the authors' commits exist. BOARD: 2 action signals new since SIG-W-20261127-020 (SIG-W-20261130-007, -008), both logged in `board_log.tsv`.
 
 ## Items finished
 
@@ -20,6 +20,7 @@ Nothing tonight is worth a trade. Five desks asked: the Bank of Japan looks set 
 | REGINALD, United Fidelity first test | NO CARD: candidate graded WEAK by its owner, trigger NOT FIRED, a gap-down entry would be a red-day put (root rule #6), and it adds to Will's bank-put cluster |
 | FALCON, Houthi gas-plant and mine claims (arrived 22:45 ET) | NO CARD: CLAIM ONLY, FALCON's own read is no implication; a stated supply loss about 4% by 12/06 (FALCON, unscored) does not pay for oil-tail premium Will's USO legs already carry |
 | VIOLET, prediction 2' FAILED (arrived about 22:50 ET) | NO CARD, VIX-leg condition unchanged: a cheaper spread after a vol fade is a decay signal (construction rule #15); the HY cell stays the binding leg. If the card fires it is a cheap credit-tail hedge that more often than not expires worthless (breakeven about 30.65 vs VIOLET's about 25% for a second leg over 28 by 12/04) |
+| HENRY, Monday level map (arrived about 22:48 ET) | NO CARD: ES open just under the 200-day; no TERRY card uses ZN=F across the roll; HENRY's RSP-down marker for the 11/30 cell is the VIX leg's Tuesday route |
 | HAWK, Monday cross-war read (arrived 22:47 ET) | NO CARD: agrees with BRENT; the tail moved toward a gas-plant loss, but only as a claim; decoupling to about 12/10 about 85% (HAWK, unscored) |
 | MIDAS, gold M1 4 → 2, and its 22:46 follow-up (WQ-768 B latch, 769 A February lead, 770 A) | NO CARD: a re-labelling of known prices and rule text, no direction; M1 is now slower on the way up; GLD rails stay Will's |
 | BOARD 007/008, tail-hedge backtest | NO CARD, no rule change: supports root rule #6 as written; VIX above 20 on every session basis |
@@ -58,8 +59,8 @@ A Monday session owes: the cell read and the VIX chain on the day, the CRWV clos
 
 ## COMPLETION — TERRY — 2026-11-29
 STATUS: ✅ DONE
-CHANGED: AGENTS/TERRY/research/2026-11-29_sunday-night/NOTE.md, STATUS.md, SETUPS.tsv, SIGNALS.tsv, board_log.tsv, registry/corrections_receipts.tsv, inbox 5 → processed/ (3 mid-session arrivals read, left in place); PROME/inbox/2026-11-29_from-TERRY_sunday-night.md
-RESULT: Inbox 8 read (4 mid-session; 5 filed; FALCON, HAWK, VIOLET left in place, uncommitted by authors) and BOARD 007/008 read; NO CARD on all ten with reasons; COR-20261130-01 NO-OP; CATO RC29-1 confirmed and carried. VIX leg NOT MET and armed for the FRED 11/27 cell (≥ 376 with CCC/BB above 6.215, outer ≤ $0.65 ⇒ card ≤ $331.50); CRWV APPROVED NOT-FIRED untouched.
+CHANGED: AGENTS/TERRY/research/2026-11-29_sunday-night/NOTE.md, STATUS.md, SETUPS.tsv, SIGNALS.tsv, board_log.tsv, registry/corrections_receipts.tsv, inbox 6 → processed/ (3 mid-session arrivals read, left in place); PROME/inbox/2026-11-29_from-TERRY_sunday-night.md
+RESULT: Inbox 9 read (5 mid-session; 6 filed; HAWK, VIOLET, HENRY left in place, uncommitted by authors) and BOARD 007/008 read; NO CARD on all eleven with reasons; COR-20261130-01 NO-OP; CATO RC29-1 confirmed and carried. VIX leg NOT MET and armed for the FRED 11/27 cell (≥ 376 with CCC/BB above 6.215, outer ≤ $0.65 ⇒ card ≤ $331.50); CRWV APPROVED NOT-FIRED untouched.
 GAPS: FRED 11/27 cells unposted; SAM's final band waits on the ~00:00 ET press conference; no LIQUID 5Y since 11/24.
 WILL_NEEDS: None tonight. A VIX-leg card Monday only if the cell condition is met.
 FOLLOW-UP: Monday, in order: SAM band → FRED 11/27 cells (wake TERRY once after they post, before 15:30 ET) → LIQUID CoreWeave 5Y before the close → REGINALD only if T1 fires.
