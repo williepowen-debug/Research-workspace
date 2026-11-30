@@ -1,0 +1,87 @@
+DEFECT: the repair fixes the holiday count and the cancel-order bug, but three ways remain for a date to print FINAL and then change.
+
+# Independent repair read: AGENTS/LIQUID/scripts/crwv_cds_grade.py at commit e62562b91e
+
+**Reader:** independent repair reader spawned by PROME. I did not write the tool or the repair. Read finished 2026-11-30 about 10:05 ET (`date` read 09:57 EST before writing). **Artifact:** commit e62562b91e, file sha256 3ba641eb…d488 (identical to the working tree; `diff` empty). **Pre-repair:** 738dbd5b37, sha256 800b81b6…5fdb (the same bytes the first read tested). **Fixtures:** cached DTCC SEC cumulative credit files for 11/20 to 11/29 copied from an earlier PROME scratchpad (`…/883171e6-…/scratchpad/dtcc/`; the 11/27 copy there carries LIQUID's 09:44 ET re-download time and the same 54,869 bytes). I put everything in my scratchpad `/tmp/claude-1000/-home-willi-Research-workspace-PROME/a841dd0e-8dbd-4eb1-869b-3b770a60daa4/scratchpad/` (code/, dtcc/, fx/). **No network:** my harness (`code/run.py`, `code/ce.py`) replaces `subprocess.run` with a function that raises, so `load()` could not download anything. Nothing in the repository was written except this file.
+
+## Verdict per claimed defect
+
+| Defect (first read) | Verdict | Basis |
+|---|---|---|
+| 1. The Thanksgiving file counted as a weekday file | **FIXED** (with one ⚠️ at the lower edge of the table) | Counterexamples H1 to H6 below |
+| 2. A skipped or unreadable file still let earlier dates read FINAL | **PARTLY FIXED** | A gap AFTER the trade date now holds earlier dates PROVISIONAL (M2: 11/20 to 11/23 went PROVISIONAL). But the trade date's OWN file is not required (❌ 3), and a file that is present but empty or stale counts as read (⚠️ 1) |
+| 3. A cancel naming a correction is missed when it sorts first | **FIXED** | R1 passes on the repair and fails on the pre-repair code; cycles terminate (R2) |
+
+Beyond the three: the finality span starts at the EXECUTION date, so a print first published late, or a re-report, gets little or no cancel window (❌ 1, on real data today). In addition, the "two later business days" rule is falsified by the cached files themselves (❌ 2). Both were in the tool before the repair and survive it. The repair now prints the word FINAL, which makes the wrong label stronger.
+
+**Gate value today:** in every run, including the four built from real files, the latest 11/24 5Y stays 1,371 dirty / 1,326 clean at 21:07Z, because the CORR row 6530428445 carries it independently of the re-report. **No gate value I can find is wrong today. The defects are in the FINAL label.**
+
+## Claims ledger (claim → artifact → command → observed → proposed change)
+
+| # | Claim | Artifact | Command | Observed | Proposed change | Token |
+|---|---|---|---|---|---|---|
+| C1 | Selftest 18 PASS | L246-313 | `python3 -I crwv_cds_grade.py --selftest` (scratch copy) | 18 PASS, `SELFTEST PASS` | none | VERIFIED |
+| C2 | The selftest exercises the repair | L281-302 | read | It calls `crwv_rows()` and `finality()` directly. It never runs `main()`, so it does not test the printed label, the `read` list after an UNAVAILABLE file, or the "outside the files requested" note. It does not test: Christmas, a holiday observed on a Saturday, a year boundary, dates before 2026, empty files, late-reported rows, or cycles. One case ("11/24 with 11/25, 11/26 and 11/27 read is final", L295) leaves out the 11/24 file itself, so it encodes ❌ 3 as the expected result | Add main-level cases for ❌ 1 and ❌ 3; flip the L295 expectation once ❌ 3 is fixed | VERIFIED |
+| C3 | Real files 11/20 to 11/29: 40 live prints; 1,371 / 1,326 at 21:07Z 11/24; 11/24 FINAL; 11/25 to 11/29 PROVISIONAL | `main` L192-243 | `run.py … crwv_cds_grade dtcc 2026-11-20 … 2026-11-29` | Exactly as claimed. Reasons print on every date ("files through 2026-11-27 read with no gap"; "file 2026-11-30 not read") | none | VERIFIED (on these cached files) |
+| C4 | Holidays excluded; the 2026 and 2027 table is right | L163-167 | `ce.py`: computed federal-rule dates (Saturday holidays observed on Friday, Sunday holidays on Monday) plus Good Friday, compared with the table | 24 of 24 match; no date missing and no extra date in either year. SIFMA-specific choices could not be verified offline (see Not checked) | none | VERIFIED against the federal rule; UNKNOWN against SIFMA's published calendar |
+| C5 | Any date past the table's end is never FINAL (fails closed) | L183-184 | H5, H6 | True at the UPPER end (12/30/2027 is PROVISIONAL). **Not true at the lower end:** 2025 holidays are not in the table, so they count as business days (⚠️ 2) | Fail closed for any span date before 2026-01-01 too | VERIFIED |
+| C6 | FINAL only when every calendar file from the day after the trade through the second later business day was read | L175-189 | M2, M3, M4 | True as literally stated. But (a) the trade date's own file is outside the span (❌ 3); (b) "read" means "opened as a zip", so an empty or stale copy counts (⚠️ 1) | See ❌ 3 and ⚠️ 1 | VERIFIED |
+| C7 | The correction-to-root map is built to a fixpoint before any cancel; order-proof | L142-157 | R1 to R5 on both versions | R1 (cancel names the 2nd correction of a chain, the cancel sorts first, the chain rows are reversed): repair = root dead ✔, pre-repair = root live with M-c2 ✘. R2 (cycle X↔Y plus a self-reference on the root) terminates, root live. R3 (cancel naming an id that never appears): no effect. R4: the later correction wins. R5: a cancelled middle correction kills the root | none | VERIFIED |
+| C8 | Termination of the fixpoint | L143-150 | read plus R2 | Each pass adds at least one new key to `root` or stops; the number of passes is bounded by the number of fix rows. Cycles never enter `root` | none | VERIFIED |
+| ❌ 1 | A FINAL date cannot change through a later cancel or correction | `finality(day, read)` L214, keyed on `Execution Timestamp[:10]` L211 | Real run C3, then M1 (the same real files plus a synthetic 11/30 file) | **On real data:** 11/24 prints FINAL "through 11/27", but its live print 6600891988 (21:07Z, the 1,371 re-report) was **first published in the 11/27 file**, the last file of the span; its own cancel window runs through 12/01. **M1:** a synthetic 11/30 EROR of 6600891988 drops 11/24 from 9 to 8 prints **while 11/24 still prints FINAL**. A synthetic late NEWT (executed 11/20, published 11/30) adds a 13th print to 11/20, **also still FINAL**. The cached files show this is normal: of about 3,800 NEWT rows, 197 were published 1 business day after execution, 66 after 2, 21 after 3, and some after weeks. Fails in the **dangerous direction**. Present before the repair: the pre-repair code printed both dates without a tag in M1 | Anchor the span on the latest publication file of any row that makes up the date's live prints (the NEWT, CORR or MODI row that is shown, and its root), not on the execution date: anchor = max(execution date, the `_file` of those rows) | VERIFIED |
+| ❌ 2 | Two later business days are enough for a late cancel to arrive | `NEED = 2`, L168 (carried from KB-LIQ-168) | `probe.py` / `probe2.py`: for every CANC, ERRO, EROR or TERM row whose target is in the cached set, business days from the target's file to the cancel's file | 316 matched: 259 same day, 46 after 1 business day, 8 after 2, **3 after 3**: EROR 6543645177 (11/25 file) on a Deutsche Bank NEWT from the 11/20 file; EROR 6547638469 (11/25) on an unnamed NEWT from 11/20; TERM 6604369749 (11/27) on a NEWT from 11/23. Under the repaired rule an 11/20 trade is FINAL once 11/21 to 11/24 are read, and these EROR rows arrived in 11/25. The sample is cut off at the edge of the 8 files, so longer lags are undercounted. No CoreWeave row is among the 3. **Dangerous direction** | Owner's call on N: measure the lag over a longer file window and set N above the observed tail. At least 3 is consistent with these files | VERIFIED (lags on these 8 files); INFERRED (that CoreWeave cancels follow the same distribution) |
+| ❌ 3 | An unreadable file keeps the dates it affects PROVISIONAL | `finality` span starts at `exec_day + 1`, L181-182; scope note L216 | M2: the real files, with 11/24 replaced by a 1,600-byte non-zip | `2026-11-24 UNAVAILABLE`, then **`2026-11-24 executed: 3 live CoreWeave prints FINAL (files through 2026-11-27 …) (trade date outside the files requested; reported late)`**. Six of the 9 real prints are missing, including the CORR 6530428445, yet the date is FINAL. The note "outside the files requested" is also wrong, because 11/24 was requested and was unreadable. Here the latest 5Y still shows 1,371, only because the 11/27 re-report exists. **Dangerous direction.** Present before the repair: the pre-repair code printed the same 3 with no tag | Start the span at the trade date itself (require the trade date's own file); print "requested but UNAVAILABLE" separately from "not requested" | VERIFIED |
+
+## Minor findings (⚠️)
+
+| # | Finding | Artifact | Command / fixture | Observed | Direction | Proposed change | Token |
+|---|---|---|---|---|---|---|---|
+| ⚠️ 1 | A file that is present but empty or stale counts as read | `load` L113-118; `read.append` L204 | **M4:** the real 0-row 11/29 file (1,029 bytes, a valid zip) copied in as 11/25. **M3:** the real 11/27 file with its 13 EROR rows removed (a stale or partial copy) | M4: 11/24 FINAL with the 20:12Z $3M 1,359 print live (it was killed in the real 11/25 file). M3: 11/24 FINAL with 11 prints, including the 21:01Z $3M 1,359 and id 6530626814, both EROR'd in the real 11/27 file. `load()` never re-fetches a cached file over 1,000 bytes. Whether DTCC ever serves an empty or partial business-day file is UNKNOWN (LIQUID's STATUS says the full 11/27 file had events to 17:21 ET) | Dangerous, conditional | Warn when a business-day file has 0 rows or its latest event timestamp is before about 21:00Z; treat such a file as unread for finality | VERIFIED (behaviour); UNKNOWN (upstream likelihood) |
+| ⚠️ 2 | No lower bound on the holiday table | L163-167, L183 | H5: `finality("2025-11-26", 11/27-11/28 2025)`; `finality("2025-12-23", 12/24-12/25 2025)` | Both FINAL. Thanksgiving 2025 and Christmas 2025 are counted as business days. Matters only when regrading 2025 history (the docstring cites 12/17 bands) | Dangerous, low exposure | Fail closed for span dates before 2026-01-01 | VERIFIED |
+| ⚠️ 3 | When a root has two corrections, the later EVENT timestamp wins, not the later publication | L139, L151-154 | `t.py` on all names in the cached files | 760 originals with 2 or more direct fixes; for 2 of them, the event-time winner differs from the latest-file winner (not CoreWeave). This changes which price is shown, not the FINAL label | Value, not label | Sort fixes by (`_file`, event time, id) | VERIFIED (count); INFERRED (that the latest file is the right winner) |
+| ⚠️ 4 | A live print with an empty or malformed `Execution Timestamp` now crashes `main` (`D.fromisoformat` in `finality`) | L179, L211 | `probe.py`: CoreWeave rows with an execution timestamp shorter than 10 characters | 0 in the cached files. If one occurs, the run stops loudly with no output. The pre-repair code would not have crashed | Safe (loud) | Group such rows under "no execution date" and label that group PROVISIONAL | VERIFIED (0 today); INFERRED (crash, by reading the code) |
+| ⚠️ 5 | Half-day sessions (11/27/2026, 12/24/2026) count as full business days | `is_business` L171 | read; the 11/27 cancel evidence | Consistent with the real data: the 11/24 cancels landed in the 11/27 half-day file | n/a | none | INFERRED |
+| ⚠️ 6 | Pre-existing scope, out of the repair: TERM is treated as a kill (a later termination removes a valid price print), and REVI is ignored | L122 | `probe2.py` | REVI naming a CoreWeave id: 0. TERM rows in the cached files: 427 (all names) | Mixed | Owner's call; not this repair | VERIFIED (counts) |
+
+## My counterexamples (none of them is in the author's suite)
+
+| ID | Class | Fixture | Output |
+|---|---|---|---|
+| H1 | holiday, Christmas | `finality("2026-12-23", 12/24..12/27)` and then through 12/28 | PROVISIONAL ("file 2026-12-28 not read"), then FINAL through 12/28 ✔ |
+| H2 | holiday observed on Friday for a Saturday holiday | `finality("2026-07-01", 7/02..7/05)` and then through 7/06 | PROVISIONAL, then FINAL through 7/06 ✔ (7/03 not counted) |
+| H3 | year boundary | `finality("2026-12-30", 12/31..1/03)` and then through 1/04 | PROVISIONAL, then FINAL through 2027-01-04 ✔ |
+| H4 | table end | `finality("2027-12-29", 12/30..12/31)`; `("2027-12-30", 12/31..2028-01-04)` | FINAL; PROVISIONAL "holiday table ends 2027-12-31" ✔ |
+| H5 | before the table | `finality("2025-11-26", 11/27..11/28/2025)`; `("2025-12-23", 12/24..12/25/2025)` | **FINAL, FINAL** ✘ (⚠️ 2) |
+| H6 | table against rule-computed dates | `ce.py` computes nth weekdays, Saturday and Sunday observance, and Easter minus 2 for 2026 and 2027 | 0 missing, 0 extra ✔ |
+| R1 | cancel before a reversed chain of 2 corrections | NEWT M; EROR names M-c2 at 14:00Z; CORR M-c2 (from M-c1) at 19:00Z; CORR M-c1 (from M) at 18:00Z | repair: M dead ✔; pre-repair: M live ✘ (the test tells the two versions apart) |
+| R2 | cycle plus self-reference | NEWT P; CORR X from Y; CORR Y from X; CORR P from P | terminates; P live ✔ |
+| R3 | cancel naming an id that never appears | NEWT Q; CANC from NEVER | Q live ✔ |
+| R5 | a cancelled middle correction, then a correction of it | NEWT T; CORR T-c1; CANC from T-c1; CORR T-c2 from T-c1 | T dead (consistent with the author's rule that a cancel of a correction kills the root) |
+| M1 | late publication (real plus synthetic) | real 11/20 to 11/29 plus a synthetic 11/30 file (2,872 bytes; padded with no-op MODI rows): EROR of 6600891988; a NEWT executed 11/20 at 21:00Z with a 10-point upfront | **11/20 FINAL 12→13 prints; 11/24 FINAL 9→8 prints** ✘ (❌ 1) |
+| M2 | the trade date's own file is unreadable | real files with 11/24 as a 1,600-byte non-zip | **11/24 FINAL, 3 prints, "outside the files requested"** ✘ (❌ 3); 11/20 to 11/23 PROVISIONAL ✔ |
+| M3 | a stale file (missing its cancels) | real 11/27 without its 13 EROR rows (45,781 bytes) | **11/24 FINAL, 11 prints incl. two dead 1,359s** ✘ (⚠️ 1) |
+| M4 | an empty business-day file | the real 0-row 11/29 zip copied in as 11/25 | **11/24 FINAL with the dead 20:12Z 1,359** ✘ (⚠️ 1) |
+| T1 | timezone at midnight UTC | event-time range per cached file | The files cut off at about 23:34Z to 23:45Z (the 11/21 file starts at 11/20 23:40:02Z). In 9,015 rows, no row's execution or event UTC date is later than its file date. So slicing by UTC never puts a trade on a day after its file. A trade executed after the cut-off lands in the next file, which shortens its window; the fix for ❌ 1 covers that. |
+
+## Neighbour categories
+
+- **Ordinary:** tested. The real 11/20 to 11/29 run reproduces the claimed output; H1 to H4 behave correctly.
+- **Overlap:** tested. R1, R2, R4 and R5 cover chains, cycles and two corrections of one root. M1 covers a re-report overlapping a correction of the same trade (two 21:07Z rows), where the label is wrong (❌ 1).
+- **Wrong owner:** matching is unchanged by this diff, and the first read verified it on these files. No other script parses FINAL or PROVISIONAL: `gate069_legs.py` only points a human at this script (L9, L457), so the label is read by people. N/A for a parser.
+- **Missing information:** tested. M2 (unreadable trade-date file), M4 (empty file), H5 (dates before the table), and a cancel naming an unknown id (R3).
+- **Concurrent activity:** M3 covers a stale or partial copy. A real partial download from DTCC was not tested, because that needs the network. `load()` caches any file over 1,000 bytes forever, so a copy fetched before DTCC finished publishing would never refresh (⚠️ 1).
+
+## Not checked
+
+- The SIFMA published calendar itself (no network). From memory, not verified: whether Good Friday 4/3/2026 was a full close or a noon early close (it falls on a jobs-report Friday); whether SIFMA closes on Friday for a Saturday holiday in 2027 (6/18, 12/24); whether 12/31/2027 is a close (1/1/2028 is a Saturday; my recollection is that a similar 12/31/2021 was an early close only). Listing a day that is not a close only lengthens the span, which is the safe direction. Leaving out a real close is the dangerous direction; the only candidate is 12/31/2027.
+- Whether DTCC ever publishes an empty or partial business-day cumulative file (the condition for ⚠️ 1).
+- CoreWeave-specific cancel lags beyond 3 business days, and any file outside 11/20 to 11/29.
+- The conversion math (`legs`, `conv_spread`): untouched by this diff (the diff starts at L131 apart from the docstring).
+- `crwv_xfile.py` cross-check; I used the tool's own output and my probes instead.
+
+## Completion states
+
+- **IMPLEMENTED:** yes. Business-day counting, the calendar-gap span, the fixpoint map, and FINAL or PROVISIONAL with a reason on every date.
+- **TESTED:** the author's 18 pass. My H1 to H4, H6, R1 to R5 and T1 pass.
+- **INDEPENDENTLY VERIFIED:** defects 1 and 3 yes, with ⚠️ 2 at the lower edge of the table. Defect 2 is only partly fixed. Overall **no**: M1, M2 and the real-data lag count in ❌ 2 each produce a FINAL that is wrong or can change.
+- **STILL UNRESOLVED:** ❌ 1 (span anchored on the execution date), ❌ 2 (N=2 falsified on these files), ❌ 3 (trade-date file not required), and ⚠️ 1 to ⚠️ 4.
