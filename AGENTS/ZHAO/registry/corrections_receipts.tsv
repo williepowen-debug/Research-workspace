@@ -17,3 +17,4 @@ receipt_date	correction_id	action	note
 2026-11-29T06:22Z	COR-20261127-02	NO-OP	scope=Mokhber, Ras Tanura, CoreWeave DDTL and SoftBank CDS lines are HAWK, BRENT, VULCAN and SAM topics, no ZHAO surface cited the corrected cards; 
 2026-11-29T06:22Z	COR-20261127-04	NO-OP	scope=US carrier count is HAWK and FALCON domain, no ZHAO surface cites it; 
 2026-11-30T04:07Z	COR-20261130-02	APPLIED	artifact=AGENTS/ZHAO/workbook/KB.tsv#KB-ZHAO-315; validation_ref=NONE; 
+2026-11-30T22:47Z	COR-20261130-04	NO-OP	scope=ZHAO carries no figure from card SIG-W-20261130-004 (SAM December BOJ view). Grep of KB.tsv, STATUS.md and NEXUS_BRIEF.md for 20261130-004 and Ueda returned 0 hits 2026-11-30 17:47 ET. Card 019 read as BOJ backdrop only; 
