@@ -56,12 +56,12 @@ DOCKET L1044 (`HNS-13`, ECB ≥2.75 on 12/17) is untouched, OPEN at 70%. DOCKET 
 
 ## Closeout notes
 
-`T-15` is a stated no-op on the registry: re-checked to 11/29, still NOT-MET, and the registry row was carried to 11/27 by hans-1129b. `T-11`: no-op (VX keeps the 11/27 session value). No threshold, band, gate letter, score rule or instrument changed. No trade proposal.
+`T-15` is a stated no-op on the registry: re-checked to 11/29, still NOT-MET, and the registry row was carried to 11/27 by hans-1129b. `T-11`: VX-2.01 and the registry keep the 1.0972 close of 11/27, and the Sunday-evening bar of 1.0921 is recorded as a note only. I had first logged that bar in `PUBLISHED.tsv` as the current figure for a series graded on closes. doc_audit flagged it (C2/C3), and I removed the uncommitted row, which no one had consumed. No threshold, band, gate letter, score rule or instrument changed. No trade proposal.
 
 ## COMPLETION — HANS — 2026-11-29
 STATUS: ✅ DONE
 CHANGED: AGENTS/HANS/{STATUS.md, LAST_COMPLETION.md, SESSION_LOG.md, DISPATCH_LOG.md, board_log.tsv, workbook/PREDICTIONS.tsv, HNS09_Q3_RESULTS.tsv, KB.tsv (+226 to 230), PUBLISHED.tsv, VX.tsv, inbox 6 moved}; AGENTS/TERRY/inbox packet; this memo
 RESULT: Inbox 6 to 0 (before 1+5, after 0+0). HNS-14 HIT (30%) and HNS-09 HIT (70%) graded by their own letters; HNS-10 PENDING the i-i 11/30 row (~11:35 ET Mon). Spain PP+Vox 186 of 350 at 99.8% (Publico); Spain–Germany 58.0 [TE 11/27]; euro HY tracks US HY (0.93 levels). L1328 item 6 fixed.
-GAPS: Interior Ministry 403 (seats not read at the primary); S&P's own release unread; UniCredit row PENDING (403); ECB reserve-ratio item not read at the ECB.
+GAPS: Interior Ministry 403 (seats not read at the primary); S&P's own release unread; UniCredit PENDING (403); ECB reserve-ratio item unread at the ECB. Closeout: runner timed out, steps run singly; cross-agent consumer check timed out at 280s (PARTIAL, 4 Bund/gilt hits in dated WALTER/PROME scan records, no packet); doc_audit 0, 149 tests OK, read-cap rc0.
 WILL_NEEDS: None.
 FOLLOW-UP: Monday: grade HNS-10 on the i-i 11/30 row; Spain–Germany Monday close; 12/01 DE mfg PMI final. DOCKET L1045 and L1114 can close as HIT; L1115 stays PENDING.
