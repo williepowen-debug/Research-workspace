@@ -1,1 +1,15 @@
-{"ids": [], "staged_at": 1796009345}
+{
+  "ids": [],
+  "staged_at": 1796009882.2158232,
+  "stage_schema": 2,
+  "stage_id": "58ce0183481a4919b86f0b0740502ed5",
+  "review_required": true,
+  "scan": {
+    "checked_at": "2026-11-30T03:38:02Z",
+    "head_checked_at": "2026-11-30T03:38:02Z",
+    "head_checked_this_run": true,
+    "incomplete": false,
+    "attempts": 1
+  },
+  "checkpoint_hash": "830e7f9d47d2f562c740c4ce889dc100e60e33c2d8a4b80925c93fe2f87b3cff"
+}
