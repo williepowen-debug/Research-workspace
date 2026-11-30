@@ -1464,6 +1464,69 @@
         "2026-11-29"
       ],
       "closed": "2026-11-29T23:58:30Z"
+    },
+    "gpu:2b1efacb5f8e": {
+      "title": "Arbol launches parametric protection against faster GPU depreciation - Yahoo Finance",
+      "disposition": "DUP",
+      "ref": "Arbol GPU-depreciation cover carded SIG-W-20261123-011 (event 11/23); title re-relay",
+      "days": [
+        "2026-11-30"
+      ],
+      "closed": "2026-11-30T14:47:55Z"
+    },
+    "gpu:fa1ea68db109": {
+      "title": "IREN vs. Core Scientific: Which AI Stock Is the Better Investment Now? - Yahoo Finance",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; Zacks-style stock comparison, no financing event",
+      "days": [
+        "2026-11-30"
+      ],
+      "closed": "2026-11-30T14:47:55Z"
+    },
+    "gpu:e582ce018cea": {
+      "title": "Fed flags over $1 trillion in unstarted AI data center leases - Crypto Briefing",
+      "disposition": "DUP",
+      "ref": "Fed FSR Nov 13 leases and guarantees carded SIG-W-20261117-014 and correction -017; title re-relay dated 11/29",
+      "days": [
+        "2026-11-30"
+      ],
+      "closed": "2026-11-30T14:47:55Z"
+    },
+    "gpu:1b98eef55a57": {
+      "title": "Polestar reports select results for the third quarter and first nine months of 2026 - Polestar",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; Polestar Q3 results, not GPU finance (keyword false positive)",
+      "days": [
+        "2026-11-30"
+      ],
+      "closed": "2026-11-30T14:47:55Z"
+    },
+    "gpu:b82de3fbfdfe": {
+      "title": "CoreWeave launches $4.3B GPU-backed loan for Meta buildout - Dealroom",
+      "disposition": "DISPATCH",
+      "ref": "SIG-W-20261130-021 (source read: Investing.com syndication of Bloomberg, helper P)",
+      "days": [
+        "2026-11-30"
+      ],
+      "closed": "2026-11-30T14:52:40Z"
+    },
+    "gpu:4d26101d1a9a": {
+      "title": "CoreWeave launches $4.3B GPU-backed loan ahead of Nov. 30 investor call - Crypto Briefing",
+      "disposition": "DISPATCH",
+      "ref": "SIG-W-20261130-021 (source read: Investing.com syndication of Bloomberg, helper P)",
+      "days": [
+        "2026-11-30"
+      ],
+      "closed": "2026-11-30T14:52:40Z"
+    },
+    "gpu:992095a10881": {
+      "title": "CoreWeave launches $4.3B GPU financing loan, investor call set for Nov. 30 - Crypto Briefing",
+      "disposition": "DISPATCH",
+      "ref": "SIG-W-20261130-021 (source read: Investing.com syndication of Bloomberg, helper P)",
+      "days": [
+        "2026-11-30"
+      ],
+      "closed": "2026-11-30T14:52:40Z"
     }
   }
 }

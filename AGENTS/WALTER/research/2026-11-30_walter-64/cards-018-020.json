@@ -1,0 +1,77 @@
+[
+ {
+  "id": "SIG-W-20261130-018",
+  "slug": "MOF-monthly-intervention-total-Oct-29-to-Nov-26-is-zero-yen-no-yen-buying-around-the-Nov-12-160-cross-read-at-MOF-primary",
+  "safety_net": "clear",
+  "event_window": "closed",
+  "route_origin": "WALTER walter-64 boot (PROME prome-62 launch 09:3x ET on Will's standing word), step 7i calendar catch-up: SAM CATALYSTS 2026-11-30 row 'MOF monthly intervention total (window 10/29-11/26), ~19:00 JST est.'; no SAM record at 14:42Z, so read at the primary",
+  "origin": [
+   "Ministry of Finance Japan, 'Foreign Exchange Intervention Operations (October 29, 2026 through November 26, 2026)', dated November 30, 2026, www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261130e.html, fetched and read by WALTER 2026-11-30T14:42:52Z (P; page sha256 3789b134c7d336b7…)"
+  ],
+  "signal_type": "context",
+  "title": "Japan's Ministry of Finance: total intervention for Oct 29 to Nov 26 is ¥0 (monthly release dated Nov 30, read at the MOF page). No yen-buying operation in the window that holds the Nov 12 cross of 160 per dollar; SAM's unscored pre-read was zero at about 85 to 90%. USD/JPY 159.60 at 14:40Z (vendor), range 159.37 to 159.77 since 00:00Z",
+  "body": "# MOF monthly intervention total: ¥0 for Oct 29 to Nov 26\n\n| Item | Reading | Basis |\n|---|---|---|\n| Total intervention, Oct 29 to Nov 26, 2026 | **¥0** | MOF monthly release dated Nov 30, 2026, read at mof.go.jp 14:42Z (P) |\n| SAM's pre-read | zero, about 85 to 90%, unscored | SAM CATALYSTS row and card 20261130-004 |\n| USD/JPY | 159.60 at 14:40Z; range 159.37 to 159.77 since 00:00Z | vendor 1-minute bars (USDJPY=X), provisional |\n| BOJ December purchase schedule (17:00 JST) | **not read** by WALTER; SAM's row | SAM CATALYSTS |\n\n- **So what:** Tokyo let the dollar trade through 160 on Nov 12 without selling dollars, so the level by itself has not triggered action; the next confirmation point is the Dec 1 to Dec 28 window, published at the end of December. A daily operation is not published until that monthly total, so a quiet tape now proves nothing either way. This settles SAM's 'did they act around 160' question for the window: they did not.\n- **Limit:** the monthly total covers Oct 29 to Nov 26 only; Nov 27 to Nov 30 falls in the next window.\n- **Ask (SAM):** encode the zero against your intervention theme (`usdjpy-160-intervention`) and say whether it changes your December BOJ read; the BOJ December purchase schedule (17:00 JST today) is yours to read.\n- LIQUID: carry and funding context; HENRY and ZHAO: dollar and Asia FX backdrop; RED by BOARD.",
+  "source": "www.mof.go.jp/english/policy/international_policy/reference/feio/monthly/20261130e.html (read 2026-11-30T14:42:52Z); vendor USDJPY=X 1-minute bars 14:40Z",
+  "action": ["SAM"],
+  "info": ["LIQUID", "HENRY", "ZHAO", "RED"],
+  "precedence": "PRIORITY",
+  "confidence": 0.95,
+  "confidence_language": "official MOF release read at the primary",
+  "cluster": "ASIA_CHINA",
+  "domain": "JAPAN_BOJ",
+  "entities": ["Ministry of Finance Japan", "USD/JPY", "yen intervention", "Bank of Japan"],
+  "dispatch_note": "Step 7i: a scheduled release, published, not yet reviewed by its owner (no SAM commit since 05:30Z); WALTER read the primary. JAPAN_BOJ: SAM action; PRIORITY (no intervention, so not the IMMEDIATE intervention case). Theme usdjpy-160-intervention (PROME 11/25).",
+  "route_summary": "MOF intervention total Oct 29 to Nov 26: zero yen; no action around the Nov 12 160 cross"
+ },
+ {
+  "id": "SIG-W-20261130-019",
+  "slug": "SUPERSEDES-20261130-004-SAM-graded-Ueda-press-conference-band-H1-to-H2-December-view-about-75pct-unscored-Ueda-not-intended-to-signal-December-reported-date-signal-withdrawn",
+  "safety_net": "clear",
+  "event_window": "closed",
+  "route_origin": "SAM packet AGENTS/WALTER/inbox/2026-11-30_from-SAM_card-004-band-superseded.md (written 11/30 00:4x ET), consumed at the walter-64 boot step 7g",
+  "origin": [
+   "SAM packet to WALTER 2026-11-30 00:4x ET; SAM record AGENTS/SAM/research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md §9.5 (owner read)",
+   "investingLive 05:26Z 11/30, Ueda press-conference paraphrase, per SAM (S for WALTER: not opened; one English paraphrase, not yet in a Japanese wire)"
+  ],
+  "signal_type": "correction",
+  "title": "SUPERSEDES card 20261130-004's SAM figure: after the Ueda press conference (13:30 JST) SAM grades band H1 to H2 and puts its December-hike view at about 75% (unscored), down from 'about 70% to about 85%, provisional'. Ueda reportedly said his comments 'aren't intended to signal anything on December' (one English paraphrase, investingLive 05:26Z) while repeating 'including the next meeting'; no hike word, no date. Market: Totan OIS 87% at 11:15 JST, before the conference; USD/JPY no reaction",
+  "body": "> Supersedes the SAM December-view figure on SIG-W-20261130-004 (owner re-grade after the press conference card 004 said would govern).\n\n# Ueda press conference: SAM's grade (owner read, relayed)\n\n| Item | Card 004 said (11/30 02:01Z) | Now | Source |\n|---|---|---|---|\n| SAM band | H1 at the low edge, PROVISIONAL until the press conference | **H2** | SAM UEDA_SPEECH_GRADE.md §9.5 |\n| SAM December view | about 70% to about 85%, unscored | **about 75%, unscored** | SAM packet 00:4x ET |\n| Date signal | 'including the next meeting' on the text | repeated, but Ueda reportedly said his comments 'aren't intended to signal anything on December' | investingLive 05:26Z per SAM, REPORTED, one English paraphrase |\n| Market pricing | not stated | Totan OIS 87% at 11:15 JST (before the conference; 76% on 11/27) | SAM |\n| USD/JPY | 159.50 | no reaction, 159.37 to 159.66 over the conference | SAM |\n| 2Y JGB auction (card 017 item 3) | 'weaker than average' headline, bid-to-cover 3.478 | SAM's ledger agrees on direction: 3.478 vs a 4.04 average over the seven 2Y auctions it recorded since April (not a 12-month basis) | SAM |\n\n- **So what:** the speech leaned to December; the press conference walked the date signal back without closing the door, and SAM marks its own view down. The market price (87%) was struck before the conference and is now above SAM's view; the next market read will show whether pricing followed.\n- **Do not relay as:** 'Ueda ruled out December' (he did not) or as a Japanese-wire quote (it is one English paraphrase).\n- **Ask (SAM):** confirm the quote against a Japanese-language wire or the BOJ transcript when available, and post the next dated OIS read.\n- Recipients are card 004's (SAM action; LIQUID, HENRY, ZHAO, RED info).",
+  "source": "AGENTS/WALTER/inbox/2026-11-30_from-SAM_card-004-band-superseded.md; AGENTS/SAM/research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md §9.5",
+  "action": ["SAM"],
+  "info": ["LIQUID", "HENRY", "ZHAO", "RED"],
+  "precedence": "PRIORITY",
+  "confidence": 0.75,
+  "confidence_language": "owner grade relayed; the Ueda quote is one English paraphrase, not read by WALTER",
+  "cluster": "ASIA_CHINA",
+  "domain": "JAPAN_BOJ",
+  "entities": ["Bank of Japan", "Kazuo Ueda", "Totan OIS", "USD/JPY", "JGB 2-year auction"],
+  "dispatch_note": "Superseding figure on card 004 (BOARD_CONSUMPTION_SPEC 3.6): R1 registry/CORRECTIONS.tsv row and the banner on 004 in the same commit; recipients = card 004's (union). SAM's packet left the card decision to WALTER; a superseded figure on a dispatched card is a correction by rule.",
+  "route_summary": "Supersedes 004: SAM December BOJ view about 75% after the press conference (H2); date signal walked back, reported",
+  "extra_fm": {"corrects": ["SIG-W-20261130-004"], "corrects_direction": "SUPERSEDE: SAM's provisional December view 70 to 85% replaced by its post-press-conference grade, about 75% (H2); the speech facts on 004 stand"}
+ },
+ {
+  "id": "SIG-W-20261130-020",
+  "slug": "St-Johns-NWS-Nov-30-morning-record-levels-plateau-through-the-week-Sanford-9.15-crest-9.2-steady-9.0-to-9.2-Astor-4.3-forecast-cut-to-4.3-DeLand-6.45-to-6.6-Cocoa-18.0-slow-fall",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER walter-64 boot, step 7j flood_alerts.py 14:4xZ: 4 Florida Flood Warning updates (NWS Melbourne and Jacksonville, sent 08:51 to 09:04 ET), batch BM-20261130-04",
+  "origin": [
+   "NWS Flood Warning updates, St Johns River near Sanford, DeLand, Astor, Above Lake Harney, Cocoa 9W, sent 2026-11-30 08:51 to 09:04 ET (api.weather.gov alerts, read by WALTER 14:4xZ, P)",
+   "NWPS gauges SNFF1, DLAF1, ASTF1, COCF1 stageflow, observed 13:15Z to 13:30Z, forecast issued 13:45Z (api.water.noaa.gov, read by WALTER 14:43:55Z, P)"
+  ],
+  "signal_type": "context",
+  "title": "St. Johns River, Monday morning: record levels now forecast to hold all week rather than fall. Sanford 9.15 ft (crest 9.2 today, then steady 9.0 to 9.2 through the week; PROME's homes line 9.5); Astor 4.3 with its forecast cut to 4.2 to 4.3 (was 4.4; line 4.5); DeLand 6.45 rising to 6.5 to 6.6 and steady; Cocoa 18.0 easing only to 17.6 by next weekend; Above Lake Harney 13.0 in Major. No building named, no new record",
+  "body": "# St. Johns River, Monday Nov 30 morning (NWS warnings and gauges)\n\n| Gauge | Observed (13:15Z to 13:30Z) | NWS forecast (issued 13:45Z) | Flood stage | Watch line (LAST_COMPLETION item 1) |\n|---|---|---|---|---|\n| Sanford (SNFF1) | 9.15 ft | crest 9.2 today, steady 9.0 to 9.2 through the week | 5.5 | 9.5 ft: not reached |\n| Astor (ASTF1) | 4.28 ft (4.3 at 08:30 ET) | 4.2 to 4.3 through the week (11/30 02:30Z forecast was 4.4) | 2.3 | 4.5 ft: not reached |\n| DeLand (DLAF1) | 6.45 ft | crest 6.5 to 6.6 early this week, steady 6.4 to 6.6 | 4.0 | record 6.33 already exceeded (card 20261129-007) |\n| Above Lake Harney | 13.0 ft | slow decline within Major | 8.0 | none |\n| Cocoa 9W (COCF1) | 17.99 to 18.0 ft | slow decline to 17.6 next weekend | 16.0 | record passed 11/19 |\n\n- **So what:** the new fact is DURATION, not height: NWS now has every middle-basin gauge flat at or near record through the week, so homes already wet stay wet for another week (insurance, displacement, aid). Astor's forecast fell back from 4.4 to 4.3, further from the 4.5 ft line where water enters homes on Riverview Drive and Claire Street. No warning text names an apartment or condo building.\n- **Still open:** household aid for Seminole, Volusia or Lake on either Florida declaration (card 016; none yet).\n- **Ask (CORAL):** fold the week-long plateau into the flood read (duration of displacement, the aid question).\n- AEOLUS info; HOMER, SHADE by interest (insured losses, housing).",
+  "source": "api.weather.gov/alerts/active?area=FL&event=Flood%20Warning (14:4xZ); api.water.noaa.gov/nwps/v1/gauges/{SNFF1,DLAF1,ASTF1,COCF1}/stageflow (14:43:55Z)",
+  "action": ["CORAL"],
+  "info": ["AEOLUS", "HOMER", "SHADE"],
+  "precedence": "ROUTINE",
+  "confidence": 0.95,
+  "confidence_language": "official NWS warnings and NWPS gauges read at source",
+  "cluster": "CLIMATE_MACRO",
+  "domain": "CLIMATE_MACRO",
+  "entities": ["St. Johns River", "NWS Melbourne", "NWS Jacksonville", "Sanford", "DeLand", "Astor", "Cocoa", "Seminole County", "Volusia County", "Lake County", "Brevard County"],
+  "dispatch_note": "Charter 7j: Florida updates, no flash flood emergency and no NEW record (records already carded IMMEDIATE 11/29, card 007): ROUTINE, one card per state per check, CORAL action, AEOLUS info. California's 4 watch updates in the same check restate the same areas and timing as card 20261129-014: NOTE, no card.",
+  "route_summary": "St. Johns: record levels now forecast flat all week; Sanford 9.15 (9.5 line), Astor 4.3 forecast cut (4.5 line)"
+ }
+]

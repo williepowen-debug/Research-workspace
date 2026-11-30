@@ -803,3 +803,13 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-11-30	HOMER	SIG-W-20261130-016	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 05:32Z (brent-1f, sam-67, midas-15, prome-54, creed-03, reginald-d0); ROUTINE Florida DR-4957 from CORAL
 2026-11-30	VULCAN	SIG-W-20261130-017	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 05:32Z (brent-1f, sam-67, midas-15, prome-54, creed-03, reginald-d0); ROUTINE small items from Will bookmarks
 2026-11-30	OSPREY	SIG-W-20261130-017	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 05:32Z (brent-1f, sam-67, midas-15, prome-54, creed-03, reginald-d0); ROUTINE small items from Will bookmarks
+2026-11-30	SAM	SIG-W-20261130-018	NONE	L1-UNKNOWN	NO	NA	NA	NA		woken by PROME prome-62 09:42 ET (commit a260498ad1); not in ListAgents 14:4xZ; relayed via PROME SendMessage 14:53Z
+2026-11-30	SAM	SIG-W-20261130-019	NONE	L1-UNKNOWN	NO	NA	NA	NA		woken by PROME prome-62 09:42 ET (commit a260498ad1); not in ListAgents 14:4xZ; relayed via PROME SendMessage 14:53Z
+2026-11-30	CORAL	SIG-W-20261130-020	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 14:4xZ; relayed via PROME SendMessage 14:53Z
+2026-11-30	LIQUID	SIG-W-20261130-021	NONE	L1-UNKNOWN	NO	NA	NA	NA		woken by PROME prome-62 (LIQUID STATUS 09:47 ET); not in ListAgents; relayed via PROME SendMessage 14:53Z
+2026-11-30	TERRY	SIG-W-20261130-021	NONE	L1-UNKNOWN	NO	NA	NA	NA		due today per PROME; not in ListAgents; relayed via PROME SendMessage 14:53Z
+2026-11-30	BROCK	SIG-W-20261130-021	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 14:4xZ (only prome-62); UNKNOWN, not DARK
+2026-11-30	CYPHER	SIG-W-20261130-022	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 14:4xZ (only prome-62); UNKNOWN, not DARK
+2026-11-30	HANS	SIG-W-20261130-023	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 14:4xZ (only prome-62); UNKNOWN, not DARK
+2026-11-30	ZHAO	SIG-W-20261130-023	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 14:4xZ (only prome-62); UNKNOWN, not DARK
+2026-11-30	LIQUID	SIG-W-20261130-023	NONE	L1-UNKNOWN	NO	NA	NA	NA		woken by PROME prome-62 (LIQUID STATUS 09:47 ET); not in ListAgents; relayed via PROME SendMessage 14:53Z

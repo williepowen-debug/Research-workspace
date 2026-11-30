@@ -20,6 +20,8 @@ word_count: 242
 dispatch_note: "Routing duty for an owner-completed read (step 7i). SAM owns the grade; this carries it to the carry-exposed desks."
 event_window: "open"
 ---
+> ⚠️ **SUPERSEDED by SIG-W-20261130-019:** SAM graded the Ueda press conference: band H1 to H2, December view about 75% (unscored), replacing 'about 70% to about 85%, provisional'. Ueda reportedly said his comments 'aren't intended to signal anything on December' (one English paraphrase). The speech facts below stand.
+
 # Ueda's Nagoya text (BOJ primary, read by SAM): decisions 'at each MPM, including the next meeting', financial conditions still accommodative, risk balance turned to the upside; no date and no hike word. SAM grades its pre-read band H1 at the low edge, PROVISIONAL until the press conference (about 00:00 ET, inferred); SAM's December-hike view about 70% to about 85% (unscored)
 
 # Ueda, Nagoya, Monday 11/30 (owner read)

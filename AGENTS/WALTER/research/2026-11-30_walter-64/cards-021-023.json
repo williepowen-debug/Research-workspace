@@ -1,0 +1,81 @@
+[
+ {
+  "id": "SIG-W-20261130-021",
+  "slug": "CoreWeave-launches-4.3B-six-year-Meta-tied-term-loan-SOFR-325-OID-98.5-99-commitments-Dec-3-CRWV-48.95-intraday-above-TERRY-WQ-745-48-price-leg-CDS-leg-needs-LIQUID",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER walter-64 boot, step 7e: Research-Intake 14:45Z collection (batch BM-20261130-03), GPU_FINANCE_REVIEW items gpu:b82de3fbfdfe, gpu:4d26101d1a9a, gpu:992095a10881 plus six lane rows (Bloomberg, Yahoo, Quartz, Investing.com, Moomoo, TradingView); Rule 9 helper read the Investing.com syndication",
+  "origin": [
+   "Investing.com UK, 'CoreWeave seeks $4.3 billion loan ...' (Louis Juricic, citing Bloomberg), published 2026-11-30 12:54 GMT, uk.investing.com (P: page read by WALTER's Rule 9 helper)",
+   "Bloomberg 2026-11-30 14:02 GMT 'CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta' (S: title only, paywalled)",
+   "Vendor quotes CRWV, NBIS, META 2026-11-30T14:50:56Z (fetch.py, intraday, provisional)",
+   "TERRY setups/CRWV_feb19-40-30P_ai-financing-rally-fade_2026-11-24.md and CALIBRATION.tsv CAL-0010 (owner letter, read by WALTER)"
+  ],
+  "signal_type": "catalyst",
+  "title": "CoreWeave launched a $4.3B six-year term loan tied to its Meta contract today (Morgan Stanley and MUFG underwrite; price talk SOFR+325 at 98.50 to 99.00; lender call 11:00 ET today; commitments due Thu Dec 3, 5 pm; expected investment-grade ratings; proceeds in escrow, drawn at no more than 90% of cost). CRWV trades $48.95 (+10.9%) at 09:50 ET with NBIS +11.0%: ABOVE the $48.00 price leg of TERRY's approved, NOT-FIRED CRWV put-spread card (WQ-745 A), which fires only on a green regular-session close at or above $48.00 AND a LIQUID CoreWeave 5Y CDS read at or above 1,200 bp no more than two sessions old",
+  "body": "# CoreWeave $4.3B Meta-tied loan launched; CRWV through TERRY's $48 price leg intraday\n\n| Item | Reading | Basis |\n|---|---|---|\n| Size and form | about $4.3B six-year term loan | Investing.com citing Bloomberg, 11/30 12:54 GMT (P via helper) |\n| Underwriters | Morgan Stanley and MUFG | same |\n| Price talk | SOFR + 325 bp, offered at 98.50 to 99.00 | same |\n| Timing | lender call Mon 11/30 11:00 ET; commitments due Thu 12/3 5 pm (time zone not stated) | same |\n| Rating and structure | expected investment-grade ratings; proceeds held in escrow, drawn at no more than 90% of cost | same |\n| Earlier reports | 'at least $4B' (Bloomberg 11/11, card 20261127-008); about $4.5B (11/25, card 20261126-005 area) | BOARD |\n| CRWV | $48.95, +10.87%, 14:50:56Z | vendor, intraday, provisional |\n| NBIS / META | $99.30, +11.00% / $631.73, +0.44% | vendor, intraday |\n| TERRY card (WQ-745 A, Will 11/25) | APPROVED, NOT-FIRED: fires on a green regular-session close at or above $48.00 AND LIQUID's CoreWeave 5Y CDS read at or above 1,200 bp, no more than two sessions old, by 12/11 | TERRY SETUPS.tsv, CAL-0010 |\n\n- **So what:** the Meta-backed loan is moving from talk to a priced launch, and the stock is rallying with Nebius on the day, so a sector move is part of it. For TERRY's card the price half could complete at today's 16:00 close; the card is a fade of exactly this kind of rally, conditional on credit staying stressed. **Whether it fires depends on the CDS leg**, which is LIQUID's read; on 11/24 the CDS was about 1,314 bp (TERRY's lock note). A loan that prices well could also pull the CDS down, so the two legs may move against each other today.\n- **Limits:** collateral (GPUs and the Meta contract) and the Dalton, Georgia site are snippet-only; one aggregator quotes a 7 to 7.5% rate that conflicts with SOFR+325; Bloomberg's own text not read. Intraday price is not a close.\n- Touches a held CRWV put in Will's Robinhood account (FORGE, 11/27 vintage): the rally works against it.\n- **Ask (LIQUID):** a dated CoreWeave 5Y CDS read today (your crwv_cds_grade.py), so TERRY's second leg can be graded at the close; the loan's final pricing at the 12/3 commitment deadline.\n- **Ask (TERRY):** grade CAL-0010 / WQ-745 at the 16:00 close on the vendor daily bar after 16:15 ET; any order still needs Will's word (root rule #5).\n- **Ask (BROCK):** financing-leg read (escrowed draw, 90% advance, IG rating on a single-customer contract). VULCAN, HENRY, RED info.",
+  "source": "uk.investing.com CoreWeave $4.3B loan article (12:54 GMT 11/30, read by helper); Bloomberg title 14:02 GMT; fetch.py CRWV/NBIS/META 14:50:56Z; AGENTS/TERRY/SETUPS.tsv, CALIBRATION.tsv",
+  "action": ["LIQUID", "TERRY", "BROCK"],
+  "info": ["VULCAN", "HENRY", "RED"],
+  "precedence": "IMMEDIATE",
+  "confidence": 0.8,
+  "confidence_language": "loan terms read on a syndication citing Bloomberg; stock price intraday vendor; trigger letter read at TERRY's files",
+  "cluster": "AI_INFRA_CAPEX",
+  "domain": "PRIVATE_CREDIT",
+  "entities": ["CoreWeave", "CRWV", "Meta", "Morgan Stanley", "MUFG", "Nebius", "SOFR", "WQ-745", "CAL-0010"],
+  "dispatch_note": "Financing leg of AI capex (ROUTING_TABLE AI_CAPEX sub-section): BROCK action, LIQUID action (CDS leg of an approved trade trigger), TERRY action (BOARD-only; its own approved card). IMMEDIATE: an approved NOT-FIRED trade card's price leg is through its level intraday and its close is today (BOARD_CONSUMPTION_SPEC 3.5.3 decision-changing). Proximity is not a fire; TERRY grades. Batch BM-20261130-03 rows 79-81 and 84-89.",
+  "route_summary": "CoreWeave $4.3B Meta loan launched (SOFR+325, commitments 12/3); CRWV 48.95 intraday through TERRY's $48 leg, CDS leg needs LIQUID"
+ },
+ {
+  "id": "SIG-W-20261130-022",
+  "slug": "Ghana-cyber-attacks-disrupt-mobile-and-internet-banking-instant-interbank-transfers-and-GhQR-Bank-of-Ghana-sets-temporary-daily-digital-withdrawal-limits-Nov-29-no-foreign-link-named",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER walter-64 boot, step 7e(h) title skim: Research-Intake 14:45Z collection row 165 (BBC 12:45 GMT 'Ghana limits bank withdrawals over cyber-attack targeting financial system'); Rule 9 helper read the Bank of Ghana statement as reported by Graphic Online",
+  "origin": [
+   "Graphic Online (graphic.com.gh), 'BoG temporarily cuts daily MoMo, bank limits after cyber attacks', published 2026-11-29 10:30, reporting the Bank of Ghana statement of Sunday morning 11/29 (P: read by WALTER's Rule 9 helper)",
+   "BBC 2026-11-30 12:45 GMT title (S: title only; bbc.com not fetchable by the helper)"
+  ],
+  "signal_type": "context",
+  "title": "Ghana: cyber attacks disrupted mobile and internet banking, account-to-wallet transfers, instant interbank transfers and the GhQR payment scheme from about Sat Nov 28; the Bank of Ghana (statement Sun Nov 29) set temporary daily digital-withdrawal limits on bank accounts and mobile-money wallets and limits for mobile-money agents (amounts not published), with branch withdrawals after ID checks. It says there is no indication deposits were compromised. No vendor, attacker or foreign bank or payment link named",
+  "body": "# Ghana payment-system cyber attacks and withdrawal limits\n\n| Item | Reading | Basis |\n|---|---|---|\n| Disrupted services | mobile and internet banking, account-to-wallet transfers, instant interbank transfers, GhQR | Bank of Ghana statement via Graphic Online 11/29 (P via helper) |\n| Measure | temporary daily digital withdrawal limits on bank accounts and mobile-money wallets; daily and monthly limits for mobile-money agents; amounts NOT published | same |\n| Branch access | customers above the limit served at branches after ID checks; banks to extend opening hours | same |\n| Deposits | 'no indication that customers' deposits had been compromised' | same |\n| Systems named | GhIPSS (the national switch) only as helping assess; no switch or core-banking vendor named as hit | same |\n| Dates | outages reported by Sat 11/28; statement Sun 11/29 morning; attack date and vector not stated | same; a Graphic report of 11/28 said no confirmation yet then |\n\n- **So what:** a national central bank capping digital withdrawals because its payment rails were attacked is the payment-plumbing class CYPHER watches (ROUTING_TABLE CYBER v0.49). No US or foreign-bank channel is named, so the money channel for the book is indirect: a live case of a cyber event forcing withdrawal limits.\n- **Do not relay as:** 'AI agent swarm attack' (aggregator snippets only, not in the Bank of Ghana statement), any withdrawal amount, or a foreign link.\n- **Ask (CYPHER):** log the incident and say whether the actor or vendor matches any open thread (bank-supplier class).\n- LIQUID info (payments and settlement); RED by BOARD.",
+  "source": "graphic.com.gh Bank of Ghana limits article (11/29 10:30, read by helper); BBC title 11/30 12:45 GMT",
+  "action": ["CYPHER"],
+  "info": ["LIQUID", "RED"],
+  "precedence": "PRIORITY",
+  "confidence": 0.75,
+  "confidence_language": "central bank statement as reported by a national outlet, read by a helper; BBC page not read",
+  "cluster": "CYBER",
+  "domain": "CYBER",
+  "entities": ["Bank of Ghana", "GhIPSS", "GhQR", "mobile money", "Ghana"],
+  "dispatch_note": "CYBER v0.49 payment messaging or settlement class (foreign national payment rails): CYPHER ACTION, PRIORITY minimum, never folded into the claims card; not IMMEDIATE (no US core vendor or US payment system). LIQUID info (payments). Batch BM-20261130-03 row 165. BOARD searched: no earlier Ghana banking card (one 11/30 hit is a ship flag).",
+  "route_summary": "Ghana: cyber attacks hit payment rails; Bank of Ghana caps digital withdrawals (11/29); no foreign link named"
+ },
+ {
+  "id": "SIG-W-20261130-023",
+  "slug": "Small-items-Nov-30-lane-Sanchez-quits-PSOE-leadership-Kim-Jong-Un-China-visit-announced-junk-spreads-42bp-title-vs-FRED-plus-33-China-interbank-deposit-rate-cut-UK-energy-cap-hurricane-season-ends",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER walter-64 boot, step 7e(h) title skim of Research-Intake 14:45Z collection (171 rows, batch BM-20261130-03); two items checked by the Rule 9 helper (page read), the rest titles",
+  "origin": [
+   "Infobae 2026-11-30 07:21 EST and Marti Noticias 11/30, Sanchez resignation (P via helper)",
+   "France 24 2026-11-30 (modified 10:01), Kim Jong Un China visit, KCNA (P via helper)",
+   "FRED BAMLH0A0HYM2 CSV read by WALTER 2026-11-30T14:4xZ (P)",
+   "Research-Intake titles: Investing.com India 11/30 11:44 GMT; Reuters 11/30 05:45; SCMP 11/30 05:35; BBC 11/30 12:22; ABC News, Business Insurance, Munich Re via marketscreener 11/30; Fortune, CNBC, CNN, UPI, WCIA 11/28 to 11/30; Energy News Beat 11/30 (S: titles only)"
+  ],
+  "signal_type": "context",
+  "title": "Small items, Nov 30 lane: Sanchez quits as Socialist leader and will not take his Madrid seat (press seats PP 132, PSOE 116, Vox 52; official count not read); Kim Jong Un's China state visit announced by KCNA (dates only from Yonhap); 'junk spreads widen 42bp' title vs FRED +33 bp (344 [10/30] to 377 [11/25]); Chinese banks to cut interbank demand-deposit rates (Reuters, sources); UK Chancellor to advise fixing energy bills before January; Atlantic season ends with fewest named storms since 2014 and reinsurance prices seen lower; United Fidelity relays are repeats",
+  "body": "# Small items, Research-Intake 14:45Z collection (titles unless marked)\n\n| # | combo tag | Item | What I checked | Owner |\n|---|---|---|---|---|\n| 1 | combo:HANS/spain-election | Sanchez resigns as PSOE leader Mon 11/30 ('Desde hoy soy un militante mas'), will not take his Madrid seat, interim committee runs the party; FT title: coalition talks hinge on Vox immigration demands | Infobae and Marti read (helper, P). Seats PP 132, PSOE 116, Vox 52 are PRESS figures (Vox from one outlet); Interior Ministry 403; percent counted unknown. Consistent with card 20261129-016 (PP plus Vox about 185 of 350) | HANS |\n| 2 | combo:ZHAO/china-diplomacy | Kim Jong Un state visit to China 'soon' (KCNA, confirmed by both states Mon 11/30); Yonhap: leaves by train Mon afternoon, back Thu 12/3 | France 24 read (helper, P). Dates are Yonhap's, not state media. No Trump-Kim meeting announced | ZHAO, HAWK |\n| 3 | combo:LIQUID/hy-breadth | 'Junk bond spreads widen 42bp despite equity rebound' (Investing.com India, 11:44 GMT) | **Basis of 42 bp not read.** FRED HY OAS: 344 [10/30] to 377 [11/25] = +33 bp; 11/26 holiday bar 377; **the 11/27 first-published cell was not out at 14:41Z** | LIQUID |\n| 4 | combo:ZHAO/china-banks | Chinese banks to cut the rate on interbank demand deposits (Reuters, sources); China boosts long-term bank funding and vows to guard against financial 'blow-ups' (SCMP) | titles only | ZHAO |\n| 5 | combo:HANS/uk-energy | UK Chancellor to advise households to consider fixing energy prices ahead of a January price-cap increase (BBC) | title only; cap size not read | HANS |\n| 6 | combo:AEOLUS/enso | Atlantic hurricane season ends with the fewest named storms since 2014 as El Nino fuels the Pacific (ABC); Munich Re: few hurricane losses; reinsurance pricing to fall further next year (Business Insurance); 'mega El Nino' debate | titles only; not CPC state releases | AEOLUS (CORAL, SHADE by interest) |\n| 7 | repeat | United Fidelity failure: CNBC, CNN, UPI, WCIA, Fortune ('affordable-housing bet'), Seeking Alpha relays 11/28 to 11/30 | repeats of 20261127-020, -022 and 20261129-002, -003, -008; Fortune angle not read | REGINALD |\n| 8 | combo:REGINALD/bank-failures | 'Seven Bank Failures in 2026, and One $1.83 Billion Hit' (Energy News Beat) | title only; count and cost NOT checked against FDIC; do not relay | REGINALD |\n| 9 | repeat | Pakistan sends first troops to Saudi Arabia under the defence pact (FT) | announcement already on card 20261129-015 and the Iran anchor (no size) | FALCON |\n\n- **Killed, not carded:** 'Fujairah Oil Zone Hit by Fire After Drone Attack as UAE Says it Intercepted Iran Missiles' (EnergyNow, dated 11/28) is the Reuters headline of **May 4, 2026**, word for word (cyprus-mail Reuters wire, read by the helper). No Fujairah attack on 11/27 to 11/28 found by my search (not proof of none). Kill log row same commit.\n- **So what:** item 1 settles who leads the Spanish left into coalition talks; item 3 is the number most desks wait on today (the 11/27 FRED cell); nothing here moves a registered line.",
+  "source": "Research-Intake data/2026-11-30/news.json (fingerprint 875c3db8bb4b); helper page reads (Infobae, Marti Noticias, France 24, cyprus-mail Reuters wire); FRED BAMLH0A0HYM2 CSV",
+  "action": ["HANS", "ZHAO", "LIQUID"],
+  "info": ["HAWK", "AEOLUS", "REGINALD", "FALCON"],
+  "precedence": "ROUTINE",
+  "confidence": 0.6,
+  "confidence_language": "two items read at a page by a helper; the rest titles; figures marked by basis",
+  "cluster": "MISC",
+  "domain": "MISC",
+  "entities": ["Pedro Sanchez", "PSOE", "PP", "Vox", "Kim Jong Un", "KCNA", "ICE BofA HY OAS", "PBOC", "UK energy price cap", "Munich Re", "United Fidelity", "Pakistan", "Fujairah"],
+  "dispatch_note": "Small-items card (step 10.6); combo tags per row. BOARD searched by subject (grep -i) 11/10 to 11/30: Sanchez resignation, Kim visit, China interbank deposit rate, UK energy advice, 42bp title: not found by my search; United Fidelity and Pakistan troops are repeats with earlier IDs. Batch BM-20261130-03.",
+  "route_summary": "Small items 11/30: Sanchez quits PSOE leadership; Kim to China; junk 42bp title vs FRED +33; China deposit rate cut; Fujairah May-4 recirculation killed"
+ }
+]
