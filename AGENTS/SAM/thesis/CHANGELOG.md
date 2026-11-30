@@ -8,6 +8,10 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-11-29 (20:58 ET) — TIMELINE only (v1.7 unchanged)
+
+New block 11/30 JST: Ueda's Nagoya text. Old view: December hike about 70% (unscored). New view: about 85%, PROVISIONAL on the text (H1 low edge under the committed pre-read), pending the press conference. No thesis, threshold, probability system or prediction change. → `../research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md`.
+
 ## 2026-11-29 — TIMELINE only (v1.7 unchanged)
 
 New block 11/19 → 11/27 (catch-up session). Old view: SoftBank on its 25% line at Arm $146.41 (11/25), December 71%. New view: own-basis leverage back to about 23.1–23.6% at Arm $171.55 (11/27), credit wider (USD 5Y CDS 516–535bp, REPORTED), S&P reported above 30% vs a 35% trigger; December 76%; yen flat at 159.5. No thesis, threshold, probability or prediction change. → `../research/outputs/2026-11-29_catchup/CATCHUP_READ.md`.

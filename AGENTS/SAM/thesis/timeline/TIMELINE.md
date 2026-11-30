@@ -1,5 +1,11 @@
 # SAM TIMELINE
 
+## 2026-11-30 (JST) — Ueda in Nagoya points at the next meeting, in the weakest form that counts; the yen does not move
+
+Governor Ueda's prepared text (BOJ primary, 10:05 JST 11/30) said the Bank will "continue to raise the policy interest rate", that underlying inflation is "generally consistent" with 2%, that the risk to watch is now inflation running above 2% ("this shift in the phase of monetary policy"), that financial conditions stayed accommodative after the recent stock and FX moves, and that it will decide "at each MPM, including the next meeting". The 10/30 hold reason ("look a little longer") is gone. Unlike the 12/1/2025 Nagoya text, it named no date and did not say "raising". USD/JPY dipped 8 pips at release and retraced to 159.50.
+
+**Forward branch:** the press conference the same afternoon governs SAM's band (provisional H1, December about 85%, unscored); MOF's monthly total about 19:00 JST; then the Tankan 12/14 and the decision 12/18. **Thesis consequence:** none. v1.7 retired-to-LOW, no successor, book FLAT. [Speech grade](../../research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md) · STATUS for levels.
+
 ## 2026-11-19 → 11-27 — AI credit hits SoftBank's swaps, not the yen; December back to 76%; next fork Ueda in Nagoya 11/30
 
 The AI-credit selloff (VIX above 30 on 11/20 and 11/25) reached Japan through SoftBank, not through the yen. SoftBank's shares fell 14.8% on 11/25 and its dollar default swaps rose to 516–535bp on 11/26, the widest since October 2022 (REPORTED); S&P is reported to put its leverage above 30% against a 35% downgrade trigger. Arm then rebounded to $171.55 by the 11/27 half day, which on this desk's arithmetic takes SoftBank's own-basis leverage back to about 23.1–23.6%, under the 25% line it touched on 11/25. No SoftBank filing appeared. USD/JPY did not move: completed sessions 159.2–159.5, ranges under one yen, the risk-cross AUD/JPY carrying the selloff instead. No haven bid and no unwind signature, again.
