@@ -20,6 +20,8 @@ word_count: 422
 dispatch_note: "Will's drop; routed to TERRY under the always-look-for-the-trade rule. Methodology, not a market event: ROUTINE."
 event_window: "closed"
 ---
+> ⚠️ **CORRECTED by SIG-W-20261130-008:** 'VIX 26.80 at the last published close (FRED VIXCLS, 11/26)' is wrong on basis: 11/26 was Thanksgiving, a NON-SESSION bar. Last session closes 28.29 [11/25, FRED] and 23.81 [11/27 half day, vendor, provisional]. The conclusion holds: VIX above 20, so the buy-below-20 rule would not be buying.
+
 # Crash-hedge backtest (one YouTube creator, own data, not reproduced): 0.5% a month in 2-month SPX puts 30% out of the money, sold at 50x, returned 11.0% a year vs 10.4% for the S&P 2002-2026 and cut the worst drawdown from 48% to 26%. Buying only when VIX is BELOW 20 did better (12.3%, 24%), the reverse of the usual 'buy when fear is high' idea; buying only above 20 did worse (9.7%, 34%). The extra return was fragile; the protection held up
 
 # Tail-hedge backtest, the creator's figures
