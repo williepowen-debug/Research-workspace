@@ -26,3 +26,9 @@
 
 ## GIT STATE
 S73 commits path-scoped under `AGENTS/RED/` plus the PROME memo and TERRY packet (carve-out ①). Not pushed (brief). CREED's dirty paths present, not RED's.
+
+## S74 ADDENDUM — 2026-11-30 17:5x ET (from `date`; desktop, Claude Code Opus 5.5; PROME prome-62 evening wake, session red-2026-11-30-51110cc6; Addendum Closeout; no pull, no push)
+- **Done:** four fleet conclusions challenged → `PROME/inbox/2026-11-30_from-RED_monday-four-comfortable-conclusions.md` (ML-RED-345). CHG-RED-058 opened (TERRY, CRWV void keys on ANY pricing; re-review 12/04). KB-RED-120 (HY OAS vs effective yield, 11/25→11/27). Packets: LIQUID, TERRY, REGINALD, HENRY. Flood wordings settled in the S73 report line 96. KB-RED-109 SoftBank wording fixed; NEXUS brief vS74. STATUS S70–S72 headers folded verbatim (crc in fold). board_log rotated 1 row. Inbox 2 → 0.
+- **New owed item (RED's own apparatus):** the decoupling test (ML-RED-339, BB OAS >228 on an S&P up day) is OAS-keyed, so Treasury moves contaminate it both ways; consider an effective-yield companion read. No re-spec tonight (bounded session); an amendment must be drafted before data and needs PROME/Will per canon.
+- **Next, dated:** Tue 12/01 08:00 SOFR 11/30 · ~10:20 FRED HY 11/30 cell + EY vs 8.42 · 10:00 ISM/JOLTS · Wed 12/02 REGINALD T2 · Thu 12/03 17:00 CRWV loan + first countable SRF date · Fri 12/04 08:00 SOFR 12/03, 08:30 payrolls → discretionary re-derivation; CHG-057 and CHG-058 re-review 12/04.
+- **Still carried from S72/S73:** CHG-044/054/027 close-vs-carry (due 11/30, not worked: out of brief) · FT-11 11/19→11/27 · MEMORY.md at 75.2% of budget: rotate at the next full closeout · ledger staleness WATCHLINES/OUTCOME_SPEC/VX headers · ML-RED-336 scanner · CRL-29 by 1/20/2027.
