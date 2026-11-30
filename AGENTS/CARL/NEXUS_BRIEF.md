@@ -4,7 +4,7 @@
 **Domain:** U.S. consumer financial stress and household transmission; ISHM owns manufacturing/freight, REGINALD bank credit.
 **Thesis version:** v2.6.7
 **Recent thesis pivot:** 11/25 v2.6.7: V5 Gas Squeeze 4→3 on its registered AAA rule (below $4.00 every observed day 11/10–11/25), 53→52/70. 11/06: masking framework's intermediate falsifier CRL-21 MISSED: Ally FY2025 −38.0 bp vs FY2023 at the same age, FY2026 −5.0 bp; outer falsifier CRL-20 at 1%. Mechanism not killed: FY2026 early delinquency is above FY2023, one nine-month reading. Aggregate buffer drawdown (saving 3.8%) stands.
-**As of:** 2026-11-29 01:35 ET | STATUS commit: `140d6f1f80`
+**As of:** 2026-11-29 23:02 ET | STATUS commit: `1c2e3e2ad7`
 **Position:** No capital authority. Seven paper rows CLOSED 10/28 at the 10/27 opening-print fallback (+$313.57 paper); scoring gates shut, no performance claim.
 
 ## CROSS-DOMAIN
@@ -52,7 +52,7 @@
 - 11/06 catch-up: October payrolls firm, V16 1 of 2 toward 3, a hiring read, not a layoffs read. V2 September 0/4 deep, 0/3 broad, verified at SEC. SLOOS: banks more likely to approve prime card applicants, less likely subprime, small banks driving it (text only). Q3 platforms and Dave show no break among gig and small-dollar users; driver supply not read.
 - 11/06 close (Michigan superseded by the 11/20 final, below): G.19 September revolving +14.5% after −4.4%, mostly rebound, no delinquency read; Q3 nonrevolving pickup is credit unions, finance companies and auto. Manheim 206.8, YoY mostly a low base.
 - Concentrated strain persists; broad collapse is still not established. October Conference Board rebounded across the present-situation and expectations indexes. Its six-month average rises only for under-35 and $100K+ households, and write-ins on prices, groceries and diesel rose. These are attitudes, not outlays.
-- Fuel: EIA regular $4.153 and diesel $6.292 both fell at 11/02, diesel after three rises; distillate stocks 99.3M bbl w/e 10/30, cover 23.8 days, the lowest late-October since 1991 (freight-cost context; no household pass-through coefficient).
+- Fuel (refreshed 11/29 night): EIA weekly regular $3.642 and on-highway diesel $5.695 w/e 11/23 (FRED GASREGW, GASDESW; $4.153 and $6.292 at 11/02); AAA regular $3.517 and diesel $5.657 at 22:53 ET 11/29. Diesel down about 60 cents in four weeks, not normalized. HY OAS 377bp is the 11/25 session (FRED's 11/26 cell is a holiday carry). Distillate stocks 99.3M bbl w/e 10/30, cover 23.8 days, the lowest late-October since 1991 (freight-cost context; no household pass-through coefficient).
 - Corporate credit: 11/05 HY 348bp (318 on 10/27) with CCC−B narrowing to 953bp from 999, reversing the 10/27 split; three sessions, one shock. RED/REGINALD own the thresholds; CARL's L708 found consumer-facing B/CCC names did not lead.
 - Single-name items (True Food Ch.11, JetBlue fuel-driven loss, Carvana unit growth) are context, not breadth evidence.
 - **Q3 HHDC (11/10, KB-610):** card flow into 90+ 6.87% (Q2 6.97, Q3-2025 7.05): CRL-33 MISSED, CRL-30 not fired. Kill rule: RE-SPEC (official) NOT FIRED, 7.10→6.97→6.87 = 23bp vs the 100bp floor; superseded AS-WRITTEN shadow MET (card 90+ share 12.92→12.90, decline 2 of 2). Divergence sent to PROME as a fact; the −2bp share move is inside its 29bp noise and is all denominator growth (card 90+ dollars about +$2.6B). Student 90+ stock 10.92% with 30+ inflow up 7.83→7.95.
