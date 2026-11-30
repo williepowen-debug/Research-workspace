@@ -4,7 +4,7 @@
 
 ## For Will (plain words)
 
-Is the bank failure spreading? Not on Monday's evidence. On the first full trading day after United Fidelity closed, the regional-bank fund (KRE) fell 1.3% while the S&P 500 fund rose 0.5%. That 1.8-point gap is under my 3-point line, and no bank named deposit losses. No second bank failed, and no regulator acted against another bank. Bank preferred shares, my credit-side test, rose 0.2%. That test finishes at Wednesday's close, so the final answer is "not yet decidable" until then. First Citizens' filing shows it took nearly all the loans with no loss-sharing from the government's deposit insurer (the FDIC). Caveat: the prices come from a single vendor (Yahoo). A fall of 2% or more in the preferreds by Wednesday would reverse this read.
+Is the bank failure spreading? Not on Monday's evidence. The regional-bank fund (KRE) fell 1.3% while the S&P 500 fund rose 0.5%. That 1.8-point gap is under my 3-point line, and no bank named deposit losses. No second bank failed, and no regulator acted against another bank. Bank preferred shares, my credit-side test, rose 0.2%. That test finishes at Wednesday's close, so the final answer is "not yet decidable" until then. First Citizens' filing shows it took nearly all the loans with no loss-sharing from the government's deposit insurer (the FDIC). Caveat: the prices come from a single vendor (Yahoo). A fall of 2% or more in the preferreds by Wednesday would reverse this read.
 
 ## 1. Leg 8, the first market test (settled closes, 11/27 half session to Mon 11/30)
 
