@@ -5,7 +5,7 @@
 
 ## For Will (plain words)
 
-The November selloff has calmed in stocks and volatility but not in corporate bonds. The VIX ended Friday at 23.81, while junk-bond spreads were at their 2026 high (377 basis points on 11/25), and no newer reading has been published. Banks show no spread from the failed Indiana bank. No oil has been lost: the Saudi refinery hit on 11/26 is the only confirmed strike. The one new crack is Friday's $23 billion Fed emergency repo loan. The desks read it as month-end plumbing (about 70–75%). **The Monday print that matters most is the 8:00 ET overnight funding rate.** A reading at 4.05% or higher, or heavy use of the Fed window again, would be the first sign of strain beyond prices. Caveat: every bank screen is a 9/30 snapshot.
+The November selloff has calmed in stocks and volatility, not in corporate bonds: VIX 23.81 Friday, junk spreads at their 2026 high (377 basis points, 11/25), nothing newer published. Banks show no spread from the failed Indiana bank. No oil lost; the 11/26 Saudi refinery hit is the only confirmed strike. The new crack is Friday's $23 billion Fed emergency repo loan, read as month-end plumbing (about 70–75%). **Monday's key print is the 8:00 ET overnight funding rate:** 4.05% or higher, or heavy Fed-window use again, would be the first strain beyond prices. Caveat: every bank screen is a 9/30 snapshot.
 
 ## Inbox (`PROME/tools/inbox_census.py NEXUS`)
 
