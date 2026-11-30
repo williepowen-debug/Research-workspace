@@ -19,9 +19,10 @@
 5. **Wed 12/02 10:30 ET WPSR week 11/27:** BRT-31 window-end label; BRT-34 fourth print.
 6. Ras Tanura and Jazan restart; Yanbu daily (BRT-32 letter); El Segundo run-state (not found 11/29).
 7. TANKER-LIVENESS first live check Mon 11/30 at or after 14:00 ET (grades nothing while nothing is armed).
-8. Carried (not position-facing): TSA from 11/13; USO observations; USO short interest; 12 INCIDENTS ACTIVE rows past 60 days and the KINEF 8/30 row; LESSONS_INDEX nudge; DXY basis break. NEXUS_BRIEF 88% of budget: rotate SENDING rows at the next write.
+8. Carried (not position-facing): TSA from 11/13; USO observations; USO short interest; 12 INCIDENTS ACTIVE rows past 60 days and the KINEF 8/30 row; LESSONS_INDEX nudge; DXY basis break. NEXUS_BRIEF 88% of budget: rotate SENDING rows at the next write. STATUS 32,386 B, 99% of budget: rotate the 11/29 night (21:13) block before adding anything.
 
 ## OPEN THREADS / WATCHES
+- 🔴 Ghawar flaring (NASA FIRMS, from 23:13Z 11/28, still about 20× normal at 22:54Z 11/29): re-pull the FIRMS 7-day CSVs Mon 11/30 (box 24.95–25.45N 49.05–49.50E, normal 4–24 MW a pass). Back to baseline = gas system restored; days elevated = lasting damage. Aramco/ministry statement or SABIC force majeure settles it. Note research/2026-11-29_ghawar-flaring/NOTE.md.
 - 🔴 Saudi west-coast route: Houthi claims on Jeddah port and Eastern Province gas plants UNCONFIRMED; Ras Tanura halt REPORTED. Trigger: Aramco/SPA/MoE damage statement, a Saudi Red Sea port notice, Brent−WTI February past $10 (−8.90 tonight), M1−M3 past +5.76.
 - 🟠 OPEC+: no lever before 6 June 2027 or an earlier call; capacity disputes by end of March 2027.
 - 🟠 Diesel: January crack $71.92 (11/29 21:03) vs TERRY's $95 condition.
@@ -34,4 +35,4 @@
 
 ## MAIL STATE
 - Inbox: clear (1 consumed late night: WALTER card 014; 1 board-log row, 1 file moved). Earlier tonight: 13 consumed, 13 rows, 13 moved.
-- Outbox: clear. No packets sent this session.
+- Outbox: clear. Delivered direct: WALTER packet (both Will-pasted X posts plus the FIRMS read, for routing), TERRY packet (Ghawar flaring, my read no card).
