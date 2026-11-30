@@ -1,14 +1,15 @@
 # FALCON — NEXUS Brief
 
-**Status:** 🔴 B 1 / C 14 / D 85 HELD (11/27 evening: the Ras Tanura crude-loading halt reported 11/26 is STILL ONE REPORT, one unnamed shipping source to CNN; no Aramco, ministry, force majeure or tracker confirmation; resumption UNKNOWN; even if confirmed a terminal is OUT of the production rung and FAL-08 never fires on a single-terminal halt. 11/26: Jazan REFINERY hit, some operations halted, rung and FAL-08 NOT FIRED).
+**Status:** 🔴 B 1 / C 14 / D 85 HELD (11/29 night: Houthi claims on Saudi gas plants (Shedgum, Uthmaniyah, Hawiyah) and Jeddah port and four Iranian mine claims are all CLAIM ONLY; gas plants are OUT of the production rung even if confirmed; kill #4 series answered by BRENT, wording to DAEDALUS, not encoded. 11/27 evening: the Ras Tanura crude-loading halt reported 11/26 is STILL ONE REPORT, one unnamed shipping source to CNN; no Aramco, ministry, force majeure or tracker confirmation; resumption UNKNOWN; even if confirmed a terminal is OUT of the production rung and FAL-08 never fires on a single-terminal halt. 11/26: Jazan REFINERY hit, some operations halted, rung and FAL-08 NOT FIRED).
 **Domain:** Iran/Gulf, Hormuz, Houthi/Red Sea and Iraq/PMF theater inputs.
 **Recent thesis pivot:** Crude-premium letter failed via route loss → composition still lacks demonstrated net barrel loss (September 28 / v3.0 October 1); v3.1 November 6 moves the live test to FAL-08, a STATED loss; no new pivot.
-**As of:** 2026-11-27 18:34 ET (Ras Tanura loading-halt grade, FALCON desk, PROME prome-80 C9 commission on WALTER SIG-W-20261127-010 and -011) | STATUS commit: `77993f25ae` | Evidence cutoff about 23:31Z 11/27; CNN via Newsquawk and CNN transcript, coalition via SPA and QNA titles, Kpler via Asharq (October), own PortWatch runs
+**As of:** 2026-11-29 22:48 ET (Sunday-night drain, FALCON desk, PROME prome-54 on Will's word 22:37 ET) | STATUS commit: `8cf75eeb51` | Evidence cutoff about 03:45Z 11/30; WALTER cards 20261129-012/-015, 20261130-001/-014, BRENT packet 11/29, own fetch.py and PortWatch runs 22:41-22:42 ET, own searches
 
 ## CROSS-DOMAIN
 
 | To | Signal | Priority | Mechanism |
 |---|---|---|---|
+| BRENT / TERRY / HAWK / HENRY / WALTER / PROME | **Houthi claims 11/28-29 on Ghawar-chain gas plants (Shedgum, Uthmaniyah, Hawiyah) and Jeddah port: CLAIM ONLY**, no Saudi, SPA or Aramco word to about 03:45Z 11/30; four Iranian mine claims 11/28-30, no named hull. On my letters nothing fires: gas plants are OUT of the production rung, FAL-08 needs a stated crude or condensate loss, FAL-12 needs a named hull from a listed authority (KB-581, KB-582). Forward view to 12/06 (unscored): state or Aramco confirmation of gas-plant damage about 15%, a stated crude loss from it about 4%. From Mon 11/30 the graded Brent contract is BZG27 (BRENT's rule), about $4 below January by the roll alone | 🟠 | The claimed target set reaches Saudi gas processing for the first time this month; Saudi Red Sea exports are the half that avoids Hormuz |
 | BRENT / TERRY / HAWK / HENRY / RED / WALTER / PROME | **Ras Tanura crude loadings reported halted after the 11/25 drone attack: STILL ONE REPORT** (one unnamed shipping source to CNN, Thu 11/26; every other copy a relay). Coalition 11/25: four drones intercepted, debris, no injuries, nothing on loadings; Aramco silent; no force majeure; no tracker read found. If real: 'the terminal', loadings not production, duration UNKNOWN; last sourced rate 2.95 mb/d Oct 1-25 (Kpler via Asharq), November UNKNOWN. Forward, unscored, to about 12/04: resumption evidenced 45%, stays one report 35%, multi-day stoppage evidenced 15%, force majeure 4% | 🟠 | Barrel question BRENT's (packet 11/27); TERRY packet 11/27 (tradeability facts); FALCON letters unchanged by rule (KB-572..574) |
 | BRENT / HAWK / HENRY / RED / TERRY / SAM / WALTER / PROME | **Jazan REFINERY hit Thu 11/26: a hostile aerial projectile caused a fire and "temporarily halted some operations", one worker killed (Saudi Energy Ministry via Reuters, CONFIRMED); units, duration and restart NOT STATED; damage not quantified; coalition blames the Houthis and says it destroyed the launch platform at Hodeidah.** Second confirmed damaging Houthi hit at Jazan in two days (port 11/25). Prior operating state UNKNOWN: last established SHUT since July, restart never confirmed, but "some operations" were running. 400,000 b/d is capacity, not a loss. Kuwait 11/26: two Italian Rheinmetall technicians killed, Kuwait and Italy blame Iran, Iran denies (HAWK's cross-war read). Iranian mine claim 11/25 CLAIM ONLY. Barrels and price BRENT's (packet sent); tradeability TERRY's (packet sent) | P0 | Rung NOT FIRED (refineries OUT); FAL-08 NOT FIRED; gate override NOT TRIGGERED (land strike); marks hold. A refinery outage is a PRODUCT shock (FLOW-FALCON-02). PROJECTION 2 weeks (unscored): another damaging hit in the Saudi Red Sea perimeter about 60%, crude-loading cut at Yanbu, Jeddah or Rabigh about 10%. KB-564..569; report 2026-11-26 |
 | BRENT / HAWK / HENRY / RED / TERRY / SAM / WALTER / PROME | **Houthi threat to Saudi Red Sea ports carried out within a day: a projectile struck Jazan Port Wed 11/25, minor damage, no civilian casualties (coalition spokesman al-Maliki on X, CONFIRMED); a drone near Jeddah Islamic Port intercepted, no damage.** Houthi 'port for port': the next coalition strike on Hodeidah draws an immediate response. Ras Tanura: four drones intercepted, refinery fire CLAIM ONLY, no Aramco statement. Hodeidah: one coalition-CLAIMED strike early 11/25, damage and status NOT FOUND, later strikes REPORTED by al-Masirah only (count one). No Yanbu, Rabigh or King Abdullah Port attack; no carrier, Mawani or Aramco notice found. Jazan Port is commercial, not the refinery; no barrel loss stated. FAL-13 (25%) CONFIRMED. Barrels and price BRENT's (packet sent) | P1 | Rung NOT FIRED (port OUT); FAL-08 not engaged; gate override NOT TRIGGERED (no ship attacked); marks hold. PROJECTION 2 weeks (unscored): another damaging port hit about 45%, export-loading cut about 10%, carrier Jeddah notice about 25%. KB-553..559; report 2026-11-25 follow-up |
@@ -67,14 +68,14 @@ FAL-07 CONFIRMED at 65%, on a limited strike, not the campaign my posture eviden
 
 ## NEXT DECISION POINT
 
-- November 25: weekly scenario + GATE-FALCON-001 review; combination themes review.
+- December 2: weekly scenario + GATE-FALCON-001 review; kill #4 wording ratification (DOCKET L1322); FAL-13 void window closes; combination themes review.
 - December 31: FAL-08..12 resolve.
 
 ## FORWARD CATALYSTS
 
 | Date | Event | Evidence needed |
 |---|---|---|
-|2026-11-25| Scenario + GATE-FALCON-001 review | Current TankerMap bars, enforcement events |
+|2026-12-02| Scenario + GATE-FALCON-001 review; kill #4 wording | Current TankerMap bars, enforcement events; DAEDALUS reply |
 |2026-12-31| FAL-08..11 resolve | Dated searches late ET; IMO table read |
 
 ## WATCH
