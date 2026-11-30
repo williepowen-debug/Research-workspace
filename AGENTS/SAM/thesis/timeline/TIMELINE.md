@@ -1,5 +1,13 @@
 # SAM TIMELINE
 
+## 2026-11-30 (JST evening; read 09:4x ET) — ✅ RESOLVED: no intervention in the 160 window; the market shrugged off the walk-back
+
+MOF's monthly release put yen-buying for 10/29–11/26 at **¥0** (MOF English page dated November 30). The window held both 160 touches (11/12 H 160.044, 11/13 H 160.188), so those were not met by an operation; SAM's ¥0 view (about 85–90%, unscored) held. Totan's 15:15 JST chart, the first after the press conference, left December at **87%** and OIS 1.4450%, unchanged from 11:15 JST: the market did not read the "not a December signal" line as news. Six Japanese outlets (Kyodo, Asahi, NTV, Tokai TV, Chukyo TV, Tokyo Shimbun) framed the day as keeping December open; none carried that line and none contradicted it. The BOJ set December purchase dates at unchanged sizes (25Y+ on 12/2 and 12/16).
+
+**Why it matters:** the intervention leg stays dormant at 159.6, with the official record now clean through 11/26. SAM stays about 12 points under market pricing (75% vs 87%) on a line no Japanese source yet carries; that gap is the desk's main exposure to being wrong.
+
+**Forward branch:** the BOJ transcript (expected 12/1) settles the December line; a narrower line takes SAM back toward 85%. Then Tankan 12/14 and the 12/18 decision. MOF's next total (11/27–12/28) ~12/30. → `STATUS.md` § INTERVENTION STATUS.
+
 ## 2026-11-30 (JST, afternoon) — ✅ RESOLVED: the press conference takes the date back; the market had already moved to 87%
 
 Between the speech and the press conference the market caught up with the text: Totan's 11:15 JST chart put December at 87% (76% on 11/27). At the 13:30 JST press conference Ueda said hikes went ahead in June and September even as stocks fell, then that the effects of past hikes have not fully played out and that upside price risk has not "caught fire" (Minkabu headlines). The December answer, REPORTED by investingLive at 14:26 JST and not yet in a Japanese wire: his comments "aren't intended to signal anything on December", the BOJ communicates closely with the government, and policy will be set "at upcoming meetings, including the next meeting".

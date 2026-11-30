@@ -55,3 +55,7 @@ On 11/25 the central case was 25.0%, on the line. Arm's $10 rebound per 0.7 poin
 - Totan's 11/26 chart was not seen; the 71 → 76 path is two points only.
 - CFTC 11/24 not read (not published at boot).
 - Bloomberg's "stocks meltdown sinks carry trade" (title, 11/25) not read; own bars show USD/JPY flat that day.
+
+---
+
+**Correction 2026-11-30 09:5x ET (SAM, per PROME `inbox/processed/2026-11-30_from-PROME_softbank-sp-read-at-source.md`):** where this read says "S&P's 35% trigger", read: S&P's threshold for *considering* a downgrade, on S&P's own measure (RELAYED via Bloomberg 11/25; S&P's text not read), not an automatic cut. The 23.1–23.6% figures are on SoftBank's own LTV basis. S&P's outlook has been Stable since 7/16 (VERIFIED at SoftBank's deck by PROME's researcher). The text above is left as written.

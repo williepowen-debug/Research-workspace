@@ -1,5 +1,7 @@
 # SAM CALENDAR
 
+**Updated November 30, 2026 09:4x ET (SAM, PROME spawn D:L1277): two Nov-30 rows resolved and removed, one added, in sync with `CATALYSTS.tsv`.** MOF monthly total 10/29–11/26 = **¥0** (MOF `feio/monthly/20261130e.html`). BOJ December purchase dates published (`mpr261130a.pdf`): per-auction sizes unchanged, 25Y+ on 12/2 and 12/16, SAM-33 falsifier un-fired. Added: Dec-1 BOJ press-conference transcript. CFTC 11/24 not published at 09:41 ET (boot-wired weekly; no row).
+
 **KOYOMI Run 25, November 30, 2026 00:1x ET (14:1x JST): synced to `CATALYSTS.tsv` (18 forward rows at sync; 21 after SAM accepted four KOYOMI rows 11/30 00:1x ET). 11/30 2Y auction (BTC 3.478x, per STATUS) resolved and removed; the Ueda Nagoya row now tracks the press conference (speech text already read), still pending. Pending today: press conference, BOJ December purchase dates 17:00 JST, MOF monthly total ~19:00 JST. December dates re-read at MOF, BOJ, ESRI, Stats Bureau and Customs (see RELEASES). Monthly audit fired: proposed additions are in KOYOMI_MEMORY PENDING, not applied. October resolved tables pruned (>7d).**
 
 **Updated November 29, 2026 01:21 ET (SAM catch-up, PROME prome-e3 wave): Nov-27 Tokyo CPI resolved and removed (e-Stat via `cpi_japan.py`: 2.8 / 2.9 / 2.5, 2025 base). December rows added from primaries read 11/29 (MOF `2612e.htm`, alterations page 404; BOJ calendar, which also lists Ueda in Nagoya 11/30 10:05 JST and the Tankan 12/14) on DAEDALUS's 11/25 flag; in sync with `CATALYSTS.tsv`. The Nov30→Jan25 gap is closed.**
@@ -18,8 +20,7 @@
 
 | Date | Event | What to Check | Threshold / Signal | Who Cares |
 |---|---|---|---|---|
-| 🔴 Mon Nov 30 2026 | MOF monthly intervention total (10/29–11/26), date est. | Yen-buying amount | The only official confirmation of any operation around the 11/12 cross | SAM,PROME,BOND,LIQUID |
-| 🟡 Mon Nov 30 2026 | BOJ purchase schedule — December offer dates, 17:00 JST | Dates/sizes vs the quarterly plan (per-auction sizes unchanged in the Oct-30 update, mpr261030c) | SAM-33 check: any fixed-rate or unscheduled purchase, or a size change, is the falsifier class. *(OBSERVED, mpr261030c note 4)* | SAM |
+| 🟠 Tue Dec 1 2026 | BOJ transcript of Ueda's Nagoya press conference 11/30 (expected `kaiken_2026/kk261201a.pdf`) | The December answer as said | 'Not intended to signal December' narrower or misreported ⇒ band H2 → toward H1 (~85%), TERRY correction *(posting date INFERRED)* | SAM,TERRY |
 | 🟡 Thu Dec 3 2026 | JGB 10Y auction | BTC, tail | Descriptive *(OBSERVED, MOF 2612e.htm)* | SAM,LIQUID |
 | 🟡 Thu Dec 3 2026 | MOF weekly portfolio flows, week 11/22-28 | Foreign LT debt net | One-week >¥1.5T selling bar *(Thursday pattern, INFERRED)* | SAM,BOND |
 | 🟠 Tue Dec 8 2026 | JGB 30Y auction | BTC, tail vs frozen bars | Long-end demand floor test (30Y 11/10 and 20Y 11/18 SOFT) *(OBSERVED)* | SAM,BOND,LIQUID |
@@ -30,7 +31,7 @@
 | 🟠 Mon Dec 14 2026 | BOJ Tankan (Dec.), 08:50 JST | Large-manufacturer DI, price and wage expectations | Input to the 12/18 decision *(OBSERVED, BOJ calendar)* | SAM |
 | 🟡 Wed Dec 16 2026 | Japan trade balance, November, 08:50 JST | Balance, crude volume, ME crude share | Volume not value; ME share 79.6% in October *(OBSERVED, Customs)* | SAM,BRENT |
 | 🟠 Thu Dec 17 2026 | JGB 20Y auction (MPM day 1) | BTC, tail vs frozen bars | 20Y 10/20 FIRM, 11/18 SOFT *(OBSERVED)* | SAM,BOND |
-| 🔴 Fri Dec 18 2026 | **BOJ MPM decision (Dec 17-18, no Outlook)**, statement time undecided | Hold 1.25% or hike to 1.5%; votes; guidance | Compare with the latest reviewed Totan chart (Dec 87% on 11/30 11:15 JST; 76% on 11/27). A policy-rate move is not a SAM-33 capping op *(OBSERVED)* | SAM,PROME,HENRY,BOND,LIQUID |
+| 🔴 Fri Dec 18 2026 | **BOJ MPM decision (Dec 17-18, no Outlook)**, statement time undecided | Hold 1.25% or hike to 1.5%; votes; guidance | Compare with the latest reviewed Totan chart (Dec 87% on 11/30 15:15 JST, after the press conference, same as 11:15 JST; 76% on 11/27). A policy-rate move is not a SAM-33 capping op *(OBSERVED)* | SAM,PROME,HENRY,BOND,LIQUID |
 | 🟡 Fri Dec 18 2026 | National CPI, November | Headline / core / core-core, 2025 base | 2025-BASE ONLY. Same day as the decision *(OBSERVED)* | SAM |
 | 🟡 Wed Dec 23 2026 | BOJ MPM minutes, Oct 29-30 meeting, 08:50 JST | October hold discussion | Context after 12/18 *(OBSERVED, BOJ MPM schedule)* | SAM |
 | 🟡 Thu Dec 24 2026 | JGB 2Y auction | BTC, tail | Front end after the decision *(OBSERVED)* | SAM,LIQUID |
