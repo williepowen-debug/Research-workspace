@@ -25,7 +25,7 @@ The former July/August updates, superseded attribution bands and August "trigger
 | Copper I1 | CPER $40.33 October 28 (+2.39% since 10/26); LME 271,450 t/+16.25% vs 233,500 t median; MEDIA Yangshan $188, MIRROR backwardation ~+$191. PRIMARY ICSG 2026 surplus ~104 kt; PRIMARY First Quantum guidance 405–435 kt. Teck loss unknown. | I1=1 under downside-only bands; China demand firm near term, annual balance still surplus. No construction implication from MIDAS. |
 | PGMs I2 | PPLT $13.99/PALL $18.53 October 28, d200 −18.84/−28.24% (Pt T3 after recovering 10/27; Pd T4, lowest close since 2025-06-05). PRIMARY Nornickel Q3 above pace, guidance unchanged. | Actual I2=2, would-be 4 via Pd, shared root with silver; no supply-disruption fire or trade. |
 
-Actual composite **4/4/1/4 = 13/20**, scored from the November 2 close, one shared root (KB-MIDAS-248). This is the ruled November 1 floor taking effect, not new evidence; PALL above −25% makes it 12. It changes no card and no position.
+Actual composite **2/4/1/4 = 11/20** from 2026-11-29 (M1 4 → 2 on Will's WQ-763 B instrument, 11/27 session; KB-MIDAS-300); it was 4/4/1/4 = 13/20 from the November 2 close (KB-MIDAS-248). One shared root; PALL above −25% makes it 10. A lower M1 is not a trade signal; it changes no card and no position (TERRY packet 11/29).
 
 ## Position context and hedge scope
 
