@@ -20,6 +20,29 @@ import boot, finding_check as fc
 import pmi_ism_lead_test as pil
 
 
+def _desk_sandbox(tc, da):
+    """Point doc_audit at a temporary COPY of this desk and return the live path.
+
+    Added 2026-11-30 (owed #44; PROME packet of 11/29 relaying DAEDALUS, DOCKET L1294).
+    The injection tests used to write the defect into the LIVE CLAUDE.md, STATUS.md,
+    VX.tsv, KB.tsv, ML.tsv, the fired log, CHARTER_PROVENANCE.md and doc_audit.py itself,
+    then restore them in `finally`. Measured on 11/30: one suite run rewrote 8 live files.
+    A concurrent reader during the ~40 s run, or a crash before `finally`, saw or kept the
+    defect. Every write now goes through `self.da.HANS`, which is the copy.
+    ROOT stays the real repository: C4 reads git history and the cross-desk paths there,
+    read-only. The copy is byte-identical at setUp, so live-surface tests still grade the
+    live content."""
+    import shutil, tempfile
+    live = da.HANS
+    tmp = Path(tempfile.mkdtemp(prefix="hans_desk_copy_"))
+    tc.addCleanup(shutil.rmtree, tmp, True)
+    copy = tmp / live.name
+    shutil.copytree(live, copy, symlinks=True,
+                    ignore=shutil.ignore_patterns("__pycache__"))
+    da.HANS = copy
+    return live
+
+
 def d(n):
     """ISO date n days ago."""
     return (date.today() - timedelta(days=n)).isoformat()
@@ -297,6 +320,7 @@ class TestDocAudit(unittest.TestCase):
     def setUp(self):
         import importlib, doc_audit
         self.da = importlib.reload(doc_audit)
+        self.live_hans = _desk_sandbox(self, self.da)
 
     def _codes(self, findings):
         return {c for c, _ in findings}
@@ -679,6 +703,7 @@ class TestC4IsHistoryScopedNotLiveState(unittest.TestCase):
     def setUp(self):
         import importlib, doc_audit
         self.da = importlib.reload(doc_audit)
+        self.live_hans = _desk_sandbox(self, self.da)
 
     def test_delivered_then_moved_is_not_dead(self):
         """THE BUG: gone from the pinned path, but history remembers."""
@@ -952,6 +977,7 @@ class TestDocAuditC9C12C13(unittest.TestCase):
     def setUp(self):
         import importlib, doc_audit
         self.da = importlib.reload(doc_audit)
+        self.live_hans = _desk_sandbox(self, self.da)
 
     def _codes(self, findings):
         return {c for c, _ in findings}
@@ -1234,6 +1260,7 @@ class TestC9v2AndC12Frozen(unittest.TestCase):
     def setUp(self):
         import importlib, doc_audit
         self.da = importlib.reload(doc_audit)
+        self.live_hans = _desk_sandbox(self, self.da)
 
     def _run(self, line):
         real = self.da.HANS / "STATUS.md"
@@ -1337,6 +1364,7 @@ class TestCATOSecondPass(unittest.TestCase):
         import importlib, fetch_eu, doc_audit
         self.fe = importlib.reload(fetch_eu)
         self.da = importlib.reload(doc_audit)
+        self.live_hans = _desk_sandbox(self, self.da)
         self.fe._agsi_key = lambda: "k"
 
     class _R:
@@ -1414,7 +1442,7 @@ class TestCATOSecondPass(unittest.TestCase):
         import importlib
         def n(extra):
             real.write_text(orig + extra)
-            importlib.reload(self.da)
+            importlib.reload(self.da); self.da.HANS = real.parent   # reload resets HANS to live
             return sum(1 for c, _ in self.da.audit() if c == "C9-STATUS-SUPERSEDED")
         base = n("")
         self.assertEqual(n("\n| France OAT | (level) | >4.50 level leg |\n"), base,   # 2026-09-25: was 4.47, retired by the T-10 fire — data-coupled fixture
@@ -1431,6 +1459,7 @@ class TestCATOSecondPass(unittest.TestCase):
             row = [l for l in orig.split("\n") if l.startswith("ML-HANS-089\t")][0]
             m.write_text(orig.rstrip("\n") + "\n" + row + "\n")
             import importlib; importlib.reload(self.da)
+            self.da.HANS = m.parent.parent   # reload resets HANS to live; audit the copy
             self.assertIn("C12-ID-DUPLICATE", {c for c, _ in self.da.audit()})
         finally:
             m.write_text(orig)
@@ -1463,21 +1492,39 @@ class TestCATOSecondPass(unittest.TestCase):
     def test_C0_census_detects_a_DELETED_check(self):
         """The exact 2026-09-19 incident: a refactor removed C14's block and doc_audit
         still printed '0 findings'. Deleting a check must now be LOUD."""
-        import importlib, re as _re
-        src_path = Path(__file__).resolve().parent / "doc_audit.py"
-        orig = src_path.read_text()
-        try:
-            gutted = _re.sub(r"^\s*#\s*----\s*C14[: ].*$", "    # (block removed)",
-                             orig, count=1, flags=_re.M)
-            self.assertNotEqual(gutted, orig, "anchor moved — update the test, not the census")
-            src_path.write_text(gutted)
-            da2 = importlib.reload(__import__("doc_audit"))
-            codes = {c for c, _ in da2.audit()}
-            self.assertIn("C0-CHECK-MISSING", codes,
-                          "a deleted check did not make the audit fail")
-        finally:
-            src_path.write_text(orig)
-            importlib.reload(__import__("doc_audit"))
+        # 2026-11-30 (owed #44): the gutted source is written into the desk COPY and
+        # loaded under its own module name; the live doc_audit.py is only ever READ.
+        # Its HANS derives from __file__, so it audits the copy; ROOT is set back to
+        # the real repository for the git-history checks.
+        import importlib.util, re as _re
+        live_src = self.live_hans / "scripts" / "doc_audit.py"
+        orig = live_src.read_text()
+        gutted = _re.sub(r"^\s*#\s*----\s*C14[: ].*$", "    # (block removed)",
+                         orig, count=1, flags=_re.M)
+        self.assertNotEqual(gutted, orig, "anchor moved — update the test, not the census")
+        copy_src = self.da.HANS / "scripts" / "doc_audit.py"
+        self.assertNotEqual(copy_src.resolve(), live_src.resolve())
+        copy_src.write_text(gutted)
+        spec = importlib.util.spec_from_file_location("doc_audit_gutted_copy", copy_src)
+        da2 = importlib.util.module_from_spec(spec); spec.loader.exec_module(da2)
+        self.assertEqual(da2.HANS, self.da.HANS, "the gutted copy must audit the desk copy")
+        da2.ROOT = self.da.ROOT
+        codes = {c for c, _ in da2.audit()}
+        self.assertIn("C0-CHECK-MISSING", codes,
+                      "a deleted check did not make the audit fail")
+        self.assertEqual(live_src.read_text(), orig, "the live doc_audit.py was modified")
+
+    def test_injections_land_in_the_copy_never_the_live_desk(self):
+        """owed #44 guard: the sandbox starts byte-identical to the live desk, and a write
+        through self.da.HANS changes the copy and leaves the live file untouched."""
+        self.assertNotEqual(self.da.HANS.resolve(), self.live_hans.resolve())
+        for rel in ("CLAUDE.md", "STATUS.md", "workbook/VX.tsv", "scripts/doc_audit.py"):
+            self.assertEqual((self.da.HANS / rel).read_bytes(),
+                             (self.live_hans / rel).read_bytes(), rel)
+        live = self.live_hans / "STATUS.md"
+        before = (live.stat().st_mtime_ns, live.read_bytes())
+        (self.da.HANS / "STATUS.md").write_text("injected\n")
+        self.assertEqual((live.stat().st_mtime_ns, live.read_bytes()), before)
 
     def test_C0_census_covers_every_check_the_charter_claims(self):
         """The charter advertises a check count; the census must agree with it, or one of

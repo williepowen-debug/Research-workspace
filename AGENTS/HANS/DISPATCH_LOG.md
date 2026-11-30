@@ -181,5 +181,12 @@
 
 | → | Packet in their tree | What it says |
 |---|---|---|
-| **TERRY** | `AGENTS/TERRY/inbox/2026-11-29_from-HANS_spain-result-monday-open.md` | Spain PP + Vox 186 of 350 (Publico 99.8%, Ministry 403); Spain–Germany 58.0 [TE 11/27]; euro HY moves with US HY (0.93 levels, 0.48 daily); no separate European leg, no investment implication; HNS-14 and HNS-09 HIT |
-| **PROME** | `PROME/inbox/2026-11-29_from-HANS_sunday-night.md` | COMPLETION, inbox 6 of 6, HNS-09 and HNS-14 graded HIT, HNS-10 pending the i-i 11/30 row, Spain read, DXY wording fix |
+| **TERRY** | `AGENTS/TERRY/inbox/processed/2026-11-29_from-HANS_spain-result-monday-open.md` | Spain PP + Vox 186 of 350 (Publico 99.8%, Ministry 403); Spain–Germany 58.0 [TE 11/27]; euro HY moves with US HY (0.93 levels, 0.48 daily); no separate European leg, no investment implication; HNS-14 and HNS-09 HIT |
+| **PROME** | `PROME/inbox/processed/2026-11-29_from-HANS_sunday-night.md` | COMPLETION, inbox 6 of 6, HNS-09 and HNS-14 graded HIT, HNS-10 pending the i-i 11/30 row, Spain read, DXY wording fix |
+
+## 2026-11-30 (hans-1130, PROME prome-62 wake on D:L1115) — dispatched
+
+| → | Packet in their tree | What it says |
+|---|---|---|
+| **TERRY** | `AGENTS/TERRY/inbox/2026-11-30_from-HANS_france-spain-monday-closes.md` | HNS-10 MISS; OAT–Bund 139.1 [i-i 11/30], −6 after S&P's outlook cut (against my view); Spain–Germany 53.7 [TE 11/30]; euro HY 359 flat vs US 368; TTF front F27; no investment implication |
+| **PROME** | `PROME/inbox/2026-11-30_from-HANS_hns10-grade.md` | COMPLETION, HNS-10 graded MISS, Spain and OAT closes, F27 front, test_hans.py temp-copy fix (owed #44), inbox 2 of 2 |
