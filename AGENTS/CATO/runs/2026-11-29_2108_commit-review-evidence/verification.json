@@ -1,0 +1,28 @@
+{
+  "retrieved_utc_date": "2026-11-30",
+  "review_snapshot": "ad86bdb2e984ad89a4668f9c949dcbbdc54ff33d",
+  "fdic_url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20260930%20AND%20CERT%3A%284063%20OR%2018734%29&fields=CERT%2CNAME%2CREPDTE%2CASSET%2CNCLNLS%2CORE%2CRBCT1%2CLNATRES&format=json",
+  "fdic_payload_sha256": "03a94147bbc9fa8dd325c46299b59d9b97d999ffada1bdf74cfb0ecc03edeefd",
+  "sec_url": "https://www.sec.gov/Archives/edgar/data/1745916/000110465926121982/R7.htm",
+  "sec_read_command": "python3 -B AGENTS/DEWEY/scripts/edgar_doc.py doc --cik 1745916 --accession 0001104659-26-121982 --doc R7.htm",
+  "sec_full_reader_output_sha256": "d20c1c64740814f1e9a7d17edacbc8318a7ef88a7fd22eb0b50be6ba8aa5b5b2",
+  "sec_excerpt_scope": "Statement before first X definitions block. Full reader output 63,273 bytes was read; definitions omitted from this preserved excerpt.",
+  "fdic_september_recalculation": {
+    "union": 43,
+    "below_adequate": 5,
+    "texas_form": 5,
+    "all_members_match_saved": true,
+    "below_adequate_ex_ufb_assets_billions": 0.208861,
+    "texas_ex_ufb_assets_billions": 46.724448
+  },
+  "test_results": {
+    "homer_selftest": "12 malformed inputs plus 16 behavior checks passed",
+    "walter_dispatch_and_stale": "19 tests passed; temporary repositories, no production writes"
+  },
+  "limitations": [
+    "No independent re-download of the full historical bank population. September membership was recomputed from the saved FDIC payloads.",
+    "No bank-failure probability or trade inference.",
+    "HOMER arithmetic parsed correctly; finding concerns classification and explanatory wording.",
+    "WALTER tests do not re-accept scan/mark concurrency or the collector."
+  ]
+}
