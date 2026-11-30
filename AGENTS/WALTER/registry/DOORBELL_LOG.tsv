@@ -813,3 +813,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-11-30	HANS	SIG-W-20261130-023	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 14:4xZ (only prome-62); UNKNOWN, not DARK
 2026-11-30	ZHAO	SIG-W-20261130-023	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 14:4xZ (only prome-62); UNKNOWN, not DARK
 2026-11-30	LIQUID	SIG-W-20261130-023	NONE	L1-UNKNOWN	NO	NA	NA	NA		woken by PROME prome-62 (LIQUID STATUS 09:47 ET); not in ListAgents; relayed via PROME SendMessage 14:53Z
+2026-11-30	ZHAO	SIG-W-20261130-024	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 14:4xZ (only prome-62); UNKNOWN, not DARK
