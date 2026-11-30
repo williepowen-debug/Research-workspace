@@ -8,6 +8,10 @@ Tracks all changes to THESIS.md and PREDICTIONS.tsv. Reverse chronological. Each
 
 ---
 
+## 2026-11-29 — THESIS matrix evidence text refreshed for V1, V2, V4, V8 (no version, score, rule or prediction change)
+
+- PROME reader sweep (packet 11/29, row 2 and row 6) found the V1 and V4 cells still quoting Q2 HHDC and the V8 cell quoting August trade-down, though Q3 printed 11/10 and October trade-down on 11/17. Cell text now quotes Q3 (V1 stock 12.90%, flow 6.87% vs 7.05%; V4 90+ 10.92% vs 10.60%), V2's October broad-tier grade of 11/29 (SDART 0/3, not a qualifying month) and V8's October T1 2/3 against. Old text kept in each cell, labelled. Scores 4/4/4/4 and every downgrade trigger unchanged; 52/70 v2.6.7.
+
 ## 2026-11-25 — CRL-32 resolved MISSED (NOT-FIRED-REBUILD) at the BEA October print; V5 4→3 on its registered downgrade (v2.6.6 → v2.6.7, 53 → 52/70)
 
 - **CRL-32:** OPEN → **MISSED 2026-11-25** (letter outcome NOT-FIRED-REBUILD, early resolution; mark 25% unchanged since registration 10/29). BEA 26-51: October first-published saving rate **4.1%** ≥ 3.9 bar. KILL check not met: September revised 3.8 → **3.6** (bar ≥4.3). Revisions logged beside (Aug 4.0 → 3.9, Jul 4.5 → 4.4), grade nothing. Caveat: one-time Medicare Improvement Fund premium rebate led the social-benefits rise (BEA); CARL ex-rebate estimate about 3.9% (INFERRED), so the outcome does not hinge on it at one decimal. Consequence per letter §6: STATUS savings row 🟠 → 🟡 only. KB-CARL-628. Record: `research/2026-11-25_CRL32_leg1/GRADE.md`.

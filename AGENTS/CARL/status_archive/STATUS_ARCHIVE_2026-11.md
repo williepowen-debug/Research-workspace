@@ -196,3 +196,52 @@ sha256 of the line: 070d26b1c8792a4ed5cb89164bb59d8648ae44d0eec4949919ab8f5259ad
 
 **11/25:** Households rebuilt some savings in October: the saving rate rose to 4.1% from a September that was revised down to 3.6%, so the drawdown CARL registered as CRL-32 did not continue and the letter resolved not fired. About a third of the income jump was a one-off Medicare premium rebate and real spending was flat, so this is one month of caution plus a windfall, not proof the buffer is healthy. Gas has been under $4.00 for over two weeks ($3.59 on 11/25), which by CARL's own rule takes the gas-squeeze score from 4 to 3 (52/70). What would change this: a November saving rate back at or under 3.8% on 12/23 without the rebate.
 
+
+
+## Rotated 2026-11-29 night (READ_CAP rule 5, STATUS at 79% of budget, to under 70%): Gas Pump and HY OAS rows; 11/29 catch-up and 11/26 judgments. Verbatim as they stood at STATUS commit 140d6f1f80 (before this session's edits); none is current data.
+
+| Gas Pump | **AAA national regular $3.530 11/29 (diesel $5.666; gas_tracker, AAA page 11/29; state pages timed out); $3.587 11/25 ($3.615 11/24, $3.750 11/18); below $4.00 every observed day since 11/10 ($3.979). V5's registered downgrade (AAA <$4.00 sustained 2 weeks) FIRED: V5 4→3, 53→52/70 (v2.6.7, 11/25).** Diesel AAA $5.764 11/25. EIA weekly (FRED GASREGW) 11/23 $3.642. AAA FL $3.400, CA $5.410 (tracker 11/25). Earlier readings rotated 11/25 → archive; KB-616, KB-629. | AAA 11/25; EIA 11/23 | 🟡 |
+
+sha256 of the line: 08741415e0eaf76a6abcf392acbbf3001f5f48fa0045da5cef496d7b7e28e897
+
+| HY OAS / CCC | **HY 377bp 11/26 (FRED, boot 11/29; 372 on 11/24).** HY 334bp 11/09 (FRED, boot 11/11), back from 348.** 11/05 (FRED, the −4.36% S&P day): HY 348bp (10/27 318); B 367, CCC 1,320bp: CCC−B 953bp vs 999 on 10/27.** Broad spreads widened with the selloff and the quality split narrowed, reversing the 10/27 pattern; three sessions, one shock. RED/REGINALD own thresholds. L708: consumer-facing B/CCC names did NOT lead (H1 MIXED, research/2026-10-15_L708/VERDICT.md, KB-533). | FRED 11/05 | 🟠 |
+
+sha256 of the line: a9ba8017550c418299b6a0b65761969c211d30775cc2fe89f44a1c510d2a2051
+
+**11/29 (catch-up):** Nothing moved the read. Subprime auto stays worse year on year at every broad-tier trust in October (Santander, verified at SEC), so V2 cannot step down before the December and January filings. Black Friday online spending beat Adobe's own forecast ($13.1B, +11.1%; secondary), against the autumn surveys of planned cutbacks: spending holds up in aggregate, which fits the upper-income-led pattern and does not by itself refute lower-tier credit stress. October's import jump was AI equipment, not a consumer-goods rush (KB-653). `research/2026-11-29_catchup/CATCHUP.md`; KB-651 to 656.
+
+sha256 of the line: cebc80940a4257ac1cd31469ecc8b0f502ec1a906d6a5229caa9df7811ac0fae
+
+**11/26 (news sweep 10/27–11/26):** The split held. Prime card credit kept improving year on year (card-trust charge-offs down at 5 of 6 in October) while stress concentrated lower down: more borrowers behind on smaller balances (TransUnion card 90+ per borrower 2.50%, +13bp; personal loans 4.12%, the highest Q3 since 2010), lenders lending further below prime (42.3% of new cards), households' own odds of missing a payment up to 13.8% (NY Fed), subprime auto losses up 46bp YoY with delinquency flat (KBRA), and Car-Mart in Chapter 11. Spending is the counterweight: value-store traffic held and Walmart's gains were led by upper-income households. October saving 4.1% includes a one-off rebate. What would change this: card-trust charge-offs turning up year on year (Synchrony first), or a November saving rate at or under 3.8% on 12/23. `research/2026-11-26_news-sweep/REPORT.md`; KB-642 to 650.
+
+sha256 of the line: 5f45eb12674e9d430bd878f5c232496fbf45b45cc6921eb804bf13ca6c186d32
+
+Second pass, same night: Overall header line and Conference Board row, verbatim at 140d6f1f80.
+
+**Overall:** 🔴 CRITICAL under the registered score (52/70 after V5 4→3 on 11/25); evidence mixed (regular gas $3.59 and an October saving rebuild to 4.1% versus diesel high, tighter Fed, CCC widening, historical SCF strain and improving credit at some issuers). **The full-thesis kill is NOT one more card-stock decline:** v2.6.6 needs claims <220K for 8 weeks AND two quarterly declines in Page 14 card flow into 90+ totaling ≥100bp in one vintage. Q3 vintage flow path 7.10→6.97→6.87% (two declines) fell only 23bp, so the floor is unmet and the official verdict at Q3 is NOT FIRED; the superseded as-written shadow (Page 12 share 13.12→12.92→12.90, decline 2 of 2) MET, a divergence written on the card and sent to PROME 11/10 as a fact (THESIS rider 1; only Will can reopen the 8/16 choice). V1 needs stock <12% for two quarters; 12.90% has not started that clock.
+
+sha256 of the line: 47cf2005461a3a83372ccaabee8015b92d78bb5ed7c7f03627f6b845c953ca80
+
+| Conference Board Confidence | **November 103.3 (from 91.9 revised; consensus 92.5), highest since January 2025; Expectations 83.6, Present 132.8; labor differential +12.4 (30.8% plentiful, 18.4% hard to get); 12-month inflation expectations 5.7%.** ⚠️ SECONDARY (Newsquawk, stockanalysis via WALTER SIG-W-20261124-011); conference-board.org not read by anyone; survey closed 11/17, before the 11/20 selloff. Attitudes, not outlays; no OPEN row grades it. KB-630. October prelim 91.7 (KB-561). | Nov, rel 11/24 (secondary) | 🟡 rebound, unverified |
+
+sha256 of the line: bb08bdcf3f6aa040d62552ea3a3ce108ed77de0de23c657a29c0cc30aee3246f
+
+Third pass, same night: Auto affordability, FL Foreclosures and RITM rows, verbatim at 140d6f1f80.
+
+| Auto affordability | **Edmunds Q3 financed new-car trade-ins: 29.1% underwater vs 28.1% YoY; rollover buyers $952/month.** Selected transactors, not defaults. KB-548/549. **Manheim October 206.8, +2% YoY, +0.5% MoM; NSA +0.3% YoY.** The YoY is mostly a low base (Cox; OTTO estimate), not a recovery; 3.9% below March's 215.3. OTTO-37 (≥207.0) FALSIFIED by 0.2, OTTO owns. KB-605. | Q3 2026; Oct, Cox 11/06 | 🟠 |
+
+sha256 of the line: e9bf5ca610c96f70b9120f74908630c1cf211b03dac19f9b9def8b3e18f2d5d0
+
+| FL Foreclosures | **[STALE — August vintage, checked 2026-10-28]** August: FL #1 in starts (3,189), #3 by rate; national REO 5,794 +42% YoY (ATTOM 9/17). September/Q3 and FL YoY not obtained; HOMER owns the read. | Aug, ATTOM 9/17 | 🔴 |
+
+sha256 of the line: 00caf537221b5d83ca64d553543d7d7a4592f963b45cea92724966cf24ca28d9
+
+| RITM / Newrez | **Owned GNMA 60+ DQ 6.1% vs 5.8% Q2; foreclosure advances $1,050.2M, +23.7% YoY.** Owned book only. Full row rotated 11/25 → archive. KB-542/586. | Q3, 10-Q 11/02 | 🟠 mixed |
+
+sha256 of the line: 0960262d62df2b9bcb9d8a50d4dfa3abc56311d7cd2f51ca7f27b47ce7cff40c
+
+Fourth pass, same night: CA FAIR paragraph, verbatim at 140d6f1f80.
+
+**CA FAIR:** **698,307 policies / $773B, September 2026**; POLLY-P02's 750K year-end bar effectively unreachable. POLLY owns insurer/UNH+ELV evidence; CARL owns CRL-22 resolution (60%, Q1-2027); ELV FY25-end base still not in hand (KB-577). Medical/OOP/GLP-1→DOC. **ACA 2027 final benchmark +13% average (KFF 10/30): gross, not net bills; above 400% FPL pays full price.**
+
+sha256 of the line: 6aa0945fc09410656724d2d99ef5d4e52630eac484ccf93bbfd273d8de80eae2

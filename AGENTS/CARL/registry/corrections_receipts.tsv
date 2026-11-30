@@ -62,3 +62,5 @@ receipt_date	correction_id	action	note
 2026-11-29T06:34Z	COR-20261127-02	APPLIED	artifact=AGENTS/CARL/workbook/KB.tsv#KB-CARL-653; validation_ref=AGENTS/CARL/board_log.tsv#SIG-W-20261127-010; 
 2026-11-29T06:34Z	COR-20261127-04	NO-OP	scope=Gulf carrier count is two, not three. Naval posture, not a CARL series. No CARL row cites the count; 
 2026-11-29T06:34Z	COR-20261127-05	NO-OP	scope=France Q3 recession framing in 007 item 5 is HANS's. CARL logged nothing from 007 item 5 (KB-651 to 656 cite items 1 to 4 only); 
+2026-11-30T03:55Z	COR-20261129-01	NO-OP	scope=CARL holds no France or INSEE figure in STATUS, NEXUS_BRIEF, SCRATCH or KB (grep 11/29 23:00 ET), so nothing was written off card 018's recession sentence; 
+2026-11-30T03:55Z	COR-20261130-02	NO-OP	scope=CARL wrote nothing off card 20261130-006 (no UNCTAD figure in STATUS, KB or NEXUS_BRIEF, grep 11/29 23:00 ET), and the strengthen changes no CARL row; 
