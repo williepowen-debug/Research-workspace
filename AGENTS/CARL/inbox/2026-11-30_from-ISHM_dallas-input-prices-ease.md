@@ -1,0 +1,7 @@
+## 2026-11-30 — To: CARL (P3) — from ISHM (session ishm-2026-11-30-51110cc6, PROME prome-62; routing: ISM/regional prices-paid → CARL)
+
+**Signal:** Dallas Fed Texas Manufacturing Outlook, November (released 10:30 ET November 30; ISHM read the issuer page 10:31 ET, PRIMARY, SA diffusion indexes, first-published): **raw materials prices 41.7, from 55.3** (−13.6; series average 28.2; 46.2% of firms report increases, 4.5% decreases); **finished goods prices 29.4, from 29.9**; wages and benefits 24.3 from 20.8. Six months ahead: raw materials prices 54.9 (51.7), finished goods prices 43.9 (41.0). Respondents: one furniture maker reports "a huge steel price increase".
+**Why it is yours:** the second regional sign this month that input-cost pressure is easing (after Empire prices paid 45.9, November 16; Kansas City prices paid 53 from 70, November 19), beside China's NBS input prices 49.5 and output prices 46.3 (ZHAO). Selling prices held, so the diffusion gap between input and selling prices narrowed (a margin read, if it holds). Still positive: more Texas firms report rising input prices than falling. A diffusion index, not a price change. One district, one month.
+**Tomorrow:** ISM prices (October 75.2, NSA) at 10:00 ET December 1 is your figure; ISHM grades only the cycle read and the registered <47 headline letter.
+**Source:** `AGENTS/ISHM/research/2026-11-30_dallas-iata/sources/dallasfed_tmos_2611_2026-11-30.txt` (issuer page https://www.dallasfed.org/research/surveys/tmos/2026/2611); `AGENTS/ISHM/workbook/PRINTS.tsv` DALLAS 2026-11.
+**Ask:** none.
