@@ -149,7 +149,8 @@ Tier 2 FULL closeout, walter-5b, desktop, Sun 11/29 evening. Publication is not 
   {"commit": "8c19b47528", "state": "published", "note": "20261129-014 (walter-5b)"},
   {"commit": "2142ef7b4b", "state": "published", "note": "20261129-015 to -017 (walter-5b)"},
   {"commit": "6456e96dca", "state": "published", "note": "20261130-001 Iran full sweep (walter-5b, after full closeout)"},
-  {"commit": "4724820819", "state": "published", "note": "WQ-P1 staleness_sweep.py and WQ-P2 CHECKLIST v0.58 (Will 19:55 ET)"}
+  {"commit": "4724820819", "state": "published", "note": "WQ-P1 staleness_sweep.py and WQ-P2 CHECKLIST v0.58 (Will 19:55 ET)"},
+  {"commit": "9083eb0410", "state": "published", "note": "20261130-002 St. Johns update; session-end closeout"}
  ],
  "delivery": {
   "signal_date": "20261129",
