@@ -338,7 +338,11 @@ The cohort was selected under **ratio-era priors**: MTB, HBAN and VLY were admit
   - WAL: 8-K 10/19 (2.02, Q3 results), Forms 4 ×10 10/19, 10-Q 10/30 (acc 0001628280-26-068599), 8-K 10/30 (8.01: common dividend $0.46 and Series A preferred dividend; acc 0001628280-26-068622), SC 13G/A 10/30. No 424B, S-1/S-3/S-4, 8-K 1.01 or 3.02.
   - EGBN: Form 4 10/19, 8-K 10/21 (2.02/7.01/9.01, Q3 results; acc 0001050441-26-000110). No 424B, S-1/S-3/S-4, 8-K 1.01 or 3.02. No sub-debt issuance seen at either bank, so nothing to flag to Will.
   - Row state unchanged: OPEN, 10%. Counted issuance H2 to date: none.
-- **Next scans:** ~~2026-10-31~~ (done) · 2026-11-30 · **2027-01-05 (final, covering through 12/31).**
+- **2026-11-30 16:09 ET (`date`), window 10/31–11/30 = NONE** (EDGAR submissions API; filer names verified WESTERN ALLIANCE BANCORPORATION / EAGLE BANCORP INC).
+  - WAL: Forms 4 ×9 on 11/17 (acc 0001628280-26-074486 to -074495). No 424B, S-1/S-3/S-4, 8-K 1.01 or 3.02.
+  - EGBN: 10-Q 11/05 (acc 0001050441-26-000113), Forms 4 ×5 11/10 to 11/13, Forms 144 ×4 11/06 to 11/13, SC 13G 11/10 and 13G/A ×2 11/13, 11/16. No 424B, S-1/S-3/S-4, 8-K 1.01 or 3.02. No sub-debt issuance at either bank, so nothing to flag to Will.
+  - Row state unchanged: OPEN, 10%. Counted issuance H2 to date: none.
+- **Next scans:** ~~2026-10-31~~ (done) · ~~2026-11-30~~ (done) · **2027-01-05 (final, covering through 12/31).**
 
 **Resolution:** TRUE on the first counted issuance in H2 2026. FALSE if the 2027-01-05 scan returns none.
 

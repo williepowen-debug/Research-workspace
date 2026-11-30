@@ -66,3 +66,4 @@ receipt_date	correction_id	action	note
 2026-11-28T04:52Z	COR-20261127-05	NO-OP	scope=France Q3 recession verdict: no REGINALD figure, European banks are HANS's; 
 2026-11-29T19:21Z	COR-20261129-01	NO-OP	scope=REGINALD tree grep 2026-11-29 found no technical-recession or France GDP claim carried off card 20261127-018, nothing to correct; BOARD_LOG SIG-W-20261129-001 INFO_ONLY
 2026-11-29T19:23Z	COR-20261129-02	APPLIED	artifact=AGENTS/REGINALD/NEXUS_BRIEF.md#November25; validation_ref=AGENTS/REGINALD/workbook/KB.tsv#ML-REG-325; NEXUS brief ~90 pct corrected to about 89 pct, my own computation, HOMER figure location not mine to carry
+2026-11-30T21:11Z	COR-20261130-05	NO-OP	scope=card 027 corrects the direction of LIQUID's GATE-LIQ-069 leg 1 only, no REGINALD figure, threshold or grade relies on it, REG-T-04 exit run 0 on HY 368 [11/27] stands as on card 026, BOARD_LOG SIG-W-20261130-027 INFO_ONLY; 
