@@ -6,9 +6,9 @@
 
 **Thesis version:** v1.0.6 (`THESIS.md`; 11/25 wording fix only)
 
-**Recent change:** 11/29 — **T-12 graded: on 11/25 Justice Lantry dismissed the landlords' suit and upheld the NYC rent freeze** (rational-basis review; annulment and interim relief denied; no appeal reported filed through 11/29). Read from press (amNY, HousingWire); the decision text is behind NYSCEF, which refuses this machine. The mechanism's 2026 leg stands; nothing re-derived; TERRY told, no new trade by itself (KB-130). Prior 11/27: United Fidelity leg 6, no Flagstar tie to the sponsors; the read-across is the collateral-covers-it reserve claim on $1,548M of unreserved non-accrual (KB-129).
+**Recent change:** 11/29 late — **United Fidelity's failure signature is not present at Flagstar on 9/30 Call Reports** (FDIC API): United Fidelity's multifamily non-accrual went $0.1M → $2,143M in one quarter with multifamily past dues at $0; Flagstar's is flat ($2,125M) with past dues at 20.8% of it. Shared form only: Flagstar also carries current loans on non-accrual (42% of NALs performing) on the collateral claim. Insider credit +58% in Q3 to $267M, 2.73% of capital (KB-133, 134). T-12 re-check put back to 12/31 on PROME's grade check. Earlier 11/29 — **T-12 graded: on 11/25 Justice Lantry dismissed the landlords' suit and upheld the NYC rent freeze** (rational-basis review; annulment and interim relief denied; no appeal reported filed through 11/29). Read from press (amNY, HousingWire); the decision text is behind NYSCEF, which refuses this machine. The mechanism's 2026 leg stands; nothing re-derived; TERRY told, no new trade by itself (KB-130). Prior 11/27: United Fidelity leg 6, no Flagstar tie to the sponsors; the read-across is the collateral-covers-it reserve claim on $1,548M of unreserved non-accrual (KB-129).
 
-**As of:** 2026-11-29 | STATUS commit: `fa869478bc` — event-driven desk; this brief stands until the next print or owner session.
+**As of:** 2026-11-29 | STATUS commit: `d121148d6c` — event-driven desk; this brief stands until the next print or owner session.
 
 ---
 
@@ -27,7 +27,7 @@
 |------|-------|-------------|----------------|------------------------|
 | EDGAR (issuer) | FY2026 10-K | ~2027-03-01 (FY2025 filed 2/27) | Grades FLG-01; Q4 roll-forward; default full-year row | Q4 cures back under 10% of outflow → Q3 was a lump; second high quarter → repair read opens, cure cause still needed |
 | FFIEC | Q4 Call Report Memo 10, 1763, J457 | ~2027-02-14 | Narrows the private-credit recode question | All rising again argues against recoding |
-| NY Supreme Court / Appellate Division, First Dept, via press or filings only (WQ-477) | Kenilworth v. RGB: notice of appeal or stay motion | 30 days from notice of entry (date unknown); T-12 re-checks ~2027-01-08 | ✅ First instance graded 11/29: freeze UPHELD 11/25 (KB-130) | A stay or reversal → lowers the 2027–28 DSCR stress; no appeal → the 2028-Q2 fuse (T-11) stands |
+| NY Supreme Court / Appellate Division, First Dept, via press or filings only (WQ-477) | Kenilworth v. RGB: notice of appeal or stay motion | 30 days from notice of entry (date unknown); T-12 re-checks ~2026-12-31 | ✅ First instance graded 11/29: freeze UPHELD 11/25 (KB-130) | A stay or reversal → lowers the 2027–28 DSCR stress; no appeal → the 2028-Q2 fuse (T-11) stands |
 | REGINALD | Cohort read on Q3 problem-loan / coverage pattern | Open — its 11/07 re-score | Whether FLG is an outlier or the cohort's leading edge | Cohort-wide → the stance is a sector call, not single-name |
 
 ---
@@ -66,4 +66,4 @@
 
 | Date | Event | Threshold / Signal |
 |------|-------|---------------------|
-| 🟡 ~2027-01-08 [EST] | Rent-freeze appeal window (T-12; freeze upheld 11/25) | A stay or reversal = mechanism input reverses |
+| 🟡 ~2026-12-31 [EST] | Rent-freeze appeal window (T-12; freeze upheld 11/25; re-date if no appeal reported) | A stay or reversal = mechanism input reverses |
