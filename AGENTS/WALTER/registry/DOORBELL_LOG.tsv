@@ -794,3 +794,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-11-30	MIDAS	SIG-W-20261130-010	NONE	IN-FLIGHT	NO	NA	NA	NA		MIDAS WQ-763 session from 21:14 ET (PROME prome-54 spawn, MIDAS STATUS); not in ListAgents
 2026-11-30	VULCAN	SIG-W-20261130-010	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents (prome-54 only); ROUTINE small items
 2026-11-30	FALCON	SIG-W-20261130-011	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents (prome-54 only); own correction of 010 item 6
+2026-11-30	HENRY	SIG-W-20261130-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents (prome-54 only); ROUTINE small items
+2026-11-30	VULCAN	SIG-W-20261130-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents (prome-54 only); ROUTINE small items
