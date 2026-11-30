@@ -10,6 +10,8 @@
 | Through 7/09 (n=10) | 7 / 10 = 70% | 0.216 | 0.25 |
 | Since 7/09 (n=8) | 4 / 8 = 50% | 0.330 | 0.25 |
 
+**Excluded from every count above (disclosed 2026-11-30):** BRK-06 PARTIAL; **BRK-32 STUCK** (resolve date 11/30 passed with Cliffwater's Q3 request figure undisclosed, so no branch is determined; held STUCK, next step 2027-01-31; a status, not a result, so it carries no mass under WQ-161; KB-BRK-556). No score changed on 11/30.
+
 **What the n=18 move means (11/24):** BRK-33 (Car-Mart petition by 12/31, 35%) came TRUE on 11/24 (Item 1.03, KB-BRK-526). A live call, but priced below even odds, so the Brier term is 0.4225 and the overall mean worsens 0.2575 → 0.267. Live-when-made record since 7/09: 2 of 6, and BOTH hits were bearish calls I priced UNDER 50% (BRK-36 at 40%, BRK-33 at 35%) while all four misses were bearish calls at 50% or more. With n=6 that is a pattern to watch, not a supported adjustment: my confidence levels on live calls have run inverted to the outcomes. On BRK-33 specifically, I read fourteen short no-new-money bridges as lender patience; they were the clock on a sale negotiation (LESSONS #46).
 
 *n=17 read (11/17), kept as history:*
