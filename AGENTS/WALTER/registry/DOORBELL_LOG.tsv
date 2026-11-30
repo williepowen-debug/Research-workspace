@@ -798,3 +798,8 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-11-30	VULCAN	SIG-W-20261130-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents (prome-54 only); ROUTINE small items
 2026-11-30	HOMER	SIG-W-20261130-013	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents (prome-54 only); ROUTINE, Will bookmark
 2026-11-30	FALCON	SIG-W-20261130-014	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 03:38Z (prome-54, brent-1f, midas-15, reginald-d0); ROUTINE claim-only follow-up to 012
+2026-11-30	HAWK	SIG-W-20261130-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 05:32Z (brent-1f, sam-67, midas-15, prome-54, creed-03, reginald-d0); PRIORITY Ghawar FIRMS flaring and CENTCOM strike from BRENT
+2026-11-30	FALCON	SIG-W-20261130-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 05:32Z (brent-1f, sam-67, midas-15, prome-54, creed-03, reginald-d0); PRIORITY Ghawar FIRMS flaring and CENTCOM strike from BRENT
+2026-11-30	HOMER	SIG-W-20261130-016	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 05:32Z (brent-1f, sam-67, midas-15, prome-54, creed-03, reginald-d0); ROUTINE Florida DR-4957 from CORAL
+2026-11-30	VULCAN	SIG-W-20261130-017	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 05:32Z (brent-1f, sam-67, midas-15, prome-54, creed-03, reginald-d0); ROUTINE small items from Will bookmarks
+2026-11-30	OSPREY	SIG-W-20261130-017	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 05:32Z (brent-1f, sam-67, midas-15, prome-54, creed-03, reginald-d0); ROUTINE small items from Will bookmarks

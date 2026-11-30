@@ -1,0 +1,42 @@
+{
+  "schema": 2,
+  "staged_at": 1796016801.1045318,
+  "items": [
+    {
+      "id": "2127135508874817974",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": "AGENTS/WALTER/research/2026-11-30_walter-boot-2/cards-017.json#SIG-W-20261130-017",
+      "ask_user": null
+    },
+    {
+      "id": "2127161769558970497",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": "AGENTS/WALTER/research/2026-11-30_walter-boot-2/cards-017.json#SIG-W-20261130-017",
+      "ask_user": null
+    },
+    {
+      "id": "2127097265571426315",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": "AGENTS/WALTER/research/2026-11-30_walter-boot-2/cards-017.json#SIG-W-20261130-017",
+      "ask_user": null
+    },
+    {
+      "id": "2127247504890872195",
+      "disposition": "FOLD",
+      "read_state": "partly_read",
+      "follow_up": "AGENTS/WALTER/research/2026-11-30_walter-boot-2/cards-017.json#SIG-W-20261130-017",
+      "ask_user": null
+    },
+    {
+      "id": "2127039812632756300",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": "AGENTS/WALTER/research/2026-11-30_walter-boot-2/cards-017.json#SIG-W-20261130-017",
+      "ask_user": null
+    }
+  ],
+  "stage_id": "7283eb8eb468446c9090d48564a07185"
+}
