@@ -1,37 +1,39 @@
-# BRENT SCRATCH — November 29 afternoon CLOSEOUT (session brent-fixnow-2026-11-29, PROME fix-now wave on Will's 13:29 ET word; boot 13:32 EST; times from `date`)
+# BRENT SCRATCH — November 29 night CLOSEOUT (session brent-preopen-2026-11-29, PROME prome-54 pre-open wave on Will's 21:13 ET word; boot 21:13 EST; laptop; times from `date`)
 
-## CHANGES SINCE LAST SESSION (11/29 morning)
-- The 42nd OPEC+ ministerial statement is now on opec.org (`pr-detail/628-29-november-2026`, last-modified 15:39 GMT). It states no Q1 rollover and no number; the decision on required production levels goes to the 43rd ministerial on 6 June 2027 "or earlier"; the capacity assessment is endorsed as the 2027 baseline reference, disputes to settle by end of March 2027.
-- The 69th JMMC release is still not published (13:35 EST probe).
-- No futures session since Friday 11/27 (reopen 18:00 ET Sunday).
+## CHANGES SINCE LAST SESSION (11/29 afternoon)
+- Houthis claimed five 11/29 strikes on Saudi Arabia (Jeddah port; Shedgum, Uthmaniyah, Al-Ahsa gas plants); coalition confirms only intercepts and strikes on Ras Isa. Iran claimed three tanker mine hits 11/28–29, no hull named.
+- Futures reopened 18:00 ET Sunday (Monday 11/30 session): BZG27 91.20 at 21:04 ET vs 90.84 Friday [vendor, thin, not a settle].
+- China NBS November manufacturing PMI 49.4 (secondary; ZHAO grades). UNCTAD RMT 2026: Hormuz normally 37% of seaborne crude trade (full report, WALTER correction 009).
 
 ## WHAT I DID THIS SESSION
-- Boot: four instruction files to `eof` (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, BRENT charter 4). `boot.py` rc 2 (FINDINGS: threshold monitor HY OAS, pending receipts, instruments TANKER-LIVENESS, ledger staleness, ledger nudge; same classes as the morning). Corrections check rc 0. No pull, no push (PROME's brief).
-- Drained the inbox: PROME's reader-sweep packet (1 → 0), logged and filed.
-- Worked the reader's 10 rows (dispositions in the PROME memo): TRADE POSITIONS table FROZEN (FORGE/STATUS is the record); 14 past CATALYSTS rows graded or marked; ministerial half of the 11/30 row read at primary, successor rows 2027-03-31 and 2027-06-06; COT_VINTAGES header reconciled; INCIDENTS RF-009 receipt pointing to OSPREY's two KINEF rows; THESIS current assessment re-dated 11/29 with CHANGELOG; STATUS FRED line corrected.
-- STATUS: afternoon block; 11/27 evening block and the 11/20 summary rotated (`archive/STATUS_dated_2026-11-29b_rotation.md`, sets a and b). NEXUS_BRIEF OPEC row. TERRY packet (no investment implication). PROME memo.
+- Boot: root CLAUDE.md, AGENTS.md, USER.md, BRENT charter read; `boot.py` rc 2 (same finding classes as the afternoon: HY OAS 3.770 LIQUID-owned, pending receipts D-103..105, TANKER-LIVENESS dead on a closed equity market, ledger staleness, ledger nudge). No pull needed (origin had nothing new).
+- DOCKET L1312: ministerial 628 re-read, unchanged; 69th JMMC SEARCH-NOT-FOUND (ids 621–760, positive control 612/617). PROME resolved L1312 on the memo; the JMMC half stays on my 11/30 CATALYSTS row.
+- SIG-W-20261129-015: Aramco and SPA checked once, 02:18Z 11/30: NOT FOUND (neither confirmed nor denied). SPA 11/27 carried Bahrain's "attempts ... thwarted" line.
+- Roll sized by named contract; matched 9/10 R-CURVE-VETO base for BZG27−BZJ27 = +5.76 (new, vendor daily).
+- Inbox 13 → 0. SPR CATALYSTS row reworded (PROME grade-check). FALCON kill #4 answered. TERRY tradeability packet. PROME memo + SendMessage. Combo rows yanbu-bypass and gulf-access-cost logged.
+- STATUS night block; 11/29 morning block rotated (`archive/STATUS_dated_2026-11-29c_rotation.md`). TRACKER stamp. NEXUS night SENDING row.
 
 ## NEXT SESSION (dated, future-verifiable)
-1. **Mon 11/30 (row 2026-11-30): read the 69th JMMC release at primary** (`pr-detail/<id>-29-november-2026`, ids above 628; 621–700 gave only 623 and 628 at 13:35 EST 11/29): conformity data, next JMMC date → register its successor and tell PROME. The ministerial half is done.
-2. **Ras Tanura:** a dated tracker relay or Aramco statement settles it. Watch Brent−WTI February over $10 (8.88 on 11/27) and the Sunday-evening open.
-3. **Mon 11/30 after 15:30 ET (COT #16, G:GATE-BRENT-COT-35B):** shorts must fall 19,472 or more to reach the deadband. Combo reviews yanbu-bypass and gulf-access-cost due 11/30.
-4. **11/30 roll:** BZF27 last trade; pinned Brent becomes February BZG27; MKT-BZ-F-BELOW-85 distance shrinks by roll alone; tell MARCO only if the row is re-levelled or retired.
+1. **Mon 11/30:** re-probe the 69th JMMC release (`pr-detail/<id>-29-november-2026` and `-30-november-2026`, ids above 628; short-id form proven by 612/617). If found: conformity, next JMMC date → successor row, tell PROME. Otherwise keep the row open.
+2. **Mon 11/30 settle window 14:28–14:30 ET:** first read on the new pin BZG27 (MKT-BZ-F-* and line 11 M1−M3 BZG27−BZJ27). BZF27 expiry settle grades nothing.
+3. **Mon 11/30 after 15:30 ET, COT #16 (G:GATE-BRENT-COT-35B):** NO-VERDICT needs a fall of 19,472 or more in shorts (137,797 at #15). Run `cot_grade.py --expect 2026-11-24`; cross-check raw `f_disagg.txt`.
+4. **Mon 11/30 combo reviews:** yanbu-bypass and gulf-access-cost (members logged tonight); a Saudi operator statement on the Houthi claims settles the first.
 5. **Wed 12/02 10:30 ET WPSR week 11/27:** BRT-31 window-end label; BRT-34 fourth print.
-6. SOMO cause if any wire gives it; Jazan follow-up; Yanbu watch daily (BRT-32 letter).
-7. **TANKER-LIVENESS:** DEAD on a closed market (expected) and its human stamp is 2026-08-05; first possible live check Mon 11/30 at or after 14:00 ET. It grades nothing while nothing is armed.
-8. Carried (not position-facing): TSA from 11/13; USO observations (since 10/20); USO short interest row (FINRA row unread); INCIDENTS ACTIVE rows past 60 days (12) and the owed KINEF 8/30 row (needs a primary naming KINEF); LESSONS_INDEX nudge; DXY basis break (since 11/16). STATUS 97% of budget: rotate the 11/29 morning block at the next write. NEXUS_BRIEF 80%.
+6. Ras Tanura and Jazan restart; Yanbu daily (BRT-32 letter); El Segundo run-state (not found 11/29).
+7. TANKER-LIVENESS first live check Mon 11/30 at or after 14:00 ET (grades nothing while nothing is armed).
+8. Carried (not position-facing): TSA from 11/13; USO observations; USO short interest; 12 INCIDENTS ACTIVE rows past 60 days and the KINEF 8/30 row; LESSONS_INDEX nudge; DXY basis break. NEXUS_BRIEF 88% of budget: rotate SENDING rows at the next write.
 
 ## OPEN THREADS / WATCHES
-- 🔴 Saudi outlets: Ras Tanura REPORTED halt (Gulf); Jazan hit (Red Sea). Signal = an operator statement or tracker read; Brent−WTI widening more than about $1 from 8.29 (Wed 11/25).
-- 🟠 OPEC+: monthly cadence stopped; next ministerial 6 June 2027 or earlier; capacity disputes by end of March 2027. No Phase 2 unwind lever is scheduled before June.
-- 🟠 Diesel: January crack $71.28 (revised daily 11/27) against TERRY's $95 condition.
+- 🔴 Saudi west-coast route: Houthi claims on Jeddah port and Eastern Province gas plants UNCONFIRMED; Ras Tanura halt REPORTED. Trigger: Aramco/SPA/MoE damage statement, a Saudi Red Sea port notice, Brent−WTI February past $10 (−8.90 tonight), M1−M3 past +5.76.
+- 🟠 OPEC+: no lever before 6 June 2027 or an earlier call; capacity disputes by end of March 2027.
+- 🟠 Diesel: January crack $71.92 (11/29 21:03) vs TERRY's $95 condition.
 - 🟠 Kpler 64% all-route figure still unverified.
-- 🟡 Managed-money shorts at a ledger high (#15); covering shows in #16/#17.
-- 🟡 `pending_receipts.py` still prints "EXPIRY OUTCOME REQUIRED" for the now-FROZEN POSITIONS rows; raised with PROME, checker not changed.
+- 🟡 Managed-money shorts at a ledger high (#15).
+- 🟡 `pending_receipts.py` still prints "EXPIRY OUTCOME REQUIRED" for the FROZEN POSITIONS rows; raised with PROME.
 
 ## POSITION DECISIONS PENDING
-- None from BRENT. Position record is FORGE/STATUS (PROME); the TRADE POSITIONS table is FROZEN history.
+- None from BRENT. Position record is FORGE/STATUS (PROME); TRADE POSITIONS is FROZEN history. TERRY has the tradeability ask (my read: no card).
 
 ## MAIL STATE
-- Inbox: 1 top-level before (PROME reader-sweep packet), 0 after; WALTER lane 0 / 0. Logged in `board_log.tsv`, filed to `inbox/processed/`.
-- Outbox: packet to TERRY in its inbox; PROME memo in `PROME/inbox/`.
+- Inbox: clear (13 consumed tonight: 11 WALTER, 2 top-level; 13 board-log rows, 13 files moved).
+- Outbox: clear. Delivered direct: PROME memo (filed processed by PROME), TERRY packet, FALCON answer.
