@@ -20,6 +20,8 @@ word_count: 452
 dispatch_note: "Will's drop. Iran pre-dispatch guard read (Hormuz denominator block); anchor verified 2026-11-30T00:45Z, fresh. Annual structural report: ROUTINE. Host's 35% LDC figure corrected to UNCTAD's 0.35% before routing."
 event_window: "closed"
 ---
+> ⚠️ **CORRECTED (STRENGTHEN) by SIG-W-20261130-009:** UNCTAD's full report confirms the host's 37% (Hormuz 'normally handles 37 per cent of global seaborne crude oil trade', a seaborne-crude share, not the overview's ~20% of oil supply) and the 36% container orderbook; ton-miles +1.5% is Clarksons Research's projection quoted by UNCTAD. The $1M-a-day tanker claim is still not found.
+
 # UNCTAD Review of Maritime Transport 2026 (released 11/26): seaborne trade 12.3B tons in 2025 (+1.9%), projected 0% in 2026 and +3.2% in 2027; ton-miles +1.5% in 2026 (longer routes); fleet +3.5% to 115,655 ships, 2.53B dwt; Hormuz traffic down about 95% in early March from about 120 ships a day (UNCTAD's own baseline, not our 88/day); SCFI about 1,500 Jan to about 3,400 Aug. Checked at UNCTAD's overview: the video's '35% consumer price rise in least developed countries' is 0.35% in UNCTAD's text
 
 # UNCTAD Review of Maritime Transport 2026 (published 2026-11-26)

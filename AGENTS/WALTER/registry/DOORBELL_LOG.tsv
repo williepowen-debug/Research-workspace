@@ -790,3 +790,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-11-30	BRENT	SIG-W-20261130-006	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents (prome-54 only); ROUTINE, Will drop
 2026-11-30	TERRY	SIG-W-20261130-007	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents (prome-54 only); ROUTINE, Will drop; TERRY BOARD-only
 2026-11-30	TERRY	SIG-W-20261130-008	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents (prome-54 only); own correction of 007, TERRY BOARD-only
+2026-11-30	BRENT	SIG-W-20261130-009	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents (prome-54 only); own strengthening correction of 006
