@@ -1,0 +1,138 @@
+[{"date":"2023-01-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2274562"}
+,{"date":"2023-01-01T00:00:00.000","measure":"Bus Passengers","v":"31387"}
+,{"date":"2023-01-01T00:00:00.000","measure":"Personal Vehicles","v":"1238364"}
+,{"date":"2023-02-01T00:00:00.000","measure":"Personal Vehicles","v":"1198256"}
+,{"date":"2023-02-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2243144"}
+,{"date":"2023-02-01T00:00:00.000","measure":"Bus Passengers","v":"39394"}
+,{"date":"2023-03-01T00:00:00.000","measure":"Personal Vehicles","v":"1422274"}
+,{"date":"2023-03-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2702816"}
+,{"date":"2023-03-01T00:00:00.000","measure":"Bus Passengers","v":"43998"}
+,{"date":"2023-04-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2859250"}
+,{"date":"2023-04-01T00:00:00.000","measure":"Bus Passengers","v":"62485"}
+,{"date":"2023-04-01T00:00:00.000","measure":"Personal Vehicles","v":"1485836"}
+,{"date":"2023-05-01T00:00:00.000","measure":"Personal Vehicles","v":"1700690"}
+,{"date":"2023-05-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3229967"}
+,{"date":"2023-05-01T00:00:00.000","measure":"Bus Passengers","v":"107049"}
+,{"date":"2023-06-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3720779"}
+,{"date":"2023-06-01T00:00:00.000","measure":"Bus Passengers","v":"114887"}
+,{"date":"2023-06-01T00:00:00.000","measure":"Personal Vehicles","v":"1907096"}
+,{"date":"2023-07-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"5096737"}
+,{"date":"2023-07-01T00:00:00.000","measure":"Personal Vehicles","v":"2337855"}
+,{"date":"2023-07-01T00:00:00.000","measure":"Bus Passengers","v":"118416"}
+,{"date":"2023-08-01T00:00:00.000","measure":"Bus Passengers","v":"137904"}
+,{"date":"2023-08-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"5088354"}
+,{"date":"2023-08-01T00:00:00.000","measure":"Personal Vehicles","v":"2359214"}
+,{"date":"2023-09-01T00:00:00.000","measure":"Personal Vehicles","v":"1931927"}
+,{"date":"2023-09-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3703347"}
+,{"date":"2023-09-01T00:00:00.000","measure":"Bus Passengers","v":"118009"}
+,{"date":"2023-10-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3418386"}
+,{"date":"2023-10-01T00:00:00.000","measure":"Personal Vehicles","v":"1804736"}
+,{"date":"2023-10-01T00:00:00.000","measure":"Bus Passengers","v":"85964"}
+,{"date":"2023-11-01T00:00:00.000","measure":"Personal Vehicles","v":"1577737"}
+,{"date":"2023-11-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2968816"}
+,{"date":"2023-11-01T00:00:00.000","measure":"Bus Passengers","v":"60940"}
+,{"date":"2023-12-01T00:00:00.000","measure":"Bus Passengers","v":"61884"}
+,{"date":"2023-12-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3312827"}
+,{"date":"2023-12-01T00:00:00.000","measure":"Personal Vehicles","v":"1644245"}
+,{"date":"2024-01-01T00:00:00.000","measure":"Bus Passengers","v":"30751"}
+,{"date":"2024-01-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2454742"}
+,{"date":"2024-01-01T00:00:00.000","measure":"Personal Vehicles","v":"1327146"}
+,{"date":"2024-02-01T00:00:00.000","measure":"Personal Vehicles","v":"1429367"}
+,{"date":"2024-02-01T00:00:00.000","measure":"Bus Passengers","v":"36595"}
+,{"date":"2024-02-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2673872"}
+,{"date":"2024-03-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3394969"}
+,{"date":"2024-03-01T00:00:00.000","measure":"Bus Passengers","v":"46524"}
+,{"date":"2024-03-01T00:00:00.000","measure":"Personal Vehicles","v":"1705988"}
+,{"date":"2024-04-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3146438"}
+,{"date":"2024-04-01T00:00:00.000","measure":"Personal Vehicles","v":"1681080"}
+,{"date":"2024-04-01T00:00:00.000","measure":"Bus Passengers","v":"65664"}
+,{"date":"2024-05-01T00:00:00.000","measure":"Bus Passengers","v":"134357"}
+,{"date":"2024-05-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3694193"}
+,{"date":"2024-05-01T00:00:00.000","measure":"Personal Vehicles","v":"1929321"}
+,{"date":"2024-06-01T00:00:00.000","measure":"Bus Passengers","v":"134295"}
+,{"date":"2024-06-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"4178619"}
+,{"date":"2024-06-01T00:00:00.000","measure":"Personal Vehicles","v":"2077649"}
+,{"date":"2024-07-01T00:00:00.000","measure":"Personal Vehicles","v":"2451497"}
+,{"date":"2024-07-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"5315778"}
+,{"date":"2024-07-01T00:00:00.000","measure":"Bus Passengers","v":"149859"}
+,{"date":"2024-08-01T00:00:00.000","measure":"Bus Passengers","v":"142647"}
+,{"date":"2024-08-01T00:00:00.000","measure":"Personal Vehicles","v":"2567243"}
+,{"date":"2024-08-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"5635548"}
+,{"date":"2024-09-01T00:00:00.000","measure":"Personal Vehicles","v":"2010159"}
+,{"date":"2024-09-01T00:00:00.000","measure":"Bus Passengers","v":"109832"}
+,{"date":"2024-09-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3829288"}
+,{"date":"2024-10-01T00:00:00.000","measure":"Personal Vehicles","v":"1933665"}
+,{"date":"2024-10-01T00:00:00.000","measure":"Bus Passengers","v":"94268"}
+,{"date":"2024-10-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3657203"}
+,{"date":"2024-11-01T00:00:00.000","measure":"Bus Passengers","v":"62052"}
+,{"date":"2024-11-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3275712"}
+,{"date":"2024-11-01T00:00:00.000","measure":"Personal Vehicles","v":"1717260"}
+,{"date":"2024-12-01T00:00:00.000","measure":"Bus Passengers","v":"65232"}
+,{"date":"2024-12-01T00:00:00.000","measure":"Personal Vehicles","v":"1736954"}
+,{"date":"2024-12-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3506003"}
+,{"date":"2025-01-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2667206"}
+,{"date":"2025-01-01T00:00:00.000","measure":"Bus Passengers","v":"33755"}
+,{"date":"2025-01-01T00:00:00.000","measure":"Personal Vehicles","v":"1441053"}
+,{"date":"2025-02-01T00:00:00.000","measure":"Bus Passengers","v":"46763"}
+,{"date":"2025-02-01T00:00:00.000","measure":"Personal Vehicles","v":"1219057"}
+,{"date":"2025-02-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2222613"}
+,{"date":"2025-03-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2519266"}
+,{"date":"2025-03-01T00:00:00.000","measure":"Personal Vehicles","v":"1347969"}
+,{"date":"2025-03-01T00:00:00.000","measure":"Bus Passengers","v":"46212"}
+,{"date":"2025-04-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2313675"}
+,{"date":"2025-04-01T00:00:00.000","measure":"Bus Passengers","v":"64927"}
+,{"date":"2025-04-01T00:00:00.000","measure":"Personal Vehicles","v":"1255799"}
+,{"date":"2025-05-01T00:00:00.000","measure":"Personal Vehicles","v":"1449550"}
+,{"date":"2025-05-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2669938"}
+,{"date":"2025-05-01T00:00:00.000","measure":"Bus Passengers","v":"95826"}
+,{"date":"2025-06-01T00:00:00.000","measure":"Personal Vehicles","v":"1639816"}
+,{"date":"2025-06-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3177970"}
+,{"date":"2025-06-01T00:00:00.000","measure":"Bus Passengers","v":"136416"}
+,{"date":"2025-07-01T00:00:00.000","measure":"Bus Passengers","v":"133053"}
+,{"date":"2025-07-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"4059465"}
+,{"date":"2025-07-01T00:00:00.000","measure":"Personal Vehicles","v":"1942644"}
+,{"date":"2025-08-01T00:00:00.000","measure":"Bus Passengers","v":"143383"}
+,{"date":"2025-08-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"4354330"}
+,{"date":"2025-08-01T00:00:00.000","measure":"Personal Vehicles","v":"2056078"}
+,{"date":"2025-09-01T00:00:00.000","measure":"Personal Vehicles","v":"1618590"}
+,{"date":"2025-09-01T00:00:00.000","measure":"Bus Passengers","v":"104962"}
+,{"date":"2025-09-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2943565"}
+,{"date":"2025-10-01T00:00:00.000","measure":"Personal Vehicles","v":"1590327"}
+,{"date":"2025-10-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2921735"}
+,{"date":"2025-10-01T00:00:00.000","measure":"Bus Passengers","v":"15080"}
+,{"date":"2025-11-01T00:00:00.000","measure":"Personal Vehicles","v":"1389900"}
+,{"date":"2025-11-01T00:00:00.000","measure":"Bus Passengers","v":"45711"}
+,{"date":"2025-11-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2579014"}
+,{"date":"2025-12-01T00:00:00.000","measure":"Bus Passengers","v":"42354"}
+,{"date":"2025-12-01T00:00:00.000","measure":"Personal Vehicles","v":"1378175"}
+,{"date":"2025-12-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2690907"}
+,{"date":"2026-01-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2211012"}
+,{"date":"2026-01-01T00:00:00.000","measure":"Personal Vehicles","v":"1201739"}
+,{"date":"2026-01-01T00:00:00.000","measure":"Bus Passengers","v":"32688"}
+,{"date":"2026-02-01T00:00:00.000","measure":"Bus Passengers","v":"34959"}
+,{"date":"2026-02-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2092542"}
+,{"date":"2026-02-01T00:00:00.000","measure":"Personal Vehicles","v":"1157798"}
+,{"date":"2026-03-01T00:00:00.000","measure":"Bus Passengers","v":"35907"}
+,{"date":"2026-03-01T00:00:00.000","measure":"Personal Vehicles","v":"1344742"}
+,{"date":"2026-03-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2483311"}
+,{"date":"2026-04-01T00:00:00.000","measure":"Bus Passengers","v":"45408"}
+,{"date":"2026-04-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"2573255"}
+,{"date":"2026-04-01T00:00:00.000","measure":"Personal Vehicles","v":"1390384"}
+,{"date":"2026-05-01T00:00:00.000","measure":"Personal Vehicles","v":"1637495"}
+,{"date":"2026-05-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3108309"}
+,{"date":"2026-05-01T00:00:00.000","measure":"Bus Passengers","v":"74863"}
+,{"date":"2026-06-01T00:00:00.000","measure":"Personal Vehicles","v":"1774813"}
+,{"date":"2026-06-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3458176"}
+,{"date":"2026-06-01T00:00:00.000","measure":"Bus Passengers","v":"85132"}
+,{"date":"2026-07-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"4506146"}
+,{"date":"2026-07-01T00:00:00.000","measure":"Personal Vehicles","v":"2124296"}
+,{"date":"2026-07-01T00:00:00.000","measure":"Bus Passengers","v":"99855"}
+,{"date":"2026-08-01T00:00:00.000","measure":"Bus Passengers","v":"108606"}
+,{"date":"2026-08-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"4678527"}
+,{"date":"2026-08-01T00:00:00.000","measure":"Personal Vehicles","v":"2182301"}
+,{"date":"2026-09-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3272235"}
+,{"date":"2026-09-01T00:00:00.000","measure":"Personal Vehicles","v":"1732393"}
+,{"date":"2026-09-01T00:00:00.000","measure":"Bus Passengers","v":"97518"}
+,{"date":"2026-10-01T00:00:00.000","measure":"Personal Vehicle Passengers","v":"3123999"}
+,{"date":"2026-10-01T00:00:00.000","measure":"Bus Passengers","v":"75505"}
+,{"date":"2026-10-01T00:00:00.000","measure":"Personal Vehicles","v":"1672826"}]

@@ -1,0 +1,266 @@
+[{"port_name":"Alexandria Bay","state":"New York","date":"2023-09-01T00:00:00.000","v":"105110"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2023-10-01T00:00:00.000","v":"98900"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2023-11-01T00:00:00.000","v":"90846"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2023-12-01T00:00:00.000","v":"94451"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2024-01-01T00:00:00.000","v":"59441"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2024-02-01T00:00:00.000","v":"63800"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2024-03-01T00:00:00.000","v":"94937"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2024-04-01T00:00:00.000","v":"78319"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2024-05-01T00:00:00.000","v":"94865"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2024-06-01T00:00:00.000","v":"115633"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2024-07-01T00:00:00.000","v":"168002"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2024-08-01T00:00:00.000","v":"180320"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2024-09-01T00:00:00.000","v":"102210"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2024-10-01T00:00:00.000","v":"107090"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2024-11-01T00:00:00.000","v":"95322"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2024-12-01T00:00:00.000","v":"92584"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2025-01-01T00:00:00.000","v":"57377"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2025-02-01T00:00:00.000","v":"49986"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2025-03-01T00:00:00.000","v":"55422"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2025-04-01T00:00:00.000","v":"49621"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2025-05-01T00:00:00.000","v":"61640"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2025-06-01T00:00:00.000","v":"80509"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2025-07-01T00:00:00.000","v":"117338"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2025-08-01T00:00:00.000","v":"130695"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2025-09-01T00:00:00.000","v":"74176"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2025-10-01T00:00:00.000","v":"78116"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2025-11-01T00:00:00.000","v":"63826"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2025-12-01T00:00:00.000","v":"64340"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2026-01-01T00:00:00.000","v":"42764"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2026-02-01T00:00:00.000","v":"42115"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2026-03-01T00:00:00.000","v":"49877"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2026-04-01T00:00:00.000","v":"54424"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2026-05-01T00:00:00.000","v":"72196"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2026-06-01T00:00:00.000","v":"84618"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2026-07-01T00:00:00.000","v":"133063"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2026-08-01T00:00:00.000","v":"140413"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2026-09-01T00:00:00.000","v":"83855"}
+,{"port_name":"Alexandria Bay","state":"New York","date":"2026-10-01T00:00:00.000","v":"85178"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2023-09-01T00:00:00.000","v":"780091"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2023-10-01T00:00:00.000","v":"764687"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2023-11-01T00:00:00.000","v":"627257"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2023-12-01T00:00:00.000","v":"720102"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2024-01-01T00:00:00.000","v":"466249"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2024-02-01T00:00:00.000","v":"537479"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2024-03-01T00:00:00.000","v":"721502"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2024-04-01T00:00:00.000","v":"699876"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2024-05-01T00:00:00.000","v":"800333"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2024-06-01T00:00:00.000","v":"940027"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2024-07-01T00:00:00.000","v":"1177819"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2024-08-01T00:00:00.000","v":"1303329"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2024-09-01T00:00:00.000","v":"827805"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2024-10-01T00:00:00.000","v":"817257"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2024-11-01T00:00:00.000","v":"767696"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2024-12-01T00:00:00.000","v":"754474"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2025-01-01T00:00:00.000","v":"516652"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2025-02-01T00:00:00.000","v":"431634"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2025-03-01T00:00:00.000","v":"538233"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2025-04-01T00:00:00.000","v":"528953"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2025-05-01T00:00:00.000","v":"595607"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2025-06-01T00:00:00.000","v":"731830"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2025-07-01T00:00:00.000","v":"952306"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2025-08-01T00:00:00.000","v":"1080045"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2025-09-01T00:00:00.000","v":"670838"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2025-10-01T00:00:00.000","v":"665817"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2025-11-01T00:00:00.000","v":"575825"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2025-12-01T00:00:00.000","v":"575598"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2026-01-01T00:00:00.000","v":"419053"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2026-02-01T00:00:00.000","v":"406532"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2026-03-01T00:00:00.000","v":"521346"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2026-04-01T00:00:00.000","v":"566327"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2026-05-01T00:00:00.000","v":"716278"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2026-06-01T00:00:00.000","v":"812133"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2026-07-01T00:00:00.000","v":"1025222"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2026-08-01T00:00:00.000","v":"1124752"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2026-09-01T00:00:00.000","v":"747010"}
+,{"port_name":"Buffalo Niagara Falls","state":"New York","date":"2026-10-01T00:00:00.000","v":"710832"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2023-09-01T00:00:00.000","v":"184928"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2023-10-01T00:00:00.000","v":"171408"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2023-11-01T00:00:00.000","v":"143566"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2023-12-01T00:00:00.000","v":"180244"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2024-01-01T00:00:00.000","v":"127324"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2024-02-01T00:00:00.000","v":"117776"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2024-03-01T00:00:00.000","v":"167852"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2024-04-01T00:00:00.000","v":"135880"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2024-05-01T00:00:00.000","v":"173354"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2024-06-01T00:00:00.000","v":"224071"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2024-07-01T00:00:00.000","v":"338079"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2024-08-01T00:00:00.000","v":"328411"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2024-09-01T00:00:00.000","v":"177774"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2024-10-01T00:00:00.000","v":"192243"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2024-11-01T00:00:00.000","v":"144967"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2024-12-01T00:00:00.000","v":"188911"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2025-01-01T00:00:00.000","v":"126965"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2025-02-01T00:00:00.000","v":"101270"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2025-03-01T00:00:00.000","v":"106876"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2025-04-01T00:00:00.000","v":"102876"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2025-05-01T00:00:00.000","v":"112248"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2025-06-01T00:00:00.000","v":"158516"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2025-07-01T00:00:00.000","v":"215524"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2025-08-01T00:00:00.000","v":"236619"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2025-09-01T00:00:00.000","v":"122334"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2025-10-01T00:00:00.000","v":"139751"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2025-11-01T00:00:00.000","v":"111965"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2025-12-01T00:00:00.000","v":"142977"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2026-01-01T00:00:00.000","v":"103802"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2026-02-01T00:00:00.000","v":"96302"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2026-03-01T00:00:00.000","v":"94493"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2026-04-01T00:00:00.000","v":"112190"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2026-05-01T00:00:00.000","v":"138888"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2026-06-01T00:00:00.000","v":"156294"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2026-07-01T00:00:00.000","v":"242564"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2026-08-01T00:00:00.000","v":"240172"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2026-09-01T00:00:00.000","v":"142795"}
+,{"port_name":"Champlain Rouses Point","state":"New York","date":"2026-10-01T00:00:00.000","v":"151167"}
+,{"port_name":"Detroit","state":"Michigan","date":"2023-09-01T00:00:00.000","v":"523464"}
+,{"port_name":"Detroit","state":"Michigan","date":"2023-10-01T00:00:00.000","v":"535931"}
+,{"port_name":"Detroit","state":"Michigan","date":"2023-11-01T00:00:00.000","v":"508799"}
+,{"port_name":"Detroit","state":"Michigan","date":"2023-12-01T00:00:00.000","v":"550212"}
+,{"port_name":"Detroit","state":"Michigan","date":"2024-01-01T00:00:00.000","v":"436556"}
+,{"port_name":"Detroit","state":"Michigan","date":"2024-02-01T00:00:00.000","v":"448306"}
+,{"port_name":"Detroit","state":"Michigan","date":"2024-03-01T00:00:00.000","v":"533878"}
+,{"port_name":"Detroit","state":"Michigan","date":"2024-04-01T00:00:00.000","v":"482404"}
+,{"port_name":"Detroit","state":"Michigan","date":"2024-05-01T00:00:00.000","v":"560114"}
+,{"port_name":"Detroit","state":"Michigan","date":"2024-06-01T00:00:00.000","v":"554240"}
+,{"port_name":"Detroit","state":"Michigan","date":"2024-07-01T00:00:00.000","v":"649572"}
+,{"port_name":"Detroit","state":"Michigan","date":"2024-08-01T00:00:00.000","v":"691510"}
+,{"port_name":"Detroit","state":"Michigan","date":"2024-09-01T00:00:00.000","v":"551172"}
+,{"port_name":"Detroit","state":"Michigan","date":"2024-10-01T00:00:00.000","v":"570021"}
+,{"port_name":"Detroit","state":"Michigan","date":"2024-11-01T00:00:00.000","v":"527164"}
+,{"port_name":"Detroit","state":"Michigan","date":"2024-12-01T00:00:00.000","v":"583109"}
+,{"port_name":"Detroit","state":"Michigan","date":"2025-01-01T00:00:00.000","v":"462570"}
+,{"port_name":"Detroit","state":"Michigan","date":"2025-02-01T00:00:00.000","v":"398263"}
+,{"port_name":"Detroit","state":"Michigan","date":"2025-03-01T00:00:00.000","v":"473806"}
+,{"port_name":"Detroit","state":"Michigan","date":"2025-04-01T00:00:00.000","v":"429071"}
+,{"port_name":"Detroit","state":"Michigan","date":"2025-05-01T00:00:00.000","v":"475540"}
+,{"port_name":"Detroit","state":"Michigan","date":"2025-06-01T00:00:00.000","v":"494261"}
+,{"port_name":"Detroit","state":"Michigan","date":"2025-07-01T00:00:00.000","v":"579071"}
+,{"port_name":"Detroit","state":"Michigan","date":"2025-08-01T00:00:00.000","v":"619055"}
+,{"port_name":"Detroit","state":"Michigan","date":"2025-09-01T00:00:00.000","v":"485447"}
+,{"port_name":"Detroit","state":"Michigan","date":"2025-10-01T00:00:00.000","v":"522265"}
+,{"port_name":"Detroit","state":"Michigan","date":"2025-11-01T00:00:00.000","v":"475841"}
+,{"port_name":"Detroit","state":"Michigan","date":"2025-12-01T00:00:00.000","v":"494100"}
+,{"port_name":"Detroit","state":"Michigan","date":"2026-01-01T00:00:00.000","v":"415459"}
+,{"port_name":"Detroit","state":"Michigan","date":"2026-02-01T00:00:00.000","v":"398581"}
+,{"port_name":"Detroit","state":"Michigan","date":"2026-03-01T00:00:00.000","v":"483730"}
+,{"port_name":"Detroit","state":"Michigan","date":"2026-04-01T00:00:00.000","v":"474481"}
+,{"port_name":"Detroit","state":"Michigan","date":"2026-05-01T00:00:00.000","v":"540845"}
+,{"port_name":"Detroit","state":"Michigan","date":"2026-06-01T00:00:00.000","v":"527632"}
+,{"port_name":"Detroit","state":"Michigan","date":"2026-07-01T00:00:00.000","v":"617455"}
+,{"port_name":"Detroit","state":"Michigan","date":"2026-08-01T00:00:00.000","v":"691475"}
+,{"port_name":"Detroit","state":"Michigan","date":"2026-09-01T00:00:00.000","v":"539103"}
+,{"port_name":"Detroit","state":"Michigan","date":"2026-10-01T00:00:00.000","v":"563431"}
+,{"port_name":"Massena","state":"New York","date":"2023-09-01T00:00:00.000","v":"118849"}
+,{"port_name":"Massena","state":"New York","date":"2023-10-01T00:00:00.000","v":"118894"}
+,{"port_name":"Massena","state":"New York","date":"2023-11-01T00:00:00.000","v":"107059"}
+,{"port_name":"Massena","state":"New York","date":"2023-12-01T00:00:00.000","v":"110551"}
+,{"port_name":"Massena","state":"New York","date":"2024-01-01T00:00:00.000","v":"100723"}
+,{"port_name":"Massena","state":"New York","date":"2024-02-01T00:00:00.000","v":"103123"}
+,{"port_name":"Massena","state":"New York","date":"2024-03-01T00:00:00.000","v":"115091"}
+,{"port_name":"Massena","state":"New York","date":"2024-04-01T00:00:00.000","v":"114612"}
+,{"port_name":"Massena","state":"New York","date":"2024-05-01T00:00:00.000","v":"130995"}
+,{"port_name":"Massena","state":"New York","date":"2024-06-01T00:00:00.000","v":"129513"}
+,{"port_name":"Massena","state":"New York","date":"2024-07-01T00:00:00.000","v":"137294"}
+,{"port_name":"Massena","state":"New York","date":"2024-08-01T00:00:00.000","v":"134772"}
+,{"port_name":"Massena","state":"New York","date":"2024-09-01T00:00:00.000","v":"120846"}
+,{"port_name":"Massena","state":"New York","date":"2024-10-01T00:00:00.000","v":"129723"}
+,{"port_name":"Massena","state":"New York","date":"2024-11-01T00:00:00.000","v":"116035"}
+,{"port_name":"Massena","state":"New York","date":"2024-12-01T00:00:00.000","v":"115884"}
+,{"port_name":"Massena","state":"New York","date":"2025-01-01T00:00:00.000","v":"105888"}
+,{"port_name":"Massena","state":"New York","date":"2025-02-01T00:00:00.000","v":"91589"}
+,{"port_name":"Massena","state":"New York","date":"2025-03-01T00:00:00.000","v":"106523"}
+,{"port_name":"Massena","state":"New York","date":"2025-04-01T00:00:00.000","v":"108092"}
+,{"port_name":"Massena","state":"New York","date":"2025-05-01T00:00:00.000","v":"120102"}
+,{"port_name":"Massena","state":"New York","date":"2025-06-01T00:00:00.000","v":"121654"}
+,{"port_name":"Massena","state":"New York","date":"2025-07-01T00:00:00.000","v":"123015"}
+,{"port_name":"Massena","state":"New York","date":"2025-08-01T00:00:00.000","v":"119451"}
+,{"port_name":"Massena","state":"New York","date":"2025-09-01T00:00:00.000","v":"108265"}
+,{"port_name":"Massena","state":"New York","date":"2025-10-01T00:00:00.000","v":"119405"}
+,{"port_name":"Massena","state":"New York","date":"2025-11-01T00:00:00.000","v":"106884"}
+,{"port_name":"Massena","state":"New York","date":"2025-12-01T00:00:00.000","v":"107978"}
+,{"port_name":"Massena","state":"New York","date":"2026-01-01T00:00:00.000","v":"101025"}
+,{"port_name":"Massena","state":"New York","date":"2026-02-01T00:00:00.000","v":"95468"}
+,{"port_name":"Massena","state":"New York","date":"2026-03-01T00:00:00.000","v":"106592"}
+,{"port_name":"Massena","state":"New York","date":"2026-04-01T00:00:00.000","v":"113345"}
+,{"port_name":"Massena","state":"New York","date":"2026-05-01T00:00:00.000","v":"124203"}
+,{"port_name":"Massena","state":"New York","date":"2026-06-01T00:00:00.000","v":"123958"}
+,{"port_name":"Massena","state":"New York","date":"2026-07-01T00:00:00.000","v":"133771"}
+,{"port_name":"Massena","state":"New York","date":"2026-08-01T00:00:00.000","v":"126881"}
+,{"port_name":"Massena","state":"New York","date":"2026-09-01T00:00:00.000","v":"112685"}
+,{"port_name":"Massena","state":"New York","date":"2026-10-01T00:00:00.000","v":"123804"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2023-09-01T00:00:00.000","v":"40043"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2023-10-01T00:00:00.000","v":"41654"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2023-11-01T00:00:00.000","v":"36766"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2023-12-01T00:00:00.000","v":"38740"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2024-01-01T00:00:00.000","v":"27388"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2024-02-01T00:00:00.000","v":"31276"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2024-03-01T00:00:00.000","v":"35997"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2024-04-01T00:00:00.000","v":"33017"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2024-05-01T00:00:00.000","v":"39737"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2024-06-01T00:00:00.000","v":"43290"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2024-07-01T00:00:00.000","v":"53732"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2024-08-01T00:00:00.000","v":"67047"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2024-09-01T00:00:00.000","v":"41756"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2024-10-01T00:00:00.000","v":"47356"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2024-11-01T00:00:00.000","v":"45123"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2024-12-01T00:00:00.000","v":"42880"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2025-01-01T00:00:00.000","v":"31436"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2025-02-01T00:00:00.000","v":"26547"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2025-03-01T00:00:00.000","v":"25815"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2025-04-01T00:00:00.000","v":"22225"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2025-05-01T00:00:00.000","v":"25403"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2025-06-01T00:00:00.000","v":"29047"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2025-07-01T00:00:00.000","v":"37229"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2025-08-01T00:00:00.000","v":"43269"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2025-09-01T00:00:00.000","v":"28286"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2025-10-01T00:00:00.000","v":"32898"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2025-11-01T00:00:00.000","v":"30081"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2025-12-01T00:00:00.000","v":"32424"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2026-01-01T00:00:00.000","v":"22887"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2026-02-01T00:00:00.000","v":"22615"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2026-03-01T00:00:00.000","v":"25620"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2026-04-01T00:00:00.000","v":"25615"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2026-05-01T00:00:00.000","v":"32113"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2026-06-01T00:00:00.000","v":"33064"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2026-07-01T00:00:00.000","v":"43486"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2026-08-01T00:00:00.000","v":"46899"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2026-09-01T00:00:00.000","v":"30951"}
+,{"port_name":"Ogdensburg","state":"New York","date":"2026-10-01T00:00:00.000","v":"35014"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2023-09-01T00:00:00.000","v":"166896"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2023-10-01T00:00:00.000","v":"169597"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2023-11-01T00:00:00.000","v":"160940"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2023-12-01T00:00:00.000","v":"168482"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2024-01-01T00:00:00.000","v":"122520"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2024-02-01T00:00:00.000","v":"126885"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2024-03-01T00:00:00.000","v":"169561"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2024-04-01T00:00:00.000","v":"154078"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2024-05-01T00:00:00.000","v":"195407"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2024-06-01T00:00:00.000","v":"201761"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2024-07-01T00:00:00.000","v":"249943"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2024-08-01T00:00:00.000","v":"260520"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2024-09-01T00:00:00.000","v":"175124"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2024-10-01T00:00:00.000","v":"173737"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2024-11-01T00:00:00.000","v":"174928"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2024-12-01T00:00:00.000","v":"167991"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2025-01-01T00:00:00.000","v":"124743"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2025-02-01T00:00:00.000","v":"96059"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2025-03-01T00:00:00.000","v":"121666"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2025-04-01T00:00:00.000","v":"105689"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2025-05-01T00:00:00.000","v":"128262"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2025-06-01T00:00:00.000","v":"158352"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2025-07-01T00:00:00.000","v":"201686"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2025-08-01T00:00:00.000","v":"209555"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2025-09-01T00:00:00.000","v":"137940"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2025-10-01T00:00:00.000","v":"136675"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2025-11-01T00:00:00.000","v":"121508"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2025-12-01T00:00:00.000","v":"120735"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2026-01-01T00:00:00.000","v":"95471"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2026-02-01T00:00:00.000","v":"84559"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2026-03-01T00:00:00.000","v":"110447"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2026-04-01T00:00:00.000","v":"123125"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2026-05-01T00:00:00.000","v":"152647"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2026-06-01T00:00:00.000","v":"181485"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2026-07-01T00:00:00.000","v":"230835"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2026-08-01T00:00:00.000","v":"226354"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2026-09-01T00:00:00.000","v":"160284"}
+,{"port_name":"Port Huron","state":"Michigan","date":"2026-10-01T00:00:00.000","v":"148612"}]
