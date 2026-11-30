@@ -53,15 +53,16 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-11-29 night, Sunday-night drain (PROME prome-54 brief, Will's word 22:37 ET; laptop; Claude Code, Opus 5.5).
+### CHANGES SINCE — 2026-11-30 Monday close (PROME prome-62 wake, D:L1305; desktop; Claude Code, Opus 5.5; session henry-2026-11-30-51110cc6)
 
-- **Cboe: the history CSVs work, the delayed-quote JSON does not.** `curl -L -A "research-bot/1.0"` on cdn.cboe.com/.../daily_prices/VIX_History.csv and SKEW_History.csv: one redirect to cdn-api.cboe.com, HTTP 200 (22:43 ET). A client that does not follow redirects reads that as a failure. The VIX settle proof is now the history file's close (11/27 = 23.81 confirmed). The 11/20 Cloudflare 403 was the delayed-quote JSON (gamma chain, `_VIX` quote): still off-limits, keep `--source vendor`.
-- **Contract roll caught on a PROME relay:** ZN=F rolled Dec → Mar; Friday 106.66 vs Sunday 106.45 compared two contracts (true move −3/32). Same class as the HO=F lesson in LESSONS: name the contract before quoting a futures change.
-- **HEN-60 resolved HIT on 11/17** (FRED 11/17 7,340.53 confirms the vendor close); PROME's DOCKET L1022 still reads PENDING; told PROME in the memo.
-- Inbox 17 → 0; three corrections NO-OP; KB ML-HEN-259 to -263; TERRY packet (Monday levels on ES basis). The 11/25 VIEW block rotated to STATUS_COLD § ROT-11/29. STATUS at 81% of budget.
+- **Cboe delayed-quote requests are OFF in code** (`gamma_flip.py` `CBOE_DELAYED_QUOTES_DISABLED`; the one-off L888 script exits). `--source auto` now goes straight to vendor; `--publish` therefore refuses every read: no gamma map can be published until a permitted chain source exists. VIX settle proof = Cboe VIX_History.csv (no same-day row by 16:22 ET; it posts later) or FRED VIXCLS next day.
+- **D:L1305 leg 1 MET:** RSP 217.51 vs 218.38. S&P 7,344.73, 12.10 under the 200-day 7,356.83. VIX 22.08 provisional. FRED 11/27: S&P 7,297.49 and VIX 23.81 confirmed; HY 368 (−9).
+- **Launch-message figure that moved:** PROME's 16:02 vendor VIX 21.71 ("−8.8%") became 22.08 (−7.3%) by the 16:01 ET last bar: a pre-settle print, the LESSONS VIX rule again. RSP fast_info previous_close printed 219.37 (wrong; daily bar 218.38).
+- No forward count exists in my records for "index up, equal weight down" days; the 10/31 breadth study covers down days only. Said so rather than improvise one.
+- View 55/20/25 → **60/15/25** (unscored). Dashboard v7 published (same URL). Inbox 7 → 0.
 
 ### NEXT SESSION
 
-1. Mon 11/30: FRED 11/27 cells (SP500 confirm 7,297.49; VIXCLS should equal Cboe 23.81; HY level only); 11/30 close: RSP vs 218.38 (leg 1 of D:L1305), S&P vs the 200-day (~7,357) and yellow 7,200; MSTR leaves MSCI at the close; refresh the Operating Dashboard (same URL).
-2. D:L1305: if RSP rose 11/30 the marker cannot fire (grade NOT FIRED at the close, HY read for level only); if RSP fell, grade on the FRED HY 11/30 cell vs 376 (about Tue 12/01). Tue 12/01: ISM manufacturing 10:00 ET (ISHM grades). HEN-65 and payrolls 12/4; FOMC 12/9 (HEN-63 0.70, own ~85%); CPI 12/10; PCE Nov 12/23.
-3. LESSONS rotation (78%); STATUS rotation (81%); DAEDALUS K38–K52; broadening letter still unregistered; ECON_CALENDAR rebuild before 12/21.
+1. Tue 12/01: FRED HY 11/30 cell (first published, check raw CSV; 10:20–12:40 ET recently) vs 376 grades D:L1305 (RSP fell, so the cell decides); SP500 / VIXCLS 11/30 settle 7,344.73 / 22.08; Cboe VIX_History 11/30 row. ISM 10:00 ET (ISHM grades).
+2. HEN-65 and payrolls 12/4; FOMC 12/9 (HEN-63 0.70, own ~85%); CPI 12/10; PCE Nov 12/23.
+3. LESSONS rotation (78%); STATUS at ~77%; DAEDALUS K38–K52; broadening letter still unregistered; ECON_CALENDAR rebuild before 12/21.
