@@ -2,6 +2,8 @@
 
 **Last Updated:** October 29, 2026 — H2 FY2026 investment-plan interviews (Oct 15–26) integrated below; company balance/ESR disclosures remain September 14-reviewed. Latest weekly aggregate is in STATUS and does not identify insurers.
 
+⚠️ **Vintage banner (2026-11-29, PROME reader sweep row 8):** the ESR and balance figures here are the **September 14 review of FY2026 Q1 (June-end) disclosures**. The September-end (H1 FY2026) disclosures are customarily published in late November (INFERRED from the reporting calendar; not checked 11/29) and are **not yet read**. Read them by **2026-12-07**; until then cite ESR figures as June-end, never as current.
+
 **Current plans:** see § H2 FY2026 PLANS below (October 29). The October 20 Fukoku correction (30Y avoidance withdrawn) is folded into that table; the earlier text is in git history.
 
 **Purpose:** Dashboard for tracking Big 10 insurer positioning, FY2025 ESR disclosures, and repatriation signals. **Mechanics map** for JGB-loss / ESR / lifer behavior — the cross-border forced-repatriation leg of Channel 1 is now **RETIRED (v1.6, 2026-06-22 — supersedes the "DEFERRED STRUCTURAL BACKSTOP" framing throughout this doc; re-add ONLY on a direct foreign-SALES print across ≥2 windows at ≥2 of {Big-3 mutuals, Norinchukin}, JGB-30Y/ESR = accelerant only)** after 4-of-4 institutions grew US credit; J-ICS still affects domestic duration demand, with the conditional bid described below. *(Body sections below retain the dated DEFERRED-era evidence trail.)*

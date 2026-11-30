@@ -301,6 +301,11 @@ def merge_and_write(df, hourly=None):
         # an intraday partial. Let it land in TSV tomorrow when the day is fully closed.
         if date_str >= today_str:
             continue
+        # Skip Saturday (London date): FX is shut; the vendor emits a flat bar
+        # (O=H=L=C = Friday's close) that is not a session. Two such rows had
+        # entered the ledger (2026-09-19, 2026-11-28; PROME reader sweep 11/29 row 7).
+        if ts.weekday() == 5:
+            continue
         # NaN check (yfinance can return NaN rows for non-trading days)
         vals = [row["Open"], row["High"], row["Low"], row["Close"]]
         if any(v != v for v in vals):  # NaN != NaN
