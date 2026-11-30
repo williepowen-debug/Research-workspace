@@ -11,3 +11,15 @@ Verbatim rotation of the 2026-11-27 session block from STATUS.md (crc32 at rotat
 - **Combination watch:** KB-CYP-151 (`combo:supplier-route-to-banks`, SAP), KB-CYP-152 (`combo:ai-tooling-entry`, Spiegel's agentic-AI claim), KB-CYP-153 (cluster, untagged pending the proposed `us-outage-cluster` theme).
 - **Not worked (bounded brief):** boot leg 5's nine 14-day re-checks (023, 024, 028, 029, 038 and four more) and leg 9's Elmet Group 8-K 8.01 (11/24). **Blocks:** sap.com Trust Center, af.mil and bleepingcomputer.com 403; reuters.com refused; Allstate sites timed out (not bypassed).
 - **Resume list:** (1) leg 5 re-checks and Elmet 8-K. (2) WQ-678 Changelist B trims (optional). (3) CYP-05 letter issue (flagged 11/16). (4) Proposed combination theme `us-outage-cluster` (needs PROME's C4 check). (5) VSoft confirm or drop 12/03.
+
+## Second rotation 2026-11-29 (Sunday-night session)
+
+Verbatim rotation of the 2026-11-29 fix-now session block from STATUS.md (crc32 at rotation 11e70f0d, 1899 B, contiguous).
+
+**Last Updated: 2026-11-29 (PROME fix-now wave on Will's 13:29 ET word; boot 13:58 EST Sunday). Runtime Claude Code, Opus 5.5 (claude-opus-5-5). $0. 1 PROME packet drained (reader-sweep list, 5 rows); no WALTER card. No escalation row fired; no score, band, gate or prediction moved (25/40 raw, 16/40 adjusted). Record `research/2026-11-29_fix-now/RECORD.md`.**
+- **Suncoast Credit Union (068) CORRECTED:** the 11/03 law-firm post is about the August 2025 ransomware at Marquis Software Solutions, Suncoast's marketing vendor (CHK-10), notices from late November 2025, about 1,634 people (Maine and Washington AG figures as cited, SECONDARY); Suncoast's own systems not compromised. Not a 2026 incident, not the PHP wave.
+- **Leg 5 re-checks done for the rows a judgment rests on:** 046 MSUFCU (row 8 case, nothing new), 056 Fiserv (EDGAR to 11/29: no 8-K, 0 cyber hits), 057 Polymarket (Reuters names DebugBear on one unnamed source; observer losses $2.19M-$2.68M), 040 Citibank (vendor still unnamed). All stay REPORTED. **10 rows still past 14 days** (023, 024, 028, 029, 038, 042, 045, 049, 050, 054), none under a judgment or escalation row: due by the rule now, scheduled for the 12/03 session.
+- **Elmet Group 8-K (11/24) read:** a manufacturer's audited statements note a February 2026 cyber outage, not expected to be material. Not a bank or vendor; no row.
+- **KB stale-by pass** (12 rows) and **VX header** stamped 11/29; scores held. CYP-05 letter issue is closed by PROME's DOCKET L958 note (NO-VERDICT branch covers it, letter unedited).
+- **Blocks:** msufcu.org and mass.gov 403 (not bypassed).
+- **Resume list:** (1) the 10 leg 5 re-checks at the 12/03 session. (2) WQ-678 Changelist B trims (optional). (3) Proposed combination theme `us-outage-cluster` (needs PROME's C4 check). (4) VSoft confirm or drop 12/03. (5) GMO compensation totals 12/01 (its own session, not pre-graded).
