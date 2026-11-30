@@ -18,6 +18,7 @@
 - ✅ **Done 11/29:** inbox 16 of 16 (2 top-level, 14 WALTER; board_log 06:22Z; KB-299) · 4 NAMED corrections receipted NO-OP · MOFCOM 11/26 presser and Trade Council releases read at primary (KB-300, 301) · State Council market support and tape (KB-302) · NBS profits at primary (KB-303) · HKMA series and `VX-2.03/2.04` (KB-304) · combination items incl. Vanke, PBOC FSR, BoK, copper imports (KB-305) · `VX-2.01/2.05` refreshed · TERRY packet on KB-302/300.
 - **Watch to 12/07:** NBS PMI 11/30 (ZHA-23) · a numbered Chinese answer to s.301 · Vanke holder vote on the 12/15 note · WGC October central-bank buying (MIDAS's L822, ~12/04; ZHAO's SAFE gold leg is informed only) · China November trade data (GACC, ~12/07, date unconfirmed).
 - ⛔ **Access (root Data Hygiene, blocked sites):** MOFCOM's list API and SAMR's news list (HTTP 403, 11/17) are never re-tried; MOFCOM is read from its home page and article pages (worked 11/29). ccdi.gov.cn served a CAPTCHA 11/25: never re-tried. gov.cn's news list did not render to a plain client 11/29 (a 404 and a script-built page, not a refusal); the State Council 11/27 text is secondary until read elsewhere.
+- **Reader sweep 11/29 (PROME packet, 9 rows; full table in `PROME/inbox/2026-11-29_from-ZHAO_evening-wake-nbs-pmi.md`):** FIXED 1 (ZHA-06/07/10 due 12/31) · 2 (`VX-6.05` 451, KB-307) · 5 (matrix rows 2, 3 to Sep TIC) · 7 (CGB 1.591, gap ~335) · 9 (LPR 18th month; Brent) · 8 in part (MP Materials DROPPED). CANNOT FIX TODAY, by 12/07: 3 (V10/V11 need BRENT/HAWK Gulf inputs; stale-marked) · 4 (V5b with the November print; Vector 1 waits October TIC) · 6 (six old VX rows: refresh or freeze each) · 8 rest (CFETS series, ChinaBond primary, the Chinese-clock VX row).
 - **Still owed:** V5b rescore on the October cluster (KB-303 adds to it) · household-loan split and 70-city prices · Vector 1 rescore question · PBOC November operation notices for a net medium-term drain (KB-286) · MIDAS's US-to-China copper question (totals only, KB-305) · NEXT ACTIONS 12, 15.
 
 ---
@@ -36,7 +37,7 @@
 | **Belgium↔China flow rho** | **+0.048 (n=44)** · 24m +0.029 · LT +0.068 (as of 11/18) | rho < −0.5 = usable | 🟢 **PROXY STILL FALSIFIED** | ~zero every window; Sept again China sold while Belgium bought, at chance frequency · `VX-1.09`, KB-151, KB-289 |
 | Official vs Non-Official (all countries) | **Sep: official holdings $3,674.7B, −$80.9B MoM (4th fall); official net +$4.0B, LT +$27.6B, bills −$23.7B, LT valuation −$68.1B** · private LT +$53.1B | — | 🟢 | Holdings fell on price and bills, not coupon selling. **LIQUID's/SAM's to interpret; MIDAS reads the sign** · KB-289 |
 | Combined Anchor Selling | **Sep: China −$13.1B, Korea +$8.8B ⇒ −$4.3B** · **Q3 −$25.9B** | >$50B/qtr = 🔴 LIQUID | 🟢 **Q3 route NOT met** | China Q3 alone −$35.4B · Korea Sep **$139.9B** · `VX-7.01`/`2.07`, KB-289 |
-| Brent crude | **$88.76** (`BZ=F`, read 16:11 ET 11/18: last-trade/next-session, not a settle; contract label UNKNOWN) | Asia shock transmission | 🟠 | boot.py `BZ=F`. **HAWK/BRENT own the price** |
+| Brent crude | **$90.59** (`BZ=F`, fetch.py 19:02 ET 11/29: last trade 18:50 ET, evening session = the 11/30 session, not a settle; contract label UNKNOWN) | Asia shock transmission | 🟠 | boot.py `BZ=F`. **HAWK/BRENT own the price** |
 | Property / LGFV / banking | **source of truth = `workbook/VX.tsv`** | mixed | 🟠 | land sales, LGFV, NPL 🧊 |
 
 ### Currency / HK Peg
@@ -64,9 +65,9 @@
 | **FX reserves / gold** | **$3,405.2B** end-**Oct** (+$4.9B; SAFE: valuation) · gold **78.30 Moz**, +0.83 Moz ≈ **25.8 t**, largest 2026 add, 24th straight month | 🟢 reserves stable; gold buying still accelerating, through a ~6% October price fall (MIDAS's WQ-451 leg). SAFE primary; Jan–Oct series in VX | `VX-1.07`, KB-251 |
 | **Oct trade (nominal $)** | exports **+35.2%** ($412.3B) · imports **+41.6%** ($307.1B) · surplus **$105.3B** (cons ~$125.8B); Jan–Oct ~$1.04T · ICs +137.1% | 🟠 ⚠️ nominal, carriers not GACC tables (412) | KB-260 |
 | **Debt swap program** | **94% utilized** (~1.62T RMB H1'26) | 🟢 hidden debt −65% since end-2023; **the 6% headroom is the number to watch** | `VX-6.08` |
-| **PBOC main rate / LPR** | **1.25% overnight reverse repo, main policy rate since 11/02** (7d was 1.40%) / **3.00–3.50%, 17th mo held (10/20)** | 🟠 🔴 **ANCHOR CHANGED, desk 4 days late.** RMB 541B on day one. Not a conventional cut; lowers the framework floor 15bp. 7d becomes a multi-rate tender. PBOC notices 第211, 215号 read (11/06: RMB 226B at 1.25%). Next fixing 11/20 | `VX-6.06`, KB-238 |
-| **China 10Y CGB** | **1.61%** (11/11, TE, +1bp; 1-mo −7bp, 1-yr −21bp; 1.59 on 11/06) | 🟡 **ORANGE→YELLOW by the letter 11/11** (1bp above the 1.60 line; oscillating on it, secondary carrier, bands provisional). Lower = weak credit + cheaper funding, **not** haven demand. ChinaBond primary still owed | `VX-2.08`, KB-265 |
-| **China-US 10Y gap** | **~337bp** (US 4.98% Treasury 11/10 − China 1.61% 11/11; ~327 on 11/06) | 🟠 widening is all the US leg. ⛔ **NOT a yuan-pressure signal** (the yuan firmed the same days; `CLAUDE.md` §CGB). ⛔ **DIRECTIONAL ONLY** | `VX-2.09`, KB-265 |
+| **PBOC main rate / LPR** | **1.25% overnight reverse repo, main policy rate since 11/02** (7d was 1.40%) / **3.00–3.50%, 18th mo held (11/20, secondary, KB-296)** | 🟠 🔴 **ANCHOR CHANGED, desk 4 days late.** RMB 541B on day one. Not a conventional cut; lowers the framework floor 15bp. 7d becomes a multi-rate tender. PBOC notices 第211, 215号 read (11/06: RMB 226B at 1.25%); overnight 1.25% re-matched to 第231号 11/27. Next LPR fixing ~12/21 (the 20th is a Sunday; date unconfirmed) | `VX-6.06`, KB-238 |
+| **China 10Y CGB** | **1.591%** (11/26 close, ADB AsianBondsOnline; −0.1bp d/d, +0.8bp w/w, −25.2bp YTD; TE 1.61 on 11/11) | 🟠 **YELLOW→ORANGE by the letter 11/29** (0.9bp under the 1.60 line on a changed carrier; oscillating on it, bands provisional). Lower = weak credit + cheaper funding, **not** haven demand. ChinaBond primary still owed | `VX-2.08`, KB-307 |
+| **China-US 10Y gap** | **~335bp** (US 4.94% `^TNX` 11/27 − China 1.591% 11/26; ~337 on 11/11) | 🟠 widening is all the US leg. ⛔ **NOT a yuan-pressure signal** (the yuan firmed the same days; `CLAUDE.md` §CGB). ⛔ **DIRECTIONAL ONLY** | `VX-2.09`, KB-307 |
 
 ## CONVERGENCE MATRIX
 
@@ -75,8 +76,8 @@
 | # | Vector | Score | As-Of |
 |---|---|---|---|
 | 1 | Four-Anchor UST Selling | 🔴 5 | TIC **Sep'26**, pull 11/18 — ⚠️ held, not re-scored: China coupon selling fading (−$3.5B), Korea buying; no written rule moves it; rescore question owed |
-| 2 | Korea Crisis | 🟢 1 | won **11/11**; TIC Aug'26 · WALTER's Jan–Aug −$23.8B is LT-only; all-Treasury Feb–Aug −$3.6B, bills bought (KB-223) |
-| 3 | Custodial Arb. | 🟡 2 | Belgium Aug'26 |
+| 2 | Korea Crisis | 🟢 1 | won **11/27** (1,343.53); TIC **Sep'26** (Korea +$8.8B bought, KB-289), held · WALTER's Jan–Aug −$23.8B is LT-only; all-Treasury Feb–Aug −$3.6B, bills bought (KB-223) |
+| 3 | Custodial Arb. | 🟡 2 | Belgium **Sep'26** ($507.9B, FYI only, rho +0.048; KB-289), held |
 | 4 | LGFV/Banks | 🟡 2 | **rural-bank NPL 2.895% Q3-26, rising; the ≥2.9 watch NOT MET** (`VX-6.15`, KB-295); Guizhou/Zhengzhou canaries 🧊; swap Jun'26 |
 | 5 | Property Zombification | 🔴 **5 ↑** | **Oct 31** (KB-227 re-raise leg; prior cut 10/9) |
 | 5b | Domestic Demand / Broad Activity | 🟠 **3** | RatingDog **Aug**, NBS Aug 31 — ⚠️ held; October PMI cluster warrants a rescore, owed |
@@ -84,8 +85,8 @@
 | 7 | HK Peg Channel | 🟢 1 | **11/27** — spread GREEN (−81.8bp), USD/HKD 7.8365, off the weak edge; HELD, rescore if HKMA intervenes |
 | 8 | LNG/Energy Shock | 🔴 **4** | `VX-8.02` (new 10/29): TTF **€100.72** 10/28 (HANS) · Brent ~$110.7 · Qatar FM into Nov/Dec — 10/22 inputs were worse than the 9/17 score, but Brent reads $97.76 on 11/06 (contract unmatched): **4→5 question weaker, still open** |
 | 9 | USD/CNY pressure (two-way, `VX-2.11`) | 🟢 1 **(shows 2·A)** | fix **−1.13%** over 60 fixes 11/27; A-side not counted |
-| 10 | Gulf Recycl. | 🟡 2 | BRENT/HAWK Jul 4 |
-| 11 | Gulf Infra | 🟡 2 | BRENT/HAWK Jul 4 |
+| 10 | Gulf Recycl. | 🟡 2 | 🧊 **[STALE] BRENT/HAWK Jul 4** — inputs not refreshed since; score held, not re-measured (reader sweep 11/29) |
+| 11 | Gulf Infra | 🟡 2 | 🧊 **[STALE] BRENT/HAWK Jul 4** — as row 10 |
 
 > 📄 Per-vector commentary → `archive/STATUS_COLD_20261111.md` §ⓘ (and the cold files it names). V6 and V9 count the depreciation-defence side only; A-side intensity is shown, not added (KB-219).
 
@@ -132,7 +133,7 @@
 | ID | Prediction | Conf | Status |
 |----|-----------|------|--------|
 | ZHA-01 | USD/CNY breaks 7.30 | **18%** | OPEN — ledger governs; as-made pass done 9/18 (`reports/2026-09-18_WQ112_ASMADE_LEDGER_WRITE.md`) |
-| ZHA-06 / 07 / 10 | >250 banks consolidated · liquidity crunch forcing UST sales · petro-yuan >$5B | 72/70/40% | OPEN — none due inside 60d; see `PREDICTIONS.tsv` |
+| ZHA-06 / 07 / 10 | >250 banks consolidated · liquidity crunch forcing UST sales · petro-yuan >$5B | 72/70/40% | OPEN — **all resolve 2026-12-31** (with ZHA-01, 05); grade only after the window. ZHA-06 evidence: 451 announced mergers/dissolutions by 10/09 (CLS, vendor count, different basis from 7/16; `VX-6.05` RED by the letter, KB-307) |
 | ✅ resolved | ZHA-11/12/16/17/18/19/20/21 → `PREDICTIONS.tsv`; rows → `archive/STATUS_COLD_20261111.md` §ⓕ | | |
 | ⛔ ZHA-05 | Regional bank NPL >12% | 55% | **STUCK 10/29**: its 11.6% anchor was a segment figure, so the letter cannot discriminate (KB-220). Successor instrument `VX-6.15`; a new call waits for a base rate |
 | ✅ **ZHA-22** | Sep TIC China LT <0 | 60% | **RESOLVED YES 11/18** (LT −$3,457M), Brier 0.16 (KB-289) |
@@ -154,9 +155,9 @@
 10. 🟡 Low-priority carries (ag channel KB-170 · Korea caveats · DAEDALUS 10/14 items · ZHA-10 `Date_Made` · HK $9.33B June sale KB-140) → `archive/STATUS_COLD_20261111.md` §ⓗ.
 11. 🟡 **HK peg watch (new 10/29, KB-216):** USD/HKD 7.846 at the 7.85 weak edge, HIBOR-SOFR YELLOW. Tell = HKMA `market_activities` ≠ +0 / Aggregate Balance falling ⇒ rescore Vector 7, route LIQUID+PROME. Check at each boot (HKMA API, ~1 call).
 12. 🟠 **`VX` row owed for the Chinese clock** — `FLOW-15` exists, no vector tracks it. ⛔ next free id (8.01 is FROZEN).
-13. ⛔ **UNVERIFIED, do not cite:** the claim that China listed MP Materials / USA Rare Earth in June 2026. One secondary; CSIS did not corroborate. **Verify or drop — never repeat as fact.**
+13. 🪦 **DROPPED 11/29 (reader sweep row 8):** the claim that China listed MP Materials / USA Rare Earth in June 2026 — one secondary, CSIS did not corroborate, 72 days unverified. Not pursued; stays ⛔ do-not-cite.
 14. ✅ **Stale KB rows DONE 11/18** (KB-288): 123 by ZHAO's definition; 117 retired, 3 refreshed, 3 static. VX.tsv's 13 stale rows remain (boot.py §6).
-15. 🟠 **s.301 (new 11/25, KB-290):** read China Annex A's 'Scope Limitations' column and the July forced-labor FR text for China's rate (12.5% INFERRED); watch for the final notice (no date stated) and whether the 40% branch survives.
+15. 🟠 **s.301 (new 11/25, KB-290):** ✅ July forced-labor FR text READ 11/29 at the primary (91 FR 47318): China **12.5%** VERIFIED, so the proposal's step is up to +7.5 pts outside the annexes (KB-306). Still owed: which goods the forced-labor Annex II Part A exempts and China Annex A's 'Scope Limitations' column (annex tables are images in both FR forms); watch for the final notice (no date stated) and whether the 40% branch survives.
 
 ## BOTTOM LINE
 
