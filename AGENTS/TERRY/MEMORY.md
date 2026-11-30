@@ -4,7 +4,11 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-11-27 22:3x EST
+## Current pickup — 2026-11-30 17:2x EST
+
+Claude Code, Opus 5.5, PROME prome-62 daytime launch (D:L1278, D:L1282); closed on PROME's closeout ask. CRWV card NOT FIRED at the 11/30 close ($47.96 vs $48.00; 5Y 1,235 clean provisional MET; loan launched, not priced). WQ-782 A added a cancelled-read exit (card §8e; two points open to Will). VIX leg NOT MET (HY 368 [11/27]). Inbox 15 to 0, NO CARD each. Next: the FRED 11/30 cell about 10:20 ET 12/01 on the RSP-down branch; CRWV each session; loan pricing 12/3–12/4 voids the card by its letter. Read STATUS CURRENT STATE first.
+
+## Prior pickup — 2026-11-27 22:3x EST
 
 Claude Code, Opus 5.5, PROME prome-80 launch letter D:L1278 (VIX-down half session); closed on Will's word. VIX leg NO BUILD with written card conditions for 11/30–12/04; Robinhood capture transcribed (HYG card FILLED DIFFERENTLY; WILL-OWN CRWV 41P and USO 139C); owner grades 13 of 13; 4 PROME packets plus a closeout packet. Read STATUS CURRENT STATE first: Monday needs the 11/27 HY cell (about 10:30 ET), a fresh CoreWeave 5Y print, and the OPEC+ Sunday result.
 
