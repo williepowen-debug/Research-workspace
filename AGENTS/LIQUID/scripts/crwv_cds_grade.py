@@ -4,7 +4,12 @@ DTCC Public Price Dissemination SEC-regime cumulative credit files ($0, no login
 upfront on the 500bp fixed coupon to a CONVENTIONAL SPREAD. Born 2026-09-26 (LIQUID, first leg-2 grade).
 
     python3 crwv_cds_grade.py CACHE_DIR YYYY-MM-DD [YYYY-MM-DD ...]
-    (downloads any missing daily ZIP into CACHE_DIR; prints every CoreWeave print per day)
+    (downloads any missing daily ZIP into CACHE_DIR; reads ALL the files as one set; prints every live
+    CoreWeave print grouped by EXECUTION date, PROVISIONAL until two later weekday files are in the set)
+    python3 crwv_cds_grade.py --selftest
+    2026-11-29 repair (KB-LIQ-168): rows matched by name OR RED 239FAV* OR ISIN US21873S*; cancels and
+    corrections applied across every file read. Give the trade date AND the following daily files (weekend
+    files included) so late cancels are seen. IMPLEMENTED + TESTED 11/29; independent read owed (gate input).
 
 WARNING: NOT the ISDA CDS Standard Model. It approximates it: flat hazard; FLAT discount rate r
 (default 4%; the ISDA model uses the USD SOFR swap curve); R = 40% (the conventional-spread
@@ -110,39 +115,80 @@ def load(cache, day):
     return list(csv.DictReader(io.TextIOWrapper(z.open(z.namelist()[0]), encoding="utf-8", errors="replace")))
 
 
+MARKS = ("COREWEAVE", "239FAV", "US21873S")   # name, RED entity code, ISIN issuer prefix (KB-LIQ-168)
+KILL = ("CANC", "ERRO", "EROR", "TERM")
+FIX = ("CORR", "MODI")
+
+
+def is_crwv(x):
+    s = "|".join([x.get("Underlying Asset Name") or "", x.get("UPI Underlier Name") or "",
+                  x.get("Underlier ID-Leg 1") or ""]).upper()
+    return any(m in s for m in MARKS)
+
+
 def crwv_rows(rs):
-    # 2026-11-25: match the name in EITHER field (some rows carry it only in "UPI Underlier Name"),
-    # and look for corrections and cancels across ALL rows: 90 of 114 cancel rows on 11/25 had no name.
-    nm = lambda x: ((x.get("Underlying Asset Name") or "") + "|" + (x.get("UPI Underlier Name") or "")).upper()
-    cw = [x for x in rs if "COREWEAVE" in nm(x)]
-    live = {x["Dissemination Identifier"]: x for x in cw if x["Action type"] == "NEWT"}
+    # 2026-11-25: name in EITHER field; cancels searched across ALL rows by ID (90 of 114 cancel rows on 11/25
+    # had no name). 2026-11-29 (KB-LIQ-168): also match by RED 239FAV* and ISIN US21873S*, and pass the rows of
+    # EVERY file read as one list, so a cancel or correction in a later day's file reaches the trade it names.
+    # A correction id maps back to its root trade, so a cancel naming the correction kills the root.
+    rs = sorted(rs, key=lambda x: (x.get("Event timestamp") or "", x["Dissemination Identifier"]))
+    live = {x["Dissemination Identifier"]: x for x in rs if is_crwv(x) and x["Action type"] == "NEWT"}
+    root = {i: i for i in live}
     dead = set()
     for x in rs:
         o = x["Original Dissemination Identifier"]
-        if o in live and x["Action type"] in ("CORR", "MODI"):
-            live[o] = dict(x, _corr="CORR")
-        if o in live and x["Action type"] in ("CANC", "ERRO", "TERM", "EROR"):
-            dead.add(o)
+        if o not in root:
+            continue
+        r = root[o]
+        if x["Action type"] in FIX:
+            live[r] = dict(x, _corr=x["Action type"], _file=x.get("_file", live[r].get("_file")))
+            root[x["Dissemination Identifier"]] = r
+        elif x["Action type"] in KILL:
+            dead.add(r)
     return [(i, x) for i, x in live.items() if i not in dead]
+
+
+def later_weekday_files(exec_day, file_days):
+    return sum(1 for f in file_days if f > exec_day and D.fromisoformat(f).weekday() < 5)
 
 
 def main(cache, days):
     os.makedirs(cache, exist_ok=True)
+    rs, read = [], []
     for day in days:
         try:
-            rs = load(cache, day)
+            part = load(cache, day)
         except Exception as e:
-            print(f"{day} UNAVAILABLE ({e})")
+            print(f"{day} UNAVAILABLE ({e}): cancels or corrections it carries are NOT applied")
             continue
-        out = crwv_rows(rs)
-        print(f"{day}: {len(rs)} SEC credit rows; {len(out)} live CoreWeave prints")
-        for i, x in sorted(out, key=lambda p: p[1]["Execution Timestamp"]):
+        for x in part:
+            x["_file"] = day
+        rs += part
+        read.append(day)
+        print(f"file {day}: {len(part)} SEC credit rows")
+    out = crwv_rows(rs)
+    print(f"{len(read)} files read as one set; {len(out)} live CoreWeave prints (cancels/corrections applied "
+          f"across all files; grouped by EXECUTION date)")
+    by_day = {}
+    for i, x in out:
+        by_day.setdefault(x["Execution Timestamp"][:10], []).append((i, x))
+    for day in sorted(set(read) | set(by_day)):
+        prints = by_day.get(day, [])
+        n_later = later_weekday_files(day, read)
+        tag = "" if n_later >= 2 else f"  PROVISIONAL ({n_later} later weekday file(s) read; re-grade after 2)"
+        scope = "" if day in read else "  (trade date outside the files requested; reported late)"
+        print(f"{day} executed: {len(prints)} live CoreWeave prints{tag}{scope}")
+        for i, x in sorted(prints, key=lambda p: p[1]["Execution Timestamp"]):
             n = x["Notional amount-Leg 1"]
             flags = []
             if "+" in n: flags.append("CAPPED")
             if x["Non-standardized term indicator"] != "FALSE": flags.append("NONSTD")
             if x["Package indicator"] not in ("FALSE", "false", ""): flags.append("PKG")
-            mat = D.fromisoformat(x["Expiration Date"])
+            try:
+                mat = D.fromisoformat(x["Expiration Date"])
+            except ValueError:
+                print(f"  {x['Execution Timestamp'][:16]}Z id {i} — no readable maturity, skipped")
+                continue
             if mat.day != 20: flags.append("NONIMM")
             trade = D.fromisoformat(x["Execution Timestamp"][:10])
             try:
@@ -156,10 +202,66 @@ def main(cache, days):
             s = conv_spread(U, c, trade, mat) * 1e4
             sd = conv_spread(U, c, trade, mat, dirty=True) * 1e4
             print(f"  {x['Execution Timestamp'][:16]}Z id {i} mat {mat} {n:>11} cpn {c*1e4:.0f} "
-                  f"upfront {U*100:6.2f}pt -> {s:5.0f}bp (dirty {sd:5.0f}) {','.join(flags)} {x.get('_corr','')}")
+                  f"upfront {U*100:6.2f}pt -> {s:5.0f}bp (dirty {sd:5.0f}) {','.join(flags)} {x.get('_corr','')}"
+                  f" [file {x.get('_file','?')}]")
+
+
+def selftest():
+    """Synthetic rows for the KB-LIQ-168 repair. Each case names its category."""
+    def row(act, i, o="", name="", upi="", und="", ev="2026-11-24T15:00:00Z", ex="2026-11-24T15:00:00Z", f="2026-11-24"):
+        return {"Action type": act, "Dissemination Identifier": i, "Original Dissemination Identifier": o,
+                "Underlying Asset Name": name, "UPI Underlier Name": upi, "Underlier ID-Leg 1": und,
+                "Event timestamp": ev, "Execution Timestamp": ex, "_file": f}
+    ok = True
+    def check(label, cond):
+        nonlocal ok
+        ok &= bool(cond)
+        print(f"  {'PASS' if cond else 'FAIL'} {label}")
+    rs = [
+        row("NEWT", "A", name="COREWEAVE;INC."),                                   # ordinary: name
+        row("NEWT", "B", name="US21873SAC26", und="US21873SAC26"),                  # ISIN only
+        row("NEWT", "C", name="239FAVAA8", und="239FAVAA8"),                        # RED only
+        row("NEWT", "D", name="CoreWeave;Inc.", und="239FAV"),                      # killed in a LATER file, no name
+        row("EROR", "D-x", o="D", ev="2026-11-27T14:00:00Z", f="2026-11-27"),
+        row("NEWT", "E", name="CoreWeave;Inc."),                                    # corrected, then the CORR id cancelled
+        row("CORR", "E-c", o="E", name="CoreWeave;Inc.", ev="2026-11-24T16:00:00Z"),
+        row("CANC", "E-x", o="E-c", ev="2026-11-25T10:00:00Z", f="2026-11-25"),
+        row("NEWT", "F", name="CoreWeave;Inc."),                                    # corrected only: stays, carries CORR
+        row("CORR", "F-c", o="F", ev="2026-11-24T17:00:00Z"),
+        row("NEWT", "G", name="CORE SCIENTIFIC", und="21873Q"),                     # wrong owner: similar code, not CRWV
+        row("NEWT", "H", name="US21873SAC26", ex="2026-11-24T21:07:00Z", ev="2026-11-27T14:31:00Z", f="2026-11-27"),  # late re-report
+        row("EROR", "Z", o="NOT-CRWV"),                                             # unrelated cancel
+    ]
+    live = dict(crwv_rows(rs))
+    check("ordinary: name-matched trade is live", "A" in live)
+    check("ISIN-only row (US21873S*) matched", "B" in live)
+    check("RED-only row (239FAV*) matched", "C" in live)
+    check("cancel with no name, in a later file, kills the trade", "D" not in live)
+    check("overlap: cancel naming the CORRECTION id kills the root trade", "E" not in live)
+    check("correction replaces the trade and is tagged", live.get("F", {}).get("_corr") == "CORR")
+    check("wrong owner: Core Scientific with a 21873Q code is not matched", "G" not in live)
+    check("late re-report keeps its execution date 11/24", live.get("H", {}).get("Execution Timestamp", "")[:10] == "2026-11-24")
+    check("order-proof: shuffled input gives the same live set", set(dict(crwv_rows(list(reversed(rs))))) == set(live))
+    check("PROVISIONAL rule: 11/27 trade with only 11/28-29 weekend files read has 0 later weekday files",
+          later_weekday_files("2026-11-27", ["2026-11-27", "2026-11-28", "2026-11-29"]) == 0)
+    check("PROVISIONAL rule: 11/24 trade with 11/25, 11/26 (holiday weekday) and 11/27 read has 3 later weekday files",
+          later_weekday_files("2026-11-24", ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27"]) == 3)
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:          # no network: a cached non-zip file of >1000 bytes
+        with open(os.path.join(td, "sec_1999_01_01.zip"), "wb") as fh:
+            fh.write(b"<html>not a zip</html>" * 100)
+        try:
+            load(td, "1999-01-01")
+            check("missing information: an unreadable file raises (main prints UNAVAILABLE)", False)
+        except Exception:
+            check("missing information: an unreadable file raises (main prints UNAVAILABLE)", True)
+    print("SELFTEST", "PASS" if ok else "FAIL")
+    return 0 if ok else 1
 
 
 if __name__ == "__main__":
+    if len(sys.argv) == 2 and sys.argv[1] == "--selftest":
+        sys.exit(selftest())
     if len(sys.argv) < 3:
         print(__doc__)
         sys.exit(2)
