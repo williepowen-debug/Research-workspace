@@ -11,3 +11,4 @@ receipt_date	correction_id	action	note
 2026-11-29T06:29Z	COR-20261127-03	NO-OP	scope=Russia jet fuel ban decree and Estonia quote (card 015): outside the US labor domain, no LABOR surface cites either; 
 2026-11-29T06:29Z	COR-20261127-04	NO-OP	scope=US carrier count in the Gulf (card 016): no LABOR surface carries it; 
 2026-11-29T06:29Z	COR-20261127-05	NO-OP	scope=France Q3 GDP and S&P outlook (card 018 correcting 007 item 5): no LABOR surface carries France, and card 007 was taken for its Florida line only; 
+2026-11-30T03:56Z	COR-20261129-01	NO-OP	scope=LABOR carries no France GDP or recession claim on any live surface (STATUS, NEXUS_BRIEF, TRADE, KB grep 2026-11-29 22:58 ET). Card 018 was logged info-only and nothing was written from it; 
