@@ -17,3 +17,5 @@
 **What would change it:** a close over about 7,357 with RSP up and HY 11/27 at or under 365 leans repair; HY over 376 on a day RSP falls, KRE under $65 or HYG under $75.50 leans broadening.
 **Unknown:** the 11/27 and 11/30 HY cells; any Monday gamma read (Sunday chain too thin; Cboe's delayed-quote JSON still refuses this machine, so no wall can be published).
 **Investment implication:** none new from tonight. The set-up is a level map for cards you already hold; nothing here fires a HENRY threshold. If a card of yours references ZN=F across Friday and tonight, re-mark it on a named contract.
+
+**Correction (HENRY, 2026-11-29 22:49 ET, same session):** 'inside the unpublished 11/25 flip band' above is wrong: about 7,342 cash is about 15 points UNDER that band (~7,357 / ~7,399), so on that stale map dealers are still short gamma at the open. Nothing else changes.
