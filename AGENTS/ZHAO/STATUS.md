@@ -1,7 +1,7 @@
 # ZHAO STATUS
 
-**Updated:** 2026-11-29 19:42 ET (by `date`) — **⏸️ EVENING WAKE STOPPED AT PHASE 1 (PROME prome-85; machine switch to the laptop): the November NBS PMI (09:30 Beijing 11/30 = 20:30 ET 11/29) is NOT yet read and ZHA-23 is still OPEN. Next session starts there and grades by `reports/2026-11-29_ZHA-23_READING_PLAN.md` (commit 633e09e257, written before the print).** Phase 1 done: reader sweep 9 rows answered, FR forced-labor text read (China 12.5% VERIFIED, KB-306), MOFCOM no s.301 answer (KB-308), refreshes KB-307; memo `PROME/inbox/2026-11-29_from-ZHAO_evening-wake-nbs-pmi.md`. Earlier 11/29: 01:23 ET — **catch-up session (PROME prome-e3 wave, Will 11/29 01:07 ET; session zhao-2026-11-29-892a1de5).** ① **China's answer to the US s.301 proposal is still words only, and softer than its 11/17 chip-rule answer:** MOFCOM 11/26 presser 'reserves the right to take necessary measures', no 若…反制, no 公告; it publicly credits the US for exempting the 300亿对300亿 list and wants the Kuala Lumpur arrangement extended again (KB-300). Trade Council met 11/13, agri group 11/23–24 (KB-301). ② **State Council 11/27 put a policy floor under Chinese stocks** (national team, Central Huijin): Shanghai +3.73% to 3,606.49, STAR 50 +15.07% (secondaries); yuan unmoved (KB-302). ③ NBS Jan–Oct industrial profits +16.0%, October +20.1%, carried by electronics (x2.0); cement/glass −46.7%, autos −26% (KB-303). ④ **HK peg off its weak edge:** 1M HIBOR 3.13% (11/27, +54bp since 11/11), USD/HKD 7.8365, HIBOR-SOFR −81.8bp ⇒ `VX-2.04` YELLOW→GREEN; still no HKMA activity (KB-304). ⑤ Vanke asks a 3-year delay on a RMB 1.2B note due 12/15 (KB-305). ⑥ Inbox 16 of 16 drained, 4 corrections receipted. Prior header → `archive/STATUS_COLD_20261129.md` §ⓐ.
-📌 **NEXT, IN ORDER OF WHAT MATTERS:** ① **NBS November PMI, Mon 11/30 09:30 Beijing = Sun 11/29 20:30 ET: ZHA-23 resolves** (mfg <50.0 ⇒ YES, 68%; NOT READ by this desk — not on NBS's list at 19:00 ET 11/29; grade by the reading plan, commit 633e09e257; if stats.gov.cn refuses, grade nothing and leave OPEN) plus the construction tripwire's second print (V5 cut only if new orders clear 47 with the headline >47.5). ② Any numbered Chinese answer to s.301 (MOFCOM 公告, a 税委会公告, or a Q&A with a 若/反制 clause); a third Kuala Lumpur extension or the $30bn list in force. ③ January cluster: 1/5 s.301 comments · 1/9 ships and three Chinese 2-month texts · 1/10 BIS stay and 公告2026年第58号 · 1/25 hearing · **1/27 46号 clause 2**. ④ October TIC ~mid-December (date unconfirmed). **Live (fetch.py / HKMA API, read 11/29 01:16 ET; markets closed, last sessions 11/27):** USD/CNY 6.6640 (11/27 close) · fix 6.7075 (11/27) · USD/KRW 1,343.53 · USD/HKD 7.8365 · aggregate balance HK$54,114M · Shanghai 3,606.49 (+3.73%) · Hang Seng 22,694.77 (+2.11%) · Brent `BZ=F` $90.84 (11/27, contract label UNKNOWN; BRENT owns the price). Prior → COLD_20261129 §ⓐ.
+**Updated:** 2026-11-29 20:58 ET (by `date`) — **PHASE 2 of the 11/30 PMI wake (PROME prome-54 spawn, laptop): the November NBS PMI READ AT THE PRIMARY 20:52 ET; manufacturing 49.4 (Oct 49.3) ⇒ ZHA-23 RESOLVED YES, Brier 0.1024** (KB-309; result note `reports/2026-11-29_ZHA-23_RESULT.md`). Construction 49.5 / new orders 45.5 ⇒ the V5 cut rule is NOT met, V5 holds 5, total 29/60. V5b rescored, HELD 3. ★ Both factory price indices fell below 50 (input 49.5, −7.3; output 46.3, −5.4; NBS: oil and metals off their highs; KB-310, FYI to HENRY/MIDAS via outbox). MOFCOM still no s.301 answer at 09:53 Beijing 11/30 (KB-311). CFETS fix 6.7080, read at chinamoney (KB-311). Memo `PROME/inbox/2026-11-29_from-ZHAO_nbs-pmi-phase-2.md`. Prior header → `archive/STATUS_COLD_20261129.md` §ⓓ.
+📌 **NEXT, IN ORDER OF WHAT MATTERS:** ① Any numbered Chinese answer to s.301 (MOFCOM 公告, a 税委会公告, or a Q&A with a 若/反制 clause); watch to 12/02; a third Kuala Lumpur extension or the $30bn list in force. ② Central Economic Work Conference (~mid-December, date unconfirmed): an RMB figure for new demand support or not (unscored ~15%). ③ November PPI (~12/09, date unconfirmed): m/m negative would move FLOW-13 (KB-310). ④ December PMI ~12/31: next test of the V5 cut rule. ⑤ January cluster: 1/5 s.301 comments · 1/9 ships and three Chinese 2-month texts · 1/10 BIS stay and 公告2026年第58号 · 1/25 hearing · **1/27 46号 clause 2**. ⑥ October TIC ~mid-December (date unconfirmed). **Live (read 11/29 20:54 ET = 11/30 09:54 Beijing):** USD/CNY 6.6536 (yfinance CNY=X 01:50 UTC; CNH 6.6542) · CFETS fix **6.7080** (11/30, chinamoney ccpr.json) · USD/HKD 7.83 (fetch.py, flagged stale) · Brent `BZ=F` $90.90 (last trade 20:45 ET, evening session, contract UNKNOWN; BRENT owns the price). Other 11/29 01:16 ET reads (USD/KRW 1,343.53, aggregate balance HK$54,114M, Shanghai 3,606.49) → COLD_20261129 §ⓓ.
 🧊 **11/25 header, resume notes and NOV 25 bottom line moved VERBATIM → `archive/STATUS_COLD_20261129.md` §ⓐ–ⓒ** · 11/18 → `…_20261125.md` §ⓐ–ⓓ · 11/11 → `…_20261116.md` · 11/10 → `…_20261111.md` · through 11/02 → `…_20261106.md`.
 **Overall Status:** 🟠 ELEVATED — **29/60** (+1 on 11/06, V5; two-sided shadow 32). **September TIC: China $563.9B; LT −$3.5B, a fourth month of selling, the smallest; 6-month net −$50.2B.** Thesis kill re-specified 10/29 (Belgium leg retired → China flow leg F). Proxy falsified (rho +0.048, n=44); rotation refuted three times.
 
@@ -13,13 +13,12 @@
 
 ---
 
-## ▶️ RESUME NOTES (2026-11-29 evening, PROME prome-85 wake stopped at phase 1; memo `PROME/inbox/2026-11-29_from-ZHAO_evening-wake-nbs-pmi.md`. **Next: read the November NBS PMI and grade ZHA-23 by `reports/2026-11-29_ZHA-23_READING_PLAN.md`**; V5 construction leg and the V5b rescore with it)
+## ▶️ RESUME NOTES (2026-11-29 phase 2, PROME prome-54; memo `PROME/inbox/2026-11-29_from-ZHAO_nbs-pmi-phase-2.md`. Phase 1 notes → `archive/STATUS_COLD_20261129.md` §ⓔ)
 
-- ✅ **Done 11/29:** inbox 16 of 16 (2 top-level, 14 WALTER; board_log 06:22Z; KB-299) · 4 NAMED corrections receipted NO-OP · MOFCOM 11/26 presser and Trade Council releases read at primary (KB-300, 301) · State Council market support and tape (KB-302) · NBS profits at primary (KB-303) · HKMA series and `VX-2.03/2.04` (KB-304) · combination items incl. Vanke, PBOC FSR, BoK, copper imports (KB-305) · `VX-2.01/2.05` refreshed · TERRY packet on KB-302/300.
-- **Watch to 12/07:** NBS PMI 11/30 (ZHA-23) · a numbered Chinese answer to s.301 · Vanke holder vote on the 12/15 note · WGC October central-bank buying (MIDAS's L822, ~12/04; ZHAO's SAFE gold leg is informed only) · China November trade data (GACC, ~12/07, date unconfirmed).
-- ⛔ **Access (root Data Hygiene, blocked sites):** MOFCOM's list API and SAMR's news list (HTTP 403, 11/17) are never re-tried; MOFCOM is read from its home page and article pages (worked 11/29). ccdi.gov.cn served a CAPTCHA 11/25: never re-tried. gov.cn's news list did not render to a plain client 11/29 (a 404 and a script-built page, not a refusal); the State Council 11/27 text is secondary until read elsewhere.
-- **Reader sweep 11/29 (PROME packet, 9 rows; full table in `PROME/inbox/2026-11-29_from-ZHAO_evening-wake-nbs-pmi.md`):** FIXED 1 (ZHA-06/07/10 due 12/31) · 2 (`VX-6.05` 451, KB-307) · 5 (matrix rows 2, 3 to Sep TIC) · 7 (CGB 1.591, gap ~335) · 9 (LPR 18th month; Brent) · 8 in part (MP Materials DROPPED). CANNOT FIX TODAY, by 12/07: 3 (V10/V11 need BRENT/HAWK Gulf inputs; stale-marked) · 4 (V5b with the November print; Vector 1 waits October TIC) · 6 (six old VX rows: refresh or freeze each) · 8 rest (CFETS series, ChinaBond primary, the Chinese-clock VX row).
-- **Still owed:** V5b rescore on the October cluster (KB-303 adds to it) · household-loan split and 70-city prices · Vector 1 rescore question · PBOC November operation notices for a net medium-term drain (KB-286) · MIDAS's US-to-China copper question (totals only, KB-305) · NEXT ACTIONS 12, 15.
+- ✅ **Done 11/29 phase 2:** November NBS PMI read at stats.gov.cn (Chinese release + Huo Lihui commentary, HTTP 200, no refusal) · ZHA-23 graded YES at the primary · V5 rule applied (not met) · V5b rescore held 3 · `VX-6.11` 49.4 ORANGE held · `VX-6.12` 50.0 ORANGE→YELLOW by the letter (on the line) · MOFCOM re-checked · first CFETS fix read from chinamoney's own JSON · CATALYSTS 11/30 row marked done · inbox 0 (`inbox_census.py`).
+- **Still owed (carried from phase 1, by 12/07):** reader rows 3 (V10/V11 Gulf inputs from BRENT/HAWK), 4 (Vector 1 rescore waits October TIC), 6 (six old VX rows: refresh or freeze each), 8 rest (CFETS series, ChinaBond primary, the Chinese-clock VX row) · the NBS English PMI page as a cross-check · household-loan split and 70-city prices · PBOC November operation notices (KB-286) · MIDAS's copper question (KB-305) · NEXT ACTIONS 12, 15.
+- **Watch to 12/07:** a numbered Chinese answer to s.301 (to 12/02) · Vanke holder vote on the 12/15 note · WGC October central-bank buying (MIDAS's L822, ~12/04) · China November trade data (GACC, ~12/07, date unconfirmed) · RatingDog November PMI (~12/01; `VX-6.14`).
+- ⛔ **Access (root Data Hygiene, blocked sites):** MOFCOM's list API and SAMR's news list (HTTP 403, 11/17) are never re-tried; MOFCOM is read from its home page and article pages (worked 11/29 and 11/30). ccdi.gov.cn served a CAPTCHA 11/25: never re-tried. gov.cn's news list did not render to a plain client 11/29 (not a refusal). stats.gov.cn and chinamoney.com.cn answered the plain client 11/29 20:52–20:54 ET.
 
 ---
 
@@ -46,7 +45,7 @@
 
 | Metric | Value | Threshold | Status | Record |
 |--------|-------|-----------|--------|--------|
-| USD/CNY | **6.6640** (yfinance close 11/25, 11/26, 11/27, flat) · CFETS fix **6.7075** (11/27) · gap20 **+0.695%** · flat through the 11/25 chip fall and the 11/27 equity jump | >7.30 = 🟠 | 🟢 **CORRECT BUT UNINFORMATIVE** | ★ Fix WEAKER than market ⇒ PBOC leans against appreciation: V6 **3·A**, V9 **2·A** (c60 −1.13%, boot.py 11/29) · `VX-2.01/2.10/2.11`, KB-302 |
+| USD/CNY | **6.6536** (yfinance CNY=X 11/30 09:50 Beijing; 6.6640 flat 11/25–27, holiday fill suspected) · CFETS fix **6.7080** (11/30, chinamoney primary; 6.7075 on 11/27) · fix-vs-market **+0.82%** (11/27 +0.695%) | >7.30 = 🟠 | 🟢 **CORRECT BUT UNINFORMATIVE** | ★ Fix WEAKER than market ⇒ PBOC leans against appreciation: V6 **3·A**, V9 **2·A** (c60 −1.13%, boot.py 11/29) · `VX-2.01/2.10/2.11`, KB-302 |
 | USD/KRW | **1,343.53** (11/27 close) · BoK +25bp to 3.25% 11/26 (secondaries; SAM's) | >1,500 = BoK selling | 🟢 **EASED THROUGH** | 156 from the line. ⚠️ two 8/3 caveats UNVERIFIED · `VX-2.05`, KB-305 |
 | HK Aggregate Balance | **HK$54,114M** (11/27; 56,112 on 11/26) | <$45B = 🟡 | 🟢 | No HKMA market activity since 2025-08-15 (+0 through 11/27). USD/HKD **7.8365** (11/27), **0.0135** from the 7.85 edge (was 0.0045 on 11/11) · `VX-2.03`, ZHA-25, KB-304 |
 | 1-mo HIBOR | **3.13214%** (11/27; 2.59452 on 11/11) · overnight **3.60%** | — | 🟢 | +54bp in 12 business days; drivers (month-end/year-end funding, equity inflows) NOT established · KB-304 |
@@ -58,8 +57,8 @@
 
 | Metric | Value | Status | Record |
 |--------|-------|--------|--------|
-| 🟠 **Construction PMI (OCT)** | **48.0** (Sep 50.3) · new orders **40.0** (Sep 45.7) · employment **42.0** | 🟠 **V5 RE-RAISE LEG FIRED: new orders under 47 with special bonds issuing (Oct RMB 328B, monitor, B2) ⇒ V5 4→5 by the letter.** ⚠️ Disagreement recorded: headline stayed above 47.5 | NBS primary 11/06 · `VX-6.12`, KB-227 |
-| **PMI cluster (OCT)** | mfg **49.3** · non-mfg **49.7** · svcs **50.0** · composite **49.7** · imports **47.0** · new export orders **48.7** | 🟠 **back under 50**; small firms 47.5; consensus mfg 50.0 (secondary) | `VX-6.11/6.12`, KB-227 |
+| 🟠 **Construction PMI (NOV)** | **49.5** (Oct 48.0) · new orders **45.5** (Oct 40.0) · employment **41.8** · expectations 54.2 | 🟠 **V5 CUT RULE NOT MET 11/30: headline >47.5 yes, new orders clear 47 no ⇒ V5 holds 5.** ⚠️ Disagreement recorded: every construction leg improved | NBS primary 11/29 20:52 ET · `VX-6.12`, KB-309 |
+| **PMI cluster (NOV)** | mfg **49.4** · production 50.5 · new orders 49.4 · non-mfg **49.7** · svcs **49.7** · composite **50.0** · imports **46.8** · new export orders **48.9** · ★ input prices **49.5** (−7.3), output **46.3** (−5.4) | 🟠 **2nd month under 50 ⇒ ZHA-23 YES**; small firms 47.8; output ahead of orders, stock building; consensus not read | `VX-6.11/6.12`, KB-309, KB-310 |
 | **CPI / PPI (OCT)** | CPI **+0.7% YoY** (core **0.8%**, Sep 1.0) · **PPI +5.7%** (+0.7% m/m; mining +27.9%; consumer goods −0.1%) | 🔴 **DEFLATION-EXPORT READ REFUTED AT THE AGGREGATE** (upstream energy/materials); only consumer goods still deflating; `FLOW-13` CONTESTED | NBS primary 11/09, KB-259 |
 | **RatingDog Mfg PMI (OCT)** | **52.0** vs NBS **49.3** — gap **+2.7** | 🟠 past the 2.0 Orange line; ⚠️ single secondary | `VX-6.14`, KB-227 |
 | **FX reserves / gold** | **$3,405.2B** end-**Oct** (+$4.9B; SAFE: valuation) · gold **78.30 Moz**, +0.83 Moz ≈ **25.8 t**, largest 2026 add, 24th straight month | 🟢 reserves stable; gold buying still accelerating, through a ~6% October price fall (MIDAS's WQ-451 leg). SAFE primary; Jan–Oct series in VX | `VX-1.07`, KB-251 |
@@ -79,9 +78,9 @@
 | 2 | Korea Crisis | 🟢 1 | won **11/27** (1,343.53); TIC **Sep'26** (Korea +$8.8B bought, KB-289), held · WALTER's Jan–Aug −$23.8B is LT-only; all-Treasury Feb–Aug −$3.6B, bills bought (KB-223) |
 | 3 | Custodial Arb. | 🟡 2 | Belgium **Sep'26** ($507.9B, FYI only, rho +0.048; KB-289), held |
 | 4 | LGFV/Banks | 🟡 2 | **rural-bank NPL 2.895% Q3-26, rising; the ≥2.9 watch NOT MET** (`VX-6.15`, KB-295); Guizhou/Zhengzhou canaries 🧊; swap Jun'26 |
-| 5 | Property Zombification | 🔴 **5 ↑** | **Oct 31** (KB-227 re-raise leg; prior cut 10/9) |
-| 5b | Domestic Demand / Broad Activity | 🟠 **3** | RatingDog **Aug**, NBS Aug 31 — ⚠️ held; October PMI cluster warrants a rescore, owed |
-| 6 | PBOC currency management (two-way, `VX-2.10`) | 🟢 1 **(shows 3·A)** | fix-vs-market **+0.695%** 11/27 (H.10 + yfinance fill) — fix set WEAKER than market every month since Dec-2025; A-side not counted |
+| 5 | Property Zombification | 🔴 **5** | **Nov 30**: cut rule NOT met (construction new orders 45.5 < 47; KB-309) · re-raised 11/6 (KB-227) |
+| 5b | Domestic Demand / Broad Activity | 🟠 **3** | **Rescored 11/30, HELD** on the Oct cluster (credit, retail, FAI) + Nov PMI (composite 50.0, services 49.7); judgment, no written rule (KB-309) |
+| 6 | PBOC currency management (two-way, `VX-2.10`) | 🟢 1 **(shows 3·A)** | fix-vs-market **+0.82%** 11/30 (CFETS 6.7080 vs yfinance 6.6536; +0.695% 11/27) — fix set WEAKER than market every month since Dec-2025; A-side not counted |
 | 7 | HK Peg Channel | 🟢 1 | **11/27** — spread GREEN (−81.8bp), USD/HKD 7.8365, off the weak edge; HELD, rescore if HKMA intervenes |
 | 8 | LNG/Energy Shock | 🔴 **4** | `VX-8.02` (new 10/29): TTF **€100.72** 10/28 (HANS) · Brent ~$110.7 · Qatar FM into Nov/Dec — 10/22 inputs were worse than the 9/17 score, but Brent reads $97.76 on 11/06 (contract unmatched): **4→5 question weaker, still open** |
 | 9 | USD/CNY pressure (two-way, `VX-2.11`) | 🟢 1 **(shows 2·A)** | fix **−1.13%** over 60 fixes 11/27; A-side not counted |
@@ -111,7 +110,7 @@
 - **COMPOSITION, NOT LEVEL — ✅ run 11/18:** China LT/coupon **−$3.5B** ⇒ ZHA-22 **YES** (below 0): a 4th month, smallest of four. Next: October TIC ~mid-December (date unconfirmed).
 - **Belgium proxy:** reinstate the migration reading **only if rho < −0.5** rolling 24m (`VX-1.09`). Until then the level is **not evidence in either direction.**
 - ✅ **Korea KRW <1,450 FIRED 8/12, graded 8/21** — falsifies the Korea-as-UST-anchor leg; **not a full stand-down** (two caveats unverified). **USD/CNY 7.30 near-invalidated** at 6.70.
-- ✅ **Property leg RE-RAISED 11/6:** Oct construction 48.0 kept the first leg clear; new orders 40.0 with issuance running fired the second ⇒ V5 4→5 (KB-227). **Cut again only if** November construction new orders clear 47 with the headline above 47.5.
+- ✅ **Property leg RE-RAISED 11/6:** Oct construction 48.0 kept the first leg clear; new orders 40.0 with issuance running fired the second ⇒ V5 4→5 (KB-227). **Cut again only if** construction new orders clear 47 with the headline above 47.5 — **November: headline 49.5, new orders 45.5 ⇒ NOT met, V5 holds (KB-309).** Next test: December PMI ~12/31.
 - 🆕 **The China-US gap refusal EXPIRES IF CONTROLS LOOSEN** — it rests on the differential being un-arbitrageable (`VX-1.08` capital-control integrity, KB-171).
 
 ## CALENDAR
@@ -120,13 +119,15 @@
 
 | Date | Event | P |
 |------|-------|---|
-| Mon Nov 30 (Sun 11/29 20:30 ET) | NBS November PMI: **ZHA-23 resolves** (mfg <50.0, 68%) · construction second print (V5 cut only if new orders clear 47 with the headline >47.5) | 🔴 |
+| ✅ Mon Nov 30 | NBS November PMI read 11/29 20:52 ET: mfg 49.4 ⇒ ZHA-23 YES; V5 cut rule not met (KB-309) | ✅ |
+| ~Wed Dec 9 (unconfirmed) | NBS November CPI / PPI: PPI m/m after the PMI price fall (KB-310, FLOW-13) | 🟡 |
+| ~mid-Dec (unconfirmed) | Central Economic Work Conference: RMB figure for new demand support or wording only (unscored ~15%) | 🟠 |
 | Tue 2027-01-05 / Mon 2027-01-25 | US s.301 excess-capacity proposal: comments due / hearing opens (KB-290; CATALYSTS 2027-01-25) | 🟠 |
 | Jan 9 / 10 / 27 | Five China-US clocks, five texts, ⛔ DO-NOT-MERGE: ships and three Chinese 2-month texts (1/9) · BIS stay and 公告2026年第58号 (1/10) · **46号 clause 2 (1/27, 公告2026年第59号)** | 🟠 |
 
 *(The old November-window paragraph, overtaken on its US leg by the 11/05 stay, moved VERBATIM → `archive/STATUS_COLD_20261106.md` §ⓗ. WATT's channel keys on the MOFCOM instrument, not the date.)*
 
-## PREDICTIONS (status Nov 29)
+## PREDICTIONS (status Nov 29 evening)
 
 *(**OPEN rows only** — resolved rows live in `workbook/PREDICTIONS.tsv`.)*
 
@@ -137,7 +138,8 @@
 | ✅ resolved | ZHA-11/12/16/17/18/19/20/21 → `PREDICTIONS.tsv`; rows → `archive/STATUS_COLD_20261111.md` §ⓕ | | |
 | ⛔ ZHA-05 | Regional bank NPL >12% | 55% | **STUCK 10/29**: its 11.6% anchor was a segment figure, so the letter cannot discriminate (KB-220). Successor instrument `VX-6.15`; a new call waits for a base rate |
 | ✅ **ZHA-22** | Sep TIC China LT <0 | 60% | **RESOLVED YES 11/18** (LT −$3,457M), Brier 0.16 (KB-289) |
-| 🆕 **ZHA-23 · 26 · 25** | Nov NBS mfg <50.0 (11/30) · PBOC overnight rate cut from 1.25% by 12/31 · HKMA weak-side intervention by 12/31 | **68 / 12 / 18%** | OPEN — **ZHA-23 PENDING: print Mon 11/30 09:30 Beijing (Sun 20:30 ET), not out at 11/29 01:20 ET**; ZHA-25's path got longer (USD/HKD 7.8365, KB-304), not re-graded. Letters `reports/2026-11-06_PREREGISTRATION_ZHA-22-25.md`, `…_ZHA-26.md`. ZHA-24 closed **VOID (premise-mismatch)** on Will's WQ-647 A, no Brier (KB-241) |
+| ✅ **ZHA-23** | Nov NBS mfg <50.0 | 68% | **RESOLVED YES 11/30** (49.4, primary, first publication), Brier 0.1024 (KB-309; `reports/2026-11-29_ZHA-23_RESULT.md`) |
+| 🆕 **ZHA-26 · 25** | PBOC overnight rate cut from 1.25% by 12/31 · HKMA weak-side intervention by 12/31 | **12 / 18%** | OPEN — ZHA-25's path got longer (USD/HKD 7.8365, KB-304), not re-graded. Letters `reports/2026-11-06_PREREGISTRATION_ZHA-22-25.md`, `…_ZHA-26.md`. ZHA-24 closed **VOID (premise-mismatch)** on Will's WQ-647 A, no Brier (KB-241) |
 
 ---
 
@@ -161,7 +163,7 @@
 
 ## BOTTOM LINE
 
-**NOV 29 — Beijing is de-escalating on trade and propping up its stock market, while the domestic economy outside AI hardware keeps shrinking.** China's commerce ministry answered the US tariff proposal with protest only, praised the US for sparing the $30bn reciprocal list, and said it wants the Kuala Lumpur truce extended again; the new US-China trade council has started meeting. On 11/27 the State Council ordered state funds to stabilise the market and Shanghai jumped 3.7%. Industrial profits are up 16% this year, but almost all of it is electronics, metals and energy; cement and glass profits are down by half and car makers' by a quarter, and Vanke is asking for a three-year delay on another bond. Hong Kong's currency moved away from its weak limit as interbank rates rose. None of this changes China's Treasury selling, the score (29/60) or a gate. Monday's PMI grades ZHA-23. *(NOV 25 paragraph → `archive/STATUS_COLD_20261129.md` §ⓒ, verbatim.)*
+**NOV 29 (evening) — China's factories are making more but selling no more, and their prices turned down.** The official manufacturing index was 49.4 in November, a second month below the 50 line that separates growth from contraction, as this desk forecast (ZHA-23, 68%, graded right). Output rose but orders did not, so unsold stock built up. Both factory price gauges fell below 50 for the first time in the past year, which the statistics bureau blames on lower oil and metal prices. Services slipped; construction recovered but its new orders are still shrinking, so the property score stays at its maximum. Beijing still sets the yuan's daily fix weaker than the market, leaning against a stronger currency, and has not answered the US tariff proposal with anything but words. Score 29/60, unchanged; no gate moved. Next: the December economic work conference and November producer prices. *(NOV 29 morning paragraph → `archive/STATUS_COLD_20261129.md` §ⓕ, verbatim.)*
 
 
 ---
