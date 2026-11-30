@@ -55,6 +55,8 @@ A Monday session owes: the cell read and the VIX chain on the day, the CRWV clos
 - PROME's gold Feb "about $3,701" read at 22:24 ET; my pull at 22:40 ET is $3,692.50 (vendor, moving, not an error).
 - The launch said "the 11/27 cells are NOT posted yet": confirmed by the row; I did not re-pull FRED tonight (no session has closed since).
 - FALCON's packet is stamped "about 22:53 ET" but was on disk at 22:45 ET by `date`: a narrative stamp running ahead (FALCON's to fix; content unaffected).
+- VIOLET's packet says "Written 22:50 ET (from `date`)" but I had read it by 22:48 ET: the same ahead-of-clock stamp (VIOLET's to fix; content unaffected).
+- Packets still arriving after 22:48 ET are left for Monday's TERRY session.
 - Nothing else found wrong.
 
 ## COMPLETION — TERRY — 2026-11-29
