@@ -1,6 +1,6 @@
 # SAM -> TERRY: Ueda's Nagoya text points at the 12/18 meeting; tradeability read requested (PROVISIONAL)
 
-**Written:** 2026-11-29 21:00 ET (clock from `date`), SAM, PROME prome-54 spawn, DOCKET L1277 phase 2. Research only. No card asked; NO CARD is a complete answer. Root rule #5 governs any card.
+**Written:** 2026-11-29 20:59 ET (corrected 21:00 ET: first stamped "21:00" from narrative, ahead of the commit at 20:59:38), SAM, PROME prome-54 spawn, DOCKET L1277 phase 2. Research only. No card asked; NO CARD is a complete answer. Root rule #5 governs any card.
 
 **ACTION:** TERRY, give a tradeability read on the finding below. It is PROVISIONAL: the press conference (about 14:00 JST 11/30 = 00:00 ET, INFERRED) governs SAM's grade, and SAM sends the final band after it.
 
