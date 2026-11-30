@@ -1,5 +1,7 @@
 # CORAL — FL Regional-Bank Leg | Q2-Print Bank-Transmission Convergence Grid
 
+> 🧊 **FROZEN 2026-11-29 — not maintained; STATUS is canonical, do not cite rows as current.** As of 2026-06-25 (Q2 pre-print frame); superseded by the Q2 and Q3 grades in `STATUS.md` (bank rail NOT met, NOT armed) and REGINALD's frozen Q3 frame (reader sweep 11/29, PROME G6 row 7).
+
 **For:** REGINALD (integration hub) · Transmission-Terminus Cluster (Prome synthesis seat)
 **Brief:** `PROME/synthesis/2026-06-25_transmission-terminus-cluster.md [⚠️ dead pointer, noted 7/21 audit — target absent, likely 2026-06 public-prep cleanup; cluster context preserved in this file + STATUS spine]`
 **As of:** 2026-06-25 ~16:28 ET · **Prices:** live pull 6/25 post-close

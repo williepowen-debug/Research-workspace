@@ -1,5 +1,7 @@
 # CORAL — Per-Metro Convergence Grid
 
+> 🧊 **FROZEN 2026-11-29 — not maintained; STATUS is canonical, do not cite rows as current.** Grid as of 2026-07-17 with 7/21 annotations; the promised post-Q2 rebuild was never run (reader sweep 11/29, PROME G6 row 7). Current per-metro reads live in `STATUS.md` and `STATUS_DETAIL.md`.
+
 **Built:** 2026-07-17 (CORAL) — the multi-session open build item, seeded by the ATTOM H1-2026 foreclosure print (Jacksonville named = a grid-cell datum, not just a state read).
 **Purpose:** CORAL's edge is the geography-convergence read — no other agent sees ALL of Florida's channels stacking on the SAME metros. This grid is where per-metro channel-stacking is scored. Rows = FL metros; columns = the stress channels; a metro "lights up" when multiple channels stack on it.
 **Owner doc:** live per-metro state. STATUS carries the summary read; this carries the grid. Reconcile shared metrics (foreclosure, migration, inventory) to ONE figure with HOMER (housing mechanics) / MARCO (migration/tourism).
