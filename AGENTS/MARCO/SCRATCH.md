@@ -1,31 +1,31 @@
-# MARCO SCRATCH — session 43 (dark-desk catch-up)
-**Last Updated:** 2026-11-29 01:3x ET — spawned by PROME prome-e3 (session `marco-2026-11-29-892a1de5`) on Will's 11/29 01:07 ET word to catch up dark desks. Bounded; commits by exact path; NOT pulled, NOT pushed (PROME pushes after the wave).
+# MARCO SCRATCH — session 44 (Sunday-night drain)
+**Last Updated:** 2026-11-29 22:5x ET — spawned by PROME prome-54 (laptop) on Will's 11/29 22:37 ET word ("look for any agents that have unread inbox or incomplete tasks and spawn them tonight"). Bounded; commits by exact path; NOT pulled, NOT pushed (PROME pushes after the wave).
 
-## CHANGES SINCE (11/25 → 11/29)
-- St. Johns: DeLand 6.38 ft vs 6.33 record, Sanford 9.04 ft vs 8.96 record (NWS 23:30 ET 11/28, provisional, per PROME's brief; AEOLUS/CORAL own). Second disaster request (Seminole, Volusia, Broward, Orange, Flagler, Putnam) still pending at CORAL's 00:13Z 11/28 read.
-- Published since: StatCan Q3 BOP (11/27, annual revision to 2023), NTTO October Preliminary, BTS August T-100. Not yet: Banxico October, LVCVA October, MIA own October.
-- United Fidelity Bank failure 11/27 (CORAL: no flood-county overlap) — not MARCO's.
+## CHANGES SINCE (s43, 11/29 01:3x ET → now)
+- St. Johns: Sanford 9.12 ft vs 8.96 record, DeLand 6.43 vs 6.33 (NWPS provisional 21:30 ET 11/29, CORAL's read); NWS: Sanford 9.2 to 12/03, DeLand crest 6.6 on 12/02–12/04. DR-4957-FL (declared 11/26, found by CORAL) answered the second request: emergency-work aid incl. Seminole, Volusia, Orange; household aid only Brevard and Broward.
+- Not yet posted at 22:5x ET: LVCVA October, Banxico October, MIA own October.
 
 ## WHAT I DID
 | Item | Result |
 |---|---|
-| Inbox | WALTER lane 4 → 0 (board_log rows, `git mv` to processed); top-level 0 → 0 |
-| NTTO Oct | −19.31% vs 2019, `VX-1.02` CRITICAL unchanged; YoY −7.24% base effect; Florida −2.71% (`KB-IVF-48`) |
-| BTS Aug | All three raw negative, index −6.34% ELEVATED, CONFOUNDED; July revised, MIA +0.08% (`KB-APT-51`) |
-| StatCan Q3 | US travel spending −13.32% 2-yr; Q2 revised to −5.53% YoY (was +1.2%) — corrects `KB-CAN-48` (`KB-CAN-54`) |
-| Flood Q5 (L1243) | `KB-FLI-12`: nothing measured; forward view unscored; TERRY: no implication |
-| Housekeeping | KB duplicate IVF-44 → IVF-47 (11/16 row) and cites repointed; allowlist L17–L21 re-verified, expiry → 2027-02-28; STATUS rotated 85% → 70% (`_archive/STATUS_rotated_s43_20261129.md`); docket 2 passed rows pruned, 2 added, sorted |
-| Grades | None. MAR-28, MAR-29, MAR-30 PENDING (prints not out) |
+| Inbox | census 1 top + 1 WALTER → 0 + 0. SIG-W-20261129-007 `noted` (board_log); PROME reader-sweep packet worked, both `git mv` to processed |
+| Dated rows | MAR-30 (L988), MAR-28 (L986) re-checked, not posted ⇒ PENDING. MAR-29 (L987) lands Fri 12/4 08:30 ET. L1288 wake: AZ-01 Realtor.com Nov ~12/4 |
+| Reader sweep | 6 rows: BOTTOM LINE to October; VX-2.03, FL-01, 3.02, TX-02, FL-03 refreshed to October, no band moved (`KB-WFD-32`, `KB-IMG-40`); CA re-check date fixed; banner not a defect; VX-1.03 BEA NOT refreshed (owed) |
+| Flood | One figure with CORAL; `KB-FLI-13` corrects FLI-12's "second request pending"; FL Realtors Nov re-dated to 12/16 (CORAL's publisher-stated date) |
+| Charter | WQ-678 A and WQ-712/719 lines HELD again: the instruction reached this session by PROME's message |
+| Grades | None. TERRY: nothing material, no packet |
 
 ## NEXT SESSION
-- ~11/30 LVCVA October (`MAR-30`, RevPAR YoY < 0) · ~12/1 Banxico October (`MAR-28`, count ≤ −5.00%; line 13,583.6k) · 12/3 H-2A court reports · **12/4 BLS November CPS (`MAR-29`, `SDL-01`, THESIS pre-reg)** · 12/4 Realtor.com Nov (`AZ-01`) · ~mid-Dec FL DOS voter rolls by county, November (first county read for the flood) · 12/17 CA check (close if nothing) · ~12/18 BLS state Nov (`VX-2.06`) · ~12/21 FL Realtors Nov, MIA own Oct+Nov, Amendment 3 certification · ~12/28 NTTO Nov + BTS Sep.
-- Charter lines still HELD for Will's own word in a MARCO window: WQ-712/719 (CLAUDE.md L57 "MANDATORY every session") and WQ-678 A14/A15; then `ID-01` THESIS/CHANGELOG promotion.
+- ~11/30–12/3 LVCVA October (`MAR-30`, RevPAR YoY < 0.0%; NO-VERDICT if not posted by 12/31) · Tue 12/1 Banxico October (`MAR-28`, count ≤ −5.00%, line 13,583.6k; `tools/banxico_monthly.py`) · 12/3 H-2A court reports · **Fri 12/4 08:30 ET BLS November CPS (`MAR-29`, `SDL-01`, THESIS pre-reg)** · ~12/4 Realtor.com Nov (`AZ-01`) · ~mid-Dec FL DOS voter rolls by county, November (first county read for the flood) · **12/16 FL Realtors Nov** · 12/17 CA check · ~12/18 BLS state Nov (`VX-2.06`) · ~12/21 MIA own Oct+Nov, Amendment 3 certification · ~12/28 NTTO Nov + BTS Sep.
+- VX-1.03 BEA travel exports refresh (through Aug; reader sweep #3 remainder).
+- Charter lines still HELD for Will's own word in a MARCO window: WQ-712/719 and WQ-678 A14/A15; then `ID-01` THESIS/CHANGELOG promotion.
 - PREDICTIONS archive pass: move MAR-11 to the resolved set.
 
 ## OPEN THREADS
-- MIA October own report: 404 at every known path 11/25 and 11/29 — find the new path or wait for the index.
-- MEMORY.md at 73% of budget (524 B headroom to the rotate trigger) — next lesson added there needs a rotation first.
-- NV GCB path; `h2a_pull.py` needs .venv (~3 min); `fl_migration_proxies.py` FLDOE leg overdue (Survey 2 ~Dec); `mia_airport_reported.tsv` duplicate rows.
+- MIA October own report: index lists through September (22:5x ET 11/29).
+- STATUS at 74% of budget (292 B to the 75% trigger) — next addition needs a rotation first. MEMORY.md at 73%.
+- NV GCB path; `h2a_pull.py` needs .venv; `fl_migration_proxies.py` FLDOE leg overdue (Survey 2 ~12/15); `mia_airport_reported.tsv` duplicate rows.
+- SFB (Seminole) and DAB (Volusia) BTS reads would be a new direction — returned to PROME in the 11/29 memo, not started.
 
 ## MAIL
-Inbox empty. Sent: TERRY (`AGENTS/TERRY/inbox/2026-11-29_to-TERRY_MARCO-catch-up-tradeability.md`, four findings, no implication), PROME (`PROME/inbox/2026-11-29_from-MARCO_catch-up.md`). No WALTER signal (no threshold fired).
+Inbox empty. Sent: PROME (`PROME/inbox/2026-11-29_from-MARCO_sunday-night.md`). No TERRY packet (nothing material). No WALTER signal (no threshold fired).
