@@ -20,6 +20,8 @@ Launched by Will 20:55 ET (hook clock). Prior WALTER session walter-5b (desktop)
 | 8 | registry refresh deferred to closeout step 13 (ZHAO, SAM changed tonight) |
 | 9, 9a, 9b | REQ-PROME-20261016 still open (PROME DOCKET L1148); corrections check 0; ORCH_INFLIGHT read: IN-FLIGHT rows are not a doorbell basis |
 
-Dispatches: SIG-W-20261130-003 and -004 at 02:01:08Z, commit d9192164e1. Anchor IRAN_WAR.md ladder item 8 re-stamped to ~12/07 (header already said so; the line still said 11/30).
+Dispatches: SIG-W-20261130-003 and -004 at 02:01:08Z, commit 5818bdbdf2 (an earlier draft of this line named d9192164e1, PROME's commit that landed between; the hash was read from HEAD, not from my commit). Anchor IRAN_WAR.md ladder item 8 re-stamped to ~12/07 (header already said so; the line still said 11/30).
 
 Boot: COMPLETE on operations except 7h (bookmarks, token failure) and step 8 (deferred); reads COMPLETE.
+
+PROME prome-54 message 21:02 ET: SAM and ZHAO phase 2 closed. ZHAO read NBS at the primary (stats.gov.cn t20261130_1965955; PROME re-fetched 21:01 ET, 49.4). Card 003's "NBS page not read" stays true of WALTER; every figure on it matches ZHAO's primary read, so no correction row (WALTER's call, offered by PROME). ZHAO's outbox FYI to HENRY and MIDAS (price indices 49.5 and 46.3) is covered by card 003, which already carries both figures to both desks: DUP, no further routing. SAM card 004 unread (SAM closed 21:00 ET); press conference and MOF total go to a fresh SAM session, Monday unless Will asks tonight.
