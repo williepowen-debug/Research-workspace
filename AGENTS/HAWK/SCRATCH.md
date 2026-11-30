@@ -1,49 +1,48 @@
-# HAWK SCRATCH — November 29, 2026
+# HAWK SCRATCH — November 29, 2026 (night)
 
-**As of:** written 13:56 ET (from `date`); session start 13:45 ET. Claude Code / Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. PROME prome-9b fix-now wave (Will 11/29 13:29 ET, "go"). Research only: zero dollars, no order, no level, gate, band or letter changed.
+**As of:** written 22:50 ET (from `date`); session start 22:40 ET. Claude Code / Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. PROME prome-54 Sunday-night wave (Will 22:37 ET). Research only: zero dollars, no order, no level, gate, band or letter changed.
 
 ## CURRENT MARKS (one line)
 
 - No trade book. VEN G; TWN/TWNMIL/IRAQ/FININFRA Y; TRADE01/TRADE02/CODIF/EURMIL O; SULPHUR R (historical carry); CEASEFIRE superseded. No mark moved. Open: HAW-22 (65% UNCALIBRATED; undisclosed damage can produce a misleading CONFIRM — a CONFIRM on this letter is a claim about what was DISCLOSED, never about capacity), HAW-23 55%, HAW-24 20%, HAW-25 14%, HAW-26 10% (none met at the 11/29 lane search).
 
-## CHANGES SINCE LAST SESSION (11/27 10:05 ET → 11/29)
+## CHANGES SINCE LAST SESSION (11/29 13:56 ET → 22:50 ET)
 
-- **OSPREY killed C3 11/27**, limb 1 only, on HAWK's limb 2 (c) NOT MEASURED; Russia 5 / 5 / ⚪1; C1 leg A earliest 12/10 (was 12/02); runs 2.6–2.7 mb/d at 11/23, 20-year low (OSPREY, Rystad via Bloomberg).
-- **Gulf (FALCON 11/27):** Ras Tanura loading halt reported 11/26, still one report; CENTCOM disabled Pacific Archer 11/26; Iran claims escorted breakout under way (unconfirmed); Kun Peng hit 11/25.
-- **OPEC+ seven 11/29:** no January 2027 number (BRENT outcome 3); producers claim shipping and insurance above one third of cargo value.
-- **ONE CONTINUITY transited Suez 11/15** (FE1; full container return expected Q1 2027).
-- **FLOW-21 Q3 falsifier NOT MET** (BW LPG, DHT, INSW, STNG away; Dorian marginally toward).
-- Correction: Zakharova's "act of madness" quote is not on Russian primaries (KB-559 corrected by KB-564).
+- **Claims only (WALTER 012, 015, 001, 014; FALCON graded 22:47 ET, `8cf75eeb51`):** Houthis claim Jeddah port and Ghawar-chain gas plants (Shedgum, Uthmaniyah, Hawiyah) 11/28–29; Aramco and SPA neither confirm nor deny (BRENT 02:18Z 11/30). FALCON: gas plants OUT of its production rung even if confirmed; FAL-08 needs a stated crude loss. Four Iranian mine claims 11/28–30, no hull named. No escorted convoy observed.
+- **Brent reopened flat** (BRENT: February BZG27 91.20 at 21:04 ET vs 90.84 Fri, vendor bars; BZG27 pinned from Mon 11/30).
+- **OSPREY 11/29:** C2 one print from 5 → 4 (Bloomberg 4-wk 3.9 mb/d to 11/15).
+- **OPEC+ (BRENT):** no quota for January to March; next production decision 6 June 2027.
 
 ## WHAT I DID THIS SESSION
 
-Boot: root CLAUDE.md (4 pages to eof), AGENTS.md (1), USER.md (3), HAWK CLAUDE.md (4) via boot_read.py; STATUS, SCRATCH, LESSONS read whole; OPEN predictions scoped; GIT procedures read. No pull (wave rule). Checks: ledger staleness rc 0; corrections rc 1 → three receipts written, rc 0; derived freshness rc 1 → diffs read (OSPREY STRIKES and brief, FALCON brief, FALCON and OSPREY WARRISK working-tree re-pulls), aggregates passed, recorded, PASS. Reader's list (PROME packet) worked: 19 CATALYSTS rows dispositioned; 13 STATUS-cited stale KB rows dispositioned; FLOW-21 Q3 test run; war-risk aggregate restamped. Inbox drained 11 → 0. KB-561..566. STATUS 11/29 current read (11/26 block and 11/18 read rotated verbatim to `archive/STATUS_ROTATED_2026-11-29.md`). NEXUS brief rewritten. Packets: TERRY (FLOW-21 Q3, Gulf escort watch), PROME memo.
+Boot: root CLAUDE.md (4 pages to eof), AGENTS.md (1), USER.md (3), HAWK CLAUDE.md (4) via boot_read.py; STATUS, SCRATCH, LESSONS whole; FALCON brief whole, OSPREY brief diff plus remainder (lines cut at 700 characters). No pull, no push (wave rule). Checks: ledger staleness rc 0; corrections rc 1 → COR-20261130-03 NO-OP, rc 0; derived freshness rc 1 twice (OSPREY brief, then FALCON's 22:48 commit) → read, reconciled, recorded, PASS. Inbox 7 → 0 (one card arrived mid-session). KB-567..571. Palaemon checked (16–29 Nov unpublished). FLOW-21: Dorian recorded as dissenting name; terms draft to PROME. Red Sea war-risk read (no quote). STATUS night block (11/27 block rotated verbatim). NEXUS brief updated. Packets: TERRY (Monday read), PROME (FLOW-21 draft), PROME memo.
 
 ## NEXT SESSION (dated, future-verifiable)
 
-1. **Any day:** a tracker- or CENTCOM-confirmed escorted laden sailing from Kharg, or a US strike on an escort; Aramco or ministry notice on Ras Tanura or Yanbu liftings; a Gulf or Saudi Red Sea war-risk quote; OSPREY's Palaemon 16–29 Nov read (could void the C3 kill).
-2. **12/1:** Estonia road crossings close; watch a Russian countermeasure. Russia's jet fuel ban (Resolution 1586) starts.
-3. **By 12/2:** EURMIL native 14-day check (Article 4 and 5 primaries, equipment stocks, other conscription states); Syria/Russia MOU status (CATALYSTS row 11).
-4. **12/5:** VEN / TWN / TWNMIL / CODIF backstops (also CATALYSTS row 13 legs). **12/7:** OSP-12 (OSPREY's). **12/10:** C1 leg A (OSPREY). **12/16:** IRAQ / FININFRA / SULPHUR.
-5. **About 12/8–12/11 (dates unverified):** STEO, OPEC, IEA December prints. **About 12/17:** Japan November trade (SAM).
-6. Dec 15–21 HAW-22 final search; Dec 22 resolve. Dec 31 late ET: HAW-23..26 dated searches. **About end-December:** QatarEnergy's next monthly force-majeure notice (CATALYSTS rows 5, 10).
-7. January 2027: 301 excess-capacity comments 1/5, hearing from 1/25; 46号 clause 2 suspension ends 1/27; January 9–11 cluster. **Jan–Feb 2027:** FLOW-21 Q4 prints decide "breaks" vs "lags".
-8. **94 KB rows past Stale_By** not re-verified (70 held class plus 24; none cited by STATUS); refresh highest-cited first.
-9. Carried debt: Canada annex count (TIFF) and Gazette dates; HAW01/04/05 provenance; EU legal annex (EUR-Lex refuses automated access); VEN posture; CPC durability; GL135; CIT opinions route; FALSIFICATION rotation before about 48,000 B (measure with `measure.py`); CROSS_WAR_SUMMARY rotation; INCURSIONS Finnish rows and its 9/18 coverage mark.
+1. **Any hour:** Aramco, ministry or SPA statement on Shedgum, Uthmaniyah, Hawiyah, Al-Ahsa or Jeddah (does it state crude curtailed: FAL-08); a named hull with a mine confirmation; a stated Yanbu or Jeddah loading stop; a Saudi Red Sea war-risk quote; an escorted laden sailing from Kharg.
+2. **Mon 11/30 about 14:30 ET:** BRENT's February settle, the first after the claims (BRENT's; K1 context only).
+3. **12/1:** Estonia road crossings close; Russia's jet fuel ban (Resolution 1586) starts.
+4. **By 12/2 (owed):** EURMIL native 14-day check (Article 4 and 5 primaries, equipment stocks, other conscription states); Syria/Russia MOU status (CATALYSTS row 11).
+5. **Before 12/07:** re-check Palaemon 16–22 and 23–29 Nov (a qualifying in-window tanker voids the C3 kill); **12/07** OSP-12 (OSPREY's). **12/5:** VEN / TWN / TWNMIL / CODIF backstops. **12/10:** C1 leg A (OSPREY). **12/16:** IRAQ / FININFRA / SULPHUR.
+6. **About 12/8–12/11 (dates unverified):** STEO, OPEC, IEA December prints. **About 12/17:** Japan November trade (SAM).
+7. Dec 15–21 HAW-22 final search; Dec 22 resolve. Dec 31 late ET: HAW-23..26 dated searches. **About end-December:** QatarEnergy's next force-majeure notice.
+8. **FLOW-21:** encode the falsifier terms only after Will rules (draft `PROME/inbox/2026-11-29_from-HAWK_flow21-falsifier-terms-draft.md`); Q4 prints Jan–Feb 2027.
+9. **FALSIFICATION.md rotation:** 47,801 B after tonight's line (`measure.py`), within a few hundred bytes of the 48,000 B decision line; rotate before any further addition.
+10. **94 KB rows past Stale_By** not re-verified (none cited by STATUS); carried debt as in STATUS Deferred.
 
 ## OPEN THREADS / WATCHES
 
-- 🔴 Iran's escorted breakout claim; Ras Tanura and Yanbu loadings; a production-class hit (Abqaiq class) with land stocks at a decade low.
-- 🟠 C3 after the kill (re-arm, clause (d), Palaemon); Russia–NATO edge (Estonia 12/1, MFA's defence-firm line, Sparta II); Kharg convoy.
-- 🟡 combo:sanctions-to-ownership (Lukoil International, n=2); liner return to Suez; Dated Brent vs futures (BRENT's); Japan November import share.
+- 🔴 Saudi processing plants and Red Sea ports (claims of 11/28–29); Ras Tanura and Yanbu loadings; Iran's escorted breakout claim.
+- 🟠 C3 after the kill (re-arm, clause (d), Palaemon); C2 step-down (second 3.9 print); Russia–NATO edge (Estonia 12/1).
+- 🟡 combo:saudi-houthi-settlement-track (Oman truce claim); combo:gulf-alliance-hardening; combo:sanctions-to-ownership; liner return to Suez.
 
 ## PREDICTIONS DUE / DECISIONS PENDING
 
-- None due for HAWK before 12/22. OSP-12 (OSPREY's) grades on or after 12/7 on the 11/27 kill. No decision pending with Will from HAWK.
+- None due for HAWK before 12/22. OSP-12 (OSPREY's) grades on or after 12/7. Decision with Will via PROME: FLOW-21 falsifier terms (DOCKET L1328).
 
 ## MAIL STATE (one line per surface)
 
-- Inbox top level: clear (PROME 11/29 packet worked and moved). WALTER lane: clear through SIG-W-20261129-004. Outbox: none. Packets 11/29 to TERRY and PROME.
+- Inbox top level: clear. WALTER lane: clear through SIG-W-20261130-014. Outbox: none. Packets 11/29 night to TERRY and PROME.
 
 ## PENDING PUSH / GIT (if any)
 
