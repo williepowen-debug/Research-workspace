@@ -1,0 +1,22 @@
+{
+ "schema_version": 1,
+ "source_url": "https://www.totan.com/archives/15647",
+ "image_url": "https://www.tokyotanshi.co.jp/wp-content/uploads/image-2157-1030x320.png",
+ "image_sha256": "89ec113b6eda6c0207f4a8a56aeeedac28cc3a12926b7b38c74b2b4ec9b2ab75",
+ "evidence_path": "research/outputs/boj-review/2026-11-30_89ec113b6eda6c0207f4a8a56aeeedac28cc3a12926b7b38c74b2b4ec9b2ab75/table.png",
+ "quote_as_of": "2026-11-30T11:15:00+09:00",
+ "timezone_basis": "JST assumed from Japanese publisher; image has no zone",
+ "review_method": "SAM visual transcription",
+ "quote_kind": "indicative OTC meeting-to-meeting OIS median",
+ "valid_until": "2026-12-18",
+ "decision_date_source": "BOJ MPM schedule https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm; December 17-18",
+ "step_pct": 0.25,
+ "reviewed_row_count": 5,
+ "rows": [
+  {"meeting_month": "2026-12", "ois_pct": 1.4450, "difference_pct": 0.2173, "incremental_25bp_equivalent_pct": 87, "cumulative_expected_hikes": 0.87, "term_start": "2026-12-21", "term_end": "2027-01-22"},
+  {"meeting_month": "2027-01", "ois_pct": 1.4825, "difference_pct": 0.0375, "incremental_25bp_equivalent_pct": 15, "cumulative_expected_hikes": 1.02, "term_start": "2027-01-25", "term_end": "2027-03-18"},
+  {"meeting_month": "2027-03", "ois_pct": 1.5925, "difference_pct": 0.1100, "incremental_25bp_equivalent_pct": 44, "cumulative_expected_hikes": 1.46, "term_start": "2027-03-19", "term_end": "2027-04-28"},
+  {"meeting_month": "2027-04", "ois_pct": 1.6550, "difference_pct": 0.0625, "incremental_25bp_equivalent_pct": 25, "cumulative_expected_hikes": 1.71, "term_start": "2027-04-30", "term_end": "2027-06-11"},
+  {"meeting_month": "2027-06", "ois_pct": 1.7150, "difference_pct": 0.0600, "incremental_25bp_equivalent_pct": 24, "cumulative_expected_hikes": 1.95, "term_start": "2027-06-14", "term_end": "2027-07-22"}
+ ]
+}

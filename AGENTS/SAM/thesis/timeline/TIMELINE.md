@@ -1,5 +1,13 @@
 # SAM TIMELINE
 
+## 2026-11-30 (JST, afternoon) — ✅ RESOLVED: the press conference takes the date back; the market had already moved to 87%
+
+Between the speech and the press conference the market caught up with the text: Totan's 11:15 JST chart put December at 87% (76% on 11/27). At the 13:30 JST press conference Ueda said hikes went ahead in June and September even as stocks fell, then that the effects of past hikes have not fully played out and that upside price risk has not "caught fire" (Minkabu headlines). The December answer, REPORTED by investingLive at 14:26 JST and not yet in a Japanese wire: his comments "aren't intended to signal anything on December", the BOJ communicates closely with the government, and policy will be set "at upcoming meetings, including the next meeting".
+
+**Why it matters:** under the pre-read committed before the speech, the press conference governs, and a prompted "including the next meeting" is H2, not H1. SAM's December view goes 85% → about 75% (unscored), now about 12 points under the 87% priced before the conference; on 11/29 SAM sat 9 points above the market. The yen barely moved all day (USD/JPY 159.37–159.66; +0.10 weaker through the conference), so neither the text nor the walk-back was traded as news. The 2Y auction (BTC 3.478×, under its 7-auction average) fits buyers asking a higher yield into a likely hike.
+
+**Forward branch:** the first post-conference Totan chart (15:15 JST) shows whether the market read the walk-back; MOF's monthly intervention total (10/29–11/26) at ~19:00 JST (SAM ¥0, about 85–90%); then Tankan 12/14 and the 12/18 decision with National November CPI. A hold on 12/18 is SAM's route to a USD/JPY test of 160 and the Ministry of Finance leg (unscored). → `research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md` §9.
+
 ## 2026-11-30 (JST) — Ueda in Nagoya points at the next meeting, in the weakest form that counts; the yen does not move
 
 Governor Ueda's prepared text (BOJ primary, 10:05 JST 11/30) said the Bank will "continue to raise the policy interest rate", that underlying inflation is "generally consistent" with 2%, that the risk to watch is now inflation running above 2% ("this shift in the phase of monetary policy"), that financial conditions stayed accommodative after the recent stock and FX moves, and that it will decide "at each MPM, including the next meeting". The 10/30 hold reason ("look a little longer") is gone. Unlike the 12/1/2025 Nagoya text, it named no date and did not say "raising". USD/JPY dipped 8 pips at release and retraced to 159.50.

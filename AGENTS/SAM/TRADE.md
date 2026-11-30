@@ -54,7 +54,7 @@
 
 ## Active Positions
 
-> **🟢 FLAT — no active FXY position (Will-confirmed 2026-06-29).** The detail below is the HISTORICAL position/decision record (preserved for audit + as the re-entry reference), not a live holding. Watch-for-entry only; see top banner.
+> **🟢 FLAT — no active FXY position (Will-confirmed 2026-06-29).** The detail below is the HISTORICAL position/decision record (preserved for audit + as the re-entry reference), not a live holding. Reference only; no entry watch is registered (see top banner; METSUKE Run 26 F1, applied 2026-11-30).
 
 ### ⚪ FXY (Yen ETF) — FLAT *(historical: was LONG shares + calls)*
 
@@ -225,7 +225,7 @@ Private credit cascade (APO, ARES — 9 funds gated; BCRED Q1 redemptions ~7.9%,
 
 ## Risk Factors (Bear Case — v1.6 carry-convexity-tail)
 
-> *Position is FLAT (Will-confirmed 2026-06-29). The risks below are thesis-level and valid for watch-for-entry; the "Mitigation" column references the prior position (6 sh / $55.50 stop) — for a flat book read these as "what would bound a re-entry," not active risk controls.*
+> *Position is FLAT (Will-confirmed 2026-06-29). The risks below are thesis-level reference only (no entry watch is registered); the "Mitigation" column references the prior position (6 sh / $55.50 stop) — for a flat book read these as "what would bound a re-entry," not active risk controls.*
 
 | Risk | Probability | FXY Impact | Mitigation |
 |------|-------------|-----------|-----------|

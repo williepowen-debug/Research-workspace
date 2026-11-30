@@ -6,6 +6,23 @@ Distinct from `thesis/CHANGELOG.md`, which logs **analytical** changes (thesis-v
 
 ---
 
+## 2026-11-30 — Cold-read restructure: THESIS, charter, STATUS (Will-directed 00:39 ET: "can you work on correcting there now?")
+
+**Why:** Will asked whether a fresh spawn understands SAM's purpose and data. A fresh Sonnet reader booted cold from the charter (00:3x ET): purpose recoverable, but THESIS opened on ten stacked v1.6 version notes with retired figures in bold (−180K denominator, "77% unpriced"); the STATUS View line was a 2,300-character run-on stacking five re-reads, beside a 4,300-character superseded SoftBank paragraph; ~44% of the charter's bytes were incident and correction narrative; inbox rules contradicted across 150 lines. SAM verified each claim at the file before acting.
+
+**What moved (all verbatim; line-conservation checked by script, 0 lines lost):**
+| File | Before | After | Moved to |
+|---|---|---|---|
+| `thesis/THESIS.md` | 80,799 B | ~39 KB | header history + six v1.6 sections → new `thesis/THESIS_HISTORY_v1.6.md` (cold); new § CURRENT STATE opens the file |
+| `CLAUDE.md` | 42,521 B | ~20 KB | full old text → new `CLAUDE_PROVENANCE.md` (cold); rules-only rewrite with a glossary; both inbox lanes in one place |
+| `STATUS.md` | 31,249 B (96% of budget) | ~19 KB | header, View paragraph, BOJ October block, NEXT-SESSION block, CHANNELS paragraph, mislabelled WHAT TO WATCH row → `STATUS_ARCHIVE.md`; SoftBank Q2 record, SAM-33 October audit, intervention blocks 11/13–11/25 → `STATUS_REFERENCE.md`; new VIEW table (view / what changed / waiting on / what would change it) |
+
+**Tool contracts preserved and tested:** `boot.py --tools` rc 0 (MANUAL-ONLY row parsed, seven scripts); `closeout_check.py --list` finds Write-back 9–15; `read_cap_check.py --agent SAM` still sees STATUS and MEMORY as whole reads (the first rewrite lost MEMORY from its perimeter through phrasing; restored); `corrections_boot_check` string present. STATUS_REFERENCE pointer to the moved carry-unwind method updated.
+
+**Re-test (fresh Sonnet reader, 00:4x ET):** purpose, view and waits recovered with high confidence; all spot-checked pointers resolve. Its rule-by-rule comparison found five substantive losses, restored the same night: inbox reply channel; DM-lane fine print (no generalising, PROME owns the request, views non-canonical); NEXUS brief section list and objection routing; Centralbank.watch retired; MEMORY compress-not-partial-read. Also restored: board_log header, TIMELINE ARCHIVE edit rule, "not for own-vector data", `--pre-commit` scope, due/stale flag at step 6.
+**Deliberately dropped or changed:** "STATUS under 250 lines" (the 32,550 B budget binds; 250 lines of 300-character lines defeated it); boot step 2 now reads STATUS whole (it is under budget); `outbox/delivered/` (HERMES retired); `kura_proposal_roll.py`'s closure-criterion note and the insurer-profile refresh triggers (in the scripts and `insurers/` themselves); "Re-activate next cycle" on Shunto. **New:** inbox "unless Will or the launch message points you at a specific packet" (matches how PROME launches SAM); the BOJ >0.75% threshold row marked crossed.
+**Open from the re-test, not done tonight:** the `thesis/PREDICTIONS.tsv` preamble still carries dated count corrections and banners a fresh reader could not sort; `--predictions` prints SAM-33's whole multi-KB audit note. THESIS is still over the read cap (boot reads § CURRENT STATE plus sections, by rule).
+
 ## 2026-09-20 — Ledger-nudge disposition (root step 1c-bis, rc=1): REFRESHED-NO-NEW-DATA, not rot
 
 `ledger_staleness.py --nudge SAM` flagged **12 ledgers "behind"**. Dispositioned rather than carried, because the metric counts **STATUS-writes since the ledger last CHANGED** — which for a source that has not published is the expected reading, not staleness.

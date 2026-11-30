@@ -41,9 +41,27 @@ State file for the workbook-librarian sub-agent. Spec is in [`KURA.md`](KURA.md)
 
 ## CHANGES SINCE LAST RUN
 
-October 20, 2026: September 29 accepted watermark → October 20 owner integration. KB-258 landed October 1 on MOF ¥0; no other post-watermark KB adds. Fukoku H2 20Y/30Y plan withdraws ongoing 30Y-avoidance inference; September insurer-sector foreign-debt dispositions intensify to −¥288.6B, without named-company/UST/forced attribution. Food-tax bill is cabinet-approved, not enacted or funded by established offsets. October speech reads separate tightening intention from timing and repair Bessent Bangkok/Uchida date claims. Current prices and auction prints remain owner/feed facts. One new fiscal-design proposal, three precise existing-row corrections; no live-ledger write.
+November 30, 2026 (Run 19): October 20 accepted watermark → SAM `34ecbfdd34` (11/29). SAM self-filed KB-261..266 (SoftBank funding stack plus five combo-theme rows; 9-field schema clean, but category and grade tokens drift, see Run 19 F1–F2). The summer intervention record resolved at two primaries: MOF's Q3 quarterly (11/9) gave the per-op split 7/30 ¥7,975.6B · 7/31 ¥5,552.3B · 8/3 ¥1,871.4B (three days, not two), and FRBNY Q3 (11/12) put the US leg at ¥79.4B, ESF only, with no Fed participation. Eight live KB rows still carry the old record. BOJ held at 1.25% on 10/30 (8–1, Takata for 1.5%) with the Outlook judging underlying inflation at 2% and the ETF sales pace raised; Tamura (11/26) stated a 25bp "once every few months" pace toward about 2%. ME crude share rebounded to 79.6% in October. SoftBank Q2 loss read at the primary; the LTV roll method changed to full revaluation. Insurer H2 plans are swap-led with no stated UST sales; October life-insurer foreign-debt flow turned +¥62.3B after September's −¥288.6B. Ueda's Nagoya text (11/30) is graded PROVISIONAL pending the press conference.
 
 ## LAST RUN
+
+### Run 19 — 2026-11-30 (FULL MODE; 2026-10-20 → 2026-11-29 harvest) — SAM WATERMARK SET 2026-11-29 (coverage through 34ecbfdd34; set 2026-11-30 00:2x ET)
+
+> **SAM dispositions 2026-11-30 00:2x ET:** KB-267 and KB-268 PROMOTED (268 kept standalone; KB-233 Notes cross-ref). C-INT I1–I8 + KB-216 APPLIED (figures checked against SAM STATUS 11/9 and 11/18 primary reads). E1 APPLIED · E2 ADJUDICATED in KB-192 Notes (¥3.9T is SoftBank retail; ¥10T is all household corporate bonds) · E3, E4 APPLIED (E3 Notes also records the 11/29 re-roll) · F1 APPLIED. DEFERRED: F2 combo-row Confidence convention, F3 block placement, F4 KB-266 matters-if fact and review date, KB-259 study.py re-run with 8/3 (analysis, owed), BIS Q2 pointer on KB-225. Escalations 1–2 APPLIED to SAM CLAUDE.md. Rollers stay report-only.
+
+**Result:** 0 archive moves (zero SUPERSEDED rows), 2 proposed adds (KB-SAM-267 BOJ October hawkish hold; KB-SAM-268 Board neutral/pace statements, foldable into KB-233), one 8-row correction cluster C-INT (209/210/211/214/215/229/258/259, plus optional 216), 4 further corrections (E1 KB-254, E2 KB-192, E3 KB-261, E4 KB-173), 4 format flags (F1 category tokens, F2 non-Admiralty grades, F3 block placement, F4 KB-266 missing required theme fields), 2 escalations. Zero TSV writes. Full exact text in KURA.md § Run 19.
+
+**Judgment:** the window's durable facts mostly CORRECT existing rows rather than add new ones. The intervention record is the find: SAM read MOF's Q3 quarterly and FRBNY Q3 at the primary and fixed STATUS_REFERENCE, TIMELINE and the research file, but three A1 rows (209, 211, 215) and five others still state the pre-November record, including KB-259's refuted "~2 days" scale claim and its own re-run trigger, which fired 11/9 and is unactioned. New-row candidates were capped at two that clear all five gates. Every December probability and the Nagoya band were excluded (PROVISIONAL tonight; Totan 11/30 is HANDS-OFF feed data). SoftBank and insurer material went to Notes appends on 261 and 173, not new rows (dedup).
+
+**Queue sweep:** Run-18 KB-260 landed; C1–C3 applied (verified in place). No earlier queued proposal is open. Run-15 233 ruled NO NEW ROW 10/20.
+
+**Runtime receipt:** KURA sub-agent spawned by SAM, Claude Code, model Opus 5.5 (claude-opus-5-5). Root CLAUDE.md, SAM CLAUDE.md and the KURA spec/state were in context; cwd SAM, git root verified. Clock from `date` (00:11 ET start). Read-only except KURA.md § PROPOSED ADDS and this file. No pull, commit, push, market fetch, peer send or helper spawn.
+
+**Validation receipt:** 202 live + 63 archive rows, 265 unique IDs, all 9 raw fields, max 266, proposals 267/268 parse to 9 fields and are unused. Every exact-replacement target in C-INT and E1–E3 occurs once in KB.tsv (`grep -c -F`; I1(c) and I2's Key_Fact passage are bounded by quoted start and end strings). KB/KB_ARCHIVE/FLOW/VX SHA-256 unchanged from the read baseline (9ef4519d… / ae7fe49b… / 1544cf03… / a2416a9b…). CALIBRATION section byte-identical before and after (14,646 bytes, SHA-256 `5d00a0c9c462fc63…`). KURA.md diff is insertions only.
+
+**Own write defect, caught and repaired before return:** the first write of this file anchored on bare substrings (`## NEXT RUN HINTS`, `## ↪️ ARCHIVED RUN HISTORY`), which also occur inside the 9/11 self-audit table (L418, L443: the exact-string collision that audit itself documented). It duplicated a large block (diff +532 lines). Restored from HEAD (`ea397abf…`) and reapplied with line-start anchors that must match exactly once. Final diff: CHANGES SINCE overwritten (spec), Run-18 monitor heading relabelled, NEXT RUN HINTS rewritten, everything else insertions.
+
+**Report-only roller receipts (exit 0 each, no --apply):** memory: 972 lines / 227K now; proposes Run 16 (34 lines), Run 15 (22) and Run 14 (33); after 880 lines / 201K, frees ~26K (~7K tokens per spawn). Proposals: KURA.md 113K (107K in PROPOSED ADDS); proposes Runs 16 (16K, all 3 landed), 17 (19K, both landed) and 18 (8K, 1 landed), ~44K (~11K tokens); keeps Run 15 on the KB-233 ID collision and Run 19 as newest. ⚠️ Same caution as Run 18: the proposal roller proves ROWS, not FLAGS. Run 16 (archive convention, legacy sweep) and Run 17 (KB-169 collapse, roller defect) still hold unresolved flag text that only PENDING indexes; any SAM roll must keep those exact source texts reachable. The memory roller would move Run 15, whose 233 collision the proposal roller treats as LIVE; the two tools disagree on that block, so SAM decides.
 
 ### Run 18 — 2026-10-20 (FULL MODE; 2026-09-29 → 2026-10-20 harvest) — SAM WATERMARK SET 2026-10-20 (bounded coverage through ad61cfd51)
 
@@ -379,6 +397,16 @@ October 20, 2026: September 29 accepted watermark → October 20 owner integrati
 
 ## PENDING (escalations SAM hasn't yet resolved)
 
+### Opened Run 19 (2026-11-30) — awaiting SAM disposition
+
+- **New:** KB-SAM-267 (BOJ October hold, Outlook at-2%, ETF pace) and KB-SAM-268 (Board neutral/pace; SAM may fold into KB-233 instead, never both).
+- **C-INT correction cluster (highest priority):** 229/259/209/215/210/214/211/258 still carry the pre-November intervention record; exact text in KURA.md Run 19. KB-259's registered re-run of `study.py` fired 11/9 and is unactioned; adding 8/3 is SAM's analysis.
+- **E1–E4:** KB-254 October rebound (Topic dated); KB-192 bridge, yen-direction and household-figure conflict (SAM adjudicates which ¥ figure wins); KB-261 Key_Fact still says Arm ~$145 under Notes that supersede it, plus the Q2-loss/method Notes append; KB-173 H2-plan Notes append.
+- **F1–F4:** category tokens BOJ-Wages/Carry-FX on 263/265/266; non-Admiralty grades on 261–266 (convention or grade, SAM's call); file-end placement of 258–266; KB-266 lacks the matters-if fact and review date that `PROME/COMBINATION_WATCH.md` requires.
+- **Escalation 1:** SAM `CLAUDE.md` § You receive from (HAWK line) carries "ME share 62.6%, Aug-2026"; October is 79.6%, kakusoku-confirmed. Charter edit, SAM's.
+- **Escalation 2:** SAM `CLAUDE.md` WALTER-intake step 4 lists four combo themes; KB-266 opened a fifth (`japan-fiscal-supply`, 11/29) that the charter list does not name. `COMBINATION_WATCH.md` keeps no central registry (desks tell PROME their list in the next packet), so the fix is the charter line plus one packet line. SAM's call.
+- Carried unchanged: KB-169 Notes collapse, roller run-body marker defect, legacy label/status sweep, KB-152 routing, hedge-ratio and UST-denominator gaps.
+
 ### Opened Run 18 (2026-10-20) — SAM DISPOSITIONED 2026-10-20; inherited maintenance carries remain open
 
 SAM applied KB-260 and C1–C3; accepted bounded harvest watermark through ad61cfd51. Run-15 proposed 233: NO NEW ROW — covered by 248/240/BOJ_OIS_README; preserve collision history. No rollers applied. Legacy label/status sweep, KB-169 collapse and roller repair remain deferred, not silently closed.
@@ -674,7 +702,22 @@ Spawn read = `KURA.md` + `KURA_MEMORY.md` (archives are not spawn-read). **Today
 
 ## STANDING MONITORS (surface each run until resolved)
 
-### Run-18 monitor audit (2026-10-20) — current layer
+### Run-19 monitor audit (2026-11-30) — current layer
+
+| Monitor | Current disposition |
+|---|---|
+| Intervention record | 🔄 MOF Q3 quarterly (11/9) and FRBNY Q3 (11/12) both LANDED; the Run-18 checkpoints CLOSE. Japan's funding source stays OPEN (neither release says what was sold). Live residue: C-INT row corrections and the owed KB-259 re-run. MOF monthly 9/29–10/28 ¥0; the 10/29–11/26 total publishes 11/30 (KB-265 review date). |
+| Named-insurer H2 / sector sales | H2 plans read (REPORTED): swap-led, open foreign books trimmed, no stated UST sales. October sector flow +¥62.3B after September −¥288.6B, so the 10/20 "intensifying" description is softened, not reversed. TRACKER's ESR figures are June-end; September-end disclosures due by its own 12/07 read date. Channel 1 test unmet. |
+| Food-tax bill | Still a bill; ~¥10T over two years and a 12/12 enactment aim are REPORTED (STATUS Fiscal, KB-266 member). Track enactment and actual offsets on KB-260. |
+| Totan / December | Gate 1 for every odds figure. Nagoya band PROVISIONAL until the 11/30 press conference; do not harvest it. |
+| Auctions / BOJ operations | 30Y 11/10 and 20Y 11/18 SOFT; feed territory. SAM-33 falsifier un-fired through 11/27; December purchase dates due 11/30 17:00 JST. No KB refresh. |
+| ME crude share | Aug 62.6 · Sep 62.0 · Oct 79.6%. One month; re-read monthly, do not re-carry either figure. |
+| SoftBank | Own-basis LTV is a rolled estimate that moves with Arm; never "SoftBank reported". Next fixed print: Q3 results ~mid-February 2027 (date not checked). S&P basis relayed only. |
+| BIS carry scale | 2026-Q2 in BIS_GLI.tsv (¥70.01T, +6.2% q/q in yen). Quarterly; KB-225 is a correct Q1 record. |
+| Frozen / long-cycle | FLOW/VX/legacy BOJ_OIS frozen. JICPA, hedge-ratio, UST-denominator, KB-152 routing persist. December IMM-week CME OI step (Run-17 n=1 candidate) is mid-December, still future. |
+| Rollers | Report-only; see Run 19 receipt. |
+
+### Run-18 monitor audit (2026-10-20) — superseded by the Run-19 layer above where rows overlap
 
 | Monitor | Current disposition |
 |---|---|
@@ -905,13 +948,13 @@ Track **declines-per-10-runs** here. A long streak of 100% acceptance is ambiguo
 
 ## NEXT RUN HINTS
 
-1. Derive counts/max ID from both ledgers; raw-tab 9-field check before any action. At this run 195 live + 63 archive, max 259, proposal 260 only. Do not treat queued IDs as free.
-2. Start from newest SAM WATERMARK SET heading, currently Run 17 September 29. Run 18 proposes October 20 through ad61cfd51; no acceptance stamp written by KURA.
-3. Verify SAM dispositions on 260 and C1–C3. Never restore ongoing Fukoku 30Y absence from old 096/153/212 text; no evidence about 40Y/Asahi. Do not re-propose monthly sector selling as structural KB telemetry.
-4. Run 15 233 is still a Topic collision, while its semantic content is already 248/240/README; await SAM disposition. P1–P6 have September 29 application, except 169 Notes collapse. Older pending language is dated; do not revive it.
-5. Keep intensifying insurer-sector selling prominent while awaiting named-company comparable disclosures. Check legislation and actual offsets separately for the food-tax bill. October CPI/BOJ outcomes not graded early.
-6. Rollers report-only, no --apply; review unresolved flags before any later SAM roll. CALIBRATION remains SAM-owned. Preserve unruled proposals and historical source statements.
-7. Use bounded heading maps and line-index edits; do not reload old audit/history as a substitute for current accepted watermark/owner evidence. No FLOW/VX refresh, no original research, no peer sends under this helper scope.
+1. Derive counts and the next ID from both ledgers; run the 9-field check before any action. At Run 19: 202 live + 63 archive, max 266, proposals 267/268 only. Do not treat queued IDs as free.
+2. Start from the newest SAM `WATERMARK SET` heading (currently Run 18, 10/20). Run 19 proposes 11/29 through `34ecbfdd34`; KURA writes no acceptance stamp.
+3. Verify SAM's disposition of C-INT row by row. Never re-cite ~¥8.45T / ~¥6.95T or "two days" as current; the official split is 7/30 ¥7,975.6B · 7/31 ¥5,552.3B · 8/3 ¥1,871.4B, US leg ¥79.4B ESF-only. If KB-259 was re-run, check the row cites the new output, not KURA arithmetic.
+4. Harvest the 11/30 Nagoya press-conference grade only once SAM's graded file is final, and never a December probability. Grade the 12/18 decision from the BOJ statement, not from Totan.
+5. Check insurer September-end disclosures (TRACKER's 12/07 read date) for named-company comparable sales before any Channel-1 language moves; sector aggregates never update named profiles.
+6. Rollers stay report-only, no --apply. CALIBRATION is SAM-owned. Preserve unruled proposals verbatim.
+7. Read bounded sections; use STATUS as owner evidence, research files for primary detail. No FLOW/VX refresh, no original research, no peer sends.
 
 
 ---

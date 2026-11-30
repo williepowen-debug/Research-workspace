@@ -8,6 +8,10 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-11-30 (00:4x ET) — TIMELINE + THESIS structure (v1.7 unchanged)
+
+TIMELINE: new block 11/30 JST afternoon. Old view: December hike about 85%, PROVISIONAL (H1 low edge on the text). New view: about 75% (H2, graded on the press conference; REPORTED single English source), unscored. THESIS: no analytical change; the header history and the six v1.6 sections moved verbatim to `THESIS_HISTORY_v1.6.md`, and a CURRENT STATE section opens the file (Will-directed cold-read restructure; detail `MAINTENANCE.md` 2026-11-30).
+
 ## 2026-11-29 (20:58 ET) — TIMELINE only (v1.7 unchanged)
 
 New block 11/30 JST: Ueda's Nagoya text. Old view: December hike about 70% (unscored). New view: about 85%, PROVISIONAL on the text (H1 low edge under the committed pre-read), pending the press conference. No thesis, threshold, probability system or prediction change. → `../research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md`.
