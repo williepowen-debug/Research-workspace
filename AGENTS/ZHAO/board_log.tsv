@@ -125,3 +125,8 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-29T06:22:42Z	SIG-W-20261127-016	info-only	INBOX_WALTER	Carrier-count correction; HAWK/FALCON domain; COR-20261127-04 receipted NO-OP.
 2026-11-29T06:22:42Z	SIG-W-20261127-019	acted	INBOX_WALTER	ACTION combo:ZHAO/hibor checked at HKMA API: 1M HIBOR 3.13214% 11/27, HIBOR-SOFR -81.8bp, VX-2.04 YELLOW->GREEN, USD/HKD 7.8365 (KB-ZHAO-304). combo:ZHAO/pboc: PBOC FSR 2026 logged KB-ZHAO-305 (secondary).
 2026-11-30T00:04:45Z	SIG-W-20261129-013	info-only	INBOX_WALTER	ECB reserve-requirement item is HANS/BOND/LIQUID; the China row was a date trap (2025-11-30 PMI article), killed by WALTER; ZHA-23 grades the 2026 print at NBS. Sweep negatives noted. KB-ZHAO-308.
+2026-11-30T04:06:31Z	SIG-W-20261130-003	acted	INBOX_WALTER	ACTION checked: all six card figures match ZHAO's primary NBS read (KB-ZHAO-309, reports/2026-11-29_ZHA-23_RESULT.md); card does not misstate ZHAO; no packet. NBS English page still not posted 23:05 EST (KB-ZHAO-312).
+2026-11-30T04:06:31Z	SIG-W-20261130-004	info-only	INBOX_WALTER	Ueda Nagoya text is SAM's (BOJ); press conference governs. No ZHAO vector moves; USD/CNY fix unaffected on the record.
+2026-11-30T04:06:31Z	SIG-W-20261130-006	noted	INBOX_WALTER	UNCTAD RMT 2026 logged KB-ZHAO-315 (combo:china-import-volume); China-US TEU diversion figure is the host's, not cited.
+2026-11-30T04:06:31Z	SIG-W-20261130-009	noted	INBOX_WALTER	Correction STRENGTHEN of 006: 37% is SEABORNE crude share, 36% orderbook confirmed; folded into KB-ZHAO-315.
+2026-11-30T04:06:31Z	SIG-W-20261130-012	noted	INBOX_WALTER	Item 2 Korea fund doubling NOT FOUND logged KB-ZHAO-314 (combo:SAM/korea, USD/KRW 1,330.98 stale-flagged). Items 1, 3-7 not ZHAO's.
