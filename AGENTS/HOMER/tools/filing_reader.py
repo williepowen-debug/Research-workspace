@@ -16,6 +16,9 @@ SEC contact (WQ-600) and reads STANDARD us-gaap tags only, so (from 2026-11-25 2
     confirmed label missing from a later filing is reported, never guessed;
   - balance sheet figures show the change since the last draft (from its _values.tsv); cash lines are
     year-to-date, so no change is computed for them;
+  - on the cash flow page only a confirmed label is shown as a cash movement and only those rows get the
+    sign reading; other matching rows (a provision add-back, a hedging result) are labelled context, not
+    cash received or paid (CATO RC29-2, 2026-11-29);
   - a line with a standard tag (TAGS below, from the 2026-11-25 survey) prints the tagged value
     for the period and the year-earlier period, both from the SAME filing;
   - every line, tagged or not, also prints the matching statement rows from the filing text with
@@ -390,6 +393,62 @@ def change_note(prev_period, prev, key, line, label, value):
     return f" · change since {prev_period}: {money(value - old)}"
 
 
+def statement_block(key, lk, period, st, skind, srx, labels, prev_period, prev, record):
+    """Rows of one statement page for one line: (output lines, stmt_found).
+    On the cash flow page only a CONFIRMED label is presented as a cash movement, and the sign reading is
+    given for those rows only. Other matching rows can be adjustments that reconcile net income to cash
+    (a provision add-back, a hedging or fair-value result): those are context, not cash received or paid
+    (CATO RC29-2, 2026-11-29). Balance sheet rows are unchanged."""
+    out, stmt_found, cash = [], False, skind == "cashflow"
+    rname, scale, dates, rows, partial = st
+    cols = " vs ".join(dates)
+    if dates[0] != period:
+        out.append(f"- Statement {rname}: first column is {dates[0]}, not {period}; read the page")
+    confirmed = [r["label"] for r in labels.get((key, lk), [])]
+    shown = set()
+    for lab in confirmed:
+        row = next((r for r in rows if norm_label(r[0]) == norm_label(lab)), None)
+        half = next((r for r in partial if norm_label(r[0]) == norm_label(lab)), None)
+        if row is None and half is not None:
+            stmt_found = True
+            out.append(f"- **Confirmed label has a blank cell** on {rname}: `{half[1]}` (which column is blank is unknown: read the page)")
+            continue
+        if row is None:
+            out.append(f"- **Confirmed label NOT FOUND** on {rname}: `{lab}` (relabelled or removed: read the page)")
+            continue
+        stmt_found = True
+        shown.add(row[0])
+        note = change_note(prev_period, prev, key, lk, norm_label(lab), row[1][0])
+        tag = "Cash movement, confirmed label" if cash else "Statement, confirmed label"
+        out.append(f"- **{tag}** ({rname}, {cols}): `{row[0]}` = " + " vs ".join(money(v) for v in row[1]) + note)
+        record.append([key, lk, "statement", norm_label(lab), period, f"{row[1][0]:.0f}"])
+    pat = re.compile(srx, re.I)
+    for lab, vals in [r for r in rows if pat.search(r[0]) and r[0] not in shown][:5]:  # noqa
+        stmt_found = True
+        note = change_note(prev_period, prev, key, lk, norm_label(lab), vals[0])
+        if cash:
+            out.append(f"- Other matching row, NOT a confirmed cash movement ({rname}, {cols}): `{lab}` = "
+                       + " vs ".join(money(v) for v in vals) + note
+                       + " (context only: it may be an adjustment reconciling net income to cash, such as a provision"
+                       " add-back or a hedging or fair-value result, which is not cash received or paid; read the page)")
+        else:
+            out.append(f"- Statement, pattern match ({rname}, {cols}): `{lab}` = " + " vs ".join(money(v) for v in vals) + note)
+        record.append([key, lk, "statement", norm_label(lab), period, f"{vals[0]:.0f}"])
+    for lab, raw in [r for r in partial if pat.search(r[0])][:3]:
+        stmt_found = True
+        out.append(f"- Statement row with a blank cell ({rname}): `{raw}` (which column is blank is unknown: read the page)")
+    if not stmt_found:
+        out.append(f"- Statement {rname}: **no row matches** (this page only)")
+    if cash:
+        if shown:
+            out.append("- Sign, for the confirmed cash-movement rows above only: as presented, a positive figure added "
+                       "cash and a negative used it. It does not apply to the other matching rows or to a tagged value")
+        else:
+            out.append(f"- No confirmed cash-movement row on {rname} for this line: no sign reading is given "
+                       "(read the page; `confirm` stores a label once read)")
+    return out, stmt_found
+
+
 def read_company(key, name, cik, period, labels, prev_period, prev, record):
     accn = find_filing(cik, period)
     doc, text = filing_text(cik, accn)
@@ -413,42 +472,8 @@ def read_company(key, name, cik, period, labels, prev_period, prev, record):
         stmt_found = False
         if lk in STATEMENT_LINES:
             skind, srx = STATEMENT_LINES[lk]
-            rname, scale, dates, rows, partial = sts[skind]
-            cols = " vs ".join(dates)
-            if dates[0] != period:
-                out.append(f"- Statement {rname}: first column is {dates[0]}, not {period}; read the page")
-            confirmed = [r["label"] for r in labels.get((key, lk), [])]
-            shown = set()
-            for lab in confirmed:
-                row = next((r for r in rows if norm_label(r[0]) == norm_label(lab)), None)
-                half = next((r for r in partial if norm_label(r[0]) == norm_label(lab)), None)
-                if row is None and half is not None:
-                    stmt_found = True
-                    out.append(f"- **Confirmed label has a blank cell** on {rname}: `{half[1]}` (which column is blank is unknown: read the page)")
-                    continue
-                if row is None:
-                    out.append(f"- **Confirmed label NOT FOUND** on {rname}: `{lab}` (relabelled or removed: read the page)")
-                    continue
-                stmt_found = True
-                shown.add(row[0])
-                note = change_note(prev_period, prev, key, lk, norm_label(lab), row[1][0])
-                out.append(f"- **Statement, confirmed label** ({rname}, {cols}): `{row[0]}` = "
-                           + " vs ".join(money(v) for v in row[1]) + note)
-                record.append([key, lk, "statement", norm_label(lab), period, f"{row[1][0]:.0f}"])
-            pat = re.compile(srx, re.I)
-            for lab, vals in [r for r in rows if pat.search(r[0]) and r[0] not in shown][:5]:  # noqa
-                stmt_found = True
-                note = change_note(prev_period, prev, key, lk, norm_label(lab), vals[0])
-                out.append(f"- Statement, pattern match ({rname}, {cols}): `{lab}` = "
-                           + " vs ".join(money(v) for v in vals) + note)
-                record.append([key, lk, "statement", norm_label(lab), period, f"{vals[0]:.0f}"])
-            for lab, raw in [r for r in partial if pat.search(r[0])][:3]:
-                stmt_found = True
-                out.append(f"- Statement row with a blank cell ({rname}): `{raw}` (which column is blank is unknown: read the page)")
-            if not stmt_found:
-                out.append(f"- Statement {rname}: **no row matches** (this page only)")
-            if skind == "cashflow":
-                out.append("- Cash flow sign as presented: a positive figure added cash, a negative used it")
+            got, stmt_found = statement_block(key, lk, period, sts[skind], skind, srx, labels, prev_period, prev, record)
+            out += got
         if not concepts and not stmt_found:
             out.append("- **No standard tag** (survey 2026-11-25) and no statement row: text search below")
         if lk not in STATEMENT_LINES or not stmt_found:
@@ -645,6 +670,25 @@ def selftest():
         ("a label's changing dollar figures are ignored when matching",
          norm_label("MSRs at fair value ($11,285,223 and $9,367,851 pledged)") == norm_label("MSRs at fair value ($12,000,000 and $9,000,000 pledged)")),
         ("label missing from the last draft is said, not zero", "not in that draft" in change_note("2026-06-30", {}, "X", "msr", "L", 1.0)),
+    ]
+    # RC29-2 (CATO 2026-11-29): an add-back is not a cash receipt; the sign reading covers confirmed cash rows only
+    cf = parse_statement("$ in Thousands\nSep. 30, 2026\nSep. 30, 2025\nProvision for servicing advance losses 65,536 22,100\n"
+                         "(Increase) decrease in servicing advances (240,485) 7,508\n")
+    st = ("R7.htm",) + cf
+    lab = {("PFSI", "advances"): [{"label": "(Increase) decrease in servicing advances"}]}
+    with_c, _ = statement_block("PFSI", "advances", "2026-09-30", st, "cashflow", r"advance", lab, None, {}, [])
+    no_c, _ = statement_block("PFSI", "advances", "2026-09-30", st, "cashflow", r"advance", {}, None, {}, [])
+    bal, _ = statement_block("PFSI", "msr", "2026-09-30", st, "balance", r"advance", {}, None, {}, [])
+    checks += [
+        ("confirmed cash-flow row is the cash movement, figure intact",
+         any(l.startswith("- **Cash movement, confirmed label**") and "−$240.5M" in l for l in with_c)),
+        ("unconfirmed add-back is labelled context, not cash",
+         any(l.startswith("- Other matching row, NOT a confirmed cash movement") and "Provision" in l and "not cash" in l for l in with_c)),
+        ("sign reading given only for confirmed rows, and only when one is shown",
+         any(l.startswith("- Sign, for the confirmed cash-movement rows above only") for l in with_c)
+         and not any("added cash" in l for l in no_c) and any("no sign reading is given" in l for l in no_c)),
+        ("balance-sheet rows keep their labels and carry no cash wording",
+         not any("cash" in l.lower() for l in bal)),
     ]
     for name, ok in checks:
         print(f"  {'ok ' if ok else 'FAIL'} {name}"); bad += not ok

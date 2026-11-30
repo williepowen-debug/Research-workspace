@@ -6,7 +6,7 @@
 
 ## Reporting to Will
 
-- **Cash lines: say the direction in words, not only the signed figure** (DAEDALUS upgrade read of `filing_reader.py`, relayed by Will 2026-11-25 23:22 ET): e.g. "Rocket advances +$365M: cash came back in, advances fell", never a bare "+$365M". On a cash flow statement a positive figure added cash and a negative used it; say which, and say when the sign reading is mine rather than the issuer's.
+- **Cash lines: say the direction in words, not only the signed figure** (DAEDALUS upgrade read of `filing_reader.py`, relayed by Will 2026-11-25 23:22 ET): e.g. "Rocket advances +$365M: cash came back in, advances fell", never a bare "+$365M". On a cash flow statement a positive figure added cash and a negative used it; say which, and say when the sign reading is mine rather than the issuer's. **That sign reading covers cash movements only:** an adjustment reconciling net income to cash (a provision add-back, a hedging or fair-value result) is not cash received or paid, so never read its sign as cash in or out (CATO RC29-2, 2026-11-29; `filing_reader.py` now labels those rows as context).
 
 ## Promotion Provenance
 

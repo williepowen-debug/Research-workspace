@@ -13,3 +13,19 @@ Moved from `STATUS.md` at the 2026-11-29 fix-now session under CLOSEOUT step 1 r
 ## Dashboard row moved 2026-11-29 (aged: compliance date 9/21; verbatim)
 
 | **HUD ML 2026-08** | **Compliance date 9/21 PASSED; no extension found** (absence of notice, not HUD confirmation) | 🟠 in force; no lift visible in HUD Sept data (9 days in); baseline ~10,465 FHA starts a month |
+
+## Moved at the 2026-11-29 late (Sunday-night) session, verbatim
+
+### Data-vintage line as it stood
+
+✅ **11/29 (13:42 ET, fix-now):** ATTOM Q3, September and October **NOT PUBLISHED** (three ATTOM surfaces, 13:44 ET; newest August); Redfin weekly refused (HTTP 429); United Fidelity report corrected (1.54× → 1.49×; loss basis). ✅ **11/27 (22:44 ET):** United Fidelity read only. ✅ **11/25 (five sessions):** PMMS, HUD FHA Sept, new-home mix, residential investment, DR-4956 relief, MBA second copy; PennyMac, Fannie, Freddie Q3 10-Qs. **Not retrieved 11/25 (404):** ICE First Look Oct; Apartment List still October; FMHPI still September. Older → `archive/STATUS_rotated_2026-11-29.md`, `…-11-27.md`, `…-11-25.md`.
+
+### BOTTOM LINE as it stood
+
+**2026-11-29, PROME fix-now spawn (boot 13:42 ET; markets shut to 11/30).** ① **ATTOM has not published its Q3 foreclosure report** (nor Sept or Oct) (three ATTOM surfaces, 13:44 ET; other ATTOM releases continued to 11/19). The national starts band stays on Q2 (81,935, derived), labelled stale; no other series stands in. ② United Fidelity report corrected: debt-to-county value 1.49× (was 1.54×), loss scenarios carry their basis and match PROME's floor re-run; the five community banks are not UF-shaped. ③ Redfin weekly refused this machine (HTTP 429). ④ Inbox 9 → 0; correction COR-20261129-02 receipted NO-OP. No band, count, kill test or odds moved. Memo `PROME/inbox/2026-11-29_from-HOMER_fix-now.md`. **Will decision required: none.**
+
+### Dashboard rows and pointer moved the same session (verbatim; figures live in PIPELINE row 'HUD ML2026-11', STATE_HSG row 97 and KB-HOMER-044; the stock-vs-inflow narrative is in `archive/STATUS_rotated_2026-11-27.md`)
+
+| **FHA score model (ML2026-11,10/8)** | VantageScore4.0/FICO10T alongside Classic; case numbers from **1/1/27**. Existing500/580 credit floors unchanged | Origination model/vintage break, not current MBA delinquency change or automatic credit easing |
+Narrative on the stock-vs-inflow reading (corrected 11/24, narrowed 11/25) → `archive/STATUS_rotated_2026-11-27.md`.
+| **TX** | November CRE auction postings, major markets | **~$560M / 33 properties / 9 repeats** (TRD 11/03, Roddy's, SECONDARY) — half October's >$1B / 46. No MF subtotal; **named MF loans $218.5M** (HOMER sum, a floor) | 🟠 postings, not sales or losses; repeats = loans rolled, not sold |

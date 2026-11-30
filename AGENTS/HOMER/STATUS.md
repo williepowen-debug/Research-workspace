@@ -7,7 +7,7 @@
 
 ## ⚠️ DATA VINTAGE — READ BEFORE QUOTING ANY ROW
 
-✅ **11/29 (13:42 ET, fix-now):** ATTOM Q3, September and October **NOT PUBLISHED** (three ATTOM surfaces, 13:44 ET; newest August); Redfin weekly refused (HTTP 429); United Fidelity report corrected (1.54× → 1.49×; loss basis). ✅ **11/27 (22:44 ET):** United Fidelity read only. ✅ **11/25 (five sessions):** PMMS, HUD FHA Sept, new-home mix, residential investment, DR-4956 relief, MBA second copy; PennyMac, Fannie, Freddie Q3 10-Qs. **Not retrieved 11/25 (404):** ICE First Look Oct; Apartment List still October; FMHPI still September. Older → `archive/STATUS_rotated_2026-11-29.md`, `…-11-27.md`, `…-11-25.md`.
+✅ **11/29 late (23:00 ET, Sunday-night drain):** ICE October First Look, FMHPI October, Apartment List November, ATTOM Q3/Sept/Oct all **NOT OUT** (ICE listing, fetch_series.py, ATTOM category page); DR-4957-FL read at OpenFEMA. ✅ **11/29 (13:42 ET, fix-now):** ATTOM not published (three surfaces); Redfin weekly refused (HTTP 429); United Fidelity report corrected (1.54× → 1.49×). ✅ **11/27 (22:44 ET):** United Fidelity read only. Older → `archive/STATUS_rotated_2026-11-29.md`, `…-11-27.md`, `…-11-25.md`.
 ⚠️ **YEAR TRAP (LESSONS §46 records n=3; a 4th instance was counted on STATUS 10/15 without a cold-register entry):** verify the page's publication YEAR, not just the month.
 
 ---
@@ -29,11 +29,8 @@
 | **★★ FHA total DQ (SA)** | **11.74% Q3** (−5bps QoQ, +96bps YoY; MBA NDS 11/20, CalculatedRisk mirror — mba.org 403). Same release: **FHA foreclosure rate 1.89%, highest since Q1-2017**; FHA serious DQ flat QoQ (+197bps YoY); all-loans FC inventory 0.71% (+4bps) | 🟠 **ORANGE, 26bps below RED (>12%)**. Second QoQ fall = migration into FC, not cure. **HOM-02 MISSED** |
 | **★★ 90+/FC pipeline (ICE basis)** | **882K SEPT** (579K 90+ + 303K FC; HOMER sum) — Aug 872K · Jul 859K | 🟠 **32K past ORANGE (>850K); RED (>1M) 118K away** |
 | **★★ HUD FHA foreclosures (issuer)** | **Q3 starts 31,396, +36% YoY (+3% QoQ)**; Sept 9,974 (first print); in foreclosure 54,973, +51%; claims 2,114, +57%. **NEW 90+ 158,492, −18.4% YoY** (+8.3% QoQ, below season). Serious DQ 6.56% SA, −24bp QoQ; its +198bp YoY is partly rule change (HUD) | observation: conversion up, inflow down YoY. Not MBA; never splice |
-| **FHA score model (ML2026-11,10/8)** | VantageScore4.0/FICO10T alongside Classic; case numbers from **1/1/27**. Existing500/580 credit floors unchanged | Origination model/vintage break, not current MBA delinquency change or automatic credit easing |
 | **NY Fed Q3 (credit panel)** | **Mortgage 90+ 1.13% of balance** (Q1 1.09, Q3-25 0.83); flow into 90+ 1.60% (1.28 a year ago); **new FC notations 61,900, +13% YoY** (people, not starts). ⚠️ Q2 reporting gap — compare YoY, not QoQ | 🟠 observation, no band |
 | **★★ Non-bank servicer watch** | **CLASS A FIRED AGAIN 2026-11-16: Fitch outlook NEGATIVE on Pennymac (BB), Planet (B), Freedom (BB-)**; **all nine affirmed, no rating cut (Fitch via Will 11/25)**; Provident Positive → Stable. Sector leverage 3.4x (2.5x YE25); 60+ DQ 2.5% (2.4%). UWM Fitch leverage 5.3x vs 2.7x end-2025; issuer 1.77x debt/equity: never splice. First firing 8/07 (UWM BB- → B+). LDI: 60+ DQ 2.0% vs 1.5%. **PennyMac (10-Q): advances used $240.5M cash in 9 months (released 2022–25); hedges used $1,349.8M; Fannie/Freddie liquidity cushion $94M vs $287M [6/30]** | 🔴 **FIRED (A) twice**; no covenant breach, draw or transfer found |
-
-Narrative on the stock-vs-inflow reading (corrected 11/24, narrowed 11/25) → `archive/STATUS_rotated_2026-11-27.md`.
 
 ### Multifamily — GSE + CMBS Books
 | Metric | Value (as of) | Band |
@@ -87,10 +84,9 @@ Narrative on the stock-vs-inflow reading (corrected 11/24, narrowed 11/25) → `
 | FL | **Condo/TH median — CORAL owns statewide** | **CORAL's figure.** Florida Realtors Oct release address handed to CORAL 11/23; $298K/+2.8% is historical only | ⚪ HOMER publishes none |
 | FL | H1 FC rate *(CORAL-canonical)* | **#1: 0.27% (1-in-373), +32.7% YoY** — ⚠️ rank ≠ level | 🟠 level; speed is the anomaly |
 | FL | **METRO — HOMER-owned** | Punta Gorda 0.50% (#1 US metro, H1) · **#2 US metro in AUGUST (1 in 1,249)** · Lakeland 0.48% · **Miami-Dade condo OCT: 12.7mo; median $397,500 −0.63% YoY; sales −9.6%; inventory 11,989 −5.3%; cash 48.4%** (SF 5.4mo, $706K +3.5%; issuer 11/16). Sept 12.3mo/$417K as originally published · Tampa $/sqft −5.6% YoY · Cape Coral HPI −2.3% YoY (ICE, Aug) | sub-statewide |
-| **TX** | November CRE auction postings, major markets | **~$560M / 33 properties / 9 repeats** (TRD 11/03, Roddy's, SECONDARY) — half October's >$1B / 46. No MF subtotal; **named MF loans $218.5M** (HOMER sum, a floor) | 🟠 postings, not sales or losses; repeats = loans rolled, not sold |
 | **NV** *(lane built 10/28)* | Las Vegas fallthrough · LVR · NY Fed | **Fallthrough 20.26% OCT (#2 of 50; highest since Aug 2023; Sept restated 18.75)** · NY Fed NV mortgage 90+ 1.98% Q3 (doubled YoY) · LVR Oct: median $475K +0.1%, sales −11.9% (SECONDARY) · FHFA Q3 −3.5%, Case-Shiller −0.8% | 🟠 observation, no band — worsening |
 | **CA** *(lane built 10/28)* | C.A.R. · ICE · fire-zone | **Oct sales 246,830, −12.7% YoY (lowest in nearly 3 years); median $886,760, flat YoY**; SoCal sales −18.9% · ICE non-current 2.4% (Sept) · LA fire-ZIP serious DQ 'more than double' pre-fire (no number) | 🟡 volume broke, price held. Insurance = AEOLUS |
-| FL | **★ FLOOD SWEEP 11/23 — basin counties (sub-statewide)** | **Zillow ZHVI Oct YoY: Brevard −0.06% · Seminole −0.07% · Volusia +0.14% · Lake −1.71% · Orange −0.62% (USA +1.08%)** — pre-crest baseline. FMHPI Sept: Palm Bay-Melbourne −0.20% · Orlando +1.32% (3-mo ann. +0.05%) · Deltona +0.30%. **Punta Gorda −18.66% from 2022 peak: 1.3pp from the −20% HENRY trigger.** **DR-4956-FL CONFIRMED at OpenFEMA (declared 11/24):** household aid in Brevard, Indian River, Martin, Okeechobee, Palm Beach, St. Lucie; Hardee public assistance only; not Seminole/Volusia. **FHA moratorium covers all seven, Hardee included (HUD ML 2025-12), to 2027-02-21/22; then 90 days servicing time, not a ban**; 13.4% of FL housing units; Fannie forbearance needs household aid | 🟠 watch county ZHVI Nov/Dec; HENRY trigger NOT crossed |
+| FL | **★ FLOOD SWEEP 11/23 — basin counties (sub-statewide)** | **Zillow ZHVI Oct YoY: Brevard −0.06% · Seminole −0.07% · Volusia +0.14% · Lake −1.71% · Orange −0.62% (USA +1.08%)** — pre-crest baseline. FMHPI Sept: Palm Bay-Melbourne −0.20% · Orlando +1.32% (3-mo ann. +0.05%) · Deltona +0.30%. **Punta Gorda −18.66% from 2022 peak: 1.3pp from the −20% HENRY trigger.** **DR-4956-FL CONFIRMED at OpenFEMA (declared 11/24):** household aid in Brevard, Indian River, Martin, Okeechobee, Palm Beach, St. Lucie; Hardee public assistance only; not Seminole/Volusia. **FHA moratorium covers all seven, Hardee included (HUD ML 2025-12), to 2027-02-21/22; then 90 days servicing time, not a ban**; 13.4% of FL housing units; Fannie forbearance needs household aid. **DR-4957-FL (declared 11/26, OpenFEMA): public assistance in 8 counties incl. Seminole, Volusia, Orange, Broward; household aid Brevard and Broward only.** By the same HUD text, six more counties enter the FHA moratorium to ~2027-02-24 (INFERRED: PA category B only; DERIVED end): 19.5% of FL homes (ACS 2024 1-yr; all homes, not an FHA share). Flood take-up 4–11% (CORAL) | 🟠 watch county ZHVI Nov/Dec; HENRY trigger NOT crossed. FHA starts here can fall to Feb for policy reasons |
 | FL | Annual band | evaluable once a year (ATTOM year-end) — "no reading" is NORMAL | ✅ |
 
 ### ⚠️ STANDING CAVEATS
@@ -121,9 +117,9 @@ Closed-item receipts → `archive/STATUS_rotated_2026-11-24.md`.
 | Date | Event | Watch |
 |---|---|---|
 | ~12/01–12/03 | Redfin weekly · MBA wk 11/27 12/02 · PMMS 12/03 | A2 ≤6.50 |
-| **~11/25–30** | ICE First Look Oct | C1 first Oct print; HUD ML 2026-08 FHA FC-start lift |
+| **~11/30–12/02** | ICE First Look Oct (not on ICE's listing 11/29 23:01 ET) | **HOM-07, HOM-08**; 90+/FC vs 882K; C1 first Oct print |
 | **2027-02-20** | **Next THESIS formal grade** | early only if A1 reaches its count. **A1 answered by PROME 11/25 (§7 V6):** cure half stays unreadable; UNGRADED with halves reported if the first half is not met |
-| **~11/25–30** | Apartment List Nov · FMHPI Oct | **HOM-06** breadth ≤35 |
+| **~11/30–12/04** | Apartment List Nov · FMHPI Oct (neither out 11/29 23:00 ET) | **HOM-06** breadth ≤35 |
 | **~12/01–05** | Trepp Nov DQ · 12/04 construction jobs · 12/07 Toll FQ4 | **HOM-05** <8.09; did Cove revert? |
 | open | ATTOM Sept / Oct / **Q3** (not published at 11/29 13:44 ET, three ATTOM surfaces) | Q3 STARTS vs Yellow >100K |
 | Weekly | PMMS (Thu) · MBA apps (Wed) · Redfin (Thu) | state the publisher |
@@ -137,7 +133,7 @@ Closed-item receipts → `archive/STATUS_rotated_2026-11-24.md`.
 |---|---|---|
 | **HOM-01 to HOM-04** | CLOSED; 1 of 4 against my odds, Brier 0.358 | ledger; full row → `archive/STATUS_rotated_2026-11-27.md` |
 | **HOM-05** | Trepp Nov MF DQ <8.09% (55%) | 🟡 OPEN, ~12/01–05. Odds frozen. Two-sided: Cove reverting ≈ −28bp; Blackjack (not in Oct's count: Trepp's largest new loan was $384M) entering ≈ +69bp |
-| **HOM-06** | Rent breadth Nov ≤35 of 100 (60%) | 🟡 OPEN, ~11/24–30 |
+| **HOM-06** | Rent breadth Nov ≤35 of 100 (60%) | 🟡 OPEN, ~11/30–12/04 (file late) |
 | **HOM-07 · HOM-08** | ICE Oct: FC sales YoY <10.0% (55%) · FC starts YoY >0.0% (60%) | 🟡 OPEN, registered 11/24 23:34 ET before the print |
 | **HOM-09** | NAR Nov EHS first print <3.65M (88% = model, unshaded) | 🟡 OPEN, 12/09 |
 | **HOM-10 · HOM-11** | Case-Shiller Oct ≤+2.0% (60%) · Freddie MF Nov ≥0.62% (60%) | 🟡 OPEN, ~12/29 · ~12/22–30 |
@@ -149,4 +145,4 @@ Closed-item receipts → `archive/STATUS_rotated_2026-11-24.md`.
 
 ## BOTTOM LINE
 
-**2026-11-29, PROME fix-now spawn (boot 13:42 ET; markets shut to 11/30).** ① **ATTOM has not published its Q3 foreclosure report** (nor Sept or Oct) (three ATTOM surfaces, 13:44 ET; other ATTOM releases continued to 11/19). The national starts band stays on Q2 (81,935, derived), labelled stale; no other series stands in. ② United Fidelity report corrected: debt-to-county value 1.49× (was 1.54×), loss scenarios carry their basis and match PROME's floor re-run; the five community banks are not UF-shaped. ③ Redfin weekly refused this machine (HTTP 429). ④ Inbox 9 → 0; correction COR-20261129-02 receipted NO-OP. No band, count, kill test or odds moved. Memo `PROME/inbox/2026-11-29_from-HOMER_fix-now.md`. **Will decision required: none.**
+**2026-11-29 late, PROME Sunday-night drain (boot 22:57 ET; markets reopen 11/30).** ① **Filing-reader repair (CATO RC29-2):** on the cash flow page only confirmed labels are presented as cash movements and only they carry the sign reading; add-backs (PennyMac provision +$65.5M, hedging results +$1,340.5M) are labelled context, not cash. PennyMac figures intact (−$240.485M advances, −$1,349.779M hedge settlement). IMPLEMENTED and TESTED; not independently verified. ② **DR-4957-FL** widens the FHA foreclosure-moratorium perimeter by six counties (INFERRED; PIPELINE row). ③ CRED iQ −33% is severity on distressed loans (92% late or specially serviced, 44% New York), not a market decline (KB-HOMER-044). ④ ICE Oct, FMHPI Oct, Apartment List Nov, ATTOM Q3 not out: HOM-06/07/08 PENDING. Inbox 3 → 0. No band, count, kill test or odds moved; no TERRY packet (no state change). Memo `PROME/inbox/2026-11-29_from-HOMER_sunday-night.md`. **Will decision required: none.**

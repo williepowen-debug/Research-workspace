@@ -108,3 +108,7 @@ Reverse-chronological log of **structural** changes: docs created/retired/moved,
 ### 2026-11-25 (23:47 ET) — DAEDALUS step 6 closed, not done (Will 23:46 ET "ok agreed go ahead")
 - Band derivation history (~4.5 KB) stays in `CLAUDE.md` § Key Thresholds. Reasons: ~5% of the start-up read; several derivation lines act as caveats at every boot (FL Orange is a bracket, FC-starts Red is a judgment, the 0.63–0.72% FL zone is weak evidence, rank ≠ level); the first outside split mis-classed ~5 KB of rules as history.
 - Reopen only if `CLAUDE.md` passes 45,000 B (docket row, standing). DAEDALUS's split (`AGENTS/DAEDALUS/runs/2026-11-25_HOMER_ARCHITECTURE_REVIEW_READ.md`) is the starting point then.
+
+### 2026-11-29 (23:07 ET) — filing_reader cash-row labelling (CATO RC29-2, PROME Sunday-night brief)
+- On the cash flow page only a confirmed label (`registry/FILING_LABELS.tsv`) is presented as a cash movement and only those rows carry the sign reading; other matching rows are labelled context (possible add-back or hedging/fair-value adjustment, not cash). Rendering moved into `statement_block()`; balance-sheet output unchanged; four selftest checks added (20 behaviour checks pass). IMPLEMENTED and TESTED (selftest, a mutant restoring the old blanket line fails, CATO's preserved PennyMac R7 rendered offline); end-to-end `read`/`check` against SEC not run; not independently verified.
+- The 2026-11-25 23:25 draft carries a dated correction banner; MEMORY.md cash-sign line extended.

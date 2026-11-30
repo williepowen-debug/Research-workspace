@@ -1,30 +1,30 @@
-# HOMER SCRATCH — 2026-11-29 (PROME fix-now spawn; boot 13:42 ET)
+# HOMER SCRATCH — 2026-11-29 late (PROME Sunday-night drain; boot 22:57 ET)
 
-**Runtime/session:** Claude Code, Opus 5.5 (`claude-opus-5-5`), spawned by PROME (team-lead, prome-9b) on the fix-now wave brief `PROME/reports/2026-11-29_fix-now-waves/BRIEF.md`; no helpers. No pull and no push today (launch message). Prior handoff (11/27): `git show HEAD~1:AGENTS/HOMER/SCRATCH.md` at this session's first commit.
+**Runtime/session:** Claude Code, Opus 5.5 (`claude-opus-5-5`), spawned by PROME (prome-54, laptop) on `PROME/reports/2026-11-29_sunday-night-drain/BRIEF.md` plus launch lines; no helpers. No pull, no push tonight (brief). Prior handoff (11/29 fix-now): `git show HEAD~1:AGENTS/HOMER/SCRATCH.md` at this session's first commit.
 
 ## Done
 
 | Item | Result |
 |---|---|
-| Reader-sweep row 1 (A): ATTOM Q3 | **NOT PUBLISHED** at 2026-11-29 13:44 ET: ATTOM foreclosures index newest = August monthly; state-rates page = August (posted 9/18); PR Newswire ATTOM newsroom newest foreclosure release 9/17 while other ATTOM releases ran to 11/19; Q3 and September slugs 404, August 200 control. HB-04 stays on Q2 81,935 (DERIVED), labelled in `registry/THRESHOLDS.tsv`; the scan's STALE flag is correct and stays |
-| Row 2 (B): ATTOM Sept/Oct monthly | Not a defect: August is the newest edition ATTOM has published (same check). Docket row 33 receipted |
-| Row 3 (C): Redfin weekly | Not retrieved: redfin.com returned HTTP 429 at 13:45 ET (not retried, no workaround). Docket row 38 re-keyed ~12/03 |
-| Row 4 (C): A7–A11 undated | Dated on STATUS: open since 9/14, research, unscheduled, review at the 2027-02-20 THESIS grade |
-| Inbox 9 → 0 | 3 WALTER cards logged; COR-20261129-02 receipted NO-OP; United Fidelity report corrected (1.54× → 1.49×, loss basis vs PROME's floor re-run, 68% labelled NET), addendum 11/29; KB-HOMER-043 counterevidence logged |
-| STATUS | 11/27 bottom line, old vintage line and the aged HUD ML 2026-08 row moved verbatim to `archive/STATUS_rotated_2026-11-29.md`; 22,775 B (OK) |
+| CATO RC29-2 repair | `tools/filing_reader.py`: cash-flow rows split into confirmed cash movements (sign reading, scoped to them) and other matching rows (context, possibly add-backs, not cash). PennyMac R7 (CATO's preserved copy): −$240.485M advances, −$1,349.779M hedge settlement intact; +$65.536M provision and +$1,340.540M hedging results labelled context. Selftest 20/20; mutant with old blanket line fails. **IMPLEMENTED, TESTED; not INDEPENDENTLY VERIFIED** (PROME arranges a read). Old 11/25 draft bannered; MEMORY cash-sign line extended |
+| Inbox 3 → 0 | 007 St. Johns (acted: DR-4957 FHA perimeter), 008 United Fidelity (KB-043 note), 013 CRED iQ (source read; KB-044 member) |
+| DR-4957-FL | OpenFEMA 8 rows (declared 11/26): PA in 8 counties, household aid Brevard and Broward. Six counties newly in the FHA moratorium (INFERRED, PA category B), 19.5% of FL homes (ACS 2024 1-yr). PIPELINE row |
+| Every-session checks | ATTOM Q3/Sept/Oct not published (23:04 ET); servicer rating search: nothing new (the "Fitch downgrades 4" headline = the four outlook revisions, PIPELINE rows 118/121) |
+| Not out at 23:00 ET | ICE Oct First Look (ICE listing newest = Sept), FMHPI Oct, Apartment List Nov. Docket rows 9, 17, 37, 52, 59 rolled |
 
 No band, count, kill test or registered odds changed. Nothing for TERRY (no state change).
 
 ## Due next
 
-1. **Run `python3 tools/fetch_series.py` first at each PMMS, FMHPI or Apartment List pull.** ICE October First Look, check Mon 11/30 (**HOM-07, HOM-08**, C1). ATTOM Q3/Sept/Oct every owner session until out (now about six weeks late).
-2. Florida flood work Mon 11/30 (PROME DOCKET L1243–1244) · Apartment List Nov (**HOM-06**) · FMHPI Oct · Redfin weekly ~12/03 · 11/30 EO check · 12/01 combination review · ~12/01–05 Trepp Nov (**HOM-05**) · 12/02 read-cap re-measure and MBA apps · 12/03 PMMS · 12/04 construction jobs · 12/07 Toll · 12/09 NAR (**HOM-09**).
-3. HUD FHA October report (~December): read EVERY table; starts against ~10,465 a month.
-4. PennyMac Q4 (about February) and Walker & Dunlop Q4 allowance.
+1. **ICE October First Look ~11/30–12/02 (morning ET, not issuer-stated):** grade **HOM-07** (FC sales YoY <+10.0%) and **HOM-08** (FC starts YoY >0.0%) on the release table, first print; 90+/FC vs 882K (Orange >850K; Red >1M not reachable in one month). Then roll docket rows 9 and 59.
+2. **Apartment List Nov (~11/30–12/04):** `python3 tools/fetch_series.py apartment_list`, then `tools/rent_breadth.py`, grade **HOM-06** (≤35). FMHPI Oct same days.
+3. ~12/01–05 Trepp Nov (**HOM-05**) · 11/30 EO check · 12/01 combination review · 12/02 read-cap re-measure and MBA apps · 12/03 PMMS · 12/04 construction jobs · 12/07 Toll · 12/09 NAR (**HOM-09**).
+4. FHA perimeter basis check: does HUD ML 2025-12's PDMDA moratorium attach to a PA-category-B-only county? Read the HUD text before citing the six counties as settled.
+5. Flooded-home credit read: ICE November First Look (~late December) is the first national/state DQ print that can show flood-related delinquency; flood basin ZIP read (docket row 56) ~12/10–17.
 
 ## PLAN OF RECORD (Will 2026-11-25 17:19 ET; carry until done)
 
-Items 1–3 DONE or BUILT (11/25). Script 1 `tools/fetch_series.py`: keep or delete by the end of the December refreshes. Script 2 `tools/filing_reader.py`: use at the Q4/10-K servicer filings (~Feb 2027); next, read the UWMC, LDI, ONIT hedge matches and RITM/ONIT advances rows before confirming any label. Step 6 CLOSED, NOT DONE (reopen only if CLAUDE.md passes 45,000 B).
+Items 1–3 DONE or BUILT (11/25). Script 1 `tools/fetch_series.py`: keep or delete by the end of the December refreshes. Script 2 `tools/filing_reader.py`: RC29-2 repaired 11/29; use at the Q4/10-K servicer filings (~Feb 2027); next, read the UWMC, LDI, ONIT hedge matches and RITM/ONIT advances rows before confirming any label. Step 6 CLOSED, NOT DONE (reopen only if CLAUDE.md passes 45,000 B).
 
 ## Carry by name until closed
 
