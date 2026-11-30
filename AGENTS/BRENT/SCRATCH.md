@@ -11,6 +11,8 @@
 - Card 014 consumed (board_log row, git mv). Combo rows gulf-access-cost and gulf-flow-basis extended.
 - STATUS late-night block; 11/29 afternoon block rotated (`archive/STATUS_dated_2026-11-29d_rotation.md`, 1230 B, crc32 18096c88). TRACKER stamp. NEXUS_BRIEF untouched (no figure, threshold, send or wait changed; WQ-719 A).
 
+- **Key-file sweep (00:0x–00:3x EST 11/30, on Will's word):** THESIS current assessment re-dated 11/30 with the Ghawar FIRMS and CENTCOM facts (v5.13 unchanged; CHANGELOG entry; 11/10 and 11/4 prior assessments rotated, archive/THESIS_prior-assessment_2026-11-30.md). NEXUS_BRIEF: Status, As-of, Scope (was October 29), Routines (was 11/2) rewritten; late-night SENDING row; Ghawar WAITING row; overdue Baltic row marked NOT RECEIVED; 11/25, 11/24 and 11/20 SENDING rows rotated (archive/NEXUS_BRIEF_2026-11-30_sweep.md, 9,438 B); 88% → 74% of budget. STATUS: 21:13 block and the pre-11/29 refresh-line tail rotated (archive/STATUS_dated_2026-11-30_rotation.md); refresh and throughput lines current; 99% → 94%. CATALYSTS: Russia 9/1 row CLOSED, Iran-Oman 10/10 row marked with its 10/26 grade, EU gas storage re-dated 11/01 → 12/01 (window end). JWC: search found no JWLA-036 (IUA index not re-read). Checked, no change needed: TRADE (positions FROZEN, FORGE owns; nothing armed), REGISTRY pin rule (nearest unexpired = BZG27 by rule), open predictions BRT-07/31/32/34 (none due before 12/02), INCIDENTS Jazan 11/26 (RF-060 logged).
+
 ## NEXT SESSION (dated, future-verifiable)
 1. **Mon 11/30:** re-probe the 69th JMMC release (`pr-detail/<id>-29-november-2026` and `-30-november-2026`, ids above 628; short-id form proven by 612/617). If found: conformity, next JMMC date → successor row, tell PROME. Otherwise keep the row open.
 2. **Mon 11/30 settle window 14:28–14:30 ET:** first read on the new pin BZG27 (MKT-BZ-F-* and line 11 M1−M3 BZG27−BZJ27). BZF27 expiry settle grades nothing.
@@ -19,7 +21,7 @@
 5. **Wed 12/02 10:30 ET WPSR week 11/27:** BRT-31 window-end label; BRT-34 fourth print.
 6. Ras Tanura and Jazan restart; Yanbu daily (BRT-32 letter); El Segundo run-state (not found 11/29).
 7. TANKER-LIVENESS first live check Mon 11/30 at or after 14:00 ET (grades nothing while nothing is armed).
-8. Carried (not position-facing): TSA from 11/13; USO observations; USO short interest; 12 INCIDENTS ACTIVE rows past 60 days and the KINEF 8/30 row; LESSONS_INDEX nudge; DXY basis break. NEXUS_BRIEF 88% of budget: rotate SENDING rows at the next write. STATUS 32,386 B, 99% of budget: rotate the 11/29 night (21:13) block before adding anything.
+8. Carried (not position-facing): TSA from 11/13; USO observations; USO short interest; 12 INCIDENTS ACTIVE rows past 60 days and the KINEF 8/30 row; LESSONS_INDEX nudge; DXY basis break. INCIDENTS: 12 ACTIVE rows past the 60-day re-verify budget (Ufa, Mina Al-Ahmadi, Tuapse, VTTI Fujairah, Jazan RF-039/RF-044, Kirishi, Ras Laffan and others) NOT re-verified in the 11/30 sweep; a dedicated pass is owed. Tue 12/01: EU gas storage read at AGSI+ (row re-dated).
 
 ## OPEN THREADS / WATCHES
 - 🔴 Ghawar flaring (NASA FIRMS, from 23:13Z 11/28, still about 20× normal at 22:54Z 11/29): re-pull the FIRMS 7-day CSVs Mon 11/30 (box 24.95–25.45N 49.05–49.50E, normal 4–24 MW a pass). Back to baseline = gas system restored; days elevated = lasting damage. Aramco/ministry statement or SABIC force majeure settles it. Note research/2026-11-29_ghawar-flaring/NOTE.md.
