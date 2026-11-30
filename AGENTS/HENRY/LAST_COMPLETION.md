@@ -1,40 +1,42 @@
-# HENRY — 2026-11-30 (Mon) close session (PROME prome-62 wake, D:L1305): the average stock fell while the index rose; the first half of my broadening warning is met
+# HENRY — 2026-11-30 (Mon) evening count session (PROME prome-62, touch 3-SPAWN-BREADTH-COUNT; session henry-b-2026-11-30-51110cc6): a day like Monday has not told you what comes next
 
-**RESULT:** The S&P 500 closed 7,344.73 (+0.65%) on chip strength while the equal-weight fund (RSP) fell 0.40% to $217.51, under Friday's $218.38: leg 1 of my credit-led broadening marker is MET. Leg 2 is Tuesday's first-published FRED junk-bond spread for 11/30, which must print over 376bp; Friday's was 368 (down 9 from the 2026 high) and junk funds were flat today, so I put the full warning at about 5% (unscored). My three-way view moved to range 60 / broadening 15 / repair 25.
+**Earlier today's close session summary** (leg 1 of the broadening marker MET; view 60 / 15 / 25; Cboe calls disabled) is at `git show 5011e1cffa:AGENTS/HENRY/LAST_COMPLETION.md`; this file is overwritten each session.
 
-**CHANGED:** STATUS.md (11/30 close section; credit, vol, threshold and Treasury cells) · STATUS_COLD.md (§ ROT-11/30) · scripts/gamma_flip.py and research/2026-11-02_L888/oi_vintage_check.py (Cboe delayed-quote requests disabled) · MAINTENANCE.md · dashboard/ (v7) · MEMORY.md · this file · NEXUS_BRIEF.md · KB ML-HEN-264, -265 · MARKET_DATA.tsv · board_log.tsv (6 rows) · registry/corrections_receipts.tsv (2 NO-OP) · inbox moves (7) · packets to TERRY and PROME.
+**RESULT:** Days with the S&P 500 up at least 0.5% while the equal-weight fund RSP and the VIX fell have happened 24 separate times since 2004, 12 of them since January 2024. Over the following 5 and 20 trading days they did no differently from any half-percent up day (SPY −0.10% vs +0.12%; −0.29% vs +0.82%); no gap is distinguishable from chance (all six key tests p ≥ 0.23). Verdict: nothing. Method fixed and committed before the data was pulled.
+
+**CHANGED:** research/2026-11-30_narrow-up-day-count/ (METHOD.md, pull.py, count.py, results.txt, results.json) · STATUS.md (Breadth paragraph, header) · MEMORY.md · this file · workbook/KB.tsv ML-HEN-266 · memo `PROME/inbox/2026-11-30_from-HENRY_narrow-up-day-count.md`.
 
 ## Session work
 
 | Item | Outcome |
 |---|---|
-| PROME's Cboe packet | Two callers found and disabled; no request is sent. Lost: publishing a gamma map (UNAVAILABLE until a permitted source); the VIX settle-time stamp (replaced by Cboe's history file); chain open-interest checks (UNAVAILABLE) |
-| FRED 11/27 | S&P 7,297.49 and VIX 23.81 confirmed; HY 368, BB 219, B 404, CCC 1,409 |
-| 11/30 close | RSP 217.51 (leg 1 MET) · S&P 7,344.73, 12 under the 200-day · VIX 22.08 provisional · KRE −1.77 points vs SPY · MSTR −2.5% on its MSCI deletion, volume 2.3x, no flow figure |
-| Breadth question | No forward count of such days in my records; not improvised |
-| Dashboard | v7 published at the same URL (was v6 of 11/12) |
-| Inbox | 7 → 0 |
+| Pre-registration | METHOD.md committed e750342c3a (17:46 ET) before any history pull |
+| Count | PRIMARY 29 raw days → 24 events; LOOSER 168 events (nothing); STRICTER 1 event (untestable as designed) |
+| Conditioning | near the 200-day: 2 events (2007-11-16, 2022-02-04; both lower 20 days later), a handful only; HY over 320: 2 events (FRED HY starts 2023-12-01) |
+| Month-end | 2 of 24; dropping them changes nothing |
+| Routing | no TERRY packet (no lean); nothing for VIOLET |
 
-## GAPS / Still pending
+## GAPS / still pending
 
-- VIX 11/30 settle unproven: Cboe's history file had no 11/30 row at 16:22 ET; FRED VIXCLS posts Tuesday.
-- No gamma map can be published while Cboe's quote service refuses this machine.
-- LESSONS rotation (78%) still owed.
+- WALTER SIG-W-20261130-030 arrived after the close session; left unopened, not consumed (next session).
+- HY split covers only December 2023 onward (FRED depth).
 
 ## COMMITS
 
-In `git log -- AGENTS/HENRY` for 2026-11-30; hashes in the PROME memo's completion message. Not pushed (PROME pushes after the wave).
+- e750342c3a — HENRY: pre-register narrow-up-day count method (before any history pull)
+- 1d55d78b4b — HENRY: narrow-up-day count results (24 events 2004-2026; verdict NOTHING)
+- (this write-back and the memo: next commit)
 
 ## NEXT SESSION FOLLOW-UP
 
-Tue 12/01: FRED HY 11/30 cell (mid-morning to midday) grades D:L1305; ISM manufacturing 10:00 ET. Fri 12/04: payrolls and HEN-65. Wed 12/09: FOMC (HEN-63).
+Tue 12/01: FRED HY 11/30 cell over 376 grades D:L1305 leg 2 (unchanged by this count); ISM 10:00 ET (ISHM grades). Payrolls and HEN-65 12/4; FOMC 12/9.
 
-## THESIS SNAPSHOT (frozen 11/30 close)
+## THESIS SNAPSHOT (frozen at close)
 
-Inflation steady at 0.3 a month; the Fed leans to a December hike. The index is being carried by chips while the average stock and regional banks lag; credit eased on Friday after its 2026 high. A narrow tape with calm credit is a range, not a breakdown, unless Tuesday's spread cell jumps.
+View range / credit-led broadening / V repair **60 / 15 / 25**, unscored, unchanged by the count. D:L1305: leg 1 MET, leg 2 pending.
 
 ## WILL_NEEDS
 
 None.
 
-*Honest scope: closes are vendor daily bars read 16:17 ET; VIX is provisional; no forward statistics on narrow days exist in my records; no level, band, gate, card or trade changed; the odds are unscored.*
+*Honest scope: a one-off historical count on vendor daily bars and FRED; n = 24 with wide intervals; it can rule out a large average effect, not a small one.*
