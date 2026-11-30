@@ -1,0 +1,19 @@
+# BOARD staleness sweep + adjudication record — 2026-11-29 (CADENCE run, 1d past the 14d cadence; FORMAT_SPEC Signal Lifecycle)
+# Trigger: walter_doctor staleness_sweep_overdue (15d since 2026-11-14). Run in the Tier 2 full closeout on Will's "okay lets do the WALTER full close out", 2026-11-29 19:22 ET; record written 2026-11-30T00:24:10Z.
+# Sweep: AGENTS/WALTER/tools/staleness_sweep.py -> 457 candidates of 2436 signals (unscoped; already-tagged skipped). New since the 11/14 sweep (dated >= 20261114): 47 (P3 24 · P1 15 · P2 5 · P1+P3 3).
+#
+# ADJUDICATION BASIS + DISCIPLINE (same as 09-03 / 09-24 / 10-10 / 10-29 / 11-14): only actively-misleading signals get tagged; dated snapshots are covered by the INDEX preamble rule.
+# THE ADJUDICATED CLASS WAS CHOSEN BY MECHANISM — world-state changes since 11/14 that could make an earlier signal assert a now-false CURRENT state:
+#   (1) Nvidia: Bessent's 10-day ultimatum (20261116-002) and the Kress-interim cards (20261117-013, -020) were overtaken when the board reinstated Huang 11/23 (20261123-001). All are dated event reports; searched 11/13-11/22 for ORACLE or other live-probability rows on a Huang return: none found by my search (only 20261120-001, a market card). NO TAG.
+#   (2) United Fidelity failed 11/27 (20261127-020). Searched 11/14-11/26 cards naming it for a live probability or 'no failure' forecast: none found by my search. Pre-failure cards are dated filings reads. NO TAG.
+#   (3) Threshold progressions read as later cards, not contradictions: RED-FT-06 near-exit 1118-015 -> exit met 1119-007; REG-T-04 near-trigger 1119-018 -> day 2 1123-002 -> FIRED 1124-002; RED-FT-11 provisional 1123-014 -> MET 1123-026. Each earlier card states its own date and state. NO TAG.
+#   (4) Deadlines passed with outcome cards: Kataib Hezbollah Jurf al-Nasr deadline Nov 20 (1117-015, 1118-007 -> 1120-008); Shenzhen trilateral 'late next week' (1114-003) happened, the no-statement claim on 1119-004 corrected by 1119-014. NO TAG.
+#   (5) P2 'reopening' false positives: Treasury auction reopenings (1123-010), IEA OMR surplus (1114-004), Araghchi correction (1123-023), small items (1114-006); 'blockade lift' on 1126-008 reports IRGC claims, dated. NO TAG.
+#   (6) Forward items still ahead (not passed): Tricolor sales and Ares response Nov 30 (1106-021, -050); BCRED Q4 offer to Dec 1 (1105-032); First Brands McHenry sale hearing Dec 9 (1117-003); ECB reserve requirement decision possibly Dec 17 (1129-013); MOFCOM suspension to Jan 27 2027 (1125-017); EO 14421 before Dec 24 (1030-001). NO TAG.
+#
+# LEG 1 -- LIFECYCLE TAGS APPLIED (0).
+signal_id	status	status_ref	basis_verified_at	what_survives
+#
+# LEG 3 -- P3 (24 new plus 3 mixed) NOT INDIVIDUALLY ADJUDICATED: dominated by signals that CITE a RED-FT/REG-T identifier or the word 'threshold' rather than assert a current state (same finding as 9/03, 9/24, 10/10, 10/29, 11/14). Progressions in (3) were read.
+# CARRIED: (a) P2 narrower-pattern proposal to Will STILL NOT MADE ('reopening' again matches Treasury reopenings: 2 of 5 new P2); (b) row-by-row pre-9/03 P1 pass still not done; (c) unverified outcomes carried from 11/14 and still not checked this sweep: -0908-007 (PJM), -0921-001 (Japan window), -0925-004 (CRMT), -0929-014 (trucker strike), Car-Mart standstill (Mon 11/16), Micron Taoyuan dispute (1105-045), Russia diesel direction (OSPREY/BRENT).
+# NEXT SWEEP DUE ~2026-12-13.
