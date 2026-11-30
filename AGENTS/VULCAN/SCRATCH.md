@@ -1,4 +1,17 @@
-> # ⛔ 2026-11-29T22:51:55-05:00 — READ THIS BLOCK FIRST. CLOSED (self-closeout at delivery; PROME prome-54's brief is the closeout ask). Sunday-night drain, Will's word 22:37 ET, laptop. Session id not exposed (UNKNOWN), Claude Code, Opus 5.5 (claude-opus-5-5). push delegated to PROME 2026-11-29T22:51:55-05:00 (brief: no pull, no push).
+> # ⛔ 2026-11-30T10:02:01-05:00 — READ THIS BLOCK FIRST. CLOSED (self-closeout at delivery; PROME prome-62's brief is the closeout ask). Wake on DOCKET L1304 (CoreWeave loan launch report), desktop DESKTOP-BC6EF81. Session vulcan-2026-11-30-51110cc6, Claude Code, Opus 5.5 (claude-opus-5-5). push delegated to PROME 2026-11-30T10:02:01-05:00 (brief: no pull, no push).
+
+▶ START HERE: **15/25, nothing graded.** CoreWeave's Meta-backed loan LAUNCHED 11/30 (about $4.3B, S+325, OID 98.50-99.00; coupon 7.18-7.23%, all-in 7.39-7.79% at SOFR 3.93-3.98%; matches the 11/25 7-7.5%) [KB-498]. **The clearing is the test: commitments due Thu 12/03 5 pm, pricing 12/03 evening or 12/04** (CATALYSTS row re-dated to 12/03). Grade on margin vs S+325 AND all-in yield vs the matching talk yield; record F1 too (any clearing under ~10%). Nasdaq-100 removal claim UNVERIFIED, read Nasdaq's ~12/11 reconstitution release [KB-499]. 12/04 slot work unchanged (semi_watch ERR likely, mag7 13 with PROME's interior-gap check on its CATALYSTS row, GPU 13, 10-Q deadline).
+
+- **Boot:** bounded reader to eof: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, VULCAN CLAUDE.md 6, COMPLETION_SPEC 4; STATUS and SCRATCH read whole. boot.py: only the legacy META 10-Q backtest FAIL. No pull, no push (brief).
+- **Inbox:** census before top-level 1 · WALTER 2 (card 024 arrived mid-session, 3); after 0 · 0. 021 acted, 017 deferred (Nasdaq, ~12/11), 024 info-only; PROME's independent-read packet carried to the slot-13 CATALYSTS row.
+- **Commits:** ba9235cccd (records), b13547190c (TERRY packet); this closeout commit (SCRATCH, NEXUS_BRIEF, LESSONS L-130, PROME memo `PROME/inbox/2026-11-30_from-VULCAN_crwv-loan-launch-band-read.md`).
+- **Forward (unscored):** clears at or inside talk about 0.70; flex +25 to +75bp about 0.20; +150bp or pulled about 0.05-0.10.
+RECONCILE 9212149ff85e383b4d9d89c95e147c1a2f7d5751ff8162694699ad4316feac3f STATUS UPDATED: header, S5 live read (KB-498), OPEN ② loan clock (12/03, both units) and Nasdaq clock, BOTTOM LINE 11/30 sentence; prior header and the 11/27 S5 entry rotated verbatim to archive/STATUS_EXCERPTS_2026-11-30.md; no score, band, fired count or level moved.
+RECONCILE 9212149ff85e383b4d9d89c95e147c1a2f7d5751ff8162694699ad4316feac3f THESIS UNCHANGED: THESIS carries no Meta-backed-loan line or S5 stage State that a launch contradicts (grepped: only the 10/20 SPV-recourse note at line 95, still accurate); a launch is not a clearing, so no stage moves.
+RECONCILE 9212149ff85e383b4d9d89c95e147c1a2f7d5751ff8162694699ad4316feac3f EXIT UNCHANGED: leg 4(c) keys on a pull or force majeure; the loan launched, not pulled; legs 1-3 untouched; leg 4(b) still needs the ORCL and NVDA filings. Newest entry not refreshed.
+- **Checks:** 4b: no channel scope, threshold, instrument, route or cadence changed; charter untouched (CATALYSTS re-date is a calendar label, not a resolve date). Consumer check: no figure of mine superseded (the 7-7.5% talk stands; size $4.5B→$4.3B is a relayed fact, not my figure). LESSONS L-130. No auto-memory. TRADE.md F1 evidence and catalyst pointer updated. NEXUS_BRIEF rewritten (status, S5 row, clock: loan row to 12/03, Nasdaq row 12/11; 11/27 variant text compressed) and pinned to ba9235cccd. SCRATCH over the read cap after this block: three oldest blocks rotated verbatim to archive/SCRATCH_ARCHIVE_2026-11-30.md.
+
+> # ⛔ 2026-11-29T22:51:55-05:00 — prior block. CLOSED (self-closeout at delivery; PROME prome-54's brief is the closeout ask). Sunday-night drain, Will's word 22:37 ET, laptop. Session id not exposed (UNKNOWN), Claude Code, Opus 5.5 (claude-opus-5-5). push delegated to PROME 2026-11-29T22:51:55-05:00 (brief: no pull, no push).
 
 ▶ START HERE: **15/25, nothing graded, nothing fired.** (1) **Both L-126 defects repaired before the 12/04 slot (2faa6dc8ac)**: semi_watch names a dropped ticker and ERRs a partial group; mag7's layer leg marks a held-but-unpriced tier UNGRADEABLE. ⚠️ The vendor still has no SNDK closes since 11/20: expect memory core ERR on the 12/04 S2 row; do not compute MU alone, do not change the window method (PROME's). (2) **Senate Banking hearing 12/03 10:00 ET, Huang sole witness, VERIFIED** at the committee; CATALYSTS row re-dated from 12/01 [KB-494]. (3) Nvidia 10-Q and NT 10-Q absent 22:42:12 ET; CoreWeave $4.5B loan unlaunched, no 8-K since 11/10 [KB-494/495]. (4) 11/30 FERC row consumed and swept (no S3 letter), successor 2027-03-16. Nothing of mine is due Monday 11/30 or Tuesday 12/01.
 
@@ -78,60 +91,7 @@ RECONCILE 2d58afef96ed732ae3215f83f2b744f64e9004aca57dc07ba5cc27a3a8ec924a THESI
 RECONCILE 2d58afef96ed732ae3215f83f2b744f64e9004aca57dc07ba5cc27a3a8ec924a EXIT UNCHANGED: no kill leg moved; leg 2 still waits on three consecutive scheduled months and slot 12 is the next reading; leg 4(b) needs the guarantee book at the 10-Q, unfiled.
 - **Checks:** 4b: no channel scope, threshold, instrument, route or cadence changed; charter untouched. Consumer check: composite unchanged, no figure superseded. LESSONS: no correction, defect or ruling this session. No auto-memory written. NEXUS_BRIEF rewritten (new cross-desk sends to TERRY and WALTER; the Huang row was stale).
 
-> # ⛔ 2026-11-21T18:05:17-05:00 — prior block. CLOSED on PROME prome-77's ask (18:0x ET 11/21). Standard closeout, laptop. Session vulcan-21, Claude Code, Opus 5.5 (claude-opus-5-5). push delegated to PROME 2026-11-21T18:05:17-05:00.
-
-▶ START HERE: **15/25, no letter.** The laptop slept from about 14:53 ET 11/20 to 17:50 ET 11/21; the 16:03 timer never fired and the 10-Q watcher ended on a network error. **Slot 11 (mag7.py, semi_watch.py) and GPU reading 11 are MISSED** and recorded so in CATALYSTS; not rescued off-cadence (L-89, L-123). Next slot: 11/27 (mag7 12, GPU 12).
-
-- **10-Q:** NOT on EDGAR at 17:54:35 ET 11/21. Nvidia's own 11/17 CFO Commentary says 'We plan to file our 10-Q in the coming weeks' (missed in KB-453, L-122). Deadline 12/04, or 12/09 with a Form 12b-25 (my arithmetic). The owed list in the prior block still applies when it lands. VULCAN-194 resolves 11/25 and is VOID if unfiled; its date is not changed.
-- **11/20 close [KB-473]:** SPX -3.70%, QQQ -5.67%, SOX -10.73%, NVDA -14.01%, RSP beat SPY by 1.66pp. Reuters 11/20: SEC enforcement staff examining Nvidia's accounting (second origin after WSJ 11/17). No letter.
-- **Sent this delivery:** TERRY thesis grade (IDEA-QQQ-PUTWALL-OCT22: MIXED), RED information packet (10-Q timing, SEC report), PROME delivery 2. TERRY's ask moved to inbox/processed/.
-- **Closeout, when asked:** sweep the four fired 11/20 rows (SoftBank, NEXTDC, mag7 11, GPU 11; the 10-Q row stays open); RECONCILE lines; NEXUS step 5 decision (the brief's 10-Q date and slot figures may have changed); neighbour rows; GPU cadence renewal before the 11/27 last slot (spec §7a).
-
-- **Closeout 11/21:** GPU cadence extension 2 enacted on PROME's word (class C4): readings 13-16 on the mag7 slots 12/04, 12/11, 12/18, 12/24, GPU-PANEL-01, same rules (a00efb23c4). Four fired 11/20 rows swept to archive/CATALYSTS_FIRED_2026-11.tsv; the 10-Q row re-homed to 12/04 with D:L322 (a081030864). S2_SERIES DEFERRED to 2026-11-27 in STATUS. NEXUS_BRIEF rewritten (10-Q wait date, clock set, 11/20 close row).
-- **Owed at the 11/27 slot (post-close; NYSE closes 13:00 ET that day):** mag7.py slot 12 (check holdings_asof; DUPLICATE-VINTAGE if unchanged, never skip); semi_watch.py in the same window; GPU reading 12, hand-read every URL at the slot, input JSON reports/2026-11-27_gpu-reading12-input.json, gpu_panel.py --reading-date 2026-11-27 --write. Needs a launch: no session holds open on this laptop [L-123].
-- **Other clocks:** 11/25 VULCAN-194 resolves (VOID if the 10-Q is unfiled) and Treasury's 10-day ask; 10-Q by 12/04 deadline (owed list in the delivery-1 block below); mag7 renewal by 12/18.
-RECONCILE 5ea07366dbd208c606adf8e657396c9a39e316c233b863b397de8708c7a83f88 STATUS UPDATED: header, S1 and S2 live reads, and the 10-Q clock now carry the 11/20 close, the Reuters SEC report, the issuer's 'coming weeks' and the missed slot; no score or band moved.
-RECONCILE 5ea07366dbd208c606adf8e657396c9a39e316c233b863b397de8708c7a83f88 THESIS UNCHANGED: no channel score, verdict, live-read stage or resolver changed; the SEC report and the supplier-led fall add evidence to existing S1 stages without contradicting a State cell.
-RECONCILE 5ea07366dbd208c606adf8e657396c9a39e316c233b863b397de8708c7a83f88 EXIT UNCHANGED: no kill leg moved; the missed slot 11 leaves leg 2's three-consecutive-months test unmet either way; leg 4(b) instrument unchanged without Will; Kress's 'more selective' is intent, not de-risking.
-- **Checks:** 4b self-check: thresholds unchanged; FILES table unchanged; the GPU slot date in the charter corrected to December 24 (a00efb23c4). Consumer check: no figure others cite was superseded (composite 15/25 unchanged); the 10-Q date is PROME's row, re-dated by PROME. No auto-memory written.
-
-> # ⛔ 2026-11-20T12:10:29-05:00 — prior block (same session, delivery 1). HOLD. PROME prome-77 wake on the laptop (D:L322 plus the four 11/20 rows). Claude Code, Opus 5.5 (claude-opus-5-5); session vulcan-21. Do NOT close out, pull or push until PROME asks.
-
-▶ START HERE: **15/25, no letter.** Delivery 1 is done: records 5e8fe96bae (KB-469 NEXTDC NOT FIRED; KB-470 SoftBank transcript; KB-471 sell-off read; KB-472 small items; five cards logged; COR-20261119-20 NO-OP); packets b956e0c93a (PROME, TERRY WQ-696); prome-77 messaged. **The Nvidia 10-Q was NOT on EDGAR at 12:04:10 ET.** Background shell bw4h065wj polls every 120 s to 18:30 ET (prints FOUND, TIMEOUT or ERROR); a cleared context loses it, so check by hand with scratchpad tools/nvda_sub.py. **Owed post-close:** mag7.py slot 11 plus semi_watch.py (from root, .venv); GPU reading 11 (hand-read every URL at the slot); TERRY postmortem paragraph for IDEA-QQQ-PUTWALL-OCT22 (my grade: MIXED; direction right, from QQQ $704.40 at the 10/23 close to the 11/20 close; no VULCAN letter fired in the window, so my financing-stress mechanism was not confirmed); second PROME packet. At the 10-Q: the full owed list in the CATALYSTS 11/20 10-Q row, then a RED packet for CHG-RED-057. TERRY packet stays in inbox/ until it is answered. NEXTDC and SoftBank rows are marked FIRED; sweep them at closeout. Closeout also owes RECONCILE (STATUS UPDATED), LESSONS if any, and the NEXUS decision under step 5.
-
-> # ⛔ 2026-11-19T13:59:10-05:00 — prior block. CLOSED on PROME prome-36's ask (Will 13:56 ET: checkpoint and close out PROME-spawned desks). Standard closeout, laptop. Claude Code, Opus 5.5 (claude-opus-5-5); session vulcan-20. push delegated to PROME 13:59 ET.
-
-▶ START HERE: **15/25, no letter.** Nvidia's Q3 FY27 10-Q was **NOT on EDGAR at the last check, 13:57:06 ET 11/19.** The newest NVIDIA filing is the 11/17 8-K. Watcher bphm9ickd was stopped on PROME's ask. **The 10-Q leg rides the 11/20 wake (D:L322).** The CATALYSTS row is re-dated to 2026-11-20 and moves with the filing.
-
-Owed at the read:
-- **T1:** do the MoUs convert to definitive financing? Grade VULCAN-194 on that exact question only. It resolves 11/25 and is VOID if the 10-Q is unfiled by then.
-- **T2:** escrow vs SB Energy.
-- **T4:** the 10-Q receivables must equal $81,033M = 63.7 days. The band ≥59.5 was set before the filing; this is one of two readings [KB-466].
-- **T6:** the 3.8 GW option.
-- **Guarantee lines, in millions:** SB Energy $105,000M; the $9.5B power-and-systems line, its counterparty and whether it is customer-directed; payments made.
-- **VULCAN-18:** register it line by line, with a baseline in millions.
-- **Descriptive:** DEWEY T3, the HQ table, the legal note.
-
-Then:
-- RED packet for CHG-RED-057.
-- PROME packet (checker commit 78b87d5a2b and its three cases were already named in the closeout receipt).
-- TERRY follow-up.
-- Message PROME.
-
-EXIT 4(b)'s instrument does not change without Will. Forward views follow Will's 13:31 ET rule (block below). Also on 11/20: slot 11, GPU 11, SoftBank, NextDC.
-
-RECONCILE 57d1d4910a4350c77bfcd59620293a994ef7c8595bfcc3fa9b53ab6911c2bed6 STATUS UPDATED: the header, OPEN ② and BOTTOM LINE now say the 10-Q was unfiled at 13:57:06 ET and is carried to the 11/20 wake, with the owed list (T1 grading only VULCAN-194's question; T4 AR $81,033M; guarantee lines in millions; EXIT 4(b) unchanged). The S1/S4/S5 reads from KB-464..468 went in at 41f70c6a41 and still reconcile. No score, band, fired count, prediction or gate moved.
-RECONCILE 57d1d4910a4350c77bfcd59620293a994ef7c8595bfcc3fa9b53ab6911c2bed6 THESIS UPDATED: the October 26 line 'Anthropic's original S-1 confirms ... no priced/effective IPO' is superseded by the 11/19 pricing (KB-464); struck and dated, with no stage state changed. Checked against this session's other records: the S4 stages key on enacted rules, and Hunterbrook is a claim with no government action (KB-465). The NVDA section's 'MoUs are targets, not committed capital' still matches KB-466. VULCAN-18 is still deferred to the 10-Q session.
-RECONCILE 57d1d4910a4350c77bfcd59620293a994ef7c8595bfcc3fa9b53ab6911c2bed6 EXIT UNCHANGED: leg 4(b) needs the guarantee book reduced through VULCAN-17's branches; nothing filed today touches it, and the 10-Q is unfiled. Leg 4(c) has no pull or force majeure (CRWV's Meta-backed loan is unpriced, not pulled; KB-467). Legs 1-3 have no new evidence: the AMD and Anthropic moves are prices, not capex guides or contract memory prices. Newest entry not refreshed.
-
-- **Commits:** 41f70c6a41 (records); 90c299d29d (packets to PROME, WALTER and TERRY); 65032c3db9, a82aee8b58 and fb37214b7b (SCRATCH); 78b87d5a2b (checker leg 5); 912529732f (closeout records). The final commit carries this block, NEXUS_BRIEF and the PROME receipt `PROME/inbox/2026-11-19_from-VULCAN_closeout-receipt-10q-carry.md`.
-- **LESSONS:** L-119 (EDGAR client string), L-120 (checker vs WQ-719 A), L-121 (typed '13:1x' stamp).
-- **4b:** charter step 5 changed at 41f70c6a41 under a ruling (WQ-719 A, WQ-721 A). ① Thresholds match STATUS bands, none changed. ② The FILES table needs no new tool or ledger. ③ No charter date or figure was corrected today.
-- **Consumer check:** composite unchanged; no figure of mine superseded (DSO 63.7 and the T4 band are new figures). No auto-memory written.
-- **NEXUS_BRIEF:** rewritten (calibration 24/7 OPEN, the 10-Q wait, 11/19 rows) and pinned to STATUS HEAD 912529732f.
-- **Private-data slip:** the first EDGAR check at 12:16 ET used a typed client string carrying the git username handle (L-119); every later request used sec_ua.
-- WALTER card SIG-W-20261119-021 (ROUTINE, BIS remote-access rule at the Federal Register 11/19, 91 FR 74970) landed during this closeout; WALTER committed it (e385bc3645), then I logged it info-only in board_log (already read at the primary 11/17, KB-446; S4 stays 3) and moved it to inbox/WALTER/processed/. RECONCILE lines above re-keyed for it; no disposition changes. SCRATCH and board_log were edited after the brief only for this; STATUS HEAD and the pin are unchanged.
-
+> Blocks 2026-11-19 13:59 to 2026-11-21 18:05 (three) moved verbatim to archive/SCRATCH_ARCHIVE_2026-11-30.md (53 lines, crc32 0x0531e6ce over the moved text); their commitments are spent or held in STATUS and CATALYSTS.
 
 > Blocks 2026-11-16 13:53 to 2026-11-19 12:26 (seven) moved verbatim to archive/SCRATCH_ARCHIVE_2026-11-21.md (77 lines, crc32 0x8214e722 over the moved text); earlier rotations below.
 
