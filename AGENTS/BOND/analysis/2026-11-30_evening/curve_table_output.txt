@@ -1,0 +1,8 @@
+date          3 Mo    2 Yr    5 Yr   10 Yr   30 Yr   2s10s   5s30s      R5     R10     R30     BE5    BE10
+11/25/2026    4.34    4.61    4.65    4.85    5.24      24      59    2.52    2.73    3.13    2.13    2.12
+11/27/2026    4.35    4.69    4.74    4.94    5.33      25      59    2.58    2.79    3.19    2.16    2.15
+11/30/2026    4.32    4.74    4.76    4.93    5.31      19      55    2.59    2.78    3.18    2.17    2.15
+chg 11/25->11/27 (bp)      +1      +8      +9      +9      +9      +1      +0      +6      +6      +6      +3      +3
+chg 11/27->11/30 (bp)      -3      +5      +2      -1      -2      -6      -4      +1      -1      -1      +1      +0
+30Y Treasury par 2026 file through 11/30/2026: sessions 228, >=5.00 count 117, current run 101 (method: Treasury par closes, >=5.00, maximal trailing run, 2026 file only)
+Real 10Y Treasury 2026 file through 11/30/2026: 2.78; trailing run >=2.50 = 55 sessions

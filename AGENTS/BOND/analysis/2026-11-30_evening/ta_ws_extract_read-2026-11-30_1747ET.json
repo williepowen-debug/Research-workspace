@@ -1,0 +1,100 @@
+[
+ {
+  "securityTerm": "6-Week",
+  "cusip": "912797VT1",
+  "issueDate": "2026-12-03T00:00:00",
+  "offeringAmount": "90000000000",
+  "bidToCoverRatio": ""
+ },
+ {
+  "securityTerm": "13-Week",
+  "cusip": "912797WD5",
+  "issueDate": "2026-12-03T00:00:00",
+  "offeringAmount": "95000000000",
+  "bidToCoverRatio": "2.70"
+ },
+ {
+  "securityTerm": "26-Week",
+  "cusip": "912797XF9",
+  "issueDate": "2026-12-03T00:00:00",
+  "offeringAmount": "82000000000",
+  "bidToCoverRatio": "2.97"
+ },
+ {
+  "securityTerm": "4-Week",
+  "cusip": "912797WH6",
+  "issueDate": "2026-12-01T00:00:00",
+  "offeringAmount": "105000000000",
+  "bidToCoverRatio": "2.64"
+ },
+ {
+  "securityTerm": "8-Week",
+  "cusip": "912797WR4",
+  "issueDate": "2026-12-01T00:00:00",
+  "offeringAmount": "100000000000",
+  "bidToCoverRatio": "2.86"
+ },
+ {
+  "securityTerm": "17-Week",
+  "cusip": "912797XK8",
+  "issueDate": "2026-12-01T00:00:00",
+  "offeringAmount": "75000000000",
+  "bidToCoverRatio": "3.01"
+ },
+ {
+  "securityTerm": "7-Year",
+  "cusip": "91282CSA0",
+  "issueDate": "2026-11-30T00:00:00",
+  "offeringAmount": "44000000000",
+  "bidToCoverRatio": "2.43"
+ },
+ {
+  "securityTerm": "5-Year",
+  "cusip": "91282CRZ6",
+  "issueDate": "2026-11-30T00:00:00",
+  "offeringAmount": "70000000000",
+  "bidToCoverRatio": "2.37"
+ },
+ {
+  "securityTerm": "6-Week",
+  "cusip": "912797VS3",
+  "issueDate": "2026-11-27T00:00:00",
+  "offeringAmount": "90000000000",
+  "bidToCoverRatio": "2.88"
+ },
+ {
+  "securityTerm": "52-Week",
+  "cusip": "912797XC6",
+  "issueDate": "2026-11-27T00:00:00",
+  "offeringAmount": "54000000000",
+  "bidToCoverRatio": "3.04"
+ },
+ {
+  "securityTerm": "1-Year 11-Month",
+  "cusip": "91282CRS2",
+  "issueDate": "2026-11-27T00:00:00",
+  "offeringAmount": "28000000000",
+  "bidToCoverRatio": "2.87"
+ },
+ {
+  "securityTerm": "2-Year",
+  "cusip": "91282CRY9",
+  "issueDate": "2026-11-30T00:00:00",
+  "offeringAmount": "69000000000",
+  "bidToCoverRatio": "2.65"
+ },
+ {
+  "securityTerm": "13-Week",
+  "cusip": "912797WC7",
+  "issueDate": "2026-11-27T00:00:00",
+  "offeringAmount": "95000000000",
+  "bidToCoverRatio": "2.74"
+ },
+ {
+  "securityTerm": "26-Week",
+  "cusip": "912797XE2",
+  "issueDate": "2026-11-27T00:00:00",
+  "offeringAmount": "82000000000",
+  "bidToCoverRatio": "2.60"
+ }
+]
