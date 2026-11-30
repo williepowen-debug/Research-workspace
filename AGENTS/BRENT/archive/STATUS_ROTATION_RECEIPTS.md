@@ -21,3 +21,4 @@ Each line points to the archive file that holds a rotated STATUS block, with byt
 **Rotated 2026-11-25:** the November 18 and 17 dated blocks → [archive](archive/STATUS_dated_2026-11-25_rotation.md), two verbatim sets, bytes and crc32 per set in its header (3929 B in all).
 
 **Rotated 2026-11-20:** the November 16 and 14 dated blocks, the 2026-11-14 rotation receipts line, and the November 14 summary for Will with its earlier-summaries pointer → [archive](archive/STATUS_dated_2026-11-20_rotation.md), five verbatim sets, bytes and crc32 per set in its header (4258 B in all).
+**Rotated 2026-11-30 15:5x EST:** the November 29 late-night dated block → [archive](archive/STATUS_dated_2026-11-30b_rotation.md), one verbatim set, 1792 B, crc32 04214e5b.
