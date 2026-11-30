@@ -38,5 +38,5 @@
 - None from BRENT. The position record is FORGE/STATUS (PROME). TERRY has the Ghawar tradeability packet (my read: no card).
 
 ## MAIL STATE
-- Inbox: clear. This session: 2 consumed, 2 board-log rows, 2 files moved. Earlier 11/29 night: 13, 13, 13.
+- Inbox: clear. This session: 3 consumed (WALTER cards 014 and 015, DAEDALUS roll-guard copy), 3 board-log rows, 3 files moved. Card 015 is WALTER's routing of my Ghawar read; WALTER's independent recomputation of every pass sum matches. Earlier 11/29 night: 13, 13, 13.
 - Outbox: clear. Delivered direct this session: WALTER packet, TERRY packet.
