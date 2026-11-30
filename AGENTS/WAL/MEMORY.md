@@ -1,6 +1,16 @@
-## Session Notes — current handoff, November 29 2026 (PROME fix-now session, reader-sweep list)
+## Session Notes — current handoff, November 29 2026 night (PROME Sunday-night drain)
 
-**⚠️ Open question:** the $99M secured-office credit is still NO-VERDICT, carried to the Q4 call. Unchanged today; this session fixed old and unfinished lines only.
+**⚠️ Open question:** the $99M secured-office credit is still NO-VERDICT, carried to the Q4 call. Unchanged tonight.
+
+**LAST SESSION (11/29 from 23:02 ET, Claude Code, Opus 5.5, in-process desk session launched by PROME prome-54, laptop; no pull, no push):**
+- Boot: 4 instruction files read to eof (root 4 pages, AGENTS 1, USER 3, charter 4). Checks: ledger staleness rc 1 (PREDICTIONS oldest clock 10/19, expected); KB expiry rc 0; drift: the 3 known identities plus the loose-inbox line (cleared by the drain); predictions due rc 0; corrections rc 0; boot.py rc 1 (the graded 10-Q attention line); no WAL filing 11/20–11/29.
+- Inbox 1 → 0 (PROME's receipt answering the fix-now asks: 12/08 row registered as DOCKET L1327, NYSCEF item not registered, charter C4 edits verified; no action), moved to processed/. WALTER lane 0.
+- Price $71.38 (11/27 close, `fetch.py` 23:03 ET). 60-day beta to KRE 1.32, residual daily sd 0.76% (closes 9/02–11/27). Monday watch written in STATUS § CURRENT. Combination-watch charter line already in place (step 7c); no charter edit.
+- Unchanged: v2.5 weights, EV, PT, scores, grades, gates. No TERRY packet (no material finding).
+
+**NEXT SESSION:** the list below stands; item 1 (Mon 11/30 tape) is REGINALD/HENRY's read, WAL is not woken for it. WAL's next dated session is the 12/08 vector review (DOCKET L1327), reading DEWEY's L517 Plaza result first.
+
+## Prior session notes — November 29 2026 (PROME fix-now session, reader-sweep list)
 
 **LAST SESSION (11/29 from 14:08 ET, Claude Code, Opus 5.5, in-process desk session launched by PROME; no pull, no push, PROME pushes after the wave):**
 - Boot: 4 instruction files read to eof with the bounded reader (root 4 pages, AGENTS 1, USER 3, charter 4). Checks: ledger staleness rc 1 (PREDICTIONS oldest clock 10/19, POSITIONS 37d, both expected); KB expiry rc 0; drift rc 0 (the 3 known identities: two "+2.6%" NII-sensitivity hits and the bannered SYNTHESIS_V2 Atlas row, all correct history); predictions due rc 0; corrections rc 0. Price 11/27 close $71.38 (`fetch.py` 11/29 14:10 ET; no session since).
