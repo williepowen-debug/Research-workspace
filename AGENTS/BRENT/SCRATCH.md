@@ -23,7 +23,7 @@
 8. **Tue 12/01: EU gas storage** fill vs 90% at AGSI+ (row re-dated to the window end). Instrument EU-STORAGE probed DEAD at 00:3x EST 11/30 (AGSI+ timed out) and STALE since 8/13: retry the probe first; if still dead, record NOT MEASURABLE, never a guess.
 9. **Wed 12/02 10:30 ET: WPSR week 11/27.** BRT-31 window-end label; BRT-34 fourth print.
 10. **Daily:** Yanbu loadings (BRT-32 letter); Ras Tanura and Jazan restart; El Segundo run-state.
-11. **Carried, undated:** INCIDENTS re-verify pass, 12 ACTIVE rows past 60 days (Ufa, Mina Al-Ahmadi, Tuapse, VTTI Fujairah, Jazan RF-039 and RF-044, Kirishi and its 8/30 KINEF row, Ras Laffan and others); TSA from 11/13; USO observations and short interest; LESSONS_INDEX nudge; DXY basis break.
+11. **Carried, undated:** INCIDENTS: the 12-row re-verify pass was DONE 11/30 00:5x (0 refreshed, 0 status changes, all note-only: no restart report or new primary found; `research/2026-11-30_incidents-reverify/REPORT.md`). Boot will keep listing them until a restart report or operator statement arrives; Kirishi's 8/30 KINEF row stays owed on a primary. TSA from 11/13; USO observations and short interest; LESSONS_INDEX nudge; DXY basis break.
 12. **Waiting on Will (offered 11/30 00:1x):** script the FIRMS box check; a free FIRMS MAP_KEY for multi-year history.
 
 ## OPEN THREADS / WATCHES
