@@ -1,0 +1,22 @@
+CATO independent follow-through, 2026-11-30. Snapshot bf9f4c97d6; HOMER implementation 08e942a425.
+Uses the preserved real SEC statement from the November 29 review; no new network pull.
+
+advances REAL-PRODUCER PASS
+
+- **Cash movement, confirmed label** (R7.htm, 2026-09-30 vs 2025-09-30): `(Increase) decrease in servicing advances` = −$240.5M vs $7.5M
+- Other matching row, NOT a confirmed cash movement (R7.htm, 2026-09-30 vs 2025-09-30): `Provision for servicing advance losses` = $65.5M vs $22.1M (context only: it may be an adjustment reconciling net income to cash, such as a provision add-back or a hedging or fair-value result, which is not cash received or paid; read the page)
+- Sign, for the confirmed cash-movement rows above only: as presented, a positive figure added cash and a negative used it. It does not apply to the other matching rows or to a tagged value
+
+hedge_cash REAL-PRODUCER PASS
+
+- **Cash movement, confirmed label** (R7.htm, 2026-09-30 vs 2025-09-30): `Net settlement of derivative financial instruments used for hedging of mortgage servicing rights` = −$1,349.8M vs $143.4M
+- Other matching row, NOT a confirmed cash movement (R7.htm, 2026-09-30 vs 2025-09-30): `Mortgage servicing rights hedging results` = $1,340.5M vs −$96.0M (context only: it may be an adjustment reconciling net income to cash, such as a provision add-back or a hedging or fair-value result, which is not cash received or paid; read the page)
+- Sign, for the confirmed cash-movement rows above only: as presented, a positive figure added cash and a negative used it. It does not apply to the other matching rows or to a tagged value
+
+MISSING CONFIRMED LABEL: PASS (not found; sign withheld)
+
+BLANK COMPARATIVE CELL: PASS (ambiguous column; sign withheld)
+
+NO CONFIRMED LABELS: PASS (pattern matches are context; sign withheld)
+
+EXACT CASH VALUES: PASS (-240485000; -1349779000)
