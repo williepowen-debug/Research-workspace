@@ -28,3 +28,4 @@ receipt_date	correction_id	action	note
 2026-11-25T18:24Z	COR-20261125-22	APPLIED	artifact=AGENTS/TERRY/setups/CRWV_feb19-40-30P_ai-financing-rally-fade_2026-11-24.md#8d; validation_ref=AGENTS/TERRY/inbox/processed/2026-11-25_from-LIQUID_crwv-cds-1125-correction-for-wq745.md#Detail; 
 2026-11-26T21:33Z	COR-20261125-35	NO-OP	scope=CRWV card never carried the 031 coverage or bond-agreement lines and its loan-pricing kill stands as written, no term changed; 
 2026-11-26T21:33Z	COR-20261125-36	NO-OP	scope=no TERRY surface cited the 031 bond agreement, CRWV card bond context unchanged; 
+2026-11-30T03:42Z	COR-20261130-01	NO-OP	scope=TERRY never carried 26.80 as a last close. SIG-W-20261130-007 read with its correction banner 11/29 22:4x EST. VIX basis used tonight is 23.81 [11/27 half day vendor provisional] and 28.29 [11/25 FRED]. The VIX above 20 conclusion holds.; 
