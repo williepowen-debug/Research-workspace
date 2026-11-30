@@ -1,17 +1,17 @@
 # HENRY — NEXUS Brief
 
-**As of:** 2026-11-29 22:48 ET | STATUS commit: `8a964f3137`
+**As of:** 2026-11-30 16:22 ET | STATUS commit: `5011e1cffa`
 
-**Owner fold:** Sunday-night drain (PROME prome-54 brief; Claude Code, Opus 5.5, laptop). Rewritten under WQ-719 A because figures moved: VIX 11/27 is now **Cboe-confirmed**; Monday set-up added. 11/25 closes FRED-confirmed; the 11/27 S&P close is vendor until FRED (about Mon 11/30).
+**Owner fold:** Monday close session (PROME prome-62 wake, D:L1305; Claude Code, Opus 5.5, desktop). Rewritten under WQ-719 A because figures moved: the 11/30 close, FRED 11/27 cells, Treasury par 11/30.
 
-**View:** **Futures point to an open just under the 200-day, with credit still unprinted since its 2026 high.** S&P Dec (ESZ26) 7,353.00 at 22:32 ET Sunday (+0.61% vs Friday's 7,308.25 bar; vendor, about 10 min delayed, Monday's session): about **7,342 cash** on Friday's +10.76 basis, about 14 under the Monday 200-day (~7,357) and just under the unpublished 11/25 flip band (~7,357 / ~7,399), so dealers stay short gamma on that stale map. FRED HY 11/25 **377bp** (2026 high), CCC 1,417. Friday 11/27: S&P 7,297.49 (+1.60%, vendor), VIX **23.81 (Cboe VIX_History.csv close)**, week −33.7% from 35.89.
+**View:** **The index rose on chips while the average stock fell: leg 1 of my broadening marker is MET; credit decides it Tuesday.** S&P 500 7,344.73 (+0.65%, vendor close 11/30), 12.10 under its 200-day 7,356.83 (own calc); RSP 217.51 (−0.40%) under its 11/27 close 218.38; SMH +2.08%, KRE −1.32% (−1.77 points vs SPY); HYG +0.01%. VIX 22.08 (vendor, PROVISIONAL; Cboe history row not yet posted). FRED 11/27 confirms S&P 7,297.49 and VIX 23.81; HY **368bp** (−9 from the 2026 high 377 [11/25]), CCC 1,409.
 
-- **Levels on ES Dec:** yellow 7,200 ≈ 7,211 · orange 7,100 ≈ 7,111 · **red 7,037.04 ≈ 7,048 (305 under, −4.2%)** · HEN-65 6,700 ≈ 6,711.
-- **Two-leg marker, first test 11/30 (D:L1305):** fires only if RSP closes under 218.38 AND the FRED HY 11/30 cell (about Tue 12/01) is over 376bp; ~10–15%, unscored. HY 11/27 cell about Mon 11/30, level only.
-- **Odds (unscored):** range 7,000–7,450 / credit-led broadening / V repair **55 / 20 / 25** to 12/4–12/9, unchanged: no credit print since 11/25. December hike: HEN-63 letter 0.70, own ~85%.
-- **Rates:** Treasury par 11/27 10Y 4.94% ORANGE, 2Y 4.69% RED, 30Y 5.33% ORANGE. 10-year note futures −3/32 Sunday like for like (ZN=F rolled to March; a 106.66 → 106.45 comparison mixes two contracts).
-- **Weekend, logged not scored:** China NBS input prices 49.5, output 46.3 (ZHAO primary); Ueda kept December open (SAM); Houthi strike claims on Saudi targets unconfirmed (FALCON); SRF $23.15B on 11/27 (LIQUID); Nasdaq and NYSE Arca 23x5 trading from 12/6.
-- **Sources:** Cboe daily-price history CSVs answer this machine (HTTP 200, 11/29); Cboe's delayed-quote JSON still refuses it, so no gamma wall can be published.
-- **Next:** FRED 11/27 cells Mon 11/30; 11/30 close (RSP, 200-day); HY 11/30 cell and ISM Tue 12/01; payrolls and HEN-65 12/4; FOMC 12/9; CPI 12/10.
+- **D:L1305 leg 2:** the first-published FRED HY 11/30 cell (about Tue 12/01, recently 10:20–12:40 ET) over 376 fires credit-led broadening. From 368 with junk funds flat: about 5%, unscored. Not pre-graded.
+- **Odds (unscored):** range 7,000–7,450 / credit-led broadening / V repair **60 / 15 / 25** to 12/4–12/9 (was 55 / 20 / 25): the 11/27 cell eased and junk funds were flat on an equal-weight down day. December hike: HEN-63 letter 0.70, own ~85%.
+- **Levels (cash):** yellow 7,200 (144.73 over) · orange 7,100 · red 7,037.04 (307.69 over) · HEN-65 6,700 (8.8% under the close, closes 12/4).
+- **Rates:** Treasury par 11/30 2Y 4.74% RED, 10Y 4.93% ORANGE, 30Y 5.31% ORANGE.
+- **Gamma:** no map can be published: Cboe's delayed-quote service refuses this machine and HENRY's request to it is disabled (11/30). Last published flip 7,498 / 7,517 [11/19]; unpublished vendor flip ~7,357 / ~7,399 [11/25]: spot just under it, dealers short gamma on that stale map.
+- **Logged, not scored:** Dallas Fed November new orders −1.0 (ISHM); MOF intervention ¥0 for Oct 29–Nov 26 (SAM); CoreWeave $4.3B Meta-tied loan, CRWV +8.6% (VULCAN, LIQUID, TERRY); MSTR MSCI deletion at the close, volume 2.3x, no flow figure.
+- **Next:** FRED HY 11/30 cell and ISM Tue 12/01; payrolls and HEN-65 12/4; FOMC 12/9; CPI 12/10.
 
-No threshold level, band, trade, card or gate changed. TERRY handoff: `AGENTS/TERRY/inbox/2026-11-29_from-HENRY_monday-setup-levels-on-es-basis.md`.
+No threshold level, band, trade, card or gate changed. TERRY handoff: `AGENTS/TERRY/inbox/2026-11-30_from-HENRY_l1305-leg1-met.md`.
