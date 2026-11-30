@@ -126,6 +126,16 @@ Selftest: 16 checks PASS, fully offline (with `subprocess.run` stubbed to raise,
 - TeamHealth, Internet Brands, the servicers and IG concessions: nothing new dated 11/30.
 - No grade (the test runs to 12/04).
 
+## Part 2 addendum C: CoreWeave 5Y on 11/30 (written 15:38 ET)
+
+**A 5Y printed: 1,235 clean / 1,281 dirty, executed 09:59 ET 11/30** ($2M, Dec-2031, unflagged), first published in DTCC SEC intraday slice 201. **PROVISIONAL:** the last file read is slice 465, through 15:31 ET; no cancel or correction names it. Against 1,326 clean [11/24]: **−91 bp.** Other 11/30 CoreWeave trades: 4Y Dec-2030 at 1,225 (10:06 ET), 1,197 (13:20) and 1,197 (13:37); 2Y at 1,222 (NONSTD) and 1,154 (CAPPED). Six trades in all, none cancelled.
+
+- **For TERRY's leg (b):** the executed 5Y (1,235) is above the 1,200 clean line. ⚠️ It traded before the 11:00 ET lender call, and the 4Y then tightened 28 bp. A same-gap afternoon 5Y would be about **1,207 clean** (INFERRED, no trade), inside my ±8 bp model band of the line. Both are stated; TERRY owns the freshness wording and the grade.
+- My 09:56 ET "no 11/30 print through 09:52 ET" was true when sent; this trade executed at 09:59 and published in slice 201.
+- Packets to TERRY: 9e8f7c7478 (09:56, no print yet), **0d665198de + 930cd0340e (15:15, the print)**, **f27436ac72 (15:37, last pre-close read, unchanged)**.
+- Owed: check the 11/30 full file (about 20:15 ET) and the 12/01 file for a late 5Y or a cancel of the 09:59 trade. The tool shows first files; nothing is labelled final.
+- **GATE-LIQ-069 L2** (CoreWeave 5Y re-widen of more than 100 bp) is not touched by a tightening. Graded at 12/02.
+
 ## 7. What in the brief or launch message turned out wrong
 
 0. **GATE-LIQ-069 L1 was quoted backwards** in my own 11/29 memo (line 43) and carried into the brief (§1(e)) and the launch message: "L1 needs BB at or below 220 with CCC flat". The letter is **BB above 220 while CCC flat** (GATES row 4; `gate069_legs.py` line 101). My error; no grade or state was ever taken on the wrong wording (11/25 was graded NOT FIRED on CCC not flat, correct under the letter). TERRY told in 9bdaf978ca.
@@ -138,13 +148,13 @@ Selftest: 16 checks PASS, fully offline (with `subprocess.run` stubbed to raise,
 
 Read with `PROME/tools/boot_read.py` to `eof: true`: root `CLAUDE.md` 4 pages, `AGENTS.md` 1, `USER.md` 3, `AGENTS/LIQUID/CLAUDE.md` 4. `COMPLETION_SPEC.md` read for the block. Skipped, with reason: charter step 0 `git pull --rebase` (launch message: do not pull), step 1b `boot.py` (live pulls taken directly at the primaries instead), (step 2a corrections check RUN 09:49 ET: rc 0, 0 unreceipted). Git: no pull, no push (PROME pushes).
 
-PART 1 DELIVERED, HOLDING for part 2
+PART 1 DELIVERED 09:48 ET; PART 2 DELIVERED in addenda A to C; awaiting PROME's closeout ask
 
 ```
-STATUS: ⏸️ PARTIAL — part 1 delivered; holding for part 2 (~15:00 ET)
-CHANGED: AGENTS/LIQUID/{scripts/crwv_cds_grade.py, STATUS.md, workbook/KB.tsv, board_log.tsv}, inbox moves (1 PROME packet, 1 WALTER card), AGENTS/TERRY/inbox/2026-11-30_from-LIQUID_sofr-1127-srf-1130-plumbing.md, this memo
-RESULT: PLUMBING: SOFR 3.98, 99th 4.08 [11/27]; SRF 08:15 11/30 $24.75B (81% MBS). Grader finality REPAIRED (e62562b91e), values unchanged (1,371/1,326 11/24). Freeze test: no named outcome yet. TERRY told (738dbd5b37).
-GAPS: FRED 11/27 cells unposted at 09:46 ET (raw ALFRED; poll running). Tesouro files HTTP 500 again (server fault). Grader repair NOT independently verified (gate input).
+STATUS: ✅ DONE (part 1 09:48 ET + addenda A to C to 15:38 ET); closeout on PROME's ask
+CHANGED: AGENTS/LIQUID/{scripts/crwv_cds_grade.py, STATUS.md, workbook/KB.tsv, board_log.tsv, research/2026-11-30_monday/*}, inbox moves (3 PROME, 6 WALTER), 5 TERRY packets (738dbd5b37, 9e8f7c7478, 9bdaf978ca, 0d665198de+930cd0340e, f27436ac72), this memo
+RESULT: PLUMBING: SOFR 3.98/99th 4.08 [11/27]; SRF 11/30 $41.67B (80% MBS, 3rd day since 2021; both-ops >$25B not met). ICE 11/27: HY 368, CCC 1,409, BB 219 (decoupling NOT MET). CRWV 5Y 1,235 clean / 1,281 dirty 09:59 ET 11/30 (PROVISIONAL, −91 vs 11/24). Grader FINAL label dropped, read 3 ACCEPT WITH RESIDUE.
+GAPS: 11/30 full DTCC file (~20:15 ET) not read (late 5Y or cancel unchecked). Tesouro HTTP 500 (server fault). Freeze-test reads are secondary summaries. STATUS at 32,278 B of 32,550: rotation due at closeout.
 WILL_NEEDS: None.
-FOLLOW-UP: Part 2: 13:30 SRF op; 11/27 cells to TERRY; CoreWeave 5Y from 11/30 DTCC slices before 16:00 ET; one independent read of the grader repair (PROME arranges).
+FOLLOW-UP: 11/30 full file + 12/01 file for the 09:59 print; 12/02 GATE-LIQ-069/076 review + gate069_legs --since repair (D:L1302); CoreWeave loan pricing at 12/3 (D:L1257); SOFR 12/03 is 079's first countable date (12/04 08:00 ET).
 ```
