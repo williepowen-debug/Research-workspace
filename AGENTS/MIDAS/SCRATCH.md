@@ -1,13 +1,15 @@
 # MIDAS — SCRATCH
 
-**Key-file sweep, November 30, 2026 (Mon, from 00:11 ET; Claude Code, Opus 5.5; Will's word in this window after the Sunday-night PROME wave):** inbox 2 PROME packets → 0 (WQ-771 A ruling; browser-imitating-client questions). WQ-771 A encoded (KB-306). Re-graded on the 11/27 closes (KB-305, `shared/sources/2026-11-30_sweep_1127_bands/`): no score moved, GSR off yellow, copper ORANGE, weekly gold rail False/False/True. Swept STATUS, THESIS, OPEN_ITEMS, NEXUS_BRIEF, TRADE, VX, FLOW and SCRATCH; stale dated material moved verbatim to the archives named in each file. Finding: FORGE `fetch.py` reaches Yahoo via yfinance, which imitates Chrome; a plain client got HTTP 200 there; PROME's to fix (SOURCES.md). The GACC October copper item (old 4b) was closed at ZHAO's read (KB-307).
+**Pick up here:** the action list is `OPEN_ITEMS.md` § Open now (the only list since 2026-11-30). The next MIDAS session is the **12/04** one (item 1: contract-map review and gold contract switch, weekly gold rail, MIDAS-21, WGC October); nothing is owed before it. Current scores and gold rules: `STATUS.md` § Current state.
 
-**Older session notes (November 29 back to October 13):** moved verbatim to `analysis/SCRATCH_ARCHIVE_2026-11.md` (11/29 notes and the pre-11/30 forward list moved 2026-11-30).
+**Last session, November 29 21:14 ET → November 30 00:50 ET (Claude Code, Opus 5.5; launched by PROME prome-54 on Will's word, then Will directly in this window):**
+- WQ-763 B, 768 B, 769 A, 770 A and 771 A encoded (M1 4 → 2, latched). Composite 11/20.
+- 11/27 closes re-graded: no score moved (KB-305).
+- Key-file sweep and restructure on Will's word ("do a sweep of your key files", 00:11 ET; "yes go ahead", 00:29 ET):
+  - STATUS now opens with the current-state box, the gold rules stated once, and a glossary of codes.
+  - OPEN_ITEMS is the single action list.
+  - Stale history moved verbatim to the `analysis/*_ARCHIVE_*` files.
+- A blind cold read found three sweep misses, fixed in commit 2edf7a8a35.
+- Finding for PROME: FORGE `fetch.py` reaches Yahoo via yfinance, which imitates Chrome (OPEN_ITEMS item 8).
 
-**Pick up here (the one forward list; rewritten 2026-11-30 in the key-file sweep, the old list moved verbatim to `analysis/SCRATCH_ARCHIVE_2026-11.md`; OPEN_ITEMS carries the same items with detail):**
-1. **12/04 contract-map review (next MIDAS session):** run the map review from FORGE fetch.py volumes (never the old `review.py`). Move the M1 $4,050 flip and the $3,317 kill leg to the GC lead month (WQ-769 A, WQ-771 A; GCG27 has led since 11/25) and record the switch. Keep the GC/SI pointers on December for `primary_gsr()`, and recommend the GSR pair for DOCKET L1303 (12/11): 769 A does not settle it. In the same session grade the weekly gold rail at the 12/04 Friday endpoint (WQ-768 B: only gold up with real yields up over three weekly intervals lifts M1 off 2), MIDAS-21 (Pd net/OI as of 12/01 above −30%), and WGC October L822 if published (≥ 50 t supports).
-2. **COT as-of 11/24 (and 12/01 for MIDAS-21):** consume when boot legs 3/4 flag it; append to the consumed ledgers after reading.
-3. **WQ-451 L2:** 6 of 10 equity-stress days (11/23 count), GLD up on 1; formal grade at the tenth stress day in my own ledger.
-4. **Later dated rows:** combination reviews 12/07, 12/18, 12/31 (KB-299); MIDAS-22 12/18 (retrieve 12/21); MIDAS-18/19 12/31 (retrieve 2027-01-04); MIDAS-12 2027-01-20; Fed 12/09.
-5. **Client rule:** no MIDAS script uses a browser-imitating client today, so never re-run a dated `capture.py` that imports `curl_cffi`. The FORGE yfinance question is PROME's (`sources/SOURCES.md` client rule). One honest-name request per session to the SPDR archive; CME never.
-6. **Position context:** GLD 18 sh, basis $6,730.67 (FORGE line 25, 11/10 and 11/18 captures); TERRY constructs any card, Will approves. Audit remainder: PROME holds the #7 rule-wording question; #21 is an owner design choice (`analysis/2026-10-23_desk-audit.md`).
+**Older session notes:** `analysis/SCRATCH_ARCHIVE_2026-11.md` (11/29 and earlier) and `_2026-10.md`, `_2026-08.md`.

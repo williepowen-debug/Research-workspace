@@ -80,3 +80,19 @@ Moved verbatim from `SCRATCH.md` on 2026-11-29 (night, WQ-763 B session; read-ca
 8. **WQ-522 RULED October 29 00:03 ET — Will: "522 retire".** Draft bannered RETIRED, evidence preserved (KB-236); PROME packet asks PROME to record the queue row. Nothing owed.
 9. **Audit remainder** (`analysis/2026-10-23_desk-audit.md`): October 28 closed #8 (already resolved), #9 (confirmed to PROME), #16/#22, #23, #25 (L-55). #7: rows stay in the live ledger (two readers), post-mortems written 10/29 (`analysis/2026-10-29_MIDAS-01-08-postmortems.md`, KB-239); PROME holds the rule-wording question. #27 retirement already done earlier (`archive/outbox`, `archive/reports`). #21 remains an owner design choice. **WALTER handoffs all closed 10/29:** ICSG (KB-234), First Quantum Q3 (KB-238), gold net exports (KB-237).
 10. **Position context:** GLD 18 sh, basis $6,730.67 (FORGE line 25, 11/10 and 11/18 captures); TERRY constructs any card, Will approves. Evidence gaps live in `OPEN_ITEMS.md`.
+
+**Restructure 2026-11-30 (Will: "yes go ahead"): SCRATCH.md as it stood before, verbatim.**
+
+# MIDAS — SCRATCH
+
+**Key-file sweep, November 30, 2026 (Mon, from 00:11 ET; Claude Code, Opus 5.5; Will's word in this window after the Sunday-night PROME wave):** inbox 2 PROME packets → 0 (WQ-771 A ruling; browser-imitating-client questions). WQ-771 A encoded (KB-306). Re-graded on the 11/27 closes (KB-305, `shared/sources/2026-11-30_sweep_1127_bands/`): no score moved, GSR off yellow, copper ORANGE, weekly gold rail False/False/True. Swept STATUS, THESIS, OPEN_ITEMS, NEXUS_BRIEF, TRADE, VX, FLOW and SCRATCH; stale dated material moved verbatim to the archives named in each file. Finding: FORGE `fetch.py` reaches Yahoo via yfinance, which imitates Chrome; a plain client got HTTP 200 there; PROME's to fix (SOURCES.md). The GACC October copper item (old 4b) was closed at ZHAO's read (KB-307).
+
+**Older session notes (November 29 back to October 13):** moved verbatim to `analysis/SCRATCH_ARCHIVE_2026-11.md` (11/29 notes and the pre-11/30 forward list moved 2026-11-30).
+
+**Pick up here (the one forward list; rewritten 2026-11-30 in the key-file sweep, the old list moved verbatim to `analysis/SCRATCH_ARCHIVE_2026-11.md`; OPEN_ITEMS carries the same items with detail):**
+1. **12/04 contract-map review (next MIDAS session):** run the map review from FORGE fetch.py volumes (never the old `review.py`). Move the M1 $4,050 flip and the $3,317 kill leg to the GC lead month (WQ-769 A, WQ-771 A; GCG27 has led since 11/25) and record the switch. Keep the GC/SI pointers on December for `primary_gsr()`, and recommend the GSR pair for DOCKET L1303 (12/11): 769 A does not settle it. In the same session grade the weekly gold rail at the 12/04 Friday endpoint (WQ-768 B: only gold up with real yields up over three weekly intervals lifts M1 off 2), MIDAS-21 (Pd net/OI as of 12/01 above −30%), and WGC October L822 if published (≥ 50 t supports).
+2. **COT as-of 11/24 (and 12/01 for MIDAS-21):** consume when boot legs 3/4 flag it; append to the consumed ledgers after reading.
+3. **WQ-451 L2:** 6 of 10 equity-stress days (11/23 count), GLD up on 1; formal grade at the tenth stress day in my own ledger.
+4. **Later dated rows:** combination reviews 12/07, 12/18, 12/31 (KB-299); MIDAS-22 12/18 (retrieve 12/21); MIDAS-18/19 12/31 (retrieve 2027-01-04); MIDAS-12 2027-01-20; Fed 12/09.
+5. **Client rule:** no MIDAS script uses a browser-imitating client today, so never re-run a dated `capture.py` that imports `curl_cffi`. The FORGE yfinance question is PROME's (`sources/SOURCES.md` client rule). One honest-name request per session to the SPDR archive; CME never.
+6. **Position context:** GLD 18 sh, basis $6,730.67 (FORGE line 25, 11/10 and 11/18 captures); TERRY constructs any card, Will approves. Audit remainder: PROME holds the #7 rule-wording question; #21 is an owner design choice (`analysis/2026-10-23_desk-audit.md`).
