@@ -1,10 +1,10 @@
 # SAM — NEXUS Brief
 
-**As of:** 2026-11-30T14:48Z (09:48 ET Mon 11/30; `date`), PROME-spawned SAM session `sam-2026-11-30-51110cc6` (desktop, D:L1277). Rewritten because figures and waits changed (MOF total, Totan 15:15 JST, BOJ December dates). **STATUS commit `4c3c185ef3`.** Folded after the final owner-state commit. Prior fold (11/30 05:47Z) → `NEXUS_BRIEF_ARCHIVE.md`.
+**As of:** 2026-11-30T20:39Z (15:39 ET Mon 11/30; `date`), PROME-spawned SAM session `sam-b-2026-11-30-51110cc6` (desktop, D:L1277). Edited because a figure and a wait changed (CFTC 11/24 published); the rest is unchanged from the 14:48Z fold. **STATUS committed in the same commit as this brief.** Folded after the final owner-state commit. Prior fold (11/30 05:47Z) → `NEXUS_BRIEF_ARCHIVE.md`.
 
 ## VIEW
 
-**No intervention around the 160 touches: MOF's monthly total for 10/29–11/26 is ¥0** (MOF page dated 11/30, read 09:41 ET). SAM expected ¥0 (about 85–90%, unscored); the intervention leg stays dormant, the official record clean through 11/26. USD/JPY vendor 159.61 (14:41Z 11/30, not a session); last completed close 159.515 (11/27); no 160 touch since 11/13. Speculators net long yen (+116,317, CFTC 11/17; **11/24 report not out at 09:47 ET**). Next official window 11/27–12/28 (~12/30).
+**No intervention around the 160 touches: MOF's monthly total for 10/29–11/26 is ¥0** (MOF page dated 11/30, read 09:41 ET). SAM expected ¥0 (about 85–90%, unscored); the intervention leg stays dormant, the official record clean through 11/26. USD/JPY vendor 159.61 (14:41Z 11/30, not a session); last completed close 159.515 (11/27); no 160 touch since 11/13. Speculators net long yen **+139,718 (CFTC 11/24, Δ +23,401; largest in SAM's ledger since April)**, a vintage from before the Ueda speech and press conference; a December hold would disappoint a larger long-yen stock. Next official window 11/27–12/28 (~12/30).
 
 **BOJ December: SAM about 75% (H2, unscored) vs market 87%, and the market did not move on the walk-back.** Totan 15:15 JST, the first chart after the press conference: December **87% / OIS 1.4450%, unchanged from 11:15 JST** (Jan 11, Mar 45; cumulative Jun 1.93). ⚠️ SAM's lower number rests on one English paraphrase ("not intended to signal anything on December", investingLive 14:26 JST). Six Japanese outlets read 11/30 (Kyodo, Asahi, NTV, Tokai TV, Chukyo TV, Tokyo Shimbun) frame the day as keeping December open; none carries that line, none contradicts it. **The BOJ transcript (expected 12/1) decides**: narrower ⇒ SAM back toward 85%, level with pricing. A hold on 12/18 is SAM's route to a USD/JPY test of 160 and the MOF leg (unscored).
 
@@ -18,9 +18,9 @@ v1.7 retired-to-LOW, no successor frame, no entry. Last Will-confirmed FLAT is J
 
 ## CROSS-DOMAIN
 
-**SENDING (11/30, memo after 09:48 ET):** PROME `PROME/inbox/2026-11-30_from-SAM_mof-total-boj-dates.md`. No TERRY packet: neither of the two conditions in SAM's 00:4x ET band packet fired (no Japanese source narrowed the line; Totan held 87%). No LIQUID packet: the total is zero.
+**SENDING (11/30, memo after 09:48 ET):** PROME `PROME/inbox/2026-11-30_from-SAM_mof-total-boj-dates.md`. No TERRY packet: neither of the two conditions in SAM's 00:4x ET band packet fired (no Japanese source narrowed the line; Totan held 87%). No LIQUID packet: the total is zero. **15:4x ET:** TERRY `AGENTS/TERRY/inbox/2026-11-30_from-SAM_cftc-1124-yen-longs.md` (larger long-yen stock = speed factor on the hold → 160 route); PROME `PROME/inbox/2026-11-30_from-SAM_cftc-1124-yen-positioning.md`.
 
-**WAITING-FOR:** the BOJ press-conference transcript (12/1, expected); CFTC 11/24; TERRY's read of the 75-vs-87 gap; any SoftBank filing or S&P action; an offshore basis instrument, still absent.
+**WAITING-FOR:** the BOJ press-conference transcript (12/1, expected); CFTC as-of 12/1 (first vintage after the speech); TERRY's read of the 75-vs-87 gap; any SoftBank filing or S&P action; an offshore basis instrument, still absent.
 
 ## NEXT DECISION POINT
 
