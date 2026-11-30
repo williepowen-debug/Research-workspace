@@ -47,3 +47,10 @@ Assets and fund cost: FDIC failed-bank list and the 10/10 report basis (assets a
 - FDIC BankFind `/institutions` and `/financials` APIs (regulator, charter, loan composition).
 - Secondary, marked where used: KBRA (West Georgia consent-order date), Banking Dive (Small Business Bank's AML orders; Tioga-Franklin OIG story, checked against the OIG memo itself).
 - Nano Banc: `reports/2026-09-27_nano-banc-failure-forensics.md` and `reports/2026-09-27_nano-banc_legal-leg.md`.
+
+## Addendum 2026-11-29 21:27 ET (leg D, PROME packet 11/28 21:13 ET; priors above unchanged)
+
+Three items from `PROME/reports/2026-11-28_regulator-tempo/SOURCE_CHECK_2026-11-28.md`, accepted → `reports/2026-11-29_preopen-UF-legs/REPORT.md` §3:
+1. **Correction, Kentland:** OCC cease-and-desist completed 2023-04-10 (AA-CE-2023-5), terminated 2026-07-10 (PROME at the OCC enforcement search, 11/28). Prior formal action is **7 of 7** at some date before closing; **5 of 7** were under an open order for more than two years at closing (Metropolitan's order ended 7/2021; West Georgia's new order was 109 days old after its 2012 order was lifted 5/16/2024).
+2. **Correction, West Georgia review:** FDIC OIG EVAL-27-01 IS posted (executive summary 2026-11-02): supervision "generally timely, adequate"; an interim downgrade of the Asset Quality COMPONENT rating was supportable "as early as December 2024". My "not posted" line above was wrong at the time PROME read it. Real estate stays at 2 of 7 (I have not read the review for a cause sentence).
+3. **Basis note, West Georgia loss:** 31.8% above is the FDIC failures API basis ($97.284M / $305.7M assets field); the press release's $288M [12/31/2025] gives 33.8%; the OIG's own figure is "34 percent" on $284.75M at closing. Not an error; three official bases.
