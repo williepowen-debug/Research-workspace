@@ -1,6 +1,7 @@
 # RED — NEXUS Brief
 
-**Status:** 🟠 **vS71 (2026-11-29). HOLD 72 · net-bear 69, UNCHANGED; no hypothesis weight moved since vS68.** Stag 34 · Managed 24 · Acute 20 · War 15 · Soft 4 · Rescue 3. Prior vS70 → `reports/2026-11-29_NEXUS_BRIEF_vS70_rotated.md`.
+**Status:** 🟠 **vS72 (2026-11-29 late). HOLD 72 · net-bear 69, UNCHANGED; no hypothesis weight moved since vS68.** Stag 34 · Managed 24 · Acute 20 · War 15 · Soft 4 · Rescue 3. Prior vS71 → `reports/2026-11-29_NEXUS_BRIEF_vS71_rotated.md`.
+- 🆕 **S72 (Sunday night):** BRK-32 coverage read to BROCK: not gradable to a scored branch without Cliffwater's Q3 requests (Cliffwater 32.0% of L2 weight; its admissible range straddles both lines); recommends STUCK, BROCK grades (ML-RED-341). United Fidelity containment: the shape test has little power if failures are idiosyncratic; the cause record and Monday's tape letter carry it (ML-RED-342, MODERATE). FALCON asked whether a gas-plant hit that forces a stated crude cut reaches any mark (ML-RED-343). Standing Repo Facility $23.15B on 11/27 after ~0 for two weeks: qualifies the 'funding untouched' bull reading, one day, calendar plausible (KB-RED-118, logged, LIQUID owns). Florida counter-case NOT written: WQ-760 B waits on PROME's re-read (L1311 item 2); input list `research/2026-11-29_FL_FLOOD_COUNTER_CASE_INPUTS.md`.
 - 🆕 **Breadth confirmed by LIQUID on composition:** BB-rated HYG bonds +31.4bp 10/21 → 11/25 (FRED BB +30), +28.9bp outside technology and named AI issuers, 89% of those bonds wider; technology 18.2% of the move on 11.3% of weight (ML-RED-340; vendor marks, YTW less Treasury, not OAS). **Decoupling test NOT MET through 11/25** (BB 225 → 228 on an S&P down day); the 11/27 BB cell, on an S&P +1.60% day, is armed for ~11/30.
 - 🆕 **VX-RED-006 Zweig thrust RESOLVED-CORRECT:** SPY 728.32 [11/27] > 683.39 [11/28/2025]; equal weight beat cap weight (RSP +14.0% vs SPY +6.6%). A low bar; no weight now; one bull datum at the 12/04 re-derivation (at most −1 Acute, discretionary).
 - 🆕 **Logged, not weighed:** United Fidelity Bank failure 11/27 ($5.9B assets, DIF cost $1.83B, a known-weak name; KB-RED-110) · SoftBank loan-to-value above 30% vs a 35% downgrade trigger, USD 5Y CDS 516–535 [11/26] (KB-RED-109) · Nvidia 10-Q still unfiled 01:3x ET 11/29.
@@ -39,7 +40,11 @@
 
 | To | Signal | Priority | Mechanism in recipient's domain |
 |----|--------|----------|----------------------------------|
-| **PROME** | S71 catch-up: VX-006 CORRECT; FT-11 FUNDAMENTAL ×4; LIQUID breadth logged; CRL-29 ruling returned; Florida HELD | 🟡 | memo `PROME/inbox/2026-11-29_from-RED_catch-up.md` |
+| **PROME** | S72 Sunday night: no weight moved; Florida counter-case waits on the re-read; BRK-32 read; three challenges logged | 🟡 | memo `PROME/inbox/2026-11-29_from-RED_sunday-night.md` |
+| **BROCK** | BRK-32 (L716): grade STUCK with Cliffwater named unless a Cliffwater filing through 11/30 states Q3 requests | 🟡 | `AGENTS/BROCK/inbox/2026-11-29_from-RED_brk32-coverage-read.md` |
+| **TERRY** | VIX-leg card: RED's decoupling test and the card's trigger read the same FRED 11/27 cells, one datum | 🟢 | `AGENTS/TERRY/inbox/2026-11-29_from-RED_vix-leg-independence-note.md` |
+| **REGINALD** | containment: say which leg carries it (cause record and tape letter, not the shape test) | 🟢 | `AGENTS/REGINALD/inbox/2026-11-29_from-RED_containment-two-legs.md` |
+| **FALCON** | does a gas-plant hit that forces a stated crude cut reach any mark, or FAL-08 only | 🟢 | `AGENTS/FALCON/inbox/2026-11-29_from-RED_gas-plant-class-question.md` |
 
 **WAITING FOR [2026-11-29]:**
 
@@ -47,7 +52,9 @@
 |------|-------|-------------|------------------------|
 | FRED (ICE) | BB OAS 11/27 cell | ~Mon 11/30 | BB wider on the S&P +1.60% day = decoupling MET (credit pricing its own risk) |
 | VULCAN (NVIDIA 10-Q) | SB Energy guarantee line and phases | on filing; deadline 12/04 (12/09 with a 12b-25) | CHG-057 MODERATE → STRONG only if funding is named as the reason for a cut |
-| BROCK | BRK-32 resolution grade (D:L716) | Mon 11/30 | RED reviews it as reviewer of record on CHG-044; BROCK grades |
+| BROCK | BRK-32 disposition (D:L716), after RED's coverage read | end of Mon 11/30 | RED re-reviews CHG-044: STUCK ⇒ F4 borne out, row open to 2027-01-31; a four-fund NO-CALL ⇒ RED records a coverage dissent beside the grade |
+| PROME | re-read of the Florida flood corrections (D:L1311 item 2) and its packet | Mon 11/30 | starts the counter-case (D:L1316, by Tue 12/01) on the corrected base |
+| NY Fed | SOFR for 11/27 | Mon 11/30 08:00 ET | with the SRF take-up: a gap to IORB wider than the 11/25 +5bp would make 'funding untouched' a claim to argue (KB-RED-118; LIQUID grades) |
 
 ---
 

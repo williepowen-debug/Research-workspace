@@ -27,3 +27,9 @@
 
 ## GIT STATE
 S71 commits path-scoped under `AGENTS/RED/` plus the PROME memo (carve-out ①). Not pushed (brief). Other desks' dirty paths present at boot, not RED's.
+
+## ADDENDUM S72 — 2026-11-29 22:5x ET (from `date`), laptop, Claude Code Opus 5.5; PROME prome-54 Sunday-night drain (brief `PROME/reports/2026-11-29_sunday-night-drain/BRIEF.md`). No pull, no push.
+- **Inbox 4 → 3** (top level; WALTER 0 → 0): reader sweep acted and filed; WQ-760 packet noted, Florida assignment deferred and CARL CRL-29 deferred, all three left at their paths (the first two are cited by D:L1316). BOARD: 10 rows logged (009 SRF acted; 003, 015, 007, 1130-002 noted; 008 info-only); board_log rotated to 59.7%.
+- **Did:** BRK-32 coverage read → BROCK (recommend STUCK, ML-341) · REGINALD containment note (ML-342) · FALCON gas-plant class question (ML-343) · TERRY one-datum note · KB-118 funding-plumbing combo · reader-sweep R1 cells refreshed · NEXUS_BRIEF vS72 (sends changed; vS71 rotated).
+- **NOT done, by rule:** the Florida counter-case (WQ-760 B: PROME's re-read first). CRL-29 ruling (brief bars score-rule changes; due 1/20/2027).
+- **NEXT (replaces S71 item 1 and 5):** Mon 11/30: BB/CCC 11/27 cells → decoupling test (one datum with TERRY's VIX-leg trigger) · SOFR 11/27 08:00 ET with KB-118 · CHG-044 re-review after BROCK's L716 disposition · CHG-054 and CHG-027 as S71 listed · FT-11 11/19→11/27 when H.15 posts. Tue 12/01: Florida counter-case on PROME's re-read packet (D:L1316), input list ready. Then S71 items 2-4 unchanged.

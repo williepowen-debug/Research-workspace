@@ -1,0 +1,13 @@
+# FROZEN - rows rotated VERBATIM from board_log.tsv by scripts/board_log_append.py --rotate; read-only history. boot.py section 5 reads this file.
+timestamp_read	signal_id	disposition	source	notes
+2026-11-10T10:12	SIG-W-20261109-001	info-only	BOARD	Info-cc; title read at the 11/09 boot, body unread; FALCON graded the Iran set 11/09 (no mark moved); no RED line
+2026-11-10T10:12	SIG-W-20261109-004	info-only	BOARD	Info-cc; title read at the 11/09 boot, body unread; FALCON graded the Iran set 11/09 (no mark moved); no RED line
+2026-11-10T10:12	SIG-W-20261109-006	info-only	BOARD	Info-cc; title read at the 11/09 boot, body unread; FALCON graded the Iran set 11/09 (no mark moved); no RED line
+2026-11-10T10:12	SIG-W-20261109-009	info-only	BOARD	Info-cc; title read at the 11/09 boot, body unread; FALCON graded the Iran set 11/09 (no mark moved); no RED line
+2026-11-10T11:45	2026-11-09_from-PROME_STATUS-line-78-predates-the-respec	acted	INBOX_GENERAL	CHG-045 Key_Finding canon cell rewritten S62: current position (re-spec governs, Q3 NOT FIRED) first, 8/07 text labelled SUPERSEDED; GEN mirror regenerated
+2026-11-10T11:45	2026-11-09_from-VIOLET_1106-history-and-1109-bars	noted	INBOX_GENERAL	11/06 History SKEW 153.55 and VIXCLS 25.64 already used at S61; superseded by VIOLET 11/10 packet
+2026-11-10T11:45	2026-11-10_from-VIOLET_1109-history-bars	acted	INBOX_GENERAL	11/09 SKEW 150.34 and VIXCLS 19.92 confirmed at Cboe History and FRED; FT-06 3 of 5 and FT-10 exit 0 of 4 stand on them
+2026-11-10T11:48	SIG-W-20261110-001	acted	INBOX_WALTER	ACTION RED answered: FT-08 HOLD, Table A 3.66 (index 3.75 agrees with WALTER), exit <2.5 not met, re-entry inside the fired state, no move; graded S62 before the card, commit 01957a627f
+2026-11-10T11:48	SIG-W-20261110-002	info-only	BOARD	Info-cc; title read; same CARL figures RED graded at S62 (CHG-045 re-spec NOT FIRED, CHG-049 closed)
+2026-11-10T11:48	SIG-W-20261110-004	deferred	BOARD	Info-cc; title read, body unread; BROCK IREN Mackenzie loan read is a CHG-057 / RED-31 input for the 11/11 re-review
+2026-11-10T17:47:10-05:00	SIG-W-20261110-004	acted	BOARD	Re-disposition S62-b: body read at the CHG-057 graded re-review; a Microsoft cut is not a default on IREN GPU loan (BROCK KB-BRK-474); supports not-failing, RED-31 unaffected
