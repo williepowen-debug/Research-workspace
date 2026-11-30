@@ -53,16 +53,15 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-11-29, PROME fix-now session (reader sweep, Will's word 13:29 ET; desktop; Claude Code, Opus 5.5).
+### CHANGES SINCE — 2026-11-29 night, Sunday-night drain (PROME prome-54 brief, Will's word 22:37 ET; laptop; Claude Code, Opus 5.5).
 
-- **Threshold rows refreshed to dated reads:** SKEW 145.90 [vendor 11/27] YELLOW; USD/JPY NOT FIRED 11/11–11/27 (max +0.65%); Treasury par 11/27 10Y 4.94 / 2Y 4.69 / 30Y 5.33: **30Y back to ORANGE**. TERRY packet sent. KB ML-HEN-257 (CFTC NDX positioning), -258 (par 11/27).
-- **Lesson (own):** a threshold row whose source is blocked froze for 3 weeks while a newer vendor read sat in the same file (line 42). When a named source is refused, write the vendor read into the row with its source named, the same session.
-- **Census Advance Economic Indicators** now in ECON_CALENDAR (next 12/28). FRED posts Thanksgiving cells equal to 11/25 for HY/CCC (holiday repeats, not sessions).
-- `corrections_boot_check.py --scope` refuses ';' in the text: use commas.
-- Inbox 14 → 0, then WALTER SIG-W-20261129-001 arrived 13:39 ET uncommitted by WALTER: read, logged, COR-20261129-01 NO-OP; git mv it next session once WALTER commits. Dashboard refresh still owed (rails + ~22 dated template lines).
+- **Cboe: the history CSVs work, the delayed-quote JSON does not.** `curl -L -A "research-bot/1.0"` on cdn.cboe.com/.../daily_prices/VIX_History.csv and SKEW_History.csv: one redirect to cdn-api.cboe.com, HTTP 200 (22:43 ET). A client that does not follow redirects reads that as a failure. The VIX settle proof is now the history file's close (11/27 = 23.81 confirmed). The 11/20 Cloudflare 403 was the delayed-quote JSON (gamma chain, `_VIX` quote): still off-limits, keep `--source vendor`.
+- **Contract roll caught on a PROME relay:** ZN=F rolled Dec → Mar; Friday 106.66 vs Sunday 106.45 compared two contracts (true move −3/32). Same class as the HO=F lesson in LESSONS: name the contract before quoting a futures change.
+- **HEN-60 resolved HIT on 11/17** (FRED 11/17 7,340.53 confirms the vendor close); PROME's DOCKET L1022 still reads PENDING; told PROME in the memo.
+- Inbox 17 → 0; three corrections NO-OP; KB ML-HEN-259 to -263; TERRY packet (Monday levels on ES basis). The 11/25 VIEW block rotated to STATUS_COLD § ROT-11/29. STATUS at 81% of budget.
 
 ### NEXT SESSION
 
-1. Mon 11/30: FRED 11/27 cells (SP500, VIXCLS, HY level only); the 11/30 session is the first two-leg test (DOCKET L1305; HY cell about 12/1); MSTR leaves MSCI at the 11/30 close; refresh the Operating Dashboard (same URL).
-2. HEN-65 and payrolls 12/4; FOMC 12/9 (HEN-63 letter 0.70, own view ~85%); CPI 12/10; PCE Nov 12/23. Broadening letter still unregistered (enumerate the middle band first).
-3. LESSONS rotation; DAEDALUS K38–K52; ECON_CALENDAR rebuild before 12/21.
+1. Mon 11/30: FRED 11/27 cells (SP500 confirm 7,297.49; VIXCLS should equal Cboe 23.81; HY level only); 11/30 close: RSP vs 218.38 (leg 1 of D:L1305), S&P vs the 200-day (~7,357) and yellow 7,200; MSTR leaves MSCI at the close; refresh the Operating Dashboard (same URL).
+2. D:L1305: if RSP rose 11/30 the marker cannot fire (grade NOT FIRED at the close, HY read for level only); if RSP fell, grade on the FRED HY 11/30 cell vs 376 (about Tue 12/01). Tue 12/01: ISM manufacturing 10:00 ET (ISHM grades). HEN-65 and payrolls 12/4; FOMC 12/9 (HEN-63 0.70, own ~85%); CPI 12/10; PCE Nov 12/23.
+3. LESSONS rotation (78%); STATUS rotation (81%); DAEDALUS K38–K52; broadening letter still unregistered; ECON_CALENDAR rebuild before 12/21.

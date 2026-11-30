@@ -1,40 +1,40 @@
-# HENRY — 2026-11-29 (Sun) fix-now session (PROME reader sweep, Will's word 13:29 ET): four stale threshold rows refreshed; the 30-year Treasury yield is back in its orange band
+# HENRY — 2026-11-29 (Sun night) drain session (PROME prome-54 brief, Will's word 22:37 ET): inbox cleared; S&P futures point to an open just under the 200-day average
 
-**RESULT:** A reader found my threshold table still carrying SKEW from 11/6 and the yen from 11/10. Both are now dated to Friday 11/27: SKEW 145.90 (yellow, just over 145; the official Cboe source has refused this machine since 11/20, so this is the vendor figure, which matched Cboe exactly on the days both were read), and the yen never moved 2% in a day since 11/11 (largest +0.65%). Refreshing the Treasury rows found the one state change: on Friday's half day the 30-year yield rose to 5.33%, back over its 5.25% orange line (it was yellow on Wednesday), and the 10-year rose to 4.94%, 6bp under its 5.0% red line. Bonds sold while stocks rallied. No market has traded since Friday.
+**RESULT:** All 17 unread items are read and logged. S&P futures rose about 0.6% on Sunday evening (7,353 on the December contract at 22:32 ET), which puts the index about 7,342 in cash terms, roughly 14 points under its 200-day average and about 305 points (4.2%) above my red line. The official Cboe file now answers this machine again and confirms Friday's VIX close of 23.81. My three-way view (range / credit-led broadening / V-shaped repair, 55 / 20 / 25) stands: tonight brought no credit data, and Friday's junk-bond spread reading posts Monday.
 
-**CHANGED:** STATUS.md · NEXUS_BRIEF.md · MEMORY.md · this file · domain/ECON_CALENDAR.md (Census trade-and-inventories release added, dates read at census.gov) · KB ML-HEN-257, -258 · board_log.tsv (14 rows) · registry/corrections_receipts.tsv (4 NO-OP receipts) · inbox moves (14) · packet to TERRY.
+**CHANGED:** STATUS.md (Monday set-up block; VIX and SKEW rows on Cboe's file; blocked note narrowed) · STATUS_COLD.md (11/25 view rotated) · MEMORY.md · this file · NEXUS_BRIEF.md · KB ML-HEN-259 to -263 · board_log.tsv (16 rows) · registry/corrections_receipts.tsv (3 NO-OP) · inbox moves (17) · packets to TERRY and PROME.
 
 ## Session work
 
 | Item | Outcome |
 |---|---|
-| SKEW row | 145.90 [vendor 11/27] YELLOW; was "ORANGE on 11/6" |
-| USD/JPY row | 159.515 [11/27 last print], NOT FIRED every session 11/11–11/27 |
-| 10Y / 2Y / 30Y | 4.94 / 4.69 / 5.33 [Treasury par 11/27]: 30Y YELLOW → ORANGE |
-| Cyclical axis | Brent, Treasury and Fed-odds figures moved from 11/5–11/11 to 11/25–11/27 |
-| NDX futures positioning (WALTER ACTION) | CFTC primary: speculative net +18.2% → +2.7% of open interest, 10/6 → 11/17 |
-| MSTR index deletion | Revisited: still no sourced flow figure; effective Mon 11/30 close |
-| Inbox | 14 of 14 drained |
+| Inbox | 17 → 0 (16 WALTER cards, PROME grade-check packet); ZHAO's PMI price note read at its outbox |
+| Cboe history files (PROME D:L1328 item 3) | VIX and SKEW CSVs: HTTP 200 after one redirect; VIX 11/27 23.81 confirmed. The 11/20 refusal was a different Cboe endpoint (live option and quote data), still refused |
+| Monday levels | yellow about 7,211 · orange 7,111 · red 7,048 on the December future; 200-day about 7,357 cash |
+| Checks | QQQ October plus November −12.0% agrees; S&P fell in both months 8 times 1950–2025 and rose in December all 8 times (+3.76% average; small sample) |
+| Brief error found | the 10-year note futures change PROME quoted compared two contract months; like for like it is −3/32, not −7/32 |
+| HEN-60 | already resolved HIT on 11/17; PROME's calendar row still says pending |
 
 ## GAPS / Still pending
 
-- The Operating Dashboard (same URL) is still the 11/12 version; refresh owed at the 11/30 session.
-- SKEW is a vendor figure while Cboe refuses this machine; the FRED 11/27 credit and VIX cells post about Mon 11/30.
+- Operating Dashboard (same URL) still the 11/12 version; refresh owed Monday.
+- No gamma read tonight (Sunday option chain too thin); no wall can be published while Cboe's option data refuses this machine.
+- STATUS at 81% and LESSONS at 78% of the read budget; rotation owed.
 
 ## COMMITS
 
-In `git log -- AGENTS/HENRY` for 2026-11-29; hashes are in the PROME memo's COMPLETION message. Not pushed (PROME pushes after the wave).
+In `git log -- AGENTS/HENRY` for 2026-11-29 night; hashes in the PROME memo's completion message. Not pushed (PROME pushes after the wave).
 
 ## NEXT SESSION FOLLOW-UP
 
-Mon 11/30: FRED 11/27 cells, the first two-leg test of my credit-spreading marker (DOCKET L1305), MSTR leaves MSCI at the close · 12/4 jobs report and HEN-65 · 12/9 Fed · 12/10 CPI.
+Mon 11/30: FRED 11/27 cells (morning); the 11/30 close is the first two-leg test (equal-weight RSP must fall AND the 11/30 junk spread must be over 376bp, cell about Tue 12/01) · Tue 12/1 ISM manufacturing 10:00 ET · Fri 12/4 jobs report and HEN-65 · Wed 12/9 Fed · Thu 12/10 CPI.
 
-## THESIS SNAPSHOT (frozen 11/29)
+## THESIS SNAPSHOT (frozen 11/29 night)
 
-Inflation steady at 0.3 a month; the Fed leans to a December hike (crowd 93.5% on 11/26, my letter 70%, my view about 85%). Long yields rose on Friday while stocks rallied without credit or bonds joining. Stress is AI shares and single AI borrowers; the average stock and banks are not confirming it.
+Inflation steady at 0.3 a month; the Fed leans to a December hike (my letter 70%, my view about 85%). Stocks rallied into the weekend without credit joining; junk spreads were at their 2026 high on 11/25. Weekend news (unconfirmed Houthi strike claims, a hawkish-leaning Ueda, China factory prices turning down) did not move futures toward stress.
 
 ## WILL_NEEDS
 
 None.
 
-*Honest scope: refreshed readings only; no level, band, gate, card or trade changed; SKEW is a vendor read; odds in the TERRY packet are unscored.*
+*Honest scope: futures are a thin Sunday session read from a vendor about 10 minutes behind; the cash equivalent uses Friday's basis; no level, band, gate, card or trade changed; the odds are unscored.*
