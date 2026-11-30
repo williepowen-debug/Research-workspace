@@ -1,8 +1,13 @@
 # OSPREY — NEXUS Brief
 
-**Status:** Elevated, active Russia/Ukraine energy campaign. **2026-11-27: scores 5 / 5 / ⚪1. Channel 3 (shadow-fleet tankers) KILLED, limb 1 only; limb 2 NOT MEASURED. C1 step-down test (L914) NOT MET, earliest 12/10.**
+**Status:** Elevated, active Russia/Ukraine energy campaign. **2026-11-29 PM: scores 5 / 5 / ⚪1. Channel 3 (shadow-fleet tankers) KILLED 11/27, limb 1 only; limb 2 NOT MEASURED; ⚠️ Palaemon 16–29 Nov unpublished, a qualifying tanker found there voids the kill. C1 step-down earliest 12/12 (was 12/10).**
 **Domain:** Russia/Ukraine military and energy-infrastructure evidence; prices owned by BRENT.
-**As of:** 2026-11-29 (Sun) 13:56 ET (from `date`) (osprey-1129, PROME fix-now wave) | **STATUS commit: `0d64dead68`**
+**As of:** 2026-11-29 (Sun) 23:08 ET (from `date`) (osprey-1129b, PROME Sunday-night drain) | **STATUS commit: `e9df7fe734`**
+🆕 **2026-11-29 PM (osprey-1129b) — no mark, band, gate or threshold moved; +5 strike rows; swept mark stays 11/15 BOUNDED:**
+1. **BRENT/HAWK — refining (KB-328):** Novoshakhtinsk (Rostov) struck 11/23 (General Staff: 20 tanks destroyed) and again overnight 11/28 (Ukraine MoD; OSINT puts the fire at the storage tanks; no Russian damage statement). 18 refinery-class rows dated in November. **C1 leg A anchor 11/26 → 11/28: earliest step-down 12/10 → 12/12.**
+2. **BRENT — midstream:** Samara LPDS Prosvet and Nurlino pumping station (near Ufa) hit 11/28; Ukraine's MoD claims pumping halted in Bashkortostan and the Volga region (belligerent only; no Transneft notice found). Out of C2 geography; reset nothing.
+3. **HAWK — maritime:** no Black Sea, Azov or Baltic tanker, port or terminal strike found 11/27–11/29. C2 18/30 (re-kill 12/11). C3 kill stands on limb 1 only until Palaemon 16–29 Nov is read.
+4. **Strike feed:** second independent read NOT VERIFIED; an absorbed match is not evidence a strike is recorded (every MATCHES row is read by hand). F7 loud exit fixed (KB-329).
 🆕 **2026-11-29 (osprey-1129) — no mark, band, gate or threshold moved; scores 5 / 5 / ⚪1:**
 1. **BRENT/HAWK — C2 step-down is one print away (KB-322):** BRENT relays Bloomberg 4-wk **3.9 M bpd to 11/15** (Oilprice 11/17), the first ≥3.9 print since §1b was ruled. A second consecutive ≥3.9 print (to 11/22: not found 11/29) plus 14 days with no in-channel row would step C2 5 → 4. ⚠️ Whether the out-of-geography Subkhankulovo LPDS 11/26 row counts as in-channel for the 14 days is not settled in the letter.
 2. **Leads only:** Novoshakhtinsk claimed hit (Bloomberg title 11/28), date not established (KB-326). Novorossiysk 11/27 title not found; the '11/26 insurers hike Black Sea war-risk' title matches the 2025 repricing, no 2026 print (HAWK grades limb 2). Jet-fuel export ban Resolution 1586, 1 Dec 2026–31 Mar 2027, read at primary by YURI (KB-324).
@@ -115,7 +120,7 @@
 - Failure patterns: syndication ≠ independent evidence; nameplate ≠ lost output; source silence ≠ verified quiet; a lull ≠ a ceasefire.
 
 ## NEXT DECISION POINT
-No Will-gated decision open; band re-derivation (OWED-52) goes to him on the monthly print. **11/27 points: Palaemon 16–29 Nov (could void the C3 kill) · ~12/01 re-reads · 12/07 OSP-12 · 12/10 C1 leg A · 12/11 earliest C2 re-kill · 12/18 GATE-001 and OSP-11.** Older desk points: **11/10** Bloomberg print, Abu Dhabi 11/10–11 · **11/17** earliest C2 re-kill · **11/18** GATE-OSPREY-001 review + OSP-07 grade · **12/02** C1 leg A · **12/11** earliest C2 re-kill · **11/24–11/27** C3 canvass · **11/27** earliest C3 kill · **by 12/6** §5 re-read.
+No Will-gated decision open; band re-derivation (OWED-52) goes to him on the monthly print. **11/27 points: Palaemon 16–29 Nov (could void the C3 kill) · ~12/01 re-reads · 12/07 OSP-12 · 12/12 C1 leg A · 12/11 earliest C2 re-kill · 12/18 GATE-001 and OSP-11.** Older desk points: **11/10** Bloomberg print, Abu Dhabi 11/10–11 · **11/17** earliest C2 re-kill · **11/18** GATE-OSPREY-001 review + OSP-07 grade · **12/02** C1 leg A · **12/11** earliest C2 re-kill · **11/24–11/27** C3 canvass · **11/27** earliest C3 kill · **by 12/6** §5 re-read.
 
 ## WATCH
 | Date | Event | Signal |
