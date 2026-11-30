@@ -338,6 +338,39 @@ def _yf_ticker(t: str) -> str:
     return t.replace(".", "-")
 
 
+_LAYER_GROUPS = (("T1", LAYER_T1), ("T2", LAYER_T2), ("T3", LAYER_T3),
+                 ("PLATFORM", LAYER_PLATFORM), ("LEGACY", LAYER_LEGACY))
+
+
+def _layer_membership(h: dict, priced) -> tuple[str, set]:
+    """Validation note and the set of tiers with an UNPRICED member.
+
+    ⚠️ 2026-11-29 repair (L-126, slot 12): two different absences used to share one
+    word. `<G>-missing:` = a declared member NOT IN THE HOLDINGS FILE (QRVO class: a
+    real index event, SCHEMA's meaning). `<G>-unpriced:` = a member that IS held but
+    has no clean vendor close (AVGO on the 11/27 written run). An unpriced member
+    makes that tier's share UNGRADEABLE: a partial tier sum under the full tier
+    label is a wrong-but-plausible number. The tier's pp stays (SCHEMA Float) and
+    must be read with this note.
+    """
+    parts, unpriced_tiers = [], set()
+    for g, grp in _LAYER_GROUPS:
+        absent = [t for t in grp if t not in h]
+        unpriced = [t for t in grp if t in h and t not in priced]
+        if absent:
+            parts.append(f"{g}-missing:{','.join(absent)}")
+        if unpriced:
+            parts.append(f"{g}-unpriced:{','.join(unpriced)}")
+            unpriced_tiers.add(g)
+    return ";".join(parts), unpriced_tiers
+
+
+def _layer_share(x: float, idx: float, gradeable: bool, tier_unpriced: bool) -> str:
+    if not gradeable or tier_unpriced:
+        return "UNGRADEABLE"
+    return f"{x / idx * 100.0:.1f}"
+
+
 def layer_contributions(h: dict, holdings_asof: str, benchmark: str = "SPY"):
     """Decompose the index move into declared layers. Returns (rows, note).
 
@@ -385,10 +418,7 @@ def layer_contributions(h: dict, holdings_asof: str, benchmark: str = "SPY"):
         return [], "ERR:zero-priced-holdings"
 
     excl_w = sum(excluded.values())
-    missing = {g: [t for t in grp if t not in priced]
-               for g, grp in (("T1", LAYER_T1), ("T2", LAYER_T2), ("T3", LAYER_T3),
-                              ("PLATFORM", LAYER_PLATFORM), ("LEGACY", LAYER_LEGACY))}
-    miss_note = ";".join(f"{g}-missing:{','.join(v)}" for g, v in missing.items() if v)
+    miss_note, unpriced_tiers = _layer_membership(h, priced)
 
     spy = px[benchmark].dropna()
 
@@ -429,17 +459,17 @@ def layer_contributions(h: dict, holdings_asof: str, benchmark: str = "SPY"):
         state = ("gradeable" if gradeable
                  else f"UNGRADEABLE:index-move-{idx:+.2f}pp-under-{SHARE_FLOOR_PP}pp-floor")
 
-        def share(x):
-            return f"{x / idx * 100.0:.1f}" if gradeable else "UNGRADEABLE"
-
         out.append({
             "window_days": w, "index_ret_pp": f"{idx:.4f}",
             "index_ret_arith_pp": f"{idx_arith:.4f}",
             "t1_pp": f"{t1:.4f}", "t2_pp": f"{t2:.4f}", "t3_pp": f"{t3:.4f}",
             "platform_pp": f"{plat:.4f}", "legacy_pp": f"{leg:.4f}",
             "rest_pp": f"{rest:.4f}",
-            "t1_share_pct": share(t1), "t2_share_pct": share(t2),
-            "t3_share_pct": share(t3), "platform_share_pct": share(plat),
+            "t1_share_pct": _layer_share(t1, idx, gradeable, "T1" in unpriced_tiers),
+            "t2_share_pct": _layer_share(t2, idx, gradeable, "T2" in unpriced_tiers),
+            "t3_share_pct": _layer_share(t3, idx, gradeable, "T3" in unpriced_tiers),
+            "platform_share_pct": _layer_share(plat, idx, gradeable,
+                                               "PLATFORM" in unpriced_tiers),
             "share_state": state, "recon_err_pp": f"{recon:.4f}",
             "n_priced": str(len(contrib)),
             "excluded_weight_pct": f"{excl_w:.4f}",

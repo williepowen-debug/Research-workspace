@@ -190,21 +190,42 @@ def fetch_cross_section() -> tuple[dict, str]:
         return {}, _err("yfinance-missing")
     try:
         df = yf.download(TICKERS, period="1mo", progress=False,
-                         auto_adjust=True)["Close"].dropna(how="all")
-        if df.empty or len(df) < 5:
-            return {}, _err(f"thin-history rows={len(df)}")
-        df = df.dropna(axis=1, how="any")
-        first, last = df.iloc[0], df.iloc[-1]
-        chg = ((last / first - 1.0) * 100).round(2)
-        return {"per": {t: float(chg[t]) for t in df.columns},
-                "window": f"{df.index[0].date()}->{df.index[-1].date()}"}, ""
+                         auto_adjust=True)["Close"]
+        return _cross_section_from_frame(df)
     except Exception as e:                                    # noqa: BLE001
         return {}, _err(f"{type(e).__name__} {e}")
 
 
+def _cross_section_from_frame(df) -> tuple[dict, str]:
+    """Per-ticker 1-month % change from a Close frame (columns = tickers).
+
+    Method unchanged since 2026-08: calendar window, any ticker with a missing
+    day is dropped. ⚠️ 2026-11-29 repair (L-126): the drop used to be SILENT —
+    on 11/27 SNDK had no vendor closes 11/20-11/25, `memory_core_1mo_pct`
+    (labelled MU+SNDK) was MU alone and the run printed 'OK'. Every dropped
+    ticker is now returned in `dropped` and named in the row's notes, and any
+    group missing a member is ERR (see `_mean`), so the run is PARTIAL.
+    """
+    df = df.dropna(how="all")
+    if df.empty or len(df) < 5:
+        return {}, _err(f"thin-history rows={len(df)}")
+    df = df.dropna(axis=1, how="any")
+    first, last = df.iloc[0], df.iloc[-1]
+    chg = ((last / first - 1.0) * 100).round(2)
+    kept = [str(t) for t in df.columns]
+    return {"per": {t: float(chg[t]) for t in kept},
+            "dropped": sorted(set(TICKERS) - set(kept)),
+            "window": f"{df.index[0].date()}->{df.index[-1].date()}"}, ""
+
+
 def _mean(per: dict, group: list) -> str:
-    vals = [per[t] for t in group if t in per]
-    return str(round(sum(vals) / len(vals), 2)) if vals else _err("no-members")
+    # A partial group mean under the full group's label is a wrong-but-plausible
+    # number (L-126): refuse it. Fail loud, name the missing members.
+    missing = [t for t in group if t not in per]
+    if missing:
+        return _err("dropped-" + "+".join(missing))
+    vals = [per[t] for t in group]
+    return str(round(sum(vals) / len(vals), 2))
 
 
 # ------------------------------------------------------------------- main
@@ -254,6 +275,8 @@ def build_row() -> tuple[dict, int]:
             row["spread_aicompute_minus_memory_core_pp"] = _err("uncomputable")
         row["per_ticker_1mo_pct"] = ";".join(f"{t}:{per[t]}" for t in sorted(per))
         notes.append(f"window={xs['window']}")
+        if xs.get("dropped"):
+            notes.append("dropped=" + ",".join(xs["dropped"]))
 
     n_err = sum(1 for v in row.values() if str(v).startswith("ERR:"))
     if n_err:
