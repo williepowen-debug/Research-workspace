@@ -11,7 +11,7 @@ Nothing deep moved tonight. The December Fed hike is all but priced (about 95 in
 
 | Before (22:57 ET, PROME) | After (23:09 ET) | Items |
 |---|---|---|
-| top 1 · WALTER/ 2 | top 0 · WALTER/ 0 | PROME grade check (L1328 item 2) DONE · WALTER 010 integrated (item 9, Mullin) · WALTER 011 noted (Starlink, FALCON's) — `board_log.tsv` rows 04:09Z; correction COR-20261130-03 receipted NO-OP |
+| top 1 · WALTER/ 2 (22:57 ET), plus 1 that arrived 23:10 ET | top 0 · WALTER/ 0 (23:2x ET) | DAEDALUS band-scan review (arrived 23:10 ET): findings 1-3 fixed in `tools/routine_check.py`, fixture test `tools/test_band_scan.py` ALL PASS, IMPLEMENTED · TESTED, not independently verified; diff sent to DAEDALUS · PROME grade check (L1328 item 2) DONE · WALTER 010 integrated (item 9, Mullin) · WALTER 011 noted (Starlink, FALCON's) — `board_log.tsv` rows 04:09Z; correction COR-20261130-03 receipted NO-OP |
 
 ## Items finished
 
@@ -46,8 +46,8 @@ Nothing deep moved tonight. The December Fed hike is all but priced (about 95 in
 - Ueda's press-conference time (00:00 ET) is SAM's inference; not checked here.
 
 STATUS: ⚠️ PARTIAL
-CHANGED: AGENTS/ORACLE/{STATUS.md,SCRATCH.md,NEXUS_BRIEF.md,board_log.tsv,workbook/KB.tsv,VX.tsv,ODDS_LOG.tsv,KALSHI_ODDS_LOG.tsv,DISRUPTION_SUPPLY_SPREAD.tsv,registry/corrections_receipts.tsv,domain/sources/2026-11-30_clob-pause-by-1130_prices-history.tsv}, inbox 3 moved to processed, packets to TERRY and SAM, this memo
-RESULT: Inbox 3 to 0; L1328 item 2 done (VX-ORC-07 CLOB pair saved, reproduces, grade stands). Context pull 11/30 04:02Z: Fed +25 95.5, shutdown by 12/12 25 on both venues, BoJ +25 87.5 to 89 (thin), Iran pause 88.5 on its rule clock. KB-ORC-167 to 172.
+CHANGED: AGENTS/ORACLE/{STATUS.md,SCRATCH.md,NEXUS_BRIEF.md,MAINTENANCE.md,tools/routine_check.py,tools/test_band_scan.py,board_log.tsv,workbook/KB.tsv,VX.tsv,ODDS_LOG.tsv,KALSHI_ODDS_LOG.tsv,DISRUPTION_SUPPLY_SPREAD.tsv,registry/corrections_receipts.tsv,domain/sources/2026-11-30_clob-pause-by-1130_prices-history.tsv}, inbox 3 moved to processed, packets to TERRY, SAM and DAEDALUS, this memo
+RESULT: Inbox 4 to 0 (DAEDALUS review arrived mid-session; its 3 fixes made); L1328 item 2 done (VX-ORC-07 CLOB pair saved, reproduces, grade stands). Context pull 11/30 04:02Z: Fed +25 95.5, shutdown by 12/12 25 on both venues, BoJ +25 87.5 to 89 (thin), Iran pause 88.5 on its rule clock. KB-ORC-167 to 172.
 GAPS: BoJ post-press-conference read not taken (00:00 ET, not waited for). December rolls only re-searched (WTI absent). No pull or push by the brief.
 WILL_NEEDS: None.
 FOLLOW-UP: One ORACLE session Tue 12/1 after 15:30 ET (grade 11/30 and 12/1 reads, resolutions, WTI roll); optional short Monday session after 10:15 ET for the gate read.

@@ -1,6 +1,6 @@
 # ORACLE — NEXUS Brief
 
-**As of:** **2026-11-30T04:02Z Sunday-night context pull** (laptop `WilliePOwen`, Kalshi UNSIGNED public read; not a gate read) on top of the **2026-11-27T15:15Z routine read** (graded 11/29). Folded 2026-11-29 23:3x ET at closeout of a PROME Sunday-night session | **STATUS commit:** see `git log -1 -- AGENTS/ORACLE/STATUS.md` (same commit as this brief)
+**As of:** **2026-11-30T04:02Z Sunday-night context pull** (laptop `WilliePOwen`, Kalshi UNSIGNED public read; not a gate read) on top of the **2026-11-27T15:15Z routine read** (graded 11/29). Folded 2026-11-29 23:2x ET at closeout of a PROME Sunday-night session | **STATUS commit:** e432ba5368 (STATUS was last changed there; this brief folds after it)
 **Status:** 🟠. December FOMC near-settled (+25 about 95). Iran: the pause leg converges on its rule clock; no US strike on Iranian land since 11/17. New: a US funding lapse at about 25 on two venues; BoJ December hike 87.5 to 89 after Ueda's Nagoya text, thin flow.
 **Domain:** Prediction-market monitoring (Polymarket + Kalshi): crowd-implied probabilities and crowd-vs-thesis divergence. **Owner of the December FOMC priced path (WQ-671 A, 11/11).** Inbound routed by WALTER.
 **Constraint honored:** no trade implied, no P&L, no position language. No level moved.
