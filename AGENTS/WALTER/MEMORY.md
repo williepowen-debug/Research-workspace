@@ -68,7 +68,7 @@
 42, 49, 70, 71, 72 and the Telegram line. **ROTATED; moved verbatim to MEMORY_PROMOTED.md § Rotation 2026-11-25T16:55:41Z** (owning surfaces: EDGAR same-day check before a reported SEC deadline; IRAN_WAR_GUARDS for theater coverage; CLUSTER_TAXONOMY, read before typing a cluster; charter header). 42 and 70 (never ask BOND for a tail): § Rotation 2026-11-25T16:56:50Z.
 Retired 2026-09-01 placement record rotated verbatim to MEMORY_PROMOTED.md § Rotation 2026-11-10T20:02:51Z.
 
-73. **A verify helper that reads search snippets returns confident verdicts that a page read reverses, in both directions.** 11/27: about ten first-pass verdicts on Will's bookmarks were reversed when helpers read Reuters relays, EDGAR, EIA and issuer files (correction 20261127-010). Brief every Rule 9 helper to fetch and name the page it read, and mark snippet-only findings as such; treat a snippet-only 'not found' as no evidence either way. → CHECKLIST Phase 1.5 (helper brief; proposal owed); instance research/2026-11-27_evening-boot/DEEP-DIVE.md
+73. **A verify helper that reads search snippets returns confident verdicts that a page read reverses, in both directions.** 11/27: about ten first-pass verdicts on Will's bookmarks were reversed when helpers read Reuters relays, EDGAR, EIA and issuer files (correction 20261127-010). Brief every Rule 9 helper to fetch and name the page it read, and mark snippet-only findings as such; treat a snippet-only 'not found' as no evidence either way. → CHECKLIST Phase 1.5 field 2 v0.58 (WQ-P2, Will 11/29: P/S marks; S-only never CONFIRMED or FALSE); instance research/2026-11-27_evening-boot/DEEP-DIVE.md
 
 ## References
 

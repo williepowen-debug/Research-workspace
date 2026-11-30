@@ -22,7 +22,7 @@ Updated 2026-11-30T00:26:05Z, Claude Code Opus 5.5 (claude-opus-5-5), WALTER ses
 5. **QQQ (card 017):** Oct plus Nov is -12.0% through 11/27, third worst since 1999. Monday's close settles the rank: a gain of about +3.6% beats 2018 on a price basis. This is HENRY's to read, and TERRY reads the BOARD; no card owed by WALTER.
 6. **X bookmarks:** these remain unread from the 11/29 batch: the Goolsbee transcript images (12), the paywalled Al-Monitor piece, N-PORT and several links.
 6b. **Gulf (card 012):** Iranian mine claims of 11/28-29 are unconfirmed. A named hull with UKMTO or owner confirmation is IMMEDIATE, and PROME wakes FALCON the same hour. **Tonight:** NBS November PMI at 01:30Z 11/30 (ZHAO) and Ueda in Nagoya (SAM); PROME wakes both.
-7. **Iran full sweep DONE 2026-11-30T00:45Z (after the full closeout, on Will's 19:36 ET 'work on anything still open'): card SIG-W-20261130-001 (PRIORITY FALCON, BRENT), record research/2026-11-30_iran-full-sweep/SWEEP.md, anchor header replaced (old header rotated verbatim to IRAN_WAR_HISTORY), next full sweep about 12/07.** Key states: no acknowledged US strike since Qeshm 11/17; Houthi Saudi energy claims 11/28-29 all unconfirmed; Jazan refinery 11/26 the one confirmed energy hit, no restart found; IMO 146 as at 27 Nov (OWN); UKMTO after 224/26 and JMIC UNKNOWN (403). Same pass: Car-Mart carry closed (Chapter 11 11/24, card 20261124-003), Micron Taoyuan carry closed (no restart found), two carried proposals put to Will (research/2026-11-29_walter-5b/PROPOSALS-two-carried.md); Spain Interior Ministry site 403 (not evaded).
+7. **Iran full sweep DONE 2026-11-30T00:45Z (after the full closeout, on Will's 19:36 ET 'work on anything still open'): card SIG-W-20261130-001 (PRIORITY FALCON, BRENT), record research/2026-11-30_iran-full-sweep/SWEEP.md, anchor header replaced (old header rotated verbatim to IRAN_WAR_HISTORY), next full sweep about 12/07.** Key states: no acknowledged US strike since Qeshm 11/17; Houthi Saudi energy claims 11/28-29 all unconfirmed; Jazan refinery 11/26 the one confirmed energy hit, no restart found; IMO 146 as at 27 Nov (OWN); UKMTO after 224/26 and JMIC UNKNOWN (403). Same pass: Car-Mart carry closed (Chapter 11 11/24, card 20261124-003), Micron Taoyuan carry closed (no restart found), two carried proposals put to Will and APPROVED 19:55 ET ('approve both'): WQ-P1 staleness_sweep.py Treasury-reopening exclusion, WQ-P2 CHECKLIST v0.58 (THRESHOLD_SCAN v0.58 lockstep, STATE.md, boot basis re-attested); Spain Interior Ministry site 403 (not evaded).
 8. **Search, do not only read, each IMMEDIATE-if event at boot.** The list is unchanged from LC-ROTATED item 4: a Ras Tanura statement or resumption, a Kharg escort or a US-Iran naval exchange, Saudi Red Sea hits (now including the Jeddah claim), a Jazan restart, a numbered Chinese countermeasure or final Section 301 notice, a record river or tide, a flash flood emergency, a further US bank failure.
 9. **Carried (unchanged), with their clocks:**
    - GDPNow 12/1, FT-900 12/8, Estonia crossings 12/1;
@@ -32,7 +32,7 @@ Updated 2026-11-30T00:26:05Z, Claude Code Opus 5.5 (claude-opus-5-5), WALTER ses
    - Census advance indicators 12/28, Section 301 comments 1/5, MOFCOM 公告46 clause 2 to 2027-01-27, YUR-010 by 12/03;
    - Kazakhstan, still not second-sourced;
    - HANS THRESHOLDS.tsv at 87% of budget (HANS owns the rotation);
-   - the MEMORY 73 helper-brief CHECKLIST 1.5 proposal, still owed.
+   - the MEMORY 73 helper-brief proposal is DONE: approved by Will as WQ-P2 19:55 ET and landed as CHECKLIST v0.58.
 
    REQ-PROME-20261016 (vulcan intake design, 44 days): PROME decides at DOCKET L1148.
 
@@ -86,7 +86,7 @@ Doorbell rows today: 25.
   - bodies of the lane titles folded on 017 (titles only).
 - **Iran guard read was partial for 015:** routed under the guard with anchor_unverified_as_of 2026-11-23. The full re-verify is due about 11/30.
 - **UNKNOWN:** SKEW, HY Energy, European closes, TTF, Cushing after w/e 11/20.
-- **Carried from the staleness sweep:** the P2 narrower-pattern proposal to Will is not made; the pre-9/03 P1 pass is not done; seven outcomes remain unverified (list in the sweep record).
+- **Carried from the staleness sweep:** the P2 narrower-pattern proposal is DONE (WQ-P1); the pre-9/03 P1 pass is not done; seven outcomes remain unverified (list in the sweep record).
 
 ## WILL_NEEDS
 
@@ -121,7 +121,7 @@ Tier 2 FULL closeout, walter-5b, desktop, Sun 11/29 evening. Publication is not 
 <!-- CLOSEOUT_RECEIPT_JSON
 {
  "schema": 1,
- "as_of": "2026-11-30T00:47:58Z",
+ "as_of": "2026-11-30T00:58:06Z",
  "next_review": "2026-11-30",
  "publication": [
   {"commit": "ac73a48725", "state": "published", "note": "20261129-001 to -003"},
@@ -144,7 +144,7 @@ Tier 2 FULL closeout, walter-5b, desktop, Sun 11/29 evening. Publication is not 
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
   "evidence": [
-   {"path": "AGENTS/WALTER/registry/STALENESS_SWEEP_2026-11-29.tsv", "sha256": "916a3c25bea4d948f2f4e0aa0f7e7c84f0ac28fb0d269822281aca7e3e806226"},
+   {"path": "AGENTS/WALTER/registry/STALENESS_SWEEP_2026-11-29.tsv", "sha256": "0c7428345031cf1658fd26f6d50e7581c65117c695709f9893277080951bd3b1"},
    {"path": "AGENTS/WALTER/research/2026-11-29_walter-5b/cards-015-017.json", "sha256": "f0c351e46b3b804f62c1591ad34b1ad85b44d8773d271ebc7601fffb42869d2a"},
    {"path": "AGENTS/WALTER/research/2026-11-29_walter-5b/CALENDAR-RECONCILIATION.tsv", "sha256": "9dab4cc3e286147a8836c8162c6f3677c889860d21d9fda8985735d68a280e99"},
    {"path": "AGENTS/WALTER/research/2026-11-29_walter-5b/bookmarks-review-2359.json", "sha256": "092d152ec249fa8aec0e75f058af5c43d806c052f3d02e2a5c1e5339f17fa3be"},

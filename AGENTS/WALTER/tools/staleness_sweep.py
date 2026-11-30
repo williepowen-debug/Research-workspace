@@ -39,6 +39,12 @@ P3 = re.compile(
     r"threshold (?:cross|fire|pierc)\w*|direction[- ]flip)", re.I)
 
 
+TREASURY_REOPENING = re.compile(
+    r"(?:auction|refunding|Treasury|TIPS|indirect|tail|bid-to-cover|CUSIP|\d+-year|10Y|30Y)"
+    r"\W+(?:\w+\W+){0,6}?reopening|reopening\W+(?:\w+\W+){0,6}?"
+    r"(?:auction|refunding|TIPS|indirect|CUSIP|of the \d+-year)", re.I)
+
+
 def main():
     before = None
     if "--before" in sys.argv:
@@ -53,7 +59,21 @@ def main():
             continue  # already lifecycle-tagged
         hits = {}
         for tag, pat in (("P1", P1), ("P2", P2), ("P3", P3)):
-            m = pat.findall(text)
+            if tag == "P2":
+                # WQ-P1 (Will 2026-11-29 19:55 ET, "approve both"): a 'reopening'
+                # whose 80-char window carries Treasury-auction vocabulary is an
+                # auction reopening, not an Iran/Hormuz frame. Drop only that
+                # occurrence; any other P2 match keeps the card a candidate.
+                # Test 2026-11-30: 72 cards matched 'reopening', 11 dropped, all
+                # Treasury auction cards; a broader Hormuz-word filter dropped 44
+                # incl. Iran cards and was rejected (fail closed).
+                m = [x for x in pat.finditer(text)
+                     if not (x.group(0).lower() == "reopening"
+                             and TREASURY_REOPENING.search(
+                                 text[max(0, x.start() - 80):x.end() + 80]))]
+                m = [x.group(0) for x in m]
+            else:
+                m = pat.findall(text)
             if m:
                 flat = [x if isinstance(x, str) else x[0] for x in m]
                 hits[tag] = sorted(set(s.strip()[:40] for s in flat))[:4]

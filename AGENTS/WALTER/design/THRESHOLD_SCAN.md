@@ -1,4 +1,6 @@
-# WALTER Threshold Scan v0.57
+# WALTER Threshold Scan v0.58
+
+*v0.58 (2026-11-29): version lockstep with CHECKLIST v0.58 (WQ-P2, Phase 1.5 field 2 P/S marks); scan behavior unchanged.*
 
 **This file is the authoritative CHECKLIST Phase 2 step 7 procedure. Read it WHOLE at boot step 6b (before the registries; moved from 6c on 2026-11-12, Will-approved charter cut) and when executing Phase 2 step 7 at dispatch.** The registry-loading step is CLAUDE.md 6b; current instrument basis, sustain, state and exit come from the owner registries, not dated examples below. Read current values on their registered observation schedules and label each observation date. Boot includes the four registered owner families and Cushing as specified by CLAUDE.md 6b/6c.
 

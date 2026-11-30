@@ -1,5 +1,5 @@
 # WALTER Signal Processing Checklist
-**Version:** 0.57 | **Date:** October 31, 2026 — Will-approved verdict F1/F2 amendment: source-specific mixed limitations and conflicting-primary reconciliation. THRESHOLD_SCAN lockstep; scan behavior unchanged. Prior v0.56 retired the burst-window procedure.
+**Version:** 0.58 | **Date:** November 29, 2026 — Will-approved WQ-P2 ("approve both", 19:55 ET; record `research/2026-11-29_walter-5b/PROPOSALS-two-carried.md` P-2, from MEMORY finding 73): Phase 1.5 field 2 now marks each locator P (page read) or S (search summary only); an S-only result cannot be CONFIRMED or FALSE. No new field; scan behavior unchanged. Prior v0.57 (October 31, 2026): Will-approved verdict F1/F2 amendment: source-specific mixed limitations and conflicting-primary reconciliation. THRESHOLD_SCAN lockstep. Prior v0.56 retired the burst-window procedure.
 
 Previous header/version narrative is preserved in git at c7f5230ac; older dated examples below are historical.
 
@@ -119,7 +119,7 @@ Runs between Gate 2 pass and Gate 3. Purpose: catch framing errors in shaky sour
 - Set a hard total word cap on the sub-agent's response (e.g., 200 words).
 - 🔴 **Require FOUR fields, inside that same word cap — the VERDICT stays first, but it no longer travels alone (v0.48, CATO-U1):**
   1. **CLAIM CHECKED** — the exact claim, as checked. Not the topic.
-  2. **EVIDENCE LOCATOR** — publisher + document/date, enough to re-find it. ⛔ **Or, if none: the explicit ABSENCE or ACCESS LIMIT** (*searched X, Y, Z — nothing found* / *paywalled* / *host unreachable* / *not in this language*).
+  2. **EVIDENCE LOCATOR** — publisher + document/date, enough to re-find it. ⛔ **Or, if none: the explicit ABSENCE or ACCESS LIMIT** (*searched X, Y, Z — nothing found* / *paywalled* / *host unreachable* / *not in this language*). **(v0.58, WQ-P2) Mark each locator P (the page itself was fetched and read; give its URL) or S (search summary only, page not opened).** ⛔ **An S-only result cannot support CONFIRMED or FALSE: it is INDETERMINATE at most ((a) or (b)), and an S-only 'not found' is no evidence either way.** Brief every helper to read pages and return these marks (11/27: about ten snippet-based verdicts reversed on page reads, correction 20261127-010).
   3. **SUPPORTING OBSERVATION** — the short passage or figure that actually bears on the claim. ⛔ **A citation is not an observation.** A real, current, correctly-formatted source that addresses a *different* claim fails this field.
   4. **BOUNDED CONCLUSION** — what that evidence warrants, and no more.
   > Carry mixed limitations and material primary-source disagreements in these existing fields under **Verdict handling** below; no additional field required.

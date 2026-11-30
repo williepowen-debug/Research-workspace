@@ -1,5 +1,9 @@
 # Two carried WALTER proposals for Will, 2026-11-29 evening (walter-5b)
 
+**RULED: both APPROVED by Will in the WALTER session, 2026-11-29 19:55 ET ("approve both"). Implemented the same evening:**
+- **P-1:** in `tools/staleness_sweep.py`. Before/after run: 457 to 454 candidates; exactly the 11 Treasury auction cards lost P2 and no other card changed.
+- **P-2:** CHECKLIST v0.58 Phase 1.5 field 2, with THRESHOLD_SCAN v0.58 version lockstep, STATE.md §1 row, and boot_basis_hashes re-attested.
+
 Both have been carried as "owed" in LAST_COMPLETION and the staleness sweep records. Each is a small change to a WALTER-owned instrument; neither changes routing, thresholds or another desk's files.
 
 ## P-1. Staleness sweep: stop flagging Treasury-auction "reopenings" as Iran war-state candidates
