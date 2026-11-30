@@ -1,38 +1,37 @@
 # VIOLET — session handoff
 
-**As of:** November 27, 2026 (Friday), 10:07 ET (from `date`; corrected from a typed 10:12).
-- **Task:** D:L1292 (History check of the 11/25 close) and D:L342 (11/26 holiday-bar check), PROME prome-80 wake; whole-inbox drain.
-- **Limits:** $0; no band, threshold or letter change. Convergence re-score was the task.
-- **Canonical numbers:** [STATUS](STATUS.md); record `research/2026-11-27_history-confirm/GRADE.md`; KB-VIO-411, -412.
+**As of:** November 29, 2026 (Sunday), 22:50 ET (from `date`).
+- **Task:** PROME prome-54 Sunday-night drain (Will 22:37 ET): whole inbox, unfinished items, set up Monday.
+- **Limits:** $0; no band, threshold or letter change; no pull or push (PROME pushes the wave).
+- **Canonical numbers:** [STATUS](STATUS.md); record `research/2026-11-29_sunday-night/GRADE.md`; KB-VIO-413 to -415.
 
-## CHANGES SINCE (11/25 20:13 ET → 11/27 10:00 ET)
+## CHANGES SINCE (11/27 10:07 ET → 11/29 22:40 ET)
 
-- 11/26 Thanksgiving, NYSE closed: Cboe published an orphan VIX bar 26.80 (no companions). Jazan refinery hit; Brent January $96.57 (+2.1%, search summaries).
-- 11/27 vendor 10:00 ET: VIX 26.81, VIX3M 25.63 (0.956), S&P 7,218.85 (+0.50%). HY 11/25 unposted.
+- 11/27 half-day close on Cboe History: VIX 23.81, VIX3M/VIX 1.0004, VVIX 107.84, SKEW 145.90, OVX 45.86. HY 377 [11/25], 11/27 unposted.
+- Cboe History host now 307-redirects to `cdn-api.cboe.com` (plain host move; `curl -L` and `backfill.py` follow it).
 
 ## WHAT I DID
 
-- Boot (four instruction files read to EOF with `boot_read.py`); inbox: WALTER 008 noted, KB-VIO-412 opens `combo:VIOLET/oil-vol-import`; inbox 0.
-- History confirms every 11/25 cell; `backfill.py` 0 corrected, 11/25 row SETTLE. **Prediction 2' ARMED on History**; thesis v4.1.11 + CHANGELOG.
-- Convergence 40 → 36/50 (VVIX 5→3, implied correlation 5→3), script-verified.
-- D:L342: no 11/26 row anywhere in my ledgers; no count advanced. VIOLET side RESOLVED. `fetch.py` ^VIX change today is against the 11/26 orphan (tool note, PROME D:L1179 class).
-- Forward view: 2' fails about 78% (near-match History base 0 of 4). TERRY packet; both Artifacts refreshed (cheat-sheet v19, Operating Picture v21).
-- KB-VIO-402 dispositioned CORRECTED; Bessent 11/26 catalyst row moved to the fired file.
+- Boot (four instruction files to EOF with `boot_read.py`: root 4 pages, AGENTS 1, USER 3, charter 4). Inbox 7 → 0 (6 WALTER, 1 PROME reader sweep).
+- **Prediction 2' FAILED on close 1** (11/27, 23.81 ≤ 25.00); thesis v4.1.12 + CHANGELOG; matrix 36 → 33/50.
+- backfill: 5 cells CORRECTED on the 11/27 TICK row, stamped SETTLE. IMPLIED_CORR 11/29 row re-dated to 11/27; six 11/29 VIX_OPTIONS rows discarded (weekend wall-clock stamp).
+- Catalysts: 11/27 and 12/10 rows to the fired file; Huang week 12/01 to 12/03 added (UNCONFIRMED). Twin check clean.
+- VIX weekly fall −33.7% verified 7th largest since 1990. Reader-sweep rows dispositioned in STATUS. TERRY packet.
 
 ## NEXT SESSION
 
-1. **Grade the 11/27 close** (13:00 ET early close): close 1 of 10 for 2'; on Cboe History when it posts. `backfill.py --spot-only` supersedes the 11/27 TICK row (09:53 ET).
-2. HY 11/25 and 11/27 cells (LIQUID owns). OVX on 11/27, first read after Jazan (KB-VIO-412).
-3. CFTC 11/24 report (not out at 09:56 ET 11/27). Remaining 2' closes: 11/30, 12/01, 02, 03, 04, 07, 08, 09, 10.
-4. About 12/04 Nvidia 10-Q (VULCAN); 12/16 SOQ vs Z6 25.0258 [11/25], PRED-11 resolves, L441.
+1. HY 11/27 cell (FRED, expected Mon 11/30); CFTC 11/24 report; History for the 11/30 close. No grade owed.
+2. Fix the weekend-stamp defect in `implied_corr.py` and `vix_options.py` (session guard as in `thresholds.py`, KB-VIO-395); DAEDALUS 8/17 script ACTIONs. (CHEAP_TAIL 11/25 and 11/27 regraded tonight.)
+3. Refresh both Artifacts (cheat-sheet v19 and Operating Picture v21 still show 2' armed on the 11/25 close): owed.
+4. 12/01 to 12/03 Huang hearings (VULCAN confirms); about 12/04 Nvidia 10-Q; 12/16 SOQ vs Z6, PRED-11 resolves, L441.
 
 ## CARRY-FORWARD
 
 - **Owners:** RED (FT-06, FT-10, RED-29) · LIQUID (HY) · HENRY (gamma, SPX) · BOND (rates) · VULCAN (Nvidia) · ORACLE (priced odds) · SAM (BOJ, JPY) · BRENT and FALCON (Gulf oil).
 - **Cboe History high/low cells carry bad prints**; closes only. Holiday bars: orphan VIX is no session (KB-VIO-247, D:L342).
-- **Vendor prints keep moving to about 16:31 ET** on normal days; on the 11/27 early close the index close hour is UNVERIFIED (no assumed schedule): read two pulls that agree, and grade only on Cboe History.
 - **Vendor change columns after a holiday** are against Cboe's holiday bar; compute changes against the last true session.
+- **Weekend boots** write wall-clock-dated rows in IMPLIED_CORR and VIX_OPTIONS until item 2 is fixed: check `git diff` on those two ledgers before committing.
 
 ## OPEN HYPOTHESES
 
-**Day-7 level split (exploratory, n = 13, overlapping).** 5 of 7 at 31 or more, 0 of 6 under. Live case 28.29. **Near-match base for 2' (n = 4, since 2009):** 0 held.
+**Second leg vs slow fade (unscored):** sticky credit (HY new high 377) with vol unwound; second leg over 28 by 12/04 about 25%; PRED-11 about 15%.

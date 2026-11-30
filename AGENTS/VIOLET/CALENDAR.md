@@ -1,19 +1,19 @@
 # VIOLET CALENDAR
 
-Updated November 27, 2026 (D:L1292 History check); canonical dated rows [CATALYSTS](workbook/CATALYSTS.tsv). Closeout contract: at least one HIGH/MEDIUM row within 14 calendar days (`scripts/forward_calendar_check.py`, KB-VIO-353). Fired rows preserved in research/2026-10-19_official-followthrough/catalysts-fired.tsv, research/2026-10-21_catchup/catalysts-fired.tsv research/2026-10-29_catchup/catalysts-fired.tsv, research/2026-10-30_boj-carry-vol/catalysts-fired.tsv research/2026-11-05_catchup/catalysts-fired.tsv research/2026-11-10_cpi/catalysts-fired.tsv, research/2026-11-17_nvda-close/catalysts-fired.tsv research/2026-11-18_soq/catalysts-fired.tsv, research/2026-11-25_close-read/catalysts-fired.tsv and research/2026-11-27_history-confirm/catalysts-fired.tsv.
+Updated November 29, 2026 (Sunday-night drain: 11/27 History, prediction 2' FAILED); canonical dated rows [CATALYSTS](workbook/CATALYSTS.tsv). Closeout contract: at least one HIGH/MEDIUM row within 14 calendar days (`scripts/forward_calendar_check.py`, KB-VIO-353). Fired rows preserved in research/2026-10-19_official-followthrough/catalysts-fired.tsv, research/2026-10-21_catchup/catalysts-fired.tsv research/2026-10-29_catchup/catalysts-fired.tsv, research/2026-10-30_boj-carry-vol/catalysts-fired.tsv research/2026-11-05_catchup/catalysts-fired.tsv research/2026-11-10_cpi/catalysts-fired.tsv, research/2026-11-17_nvda-close/catalysts-fired.tsv research/2026-11-18_soq/catalysts-fired.tsv, research/2026-11-25_close-read/catalysts-fired.tsv research/2026-11-27_history-confirm/catalysts-fired.tsv and research/2026-11-29_sunday-night/catalysts-fired.tsv.
 
 ## ACTIVE FORWARD CATALYSTS
 
 | Date | Event | Impact | VIOLET checkpoint |
 |---|---|---|---|
-|Nov 27 (Fri, short session, 13:00 ET)|Close 1 of 10 in the prediction 2' window; HY 11/25 cell|MEDIUM|History for 11/25 CONFIRMED at 09:55 ET (KB-VIO-411); D:L342 check clean; HY 11/25 UNPOSTED at 09:57 ET. The close is graded at the next wake.|
+|Dec 1 to 3 (Tue to Thu), schedule UNCONFIRMED|Huang congressional week as claimed: House committees 12/01 (closed-door), Nvidia's top lawyer 12/02, Senate Banking public testimony 12/03 (retail video via WALTER 20261130-010; VULCAN asked to confirm)|MEDIUM|Carrier test with the 10-Q: does VIX9D/VIX go back over 1.05 into the hearings (KB-VIO-413). Prune or re-date when VULCAN confirms.|
 |Dec 4 (Fri, approx.)|Nvidia 10-Q filing deadline (VULCAN arithmetic; Dec 9 with a late-filing notice); SEC accounting scrutiny reported by Reuters 11/20|HIGH|Carrier test for the 11/20 front premium (VIX9D/VIX 1.1346): does it stay above 1 into the filing; does a higher VIX close than 35.89 come first (VIO-PRED-11)? KB-VIO-404.|
-|Dec 10 (Thu)|Thesis prediction 2' window ends (10 closes 11/27 to 12/10)|MEDIUM|Any VIX close at 25.00 or under fails it earlier. ARMED on Cboe History (11/27 check, KB-VIO-411).|
 |Dec 16 (Wed)|M1:M2 historical-average recheck KB-VIO-310|LOW|Existing L441; re-measure before any approved numerical update.|
 |Dec 16 (Wed)|VIX December expiration (AM SOQ, VX Z6 final) and VIO-PRED-11 resolve date|MEDIUM|Grade the SOQ against Z6 28.4582 [11/20 settle]; VIO-PRED-11 resolves on the 12/16 close.|
 
 ## RESOLVED — fired catalysts and their grades
 
+- **November 27 short-session close (graded 11/29 on Cboe History):** VIX **23.81**, at or under 25.00 on close 1: thesis prediction **2' FAILED** and its 12/10 window closed early. VIX3M/VIX **1.0004** (the 7-close inversion ended), VIX9D/VIX 1.0122, VVIX 107.84, SKEW 145.90, OVX 45.86 (first session after Jazan, CALM). HY 377 [11/25], 11/27 UNPOSTED. Convergence 36 → 33/50. [Grade](research/2026-11-29_sunday-night/GRADE.md), KB-VIO-413.
 - **November 27 History check (D:L1292, D:L342):** Cboe History matches the 11/25 print on every cell (VIX 28.29, VIX3M/VIX **0.9293**, SKEW 142.06): prediction 2' **ARMED on History**. No 11/26 row in any VIOLET ledger; the 11/26 VIX bar 26.80 is an orphan. Convergence 40 → 36/50. [Grade](research/2026-11-27_history-confirm/GRADE.md), KB-VIO-411.
 - **November 26 Bessent deadline (approx.):** no session (Thanksgiving). The front premium persisted into it on the last session: VIX9D/VIX 1.0467 [11/25]. VULCAN owns the board outcome.
 - **November 25 close: prediction 2' arming check:** VIX3M/VIX **0.9293** on the print (PROVISIONAL, vendor; History ends 11/24): 7th straight inverted close, **ARMED**. VIX 28.29, under the 31 split. 30 and 40 lines not fired; VIO-PRED-11 open. [Grade](research/2026-11-25_close-read/GRADE.md), KB-VIO-409.

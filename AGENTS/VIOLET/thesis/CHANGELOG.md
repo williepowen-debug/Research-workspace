@@ -6,6 +6,13 @@ Trigger to log here: any closeout that updates `thesis/VIX_THESIS.md`.
 
 ---
 
+## November 29, 2026 — v4.1.12: prediction 2' FAILED on close 1
+
+**Basis:** Cboe History pulled 22:42 ET 11/29 (KB-VIO-413, `research/2026-11-29_sunday-night/GRADE.md`). No ruling needed: a prediction resolved by its own written rule (class C10); no line, gate or threshold moved.
+**Old view → new view:** prediction 2' ARMED (7 inverted closes 11/17 to 11/25, window 11/27 to 12/10) → **FAILED**: the 11/27 half-day close was VIX 23.81, at or under 25.00 on the first close. The inversion ended the same day (VIX3M/VIX 1.0004). Sustained inversion is, in this case too, a peak marker and not a lasting-vol signal (row 2, KB-VIO-034).
+**Calibration note:** my unscored view at arming was that 2' fails about 78%; the near-match base failed 4 of 4. One case; it confirms direction only.
+**Still open:** VIO-PRED-11 (VIX close over 35.89 by 12/16, registered 50%, frozen); my view about 15%, was about 20%.
+
 ## November 27, 2026 — v4.1.11: prediction 2' armed on History
 
 **Basis:** Cboe History pulled 09:55 ET 11/27 (KB-VIO-411, `research/2026-11-27_history-confirm/GRADE.md`). No ruling needed: a status update, no line, gate or threshold moved.
