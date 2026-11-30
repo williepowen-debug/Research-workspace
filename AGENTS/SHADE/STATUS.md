@@ -1,6 +1,6 @@
 # SHADE STATUS
 
-**Last Updated:** 2026-11-29T23:30-05:00 — PROME prome-54 Sunday-night wave (Will 11/29 22:37 ET): W3 channel 3 read NOT REVERSED (correcting my 01:30 "none of the four"), AAIA Q3 FHLB collateral read, inbox 0+3 → 0, nothing moved (§0ad). Prior headers (11/29 14:00 back to 11/6) → night archive, verbatim.
+**Last Updated:** 2026-11-29T23:14-05:00 — PROME prome-54 Sunday-night wave (Will 11/29 22:37 ET): W3 channel 3 read NOT REVERSED (correcting my 01:30 "none of the four"), AAIA Q3 FHLB collateral read, inbox 0+3 → 0, nothing moved (§0ad). Prior headers (11/29 14:00 back to 11/6) → night archive, verbatim.
 **Prior sessions:** 10/21 L726/L727 proposals; 10/15 L673 first grade; 10/10 L0 drain; 10/1 W1/ARI; 8/28 Delaware Life pause. Historical chain → `archive/STATUS_PRE-ROTATION_2026-10-01.md` (32,462 B, crc32 `8f171d07`, `tail -n +5`) / `archive/STATUS_PRE-ROTATION_2026-08-28.md`.
 
 **Signal Status:** 🟠 **STRUCTURAL / LATENT INSURER-WRAPPER STRESS, ONE vector FIRING (single-name Delaware Life).** 🆕 **`T-SHADE-01` NOT MET at the 11/27 close (read 11/29):** level MET (HY 377 [11/25], LIQUID); sign 9/24→11/27 RAW wrappers +0.77% vs managers +7.75%, both up. **11/25 close graded NOT MET under WQ-756 A** (wrappers −0.37% raw but +1.22% dividend-adjusted). No dig (§0ab, archived 11/29 night). 10/10 owner fire stays PROVISIONAL. **HY environment band RED (>350) every session since 11/19** (352, 376, 363, 372, 377 [11/25]; LIQUID first-published). 🆕 **11/26: Athene bought ~$2.4B of AI-linked paper in Q3 at AAIA (§0aa, archived 11/29).** DLIC Q3 (11/18): new business −60% YoY, no run visible; $2.7B parent swap settled (archived). SHADE tests how insurers absorb, hide, finance or amplify fund stress; no cohort cascade proven.
@@ -22,7 +22,7 @@
 
 ---
 
-## 0ad. 2026-11-29 23:3x — SUNDAY NIGHT: W3 CHANNEL 3 IS MINE AND NOT REVERSED; AAIA FHLB COLLATERAL READ
+## 0ad. 2026-11-29 23:14 — SUNDAY NIGHT: W3 CHANNEL 3 IS MINE AND NOT REVERSED; AAIA FHLB COLLATERAL READ
 
 **Record:** `research/SUNDAY_NIGHT_W3_CH3_FHLB_COLLATERAL_2026-11-29.md`. Inbox 0+3 → 0+0. No score, band, gate or threshold moved; no TERRY packet (record §8).
 

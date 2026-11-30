@@ -1,6 +1,6 @@
 # SHADE SCRATCH — restart handoff
 
-## Wake — 2026-11-29 23:01 to 23:4x (PROME prome-54 Sunday-night wave, Will 11/29 22:37 ET; Claude Code, Opus 5.5; the brief is the closeout ask)
+## Wake — 2026-11-29 23:01 to 23:15 (PROME prome-54 Sunday-night wave, Will 11/29 22:37 ET; Claude Code, Opus 5.5; the brief is the closeout ask)
 
 **WHAT I DID** (record `research/SUNDAY_NIGHT_W3_CH3_FHLB_COLLATERAL_2026-11-29.md`):
 - **Corrected my own 01:30 line:** W3 channel 3 (Athene encumbrance mix, BROCK P2 §2c "SHADE owns") IS mine. Read it on the Q3 10-Q: **NOT REVERSED** (FABN −$1.3B; secured 176% of the +$1.7B net growth). W3 = NOT WITHDRAWN by arithmetic; BROCK writes it 11/30. Packet to BROCK.

@@ -1,4 +1,4 @@
-# SHADE — Sunday-night drain, 2026-11-29 (23:01 to 23:3x ET)
+# SHADE — Sunday-night drain, 2026-11-29 (23:01 to 23:15 ET; stamps from `date`)
 
 **Session:** PROME prome-54 Sunday-night wave, on Will's word 22:37 ET ("I would like to look for any agents that have unread inbox or incomplete tasks and spawn them tonight"). Claude Code, Opus 5.5 (claude-opus-5-5). Brief `PROME/reports/2026-11-29_sunday-night-drain/BRIEF.md` plus PROME's launch message. Research only, $0. No score, band, gate, threshold or trade moved.
 
@@ -34,7 +34,7 @@ Figures from `research/L185_Q3_INSURER_READ_2026-11-06.md` §4 (Athene Holding Q
 
 ## 3. AAIA Q3 FHLB collateral (STATUS §10 3f, dated 12/04): DONE tonight
 
-**Source:** Athene Annuity and Life Company (AAIA, Iowa) Q3 2026 quarterly statement, issuer site (`ir.athene.com/financial-information/statutory-filings`, "3Q_2026_AAIA_Statement_-_FINAL.pdf"), re-fetched 2026-11-29 23:1x ET, 79,214,545 B, sha256 prefix `7e6abafb611fcf85` = the 11/20 file. Notes pages 9–29 use a shifted font encoding (each glyph code −27); decoded by +27, read at PDF p. 22–24, Note 11B. PRIMARY.
+**Source:** Athene Annuity and Life Company (AAIA, Iowa) Q3 2026 quarterly statement, issuer site (`ir.athene.com/financial-information/statutory-filings`, "3Q_2026_AAIA_Statement_-_FINAL.pdf"), re-fetched 2026-11-29 ~23:06 ET, 79,214,545 B, sha256 prefix `7e6abafb611fcf85` = the 11/20 file. Notes pages 9–29 use a shifted font encoding (each glyph code −27); decoded by +27, read at PDF p. 22–24, Note 11B. PRIMARY.
 
 | Note 11B item | 12/31/25 | 9/30/26 |
 |---|---:|---:|
