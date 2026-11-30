@@ -8,7 +8,16 @@
 **Maintain first-class tracking on MAJOR RIVER water shortages — especially where they affect SHIPPING / TRADE.** Will confirmed C6 water stays inside AEOLUS (no standalone agent for now) AND named the river→navigation→freight nexus as a priority. Coverage split: **C5 = river NAVIGATION→freight** (Rhine, Mississippi/Ohio; the "affects shipping/trade" leg; current score in STATUS); **C6 = water ALLOCATION** (Colorado reservoirs/shortage-tiers/hydropower). Keep a standing scan on the major navigable trade rivers: **Rhine, Mississippi/Ohio, Yangtze, Danube, Paraná** + Panama chokepoint. An empty river read is a gap to close (the #1 guard applies to this watch).
 *(August trade lines resolved 8/12 → `archive/SCRATCH_ARCHIVE_2026-11-23_august-trade-lines.md`. No live trade instruction stands here; TRADE.md row 1 = not armed.)*
 
-## 🔴 NEXT SESSION — START HERE (2026-11-29 ~13:45 ET close, PROME fix-now session on Will's word 13:29 ET, Claude Code Opus 5.5)
+## 🔴 NEXT SESSION — START HERE (2026-11-29 22:55 ET close, PROME Sunday-night drain on Will's word 22:37 ET, Claude Code Opus 5.5)
+
+1. **St. Johns (#24), no change of state:** Sanford 9.12 / DeLand 6.43 / Astor 4.30 [21:30 ET 11/29] (KB-350). Crests: Sanford 9.2 ~01:00 ET 11/30, DeLand 6.6 ~01:00 ET 12/01. Tripwires: Sanford 9.5 ft (0.38 away, not forecast); Astor 4.5 ft homes line (0.20 away, forecast 4.4, max 4.47 11/27). DR-4956 NOT amended; Volusia + Seminole in DR-4957 PA-B only; Lake none (one figure with CORAL, packet 7fc8d59dee).
+2. **12/02 is the next due date:** C6 Orange if the Lower Basin agreement is unsigned (band rule, mechanical); AEO-01 grade on final ACE (season ends 11/30) + hurricane worker proposals #13.
+3. **California storm Mon night 11/30 to Tue 12/01:** watches only at 22:51 ET (KB-351). Re-read the CA alerts command; a Flash Flood Emergency, a debris flow reaching structures, or a record river level ⇒ SHADE + TERRY packets same session.
+4. **AEO-14 (12/10):** AO longest run ≤−1.0 = 4 days (11/10–13); 11/27 +0.995; not graded until the 12/10 vintage (KB-352). Use the ftp.cpc path; the www CWlink path 404s.
+5. **Carried:** water/SOURCES.md 70%-target rotation (25,140 B; one stale line moved tonight, KB-352); Mississippi re-judge after 12/07.
+Domains spawned this session: none (reads done directly; logs written in water/ and regime/).
+
+## (prior) NEXT SESSION — START HERE (2026-11-29 ~13:45 ET close, PROME fix-now session on Will's word 13:29 ET, Claude Code Opus 5.5)
 
 1. **St. Johns (#24):** Sanford 9.1 / DeLand 6.41 OBSERVED above record since 11/28 (KB-344); forecast Sanford 9.2, DeLand 6.6 to 12/04. Tripwire: Sanford 9.5 ft (Sanford Landing Apartments). Read NWPS SNFF1/DLAF1/ASTF1 + the FL alerts command first. CORAL packet 11/29; CORAL wakes 11/30.
 2. **12/02:** AEO-01 grade (season ends 11/30) + hurricane worker proposals #13 in the same pass; C6 Orange if unsigned.

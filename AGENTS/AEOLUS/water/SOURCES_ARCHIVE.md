@@ -485,3 +485,10 @@ Verified across **thirty-three** advisories: **the fixed-schema statistics table
 | **May-2025** (A-18-2025) | Total **973** | classes sum to **974** | off by 1 transit |
 
 🔴 **I was carrying 98.31% for Sep-2025 — that is MY recomputation, not ACP's printed figure**, and it reached a packet and this file before the worker caught it. **The 354/348 pair is exactly right; the percentage was derived rather than read.** ⚠️ **Store the two LEVELS (`available`, `used`), not the ratio** — utilisation is derivable from levels and the reverse is not, and recomputing silently replaces the publisher's number with your own.
+
+
+### 2026-11-29 — superseded line moved from HOT § 5 (Rhine characteristic values)
+
+Moved verbatim by AEOLUS 2026-11-29 (Sunday-night drain session, KB-AEO-352): it contradicted the line directly above it in HOT ("LONG SERIES FROM 2000: route RESOLVED 2026-10-31 (KB-230)"), leaving two live instructions.
+
+🔴 REST caps at ~31 days. A raw-data route back to 2000 exists, unresolved (paths in archive) — retry; never re-close from REST alone (L-35).

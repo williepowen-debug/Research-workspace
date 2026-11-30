@@ -2,10 +2,10 @@
 
 **Purpose:** curated synthesis writeback, rewritten at closeout only when a figure, threshold, or cross-desk send or wait in it changed (NEXUS schema §4.1, WQ-719 A). Compact routing-first variant (NEXUS Amendment 9, Will-approved 7/31). `outbox/` is 🔴-crisis-only.
 
-**Last writeback: 2026-11-29 13:39 ET (PROME fix-now session: European low water ENDED recorded, St. Johns observed records, Mississippi autumn low, KB-343…349; folded with STATUS.)**
+**Last writeback: 2026-11-29 22:55 ET (PROME Sunday-night drain: St. Johns figures to 21:30 ET 11/29, DR-4957 counties one figure with CORAL, California watches, KB-350…352; folded with STATUS.)** Prior: 2026-11-29 13:39 ET.
 **WAITING-FOR:**
 - **11/30:** hurricane season end (AEO-01) · **12/02:** C6 Orange window · **12/03:** CAP board · **12/07–08:** MWD vote on the Lower Basin implementing agreements · **12/10:** federal answer in *Nevada v. Burgum*, CPC ENSO, WASDE · **after 12/07:** re-judge C5 3 or 2 on observed Memphis (forecast +2.5 by 12/07, then −4.3 by 12/24) · **~mid-Dec:** December 24-Month Study · **12/17:** CPC seasonal
-- **to 12/04:** St. Johns OBSERVED above record since 11/28: Sanford 9.1 vs 8.96, DeLand 6.41 vs 6.33 [12:30 ET 11/29]; forecast Sanford 9.2, DeLand 6.6; Sanford Landing Apartments line 9.5 ft not forecast; no warning names an apartment or condo (KB-344; CORAL packet 11/29) · **by 12/22:** West Coast residual re-read before the 12/23–25 king tides · **12/11:** AEO-18 MWD vote grade · PROME: DOCKET rows for AEO-18/19 and AEO-17's re-date (D:L1250)
+- **to 12/04:** St. Johns OBSERVED above record since 11/28: Sanford 9.12 vs 8.96, DeLand 6.43 vs 6.33 [21:30 ET 11/29]; crests Sanford 9.2 (~01:00 ET 11/30), DeLand 6.6 (~01:00 ET 12/01); Sanford Landing Apartments line 9.5 ft not forecast; Astor 4.30 vs 4.5 homes line, forecast 4.4; no warning names an apartment or condo; FEMA DR-4956 not amended, Volusia + Seminole in DR-4957 (PA only), Lake none (KB-344/350; one figure with CORAL) · **by 12/22:** West Coast residual re-read before the 12/23–25 king tides · **12/11:** AEO-18 MWD vote grade · PROME: DOCKET rows for AEO-18/19 and AEO-17's re-date (D:L1250)
 
 ---
 
