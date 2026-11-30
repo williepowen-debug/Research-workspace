@@ -1,6 +1,6 @@
 # MIDAS — STATUS
 
-**As of 2026-11-30 00:40 ET, on the Friday 11/27 closes (a half-day session; no completed session since).** The one action list is `OPEN_ITEMS.md` § Open now. Session history: `analysis/STATUS_ARCHIVE_2026-11.md` (and `_2026-10.md`). Mechanisms: `THESIS.md`.
+**As of 2026-11-30 00:34 ET, on the Friday 11/27 closes (a half-day session; no completed session since).** The one action list is `OPEN_ITEMS.md` § Open now. Session history: `analysis/STATUS_ARCHIVE_2026-11.md` (and `_2026-10.md`). Mechanisms: `THESIS.md`.
 
 ## Current state
 
