@@ -27,7 +27,10 @@ B = the last commit touching the brief:
   STALE-AT-COMMIT  the pin was ALREADY older than STATUS HEAD when the brief itself was committed (the
                    brief was written wrong; amendment 11's first sentence, unchanged by WQ-719 A; NEXUS
                    schema-owner answer edcd280634)  ⇒ rc 1. A brief committed in the same commit as a
-                   STATUS change satisfies A11 at its commit by construction and is never this class
+                   STATUS change satisfies A11 at its commit by construction and is never this class. The
+                   commit judged is the desk's own last CONTENT commit of the brief: a mode-only commit or one
+                   whose subject names another desk first is skipped (rows 12/13, NEXUS 376a66c550); if no
+                   commit is attributable to the owner, the plain last commit is judged (fail closed)
   PIN-UNRESOLVED   the pin is not a commit that touched STATUS (typo, other file, rebased away)  ⇒ rc 1
   UNPINNED         no hash in the header (prose pointer or no line): A11 cannot be checked; the line
                    reports the A10 fallback (is B at or after S?) — ADVISORY, never rc 1
@@ -72,6 +75,28 @@ def find_pin(brief_text):
     return None
 
 
+def owned_content_commit(root, desk, rel_b):
+    """Rows 12 and 13 (pin-check read #2, 2026-11-18; NEXUS amendment 11 added sentence, 376a66c550):
+    "a commit that changes no line of the brief, or that another owner makes, is not the desk committing its
+    brief". Returns the newest commit that CHANGED the brief's content (blob differs from its parent's) AND
+    whose subject names the owning desk first (optional "[tag] " before it), or None. The owner test is the
+    subject prefix: measured 2026-11-29 on 1,917 brief commits since 9/01, 1,915 carry the owner's prefix
+    (2 are PROME re-points); a None falls back to the plain last commit, so an unattributable history is
+    graded as before (fail closed), never waved through."""
+    owner_re = re.compile(rf"^(?:\[[^\]]*\]\s*)?{re.escape(desk)}\b")
+    for line in git(root, "log", "--format=%H%x09%s", "--", rel_b).splitlines():
+        c, _, subj = line.partition("\t")
+        if not owner_re.match(subj):
+            continue
+        try:
+            prev = git(root, "rev-parse", f"{c}^:{rel_b}")
+        except RuntimeError:
+            return c   # root commit or file added here: content changed by definition
+        if git(root, "rev-parse", f"{c}:{rel_b}") != prev:
+            return c
+    return None
+
+
 def check_desk(root, desk):
     rel_s, rel_b = f"AGENTS/{desk}/STATUS.md", f"AGENTS/{desk}/NEXUS_BRIEF.md"
     if not (root / "AGENTS" / desk).is_dir():
@@ -99,10 +124,16 @@ def check_desk(root, desk):
             # #17 split: was the pin already behind when the BRIEF was committed? STATUS HEAD as of the
             # brief's commit = the last STATUS commit reachable from b. A brief commit that itself touched
             # STATUS is a same-commit fold (A11 satisfied at its commit), so it is never graded here.
-            s_at_b = git(root, "log", "-1", "--format=%H", b, "--", rel_s)
-            if s_at_b and s_at_b != b and not s_at_b.startswith(pin):
-                full = hit[0]
-                is_anc = subprocess.run(["git", "-C", str(root), "merge-base", "--is-ancestor", full, s_at_b]).returncode == 0
+            # Rows 12/13: judge the desk's own last content commit of the brief, not a mode-only change or
+            # another owner's sweep (NEXUS amendment 11, 376a66c550); none attributable → the plain last commit.
+            # The pin judged is the one the OWNER wrote at that commit (a later foreign edit may have moved it).
+            bo = owned_content_commit(root, desk, rel_b) or b
+            pin_bo = pin if bo == b else find_pin(git(root, "show", f"{bo}:{rel_b}"))
+            s_at_b = git(root, "log", "-1", "--format=%H", bo, "--", rel_s)
+            if pin_bo and s_at_b and s_at_b != bo and not s_at_b.startswith(pin_bo):
+                b, pin = bo, pin_bo
+                full = next((c for c in status_commits if c.startswith(pin)), None)
+                is_anc = bool(full) and subprocess.run(["git", "-C", str(root), "merge-base", "--is-ancestor", full, s_at_b]).returncode == 0
                 if is_anc:   # count by ancestry, never by position in a date-ordered log (independent read #2, row 6)
                     n_at = git(root, "rev-list", "--count", f"{full}..{s_at_b}", "--", rel_s)
                     rel = f"is {n_at} STATUS commit(s) older"
@@ -206,8 +237,32 @@ def selftest():
         (p / "STATUS.md").write_text("h2"); (p / "NEXUS_BRIEF.md").write_text(f"STATUS commit: {h1[:9]}\n")
         sh(td, "add", "AGENTS/H"); sh(td, "commit", "-q", "-m", "H status 2 + brief, same commit")
         commit(td, "AGENTS/H/STATUS.md", "h3", "H status 3")
+        # I (row 13): owner brief pinned right, STATUS moves, another desk's sweep edits a header line → STALE-PIN
+        i1 = commit(td, "AGENTS/I/STATUS.md", "i1", "I status 1")
+        commit(td, "AGENTS/I/NEXUS_BRIEF.md", f"STATUS commit: {i1[:9]}\n", "I brief")
+        commit(td, "AGENTS/I/STATUS.md", "i2", "I status 2")
+        commit(td, "AGENTS/I/NEXUS_BRIEF.md", f"STATUS commit: {i1[:9]}\nswept header\n", "OTHER: sweep a header line")
+        # J (row 12): owner brief pinned right, STATUS moves, owner commits a mode-only change → STALE-PIN
+        j1 = commit(td, "AGENTS/J/STATUS.md", "j1", "J status 1")
+        commit(td, "AGENTS/J/NEXUS_BRIEF.md", f"STATUS commit: {j1[:9]}\n", "J brief")
+        commit(td, "AGENTS/J/STATUS.md", "j2", "J status 2")
+        sh(td, "update-index", "--chmod=+x", "AGENTS/J/NEXUS_BRIEF.md"); sh(td, "commit", "-q", "-m", "J mode only")
+        # K (guard): the owner's own brief commit was already behind; a later foreign sweep must not hide it
+        k1 = commit(td, "AGENTS/K/STATUS.md", "k1", "K status 1")
+        commit(td, "AGENTS/K/STATUS.md", "k2", "K status 2")
+        commit(td, "AGENTS/K/NEXUS_BRIEF.md", f"STATUS commit: {k1[:9]}\n", "K brief, pin already behind")
+        commit(td, "AGENTS/K/NEXUS_BRIEF.md", f"STATUS commit: {k1[:9]}\nswept\n", "OTHER: sweep")
+        # L (guard): a "[tag] L:" subject is the owner; its lagging content commit still blocks
+        l1 = commit(td, "AGENTS/L/STATUS.md", "l1", "L status 1")
+        commit(td, "AGENTS/L/STATUS.md", "l2", "L status 2")
+        commit(td, "AGENTS/L/NEXUS_BRIEF.md", f"STATUS commit: {l1[:9]}\n", "[cleanup] L: brief, pin behind")
+        # M (fail closed): no commit attributable to the owner → graded on the plain last commit, as before
+        m1 = commit(td, "AGENTS/M/STATUS.md", "m1", "M status 1")
+        commit(td, "AGENTS/M/STATUS.md", "m2", "M status 2")
+        commit(td, "AGENTS/M/NEXUS_BRIEF.md", f"STATUS commit: {m1[:9]}\n", "OTHER: wrote M's brief")
         want = {"A": "OK-PINNED", "B": "OK-SAME-COMMIT", "C": "STALE-PIN", "D": "PIN-UNRESOLVED", "E": "UNPINNED",
-                "F": "UNPINNED", "G": "STALE-AT-COMMIT", "H": "STALE-PIN"}
+                "F": "UNPINNED", "G": "STALE-AT-COMMIT", "H": "STALE-PIN", "I": "STALE-PIN", "J": "STALE-PIN",
+                "K": "STALE-AT-COMMIT", "L": "STALE-AT-COMMIT", "M": "STALE-AT-COMMIT"}
         for d, w in want.items():
             got = check_desk(Path(td), d)[0]
             good = got == w; ok &= good; n += good
@@ -218,7 +273,9 @@ def selftest():
                  (["C", "ZZ"], 2, "an advisory stale pin does not mask an unreadable desk"),
                  (["D", "ZZ"], 1, "an unresolved pin outranks an unreadable desk"),
                  (["G"], 1, "a pin already behind at the brief's own commit blocks (#17)"),
-                 (["C", "H"], 0, "later lag and a same-commit fold stay advisory (#17)")]
+                 (["C", "H"], 0, "later lag and a same-commit fold stay advisory (#17)"),
+                 (["I", "J"], 0, "a foreign sweep or a mode-only commit is not the desk committing its brief (rows 12, 13)"),
+                 (["K"], 1, "a foreign sweep does not hide the owner's own stale-at-commit brief")]
         for desks, want_rc, label in cases:
             buf = io.StringIO()
             with contextlib.redirect_stdout(buf):
@@ -250,7 +307,7 @@ def selftest():
             got = run(Path(td2), [])
         good = got == 2 and "0 briefs found" in buf.getvalue(); ok &= good; n += good
         print(f"  {'PASS' if good else 'FAIL'}  empty population -> rc {got} (want 2)")
-    total = 21
+    total = 28
     print(f"BRIEF-PIN SELFTEST {'0 PASS' if ok and n == total else '1 FAIL'}: {n}/{total}")
     return 0 if ok and n == total else 1
 

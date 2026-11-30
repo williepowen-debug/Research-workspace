@@ -1,6 +1,7 @@
 """WQ-655 behavioral neighbours, with real temporary Git history."""
 import datetime as dt
 import importlib.util
+import os
 from pathlib import Path
 import subprocess
 import tempfile
@@ -40,7 +41,11 @@ class FleetView(unittest.TestCase):
 
     def commit(self, subject):
         self.run_git('add', '.')  # isolated fixture repo only
-        self.run_git('commit', '-qm', subject)
+        # Stamp fixture commits at NOW: the same-day rename scan compares commit dates with
+        # collect()'s today, so a wall-clock stamp made this test pass only on 2026-11-09.
+        stamp = NOW.isoformat()
+        subprocess.check_output(['git', '-C', str(self.root), 'commit', '-qm', subject], stderr=subprocess.STDOUT,
+                                env={**os.environ, 'GIT_AUTHOR_DATE': stamp, 'GIT_COMMITTER_DATE': stamp})
 
     def collect(self, inv=None):
         return fv.collect(self.root, NOW, inv or (lambda: {'coverage': 'fixture only', 'observed_at': NOW.isoformat(), 'processes': [], 'error': 'unavailable'}))

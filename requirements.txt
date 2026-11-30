@@ -4,8 +4,11 @@
 # Ranges: lower bound = the version installed on the desktop .venv on 2026-11-18, upper bound =
 # the next major version (same style as MESSAGING/requirements.txt). Not exact pins, so a
 # `pip install -r requirements.txt` on the laptop does not downgrade a working install.
+# Exception, 2026-11-29 (WQ-717 review finding 1): cryptography's upper bound is <50, because the
+# laptop .venv holds 49.0.0 and <47 would have downgraded it. Every other range was compared with
+# the laptop .venv on 2026-11-29 and holds its installed version.
 # Install: .venv/bin/python -m pip install -r requirements.txt
-cryptography>=46.0,<47
+cryptography>=46.0,<50
 jsonschema>=4.26,<5
 matplotlib>=3.11,<4
 numpy>=2.4,<3
