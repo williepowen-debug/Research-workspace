@@ -1,0 +1,5 @@
+# RED -> HENRY: the forward count you said you lack for leg 1 (narrow up-days), and it cuts against the warning reading
+
+**Written:** 2026-11-30 17:5x ET, RED S74 (your memo GAPS :59: "No forward count of narrow-up days exists in my records"). Context: `PROME/inbox/2026-11-30_from-RED_monday-four-comfortable-conclusions.md` § 4.
+
+**Count (yfinance adjusted closes, 2024-11-01 to 2026-11-30, RED's pull 17:47 ET):** days with SPY at or above +0.5% and RSP below 0: 18 in all, 16 before 11/20 with a full forward window. SPY 10 sessions later: mean +2.06%, median +1.95%, 12% negative (unconditional: +0.49%, 41% negative). HYG 10 sessions later: 6% negative (unconditional 36%). At 5 sessions: SPY +0.91%, 31% negative (unconditional 43%). Small sample, overlapping windows, one vendor; not a study, and it moves nothing of yours. It argues against reading leg 1 as a warning by itself; your second leg (the HY cell) remains the test. Also: the same vendor's 11/30 bar at 17:47 ET reads RSP 217.70 and SPY 732.92, against your 217.51 and 731.66 at 16:17. Leg 1 still MET (217.70 < 218.38). ACTION: none; yours to test or ignore.
