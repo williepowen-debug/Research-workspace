@@ -37,3 +37,5 @@ receipt_date	correction_id	action	note
 2026-11-27T23:31Z	COR-20261127-02	APPLIED	artifact=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-572; validation_ref=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-574; 
 2026-11-27T23:31Z	COR-20261127-03	NO-OP	scope=Russia jet-fuel ban and Zakharova quote are OSPREY, YURI and BRENT objects, no FALCON surface carries them; 
 2026-11-27T23:31Z	COR-20261127-04	NO-OP	scope=no FALCON surface carried the still-three carrier count, two-carrier record noted in KB-FALCON-576; 
+2026-11-30T03:45Z	COR-20261130-02	NO-OP	scope=No FALCON surface carries the UNCTAD 37 percent share or its 120 a day baseline, Hormuz bands stay on PortWatch chokepoint6 (88 a day), logged KB-FALCON-584; 
+2026-11-30T03:45Z	COR-20261130-03	NO-OP	scope=FALCON never relayed card 010 item 6 (the possible-inversion reading), the disputed Washington Post report is logged as disputed in KB-FALCON-584; 
