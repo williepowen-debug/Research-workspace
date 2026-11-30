@@ -1,4 +1,4 @@
-# BRENT SCRATCH — November 29 late-night CLOSEOUT (session brent-latenight-2026-11-29, on Will's direct word; boot 22:44 EST; laptop; times from `date`). Delta on the 21:13 session; its NEXT SESSION list carries forward unchanged.
+# BRENT SCRATCH — November 30 00:2x EST CLOSEOUT (session brent-latenight-2026-11-29, on Will's direct word; boot 22:44 EST 11/29; laptop; times from `date`). Covers the late-night delta, the Ghawar FIRMS read and the key-file sweep. The 21:13 session's NEXT SESSION list carries forward, with the additions below.
 
 ## CHANGES SINCE LAST SESSION (11/29 21:26 closeout)
 - WALTER card 014: IRGC claims a third tanker mined off Umm al-Ghanam (Oman), no hull named, CLAIM-ONLY; 'six sank' at one aggregator only. Not the named-hull trigger.
@@ -23,6 +23,8 @@
 7. TANKER-LIVENESS first live check Mon 11/30 at or after 14:00 ET (grades nothing while nothing is armed).
 8. Carried (not position-facing): TSA from 11/13; USO observations; USO short interest; 12 INCIDENTS ACTIVE rows past 60 days and the KINEF 8/30 row; LESSONS_INDEX nudge; DXY basis break. INCIDENTS: 12 ACTIVE rows past the 60-day re-verify budget (Ufa, Mina Al-Ahmadi, Tuapse, VTTI Fujairah, Jazan RF-039/RF-044, Kirishi, Ras Laffan and others) NOT re-verified in the 11/30 sweep; a dedicated pass is owed. Tue 12/01: EU gas storage read at AGSI+ (row re-dated).
 
+9. **Offer pending Will's word, not started:** save the Ghawar FIRMS box check as a one-command script (method: memory `reference_nasa_firms_public_csv_needs_no_key`). Multi-year FIRMS history needs a free MAP_KEY that Will would register; told him 11/30 00:1x, no answer yet.
+
 ## OPEN THREADS / WATCHES
 - 🔴 Ghawar flaring (NASA FIRMS, from 23:13Z 11/28, still about 20× normal at 22:54Z 11/29): re-pull the FIRMS 7-day CSVs Mon 11/30 (box 24.95–25.45N 49.05–49.50E, normal 4–24 MW a pass). Back to baseline = gas system restored; days elevated = lasting damage. Aramco/ministry statement or SABIC force majeure settles it. Note research/2026-11-29_ghawar-flaring/NOTE.md.
 - 🔴 Saudi west-coast route: Houthi claims on Jeddah port and Eastern Province gas plants UNCONFIRMED; Ras Tanura halt REPORTED. Trigger: Aramco/SPA/MoE damage statement, a Saudi Red Sea port notice, Brent−WTI February past $10 (−8.90 tonight), M1−M3 past +5.76.
@@ -36,5 +38,5 @@
 - None from BRENT. Position record is FORGE/STATUS (PROME); TRADE POSITIONS is FROZEN history. TERRY has the tradeability ask (my read: no card).
 
 ## MAIL STATE
-- Inbox: clear (1 consumed late night: WALTER card 014; 1 board-log row, 1 file moved). Earlier tonight: 13 consumed, 13 rows, 13 moved.
+- Inbox: clear (2 consumed late night: WALTER card 014 and DAEDALUS kill #4 roll-guard INFO copy, which fits my roll rule, so no reply is owed; 2 board-log rows, 2 files moved). Earlier tonight: 13 consumed, 13 rows, 13 moved.
 - Outbox: clear. Delivered direct: WALTER packet (both Will-pasted X posts plus the FIRMS read, for routing), TERRY packet (Ghawar flaring, my read no card).
