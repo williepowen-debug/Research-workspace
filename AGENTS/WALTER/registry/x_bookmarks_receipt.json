@@ -1,10 +1,10 @@
 {
   "kind": "marked",
-  "checked_at": "2026-11-30T02:09:38Z",
+  "checked_at": "2026-11-30T03:29:05Z",
   "items": 1,
   "scan": {
-    "checked_at": "2026-11-30T02:08:36Z",
-    "head_checked_at": "2026-11-30T02:08:35Z",
+    "checked_at": "2026-11-30T03:28:34Z",
+    "head_checked_at": "2026-11-30T03:28:34Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 2
@@ -18,8 +18,8 @@
   },
   "follow_ups": [
     {
-      "id": "2127209786483572799",
-      "ref": "BOARD/SIG-W-20261130-005-Brookdale-Corporate-Center-I-and-II-Brooklyn-Center-MN-lender-owned-office-auction-Nov-30-to-Dec-2-starting-bid-750K-vs-14.3M-2017-sale-earlier-Nov-16-18-listing-at-1.25M.md"
+      "id": "2127216627917746326",
+      "ref": "BOARD/SIG-W-20261130-013-CRED-iQ-295-securitized-apartment-loans-reappraised-Jan-Oct-2026-value-9.7B-to-6.5B-minus-33pct-57pct-underwater-Freddie-Mac-211-loans-minus-33pct-62pct-underwater-reappraised-sample-is-distress-selected.md"
     }
   ],
   "requests": []
