@@ -1,6 +1,6 @@
 # CREED SCRATCH.md — Ephemeral Session State
 
-**Rewritten:** 2026-11-30 (Mon) 01:01 ET (from `date`), checkpoint of the 11/30 catch-up (Will launched CREED 00:26 ET; "Can you work through these now?" 00:44 ET). **Record: `catchups/2026-11-30.md`.** In one line: 🔴 `CREED-T-04` FIRED (CMBS re-default rising, Trepp, KB-144), S4 proposed 2 → 4 to Will, score NOT moved · NREF/ACRE 10-Qs read, T-08b holds · cases 189-200 · flood screen CORRECTED to two declarations (KB-147) · STATUS/THESIS rotated · committed locally, NOT pushed.
+**Rewritten:** 2026-11-30 (Mon) 01:04 ET (from `date`), at CLOSEOUT of the 11/30 catch-up (Will launched CREED 00:26 ET; closeout on his word 01:03 ET, verbatim "yes raise score approved and then close out"). **Record: `catchups/2026-11-30.md`.** In one line: 🔴 `CREED-T-04` FIRED (CMBS re-default rising, KB-144) and **S4 2 → 4 Will-ruled, 30/45** · NREF/ACRE 10-Qs read, T-08b holds · cases 189-200 · flood screen CORRECTED to two declarations (KB-147) · STATUS/THESIS rotated · pushed via safe-push (see the catch-up CHECKS line).
 *PRIOR (11/29 14:18): fix-now, `catchups/2026-11-29.md`.*
 **Purpose:** the *handoff* surface. Overwritten every session. **Durable analysis → STATUS / catchups / KB / research; structural → `MAINTENANCE.md`; nothing here is canonical.**
 
@@ -12,7 +12,7 @@
 Pins are ROW-scoped: `PRED-CREED-001/004/007`. **Raw-line sha256: 001 `498ffeea84` · 004 `50e84d2b8f` · 007 `19e4d1a003`** (PREDICTIONS.tsv not touched 11/30). Graded on this ledger; Kernel records stay OPEN. Gate C inactive. ⇒ **Never edit a pinned row without Will's ruling.**
 
 ## 🔴 NEXT MOVES
-0. **⚖️ Will's S4 ruling (2 → 4, option B 3)** on the `T-04` fire: PROME registers the WQ row (`PROME/inbox/2026-11-30_from-CREED_T-04-fire-and-catch-up.md`). On a ruling: THESIS S4 row + composite line, STATUS, FIRED_LOG verdict cell, CHANGELOG, COVERAGE lane 5 (all name the proposal).
+0. ✅ **S4 2 → 4 RULED by Will 01:03 ET** and encoded on every surface; PROME packeted to register the WQ row (`PROME/inbox/2026-11-30_from-CREED_will-ruling-S4.md`).
 1. **Trepp November DQ ~12/1–12/3** grades `PRED-014` (> 12.40 / < 12.28 / NO-VERDICT between); needs Will's launch word (DOCKET L1314). HOMER: Cove reverting ≈ −28bp MF, Blackjack entering ≈ +69bp. **November SS ~mid-Dec**: `PRED-002`, `T-01b`. Try the public hubfs PDF first. No PREREG for November.
 2. **Dated:** Project Prime $745.7M matures 12/6 (CASE-186) · Brookdale auction closes 12/2 (CASE-189) · Plaza Continental status report 12/1, hearings 12/7 (L517 12/08) · Optimum grace ~12/16 (L825) · Illinois Center sale result at the December 10-Ds ~12/22-12/28 (CASE-153; sheriff list no longer shows it) · 101 Hudson SS transfer date and Huntington Center status at the November 10-Ds (CASE-193, -199) · FDIC Q4 QBP ~late Feb 2027 (`T-03`).
 3. **Trepp's modification series is a T-04 instrument now:** re-read when Trepp updates it; the 2025 modification cohort's one-year re-default rate is the test (KB-144). No vector holds it; propose one only if a second print arrives.
@@ -20,11 +20,11 @@ Pins are ROW-scoped: `PRED-CREED-001/004/007`. **Raw-line sha256: 001 `498ffeea8
 5. **Read cap:** STATUS 67%, THESIS 69% after the 11/30 rotation; VX.tsv 71%.
 
 ## ⚖️ AWAITING WILL
-**S4 score 2 → 4** (T-04 fired). KB-103 wrong-tape ABS-EE outside notice is Will's call; PROME holds it. ⚠️ `VX-10.04`'s red word "cohort-wide" has no number; held ORANGE.
+Nothing of CREED's waits on Will (S4 ruled 11/30). KB-103 wrong-tape ABS-EE outside notice is Will's call; PROME holds it. ⚠️ `VX-10.04`'s red word "cohort-wide" has no number; held ORANGE.
 **Wording (Will 9/30):** say *"broad CRE-to-bank transmission is not confirmed,"* never *"stress hasn't shown up at banks."* ⛔ **Kill on sight:** "CRE is recovering" read off S8a (`KB-115`), off October's office SS fall (`KB-119`), or off falling bank PDNA (`KB-134`). ⛔ Do not read the T-04 fire as bank transmission: the bank modification series fell (`VX-8.01`).
 
 ## 🟡 STATE AT HANDOFF
-- **Base case HOLDS; 🟠 ELEVATED; convergence 28/45 (30/45 if Will rules S4 = 4); broad CRE-to-bank transmission is not confirmed.**
+- **Base case HOLDS; 🟠 ELEVATED; convergence **30/45** (S4 2 → 4, Will-ruled 11/30); broad CRE-to-bank transmission is not confirmed.**
 - **Trigger board:** `T-01a` FIRED (effective 11/2) · `T-01b` 16.60 [Oct], not fired · `T-02` spent · `T-03` NOT FIRED (Q3; rule re-pointed 11/29) · 🆕 `T-04` FIRED 11/30 (effective 11/17) · `T-06b` fired, count 1 · `T-07` not fired · `T-08a` FIRED 9/24, +4.93 [11/27] · `T-08b` NOT FIRED (Q3 holds after the 10-Qs).
 - **Counts:** VX 34 · KB **147** · PRED 15 (3 open: 002, 008, 014) · registry 11 · **cases 200** · evals v2 4/4.
 
@@ -86,7 +86,7 @@ Pins are ROW-scoped: `PRED-CREED-001/004/007`. **Raw-line sha256: 001 `498ffeea8
 
 ## 📬 MAIL STATE (11/30; canonical record `board_log.tsv`)
 - **In:** WALTER SIG-W-20261130-005 (acted, CASE-189), -013 (noted); PROME flood-perimeter packet 00:58 ET (acted, KB-147). All logged at read time; WALTER's filed, PROME's filed at commit.
-- **Out:** TERRY (T-04 tradeability; flood correction), REGINALD (T-04 info), CORAL (flood correction), PROME (S4 decision + delivery). TERRY and CORAL not live at commit (file lane); PROME doorbelled.
+- **Out:** TERRY (T-04 tradeability; flood correction), REGINALD (T-04 info), CORAL (flood correction), PROME (delivery; S4 ruling relay). TERRY and CORAL not live at commit (file lane); PROME doorbelled.
 - **Blocked sites this session:** connectcre.com, therealdeal.com, crenews.com, chicagobusiness.com (403, not retried). WebFetch cannot reach trepp.com; curl with the WQ-735 client name can.
 
-## 🔵 OWED OUT — the S4 ruling relay if Will rules in CREED's window. Not pushed: push at the next closeout.
+## 🔵 OWED OUT — none beyond the committed packets. A launch is needed for the November Trepp print; CREED does not self-start.
