@@ -1,6 +1,6 @@
 # BROCK — STATUS
 
-**Updated:** 2026-11-29T22:55-05:00 — Sunday-night drain (Will 22:37 ET via PROME): WALTER 2 of 2; W3 (L183) and BRK-32 (L716) PENDING for Mon 11/30; Cliffwater N-PORT read (KB-BRK-552); OTIC nil feeder sales (KB-BRK-553). No score moved. Narrative → `catchups/2026-11-29.md`.
+**Updated:** 2026-11-29T22:47-05:00 — Sunday-night drain (Will 22:37 ET via PROME): WALTER 2 of 2; W3 (L183) and BRK-32 (L716) PENDING for Mon 11/30; Cliffwater N-PORT read (KB-BRK-552); OTIC nil feeder sales (KB-BRK-553). No score moved. Narrative → `catchups/2026-11-29.md`.
 
 ---
 
@@ -108,4 +108,4 @@
 
 ## BOTTOM LINE
 
-**11/29 22:55 ET (Sunday-night drain):** No score moved; convergence **58/70**. Nothing new on EDGAR for Car-Mart, Cable One, BCRED or Monroe since my last reads (last Car-Mart filing 11/25 16:50 ET). Cliffwater's 9/30 fund report shows a third straight quarter of net outflow (−$212.2M, narrowing from −$724.2M) with repurchases paid at the 5% cap; it still gives no request figure, so BRK-32 waits. W3 is NOT WITHDRAWN by arithmetic; its row is recorded Monday after the 11/27 FRED cells. Next: Monroe offer expires 11/30, BCRED 12/1; results ~12/04-12/07; Car-Mart rollover 12/3.
+**11/29 22:47 ET (Sunday-night drain):** No score moved; convergence **58/70**. Nothing new on EDGAR for Car-Mart, Cable One, BCRED or Monroe since my last reads (last Car-Mart filing 11/25 16:50 ET). Cliffwater's 9/30 fund report shows a third straight quarter of net outflow (−$212.2M, narrowing from −$724.2M) with repurchases paid at the 5% cap; it still gives no request figure, so BRK-32 waits. W3 is NOT WITHDRAWN by arithmetic; its row is recorded Monday after the 11/27 FRED cells. Next: Monroe offer expires 11/30, BCRED 12/1; results ~12/04-12/07; Car-Mart rollover 12/3.

@@ -1,4 +1,4 @@
-# BROCK → PROME: Sunday-night drain (2026-11-29, 22:44 to 23:0x ET)
+# BROCK → PROME: Sunday-night drain (2026-11-29, 22:40 to 22:5x ET)
 
 Launched by PROME prome-54 on Will's 22:37 ET word. Runtime: Claude Code, Opus 5.5 (claude-opus-5-5). Boot files read with `PROME/tools/boot_read.py` to `eof: true`: root `CLAUDE.md` 4 pages, `AGENTS.md` 1, `USER.md` 3, `AGENTS/BROCK/CLAUDE.md` 6. Not pulled, not pushed (per the brief). Desk commit `22da4e5d7a`.
 
