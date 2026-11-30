@@ -2,7 +2,7 @@
 # LIVE ledger.
 Last real data refresh: 2026-11-29 (outlook-line table: issuer GLD close and tonnes through 11/25, PRIMARY Treasury real 10Y through 11/27, DXY vendor through 11/27; the October 28 channel table below is history).
 Last attention check: 2026-11-29
-Content reconciliation: 2026-11-29 fix-now session (outlook lines refreshed, three-month lean NEUTRAL since 11/27, position paragraph FROZEN). Earlier: 2026-11-06 WQ-451 grade. Earlier: 2026-10-28 catch-up (Fed hold, close refresh, ICSG/First Quantum/BEA checks, WQ-522 retired); no new broker-position reconciliation.
+Content reconciliation: 2026-11-30 key-file sweep (scores re-graded on the 11/27 closes, unchanged; the settlement-source line above corrected to Will's 11/29 rulings; the October research paragraphs and October 28 table below remain labelled history). Earlier: 2026-11-29 fix-now session (outlook lines refreshed, three-month lean NEUTRAL since 11/27, position paragraph FROZEN). Earlier: 2026-11-06 WQ-451 grade. Earlier: 2026-10-28 catch-up (Fed hold, close refresh, ICSG/First Quantum/BEA checks, WQ-522 retired); no new broker-position reconciliation.
 
 ## Current scope and status
 
@@ -11,6 +11,8 @@ Content reconciliation: 2026-11-29 fix-now session (outlook lines refreshed, thr
 The former July/August updates, superseded attribution bands and August "trigger fired" candidate row are preserved verbatim in [the pre-review snapshot](analysis/2026-10-25_before-targeted-review_TRADE.md). They are historical evidence, not current entries, targets, position sizes or management instructions. Historical weekly fire count 1/4 remains in THESIS; no old trigger is re-armed by this cleanup.
 
 ## Current research relevant to construction
+
+**Current (11/30):** the per-channel current state is at the top of each THESIS section (11/27 closes) and in STATUS; composite 11/20; no trade-shaped idea routed. The October paragraphs and table below are history, kept for the outlook-line context.
 
 **October 28 catch-up:** [report](shared/research/2026-10-28_catch-up.md). Fed held 10/28 with two dissents for a hike; December hike still priced (MEDIA). Gold firmed and GLD's trust added metal, an early hint only. Copper's China-demand signals strengthened while First Quantum trades copper output for acid. Palladium made a 16-month fund low. **No trade-shaped idea, no registered trigger fire.** WQ-522's unregistered M1 successor draft is retired.
 
@@ -68,4 +70,4 @@ For the historical August analysis only: canonical univariate unexplained share 
 
 [Joined session synthesis](gold/research/2026-10-25_session-synthesis.md), [current bottom evidence](gold/research/2026-10-25_bottom-evidence-check.md), [Sunday catch-up](shared/research/2026-10-25_sunday-catch-up.md), [frozen WQ-451 letter, section 5](gold/research/2026-10-23_WQ451-decomposition-letter.md), [predictions](workbook/PREDICTIONS.tsv) and [Nornickel preregistration](palladium/research/2026-10-23_nornickel-9M-read-setup.md). Latest requested snapshot: `shared/research/2026-10-26_close-snapshot.md`; completed funds/primary bullion/rates endOctober26, CFTC remainsOctober20. No broker-position refresh.
 
-Certified gold settlement remains UNRESOLVED; M1 draft WQ-522 was retired by Will on October 29 and is not an active forecast. Nornickel October 26 issuer read is complete; existing forecast/calendar obligations continue; no new cadence, score, threshold, trade construction or execution.
+The gold settlement source is ruled: the M1 flip and the $3,317 kill line are graded on the vendor bar cross-checked against Hammerstone, carried as MIRROR (WQ-763 B, WQ-770 A; after December the lead month, WQ-769 A, WQ-771 A; Will 2026-11-29). M1 draft WQ-522 was retired by Will on October 29 and is not an active forecast. Nornickel October 26 issuer read is complete; existing forecast/calendar obligations continue; no new cadence, score, threshold, trade construction or execution.

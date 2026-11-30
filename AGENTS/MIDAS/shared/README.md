@@ -38,6 +38,8 @@ Examples: gold/silver ratios; platinum/palladium vehicle-demand and supply studi
 - [cot_metals_history_2010_2026.tsv](../sources/cot_metals_history_2010_2026.tsv) — silver,platinum,palladium.
 - [cot_metals_vintages_consumed.tsv](../sources/cot_metals_vintages_consumed.tsv) — silver,platinum,palladium.
 
+- [11/27-close re-grade, key-file sweep 2026-11-30](sources/2026-11-30_sweep_1127_bands/) — silver, PGM, GSR and copper bands and the weekly gold rail; no score moved (KB-305).
+
 ## Desk records and historical material
 
 - [Cross-desk synthesis](../NEXUS_BRIEF.md)
