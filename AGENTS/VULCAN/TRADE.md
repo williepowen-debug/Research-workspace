@@ -44,7 +44,7 @@ Graded 2026-11-29 by the 10/15 wording against the record to 11/27 [KB-490]. **0
 **Q3 print:** 8-K 11/10, 10-Q 11/12. CoreWeave's next earnings date is not on VULCAN's record.
 
 ## What would move this file next
-1. **12/03 (commitments 5 pm): CoreWeave Meta-backed loan clearing** (LAUNCHED 11/30, about $4.3B, S+325 at 98.50-99.00; CATALYSTS row): pulled or +150bp over launch talk fires S5's red letter (graded on margin and all-in yield); a clearing inside ~10% meets F1, a +150bp clearing near 9.2% included.
+1. **12/03 (commitments 5 pm): CoreWeave Meta-backed loan clearing** (LAUNCHED 11/30, about $4.3B, S+325 at 98.50-99.00; CATALYSTS row): pulled or +150bp over launch talk fires S5's red letter (graded on the all-in yield, 4-year convention, vs a 7.619% baseline: Will WQ-778 A 11/30 12:14 ET; margin recorded); a clearing inside ~10% meets F1, a +150bp clearing near 9.2% included.
 2. **12/04 (12/09 with a Form 12b-25): Nvidia's Q3 FY27 10-Q** — guarantee lines and receivables (STATUS ②).
 3. **2027-01-10:** BIS Affiliates Rule stay and MOFCOM package end (S4).
 4. **2027-01-15:** falsifier window ends (F1–F3).
