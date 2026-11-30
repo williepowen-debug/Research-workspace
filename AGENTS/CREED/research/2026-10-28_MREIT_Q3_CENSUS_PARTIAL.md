@@ -200,3 +200,17 @@ NREF: no write-off disclosed, no tagged line. STWD, ACRE: no tagged 2026 line fo
 | Non-accrual carrying value | 1,035.1 | $1,327.1M at 12/31; UPB $1,165.0M; allowance $117.0M; all loan types |
 
 **Leg 2 stays 2 of 10. `CREED-T-08b` NOT FIRED stands.** Book $6.44 confirmed, so `PRED-011` stays NO-VERDICT. The $28.72M charge-off in the supplement and the $32.43M table line are not reconciled; the table line includes sales. RC's book is not CRE only. `KB-CREED-113`.
+
+
+## Addendum 2026-11-30 — NREF, ACRE and ACR 10-Qs read (the items owed since 11/06)
+
+**Source, PRIMARY-READ by CREED 2026-11-30 at sec.gov:** NREF 10-Q acc 0001193125-26-455345 (filed 11/10) · ACRE 10-Q acc 0001628280-26-072306 (filed 11/09) · ACR 10-Q acc 0001193125-26-453824 (filed 11/09).
+
+| Name | Realized write-off, Q3 | Opening common book | Share | Note |
+|---|---|---|---|---|
+| NREF | $10.9M (previously reserved preferred investment, charged against the allowance) | ~$350.0M at 6/30/26, DERIVED from the equity statement | **3.1%** | Corrects "no write-off disclosed" above (that read covered the 8-K exhibits only). Ridgeview Place's $6.1M consolidation charge was 5/13, Q2 |
+| ACRE | $0 on loans (9M: $3.34M, Q2) | — | **0.0%** confirmed | Q3 realized gain on REO sale $7.08M |
+
+**Leg 2 after the 10-Qs: 2 of 10, unchanged** (KREF 26.4, GPMT 9.2; RC 4.8, NREF 3.1). The 11/06 `CREED-T-08b` NOT FIRED grade holds.
+
+**ACR (outside the cohort, KB-117):** covenant compliance stated at 9/30; the EBITDA-to-interest ratio is not disclosed. Morgan Stanley line $68.8M (2 assets) vs $417.4M (12) at 12/31/25; total term and warehouse financing $672.6M vs $1,343.9M. Cause of the drop not traced.
