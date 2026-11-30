@@ -47,18 +47,18 @@ It does **not** grade evidence, re-read primaries, or check other desks' surface
 
 | Date | Item | Owner | state |
 |---|---|---|---|
-| Fri 10/23 | YUR-004 weekly read | YURI | OPEN |
-| Sat 10/24 | YUR-F01 grade (0/3). DAEDALUS's 10/21 boot note says "interpretation acceptance still pending"; YURI answered (a) in its PROME packet. PROME→DAEDALUS relay is unconfirmed. | DAEDALUS | OPEN |
-| 10/29 | Aptar Q3 results (issuer schedule, 10/12 carry) | context | OPEN |
-| 10/30 · 10/31 | YUR-004 weekly read · final grade (backfills to 11/02) | YURI | OPEN |
-| Mon 11/02 | YUR-005 grade | YURI | OPEN |
-| Sun 11/15 | YUR-006 grade | YURI | OPEN |
+| Fri 10/23 | YUR-004 weekly read | YURI | **CLOSED: MISSED** (desk dark; not backdated, recorded in the YUR-004 outcome cell) |
+| Sat 10/24 | YUR-F01 grade (0/3). DAEDALUS's 10/21 boot note says "interpretation acceptance still pending"; YURI answered (a) in its PROME packet. PROME→DAEDALUS relay is unconfirmed. | DAEDALUS | **CLOSED**: YUR-F01 MISS 2026-10-28 (`AGENTS/DAEDALUS/runs/2026-10-28_YURF01_GRADE.md`); successor YUR-F02 graded HIT 2026-11-29 |
+| 10/29 | Aptar Q3 results (issuer schedule, 10/12 carry) | context | **CLOSED: NOT TAKEN UP** (context only, no row depended on it; single-name pricing is not YURI's) |
+| 10/30 · 10/31 | YUR-004 weekly read · final grade (backfills to 11/02) | YURI | **CLOSED**: 10/30 read MISSED (desk dark); final read 10/31, YUR-004 MISS 2026-11-02 |
+| Mon 11/02 | YUR-005 grade | YURI | **CLOSED**: HIT 2026-10-31 (№1436), Brier 0.16 |
+| Sun 11/15 | YUR-006 grade | YURI | **CLOSED**: HIT 2026-11-11 (№817, №832), Brier 0.09 |
 
 ## ⚪ Unknown / held by others
 
 | # | Item | state |
 |---|---|---|
-| 18 | 9/26 WATCH_FOR candidate phrases: no adoption visible (WALTER REGISTRY L47 watch column "—") | OPEN (WALTER/PROME) |
+| 18 | 9/26 WATCH_FOR candidate phrases: no adoption visible (WALTER REGISTRY L47 watch column "—") | **CLOSED for YURI** 2026-10-31: verdicts by name sent (`PROME/inbox/processed/2026-10-31_from-YURI_WATCH_FOR-R3-verdicts.md`: adopt 3, decline 5). Landing the adopted phrases is PROME's or WALTER's C7 act; REGISTRY L47 watch column still "—" at 2026-11-29 |
 | 19 | OSPREY consumption of 10/12 deliveries | **CLOSED**: verified at OSPREY STATUS L76 ("YURI 10/12") |
 | 20 | WALTER consumed both 10/21 SIG-YURI packets (BOARD -017, -021); filing the packet files is WALTER's job | CLOSED (consumption verified at BOARD) |
 | 21 | PROME read of the completion-pass and YUR-005/006 packets | **CLOSED**: prome-56 confirmed 22:0x ET; SCRATCH pointer + DAEDALUS relay verified at 9d3392758 (PROME local, pushes at its closeout) |
@@ -68,3 +68,5 @@ It does **not** grade evidence, re-read primaries, or check other desks' surface
 **Reconciliation 2026-10-21 22:2x ET (Will: "check your key files and workbook"):** STATUS, NEXUS_BRIEF and INTENT_LEDGER re-checked against every source read this session. Fixes: stale header and session stamps; №738 "parents unverified" and №750 "not compared" lines superseded; №1252 shorthand made precise; OSPREY consumption recorded; ЕГРЮЛ coverage extended; Kremlin extras (fertilizer offer, APEC trilateral, 16.10 security-zone line, 19.10 cabinet changes) recorded; Novak and cargo context recorded; order by-catches and the Tarkett press statement recorded; YUR-005 baseline and YUR-F01 relay cells updated. Still OPEN: 9, 10, 16, 18 + dated obligations. STATUS at 24,054 B, 73.9% of the 32,550 B cap: rotation is due at the next STATUS growth (threshold 24,412 B).
 
 **Session closeout 2026-10-21 22:54 EDT:** items 1–17 and 19–21 CLOSED (19 of 21); item 18 OPEN (WALTER/PROME); dated obligations carry to the next session.
+
+**CLOSED 2026-11-29 (reader-sweep packet `inbox/processed/2026-11-29_from-PROME_reader-sweep-unfinished-and-old-data.md` row 1):** every row now carries its outcome; this file is no longer the boot working list. STATUS's pointer is removed; the ledger and STATUS are the live surfaces.
