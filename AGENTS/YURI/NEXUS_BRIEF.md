@@ -1,9 +1,9 @@
 # YURI — NEXUS Brief
 
-**Status:** 🟡 **Score 3/5** (set 2026-11-20 by YURI, from 2; held 11/27 and 11/29; reading for 3 = announced, not yet fired: a named official's on-record threat with no executed act named as the response; 4 = such an act named, or a new coercive instrument against a NATO member; back to 2 if the bridge vow lapses unnamed at 03.12 with no new threat for 14 days, or a moratorium is agreed). **11/29 (record `research/2026-11-29_sunday-night-YUR-008-read-and-drain.md`):** YUR-008 perimeter complete through 28.11 and NO on the letter (81305 is history, not a restated demand); grade at the 30.11 re-read, expected MISS. **YUR-F02 HIT** (DAEDALUS 11/29, 4 of 3): the desk premise stands. No presidential act after №883 (26.11); YUR-C01 falsifier date passed unfired. **11/27 (record `research/2026-11-27_catch-up-drain-and-1128-evidence.md`):** jet fuel export ban №1586, 01.12.2026→31.03.2027 (body read); Putin 24.11 retaliation for refinery strikes "inevitable" (future tense); MFA 26.11 foreign defence-firm staff a "legitimate military target"; Estonia "on the verge of open war", measures reserved, none named; Poland's protest "rejected" (MFA 96888, 25.11). **11/20 (cards SIG-W-20261120-005, -011):** no Russian state statement on the missiles in Poland at any reachable channel to 16:52Z (Kremlin; MoD, MFA, Zakharova Telegram; 215 TASS/RIA posts; mid.ru and tass.ru refused or challenged). MoD's night target list is western Ukraine (Lviv, Khodoriv, Burshtyn) plus Kyiv and Zatoka bridges, no Poland. Kyiv embassies: Tarabrin "regret", Vienna Convention, leave Kyiv, strikes continue (MFA 96580); Austria "responsibility lies entirely with Vienna" (TASS relay). Netherlands escalated via Destinus and the bridge: "legitimate target" (embassy 19.11), "taken into account in military planning" (Zakharova 20.11). Separate matters from Poland in every Russian text; targeting established for neither. **YUR-007 HIT 11/20** (Shenzhen Declaration on peace, supplement/6618; Brier 0.64 on 20%). **11/19:** Putin closed energy/sea truce talks after the bridge strikes and vowed a "far more painful" response, no object or act (81305). Earlier: YUR-006 HIT 11/11 (JTI custody, Brier 0.09); YUR-005 HIT; YUR-004 MISS. Pre-Shenzhen 11/18 detail: `research/2026-11-18_L1146_trilateral-read.md`.
+**Status:** 🟡 **Score 3/5** (set 2026-11-20 by YURI, from 2; held 11/27, 11/29 and 11/30; reading for 3 = announced, not yet fired: a named official's on-record threat with no executed act named as the response; 4 = such an act named, or a new coercive instrument against a NATO member; back to 2 if the bridge vow lapses unnamed at 03.12 with no new threat for 14 days, or a moratorium is agreed). **11/29 (record `research/2026-11-29_sunday-night-YUR-008-read-and-drain.md`):** YUR-008 perimeter complete through 28.11 and NO on the letter (81305 is history, not a restated demand); grade at the 30.11 re-read, expected MISS. **YUR-F02 HIT** (DAEDALUS 11/29, 4 of 3): the desk premise stands. No presidential act after №883 (26.11); YUR-C01 falsifier date passed unfired. **11/27 (record `research/2026-11-27_catch-up-drain-and-1128-evidence.md`):** jet fuel export ban №1586, 01.12.2026→31.03.2027 (body read); Putin 24.11 retaliation for refinery strikes "inevitable" (future tense); MFA 26.11 foreign defence-firm staff a "legitimate military target"; Estonia "on the verge of open war", measures reserved, none named; Poland's protest "rejected" (MFA 96888, 25.11). **11/20 (cards SIG-W-20261120-005, -011):** no Russian state statement on the missiles in Poland at any reachable channel to 16:52Z (Kremlin; MoD, MFA, Zakharova Telegram; 215 TASS/RIA posts; mid.ru and tass.ru refused or challenged). MoD's night target list is western Ukraine (Lviv, Khodoriv, Burshtyn) plus Kyiv and Zatoka bridges, no Poland. Kyiv embassies: Tarabrin "regret", Vienna Convention, leave Kyiv, strikes continue (MFA 96580); Austria "responsibility lies entirely with Vienna" (TASS relay). Netherlands escalated via Destinus and the bridge: "legitimate target" (embassy 19.11), "taken into account in military planning" (Zakharova 20.11). Separate matters from Poland in every Russian text; targeting established for neither. **YUR-007 HIT 11/20** (Shenzhen Declaration on peace, supplement/6618; Brier 0.64 on 20%). **11/19:** Putin closed energy/sea truce talks after the bridge strikes and vowed a "far more painful" response, no object or act (81305). Earlier: YUR-006 HIT 11/11 (JTI custody, Brier 0.09); YUR-005 HIT; YUR-004 MISS. Pre-Shenzhen 11/18 detail: `research/2026-11-18_L1146_trilateral-read.md`.
 **Older deltas (10/12 operational effects, METRO/Aptar):** history; see `research/2026-10-12_*.md` and `archive/STATUS_ARCHIVE_2026-11.md`.
 **Domain:** Russian STATE ACTION and INTENT, whatever the target: decrees, seizures, mobilisation and force posture, the Kremlin political calendar. Feeder desk; never trades.
-**As of:** 2026-11-29 ET (primary fetches 2026-11-30T03:55–03:58Z: Kremlin feed, acts and letters; pravo presidential and government blocks; government.ru; log `sources/2026-11-29/FETCH_LOG.md`) | STATUS commit: 03be6a6421; verify with `python3 scripts/brief_pin_check.py YURI`.
+**As of:** 2026-11-30 ET (primary fetches 2026-11-30T17:06–17:09Z: Kremlin news, transcripts and letters for the YUR-008 re-read, log `sources/2026-11-30/FETCH_LOG.md`; acts, pravo and government.ru last read 2026-11-30T03:55–03:58Z, log `sources/2026-11-29/FETCH_LOG.md`) | STATUS commit: 6df1b6bb60; verify with `python3 scripts/brief_pin_check.py YURI`.
 
 ---
 
@@ -36,7 +36,7 @@
 **WAITING FOR:**
 | From | Input | Expected by | Why it matters | How it changes my view |
 |------|-------|-------------|----------------|------------------------|
-| Kremlin (kremlin.ru feed) | YUR-008 late-publication re-read (no new or changed in-window text ⇒ MISS); Putin or Ushakov naming the bridge response | 30.11; 03.12 (re-read 05.12) | YUR-008; YUR-010 | YUR-010 HIT moves the Score to 4 |
+| Kremlin (kremlin.ru feed) | Putin or Ushakov naming the bridge response | 03.12 (re-read 05.12) | YUR-010 | YUR-010 HIT moves the Score to 4 |
 | MFA / Government (any channel) | A named Russian measure answering Estonia's 01.12 road-crossing closure | from 01.12 | A new coercive instrument against a NATO member is the Score-4 reading | Score to 4 on a named measure; words alone keep 3 |
 | MFA | Any named measure against Destinus or the Netherlands | 31.12 | Unscored outlook (11/20 record §6: 30% a named measure by 31.12). Poland answered 25.11 (MFA 96888: protest "rejected"); YUR-C04 falsifier leg 1 appears fired | A named measure moves the Score to 4 |
 | President (pravo presidential block) | A №302 list act removing JTI or naming a buyer; any mobilisation title | open (YUR-C01 falsifier date 28.11 passed unfired; titles to №883) | Custody vs negotiation track | Custody track joined to the talks if JTI is released |
@@ -61,7 +61,7 @@
 
 ## CALIBRATION
 
-- **Conviction:** direction-L · timing-L · level-n/a. Open: YUR-008 60% (2021 terms restated 19.11→28.11; perimeter reads NO, grade 30.11, expected MISS, Brier 0.36), YUR-009 15% (energy/sea moratorium agreed by 12/31), YUR-010 45% (Putin names an executed bridge response by 12/03). Resolved: YUR-007 20% HIT 11/20 (Brier 0.64, under-priced), YUR-005 60% HIT, YUR-006 70% HIT.
+- **Conviction:** direction-L · timing-L · level-n/a. Open: YUR-009 15% (energy/sea moratorium agreed by 12/31), YUR-010 45% (Putin names an executed bridge response by 12/03). Resolved: YUR-008 60% MISS 11/30 (Brier 0.36; 2021 NATO terms not restated 19.11→28.11, on the reading that 81305 is history, not a demand), YUR-007 20% HIT 11/20 (Brier 0.64, under-priced), YUR-005 60% HIT, YUR-006 70% HIT.
 - **Diverge from market by:** n/a. Russia has no investable surface.
 - **Cross-agent tensions known to me:** none open. The 008 "lifted" framing is corrected at WALTER (BOARD -016).
 - **Uncertain about:** how the 500 kt permission is administered (no public act on the complete 28.09→21.10 government perimeter); whether the №686 code list exists as a restricted act; unpublished decree numbers; the closed parts of Kremlin meetings; the 2818-р bill's content.
@@ -71,8 +71,8 @@
 
 ## NEXT DECISION POINT
 
-- **What:** YUR-008 grade at the 30.11 re-read (expected MISS); YUR-010 (Putin names the bridge response). YUR-F02 is decided: HIT, 4 of 3 (DAEDALUS 11/29).
-- **When:** 2026-11-30 / 2026-12-03.
+- **What:** YUR-010 (Putin names the bridge response). YUR-008 is decided: MISS 11/30. YUR-F02 is decided: HIT, 4 of 3 (DAEDALUS 11/29).
+- **When:** 2026-12-03 (re-read 05.12).
 - **What would change my view:** a №302 list act carrying disposal or a buyer; a public act for the US diesel channel; a dated mobilisation instrument (no row open on it since YUR-004 closed MISS 11/02).
 
 ---
@@ -81,10 +81,9 @@
 
 | Date | Event | Threshold / Signal |
 |------|-------|---------------------|
-| 2026-11-30 | YUR-008 grade (re-read) | Expected MISS; a new or changed in-window text stating a term ⇒ HIT |
 | 2026-12-01 | Jet fuel ban №1586 in force; Estonia closes road crossings | A named Russian measure against Estonia |
 | 2026-12-10 | «Итоги года с Владимиром Путиным», 12:00 Moscow (kremlin 81347) | NATO terms, the bridge response or a moratorium stated on the record |
 | 2026-12-03 | YUR-010 grade | Putin or Ushakov names the bridge response on kremlin.ru |
 | 2026-12-31 | YUR-009 grade | Russian agreement to an energy/sea moratorium |
 
-Evidence: `research/2026-11-29_sunday-night-YUR-008-read-and-drain.md` (current), `research/2026-11-27_catch-up-drain-and-1128-evidence.md`, `research/2026-11-20_SIG-005-011_poland-embassies-state-read.md`, `research/2026-11-19_SIG-004_shenzhen-declaration-bridge-JT.md`, `research/2026-11-18_L1146_trilateral-read.md`, `research/2026-11-11_L772_YUR-006_GRADE-and-catchup.md`, `research/2026-10-21_L432-read-and-actor-update.md` (prior).
+Evidence: `research/2026-11-30_L1198_YUR-008_GRADE.md` (current), `research/2026-11-29_sunday-night-YUR-008-read-and-drain.md`, `research/2026-11-27_catch-up-drain-and-1128-evidence.md`, `research/2026-11-20_SIG-005-011_poland-embassies-state-read.md`, `research/2026-11-19_SIG-004_shenzhen-declaration-bridge-JT.md`, `research/2026-11-18_L1146_trilateral-read.md`, `research/2026-11-11_L772_YUR-006_GRADE-and-catchup.md`, `research/2026-10-21_L432-read-and-actor-update.md` (prior).
