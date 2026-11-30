@@ -1,6 +1,30 @@
 # HAWK STATUS
 
-**Updated:** November 29, 2026 (Sun; US markets closed, last session Fri 11/27 half day), block written from 13:53 ET (from `date`; session start 13:45 ET). PROME prome-9b fix-now wave (Will 11/29 13:29 ET, "go"; brief `PROME/reports/2026-11-29_fix-now-waves/BRIEF.md`). Claude Code, Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. **No mark, band, score, gate or letter moved.** The 11/27 block below stands except where this block differs.
+**Updated:** November 29, 2026 (Sun night; Monday 11/30 futures session open since 18:00 ET), block written from 22:47 ET (from `date`; session start 22:40 ET). PROME prome-54 Sunday-night wave on Will's word 22:37 ET (brief `PROME/reports/2026-11-29_sunday-night-drain/BRIEF.md`). Claude Code, Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. **No mark, band, score, gate or letter moved.** The 11/29 fix-now block below stands except where this block differs.
+
+## November 29 night — falsification read of the inbound lane; Monday set-up (KB-567..571)
+
+| Item | Read 11/29 night | Letter touched |
+|---|---|---|
+| **Does anything correct the decoupling read?** | **No.** Every falsifier below stays unmet. Closest approach yet: the Houthis CLAIM hits 11/28–29 on Saudi gas-processing plants on the Ghawar chain (Shedgum, Uthmaniyah, Hawiyah, Al-Ahsa) and Jeddah port (Saree via BBC 21:25Z 11/29; plant names from secondaries). Aramco and SPA neither confirm nor deny (BRENT 02:18Z 11/30: a not-found, not an absence). Coalition confirms only interceptions (Riyadh, Al-Ahsa/Abqaiq area) and its own strikes in Yemen. If a counting source confirmed a processing-plant loss, falsifier (1) would be met (FALCON rules whether a gas plant is in its D 85→92 class) | None (KB-567) |
+| **Iran** | One Army Navy and three IRGC tanker-mine claims in about 30 hours (11/28–30), no hull named, no UKMTO, CENTCOM or Oman word; 'six sank' aggregator-only. **No escorted convoy observed** (TankerTrackers, Kpler); CENTCOM 11/28 calls the navy chief's breakout and Lincoln claims 'fabricated'. IMO 146 incidents at 27 Nov, Sunk 3. Hatami 11/28: Hormuz closed until Iran's conditions are met | FALCON's (KB-567) |
+| **Russia (OSPREY 11/29)** | 5 / 5 / ⚪1 unchanged; **C2 one print from 5 → 4** (Bloomberg 4-wk 3.9 mb/d to 11/15, first ≥3.9; OSPREY's rule needs a second plus 14 quiet days). Russian crude export runs high: its loss stays refining, not crude | OSPREY's |
+| **Red Sea ports war-risk (card 015's HAWK ask)** | **No quote of any date after the Jazan hits or the Jeddah claim**; owner-adopted Saudi Red Sea legs are 9/24 (about 67 days); premium response UNMEASURED, not absent. Liners still returning to Suez | None (KB-568) |
+| **Price, BRENT's** | Brent reopened flat: February BZG27 91.20 at 21:04 ET Sun vs 90.84 Fri (vendor bars, not settles); BZG27 becomes the pinned contract Mon 11/30. HAWK's own BZ=F pull 22:43 ET 91.60, contract UNKNOWN, non-session bar. The claims are not priced | BRENT's |
+| **Palaemon (C3, OSP-12)** | Blog index fetched about 22:40 ET: newest report 9–15 Nov; 16–22 and 23–29 Nov not posted. A qualifying in-window tanker found later still voids the kill; re-check before 12/07 | None (KB-571) |
+| **FLOW-21 (PROME grade check, DOCKET L1328)** | Q3 grade stands NOT MET; **Dorian recorded as the dissenting name** (ratio 0.414 → 0.426, toward; dollar gap wider). Draft of the two missing terms (measure: ratio; combining: majority of segment-matched names beyond a band Will sets) sent to `PROME/inbox/2026-11-29_from-HAWK_flow21-falsifier-terms-draft.md`; not written into FLOW.tsv | FLOW-21 unchanged (KB-569) |
+| Small items (WQ-622) | Oman Houthi–Saudi truce initiative (Houthi claim; Oman and Riyadh silent); Pakistan troops to Saudi; Turkey ratified the Mecca defence pact; 'war could end tomorrow' coalition interview NOT FOUND; Starlink WaPo report disputed (FALCON's; COR-20261130-03 NO-OP) | None (KB-570) |
+
+**FORWARD VIEW (material, unscored):** to about 12/10 the decoupling still holds, about 85%, unchanged in level but not in shape. The escorted-breakout path weakened (no convoy observed); the Saudi processing-plant path strengthened, as a claim only. Meaningful alternative: a counting-source confirmation of damage at Shedgum, Uthmaniyah or Abqaiq, which would be the first processing-class loss of the war and would come with land stocks at a decade low; I put a confirmed processing-class loss by 12/10 at about 10%. A Houthi–Saudi truce text would lower the whole Saudi Red Sea tail. What would change my mind: an Aramco, ministry or SPA damage statement; a stated Yanbu or Jeddah loading stop or port closure; a named hull with a mine confirmation. TERRY packet `AGENTS/TERRY/inbox/2026-11-29_from-HAWK_monday-cross-war-read.md`.
+
+**Monday 11/30 and Tuesday 12/01:** no HAWK row is due and no print of HAWK's lands. Watches only: an Aramco or SPA statement (any hour); FALCON's grade of card 015; BRENT's settle of February Brent (about 14:30 ET Monday, BRENT's) as the first settle after the claims; 12/01 Estonia closes road crossings and Russia's jet-fuel export ban starts. **Owed by Wednesday 12/02:** EURMIL native 14-day check and the Syria/Russia MOU status (CATALYSTS row 11). A Monday HAWK session is needed only if one of the watches fires.
+
+**Unreadable here:** ukmto.org and JMIC (403 at WALTER's sweep); SPA full feed (browser-rendered, BRENT); EUR-Lex (robot challenge). Palaemon readable.
+
+---
+
+
+**Prior update:** November 29, 2026 (Sun; US markets closed, last session Fri 11/27 half day), block written from 13:53 ET (from `date`; session start 13:45 ET). PROME prome-9b fix-now wave (Will 11/29 13:29 ET, "go"; brief `PROME/reports/2026-11-29_fix-now-waves/BRIEF.md`). Claude Code, Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. **No mark, band, score, gate or letter moved.** The 11/27 block rotated verbatim to `archive/STATUS_ROTATED_2026-11-29.md` (second rotation, 11/29 night).
 
 ## November 29 — fix-now: reader's list worked, cross-war state refreshed (KB-561..566)
 
@@ -19,34 +43,14 @@
 
 ---
 
-**Prior update:** November 27, 2026 (Fri; US equities close 13:00 ET), block written from about 10:00 ET (from `date`; session start 09:53 ET). PROME prome-80 wake for DOCKET line 1057 (C3 first kill window, grade date today). C3 limb 2 graded (c) NOT MEASURED. The 11/26 block, and the 11/18 reconciliation it updated, rotated verbatim to `archive/STATUS_ROTATED_2026-11-29.md`.
-
-## November 27 — C3 limb 2 graded; Saudi Red Sea and Baltic cards (KB-556..560)
-
-| Item | Read 11/27 | Letter touched |
-|---|---|---|
-| **C3 limb 2 (DOCKET line 1057)** | **Window 11/07–11/27: (c) NOT MEASURED, does not block.** Canvass 11/26 (7 queries) and 11/27 (9 entries; outlet-free queries; Swedish Club circulars read, nothing on war risk since 11/1): no insurer, club or JWC act and no named-broker or wire quote naming Russian ports. Any kill is written "limb 1 only; limb 2 NOT MEASURED"; clause (d) live. **Limb 1 and the kill are OSPREY's** (packet `AGENTS/OSPREY/inbox/2026-11-27_from-HAWK_C3-limb2-grade.md`). Record `research/2026-11-27_C3-limb2-GRADE.md` | C3 limb 2 graded (KB-556) |
-| **Combined C3 result, by OSPREY's limb 1** | No qualifying tanker in the window ⇒ **kill**, limb 1 only, OSPREY executes, its §1b floor applies; a qualifying tanker ⇒ no kill, C3 stays 3; no limb-1 grade today ⇒ no kill today, a later date is a new window needing HAWK's grade | OSPREY's |
-| Gulf of Finland ship (card 002) | **Sparta II**, Russian-flagged ro-ro **cargo** ship (Oboronlogistika-linked), not a tanker; drones about 50 km west of Gogland 11/21, en route to Kaliningrad; Finland: Ukraine 'likely'; Russian helicopter in Finnish airspace up to 4.1 km. On its face not a qualifying C3 hull (OSPREY rules) | EURMIL ORANGE held; HAW-26 not met (KB-558) |
-| Jazan REFINERY 11/26 (card 003) | State-confirmed hit, fire, 'some operations' halted, 1 killed. FALCON: rung NOT FIRED (refineries out), FAL-08 NOT FIRED; BRENT: BRT-32, BG-02 NOT MET. Two confirmed damaging Saudi Red Sea hits in two days; product-side, not crude; no Yanbu, Jeddah or Rabigh loading loss | None; decoupling holds (KB-557) |
-| Kuwait 11/26 (card 004) | Two Italian Rheinmetall air-defence technicians killed; Kuwait and Italy blame Iran; Iran denies; 'intercepted' and 'killed' both on record. IRGC mine claims 11/25 CLAIM ONLY | HAW-26 not met (KB-557) |
-| Lukoil International, Estonia (card 006) | Definitive deal, US-led Boehly consortium, **US government stake and board seat** (Reuters reporter's post; article unread): logged as new theme combo:sanctions-to-ownership (n=2 with Venezuela). Estonia road crossings close 12/1; Zakharova countermeasure threat (relay) | EURMIL ORANGE held (KB-559) |
-| ORACLE (two packets) | Pause by 11/30 72.0, by 12/31 85.5 (11/26, ORACLE's); nominations answered do-not-pin | None (KB-560) |
-
-**FORWARD VIEW (material, unscored, KB-556/557):** (1) **C3:** killed today on limb 1 only about 85%; after a kill, a qualifying Ukrainian tanker strike in geography re-arming it by about 12/18 about 20%. Why: November's Baltic strikes hit a corvette and a military cargo ship, not tankers; the last qualifying tanker was 10/6. Alternative: a return to multi-hull tanker nights (as in July and May). Changes my mind: a named tanker struck in geography, or an insurer notice on Russian-port tanker calls. A C3 kill moves no barrel; no trade implication on its own. (2) **Saudi Red Sea:** the 11/26 view stands, decoupling holds to about 12/10 about 85%; the refinery hit raises damage, not lost crude. The break is still a stated Yanbu loading stop or a carrier or insurer leaving Jeddah or Yanbu. No new TERRY packet: HAWK's 11/26 packet and FALCON's 11/26 refinery packet already carry it.
-
-**Unreadable or unverified here:** LMA JWC page (a guessed URL 404'd); S&P and Argus war-risk bodies (subscriber); FT and BBC Sparta II pages; the Reuters Lukoil article. No site refused access.
-
-
----
-
 **Standing sections** (decisions table, current read, trade line, dormant book, deferred), last reviewed 11/29:
 
 ## Decisions and thresholds (top)
 
 | Item | State |
 |---|---|
-| **C3 / WQ-637 A** | **KILLED by OSPREY 11/27, limb 1 only (no qualifying tanker strike in 11/07–11/27; 52/21 from AFRAMAX RIO 10/6); limb 2 graded by HAWK (c) NOT MEASURED, does not block (KB-556).** Mark 3 → ⚪1 DORMANT-ARMED (OSPREY KB-317). Re-arms at 3 on the next qualifying tanker strike; clause (d) (an in-window in-scope rise surfacing later) or a backfilled in-window tanker voids the kill; Palaemon 16–29 Nov unpublished. A later window needs a new HAWK limb-2 grade with a canvass in its last three days. OSP-12 grades on or after 12/7 on this kill (OSPREY's). The letter stays the WQ-470 joint text (KB-503, re-verified 11/29). |
+| **C3 / WQ-637 A** | **KILLED by OSPREY 11/27, limb 1 only (no qualifying tanker strike in 11/07–11/27; 52/21 from AFRAMAX RIO 10/6); limb 2 graded by HAWK (c) NOT MEASURED, does not block (KB-556).** Mark 3 → ⚪1 DORMANT-ARMED (OSPREY KB-317). Re-arms at 3 on the next qualifying tanker strike; clause (d) (an in-window in-scope rise surfacing later) or a backfilled in-window tanker voids the kill; Palaemon 16–29 Nov still unpublished at HAWK's 11/29 22:40 ET fetch (newest 9–15 Nov; KB-571); re-check before 12/07. A later window needs a new HAWK limb-2 grade with a canvass in its last three days. OSP-12 grades on or after 12/7 on this kill (OSPREY's). The letter stays the WQ-470 joint text (KB-503, re-verified 11/29). |
+| **FLOW-21 falsifier terms (DOCKET L1328)** | Q3 grade NOT MET stands; Dorian the dissenting name (KB-569). Draft of the two missing terms (ratio measure; majority of segment-matched names beyond a band) with PROME for Will: `PROME/inbox/2026-11-29_from-HAWK_flow21-falsifier-terms-draft.md`. HAWK encodes only after his ruling, before the Q4 prints (Jan–Feb 2027). |
 | **HAW-22** (65% UNCALIBRATED) | OPEN, not due; final search 12/15–12/21, resolves 12/22. **undisclosed damage can produce a misleading CONFIRM — a CONFIRM on this letter is a claim about what was DISCLOSED, never about capacity**. |
 | **HAW-23..26** | CIT S301 55%, Majlis floor vote 20%, PRC-named Taiwan exercise 14%, Article 4 request 10%; all resolve 12/31. **None met at the 11/29 lane search (KB-563):** no CIT opinion after the 9/30 argument; no Majlis open-session vote; November PLA activity reported unannounced; no 2026 Article 4 request. Dated searches 12/31 late ET. |
 | **Forward physical-loss window** | **WQ-698 WITHDRAWN by Will, 11/16 18:26 ET, verbatim "WQ-698 ok go with your rec"**: no physical-loss log, no successor forecast, no desk assigned a barrels-lost read. HAW-22 runs to 12/22 on its own letter. A confidence basis or a reachable barrels-lost source later is a new question for Will through PROME, not a reopening. |
@@ -57,7 +61,7 @@
 | YUR-004 / WQ-622 | YUR-004 consumer read null (KB-487). WQ-622 combo logging live; logging is not scoring. |
 
 
-## Reconciliation, November 29 — current read (KB-561..566)
+## Reconciliation, November 29 — current read (KB-561..571; night additions marked 11/29 night)
 
 **What changed in my read since 11/18 (rotated verbatim to `archive/STATUS_ROTATED_2026-11-29.md`):** the attack set reached both Saudi outlets (Jazan port and refinery on the Red Sea; Ras Tanura reported halted on the Gulf) and the US resumed disabling blockade runners, while Russia's refining fell to a 20-year low and its tanker channel was killed for want of tanker strikes. Still no measured net crude loss in either war. No mark, band, letter or gate moved.
 
@@ -65,9 +69,9 @@
 |---|---|---|
 | Russia | 5 / 5 / ⚪1 (C3 KILLED 11/27, limb 1 only); C1 leg A earliest 12/10; C2 re-kill 12/11; runs 2.6–2.7 mb/d (Rystad, 11/23) | OSPREY (KB-564) |
 | Gulf production | Rung NOT FIRED; FAL-08 NOT FIRED; B 1 / C 14 / D 85 | FALCON |
-| Gulf loading and routes | Ras Tanura halt one report (11/26); Yanbu loading, no stated loss; Hormuz at a floor; blockade enforcement resumed (Pacific Archer 11/26); Iran claims escorted breakout, unconfirmed | FALCON, BRENT |
-| Saudi Red Sea | Jazan port 11/25 and refinery 11/26 confirmed hits; no Yanbu, Jeddah or Rabigh loading loss | FALCON (KB-557) |
-| Supply and price | BRENT's: Brent February 90.84 at the Fri 11/27 settle (BRENT's pull via WALTER 20261129-004); OPEC+ seven made no January decision 11/29 | BRENT; HAWK pulled no price |
+| Gulf loading and routes | Ras Tanura halt one report (11/26); Yanbu loading, no stated loss; Hormuz at a floor; blockade enforcement resumed (Pacific Archer 11/26); Iran claims escorted breakout, **no convoy observed (11/29 night)**; four Iranian mine claims 11/28–30, no hull named | FALCON, BRENT |
+| Saudi Red Sea and processing | Jazan port 11/25 and refinery 11/26 confirmed hits; no Yanbu, Jeddah or Rabigh loading loss. **11/29 night:** Houthi CLAIMS on Jeddah port and Ghawar-chain gas plants (Shedgum, Uthmaniyah, Hawiyah), not confirmed or denied by Aramco or SPA | FALCON (KB-557, KB-567) |
+| Supply and price | BRENT's: Brent February 90.84 Fri 11/27 and 91.20 Sun 21:04 ET (vendor bars, not settles; February is the pinned contract from Mon 11/30); OPEC+ set no quota for January to March, next production decision 6 June 2027 | BRENT; HAWK's own BZ=F read 91.60 at 22:43 ET, contract UNKNOWN |
 | Odds | ORACLE 11/26: 2-week pause by 11/30 72.0, by 12/31 85.5 | ORACLE (KB-560); thin |
 | NATO edge | No Article 4 request (11/29 search); Estonia closes road crossings 12/1; Russian MFA 11/26 calls foreign defence-firm staff who take part in attacks "a legitimate military target"; Zakharova's "act of madness" quote not on Russian primaries (correction, KB-564) | HAWK; EURMIL ORANGE held |
 
@@ -75,7 +79,7 @@
 
 **Combined oil-risk read:** no measured net crude loss in either war. Russia's loss is refining capacity; the Gulf's is route and loading. **Premium share of price: none visible in Dated (BRENT, 11/18); insurer willingness UNMEASURED.**
 
-**War-risk aggregate (11/29):** no owner-adopted quote newer than about 10/6 (Gulf) or 10/9 (Black Sea); all five legs STALE (51–129 days); Bab CANNOT-FIRE; matched ratio UNKNOWN. A rising incident count is not a premium; liner return to Suez is willingness, not a quote.
+**War-risk aggregate (11/29, night pass):** no owner-adopted quote newer than about 10/6 (Gulf) or 10/9 (Black Sea), none after the Jazan hits or the Jeddah claim (KB-568); all five legs STALE (52–130 days at 11/30); Bab CANNOT-FIRE; matched ratio UNKNOWN. A rising incident count is not a premium; liner return to Suez is willingness, not a quote.
 
 **What would falsify the decoupling read next:** (1) a Saudi ministry, Aramco or SPA statement of capacity offline at a production or processing site (FALCON's D 85→92 rung, FAL-08). (2) A stated Yanbu loading stop, or Ras Tanura's halt confirmed and lasting while Hormuz sits at its floor. (3) Dated Brent re-opening a premium over the front future (BRENT's). (4) A dated Gulf hull quote stepping up with no price response (K1). (5) December STEO and IEA prints (about 12/8–12/11, dates unverified) showing Saudi November supply falling back.
 
@@ -96,10 +100,12 @@ Marks unchanged: VEN GREEN; TWN/TWNMIL/IRAQ/FININFRA YELLOW; TRADE01/TRADE02/COD
 
 - **94 KB rows past Stale_By, not re-verified** (70 held class plus 24; none cited by a STATUS current judgment; KB-566). Refresh owed, highest-cited first (VX and FLOW rows), at sessions with room.
 - **Catalyst residuals:** Qatar seller notice (end-December); Canada annex count (TIFF) and Gazette dates; HAW01/04/05 provenance; EU legal annex (EUR-Lex refuses automated access); equipment stocks and Article 4/5 primaries (EURMIL native check by 12/2); Syria/Russia MOU status (12/2).
-- **Other carried debt:** VEN posture; CPC durability; GL135; a working CIT opinions route; FALSIFICATION rotation before about 48,000 B (measure with `measure.py`); CROSS_WAR_SUMMARY rotation (over the 32,550 B mark; not a boot read); INCURSIONS Finnish rows (known gap) and its 2026-09-18 coverage mark.
+- **Other carried debt:** VEN posture; CPC durability; GL135; a working CIT opinions route; FALSIFICATION rotation before about 48,000 B (measure with `measure.py`; within a few hundred bytes of it after the 11/29 night review line, so it is due at the next session with room, before any further addition); CROSS_WAR_SUMMARY rotation (over the 32,550 B mark; not a boot read); INCURSIONS Finnish rows (known gap) and its 2026-09-18 coverage mark.
 
 ## BOTTOM LINE
 
-**November 29:** both wars still show no measured net loss of crude, but the pressure points moved. In Russia, Ukraine's refinery campaign has pushed runs to a 20-year low while OSPREY killed the tanker-strike channel for want of tanker hits (HAWK graded the insurance half NOT MEASURED). In the Gulf, a Ras Tanura loading halt is reported by one source, the US is again disabling blockade runners, and Iran says an escorted breakout is under way. Container lines are returning through Suez. The single most important watch is now an escorted Iranian sailing or a confirmed Saudi loading stop (Ras Tanura or Yanbu).
+**November 29 night:** still no measured net loss of crude in either war, and nothing in tonight's lane corrects that. What changed is what is CLAIMED: the Houthis say they hit Saudi gas-processing plants on the Ghawar chain and Jeddah port, and Iran claims four tanker mine hits in about 30 hours; none is confirmed, and Brent reopened flat. The escorted Iranian breakout has not been seen. The single most important watch is now a counting-source statement (Aramco, ministry or SPA) of damage at a Saudi processing plant or a Red Sea loading stop.
 
-**Earlier bottom lines (November 27, 26, 18):** November 27 is in the block below; November 26 and 18 rotated verbatim to `archive/STATUS_ROTATED_2026-11-29.md` and `archive/STATUS_ROTATED_2026-11-27.md`.
+**November 29 (fix-now):** both wars still show no measured net loss of crude, but the pressure points moved. In Russia, Ukraine's refinery campaign has pushed runs to a 20-year low while OSPREY killed the tanker-strike channel for want of tanker hits (HAWK graded the insurance half NOT MEASURED). In the Gulf, a Ras Tanura loading halt is reported by one source, the US is again disabling blockade runners, and Iran says an escorted breakout is under way. Container lines are returning through Suez. The single most important watch is now an escorted Iranian sailing or a confirmed Saudi loading stop (Ras Tanura or Yanbu).
+
+**Earlier bottom lines (November 27, 26, 18):** November 27 rotated verbatim to `archive/STATUS_ROTATED_2026-11-29.md` (second rotation); November 26 and 18 rotated verbatim to `archive/STATUS_ROTATED_2026-11-29.md` and `archive/STATUS_ROTATED_2026-11-27.md`.

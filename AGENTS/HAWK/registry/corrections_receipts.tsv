@@ -46,3 +46,4 @@ receipt_date	correction_id	action	note
 2026-11-29T18:51Z	COR-20261127-03	APPLIED	artifact=AGENTS/HAWK/workbook/KB.tsv#KB-HAWK-564; validation_ref=NONE; 
 2026-11-29T18:52Z	COR-20261127-02	NO-OP	scope=HAWK surfaces carried none of the corrected lines (Mokhber, zero hour, Ras Tanura, Pacific Archer identity, Brent-grade, SOMO, runs, CoreWeave, SoftBank), corrected readings used directly in KB-HAWK-564; 
 2026-11-29T18:52Z	COR-20261127-04	NO-OP	scope=HAWK surfaces carried no US carrier count, KB-HAWK-564 records two carriers (11/23 record); 
+2026-11-30T03:43Z	COR-20261130-03	NO-OP	scope=HAWK carries no Starlink line on any surface (grep over STATUS, NEXUS_BRIEF, SCRATCH, workbook TSVs, domain notes and FALSIFICATION found 0 hits at about 22:42 ET 2026-11-29). Card 010 item 6 was never adopted. The disputed Washington Post report is FALCON's to grade; 

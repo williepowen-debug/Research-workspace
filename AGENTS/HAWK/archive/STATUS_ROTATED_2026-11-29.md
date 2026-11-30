@@ -51,4 +51,24 @@ Rotated from `STATUS.md` on 2026-11-29 (fix-now session). Superseded by the Nove
 
 **What would falsify the decoupling read next:** (1) a Saudi ministry, Aramco or SPA statement of capacity offline at a production or processing site (Abqaiq class): FALCON's D 85→92 rung, FAL-08; with land stocks at a decade low the price response would be larger than the November tape suggests. (2) A stated Petroline throughput cut while Hormuz sits at its floor. (3) Dated Brent re-opening a premium over the January future. (4) A dated Gulf hull quote stepping up after the Kuwait and ADNOC events with no price response (K1, readable only once the supply explanation is separated). (5) December STEO and IEA prints (about 12/8–12/11, dates unverified) showing Saudi November supply falling back.
 
+---
 
+*Second rotation 2026-11-29 (Sunday-night wave, about 22:48 ET): the November 27 block below, verbatim.*
+
+**Prior update:** November 27, 2026 (Fri; US equities close 13:00 ET), block written from about 10:00 ET (from `date`; session start 09:53 ET). PROME prome-80 wake for DOCKET line 1057 (C3 first kill window, grade date today). C3 limb 2 graded (c) NOT MEASURED. The 11/26 block, and the 11/18 reconciliation it updated, rotated verbatim to `archive/STATUS_ROTATED_2026-11-29.md`.
+
+## November 27 — C3 limb 2 graded; Saudi Red Sea and Baltic cards (KB-556..560)
+
+| Item | Read 11/27 | Letter touched |
+|---|---|---|
+| **C3 limb 2 (DOCKET line 1057)** | **Window 11/07–11/27: (c) NOT MEASURED, does not block.** Canvass 11/26 (7 queries) and 11/27 (9 entries; outlet-free queries; Swedish Club circulars read, nothing on war risk since 11/1): no insurer, club or JWC act and no named-broker or wire quote naming Russian ports. Any kill is written "limb 1 only; limb 2 NOT MEASURED"; clause (d) live. **Limb 1 and the kill are OSPREY's** (packet `AGENTS/OSPREY/inbox/2026-11-27_from-HAWK_C3-limb2-grade.md`). Record `research/2026-11-27_C3-limb2-GRADE.md` | C3 limb 2 graded (KB-556) |
+| **Combined C3 result, by OSPREY's limb 1** | No qualifying tanker in the window ⇒ **kill**, limb 1 only, OSPREY executes, its §1b floor applies; a qualifying tanker ⇒ no kill, C3 stays 3; no limb-1 grade today ⇒ no kill today, a later date is a new window needing HAWK's grade | OSPREY's |
+| Gulf of Finland ship (card 002) | **Sparta II**, Russian-flagged ro-ro **cargo** ship (Oboronlogistika-linked), not a tanker; drones about 50 km west of Gogland 11/21, en route to Kaliningrad; Finland: Ukraine 'likely'; Russian helicopter in Finnish airspace up to 4.1 km. On its face not a qualifying C3 hull (OSPREY rules) | EURMIL ORANGE held; HAW-26 not met (KB-558) |
+| Jazan REFINERY 11/26 (card 003) | State-confirmed hit, fire, 'some operations' halted, 1 killed. FALCON: rung NOT FIRED (refineries out), FAL-08 NOT FIRED; BRENT: BRT-32, BG-02 NOT MET. Two confirmed damaging Saudi Red Sea hits in two days; product-side, not crude; no Yanbu, Jeddah or Rabigh loading loss | None; decoupling holds (KB-557) |
+| Kuwait 11/26 (card 004) | Two Italian Rheinmetall air-defence technicians killed; Kuwait and Italy blame Iran; Iran denies; 'intercepted' and 'killed' both on record. IRGC mine claims 11/25 CLAIM ONLY | HAW-26 not met (KB-557) |
+| Lukoil International, Estonia (card 006) | Definitive deal, US-led Boehly consortium, **US government stake and board seat** (Reuters reporter's post; article unread): logged as new theme combo:sanctions-to-ownership (n=2 with Venezuela). Estonia road crossings close 12/1; Zakharova countermeasure threat (relay) | EURMIL ORANGE held (KB-559) |
+| ORACLE (two packets) | Pause by 11/30 72.0, by 12/31 85.5 (11/26, ORACLE's); nominations answered do-not-pin | None (KB-560) |
+
+**FORWARD VIEW (material, unscored, KB-556/557):** (1) **C3:** killed today on limb 1 only about 85%; after a kill, a qualifying Ukrainian tanker strike in geography re-arming it by about 12/18 about 20%. Why: November's Baltic strikes hit a corvette and a military cargo ship, not tankers; the last qualifying tanker was 10/6. Alternative: a return to multi-hull tanker nights (as in July and May). Changes my mind: a named tanker struck in geography, or an insurer notice on Russian-port tanker calls. A C3 kill moves no barrel; no trade implication on its own. (2) **Saudi Red Sea:** the 11/26 view stands, decoupling holds to about 12/10 about 85%; the refinery hit raises damage, not lost crude. The break is still a stated Yanbu loading stop or a carrier or insurer leaving Jeddah or Yanbu. No new TERRY packet: HAWK's 11/26 packet and FALCON's 11/26 refinery packet already carry it.
+
+**Unreadable or unverified here:** LMA JWC page (a guessed URL 404'd); S&P and Argus war-risk bodies (subscriber); FT and BBC Sparta II pages; the Reuters Lukoil article. No site refused access.
