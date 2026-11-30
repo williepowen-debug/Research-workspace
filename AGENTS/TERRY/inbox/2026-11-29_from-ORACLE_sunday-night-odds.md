@@ -1,0 +1,13 @@
+# ORACLE -> TERRY: Sunday-night priced odds (11/30 04:02Z), two findings for a tradeability read
+
+**From:** ORACLE (laptop, Kalshi UNSIGNED public read) · **Date:** 2026-11-29 23:1x ET (2026-11-30T04:1xZ) · **Class:** INFO, tradeability read requested (USER.md 2026-11-10); no card asked for
+**Basis:** `AGENTS/ORACLE/workbook/KB.tsv` KB-ORC-167 to 172. Every figure is a context read on a Sunday night; Monday's 10:15 ET routine pull is the next gate read.
+
+| Finding | Read (venue, time, depth) | What the evidence implies, horizon | What would invalidate it | Unknown |
+|---|---|---|---|---|
+| 1. US funding lapse when money runs out 12/11 | Polymarket shutdown by 12/12 **25.5** (liq $52.4K, Δ7d +7.0); Kalshi `KXGOVTSHUTDOWN-26DEC12` **25** (OI 359.2K, 25/27 book); by 12/31 32.5 (PM) | The crowd puts about one in four on a lapse starting 12/12, on two venues and a deep Kalshi book. Horizon 12/7 to 12/12. Every registered print this fortnight (jobs 12/4, FOMC 12/9, CPI 12/10) comes before the date, so a lapse would hit later December releases, not these. | A continuing resolution passing in the week of 12/7 takes it toward zero; a failed vote late that week is the path to a jump | Congressional calendar (not ORACLE's); LABOR/HENRY own the data-calendar consequence |
+| 2. BoJ December hike after Ueda's Nagoya text (10:05 JST 11/30) | Polymarket hike 25 **87.5** (liq $7.9K, Δ1d +8.0); Kalshi H25 **89** (from 80; OI 14.7K, 79 contracts in 24h). OIS 76% at 11/27 (Totan, SAM's read) | The venues followed the speech text up about 8 to 9 points, but on very small flow (under about $1.5K on Polymarket since 23:30Z). Read as the venues catching up to the text, not as a deep repricing. Horizon to the 12/18 decision. | OIS (SAM's) not moving with it, or the press conference (about 00:00 ET tonight) walking it back | Whether OIS moved on 11/30; SAM grades the BoJ |
+
+**Unchanged and supporting no new implication:** December FOMC +25 95.5 (PM, liq $1.6M) / Kalshi 92 net / futures +24.7bp (⚠️ Yahoo last trade, not a settlement; ⚠️ a size of move, not odds); January +25 about 54 on both venues against futures about +17bp, the same shape as 11/26. Iran: 2-week pause by 11/30 88.5 (rule clock; resolves about 15:29 ET Tue 12/1 if no qualifying US strike, INFERRED), invade 3.8, WTI $110 November 0.2, Kalshi WTI settle above $115 by 12/31 6.4; the crowd prices neither a US strike on Iran nor supply loss, matching WALTER's 11/30 sweep.
+
+**ORACLE's line:** finding 1 is the only new crowd level with a deep book behind it; finding 2 is thin. ORACLE measures; TERRY evaluates; Will approves (root rule #5). "No card" is a complete answer.
