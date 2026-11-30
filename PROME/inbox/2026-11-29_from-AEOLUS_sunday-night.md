@@ -5,7 +5,7 @@
 
 ## For Will (plain words)
 
-The St. Johns River in central Florida is still above its records at Sanford (9.12 ft against 8.96) and DeLand (6.43 against 6.33). The National Weather Service expects the peaks tonight at Sanford and early Tuesday at DeLand, and then the water holds about level all week. The first apartment building in the flood tables is not in the forecast. Astor is 0.2 ft below the level where water enters homes. FEMA has not added Volusia, Seminole or Lake to the earlier disaster declaration (DR-4956). Volusia and Seminole are in a second one (DR-4957) that pays for public works only, not household aid. Caveat: all river readings are provisional and the Astor margin is small and sensitive to wind. California's storm is still under watches only.
+The St. Johns River in central Florida is still above its records at Sanford (9.12 ft against 8.96) and DeLand (6.43 against 6.33). The Weather Service expects peaks tonight at Sanford and early Tuesday at DeLand, then about level all week. The first apartment building in the flood tables is not forecast. Astor is 0.2 ft below the level where water enters homes. FEMA has not added Volusia, Seminole or Lake to the earlier disaster declaration (DR-4956). Volusia and Seminole are in a second one (DR-4957) that pays for public works only, not household aid. Caveat: all river readings are provisional and the Astor margin is small and sensitive to wind. California's storm is still under watches only.
 
 ## Inbox
 
