@@ -16,7 +16,7 @@
 
 Construction rule #22: every futures figure above names its contract; none is used as a graded level.
 
-## 1. Tradeability answers (inbox 4 plus two BOARD action signals)
+## 1. Tradeability answers (inbox 5 plus two BOARD action signals; FALCON arrived mid-session)
 
 | # | From | Finding (theirs) | Answer | Why | What would reopen it |
 |---|---|---|---|---|---|
@@ -25,6 +25,7 @@ Construction rule #22: every futures figure above names its contract; none is us
 | 3 | REGINALD 21:28 | United Fidelity first market test Monday; KRE-relative-to-SPY candidate NOT-FIRED, graded WEAK (about 80% no transmission Monday, unscored) | **NO CARD** | The candidate's own grade is WEAK; its trigger (KRE more than 3 points under SPY 11/27 → 11/30 with deposits or funding named as the cause; or the bank preferred basket down 2%+ by Wed 12/02) has not fired. A Monday gap-down entry would buy puts on a red day (root rule #6). Will's bank puts (WAL, VLY, FLG, KRE) already ride one shared falsifier (`combo:bear-premise-erosion`), so a new KRE put adds to that bet rather than spreading it. Union County Savings Bank has nothing listed. | REGINALD's T1 or T2 fires (Monday close or the 12/02 preferred window). Then a construction read on the following green session, sized against the existing bank-put cluster. |
 | 4 | MIDAS 21:25 | Gold M1 score 4 → 2 under WQ-763 B (December gold under $4,050 with real 10Y ≥ 2.40% on every session 11/10 → 11/27); MIDAS: not a trade signal, GLD lean NEUTRAL | **NO CARD** | A re-labelling of prices already known, as MIDAS says; it gives no direction. GLD $334.40 [11/27] on the mirror's 18 shares (11/18 capture, position truth off-repo) is 18 × 334.40 = $6,019.20 against basis $6,730.67, −$711.47 (−10.6%), IF still held. The GLD management card's lines stay Will's choices; no sell content. | MIDAS turns its three-month lean to a direction, or Will asks for a gold expression. |
 | 5 | BOARD SIG-W-20261130-007 (+ correction -008) | One creator's unreproduced 2002–2026 backtest: 0.5% a month in 2-month SPX puts 30% out of the money, sold at 50x; buying only when VIX was under 20 did best (12.3% a year, 24% worst drawdown) | **NO CARD; no rule change** | It argues for what root rule #6 and its break test already say: buy convexity when it is cheap, not after fear arrives. VIX is above 20 on every session basis (23.81 [11/27, provisional], 28.29 [11/25]), so even its own rule would not be buying index puts now. One creator, two crashes shared across three indices; not evidence enough to change how this desk times or sizes puts. | VIX closes under 20 with an index-put idea on the table; then this is a supporting input on timing, never the reason. |
+| 6 | FALCON (arrived 22:45 EST, stamped "about 22:53 ET") | Houthi claims on Saudi gas plants (Shedgum, Uthmaniyah, Hawiyah) and Iranian mine claims: CLAIM ONLY, no confirmation; FALCON: no investment implication; confirmation of gas-plant damage by 12/06 about 15%, a stated crude or condensate loss about 4% (unscored) | **NO CARD** | Same answer as row 2, now from the security owner as well: nothing confirmed, FALCON's production rung NOT FIRED, and the Brent roll (BZG27 $91.60 vs BZF27 $95.63, Sunday evening) puts about $4 of fake move on any continuous chart Monday (construction rule #22). A 4% chance of a stated supply loss does not pay for premium on an oil tail, and Will's USO legs already carry that tail. | Aramco or SPA states gas-plant damage with a crude or condensate curtailment, a gas-oil separation plant is named, or a named hull is mined (FALCON's invalidators). |
 
 ## 2. CATO RC29-1 carried (DEWEY's weak-bank pool)
 
@@ -55,6 +56,6 @@ Monday checks: CRWV close ≥ $48.00 on a green day ($44.15 [11/27] needs +8.7%)
 2. **The FRED 11/27 high-yield cells** (HY, CCC, BB), Monday morning (time uncertain: the 11/24 cell posted about 10:22 ET 11/25, the 11/25 cell 12:37 ET 11/27). This decides the VIX-leg card. **Wake TERRY once, after it posts and before 15:30 ET,** so a card can reach Will before the close.
 3. **LIQUID's CoreWeave 5Y read** from the 11/27 DTCC file (and 11/30 if the session is long enough), before the 16:00 ET close: gates any CRWV entry.
 4. **REGINALD's Monday close read** only if T1 fires or is within reach (his own stated rule).
-5. **BRENT** only if an operator confirms Saudi west-coast damage.
+5. **BRENT / FALCON** only if an operator confirms Saudi damage (west-coast export points, or a gas plant with a crude or condensate curtailment).
 
 A Monday TERRY session owes: rows 2 and 3 above, the VIX chain on the day, the CRWV close against $48 and its kill list, and the tradeability reads of whatever SAM and REGINALD send. If the HY cell is under 376 and LIQUID has nothing new, the Monday session is a five-minute NOT MET.
