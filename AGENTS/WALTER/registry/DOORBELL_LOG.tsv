@@ -783,3 +783,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-11-29	HANS	SIG-W-20261129-016	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 23:58Z; HANS last session 11/29 afternoon (board_log 18:50Z); ROUTINE, HANS Monday session
 2026-11-30	FALCON	SIG-W-20261130-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 00:48Z (only prome-85 live); Iran full sweep PRIORITY
 2026-11-30	BRENT	SIG-W-20261130-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 00:48Z (only prome-85 live); Ras Tanura and Jazan restart asks
+2026-11-30	CORAL	SIG-W-20261130-002	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 00:59Z (only prome-85, idle); ROUTINE follow-up to IMMEDIATE 007; CORAL Monday session per PROME

@@ -1,3 +1,19 @@
+## 2026-11-30T00:59:50Z TIER 2 CLOSEOUT AT SESSION END — WALTER walter-5b, desktop, Will's word 19:58 ET ('okay lets close out here WALTER')
+
+Work after the 00:26:05Z full closeout, on Will's 19:36 ET 'work on anything still open':
+- **Iran full sweep:** three Rule 9 helpers marked P or S, plus an OWN IMO read. Card 20261130-001, PRIORITY FALCON/BRENT. Record research/2026-11-30_iran-full-sweep/. The anchor header was replaced and the old one rotated verbatim to IRAN_WAR_HISTORY; next sweep about 12/07. Guard check: ADD#14 naming applied, and ADD#20 wording applied to the Houthi-Saudi truce claim.
+- **Houthi follow-up:** no Saudi or Aramco confirmation. Brent at the Sunday reopen: BZF27 94.95 vs 95.44 Friday.
+- **Spain:** the Interior Ministry site returned 403 and was not evaded. El Segundo is still unknown.
+- **Carries closed:** Car-Mart (Chapter 11 on 11/24, already carded 20261124-003) and Micron Taoyuan (no restart found).
+- **WQ-P1 and WQ-P2:** proposed to Will, approved 19:55 ET ('approve both') and landed in 4724820819:
+  - WQ-P1: staleness_sweep.py exclusion; before/after 457 to 454 candidates.
+  - WQ-P2: CHECKLIST v0.58, with THRESHOLD_SCAN v0.58 lockstep, the STATE.md row and the boot basis re-attested.
+- **Session-end re-checks** (per the session note: re-run scans before saying caught up): intake 0 new; bookmarks 0 new; dropzone 0.
+- **PROME packet 2026-11-29_from-PROME_closeout-memo-answers.md consumed:** no wake tonight; Paraguay stays in small items. The MEMORY feedback line was updated.
+- **Flood:** the NWS Melbourne St. Johns updates were carded as 20261130-002, ROUTINE CORAL; flood alerts marked.
+
+Commits: 6456e96dca, 5d3babd0ba, 4724820819, plus this closeout. This entry supersedes nothing in the 00:26:05Z entry; it adds the work done after it.
+
 ## 2026-11-30T00:26:05Z TIER 2 FULL CLOSEOUT — WALTER walter-5b, desktop, Sun 11/29 evening, Will's word 19:22 ET ('okay lets do the WALTER full close out')
 
 Session since the 20:34:00Z light closeout: Will asked 18:54 ET whether inbox and bookmarks were caught up; they were not (Research-Intake 22:11Z collection rewrote the day's batch, 5 new breaches; 2 new X bookmarks). Batches BM-20261129-03 (2) and -04 (81) dispositioned and closed; intake marked through data/2026-11-29/news.json; bookmarks marked. Cards 015 (PRIORITY Houthi claim, Jeddah port and Saudi gas plants), 016 (Spain result, HANS; closes the 7i calendar row), 017 (small items incl. Will's QQQ bookmarks, checked). Commits 2142ef7b4b, 13f45c3086, 31a056d568 on origin. Full closeout: staleness sweep registry/STALENESS_SWEEP_2026-11-29.tsv (47 new candidates, 0 tags); REGISTRY step 13 (10 desks mirrored plus WALTER); STATUS re-cut; MEMORY session note rotated; LAST_COMPLETION rewritten. Three light-closeout breadcrumbs below (11/28 03:44:58Z walter-dd, 11/29 18:52:00Z walter-3c, 11/29 20:34:00Z walter-5b) are cleared by this entry.

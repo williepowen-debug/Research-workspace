@@ -1,15 +1,25 @@
 # WALTER — LAST COMPLETION
 
-Updated 2026-11-30T00:26:05Z, Claude Code Opus 5.5 (claude-opus-5-5), WALTER session walter-5b on the desktop. **Tier 2 FULL closeout** on Will's word (19:22 ET, 'okay lets do the WALTER full close out'). It clears the three light breadcrumbs stacked since the 11/27 full closeout (walter-dd 11/28 03:44:58Z, walter-3c 11/29 18:52:00Z, walter-5b 11/29 20:34:00Z). Boot receipt: research/2026-11-29_walter-5b/BOOT-RECEIPT.md. The prior record is verbatim at research/2026-11-29_walter-5b/LC-ROTATED.md and, through it, the earlier rotations (research/2026-11-29_boot/LC-ROTATED.md). Open items there stay binding unless closed below.
+Updated 2026-11-30T00:59:50Z (session end; the Tier 2 full closeout ran 2026-11-30T00:26:05Z and its post-closeout work is folded in below), Claude Code Opus 5.5 (claude-opus-5-5), WALTER session walter-5b on the desktop. **Tier 2 FULL closeout** on Will's word (19:22 ET, 'okay lets do the WALTER full close out'). It clears the three light breadcrumbs stacked since the 11/27 full closeout (walter-dd 11/28 03:44:58Z, walter-3c 11/29 18:52:00Z, walter-5b 11/29 20:34:00Z). Boot receipt: research/2026-11-29_walter-5b/BOOT-RECEIPT.md. The prior record is verbatim at research/2026-11-29_walter-5b/LC-ROTATED.md and, through it, the earlier rotations (research/2026-11-29_boot/LC-ROTATED.md). Open items there stay binding unless closed below.
 
 ## RESUME — do these first
 
-**Where it stands:** there has been no US session since the 13:00 ET 11/27 close. The next session is Mon 11/30 (Brent January expires; month-end). **Refresh VIX and S&P before the first reply in market hours.** Research-Intake is marked through data/2026-11-29/news.json (collector 22:11Z 11/29). X bookmarks are marked through the head check at 23:54:11Z. Inbox and dropzone hold 0. BOARD 2,436.
+**Where it stands:** there has been no US session since the 13:00 ET 11/27 close. The next session is Mon 11/30 (Brent January expires; month-end). **Refresh VIX and S&P before the first reply in market hours.** Research-Intake is marked through data/2026-11-29/news.json (collector 22:11Z 11/29; re-checked 00:58Z, 0 new). X bookmarks: head check 00:58:41Z, 0 new. Inbox: one PROME packet consumed at session end (no wake tonight; Paraguay rule). Dropzone 0. BOARD 2,438.
 
-0. **Houthi claim on Saudi Arabia (card 015, PRIORITY, FALCON/BRENT/HAWK action):** the Houthis claim strikes on Jeddah port and Eastern Province gas plants 11/29. BBC reports no Saudi confirmation and no known damage; the coalition hit Ras Isa. The named targets and the port-evacuation warning are secondary-only. **This becomes IMMEDIATE on an Aramco or SPA statement of damage at Shedgum, Al-Ahsa or Jeddah, a confirmed hit on a ship in a Saudi Red Sea port, or a port closure notice.** No action desk was live (L1-UNKNOWN). Wake recommendation sent to PROME: PROME/inbox/2026-11-29_from-WALTER_full-closeout-houthi-wake-and-combo-none.md. Search this at the next boot; do not only read it.
+0. **Houthi claim on Saudi Arabia (card 015, PRIORITY, FALCON/BRENT/HAWK action; PROME 19:47 ET: no wake tonight, PROME checks for confirmation at its next boot, DOCKET L1312):** the Houthis claim strikes on Jeddah port and Eastern Province gas plants 11/29. BBC reports no Saudi confirmation and no known damage; the coalition hit Ras Isa. The named targets and the port-evacuation warning are secondary-only. **This becomes IMMEDIATE on an Aramco or SPA statement of damage at Shedgum, Al-Ahsa or Jeddah, a confirmed hit on a ship in a Saudi Red Sea port, or a port closure notice.** No action desk was live (L1-UNKNOWN). Wake recommendation sent to PROME: PROME/inbox/2026-11-29_from-WALTER_full-closeout-houthi-wake-and-combo-none.md. Search this at the next boot; do not only read it.
 0b. **Spain (card 016, HANS):** PP plus Vox hold about 185 of 350 at about 94% counted, and Sanchez conceded per BBC. The Interior Ministry has not been read. The formal count with votes from abroad runs from 12/4. A seat change that takes PP plus Vox below 176 is a correction card.
 0c. **California storm Mon night to Tue (cards 011, 014):** watches only. A Flash Flood Emergency or a record river level is IMMEDIATE (7j).
-1. **St. Johns OBSERVED above record (card 007, IMMEDIATE):** Sanford 9.11 and DeLand 6.41 at 19:30Z 11/29 (records 8.96, 6.33; NWPS provisional). NWS forecast maxima: Sanford 9.2, DeLand 6.6. CORAL wakes Monday at its own row (PROME, on CORAL's weekend rule). **Tell PROME at once (it wakes CORAL and AEOLUS) if a warning names an apartment or condo building, or Sanford is observed or forecast at 9.5 ft.** Run flood_alerts.py at every boot and closeout (0 new at 00:00Z 11/30).
+1. **St. Johns OBSERVED above record (card 007, IMMEDIATE; update card 20261130-002 ROUTINE CORAL).** NWS Melbourne, 19:32 and 19:35 ET 11/29:
+   - DeLand 6.4 ft at 18:30 ET (record 6.33); crest 6.6 early this week, then steady 6.4 to 6.6.
+   - Astor 4.3 ft, forecast 4.4. **NWS's 4.5 ft line is where water enters homes on Riverview Drive and Claire Street.**
+   - Sanford 9.11 (NWPS 23:30Z).
+
+   CORAL wakes Monday at its own row. **Tell PROME at once (it wakes CORAL and AEOLUS) if:**
+   - a warning names an apartment or condo building;
+   - Sanford is observed or forecast at 9.5 ft; or
+   - Astor is observed or forecast at 4.5 ft.
+
+   Run flood_alerts.py at every boot and closeout (marked 00:59Z 11/30).
 2. **United Fidelity (cards 020, 022, 002, 003, 008):** watch:
    - KRE and regional banks at Monday's open;
    - First Citizens' 8-K about 12/03;
@@ -105,12 +115,17 @@ Unchanged. Verbatim at research/2026-11-11_light-closeout/LC-ROTATED.md § OPEN 
 Tier 2 FULL closeout, walter-5b, desktop, Sun 11/29 evening. Publication is not consumption.
 - Retirement review: the newly 60-day files only; nothing eligible.
 - Weekday, owner and memory reviews were done by hand as stated. A selected PASS is not the full procedure.
-- Selected checks: closeout_run full, research/2026-11-29_walter-5b/closeout-full/checks.json.
+- Selected checks: closeout_run full, research/2026-11-29_walter-5b/closeout-full/checks.json; session-end rerun with --spec-changed at research/2026-11-30_iran-full-sweep/closeout-end/checks.json.
   - PASS: receipt (92 of 92), read-cap (rc 0; HANS THRESHOLDS.tsv rotate-tier, HANS owns), archives, weekdays, basis, reads.
   - Orphans ADVISORY: the PROME packet, committed in this closeout.
   - Ledger-nudge REVIEW: event-driven fire logs; no fire this session, so nothing owed.
   - Doctor REVIEW, 2 MEDs, both known and carried: the newsweep feed is degraded; 7 deliveries are unconsumed for more than 2 days (CATO 1 ACTION, the mis-route for PROME; BARON 3; YEYOU 3).
   - The staleness and breadcrumb MEDs cleared.
+- Session-end rerun (research/2026-11-30_iran-full-sweep/closeout-end/checks.json):
+  - PASS: receipt, read-cap, archives, weekdays, basis (MATCH 28), memory lines.
+  - **reads UNKNOWN:** WALTER's READS attestation is dated 11/27, before CHECKLIST v0.58. Re-attestation packet to PROME: PROME/inbox/2026-11-29_from-WALTER_reads-reattestation-checklist-v058.md.
+  - Doctor: the same 2 known MEDs.
+  - Orphans: the BOARD and handoff paths are WALTER's own dispatch outputs, committed under step 16 scope.
 - Root session-end steps:
   - 1b orphan: packet committed.
   - 1c consumer: no superseded figure.
@@ -133,7 +148,8 @@ Tier 2 FULL closeout, walter-5b, desktop, Sun 11/29 evening. Publication is not 
   {"commit": "757c3b6c82", "state": "published", "note": "20261129-013"},
   {"commit": "8c19b47528", "state": "published", "note": "20261129-014 (walter-5b)"},
   {"commit": "2142ef7b4b", "state": "published", "note": "20261129-015 to -017 (walter-5b)"},
-  {"commit": "6456e96dca", "state": "published", "note": "20261130-001 Iran full sweep (walter-5b, after full closeout)"}
+  {"commit": "6456e96dca", "state": "published", "note": "20261130-001 Iran full sweep (walter-5b, after full closeout)"},
+  {"commit": "4724820819", "state": "published", "note": "WQ-P1 staleness_sweep.py and WQ-P2 CHECKLIST v0.58 (Will 19:55 ET)"}
  ],
  "delivery": {
   "signal_date": "20261129",
