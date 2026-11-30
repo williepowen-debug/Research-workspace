@@ -797,3 +797,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-11-30	HENRY	SIG-W-20261130-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents (prome-54 only); ROUTINE small items
 2026-11-30	VULCAN	SIG-W-20261130-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents (prome-54 only); ROUTINE small items
 2026-11-30	HOMER	SIG-W-20261130-013	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents (prome-54 only); ROUTINE, Will bookmark
+2026-11-30	FALCON	SIG-W-20261130-014	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 03:38Z (prome-54, brent-1f, midas-15, reginald-d0); ROUTINE claim-only follow-up to 012
