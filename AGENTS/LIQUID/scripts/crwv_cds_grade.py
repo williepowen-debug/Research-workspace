@@ -5,12 +5,13 @@ upfront on the 500bp fixed coupon to a CONVENTIONAL SPREAD. Born 2026-09-26 (LIQ
 
     python3 crwv_cds_grade.py CACHE_DIR YYYY-MM-DD [YYYY-MM-DD ...]
     (downloads any missing daily ZIP into CACHE_DIR; reads ALL the files as one set; prints every live
-    CoreWeave print grouped by EXECUTION date, FINAL only when every day's file through the 2nd later business day is read; else PROVISIONAL)
+    CoreWeave print grouped by EXECUTION date; every date PROVISIONAL, no FINAL label (dropped 11/30))
     python3 crwv_cds_grade.py --selftest
     2026-11-29 repair (KB-LIQ-168): rows matched by name OR RED 239FAV* OR ISIN US21873S*; cancels and
     corrections applied across every file read. Give the trade date AND the following daily files (weekend
     files included) so late cancels are seen. IMPLEMENTED + TESTED 11/29; independent read owed (gate input).
-    2026-11-30 repair (PROME independent read 11/30): finality counts business days (SIFMA holidays excluded),
+    2026-11-30 (second independent read, DEFECT): the FINAL label is DROPPED; each print shows its first file.
+    Earlier 11/30 repair (PROME independent read 11/30): finality counts business days (SIFMA holidays excluded),
     needs every calendar file in the span read, and a cancel naming a correction is order-proof. IMPLEMENTED +
     TESTED 11/30; NOT independently verified.
 
@@ -137,7 +138,7 @@ def crwv_rows(rs):
     # 2026-11-30 repair (PROME independent read, finding 3): the id->root map is built to a fixpoint BEFORE any
     # cancel is applied, so a cancel whose timestamp sorts before the correction it names still kills the root.
     rs = sorted(rs, key=lambda x: (x.get("Event timestamp") or "", x["Dissemination Identifier"]))
-    live = {x["Dissemination Identifier"]: x for x in rs if is_crwv(x) and x["Action type"] == "NEWT"}
+    live = {x["Dissemination Identifier"]: dict(x, _first=x.get("_file")) for x in rs if is_crwv(x) and x["Action type"] == "NEWT"}
     root = {i: i for i in live}
     fixes = [x for x in rs if x["Action type"] in FIX]
     grew = True
@@ -151,69 +152,56 @@ def crwv_rows(rs):
     for x in fixes:                               # latest correction (event time, then id) replaces the trade
         r = root.get(x["Original Dissemination Identifier"])
         if r is not None:
-            live[r] = dict(x, _corr=x["Action type"], _file=x.get("_file", live[r].get("_file")))
+            live[r] = dict(x, _corr=x["Action type"], _file=x.get("_file", live[r].get("_file")),
+                           _first=live[r].get("_first"))
     dead = {root[x["Original Dissemination Identifier"]] for x in rs
             if x["Action type"] in KILL and x["Original Dissemination Identifier"] in root}
     return [(i, x) for i, x in live.items() if i not in dead]
 
 
-# US bond-market full closes (SIFMA recommendation) on which DTCC still posts a file that carries no session.
-# 2026-11-30 repair (finding 1): the Thanksgiving 11/26 file had been counted as a weekday file. Dates beyond
-# HOLIDAYS_THROUGH are never graded final (fail closed: extend the table before then).
-HOLIDAYS = {D(2026, 1, 1), D(2026, 1, 19), D(2026, 2, 16), D(2026, 4, 3), D(2026, 5, 25), D(2026, 6, 19),
-            D(2026, 7, 3), D(2026, 9, 7), D(2026, 10, 12), D(2026, 11, 11), D(2026, 11, 26), D(2026, 12, 25),
-            D(2027, 1, 1), D(2027, 1, 18), D(2027, 2, 15), D(2027, 3, 26), D(2027, 5, 31), D(2027, 6, 18),
-            D(2027, 7, 5), D(2027, 9, 6), D(2027, 10, 11), D(2027, 11, 11), D(2027, 11, 25), D(2027, 12, 24)}
-HOLIDAYS_THROUGH = D(2027, 12, 31)
-NEED = 2   # later business-day files that must be read, with no unread calendar day before them
-
-
-def is_business(d):
-    return d.weekday() < 5 and d not in HOLIDAYS
-
-
-def finality(exec_day, file_days):
-    """(final, reason). Final only when every CALENDAR day's file from exec_day+1 through the NEED-th later
-    business day was read (weekend and holiday files too: late cancels land there), so a skipped or unreadable
-    file anywhere in that span holds the date PROVISIONAL (finding 2)."""
-    e, got = D.fromisoformat(exec_day), {D.fromisoformat(f) for f in file_days}
-    d, n = e, 0
-    while n < NEED:
-        d += dt.timedelta(1)
-        if d > HOLIDAYS_THROUGH:
-            return False, f"holiday table ends {HOLIDAYS_THROUGH}; cannot grade final"
-        if d not in got:
-            return False, f"file {d} not read ({n} of {NEED} later business-day files read without a gap)"
-        if is_business(d):
-            n += 1
-    return True, f"files through {d} read with no gap ({NEED} later business days)"
+# 2026-11-30 (PROME independent read of e62562b91e: DEFECT, 3 blocking): the FINAL label is DROPPED. The cached
+# files show cancels arriving three business days after the trade, a print can first publish days after its
+# execution date, and the trade date's own file can be missing; no file count settles finality. Every date prints
+# PROVISIONAL with the last file read; every print shows the file it first appeared in and the file of its
+# latest version. Finality, if ever needed, is a hand statement of which files were read.
+LATE_NOTE = "cancels have arrived 3 business days after the trade in these files; no date is labelled final"
 
 
 def main(cache, days):
     os.makedirs(cache, exist_ok=True)
-    rs, read = [], []
+    rs, read, unavailable = [], [], []
     for day in days:
         try:
             part = load(cache, day)
         except Exception as e:
             print(f"{day} UNAVAILABLE ({e}): cancels or corrections it carries are NOT applied")
+            unavailable.append(day)
             continue
         for x in part:
             x["_file"] = day
         rs += part
         read.append(day)
+        last_ev = max((x.get("Event timestamp") or "" for x in part), default="")
+        if D.fromisoformat(day).weekday() < 5 and (not part or last_ev < f"{day}T21:00"):
+            print(f"  WARN {day}: weekday file with {len(part)} rows, latest event {last_ev or 'none'} "
+                  f"(empty, partial or stale copy? a cached file over 1,000 bytes is never re-fetched)")
         print(f"file {day}: {len(part)} SEC credit rows")
     out = crwv_rows(rs)
     print(f"{len(read)} files read as one set; {len(out)} live CoreWeave prints (cancels/corrections applied "
           f"across all files; grouped by EXECUTION date)")
     by_day = {}
     for i, x in out:
-        by_day.setdefault(x["Execution Timestamp"][:10], []).append((i, x))
-    for day in sorted(set(read) | set(by_day)):
+        ex = (x.get("Execution Timestamp") or "")[:10]
+        try:
+            D.fromisoformat(ex)
+        except ValueError:
+            ex = "no-execution-date"
+        by_day.setdefault(ex, []).append((i, x))
+    for day in sorted(set(read) | set(by_day) | set(unavailable)):
         prints = by_day.get(day, [])
-        fin, why = finality(day, read)
-        tag = f"  FINAL ({why})" if fin else f"  PROVISIONAL ({why})"
-        scope = "" if day in read else "  (trade date outside the files requested; reported late)"
+        tag = f"  PROVISIONAL (last file read {max(read) if read else 'none'}; {LATE_NOTE})"
+        scope = ("" if day in read else "  (trade date's own file requested but UNAVAILABLE: prints from it are missing)"
+                 if day in unavailable else "  (trade date outside the files requested; reported late)")
         print(f"{day} executed: {len(prints)} live CoreWeave prints{tag}{scope}")
         for i, x in sorted(prints, key=lambda p: p[1]["Execution Timestamp"]):
             n = x["Notional amount-Leg 1"]
@@ -227,7 +215,10 @@ def main(cache, days):
                 print(f"  {x['Execution Timestamp'][:16]}Z id {i} — no readable maturity, skipped")
                 continue
             if mat.day != 20: flags.append("NONIMM")
-            trade = D.fromisoformat(x["Execution Timestamp"][:10])
+            if day == "no-execution-date":
+                print(f"  id {i} — no readable execution date, not converted {flags}")
+                continue
+            trade = D.fromisoformat(day)
             try:
                 notl = float(n.replace(",", "").replace("+", ""))
                 c = float(x["Fixed rate-Leg 1"])
@@ -240,7 +231,12 @@ def main(cache, days):
             sd = conv_spread(U, c, trade, mat, dirty=True) * 1e4
             print(f"  {x['Execution Timestamp'][:16]}Z id {i} mat {mat} {n:>11} cpn {c*1e4:.0f} "
                   f"upfront {U*100:6.2f}pt -> {s:5.0f}bp (dirty {sd:5.0f}) {','.join(flags)} {x.get('_corr','')}"
-                  f" [file {x.get('_file','?')}]")
+                  f" [first file {x.get('_first','?')}; latest version file {x.get('_file','?')}]")
+
+
+def tempfile_dir():
+    import tempfile
+    return tempfile.TemporaryDirectory()
 
 
 def selftest():
@@ -289,17 +285,49 @@ def selftest():
            row("CORR", "L-c1", o="L", ev="2026-11-24T17:00:00Z")]
     check("chain: a correction of a correction maps to the root and the later one wins",
           dict(crwv_rows(rs3)).get("L", {}).get("Dissemination Identifier") == "L-c2")
-    f = lambda e, fs: finality(e, fs)[0]
-    check("holiday: 11/24 with 11/25 and 11/26 (Thanksgiving) read is PROVISIONAL",
-          not f("2026-11-24", ["2026-11-24", "2026-11-25", "2026-11-26"]))
-    check("holiday: 11/24 with 11/25, 11/26 and 11/27 read is final", f("2026-11-24", ["2026-11-25", "2026-11-26", "2026-11-27"]))
-    check("gap: 11/24 with 11/25 missing but 11/26-12/01 read is PROVISIONAL",
-          not f("2026-11-24", ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]))
-    check("weekend: 11/27 with only 11/28-29 read is PROVISIONAL", not f("2026-11-27", ["2026-11-28", "2026-11-29"]))
-    check("weekend gap: 11/27 with 11/30 and 12/01 read but 11/29 missing is PROVISIONAL",
-          not f("2026-11-27", ["2026-11-28", "2026-11-30", "2026-12-01"]))
-    check("ordinary: 11/27 with 11/28 to 12/01 read is final", f("2026-11-27", ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-01"]))
-    check("table end: a date past the holiday table is never final", not f("2027-12-30", ["2027-12-31", "2028-01-01", "2028-01-03", "2028-01-04"]))
+    lv = dict(crwv_rows(rs))
+    check("provenance: a late re-report shows its first file (11/27), not the execution date", lv.get("H", {}).get("_first") == "2026-11-27")
+    check("provenance: a corrected trade keeps the NEWT's first file", lv.get("F", {}).get("_first") == "2026-11-24")
+    import contextlib
+    buf = io.StringIO()
+    cols = ["Action type", "Dissemination Identifier", "Original Dissemination Identifier", "Underlying Asset Name",
+            "UPI Underlier Name", "Underlier ID-Leg 1", "Event timestamp", "Execution Timestamp", "Notional amount-Leg 1",
+            "Non-standardized term indicator", "Package indicator", "Expiration Date", "Fixed rate-Leg 1",
+            "Other payment amount", "Other payment type"]
+    fx = {"2026-11-24": ["NEWT", "P1", "", "CoreWeave;Inc.", "", "", "2026-11-24T21:07:00Z", "2026-11-24T21:07:00Z",
+                         "2,000,000", "FALSE", "FALSE", "2031-12-20", "0.05", "467000", "UFRO"],
+          "2026-11-25": ["NEWT", "Q1", "", "COREWEAVE;INC.", "", "", "2026-11-25T15:00:00Z", "2026-11-25T15:00:00Z",
+                         "1,000,000", "FALSE", "FALSE", "2031-12-20", "0.05", "230000", "UFRO"]}
+    days = ["2026-11-24", "2026-11-25"] + [f"2026-11-{d}" for d in (26, 27, 28, 29, 30)] + ["2026-12-01", "2026-12-02"]
+    with tempfile_dir() as td:
+        for day in days:                          # a fixture file for EVERY day read: no network in the selftest
+            sio = io.StringIO()
+            w = csv.writer(sio); w.writerow(cols)
+            if day in fx: w.writerow(fx[day])
+            with zipfile.ZipFile(os.path.join(td, f"sec_{day.replace('-', '_')}.zip"), "w") as z:
+                z.writestr("x.csv", sio.getvalue() + " " * 1200)
+        with contextlib.redirect_stdout(buf):
+            main(td, days)
+    out = buf.getvalue()
+    check("label: with a week of later files read, no line says FINAL and the prints are PROVISIONAL",
+          "FINAL" not in out and out.count("PROVISIONAL") >= 2 and "id P1" in out and "first file 2026-11-24" in out)
+    check("missing information: an empty weekday file is WARNed (11/30 fixture has 0 rows)", "WARN 2026-11-30" in out)
+    buf2 = io.StringIO()
+    with tempfile_dir() as td:                    # the trade date's own file unreadable (reader's M2)
+        for day in days:
+            sio = io.StringIO(); w = csv.writer(sio); w.writerow(cols)
+            if day in fx: w.writerow(fx[day])
+            path = os.path.join(td, f"sec_{day.replace('-', '_')}.zip")
+            if day == "2026-11-24":
+                open(path, "wb").write(b"<html>not a zip</html>" * 100)
+                continue
+            with zipfile.ZipFile(path, "w") as z:
+                z.writestr("x.csv", sio.getvalue() + " " * 1200)
+        with contextlib.redirect_stdout(buf2):
+            main(td, days)
+    check("missing information: an unreadable trade-date file is named UNAVAILABLE, not 'outside the files requested'",
+          "2026-11-24 executed: 0 live CoreWeave prints" in buf2.getvalue()
+          and "requested but UNAVAILABLE" in buf2.getvalue() and "outside the files requested" not in buf2.getvalue())
     import tempfile
     with tempfile.TemporaryDirectory() as td:          # no network: a cached non-zip file of >1000 bytes
         with open(os.path.join(td, "sec_1999_01_01.zip"), "wb") as fh:
