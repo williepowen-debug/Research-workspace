@@ -385,3 +385,11 @@ Polymarket slugs **rot**: markets resolve at their end-date and drop off. Every 
 - **Files:** `tools/routine_check.py`, `SCHEDULED_RUNS.md` (Contract 5, Known limits: the 11/24 cause), `workbook/VX.tsv` (07 correction), `workbook/V5_NOV110_READS.tsv` (11/24 cause).
 - **Limits:** letters are hard-coded beside the VX rows (change both in one edit); NYSE holidays hard-coded for 2026; the default window is date-inclusive, so items graded earlier the same day reprint.
 - **Boot-impact:** step 2b output gains a BAND-SCAN section; a touch means grade it on its VX row and route per the signal table.
+
+### 2026-11-29 (night) — band-touch scan: DAEDALUS review findings 1-3 fixed
+- **Trigger:** DAEDALUS review `inbox/processed/2026-11-29_from-DAEDALUS_band-scan-review.md` (23:10 ET, three ACTION lines with counterexamples): the 0-touch line hid a live CLOB-pair Alert; the greedy collapse dropped an opposite-sign move inside a larger episode; the 2026-only holiday list would score 1/1/2027 as a read.
+- **What:** (1) both summary lines name the perimeter: ODDS_LOG.tsv only, CLOB pairs and other evidence outside, so 0 is never a clean VX-ORC-07 state; (2) only SAME-SIGN overlapping 48h pairs collapse; an opposite-sign pair inside a kept episode prints; (3) a read date in a year missing from `NYSE_CLOSED` prints CANNOT-EVALUATE and is not scored. Findings 4 (per-row windows) and 5 (letter copies) left as they are: errors run toward noise, not silence. rc unchanged (advisory).
+- **Tested (author, 2026-11-29 23:14 ET):** `tools/test_band_scan.py` ALL PASS: DAEDALUS's four-row fixture now prints +30.0 Critical and -20.0 Alert (the two +25 legs stay collapsed); own counterexample, two overlapping negatives inside a +30 episode, prints only the larger (-22.0); a 2027-01-04 read prints CANNOT-EVALUATE while a 2026-12-01 read still scores. Live `--since 2026-11-20` output: same 7 touches as before the edit, wording only. State: IMPLEMENTED · TESTED; not INDEPENDENTLY VERIFIED (diff offered to DAEDALUS).
+- **Files:** `tools/routine_check.py`, `tools/test_band_scan.py` (new, offline, temp dir only).
+- **Owed before 2027-01-01:** add the 2027 NYSE holidays to `NYSE_CLOSED` (until then 2027 reads print CANNOT-EVALUATE).
+- **Boot-impact:** BAND-SCAN lines are longer (perimeter text); a CANNOT-EVALUATE line can now appear.

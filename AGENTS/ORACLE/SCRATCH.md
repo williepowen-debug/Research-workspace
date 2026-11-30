@@ -11,7 +11,8 @@
 
 - Inbox 3/3 drained (census 1 + 2 to 0 + 0): PROME grade check (DOCKET L1328 item 2) done: the VX-ORC-07 CLOB pair re-read and saved as `domain/sources/2026-11-30_clob-pause-by-1130_prices-history.tsv`; reproduces exactly; grade stands; KB-ORC-172; VX-ORC-07 restated. WALTER 010 (item 9, Mullin: Kalshi 43 from 49; KB-ORC-171) and 011 (Starlink correction, FALCON's; noted).
 - Reads: KB-ORC-167 (Fed), 168 (Iran re-read against WALTER's 11/30 sweep; closes the 11/11 carry on PROME's NOW page), 169 (shutdown), 170 (BoJ, pre-press-conference).
-- Packets: TERRY (shutdown and BoJ, tradeability read) and SAM (BoJ odds). STATUS targeted; NEXUS_BRIEF refreshed. Commits: see `PROME/inbox/2026-11-29_from-ORACLE_sunday-night.md`.
+- DAEDALUS band-scan review (arrived 23:10 ET, a fourth inbox item): findings 1-3 fixed in `tools/routine_check.py`, fixture test `tools/test_band_scan.py` ALL PASS.
+- Packets: TERRY (shutdown and BoJ, tradeability read), SAM (BoJ odds), DAEDALUS (fix diff). STATUS targeted; NEXUS_BRIEF refreshed. Commits: see `PROME/inbox/2026-11-29_from-ORACLE_sunday-night.md`.
 
 ## NEXT SESSION (dated, priority-flagged)
 
@@ -23,7 +24,7 @@
 - **🟠 Thu 12/3:** coverage sweep due. **12/04:** November U3 (Kalshi >4.1 39 / >4.2 11 at 11/30). **12/09:** FOMC; VX-ORC-12 retires either way. **12/10:** November CPI (Kalshi >3.6 72 / >3.7 22). **12/11–12/12:** funding lapse (KB-ORC-169; re-read in the week of 12/7).
 - **🟡 Combination reviews:** 11/30 strike-vs-oil, diplomacy-drift, ai-unwind-read · 12/10 bank-book-depth, venue-legal-risk, polymarket-integrity · 12/11 print-miss-direction.
 - **🟡 12/15:** Kalshi gap-fill quarterly re-check (WQ-305). Bank-failure relist: add its F-1 row at resolution.
-- **🟡 Replies still owed TO ORACLE:** DAEDALUS (routine_check review).
+- **🟡 DAEDALUS routine_check review ANSWERED 11/29 23:10 ET; findings 1-3 fixed the same night** (MAINTENANCE 2026-11-29 night; IMPLEMENTED · TESTED, diff offered to DAEDALUS for a re-read). **Before 2027-01-01:** add the 2027 NYSE holidays to `NYSE_CLOSED` in `tools/routine_check.py`.
 - **🟡 Still unowned:** WQ-599 daily-grading owner (open by Will's C ruling, 11/06).
 
 ## CARRY-FORWARD

@@ -70,12 +70,19 @@ def main():
 #   VX-ORC-12  Dec FOMC +25 leg, read < 50.0 (de-alert leg; Alert is the held state)
 #   VX-ORC-07  any tracked market, two log rows <= 48h apart, |move| > 10 (Alert) / > 20 (Critical)
 # A read = the first ODDS_LOG row of an ET business day (NYSE calendar), both legs liq >= $5K.
-# 48h pairs: overlapping pairs on one slug collapse to the largest (episodes, not sub-pairs).
+# 48h pairs: overlapping SAME-SIGN pairs on one slug collapse to the largest (episodes, not sub-pairs);
+# an opposite-sign pair inside a kept episode is printed too (DAEDALUS review 2026-11-29, finding 2).
+# Perimeter: ODDS_LOG.tsv only. CLOB pairs (admitted by WQ-439 A) and any other evidence are outside it,
+# so a 0 here never certifies a clean VX-ORC-07 state (finding 1). Read dates in a year with no NYSE_CLOSED
+# calendar print CANNOT-EVALUATE, never a read (finding 3).
 # ---------------------------------------------------------------------------------------------
 VX = os.path.join(WB, "VX.tsv")
 LIQ_MIN = 5000.0
 NYSE_CLOSED = {dt.date(2026, m, d) for m, d in
                [(1, 1), (1, 19), (2, 16), (4, 3), (5, 25), (6, 19), (7, 3), (9, 7), (11, 26), (12, 25)]}
+NYSE_YEARS = {d.year for d in NYSE_CLOSED}
+PERIMETER = ("scope: ODDS_LOG.tsv rows only; CLOB pairs and any other evidence are OUTSIDE this scan, "
+             "so read the VX-ORC-07 row itself before calling a state clean")
 READ_BANDS = [  # (row, slug test, [(test, label)])
     ("VX-ORC-04", lambda s: s.startswith("will-wti-reach-110-in-"),
      [(lambda p: p >= 60.0, "Critical-arming read >= 60.0"), (lambda p: p >= 40.0, "Alert-arming read >= 40.0")]),
@@ -116,13 +123,21 @@ def band_scan(since):
     start = dt.datetime.combine(since, dt.time(), ET)
     touches = []
     # Read bands: first row per slug per ET business day.
-    seen = set()
+    seen, no_calendar = set(), set()
     for t, slug, label, p, liq in sorted(rows):
         d = t.astimezone(ET).date()
         if (slug, d) in seen:
             continue
         seen.add((slug, d))
-        if t < start or d.weekday() >= 5 or d in NYSE_CLOSED:
+        if t < start or d.weekday() >= 5:
+            continue
+        if d.year not in NYSE_YEARS:
+            if d not in no_calendar:
+                no_calendar.add(d)
+                touches.append((t, f"CANNOT-EVALUATE  {d}: no NYSE holiday calendar for {d.year} in NYSE_CLOSED; "
+                                   "reads on this date are not scored (add the year's holidays)"))
+            continue
+        if d in NYSE_CLOSED:
             continue
         for row, test, bands in READ_BANDS:
             if test(slug):
@@ -148,7 +163,7 @@ def band_scan(since):
                     cands.append((abs(mv), L[i], L[j], mv))
         kept = []
         for c in sorted(cands, key=lambda c: -c[0]):
-            if all(not (c[1][0] < k[2][0] and k[1][0] < c[2][0]) for k in kept):
+            if all(not (c[1][0] < k[2][0] and k[1][0] < c[2][0]) or (c[3] > 0) != (k[3] > 0) for k in kept):
                 kept.append(c)
         for _, a, b, mv in kept:
             band = "Critical >20" if abs(mv) > 20 else "Alert >10"
@@ -172,9 +187,9 @@ def bands_main(argv):
         print("  " + line)
     if touches:
         print(f"BAND-SCAN {len(touches)} TOUCH(ES) since {since}: grade each on its VX row, route per the "
-              "signal table (48h >10pp -> PROME triage), then bump the row's Updated.")
+              f"signal table (48h >10pp -> PROME triage), then bump the row's Updated. ({PERIMETER})")
     else:
-        print(f"BAND-SCAN 0 touches since {since}.")
+        print(f"BAND-SCAN 0 touches since {since} ({PERIMETER}).")
 
 
 if __name__ == "__main__":
