@@ -20,6 +20,8 @@ word_count: 607
 dispatch_note: "Small-items card (step 10.6), one video, claims triaged one by one; combo:MIDAS/gold-drawdown for item 1, combo:none for the rest. Unverified claims go to owners as claims. Iran anchor fresh (00:45Z)."
 event_window: "open"
 ---
+> ⚠️ **CORRECTED by SIG-W-20261130-011 (item 6 only):** the Starlink claim is NOT an inversion. The Washington Post reported that Iran used Starlink in military operations against US forces (classified report to Hegseth, two people familiar); SpaceX calls it 'patently false', the Pentagon is 'not aware' of such a report. A disputed major-outlet report. The rest of this card stands.
+
 # Small items from a retail market video Will pasted (11/29): gold is deep in a drawdown, GLD 334.40 [11/27 close] 17.1% under its 200-day average and 32.6% under its 1/29 close high (video: 20% and 37%, spot/intraday basis); VIX 35.89 to 23.81 over the week, -33.7% (video: 7th largest weekly fall). UNVERIFIED and NOT FOUND by my search: 'Starlink used in attacks on US forces' (reporting found runs the other way) and a Saudi coalition 'war could end tomorrow' Reuters interview. Huang's Congress week claimed Dec 1 to 3. Most of the rest is already carded
 
 # Will's video, Sunday 11/29: claim-by-claim
