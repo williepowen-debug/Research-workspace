@@ -1,0 +1,142 @@
+omists
+Research Affiliates
+Research analysts
+Visiting scholars
+Events
+Conferences
+Global Perspectives
+Seminars
+Request a speaker
+Focus areas/topics
+ Surveys
+ Special Questions
+November 30, 2026
+Special Questions
+For this month’s survey, Texas business executives were asked supplemental questions on data center development. Results below include responses from participants from both the Texas Manufacturing Outlook Survey and Texas Service Sector Outlook Survey.
+ All
+ Manufacturing
+ Service sector
+ Comments
+ Texas Business Outlook Surveys 
+ Data were collected Nov. 16–24, and 287 Texas business executives responded to the surveys. 
+ Texas leads the nation in data center construction this year, and many types of firms are involved in the building, equipping and operating of these facilities—design and engineering, financing, real estate and legal services, transportation and logistics, supplying materials and equipment, and others. 
+ 1. Is your firm directly involved in the building, equipping or operating of data centers?
+ Just over 15 percent of responding Texas businesses report being directly involved in data center development, with the share slightly higher among manufacturers than services firms.
+ | 
+ | Nov. '26
+(percent)
+ | Yes 
+ | 16.0
+ | No 
+ | 84.0
+ NOTE: 287 responses.
+ 1a. How is your firm involved in the building, equipping or operating of data centers? Please select all that apply.
+ Manufacturers are largely involved in data center development through supplying construction materials and equipment, while services firms contribute primarily through design, engineering, legal and consulting services.
+ Downloadable chart 
+ 1b. Is your firm indirectly affected by the building, equipping or operating of data centers?
+ Apart from those directly involved, more than 20 percent of businesses note positive indirect effects from data center development, while just under 10 percent note negative effects.
+ | 
+ | Nov. '26
+(percent)
+ | Yes, positively 
+ | 18.3
+ | Yes, negatively 
+ | 5.8
+ | Yes, both positively and negatively 
+ | 3.6
+ | No 
+ | 72.3
+ NOTES: 224 responses. This question was only posed to those not directly involved in the building, equipping or operating of data centers.
+ 1c. In which way(s) has your firm been indirectly negatively affected? Please select all that apply.
+ Increased input cost pressures were the most widely reported negative spillover effect from data center development, followed by supply-chain disruptions and labor market impacts like increased wage pressure and difficulty hiring or retaining workers.
+ Downloadable chart 
+ 2. Over the next 12 months, how do you expect data center development to affect your firm’s business activity, on net? Please consider both direct and indirect effects.
+ Looking ahead, more than 40 percent of responding Texas businesses expect positive effects from data center development, with services firms more likely than manufacturers to anticipate a boost. Just over 10 percent of businesses said they expect a negative effect, and nearly half do not expect any impact on their firm’s business activity.
+ Downloadable chart 
+ Survey respondents were given the opportunity to also provide comments, which can be found in the Comments tab above.
+ Texas Manufacturing Outlook Survey 
+ Data were collected Nov. 16–24, and 68 Texas manufacturers responded to the survey. 
+ data files with a full history of results. -->
+ Texas leads the nation in data center construction this year, and many types of firms are involved in the building, equipping and operating of these facilities—design and engineering, financing, real estate and legal services, transportation and logistics, supplying materials and equipment, and others. 
+1. Is your firm directly involved in the building, equipping or operating of data centers?
+ | 
+ | Nov. '26
+(percent)
+ | Yes 
+ | 17.6
+ | No 
+ | 82.4
+ NOTE: 68 responses.
+1a. How is your firm involved in the building, equipping or operating of data centers? Please select all that apply.
+ | 
+ | Nov. '26
+(percent)
+ | Supplying construction materials and equipment
+ | 77.8
+ | Supplying IT equipment and technology (servers, computing and networking components, software, etc.)
+ | 22.2
+ | Real estate services (including land acquisition)
+ | 0.0
+ | Design, engineering, legal and consulting services
+ | 0.0
+ | Transportation and logistics
+ | 0.0
+ | Staffing and workforce services
+ | 0.0
+ | Operations and maintenance
+ | 0.0
+ | Financing and investment
+ | 0.0
+ NOTES: 9 responses. This question was only posed to those directly involved in the building, equipping or operating of data centers.
+1b. Is your firm indirectly affected by the building, equipping or operating of data centers?
+ | 
+ | Nov. '26
+(percent)
+ | Yes, positively 
+ | 11.8
+ | Yes, negatively 
+ | 9.8
+ | Yes, both positively and negatively 
+ | 3.9
+ | No 
+ | 74.5
+ NOTES: 51 responses. This question was only posed to those not directly involved in the building, equipping or operating of data centers.
+The following question was posed to those answering increased/decreased substantially to question 3.
+ 3a. What is the main factor driving the change in your firm’s operating margin over the past six months?
+ Respondents noting substantially increased operating margins
+ Primary metals
+ Tighter supply.
+ -->
+1c. In which way(s) has your firm been indirectly negatively affected? Please select all that apply. 
+ | 
+ | Nov. '26
+(percent)
+ | Supply-chain shortages or delays
+ | 57.1
+ | Increased wage pressures
+ | 42.9
+ | Difficulty hiring or retaining workers
+ | 28.6
+ | Increased utilities costs (electricity, water, etc.)
+ | 28.6
+ | Increased input cost pressures
+ | 14.3
+ | Increased commercial real estate prices (rent or for purchase)
+ | 0.0
+ NOTES: 7 responses. This question was only posed to those indirectly negatively affected by the building, equipping or operating of data centers.
+2. Over the next 12 months, how do you expect data center development to affect your firm’s business activity, on net? Please consider both direct and indirect effects. 
+ | 
+ | Nov. '26
+(percent)
+ | Significant positive effect 
+ | 9.5
+ | Slight positive effect 
+ | 22.2
+ | No effect 
+ | 50.8
+ | Slight negative effect 
+ | 12.7
+ | Significant negative effect 
+ | 4.8
+ NOTE: 63 responses.
+ Survey respondents were give

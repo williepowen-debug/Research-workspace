@@ -1,0 +1,482 @@
+our events
+ Visit our exhibits
+ Help us track the economy
+ Ask a question or find a contact
+ Do business with us 
+News and EventsCareers
+HomeEconomySurveysTexas Manufacturing Outlook Survey
+Economy 
+Economy home
+Data
+Regional data
+U.S. data
+International data
+Energy data
+DataBasics
+Research Data Center
+BigTex High-Performance Computing
+Regional
+Regional economy
+Texas 
+New Mexico 
+Louisiana 
+Dallas Fed surveys
+Agricultural
+Banking Conditions
+Dallas Fed Energy
+Texas Manufacturing
+Texas Service Sector
+Economic analysis
+Beige Book
+Economic Indicators
+Texas Economic Update
+Texas Employment Forecast
+Mexico and border region
+All regional analysis
+Southwest Economy
+U.S. 
+U.S. economy home
+Trimmed Mean PCE
+Market Value of Government Debt
+Weekly Economic Index
+All U.S. data
+International 
+Global Institute
+International economy 
+International House Price Database
+Database of Global Economic Indicators
+International data
+Energy 
+Center for Energy and the Economy
+Energy research
+Dallas Fed Energy Survey
+Energy in the Eleventh District
+Energy Indicators
+Energy slideshow
+Publications
+Dallas Fed Economics
+Southwest Economy
+Special reports
+Working papers
+More publications
+Our people
+Our people
+Leadership
+Economists
+Research Affiliates
+Research analysts
+Visiting scholars
+Events
+Conferences
+Global Perspectives
+Seminars
+Request a speaker
+Focus areas/topics
+ Texas Manufacturing Outlook Survey
+ Current report
+ Results table
+ Charts
+ Comments
+ Historical data
+ Special questions
+ November 30, 2026
+ Texas factory output growth slows sharply amid rising uncertainty
+ What’s new this month
+ For this month’s survey, Texas business executives were asked supplemental questions on data center development. Results below include responses from participants of the Texas Manufacturing Outlook Survey and the Texas Service Sector Outlook Survey. View individual results
+ -->
+ Special questions: Data center development
+ This month’s data release includes annual seasonal factor revisions. Once per year, the Federal Reserve Bank of Dallas revises the historical data for the Texas Manufacturing Outlook Survey after calculating new seasonal adjustment factors. Annual seasonal revisions result in slight changes in the seasonally adjusted series. Read more information on seasonal adjustment.
+--> 
+Texas manufacturing output growth slowed sharply in November, according to business executives responding to the Texas Manufacturing Outlook Survey. The production index, a key measure of state manufacturing conditions, fell 11 points to 4.4, a reading suggestive of a below-average pace of output expansion.
+Other measures of manufacturing activity were mixed. The capacity utilization index declined to 7.7 from 13.7, while the shipments index edged up three points to 11.7. The new orders index dropped sharply to -1.0 from 9.3, with the near-zero reading indicating little change in demand.
+Perceptions of broader business conditions continued to improve, though to a lesser extent. The general business activity index fell seven points to 6.8, and the company outlook index plunged to 3.3 from 16.1. The outlook uncertainty index jumped 10 points to 17.4, moving above its series average of 16.5.
+Labor market measures pointed to continued growth in employment and work hours. The employment index was unchanged at 11.6, while the hours worked index rose to 15.2 from 10.1.
+Price and wage pressures remained elevated, though growth in raw materials prices slowed notably. The finished goods prices index held nearly steady at 29.4, while the raw materials prices index fell 14 points to 41.7. The wages and benefits index rose to 24.3 from 20.8.
+Expectations are for continued growth in manufacturing activity six months from now. The future production index was little changed at 38.5. The future general business activity index fell eight points to 30.3 but remained in solidly positive territory. Other indexes of future manufacturing activity stayed positive.
+Next release: Monday, Dec. 28
+ Data were collected Nov. 16-24, and 70 of the 116 Texas manufacturers surveyed submitted responses. The Dallas Fed conducts the Texas Manufacturing Outlook Survey monthly to obtain a timely assessment of the state’s factory activity. Firms are asked whether output, employment, orders, prices and other indicators increased, decreased or remained unchanged over the previous month.
+ Survey responses are used to calculate an index for each indicator. Each index is calculated by subtracting the percentage of respondents reporting a decrease from the percentage reporting an increase. When the share of firms reporting an increase exceeds the share reporting a decrease, the index will be greater than zero, suggesting the indicator has increased over the prior month. If the share of firms reporting a decrease exceeds the share reporting an increase, the index will be below zero, suggesting the indicator has decreased over the prior month. An index will be zero when the number of firms reporting an increase is equal to the number of firms reporting a decrease. Data have been seasonally adjusted as necessary.
+ November 30, 2026
+ Results summary
+ Historical data are available from June 2004 to the most current release month.
+ | Business Indicators Relating to Facilities and Products in Texas
+Current (versus previous month)
+ | Indicator | Nov Index | Oct Index | Change | Series
+Average | Trend* | % Reporting Increase | % Reporting No Change | % Reporting Decrease
+ | Production
+ | 4.4
+ | 15.8
+ | –11.4
+ | 9.7
+ | 11(+)
+ | 23.7
+ | 57.0
+ | 19.3
+ | Capacity Utilization
+ | 7.7
+ | 13.7
+ | –6.0
+ | 7.6
+ | 11(+)
+ | 25.4
+ | 56.9
+ | 17.7
+ | New Orders
+ | –1.0
+ | 9.3
+ | –10.3
+ | 4.8
+ | 1(–)
+ | 25.6
+ | 47.7
+ | 26.6
+ | Growth Rate of Orders
+ | –4.4
+ | 16.0
+ | –20.4
+ | –1.0
+ | 1(–)
+ | 18.3
+ | 59.0
+ | 22.7
+ | Unfilled Orders 
+ | 7.2
+ | 10.1
+ | –2.9
+ | –2.5
+ | 3(+)
+ | 16.5
+ | 74.2
+ | 9.3
+ | Shipments
+ | 11.7
+ | 8.4
+ | +3.3
+ | 7.9
+ | 11(+)
+ | 33.2
+ | 45.3
+ | 21.5
+ | Delivery Time
+ | 14.3
+ | 7.3
+ | +7.0
+ | 0.7
+ | 7(+)
+ | 23.4
+ | 67.5
+ | 9.1
+ | Finished Goods Inventories
+ | –3.0
+ | –10.9
+ | +7.9
+ | –3.3
+ | 3(–)
+ | 13.2
+ | 70.6
+ | 16.2
+ | Prices Paid for Raw Materials
+ | 41.7
+ | 55.3
+ | –13.6
+ | 28.2
+ | 79(+)
+ | 46.2
+ | 49.3
+ | 4.5
+ | Prices Received for Finished Goods
+ | 29.4
+ | 29.9
+ | –0.5
+ | 9.4
+ | 23(+)
+ | 29.5
+ | 70.4
+ | 0.1
+ | Wages and Benefits
+ | 24.3
+ | 20.8
+ | +3.5
+ | 21.1
+ | 79(+)
+ | 26.8
+ | 70.7
+ | 2.5
+ | Employment
+ | 11.6
+ | 11.6
+ | 0.0
+ | 7.1
+ | 7(+)
+ | 21.3
+ | 69.0
+ | 9.7
+ | Hours Worked
+ | 15.2
+ | 10.1
+ | +5.1
+ | 3.1
+ | 11(+)
+ | 26.8
+ | 61.6
+ | 11.6
+ | Capital Expenditures
+ | 16.8
+ | 11.9
+ | +4.9
+ | 6.7
+ | 9(+)
+ | 23.0
+ | 70.8
+ | 6.2
+ | General Business Conditions
+Current (versus previous month)
+ | Indicator | Nov Index | Oct Index | Change | Series
+Average | Trend** | % Reporting Improved | % Reporting No Change | % Reporting Worsened
+ | Company Outlook
+ | 3.3
+ | 16.1
+ | –12.8
+ | 4.2
+ | 8(+)
+ | 23.5
+ | 56.3
+ | 20.2
+ | General Business Activity
+ | 6.8
+ | 13.4
+ | –6.6
+ | 0.4
+ | 5(+)
+ | 21.4
+ | 64.0
+ | 14.6
+ | Indicator | Nov Index | Oct Index | Change | Series
+Average | Trend* | % Reporting Increase | % Reporting No Change | % Reporting Decrease
+ | Outlook Uncertainty
+ | 17.4
+ | 7.9
+ | +9.5
+ | 16.5
+ | 11(+)
+ | 24.6
+ | 68.1
+ | 7.2
+ | Business Indicators Relating to Facilities and Products in Texas
+Future (six months ahead)
+ | Indicator | Nov Index | Oct Index | Change | Series
+Average | Trend* | % Reporting Increase | % Reporting No Change | % Reporting Decrease
+ | Production
+ | 38.5
+ | 39.4
+ | –0.9
+ | 36.0
+ | 79(+)
+ | 43.7
+ | 51.1
+ | 5.2
+ | Capacity Utilization
+ | 37.3
+ | 37.8
+ | –0.5
+ | 32.9
+ | 79(+)
+ | 42.8
+ | 51.7
+ | 5.5
+ | New Orders
+ | 35.7
+ | 41.9
+ | –6.2
+ | 33.5
+ | 49(+)
+ | 43.8
+ | 48.0
+ | 8.1
+ | Growth Rate of Orders
+ | 26.2
+ | 34.8
+ | –8.6
+ | 24.7
+ | 39(+)
+ | 32.8
+ | 60.6
+ | 6.6
+ | Unfilled Orders 
+ | 5.9
+ | 8.0
+ | –2.1
+ | 2.8
+ | 6(+)
+ | 16.0
+ | 73.9
+ | 10.1
+ | Shipments
+ | 34.5
+ | 43.1
+ | –8.6
+ | 34.4
+ | 79(+)
+ | 45.6
+ | 43.2
+ | 11.1
+ | Delivery Time
+ | 6.1
+ | 6.7
+ | –0.6
+ | –1.1
+ | 7(+)
+ | 13.4
+ | 79.3
+ | 7.3
+ | Finished Goods Inventories
+ | 13.6
+ | 0.0
+ | +13.6
+ | –0.2
+ | 1(+)
+ | 19.7
+ | 74.2
+ | 6.1
+ | Prices Paid for Raw Materials
+ | 54.9
+ | 51.7
+ | +3.2
+ | 34.4
+ | 80(+)
+ | 57.7
+ | 39.5
+ | 2.8
+ | Prices Received for Finished Goods
+ | 43.9
+ | 41.0
+ | +2.9
+ | 22.1
+ | 79(+)
+ | 50.0
+ | 43.9
+ | 6.1
+ | Wages and Benefits
+ | 55.1
+ | 46.7
+ | +8.4
+ | 39.2
+ | 270(+)
+ | 57.1
+ | 40.9
+ | 2.0
+ | Employment
+ | 25.8
+ | 31.5
+ | –5.7
+ | 22.7
+ | 78(+)
+ | 31.7
+ | 62.4
+ | 5.9
+ | Hours Worked
+ | 7.6
+ | 15.2
+ | –7.6
+ | 8.6
+ | 9(+)
+ | 12.0
+ | 83.6
+ | 4.4
+ | Capital Expenditures
+ | 19.1
+ | 22.2
+ | –3.1
+ | 19.4
+ | 78(+)
+ | 21.6
+ | 75.9
+ | 2.5
+ | General Business Conditions
+Future (six months ahead)
+ | Indicator | Nov Index | Oct Index | Change | Series
+Average | Trend** | % Reporting Increase | % Reporting No Change | % Reporting Worsened
+ | Company Outlook
+ | 32.0
+ | 31.1
+ | +0.9
+ | 18.5
+ | 19(+)
+ | 39.9
+ | 52.2
+ | 7.9
+ | General Business Activity
+ | 30.3
+ | 38.1
+ | –7.8
+ | 12.7
+ | 19(+)
+ | 38.2
+ | 53.9
+ | 7.9
+ *Shown is the number of consecutive months of expansion or contraction in the underlying indicator. Expansion is indicated by a positive index reading and denoted by a (+) in the table. Contraction is indicated by a negative index reading and denoted by a (–) in the table.
+ **Shown is the number of consecutive months of improvement or worsening in the underlying indicator. Improvement is indicated by a positive index reading and denoted by a (+) in the table. Worsening is indicated by a negative index reading and denoted by a (–) in the table. 
+ Data have been seasonally adjusted as necessary.
+ November 30, 2026
+ November 30, 2026
+ Comments from survey respondents
+ Survey participants are given the opportunity to submit comments on current issues that may be affecting their businesses. Some comments have been edited for grammar and clarity.
+ Beverage and tobacco product manufacturing
+ We feel like we are seeing consumer behavior that you would expect to see in a recession. This is causing slight decreases in sales.
+ Computer and electronic product manufacturing
+ Interest rates are too high. It’s totally affecting our capital equipment industry.
+ The recent election in Texas is very concerning. We haven't seen any negative impact yet, but we expect to see increased tax and regulatory activity. This affects larger companies more than us, but larger companies are our customers, so any uncertainty there will ultimately affect us.
+ Fabricated metal product manufacturing
+ We’re experiencing some supplier constraints causing short-term production challenges.
+ Food manufacturing
+ We are a function of the policies of the State Department and [Agriculture Department], which are in disarray. We are not producing and are actively looking for alternative strategies.
+ The government change could hurt us more than help us.
+ Furniture and related product manufacturing
+ We experienced a huge steel price increase.
+ Machinery manufacturing
+ Interest rates and taxes will be going up with Democrats in control. Lots of uncertainties in the economy and customer spending restrictions.
+ We're operating at full-tilt boogie presently! What a great feeling coming after some really long, slow periods. We're blessed, as we really have been firing on all cylinders for this entire year. The election has dampened the spirits of many earlier this month, but hopefully we'll be able to continue forging forward for another year before any real policy changes squelch progress.
+ Moving forward on projects and capital expenditures uncertainty. It´s either us or China.
+ It doesn't take much work to backlog us since we are so very small and labor is nowhere to be found. We are booked into March 2027. We are concerned about the future because of the election results. Hopefully it will not impact business in a negative way; however, we are in wait-and-see mode.
+ Nonmetallic mineral product manufacturing
+ Residential homebuilder sentiment, which directly impacts our business, has worsened recently.
+ We are hopeful that the changes resulting from the November election will be positive. It will definitely decrease the anxiety in the workforce, and it will decrease the overall fear and uncertainty in every area.
+ Paper manufacturing
+ Slight improvement in business activity that we hope continues.
+ Primary metal manufacturing
+ We have continued to see a decline in orders for manufactured goods since the beginning of October, only to accelerate after the midterms. Customers polled indicate the reduction in orders is due to uncertainty of business conditions heading into 2027.
+ Our industry and our customers continue to face significant competitive pressure from Asian countries, including China, Vietnam, Malaysia, Taiwan and Cambodia, whose aluminum extrusions and downstream aluminum products are entering the U.S. market directly and through Mexico. We are increasingly concerned about the extent to which Mexico is enforcing trade laws and verifying the country of origin of imported products. We have evidence that Russian primary aluminum is being exported to Mexico and processed into finished products that may subsequently enter the U.S. market. This raises serious concerns regarding tariff circumvention and the effectiveness of existing trade enforcement measures. The ongoing USMCA negotiations are a major concern for the U.S. aluminum extrusion industry and our customers. Any exemptions or reduced tariffs granted to Mexico without effective safeguards and enforcement could significantly increase the volume of imported extrusions entering the United States.
+ Printing and related support activities
+ We continue to be slow and do not see a turnaround anytime soon.
+ Underlying concern regarding tariffs. This means that customers are concerned about the erratic policy decisions affecting tariffs and business across different sectors of the economy.
+ Transportation equipment manufacturing
+ The Federal Reserve doesn't understand that increased interest rates negatively impact affordability.
+ Historical Data
+ Historical data can be downloaded dating back to June 2004. 
+ Indexes
+ Download indexes for all indicators. For the definitions of all variables, see Data Definitions.
+ | Unadjusted 
+ | Seasonally adjusted 
+ All Data
+ Download indexes and components of the indexes (percentage of respondents reporting increase, decrease or no change). For the definitions of all variables, see Data Definitions.
+ | Unadjusted 
+ | Seasonally adjusted 
+November 30, 2026
+Special questions
+For this month’s survey, Texas business executives were asked supplemental questions on data center development. Results below include responses from participants from both the Texas Manufacturing Outlook Survey and Texas Service Sector Outlook Survey. View individual survey results.
+ Share this
+ Questions regarding the Texas Manufacturing Outlook Survey can be addressed to Laila Assanie at laila.assanie@dal.frb.org.
+-->
+Questions regarding the Texas Business Outlook Surveys can be addressed to Jesus Cañas.
+Questions regarding the Texas Business Outlook Surveys can be addressed to Jesus Cañas at jesus.canas@dal.frb.org.
+-->
+Sign up for our email alert to be automatically notified as soon as the latest Texas Manufacturing Outlook Survey is released on the web. 
+-->
+Texas Manufacturing Outlook Survey
+ Current report
+ Results table
+ Historical data
+ Special questions
+ Release dates
+ Report archive
+ Abou
