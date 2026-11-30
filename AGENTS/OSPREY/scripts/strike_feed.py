@@ -15,7 +15,9 @@ What it must NOT do: classify, score, write STATUS/KB, commit, push, or fetch
 paywalled sources. A human rows every NONE.
 
 Usage:  python3 scripts/strike_feed.py [--days N] [--config PATH] [--quiet]
-Exit codes: 0 = ran (see summary); 2 = config/ledger unreadable.
+Exit codes: 0 = ran (see summary); 2 = config/ledger unreadable (today's FEED/MATCHES then hold a RUN_FAILED
+tell unless an earlier run today wrote them; OWED-45 part 3). A lexicon problem never stops the run: it is
+named on stderr and in the MATCHES header.
 """
 import argparse, csv, datetime as dt, html, io, json, os, re, sys, urllib.request, urllib.error
 import xml.etree.ElementTree as ET
@@ -261,7 +263,7 @@ def pick_newest(items, today):
     doubts = [(it, why[i]) for i, it in enumerate(items) if why[i]]
     return followed, eligible, doubts, len(dated)
 
-NOT_READ_TITLES = ("FETCH_FAILED", "EMPTY_FEED", "PARSER_STALE")
+NOT_READ_TITLES = ("FETCH_FAILED", "EMPTY_FEED", "PARSER_STALE", "RUN_FAILED")
 NOT_READ_MATCHES = ("BULLETIN_STALE", "BULLETIN_UNDATED", "BULLETIN_NEWEST_UNSURE")
 CADENCE_DAYS = 10   # weekly bulletin (7 d) + ~3 d publication lag: below this days_back, an on-time bulletin can read STALE
 
@@ -300,14 +302,20 @@ def load_ledger(path, lexicon_paths=()):
     with open(path, encoding="utf-8") as f:
         ledger_text = f.read()
     ordinary = ordinary_words(ledger_text)
-    lex_read, lex_missing = [], []
+    lex_read, lex_missing, lex_replaced = [], [], {}
     for lp in lexicon_paths:
         try:
-            with open(lp, encoding="utf-8") as lf:
-                ordinary |= ordinary_words(lf.read())
-            lex_read.append(lp)
+            with open(lp, "rb") as lf:
+                raw = lf.read()
         except OSError:
-            lex_missing.append(lp)
+            lex_missing.append(lp); continue
+        # OWED-45 part 3 (F7, AC-F7a): a byte that is not UTF-8 costs the word it sits in, never the run.
+        txt = raw.decode("utf-8", errors="replace")
+        bad = txt.count("�") - raw.decode("utf-8", errors="ignore").count("�")
+        if bad:
+            lex_replaced[lp] = bad
+        ordinary |= ordinary_words(txt)
+        lex_read.append(lp)
     for ln in io.StringIO(ledger_text):  # same line semantics as iterating the file (not str.splitlines)
         if ln.startswith("#") or ln.startswith("strike_id\t") or not ln.strip():
             continue
@@ -334,7 +342,7 @@ def load_ledger(path, lexicon_paths=()):
         r["ident"] = {w for w in r["words"] if not is_ordinary(w, ordinary)}
     ord_names = sorted({w for r in rows for w in r["name_words"] - r["ident"]})
     stats = {"total": total, "usable": len(rows), "skipped": skipped, "generic": sorted(generic),
-             "lexicon": lex_read, "lexicon_missing": lex_missing, "ordinary_name_tokens": ord_names}
+             "lexicon": lex_read, "lexicon_missing": lex_missing, "lexicon_replaced": lex_replaced, "ordinary_name_tokens": ord_names}
     return rows, stats
 
 STOP = {"russia", "russian", "ukraine", "ukrainian", "drone", "drones", "strike", "struck", "attack", "attacks", "refinery", "region", "oblast", "black", "after", "with", "from", "that", "this", "were", "have", "been", "over", "into", "near", "said", "says", "kills", "killed", "military", "forces", "general", "staff", "vessel", "vessels", "cargo", "crude", "terminal", "facility", "facilities", "krasnodar", "leningrad", "waters", "approaches", "district", "republic", "port", "marine"}
@@ -392,18 +400,59 @@ def diff(cand, ledger):
         return ("NONE", best[2], best[3], best[1])
     return (best[1], best[2], best[3], "")
 
+DEFAULT_OUT_DIR = "domain/energy-strikes/feed"
+
+def run_failed_tell(cfg, err):
+    """OWED-45 part 3 (F7, AC-F7c): a fatal load error still leaves today's two dated files, so a reader who opens
+    'the newest FEED_CANDIDATES file' (boot 5b) reads RUN_FAILED instead of an older day's run. Never overwrites a
+    file an earlier run wrote today. Best effort: a failure here is reported on stderr and does not change rc 2."""
+    try:
+        od = cfg.get("out_dir") if isinstance(cfg, dict) else None
+        od = os.path.join(ROOT, od if isinstance(od, str) and od else DEFAULT_OUT_DIR)
+        today = dt.date.today().isoformat()
+        os.makedirs(od, exist_ok=True)
+        msg = str(err).replace("\t", " ").replace("\n", " ")[:300]
+        fp, mp = os.path.join(od, f"FEED_CANDIDATES_{today}.tsv"), os.path.join(od, f"MATCHES_{today}.tsv")
+        if os.path.exists(fp):
+            print(f"strike_feed: {os.path.relpath(fp, ROOT)} already exists from an earlier run today; NOT overwritten with the RUN_FAILED tell", file=sys.stderr)
+        else:
+            with open(fp, "w", encoding="utf-8", newline="") as f:
+                f.write("# OSPREY strike feed — RUN_FAILED: the run could not load its config or ledger, so NO source was read. Treat every source as NOT read for this date.\n")
+                w = csv.writer(f, delimiter="\t", lineterminator="\n"); w.writerow(COLS)
+                w.writerow([today, "", "ALL", "RUN_FAILED (config/ledger unreadable; no source read — treat as NOT read)", "", "", "", msg])
+        if not os.path.exists(mp):
+            with open(mp, "w", encoding="utf-8", newline="") as f:
+                f.write(f"# OSPREY strike feed — RUN_FAILED {today}: no source was read and nothing was matched. Error: {msg}\n")
+                w = csv.writer(f, delimiter="\t", lineterminator="\n")
+                w.writerow(["run_date", "pub_date", "source", "title", "url", "ledger_match", "carrying_tokens", "ledger_facility"])
+        print(f"strike_feed: RUN_FAILED tell written under {os.path.relpath(od, ROOT)} for {today}", file=sys.stderr)
+    except Exception as ex:
+        print(f"strike_feed: could not write the RUN_FAILED tell either: {ex}", file=sys.stderr)
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default=os.path.join(HERE, "strike_feed_config.json"))
     ap.add_argument("--days", type=int, default=None)
     ap.add_argument("--quiet", action="store_true")
     a = ap.parse_args()
+    cfg = None
     try:
         with open(a.config, encoding="utf-8") as cf:
             cfg = json.load(cf)
-        ledger, lstats = load_ledger(os.path.join(ROOT, cfg["ledger"]), lexicon_paths=[os.path.join(ROOT, lp) for lp in cfg.get("lexicon", [])])  # OWED-45 part 2
+        lex = cfg.get("lexicon", [])
+        if isinstance(lex, str):   # OWED-45 part 3 (F3, AC-F7d): a single path written as a string means a one-item list
+            lex = [lex]
+        if not isinstance(lex, list) or not all(isinstance(x, str) for x in lex):
+            raise ValueError(f"config 'lexicon' must be a list of paths, got {lex!r}")
+        ledger, lstats = load_ledger(os.path.join(ROOT, cfg["ledger"]), lexicon_paths=[os.path.join(ROOT, lp) for lp in lex])  # OWED-45 part 2
     except Exception as e:
-        print(f"strike_feed: cannot read config/ledger: {e}", file=sys.stderr); return 2
+        print(f"strike_feed: cannot read config/ledger: {e}", file=sys.stderr)
+        run_failed_tell(cfg, e)   # OWED-45 part 3 (F7, AC-F7c): the newest dated file must never silently be an older day's
+        return 2
+    for lp in lstats["lexicon_missing"]:   # AC-F7b: said where a reader looks, --quiet included
+        print(f"strike_feed: WARNING lexicon NOT read (missing or unreadable): {os.path.relpath(lp, ROOT)}; ordinary-word demotion uses the remaining lexicon only", file=sys.stderr)
+    for lp, n in lstats["lexicon_replaced"].items():   # AC-F7a
+        print(f"strike_feed: WARNING lexicon {os.path.relpath(lp, ROOT)}: {n} byte(s) not valid UTF-8 replaced; the words they sit in may read as names (see MATCHES header)", file=sys.stderr)
     days = a.days or cfg.get("days_back", 10)
     today = dt.date.today(); cutoff = today - dt.timedelta(days=days)
     atok = [t.lower() for t in cfg["asset_tokens"]]; ptok = [t.lower() for t in cfg["place_tokens"]]; ctok = [t.lower() for t in cfg["context_tokens"]]; mtok = [t.lower() for t in cfg.get("maritime_tokens", [])]
@@ -531,6 +580,7 @@ def main():
         f.write(f"# ledger: {lstats['total']} data lines, {lstats['usable']} usable, {len(lstats['skipped'])} skipped" + (f" ({'; '.join(lstats['skipped'])})" if lstats["skipped"] else "") + f"; {len(lstats['generic'])} generic tokens dropped at df>={DF_MAX}: {','.join(lstats['generic'])}\n")
         f.write("# lexicon (OWED-45 part 2): ledger + " + (", ".join(os.path.relpath(p, ROOT) for p in lstats["lexicon"]) or "nothing else")
                 + (f" (MISSING: {', '.join(os.path.relpath(p, ROOT) for p in lstats['lexicon_missing'])})" if lstats["lexicon_missing"] else "")
+                + (f" (NOT VALID UTF-8, bytes replaced: {', '.join(f'{os.path.relpath(p, ROOT)} {n}' for p, n in lstats['lexicon_replaced'].items())})" if lstats["lexicon_replaced"] else "")
                 + f"; {len(lstats['ordinary_name_tokens'])} facility-name tokens read as ORDINARY words (no match strength): {','.join(lstats['ordinary_name_tokens'])}\n")
         f.write("# Each row is a CLAIM. Precision leg of the acceptance test: of N rows here, M confirmed at the named ledger facility.\n")
         f.write("# A ledger_match of NOT_ABSORBED_WEAK:<strike_id> is NOT an absorption: no identity token in that row's facility name and fewer than two identity tokens shared (a Region/prose word, or an ordinary word); the candidate was emitted as NONE (OWED-45, 2026-11-29). Exclude these rows from N.\n")

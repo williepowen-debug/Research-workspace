@@ -1,5 +1,9 @@
 # Strike-feed output — two files per run, one ephemeral and one committed
 
+> ⛔ **Containment in force since 2026-11-29 (PROME packet 87b7f2507f; two independent reads of the dedupe repair returned NOT VERIFIED):** a `<strike_id>` in `ledger_match` is NOT evidence that the strike is already in `STRIKES.tsv`. A capitalised ordinary word (a nationality adjective, 'Aframax', 'Bukhta', a Title-Case headline) can still absorb a different strike. At boot step 5b read EVERY row of the newest `MATCHES_*.tsv`, absorbed and `NONE` alike, and open the absorbed ones; the column is a sorting hint. This stands until PROME says a repair is independently verified.
+
+> **Run failure (OWED-45 part 3, 2026-11-29 PM):** a fatal config or ledger error exits 2 AND writes today's `FEED_CANDIDATES` with one `RUN_FAILED` row (counted in NOT_READ) and a `RUN_FAILED` MATCHES header, so the newest dated file is never silently an older day's (an earlier good run the same day is not overwritten). A lexicon problem never stops a run: a missing file or an undecodable byte is named on stderr and in the MATCHES header. State: IMPLEMENTED · TESTED · NOT INDEPENDENTLY VERIFIED.
+
 **`FEED_CANDIDATES_YYYY-MM-DD.tsv`** — every kept candidate. **Git-ignored** (`AGENTS/OSPREY/.gitignore`): a working file, not the record.
 
 **`MATCHES_YYYY-MM-DD.tsv`** — **COMMITTED** (added 2026-09-10; ⚠ silently git-ignored 2026-09-15 → 2026-10-08 by a `.gitignore` line, re-committed 10/8). One row per candidate the diff absorbed into an existing `strike_id`, with the tokens that carried the match and the matched row's facility. *Why it exists:* `FEED_CANDIDATES` is ignored, so before this file the **precision** side of the feed was unfalsifiable after the run — a false `<strike_id>` produces no `NONE` row, no KB mention and no artifact, so a recall-only acceptance test cannot see it (DAEDALUS review 2026-09-10, finding (b)).

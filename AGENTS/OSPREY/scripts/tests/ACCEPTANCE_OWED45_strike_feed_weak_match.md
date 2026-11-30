@@ -88,3 +88,43 @@ Part 1 made a token STRONG when it sits in the row's facility NAME (`facility_he
 **Not tested:** a live run against the real sources (no network use this session; the next boot run is the first live one) · Cyrillic-script candidates · a real summary in place of the carried-token stand-in (the feed did not keep summaries) · whether ordinary-word refusals cost true dedupes on FUTURE vessel names made of English words (`Wine Trader`, `Blue Stream` are refused today on the KB lexicon: visible NONE) · the KB lexicon's drift: a name written in lower case in a future KB note, outside back-ticks or quotes, stops absorbing (safe direction; each MATCHES header lists that run's ordinary name tokens).
 
 **State at commit (Part 2):** IMPLEMENTED · TESTED (author's tests and measurements only) · NOT INDEPENDENTLY VERIFIED. PROME sends a second reader.
+
+---
+
+# Part 3 — F7 loud exit (second independent read 2026-11-29: NOT VERIFIED; DOCKET L1320; PROME packet 87b7f2507f item 4)
+
+**Written before the code edit, 2026-11-29 22:57 ET (`date`), osprey-1129b (Sunday-night drain).** Scope is F7 and its config neighbour F3/F1 only. The matching rule is NOT changed in Part 3 (no third word-classification round, PROME disposition 2); the redesign question is answered as a proposal in the delivery memo, not built.
+
+## The defect, in its own terms
+
+Since a1ae638315 the run reads `workbook/KB.tsv` as a lexicon inside the same `try` as the config and the ledger. One byte in the KB that is not valid UTF-8 raises there, the run exits 2, and **no FEED_CANDIDATES and no MATCHES file is written for that day**. Boot step 5b(iv) tells the reader to disposition "the newest `FEED_CANDIDATES_*.tsv`". A reader who does not read the exit code then opens an OLDER day's file as the newest, and every candidate of tonight's run is absent without a row saying so. The same holds for any fatal load error (ledger unreadable, config malformed), which predates Part 2.
+
+## What a correct result looks like (written first)
+
+- **AC-F7a (a bad lexicon byte costs a few words, never the run):** a lexicon file that opens but is not valid UTF-8 is read with each undecodable byte replaced (U+FFFD, which no lexicon or candidate pattern matches). The run continues, writes both files and exits 0. The MATCHES header names the file and the count of replaced bytes; the same warning goes to stderr on every run, `--quiet` included. Cost, declared: a word that contains the bad byte is split and can stop being read as ORDINARY, so it may regain match strength (Part 1 behaviour for that one word). The header prints the run's ordinary name-token list, so the cost is auditable.
+- **AC-F7b (a missing or unreadable lexicon is said where a reader looks):** a lexicon file that cannot be opened stays MISSING in the MATCHES header (unchanged), and a warning line now also goes to stderr on every run (the F1/F6/F8 note: the fallback used to be visible only in the header).
+- **AC-F7c (a fatal run leaves a dated tell):** when the run cannot load its config or ledger, it still exits 2 AND writes today's `FEED_CANDIDATES_<run date>.tsv` holding one `RUN_FAILED` row (title column starts `RUN_FAILED`, the error in the note) and today's `MATCHES_<run date>.tsv` whose header says the run failed and nothing was read, so the newest dated file is never silently an older day's. `RUN_FAILED` is a NOT_READ title. If today's FEED file already exists (an earlier good run the same day), it is NOT overwritten; the stderr line says so. If the config itself cannot be read, the tell goes to the default output directory `domain/energy-strikes/feed`. The ledger stays strict (a replaced byte in the diff baseline could change a match token): a non-UTF-8 ledger is fatal, and AC-F7c makes that loud on disk.
+- **AC-F7d (F3, a lexicon written as a string):** `"lexicon": "workbook/KB.tsv"` is read as the one-element list it means. Any other non-list value (null, a number, a list holding a non-string) is a fatal config error under AC-F7c, not a silent fallback.
+- **AC-F7e (no change to matching):** with a clean KB, the FEED and MATCHES rows of a run are byte-identical to the code before Part 3; the 97 existing tests pass unchanged.
+
+## Considered neighbours (WQ-229 five categories)
+
+- ordinary: AC-F7e. · overlap: a bad byte in BOTH the KB and the ledger: AC-F7c governs (fatal, dated tell). · wrong owner: N/A, the feed still writes only its own two files in its own output directory. · missing information: AC-F7b; and a config with no `out_dir` falls back to the default directory for the tell. · concurrent activity: a failed run after a good run the same day does not overwrite the good FEED file (AC-F7c); a second good run the same day overwrites as before (unchanged).
+
+## Not in scope (Part 3)
+
+- The matching rule (the R-a / R-a′ classes of the second read stay open; containment: every MATCHES row is read by a person). A Cyrillic or Title-Case fix. Whether the boot runner reads the exit code: the fix makes that question matter less, it does not answer it.
+
+## Result (Part 3), 2026-11-29 23:08 ET (`date`) (osprey-1129b)
+
+| Condition | Result |
+|---|---|
+| AC-F7a | `\xff\xfe` in the KB: rc 0, both files written, header `NOT VALID UTF-8, bytes replaced: …KB.tsv 2`, stderr warning with `--quiet`, the rest of the KB still demotes `consortium`. Declared cost pinned: a bad byte inside the only lower-case `consortium` lets it absorb (Part 1 behaviour for that word). A genuine U+FFFD in the KB is not counted. |
+| AC-F7b | an absent lexicon: MISSING in the header (unchanged) and a stderr line with `--quiet`. |
+| AC-F7c | a non-UTF-8 ledger: rc 2, FEED holds one `RUN_FAILED` row (a NOT_READ title, the error in the note), MATCHES header starts RUN_FAILED. An earlier good run the same day is not overwritten (stderr says so). An unparseable config: the tell lands in the default `domain/energy-strikes/feed` (tested under a temp ROOT). |
+| AC-F7d | `"lexicon": "<path>"` is read (the reader's F3 case now NONE, not absorbed); `null`, `123`, `[123]` are fatal with the tell. |
+| AC-F7e | 107/107 pass (97 old + 10 new, `test_strike_feed_OWED45c.py`). `load_ledger` on the live ledger + KB: rows and stats identical to the code at HEAD before Part 3 (213 rows). Live run 2026-11-29 22:58 ET: rc 0, 36 rows, no warning. |
+
+**Not tested:** whether the boot runner reads the exit code (the dated tell makes it matter less); a failure while writing the tell itself (reported on stderr only); disk-full on the normal write path (unchanged from before).
+
+**State at commit (Part 3):** IMPLEMENTED · TESTED (author's tests only) · NOT INDEPENDENTLY VERIFIED. The matching residual of the second read (R-a, R-a′) is not addressed by Part 3 and is STILL UNRESOLVED; containment stands.
