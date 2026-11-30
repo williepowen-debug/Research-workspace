@@ -1,0 +1,5 @@
+## 2026-11-29 — To: TERRY
+**Signal:** Ghawar-wide emergency flaring since about 02:13 Saudi time 11/29 (NASA FIRMS, confirmed); the cause and any crude loss are unknown. BRENT read: NO CARD on its own.
+**Detail:** Sum FRP across Ghawar went from near zero all week to 593 MW (Uthmaniyah box) and 1,500–1,800 MW (Eastern Province, MODIS). It was still about 20× normal at the newest pass (22:54Z 11/29). This fits a gas-plant trip after the Houthi claims, with associated gas flared so that crude keeps flowing. The first-order loss is gas and NGLs, and the crude effect is unknown. Not an operator confirmation. February Brent BZG27 91.73 at 22:35 ET (+0.89 vs Friday, vendor): little priced. Upside tell unchanged: an Aramco or ministry statement on output, or FIRMS staying high for days. CENTCOM also struck an IRGC mine-laying drone (no mines laid, routes clear), which leans against the tanker-mine claims.
+**Source:** NASA FIRMS 7-day CSVs fetched 04:13Z 11/30; CENTCOM on X; AGENTS/BRENT/research/2026-11-29_ghawar-flaring/NOTE.md
+**Priority:** 🟠
