@@ -1,21 +1,22 @@
-# Inbox Processing Receipt — 2026-11-29 18:56 UTC
+# Inbox Processing Receipt — 2026-11-30 04:01 UTC (2026-11-29 23:01 ET)
 ## Agent: CRUISE
 
 ### Signals Processed
 | # | Signal File | Action | KB Entries Created | VX/FLOW Changes |
 |---|-------------|--------|-------------------|-----------------|
-| 1 | 2026-11-29_from-PROME_reader-sweep-unfinished-and-old-data.md | INTEGRATE (6 rows worked) | KB-CRU-275, KB-CRU-276, KB-CRU-277 | none |
+| 1 | WALTER/SIG-W-20261129-017.md | LOG (CRUISE line only: Viking 2027 bookings, verified at the 6-K) | KB-CRU-278 (combo:cruise-demand) | none |
+
+Also this session (not mail): PROME DOCKET L1315 Carnival Q4 date re-check, NOT ANNOUNCED (KB-CRU-279).
 
 ### STATUS.md Changes
-- New section "November 29 (afternoon) — fix-now reader list"; ratings row and CARL/FALCON row refreshed; Stale_By wording in the 11/29 inbox row corrected; low-point schedule item re-dated to the NCLH FY26 10-K; Bottom line adds the Carnival Q4 date read
-- OPERATORS.md bannered FROZEN 2026-11-29; TRADE.md L714 catalyst row marked graded
+- New section "November 29 (night) — Sunday-night drain"; header stamp; Bottom line adds Viking and the tonight re-check. No score, band or vector moved; desk 9/20 unchanged.
 
 ### Outbox Signals Written
 - (none) — delivery memo to PROME only; no TERRY packet (no material finding)
 
 ### Files Modified
-STATUS.md, OPERATORS.md, TRADE.md, workbook/KB.tsv, board_log.tsv, inbox/RECEIPT.md, inbox/processed/ (packet moved)
+STATUS.md, workbook/KB.tsv, board_log.tsv, inbox/RECEIPT.md, inbox/WALTER/processed/ (card moved)
 
 ### Skipped / Issues
-- PROTOCOL.md and RECEIPT.md are scaffold files (census top-level 2 after the drain). WALTER lane 0 before and after; no new WALTER card arrived during the session.
-- Carnival's events-list URL is a not-found page on the site itself; the investors page widget was read instead.
+- Census before: top-level 2 (PROTOCOL.md, RECEIPT.md scaffold) · WALTER 1. After: top-level 2 scaffold · WALTER 0.
+- Entity VIKING has no CANONICAL_ENTITIES match in AGENTS/VOCABULARIES.tsv (vocabulary gap noted, closest term used).
