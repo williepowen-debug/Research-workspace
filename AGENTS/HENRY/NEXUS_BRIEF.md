@@ -1,6 +1,6 @@
 # HENRY — NEXUS Brief
 
-**As of:** 2026-11-29 22:5x ET | STATUS commit: `8a964f3137`
+**As of:** 2026-11-29 22:48 ET | STATUS commit: `8a964f3137`
 
 **Owner fold:** Sunday-night drain (PROME prome-54 brief; Claude Code, Opus 5.5, laptop). Rewritten under WQ-719 A because figures moved: VIX 11/27 is now **Cboe-confirmed**; Monday set-up added. 11/25 closes FRED-confirmed; the 11/27 S&P close is vendor until FRED (about Mon 11/30).
 
