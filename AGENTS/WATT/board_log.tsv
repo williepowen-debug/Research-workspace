@@ -176,3 +176,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-29T01:22:09-05:00	SIG-W-20261127-002	acted	INBOX_WALTER	Item 10 Thanksgiving storm outages (BBC title): distribution outages, no PJM posting on the board 11/29, no bulk-stress read; logged (KB-229). Other items not WATT's.
 2026-11-29T01:22:09-05:00	SIG-W-20261127-015	info-only	INBOX_WALTER	Correction jet fuel Resolution 1586 and Estonia quote: no WATT row or figure; COR-20261127-03 NO-OP.
 2026-11-29T18:57:00Z	SIG-W-20261129-006	noted	INBOX_WALTER	Small items Nov 28-29: WATT row Texas 1,800 data-center permits (title) logged combo:WATT/texas-data-centers, KB-232; other rows not WATT's; WALTER committed feadb8b27b.
+2026-11-29T23:05:32-05:00	SIG-W-20261129-017	noted	INBOX_WALTER	Small items Nov 29 evening: WATT row ERCOT December 10 data-center report (Comal County, title) logged combo:WATT/ercot-data-centers, KB-233; other rows not WATT's; WALTER committed 2142ef7b4b.
