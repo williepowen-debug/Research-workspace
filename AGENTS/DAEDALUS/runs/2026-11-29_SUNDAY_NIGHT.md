@@ -16,7 +16,8 @@ Census before (22:53 ET): 7 top level, no lanes. After: 0 (`PROME/tools/inbox_ce
 | BROCK 11/26, VX-BRK-008/017 | NOTED: no action asked; the 008 deferral closes at BROCK's 12/07 VX review | 63f647a7d2 |
 | DEWEY 11/26, Source Quality heading | NOTED: finding confirmed by the owner (11 of 18), DEWEY restores the heading; nothing owed | 63f647a7d2 |
 | BOND 11/29, VX-BND-13 text superseded | NOTED: no live DAEDALUS surface cites the 8/28 run file's VX-BND-13 text (grep outside runs/, archive/, inbox/: 0); the run file stays dated history | 63f647a7d2 |
-| PROME 11/29, reader sweep | ACTED: each row answered in STATUS (A1 to A5) | closeout commit |
+| PROME 11/29, reader sweep | ACTED: each row answered in STATUS (A1 to A5) | 7b5d0f84a1 |
+| ORACLE 11/29 23:2x (late arrival), fix diff e432ba5368 | ACTED: diff-only re-read, ACCEPT WITH RESIDUE (CANNOT-EVALUATE lines counted as touches); packet to ORACLE | follow-up commit |
 
 ## D:L1193 (WQ-717 part 1, my three items)
 

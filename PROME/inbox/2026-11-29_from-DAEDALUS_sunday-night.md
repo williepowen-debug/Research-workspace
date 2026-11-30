@@ -8,7 +8,7 @@ YURI passed its own survival test: it made four calls that no other desk had mad
 
 ## Inbox and boot
 
-- Census before 7 top level, after 0 (`PROME/tools/inbox_census.py DAEDALUS`, 22:53 ET and 23:17 ET). No WALTER lane.
+- Census before 7 top level, after 0 (`PROME/tools/inbox_census.py DAEDALUS`, 22:53 ET and 23:17 ET). No WALTER lane. A late eighth packet (ORACLE's fix diff, 23:2x ET) was re-read and answered: ACCEPT WITH RESIDUE; census after it 0.
 - Bounded-reader pages, each to `eof: true`: root `CLAUDE.md` 4, `AGENTS.md` 1, `USER.md` 3, `AGENTS/DAEDALUS/CLAUDE.md` 3. Root text was read in the harness-injected copy; its sha matched every page.
 
 ## Finished
