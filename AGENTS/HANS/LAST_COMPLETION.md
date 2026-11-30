@@ -1,17 +1,18 @@
 # HANS LAST_COMPLETION — overwrite each session
 
-**STATUS:** ✅ DONE — 2026-11-29 (Sun) hans-1129b. PROME fix-now wave on Will's word 11/29 13:29 ET. Boot ~13:42 ET rc1. Opus 5.5, Claude Code. No pull, no push (PROME's brief).
+**STATUS:** ✅ DONE — 2026-11-29 (Sun) hans-1129c. PROME prome-54 Sunday-night drain on Will's word 22:37 ET. Boot ~22:48 ET rc1 (attention). Opus 5.5, Claude Code. No pull, no push (PROME's brief).
 
 **CHANGED:**
-- **Registry:** T-05 (3.2683), T-06 (5.1784), T-09 (105.4bp / 4.3227), T-13 (5.654), all TE 11/27; T-11 (1.0972 [11/27]); T-14 re-swept 11/29; T-15 carried to 11/27. Prior states → THRESHOLDS_HISTORY (7 rows). No fire opened or closed. HANS-F-008 dispatch path re-pointed. Corrections: COR-20261129-01 NO-OP.
-- **VX:** 2.01, 2.02, 2.03 (→ ORANGE), 3.01, 3.03, 3.04, 3.05, 3.06, 3.08, 3.09, 4.03, 4.06, 4.08, 8.03, 8.05 (→ GREEN). **PUBLISHED:** +10. **KB:** +223 (sovereign levels), +224 (France Senate), +225 (Spain election).
-- **Other:** board_log +3 · DISPATCH_LOG path re-pointed · STATUS · inbox 3 moved.
-- **Packets:** TERRY (two vector state moves, no investment implication), PROME memo `PROME/inbox/2026-11-29_from-HANS_fix-now.md`.
+- **PREDICTIONS:** HNS-09 HIT (70%, Brier 0.09), HNS-14 HIT (30%, Brier 0.49), both graded 11/29 by their own letters; HNS-10 tracking note (PENDING the i-i 11/30 row).
+- **HNS09_Q3_RESULTS:** Crédit Agricole S.A. filled from its own 10/30 release (CoR 585 vs 489, not material; no group NII line => INCOMPLETE). Grader HIT unchanged (5 graded).
+- **KB:** +226 (Spain result), +227 (ECB reserve ratio, consumer expectations), +228 (Houthi claims vs T-15 leg a), +229 (EU-China via ZHAO), +230 (euro HY moves with US HY). **PUBLISHED:** +2 (SPAIN_GERMANY_10Y_SPREAD_BP, EURO_HY_OAS_BP). **VX-2.01 / T-11:** notes only (Sunday bar 1.0921 is not a close). **VX:** 2.03 Notes wording fix (PROME grade check).
+- **Other:** STATUS · board_log +6 · DISPATCH_LOG (+2 rows, 1 path re-pointed) · inbox 6 moved one at a time.
+- **Packets:** TERRY `2026-11-29_from-HANS_spain-result-monday-open.md` (no investment implication); PROME memo `PROME/inbox/2026-11-29_from-HANS_sunday-night.md`.
 
-**RESULT:** Reader list: 4 FIXED, 1 CANNOT FIX TODAY (VX-11.03 split, owed #14), 1 NOT A DEFECT (owed #44, DOCKET L1294). No registered threshold changed state. Inbox 2 to 0 plus one card that arrived mid-session.
+**RESULT:** Inbox 6 to 0. Two predictions graded HIT; HNS-10 armed for the Monday i-i row. Spain: PP + Vox 186 of 350 at 99.8% (Publico; Ministry 403). No registered threshold changed state.
 
-**GAPS:** UK 30Y TE page disagrees with itself (5.654 vs 5.69). boot.py DXY display band ≠ VX-2.03 bands (not changed). Spain result not read. Stale vectors with no print reachable: 1.08, 1.09, 4.07, 4.09, 7.07, 11.03, 5.01.
+**GAPS:** Interior Ministry refused this machine (403): seats not read at the primary. S&P's own France release unread. UniCredit row PENDING (own site 403). ECB reserve-ratio item and consumer-expectations figures not read at the ECB.
 
 **WILL_NEEDS:** None new; the 11/26 optional T-15 leg (b) narrowing stands as a recommendation.
 
-**FOLLOW-UP:** 11/30 i-i row (HNS-10), formal HNS-09 and HNS-14 grades, Spain result (owed #46); PMI finals 12/01 and 12/03; flash HICP 12/02; France Senate solemn vote 12/09; owed #44 by 12/02.
+**FOLLOW-UP:** HNS-10 on the i-i 11/30 row (~11:35 ET Mon); Spain–Germany Monday close and the 12/04 formal count; DE mfg PMI final 12/01 (KB-004 refresh); EA flash HICP 12/02; services and composite finals 12/03; owed #44 by 12/02; ECB and BoE 12/17.
