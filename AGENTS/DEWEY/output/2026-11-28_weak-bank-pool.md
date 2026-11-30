@@ -5,8 +5,10 @@
 ## Key finding
 **The broad pool grew from 2021 to 2023, was flat through 2025, and has shrunk in 2026. The deep tail has grown, but only in tiny banks.**
 - **Broad pool (union of the four sets):** an average of 25 banks (0.50% of banks) in 2021, 41 in 2022, 71 in 2023 (peak of 98 at 12/31/2023), 67 in 2024, 66 in 2025 and 51 in 2026. At 9/30/2026 it is 43 banks (1.02%, the lowest share since 9/30/2022). In assets it peaked at $464B (12/31/2023) and is $96B at 9/30/2026.
-- **Deep tail (below adequately capitalized, the Texas form):** these were near zero in 2022–2024: an average of 1.0–1.8 banks below adequately capitalized and 0.8–2.0 in the Texas form. They have risen to 4–7 and 3–8 banks in 2025–2026. Apart from United Fidelity at 9/30/2026, these banks hold under $1B of assets in total.
-- **Read:** more banks are getting worse in the deepest tail, which fits the small 2025–2026 failures, but the pool as a whole is not growing. On this evidence H2 (more banks getting worse) explains part of 2026's count, the very small banks, but not a broad deterioration.
+- **Deep tail, two separate groups (corrected 2026-11-29, see § Correction):** both were near zero in 2022–2024: an average of 1.0–1.8 banks below adequately capitalized and 0.8–2.0 in the Texas form. They have risen to 4–7 and 3–8 banks in 2025–2026.
+  - **Below adequately capitalized:** apart from United Fidelity, tiny. At 9/30/2026 the other 4 banks hold **$208.861M** combined; in every 2025–2026 quarter this group held under $1B.
+  - **Texas form:** NOT tiny. At 9/30/2026 the 4 banks outside United Fidelity hold **$46.724B**, of which MidFirst Bank **$43.833B** and Newtek Bank **$2.819B**. ⚠️ Their noncurrent loans are mostly U.S.-government-guaranteed: at least 83% at MidFirst and 71% at Newtek on the Call Report's guaranteed-portion cell (MEASURED 11/29, § Correction). Net of that portion both fall out of the form (MidFirst 147% to 25%, Newtek 105% to 31%). Membership proves no distress, contagion or tradable bank problem.
+- **Read:** more banks are getting worse in the deepest tail, which fits the small 2025–2026 failures, but the pool as a whole is not growing. On this evidence H2 (more banks getting worse) explains part of 2026's count, the very small banks below adequately capitalized, but not a broad deterioration; the large Texas-form members are a guaranteed-loan artifact of the ratio, not a second tail of large weak banks.
 
 ## Definitions (exact cells; FDIC BankFind financials; $ thousands)
 - **Population:** every FDIC financials row except classes OI (insured branches of foreign banks) and NC (non-bank trust companies), as in the 11/11 method. A capital ratio reported as 0 is treated as not reported.
@@ -59,7 +61,7 @@
 - 3/31/2020 quarter losses: $279B, large-bank goodwill charges.
 - 12/31/2023: $203B in set 3, from securities-sale and other Q4 charges.
 - Set 4 in 2023: $159B to $263B.
-- Set 2 from 12/31/2024: about $40B is MidFirst Bank, whose noncurrent loans are largely FHA-insured repurchases (INFERRED; the guaranteed share is not separated in these cells).
+- Set 2 from 12/31/2024: about $40B is MidFirst Bank, whose noncurrent loans are largely government-insured mortgage repurchases. At 9/30/2026 the guaranteed portion is MEASURED at 83.3% of its noncurrent loans (97.6% counting rebooked GNMA loans at balance); earlier quarters not measured (§ Correction).
 
 **Read counts first.**
 
@@ -123,8 +125,8 @@ Lamont and Summit are also below the significantly undercapitalized line, on tie
 ## Answer to the brief
 - **Count:** the union grew from 2022 (average 40.5) to 2023 (71.0), was flat in 2024–2025 (66.8, 65.5) and fell in 2026 (50.7 average; 43 at 9/30, 1.02% of banks).
   - **Since 2022 the pool is larger than in 2021–22, but it has been flat to shrinking since its 2023 peak.**
-  - **The deepest tail is the exception:** banks below adequately capitalized rose from 1–2 in 2022–24 to 4–7 in 2025–26, and the Texas form from about 1 to 3–8. All of them are under $1B of assets, except United Fidelity.
-- **Assets:** the union peaked at $464B (12/31/2023), driven by large banks' Q4 losses and set 4. It is $96B at 9/30/2026. The deep-tail assets are under $1B before United Fidelity.
+  - **The deepest tail is the exception:** banks below adequately capitalized rose from 1–2 in 2022–24 to 4–7 in 2025–26, and the Texas form from about 1 to 3–8. **The two groups differ in size (corrected 2026-11-29):** outside United Fidelity the below-capital group is 4 banks, $208.861M at 9/30/2026; the Texas-form group is 4 banks, $46.724B, including MidFirst $43.833B and Newtek $2.819B, whose noncurrent loans are mostly government-guaranteed (at least 83% and 71%, measured); net of the guaranteed portion neither stays in the form. Membership proves no distress.
+- **Assets:** the union peaked at $464B (12/31/2023), driven by large banks' Q4 losses and set 4. It is $96B at 9/30/2026. Below-capital assets outside United Fidelity are $209M; Texas-form assets outside United Fidelity are $46.7B, almost all MidFirst and Newtek (guarantee limit above).
 - **What the four sets cannot see:**
   - Deposit runs: half of the 2023 losses by assets.
   - Fraud.
@@ -132,7 +134,7 @@ Lamont and Summit are also below the significantly undercapitalized line, on tie
   - Examination ratings and the problem-bank list (confidential CAMELS; the FDIC publishes only the count).
   - Informal supervisory actions.
   - CBLR banks during their grace period.
-  - The government-guaranteed share of noncurrent loans.
+  - The government-guaranteed share of noncurrent loans (measured for the 9/30/2026 Texas-form members only, § Correction).
   - Holding-company stress.
 - **CATO's cautions:** a bank in a set is not a failure forecast, and the sets have no tested predictive value. 6 of 16 failures were never in them, and the union holds 40 to 100 banks a quarter while 0 to 7 fail a year.
 
@@ -150,4 +152,31 @@ Run `python3 AGENTS/DEWEY/research/2026-11-28_weak-bank-pool/pull.py AGENTS/DEWE
   - Foreign branches and trust companies first entered set 1 through ratios reported as 0; fixed by population and zero rules.
   - GAAP equity inflated set 2 through AOCI; switched to tier 1.
   - The CBLR line change at 9/30/2026 was found from the jump in CBLR banks at 8–9% leverage.
-- **Not done:** enforcement status of the four banks; set 2 net of guaranteed noncurrent loans; pre-2019 history.
+- **Not done:** enforcement status of the four banks; set 2 net of guaranteed noncurrent loans for quarters before 9/30/2026; pre-2019 history.
+
+## Correction 2026-11-29 (CATO RC29-1)
+**Written:** 2026-11-29 23:08 ET (`date`), DEWEY on Claude Code (Opus), PROME prome-54 Sunday-night session. Finding: CATO `AGENTS/CATO/runs/2026-11-24_2244_recent-commit-accuracy.md` § November 29, RC29-1 (commit e6d4f9f74b).
+
+**What was wrong.** The Key finding, the Answer to the brief and the 11/28 delivery memo (`PROME/inbox/processed/2026-11-28_from-DEWEY_weak-bank-pool.md`, line 21) joined the below-adequately-capitalized group and the Texas-form group and said every bank outside United Fidelity was under $1B. True for the first group, false for the second. Membership counts were right (CATO recomputed 43 / 5 / 5); the summary sentence was not. The Texas-form statement was false in every quarter from 12/31/2024 (set 2 assets $39–44B, mostly MidFirst, except 9/30/2025 at $1.3B, also over $1B).
+
+**Re-verified at DEWEY's own saved cells** (`research/2026-11-28_weak-bank-pool/fdic/fdic-20260930.json.gz` and `fdic-t1-20260930.json.gz`, $ thousands):
+
+| Group at 9/30/2026, excluding United Fidelity | Banks (cert) | Combined assets |
+|---|---|---|
+| Below adequately capitalized | Lamont 8681, Summit 25054, Connect 28266, Columbia S&L 28480 | **$208.861M** |
+| Texas form (noncurrent + ORE > tier 1 + allowance) | MidFirst 4063 ($43.832744B), Newtek 18734 ($2.818850B), Lamont 8681, Columbia S&L 28480 | **$46.724448B** |
+
+**Guaranteed share, MEASURED at the FDIC tonight** [PRIMARY: FDIC BankFind API `api.fdic.gov/banks/financials`, REPDTE 20260930, pulled 23:06 ET 11/29, saved `research/2026-11-28_weak-bank-pool/fdic/fdic-gty-20260930.json`, sha256 3dc74c43…]. Call Report Schedule RC-N item 10 = loans wholly or partially U.S.-guaranteed (whole balance); item 10.a = the guaranteed portion, "the maximum amount recoverable from the U.S. Government", excluding rebooked GNMA loans; item 10.b = rebooked GNMA loans, reported inside item 10 [PRIMARY: FFIEC 031/041 instructions, RC-N, 9/2016 edition, `https://www.fdic.gov/resources/bankers/call-reports/crinst-031-041/2016/2016-09-rc-n.pdf`, read 23:07 ET; current-edition item numbers not re-read, ffiec.gov refused with a CAPTCHA]. **Field mapping:** FDIC field `…GTYPAR` = item 10, `…GTY` = item 10.a, `…GTYGNM` = item 10.b. The FDIC definitions file gives titles only, so the mapping is INFERRED, but it is pinned by an exact identity at MidFirst: P9GTY 5,072,955 + P9GTYGNM 871,253 = P9GTYPAR 5,944,208, and P3GTY 1,313,880 + P3GTYGNM 315,006 = P3GTYPAR 1,628,886.
+
+| 9/30/2026, $ thousands | MidFirst | Newtek |
+|---|---|---|
+| Noncurrent loans (90+ days plus nonaccrual) | 6,092,881 (5,947,902 + 144,979) | 280,808 (22,222 + 258,586) |
+| Guaranteed portion, item 10.a (90+ plus nonaccrual) | 5,073,869 = **83.3%** | 199,804 = **71.2%** |
+| Plus rebooked GNMA loans at balance, item 10.b | 871,253 (total 97.6%) | 0 |
+| Texas ratio as screened | 147.3% | 104.9% |
+| Net of the guaranteed portion | **25.0%** | **31.2%** |
+| Net of guaranteed portion and GNMA balance | 4.0% | n/a |
+
+This matches REGINALD's 11/29 figures (147% to 25%, 105% to 31%); REGINALD's "smaller cell of each pair" is item 10.a, the guaranteed portion, so its conservative choice is also the correct reading. Lamont and Columbia report no guaranteed loans. **Limits:** only 9/30/2026 measured; the insured share of MidFirst's rebooked GNMA loans is not reported separately (FHA covers nearly all principal, VA part), so 83.3% is a floor; a guarantee does not cover servicing costs or claim timing. Membership proves no distress, no contagion and no tradable bank problem.
+
+**Changed lines:** Key finding "Deep tail" bullet and "Read" bullet; "Asset sums" MidFirst bullet; Answer to the brief "deepest tail" and "Assets" bullets; "What the four sets cannot see", guaranteed-share bullet; Process report "Not done". The below-capital table and "$209M" line were correct and are unchanged.

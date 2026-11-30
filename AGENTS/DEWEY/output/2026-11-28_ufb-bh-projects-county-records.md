@@ -110,3 +110,20 @@ The recompute uses `G-matched-properties.csv` with the two rows' debt and bank v
 **Suggestions:**
 - **HMDA 2020 and 2021 must be matched on 2010 tracts.** Re-running the 11/11 population match on 2010 tracts for 2021 would add loans the sample could not see. That is a scope decision for PROME, not done here.
 - The Indiana SDF bulk files and the Collier sales file are reusable free sources. They are candidates for `scripts/BACKLOG.md`.
+
+## Addendum 2026-11-29: Naples read at the recorded documents (taken in from PROME)
+**Written:** 2026-11-29 23:09 ET (`date`), DEWEY Sunday-night session. **Source:** six Collier County instruments Will pulled in his own browser 11/28 to 11/29 (the clerk's site refuses automation), read by PROME at the pages [PRIMARY via PROME: `PROME/reports/2026-11-28_united-fidelity-outside-report/NAPLES-CHAIN_2026-11-29.md`; packets `inbox/processed/2026-11-29_from-PROME_naples-chain-read-at-the-recorded-documents.md` and `..._letters-of-credit-test-done.md`]. DEWEY did not re-read the instruments.
+
+| Recorded | What | Amount |
+|---|---|---|
+| 2020-10-29 | Unrelated seller to Naples SI, LLC (bank held 79.99%, 2021 circular) | $24,000,000 |
+| 2020-10-29 | Naples SI issues taxable variable-rate bonds, sold publicly | $25,622,500 |
+| 2020-10-29 | First and subordinate mortgages to United Fidelity, securing the bank's OWN letter of credit behind those bonds | $21,686,614 and $4,251,781 |
+| 2023-06-29 | Naples SI to Naples 701 Owner, LLC; both 2020 mortgages released the same day | $30,200,000 |
+| 2023-06-29 | First and second mortgages, Naples 701 Owner to United Fidelity | $22,260,000 and $4,770,000 |
+
+**What this changes in the Naples row above:**
+- **Confirmed:** the $30.2M 2023 price and debt ÷ price 0.90 (recorded mortgages $27.03M ÷ $30.2M = 0.895). The HMDA amounts above ($22.265M, $4.775M) are HMDA's rounded midpoints of the recorded $22.260M and $4.770M. The dates above (2020-10-23, 2023-06-26) are the appraiser file's sale dates; the instruments were recorded 2020-10-29 and 2023-06-29.
+- **Corrected:** "each buyer was an entity mailed to Pedcor" is an ADDRESS, not control. Naples 701 Owner, LLC is mailed care of Pedcor, but its manager is JAB Naples 701, LLC, signed by James S. Birge. For the other five projects, control of the buyer stays UNKNOWN.
+- **New:** in 2020 the bank stood behind outside bondholders as letter-of-credit provider, secured by its own mortgages; in 2023 the bonds' collateral was released and the bank lent directly. PROME's quarterly test (letters of credit issued vs apartment loans vs brokered deposits, FDIC cert 29566) reads that moving bond-financed projects onto the bank's books explains roughly an eighth of the apartment-loan growth (INFERRED, PROME's reading; apartment loans $50.7M at 12/2020 to $3,008.0M at 12/2022); most was new lending funded by brokered deposits. The issued letters "conveyed to others" from early 2022 point to a second institution behind them, identity UNKNOWN.
+- **Limits:** one property; it does not establish how the rest of the book was built. The link from these letters of credit to the $228.6M issued on the bank's behalf is INFERRED. No gate, level, grade or card moves.
