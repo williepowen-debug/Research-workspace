@@ -3,7 +3,7 @@
 **Status:** 🟡 **Thesis prediction 2' FAILED on its first close: VIX 23.81 on the 11/27 half day (Cboe History), at or under 25.00. The 7-close cash-curve inversion ended the same day (VIX3M/VIX 1.0004).** Vol has unwound; credit has not: HY first-published **377bp [11/25]**, a new high; 11/27 unposted.
 **Domain:** Volatility term structure, tail pricing and credit-to-vol timing.
 **Thesis version:** v4.1.12. No live gate moved.
-**As of:** 2026-11-29 22:58 ET (from `date`) | **STATUS commit:** `991105cb56`.
+**As of:** 2026-11-29 22:52 ET (from `date`; corrected from a typed 22:58) | **STATUS commit:** `991105cb56`.
 Canonical numbers: [STATUS](STATUS.md). KB-VIO-413.
 
 ## CROSS-DOMAIN
