@@ -38,9 +38,14 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import absee_office_screen as base  # noqa: E402
 
-DECLARED_IH = ["Brevard", "Indian River", "Martin", "Okeechobee", "Palm Beach", "St. Lucie"]
-DECLARED_PA_ONLY = ["Hardee"]
-UNDECLARED_FLOOD = ["Volusia", "Seminole", "Lake", "Orange", "Putnam", "Flagler", "Broward"]
+# Groups are the UNION of both November 2026 Florida declarations (corrected 2026-11-30, PROME
+# packet: the 11/29 run used DR-4956 only). DR-4956-FL: household aid Brevard, Indian River,
+# Martin, Okeechobee, Palm Beach, St. Lucie; public aid only Hardee. DR-4957-FL (declared 11/26):
+# household aid Brevard, Broward; emergency work Brevard, Broward, Flagler, Indian River, Orange,
+# Putnam, Seminole, Volusia. Lake is in neither. Re-check both declarations before any re-run.
+DECLARED_IH = ["Brevard", "Indian River", "Martin", "Okeechobee", "Palm Beach", "St. Lucie", "Broward"]
+DECLARED_PA_ONLY = ["Hardee", "Flagler", "Orange", "Putnam", "Seminole", "Volusia"]
+UNDECLARED_FLOOD = ["Lake"]
 COUNTIES = DECLARED_IH + DECLARED_PA_ONLY + UNDECLARED_FLOOD
 
 # Fallback only, used when propertyCounty is blank. Principal cities of each county.

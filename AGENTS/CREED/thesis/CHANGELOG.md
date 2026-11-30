@@ -1,5 +1,11 @@
 # CREED Thesis Changelog
 
+## 2026-11-30 · **`CREED-T-04` FIRED (S4 modification exhaustion) on Trepp's first CMBS re-default series — S4 score proposed 2 → 4, not moved; 28/45**
+
+Trepp 11/17-11/18 (PRIMARY-READ): workouts back in special servicing within a year 12% (2022-23) → 20% (2024-25), office 16% → 29%, up in every major type; loans modified in 2024 20% vs 9% for 2022; modifications 54% → 37% of SS exits; modified-and-outstanding 21.3% delinquent vs 4.7% never modified; second mods 26% of post-2022 modifications (`KB-144`). The trigger's letter ('re-default / 2nd-mod rate rising') is met; first series it has ever had, so effective = publication date 11/17. THESIS S4 row re-read; score held at 2 pending Will. ⚠️ CMBS only: the bank modification series (`VX-8.01`) fell to Jun-26, so this is extend-and-pretend failing inside CMBS, consistent with the base case (selective recognition accelerating), not broad CRE-to-bank transmission. Counter-evidence kept beside it: payoffs up, paid-down modifications hold, lodging recovered.
+
+**⚠️ What did NOT change:** no band (T-04 stays qualitative), no regime, base case or other score; T-08b Q3 grade holds after the NREF/ACRE 10-Qs (`KB-109`).
+
 ## 2026-11-16 · **October special servicing graded — no score moved, 28/45; THESIS rotated to 70%**
 
 Office SS 16.60 (−25bp) while office DQ rose; overall SS 11.74 (+25bp, highest since Dec 2012), led by lodging and multifamily. `T-01b` not fired, `PRED-013` TRUE (wrong side), F2 not triggered (transfers rose). Current-evidence bullet and Counter-Signals state line refreshed; dated history moved verbatim to `thesis/THESIS_HISTORY_2026-11-16.md` (§1–§14); Discipline on 8b item 3 corrected from the stale 9/26 count to 5 of 11 [11/06]. No regime, base case or band changed.
