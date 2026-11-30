@@ -32,6 +32,17 @@ v3 (same evening, CATO follow-up review AGENTS/CATO/runs/2026-09-29_1807_bond-cl
      (root: a flag is a prompt to LOOK, never a find-replace). Now: FINDINGS until
      --claim-ack "<file:line — why it is a quote>" records the disposition.
 
+v4 2026-11-29 night (DOCKET L1321; both causes of the 11/29 fix-now C12 FAILED):
+  9. the --self consumer scan read the runner's OWN records (registry/closeout_runs/ transcripts,
+     which quote every --superseded arg, and CLOSEOUT_LOG.tsv), so one run declaring a superseded
+     text failed every later run that day on its own log. Now: a self 🔴 hit whose path is one of
+     those records is exempted and counted; any other self hit stays FINDINGS; a hit list that
+     cannot be parsed completely stays FINDINGS (fail closed).
+ 10. the freeze digest hashed HEAD, so another desk's commit in the shared checkout moved it
+     (11/29 runs 3 and 4). Now: the digest hashes the index entries (path + blob id) of the
+     tracked files IN SCOPE instead; a commit outside the scope leaves it unchanged, a change to
+     an in-scope file (committed or not) still moves it.
+
   THIS SCRIPT DOES NOT CERTIFY THE CLOSEOUT. It certifies that the mechanical
   steps EXECUTED, what they returned, and that nothing moved between the run and
   the commit. Whether STATUS says something true is judgement, listed as such.
@@ -41,7 +52,7 @@ Exit: 0 = every mechanical step RAN (or NOT-APPLICABLE with a stated reason)
 Working directory: AGENTS/BOND/. Commit and push run from the repo root.
 """
 from __future__ import annotations
-import argparse, datetime as dt, hashlib, os, subprocess, sys, tempfile, time
+import argparse, datetime as dt, hashlib, os, re, subprocess, sys, tempfile, time
 from pathlib import Path
 
 BOND = Path(__file__).resolve().parent.parent
@@ -122,6 +133,54 @@ def classify_claim(rc, out, acked: bool) -> str:
     return "RAN"
 
 
+# the runner's OWN records: they quote the --superseded args by design and are never a live surface
+RUNNER_RECORDS = ("AGENTS/BOND/registry/closeout_runs/", "AGENTS/BOND/registry/CLOSEOUT_LOG.tsv")
+_STALE_HDR = re.compile(r"🔴 STALE ON A LIVE SURFACE.*\((\d+)\)")
+_HIT_LINE = re.compile(r"^ {8}(\S+?):(\d+)  \[")     # consumer_check report(): 8 spaces, path:line, 2 spaces, [
+
+
+def self_hits_split(out: str):
+    """Parse consumer_check's 🔴 STALE blocks. Returns (runner_record_hits, other_hits, complete).
+       report() prints, after a header stating N, exactly N pairs: a hit line (8 spaces, path:line)
+       then its text line. The pairs are read BY POSITION, so a text line that itself quotes a
+       hit line (a transcript does) is never read as a hit. complete is False when no header is
+       found or any expected hit line does not parse: the caller must then fail closed."""
+    lines = (out or "").splitlines()
+    stated, paths, ok, i = 0, [], True, 0
+    while i < len(lines):
+        m = _STALE_HDR.search(lines[i])
+        if not m:
+            i += 1
+            continue
+        n = int(m.group(1)); stated += n
+        for k in range(n):
+            j = i + 1 + 2 * k
+            h = _HIT_LINE.match(lines[j]) if j < len(lines) else None
+            if not h:
+                ok = False
+                break
+            paths.append(h.group(1))
+        i += 1 + 2 * n
+    runner = [p for p in paths if p.startswith(RUNNER_RECORDS)]
+    other = [p for p in paths if not p.startswith(RUNNER_RECORDS)]
+    complete = ok and stated > 0 and stated == len(paths)
+    return runner, other, complete
+
+
+def classify_self_consumer(rc, out) -> tuple[str, str]:
+    """--self form after v4: rc 1 is RAN only when EVERY parsed 🔴 hit is a runner record and the
+       parse is complete; any other hit, or an incomplete parse, is FINDINGS (never acknowledgeable)."""
+    oc = classify_consumer(rc, out, False, "self")
+    if oc != "FINDINGS":
+        return oc, ""
+    runner, other, complete = self_hits_split(out)
+    if not complete:
+        return "FINDINGS", f"hit list not parsed completely ({len(runner) + len(other)} paths parsed) — fail closed"
+    if other:
+        return "FINDINGS", f"{len(other)} hit(s) on live BOND surfaces" + (f"; {len(runner)} runner-record hit(s) exempted" if runner else "")
+    return "RAN", f"{len(runner)} hit(s), all in the runner's own records (closeout_runs/, CLOSEOUT_LOG.tsv), exempted"
+
+
 def context_lines(out: str, marker: str = "🔴", after: int = 3) -> list:
     """the marker line plus the next `after` lines — consumer_check prints the path and source text
        on the lines FOLLOWING the 🔴 line (CATO BC2: 'the path is absent from stdout and the log')."""
@@ -154,8 +213,10 @@ def lags(status_v: float, surface_v: float) -> bool:
 
 # ---------------- git-backed pieces ---------------------------------------------
 def tree_digest(repo: Path = REPO, paths=None) -> str:
-    """sha1 over: porcelain status (all untracked files listed), unstaged + staged diffs, HEAD,
-       and the CONTENT of every untracked file in scope. Same digest = nothing moved."""
+    """sha1 over: porcelain status (all untracked files listed), unstaged + staged diffs, the
+       index entries (path + blob id) of the tracked files in scope, and the CONTENT of every
+       untracked file in scope. Same digest = nothing in scope moved. HEAD is NOT hashed (v4):
+       other desks commit in this checkout, and their commits are outside the scope."""
     paths = list(paths or DIGEST_PATHS)
     h = hashlib.sha1()
     rc, status = sh(["git", "status", "--porcelain", "--untracked-files=all", "--", *paths, LOG_EXCLUDE, RUNS_EXCLUDE], cwd=repo)
@@ -172,10 +233,10 @@ def tree_digest(repo: Path = REPO, paths=None) -> str:
             p = repo / line[3:].strip().strip('"')
             if p.is_file():
                 h.update(p.read_bytes())
-    rc, head = sh(["git", "rev-parse", "HEAD"], cwd=repo)
+    rc, idx = sh(["git", "ls-files", "-s", "--", *paths, LOG_EXCLUDE, RUNS_EXCLUDE], cwd=repo)
     if rc != 0:
         return None
-    h.update((head or "").encode())
+    h.update((idx or "").encode("utf-8", "replace"))
     return h.hexdigest()[:12]
 
 
@@ -295,9 +356,14 @@ def main() -> int:
         for old, new in a.superseded:
             for form, extra in (("cross", []), ("self", ["--self"])):
                 rc, out = sh([sys.executable, "scripts/consumer_check.py", "--agent", "BOND", "--strict", *extra, "--old", old, "--new", new])
-                oc = classify_consumer(rc, out, bool(a.consumer_ack), form)
+                why = ""
+                if form == "self":
+                    oc, why = classify_self_consumer(rc, out)
+                else:
+                    oc = classify_consumer(rc, out, bool(a.consumer_ack), form)
                 ctx = context_lines(out, "🔴", 3)
-                detail.append(f"{form} {old}->{new}: rc={rc} → {oc}" + (f" · {sum(1 for l in ctx if '🔴' in l)} 🔴 finding(s), paths below" if ctx else ""))
+                detail.append(f"{form} {old}->{new}: rc={rc} → {oc}" + (f" · {why}" if why else "")
+                              + (f" · {sum(1 for l in ctx if '🔴' in l)} 🔴 line(s), paths below" if ctx else ""))
                 detail += ["   " + l[:170] for l in ctx[:16]]
                 if form == "self" and oc == "FINDINGS":
                     detail.append("   ⛔ SELF findings are never acknowledgeable: fix the file(s) above, then restart C12 at 1")
@@ -402,10 +468,49 @@ def _tmp_repo_digest_test() -> list:
         out.append(("appending the runner's own log does NOT change the digest", tree_digest(repo) == d_c))
         (repo / "AGENTS/BOND/registry/closeout_runs").mkdir(); (repo / "AGENTS/BOND/registry/closeout_runs/x.transcript.md").write_text("t\n")
         out.append(("a new transcript file does NOT change the digest", tree_digest(repo) == d_c))
+        # v4 (L1321): HEAD is no longer hashed
+        (repo / "AGENTS/OTHER").mkdir(parents=True); (repo / "AGENTS/OTHER/STATUS.md").write_text("o\n")
+        g("add", "AGENTS/OTHER/STATUS.md"); g("commit", "-qm", "other desk", "--", "AGENTS/OTHER/STATUS.md")
+        out.append(("REAL 11/29 defect (runs 3-4): another desk's commit outside scope does NOT change the digest", tree_digest(repo) == d_c))
+        g("add", "AGENTS/BOND/STATUS.md"); g("commit", "-qm", "bond", "--", "AGENTS/BOND/STATUS.md"); d_e = tree_digest(repo)
+        out.append(("committing an in-scope file changes the digest", d_e != d_c))
+        (repo / "AGENTS/BOND/STATUS.md").write_text("s3\n"); g("add", "AGENTS/BOND/STATUS.md")
+        g("commit", "-qm", "bond2", "--", "AGENTS/BOND/STATUS.md"); d_f = tree_digest(repo)
+        out.append(("an in-scope commit from a clean tree to a clean tree (e.g. a pull) changes the digest", d_f != d_e))
+        g("add", "PROME/inbox/2026-09-29_from-BOND_x.md"); g("commit", "-qm", "pkt", "--", "PROME/inbox/2026-09-29_from-BOND_x.md")
+        d_g = tree_digest(repo); (repo / "PROME/inbox/processed").mkdir()
+        g("mv", "PROME/inbox/2026-09-29_from-BOND_x.md", "PROME/inbox/processed/2026-09-29_from-BOND_x.md")
+        g("commit", "-qm", "recipient consumed", "--", "PROME/inbox")
+        out.append(("a recipient moving BOND's packet to processed/ changes the digest (fail closed; restart C12)", tree_digest(repo) != d_g))
     with tempfile.TemporaryDirectory() as nd:
         out.append(("REAL CATO BC1 residual: a failed git read (a directory that is not a repo) yields None, not a digest", tree_digest(Path(nd)) is None))
     return out
 
+
+# consumer_check report() shape, the 11/29 13:5x ET run 2 hits (paths and needle verbatim)
+_CC_RUNS_ONLY = """
+  ── value · superseded MIN at 2+ auctions inside 30 days → current MIN at one or more REGISTERED nominal coupon auctions inside the last 30 days
+     🔴 STALE ON A LIVE SURFACE — send the owner a packet (2)
+        AGENTS/BOND/registry/closeout_runs/2026-11-29.transcript.md:452  [MIN at 2+ auctions inside 30 days]
+           args: superseded=[['HY OAS >350 (issuance freeze)', 'HY OAS above 350bp at an ICE close'], ['MIN at 2+ auctions inside 30 days', 'MIN at one
+        AGENTS/BOND/registry/closeout_runs/2026-11-29.transcript.md:600  [MIN at 2+ auctions inside 30 days]
+           args: superseded=[['MIN at 2+ auctions inside 30 days', 'MIN at one or more']]
+
+  🔴 2 stale reference(s) on YOUR OWN surfaces. You are the owner: fix them in place this session
+"""
+_CC_MIXED = """
+  ── value · superseded MIN at 2+ auctions inside 30 days → current MIN at one or more
+     🔴 STALE ON A LIVE SURFACE — send the owner a packet (2)
+        AGENTS/BOND/registry/closeout_runs/2026-11-29.transcript.md:452  [MIN at 2+ auctions inside 30 days]
+           args: superseded=...
+        AGENTS/BOND/workbook/VX.tsv:13  [MIN at 2+ auctions inside 30 days]
+           VX-BND-13 ... MIN at 2+ auctions inside 30 days
+     🟠 CANDIDATE — series NOT certified; confirm same series AND unit, then re-run with --unit/--series. NO packet on a 🟠. (1)
+        AGENTS/BOND/registry/closeout_runs/2026-11-28.transcript.md:9  [MIN at 2+ auctions inside 30 days]  (no unit)
+           text
+
+  🔴 2 stale reference(s) on YOUR OWN surfaces.
+"""
 
 FIXTURES = [
     ("classify: advisory tool crashed (rc None) → FAILED", classify(None, "", "advisory") == "FAILED"),
@@ -428,6 +533,24 @@ FIXTURES = [
     ("verify: last run RAN + same digest → commit", verify_decision(["t", "standard", "h", "RAN", "s", "abc"], "abc")[0] is True),
     ("verify: last run RAN + different digest → MOVED", verify_decision(["t", "standard", "h", "RAN", "s", "abc"], "abd")[0] is False),
     ("verify: no log → refuse", verify_decision([], "abc")[0] is False),
+    # v4 (L1321): self scan exempts the runner's own records, fail closed otherwise
+    ("REAL 11/29 defect (runs 1-2): self hits only in closeout_runs/ transcripts → RAN",
+     classify_self_consumer(1, _CC_RUNS_ONLY)[0] == "RAN"),
+    ("self: a hit on a live BOND surface beside transcript hits → FINDINGS",
+     classify_self_consumer(1, _CC_MIXED)[0] == "FINDINGS"),
+    ("self: header says 3, two paths parsed → FINDINGS (fail closed)",
+     classify_self_consumer(1, _CC_RUNS_ONLY.replace("packet (2)", "packet (3)"))[0] == "FINDINGS"),
+    ("self: rc 1 with no parsable STALE block → FINDINGS (fail closed)",
+     classify_self_consumer(1, "🔴 2 stale reference(s) on YOUR OWN surfaces.")[0] == "FINDINGS"),
+    ("self: a 🟠 CANDIDATE line in a runner record is not counted as a 🔴 hit",
+     self_hits_split(_CC_MIXED)[0] == ["AGENTS/BOND/registry/closeout_runs/2026-11-29.transcript.md"]),
+    ("self: a CLOSEOUT_LOG.tsv hit is a runner record → RAN",
+     classify_self_consumer(1, _CC_RUNS_ONLY.replace("closeout_runs/2026-11-29.transcript.md:600", "CLOSEOUT_LOG.tsv:40"))[0] == "RAN"),
+    ("REAL 11/29 night counterexample: a transcript TEXT line quoting another desk's hit line is not a hit → RAN",
+     classify_self_consumer(1, _CC_RUNS_ONLY.replace("           args: superseded=[['MIN at 2+ auctions inside 30 days', 'MIN at one or more']]",
+                                                     "        AGENTS/DAEDALUS/runs/2026-08-28_WIRING_SWEEP/leg17.md:50  [MIN at 2+ auctions inside 30 days]"))[0] == "RAN"),
+    ("self: rc 0 → RAN", classify_self_consumer(0, "✓ clean")[0] == "RAN"),
+    ("self: crash → FAILED", classify_self_consumer(None, "")[0] == "FAILED"),
     ("ordering: older surface lags", lags(100.0, 50.0) is True),
     ("ordering: dirty surface (now) never lags", lags(100.0, 1e12) is False),
 ]
