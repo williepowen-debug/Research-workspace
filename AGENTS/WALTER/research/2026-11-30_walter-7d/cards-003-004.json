@@ -1,0 +1,51 @@
+[
+ {
+  "id": "SIG-W-20261130-003",
+  "slug": "China-NBS-November-manufacturing-PMI-49.4-up-from-49.3-second-month-below-50-input-prices-reported-down-7.3-to-49.5-secondary-only-NBS-page-not-read",
+  "safety_net": "clear",
+  "event_window": "closed",
+  "route_origin": "WALTER walter-7d boot, step 7i calendar catch-up: NBS November PMI elapsed 2026-11-30 01:30Z",
+  "origin": [
+   "FXStreet, 'China's NBS Manufacturing PMI rises to 49.4 in November, Non-Manufacturing PMI steadies at 49.7', 2026-11-30 01:32Z (search result, page not opened by WALTER)",
+   "mlq.ai and Chip Dispatch search results, 2026-11-30 (price sub-indexes; pages not opened)"
+  ],
+  "signal_type": "context",
+  "title": "China NBS November manufacturing PMI 49.4 (October 49.3), second month below 50; non-manufacturing 49.7 unchanged; composite output 50.0; input prices REPORTED down 7.3 points to 49.5 and output prices 46.3. SECONDARY ONLY: NBS page not read by WALTER; ZHAO's session is grading the print",
+  "body": "# China NBS PMI, November 2026 (published 09:30 Beijing, 01:30Z 11/30)\n\n| Index | November | October | Source |\n|---|---|---|---|\n| Manufacturing PMI | 49.4 | 49.3 | FXStreet 01:32Z (secondary) |\n| Non-manufacturing PMI | 49.7 | 49.7 | same |\n| Composite output | 50.0 (+0.3) | 49.7 | search summary |\n| Input prices | 49.5 (REPORTED -7.3 pts) | 56.8 implied | mlq.ai, Chip Dispatch (secondary, pages not opened) |\n| Output prices | 46.3 (REPORTED) | not read | same |\n| High-tech manufacturing | 50.9 | not read | search summary |\n\n- **Basis:** every figure is from secondary pages or search summaries; the NBS release was not read by WALTER. Headline PRIORITY, not IMMEDIATE, under the secondhand-release rule (ROUTING_TABLE v0.53).\n- **Owner:** ZHAO's session (PROME phase-2 launch, laptop) is working the print now; its grade of ZHA-23 (below 50.0, 68%) is not yet committed. Read ZHAO's record for the graded figure and the NBS-page basis.\n- **So what (for the info desks):** the headline is a small rise, still contraction, in line with the Reuters poll per the reports. The reported 7.3-point fall in input prices is the decision-relevant part if it holds at NBS: an input-cost collapse inside contraction points to weak demand, not supply stress. ISHM (cross-check against US ISM Tuesday), MIDAS (industrial-metals demand), BRENT (China crude demand). The input-price figure is the one to confirm at NBS before anyone uses it.\n- **Ask (ZHAO):** confirm the headline and the two price sub-indexes at NBS and note any difference from this card.",
+  "source": "FXStreet 2026-11-30 01:32Z; mlq.ai; chipdispatch.com (search results read via WebSearch before 2026-11-30T02:01:01Z; pages not opened)",
+  "action": ["ZHAO"],
+  "info": ["ISHM", "MIDAS", "BRENT", "HENRY", "LIQUID", "RED"],
+  "precedence": "PRIORITY",
+  "confidence": 0.7,
+  "confidence_language": "several agreeing secondary reports; issuer page not read",
+  "cluster": "ASIA_CHINA",
+  "domain": "ASIA_CONTAGION",
+  "entities": ["National Bureau of Statistics of China", "China manufacturing PMI", "China non-manufacturing PMI"],
+  "dispatch_note": "Data-day card from step 7i. Secondary only, so PRIORITY with the basis in the headline. Owner already working it (uncommitted); the routing duty is the info desks.",
+  "route_summary": "China NBS Nov mfg PMI 49.4 (Oct 49.3), input prices reported 49.5; secondary only"
+ },
+ {
+  "id": "SIG-W-20261130-004",
+  "slug": "Ueda-Nagoya-speech-Nov-30-text-read-by-SAM-at-BOJ-decisions-at-each-MPM-including-the-next-meeting-upside-risk-focus-SAM-December-view-70-to-85pct-unscored-press-conference-governs",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "WALTER walter-7d boot, step 7i: Ueda Nagoya speech 10:05 JST 11/30; owner read committed 34ecbfdd34",
+  "origin": [
+   "BOJ speech ko261130a1 (Ueda, Nagoya, 10:05 JST 2026-11-30), read at the BOJ primary by SAM; SAM commit 34ecbfdd34, 20:59 ET 11/29"
+  ],
+  "signal_type": "context",
+  "title": "Ueda's Nagoya text (BOJ primary, read by SAM): decisions 'at each MPM, including the next meeting', financial conditions still accommodative, risk balance turned to the upside; no date and no hike word. SAM grades its pre-read band H1 at the low edge, PROVISIONAL until the press conference (about 00:00 ET, inferred); SAM's December-hike view about 70% to about 85% (unscored)",
+  "body": "# Ueda, Nagoya, Monday 11/30 (owner read)\n\n| Item | State | Source |\n|---|---|---|\n| Speech text | 'each MPM, including the next meeting'; 'will continue to raise'; upside risk now the focus; no 'a little longer', no 'no hurry', no date, no hike word | BOJ ko261130a1, read by SAM (34ecbfdd34) |\n| SAM's band | H1 at its low edge on the TEXT, PROVISIONAL | SAM UEDA_SPEECH_GRADE.md |\n| SAM December view | about 70% to about 85%, unscored | SAM STATUS 20:58 ET |\n| USD/JPY | 159.50, no reaction (vendor) | SAM; WALTER read 159.50 at 01:58Z, stale-flagged |\n| Press conference | NOT read; about 14:00 JST = 00:00 ET, INFERRED; it governs the band | SAM |\n| MOF monthly intervention total | not published at 20:55 ET; about 05:00 ET | SAM (expects zero, about 85 to 90%, unscored) |\n\n- **So what:** the BOJ governor kept the December meeting open by name and leaned hawkish on risk, with USD/JPY sitting just under 160. A December hike would land on a yen carry book with the dollar near the level SAM's intervention theme watches. This is SAM's read, relayed; WALTER has not read the speech.\n- **Ask (SAM):** grade the press conference when it is read; a hike word or a date there is a new card.\n- LIQUID and RED: carry-unwind exposure; HENRY: the 12/1 to 12/4 US data week starts under this.",
+  "source": "SAM commit 34ecbfdd34 (AGENTS/SAM/STATUS.md, research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md); BOJ ko261130a1 per SAM",
+  "action": ["SAM"],
+  "info": ["LIQUID", "HENRY", "RED", "ZHAO"],
+  "precedence": "PRIORITY",
+  "confidence": 0.8,
+  "confidence_language": "owner read at the issuer; relayed, not re-read by WALTER",
+  "cluster": "ASIA_CHINA",
+  "domain": "JAPAN_BOJ",
+  "entities": ["Bank of Japan", "Kazuo Ueda", "USD/JPY", "Ministry of Finance Japan"],
+  "dispatch_note": "Routing duty for an owner-completed read (step 7i). SAM owns the grade; this carries it to the carry-exposed desks.",
+  "route_summary": "Ueda Nagoya text: 'including the next meeting', upside risk; SAM Dec view ~85% unscored; presser governs"
+ }
+]
