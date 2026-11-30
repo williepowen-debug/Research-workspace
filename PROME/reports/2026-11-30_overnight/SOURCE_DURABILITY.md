@@ -14,7 +14,7 @@ The other rows ranked below feed desk work but no registered gate, forecast, sco
 
 **The three most dangerous single points of failure:**
 1. **S&P Global (pmi.spglobal.com).** ISHM's registered factory-survey grade is due Tuesday 12/01 at 09:45 ET. It cannot fire without S&P's own release wording. S&P refused us four times between 11/23 and 11/30, and there is no free substitute.
-2. **CME (cmegroup.com).** CME publishes the official settlement prices for futures. You promised CME in writing that we will not automate requests to it again. The gold rules now grade on a copy of the price from Yahoo, so that fallback depends on the Yahoo question you have not ruled yet (WILL_QUEUE 774).
+2. **CME (cmegroup.com).** CME publishes the official settlement prices for futures. You promised CME in writing that we will not automate requests to it again. The gold rules now grade on a copy of the price from Yahoo, so that fallback depends on the Yahoo question. WILL_QUEUE 774 was withdrawn 01:47 ET 11/30 as a duplicate of WQ-735 (ruled 11/23); Yahoo goes on the 12/07 list (D:L1237).
 3. **Investing.com, for the MOVE bond-volatility index.** MOVE feeds VIOLET's rates score, which currently sits at 5. Investing.com refused our plainly named client. The only fallback is Yahoo's copy of the index, which the desk calls unreliable on its own. The desk's script still reads Investing.com under a browser-style name: its ledger shows readings dated 11/25 and 11/27, both after the refusal.
 
 **The biggest failure that is not a block:** PJM's price feed has rejected your access key since 11/16. Because of that, WATT's forecast due Wednesday 12/02 (WATT-13) cannot be graded. It has no substitute source.
@@ -58,7 +58,7 @@ Evidence tags: **VERIFIED** means a dated desk record of the refusal. **RELAYED*
 | 23 | Russian state sites (mid.ru, tass.ru; the Warsaw embassy site) | Russian official statements | YURI's "no statement" findings | Refused or challenged on 11/20; avoided since | Telegram channels and other outlets. Gaps are labelled "partial" | **SUBSTITUTE IN USE** | VERIFIED |
 | 24 | About 54 others: county clerks, company investor sites, EMMA, EUR-Lex, NAIC, congress.gov, Reuters, CNN, trade press | One-off research reads | No live gate, card, forecast or score on record | 403s, challenges and CAPTCHAs, mostly 11/20–11/30 | Search summaries, labelled as such | **LIVE WITHOUT IT** (each is listed in the evidence file) | VERIFIED |
 
-## Special row: Yahoo, through the shared price tool (WILL_QUEUE 774, unruled)
+## Special row: Yahoo, through the shared price tool (WILL_QUEUE 774, withdrawn 01:47 ET 11/30 as a duplicate of WQ-735; the question is on the 12/07 list, D:L1237)
 
 This is not a refusal. Yahoo has not refused us. It is listed here because so much leans on it.
 
@@ -68,8 +68,8 @@ This is not a refusal. Yahoo has not refused us. It is listed here because so mu
 | What depends on it: every live price, the gold rules' instrument, and the price legs of TERRY's two live cards (CoreWeave and HYG). It is also the substitute for CME (row 2), Cboe (row 5) and MOVE (row 3) | GATES.tsv rows 32–33; WQ-763 B and WQ-770 A |
 | Plainly named requests: one price-chart call answered on 11/23, and one answered on 11/30 at 00:12 ET (MIDAS) | honest-name test record; MIDAS memo |
 | On 11/23 PROME tested the plainly named client on the other calls too. Company information and option chains failed every time (0 of 6). Price history worked 1 time in 3, and 7 of 8 calls failed at one call per 90 seconds. PROME read this as a likely refusal of the plain client, reported as "too many requests" (inferred, not proven) | `PROME/reports/2026-11-23_honest-name-test/REPORT.md` |
-| ⚠️ WILL_QUEUE 774 calls option chains and bulk history under a plain client "UNTESTED". The 11/23 record shows they were tested, and failed | as above |
-| The row's options are A (switch to a plainly named client, and come back to you if Yahoo refuses it), B (keep the library as is) and C (stop Yahoo now). The row's recommendation column reads A | WILL_QUEUE 774 |
+| ⚠️ WILL_QUEUE 774, before PROME withdrew it, called option chains and bulk history under a plain client "UNTESTED". The 11/23 record shows they were tested, and failed | as above |
+| The withdrawn row's options were A (switch to a plainly named client, and come back to you if Yahoo refuses it), B (keep the library as is) and C (stop Yahoo now). The row's recommendation column read A | WILL_QUEUE 774 |
 
 ## (a) Not blocks, or failing for another reason
 
@@ -126,9 +126,9 @@ The yfinance library (special row) does not show up in this search. It is outsid
 The most pressing is the first: Tuesday's grade waits on it.
 
 1. **S&P Global's factory survey:** will you save the monthly release by hand (the first one on Tue 12/01 09:45 ET), price a licence, or let ISHM's R1 grade stand as "cannot fire"?
-2. **CME settlements:** pursue CME's paid DataMine (price unknown), or keep grading the gold and oil rules on a labelled vendor copy, knowing the copy depends on how you rule WILL_QUEUE 774?
+2. **CME settlements:** pursue CME's paid DataMine (price unknown), or keep grading the gold and oil rules on a labelled vendor copy, knowing the copy depends on the Yahoo item of the 12/07 list (D:L1237)?
 3. **MOVE index:** license it from its owner (ICE), accept Yahoo's copy on its own as a weaker reading, or take MOVE out of VIOLET's score? And until then, should the desk's current reads of Investing.com continue?
-4. **Yahoo (WILL_QUEUE 774):** A, B or C, now that the 11/23 test result is on this page?
+4. **Yahoo:** WILL_QUEUE 774 was withdrawn 01:47 ET 11/30 as a duplicate of WQ-735 (ruled 11/23); Yahoo goes on the 12/07 list (D:L1237), with one replacement proposed; the 11/23 test result above is part of it.
 5. **The plainly named class in table (b), starting with SPDR:** let it stand as compliance, or rule on it differently?
 
 More depth on any row is in the evidence file, or PROME can walk through it.

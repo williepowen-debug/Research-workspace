@@ -48,7 +48,7 @@ A grade needs LIQUID's own written rule and published data. No gate is graded Mo
 - FRED's 11/26 cell is a holiday carry. Before calling the 11/27 cell unposted, "check raw ALFRED" (KB-LIQ-151, memo line 43).
 - ⚑ CoreWeave read freshness is worded two ways: GATES `GATE-TERRY-CRWV-AIFIN-01` and D:L1282 say "no more than 2 sessions" / "no older than two sessions"; TERRY's STATUS, as LIQUID quotes it (memo line 62), says "a LIQUID 5Y read dated 11/27 or later". TERRY owns the wording; give TERRY the read and its date, and do not choose.
 - D:L1302's row text still quotes 1,359 / 1,314; its own note supersedes it with 1,371 / 1,326 (LIQUID memo line 64).
-- Price pulls: only what the session needs (WILL_QUEUE 774, § Common).
+- Price pulls: only what the session needs (§ Common).
 
 **(g) Deliver:** `PROME/inbox/2026-11-30_from-LIQUID_monday-sofr-srf-freeze-crwv.md`, per § Common Delivery (For Will ≤120 words; material findings to TERRY; COMPLETION block; closeout).
 
@@ -119,7 +119,7 @@ Not Monday: the HCOB Germany manufacturing PMI final, Tue 12/01 about 03:55 ET (
 - Contract roll: "TTF F27 becomes the graded front" Monday; name the contract on every gas price.
 - Blocked sources: Spain's Interior Ministry and UniCredit's site returned 403 (memo lines 53, 23); do not retry with another client.
 - `fetch.py` "withholds the Sunday-evening EUR/USD bar as a non-session date" (memo line 55); a Monday morning bar is intraday, not a close.
-- Price pulls: only what the session needs (WILL_QUEUE 774).
+- Price pulls: only what the session needs.
 
 **(g) Deliver:** `PROME/inbox/2026-11-30_from-HANS_hns10-grade.md`, per § Common Delivery.
 
@@ -234,7 +234,7 @@ A grade needs HENRY's own marker and published data; never pre-grade.
 - Cboe's delayed-quote endpoint is blocked; the history CSVs answer.
 - `fetch.py` prints the VIX change against the 11/26 holiday bar (HEARTBEAT line 16; D:L1179): read levels.
 - D:L1022 (HEN-60) "is not PENDING. It RESOLVED-HIT on 11/17" (memo line 87): PROME's annotation is owed; nothing resolves Monday.
-- Price pulls: only what the session needs (WILL_QUEUE 774).
+- Price pulls: only what the session needs.
 
 **(g) Deliver:** `PROME/inbox/2026-11-30_from-HENRY_monday-close-fred-1127.md`, per § Common Delivery.
 
@@ -280,7 +280,7 @@ A grade needs REGINALD's own letter (report 11/29 §4, unchanged) and published 
 - T2's window completes Wed 12/02: no T2 verdict Monday.
 - No non-zero REG-T-04 count before the grace-period and rebalance checks.
 - The Federal Register full-text endpoint refused on 11/29 ("temporarily deactivated"); FDIC guarantee field labels unconfirmed (memo GAPS).
-- The 11/27 reference closes are "Yahoo via `market.py`, single witness"; price pulls only as needed (WILL_QUEUE 774).
+- The 11/27 reference closes are "Yahoo via `market.py`, single witness"; price pulls only as needed.
 
 **(g) Deliver:** `PROME/inbox/2026-11-30_from-REGINALD_leg8-monday-close-flood.md`, per § Common Delivery.
 
@@ -436,7 +436,7 @@ About ten minutes by YURI's estimate. Nothing else of YURI's is due Monday.
 
 **(f) Cautions**
 - The band rests on "one English paraphrase (investingLive, 05:26Z, REPORTED); not yet in a Japanese wire". The 87% market read (Totan 11:15 JST) predates the press conference.
-- USD/JPY is read from yfinance `JPY=X` (WILL_QUEUE 774: pulls only as needed).
+- USD/JPY is read from yfinance `JPY=X` (pulls only as needed).
 - No SoftBank trigger: do not create one.
 
 **(g) Deliver:** `PROME/inbox/2026-11-30_from-SAM_mof-total-boj-dates.md`, per § Common Delivery.
@@ -462,7 +462,7 @@ About ten minutes by YURI's estimate. Nothing else of YURI's is due Monday.
 - **SOFR for 11/27 publishes 08:00 ET** (NY Fed). 11/27 is inside LIQUID's GATE-LIQ-079 month-end exclusion.
 - **Contract rolls:** a vendor continuous futures ticker can roll (BZ=F January to February; ZN=F December to March; TTF to F27 Monday). Name the contract before quoting a move.
 - **New overnight, for the desks named:** SAM graded the BOJ press conference "H2, hawkish, no date", December view about 75% unscored, against a market 87% read taken before the conference, on one English paraphrase (TERRY, LIQUID). CREED-T-04 fired and Will ruled CREED's S4 score 2 to 4 at 01:03 ET, WILL_QUEUE 775 (TERRY, REGINALD). RED's Florida flood counter-case is delivered, `AGENTS/RED/reports/2026-11-30_S73_florida-flood-counter-case.md` (REGINALD, TERRY, HOMER, MARCO).
-- **WILL_QUEUE 774 is OPEN:** the shared price tool reaches Yahoo through software that imitates a browser. Until Will rules: keep price pulls to what the session needs, and change nothing in the tool.
+- **Price tool:** WILL_QUEUE 774 was withdrawn 01:47 ET 11/30 as a duplicate of WQ-735 (ruled 11/23); Yahoo goes on the 12/07 list (D:L1237). Change nothing in the tool; ordinary price pulls for a session's needs stand.
 - **Blocked or refused sources:** CME refuses this machine; do not try it. Cboe's delayed-quote endpoint refuses (its history CSVs answer). Never change an identity string, rotate an address or use a proxy; stop, use another source, name it in GAPS. Quartr: never call it.
 
 ### Limits

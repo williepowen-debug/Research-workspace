@@ -29,6 +29,6 @@
 2. **The 08:00 repo rate.** It tells whether Friday's $23.15 billion Fed repo loan was routine month-end timing or the start of a cash squeeze. LIQUID leans routine, about 70%, not scored.
 3. **The close: is the bank failure spreading?** REGINALD expects no, about 80%. ⚠️ The preferred-stock part of the test is not complete until Wednesday's close, so Monday alone cannot clear it.
 4. **Japan.** SAM cut its odds of a December Bank of Japan rate rise to about 75% after the governor's press conference, below a market reading of 87%. ⚠️ That market reading was taken before the conference, and SAM's grade rests on one English-language paraphrase not yet checked against a Japanese source.
-5. **Your open decision WILL_QUEUE 774:** the shared price tool reaches Yahoo through software that presents itself as a browser. Until you rule, desks pull only the prices a session needs and nobody changes the tool.
+5. **No open decision on the price tool.** WILL_QUEUE 774 was withdrawn 01:47 ET 11/30 as a duplicate of WQ-735 (ruled 11/23); Yahoo goes on the 12/07 list (D:L1237). The tool is unchanged and desks pull prices as usual.
 
 Want the detail behind any line? Each desk's brief is in `BRIEFS.md` beside this file.
