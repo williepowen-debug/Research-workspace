@@ -20,6 +20,8 @@ word_count: 360
 dispatch_note: "FUNDING_LIQUIDITY: LIQUID action; TERRY and REGINALD action for their registered rows keyed to this cell. HY 368 is above 280 (X1 suppressed still-true, 7e(d)), no new fire; HY moved -9 bp, so the +25 bp safety net is clear. Step 6c re-scan on the new cell: no registered row newly fired or exited."
 event_window: "closed"
 ---
+> ⚠️ **CORRECTED by SIG-W-20261130-027:** GATE-LIQ-069 leg 1 fires on BB ABOVE 220 with CCC flat; BB 219 leaves it UNMET (moved away from firing). The ask to LIQUID to grade leg 1 is withdrawn (review 12/02). All other figures and grades below stand.
+
 # Credit spreads, first-published FRED cells for Fri Nov 27 (half day), seen 15:32Z Mon: high yield 368 bp, down 9 from 377 [11/25; 11/26 holiday bar 377]; BB 219 (-9 from 228); CCC 1,409 (-8); IG 97 (-2). TERRY's VIX-leg condition (HY at or above 376 WITH CCC/BB above 6.215) NOT met: ratio 6.43 passes, HY fails. REGINALD REG-T-04 exit (5 closes at or under 330): run stays 0. BB 219 is under the 220 figure in LIQUID's GATE-LIQ-069 leg-1 note (LIQUID grades). 2026 high stays 377
 
 # FRED first-published credit cells for Nov 27
