@@ -128,7 +128,7 @@ Live scores are STATUS Convergence Matrix; full method/table BANK_EXPOSURE_MATRI
 
 ## KEY THRESHOLDS
 
-Current values→STATUS §THRESHOLD STATUS; table=rules only. Original annotation→charter archive KEY THRESHOLDS.
+Current values→STATUS §THRESHOLD STATUS; table=rules only. Original annotation→charter archive KEY THRESHOLDS. **This table is the charter's original set, not the full list:** every registered trigger (`REG-T-01` to `REG-T-08`), the CCC/HY watch and the thesis exit rules, with live states, are in STATUS §THRESHOLD STATUS and §EXIT RULES; letters in `registry/THRESHOLDS.tsv` and `registry/NOTES.md`.
 
 | Metric | Threshold | Implication |
 |--------|-----------|-------------|
@@ -136,7 +136,7 @@ Current values→STATUS §THRESHOLD STATUS; table=rules only. Original annotatio
 | KRE | <$60 | Acute stress |
 | WAL | <$78 | WAL price stress (`REG-T-02`); **cause NOT pre-attributed**, attribute at the fire *(re-labelled 2026-10-10; was "Hidden CRE thesis accelerating")* |
 | Claims (from LABOR) | >300K | All ORANGE → RED |
-| Office CMBS **DQ** (not SS — basis note in STATUS) | >15% | CRE transmission accelerating |
+| Office CMBS **DQ** (`REG-T-07`; not SS — basis note in STATUS) | >15% on 3 Trepp prints (registry sustain 3) | CRE transmission accelerating |
 | HY OAS (from LIQUID) | >320 bps | Credit confirmation requires bank-credit cross-check: wide HY alone is NOT bank transmission. HY is downstream of bank credit. Full test→`reports/2026-07-30_bank-side-HY-attribution.md`; July 27–29 numerical example→charter archive KEY THRESHOLDS. >320 unchanged. |
 
 ---
