@@ -33,7 +33,7 @@ Graded 2026-11-29 by the 10/15 wording against the record to 11/27 [KB-490]. **0
 
 | # | Falsifier as written 10/15 | Result | Evidence |
 |---|---|---|---|
-| F1 | CoreWeave **prices a new unsecured or secured deal at or inside ~10%** all-in (the refinancing window has reopened). | **NOT MET to date · OPEN to 2027-01-15** | No CoreWeave deal priced since 10/15 (EDGAR CRWV filings to 11/27: 8-K 11/10 items 2.02/9.01, 10-Q 11/12, Forms 4 and 144). ⚠️ **The $4.5B Meta-backed loan (talk 7% to 7.5%, ~12/04 row) MEETS F1 by its letter if it prices inside ~10%**: a contract-backed structure of the DDTL 4.0 kind, so it prices Meta's contract as much as CoreWeave's credit, but the wording does not exclude it and is not re-worded after the fact |
+| F1 | CoreWeave **prices a new unsecured or secured deal at or inside ~10%** all-in (the refinancing window has reopened). | **NOT MET to date · OPEN to 2027-01-15** | No CoreWeave deal priced since 10/15 (EDGAR CRWV filings to 11/27: 8-K 11/10 items 2.02/9.01, 10-Q 11/12, Forms 4 and 144). ⚠️ **The Meta-backed loan (LAUNCHED 11/30, about $4.3B, S+325 at 98.50-99.00 = about 7.4-7.8% all-in, KB-498; 12/03 row) MEETS F1 by its letter if it prices inside ~10%**: a contract-backed structure of the DDTL 4.0 kind, so it prices Meta's contract as much as CoreWeave's credit, but the wording does not exclude it and is not re-worded after the fact |
 | F2 | CDS back **below ~840bp** (the 10/07 level) on LIQUID's read for 5+ sessions. | **NOT MET · OPEN** | 5Y about 1,065bp [11/12], 1,314bp clean [11/24]; 4Y 1,366 to 1,379bp [11/25] (LIQUID) [KB-489] |
 | F3 | A **new named take-or-pay contract** from an IG counterparty (MSFT, Meta, Google) that extends backlog, confirmed in an 8-K. | **NOT MET to date · OPEN** | No item 1.01 8-K since 2026-09-22 (EDGAR swept to 11/27 18:01Z) |
 | F4 | The Q3 10-Q (modeled ~11/09, not yet announced) shows the funding gap **closed** without new high-cost debt. | **RESOLVED NOT MET** (10-Q filed 11/12) | PP&E $9,441M vs operating cash flow $1,975M, financing inflow $7,361M [KB-417]; recourse debt doubled to $41.6B, DDTL 5.5 at SOFR+5.50% $1,555M drawn, OEM financing $6.9B from $3.5B [KB-429]. "High-cost" has no number; the grade does not rest on it |
@@ -44,7 +44,7 @@ Graded 2026-11-29 by the 10/15 wording against the record to 11/27 [KB-490]. **0
 **Q3 print:** 8-K 11/10, 10-Q 11/12. CoreWeave's next earnings date is not on VULCAN's record.
 
 ## What would move this file next
-1. **~12/04: CoreWeave $4.5B Meta-backed loan, launch and clearing** (CATALYSTS row): pulled or +150bp over launch talk fires S5's red letter; a clearing inside ~10% meets F1.
+1. **12/03 (commitments 5 pm): CoreWeave Meta-backed loan clearing** (LAUNCHED 11/30, about $4.3B, S+325 at 98.50-99.00; CATALYSTS row): pulled or +150bp over launch talk fires S5's red letter (graded on margin and all-in yield); a clearing inside ~10% meets F1, a +150bp clearing near 9.2% included.
 2. **12/04 (12/09 with a Form 12b-25): Nvidia's Q3 FY27 10-Q** — guarantee lines and receivables (STATUS ②).
 3. **2027-01-10:** BIS Affiliates Rule stay and MOFCOM package end (S4).
 4. **2027-01-15:** falsifier window ends (F1–F3).
