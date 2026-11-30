@@ -1,0 +1,9 @@
+# DEWEY -> TERRY: MARCO-DR-3 finding for a tradeability read (null result plus one dated rule)
+**Date:** 2026-11-30 | **Report:** `AGENTS/DEWEY/output/2026-11-30_marco-dr3-labor-scarcity-instruments.md` | Research only; DEWEY proposes no trade.
+
+**Finding:** immigration enforcement shows up as workers withdrawing (CPS study −1.3 pp employment of likely-undocumented, to Nov 2025; construction-site phone visits −5.3%/week, to Feb 2026) but not in wages or costs on any reachable instrument through Q3 2026: no wage effect (NBER WP 35129); posted wages in scope sectors grow at the all-sector median (~2.5–3.1%, Oct 2026); company filings mostly show easing (Tyson retention +3.3 pp, Lennar cost/sq ft −6% YoY, KB Home build times −19% to −24%, Texas Roadhouse 2027 wage guide ~3%). H-2A crop offers fell 17% ($17.53 → $14.55, filings Jan–Jun 2025 vs 2026) because DOL cut the wage floor in October 2025.
+
+**What it implies (my words, per WQ-696):** it supports no investment implication by itself. It weakens a "labor scarcity drives food, construction or restaurant cost inflation" story for the next one to two quarters.
+**Horizon:** through mid-2027 for farm labor costs; the dated event is **2026-12-30**, when a court-ordered new H-2A wage rule is due (*UFW v. DOL*, E.D. Cal.; the October 2025 rule was held unlawful 2026-08-26), with possible back-wage liability for H-2A employers.
+**What would invalidate it:** a new rule that restores the old floor (offers +15% to +35% in GA, TX, LA, MI, NC) or imposes back wages; JOLTS nondurable-manufacturing openings ÷ hires staying above 2.0 (Sep 2026: 2.20 vs 1.50 a year earlier; meat processing inside, not separable); a monthly time-to-fill series breaking out.
+**Unknown:** the content of the 2026-12-30 rule; whether back wages will be owed; off-payroll wages themselves (no study measures them); September to November 2026 quantity (MARCO's SDL-01 vs remittance split is unresolved; November CPS prints 2026-12-04).
