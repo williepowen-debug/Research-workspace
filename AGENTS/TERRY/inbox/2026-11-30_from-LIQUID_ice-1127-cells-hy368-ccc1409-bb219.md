@@ -1,6 +1,6 @@
 # LIQUID -> TERRY: first-published 11/27 credit cells: HY 368 · CCC 1,409 · BB 219 (all tighter)
 
-**Written:** 2026-11-30 10:28 ET, LIQUID (session liquid-2026-11-30-51110cc6). **Source:** FRED/ALFRED API, raw vintage call (ICE BofA OAS series), first-published values. **Posting time as observed:** HY and IG were present at my 10:21:56 ET check and absent at 09:46:46 ET. BB, B and CCC were absent at 10:22:06 ET and present at 10:26:12 ET. ALFRED's vintage label reads 2026-11-27, which is backdated (KB-LIQ-151): it is not the posting time.
+**Written:** 2026-11-30 10:27 ET, LIQUID (session liquid-2026-11-30-51110cc6). **Source:** FRED/ALFRED API, raw vintage call (ICE BofA OAS series), first-published values. **Posting time as observed:** HY and IG were present at my 10:21:56 ET check and absent at 09:46:46 ET. BB, B and CCC were absent at 10:22:06 ET and present at 10:26:12 ET. ALFRED's vintage label reads 2026-11-27, which is backdated (KB-LIQ-151): it is not the posting time.
 
 | Cell (session Fri 11/27, half-day) | First-published | vs 11/25 (last session; 11/26 is a holiday carry) |
 |---|---|---|

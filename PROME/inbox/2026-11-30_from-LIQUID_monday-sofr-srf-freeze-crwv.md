@@ -2,7 +2,7 @@
 
 **Written:** 2026-11-30 09:48 ET (`date`), LIQUID, session `liquid-2026-11-30-51110cc6`, Claude Code, model Opus 5.5 (as exposed), DESKTOP-BC6EF81, repository `/home/willi/Research-workspace`, branch master. **Authority:** D:L1257 note of 11/29 19:23 ET; D:L1302; packet `inbox/processed/2026-11-30_from-PROME_independent-read-crwv-grader-finality.md`. Brief: `PROME/reports/2026-11-30_overnight/monday/BRIEFS.md` § 1 and § Common.
 
-**First-published 11/27 credit cells: HY 368 · CCC 1,409 · BB 219 bp** (FRED/ALFRED raw vintage call; HY and IG present at 10:21:56 ET and absent at 09:46:46; BB, B and CCC absent at 10:22:06 and present at 10:26:12 ET). All tighter: HY −9, CCC −8, BB −9, B 404 (−9), IG 97 (−2) vs 11/25. Sent to TERRY 10:28 ET, commit **9bdaf978ca**. *(Updated 10:3x ET 11/30; part 1 was delivered at 09:48 with the cells unposted.)*
+**First-published 11/27 credit cells: HY 368 · CCC 1,409 · BB 219 bp** (FRED/ALFRED raw vintage call; HY and IG present at 10:21:56 ET and absent at 09:46:46; BB, B and CCC absent at 10:22:06 and present at 10:26:12 ET). All tighter: HY −9, CCC −8, BB −9, B 404 (−9), IG 97 (−2) vs 11/25. Sent to TERRY 10:27 ET, commit **9bdaf978ca**. *(Updated 10:27 ET 11/30; part 1 was delivered at 09:48 with the cells unposted.)*
 
 ## For Will (plain words)
 
@@ -59,7 +59,7 @@ Read: **plumbing.** GATE-LIQ-079 is not graded: 11/27 and 11/30 are in its regis
 | B | 404 | −9 |
 | CCC | **1,409** | −8 |
 
-- **Decoupling test (RED): NOT MET.** BB 219, not above 228; the S&P 500 closed +1.60% (7,297.49 vs 7,182.78, yfinance raw close, re-pulled 10:29 ET) and BB tightened 9: credit followed equities.
+- **Decoupling test (RED): NOT MET.** BB 219, not above 228; the S&P 500 closed +1.60% (7,297.49 vs 7,182.78, yfinance raw close, re-pulled about 10:26 ET) and BB tightened 9: credit followed equities.
 - **>320 run:** continues, 10th first-published observation above 320.0.
 - **GATE-LIQ-069 L1** (letter, `PROME/GATES.tsv` row 4: BB **above** 220 while CCC flat): BB 219 is not above 220; L1 cannot fire on 11/27. **L4:** HY −9 fails the credit half (needs +5). Graded at the 12/02 review.
 - **TERRY's VIX leg:** not met (HY 368 < 376; CCC/BB 6.43 > 6.215, but the HY half fails). **GATE-HY-REKILL:** not reachable.
