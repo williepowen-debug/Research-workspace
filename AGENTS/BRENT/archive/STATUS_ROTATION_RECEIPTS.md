@@ -1,0 +1,23 @@
+# STATUS rotation receipts (moved verbatim from the top of STATUS.md 2026-11-30, key-file sweep)
+
+Each line points to the archive file that holds a rotated STATUS block, with bytes and crc32 in that file's header. Newest first. New rotations append their receipt line at the top of this list.
+
+**Rotated 2026-11-30:** the November 29 night (21:13 EST boot) dated block → [archive](archive/STATUS_dated_2026-11-30_rotation.md), one verbatim set, bytes and crc32 in its header (1536 B). Its OPEC+, roll and Houthi-claim facts are carried in SCRATCH, THESIS and the late-night block above.
+
+**Rotated 2026-11-29 (fourth session):** the November 29 afternoon (13:32 EST boot) dated block → [archive](archive/STATUS_dated_2026-11-29d_rotation.md), one verbatim set, bytes and crc32 in its header (1230 B).
+
+**Rotated 2026-11-29 (third session):** the November 29 morning (10:02 EST boot) dated block → [archive](archive/STATUS_dated_2026-11-29c_rotation.md), one verbatim set, bytes and crc32 in its header (1818 B).
+
+**Rotated 2026-11-29 (second session):** the November 27 evening dated block → [archive](archive/STATUS_dated_2026-11-29b_rotation.md) set a, bytes and crc32 in its header (1922 B); the November 20 summary for Will went with it as set b.
+
+**Rotated 2026-11-29:** the November 27 (13:00 EST boot) dated block → [archive](archive/STATUS_dated_2026-11-29_rotation.md), one verbatim set, bytes and crc32 in its header (1745 B).
+
+**Rotated 2026-11-27 (second session):** the November 26 night dated block → [archive](archive/STATUS_dated_2026-11-27b_rotation.md), one verbatim set, bytes and crc32 in its header (1581 B).
+
+**Rotated 2026-11-27:** the November 25 (10:23 EST boot) and November 25 evening dated blocks → [archive](archive/STATUS_dated_2026-11-27_rotation.md), two verbatim sets, bytes and crc32 per set in its header (2660 B in all).
+
+**Rotated 2026-11-26:** the November 24 night and November 20 dated blocks → [archive](archive/STATUS_dated_2026-11-26_rotation.md), two verbatim sets, bytes and crc32 per set in its header (3266 B in all).
+
+**Rotated 2026-11-25:** the November 18 and 17 dated blocks → [archive](archive/STATUS_dated_2026-11-25_rotation.md), two verbatim sets, bytes and crc32 per set in its header (3929 B in all).
+
+**Rotated 2026-11-20:** the November 16 and 14 dated blocks, the 2026-11-14 rotation receipts line, and the November 14 summary for Will with its earlier-summaries pointer → [archive](archive/STATUS_dated_2026-11-20_rotation.md), five verbatim sets, bytes and crc32 per set in its header (4258 B in all).
