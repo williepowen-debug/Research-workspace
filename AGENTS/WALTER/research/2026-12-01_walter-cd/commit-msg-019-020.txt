@@ -1,0 +1,7 @@
+WALTER: cards 20261201-019 (PMI finals) and -020 (IRGC mine claim), anchor addendum (walter-77)
+
+019 PRIORITY ISHM, HANS: US manufacturing PMI Nov final 53.8 (flash 54.5), secondary
+read; Germany 55.1, HANS-T-02 held. 020 PRIORITY FALCON: IRGC claims three tankers hit
+mines 12/1, unnamed and unconfirmed. IRAN_WAR.md partial addendum.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

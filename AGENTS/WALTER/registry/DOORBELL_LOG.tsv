@@ -889,3 +889,6 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-01	BROCK	SIG-W-20261201-018	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 14:33Z; ROUTINE small-items titles card; nothing relayed
 2026-12-01	FALCON	SIG-W-20261201-018	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 14:33Z; ROUTINE small-items titles card; nothing relayed
 2026-12-01	LIQUID	SIG-W-20261201-018	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 12/1 LIQUID 1-SPAWN-FREEZE-TEST open; ROUTINE small items
+2026-12-01	ISHM	SIG-W-20261201-019	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 14:33Z; PROME wakes ISHM after 10:00 ET (task 12/1)
+2026-12-01	HANS	SIG-W-20261201-019	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents; not on PROME wake list today; no new HANS fire
+2026-12-01	FALCON	SIG-W-20261201-020	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 14:47Z; PRIORITY claim-only card; PROME told by SendMessage
