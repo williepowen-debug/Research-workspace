@@ -1,0 +1,9 @@
+WALTER: card 20261201-027, CoreWeave sweep of uncarded items; supplements 026 (walter-77)
+
+Will's ask 13:16 ET. PRIORITY VULCAN, LIQUID; BROCK info; TERRY by BOARD.
+Qureight pre-open announcement (reported), loan 'meaningfully over-subscribed'
+(CNBC), 2031 notes 16.57%, CoreWeave CDS ETFs filed, Venturo $30M bonds, Nov 20
+officer sales were RSU tax withholding (EDGAR). R1 COR-20261201-03 and banner on
+026 in this commit. BM-20261201-08 closed 9/9. Carries the 026 delivery reconcile.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
