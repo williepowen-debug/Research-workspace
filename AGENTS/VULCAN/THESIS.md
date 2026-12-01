@@ -29,7 +29,7 @@ NVDA supplies a third concentration mechanism: its own balance sheet supports it
 
 | Stage | Mechanism | State |
 |---|---|---|
-| 1 | HBM/DRAM/NAND pricing and capacity determine supplier earnings and buyer costs | Tight but decelerating upward. TrendForce4Q26 DRAM+10–15%, NAND+15–20% [September30]; Micron FQ4 prices rose [KB-186/187]. These are last verified contract observations, not October20 fresh quotes. |
+| 1 | HBM/DRAM/NAND pricing and capacity determine supplier earnings and buyer costs | Tight but decelerating upward. TrendForce4Q26 DRAM+10–15%, ~~NAND+15–20% [September30]~~ (superseded 2026-11-30: TrendForce 11/19 cut 4Q26 NAND to +8–13% QoQ and forecasts 1Q27 0% to −5%, all categories down from 2Q27, on Chinese CSP SSD order cuts [KB-502]; still a rise in 4Q26, S2 NOT FIRED); Micron FQ4 prices rose [KB-186/187]. These are last verified contract observations, not October20 fresh quotes. |
 | 2 | Equity weakness leads a physical roll | FALSIFIED October1 by VULCAN-11. Score3→2 already executed. Equity remains a thermometer; no terms-lead-price leading-indicator extension into S2. The old re-arm rule is retired, not merely disarmed. |
 | 3 | Contract-price roll reveals demand inflection | Open, NOT FIRED. Standing red rule: contract −25% QoQ sustained. Smartphone weakness and sell-side AMD unit revisions do not alone meet it [KB-230/233]. |
 
