@@ -1,5 +1,5 @@
 # REGINALD ROADMAP — "Where are we"
-**Updated:** 2026-12-01 10:38 ET: D:L1301 session (12/01 resolved entry added). Prior: 2026-11-30 00:23 ET: organisation pass (Will 00:20 ET); stale counts and a dead reference fixed, nothing re-graded. Earlier stamp chain → `archive/ROADMAP_rotation_2026-11-30.md` BLOCK R23, crc32 `f9b7b7b3`. Each row keeps its own observation dates; dated items live in `CALENDAR.md` only.
+**Updated:** 2026-12-01 18:55 ET: Will-window closeout (10Y-vs-banks thread, per-bank folders, 12/01 evening resolved entry). Prior: 2026-12-01 10:38 ET: D:L1301 session (12/01 resolved entry added). Prior: 2026-11-30 00:23 ET: organisation pass (Will 00:20 ET); stale counts and a dead reference fixed, nothing re-graded. Earlier stamp chain → `archive/ROADMAP_rotation_2026-11-30.md` BLOCK R23, crc32 `f9b7b7b3`. Each row keeps its own observation dates; dated items live in `CALENDAR.md` only.
 
 October20 key-file audit: `reports/2026-10-20_key-file-sweep/REPORT.md` inventories owed work and stale reminders; rows below retain their dates. Persistent state-of-REGINALD tracker across sessions. **SCRATCH** = loose notes, intra-day workspace. **MEMORY.md Session Notes** = session-bridge handoff (what just happened, what's next). **STATUS** = live dashboard. **ROADMAP** = what threads are open, what data we're waiting on, what questions are unresolved, what we want to investigate next, what just got done.
 
@@ -13,6 +13,7 @@ October20 key-file audit: `reports/2026-10-20_key-file-sweep/REPORT.md` inventor
 | Thread | Status | Next Step | Last Touched |
 |--------|--------|-----------|--------------|
 | *(12 aged threads, 4/26 → 6/20)* | CLOSED 2026-09-02 with per-row verdicts → `archive/ROADMAP_aged_threads_2026-09-02.md` (crc32 `a277c281`). Nine had been answered by later work and nobody closed them. | **Rule: a thread that resolves as a side effect of other work does not self-close — closing is the answering session's write-back obligation.** Full row → BLOCK R4, crc32 `03552a2c`. | 2026-09-02 |
+| **Rate sensitivity by bank (12/01)** | Report `reports/2026-12-01_10Y-vs-banks/` §3b: rate sensitivity tracks CRE concentration across the 14; name-specific group beyond KRE is EGBN, FLG, VLY, BKU; WAL not distinguishable. Per-bank folders `research/{FLG,VLY,WAL,BKU,EGBN}/`. | (1) BKU's driver (funding mix or mortgage warehouse; untested). (2) VLY and BKU funding legs (not in the 6-bank baseline). EGBN hub inventory refreshed 12/01 (verifier PASS). No research approval beyond Will's 12/01 asks. | 2026-12-01 |
 | ⏸️ **Commercial Chapter-11 filings as a forward bank instrument** | **PARKED 2026-11-05, not built** (Will 10/31, fewer checkers): no base rate, no recurring miss. Prior row → `archive/ROADMAP_rotation_2026-11-05.md` BLOCK R15. | Reopens on Will's word. | 2026-11-05 |
 | *(closed threads)* | 24 RESOLVED rows → `archive/ROADMAP_rotation_2026-09-02.md` BLOCK C (crc32 `1d242fd4`; non-contiguous row-set, named deviation). One had sat RED for ~6 weeks after grading (WAL Q2 frame). | Full row → BLOCK R5, crc32 `101f4efa`. Re-check size at any append. | 2026-09-02 |
 | 🔴 **`REG-T-02` exit grading (FIRED 9/1, cycle 2)** | Count lives ONLY in `registry/REG_T02_EXIT_LOG.tsv` (run and latest close at the log, never restated here). ROLL70 card DEAD by Will 10/29; `GATE-TERRY-ROLL70-EXIT` RETIRED 11/05 (WQ-610 A, Will 11:03 ET); REG-T-02 itself stays live. TERRY's clause (d) (missing vendor bar = labelled substitute or UNKNOWN, never a holiday) CONCURRED 9/26. | Grade every settled close; 2-of-3 → packet TERRY; exit → UN-FIRED + announce WAL/PROME. | 2026-11-30 |
@@ -80,6 +81,8 @@ October20 key-file audit: `reports/2026-10-20_key-file-sweep/REPORT.md` inventor
 
 
 ## RECENTLY RESOLVED (about the last two weeks, newest first)
+
+**12/01 evening (Will window, session 2cd83c92):** 10-year vs bank stocks report (rate day, not credit day; fit held out of sample relative to SPY, confounded); §3b why the exposed names are exposed; TERRY packet and addendum, NOT-FIRED; per-bank research folders; WALTER 7 cards and the PROME Treasury-link packet filed; KB ML-REG-362, 363. Last touched 2026-12-01.
 
 **12/01 D:L1301 (PROME prome-9a wake):** HY 11/27 368 graded, REG-T-04 exit run 0, 11/30 cell armed; REG-T-08 +13 [11/30] run 0; CSC second skip (grace ~12/31, KB ML-REG-358); leg 8 day 2 intraday no transmission; WORKOUT_OUTCOME_BRIDGE FROZEN; CHANGELOG backfilled (REG-T-04, -03, -06); DEWEY weak-bank sets weighed (watch list, not warning, ML-REG-359); inbox 10 filed. Open: HY 11/30 cell, T2 12/02. Last touched 2026-12-01.
 

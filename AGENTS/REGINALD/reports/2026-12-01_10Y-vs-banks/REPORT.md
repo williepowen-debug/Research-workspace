@@ -47,7 +47,7 @@ Rate-fit prediction for KRE minus SPY on +12.9bp: −1.4 pts (out-of-sample slop
 | CUBI · ZION · CFG · HBAN | −0.35 · −0.35 · −0.33 · −0.27 (0.23 to 0.31) | 0.59 to 0.85 |
 | KBWB | −0.21 (0.18) | 0.79 |
 
-Read: the rate sensitivity sits at the CRE- and multifamily-heavy names my matrix already ranks highest (FLG 6, EGBN 5) plus VLY and WAL, at about twice KRE's. Large banks are near zero. This fits the mechanism (refinancing pressure on CRE and rent-regulated multifamily, deposit cost, AOCI), but the fit does not prove the mechanism; HY is not controlled here, and the §2 confound applies to the Oct–Nov part.
+*(Qualified 15:43 ET by §3b: beyond KRE the name-specific group is EGBN, FLG, VLY and BKU; WAL's extra is not distinguishable from a typical regional bank. The read below is kept as first written.)* Read: the rate sensitivity sits at the CRE- and multifamily-heavy names my matrix already ranks highest (FLG 6, EGBN 5) plus VLY and WAL, at about twice KRE's. Large banks are near zero. This fits the mechanism (refinancing pressure on CRE and rent-regulated multifamily, deposit cost, AOCI), but the fit does not prove the mechanism; HY is not controlled here, and the §2 confound applies to the Oct–Nov part.
 
 ### 3b. What makes those names exposed (added 2026-12-01 15:43 ET, on Will's follow-up; `source/why4.py`, run from `AGENTS/REGINALD`)
 
@@ -83,4 +83,4 @@ Same data and window (8/4 → 11/30, n=83), % per +10bp:
 
 ## 6. Disposition
 
-Descriptive; no trigger, threshold, score or prediction moved. TERRY tradeability packet sent (`AGENTS/TERRY/inbox/2026-12-01_from-REGINALD_10Y-vs-banks.md`). The 10/23 falsifier line still stands, sharpened: for a regional-bank put, a falling 10-year works against the trade, and it hits FLG, EGBN, VLY and WAL about twice as hard as KRE.
+Descriptive; no trigger, threshold, score or prediction moved. TERRY tradeability packet sent (`AGENTS/TERRY/inbox/2026-12-01_from-REGINALD_10Y-vs-banks.md`). The 10/23 falsifier line still stands, sharpened: for a regional-bank put, a falling 10-year works against the trade, and it hits FLG, EGBN, VLY and WAL about twice as hard as KRE. **Corrected 15:43 ET (§3b; TERRY addendum `AGENTS/TERRY/inbox/2026-12-01_from-REGINALD_10Y-vs-banks_addendum.md`):** the name-specific exposure is EGBN, FLG, VLY and BKU; for WAL, rate moves act mostly through the regional-bank and small-cap factors.
