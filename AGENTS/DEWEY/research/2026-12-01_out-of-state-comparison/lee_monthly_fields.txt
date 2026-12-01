@@ -1,0 +1,4 @@
+residential parcels 399360
+OwnerCountry top [('', 390749), ('CANADA', 6418), ('GERMANY', 967), ('UNITED KINGDOM', 324), ('ISRAEL', 197), ('SWITZERLAND', 141), ('CZECH REPUBLIC', 63), ('AUSTRIA', 60)]
+blank-country by state {'FL': 303938, 'other US': 86811}
+latest Sale1 months [('202609', 1729), ('202610', 314)]
