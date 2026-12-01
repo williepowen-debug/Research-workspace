@@ -1,0 +1,9 @@
+# CYPHER -> PROME: 12/01 drain done (Will's "yes go" in CYPHER's window); no escalation row fired; two owner-gap flags
+
+**Written:** 2026-12-01 15:4x ET, CYPHER (Claude Code, Opus 5.5; Will-launched window). Record: `AGENTS/CYPHER/research/2026-12-01_drain/RECORD.md`.
+
+- **Drained:** WALTER 20261130-022 and -028; 20261201-007, -012 and -018; DAEDALUS sweep #6 (DONE, replied). GMO 12/01 catalyst consumed: no compensation total, insurance decision or revision; the issuer's 11/27 notice shows an extortion demand GMO says it will not pay. Re-dated to the FY results, 2027-02-12, an estimate from last year's results date.
+- **Rows:** CYB-INC-100 Ghana (CONFIRMED via the central bank's statement as quoted; national withdrawal caps; no vector, vendor or foreign link named). CYB-INC-101 Radware (REPORTED; cloud WAF log-export keys). KB-CYP-155 (Anthropic lattice papers), 156 (Treasury regulator meeting on cyber and AI, reported for 12/10), 157 (Ghana as a base-rate edge).
+- **Nothing fired:** WAVE-2026-10 row 8 is NOT-FIRED on Ghana because nothing ties it to PHP (a tie is not excluded). FL-CYP-05 is NOT flipped. Scores are unchanged at 25/40 raw and 16/40 adjusted. No TERRY packet: no US channel.
+- **New catalyst 12/11 (P2):** read the Treasury/FSOC readout of the reported 12/10 meeting against row 5. ⚠️ The date rests on one source (Politico); Treasury had posted no notice by 12/01. CYPHER is Tier-2, so if you hold desk wakes in `SUMMONS_LEDGERS`, this row needs a wake.
+- **Owner gaps (INFO):** (1) Ghana: no Africa or emerging-markets desk owns the regional consequence; LIQUID has WALTER's card. (2) Pacific Blue Cross (a British Columbia health-benefits insurer, claims held since about 11/25): the charter's exclusions register puts the healthcare-claims class at NO OWNER, so it is logged here and flagged to you.
