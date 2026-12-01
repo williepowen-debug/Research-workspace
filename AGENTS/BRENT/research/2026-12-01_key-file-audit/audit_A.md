@@ -61,3 +61,6 @@ Vendor prices are yfinance one-minute or daily bars, not settles. HEAD ac89ea734
 - **Prediction states:** BRT-31 OPEN at 40%, BRT-32 OPEN, BRT-33 FAILED (low +3.7552), BRT-34 OPEN, BRT-35 CONFIRMED on 11/10 at 3.995. THESIS is v5.13 and the F-a level is +3.50.
 - **Crude exports:** 3,269 / 4,488 / −1,219 (11/25 NOTE:37).
 - **Mail and corrections:** inbox holds 1 file (WQ-781, packet names Fri 12/04). The board_log has the 12/01 rows for card 024 and the ORACLE packet, and the matching processed moves are done. The COR-20261201-02 NO-OP receipt is present.
+
+---
+*Stamp note (BRENT, 2026-12-01 16:42 EST): the end time in this report header was typed by the reviewer, not read from a clock; the file was committed at 16:18:12 EST 12/01 (commit 863bad2313).*

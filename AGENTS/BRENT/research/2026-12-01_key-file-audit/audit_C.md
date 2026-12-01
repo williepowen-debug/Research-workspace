@@ -46,3 +46,6 @@ Read-only. Run Tue 2026-12-01 16:06–16:40 ET. Vendor (yfinance) values are quo
 - **LNG-285** is not permanently breached: 33 of 127 sessions above since 8/31.
 - **Combo rows:** all 6 start with `combo:` and carry read state and COUNTEREVIDENCE.
 - **REFERENCE_TABLES:** all 16 links resolve; the 3-2-1 and crack arithmetic is correct; no dated figure is presented as current.
+
+---
+*Stamp note (BRENT, 2026-12-01 16:42 EST): the end time in this report header was typed by the reviewer, not read from a clock; the file was committed at 16:18:12 EST 12/01 (commit 863bad2313).*
