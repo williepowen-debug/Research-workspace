@@ -19,6 +19,14 @@ class FleetView(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         self.root = Path(self.tmp.name)
+        # An inherited GIT_DIR, GIT_WORK_TREE or GIT_INDEX_FILE outranks `git -C`: with one exported, the
+        # fixture commits and the user.email write landed in THAT repository (independent read 2026-11-30, F1).
+        # Drop them for the test's duration, for the fixture calls and for fleet_view's own git reads.
+        env = patch.dict(os.environ)
+        env.start()
+        self.addCleanup(env.stop)
+        for key in [k for k in os.environ if k.startswith('GIT_')]:
+            del os.environ[key]
         self.run_git('init', '-q')
         self.run_git('config', 'user.email', 'test@example.invalid')
         self.run_git('config', 'user.name', 'test')
@@ -39,11 +47,11 @@ class FleetView(unittest.TestCase):
     def run_git(self, *args):
         return subprocess.check_output(['git', '-C', str(self.root), *args], stderr=subprocess.STDOUT).decode()
 
-    def commit(self, subject):
+    def commit(self, subject, when=NOW):
         self.run_git('add', '.')  # isolated fixture repo only
         # Stamp fixture commits at NOW: the same-day rename scan compares commit dates with
         # collect()'s today, so a wall-clock stamp made this test pass only on 2026-11-09.
-        stamp = NOW.isoformat()
+        stamp = when.isoformat()
         subprocess.check_output(['git', '-C', str(self.root), 'commit', '-qm', subject], stderr=subprocess.STDOUT,
                                 env={**os.environ, 'GIT_AUTHOR_DATE': stamp, 'GIT_COMMITTER_DATE': stamp})
 
@@ -177,6 +185,46 @@ class FleetView(unittest.TestCase):
         self.commit('AAA -> BBB: swept rename')
         data = self.collect()
         self.assertTrue(any('AAA: foreign-desk rename' in r['message'] for r in data['conflicts']))
+
+    def test_prior_day_foreign_rename_is_not_flagged(self):
+        # The scan is same-day by design; without this case a build that dropped the date filter passed all tests.
+        self.write('AGENTS/BBB/inbox/packet.md', 'packet\n')
+        self.commit('BBB: packet', NOW - dt.timedelta(days=2))
+        (self.root/'AGENTS/BBB/inbox/processed').mkdir()
+        self.run_git('mv', 'AGENTS/BBB/inbox/packet.md', 'AGENTS/BBB/inbox/processed/packet.md')
+        self.commit('AAA -> BBB: swept rename', NOW - dt.timedelta(days=1))
+        data = self.collect()
+        self.assertFalse(any('foreign-desk rename' in r['message'] for r in data['conflicts']))
+
+    def test_same_day_is_the_eastern_day(self):
+        # NOW is 15:00 ET on 11/09. A rename committed at 02:00 UTC on 11/10 is 21:00 ET on 11/09: the same
+        # Eastern day, a different UTC day. A build that compared UTC dates passed every other test.
+        self.write('AGENTS/BBB/inbox/packet.md', 'packet\n')
+        self.commit('BBB: packet')
+        (self.root/'AGENTS/BBB/inbox/processed').mkdir()
+        self.run_git('mv', 'AGENTS/BBB/inbox/packet.md', 'AGENTS/BBB/inbox/processed/packet.md')
+        self.commit('AAA -> BBB: swept rename', NOW + dt.timedelta(hours=6))
+        data = self.collect()
+        self.assertTrue(any('AAA: foreign-desk rename' in r['message'] for r in data['conflicts']))
+
+    def test_inherited_git_environment_does_not_redirect_fixture(self):
+        with tempfile.TemporaryDirectory() as other:
+            subprocess.check_output(['git', '-C', other, 'init', '-q'], stderr=subprocess.STDOUT)
+            stray_index = Path(other)/'stray.index'
+            for inherited in ({'GIT_DIR': str(Path(other)/'.git')},
+                              {'GIT_DIR': str(Path(other)/'.git'), 'GIT_WORK_TREE': other},
+                              {'GIT_INDEX_FILE': str(stray_index)}):
+                with patch.dict(os.environ, inherited):
+                    self.setUp()   # a further fixture, built while the variable(s) point elsewhere
+                    self.write('AGENTS/AAA/extra.md', 'x\n')
+                    self.commit('AAA: extra')
+                    log = self.run_git('log', '--format=%s')
+                self.assertIn('AAA: extra', log)
+                self.assertFalse(stray_index.exists())
+            probe = subprocess.run(['git', '-C', other, 'log', '--format=%s'], capture_output=True, text=True)
+            self.assertNotIn('AAA:', probe.stdout)
+            email = subprocess.run(['git', '-C', other, 'config', '--local', 'user.email'], capture_output=True, text=True)
+            self.assertEqual(email.stdout.strip(), '')
 
 
 if __name__ == '__main__':
