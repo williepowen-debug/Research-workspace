@@ -1,5 +1,5 @@
 # REGINALD ROADMAP — "Where are we"
-**Updated:** 2026-11-30 00:23 ET: organisation pass (Will 00:20 ET); stale counts and a dead reference fixed, nothing re-graded. Earlier stamp chain → `archive/ROADMAP_rotation_2026-11-30.md` BLOCK R23, crc32 `f9b7b7b3`. Each row keeps its own observation dates; dated items live in `CALENDAR.md` only.
+**Updated:** 2026-12-01 10:38 ET: D:L1301 session (12/01 resolved entry added). Prior: 2026-11-30 00:23 ET: organisation pass (Will 00:20 ET); stale counts and a dead reference fixed, nothing re-graded. Earlier stamp chain → `archive/ROADMAP_rotation_2026-11-30.md` BLOCK R23, crc32 `f9b7b7b3`. Each row keeps its own observation dates; dated items live in `CALENDAR.md` only.
 
 October20 key-file audit: `reports/2026-10-20_key-file-sweep/REPORT.md` inventories owed work and stale reminders; rows below retain their dates. Persistent state-of-REGINALD tracker across sessions. **SCRATCH** = loose notes, intra-day workspace. **MEMORY.md Session Notes** = session-bridge handoff (what just happened, what's next). **STATUS** = live dashboard. **ROADMAP** = what threads are open, what data we're waiting on, what questions are unresolved, what we want to investigate next, what just got done.
 
@@ -80,6 +80,8 @@ October20 key-file audit: `reports/2026-10-20_key-file-sweep/REPORT.md` inventor
 
 
 ## RECENTLY RESOLVED (about the last two weeks, newest first)
+
+**12/01 D:L1301 (PROME prome-9a wake):** HY 11/27 368 graded, REG-T-04 exit run 0, 11/30 cell armed; REG-T-08 +13 [11/30] run 0; CSC second skip (grace ~12/31, KB ML-REG-358); leg 8 day 2 intraday no transmission; WORKOUT_OUTCOME_BRIDGE FROZEN; CHANGELOG backfilled (REG-T-04, -03, -06); DEWEY weak-bank sets weighed (watch list, not warning, ML-REG-359); inbox 10 filed. Open: HY 11/30 cell, T2 12/02. Last touched 2026-12-01.
 
 **11/30 close (PROME prome-62 wake):** leg 8 day 1 no transmission on T1 (gap −1.78 pts), T3, T4; T2 decides Wed 12/02 (basket +0.18% day 1); WAL $70.23 run 0; SOFR−IORB +8 run 0; HY 368 [11/27] logged for the 12/01 count; REG-06 none; First Citizens 8-K read (discount $2.565B, no loss-share); OCC NR 2026-106 exists; RED's two flood reads confirmed; flood forward view restated; KB ML-REG-350..355. Open: T2 12/02, bid summary ~12/22. Last touched 2026-11-30.
 
