@@ -41,7 +41,7 @@
 | **Fannie MF credit provision** | **$446M Q3 vs $259M Q2 (+72%) vs $174M Q1**; 9-month credit losses $692M vs $373M, REO $1.7B vs $1.0B [12/31] (10-Q re-read 11/25) | **two straight quarters of sharp rises — this pairing carries the GSE signal** |
 | **Realized MF marks + rent (ledger `MULTIFAMILY.tsv`)** | **FBRT Q3 (83% MF; TX 24%/FL 19%): realized $(24.2)M, 10 REO $339.5M** · TRTX MF foreclosure $30.1M · BANC $827.0M HFS · **Arbor Q3: non-performing 32 / $647.6M (19 / $428.8M), REO net $491.2M, dividend SUSPENDED 10/30** (⚠️ 6/30 REO $545.9M per Q2 10-Q vs $498.9M release comparative — basis UNRESOLVED) · S2: $0-to-LPs fund vs $1.2B workout · **Trepp TX floating agency MF DQ 5.89%, 2021–22 vintage 11.33%** · MAA SS NOI −1.8% · Census rental vacancy 7.6% | **REALIZED marks, not ratios** — Sun Belt 2021–22 vintage concentrated. Named cases → CREED ledger |
 | **★★ Bank MF, ex United Fidelity** *(FDIC call reports)* | **1.424% Q3 past due + nonaccrual** (Q2 1.405, Q3-25 1.379; HOMER sum, 4,284 banks) · ≥$10B 1.496% (1.545) · **<$10B 1.230% (1.027)**, five banks 68% of its net 30–89 rise (38% of gross); not UF-shaped (DEWEY) · Q3 charge-offs $258M ($338M). **United Fidelity FAILED 11/27** (DIF cost $1.83B, 31% of assets); with it 1.735% | 🟡 observation, no band. **One bank plus a handful, not a field.** ⚠️ Q4 headline falls mechanically when UF leaves the data |
-| **★★ Rent-decline breadth** *(HOMER-computed, Apartment List)* | **39 of 100 OCT** — Sep **REVISED 46→45** · Aug 52 · Jul 56 (peak band RED) | 🟡 **YELLOW — Orange (>40%) 2 cities away.** Narrowing fast; AL national rent +0.1% YoY, first positive in 3+ yrs |
+| **★★ Rent-decline breadth** *(HOMER-computed, Apartment List)* | **30 of 100 NOV** (file 12/01 18:16 ET) — Oct **REVISED 39→38** · Sep 46 · Aug 52 · Jul 56 | 🟡 **YELLOW — Orange (>40%) 11 cities away.** Narrowing a 4th month; lowest since Feb-2023 (28). HOM-06 HIT |
 | **★★ CMBS MF DQ (Trepp)** | **8.25% NOVEMBER, +16bp — third straight 2026 high; ISSUER PDF Table 2** (read 12/01). Oct 8.09 (unrevised) · Sep 8.04 · 12-mo 6.98 (**+127bp YoY**). Overall 7.73% (−14bp, office cures) | **C2 kill 0/3. HOM-05 MISSED.** No MF loan in the top five new delinquencies; whether the $210M Cove loan reverted is UNKNOWN |
 | **★★ CMBS MF special servicing** *(successor instrument for the retired mat-adj leg)* | **9.22% OCTOBER, +69bp** (TreppTalk 11/09, issuer excerpt) · Sep 8.54 · Apr peak 9.08. **$517.7M Blackjack transferred at its fully extended maturity 10/09.** DQ–SS gap **113bp** (Sep 50) | **PREREG §4: NEW 2026 HIGH** (>9.08), **but Blackjack ≈ 69bp is the whole rise: ex-Blackjack ~8.5%, flat (DERIVED)**. No criterion attaches |
 | ⛔ **MF maturity wall** | **`$160B+` / `$270B+` DEAD (9/2).** Replacement is a **SHARE: 13% of MF balances mature in 2026** [MBA]. ⚠️ Circulating WSJ "$2T" is NOT that figure; its **"$297B in 2026" = 13% × $2.3T — DERIVED, not an MBA print** | ⛔ kill-on-sight |
@@ -119,7 +119,7 @@ Closed-item receipts → `archive/STATUS_rotated_2026-11-24.md`.
 | ~12/01–12/03 | Redfin weekly · MBA wk 11/27 12/02 · PMMS 12/03 | A2 ≤6.50 |
 | **~11/30–12/02** | ICE First Look Oct (not on ICE's listing 11/29 23:01 ET) | **HOM-07, HOM-08**; 90+/FC vs 882K; C1 first Oct print |
 | **2027-02-20** | **Next THESIS formal grade** | early only if A1 reaches its count. **A1 answered by PROME 11/25 (§7 V6):** cure half stays unreadable; UNGRADED with halves reported if the first half is not met |
-| **~11/30–12/04** | Apartment List Nov (not out 12/01 14:15 ET) | **HOM-06** breadth ≤35 |
+| **~12/29–31** | Apartment List Dec | breadth row (Nov file read 12/01: 30/100) |
 | **~12/08–14** | Trepp Nov MF special servicing · 12/04 construction jobs · 12/07 Toll FQ4 | vs 9.22% Oct |
 | open | ATTOM Sept / Oct / **Q3** (not published at 11/29 13:44 ET, three ATTOM surfaces) | Q3 STARTS vs Yellow >100K |
 | Weekly | PMMS (Thu) · MBA apps (Wed) · Redfin (Thu) | state the publisher |
@@ -133,7 +133,7 @@ Closed-item receipts → `archive/STATUS_rotated_2026-11-24.md`.
 |---|---|---|
 | **HOM-01 to HOM-04** | CLOSED; 1 of 4 against my odds, Brier 0.358 | ledger; full row → `archive/STATUS_rotated_2026-11-27.md` |
 | **HOM-05** | Trepp Nov MF DQ <8.09% (55%) | ❌ **MISSED 12/01: 8.25%** (Table 2). Brier 0.3025; running ~0.347 over five |
-| **HOM-06** | Rent breadth Nov ≤35 of 100 (60%) | 🟡 OPEN, ~11/30–12/04 (file late) |
+| **HOM-06** | Rent breadth Nov ≤35 of 100 (60%) | ✅ HIT 12/01: 30/100 (Brier 0.16) |
 | **HOM-07 · HOM-08** | ICE Oct: FC sales YoY <10.0% (55%) · FC starts YoY >0.0% (60%) | 🟡 OPEN, registered 11/24 23:34 ET before the print |
 | **HOM-09** | NAR Nov EHS first print <3.65M (88% = model, unshaded) | 🟡 OPEN, 12/09 |
 | **HOM-10 · HOM-11** | Case-Shiller Oct ≤+2.0% (60%) · Freddie MF Nov ≥0.62% (60%) | 🟡 OPEN, ~12/29 · ~12/22–30 |
