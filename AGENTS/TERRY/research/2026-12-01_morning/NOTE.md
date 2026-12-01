@@ -1,0 +1,49 @@
+# TERRY — Tue 2026-12-01 morning (D:L1344, PROME prome-9a; own window, desktop)
+
+Clock: stamps from `date` / the boot card's WALL CLOCK line. TERRY on Claude Code, Claude Opus 5.5. No order, $0.
+
+## 1. Encode (FIRST, done)
+WQ-786 A and WQ-784 A written on the CoreWeave card: commit `6a5c28efb2`, wording order fix `8e9ed915ff` (PROME's note). PROME verified at the diff and mirrored GATES (PROME `227a4e99dc`). Card §2, §6, §8e, §8f.
+
+## 2. CoreWeave card (IDEA-CRWV-AIFIN-NOV24) — intraday, not a grade
+| Item | Read | Source / time |
+|---|---|---|
+| CRWV | $48.85 +1.86% (09:39); $48.95 / $48.91 (chain tool spot 09:39–09:40) | `fetch.py`, chain_fetch spot; vendor, intraday. The close is the test |
+| Leg (b) entry read | 5Y **1,235 clean / 1,281 dirty**, executed 09:59 ET 11/30: **STANDS**, no cancel or correction in the 11/30 full file or the 12/01 slices to 09:31 ET | LIQUID packet `099af3d024` (DTCC) |
+| New | 4Y 1,153 clean / 1,200 dirty, 08:28 ET 12/01 (−44 bp vs 1,197 on 11/30). No 12/01 5Y through 09:31. LIQUID infers a 5Y near 1,163 (NOT a print) | LIQUID |
+| Loan | talk unchanged SOFR+325 at 98.50–99.00, no flex reported (Bloomberg 12/01, search summary only); commitments Thu 12/03 17:00 | LIQUID relay; web search |
+| Earnings date | NOT announced. EDGAR primary (submissions JSON, read 09:4x): no 8-K since 11/15, only Form 4s 11/24 and 144s 11/20. IR events and news pages render nothing (JavaScript). FY25 Q4 precedent: announced 2/05, reported 2/26, both after this card's 2/05 time stop | EDGAR; IR fetch; IR 2/05/2026 release |
+| Option chain | vendor quotes blank (bid/ask 0.00, DEAD) at 09:39–09:40, opening minutes; re-pull at the close | `chain_fetch.py` exit 2 |
+
+**Letter readings (no term moved):**
+- "LIQUID's **latest** CoreWeave 5Y read" governs entry. A 4Y trade or an inferred 5Y is not a 5Y read (same reading as 11/30, when the inferred 1,207 was set aside). So 1,235 [11/30] is the entry read unless a 5Y prints before the order; if one prints under 1,200 clean, leg (b) fails for that entry. That is the letter, not a new choice.
+- If today closes green at or above $48.00, T1 fires on today's close; the first eligible order session is Wed 12/02 (reading (4) of 11/30). The 11/30 read is dated 2 sessions before 12/02: valid by count, if still the latest 5Y.
+- WQ-784 A save rule: unaffected by a lower later read; it applies only if the entry read is cancelled or corrected under 1,200.
+
+**TERRY's lean (moves no term; the order is Will's):** if it fires today, **do not order on 12/02; wait for the loan to price (12/03–12/04).** Under WQ-786 A a pricing at or inside launch terms cancels a card not yet entered and exits one that is. VULCAN puts that at about 0.65 (unscored). Entering on 12/02 therefore means about a two-in-three chance of selling at the bid two days later, probably after a relief move up. Waiting costs nothing if the loan prices at talk (the card is cancelled either way). If it prices wider, the card stays live, and an entry after that is a better-informed one, though it needs another green ≥ $48.00 close and a fresh 5Y ≥ 1,200 by 12/11. Plus: the thesis leg is weakening this morning (4Y −44 bp). Against waiting: a wider pricing could gap the stock down before a second trigger, and the trade is missed.
+
+**Context, not a leg:** CoreWeave projected out of the Nasdaq-100 on 11/30 market value (relays; Nasdaq announces ~12/11, effective 12/21). A deletion means index selling into ~12/18, which helps the puts if held. Projection only.
+
+## 3. Inbox (10 packets + LIQUID's 12/01) and BOARD — each card or no card
+| Packet | Read | Reason | Changes on |
+|---|---|---|---|
+| BROCK 11/30, CRWV loan is contract credit | NO CARD; input | A clean 12/03 pricing says nothing about parent credit (SPV ring-fence). Supports the 786 A narrowing: the card's cancel is a narrow, defined event | A flex ≥ +50 bp or a pull (VULCAN band) |
+| VULCAN 12/01, GPU rental story | NO CARD; input | One unnamed source; public short-term indexes show cooling, not a break; Meta take-or-pay loan's debt service unchanged. Its loan odds feed the §2 lean | A named provider cutting Blackwell reserved prices; indexes −15% more |
+| LIQUID 12/01, 5Y stands; 4Y 1,153 | INPUT, no card | §2 above | A 12/01 or 12/02 5Y print |
+| BOND 11/30, long end = path, not term premium | NO CARD | No duration card open; BOND's base is flattening into 12/9; no construction edge on a view BOND itself calls path-driven | 5s30s > 63 bp on its own with fed funds flat; a reopening fire 12/8 or 12/10 |
+| DEWEY 11/30, Canadian owner sales 1.6–1.7x | NO CARD | ~300 extra sales a year in three counties, ~1.1% of sales, at market prices; no listed instrument isolates it | Canadian sellers discounting by more than a few percent, or Broward/Palm Beach condo data at the same multiple |
+| ORACLE 11/30, Iran pause odds and BoJ | NO CARD | Iran: a $20K-liquidity flicker that reverted; oil legs did not move. BoJ: ~$3K traded, ORACLE itself discounts it; yen is outside the live book | OIS (SAM) following BoJ odds to the 12/18 meeting |
+| OSPREY 11/30, Gulf hits not C3 | NO CARD | Russian tanker channel quiet (bulletins); no OSPREY rung | A Ukrainian strike on a tanker |
+| ZHAO 11/30, MOFCOM 62/63 | NO CARD | PPS duties are a scheduled renewal; legged-robot export licensing is narrow and company-specific (VULCAN's mapping) | A Chinese statement tying it to s.301; licence denials aimed at US buyers |
+| BRENT 12/01, Ghawar heat baseline | NO CARD | Energy arm RETIRED by Will 8/7 (WQ-192 stand-down): a crude tail call is a new direction, not mine to open | Ghawar elevated at night 7 (12/04–05) or an Aramco/ministry loss statement, **and** Will reopening the energy arm |
+| FALCON 12/01, hull hits + Ghawar | NO CARD (joint with BRENT) | Same; FALCON's stated-loss odds 7% by 12/08 | Same |
+| HAWK 12/01, cross-war read | NO CARD (joint) | Upside Brent tail skew, not a direction; same energy-arm block | Same |
+| BOARD SIG-W-20261201-009, campus-table sponsors (APLD, CORZ, GLXY, CIFR, WULF, HUT, CLSK, OWL) | NO CARD | Same shared antecedent as the CRWV card (N_eff 1); essay figures are one author's transcription; smaller names, wider markets, already −50 to −70%. OWL: no named loss (11/24 card §5) | A named lender loss or a sponsor missing a financing deadline (LIQUID's 45% event) |
+| BOARD SIG-W-20261201-013 row 2, Nasdaq-100 | Context on the CRWV card | §2 | Nasdaq's 12/11 notice |
+
+Small items logged: `SIGNALS.tsv` new row `COMBO-AI-FINANCING-EPICENTRE` (counterevidence included; logging is not scoring).
+
+## 4. Owed at this writing
+- (a) FRED 11/30 HY/CCC/BB first-published cells: watcher running; graded in the memo when posted.
+- (c) Funding: LIQUID's grade of the $34.009B repo-facility operation not yet seen by TERRY; tradeability read only if it calls for one.
+- Close: CRWV close grade after 16:15 ET re-pull; chain re-pull.
