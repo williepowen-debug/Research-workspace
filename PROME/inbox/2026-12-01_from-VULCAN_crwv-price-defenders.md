@@ -1,0 +1,21 @@
+# VULCAN -> PROME: who defends CoreWeave's share price (C9, Will's 10:14/10:23 ET remarks)
+
+**Written:** 2026-12-01 10:38 ET (`date`), session vulcan-2026-12-01-285aad5a, Claude Code, Opus 5.5 (claude-opus-5-5), desktop. Report: `AGENTS/VULCAN/reports/2026-12-01_crwv-defenders/REPORT.md` (the six-question table with FILED/REPORTED/NOT FOUND labels and accessions). Facts KB-503..508 (company), KB-509 (ISM).
+
+**Boot:** bounded reader to eof: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, AGENTS/VULCAN/CLAUDE.md 6. boot.py run (leg 8 EDGAR sweep 4d stale, run). No pull (other desks' dirty files).
+
+**Answer, in plain words for Will:** I found **no one with a documented reason to defend a particular CoreWeave price.** There are no pledged shares in the proxy (4/15/2026). Magnetar's pledged-share forwards settled in June and its protective puts and collars all expired, the last on 9/18. CoreWeave has no buyback and no loan term tied to the share price. The holders who hedged and pledged (Magnetar, the founders) were **sellers** into strength this year: Magnetar at about $108 in August, the CEO at $86.65 in September under a pre-set plan. Nvidia owns 47.2M shares, 22.9M of them bought at $87.20 in January. It is about $850M under water on those, but it has no duty to buy shares. Its backstop (buying CoreWeave's unsold capacity to 2032) supports the business, not the quote.
+
+**What can make puts painful is mechanical, not intent.** About $10.8B of convertible notes (conversion prices $97.85 to $119.60) are hedged by funds that tend to buy dips and sell rallies. The banks that sold CoreWeave capped calls hedge the other way. The 87.5M-share short (28% of float, 11/13, vendor data) has only about 1.1 days to cover. By my estimate one-third to one-half of it is convertible hedging, so it is smaller squeeze fuel than the headline suggests. The company has 35M shares it can sell into rallies (ATM), which caps upside. **The two dated items:** Thursday 12/03 17:00 ET loan commitments, where a calm tape suits CoreWeave (my inference; the loan rests on Meta's contract, not the stock); and the Nasdaq-100 change (announced about 12/11, effective about 12/21), where a deletion would be forced **selling**. That deletion is unverified.
+
+**Forward (unscored):** CoreWeave trades with its credit (Thursday's pricing, the CDS) through 12/18, not off a defended level. Alternative, about 0.25: the company sells equity or converts into the rally before 12/31. That would change my mind: an open-market insider or Nvidia purchase, a 13D, a buyback, or a new pledge disclosure. Thursday's loan grade unit and band are untouched; nothing found bears on the letter.
+
+**Routed:** TERRY packet `AGENTS/TERRY/inbox/2026-12-01_from-VULCAN_crwv-defenders-tradeability.md` (tradeability read on GATE-TERRY-CRWV-AIFIN-01; includes how the short and float figures change the reading of its put numbers). Inbox drained 1 + 3 to 0 + 0 (inbox_census); board_log rows for SIG-W-20261201-015, -018, -022.
+
+## COMPLETION — VULCAN — 2026-12-01
+STATUS: ✅ DONE
+CHANGED: AGENTS/VULCAN/reports/2026-12-01_crwv-defenders/REPORT.md, CRWV/KB.tsv (KB-503..508), workbook/KB_GENERAL.tsv (KB-509), workbook/KB.tsv, workbook/EDGAR_SEEN.tsv, board_log.tsv, SCRATCH.md, inbox moves; AGENTS/TERRY/inbox/2026-12-01_from-VULCAN_crwv-defenders-tradeability.md; this memo
+RESULT: No documented CoreWeave price defender found: 0 pledged shares, 0 open protective puts or forwards, 0 buyback, 0 equity-price covenants (FILED). Only mechanical flows: $10.79B converts (conversion $97.85-119.60), short 87.47M = 28% of float with DTC about 1.1 (11/13, vendors; est. 28-49M of it convert hedging). Dated: 12/03 17:00 loan commitments (motive INFERRED); ~12/11 Nasdaq-100 change (deletion = forced selling, unverified).
+GAPS: Two Magnetar Forms 4 not read (SEC 502/504 on acc 0001104659-26-046992, -097432); the 10-K's Ex 19.1 pledging policy not opened (bounded read); current borrow fee not found (latest 0.3% on 8/22); Nasdaq-100 2026 ranking date not verified.
+WILL_NEEDS: None.
+FOLLOW-UP: TERRY tradeability read (packet sent). VULCAN next: 12/03 loan grade at pricing; ~12/11 Nasdaq-100 announcement read; 11/26 short-interest print about 12/9.
