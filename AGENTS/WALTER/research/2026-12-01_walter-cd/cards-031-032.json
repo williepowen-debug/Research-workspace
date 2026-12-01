@@ -1,0 +1,72 @@
+[
+ {
+  "safety_net": "clear",
+  "event_window": "open",
+  "signal_type": "pattern-match",
+  "confidence": 0.95,
+  "confidence_language": "NWS alert texts read directly at api.weather.gov",
+  "cluster": "CLIMATE_MACRO",
+  "domain": "CLIMATE",
+  "id": "SIG-W-20261201-031",
+  "slug": "California-flash-flooding-Dec-1-afternoon-life-threatening-western-Los-Angeles-3-to-8-inches-debris-flows-in-burn-scars-Ventura-Santa-Barbara-Inyo-Kern-warnings-no-emergency",
+  "route_origin": "WALTER step 7j flood_alerts.py before closeout commit, 20:31:06Z (13 new or changed); follow-up of SIG-W-20261201-017",
+  "origin": [
+   "NWS api.weather.gov active alerts read 2026-12-01T20:3xZ: Flash Flood Warnings LOX 11:43 and 12:00 PST, VEF 11:42 PST, HNX 10:56 PST (texts read)"
+  ],
+  "title": "California flash flooding Tue Dec 1 afternoon (NWS, 10:56 to 12:00 PST): 'life threatening' in western Los Angeles County (3 to 8 inches, gauges) and south central Inyo; debris flows in recent burn scars; Ventura creeks flooding; Santa Cruz Island 5 to 7 inches; eastern Kern to 17:00 PST. No Flash Flood Emergency",
+  "body": "# California flash flooding Dec 1 afternoon: life-threatening in western Los Angeles County, debris flows in burn scars\n\n| NWS warning (issued or extended 10:56 to 12:00 PST, to 14:00 PST unless noted) | Rain fallen | Wording |\n|---|---|---|\n| Western Los Angeles County (LOX, 11:43) | 3 to 8 in, gauges | **'Life threatening flash flooding'**, already occurring |\n| West Central LA and East Central Ventura (11:43) | 4 to 8 in | flash flooding, rockslides, mudslides; **debris flows in recent burn scars** |\n| Southwestern Ventura (11:43) | 3 to 7 in | already occurring |\n| Southeastern Ventura (11:43) | 2 to 4 in | Conejo Creek, Arroyo Simi, Arroyo Las Posas (Moorpark) flooding, multiple reports |\n| Northeastern, East Central and Southern LA (11:43, 12:00) | 1 to 5 in | ongoing or imminent |\n| Santa Cruz Island, Santa Barbara County (11:43) | 5 to 7 in | already occurring |\n| South Central Inyo (Las Vegas office, 11:42) | 0.75 to 1.5 in | 'Life threatening flash flooding' |\n| Eastern Kern (Hanford, 10:56, to 17:00 PST) | 1.5 to 3.5 in, 1 to 3 more possible | ongoing or imminent |\n\n- No Flash Flood Emergency and no record river level in these texts, so ROUTINE under 7j (an Emergency would be IMMEDIATE). Follow-up of card 017 (morning warnings to noon PST).\n- **So what:** the storm card 20261130-029 anticipated is producing burn-scar debris flows (Palisades and Franklin scars per 017). Damage, road closures and any insured-loss read are AEOLUS's.\n\n**Asks.** AEOLUS: damage and insured-loss read; next check at the warnings' 14:00 PST expiry. SHADE, RED info.",
+  "source": "NWS alerts (Los Angeles/Oxnard, Las Vegas, Hanford), read 2026-12-01T20:3xZ",
+  "action": [
+   "AEOLUS"
+  ],
+  "info": [
+   "SHADE",
+   "RED"
+  ],
+  "precedence": "ROUTINE",
+  "entities": [
+   "NWS",
+   "Los Angeles County",
+   "Ventura County",
+   "burn scars"
+  ],
+  "dispatch_note": "7j: CA, AEOLUS action, one card per state per check. ROUTINE: no Emergency, no record level.",
+  "route_summary": "CA flash flooding Dec 1 pm: life-threatening west LA 3-8 in, burn-scar debris flows, Ventura, Inyo, Kern; no emergency; ROUTINE AEOLUS"
+ },
+ {
+  "safety_net": "clear",
+  "event_window": "open",
+  "signal_type": "pattern-match",
+  "confidence": 0.95,
+  "confidence_language": "NWS alert texts read directly at api.weather.gov",
+  "cluster": "CLIMATE_MACRO",
+  "domain": "CLIMATE",
+  "id": "SIG-W-20261201-032",
+  "slug": "St-Johns-River-Dec-1-afternoon-still-at-record-Sanford-steady-9.2-ft-through-Saturday-DeLand-rising-to-6.6-Astor-4.2-to-4.0-no-line-reached-unchanged-from-card-003",
+  "route_origin": "WALTER step 7j flood_alerts.py before closeout commit, 20:31:06Z; follow-up of SIG-W-20261201-003",
+  "origin": [
+   "NWS Melbourne Flood Warnings 09:38, 09:41, 09:46, 13:27, 13:31 EST read at api.weather.gov 2026-12-01T20:3xZ"
+  ],
+  "title": "St. Johns River Tue Dec 1 afternoon (NWS Melbourne): still above records; Sanford steady about 9.2 ft through Saturday (line 9.5 not reached), DeLand rising to 6.6 by midweek, Astor 4.2 to 4.0 (line 4.5 not reached), Lake Harney and Cocoa slow decline. Unchanged from card 003",
+  "body": "# St. Johns River Dec 1 afternoon: still at record, unchanged from card 003\n\n| Gauge (NWS Melbourne, 09:38 to 13:31 EST) | NWS text | Card 003 (12/1 night) | Line to PROME |\n|---|---|---|---|\n| Sanford | above previous record; steady about **9.2 ft** through Saturday, gradual decline from Sunday | 9.2, forecast to linger | 9.5: not reached, not forecast |\n| DeLand | above former record crest; rising to **6.6 ft** by midweek, lingering, 6.4 to 6.5 this weekend | 6.5, crest 6.6 | |\n| Astor | Major; declining very slowly **4.2 to 4.0 ft** this week | 4.3 | 4.5: not reached |\n| Above Lake Harney (Geneva) | Major, above previous record; very slow decline | | |\n| Cocoa 9W | Major, well above previous record; very slow decline | | |\n\n- Record levels persist but nothing moved past card 003's lines; no warning text names an apartment or condo building. ROUTINE under 7j (still-true condition; the record was carded IMMEDIATE 11/29, card 20261129-007).\n- FEMA household aid for Seminole, Volusia or Lake on DR-4957-FL: not rechecked this session.\n\n**Asks.** CORAL: your county and housing read. AEOLUS info. RED by BOARD.",
+  "source": "NWS Melbourne Flood Warnings, read 2026-12-01T20:3xZ",
+  "action": [
+   "CORAL"
+  ],
+  "info": [
+   "AEOLUS",
+   "RED"
+  ],
+  "precedence": "ROUTINE",
+  "entities": [
+   "NWS",
+   "St. Johns River",
+   "Sanford",
+   "DeLand",
+   "Seminole County",
+   "Volusia County"
+  ],
+  "dispatch_note": "7j: Florida, CORAL action, AEOLUS info. ROUTINE: record persists, already carded IMMEDIATE 11/29; no line reached.",
+  "route_summary": "St. Johns Dec 1 pm: Sanford 9.2 steady, DeLand to 6.6, Astor 4.2-4.0; no line reached; ROUTINE CORAL"
+ }
+]

@@ -1,0 +1,8 @@
+WALTER: cards 20261201-031 and -032, flood alerts before closeout (walter-77)
+
+031 ROUTINE AEOLUS: California flash flooding, life-threatening in western Los Angeles
+(3 to 8 inches), burn-scar debris flows; no emergency. 032 ROUTINE CORAL: St. Johns
+still at record, unchanged from 003, no line reached. flood_alerts marked (24).
+Carries the 030 delivery reconcile.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
