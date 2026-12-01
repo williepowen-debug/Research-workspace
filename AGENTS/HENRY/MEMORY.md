@@ -53,16 +53,17 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-01 Tuesday morning (PROME prome-9a C6 wake, D:L1305; desktop; Claude Code, Opus 5.5; session henry-2026-12-01-285aad5a)
+### CHANGES SINCE — 2026-12-01 Tuesday close (Will's own window, launched 13:42 ET; desktop; Claude Code, Opus 5.5; session henry-d2, the ListAgents name)
 
-- **D:L1305 leg 2 NOT MET (marker NOT FIRED):** FRED HY 11/30 first published 3.60 (360bp), read 11:31:31 ET (TERRY first saw it 11:30:27 ET); unposted at 11:15:46. So this cell posted between 11:18 and 11:30 ET. KB ML-HEN-273. Re-check: `curl -sSL "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-11-27"`. Plain `curl -s` with no `-L` returned EMPTY once at 10:27; use `-sSL`.
-- **Two of my 11/30 close figures were pre-final bars:** VIX 22.08 → settle 21.96 (Cboe VIX_History.csv and FRED VIXCLS agree, both posted by 10:27 ET next morning); RSP 217.51 (−0.40%) → final vendor bar 217.70 (−0.31%), SPY +0.46% → +0.63%. RED and WALTER caught the RSP figure. **A 16:17 ET vendor daily bar is not final for ETFs either:** re-pull the bar the next morning before quoting a margin.
-- ISM Nov prices 70.2 → my band ORANGE (RED cleared). RED's two-year narrow-up-day count reproduced (n=11 declustered, p 0.045 one-sided) and partly accepted: no weight against the 22-year LOOSER set (n=168, p 0.57). KB ML-HEN-267 to -272.
-- 12/01 tape 11:15 ET: S&P 7,403.95 (+0.81%), 44 over today's 200-day crossing 7,359.45; RSP +0.50%; 10Y ^TNX 5.05 (over 5.0 intraday; DGS10 closed over 5.0 on 30 sessions since 9/16, last 11/19); WTI +4.95% on an unconfirmed IRGC claim; HYG −0.57% (rates-led). View 60/15/25 held; conditional move to ~55/10/35 at a close over 7,359.45 with RSP up and the cell at or under 376.
-- Inbox 16 → 0. COR-20261201-01 NO-OP. Dashboard not republished.
+- **Morning (henry-2026-12-01-285aad5a):** D:L1305 leg 2 NOT MET (FRED HY 11/30 360, posted 11:18–11:30 ET; use `curl -sSL`, plain `-s` returned empty once); 11/30 VIX 22.08 → settle 21.96, RSP 217.51 → 217.70 final. **A 16:17 ET vendor daily bar is not final for ETFs either:** re-pull it next morning before quoting a margin.
+- **Close (18:13 ET vendor bars):** repair test MET on all three legs ⇒ view 60/15/25 → **55/10/35**. S&P 7,404.20, 200-day incl. today 7,359.67 (first close above since 11/16); RSP 218.59 (+0.41%); HY 360. The named risk ALSO happened (10Y par 5.06 RED, junk funds down on rates, chip-led): rule applied, disagreement recorded. KB ML-HEN-275. TERRY: NO CARD. Dashboard v8 published.
+- **Treasury par URL moved:** `daily-treasury-rates.csv/2026/all?...` now 404; use `https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv` (archive: `.../daily-treasury-rate-archives/par-yield-curve-rates-2026.csv`, per BOND's `curve_1201.py`).
+- **Vendor gamma after the close is junk:** `gamma_flip.py --source vendor --both` at 18:32 ET gave walls 8,050 put / 5,575 call and a 14d/35d sign split. Read gamma pre-open or mid-session only.
+- **Typed stamp again:** wrote "18:2x ET" on the TERRY packet; the clock read 18:16 (TERRY caught it). Stamp from `date` in the same command.
+- HOMER FMHPI packet noted (ML-HEN-274, combo:household-wealth-effect); the −20% Punta Gorda line is HOMER's own packet edge, not mine (HOMER relabelled).
 
 ### NEXT SESSION
 
-1. Today's 12/01 close vs the 200-day crossing 7,359.45 with RSP up (view move to ~55/10/35 named in STATUS; HY 11/30 360 already meets the credit leg) and the 10Y par close vs 5.0.
-2. HEN-65 and payrolls 12/4 (HEN-65 unscored about 1%); FOMC 12/9 (HEN-63 0.70, own ~85%); CPI 12/10; PCE Nov 12/23.
+1. Wed 12/02 morning: FRED SP500 and VIXCLS 12/01, Cboe VIX history row, RSP bar re-pull, FRED HY 12/01. RSP at or under 217.70 or S&P under 7,359.45 reverses the view move.
+2. HEN-65 and payrolls 12/4 (unscored about 1%); FOMC 12/9 (HEN-63 0.70, own ~85%); CPI 12/10; PCE Nov 12/23.
 3. LESSONS rotation (78%); DAEDALUS K38–K52; broadening letter still unregistered; ECON_CALENDAR rebuild before 12/21.

@@ -1,40 +1,42 @@
-# HENRY — 2026-12-01 (Tue) morning (PROME prome-9a C6 wake, D:L1305; session henry-2026-12-01-285aad5a): Monday's narrow up-day was not credit-led; the broadening marker did not fire
+# HENRY — 2026-12-01 (Tue) close (Will's own window, session henry-d2): the S&P closed back over its 200-day, so the view moves toward repair; the 10-year closed over 5%
 
-**Status:** DONE. Addendum 11:3x ET: FRED posted the 11/30 high-yield cell at 360bp (read 11:31:31 ET), 16bp under the 376 line, so leg 2 is NOT MET and the marker does NOT fire. Credit tightened on the day the equal-weight fund fell.
+**Status:** DONE. Closeout 18:4x ET on Will's word ("yes go ahead").
 
-**RESULT:** The high-yield spread reading for Monday 11/30, which decides whether Monday's narrow up-day counts as the start of a credit-led broadening, posted at 360bp (read 11:31 ET), under the 376 line: Monday's narrow day came with credit tightening, so it was not credit-led broadening and the marker did not fire (my odds had been about 5%). Monday's VIX closed at 21.96, not the 22.08 I carried; the equal-weight fund closed at 217.70, not 217.51 (the first-leg result is unchanged). The S&P 500 traded 7,404 at 11:15 ET, back over its 200-day average intraday, with the 10-year yield over 5% intraday on an oil jump.
+**RESULT:** The repair test I wrote before the open passed on all three legs: S&P 7,404.20 closed 44.53 over its 200-day (first close above since 11/16), the equal-weight fund rose 0.41%, and the high-yield spread is 360bp [FRED 11/30]. So my unscored view moves to range 55 / credit-led broadening 10 / V repair 35 (was 60 / 15 / 25). The risk I had named also happened, and the rule did not include it: the 10-year Treasury closed at 5.06%, over my 5.0% red line, junk funds fell on rates, and the gain was chip-led. ⚠️ The S&P, RSP and VIX figures are vendor bars until FRED and Cboe post on 12/02.
 
-**CHANGED:** STATUS.md (new § TUE 12/01, 11/30 corrections, thresholds, header) · MEMORY.md · this file · workbook/KB.tsv ML-HEN-267 to -273 · board_log.tsv (16 rows) · inbox → processed (16 files) · registry/corrections_receipts.tsv (COR-20261201-01 NO-OP) · packets to TERRY (two) and PROME (memo and addendum).
+**CHANGED:** STATUS.md (new § TUE 12/01 CLOSE, VIX/SPX/KRE/10Y/2Y-30Y rows, header, next) · MEMORY.md · this file · NEXUS_BRIEF.md · workbook/KB.tsv ML-HEN-274, -275 · workbook/MARKET_DATA.tsv (12/01 row) · board_log.tsv (3 rows) · inbox → processed (3 files) · dashboard/ (v8) · packet to TERRY.
 
 ## Session work
 
 | Item | Outcome |
 |---|---|
-| D:L1305 leg 2 | NOT MET: first-published 11/30 cell 360bp (read 11:31:31 ET; unposted at 11:15:46); marker NOT FIRED |
-| VIX 11/30 | 21.96 (Cboe history and FRED VIXCLS); 22.08 superseded |
-| RSP 11/30 | 217.70 (−0.31%) final bar; leg 1 still MET by $0.68 |
-| ISM Nov | PMI 55.4, employment 54.2 NOT FIRED; prices 70.2 ORANGE (October RED cleared) |
-| RED packet | PARTLY ACCEPT: reproduced; leg 1 alone is no warning; no weight the other way (22-year set shows nothing) |
-| Inbox | 16 → 0 (RED, ISHM, 14 WALTER) |
-| View | 60 / 15 / 25 held; conditional move named for today's close |
+| Boot (14:13 ET) | All boot reads done; corrections check rc 0; WALTER 025 noted (HY 360 matches my morning grade), 028 info-only (repo facility, LIQUID grades) |
+| HOMER FMHPI October | Noted: national growth turned down, mostly by Freddie's revision; wealth-effect input only, ML-HEN-274. Told HOMER the −20% Punta Gorda line is its own packet edge, not a HENRY threshold; HOMER relabelled |
+| 12/01 close | Repair test MET ⇒ view 55 / 10 / 35; 10Y par 5.06 RED, 2Y 4.84 RED, 30Y 5.41 ORANGE (ML-HEN-275) |
+| TERRY | NO CARD; CoreWeave put spread and VIX add unchanged; no card expresses a rates-only break |
+| Dashboard | v8 published at the same URL https://claude.ai/artifact/W7ALXXxkW4mGJHLHjrbeyr |
 
 ## GAPS / still pending
 
-- 12/01 close vs the 200-day and the 10Y par close vs 5.0 not read (session closed before the close).
-- Gamma map UNAVAILABLE (no permitted chain source). Operating Dashboard not republished.
+- The view move rests on vendor bars: confirm 12/02 morning (FRED SP500 and VIXCLS, Cboe VIX history, RSP re-pull). RSP at or under 217.70 or S&P under 7,359.45 reverses it.
+- Gamma map UNAVAILABLE (no permitted chain source). The 12/01 vendor reads after the close disagree on sign; nothing published.
+- Treasury's 2026 archive CSV URL now returns 404; the current-month URL works (recorded in STATUS Runtime).
+- My TERRY packet carries a typed stamp ("18:2x ET"); the clock read 18:16. Corrected in STATUS, packet left as filed.
 
 ## COMMITS
 
-- 6a3dd36226, ff4f363e0f, e55aab33b8 (morning delivery); the addendum `PROME/inbox/2026-12-01_from-HENRY_l1305-leg2-not-met-addendum.md` lists its own.
+82b430ae03 (WALTER lane) · 341ee62292 (HOMER) · 7b16378c6f (close grade) · aa16cfb311 (HENRY -> TERRY) · e8ce3b3245 (session label) · d9534aedb4 (TERRY NO CARD) · closeout commits follow.
 
 ## NEXT SESSION FOLLOW-UP
 
-Today's close vs the 200-day (view move named); payrolls and HEN-65 Fri 12/4; FOMC Wed 12/9 (HEN-63); CPI Thu 12/10.
+Wed 12/02 morning: official 12/01 closes confirm or reverse the view move. Fri 12/04: payrolls and HEN-65 resolves. Tue–Wed 12/8–12/9: FOMC (HEN-63). Thu 12/10: CPI.
 
 ## THESIS SNAPSHOT (frozen at close)
 
-Range 7,000–7,450 / credit-led broadening / V repair **60 / 15 / 25**, unscored. D:L1305: leg 1 MET, leg 2 NOT MET (HY 360), marker NOT FIRED.
+Range 7,000–7,450 / credit-led broadening / V repair **55 / 10 / 35**, unscored, to 12/4–12/9. Repair is now likelier than broadening; the main alternative is a rates-led break (10Y further over 5.0 on a hot payroll or a hawkish Fed) that hits equities without credit leading.
 
 ## WILL_NEEDS
 
 None.
+
+**Honest scope:** grades rest on vendor daily bars read 18:13 ET and the Treasury par CSV read 18:14 ET; FRED and Cboe confirmations are not yet in. Gamma reads this session are unpublished vendor reads and carry no regime call.
