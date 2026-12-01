@@ -55,7 +55,7 @@
 
 ### CHANGES SINCE — 2026-12-01 Tuesday morning (PROME prome-9a C6 wake, D:L1305; desktop; Claude Code, Opus 5.5; session henry-2026-12-01-285aad5a)
 
-- **D:L1305 leg 2 ARMED, not graded:** FRED HY 11/30 cell not posted at 11:15:46 ET (polled each minute from 10:29). First-published cell strictly over 376 fires. Re-check: `curl -sSL "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-11-27"`. Plain `curl -s` with no `-L` returned EMPTY once at 10:27; use `-sSL`.
+- **D:L1305 leg 2 NOT MET (marker NOT FIRED):** FRED HY 11/30 first published 3.60 (360bp), read 11:31:31 ET (TERRY first saw it 11:30:27 ET); unposted at 11:15:46. So this cell posted between 11:18 and 11:30 ET. KB ML-HEN-273. Re-check: `curl -sSL "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2026-11-27"`. Plain `curl -s` with no `-L` returned EMPTY once at 10:27; use `-sSL`.
 - **Two of my 11/30 close figures were pre-final bars:** VIX 22.08 → settle 21.96 (Cboe VIX_History.csv and FRED VIXCLS agree, both posted by 10:27 ET next morning); RSP 217.51 (−0.40%) → final vendor bar 217.70 (−0.31%), SPY +0.46% → +0.63%. RED and WALTER caught the RSP figure. **A 16:17 ET vendor daily bar is not final for ETFs either:** re-pull the bar the next morning before quoting a margin.
 - ISM Nov prices 70.2 → my band ORANGE (RED cleared). RED's two-year narrow-up-day count reproduced (n=11 declustered, p 0.045 one-sided) and partly accepted: no weight against the 22-year LOOSER set (n=168, p 0.57). KB ML-HEN-267 to -272.
 - 12/01 tape 11:15 ET: S&P 7,403.95 (+0.81%), 44 over today's 200-day crossing 7,359.45; RSP +0.50%; 10Y ^TNX 5.05 (over 5.0 intraday; DGS10 closed over 5.0 on 30 sessions since 9/16, last 11/19); WTI +4.95% on an unconfirmed IRGC claim; HYG −0.57% (rates-led). View 60/15/25 held; conditional move to ~55/10/35 at a close over 7,359.45 with RSP up and the cell at or under 376.
@@ -63,6 +63,6 @@
 
 ### NEXT SESSION
 
-1. FRED HY 11/30 cell (first published) vs 376 grades D:L1305 leg 2, if PROME has not re-spawned me for it; record the read time as the vintage. Then 12/01 close vs 200-day 7,359.45 (view move per STATUS § TUE 12/01) and the 10Y par close vs 5.0.
+1. Today's 12/01 close vs the 200-day crossing 7,359.45 with RSP up (view move to ~55/10/35 named in STATUS; HY 11/30 360 already meets the credit leg) and the 10Y par close vs 5.0.
 2. HEN-65 and payrolls 12/4 (HEN-65 unscored about 1%); FOMC 12/9 (HEN-63 0.70, own ~85%); CPI 12/10; PCE Nov 12/23.
 3. LESSONS rotation (78%); DAEDALUS K38–K52; broadening letter still unregistered; ECON_CALENDAR rebuild before 12/21.
