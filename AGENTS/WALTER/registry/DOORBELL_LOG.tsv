@@ -836,3 +836,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-01	VULCAN	SIG-W-20261201-002	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 02:52Z (peers: prome-ee, daedalus-bd); desk closed out 11/30; Asia releases found at 7i; PROME told by SendMessage
 2026-12-01	ZHAO	SIG-W-20261201-002	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 02:52Z (peers: prome-ee, daedalus-bd); desk closed out 11/30; Asia releases found at 7i; PROME told by SendMessage
 2026-12-01	SAM	SIG-W-20261201-002	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 02:52Z (peers: prome-ee, daedalus-bd); desk closed out 11/30; Asia releases found at 7i; PROME told by SendMessage
+2026-12-01	CORAL	SIG-W-20261201-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 02:52Z; ROUTINE flood and Fort Myers card; CORAL wake is DOCKET L1244 (12/05); no line reached, nothing relayed

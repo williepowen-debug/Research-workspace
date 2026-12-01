@@ -1,0 +1,12 @@
+WALTER: card 20261201-003 Florida evening; bookmarks and flood alerts marked (walter-f7)
+
+Card SIG-W-20261201-003 ROUTINE CORAL: St. Johns evening stages (NWS
+Melbourne, records, flat forecasts, no watch line reached) and a CRED iQ
+post on an unnamed Fort Myers agency apartment loan 30 days delinquent.
+INFO HOMER, AEOLUS, REGINALD; RED by BOARD.
+Bookmark batch BM-20261201-03 closed 4 of 4 (2 DISPATCH, 2 DUP); review
+file bookmark-review.json; four IDs marked. Flood alerts marked (15 seen).
+
+Runtime: Claude Code, Fable 5.2 (claude-fable-5-2), session walter-f7, laptop.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
