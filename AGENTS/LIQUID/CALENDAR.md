@@ -62,7 +62,7 @@ Swap-line tool/letter WITHHELD; ETF issuer histories recoveredOctober14. Prior f
 | 2026-11-01 | Car-Mart temporary relief through November1 — continuation read (extended 10/20 per 8-K filed 10/21, accession 0001171843-26-006742; was 10/22) | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-10-22 | ✅ READ 2026-10-22 — NY Fed dealer as-ofOctober14 publication;076 W2 MET | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-10-27 | ✅ DISCHARGED 2026-10-29 (marked 11/29) — Brazil event-day US funding/credit/duration publication read | ESTIMATED: exact criteria/outcome/source limits in machine row |
-| 2026-10-27 | OPEN, source failing — Brazil buyback settlement and retained LFT placement — existing follow-through | ESTIMATED: exact criteria/outcome/source limits in machine row |
+| 2026-10-27 | CLOSED 2026-12-01 (Tesouro file read 09:37 ET: 10/26 R$14.807B settles 10/27, 10/27 R$16.790B settles 10/28; no LFT auction 10/20 to 11/03) — Brazil buyback settlement and retained LFT placement — existing follow-through | ESTIMATED: exact criteria/outcome/source limits in machine row |
 | 2026-11-09 | ✅ RESOLVED 2026-11-09 — 3-year note auction, $58B (refunding, 13:00 ET close) | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-11-10 | ✅ RESOLVED 2026-11-10 — 10-year note auction, $42B (refunding, 13:00 ET close) | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-11-12 | ✅ RESOLVED 2026-11-12: BOND CLEAN (BTC 2.36, indirect 68.11%); LIQUID lines not crossed — 30-year bond auction, $25B (refunding, 13:00 ET close) | CONFIRMED: exact criteria/outcome/source limits in machine row |
@@ -71,7 +71,9 @@ Swap-line tool/letter WITHHELD; ETF issuer histories recoveredOctober14. Prior f
 | 2026-12-02 | GATE-LIQ-076 review — W1 as-of November 24, W2 as-of November 18 and November 25 (owner-recommended 2026-11-20; first date a new 2-of-3 could owe a write-up) | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
 | 2026-11-25 | ✅ GRADED 2026-11-25 11:4x ET (11/24 cell: L1 and L4 NOT FIRED; legs fired 3, L2 + L5 + L4) — GATE-LIQ-069 review — the November 23 and 24 ICE cells and sessions (11/26 holiday, 11/27 early close) | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
 | 2026-11-27 | ✅ GRADED 2026-11-27 12:5x ET (11/25 cell, HY 377: L1 and L4 NOT FIRED; legs fired 3; safety net not met +5) — GATE-LIQ-069 review — the November 25 ICE cell and session | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
-| 2026-12-02 | GATE-LIQ-069 review (recommended; PROME sets review_by) — the November 27 and 30 ICE cells and sessions, with the GATE-LIQ-076 review | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
+| 2026-12-02 | GATE-LIQ-069 review (recommended; PROME sets review_by) — the November 27 ICE cell and session (the 11/30 cell GRADED 12/01 11:3x ET: L1 and L4 NOT FIRED), with the GATE-LIQ-076 review | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
+| 2026-12-03 | CoreWeave SPV delayed-draw term loan ($4.3B, DDTL IV-V) commitments due | ESTIMATED: exact criteria/outcome/source limits in machine row |
+| 2026-12-04 | GATE-LIQ-079 review_by (PROME-set) — SOFR for 12/03, the first countable non-calendar date after the November month-end exclusion, publishes 08:00 ET | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
 | 2026-11-18 | ✅ RELEASED 11/18, read 11/19 via ZHAO/WALTER (Belgium $507.9B, first above $500B, bare level) — TIC release, 16:00 ET (September data) | DATA_RELEASE: exact criteria/outcome/source limits in machine row |
 | 2026-12-09 | December FOMC decision (December 8-9) | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-12-15 | TIC release, 16:00 ET (October data) | DATA_RELEASE: exact criteria/outcome/source limits in machine row |
