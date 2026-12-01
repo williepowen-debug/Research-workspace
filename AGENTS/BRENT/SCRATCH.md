@@ -39,7 +39,7 @@
 - 🟡 Unscored forward view (revised 18:0x ET 12/01, THESIS): about 45% half the 12/01 gain fades by about 12/05; 35% holds mid-$90s; 20% tests $100 on a confirmed hit, strike or Saudi loss. Ghawar duration view unchanged (note § 8): 55% elevated 12/3 and back by 12/8; 30% back by 12/3; 15% past 12/8.
 
 ## POSITION DECISIONS PENDING
-- None from BRENT; nothing armed (BG-02 unmet, WQ-192 stands). TERRY upside-tail read pending (NOT-FIRED card or no card; Will decides). Position record: FORGE/STATUS (PROME).
+- None from BRENT; nothing armed (BG-02 unmet, WQ-192 stands). TERRY answered 18:29 ET: NO CARD (commit 4c0762a77a): WQ-192 in force, BG-02 unmet, flat near spread = risk premium; a fresh NOT-FIRED card only if BG-02 is met AND Will lifts WQ-192 in his own words. Position record: FORGE/STATUS (PROME).
 
 ## MAIL STATE
 - Inbox: 1 (WQ-781 ruling, deferred to 12/04). This session: 6 files consumed (WALTER 024, 041, 042; ORACLE oil-supply-leg; PROME audit read; PROME WQ-795 ruling), all logged in `board_log.tsv` and moved.
