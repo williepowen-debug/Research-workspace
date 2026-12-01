@@ -54,3 +54,6 @@ receipt_date	correction_id	action	note
 2026-11-29T06:20Z	COR-20261127-01	NO-OP	scope=SAM withdrew its junk-bond bracket on 11/25 in STATUS and REROLL_20261125.md, nothing further to change; 
 2026-11-29T06:20Z	COR-20261127-02	NO-OP	scope=SAM never carried 542, STATUS 11/29 cites USD 5Y 516 to 535 and JPY 542 as separate contracts; 
 2026-11-29T06:20Z	COR-20261127-04	NO-OP	scope=US carrier count is FALCON's, no SAM figure; 
+2026-12-01T19:17Z	COR-20261201-01	NO-OP	scope=rg of AGENTS/SAM for Meta 120, Nvidia 128 and Mark to Swap: no SAM-owned file cites the corrected CDS figures (only inbox cards); 
+2026-12-01T19:17Z	COR-20261130-04	NO-OP	scope=SAM's own H2 press-conference grade relayed back by WALTER, STATUS already carries H2 about 75pct, primary BOJ transcript kk261201a read 12/1 confirms the walk-back; 
+2026-12-01T19:17Z	COR-20261201-02	NO-OP	scope=SAM holds no FALCON rung or FAL-12 reference outside inbox cards, the IRGC mine claim stays claim-only in SAM's read; 

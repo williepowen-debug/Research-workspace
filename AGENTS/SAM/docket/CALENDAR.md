@@ -20,7 +20,6 @@
 
 | Date | Event | What to Check | Threshold / Signal | Who Cares |
 |---|---|---|---|---|
-| 🟠 Tue Dec 1 2026 | BOJ transcript of Ueda's Nagoya press conference 11/30 (expected `kaiken_2026/kk261201a.pdf`) | The December answer as said | 'Not intended to signal December' narrower or misreported ⇒ band H2 → toward H1 (~85%), TERRY correction *(posting date INFERRED)* | SAM,TERRY |
 | 🟡 Thu Dec 3 2026 | JGB 10Y auction | BTC, tail | Descriptive *(OBSERVED, MOF 2612e.htm)* | SAM,LIQUID |
 | 🟡 Thu Dec 3 2026 | MOF weekly portfolio flows, week 11/22-28 | Foreign LT debt net | One-week >¥1.5T selling bar *(Thursday pattern, INFERRED)* | SAM,BOND |
 | 🟠 Tue Dec 8 2026 | JGB 30Y auction | BTC, tail vs frozen bars | Long-end demand floor test (30Y 11/10 and 20Y 11/18 SOFT) *(OBSERVED)* | SAM,BOND,LIQUID |
@@ -46,6 +45,7 @@
 
 | Original event / obligation | Outcome |
 |---|---|
+| Dec 1 BOJ transcript of the 11/30 press conference (`kk261201a.pdf`) | READ 12/1 (PRIMARY): walk-back confirmed in substance; band H2 ~75% stands, no TERRY correction (`../research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md` §10). |
 | Nov 30 JGB 2Y auction (#491) | BTC 3.478x, lowest 1.831% / average 1.820%, tail 1.1bp, orderly (STATUS, MOF). |
 | Nov 30 Ueda Nagoya speech 10:05 JST | Text read 11/29 ET (BOJ ko261130a1): graded H1 low edge, PROVISIONAL; press conference still governs (STATUS, `research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md`). |
 | Nov 30 Ueda Nagoya press conference 13:30 JST | December date signal walked back ("aren't intended to signal anything on December", investingLive 14:26 JST, REPORTED, single English source); band H2, about 75% (SAM, unscored) → `../research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md` §9.5. |

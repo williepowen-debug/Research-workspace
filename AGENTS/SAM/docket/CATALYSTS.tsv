@@ -1,5 +1,4 @@
 date	event	what_to_check	threshold_signal	priority	who_cares	notes	type
-2026-12-01	BOJ transcript, Ueda Nagoya press conference 11/30 (expected kaiken_2026/kk261201a.pdf)	The December answer: was 'not intended to signal anything on December' (investingLive, single English source) said as reported?	Narrower or misreported => band H2 returns toward H1 (~85%) and TERRY gets a correction; as reported => H2 ~75% stands	🟠	SAM,TERRY	Posting date INFERRED from Tamura 11/26 -> kk261127a; check the Japanese index, the English index 404s	policy
 2026-12-03	JGB 10Y auction	BTC, tail	Descriptive.	🟡	SAM,LIQUID	MOF Dec calendar 2612e.htm OBSERVED 11/29; 2612ae.htm 404 (no alterations).	external
 2026-12-03	MOF weekly portfolio flows, week 11/22-28	Foreign LT debt net	One-week >¥1.5T selling bar.	🟡	SAM,BOND	Thursday release pattern (INFERRED).	external
 2026-12-08	JGB 30Y auction	BTC, tail vs frozen 9/11 bars	Long-end demand floor test; 30Y 11/10 SOFT, 20Y 11/18 SOFT.	🟠	SAM,BOND,LIQUID	MOF Dec calendar OBSERVED 11/29.	external

@@ -601,3 +601,7 @@ Completed event narratives, the VECTOR-5 arithmetic and as-registered readings a
 ## 2026-10-01 rotation: STATUS Brent row as of 9/29 (verbatim)
 
 | Brent — **matched contracts only** | **Dec `BZZ26`: 9/24 $100.22 → 9/25 97.44 → 9/28 97.83 → 9/29 live ~96.2**; Nov `BZX26` 9/24 **$106.60** (settle basis) | 🔧 **9/24 corrected:** STATUS had Nov/Dec 107.31 / 100.77 = POST-SETTLE vendor trades (BRENT 9/25 packet); settle basis **106.60 / 100.22**. **BZ=F moved Nov → Dec on 9/29** in this vendor (96.17) — the boot `oil_roll_check` failed CLOSED; no cross-roll % is quoted. Nov expires ~Sep-30. Wire reports Brent >$108 on 9/28 after Trump rejected Iran's Hormuz plan — **contract unstated, not reconciled here; BRENT owns.** Benchmark-mismatch caveat stands. |
+
+
+### Header superseded 2026-12-01 14:18 ET
+**Last written: 2026-11-30 15:4x ET (clock, `date` 15:38)** — desktop, PROME-spawned session `sam-b-2026-11-30-51110cc6` (D:L1277, CFTC 11/24 only), Claude Code / Opus 5.5; research only, $0. Prior write 09:4x ET (`sam-2026-11-30-51110cc6`). Each table row keeps its own source clock. Superseded header and view blocks → `STATUS_ARCHIVE.md`; reference detail (SoftBank Q2 record, older intervention evidence, SAM-33 October audit) → `STATUS_REFERENCE.md`.

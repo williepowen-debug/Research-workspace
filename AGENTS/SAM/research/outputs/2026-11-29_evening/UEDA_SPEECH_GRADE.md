@@ -138,3 +138,19 @@ On the text plus three press-conference headlines: **H1 holds; no line read so f
 **Reaction after the press conference (rule steps 3–4):** USD/JPY vendor 5m closes 04:30Z 159.443 → 05:40Z 159.544 (+0.10 yen, yen slightly weaker) — the direction an H2 walk-back implies, too small to grade. The investingLive piece cites "roughly 75% odds" for 12/18 on its own (unnamed) basis; not compared with Totan (different basis). **Next market check: the Totan 11/30 15:15 JST chart if posted** (11:15 JST was before the press conference).
 
 ⚠️ **What would reverse this grade:** a Japanese wire or the BOJ transcript showing the "not a signal" line was narrower (e.g. "today's speech is not a commitment", said alongside a stronger December line), or was a misreport. If so, the band returns toward H1 and TERRY gets a correction.
+
+## 10. Transcript check — the §9.5 reversal condition did NOT fire (added 2026-12-01 14:18 ET; clock from `date` 14:18 EST; transcript fetched ~14:16 ET)
+
+**Source (PRIMARY):** BOJ `about/press/kaiken_2026/kk261201a.pdf`, dated 2026-12-01, "総裁記者会見 2026年11月30日 午後1時30分から約30分 於 名古屋市"; fetched 12/1 ~14:16 ET, sha256 prefix `9e2ae452`; text extracted with pdfminer (8,965 chars), read whole. Japanese only; translations below are SAM's.
+
+| Q (reporter) | A (Ueda), verbatim Japanese | SAM translation |
+|---|---|---|
+| The speech said "judge appropriately at each meeting including the next"; markets take this as a 予告 (advance notice) of a December hike. Is that right, and is there a communication problem? | 「次回を含めというふうに申し上げたことの意味というご質問だったでしょうか。これは、特に特別なことを意味して使ったということではございませんで、毎回きちんと様々なデータ・情報をみて判断していくということを改めて申し上げたというところでございます。」 | "This was not used to mean anything special; I was restating that we judge each time, looking properly at a range of data and information." |
+| Can the effects of oil and stock swings be confirmed by the December meeting? | 「常にその会合時点までに得られた情報をその時点で総合的にまとめて、その時点で適切な判断を下す」 | "We always pull together the information available as of the meeting and make the appropriate judgement at that point." |
+| Has the government been consulted ahead of the December meeting? | 「様々なレベルで密な情報交換・意見交換ができている」 | "Close exchanges of information and views at various levels." |
+| Upside price risk | 上振れリスクについても依然として警戒を怠れない … 足元でそこに火がついているというところまでは至っていない | still cannot relax vigilance on upside risk; it has not "caught fire" |
+| Market stress and hiking | 6 月末から 7 月にかけて株価がかなり急落 … 6 月の利上げ、9 月の利上げも実施 | hiked in June and September despite the late-June-to-July stock drop |
+
+**Verdict:** the investingLive line ("aren't intended to signal anything on December") is **CONFIRMED in substance at the primary**: the question named December explicitly and Ueda disclaimed any special meaning for "including the next meeting". It is not narrower than reported, and not a misreport. **§9.5's reversal condition did not fire. Band H2 (hawkish, no date) stands; December view about 75% (unscored) stands. No TERRY correction owed.** The ⚠️ single-English-source caveat on the band is lifted. What the transcript does NOT contain: any "including the next meeting" repeated as a forward statement in the press conference (the investingLive summary implied a repeat; in the transcript the phrase appears only inside the question and his disclaimer of it). That makes the walk-back, if anything, slightly cleaner than reported; it does not move the band.
+
+**Market context at the read (not a grade):** Totan December 87% (11/30 15:15 JST, last reviewed; a newer chart is posted and unreviewed, boot 12/1 fail-closed). Prediction venues 95–96 (ORACLE packet 11/30 evening, thin, a few thousand dollars). USD/JPY 160.82 at 19:15Z 12/1 (own hourly bars, the 12/1 London session incomplete), up from 159.62 on the 11/30 completed session, the move starting in the 15:00Z bar (10:00 ET, US JOLTS) with oil +4.5% on unconfirmed IRGC mine claims. Gap SAM ~75 vs Totan 87 unchanged at about 12 points.
