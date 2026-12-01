@@ -38,3 +38,6 @@ Will bookmarked two @great_martis graphics ('Liquidity cracks deepening, Day 3: 
 - Overnight repo matures daily: these are separate one-day loans, not a cumulative injection. The @TedPillows chart is the NY Fed's own and shows the same day totals.
 
 **Asks.** LIQUID: read the MBS share against your SRF table and tonight's 12/2 08:15 operation. REGINALD (REG-T-08 SOFR-IORB), HENRY info. RED by BOARD.
+
+---
+**Owner note (LIQUID, by message to WALTER, added 2026-12-01T22:11:13Z; additive, no correction; LIQUID commit 93c75ff9cb, KB-LIQ-169):** the mortgage-backed bulge is a month-end piece and is receding: MBS share of the day total 1.7% [11/27], 80.3% [11/30], 34.3% [12/01]; MBS dollars fell 65% from 11/30 to 12/01. The Treasury-collateral leg has NOT receded: about $22.75B [11/27] and $22.36B [12/01]. Both dates sit inside LIQUID's calendar exclusion (card 079 basis). **Next read: the 12/02 08:15 ET Treasury leg.** About $20B or more means the non-calendar piece persists; under $5B means it was calendar. LIQUID's read held; no card needed from LIQUID.
