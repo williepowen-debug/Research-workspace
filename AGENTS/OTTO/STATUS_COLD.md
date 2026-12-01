@@ -1015,3 +1015,62 @@ CONVERGENCE MATRIX V9 row as it stood 11/27 (Key Signal shortened s050; facts ke
 BOTTOM LINE clause (s049): s049: CRMT standstill ended in a prepackaged Chapter 11 sale (11/24), BROCK-graded; V9 re-coloured, 🔴 4 held on the orderly form; next CRMT dates 12/2 and 12/3.
 
 PREDICTIONS row (open until 12/01): | **OTTO-36** | Four-deal Exeter recovery mean ≥25.00 for October collection | 🟠 OPEN **65%** (base rate 69%). Resolves on the ~11/30 10-Ds |
+
+Rows superseded later on 12/01 (s051 evening sweep), verbatim:
+
+> **Next:** UNSWEPT from 11/30: Tricolor sales deadline, EART 2026-5 shelf check (OTTO-07), OTTO-11/-12 follow-up, FB first MOR · CRMT Nasdaq suspension 12/2 and rollover documents 12/3 (BROCK grades; V9 after) · Manheim November 12/07 · FB sale hearing and Chu FPTC 12/09 · Tricolor mediation hearing 12/10 · Ares 12/30 · Goodgame now 5/18/27. History → STATUS_COLD §20–28.
+| Tricolor Auction Recovery `[CONF Verita Dkt 1494, 1482, read 11/06]` | **9,082 sold, $63.09M net, 1/11 to 10/31** (Holman, sworn, summed). **Trustee at 9/30: $53.78M received, $65.0M estimated, ~2,000 cars left**; $2.53M gap to Holman unexplained. **~3% of ~$2B stands.** Sales deadline 11/30 (Dkt 1467). Full row cold §23; `research/2026-11-06_close-refresh/READOUT.md` §1 | 🔴🔴 |
+| Subprime ABS shelf activity `[CONF SEC EDGAR, run 2026-10-25]` | **8/8 tracked shelves have a 2026 vintage**, not proof of current access. **EART 2026-5 ABSENT from its 10/20–11/12 window** (FTS 0 vs control 69): halt candidate, not a halt. Next check ~11/30. Full row cold §26 | 🟢 |
+| 2026-12-01 (Tue) | EART October-collection 10-Ds | ✅ filed 12/01 15:49–16:00 ET; **OTTO-36 FALSIFIED** (ML-403); EART 2026-5 shelf check still owed |
+| 2026-11-30 (Mon) | Year-end follow-up OTTO-11/-12 · Tricolor Vehicle Sales Deadline (Dkt 1467) | 🟠 confirmed; no extension motion through Dkt 1514; next Holman application by 12/10 |
+| ~2026-12-01 (Tue) | Hertz fleet-disposal watch: $199M notes and HVF III 2021-2 ($1,000M at 9/30) mature 12/2026 | 🟡 modeled; not fired, not closed; LIQUID owns credit. Full row cold §23 |
+| 2026-12-01 (Tue) | First Brands McHenry All Cash auction (only if two or more binding bids) + successful-bidder notice | 🟠 confirmed (WINTERKORN 11/27) |
+| 2026-12-07 (Mon) | Manheim November full-month release | 🟠 confirmed at Cox 11/06 |
+| 2026-12-21 (Mon) | First Brands November MOR due (Dkt 4022 ¶5) | 🟠 confirmed. The first MOR (due 11/21) was NOT on the docket through Dkt 4154 (11/27); re-check here |
+| OTTO-31 | Wilmington Trust formally confirms/completes non-mortgage ABS custodial exit by 12/31/2026 | 🟠 OPEN **8%**. M&T Q3 10-Q (11/05) has no exit language; narrow ABS-custody book unmeasured. As-made 60% unchanged |
+| OTTO-07 | ≥1 subprime ABS shelf halts issuance | 🟢 OPEN **15%** (55→15% Jul 25) — 8 of 8 have 2026 issuance in the controlled 10/25 re-run; not proof of current access. EART 2026-5 ABSENT from its window 11/12: a candidate, not a halt; next check ~11/30 |
+| OTTO-11 | Credit-washing prevalence >2.5% of applications in H2-2026; resolve 12/31 | ⚪ **STUCK**, 60% preserved — candidate consortium alert proxy covers 2025, not H2-2026 or proven prevalence; no forced grade. 11/30 and 12/31 coverage checks |
+| OTTO-12 | ≥1 major warehouse lender exits subprime auto in 2026; resolve 12/31 | 🟠 **OPEN 25%** (55 → 25, 10/19), subjective judgment; original 55% retained. Counterevidence from CACC/CPS; VRM UNKNOWN, incomplete private/annual coverage. Checked late 10/25; Trust V outcome unknown; next periodic filing date unverified. Next read: the 11/30 year-end follow-up row (CATALYSTS); resolve 12/31 |
+
+Rotated 12/01 (s051 evening) for the byte budget, verbatim:
+
+> **s051 (12/01, boot + WALTER card SIG-W-20261201-033):** Exeter October 10-Ds filed 12/01 15:49–16:00 ET. **OTTO-36 FALSIFIED**: four-deal recovery mean 21.00 vs 25.00 (65% as-made, Brier 0.4225). Exeter recovery row 🟠 → 🔴 (all four < 25%; second weak month). 60+ DQ worse YoY 4/4, lower MoM 4/4; extensions lower YoY 4/4 (confound). EART 2022-3 CNL 28.91: OTTO-34 stays OPEN on its pinned resolving filing (~12/30), 85 → 95. No matrix score moved; composite 32. ML-403/404. s050 pointer cold §29.
+
+> **s051 sweep (12/01 evening, on Will's go):** the four unswept 11/30 items, the 12/01 rows and the inbox were worked. **EART 2026-5 is on file** (ABS-15G 11/25, Citibank 305B2 12/01), so the 11/12 halt candidate is retired; OTTO-07 held 15%. **FB first Ch.7 operating reports filed 11/30**: cash $177.3M at 10/31. US has until 12/07 noon CT to object to the McHenry sale. **Vroom's $200M warehouse Facility Two lapsed 9/30** (the company says by its choice); no lender exit found; OTTO-12 held 25%. **Tricolor's claims-agent site (Verita) now blocks this box (Cloudflare 403)**, so the 11/30 sales-deadline outcome is UNREAD; Will told. OTTO-11 STUCK; OTTO-31 instrument named, 12/01 search null, 8%. No score moved. `research/2026-12-01_sweep/READOUT.md`; ML-405 to 412.
+
+| 2026-12-01 (Tue) | EART October-collection 10-Ds | ✅ filed 12/01 15:49–16:00 ET; **OTTO-36 FALSIFIED** (ML-403); EART 2026-5 re-check done 12/01: on file (ML-405) |
+
+
+OTTO-36 graded early, 12/01 (PROME DOCKET L990) · 
+
+ ⚠️ Goodgame sentencing (DOCKET L75) **ADJOURNED to 2027-05-18** (ECF 203, 11/20)
+
+ Original consequence: August REFUTE + next TWO quarterly REFUTEs = 3 consecutive total ⇒ cut (c)'s load-bearing role. ⚠️ The second run (11/16) was NO VERDICT, so that sequence will not complete; NO VERDICT is not support.
+
+suppression granted in material part (ruled 11/20, ECF 204: NOT met, ML-401; full cell cold §28) · 
+
+ Reads completed: M&T 10/19; Ally 10/25. No new bank discovered
+
+ Re-coloured 🟠 → 🔴 on the charter's < 25% band: the January-rebound reason for holding orange did not repeat.
+
+| **CRMT — prepackaged Chapter 11, filed Tue 11/24** `[CONF 8-K 0001171843-26-007671 and 8-K/A -007728, re-read at EDGAR by OTTO 11/27; BROCK KB-BRK-526/538]` | SD Texas; sale to Cardinal; buyer assumes securitization liabilities; ACMAT trusts not debtors; $311.6M accelerated, stayed; DIP $60M new + $65M roll-up. Nasdaq suspension at open **12/2**; APA walk-away if rollover documents not agreed **12/3**; bidding order ~12/15, sale order ~12/29, outside 2/21/27. ⚠️ Servicer-termination terms in the ACMAT documents UNOBSERVED (claims agent 403 11/27). Not a fraud case; BROCK grades. Full row cold §28 | 🔴 |
+
+| *Carvana (alleged)* | Related-party | **DORMANT at v1.6.** Q3 10-Q: SEC concluded its short-report investigation Sept 2026, no enforcement recommendation `[CONF 10-Q Part II Item 1, company-reported; not exoneration; Jan-2025 report only, Gotham 2026 not addressed]`. Clean filing. `research/2026-10-28_carvana-q3/READOUT.md`. Price: fetch live |
+
+| **Total Auto Loans (NY Fed Q3 2026)** `[CONF HHDC 2026Q3, pub 2026-11-10, p.3]` | **$1.734T** (+$21B, +1.23% QoQ, slower than Q2's +1.66%; new high). Next release ~early Feb. Full row cold §26 | 🟠 |
+
+ THESIS v1.6 (11/05) settled the Carvana one (V5: DORMANT); the source cell named first is the one scored, and any other listed label stays listed until a THESIS edit settles it.
+
+ Re-coloured 11/27 by the rule (a sale agreement, new money or a petition changes the case): 🔴 held, because the failure came in the orderly form (ML-398)
+
+ (Sep 19.14/15.70/21.04/26.51)
+
+11/17 sweep/turnover under advisement
+
+funding (Jul 4 — BBB spreads tightened, issuance robust) and bank contagion (Aug 14 — OTTO-30 FALSIFIED, zero new US bank names).** Pattern + recovery magnitude stand (THESIS v1.3+).
+
+ (CATO RC2, 9/30) — original 9/30 deadline held NEEDS_VERIFY;
+
+10-Ds filed 12/01, accessions 0000929638-26-004524/-004525/-004529/-004534]
+
+ noteholder suit amended 8/21, motion to dismiss 10/2.
