@@ -1,5 +1,11 @@
 # BRENT SCRATCH — November 30 night closeout (Will-launched in Claude Code, Opus 5.5; boot 23:30 EST, last write 23:5x EST; laptop; times from `date`)
 
+## ⏸ CHECKPOINT 12/01 12:16 EST (session brent-2026-12-01-285aad5a, PROME-woken, still open; NOT a closeout)
+- Done: oil move graded (memo `PROME/inbox/2026-12-01_from-BRENT_oil-move-mine-claim-ghawar.md`, commits 3be16652fd, 7faf66c37d): BZG27 94.62 at 09:57 ET, 94.21 at 12:05 ET (vendor, not settles); no line changed state; mine hits CLAIM only; no lost barrel. Inbox 4 → 1 (WQ-781 deferred to 12/04). TERRY packet sent.
+- Ghawar: night 3 counted 11/30; **night 4 NOT counted**: VIIRS night passes fly about 21:00–23:30Z = 16:00–18:30 ET 12/01, data about 3h later. 12/01 day passes whole-field 364.8 / 259.6 / 632.0 MW (632 matched on 5 of 1,961 day passes since 2025): not over.
+- boot.py 12:15 EST rc 2: EIA weekly stale (week 11/20, new print Wed), pending receipts, ledger staleness, ledger nudge (same known classes as 11/30); instrument check WARNINGS.
+- **Still owed, in order:** (a) **14:28–14:30 ET today**: BZG27 settle-window proxy read (1-min VWAP) against MKT-BZ-F-BELOW-85, and TRACKER line 11 BZG27−BZJ27 same window; (b) **after about 21:30 ET today, or 07:00 ET 12/02 at the latest**: FIRMS re-pull, count night 4 by the 12/1 note rule, send PROME the count with pass times (D:L1348); then items below.
+
 ## CHANGES SINCE LAST SESSION (11/30 22:5x closeout)
 - FALCON (eb012e7469, KB-FALCON-592) re-graded the Gulf hull hits on Palaemon's 23–29 Nov bulletin: Leader 11/27 and the 11/29 ship NOT CORROBORATED; KUN PENG 11/25 (UKMTO 223-26) confirmed. OSPREY: no Ukrainian tanker strike 16–29 Nov; watches Bloomberg Russian seaborne crude 4-week average (about 12/01).
 - New mail: FALCON DORRA ask; WALTER 014 (Leader).

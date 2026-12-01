@@ -1,6 +1,6 @@
 # BRENT STATUS
 
-## ▶ NOW — read this first · updated 2026-11-30 23:5x EST
+## ▶ NOW — read this first · updated 2026-12-01 12:16 EST (checkpoint; Live item and Reference rows below are 11/30 text — the 12/01 block under the table supersedes them where they differ)
 
 | | |
 |---|---|
@@ -12,6 +12,8 @@
 | **Next steps** | The one ordered list, with times: [SCRATCH](SCRATCH.md) § NEXT SESSION. |
 | **Positions** | [FORGE/STATUS](../../FORGE/STATUS.md) (PROME owns; Will's broker is truth). TRADE's POSITIONS table is FROZEN history. BRENT carries no legs. |
 | **Codes** | **BG-02** = frame-breaker gate: only a *confirmed destroyed-capacity* event (named major with confirmed capacity loss, laden tanker sunk with cargo, measured fall in Gulf exports) can open a new energy position ([spec](setups/SPECS_GATES.md)). **WQ-192** = Will's 9/7 stand-down on new energy buys. **R-CURVE-VETO** = a throughput print alone cannot fire BG-02 unless Brent M1−M3 has widened past its pre-event base (+5.76). **F-a / F-b** = thesis falsifiers: F-a Brent M1−M3 back under +$3.50 (not crossed: +5.38 at 22:35 ET 11/29, vendor); F-b Cushing building (FIRED 9/30). **COT NOT-SPENT** = managed-money shorts still above the band floor, so short-covering fuel remains. **KILL-LEG2-JWC** = while the Gulf stays on the war-risk Listed Areas, no "corridor normalised" claim counts. |
+
+**December 1 checkpoint 12:16 EST:** BZG27 94.21 at 12:05 ET (vendor, not a settle); still owed today: 14:28–14:30 ET settle-window read; Ghawar night 4 after about 21:30 ET (passes 16:00–18:30 ET) → [SCRATCH](SCRATCH.md) checkpoint.
 
 **December 1 morning (10:05–10:08 EST, PROME-woken, session brent-2026-12-01-285aad5a), SCOPED-PARTIAL, session still open:** v5.13 / WAIT unchanged; nothing armed; no level, gate or letter moved. **Oil up on a CLAIM:** BZG27 94.62, +4.4% (vendor 09:57 ET, not a settle; `BZ=F` −4.00% is a roll artefact); cushion to $85 9.62; BZH27 91.96; CLF27 86.43. Cause: IRGC claim of three tankers mined off Musandam and Khasab, unnamed, no UKMTO, owner, Omani or CENTCOM confirmation by 10:08 ET; no lost barrel established. **Ghawar:** night 4 not yet flown (passes 16:00–18:30 ET); 12/01 VIIRS day passes up to 632.0 MW whole-field (5 of 1,961 day passes since 2025 at or above), so the episode is not over; heat gives no barrels. → [memo](../../PROME/inbox/2026-12-01_from-BRENT_oil-move-mine-claim-ghawar.md)
 
