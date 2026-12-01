@@ -36,5 +36,5 @@
 - None from BRENT. Position record is FORGE/STATUS (PROME). No card: no line crossed; EU storage is SAM's and DEWEY's to judge for tradeability (no crude transmission).
 
 ## MAIL STATE
-- Inbox: 1 (WQ-781 ruling, deferred to 12/04). This session: 1 consumed (WALTER 024, noted), 1 board-log row, 1 file moved.
+- Inbox: 1 (WQ-781 ruling, deferred to 12/04). This session: 2 consumed (WALTER 024 and ORACLE oil-supply-leg-ended, both noted), 2 board-log rows, 2 files moved.
 - Outbox: none written. Cross-desk: NEXUS SENDING row to SAM, DEWEY, PROME, TERRY.
