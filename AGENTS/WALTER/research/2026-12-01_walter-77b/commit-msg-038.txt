@@ -1,0 +1,8 @@
+WALTER: card 20261201-038 (OTTO grades Exeter Oct: OTTO-36 FALSIFIED); OTTO packet consumed
+
+Routes OTTO's packet answering card 033: four-deal recovery mean 21.00 vs
+25.00, OTTO-36 FALSIFIED; recovery row red; OTTO-34 open (0.09 short);
+60+ DQ worse YoY on all four; no trade card. CARL action, RED BROCK info.
+Packet git-moved to inbox/processed and declared in .consumed.tsv.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
