@@ -40,13 +40,13 @@ Each row is the LAST observation, dated. Reachability changes; re-test before ca
 | Source | Last observation | Address or fallback |
 |---|---|---|
 | Freddie PMMS · FMHPI | works 11/25 | `freddiemac.com/pmms/docs/PMMS_history.csv` · `freddiemac.com/fmac-resources/research/docs/fmhpi_master_file.csv` (national rows are `US,USA`) |
-| Treasury par curve | works 11/24 | `home.treasury.gov/...daily-treasury-rates.csv` |
+| Treasury par curve | works 12/01 (new links) | old `...daily-treasury-rates.csv/<year>/all` link is 404 since 12/01 (BOND's find, PROME packet). Now `.../interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-<year>.csv` + `.../current-month/par-yield-curve/csv/current-month.csv`, merged by `fetch_series.py`; the files lead with legacy all-N/A `20 YR`/`30 YR` columns, the curve columns are mixed-case (`2 Yr`, `10 Yr`) |
 | FRED | works 11/25 (earlier HTTP/2 errors: retry `--http1.1`) | carries BEA and BLS lines |
 | HUD FHA performance | works 11/25; **filenames vary** | `hud.gov/sites/default/files/Housing/documents/FHALPT-SEPT2026.pdf`; try underscore and hyphen forms. Annual report `2026FHAAnnualReportMMIFund.pdf`. Read EVERY table (LESSONS §56) |
 | ICE First Look | works 11/25 | `mortgagetech.ice.com/resources/data-reports/first-look-at-<month>-<year>-mortgage-data` (September 200; a bare `/first-look` is 404); issuer PDF on `s2.q4cdn.com/154085107/files/doc_news/` (title-based name); Business Wire copy. Oct-2025 edition came Tue 2025-11-25 (Mondo Visione copy; corrected from 11/26) |
 | ICE Mortgage Monitor | read 11/11 | `mortgagetech.ice.com/publicdocs/mortgage/ICE_Mortgage_Monitor_<Mon>_<YYYY>.pdf` (month abbreviation varies) |
 | ATTOM | works 11/25 (August 200) | `/news/market-trends/foreclosures/<month>-2026-foreclosure-market-report/`; the Q3-2025 form was `q3-and-september-2025-...`. Sept, Oct, Q3 2026 and that form all 404 on 11/25 |
-| Trepp | TreppTalk works; DQ PDF at `trepp.com/hubfs` read 11/05 | full special-servicing PDF not reached |
+| Trepp | TreppTalk works; DQ PDF at `trepp.com/hubfs/Trepp%20CMBS%20Delinquency%20Report%20<Month>%202026.pdf` read 12/01 by plain curl (the web-search tool refuses the trepp.com domain; direct requests return 200) | full special-servicing PDF not reached |
 | Apartment List | works 11/25 | CSV name on `apartmentlist.com/research/category/data-rent-estimates` (ctfassets; the page links it protocol-relative, `//assets.ctfassets.net/...`) |
 | S&P Case-Shiller | `press.spglobal.com` works 11/24 | the Cotality-hosted page once served stale data |
 | NAHB | read 11/20 | HMI history `.xls` (`xlrd` is in `.venv`); NAHB Eye On Housing carries BEA residential |

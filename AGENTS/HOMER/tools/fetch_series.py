@@ -157,17 +157,26 @@ def fmhpi_revisions(old, new):
     return f"{changed} of {len(common)} index values revised since the last save"
 
 
-TSY_COLS = ["Date", "1 Mo"]
+TSY_COLS = ["Date"]
 
 
 def parse_treasury(data, last):
+    # 2026-12-01: Treasury's new files lead with legacy "20 YR"/"30 YR" columns (all N/A); the
+    # curve columns are the mixed-case ones. Each needed column must occur exactly once, numeric.
     header, rows = rows_of(data, TSY_COLS)
     for need in ("2 Yr", "10 Yr"):
-        if need not in header:
-            raise FeedError(f"column {need!r} missing")
+        if header.count(need) != 1:
+            raise FeedError(f"column {need!r} found {header.count(need)} times, need exactly 1")
     dated = sorted(((mdy(r[0]), r) for r in rows), key=lambda x: x[0])
+    if len({d for d, _ in dated}) != len(dated):
+        raise FeedError("duplicate dates in the treasury file")
     newest, r = dated[-1]
     i2, i10 = header.index("2 Yr"), header.index("10 Yr")
+    for i in (i2, i10):
+        try:
+            float(r[i])
+        except ValueError:
+            raise FeedError(f"newest row {newest}: {header[i]!r} is {r[i]!r}, not a number")
     return dict(newest=newest.isoformat(), kept=to_csv(header, [x for _, x in dated]), rows_kept=len(dated),
                 rows_full=len(rows), show=f"[{newest}] 2Y {r[i2]}% · 10Y {r[i10]}%")
 
@@ -217,10 +226,37 @@ def al_url():
     return max(set(urls), key=lambda u: re.search(r"(\d{4}_\d{2})\.csv$", u).group(1))
 
 
-def tsy_url(year):
-    return ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
-            f"daily-treasury-rates.csv/{year}/all?type=daily_treasury_yield_curve"
-            f"&field_tdr_date_value={year}&page&_format=csv")
+TSY_BASE = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
+
+
+def tsy_url(year, current_month=True):
+    """Treasury retired the old daily-treasury-rates.csv/<year>/all links on 2026-12-01 (HTTP 404;
+    PROME packet from BOND's find). New form: a per-year archive file, plus the current-month file,
+    which can hold days the archive does not yet carry. Returns a tuple of URLs; run_feed merges."""
+    urls = (f"{TSY_BASE}/daily-treasury-rate-archives/par-yield-curve-rates-{year}.csv",)
+    if current_month:
+        urls += (f"{TSY_BASE}/current-month/par-yield-curve/csv/current-month.csv",)
+    return urls
+
+
+def merge_csvs(parts):
+    """Concatenate CSV files with IDENTICAL headers; a later file wins on a repeated first-column key."""
+    header, by_key = None, {}
+    for data in parts:
+        text = data.decode("utf-8-sig", errors="strict")
+        rd = csv.reader(io.StringIO(text))
+        try:
+            h = next(rd)
+        except StopIteration:
+            raise FeedError("empty file in a merged feed")
+        if header is None:
+            header = h
+        elif h != header:
+            raise FeedError("merged files have different headers")
+        for r in rd:
+            if any(c.strip() for c in r):
+                by_key[r[0]] = r
+    return to_csv(header, list(by_key.values()))
 
 
 DEFAULT = ["pmms", "fmhpi", "treasury", "apartment_list"]
@@ -241,7 +277,7 @@ FEEDS = {
     "treasury": (lambda: tsy_url(dt.date.today().year), parse_treasury),
     # Prior year's file, fetched only in the first 7 days of January (added 2026-11-25, Will
     # "ok go"): saves the last trading days of December, which the new year's file does not hold.
-    "treasury_prior_year": (lambda: tsy_url(dt.date.today().year - 1), parse_treasury),
+    "treasury_prior_year": (lambda: tsy_url(dt.date.today().year - 1, current_month=False), parse_treasury),
     "apartment_list": (al_url, parse_apartment_list),
 }
 
@@ -275,8 +311,12 @@ def run_feed(feed, stamp):
                bytes_full="", sha256_full="", saved_path="", url="", note="")
     try:
         url = url_fn()
+        if isinstance(url, tuple):  # several files, merged into one (treasury since 2026-12-01)
+            data = merge_csvs([fetch(u) for u in url])
+            url = " + ".join(url)
+        else:
+            data = fetch(url)
         row["url"] = url
-        data = fetch(url)
         row["bytes_full"], row["sha256_full"] = str(len(data)), hashlib.sha256(data).hexdigest()
         res = parse(data, None)
         last = last_ok(feed)
@@ -327,6 +367,9 @@ def selftest():
                                                     {"newest_period": "2026-11-25", "url": "u", "rows_full": "3000"}, "u")),
         ("treasury renamed column", lambda: parse_treasury(good_tsy.replace(b'"10 Yr"', b'"10 Year"'), None)),
         ("treasury bad date", lambda: parse_treasury(good_tsy.replace(b"11/25/2026", b"2026-11-25"), None)),
+        ("treasury duplicated column", lambda: parse_treasury(good_tsy.replace(b'"1 Mo"', b'"10 Yr"'), None)),
+        ("treasury N/A in newest row", lambda: parse_treasury(good_tsy.replace(b"4.61,4.88", b"N/A,N/A"), None)),
+        ("treasury merge, header mismatch", lambda: merge_csvs([good_tsy, good_tsy.replace(b'"1 Mo"', b'"1 Month"')])),
         ("fmhpi renamed column", lambda: parse_fmhpi(b"Year,Month,GEO_Type,GEO_Name,GEO_Code,Index_NSA,IndexSA\n2026,9,US,USA,.,1,1\n", None)),
         ("fmhpi geography missing", lambda: parse_fmhpi(b"Year,Month,GEO_Type,GEO_Name,GEO_Code,Index_NSA,Index_SA\n2026,9,US,USA,.,1,1\n2025,9,US,USA,.,1,1\n", None)),
         ("apartment_list roster cities missing", lambda: parse_apartment_list(
