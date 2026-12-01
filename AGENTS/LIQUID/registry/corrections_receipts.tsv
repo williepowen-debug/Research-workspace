@@ -85,3 +85,6 @@ receipt_date	correction_id	action	note
 2026-11-29T18:38Z	COR-20261127-05	NO-OP	scope=No LIQUID claim, gate or ledger cites SIG-W-20261127-007 item 5 or any France GDP or rating figure (grep of STATUS, KB and OPEN_MONITORS 11/29). France sovereign is the HANS and BOND lane; 
 2026-11-29T18:39Z	COR-20261129-01	NO-OP	scope=No LIQUID claim cites a France GDP or recession figure (grep 11/29). France sovereign is the HANS and BOND lane; 
 2026-11-29T18:39Z	COR-20261129-02	NO-OP	scope=LIQUID cites only the United Fidelity failure facts (STATUS 1 Funding, secondary credit note), which the correction leaves unchanged. No LIQUID line cites the multifamily share or charge-off figures; 
+2026-12-01T14:41Z	COR-20261130-04	NO-OP	scope=LIQUID info-only on card 004 SAM BOJ December view. No LIQUID artifact outside the inbox copies carries the superseded 70-85 figure (grep); 
+2026-12-01T14:41Z	COR-20261201-01	NO-OP	scope=No LIQUID artifact cites the essay levels. GATE-LIQ-069 L2 reads DTCC executed prints only. The 1,145 in the 11-25 DTCC REPORT is a DTCC 4Y print range, not the essay; 
+2026-12-01T14:41Z	COR-20261130-05	APPLIED	artifact=AGENTS/LIQUID/STATUS.md#GATE-LIQ-069; validation_ref=NONE; 
