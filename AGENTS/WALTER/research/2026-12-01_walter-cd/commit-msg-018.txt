@@ -1,0 +1,6 @@
+WALTER: card 20261201-018 small items (lane titles), intake batch BM-20261201-07 closed and marked (walter-77)
+
+66 titles: 19 FOLD, 8 DUP, 1 DISPATCH (card 017), 38 NO-ACTION. GPU review 1 NOTE.
+Marked through data/2026-12-01/news.json, receipt 0211b5042624.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

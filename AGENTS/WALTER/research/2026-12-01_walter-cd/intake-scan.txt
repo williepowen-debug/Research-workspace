@@ -1,0 +1,42 @@
+RESEARCH-INTAKE scan — 2026-12-01 14:33Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-01T05:49:10Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 56 (trailing median 80 over 10 batches)
+  OK   data/2026-12-01/news.json: 2 of 66 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-01/news.json was rewritten by the collector after --mark (fingerprint a167b0aad2d7 -> bb639b6b7205): re-scanning it whole; read its ordinary headlines too
+
+[news batches scanned — 1: 2026-12-01..2026-12-01]  (catch-up from last_marked_batch data/2026-12-01/news.json)
+
+[NEW breaches to ROUTE — 4]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  ROUTINE   INFO   -> (per-item agents field)  [2 NEW_WATCH]
+      2 NEW_WATCH item(s) — read data/2026-12-01/news.json
+  PRIORITY  ACTION -> CRUISE  [WATCH_HIT [CRUISE:'Royal Caribbean guidance']]
+      What Royal Caribbean Cruises Stock Earnings Guidance Raise Means For Shareholders - Webull
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia CEO steps down'] [STALE: pubDate 17 days before collection]]
+      Nvidia CEO steps down. And, Sen. Chris Van Hollen to run for majority leader - Little Rock Public Radio
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia CEO resigns'] [STALE: pubDate 18 days before collection]]
+      Nvidia CEO resigns after his affair with alleged Chinese spy raises national security concerns - WMTW
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 1 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:7de1ba4b2aee  1 row(s), 2026-12-01..2026-12-01
+      Return to special-purpose vehicles after 22 years… Toyota launches 'Sienna WAV' with wheelchair boarding capability for 96.85 million won - 스타뉴스
+      https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ3lGN2tmSDZ1NlZuZTFaU0lrRVh4WExNYXFQTWFMS3JPU3lyUkNRWXd6YlBablhpcWh1R1l6ODljaGJOQ2dsLTlqc0E4STJYdFl2Q3pId3Y5N0FXcVJubW9qalNZR242RU9PRDNWdjNYdEtjS2RMbFpxWGdIMjVBaWNfMA?oc=5
+
+[suppressed — still-true, already seen — 5]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=368.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=368bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:CCL_2026_11_27_5_02_9_01_  (CCL 2026-11-27 ['5.02', '9.01'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-01/news.json  bb639b6b7205
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-01/news.json --receipt 0211b5042624
