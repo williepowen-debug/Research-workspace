@@ -1,0 +1,17 @@
+WALTER: cards 20261201-004 to -008, evening lane; intake marked (walter-f7)
+
+004 PRIORITY WATT: FERC complaint (11/27) asks to postpone PJM's 2029/30
+capacity auction (Dec 9 to 15) over data-center load in the forecast.
+005 PRIORITY ZHAO: US State, DHS, USTR China Business Advisory (11/30).
+006 PRIORITY VULCAN, BROCK, GIBBS: NAND contract price down 8% in November,
+Moody's on cloud capex above 1T and bank risk.
+007 ROUTINE CYPHER: lattice-cryptography papers; two title-only items.
+008 ROUTINE small items, nine action owners (copper, Pemex, Rezaei
+statement, PHL, ECB on Italy, Fort Myers, FMHPI, others).
+Lane batch BM-20261201-02 closed 197 of 197 (38 DISPATCH, 28 DUP, 5 NOTE,
+126 NO-ACTION); Research-Intake marked through data/2026-12-01/news.json,
+receipt 6649f99182ff. DOORBELL_LOG 15 L1-UNKNOWN rows.
+
+Runtime: Claude Code, Fable 5.2 (claude-fable-5-2), session walter-f7, laptop.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
