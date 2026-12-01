@@ -1,13 +1,13 @@
 # FLEET DIRECTORY — what every agent is, does, and is missing
 
-> **GENERATED — DO NOT EDIT.** Rendered from `PROME/ROSTER.md` (existence · domain · status) + `AGENTS/DAEDALUS/FLEET_MAP.tsv` (class · maturity · missing/next) by `AGENTS/DAEDALUS/scripts/render_directory.py`. Edit the **sources**, then regenerate — hand-edits are overwritten. Generated 2026-11-25.
+> **GENERATED — DO NOT EDIT.** Rendered from `PROME/ROSTER.md` (existence · domain · status) + `AGENTS/DAEDALUS/FLEET_MAP.tsv` (class · maturity · missing/next) by `AGENTS/DAEDALUS/scripts/render_directory.py`. Edit the **sources**, then regenerate — hand-edits are overwritten. Generated 2026-11-30.
 
 > ⚑ **THIS IS THE BOOT-READ HOT INDEX (SPAWN PROTOCOL step 2, re-homed 2026-08-23).** `FLEET_MAP.tsv` is the COLD full register — it holds the complete Gaps/Next_upgrade text and is read PER-AGENT on demand (`grep -P '^AGENT\t' FLEET_MAP.tsv`) or whole at a Production Review. Why: FLEET_MAP hit **121% of the harness single-read token cap** and had been truncating at every boot for ~6 days (PAT-111 recurring on its third file). Rotating the accumulated Gaps narrative to `FLEET_MAP_HISTORY.tsv` cut it 65,725 → 43,006 B, which is **not enough** — squeezing it under the budget would have meant deleting live gap content from the rich rows. So the register went cold and this generated view became the read, the same hot/cold split `PATTERNS_HOT.md` uses. ⛔ Never answer a cap breach by raising the budget: the read cap is not ours to move.
 
 *One source of truth per column (PAT-006): **what it does** + **status** ← ROSTER (PROME); **class** + **maturity level** + **Cf** (confidence: H=read-verified, M=read+mechanical, L=mechanical-only) + **Scored** (last-scored date) + **missing/next** ← FLEET_MAP (DAEDALUS). "Missing / next" is a truncated one-liner — full gap detail in `FLEET_MAP.tsv` + `upgrades/<AGENT>_CARD.md`. Dormant agents are un-graded → blank grade cells; an ACTIVE/TIER-2 agent missing its FLEET_MAP row renders ⚠️ UNGRADED and the generator exits nonzero — a blank there is never by-design. PROME graded 2026-07-28 (Will-ratified, judgment-read only — the scripted floor cannot see a root-level agent).*
 
 **WF:** configured phrase-list entries at render time, not hits or routing health. `0` = explicit empty list; `—` = no list; `n/a` = owner-declared non-query desk; `UNKNOWN` = source unavailable/unsupported. Regenerate after lane edits; the existing directory-age guard watches ROSTER/FLEET_MAP only.
-WF source: `/home/willi/Research-Intake/scripts/newsweep_config.py` · SHA256 `973b9fb4983c16630c867fe203745a6467bb6871b0d16210654d823f0f582226`.
+WF source: `/home/willi/Research-Intake/scripts/newsweep_config.py` · SHA256 `1bfaa33dc9a5addd4bd35322ea473c6170c86c9f595341d595bfdcff9d8c11a3`.
 
 ## 🟢 ACTIVE — persistent domain owners
 
@@ -41,7 +41,7 @@ WF source: `/home/willi/Research-Intake/scripts/newsweep_config.py` · SHA256 `9
 | OSPREY | Market | L3 | H | 2026-11-18 | Russia/Ukraine war theater — energy-strike campaign, crude-vs-products channel, shadow-fleet kinetic strikes, Baltic/Black-Sea ports | Retain L3 pending the reading-A trade branch | 14 |
 | FALCON | Market | L4 | H | 2026-11-18 | US/Israel/Iran-Gulf war theater — 3-tier B/C/D scenario ladder (no Scenario A; THESIS/EXIT), Hormuz, Gulf targeting, Bab-al-Mandab/Houthi, Baghdad watch | L5 needs two things: the November 18 carried items disposed, and a clea… | 10 |
 | HOMER | Market | L4 | H | 2026-11-18 | Housing — asset market + housing credit structure (pipeline, GSE+CMBS multifamily, builders, HPI, mortgage-rate surface) | L5 needs a DAEDALUS read of the November 20 formal grade and its closeo… | 14 |
-| YURI | Market | L2 | M | 2026-11-18 | **Russia — ACTOR-KEYED: what the Russian state DECIDES, across all channels, as one actor** (mobilisation, asset seizure, force posture, export instruments). ⛔ **NOT Russia macro** — the name follows the fleet's human-first-name convention for geography desks and reads narrower than the charter; the charter scope is the authority, not the name. | Grade YUR-F02 on November 28 against the dated call records (DAEDALUS r… | 3 |
+| YURI | Market | L2 | M | 2026-11-18 | **Russia — ACTOR-KEYED: what the Russian state DECIDES, across all channels, as one actor** (mobilisation, asset seizure, force posture, export instruments). ⛔ **NOT Russia macro** — the name follows the fleet's human-first-name convention for geography desks and reads narrower than the charter; the charter scope is the authority, not the name. | L3 confirm-read owed: the prediction and dated-falsification legs pass… | 3 |
 | OZK | Market | L4 | H | 2026-11-18 | Bank OZK specialist (RESG construction / classified-migration watch) | L5 requires a DAEDALUS read of a clean and current closeout | 2 |
 | WAL | Market | L4 | M | 2026-11-18 | Western Alliance Bancorp specialist (Office/B1-migration/MI3 idiosyncratic bear; thesis-of-record v2.4 (since 8/20; cell corrected 2026-10-30 on DAEDALUS WAL refresh § 4)) | Conf M to H requires the KB Stale_By backlog judged row by row (no bulk… | 3 |
 | FLG | Market | L4 | M | 2026-11-18 | Flagstar Financial specialist (NYC rent-regulated multifamily → CRE concentration → nonaccrual → reserve adequacy; formerly NYCB) | Conf M to H requires the 44 stale KB rows dispositioned, the outside-au… | 17 |
@@ -71,7 +71,7 @@ WF source: `/home/willi/Research-Intake/scripts/newsweep_config.py` · SHA256 `9
 
 | Agent | Class | Lvl | Cf | Scored | What it does | Missing / next | WF |
 |---|---|---|---|---|---|---|---|
-| DAEDALUS | Meta | L4 | M | 2026-11-25 | Fleet architect — design / structure / maturity / lifecycle | Grade YUR-F02 November 28 | n/a |
+| DAEDALUS | Meta | L4 | M | 2026-11-30 | Fleet architect — design / structure / maturity / lifecycle | Finish the three DUE sweeps | n/a |
 | RAV | Meta | L2 | M | 2026-11-18 | Deep factual/analytical reviewer + bounded repair (Codex, Will-driven) | L3 on first charter §5 run report when Will commissions it | — |
 | CATO | — | — | — | — | Will's manual Codex/Astra adviser + independent reviewer | UNGRADED BY RULING (WQ-255, 2026-09-26): manual-only — no launch, no routing, no ladder row | — |
 

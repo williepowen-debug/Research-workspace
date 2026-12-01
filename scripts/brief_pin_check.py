@@ -35,9 +35,11 @@ B = the last commit touching the brief:
                    ":" or an arrow ("->", "→") is the next thing after it; and this desk is not named before
                    the first ":" or arrow. Every other subject is the owner's and is judged. If every content
                    commit names another desk, the plain last commit is judged (fail closed). Attribution is
-                   by subject only, and where it is unsure it judges (the blocking side): an owner commit
-                   that leads with another desk and names itself only after the colon ("PROME: brief rewrite
-                   for SAM") is still skipped, and another desk's commit is judged as the owner's when it
+                   by subject only. One lenient case remains: an owner commit whose first word is another
+                   desk's name and that does not name itself before the colon is still skipped ("PROME: brief
+                   rewrite for SAM"; also a topic word that is a desk name in any case before a colon or
+                   arrow, "Labor: payrolls brief rewrite"). Every other unsure case is judged (the blocking
+                   side): another desk's commit is judged as the owner's when it
                    leads with no tracked desk name, names the owner before the colon, or names itself only
                    inside a "[tag]"
   PIN-UNRESOLVED   the pin is not a commit that touched STATUS (typo, other file, rebased away)  ⇒ rc 1
