@@ -1,0 +1,13 @@
+WALTER: card 20261201-015; FALCON packet and three DEWEY handoffs consumed (walter-f7)
+
+Closeout re-check 04:36Z. 015 ROUTINE VULCAN: House Intelligence leaders
+reported cut from Huang's closed-door interview (Will's bookmark, titles
+only). FALCON packet (23:36 ET) consumed: additive note on card 014 (Leader
+and the 11/29 ship NOT CORROBORATED on Palaemon's list, KB-FALCON-592).
+DEWEY handoffs (Canadian vs out-of-state owner sales; weak-bank backtest
+and its wording correction) consumed: owner stubs and PROME memos verified
+present, no BOARD card. BM-20261201-06 closed 5 of 5; bookmark marked.
+
+Runtime: Claude Code, Fable 5.2 (claude-fable-5-2), session walter-f7, laptop.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>

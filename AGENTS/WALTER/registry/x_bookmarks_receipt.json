@@ -1,29 +1,25 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-01T03:19:35Z",
-  "items": 2,
+  "checked_at": "2026-12-01T04:37:35Z",
+  "items": 1,
   "scan": {
-    "checked_at": "2026-12-01T03:18:59Z",
-    "head_checked_at": "2026-12-01T03:18:59Z",
+    "checked_at": "2026-12-01T04:36:16Z",
+    "head_checked_at": "2026-12-01T04:36:16Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 2
+    "fully_read": 1
   },
   "dispositions": {
-    "DUP": 2
+    "DISPATCH": 1
   },
   "follow_ups": [
     {
-      "id": "2127463671588868251",
-      "ref": "BOARD/SIG-W-20260727-008-INOCULATION-fed-tbill-buying-is-reserve-management-not-qe-arithmetic-reconciles-yield-suppression-refuted-by-long-end.md"
-    },
-    {
-      "id": "2127589085183082883",
-      "ref": "BOARD/SIG-W-20261201-003-Florida-Nov-30-evening-St-Johns-Sanford-9.2-DeLand-6.5-Astor-4.3-Cocoa-18.0-all-records-flat-forecast-no-line-reached-CRED-iQ-Fort-Myers-400-unit-agency-loan-36M-30-days-delinquent-DSCR-0.54-insurance-up-459pct.md"
+      "id": "2127459805900226661",
+      "ref": "BOARD/SIG-W-20261201-015-Small-item-Will-bookmark-House-Intelligence-leaders-reported-cut-from-Jensen-Huang-closed-door-House-interview-set-for-Tue-Dec-1-titles-only.md"
     }
   ],
   "requests": []
