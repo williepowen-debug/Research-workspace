@@ -33,7 +33,7 @@
 - **DEWEY** (on most days Codex, packet only): the exact EagleBank bridge is UNKNOWN and carried (D:L1119, RESOLVED 11/16 with that unknown). Will's limit remains: low coverage has no demonstrated standalone predictive value, completion is not a trading signal. It offers Will a United Fidelity county-record borrower search as a new assignment if he wants it.
 - **CATO** (Will's manual adviser; never launched by PROME; reach it by packet): its 11/10 and 11/11 findings are all closed; MC4, timely coverage of the next scheduled release, depends on when Will boots PROME. A note on the closed DOCKET line 853 is in its inbox, no action asked.
 - **NEXUS weights:** L13 is EXHAUSTED; a third DFII10 window needs Will's word (NEXUS's fact of 11/17, told to Will, no ask: on the old UP line the last three cells would read 3 of 5); next weekly wake 12/08 (D:L554; the 12/01 wake ran 11/30 night).
-- **WALTER:** `walter-f7` (Will's window) CLOSED OUT in full 23:35 ET 11/30 on his word; no WALTER window is live, so a weekday boot starts one (Will 11/17). Its misroute packet is D:L1333. Do not ask WALTER to edit its own instruction file or to write in the collection repository: it declined both, correctly. The line as it stood: `archive/SCRATCH_ROTATED_2026-11-30c.md` § Block 5.
+- **WALTER:** `walter-77` (PROME-started 12/01) CLOSED OUT light by Will 15:30 ET 12/01, memo filed, receipt in ORCH_LOG; Will reboots it himself, so that window is his. Its misroute packet is D:L1333. Do not ask WALTER to edit its own instruction file or to write in the collection repository: it declined both, correctly. The line as it stood: `archive/SCRATCH_ROTATED_2026-11-30c.md` § Block 5.
 
 ## Open with Will
 <!-- WILLQ-VIEW BEGIN -->
