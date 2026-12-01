@@ -1,0 +1,8 @@
+WALTER: card 20261201-030, correction of 026 (TERRY, owner): WQ-745 card loan clause (walter-77)
+
+026 said the card 'voids on ANY loan pricing'; superseded by WQ-786 A (11/30 22:03 ET):
+cancels or exits only at SOFR+325 or tighter AND issue price 98.50 or higher, graded
+separately. R1 COR-20261201-04 and banner on 026 in this commit. PRIORITY VULCAN;
+BROCK, LIQUID info; TERRY by BOARD. Carries the 029 delivery reconcile.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
