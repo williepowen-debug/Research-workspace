@@ -1,13 +1,97 @@
 {
-  "kind": "fetched",
-  "checked_at": "2026-12-01T04:45:49Z",
-  "items": 0,
+  "kind": "marked",
+  "checked_at": "2026-12-01T22:09:52Z",
+  "items": 23,
   "scan": {
-    "checked_at": "2026-12-01T04:45:49Z",
-    "head_checked_at": "2026-12-01T04:45:49Z",
+    "checked_at": "2026-12-01T22:06:02Z",
+    "head_checked_at": "2026-12-01T22:05:59Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 1
+    "attempts": 2
   },
-  "review_recorded": false
+  "review_recorded": true,
+  "read_counts": {
+    "fully_read": 18,
+    "partly_read": 5
+  },
+  "dispositions": {
+    "DISPATCH": 16,
+    "NO-ACTION": 3,
+    "DUP": 4
+  },
+  "follow_ups": [
+    {
+      "id": "2127443217214017629",
+      "ref": "BOARD/SIG-W-20261201-040-Fed-repo-facility-day-totals-from-NY-Fed-Nov-27-23.15B-Nov-30-41.67B-Dec-1-34.01B-fell-after-month-end-viral-Day-3-up-claim-compares-morning-ops-only-MBS-share.md"
+    },
+    {
+      "id": "2127804701202854301",
+      "ref": "BOARD/SIG-W-20261201-040-Fed-repo-facility-day-totals-from-NY-Fed-Nov-27-23.15B-Nov-30-41.67B-Dec-1-34.01B-fell-after-month-end-viral-Day-3-up-claim-compares-morning-ops-only-MBS-share.md"
+    },
+    {
+      "id": "2127752449549283464",
+      "ref": "BOARD/SIG-W-20261201-041-Will-bookmarks-Dec-1-OpenAI-20B-raise-struggling-ICE-foreclosures-303k-above-2019-construction-spending-Oct-plus-1.65-SPR-273.5M-WSJ-multifamily-negative-leverage-LA-emergency-claim.md"
+    },
+    {
+      "id": "2127696752786510137",
+      "ref": "BOARD/SIG-W-20261201-041-Will-bookmarks-Dec-1-OpenAI-20B-raise-struggling-ICE-foreclosures-303k-above-2019-construction-spending-Oct-plus-1.65-SPR-273.5M-WSJ-multifamily-negative-leverage-LA-emergency-claim.md"
+    },
+    {
+      "id": "2127767789599604761",
+      "ref": "BOARD/SIG-W-20261201-041-Will-bookmarks-Dec-1-OpenAI-20B-raise-struggling-ICE-foreclosures-303k-above-2019-construction-spending-Oct-plus-1.65-SPR-273.5M-WSJ-multifamily-negative-leverage-LA-emergency-claim.md"
+    },
+    {
+      "id": "2127531384608587853",
+      "ref": "BOARD/SIG-W-20261201-041-Will-bookmarks-Dec-1-OpenAI-20B-raise-struggling-ICE-foreclosures-303k-above-2019-construction-spending-Oct-plus-1.65-SPR-273.5M-WSJ-multifamily-negative-leverage-LA-emergency-claim.md"
+    },
+    {
+      "id": "2127676884326490130",
+      "ref": "BOARD/SIG-W-20261201-041-Will-bookmarks-Dec-1-OpenAI-20B-raise-struggling-ICE-foreclosures-303k-above-2019-construction-spending-Oct-plus-1.65-SPR-273.5M-WSJ-multifamily-negative-leverage-LA-emergency-claim.md"
+    },
+    {
+      "id": "2127182366783455709",
+      "ref": "BOARD/SIG-W-20261201-041-Will-bookmarks-Dec-1-OpenAI-20B-raise-struggling-ICE-foreclosures-303k-above-2019-construction-spending-Oct-plus-1.65-SPR-273.5M-WSJ-multifamily-negative-leverage-LA-emergency-claim.md"
+    },
+    {
+      "id": "2127500415210082574",
+      "ref": "BOARD/SIG-W-20261201-041-Will-bookmarks-Dec-1-OpenAI-20B-raise-struggling-ICE-foreclosures-303k-above-2019-construction-spending-Oct-plus-1.65-SPR-273.5M-WSJ-multifamily-negative-leverage-LA-emergency-claim.md"
+    },
+    {
+      "id": "2127437178984656972",
+      "ref": "BOARD/SIG-W-20261127-008-AI-credit-Semafor-Citi-and-JPMorgan-marketing-AI-loan-portfolios-SoftBank-CDS-542-on-Bloomberg-chart-retail-bond-spread-229-high-CoreWeave-DDTL-claim-Nvidia-China-unmatched.md"
+    },
+    {
+      "id": "2127786035430166888",
+      "ref": "BOARD/SIG-W-20261201-041-Will-bookmarks-Dec-1-OpenAI-20B-raise-struggling-ICE-foreclosures-303k-above-2019-construction-spending-Oct-plus-1.65-SPR-273.5M-WSJ-multifamily-negative-leverage-LA-emergency-claim.md"
+    },
+    {
+      "id": "2127780790209593601",
+      "ref": "BOARD/SIG-W-20261201-041-Will-bookmarks-Dec-1-OpenAI-20B-raise-struggling-ICE-foreclosures-303k-above-2019-construction-spending-Oct-plus-1.65-SPR-273.5M-WSJ-multifamily-negative-leverage-LA-emergency-claim.md"
+    },
+    {
+      "id": "2127777626680955007",
+      "ref": "BOARD/SIG-W-20261129-002-CORRECTION-of-20261127-020-United-Fidelity-multifamily-attribution-HOMER-figure-89-not-90-in-workbook-not-STATUS-784M-is-nine-months-not-Q3-Q3-ex-UF-258M.md"
+    },
+    {
+      "id": "2127773788397805646",
+      "ref": "BOARD/SIG-W-20261201-041-Will-bookmarks-Dec-1-OpenAI-20B-raise-struggling-ICE-foreclosures-303k-above-2019-construction-spending-Oct-plus-1.65-SPR-273.5M-WSJ-multifamily-negative-leverage-LA-emergency-claim.md"
+    },
+    {
+      "id": "2127743213289001118",
+      "ref": "BOARD/SIG-W-20261201-040-Fed-repo-facility-day-totals-from-NY-Fed-Nov-27-23.15B-Nov-30-41.67B-Dec-1-34.01B-fell-after-month-end-viral-Day-3-up-claim-compares-morning-ops-only-MBS-share.md"
+    },
+    {
+      "id": "2127781455694532925",
+      "ref": "BOARD/SIG-W-20261201-041-Will-bookmarks-Dec-1-OpenAI-20B-raise-struggling-ICE-foreclosures-303k-above-2019-construction-spending-Oct-plus-1.65-SPR-273.5M-WSJ-multifamily-negative-leverage-LA-emergency-claim.md"
+    },
+    {
+      "id": "2127785975610786187",
+      "ref": "BOARD/SIG-W-20261201-041-Will-bookmarks-Dec-1-OpenAI-20B-raise-struggling-ICE-foreclosures-303k-above-2019-construction-spending-Oct-plus-1.65-SPR-273.5M-WSJ-multifamily-negative-leverage-LA-emergency-claim.md"
+    },
+    {
+      "id": "2127503306851500490",
+      "ref": "BOARD/SIG-W-20261201-041-Will-bookmarks-Dec-1-OpenAI-20B-raise-struggling-ICE-foreclosures-303k-above-2019-construction-spending-Oct-plus-1.65-SPR-273.5M-WSJ-multifamily-negative-leverage-LA-emergency-claim.md"
+    }
+  ],
+  "requests": []
 }

@@ -1,0 +1,6 @@
+fetch.py: exit 3 — fred: 1 fetch failure(s) (WCSSTUS1)
+ WCSSTUS1: ERROR — HTTP Error 400: Bad Request
+ TTLCONS                      2,215,704 (2026-10-01)
+                              2,179,689 (2026-09-01)
+                              2,207,003 (2026-08-01)
+                              2,184,026 (2026-07-01)

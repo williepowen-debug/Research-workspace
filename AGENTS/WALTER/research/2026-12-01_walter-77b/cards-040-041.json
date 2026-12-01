@@ -1,0 +1,83 @@
+[
+ {
+  "safety_net": "clear",
+  "event_window": "open",
+  "signal_type": "manual-flag",
+  "confidence": 0.95,
+  "confidence_language": "operation results read at the NY Fed markets API; the bookmarked graphic is likely AI-generated (garbled caption)",
+  "cluster": "FED_FRAMEWORK",
+  "domain": "FUNDING_LIQUIDITY",
+  "id": "SIG-W-20261201-040",
+  "slug": "Fed-repo-facility-day-totals-from-NY-Fed-Nov-27-23.15B-Nov-30-41.67B-Dec-1-34.01B-fell-after-month-end-viral-Day-3-up-claim-compares-morning-ops-only-MBS-share",
+  "route_origin": "Will's X bookmarks (@great_martis x2, @TedPillows), scan 2026-12-01T22:05:58Z; checked at the NY Fed",
+  "origin": [
+   "NY Fed markets API rp/repo/all/results/lastTwoWeeks.json, read 2026-12-01 about 22:07Z (P)",
+   "X bookmarks 2127443217214017629 and 2127804701202854301 (@great_martis, graphics image-read), 2127743213289001118 (@TedPillows, NY Fed repo chart image-read)"
+  ],
+  "title": "Fed standing repo facility, day totals at the NY Fed: Fri 11/27 $23.15B, Mon 11/30 $41.67B (two operations), Tue 12/1 $34.01B. Use FELL about 18% after month-end; a viral 'Day 3: up from $24.75B Monday' compares morning operations only. Mortgage-backed collateral was $33.45B of 11/30's total and $11.65B of 12/1's",
+  "body": "# Standing repo facility: 12/1 use fell after month-end on day totals; the viral 'rising' chart counts morning operations only\n\nWill bookmarked two @great_martis graphics ('Liquidity cracks deepening, Day 3: $34.01B, up from $24.75B Monday and $22.75B Friday') and @TedPillows ('$41B yesterday'). Checked at the New York Fed's operation results:\n\n| Operation date | 08:15 operation | 13:30 operation | **Day total** | Of which mortgage-backed |\n|---|---|---|---|---|\n| Fri 11/27 | $23.150B (Treasury 22.750, MBS 0.400) | $0 | **$23.150B** | $0.400B |\n| Mon 11/30 (month-end) | $24.750B (Treasury 4.750, MBS 20.000) | $16.918B (Treasury 3.466, Agency 0.001, MBS 13.451) | **$41.668B** | $33.451B |\n| Tue 12/1 | $34.009B (Treasury 22.353, Agency 0.003, MBS 11.653) | $0.001B | **$34.010B** | $11.653B |\n\n- **The 'Day 3 up' framing is morning-to-morning.** On day totals, use fell from $41.67B to $34.01B (-18%) once month-end passed. WALTER's cards 20261130-010 ($41.67B for 11/30) and 20261201-016 / -028 stand; no correction.\n- The @great_martis graphic shows Friday's MBS leg as 0.000 (the NY Fed has $0.400B) and omits the 11/30 afternoon operation. Its caption is garbled ('illustratine dailey conse-cutive'), which suggests an AI-generated image. Treat it as an illustration, never a source.\n- **What is new and worth LIQUID's read:** the collateral mix. Month-end use was 80% mortgage-backed ($33.45B of $41.67B), while 11/27 was almost all Treasury. On 12/1 it was 34% MBS. Whether that says private MBS repo was tight at month-end is LIQUID's question. '$12B+ in MBS at the Fed' is the fact; 'the plumbing is cracking' is the poster's interpretation.\n- Overnight repo matures daily: these are separate one-day loans, not a cumulative injection. The @TedPillows chart is the NY Fed's own and shows the same day totals.\n\n**Asks.** LIQUID: read the MBS share against your SRF table and tonight's 12/2 08:15 operation. REGINALD (REG-T-08 SOFR-IORB), HENRY info. RED by BOARD.",
+  "source": "Federal Reserve Bank of New York, repo operation results 2026-11-27 to 2026-12-01 (markets API), read 2026-12-01 about 22:07Z",
+  "action": [
+   "LIQUID"
+  ],
+  "info": [
+   "REGINALD",
+   "HENRY"
+  ],
+  "precedence": "PRIORITY",
+  "entities": [
+   "Federal Reserve Bank of New York",
+   "Standing Repo Facility",
+   "SOFR"
+  ],
+  "dispatch_note": "Will-bookmarked viral claim checked at the primary: number right on the morning operation, direction wrong on the day. Own cards 20261130-010 and 20261201-016/-028 unaffected. Graphic likely AI-generated; flagged, not cited.",
+  "route_summary": "SRF day totals NY Fed: 11/27 23.15B, 11/30 41.67B, 12/1 34.01B (fell after month-end); viral 'up' compares morning ops; MBS 33.45B of 11/30"
+ },
+ {
+  "safety_net": "clear",
+  "event_window": "open",
+  "signal_type": "manual-flag",
+  "confidence": 0.6,
+  "confidence_language": "Will's bookmarks; read state per row (image read, FRED or EIA read, or title only)",
+  "cluster": "MISC",
+  "domain": "MISC",
+  "id": "SIG-W-20261201-041",
+  "slug": "Will-bookmarks-Dec-1-OpenAI-20B-raise-struggling-ICE-foreclosures-303k-above-2019-construction-spending-Oct-plus-1.65-SPR-273.5M-WSJ-multifamily-negative-leverage-LA-emergency-claim",
+  "route_origin": "Will's X bookmarks, scan 2026-12-01T22:05:58Z (23 new; desktop re-authorized 17:05 ET)",
+  "origin": [
+   "X bookmarks fetched 2026-12-01T22:05:58Z; images read from pbs.twimg.com; FRED TTLCONS and EIA WCSSTUS1 read about 22:07Z; search for the LA emergency claim (no 12/1 confirmation found)"
+  ],
+  "title": "Will's bookmarks Dec 1 (23 new): OpenAI 'struggles to close $20B fundraise' (FT via Reuters, title); ICE foreclosure inventory 303,000 at Sept 30, +37% YoY and 7% above 2019, loans since 2022 = 49% of completed foreclosures; Census construction spending Oct +1.65% (FRED); SPR 273.5M bbl; WSJ multifamily 'negative leverage' ($139B, Yardi); LA state-of-emergency claim not confirmed",
+  "body": "# Will's bookmarks, Dec 1 (23 new): what is new, what is a repeat\n\nRead state is on every row. Two bookmarks became card 040 (repo facility); three are repeats.\n\n| # | Item (account, date) | What WALTER checked | Read state | Owner |\n|---|---|---|---|---|\n| 1 | 'OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports' (@Reuters, 12/1) | not found by my BOARD search | headline-triaged; FT body not read | VULCAN (BROCK info) |\n| 2 | ICE Mortgage Monitor, Nov 2026 (data Sept 30), via @realmatt_re: active foreclosure inventory **303,000**, +37% year on year, +7% vs Sept 2019; loans made 2022 or later = 36% of active mortgages but **49% of completed foreclosures**; foreclosures on 2022+ loans doubled to 113,000; underwater among 2022+ loans: VA 19%, FHA 13%, conventional 1.2%; 88% of underwater mortgages originated since 2022 | not found by my BOARD search | image read; ICE report not read | HOMER (CARL info) |\n| 3 | Census construction spending, October: **$2,215.7B annual rate, +1.65%** from September $2,179.7B (bookmark @DeItaone: +1.7% vs +0.7% expected) | FRED TTLCONS read; released 12/1, **no card until now** (my calendar had it UNKNOWN) | FRED read; consensus figure is the poster's | ISHM, HOMER |\n| 4 | 'US emergency oil reserve falls to lowest level since 1982' (@PolymarketMoney, 11/30) | EIA: SPR **273.465M bbl** [w/e 11/20], down about 3M bbl a week (276.361 [11/13], 279.535 [11/06]) | level read at EIA; 'since 1982' not verified | BRENT |\n| 5 | WSJ 12/1, 'An upside-down lending trap is punishing apartment investors': at least **$139B** of multifamily loans maturing through 2030 on properties not covering debt costs (Yardi Matrix, via @danjmcnamara); MBA: $757B multifamily due 2026 to 2028 of $1.8T over a decade; CRED iQ example property yield about 5% vs a 6.27% mortgage (@MHaas2020 screenshot) | not found by my BOARD search | screenshot read; full article not read | HOMER, CREED |\n| 6 | @amandaorson: about 17,000 small-landlord apartment loans written 2019 to 2021; 5+ unit buildings about 60% mature by 2031, mostly 5 to 10 year balloons from community and regional banks, median about $800,000 | analysis post, own data | body read | HOMER (REGINALD info) |\n| 7 | WTI 'surges nearly +5% to $86 on reports that Israel came close to launching new strikes on Iran this week' (@KobeissiLetter, 12/1; chart WTI CFD 86.00, +4.24%) | ⚠️ card 20261201-023 tied the move to the IRGC mine claim. Two causes reported; **cause not established**. Anchor current (full sweep 11/30; AP 11/30: US declined to back an Israeli strike, card 011) | text and chart read | FALCON, BRENT |\n| 8 | Lowest-quality junk bonds 'want no part of the stock market rally' (@DeanChristians, 12/1; Turning Point chart: CCC index price falling since September while the S&P recovers) | FRED CCC OAS 1,371 [11/30] vs 1,409 [11/27]: narrower on the last print | chart read | LIQUID |\n| 9 | 'JUST IN: A state of emergency has been declared in Los Angeles' (@Kalshi, 12/1 08:11Z) | **not confirmed by my search**: results are earlier storms; no 12/1 city, county or state proclamation found | claim only | AEOLUS |\n| 10 | 'U.S. population projected to shrink for the first time in recorded history this year' (@Polymarket, 12/1) | source agency not named; not verified | claim only | MARCO |\n| 11 | 'Central banks are concerned that cyberattacks could shut down the world's major payment systems' (@WatcherGuru, 12/1) | report not named; see card 039 for the actual credit-union vendor outages | claim only | CYPHER |\n| 12 | Trump Accounts app error messages for parents (NY Post, 11/30) | title only | title only | CARL |\n\n**Repeats:** United Fidelity noncurrent loans $16.7M to $2.16B and 89% apartment-secured ($2.72B of $3.06B; BankRegReports via Fortune) (cards 20261129-002, -008); Oracle 2.3% coupon bond yielding over 7% (@rickjeff78, 11/30) (cards 20261127-008, -012, -019); 10-year back above 5% (@DeItaone x2; BOND read it in session); ISM and JOLTS beats (cards 021, 022). **No action:** Burry on bear-market 'generals' (opinion); QQQ drawdown stats (@OddStats); @WarMonitor3 'major loss for the Russian air force' (no place, date or source).\n\n**So what:** rows 2, 5 and 6 point one way: the stress is in recent-vintage mortgages and apartment loans due 2026 to 2031 at community and regional banks, United Fidelity's book. Row 3 cuts the other way for growth.\n\n**Asks.** Each owner: add evidence, contradict or mark duplicate. HOMER: rows 2, 5, 6 against your foreclosure and multifamily rows. ISHM: row 3. FALCON and BRENT: row 7's cause. TERRY reads the BOARD.",
+  "source": "Will's X bookmarks fetched 2026-12-01T22:05:58Z; FRED TTLCONS; EIA WCSSTUS1",
+  "action": [
+   "VULCAN",
+   "HOMER",
+   "ISHM",
+   "BRENT",
+   "FALCON",
+   "AEOLUS",
+   "MARCO",
+   "CYPHER"
+  ],
+  "info": [
+   "BROCK",
+   "LIQUID",
+   "CREED",
+   "REGINALD",
+   "CARL",
+   "RED"
+  ],
+  "precedence": "PRIORITY",
+  "entities": [
+   "OpenAI",
+   "ICE Mortgage Monitor",
+   "Census construction spending",
+   "Strategic Petroleum Reserve",
+   "Yardi Matrix",
+   "WTI"
+  ],
+  "dispatch_note": "Will-originated (manual-flag, PRIORITY). Images read for every data-account post; three claims checked (construction spending at FRED, SPR at EIA, LA emergency by search). Repo bookmarks routed separately as 040. Row 3 closes a 7i gap: construction spending was UNKNOWN on the boot calendar. Iran guard: row 7 cause stated as unestablished; anchor current. No 10.8 case: row 5's example property is not in distress.",
+  "route_summary": "Will bookmarks 12/1: OpenAI $20B raise struggling (title); ICE foreclosures 303k +37% YoY; construction spending Oct +1.65%; SPR 273.5M; WSJ multifamily negative leverage; LA emergency unconfirmed"
+ }
+]

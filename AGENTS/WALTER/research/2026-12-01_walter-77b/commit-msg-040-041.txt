@@ -1,0 +1,11 @@
+WALTER: cards 20261201-040 (repo facility day totals) and -041 (Will's bookmarks, 23)
+
+040 PRIORITY LIQUID: NY Fed day totals 11/27 23.15B, 11/30 41.67B, 12/1
+34.01B; viral 'Day 3 up' compares morning operations only; month-end
+80% mortgage-backed. 041 PRIORITY: OpenAI 20B raise (title), ICE
+foreclosures 303k, construction spending Oct +1.65% (FRED; 7i gap
+closed), SPR 273.5M (EIA), WSJ multifamily, LA emergency unconfirmed.
+Step 7h run after Will's re-authorization 17:05 ET: 23 bookmarks
+reviewed and marked (bookmark-review.json).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
