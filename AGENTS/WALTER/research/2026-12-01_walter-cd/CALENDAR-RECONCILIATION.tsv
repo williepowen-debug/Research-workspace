@@ -1,0 +1,12 @@
+release	period	scheduled_utc	source	board	owner_record	outcome	note
+SOFR (NY Fed)	2026-11-30	2026-12-01T13:00Z	NY Fed API read 14:30:56Z	SIG-W-20261201-016	none at read	CARDED	4.03, +13 bp over IORB
+Fed Standing Repo Facility 08:15 ET operation	2026-12-01	2026-12-01T13:15Z	NY Fed API read 14:32:19Z	SIG-W-20261201-016	none	CARDED	$34.009B
+HCOB/S&P manufacturing PMI finals (DE, EA, FR, IT, ES, UK)	Nov 2026	2026-12-01T08:15Z to 09:30Z	helper (TradingEconomics, P)	SIG-W-20261201-019	HANS-T-02 held (HANS-F-005 OPEN)	CARDED	secondary reads; S&P primary 403
+S&P Global US manufacturing PMI final	Nov 2026	2026-12-01T14:45Z	TradingEconomics read 14:46:04Z	SIG-W-20261201-019	ISHM R1 due	CARDED	53.8 (flash 54.5)
+Japan manufacturing PMI final	Nov 2026	2026-12-01T00:30Z	helper (RTTNews, P)	SIG-W-20261201-002 (prior session) and 019 table	none	CARDED	53.6
+BOJ Ueda Nagoya press-conference transcript (Japanese)	2026-11-30	posted 2026-12-01	boj.or.jp kk261201a.pdf (helper, P)	SIG-W-20261130-019	SAM STATUS 11/30 records the walk-back	OWNER-COMPLETED	no new routing duty
+Australia manufacturing PMI final, Q3 current account, October approvals	Nov 2026 / Q3	2026-11-30T22:00Z to 2026-12-01T00:30Z	helper (P/S)	none	none	NOTE	no registered owner row; not carded
+Adobe Cyber Monday actual	2026-11-30	about 2026-12-02	helper: not published; $8.7B through 5 PM ET (Investing.com, P)	none	CARL	NOT YET PUBLISHED	recheck 12/2
+Exeter (EART) October 10-D	Oct 2026	expected about 2026-12-01T19:45Z to 21:00Z (pattern, inferred)	EDGAR (helper, P): ABS-EE filed this morning, 10-D not yet	none	CARL	NOT YET PUBLISHED	recheck after 15:00 ET
+ICE First Look	Oct 2026	unknown	ICE IR feed (helper, P): latest is September	none	HOMER	NOT YET PUBLISHED	
+Trepp November CMBS delinquency	Nov 2026	about 12/01 to 12/03	TreppTalk feed (helper, P) at 09:35 ET: not published	none	CREED, REGINALD, HOMER	NOT YET PUBLISHED	recheck midday

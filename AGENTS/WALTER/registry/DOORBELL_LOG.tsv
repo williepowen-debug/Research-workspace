@@ -892,3 +892,8 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-01	ISHM	SIG-W-20261201-019	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 14:33Z; PROME wakes ISHM after 10:00 ET (task 12/1)
 2026-12-01	HANS	SIG-W-20261201-019	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents; not on PROME wake list today; no new HANS fire
 2026-12-01	FALCON	SIG-W-20261201-020	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 14:47Z; PRIORITY claim-only card; PROME told by SendMessage
+2026-12-01	LABOR	SIG-W-20261201-021	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents; PROME wakes LABOR after 10:00 ET (task 12/1)
+2026-12-01	CARL	SIG-W-20261201-021	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents; CARL is pull-complete INFO, ACTION by handoff
+2026-12-01	ISHM	SIG-W-20261201-022	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents; PROME wakes ISHM after 10:00 ET
+2026-12-01	CARL	SIG-W-20261201-022	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents
+2026-12-01	LABOR	SIG-W-20261201-022	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents; PROME wakes LABOR after 10:00 ET

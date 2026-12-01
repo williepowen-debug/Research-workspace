@@ -1,0 +1,6 @@
+WALTER: cards 20261201-021 (JOLTS October) and -022 (ISM November), calendar record (walter-77)
+
+021 IMMEDIATE LABOR, CARL: openings 7.739M, quits 3.300M, Sept layoffs revised 1,657K
+(LAB-21 line 1,646K). 022 IMMEDIATE ISHM, CARL, LABOR: ISM 55.4, prices 70.2 from 75.2.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

@@ -1,0 +1,28 @@
+[
+ {
+  "id": "SIG-W-20261201-021",
+  "slug": "JOLTS-October-openings-7.739M-from-7.525M-hires-5.365M-quits-3.300M-from-3.434M-layoffs-1.567M-September-layoffs-revised-to-1.657M-from-1.641M-LAB-21-line-1.646M",
+  "safety_net": "clear",
+  "event_window": "open",
+  "route_origin": "PROME prome-9a task 12/1 (JOLTS 10:00 ET); DOCKET L944 PREDICTION RESOLUTION LAB-21 (WQ-596)",
+  "origin": [
+    "BLS public data API (api.bls.gov/publicAPI/v1), series JTS000000000000000JOL, HIL, QUL, LDL, TSL (seasonally adjusted levels, thousands), read by WALTER 2026-12-01T15:00:18Z to 15:01:20Z (P, issuer); October values footnoted 'preliminary'",
+    "FRED JTSLDL read 15:00:53Z still showing the first-published September layoffs 1,641 (pre-release vintage)",
+    "DOCKET L944: LAB-21, September layoffs revise up at the October release, TRUE at 1,646K or more, 68%"
+  ],
+  "signal_type": "catalyst",
+  "title": "JOLTS October (BLS, read at the BLS API 15:00Z): openings 7.739M (September revised 7.525M), hires 5.365M (5.469M), quits 3.300M (3.434M), layoffs 1.567M (1.657M), total separations 5.202M (5.400M). September layoffs revised UP to 1,657K from the first-published 1,641K, above LAB-21's 1,646K line (LABOR grades). Openings up, hires and quits down",
+  "body": "# JOLTS October 2026: openings up 214K, quits and hires down; September layoffs revised up to 1,657K\n\n| Series (SA, thousands; BLS API) | October (preliminary) | September (revised) | August | Change on the month |\n|---|---|---|---|---|\n| Job openings | **7,739** | 7,525 | 7,190 | +214 |\n| Hires | 5,365 | 5,469 | 5,271 | -104 |\n| Quits | **3,300** | 3,434 | 3,044 | -134 |\n| Layoffs and discharges | 1,567 | **1,657** | (not read) | -90 |\n| Total separations | 5,202 | 5,400 | 5,175 | -198 |\n\n| Revision check | Value | Basis |\n|---|---|---|\n| September layoffs, first published (Nov release) | 1,641 | FRED JTSLDL vintage read 15:00:53Z, before FRED took today's data |\n| September layoffs, revised (today) | **1,657** (+16) | BLS API, no footnote (final for September) |\n| LAB-21 line | TRUE at 1,646 or more | DOCKET L944 (registered 68%) |\n\n- **So what:** demand for workers rose in October (openings highest of the three months shown) while workers moved less (quits down 134K) and firms hired less. Layoffs fell from September. Mixed: more vacancies, less churn. Rates (openings rate, quits rate) not read.\n- **LAB-21:** on WALTER's reading the revised September layoffs (1,657K) clear the 1,646K line. LABOR grades at the source; WALTER does not score it.\n- **Payrolls Fri 12/4 08:30 ET; the labor filter window is LOOSE until then.**\n\n**Asks.** LABOR: grade LAB-21 and read October against your score. CARL: consumer-side read. HENRY info; RED, PROME by BOARD.",
+  "source": "api.bls.gov public API v1 read 2026-12-01T15:00:18Z to 15:01:20Z; FRED JTSLDL read 15:00:53Z",
+  "action": ["LABOR", "CARL"],
+  "info": ["HENRY", "RED", "PROME"],
+  "precedence": "IMMEDIATE",
+  "confidence": 0.95,
+  "confidence_language": "levels read at the issuer's own API; October preliminary; rates and industry detail not read",
+  "cluster": "CONSUMER_STAGFLATION",
+  "domain": "LABOR",
+  "entities": ["BLS", "JOLTS", "LAB-21"],
+  "dispatch_note": "LABOR release day: IMMEDIATE default (figures read at the issuer, BLS API). ACTION LABOR (LAB-21 resolution, owner grades) and CARL (LABOR table row action). PROME info: LAB-21 is a PROME-registered resolution row.",
+  "route_summary": "JOLTS Oct: openings 7.739M (+214K), hires 5.365M, quits 3.300M (-134K), layoffs 1.567M; Sept layoffs revised 1,657K vs LAB-21 line 1,646K; IMMEDIATE LABOR, CARL"
+ }
+]
