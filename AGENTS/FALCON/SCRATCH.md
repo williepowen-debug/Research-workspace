@@ -4,10 +4,14 @@
 B 1 / C 14 / D 85 HELD; convergence 43/50; census 7. FAL-08..12 OPEN to 12/31; FAL-09 **2 of 5** (11/17 Qeshm; 11/29 CENTCOM strike on an IRGC mine-laying USV, borderline stated, KB-590). FAL-13 CONFIRMED 11/25 (void window closes 12/02). GATE-FALCON-001 LIVE, leg 2 NOT MET, review_by **12/02**. Thesis-kill 0/7; **kill #4 wording ENCODED** (DOCKET L1322), BZG27 $91.99 (23:04 ET 11/30, vendor evening bar), count 0. Brent: BRENT's. Claude Code, Opus 5.5, laptop.
 
 ## CHANGES SINCE LAST SESSION (11/29 22:45 ET → 11/30 23:20 ET)
-- Four hull hits 11/27-29: LEADER (11/27, Khasab), DORRA (Saudi-flag Bahri VLCC, 11/28, Limah), a tug (11/28, Dibba), unnamed (11/29). CONFIRMED hits via UKMTO relays; names relayed; census 7 (KB-586).
+- Four hull hits 11/27-29: LEADER (11/27, Khasab), DORRA (Saudi-flag Bahri VLCC, 11/28, Limah), a tug (11/28, Dibba), unnamed (11/29) [re-graded 23:35 ET: only DORRA and the tug carry UKMTO numbers; LEADER and 11/29 NOT CORROBORATED, KB-592]. CONFIRMED hits via UKMTO relays; names relayed; census 7 (KB-586).
 - Ghawar field-wide flaring, night 3, highest pass last (BRENT FIRMS baseline 12/1; KB-589). No Aramco or SPA word.
 - CENTCOM struck an IRGC mine-laying USV 11/29; Israel asked US backing, declined; Trump: strikes resume in the new year without a deal (KB-590).
 - IMO as at 30 Nov: 146 / 26 fatalities / 3 Sunk, newest row 23 Nov (KB-587).
+
+## LATE ADD 23:35 ET 11/30 (boot-only session, PROME-free, Will's launch)
+- OSPREY packet (Palaemon 23-29 Nov) graded at the page (own fetch): UKMTO-numbered hits 11/27-29 = TWO (DORRA 226-26, tug 227-26, both 11/28). LEADER 11/27 and the 11/29 Liberia tanker NOT CORROBORATED (KB-592; VESSELS notes). KUN PENG 11/25 (223-26) rowed VI-0121 (owed since KB-576). Census 7, marks unchanged. Packets: PROME, WALTER (cards 011/014). OSPREY's packet is UNTRACKED in my inbox: OSPREY commits it (carve-out 1); git mv to processed after.
+- PortWatch transit: upstream outage diagnosed (see NEXT 1). Bypass HOLDING 125,817 vs floor 36,477 (print 11/20).
 
 ## WHAT I DID THIS SESSION
 - Inbox 13 of 13 drained (6 WALTER, 7 top-level); board_log rows; all git mv'd to processed.
@@ -17,7 +21,7 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; census 7. FAL-08..12 OPEN to 12/31; F
 - Packets: TERRY (tradeability), RED (answer), DAEDALUS (+BRENT copy), BRENT (DORRA loading ask), PROME memo.
 
 ## NEXT SESSION (dated, future-verifiable)
-1. **Wed 12/02:** weekly scenario review and GATE-FALCON-001 (TankerMap read); FAL-13 void window closes, tell PROME L1267 is moot; CASUALTY-01 recompute; STRIKES sweep from 11/26 and ANALYSIS regeneration; combo themes; DAEDALUS items 6, 7, 8, 10–13; grade the 11/27, 11/29 and 12/1 forward views; retry `hormuz_transit_watch.py` (failed 12/1, ArcGIS 400 Invalid URL).
+1. **Wed 12/02:** weekly scenario review and GATE-FALCON-001 (TankerMap read); FAL-13 void window closes, tell PROME L1267 is moot; CASUALTY-01 recompute; STRIKES sweep from 11/26 and ANALYSIS regeneration; combo themes; DAEDALUS items 6, 7, 8, 10–13; grade the 11/27, 11/29 and 12/1 forward views; retry `hormuz_transit_watch.py` (failed 12/1, ArcGIS 400 Invalid URL). ⚠️ Diagnosed about 23:30 ET 11/30: UPSTREAM outage, not our query: Daily_Chokepoints_Data table metadata answers (lastEditDate about 11/24) but every query, even a bare count, returns 400 Invalid URL at both /ArcGIS/ and /arcgis/ paths; Daily_Ports_Data on the same host works; hub CSV export disabled for item 3da2b9ca. Retry only; do not re-engineer the script.
 2. **Ghawar nights 4-7 (12/01-12/05):** BRENT re-pulls; night 7 elevated = the 2019 class. Any Aramco, SPA or MoE statement with a volume or force majeure = FAL-08 same session.
 3. **12/02 PROME** verifies the kill #4 encode at the file; a DAEDALUS objection to BRENT's sentence would hold it.
 4. **12/07:** Will's refused-source list (D:L1237) for the Baghdad watch.
@@ -25,7 +29,7 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; census 7. FAL-08..12 OPEN to 12/31; F
 
 ## OPEN THREADS / WATCHES
 - 🔴 Ghawar upset, cause and crude effect UNKNOWN (night 3).
-- 🔴 Outbound hull hits on the Omani side; DORRA laden NOT ESTABLISHED (BRENT asked).
+- 🔴 Outbound hull hits on the Omani side; DORRA laden NOT ESTABLISHED (BRENT asked). LEADER: watch for a UKMTO 228-26+ time-late warning or an IMO row; the 11/29 hull: drop if nothing by 12/02.
 - 🟠 IRGC 11/27 mine claim vs LEADER: POSSIBLE match, NOT ESTABLISHED.
 - 🟡 WARRISK all expired (WQ-298). TIMELINE stops at Day 244. PortWatch transit pull failing.
 
