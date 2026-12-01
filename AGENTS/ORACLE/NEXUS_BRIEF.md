@@ -1,7 +1,7 @@
 # ORACLE — NEXUS Brief
 
-**As of:** **2026-12-01T19:15Z live pull** (desktop `DESKTOP-BC6EF81`, Kalshi SIGNED) on top of the **2026-12-01T15:15Z routine read** (graded this session). Folded 2026-12-01 14:2x ET at closeout of live session 2be30797 | **STATUS commit:** a46a93d4c4 (STATUS was last changed there; this brief folds after it)
-**Status:** 🔴. Iran pause markets recovered (by 11/30 90.5 after Monday's 58.0; VX-ORC-07 Critical held; no YES resolution before about 15:29 ET Fri 12/4). December FOMC unmoved (+25 about 95, deep). BoJ December 97 on thin flow. The $110 oil supply leg ended 11/30 with no successor (VX-ORC-04 UNKNOWN).
+**As of:** **2026-12-01T19:15Z live pull** (desktop `DESKTOP-BC6EF81`, Kalshi SIGNED) on top of the **2026-12-01T15:15Z routine read** (graded this session). Re-folded 2026-12-01 18:41 ET (live session 2be30797, after PROME's VX-ORC-04 ruling) | **STATUS commit:** 4bf1666320 (STATUS was last changed there; this brief folds after it)
+**Status:** 🔴. Iran pause markets recovered (by 11/30 90.5 after Monday's 58.0; VX-ORC-07 Critical held; no YES resolution before about 15:29 ET Fri 12/4). December FOMC unmoved (+25 about 95, deep). BoJ December 97 on thin flow. The $110 oil supply leg ended 11/30 with no successor (VX-ORC-04 LAPSED, option A, PROME class C3 12/01; Will may undo).
 **Domain:** Prediction-market monitoring (Polymarket + Kalshi): crowd-implied probabilities and crowd-vs-thesis divergence. **Owner of the December FOMC priced path (WQ-671 A, 11/11).** Inbound routed by WALTER.
 **Constraint honored:** no trade implied, no P&L, no position language. No level moved.
 
@@ -9,7 +9,7 @@
 >
 > **★ IRAN:** pause by 11/30 CLOB 58.0 (11/30 17:30Z) → **91.5** (12/01 10:30Z), 90.5 at 19:15Z (liq $15.8K, about $32.8K traded in 24h); by 12/31 **94.5** (liq $62.4K). Rule (KB-ORC-179): only strikes on Iran's LAND or INTERNAL WATERS count (territorial sea and airspace excluded), so the 11/29 Strait incidents are UNKNOWN pending a position; a 3-day reporting buffer puts the earliest YES at about 15:29 ET Fri 12/4. Cause of Monday's drop still not established. Blockade end by 3/31/27 **39.5** (52.5 on 11/26; combo:diplomacy-drift, KB-ORC-182). → FALCON, HAWK, BRENT.
 >
-> **★ OIL:** WTI $110 November resolved NO (12/01 00:02Z); no December ladder listed. VX-ORC-04 UNKNOWN; disruption-supply spread ended at +97.85 (11/30 22:46Z). Substitute leg is Will's call via PROME (ORACLE rec: lapse). Kalshi WTI settle above $115 by 12/31 5.1 (OI 969.1K), context. KB-ORC-180.
+> **★ OIL:** WTI $110 November resolved NO (12/01 00:02Z); no December ladder listed. VX-ORC-04 LAPSED (option A, PROME class C3 12/01; no substitute leg; Will may undo by naming it); disruption-supply spread ended at +97.85 (11/30 22:46Z) and the tool now writes no rows. Re-check for a monthly $110 listing by 12/8. Kalshi WTI settle above $115 by 12/31 5.1 (OI 969.1K), context. KB-ORC-180.
 >
 > **★ OTHER:** BoJ December +25 PM **97.0** / Kalshi **97** (+16.6 in 43h, about $1.1K traded; thin, KB-ORC-181; deep read is SAM's OIS). Shutdown by 12/12 not re-read in depth today (11/30: PM 25.5, Kalshi 26; KB-ORC-175). AI bubble burst 11.2. Kalshi November CPI >3.6 68 / >3.7 20; November U3 >4.1 37 / >4.2 8. Bank-failure relist 20.5 (⚠️ $1.2K).
 
