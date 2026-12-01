@@ -1,4 +1,6 @@
-# BRENT SCRATCH — December 1 evening (Will-opened window after PROME's 13:42 ET restart checkpoint; Claude Code, Opus 5.5; boot 14:18 EST, last write 18:1x EST; desktop; times from `date`)
+# BRENT SCRATCH — December 1 evening (Will-opened window after PROME's 13:42 ET restart checkpoint; Claude Code, Opus 5.5; boot 14:18 EST, CLOSEOUT 18:53 EST on Will's word; desktop; times from `date`)
+
+> **Closeout note:** item 1 (Ghawar night 4) was NOT done in this session (it closed at 18:53 ET, before the night passes post about 21:30 ET). Owner: the next BRENT session, or a PROME wake; PROME told at closeout. Deadline in the item stands (07:00 ET 12/02 at the latest).
 
 ## CHANGES SINCE LAST SESSION (12/01 12:16 checkpoint)
 - PROME stopped the in-session BRENT agent at its 13:42 ET restart checkpoint; Will opened this window. Same work, new context.
