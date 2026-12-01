@@ -45,6 +45,8 @@ Heat tracked the outage's timing, not its size or place. n = 1 stated loss; equa
 
 **Also this session:** DAEDALUS kill-#4 roll-guard ASK answered **PARTIAL** (three outcomes accepted as BRENT's rule; first sentence changed so the switch is the last trading session BEFORE the vendor `expireDate`): `AGENTS/FALCON/inbox/2026-11-30_from-BRENT_kill4-roll-guard-answer-PARTIAL.md`, copy in DAEDALUS's inbox. TERRY: `AGENTS/TERRY/inbox/2026-12-01_from-BRENT_ghawar-heat-baseline-no-card.md` (no card). WQ-781 A not encoded (left for 12/04, as briefed).
 
+**Memory (carve-out ③):** extended COLD-tier `memory/auto/reference_nasa_firms_public_csv_needs_no_key.md` (keyless yearly files; the fleet key already exists; the crude-flowing lean corrected). Promotion flag to PROME per the Batch A rule, n=2; BRENT does not ask for promotion (predictable trigger).
+
 ## COMPLETION — BRENT — 2026-12-01
 STATUS: ✅ DONE
 CHANGED: AGENTS/BRENT/research/2026-12-01_ghawar-firms-baseline/{NOTE.md,fetch_firms.py,analyze.py,report.py,manifest.tsv,report.txt,passes.tsv.gz}, AGENTS/BRENT/{STATUS.md,SCRATCH.md,NEXUS_BRIEF.md,thesis/THESIS.md,thesis/CHANGELOG.md,demand_destruction/TRACKER.md,docket/CATALYSTS.tsv,board_log.tsv}, inbox moves (8), packets to FALCON, DAEDALUS, TERRY, this memo
