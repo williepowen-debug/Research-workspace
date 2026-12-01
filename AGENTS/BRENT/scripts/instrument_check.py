@@ -635,7 +635,7 @@ def probe_gie(spec):
         last = datetime.fromisoformat(str(rows[0].get("gasDayStart"))[:10])
         full = rows[0].get("full")
         return True, last, (f"newest gas day {last.date()}, full={full}% "
-                            f"(queried live, total={body.get('total')}; keyless via browser UA)")
+                            f"(queried live, total={body.get('total')}; honest client name + fleet AGSI key)")
     except Exception as e:
         return False, None, f"unreachable: {type(e).__name__}: {e}"
 
