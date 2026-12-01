@@ -1,6 +1,6 @@
 # FALCON STATUS
 
-**Updated:** 2026-12-01 about 00:30 ET (FALCON catch-up, PROME launch on Will's word 11/30 23:08 ET): inbox 13 of 13 drained; four hull hits 11/27-29 graded (LEADER, DORRA Saudi-flag VLCC, a tug, one unnamed), census 7 unchanged; Ghawar flaring night 3 taken from BRENT's baseline (upset CONFIRMED by satellite, cause and crude effect UNKNOWN); **kill #4 wording ENCODED** (DOCKET L1322); FAL-09 count 2 of 5 (CENTCOM USV strike 11/29); **no mark, score or letter moves.** Prior header, the 11/29 night section and its bottom line rotated verbatim to [archive](domain/sources/STATUS_archive_2026-12-01_1129night-section-header-bl.md).
+**Updated:** 2026-11-30 23:20 ET, UTC date 12/01 (`date`; FALCON catch-up, PROME launch on Will's word 11/30 23:08 ET): inbox 13 of 13 drained; four hull hits 11/27-29 graded (LEADER, DORRA Saudi-flag VLCC, a tug, one unnamed), census 7 unchanged; Ghawar flaring night 3 taken from BRENT's baseline (upset CONFIRMED by satellite, cause and crude effect UNKNOWN); **kill #4 wording ENCODED** (DOCKET L1322); FAL-09 count 2 of 5 (CENTCOM USV strike 11/29); **no mark, score or letter moves.** Prior header, the 11/29 night section and its bottom line rotated verbatim to [archive](domain/sources/STATUS_archive_2026-12-01_1129night-section-header-bl.md).
 
 ## Current marks and authority
 
@@ -22,7 +22,7 @@
 
 ## December 1: hull hits 11/27-29, Ghawar night 3, kill #4 encoded (current)
 
-Window 11/29 night to about 04:30Z 12/1. WALTER cards 20261130-015, -023, -031, 20261201-008, -011, -014; BRENT Ghawar baseline 12/1; DAEDALUS, BRENT, RED, ORACLE, PROME packets. Own reads: IMO table as at 30 Nov, NAVAREA IX to 475/26, BZG27 live pull. ukmto.org refuses this machine (403): not retried; UKMTO text read only through Reuters and trade-press relays.
+Window 11/29 night to about 04:20Z 12/1 (23:20 ET 11/30). WALTER cards 20261130-015, -023, -031, 20261201-008, -011, -014; BRENT Ghawar baseline 12/1; DAEDALUS, BRENT, RED, ORACLE, PROME packets. Own reads: IMO table as at 30 Nov, NAVAREA IX to 475/26, BZG27 live pull. ukmto.org refuses this machine (403): not retried; UKMTO text read only through Reuters and trade-press relays.
 
 | Object | Reading |
 |---|---|

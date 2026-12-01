@@ -1,9 +1,9 @@
-# FALCON SCRATCH — December 1, 2026 early (catch-up, PROME launch on Will's word 11/30 23:08 ET, laptop), cutoff about 04:30Z 12/1
+# FALCON SCRATCH — November 30, 2026 late ET / December 1 UTC (catch-up, PROME launch on Will's word 11/30 23:08 ET, laptop), cutoff about 04:20Z 12/1 (23:20 ET 11/30)
 
 ## CURRENT MARKS
 B 1 / C 14 / D 85 HELD; convergence 43/50; census 7. FAL-08..12 OPEN to 12/31; FAL-09 **2 of 5** (11/17 Qeshm; 11/29 CENTCOM strike on an IRGC mine-laying USV, borderline stated, KB-590). FAL-13 CONFIRMED 11/25 (void window closes 12/02). GATE-FALCON-001 LIVE, leg 2 NOT MET, review_by **12/02**. Thesis-kill 0/7; **kill #4 wording ENCODED** (DOCKET L1322), BZG27 $91.99 (23:04 ET 11/30, vendor evening bar), count 0. Brent: BRENT's. Claude Code, Opus 5.5, laptop.
 
-## CHANGES SINCE LAST SESSION (11/29 22:45 ET → 12/1 about 00:30 ET)
+## CHANGES SINCE LAST SESSION (11/29 22:45 ET → 11/30 23:20 ET)
 - Four hull hits 11/27-29: LEADER (11/27, Khasab), DORRA (Saudi-flag Bahri VLCC, 11/28, Limah), a tug (11/28, Dibba), unnamed (11/29). CONFIRMED hits via UKMTO relays; names relayed; census 7 (KB-586).
 - Ghawar field-wide flaring, night 3, highest pass last (BRENT FIRMS baseline 12/1; KB-589). No Aramco or SPA word.
 - CENTCOM struck an IRGC mine-laying USV 11/29; Israel asked US backing, declined; Trump: strikes resume in the new year without a deal (KB-590).
