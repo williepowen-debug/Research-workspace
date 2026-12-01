@@ -53,10 +53,10 @@ Unchanged. Verbatim at research/2026-11-11_light-closeout/LC-ROTATED.md § OPEN 
 ## CLOSEOUT RECEIPT
 
 Tier 2 FULL closeout, walter-77 boot 2, desktop, 2026-12-01. Publication is not consumption.
-- Publication: the thirteen session commits under CHANGED, on origin before closeout; the closeout commit is verified by safe-push.
-- Delivery: signal date 20261201, figures to be set from reconcile_delivery_log --apply after the closeout push. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD.
+- Publication: the thirteen session commits under CHANGED, on origin before closeout; the closeout commit 7fd68f38a0 is on origin ('Pushed. CONFIRMED: HEAD eab5d59396 is on origin/master (fresh fetch)', a concurrent push carried it); this receipt-and-reconcile commit is verified by safe-push.
+- Delivery: signal date 20261201, 209 of 209 rows delivered after reconcile_delivery_log --apply (22 rows flipped after 7fd68f38a0). Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD.
 - Full tier: REGISTRY step 13, NETWORK AWARENESS, MEMORY, retirement review (no item newly past the 60-day cutoff of 2026-10-02 since the 04:38Z review the same day), FILTER POSTURE (unchanged) done.
-- Selected checks: closeout_run full at research/2026-12-01_walter-77b/closeout-full/.
+- Selected checks: closeout_run full at research/2026-12-01_walter-77b/closeout-full/ (REVIEW; procedure UNVERIFIED). Resolved: receipt (pending delivery rows, now reconciled; closeout_check re-run after publication); doctor registry_lag LOW (eight desks refreshed before commit), MED 7 delivered-unconsumed (CATO, BARON, YEYOU mis-routes, with PROME, unchanged); ledger nudge kill_log behind because this session made no kills; archives PASS (one staged move, the consumed packet); orphans ADVISORY (the three create-only handoffs, committed in 7fd68f38a0).
 - Root session-end steps: 1b orphan; 1c consumer (no own published figure superseded this session); 1d memory index (no auto-memory written); 1e claim check at commit.
 
 <!-- CLOSEOUT_RECEIPT_JSON
@@ -70,13 +70,14 @@ Tier 2 FULL closeout, walter-77 boot 2, desktop, 2026-12-01. Publication is not 
   {"commit": "04dc2cfa64", "state": "published", "note": "20261201-038"},
   {"commit": "c14da51e6b", "state": "published", "note": "20261201-039 IMMEDIATE"},
   {"commit": "a302cb8a6d", "state": "published", "note": "20261201-040, -041"},
-  {"commit": "1a8230e8ea", "state": "published", "note": "20261201-042, anchor addendum"}
+  {"commit": "1a8230e8ea", "state": "published", "note": "20261201-042, anchor addendum"},
+  {"commit": "7fd68f38a0", "state": "published", "note": "Tier 2 closeout, 20261201-043, -044"}
  ],
  "delivery": {
   "signal_date": "20261201",
-  "total": 0,
-  "delivered": 0,
-  "note": "set after the closeout push and reconcile_delivery_log --apply"
+  "total": 209,
+  "delivered": 209,
+  "note": "reconcile_delivery_log --apply after 7fd68f38a0: 209 of 209. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD"
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",

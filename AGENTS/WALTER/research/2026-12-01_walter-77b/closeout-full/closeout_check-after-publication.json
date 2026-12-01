@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "findings": [],
+  "as_of": "2026-12-01T23:44:33Z",
+  "origin_ref": "eab5d5939685ca11f93a1dc49ec3fbbeac9ba182",
+  "delivery_scope": "20261201",
+  "delivered": 209,
+  "total": 209,
+  "next_review": "2026-12-02",
+  "limits": "Local origin ref only; fetch separately. Owner semantics and unstructured prose require human review."
+}
