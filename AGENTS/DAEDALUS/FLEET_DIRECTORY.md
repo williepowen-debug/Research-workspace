@@ -13,7 +13,7 @@ WF source: `/home/willi/Research-Intake/scripts/newsweep_config.py` · SHA256 `1
 
 | Agent | Class | Lvl | Cf | Scored | What it does | Missing / next | WF |
 |---|---|---|---|---|---|---|---|
-| PROME | Meta | L4 | M | 2026-11-18 | Coordinator / chief of staff | L5 requires a DAEDALUS zero-own-rule adjudication over a window that st… | — |
+| PROME | Meta | L4 | M | 2026-11-30 | Coordinator / chief of staff | L5 requires a spine sweep with zero own-rule-unexecuted findings plus c… | — |
 | WALTER | Utility | L4 | H | 2026-11-18 | Signal & news routing | L5 requires a DAEDALUS confirm-read of the current charter (post Novemb… | — |
 | NEXUS | Utility | L5 | M | 2026-11-18 | Cross-agent synthesis | Conf H needs a DAEDALUS confirm-read of the schema-authority line and o… | — |
 | RED | Utility | L5 | M | 2026-11-18 | Adversarial red-team | Conf H needs a DAEDALUS full read of the current charter, STATUS and cl… | — |

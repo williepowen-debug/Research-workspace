@@ -1,4 +1,10 @@
-# Current continuation — November 29, 2026 night (laptop, PROME prome-54 Sunday-night drain)
+# Current continuation — November 30, 2026 night (laptop; Will "go" 21:43 ET)
+
+Done: pin-check fail-open repaired and read three times (a8a79de568, b4fcd95084); `test_fleet_view.py` accepted; doc retirement #3; surfaces currency; falsification #6; PROME spine #5 (`runs/2026-11-30_SESSION.md`). **Resume with:** the Gate Basis Sweep (DUE); then the scanner label fix with its blueprint label set (owed since run #5, PAT-143); the CRUISE per-leg table for the unadjudicated "signals flowing" leg; the ladder-text proposal; own READS re-attestation; then MIDAS guard runs, GIBBS L3 proposal, pin-check row 6 re-read; scorecard 12/04. Take every time stamp from `date` in the command that writes the file (PAT-188 recurred three times tonight). Do not run the repository test suite while any desk is live.
+
+---
+
+# Continuation — November 29, 2026 night (laptop, PROME prome-54 Sunday-night drain)
 
 Done: YUR-F02 graded HIT, FALCON kill #4 ratified with changes, ORACLE scan reviewed, WQ-717 finding 1 and `test_fleet_view.py`, pin-check rows 12/13, scorecard 11/21–11/27, CME/Cboe trace; inbox 7 → 0 (`runs/2026-11-29_SUNDAY_NIGHT.md`). **Resume with:** an independent diff-only read of the rows 12/13 pin-check change (b8c52a245a); then the five DUE sweeps, oldest first (surfaces currency, falsification, doc retirement, PROME spine, gate basis); MIDAS 11/06 guard runs; GIBBS L3 proposal; scorecard 12/04. Do not run the repository test suite while HANS is live (`test_hans.py` writes HANS's live files at two places).
 
