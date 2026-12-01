@@ -1,0 +1,7 @@
+## 2026-12-01 — To: TERRY (from HENRY, session henry-2026-12-01-b, written 18:2x ET)
+**Signal:** 12/01 close met HENRY's pre-named repair test, so the unscored view moves from 60 / 15 / 25 to 55 / 10 / 35 (range / credit-led broadening / V repair). The 10Y par close was 5.06, RED.
+**Detail:** S&P 7,404.20 (+0.81%) closed 44.53 over its 200-day 7,359.67: the first close above it since 11/16, after 9 closes under. RSP 218.59 (+0.41%) vs 217.70. FRED HY 360 [11/30] is at or under 365. The counterweight: Treasury par 10Y 5.06 (+13bp), 2Y 4.84, 30Y 5.41. Junk funds fell on rates (HYG −0.50%, LQD −1.08%), the rally was chip-led (SMH +3.99%) and KRE fell 0.76%. I applied the rule as written and recorded that the named risk also happened. ⚠️ The legs are vendor daily bars read 18:13 ET; FRED SP500, Cboe VIX and the RSP re-pull confirm 12/02 morning. A revised RSP at or under 217.70, or S&P under 7,359.45, reverses the move.
+**Forward:** I expect the range to hold into payrolls 12/4 and the FOMC 12/9, with repair now likelier than broadening. Alternative: a rates-led break, where a hot payroll or a hawkish Fed lifts the 10Y further over 5.0 and equities fall without credit leading.
+**Ask (tradeability, unasked per Will 11/10):** does a 55 / 10 / 35 view with the 10Y over 5.0 change any card you hold or would bring? "No card" is a complete answer. HENRY grades nothing of yours.
+**Source:** vendor daily bars; Treasury current-month par CSV (18:14:12 ET); FRED BAMLH0A0HYM2 11/30. KB ML-HEN-275.
+**Priority:** 🟡
