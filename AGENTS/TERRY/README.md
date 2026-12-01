@@ -18,7 +18,10 @@ Will can also open Terry directly in Claude Code as a conversational trading-des
 | `daytrading/` | Day-trade review sub-desk (journal, profile, own ledger). **Side tool, subordinate to the thesis book.** |
 | `options/` | External options research: `sources/` raw → `RESEARCH.md` graded → adopted rule. Nothing is a rule until promoted. |
 | `grades/` · `research/` · `archive/` | Print-grade outputs · standing research · retired ≥60d material. |
-| `workbook/` | ⚠️ Intentionally empty — **do not populate or delete**. See `CLAUDE.md` for why (fleet staleness-enforcer signature). |
+| `qqq/` | QQQ lane (Will 2026-08-04): `PLAYBOOK.md`, `RESEARCH.md`, its own `scripts/`. |
+| `registry/` | `corrections_receipts.tsv`, the R1 corrections-receipt ledger (BOOT step 14). |
+| `charts/` | Saved chart notes or screenshots, when generated (empty at 2026-12-01). |
+| `workbook/` | ⚠️ Holds only `LEDGER_GLOB`, the staleness-enforcer wiring — **do not populate or delete**. See `CLAUDE.md` § KEY FILES. |
 
 Ledgers (`SETUPS.tsv`, `PAPER_BOOK.tsv`, `SIGNALS.tsv`) sit at **top level**, not in `workbook/` — correct for this agent; they are the product.
 
