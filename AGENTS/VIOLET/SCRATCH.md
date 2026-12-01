@@ -23,7 +23,7 @@
 ## NEXT SESSION
 
 1. **12/01 History close (posts this evening):** grade the faster-fade marker (VIX, COR1M under 20, HY under 370) and the regime row (a close under 20.00 = RISING_VOL → LOW_VOL, 🟠 all agents via NEXUS_BRIEF); re-score the matrix (credit and front curve stale at 33/50); NEXUS_BRIEF rewrite if the regime or figures move.
-2. **Huang Senate Banking testimony Thu 12/03 10:00 ET, CONFIRMED** (VULCAN packet 12/01; CATALYSTS re-dated); Nvidia 10-Q about 12/04: watch VIX9D/VIX over 1.05 on a close. Move VULCAN's packet to `inbox/processed/` once VULCAN has committed it (untracked at 14:2x ET).
+2. **Huang Senate Banking testimony Thu 12/03 10:00 ET, CONFIRMED** (VULCAN packet 12/01; CATALYSTS re-dated); Nvidia 10-Q about 12/04: watch VIX9D/VIX over 1.05 on a close.
 3. Weekend-stamp guard for `implied_corr.py` and `vix_options.py` (KB-VIO-395); DAEDALUS 8/17 script ACTIONs.
 4. Refresh both Artifacts (still show 2' armed on the 11/25 close): owed.
 5. 12/16 SOQ vs Z6, VIO-PRED-11 resolves, L441.
