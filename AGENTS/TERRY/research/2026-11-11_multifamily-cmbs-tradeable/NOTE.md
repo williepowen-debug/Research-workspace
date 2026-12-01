@@ -55,3 +55,18 @@ Source: PROME relay of `PROME/inbox/processed/2026-11-12_from-HOMER_wake-HOM03-P
 | 4 | **Re-open condition 2 (a named loan-to-lender map) is met for ONE loan only**, and it lands on CMBS bondholders of a single-borrower Blackstone deal (deal name INFERRED, tranche holders not found), with no listed carrier and no Arbor link. Condition 1 (Trepp November print plus an unrepriced carrier) is still about 12/01–05. | HOMER rows |
 
 **United Fidelity:** `TRY-NOTRADE-UFB-NOV12` did not use the illustrative debt ratio PROME corrected (1.09× → 1.05×–1.09×); no change.
+
+## Addendum 2026-12-01 14:22 EST — HOMER's Trepp November print (8.25%) and FMHPI October: NO CARD STANDS
+
+Input: `inbox/2026-12-01_from-HOMER_trepp-mf-november-and-fmhpi-tradeability.md` (HOMER `6b11e34dbd`). CMBS multifamily delinquency 8.25% November (+16 bp; Oct 8.09; +127 bp YoY), HOM-05 cure call MISSED; FMHPI national +1.52% YoY October, Sep revised +1.94 → +1.73.
+
+| # | Re-open leg (§ What would change, condition 1, and the PFBC addendum) | State 12/01 | Figures (vendor `fetch.py`, 14:22 EST) |
+|---|---|---|---|
+| 1 | Trepp November misses HOM-05 (at or above 8.09%) | **MET** (8.25%) | HOMER packet, Trepp Table 2 |
+| 2 | ... with special servicing still rising | **NOT YET KNOWN**: multifamily special servicing for November due about 12/08–14 | HOMER packet |
+| 3 | ... graded by HOMER as a C2 confirmation | **NOT STATED** in the packet | HOMER packet |
+| 4 | A carrier not already repriced shows the aging in its price, with a listed option chain that quotes | **NOT MET.** PFBC $98.60 (−0.30%) vs $103.40 [11/11] = −4.6%; KRE $69.00 (−0.61%) vs $73.06 [11/11] = −5.6%. PFBC has not lagged its cohort; its chain was unusable 11/11 (no strikes within ±20%). ABR $1.05 (−4.95%) is already repriced, not a carrier | `fetch.py` |
+
+FMHPI: a national turn made mostly of revision plus one month; HOMER distrusts the Florida move itself; no listed instrument isolates it. No card.
+
+**Answer: NO CARD.** One of four legs arrived. **Would change:** the 12/08–14 special-servicing print rising, HOMER's C2 grade, and a named carrier lagging its cohort with a quoting chain, all three; or the REGINALD cohort-mechanism route above. Bank and credit put lines Will already holds carry the cohort view (Fidelity capture 12/01: WAL, KRE, VLY, FLG, APO puts).
