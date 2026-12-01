@@ -24,6 +24,7 @@ Question, options, context and conditions are decision terms. Queue Notes are op
   "recommended_choice_id": "A",
   "context": "CoreWeave closed 12/01 at $51.03, up 6.40%, a green close above the card's $48.00 line, so the put-spread card you approved under WQ-745 A is eligible for one session only, Wednesday 12/02. The construction and the lean are TERRY's.",
   "conditions": [
+    "Update 12/01 16:26 ET: option B looks gone, provisionally. LIQUID finds two CoreWeave 5-year trades on 12/01 under 1,200 (1,152 at 10:05 ET; 1,196 at 15:34 ET, only 4 below the line and inside the measurement's error band). TERRY has not yet applied the card's rule to them, and tonight's full file can still change it.",
     "Option B exists only if LIQUID's reading of tonight's credit-default-swap file (about 20:15 ET) keeps the 5-year at 1,200 or more; the latest reading is 1,235 from 11/30, and the 12/01 4-year printed 1,153.",
     "The odds that the loan prices at or inside launch terms are about 0.85 by VULCAN, unscored, resting on one CNBC report from one person familiar.",
     "Prices are vendor screen marks at 16:16 ET 12/01, not your broker's: spread mid $2.33, outer $2.44.",
