@@ -1,3 +1,7 @@
+## 2026-12-01 evening — WQ-795 A encoded: R-CURVE-VETO base per event; v5.13 unchanged
+
+Old: one base, the 9/10 Petroline spread (+9.27; matched +8.11, then +5.76 on BZG27−BZJ27), said to bind the abandoned successor resolver. New (Will 2026-12-01 16:49 ET, verbatim "795 A"): each new event takes its own base = vendor daily close of the last full session before it, replaced-bar checked, recorded in REGISTRY; vendor close stated as the stand-in for settle; on a NOT MEASURABLE day the pair does not fire. 11/28 Saudi episode base +4.61 (11/25, EST). The 9/10 bases apply to the September event only. Encoded in TRADE rule 6, REGISTRY header ⑤, STATUS Codes. Nothing re-graded; no other level, operator, instrument or consequence moved.
+
 ## 2026-12-01 late afternoon — F-a measurability rule written into THESIS; v5.13 unchanged
 
 Old: F-a 'not crossed' was asserted on mixed-minute context when the far leg (April BZJ27) printed no window bar. New: a silent leg makes F-a NOT MEASURABLE for that session; 'not crossed' only on a valid window read. On the BZG27−BZJ27 pin there has been no valid read since 11/30 (last valid +6.5515 on BZF27−BZH27, 11/25). PROME confirmed 12/01 that this needs no ruling; the M1−M2 re-specification remains an optional draft for Will. Minor refinement, no version change.
