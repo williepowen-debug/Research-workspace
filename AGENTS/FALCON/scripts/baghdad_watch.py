@@ -65,7 +65,21 @@ def fetch_items():
     return items
 
 
+SOURCE_WITHDRAWN = True  # 2026-12-01, PROME packet 2026-11-30 (WQ-735 rule)
+
+
 def main():
+    if SOURCE_WITHDRAWN:
+        # iq.usembassy.gov refused the honest client name on 2026-11-23
+        # (WQ-735 test). Root CLAUDE.md Data Hygiene, Blocked sites: a
+        # refusing site is unusable by automation and the browser-style
+        # USER_AGENT above must not be used to get past it. The source waits
+        # for Will's 12/07 replacement list (DOCKET L1237). Exit 2 = no read;
+        # never read as quiet. Primary Iraq/PMF read stays CTP/ISW + Shafaq.
+        print("baghdad_watch: WITHDRAWN - source refused the honest client "
+              "11/23; not fetched (no read, not quiet). Awaiting Will's 12/07 "
+              "list, D:L1237.")
+        return 2
     try:
         items = fetch_items()
     except Exception as e:
