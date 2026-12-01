@@ -1,15 +1,15 @@
-# BRENT SCRATCH — November 30 late-evening closeout (session brent-ghawar-2026-11-30-70978bf5, PROME-launched on Will's word 22:28 ET; boot 22:29 EST, last write 22:5x EST; laptop; times from `date`)
+# BRENT SCRATCH — November 30 night closeout (Will-launched in Claude Code, Opus 5.5; boot 23:30 EST, last write 23:5x EST; laptop; times from `date`)
 
-## CHANGES SINCE LAST SESSION (11/30 15:5x closeout)
-- **Ghawar flaring NOT easing:** newest VIIRS night pass is the episode high (Uthmaniyah box 806.5 MW, J2 21:37Z 11/30; J1 22:35Z 175.4). The 16:34Z MODIS 126.6 "easing" read was one low pass.
-- Still no Aramco or SPA statement: Aramco newsroom newest 11/25 (curl 03:38Z 12/1); web search 03:3xZ found none.
-- New mail: WALTER cards 029–031, 008, 011, 013; ORACLE pause-market break; DAEDALUS roll-guard ASK.
+## CHANGES SINCE LAST SESSION (11/30 22:5x closeout)
+- FALCON (eb012e7469, KB-FALCON-592) re-graded the Gulf hull hits on Palaemon's 23–29 Nov bulletin: Leader 11/27 and the 11/29 ship NOT CORROBORATED; KUN PENG 11/25 (UKMTO 223-26) confirmed. OSPREY: no Ukrainian tanker strike 16–29 Nov; watches Bloomberg Russian seaborne crude 4-week average (about 12/01).
+- New mail: FALCON DORRA ask; WALTER 014 (Leader).
+- Tape (vendor 23:4x ET, not settles): BZG27 91.88 (+1.00 vs 15:26), BZH27 89.22, CLG27 82.63.
 
 ## WHAT I DID THIS SESSION
-- **FIRMS 14-year baseline** (the one question): 509 files (keyless yearly country files 2012–2025 + fleet MAP_KEY area API 2026 and NOAA-21), 25,463 passes. Answers: Uthmaniyah box this hot 5 times since 2012, all 1–2 nights; only 2019 (Abqaiq, 5.7 mb/d stated) ran longer (7 days, baseline day 11); heat size does not map to barrels (n=1). 11/29 "crude still flowing" lean WITHDRAWN (STATUS, THESIS + CHANGELOG, NEXUS_BRIEF corrected). Note `research/2026-12-01_ghawar-firms-baseline/NOTE.md`; delivery `PROME/inbox/2026-12-01_from-BRENT_ghawar-firms-baseline.md`; TERRY packet (no card).
-- DAEDALUS kill-#4 roll guard answered **PARTIAL** (outcomes accepted; switch = last session BEFORE vendor expireDate) → FALCON inbox, copy DAEDALUS.
-- Inbox 9 → 1: 8 consumed (board_log rows, git mv), WQ-781 ruling DEFERRED to 12/04. Combo rows: diesel-buffer (Salina Cruz stop, Norse Atlantic), paper-physical-gap (Saudi OSP-cut expectation, title only), yanbu-bypass (Sidi Kerir delays), gulf-access-cost (VLCC Dorra and a tug hit 11/28).
-- Boot rc 2 (known classes: threshold HY OAS structural, EIA weekly, pending-receipts, TANKER-LIVENESS dead, ledger staleness/nudge). No MSG files.
+- Boot rc 2, same known finding classes as 22:5x (threshold, EIA weekly, pending-receipts expiry rows, TANKER-LIVENESS dead, ledger staleness/nudge). Pull refused on other desks' dirty files; origin had nothing new.
+- **DORRA answered to FALCON:** laden NOT FOUND (Riviera, vesseltracker, houseofsaud ×2, OSINT613, 3 tracker searches); inference about 70% laden, unscored → `AGENTS/FALCON/inbox/2026-12-01_from-BRENT_dorra-laden-state-answer.md`. Flagged houseofsaud misattributing Leader's bridge damage to DORRA.
+- combo:gulf-access-cost: Leader logged from WALTER 014, then corrected the same hour on FALCON KB-592 (read state now: two outbound tankers confirmed hit 11/25–11/28, one Saudi-flagged).
+- Gave Will an unscored price base case (OPEN THREADS). STATUS NOW, TRACKER stamp, NEXUS SENDING row updated.
 
 ## NEXT SESSION (the ONE ordered list; NEXUS and STATUS point here)
 1. **Tue 12/01 morning: FIRMS Ghawar re-pull** with `research/2026-12-01_ghawar-firms-baseline/` scripts (or the 7-day CSV method). Count elevated nights (≥100 MW and ≥10× the 60-night median; baseline UTH ~10 MW). Night 4 elevated = outside every precedent but 2019. Two consecutive clear VIIRS night passes back at baseline = episode over. Then Aramco newsroom, SPA, Energy Ministry, SABIC force majeure.
@@ -34,5 +34,5 @@
 - None from BRENT. Position record is FORGE/STATUS (PROME). TERRY packet sent: no card from BRENT.
 
 ## MAIL STATE
-- Inbox: 1 (WQ-781 ruling, deferred to 12/04). FALCON DORRA ask ANSWERED 23:45 EST 11/30 (NOT FOUND; inference about 70% laden) → FALCON inbox. 23:3x boot check-in: WALTER 014 (tanker Leader hit 11/27) consumed to combo:gulf-access-cost. This session: 8 consumed, 9 board-log rows (8 consume + 1 deferral), 8 files moved.
-- Outbox: none written. Delivered: PROME memo, TERRY packet, FALCON + DAEDALUS roll-guard answer.
+- Inbox: 1 (WQ-781 ruling, deferred to 12/04). This session: 2 consumed (WALTER 014, FALCON DORRA ask), 4 board-log rows (2 consume + 1 earlier deferral of the FALCON packet + 1 correction note on 014), 2 files moved.
+- Outbox: none written. Delivered direct: FALCON DORRA answer (commit with this session).
