@@ -1,40 +1,32 @@
-# BOND SCRATCH — 2026-11-30 standard closeout (desktop, PROME prome-62 evening wake, session bond-2026-11-30-51110cc6)
+# BOND SCRATCH — 2026-12-01 CHECKPOINT (not a closeout; desktop, PROME prome-9a wake, session bond-2026-12-01-285aad5a)
 
-> STATE AT WRITING (17:5x ET 11/30): Composite **18/35** (5+3+2+4+1+1+2, unchanged). **Clean-nominal counter 1**; auction health 3. Outside composite: VX-BND-13=3, 15=2, 16=4, 17=1, 18=2, 19=3, 20=2. **OPEN predictions 3 (BND-35 to 37, earliest 12/17).** Position **FLAT** (FORGE 10/30; last broker capture 10/30). Latest cells: Treasury 2Y/10Y/30Y **4.74/4.93/5.31 [11/30]** (4.69/4.94/5.33 [11/27 half day]); real 10Y 2.78 [11/30]; 5Y5Y 2.13 [11/30]; HY/CCC/IG 368/1409/97 [11/27]; SOFR 3.98, 99th 4.08 [11/27] (LIQUID); SRF $41.668B [11/30], Treasury $8.216B; December +26.8bp in-month (vendor bars 11/30); FR2004 as-of 11/18. THESIS v1.2.13, token unchanged.
+> STATE AT WRITING (12:2x ET 12/1): Composite **18/35** (unchanged). Clean-nominal counter 1; auction health 3. OPEN predictions 3 (BND-35 to 37, earliest 12/17). Position **FLAT**. 12/1 vendor 5Y/10Y/30Y 4.89/5.05/5.41 at 11:17 ET; Sep-2027 fed funds 4.745 (+11.0); 12/9 +27.1bp in-month. Official Treasury 2Y/10Y/30Y 4.74/4.93/5.31 [11/30]. THESIS v1.2.13, token unchanged.
 
-Prior SCRATCH (11/29 Sunday-night drain) is in git: `git log -p -- AGENTS/BOND/SCRATCH.md`.
+Prior SCRATCH (11/30 standard closeout) is in git: `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
-## WHAT I DID
+## WHAT I DID (12/1, through the checkpoint)
 
-- **Boot:** root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, BOND CLAUDE.md 6, COMPLETION_SPEC 4, all to eof via `boot_read.py`; STATUS, SCRATCH, MEMORY, CLOSEOUT, DOCKET L1285/L1321 at their lines. **No pull, no push** (brief). corrections rc=0. docket_check rc=0, verified through 12/10, blind span 12/11–12/20 UNVERIFIED as designed. boot_recompute rc=1: the same six FR2004 vintage lines in THESIS (4) and DEALER_CAPACITY (2), dated history, left; the two T5YIFR "36bp" distance lines on STATUS fixed to 37.
-- **Curve (KB-BND-614):** Treasury par and real CSVs read 17:45 ET (`analysis/2026-11-30_evening/`, `curve_table.py`). 11/27 +8/+9/+9/+9bp parallel = haven unwind + path; 11/30 +5/+2/−1/−2 = path, bear flattening (2s10s 19, 5s30s 55). Not long-end deterioration; term premium not measured (ACM 11/25). Cause of the 11/27 gap not found.
-- **SRF Treasury side (KB-BND-615):** Treasury collateral fell to $8.216B on the settlement day; agree with LIQUID's plumbing; BOND's 11/29 settlement link withdrawn. Packets to LIQUID and TERRY.
-- **12/9 curve call:** re-checked, none registered, item stays closed (12/9 row note).
-- **Inbox:** 3 → 0 (census before and after). DEWEY border cities → KB-BND-617 (no muni read, out of scope); funding lapse → KB-BND-616; independent read of closeout_run v4 → two fixes carried to 12/03.
-- STATUS refreshed (dashboard, gates, matrix evidence, catalysts twin, bottom line); CATALYSTS 11/30 row marked fired, 12/9 row noted; NEXUS_BRIEF rewritten (figures and a send changed).
+- **Boot:** root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, BOND CLAUDE.md 6, all to eof via `boot_read.py`. No pull (tree held other desks' dirty work). COMPLETION_SPEC not re-read.
+- **12/1 long-end move (KB-BND-618):** vendor 15-min bars plus fed funds strip (`analysis/2026-12-01_intraday/`, `rates_context.py` 11:20 ET). Two legs of about equal size: overnight +7/+8/+8 (5Y/10Y/30Y) with the path flat; post-10:00 ISM +6.5/+5.6/+4.3 with Sep-2027 FF +6. Tail per 11/30 memo §5 NOT met; unscored odds 50/30/20.
+- **SRF 12/1 (KB-BND-619):** Treasury $22.353B of $34.009B; the 12/3 condition is not yet in its window.
+- **Inbox:** WALTER 2 → 0 (SIG-W-20261201-010, -016; board_log 2 rows).
+- **Sent:** TERRY `AGENTS/TERRY/inbox/2026-12-01_from-BOND_long-end-move-1201-path-plus-overnight-leg.md`; PROME memo `PROME/inbox/2026-12-01_from-BOND_long-end-move-1201.md`. Commits adf9c97f83, 8b8d3e3342, f8f58940c8, pushed.
+- STATUS (header, judgment, dashboard, bottom line) and NEXUS_BRIEF brought current at the checkpoint.
 
 ## NOT MOVED
 
-No level, operator, instrument, score, rule or consequence changed. Token unchanged. No prediction registered or resolved (none DUE).
+No level, operator, instrument, score, rule or consequence changed. No prediction registered or resolved. VX-BND-12 not regraded (no auction; funding verdict is LIQUID's).
 
-## NEXT SESSION (dated)
+## NEXT (dated)
 
-1. **Thu 12/3 after 16:15 ET (PROME wake, DOCKET L1285):** `../../.venv/bin/python analysis/2026-11-29_catchup/wq291_5y_1124_grade.py 45.931` · freeze 10Y-R `91282CRX1` and 30Y-R `912810UY2` via `grade_auction.py` after the 12/3 announcement (if still GAP, fix before 12/8) · F2 read of the 12/2 op · VX-BND-20 review · PMMS 12/3 for BND-37 · FR2004 as-of 11/25 long end against KB-BND-615 (a build reopens the settlement link) · ACM update for 11/27–11/30 (term premium, KB-BND-614).
-2. **12/03 also: `closeout_run.py` fixes from the independent read (D:L1321):** `self_hits_split` → `split("\n")`; `RUNNER_RECORDS` exact match for `CLOSEOUT_LOG.tsv`; one test each; say so in the memo.
-3. 12/7, 12/8, 12/10 grades on frozen bars; 12/8 F2; 12/9 FOMC (30Y on term premium vs path, after the fact); 12/11 funding date (KB-BND-616); 12/17 BND-36 and ECB; 12/27 re-record FOMC calendar.
+1. **Tonight after the close (owed this session):** Treasury par and real curves for 12/1 (`curve_table.py` on the 2026 CSVs): re-state the move on the official basis; 10Y breakeven share of the overnight leg (5bp or more = oil is most of it); 2Y official. Also the 13:30 ET SRF op (via LIQUID/WALTER) and any JGB 12/1 print. Then the standard closeout (`CLOSEOUT.md`, runner) when PROME asks.
+2. **Thu 12/3 after 16:15 ET (D:L1285), unchanged:** WQ-291 5Y dealer grade (`wq291_5y_1124_grade.py 45.931`) · freeze 10Y-R `91282CRX1` and 30Y-R `912810UY2` after the 12/3 announcement · F2 read of the 12/2 op · VX-BND-20 review · PMMS for BND-37 · FR2004 as-of 11/25 long end vs KB-BND-615/619 · ACM update · H.4.1 foreign custody 16:30 ET · the two `closeout_run.py` fixes (D:L1321).
+3. 12/4 jobs; 12/7, 12/8, 12/10 grades on frozen bars; 12/9 FOMC; 12/11 funding date; 12/17 BND-36 and ECB; 12/27 FOMC calendar re-record.
 
 ## OPEN THREADS
 
-Cause of the 11/27 opening gap. Term premium 11/27–11/30. Who borrowed against mortgage bonds at the SRF (LIQUID). FR2004 10/21 revision cause; FR2004 financing legs. True CDX and pulled-deal census (GAP). WQ291 funding window UNGRADED.
-
-## STATED NO-OPS
-
-THESIS/CHANGELOG (no thesis-level change) · TRADE.md (no gate or position change) · VX/FLOW (no indicator or channel moved) · predictions (none DUE, none registered) · MEMORY: no new BOND lesson (the continuous-futures roll trap is a one-line dashboard caveat on STATUS) · auto-memory: none · board_log: no WALTER signal consumed.
+Cause of the 12/1 overnight leg (breakeven vs term premium vs foreign). ETF ex-dividend 12/1 not verified at the issuer. Cause of the 11/27 opening gap. Term premium after 11/25. FR2004 financing legs. True CDX and pulled-deal census (GAP).
 
 ## POSITION
 
 FLAT on this thesis. BOND executes nothing; no expiry reminders.
-
-## MAIL / DELIVERY
-
-Sent: TERRY `AGENTS/TERRY/inbox/2026-11-30_from-BOND_long-end-rise-is-path-not-term-premium.md` (no card); LIQUID `AGENTS/LIQUID/inbox/2026-11-30_from-BOND_srf-1130-treasury-side-agrees-plumbing.md`; PROME memo `PROME/inbox/2026-11-30_from-BOND_evening-rates-read.md`. Not pushed (PROME pushes).
