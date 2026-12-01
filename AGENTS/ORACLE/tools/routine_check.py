@@ -75,6 +75,15 @@ def main():
 # Perimeter: ODDS_LOG.tsv only. CLOB pairs (admitted by WQ-439 A) and any other evidence are outside it,
 # so a 0 here never certifies a clean VX-ORC-07 state (finding 1). Read dates in a year with no NYSE_CLOSED
 # calendar print CANNOT-EVALUATE, never a read (finding 3).
+# Repair 2026-12-01 (PROME independent read 11/30, ledger PROME/reports/2026-11-30_overnight/reads/
+# ORACLE_routine_check.md rows 4, 6-9; DAEDALUS re-read residue):
+#   - a qualified log row whose previous qualified row on the same pin is > 48h back prints UNKNOWN (weekend,
+#     missed day): the band has no log pair there, so the answer is UNKNOWN, not clean (grade from CLOB);
+#   - `Updated` cells are UTC stamps: converted to their ET date before they set the window;
+#   - pairs are formed inside one LEG: a new leg starts when `end` changes or the cumulative volume falls
+#     (an event pin logs its top or current leg); a same-end leg switch to a higher-volume leg is NOT
+#     detectable from the log, so event-pin pairs carry "event pin: confirm same leg";
+#   - CANNOT-EVALUATE and UNKNOWN lines are counted apart from touches; Watch (>5) is not scanned.
 # ---------------------------------------------------------------------------------------------
 VX = os.path.join(WB, "VX.tsv")
 LIQ_MIN = 5000.0
@@ -82,7 +91,8 @@ NYSE_CLOSED = {dt.date(2026, m, d) for m, d in
                [(1, 1), (1, 19), (2, 16), (4, 3), (5, 25), (6, 19), (7, 3), (9, 7), (11, 26), (12, 25)]}
 NYSE_YEARS = {d.year for d in NYSE_CLOSED}
 PERIMETER = ("scope: ODDS_LOG.tsv rows only; CLOB pairs and any other evidence are OUTSIDE this scan, "
-             "so read the VX-ORC-07 row itself before calling a state clean")
+             "and VX-ORC-07 Watch (>5) is not scanned, so read the VX-ORC-07 row itself before calling a state clean")
+WATCHLIST = os.path.join(HERE, "..", "watchlist.tsv")
 READ_BANDS = [  # (row, slug test, [(test, label)])
     ("VX-ORC-04", lambda s: s.startswith("will-wti-reach-110-in-"),
      [(lambda p: p >= 60.0, "Critical-arming read >= 60.0"), (lambda p: p >= 40.0, "Alert-arming read >= 40.0")]),
@@ -101,17 +111,40 @@ def _f(x):
         return None
 
 
+def updated_et_date(cell):
+    """A VX `Updated` cell is a UTC stamp ('2026-11-30T22:5xZ'; minutes may be fuzzed). Return its ET date.
+    A bare date (no hour) is taken as written."""
+    cell = cell.strip()
+    if len(cell) >= 13 and cell[10] == "T" and cell[11:13].isdigit():
+        t = dt.datetime.strptime(cell[:13], "%Y-%m-%dT%H").replace(tzinfo=dt.timezone.utc)
+        return t.astimezone(ET).date()
+    return dt.date.fromisoformat(cell[:10])
+
+
 def last_graded_date():
-    """Oldest `Updated` date among the graded rows = the earliest point not yet graded by ORACLE."""
+    """Oldest `Updated` ET date among the graded rows = the earliest point not yet graded by ORACLE."""
     dates = []
     with open(VX, newline="") as fh:
         for r in csv.DictReader(fh, delimiter="\t"):
             if r["ID"] in GRADED_ROWS:
-                dates.append(dt.date.fromisoformat(r["Updated"][:10]))
+                dates.append(updated_et_date(r["Updated"]))
     return min(dates) if dates else None
 
 
+def event_slugs():
+    """Slugs pinned as type `event` in watchlist.tsv (their logged row is a chosen leg, not one market)."""
+    out = set()
+    if os.path.exists(WATCHLIST):
+        with open(WATCHLIST) as fh:
+            for line in fh:
+                c = line.rstrip("\n").split("\t")
+                if len(c) >= 3 and not line.startswith("#") and c[1].strip() == "event":
+                    out.add(c[2].strip())
+    return out
+
+
 def band_scan(since):
+    """Returns sorted (t, kind, line); kind = TOUCH (grade it) | CANNOT (no calendar) | UNKNOWN (no 48h pair)."""
     rows = []
     with open(ODDS, newline="") as fh:
         for r in csv.DictReader(fh, delimiter="\t"):
@@ -119,12 +152,12 @@ def band_scan(since):
             if p is None:
                 continue
             t = dt.datetime.strptime(r["ts"], "%Y-%m-%dT%H:%MZ").replace(tzinfo=dt.timezone.utc)
-            rows.append((t, r["slug"], r["label"], p * 100, liq))
+            rows.append((t, r["slug"], r["label"], p * 100, liq, r.get("end", ""), _f(r.get("volume"))))
     start = dt.datetime.combine(since, dt.time(), ET)
     touches = []
     # Read bands: first row per slug per ET business day.
     seen, no_calendar = set(), set()
-    for t, slug, label, p, liq in sorted(rows):
+    for t, slug, label, p, liq, _end, _vol in sorted(rows):
         d = t.astimezone(ET).date()
         if (slug, d) in seen:
             continue
@@ -134,7 +167,7 @@ def band_scan(since):
         if d.year not in NYSE_YEARS:
             if d not in no_calendar:
                 no_calendar.add(d)
-                touches.append((t, f"CANNOT-EVALUATE  {d}: no NYSE holiday calendar for {d.year} in NYSE_CLOSED; "
+                touches.append((t, "CANNOT", f"CANNOT-EVALUATE  {d}: no NYSE holiday calendar for {d.year} in NYSE_CLOSED; "
                                    "reads on this date are not scored (add the year's holidays)"))
             continue
         if d in NYSE_CLOSED:
@@ -144,15 +177,40 @@ def band_scan(since):
                 for hit, name in bands:
                     if hit(p):
                         thin = "" if (liq or 0) >= LIQ_MIN else f" ⚠️ THIN liq ${liq or 0:,.0f}: not a qualified read"
-                        touches.append((t, f"{row}  {d} read {p:.2f} ({slug[:48]}) — {name}{thin}"))
+                        touches.append((t, "TOUCH", f"{row}  {d} read {p:.2f} ({slug[:48]}) — {name}{thin}"))
                         break
-    # 48h pairs (VX-ORC-07), both legs liq >= $5K, end inside the window.
+    # 48h pairs (VX-ORC-07), both rows liq >= $5K, same leg, ending inside the window.
+    ev = event_slugs()
     by = {}
-    for t, slug, label, p, liq in rows:
+    for t, slug, label, p, liq, end, vol in sorted(rows):
         if liq is not None and liq >= LIQ_MIN:
-            by.setdefault(slug, []).append((t, p, liq, label))
+            by.setdefault(slug, []).append((t, p, liq, label, end, vol))
+    segs = []  # (slug, leg rows)
     for slug, L in by.items():
-        L.sort()
+        cur = [L[0]]
+        for prev, x in zip(L, L[1:]):
+            new_leg = x[4] != prev[4] or (x[5] is not None and prev[5] is not None and x[5] < prev[5] - 1.0)
+            if new_leg:
+                segs.append((slug, cur)); cur = []
+            cur.append(x)
+        segs.append((slug, cur))
+    gaps = {}
+    for slug, L in segs:
+        for a, b in zip(L, L[1:]):
+            if b[0] >= start and b[0] - a[0] > dt.timedelta(hours=48):
+                gaps.setdefault((a[0], b[0]), []).append((b[1] - a[1], a[3]))
+    for i in range(1, len(segs)):  # consecutive segments of one slug = a leg switch
+        (s0, L0), (s1, L1) = segs[i - 1], segs[i]
+        if s0 == s1 and L1[0][0] >= start:
+            touches.append((L1[0][0], "UNKNOWN", f"UNKNOWN  VX-ORC-07  {L0[-1][0]:%m-%dT%H:%MZ} -> {L1[0][0]:%m-%dT%H:%MZ}  leg or end-date change "
+                                                f"on {L1[0][3][:40]} (end {L0[-1][4]} -> {L1[0][4]}): not differenced; "
+                                                "grade the new leg from CLOB if it matters"))
+    for (ta, tb), mv in gaps.items():
+        big = max(mv, key=lambda m: abs(m[0]))
+        touches.append((tb, "UNKNOWN", f"UNKNOWN  VX-ORC-07  {ta:%m-%dT%H:%MZ} -> {tb:%m-%dT%H:%MZ}  {len(mv)} pin(s) with no "
+                                       f"log pair inside 48h (largest move across the gap {big[0]:+.1f}pp {big[1][:40]}): "
+                                       "grade this span from CLOB prices-history, not from this scan"))
+    for slug, L in segs:
         cands = []
         for i in range(len(L)):
             for j in range(i + 1, len(L)):
@@ -167,8 +225,9 @@ def band_scan(since):
                 kept.append(c)
         for _, a, b, mv in kept:
             band = "Critical >20" if abs(mv) > 20 else "Alert >10"
-            touches.append((b[0], f"VX-ORC-07  {a[0]:%m-%dT%H:%MZ} -> {b[0]:%m-%dT%H:%MZ}  {mv:+.1f}pp  "
-                                  f"{a[1]:.1f} -> {b[1]:.1f}  min liq ${min(a[2], b[2]):,.0f}  {a[3][:40]} — {band}"))
+            note = "  (event pin: confirm same leg)" if slug in ev else ""
+            touches.append((b[0], "TOUCH", f"VX-ORC-07  {a[0]:%m-%dT%H:%MZ} -> {b[0]:%m-%dT%H:%MZ}  {mv:+.1f}pp  "
+                                  f"{a[1]:.1f} -> {b[1]:.1f}  min liq ${min(a[2], b[2]):,.0f}  {a[3][:40]} — {band}{note}"))
     return sorted(touches)
 
 
@@ -180,16 +239,20 @@ def bands_main(argv):
         since = last_graded_date()
     if since is None:
         print("BAND-SCAN CANNOT-EVALUATE: no --since and no VX.tsv Updated dates"); return
-    touches = band_scan(since)
+    lines = band_scan(since)
     print(f"\nORACLE band-touch scan (read-only) — since {since} ET (oldest Updated on "
-          f"{', '.join(GRADED_ROWS)}{'; --since given' if '--since' in argv else ''})")
-    for _, line in touches:
+          f"{', '.join(GRADED_ROWS)}, read as ET dates{'; --since given' if '--since' in argv else ''})")
+    for _, _, line in lines:
         print("  " + line)
-    if touches:
-        print(f"BAND-SCAN {len(touches)} TOUCH(ES) since {since}: grade each on its VX row, route per the "
+    n = {k: sum(1 for _, kind, _ in lines if kind == k) for k in ("TOUCH", "CANNOT", "UNKNOWN")}
+    extra = (f"; {n['UNKNOWN']} UNKNOWN span(s) with no 48h log pair" if n["UNKNOWN"] else "") + \
+            (f"; {n['CANNOT']} CANNOT-EVALUATE date(s)" if n["CANNOT"] else "")
+    if n["TOUCH"]:
+        print(f"BAND-SCAN {n['TOUCH']} TOUCH(ES) since {since}{extra}: grade each touch on its VX row, route per the "
               f"signal table (48h >10pp -> PROME triage), then bump the row's Updated. ({PERIMETER})")
     else:
-        print(f"BAND-SCAN 0 touches since {since} ({PERIMETER}).")
+        print(f"BAND-SCAN 0 touches since {since}{extra}" + (" (0 is NOT clean across an UNKNOWN span)" if extra else "")
+              + f" ({PERIMETER}).")
 
 
 if __name__ == "__main__":

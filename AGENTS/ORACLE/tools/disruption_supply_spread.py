@@ -231,6 +231,18 @@ def main():
 
     notes = []
     d_day, s_day = disruption["ts"][:10], supply["ts"][:10]
+    # ENDED-LEG GUARD (added 2026-12-01): _check_leg_live catches a leg that resolved YES (pinned
+    # near 100), not one that resolved NO (pinned near 0). The November $110 leg resolved NO at
+    # 2026-12-01T00:02Z and dropped out of the pull, so this script paired today's disruption print
+    # with the last pre-resolution supply print and logged it (marked STALE-PAIRED only; the 3-day
+    # exit would have let three such rows through). A supply leg missing from the latest pull whose
+    # market end date has passed is not a forecast: fail loud.
+    s_end = (supply.get("end") or "")[:10]
+    if s_day < d_day and s_end and s_end <= d_day and not args.allow_stale:
+        raise SystemExit(
+            f"supply leg ENDED: {supply['slug']} (end {s_end}) is absent from the latest pull "
+            f"({disruption['ts']}); its last print is {supply['ts']}. It resolved or was unpinned.\n"
+            f"  Pin the successor {SUPPLY_PREFIX}<month> market and bump REGIME, or leave the series ended.")
     if d_day != s_day:
         delta_days = abs((_date(d_day) - _date(s_day)).days)
         msg = (f"STALE-PAIRED: disruption pull {disruption['ts']} vs supply pull {supply['ts']} "

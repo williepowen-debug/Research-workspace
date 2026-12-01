@@ -1,33 +1,70 @@
-"""Offline fixture test for routine_check.band_scan (DAEDALUS review 2026-11-29, findings 1-3).
+"""Offline fixture test for routine_check.band_scan.
+DAEDALUS review 2026-11-29 (findings 1-3) and the PROME independent read 2026-11-30 (rows 4, 6-8; repair 2026-12-01).
 Run: python3 tools/test_band_scan.py  -> ALL PASS / FAIL. Writes only to a temp dir."""
-import sys, os, datetime as dt, importlib.util, tempfile
+import sys, os, io, contextlib, datetime as dt, importlib.util, tempfile
 spec = importlib.util.spec_from_file_location("rc", os.path.join(os.path.dirname(os.path.abspath(__file__)), "routine_check.py"))
 rc = importlib.util.module_from_spec(spec); spec.loader.exec_module(rc)
 TMP = tempfile.mkdtemp()
+rc.WATCHLIST = os.path.join(TMP, "watchlist.tsv")
+with open(rc.WATCHLIST, "w") as f:
+    f.write("# fixture\nE\tevent\tev\tT2\tPROME\nM\tmarket\tx\tT1\tPROME\n")
 H = "ts\tslug\tlabel\ttier\tyes_prob\tvolume\tliquidity\td1\td7\tend\tthin\n"
 def run(rows, since):
     p = os.path.join(TMP, "odds.tsv")
     with open(p, "w") as f:
         f.write(H)
-        for ts, slug, pr in rows:
-            f.write(f"{ts}\t{slug}\tL\tT1\t{pr}\t1\t9000\t0\t0\t2027-01-01\tFalse\n")
+        for r in rows:
+            ts, slug, pr = r[:3]
+            end = r[3] if len(r) > 3 else "2027-01-01"
+            vol = r[4] if len(r) > 4 else 1
+            f.write(f"{ts}\t{slug}\tL\tT1\t{pr}\t{vol}\t9000\t0\t0\t{end}\tFalse\n")
     rc.ODDS = p
-    return [l for _, l in rc.band_scan(since)]
+    return [l for _, _, l in rc.band_scan(since)]
 ok = True
+def check(name, cond):
+    global ok
+    print(("PASS " if cond else "FAIL ") + name); ok &= bool(cond)
 # A2: DAEDALUS fixture
 out = run([("2026-12-01T14:00Z","x",0.50),("2026-12-01T20:00Z","x",0.75),("2026-12-02T08:00Z","x",0.55),("2026-12-02T20:00Z","x",0.80)], dt.date(2026,12,1))
 v07 = [l for l in out if l.startswith("VX-ORC-07")]
-print(*v07, sep="\n")
-ok &= len(v07) == 2 and any("+30.0pp" in l and "Critical" in l for l in v07) and any("-20.0pp" in l and "Alert" in l for l in v07)
+check("A2 opposite-sign pair prints", len(v07) == 2 and any("+30.0pp" in l and "Critical" in l for l in v07) and any("-20.0pp" in l and "Alert" in l for l in v07))
 # Own counterexample: two overlapping negatives inside a +30 episode collapse to the larger negative only
 out = run([("2026-12-01T14:00Z","y",0.50),("2026-12-01T18:00Z","y",0.78),("2026-12-01T20:00Z","y",0.75),("2026-12-02T08:00Z","y",0.56),("2026-12-02T20:00Z","y",0.80)], dt.date(2026,12,1))
-v07 = [l for l in out if l.startswith("VX-ORC-07")]
-print(*v07, sep="\n")
-neg = [l for l in v07 if "pp" in l and l.split()[4].startswith("-")]
-ok &= len(neg) == 1 and "-22.0pp" in neg[0]
+neg = [l for l in out if l.startswith("VX-ORC-07") and l.split()[4].startswith("-")]
+check("same-sign collapse", len(neg) == 1 and "-22.0pp" in neg[0])
 # A3: 2027 date -> CANNOT-EVALUATE, no read line; slug matches VX-ORC-06 read band
 s6 = "ai-industry-downturn-by-december-31-2026-857"
 out = run([("2027-01-04T15:15Z", s6, 0.45), ("2026-12-01T15:15Z", s6, 0.45)], dt.date(2026,11,30))
-print(*out, sep="\n")
-ok &= any(l.startswith("CANNOT-EVALUATE  2027-01-04") for l in out) and not any("2027-01-04 read" in l for l in out) and any("2026-12-01 read 45.00" in l for l in out)
+check("A3 calendar", any(l.startswith("CANNOT-EVALUATE  2027-01-04") for l in out) and not any("2027-01-04 read" in l for l in out) and any("2026-12-01 read 45.00" in l for l in out))
+# T2 (reader): Fri 40 -> Mon 65, no weekend rows -> UNKNOWN span, no touch
+out = run([("2026-12-04T15:15Z","x",0.40),("2026-12-07T15:15Z","x",0.65)], dt.date(2026,12,4))
+check("T2 weekend gap UNKNOWN", any(l.startswith("UNKNOWN  VX-ORC-07  12-04T15:15Z -> 12-07T15:15Z  1 pin") and "+25.0pp" in l for l in out) and not any(l.startswith("VX-ORC-07") for l in out))
+# T3 (reader): 48h01m apart -> UNKNOWN; exactly 48h -> pair prints
+out = run([("2026-11-30T15:15Z","x",0.40),("2026-12-02T15:16Z","x",0.65)], dt.date(2026,11,30))
+check("T3 48h01m UNKNOWN", any(l.startswith("UNKNOWN") for l in out) and not any(l.startswith("VX-ORC-07") for l in out))
+out = run([("2026-11-30T15:15Z","x",0.40),("2026-12-02T15:15Z","x",0.65)], dt.date(2026,11,30))
+check("T3b exactly 48h prints", any(l.startswith("VX-ORC-07") and "+25.0pp" in l for l in out) and not any(l.startswith("UNKNOWN") for l in out))
+# T4 (reader): Updated is a UTC stamp; 12/02T01:00Z = 12/01 ET
+check("T4 Updated UTC -> ET date", rc.updated_et_date("2026-12-02T01:00Z") == dt.date(2026,12,1) and rc.updated_et_date("2026-11-30T22:5xZ") == dt.date(2026,11,30) and rc.updated_et_date("2026-12-01") == dt.date(2026,12,1))
+out = run([("2026-12-01T15:15Z","x",0.40),("2026-12-02T02:00Z","x",0.55)], rc.updated_et_date("2026-12-02T01:00Z"))
+check("T4 post-grade evening pair prints", any(l.startswith("VX-ORC-07") and "+15.0pp" in l for l in out))
+# T1 (reader): event slug, end changes 12-07 -> 12-14, 55 -> 30 = leg switch, not a move
+out = run([("2026-12-01T15:15Z","ev",0.55,"2026-12-07"),("2026-12-02T15:15Z","ev",0.30,"2026-12-14")], dt.date(2026,12,1))
+check("T1 end-change leg switch not differenced", not any(l.startswith("VX-ORC-07") for l in out) and any("leg or end-date change" in l for l in out))
+# Own: same end, cumulative volume falls (a different leg) -> leg switch
+out = run([("2026-12-01T15:15Z","ev",0.55,"2026-12-31",50000),("2026-12-02T15:15Z","ev",0.20,"2026-12-31",8000)], dt.date(2026,12,1))
+check("volume-drop leg switch not differenced", not any(l.startswith("VX-ORC-07") for l in out) and any("leg or end-date change" in l for l in out))
+# Own: real move on an event pin (same end, volume rising) prints with the confirm-leg tag
+out = run([("2026-12-01T15:15Z","ev",0.55,"2026-12-31",50000),("2026-12-02T15:15Z","ev",0.30,"2026-12-31",60000)], dt.date(2026,12,1))
+check("event-pin move tagged", any(l.startswith("VX-ORC-07") and "-25.0pp" in l and "confirm same leg" in l for l in out))
+# Own: market-type slug gets no tag
+out = run([("2026-12-01T15:15Z","x",0.55),("2026-12-02T15:15Z","x",0.30)], dt.date(2026,12,1))
+check("market pin untagged", any(l.startswith("VX-ORC-07") and "confirm" not in l for l in out))
+# Residue (DAEDALUS): CANNOT-EVALUATE is not counted as a touch in the summary
+run([("2027-01-04T15:15Z", s6, 0.10)], dt.date(2026,12,1))
+buf = io.StringIO()
+with contextlib.redirect_stdout(buf):
+    rc.bands_main(["--since", "2026-12-01"])
+txt = buf.getvalue()
+check("residue: CANNOT not a touch", "BAND-SCAN 0 touches" in txt and "1 CANNOT-EVALUATE" in txt and "NOT clean" in txt)
 print("ALL PASS" if ok else "FAIL"); sys.exit(0 if ok else 1)
