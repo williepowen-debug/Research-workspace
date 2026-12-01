@@ -89,3 +89,16 @@ October Class 8 preliminary: ACT 13,500, -45% y/y; FTR 15,600, -36% y/y, both ty
 ## November 13 due-row wake — J2 annotation, rails unchanged
 
 Cass October was not published at 10:21 ET November 13 (report page 404), so no J2 leg was graded; recheck November 16. One matured window added to the base-rate sample: July 2026 (Cass −4.84% y/y) forward three-month HY widening +47.9bp, July 2.743% to October 3.222% monthly mean. Counts above updated; Cass had turned positive in August and September before the widening, so it is not read as freight-led. No band, threshold or credit verdict. Detail: research/2026-11-13_due-rows/REPORT.md (desk-root relative).
+
+## December 1 grade at the November S&P final — R1 CANNOT-FIRE on source; ISM <47 NOT-FIRED; rails unchanged
+
+Frozen R1 wording above is unchanged; this is a result, not a re-derived rail (session ishm-2026-12-01-285aad5a, DOCKET L1080).
+
+| Item | Grade | Basis |
+|---|---|---|
+| R1 toward real end-demand | **CANNOT-FIRE** (source) | The S&P Global issuer refused this box at 10:05–10:06 ET (pmi.spglobal.com release index, calendar and press-release path, and spglobal.com/market-intelligence: all HTTP 403); stopped, no retry or workaround. Missing at the issuer: the dated November final's manufacturing text on (1) new-orders pace against October, (2) output pace against October, (3) any statement that demand broadened beyond precautionary stockbuilding. A relay of the release text (InstaForex 14:51Z, TradingEconomics wording) says production and new orders "continued to rise, but at more moderate rates": if the issuer says the same, this branch is NOT-MET, because it needs faster |
+| R1 toward borrowed / rolling over | **CANNOT-FIRE** (source) | Missing at the issuer: new-orders direction, input-stocks direction and any precautionary-purchase link. The same relay says new orders still rose, which would make the branch NOT-MET on its necessary contracting-orders condition. The relay does not mention input stocks |
+| R1 state | **Unchanged: mixed, selective upturn.** No flip | Headline 53.8 FINAL (flash 54.5, October 54.9) is SECONDARY-SOURCE; a headline cannot grade a composition letter. ISM composition is a different panel and is not substituted |
+| ISM Manufacturing <47 (WQ-507 A) | **NOT-FIRED** | November FIRST-PUBLISHED 55.4, strict, published precision; ISM-authored release December 1 10:00 ET, ordinary GET HTTP 200 |
+
+Recovery: one issuer-source attempt registered for December 3 in `docket/CATALYSTS.tsv` (precedent: the October letter went CANNOT-FIRE on November 2 and was completed November 6 from the original release). GRADE-AT-PUBLICATION applies to the November release's content whenever it is read; no later revision is graded. After that attempt the letter has **no live print**: WQ-643 A does not roll to December without a new ruling, which is Will's. Source note for any successor: the S&P issuer has refused this box on November 25, November 29 and December 1, while ISM's original release is readable at the issuer and on PR Newswire. Detail: `research/2026-12-01_pmi-ism/REPORT.md` (desk-root relative).
