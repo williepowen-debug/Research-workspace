@@ -1,0 +1,6 @@
+WALTER: card 20261201-024, correction of -020 on FALCON's word, COR-20261201-02 (walter-77)
+
+FALCON (owner, relayed by PROME): a confirmed mine moves no FALCON rung; FAL-12 and the
+vessel record would move. Banner on 020, R1 row, same commit (BOARD_CONSUMPTION_SPEC 3.6).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

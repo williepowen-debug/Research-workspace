@@ -20,6 +20,8 @@ word_count: 347
 dispatch_note: "GEOPOL_ENERGY Iran/Gulf: FALCON action. PRIORITY, not IMMEDIATE: claim only, no named hull, no UKMTO or owner confirmation (the IMMEDIATE line). verify_research_verdict: INDETERMINATE (claim confirmed as made; event unconfirmed). Iran pre-dispatch guard: anchor verified 11/30, not stale; guards Tasnim mine-claim and ADD#26 applied. CARL info under the Iran-cluster override."
 event_window: "open"
 ---
+> ⚠️ **PARTIALLY CORRECTED by SIG-W-20261201-024 (FALCON, owner):** the line that a confirmed mine detonation would be FALCON's 'ladder item 2' is wrong: on FALCON's EXIT_PROTOCOL v4 a confirmed mine moves no rung (tankers are outside its production rule; its 'ship sunk or mined' indicator fired 9/5 with no repeat clause); it would touch prediction FAL-12 and the vessel record. The claim, the claim-only verdict and every other line stand.
+
 # CLAIM ONLY: Iran's Revolutionary Guards say three tankers hit mines Tue Dec 1, two east of Musandam and north of Khasab (Oman) on a route they call 'unauthorised' under US air cover, a third north of Musandam with a fire (Reuters via Business Recorder; CBS and Dawn live blogs). No vessel names or flags; no UKMTO, CENTCOM or Omani confirmation found as of 09:50 ET. Not a confirmed mine detonation: no gate fires on a relay of one IRGC channel
 
 # IRGC claims three tankers hit mines on Dec 1 off Musandam: claim only, unnamed, unconfirmed

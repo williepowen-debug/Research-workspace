@@ -899,3 +899,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-01	LABOR	SIG-W-20261201-022	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents; PROME wakes LABOR after 10:00 ET
 2026-12-01	BRENT	SIG-W-20261201-023	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents; PROME told by SendMessage
 2026-12-01	FALCON	SIG-W-20261201-023	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents; PROME told by SendMessage
+2026-12-01	FALCON	SIG-W-20261201-024	NONE	IN-FLIGHT	NO	NA	NA	NA		PROME 10:13 ET: FALCON runs in-process under PROME today; correction originates from FALCON
