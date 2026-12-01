@@ -1,0 +1,71 @@
+RESEARCH-INTAKE scan — 2026-12-01 21:53Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-01T21:53:27Z (0 missed weekday runs, 0 calendar days)
+  OK   news search items saved: 230 (trailing median 80 over 10 batches)
+  OK   data/2026-12-01/news.json: 7 of 263 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-01/news.json was rewritten by the collector after --mark (fingerprint bb639b6b7205 -> 4b720cd65b66): re-scanning it whole; read its ordinary headlines too
+
+[news batches scanned — 1: 2026-12-01..2026-12-01]  (catch-up from last_marked_batch data/2026-12-01/news.json)
+
+[NEW breaches to ROUTE — 7]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [2 NEW_ALERT]
+      2 NEW_ALERT item(s) — read data/2026-12-01/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [4 NEW_WATCH]
+      4 NEW_WATCH item(s) — read data/2026-12-01/news.json
+  PRIORITY  ACTION -> CRUISE  [WATCH_HIT [CRUISE:'Norwegian Cruise guidance']]
+      Norwegian Cruise Line Holdings gains as investors appear to lean on upbeat guidance and booking momentum - Quiver Quantitative
+  PRIORITY  ACTION -> FLG  [WATCH_HIT [FLG:'upholds rent freeze']]
+      New York court upholds Mayor Mamdani's rent freeze - Business Recorder
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 13 days before collection]]
+      Nvidia's interim CEO promises early pay raises and more equity as employees seek reassurance after Huang's exit - CTech
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 14 days before collection]]
+      Nvidia interim CEO seeks to reassure investors after Huang’s downfall - CFO Dive
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 11 days before collection]]
+      Nvidia’s Interim CEO Has an All-Too-Familiar Job Now - Bloomberg.com
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 9 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:fdceb0228d10  1 row(s), 2026-12-01..2026-12-01
+      Zoltan Pozsar Says the AI Trade Is Getting Tapered - Bloomberg.com
+      https://news.google.com/rss/articles/CBMipwFBVV95cUxNWm1MYlEwSm5ib2tkb1NmSW1tMUp2VmZQQlRnMjR2VGhKN09xREVyclVJU3o0OTk5aGFzdzVaSC16b182MERodEx2UHpqWm5GZDdNUEViTW9HOUcyM2Q3TTI3TUdrTjRJSVpQSDY3Q1RhT3ZRUHYwTjZwYzV3UThmOF9iMDZTUktlMGJWcmNpY3hqY3dwd3pUTmN5bFVzZUFSN1VFVHpjZw?oc=5
+  gpu:85e72b682b3c  1 row(s), 2026-12-01..2026-12-01
+      Nvidia develops GPU system for space that will launch next year with SpaceX - CNBC
+      https://news.google.com/rss/articles/CBMieEFVX3lxTE9YaGN2WkRMNmtueF9rZ09YUDBZc2pLM1NqZDlVWGt6QU1PQTRGRU1iYzFKQlBNcTdaeVlldXZKdkxxVDZMQ1cyc09FR2dzSGJaSy1FRzZJMEdNejlERUt5cHVrTFJSMmNIZzRaVU15MHliUXNZZU1PbtIBfkFVX3lxTE9sOXpjUzJmTnhQVHRMRGpUY3pNS3ptemRYRWFSY1dCbWtORC15M0g3VkZTcXhpeTdPWXB3NnJtNzNNYW5EY0t6TVYzM0kzNE56S2R6Vm1wZG1PZHQ4eDdMbUZsejZyMzBuT0pQV2ZfYlktazRTMHR3bkgxVTVQUQ?oc=5
+  gpu:f1f2f550d2df  1 row(s), 2026-12-01..2026-12-01
+      CoreWeave (NASDAQ:CRWV) Rises 4% Pre-Market as It Markets a $4.3 Billion GPU-Backed Loan - kalkine.com
+      https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFZOeWNfV3pzVFhIQkY2MEFtSFBuMkNhM1lCNk5nR19nd01ZWk82c1BuUGs3cXNpNDU2cHRsYzRGUnkzU1ROSl82OVlrUzI1VnJTVzZIQXFHZnRZWEpOcHpTVlVmMzJMTDA2a2JQOGIzOGdTaVpPLWR1RFNORjVWN1RqMVRIOWc2TGtxMDRHWkZmZlFxTWwxb1pXOXlhQUw2YUFnNjY1OXc0dTZKY3RkZVEyNzJub1pNTkE?oc=5
+  gpu:272d156d251f  1 row(s), 2026-12-01..2026-12-01
+      Nvidia $500B US Manufacturing: Partner Totals Dec 1 - explainx.ai
+      https://news.google.com/rss/articles/CBMikwFBVV95cUxNajlreUxNekVydVpYTmxjaXBoQUh5NXM2Zzk2cmlQY1MwU1R2dVg1NWdaQlY1ZWtBTnVTUGo5MWtSamk2VHRYT2cxbl9tQ3p0UTVWdHB3cXgxUUotZ090XzF3SVVCT2ROdVdRUjFXZmtaNVlVQ0dMaDFvT29oeUttWDhtenc2bDBBZG9iTjVEcWpXTWM?oc=5
+  gpu:8b61ef2d295f  1 row(s), 2026-12-01..2026-12-01
+      GPU-Backed Loan Marketing of USD 4.3 Billion Lifts CoreWeave (NASDAQ:CRWV) 4% Pre-Market - kalkine.ca
+      https://news.google.com/rss/articles/CBMiugFBVV95cUxONnEwc09TWmYwd2hBTUVxVlVhbFdFRDc4VGxGY2RtR0ZzT3ZvS3ZoWG5EcGU0SmRGUkZra0h0X2tTWjA0RDFUenBEUWl3aW1JX0tpaHgxSVNZLXBXaHFaNWtjb1hUeGRrb09iZnUwUmFTZnNNZ1EybE9pckYtWWIyY1N0NzVNTGpyNDlVMThzcjNPa2w2dFFyaS1VZnc4a1NsMk9HdjZEM2hZNVBybHRJSWdBNVd4dm9KbUE?oc=5
+  gpu:90b539a83a16  1 row(s), 2026-12-01..2026-12-01
+      Nvidia unveils Kyber Galaxy AI system for orbital launch with SpaceX next year - news.lavx.hu
+      https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMUFPWm0xbksyYmJGYjMzWEgtdmtockluSS1sOEx4V2JlRGVzak40dnFSVmxsTnNnVzVxUjZCYVJEYUhQYWZEb3ZrbVhkMDdkTnEyTzg2Y1J2ZmFUWVBybWpqWWJ3cmo1SkdHQm9yQXNkUGZXQXdMQ0VvNGwyS2std2s3ZnJUcHg0eHNiQjRnOGI2RWk0ZXdTRzZZc1Rrcm1jNU00NUlnTXM4QzA?oc=5
+  gpu:dae674e1ba80  1 row(s), 2026-12-01..2026-12-01
+      CoreWeave Launches $4.3 Billion GPU-backed Loan - Dataconomy
+      https://news.google.com/rss/articles/CBMihwFBVV95cUxNeEFDSUtXeFhDTWMzY1NVLXBGRGxkUzd1STJBU0V5bm5IMm1UMEh4MHlSUENGMkM5a0lzRVl5bUVRSlI4YWtLblo3MktEUjR1eHJvZno2Z2VkbERUQnMwVjcxVk9KVlhhaGRaREN5dzFNNGtHWEpFSWl0dHU4UVNqQi05MzF6dlU?oc=5
+  gpu:96e867b839d3  1 row(s), 2026-12-01..2026-12-01
+      Beyond the car: The VinFast ecosystem - Manila Bulletin
+      https://news.google.com/rss/articles/CBMic0FVX3lxTE5RRnNCSkthV2lESXRrUVNERjViMGtnX0laTXdXZzNaMmhtSElmbmlIS2ltTUNyN3RLdU1sczlETGIwQlI1bk10YTd6a25LbWszMkt6WEUwNDdHMU9tMGpNRXg5ZVpKMjFkczJCd3RUNVZ5YVE?oc=5
+  gpu:4ddc5983c96a  1 row(s), 2026-12-01..2026-12-01
+      Toyota Motor Korea Launches Wheelchair-Accessible 'Sienna WAV' in Korea - 아시아경제
+      https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XN1RsOFpRbDFYWmlPZ1JHeWZ0NFJjZmM0YzlqYnVoNmNLY0gxT09QZTVlVDNOdy13cUp5QjBYZHdLY2NsV1RINFVTZnRodEVlTl83U0phODY2MENFa0hadllKNFE?oc=5
+
+[suppressed — still-true, already seen — 5]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=360.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=360bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:CCL_2026_11_27_5_02_9_01_  (CCL 2026-11-27 ['5.02', '9.01'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-01/news.json  4b720cd65b66
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-01/news.json --receipt 6c57fb5a021a

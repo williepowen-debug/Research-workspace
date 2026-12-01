@@ -1,0 +1,15 @@
+WALTER: cards 20261201-035 to -037, intake batch, registry refresh (walter-77)
+
+035 PRIORITY HANS (LATE, own calendar miss): euro-area November flash
+HICP came out Dec 1, not Dec 2: 3.7 (4.0), core 2.4 (2.6), energy 18.1
+and -1.5 m/m, services 3.1 (Eurostat 2-01122026-ap, page read).
+036 PRIORITY SAM: USD/JPY 160.84 on the 12/1 vendor bar (159.56 11/30);
+BoJ December-hike report title only.
+037 ROUTINE small items (titles only), 12 owners.
+Research-Intake: WALTER-started collection 21:53Z, rewritten batch
+re-read whole, BM-20261201-09 263/263 closed, 9 GPU review items NOTE,
+marked through data/2026-12-01/news.json (receipt 6c57fb5a021a).
+Flood alerts marked (28). REGISTRY rows CYPHER, LIQUID, TERRY.
+Boot evidence: THRESHOLD-SCAN.md, CALENDAR-RECONCILIATION.tsv.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

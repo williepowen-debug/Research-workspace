@@ -1,0 +1,4 @@
+release	period	scheduled_utc	source	board	owner_record	outcome	note
+Exeter (EART) 10-D servicer reports	2026-10 collection	2026-12-01 (same day as ABS-EE)	EDGAR current feed 21:47:13Z; EX-99.1 parsed 21:49:18Z	SIG-W-20261201-033	none (OTTO, CARL no commit since)	CARDED	filed 15:49 to 16:00 ET, after the 20:05Z check
+CRWV close (TERRY WQ-745 legs)	2026-12-01	2026-12-01T21:15Z	git log TERRY, LIQUID, PROME 16:18 to 16:28 ET	none	TERRY 1e525c3519 (NOT FIRED, leg b 1,196 clean)	OWNER-COMPLETED	no routing duty remains; PROME holds WQ-794 (withdrawn)
+API weekly crude inventories	2026-11-27 week	2026-12-01T21:30Z	not checked (secondary, unregistered)	none	none	UNKNOWN	not on any owner calendar read; EIA official Wed 12/02

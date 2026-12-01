@@ -1554,6 +1554,87 @@
         "2026-12-01"
       ],
       "closed": "2026-12-01T14:36:11Z"
+    },
+    "gpu:fdceb0228d10": {
+      "title": "Zoltan Pozsar Says the AI Trade Is Getting Tapered - Bloomberg.com",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed. Pozsar opinion, Bloomberg 12/1; no figure",
+      "days": [
+        "2026-12-01"
+      ],
+      "closed": "2026-12-01T21:58:14Z"
+    },
+    "gpu:85e72b682b3c": {
+      "title": "Nvidia develops GPU system for space that will launch next year with SpaceX - CNBC",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed. Nvidia space GPU product news, not financing",
+      "days": [
+        "2026-12-01"
+      ],
+      "closed": "2026-12-01T21:58:14Z"
+    },
+    "gpu:f1f2f550d2df": {
+      "title": "CoreWeave (NASDAQ:CRWV) Rises 4% Pre-Market as It Markets a $4.3 Billion GPU-Backed Loan - kalkine.com",
+      "disposition": "NOTE",
+      "ref": "repeat of SIG-W-20261201-026 and -027 (CoreWeave 4.3B GPU-backed loan); title only",
+      "days": [
+        "2026-12-01"
+      ],
+      "closed": "2026-12-01T21:58:14Z"
+    },
+    "gpu:272d156d251f": {
+      "title": "Nvidia $500B US Manufacturing: Partner Totals Dec 1 - explainx.ai",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed. explainx.ai partner totals, low-tier",
+      "days": [
+        "2026-12-01"
+      ],
+      "closed": "2026-12-01T21:58:15Z"
+    },
+    "gpu:8b61ef2d295f": {
+      "title": "GPU-Backed Loan Marketing of USD 4.3 Billion Lifts CoreWeave (NASDAQ:CRWV) 4% Pre-Market - kalkine.ca",
+      "disposition": "NOTE",
+      "ref": "repeat of SIG-W-20261201-026 and -027; title only",
+      "days": [
+        "2026-12-01"
+      ],
+      "closed": "2026-12-01T21:58:15Z"
+    },
+    "gpu:90b539a83a16": {
+      "title": "Nvidia unveils Kyber Galaxy AI system for orbital launch with SpaceX next year - news.lavx.hu",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed. Nvidia Kyber Galaxy space product, not financing",
+      "days": [
+        "2026-12-01"
+      ],
+      "closed": "2026-12-01T21:58:15Z"
+    },
+    "gpu:dae674e1ba80": {
+      "title": "CoreWeave Launches $4.3 Billion GPU-backed Loan - Dataconomy",
+      "disposition": "NOTE",
+      "ref": "repeat of SIG-W-20261201-026 and -027; title only",
+      "days": [
+        "2026-12-01"
+      ],
+      "closed": "2026-12-01T21:58:15Z"
+    },
+    "gpu:96e867b839d3": {
+      "title": "Beyond the car: The VinFast ecosystem - Manila Bulletin",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed. VinFast ecosystem feature, off-topic match",
+      "days": [
+        "2026-12-01"
+      ],
+      "closed": "2026-12-01T21:58:15Z"
+    },
+    "gpu:4ddc5983c96a": {
+      "title": "Toyota Motor Korea Launches Wheelchair-Accessible 'Sienna WAV' in Korea - 아시아경제",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed. Toyota Korea vehicle launch, off-topic match",
+      "days": [
+        "2026-12-01"
+      ],
+      "closed": "2026-12-01T21:58:16Z"
     }
   }
 }
