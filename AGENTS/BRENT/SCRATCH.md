@@ -1,43 +1,46 @@
-# BRENT SCRATCH — December 1 afternoon (Will-opened window after PROME's 13:42 ET restart checkpoint; Claude Code, Opus 5.5; boot 14:18 EST, last write 14:4x EST; desktop; times from `date`)
+# BRENT SCRATCH — December 1 evening (Will-opened window after PROME's 13:42 ET restart checkpoint; Claude Code, Opus 5.5; boot 14:18 EST, last write 18:1x EST; desktop; times from `date`)
 
 ## CHANGES SINCE LAST SESSION (12/01 12:16 checkpoint)
-- PROME stopped the in-session BRENT agent at its 13:42 ET restart checkpoint (ORCH_LOG 1-STOP-RECEIPT); Will opened this window. Same work, new context.
-- WALTER 024: correction of 020 on FALCON's letter (a confirmed mine moves no FALCON rung). Nothing in BRENT changes.
-- Tape (vendor): BZG27 94.82/94.76 in the 14:28/14:29 bars; oil holds the morning's roughly 4–5% gain on the IRGC mine CLAIM (still unconfirmed at a primary; secondary sites say UKMTO issued no 12/01 alert).
+- PROME stopped the in-session BRENT agent at its 13:42 ET restart checkpoint; Will opened this window. Same work, new context.
+- **Oil +4.8% on 12/01:** Brent February settled 94.79, WTI 86.41 [wire, secondary]. Three reported drivers, none established: the IRGC three-tanker mine claim (FALCON: CLAIM only); an AP report that Israel was "a step away" from new strikes on Iran (Israel denies); Trump: the US is 'not looking for an agreement in any way, shape, or form' with Iran (Reuters via Arab News; WALTER 042); Qatar trying to revive talks.
+- **Will's rulings, encoded:** WQ-795 A (R-CURVE-VETO base per event; 11/28 episode +4.61) and WQ-796 A (daily close vs the daily-close base). TRADE rule 6, REGISTRY header ⑤.
+- opec.org answered HTTP 403 to the honest client at 16:4x ET (it answered on 11/29). Will told; no workaround.
 
 ## WHAT I DID THIS SESSION
-- Boot rc 2, same known finding classes as 12:15 (EIA weekly stale, three Fidelity expiry rows owned by Will/PROME: CHECKED-AT-ARTIFACT-AND-STILL-OPEN from boot.py output 14:2x EST, ledger staleness and nudge). Pull refused on other desks' dirty files; origin had nothing newer (0 behind).
-- **First BZG27 settle-window read:** 94.78 (14:28–14:29 ET one-minute VWAP, EST vendor, not a settle); $85 line not crossed, cushion 9.78. BZG27−BZJ27 NOT MEASURABLE in the window (BZJ27 silent); mixed-minute context +4.97. Brent−WTI February +9.55. → `research/2026-12-01_settle-window/NOTE.md`
-- **EU storage window graded (CATALYSTS row, 12/01):** peak 74.96% 10/27, 80% floor missed by 5.04, lowest of six years; 11/30 64.49%. 8/28 forecast held; DEWEY's overshot. EU-STORAGE probe DEAD was our oversized request: REGISTRY spec now `?size=1`, probe message corrected; probe reads live.
-- COR-20261201-02 receipted NO-OP; WALTER 024 logged and filed.
-- combo:gulf-flow-basis: Ras Tanura three-tanker weekend loading (satellite relay, unverified) logged.
-- STATUS NOW refreshed; three 11/30 dated blocks rotated verbatim (2,066 B, crc32 cf7b1d15); TRACKER stamp; NEXUS SENDING row (SAM, DEWEY, PROME, TERRY); calendar re-rendered.
+- Boot rc 2, known classes only. Pull refused on other desks' dirty files; origin had nothing newer.
+- **Settle-window read:** BZG27 94.78 (14:28–14:29 ET vendor VWAP), one cent from the reported 94.79 settle. BZG27−BZJ27 NOT MEASURABLE (April silent). → `research/2026-12-01_settle-window/NOTE.md`
+- **EU storage window graded:** peak 74.96% (10/27), 80% floor missed by 5.04, lowest of six years; EU-STORAGE probe repaired (request size, not the source).
+- **Key-file audit:** three independent readers; findings verified, fixes committed; PROME's read caught two errors in my fix pass (JMMC row, COT header), both repaired. Live alert lines 1–6 and 9–11 brought current before the 12/02 routine. Reports: `research/2026-12-01_key-file-audit/`.
+- **F-a measurability rule applied:** a silent leg = NOT MEASURABLE; "not crossed" only on a valid window read (THESIS, STATUS, TRACKER).
+- **WALTER 041:** SPR 273.465M lowest since Aug 1982 VERIFIED at EIA (weekly 1982-08-27 272.603M); cause of the 12/01 move widened to three drivers in THESIS, STATUS, NEXUS.
+- **TERRY asked** for an upside-tail tradeability read (buffers thinnest of the year) → `AGENTS/TERRY/inbox/2026-12-01_from-BRENT_buffers-thin-upside-tail.md`.
+- THESIS current assessment re-dated, buffers framing added, unscored forward view revised 55/30/15 → 45/35/20. TRADE stale top lines (VLO scope, 10/26 context) rotated verbatim, current context written. STATUS rotated twice (receipts in `archive/STATUS_ROTATION_RECEIPTS.md`).
+- Mail: WALTER 024, 041; ORACLE oil-supply-leg; PROME audit read; PROME WQ-795 ruling — all logged and filed.
+- **Error I made, for the record:** I told Will the 39f0d7c609 comparison change "could only make the check more cautious"; it can loosen it on window-silent days. PROME caught it; Will ruled it (WQ-796 A).
 
 ## NEXT SESSION (the ONE ordered list; NEXUS and STATUS point here)
 1. **Tue 12/01 after about 21:30 ET, or Wed 12/02 07:00 ET at the latest: FIRMS Ghawar night 4** with `research/2026-12-01_ghawar-firms-baseline/` scripts (or the 7-day CSV method). VIIRS night passes about 21:00–23:30Z (16:00–18:30 ET). Count by the 12/1 note rule (≥100 MW and ≥10× the 60-night median; baseline Uthmaniyah box about 10 MW). Night 4 elevated = outside every precedent but 2019. Two consecutive clear night passes at baseline = episode over. Send PROME the count with pass times (D:L1348). Then Aramco newsroom, SPA, Energy Ministry, SABIC force majeure.
-2. **Wed 12/02 10:30 ET: WPSR week 11/27** (TRACKER lines 1–6 now carry week 11/20 as the baseline; the routine fires 11:08 ET). BRT-31 window-end label; BRT-34 fourth print. Combo reviews gulf-flow-basis, diesel-buffer, paper-physical-gap, gulf-access-cost the same day. Settle-window read again 14:28–14:30 ET (line 11 BZG27−BZJ27 if BZJ27 prints; if not, record NOT MEASURABLE again and consider whether line 11 needs a liquid third month, a question for the REGISTRY owner pass, not a quiet re-key).
-3. **Fri 12/04: WQ-781 A ruling** (dollar contract roll): encode then; packet still in `inbox/`. **After 15:30 ET: COT #17** (as-of 12/01): a fall of 16,904 or more (to 118,325 or below) = joint NO-VERDICT. `cot_grade.py --expect 2026-12-01`; cross-check the CFTC API.
-4. **Mon 12/07: first DXY read on `DXZ26.NYB`**; four-week rule met if above 104.405. **Mon 12/14: DXZ26 last trade** (roll per WQ-781).
-5. **Baker Hughes prints Fri 12/04;** the leg waits for Will's refused-source list (PROME, 12/07); do not run it.
-6. **12/08: prune** the EU GAS STORAGE CATALYSTS row (fired and graded 12/01).
-7. **Daily:** Yanbu loadings (BRT-32 letter); Ras Tanura (CNN 11/27 single source vs weekend satellite relay, both unverified) and Jazan restart; El Segundo run-state.
-8. **Next session, from the 12/01 key-file audit** (reports: `research/2026-12-01_key-file-audit/`): (a) INCIDENTS status at primary: RF-009 Kirishi (the 3/26 outage ended before the 5/05 and 8/30 halts), RF-039 Jazan (offline basis says MEASURED; RF-060 has the ministry saying only 'some operations' suspended), RF-014 Mina Al-Ahmadi (ACTIVE on 4/03 evidence; June reports of a return to full refining), RF-013 Ufa (about 21 kb/d on one unit against a 500 kb/d hub row); RF-008 Port Arthur PARTIAL_RESTART vs Valero normal throughput. (b) `pending_receipts.py` reads TRADE's frozen table (flags three expired option rows forever): point it at live rows only. (c) Three broad HY OAS REGISTRY rows are LIQUID's metric: propose retirement. (d) TRADE.md lines 7, 16, 43 carry 10/26 shipping and sold-VLO rules as current: banner as history. (e) CHANGELOG 11/12 and 11/18 entries sit at the bottom against 'add above'. (f) USO short-interest docket row (10/26) ungraded. Four rule items went to PROME for Will (veto base, F-a fallback [WITHDRAWN 16:5x: fails L05; see the 12/01 reply to PROME], BRT-07, Path-B successor). (g) REGISTRY `last_verified` column: 29 of 30 live rows past their own budget (audit C6). (h) Add a 'Last real data refresh' header to INCIDENTS and REGISTRY (C12). (i) REFERENCE_TABLES pointers (C13: October STEO named as current; charter step 4 describes content withdrawn 9/08).
-3a. ✅ WQ-796 RULED A (Will 16:57 ET, this session): the hold on rule 6 / REGISTRY ⑤ is lifted; citation added.
-3b. **By Fri 12/04 (TAKEN from PROME's DOCKET row, PROME verifies at the diff): Brent continuous-ticker re-key** in `thresholds.py` and `instrument_check.py`: print the pinned named contract beside every `BZ=F` reading and grade Brent levels on the pin (REGISTRY header ①, 9/28 rule); re-key the `yf:BZ=F` rows. No level moves.
-9. **Carried, undated:** INCIDENTS rows await a restart report or operator statement (12 ACTIVE past 60d); Kirishi 8/30 KINEF row owed on a primary. TSA from 11/13; USO observations and short interest; LESSONS_INDEX nudge; TANKER-LIVENESS first live check.
+2. **Wed 12/02 10:30 ET: WPSR week 11/27** (TRACKER lines 1–6 carry week 11/20 as the baseline; the routine fires 11:08 ET). BRT-31 window-end NO-VERDICT label (live session applies it); BRT-34 fourth print; SPR (still drawing?). Combo reviews gulf-flow-basis, diesel-buffer, paper-physical-gap, gulf-access-cost, us-fuel-policy. Settle-window read 14:28–14:30 ET; F-a only on a valid window read.
+3. **Wed 12/02: find the end date of the current SPR drawdown** (DOE / SPR office notices; exchange or sale, volume, delivery window). When it ends, about 0.4 mb/d leaves the market: an undated upside factor named to Will and TERRY 12/01.
+4. **Fri 12/04:** WQ-781 A encode (dollar contract roll; packet in `inbox/`). **Brent continuous-ticker re-key** in `thresholds.py` and `instrument_check.py` (TAKEN from PROME's DOCKET row; print the pinned contract beside every `BZ=F` reading, grade on the pin, re-key `yf:BZ=F` rows; no level moves; PROME verifies at the diff). **69th JMMC row** retry (opec.org 403 on 12/01; on a refusal record NOT MEASURABLE at primary and use a wire). **After 15:30 ET: COT #17** (as-of 12/01): a fall of 16,904 or more = joint NO-VERDICT; `cot_grade.py --expect 2026-12-01`; cross-check the CFTC API. Baker Hughes prints; the leg waits for Will's refused-source list (PROME 12/07).
+5. **Mon 12/07: first DXY read on `DXZ26.NYB`**; four-week rule met if above 104.405. **Mon 12/14: DXZ26 last trade** (roll per WQ-781).
+6. **12/08: prune** the EU GAS STORAGE row (graded 12/01). Yanbu-bypass combo review 12/08.
+7. **Daily:** Yanbu loadings (BRT-32); Ras Tanura (CNN 11/27 single source vs weekend satellite relay, both unverified); Jazan restart; El Segundo run-state.
+8. **Audit queue (BRENT's, evidence in the reports):** (a) INCIDENTS status at primary: RF-009 Kirishi, RF-039 Jazan, RF-014 Mina Al-Ahmadi, RF-013 Ufa, RF-008 Port Arthur. (b) `pending_receipts.py` reads TRADE's frozen table: point it at live rows. (c) Three broad HY OAS REGISTRY rows are LIQUID's metric: propose retirement. (d) TRADE line 43 still names sold-VLO context (lines 7 and 16 done 12/01). (e) CHANGELOG 11/12 and 11/18 entries out of order. (f) USO short-interest row (10/26) ungraded. (g) REGISTRY `last_verified` column stale on 29 of 30 live rows. (h) 'Last real data refresh' headers for INCIDENTS and REGISTRY. (i) REFERENCE_TABLES pointers.
+9. **Optional drafts, Will's call (PROME registers each only when a draft exists; nothing registers without Will):** (1) Path-B phase-transition successor to BRT-31 (BRENT's recommendation); (2) F-a re-specified on M1−M2 with a base-rate build; (3) BRT-07's three definitions with the reopening instrument named.
+10. **Carried, undated:** Kirishi 8/30 KINEF row owed on a primary; TSA from 11/13; USO observations (last real data 10/19); TANKER-LIVENESS first live check.
 
 ## OPEN THREADS / WATCHES
-- 🔴 Saudi supply: Ghawar flaring night 3 counted, night 4 pending; day passes 12/01 up to 632.0 MW whole-field. Cause and crude effect UNKNOWN; no Aramco or SPA statement (search 14:2x ET 12/01). Tells: an operator statement with a volume; ethane or gas force majeure; Ras Tanura or Ju'aymah loadings; Brent−WTI February past $10 (now +9.55); M1−M3 past +5.76.
-- 🔴 IRGC three-tanker mine claim (12/01): CLAIM only (FALCON grade 12:15 and 13:36 ET); priced anyway (about +4.5%). A named hull with UKMTO or owner confirmation would be the change.
-- 🟠 OPEC+: no lever before 6 June 2027 or an earlier call.
-- 🟠 Diesel: January crack about $71 (HOF27×42 − CLF27, vendor 15:22 ET 12/01) vs TERRY's $95 condition.
-- 🟡 Managed-money shorts near the ledger high (135,229 vs 137,797).
-- 🟡 Price base case given to Will 11/30 23:5x EST (unscored, not registered; BZG27 then 91.88): next 2–4 weeks, about 60% February Brent holds roughly $85–97 with the curve backwardated; about 25% above $100 at some point (trigger: a confirmed Saudi crude loss); about 15% below $85. Now 94.78: inside the band, upper half.
-- 🟡 Forward view (unscored, note § 8): about 55% Ghawar heat still elevated 12/3 and back by 12/8; 30% back by 12/3; 15% elevated past 12/8.
+- 🔴 Saudi supply: Ghawar flaring night 3 counted, night 4 pending; cause and crude effect UNKNOWN; no Aramco or SPA statement. Tells: an operator statement with a volume; gas or ethane force majeure; Ras Tanura or Ju'aymah loadings; Brent−WTI February past $10 (now +9.55, February-matched on the 12/01 window; the wire settles 94.79 / 86.41 are different months and are not differenced); M1−M3 past the +4.61 event base on a daily-close comparison (WQ-795/796).
+- 🔴 Iran: IRGC mine claim CLAIM only; AP Israel near-strike report (denied); reported end of US deal pursuit. HAWK and FALCON grade; BRENT reads price and flow.
+- 🟠 Buffers thinnest of the year: SPR lowest since Aug 1982, drawing about 3M bbl a week; OPEC+ lever parked to 6 June 2027; spare 0.01–0.45 mb/d. A confirmed loss transmits harder than earlier this year.
+- 🟠 Diesel: January crack about $71 (vendor 15:22 ET 12/01) vs TERRY's $95 condition.
+- 🟡 NYMEX WTI managed-money shorts near the ledger high (135,229 vs 137,797), JOINT NOT-SPENT.
+- 🟡 Unscored forward view (revised 18:0x ET 12/01, THESIS): about 45% half the 12/01 gain fades by about 12/05; 35% holds mid-$90s; 20% tests $100 on a confirmed hit, strike or Saudi loss. Ghawar duration view unchanged (note § 8): 55% elevated 12/3 and back by 12/8; 30% back by 12/3; 15% past 12/8.
 
 ## POSITION DECISIONS PENDING
-- None from BRENT. Position record is FORGE/STATUS (PROME). No card: no line crossed; EU storage is SAM's and DEWEY's to judge for tradeability (no crude transmission).
+- None from BRENT; nothing armed (BG-02 unmet, WQ-192 stands). TERRY upside-tail read pending (NOT-FIRED card or no card; Will decides). Position record: FORGE/STATUS (PROME).
 
 ## MAIL STATE
-- Inbox: 1 (WQ-781 ruling, deferred to 12/04). This session: 2 consumed (WALTER 024 and ORACLE oil-supply-leg-ended, both noted), 2 board-log rows, 2 files moved.
-- Outbox: none written. Cross-desk: NEXUS SENDING row to SAM, DEWEY, PROME, TERRY.
+- Inbox: 1 (WQ-781 ruling, deferred to 12/04). This session: 6 files consumed (WALTER 024, 041, 042; ORACLE oil-supply-leg; PROME audit read; PROME WQ-795 ruling), all logged in `board_log.tsv` and moved.
+- Outbox: none. Sent direct: PROME key-file-audit packet; TERRY upside-tail packet; messages to PROME and WALTER.

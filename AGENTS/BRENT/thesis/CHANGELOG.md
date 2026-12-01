@@ -1,3 +1,7 @@
+## 2026-12-01 evening (2) — buffers framing added to the current assessment; unscored forward view revised 55/30/15 → 45/35/20; v5.13 unchanged
+
+Old: forward view built on one driver (the IRGC mine claim) fading or confirming. New: three reported drivers, two of which do not fade on a non-confirmation, so less weight on a fade; and the assessment now states that every buffer is thin at once (SPR lowest since Aug 1982, OPEC+ lever parked, spare 0.01–0.45 mb/d, WTI shorts near the ledger high), so a confirmed loss would transmit harder. Unscored; no row; no gate moved.
+
 ## 2026-12-01 evening — 12/01 move: cause widened from one to three reported drivers; v5.13 unchanged
 
 Old: the current assessment attributed the 12/01 rise to the IRGC mine claim. New: three reported drivers, none established (IRGC mine claim; AP report Israel nearly struck Iran, denied by Israel; reported end of US pursuit of an Iran deal). Reported Brent settle 94.79 (secondary) matches the window proxy 94.78. The risk-premium reading (flat near spread) is unchanged. Source: WALTER card SIG-W-20261201-041 row 7 and a wire search.

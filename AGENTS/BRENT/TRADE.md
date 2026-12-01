@@ -4,7 +4,7 @@
 
 **Position evidence reconciled October 26:** superseded; verbatim → [rotation](archive/TRADE_rotation_2026-11-14.md) set a.
 
-**Authority recovered:** WQ192 STAND DOWN remains. WQ386/420 cover only the original VLO share, December observations October15–November19; prior established exits survive. Two added shares' management scope remains UNKNOWN; former scale instruction TERMINAL. The [WQ420 Approved exact insert](../../PROME/proposals/2026-10-11_wq418-420-RULED.md#approved-exact-insert) governs precision and [14:28,14:30) proxy selection; read it completely before any grade. PROME L684 installation acceptance was already complete October14 ([receipt](audits/2026-10-14_consistency-sweep/owner-acceptance-receipt.json)), not a holding grade. Complete decision read paths below remain binding; no new source/holding grade made. October14 USO December screen remains dated research only. [Startup receipt](audits/2026-10-20_startup/receipt.json).
+**Authority (current 2026-12-01):** WQ-192 STAND DOWN remains (lifted only in Will's own words). The VLO amendments WQ-386/420 are DISCHARGED (share sold 11/5); the WQ-420 crack-basis rule below survives. Prior authority line, with its VLO scope text, rotated verbatim → [archive](archive/TRADE_rotation_2026-12-01.md).
 
 ### WQ-386 — approved amendment applied to original held VLO ×1
 
@@ -13,7 +13,7 @@
 
 ## CURRENT STANCE (THESIS v5.13; v5.8 numerical calibration retained)
 
-Thesis and calibration: [THESIS](thesis/THESIS.md). **WAIT; WQ-189/192 STAND DOWN; no live deploy gate or discretionary arm.** BG-02 remains binding (WQ-755 A, Will 2026-11-25, verbatim "still in force"; the 9/25 lapse was instance (4)'s alone). FALCON’s October 26 committed report resolves an old BULKER casualty; current tanker-disablement/fire relays establish no new confirmed cargo or Gulf-throughput loss. No head-clause match is established from these reports. Policy legB1 remains binding; the [October5 search](research/2026-10-05_market-open/REPORT.md) and [September28 sensitivities](research/2026-09-28_us-diesel-export-ban-risk.md) retain their dates, not a current policy clearance. Current OMR/shipping/option evidence is linked below; no new holding grade.
+Thesis and calibration: [THESIS](thesis/THESIS.md). **WAIT; WQ-189/192 STAND DOWN; no live deploy gate or discretionary arm.** BG-02 remains binding (WQ-755 A, Will 2026-11-25, verbatim "still in force"; the 9/25 lapse was instance (4)'s alone). **Live context 2026-12-01:** no confirmed cargo or Gulf-throughput loss. IRGC three-tanker mine claim CLAIM only (FALCON); AP report Israel nearly struck Iran (denied); Ghawar flaring cause unknown, no Aramco statement. Buffers thin: US SPR lowest since Aug 1982, OPEC+ lever parked to 6 June 2027, deliverable spare 0.01–0.45 mb/d. BRENT asked TERRY 12/01 for a tradeability read on the upside tail (NOT-FIRED by construction while BG-02 is unmet and WQ-192 stands; Will decides). R-CURVE-VETO base per event (WQ-795 A) compared daily close to daily close (WQ-796 A): rule 6 below. Prior stance line (October 26 FALCON context) rotated verbatim → [archive](archive/TRADE_rotation_2026-12-01.md).
 
 ### Dated expression comparison
 

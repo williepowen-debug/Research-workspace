@@ -1,0 +1,9 @@
+# TRADE.md lines rotated 2026-12-01 18:03 EST (key-file audit B11)
+
+PAYLOAD RULE: everything after `--- PAYLOAD ---` to end of file, excluding the single trailing newline; two lines joined by one blank line, verbatim.
+BYTES (UTF-8): 1607 · crc32 ac74a44d
+
+--- PAYLOAD ---
+**Authority recovered:** WQ192 STAND DOWN remains. WQ386/420 cover only the original VLO share, December observations October15–November19; prior established exits survive. Two added shares' management scope remains UNKNOWN; former scale instruction TERMINAL. The [WQ420 Approved exact insert](../../PROME/proposals/2026-10-11_wq418-420-RULED.md#approved-exact-insert) governs precision and [14:28,14:30) proxy selection; read it completely before any grade. PROME L684 installation acceptance was already complete October14 ([receipt](audits/2026-10-14_consistency-sweep/owner-acceptance-receipt.json)), not a holding grade. Complete decision read paths below remain binding; no new source/holding grade made. October14 USO December screen remains dated research only. [Startup receipt](audits/2026-10-20_startup/receipt.json).
+
+Thesis and calibration: [THESIS](thesis/THESIS.md). **WAIT; WQ-189/192 STAND DOWN; no live deploy gate or discretionary arm.** BG-02 remains binding (WQ-755 A, Will 2026-11-25, verbatim "still in force"; the 9/25 lapse was instance (4)'s alone). FALCON’s October 26 committed report resolves an old BULKER casualty; current tanker-disablement/fire relays establish no new confirmed cargo or Gulf-throughput loss. No head-clause match is established from these reports. Policy legB1 remains binding; the [October5 search](research/2026-10-05_market-open/REPORT.md) and [September28 sensitivities](research/2026-09-28_us-diesel-export-ban-risk.md) retain their dates, not a current policy clearance. Current OMR/shipping/option evidence is linked below; no new holding grade.
