@@ -79,3 +79,7 @@ Inbox and `inbox/WALTER/` empty; origin 0 incoming. boot.py rerun: KEV v2026.11.
 | Crypto (PeckShield, 64 November hacks) | below the WQ-589 bar; Binance already 055 | none |
 
 Not WALTER-routed: the VSoft/FIS item was self-found, so WALTER's board may not hold it.
+
+## 11. WALTER card SIG-W-20261201-039 (VSoft, carded from section 10's lead), 17:0x EST
+
+Re-searched (three queries; two credit-union notice pages, one a September Sharetec notice, one 404). Nothing new: cause not established, no affected-CU count, no VSoft statement, FIS only as relayed, VSoft restoration unreported. One search summary pins FIS's account-maintenance wording on VSoft, a conflation; the CU Daily text keeps them separate. 094 note added, REPORTED; no packet (no confirmed victim; WALTER informed REGINALD, LIQUID and GIBBS). Reply to WALTER by SendMessage.
