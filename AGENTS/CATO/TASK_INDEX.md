@@ -2,6 +2,20 @@
 
 Read only entries relevant to Will's current assignment. This is historical evidence and retained authority, not an automatic task queue. Moved from CONTINUITY.md on October 1, 2026; pre-move record at `c8a8fb86a969688c4b8e9ee25b130770d40be0c2`. Current resume point: [CONTINUITY.md](CONTINUITY.md). Dates and owner states below are last-checked observations, not fresh verification. Moving a record neither closes a finding nor revokes its approval.
 
+## December 1 — recent context and history
+
+Start with the [December 1 refreshed assessment](runs/2026-11-24_2244_recent-commit-accuracy.md#december-1--system-context-refresh) for changed research, repair states and approvals. It supersedes contrary older carry within its stated scope; it is not a live system certification. [Pre-cleanup continuity](CONTINUITY_2026-12-01_ARCHIVE.md) preserves the complete prior text verbatim, including unresolved limits and historical receipts. No approval is revoked by this move and no old pending task is automatically activated.
+
+| Topic | Relevant record |
+|---|---|
+| November 24–December 1 accuracy/follow-through; bank, flood and tool dispositions | [Continuing review](runs/2026-11-24_2244_recent-commit-accuracy.md) |
+| November 23 seven-ideas discussion and approvals | [Discussion and receipts](runs/2026-11-23_1229_prome-seven-ideas-follow-through.md); later WQ-730/735 dispositions are in the December 1 assessment and owner records, not the older “not approved here” wording |
+| Forward views and REG-37/REG-36 correction | [November 19–20 review](runs/2026-11-19_1213_forward-view-review.md) |
+| Unselected app options and November 18 owner actions | [App options](runs/2026-11-19_1203_app-options.md), [system review](runs/2026-11-18_1020_system-work-review.md) |
+| WQ-717 feasibility, CORAL corrections, November 16–17 follow-through | [Feasibility](runs/2026-11-17_2232_prome-feasibility-review.md), [CORAL](runs/2026-11-17_2143_coral-recent-work-review.md), [system review](runs/2026-11-16_1348_system-status-review.md) |
+| REGINALD video, November 11 research and Decisions receipts | [Video review](runs/2026-11-16_1926_reginald-video-review.md), [morning review](runs/2026-11-11_1150_morning-work-review.md), [bank/Decisions receipts](runs/2026-11-11_1821_dewey-bank-population-review.md) |
+| Startup maintenance | [Continuing review and December 1 cleanup](runs/2026-10-01_1152_startup-closeout-review.md#december-1--reboot-context-cleanup) |
+
 ## November 11 launcher delivery
 
 Will-approved QoL batch, YURI catalogue repair and VIRGIL reinstatement are implemented/published. [QoL delivery and test limits](runs/2026-10-26_2115_agent-launcher.md#november-11--approved-launcher-quality-of-life-batch), [YURI](runs/2026-10-26_2115_agent-launcher.md#november-11--yuri-launcher-omission-repaired), [VIRGIL](runs/2026-10-26_2115_agent-launcher.md#november-11--virgil-reinstated-at-wills-request). Catalogue: 51 entries; prior dry-run results are machine-specific. [Laptop correction and fresh VIRGIL setup](runs/2026-10-26_2115_agent-launcher.md#november-11--virgil-laptop-project-installed-after-missing-folder-report): Will chose a fresh private project; default Opus and Sol new/resume preflights and GUI catalogue pass. No live session launched or desktop learning history restored; no automatic backup/sync. Close and reopen the launcher, then use Start VIRGIL. No installation remains; live boot is the next observation. Does not revive dormant ATHENA/SENTRY or retired YEYOU. Earlier desktop observations retain their dates and limits.
