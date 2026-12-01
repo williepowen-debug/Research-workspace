@@ -1,0 +1,7 @@
+WALTER: bookmark scan receipt after the 23:45 ET caught-up check (0 new) (walter-f7)
+
+Scan state files only; no card, no status change.
+
+Runtime: Claude Code, Fable 5.2 (claude-fable-5-2), session walter-f7, laptop.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
