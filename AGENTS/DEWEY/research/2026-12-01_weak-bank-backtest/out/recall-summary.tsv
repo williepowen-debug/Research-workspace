@@ -1,0 +1,79 @@
+era_by_closing	set	failures	failures_with_no_report_in_data	flagged_ever_before_close	flagged_in_last_report	flagged_in_last4_quarter_ends	flagged_in_last8_quarter_ends	flags_only_within_60d_of_close	median_first_entry_lead_q
+ALL	1a_rbc_reporters	555	0	524	417	521	523	12	6
+ALL	1b_below_adequate	555	0	515	507	513	514	29	4
+ALL	1c_below_undercap	555	0	490	483	488	489	56	2
+ALL	1d_critical_proxy	555	0	395	383	392	393	108	2
+ALL	2_texas	555	0	519	513	516	516	29	5
+ALL	3_qloss	555	0	540	439	535	540	7	6
+ALL	4_brokered_thin	555	0	302	96	183	240	1	12
+ALL	any	555	0	542	540	542	542	3	10
+ALL	era_any	555	0	542	540	542	542	3	10
+ALL	conc50_G1G2	555	0	3	1	2	2	0	6
+ALL	conc25_G1G2	555	0	11	4	7	7	3	3
+ALL	conc50_G3	555	0	163	18	68	109	16	6
+ALL	conc25_G3	555	0	169	18	68	110	16	6
+2006-2007	1a_rbc_reporters	3	0	2	2	2	2	0	3
+2006-2007	1b_below_adequate	3	0	2	2	2	2	0	3
+2006-2007	1c_below_undercap	3	0	1	1	1	1	0	1
+2006-2007	1d_critical_proxy	3	0	0	0	0	0	0	
+2006-2007	2_texas	3	0	2	2	2	2	0	3
+2006-2007	3_qloss	3	0	2	2	2	2	0	4
+2006-2007	4_brokered_thin	3	0	2	2	2	2	0	6
+2006-2007	any	3	0	2	2	2	2	0	6
+2006-2007	era_any	3	0	2	2	2	2	0	6
+2006-2007	conc50_G1G2	3	0	0	0	0	0	0	
+2006-2007	conc25_G1G2	3	0	0	0	0	0	0	
+2006-2007	conc50_G3	3	0	0	0	0	0	0	
+2006-2007	conc25_G3	3	0	0	0	0	0	0	
+2008-2012	1a_rbc_reporters	465	0	444	346	442	444	10	5
+2008-2012	1b_below_adequate	465	0	438	432	437	438	26	3
+2008-2012	1c_below_undercap	465	0	415	410	414	415	52	2
+2008-2012	1d_critical_proxy	465	0	333	329	333	333	98	2
+2008-2012	2_texas	465	0	444	442	444	444	26	4
+2008-2012	3_qloss	465	0	460	375	456	460	6	6
+2008-2012	4_brokered_thin	465	0	263	87	173	225	1	11
+2008-2012	any	465	0	462	460	462	462	2	9
+2008-2012	era_any	465	0	462	460	462	462	2	9
+2008-2012	conc50_G1G2	465	0	1	0	0	0	0	13
+2008-2012	conc25_G1G2	465	0	8	3	5	5	3	3
+2008-2012	conc50_G3	465	0	128	18	68	109	16	4
+2008-2012	conc25_G3	465	0	129	18	68	110	16	4
+2013-2022	1a_rbc_reporters	71	0	68	60	68	68	0	15
+2013-2022	1b_below_adequate	71	0	68	67	68	68	1	10
+2013-2022	1c_below_undercap	71	0	68	67	68	68	2	6
+2013-2022	1d_critical_proxy	71	0	59	51	56	57	8	2
+2013-2022	2_texas	71	0	66	62	63	63	1	13
+2013-2022	3_qloss	71	0	68	53	67	68	0	18
+2013-2022	4_brokered_thin	71	0	33	4	5	10	0	24
+2013-2022	any	71	0	68	68	68	68	0	23
+2013-2022	era_any	71	0	68	68	68	68	0	23
+2013-2022	conc50_G1G2	71	0	1	0	1	1	0	2
+2013-2022	conc25_G1G2	71	0	2	0	1	1	0	34
+2013-2022	conc50_G3	71	0	32	0	0	0	0	17
+2013-2022	conc25_G3	71	0	34	0	0	0	0	17
+2023 deposit runs	1a_rbc_reporters	3	0	0	0	0	0	0	
+2023 deposit runs	1b_below_adequate	3	0	0	0	0	0	0	
+2023 deposit runs	1c_below_undercap	3	0	0	0	0	0	0	
+2023 deposit runs	1d_critical_proxy	3	0	0	0	0	0	0	
+2023 deposit runs	2_texas	3	0	0	0	0	0	0	
+2023 deposit runs	3_qloss	3	0	0	0	0	0	0	
+2023 deposit runs	4_brokered_thin	3	0	0	0	0	0	0	
+2023 deposit runs	any	3	0	0	0	0	0	0	
+2023 deposit runs	era_any	3	0	0	0	0	0	0	
+2023 deposit runs	conc50_G1G2	3	0	0	0	0	0	0	
+2023 deposit runs	conc25_G1G2	3	0	0	0	0	0	0	
+2023 deposit runs	conc50_G3	3	0	0	0	0	0	0	
+2023 deposit runs	conc25_G3	3	0	0	0	0	0	0	
+2023-2026 other	1a_rbc_reporters	13	0	10	9	9	9	2	7
+2023-2026 other	1b_below_adequate	13	0	7	6	6	6	2	5
+2023-2026 other	1c_below_undercap	13	0	6	5	5	5	2	4
+2023-2026 other	1d_critical_proxy	13	0	3	3	3	3	2	1
+2023-2026 other	2_texas	13	0	7	7	7	7	2	4
+2023-2026 other	3_qloss	13	0	10	9	10	10	1	33
+2023-2026 other	4_brokered_thin	13	0	4	3	3	3	0	61
+2023-2026 other	any	13	0	10	10	10	10	1	61
+2023-2026 other	era_any	13	0	10	10	10	10	1	61
+2023-2026 other	conc50_G1G2	13	0	1	1	1	1	0	6
+2023-2026 other	conc25_G1G2	13	0	1	1	1	1	0	6
+2023-2026 other	conc50_G3	13	0	3	0	0	0	0	66
+2023-2026 other	conc25_G3	13	0	6	0	0	0	0	66

@@ -1,0 +1,2 @@
+# 2006-2018 raw FDIC pulls (36 MB) stay local; metas with payload hashes are committed and pull_hist.py re-fetches them.
+fdic/fdic-*.json.gz

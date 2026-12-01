@@ -1,0 +1,7 @@
+{
+ "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20160930&fields=CERT%2CREPDTE%2CRBCT1&limit=10000&format=json&sort_by=CERT&sort_order=ASC",
+ "retrieved_utc": "2026-12-01T03:32:39.242447+00:00",
+ "rows": 6051,
+ "total": 6051,
+ "sha256_payload": "4f13092326e4131151fcc6a040a0d7f07fa6490330e3912e1952752fdd20c358"
+}

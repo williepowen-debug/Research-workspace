@@ -1,0 +1,7 @@
+{
+ "url": "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20081231&fields=CERT%2CNAME%2CREPDTE%2CSTALP%2CBKCLASS%2CASSET%2CEQ%2CINTAN%2CLNATRES%2CNCLNLS%2CORE%2CNETINCQ%2CBRO%2CDEP%2CRBC%2CRBCRWAJ%2CRBC1RWAJ%2CIDT1CER%2CRBC1AAJ%2CLNLSGR&limit=10000&format=json&sort_by=CERT&sort_order=ASC",
+ "retrieved_utc": "2026-12-01T03:38:03.979663+00:00",
+ "rows": 8395,
+ "total": 8395,
+ "sha256_payload": "19ef5bb18fb366137dd09f9ddebd5378090ab81a990ca4da5b4b2a0dc427ed03"
+}
