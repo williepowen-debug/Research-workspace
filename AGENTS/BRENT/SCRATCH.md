@@ -27,6 +27,7 @@
 - 🟠 OPEC+: no lever before 6 June 2027 or an earlier call.
 - 🟠 Diesel: January crack $72.27 (22:35 ET 11/29, not re-read) vs TERRY's $95 condition.
 - 🟡 Managed-money shorts near the ledger high (135,229 vs 137,797).
+- 🟡 Price base case given to Will 11/30 23:5x EST (unscored, not registered; tape BZG27 91.88 vendor 23:42 ET): next 2-4 weeks, about 60% February Brent holds roughly $85-97 with the curve still backwardated; about 25% above $100 at some point (trigger: a confirmed Saudi crude loss, no OPEC buffer); about 15% below $85 (Ghawar clears, weak demand prints, Iran de-escalation). Thesis v5.13 itself carries no price target.
 - 🟡 Forward view (unscored, note § 8): about 55% Ghawar heat still elevated 12/3 and back by 12/8; 30% back by 12/3; 15% elevated past 12/8.
 
 ## POSITION DECISIONS PENDING
