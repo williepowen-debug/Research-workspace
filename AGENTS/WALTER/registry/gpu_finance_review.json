@@ -1527,6 +1527,24 @@
         "2026-11-30"
       ],
       "closed": "2026-11-30T14:52:40Z"
+    },
+    "gpu:22f4c6fa6706": {
+      "title": "Big, Safe Stocks? Ranking the Stock Market’s Generals - Cassandra Unchained | Michael Burry",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: Burry Substack ranking of large 'safe' stocks, no GPU financing subject in the title; the TradingView relay goes on the 12/1 small-items card for HENRY",
+      "days": [
+        "2026-12-01"
+      ],
+      "closed": "2026-12-01T02:55:12Z"
+    },
+    "gpu:192f31b7b959": {
+      "title": "Arcana interest-free installments up to 36 months… Renault Korea goes all-out with year-end promotions - 스타뉴스",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: Renault Korea car installment promotion, keyword noise",
+      "days": [
+        "2026-12-01"
+      ],
+      "closed": "2026-12-01T02:55:12Z"
     }
   }
 }

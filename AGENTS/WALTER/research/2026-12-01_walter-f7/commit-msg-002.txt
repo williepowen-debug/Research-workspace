@@ -1,0 +1,13 @@
+WALTER: card 20261201-002 Asia Dec 1 releases; calendar catch-up record (walter-f7)
+
+Card SIG-W-20261201-002 PRIORITY: Korea November exports (preliminary,
+secondary read), China private manufacturing PMI 51.6 (relay), Japan MOF
+July to September capex and profits (issuer file), Japan PMI final.
+ACTION VULCAN, ZHAO, SAM; INFO HENRY, ISHM; RED by BOARD.
+Step 7i record: CALENDAR-RECONCILIATION.tsv, 12 rows, window
+2026-11-30T15:31:23Z to 2026-12-01T02:54Z.
+Also: DOORBELL_LOG three L1-UNKNOWN rows; two GPU review items closed NOTE.
+
+Runtime: Claude Code, Fable 5.2 (claude-fable-5-2), session walter-f7, laptop.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
