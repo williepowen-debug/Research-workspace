@@ -6,6 +6,8 @@
 
 ## VX-CREED-1.01 — Office CMBS Delinquency
 
+**2026-12-01:** Nov 11.87 (−46bp) on Table 2 (Oct 12.33 and Sep 12.16 unrevised; 3-mo 12.00, 6-mo 11.53, 12-mo 11.68). First print at or below 12 since `CREED-T-01a` FIRED (effective 11/2); the row carries no exit clause, so the FIRED state stands as written (an exit clause is Will's, asked 12/01). Trepp: "cures outweighed new delinquencies". Largest cure (all types) $470M ALEN 2021-ACEN One & Three Allen Center, Houston office, NPMB → PMB, more than seven months past its 4/9 fully extended maturity, still in SS. New office delinquencies named: One SoHo Square $272.2M of $785M (matures 8/2028, modification sought), 540 West Madison $216.5M (hard maturity). Those three net about +$19M, so the −46bp is unnamed office cures; the office universe is not printed, so the dollar size of the fall is bracketed (about $0.4B to $1.0B on the $116B–$226B universe range of `KB-CREED-095`, CREED arithmetic). Wilshire Courtyard is not named. CMBS 2.0+ office 11.80 (−43) is a different cell. `PRED-CREED-014` RESOLVED-FALSE. `KB-CREED-149`.
+
 **2026-11-05:** Oct 12.33 (+17bp) on Table 2: `CREED-T-01a` FIRED, effective 11/2, graded at `registry/PREREG_2026-11_TREPP_PRINT.md` §6. Jan-26 12.34 stays the high. +17bp largely the Wilshire Courtyard round trip (`KB-CREED-095`). CMBS 2.0+ 12.23 is a different cell. Prior hot cell: Sep 12.16 (+16bp) leg 1.
 *moved verbatim 2026-09-26, crc32 `78275170`, 1288 B*
 
@@ -329,6 +331,8 @@ SREIT (Starwood Real Estate Income Trust) 8-K, effective 2026-04-29, SEC accessi
 **VX.tsv line-2 PRIOR chain, moved verbatim 2026-10-30 (read-cap rotation):** PRIOR: 2026-10-21 -- TREPP SEPTEMBER 2026 DQ + SS graded (PRIMARY-READ at WALTER's archived hubfs PDFs): rows 1.01-1.06, 2.01-2.03, 3.01, 3.04 (3.05 not extendable: no $ base printed) + VX-7.01 10/21 close -11.48 TR (s8a_relative, L546 rounding fix in). PRIOR: 2026-09-30 -- VX-7.01 9/30 close (-9.14 TR, ORANGE; reproduced 3x) + VX-10.02 equity-leg citation refreshed. PRIOR: 2026-09-29 -- rows 1.01-1.06 source cells, 1.02 + 4.02 status (CATO CW2), 4.02/4.03 Q2 FDIC, 9.03 column fix, 9.01/10.05 MBA Q2, 7.01 9/29 close. PRIOR: 2026-09-28 -- VX-7.01 S8a recompute (9/28 close -10.48pp TR, still past the band; inside noise). PRIOR: 2026-09-26 -- CRE lender cohort census (10.01/10.03/10.04) + fund-gate census with positive control (5.03) + VX-7.01 T-08a FIRE + AUGUST 2026 TREPP SPECIAL SERVICING (pub 9/14) + full AUGUST DQ PDF read at trepp.com/hubfs: VX-2.01/2.02/2.03/3.01/3.04 refreshed, 3.02/3.05 annotated, 1.01 history corrected (Feb 11.20 not 11.40); CREED-T-01b NOT FIRED at 16.90. PRIOR: 2026-09-02 August DQ headline table.
 
 ## VX-SOURCES
+
+- VX-CREED-1.01 to 1.06, 3.01, 3.04, 3.05 (Nov-2026 values, refreshed 2026-12-01): Trepp CMBS Delinquency Report, November 2026, full public PDF `https://www.trepp.com/hubfs/Trepp%20CMBS%20Delinquency%20Report%20November%202026.pdf` (5 pp, 10,079,923 B, sha256 `a8698bf87508b9282b386bfbe2fd2f98d378ebd644f3679556f236b45eadaedf`), fetched 2026-12-01 14:17 ET with the default client (no challenge, no form) -- PRIMARY-READ by CREED (pdftotext -layout; page 3 rendered, Table 2 anchored on Oct 12.33 / Sep 12.16 / overall Oct 7.87). Not archived in-repo (WALTER's sources directory is WALTER's).
 
 **Full Source cells moved verbatim from VX.tsv 2026-10-30 (read-cap rotation; the hot cell keeps a short form):**
 

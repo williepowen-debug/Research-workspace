@@ -75,6 +75,12 @@
 
 ## CREED-T-01a
 
+*Moved verbatim from the THRESHOLDS.tsv band_status cell 2026-12-01 (hot cell keeps current state only):*
+
+```text
+*** PRIOR STATE: *** STATE 2026-10-22: LEG 1 OF 2 -- Sep office DQ 12.16 [Trepp, PRIMARY-READ, graded 10/21 on PREREG_2026-10]; the October print (~early Nov) FIRES at >= 12.01, resets at <= 12.00 (registry/PREREG_2026-11_TREPP_PRINT.md). Band/op/value/sustain UNTOUCHED. *** PRIOR STATE: *** STATE 2026-09-26: unchanged since the 9/02 grade (Aug 12.00, NOT FIRED, 0 of 2 legs). History check: Jan-26 12.34 now PRIMARY-READ (Trepp lookback) -- a fire would be a RETURN; Feb-26 was 11.20 not 11.40 (KB-CREED-035). Next deciding print ~2026-10-01.
+```
+
 ```text
 *** STATE 2026-09-26: unchanged since the 9/02 grade (Aug 12.00, NOT FIRED, 0 of 2 legs). History check: Jan-26 12.34 now PRIMARY-READ (Trepp lookback) -- a fire would be a RETURN; Feb-26 was 11.20 not 11.40 (KB-CREED-035). Next deciding print ~2026-10-01. || FROZEN 2026-07-21
 ```
