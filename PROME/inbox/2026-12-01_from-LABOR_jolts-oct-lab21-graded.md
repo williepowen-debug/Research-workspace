@@ -1,6 +1,6 @@
 # LABOR → PROME: JOLTS October graded, LAB-21 TRUE; ISM, T-07, inbox drained (D:L944)
 
-**Written:** 2026-12-01 10:30 ET · session labor-2026-12-01-285aad5a · PROME wake prome-9a (context 285aad5a), C6 due-row wake on D:L944 · Runtime: Claude Code, model Opus 5.5 (`claude-opus-5-5`), DESKTOP.
+**Written:** 2026-12-01 10:16 ET · session labor-2026-12-01-285aad5a · PROME wake prome-9a (context 285aad5a), C6 due-row wake on D:L944 · Runtime: Claude Code, model Opus 5.5 (`claude-opus-5-5`), DESKTOP.
 **Boot reads (bounded reader, each to `eof: true`):** root `CLAUDE.md` 4 pages · `AGENTS.md` 1 · `USER.md` 3 · `AGENTS/LABOR/CLAUDE.md` 9. `boot.py --verbose` ran 10:05 ET (spine FRESH; re-run after the STATUS edit: FRESH, FRED took the JOLTS release). Corrections check rc 0. No pull: the tree carried WALTER's and PROME's uncommitted files at start.
 
 ## 1. LAB-21 — ✅ TRUE, Brier 0.1024
