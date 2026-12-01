@@ -29,7 +29,7 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; census 7. FAL-08..12 OPEN to 12/31; F
 
 ## OPEN THREADS / WATCHES
 - 🔴 Ghawar upset, cause and crude effect UNKNOWN (night 3).
-- 🔴 Outbound hull hits on the Omani side; DORRA laden NOT ESTABLISHED (BRENT asked). LEADER: watch for a UKMTO 228-26+ time-late warning or an IMO row; the 11/29 hull: drop if nothing by 12/02.
+- 🔴 Outbound hull hits on the Omani side; DORRA laden NOT ESTABLISHED (BRENT answered 12/1: NOT FOUND, its unscored lean 70% laden; settlers = tracker loading read, AIS draught on resumption, Bahri statement; KB-593). LEADER: watch for a UKMTO 228-26+ time-late warning or an IMO row; the 11/29 hull: drop if nothing by 12/02.
 - 🟠 IRGC 11/27 mine claim vs LEADER: POSSIBLE match, NOT ESTABLISHED.
 - 🟡 WARRISK all expired (WQ-298). TIMELINE stops at Day 244. PortWatch transit pull failing.
 
@@ -37,7 +37,7 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; census 7. FAL-08..12 OPEN to 12/31; F
 FAL-08 75%, FAL-09 40% (2 of 5), FAL-10 12%, FAL-11 20%, FAL-12 10%, all 12/31. Forward view to 12/08 unscored (STATUS § December 1). No Will decision open from FALCON.
 
 ## MAIL STATE
-- Inbox: top-level 0; WALTER lane 0. Packets out: TERRY, RED, DAEDALUS, BRENT, PROME.
+- Inbox: top-level 0 (BRENT DORRA answer filed 00:05 ET 12/1); WALTER lane 0. Packets out: TERRY, RED, DAEDALUS, BRENT, PROME.
 
 ## PENDING PUSH / GIT
 Commits by exact path; push via scripts/safe-push.sh at closeout (CREED's uncommitted files in the tree are not mine; left alone).
