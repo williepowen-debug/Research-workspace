@@ -3,7 +3,7 @@
 **Date:** 2026-07-26 (Sun) · **Thesis owner:** BRENT (framework: GS Commodities 7/20 *"Hedging Escalation With Diesel Length"*)
 **Request:** `inbox/2026-07-21_from-BRENT_diesel-expression-scope-request.md` — Will-approved exploration 7/21. *"Deliverable = 2-3 ranked structures with live marks → Will [Approve/No]."*
 
-**Terry verdict:** 🔴 **NO AT THIS PRICE** *(current, as of 2026-07-30 13:15 — moved from 🟡 CONDITIONAL at 12:35 on live marks; the dated CONDITIONAL reasoning below is preserved as the 7/26 record)* — the no-pay-above **$4.75 is breached** and a **dated adverse binary lands 7/31**; see the two 7/30 sections at the foot of this card. **Additionally NOT-BEFORE-THE-LOADINGS-READ (~2–3 weeks).**
+**Terry verdict:** SHELVED — retired from daily checks (Will in the TERRY window 2026-12-01 18:21 ET, "go" on the 12/01 desk audit). *(was: 🔴 **NO AT THIS PRICE** *(current, as of 2026-07-30 13:15 — moved from 🟡 CONDITIONAL at 12:35 on live marks; the dated CONDITIONAL reasoning below is preserved as the 7/26 record)* — the no-pay-above **$4.75 is breached** and a **dated adverse binary lands 7/31**; see the two 7/30 sections at the foot of this card. **Additionally NOT-BEFORE-THE-LOADINGS-READ (~2–3 weeks).**)*
 
 > *Header verdict added 2026-07-30 by `scripts/ledger_sweep.py`, which caught that this card's own header still read CONDITIONAL **45 minutes after** SETUPS.tsv, INDEX.md and TRADE_BOOK.md had all been swept to NO AT THIS PRICE. **The card was the last surface to learn its own verdict** — the 5th instance of this drift class in one session, and the one that prompted building the checker.*
 
@@ -282,3 +282,9 @@ BRENT's packet is explicitly a caution with **"reply owed: none"** — so tomorr
 **Until BRENT confirms, TERRY carries it on its own surface so it cannot drift** → `STATUS.md` pickup item 0b.
 
 **VERDICT: NO AT THIS PRICE — unchanged, and now additionally NOT-BEFORE-THE-LOADINGS-READ.** Thesis stronger (it has a named mechanism and volume confirmation on both halves of the barrel); entry worse (99.2nd percentile, crowding unrepaired since 7/20 GS, no-chase line breached, and an adverse dated binary that was not on the card until today). **$0 at risk, nothing armed.**
+
+---
+
+## UPDATE 2026-12-01 18:2x EST — SHELVED (12/01 desk audit)
+
+**VERDICT: SHELVED — retired from daily checks (Will in the TERRY window 2026-12-01 18:21 ET, "go" on the 12/01 desk audit).** Never armed, $0 at risk; NO AT THIS PRICE since 7/30, untouched since. Row on `IDEA_SHELF.md`. Revived only by Will's word, then re-priced from scratch.

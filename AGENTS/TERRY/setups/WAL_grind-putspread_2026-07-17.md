@@ -12,7 +12,7 @@
 > - **No economics change.** Everything below is unchanged; only the routing pointer moved. **REGINALD attributions in the historical blocks stay as-written** (delivered-record canon) — they are an accurate record of who ruled what, when.
 
 **Thesis owner:** **WAL agent** (`AGENTS/WAL/`, thesis v2.3) — regional-bank credit transmission / Will — **NOT TERRY.** ✅ **Thesis CONFIRMED 2026-07-20 by REGINALD when it still owned the queue** (`AGENTS/REGINALD/outbox/2026-07-20_to-TERRY_wal-grind-thesis-confirm.md`, v2.2.1: bear-medium 25, EV $68.93, PT $50–68; REG-26 crash tell only 33% → **grind is the base case by construction**; Jan-2027 tenor ruled CORRECT, NOT the Dec-2027 LEAP — meaningful re-rating window is Q2-26→~Q1-27 ≈ 2–3 quarters). **That confirm carries forward; re-confirmation is not owed — but any FRESH adjudication goes to WAL.**
-**Terry verdict:** **CONDITIONAL** (structure + thesis both confirmed; gated on the §2b PRINT GATE + first green WAL day + live marks)
+**Terry verdict:** SHELVED — retired from daily checks (Will in the TERRY window 2026-12-01 18:21 ET, "go" on the 12/01 desk audit). *(was: **CONDITIONAL** (structure + thesis both confirmed; gated on the §2b PRINT GATE + first green WAL day + live marks))*
 **Confidence in trade STRUCTURE:** High · **Confidence in thesis:** consumed not re-underwritten (REGINALD's 7/20 grade, now carried by the WAL agent at v2.3)
 **Status:** NOT armed, NOT fired. Entry decision node = the 7/21 AMC print (gate below).
 
