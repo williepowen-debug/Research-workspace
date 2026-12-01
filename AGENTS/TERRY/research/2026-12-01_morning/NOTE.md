@@ -47,3 +47,9 @@ Small items logged: `SIGNALS.tsv` new row `COMBO-AI-FINANCING-EPICENTRE` (counte
 - (a) FRED 11/30 HY/CCC/BB first-published cells: watcher running; graded in the memo when posted.
 - (c) Funding: LIQUID's grade of the $34.009B repo-facility operation not yet seen by TERRY; tradeability read only if it calls for one.
 - Close: CRWV close grade after 16:15 ET re-pull; chain re-pull.
+
+## 5. Afternoon packets (14:2x EST)
+| Packet | Read | Reason | Changes on |
+|---|---|---|---|
+| HOMER 12/01, Trepp MF 8.25% + FMHPI Oct | NO CARD | 1 of 4 re-open legs met; PFBC −4.6% vs KRE −5.6% since 11/11, not lagging; record `research/2026-11-11_multifamily-cmbs-tradeable/NOTE.md` addendum 12/01 (`8dfaa5d208`) | Special servicing 12/08–14 rising + HOMER C2 + a lagging carrier with a quoting chain |
+| VULCAN 12/01 14:21, CRWV loan over-subscribed, F1 odds 0.85 (was 0.65) | INPUT, no new card; strengthens the §2 lean | CNBC, one source; terms unchanged S+325 / 98.50–99.00; commitments Thu 12/03 17:00. VULCAN's odds are on the all-in yield ≤ 7.619%; the card's test is spread ≤ S+325 AND price ≥ 98.50, graded separately (WQ-786 A). An over-subscribed book with talk unchanged most likely meets both, so TERRY reads the card-cancel odds as about the same (unscored). **Correction sent** to VULCAN and WALTER: their "voids on any loan pricing" (SIG-W-20261201-026 line 39; VULCAN packet) is the pre-786 A wording | The 12/03 final terms (VULCAN CATALYSTS row) |
