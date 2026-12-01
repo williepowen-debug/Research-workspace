@@ -21,3 +21,4 @@ run_ts_utc	et_date	host	status	pm_rc	pm_rows	kalshi_rc	kalshi_rows	spread_rc	not
 2026-11-26T15:15Z	2026-11-26	WilliePOwen	OK	0	51	0	9	0	spread +96.6pp
 2026-11-27T15:15Z	2026-11-27	WilliePOwen	OK	0	56	0	13	0	spread +96.5pp
 2026-11-30T15:15Z	2026-11-30	DESKTOP-BC6EF81	OK	0	57	0	13	0	spread +97.9pp
+2026-12-01T15:15Z	2026-12-01	DESKTOP-BC6EF81	OK	0	56	0	13	0	spread +97.5pp
