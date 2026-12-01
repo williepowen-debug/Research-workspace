@@ -1,0 +1,33 @@
+COLDREADER · PROME/plans/2026-11-30_scratch-rotation-c-PLAN.md · blind PLAN read
+Totals: 5 blocking (X) · 9 minor (W). Archive file c does not exist yet (expected for a plan).
+
+POINTER ORDER: old 3,4,7,12,33,45,46,47 = Block 1..8. NEW 4 cites Block 2,7,8 (right). NEW 12 cites c Block 4 (right). NEW 33 cites c Block 5 (right). NEW 46 cites Block 7,8 (right). NEW 7 cites Block 1-8 (right). All match. But NEW 3 (Block 1) and NEW 45 (Block 6) carry NO specific pointer to their own block.
+
+BLOCKING
+X1 Unchanged page line 32: "next weekly wake 12/01 (D:L554)". Plan: NEXUS ran, D:L554 re-dated 12/08; NEW 12 drops NEXUS. The page then says NEXUS wakes 12/01 while the plan's own state says 12/08; the only NEW-page home of 12/08 was OLD 45 (moved out). Plan says "No other line of the page changes" - line 32 must change.
+X2 OLD 45 lost, no row id on NEW page: "kill #4 wording encoded, verify 12/02"; "BRENT owes a roll-guard answer before the 12/02 check of FALCON's kill #4 (D:L1322)"; "FALCON's 12/02 session takes WALTER's card 011 (the Dorra and a tug hit 11/28) and BRENT's baseline"; "wake FALCON Tuesday morning for the three ship hits". Not named in the plan's known-changes (FALCON ran, but kill #4 verify and L1322 are dated owed items). D:L1322 appears nowhere in NEW text.
+X3 OLD 45 "Offered to Will": "finish the two public drafts (fix one line, an independent read of the Florida piece, Collier, a how-it-was-done note)" and "Collier NOT run, site download limit" -> NEW: "finish the two public DRAFTS ... and who the reader is". Offer changed in meaning; the decision-gating caveat (Collier not run) and the independent-read ask are gone; "who the reader is" is new and unsupported by any OLD line.
+X4 OLD 47 read count: "this page's evening rotation: the archive file's last section" is dropped, yet NEW 46 says reads are "carried from those bullets". Also OLD 47 "ARGUS audit (WQ-485): ... a second ARGUS row dated 2026-11-30 ... no second row means it did not run" is dropped (reachable only via Block 8; not discharged by any named event).
+X5 OLD 12 "787 RULED A 22:28 ET 11/30: no third YURI desk test" (a prohibition) -> NEW 12 "YURI edits one charter sentence for 787 A". The "no third desk test" words are gone from line 12; NEW states a different action (YURI charter edit) found in no OLD line. NEW 45 gives the RULED record only as a bare pointer.
+
+LINE-BY-LINE
+OLD 3: session id, OPEN, boot time, gate dir, one PROME pid -> (a). "also live, launched by Will, not by PROME: DAEDALUS (pid 1905), CATO (pid 2240), walter-f7" -> (c) Block 1 only, no pointer (W1). 
+OLD 4: dispositions, "The next session starts with a FULL boot" -> (a) via NEW 12 "Tuesday 12/01: a FULL boot". Rest (c) Block 2, pointed. 
+OLD 7: record of edits; no instruction -> (a)/(c).
+OLD 12 vs NEW 12, clause by clause: header, LIQUID, ISHM, LABOR, HENRY/REGINALD/TERRY, MARCO, CREED/Trepp, AEOLUS, Desk-owned list, Wed-Fri, PROME's own list, Offered, Standing: IDENTICAL. Stated changes verified: NEXUS dropped (discharged, but X1), CARL and OSPREY reworded, conduct item added, closing pointer. UNSTATED differences: (i) whole clause "Told to Will at the 20:40 ET laptop boot brief: TERRY's written correction, and an outside review's corrections to PROME's three-day summary (chat only)" deleted (W4); (ii) "packets in TERRY's and VULCAN's inboxes", "RULED A by Will 22:03 ET", the 787 record pointer, "VULCAN encodes 785 before Thu 12/03 17:00 ET" (discharged), VULCAN card 001/006 C9 sentence (discharged by the fire); (iii) "786 and 784" -> "786 A and 784 A"; "Tuesday additions" -> "Tuesday addition"; (iv) "YURI edits one charter sentence" new (X5).
+OLD 33: WALTER close-out ask/receipt, collector gap, ORACLE move, "WQ-694 A set two collector runs a day; WQ-388 declined unattended sweeps" -> (b)/(c) Block 5, pointed. "Do not ask WALTER to edit its own instruction file..." survives (a). "start one" survives (a).
+OLD 45: gate PASS, ACTION done, 787 registered, Fable told, COR receipt -> (c). Delivered items -> (c)/(b). "Will's windows FALCON, BRENT, HAWK, PROME launches none" (a). "publishing is his separate word" (a). WQ-703 corrected statement survives on unchanged page line 15 ("show Will the list and WAIT") (a). "Owed at closeout: rotate" (b). REGINALD, LIQUID asks (a). DAEDALUS asks: VULCAN and FALCON dropped without saying consumed (W5). X2, X3 above. OSPREY: "C3 kill stands", "Palaemon caveat discharged (HEARTBEAT's theaters line carries it until the next base)", "proposes dropping absorption (PROME decides, D:L1320)" -> only "D:L1320 is now PROME's" in NEW 12 (W3). "watch list, not a warning: 91.2%..." -> partly kept by REGINALD item (W6). "DEWEY backtest withholding ended / author-tested" -> NEW "1 of 3 ... UNREVIEWED": counts "1 of 3" and "counts reproduced" appear in no OLD line (W7).
+OLD 46: Will's rulings, HEARTBEAT amendment 1 1 of 1 (a in NEW 46). "daedalus-bd, CATO live" -> state not given (W1). C9 zero of two -> (b). WQ-703 A list owed -> dropped on purpose (a via line 15). CREED 009 -> (b). Information article body (a). "sweep's seven standard items are D:L1345 (12/04)" -> (c) Block 7 only (W8).
+OLD 47: reads (HEARTBEAT, swap grader, gate069, United Fidelity, flood) (a). X4 items lost. "Windows: TERRY terry-44 ... Will closes both" -> (c).
+NEW internal: NEW 45 "C9 two of two SPENT" vs OLD 46's zero: discharged (plan). No NEW-vs-NEW contradiction found besides X1 (NEW vs unchanged line 32).
+
+MINOR
+W1 Live-window state: NEW page does not say whether DAEDALUS (daedalus-bd) and CATO windows are live, or that they were Will's launches; a stranger running the desk-spawn preflight lacks it.
+W2 NEW 12 still headed "written 2026-11-30 19:16 ET ... context 51110cc6" yet contains 22:00-23:40 state (785 ENCODED, 787 A); misdated.
+W3 OSPREY is listed as a due desk "after Tuesday's Bloomberg print" while "D:L1320 is now PROME's" (OSPREY ran 11/30); unclear whether to wake it. Its decision proposal is not stated.
+W4 Plan's "only its middle..." claim omits the deleted "Told to Will at the 20:40 ET" clause (chat-only record).
+W5 DAEDALUS falsification asks: VULCAN and FALCON removed, not stated as consumed.
+W6 DEWEY caveat "watch list, not a warning: 91.2% of flags do not fail within a year" not stated on NEW page.
+W7 New facts in NEW 45 with no OLD source in the plan: "report PARTIAL", "1 of 3", "counts reproduced", "WILL_QUEUE 788, 789", "eight in-process desk sessions and one reader" (plan names seven desks).
+W8 D:L1345 (12/04 sweep items) dropped from NEW page.
+W9 NEW 7 drops the `date` time stamp (page's own convention says times come from `date`); NEW 3 and NEW 45 lack pointers to Block 1 and Block 6.
