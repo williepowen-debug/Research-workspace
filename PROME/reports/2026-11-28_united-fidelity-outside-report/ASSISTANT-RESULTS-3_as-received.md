@@ -1,4 +1,4 @@
-<!-- AS RECEIVED. Pasted by Will into PROME's chat 2026-11-28 23:17 ET ("More data"): output of his own separate assistant session, including the addendum it appended to its report at /home/willi/reports/United Fidelity Bank failure research.md (outside this repository). Text unchanged below. Saved 2026-11-28 23:18 ET by PROME from the session transcript. PROME's check: the addendum section of HOLDCO-AND-HUD-CHECK_2026-11-28.md. -->
+<!-- FROZEN 2026-11-28 — AS RECEIVED, a record, not maintained. Pasted by Will into PROME's chat 2026-11-28 23:17 ET ("More data"): output of his own separate assistant session, including the addendum it appended to its report at /home/willi/reports/United Fidelity Bank failure research.md (outside this repository). Text unchanged below. Saved 2026-11-28 23:18 ET by PROME from the session transcript. PROME's check: the addendum section of HOLDCO-AND-HUD-CHECK_2026-11-28.md. -->
 
 ❯ '/mnt/c/Users/willi/Downloads/hierarchy.csv''/mnt/c/Users/willi/Downloads/history.csv'  Where do I find the year-end reports you mention?
 

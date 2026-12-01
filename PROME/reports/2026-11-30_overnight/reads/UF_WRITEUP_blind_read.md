@@ -1,4 +1,4 @@
-# Independent read: United Fidelity final write-up (WRITEUP.md + CLAIMS.md)
+# FROZEN 2026-11-30 — a reader's ledger, a record of the write-up as it stood that night, not maintained; ranges it quotes were corrected later that day (WRITEUP.md line 44). Independent read: United Fidelity final write-up (WRITEUP.md + CLAIMS.md)
 
 **VERDICT: FIT AFTER FIXES.** The figures are mostly right and the drafter's tags are mostly honest. But five places would mislead Will: the loss-bounds sentence reads backwards, the acquirer's discount appears as First Citizens' exposure, the two sets of 15% to 20% odds can be added to more than 100%, "the owners' own" book overstates what is established, and the 1.49x figure has no dates. It also leaves out what the label "critically undercapitalized" means: a closing required within 90 days. Twelve blocking fixes follow, each with replacement text.
 
