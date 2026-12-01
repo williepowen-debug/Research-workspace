@@ -4,7 +4,7 @@ Post-mortems for resolved rows in [`PREDICTIONS.tsv`](PREDICTIONS.tsv). The TSV 
 
 ---
 
-## Calibration Scoreboard — strict AS-MADE (re-audited 2026-10-19, s034; OTTO-37 added 2026-11-06, s042)
+## Calibration Scoreboard — strict AS-MADE (re-audited 2026-10-19, s034; OTTO-37 added 2026-11-06, s042; OTTO-36 added 2026-12-01, s051)
 
 The February Markdown ledger predates the March TSV seed. Nominal February23 Made_Date cells survive as migration records, not first-registration proof. Earliest saved records: `ee95c5631` February4 and `3d85bd588` February15. Full evidence, timing caveats and replay: [`forecast repair`](../research/2026-10-19_forecast-repair/READOUT.md). Later rows' original-confidence references remain `0bc51c74d` April15 and `3c880fbb1` May22. Do not score walked cells.
 
@@ -21,14 +21,15 @@ The February Markdown ledger predates the March TSV seed. Nominal February23 Mad
 | OTTO-30 | FALSIFIED | 60% | 0.3600 | yes |
 | OTTO-32 | CONFIRMED | 85% | 0.0225 | yes |
 | OTTO-37 | FALSIFIED | 60%, November5, before publication | 0.3600 | yes |
+| OTTO-36 | FALSIFIED | 65%, November5 (`99ca8d3c5a`), before any October data | 0.4225 | yes |
 | OTTO-04 | FALSIFIED-on-metric | 75% | 0.5625 shown | no: unobservable original metric, true-at-creation replacement |
 | OTTO-06 | FALSIFIED | 70% | 0.4900 shown | no: post-hoc dead-zone rule decided grade |
 | OTTO-10 | NEEDS_VERIFY | 65% | 0.4225 staged | no: observation period incomplete |
-| **Counted** | **3 of 9 hits** | | **sum 2.5750 / 9 = 0.286111** | |
+| **Counted** | **3 of 10 hits** | | **sum 2.9975 / 10 = 0.299750** (was 2.5750 / 9 = 0.286111 before OTTO-36) | |
 
 The previous **5/10,0.2400 is superseded**. A constant50% forecast scores0.2500. Small, selected n=9 shows no demonstrated forecasting edge. This audit removes two historical hits, not misses. It preserves prior grades and distinguishes current eligibility from historical bookkeeping. The other resolved rows were not re-audited here; existing evidence exclusions still stand.
 
-If one instead scores OTTO-01's **February15 revised75% and Q1–Q2 specification**, the sensitivity set is 4/10, sum 2.6375, mean 0.263750 (with OTTO-37; 4/9, 2.2775, 0.253056 before it). That is a revised-specification series, **not** the strict original forecast score and not its headline. Neither case supports the old edge claim.
+If one instead scores OTTO-01's **February15 revised75% and Q1–Q2 specification**, the sensitivity set is 4/11, sum 3.0600, mean 0.278182 (with OTTO-36 and OTTO-37; 4/10, 2.6375, 0.263750 before OTTO-36; 4/9, 2.2775, 0.253056 before OTTO-37). That is a revised-specification series, **not** the strict original forecast score and not its headline. Neither case supports the old edge claim.
 
 **Earlier s029 audit repairs retained:** OTTO-05 began60%, not48%; OTTO-30 began60%, not65%. Its correct as-made loss is0.36. Forecast terms need the same provenance check as probabilities: OTTO-01's original70% cannot be paired silently with a later wider window. A post-registration actual outcome can validate a quarter-specific claim; prior-quarter undercoverage does not make FSK's Q1-2026 claim true at creation.
 
@@ -121,6 +122,18 @@ CATO's finding was that three negative grades went further than the evidence rec
 - **OTTO-10: the world moved against the claim, and the instrument hid it for seven months.** The subprime share ROSE on both Equifax bases, to 19.1% of accounts and 15.9% of balances. The "16.5→14.7" series that justified the 8/14 walk-down to 20% came from a synthesis document, and no Equifax table contains it. The walk-down would have cut this row's Brier from 0.4225 to 0.0400 for a reason that does not exist. **The as-made convention is what caught it.**
 - **OTTO-29: the substance was right, and a hard catalyst date was the weak link again.** OTTO-26 had the same failure shape. The recovery is about 3% and the notes trade under 10¢, but no distribution had happened by 9/30 because the $113M dispute holds everything. Scored on the letter; no substance credit taken.
 - **OTTO-32: the only hit, now VERIFIED.** On 9/28 the entry was INFERRED from two secondary sources. On 9/30 OTTO read Dkt 3748 itself (clerk stamp ENTERED 2026-09-01). Kroll and the CourtListener docket page still returned 403, and the RECAP search API was the route that worked. **Rule: when the docket page is blocked, try the search API before settling for secondaries.**
+
+---
+
+## OTTO-36 — Exeter four-deal recovery mean >= 25.00, October-2026 collection ❌ FALSIFIED (post-mortem written 2026-12-01, s051)
+
+**Fired:** Exeter's October-collection 10-Ds filed 2026-12-01, 15:49 to 16:00 ET. Recovery 18.17 / 20.71 / 22.22 / 22.88 (EART 2022-2 / 2022-3 / 2023-1 / 2024-1), mean **21.00** (20.995) against 25.00. As-made 65%, Brier 0.4225, counted. Accessions 0000929638-26-004524, -004525, -004529, -004534; WALTER card SIG-W-20261201-033 relayed the figures, OTTO re-pulled all four with `panel_10d.py` (both controls PASS) and re-read 2022-2 at the exhibit.
+
+**Was the forecast wrong?** The row was built to test noise against regime after September's 20.60 mean. The base rate said 69% (9 of 13 monthly means >= 25.00); OTTO shaded to 65%. The one prior sub-20 month (January 19.20) rebounded to 27.82, and that single precedent carried more weight than it deserved. A miss by four points is not a near-miss: no deal reached 25.
+
+**What the base rate hid:** the sub-25 months cluster in autumn and winter (October-2025 24.89, December 24.20, January 19.20). A pooled 13-month base rate mixes seasons; a same-month-last-year check (24.89) would have argued for a figure near or below 50%. Lesson: for a monthly series with a visible season, read the same month a year earlier before using a pooled rate.
+
+**Thesis effect:** recovery weakness persisted for a second month, which is what the row said losing would mean. The Exeter recovery dashboard row moves 🟠 → 🔴 (the charter's < 25% band at all four deals). It is not a convergence-matrix source; V6 stays LOW because the Severity-Divergence Test governs the Invisible Exit, and no score moves. The recovery trigger (< 28%) does not re-fire: no deal newly crossed.
 
 ---
 

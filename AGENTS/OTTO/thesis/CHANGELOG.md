@@ -13,6 +13,15 @@ changes (those live in `MAINTENANCE.md`).
 
 **Format:** reverse-chronological. Each entry: `### YYYY-MM-DD — headline`, then **Was → Is**, **Trigger**, **Touches**, and any calibration note. *(Un-fused from the first entry heading 2026-08-14 — the sentence had been concatenated onto an entry title since the v1.2 pass, so the newest entry always inherited the words "Format: reverse-chronological. Each entry:" as part of its heading.)*
 
+### 2026-12-01 — s051 Exeter recovery weak a second month: OTTO-36 FALSIFIED, recovery row 🟠 → 🔴
+
+**Was → Is:**
+- **Exeter deal-level recovery (dashboard):** 🟠 "one noisy month, the January low rebounded" → **🔴**, mean 21.00 in October after 20.60 in September, all four deals below the charter's 25% band. Not a convergence-matrix source: V6 stays LOW (the Severity-Divergence Test governs the Invisible Exit), composite 32 unchanged.
+- **OTTO-36:** OPEN 65% → **FALSIFIED** (Brier 0.4225, counted; scoreboard 3 of 10, 0.299750). The pooled base rate mixed seasons; last October was 24.89.
+- **OTTO-34:** current estimate 85 → 95 on its pinned resolving filing (~12/30); the 12/01 filing is also literally a December 10-D, and under that reading it would be FALSIFIED at 28.91. Both readings recorded in the row.
+
+**Trigger:** Exeter October-collection 10-Ds filed 12/01 (WALTER SIG-W-20261201-033, verified at EDGAR). **Touches:** STATUS, PREDICTIONS, PREDICTIONS_ARCHIVE, CATALYSTS, ML-403/404, PANEL_10D. No trade proposal from OTTO.
+
 ### 2026-11-05 — s041 THESIS v1.6: Carvana dormant, borrower exit relabelled a hypothesis, the SDT's noise floor withdrawn
 
 **Was → Is:**

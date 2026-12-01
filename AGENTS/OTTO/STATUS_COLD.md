@@ -181,6 +181,7 @@ purpose: root rule #4 says never cite a price from a STATUS file — fetch live.
 | OTTO-05 | Subprime BBB ABS spread >250bps by Jun 30 | ❌ **FALSIFIED (Jul 4)** — BBB **TIGHTENED to +140bps** (EART 2026-3, Jun 24) vs +190 Mar; deal upsized $1.2bn, 1st AAA. Spread moved OPPOSITE. Systemic-funding-freeze sub-thread disconfirmed. |
 | OTTO-28 | Ally discloses Carvana-specific DQ/NCO by Jun 30 | ❌ **FALSIFIED-on-window (Jul 4)** — Ally Q2 prints Jul 21 (post-resolve); Q1 no break-out. Ally credit improving (NCO −15bps, DQ −17bps YoY). |
 | OTTO-37 | Manheim October full-month index >= 207.0, first published | ❌ **FALSIFIED 2026-11-06** — 206.8 `[CONF Cox page 11/06]`, as-made 60%, Brier 0.3600 counted. Post-mortem in `thesis/PREDICTIONS_ARCHIVE.md`. |
+| OTTO-36 | Exeter four-deal recovery mean >= 25.00, October-2026 collection | ❌ **FALSIFIED 2026-12-01** — mean 21.00 (18.17/20.71/22.22/22.88) `[CONF SEC 10-D filed 12/01]`, as-made 65%, Brier 0.4225 counted. Post-mortem in `thesis/PREDICTIONS_ARCHIVE.md`. |
 
 ---
 
@@ -1004,3 +1005,13 @@ CONVERGENCE MATRIX V9 row as it stood 11/27 (Key Signal shortened s050; facts ke
 | # | Vector | Score (1–5) | Local state | Independence | Key Signal | Upgrade Trigger ↑ · Downgrade ↓ |
 |---|---|:--:|---|---|---|---|
 | V9 | CRMT Chapter 11 sale (was: lender standstill) | **4** | **src: dashboard "CRMT" 🔴** (OTTO's colour) | **Root F**, single name, not a fraud case. BROCK grades each 8-K; BROCK's matrix has no CRMT vector | **Prepackaged Chapter 11 11/24** (BROCK D:L1232 graded, KB-BRK-526): stalking-horse sale, buyer assumes securitization liabilities, DIP new money from the same lenders, ACMAT trusts not debtors; Nasdaq suspension 12/2. Re-coloured 11/27 by the rule (a sale agreement, new money or a petition changes the case): 🔴 held, because the failure came in the orderly form (ML-398) | ↑/↓ a servicer termination notice, the 12/3 rollover documents missed with no extension, or conversion to Chapter 7 changes the case; a sale order with servicing continued changes it the other way. OTTO re-colours only after BROCK's grade, never ahead |
+
+## 29. December1 s051 rotation (verbatim; hot STATUS wins)
+
+> **s050 (11/29, PROME fix-now wave):** No score, band, gate, threshold or prediction moved. Reader-sweep list worked; memo `PROME/inbox/2026-11-29_from-OTTO_fix-now.md`.
+
+| **Deal-level recovery, Exeter** `[CONF Sep-2026 collections, filed 10/29, tied to exhibits]` | **19.14/15.70/21.04/26.51%; 4/4 below 28%.** EART 2024-1 re-crossed (26.21 Dec, 23.22 Jan); **re-fired 11/05**. Three deals are below the charter's 25% band; STATUS holds 🟠 because six-month means are flat and the January low of 19.2 rebounded to 27.8. One month, small dollars ($2.6–5.6M liquidated). Next ~11/30 (OTTO-36) | 🟠 |
+
+BOTTOM LINE clause (s049): s049: CRMT standstill ended in a prepackaged Chapter 11 sale (11/24), BROCK-graded; V9 re-coloured, 🔴 4 held on the orderly form; next CRMT dates 12/2 and 12/3.
+
+PREDICTIONS row (open until 12/01): | **OTTO-36** | Four-deal Exeter recovery mean ≥25.00 for October collection | 🟠 OPEN **65%** (base rate 69%). Resolves on the ~11/30 10-Ds |
