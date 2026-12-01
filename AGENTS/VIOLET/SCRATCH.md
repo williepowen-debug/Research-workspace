@@ -1,11 +1,11 @@
 # VIOLET — session handoff
 
-**As of:** December 1, 2026 (Tuesday), 18:45 ET (from `date`).
+**As of:** December 1, 2026 (Tuesday), 18:42 ET (from `date`; corrected from a typed 18:45).
 - **Task:** Will's boot ask (checkpoint 14:18 ET), then "close out VIOLET" (18:36 ET).
 - **Limits:** $0; no band, threshold or letter change.
 - **Canonical numbers:** [STATUS](STATUS.md).
 
-## CHANGES SINCE (14:20 ET → 18:45 ET)
+## CHANGES SINCE (14:20 ET → 18:42 ET)
 
 - **12/01 close:** Cboe History posted VIX9D 19.41, VIX3M 20.78, VIX6M 22.34, VVIX 89.93, COR1M 14.42. **VIX and SKEW archive rows NOT POSTED at 18:38 ET.** Vendor close VIX 19.26, SKEW 152.58.
 - On the vendor VIX: **RISING_VOL → LOW_VOL** (PROVISIONAL), faster-fade marker MET, cheap-tail 3/4 ARMING on my computation (VVIX under 90 by 0.07).

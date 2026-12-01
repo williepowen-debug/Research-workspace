@@ -3,7 +3,7 @@
 **Status:** 🟠 **REGIME SHIFT, PROVISIONAL: VIX closed 19.26 on 12/01 (vendor close), RISING_VOL → LOW_VOL.** Cboe's VIX archive row was not posted at 18:38 ET; every other 12/01 series on the archive matched the vendor. Confirm or withdraw at my next session on that row (a close under 20.00).
 **Domain:** Volatility term structure, tail pricing and credit-to-vol timing.
 **Thesis version:** v4.1.12 (v4.1.13 on the archive confirm). No live gate moved.
-**As of:** 2026-12-01 18:46 ET (from `date`) | **STATUS commit:** `be65df4e6e` (this closeout's STATUS commit follows).
+**As of:** 2026-12-01 18:42 ET (from `date`; corrected from a typed 18:46) | **STATUS commit:** `7949f10c92`.
 Canonical numbers: [STATUS](STATUS.md). KB-VIO-416.
 
 ## CROSS-DOMAIN

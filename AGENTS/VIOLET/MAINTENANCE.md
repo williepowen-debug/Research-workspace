@@ -22,7 +22,7 @@ Log material structural changes only — not routine content edits. Template ado
 **Files touched:** `scripts/thresholds.py`, `scripts/implied_corr.py`, `scripts/move.py`, `scripts/boot.py`, `scripts/vix_options.py`, `scripts/tests/test_stale_column_witness.py` (disabled-flag check added; parser still tested offline), `workbook/MOVE.tsv`.
 **Boot-impact:** no request reaches either refused host (checked with a socket guard). MOVE reads UNCORROBORATED until Will's 12/07 source list (D:L1237). Re-enabling either source needs that list, never a client-name change.
 **Lessons:** my 11/23 WQ-735 pass switched eight scripts to the honest name and left `move.py` on a browser name; a "not switched" note in STATUS carried the breach for eight days.
-**Closeout 18:45 ET:** this file reached 301 lines (thresholds.py cap warning); the 2026-09-11 14:5x entry moved verbatim to `archive/MAINTENANCE_ARCHIVE.md` (278 lines after).
+**Closeout 18:42 ET:** this file reached 301 lines (thresholds.py cap warning); the 2026-09-11 14:5x entry moved verbatim to `archive/MAINTENANCE_ARCHIVE.md` (278 lines after).
 
 ## November 25, 2026 — housekeeping (Will 20:13 ET): OI-zero fix, MEMORY rotation, KB review, two files retired
 
