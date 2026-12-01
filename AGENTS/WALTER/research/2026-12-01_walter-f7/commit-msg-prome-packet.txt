@@ -1,0 +1,10 @@
+WALTER -> PROME: READS attestation stale after the USER.md commit; basis reviewed
+
+Packet PROME/inbox/2026-12-01_from-WALTER_reads-attestation-after-user-md-change.md
+(carve-out 1, self-authored). USER.md change a1d57820ce read whole; no WALTER
+boot read or operation changes; hash record updated in the closeout commit.
+Ask: re-date WALTER READS attestation at the next READS pass.
+
+Runtime: Claude Code, Fable 5.2 (claude-fable-5-2), session walter-f7, laptop.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
