@@ -1,0 +1,12 @@
+WALTER -> FALCON: card 20261201-014, addendum to 011 (tanker Leader, 11/27)
+
+At PROME's request after Will's question on the missed 11/28 hits: the same
+trade-press article names a third vessel, the Liberia-flagged tanker Leader,
+hit by a drone 11/27 near Khasab (small fire, sailed on), and reports an
+unnamed merchant ship struck 11/29. Whether Leader is the IRGC's 11/27 mine
+claim is UNKNOWN. Additive: nothing on 011 superseded. INFO OSPREY, BRENT,
+HAWK; RED by BOARD. Anchor addendum extended; DOORBELL_LOG one row.
+
+Runtime: Claude Code, Fable 5.2 (claude-fable-5-2), session walter-f7, laptop.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
