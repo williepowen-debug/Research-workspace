@@ -1,0 +1,11 @@
+WALTER: light closeout re-run after the evening sweep (walter-f7)
+
+STATUS and LAST_COMPLETION carry cards 20261201-010 to -013 (BOARD 2,480;
+82 of 82 delivery rows delivered); resume items added for the 11/30 SOFR
+print, the Dorra and tug adjudication and the 12/11 Nasdaq-100 notice; one
+old rotation-pointer line moved verbatim to SESSION_LOG (STATUS 68.0%);
+receipt JSON updated; closeout-light checks re-run, selected checks PASS.
+
+Runtime: Claude Code, Fable 5.2 (claude-fable-5-2), session walter-f7, laptop.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>

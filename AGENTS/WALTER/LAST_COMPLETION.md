@@ -4,9 +4,9 @@
 
 ## RESUME — do these first
 
-**Where it stands (walter-f7, 2026-12-01T03:02:03Z):** Monday 11/30 closed with the S&P at 7,344.73, 0.16% under its 200-day; CRWV 47.96, four cents under TERRY's $48 line; VIX 21.96 (vendor bars, provisional). BOARD 2,476 (cards 20261201-001 to -009 tonight, all on origin, 52 of 52 delivery rows delivered; 009 is an own correction of 20261127-012 row 4 from the 'Mark to Swap' file Will dropped at 22:07 ET, COR-20261201-01). Research-Intake marked through data/2026-12-01/news.json (WALTER-started 02:47Z run; the 11/30 evening scheduled run never ran: if the Tuesday morning scheduled run is also missing, tell PROME, collector health). Inbox 0, DEWEY 0 open, dropzone 0, bookmarks marked (laptop token works; the desktop still needs `x_bookmarks_scan.py --authorize`). Flood alerts marked 02:56Z 12/1. FRED 11/30 credit cells NOT yet published at 02:45Z.
+**Where it stands (walter-f7, 2026-12-01T03:02:03Z):** Monday 11/30 closed with the S&P at 7,344.73, 0.16% under its 200-day; CRWV 47.96, four cents under TERRY's $48 line; VIX 21.96 (vendor bars, provisional). BOARD 2,480 (cards 20261201-001 to -013 tonight, all on origin, 82 of 82 delivery rows delivered; 010 to 013 are the evening sweep Will asked for at 22:22 ET, record research/2026-12-01_walter-f7/SWEEP-REVIEW.md; 009 is an own correction of 20261127-012 row 4 from the 'Mark to Swap' file Will dropped at 22:07 ET, COR-20261201-01). Research-Intake marked through data/2026-12-01/news.json (WALTER-started 02:47Z run; the 11/30 evening scheduled run never ran: if the Tuesday morning scheduled run is also missing, tell PROME, collector health). Inbox 0, DEWEY 0 open, dropzone 0, bookmarks marked (laptop token works; the desktop still needs `x_bookmarks_scan.py --authorize`). Flood alerts marked 02:56Z 12/1. FRED 11/30 credit cells NOT yet published at 02:45Z.
 
--1. **Tonight's cards, what to watch:** (a) 001 GPU rental rates: one unnamed source; a second outlet, a provider statement or an index move is a follow-up card; the CoreWeave loan takes commitments Thu 12/3 5 pm ET and TERRY's letter says ANY pricing voids or kills its CRWV card. (b) 004 PJM: a FERC notice or order on the postponement complaint before the Dec 9 to 15 auction is PRIORITY WATT at once. (c) 005 China advisory: Beijing's reply (MOFCOM, Foreign Ministry) is a ZHAO card. (d) 002: owners read the issuers (Korea ministry, S&P Global). (e) 008 row 2: Salina Cruz restart not confirmed.
+-1. **Tonight's cards, what to watch:** (a) 001 GPU rental rates: one unnamed source; a second outlet, a provider statement or an index move is a follow-up card; the CoreWeave loan takes commitments Thu 12/3 5 pm ET and TERRY's letter says ANY pricing voids or kills its CRWV card. (b) 004 PJM: a FERC notice or order on the postponement complaint before the Dec 9 to 15 auction is PRIORITY WATT at once. (c) 005 China advisory: Beijing's reply (MOFCOM, Foreign Ministry) is a ZHAO card. (d) 002: owners read the issuers (Korea ministry, S&P Global). (e) 008 row 2: Salina Cruz restart not confirmed. (f) 010 Fed repo facility: the SOFR and SOFR99 prints for 11/30 post about 8:00 ET 12/1 and Tuesday's two operations show whether the month-end draw ($41.67B on 11/30) falls back: a SOFR above 4.05 is REG-T-08 territory (three days needed). (g) 011 Iran: FALCON to adjudicate the 11/28 Dorra and tug hits; the next FULL sweep is still about 12/07; ukmto.org stays unreadable, so check trade press (Riviera, Maritime Executive) for UKMTO items at each boot. (h) Nasdaq-100 annual changes announced Fri 12/11 (CoreWeave).
 
 0. **Tuesday 12/1, in time order (ET):** China private PMI DONE (card 20261201-002: 51.6; it published 01:45 UTC, not ET); 09:45 S&P Global US manufacturing PMI FINAL (ISHM R1 successor, D: ISHM row); **10:00 ISM manufacturing (ISHM; prices to CARL, employment to LABOR) and JOLTS October (LABOR; LAB-21 grades on the layoffs revision)**; first-published FRED HY cell for 11/30 (HENRY's two-leg test: HY over 376 on a day RSP fell, and RSP DID fall 11/30; REGINALD REG-T-04 exit count); NEXUS weekly wake (PROME); DEWEY Florida county-counts pilot wake. **FILTER POSTURE:** payrolls Fri 12/4 08:30 ET enter the 72-hour window Tue 08:30 ET: decide a labor LOOSE shift.
 0a. **Trepp November office delinquency print (about 12/1 to 12/3): card it the hour it appears, ACTION CREED, and message PROME if live (WQ-777 A, Will 11/30 12:14 ET: PROME launches one bounded CREED session that day; DOCKET L1314).** HOMER owns the multifamily row (CREED-T-05). REG-T-07 and CREED-T-01a both sit on this series.
@@ -69,15 +69,15 @@ Unchanged. Verbatim at research/2026-11-11_light-closeout/LC-ROTATED.md § OPEN 
 ## CLOSEOUT RECEIPT
 
 LIGHT closeout, walter-f7, laptop, 2026-12-01T03:02:03Z; full deferred. Publication is not consumption. The walter-64 Tier 2 receipt is verbatim in research/2026-12-01_walter-f7/LC-ROTATED.md.
-- Publication: dec1c0596c, fc53e236a4, be18678bc8, 2ce01d36c4 and ed9db88761 (card 009, pushed after the first light closeout), all on origin/master: safe-push receipt 'Pushed. CONFIRMED: HEAD a8a79de568 is on origin/master (fresh fetch)' at 03:02Z 12/1; the light-closeout commit follows and is verified by safe-push.
-- Delivery: signal date 20261201, 52 of 52 rows delivered after reconcile_delivery_log --apply. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD.
+- Publication: dec1c0596c, fc53e236a4, be18678bc8, 2ce01d36c4 ed9db88761 (card 009), 18444aadef and ab62e11e68 (cards 010 to 013, pushed after the 03:36:18Z dispatch; receipt 'Pushed. CONFIRMED: HEAD ab62e11e68 is on origin/master (fresh fetch)'), all on origin/master: safe-push receipt 'Pushed. CONFIRMED: HEAD a8a79de568 is on origin/master (fresh fetch)' at 03:02Z 12/1; the light-closeout commit follows and is verified by safe-push.
+- Delivery: signal date 20261201, 82 of 82 rows delivered after reconcile_delivery_log --apply. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD.
 - Light tier: retirement, memory, REGISTRY, NETWORK AWARENESS and owner reviews deferred to the full closeout; root session-end steps 1b and 1e at commit; 1c none (no own figure superseded); 1d none (no auto-memory written).
 - Selected checks: closeout_run light at research/2026-12-01_walter-f7/closeout-light/.
 
 <!-- CLOSEOUT_RECEIPT_JSON
 {
  "schema": 1,
- "as_of": "2026-12-01T03:10:46Z",
+ "as_of": "2026-12-01T03:38:15Z",
  "next_review": "2026-12-01",
  "publication": [
   {
@@ -104,13 +104,23 @@ LIGHT closeout, walter-f7, laptop, 2026-12-01T03:02:03Z; full deferred. Publicat
    "commit": "ed9db88761",
    "state": "published",
    "note": "20261201-009 correction of 20261127-012, COR-20261201-01"
+  },
+  {
+   "commit": "18444aadef",
+   "state": "published",
+   "note": "two late bookmarks DUP"
+  },
+  {
+   "commit": "ab62e11e68",
+   "state": "published",
+   "note": "20261201-010 to -013, evening sweep; anchor addendum; kill_log"
   }
  ],
  "delivery": {
   "signal_date": "20261201",
-  "total": 52,
-  "delivered": 52,
-  "note": "reconcile_delivery_log --apply after the pushes of 03:02Z and 03:1xZ: 52 of 52. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD"
+  "total": 82,
+  "delivered": 82,
+  "note": "reconcile_delivery_log --apply after each push (last after ab62e11e68): 82 of 82. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD"
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
@@ -142,13 +152,17 @@ LIGHT closeout, walter-f7, laptop, 2026-12-01T03:02:03Z; full deferred. Publicat
    {
     "path": "AGENTS/WALTER/research/2026-12-01_walter-f7/cards-009.json",
     "sha256": "6d09fea9c645717dc3983df2dc61ecda5f5528e89a330e4368ec847b8e7124a3"
+   },
+   {
+    "path": "AGENTS/WALTER/research/2026-12-01_walter-f7/cards-010-013.json",
+    "sha256": "b96e932ef0c166290740bace53f02bc499e13d69968790a106e2a793d5d1ecba"
    }
   ]
  },
  "procedure": {
   "tier": "light",
   "boot": "walter-f7, 2026-11-30 21:44 ET on Will's launch, laptop",
-  "session": "boot; cards 20261201-001 to -009; light closeout, full deferred; re-run after card 009"
+  "session": "boot; cards 20261201-001 to -013; light closeout, full deferred; re-run after card 009 and after the evening sweep"
  }
 }
 END_CLOSEOUT_RECEIPT -->
