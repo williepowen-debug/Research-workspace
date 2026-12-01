@@ -1,4 +1,4 @@
-# BOND SCRATCH — 2026-12-01 EVENING WRITE-BACK (not a closeout; fresh context resuming the 12:2x checkpoint, session `a7d0a970`)
+# BOND SCRATCH — 2026-12-01 STANDARD CLOSEOUT 18:1x ET on Will's word (evening write-back 17:2x plus closeout; session `a7d0a970`)
 
 > STATE AT WRITING (17:2x ET 12/1): Composite **18/35** (unchanged). Clean-nominal counter 1; auction health 3. OPEN predictions 3 (BND-35 to 37, earliest 12/17). Position **FLAT**. Official 12/1 2Y/5Y/10Y/30Y 4.84/4.89/5.06/5.41, real 10Y 2.88, 5s30s 52. Sep-2027 fed funds 4.740 (+10.5, vendor 16:57 ET); 12/9 +26.8bp in-month. HY 360 [11/30]. THESIS v1.2.13, token unchanged.
 
@@ -14,11 +14,16 @@ Prior SCRATCH (12/1 12:2x checkpoint) is in git: `git log -p -- AGENTS/BOND/SCRA
 - **TERRY answered NO CARD 16:21 ET**; BOND addendum agrees and flags TERRY's "auctions tailing" invalidator as unscoreable (retired 7/28). PROME follow-up memo sent.
 - **US sovereign CDS re-test (docket 12/1):** SEARCH-NOT-FOUND again (FRED search page reset the connection from this box, not worked around; web search found only interest-rate swaps). Decline stands; row re-dated 2027-03-01.
 - **KB hygiene:** 8 rows past Stale_By 11/30 dispositioned (583 CONFIRMED, 140 SUPERSEDED by the Q3 CFR, 571 re-dated 12/18 on USD/JPY 160.86, rest static).
+- **WALTER 035 (late EA Nov flash HICP 3.7, core 2.4, energy −1.5 m/m) → KB-BND-622** at closeout, combo:global-long-end; HANS grades T-15/T-16; BOND leg is Bund/ECB 12/17. No score moved.
 - **Write-back:** STATUS (header, frontiers, judgment, dashboard, gates, matrix evidence, catalysts, bottom line), THESIS legs 1–3 and channel rows 1, 2, 4 (rows 3, 5, 6 not re-reviewed), NEXUS_BRIEF rewritten.
 
 ## NOT MOVED
 
-No level, operator, instrument, score, rule or consequence changed. No prediction registered or resolved. No position. Not pushed: the standard closeout (`CLOSEOUT.md`, runner, safe-push) still owed on PROME's or Will's word.
+No level, operator, instrument, score, rule or consequence changed. No prediction registered or resolved. No position.
+
+## CLOSEOUT (standard, Will 18:07 ET)
+
+C1 STATUS written at the 17:2x write-back (rotated to 70% of cap); no change at closeout. C2 KB-BND-620 to 622 plus 8 Stale_By dispositions; VX/FLOW no-op. C3 no-op (nothing DUE; none owed). C4 THESIS legs 1–3 and channel rows 1, 2, 4; no version change, CHANGELOG no-op, token unchanged. C5 CDS row re-dated 2027-03-01. C6 TRADE no-op (no gate or position change). C7 this file. C8 RECEIPT overwritten; board_log rows 028, 035. C9 no promotion: the Treasury curve-URL change is in the PROME packet and `analysis/2026-12-01_close/curve_1201.py`; MEMORY.md sits at 74.8% of cap. C11 NEXUS_BRIEF rewritten at 17:2x; not touched at closeout (the HICP card changes no figure in it). C12 runner, verify, safe-push.
 
 ## NEXT (dated)
 

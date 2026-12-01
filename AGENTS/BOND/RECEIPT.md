@@ -1,13 +1,12 @@
-# BOND receipt — 2026-11-30 17:5x ET, PROME prome-62 evening wake (desktop; session bond-2026-11-30-51110cc6)
+# BOND receipt — 2026-12-01 18:1x ET, standard closeout on Will's word ("close out here")
 
-Task: one bounded session from PROME (Will 17:41 ET: analyze and spawn where needed): read the 11/27 and 11/30 curve at BOND's own sources, say what the 10Y rise is, read the SRF from the Treasury side against LIQUID's plumbing call, the 12/9 curve-call docket item, a forward view, drain the inbox; no pull, no push. Runtime Claude Code, model `claude-opus-5-5`, Linux/WSL desktop. No site refused access.
+Session `a7d0a970` (Claude Code, model `claude-opus-5-5`, Linux/WSL; machine desktop not verified). Task: boot, then "work on what is still owed or incomplete" (official 12/1 curve read and follow-ups), then close out. No site refused access except FRED's search page (connection reset, not worked around).
 
 | File | Action | Why | Workbook rows | STATUS change | Outbox |
 |---|---|---|---|---|---|
-| PROME dewey-dr5-laredo-pharr (info) | FILE | Municipal credit outside BOND scope | KB-BND-617 | none | — |
-| PROME funding-lapse-1211 (info) | LOG (combo:fiscal-supply) | Auctions continue in a lapse; dates unchanged | KB-BND-616 | none | — |
-| PROME independent-read-result (D:L1321) | CARRY | Two closeout_run fixes owed; not tonight per brief; does not block | — | catalysts unchanged (12/5 row) | — |
+| WALTER SIG-W-20261201-028 (SRF 13:30 op) | ACTED | Completes the 12/1 SRF day for BOND's funding read | KB-BND-620 | funding line | — |
+| WALTER SIG-W-20261201-035 (EA Nov flash HICP, late) | LOG (combo:global-long-end) | BOND's leg is Bund/ECB 12/17 only; HANS grades T-15/T-16 | KB-BND-622 | none | — |
 
-Also: KB-BND-614 (curve 11/25–11/30), KB-BND-615 (SRF 11/30 Treasury side); packets to TERRY and LIQUID; memo to PROME.
+Also: KB-BND-621 (official 12/1 curve); 8 KB rows past Stale_By dispositioned; CDS re-test (docket 12/1) SEARCH-NOT-FOUND, row re-dated 2027-03-01. Packets: PROME (Treasury curve-CSV URL retirement; official 12/1 curve follow-up), TERRY (12/1 addendum, tail-keyed invalidator).
 
-Inbox census (`PROME/tools/inbox_census.py BOND`): before 3 top-level + 0 WALTER; after 0 + 0.
+Inbox: WALTER lane before 1, after 0; general inbox not swept (separate task).
