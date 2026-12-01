@@ -1,0 +1,18 @@
+WALTER: cards 20261201-010 to -013, evening news sweep on Will's word (walter-f7)
+
+Sweep 03:22Z 12/1: 32 queries, 1,836 titles, 597 recent titles read
+(BM-20261201-05 closed: 85 DISPATCH, 26 DUP, 3 KILL, 483 NO-ACTION).
+010 PRIORITY LIQUID, REGINALD: Fed Standing Repo Facility 41.67B on 11/30,
+64.8B over two days (NY Fed API read).
+011 PRIORITY FALCON: Saudi VLCC Dorra and a tug hit by projectiles 11/28
+(new to the board); US declined to back an Israeli strike; Iranian
+statements. Anchor addendum (partial, not a full sweep).
+012 ROUTINE CYPHER: outages and incidents, one line each.
+013 ROUTINE small items, 14 action owners; case line for American Dream.
+kill_log: Valero (March), Morgan Stanley 'peace deal' (June), Truist (Oct).
+Also sweep.py, sweep-headlines.json, sweep-filtered.json, SWEEP-REVIEW.md;
+DOORBELL_LOG 18 L1-UNKNOWN rows.
+
+Runtime: Claude Code, Fable 5.2 (claude-fable-5-2), session walter-f7, laptop.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
