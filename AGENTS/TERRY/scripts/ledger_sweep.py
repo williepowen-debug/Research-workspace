@@ -611,6 +611,12 @@ def check_superseded_drift(pairs: set[tuple[str, str]], surfaces: dict[str, str]
                 start = 0
                 while (i := line.find(tok, start)) != -1:
                     start = i + len(tok)
+                    # Whole number only: "1.65" inside "$321.65" or "1.650" is a
+                    # different number. False positive 2026-12-01 (a closed card's
+                    # realized "+$321.65" read as a superseded "limit 1.65").
+                    if (i > 0 and (line[i - 1].isdigit() or line[i - 1] in ".,")) or (
+                            start < len(line) and line[start].isdigit()):
+                        continue
                     window = line[max(0, i - MARKER_WINDOW): i + len(tok) + MARKER_WINDOW]
                     # Must be THIS quantity (label present) and not already annotated.
                     # ⚠️ BOTH sides lowered. This compared a raw `label` against a
@@ -1324,6 +1330,12 @@ def selftest() -> int:
        check_superseded_drift({("high", "18.71")}, {
            "S.tsv": "session high 18.71 vs the >=23 line, no trigger missed -> CORRECTED to 19.11"}) == [])
     ok("value absent -> silent", check_superseded_drift({("high", "18.71")}, {"S.tsv": "nothing"}) == [])
+    ok("value inside a LONGER number is NOT flagged (1.65 in $321.65)",
+       check_superseded_drift({("limit", "1.65")},
+           {"c.md": "Sell 1, limit $6.02 (Day), filled $6.06; realized +$321.65"}) == [])
+    ok("same value as a whole number still fires ($1.65)",
+       len(check_superseded_drift({("limit", "1.65")},
+           {"c.md": "Buy 1, limit $1.65 (Day)"})) == 1)
     # ★ MIXED-CASE LABEL (regression, PROME D2 2026-07-30). A raw-vs-lowered compare
     # made every capitalised label silently inert while still being echoed in the
     # header — the guard advertised coverage it structurally could not deliver.
