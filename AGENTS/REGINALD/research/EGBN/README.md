@@ -12,6 +12,18 @@
 - **Disclosure flag:** the DC $20.5M apartment appraisal was printed at **$24.5M in Q2 and $13.5M in Q3 with the same 6/13/2026 date**. The loan is still accruing.
 - **Trade read:** no trade from REGINALD's evidence. The options market is untradeable; any long would be a TERRY card.
 
+## Rate sensitivity and cohort position (added 2026-12-01 18:31 ET; sister folders [FLG](../FLG/README.md) · [VLY](../VLY/README.md) · [WAL](../WAL/README.md) · [BKU](../BKU/README.md))
+
+| Measure | Figure | Basis and date |
+|---|---|---|
+| Matrix score (0–6) | 5 (2nd=) | `BANK_EXPOSURE_MATRIX.md` v2.0, 6/30/2026. ⚠️ The 11/07 frozen test showed no ranking skill |
+| CRE concentration (SR 07-1) | 258.2% (Eagle's own disclosure 267.6%) | 6/30/2026 |
+| Nonaccrual loans · reserve cover | 2.73% · 67% (was 2.05% · 88% at 6/30) | Call Report 9/30/2026 (`workbook/CRE_RCN_COHORT.tsv`) |
+| Funding | Brokered 31.9% of deposits; interest-bearing deposit cost 3.60% (period-end basis) | 6/30/2026 (`workbook/FUNDING_COHORT_2026Q2.tsv`, frozen vintage) |
+| Rate sensitivity of the stock | −1.36% per +10bp on the 10-year beyond SPY (cohort highest); −0.89% after small caps; **−0.74% (se 0.32) beyond KRE**; noisiest estimate of the five | Daily, 8/4 → 11/30/2026, n=83 ([10Y report §3b](../../reports/2026-12-01_10Y-vs-banks/REPORT.md)) |
+
+Across the 14-bank cohort, rate sensitivity tracks CRE concentration (Spearman −0.74), not unrealized securities losses. For Eagle the plausible channels are DC office and apartment refinancing plus rate-sensitive brokered funding; association only, not tested per channel.
+
 ## Start here
 
 | Read | What it contains |
