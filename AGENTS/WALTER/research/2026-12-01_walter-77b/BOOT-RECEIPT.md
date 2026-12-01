@@ -25,3 +25,5 @@ Written 2026-12-01T21:59:48Z. Boot began 2026-12-01T21:43:16Z on Will's "please 
 | 9b | ORCH_INFLIGHT read whole; ListAgents 14 peers (21:50Z, 21:57Z); absent desks UNKNOWN |
 
 Cards: 20261201-033 to -038. Commits: see git log (local, not pushed at receipt time).
+
+**Amended 2026-12-01T22:10:30Z:** step 7h RUN after Will re-authorized the desktop token at about 17:05 ET (via PROME). The scan at 22:05:58Z fetched 23 bookmarks, all reviewed and marked; routed as cards 040 and 041. Boot status now **COMPLETE** on reads and operations. Later cards this session: 039 (CYPHER lead), 040, 041.
