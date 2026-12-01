@@ -65,3 +65,17 @@ No finding here changes a US bank, insurer or payments channel: Ghana has no US-
 ## Verdict
 
 No escalation row fired; no score, band, gate or prediction probability moved (25/40 raw, 16/40 adjusted). Two incident rows opened (100 Ghana CONFIRMED; 101 Radware REPORTED), three KB rows, one catalyst added (12/11), one re-dated (GMO to 2027-02-12).
+
+## 10. Post-drain sweep (16:44-16:50 EST; Will: "are we caught up with all news relating to cyber outages")
+
+Inbox and `inbox/WALTER/` empty; origin 0 incoming. boot.py rerun: KEV v2026.11.30 no new watched listing; no new Item 1.05 8-K; 8.01 leg flagged Boston Scientific 12/01 (read: EX-99.1 notes-offering release whose risk factors cite "the cybersecurity incident first reported on August 26, 2026"; medtech, no financial channel; no row). Kaseya/Datto (marketing title) and N-able MailAssure (12/08 catalyst) leads already held.
+
+| Item | Reading | Disposition |
+|---|---|---|
+| VSoft, Mon 11/30 | Credit Union Daily (dated 12/01 01:15, "on Monday"): Corporate America CU told client CUs VSoft "had temporarily disconnected its servers from the internet"; SSO, ACH/domestic wires, account management, share-draft images down; CACU account management later restored. finexus.net (no author or links): unnamed "industry sources" tie it to ransomware remediation. vsoftcorp.com news silent since 2025-08-19; corporateamerica.org is a parked domain | CYB-INC-094 updated: REPORTED; outage SECONDARY-SOURCE, cause UNANCHORED. Row 3 NOT-FIRED |
+| FIS, CU*South, FinCEN, same day | FIS Service View Plus disruption, "did not affect all" clients; CU*South card interfaces offline from 4:10 a.m. CT for a "subsystem restart"; FinCEN 314(a) intake impaired (Treasury as relayed). No cause, no link stated | KB-CYP-158 (combo:supplier-route-to-banks); 12/03 cluster look |
+| DWP "AI-enabled" (Yahoo UK headline) | headline only; search found no PM statement | not verified; CYB-INC-097 unchanged |
+| Central-bank survey on 24-hour payment failure (several 12/01 relays) | originating report not identified | not logged; a survey, not an event |
+| Crypto (PeckShield, 64 November hacks) | below the WQ-589 bar; Binance already 055 | none |
+
+Not WALTER-routed: the VSoft/FIS item was self-found, so WALTER's board may not hold it.
