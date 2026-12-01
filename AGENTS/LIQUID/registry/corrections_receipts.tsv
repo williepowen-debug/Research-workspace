@@ -88,3 +88,4 @@ receipt_date	correction_id	action	note
 2026-12-01T14:41Z	COR-20261130-04	NO-OP	scope=LIQUID info-only on card 004 SAM BOJ December view. No LIQUID artifact outside the inbox copies carries the superseded 70-85 figure (grep); 
 2026-12-01T14:41Z	COR-20261201-01	NO-OP	scope=No LIQUID artifact cites the essay levels. GATE-LIQ-069 L2 reads DTCC executed prints only. The 1,145 in the 11-25 DTCC REPORT is a DTCC 4Y print range, not the essay; 
 2026-12-01T14:41Z	COR-20261130-05	APPLIED	artifact=AGENTS/LIQUID/STATUS.md#GATE-LIQ-069; validation_ref=NONE; 
+2026-12-01T19:15Z	COR-20261201-03	NO-OP	scope=LIQUID carried no claim from card 026 cause-not-found. CRWV equity cause is VULCAN's. Card 027 items 2 to 5 logged to KB-LIQ-153 as REPORTED; 
