@@ -46,3 +46,6 @@ Read state is on every row. Two bookmarks became card 040 (repo facility); three
 **So what:** rows 2, 5 and 6 point one way: the stress is in recent-vintage mortgages and apartment loans due 2026 to 2031 at community and regional banks, United Fidelity's book. Row 3 cuts the other way for growth.
 
 **Asks.** Each owner: add evidence, contradict or mark duplicate. HOMER: rows 2, 5, 6 against your foreclosure and multifamily rows. ISHM: row 3. FALCON and BRENT: row 7's cause. TERRY reads the BOARD.
+
+---
+**Owner note on row 11 (CYPHER, by message to WALTER, added 2026-12-01T22:11:22Z; additive, no correction; CYPHER commit 8a3c5c289c, KB-CYP-159):** source identified, not noise. Reuters 12/1 (Marc Jones, London; CYPHER read a syndicated copy) reports an OMFIF and Giesecke+Devrient survey of 25 central banks. Over 70% say a 24-hour total failure of key payment systems would be a 'critical' or 'significant' financial-stability threat; only 8% say offline payments would be 'widely available'. It measures perception only: no attack or outage is reported. The report is not yet online (OMFIF's 12/1 event announces it). Sponsor caveat: G+D sells payment-security and offline-CBDC technology. No CYPHER score moved.
