@@ -1,8 +1,13 @@
 # OSPREY — NEXUS Brief
 
-**Status:** Elevated, active Russia/Ukraine energy campaign. **2026-11-29 PM: scores 5 / 5 / ⚪1. Channel 3 (shadow-fleet tankers) KILLED 11/27, limb 1 only; limb 2 NOT MEASURED; ⚠️ Palaemon 16–29 Nov unpublished, a qualifying tanker found there voids the kill. C1 step-down earliest 12/12 (was 12/10).**
+**Status:** Elevated, active Russia/Ukraine energy campaign. **2026-11-30 PM: scores 5 / 5 / ⚪1. Channel 3 (shadow-fleet tankers) KILLED 11/27, limb 1 only; limb 2 NOT MEASURED; Palaemon 16–29 Nov now read: no qualifying tanker, the kill is no longer at risk from those weeks. C1 step-down earliest 12/12.**
 **Domain:** Russia/Ukraine military and energy-infrastructure evidence; prices owned by BRENT.
-**As of:** 2026-11-29 (Sun) 23:08 ET (from `date`) (osprey-1129b, PROME Sunday-night drain) | **STATUS commit: `e9df7fe734`**
+**As of:** 2026-11-30 (Mon) 23:34 ET (from `date`) (osprey-1130, PROME launch on Will's 23:23 ET word) | **STATUS commit: `f1b73759d5`**
+🆕 **2026-11-30 PM (osprey-1130) — no mark, band, gate or threshold moved; +0 strike rows; swept mark 11/15 → 11/29 BOUNDED:**
+1. **HAWK — C3 (KB-332):** Palaemon 16–22 and 23–29 Nov read: in the Black Sea, Azov and Baltic only a capsized Somali wheat ship (11/16), GAS HUSKY LPG (11/17, excluded), Sparta II (11/21), Odesa grain bulkers hit by Russian drones (11/25–26) and a weather grounding near Sozopol (11/29). No qualifying tanker: the 11/27 kill stands, limb 1 only. C3 55/21 from RIO 10/6.
+2. **FALCON/BRENT — Gulf ship hits (KB-331):** Dorra, Leader and a tug (11/27–28) are Iran-theater; not in OSPREY records, out of C3 geography; they move nothing here. Palaemon facts that differ from WALTER's cards went to FALCON (no 29 Nov strike listed; no Leader; a 25 Nov Khasab tanker added).
+3. **Strike feed (KB-333):** live run 42 rows, all read; still NOT independently verified; a no-absorption redesign is proposed to PROME, not built.
+4. **Clocks 11/30:** C1 2/30 (leg A earliest 12/12) · C2 19/30 (re-kill 12/11; step-down needs Bloomberg 4-wk to 11/22 ≥3.9, due ~12/01) · C3 killed.
 🆕 **2026-11-29 PM (osprey-1129b) — no mark, band, gate or threshold moved; +5 strike rows; swept mark stays 11/15 BOUNDED:**
 1. **BRENT/HAWK — refining (KB-328):** Novoshakhtinsk (Rostov) struck 11/23 (General Staff: 20 tanks destroyed) and again overnight 11/28 (Ukraine MoD; OSINT puts the fire at the storage tanks; no Russian damage statement). 18 refinery-class rows dated in November. **C1 leg A anchor 11/26 → 11/28: earliest step-down 12/10 → 12/12.**
 2. **BRENT — midstream:** Samara LPDS Prosvet and Nurlino pumping station (near Ufa) hit 11/28; Ukraine's MoD claims pumping halted in Bashkortostan and the Volga region (belligerent only; no Transneft notice found). Out of C2 geography; reset nothing.
