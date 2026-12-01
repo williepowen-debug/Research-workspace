@@ -1,3 +1,7 @@
+## 2026-12-01 evening — 12/01 move: cause widened from one to three reported drivers; v5.13 unchanged
+
+Old: the current assessment attributed the 12/01 rise to the IRGC mine claim. New: three reported drivers, none established (IRGC mine claim; AP report Israel nearly struck Iran, denied by Israel; reported end of US pursuit of an Iran deal). Reported Brent settle 94.79 (secondary) matches the window proxy 94.78. The risk-premium reading (flat near spread) is unchanged. Source: WALTER card SIG-W-20261201-041 row 7 and a wire search.
+
 ## 2026-12-01 evening — WQ-796 A: R-CURVE-VETO comparison is daily close vs the daily-close base; v5.13 unchanged
 
 Old (0e38a805df): the day's M1−M3 was the settle-window read; a window-silent day was NOT MEASURABLE and refused. New (Will 16:57 ET, verbatim "A"): the day's vendor daily-close spread, replaced-bar checked, is compared with the base; window spread is context; opposite sides = report both, daily close governs; a missing or replaced daily bar = NOT MEASURABLE = no fire. Text was live from 39f0d7c609 before the ruling; citation added. Nothing re-graded.
