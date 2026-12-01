@@ -11,7 +11,7 @@
 | **OPEC+** | No quota decision before 6 June 2027 (or an earlier call); deliverable spare capacity tiny (EIA 0.01 mb/d, IEA 0.45). |
 | **Next steps** | The one ordered list, with times: [SCRATCH](SCRATCH.md) § NEXT SESSION. |
 | **Positions** | [FORGE/STATUS](../../FORGE/STATUS.md) (PROME owns; Will's broker is truth). TRADE's POSITIONS table is FROZEN history. BRENT carries no legs. |
-| **Codes** | **BG-02** = frame-breaker gate: only a *confirmed destroyed-capacity* event (named major with confirmed capacity loss, laden tanker sunk with cargo, measured fall in Gulf exports) can open a new energy position ([spec](setups/SPECS_GATES.md)). **WQ-192** = Will's 9/7 stand-down on new energy buys. **R-CURVE-VETO** = a throughput print alone cannot fire BG-02 unless Brent M1−M3 has widened past its pre-event base (+5.76). **F-a / F-b** = thesis falsifiers: F-a Brent M1−M3 back under +$3.50 (not crossed: context +4.97 on 12/01, BZG27 window 94.78 minus BZJ27 14:18 bar 89.81, mixed minutes, vendor, not a grade); F-b Cushing building (FIRED 9/30). **COT NOT-SPENT** = managed-money shorts still above the band floor, so short-covering fuel remains. **KILL-LEG2-JWC** = while the Gulf stays on the war-risk Listed Areas, no "corridor normalised" claim counts. |
+| **Codes** | **BG-02** = frame-breaker gate: only a *confirmed destroyed-capacity* event (named major with confirmed capacity loss, laden tanker sunk with cargo, measured fall in Gulf exports) can open a new energy position ([spec](setups/SPECS_GATES.md)). **WQ-192** = Will's 9/7 stand-down on new energy buys. **R-CURVE-VETO** = refuse-only: where a tracker throughput read is used to corroborate an operator capacity statement (SPECS_GATES C3), the pair does not fire unless Brent M1−M3 has widened past its base (matched 9/10 base on the BZG27−BZJ27 pin +5.76, vendor daily, [note](research/2026-11-29_preopen/NOTE.md)); a tracker read alone never fires at any size (C1). **F-a / F-b** = thesis falsifiers: F-a Brent M1−M3 back under +$3.50 (not crossed: context +4.97 on 12/01, BZG27 window 94.78 minus BZJ27 14:18 bar 89.81, mixed minutes, vendor, not a grade); F-b Cushing building (FIRED 9/30). **COT NOT-SPENT** = managed-money shorts still above the band floor, so short-covering fuel remains. **KILL-LEG2-JWC** = while the Gulf stays on the war-risk Listed Areas, no "corridor normalised" claim counts. |
 
 **December 1 afternoon (14:18–14:4x EST, Will-opened window after PROME's 13:42 restart checkpoint; Claude Code, Opus 5.5), SCOPED-PARTIAL:** v5.13 / WAIT unchanged; nothing armed; no level, gate or letter moved. **First settle-window read on the pin:** BZG27 **94.78** (14:28–14:29 ET one-minute VWAP, vendor, EST, not a settle), $85 line not crossed (cushion 9.78); BZH27 92.16; CLG27 85.23, Brent−WTI February +9.55 (under the $10 tell); BZG27−BZJ27 NOT MEASURABLE in the window (BZJ27 silent; mixed-minute context +4.97, under the +5.76 R-CURVE-VETO base). **EU gas storage window (1 Oct–1 Dec) closed:** peak 74.96% (gas day 10/27), 80% floor missed by 5.04 points, lowest of six years; 11/30 64.49% [CONF GIE AGSI+]; no crude transmission (P6), owners SAM and DEWEY; the EU-STORAGE probe's DEAD read was our oversized request, fixed. No Aramco or SPA Ghawar statement found (search 14:2x ET); IRGC mine claim still CLAIM only (FALCON's grade). Ras Tanura: relayed satellite report of three tankers loading over the weekend, unverified (combo:gulf-flow-basis). Ghawar night 4 still owed after about 21:30 ET. → [note](research/2026-12-01_settle-window/NOTE.md)
 
@@ -76,15 +76,15 @@
 | **Wed Nov 25** | ✅ EIA WPSR — week ending 11/20 GRADED 2026-11-25: BRT-31 week seven −0.2190% NON-QUALIFYING, MET unreachable, window-end label NO-VERDICT; BRT-34 105,616 not below; utilization 97.5% stay… | 🟠 |
 | **Fri Nov 27** | ✅ BRT-33 — last session of M1−M3 BZF27−BZH27 on the pinned pair — GRADED 2026-11-27: FAILED (NO), 12 valid sessions, low +3.7552 | 🟠 |
 | **Sun Nov 29** | ✅ OPEC+ SEVEN-COUNTRY MONTHLY MEETING — GRADED 2026-11-29: OUTCOME (3) NO JANUARY DECISION (statement gives no January number, no table, no next meeting; review handed to the JMMC) | 🟠 |
-| **~Mon Nov 30** ⌁*modeled* | OPEC+ 69th JMMC and full ministerial (ONOMM) releases — read the Q1 2027 rollover at primary — MINISTERIAL READ 2026-11-29 AT PRIMARY: no Q1 rollover stated, decision deferred to 6 June 2… | 🟠 |
-| **Mon Nov 30** | COMBO WATCH yanbu-bypass — is the Red Sea bypass at risk of a real loading loss? | 🟡 |
-| **~Tue Dec 1** ⌁*modeled* | 🟠 EU GAS STORAGE — RESOLVED 2026-08-13: the target, the DATE and the pace are now all verified | 🟠 |
-| **Tue Dec 1** | COMBO WATCH us-fuel-policy — will Washington tax or restrict fuel? | 🟡 |
+| **Mon Nov 30** | ✅ OPEC+ 69th JMMC and full ministerial (ONOMM) releases — read the Q1 2027 rollover at primary — MINISTERIAL READ 2026-11-29 AT PRIMARY: no Q1 rollover stated, decision deferred to 6 June… | 🟠 |
+| **Tue Dec 1** | 🟠 EU GAS STORAGE — RESOLVED 2026-08-13: the target, the DATE and the pace are now all verified | 🟠 |
 | **Wed Dec 2** | COMBO WATCH gulf-flow-basis — do the tracker reads converge on one Gulf export figure? | 🟡 |
 | **Wed Dec 2** | COMBO WATCH diesel-buffer — is the world diesel buffer thinner than the US stock print shows? | 🟡 |
+| **Wed Dec 2** | COMBO WATCH us-fuel-policy — will Washington tax or restrict fuel? | 🟡 |
 | **Wed Dec 2** | COMBO WATCH paper-physical-gap — is the paper curve pricing a surplus the physical market does not show? | 🟡 |
 | **Wed Dec 2** | COMBO WATCH gulf-access-cost — is the attack pace turning into route exits or cost? | 🟡 |
 | **~Wed Dec 2** ⌁*modeled* | EIA WPSR — week ending 11/27 (Thanksgiving week data; Wednesday release modeled, verify at the EIA schedule) | 🟠 |
+| **Tue Dec 8** | COMBO WATCH yanbu-bypass — is the Red Sea bypass at risk of a real loading loss? | 🟡 |
 | **Mon Dec 14** | OPEC MOMR DECEMBER — Tables 5-7 (secondary sources) and 5-8 (direct communication incl. Saudi production/supply footnote) for November | 🟠 |
 | **Mon Dec 21** | BRT-35 — last GASREGW print in the window | 🟠 |
 | **Wed Dec 23** | BRT-34 — WPSR for data week 12/18, last window print | 🟠 |
@@ -95,7 +95,7 @@
 | **Wed Apr 7 2027** | OFAC GENERAL LICENSE 135 EXPIRES — Russian-origin diesel (sale, delivery, offloading, importation incl. into the US) authorized through 12:01 a.m. EDT 4/7/2027 | 🟡 |
 | **Sun Jun 6 2027** | OPEC+ 43rd OPEC and non-OPEC Ministerial Meeting (ONOMM) — decision on required production levels using the MSC results | 🟠 |
 
-*`~` + ⌁*modeled* = `date_class=modeled` in the record: a PROJECTED date, not a published one — do not grade a row against a modeled date as though it were confirmed. 4 of 22 rows are modeled.*
+*`~` + ⌁*modeled* = `date_class=modeled` in the record: a PROJECTED date, not a published one — do not grade a row against a modeled date as though it were confirmed. 2 of 22 rows are modeled.*
 
 *22 event(s), generated from `docket/CATALYSTS.tsv` — the canonical forward-state record. Full graded text lives there and is deliberately not restated. Regenerate with `scripts/render_calendar.py --write`; verify with `--check` at closeout.*
 

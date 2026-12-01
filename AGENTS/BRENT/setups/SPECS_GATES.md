@@ -107,7 +107,7 @@ The v3 fire-rate and session-timing caveats above describe the retired gate; the
 | ~~Rolling~~ | ~~**DEPLOY GATE v2 (ratified 7/30)**~~ ⛔ **DEAD TWICE OVER: v2 was superseded by v3 on 8/4, and v3 was RETIRED 8/7.** *(Struck 2026-08-10.)* **The Branch-2 gap tells** (Kharg loadings→0 · aggregate Bab transit collapse / Yanbu liftings stop) **survive as WATCHES, not as gate legs** — they are inputs to the frame-breaker carve-out, which does survive the retirement. | **watches only; no gate** |
 
 
-**Vehicle boundary:** USO remains the recorded crude-tail vehicle; XLE was demoted as a crude-tail expression on August 7. This is not a new disposition of an existing holding. Current holdings and specific exit rules are in [TRADE.md](../TRADE.md#positions-live). Historical flat-price restrictions and the ~$300/~$200 tier allocation belong to the retired arm; the surviving frame-breaker retains the defined ~$500 cap and requires Will’s fill approval, never automatic execution.
+**Vehicle boundary:** USO remains the recorded crude-tail vehicle; XLE was demoted as a crude-tail expression on August 7. This is not a new disposition of an existing holding. Current holdings are in [FORGE/STATUS](../../../FORGE/STATUS.md) (PROME owns; Will's broker is truth); TRADE's POSITIONS table is FROZEN history since 11/29; specific exit rules stay in [TRADE.md](../TRADE.md). Historical flat-price restrictions and the ~$300/~$200 tier allocation belong to the retired arm; the surviving frame-breaker retains the defined ~$500 cap and requires Will’s fill approval, never automatic execution.
 
 ## Lesson reconciliation (2026-09-08)
 
