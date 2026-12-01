@@ -4,7 +4,7 @@
 **Not a forecast.** This moves no band, gate, grade, card or score and names no operating bank as likely to fail. A screen with tested hit rates is still not a trading signal.
 
 ## Key finding
-**The sets are a good watch list and a poor warning tool.** The union of the four sets contained 540 of the 555 banks that failed from April 2006 to November 2026 at their last report before closing, and 498 of 552 at least four quarters ahead. But about **nine of every ten banks it flags in a given quarter do not fail within a year** (91.2%; 85.1% within two years). In the 2008–2012 credit wave a flagged bank was about 10 times as likely as the average bank to fail within a year (12.7% against 1.2%); outside the wave it is about 40 times as likely, but from a base so low that 96 of every 100 flags do not fail. The sets saw none of the three 2023 deposit-run failures. The 11/11 concentration check that caught United Fidelity has almost no record as a screen: it flags a large share of a size band only when the band's total barely moves, which produces mass false alarms.
+**The sets are a good watch list and a poor warning tool.** The union of the four sets contained 540 of the 555 banks that failed from April 2006 to November 2026 at their last report before closing; 511 of those 540 were already below "adequately capitalized" (sets 1b, 1c or 1d) at that report, so that figure mostly restates what the regulator already knew. The useful evidence is lead time (POST-HOC, chosen after seeing results): 498 of 552 were in the union at one of the 4th to 8th quarter-ends before closing, which is about 9 to 12 months ahead or more; 463 were flagged at a quarter-end at least a full year (365 days) before closing, and 432 at least 410 days before (a year plus about 45 days for the report to be published), counting the last 8 quarter-ends. But about **nine of every ten banks it flags in a given quarter do not fail within a year** (91.2%; 85.1% within two years). In the 2008–2012 credit wave a flagged bank was about 10 times as likely as the average bank to fail within a year (12.7% against 1.2%); in 2013–2026 it is about 40 times as likely, but from a base so low that 96 of every 100 flags do not fail (2006–2007: 13 times). The sets saw none of the three 2023 deposit-run failures. The 11/11 concentration check that caught United Fidelity has almost no record as a screen: it flags a large share of a size band only when the band's total barely moves, which produces mass false alarms.
 
 ## Headline table: the union of the four sets (bank-quarters, flag at quarter-end q, outcome within 4 or 8 quarters)
 Source: `out/era-summary.tsv` (set `any`). Base rate = share of ALL banks in the same quarters that failed within the same horizon. Lift = flagged failure rate ÷ base rate.
@@ -22,7 +22,9 @@ Source: `out/era-summary.tsv` (set `any`). Base rate = share of ALL banks in the
 
 "Merged" = FDIC closing code 221–225 (unassisted absorption, consolidation or merger). **No flagged bank left through an assisted merger (code 213) in any window**; assistance cases sit on the failed-bank list or under failure codes. "Other exit" includes bank-quarters whose FDIC closing code is a failure code but whose cert is not on the failed-bank list (7 of the 15 at 4 q, all periods; 3 of the 20 at 8 q). Quarters after 9/30/2025 (4 q) and 9/30/2024 (8 q) are censored.
 
-**Distinct banks, not bank-quarters** (`out/distinct-banks.tsv`): in 2008–2012, 2,711 banks entered the union; 303 failed within 8 quarters of their first entry in that period, **2,408 (88.8%) did not**. In 2013–2026, 1,050 evaluable banks entered; 51 failed within 8 quarters, **999 (95.1%) did not**.
+**Distinct banks, not bank-quarters** (`out/distinct-banks.tsv`): in 2008–2012, 2,711 banks entered the union; 303 failed within 8 quarters of their first entry in that period, **2,408 (88.8%) did not** (the pre-registered measure). That measure anchors on the first flag, so a bank first flagged in 2008 that failed in 2010 counts as not failing. Counting a failure within 8 quarters of *any* flag in the period (POST-HOC): 500 failed, **81.6% did not**. In 2013–2026, 1,050 evaluable banks entered; 51 failed within 8 quarters of first entry, **999 (95.1%) did not**.
+
+**Mergers.** A flagged bank absorbed by another bank and later failing under the buyer's certificate is not traced. Bounds on the all-years 4-quarter rate: treating every merger as unknown (dropped), 90.7% did not fail; counting every merger as a failure, 86.3% (primary 91.2%).
 
 ## The four sets in plain words
 All from the FDIC's public bank financial data (Call Reports), one row per bank per quarter-end; exact cells in the pre-registration § A.
@@ -40,14 +42,14 @@ Sources: `out/era-summary.tsv` (false alarms), `out/recall-summary.tsv` (failure
 |---|---|---|---|---|---|---|---|
 | 1a below well capitalized | 8,986 | **81.1%** | 72.6% | 43.5 / 30.4 | 417 | 383 | 6 |
 | 1b below adequately | 4,125 | **62.3%** | 52.9% | 86.7 / 52.4 | 507 | 252 | 4 |
-| 1c below sig. undercapitalized line | 2,192 | **45.9%** | 38.9% | 124.4 / 67.8 | 483 | 112 | 2 |
+| 1c below sig. undercapitalized line | 2,192 | **45.8%** | 38.9% | 124.4 / 67.8 | 483 | 112 | 2 |
 | 1d critical proxy | 752 | **18.0%** | 17.3% | 188.4 / 91.9 | 383 | 9 | 2 |
 | 2 Texas form | 8,136 | **78.9%** | 69.6% | 48.5 / 33.7 | 513 | 337 | 5 |
 | 3 quarterly loss > 10% | 7,680 | **80.1%** | 71.7% | 45.6 / 31.4 | 439 | 428 | 6 |
 | 4 brokered + thin capital | 9,331 | **94.3%** | 88.2% | 13.1 / 13.1 | 96 | 217 | 12 |
 | **Union** | 23,233 | **91.2%** | 85.1% | 20.2 / 16.6 | **540** | **498** | 10 |
 
-**The trade-off is the finding.** The deep sets (1c, 1d) are right most of the time but late: 1d flags 383 failures at their last report but only 9 of 552 four or more quarters ahead, because a bank that far below the line is already on the regulator's closing path. The broad sets (1a, 2, 3, union) are early but mostly wrong. Set 4 adds little: 94% of its flags do not fail within a year, and it held only 96 failures at their last report.
+**The trade-off is the finding.** The deep sets (1c, 1d) are right most of the time but late: 1d flags 383 failures at their last report but only 9 of 552 at one of the 4th to 8th quarter-ends before closing (POST-HOC; about 9 to 12 months or more ahead), because a bank that far below the line is already on the regulator's closing path. The broad sets (1a, 2, 3, union) are early but mostly wrong. Set 4 adds little: 94% of its flags do not fail within a year, and it held only 96 failures at their last report.
 
 ## Failures caught, by period
 `out/recall-summary.tsv` and `out/posthoc-early-recall.tsv`; per-failure detail in `out/failures-recall.tsv`.
@@ -104,6 +106,8 @@ Definition (pre-registered § E, from the 11/11 method): a bank's increase in no
 | ≥ 25% of band increase | 489 | 6 | **98.8%** | 93.6% | 7 |
 | Union of the four sets, for comparison | 23,233 | 2,045 | 91.2% | 85.1% | 69 at last report |
 
+**Most of its record is one quarter:** 364 of its 412 four-quarter flags fall on 6/30/2025, and its 8-quarter column rests on 48 flags. The verdict below stands; the rates should be read as that thin.
+
 **Why it fails:** when a band's net change in noncurrent loans is small and positive, ordinary banks each account for "50%" or more of it. At 6/30/2025 the rule flagged 364 banks in the two bands at once; 9/30/2006 (12), 9/30/2009 (5), 12/31/2011 (10) and 12/31/2025 (12) show the same effect (`out/conc-screen-flags.tsv`). It caught United Fidelity at 9/30/2026, its last report (United Fidelity was also in the 6/30/2025 mass flag), and First NBC Bank at 12/31/2016, four months before that bank closed. Its two outside-the-11/11 extensions (banks under $1B, banks over $100B) are in the data files; the under-$1B version flags 2,457 bank-quarters at 50%, 97.2% of which did not fail within 4 quarters. **Verdict: no demonstrated value as a standing screen.** It worked on 11/11 as a one-off attribution check, which is what it was.
 
 ## Method
@@ -113,17 +117,18 @@ Definition (pre-registered § E, from the 11/11 method): a bank's increase in no
 - **Exits:** FDIC institutions API, all 23,634 inactive institutions with closing change code [PRIMARY], code descriptions from the FDIC history API.
 - **Set logic:** not retyped. `backtest.py` loads the four functions from the 11/28 `pool.py` and refuses to run if that file's hash differs from the pre-registered one. Re-running reproduces every 11/28 union count from 3/31/2019 to 9/30/2026 except 3/31/2019 (57 → 65), where set 3 can now be computed from a prior quarter (pre-registered addendum 1, item 6).
 - **Field availability** (addendum 1, before any set ran): every field present 2006–2018 except the common equity tier 1 ratio, which did not exist before 2015; set 1 used the other three ratios then. No substitution was needed. The pre-declared sensitivity with the pre-2015 legal capital lines (tier 1 well-capitalized 6%, not 8%) changes little: union 22,783 flagged bank-quarters, 91.0% did not fail within 4 quarters, lift 20.6 (primary 23,233, 91.2%, 20.2).
-- **Unit and censoring:** a flag is one bank in one quarter. A bank flagged in several quarters counts in each; the distinct-bank table above corrects for that. A quarter enters a horizon only if the full window ends by 9/30/2026.
+- **Unit and censoring:** a flag is one bank in one quarter. A bank flagged in several quarters counts in each; the distinct-bank figures above count each bank once, anchored on its first flag. A quarter enters a horizon only if the full window ends by 9/30/2026.
 - **Labels:** IMPLEMENTED and TESTED by the author: the reproduction of the 11/28 counts, the row-count and hash checks, and one raw-cell spot check (Corus Bank, cert 13693, 6/30/2009: total risk-based ratio −3.11%, leverage −2.08%, noncurrent loans $2.625B against tier 1 capital −$0.157B; in the union from 9/30/2008, four quarter-ends before its 9/11/2009 closing). NOT independently verified.
-- **POST-HOC (added after seeing results, not pre-registered):** the "4–8 quarter-ends before closing" column, because first-entry lead is distorted by flags years earlier; and the per-year roll-up table. Neither changes a definition.
+- **POST-HOC (added after seeing results, not pre-registered):** the "4th to 8th quarter-ends before closing" column, because first-entry lead is distorted by flags years earlier; the 365- and 410-day lead counts; the any-flag distinct-bank rate; the merger bounds; and the per-year roll-up table. None changes a definition. The 4th quarter-end before closing falls 274 to 365 days before it (median 310), so "4 quarter-ends ahead" is about 9 to 12 months, not a full year.
+- **Correction 2026-11-30 23:05 ET (independent read 1, PROME):** the key-finding and set-1d lead-time sentences said "at least four quarters ahead" without the POST-HOC label; reworded, with 463 (365 days) and 432 (410 days) added. The reader's 451 for 410 days counts any earlier quarter-end, not only the last 8; on that wider window this run also gives 451 (and 473 for 365 days). Also added from that read: 511 of 540, the 81.6% any-flag rate, the merger bounds, the one-quarter concentration of the 11/11 screen, "2013–2026" in place of "outside the wave", and 45.8% for set 1c. Checks: `readfix_check.py`, output `out/readfix-check.txt`. Every headline count was reproduced by the reader; the conclusion is unchanged.
 
 ## Counter-evidence and limits
 - **Late information.** Call Reports are due about 30 days after quarter-end and published after that. The union's hits that rest only on a report ending within 60 days of the closing are few (3 of 555), but for set 1d it is 108, and the deep sets mostly restate what the regulator already knew.
 - **Regulatory forbearance cuts both ways.** Many flagged survivors may have been recapitalized or merged under supervisory pressure; 1,980 flagged bank-quarters ended in an unassisted merger within 8 quarters. A merger of a weak bank is not a clean survival, so the survived column is the cleaner false-alarm count: 85.6% of union flags (19,892 of 23,233) were still operating a year later.
-- **Bank-quarters overweight long-flagged banks.** A bank flagged for 12 quarters counts 12 times. The distinct-bank figures (88.8% and 95.1% not failing) say the same thing.
+- **Bank-quarters overweight long-flagged banks.** A bank flagged for 12 quarters counts 12 times. Counted by bank, 88.8% (first flag, pre-registered) or 81.6% (any flag, POST-HOC) of 2008–2012 entrants did not fail within 8 quarters; the direction is the same, the size smaller.
 - **Negative ratios.** The 11/28 rule treats a bank with a negative risk-based ratio as leverage-only (152 bank-quarters in 2006–2018). Such banks still enter 1b, 1c and 1d, but not 1a or 4. This is the 11/28 rule, kept unchanged.
 - **What no capital screen sees:** deposit runs (0 of 3 in 2023), fraud, losses not yet recognized (United Fidelity's loans were reported current until the quarter they went to nonaccrual), and confidential supervisory ratings.
-- **Lift outside the wave is from tiny numbers.** 2013–2026 lift of 41 rests on 215 failed bank-quarters; individual years with 0–8 failures swing from 0 to 127.
+- **Lift in 2013–2026 is from tiny numbers.** 2013–2026 lift of 41 rests on 215 failed bank-quarters; individual years with 0–8 failures swing from 0 to 127.
 
 ## Source quality
 All load-bearing numbers come from saved FDIC primary pulls and the script outputs listed. The failed-bank list does not distinguish failure causes. Exit labels depend on FDIC closing codes; a few failure-coded exits are absent from the failed-bank list and are counted as "other exit", not failures (7 flagged bank-quarters at 4 q).

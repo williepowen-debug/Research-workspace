@@ -1,0 +1,6 @@
+quarters 83 20060331 20260930 failures evaluated 555
+failures with 8q lookback 552 | author def (4th-8th quarter-ends) 498 | >=365d 463 | >=410d 432
+days from 4th quarter-end to closing: min 274 median 310 max 365
+in union at last report 540 | of which in 1b/1c/1d at that report 511
+2008-12 distinct banks 2711 | failed within 8q of first flag 303 88.8 | within 8q of any flag 500 81.6
+any time before closing (no 8-quarter cap): >=365d 473 | >=410d 451
