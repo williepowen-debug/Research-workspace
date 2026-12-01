@@ -1,0 +1,11 @@
+WALTER: two bookmarks marked DUP after Will's 22:18 ET check (walter-f7)
+
+BM-20261201-04 closed 2 of 2: Kalshi 'Fed to inject over 5B this week' is
+the routine reserve-management bill purchase (NY Fed operations API read
+03:19Z; BOARD 20260727-008, 20260813-018); InterceptorNews relays the
+CRED iQ Fort Myers post (card 20261201-003). Inbox, DEWEY, dropzone 0;
+no new lane collection; flood alerts unchanged.
+
+Runtime: Claude Code, Fable 5.2 (claude-fable-5-2), session walter-f7, laptop.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>

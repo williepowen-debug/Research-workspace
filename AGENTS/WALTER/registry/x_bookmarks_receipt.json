@@ -1,45 +1,30 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-01T02:56:35Z",
-  "items": 4,
+  "checked_at": "2026-12-01T03:19:35Z",
+  "items": 2,
   "scan": {
-    "checked_at": "2026-12-01T02:47:12Z",
-    "head_checked_at": "2026-12-01T02:47:12Z",
+    "checked_at": "2026-12-01T03:18:59Z",
+    "head_checked_at": "2026-12-01T03:18:59Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 3
+    "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "partly_read": 1,
-    "fully_read": 3
+    "fully_read": 2
   },
   "dispositions": {
-    "DISPATCH": 2,
     "DUP": 2
   },
   "follow_ups": [
     {
-      "id": "2127470252443234349",
-      "ref": "BOARD/SIG-W-20261201-001-The-Information-Nov-30-multiyear-rental-rates-on-newest-Nvidia-Blackwell-chips-down-30-to-40pct-in-two-weeks-one-unnamed-executive-second-source-up-to-20pct-below-October-posted-indexes-do-not-show-it.md"
+      "id": "2127463671588868251",
+      "ref": "BOARD/SIG-W-20260727-008-INOCULATION-fed-tbill-buying-is-reserve-management-not-qe-arithmetic-reconciles-yield-suppression-refuted-by-long-end.md"
     },
     {
-      "id": "2127522520249057723",
+      "id": "2127589085183082883",
       "ref": "BOARD/SIG-W-20261201-003-Florida-Nov-30-evening-St-Johns-Sanford-9.2-DeLand-6.5-Astor-4.3-Cocoa-18.0-all-records-flat-forecast-no-line-reached-CRED-iQ-Fort-Myers-400-unit-agency-loan-36M-30-days-delinquent-DSCR-0.54-insurance-up-459pct.md"
-    },
-    {
-      "id": "2127379729640505481",
-      "ref": "BOARD/SIG-W-20261129-008-United-Fidelity-bookmarks-loans-CURRENT-at-9-30-per-management-nonaccrual-by-collateral-election-FDIC-confirms-negative-NIM-13-quarters-brokered-peak-2.53B-9-30-total-capital-7.26pct-undercapitalized.md"
-    },
-    {
-      "id": "2127378788732346654",
-      "ref": "BOARD/SIG-W-20261124-015-FDIC-QBP-Q3-published-Nov-24-unrealized-losses-486B-multifamily-PDNA-1.74-nonowner-CRE-over-250B-2.78-falling-coverage-169.3-1-to-10B-coverage-126.7-problem-banks-39.md"
     }
   ],
-  "requests": [
-    {
-      "id": "2127470252443234349",
-      "request": "The Information article body is paywalled: paste it in the session if you want the per-hour prices and provider names checked (post text and two relays were read)"
-    }
-  ]
+  "requests": []
 }
