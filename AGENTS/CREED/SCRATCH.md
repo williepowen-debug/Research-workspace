@@ -1,7 +1,8 @@
 # CREED SCRATCH.md — Ephemeral Session State
 
-**Rewritten:** 2026-11-30 (Mon) 01:04 ET (from `date`), at CLOSEOUT of the 11/30 catch-up (Will launched CREED 00:26 ET; closeout on his word 01:03 ET, verbatim "yes raise score approved and then close out"). **Record: `catchups/2026-11-30.md`.** In one line: 🔴 `CREED-T-04` FIRED (CMBS re-default rising, KB-144) and **S4 2 → 4 Will-ruled, 30/45** · NREF/ACRE 10-Qs read, T-08b holds · cases 189-200 · flood screen CORRECTED to two declarations (KB-147) · STATUS/THESIS rotated · pushed via safe-push (see the catch-up CHECKS line).
-*PRIOR (11/29 14:18): fix-now, `catchups/2026-11-29.md`.*
+**Rewritten:** 2026-11-30 (Mon) 23:14 ET (from `date`), at CLOSEOUT of a BOUNDED session (PROME launch on Will's word 22:58 ET, verbatim "CREED yes."): a method read of the 'Mark to Swap' essay, card SIG-W-20261201-009. **Record: `research/2026-12-01_mark-to-swap-method-read.md`** (KB-148). In one line: arithmetic reproduces; method directionally right but overstated (CREED central -5% value / -12% equity vs the essay's -16% / -40%); DLR 6.5% and BXDC 7.0% CONFIRMED, KBW REPORTED only; BXDC cuts against the thesis. No band, vector, score or STATUS change. **CHECKS:** creed_selfcheck rc 0 (after README KB count 147 -> 148) · threshold_scan rc 1 (T-08a base-rating memo DUE, carried, unchanged) · read_cap_check rc 0 · corrections COR-20261201-01 NO-OP receipted · claim_check and orphan_check SKIPPED (bounded session; the commit is explicit-path only).
+*PRIOR (11/30 01:04): 11/30 catch-up, `catchups/2026-11-30.md`: 2026-11-30 (Mon) 01:04 ET (from `date`), at CLOSEOUT of the 11/30 catch-up (Will launched CREED 00:26 ET; closeout on his word 01:03 ET, verbatim "yes raise score approved and then close out"). **Record: `catchups/2026-11-30.md`.** In one line: 🔴 `CREED-T-04` FIRED (CMBS re-default rising, KB-144) and **S4 2 → 4 Will-ruled, 30/45** · NREF/ACRE 10-Qs read, T-08b holds · cases 189-200 · flood screen CORRECTED to two declarations (KB-147) · STATUS/THESIS rotated · pushed via safe-push (see the catch-up CHECKS line).*
+*Earlier: 11/29 fix-now, `catchups/2026-11-29.md`.*
 **Purpose:** the *handoff* surface. Overwritten every session. **Durable analysis → STATUS / catchups / KB / research; structural → `MAINTENANCE.md`; nothing here is canonical.**
 
 > **Canonical-truth ordering, and this file is at the BOTTOM:** `STATUS.md` > `thesis/THESIS.md` > `research/REFRESH_*.md` > `workbook/` > `SCRATCH.md`. ⚠️ A crash lands here first: diff the commit log against this file before trusting it.
@@ -13,7 +14,7 @@ Pins are ROW-scoped: `PRED-CREED-001/004/007`. **Raw-line sha256: 001 `498ffeea8
 
 ## 🔴 NEXT MOVES
 0. ✅ **S4 2 → 4 RULED by Will 01:03 ET** and encoded on every surface; PROME packeted to register the WQ row (`PROME/inbox/2026-11-30_from-CREED_will-ruling-S4.md`).
-1. **Trepp November DQ ~12/1–12/3** grades `PRED-014` (> 12.40 / < 12.28 / NO-VERDICT between); needs Will's launch word (DOCKET L1314). HOMER: Cove reverting ≈ −28bp MF, Blackjack entering ≈ +69bp. **November SS ~mid-Dec**: `PRED-002`, `T-01b`. Try the public hubfs PDF first. No PREREG for November.
+1. **Trepp November DQ ~12/1–12/3** (NOT on the TreppTalk listing as of 11/30 23:08 ET; sweep COMPLETE 9/9 pages; hubfs not tried) grades `PRED-014` (> 12.40 / < 12.28 / NO-VERDICT between); needs Will's launch word (DOCKET L1314). HOMER: Cove reverting ≈ −28bp MF, Blackjack entering ≈ +69bp. **November SS ~mid-Dec**: `PRED-002`, `T-01b`. Try the public hubfs PDF first. No PREREG for November.
 2. **Dated:** Project Prime $745.7M matures 12/6 (CASE-186) · Brookdale auction closes 12/2 (CASE-189) · Plaza Continental status report 12/1, hearings 12/7 (L517 12/08) · Optimum grace ~12/16 (L825) · Illinois Center sale result at the December 10-Ds ~12/22-12/28 (CASE-153; sheriff list no longer shows it) · 101 Hudson SS transfer date and Huntington Center status at the November 10-Ds (CASE-193, -199) · FDIC Q4 QBP ~late Feb 2027 (`T-03`).
 3. **Trepp's modification series is a T-04 instrument now:** re-read when Trepp updates it; the 2025 modification cohort's one-year re-default rate is the test (KB-144). No vector holds it; propose one only if a second print arrives.
 4. **Carried:** October CPPI office (KB-114, not found 11/30) · October payoff rate (Trepp had not posted by 11/30) · Swiss Life REF GAV · stale VX-3.05, 5.02, 7.02, 9.01, 10.02 · CREFC weekly pricing blocked · 5 KB rows STALE · Selig: GC31/B23 still show the 2025 maturity (CASE-192).
@@ -26,7 +27,7 @@ Nothing of CREED's waits on Will (S4 ruled 11/30). KB-103 wrong-tape ABS-EE outs
 ## 🟡 STATE AT HANDOFF
 - **Base case HOLDS; 🟠 ELEVATED; convergence **30/45** (S4 2 → 4, Will-ruled 11/30); broad CRE-to-bank transmission is not confirmed.**
 - **Trigger board:** `T-01a` FIRED (effective 11/2) · `T-01b` 16.60 [Oct], not fired · `T-02` spent · `T-03` NOT FIRED (Q3; rule re-pointed 11/29) · 🆕 `T-04` FIRED 11/30 (effective 11/17) · `T-06b` fired, count 1 · `T-07` not fired · `T-08a` FIRED 9/24, +4.93 [11/27] · `T-08b` NOT FIRED (Q3 holds after the 10-Qs).
-- **Counts:** VX 34 · KB **147** · PRED 15 (3 open: 002, 008, 014) · registry 11 · **cases 200** · evals v2 4/4.
+- **Counts:** VX 34 · KB **148** · PRED 15 (3 open: 002, 008, 014) · registry 11 · **cases 200** · evals v2 4/4.
 
 ## ⚫ STANDING TRAPS — re-read before writing any number
 
@@ -84,9 +85,9 @@ Nothing of CREED's waits on Will (S4 ruled 11/30). KB-103 wrong-tape ABS-EE outs
 
 *Closed 10/30: DAEDALUS profile-refresh items 1–7, 9–12 (record `catchups/2026-10-30.md` §③).* *Closed 10/28: #25, #27, #7 (see `catchups/2026-10-28.md`).*
 
-## 📬 MAIL STATE (11/30; canonical record `board_log.tsv`)
-- **In:** WALTER SIG-W-20261130-005 (acted, CASE-189), -013 (noted); PROME flood-perimeter packet 00:58 ET (acted, KB-147). All logged at read time; WALTER's filed, PROME's filed at commit.
-- **Out:** TERRY (T-04 tradeability; flood correction), REGINALD (T-04 info), CORAL (flood correction), PROME (delivery; S4 ruling relay). TERRY and CORAL not live at commit (file lane); PROME doorbelled.
-- **Blocked sites this session:** connectcre.com, therealdeal.com, crenews.com, chicagobusiness.com (403, not retried). WebFetch cannot reach trepp.com; curl with the WQ-735 client name can.
+## 📬 MAIL STATE (11/30 23:14 ET; canonical record `board_log.tsv`)
+- **In (this session):** WALTER SIG-W-20261201-009 (noted; method read delivered, KB-148), SIG-W-20261201-013 (noted; **American Dream mall PILOT bonds paid about 37% of interest due 12/1: case intake CARRIED**, Bloomberg summary only, EMMA filing not read). Both logged at read time and filed to `inbox/WALTER/processed/` at commit.
+- **Out:** PROME delivery packet `PROME/inbox/2026-12-01_from-CREED_mark-to-swap-method-read.md` (carries what BROCK, VULCAN, LIQUID, TERRY should and should not take; no separate desk packets: WALTER already routed the card to each).
+- **Blocked sites this session:** blockspace.media (403, KBW write-ups), axios.com (403). Not retried. Earlier: connectcre.com, therealdeal.com, crenews.com, chicagobusiness.com.
 
 ## 🔵 OWED OUT — none beyond the committed packets. A launch is needed for the November Trepp print; CREED does not self-start.
