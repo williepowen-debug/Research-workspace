@@ -3,8 +3,8 @@
 **Status:** 🔴🔴 fraud/recovery losses; both systemic-transmission legs DISCONFIRMED. Convergence 32/50, 21 points from one root.
 **Domain:** Auto fraud, subprime collateral, conditional financing access and named-counterparty transmission.
 **Thesis version:** v1.6 (2026-11-05), `4e765ec13`.
-**Recent thesis pivots:** s041 (11/05): THESIS v1.6: Carvana DORMANT (registered −40% applied, V5 2→1, composite 33→32); borrower exit relabelled an unverified hypothesis (CATO OT1); the SDT's noise floor withdrawn because the test compares two single months; vintage claim widened past 2022 on Credit Acceptance Q3. Prior: s040 (10/28) SEC closure at Carvana.
-**As of:** 2026-11-27 18:22 ET | STATUS commit: `595b35b207f5912617c2d5f9c0d7217e05311515`
+**Recent thesis pivots:** s051 (12/01): Exeter recovery 🟠 → 🔴 on a second weak month (October mean 21.00); OTTO-36 FALSIFIED; no matrix score moved. s041 (11/05): THESIS v1.6: Carvana DORMANT (registered −40% applied, V5 2→1, composite 33→32); borrower exit relabelled an unverified hypothesis (CATO OT1); the SDT's noise floor withdrawn because the test compares two single months; vintage claim widened past 2022 on Credit Acceptance Q3. Prior: s040 (10/28) SEC closure at Carvana.
+**As of:** 2026-12-01 16:58 ET | STATUS commit: `4d9d53ccaf21c6aff3735d27874197bcee55451a`
 
 ---
 
@@ -26,7 +26,7 @@
 | CARL · NEXUS | Bounded Ally Q3 transcript pass completed, secondary source | 🟠 | Management attributes newer-cohort early delinquency partly to mix and describes segment repricing/curtailment. Explanations are not causal measurements or executed Carvana/warehouse flows. Primary audio and repossession severity remain unverified; Trust V UNKNOWN. |
 | CARL · NEXUS · LIQUID | October25 catch-up readout: actual Ally Q3 and visually checked credit deck; primary KBRA and Edmunds source upgrades | 🟠 | Sequential auto weakening exceeds YoY change. Accruing versus all-in DQ differ; broad lender/index populations cannot replace fixed deep pools. High payments/long terms are affordability exposure, not default outcomes. |
 | CARL · WALTER | Edmunds October1 primary resolves the previously unmatched 69% statistic | 🟡 | At least72-month terms **among new buyers paying at least$1,000/month**. Not all buyers/Americans; no FICO split in the release. Readout/EDMUNDS_WEB_RECEIPT. |
-| CARL · RED · NEXUS | Exeter September collections loaded: recovery 19.14/15.70/21.04/26.51%, 4/4 below 28%, EART 2024-1 re-crossed; re-fired 11/05 (`SIG-OTTO-WALTER-20261105-exeter-*`) | 🟠 | One month on small dollars; six-month means flat; January low rebounded. Sep 9/9 worse YoY, 48/48 repeated deal-months. SDT is two-point: anyone citing "severity did not move" carries that limit. Not support for the Invisible Exit. |
+| CARL · RED · TERRY · NEXUS | Exeter October collections (10-Ds filed 12/01): recovery 18.17/20.71/22.22/22.88%, mean 21.00 after September 20.60; 4/4 below 25%. OTTO-36 FALSIFIED (`SIG-OTTO-WALTER-20261201-exeter-october-otto36-falsified`); the < 28% trigger did not re-fire (no new crossing) | 🔴 | Small dollars ($2.5–5.3M liquidated per deal); autumn and winter ran low last year too (October-2025 24.89), so −3.89 YoY. Oct 60+ DQ 4/4 worse YoY but extensions lower YoY on all four (confound); 57/57 repeated deal-months. SDT is two-point: anyone citing "severity did not move" carries that limit. Not support for the Invisible Exit. |
 | LIQUID · REGINALD · RED | All8 shelves have2026 issuance in the controlled October25 probe; Cox mid-month adjusted prices rebound | 🟡 | Annual issuance existence cannot prove uninterrupted current access/no later halt. Mid-month Cox is provisional, not final monthly SDT input; adjusted rebound can coexist with unadjusted depreciation. |
 | BROCK · LIQUID · CARL · REGINALD · TERRY | BROCK D:L1232, KB-BRK-526/538: Car-Mart prepackaged Chapter 11, SD Texas, 11/24 (8-K -007671; 8-K/A -007728, Nasdaq suspension at the open 12/2, no appeal), both re-read by OTTO at EDGAR 11/27. Sale to Cardinal, which assumes the securitization liabilities; DIP $60M new + $65M roll-up from the same lenders; $311.6M accelerated, stayed; ACMAT trusts not debtors | 🔴 | V9 re-coloured by rule 11/27: 🔴 4 held, because the failure came in the orderly form; 🔴🔴 is the disorderly path (servicer termination notice, 12/3 rollover missed with no extension, Chapter 7). ACMAT servicer-termination terms UNOBSERVED: claims agent 403, PACER ask-first. TERRY packet 11/27: no card from OTTO's leg. Not a fraud case. |
 | REGINALD · NEXUS · RED | LIQUID/PROME WQ524 historical First Brands → Point Bonita/SPV → WAL loss and lender response consumed | 🟠 | Precise case transmission is documented historically; not a newly disclosed bank or October funding spiral. Missed installment is not added to remaining charge-off. Recourse/ultimate recovery and advance warning remain unproved. |
@@ -54,6 +54,7 @@
 
 ## CALIBRATION
 
+- **s051 (12/01, Claude Code):** OTTO-36 FALSIFIED, Exeter October recovery mean 21.00 vs 25.00, as-made 65%, Brier 0.4225; scoreboard 3 of 10, 0.299750. The pooled 69% base rate mixed seasons (last October 24.89). OTTO-34 85 → 95 on its pinned ~12/30 filing; the 12/01 filing is also literally a December 10-D, and under that reading it is FALSIFIED at 28.91.
 - **s049 (11/27, Claude Code):** PROME catch-up after 8 dark days. Car-Mart Chapter 11 consumed from BROCK's grade and re-read at EDGAR; V9 re-coloured by rule, held 🔴 4. Chu ECF 204 read at the opinion; V3 unmoved. No probability, colour, threshold or score change.
 - **s048 (11/19, Claude Code):** PROME wake D:L1186. BROCK graded Car-Mart's thirteenth and fourteenth bridges; OTTO verified both at the 8-Ks and held V9 🔴 4 by rule. Audit item on OTTO-06/-09 checked: both already outside the counted 3/9 set; THESIS's stale 3/8 mirror corrected. No probability, colour, threshold or score change.
 - **s047 (11/16, Claude Code):** SDT second run NO VERDICT; SDART/BLAST October read (BROAD gap near zero). No probability, colour, threshold or score change.
@@ -84,8 +85,8 @@
 
 ## NEXT DECISION POINT
 
-EART October 10-Ds ~11/30 resolve OTTO-36 (grade by 12/04) and test noise versus regime in recovery; the same prints test whether BROAD's YoY gap crosses its turn rule. The SDT redesign question (e.g. six-month means) stays open: if proposed, stated before ~2027-02, with no calibration credit.
+OTTO-36 resolved 12/01 (FALSIFIED): the September recovery drop persisted, so the regime reading gained. Next: SDART/BLAST November 10-Ds ~12/15 test whether BROAD's YoY gap crosses its turn rule; EART November ~12/30 resolves OTTO-34 on its pinned reading. The SDT redesign question (e.g. six-month means) stays open: if proposed, stated before ~2027-02, with no calibration credit.
 
 ## FORWARD CATALYSTS
 
-Canonical event set and definitions: `docket/CATALYSTS.tsv`; no independent calendar here. Next: EART October ~11/30 (OTTO-36; EART 2026-5 re-check); Tricolor sales deadline 11/30; CRMT rollover documents 12/3 (BROCK); OTTO-36 grade 12/04; Manheim November 12/07; First Brands McHenry sale 12/04 or 12/09; Chu FPTC 12/09; Tricolor mediation hearing 12/10; Ares 12/30; Tricolor §341 2027-03-17; Goodgame sentencing 2027-05-18.
+Canonical event set and definitions: `docket/CATALYSTS.tsv`; no independent calendar here. Next: unswept 11/30 items (EART 2026-5 shelf re-check, Tricolor sales deadline); CRMT rollover documents 12/3 (BROCK); Manheim November 12/07; First Brands McHenry sale 12/04 or 12/09; Chu FPTC 12/09; Tricolor mediation hearing 12/10; Ares 12/30; Tricolor §341 2027-03-17; Goodgame sentencing 2027-05-18.
