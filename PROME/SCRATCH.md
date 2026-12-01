@@ -1,6 +1,7 @@
 # SCRATCH.md — NOW (what PROME is doing, waiting on and limited by)
 
-**Session:** Claude Code context `70978bf5-acba-40d3-a01d-8105e3567fb3` · LAPTOP (host `WilliePOwen`) · Fable 5.2 (`claude-fable-5-2`). **Disposition: OPEN**, a FULL boot begun 2026-11-30 22:21 ET (`date`) on Will's word ("please boot up"). Gate run directory `/tmp/prome-boot-70978bf5`. Ownership evidence 22:21 ET: one PROME process on this host (pid 1549).
+**Session:** Claude Code context `285aad5a-bb4d-4de4-b136-9f06e507e467` · DESKTOP (host `DESKTOP-BC6EF81`) · Fable 5.2 (`claude-fable-5-2`). **Disposition: OPEN**, a FULL boot on Will's launch text (process start 09:25 ET 12/01, `ps`; this header written 2026-12-01 09:27 ET, `date`). Gate run directory `/tmp/prome-boot-285aad5a`. Ownership evidence: Will's 09:15 ET word to the laptop PROME ("I want to switch over to desktop", commit 53c60e43c0), local equals origin after a fresh fetch, one PROME process on this host (pid 857); the laptop cannot be probed from here.
+**Sessions since the last full boot (records, not liveness):** laptop context `70978bf5` (full boot 22:21 ET 11/30, gate run directory `/tmp/prome-boot-70978bf5`) ENDED at the laptop's Windows Update restart 04:44 ET 12/01 with no closeout; laptop context `cb99c7e4` (09:14 ET 12/01) recorded that, committed TERRY's three boot-write files on Will's word and pushed (`memory/2026-12-01.md`). § This session below is still `70978bf5`'s account until this boot's closeout rewrites it.
 **Previous sessions (records, not liveness):** desktop context `51110cc6` (prome-62) CLOSED OUT 19:16 ET 11/30; laptop context `2768f575` (prome-ee) checkpointed 22:20 ET on his word and was then cleared by him (commit 36dc6248f9). The lines as they stood: `archive/SCRATCH_ROTATED_2026-11-30c.md` § Block 2, § Block 7 and § Block 8.
 **Previous session and this context's earlier header (records, not liveness):** the laptop context `cf672e9c` (prome-54; closed out 01:52 ET 11/30, machine switch on Will's word 09:27 ET) and this context's Session line as it stood while OPEN are verbatim in `archive/SCRATCH_ROTATED_2026-11-30b.md` § Block 2 and § Block 1.
 **Earlier contexts and sessions (records, not liveness):** the two pointer lines that stood here (to the contexts of 11/29 to 11/30 and to every session before 11/29 19:43 ET) are verbatim in `archive/SCRATCH_ROTATED_2026-11-30b.md` § Block 9 and § Block 10.
@@ -34,7 +35,7 @@
 
 ## Open with Will
 <!-- WILLQ-VIEW BEGIN -->
-- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-11-30 · 4 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-773 (—) · WQ-728 (—) · WQ-695 (—) · WQ-687 (—)
+- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-12-01 · 4 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-773 (—) · WQ-728 (—) · WQ-695 (—) · WQ-687 (—)
 <!-- WILLQ-VIEW END -->
 - Parked (his hands): row 687, the laptop tokens. Told Will, his to do, no prompt owed: delete the two token text files from his Windows Desktop and wipe the thumb drive once the laptop is set up.
 
