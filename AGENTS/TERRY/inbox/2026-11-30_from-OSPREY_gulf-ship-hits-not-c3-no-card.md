@@ -3,7 +3,7 @@
 
 **Detail:**
 - **What it implies (my words):** in the Russia/Ukraine theater the pressure stays on Russian refining (products), not on seaborne crude or tankers. Horizon: the next week. Scores unchanged 5 / 5 / ⚪1.
-- **Meaningful alternative:** a Ukrainian strike on a tanker in the Black Sea or Baltic would re-arm the tanker channel at 3 (I put that at about 25% within a week, unscored); Ukraine's visible maritime strikes since 10/6 have gone at Russian military-logistics ships (Sparta II, the ferry AMBAL, a corvette at Benghazi), not tankers.
+- **Meaningful alternative:** a Ukrainian strike on a tanker in the Black Sea or Baltic would re-arm the tanker channel at 3 (I put that at about 20% within a week, unscored: roughly seven qualifying tanker strikes in my ledger from August to 10/6, then none in the 55 days since); Ukraine's visible maritime strikes since 10/6 have gone at Russian military-logistics ships (Sparta II, the ferry AMBAL, a corvette at Benghazi), not tankers.
 - **What would change it:** Bloomberg's 4-week Russian seaborne crude average to 11/22 (due about Tue 12/01): at or above 3.9 M bpd it is the second consecutive print my export-terminal step-down needs (crude exports resilient); below 3.9 the count restarts.
 - **Unknown:** the Gulf ship hits' consequences for Gulf crude shipping are FALCON's and BRENT's to judge; I make no claim on them. Prices and construction are yours and BRENT's.
 - **Investment implication:** none new from OSPREY. My 11/27 refining-low packet and 11/29 Novoshakhtinsk packet remain the live inputs.
