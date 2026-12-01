@@ -7,12 +7,12 @@ Living index of the staged fire cards. Standing rule (Will 6/26): fresh capital 
 
 **The cards:**
 - ~~`_archive/PRICE-TRIGGER_HY280_regional-put.md`~~ — 🔴 **TRY-FIRE-001 RETIRED 2026-08-21 (Will, on TERRY's rec), archived 2026-08-23** — KRE regional-bank puts, PRICE-triggered on HY OAS ≥280 sustained. **57d · never armed · never fired · `$0` at risk.** The trigger was **MET** 7/27–7/29 and TERRY declined; attribution ruled bank/CRE ≈0% HIGH confidence = the card's mechanism measurably absent. ⚠️ **PREMISE PRESERVED UN-GRADED** (instrument-death, not premise-refutation); rebuild gates stand, **rebuild condition #1 re-specified "regional" → BANK-SECTOR**; a re-arm is a **NEW card** (`RISK_RULES` #18). See § below.
-- `PRINT-TRIGGER_WAL-EGBN-build.md` — TRY-FIRE-002
+- `_archive/PRINT-TRIGGER_WAL-EGBN-build.md` — TRY-FIRE-002
 - `PRINT-TRIGGER_monoline-COF-SYF-ALLY.md` — TRY-FIRE-003
 - `FLOW-TRIGGER_duration-TLT-put.md` — TRY-FIRE-004 (duration/TLT puts, flow/velocity-discriminator-gated — spec routed by PROME 7/6, ID-corrected 7/8, card built + 7/9 arm-#1 DEAD recorded; 7/9 PM red-team patch re-scoped thesis + invalidations, card stays ALIVE)
 - ~~`_archive/FLOW-TRIGGER_carry-convexity-FXY-call.md` — TRY-FIRE-005~~ — 🔴 **SHELVED 2026-07-10 (DENY on the Jul-7 COT print; no entry made, $0 at risk); ARCHIVED 2026-07-17.** Dead per its own kill rule; re-arm needs a fresh build, not a revival. See § below.
 - ~~`_archive/FLOW-TRIGGER_kharg-strand-USO-call.md`~~ — 🔴 **TRY-FIRE-006 RETIRED 2026-08-18 (Will), archived** — TRY-FIRE-006 (energy supply-loss tail, flow-anchored on Kharg EXPORT-loadings; USO call spread, $200 tranche; PRE-BUILT 7/17 per PROME Will-approved packet — built ≠ armed, blocked on FALCON Kharg-loadings source freeze). See § below.
-- `FLOW-TRIGGER_carry-convexity-FXY-call-v2.md` — TRY-FIRE-007 (carry-convexity ENTRY v2, FXY Sep-18 60C; a **fresh build**, not a 005 revival) — 🔴 **DEAD 2026-08-07 (DENY on the Aug-4-data COT print; never armed, never fired, `$0` at risk).** See § below.
+- `_archive/FLOW-TRIGGER_carry-convexity-FXY-call-v2.md` — TRY-FIRE-007 (carry-convexity ENTRY v2, FXY Sep-18 60C; a **fresh build**, not a 005 revival) — 🔴 **DEAD 2026-08-07 (DENY on the Aug-4-data COT print; never armed, never fired, `$0` at risk).** See § below.
 
 ---
 
@@ -93,7 +93,7 @@ Arms on ANY ONE of 3 discriminators (BND-11 acute 7/9 reopen / VX-BND-05 10Y-sus
 
 ## TRY-FIRE-007 (carry-convexity ENTRY v2 — FXY calls) — 🔴 DEAD
 
-**Card:** `FLOW-TRIGGER_carry-convexity-FXY-call-v2.md` · **Built:** 2026-08-03 · **Died:** 2026-08-07 · **Trigger class:** PRINT/CONFIRM (weekly CFTC COT) · **Thesis owner:** SAM · **Lifetime capital at risk: `$0`.**
+**Card:** `_archive/FLOW-TRIGGER_carry-convexity-FXY-call-v2.md` · **Built:** 2026-08-03 · **Died:** 2026-08-07 · **Trigger class:** PRINT/CONFIRM (weekly CFTC COT) · **Thesis owner:** SAM · **Lifetime capital at risk: `$0`.**
 
 **Target:** FXY **Sep-18-2026 $60C**, single leg — ~~9× / $450~~ → recommended **5–6× / $250–300** after the 8/4 size cut. *(A **fresh build**, not a `TRY-FIRE-005` revival: 005 was DEAD-terminal by its own kill rule, and both PROME and SAM mis-stated it as "shelved.")*
 

@@ -111,7 +111,7 @@
 ---
 
 
-23. **★ NAME THE DRIVER BEFORE YOU ADD. PROFIT FROM A MECHANISM YOU DID NOT UNDERWRITE IS EVIDENCE *AGAINST* THE CARD, NOT FOR IT.** *(SAM → TERRY 2026-08-27, delivering the §6 branch owed since 8/7; the FXY thesis is the worked example, the rule is general. Recorded on `setups/FLOW-TRIGGER_carry-convexity-FXY-call-v2.md`.)*
+23. **★ NAME THE DRIVER BEFORE YOU ADD. PROFIT FROM A MECHANISM YOU DID NOT UNDERWRITE IS EVIDENCE *AGAINST* THE CARD, NOT FOR IT.** *(SAM → TERRY 2026-08-27, delivering the §6 branch owed since 8/7; the FXY thesis is the worked example, the rule is general. Recorded on `setups/_archive/FLOW-TRIGGER_carry-convexity-FXY-call-v2.md`.)*
 
     **This resolves a real ambiguity in ROOT RULE #7** (*"Roll duration, don't trim size. Trimming = thesis broken. Rolling = timeline uncertain."*). #7 assumes you know **which** mechanism moved the position. When the tape pays you and the card's own driver was **not** what paid, #7 gives no answer on its face — and the default reading is the flattering one.
 
