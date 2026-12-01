@@ -1,6 +1,6 @@
 # LIQUID — NEXUS Brief
 
-**As of:** 2026-12-01T18:34:46-05:00 | STATUS commit: `e9de68e0b70bff219c564c3d8f57c0b9520c6454`
+**As of:** 2026-12-01T18:34:46-05:00 | STATUS commit: `06b5685283c41d9b00dc6fe9f08ceee62993261c`
 **Scope:** Tuesday December 1, two LIQUID sessions (PROME prome-9a wake on D:L1257; Will's own window). Source frontier: NY Fed rates and repo APIs (SOFR for 11/30; the 12/01 operations), re-verified 18:16 ET 12/01 against FRED; FRED ICE first-published November 30 row (read 11:31 ET 12/01); DTCC PPD 11/30 full file and 12/01 intraday slices 1 to 590 (to 16:22 ET). Evidence → `PROME/inbox/2026-12-01_from-LIQUID_freeze-test-sofr-srf-crwv.md`. Prior scope line rotated (crc32 405a2893). Older evidence below keeps its own dates.
 
 ## Current judgment
