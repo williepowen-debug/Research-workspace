@@ -530,3 +530,8 @@ November 29 evening (desktop, walter-5b, after a host crash): walter-3c's legs w
 ## Rotation 2026-12-01T00:04:40Z — MEMORY.md session note (November 30 early, walter-7d boot 2), moved verbatim
 
 November 30 early (laptop, walter-7d boot 2): the 11/29 'caught up' lesson recurred within hours (n=2). Two inbox packets (CORAL 22:51, BRENT 23:16 ET; BRENT asked me to route the Ghawar flaring) and 5 bookmarks arrived after the boot 7g and 7h reads. My 00:06 and 00:09 ET replies offered the flaring card as my own idea and said no desk needed anything, without re-listing inbox/; only the closeout re-runs caught it. Before any 'caught up' or routing answer, re-run ls inbox/*.md, intake_scan and the bookmark scan. Another desk's push can publish WALTER's local commits (card 014 went out that way): check origin before telling Will something is unpublished. Mirroring 34 REGISTRY rows at once took it to 76% of budget; keep the mirror prefix short. Rotation of the prior note: MEMORY_PROMOTED.md § Rotation 2026-11-30T05:36:20Z.
+
+
+## Rotation 2026-12-01T04:38:40Z — MEMORY.md session note (November 30, walter-64, desktop), moved verbatim
+
+November 30 (desktop, walter-64): two lessons. (1) Before stating a direction on another desk's gate, open the gate's letter at PROME/GATES.tsv or the owner registry, not the owner's prose note: card 026 read GATE-LIQ-069 leg 1 backwards from LIQUID's 'BB 228 > 220' note (correction 027; finding 8, number right, direction wrong). (2) The 'caught up' re-run rule held: re-running intake_scan for Will's 12:14 question found a 10:39 ET lane batch nobody had scanned. Rule 9 helper briefs that may touch EDGAR name scripts/sec_contact.py. Rotation of the prior note: MEMORY_PROMOTED.md § Rotation 2026-12-01T00:04:40Z.

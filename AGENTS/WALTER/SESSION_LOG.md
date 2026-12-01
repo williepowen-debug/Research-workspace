@@ -1,3 +1,27 @@
+## 2026-12-01T04:38:31Z TIER 2 FULL CLOSEOUT — WALTER walter-f7, laptop, Will's word 23:35 ET 11/30 ('okay lets close out here')
+
+Boot 21:44 ET on Will's launch: COMPLETE on reads and operations (research/2026-12-01_walter-f7/BOOT-RECEIPT.md). The light-closeout entry below (03:02:03Z, with its three re-runs) is this session's earlier record.
+- **Cards 20261201-001 to -015, BOARD 2,482 (9 PRIORITY, 6 ROUTINE):** 001 The Information on Blackwell rental rates (one unnamed source); 002 Asia 12/1 releases (Korea exports, China private PMI, Japan MOF survey); 003 Florida evening (St. Johns flat at record; Fort Myers agency loan); 004 FERC complaint on PJM's Dec 9 to 15 auction; 005 US China Business Advisory; 006 NAND contract price and Moody's on cloud capex; 007 cyber; 008 small items; 009 own correction of 20261127-012 row 4 ('Mark to Swap' file from Will; COR-20261201-01); 010 Fed repo facility $41.67B on 11/30; 011 Iran 11/28 to 11/30 (Dorra and a tug hit 11/28, new to the board); 012 cyber and payments sweep; 013 sweep small items; 014 addendum to 011 (tanker Leader), FALCON's NOT CORROBORATED re-grade appended; 015 Huang House interview (bookmark).
+- **Will's asks answered:** boot brief 22:04 ET; the 'Mark to Swap' file; inbox and bookmarks check 22:19 ET; evening news sweep 22:22 ET (1,836 titles, 597 read; SWEEP-REVIEW.md); how the 11/28 ship hits were missed (through PROME, 23:07 ET); what next; close out.
+- **Own errors:** (1) a Rule 9 helper line at 02:52Z named the Dorra and the tug and WALTER did not check it against the BOARD; caught at 03:32Z by the sweep (about 45 minutes). (2) Card 20261127-012 row 4 called the essay's CDS levels undated (corrected by 009). (3) The Research-Intake run was started at 11.1 hours, under the 'about 12 hours' in WQ-681 A; disclosed to Will. (4) Three typed stamps with 'x' caught before commit or replaced (LAST_COMPLETION 'pushed 03:3xZ').
+- **Closeout duties:** step 13 REGISTRY (BRENT, DAEDALUS, FALCON, OSPREY, VULCAN, WALTER); step 12 STATUS (BOTTOM LINE re-cut, NETWORK AWARENESS regenerated, FILTER POSTURE: labor toward LOOSE from Tue 08:30 ET to the payrolls print); step 14 MEMORY; step 15 LAST_COMPLETION rewritten.
+
+### STATUS text rotated verbatim at this closeout
+
+Oldest six observation rows rotated verbatim to SESSION_LOG.md at 2026-10-31T18:34:28Z; no historical claim rewritten.
+
+Oldest four observation rows rotated verbatim to SESSION_LOG.md at 2026-11-05T15:44:27Z; no historical claim rewritten.
+
+Oldest 5 observation rows rotated verbatim to SESSION_LOG.md at 2026-11-05T21:37:16Z; no historical claim rewritten.
+
+Oldest 7 observation rows rotated verbatim to SESSION_LOG.md at 2026-11-06T21:52:39Z; no historical claim rewritten.
+
+Oldest 4 observation rows rotated verbatim to SESSION_LOG.md at 2026-11-07T00:42:54Z; no historical claim rewritten.
+
+Oldest 4 observation rows rotated verbatim to SESSION_LOG.md at 2026-11-10T01:21:02Z; no historical claim rewritten.
+
+Oldest 6 observation rows rotated verbatim to SESSION_LOG.md at 2026-11-10T20:02:08Z; no historical claim rewritten.
+
 ## 2026-12-01T03:02:03Z LIGHT CLOSEOUT — full deferred — WALTER walter-f7, laptop, Will's launch 21:44 ET 11/30
 
 light-closeout — full deferred. Boot COMPLETE on reads and operations (research/2026-12-01_walter-f7/BOOT-RECEIPT.md). Cards 20261201-001 to -008 (5 PRIORITY, 3 ROUTINE), BOARD 2,475; commits dec1c0596c, fc53e236a4, be18678bc8, 2ce01d36c4. Research-Intake: one WALTER-started run (46563666635, 02:47Z, last collection then 11.1 hours old; no evening run on 11/30), marked through data/2026-12-01/news.json. Bookmarks 4 (2 DISPATCH, 2 DUP), marked. Flood alerts marked. Calendar cutoff moved to 2026-12-01T02:54:28Z. No registered market row fired. Deferred to the full closeout: NETWORK AWARENESS, REGISTRY step 13, MEMORY, retirement review, FILTER POSTURE decision (labor LOOSE window opens Tue 08:30 ET). Re-run 2026-12-01T03:10:46Z after card 20261201-009 (own correction of 20261127-012 row 4, commit ed9db88761, from the 'Mark to Swap' file Will dropped 22:07 ET): BOARD 2,476, 52 of 52 delivered. Re-run 2026-12-01T03:38:15Z after the evening news sweep on Will's word 22:22 ET: cards 010 to 013 (commit ab62e11e68), BOARD 2,480, 82 of 82 delivered; anchor addendum for the 11/28 Dorra and tug hits; two late bookmarks DUP (18444aadef).
