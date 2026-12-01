@@ -1,0 +1,15 @@
+WALTER: card 20261201-001 GPU rental rates (The Information), boot work (walter-f7)
+
+Card SIG-W-20261201-001 PRIORITY: The Information 11/30 (paywalled, read
+through two relays) reports multiyear Blackwell rental rates down 30 to 40%
+in two weeks on one unnamed source; posted indexes do not show it.
+ACTION VULCAN, BROCK, LIQUID, TERRY (BOARD only); INFO ZHAO, HENRY; RED by BOARD.
+Origin: Will's X bookmark, batch BM-20261201-03 item 1; Rule 9 helper page reads.
+
+Also: route_log and delivery_log rows, BOARD/INDEX.md regenerated,
+DOORBELL_LOG four L1-UNKNOWN rows, batch manifests BM-20261201-02 and -03
+opened, bookmark scan stage files.
+
+Runtime: Claude Code, Fable 5.2 (claude-fable-5-2), session walter-f7, laptop.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>

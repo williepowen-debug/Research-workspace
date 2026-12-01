@@ -1,43 +1,13 @@
 {
-  "kind": "marked",
-  "checked_at": "2026-11-30T05:34:49Z",
-  "items": 5,
+  "kind": "fetched",
+  "checked_at": "2026-12-01T02:47:12Z",
+  "items": 4,
   "scan": {
-    "checked_at": "2026-11-30T05:33:21Z",
-    "head_checked_at": "2026-11-30T05:33:15Z",
+    "checked_at": "2026-12-01T02:47:12Z",
+    "head_checked_at": "2026-12-01T02:47:12Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 2
+    "attempts": 3
   },
-  "review_recorded": true,
-  "read_counts": {
-    "fully_read": 4,
-    "partly_read": 1
-  },
-  "dispositions": {
-    "FOLD": 5
-  },
-  "follow_ups": [
-    {
-      "id": "2127135508874817974",
-      "ref": "AGENTS/WALTER/research/2026-11-30_walter-boot-2/cards-017.json#SIG-W-20261130-017"
-    },
-    {
-      "id": "2127161769558970497",
-      "ref": "AGENTS/WALTER/research/2026-11-30_walter-boot-2/cards-017.json#SIG-W-20261130-017"
-    },
-    {
-      "id": "2127097265571426315",
-      "ref": "AGENTS/WALTER/research/2026-11-30_walter-boot-2/cards-017.json#SIG-W-20261130-017"
-    },
-    {
-      "id": "2127247504890872195",
-      "ref": "AGENTS/WALTER/research/2026-11-30_walter-boot-2/cards-017.json#SIG-W-20261130-017"
-    },
-    {
-      "id": "2127039812632756300",
-      "ref": "AGENTS/WALTER/research/2026-11-30_walter-boot-2/cards-017.json#SIG-W-20261130-017"
-    }
-  ],
-  "requests": []
+  "review_recorded": false
 }
