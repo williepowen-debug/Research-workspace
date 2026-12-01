@@ -1,0 +1,6 @@
+WALTER: card 20261201-025, FRED 11/30 credit cells, HY 360, tests not met (walter-77)
+
+PRIORITY HENRY, REGINALD, LIQUID. HY 360 (-8), BB 213, CCC 1,371, IG 96, VIXCLS 21.96;
+posted late (first seen 11:30 ET). Bookmark authorization attempts (2) timed out.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
