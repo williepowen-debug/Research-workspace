@@ -122,6 +122,12 @@ RESOLVED_PROB = 0.99
 # Below this, a single small bet moves the print; ORACLE's standing thin-liq bar.
 THIN_LIQ = 5000.0
 
+# SERIES_ENDED (2026-12-01): the v5 supply leg ended 11/30 (November $110 resolved NO, no December market).
+# VX-ORC-04 lapsed with no substitute: option A, recorded by PROME under class C3 on 12/01
+# (AGENTS/ORACLE/inbox/processed/2026-12-01_from-PROME_vx-orc-04-lapse-recorded-reread-owed.md).
+# While set, the script prints SERIES ENDED and exits 0 without writing a row. To resume: pin a monthly
+# will-wti-reach-110-in-<month> market, bump REGIME, set this to None.
+SERIES_ENDED = "v5-nov26-icewti110 ended 2026-11-30 (last valid +97.85 at 11/30 22:46Z); VX-ORC-04 lapsed, option A (PROME C3 2026-12-01)"
 REGIME = "v5-nov26-icewti110"  # 2026-10-28 ET (10/29T00:5xZ): v5 NOVEMBER SEGMENT (Oct->Nov month roll, letter §5; Nov resolution text identical to Oct except month). Never differenced against the Oct segment.
 # v5 Oct-segment note: "v5-oct26-icewti110" 2026-09-28..2026-10-29T00:44Z. Prior: 2026-09-28 DOCKET L299: v5 OCTOBER SEGMENT (Sep->Oct month roll; stays v5 per WQ-260 record row 260). Resolution venue ICE WTI (CLL), not CME. Never differenced against the Sept segment.
 # v5 Sept-segment note: "v5-wti110-vintage-break" 2026-09-24..09-28 (5 rows, last +75.1pp @ 2026-09-28T13:48Z, supply 1.4% = time decay). 2026-09-24 WQ-260: strike $100 -> $110, NEVER spliced to v4. v4 (below) is history.
@@ -185,6 +191,10 @@ def main():
                     help="hard-exit if the supply leg is older than this vs the disruption leg "
                          "(catches a silently un-rolled WTI month)")
     args = ap.parse_args()
+    if SERIES_ENDED and not args.allow_stale:
+        print(f"SERIES ENDED: {SERIES_ENDED}. No row written. Resume by pinning a monthly $110 leg, "
+              f"bumping REGIME and clearing SERIES_ENDED.")
+        return
 
     if not os.path.exists(ODDS_LOG):
         raise SystemExit(f"no ODDS_LOG at {ODDS_LOG} — run polymarket.py pull --log first")
