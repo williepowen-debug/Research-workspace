@@ -931,3 +931,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-01	FALCON	SIG-W-20261201-041	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at 22:09Z (14 peers, no FALCON)
 2026-12-01	AEOLUS	SIG-W-20261201-041	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at 22:09Z (14 peers, no AEOLUS)
 2026-12-01	MARCO	SIG-W-20261201-041	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at 22:09Z (14 peers, no MARCO)
+2026-12-01	FALCON	SIG-W-20261201-042	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at 22:08Z (14 peers, no FALCON)
+2026-12-01	HAWK	SIG-W-20261201-042	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at 22:08Z (14 peers, no HAWK)
