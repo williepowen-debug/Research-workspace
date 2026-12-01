@@ -34,3 +34,7 @@ Pulls: vendor prices 21:44:53Z to 21:44:58Z (16:44 ET, after 16:15 ET, so these 
 | Boundary #5 | — | UNINSTRUMENTED | |
 
 **Safety net:** VIX 19.26 (not >30, not +5); HY narrowed 8 bp on 11/30; KRE -0.76%; no crossing. **Fires this scan: none. Near-trigger watches: none.**
+
+## Session-end scan addendum (closeout, written 2026-12-01T23:40:05Z)
+
+New readings on registered rows since the boot pulls at 21:44Z to 21:46Z: **Brent February settled 94.79 (+4.81%)**, a wire settle relayed by BRENT (secondary, card 042). RED-FT-03 and -04 and Boundaries #1 and #2 stay far from their lines; no other registered instrument printed a new value in the session (FRED 12/1 cells, SOFR 12/1, EIA weekly and Cushing all post 12/2). USD/JPY 160.84 on the vendor's 12/1 daily bar (usdjpy.txt) is SAM's grade, not a RED, REGINALD, CREED or HANS row. **Fires: none. Near-trigger watches: none. Safety net: no crossing.** No re-pull at closeout (after hours, no new publication expected before 08:00 ET 12/2).
