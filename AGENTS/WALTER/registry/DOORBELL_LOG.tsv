@@ -914,3 +914,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-01	VULCAN	SIG-W-20261201-030	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents about 19:17Z (10 peers listed, no VULCAN)
 2026-12-01	AEOLUS	SIG-W-20261201-031	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at 20:32Z (14 peers, no AEOLUS)
 2026-12-01	CORAL	SIG-W-20261201-032	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at 20:32Z (14 peers, no CORAL)
+2026-12-01	CARL	SIG-W-20261201-033	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at about 21:50Z (14 peers, no CARL)
+2026-12-01	AEOLUS	SIG-W-20261201-034	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at about 21:50Z (14 peers, no AEOLUS)

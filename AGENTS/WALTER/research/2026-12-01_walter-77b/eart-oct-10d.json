@@ -1,0 +1,146 @@
+[
+ {
+  "deal": "EART 2022-2",
+  "filed": "2026-12-01",
+  "acc": "0000929638-26-004524",
+  "url": "https://www.sec.gov/Archives/edgar/data/1920761/000092963826004524/eart2022-2_exhibit991.htm",
+  "period": [
+   "2026-10-01/2026-10-31",
+   null
+  ],
+  "dq_60plus_pct": 14.39,
+  "cnl_pct": 27.51,
+  "anl_pct": 26.93,
+  "recovery_pct": 18.17,
+  "ext_rate_pct": 5.9,
+  "misses": [],
+  "liquidated": 3682382.21,
+  "liq_proceeds": 669212.05
+ },
+ {
+  "deal": "EART 2022-2",
+  "filed": "2026-10-29",
+  "acc": "0000929638-26-004141",
+  "url": "https://www.sec.gov/Archives/edgar/data/1920761/000092963826004141/eart2022-2_exhibit991.htm",
+  "period": [
+   "2026-09-01/2026-09-30",
+   null
+  ],
+  "dq_60plus_pct": 15.6,
+  "cnl_pct": 27.25,
+  "anl_pct": 18.01,
+  "recovery_pct": 19.14,
+  "ext_rate_pct": 5.6,
+  "misses": [],
+  "liquidated": 2629951.38,
+  "liq_proceeds": 503488.09
+ },
+ {
+  "deal": "EART 2022-3",
+  "filed": "2026-12-01",
+  "acc": "0000929638-26-004525",
+  "url": "https://www.sec.gov/Archives/edgar/data/1931330/000092963826004525/eart2022-3_exhibit991.htm",
+  "period": [
+   "2026-10-01/2026-10-31",
+   null
+  ],
+  "dq_60plus_pct": 14.04,
+  "cnl_pct": 28.91,
+  "anl_pct": 22.45,
+  "recovery_pct": 20.71,
+  "ext_rate_pct": 5.65,
+  "misses": [],
+  "liquidated": 3422922.01,
+  "liq_proceeds": 708904.28
+ },
+ {
+  "deal": "EART 2022-3",
+  "filed": "2026-10-29",
+  "acc": "0000929638-26-004142",
+  "url": "https://www.sec.gov/Archives/edgar/data/1931330/000092963826004142/eart2022-3_exhibit991.htm",
+  "period": [
+   "2026-09-01/2026-09-30",
+   null
+  ],
+  "dq_60plus_pct": 14.77,
+  "cnl_pct": 28.66,
+  "anl_pct": 21.88,
+  "recovery_pct": 15.7,
+  "ext_rate_pct": 5.96,
+  "misses": [],
+  "liquidated": 3303409.69,
+  "liq_proceeds": 518662.4
+ },
+ {
+  "deal": "EART 2023-1",
+  "filed": "2026-12-01",
+  "acc": "0000929638-26-004529",
+  "url": "https://www.sec.gov/Archives/edgar/data/1964225/000092963826004529/eart2023-1_exhibit991.htm",
+  "period": [
+   "2026-10-01/2026-10-31",
+   null
+  ],
+  "dq_60plus_pct": 11.36,
+  "cnl_pct": 23.86,
+  "anl_pct": 18.48,
+  "recovery_pct": 22.22,
+  "ext_rate_pct": 5.57,
+  "misses": [],
+  "liquidated": 2496339.21,
+  "liq_proceeds": 554683.11
+ },
+ {
+  "deal": "EART 2023-1",
+  "filed": "2026-10-29",
+  "acc": "0000929638-26-004146",
+  "url": "https://www.sec.gov/Archives/edgar/data/1964225/000092963826004146/eart2023-1_exhibit991.htm",
+  "period": [
+   "2026-09-01/2026-09-30",
+   null
+  ],
+  "dq_60plus_pct": 12.26,
+  "cnl_pct": 23.54,
+  "anl_pct": 20.68,
+  "recovery_pct": 21.04,
+  "ext_rate_pct": 6.42,
+  "misses": [],
+  "liquidated": 2880989.29,
+  "liq_proceeds": 606084.79
+ },
+ {
+  "deal": "EART 2024-1",
+  "filed": "2026-12-01",
+  "acc": "0000929638-26-004534",
+  "url": "https://www.sec.gov/Archives/edgar/data/2005087/000092963826004534/eart2024-1_exhibit991.htm",
+  "period": [
+   "2026-10-01/2026-10-31",
+   null
+  ],
+  "dq_60plus_pct": 10.2,
+  "cnl_pct": 19.53,
+  "anl_pct": 19.75,
+  "recovery_pct": 22.88,
+  "ext_rate_pct": 5.85,
+  "misses": [],
+  "liquidated": 5339510.42,
+  "liq_proceeds": 1221510.48
+ },
+ {
+  "deal": "EART 2024-1",
+  "filed": "2026-10-29",
+  "acc": "0000929638-26-004151",
+  "url": "https://www.sec.gov/Archives/edgar/data/2005087/000092963826004151/eart2024-1_exhibit991.htm",
+  "period": [
+   "2026-09-01/2026-09-30",
+   null
+  ],
+  "dq_60plus_pct": 10.22,
+  "cnl_pct": 18.95,
+  "anl_pct": 18.99,
+  "recovery_pct": 26.51,
+  "ext_rate_pct": 6.83,
+  "misses": [],
+  "liquidated": 5615920.59,
+  "liq_proceeds": 1488978.02
+ }
+]

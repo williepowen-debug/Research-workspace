@@ -1,0 +1,75 @@
+[
+ {
+  "safety_net": "clear",
+  "event_window": "open",
+  "signal_type": "research",
+  "confidence": 0.9,
+  "confidence_language": "figures read at the servicer reports (EX-99.1) on EDGAR; one deal cross-checked by hand",
+  "cluster": "CONSUMER_STAGFLATION",
+  "domain": "CONSUMER_CREDIT",
+  "id": "SIG-W-20261201-033",
+  "slug": "Exeter-October-collection-10-Ds-filed-Dec-1-OTTO-four-deep-deals-recovery-18.17-20.71-22.22-22.88-mean-21.00-vs-OTTO-36-line-25.00-60plus-DQ-lower-on-all-four-2022-3-CNL-28.91",
+  "route_origin": "WALTER step 7i calendar catch-up (carried item from walter-77 day session: Exeter 10-Ds not on EDGAR at 20:05Z)",
+  "origin": [
+   "EDGAR current-filings feed, type 10-D, company 'exeter', read 2026-12-01T21:47:13Z: 30 Exeter trusts filed 15:49 to 16:00 ET",
+   "EX-99.1 servicer reports for EART 2022-2, 2022-3, 2023-1, 2024-1 (accessions 0000929638-26-004524, -004525, -004529, -004534), parsed 21:49:18Z with OTTO's panel_10d.py functions (read-only); September rows reproduce OTTO STATUS exactly"
+  ],
+  "title": "Exeter (EART) October-collection 10-Ds filed Tue Dec 1, 15:49 to 16:00 ET: OTTO's four deep deals recover 18.17 / 20.71 / 22.22 / 22.88% (mean 21.00 vs OTTO-36's 25.00 line, OTTO grades); 60+ delinquency lower month on month on all four; EART 2022-3 cumulative net loss 28.91% (OTTO-34 line 29.0)",
+  "body": "# Exeter October-collection 10-Ds: recovery mean 21.00% on OTTO's four deep deals; delinquency eased month on month\n\nAll 30 Exeter trusts filed their 10-Ds between 15:49 and 16:00 ET on Tue Dec 1 (EDGAR current feed read 21:47:13Z), after the 20:05Z check that found none. Collection period October 1 to 31, 2026. Figures from each deal's EX-99.1 servicer report.\n\n| Deal | Recovery Oct (Sep) | 60+ DQ Oct (Sep) | Cum. net loss Oct (Sep) | Annualized net loss Oct (Sep) | Extension rate Oct (Sep) |\n|---|---|---|---|---|---|\n| EART 2022-2 | 18.17% (19.14) | 14.39% (15.60) | 27.51% (27.25) | 26.93% (18.01) | 5.90% (5.60) |\n| EART 2022-3 | 20.71% (15.70) | 14.04% (14.77) | 28.91% (28.66) | 22.45% (21.88) | 5.65% (5.96) |\n| EART 2023-1 | 22.22% (21.04) | 11.36% (12.26) | 23.86% (23.54) | 18.48% (20.68) | 5.57% (6.42) |\n| EART 2024-1 | 22.88% (26.51) | 10.20% (10.22) | 19.53% (18.95) | 19.75% (18.99) | 5.85% (6.83) |\n\n- **Recovery** = net liquidation proceeds / receivables liquidated in the period (OTTO's definition). Four-deal mean **21.00%** (WALTER arithmetic, 20.995) against **OTTO-36's line of 25.00 or higher** for October collection. **OTTO grades OTTO-36 (deadline 12/04); WALTER does not.** All four sit below 25% and below 28% (OTTO's recovery trigger already re-fired 11/05; no new crossing here, 2024-1 was already under 28).\n- **EART 2022-3 cumulative net loss 28.91%** (+0.25 from 28.66). OTTO-34's line is 29.0% on the December 10-D; 0.09 short. Whether this filing (filed Dec 1) or the next is the row's 'December 10-D' is OTTO's reading of its own row.\n- **Delinquency eased** month on month on all four (largest: 2022-2 -1.21pp). Extensions fell on three of four. OTTO's year-on-year comparison is not computed here.\n- **Small dollars:** $2.5M to $5.3M liquidated per deal in the month. EART 2022-2's annualized net loss jumped to 26.93% from 18.01 on a month with more liquidations.\n- Hand check at the 2024-1 exhibit: liquidated $5,339,510.42, proceeds $1,221,510.48 (22.877%), CNL 19.53%, 60+ DQ 10.20%, each found verbatim.\n\n**So what:** recoveries stayed weak in October even as delinquency eased. Lower recoveries mean bigger losses per default, which is the severity side of OTTO's subprime collateral read (V4). One month on a noisy series (January's 19.2 mean rebounded to 27.8).\n\n**Asks.** OTTO: grade OTTO-36 and OTTO-34 at the exhibits (accessions 0000929638-26-004524, -004525, -004529, -004534) and the year-on-year 60+ panel; the EART 2026-5 shelf check is also due ~11/30. CARL: V2 subprime read. TERRY reads this on the BOARD for a tradeability read. RED, BROCK info.",
+  "source": "SEC EDGAR 10-D filings, Exeter Automobile Receivables Trusts, filed 2026-12-01 15:49 to 16:00 ET; EX-99.1 servicer reports read 2026-12-01T21:49Z",
+  "action": [
+   "OTTO",
+   "CARL"
+  ],
+  "info": [
+   "RED",
+   "BROCK"
+  ],
+  "precedence": "PRIORITY",
+  "entities": [
+   "Exeter",
+   "EART",
+   "EART 2022-2",
+   "EART 2022-3",
+   "EART 2023-1",
+   "EART 2024-1"
+  ],
+  "dispatch_note": "Carried 7i item closed: Exeter 10-Ds posted after the 20:05Z check. OTTO ACTION because OTTO-36 resolves on this print (and OTTO-34 sits 0.09 short); CARL ACTION per the routing table (CONSUMER_CREDIT) and the carry. Figures parsed with OTTO's own functions; September reproduces OTTO STATUS line 70 exactly (positive control). Grades are OTTO's.",
+  "route_summary": "Exeter Oct 10-Ds Dec 1: OTTO deep-4 recovery 18.17/20.71/22.22/22.88, mean 21.00 vs OTTO-36 25.00; 60+ DQ down MoM all four; 2022-3 CNL 28.91"
+ },
+ {
+  "safety_net": "clear",
+  "event_window": "open",
+  "signal_type": "pattern-match",
+  "confidence": 0.95,
+  "confidence_language": "NWS alert texts read directly at api.weather.gov",
+  "cluster": "CLIMATE_MACRO",
+  "domain": "CLIMATE",
+  "id": "SIG-W-20261201-034",
+  "slug": "California-flash-flooding-moves-south-Dec-1-late-afternoon-San-Diego-Orange-Riverside-San-Bernardino-Upland-already-flooding-SE-Inyo-life-threatening-no-emergency",
+  "route_origin": "WALTER step 7j flood_alerts.py at boot, 2026-12-01T21:45Z (4 new since the 20:32Z mark); follow-up of SIG-W-20261201-031",
+  "origin": [
+   "NWS api.weather.gov active alerts, Flash Flood Warnings, read 2026-12-01T21:46:57Z: San Diego office 12:58, 13:18, 13:24 PST; Las Vegas office 13:21 PST (texts read)"
+  ],
+  "title": "California flash flooding moves south Tue Dec 1 late afternoon (NWS, 12:58 to 13:24 PST): 'life threatening' warnings for San Diego County (two), Orange, Riverside and San Bernardino (flooding already occurring at Upland, 1 to 2 inches), and SE Inyo / San Bernardino (Shoshone, Baker). No Flash Flood Emergency",
+  "body": "# California flash flooding moves south Dec 1 late afternoon: San Diego, Orange, Riverside, San Bernardino\n\n| NWS warning (issued, until) | Rain | Wording |\n|---|---|---|\n| Northwestern San Diego County (San Diego office, 13:24 to 16:30 PST) | 1 to 2 in fallen, 1 to 2 in more possible, 0.5 to 0.75 in/hr | 'Life threatening flash flooding', ongoing or imminent; damage threat CONSIDERABLE |\n| Orange, Riverside, San Bernardino (13:18 to 16:15 PST) | 1 to 2 in at Upland | **flash flooding already occurring**; life threatening; CONSIDERABLE |\n| Southwestern San Diego County (12:58 to 16:00 PST) | 0.5 to 1.5 in, 1 to 2 in more possible | life threatening; CONSIDERABLE |\n| SE Inyo and San Bernardino (Las Vegas office, 13:21 to 16:15 PST) | radar, thunderstorms | life threatening; Shoshone, Baker, Tecopa, Dumont Dunes, SR 127 |\n\n- No Flash Flood Emergency wording and no record river level in any text, so ROUTINE under 7j. The Los Angeles, Ventura, Santa Barbara and south central Inyo warnings of card 031 expired 14:00 PST; eastern Kern runs to 17:00 PST.\n- **So what:** the same storm (cards 017, 031) is now over the Inland Empire and San Diego, the densest property and logistics footprint after Los Angeles. Damage, road and rail closures and any insured-loss read are AEOLUS's.\n\n**Asks.** AEOLUS: damage and insured-loss read across the southern counties. SHADE, RED info.",
+  "source": "NWS alerts (San Diego, Las Vegas offices), read 2026-12-01T21:46:57Z",
+  "action": [
+   "AEOLUS"
+  ],
+  "info": [
+   "SHADE",
+   "RED"
+  ],
+  "precedence": "ROUTINE",
+  "entities": [
+   "NWS",
+   "San Diego County",
+   "Orange County",
+   "Riverside County",
+   "San Bernardino County"
+  ],
+  "dispatch_note": "7j: CA, AEOLUS action, one card per state per check. ROUTINE: no Emergency, no record level.",
+  "route_summary": "CA flash flooding Dec 1 late pm moves south: San Diego x2, Orange/Riverside/San Bernardino (Upland flooding), SE Inyo; no emergency; ROUTINE AEOLUS"
+ }
+]
