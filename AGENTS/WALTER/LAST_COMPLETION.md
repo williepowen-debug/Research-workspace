@@ -1,12 +1,14 @@
 # WALTER — LAST COMPLETION
 
-**Tier 2 FULL closeout 2026-12-01T00:04:40Z (walter-64, desktop, Claude Code Opus 5.5 claude-opus-5-5), on Will's word 19:03 ET 11/30 ('lets close out here'; PROME prome-62 asked for the closeout the same minute).** Boot receipt: research/2026-11-30_walter-64/BOOT-RECEIPT.md. The prior record is verbatim at research/2026-11-30_walter-64/LC-ROTATED.md (sha256 a45d3e17b6e6e1e8…), and through it the earlier rotations. Open items there stay binding unless closed below.
+**LIGHT closeout 2026-12-01T03:02:03Z (walter-f7, laptop, Claude Code Fable 5.2 claude-fable-5-2), full deferred; boot on Will's launch 21:44 ET 11/30.** Boot receipt: research/2026-12-01_walter-f7/BOOT-RECEIPT.md. The walter-64 Tier 2 record (2026-12-01T00:04:40Z, desktop) is verbatim at research/2026-12-01_walter-f7/LC-ROTATED.md (sha256 b06cb448c9cb9ed1…), and through it the earlier rotations; its sections below are kept and stay binding except where this block changes them.
 
 ## RESUME — do these first
 
-**Where it stands:** Monday 11/30 closed with the S&P at 7,344.73, 0.16% under its 200-day; CRWV 47.96, four cents under TERRY's $48 line; VIX 21.96 (vendor bars after 16:15 ET, provisional). BOARD 2,467. Research-Intake marked through data/2026-11-30/news.json (15:39Z collection); **no evening collection ran on 11/30** (last run 15:37Z start): at the next boot, if the last collection is over 12 hours old, start one run (WQ-681 A). Inbox 0, DEWEY 0 open, dropzone 0. Flood alerts marked 00:0xZ 12/1. **X bookmarks: token refresh fails on the desktop (all day); Will to run `x_bookmarks_scan.py --authorize`.**
+**Where it stands (walter-f7, 2026-12-01T03:02:03Z):** Monday 11/30 closed with the S&P at 7,344.73, 0.16% under its 200-day; CRWV 47.96, four cents under TERRY's $48 line; VIX 21.96 (vendor bars, provisional). BOARD 2,475 (cards 20261201-001 to -008 tonight, all on origin, 43 of 43 delivery rows delivered). Research-Intake marked through data/2026-12-01/news.json (WALTER-started 02:47Z run; the 11/30 evening scheduled run never ran: if the Tuesday morning scheduled run is also missing, tell PROME, collector health). Inbox 0, DEWEY 0 open, dropzone 0, bookmarks marked (laptop token works; the desktop still needs `x_bookmarks_scan.py --authorize`). Flood alerts marked 02:56Z 12/1. FRED 11/30 credit cells NOT yet published at 02:45Z.
 
-0. **Tuesday 12/1, in time order (ET):** about 01:45 Caixin China PMI (ZHAO); 09:45 S&P Global US manufacturing PMI FINAL (ISHM R1 successor, D: ISHM row); **10:00 ISM manufacturing (ISHM; prices to CARL, employment to LABOR) and JOLTS October (LABOR; LAB-21 grades on the layoffs revision)**; first-published FRED HY cell for 11/30 (HENRY's two-leg test: HY over 376 on a day RSP fell, and RSP DID fall 11/30; REGINALD REG-T-04 exit count); NEXUS weekly wake (PROME); DEWEY Florida county-counts pilot wake. **FILTER POSTURE:** payrolls Fri 12/4 08:30 ET enter the 72-hour window Tue 08:30 ET: decide a labor LOOSE shift.
+-1. **Tonight's cards, what to watch:** (a) 001 GPU rental rates: one unnamed source; a second outlet, a provider statement or an index move is a follow-up card; the CoreWeave loan takes commitments Thu 12/3 5 pm ET and TERRY's letter says ANY pricing voids or kills its CRWV card. (b) 004 PJM: a FERC notice or order on the postponement complaint before the Dec 9 to 15 auction is PRIORITY WATT at once. (c) 005 China advisory: Beijing's reply (MOFCOM, Foreign Ministry) is a ZHAO card. (d) 002: owners read the issuers (Korea ministry, S&P Global). (e) 008 row 2: Salina Cruz restart not confirmed.
+
+0. **Tuesday 12/1, in time order (ET):** China private PMI DONE (card 20261201-002: 51.6; it published 01:45 UTC, not ET); 09:45 S&P Global US manufacturing PMI FINAL (ISHM R1 successor, D: ISHM row); **10:00 ISM manufacturing (ISHM; prices to CARL, employment to LABOR) and JOLTS October (LABOR; LAB-21 grades on the layoffs revision)**; first-published FRED HY cell for 11/30 (HENRY's two-leg test: HY over 376 on a day RSP fell, and RSP DID fall 11/30; REGINALD REG-T-04 exit count); NEXUS weekly wake (PROME); DEWEY Florida county-counts pilot wake. **FILTER POSTURE:** payrolls Fri 12/4 08:30 ET enter the 72-hour window Tue 08:30 ET: decide a labor LOOSE shift.
 0a. **Trepp November office delinquency print (about 12/1 to 12/3): card it the hour it appears, ACTION CREED, and message PROME if live (WQ-777 A, Will 11/30 12:14 ET: PROME launches one bounded CREED session that day; DOCKET L1314).** HOMER owns the multifamily row (CREED-T-05). REG-T-07 and CREED-T-01a both sit on this series.
 0b. **CoreWeave (cards 021, 030):** the $4.3B Meta-tied loan's commitments are due Thu 12/3 5 pm (time zone not stated); final pricing is a card (BROCK, LIQUID; VULCAN grades on all-in yield per WQ-778 A). TERRY's WQ-745 card (green close at or above $48 AND LIQUID CoreWeave 5Y CDS at or above 1,200 bp, no more than two sessions old) runs to 12/11; TERRY grades. Will holds a CRWV put in Robinhood (FORGE 11/27 vintage).
 0c. **Iran (cards 031, 20261130-015):** ORACLE's 'no US strike on Iran through 11/30' market dipped 89.5 to 58.0 at 11:10 to 12:30 ET, cause UNKNOWN; the Iranian army's Sirik fishing-boat claim (11/29) is unconfirmed. **IMMEDIATE on:** an Aramco or SPA statement of damage at Shedgum, Uthmaniyah, Hawiyah or Jeddah; a named hull hit by a mine with UKMTO or owner confirmation; a US strike on Iranian territory confirmed by CENTCOM. Next full sweep about 12/07 (anchor verified 2026-11-30T00:45Z).
@@ -17,9 +19,11 @@
 4. **Carried, with their clocks:** GDPNow 12/1; Estonia crossings 12/1; FT-900 12/8; Nvidia 10-Q about 12/4 (RED CHG-RED-057); Huang Congress week 12/1 to 12/3 (VULCAN); MOFCOM 63 robotics controls effective 12/29 (024, ZHAO to read at mofcom.gov.cn); Section 301 comments 1/5; MOFCOM 46 clause 2 to 2027-01-27; flood_alerts review 12/2; MEMORY check 12/3; WQ-757 12/4; title-skim review 12/14; Census advance indicators 12/28; Kazakhstan still not second-sourced; HANS THRESHOLDS.tsv at 89% (HANS owns the rotation); X bookmarks unread from 11/29 (Goolsbee transcript images, Al-Monitor, N-PORT).
 5. **With PROME:** READS re-attestation for CHECKLIST v0.58 (PROME/inbox/2026-11-29_from-WALTER_reads-reattestation-checklist-v058.md); the CATO mis-route plus six YEYOU and BARON copies (PROME/inbox/2026-11-30_from-WALTER_misroute-copies-yeyou-baron.md). **REQ-PROME-20261016 (VULCAN intake design) RESOLVED by PROME at D:L1148 on 11/30** (query kept, three noise-title filters, Research-Intake b017148); the outbox file stays as the record.
 
-Calendar coverage cutoff: 2026-11-30T15:31:23Z (research/2026-11-30_walter-64/CALENDAR-RECONCILIATION.tsv: Ueda press conference owner-completed, card 019; BOJ December purchase schedule UNKNOWN, SAM's; MOF intervention total read at primary, card 018; Dallas Fed read at primary, card 025. Elapsed after the cutoff and NOT reconciled: CFTC COT (holiday-delayed, 15:30 ET 11/30), UNKNOWN. Prior cutoff 2026-11-30T05:36:20Z.)
+Calendar coverage cutoff: 2026-12-01T02:54:28Z (research/2026-12-01_walter-f7/CALENDAR-RECONCILIATION.tsv, 12 rows: Korea trade, China private PMI, Japan MOF survey and PMI final carded 002; FMHPI carded 008; CFTC and the BOJ purchase schedule owner-completed by SAM; Trepp November NOT YET PUBLISHED (index read 02:54Z); ICE First Look, EART 10-D and Adobe UNKNOWN. Prior cutoff 2026-11-30T15:31:23Z.)
 
 ## STATUS
+
+**Light closeout at 2026-12-01T03:02:03Z (walter-f7): boot COMPLETE on reads and operations; cards 20261201-001 to -008; STATUS BOTTOM LINE and observation row added, three old blocks rotated verbatim to SESSION_LOG (22,654 B, 69.6%); deferred to the full closeout: NETWORK AWARENESS, REGISTRY step 13, MEMORY, retirement scan, FILTER POSTURE (labor LOOSE window opens Tue 08:30 ET). The walter-64 record follows.**
 
 **Tier 2 full closeout at 2026-12-01T00:04:40Z.** Boot COMPLETE on reads and operations, two gaps (bookmarks token; REGISTRY at closeout). Session: boot brief; watch search; Dallas Fed; credit cells; caught-up check (12:14 ET); after-close pass (17:17 ET); Iran window answer to PROME; closeout. Cards 018 to 031.
 
@@ -52,7 +56,7 @@ Full-closeout duties:
 
 ## WILL_NEEDS
 
-None blocking. **Re-authorize X bookmarks on the desktop** (`! python3 AGENTS/WALTER/tools/x_bookmarks_scan.py --authorize`, browser approval); until then step 7h cannot run here.
+None blocking. Optional: paste The Information's 11/30 article ('Nvidia Chip Demand Tested by Unsold Servers, Falling Rental Rates') if the per-hour prices and provider names matter (card 20261201-001 rests on relays); the State Department's China Business Advisory page refused automated access (card 005). **Re-authorize X bookmarks on the desktop** (`! python3 AGENTS/WALTER/tools/x_bookmarks_scan.py --authorize`, browser approval); until then step 7h cannot run here.
 
 ## FOLLOW-UP
 
@@ -64,49 +68,78 @@ Unchanged. Verbatim at research/2026-11-11_light-closeout/LC-ROTATED.md § OPEN 
 
 ## CLOSEOUT RECEIPT
 
-Tier 2 FULL closeout, walter-64, desktop, 2026-12-01T00:04:40Z. Publication is not consumption.
-- Publication: 58313a0440, 309a3905b2, 92efb61ca1, b0aeffaeba, e2177034ff, c44646540f, abdef0e471, f13538855a, all verified on origin/master after a fresh fetch (merge-base, 00:0xZ 12/1); the closeout commit follows and is verified by safe-push.
-- Delivery: signal date 20261130, 131 of 131 rows delivered after reconcile_delivery_log --apply (32 flipped at this closeout, 25 at 14:54Z). Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD.
-- Retirement, weekday, owner and memory reviews: memory and owner by hand as stated; retirement folder scan carried. A selected PASS is not the full procedure.
-- Selected checks: closeout_run full at research/2026-11-30_walter-64/closeout-full/.
-- Root session-end steps: 1b orphan; 1c consumer (no own figure superseded; 019 and 027 are corrections registered under §3.6); 1d memory index (no auto-memory written); 1e claim check at commit.
+LIGHT closeout, walter-f7, laptop, 2026-12-01T03:02:03Z; full deferred. Publication is not consumption. The walter-64 Tier 2 receipt is verbatim in research/2026-12-01_walter-f7/LC-ROTATED.md.
+- Publication: dec1c0596c, fc53e236a4, be18678bc8, 2ce01d36c4, all on origin/master: safe-push receipt 'Pushed. CONFIRMED: HEAD a8a79de568 is on origin/master (fresh fetch)' at 03:02Z 12/1; the light-closeout commit follows and is verified by safe-push.
+- Delivery: signal date 20261201, 43 of 43 rows delivered after reconcile_delivery_log --apply. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD.
+- Light tier: retirement, memory, REGISTRY, NETWORK AWARENESS and owner reviews deferred to the full closeout; root session-end steps 1b and 1e at commit; 1c none (no own figure superseded); 1d none (no auto-memory written).
+- Selected checks: closeout_run light at research/2026-12-01_walter-f7/closeout-light/.
 
 <!-- CLOSEOUT_RECEIPT_JSON
 {
  "schema": 1,
- "as_of": "2026-12-01T00:04:40Z",
+ "as_of": "2026-12-01T03:02:03Z",
  "next_review": "2026-12-01",
  "publication": [
-  {"commit": "58313a0440", "state": "published", "note": "20261130-018 to -023, boot work (walter-64)"},
-  {"commit": "309a3905b2", "state": "published", "note": "20261130-024, boot receipt"},
-  {"commit": "92efb61ca1", "state": "published", "note": "20261130-025"},
-  {"commit": "b0aeffaeba", "state": "published", "note": "20261130-026"},
-  {"commit": "e2177034ff", "state": "published", "note": "20261130-027 correction of 026"},
-  {"commit": "c44646540f", "state": "published", "note": "20261130-028, intake mark"},
-  {"commit": "abdef0e471", "state": "published", "note": "20261130-029, -030, DEWEY handoffs consumed"},
-  {"commit": "f13538855a", "state": "published", "note": "20261130-031"}
+  {
+   "commit": "dec1c0596c",
+   "state": "published",
+   "note": "20261201-001, boot work (walter-f7)"
+  },
+  {
+   "commit": "fc53e236a4",
+   "state": "published",
+   "note": "20261201-002, calendar record"
+  },
+  {
+   "commit": "be18678bc8",
+   "state": "published",
+   "note": "20261201-003, bookmarks and flood marked"
+  },
+  {
+   "commit": "2ce01d36c4",
+   "state": "published",
+   "note": "20261201-004 to -008, intake marked"
+  }
  ],
  "delivery": {
-  "signal_date": "20261130",
-  "total": 131,
-  "delivered": 131,
-  "note": "reconcile_delivery_log --apply at closeout (32 flipped) and 14:54Z (25 flipped): 131 of 131. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD"
+  "signal_date": "20261201",
+  "total": 43,
+  "delivered": 43,
+  "note": "reconcile_delivery_log --apply after the 03:02Z push: 43 of 43. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD"
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
   "evidence": [
-   {"path": "AGENTS/WALTER/research/2026-11-30_walter-64/BOOT-RECEIPT.md", "sha256": "84618de21753ba99c9243293ed641d370931958aacc5d182d5ea6ca41d2677e8"},
-   {"path": "AGENTS/WALTER/research/2026-11-30_walter-64/cards-018-020.json", "sha256": "9f74294c1b7ff108638f5bf03f589e3cd1473f7734c06387fb7c7aa253fa4d97"},
-   {"path": "AGENTS/WALTER/research/2026-11-30_walter-64/cards-021-023.json", "sha256": "2408096d8f347b3b2823e3894f6406ea166b669291f8758304b19cdbb3ff4f6e"},
-   {"path": "AGENTS/WALTER/research/2026-11-30_walter-64/cards-026.json", "sha256": "666a7226dd2d7f055e1c4dfd85cdcda6adce3cf613c1fbce851de301d54efa57"},
-   {"path": "AGENTS/WALTER/research/2026-11-30_walter-64/cards-029-030.json", "sha256": "1b1145573ceb94e77b4cd3472ef2c9092e2f1590de8ca304beed34b4260fec46"},
-   {"path": "AGENTS/WALTER/research/2026-11-30_walter-64/cards-031.json", "sha256": "2ecd94086680707fcd1da051cef580bb4efb46c7a6efef5d3c2a71888be4bed9"}
+   {
+    "path": "AGENTS/WALTER/research/2026-12-01_walter-f7/BOOT-RECEIPT.md",
+    "sha256": "bd3756229ff378fded6f4bb47606bb49eefae69b79f02563e25b9ab187507a94"
+   },
+   {
+    "path": "AGENTS/WALTER/research/2026-12-01_walter-f7/cards-001.json",
+    "sha256": "c1780ed3119821202eb19826256d821aba366b83a97466ac1a0de5a76b6d9488"
+   },
+   {
+    "path": "AGENTS/WALTER/research/2026-12-01_walter-f7/cards-002.json",
+    "sha256": "9ea10bfe70e40f7b6773d5f07bb2c8e38bc818fcf2ff354644d3936038ce48cf"
+   },
+   {
+    "path": "AGENTS/WALTER/research/2026-12-01_walter-f7/cards-003.json",
+    "sha256": "2c65c97d91cba90fdab3482ebac0a9623ea330112caf82f053ef52b965429eac"
+   },
+   {
+    "path": "AGENTS/WALTER/research/2026-12-01_walter-f7/cards-004-008.json",
+    "sha256": "54d2fa99570b933e26d405eb97b9e9dfc498944636f39470b8db9169fb33ff9b"
+   },
+   {
+    "path": "AGENTS/WALTER/research/2026-12-01_walter-f7/CALENDAR-RECONCILIATION.tsv",
+    "sha256": "9c67c5871864230f8089598b424538338db84d8882f9320e31b2d6e6b2aab683"
+   }
   ]
  },
  "procedure": {
-  "tier": "full",
-  "boot": "walter-64, 2026-11-30 09:39 ET on PROME prome-62 launch (Will's standing word, WILL_QUEUE 709), desktop",
-  "session": "boot brief; cards 20261130-018 to -031; Tier 2 closeout on Will's word 19:03 ET"
+  "tier": "light",
+  "boot": "walter-f7, 2026-11-30 21:44 ET on Will's launch, laptop",
+  "session": "boot; cards 20261201-001 to -008; light closeout, full deferred"
  }
 }
 END_CLOSEOUT_RECEIPT -->
