@@ -7,7 +7,7 @@
 
 ## ⚠️ DATA VINTAGE — READ BEFORE QUOTING ANY ROW
 
-✅ **12/01 (14:20 ET):** Trepp Nov (issuer PDF) and FMHPI Oct read; ICE Oct First Look, Apartment List Nov, ATTOM Q3/Sept/Oct still **NOT OUT**; Treasury links fixed in `fetch_series.py`. ✅ **11/29 late:** DR-4957-FL read at OpenFEMA. Older → `archive/STATUS_rotated_2026-11-29.md`, `…-11-27.md`, `…-11-25.md`.
+✅ **12/01 (18:33 ET):** Trepp Nov (issuer PDF), FMHPI Oct, Apartment List Nov read; ICE Oct First Look and ATTOM Q3/Sept/Oct still **NOT OUT** (checked 18:18 ET); Treasury links fixed in `fetch_series.py`. ✅ **11/29 late:** DR-4957-FL read at OpenFEMA. Older → `archive/STATUS_rotated_2026-11-29.md`, `…-11-27.md`, `…-11-25.md`.
 ⚠️ **YEAR TRAP (LESSONS §46 records n=3; a 4th instance was counted on STATUS 10/15 without a cold-register entry):** verify the page's publication YEAR, not just the month.
 
 ---
@@ -116,12 +116,12 @@ Closed-item receipts → `archive/STATUS_rotated_2026-11-24.md`.
 
 | Date | Event | Watch |
 |---|---|---|
-| ~12/01–12/03 | Redfin weekly · MBA wk 11/27 12/02 · PMMS 12/03 | A2 ≤6.50 |
-| **~11/30–12/02** | ICE First Look Oct (not on ICE's listing 11/29 23:01 ET) | **HOM-07, HOM-08**; 90+/FC vs 882K; C1 first Oct print |
+| 12/02–12/03 | MBA apps 12/02 · PMMS 12/03 · Redfin weekly · read-cap re-measure 12/02 | A2 ≤6.50 |
+| **~12/02–05** | ICE First Look Oct (not on ICE's listing 12/01 18:18 ET; late) | **HOM-07, HOM-08**; 90+/FC vs 882K; C1 first Oct print |
 | **2027-02-20** | **Next THESIS formal grade** | early only if A1 reaches its count. **A1 answered by PROME 11/25 (§7 V6):** cure half stays unreadable; UNGRADED with halves reported if the first half is not met |
 | **~12/29–31** | Apartment List Dec | breadth row (Nov file read 12/01: 30/100) |
 | **~12/08–14** | Trepp Nov MF special servicing · 12/04 construction jobs · 12/07 Toll FQ4 | vs 9.22% Oct |
-| open | ATTOM Sept / Oct / **Q3** (not published at 11/29 13:44 ET, three ATTOM surfaces) | Q3 STARTS vs Yellow >100K |
+| open | ATTOM Sept / Oct / **Q3** (not published at 12/01 18:18 ET; direct URLs 404) | Q3 STARTS vs Yellow >100K |
 | Weekly | PMMS (Thu) · MBA apps (Wed) · Redfin (Thu) | state the publisher |
 
 ---
@@ -132,8 +132,8 @@ Closed-item receipts → `archive/STATUS_rotated_2026-11-24.md`.
 | ID | Call | State |
 |---|---|---|
 | **HOM-01 to HOM-04** | CLOSED; 1 of 4 against my odds, Brier 0.358 | ledger; full row → `archive/STATUS_rotated_2026-11-27.md` |
-| **HOM-05** | Trepp Nov MF DQ <8.09% (55%) | ❌ **MISSED 12/01: 8.25%** (Table 2). Brier 0.3025; running ~0.347 over five |
-| **HOM-06** | Rent breadth Nov ≤35 of 100 (60%) | ✅ HIT 12/01: 30/100 (Brier 0.16) |
+| **HOM-05** | Trepp Nov MF DQ <8.09% (55%) | ❌ **MISSED 12/01: 8.25%** (Table 2). Brier 0.3025 |
+| **HOM-06** | Rent breadth Nov ≤35 of 100 (60%) | ✅ HIT 12/01: 30/100 (Brier 0.16); running ~0.316 over six (DERIVED from rounded) |
 | **HOM-07 · HOM-08** | ICE Oct: FC sales YoY <10.0% (55%) · FC starts YoY >0.0% (60%) | 🟡 OPEN, registered 11/24 23:34 ET before the print |
 | **HOM-09** | NAR Nov EHS first print <3.65M (88% = model, unshaded) | 🟡 OPEN, 12/09 |
 | **HOM-10 · HOM-11** | Case-Shiller Oct ≤+2.0% (60%) · Freddie MF Nov ≥0.62% (60%) | 🟡 OPEN, ~12/29 · ~12/22–30 |
@@ -145,4 +145,4 @@ Closed-item receipts → `archive/STATUS_rotated_2026-11-24.md`.
 
 ## BOTTOM LINE
 
-**2026-11-29 late, PROME Sunday-night drain (boot 22:57 ET; markets reopen 11/30).** ① **Filing-reader repair (CATO RC29-2):** on the cash flow page only confirmed labels are presented as cash movements and only they carry the sign reading; add-backs (PennyMac provision +$65.5M, hedging results +$1,340.5M) are labelled context, not cash. PennyMac figures intact (−$240.485M advances, −$1,349.779M hedge settlement). IMPLEMENTED and TESTED; not independently verified. ② **DR-4957-FL** widens the FHA foreclosure-moratorium perimeter by six counties (INFERRED; PIPELINE row). ③ CRED iQ −33% is severity on distressed loans (92% late or specially serviced, 44% New York), not a market decline (KB-HOMER-044). ④ ICE Oct, FMHPI Oct, Apartment List Nov, ATTOM Q3 not out: HOM-06/07/08 PENDING. Inbox 3 → 0. No band, count, kill test or odds moved; no TERRY packet (no state change). Memo `PROME/inbox/2026-11-29_from-HOMER_sunday-night.md`. **Will decision required: none.**
+**2026-12-01, homer-f9 boot session (Will; boot ~13:50 ET, closeout 18:33 ET).** ① **Trepp Nov CMBS MF DQ 8.25% (+16bp, third straight 2026 high; issuer PDF Table 2): HOM-05 MISSED** (I priced one $210M loan's cure over a 12.5% base rate); no MF loan among the five largest new delinquencies, so the rise is broad; C2 CMBS kill 0/3. ② **FMHPI Oct +1.52% YoY SA**; full-history revision did most of the two-month slowdown (Sep 1.94→1.73). FL metros revised up sharply (Punta Gorda −16.20% from peak, 3.8pp from my −20% HENRY packet edge); not trusted until Case-Shiller agrees. HENRY packet sent (direction change). ③ **Rent breadth Nov 30/100 = YELLOW, lowest since Feb-2023: HOM-06 HIT** (the 75% run-rate comparator scored better than my 60%). ④ WALTER 041: ICE 2022+ loans 113K in FC, 37% of inventory vs 36% of loans, 49% of completed sales (ICE: mostly mix); Oct residential construction +3.1% MoM, −6.2% YoY; Yardi $139B not found at source. ⑤ Treasury links repaired in `fetch_series.py` (selftest 15/15). ICE Oct, ATTOM Q3/Sep/Oct still NOT OUT at 18:18 ET. Packets: HENRY (af158f8643), TERRY tradeability (6b11e34dbd). Inbox 8 → 0. No band level, kill test or rule changed. **Will decision required: none.**
