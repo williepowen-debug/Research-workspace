@@ -1,3 +1,7 @@
+## 2026-12-01 late afternoon — F-a measurability rule written into THESIS; v5.13 unchanged
+
+Old: F-a 'not crossed' was asserted on mixed-minute context when the far leg (April BZJ27) printed no window bar. New: a silent leg makes F-a NOT MEASURABLE for that session; 'not crossed' only on a valid window read. On the BZG27−BZJ27 pin there has been no valid read since 11/30 (last valid +6.5515 on BZF27−BZH27, 11/25). PROME confirmed 12/01 that this needs no ruling; the M1−M2 re-specification remains an optional draft for Will. Minor refinement, no version change.
+
 ## 2026-12-01 afternoon — current assessment re-dated for the IRGC mine-claim move; stale resolver and position text corrected; v5.13 unchanged
 
 Old: current assessment dated November 30 (Brent February 91.73, risk 'little priced'); the Phase 2 paragraph called the 9/18 Saudi-restart resolver 'the only Saudi-relief grader'; POSITION VIEW pointed to TRADE for current holdings. New: current assessment dated December 1 (BZG27 94.78 window, +4.4% on an unconfirmed IRGC claim; near spread flat, so a risk premium, not prompt scarcity; unscored forward view 55/30/15); resolver text now says ABANDONED 10/29 (WQ-533 (a)), no Saudi-relief grader registered; POSITION VIEW points to FORGE/STATUS. Found by an independent audit pass of BRENT's key files 12/01; the 11/29 prior paragraph and the old POSITION VIEW paragraph rotated verbatim to archive/THESIS_assessments_2026-12-01.md. Minor refinement, no version change.
