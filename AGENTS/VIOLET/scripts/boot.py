@@ -42,7 +42,10 @@ BOOT_SEQUENCE = [
     # --strict added 2026-09-04 (DAEDALUS 🔴#5c): without it move.py returns 0
     # even when the investing.com PRIMARY fails and it falls back to the labelled
     # cross-check, so a primary outage read as a clean stage on the boot path.
-    ("MOVE rates-vol (investing.com PRIMARY; built 8/4)", "move.py", ["--boot", "--strict"], True),
+    # 2026-12-01: investing.com primary DISABLED (refused; PROME packet 11/30). --strict
+    # dropped: the outage is known and stated, so it would fail every boot. The yfinance
+    # read it prints is UNCORROBORATED and writes no ledger row.
+    ("MOVE rates-vol (investing.com DISABLED 12/01; yfinance UNCORROBORATED only)", "move.py", ["--boot"], True),
     ("JPY carry-vol canary (scope 7/11; built 7/16)", "jpy_vol.py", ["--boot"], True),
     ("OVX oil-vol→equity-vol transmission canary (built 7/17)", "ovx.py", ["--boot"], True),
     ("Cheap-tail window alert (operator decision surface; built 7/23)", "cheap_tail.py", ["--boot"], True),

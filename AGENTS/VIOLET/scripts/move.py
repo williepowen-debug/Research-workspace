@@ -84,6 +84,12 @@ LINES = [("F1 (KB-VIO-116)", 72.41, "above"),
 
 def fetch_primary(timeout: int = 30) -> list[tuple[str, float]]:
     """investing.com historical table via __NEXT_DATA__. Returns [(iso_date, close)] newest-first."""
+    # ⛔ DISABLED 2026-12-01 (PROME packet 2026-11-30, binding): investing.com refused
+    # the honest client name on 11/20 and 11/23, and this function sent a browser
+    # name (UA above). Root CLAUDE.md § Blocked sites: never change an identity
+    # string to pass a block. No replacement until Will's 12/07 list (D:L1237).
+    raise RuntimeError("investing.com DISABLED (refused automated access 11/20, 11/23; "
+                       "awaiting Will's 12/07 source list)")
     html = urllib.request.urlopen(
         urllib.request.Request(URL, headers=UA), timeout=timeout).read().decode("utf-8", "replace")
     m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', html, re.S)

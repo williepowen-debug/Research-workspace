@@ -204,6 +204,15 @@ def is_oi_artifact(call_oi, call_vol) -> bool:
     return oi < vol
 
 
+def _n(x) -> str:
+    """Format a count; an artifact row's OI leg is written blank since 2026-11-25
+    (read back as NaN), which int() cannot take (crash found 2026-12-01)."""
+    try:
+        return f"{int(x):,}"
+    except (TypeError, ValueError):
+        return "blank"
+
+
 def detect_dod_changes() -> tuple[list[dict], list[str]]:
     """Compare today's OI to the prior date's, per expiry. Flag >20% moves.
 
@@ -248,8 +257,8 @@ def detect_dod_changes() -> tuple[list[dict], list[str]]:
             which = "today" if t_art and not p_art else ("prior" if p_art and not t_art else "both")
             skipped.append(
                 f"{exp}: OI comparison SKIPPED — {which} row carries the after-hours "
-                f"OI artifact (prior oi={int(p.call_oi):,}/vol={int(p.call_vol):,}, "
-                f"today oi={int(t.call_oi):,}/vol={int(t.call_vol):,})"
+                f"OI artifact (prior oi={_n(p.call_oi)}/vol={_n(p.call_vol)}, "
+                f"today oi={_n(t.call_oi)}/vol={_n(t.call_vol)})"
             )
             continue
         if p.call_oi and abs(t.call_oi - p.call_oi) / p.call_oi > 0.20 and t.call_oi > NOTABLE_OI:

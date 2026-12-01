@@ -38,6 +38,7 @@ VENV_PY = WORKSPACE / ".venv" / "bin" / "python3"
 # Publisher of record for the spot complex. yfinance is the FALLBACK only
 # (KB-VIO-283) — see cboe_quote().
 CBOE_QUOTE_URL = "https://cdn.cboe.com/api/global/delayed_quotes/quotes/{sym}.json"
+CBOE_DELAYED_QUOTES_DISABLED = True  # refused since 2026-11-20; see cboe_quote()
 
 TICKERS = {
     "vix": "^VIX",
@@ -147,6 +148,14 @@ def cboe_quote(sym: str, timeout: float = 12.0) -> dict | None:
     also retires the standing "thresholds.py writes the leading-edge row from
     yfinance" item — the window in which an FT-10 bar is graded.
     """
+    # ⛔ DISABLED 2026-12-01 (PROME packet 2026-11-29, DOCKET L1324): this endpoint
+    # has served a block page to this machine since 2026-11-20 11:34 ET. Root
+    # CLAUDE.md § Data Hygiene, Blocked sites: unusable by automation; never retried
+    # under another client name. Returning None sends every caller to its labelled
+    # yfinance fallback; graded closes come from Cboe History (backfill.py), which
+    # answers an honest request. Re-enable only on Will's 12/07 source list (D:L1237).
+    if CBOE_DELAYED_QUOTES_DISABLED:
+        return None
     import urllib.request
 
     url = CBOE_QUOTE_URL.format(sym="_" + sym.lstrip("^"))

@@ -62,6 +62,11 @@ COLS = ["date", "cor1m", "cor3m", "cor30d", "vix", "constituent_vol_est",
 
 
 def cboe_quote(sym: str) -> dict | None:
+    # ⛔ DISABLED 2026-12-01 (PROME packet 2026-11-29, DOCKET L1324): refused this
+    # machine since 2026-11-20 (root CLAUDE.md § Blocked sites). Callers fall back to
+    # yfinance; COR1M closes are graded from Cboe History (KB-VIO-321). Re-enable only
+    # on Will's 12/07 source list (D:L1237).
+    return None
     url = f"https://cdn.cboe.com/api/global/delayed_quotes/quotes/{sym}.json"
     req = urllib.request.Request(url, headers={"User-Agent": "research-bot/1.0"})
     try:

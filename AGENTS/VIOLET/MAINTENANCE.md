@@ -9,6 +9,20 @@ Reverse-chronological log of **structural** changes to VIOLET's docs, folders, s
 Log material structural changes only — not routine content edits. Template adopted from OTTO (2026-06-10), incl. the cap: **archive to `archive/` if this grows past ~300 lines** (SAM cautionary tale: 636).
 
 
+## December 1, 2026 — refused sources disabled (PROME binding packets 11/29, 11/30); vix_options NaN crash
+
+**Trigger:** PROME packets `inbox/processed/2026-11-29_from-PROME_stop-cboe-delayed-quote-requests.md` and `2026-11-30_from-PROME_browser-name-on-a-refused-source.md` (root CLAUDE.md § Blocked sites). Found at boot, before `boot.py` ran.
+**What changed:**
+- **`thresholds.py`:** `CBOE_DELAYED_QUOTES_DISABLED = True`; `cboe_quote()` returns None without a request, so every column takes its labelled yfinance fallback. Graded closes still come from Cboe History via `backfill.py`.
+- **`implied_corr.py`:** `cboe_quote()` returns None without a request (yfinance COR1M/COR30D fallback; History grades).
+- **`move.py`:** `fetch_primary()` raises before any request to investing.com (which refused the honest name 11/20 and 11/23; the function sent a browser name). The labelled yfinance fallback prints and writes no ledger row.
+- **`boot.py`:** MOVE stage relabelled; `--strict` dropped (the outage is known and printed, so it would fail every boot).
+- **`vix_options.py`:** `_n()` formats a blank OI cell as "blank" in the skip message; before, `int(NaN)` crashed the script on the first day-over-day compare after a blank-OI row (a consequence of the 11/25 change).
+- **`workbook/MOVE.tsv`:** source cell on rows 11/20 to 11/27 states they were fetched with a browser name after the refusal.
+**Files touched:** `scripts/thresholds.py`, `scripts/implied_corr.py`, `scripts/move.py`, `scripts/boot.py`, `scripts/vix_options.py`, `scripts/tests/test_stale_column_witness.py` (disabled-flag check added; parser still tested offline), `workbook/MOVE.tsv`.
+**Boot-impact:** no request reaches either refused host (checked with a socket guard). MOVE reads UNCORROBORATED until Will's 12/07 source list (D:L1237). Re-enabling either source needs that list, never a client-name change.
+**Lessons:** my 11/23 WQ-735 pass switched eight scripts to the honest name and left `move.py` on a browser name; a "not switched" note in STATUS carried the breach for eight days.
+
 ## November 25, 2026 — housekeeping (Will 20:13 ET): OI-zero fix, MEMORY rotation, KB review, two files retired
 
 **Trigger:** Will's "Can we do housekeeping now". The four items came from tonight's checks: the read cap had MEMORY.md at 79% of budget, `validate_workbook.py` showed 9 ACTIVE rows past Stale_By, and the 20:02 ET VIX_OPTIONS overwrite left an open defect.

@@ -157,6 +157,15 @@ def main() -> int:
     import urllib.request as u
     real_open = u.urlopen
 
+    # Endpoint DISABLED 2026-12-01 (refused source, PROME packet 11/29): with the
+    # live flag the function must return None and never open a connection.
+    def _no_net(*a, **k):
+        raise AssertionError("cboe_quote opened a connection while disabled")
+    u.urlopen = _no_net
+    r.check("disabled flag -> None, no request", th.cboe_quote("^SKEW"), None)
+    real_flag = th.CBOE_DELAYED_QUOTES_DISABLED
+    th.CBOE_DELAYED_QUOTES_DISABLED = False  # parser kept; exercised offline below
+
     class _Resp:
         def __init__(self, b): self.b = b
         def read(self): return self.b
@@ -184,6 +193,7 @@ def main() -> int:
     r.check("good payload parses ET date", got and got["et_date"], date(2026, 9, 11))
     r.check("good payload carries prev_close", got and got["prev_close"], SKEW_9_10)
     u.urlopen = real_open
+    th.CBOE_DELAYED_QUOTES_DISABLED = real_flag
 
     th.TICKERS, th.cboe_quote, th.last_bar_et_date, th.datetime = (
         real_tickers, real_cboe, real_bar, real_dt)
