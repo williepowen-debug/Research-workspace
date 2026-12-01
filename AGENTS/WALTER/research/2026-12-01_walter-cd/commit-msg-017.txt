@@ -1,0 +1,6 @@
+WALTER: card 20261201-017, California flash flood warnings Dec 1, flood alerts marked (walter-77)
+
+ROUTINE AEOLUS, info SHADE, RED. LA County to noon PST (Palisades and Franklin burn
+scars), Ventura to 08:00 PST; not an emergency. flood_alerts marked 16 at 14:35Z.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

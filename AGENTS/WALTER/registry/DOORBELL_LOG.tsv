@@ -879,3 +879,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-01	VULCAN	SIG-W-20261201-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE small item at closeout; VULCAN status changed tonight (PROME in-flight, not visible to me); nothing relayed
 2026-12-01	LIQUID	SIG-W-20261201-016	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 12/1 LIQUID 1-SPAWN-FREEZE-TEST open (PROME prome-9a wake); not in my ListAgents 14:33Z (PROME subagents are not listed to me); never doorbell IN-FLIGHT
 2026-12-01	REGINALD	SIG-W-20261201-016	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 14:33Z; PROME wakes REGINALD after the HY cell (task 12/1); PROME told by SendMessage
+2026-12-01	AEOLUS	SIG-W-20261201-017	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 14:33Z; ROUTINE flood card; not on PROME wake list today
