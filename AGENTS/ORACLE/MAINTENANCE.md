@@ -393,3 +393,9 @@ Polymarket slugs **rot**: markets resolve at their end-date and drop off. Every 
 - **Files:** `tools/routine_check.py`, `tools/test_band_scan.py` (new, offline, temp dir only).
 - **Owed before 2027-01-01:** add the 2027 NYSE holidays to `NYSE_CLOSED` (until then 2027 reads print CANNOT-EVALUATE).
 - **Boot-impact:** BAND-SCAN lines are longer (perimeter text); a CANNOT-EVALUATE line can now appear.
+
+### 2026-12-01 — band-scan repair + spread ended-leg guard (live session, commit 327035ec7f)
+- **Trigger:** PROME independent read 11/30 (`PROME/reports/2026-11-30_overnight/reads/ORACLE_routine_check.md` rows 4, 6-9) and DAEDALUS's re-read residue (11/29); the November $110 leg resolving NO on 12/01.
+- **What:** `tools/routine_check.py` band scan: (1) a qualified log row with no previous qualified row on the same pin inside 48h prints UNKNOWN, grouped per span with a count and the largest move across it; (2) VX `Updated` cells read as UTC stamps and converted to their ET date; (3) pairs form inside one leg: `end` change or falling cumulative volume starts a new leg, printed UNKNOWN, never differenced; event-pin pairs tagged "confirm same leg" (a same-end switch to a higher-volume leg is not detectable from the log); (4) CANNOT-EVALUATE and UNKNOWN counted apart from touches; perimeter text names Watch (>5) as unscanned. `tools/test_band_scan.py` 13 fixtures. `tools/disruption_supply_spread.py`: refuses a supply leg absent from the latest pull whose end date has passed (the old guard caught only a YES resolution).
+- **Files:** `tools/routine_check.py`, `tools/test_band_scan.py`, `tools/disruption_supply_spread.py`.
+- **Boot-impact:** step 2b output now has UNKNOWN lines; a "0 touches" with UNKNOWN spans is NOT clean. The cron routine's spread step now exits non-zero (rc 1, "supply leg ENDED") until a successor leg is pinned or the step is dropped; ROUTINE_RUNS notes will show it.
