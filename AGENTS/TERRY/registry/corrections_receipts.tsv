@@ -29,3 +29,5 @@ receipt_date	correction_id	action	note
 2026-11-26T21:33Z	COR-20261125-35	NO-OP	scope=CRWV card never carried the 031 coverage or bond-agreement lines and its loan-pricing kill stands as written, no term changed; 
 2026-11-26T21:33Z	COR-20261125-36	NO-OP	scope=no TERRY surface cited the 031 bond agreement, CRWV card bond context unchanged; 
 2026-11-30T03:42Z	COR-20261130-01	NO-OP	scope=TERRY never carried 26.80 as a last close. SIG-W-20261130-007 read with its correction banner 11/29 22:4x EST. VIX basis used tonight is 23.81 [11/27 half day vendor provisional] and 28.29 [11/25 FRED]. The VIX above 20 conclusion holds.; 
+2026-12-01T04:31Z	COR-20261130-05	NO-OP	scope=GATE-LIQ-069 is LIQUID's gate. No TERRY trigger, leg or kill keys on its leg 1. The CRWV card's precondition line (3 legs fired, L4 11/20) does not count leg 1, which is unmet before and after the correction.; 
+2026-12-01T04:31Z	COR-20261201-01	NO-OP	scope=No TERRY card cites the essay's CDS levels or the 'undated' label. CRWV card leg (b) keys on LIQUID's own 5Y read (1,235 clean, 09:59 ET 11/30), not the essay's 1,145. The campus-table tradeability ask is logged separately in board_log.; 
