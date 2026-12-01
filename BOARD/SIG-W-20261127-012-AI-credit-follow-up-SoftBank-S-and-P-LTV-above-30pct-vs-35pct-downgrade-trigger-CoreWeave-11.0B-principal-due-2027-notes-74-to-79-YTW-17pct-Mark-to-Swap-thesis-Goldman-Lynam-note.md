@@ -20,6 +20,7 @@ word_count: 615
 dispatch_note: "PRIORITY: SoftBank's numbered rating trigger and CoreWeave's 2027 maturity wall, read at filings. ACTION BROCK (financing), VULCAN (AI capex substance), SAM (SoftBank). TERRY BOARD-only. RED, PROME by BOARD diff."
 event_window: "open"
 ---
+> ⚠️ **PARTIALLY CORRECTED by SIG-W-20261201-009:** row 4's label is wrong: the 'Mark to Swap' CDS levels ARE dated (five-year closes of Nov 17 to Nov 19, from Bloomberg, per the essay's method note), and its table gives Meta 112 and NVIDIA 129 (120 and 128 are from the essay's body). The thesis summary and every other figure on this card stand.
 # AI credit follow-up: S&P says SoftBank's loan-to-value is above 30% against a 35% downgrade trigger (BB+ at S&P and Fitch); SoftBank's July to September finance costs ¥461.9B, 2.6x; CoreWeave owes $11.0B of principal in 2027 on $47.5B gross debt, its notes at 73.9 to 79.2 (YTW about 17%) on 11/25; the 'Mark to Swap' piece Burry recommended argues debt capacity, not demand, binds the AI build; Goldman's line is Lynam's 'Two-Speed Junk Market' note
 
 # AI-credit follow-up (deep dive)

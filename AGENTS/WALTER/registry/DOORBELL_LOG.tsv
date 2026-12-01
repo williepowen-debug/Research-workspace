@@ -852,3 +852,8 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-01	HOMER	SIG-W-20261201-008	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 03:00Z (peers: prome-ee idle, daedalus-bd busy); evening lane card; PROME told by SendMessage after commit
 2026-12-01	HENRY	SIG-W-20261201-008	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 03:00Z (peers: prome-ee idle, daedalus-bd busy); evening lane card; PROME told by SendMessage after commit
 2026-12-01	CARL	SIG-W-20261201-008	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 03:00Z (peers: prome-ee idle, daedalus-bd busy); evening lane card; PROME told by SendMessage after commit
+2026-12-01	BROCK	SIG-W-20261201-009	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 03:00Z; correction and supplement of 20261127-012 from the file Will dropped 22:07 ET; PROME told by SendMessage
+2026-12-01	VULCAN	SIG-W-20261201-009	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 03:00Z; correction and supplement of 20261127-012 from the file Will dropped 22:07 ET; PROME told by SendMessage
+2026-12-01	LIQUID	SIG-W-20261201-009	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 03:00Z; correction and supplement of 20261127-012 from the file Will dropped 22:07 ET; PROME told by SendMessage
+2026-12-01	CREED	SIG-W-20261201-009	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 03:00Z; correction and supplement of 20261127-012 from the file Will dropped 22:07 ET; PROME told by SendMessage
+2026-12-01	TERRY	SIG-W-20261201-009	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents 03:00Z; correction and supplement of 20261127-012 from the file Will dropped 22:07 ET; PROME told by SendMessage

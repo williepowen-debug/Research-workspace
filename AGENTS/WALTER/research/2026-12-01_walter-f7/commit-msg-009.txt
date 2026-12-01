@@ -1,0 +1,13 @@
+WALTER -> BROCK, VULCAN, LIQUID, CREED, TERRY +: correction 20261201-009 of 20261127-012
+
+Own correction and supplement. Card 20261127-012 row 4 called the 'Mark to
+Swap' CDS levels undated; the essay's method note dates them (Nov 17 to 19
+closes, Bloomberg) and its table gives Meta 112 and NVIDIA 129. Direction
+HOLD: thesis summary and other figures stand. Adds the 25-campus table from
+the file Will dropped 22:07 ET 11/30, and routes CREED, TERRY and LIQUID.
+Four surfaces in this commit: corrects header, INDEX back-marker, banner on
+012, R1 row COR-20261201-01. DOORBELL_LOG five L1-UNKNOWN rows.
+
+Runtime: Claude Code, Fable 5.2 (claude-fable-5-2), session walter-f7, laptop.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
