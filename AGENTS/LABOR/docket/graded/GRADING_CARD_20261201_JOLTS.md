@@ -126,4 +126,21 @@ Arithmetic re-run in python at freeze: NET Sep `+83`, Aug `+96`, Jul `+18`; layo
 
 ## 8. GRADE (write 2026-12-01 off this frozen card — never re-read a band)
 
-*Blank until print.*
+**Graded 2026-12-01 10:08 ET** by LABOR (session labor-2026-12-01-285aad5a, PROME wake prome-9a, D:L944). **Source:** BLS *"Job Openings and Labor Turnover — October 2026"*, USDL-26-1744, 10:00 ET 12/1, read through `scripts/fetch_primary.py` as `research-bot/1.0`, HTTP 200: release text `jolts.nr0.htm` (sha256 `78a0bd313b0ff70e`), Tables 1 to 5 `jolts.t01.htm`…`t05.htm` (sha256 `07ac3fa11c1e9122`, `919fe425966bc6be`, `7ca9f12a62253a6e`, `98672a3a196efea0`, `7db24816cd72f2ec`). **Cross-check:** BLS API series `JTS000000000000000LDL` (SA level) read 10:06 ET: M09 1657 (no footnote), M10 1567 (footnote P). FRED had not taken the release at 10:05 ET (JTSLDL newest obs 2026-09-01 = 1,641). Falsifier ② not triggered: the revisions paragraph names only the routine monthly revision.
+
+**Printed levels, total nonfarm, SA, thousands (Tables 1 to 5; Sep is the revised column, Oct preliminary):**
+
+| Series | Jul 2026 | Aug 2026 | Sep 2026 (rev) | Oct 2026 (P) | Sep first print (11/3) |
+|---|---|---|---|---|---|
+| Openings | 7,335 | 7,190 | 7,525 | **7,739** (4.6%) | 7,523 |
+| Hires | 5,146 | 5,271 | 5,469 | **5,365** (3.4%) | 5,402 |
+| Total separations | 5,128 | 5,175 | 5,400 | **5,202** | 5,319 |
+| Quits | 3,089 | 3,044 | 3,434 (2.2%) | **3,300** (2.1%) | 3,365 |
+| Layoffs & discharges | 1,702 | 1,768 | **1,657** (1.0%) | **1,567** (1.0%) | 1,641 |
+
+**8.1 NET (§3a/§3b):** Sep rev `5,469 − 5,400 = +69K` (was +83K) · Oct P `5,365 − 5,202 = +163K` · Oct hires rate **3.4** ⇒ **§3a band N-2; §3b row 1 (Sep > 0, Oct > 0, rate ≥ 3.3): LEG C pair MET on the rolled pair (record), no v4 letter met, score NO CHANGE.** No "not met" cell ⇒ no PROME packet owed by the implication line; STATUS only. ⚠️ Attribution rule 1: the September revision cut NET by 14K and did not change a sign. The v2 fire's LEG C basis (Aug rev ∧ Sep P at the 11/6 draw) survived the revision: Sep stays positive on the revised figure.
+**8.2 Layoffs rate (§3c):** Oct P **1.0** ⇒ ≤ 1.1, **no action, record**. `1.2 − 1.0 = 0.2pp` below the trigger.
+**8.3 Hires (§3d):** Sep rev 5,469 · Oct P 5,365 ⇒ neither both < 5,000 nor both > 5,500 ⇒ **"any other combination": no action, record.** T-10 `5,365 − 5,000 = 365K` above; thawed line `5,500 − 5,469 = 31K` and `5,500 − 5,365 = 135K` short.
+**8.4 LAB-21 (§3e):** September L&D level as carried by this release **1,657K** ≥ 1,646 ⇒ ✅ **LAB-21 TRUE.** Revision `1,657 − 1,641 = +16K` (release text: "revised up by 16,000"). As-made 68% ⇒ Brier `(1 − 0.68)² = 0.1024`. **Basis:** BLS Table 5, total nonfarm layoffs and discharges, seasonally adjusted, level in thousands, September column of the 12/1 release (second published estimate), against the first-published 1,641K of the 11/3 release (USDL-26-1630); API series `JTS000000000000000LDL` agrees.
+**8.5 Openings (§3f, record only, no band, no route):** 7,739K / 4.6%, +214K; 3-month `7,739 / 7,335 − 1 = +5.5%`; over the year +569K (release text). Concentration: finance and insurance +162K, `162 / 214 = 75.7%` of the month's rise (release text). Attribution rule 3: no demand narrative drawn.
+**8.6 Implication line:** every §3b cell scored nothing, as frozen; the row-1 cell is "met" ⇒ STATUS only. Moves no letter, no score.
