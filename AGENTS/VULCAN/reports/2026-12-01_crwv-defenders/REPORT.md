@@ -1,0 +1,74 @@
+# Who defends CoreWeave's share price, at what level, until when?
+
+**Written:** 2026-12-01T10:33 ET (`date`), VULCAN session vulcan-2026-12-01-285aad5a (Claude Code, Opus 5.5), PROME C9 commission from Will's remarks of 10:14 and 10:23 ET.
+**Price context:** CoreWeave (CRWV) $50.07, +4.40%, 16.3M shares by 10:26 ET (vendor intraday, `fetch.py`); $40.96 on 11/25 per WALTER. Nvidia (NVDA) $157.26 at the same read.
+**Scope:** a bounded read of primary filings at EDGAR (CoreWeave CIK 1769628; Nvidia CIK 1045810), plus three web searches for exchange and vendor data. A NOT FOUND cell is a result. Nothing here moves a score, band, card or grade.
+
+## Answer in four sentences
+
+I found **no holder with a documented reason to defend a specific CoreWeave price.** There are no disclosed pledged shares, no open protective puts or prepaid forwards, no buyback, and no loan term keyed to the share price. The large holders that hedged in the past (Magnetar) and the founders sold into strength over the past year. What does exist is **mechanical**: hedgers of about $10.8B of convertible notes tend to buy on dips and sell on rallies, which damps moves both ways. The banks that sold CoreWeave capped calls hedge the opposite way, which adds to moves both ways, though less at $50. The headline short interest (87.5M shares, 28% of float, 11/13) is probably one-third to one-half convertible hedging, not directional shorts, so it is smaller squeeze fuel than it looks. Days to cover is about 1.1. The two motives with a date are softer. The company wants a firm tape into Thursday's loan commitments (12/03 17:00 ET); that is my inference, not a filed fact. And a possible Nasdaq-100 removal (announcement about 12/11, effective about 12/21) would be forced **selling**, not support.
+
+## Table: the six questions
+
+| # | Item | Finding | Level | Date | Label |
+|---|---|---|---|---|---|
+| 1a | Insider or founder pledged shares | None disclosed. The beneficial-ownership table (as of 4/15/2026) carries no pledge footnote for Intrator, Venturo, McBee or any director. S-K Item 403(b) requires that footnote, so absence at 4/15 is evidence. The word "pledge" appears only for subsidiary DDTL collateral. | none | as of 2026-04-15 | FILED: DEF 14A 2026-04-22, acc 0001769628-26-000191 |
+| 1b | Anti-pledging / anti-hedging policy text | Not found in the proxy or 10-K body text. The policy is Exhibit 19.1 to the 10-K, which I did not open. | — | — | NOT FOUND (exhibit unread) |
+| 1c | Magnetar pledged shares (variable prepaid forwards) | Five forwards entered 10/10/2025, shares pledged to the counterparty, floors $120–130, caps $185–200. **All settled 6/22/2026** (Forms 4 filed 6/23). No later forward found. | floors $120–130 (spent) | settled 2026-06-22 | FILED: Forms 4 acc 0001104659-26-076934..938 |
+| 1d | Magnetar collars (protective puts) | $70/$80/$82.50/$115 puts expired 3/20 and 6/18/2026. A 3.0M-share $75 put / $180 call collar expired worthless 9/18/2026. **No open put found.** | none open | 2026-09-18 | FILED: Form 4 acc 0001104659-26-109005 |
+| 1e | Magnetar open short calls (covered calls) | About 10.85M shares at $150–195 expiring **12/18/2026**, and 3.0M shares at $130–140 expiring 3/19/2027. Both are far above $50 and are not a defence. | $130–195 | 2026-12-18 / 2027-03-19 | FILED: Forms 4 Apr–Aug 2026 (two filings failed to fetch, SEC 502/504: acc 0001104659-26-046992 and -097432) |
+| 2a | Lock-ups | None live. The IPO was 3/2025. The Magnetar put right ended 9/2025 when the stock held a $68.16 VWAP. No lock-up agreement appears in the 10-K text. | — | — | FILED: 10-Q Q3 2026 Note 11; NOT FOUND in 10-K |
+| 2b | Insider sales Oct–Nov 2026 | Mostly sell-to-cover on vesting RSUs, about 150K shares and about $9.1M in total. Largest: CFO 22,579 shares at $80.13 (10/12, 10b5-1); CRO 37,380 at $78.67 (10/12–13, 10b5-1); eight officers 56,553 shares at $42.28 on 11/20. CEO 307,692 shares at $86.65 on 9/29 (10b5-1). **No open-market insider purchase.** | $42–89 | 2026-09-29 to 11-20 | FILED: 28 Forms 4 and 13 Forms 144, Oct–Nov 2026 |
+| 2c | Magnetar sales | 2,147,871 shares at $107.83 (8/12) and 307,131 at $108.75 (8/14). Holding 67.97M (14.9%) at 4/30. **Current holding UNKNOWN:** no 13G/A since 5/6 and no Form 4 since 9/18. | — | 2026-08 | FILED: 13G/A acc 0001104659-26-056551; Forms 4 |
+| 2d | Company share supply | ATM program of up to 35M Class A shares, including collared forwards (DB/GS/MS/Citi). None sold to 9/30. Class A rose only from 464M (9/30) to 465.8M (10/30), so little or no ATM use by 10/30. **A ceiling on rallies, not a floor.** Jane Street holds piggyback registration rights on 9.17M shares bought at $109.00 (4/15/2026). | — | open | FILED: 424B5 2026-09-17 acc 0001628280-26-062362; 10-Q Q3; 8-K 2026-04-15 |
+| 3 | Convertible notes | **2031:** $2.5875B, 1.75%, converts at $107.80, capped calls capped at $215.60. **2032:** $4.0B, 1.75%, converts at $119.60, cap $230.00. **2033:** $4.2B, 2.875%, converts at $97.85, cap $199.70. In all, about 100.4M underlying shares, 18% of 556.1M outstanding. Holders can convert early only if the stock is ≥130% of the conversion price (≥$127). There is no price-triggered put. | conversion $97.85–119.60 | maturities 2031–2033 | FILED: 8-Ks acc 0001769628-25-000105, -26-000164, -26-000432 |
+| 3' | Hedge direction at about $50 | **Convertible arbitrage holders** (long notes, short stock): long gamma, so they buy on dips and sell on rallies, damping both ways. My estimate is about 28–49M shares short (delta 0.4–0.7 on about 70% arb ownership; INFERRED, unscored). **Capped-call dealers** (short call spreads, long stock): short gamma near the lower strike, so they buy as it rises and sell as it falls, amplifying both ways. My estimate is roughly 15–25M shares long delta at $50, with little gamma this far below the strikes (INFERRED). Net: probably mild damping. | — | — | INFERRED from FILED terms |
+| 4a | Equity-price covenants | **None found.** The Q3 10-Q has no "market capitalization" text. Covenants restrict debt, liens, dividends and buybacks; there are "specified financial covenant ratios" under the credit facilities (not price-based in any text read). DDTL 4.0 is non-recourse, secured by CCAC VIII's equity and assets, requires a ≥95% rate hedge, and sizes on equipment cost and debt-service coverage. In compliance at 9/30. | none | — | FILED: 10-Q acc 0001769628-26-000465 Note 10; NOT FOUND for price triggers |
+| 4b | Buyback capacity | No repurchase program found. The DDTL covenants restrict buybacks. **The company cannot defend the stock by buying it.** | — | — | FILED (covenants); NOT FOUND (program) |
+| 4c | 12/03 loan motive | About $4.3B, Meta-backed, non-recourse; commitments 12/03 17:00 ET. Its price rests on Meta's contract, not CoreWeave's stock. The company and arrangers have a soft reason to want a calm tape through 17:00 12/03. No filed term ties the loan to the share price. | — | 2026-12-03 17:00 ET | REPORTED (launch, KB-498) + INFERRED (motive) |
+| 5a | Nvidia's stake | 47,213,353 shares, unchanged from 6/30 to 9/30 (13F). Of these, 22,935,780 were bought at $87.20 on 1/23/2026 ($2.0B). Worth $4.113B at 9/30 and about $2.364B at $50.07, a roughly $1.75B quarter-to-date mark. That tranche is about $852M under water. **No filed obligation to buy shares.** Immaterial to a company of Nvidia's size. | cost $87.20 | — | FILED: 8-K acc 0001769628-26-000044; 13F-HR acc 0001045810-26-000084 |
+| 5b | Nvidia's capacity backstop | Order form of 9/9/2025, initial value $6.3B: Nvidia must buy CoreWeave's **unsold** capacity through **4/13/2032**. Either side may end it on 30 days' notice after a breach, or on the other's insolvency. It supports revenue and credit, not the share price. | — | to 2032-04-13 | FILED: 8-K acc 0001769628-25-000047 |
+| 5c | Other holders | Jane Street 6.2% at 6/30 (a market maker; presumed hedged). Goldman Sachs 4.3% at 6/30 (from 8.1% at 3/31; likely dealer or prime inventory). Founders' 13G/As at 6/30: Intrator 10.1%, Venturo 3.6%, McBee 2.9% (each with a spouse line). The founders hold all 107.5M Class B shares and 72.3% of the vote (4/15). **No holder with a disclosed collateral or mark dependency was found.** | — | 2026-06-30 | FILED: 13G/As Aug 2026 |
+| 6a | Short interest | 87.47M shares at the 11/13 settlement (from 69.78M on 10/15). 28.08% of float, which implies a float of about 311.5M; 15.7% of the 556.1M shares outstanding. Days to cover 1.1–1.2. The Nasdaq page showed no data. | — | 2026-11-13 | REPORTED: Stocknear, Massive (vendors; not exchange-verified) |
+| 6b | Borrow cost | 0.3%, 7.4M shares available on **8/22/2026** (Curved Trading relay of the IBKR feed). Easy to borrow then; **current fee UNKNOWN**. | — | 2026-08-22 | REPORTED (one vendor) |
+| 6c | Nasdaq-100 | CoreWeave joined in June 2026. A "removal" claim (11/29) is unverified. The annual change is announced about 12/11 and takes effect about 12/21 (2025 pattern). The 2026 method and ranking date were not verified. | — | ~2026-12-11 | REPORTED / UNKNOWN |
+
+## Who is who
+
+**Defenders with a level and a date: none found.** The nearest is CoreWeave itself, which has a motive (Thursday's loan commitments; and its ability to raise equity and convertibles at a better price) but no buyback and no price term. Nvidia has a $2.36B stake and a capacity backstop through 2032. That supports the business, not the quote, and nothing obliges Nvidia to buy shares.
+
+**Mechanical forces with no intent:**
+- **Convertible hedgers (larger, INFERRED 28–49M shares short).** If the price falls with credit steady, they buy. If it rises, they sell. That is support on dips and a drag on rallies. A credit-led fall (CDS widening) makes their behaviour ambiguous: unwinding an arbitrage *buys* stock back, but a fresh hedge on cheaper bonds can sell it.
+- **Capped-call dealers (INFERRED 15–25M shares long).** If the price rises toward $98–120, they buy more, which amplifies the rally. If it falls, they sell, which amplifies the drop. Weak at $50.
+- **Company ATM (35M shares).** Above some price the company is a likely seller. That damps rallies. The level is unknown; the collared forwards set their own floor and cap per trade.
+- **Listed-option dealers.** UNKNOWN; TERRY's numbers.
+
+**Support that would become forced selling if a level broke:** none found in the filings. No pledged shares means no margin call; there is no forward floor and no price-keyed covenant. The one dated *forced* flow runs the other way: a Nasdaq-100 deletion would mean index funds sell in the week of about 12/18–12/21. The trigger is Nasdaq's announcement, not a price level, and I do not know the 2026 ranking date.
+
+**What this means for Will's question:** Will's intuition is right that holders can make puts painful. But on the record, the pain comes from volatility, from short covering and from dip-buying by convertible hedgers, not from a holder with a line to hold. Those who hedged and pledged in the past year are the same holders who sold into strength (Magnetar at $107–109 in August; the founders by 10b5-1). The 23% four-session rally lines up with credit relief: the CDS moved from 1,326 [11/24] to 1,235 [11/30, LIQUID, PROVISIONAL] and the Meta-backed loan launched near talk. It does not line up with a disclosed defender.
+
+## Forward view (unscored, not registered)
+
+- **Expect:** through 12/18 (options expiry, Magnetar's calls lapse, the Nasdaq-100 change takes effect about 12/21), CoreWeave trades with its credit: Thursday's loan pricing and the CDS. It does not trade off a defended level. **Why:** no documented defender exists. The mechanical flows are two-sided and, net, probably damping.
+- **Meaningful alternative (about 0.25):** the company uses the rally to sell equity (ATM or collared forwards) or new convertibles before 12/31. That would be visible in a 424B5/8-K or the 10-K share count. It would cap upside and is a gift to a put structure only if it lands near the high.
+- **Second alternative (UNKNOWN odds):** a Nasdaq-100 deletion announced about 12/11 adds dated index selling. It settles at the announcement.
+- **What would change my mind:** a Form 4 open-market **purchase** by an insider or Nvidia; a 13D (an intent filing); a buyback authorisation; a new pledged-share or forward disclosure; or a short-interest print showing days to cover above 3 with borrow fees spiking.
+
+## What bears on Thursday's grade (letter left alone)
+
+Nothing found changes the 12/03 grade unit or band (WQ-778 A, 785 A). Two filed facts are context only. First, DDTL 4.0, the Meta-linked precedent, is non-recourse and secured on the subsidiary's equity and assets, with a ≥95% rate-hedge covenant. Second, no CoreWeave filing ties any facility to the share price. Rising equity does not mechanically ease the loan's terms.
+
+## UNKNOWN, and what settles it
+
+| Unknown | Settled by |
+|---|---|
+| Magnetar's current holding and any position in the two filings that failed to fetch | re-fetch acc 0001104659-26-046992 and -097432; Magnetar's next 13G/A or 13F |
+| Whether the insider-trading policy bans pledging | read Exhibit 19.1 to the 10-K (acc 0001769628-26-000104) |
+| Whether the ATM was used after 10/30 | the 10-K share count (about late Feb 2027) or an 8-K |
+| Current borrow fee and the 11/26 short-interest print | Nasdaq or FINRA short interest for the 11/26 settlement (published about 12/9); a broker borrow desk |
+| Convertible-arbitrage share of the short interest | not public; my 28–49M is an estimate |
+| Nasdaq-100 deletion | Nasdaq's annual-changes release, about 12/11 |
+
+## Sources (primary unless marked)
+
+CoreWeave on EDGAR (sec.gov/Archives/edgar/data/1769628): 10-Q Q3 2026 0001769628-26-000465; 10-K FY2025 0001769628-26-000104; DEF 14A 0001769628-26-000191; 8-Ks 0001769628-25-000047 (Nvidia order form), -25-000105 (2031 converts), -26-000044 (Nvidia private placement), -26-000164 (2032 converts and 2031 senior notes), -26-000167 (Jane Street placement), -26-000432 (2033 converts); 424B5 0001628280-26-062362 (ATM); 13G/As 0002058037-26-000011, 0002058103-26-000018, 0002058067-26-000014, 0001595888-26-000098, 0000886982-26-000446, 0001104659-26-056551; Magnetar Forms 4 0001104659-25-098829..098840, -26-076934..076938, -26-097429, -26-098473, -26-109005; officer Forms 4 and 144 for Oct–Nov 2026. Nvidia 13F-HR 0001045810-26-000084 and -26-000065. Vendors: [Stocknear](https://stocknear.com/stocks/CRWV/statistics/short-interest), [Massive](https://massive.com/quote/crwv), [AltIndex](https://altindex.com/ticker/crwv/short-interest), [Curved Trading](https://curvedtrading.com/stocks/crwv/borrow-fee/), [Nasdaq 2025 annual changes](https://www.nasdaq.com/press-release/annual-changes-nasdaq-100-indexr-2025-12-13). No site refused access. Two SEC fetches hit gateway errors (502, 504), which were transient server faults, not blocks.
