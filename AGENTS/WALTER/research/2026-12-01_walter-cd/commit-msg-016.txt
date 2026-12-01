@@ -1,0 +1,7 @@
+WALTER: card 20261201-016, SOFR Nov 30 4.03% and Fed repo facility Dec 1 $34.0B (walter-77)
+
+PRIORITY LIQUID, REGINALD; info BOND, HENRY, RED. SOFR 11/30 +13 bp over IORB,
+99th pct +20 bp; SRF 08:15 ET op $34.009B vs $24.750B Monday. REG-T-08 not met.
+Doorbell rows: LIQUID IN-FLIGHT, REGINALD L1-UNKNOWN.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
