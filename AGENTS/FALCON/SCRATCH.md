@@ -1,4 +1,16 @@
-# FALCON SCRATCH — November 30, 2026 late ET / December 1 UTC (catch-up, PROME launch on Will's word 11/30 23:08 ET, laptop), cutoff about 04:20Z 12/1 (23:20 ET 11/30)
+# FALCON SCRATCH — CHECKPOINT 2026-12-01 12:16 ET (PROME spawn prome-9a, session falcon-2026-12-01-285aad5a, desktop; NOT a closeout, session holding)
+
+## CHECKPOINT 12/1 (read this first; the 11/30 night handoff below stays valid except where this block overrides it)
+- **IRGC claim, 12/1:** three tankers mined off Musandam and north of Khasab (Tasnim). Graded CLAIM ONLY at 10:08 ET and still CLAIM ONLY at the 12:15 ET re-check: no hull named, and no UKMTO, JMIC, Oman MSC, CENTCOM, NAVAREA IX (newest 476/26) or IMO record dated 12/1 (IMO 148 as at 1 Dec, zero mine rows). KB-594, KB-596. Memo `PROME/inbox/2026-12-01_from-FALCON_irgc-mine-claim-grade.md`.
+- **New:** the IMO names LEADER (IMO 9403542), 27 Nov, 6 NM N of Khasab, Damaged, so LEADER is now CORROBORATED (VI-0113). The tug is BRITOIL 80 (VI-0115). DORRA still has no IMO row. The 11/29 hull is still NOT CORROBORATED.
+- **Letters:** no mark, kill, gate or score moved. A confirmed mine moves only FAL-12 (an authority must name hull AND mine). Kill #4 NOT MET (BZG27 94.39 vendor 10:02 ET), count 0.
+- **PortWatch WORKS again:** 11/29 3/88, 0 tankers, DEEPENING; bypass HOLDING 132,299 t/d (11/27). NEXT 1's "retry the transit pull" is DONE.
+- **Watch through 12/04 (forward view unscored):** UKMTO 228-26+ via press (ukmto.org 403: never route around it), JMIC, Oman MSC, NAVAREA IX, IMO rows dated 12/1, CENTCOM on the cause. Odds by 12/4: a neutral record of a 12/1 hull 60%; an authority names a mine 5%; a 12/1 hull sinks 5%. Nothing by 12/04 = the third uncorroborated IRGC claim in six days (11/27, 11/29, 12/1); grade it then.
+- **Mail:** WALTER 018, 020, 023 drained (board_log); TERRY packet out (tradeability; TERRY's call). Commits 417a0de67e, e0edb52c00, 919ff97e8e plus this checkpoint.
+- **Still owed:** the 12/02 weekly review list below (NEXT 1) unchanged; a full closeout (SCRATCH rewrite, NEXUS_BRIEF only if a figure changed) when PROME asks.
+
+## Prior handoff (11/30 night)
+FALCON SCRATCH — November 30, 2026 late ET / December 1 UTC (catch-up, PROME launch on Will's word 11/30 23:08 ET, laptop), cutoff about 04:20Z 12/1 (23:20 ET 11/30)
 
 ## CURRENT MARKS
 B 1 / C 14 / D 85 HELD; convergence 43/50; census 7. FAL-08..12 OPEN to 12/31; FAL-09 **2 of 5** (11/17 Qeshm; 11/29 CENTCOM strike on an IRGC mine-laying USV, borderline stated, KB-590). FAL-13 CONFIRMED 11/25 (void window closes 12/02). GATE-FALCON-001 LIVE, leg 2 NOT MET, review_by **12/02**. Thesis-kill 0/7; **kill #4 wording ENCODED** (DOCKET L1322), BZG27 $91.99 (23:04 ET 11/30, vendor evening bar), count 0. Brent: BRENT's. Claude Code, Opus 5.5, laptop.
