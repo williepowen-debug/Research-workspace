@@ -11,6 +11,10 @@
 > ⚠️ **This file has no length cap and needs none — it is cold. But it must never acquire an instruction.** If you find yourself writing "always do X" here, X belongs in `CLAUDE.md` or `TRADE.md`.
 
 
+## R-2026-12-01-WQ-796 — R-CURVE-VETO compares daily close with the daily-close base (Will 2026-12-01 16:57 ET, in this BRENT session, verbatim "A")
+
+WHY: after WQ-795 set a per-event base on the vendor daily close, PROME noted the day's reading was still a settle-window VWAP, a different instrument that can differ by cents on a volatile day (12/01: BZG27 window 94.78, daily 94.53). BRENT committed like-for-like text (39f0d7c609) calling it a clarification and told Will it could only make the check more cautious; that was wrong: under 0e38a805df a window-silent day refused, under the new text it can be measured from daily closes, so some days that refused may no longer. PROME registered it as WQ-796 (A keep, B revert); Will chose A. Binding letter: TRADE.md § FRAME-BREAKER dual-tracker rule 6; REGISTRY header ⑤.
+
 ## R-2026-12-01-WQ-795 — R-CURVE-VETO base per event (Will 2026-12-01 16:49 ET, PROME chat, verbatim "795 A"; record PROME/proposals/2026-12-01_wq795-RULED.md)
 
 WHY: the 12/01 key-file audit found two bases in circulation (STATUS +5.76, REGISTRY +9.27/+8.11), both from the 9/10 Petroline event, while TRADE rule 6 asks for a *pre-event* base and REGISTRY tied the 9/10 base to a resolver Will abandoned 10/29. For the 11/28 Saudi episode the two readings disagree (+4.61 pre-event vs +5.76), so the veto's answer could depend on which file a session read. Option A makes the base follow each event and names the vendor daily close as the stand-in for settle (CME blocks this machine); option B (one fixed 9/10 base) was not adopted. The 11/27 daily bar was rejected as the 11/28 base because the 11/30 bars repeat its volumes (replaced bar). PROME and BRENT both read a refuse-only rule as 'the pair does not fire' on a NOT MEASURABLE day; encoded that way. Binding letter: TRADE.md § FRAME-BREAKER dual-tracker rule 6; current bases: REGISTRY header ⑤.
