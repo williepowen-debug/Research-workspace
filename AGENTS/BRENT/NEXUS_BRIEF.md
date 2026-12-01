@@ -4,7 +4,7 @@
 **Domain:** Oil/energy supply, demand, structure and transmission.
 **Thesis version:** v5.13; no new probability, threshold or capital authority.
 **Recent thesis pivot:** October 14 crude recovery separated from product scarcity; October 26 withdrew a single adjudicated Hormuz volume; November 4 records a paper repricing without a measured physical change (minor refinement, no version change).
-**As of:** 2026-12-01 16:42 ET (Will-opened afternoon session; key-file audit and PROME read 71981a9913 repairs) — SCOPED-PARTIAL; prior As-of text → [archive](archive/NEXUS_BRIEF_2026-12-01_audit.md) | STATUS commit: `cba2251863`
+**As of:** 2026-12-01 16:42 ET (Will-opened afternoon session; key-file audit and PROME read 71981a9913 repairs) — SCOPED-PARTIAL; prior As-of text → [archive](archive/NEXUS_BRIEF_2026-12-01_audit.md) | STATUS commit: `0e38a805df`
 **Scope — SCOPED-PARTIAL (2026-12-01 16:17 EST):** re-verified 12/01: the vendor window read, EU storage (AGSI+), COT #16 figures against COT_VINTAGES, TRACKER lines 1–6 and 9–11. NOT re-verified: official CME or ICE settlements (IP-blocked), JWC listing (IUA index last fetched 11/30 00:31 EST per REGISTRY: JWLA-035 newest), insurance quotes, EIA week 11/27 (12/02). Prior scope line → [archive](archive/NEXUS_BRIEF_2026-12-01_audit.md).
 
 **Routines:** newest routine outputs on file: `monday_2026-11-30`, `friday_2026-11-27` and `monday_2026-11-23` (`demand_destruction/data/`). Install history: [SCHEDULED_RUNS](SCHEDULED_RUNS.md); the older routine-status line → [archive](archive/NEXUS_BRIEF_2026-11-30_sweep.md) set d.
