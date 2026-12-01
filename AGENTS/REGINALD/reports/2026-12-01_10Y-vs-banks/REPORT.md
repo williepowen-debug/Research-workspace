@@ -49,6 +49,26 @@ Rate-fit prediction for KRE minus SPY on +12.9bp: −1.4 pts (out-of-sample slop
 
 Read: the rate sensitivity sits at the CRE- and multifamily-heavy names my matrix already ranks highest (FLG 6, EGBN 5) plus VLY and WAL, at about twice KRE's. Large banks are near zero. This fits the mechanism (refinancing pressure on CRE and rent-regulated multifamily, deposit cost, AOCI), but the fit does not prove the mechanism; HY is not controlled here, and the §2 confound applies to the Oct–Nov part.
 
+### 3b. What makes those names exposed (added 2026-12-01 15:43 ET, on Will's follow-up; `source/why4.py`, run from `AGENTS/REGINALD`)
+
+Same data and window (8/4 → 11/30, n=83), % per +10bp:
+
+| Name | Beyond SPY | Beyond SPY + IWM (se) | Beyond KRE (se) | CRE conc [6/30] |
+|---|---|---|---|---|
+| EGBN | −1.36 | −0.89 (0.44) | −0.74 (0.32) | 258% |
+| FLG | −1.22 | −0.89 (0.33) | −0.67 (0.28) | 328% |
+| VLY | −1.10 | −0.64 (0.26) | −0.48 (0.14) | 320% (~292% ex co-ops) |
+| WAL | −1.05 | −0.62 (0.24) | **−0.31 (0.18)** | 161% |
+| BKU | −0.96 | −0.66 (0.24) | −0.43 (0.13) | 194% |
+| SBCF · OZK · SSB | −0.75 · −0.62 · −0.53 | −0.39 · −0.23 · −0.20 | −0.18 · −0.10 · −0.06 | 230 · 260 · 281% |
+| CFG · HBAN · ZION | −0.33 · −0.27 · −0.35 | −0.08 · −0.03 · −0.06 | +0.42 · +0.39 · +0.26 | 95 · 83 · 152% |
+
+- **Small-cap share:** controlling for IWM cuts the four names' rate sensitivity by about 35–45%; order mostly holds, but **BKU (−0.66) sits with them**. The "top four" is a top five, not separated within error.
+- **Beyond KRE:** EGBN, FLG, VLY and BKU carry clear extra sensitivity. **WAL's extra (−0.31, se 0.18) is not distinguishable from a typical regional bank.** This qualifies §3 and §6 and the TERRY packet's "about twice as hard as KRE" for WAL.
+- **Cross-section (n=14 matrix cohort, Spearman, rate beta beyond SPY):** CRE concentration (SR 07-1, Call Report 6/30/2026) **−0.74 (p<0.01)**; AOCI hit to CET1 (`workbook/AOCI_COHORT_2026Q2.tsv`, 6/30) +0.10 (p=0.73, none); log assets +0.45 (p=0.11); price change 7/27 → 11/30 −0.12 (none). Unrealized securities losses do not explain the ranking: ZION, HBAN, CFG carry the largest AOCI hits and are among the least rate-sensitive. n=14, one window, association only.
+- **Per name (6/30/2026 Call Report unless stated):** FLG: CRE 327.5%, largest NYC rent-regulated multifamily book ($8.9B >50% regulated), ACL/nonaccrual 29%, FHLB 12.4% of liabilities (`FUNDING_COHORT_2026Q2.tsv`). EGBN: CRE 258%, DC office, cohort-max MI3 10.77%, brokered 31.9% of deposits, interest-bearing deposit cost 3.60% period-end basis. VLY: CRE 319.5% (~292% ex co-ops), NYC non-co-op multifamily DSCR 1.24× [Q2 deck s30], rent-regulated ~1/6 of FLG's; VLY funding not in the 6-bank baseline. WAL: CRE 161%, does not fit the CRE pattern; issuer-disclosed +100bp ramp NII +3.2% but earnings-at-risk +0.8% because ECR deposit costs (70% beta) and mortgage banking offset (`reports/2026-10-13_WAL_rate-funding-reconciliation.md`).
+- **Inference, not tested:** a ~10% equity move per +100bp is far larger than any disclosed earnings effect (WAL's is near neutral), so the price sensitivity looks like the market pricing refinancing/credit risk at CRE-heavy lenders plus a small-cap factor, not net interest income.
+
 ## 4. Scale against my lines
 
 - **`REG-T-01` (KRE < $60):** from $69.02 (intraday) is −13%. At −0.65% per +10bp outright (window C), rates alone would need roughly +200bp. **The 10-year alone does not plausibly fire REG-T-01**; a fire needs a credit or deposit cause.
