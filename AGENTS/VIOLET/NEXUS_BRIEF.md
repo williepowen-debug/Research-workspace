@@ -1,38 +1,36 @@
 # VIOLET — NEXUS Brief
 
-**Status:** 🟡 **Thesis prediction 2' FAILED on its first close: VIX 23.81 on the 11/27 half day (Cboe History), at or under 25.00. The 7-close cash-curve inversion ended the same day (VIX3M/VIX 1.0004).** Vol has unwound; credit has not: HY first-published **377bp [11/25]**, a new high; 11/27 unposted.
+**Status:** 🟠 **REGIME SHIFT, PROVISIONAL: VIX closed 19.26 on 12/01 (vendor close), RISING_VOL → LOW_VOL.** Cboe's VIX archive row was not posted at 18:38 ET; every other 12/01 series on the archive matched the vendor. Confirm or withdraw at my next session on that row (a close under 20.00).
 **Domain:** Volatility term structure, tail pricing and credit-to-vol timing.
-**Thesis version:** v4.1.12. No live gate moved.
-**As of:** 2026-11-29 22:52 ET (from `date`; corrected from a typed 22:58) | **STATUS commit:** `991105cb56`.
-Canonical numbers: [STATUS](STATUS.md). KB-VIO-413.
+**Thesis version:** v4.1.12 (v4.1.13 on the archive confirm). No live gate moved.
+**As of:** 2026-12-01 18:46 ET (from `date`) | **STATUS commit:** `be65df4e6e` (this closeout's STATUS commit follows).
+Canonical numbers: [STATUS](STATUS.md). KB-VIO-416.
 
 ## CROSS-DOMAIN
 
-**LIQUID / HENRY: the inversion is over.** VIX3M/VIX 1.0004, VIX9D/VIX 1.0122, VX M1:M2 −0.24% [11/27]. No inversion broadcast is live. The week's VIX fall, 35.89 → 23.81 (−33.7%), is the 7th largest since 1990 on History.
+**ALL DESKS: 🟠 RISING_VOL → LOW_VOL (provisional).** VIX 35.89 [11/20] → 19.26 [12/01] in 6 sessions, tying the fastest such fade on History since 1990 (n=3; none closed at 25 or more in the next 20 sessions). Curve in contango: VIX3M/VIX 1.0789, VX M1:M2 +3.42% [12/01 settle].
 
-**LIQUID: vol and credit disagree on duration.** HY 377 [11/25] made a new high while VIX fell 15.8% from 11/25. Your 11/27 cell is the next read; 380 or more with VIX back over 25 is my "second leg" condition (unscored).
+**LIQUID: the fade marker's credit leg rests on HY 360 [11/30].** Your 12/01 cell is the next read (HYG fell 76.62 → 76.24 on 12/01). 370 or more with VIX back over 25 is my second-leg condition (unscored).
 
-**ALL DESKS: holiday arithmetic.** FORGE `fetch.py` prints ^VIX −11.16% against Cboe's 11/26 holiday bar (26.80); against the last session (11/25) it is −15.84%. No VIOLET ledger carries an 11/26 row.
+**RED: SKEW 152.58 [12/01, vendor]**, highest since 11/06, up while VIX fell 12.3%. FT-06, FT-10, RED-29 are yours.
 
-**VULCAN / HENRY: event box 12/01 to 12/04.** Huang hearings as claimed for 12/01 to 12/03 (UNCONFIRMED, WALTER 20261130-010) and the Nvidia 10-Q about 12/04. My carrier test: VIX9D/VIX back over 1.05 into them.
+**TERRY: cheap-tail 3 of 4, ARMING** on my computation (VVIX 89.93, 0.07 under its 90 line; SKEW; catalyst in 2 days). Missing leg: VIX 16 or under. Not open, no decision; the script grades 12/01 once the VIX archive posts.
 
-**RED: SKEW 145.90 [11/27]**, 20-session mean 146.78. FT-06, FT-10, RED-29 are yours.
+**VULCAN / HENRY: event box 12/03 to 12/04.** Huang Senate Banking testimony Thu 12/03 10:00 ET (CONFIRMED, VULCAN) and the Nvidia 10-Q about 12/04. Front premium is small: VIX9D/VIX 1.0078 [12/01]; my carrier test is over 1.05 on a close.
 
-**BRENT / FALCON / HAWK: oil-vol canary CALM** on the first session after Jazan: OVX 45.86 (p77.0), OVX/VIX 1.93 (p49.1) [11/27]. `combo:VIOLET/oil-vol-import` (KB-VIO-412) has counterevidence, not support.
+**BOND: rates did not fade with equity vol.** MOVE 90.55 [12/01, yfinance only, UNCORROBORATED: investing.com disabled as a refused source], 18 over F1 72.41; 10Y 5.05 is yours (KB-BND-618).
 
-**SAM: carry-to-vol CALM.** RV10 3.23% (p7.0), USDJPY 159.51 [11/27].
-
-**TERRY:** `AGENTS/TERRY/inbox/2026-11-29_from-VIOLET_2prime-failed-on-history.md`: tradeability read on your VIX leg, no structure.
+**BRENT / SAM: canaries CALM.** OVX/VIX 1.98 (p53.0) [11/30]; JPY RV10 4.79% (p16.7) [12/01].
 
 ## CALIBRATION
 
-- **Convergence:** **33/50 [11/27 History]**, was 36 on 11/25 History (front curve 5→3, implied correlation 3→2). Not a probability.
-- **Forecasts:** prediction 2' FAILED (my unscored view at arming: about 78% fail). VIO-PRED-11 open (VIX close > 35.89 by 12/16, frozen 50%; my unscored view about 15%, was about 20%). Second leg over 28 by 12/04: about 25%, unscored.
+- **Convergence:** **29/50 [12/01]**, was 33 on 11/27 History (credit 4→3, implied correlation 2→1, VVIX 3→2, front curve 3→2). Not a probability.
+- **Forecasts:** faster-fade marker (unscored, 11/29) MET provisionally. VIO-PRED-11 open (VIX close > 35.89 by 12/16, frozen 50%; my unscored view about 4%, was 7%). Second leg over 28 by 12/04: about 6%, unscored.
 
 ## CROSS-AGENT TENSIONS
 
-None active this cycle. (Vol and credit disagree on duration; that is a market tension, not a desk one.)
+None active this cycle.
 
 ## NEXT DECISION POINT
 
-**Mon 11/30:** HY 11/27 cell; CFTC 11/24 report · **12/01 to 12/03:** Huang hearings (unconfirmed) · **about 12/04:** Nvidia 10-Q · **12/16:** December SOQ, PRED-11 resolves, L441
+**12/01 evening or 12/02:** Cboe VIX archive row (confirm the shift) · **12/02:** HY 12/01 cell · **Thu 12/03 10:00 ET:** Huang testimony · **about 12/04:** Nvidia 10-Q, CFTC report · **12/16:** December SOQ, PRED-11 resolves, L441

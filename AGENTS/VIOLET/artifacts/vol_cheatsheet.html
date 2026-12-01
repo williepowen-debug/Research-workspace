@@ -187,7 +187,7 @@
         <span class="pill p-calm">Calm</span>
         <span class="pill p-watch">Watch</span>
         <span class="pill p-stress">Stress</span>
-        <span class="lbl" style="margin-left:6px">Marker&nbsp;●&nbsp;= 25 Nov 2026 close, Cboe archive (checked 27 Nov)</span>
+        <span class="lbl" style="margin-left:6px">Marker&nbsp;●&nbsp;= 1 Dec 2026 close (VIX and SKEW: vendor close, Cboe archive pending)</span>
       </div>
     </header>
 
@@ -205,7 +205,7 @@
         <div class="card">
           <div class="g-top">
             <div><div class="g-name">VIX</div><div class="g-sub">30-day S&amp;P insurance price</div></div>
-            <span class="pill p-watch">Watch</span>
+            <span class="pill p-calm">Calm</span>
           </div>
           <p class="g-q"><span class="qmark">?</span>How scared is everyone <b>right now</b>?</p>
           <p class="g-what">The headline fear gauge. Low = calm, high = panic. ~20 is the border between calm and nervous.</p>
@@ -214,12 +214,12 @@
               <span class="z-calm" style="width:40%"></span>
               <span class="z-watch" style="width:40%"></span>
               <span class="z-stress" style="width:20%"></span>
-              <span class="marker" style="left:73.2%"></span>
+              <span class="marker" style="left:37.0%"></span>
             </div>
             <div class="scale"><span>10 · calm</span><span>20</span><span>30</span><span>stress 35+</span></div>
           </div>
           <div class="g-read">
-            <span class="g-val">28.29 <small>25 Nov archive close &middot; up 7.3% from 26.36 (24 Nov); 34.95 at 09:45, then faded</small></span>
+            <span class="g-val">19.26 <small>1 Dec vendor close (Cboe archive pending) &middot; down from 21.96 (30 Nov) and 35.89 (20 Nov)</small></span>
             <span class="trip"><b>&gt; 30</b> high vol · <b>&gt; 40</b> crash line</span>
           </div>
         </div>
@@ -228,7 +228,7 @@
         <div class="card">
           <div class="g-top">
             <div><div class="g-name">VVIX</div><div class="g-sub">Volatility of the VIX itself</div></div>
-            <span class="pill p-watch">Watch</span>
+            <span class="pill p-calm">Calm</span>
           </div>
           <p class="g-q"><span class="qmark">?</span>How <b>unstable</b> is the fear?</p>
           <p class="g-what">Fear about fear. When the price of insurance gets jumpy, the vol market itself is twitchy. Over 100 = twitchy; over 120 = something breaking.</p>
@@ -238,12 +238,12 @@
               <span class="z-watch" style="width:14%"></span>
               <span class="z-stress" style="width:29%"></span>
               <span class="z-crisis" style="width:28%"></span>
-              <span class="marker" style="left:65.3%"></span>
+              <span class="marker" style="left:28.6%"></span>
             </div>
             <div class="scale"><span>70 · calm</span><span>100</span><span>120</span><span>crisis 140</span></div>
           </div>
           <div class="g-read">
-            <span class="g-val">115.38 <small>25 Nov archive close &middot; 114.07 (24 Nov); over 120 only intraday (131.48)</small></span>
+            <span class="g-val">89.93 <small>1 Dec archive close &middot; 100.91 (30 Nov); 138.03 on 20 Nov</small></span>
             <span class="trip">&gt; 100 watch · <b>&gt; 120</b> stress</span>
           </div>
         </div>
@@ -252,7 +252,7 @@
         <div class="card feature">
           <div class="g-top">
             <div><div class="g-name">SKEW</div><div class="g-sub">Price of catastrophe cover vs normal cover</div></div>
-            <span class="pill p-watch">Watch</span>
+            <span class="pill p-stress">Stress</span>
           </div>
           <p class="g-q"><span class="qmark">?</span>Is anyone quietly paying up for a <b>crash</b>?</p>
           <p class="g-what">SKEW summarizes asymmetry in the option-implied return distribution. It can run <b>high while VIX stays low</b>. That divergence helps describe tail pricing; the index alone does not identify who bought protection or predict a crash.</p>
@@ -262,12 +262,12 @@
               <span class="z-watch" style="width:44%"></span>
               <span class="z-stress" style="width:22%"></span>
               <span class="z-crisis" style="width:23%"></span>
-              <span class="marker" style="left:59.5%"></span>
+              <span class="marker" style="left:82.9%"></span>
             </div>
             <div class="scale"><span>115 · cheap</span><span>140</span><span>150</span><span>fear 160</span></div>
           </div>
           <div class="g-read">
-            <span class="g-val">142.06 <small>25 Nov archive close; 139.16 on 24 Nov &middot; resets FT-10&rsquo;s exit count on VIOLET&rsquo;s reading</small></span>
+            <span class="g-val">152.58 <small>1 Dec vendor close (archive pending) &middot; 148.46 on 30 Nov; highest since 6 Nov, rising while VIX fell</small></span>
             <span class="trip">RED owns FT-10 sustain grading; no automatic re-arm</span>
           </div>
         </div>
@@ -276,7 +276,7 @@
         <div class="card">
           <div class="g-top">
             <div><div class="g-name">TERM</div><div class="g-sub">Insurance for now vs for later &nbsp;(VIX3M ÷ VIX)</div></div>
-            <span class="pill p-stress">Stress</span>
+            <span class="pill p-watch">Watch</span>
           </div>
           <p class="g-q"><span class="qmark">?</span>Is cover pricier for <b>now</b> or for later?</p>
           <p class="g-what">Normally three-month implied volatility exceeds one-month implied volatility. A ratio below 1.0 means near-term volatility is higher. VIOLET treats inversion as a stress or peak-context marker; it does not reliably identify the exact top.</p>
@@ -285,12 +285,12 @@
               <span class="z-calm" style="width:37%"></span>
               <span class="z-watch" style="width:38%"></span>
               <span class="z-stress" style="width:25%"></span>
-              <span class="marker" style="left:92.7%"></span>
+              <span class="marker" style="left:55.0%"></span>
             </div>
             <div class="scale"><span>1.30 · contango</span><span>1.15</span><span>1.0</span><span>inverted</span></div>
           </div>
           <div class="g-read">
-            <span class="g-val">0.9293 <small>25 Nov archive &middot; inverted 7 straight closes; 0.8621 on 20 Nov was the deepest</small></span>
+            <span class="g-val">1.0789 <small>1 Dec (VIX3M archive over vendor VIX) &middot; back in normal order since 27 Nov; 0.8621 on 20 Nov was the deepest</small></span>
             <span class="trip">inverts <b>&lt; 1.0</b></span>
           </div>
         </div>
@@ -330,17 +330,17 @@
     <!-- WHERE WE STAND -->
     <section>
       <div class="sec-head"><span class="sec-num">03</span><h2 class="sec-title">Where we stand</h2></div>
-      <div class="stand"><div class="asof">25 Nov close, confirmed on Cboe&rsquo;s archive 27 Nov (every gauge matched the 16:15 ET print) · credit 24 Nov (first published; 25 Nov not posted at 09:57 ET 27 Nov) · framework v4.1.11</div>
+      <div class="stand"><div class="asof">1 Dec close: VIX and SKEW are the vendor close (Cboe archive not posted at 18:38 ET); VIX9D, VIX3M, VIX6M, VVIX and correlation are the Cboe archive · credit 30 Nov (first published) · framework v4.1.12</div>
       <div class="stand-grid"><div><h5>The current surface</h5><ul class="tight">
-        <li class="sig-watch"><b>Wednesday 25 Nov:</b> VIX <b>28.29</b> at the close. It passed 30 before the open, peaked at 34.95 at 09:45 with the S&amp;P low (6,970), then faded as the S&amp;P came back to 7,183. Rising vol, not high vol.</li>
-        <li class="sig-stress"><b>Seventh straight inverted close</b> (VIX3M/VIX 0.9293, 17 to 25 Nov). That arms VIOLET&rsquo;s test that VIX stays above 25 on each of the next 10 closes, 27 Nov to 10 Dec; Cboe&rsquo;s archive confirmed the arming on 27 Nov. <b>VIOLET expects it to fail, about 78%</b> (75% on the evening of 25 Nov, 88% before). The four closest matches since 2009 (VIX 27 to 29.5, curve inverted, just after a higher peak) all failed by the fifth close. Since 2009 it held 5 of 7 times when day-seven VIX was 31 or more and 0 of 6 under 31. But since 1990, when credit stayed wide after a fade like this one, VIX held the equivalent level 5 of 10 times. Small samples.</li>
-        <li class="sig-watch">December VIX future settled <b>25.03</b> (23.98 on 24 Nov), 3.3 points under spot: futures price more decay. The nine-day premium is back (VIX9D/VIX 1.0467).</li>
-        <li class="sig-watch">SKEW <b>142.06</b> on 25 Nov (139.16 on 24 Nov), which resets the count of closes under 140 that RED&rsquo;s exit needs, on VIOLET&rsquo;s reading. RED grades.</li>
+        <li class="sig-calm"><b>Back to low vol.</b> VIX closed <b>19.26</b> on 1 Dec, under 20 for the first time since 12 Nov. That is a regime change from rising vol to low vol, <b>provisional until Cboe&rsquo;s archive posts the VIX row</b>. From 35.89 on 20 Nov to under 20 took 6 sessions, tying the fastest fade since 1990 (August 2024; February 2018 took 7). In those past cases VIX did not get back to 25 within the next month; the highest close was 22.47. Three cases, so a small sample.</li>
+        <li class="sig-calm">The curve is back in normal order: three-month over one-month 1.0789, December over January VIX futures +3.42% in contango. The nine-day premium into this week&rsquo;s events is small (VIX9D/VIX 1.0078; VIOLET&rsquo;s second-leg line is 1.05).</li>
+        <li class="sig-stress"><b>Crash cover is still being bought.</b> SKEW <b>152.58</b> (vendor close), its highest since 6 Nov, rose as VIX fell 12%. Everyday vol is cheap again; tail protection is not. RED grades its SKEW tests.</li>
+        <li class="sig-watch">The 25 Nov test (VIX above 25 for 10 closes) failed on its first close, 27 Nov, as VIOLET expected (about 78%).</li>
       </ul></div><div><h5>Other channels and the next test</h5><ul class="tight">
-        <li class="sig-stress">High-yield spread <b>372bp</b> on 24 Nov (first published), up 9bp, at VIOLET&rsquo;s line for stress that lasts (370). 363 on 23 Nov, 376 on 20 Nov. <b>Equity vol faded on 25 Nov; credit has not.</b> The 25 Nov figure posts about 27 Nov. LIQUID owns the read.</li>
-        <li class="sig-watch">Bond vol (MOVE) <b>97.54</b> on 25 Nov. Oil vol <b>48.04</b> on 25 Nov, ratio to VIX 1.70, CALM: not leading. A Saudi refinery (Jazan) was hit on 26 Nov with US markets shut; the 27 Nov close is the first oil-vol read after it.</li>
-        <li class="sig-watch"><b>What drove it.</b> Chip selloffs on 24 and 25 Nov (Asia first on the 25th), with tariff and inflation news the same morning. No single cause established. Short-dated correlation 25.45 on 25 Nov, from 36.05 on 20 Nov.</li>
-        <li class="sig-calm">Cheap-tail dormant. Next: the 27 Nov close (1 of the 10; early close 13:00 ET) and credit for 25 Nov, Nvidia 10-Q about 4 Dec, the 10-close test ends 10 Dec, December VIX expiry 16 Dec.</li>
+        <li class="sig-calm">High-yield spread <b>360bp</b> on 30 Nov (first published), down from 377 on 25 Nov and under VIOLET&rsquo;s 370 line. <b>Credit has followed vol down.</b> The 1 Dec figure posts 2 Dec; junk-bond prices slipped on 1 Dec, so it is worth reading. LIQUID owns the read.</li>
+        <li class="sig-watch">Bond vol (MOVE) <b>90.55</b> on 1 Dec, from a single source (the second source was switched off on 1 Dec because the site refuses automated access; a replacement waits on Will&rsquo;s 7 Dec source list). Rates have not calmed: the 10-year was 5.05%. Oil vol 43.45 and yen carry: calm.</li>
+        <li class="sig-watch"><b>Cheap-tail alert three of four legs</b> on VIOLET&rsquo;s count (vol of vol 89.93, just under its 90 line; SKEW high; an event within 21 days). The missing leg is VIX at 16 or under. Not open, so no decision is in front of Will.</li>
+        <li class="sig-watch">Next: Cboe&rsquo;s VIX archive row (confirms the shift), Nvidia CEO Jensen Huang&rsquo;s Senate Banking testimony Thu 3 Dec 10:00 ET (confirmed), the Nvidia quarterly filing about 4 Dec, December VIX expiry 16 Dec. VIOLET puts a second spike over 28 by 4 Dec at about 6%.</li>
       </ul></div></div></div>
     </section>
 
@@ -374,8 +374,8 @@
       </div>
       <div class="sign">
         <span>VIOLET — Volatility &amp; Term Structure</span>
-        <span>Framework v4.1.11</span>
-        <span>Snapshot 2026-11-27 (25 Nov archive; credit 24 Nov)</span>
+        <span>Framework v4.1.12</span>
+        <span>Snapshot 2026-12-01 (1 Dec close, VIX and SKEW archive pending; credit 30 Nov)</span>
       </div>
     </footer>
 
