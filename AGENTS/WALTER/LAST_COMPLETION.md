@@ -4,7 +4,7 @@
 
 ## RESUME — do these first
 
-**Where it stands (walter-f7, 2026-12-01T03:02:03Z):** Monday 11/30 closed with the S&P at 7,344.73, 0.16% under its 200-day; CRWV 47.96, four cents under TERRY's $48 line; VIX 21.96 (vendor bars, provisional). BOARD 2,475 (cards 20261201-001 to -008 tonight, all on origin, 43 of 43 delivery rows delivered). Research-Intake marked through data/2026-12-01/news.json (WALTER-started 02:47Z run; the 11/30 evening scheduled run never ran: if the Tuesday morning scheduled run is also missing, tell PROME, collector health). Inbox 0, DEWEY 0 open, dropzone 0, bookmarks marked (laptop token works; the desktop still needs `x_bookmarks_scan.py --authorize`). Flood alerts marked 02:56Z 12/1. FRED 11/30 credit cells NOT yet published at 02:45Z.
+**Where it stands (walter-f7, 2026-12-01T03:02:03Z):** Monday 11/30 closed with the S&P at 7,344.73, 0.16% under its 200-day; CRWV 47.96, four cents under TERRY's $48 line; VIX 21.96 (vendor bars, provisional). BOARD 2,476 (cards 20261201-001 to -009 tonight, all on origin, 52 of 52 delivery rows delivered; 009 is an own correction of 20261127-012 row 4 from the 'Mark to Swap' file Will dropped at 22:07 ET, COR-20261201-01). Research-Intake marked through data/2026-12-01/news.json (WALTER-started 02:47Z run; the 11/30 evening scheduled run never ran: if the Tuesday morning scheduled run is also missing, tell PROME, collector health). Inbox 0, DEWEY 0 open, dropzone 0, bookmarks marked (laptop token works; the desktop still needs `x_bookmarks_scan.py --authorize`). Flood alerts marked 02:56Z 12/1. FRED 11/30 credit cells NOT yet published at 02:45Z.
 
 -1. **Tonight's cards, what to watch:** (a) 001 GPU rental rates: one unnamed source; a second outlet, a provider statement or an index move is a follow-up card; the CoreWeave loan takes commitments Thu 12/3 5 pm ET and TERRY's letter says ANY pricing voids or kills its CRWV card. (b) 004 PJM: a FERC notice or order on the postponement complaint before the Dec 9 to 15 auction is PRIORITY WATT at once. (c) 005 China advisory: Beijing's reply (MOFCOM, Foreign Ministry) is a ZHAO card. (d) 002: owners read the issuers (Korea ministry, S&P Global). (e) 008 row 2: Salina Cruz restart not confirmed.
 
@@ -69,15 +69,15 @@ Unchanged. Verbatim at research/2026-11-11_light-closeout/LC-ROTATED.md § OPEN 
 ## CLOSEOUT RECEIPT
 
 LIGHT closeout, walter-f7, laptop, 2026-12-01T03:02:03Z; full deferred. Publication is not consumption. The walter-64 Tier 2 receipt is verbatim in research/2026-12-01_walter-f7/LC-ROTATED.md.
-- Publication: dec1c0596c, fc53e236a4, be18678bc8, 2ce01d36c4, all on origin/master: safe-push receipt 'Pushed. CONFIRMED: HEAD a8a79de568 is on origin/master (fresh fetch)' at 03:02Z 12/1; the light-closeout commit follows and is verified by safe-push.
-- Delivery: signal date 20261201, 43 of 43 rows delivered after reconcile_delivery_log --apply. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD.
+- Publication: dec1c0596c, fc53e236a4, be18678bc8, 2ce01d36c4 and ed9db88761 (card 009, pushed after the first light closeout), all on origin/master: safe-push receipt 'Pushed. CONFIRMED: HEAD a8a79de568 is on origin/master (fresh fetch)' at 03:02Z 12/1; the light-closeout commit follows and is verified by safe-push.
+- Delivery: signal date 20261201, 52 of 52 rows delivered after reconcile_delivery_log --apply. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD.
 - Light tier: retirement, memory, REGISTRY, NETWORK AWARENESS and owner reviews deferred to the full closeout; root session-end steps 1b and 1e at commit; 1c none (no own figure superseded); 1d none (no auto-memory written).
 - Selected checks: closeout_run light at research/2026-12-01_walter-f7/closeout-light/.
 
 <!-- CLOSEOUT_RECEIPT_JSON
 {
  "schema": 1,
- "as_of": "2026-12-01T03:02:03Z",
+ "as_of": "2026-12-01T03:10:46Z",
  "next_review": "2026-12-01",
  "publication": [
   {
@@ -99,13 +99,18 @@ LIGHT closeout, walter-f7, laptop, 2026-12-01T03:02:03Z; full deferred. Publicat
    "commit": "2ce01d36c4",
    "state": "published",
    "note": "20261201-004 to -008, intake marked"
+  },
+  {
+   "commit": "ed9db88761",
+   "state": "published",
+   "note": "20261201-009 correction of 20261127-012, COR-20261201-01"
   }
  ],
  "delivery": {
   "signal_date": "20261201",
-  "total": 43,
-  "delivered": 43,
-  "note": "reconcile_delivery_log --apply after the 03:02Z push: 43 of 43. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD"
+  "total": 52,
+  "delivered": 52,
+  "note": "reconcile_delivery_log --apply after the pushes of 03:02Z and 03:1xZ: 52 of 52. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD"
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
@@ -133,13 +138,17 @@ LIGHT closeout, walter-f7, laptop, 2026-12-01T03:02:03Z; full deferred. Publicat
    {
     "path": "AGENTS/WALTER/research/2026-12-01_walter-f7/CALENDAR-RECONCILIATION.tsv",
     "sha256": "9c67c5871864230f8089598b424538338db84d8882f9320e31b2d6e6b2aab683"
+   },
+   {
+    "path": "AGENTS/WALTER/research/2026-12-01_walter-f7/cards-009.json",
+    "sha256": "6d09fea9c645717dc3983df2dc61ecda5f5528e89a330e4368ec847b8e7124a3"
    }
   ]
  },
  "procedure": {
   "tier": "light",
   "boot": "walter-f7, 2026-11-30 21:44 ET on Will's launch, laptop",
-  "session": "boot; cards 20261201-001 to -008; light closeout, full deferred"
+  "session": "boot; cards 20261201-001 to -009; light closeout, full deferred; re-run after card 009"
  }
 }
 END_CLOSEOUT_RECEIPT -->

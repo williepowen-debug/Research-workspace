@@ -1,0 +1,10 @@
+WALTER: light closeout re-run after card 009 (walter-f7)
+
+STATUS and LAST_COMPLETION carry card 20261201-009 (BOARD 2,476; 52 of 52
+delivery rows delivered after the second push); one old rotation-pointer
+line moved verbatim to SESSION_LOG (STATUS under 70% of budget); receipt
+JSON updated; closeout-light checks re-run, selected checks PASS.
+
+Runtime: Claude Code, Fable 5.2 (claude-fable-5-2), session walter-f7, laptop.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
