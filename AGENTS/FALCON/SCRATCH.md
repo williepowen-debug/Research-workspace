@@ -1,4 +1,6 @@
-# FALCON SCRATCH — CHECKPOINT 2026-12-01 12:16 ET (PROME spawn prome-9a, session falcon-2026-12-01-285aad5a, desktop; NOT a closeout, session holding)
+# FALCON SCRATCH — CLOSEOUT 2026-12-01 13:38 ET (PROME spawn prome-9a, session falcon-2026-12-01-285aad5a, desktop; closed on PROME's ask, Will's word 13:35 ET)
+
+**Closeout add 13:36 ET:** re-check NOT FOUND, no neutral 12/1 hull record (KB-597). WALTER correction card 024 (of 020, my own correction) receipted NO-OP, COR-20261201-02. Inbox 0. **Next session = 12/02 weekly review (NEXT 1 below) plus: grade the 12/1 IRGC claim at 12/04 (nothing neutral = third uncorroborated claim in six days); the 12/1 forward view (odds in the checkpoint block) is due for grading at 12/04.** NEXUS_BRIEF not rewritten: no figure, threshold or cross-desk send or wait in it changed beyond hull naming (WQ-719 A).
 
 ## CHECKPOINT 12/1 (read this first; the 11/30 night handoff below stays valid except where this block overrides it)
 - **IRGC claim, 12/1:** three tankers mined off Musandam and north of Khasab (Tasnim). Graded CLAIM ONLY at 10:08 ET and still CLAIM ONLY at the 12:15 ET re-check: no hull named, and no UKMTO, JMIC, Oman MSC, CENTCOM, NAVAREA IX (newest 476/26) or IMO record dated 12/1 (IMO 148 as at 1 Dec, zero mine rows). KB-594, KB-596. Memo `PROME/inbox/2026-12-01_from-FALCON_irgc-mine-claim-grade.md`.
@@ -7,7 +9,7 @@
 - **PortWatch WORKS again:** 11/29 3/88, 0 tankers, DEEPENING; bypass HOLDING 132,299 t/d (11/27). NEXT 1's "retry the transit pull" is DONE.
 - **Watch through 12/04 (forward view unscored):** UKMTO 228-26+ via press (ukmto.org 403: never route around it), JMIC, Oman MSC, NAVAREA IX, IMO rows dated 12/1, CENTCOM on the cause. Odds by 12/4: a neutral record of a 12/1 hull 60%; an authority names a mine 5%; a 12/1 hull sinks 5%. Nothing by 12/04 = the third uncorroborated IRGC claim in six days (11/27, 11/29, 12/1); grade it then.
 - **Mail:** WALTER 018, 020, 023 drained (board_log); TERRY packet out (tradeability; TERRY's call). Commits 417a0de67e, e0edb52c00, 919ff97e8e plus this checkpoint.
-- **Still owed:** the 12/02 weekly review list below (NEXT 1) unchanged; a full closeout (SCRATCH rewrite, NEXUS_BRIEF only if a figure changed) when PROME asks.
+- **Still owed:** the 12/02 weekly review list below (NEXT 1) unchanged.
 
 ## Prior handoff (11/30 night)
 FALCON SCRATCH — November 30, 2026 late ET / December 1 UTC (catch-up, PROME launch on Will's word 11/30 23:08 ET, laptop), cutoff about 04:20Z 12/1 (23:20 ET 11/30)
