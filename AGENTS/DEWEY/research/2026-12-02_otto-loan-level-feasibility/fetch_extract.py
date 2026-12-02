@@ -94,11 +94,26 @@ def main():
             if len(xs) != 1:
                 print(f"  SKIP {tag} {fd} {acc}: ex102 candidates {xs}", flush=True)
                 continue
-            t0 = time.time()
+            lock = dest + ".lock"
             try:
-                n, rp, nb, sha = extract(f"https://www.sec.gov/Archives/edgar/data/{cik}/{a}/{xs[0]}", dest)
-            except Exception as e:
-                print(f"  FAIL {tag} {fd} {acc}: {e}", flush=True)
+                os.close(os.open(lock, os.O_CREAT | os.O_EXCL))
+            except FileExistsError:
+                continue  # another worker has this file
+            t0 = time.time()
+            ok = False
+            try:
+                for attempt in range(3):
+                    try:
+                        n, rp, nb, sha = extract(f"https://www.sec.gov/Archives/edgar/data/{cik}/{a}/{xs[0]}", dest)
+                        ok = True
+                        break
+                    except Exception as e:
+                        print(f"  RETRY {attempt+1} {tag} {fd} {acc}: {e}", flush=True)
+                        time.sleep(10 * (attempt + 1))
+            finally:
+                os.remove(lock)
+            if not ok:
+                print(f"  FAIL {tag} {fd} {acc}", flush=True)
                 continue
             with open(man, "a") as m:
                 m.write(f"{tag}\t{cik}\t{acc}\t{fd}\t{form}\t{rp[0]}\t{rp[1]}\t{n}\t{nb}\t{sha}\t{xs[0]}\n")
