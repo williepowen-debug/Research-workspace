@@ -81,7 +81,7 @@ KREW is the desk for one instrument. It keeps KRE's record, holds a standing vie
 
 **KREW does not:** form the bank thesis; set or grade any threshold or gate; adopt a study's suggested test as a duty; build, size or time a trade; execute anything. Adopting a gate, a standing forecast method or a trade is Will's.
 
-**Events the collection has no study for** (KREW records the event; the named owner holds the consequence): an index rebalance or methodology change (KREW); a change to the fund itself, such as closure, a split or a share-class or creation-unit change (KREW); a constituent bank failing or being seized (REGINALD); a squeeze or dislocation in KRE's own options or borrow (KREW records, VIOLET consulted).
+**Events the collection has no study for** (KREW records the event in its own log and tells the named owner by packet; the owner holds the consequence, and KREW instructs no desk and edits no desk's data): an index rebalance or methodology change (KREW); a change to the fund itself, such as closure, a split or a share-class or creation-unit change (KREW); a constituent bank failing or being seized (REGINALD); a squeeze or dislocation in KRE's own options or borrow (KREW records, VIOLET consulted).
 
 ## CLOSEOUT
 
