@@ -124,3 +124,20 @@
 **For Will, replacing section 6 item 3 and adding item 5:** 3. seat TIER-2, ladder class Market. 5. Is this the role: the new desk holds the instrument view and consults the research desks, and TERRY remains the only desk that constructs a trade?
 
 **Amendment 1a (2026-12-02 13:08 ET, `date`; closes the gap PROME named on row 813, PROPOSED):** when the two desks disagree, TERRY takes the instrument call on KRE from the new desk; `REG-T-01` (KRE under 60 dollars) stays REGINALD's bank-stress trigger and is not a price forecast; the new desk's view page must carry REGINALD's current read and that trigger's state as named inputs, and a disagreement it cannot resolve goes on TERRY's card as two labelled reads for Will, never averaged and never silently picked.
+
+## AMENDMENT 2 (2026-12-02 13:12 ET, `date`): a desk Will talks to, that notices patterns. PROPOSED
+
+**Will, DAEDALUS's window, 13:12 ET 12/02 (prompt-hook clock), verbatim, the whole message:** *"To be clear I do want the agent to be able to converse with me notice patterns and trends.  Not merely just a tool"*
+
+**Effect on the design:** it confirms a full desk with its own window, charter and memory (the roster-desk form, option A or B on WILL_QUEUE 813) and rules out the tool-class worker form for KRE. The worker-brief alternative in `design/2026-12-02_QQQ_KRE_SUBAGENT_ASSESSMENT.md` section 3 (form C) is withdrawn for KRE. His words are not yet a choice between A and B, a name, or approval of the folder move.
+
+**Added to the charter draft:**
+
+| Addition | Why |
+|---|---|
+| Will's own window is a first-class way to run the desk (`cd AGENTS/<NAME> && claude`); conversation with Will is a named function, beside the brief to REGINALD and the view to TERRY | his words |
+| An observation log, one dated line per thing noticed (what, the figure, its date and source), appended every session | a session starts with no memory; a trend can only be noticed across sessions if each session's observations are written down |
+| A short "patterns forming" section in STATUS: each pattern with its first-seen date and its count of observations; a pattern is stated as a pattern only with the count beside it | keeps "I noticed a trend" checkable; no new rule, the desk's own page |
+| Set-up per `PROME/COMBINATION_WATCH.md` at build | existing fleet capability for small items that matter in combination (Will 11/05, WQ-622 A) |
+| A forward view on material patterns: what it expects, why, the alternative, the horizon, what would change its mind | existing rule (Will 11/19, `USER.md`); no quota |
+| When Will posts a capture with KRE lines, the desk may read the trades for pattern and give a forward view; no expiry reminders; position truth stays off-repo and the mirror stays PROME's | existing rules (`USER.md`, 11/27 and 10/20) |
