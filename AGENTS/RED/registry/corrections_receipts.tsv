@@ -134,3 +134,14 @@ receipt_date	correction_id	action	note
 2026-11-29T06:27Z	COR-20261127-03	NO-OP	scope=RED carries no Russia jet fuel ban claim, grep 2026-11-29 found none; 
 2026-11-29T06:27Z	COR-20261127-04	NO-OP	scope=RED carries no US carrier count, grep 2026-11-29 found none; 
 2026-11-29T06:27Z	COR-20261127-05	NO-OP	scope=RED carries no France recession verdict, grep 2026-11-29 found none; 
+2026-12-02T02:44Z	COR-20261129-01	NO-OP	scope=RED carries no France recession verdict, grep 2026-12-01 found none; 
+2026-12-02T02:44Z	COR-20261129-02	NO-OP	scope=KB-RED-110 cites United Fidelity assets 5.9B and DIF cost 1.83B only, no multifamily share or 784M figure, grep 2026-12-01; 
+2026-12-02T02:44Z	COR-20261130-01	NO-OP	scope=RED STATUS cites VIX 28.29 FRED 11/25 and 23.81 vendor 11/27, not the 26.80 holiday bar, grep 2026-12-01; 
+2026-12-02T02:44Z	COR-20261130-02	NO-OP	scope=RED carries no UNCTAD Hormuz share or Clarksons figure, grep 2026-12-01 found none; 
+2026-12-02T02:44Z	COR-20261130-03	NO-OP	scope=RED carries no Starlink claim, grep 2026-12-01 found none; 
+2026-12-02T02:44Z	COR-20261130-04	NO-OP	scope=RED carries no SAM BOJ band or Ueda grade, grep 2026-12-01 found none; 
+2026-12-02T02:44Z	COR-20261130-05	NO-OP	scope=RED carries no GATE-LIQ-069 leg grade, grep 2026-12-01 found none; 
+2026-12-02T02:44Z	COR-20261201-01	NO-OP	scope=RED carries no Mark to Swap campus levels, grep 2026-12-01 found none; 
+2026-12-02T02:44Z	COR-20261201-02	NO-OP	scope=RED carries no FALCON ladder item 2 or FAL-12 claim, grep 2026-12-01 found none; 
+2026-12-02T02:44Z	COR-20261201-03	NO-OP	scope=RED carries no CRWV cause attribution or 2031 note yield from card 026, grep 2026-12-01 found none; 
+2026-12-02T02:44Z	COR-20261201-04	DEFERRED	review=2026-12-04; 

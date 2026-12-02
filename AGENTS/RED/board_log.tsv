@@ -1,44 +1,5 @@
 # ROTATED FOUR TIMES - boot-read surface (boot 1.5 / 5.5), kept in the two-state regime. ARCHIVES, all FROZEN, all the place to grep when asking 'has RED already seen this?': rows before 2026-09-06 -> archive/board_log_pre-2026-09-06.tsv; rows 2026-09-06..2026-09-09 -> archive/board_log_pre-2026-09-10.tsv; rows 2026-09-10..2026-09-14 -> archive/board_log_pre-2026-09-14.tsv (rotated 2026-09-18 S46). rows 2026-09-15..2026-09-24 -> archive/board_log_pre-2026-09-25.tsv (rotated 2026-10-01 S49 closeout, at 82pct of budget - rotate-tier, before a breach this time; the pre-append gate is still unbuilt). ⚠️ S46 BREACHED THIS FILE A THIRD TIME, at 33,522 B = 103.0pct of the 32,550 B BUDGET, on a 19-row L0-drain append - and it did so having READ THIS BANNER at boot. S44 predicted the breach in writing; S45 breached anyway and installed the two-state rule as the remedy; S46 read the rule and breached anyway. 🔑 THE REMEDY FAILED FOR A NAMEABLE REASON: the two-state rule tells you what to do AFTER you measure, and NOTHING FORCES A MEASUREMENT BEFORE THE APPEND. A rule that only binds at the moment you happen to look is not a control (ML-RED-246, ML-RED-257). THE FIX IS A PRE-APPEND SIZE GATE IN THE WRITE PATH, not a shorter-rows resolution and not a fourth banner. Root CLAUDE.md Data Hygiene; BLUEPRINTS/READ_CAP.md rule 5 (rotate at >=75pct of budget, stop at <70pct).
 timestamp_read	signal_id	disposition	source	notes
-2026-11-16T20:58:07-05:00	2026-11-16_from-PROME_board-ledger-gap-SIG-W-20261113-002	acted	INBOX_GENERAL	S65 gap closed: SIG-W-20261113-002 logged this session
-2026-11-16T20:58:07-05:00	2026-11-13_from-ISHM_j2-matured-window	noted	INBOX_GENERAL	S65 J2 base rate 28/33 freight-down months <=25bp HY widening; Jul-Oct +47.9bp ran with freight UP, not freight-led per ISHM; no RED weight
-2026-11-16T20:58:07-05:00	2026-11-16_from-ISHM_j2-cass-october	noted	INBOX_GENERAL	S65 Cass Oct shipments +5.9% y/y, J2 deterioration test NOT-MET, counts unchanged; no RED weight
-2026-11-17T08:44:48-05:00	2026-11-16_from-PROME_outside-audit-items-verify-first	acted	INBOX_GENERAL	S66 item 1 PARTLY RIGHT: canon IDs unique, CHANGELOG 5/06-5/21 labels RED-11..14 = canon RED-16..19, dated alias notes added, no renumber. Item 2 DISAGREE in part: VX pin 10/14 inside 45d rule, specs and FROZEN files are not stale data
-2026-11-17T08:44:48-05:00	2026-11-16_from-PROME_stale-KB-rows-retire-or-refresh	acted	INBOX_GENERAL	S66 12 rows: 6 refreshed, 4 re-classed DATED-HISTORICAL, 2 re-dated with reason (KB-052 to 12/15 gate, KB-110 combo to 11/20); review_debt KB 0 past Stale_By
-2026-11-17T08:44:48-05:00	SIG-W-20261116-002	noted	BOARD	S66 Nvidia governance shock context for KB-106 and VX-025 grade, vol rise not a war rung; CHG-057 re-review 11/19 reads it
-2026-11-17T08:44:48-05:00	SIG-W-20261116-011	noted	BOARD	S66 SPX 7416.59 [11/16] matches own yfinance close, VX-007 leg B SPX leg met, VIX leg short by 0.09
-2026-11-17T08:44:48-05:00	SIG-W-20261116-007	noted	BOARD	S66 life insurers 85.2B AI debt: AI root, candidate for AI-funding theme at CHG-057 11/19, not KB-110
-2026-11-17T08:44:48-05:00	SIG-W-20261113-005	noted	BOARD	S66 Car-Mart standstill: listed unread candidate member on combo KB-110, not scored
-2026-11-17T08:44:48-05:00	SIG-W-20261112-003	info-only	BOARD	S66 correction COR-20261112-03 receipted NO-OP, RED never cited
-2026-11-17T08:44:48-05:00	SIG-W-20261116-009	info-only	BOARD	S66 correction COR-20261116-09 receipted NO-OP, RED never cited
-2026-11-18T10:21:46-05:00	SIG-W-20261117-001	noted	BOARD	S67 Qeshm strike claim + Bahrain drones + 2 tankers hit 11/16; War input, superseded by 022/028; counted once at next re-derivation
-2026-11-18T10:21:46-05:00	SIG-W-20261117-022	noted	BOARD	S67 US self-defense strike on Qeshm 11/17; War hypothesis input; FALCON grades FAL-09, not RED
-2026-11-18T10:21:46-05:00	SIG-W-20261117-028	noted	BOARD	S67 FALCON grade: strike CONFIRMED, official ANONYMOUS; TARA GAS hit twice, not new hull; FAL-09 1 of 5
-2026-11-18T10:21:46-05:00	SIG-W-20261117-015	info-only	BOARD	S67 Iran plot title + Iraq-KH standoff; titles only, not established
-2026-11-18T10:21:46-05:00	SIG-W-20261117-004	noted	BOARD	S67 Oct retail sales; read with CARL correction 010; consumer input counted once at next re-derivation
-2026-11-18T10:21:46-05:00	SIG-W-20261117-010	noted	BOARD	S67 CARL correction: ex-autos +0.63, control +0.59 (Sep control rev +0.53); bull consumer input, next re-derivation
-2026-11-18T10:21:46-05:00	SIG-W-20261117-007	deferred	BOARD	S67 BIS chip-diversion rule + Megaspeed; CHG-057 input at 11/19 re-review
-2026-11-18T10:21:46-05:00	SIG-W-20261117-013	deferred	BOARD	S67 Huang return offer, Singapore disclosure titles; CHG-057 input 11/19
-2026-11-18T10:21:46-05:00	SIG-W-20261117-014	deferred	BOARD	S67 Fed FSR AI top risk, 680B AI-compute debt; CHG-057 input 11/19 (read with 017, 031)
-2026-11-18T10:21:46-05:00	SIG-W-20261117-017	deferred	BOARD	S67 BROCK at Fed primary: ~1T large-bank AI-chain exposure, >1T leases + >2T guarantees; CHG-057 input 11/19
-2026-11-18T10:21:46-05:00	SIG-W-20261117-031	info-only	BOARD	S67 weekday label correction of 014, figures hold
-2026-11-18T10:21:46-05:00	SIG-W-20261117-019	deferred	BOARD	S67 Nvidia Q3 FY27 rev 115.8B, Q4 guide 130B; CHG-057 input 11/19 (read with VULCAN correction 020)
-2026-11-18T10:21:46-05:00	SIG-W-20261117-020	deferred	BOARD	S67 VULCAN 8-K read: guarantees max 118.0B, supply commitments 390B, neocloud 32B; CHG-057 11/19
-2026-11-18T10:21:46-05:00	SIG-W-20261117-025	deferred	BOARD	S67 WSJ via TechCrunch: SEC civil probe of Nvidia disclosures, unconfirmed by parties; CHG-057 input 11/19
-2026-11-18T10:21:46-05:00	SIG-W-20261117-026	info-only	BOARD	S67 Equinor cyber-attack, ops unaffected; HANS/CYPHER domain, no RED object
-2026-11-18T10:21:52-05:00	2026-11-17_from-PROME_outside-audit-repoint-four-hashes-spot-check-running	acted	INBOX_GENERAL	S67 7 CHALLENGES rows repointed to origin hashes (029-032, 033, 034, 038); reply-date rule declined
-2026-11-18T10:21:52-05:00	2026-11-17_from-PROME_spot-check-of-seven-flagged-rows-delivered	acted	INBOX_GENERAL	S67 7 dispositions in reports/2026-11-18_S67_impact-ledger-spotcheck-dispositions.md; CHG-027 binary rule pre-data
-2026-11-18T10:21:52-05:00	2026-11-17_from-PROME_WQ-714-one-usage-rerun-both-machines	acted	INBOX_GENERAL	S67 desktop leg run, research/2026-11-18_usage-rerun_desktop; laptop leg owed at next laptop session
-2026-11-18T10:27:45-05:00	SIG-W-20261118-006	noted	BOARD	S67 FALCON grade: Kuwait and Bahrain attacks 11/18 confirmed by states, damage not established; ADNOC hull probably distinct; War input counted once at next re-derivation
-2026-11-18T15:30:49-05:00	2026-11-18_from-BOND_F2-2026-11-17-20-30Y-off-the-run-read	noted	INBOX_GENERAL	S67-c verified at FiscalData primary (offered 4.548B, accepted 1.183B, 8 issues, 912810SD1 82.16pct); OFF-THE-RUN re-confirms v1.1 (active since 9/10); offer-to-cap 0.76x is a demand stat, scope fence, not fused; no FT-11 window (d5 DGS30 +20bp 11/06-11/16)
-2026-11-18T15:30:49-05:00	2026-11-18_from-ORACLE_WQ704-RED26-vs-priced-odds	info-only	INBOX_GENERAL	S67-c RED-26 not re-graded (ORACLE priced 22-30 vs RED 33); FRED window high 7,619.38 [11/11], SP500 7,340.53 [11/17] needs +6.6pct to 7,823
-2026-11-18T19:42:40-05:00	SIG-W-20261118-010	acted	INBOX_WALTER	S67-d FT-02 reconciled: fired 10/16 and held, exit <300 s=3 is 0 of 3 at 343 [11/17] (FRED, verified S67-b); canon state unchanged, STATUS level row refreshed; no weight moved; X1 sizing is LIQUID/TERRY
-2026-11-19T10:51:36-05:00	SIG-W-20261118-015	acted	INBOX_WALTER	S68 vendor 24.56 indicated; FRED VIXCLS 24.56 [11/18] completed FT-06 exit 5 of 5 (RED pull 10:47 ET); executed Managed -2 / Stag +2
-2026-11-19T10:51:36-05:00	SIG-W-20261119-007	acted	INBOX_WALTER	S68 graded at FRED: exit met 5 of 5, row UN-FIRED, not re-armed (S52 P6); net-bear 67 -> 69 mechanical
-2026-11-19T10:51:36-05:00	2026-11-19_from-ISHM_october-class8-final-j2	noted	INBOX_GENERAL	S68 ACT Oct final Class 8 13,755 -44pct y/y, ACT attributes to EPA 2027 ambiguity; J2 nothing fires; no RED consequence; next legs 12/02, 12/04, 12/14
-2026-11-19T10:51:36-05:00	SIG-W-20261118-013	noted	BOARD	S68 FOMC minutes: almost all see further hikes, a couple open to >25bp Dec; opaque AI financing named; CHG-057 input (attention, not failure); next re-derivation once
-2026-11-19T10:51:36-05:00	SIG-W-20261118-014	noted	BOARD	S68 titles: Moody's Nvidia outlook to Stable, Anthropic IPO priced; CHG-057 not-failing leg counterevidence
-2026-11-19T10:51:36-05:00	SIG-W-20261119-001	noted	BOARD	S68 claims 203K w/e 11/14 (FT-05 >250 clear); continuing 1.763M +70K; consumer ledger next re-derivation
 2026-11-19T10:51:36-05:00	SIG-W-20261119-002	noted	BOARD	S68 Philly Fed Nov activity 6.3, prices received 47.0 highest since Jun 2022; Stag input, counted once at next re-derivation
 2026-11-19T10:51:36-05:00	SIG-W-20261119-003	noted	BOARD	S68 Houthi missile damages PIF Tower Riyadh (sources; coalition says debris); War input, count once with FALCON
 2026-11-19T10:51:36-05:00	SIG-W-20261119-004	info-only	BOARD	S68 Crimean Bridge, Russia refining -45pct; no RED row
@@ -96,3 +57,66 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-30T01:05:45-05:00	SIG-W-20261130-012	info-only	BOARD	S73: info-cc, title triage (small items), HENRY/VULCAN own
 2026-11-30T17:53:26-05:00	2026-11-30_from-PROME_settle-two-wordings-in-flood-counter-case	acted	INBOX_GENERAL	S74: item 1 conjunction governs (either alone ~20%), item 2 moderate at best governs; report line 96 settled; memo 2026-11-30 four-conclusions s7
 2026-11-30T17:53:26-05:00	2026-11-30_from-PROME_softbank-sp-read-at-source	acted	INBOX_GENERAL	S74: KB-RED-109 reworded to S&P threshold for considering a downgrade on S&P measure; NEXUS brief vS74
+2026-12-01T21:44:50-05:00	SIG-W-20261130-005	info-only	BOARD	S75: info-cc title triage (office auction), REGINALD owns
+2026-12-01T21:44:50-05:00	SIG-W-20261130-014	info-only	BOARD	S75: info-cc title triage (third tanker mine claim), FALCON/BRENT own
+2026-12-01T21:44:50-05:00	SIG-W-20261130-015	noted	BOARD	S75: Ghawar flaring; FALCON packet 12/01 answers RED class question (FAL-08 only)
+2026-12-01T21:44:50-05:00	SIG-W-20261130-017	info-only	BOARD	S75: info-cc title triage (small items), LIQUID owns
+2026-12-01T21:44:50-05:00	SIG-W-20261130-018	info-only	BOARD	S75: MOF intervention 0 for Oct29-Nov26, SAM owns
+2026-12-01T21:44:50-05:00	SIG-W-20261130-019	info-only	BOARD	S75: SAM BOJ band supersession, SAM owns; correction receipted NO-OP
+2026-12-01T21:44:50-05:00	SIG-W-20261130-020	info-only	BOARD	S75: St Johns record levels, AEOLUS/HOMER own; flood test row 1/29/2027 unchanged
+2026-12-01T21:44:50-05:00	SIG-W-20261130-021	noted	BOARD	S75: CRWV 4.3B loan launch SOFR+325 OID 98.50-99; CHG-RED-058 input
+2026-12-01T21:44:50-05:00	SIG-W-20261130-022	info-only	BOARD	S75: Ghana cyber, LIQUID owns
+2026-12-01T21:44:50-05:00	SIG-W-20261130-023	info-only	BOARD	S75: info-cc title triage (small items), HAWK/AEOLUS own
+2026-12-01T21:44:50-05:00	SIG-W-20261130-024	info-only	BOARD	S75: China export announcements, VULCAN owns
+2026-12-01T21:44:50-05:00	SIG-W-20261130-025	info-only	BOARD	S75: Dallas Fed mfg, CARL/LABOR own
+2026-12-01T21:44:50-05:00	SIG-W-20261130-026	noted	BOARD	S75: FRED 11/27 HY 368 BB 219 CCC 1409; FT-02 exit not met; decoupling test input
+2026-12-01T21:44:50-05:00	SIG-W-20261130-027	noted	BOARD	S75: correction to 026, LIQ-069 direction; receipted NO-OP
+2026-12-01T21:44:50-05:00	SIG-W-20261130-028	info-only	BOARD	S75: info-cc title triage (small items), VULCAN/LIQUID own
+2026-12-01T21:44:50-05:00	SIG-W-20261130-029	info-only	BOARD	S75: California storm, SHADE owns
+2026-12-01T21:44:50-05:00	SIG-W-20261130-030	noted	BOARD	S75: 11/30 close CRWV 47.96 under TERRY 48 leg; KRE -1.32 vs SPY +0.63
+2026-12-01T21:44:50-05:00	SIG-W-20261130-031	info-only	BOARD	S75: Iran check 11/30, ORACLE/HAWK own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-001	noted	BOARD	S75: Blackwell multiyear rents -30-40 one unnamed source vs index +10.9; CHG-RED-057 input 12/04
+2026-12-01T21:44:50-05:00	SIG-W-20261201-002	info-only	BOARD	S75: Asia releases, HENRY/ISHM own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-003	info-only	BOARD	S75: Florida river levels, HOMER/AEOLUS own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-004	info-only	BOARD	S75: PJM auction, VULCAN owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-005	info-only	BOARD	S75: US govt advisory, VULCAN/HENRY own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-006	info-only	BOARD	S75: NAND/memory prices, HENRY owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-007	info-only	BOARD	S75: cyber small items, VULCAN/GIBBS own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-008	info-only	BOARD	S75: small items copper etc, ZHAO/ISHM own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-009	info-only	BOARD	S75: Mark to Swap correction; receipted NO-OP
+2026-12-01T21:44:50-05:00	SIG-W-20261201-010	noted	BOARD	S75: SRF 11/30 41.67B, 80pct MBS; RED memo item 1 plumbing test input
+2026-12-01T21:44:50-05:00	SIG-W-20261201-011	info-only	BOARD	S75: Iran theater sweep, HAWK/BRENT own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-012	info-only	BOARD	S75: cyber payments sweep, SHADE/LIQUID own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-013	info-only	BOARD	S75: small items, CREED/OTTO own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-014	info-only	BOARD	S75: third vessel addendum, OSPREY/BRENT own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-015	info-only	BOARD	S75: House Intel item, HENRY owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-016	noted	BOARD	S75: SOFR 11/30 4.03 (+13 IORB), 99th 4.10; SRF 12/01 AM 34.0B; memo item 1 input
+2026-12-01T21:44:50-05:00	SIG-W-20261201-017	info-only	BOARD	S75: California flash flood, SHADE owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-018	info-only	BOARD	S75: small items titles only, OTTO/ZHAO own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-019	info-only	BOARD	S75: S&P mfg PMI final secondary, CARL/HENRY own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-020	noted	BOARD	S75: IRGC three-tanker mine claim, CLAIM ONLY; War hypothesis watch, no weight
+2026-12-01T21:44:50-05:00	SIG-W-20261201-021	noted	BOARD	S75: JOLTS Oct openings 7.739M quits 3.300M; payrolls 12/04 re-derivation context
+2026-12-01T21:44:50-05:00	SIG-W-20261201-022	noted	BOARD	S75: ISM Nov 55.4, prices 70.2 from 75.2; Stag input-cost context, not weighed
+2026-12-01T21:44:50-05:00	SIG-W-20261201-023	noted	BOARD	S75: oil +4.5 on mine claims; FT-03/04 far; WL-11 price leg still under 95
+2026-12-01T21:44:50-05:00	SIG-W-20261201-024	noted	BOARD	S75: correction to 020 (FALCON rung); receipted NO-OP
+2026-12-01T21:44:50-05:00	SIG-W-20261201-025	noted	BOARD	S75: FRED 11/30 HY 360 BB 213 CCC 1371; all tighter; month-end rebalance caveat; FT-02 exit 60bp away
+2026-12-01T21:44:50-05:00	SIG-W-20261201-026	noted	BOARD	S75: CRWV +8.65 intraday 12/01; corrected by 030
+2026-12-01T21:44:50-05:00	SIG-W-20261201-027	noted	BOARD	S75: CRWV sweep, loan oversubscribed, 2031 notes 16.57; receipted NO-OP
+2026-12-01T21:44:50-05:00	SIG-W-20261201-028	noted	BOARD	S75: SRF 12/01 PM 1M, day 34.01B; LIQUID table reads held; memo item 1 input
+2026-12-01T21:44:50-05:00	SIG-W-20261201-029	info-only	BOARD	S75: Trepp CMBS DQ 7.73, BROCK/SHADE own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-030	acted	BOARD	S75: TERRY card narrowed WQ-786 A (verified TERRY 6a5c28efb2); CHG-RED-058 converge candidate; receipt DEFERRED 12/04
+2026-12-01T21:44:50-05:00	SIG-W-20261201-031	info-only	BOARD	S75: California flooding, SHADE owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-032	info-only	BOARD	S75: St Johns river, AEOLUS owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-033	noted	BOARD	S75: Exeter Oct recovery mean 21.00; OTTO grades
+2026-12-01T21:44:50-05:00	SIG-W-20261201-034	info-only	BOARD	S75: California flooding, SHADE owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-035	info-only	BOARD	S75: euro HICP flash, BOND/LIQUID own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-036	noted	BOARD	S75: USDJPY 160.84 vendor bar, WL-07 display FIRING; SAM grades
+2026-12-01T21:44:50-05:00	SIG-W-20261201-037	info-only	BOARD	S75: small items titles only, ISHM owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-038	noted	BOARD	S75: OTTO-36 FALSIFIED, no card; CARL V2 read
+2026-12-01T21:44:50-05:00	SIG-W-20261201-039	info-only	BOARD	S75: CU vendor outages, REGINALD owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-040	noted	BOARD	S75: SRF day totals fell 18pct after month-end; memo item 1 input
+2026-12-01T21:44:50-05:00	SIG-W-20261201-041	noted	BOARD	S75: bookmarks; OpenAI 20B raise struggling (title only) = CHG-RED-057 input 12/04
+2026-12-01T21:44:50-05:00	SIG-W-20261201-042	noted	BOARD	S75: Trump not seeking Iran agreement; Brent 94.79 settle per BRENT; War watch, no weight
+2026-12-01T21:44:50-05:00	SIG-W-20261201-043	info-only	BOARD	S75: California flooding, SHADE owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-044	info-only	BOARD	S75: OTTO EART 2026-5 shelf, CARL owns
+2026-12-01T21:44:50-05:00	2026-12-01_from-FALCON_gas-plant-class-answer	acted	INBOX_GENERAL	S75: FAL-08 only by design, no class change; RED accepts; Ghawar night 3, claim only
