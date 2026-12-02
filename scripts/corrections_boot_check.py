@@ -204,7 +204,8 @@ def cmd_check(agent, reg_path, rcpt_path, today):
         print(f"  MALFORMED ALL-row {cid}: date_cap MISSING (mandatory per ruling) — flag WALTER")
     if dead:
         print(f"  INFO {len(dead)} dead-at-cap with no receipt from this desk: {', '.join(dead)}"
-              f" — {len(dead_named)} NAMED (still BLOCKING until receipted, WQ-254 D4(a))"
+              f" — {len(dead_named)} NAMED"
+              f"{' (still BLOCKING until receipted, WQ-254 D4(a))' if dead_named else ''}"
               f" · {len(dead_all)} ALL-row (broadcast expired: no warn, no block)")
     if all_warn:
         print(f"  WARN {len(all_warn)} broadcast ALL-row(s) unreceipted (warn-never-block):")

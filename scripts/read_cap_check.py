@@ -1071,7 +1071,8 @@ def check_agent(name, quiet=False, require_manifest=False, charter_mode="unspeci
                 print(f"      ↳ 70–75% BAND — rc 0 and unflagged, and this check CANNOT tell which case you "
                       f"are in: if this surface was JUST ROTATED it is NOT finished and owes {need:,} B more "
                       f"(rule 5 stops at <70% = {thr:,} B); if it has never breached 75%, NOTHING is owed. "
-                      f"Only the owner knows. ⚠️ Headroom to the trigger: "
+                      f"To tell which: `git log --stat -5 -- <this file>` (a recent large shrink is a "
+                      f"rotation). ⚠️ Headroom to the trigger: "
                       f"{int(BUDGET_BYTES * ROTATE_AT) - b:,} B.")
         for r in rows:
             if os.path.join(base, r[1]) not in member_of:

@@ -57,7 +57,13 @@ FLAGS=""
 [ "$BEHIND" != "0" ] && [ "$BEHIND" != "?" ] && FLAGS="$FLAGS [BEHIND origin/master by $BEHIND — local state stale; apply the before-pulling protocol, do NOT auto-pull]"
 [ "$AHEAD" != "0" ] && [ "$AHEAD" != "?" ] && FLAGS="$FLAGS [AHEAD by $AHEAD unpushed commit(s)]"
 [ "$STATUS_RC" -ne 0 ] && FLAGS="$FLAGS [git status FAILED — dirty-tree state UNVERIFIED; do NOT trust 'tree clean', check ownership manually before ANY git op]"
-[ "$DIRTY" != "0" ] && FLAGS="$FLAGS [DIRTY TREE: $DIRTY path(s) — may be another agent's live work; check ownership before ANY git op]"
+# STAGED count (2026-12-01, OTTO fresh-context audit via PROME): porcelain column 1 is the
+# INDEX state; anything there but a space or "?" is staged in the SHARED index, and a commit
+# with no pathspec sweeps it in whoever staged it. Same flag, one more clause; no new gate.
+STAGED=$(printf '%s\n' "$STATUS_OUT" | grep -c '^[^ ?]' || true)
+STAGED_NOTE=""
+[ "$STAGED" != "0" ] && STAGED_NOTE="; $STAGED STAGED in the shared index: a commit without a pathspec would sweep them in"
+[ "$DIRTY" != "0" ] && FLAGS="$FLAGS [DIRTY TREE: $DIRTY path(s)$STAGED_NOTE — may be another agent's live work; check ownership before ANY git op]"
 [ -n "$ENV_FLAG" ] && FLAGS="$FLAGS [env_doctor FAIL — fix/flag before citing FRED-dependent levels]"
 
 if [ -z "$FLAGS" ]; then
