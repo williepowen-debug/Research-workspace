@@ -31,6 +31,7 @@ flowchart LR
         CORAL[CORAL<br/>Florida convergence]
         CREED[CREED<br/>National CRE / CMBS / REIT tape]
         HOMER[HOMER<br/>Housing asset market]
+        KREW[KREW<br/>KRE instrument desk]
     end
 
     subgraph PC[Private credit / insurance]
@@ -100,6 +101,8 @@ flowchart LR
     CREED -->|CRE migrating onto pension balance sheets, info-only| PROME
     OZK -->|single-name print / credit reads| REGINALD
     WAL -->|single-name print / credit reads| REGINALD
+    KREW -->|KRE record brief| REGINALD
+    KREW -->|KRE instrument view| TERRY
 
     BROCK -->|private-credit vehicle stress| SHADE
     SHADE -->|insurer/funding wrapper stress| LIQUID
