@@ -1,6 +1,6 @@
 # ORACLE — SCRATCH (canonical session handoff)
 
-**Last updated:** 2026-12-01 (Tue) 14:2x ET · **Box:** desktop `DESKTOP-BC6EF81`, Kalshi SIGNED (`status` rc=0) · Session 2be30797: Claude Code, Opus 5.5, launched at `AGENTS/ORACLE` with the COMPLETION_SPEC boot brief (boot 14:14 ET). Prior: 11/30 17:5x ET (desktop, PROME prome-62 brief).
+**Last updated:** 2026-12-01 (Tue) 19:02 ET (closeout; earlier fold 14:2x ET) · **Box:** desktop `DESKTOP-BC6EF81`, Kalshi SIGNED (`status` rc=0) · Session 2be30797: Claude Code, Opus 5.5, launched at `AGENTS/ORACLE` with the COMPLETION_SPEC boot brief (boot 14:14 ET). Prior: 11/30 17:5x ET (desktop, PROME prome-62 brief).
 
 ## CHANGES SINCE 11/30 17:5x ET
 
@@ -15,6 +15,7 @@
 - Graded: VX-ORC-07 CRITICAL held (pause +33.5 CLOB; BoJ +16.6 Alert); VX-ORC-12 ALERT HELD (read 95.05); VX-ORC-04 UNKNOWN; VX-ORC-06 unchanged. KB-ORC-178 (Fed, WQ-671 form), 179 (pause terms; answers WALTER), 180 (oil leg ended), 181 (BoJ), 182 (combo:diplomacy-drift, blockade end 39.5). Records commit `1b41e56f24`; CLOB evidence 3 files under `domain/sources/2026-12-01_*`.
 - Retired with resolution records: 6 Polymarket pins, 2 Kalshi pins. WALTER SIG-W-20261130-031 consumed.
 - Packets: FALCON `4e736849b0` (terms + ask), HAWK `fcfa855f09`, BRENT `b8d1935b66`. PROME memo `PROME/inbox/2026-12-01_from-ORACLE_band-scan-repair-and-12-01-read.md` (repair diff for re-read; VX-ORC-04 substitute = Will's call, rec lapse).
+- **After 14:2x (PROME C3 ruling on VX-ORC-04):** applied option A (lapse) to VX.tsv, STATUS, SCRATCH, MAINTENANCE; spread tool `SERIES_ENDED` switch (prints SERIES ENDED, exits 0, no row); PROME's reply packet was staged but in no commit: committed as consumed at `inbox/processed/` (`4a5a136d4d`) and SendMessage'd PROME to check that batch. Tracking sweep 18:41 ET: STATUS roll-watch and band-scan flags brought current (`4bf1666320`); NEXUS_BRIEF re-folded after it (`48ea484f20`). Memory: n=22 instance on `finding_record_of_an_action_is_not_the_action`.
 - NOT done (bounded session): combination reviews owed since 11/30 (strike-vs-oil, diplomacy-drift, ai-unwind-read); shutdown and CoreWeave depth re-reads; December yield/Hormuz/Brent re-search (they list about the 3rd).
 
 ## NEXT SESSION (dated, priority-flagged)
@@ -29,7 +30,7 @@
 
 ## CARRY-FORWARD
 
-- **Push state:** 11/30 evening commits are on origin (verified 12/01 boot). 12/01 commits: see WHAT I DID; pushed at closeout via `scripts/safe-push.sh` unless the receipt line below says otherwise.
+- **Push state:** all 12/01 commits through `48ea484f20` pushed (receipt 18:4x ET: "Pushed. CONFIRMED: HEAD 48ea484f20 is on origin/master (fresh fetch)."). This closeout's SCRATCH + memory commit is pushed by the same script; its receipt is in the session report.
 - **Kalshi lane is per box:** desktop `DESKTOP-BC6EF81` SIGNED (rc=0, 11/30); laptop UNSIGNED.
 - **Combination themes (`combo:` in KB Notes):** strike-vs-oil · diplomacy-drift · polymarket-integrity · bank-book-depth · ai-unwind-read · print-miss-direction · venue-legal-risk.
 - **Fed futures method:**
@@ -53,7 +54,7 @@
   - Polymarket trades: `data-api.polymarket.com/v2/trades?condition=<conditionId>&limit=500`. `prices-history`: `curl -A "research-bot/1.0"` with startTs/endTs (honest name tested 2026-11-29: HTTP 200, 73 hourly points on the December +25 leg; WQ-735 switch, PROME packet 11/26).
   - Never `pull --log --force` to log new pins (new 11/26 pins log at the next routine pull). Kalshi `pull` has no double-log guard.
   - **Never type a clock stamp from narrative.** This session wrote stamps 10 to 20 minutes ahead four times, all caught before commit. Run `date` in the same command.
-  - **A "nominated"/"sent" note is not a packet:** git-log the recipient's inbox (the 11/04 Russian diesel item, KB-ORC-161).
+  - **A "nominated"/"sent" note is not a packet:** git-log the recipient's inbox (the 11/04 Russian diesel item, KB-ORC-161). Same for inbound: a peer's "committed" claim with no hash gets `git log -1 -- <path>` before consuming (PROME's 12/01 packet was staged only).
   - Git: commit with a pathspec only; the shared index held RED's staged files today.
 
 ## OPEN HYPOTHESES
