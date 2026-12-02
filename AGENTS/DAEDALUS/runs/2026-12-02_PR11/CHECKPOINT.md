@@ -30,13 +30,17 @@
 | B | TERRY, RED, NEXUS, HENRY, LABOR, CARL | DELIVERED 16:07 ET, `reader_B.md` 39,604 B, ends `END OF REPORT`; helper ended. Verdicts as delivered (not yet verified at the artifact): TERRY, RED, NEXUS, LABOR retain; HENRY retain L4; CARL raise to L5 / M proposed |
 | C1 | REGINALD, LIQUID, BROCK, GIBBS, OZK | DELIVERED by 16:18 ET, `reader_C1.md` 37,244 B, ends `END OF REPORT`; helper ended. As delivered: REGINALD, LIQUID, BROCK, OZK retain L4 / H; GIBBS retain L2, Conf M to H proposed |
 | C2 | WAL, FLG, CREED, SHADE | DELIVERED by 16:18 ET, `reader_C2.md` 36,599 B, ends `END OF REPORT`; helper ended. As delivered: WAL L4 / M, FLG L4 / M, CREED L4 / H retain; SHADE raise L3 / H to L4 / M proposed |
-| D1 | VIOLET, BRENT, SAM, BOND, ZHAO | launched 16:16 ET |
-| D2 | HANS, VULCAN, WATT, MIDAS, FERT | launched 16:18 ET |
-| E | CYPHER, FALCON, HAWK, OSPREY, YURI, ISHM | launched 16:18 ET |
-| F | OTTO, CORAL, MARCO, AEOLUS, HOMER, CRUISE | not launched |
+| D1 | VIOLET, BRENT, SAM, BOND, ZHAO | DELIVERED 16:23 ET, `reader_D1.md` 35,098 B; helper ended. As delivered all retain; DAEDALUS adjudicated BRENT L5 / M to L4 / M (reader called the L5 leg borderline and left it to DAEDALUS) |
+| D2 | HANS, VULCAN, WATT, MIDAS, FERT | DELIVERED 16:25 ET, `reader_D2.md` 39,554 B; helper ended. All retain |
+| E | CYPHER, FALCON, HAWK, OSPREY, YURI, ISHM | DELIVERED 16:26 ET, `reader_E.md` 39,719 B; helper ended. As delivered all retain; DAEDALUS made the one read the reader named for YURI and raised it L2 / M to L3 / M |
+| F | OTTO, CORAL, MARCO, AEOLUS, HOMER, CRUISE | launched 16:23 ET |
+
+**Map state (16:27 ET):** 35 rows re-cut from `recut_AB.json`, `recut_C.json`, `recut_D1.json`, `recut_D2.json`, `recut_E.json` by `apply_recut.py` (before-image of each row appended to `FLEET_MAP_HISTORY.tsv` first). Level or confidence changes so far: CARL L4 / H to L5 / M, SHADE L3 / H to L4 / M, YURI L2 / M to L3 / M, BRENT L5 / M to L4 / M, GIBBS L2 Conf M to H. Still on their 11/18 rows: OTTO, CORAL, MARCO, AEOLUS, HOMER, CRUISE (reader F), RAV, and DAEDALUS (11/30). Directory NOT yet regenerated.
+
+**Profile drafters:** HENRY launched 16:25 ET, OSPREY 16:27 ET, under `PROFILE_REFRESH_BRIEF.md`; drafts land in `profiles/_drafts/`.
 
 **Memory rule (PROME 16:01 ET):** each helper is its own process of about 350 MB on a 10.9 GB machine with nine desks live. At most three helpers at once; `free -m` available at or above 2,500 MB before each launch; end each helper when it delivers.
 
 ## Not done yet
 
-Reader cohorts C1 to F; verification of every grade change at the artifact; map re-cuts and HISTORY rows; directory regeneration; profile dispositions (PROME asked 16:02 ET for a priority order for the 23 whole refreshes); 3c distillation (`memory_citation_census.py` is NOT to be run in its 11/18 form: it held 6.8 GB); the review record `upgrades/PRODUCTION_REVIEW_2026-12-02.md`; REGISTRY clock.
+Reader F; the six F rows, RAV and DAEDALUS's own row; directory regeneration; profile drafts checked and installed (order: oldest body first); one packet to PROME with the cross-desk observations; 3c distillation (`memory_citation_census.py` is NOT to be run in its 11/18 form: it held 6.8 GB); the review record `upgrades/PRODUCTION_REVIEW_2026-12-02.md`; Run Log row; REGISTRY clock.
