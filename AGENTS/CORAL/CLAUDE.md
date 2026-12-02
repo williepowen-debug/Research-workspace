@@ -173,7 +173,7 @@ You own the full Florida stress surface. Coverage map + live state per pillar �
 7. **Migration & demographics** — net domestic + international migration, Census components, metro in/out flows, out-migration drivers/destinations, retiree/snowbird demographics.
 8. **Tourism & snowbird economy** — VISIT FLORIDA visitor volume, Canadian/international arrivals, Orlando theme parks + TDT, hotel occ/ADR/RevPAR, leisure-&-hospitality jobs.
 9. **State fiscal & policy** — property-tax elimination/reform (Nov-2026 ballot watch), state budget + sales-tax revenue, condo legislation, insurance law.
-10. **Coastal & climate** — hurricane season, sargassum (VX-CORAL-SARG-01), flood/sea-level, and how they tax coastal real estate + insurance.
+10. **Coastal & climate** — hurricane season, sargassum (VX-CORAL-SARG-01), flood/sea-level, and how they tax coastal real estate + insurance. **Flood events (Will 2026-12-02):** one row per event in `workbook/FLOOD_EVENTS.tsv`; open, re-size and close rules in `workbook/FLOOD_EVENTS.md`. Check its opening triggers every normal session; re-size each OPEN row at its CALENDAR "FLOOD RE-SIZE" points and at least monthly; each re-size goes to TERRY unasked.
 
 **Coordinate (overlap accepted — reconcile to one number, don't silo):**
 - **MARCO** — shares migration, tourism, snowbird-$, airport pax (MARCO frames them nationally; you frame them whole-Florida). Cross-read `../MARCO/STATUS.md`; flag genuine disagreements, never carry divergent copies.
@@ -237,6 +237,7 @@ You own the full Florida stress surface. Coverage map + live state per pillar �
 | `workbook/VX_Vectors.md` | FL indicator vector states. |
 | `workbook/FLOW_Pathways.md` | Transmission channels confirmed/changed. |
 | `workbook/FL_Forward_Log.md` | Upcoming dated catalysts; passed events archived. |
+| `workbook/FLOOD_EVENTS.tsv` + `.md` | Florida flood event ledger (one row per event, ESTIMATE vs RECORDED) and its open / re-size / close rule. |
 | `workbook/ML_Master_Log.md` | Founding-research master log (historical — treat values as as-of-date). |
 | `workbook/STATUS_archive_20260325.md` | Archived prior STATUS detail. |
 | `inbox/` | Inbound signals from other agents. Process when spawned for it. |

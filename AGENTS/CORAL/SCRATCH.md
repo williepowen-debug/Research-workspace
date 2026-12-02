@@ -18,10 +18,13 @@
 4. Packets: WALTER (FLOOD_LINES rows SNFF1 9.5, ASTF1 4.5, owner CORAL, wake YES), DAEDALUS (sweep #4 reply; DAEDALUS filed it c2bc5c9afe; line refs moved after, told by message), MARCO (one figure), TERRY (facts, no card). Commit 4029ccf9f1.
 5. Read-cap rotation: STATUS 94% → 74% (§ AS0, 52 lines verbatim, no future date dropped), MEMORY 94% → 58% (`archive/MEMORY_ROTATED_20261202.md`), CALENDAR 90% → ~53% (`archive/CALENDAR_RESOLVED_ROTATED_20261202.md`), NEXUS_BRIEF 70%.
 6. KB ML-CORAL-218 to -221; MEMORY finding (withdrawn NWS rows); `registry/READS_DECLARATION.tsv` (26 rows + attestation).
+7. 17:14–17:19 ET: damage sizing for Will (17:13 ET via PROME): ~$0.4B ($0.15–1.3B) ESTIMATE, memo `PROME/inbox/2026-12-02_from-CORAL_flood-damage-sizing.md`, § AS5, KB -222, AEOLUS one-figure packet (e335dee960). Wording fix sent to PROME: "54% outside mapped zones" means rated zone X, outside the HIGH-RISK zones.
+8. 17:24 ET on Will's 17:23 word: standing flood ledger `workbook/FLOOD_EVENTS.tsv` (FL-FLOOD-2026-11 OPEN, Ian 2022 HISTORY) + rule `workbook/FLOOD_EVENTS.md`; CALENDAR "FLOOD RE-SIZE" points; charter pillar-10 cadence line (own-charter edit, PROME verifies).
 
 ## NEXT SESSION / OWED
 
 - **≈12/05 (D:L1244):** DeLand crest (fc 6.6 12/04), Cocoa fall (fc 17.2 at 12/09), Sanford flat to 12/09. Wake earlier only on Sanford ≥9.5 or Astor ≥4.5 (now in WALTER's list), water entering a named building, or household aid for Seminole, Volusia or Lake.
+- **~12/09–12/16:** FLOOD RE-SIZE 1 for FL-FLOOD-2026-11 (IHP inspections, NFIP past 11/16) → update row, note to TERRY, one figure with AEOLUS (AEOLUS hazard reply pending). PROME DOCKET row 12/16.
 - **12/04 D:L784:** trigger re-base is PROME's; CORAL has nothing new beyond § AS3.
 - **12/10:** MSI #18. Pending Will: the same-data-date build rule for GATE-CORAL-MSI-01 (proposed via PROME memo 12/02).
 - Carried: county agendas (Seminole, Volusia, Lake); IHP dollars after inspections; NFIP reload; OIR 2026-109 (needs OCR); Citizens December board date; FDIC P&A posting (United Fidelity); Pembroke Lakes; ATTOM refresh; Juno Trail county; STATUS still 74% (STOP is 70%; remainder is the governing MSI letter and live rows).
