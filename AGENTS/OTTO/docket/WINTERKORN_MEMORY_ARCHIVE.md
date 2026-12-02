@@ -340,7 +340,7 @@ Plus 1 NOT proposed (per scope convention): **ABS new-issue pricing windows (EAR
 | 11-05 FB criminal (Caproni; adjournment) | APPLIED: same WALTER drop, ML-OTTO-359, STATUS 2/9 row |
 | 11-05 FB Ch.7 | APPLIED: ML-OTTO-360 |
 | 11-05 Tricolor criminal + SEC | APPLIED: ML-OTTO-361; SEC case stayed 11/09 (ML-OTTO-387) |
-| 11-05 Weil wind-down | NO-OP: a law firm's wind-down meets no OTTO trigger row; checked 12/01, WALTER holds no Weil record; not routed |
+| 11-05 Weil wind-down | NO-OP: a law firm's wind-down meets no OTTO trigger row; checked 12/01, WALTER holds no Weil record. Handed to WALTER for routing 12/01 at PROME's request (`AGENTS/WALTER/inbox/SIG-OTTO-WALTER-20261201-weil-wind-down-handoff.md`, 94d02c2c29); NO-OP for OTTO only |
 | 11-05 STATUS-SYNC | APPLIED s041 (CALIBRATION 11/05 grade) |
 | 11-05 BASELINE AUDIT delta | CARRIED: NEXT RUN HINTS item 6, December audit; graded in CALIBRATION 11/05 |
 | 11-05 SPEC ERRATA | APPLIED to the spec universe table; the Verita recipe is moot (blocked 12/01); CATALYSTS size: this line first said it "stays on STALE_PUNCHLIST", which was false (no row existed); row added 12/01 21:17 ET (STALE_PUNCHLIST #24) |

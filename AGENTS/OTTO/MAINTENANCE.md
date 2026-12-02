@@ -25,7 +25,7 @@ routine content edits. Archive to `archive/` if it grows past ~300 lines (SAM ca
 
 ### 2026-12-01 s052 — charter history moved out verbatim (DAEDALUS changelist item 7, Will "yes" 21:07 ET)
 
-**Trigger:** charter at 48,965 of 50,000 B. **What changed:** the blocks below left `CLAUDE.md` byte-for-byte, each replaced by a one-line pointer here; no rule changed. **Boot-impact:** none. **Lessons:** history kept inside a charter crowds out the next rule.
+**Trigger:** charter at 48,965 of 50,000 B. **What changed:** the blocks below left `CLAUDE.md` byte-for-byte, each replaced by a one-line pointer here. **Boot-impact:** none was claimed, and that was wrong: ⚠ CORRECTED 2026-12-01 21:2x ET (PROME charter read, B1, `PROME/reports/2026-12-01_otto-tuneup/CHARTER_READ.md`): the retired tree held the charter's only statement that `board_log.tsv` gets one row per packet consumed, so that rule left the boot path. Restoration is drafted and waits on Will's WQ-802 ruling (inbox wording, B2). **Lessons:** history kept inside a charter crowds out the next rule.
 
 #### 2026-12-01 charter history
 
