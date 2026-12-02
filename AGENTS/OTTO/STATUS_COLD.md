@@ -1083,3 +1083,21 @@ funding (Jul 4 — BBB spreads tightened, issuance robust) and bank contagion (A
 ## 31. December1 s054 rotation (verbatim; hot STATUS wins)
 
 > **s052 (12/01, evening):** desk tune-up with PROME and DAEDALUS; no score moved, composite 32. Tricolor 11/30 vehicle-sales deadline passed with no extension motion on the docket (Will's own-browser export; outcome of sales UNKNOWN; ML-413). Shelf monitor re-run 21:38 ET: 8/8 shelves have a 2026 vintage (ML-414). Charter v3.2 plus WQ-802 A (inbox drained at every startup); a second WQ-802 edit is drafted, NOT applied, awaiting Will (`research/2026-12-01_tuneup/CHARTER_DRAFT_WQ802.md`). WINTERKORN memory under cap; its 12/04 spawn brief must forbid Verita.
+
+> **s053 (12/01, late):** boot audit on Will's ask (`research/2026-12-01_boot-audit/AUDIT.md`); NY Fed Q3 auto flow into 90+ 3.02% corrected: highest since 2010 Q1, **not** a series high (NEXUS review; ML-415; WALTER correction drop). Then, on Will's word: the second WQ-802 charter edit (default pull rule; PROME's third read done, `93683ba78f`) and audit fixes F2/F3/F6 (countdown reads dated outcomes in notes; boot footer; MEMORY Verita history fenced). No score moved; composite 32. Three packets left for next session: PROME's ONE_LIST (`PROME/reports/2026-12-01_otto-tuneup/ONE_LIST.md`, merges DAEDALUS, the read of the 29 closures and CATO's review), PROME's 29-closures packet, NEXUS's intake review (items 2 to 7 open). s051 pointer cold §30.
+
+| 2026-11-30 (Mon) | Year-end follow-up OTTO-11/-12 · Tricolor Vehicle Sales Deadline (Dkt 1467) | ✅ OTTO-11/-12 swept 12/01. Sales deadline passed with no extension sought (docket list via Will, ML-413); unsold tail unknown |
+
+> **s054 (12/01, late):** second boot audit (`research/2026-12-01_boot-audit/AUDIT_2.md`); on Will's word, boot summary now shows every row within 5 trading days and FAILs on a producer error. Inbox drained, 4 packets (`research/2026-12-01_inbox-drain/DISPOSITIONS.md`): ML-402's 'every party except Manheim' sentence corrected (ML-416); Superior Risk Solutions, a noteholder plaintiff added 8/21, is an OTTO-33 candidate, not graded, reading ruling asked of PROME (ML-417); Rakoff dismissed the noteholder suit against JPM/BCS/FITB, judgment 7/20 (ML-418); First-Citizens in First Brands is not a new bank name (ML-419); Chu NPA witness unnamed, trigger not fired (ML-420). No score moved; composite 32. CourtListener docket pages and NYSCEF block this box (12/01); feeds and RECAP worked. s052 pointer cold §31.
+
+BOTTOM LINE (tail, s051): Earlier session clauses → cold §23–26. s051: Exeter recovery stayed weak for a second month (October mean 21.00); OTTO-36 FALSIFIED; recovery row 🔴, no matrix score moved. Evening sweep: EART 2026-5 on file (halt candidate retired); Vroom let a $200M warehouse lapse; Tricolor's claims-agent site now blocks this box.**
+
+## KEY DOCS
+
+`thesis/` (THESIS · PREDICTIONS · CHANGELOG) · `docket/CATALYSTS.tsv` · `workbook/` · `research/outputs/` · `TRADE.md`. Older KEY DOCS → `STATUS_COLD.md` §11.
+
+> Five-name lender watchlist, no current rating colour → verbatim `STATUS_COLD.md` §23 (s044); older rows cold §15/§19.
+
+CRITICAL TIMELINE header clause (s054 rotation): Pre-fire verified by WINTERKORN 11/27 for rows 11/27–12/11 (2 revisions: Ares 11/30 → 12/30, Goodgame 12/04 → 2027-05-18). Settled rows → `docket/CATALYSTS_ARCHIVE.tsv`; dispositions at `research/2026-10-19_quickwins/calendar_dispositions.tsv`.
+
+| Carvana 10-K delayed or GT resigns | ❌ not fired; Q3 10-Q on time 10/28. Full row cold §23 |
