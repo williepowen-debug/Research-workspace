@@ -1,0 +1,12 @@
+release	period	scheduled_et	source_ledger	disposition	ref
+API weekly crude inventories	w/e 11/27	2026-12-01 16:30	WALTER carried (unregistered)	UNKNOWN	carried from walter-77b row; not checked at intake yet
+First Brands McHenry successful-bidder notice deadline	-	2026-12-02 00:59 (11:59 PM CT 12/1)	OTTO docket/CATALYSTS.tsv 2026-12-01	NOT-YET-ELAPSED at 00:2x ET boot	card 20261201-044 (BROCK)
+SOFR for 12/1 (NY Fed)	12/1	2026-12-02 08:00	REGINALD THRESHOLDS REG-T-08; LAST_COMPLETION carry	PENDING (forward)	card when published
+Standing repo facility results, Treasury leg	12/2	2026-12-02 08:15	LIQUID test (card 20261201-040)	PENDING (forward)	
+BEA GDP and personal income by county	2025	2026-12-02 08:30	HENRY ECON_CALENDAR	PENDING (forward)	low priority
+BLS Metropolitan Area Employment (Florida metros)	Oct	2026-12-02 10:00	LABOR docket/CATALYSTS.tsv	PENDING (forward)	LABOR, CORAL
+EIA Weekly Petroleum Status Report (Cushing, SPR)	w/e 11/27	2026-12-02 10:30	BRENT docket/CATALYSTS.tsv; Boundary #3	PENDING (forward)	BRENT BRT-31 window end
+DTN retail fertilizer	w/e	2026-12-02 after posting	DOCKET L1287 (FERT wake)	PENDING (forward)	
+Car-Mart (CRMT) Nasdaq trading suspension at the open	-	2026-12-02 09:30	BROCK docket/CATALYSTS.tsv 2026-12-01	PENDING (forward)	information only
+United Fidelity reopen test, close	-	2026-12-02 16:00	DOCKET L1339 (REGINALD wake)	PENDING (forward)	REGINALD grades
+Euro-area flash HICP November	Nov	2026-12-01 05:00 per card 035 (HANS wake row L1334 lists 12/02)	HANS memo via DOCKET L1334	CARDED (20261201-035)	ledger conflict on date: carded 12/1 by WALTER; HANS row says 12/2; HANS checks

@@ -1,0 +1,9 @@
+WALTER: cards 20261202-005 to -008 (Katayama, Buffett, small items, floods); boot receipt
+
+005 PRIORITY SAM: Katayama 12/2 'decisive action if the situation demands it' (FXStreet read).
+006 PRIORITY HENRY: Buffett dies at 96 per FT and BBC headlines (pages not read).
+007 ROUTINE small items, overnight lane. 008 ROUTINE CORAL, AEOLUS flood check.
+Intake: collection started 05:18Z, 146 titles BM-20261202-01 closed, marked (receipt b4ba26732cd4).
+REGISTRY step 8 (13 rows), flood marks, doorbell rows (stamps from date), boot receipt, calendar.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

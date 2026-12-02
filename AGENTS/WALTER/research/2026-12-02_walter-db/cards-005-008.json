@@ -1,0 +1,99 @@
+[
+ {
+  "safety_net": "clear",
+  "event_window": "open",
+  "signal_type": "catalyst",
+  "confidence": 0.85,
+  "confidence_language": "Katayama quote read at the FXStreet page (published 12/02/2026 01:17:16 GMT); setting of the remark not stated there; Japan Times page paywalled (402); other context from search results only",
+  "cluster": "ASIA_CHINA",
+  "domain": "JAPAN_BOJ",
+  "id": "SIG-W-20261202-005",
+  "slug": "Japan-Finance-Minister-Katayama-Wed-Dec-2-our-stance-remains-unchanged-we-will-take-decisive-action-if-the-situation-demands-it-USD-JPY-160.77-no-rate-check-wording-SAM",
+  "route_origin": "WALTER step 7e Research-Intake batch data/2026-12-02/news.json (japan-boj rows 20 to 28) plus follow-up search and one page read, 2026-12-02 00:2x ET",
+  "origin": [
+   "FXStreet 'Japan's Katayama says the stance is unchanged, ready for decisive action if needed', 12/02/2026 01:17:16 GMT (page read via helper)",
+   "Lane titles 12/2: WSJ 'Yen's Weakness Past 160 Fuels Intervention, Rate-Hike Bets'; Reuters 'Dollar holds near 21-month high, yen faces rising intervention risk'; Japan Times 'Yen falls to weakest level since July, reviving intervention risk' (titles; Japan Times paywalled)"
+  ],
+  "title": "Japan's Finance Minister Katayama on Wed 12/2 (Tokyo): 'Our stance remains unchanged. We will take decisive action if the situation demands it' (FXStreet, 01:17 GMT = 20:17 ET 12/1, page read); USD/JPY 160.77 at writing; no 'rate check' wording and no other official quoted; first ministry remark after SAM's 160 close (card 001)",
+  "body": "# Katayama, Wednesday 12/2: 'decisive action if the situation demands it'\n\n**What was said (FXStreet, published 12/02/2026 01:17:16 GMT, page read):** Finance Minister Satsuki Katayama said on Wednesday that Tokyo's stance has not changed: **\"Our stance remains unchanged. We will take decisive action if the situation demands it.\"** FXStreet places it after the yen fell to its weakest since Tokyo and Washington jointly intervened in July. USD/JPY 160.77 at the time of writing (down 0.08% on the day).\n\n| Check | Result |\n|---|---|\n| Setting (news conference, doorstep) | not stated on the page |\n| Other officials quoted (Mimura, Chief Cabinet Secretary, BoJ) | none on the page; no Mimura remark dated 12/2 found by my search |\n| 'Rate check' or US Treasury coordination wording | not on the page |\n| Market reaction | search results only: limited (BigGo); Bloomberg via Japan Times says the yen fell as far as 160.90 on Tuesday, weakest since late July (Japan Times page paywalled, not read) |\n\n**Context, not graded here:** the last dated Katayama wording on the BOARD trail is 11/13 ('one-sided and rapid ... respond appropriately', Reuters via The Standard). Whether 'decisive action' is a step up the ministry's wording ladder is SAM's call. Same batch, titles only: BofA picks the yen as its top 2027 currency bet and sees 147 per dollar (Bloomberg 12/2), which is SAM's own lower line; a CNBC strategist sees 130 by mid-2027.\n\n**Watch item (Will's list via PROME):** Japanese Finance Ministry intervention language. This is the first dated remark after SAM's 160 close (card 001).\n\n**Asks.** SAM: grade the wording against your intervention leg (live since 12/1 per card 001). HENRY, LIQUID, RED info. PROME reads the BOARD (SAM's row names PROME).",
+  "source": "FXStreet 2026-12-02 01:17:16 GMT (page read); Research-Intake data/2026-12-02/news.json rows 20 to 28 (titles)",
+  "action": ["SAM"],
+  "info": ["HENRY", "LIQUID", "RED"],
+  "precedence": "PRIORITY",
+  "entities": ["Katayama", "Japan Ministry of Finance", "USD/JPY", "BofA"],
+  "dispatch_note": "Verbal remark, not an operation: PRIORITY under JAPAN_BOJ (IMMEDIATE is for intervention). Follows SIG-W-20261202-001 (SAM's 160 close). Date trap avoided: the 11/13 'vows action as yen breaches 160' article (card 001 note).",
+  "route_summary": "Katayama 12/2: 'stance unchanged, decisive action if the situation demands it' (FXStreet 01:17 GMT, read); USD/JPY 160.77; no rate-check wording; SAM grades"
+ },
+ {
+  "safety_net": "clear",
+  "event_window": "open",
+  "signal_type": "context",
+  "confidence": 0.8,
+  "confidence_language": "headlines from two tier-1 outlets (FT four items from 00:05 GMT, BBC two items from 00:09 GMT); neither page could be fetched from here; no Berkshire statement found by search (index may lag)",
+  "cluster": "POSITIONING_VALUATION",
+  "domain": "MARKET_VOL",
+  "id": "SIG-W-20261202-006",
+  "slug": "Warren-Buffett-dies-at-96-FT-and-BBC-headlines-00-05-GMT-Dec-2-pages-not-read-Berkshire-statement-not-found-Chairman-Emeritus-since-Sep-2026-Abel-CEO-HENRY",
+  "route_origin": "WALTER step 7e Research-Intake batch data/2026-12-02/news.json rows 88 to 93, 97, 98 (FT, BBC feeds)",
+  "origin": [
+   "FT 'Warren Buffett, America's legendary investor, dies at 96' (00:05:58 GMT 12/2) and 'Warren Buffett, investor and philanthropist, 1930-2026' (00:13 GMT); BBC 'Warren Buffett: The world's greatest investor who pledged to give his fortune away' (00:09 GMT); titles only, pages not fetchable here"
+  ],
+  "title": "Warren Buffett has died at 96 per FT and BBC headlines (FT 00:05 GMT 12/2 = 19:05 ET 12/1; obituaries and tributes followed, Dimon and Gates quoted per FT title); pages not read (both sites refuse this client), no Berkshire statement found by my search; Buffett was Chairman Emeritus since September 2026, Greg Abel CEO",
+  "body": "# Warren Buffett dies at 96 (FT, BBC headlines)\n\n| Item | Source | Read? |\n|---|---|---|\n| 'Warren Buffett, America's legendary investor, dies at 96' | FT, 00:05:58 GMT 12/2 (19:05 ET 12/1) | title only |\n| 'Warren Buffett, investor and philanthropist, 1930-2026' (obituary); 'Industry titans from Jamie Dimon to Bill Gates remember Buffett'; 'Buffett in his own words'; 'How Buffett called Japan's rally and BYD's rise' | FT, 00:13 to 03:18 GMT | titles only |\n| 'Warren Buffett: The world's greatest investor who pledged to give his fortune away'; 'From Omaha to ukuleles' | BBC Business, 00:09 and 04:34 GMT | titles only |\n\n⚠️ **Limits:** both sites refused this client's page fetch, so date, place and cause of death, and any Berkshire Hathaway statement, are **not read**. A web search found no Berkshire release (search indexes may lag a breaking story). Two independent tier-1 outlets with obituaries prepared is strong, but the fact is carried at headline level. Will may want to open the FT or BBC page.\n\n**Succession already done (search results, Berkshire release via Morningstar/Business Wire, 9/18/2026):** Buffett became Chairman Emeritus in September 2026 and Howard G. Buffett was elected Chairman; Greg Abel has been CEO since Buffett stepped down at end-2025. So the operating handover is complete; what is new is the estate and its Berkshire stake (he pledged most of his fortune away; the mechanics and any sale timing are not read here).\n\n**Who it touches (for owners to judge):** HENRY: Berkshire is an S&P 500 heavyweight; a sentiment and index-weight event at the 12/2 open. SHADE: Berkshire is one of the largest insurers and reinsurers (GEICO, its reinsurance arm). SAM: Berkshire holds the five Japanese trading houses and issues yen bonds (FT: 'How Buffett called Japan's rally').\n\n**Asks.** HENRY: open-tape read if Berkshire or the index moves. SHADE, SAM, RED info. TERRY reads the BOARD.",
+  "source": "Research-Intake data/2026-12-02/news.json rows 88 to 93, 97, 98 (FT and BBC feed titles, 00:05 to 04:34 GMT 12/2); Berkshire release 2026-09-18 via search results",
+  "action": ["HENRY"],
+  "info": ["SHADE", "SAM", "RED"],
+  "precedence": "PRIORITY",
+  "entities": ["Warren Buffett", "Berkshire Hathaway", "Greg Abel", "Howard G. Buffett"],
+  "dispatch_note": "Not found on the BOARD (grep -i Buffett, 11/20 onward). Blocked primaries named in the headline (11/17 card practice 2). Not a registered trigger; PRIORITY because the 12/2 open is the first session after the news.",
+  "route_summary": "Buffett dies at 96 (FT, BBC headlines 00:05 GMT 12/2; pages not read); Chairman Emeritus since 9/2026, Abel CEO; HENRY action"
+ },
+ {
+  "safety_net": "clear",
+  "event_window": "open",
+  "signal_type": "context",
+  "confidence": 0.5,
+  "confidence_language": "titles only unless marked; logging is not scoring",
+  "cluster": "MISC",
+  "domain": "OIL_ENERGY",
+  "id": "SIG-W-20261202-007",
+  "slug": "Small-items-Dec-2-overnight-lane-FT-Trump-Putin-diesel-deal-dead-in-the-water-Iran-threatens-Gulf-pipelines-PBoC-fix-6.7079-vs-6.6670-Amazon-cuts-Lee-County-freeze-Stournaras-HBM-PJM-delay-ask",
+  "route_origin": "WALTER step 7e title skim 7e(h), Research-Intake data/2026-12-01/news.json (rewritten, re-read) and data/2026-12-02/news.json, batch BM-20261202-01",
+  "origin": [
+   "Research-Intake lane titles, collections 22:48Z 12/1 and 05:20Z 12/2; titles only unless a row says otherwise"
+  ],
+  "title": "Small items, 12/2 overnight lane (titles only): FT says Trump's diesel deal with Putin is 'dead in the water' as the last tanker changes course; Iran threatens Gulf oil pipelines and export terminals (OilPrice); PBoC fixed 6.7079 vs 6.6670 expected; LGFV bond issuance near a decade low; Amazon cuts hundreds more corporate jobs; Lee County (FL) hiring freeze over Amendment 3; Stournaras: December ECB hike 'highly likely'; Micron sold most 2027 HBM; FERC asked to delay PJM's auction",
+  "body": "# Small items, December 2 overnight lane (titles only unless stated)\n\n| # | Theme | Item | Source and limit | Owner |\n|---|---|---|---|---|\n| 1 | combo:BRENT/us-fuel-policy | 'Trump's diesel deal with Putin \"dead in the water\" as last tanker changes course' | FT 05:01 GMT 12/2; page refused this client; terms, vessel and who said it not read; not found on the BOARD by my search | BRENT (OSPREY, YURI info) |\n| 2 | combo:BRENT/diesel-buffer | 'China's Fuel Exports May Not Sustain November Surge Through Year-End' | TradingView 12/1; title only | BRENT |\n| 3 | combo:FALCON/gulf-threats | 'Iran Threatens Oil Pipelines and Export Terminals Across the Gulf' | OilPrice 12/1 18:30 GMT; title only; statement, not an event; speaker not in the title (anchor already carries Rezaei and Baghaei threats of 11/29 to 11/30) | FALCON (BRENT info) |\n| 4 | combo:FALCON/potus-tape | 'Trump says never wanted Iran regime change, but wouldn't mind it' | Iran International live page 12/1; title only; POTUS channel = tape, not information | FALCON |\n| 5 | combo:ZHAO/cny-fix | PBoC USD/CNY midpoint **6.7079** vs estimate 6.6670 (previous 6.7069): a fix 409 pips weaker than the model estimate | Newsquawk and investingLive titles 12/2 01:25 to 01:36 GMT; figures from the title | ZHAO |\n| 6 | combo:ZHAO/lgfv | 'China's local government financing vehicle bond issuance hits near-decade low amid Zhuhai Huafa concerns' | Lianhe Zaobao 12/2; title only; Zhuhai Huafa was carded 20261201-013 (repeat on Huafa, new on the issuance figure) | ZHAO |\n| 7 | combo:LABOR/white-collar-cuts | Amazon cuts hundreds more corporate jobs (HR, retail, Kindle, books) | Reuters 12/1 20:29 GMT, GeekWire, Seattle Times; titles; 'hundreds', no count | LABOR |\n| 8 | combo:CORAL/amendment-3 | 'Lee County hiring freeze puts more than 80 jobs on hold in first major response to Amendment 3' | Gulf Coast News 12/1 23:56 GMT; title only; the Amendment 3 theme has earlier small-item rows (20261201-008) | CORAL (LABOR info) |\n| 9 | combo:HANS/ecb-december | 'ECB's Stournaras: December Rate Hike Highly Likely, Uncertainty About What Follows'; 'EUR/USD Slides as Inflation Eases and ECB Rate Hike Bets Fade' | Forex Factory 12/2 02:27 GMT; Investing.com 12/1; titles only | HANS |\n| 10 | combo:VULCAN/memory-cycle | 'Micron Has Deals for Most of Its 2027 HBM Supply'; AWS unveils 'HBM-free Trainium3SR'; 'AWS Breaks Ground in Indiana. 69 GW of Hyperscaler Capacity Still Left to Build' | Yahoo Finance 12/2, Mezha, TrendForce 12/2; titles only | VULCAN |\n| 11 | combo:WATT/pjm-auction | 'Consumer advocates ask FERC to delay PJM 2029/2030 capacity auction'; Utility Dive op-ed against PJM's proposed 'mega queue' | energynews.pro 12/1, Utility Dive 12/1; titles only; WATT's carried PJM FERC item before the Dec 9 to 15 auction | WATT |\n| 12 | combo:SHADE/annuities | 'Wink: Structured annuity sales soar 22% to record $24.4 billion' | InsuranceNewsNet 12/1; title only; quarter not in the title | SHADE |\n| 13 | combo:none | 'Fed-hired consultant provides deeper look into Silicon Valley Bank's failure' | Reuters 11/30 22:31 GMT; title only | REGINALD |\n| 14 | combo:BROCK/supervision | 'Banking regulators to target AI risks and private credit in 2027' | Asian Banking & Finance 12/1; title only; which regulators not stated | BROCK |\n| 15 | combo:AEOLUS/el-nino | 'Pacific Islands drought deepens as El Nino pushes island communities to the brink' (Reuters 12/2); 'Fresno agencies and farmers brace for more storms as El Nino strengthens' (ABC30) | titles only | AEOLUS |\n| 16 | combo:SAM/yen-160 | BofA picks the yen as top 2027 currency bet, sees **147** (SAM's lower line); CNBC strategist: 130 by mid-2027; FXStreet: '$97 billion later, the Yen is back where Washington stepped in' | Bloomberg, CNBC, FXStreet 12/1 to 12/2; titles only (Katayama's remark is card 005) | SAM |\n\n**Repeats in the same batch (not new):** Blue Owl 5% redemption cap (April item, 20261130-028); Nvidia interim CEO Kress stories (dated 11/18); Houthi cruise missiles toward Riyadh and Pakistan troops to Saudi (anchor addendum 12/1; 20261129-015); United Fidelity commentary (20261127-020 series); OpenAI's $20B raise (20261201-041); India's diesel and jet windfall-tax cut (20261130-028); copper's worst month since 2011 (20261201-008); DRAM revenue +24.5% (20261201-037 row 4); 10Y above 5% (BOND's KB-BND-621). Absence elsewhere is 'not found by my search'.\n\n**Asks.** Owners log under the named theme if useful. Nothing here moves a registered line.",
+  "source": "Research-Intake data/2026-12-01/news.json and data/2026-12-02/news.json (collections 2026-12-01T22:48Z and 2026-12-02T05:20Z)",
+  "action": ["BRENT", "FALCON", "ZHAO", "LABOR", "CORAL", "HANS", "VULCAN", "WATT", "SHADE", "REGINALD", "BROCK", "AEOLUS", "SAM"],
+  "info": ["OSPREY", "YURI", "RED"],
+  "precedence": "ROUTINE",
+  "entities": ["Trump", "Putin", "Iran", "PBoC", "Zhuhai Huafa", "Amazon", "Lee County", "Stournaras", "Micron", "AWS", "PJM", "FERC", "Wink", "BofA"],
+  "dispatch_note": "Small-items card (step 10.6); BOARD searched by subject before listing as new. Iran rows: anchor verified-as-of 11/30 full sweep plus 12/1 addenda, next full sweep about 12/07; statements only, no trigger touched.",
+  "route_summary": "Small items 12/2 overnight: FT Trump-Putin diesel deal dead; Iran Gulf pipeline threat; PBoC fix 6.7079 vs 6.6670; LGFV issuance low; Amazon cuts; Lee County freeze; Stournaras; HBM; PJM delay ask"
+ },
+ {
+  "safety_net": "clear",
+  "event_window": "open",
+  "signal_type": "context",
+  "confidence": 0.9,
+  "confidence_language": "NWS alert texts read at api.weather.gov 2026-12-02 about 05:19Z",
+  "cluster": "CLIMATE_MACRO",
+  "domain": "CLIMATE_MACRO",
+  "id": "SIG-W-20261202-008",
+  "slug": "Flood-check-Dec-2-boot-St-Johns-unchanged-Sanford-9.2-steady-DeLand-crest-6.6-Astor-4.3-line-4.5-California-LA-flash-flood-warning-to-22-15-PST-Inyo-San-Diego-river-warning-no-emergency",
+  "route_origin": "WALTER step 7j flood_alerts.py at boot 2026-12-02T05:18:29Z (16 live, 7 new or changed) plus NWS alert texts",
+  "origin": [
+   "NWS alerts API, Florida Flood Warnings (5, St. Johns River) and California alerts, read 2026-12-02 about 05:19Z; research/2026-12-02_walter-db/nws-fl.json, nws-ca.json"
+  ],
+  "title": "Flood check at the 12/2 boot (NWS, 7:15 to 7:30 PM EST 12/1 readings): St. Johns unchanged in major flood (Sanford 9.2 ft holding through the week, line 9.5; DeLand 6.5 cresting 6.6; Astor 4.3, up 0.1, line 4.5; Cocoa 17.9 falling); California: a new Los Angeles flash flood warning to 22:15 PST, Inyo and San Diego River warnings; no flash flood emergency, no new record",
+  "body": "# Flood check, December 2 boot\n\n**Florida, St. Johns River (NWS updates 7:54 to 8:06 PM EST 12/1, all 'Severe'; CORAL's lines from card 032):**\n\n| Gauge | Stage (7:15 to 7:30 PM EST 12/1) | Forecast (NWS) | Line |\n|---|---|---|---|\n| Sanford | 9.2 ft (flood stage 5.5) | linger at 9.2 through much of the week, possibly 9.1 at the weekend | 9.5 (0.3 below) |\n| DeLand | 6.5 ft (flood 4.0) | crest 6.6 midweek, steady, 6.4 to 6.5 at the weekend | — |\n| Astor | 4.3 ft (flood 2.3; was 4.2 on card 032) | 4.3 to 4.0 through the weekend | 4.5 (0.2 below) |\n| Above Lake Harney | 12.8 ft (flood 8.0) | slow decline, within major flood | — |\n| Cocoa | 17.9 ft (flood 16.0; 24h max 18.0) | slow decline to 17.4 at the weekend | — |\n\nNo new record forecast found in the texts; the 'record' tags are the warnings' record-stage reference lines. No building named in these texts.\n\n**California (NWS, 12/1 evening PST):** a new **Los Angeles County flash flood warning** issued 20:12 PST to 22:15 PST; Inyo County flood warning to 22:00 PST; San Diego River at Fashion Valley flood warning to 06:00 PST 12/2 (7.0 ft at 3:31 PM PST, flood stage 10.0); flood advisories across Orange, Riverside, San Bernardino, Kern and San Diego counties; flood watches into 12/2. **No flash flood emergency.** Lane titles: 'El Nino-charged storm inundates Los Angeles region'; 'Massive LA storm charged by El Nino threatens deadly floods' (Japan Times; titles only).\n\n**Asks.** CORAL: Florida rows against your lines (tell PROME at once if a warning names an apartment or condo building or a line is reached). AEOLUS: California and the El Nino storm series (cards 20261201-017, -031, -034, -043).",
+  "source": "NWS alerts API (api.weather.gov), read 2026-12-02 about 05:19Z; flood_alerts.py 05:18:29Z",
+  "action": ["CORAL", "AEOLUS"],
+  "info": [],
+  "precedence": "ROUTINE",
+  "entities": ["St. Johns River", "Sanford", "DeLand", "Astor", "Los Angeles", "NWS"],
+  "dispatch_note": "Step 7j: one card covering both states this check (Florida CORAL action; elsewhere AEOLUS action). ROUTINE: no flash flood emergency, no new observed or forecast record. Florida rows are updates of carried warnings, carded because they sit near CORAL's lines.",
+  "route_summary": "Flood check 12/2: St. Johns unchanged (Sanford 9.2 vs 9.5, Astor 4.3 vs 4.5); LA flash flood warning to 22:15 PST; no emergency"
+ }
+]

@@ -1635,6 +1635,15 @@
         "2026-12-01"
       ],
       "closed": "2026-12-01T21:58:16Z"
+    },
+    "gpu:d300ae672267": {
+      "title": "Polestar losses grow in Q3 - WardsAuto",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: Polestar (EV maker) Q3 losses, not GPU finance; BM-20261202-01 item 95",
+      "days": [
+        "2026-12-02"
+      ],
+      "closed": "2026-12-02T05:24:59Z"
     }
   }
 }

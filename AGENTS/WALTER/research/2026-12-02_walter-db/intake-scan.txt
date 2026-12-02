@@ -1,0 +1,45 @@
+RESEARCH-INTAKE scan — 2026-12-02 05:20Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-02T05:20:35Z (0 missed weekday runs, 0 calendar days)
+  OK   news search items saved: 88 (trailing median 80 over 10 batches)
+  OK   data/2026-12-01/news.json: 0 of 46 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  OK   data/2026-12-02/news.json: 6 of 100 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-01/news.json was rewritten by the collector after --mark (fingerprint 4b720cd65b66 -> 4326ad74aa59): re-scanning it whole; read its ordinary headlines too
+
+[news batches scanned — 2: 2026-12-01..2026-12-02]  (catch-up from last_marked_batch data/2026-12-01/news.json)
+
+[NEW breaches to ROUTE — 5]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [1 NEW_ALERT]
+      1 NEW_ALERT item(s) — read data/2026-12-01/news.json
+  PRIORITY  ACTION -> BROCK  [WATCH_HIT [BROCK:'Blue Owl redemptions']]
+      Blue Owl caps tech fund redemptions at 5% as outflows hit 39% - scanx.trade
+  ROUTINE   INFO   -> (per-item agents field)  [5 NEW_WATCH]
+      5 NEW_WATCH item(s) — read data/2026-12-02/news.json
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 13 days before collection]]
+      Nvidia interim CEO Colette Kress has taken over one of the most consequential companies on the planet; those who know her say she's up to the task - Yahoo Finan
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 13 days before collection]]
+      Nvidia’s interim CEO urges employees to leave Jensen Huang behind: ‘Let’s move forward’ - New York Post
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 1 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:d300ae672267  1 row(s), 2026-12-02..2026-12-02
+      Polestar losses grow in Q3 - WardsAuto
+      https://news.google.com/rss/articles/CBMic0FVX3lxTE1hVUlVc05jYmFQaUYycXZkNmtDYVExbTdWSlFMLUZnRDlNLVliRWtSSkhDQWNBeF83WXUwTThaQUZUQkdCSzlIUGVGRDhnQUtGSk9mN1M1cU5FV2JFWTlhN2kxQ3kxSDBsbzZQTDlMYlltdVE?oc=5
+
+[suppressed — still-true, already seen — 5]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=360.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=360bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:CCL_2026_11_27_5_02_9_01_  (CCL 2026-11-27 ['5.02', '9.01'])
+
+[batch fingerprints — 2]  (bound into the receipt below)
+  data/2026-12-01/news.json  4326ad74aa59
+  data/2026-12-02/news.json  310fd9e7376f
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-02/news.json --receipt b4ba26732cd4

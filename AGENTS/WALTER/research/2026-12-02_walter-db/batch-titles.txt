@@ -1,0 +1,148 @@
+===== data/2026-12-01/news.json {'KNOWN': 3, 'NEW': 41, 'NEW_ALERT': 1, 'NEW_WATCH_HIT': 1}
+0 | 01 Dec 2026 21:30 | KNOWN normal | cruise-operators | CRUISE | Royal Caribbean Inches Closer To Carnival's Bluetooth Speaker Ban With Latest Policy Update - TheTravel
+1 | 01 Dec 2026 15:46 | KNOWN normal | cruise-operators | CRUISE | Why is Norwegian Cruise Line stock surging today? - Investing.com
+2 | 01 Dec 2026 21:04 | KNOWN normal | cruise-fundamentals | CRUISE | Royal Caribbean Sends Grandeur of the Seas to Dry Dock - Wisevoter
+3 | 29 Nov 2026 01:27 | NEW normal | cruise-fundamentals | CRUISE | Disney Cruise Ships By Age: Newest to Oldest (2026-1998) - Cruise Hive
+4 | 01 Dec 2026 22:22 | NEW normal | treasury-moves | BOND,HENRY | Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy - MarketWatch
+5 | 01 Dec 2026 22:22 | NEW normal | treasury-moves | BOND,HENRY | Treasury Yields and Oil Prices Are Surging: Why This Time It Could Actually Signal Good News for the Economy - Moomoo
+6 | 01 Dec 2026 13:36 | NEW normal | private-credit | BROCK | December 2 Brings the Barings BDC (NYSE:BBDC) Ex-Dividend Date, With a USD 0.26 Distribution at Stake - kalkine.ca
+7 | 01 Dec 2026 22:00 | NEW normal | private-credit | BROCK | Banking regulators to target AI risks and private credit in 2027 - Asian Banking & Finance
+8 | 01 Dec 2026 20:45 | NEW normal | shade-E1 | SHADE | Conn. Insurance Chief Seeks To Halt Policyholders' RICO Suit - Law360
+9 | 01 Dec 2026 14:31 | NEW normal | shade-E1 | SHADE | Court Rules Fairfield Owner Holds Disputed Property - Wisevoter
+10 | 01 Dec 2026 16:39 | NEW normal | oil-energy | HENRY,BRENT | Why Is the Oil Price Rising Today? - Rigzone
+11 | 01 Dec 2026 20:00 | NEW normal | oil-energy | HENRY,BRENT | Why Venezuela's New Oil Output Target Isn't As Achievable As It Looks - Crude Oil Prices Today | OilPrice.com
+12 | 01 Dec 2026 15:17 | NEW normal | gas-supply | HENRY,BRENT | Dangote Refinery prioritises jet fuel as demand stays strong, CEO says - Reuters
+13 | 01 Dec 2026 16:10 | NEW normal | gas-supply | HENRY,BRENT | Socar’s Refinery in Turkey Ditches Russian Crude for Iraqi Oil - Bloomberg.com
+14 | 01 Dec 2026 21:29 | NEW normal | labor-layoffs | LABOR | Amazon's Job Cuts Continue. Fresh Layoffs Hit Kindle, Books And Other Business Units as its Stock Rise. - Yahoo Finance Singapore
+15 | 01 Dec 2026 22:34 | NEW normal | labor-layoffs | LABOR | Information-sector layoffs hit 74,000 as R&D jobs grow - R&D World
+16 | 01 Dec 2026 20:32 | NEW normal | labor-layoffs | LABOR | Amazon cuts white-collar jobs across units as company hosts flashy AWS show - Fort Worth Star-Telegram
+17 | 01 Dec 2026 14:10 | NEW normal | credit-spreads | LIQUID | DoubleLine Income Solutions Fund Declares December 2026 Distribution - TradingView
+18 | 30 Nov 2026 19:29 | NEW normal | credit-spreads | LIQUID | Franklin BSP Realty Trust: 3 Key Takeaways for Long-Term Investors - The Globe and Mail
+19 | 01 Dec 2026 15:32 | NEW normal | funding-stress | LIQUID | London Traders Hunt Hard-to-Find Gilt With Coveted Tax Perks - Bloomberg.com
+20 | 30 Nov 2026 16:27 | NEW_ALERT alert | bank-stress | REGINALD,LIQUID | United Fidelity Bank failure shows how fast multifamily risk can turn - Mortgage Professional America
+21 | 30 Nov 2026 22:31 | NEW normal | bank-stress | REGINALD,LIQUID | Fed-hired consultant provides deeper look into Silicon Valley Bank's failure - Reuters
+22 | 01 Dec 2026 18:43 | NEW normal | position-pe | BROCK | Seychelles: President Herminie Chairs Final Presidential Economic Advisory Council Meeting for 2026 - Africa.com
+23 | 01 Dec 2026 13:44 | NEW normal | position-pe | BROCK | President Herminie Receives Commemorative Coin Marking 50 Years of Seychelles’ Independence - Africa.com
+24 | 01 Dec 2026 22:12 | NEW normal | vol-regime | VIOLET | One Month of 0DTE Gamma-Map Flies: 28 Trades, Every One Traceable - Barchart.com
+25 | 01 Dec 2026 17:10 | NEW normal | metals | MIDAS | Copper's Sharpest Monthly Decline Since 2011 - Investing News Network
+26 | 29 Nov 2026 08:00 | NEW normal | metals | MIDAS | Copper price heads for biggest weekly drop since March on AI rout - Mining.com
+27 | 01 Dec 2026 21:45 | NEW normal | climate-macro | AEOLUS | El Nino-charged storm inundates Los Angeles region - KMVU FOX 26 Medford
+28 | 01 Dec 2026 15:39 | NEW normal | climate-macro | AEOLUS | El Nino-fuelled storm begins soaking Los Angeles - The Straits Times
+29 | 01 Dec 2026 19:22 | NEW normal | gulf-theater | FALCON,BRENT | Live - Trump says never wanted Iran regime change, but wouldn't mind it - Iran International
+30 | 26 Nov 2026 11:15 | NEW normal | gulf-theater-2 | FALCON,BRENT | How Houthi attacks are causing chaos in Saudi Arabia as Kingdom postpones another major conference - The Independent
+31 | 27 Nov 2026 17:14 | NEW normal | gulf-theater-2 | FALCON,BRENT | Houthi escalation, Israeli threats, and the USAID Files: The Cheat Sheet - The New Humanitarian
+32 | 27 Nov 2026 22:39 | NEW normal | gulf-theater-3 | FALCON,BRENT | Watch Al Bataeh vs. Fujairah Live Stream Online | DAZN US - DAZN
+33 | 25 Nov 2026 08:00 | NEW normal | gulf-theater-3 | FALCON,BRENT | US tightens Iran blockade with curbs on ship-to-ship transfers | Shipping news - Shipping Telegraph
+34 | 25 Nov 2026 10:44 | NEW normal | gulf-theater-3 | FALCON,BRENT | Nature Through A Philosophical Perspective: Philosophy Students Gathering In Fujairah - www.thegazelle.org
+35 | 25 Nov 2026 22:02 | NEW normal | gulf-theater-3 | FALCON,BRENT | New clause available for tanker ship-to-ship transfers and special operations - Hellenic Shipping News
+36 | 30 Nov 2026 04:17 | NEW normal | china-asia-3 | ZHAO | Bank of Korea takes global green finance role - Korea JoongAng Daily
+37 | 01 Dec 2026 13:05 | NEW normal | homebuilder-earnings | HOMER | Lennar Announces Rivergrass Coming Soon to Naples, Florida - PR Newswire
+38 | 30 Nov 2026 22:30 | NEW normal | homebuilder-earnings | HOMER | New Texas homes start at $249,900, with two parks and a pool planned. - Stock Titan
+39 | 01 Dec 2026 19:22 | NEW normal | homebuilder-earnings | HOMER | Toll Brothers City Living Announces Construction is Complete at... - Quantisnow
+40 | 01 Dec 2026 07:50 | NEW_WATCH_HIT normal | ai-dc-force-majeure | VULCAN,LIQUID,BROCK | Blue Owl caps tech fund redemptions at 5% as outflows hit 39% - scanx.trade
+41 | 27 Nov 2026 09:30 | NEW normal | ttf-storage-gilts | HANS | Bigg Boss Tamil 10: ‘You are a strong lady’; TTF Vasan’s emotional words leave his mother in tears - The Times of India
+42 | 27 Nov 2026 17:45 | NEW normal | ttf-storage-gilts | HANS | Bigg Boss Tamil 10: TTF Vasan misses close friend Ajees during Family Week; says, ‘My eyes keep looking f - The Times of India
+43 | 01 Dec 2026 08:54 | NEW normal | ttf-storage-gilts | HANS | Bigg Boss Tamil 10: ‘I was afraid she might get a red card’: TTF Vasan explains his stand to Vijay Sethup - The Times of India
+44 | 01 Dec 2026 18:04 | NEW normal | FT |  | The ‘intelligence explosion’ must be contained
+45 | 01 Dec 2026 22:32 | NEW normal | BBC World |  | Mass trial of more than 560 alleged gang members begins in El Salvador
+===== data/2026-12-02/news.json {'KNOWN': 3, 'NEW': 90, 'NEW_WATCH': 5, 'NEW_WATCH_HIT': 2}
+0 | 01 Dec 2026 23:22 | KNOWN normal | cruise-operators | CRUISE | Carnival Cruise Line Clarifies Rolling Totes Restrictions - Travel Market Report
+1 | 02 Dec 2026 00:05 | KNOWN normal | cruise-operators | CRUISE | Royal Caribbean Sails In Sparkling Travel Market, Among 17 On Best Growth Stock Lists - Investor's Business Daily
+2 | 01 Dec 2026 17:21 | KNOWN normal | cruise-operators | CRUISE | More Than a Souvenir: The Experiences Guests Remember Most - Carnival Corporation
+3 | 01 Dec 2026 07:55 | NEW normal | diesel-export-policy | BRENT,TERRY,HENRY | China's Fuel Exports May Not Sustain November Surge Through Year-End - TradingView
+4 | 02 Dec 2026 05:04 | NEW normal | diesel-export-policy | BRENT,TERRY,HENRY | India Cuts Windfall Tax on Diesel and Aviation Fuel Exports; New Rates are Applicable from 1 December - Kotak Neo
+5 | 18 Nov 2026 08:00 | NEW normal | diesel-export-policy | BRENT,TERRY,HENRY | STALE Monthly dip aside, China's October fuel exports beat last year's monthly average - Baird Maritime
+6 | 01 Dec 2026 18:30 | NEW normal | treasury-moves | BOND,HENRY | Gold Price Buckles As 10-Year Treasury Yields Top 5%, NFP Looms - TalkMarkets - Howl.Link
+7 | 01 Dec 2026 22:32 | NEW normal | treasury-moves | BOND,HENRY | Financials Tick Higher as Treasury Yields Spike - Financials Roundup - marketscreener.com
+8 | 02 Dec 2026 00:05 | NEW normal | treasury-moves | BOND,HENRY | U.S. Treasury yields jump, 10-year tops 5% after equity rally, hot economic data - Investing.com
+9 | 01 Dec 2026 21:08 | NEW normal | pgm-producers | MIDAS | Sibanye-Stillwater (NYSE:SBSW) and Ford (NYSE:F) Track Palladium's Rebound After a Third Straight Monthly Loss - kalkine.com
+10 | 02 Dec 2026 01:39 | NEW normal | pgm-producers | MIDAS | Deloitte Africa takes on more than 130 staff in Valterra Platinum outsourcing deal - https://www.big4news.com/
+11 | 01 Dec 2026 21:41 | NEW normal | pgm-producers | MIDAS | **2027 Platinum Trends: Key Insights and Market Shifts** - Investing News Network
+12 | 01 Dec 2026 10:22 | NEW normal | private-credit | BROCK | Shifting Dynamics Reshaping Tallow Market; Surging Redemptions at Private Credit Funds; and Projected Q4 Earnings for US Airlines - S&P Glob
+13 | 13 Nov 2026 08:00 | NEW normal | private-credit | BROCK | STALE Reducing Private Credit Risks Before They Trigger a Crisis - Center for American Progress
+14 | 01 Dec 2026 23:00 | NEW normal | private-credit | BROCK | Private credit’s expanding opportunity set in Asia - The Business Times
+15 | 01 Dec 2026 19:05 | NEW normal | pe-insurance | BROCK,SHADE | Wink: Structured annuity sales soar 22% to record $24.4 billion - InsuranceNewsNet
+16 | 29 Nov 2026 15:34 | NEW normal | pe-insurance | BROCK,SHADE | Discounted preferred stocks from top financial firms offer yields up to 9% amid rising Treasury rates. - Pluang
+17 | 01 Dec 2026 23:00 | NEW normal | shade-D5 | SHADE | A3K0XK Bond Profile: Coupon and Redemption - TradingView
+18 | 01 Dec 2026 18:30 | NEW normal | oil-energy | HENRY,BRENT | Iran Threatens Oil Pipelines and Export Terminals Across the Gulf - Crude Oil Prices Today | OilPrice.com
+19 | 02 Dec 2026 04:20 | NEW normal | gas-supply | HENRY,BRENT | Gasoline Prices Down For 10th Straight Week - Seeking Alpha
+20 | 02 Dec 2026 04:11 | NEW normal | japan-boj | SAM | Yen’s Weakness Past 160 Fuels Intervention, Rate-Hike Bets - WSJ
+21 | 02 Dec 2026 02:34 | NEW normal | japan-boj | SAM | Dollar holds near 21-month high, yen faces rising intervention risk - Reuters
+22 | 02 Dec 2026 04:56 | NEW normal | japan-boj | SAM | Yen could strengthen to 130 per dollar by mid-2027 as rate gap narrows: Strategist - CNBC
+23 | 02 Dec 2026 01:07 | NEW normal | japan-boj | SAM | Yen falls to weakest level since July, reviving intervention risk - The Japan Times
+24 | 02 Dec 2026 04:26 | NEW normal | japan-boj | SAM | Yen Slides Past 160 as Officials Weigh Intervention - Briefs Finance
+25 | 02 Dec 2026 01:07 | NEW normal | japan-boj | SAM | Dollar tops 160 yen as oil jumps, U.S. data stays firm - Honolulu Star-Advertiser
+26 | 02 Dec 2026 02:34 | NEW normal | japan-boj | SAM | Dollar holds near 21-month high, yen faces rising intervention risk - Euronext Markets: Real-time Stock Market Data | live
+27 | 01 Dec 2026 23:11 | NEW normal | japan-boj | SAM | $97 billion later, the Yen is back where Washington stepped in - FXStreet
+28 | 02 Dec 2026 00:58 | NEW normal | japan-boj | SAM | BofA Picks Yen as Top Currency Bet for 2027, Sees 147 Per Dollar - Bloomberg.com
+29 | 02 Dec 2026 03:52 | NEW normal | japan-boj | SAM | GIC to Inject 37 Billion Yen in Supermarket Chain Trial as Japanese Retail Consolidation Intensifies - Yahoo Finance Singapore
+30 | 01 Dec 2026 20:29 | NEW normal | labor-layoffs | LABOR | Amazon cuts white-collar jobs across units as company hosts flashy AWS show - Reuters
+31 | 01 Dec 2026 23:25 | NEW normal | labor-layoffs | LABOR | Amazon cuts hundreds more corporate jobs in HR and retail - GeekWire
+32 | 02 Dec 2026 03:39 | NEW normal | labor-layoffs | LABOR | Amazon lays off hundreds of corporate employees - MyNorthwest.com
+33 | 01 Dec 2026 22:34 | NEW normal | labor-layoffs | LABOR | Information-sector layoffs hit 74,000 as R&D payrolls grow at triple the national pace - R&D World
+34 | 01 Dec 2026 23:56 | NEW_WATCH watch | labor-layoffs | LABOR | Lee County hiring freeze puts more than 80 jobs on hold in first major response to Amendment 3 - Gulf Coast News and Weather
+35 | 02 Dec 2026 03:27 | NEW normal | labor-layoffs | LABOR | Amazon lays off hundreds of workers in corporate, retail and HR roles - The Seattle Times
+36 | 02 Dec 2026 00:40 | NEW normal | labor-layoffs | LABOR | Looking for a job? Southern Nevada hiring slows as holidays, layoffs and AI reshape the market - KTNV Las Vegas
+37 | 01 Dec 2026 23:03 | NEW normal | labor-layoffs | LABOR | Amazon layoffs continue, fresh job cuts hit multiple company units: ‘We've made the difficult …’ - The Times of India
+38 | 01 Dec 2026 21:45 | NEW normal | funding-stress | LIQUID | Traders Place Big Options Bet on Fed Cuts as Soon as Late 2027 - Bloomberg.com
+39 | 02 Dec 2026 00:40 | NEW normal | cre-stress | REGINALD | Houston Office Developers Bet On Spec Amid High Vacancy - Bisnow
+40 | 01 Dec 2026 16:01 | NEW normal | cre-stress | REGINALD | Commercial real estate debt markets remain strong as investors adjust to higher interest rates - PR Newswire
+41 | 02 Dec 2026 00:28 | NEW normal | memory-cycle | VULCAN | Micron Has Deals for Most of Its 2027 HBM Supply. Now It Has to Ramp Up Production - Yahoo Finance
+42 | 02 Dec 2026 02:39 | NEW normal | memory-cycle | VULCAN | AWS touts Trainium4 gains and unveils HBM-free Trainium3SR - Mezha.net
+43 | 02 Dec 2026 03:36 | NEW normal | memory-cycle | VULCAN | Huawei's '2x HBM4 Density' and Kioxia's 'SSD Replacement'… Rattling South Korea's HBM Supremacy - finance.biggo.com
+44 | 02 Dec 2026 05:08 | NEW_WATCH watch | memory-cycle | VULCAN | AWS Breaks Ground in Indiana. 69 GW of Hyperscaler Capacity Still Left to Build - TrendForce
+45 | 02 Dec 2026 03:54 | NEW normal | ai-capex | VULCAN,HENRY | AI Capex Uncertainty Clouds UWC Growth Outlook - BusinessToday Malaysia
+46 | 18 Nov 2026 08:00 | NEW_WATCH_HIT normal | megacap-leadership-event | HENRY,VULCAN | STALE Nvidia interim CEO Colette Kress has taken over one of the most consequential companies on the planet; those who know her say she's up to th
+47 | 18 Nov 2026 08:00 | NEW_WATCH_HIT normal | megacap-leadership-event | HENRY,VULCAN | STALE Nvidia’s interim CEO urges employees to leave Jensen Huang behind: ‘Let’s move forward’ - New York Post
+48 | 01 Dec 2026 23:06 | NEW normal | gpu-obsolescence-4 | VULCAN,BROCK | Polestar losses grow in Q3 - WardsAuto
+49 | 02 Dec 2026 01:01 | NEW normal | vol-regime | VIOLET | Nomura's Charlie McElligott: The Vol Crush Brings the Vol-Control Gang Back to Swing at a Fat Pitch - The Dark Side Of The Boom
+50 | 01 Dec 2026 17:25 | NEW normal | vol-regime | VIOLET | US Options - Moomoo
+51 | 01 Dec 2026 18:10 | NEW normal | power-grid | WATT,VULCAN | The Mid-Atlantic region needs energy solutions. PJM’s proposed mega queue would inject chaos. - Utility Dive
+52 | 02 Dec 2026 00:21 | NEW normal | power-grid | WATT,VULCAN | Texas grid averaged record 74.5 GW in August as solar, batteries helped ease scarcity - comal.news
+53 | 01 Dec 2026 14:34 | NEW normal | power-grid | WATT,VULCAN | Consumer advocates ask FERC to delay PJM 2029/2030 capacity auction - energynews.pro
+54 | 01 Dec 2026 17:10 | NEW normal | metals | MIDAS | Copper Price Posts Worst Monthly Performance Since 2011 - Investing News Network
+55 | 02 Dec 2026 01:25 | NEW normal | climate-macro | AEOLUS | Fresno agencies and farmers brace for more storms as El Nino strengthens - ABC30 Fresno
+56 | 02 Dec 2026 02:03 | NEW normal | climate-macro | AEOLUS | Pacific Islands drought deepens as El Nino pushes island communities to the brink - Reuters
+57 | 02 Dec 2026 04:51 | NEW normal | climate-macro | AEOLUS | First Alert Forecast: Hurricane season comes to an end; El Nino surf builds along with gusty trades - Hawaii News Now
+58 | 02 Dec 2026 01:17 | NEW normal | climate-macro | AEOLUS | Strong El Nino threatens Pacific Northwest coast, wildlife - KGW
+59 | 01 Dec 2026 23:22 | NEW normal | climate-macro | AEOLUS | El Nino Drives the Weather Pattern this Month - WKTV
+60 | 02 Dec 2026 00:45 | NEW normal | climate-macro | AEOLUS | Massive LA storm charged by El Nino threatens deadly floods - The Japan Times
+61 | 02 Dec 2026 02:44 | NEW normal | climate-macro | AEOLUS | El Nino-charged storm inundates Los Angeles region - IraqiNews
+62 | 02 Dec 2026 02:01 | NEW normal | climate-macro | AEOLUS | Pacific Islands drought deepens as El Nino pushes island communities to the brink - TradingView
+63 | 18 Jul 2016 10:28 | NEW normal | housing | HOMER,CARL | STALE Foreclosure Rescue Fraud - FBI (.gov)
+64 | 01 Dec 2026 09:26 | NEW normal | russia-ukraine-energy | OSPREY,BRENT | Russian container traffic diverted to Baltic ports amid maritime attacks - Anadolu Ajansı
+65 | 30 Nov 2026 16:06 | NEW normal | gulf-theater-2 | FALCON,BRENT | Pakistan to send troops to Saudi Arabia as Riyadh fends off Houthi attacks - Breaking Defense
+66 | 01 Dec 2026 04:06 | NEW normal | gulf-theater-2 | FALCON,BRENT | Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates - CNBC
+67 | 02 Dec 2026 00:52 | NEW normal | gulf-theater-3 | FALCON,BRENT | China Issues Mandatory National Safety Standard for Ship-to-Ship Methanol Bunkering - Ship & Bunker
+68 | 30 Nov 2026 21:33 | NEW normal | florida | CORAL,HOMER | South Florida luxury condo projects approved this fall, by approval date - Haute Living
+69 | 02 Dec 2026 01:25 | NEW normal | china-asia | ZHAO | PBOC sets yuan fixing at 6.7079 today but Beijing's message remains the same - investingLive
+70 | 02 Dec 2026 01:36 | NEW normal | china-asia | ZHAO | PBoC sets USD/CNY midpoint at 6.7079 vs exp. 6.6670 (prev. 6.7069) - Newsquawk
+71 | 30 Nov 2026 19:53 | NEW normal | china-asia-2 | ZHAO | Alibaba doubles down on T-Head chips after US closes remote AI compute loophole - China Labour Bulletin
+72 | 02 Dec 2026 04:09 | NEW normal | china-asia-2 | ZHAO | China’s local government financing vehicle bond issuance hits near-decade low amid Zhuhai Huafa concerns - 联合早报
+73 | 01 Dec 2026 08:27 | NEW normal | china-asia-2 | ZHAO | OpenAI’s $20bn raise runs cold; Tesla–SpaceX merger could be finalized as soon as year-end | Daily News Recap - Longbridge
+74 | 26 Nov 2026 02:39 | NEW normal | china-asia-3 | ZHAO | The logo of the Bank of Korea is seen on the the Bank of Korea head office in Seoul - The Daily News | Texas' Oldest Newspaper
+75 | 26 Nov 2026 21:12 | NEW normal | china-asia-3 | ZHAO | Korean Won: Bank of Korea hikes, story strong – ING - FXStreet
+76 | 28 Jul 2026 07:00 | NEW_WATCH watch | saudi-redsea | FALCON,BRENT | STALE More VLCCs head to Sidi Kerir as Saudi crude bypasses Bab el-Mandeb - Riviera Maritime Media
+77 | 01 Dec 2026 16:05 | NEW_WATCH watch | memory-pricing | VULCAN | Global DRAM revenue climbs 24.5% to over $192.6 billion in 3Q26, TrendForce says - Crypto Briefing
+78 | 30 Nov 2026 12:07 | NEW_WATCH watch | memory-pricing | VULCAN | DRAM Contract Price Nov. 2026 - TrendForce
+79 | 29 Nov 2026 02:00 | NEW normal | ai-dc-force-majeure | VULCAN,LIQUID | 🧭 Applied Digital's $5.4B Lease, ePLDT's A-FLOW Buyout, SpaceX's $44B Notes - Global Data Center Hub
+80 | 27 Nov 2026 14:35 | NEW normal | ecb-rate-decision | HANS | Bundesbank President Hints at ECB December Rate Hike as Inflation Likely to Stay Above 3% - BigGo Finance
+81 | 01 Dec 2026 18:05 | NEW normal | ecb-rate-decision | HANS | EUR/USD Slides as Inflation Eases and ECB Rate Hike Bets Fade - Investing.com
+82 | 02 Dec 2026 02:27 | NEW normal | ecb-rate-decision | HANS | ECB's Stournaras: December Rate Hike Highly Likely, Uncertainty About What Follows - Forex Factory
+83 | 01 Dec 2026 11:04 | NEW normal | ecb-rate-decision | HANS | Home Loans, Livret A, Investments: The Impact of Another ECB Rate Hike - Idéal Investisseur
+84 | 01 Dec 2026 23:00 | NEW normal | ttf-storage-gilts | HANS | TTF’s 16th edition confronts 20% reset - TTR Weekly
+85 | 01 Dec 2026 13:26 | NEW normal | ttf-storage-gilts | HANS | Turkish tennis star Zeynep Sonmez teams up with UNICEF to champion children’s rights - TRT World
+86 | 29 Nov 2026 15:54 | NEW normal | bank-vendor-incidents-core | CYPHER | Single workers with modified adjusted gross income up to $20,500 and couples up to $41,000 get the full new 50% federal match on up to $2,00
+87 | 27 Nov 2026 00:24 | NEW normal | stability-reports | LIQUID,BROCK,REGINALD,HANS,HENRY | Bank Of England Holds Financial Stability Report Press Conference - Reuters Connect
+88 | 02 Dec 2026 00:05 | NEW normal | FT |  | Warren Buffett, America’s legendary investor, dies at 96
+89 | 02 Dec 2026 02:17 | NEW normal | FT |  | Industry titans from Jamie Dimon to Bill Gates remember Buffett
+90 | 02 Dec 2026 01:58 | NEW normal | FT |  | Buffett in his own words
+91 | 02 Dec 2026 00:13 | NEW normal | FT |  | Warren Buffett, investor and philanthropist, 1930-2026
+92 | 02 Dec 2026 01:00 | NEW normal | FT |  | Sometimes 8% growth is better than 10%
+93 | 02 Dec 2026 03:18 | NEW normal | FT |  | How Buffett called Japan’s rally and BYD’s rise
+94 | 02 Dec 2026 04:42 | NEW normal | FT |  | Asian stocks pick up as AI demand resumes
+95 | 02 Dec 2026 05:01 | NEW normal | FT |  | Trump’s diesel deal with Putin ‘dead in the water’ as last tanker changes course
+96 | 02 Dec 2026 05:00 | NEW normal | FT |  | Palantir chief’s tax residency in Liechtenstein draws scrutiny
+97 | 02 Dec 2026 00:09 | NEW normal | BBC Business |  | Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away
+98 | 02 Dec 2026 04:34 | NEW normal | BBC Business |  | From Omaha to ukuleles: What set billionaire Buffett apart from the super-rich
+99 | 02 Dec 2026 00:49 | NEW normal | BBC Business |  | Could hackers take control of your car?
