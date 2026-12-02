@@ -4,6 +4,7 @@ CHANGED: CATALYSTS 2 rows SWEPT, STATUS timeline/Next, ML-OTTO-427; board_log 3 
 RESULT: no score, colour, probability or threshold moved; composite 32.
 GAPS (skipped controls): no full closeout (PREDICTIONS, NEXUS_BRIEF, matrix re-score not owed: nothing moved). SWEPT on Will's word 00:39 ET: Hertz NOT FIRED (EDGAR, nothing since 11/09; next 12/31); FB McHenry successful-bidder notice NOT FILED, trustees' status update Dkt 4177 says bids still under evaluation, cash auction held (ML-427); CATALYSTS + STATUS timeline annotated.
 WILL_NEEDS: his word on DEWEY's DESIGN_DRAFT (study runs only on it); OTTO's proposed mapping (INCONSISTENT cuts the borrower-exit role in Primary (a); CONSISTENT moves (b) LOW to MEDIUM at most) goes with it. THESIS unchanged until he rules.
+LATER s055: C1 break-rule replacement DRAFT written early (research/2026-12-02_break-rule/DRAFT.md), packet to PROME for Will's ruling (A adopt / B other F1 anchor / C keep old); live rule untouched.
 FOLLOW-UP: inbox 0 at 00:37 ET; on adoption, update THESIS line 233 (state-breakdown obstacle gone).
 
 ## COMPLETION — OTTO — 2026-12-01 (s054, Claude Code, Opus 5.5) — second boot audit, boot-summary fix, inbox drain
