@@ -1,4 +1,10 @@
-# Current continuation — November 30, 2026 night (laptop; Will "go" 21:43 ET)
+# Current continuation — December 1, 2026 evening (laptop; Will's OTTO deep pass, relayed by PROME prome-f5 20:27 ET)
+
+Boot clean 20:23 ET (gate rc 0; Gate Basis Sweep DUE +8d; directory stale on ROSTER's CREED edit). Will gave no "go" in this window; PROME relayed his word that OTTO is tonight's subject and split the work: DAEDALUS = OTTO architecture and plumbing, propose-only. Done: `upgrades/2026-12-01_OTTO_PLUMBING_CHANGELIST.md` (17 items + addendum), packet in OTTO's inbox, a949b2e55c; otto-6d and prome-f5 doorbelled, consumption unverified. **Resume with:** OTTO's AGREE/DECLINE replies (independent read of the pure moves is PROME's); own tool defect `scripts/ledger_staleness.py:350` (prose "live" on line 1 un-freezes a bannered ledger; fleet diff first); then the 11/30 list unchanged below. Eight inbox replies read at boot, NOT filed or verified: BRENT, FALCON (kill #4 encoded; no re-ratification needed in my reading), NEXUS, VULCAN (four-leg kill cannot complete in its window; sent to PROME 20:28 ET), LIQUID, REGINALD, CYPHER, OTTO. STATUS not yet updated this session (537 B from its rotation trigger; rotate at closeout).
+
+---
+
+# Continuation — November 30, 2026 night (laptop; Will "go" 21:43 ET)
 
 Done: pin-check fail-open repaired and read three times (a8a79de568, b4fcd95084); `test_fleet_view.py` accepted; doc retirement #3; surfaces currency; falsification #6; PROME spine #5 (`runs/2026-11-30_SESSION.md`). **Resume with:** the Gate Basis Sweep (DUE); then the scanner label fix with its blueprint label set (owed since run #5, PAT-143); the CRUISE per-leg table for the unadjudicated "signals flowing" leg; the ladder-text proposal; own READS re-attestation; then MIDAS guard runs, GIBBS L3 proposal, pin-check row 6 re-read; scorecard 12/04. Take every time stamp from `date` in the command that writes the file (PAT-188 recurred three times tonight). Do not run the repository test suite while any desk is live.
 

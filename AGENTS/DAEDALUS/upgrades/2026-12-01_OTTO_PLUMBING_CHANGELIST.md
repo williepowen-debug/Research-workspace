@@ -43,3 +43,8 @@ One sitting, one read: the pure moves 1, 2 (step 1), 6, 7, 11, 12, 13, 14. Then 
 ## Not done
 
 No OTTO file changed. No grade changed: OTTO stays L5/M in `FLEET_MAP.tsv`; items 1, 2 and 9 bear on the "clean closeouts, current" leg and are for the confirm-read already owed, not a re-grade tonight.
+
+## Addendum 2026-12-01 20:32 ET (`date`): item 6 diagnosed, and it sharpens item 4
+
+- **Cause of the false STALE (item 6), verified by calling `is_frozen()` on the file:** line 1's sentence "precise limits **live** in research/…" matches the tool's line-1 live-declaration pattern (`LINE1_LIVE_RE`, rule 7), which then overrides the line-2 FROZEN banner. A prose "live" is read as a declaration. Rule 10 fixed that confusion for other header lines on 2026-09-03; rule 7's line-1 pattern was left with it. **Tool defect, DAEDALUS-owned (`scripts/ledger_staleness.py:350`), OWED:** needs a fleet diff before any change, not done tonight. OTTO's line swap still clears the instance, because a marker on line 1 wins over a line-1 "live".
+- **The file contradicts itself (new, bears on item 4):** line 2 says FROZEN 2026-09-02; line 4 says `Cadence: EVENT-DRIVEN — re-run scripts/shelf_halt_monitor.py when OTTO-07 … needs a fresh reading`. OTTO-07 is OPEN and resolves 2026-12-31. So the 12/31 grade will re-run the probe, which appends to the ledger the banner calls frozen. OTTO chooses one state before 12/31: FROZEN (the probe writes to dated research; item 4's fix) or LIVE event-driven (drop the FROZEN banner, keep the cadence line; the charter's Doc Ownership row at line 283 changes with it).
