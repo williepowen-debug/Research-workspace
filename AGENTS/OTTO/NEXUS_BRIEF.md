@@ -4,7 +4,7 @@
 **Domain:** Auto fraud, subprime collateral, conditional financing access and named-counterparty transmission.
 **Thesis version:** v1.6 (2026-11-05), `4e765ec13`.
 **Recent thesis pivots:** s051 (12/01): Exeter recovery 🟠 → 🔴 on a second weak month (October mean 21.00); OTTO-36 FALSIFIED; no matrix score moved. Evening sweep: EART 2026-5 on file (halt candidate retired); no probability moved. s041 (11/05): THESIS v1.6: Carvana DORMANT (registered −40% applied, V5 2→1, composite 33→32); borrower exit relabelled an unverified hypothesis (CATO OT1); the SDT's noise floor withdrawn because the test compares two single months; vintage claim widened past 2022 on Credit Acceptance Q3. Prior: s040 (10/28) SEC closure at Carvana.
-**As of:** 2026-12-01 22:15 ET | STATUS commit: `c72ba6e05d8995b00aa588c6166d81c78970713e`
+**As of:** 2026-12-01 22:39 ET | STATUS commit: `a89e939e77b5f9287384c082c2a7b777a66dad0c`
 
 ---
 
@@ -42,7 +42,7 @@
 | From / source | Input | Expected by | Why it matters | How it changes the read |
 |---|---|---|---|---|
 | BROCK | Car-Mart grade on the rollover-debt documents (APA termination right if not agreed) and the bidding-procedures order | Thu 12/3; ~12/15 | Orderly sale versus a servicing disruption at the ACMAT trusts | Consume owner grade before changing V9; read the EDGAR submissions JSON, not the browse-edgar atom |
-| Existing court sources | Caproni ruling on the James adjournment (ECF 160); McHenry successful-bidder notice (due 12/01 11:59 PM CT) and the United States' objection deadline 12/07 noon CT (Dkt 4160); sale hearing 12/04 or 12/09. First Brands' first Ch.7 operating reports were filed 11/30 (cash $177.3M at 10/31). Tricolor: Verita blocks this box since 12/01 (Cloudflare 403), so the 11/30 sales-deadline outcome is unread; Tricolor global-mediation motion (Dkt 1510) | 12/01–12/10 | Recovery/discovery perimeter | A verified order can move case interpretation; hearing titles cannot. Chu ECF 204 (11/20) resolved: granted in part, blanket suppression denied, V3 trigger not met (ML-OTTO-401) |
+| Existing court sources | Caproni ruling on the James adjournment (ECF 160); McHenry successful-bidder notice (due 12/01 11:59 PM CT) and the United States' objection deadline 12/07 noon CT (Dkt 4160); sale hearing 12/04 or 12/09. First Brands' first Ch.7 operating reports were filed 11/30 (cash $177.3M at 10/31). Tricolor: the 11/30 vehicle-sales deadline passed with no extension motion on the docket (Will's own-browser docket export, s052, ML-413); whether every car sold is UNKNOWN (Verita blocks this box). Global-mediation motion (Dkt 1510) hearing 12/10; its noteholder group is not on OTTO-33's list and all six names pre-date the window (ML-416); in-window candidate Superior Risk Solutions, not graded (ML-417) | 12/01–12/10 | Recovery/discovery perimeter | A verified order can move case interpretation; hearing titles cannot. Chu ECF 204 (11/20) resolved: granted in part, blanket suppression denied, V3 trigger not met (ML-OTTO-401) |
 | SEC / EFCAR | EART 2026-5 424H/424B5 (size, class coupons/spreads) | ~12/08 (modeled) | Funding cost by issuer (combo watch) | Wider than 2026-4 or a size cut reopens the funding-cost question; a normal print closes it. Not a V7 reopen by itself |
 
 ## VIEW
