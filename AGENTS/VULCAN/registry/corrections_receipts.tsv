@@ -52,3 +52,4 @@ receipt_date	correction_id	action	note
 2026-12-01T04:26Z	COR-20261201-01	APPLIED	artifact=AGENTS/VULCAN/workbook/KB_GENERAL.tsv#KB-VULCAN-502; validation_ref=NONE; 
 2026-12-01T19:20Z	COR-20261201-03	APPLIED	artifact=AGENTS/VULCAN/CRWV/KB.tsv#KB-VULCAN-510; validation_ref=NONE; 
 2026-12-01T20:32Z	COR-20261201-04	APPLIED	artifact=AGENTS/VULCAN/docket/CATALYSTS.tsv#2026-12-03 CoreWeave Meta-backed GPU loan; validation_ref=AGENTS/VULCAN/LESSONS.md#L-135; 
+2026-12-02T21:57Z	COR-20261202-01	NO-OP	scope=VULCAN never cited the auto 90-plus flow or the series-high framing. Card 20261111-028 was logged info-only for its memory lines only (board_log 2026-11-12); 
