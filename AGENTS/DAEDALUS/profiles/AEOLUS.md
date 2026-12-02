@@ -1,98 +1,148 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L4/M, L5 leans FAIL on currency. Trigger: FIRED on three content legs and the date floor; bounded delta owed. Detail: `runs/2026-11-16_PR10/reader_F.md` § AEOLUS (e).
-
-> **Δ 2026-11-02 — bounded Production Review through fdfaee04b.** Read this body with the current AEOLUS row in `runs/2026-11-02_PRODUCTION_REVIEW_READER_B.md` § Additional registered perimeter / Compact per-desk findings and `upgrades/PRODUCTION_REVIEW_2026-11-02.md`. Named current facts there supersede prior delta claims; coverage limits and fired-trigger dispositions travel with them. Whole-profile vintage and body below are unchanged. Further structural work requires the existing firming touch; November 4 remains the post-cutoff review checkpoint.
-
 # Agent Profile — AEOLUS
 
-**Built by:** DAEDALUS · **Profile vintage: 2026-10-21** · Whole comprehension refresh; all carried sections re-verified or explicitly qualified below.
-**Method:** Three Mode-A readers (root architecture, five domain workspaces, ledgers/guards), lead verification and independent final read. Evidence: `runs/2026-10-21_AEOLUS_REFRESH.md` and canonical `_READER_REPORTS.md` companion. Prior profile preserved verbatim: `profiles/_prior/AEOLUS_2026-10-21_before_refresh.md`.
-**Sources read:** Current root and domain architecture at the coverage depths in the reader reports; ledger structure censused, selected row semantics verified. No new market-source pulls, full historical-corpus audit or independent economic forecast validation. The latest owner synthesis is October 10; October 21 is this profile's architectural review date.
-**Staleness:** Refresh when AEO-12 leaves OPEN, OPEN prediction count changes from 9, KB data-row count changes by at least 15 from 205, workspace count changes from 5, or any channel/worker/threshold architecture materially changes. Review floor: 2026-11-04 (next 14-day production review after October 21). These are comprehension triggers, not permission to change owner rules. A folder-count check alone cannot detect deeper instruments within an existing workspace.
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-## 1. Identity and current architecture
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `CLAUDE.md`, `STATUS.md`, `TRADE.md` · by head and structure: `THESIS.md` (sections, flip lines), `SCRATCH.md`, `CALENDAR.md`, `LESSONS.md`, `NEXUS_BRIEF.md`, `workbook/PREDICTIONS.tsv` (ID and Status, all rows), `workbook/KB.tsv` (header, count, last row), `LEDGER_GLOB`, `scripts/*.py` (docstrings), `seismic/README.md` triggers, five `DOSSIER.md` heads, `water/workbook/SERIES.tsv` widths, AEOLUS rows of `PROME/registry/READS.tsv` and `PROME/ROSTER.md`, TERRY WQ409 receipt line 21 · listed only: `archive/`, `inbox/`, `outbox/`, `sources/`, `research/`, `design/`, domain `AGENT.md`, `SOURCES.md`, `RUN_REPORT*.md`
+**Staleness:** refresh when ANY fires — (1) the charter's `## ` section list changes (fingerprint at cutoff `ee290107`); (2) the backticked file set named in charter § BOOT SEQUENCE changes (at cutoff: `CALENDAR.md`, `PROME/COMBINATION_WATCH.md`, `SCRATCH.md`, `STATUS.md`, `registry/corrections_receipts.tsv`, `water/SOURCES.md`, `workbook/KB.tsv`, `workbook/PREDICTIONS.tsv`); (3) the set of domain folders carrying a `workbook/` changes (at cutoff: `crops hurricane regime seismic water wildfire`); (4) the charter `**Class:**` line changes (fingerprint `6f8eb81f`) · day clock: 60 days.
+*Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && a=AGENTS/AEOLUS && echo "sections: $(git show HEAD:$a/CLAUDE.md | grep '^## ' | md5sum | cut -c1-8)" && echo "boot-set: $(git show HEAD:$a/CLAUDE.md | sed -n '/^## BOOT SEQUENCE/,/^## CLOSEOUT/p' | grep -oP '\x60[A-Za-z_/]+\.(md|py|tsv)\x60' | sort -u | tr '\n' ' ')" && echo "workspaces: $(git ls-tree -r --name-only HEAD $a | grep -oP "^$a/\K[a-z]+(?=/workbook/)" | sort -u | tr '\n' ' ')" && echo "class: $(git show HEAD:$a/CLAUDE.md | grep -m1 '^\*\*Class:\*\*' | md5sum | cut -c1-8)"`
 
-AEOLUS owns climate-to-economy transmission, not general weather coverage. Six channels: C1 insurance/reinsurance, C2 agriculture/food, C3 energy demand, C4 property/physical assets, C5 logistics, C6 water allocation. Class and current maturity reference `FLEET_MAP.tsv`; launch classification and authority reference `PROME/ROSTER.md`. Recorded L4/M retained; no L5 adjudication or promotion in this refresh.
+---
 
-The three-layer design is load-bearing: **domain observations → central findings → owner judgment → consumer packets**. Five workspaces remain. `regime/` and `water/` are shared roots, not additional scoring channels; `hurricane/` and `wildfire/` are peril legs of C1/C4; `seismic/` is an event watch, not C7. There is deliberately no `insurance/` folder. Workers provide observations, margins and proposals; only AEOLUS admits sources, scores channels, fires/resolves rules and routes findings. Direct work by AEOLUS must also record its domain observations.
+## 1. Identity
 
-Florida remains CORAL's canonical geography. BRENT/WATT price energy; TERRY constructs trades. C5 goods-CPI and C2 food-CPI point to CARL in the current channel/thesis definitions; old MARCO routing residues remain a repair item, not authority to remove MARCO's separate migration/municipal role.
+| Field | Value | Evidence |
+|---|---|---|
+| Domain | Climate → economy at the macro level through six fixed channels, not general weather watching | `CLAUDE.md:5`, `:15` |
+| Channels | C1 insurance/reinsurance · C2 agriculture/food · C3 energy demand · C4 property · C5 supply chain/logistics · C6 water scarcity/allocation | `CLAUDE.md:112-119` |
+| Class / roster | Market (charter and `FLEET_MAP.tsv`); ROSTER row is active, "Climate → economy" | `CLAUDE.md:4`; `PROME/ROSTER.md:90` |
+| Florida split | AEOLUS owns El Niño and hurricane-season outlooks as the larger picture; CORAL keeps their Florida effects (Will 2026-11-23, KB-AEO-322) | `CLAUDE.md:94`, `:99` |
+| Role in chain | Routes C2/C5 to CARL, C3 to WATT/BRENT, C1/C4 to CORAL (FL) and REGINALD/CREED, C6 to WATT/CARL/MARCO/VULCAN | `CLAUDE.md:230-237` |
+| Spawned by | PROME (12/02 session on Will's word, then a short wake) | `STATUS.md:3`; commits `22a2203adb`, `41446f6c0a` |
+| Current state | Composite 14/30; C1 dropped to 1 after season end; C6 at 4 is the live channel | `STATUS.md:22`, `:110` |
+| Book | Zero capital; five watch rows, none a position idea | `TRADE.md:16`, `:22-26` |
 
-## 2. File anatomy — where to read
+## 2. File anatomy
 
-| Surface | What it holds / actual review limit |
-|---|---|
-| `CLAUDE.md` | Identity, workflow, band definitions, exact C5/C6 rules, worker contract and routing. Whole read; 48,034 B on October 21, above shared 32,550 B whole-read budget. |
-| `STATUS.md` | Current six-channel matrix, upgrade/exit rules, instrument observations, predictions and owed register. Whole read; 23,768 B. Owner snapshot October 10; instrument dates vary. |
-| `THESIS.md` | Six stage/mechanism/state transmission tables and bidirectional flips. Whole read; current winter C2/C3 rewrite but C1/C6 and instruction residues below. |
-| `TRADE.md` | Five dated ideas; row-specific clocks, failed insurer idea stood down, RNR successor trigger, remaining watches and dependencies. Whole read; zero capital is owner state, not broker verification. |
-| `CALENDAR.md` | Monthly/seasonal instruments, registered deadlines, next checks. Whole read; stale October 1 instruction survives beside its own correction. |
-| `NEXUS_BRIEF.md`, `LESSONS.md` | Consumer synthesis and L-01–49 learning/correction record. Both whole read in bounded chunks. LESSONS is 70,424 B; its size alone does not establish a prescribed whole-boot-read violation. |
-| Central `workbook/` | KB 205 rows/13 columns; VX 42/9; FLOW 16/8; PREDICTIONS 13/12 (9 OPEN, 4 HIT); SCHEMA dictionary 13/7. Full width census, selected semantic verification, not whole economic provenance audit. |
-| `workbook/LEDGER_GLOB` | Central `workbook/*.tsv` plus `*/workbook/*.tsv`; domain observation workbooks intentionally covered. Verify new workspace membership, do not duplicate an existing wildcard mechanically. |
-| Each domain `README`, `AGENT`, `DOSSIER`, `SOURCES`, latest `RUN_REPORT` and existing addenda | Whole current-document reads across all five workspaces; reports include exact coverage. Dossiers separate data vintage from editing, but not every instrument was re-pulled at the newest date. Old worker reports are historical and may lag direct owner work. |
-| `regime/` | ENSO families/baselines, seasonal GIS forecasts, teleconnection caveats; SERIES and LOG observations. Latest dossier October 9 with observation clock September 30. |
-| `water/` | River basins, Colorado policy/elevations, Panama draft/slots/transits/Gatún, freight evidence; hot sources plus archived method history. Latest dossier October 10; 17-file central/domain TSV census found one split Rosario record. |
-| `hurricane/` | Basin ACE/storm observations, Gulf/FL watch and landfall letter, catastrophe-loss handoff. Latest dossier October 10; latest worker report September 28 does not mean owner inactivity. |
-| `wildfire/` | Peril versus insured loss, current-month outlook, annual MCAS limitations and CA censorship. Dossier October 9; H1 loss data explicitly cannot describe later fires. |
-| `seismic/` | S-1–S-5 triggers, source limitations, dated raw events. Latest scan September 28; central owner already graded S-5 FIRED-ON-LETTER, summit-confined. Worker NOT-GRADED records stay legitimate. |
-| `scripts/domain_log_check.py` | Advisory domain-record completeness guard, absolute invoker repaired. Actual alert/clean fixtures exercised; missing-log warning followed by incompatible clean footer remains. |
-| `scripts/aus_wheat_oni_baserate.py` | Source-read research reproduction script; external data-dependent, not executed in this refresh, not a closeout guard. |
+Tracked at cutoff: **510 files, 11,724,713 B** under `AGENTS/AEOLUS/`.
 
-## 3. Local representation of the standards
+| Folder | Files | Bytes | Holds |
+|---|---|---|---|
+| (desk root) | 9 | 259,661 | charter, STATUS, THESIS, TRADE, SCRATCH, CALENDAR, LESSONS, NEXUS_BRIEF, `board_log.tsv` |
+| `sources/` | 164 | 8,579,884 | research corpus (list only) |
+| `workbook/` | 6 | 660,229 | KB, VX, FLOW, PREDICTIONS, SCHEMA, `LEDGER_GLOB` |
+| `water/` | 10 | 592,933 | C5/C6 hydrology workspace incl. `PANAMA_SERIES.md`, `SOURCES_ARCHIVE.md` |
+| `archive/` | 52 | 537,725 | rotated STATUS/SCRATCH/dossier/NEXUS blocks, `CHARTER_HISTORY_2026-11-19.md` |
+| `inbox/` | 216 | 533,138 | 214 in `processed/`; one WALTER card `SIG-W-20261202-034.md` unprocessed |
+| `hurricane/` · `regime/` · `wildfire/` · `seismic/` | 9 · 7 · 7 · 8 | 170,818 · 134,525 · 119,244 · 53,513 | domain workspaces (README, AGENT, DOSSIER, SOURCES, RUN_REPORT, `workbook/`) |
+| `research/` | 1 | 27,354 | 2026-11-19 Lake Mead memo |
+| `outbox/` | 14 | 23,150 | 12 top-level packets from 7/22 and 8/03, one in `delivered/` |
+| `scripts/` | 3 | 17,231 | `domain_log_check.py`, `c3_winter_grade.py`, `aus_wheat_oni_baserate.py` |
+| `design/` · `registry/` · `crops/` | 1 · 1 · 2 | 12,045 · 1,693 · 1,570 | layer-contract design; corrections receipts; C2 ledger (`SERIES.tsv`, `LOG.tsv`) |
 
-| Dimension | Local form / implication |
-|---|---|
-| Current judgment / convergence | STATUS matrix has six 1–5 rows, independence column and explicitly non-independent scalar. October 10 arithmetic is 2+2+2+2+5+4 = 17/30; preserve per-channel/root meaning, not a new October 21 market score. |
-| Thesis / thresholds | THESIS owns mechanisms; charter owns precise letters; STATUS carries observed state. Comparing those surfaces is necessary: identical channel names do not prove synchronized instructions. |
-| Invalidation | Root exit triad, channel-specific upgrades, THESIS bidirectional flips and domain observation instruments are distinct layers. An unobservable conjunct must remain visible, not disappear into NOT FIRED. |
-| Predictions | AEO-04/05/06/11 HIT; remaining nine OPEN. AEO-11 resolved under its original ten-day clause; today's three-day C5 trigger does not retrograde it. AEO-12 and AEO-13 carry 2027 resolvers. |
-| Trade / consumption | TERRY's `research/2026-10-11_WQ409-source-and-intake-receipt.md` explicitly consumes the RNR notice as NO-BUILD: literal arming met, investable hardening premise absent. This supports L4 reading A; no new construction/monitoring is commissioned. |
-| Logging / learning | Central KB holds cross-domain findings, domain SERIES/LOG hold observations. Corrections preserve old claims as history. Old STATUS overage and KB column-shift findings are closed; current manifest/schema issues are separate. |
-| Maturity | L0–L3 structure supported by current identity/judgment, accruing ledgers, matrix, dated rails and resolved predictions. L4 consumer evidence verified. L5 clean/current closeout not established; mechanical QC leg N/A under OPERATIONS. Confidence remains M; full profile does not erase observed owner inconsistencies. |
+| File | Bytes | Role | Boot? |
+|---|---|---|---|
+| `CLAUDE.md` | 48,622 | charter, 359 lines (97% of the 50,000 B desk-charter ceiling) | spawn |
+| `SCRATCH.md` | 13,772 | "pick up here", newest block first | step 2 |
+| `STATUS.md` | 20,492 | matrix, upgrade triggers, live reads, exit table, predictions, owed register, BOTTOM LINE (112 lines) | step 3 |
+| `workbook/PREDICTIONS.tsv` | 62,691 | 19 rows, 12 columns | step 4, column-scoped awk only |
+| `CALENDAR.md` | 15,866 | Colorado clock, seasonal clocks, dated upcoming | step 6 |
+| `THESIS.md` | 22,743 | per-channel stage tables and flip lines | no |
+| `TRADE.md` | 11,737 | five watch rows, stand-down banner, rejected log | no |
+| `LESSONS.md` | 74,718 | L-01 to L-53, newest first | no |
+| `NEXUS_BRIEF.md` | 8,025 | curated cross-agent brief | closeout step 3 |
+| `workbook/KB.tsv` | 553,895 | 361 rows, 13 columns, last `KB-AEO-361` 2026-12-02 | grep and append |
+| `board_log.tsv` | 43,686 | WALTER consumption ledger | grep at intake |
+
+Changed since the prior body: sixth workspace `crops/` (ledger only); third script `c3_winter_grade.py`.
+
+## 3. Per-dimension local representation
+
+| Dimension | Where it lives | Local form | Rich? |
+|---|---|---|---|
+| Thesis structure | `THESIS.md` § C1 to C6, § TIER-2 BACKDROP | `stage → mechanism → state` table plus a "Bidirectional flip" line per channel | yes |
+| Convergence / scoring | `STATUS.md:11-22` | 1–5 per channel with Independence column and conservation line, "1+2+2+2+3+4 = 14" | yes |
+| Invalidation / exit | `STATUS.md:61-78` (state); `THESIS.md` flip lines (rule text) | KILL and CONFIRM rows per channel, verdict cell, separate fired counts | yes, three rows ungradeable (D1) |
+| Thresholds | `CLAUDE.md:150-210` bands; `STATUS.md:41-58` Band column | Yellow/Orange/Red per metric with routing; guard rows beside the slot, Powell and 24MS bands | yes |
+| Predictions | `workbook/PREDICTIONS.tsv` | `AEO-NN`, confidence, tier, if-falsified action | yes (19 rows) |
+| Trade | `TRADE.md` | five dated watch rows, per-row `Last Updated` cell | adequate, row 1 stale (D2) |
+| Cross-agent routing | `CLAUDE.md:228-240`; `NEXUS_BRIEF.md`; direct packets to peer inboxes | brief-first, packet for acute; `outbox/` crisis only | yes |
+| Ledgers | central `workbook/`; domain `*/workbook/` declared in `LEDGER_GLOB` | one-way layer contract: observations → KB findings → STATUS | yes |
+
+Predictions at cutoff (Status column, all rows): **OPEN 11** — AEO-02, -03, -07, -08, -10, -12, -13, -14, -17, -18, -19. **HIT 7** — AEO-01, -04, -05, -06, -09, -11, -15. **MISS 1** — AEO-16. Nearest resolvers: AEO-18 MWD vote 12/08, AEO-14 12/10, AEO-02 and AEO-10 12/31 (`STATUS.md:82`).
 
 ## 3b. Invalidation-surface inventory
 
-This is the current locator inventory for human falsification reviews. The existing automated scanner discovers files by path patterns; it does not ingest these profile rows. Read the named owner surface before grading; none of these copied descriptions substitutes for its exact letter. Stamp means in-content observation/rule date, not this profile's date.
-
-| Surface (AEOLUS-relative) | Kills / flips / tests what | In-content stamp | Fired-state form / limit |
+| Surface (file) | Kills / flips what | Stamp (in-content) | Fired-state form |
 |---|---|---|---|
-| `STATUS.md` §EXIT / INVALIDATION | Six standing channel rails, distinct from whole-thesis failure | October 10 synthesis; each row's own observation date | Explicit FIRED/NOT FIRED; C5 fired, C4 non-renewal leg ungradeable; C3 winter out of window. |
-| `STATUS.md` §UPGRADE TRIGGERS + `CLAUDE.md` C5/C6 blocks | C1 operational landfall; C5 three complete days; C6 entry/exit by the same leg | C1 October 9/10; C5 September 28 ruling and October 9 observation; C6 October 10 re-key | C1 Isaias NOT FIRED; C5 FIRED, historical September 10–12 fire retained; C6 current legs NOT FIRED. These are owner-record states as of their dates. |
-| `THESIS.md` C1–C6 bidirectional flips | Channel mechanism failure/confirmation, including C5 separate river/Panama/pass-through legs | C2/C3 October 10; C5 letter pointer corrected October 10; C6 August 27 and October 10 clauses | Narrative states/letter conditions. C6 final adopted-alternative instruction contradicts its own correction; owner reconciliation owed. |
-| `workbook/PREDICTIONS.tsv` | Individual forecast resolution and falsification criteria | Per-row timestamp/resolver | OPEN/HIT; no overdue OPEN timeframe identified at October 21 census. No independent market grading. |
-| `TRADE.md` insurer successor + `STATUS.md` vehicle trigger | Vehicle arming/re-arm, not C1 channel grade | October 10 row refresh | RNR track arm met, late notice consumed NO-BUILD October 11. |
-| `hurricane/README.md`, `DOSSIER.md`, `SOURCES.md` | C1 watch versus major-landfall upgrade; ACE/landfall kill; AEO-01 inputs | Standing August 13 definitions; October 8–10 observations; September 28 ACE method repair | Watch/arm versus NOT FIRED landfall kept separate. Numbered storms only; current-year ACE provisional. |
-| `wildfire/README.md`, `DOSSIER.md`, archive dossier §4 | C4 loss/non-renewal conjunction, event-loss upgrade, AEO-09 outlook | October 1 outlook read October 9; H1 loss evidence; September 18 rule decisions | Acreage is not loss. Annual MCAS cannot satisfy two-quarter condition; moratorium censors CA benign inference. Historical worker hedge question already resolved. |
-| `water/AGENT.md`, `SOURCES.md`, `DOSSIER.md` | C5 exact daily-mean observation legs, freight and Panama instruments; C6 observed elevations and projected/policy basis | October 9 worker / October 10 owner; September 18 method addendum | Unrounded Rhine means, frozen NNW, ≥90/96 readings; forecast crossing is not exit. Slots/transits/draft separate. Published Powell model runs cannot substitute for unpublished Exhibit Run. |
-| `archive/WATER_DOSSIER_ARCHIVE_2026-10-10_9-28-pass-to-sec5.md` standing Mississippi rule | Prevents grading across incompatible observation bases | September 18 ruling, preserved at lines 121–132 | NO MISSISSIPPI THRESHOLD MAY BE GRADED until structural basis column exists; observation-only remains allowed. Hot navigation does not clearly carry restriction; owner repair question retained. |
-| `seismic/README.md`, `AGENT.md`, `DOSSIER.md`, `workbook/EVENTS.tsv` | S-1–S-5; separately Will-gated promotion/dormancy criteria | September 28 scan; September 7 event | Owner STATUS/KB-160 grades S-5 FIRED-ON-LETTER; worker NOT-GRADED is provenance, not missing owner work. S-2 prose AND conflicts with formal OR. |
-| `regime/DOSSIER.md` and `AGENT.md` | Root measurement comparators and AEO-02 season-specific input | Observation September 30 / dossier October 9 | No independent regime channel or kill tree. A different season crossing a comparator does not resolve AEO-02. |
+| `STATUS.md` § EXIT / INVALIDATION (`:61-78`) | Per-channel KILL and CONFIRM rows (10 rows) | `:61` "re-derived 2026-12-02 from the THESIS.md flip lines, on DAEDALUS sweep #6" | Verdict cell "**FIRED 11/30**"; line `:78` "Fired: kill rules 1 (C1) · confirm rules 0" |
+| `THESIS.md` flip lines (`:25`, `:40`, `:54`, `:69`, `:89-93`, `:111-116`) | Rule text for each kill and confirm | `:5` "Sync note (2026-11-23)" | Rule text only; state is written in STATUS |
+| `CLAUDE.md` § C5 → 5 (`:187-210`) + `STATUS.md:29` | C5 upgrade: Kaub ≤40 AND Duisburg-Ruhrort ≤180, 3 complete days; "European low water ended" record | `:187` "Levels RE-KEYED 2026-10-31"; `:210` WQ-741 A 2026-11-23 | STATUS line "NOT FIRED since the window ending 11/13"; a gap fire is a "REGISTERED HISTORICAL FIRE" (`:42`) |
+| `STATUS.md` § C6 → 5 (`:31-38`) | Three entry legs (Mead realised, 24MS, Powell realised) plus the milestone band | per-row `[12/01]` reads; `:38` "ORANGE since 12/02" | State column per leg; band colour line |
+| `CLAUDE.md` § THRESHOLDS (`:150-180`) | Banded metrics feeding scores | dated rulings in each row | `STATUS.md` Band column |
+| `workbook/PREDICTIONS.tsv` | Per-forecast HIT / MISS / FALSIFIED | `Date`, `Timeframe` columns | `Status`, `Date_Resolved`, `Outcome` cells |
+| `TRADE.md` row 1 (`:22`) + banner (`:5-12`) | Successor long RNR arming, season-end kill | `:14` "all five rows reconciled 2026-11-23" | STAND-DOWN banner; row conviction cell |
+| `seismic/README.md` § ARMED TRIGGERS (`:41-59`) | S-1 to S-4 fire; S-5 log-only (WQ-731) | `:58` "WQ-731, Will 2026-11-23" | `seismic/DOSSIER.md:3` status line |
 
-## 4. Deviations and do-not-touch constraints
+Not falsification surfaces: `regime/` (root, no score), `CALENDAR.md` (clock), `water/DOSSIER.md:85` (a no-grade restriction, not a kill).
 
-- Preserve the three-layer domain design, no insurance folder, and central finding/prediction ownership. Quiet seismic work is expected; test sources and triggers rather than counting entries.
-- Count antecedents once: Rhine/Danube share the European-basin root; do not weld it to ENSO. Powell/Mead are coupled; C6 still has a distinct realized Powell operational leg, so “Mead binds” does not mean Powell can never trigger a rule.
-- Grade Rhine on unrounded complete-day means using the registered frozen references. Preserve historical fires and the whole dark-window scan. Missing data is not a negative observation; no live threshold re-key without its ruling.
-- Preserve ENSO family/baseline distinctions: ONI, RONI, traditional monthly/weekly and relative explanatory products are not interchangeable. Revisions are not automatically transcription errors; compare ACE with date-matched normal.
-- Panama slots, transits and arrivals are different quantities, even when values coincide. The old 38.70 baseline was superseded; do not revive it. Water source paths distinguish live versus failed methods and data basis.
-- Peril is not loss: acreage/ACE cannot replace insured-loss instruments; cat-bond spread is not renewal ROL. Cotality event model estimates are not issuer market tallies. Florida figures reconcile to CORAL.
-- C6 distinguishes scheduled cuts, modelled maxima, operating sideboards and method breakpoints. Agreement-conditioned effectiveness supersedes the unsupported October 1 date. This profile verifies internal consistency, not independent legal or hydrological truth.
-- Event-gated TRADE/no position is valid. Worker reports and historical corrections remain dated records, not unhandled queues. Do not re-request WATT's already-consumed Hoover answer.
-- Elevation and policy instruments govern water work. The original rationale for deleting a Powell percent-full figure was not relocated in current sources; historical deletion provenance remains in the preserved prior profile, not falsely certified here.
+## 4. Deviations from standard
 
-## 5. Verified remaining work and comprehension limits
+| # | Deviation | Verdict | Evidence |
+|---|---|---|---|
+| D1 | Three of ten exit rows cannot reach a verdict: C4 kill CANNOT-FIRE (no non-renewal instrument), C5 European kill NOT GRADEABLE (no €/t freight source), C5 pass-through UNKNOWN (CARL's instrument) | debt | `STATUS.md:70`, `:71`, `:73`; `THESIS.md:91` |
+| D2 | C1 kill fired 11/30 but `TRADE.md` row 1 still reads "NOT ARMED [11/23]", last changed 11/23; `STATUS.md:27` still says "Exit leg 2 live to 11/30" | debt: fired falsifier unapplied | `TRADE.md:22`; `STATUS.md:27`, `:67`; commit `e6f3e66504` |
+| D3 | STATUS self-level line reads L2; ROSTER row reads "DAEDALUS `L2` … missing falsification surface"; map is L4 | debt (stale labels; ROSTER is PROME's) | `STATUS.md:5`; `PROME/ROSTER.md:90` |
+| D4 | Charter FILES table omits `crops/`, `scripts/`, `research/`, `design/`, `registry/`, `board_log.tsv`; workspace table lists `crops/` | debt (index gap) | `CLAUDE.md:272-288`, `:345` |
+| D5 | `domain_log_check.py` `DOMAINS` covers five folders, not `crops/`, although `crops/workbook/LOG.tsv` exists | debt (guard perimeter) | `scripts/domain_log_check.py:36-42` |
+| D6 | Charter at 48,622 B leaves 1,378 B under the desk-charter ceiling; READS row still cites 48,034 B; boot step 4 still says PREDICTIONS "~45 KB" (62,691 B) | debt (thin headroom; stale figures) | `PROME/registry/READS.tsv:522`; `CLAUDE.md:29` |
+| D7 | 12 top-level `outbox/` packets from 7/22 and 8/03; charter routes packets direct to recipient inboxes, outbox crisis only | debt (legacy residue) | `CLAUDE.md:253` |
+| D8 | Dossiers read "Last real data refresh: 2026-11-05" under a banner that current state moved to SERIES and STATUS | equivalent (dated history) | `water/DOSSIER.md:5`, `:7` |
+| D9 | Three-layer contract, no `insurance/` folder, roots unscored, seismic exempt from the liveness guard | better | `CLAUDE.md:292-306`, `:347`, `:352` |
 
-| ID | Current issue / responsible next step |
+## 5. Load-bearing context / DO NOT TOUCH
+
+| Item | Why | Evidence |
+|---|---|---|
+| Rhine trigger: grade on unrounded daily means; a day under 90 of 96 readings is skipped, not a miss | SERIES rounds to whole cm; rounding can fake a fire | `CLAUDE.md:188`, `:198` |
+| AEO-11 HIT under the old 10-day clause stands; never re-derive it from the current rule | historical resolution | `CLAUDE.md:206` |
+| Dark-window scan: record a gap fire as historical, never back-fill a score from it, never let it expire | step 6c | `CLAUDE.md:42-43` |
+| No Mississippi threshold is graded until the basis is a structural column; levels only | 9/18 standing rule | `CLAUDE.md:167`; `water/DOSSIER.md:85` |
+| Never grade Powell band or C6 leg 3 off a published 24-Month Study table | published runs hold 3,510 by construction | `CLAUDE.md:170` |
+| Powell is not a C6 flip instrument; Powell leads, Mead binds | one coupled system, count once | `THESIS.md:115` |
+| SLOTS ≠ TRANSITS; label the quantity on every Panama figure | they collide at 32 | `CLAUDE.md:166`; `STATUS.md:8` |
+| Layer contract is one-way; KB stays central and unsplit; `KB-AEO-NN` and `AEO-NN` IDs only in `workbook/` | cross-domain rows; ID scheme | `CLAUDE.md:292`, `:306`, `:354` |
+| `LEDGER_GLOB` line `*/workbook/*.tsv`; a new domain folder needs its glob | else staleness checks skip it | `CLAUDE.md:307`; `workbook/LEDGER_GLOB:11` |
+| Shared-input rule: an observation lives in the folder that owns the instrument | 8/13 drought misfiling | `CLAUDE.md:311`, `:315-321` |
+| Worker hard limits: no writes outside folder, no scoring, firing, resolving or routing | a worker error costs a rejected proposal, never a ledger | `CLAUDE.md:331-332` |
+| `regime/` and `water/` are roots, no matrix row; `hurricane/` and `wildfire/` peril legs, no own score | double-count guard (Independence column) | `CLAUDE.md:347`, `:350` |
+| `seismic/` quiet is correct; audit triggers and sources, never entry count; exempt in the log guard | event-triggered watch | `CLAUDE.md:352`; `scripts/domain_log_check.py:41` |
+| C3 summer cooling has no registered band; re-spec owed before 2027-05-01 | old symmetric row was unreachable | `CLAUDE.md:162` |
+| NEXUS brief fold is the session's last write-back | stale-brief mechanism | `CLAUDE.md:82` |
+
+**Old-profile items dead at cutoff:** composite "17/30" (now 14/30, `STATUS.md:22`); "AEO-04/05/06/11 HIT; remaining nine OPEN" (now 7 HIT, 1 MISS, 11 OPEN); "five workspaces" (six, with `crops/`); charter "48,034 B" (48,622 B); O4 split Rosario row (all 1,335 data rows of `water/workbook/SERIES.tsv` have 7 fields); O6 S-2 AND versus OR (`seismic/README.md:48` reads "or"); O6 Mississippi rule absent from active navigation (now `CLAUDE.md:167` and `water/DOSSIER.md:83`); O2 CARL versus MARCO routing residue (`CLAUDE.md:118`, `:237`); TRADE's WATT dependency (closed, `TRADE.md:48`). **Still true:** three-layer design, no insurance folder, Powell/Mead coupling, peril is not loss, TERRY's RNR NO-BUILD receipt (`AGENTS/TERRY/research/2026-10-11_WQ409-source-and-intake-receipt.md:21`).
+
+## 6. Maturity snapshot
+
+Grade lives in `FLEET_MAP.tsv` (row `AEOLUS`). Where a grader reads each leg:
+
+| Leg | Read |
 |---|---|
-| O1 | AEOLUS reconcile THESIS C6 adopted-alternative contradiction, August 26 stage1 under October 10 sync, and dated pre-landfall C1 stage state. Owner supplies current observations; DAEDALUS does not invent them. |
-| O2 | AEOLUS retire CALENDAR's superseded October 1 next-check, close TRADE's already-answered WATT dependency, and reconcile CARL versus MARCO economic-instrument routing residues. |
-| O3 | Existing full boot-read manifest/owner attestation remains owed through PROME; live checker rc2 assessed0. Charter is 48,034 B; regime dossier 29,957 B exceeds the 75% rotation threshold. Complete declared scope before certifying desk-wide cap compliance. |
-| O4 | AEOLUS repair split Rosario record in water SERIES physical lines 789–790: two six-field rows under seven-field header. No economic value change implied. |
-| O5 | AEOLUS reconcile current worker instructions: regime DJF already fetched; wildfire Cotality already admitted; water gauge/instrument names already registered. Preserve dated old reports. |
-| O6 | AEOLUS clarify S-2 categorical AND prose versus formal OR and expose the still-binding Mississippi no-grade restriction in active navigation. No threshold change or wrong event grade inferred here. |
-| O7 | Domain-log guard warning followed by incompatible clean footer reproduced when LOG is missing. Advisory rc0 is intentional. No live missing log found. Any guard remedy requires its normal independent review. |
-| O8 | Carry existing owner tasks: C2 PSD/C3 HDD observation homes, S-5 base-rate/re-spec, unobservable non-renewal/other instruments and registered future research. These are not new commissions. Minor STATUS C3 vintage qualifier remains stale. |
+| L0 skeleton | `CLAUDE.md` § BOOT SEQUENCE `:24-62`, § CLOSEOUT `:63-86`, § FILES `:270-354` |
+| L1 current judgment | `STATUS.md:4` Status line; BOTTOM LINE `:108-110` |
+| L2 structured record | `workbook/KB.tsv` tail; domain `*/workbook/LOG.tsv`; `board_log.tsv`; `registry/corrections_receipts.tsv` |
+| L3 convergence | `STATUS.md:11-22` |
+| L3 exit rules | `STATUS.md:61-78`; `THESIS.md` flip lines |
+| L3 predictions | `workbook/PREDICTIONS.tsv` Status / Date_Resolved / Outcome; `STATUS.md:82` |
+| L3 dated falsification | `STATUS.md:61` re-derivation stamp; per-row windows `:68-69` |
+| L4 trade surface | `TRADE.md:14-26`; TERRY receipt above |
+| L4 signals consumed | `NEXUS_BRIEF.md`; peers' `inbox/processed/*from-AEOLUS*` (CARL 14 at cutoff) |
+| L5 clean closeouts | stamp-fix commits (`c8cf668168` 12/02); TRADE versus STATUS agreement (D2); inbox state |
+| L5 mechanical QC | N/A (WQ-181 ②) |
 
-Old A1 guard invoker, A2 KB width, A4 AEO-06/11 unresolved records, A5 unencoded FL correction, A6 TRADE date ambiguity and OPEN_THREADS archive request are closed. Original A3 STATUS overage is cleared; current charter/manifest debt is different. No “no owner sessions,” “no trade consumption,” “grade Kilauea again,” or “admit Cotality again” finding survives.
+## 7. Open questions / comprehension gaps
 
-Guard evidence includes actual clean and alert fixtures, plus the missing-log counterexample. The live today-only guard run is vacuous because no domain work was detected that day; it cannot certify historical completeness. Research scripts, primary source data, most individual observation semantics and the complete historical archive were not re-executed/read. These limits qualify economic/whole-desk-health claims, not the refreshed map of where the desk's current structure lives.
+- **Not read:** `LESSONS.md`, KB, VX, FLOW bodies; domain `AGENT.md`, `SOURCES.md`, `RUN_REPORT*.md`; `PANAMA_SERIES.md`; the WALTER card; `research/`, `design/`, `archive/`, `sources/`; scripts past docstrings.
+- **Not run (brief forbids):** `read_cap_check.py`, `domain_log_check.py`, `c3_winter_grade.py`; byte figures are `git cat-file -s`.
+- **Not verified:** TERRY consumption after 10/11; whether `c3_winter_grade.py` (named only in `SCRATCH.md:71`) belongs in the charter FILES table or READS; whether the 12 old outbox packets reached their recipients.
+- **Open for the desk:** D1, D2, D3.

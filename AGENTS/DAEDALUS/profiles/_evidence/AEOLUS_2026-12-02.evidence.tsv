@@ -1,0 +1,59 @@
+section	claim	path	line	quote
+1	Domain: climate to economy via channels	AGENTS/AEOLUS/CLAUDE.md	5	How climate and weather reprice markets, via concrete transmission channels
+1	Class line Market-agent	AGENTS/AEOLUS/CLAUDE.md	4	**Class:** Market-agent — climate / weather / temperature / storms
+1	El Nino larger picture AEOLUS, CORAL keeps Florida effects	AGENTS/AEOLUS/CLAUDE.md	94	CORAL keeps El Niño's effect on Florida and storms threatening Florida
+1	C5 routes to CARL, repointed from MARCO	AGENTS/AEOLUS/CLAUDE.md	118	repointed from MARCO 2026-07-31
+1	ROSTER row for AEOLUS	PROME/ROSTER.md	90	| AEOLUS | Climate → economy (macro; insurance/ag/energy-demand channels)
+1	Composite 14/30 conservation	AGENTS/AEOLUS/STATUS.md	22	Conservation: 1+2+2+2+3+4 = 14
+1	Zero capital	AGENTS/AEOLUS/TRADE.md	16	AEOLUS holds zero capital and issues no trade recommendation here
+2	Charter size	AGENTS/AEOLUS/CLAUDE.md	0	BYTES=48622
+2	STATUS size	AGENTS/AEOLUS/STATUS.md	0	BYTES=20492
+2	PREDICTIONS size	AGENTS/AEOLUS/workbook/PREDICTIONS.tsv	0	BYTES=62691
+2	LESSONS size	AGENTS/AEOLUS/LESSONS.md	0	BYTES=74718
+2	KB size	AGENTS/AEOLUS/workbook/KB.tsv	0	BYTES=553895
+2	KB last row 361 dated 12/02	AGENTS/AEOLUS/workbook/KB.tsv	362	St. Johns River (FL): three AEOLUS gauge lines registered
+2	Boot step 2 SCRATCH	AGENTS/AEOLUS/CLAUDE.md	27	**Read `SCRATCH.md`** — where you left off
+2	Boot step 4 predictions column-scoped, ~45 KB	AGENTS/AEOLUS/CLAUDE.md	29	the file is ~45 KB of notes
+2	crops ledger-only workspace	AGENTS/AEOLUS/CLAUDE.md	345	| `crops/` *(added 2026-11-23, KB-AEO-315)*
+2	c3_winter_grade named in SCRATCH	AGENTS/AEOLUS/SCRATCH.md	71	Run `scripts/c3_winter_grade.py` any session.
+3	Predictions OPEN 11 list	AGENTS/AEOLUS/STATUS.md	82	**OPEN (11):** AEO-02 Niño-3.4 ≥1.5 NDJ 99% (12/31)
+3	Predictions resolved list	AGENTS/AEOLUS/STATUS.md	82	AEO-15 HIT, AEO-16 MISS (11/19)
+3b	Exit table re-derived 12/02	AGENTS/AEOLUS/STATUS.md	61	re-derived 2026-12-02 from the THESIS.md flip lines, on DAEDALUS sweep #6
+3b	C1 kill fired 11/30	AGENTS/AEOLUS/STATUS.md	67	**FIRED 11/30** — channel-kill; thesis migrates to C2/C3
+3b	Fired counts separated	AGENTS/AEOLUS/STATUS.md	78	**Fired: kill rules 1 (C1) · confirm rules 0.**
+3b	THESIS sync stamp	AGENTS/AEOLUS/THESIS.md	5	**Sync note (2026-11-23):** C2, C5 and C6 stage cells
+3b	C1 flip line	AGENTS/AEOLUS/THESIS.md	25	*bear-kill* = ACE <90% normal + no major US landfall by Nov 30
+3b	C5 levels re-keyed 10/31	AGENTS/AEOLUS/CLAUDE.md	187	Levels RE-KEYED 2026-10-31 to Kaub 40 / Duisburg-Ruhrort 180
+3b	C5 state not fired since 11/13	AGENTS/AEOLUS/STATUS.md	29	**C5 →5 — NOT FIRED since the window ending 11/13**
+3b	C6 milestone band orange	AGENTS/AEOLUS/STATUS.md	38	**State: 🟠 ORANGE since 12/02**
+3b	TRADE rows reconciled 11/23	AGENTS/AEOLUS/TRADE.md	14	all five rows reconciled 2026-11-23
+3b	Seismic S-5 log-only WQ-731	AGENTS/AEOLUS/seismic/README.md	58	**S-5 is log-only for this count (WQ-731, Will 2026-11-23 12:03 ET
+3b	Seismic no trigger fired	AGENTS/AEOLUS/seismic/DOSSIER.md	3	event-triggered watch — no trigger currently fired
+4	C4 kill cannot fire	AGENTS/AEOLUS/STATUS.md	70	leg 2 has no instrument (KB-235) | CANNOT-FIRE
+4	C5 European kill not gradeable	AGENTS/AEOLUS/STATUS.md	71	no €/t source | NOT GRADEABLE as written
+4	C5 pass-through unknown	AGENTS/AEOLUS/STATUS.md	73	not measured (CARL's instrument) | UNKNOWN
+4	TRADE row 1 not armed 11/23	AGENTS/AEOLUS/TRADE.md	22	(NOT ARMED [11/23]; armed on its letter by Isaias 10/6–8 only, history)
+4	STATUS exit leg 2 live to 11/30 stale	AGENTS/AEOLUS/STATUS.md	27	Exit leg 2 live to 11/30.
+4	Self-level L2	AGENTS/AEOLUS/STATUS.md	5	**Self-level:** L2
+4	ROSTER stale L2 note	PROME/ROSTER.md	90	DAEDALUS `L2` w/ spawn-cadence debt + missing falsification surface
+4	domain_log_check five domains	AGENTS/AEOLUS/scripts/domain_log_check.py	41	"seismic":   ("EVENTS.tsv", set()),
+4	READS row cites 48,034 B	PROME/registry/READS.tsv	522	48,034 B over budget, under single-read cap
+4	Outbox crisis only, packets direct	AGENTS/AEOLUS/CLAUDE.md	253	write the packet directly to the recipient's `inbox/`
+4	Dossier two-clock header	AGENTS/AEOLUS/water/DOSSIER.md	5	> **Last real data refresh: 2026-11-05**
+4	Dossier current-state moved banner	AGENTS/AEOLUS/water/DOSSIER.md	7	CURRENT STATE MOVED (2026-11-23)
+5	Completeness rule	AGENTS/AEOLUS/CLAUDE.md	188	<90 of its 96 readings is INCOMPLETE and SKIPPED
+5	Unrounded means	AGENTS/AEOLUS/CLAUDE.md	198	GRADE ON UNROUNDED DAILY MEANS
+5	AEO-11 not re-derived	AGENTS/AEOLUS/CLAUDE.md	206	Do NOT re-derive the historical fire from this rule.
+5	Never back-fill score	AGENTS/AEOLUS/CLAUDE.md	43	Never back-fill a score from a historical fire
+5	Mississippi no-grade	AGENTS/AEOLUS/water/DOSSIER.md	85	NO MISSISSIPPI THRESHOLD MAY BE GRADED
+5	Never grade off published 24MS	AGENTS/AEOLUS/CLAUDE.md	170	NEVER grade it, or C6 →5 leg 3, off a PUBLISHED 24-Month Study table
+5	Powell not a flip instrument	AGENTS/AEOLUS/THESIS.md	115	Powell is NOT a flip instrument.
+5	KB not split by folder	AGENTS/AEOLUS/CLAUDE.md	306	KB.tsv is NOT split by folder, deliberately.
+5	LEDGER_GLOB domain line	AGENTS/AEOLUS/workbook/LEDGER_GLOB	11	*/workbook/*.tsv
+5	Shared-input rule	AGENTS/AEOLUS/CLAUDE.md	311	An observation lives in the folder that OWNS the instrument
+5	Seismic exempt from #1 guard	AGENTS/AEOLUS/CLAUDE.md	352	`seismic/` is deliberately exempt from the #1 guard.
+5	Summer CDD no band	AGENTS/AEOLUS/CLAUDE.md	162	A summer CDD re-spec is OWED before 2027-05-01
+5	S-2 reads or	AGENTS/AEOLUS/seismic/README.md	48	onshore within ~100 km of a major insured urban zone
+5	WATT dependency closed	AGENTS/AEOLUS/TRADE.md	48	dependency closed 2026-10-21, DAEDALUS refresh item 2
+5	TERRY NO-BUILD receipt	AGENTS/TERRY/research/2026-10-11_WQ409-source-and-intake-receipt.md	21	| 10/10 AEOLUS RNR late notice | NO-BUILD.
+6	BOTTOM LINE 12/02	AGENTS/AEOLUS/STATUS.md	110	**2026-12-02 11:16 ET (PROME launch on Will's word 11:02 ET):** Composite 14/30.
