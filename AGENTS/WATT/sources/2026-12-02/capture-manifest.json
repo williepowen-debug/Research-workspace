@@ -1,0 +1,12 @@
+{
+  "session": "watt-2026-12-02-2f739602 (PROME spawn prome-f5, D:L867)",
+  "captures": [
+    {"what": "boot.py (power_watch + tape_scan)", "observed_at": "2026-12-02T00:38-05:00 (power_watch stamp 05:38 UTC)", "result": "DM2 rt_unverified_fivemin_lmps HTTP 401 on the LMP leg, the on-peak leg and the tape-scan call; EIA retail leg read timeout; PJM emergency board 2 postings (#105622 11/30 13:06, #105623 12/01 08:43, both Post Contingency Local Load Relief Warnings, FE-PN / FE-AP FE-PN); EIA-930 PJM 100,823 MW at 04Z Dec 2 = 93.9% of 107,349 MW (13Z Dec 1)", "saved": "no file (stdout only; quoted in KB-WATT-235)"},
+    {"what": "DM2 gen_outages_by_type, WATT-13 resolver", "url": "https://api.pjm.com/api/v1/gen_outages_by_type?rowCount=5000&startRow=1&region=PJM RTO&forecast_execution_date_ept=11/1/2025 00:00to11/30/2025 23:59", "observed_at": "2026-12-02T00:40:59-05:00", "status": 401, "bytes": 0, "note": "key present in FORGE/tools/market-data/.env (32 chars); one call, not retried; November 2026 not requested after the 401"},
+    {"what": "FERC eLibrary AdvancedSearch docket ER27-214 (WALTER's unverified number)", "observed_at": "2026-12-02T00:41:49-05:00", "status": 200, "hits": 0},
+    {"what": "FERC eLibrary AdvancedSearch text 'postpone Base Residual Auction complaint', filed 11/25-12/02", "file": "ferc-elib-text-postpone-bra.json", "observed_at": "2026-12-02T00:41:49-05:00", "status": 200, "hits": 3},
+    {"what": "FERC eLibrary AdvancedSearch docket EL27-21, filed 11/20-12/02", "file": "EL27-21-filings.json", "query": "EL27-21-query.json", "observed_at": "2026-12-02T00:41:5x-05:00", "status": 200, "hits": 8},
+    {"what": "FERC eLibrary AdvancedSearch docket EL27-21 by issued_date and posted_date 11/20-12/02", "observed_at": "2026-12-02T00:42:24-05:00", "status": 200, "hits": "8 each, all category Submittal, zero Issuance"},
+    {"what": "FERC eLibrary file download, PJM preliminary answer 20261130-5432 (file 7EC25572-6EEB-C236-9E5F-A231A2B00000)", "observed_at": "2026-12-02T00:42-05:00", "status": "GET 405 (method), POST 401", "note": "same wall as November 29 (KB-228); not worked around; complaint PDF 20261127-5060 not attempted by POST"}
+  ]
+}

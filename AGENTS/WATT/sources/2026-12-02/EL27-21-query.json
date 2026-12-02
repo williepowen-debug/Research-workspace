@@ -1,0 +1,39 @@
+{
+  "searchText": "",
+  "searchFullText": true,
+  "searchDescription": true,
+  "dateSearches": [
+    {
+      "dateType": "filed_date",
+      "startDate": "2026-11-20",
+      "endDate": "2026-12-02"
+    }
+  ],
+  "relativeDateSearches": [],
+  "categories": [],
+  "libraries": [],
+  "affiliations": [],
+  "docketSearches": [
+    {
+      "docketNumber": "EL27-21",
+      "subDocketNumbers": []
+    }
+  ],
+  "fedRegisterCite": null,
+  "fedCourtCaseNumber": null,
+  "fercCite": null,
+  "accessionNumber": null,
+  "opinion": null,
+  "orderNumber": null,
+  "docketed": null,
+  "parentAccessionNumber": null,
+  "eFiling": false,
+  "availability": [],
+  "resultsPerPage": 100,
+  "curPage": 0,
+  "sortBy": "",
+  "groupBy": "NONE",
+  "idolResultID": "",
+  "allDates": false,
+  "classTypes": []
+}
