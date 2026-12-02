@@ -66,7 +66,7 @@ FLAGS=""
 # INDEX state; anything there but a space or "?" is staged in the SHARED index, and a commit
 # with no pathspec sweeps it in whoever staged it. Same flag, one more clause; no new gate.
 STAGED=$(printf '%s\n' "$STATUS_OUT" | grep -c '^[^ ?]' || true)
-STAGED=${STAGED:-0}
+STAGED=${STAGED:-?}   # blank = grep itself failed: keep the warning ("? STAGED"), never read as 0
 STAGED_NOTE=""
 [ "$STAGED" != "0" ] && STAGED_NOTE="; $STAGED STAGED in the shared index: a commit without a pathspec would sweep them in"
 [ "$DIRTY" != "0" ] && FLAGS="$FLAGS [DIRTY TREE: $DIRTY path(s)$STAGED_NOTE — may be another agent's live work; check ownership before ANY git op]"
