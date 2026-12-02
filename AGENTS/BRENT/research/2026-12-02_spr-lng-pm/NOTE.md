@@ -79,6 +79,11 @@ Session brent-2026-12-02-e3db6429 (Claude Code, Opus 5.5, desktop), Will-opened,
 
 **031 item 13 (ACTION, log):** "China continues to buy crude oil non-stop, 5th trading day in a row… despite EU and US last round of SPR dumping still ongoing" (@DarioCpx 08:56Z, X post only). **Logged as a claim. Its US-SPR half is CONSISTENT with my own reading, not in conflict with it:** no new DOE *announcement* after 10/29 does not mean no deliveries. US exchange deliveries are ongoing at about 3M a week, with about 27M left (§1). The EU half and the China-buying half are UNVERIFIED (no source). WALTER's "conflicts with your reading" framing is corrected back to WALTER.
 
+## 4. Will's 17:0x ET follow-up: "SPR pulled from again today" and "China buying again"
+
+- **SPR:** no new DOE action today. Both DOE listings (`/ceser/` and the newer `/hgeo/opr/`) show the newest SPR item as the 10/29 award; the newsroom's newest item is a 12/01 LNG export approval. The "additional emergency exchange" releases found by search date from April. "Pulled from again today" matches the EIA weekly released today (week 11/27: −3.007M to 270.458M, graded this morning), i.e. the ongoing delivery of the October award. Already encountered.
+- **China:** partly encountered. Restocking was logged on combo:paper-physical-gap on 11/17 and 11/27, and the '5th day' X claim on WALTER 031. New today: November import estimates (11.04–11.4 mb/d seaborne; Russell 12.43 total, about 1.88 mb/d to stockpiles) and Vortexa's ~150M-barrel crisis drawdown (search summaries, secondary). Logged on combo:paper-physical-gap; moves nothing.
+
 ## Sources read this session
 - energy.gov petroleum-reserves listing; DOE 10/29 award; DOE 10/23 Phillips 66 exchange; DOE 9/29 RFP (curl, honest client string, HTTP 200)
 - EIA `LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W` (HTTP 200)
