@@ -31,5 +31,13 @@ import pathlib
 txt='**As of:** 2023-11-14 17:00 ET | **STATUS commit:** `{}`.'
 orig_read=pathlib.Path.read_text
 pathlib.Path.read_text=lambda self,encoding=None: txt.format(PIN)
-PIN='ccccccc'; out=w.brief_provenance(); assert any('NOT among the last 30' in x for x in out), out; print('T4 unresolved pin still red: PASS')
-PIN='bbbbbbb'; out=w.brief_provenance(); assert not any('cites' in x for x in out), out; print('T5 older resolvable pin no longer red (WQ-719): PASS')
+# RE-KEYED 2026-12-02 (PROME packet 12/02; this file was test_wq719_exemption.py until then).
+# 1acf4452c4 (11/25, WQ-712 pin re-key) resolves the pin against REAL git (rev-parse,
+# merge-base, diff-tree) instead of `log -30`, so the stub hashes above no longer reach the
+# logic, and the red wording changed. T4 keeps the stub (an unknown hash stays red); T5 now
+# uses a real STATUS commit 40 revisions back, with the stub removed for that call.
+PIN='ccccccc'; out=w.brief_provenance(); assert any('🔴' in x and 'not a commit on this branch that touched STATUS.md' in x for x in out), out; print('T4 unresolved pin still red: PASS')
+w._git=real_git
+old=real_git('log','--format=%h','--','AGENTS/VIOLET/STATUS.md').split()[39]
+PIN=old; out=w.brief_provenance(); assert not any('cites' in x for x in out), out; print(f'T5 older resolvable pin {old} no longer red (WQ-719): PASS')
+pathlib.Path.read_text=orig_read
