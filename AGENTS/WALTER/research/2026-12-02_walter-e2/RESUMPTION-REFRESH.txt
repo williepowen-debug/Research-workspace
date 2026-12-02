@@ -1,0 +1,3 @@
+Resumption refresh 2026-12-02T18:40:01Z (walter-e2; prior read 18:18:34Z)
+fetch.py 18:39:42Z: ^VIX 18.43 (-4.31%), ^GSPC 7,411.24 (+0.10%), KRE 68.86 (-0.04%), HYG 76.35 (+0.14%) intraday provisional
+1m bars since 18:15Z: VIX hi 18.45 lo 18.35 (bars to 18:24Z only, vendor lag); SPX hi 7,423.24 lo 7,408.93; KRE hi 69.015 lo 68.865 (to 18:39Z)

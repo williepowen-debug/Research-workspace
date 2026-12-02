@@ -974,3 +974,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-02	VULCAN	SIG-W-20261202-020	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read 15:37Z (7 peers: violet, terry, dewey, henry, prome, bond, liquid); ORCH_INFLIGHT rows 11/25 and 11/27 only, stale
 2026-12-02	CREED	SIG-W-20261202-020	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read 15:37Z (7 peers: violet, terry, dewey, henry, prome, bond, liquid); ORCH_INFLIGHT rows 11/25 and 11/27 only, stale
 2026-12-02	HOMER	SIG-W-20261202-020	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read 15:37Z (7 peers: violet, terry, dewey, henry, prome, bond, liquid); ORCH_INFLIGHT rows 11/25 and 11/27 only, stale
+2026-12-02	CYPHER	SIG-W-20261202-022	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read at boot 2 (7 peers: violet, terry, henry, prome, bond, liquid, daedalus); ORCH_INFLIGHT CYPHER row 11/26 only, stale

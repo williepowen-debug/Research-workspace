@@ -1,0 +1,18 @@
+pull start: 2026-12-02T18:40:39Z
+
+ Ticker     Name                        Price     Change              As-of        Volume
+ ---------------------------------------------------------------------------------------
+ WAL        Western Alliance           $69.19     -0.23%         2026-12-02       247,776
+ ZION       ZION                       $61.89     +0.19%         2026-12-02       746,773
+ KRE        Regional Banks ETF         $68.83     -0.08%         2026-12-02     5,324,264
+ BZG27.NYM  BZG27.NYM                  $95.10     +0.33%         2026-12-02        19,953
+            └─ contract: UNKNOWN (name-cut-inferred-from-width-at-31:'Brent Crude Oil Last Day Financ')
+ CLF27.NYM  CLF27.NYM                  $86.71     +0.35%         2026-12-02       151,916
+            └─ contract: Jan 2027 (CLF27)
+ JPY=X      USD/JPY                   $160.78     +0.04%         2026-12-02             0
+ ^SKEW      ^SKEW                     $152.58     -0.00%  2026-12-01 ⚠stale             0
+ TTFF27.NYM TTFF27.NYM                 $87.44     +4.42% 2026-12-02 ⚠108m old            38
+            └─ ⚠ last trade 108.0 min old at fetch on a bar dated today (limit 45 min): the vendor feed may be frozen — not a live quote
+            └─ contract: UNKNOWN (name-cut-inferred-from-width-at-31:'Dutch TTF Natural Gas Calendar ')
+ EURUSD=X   EURUSD=X                    $1.08     -0.14%         2026-12-02             0
+ ⚠ vendor futures quotes run about 10 minutes behind (median, measured 2026-11-05, L925)
