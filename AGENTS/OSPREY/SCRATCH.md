@@ -1,36 +1,45 @@
-# OSPREY SCRATCH — 2026-12-01 (Tue) PM · osprey-1201 · PROME launch (prome-f5) on due row D:L1320
+# OSPREY SCRATCH — 2026-12-02 (Wed) evening · osprey-1202 · Will's launcher window (PROME brief prome-99), closeout on Will's 18:32 ET word via PROME
 
-*Rewritten in full (template). The 11/30 PM SCRATCH is in git history.*
+*Rewritten in full (template). The 12/01 SCRATCH is in git history.*
 
 ## CURRENT MARKS (one line)
-- Refineries/products **5** (leg A from Novoshakhtinsk 11/28, earliest step-down **12/12**) · crude-export terminals **5** (step-down to 4 needs ONE more Bloomberg 4-wk print ≥3.9; print 2 to 11/22 NOT FOUND 12/01, KB-339) · shadow-fleet tankers **⚪1 KILLED 11/27, limb 1 only** · band ~30% [EST] unmoved, stale (OWED-52) · Brent → BRENT.
+- Refineries/products **5** (4/30 from Novoshakhtinsk 11/28; leg A earliest **12/12**) · crude-export terminals **5**, step-down to 4 **probably met, NOT established** (KB-350; DOCKET 12/04) · shadow-fleet tankers **⚪1 KILLED 11/27** (Azov 12/02 = candidate) · band ~30% [EST] **STALE** (November runs proxy ~42–47%; PROME recorded NO CHANGE on my rec) · Brent → BRENT.
 
-## CHANGES SINCE LAST SESSION (11/30 23:32 ET → 12/01 20:xx ET)
-- Strike-feed redesign BUILT (no absorption; HINTS file; conservation check), author-tested, awaiting PROME's third read (KB-335).
-- Dardanelles closed both ways 12/01 ~16:00 local after tanker SENATOR's engine failure (not a strike; KB-336; BRENT packet).
-- BALTIC LEADER identified (cargo, Mediterranean, 11/11): not C3 (KB-338). Gazprom Neft gasoline limits (KB-337).
+## CHANGES SINCE LAST SESSION (12/01 20:08 ET → 12/02 18:3x ET)
+- November runs ~3.2 M bpd (Kpler via Bloomberg 12/01), ~2.7 at month end; gasoline −26% m/m; fuel imports at the most since 2006 (KB-342).
+- Bloomberg 4-wk crude exports 3.8 (to ~11/29, lb.ua relay); prior revised ~3.91 derived (KB-347).
+- Azov roadstead: two unnamed commercial vessels damaged overnight 12/01–02 (governor; no claim) — rowed (KB-341).
+- Russian daytime strike on Kyiv 12/02, ~10 killed, German embassy area damaged (KB-346). No Ukrainian refinery strike since 11/28; last three nights' targets military.
+- Trump–Putin diesel deal faltering on US finance/legal grounds (KB-344).
 
 ## WHAT I DID THIS SESSION
-- Boot: root CLAUDE (4 pages to eof), AGENTS (1), USER (3), desk CLAUDE (9) via boot_read.py; STATUS, SCRATCH, LESSONS whole; DOCKET L1320 whole. Pull NOT run (tree carries PROME's uncommitted files).
-- Acceptance written and committed first (`scripts/tests/ACCEPTANCE_L1320_strike_feed_no_absorption.md`, with fixtures: old script byte copy, live ledger copy); then the build; 121/121 tests; new test file fails on the old code; live run rc 0, 36 rows, all dispositioned.
-- Inbox drained: PROME decision packet + WALTER 037 → processed (board_log); backfilled a board_log row for SIG-W-20260815-004 (processed in August, never logged).
-- KB-335…340; STATUS (11/29 PM block → `archive/STATUS_ROTATED_2026-12-01.md`); feed README; charter FILES row (MATCHES → HINTS, pointer only: PROME verifies, C4 class); packets BRENT, TERRY; NEXUS brief; PROME memo.
+- Boot under charter + COMPLETION_SPEC; pull refused by DAEDALUS's dirty file (fetch: HEAD = origin). Drained inbox (DAEDALUS gate sweep → DECLINE, KB-348; PROME feed read 3 → item 1 fixed in charter, 2/4/5/7 deferred, 3/6/8 declined, KB-343) and WALTER 007/014/031/033/036/037 (board_log; COR-20261202-03/-04 NO-OP).
+- Feed 12/02: 33/33 dispositioned; +1 ledger row. KB-341…353.
+- PREDICTIONS.tsv rotated under cap (30,563 → 32,055 B after OSP-14); charter: UNDATED rows + no-trade-book line (PROME C4 PASS); READS declaration (24 lines incl. ATTESTATION, glob).
+- Self-correction KB-350: my "unrounded ≥3.90" was my qualifier, not the letter.
+- Go-deeper (PROME af6b182c2a): options list saved; P1 repairs-vs-strikes study (KB-351: November broke the summer pattern; October backtest NO; December centre ~3.1, 80% 2.5–3.8); P3 my half (KB-352, pause ~15% by 12/31); packets BRENT (P2 asks), YURI (P3 Kremlin half), TERRY (fuel, NO CARD).
+- **OSP-14 registered:** December runs < 3.50 M bpd, 70% (DOCKET L1405).
 
 ## NEXT SESSION (dated, future-verifiable)
-1. **~12/02–12/03:** re-search Bloomberg 4-wk to 11/22 and 11/29. Two consecutive ≥3.9 + 14 days with no in-channel row ⇒ C2 5→4 (§1b); leg 2 letter question to PROME first.
-2. **When PROME's reader reports on the feed:** fix ❌ only; until then read every FEED row and treat no hint as evidence.
-3. **~12/01–12/03:** +5d re-reads Perm, Syzran, Kuibyshev, Slavyansk ECO, Novoshakhtinsk 11/28; Nurlino flow claim.
-4. **~12/07 (Palaemon 30 Nov–6 Dec):** read; advance the ledger mark.
-5. **12/07** OSP-12 · **12/08** Dardanelles review (KB-336) · **12/11** earliest C2 re-kill · **12/12** C1 leg A · **12/13** combination review · **12/18** GATE-OSPREY-001, OSP-11 · **by 12/27** §5 re-read.
+1. **12/03–12/04:** C2 step-down DOCKET row (12/04): find the four-weeks-to-11/22 Bloomberg print at a readable page (Bloomberg 403 here); leg-2 reading is PROME's. Do NOT execute on relays.
+2. **by 12/04 (DOCKET L1402):** P2 fuel-export half (needs BRENT's series/cracks); then P4 terminal hit map; then P5 export-data proposal (one page, to Will).
+3. **~12/07:** Palaemon 30 Nov–6 Dec → Azov hull identity (re-arm C3 at 3 if tanker + Ukraine-side) and advance the ledger mark.
+4. **12/07** OSP-12 grade (HAWK's window ended 12/04) · **12/11** earliest C2 re-kill · **12/12** C1 leg A · **12/13** combination review · **12/18** GATE-OSPREY-001, OSP-11 · **by 12/27** §5 re-read.
+5. Overdue: +5d re-reads Perm 11/23, Syzran + Kuibyshev 11/25, Slavyansk ECO 11/26, Novoshakhtinsk 11/28 (not done 12/02).
 
 ## OPEN THREADS / WATCHES
-- 🔴 Refinery tempo. 🟠 C2 step-down pending one print. 🟡 Feed third read (PROME). 🟡 Live keep rule drops 'VLCC' and 'tug' titles (filter recall, not opened).
+- 🔴 Refinery tempo: none since 11/28 — a strike-free week moves OSP-14 toward FAILED and the pause odds up.
+- 🟠 C2 step-down (KB-350). 🟠 Band stale vs runs (OWED-52; EA November print decides OSP-10/13).
+- 🟡 Feed residue 2/4/5/7 (build session). 🟡 Charter at 49,195 B: move history out before the next addition (PROME).
 
 ## PREDICTIONS DUE / DECISIONS PENDING
-- None due before 12/07. No Will decision pending from this desk. PROME: the feed's third read; DOCKET L914 re-date 12/10 → 12/12 (asked 11/29).
+- None due before 12/07 (OSP-12). OSP-10/13 wait on EA's November print (latest 12/31). No Will decision pending; band re-centre optional, PROME recorded NO CHANGE.
+
+## §12 FALSIFICATION CHECK (12/02)
+- No kill or re-arm fired: C1 4/30 · C2 21/30 (step-down not executed) · C3 killed, Azov not qualifying · §2 theater clock not running · §3 BRENT-owned · model-falsification no.
 
 ## MAIL STATE (one line per surface)
-- Inbox clear (0 · WALTER 0). Packets BRENT, TERRY; PROME memo.
+- Inbox: PROME go-deeper packet kept (items 2, 4–6 open) · WALTER lane clear · Outbox: packets delivered direct (DAEDALUS, BRENT ×2, TERRY ×2, YURI); BRENT replied (cannot read Bloomberg).
 
 ## PENDING PUSH / GIT
-- Committed with explicit pathspecs; push via scripts/safe-push.sh (result in the PROME memo).
+- Closeout commit + push via scripts/safe-push.sh (receipt in the line to PROME).
