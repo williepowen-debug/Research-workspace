@@ -1,3 +1,5 @@
 release	period	scheduled_et	outcome	ref
 NY Fed repo facility 13:30 ET operation	12/02	12/02 13:30	CARDED (day total 2.604B; read 18:47:33Z); LIQUID graded it independently the same minute (liquid-fd message 13:48 ET; calendar read holds)	SIG-W-20261202-026
 NY Fed ON RRP 12:45 ET operation	12/02	12/02 12:45	CARDED as a small item (0.876B)	SIG-W-20261202-025
+Treasury buyback operation 10-20Y (results)	12/02	12/02, release time not read (release dated 12/02)	OWNER-COMPLETED: BOND read the results (STATUS 15:0x ET; record $75.775B offered, $6B accepted); PROME relayed to TERRY (d697df8d16); TERRY NO CARD (63893f9dfe); repeat noted on 031	SIG-W-20261202-031
+HENRY ECON_CALENDAR and DOCKET 12/02 afternoon	12/02	13:45 to 15:50 ET	No other scheduled release found for the window (HENRY calendar lists only BEA county GDP 08:30, UNKNOWN as before)	-

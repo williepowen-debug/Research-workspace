@@ -10,11 +10,13 @@ info: ["LIQUID", "REGINALD", "GIBBS", "OSPREY", "HAWK", "PROME", "RED"]
 precedence: "ROUTINE"
 signal_type: "correction"
 kill_strings: ["conflicts with your reading", "BRENT reports no DOE SPR release after 10/29", "NGF27 +3.8% at 13:40-13:46"]
+corrects: ["SIG-W-20261202-031", "SIG-W-20261202-028"]
+corrects_direction: "031 item 13 FLIP of WALTER framing (US half of the SPR claim consistent with BRENT; BRENT reading unchanged); 028 WEAKEN (NGF27 +3.4% on closes, not +3.8%)"
 confidence: 0.95
 confidence_language: "owner's own correction of its own reading and figure"
 resources: 1
 safety_net: "clear"
-cluster: "MULTI"
+cluster: "MISC"
 domain: "OIL_ENERGY"
 entities: ["SPR", "DOE", "EIA", "NGF27", "BRENT"]
 word_count: 232

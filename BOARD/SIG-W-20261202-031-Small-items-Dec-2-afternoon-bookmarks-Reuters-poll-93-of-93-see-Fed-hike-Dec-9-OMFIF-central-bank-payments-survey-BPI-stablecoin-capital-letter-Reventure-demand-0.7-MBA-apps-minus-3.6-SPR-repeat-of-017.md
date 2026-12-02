@@ -13,7 +13,7 @@ confidence: 0.7
 confidence_language: "mixed: items 1-3 read at source; 4 and 7 indeterminate; the rest X posts logged as claims"
 resources: 1
 safety_net: "clear"
-cluster: "MULTI"
+cluster: "MISC"
 domain: "MULTI"
 entities: ["Reuters", "FOMC", "OMFIF", "Bank Policy Institute", "ICI", "Reventure", "MBA", "CAR", "United Fidelity", "Russia", "China", "SPR"]
 word_count: 855

@@ -13,7 +13,7 @@ confidence: 0.85
 confidence_language: "letter contents read in one outlet that obtained it; letter itself not read"
 resources: 1
 safety_net: "clear"
-cluster: "SEMIS"
+cluster: "AI_INFRA_CAPEX"
 domain: "AI_CAPEX"
 entities: ["Nvidia", "Jensen Huang", "Elizabeth Warren", "Ron Wyden", "Megaspeed", "Singapore", "SEC"]
 word_count: 267
