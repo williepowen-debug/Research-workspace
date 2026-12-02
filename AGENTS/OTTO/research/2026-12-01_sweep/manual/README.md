@@ -16,3 +16,4 @@
 - `Dkt1484_notice-of-no-title-vehicles.pdf`, 1,243,384 B, sha256 `ddb17bc187b7c897f9f6aa3b41bd0b453cf3eaa19e771f1fda233517c092ca30`: 3-page notice plus 14-page Exhibit A, **531 no-title VINs** (ML-OTTO-423).
 - A second docket-list export (23:01 ET) was identical to `CourtDocs1.xlsx` (1,512 entries, newest Dkt 1515): not kept.
 - Still owed: Holman's twelfth application (~12/07–12/10); Superior Risk amended complaint (NYSCEF 650228/2026, before 12/31).
+- `NYSCEF_650228-2026_document-list_2026-12-01.pdf` (Will, 23:21 ET): the case's document LIST, 83 entries, not the complaint. Amended complaint = "COMPLAINT (AMENDED) *Corrected*" (filed 8/21, corrected copy received 9/14, Adams), also attached as Ex. 1 to Wilmington Trust's 10/02 motion to dismiss the amended complaint. Caption amended 10/05; plaintiffs' combined opposition to both motions to dismiss filed 11/16.
