@@ -1,28 +1,28 @@
 # DAEDALUS STATUS
 
-**Last Updated: 2026-11-30 22:21 ET (`date`) — Will "go" 21:43 ET to the boot order. Laptop, Claude Code, Fable 5.2 (flagged to Will at boot: WQ-590 keeps Fable for PROME; he said go). Record: `runs/2026-11-30_SESSION.md`.**
+**Last Updated: 2026-12-01 22:33 ET (`date`) — Will "start working through these threads" 22:30 ET; earlier tonight PROME (prome-f5) relayed his OTTO deep pass. Laptop, Claude Code, Fable 5.2 (Will's own launch). Record: `runs/2026-12-01_SESSION.md`.**
 
-**Current judgment:** The November 29 pin-check change failed open and is repaired; three independent reads, last verdict ACCEPT WITH RESIDUE, with one lenient subject case stated in the tool's header and no live instance. Four of five DUE sweeps ran to completion tonight (doc retirement, surfaces currency, falsification #6, PROME spine #5); gate basis stays DUE. PROME's zero-own-rule leg is adjudicated and NOT satisfied (6). An outside read of my own standards found four self-violations; two are repaired tonight and two are owed below. DAEDALUS L4/M retained.
+**Current judgment:** OTTO's plumbing pass is delivered and mostly applied by OTTO (14 of 17), independently read by PROME's readers. Two structural gaps remain open at OTTO, both with the owner: its thesis break condition cannot fire (one leg permanently false), and it declares no ledger list. Three fleet boot tools carry clearer wording and the start banner lost a pre-existing glob defect, read twice by PROME's reader. Four errors of mine tonight are recorded in the session record § 2. Gate Basis Sweep is still DUE. DAEDALUS L4/M retained.
 
-## Current work and next actions — November 30
+## Current work and next actions — December 1
 
 | Item | State | Next |
 |---|---|---|
-| **D:L1332 / D:L1189 pin check** | REPAIRED a8a79de568 + b4fcd95084; selftest 43/43, 8 mutants caught, live output identical on 31 briefs; third read ACCEPT WITH RESIDUE | PROME closes D:L1332; NEXUS answers two rule questions (packet) |
-| **`test_fleet_view.py`** | ACCEPT (reader), 15 tests, GIT_* isolation and both date-filter sides guarded | none |
-| **Gate Basis Sweep** | DUE (+7d), not started: needs live vintage fetches and blind readers | first item next session |
-| **Scanner label fix (PAT-143 n+1)** | OWED 31 days: `falsification_scan.py` cannot read "Last re-graded", "Newest entry", "Formally graded" or month-name headings; run #6 over-flagged 73% | build + independent read next session; blueprint `market-agent.md:68` label set with it |
-| **CRUISE L4 per-leg table** | OWED: the "signals flowing" leg was NOT-ADJUDICATED at the 11/18 grant; grade held | adjudicate with a per-leg table next session |
-| **Ladder text `OPERATIONS.md:49`** | STANDARD-STALE: the 11/18 branch-1 reading lives only in `EVOLUTION.md:13`; two L4 grades rest on it | propose the one-sentence addition to PROME/Will (rubric text) |
-| **Own READS attestation** | STALE since 11/27 (USER.md moved) | re-attest via PROME delta next session |
-| **Sweep #6 owner replies** | packets out: VULCAN, LIQUID, HANS, REGINALD, FALCON ×2, AEOLUS, CYPHER, OTTO; BRENT ASK (roll guard) | file replies as they land; none confirmed consumed |
-| **D:L1322 FALCON kill #4** | RATIFIED 11/29; BRENT's acceptance of the roll-guard outcome now ASKED (5084a48fc2) | BRENT answers before PROME's 12/02 verification |
-| **D:L854 YUR-F02** | HIT written back by YURI; FLEET_MAP row re-cut | PROME closes L854; YURI has no open self-falsifier (to Will via PROME) |
-| **D:L1193 / D:L1294 / D:L1324 / D:L1196** | unchanged from 11/29: PROME's to close or own; mine in L1196 is item 7 only (23 profile refreshes about 12/02) | PROME |
-| **D:L239 scorecard** | rendered through 11/27 | next 12/04 |
-| **Carried, not done tonight** | MIDAS 11/06 guard runs · GIBBS L3 class proposal · pin-check row 6 (11/18) re-read · wiring read 12/16 | next sessions |
+| **OTTO plumbing changelist** | 17 items; OTTO applied 14 (`upgrades/2026-12-01_OTTO_PLUMBING_CHANGELIST.md`); PROME reads done | none owed by DAEDALUS; OTTO confirm-read and FLEET_MAP re-cut ride its profile refresh |
+| **D:L1365 OTTO tune-up residue · three gaps** | packet 13cef15e4b: break condition unsatisfiable, no LEDGER_GLOB, predictions read by ID | OTTO replies; a kill-rule rewrite goes to Will through PROME |
+| **Boot-tool wording (PROME packet)** | DONE f5638060c6, 28cc640fb8, a0eb794cbb; banner read twice (VERIFIED) | none |
+| **`ledger_staleness.py` line-1 prose "live"** | NO CHANGE on fleet diff (1,146 surfaces, 1 flip, wrong) | residual recorded in the changelist; revisit only on a second live instance |
+| **Sweep #6 owner replies** | IN and verified at file: VULCAN, LIQUID, REGINALD, FALCON ×2, CYPHER, OTTO. OUT: HANS, AEOLUS | file as they land |
+| **D:L1364 VULCAN four-leg kill** | cannot complete in its only window (owner-confirmed 11/30); sent to PROME 12/01 20:28 ET | PROME routes; rewrite is VULCAN's and Will's |
+| **D:L1322 FALCON kill #4** | ENCODED by FALCON with BRENT's changed sentence; accepted, no re-ratification | PROME verifies 12/02 |
+| **D:L1332 / D:L1189 pin check** | NEXUS: no change on all three questions | PROME closes |
+| **Gate Basis Sweep** | DUE (+8d), not started | next |
+| **Scanner label fix (PAT-143 n+1)** | OWED 32 days | build + independent read |
+| **CRUISE L4 per-leg table · ladder text `OPERATIONS.md:49` · own READS attestation** | OWED, unchanged from 11/30 | next sessions |
+| **D:L854 · D:L1193 / D:L1294 / D:L1324 / D:L1196 · D:L239** | unchanged from 11/30: PROME's to close or own; L1196 item 7 = 23 profile refreshes about 12/02; scorecard next 12/04 | PROME; DAEDALUS on dates |
+| **Carried** | MIDAS 11/06 guard runs · GIBBS L3 class proposal · pin-check row 6 (11/18) re-read · wiring read 12/16 | next sessions |
 
-**Prior blocks** (November 18, November 7, the 10/30–10/31 evidence table, the November 7 deliverables and the 11/25 BOTTOM LINE) rotated verbatim to `archive/STATUS_ARCHIVE_2026-11-29.md` (crc32 f179f012 and 432f1794). Docket acknowledgements carried from them: L869 TSV-clock convention pending PROME; L872 TOMBSTONE; L263 review done, disposition PROME/Will; L490 reconciled; L881 informed; L889 owner legs separate; L892 delivered. The November 29 current-work block and BOTTOM LINE rotated verbatim to `archive/STATUS_ARCHIVE_2026-11-30.md`.
+**Prior blocks** (November 18, November 7, the 10/30–10/31 evidence table, the November 7 deliverables and the 11/25 BOTTOM LINE) rotated verbatim to `archive/STATUS_ARCHIVE_2026-11-29.md` (crc32 f179f012 and 432f1794). Docket acknowledgements carried from them: L869 TSV-clock convention pending PROME; L872 TOMBSTONE; L263 review done, disposition PROME/Will; L490 reconciled; L881 informed; L889 owner legs separate; L892 delivered. The November 29 current-work block and BOTTOM LINE rotated verbatim to `archive/STATUS_ARCHIVE_2026-11-30.md`; the November 30 ones to `archive/STATUS_ARCHIVE_2026-12-01.md` (crc32 6515c23e and 092383f3).
 
 ## Delivered work and remaining owner dependencies
 
@@ -60,9 +60,9 @@
 - Informed-only: **L473/L504/L557/L561/L562/L581/L646/L735/L737**. NEXUS blind commission #2 scheduling is PROME's. CREED WQ-100, OSPREY Channel 3, NEXUS rotation, HANS rotation remain owner watches. **L285** ladder N/A encoded; **L593** done; **L658** resolved.
 - **Historical concurrency note (10/30):** PROME, RED, NEXUS, CARL, LABOR, STUE, WALTER and ORACLE all committed during this session (HEAD moved f9a497d95 → 2c47cae31); HOMER and YURI were idle (verified by git log) when their inbox packets were written. `AGENTS/CARL/sub_agents/DOC/CLAUDE.md` is dirty and foreign at closeout — not touched, flagged here.
 
-## BOTTOM LINE — 2026-11-30
+## BOTTOM LINE — 2026-12-01
 
-- **WORK:** COMPLETE at bounded scope: pin-check repair and test repair (three reads), doc retirement #3 (23 moved), surfaces currency (31 cells, 7 rows added), falsification #6 (4 REAL of 15), PROME spine #5 (1 URGENT, 7 STANDARD). PARTIAL: gate basis not started. Six Opus reader runs. Session stopping.
-- **CHECKS:** pin selftest 43/43; `test_fleet_view.py` 15/15; mutants caught for each change. Not run: the repository test suite (other desks' tests write live files). DUE: gate basis. Closeout gate result in the closeout commit message.
-- **DELIVERY:** commits local then pushed at closeout (receipt in `runs/2026-11-30_SESSION.md`). 10 owner packets + 2 PROME packets + 1 NEXUS packet; PROME doorbelled for the urgent item; none confirmed consumed.
-- **OPEN:** gate basis sweep; scanner label fix; CRUISE per-leg table; ladder text proposal; READS re-attest; MIDAS guard runs; GIBBS L3 proposal; row 6 re-read; 23 profile refreshes; scorecard 12/04.
+- **WORK:** COMPLETE at bounded scope: OTTO architecture read and changelist (read-only; bodies of OTTO's largest files not read), three-gap follow-up, three boot-tool wording fixes plus one banner defect, ten inbox packets verified at the owner's file and filed, directory regenerated. NOT started: Gate Basis Sweep. Session active at this write.
+- **CHECKS:** corrections selftest 68/68; read-cap selftest 143/143; banner read by PROME's reader twice (20 cases, then 44 runs), 0 blocking. Boot gate rc 0 with DUE 1. Closeout gate not yet run.
+- **DELIVERY:** commits through 28cc640fb8 pushed by PROME (its statement; not re-verified here); later commits local until closeout. Packets: two to OTTO (first consumed and answered; second unconsumed), messages to PROME acknowledged in its replies.
+- **OPEN:** Gate Basis Sweep; scanner label fix; CRUISE per-leg table; ladder text; READS re-attest; MIDAS guard runs; GIBBS L3; row 6 re-read; 23 profile refreshes; scorecard 12/04; HANS and AEOLUS sweep replies.
