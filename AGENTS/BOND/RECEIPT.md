@@ -8,6 +8,6 @@ Session `6ba5e7c7` (Claude Code, model `claude-opus-5-5`, Linux/WSL; machine not
 
 Also: KB-BND-624 (ACM 12/1), KB-BND-625 (VX-BND-07 band history and authority trail); VX-BND-07 and FL-BND-03 refreshed; 5 KB rows past Stale_By dispositioned (222, 303 CONFIRMED; 228 re-dated 2027-03-01; 591 STALE; 613 SUPERSEDED); docket rows 12/17, 12/22, 12/23 added from Treasury's tentative schedule. Packets: PROME (VX-BND-07 upgrade condition unratified, convention WQ ask), TERRY (ACM and credit follow-up, NO CARD stands). Not done: the 12/2 buyback F2 read (results posted after the closeout).
 
-**Addendum 15:0x ET:** PROME WQ-814 ruling packet ACTED (encoded; KB-BND-627; reply packet to PROME) · LIQUID KB-LIQ-144 month-turn packet LOG (no grade change) · 12/2 buyback F2 read to RED (KB-BND-626). · WALTER SIG-W-20261202-026 (SRF 12/2 $2.604B) ACTED → KB-BND-628, board_log row.
+**Addendum 15:0x ET:** PROME WQ-814 ruling packet ACTED (encoded; KB-BND-627; reply packet to PROME) · LIQUID KB-LIQ-144 month-turn packet LOG (no grade change) · 12/2 buyback F2 read to RED (KB-BND-626). · WALTER SIG-W-20261202-026 (SRF 12/2 $2.604B) ACTED → KB-BND-628, board_log row. · PROME 15:18 packet (rising sentence CLEARED; band trough = WQ-818; boot-step ask) LOGGED to SCRATCH, filed to processed.
 
-Inbox: WALTER lane before 1, after 0; general inbox 2 → 0 (both ruling-related); general inbox not swept (separate task).
+Inbox: WALTER lane before 1, after 0; general inbox 3 → 0 (all ruling-related); general inbox not swept (separate task).

@@ -20,6 +20,7 @@ Prior SCRATCH (12/1 standard closeout) is in git: `git log -p -- AGENTS/BOND/SCR
 - **WQ-814 RULED A ENCODED 15:0x ET** (Will pasted PROME's recommendation to do it now): STATUS matrix row 7 and gate table replaced (not annotated), retirement sentence beside the score verbatim, VX-BND-07, TRADE, THESIS, NEXUS_BRIEF. 'Rising' = the in-band run containing both sessions was entered from below 338bp. NOT MET today (entered from above, 368 [11/27]). Score 2. KB-BND-627.
 - **Packet to PROME:** the 'rising' sentence for PROME's check (no grade on it until cleared), and the band-trough correction for Will (band written 7/1 off 263 [6/17]; 2026 low 260 [8/28]; recommend 335–360, no grade changes). LIQUID KB-LIQ-144 read: month-turn, no grade change. Both inbox packets → processed.
 - **WALTER 026 (15:0x ET):** SRF 12/2 day $2.604B, Treasury about $2.5B (12/1 $34.01B): month-end draw faded; context only, the KB-BND-619 window opens 12/3. KB-BND-628.
+- **PROME 15:18 ET (packet `inbox/processed/2026-12-02_from-PROME_wq814-rising-sentence-cleared-band-is-wq818.md`, 0e98455756):** (1) 'rising' sentence CLEARED, 'inclusive' kept: BOND may grade VX-BND-07 on it from now. Optional wording PROME suggested: 'below the band's lower edge (338 bp today)' so it follows the band if WQ-818 moves it; not adopted yet. (2) Band trough is WQ-818 (A 335–360 fixed / B leave); keep 338–363 until Will rules. (3) PROME asks BOND to amend its own boot step so a normal boot lists the general inbox and opens PROME packets named RULED; a charter edit requested by a peer, so do it on Will's word in session.
 - **Routing miss, owned:** the record buyback offer went to RED only; it should have gone to TERRY unasked (material finding → tradeability read). PROME routed it to TERRY and LIQUID at 15:00 ET.
 
 ## NOT MOVED
@@ -32,7 +33,7 @@ C1 STATUS rewritten for 12/2 and rotated under 75% of the cap. C2 KB-BND-623 to 
 
 ## NEXT (dated)
 
-1. **Next boot:** PROME's check of the 'rising' sentence (grade nothing on it before) · Will's word on the band trough (335–360) via PROME · ICE 12/2 HY (cannot qualify: run entered from above) · TERRY's read of the buyback record (PROME routed).
+1. **Next boot:** 'rising' sentence CLEARED (grade on it; optional band-following wording) · WQ-818 band trough, Will via PROME (keep 338–363 until ruled) · boot-step amendment for RULED packets (Will's word) · ICE 12/2 HY (cannot qualify: run entered from above) · TERRY's read of the buyback record (PROME routed).
 2. **Thu 12/3 after 16:15 ET (D:L1285):**
    - **(a) WQ-291 dealer leg:** `analysis/2026-11-29_catchup/wq291_5y_1124_grade.py 45.931`, MET iff 3–6Y as-of 11/25 ≥ $54.531B. Settles that leg only: not warehousing, not the long end.
    - **(b) November funding leg for the 11/24 fire:** UNGRADED permanently; no window is set after the fact.
