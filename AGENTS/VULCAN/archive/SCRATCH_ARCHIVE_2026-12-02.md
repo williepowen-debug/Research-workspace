@@ -1,0 +1,30 @@
+# VULCAN SCRATCH archive, rotated 2026-12-02 (verbatim)
+
+Two blocks (2026-11-30 10:02 and 12:19) moved verbatim from SCRATCH.md, 5996 B, crc32 0xf9ad0091 over the moved text.
+
+> # ⛔ 2026-11-30T12:19:13-05:00 — prior block. CLOSED (short encode; PROME prome-62's brief is the closeout ask). WQ-778 A encode, desktop DESKTOP-BC6EF81. Session vulcan-b-2026-11-30-51110cc6, Claude Code, Opus 5.5 (claude-opus-5-5). push delegated to PROME 2026-11-30T12:19:13-05:00 (brief: no pull, no push).
+
+▶ START HERE: **15/25, nothing graded.** Will RULED WQ-778 A (11/30 12:14 ET, pre-stated before pricing, this deal only): CoreWeave's Meta-backed loan is graded on the **ALL-IN YIELD, 4-year convention, vs a launch-talk baseline of 7.619%** (S+325 at 98.50, SOFR held at 3.93033%, quarterly, 4-year bullet at par; tight end 99.00 = 7.472%). Orange from 8.119%, red from 9.119% or pulled; margin flex recorded beside it, not graded. Full method in the CATALYSTS 12/03 row; the both-units sentence there is struck. Pricing after the 12/03 5 pm commitments.
+
+- **Boot:** bounded reader to eof: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, VULCAN CLAUDE.md 6; COMPLETION_SPEC, STATUS, SCRATCH read whole. boot.py SKIPPED (brief limits: one encode, nothing else). No pull, no push (brief).
+- **Inbox:** ruling packet filed to inbox/processed/; WALTER/ 2 (025, 028) left for 12/04 as briefed.
+- **Commits:** 8e4915f7f5 (CATALYSTS, STATUS, TRADE, LESSONS L-131, packet move); this closeout commit (SCRATCH, NEXUS_BRIEF). No PROME memo (brief: the CATALYSTS row is the record).
+RECONCILE 794918980089b28a86ab475c51d2c374b8a859a9fb0a58c19d5d012e58a1d623 STATUS UPDATED: header, S5 live read and OPEN ② loan clock now say graded on the all-in yield vs 7.619% (WQ-778 A); the 'both units' wording replaced; no score, band, level, fired count or bottom line moved.
+RECONCILE 794918980089b28a86ab475c51d2c374b8a859a9fb0a58c19d5d012e58a1d623 THESIS UNCHANGED: THESIS carries no grade-unit or Meta-backed-loan line (the 11/30 morning grep found only the 10/20 SPV-recourse note); a unit ruling moves no stage.
+RECONCILE 794918980089b28a86ab475c51d2c374b8a859a9fb0a58c19d5d012e58a1d623 EXIT UNCHANGED: leg 4(c) keys on a pull or force majeure, unaffected by the grading unit; no kill leg moved. Newest entry not refreshed.
+- **Checks:** 4b: Will RULED how a band reads for one deal; charter THRESHOLDS unchanged (scope this deal only, recorded in CATALYSTS), FILES table still true, no charter figure corrected. Consumer check: TRADE.md and NEXUS_BRIEF carried 'margin and yield', both updated; no other consumer. LESSONS L-131. No auto-memory. NEXUS_BRIEF S5 row edited and pinned to 8e4915f7f5.
+- ⚠️ Band text leaves +0 to +50bp and +100 to +150bp unnamed (pre-existing; not resolved here; noted in the row).
+
+> # ⛔ 2026-11-30T10:02:01-05:00 — prior block. CLOSED (self-closeout at delivery; PROME prome-62's brief is the closeout ask). Wake on DOCKET L1304 (CoreWeave loan launch report), desktop DESKTOP-BC6EF81. Session vulcan-2026-11-30-51110cc6, Claude Code, Opus 5.5 (claude-opus-5-5). push delegated to PROME 2026-11-30T10:02:01-05:00 (brief: no pull, no push).
+
+▶ START HERE: **15/25, nothing graded.** CoreWeave's Meta-backed loan LAUNCHED 11/30 (about $4.3B, S+325, OID 98.50-99.00; coupon 7.18-7.23%, all-in 7.39-7.79% at SOFR 3.93-3.98%; matches the 11/25 7-7.5%) [KB-498]. **The clearing is the test: commitments due Thu 12/03 5 pm, pricing 12/03 evening or 12/04** (CATALYSTS row re-dated to 12/03). Grade on margin vs S+325 AND all-in yield vs the matching talk yield; record F1 too (any clearing under ~10%). Nasdaq-100 removal claim UNVERIFIED, read Nasdaq's ~12/11 reconstitution release [KB-499]. 12/04 slot work unchanged (semi_watch ERR likely, mag7 13 with PROME's interior-gap check on its CATALYSTS row, GPU 13, 10-Q deadline).
+
+- **Boot:** bounded reader to eof: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, VULCAN CLAUDE.md 6, COMPLETION_SPEC 4; STATUS and SCRATCH read whole. boot.py: only the legacy META 10-Q backtest FAIL. No pull, no push (brief).
+- **Inbox:** census before top-level 1 · WALTER 2 (card 024 arrived mid-session, 3); after 0 · 0. 021 acted, 017 deferred (Nasdaq, ~12/11), 024 info-only; PROME's independent-read packet carried to the slot-13 CATALYSTS row.
+- **Commits:** ba9235cccd (records), b13547190c (TERRY packet); this closeout commit (SCRATCH, NEXUS_BRIEF, LESSONS L-130, PROME memo `PROME/inbox/2026-11-30_from-VULCAN_crwv-loan-launch-band-read.md`).
+- **Forward (unscored):** clears at or inside talk about 0.70; flex +25 to +75bp about 0.20; +150bp or pulled about 0.05-0.10.
+RECONCILE 9212149ff85e383b4d9d89c95e147c1a2f7d5751ff8162694699ad4316feac3f STATUS UPDATED: header, S5 live read (KB-498), OPEN ② loan clock (12/03, both units) and Nasdaq clock, BOTTOM LINE 11/30 sentence; prior header and the 11/27 S5 entry rotated verbatim to archive/STATUS_EXCERPTS_2026-11-30.md; no score, band, fired count or level moved.
+RECONCILE 9212149ff85e383b4d9d89c95e147c1a2f7d5751ff8162694699ad4316feac3f THESIS UNCHANGED: THESIS carries no Meta-backed-loan line or S5 stage State that a launch contradicts (grepped: only the 10/20 SPV-recourse note at line 95, still accurate); a launch is not a clearing, so no stage moves.
+RECONCILE 9212149ff85e383b4d9d89c95e147c1a2f7d5751ff8162694699ad4316feac3f EXIT UNCHANGED: leg 4(c) keys on a pull or force majeure; the loan launched, not pulled; legs 1-3 untouched; leg 4(b) still needs the ORCL and NVDA filings. Newest entry not refreshed.
+- **Checks:** 4b: no channel scope, threshold, instrument, route or cadence changed; charter untouched (CATALYSTS re-date is a calendar label, not a resolve date). Consumer check: no figure of mine superseded (the 7-7.5% talk stands; size $4.5B→$4.3B is a relayed fact, not my figure). LESSONS L-130. No auto-memory. TRADE.md F1 evidence and catalyst pointer updated. NEXUS_BRIEF rewritten (status, S5 row, clock: loan row to 12/03, Nasdaq row 12/11; 11/27 variant text compressed) and pinned to ba9235cccd. SCRATCH over the read cap after this block: three oldest blocks rotated verbatim to archive/SCRATCH_ARCHIVE_2026-11-30.md.
+
