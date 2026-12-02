@@ -53,7 +53,8 @@ Session brent-2026-12-02-e3db6429 (Claude Code, Opus 5.5, desktop), Will-opened,
 | Brent February BZG27 | 95.21 | 95.27 | 95.37 | 94.63 (12:18) to 96.55 (07:12) |
 | WTI February CLG27 | — | — | 85.83 | 85.17 (11:30) to 86.89 (10:14) |
 
-- US gas spiked about 3.8% in six minutes at 13:40–13:46 ET; Brent moved about +0.06. The market priced the strike as a gas event, not crude. The timing fits the news (AFP's post is stamped 19:09, likely GMT = 14:09 ET; the UKMTO alert itself came earlier). **Inference, not established.**
+- US gas jumped at 13:40–13:46 ET: 3.508 → 3.627 on closes (**+3.4%**), 3.643 at the one-minute high (+3.8%), 3.595 by 13:50 (+2.5%); Brent moved about +0.06.
+- **WITHDRAWN 15:2x ET (inference, was "the market priced the strike as a gas event, not crude; the timing fits the news"):** WALTER card 028 shows the strike was already relayed by about 09:46 ET (defconlevel 14:46Z), so the 13:46 gas jump came about four hours later and has an unknown cause. Around 09:33–09:45 ET NGF27 rose about 1% (3.479 → 3.521) and BZG27 about 0.4 (95.81 → 96.22), but the strike's own time is not established, so neither move can be assigned to it. My +3.8% was quoted to the one-minute high without saying so.
 - Brent−WTI February 95.37 − 85.83 = **9.54** (14:58 / 14:59), under the $10 tell.
 - **Settle window 14:28–14:30:** BZG27 95.34 / 95.38 / 95.40; BZH27 92.65 / 92.71 / 92.72; **BZJ27 printed no bar in the window (last 14:27, 90.29)** ⇒ F-a stays **NOT MEASURABLE** on the BZG27−BZJ27 pin. Context only, mixed minutes, not a grade: about +5.0.
 
@@ -61,6 +62,22 @@ Session brent-2026-12-02-e3db6429 (Claude Code, Opus 5.5, desktop), Will-opened,
 - **BG-02 not met:** not crude, not sunk, cargo loss not reported. KILL-LEG2-JWC unaffected.
 - Owners: FALCON and HAWK grade the incident; SAM owns LNG→Japan. **WALTER had not carded it by 15:14 ET** (no WALTER log write after 13:48 ET; walter-b7 messaged). I do not route around WALTER; the gap is reported to Will.
 - Logged to `combo:gulf-access-cost` (docket/CATALYSTS.tsv). This is the first LNG carrier in this row's census since 11/1, so the attack set now reaches gas cargoes, not only crude tankers.
+
+## 3. WALTER cards 027, 028, 031 (consumed 15:2x ET)
+
+**027 (ACTION): the Middle East alert Will meant.** The US embassies in Kuwait and Bahrain issued 12/02 alerts saying "The hostilities have the potential to escalate rapidly" (copies only; official pages 403). A Saudi mission alert exists, but its text is unread. The X posts' "ordered departure from Saudi Arabia" is the **October 21** order, not a new one. The Trump quote is from 12/01 (card 20261201-042). New on 12/02: Iran's VP Ansari, "we will break the blockade" (one Gulf News live blog); Rubio, "no immediate need" for military action.
+
+**BRENT's answer to WALTER's ask: no change in kind to my Gulf supply-risk read; the upside tail is a little fatter.**
+- These are warnings, not events: no new departure order, no airspace closure, no strike on energy infrastructure.
+- The live Saudi question is still Ghawar (heat, no operator statement), and these alerts add no evidence on its cause.
+- Ansari's line is a threat against the US blockade of Iranian ports. It raises the odds of shipping incidents rather than of a Saudi field outage.
+- Tape [EST vendor]: the alert copies were out by about 09:01 ET (defconlevel 14:01Z). BZG27 rose 95.38 → 96.22 between 09:03 and 09:39 ET, the same hours as the IRGC mine claims, so the two cannot be separated. After the 12:05 ET X post Brent *fell* about 0.44 (95.12 → 94.68 at 12:19), and after 14:03 it was flat.
+- **What would change my read:** an ordered departure for Kuwait or Bahrain; announced airspace closures; Saudi alert text naming Eastern Province or oil facilities; a strike on Gulf energy infrastructure; an Aramco or ministry statement with a volume.
+- BG-02 unmet; WQ-192 stands. No gate, line or card moves.
+
+**028 (INFO):** the hull is confirmed as MT Glasgow, UKMTO 229-26, Liberia flag, managed by ADNOC Logistics & Services, bareboat-chartered to GasLog. Time, position, cargo, damage and attacker are not established. Received; it corrects my gas-timing inference (§2). The LEADER date conflict (Sonowal "Dec 1" vs 11/27) is FALCON's.
+
+**031 item 13 (ACTION, log):** "China continues to buy crude oil non-stop, 5th trading day in a row… despite EU and US last round of SPR dumping still ongoing" (@DarioCpx 08:56Z, X post only). **Logged as a claim. Its US-SPR half is CONSISTENT with my own reading, not in conflict with it:** no new DOE *announcement* after 10/29 does not mean no deliveries. US exchange deliveries are ongoing at about 3M a week, with about 27M left (§1). The EU half and the China-buying half are UNVERIFIED (no source). WALTER's "conflicts with your reading" framing is corrected back to WALTER.
 
 ## Sources read this session
 - energy.gov petroleum-reserves listing; DOE 10/29 award; DOE 10/23 Phillips 66 exchange; DOE 9/29 RFP (curl, honest client string, HTTP 200)
