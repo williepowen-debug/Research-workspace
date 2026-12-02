@@ -1,3 +1,7 @@
+# Status: LIVE ledger. Last real data refresh: 2026-11-06 (Holman Eleventh application, Dkt 1494, period 10/1-10/31).
+# Holman's sworn monthly auction applications, Tricolor Ch.7; one row per application, summed by hand. Feeds STATUS dashboard row
+# 'Tricolor Auction Recovery', which is matrix V2's src: cell. Next row: the Twelfth (November) application, about 12/07 to 12/10.
+# Moved 2026-12-01 (s052, DAEDALUS item 5) from research/2026-11-06_close-refresh/; rows unchanged.
 application_dkt	filed	period	vehicles_sold	net_sale_proceeds_usd	deficiency_vehicles	deficiency_usd	cum_vehicles	cum_net_proceeds_usd	pdf_sha256_12
 771	2026-02-10	2026-01-11 to 2026-01-31	336	2352611.45	19	6058.50	336	2352611.45	09442a59d90d
 933	2026-03-10	2026-02-01 to 2026-02-28	1495	9259670.13	27	8680.80	1831	11612281.58	b9a67655898a

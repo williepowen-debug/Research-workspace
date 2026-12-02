@@ -10,7 +10,7 @@ The hot row read "$39.5M on 5,857 sold (~62%)", a figure first logged 5/21. The 
 
 | Measure | Value | Source |
 |---|---|---|
-| Vehicles sold, 1/11 to 10/31 | **9,082** | Sum of ten Holman applications, `HOLMAN_MONTHLY.tsv` |
+| Vehicles sold, 1/11 to 10/31 | **9,082** | Sum of ten Holman applications, `HOLMAN_MONTHLY.tsv` (moved 2026-12-01 to `workbook/HOLMAN_MONTHLY.tsv`) |
 | Net sale proceeds, 1/11 to 10/31 | **$63,089,785.80** | Same sum |
 | October alone | 834 vehicles, $6,772,639.58 net | Dkt 1494 ¶13, filed 11/06, sha256 172154693c6bcfb3... |
 | Trustee, car auction proceeds received at 9/30 | **$53,783,885.63** against an estimated **$65,000,000.00** | Dkt 1482 Form 1 asset 52, filed 10/28, sha256 f18da33743b77f2f... |
