@@ -828,3 +828,26 @@ READ	SAM	AGENTS/SAM/inbox/*.md	whole	SAM:inbox-processing spawn conditional	SAM	
 READ	SAM	PROME/COMPLETION_SPEC.md	whole	SAM:spawn by coordinator	SAM	2026-12-02	Read when spawned by PROME.
 # SAM attestation row transcribed verbatim by PROME 2026-12-02 17:05 ET from the same file (SAM commit 8b3d105b0e).
 ATTESTATION	SAM	AGENTS/SAM/CLAUDE.md	manifest-complete	SAM:BOOT-0..7a plus inbox lanes 1-2	SAM	2026-12-02	First filing (Will-launched SAM window, PROME prome-99 brief). METHOD: enumerated every read in AGENTS/SAM/CLAUDE.md SPAWN PROTOCOL boot steps 0, 1, 2, 3, 4, 5, 6, 7, 7a and inbox lanes 1 and 2, plus the root startup explicit loads and the conditional inbox-processing spawn, at HEAD 1f30c50694, and classified each by what the session does (whole / scoped / grep / summary). Write-back steps 9-15 edit files or run scripts with bounded output (closeout_check.py, corrections and consumer checks) and add no whole read. Not independently reviewed. Does not cover ad hoc research reads.
+# VULCAN first declaration: 22 reader-signed rows (21 READ, 1 ATTESTATION) transcribed verbatim by PROME 2026-12-02 17:06 ET from AGENTS/VULCAN/registry/READS_DECLARATION.tsv (VULCAN commits ce82e6a579 and cb1e57420f; memo PROME/inbox/processed/2026-12-02_from-VULCAN_evening-nvidia-doj-amazon-convert.md; D:L1196 item 8). VULCAN declares; PROME transcribes and attests nothing about completeness.
+READ	VULCAN	CLAUDE.md	whole	VULCAN:BOOT-0	VULCAN	2026-12-02	Root rules; explicit read (not assumed injected).
+READ	VULCAN	AGENTS.md	whole	VULCAN:BOOT-0	VULCAN	2026-12-02	
+READ	VULCAN	USER.md	whole	VULCAN:BOOT-0	VULCAN	2026-12-02	
+READ	VULCAN	AGENTS/VULCAN/CLAUDE.md	whole	VULCAN:BOOT-0	VULCAN	2026-12-02	Desk charter; 50,000 B charter ceiling applies, not 32,550 B.
+READ	VULCAN	PROME/COMPLETION_SPEC.md	whole	VULCAN:BOOT-0 + closeout step 7	VULCAN	2026-12-02	Runtime selection at boot; delivery block at closeout.
+READ	VULCAN	PROME/ORCHESTRATION_PLAYBOOK.md	scoped	VULCAN:BOOT-0	VULCAN	2026-12-02	Runtime mechanics section only, when a capability is needed.
+READ	VULCAN	docs/GIT_WORKTREE_PROCEDURES.md	scoped	VULCAN:BOOT-1 + closeout step 6	VULCAN	2026-12-02	Before pulling at boot; Before committing and At session end at closeout.
+READ	VULCAN	AGENTS/VULCAN/SCRATCH.md	whole	VULCAN:BOOT-2	VULCAN	2026-12-02	Must stay under 32,550 B; rotated verbatim to archive/SCRATCH_ARCHIVE_*.md.
+READ	VULCAN	AGENTS/VULCAN/STATUS.md	whole	VULCAN:BOOT-3	VULCAN	2026-12-02	Must stay under 32,550 B; also read whole by NEXUS.
+READ	VULCAN	AGENTS/VULCAN/THESIS.md	whole	VULCAN:BOOT-3 (conditional) + closeout step 2b	VULCAN	2026-12-02	Only for a spawned assignment, a channel change, or closeout reconciliation of a changed channel.
+READ	VULCAN	AGENTS/VULCAN/CHANNEL_DETAIL.md	scoped	VULCAN:BOOT-3 on demand	VULCAN	2026-12-02	By channel section, never whole.
+READ	VULCAN	AGENTS/VULCAN/boot.py	summary	VULCAN:BOOT-4	VULCAN	2026-12-02	Ten legs read the workbook ledgers, CATALYSTS, PREDICTIONS, EDGAR_SEEN, corrections registry and git; only the bounded report enters context.
+READ	VULCAN	AGENTS/VULCAN/workbook/PREDICTIONS.tsv	grep	VULCAN:BOOT-6	VULCAN	2026-12-02	Due IDs from boot leg 2, retrieved by ID; never whole.
+READ	VULCAN	AGENTS/VULCAN/inbox/*.md	whole	VULCAN:BOOT-7	VULCAN	2026-12-02	Each packet whole, then git mv to inbox/processed/.
+READ	VULCAN	AGENTS/VULCAN/inbox/WALTER/*.md	whole	VULCAN:BOOT-7b	VULCAN	2026-12-02	Each WALTER card whole, judged in board_log.tsv, then git mv to inbox/WALTER/processed/.
+READ	VULCAN	AGENTS/VULCAN/CRWV/README.md	scoped	VULCAN:BOOT-9 on demand	VULCAN	2026-12-02	Company work only.
+READ	VULCAN	AGENTS/VULCAN/CRWV/MAINTENANCE.md	scoped	VULCAN:BOOT-9 on demand	VULCAN	2026-12-02	Company work only.
+READ	VULCAN	AGENTS/VULCAN/workbook/SCHEMA.tsv	grep	VULCAN:closeout step 2	VULCAN	2026-12-02	Rows for the ledger being written.
+READ	VULCAN	AGENTS/VULCAN/workbook/EXIT_PROTOCOL.md	scoped	VULCAN:closeout step 3	VULCAN	2026-12-02	Kill-rail sections and Newest entry line, re-read at closeout.
+READ	VULCAN	AGENTS/VULCAN/docket/CATALYSTS.tsv	summary	VULCAN:BOOT-4 leg 6 + closeout step 2c	VULCAN	2026-12-02	Countdown script output at boot; rows edited by key at closeout, never read whole.
+READ	VULCAN	AGENTS/VULCAN/tools/closeout_check.py	summary	VULCAN:closeout first and last	VULCAN	2026-12-02	Bounded checker output.
+ATTESTATION	VULCAN	AGENTS/VULCAN/CLAUDE.md	manifest-complete	VULCAN:BOOT-0..9 plus CLOSEOUT 1-7	VULCAN	2026-12-02	First filing (Will-launched VULCAN window, PROME prome-99 brief). METHOD: enumerated every read named in AGENTS/VULCAN/CLAUDE.md BOOT SEQUENCE steps 0 to 9 (incl. 7b, 8b) and CLOSEOUT PROTOCOL steps 1 to 7, plus the root startup explicit loads, at HEAD c821198622, and classified each by what the session does (whole / scoped / grep / summary). boot.py and closeout_check.py emit bounded output (summary); the ledgers they read do not enter context. Not independently reviewed. Does not cover ad hoc research reads (KB, archive, CRWV library by key).
