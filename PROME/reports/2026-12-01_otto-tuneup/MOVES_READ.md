@@ -132,3 +132,59 @@ THESIS past 54,250 is minor, not blocking. THESIS is not a declared whole-read i
 - I did not check whether the 10/28–11/27 PENDING items are already resolved by OTTO elsewhere (STATUS or ML). That bears on how urgent B3 is, not on whether the move was pure.
 - I did not check the THESIS content past 54,250 against PREDICTIONS.tsv for other homes beyond those named in (d).
 - I did not judge whether the moved MAINTENANCE "Lessons" text holds other implicit rules beyond the `Standing rule` / must / never sample in M6.
+
+## Re-check of B1 to B3 (follow-up; three diffs only, `git show` against each parent)
+
+Each commit touches exactly one file under AGENTS/OTTO/ (`git show --stat`). No other commit touched THESIS.md between b055e3f830 and 9c5ed4c451, or WINTERKORN_MEMORY.md between 552cf996b2 and a414f3864d, apart from these fixes (`git log <a>..<b> -- <path>`).
+
+### B1, 9c5ed4c451: FIXED (VERIFIED)
+- Diff (`git show --word-diff=plain 9c5ed4c451`): the only change is in THESIS.md L56, which went from `[-SDT limit above.-]` to `{+SDT's "⚠️ Instrument limit" paragraph (§ SECONDARY THESIS, under THE SEVERITY-DIVERGENCE TEST).+}`. Nothing else changed in the row or the file (1 insertion, 1 deletion), and no number or threshold moved.
+- The targets exist under those names at 9c5ed4c451:
+  - L190 `## SECONDARY THESIS — "The Invisible Exit"`
+  - L237 `### ⭐ THE SEVERITY-DIVERGENCE TEST (SDT) — the armed Secondary-thesis falsifier`
+  - L258 `**⚠️ Instrument limit (found 2026-11-05, s041).** The script computes last month minus first month, per deal…`
+  The pointer quotes each name as a prefix of the full heading, so a grep or a search finds all three.
+- Is it the same limit the old "above" meant? INFERRED yes. The row's caveat ("recovery is noisy month to month") is the Instrument limit's subject (monthly SD 2.81–4.15pp; two-endpoint difference). The limit is dated 11/05 (v1.6), the same version that added the recovery rung. The only other SDT limits are the "Detection floor" (L256) and the "limit below this table's verdict rows" (L251). The second is the Instrument limit itself, and the first is marked "Superseded by the limit below".
+
+### B2, 6af9d50d01: pointer FIXED; one new defect in the added text (VERIFIED)
+- Diff: only two lines changed (2+/2−).
+  - **L316** (block `2026-11-05 — DISCOVERY: Tricolor criminal + SEC`) now reads: *"Kollar/Seibold: see the LAST RUN 2026-11-05 entry, now in `WINTERKORN_MEMORY_ARCHIVE.md` (§ Moved 2026-12-01, Older LAST RUN entries; 'Kollar/Seibold allocutions: NOT POSTED')."* All three targets exist at 6af9d50d01: archive L146 `## Moved 2026-12-01 …`, L148 `### Older LAST RUN entries …`, L161 `### 2026-11-05 (18:09–18:24 ET …`, and L170 `- **Kollar/Seibold allocutions: NOT POSTED** at any channel I can reach…`. Correct.
+  - **L352** (block `2026-11-12 — HELD-ROW FACTS`; L358 after a414f3864d) now reads: *"Pretrial papers 194–198 (11/09–11/10): detail in `research/2026-11-12_wake/READOUT.md` §3 (194 proposed voir dire, 195 letter on the government's voir dire, 196 request to charge, 197 opposition to proposed jury instructions, 198 defence motion in limine and opposition; no suppression reference)."* The readout exists, and its §3 is `## 3. Chu suppression-ruling check (ECF 108) — readable now`.
+- The supporting readout text, quoted verbatim from §3 (L34): *"Trial preparation is proceeding on the public record: ECF 194 proposed voir dire, 195 letter on the government's voir dire (RECAP PDF read, no suppression reference), 196 request to charge, 197 opposition to proposed jury instructions, 198 defence motion in limine and opposition to the government's (ECF 184)."*
+- **New defect N1: the negative claim now covers more documents than the readout supports.** In the readout, "no suppression reference" is attached to **ECF 195 only**, the one document whose PDF was read. The pointer moves the phrase to the end of the list, so it now reads as covering ECF 194–198, four of which were never opened. No new word was added; the phrase was moved, and moving it changed what it covers. The pointer also drops "to the government's (ECF 184)" from 198, which leaves "opposition" without an object. This is minor. Proposed: *"…195 letter on the government's voir dire (PDF read, no suppression reference), 196 …, 198 defence motion in limine and opposition to the government's (ECF 184))."*
+- Minor: the commit message names the blocks as "the 10/28 US v. Chu item" and "the 11/12 Chu suppression item". At the artifact they are the **11/05** Tricolor criminal + SEC block and the 11/12 **HELD-ROW FACTS** block.
+
+### B3, a414f3864d: NOT FIXED as a finding. The interim steps are done; the file is still read past 54,250 B with open items there (VERIFIED)
+- **Template.** It moved byte-identical: the exact 6-line byte string occurs once in the parent at byte 88,802 and once in the commit at **byte 31,842 (ends 32,053)**, inside the first 32,550 B. It now sits at the end of `### Standing context (durable)` (which starts at 31,100), just before `## CHANGES SINCE LAST RUN`, which moved to 32,054. Section offsets in the new file: STANDING MONITORS 399 · CALIBRATION 14,087 · NEXT RUN HINTS 27,969 · CHANGES 32,054 · LAST RUN 40,200 · PENDING 46,722. File size 89,019 → 89,238 B.
+- **Multiset of non-blank lines** (`cons.py a414f3864d …WINTERKORN_MEMORY.md`): 327 lines in each version. Exactly one line differs.
+  - Old: `- omniagentsolutions.com/ACM: 403 to OTTO 11/27; per the root blocked-site rule, not retried and not worked around. Will should be told by OTTO (the rule says "tell Will").`
+  - New: the same line plus ` ✅ **OTTO 2026-12-01 (s052): done, Will told in OTTO's boot report 12/01 ~20:2x ET** ("Blocked sites: Verita (Tricolor) and the Car-Mart claims agent both block this computer"); nothing left for WINTERKORN to act on.`
+  Blank-line effects: the template's old spot leaves a double blank line before `---`. There is also no blank line between the last Standing-context bullet and "Future format…", so a Markdown renderer folds that line into the "Spawn cadence" bullet. Cosmetic.
+- **The disposition adds more than "Will was told in the 12/01 boot report"** (new defect N2). It adds:
+  - (i) a time, ~20:2x ET;
+  - (ii) a quotation of the boot report, which is not checkable in git (UNKNOWN);
+  - (iii) a **second factual claim: "Verita (Tricolor) … block[s] this computer."** The same file still tells WINTERKORN to use Verita, inside one read, at **L30** (STANDING MONITORS: *"Verita works by POST: `/document/list/6384` …"*) and **L170** (Standing context: *"Verita works by POST (…). Halt-on-ambiguity only if that and the secondary mirrors both fail."*). The block notice is at L438, byte 88,598, past a single read. So the instruction to use Verita, inside one read, conflicts with the block notice beyond it, and the next WINTERKORN run (due at the first OTTO session on or after 12/04) sees only the instruction. The root blocked-site rule still applies on contact, so this is wasted effort, not evasion. Proposed: OTTO adds a dated "Verita blocked from this box 12/01 (root blocked-site rule: do not retry or work around; use secondary mirrors)" line next to L30 and L170, and trims the L438 addition to the disposition alone.
+- **Open instructions to act still past byte 54,250** (from a scan of every line at or past offset 54,250 for decide / call / ask / flag / propose / escalate / route / tell / fix, read by hand; incidental matches dropped). All sit in PENDING blocks addressed to OTTO:
+
+| Line | Byte | Block | Open action |
+|---|---|---|---|
+| L302 | 57,225 | 11/05 Rule 2004 campaign | "Whether 'was one of Tricolor's lenders' meets 'financed … via' is OTTO's call", which also bears on the 10/28 Note's "no new party named" sentence |
+| L311 | 61,440 | 11/05 First Brands criminal | "**OTTO decides:** whether 'new investigative fronts' or the 2/9 trial risk warrants a WALTER signal …, and what STATUS says about 2/9" |
+| L317 | 63,253 | 11/05 First Brands Ch.7 | new bank name: "I have not proposed it; OTTO's call, REGINALD's sizing" |
+| L336–347 | 66,744–68,680 | 11/05 BASELINE AUDIT delta | propose-only rows awaiting OTTO accept or decline |
+| L349–353 | 68,858+ | 11/05 SPEC ERRATA (ESCALATION-LOG) | "the spec is OTTO's to fix": the CourtListener SEARCH-first wording (L350) and the Verita host path, i.e. use `https://veritaglobal.net/tricolor/document/list/6384` and confirm `Court Docket:` blocks before banking a zero (L351) |
+| L358 | 70,513 | 11/12 HELD-ROW FACTS | the row's what_to_check still names the search API: "(OTTO's row, OTTO's edit)" |
+| L381–382 | 75,720 | 11/12 TOOLING (ESCALATION-LOG) | `COURTLISTENER_TOKEN` must be in the spawning shell "if OTTO wants search in WINTERKORN runs" |
+| L386 | 77,106 | 11/19 Chu D&O tower | "whether that matters is OTTO's call" |
+| L411 | 82,695 | 11/27 Tricolor global mediation | OTTO-33 "publicly implicated" / OTTO-31 Wilmington leg: "OTTO's call" |
+| L413 | 83,540 | 11/27 Tricolor global mediation | "**Proposed row (propose-only):** 2027-01-31 … Proceeds Bar Date; decline if routine" |
+| L424 | 86,355 | 11/27 CRMT ABS / SCOPE (ESCALATION-LOG) | "~12/29 CRMT sale-order deadline … add it if OTTO wants" |
+| L425 | 86,979 | 11/27 CRMT ABS / SCOPE | "A paid route (PACER) is ask-first. Next free try: a CourtListener docket id surfacing in a feed, press or BROCK packet" |
+
+  No other "tell Will" item remains open past 54,250 B; L438 is the one now marked done. L351, the Verita host-path erratum, bears directly on N2.
+- Proposed: the PENDING disposition pass the commit already owes before the 12/04 run, unchanged. Until then, the Verita conflict (N2) is the item to fix first.
+
+### Re-check summary
+- B1 FIXED. B2 FIXED (pointer). B3 NOT FIXED (the template part and the tell-Will part are done; the file is still read past one read, with the 12 open items above).
+- New blocking: **N1**, the B2 pointer extends "no suppression reference" from ECF 195 (the only PDF read) to 194–198. **N2**, the B3 disposition adds a Verita-blocked claim at byte 88,598 that conflicts with the "Verita works by POST" instructions at L30 and L170, which sit inside one read.
+- New minor: the B2 commit message names the wrong blocks; ECF 198's "opposition" lost its object; blank-line and Markdown nesting are cosmetic after the template move.
