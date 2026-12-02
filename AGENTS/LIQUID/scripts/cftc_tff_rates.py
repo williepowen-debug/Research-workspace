@@ -27,12 +27,19 @@ BASIS (declare it when citing):
 USAGE:
   .venv/bin/python3 AGENTS/LIQUID/scripts/cftc_tff_rates.py                # last 8 as-of dates
   .venv/bin/python3 AGENTS/LIQUID/scripts/cftc_tff_rates.py --since 2026-07-01
-  .venv/bin/python3 AGENTS/LIQUID/scripts/cftc_tff_rates.py --contracts "UST 5Y NOTE,SOFR-3M"
+  .venv/bin/python3 AGENTS/LIQUID/scripts/cftc_tff_rates.py --contracts "UST 5Y NOTE,SOFR-3M - CHICAGO MERCANTILE EXCHANGE"
 """
-import argparse, io, sys, urllib.request, zipfile, csv
+import argparse, io, sys, urllib.request, zipfile, csv, datetime as dt
 
 WK  = "https://www.cftc.gov/dea/newcot/FinFutWk.txt"
-YY  = "https://www.cftc.gov/files/dea/history/fut_fin_txt_2026.zip"
+YY  = "https://www.cftc.gov/files/dea/history/fut_fin_txt_{y}.zip"   # one file per calendar year
+
+def history_years(today, since=None):
+    """2026-12-02 (WQ-817 item 2, sweep C9): the history URL was hard-coded to 2026, so from January 2027 every
+    2027 as-of date existed only in the one-week weekly file. Read every year from the earlier of `since`'s year and
+    the prior year, through `today`'s year."""
+    lo = min(today.year - 1, int(since[:4]) if since else today.year)
+    return list(range(lo, today.year + 1))
 UA  = {"User-Agent": "research-bot/1.0"}
 
 # Column indices, verified 2026-08-23 against the file's own accounting identity
@@ -44,7 +51,8 @@ I_D_L, I_D_S = 8, 9
 I_TR_L, I_TR_S = 20, 21
 
 DEFAULT_CONTRACTS = ["UST 2Y NOTE", "UST 5Y NOTE", "UST 10Y NOTE",
-                     "ULTRA UST 10Y", "UST BOND", "ULTRA UST BOND", "SOFR-3M"]
+                     "ULTRA UST 10Y", "UST BOND", "ULTRA UST BOND",
+                     "SOFR-3M - CHICAGO MERCANTILE EXCHANGE"]   # full name: FMX lists a SOFR-3M too (KB-LIQ-116, sweep C10)
 
 
 def _get(url, binary=False):
@@ -53,7 +61,7 @@ def _get(url, binary=False):
     return d if binary else d.decode("utf-8", "replace")
 
 
-def load_rows():
+def load_rows(years=None):
     """Merge YTD history + current weekly. Returns {(contract, date): row}.
 
     ⚠️ EXCHANGE-COLLISION GUARD, added 2026-08-28 (KB-LIQ-116) after a live near-miss.
@@ -68,24 +76,29 @@ def load_rows():
     We now keep the FULL market name in a side index and FAIL LOUD on any collision
     rather than let last-row-wins pick the venue.
     """
+    if years is None:                         # boot.py calls with no argument
+        years = history_years(dt.date.today())
     out = {}
     seen = {}          # stripped name -> {full market name: (date, open interest)}
-    try:
-        z = zipfile.ZipFile(io.BytesIO(_get(YY, binary=True)))
-        name = [n for n in z.namelist() if n.lower().endswith(".txt")][0]
-        text = z.read(name).decode("utf-8", "replace")
-        rows = list(csv.reader(io.StringIO(text)))
-        if rows and rows[0][0].startswith("Market_and_Exchange"):
-            rows = rows[1:]                       # history file carries a header
-        for r in rows:
-            if len(r) > I_TR_S:
-                k = r[0].split(" - ")[0].strip()
-                seen.setdefault(k, {})[r[0].strip()] = (r[I_DATE], r[I_OI])
-                out[(k, r[I_DATE])] = r
-                out[(r[0].strip(), r[I_DATE])] = r
-        src_hist = f"history OK ({len(rows)} rows)"
-    except Exception as e:                        # FAIL LOUD, never silently thin
-        src_hist = f"history FAILED: {e}"
+    parts = []
+    for y in years:
+        try:
+            z = zipfile.ZipFile(io.BytesIO(_get(YY.format(y=y), binary=True)))
+            name = [n for n in z.namelist() if n.lower().endswith(".txt")][0]
+            text = z.read(name).decode("utf-8", "replace")
+            rows = list(csv.reader(io.StringIO(text)))
+            if rows and rows[0][0].startswith("Market_and_Exchange"):
+                rows = rows[1:]                   # history file carries a header
+            for r in rows:
+                if len(r) > I_TR_S:
+                    k = r[0].split(" - ")[0].strip()
+                    seen.setdefault(k, {})[r[0].strip()] = (r[I_DATE], r[I_OI])
+                    out[(k, r[I_DATE])] = r
+                    out[(r[0].strip(), r[I_DATE])] = r
+            parts.append(f"{y} OK ({len(rows)} rows)")
+        except Exception as e:                    # FAIL LOUD, never silently thin
+            parts.append(f"{y} FAILED: {e}")
+    src_hist = "history " + "; ".join(parts)
     try:
         rows = list(csv.reader(io.StringIO(_get(WK))))
         n = 0
@@ -106,9 +119,12 @@ def main():
     ap.add_argument("--since", default=None, help="YYYY-MM-DD as-of floor")
     ap.add_argument("--last", type=int, default=8, help="last N as-of dates (ignored with --since)")
     ap.add_argument("--contracts", default=",".join(DEFAULT_CONTRACTS))
+    ap.add_argument("--selftest", action="store_true")
     a = ap.parse_args()
+    if a.selftest:
+        sys.exit(selftest())
 
-    rows, s1, s2, seen = load_rows()
+    rows, s1, s2, seen = load_rows(history_years(dt.date.today(), a.since))
     if not rows:
         print("FATAL: no CFTC rows loaded. " + s1 + " | " + s2); sys.exit(3)
     contracts = [c.strip() for c in a.contracts.split(",") if c.strip()]
@@ -155,6 +171,22 @@ def main():
                 d, L, S, net, dn, SP, int(r[I_OI])))
             prev = net
     print("\n" + "=" * 100)
+
+
+def selftest():
+    checks = [
+        ("12/02/2026 boot reads 2025 and 2026", history_years(dt.date(2026, 12, 2)) == [2025, 2026]),
+        ("mid-January 2027 reads 2026 and 2027 (the as-of 1/5/2027 row)", history_years(dt.date(2027, 1, 20)) == [2026, 2027]),
+        ("--since 2025-03-01 in 2027 reaches back to 2025", history_years(dt.date(2027, 1, 20), "2025-03-01") == [2025, 2026, 2027]),
+        ("the 2027 URL is formed", YY.format(y=2027).endswith("fut_fin_txt_2027.zip")),
+        ("the default SOFR-3M carries the CME name", "SOFR-3M - CHICAGO MERCANTILE EXCHANGE" in DEFAULT_CONTRACTS
+         and "SOFR-3M" not in DEFAULT_CONTRACTS),
+    ]
+    for t, ok in checks:
+        print(f"  {'✓' if ok else '✗'} {t}")
+    bad = sum(not ok for _, ok in checks)
+    print(f"SELFTEST: {'PASS' if not bad else f'FAIL ({bad})'}")
+    return 1 if bad else 0
 
 
 if __name__ == "__main__":

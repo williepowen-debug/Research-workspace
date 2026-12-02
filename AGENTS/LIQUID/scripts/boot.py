@@ -154,8 +154,12 @@ def trend_str(vals, mult=1.0, dp=0):
     return " → ".join(f"{v * mult:.{dp}f}" for v in reversed(vals[:6]))
 
 
-def add_srf_usage(t_v, t_d, t_err, m_v, m_d, m_err):
-    """Grade the existing two-leg SRF display only on aligned, known dates."""
+def add_srf_usage(t_v, t_d, t_err, m_v, m_d, m_err, total=None, agency=None):
+    """Grade the SRF only on aligned, known dates. 2026-12-02 (WQ-817 item 2, sweep C17): with `total` given,
+    the graded figure is RPONTTLD (all legs), the Treasury, MBS and agency legs are components, and every leg
+    shown must share the total's date. Without `total` the legacy two-leg sum is graded (tests, old callers)."""
+    if total is not None:
+        return _add_srf_total(t_v, t_d, t_err, m_v, m_d, m_err, total, agency or (None, None, "not fetched"))
     t_ok = not t_err and t_v is not None and math.isfinite(t_v)
     m_ok = not m_err and m_v is not None and math.isfinite(m_v)
     treasury = f"T ${t_v:.2f}B [{t_d or 'date unknown'}]" if t_ok else "T unavailable"
@@ -175,6 +179,122 @@ def add_srf_usage(t_v, t_d, t_err, m_v, m_d, m_err):
         srf = t_v + m_v
         note = "no funding stress (both legs)" if srf <= 50 else "ABOVE $50B — escalate REGINALD/HENRY/PROME"
         add("DOMESTIC", "SRF usage", f"${srf:.2f}B", "🔴" if srf > 50 else "🟢", note, t_d)
+
+
+def _add_srf_total(t_v, t_d, t_err, m_v, m_d, m_err, total, agency):
+    def ok(v, e):
+        return not e and v is not None and math.isfinite(v)
+    def iso(d):
+        try:
+            return bool(d) and bool(date.fromisoformat(d))
+        except (ValueError, TypeError):
+            return False
+    x_v, x_d, x_err = total
+    a_v, a_d, a_err = agency
+    legs = [("T", t_v, t_d, t_err), ("MBS", m_v, m_d, m_err), ("agency", a_v, a_d, a_err)]
+    comp = "; ".join((f"{n} ${v:.3f}B [{d or 'date unknown'}]" if ok(v, e) else f"{n} unavailable") for n, v, d, e in legs)
+    shown = [(n, d) for n, v, d, e in legs if ok(v, e)] + ([("total", x_d)] if ok(x_v, x_err) else [])
+    dates = {d for _, d in shown}
+    if any(not iso(d) for _, d in shown) or len(dates) > 1:
+        add("DOMESTIC", "SRF usage", "UNGRADEABLE", "⚪",
+            f"Dates do not establish a same-day total; total RPONTTLD "
+            f"{f'${x_v:.3f}B [{x_d}]' if ok(x_v, x_err) else 'unavailable'}; {comp}; grade withheld")
+    elif not ok(x_v, x_err):
+        add("DOMESTIC", "SRF usage", "PARTIAL", "🟠",
+            f"UNGRADEABLE — total RPONTTLD unavailable ({x_err}); {comp}; grade withheld")
+    else:
+        m = "🔴" if x_v > 50 else "🟢"
+        add("DOMESTIC", "SRF usage", f"${x_v:.2f}B", m,
+            f"{usd(x_v - 50, 2, 'B')} vs the $50B line (above = 🔴, signal to REGINALD/HENRY/PROME) · total RPONTTLD (all legs); {comp}", x_d)
+
+
+# ---------------------------------------------------------------------------
+# Label class (WQ-817 item 2, sweep items 11-17, 2026-12-02). Every graded row below prints its value, the
+# value's observation date (the asof column) and the signed distance to each registered line, in the line's
+# unit. Highs and lows are computed from the fetched series, never typed in. No judgment words the code does
+# not compute. Lines, operators and marker colours are UNCHANGED (selftest table "A4"); only the words moved.
+# Acceptance: research/2026-12-02_script-batch-repair/ACCEPTANCE.md.
+# ---------------------------------------------------------------------------
+
+def usd(x, dp=0, unit=""):
+    """Signed dollar distance: +$164B / −$0.20."""
+    return f"{'+' if x >= 0 else '−'}${abs(x):,.{dp}f}{unit}"
+
+def cls_gap(g):        # CCC-BB tail gap, bp
+    m = "🔴" if g < 400 else ("🟠" if g < 500 else "🟢")
+    return m, f"{g - 400:+.0f}bp vs the 400 line (NEXUS R3 falsifier; below = 🔴) · {g - 500:+.0f}bp vs 500 (below = 🟠)"
+
+def cls_ig(ig):        # IG OAS, bp
+    m = "🔴" if ig > 110 else ("🟠" if ig > 94 else "🟢")
+    return m, f"{ig - 94:+.0f}bp vs the 94 line (GATE-LIQ-072 leg 2; above = 🟠) · {ig - 110:+.0f}bp vs 110 (above = 🔴)"
+
+def cls_basis(b):      # HY-IG basis, bp
+    m = "🟠" if b > 250 else ("🟡" if b < 180 else "🟢")
+    return m, f"{b - 250:+.0f}bp vs the 250 line (above = 🟠) · {b - 180:+.0f}bp vs the 180 line (GATE-LIQ-072 basis leg; below = 🟡)"
+
+def cls_sofr_iorb(spr):  # SOFR - IORB, bp
+    return ("🟠" if spr > 0 else "🟢"), f"{spr:+.0f}bp vs the 0 line (above = 🟠)"
+
+def cls_10y(v):
+    return ("🟠" if v > 4.50 else "🟢"), f"{v - 4.50:+.2f}pp vs the 4.50 line (above = 🟠)"
+
+def cls_30y(v, closes):
+    m = "🟠" if (v > 5.00 or v < 4.90) else "🟢"
+    k = sum(1 for c in closes if c > 5.00)
+    return m, (f"{v - 5.00:+.2f}pp vs the 5.00 line (above = 🟠) · {v - 4.90:+.2f}pp vs 4.90 (below = 🟠) · "
+               f"{k} of the last {len(closes)} closes above 5.00")
+
+def cls_reserves(t):   # $T
+    m = "🟠" if t < 2.8 else ("🟡" if t < 2.9 else "🟢")
+    return m, (f"{usd((t - 2.8) * 1000, 0, 'B')} vs the $2.8T line (below = 🟠, signal to PROME) · "
+               f"{usd((t - 2.9) * 1000, 0, 'B')} vs $2.9T (below = 🟡)")
+
+def cls_rrp(v):        # $B
+    return ("🟡" if v > 5 else "🟢"), f"{usd(v - 5, 2, 'B')} vs the $5B line (above = 🟡)"
+
+def cls_apo(p):
+    return ("🟡" if p > 130 else "🟠"), (f"{usd(p - 130, 2)} vs the $130 line (X1 co-trigger: counts 3 raw closes above; "
+                                         f"KILL_MEMO Trigger C also needs HY compression)")
+
+def cls_bizd(p):
+    return ("🟡" if p > 12.50 else "🟢"), (f"{usd(p - 12.50, 2)} vs the $12.50 line · marker DIRECTION UNREGISTERED "
+                                           f"(asked of BROCK 12/02); raw close, ex-dividend dates move it")
+
+def cls_vix(p):
+    m = "🟠" if p > 25 else ("🟡" if p > 20 else "🟢")
+    return m, f"{p - 20:+.2f} vs the 20 line (above = 🟡) · {p - 25:+.2f} vs 25 (above = 🟠)"
+
+def cls_jpy(p):
+    return ("🔴" if p > 160 else "🟢"), f"{p - 160:+.2f} vs the 160 line (above = 🔴; SAM owns the read)"
+
+
+def ytd_range(pairs, year):
+    """PURE. [(date, value)] -> 'YTD high H [d] / low L [d]' over `year`'s observations, or None."""
+    yr = sorted((d, v) for d, v in pairs if d.startswith(str(year)))   # oldest first: a tie names the date FIRST reached
+    if not yr:
+        return None
+    hi = max(yr, key=lambda x: x[1]); lo = min(yr, key=lambda x: x[1])
+    return f"{year} high {hi[1]:.0f} [{hi[0]}] / low {lo[1]:.0f} [{lo[0]}], {len(yr)} obs"
+
+
+def paired_diff(a_pairs, b_pairs):
+    """PURE. Same-date a-b over the dates both series carry -> [(date, a-b)]."""
+    b = dict(b_pairs)
+    return [(d, v - b[d]) for d, v in a_pairs if d in b]
+
+
+def above_zero_rate(sofr_pairs, iorb_pairs, m=30):
+    """PURE. Over the last m SOFR prints with an IORB print on the SAME date: (n above 0bp, n counted)."""
+    iorb = dict(iorb_pairs)
+    sp = [round((v - iorb[d]) * 100) for d, v in sofr_pairs if d in iorb][:m]
+    return sum(1 for x in sp if x > 0), len(sp)
+
+
+def _range_tail(sid_pairs, err, year, mult=1.0):
+    if err or not sid_pairs:
+        return " · range unavailable"
+    r = ytd_range([(d, v * mult) for d, v in sid_pairs], year)
+    return f" · {r}" if r else " · range unavailable"
 
 
 # ---------------------------------------------------------------------------
@@ -322,32 +442,28 @@ def build_credit():
         add("CREDIT", "BB OAS", "ERR", "🟠", f"fetch error: {err}")
 
     # CCC-BB tail-gap — NEXUS R3 / KB-LIQ-058 pin; falsifier <~400  [headline]
-    def _gap_band(g):
-        if g < 400:   return "🔴", "PIN BROKEN (<400) — bifurcation falsified (NEXUS R3 falsifier)"
-        elif g < 500: return "🟠", "tail-gap compressing toward the <400 falsifier"
-        return "🟢", "pin INTACT — quality bifurcation wide (KB-LIQ-058)"
-    diff_dated("CREDIT", "CCC-BB gap", ccc, ccc_d, bb, bb_d, _gap_band, headline=True)
+    diff_dated("CREDIT", "CCC-BB gap", ccc, ccc_d, bb, bb_d, cls_gap, headline=True)
 
-    # IG OAS — mandate-extension SECONDARY row (7/1): IG widening while HY compressed = credit-cycle
-    # inflection LEADING the HY>280 watch. 2026 range 73-94; >94 = range break, >110 = regime.
+    # IG OAS — mandate-extension SECONDARY row (7/1). Lines: 94 (GATE-LIQ-072 leg 2), 110. YTD range computed.
     ig_bps = None
+    ig_pairs, ig_perr = [], "not fetched"
     v, d, tr, err = fred_series("BAMLC0A0CM")
     if not err:
         ig_bps = round(v * 100)
         ig_d = d
-        if ig_bps > 110:  m, n = "🔴", "REGIME (>110) — IG leads when transmission is balance-sheet, not credit"
-        elif ig_bps > 94: m, n = "🟠", "2026-HIGH BREAK (>94) — leading-indicator inflection candidate"
-        else:             m, n = "🟢", f"benign ({94 - ig_bps:.0f}bps below the 94 range-high)"
+        m, n = cls_ig(ig_bps)
+        ig_pairs, ig_perr = fred_pairs("BAMLC0A0CM", 400)
+        n += _range_tail(ig_pairs, ig_perr, d[:4], 100)
         add("CREDIT", "IG OAS", f"{ig_bps:.0f}bps", m, n, d, trend_str(tr, 100, 0))
     else:
         add("CREDIT", "IG OAS", "ERR", "🟠", f"fetch error: {err}")
 
-    # HY−IG basis (mandate ext.) — 2026 range 189-253; flat basis + wide tail = bifurcation signature
-    def _basis_band(b):
-        if b > 250:   return "🟠", "junk-specific DECOMPRESSION (2026 high 253, 3/30 stress)"
-        elif b < 180: return "🟡", "complacency extreme (below the 2026 low 189)"
-        return "🟢", "flat — no aggregate decompression (stress stays tail-only)"
-    diff_dated("CREDIT", "HY-IG basis", hy_bps, hy_d, ig_bps, ig_d, _basis_band)
+    # HY−IG basis (mandate ext.) — lines 250 and 180 (GATE-LIQ-072 basis leg); YTD range computed same-date.
+    _hy_pairs, _hy_perr = fred_pairs("BAMLH0A0HYM2", 400)
+    _basis_tail = (" · range unavailable" if (_hy_perr or ig_perr) else
+                   _range_tail(paired_diff(_hy_pairs, ig_pairs), None, (hy_d or "")[:4], 100))
+    diff_dated("CREDIT", "HY-IG basis", hy_bps, hy_d, ig_bps, ig_d,
+               lambda b: (lambda m, n: (m, n + _basis_tail))(*cls_basis(b)))
 
     # Euro HY (mandate ext. TERTIARY, coordinate BOND) — EU-led credit divergence watch
     v, d, tr, err = fred_series("BAMLHE00EHYIOAS")
@@ -454,8 +570,14 @@ def build_domestic():
                 "do not read the absence of a marker as clean", d)
         else:
             spr = round((sofr - i_al) * 100)
-            if spr > 0:  m, n = "🟠", "ABOVE ceiling (>0) — re-open KB-LIQ-051 (verify non-mechanical, 3+ sessions)"
-            else:        m, n = "🟢", "negative/clean — no funding stress"
+            m, n = cls_sofr_iorb(spr)
+            _sp, _se = fred_pairs("SOFR", 30)
+            _ip, _ie = fred_pairs("IORB", 60)
+            if _se or _ie:
+                n += " · base rate unavailable"
+            else:
+                k, cnt = above_zero_rate(_sp, _ip, 30)
+                n += f" · above 0 on {k} of the last {cnt} date-matched sessions"
             n += f"  [date-matched: SOFR {sofr:.2f} − IORB {i_al:.2f}, both {d}]"
             if not exact:
                 m = "⚪"
@@ -542,7 +664,7 @@ def build_domestic():
     if err:
         add("DOMESTIC", "10Y (DGS10)", "ERR", "🔴", f"fetch error: {err}")
     else:
-        m, n = ("🟠", "ABOVE 4.50 pivot") if v > 4.50 else ("🟢", "below 4.50 pivot")
+        m, n = cls_10y(v)
         add("DOMESTIC", "10Y (DGS10)", f"{v:.2f}%", m, n, d, trend_str(tr, 1, 2))
 
     # 30Y — >5.00 re-establish / <4.90 unwind  [headline]
@@ -550,9 +672,7 @@ def build_domestic():
     if err:
         add("DOMESTIC", "30Y (DGS30)", "ERR", "🔴", f"fetch error: {err} — headline duration row is BLIND; do not read its absence as calm", headline=True)
     else:
-        if v > 5.00:    m, n = "🟠", "ABOVE 5.00 — duration regime re-establishing (need ≥5 closes)"
-        elif v < 4.90:  m, n = "🟠", "BELOW 4.90 — duration UNWIND test firing"
-        else:           m, n = "🟢", f"5.00-pivot oscillation ({v - 4.90:.2f} above the 4.90 unwind)"
+        m, n = cls_30y(v, tr)
         add("DOMESTIC", "30Y (DGS30)", f"{v:.2f}%", m, n, d, trend_str(tr, 1, 2), headline=True)
 
     # Reserves WRESBAL ($ millions on FRED) — <2.8T floor. Canonical WRESBAL only —
@@ -562,23 +682,24 @@ def build_domestic():
         add("DOMESTIC", "Reserves", "ERR", "🔴", f"fetch error: {err}")
     else:
         t = v / 1e6  # $millions -> $T
-        if t < 2.8:   m, n = "🟠", "BELOW $2.8T floor — escalate PROME"
-        elif t < 2.9: m, n = "🟡", f"cushion ${(t - 2.8) * 1000:.0f}B (<$100B) — Leg-A drain watch (KB-LIQ-067: RRP drained, QT hits reserves directly)"
-        else:         m, n = "🟢", f"cushion ${(t - 2.8) * 1000:.0f}B above floor"
-        add("DOMESTIC", "Reserves", f"${t:.3f}T", m, n, d + " (as-of Wed)")
+        m, n = cls_reserves(t)
+        add("DOMESTIC", "Reserves", f"${t:.3f}T", m, n + " · WRESBAL = WEEK AVERAGE (not the Wednesday level, WRBWFRBL)",
+            "week ending Wed " + d)
 
     # RRP (billions) — >5 signal; structural zero now
     v, d, tr, err = fred_series("RRPONTSYD")
     if err:
         add("DOMESTIC", "RRP", "ERR", "🔴", f"fetch error: {err}")
     else:
-        m, n = ("🟡", "ABOVE $5B — buffer re-activating? (check sustained vs month-end noise)") if v > 5 else ("🟢", "structural zero")
+        m, n = cls_rrp(v)
         add("DOMESTIC", "RRP", f"${v:.2f}B", m, n, d)
 
     # SRF = Treasury leg + MBS leg (billions) — >50 stress
     t_v, t_d, _, t_err = fred_series("RPONTSYD")
     m_v, m_d, _, m_err = fred_series("RPONMBSD")
-    add_srf_usage(t_v, t_d, t_err, m_v, m_d, m_err)
+    a_v, a_d, _, a_err = fred_series("RPONAGYD")
+    x_v, x_d, _, x_err = fred_series("RPONTTLD")
+    add_srf_usage(t_v, t_d, t_err, m_v, m_d, m_err, total=(x_v, x_d, x_err), agency=(a_v, a_d, a_err))
 
 
 # ---------------------------------------------------------------------------
@@ -587,12 +708,12 @@ def build_domestic():
 
 PRICE_SPECS = [
     # ticker, dashboard, label, check(price) -> (marker, note)
-    ("APO",  "CREDIT",  "APO",     lambda p: ("🟡", "co-trigger satisfied (>$130) — NOT Trigger C absent HY compression") if p > 130 else ("🟠", "BROKE <$130 — alts-crack DEEPENING (PC→public transmission); recovery co-trigger moot, NOT all-clear")),
-    ("BIZD", "CREDIT",  "BIZD",    lambda p: ("🟡", "above $12.50 mark-stress line") if p > 12.50 else ("🟢", "below $12.50")),
-    ("^VIX", "CREDIT",  "VIX",     lambda p: ("🟠", ">25") if p > 25 else (("🟡", "elevated >20") if p > 20 else ("🟢", "calm"))),
+    ("APO",  "CREDIT",  "APO",     cls_apo),
+    ("BIZD", "CREDIT",  "BIZD",    cls_bizd),
+    ("^VIX", "CREDIT",  "VIX",     cls_vix),
     ("HYG",  "CREDIT",  "HYG",     lambda p: ("🟢", "(price ref — HY ETF)")),
     ("TLT",  "DOMESTIC", "TLT",    lambda p: ("🟢", "(price ref — 20Y+ UST)")),
-    ("JPY=X", "FOREIGN", "USD/JPY", lambda p: ("🔴", "TRIGGERED (>160) — awaiting flow confirm (SAM owns)") if p > 160 else ("🟢", "below 160")),
+    ("JPY=X", "FOREIGN", "USD/JPY", cls_jpy),
     ("BZ=F", "FOREIGN", "Brent",    lambda p: ("🟢", "(price ref — BZ=F ≠ ICE settle)")),
 ]
 
@@ -618,7 +739,7 @@ def build_prices():
         p = d["price"]
         chg = d.get("change_pct")
         m, n = check(p)
-        disp = f"{p:,.2f}" if (label in ("USD/JPY",) or p >= 1000) else f"${p:,.2f}"
+        disp = f"{p:,.2f}" if (label in ("USD/JPY", "VIX") or p >= 1000) else f"${p:,.2f}"
         if chg is not None:
             disp += f" ({chg:+.2f}%)"
         head = label in ("USD/JPY",)
@@ -768,12 +889,25 @@ def w3_completed(w3, today):
     return kept, dropped
 
 
-def _today_ny():
+def _today_ny(tz="America/New_York"):
+    """-> (YYYY-MM-DD, None) or (None, reason). Fails CLOSED (item 1 read CE4, 2026-12-02): no machine-date
+    fallback, because a machine clock ahead of Eastern would keep the open session's bar."""
     try:
         from zoneinfo import ZoneInfo
-        return datetime.now(ZoneInfo("America/New_York")).date().isoformat()
-    except Exception:
-        return date.today().isoformat()
+        return datetime.now(ZoneInfo(tz)).date().isoformat(), None
+    except Exception as e:
+        return None, f"{type(e).__name__}: {str(e)[:40]}"
+
+
+def w3_from_frame(px, today):
+    """PURE. yfinance Close frame (columns ^MOVE, ^VIX) -> (kept, dropped) completed-session pairs. The frame-to-
+    pairs step and the filter live together so the selftest covers the path build_gate076 runs (item 1 read)."""
+    w3 = []
+    for ts, row in px.iterrows():
+        mv, vx = row.get("^MOVE"), row.get("^VIX")
+        if mv == mv and vx == vx:                     # both present (NaN != NaN): same-session pairs only
+            w3.append((ts.strftime("%Y-%m-%d"), float(mv), float(vx)))
+    return w3_completed(w3, today)
 
 
 def build_gate076():
@@ -798,13 +932,13 @@ def build_gate076():
         import yfinance as yf, warnings
         warnings.filterwarnings("ignore")
         px = yf.download(["^MOVE", "^VIX"], period="1mo", auto_adjust=False, progress=False)["Close"]
-        for ts, row in px.iterrows():
-            mv, vx = row.get("^MOVE"), row.get("^VIX")
-            if mv == mv and vx == vx:                     # both present (NaN != NaN): same-session pairs only
-                w3.append((ts.strftime("%Y-%m-%d"), float(mv), float(vx)))
-        w3, w3_intraday = w3_completed(w3, _today_ny())   # WQ-817 item 1: completed sessions only
-        if not w3:
-            faults.append("no same-session MOVE/VIX pairs")
+        today, why = _today_ny()
+        if today is None:
+            faults.append(f"cannot establish today's America/New_York date ({why}); W3 not graded")
+        else:
+            w3, w3_intraday = w3_from_frame(px, today)    # WQ-817 item 1: completed sessions only
+            if not w3:
+                faults.append("no same-session MOVE/VIX pairs")
     except Exception as e:
         faults.append(f"MOVE/VIX fetch {type(e).__name__}: {str(e)[:40]}")
     w2, w2_err = None, None
@@ -1218,6 +1352,62 @@ def selftest():
          [("2026-11-27", 90.0, 15.0)])
     g076("A5 every pair dated today → nothing kept (fetch layer then faults UNGRADEABLE)",
          w3_completed([("2026-12-02", 90.0, 15.0)], "2026-12-02")[0], [])
+    # WQ-817 item 2 (2026-12-02): label class. A4 = markers on both sides of every line, as the PRE-repair code
+    # graded them (values, operators and colours unchanged); A3 = no typed-in judgment words; A1 = distances.
+    A4 = [(cls_gap, [(399, "🔴"), (400, "🟠"), (499, "🟠"), (500, "🟢")]),
+          (cls_ig, [(94, "🟢"), (95, "🟠"), (110, "🟠"), (111, "🔴")]),
+          (cls_basis, [(179, "🟡"), (180, "🟢"), (250, "🟢"), (251, "🟠")]),
+          (cls_sofr_iorb, [(-1, "🟢"), (0, "🟢"), (1, "🟠")]),
+          (cls_10y, [(4.50, "🟢"), (4.51, "🟠")]),
+          (lambda v: cls_30y(v, [v]), [(4.89, "🟠"), (4.90, "🟢"), (5.00, "🟢"), (5.01, "🟠")]),
+          (cls_reserves, [(2.79, "🟠"), (2.8, "🟡"), (2.89, "🟡"), (2.9, "🟢")]),
+          (cls_rrp, [(5, "🟢"), (5.01, "🟡")]),
+          (cls_apo, [(130, "🟠"), (130.01, "🟡")]),
+          (cls_bizd, [(12.50, "🟢"), (12.51, "🟡")]),
+          (cls_vix, [(20, "🟢"), (20.01, "🟡"), (25, "🟡"), (25.01, "🟠")]),
+          (cls_jpy, [(160, "🟢"), (160.01, "🔴")])]
+    got = [(f.__name__, v, f(v)[0]) for f, cases in A4 for v, _ in cases]
+    want = [(f.__name__, v, mk) for f, cases in A4 for v, mk in cases]
+    g076("A4 every class marker unchanged on both sides of every line", got, want)
+    BANNED = ("DEEPENING", "alts-crack", "PC→public", "inflection", "DECOMPRESSION", "complacency", "re-establishing",
+              "UNWIND test", "re-activating", "structural zero", "calm", "awaiting flow", "KB-LIQ-051", "2026-HIGH",
+              "PIN BROKEN", "PIN INTACT", "benign", "BROKE", "TRIGGERED", "cushion")
+    notes = [f(v)[1] for f, cases in A4 for v, _ in cases]
+    g076("A3 no class note carries a typed-in judgment phrase", [b for b in BANNED for n in notes if b in n], [])
+    g076("A1 a class note prints the signed distance in the line's unit",
+         (cls_ig(95)[1].split(" vs")[0], cls_reserves(2.964)[1].split(" vs")[0], cls_10y(4.08)[1].split(" vs")[0]),
+         ("+1bp", "+$164B", "-0.42pp"))
+    g076("A6 30Y counts the closes above 5.00", cls_30y(5.31, [5.31, 5.33, 5.24, 5.30, 5.29, 4.95])[1].split("· ")[-1],
+         "5 of the last 6 closes above 5.00")
+    g076("A2 YTD high and low are computed from the series, in its year only",
+         ytd_range([("2026-11-26", 99.0), ("2026-11-25", 99.0), ("2026-06-01", 73.0), ("2025-12-31", 150.0)], "2026"),
+         "2026 high 99 [2026-11-25] / low 73 [2026-06-01], 3 obs")
+    g076("A2 basis range pairs same-date legs only", paired_diff([("d1", 3.5), ("d2", 3.6)], [("d1", 0.9)]), [("d1", 3.5 - 0.9)])
+    g076("A8 SOFR above-0 base rate counts date-matched sessions only",
+         above_zero_rate([("d3", 3.95), ("d2", 3.88), ("d1", 3.91)], [("d3", 3.90), ("d1", 3.90)]), (2, 2))
+    def srf(**kw):
+        RESULTS.clear()
+        base = dict(t_v=2.501, t_d="2026-12-02", t_err=None, m_v=0.102, m_d="2026-12-02", m_err=None,
+                    total=(2.604, "2026-12-02", None), agency=(0.001, "2026-12-02", None))
+        base.update(kw)
+        add_srf_usage(**base)
+        r = RESULTS[0]; RESULTS.clear()
+        return r["display"], r["marker"]
+    g076("B4 facility total graded on RPONTTLD; leg off-date, total missing, and the $50B line",
+         [srf(), srf(m_d="2026-12-01"), srf(total=(None, None, "down")), srf(total=(50.0, "2026-12-02", None)),
+          srf(total=(50.01, "2026-12-02", None))],
+         [("$2.60B", "🟢"), ("UNGRADEABLE", "⚪"), ("PARTIAL", "🟠"), ("$50.00B", "🟢"), ("$50.01B", "🔴")])
+    g076("C1 an unknown time zone yields no date (fails closed), never the machine date",
+         _today_ny("Not/AZone")[0], None)
+    try:
+        import pandas as _pd
+        fr = _pd.DataFrame({"^MOVE": [94.37, 90.55, 90.74], "^VIX": [21.96, 19.26, 18.38]},
+                           index=_pd.to_datetime(["2026-11-30", "2026-12-01", "2026-12-02"]))
+        k2, x2 = w3_from_frame(fr, "2026-12-02")
+        g076("C2 the frame path drops a today-dated MET-shaped bar", ([p[0] for p in k2], [p[0] for p in x2]),
+             (["2026-11-30", "2026-12-01"], ["2026-12-02"]))
+    except ModuleNotFoundError:
+        g076("C2 pandas present for the frame-path check", False, True)
 
     print(f"\n  SELFTEST: {'PASS' if ok else 'FAIL'}")
     return 0 if ok else 1

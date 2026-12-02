@@ -43,3 +43,33 @@
 ## Out of scope
 
 Gate letters and thresholds (Will's); the item 1 W3 lines (under their own read); the facility and EFFR 99th addition (item 3, its own change after this batch); `crwv_cds_grade.py` (C22, a gate input); the relative-path crash in `gate069_legs.py` and `t3_decoupling.py` (C13) and the other LOW script items, which ride later closeouts.
+
+## Result (written after the edits, 2026-12-02 14:44 EST)
+
+**Diff:** `scripts/boot.py`, `scripts/dtcc_cds_probe.py`, `scripts/cftc_tff_rates.py`; plus STATUS §1 (reserves basis, A7) and one packet to BROCK (A5). Base for the read: `git diff 536fd7b98c -- AGENTS/LIQUID/scripts/`. Pre-batch copy of `boot.py` used for the A4 cross-check: `536fd7b98c:AGENTS/LIQUID/scripts/boot.py`.
+
+| # | Result | Evidence |
+|---|---|---|
+| A1 | MET | selftest: distances in the line's unit (+1bp, +$164B, −0.42pp). Live 14:43 ET: all 12 class rows print value, observation date (asof column) and signed distance to every line |
+| A2 | MET | `ytd_range` computes high/low from the fetched series (400-obs pull; 241 2026 obs) and names the date FIRST reached on a tie; the basis range pairs same-date legs only. Live: IG 2026 high 99 [11/25] / low 73 [1/22]; basis high 278 [11/20] / low 181 [8/28]. Pull failure prints "range unavailable" |
+| A3 | MET | selftest scan over every class note at every tested value: 0 of 20 banned phrases; live: 0 class rows carry one |
+| A4 | MET | selftest table: 37 values on both sides of every line, markers equal to the pre-repair bands. **Cross-checked against the pre-batch file's own code** (its price lambdas and `_gap_band`/`_basis_band` exec'd from its text): 0 mismatches. IG, 10Y, 30Y, reserves, RRP and SOFR−IORB were inline in the old code: checked by read against the diff |
+| A5 | MET (as written) | BIZD marker unchanged; row says "marker DIRECTION UNREGISTERED (asked of BROCK 12/02)"; packet `AGENTS/BROCK/inbox/2026-12-02_from-LIQUID_bizd-1250-direction.md` |
+| A6 | MET | 30Y prints "N of the last M closes above 5.00" computed from the trend; live "5 of the last 5" |
+| A7 | MET | row asof reads "week ending Wed 2026-11-25", note names WRESBAL = WEEK AVERAGE (not WRBWFRBL); STATUS §1 quotes both, graded on WRESBAL (STATUS line 89 registers it) |
+| A8 | MET | >0 band and 🟠 kept; note adds the computed base rate, live "above 0 on 20 of the last 28 date-matched sessions"; KB-LIQ-051 instruction removed. Retiring the band is not proposed here |
+| B1 | MET | probe loads every row of every file as one list; corrections replace, cancels kill, by Original Dissemination Identifier to a fixpoint (logic copied from `crwv_cds_grade.crwv_rows`, that file untouched). Live Oracle 11/06: a MODI shown as such |
+| B2 | MET | live `dtcc_cds_probe.py ORACLE 2026-11-06` rc 0 (was ZeroDivisionError): the 0.118y contract prints "SHORT-DATED (0.118y), not converted", the other 17 trades print |
+| B3 | MET | 8 new selftest cases pass; **falsification:** with the cancel set emptied in memory, 3 fail (rc 1) |
+| B4 | MET | total from RPONTTLD, T/MBS/agency legs as components, every shown leg must share the total's date; >$50B unchanged. Live "$2.60B … T $2.501B; MBS $0.102B; agency $0.001B [all 12/02]". `test_alert_srf_repair.py` 20/20 OK, unchanged (legacy six-argument path kept). **Falsification:** total ignored → B4 check fails |
+| B5 | MET | `history_years` reads prior + current year (and back to `--since`); selftest proves 2027 URL and [2026, 2027] in January 2027; live "history 2025 OK; 2026 OK". `load_rows()` keeps a no-argument default for boot.py's W1 call |
+| B6 | MET | default carries "SOFR-3M - CHICAGO MERCANTILE EXCHANGE"; default run prints the CME row (LevF net −2,387,281 [11/24]), no collision fault |
+| B7 | MET | selftests PASS: boot.py, dtcc_cds_probe.py, cftc_tff_rates.py (new); test_alert_srf_repair 20/20; live boot rc 0, 0 fetch errors |
+| C1 | MET | `_today_ny` returns (None, reason) on failure, W3 faults "cannot establish today's America/New_York date" → UNGRADEABLE; selftest with an unknown zone. **Falsification:** machine-date fallback restored → C1 fails |
+| C2 | MET | `w3_from_frame` (frame→pairs→filter) is what `build_gate076` calls; selftest feeds a 3-bar frame. **Falsification:** filter disabled → C2 fails |
+
+**Also changed (display only, same rows):** VIX no longer prints with a "$".
+**Not done, declared:** IG/10Y/30Y/reserves/RRP/SOFR−IORB old-marker equality is by read, not by executing the old inline code. The BIZD direction waits on BROCK.
+
+**State: IMPLEMENTED · TESTED (author's tests) · NOT INDEPENDENTLY VERIFIED.** One read, bounded to this batch diff (WQ-817 item 2); LIQUID proceeds through it without returning to Will.
+
