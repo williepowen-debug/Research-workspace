@@ -26,7 +26,7 @@
 | Thin floor only: no KB, VX, convergence matrix, TRADE file or predictions ledger at launch | utility blueprint, DARWIN guard: forced market machinery becomes dead files |
 | No fetcher wired into boot at launch | PAT-048; the collection's own fetch script is known to omit eight tickers (`OPEN_QUESTIONS.md`) |
 | A named wake: Will's own launch, or PROME on a KRE question or an ASK from REGINALD or TERRY. No cadence | PAT-051; Will's standing preference for fewer rules |
-| Move, do not copy; a pointer stub stays at the old path | 12 live files outside the folder cite `AGENTS/REGINALD/research/KRE`, one of them a script (`PROME/reports/2026-11-02_kre-cato-sensitivity/check.py`) |
+| Copy; REGINALD's folder stays as the frozen original (Will ruled COPY 2026-12-02 13:16 ET; the drafted condition was a move with a pointer stub, see § RULING) | 12 live files outside the folder cite `AGENTS/REGINALD/research/KRE`, one of them a script (`PROME/reports/2026-11-02_kre-cato-sensitivity/check.py`); with a copy all 12 keep resolving |
 | Increment 1 moves `research/KRE/` only | `research/market-technicals/` and `domain/sources/2026-10-12_KRE_*` are copied into REGINALD's EGBN hub, which has a verifier; REGINALD decides those |
 | The desk's name is not the bare ticker | "KRE" is a ticker on REGINALD's rows and in 100+ files; a desk of the same name would be matched by every name-keyed check (docket, corrections, routing) on rows that are REGINALD's |
 | A dated proof test | section 5 |
@@ -141,3 +141,20 @@
 | Set-up per `PROME/COMBINATION_WATCH.md` at build | existing fleet capability for small items that matter in combination (Will 11/05, WQ-622 A) |
 | A forward view on material patterns: what it expects, why, the alternative, the horizon, what would change its mind | existing rule (Will 11/19, `USER.md`); no quota |
 | When Will posts a capture with KRE lines, the desk may read the trades for pattern and give a forward view; no expiry reminders; position truth stays off-repo and the mirror stays PROME's | existing rules (`USER.md`, 11/27 and 10/20) |
+
+---
+
+## RULING — recorded 2026-12-02 13:23 ET (`date`)
+
+**Will, DAEDALUS's window, 2026-12-02 13:16 ET (prompt-hook clock), verbatim, the whole message:** "1. A, 2. KREW, 3. COpy it over for now"
+
+It answered three numbered asks in DAEDALUS's message just before it: 1 = A, B or C (WILL_QUEUE 813 as PROME re-cut it: A build with the instrument view, B archive only, C do not build); 2 = a name; 3 = may REGINALD's KRE research folder be moved to the new desk.
+
+| Item | Ruled | Effect on this proposal |
+|---|---|---|
+| WILL_QUEUE 813 | A | build per §1 to §5 with Amendments 1, 1a and 2 |
+| Name | KREW | every `<NAME>` above reads KREW |
+| Folder | COPY, "for now" | **supersedes the "move, do not copy" condition in §2.** REGINALD's `research/KRE/` stays in place as the frozen original; KREW holds the working copy. A later move is a new ask to Will, not implied |
+
+Build record: `builds/KREW_BUILD_2026-12-02.md`.
+
