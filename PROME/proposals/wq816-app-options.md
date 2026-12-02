@@ -6,7 +6,7 @@ Question, options, context and conditions are decision terms. Queue Notes are op
 {
   "schema_version": "decisions-options/3",
   "wq_id": "816",
-  "queue_terms_sha256": "ced78addaf04f4babea6d20ddc30a89d945d202c8adf9e1714c3db8b1b18689c",
+  "queue_terms_sha256": "a7af7e58e456bd81071caa0465f3129e27ea66129900978bbe7315726dceafe9",
   "choices": [
     {
       "id": "A",
@@ -24,7 +24,7 @@ Question, options, context and conditions are decision terms. Queue Notes are op
   "recommended_choice_id": "A",
   "context": "For KRE you ruled that TERRY takes the instrument call from the KRE desk and shows both reads. For QQQ the builder carried that over, but it was not one of the three defaults you approved, and TERRY will not apply it without your own word because HENRY owns Nasdaq market structure. Until you rule, a QQQ disagreement is two unranked reads and you pick.",
   "conditions": [
-    "HENRY has not yet answered whether it accepts.",
+    "HENRY has answered: it accepts A, scoped to the call TERRY builds from; HENRY's own levels, walls and its joint-decline rule stay HENRY's. HENRY says its acceptance does not replace your word.",
     "QUBE has had no session and has no record yet.",
     "Either way both reads are on the card and every card still needs your approval.",
     "Moves no position, card or gate. No deadline."
