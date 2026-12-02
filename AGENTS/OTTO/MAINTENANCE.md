@@ -15,6 +15,14 @@ routine content edits. Archive to `archive/` if it grows past ~300 lines (SAM ca
 ---
 
 
+### 2026-12-01 s052 — tune-up pass on DAEDALUS's 17-item plumbing changelist (PROME split, Will's deep-pass ask; charter items on Will's own "yes" 21:07 ET)
+
+**Trigger:** Will asked for OTTO "in top shape tonight"; DAEDALUS proposed 17 items (`AGENTS/DAEDALUS/upgrades/2026-12-01_OTTO_PLUMBING_CHANGELIST.md`), OTTO's dispositions at `AGENTS/DAEDALUS/inbox/2026-12-01_from-OTTO_plumbing-changelist-dispositions.md`; PROME ran two independent reads (`PROME/reports/2026-12-01_otto-tuneup/`).
+**What changed:** WINTERKORN_MEMORY consumed sections archived and small sections first (126 -> 90 KB; PENDING pass still owed before 12/04; opens with a Verita-blocked banner) · THESIS history out, invalidation and prediction rules inside one read · MAINTENANCE pre-October entries archived · panel_10d.py and shelf_halt_monitor.py refuse bad flags before any fetch; shelf script dry-runs by default, writes only under research/, reports NO VERDICT when every probe fails · HOLMAN_MONTHLY.tsv to workbook/ as LIVE (V2's source) · SHELF_ACTIVITY banner to line 1 · backfill script and OUTBOX to archive · READS.tsv rows declared to PROME · charter v3.2 (history out, inbox rule, root cites, re-spacing).
+**Files touched:** see commits 552cf996b2 through this one (`git log --since 2026-12-01T20:30 -- AGENTS/OTTO/`).
+**Boot-impact:** inbox may be processed on a normal session when directed; closeout step 8 now names root session-end steps 1b–1e; the 12/04 WINTERKORN spawn brief must itself forbid any Verita request.
+**Lessons:** a move that is byte-exact can still leave pointers aimed at text that moved ("above", "see LAST RUN"); grep the moved block's referents before committing a move.
+
 ### 2026-12-01 s052 — charter history moved out verbatim (DAEDALUS changelist item 7, Will "yes" 21:07 ET)
 
 **Trigger:** charter at 48,965 of 50,000 B. **What changed:** the blocks below left `CLAUDE.md` byte-for-byte, each replaced by a one-line pointer here; no rule changed. **Boot-impact:** none. **Lessons:** history kept inside a charter crowds out the next rule.

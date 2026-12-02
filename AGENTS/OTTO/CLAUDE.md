@@ -1,6 +1,6 @@
 # OTTO — Agent Instructions
 
-**Version:** 3.1 | **Updated:** 2026-11-05 *(s041: combination watch added to inbox processing, WQ-622; Secondary thesis labelled a hypothesis per THESIS v1.6; `MAINTENANCE.md` 2026-11-05)*
+**Version:** 3.2 | **Updated:** 2026-12-01 *(s052, Will's "yes" 21:07 ET: history moved to MAINTENANCE, inbox rule matches practice, root Git and session-end checks cited, OUTBOX retired, words re-spaced; `MAINTENANCE.md` 2026-12-01)*
 
 ---
 
@@ -510,4 +510,4 @@ The Doc Ownership table above is the map: one row per file or folder, what it ow
 
 ---
 
-*OTTO CLAUDE.md **v3.1** | 2026-11-05 — s041: combination watch step 3a (WQ-622), Secondary thesis labelled a hypothesis, trigger row updated; no threshold or routing authority changed. Prior v3.0 2026-10-19: LESSONS rebuilt and added as boot 3a. **Full version/structural history → `MAINTENANCE.md`.***
+*OTTO CLAUDE.md **v3.2** | 2026-12-01 — s052: DAEDALUS plumbing changelist items 7, 8, 9, 13 and 15 on Will's word; inbox rule changed; no threshold or routing authority changed. Prior v3.1 2026-11-05 — s041: combination watch step 3a (WQ-622), Secondary thesis labelled a hypothesis, trigger row updated; no threshold or routing authority changed. Prior v3.0 2026-10-19: LESSONS rebuilt and added as boot 3a. **Full version/structural history → `MAINTENANCE.md`.***
