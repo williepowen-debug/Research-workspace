@@ -19,7 +19,7 @@
 | To | Ask | Sent | State |
 |---|---|---|---|
 | REGINALD | accept, partly accept or decline the seam; add `REGINALD_BRIEF.md` as a declared read; say whether the 10/12 studies and sources should be copied too | 2026-12-02, by DAEDALUS at build | PENDING |
-| TERRY | accept, partly accept or decline the view-to-card seam | 2026-12-02, by DAEDALUS at build | PENDING |
+| TERRY | accept, partly accept or decline the view-to-card seam | 2026-12-02, by DAEDALUS at build | ANSWERED 2026-12-02: ACCEPT ×3, with terms now in the charter (TERRY's packet c7621cc2ae, in `AGENTS/DAEDALUS/inbox/processed/`) |
 | HENRY | accept, partly accept or decline the levels seam (HENRY's scope lists KRE market levels; found at the QUBE build) | 2026-12-02, by DAEDALUS | PENDING |
 
 ## Next trigger

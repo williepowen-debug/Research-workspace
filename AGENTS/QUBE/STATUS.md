@@ -18,7 +18,8 @@
 
 | To | Ask | Sent | State |
 |---|---|---|---|
-| TERRY | accept, partly accept or decline the view-to-card seam and the copy of its QQQ findings | 2026-12-02, by DAEDALUS at build | PENDING |
+| TERRY | accept, partly accept or decline the view-to-card seam and the copy of its QQQ findings | 2026-12-02, by DAEDALUS at build | ANSWERED 2026-12-02: ACCEPT on input, answer, the record; PARTLY on disagreement: two reads, unranked, until Will's own word (TERRY's packet c7621cc2ae, in `AGENTS/DAEDALUS/inbox/processed/`) |
+| Will | does QUBE's read take precedence over a research desk's on QQQ, as KREW's does on KRE? | 2026-12-02, by DAEDALUS through PROME | PENDING; interim state is unranked |
 | HENRY | accept, partly accept or decline the levels seam | 2026-12-02, by DAEDALUS at build | PENDING |
 
 ## Next trigger
@@ -30,4 +31,4 @@ Will's first window, or a PROME spawn. Proof test and registration rows: PROME's
 - **WORK:** scaffold only; TERRY's QQQ findings and script copied (2 files, hashes identical to TERRY's at 79dcc7df44). No analysis done.
 - **CHECKS:** run by DAEDALUS at build; results in `AGENTS/DAEDALUS/builds/QUBE_BUILD_2026-12-02.md`.
 - **DELIVERY:** none owed by QUBE yet.
-- **OPEN:** first live session; two seam asks PENDING; no call registered; no view.
+- **OPEN:** first live session; HENRY's seam ask and Will's precedence ruling PENDING; no call registered; no view. TERRY's note for QUBE's first session: Will told TERRY on 2026-12-02 that he doubts the QQQ rally can continue, and TERRY sketched an un-carded, un-ruled put-spread idea (TERRY's packet c7621cc2ae; TERRY's to own, read it there).
