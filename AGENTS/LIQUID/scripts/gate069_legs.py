@@ -23,6 +23,13 @@ L4's session is fixed by the NYSE CALENDAR (prev_session): HY and every stock mu
 exactly that session and the one before it, or the leg fails CLOSED. (Round 2, CATO 9/29: "own previous bar"
 still stretched when HY and all four names omitted the same day.)
 Run `--selftest` (offline) before trusting a change here.
+
+--since REPAIR 2026-12-02 (independent reads 1 [11/27] and 2 [11/30], both STILL UNRESOLVED on 60a6b6b83c):
+sessions now come from the NYSE + bond-market calendar, every row carries a verdict (never None or a dash),
+sessions outside the fetched window or after the newest cell are named, --since is validated, an empty or
+failed window is said in words, and the block reads FIRST-PUBLISHED cells. Acceptance A1 to A8:
+research/2026-12-02_gate069-since-repair/ACCEPTANCE.md. IMPLEMENTED + TESTED; read 3 of 3 owed (PROME).
+The default run (no --since) is byte-identical to 60a6b6b83c on stubbed data.
 """
 import sys, argparse
 from decimal import Decimal
@@ -176,20 +183,100 @@ def grade_l4(hy, eq):
     return out
 
 
-def grade_since(bb, ccc, hy, eq, since):
-    """PURE. KB-LIQ-164 fix (2026-11-27): grade EVERY session after `since`, not only the newest.
-    For each HY observation date d > since, L4 is graded on the series as they stood at d (every series
-    truncated to dates <= d), so d and its own calendar previous session are the pair; for each BB/CCC
-    date d > since, L1 likewise. Returns [(d, g1, g4)] oldest first. A session the truncation cannot
-    grade comes back INSTRUMENT-FAULT for that session; it is never skipped."""
+def last_completed_session(today):
+    """Latest NYSE session strictly before `today` (a session in progress is not complete)."""
+    from datetime import date as _d, timedelta as _td
+    x = _d.fromisoformat(today) - _td(days=1)
+    while not is_session(x.isoformat()):
+        x -= _td(days=1)
+    return x.isoformat()
+
+
+def _fault(state, why):
+    return {"state": state, "faults": [why], "why": why}
+
+
+def grade_since(bb, ccc, hy, eq, since, end=None, faulted=()):
+    """PURE. KB-LIQ-164 fix (2026-11-27), repaired 2026-12-02 after independent reads 1 and 2.
+    Lists EVERY calendar session after `since` (an NYSE session OR a bond-market session) up to
+    E = the latest of every fetched date and `end`, whichever series carry data (A1). Each session is
+    graded on the series as they stood at that date (every series truncated to dates <= d). Every row
+    carries an L1 and an L4 verdict, never None (A2): INSTRUMENT-FAULT for a missing cell or a window the
+    fetch did not reach (A3), UNGRADEABLE for a closure, UNGRADEABLE-PENDING-PUBLICATION for a date after
+    the newest published cell. `faulted` = series names whose pull failed ("HY", "BB", "CCC", "EQ"):
+    their legs fault on every row (A5). Returns [(d, g1, g4)] oldest first."""
+    from datetime import date as _d, timedelta as _td
     cut = lambda s, d: {k: v for k, v in s.items() if k <= d}
-    days = sorted({d for d in hy if d > since} | {d for d in bb if d > since and d in ccc})
+    alld = set(hy) | set(bb) | set(ccc) | {d for c in eq.values() if c for d in c}
+    if end:
+        alld.add(end)
+    if not alld:
+        return []
+    last = max(alld)
+    days, x = [], _d.fromisoformat(since) + _td(days=1)
+    while x.isoformat() <= last:
+        s = x.isoformat()
+        if is_session(s) or hy_session(s):
+            days.append(s)
+        x += _td(days=1)
+    hy_first, hy_last = (min(hy), max(hy)) if hy else (None, None)
+    bc_last = min(max(bb), max(ccc)) if bb and ccc else None
+    ccc_first = min(ccc) if ccc else None
     out = []
     for d in days:
-        g1 = grade_l1(cut(bb, d), cut(ccc, d)) if d in bb and d in ccc else None
-        g4 = grade_l4(cut(hy, d), {t: cut(c, d) for t, c in eq.items()}) if d in hy else None
+        # ---- L1 (an ICE cell date) ----
+        if {"BB", "CCC"} & set(faulted):
+            g1 = _fault("INSTRUMENT-FAULT", f"BB/CCC pull failed ({', '.join(sorted({'BB', 'CCC'} & set(faulted)))})")
+        elif not hy_session(d):
+            g1 = _fault("UNGRADEABLE", f"{d} is a bond-market closure: ICE does not price, no BB/CCC cell")
+        elif bc_last is None or d > bc_last:
+            g1 = _fault("UNGRADEABLE-PENDING-PUBLICATION", f"BB/CCC cell for {d} not yet published")
+        elif d < min(min(bb), min(ccc)):
+            g1 = _fault("INSTRUMENT-FAULT", f"{d} is before the fetched BB/CCC window (starts {max(min(bb), min(ccc))}): "
+                                            f"outside the fetched window")
+        elif d not in bb or d not in ccc:
+            g1 = _fault("INSTRUMENT-FAULT", f"{'BB' if d not in bb else 'CCC'} cell missing for bond session {d}")
+        else:
+            g1 = grade_l1(cut(bb, d), cut(ccc, d))
+            if g1["state"] == "INSTRUMENT-FAULT" and ccc_first and len(cut(ccc, d)) < 6:
+                g1 = {**g1, "why": g1["why"] + f" (fetched CCC window starts {ccc_first}: outside the fetched window)"}
+            if g1["state"] != "INSTRUMENT-FAULT":
+                span = sum(1 for k in cut(ccc, d) if g1["ccc_from"] < k <= d)
+                bsess = sum(1 for k in range((_d.fromisoformat(d) - _d.fromisoformat(g1["ccc_from"])).days)
+                            if hy_session((_d.fromisoformat(g1["ccc_from"]) + _td(days=k + 1)).isoformat()))
+                g1["stretch"] = bsess if bsess > span else None   # A8: disclosed, never re-graded
+        # ---- L4 (an equity session paired with HY) ----
+        if {"HY", "EQ"} & set(faulted):
+            g4 = _fault("INSTRUMENT-FAULT", f"pull failed ({', '.join(sorted({'HY', 'EQ'} & set(faulted)))})")
+        elif not is_session(d):
+            g4 = _fault("UNGRADEABLE", f"{d} is not an NYSE session: no equity session to grade")
+        elif not hy_session(d):
+            g4 = _fault("UNGRADEABLE", f"{d} is a bond-market closure: ICE does not price, so no HY session change exists")
+        elif hy_last is None or d > hy_last:
+            g4 = _fault("UNGRADEABLE-PENDING-PUBLICATION", f"HY cell for {d} not yet published")
+        elif d < hy_first:
+            g4 = _fault("INSTRUMENT-FAULT", f"{d} is before the fetched HY window (starts {hy_first}): outside the fetched window")
+        elif d not in hy:
+            g4 = _fault("INSTRUMENT-FAULT", f"no HY obs for bond session {d}")
+        elif prev_session(d) is None or prev_session(d) < hy_first:
+            g4 = _fault("INSTRUMENT-FAULT", f"previous session {prev_session(d)} is before the fetched HY window "
+                                            f"(starts {hy_first}): outside the fetched window")
+        else:
+            g4 = grade_l4(cut(hy, d), {t: cut(c, d) for t, c in eq.items()})
         out.append((d, g1, g4))
     return out
+
+
+def since_arg(s):
+    """argparse type for --since (A4): canonical YYYY-MM-DD only."""
+    from datetime import date as _d
+    try:
+        ok = _d.fromisoformat(s).isoformat() == s
+    except ValueError:
+        ok = False
+    if not ok:
+        raise argparse.ArgumentTypeError(f"--since must be a date written YYYY-MM-DD, got {s!r}")
+    return s
 
 
 def _main_l4_stubbed(name, prior, close, hy_last):
@@ -222,6 +309,112 @@ def _main_l4_stubbed(name, prior, close, hy_last):
             else: sys.modules[k] = v
     text = out.getvalue()
     return "NOT FIRED" if "L4 🟢 NOT FIRED" in text else "FIRED" if "L4 🔴 FIRED" in text else "OTHER"
+
+
+def since_repair_checks(check, bbL, cccL, hyS, eqS, S):
+    """Offline cases for the 2026-12-02 --since repair (ACCEPTANCE.md, research/2026-12-02_gate069-since-repair).
+    `check` records failures itself; returns True."""
+    import contextlib, io, types
+    rows_ok = lambda gs: all(g1 and g4 and g1.get("state") and g4.get("state") for _, g1, g4 in gs)
+    drop = lambda s, ds: {k: v for k, v in s.items() if k not in ds}
+    # A1/A2 read 1 #1: HY, BB and CCC all missing 11/20; IREN -17.97% that day
+    gs = grade_since(drop(bbL, {"2026-11-20"}), drop(cccL, {"2026-11-20"}), drop(hyS, {"2026-11-20"}), eqS, "2026-11-19")
+    r = {d: (g1["state"], g4["state"]) for d, g1, g4 in gs}
+    check("A1 common gap: 11/20 is listed, L1 and L4 INSTRUMENT-FAULT", r.get("2026-11-20"),
+          ("INSTRUMENT-FAULT", "INSTRUMENT-FAULT"))
+    check("A2 common gap: no row carries None", rows_ok(gs), True)
+    # A2 read 1 #2: only HY missing
+    gs = grade_since(bbL, cccL, drop(hyS, {"2026-11-20"}), eqS, "2026-11-19")
+    g4 = dict((d, g4) for d, _, g4 in gs)["2026-11-20"]
+    check("A2 HY-only gap: L4 is INSTRUMENT-FAULT naming the session, never None",
+          (g4["state"], "2026-11-20" in g4["faults"][0]), ("INSTRUMENT-FAULT", True))
+    # A2 read 1 #4: Veterans Day (NYSE open, bonds shut) gets its own row
+    V = ["2026-11-04", "2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11", "2026-11-12"]
+    hyV = drop_nonsession({d: 330 for d in V}); bbV = dict(hyV); cccV = dict(hyV)
+    eqV = {t: {d: (80.0 if (t == "IREN" and d == "2026-11-11") else 100.0) for d in V} for t in TICK}
+    gs = grade_since(bbV, cccV, hyV, eqV, "2026-11-10")
+    r = {d: (g1["state"], g4["state"], g4["faults"][0][:40]) for d, g1, g4 in gs}
+    check("A2 Veterans Day 11/11 listed: L1 and L4 UNGRADEABLE, bond-market closure",
+          r.get("2026-11-11"), ("UNGRADEABLE", "UNGRADEABLE", "2026-11-11 is a bond-market closure: ICE"))
+    # A3 read 1 #3: since older than the fetched data
+    gs = grade_since(bbL, cccL, hyS, eqS, "2026-11-04")
+    listed = [d for d, _, _ in gs]
+    check("A3 since 11/04 with data from 11/12: 11/05 to 11/11 listed, none absent",
+          [d for d in ("2026-11-05", "2026-11-06", "2026-11-09", "2026-11-10", "2026-11-11") if d not in listed], [])
+    early = [g4 for d, _, g4 in gs if d < "2026-11-12" and d != "2026-11-11"]
+    check("A3 sessions before the fetched window: L4 INSTRUMENT-FAULT, reason says outside the fetched window",
+          {(g["state"], "outside the fetched window" in g["faults"][0]) for g in early}, {("INSTRUMENT-FAULT", True)})
+    g4 = dict((d, g4) for d, _, g4 in gs)["2026-11-18"]
+    check("A3 first fetched HY date 11/18: its previous session is outside the fetched window, faulted",
+          (g4["state"], "outside the fetched window" in g4["faults"][0]), ("INSTRUMENT-FAULT", True))
+    # A2 read 1 #5: equity session after the newest HY row; concurrent publication (HY before BB/CCC)
+    eqP = {t: {**c, "2026-11-25": 50.0} for t, c in eqS.items()}
+    gs = grade_since(bbL, cccL, hyS, eqP, "2026-11-23")
+    r = {d: (g1["state"], g4["state"]) for d, g1, g4 in gs}
+    check("A2 11/25 equity bar, HY through 11/24: listed, both legs PENDING-PUBLICATION",
+          r.get("2026-11-25"), ("UNGRADEABLE-PENDING-PUBLICATION", "UNGRADEABLE-PENDING-PUBLICATION"))
+    gs = grade_since(drop(bbL, {"2026-11-24"}), drop(cccL, {"2026-11-24"}), hyS, eqS, "2026-11-23")
+    r = {d: (g1["state"], g4["state"]) for d, g1, g4 in gs}
+    check("concurrent: HY posted for 11/24, BB/CCC not yet: L1 PENDING, L4 graded",
+          r.get("2026-11-24"), ("UNGRADEABLE-PENDING-PUBLICATION", "NOT FIRED"))
+    # A5: empty window, and end= extends the calendar to the last completed session
+    check("A5 since on the newest date: empty list", grade_since(bbL, cccL, hyS, eqS, "2026-11-24"), [])
+    gs = grade_since(bbL, cccL, hyS, eqS, "2026-11-24", end="2026-11-25")
+    check("A1 end= lists 11/25 with no data as PENDING-PUBLICATION",
+          [(d, g4["state"]) for d, _, g4 in gs], [("2026-11-25", "UNGRADEABLE-PENDING-PUBLICATION")])
+    gs = grade_since(bbL, cccL, hyS, eqS, "2026-11-19", faulted={"HY"})
+    check("A5 failed HY pull: every row's L4 INSTRUMENT-FAULT", {g4["state"] for _, _, g4 in gs}, {"INSTRUMENT-FAULT"})
+    # A7: the hidden 11/20 fire is still found
+    gs = grade_since(bbL, cccL, hyS, eqS, "2026-11-19")
+    check("A7 hidden fire 11/20 still FIRED, no leak", (gs[0][0], gs[0][2]["state"], gs[0][2]["newer"]),
+          ("2026-11-20", "FIRED", []))
+    # A8: CCC gap on a bond session -> later lookback discloses the stretch, grade unchanged
+    gs = grade_since(bbL, drop(cccL, {"2026-11-17"}), hyS, eqS, "2026-11-19")
+    g1 = dict((d, g1) for d, g1, _ in gs)["2026-11-20"]
+    check("A8 CCC gap 11/17: 11/20 L1 graded on CCC's own obs, stretch disclosed (6 bond sessions)",
+          (g1["state"], g1["ccc_from"], g1["stretch"]), ("NOT FIRED", "2026-11-12", 6))
+    g1 = dict((d, g1) for d, g1, _ in grade_since(bbL, cccL, hyS, eqS, "2026-11-19"))["2026-11-20"]
+    check("A8 no gap: no stretch note", g1["stretch"], None)
+    # A4: --since validation
+    for s, want in (("2026-11-19", True), ("2026-11-1", False), ("11/19/2026", False),
+                    ("2026-11-25T00:00", False), ("20261119", False), ("2026-02-30", False)):
+        try:
+            since_arg(s); got = True
+        except argparse.ArgumentTypeError:
+            got = False
+        check(f"A4 --since {s!r} accepted={want}", got, want)
+    # A5/A6 through since_block itself, fetch stubbed
+    def run_block(vint, since, today="2026-11-25"):
+        ft = types.ModuleType("fetch"); ft.fred_fetch_vintage = vint
+        saved = sys.modules.get("fetch"); sys.modules["fetch"] = ft
+        out = io.StringIO()
+        try:
+            with contextlib.redirect_stdout(out):
+                since_block(since, eqS, [], today=today)
+        finally:
+            if saved is None: sys.modules.pop("fetch", None)
+            else: sys.modules["fetch"] = saved
+        return out.getvalue()
+    src = {"BAMLH0A0HYM2": hyS, "BAMLH0A1HYBB": bbL, "BAMLH0A3HYC": cccL}
+    good = lambda sid, limit=5, observation_start=None: {"rows": [{"date": d, "value": f"{v / 100:.2f}"}
+                                                                  for d, v in sorted(src[sid].items(), reverse=True)]}
+    txt = run_block(good, "2026-11-19")
+    check("A6 header names FIRST-PUBLISHED", "FIRST-PUBLISHED FRED cells, output_type=4" in txt, True)
+    check("A6 block finds the 11/20 fire on stubbed first-published cells", "2026-11-20: L1" in txt and
+          "L4 FIRED (HY +24" in txt, True)
+    bad = lambda sid, limit=5, observation_start=None: ({"error": "HTTP 500"} if sid == "BAMLH0A0HYM2" else good(sid))
+    txt = run_block(bad, "2026-11-19")
+    check("A5 failed HY pull: a named fault line and no row graded on L4",
+          ("INSTRUMENT-FAULT — HY BAMLH0A0HYM2 first-published pull: HTTP 500" in txt,
+           "L4 FIRED" in txt or "L4 NOT FIRED" in txt), (True, False))
+    short = lambda sid, limit=5, observation_start=None: ({**good(sid), "short": True, "missing": ["2026-11-20"]}
+                                                          if sid == "BAMLH0A3HYC" else good(sid))
+    txt = run_block(short, "2026-11-19")
+    check("A6 SHORT first-published CCC pull faults L1, never falls back",
+          ("SHORT" in txt, "L1 FIRED" in txt or "L1 NOT FIRED" in txt), (True, False))
+    txt = run_block(good, "2026-11-24", today="2026-11-25")
+    check("A5 empty window printed in words", "NOTHING GRADED" in txt, True)
+    return True
 
 
 def selftest():
@@ -303,6 +496,8 @@ def selftest():
     l1 = {d: g1 for d, g1, _ in grade_since(bbL, cccF, hyS, eqS, "2026-11-19")}
     check("--since: an L1 fire on 11/20 (BB 229, CCC +6 over 5 sessions) is seen behind later dates",
           (l1["2026-11-20"]["state"], l1["2026-11-24"]["state"]), ("FIRED", "NOT FIRED"))
+    # ---- 2026-12-02 repair: independent reads 1 (11/27) and 2 (11/30), acceptance A1 to A8 ----
+    since_repair_checks(check, bbL, cccL, hyS, eqS, S)   # a statement: `ok &= f()` reads ok BEFORE f runs, so f's failures were overwritten
     # CLI input path: float32 vendor closes through vendor_closes(), then the grade.
     # Both cases are real half-cent priors; 2dp rounding here flips each (DAEDALUS 2026-11-04).
     import pandas as pd
@@ -378,10 +573,56 @@ def bp(pct):
     return round(float(pct) * 100)
 
 
+def since_block(since, eq, fetch_faults, today=None):
+    """The --since block (A1 to A6). Reads FIRST-PUBLISHED FRED cells (output_type=4), never the
+    latest-revised `ser()` values the default block uses, from 45 days before `since` (room for the
+    six CCC observations L1 needs and L4's previous session). A failed or short pull faults its legs."""
+    from datetime import date as _d, timedelta as _td
+    from fetch import fred_fetch_vintage
+    ostart = (_d.fromisoformat(since) - _td(days=45)).isoformat()
+    series, faulted, notes = {}, set(), []
+    for name, sid in (("HY", "BAMLH0A0HYM2"), ("BB", "BAMLH0A1HYBB"), ("CCC", "BAMLH0A3HYC")):
+        try:
+            r = fred_fetch_vintage(sid, limit=500, observation_start=ostart)
+        except Exception as e:
+            r = {"error": f"{type(e).__name__}"}
+        if r.get("error") or r.get("short") or not r.get("rows"):
+            faulted.add(name)
+            why = r.get("error") or (f"SHORT: first-published lacks {r.get('missing')}" if r.get("short") else "no rows")
+            notes.append(f"{name} {sid} first-published pull: {why}")
+            series[name] = {}
+        else:
+            series[name] = drop_nonsession({x["date"]: bp(x["value"]) for x in r["rows"]})
+    if fetch_faults:
+        faulted.add("EQ")
+        notes.extend(fetch_faults)
+    end = last_completed_session(today or _d.today().isoformat())
+    rows = grade_since(series["BB"], series["CCC"], series["HY"], eq, since, end=end, faulted=faulted)
+    print(f"\n  EVERY SESSION after {since} through {rows[-1][0] if rows else end} (KB-LIQ-164; NYSE and bond-market "
+          f"calendar; FIRST-PUBLISHED FRED cells, output_type=4, observations from {ostart}; each session graded "
+          f"on the series truncated at that date)")
+    for n in notes:
+        print(f"      🔴 INSTRUMENT-FAULT — {n}")
+    if not rows:
+        print(f"      no session after {since} up to {end} is available to grade: NOTHING GRADED")
+    for d, s1, s4 in rows:
+        if s1["state"] in ("FIRED", "NOT FIRED"):
+            st = (f"; lookback spans {s1['stretch']} bond sessions (a CCC gap; the letter counts CCC's own "
+                  f"observations)") if s1.get("stretch") else ""
+            l1 = f"{s1['state']} (BB {s1['bb']}, CCC 5-sess {s1['ccc_chg']:+d} vs {s1['ccc_from']}{st})"
+        else:
+            l1 = f"{s1['state']}: {s1['why']}"
+        if s4["state"] in ("FIRED", "NOT FIRED"):
+            l4 = f"{s4['state']} (HY {s4['hy_chg']:+d} vs {s4['hprev']}; worst {s4['worst'][0]} {s4['worst'][1]:+.2f}%)"
+        else:
+            l4 = f"{s4['state']}: {'; '.join(s4['faults'])}"
+        print(f"      {d}: L1 {l1} · L4 {l4}")
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--selftest", action="store_true")
-    ap.add_argument("--since", metavar="YYYY-MM-DD", help="also grade EVERY session after this date (the last "
-                    "graded one), not only the newest (KB-LIQ-164)"); a = ap.parse_args()
+    ap.add_argument("--since", metavar="YYYY-MM-DD", type=since_arg, help="also grade EVERY session after this "
+                    "date (the last graded one), not only the newest (KB-LIQ-164); first-published cells"); a = ap.parse_args()
     if a.selftest:
         return selftest()
     sys.path.insert(0, "FORGE/tools/market-data")
@@ -406,7 +647,7 @@ def main():
     eq, fetch_faults = {}, []
     hd = sorted(hy)
     start = hd[-6] if len(hd) >= 6 else None
-    if a.since and start and prev_session(a.since) and prev_session(a.since) < start:
+    if a.since and prev_session(a.since) and (start is None or prev_session(a.since) < start):
         start = prev_session(a.since)
     try:
         import yfinance as yf, warnings; warnings.filterwarnings("ignore")
@@ -443,17 +684,7 @@ def main():
         print(f"      worst name: {w[0]} {w[1]:+.2f}%  -> <=-15%? {'YES' if g4['eq_hit'] else 'NO'}")
         print(f"      => L4 {'🔴 FIRED' if g4['state'] == 'FIRED' else '🟢 NOT FIRED'}   (conjunctive)")
     if a.since:
-        print(f"\n  EVERY SESSION after {a.since} (KB-LIQ-164; each graded on the series as they stood at that date)")
-        for d, s1, s4 in grade_since(bb, ccc, hy, eq, a.since):
-            l1 = "—" if s1 is None else s1["state"] + ("" if s1["state"] == "INSTRUMENT-FAULT" else
-                 f" (BB {s1['bb']}, CCC 5-sess {s1['ccc_chg']:+d} vs {s1['ccc_from']})")
-            if s4 is None:
-                l4 = "— (no HY obs)"
-            elif s4["state"] == "INSTRUMENT-FAULT" or fetch_faults:
-                l4 = "INSTRUMENT-FAULT " + "; ".join(fetch_faults + s4["faults"])
-            else:
-                l4 = f"{s4['state']} (HY {s4['hy_chg']:+d} vs {s4['hprev']}; worst {s4['worst'][0]} {s4['worst'][1]:+.2f}%)"
-            print(f"      {d}: L1 {l1} · L4 {l4}")
+        since_block(a.since, eq, fetch_faults)
     print(f"\n  ↪ L2 CoreWeave 5Y CDS  — graded by scripts/crwv_cds_grade.py (DTCC PPD converted quotes; FIRED 9/26)")
     print(f"  ⛔ L3 AI-infra new-issue concessions — NO_INSTRUMENT (dealer/terminal primary)")
     print(f"  ⚠️  L5 ORCL fallen-angel ladder — SECONDARY-SOURCED (≥2 independent outlets); primary re-verification NO_INSTRUMENT (L345, 9/29)")
