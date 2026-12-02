@@ -61,7 +61,7 @@
 - **FRED 12/01:** HY 351 (−9), BB 206, B 386, CCC 1,353; IG 95. Treasury par 12/01 3Y–10Y +11 to +13bp.
 - **View re-cut (Will's question):** range / credit-led / break without credit leading (mostly rates) / repair = **55 / 5 / 10 / 30** to the 12/9 close, unscored; grading order in STATUS § MIDDAY (break wins; repair is an END test).
 - **Corrections:** HYG/LQD ex-distribution (KB ML-HEN-282); SKEW price not flow (ML-HEN-281). TERRY packet on the rates-led bucket (3ea05f06de).
-- **12/02 close read pre-registered (e12e94f7e0, 12:07 ET; labels a9460b82ad):** A/B/C/D on RSP vs 218.59 and 10Y par vs 5.06; odds moves DISCRETIONARY. Session wake 16:37 ET (CronCreate, session-only: dies if the window closes).
+- **12/02 close read pre-registered (e12e94f7e0, 12:07 ET; labels a9460b82ad):** A/B/C/D on RSP vs 218.59 and 10Y par vs 5.06; odds moves DISCRETIONARY. Session wake 16:37 ET (CronCreate, session-only: dies if the window closes); closeout ran 12:4x ET BEFORE the market close, so PROME holds a backup wake (packet 2026-12-02_from-HENRY_close-grade-wake-request).
 - STATUS at 96% of the read cap after four verbatim rotations (STATUS_COLD § ROT-12/02 to -12/02d).
 
 ### NEXT SESSION
@@ -69,4 +69,4 @@
 1. If the 12/02 close was not graded in-session: grade the A/B/C/D cell exactly as committed (STATUS § MIDDAY), observation only, then lead with what held or failed and whether positioning changes.
 2. FRED HY 12/02 and SP500 12/02; HEN-65 and payrolls 12/4; FOMC 12/9 grades the 55/5/10/30 buckets (HEN-63 same day); CPI 12/10.
 3. **Fund-gauge repair PENDING:** `credit_monitor.py` HY fund proxy is price-only; fix must reproduce HYG 11/30 → 12/01 +0.02% (with $0.395001) and LQD −0.66% (with $0.439215) before closing.
-4. LESSONS rotation (78%) then promote the ex-date lesson; DAEDALUS K38–K52; broadening letter; ECON_CALENDAR rebuild before 12/21.
+4. LESSONS rotated 12/02 (69%, ex-date rule added). STATUS is at 98% of the read cap: rotate § TUE 12/01 CLOSE after the 12/02 grade. DAEDALUS K38–K52; broadening letter; ECON_CALENDAR rebuild before 12/21.
