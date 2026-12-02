@@ -1120,3 +1120,12 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-02T10:03:54-05:00	SIG-W-20261202-012	noted	INBOX_WALTER	Huang House interview: lawmaker says Huang agrees some chips were diverted (characterisation, transcript pending). NVDA -3.99%, SMH -2.09% at 10:02 ET; index weight read in KB ML-HEN-280. VULCAN owns.
 2026-12-02T10:03:54-05:00	SIG-W-20261202-014	info-only	INBOX_WALTER	Small items: SOFR first 2026 prints over 4%, repo 3-day 98.83B (LIQUID); VIX six-day -46.3% (VIOLET); Buffett tributes (follow-on to 006). No HENRY band.
 2026-12-02T10:03:54-05:00	SIG-W-20261202-015	info-only	INBOX_WALTER	BLS FL metro unemployment Oct (P, NSA): flat to down 0.1-0.3pp. LABOR and CORAL own; no HENRY band.
+2026-12-02T15:22:08-05:00	SIG-W-20261202-017	info-only	INBOX_WALTER	EIA week 11/27: Cushing 25.023M, 5.0M above the 20M line (overlay #3), no fire. BRENT graded.
+2026-12-02T15:22:08-05:00	SIG-W-20261202-018	info-only	INBOX_WALTER	Adobe Cyber Monday $15.6B +9.5% nominal, one vendor panel. CARL owns.
+2026-12-02T15:22:08-05:00	SIG-W-20261202-019	info-only	INBOX_WALTER	Meeks account of Huang ballroom donation and H200 timing; lawmaker account, no transcript. VULCAN owns; context for ML-HEN-280.
+2026-12-02T15:22:08-05:00	SIG-W-20261202-021	info-only	INBOX_WALTER	Buffett death confirmed by Berkshire; BRK-B flat. No HENRY band.
+2026-12-02T15:22:08-05:00	SIG-W-20261202-024	noted	INBOX_WALTER	Amazon $13B 0.75% convert due 2030, capped call to $524.96. Hedging flow in AMZN not measured; LIQUID owns financing leg.
+2026-12-02T15:22:08-05:00	SIG-W-20261202-025	info-only	INBOX_WALTER	Small items: Houston office, Big Lots box, SPX bounce stat n=3 (not checked, not used), ON RRP $0.876B. No HENRY band.
+2026-12-02T15:22:08-05:00	SIG-W-20261202-026	info-only	INBOX_WALTER	SRF 12/2 day $2.604B vs $34.01B 12/1; month-end draw faded. LIQUID grades its calendar line.
+2026-12-02T15:22:08-05:00	SIG-W-20261202-030	info-only	INBOX_WALTER	Warren/Wyden letter to Huang on Singapore-billed sales; reply by 12/14. VULCAN owns.
+2026-12-02T15:22:08-05:00	SIG-W-20261202-031	acted	INBOX_WALTER	Logged item 1 (Reuters poll 93/93 Dec 9 hike) as KB ML-HEN-283, HEN-63 not re-marked; item 6 (MBA apps, X only) as ML-HEN-284. Rest owned elsewhere.
