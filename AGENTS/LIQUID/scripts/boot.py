@@ -501,6 +501,40 @@ def build_credit():
 # Dashboard 2 — DOMESTIC PLUMBING
 # ---------------------------------------------------------------------------
 
+def facility_ops_text(ops, n=2):
+    """PURE. NY Fed repo-operation dicts -> the last n Repo operations with results, newest first, as text with
+    the Treasury / agency / MBS accepted split ($B, 3dp). Reverse repo excluded; a zero-take op is shown.
+    WQ-817 item 3 (2026-12-02): research/2026-12-02_boot-facility-effr99-addition/ACCEPTANCE.md."""
+    rp = [o for o in ops if o.get("operationType") == "Repo" and o.get("auctionStatus") == "Results"]
+    rp.sort(key=lambda o: (o.get("operationDate", ""), o.get("releaseTime", "")), reverse=True)
+    out = []
+    for o in rp[:n]:
+        leg = {x.get("securityType"): x.get("amtAccepted", 0) / 1e9 for x in (o.get("details") or [])}
+        out.append(f"{o['operationDate']} {o.get('releaseTime', '?')} ET ${o.get('totalAmtAccepted', 0) / 1e9:.3f}B "
+                   f"(T {leg.get('Treasury', 0):.3f} / agency {leg.get('Agency', 0):.3f} / MBS {leg.get('Mortgage-Backed', 0):.3f})")
+    return out
+
+
+def add_facility_ops():
+    global ERRORS
+    try:
+        import json as _j, urllib.request as _u
+        end = date.today(); start = end - timedelta(days=7)
+        url = (f"https://markets.newyorkfed.org/api/rp/results/search.json?startDate={start.isoformat()}"
+               f"&endDate={end.isoformat()}")
+        with _u.urlopen(_u.Request(url, headers={"User-Agent": "research-bot/1.0"}), timeout=20) as r:
+            ops = _j.load(r)["repo"]["operations"]
+        txt = facility_ops_text(ops)
+        if not txt:
+            raise ValueError("no Repo operations with results in the last 7 days")
+        add("DOMESTIC", "SRF last 2 ops", txt[0].split(" ET ")[1].split(" ")[0], "⚪",
+            "reference, grades nothing (the $50B line is on the daily total above) · " + " · ".join(txt) + " · NY Fed",
+            txt[0][:10], ref=True)
+    except Exception as e:
+        ERRORS += 1
+        add("DOMESTIC", "SRF last 2 ops", "UNAVAILABLE", "⚪", f"NY Fed operations fetch failed ({type(e).__name__}: {str(e)[:50]})")
+
+
 def build_domestic():
     sofr = iorb = None
 
@@ -668,6 +702,19 @@ def build_domestic():
     else:
         add("DOMESTIC", "2Y (DGS2)", f"{v:.2f}%", "🟢", "(front-end ref / bear-flattener tell)", d, trend_str(tr, 1, 2))
 
+    # EFFR 99th percentile — reference row, no line drawn (WQ-817 item 3); date-matched to IORB like SOFR99.
+    e99, de99, _, ee99 = fred_series("EFFR99")
+    if ee99:
+        add("DOMESTIC", "EFFR99-IORB", "UNAVAILABLE", "⚪", f"EFFR99 fetch failed ({ee99})")
+    else:
+        ie, ie_d, ie_exact = _iorb_aligned(de99)
+        if ie is None or not ie_exact:
+            add("DOMESTIC", "EFFR99-IORB", "STALE-BASIS", "⚪",
+                f"EFFR99 {e99:.2f}% [{de99}] has no IORB print on the same date (nearest [{ie_d}]); spread NOT shown", de99)
+        else:
+            add("DOMESTIC", "EFFR99-IORB", f"{round((e99 - ie) * 100):+.0f}bps", "⚪",
+                f"reference, no line registered · EFFR99 {e99:.2f}% − IORB {ie:.2f}%, both {de99}", de99, ref=True)
+
     # 10Y — >4.50 sustained
     v, d, tr, err = fred_series("DGS10")
     if err:
@@ -709,6 +756,7 @@ def build_domestic():
     a_v, a_d, _, a_err = fred_series("RPONAGYD")
     x_v, x_d, _, x_err = fred_series("RPONTTLD")
     add_srf_usage(t_v, t_d, t_err, m_v, m_d, m_err, total=(x_v, x_d, x_err), agency=(a_v, a_d, a_err))
+    add_facility_ops()
 
 
 # ---------------------------------------------------------------------------
@@ -1433,6 +1481,18 @@ def selftest():
              ({r["marker"] for r in RESULTS}, ERRORS - _e0), ({"⚪"}, len(PRICE_SPECS)))
     finally:
         price_fetch = _pf; RESULTS.clear(); ERRORS = _e0
+    _ops = [{"operationDate": "2026-12-02", "releaseTime": "08:15", "operationType": "Repo", "auctionStatus": "Results",
+             "totalAmtAccepted": 2600000000, "details": [{"securityType": "Treasury", "amtAccepted": 2500000000},
+             {"securityType": "Agency", "amtAccepted": 0}, {"securityType": "Mortgage-Backed", "amtAccepted": 100000000}]},
+            {"operationDate": "2026-12-02", "releaseTime": "12:45", "operationType": "Reverse Repo", "auctionStatus": "Results",
+             "totalAmtAccepted": 876000000, "details": []},
+            {"operationDate": "2026-12-02", "releaseTime": "13:30", "operationType": "Repo", "auctionStatus": "Results",
+             "totalAmtAccepted": 0, "details": [{"securityType": "Treasury", "amtAccepted": 0}]},
+            {"operationDate": "2026-12-01", "releaseTime": "13:30", "operationType": "Repo", "auctionStatus": "Results",
+             "totalAmtAccepted": 1000000, "details": []}]
+    g076("F5 facility: last two Repo ops newest first, zero-take shown, reverse repo excluded", facility_ops_text(_ops),
+         ["2026-12-02 13:30 ET $0.000B (T 0.000 / agency 0.000 / MBS 0.000)",
+          "2026-12-02 08:15 ET $2.600B (T 2.500 / agency 0.000 / MBS 0.100)"])
     g076("C1 an unknown time zone yields no date (fails closed), never the machine date",
          _today_ny("Not/AZone")[0], None)
     try:
