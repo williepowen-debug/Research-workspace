@@ -1,0 +1,9 @@
+# BRENT STATUS — dated blocks rotated 2026-12-02 15:1x EST
+
+PAYLOAD RULE: everything after `--- PAYLOAD ---` to end of file, excluding the single trailing newline; two NOW-area blocks (12/01 evening, the 12/02 10:0x rotation pointer) joined by one blank line, verbatim, zero edits.
+BYTES (UTF-8, len(s.encode())): 1582 · crc32 5f32cd19
+
+--- PAYLOAD ---
+**December 1 evening (18:03 EST, same Will-opened session), SCOPED-PARTIAL:** v5.13 / WAIT unchanged; nothing armed. **Rulings encoded:** WQ-795 A (R-CURVE-VETO base per event; 11/28 episode +4.61) and WQ-796 A (daily close vs daily-close base) → [TRADE](TRADE.md) rule 6, REGISTRY header ⑤. **Tape:** Brent February settled 94.79 (+4.81%) and WTI 86.41 [wire, secondary]; window proxy 94.78. **Cause:** three reported drivers, none established (IRGC mine claim; AP Israel near-strike report, denied; Trump 12/01: US 'not looking for an agreement' with Iran (Reuters via Arab News)). **Buffers thinnest of the year:** SPR 273.465M lowest since Aug 1982 [CONF EIA], drawing about 3M bbl a week; OPEC+ lever parked to 6 June 2027; spare 0.01–0.45 mb/d. TERRY asked for an upside-tail tradeability read: TERRY answered 18:29 ET: NO CARD (commit 4c0762a77a): WQ-192 in force, BG-02 unmet, flat near spread = risk premium; a fresh NOT-FIRED card only if BG-02 is met AND Will lifts WQ-192 in his own words. Key-file audit by three independent readers done; fixes and the four-item queue → [SCRATCH](SCRATCH.md) item 8; reports in `research/2026-12-01_key-file-audit/`. Unscored forward view revised to 45/35/20 → [THESIS](thesis/THESIS.md).
+
+**Older 12/01 and 11/30 blocks:** rotated verbatim → [archive](archive/STATUS_dated_2026-12-02_rotation.md) (2603 B, crc32 936f3032; it holds the 12/01 afternoon and 12/01 12:16 checkpoint blocks and the pointer to the two earlier rotations). Their tape and claims are superseded by the 12/01 evening block and the 12/02 block above.

@@ -1,0 +1,70 @@
+# December 2 afternoon — SPR delivery arithmetic and the Hormuz LNG-carrier strike
+
+Session brent-2026-12-02-e3db6429 (Claude Code, Opus 5.5, desktop), Will-opened, 14:43–15:2x EST (times from `date`). Will asked me to process "new SPR news" and "an alert in the Middle East". **Neither came through WALTER:** my inbox is empty locally and on origin, and WALTER's last card for BRENT is 20261202-017. WALTER closed out at 13:32 ET (STATUS 18:34Z) and no window was running, so nothing after that was carded. Both items below are my own direct reads.
+
+## 1. SPR: the end-December date in this morning's note is not supported by the volumes
+
+**Facts**
+
+| Item | Value | Source |
+|---|---|---|
+| SPR peak before the release | 415.442M (weekly 3/06–3/20) | EIA `WCSSTUS1` weekly history, read 15:0x EST 12/02 (saved `eia_WCSSTUS1_hist.html`) [CONF] |
+| SPR end-October (10/30) | 282.184M | same [CONF] |
+| SPR week 11/27 | 270.458M | same; matches the morning's release-day capture [CONF] |
+| Drawn, peak to 11/27 | **144.984M** | arithmetic on the rows above |
+| Drawn, peak to 10/30 | 133.258M | arithmetic; matches DOE's "more than 133 million barrels across four completed exchanges" (9/29 RFP) |
+| Drawn in November (10/30 to 11/27, four weeks) | **11.726M** = 2.93M a week = 0.42 mb/d | arithmetic; weekly 2.649, 3.174, 2.896, 3.007 |
+| Final award | "more than 40 million barrels … complete our commitment to release 172 million barrels" | DOE press release 10/29/2026, read at energy.gov 15:0x EST (saved `doe_2026-10-29_award.html`) [CONF] |
+| Delivery schedule | "Deliveries under awarded exchanges are scheduled for November and December 2026" | DOE RFP 9/29/2026 (the morning's source) [CONF; the sentence sits in the 40M RFP and most naturally covers its awards] |
+| Return | "the return of more than 216 million barrels to the Reserve beginning early next year — including 44 million additional premium barrels" | DOE 10/29 [CONF; pace and end date NOT stated] |
+| Newer DOE SPR item | none: no SPR release on the DOE petroleum-reserves listing after 10/29 (an 11/4 Northeast heating-oil award is the newest item) | energy.gov listing, read 15:0x EST |
+
+**Assessment**
+- Remaining to deliver: 172 − 144.984 = **about 27.0M** [EST]. This assumes every drawn barrel counts toward the 172M and nothing has been returned yet (DOE says returns begin "early next year"). Two small emergency exchanges also drew (Phillips 66 Lake Charles, up to 0.4M, 10/23; a hurricane exchange), so the true remainder may be slightly larger.
+- To finish by the week ending 1/1/2027 (five EIA weeks: 12/04, 12/11, 12/18, 12/25, 1/1), the draw must run at **about 5.4M a week (0.77 mb/d), roughly 1.8× November's pace**. At November's pace, it ends around the week of 1/29/2027.
+- Floor if all 172M leave: 415.442 − 172 = **about 243.4M** [EST], about 27M below today's series low.
+- **Correction to this morning:** "the ~0.4 mb/d draw ends about end-December" (morning SCRATCH and NEXUS_BRIEF; the STATUS morning block says "ends about end-December") holds only if the pace nearly doubles. The schedule was verified; the volume was not read ("award volumes not read", as the morning note said). Superseded by: the draw ends end-December only on a December acceleration; at the observed pace it runs into late January.
+
+**Forward view (unscored, not registered):**
+
+| Path | Probability | Why |
+|---|---|---|
+| Slip: the draw runs into January at about 3M a week | **55%** | Four steady November weeks at 2.65–3.17M; lifting is the awardees' choice and depends on pipeline and terminal capacity |
+| Acceleration: about 5M+ a week in December, done by about 1/1 | **35%** | DOE's stated schedule; physical drawdown capacity at Big Hill and Bryan Mound is far above 0.8 mb/d |
+| Under-lift: some awarded barrels never lifted | **10%** | Exchange contracts can be partly performed; no evidence either way |
+
+- **Horizon and what changes my mind:** the 12/09 WPSR (week 12/04) SPR change. A draw of 4.5M or more points to acceleration; 3.5M or less keeps the slip path. Two December prints settle it.
+- **So what:** either way the US emergency buffer heads to about 243M, and from early 2027 the SPR switches from seller to **buyer** of more than 216M barrels. Over 12 months that is about 0.59 mb/d of extra crude demand; over 6 months about 1.2 mb/d. The pace is unstated and is the gating unknown. This is a Phase-2 cushion: a 2027 surplus from an OPEC+ unwind or demand destruction would be partly absorbed by exchange returns. THESIS already separates release, delivery and return schedules (THESIS § inventory releases); no thesis text changes. No gate, line, card or prediction moves.
+
+## 2. Middle East alert: LNG carrier struck outbound in Hormuz, 12/02
+
+**Facts**
+- UKMTO received a report of "an incident involving an LNG carrier struck by an unknown projectile whilst transiting outbound the Strait of Hormuz"; "crew are reported safe" [UKMTO via LNG Prime 12/02 and AFP via Arab News 12/02 19:09, secondary; UKMTO notice not read at source]. UKMTO named no hull; position and time not found.
+- India's ports minister Sarbananda Sonowal: "a Liberia-flagged tanker, the MT GLASGOW, was struck in Hormuz"; Indian crew safe [AFP via Arab News]. LNG Prime's page is tagged GasLog, and a Riviera headline says "India says GasLog LNG carrier has been hit" (page timed out twice, not read). **Hull identity: probable, not confirmed** (the AFP text does not itself link MT GLASGOW to the LNG carrier).
+- Damage: one relay says the projectile hit the engine room (search summary, not read at source); an AFP photo caption shows smoke from a vessel seen from Musandam. Laden state, origin terminal and destination: **NOT FOUND**. Attribution: none.
+- LNG Prime calls it "another" LNG carrier incident; the earlier one it means is not stated (its sidebar lists GasLog Shanghai 8/1 and an LNG carrier off Yemen 10/19).
+- Separately, IRGC now says two tankers exploded after mine strikes (Türkiye Today, oilprice): the same claim root as this morning's four-tanker claim, CLAIM ONLY.
+
+**Tape [EST vendor one-minute bars, not settles; pulled 15:09 EST]:**
+
+| Contract | 13:40 | 13:46–13:50 | 14:35–14:58 | Day range (time ET) |
+|---|---|---|---|---|
+| US natural gas January NGF27 | 3.508 | **3.643 high at 13:46**, 3.595 at 13:50 | 3.526 | 3.460 (07:53) to 3.643 (13:46) |
+| Brent February BZG27 | 95.21 | 95.27 | 95.37 | 94.63 (12:18) to 96.55 (07:12) |
+| WTI February CLG27 | — | — | 85.83 | 85.17 (11:30) to 86.89 (10:14) |
+
+- US gas spiked about 3.8% in six minutes at 13:40–13:46 ET; Brent moved about +0.06. The market priced the strike as a gas event, not crude. The timing fits the news (AFP's post is stamped 19:09, likely GMT = 14:09 ET; the UKMTO alert itself came earlier). **Inference, not established.**
+- Brent−WTI February 95.37 − 85.83 = **9.54** (14:58 / 14:59), under the $10 tell.
+- **Settle window 14:28–14:30:** BZG27 95.34 / 95.38 / 95.40; BZH27 92.65 / 92.71 / 92.72; **BZJ27 printed no bar in the window (last 14:27, 90.29)** ⇒ F-a stays **NOT MEASURABLE** on the BZG27−BZJ27 pin. Context only, mixed minutes, not a grade: about +5.0.
+
+**Assessment**
+- **BG-02 not met:** not crude, not sunk, cargo loss not reported. KILL-LEG2-JWC unaffected.
+- Owners: FALCON and HAWK grade the incident; SAM owns LNG→Japan. **WALTER has not carded it** (closed out 13:32 ET). I do not route around WALTER; the gap is reported to Will.
+- Logged to `combo:gulf-access-cost` (docket/CATALYSTS.tsv). This is the first LNG carrier in this row's census since 11/1, so the attack set now reaches gas cargoes, not only crude tankers.
+
+## Sources read this session
+- energy.gov petroleum-reserves listing; DOE 10/29 award; DOE 10/23 Phillips 66 exchange; DOE 9/29 RFP (curl, honest client string, HTTP 200)
+- EIA `LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W` (HTTP 200)
+- LNG Prime and Arab News/AFP pages (fetched by subagent); Riviera timed out twice
+- Web search summaries: CNN/KTVZ, Anadolu, Longbridge (SPR series low); Türkiye Today, oilprice, CBS (claims); defconlevel, WANA, SANA, Voice of Emirates (LNG strike relays)
+- yfinance one-minute bars BZG27, BZH27, BZJ27, CLG27, HOF27, NGF27, CLF27, `BZ=F` (15:09 EST)
