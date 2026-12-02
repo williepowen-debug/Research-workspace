@@ -1,11 +1,11 @@
 # DRAFT study design: do more charged-off subprime auto loans end with no car recovered, especially in border states? (OTTO "Invisible Exit")
 
-**Status: DRAFT for Will and OTTO. Nothing runs until Will's word.** Written 2026-12-02 00:35 ET (`date`) by DEWEY after the feasibility check (`READOUT.md`, plan `PLAN.md`). Numbers below are fixed before any study data is pulled; changes after Will's word are dated addenda, never edits.
+**Status: DRAFT v2 for Will. Nothing runs until Will's word.** v1 written 2026-12-02 00:35 ET (`date`) by DEWEY; v2 applies OTTO's read (see § Revision log) after the feasibility check (`READOUT.md`, plan `PLAN.md`). Numbers below are fixed before any study data is pulled; changes after Will's word are dated addenda, never edits.
 
 ## The question
 Among subprime auto loans that are charged off, is the share where the car is **never repossessed** rising for recent charge-offs, and rising **more in the four border states** than elsewhere, after holding issuer, deal, credit score and loan age fixed?
 
-**What a YES would and would not mean.** A rise fits OTTO's hypothesis that borrowers are leaving with the car. It does not prove why cars went unrecovered (see Rivals). A NO is a real negative for the hypothesis on public shelves. Tricolor and private lenders are outside the data either way.
+**What a YES would and would not mean.** A rise fits OTTO's hypothesis that borrowers are leaving with the car. The groups are **border states**, never "immigrant borrowers": the borrower's state does not identify that cohort (OTTO's read, point b), and whether the state is at origination or current is not yet established. It does not prove why cars went unrecovered (see Rivals). A NO is a real negative for the hypothesis on public shelves. Tricolor and private lenders are outside the data either way.
 
 ## Data
 - SEC Form ABS-EE, Exhibit 102, monthly, per trust. Free; SEC contact string per `scripts/sec_contact.py`; paced requests.
@@ -20,7 +20,7 @@ Take loans charged off in April 2026 in each issuer's April file and look them u
 - **Primary measure:** share of a month's charge-offs still flagged **not repossessed 6 months after the charge-off month**, read from the file for that later month. Counted by loans; dollars reported alongside.
 - **Groups:** border states **TX, CA, AZ, NM** vs **all other states**. Florida is reported on its own as a secondary line, not part of the test.
 - **Periods:** charge-off months **2023-07 to 2024-12 ("before")** vs **2025-07 to 2026-04 ("after")**; January to June 2025 is left out as a transition. 2026-04 is the last month with 6 months of follow-up in the October 2026 files.
-- **Contrast:** (border after − border before) − (other after − other before), in percentage points, computed within each issuer and then averaged with weights equal to each issuer's charge-off count. Credit score bands (<550, 550–599, 600–649, ≥650) and months on book at charge-off (bands of 12) are held fixed by reweighting the "after" loans to the "before" mix within each issuer.
+- **Contrast:** (border after − border before) − (other after − other before), in percentage points, computed within each issuer and then averaged with weights equal to each issuer's charge-off count. Credit score bands (<550, 550–599, 600–649, ≥650) and months on book at charge-off (bands of 12) and the charge-off quarter of the year (January–March, April–June, July–September, October–December) are held fixed by reweighting the "after" loans to the "before" mix within each issuer.
 - **Uncertainty:** 95% interval by resampling loans 2,000 times, within issuer and deal.
 
 ## Verdict rule (fixed)
@@ -28,12 +28,22 @@ Take loans charged off in April 2026 in each issuer's April file and look them u
 - **INCONSISTENT:** contrast ≤ **+1.0 pp**, or the interval's upper end below +3.0 pp.
 - **NO VERDICT:** anything else, or fewer than 300 charge-offs in any group-period cell.
 - The national trend (all states, after − before) is reported as a description, not graded; a nationwide rise has too many rival explanations to test this way.
+- **No conversion to or from the SDT.** The +3.0 pp here is a difference of differences in a loan share; the SDT's +2.00 pp is a nationwide change in pool severity. Neither scale maps onto the other, and neither verdict is quoted as grading the other.
+
+## Reported lines, not graded (fixed now, before any run)
+- **Calendar-matched check (OTTO point d):** the same contrast with "before" restricted to 2023-07 to 2023-12 plus 2024-01 to 2024-04, so both periods hold July–December once and January–April once.
+- **Speed to charge-off (OTTO point a):** months from a charged-off loan's first month 30+ days late to its charge-off month, median by group and period. This bears on the other half of the hypothesis (loans that skip the 30→60→90 path); it is described, not graded.
+- **Bridgecrest at 12 months (OTTO point e):** its not-repossessed share 12 months after charge-off, for "before" cohorts only (the only ones with 12 months of follow-up), beside its 6-month share. A large gap means 6 months sits on the steep part of its repossession curve, and Bridgecrest's result is then flagged as lag-sensitive.
+- **2022–2023 trusts only:** the contrast without the 2024 trusts (deal-mix check, below).
 
 ## Rivals the design cannot rule out, stated now
 Bankruptcy filings (car kept under court protection); insurance total losses; a change in an issuer's charge-off or repossession policy (checked against each issuer's own repossession counts where its 10-D prints them, e.g. Santander's repossession inventory); repossession-agent capacity; and state law differences. Deal mix also shifts: the 2024 trusts enter only in the "after" period, which the reweighting by score and loan age only partly offsets; a check repeats the contrast on the 2022–2023 trusts alone. The border-vs-other contrast removes changes that hit all states equally. It does not remove a policy change that happens to hit border states harder.
 
 ## Who does what
-DEWEY runs it and writes the report; OTTO owns what it means for its thesis and its Severity-Divergence Test (SDT), and decides whether this replaces or sits beside the SDT. Nothing moves any OTTO score automatically. TERRY gets the finding for a tradeability read (Will 11/10).
+DEWEY runs it and writes the report. OTTO owns what it means for its thesis. **OTTO's decision (12/02 00:37 ET): this runs BESIDE its Severity-Divergence Test (SDT), not in place of it; OTTO-35 is unchanged.** On the four Exeter trusts the two read the same loans and are not independent witnesses. **OTTO's proposed mapping, for Will to rule on before any run** (no THESIS edit until he does): INCONSISTENT → its "general phenomenon" leg stays LOW and the borrower-exit explanation loses its load-bearing role on public-shelf evidence (the charged Tricolor conduct is untouched); CONSISTENT → that leg LOW → MEDIUM at most, not establishing the immigrant channel; NO VERDICT → nothing moves. Nothing moves any OTTO score automatically. TERRY gets the finding for a tradeability read (Will 11/10).
 
 ## Cost
 $0. About 2 to 3 hours of run time on this laptop. One DEWEY session.
+
+## Revision log
+- **v2, 2026-12-02 00:38 ET (`date`):** OTTO's read (`AGENTS/DEWEY/inbox/2026-12-02_from-OTTO_loan-level-design-read.md`, commit `4e77342849`): all five points adopted. (a) speed-to-charge-off line added, ungraded; (b) "border states" label rule; (c) no-conversion sentence; (d) charge-off quarter added to the reweighting, plus a calendar-matched check; (e) Bridgecrest 12-month line. Beside-not-replace and OTTO's verdict mapping recorded under § Who does what. No threshold, group, period or panel changed. No study data had been pulled.
