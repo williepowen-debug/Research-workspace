@@ -66,7 +66,7 @@ The fixes were not re-read by a second reader.
 |---|---|---|---|
 | 1 | `PROME/ROSTER.md` TIER-2 row and cadence row | PROME | DONE b21ca3f923 (verified at ROSTER lines 126 and 272); Will's words are WILL_QUEUE row 815 |
 | 4, 6 | `AGENTS/_INDEX.md` and `AGENTS/_FUNDING_MACRO.md` | PROME | DONE b21ca3f923 (one QUBE line in each, verified) |
-| 5 | `AGENTS/_NETWORK.md` node and 1 edge (QUBE to TERRY) | PROME | PENDING: DOCKET line 1388, after PROME's plan read |
+| 5 | `AGENTS/_NETWORK.md` node and 1 edge (QUBE to TERRY) | PROME | DONE a03f2b80e2 (PROME's two reads clean; no Mermaid render was run by anyone) |
 | 7 | WALTER routing | none proposed | NOT-APPLICABLE at launch |
 | 8, 9 | `FLEET_MAP.tsv` row (Market, L0, M), history row, `FLEET_DIRECTORY.md` regen | DAEDALUS | DONE 2026-12-02 13:57 ET, after row 1 (PAT-047); directory line 59 |
 | 10, 11, 13 | TERRY and HENRY surfaces and handoffs | their owners | ANSWERED by both 2026-12-02 (c7621cc2ae, 3e5820b800); terms in the charter; precedence is WILL_QUEUE 816, OPEN |
