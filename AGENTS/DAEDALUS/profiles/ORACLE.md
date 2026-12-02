@@ -1,118 +1,140 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L4/H. Trigger: FIRED on the role leg (WQ-671 A, single owner of the December Fed figure); bounded delta owed. Detail: `runs/2026-11-16_PR10/reader_A.md` § ORACLE (e).
-
-> **November 7 bounded reply integration:** Settled-pin helper and output wiring exist; live six-of-six claim not independently replayed. Producer cells cite WQ-439/440; VX-ORC-12 records October 29 Alert and NYSE trading-day convention. ORC-05 linked PDF remains unread. Prior F1 calibration/Brier, signed roundtrip and desktop actual-run limitations unchanged. No repeated ORC-12 starting-state/calendar or producer-ruling ask. L5 utility legs and remaining F1/NEH evidence still require their existing review; helper presence is not general guard certification. Evidence/limits: `runs/2026-11-07_REPLY_INTEGRATION.md`. Prior body vintage and grade unchanged.
-
-> **Δ 2026-11-02 — bounded Production Review through fdfaee04b.** Read this body with the current ORACLE row in `runs/2026-11-02_PRODUCTION_REVIEW_READER_B.md` § Additional registered perimeter / Compact per-desk findings and `upgrades/PRODUCTION_REVIEW_2026-11-02.md`. Named current facts there supersede prior delta claims; coverage limits and fired-trigger dispositions travel with them. Whole-profile vintage and body below are unchanged. Further structural work requires the existing firming touch; November 4 remains the post-cutoff review checkpoint.
-
 # Agent Profile — ORACLE
 
-> **⚠️ STALE — trigger verified 2026-10-21:** named calendar/content/owner-state trigger fired; see the per-desk trigger table in PR8. Backlog disposition checkpoint October 25; accepted whole-refresh order/scope (~October 29 cohort where assigned) and prior body vintage unchanged. Current verified delta: F1 per-market Brier still carried SCRATCH41. Kalshi public unsigned mode implemented October 15; old signed-only laptop blocker superseded, signed roundtrip unverified. Profile clock October 20 fired. Current calibration/NEH/settled-market follow-through needs owner evidence. Source/evidence: `upgrades/PRODUCTION_REVIEW_2026-10-21.md` and its named reader companion. This annotation supersedes conflicting current-state claims below only on these inspected facts; no whole-profile refresh or grade change is established by the annotation.
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-**Built by:** DAEDALUS · **Body date:** 2026-09-05 (whole rewrite; prior body 2026-06-29) · **Method:** solo full-tree read + **the subject's own guards RUN** (UPGRADE_PROTOCOL ★ rule)
-**Sources read:** `CLAUDE.md` · `STATUS.md` (139 ln / 18,395 B) · `SCRATCH.md` · `TRADE.md` · `PREDICTION_MARKET_METRICS.md` · `NEXUS_BRIEF.md` · `MAINTENANCE.md` · `MEMORY.md` · `SIGNAL_INTAKE.md` · `workbook/` (10 files) · `tools/` (4) · `scripts/` (3) · `outbox/` (24) · `BLUEPRINTS/utility-agent.md` §role-ceiling table
-**Guards executed:** `tools/metrics.py verify` → **rc=0**, reproduces every `dH` exactly and marks the retracted σ `UNREACHABLE` at every window · `scripts/test_search_coverage.py` → **rc=1**, failing loud on absent Kalshi creds (this box is the LAPTOP; the signed lane is desktop-only and ORACLE records lane state per-box by rule)
-**Staleness:** refresh when the calibration-loop status changes, the role rubric materially changes, or **>45d** → checkpoint **2026-10-20**
-
-> ⚠️ **THE 2026-06-29 BODY PREDATES ~24 SESSIONS OF WORK.** It graded a desk with 19 KB rows, 174 ODDS_LOG rows, one Kalshi pull and a TRADE.md stale since 6/19. Today: **79 KB rows** with a live SUPERSEDED/CORRECTED lifecycle · **1,233** ODDS_LOG · **7,254** HISTORY rows / 42 markets · **272** Kalshi rows · four purpose-built tools · a TRADE.md rebuilt 8/27 under a Will-directed redesign with machine-generated provenance. Its §7 open questions are answered below — that is the substance of this refresh.
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `AGENTS/ORACLE/CLAUDE.md`, `STATUS.md`, `SCRATCH.md`, `workbook/F1_BRIER.tsv`, `workbook/LEDGER_GLOB` · by head and structure: `SCHEDULED_RUNS.md` (:1-40), `MAINTENANCE.md` (head, section list), `PREDICTION_MARKET_METRICS.md`, `TRADE.md`, `NEXUS_BRIEF.md`, `SIGNAL_INTAKE.md`, `MEMORY.md` (banner), `workbook/VX.tsv` (header, every ID, state, Updated), `workbook/KB.tsv` (header, counts by Status, last row), `ROUTINE_RUNS.tsv` head, `watchlist.tsv` head, `tools/routine_check.py`, `metrics.py`, `test_band_scan.py`, `disruption_supply_spread.py` (docstrings, function list), `BLUEPRINTS/utility-agent.md` :45-78, ROSTER ORACLE row, `PROME/registry/READS.tsv` (grep) · listed only: `inbox/` (124), `outbox/` (33), `archive/`, `domain/sources/`, `research/`, `analysis/`, `scripts/` bodies.
+**Staleness:** refresh when ANY fires — (T1) the `CLAUDE.md` `## ` section list changes (today: IDENTITY · CONTRACT · SPAWN PROTOCOL · OUTPUT RULES · DOMAIN SCOPE · CORE MARKETS TO TRACK · CROSS-AGENT SIGNALS · KEY THRESHOLDS · SIGNAL TAXONOMY · CONVERGENCE MATRIX · EXIT RULES (Falsification) · DATA COLLECTION METHOD · MAIL SYSTEM · FILES · BOTTOM LINE) · (T2) the BOOT step set changes (today: 1 Sync git · 2 inbox · 2b routine ran-check · 3 SCRATCH · 4 STATUS · 5 SCHEMA+VOCABULARIES before KB · 6 METRICS for dislocation work · 6a R1 corrections) · (T3) the charter's reduce-weight rule starts citing `F1_BRIER.tsv`, or that file disappears · (T4) the routine stops being pulls-only (`SCHEDULED_RUNS.md` "Pulls, never grades" leaves: WQ-599 owner found) or `MEMORY.md` loses its FROZEN banner · day clock: 60 days.
+*Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && R=${REV:-HEAD} && echo "T1 $(git show $R:AGENTS/ORACLE/CLAUDE.md | grep '^## ' | cut -c4-30 | tr '\n' '|')" && echo "T2 $(git show $R:AGENTS/ORACLE/CLAUDE.md | sed -n '/^### BOOT/,/^### EXECUTE/p' | grep -oE '^[0-9]+[a-z]?\. \*\*[^*]{0,22}' | tr '\n' '|')" && echo "T3 brier_cites=$(git show $R:AGENTS/ORACLE/CLAUDE.md | grep -ci 'F1_BRIER') f1_file=$(git ls-tree $R AGENTS/ORACLE/workbook/F1_BRIER.tsv | wc -l)" && echo "T4 never_grades=$(git show $R:AGENTS/ORACLE/SCHEDULED_RUNS.md | grep -c 'Pulls, never grades') memory_frozen=$(git show $R:AGENTS/ORACLE/MEMORY.md | head -1 | grep -c FROZEN)"`
+*Values at cutoff:* T1 = the 15 headings above · T2 = the eight steps above · T3 brier_cites=0 f1_file=1 · T4 never_grades=1 memory_frozen=1.
 
 ---
 
 ## 1. Identity
-Prediction-market diagnostics — real-money crowd-implied odds from **two venues**: Polymarket (Gamma/CLOB, public) + Kalshi (CFTC exchange, RSA-PSS signed, read-only). **Class: Utility** — grade vs `BLUEPRINTS/utility-agent.md`, never the market blueprint. **Role:** sentiment gauge / contrarian signal — *where real money agrees with or diverges from the fleet thesis.* Cedes all substance to domain owners (spreads→LIQUID, fundamentals→REGINALD, oil→BRENT, whether-the-attack-happened→HAWK) and **owns only the crowd read**. Read-only: states probabilities, never sizes or executes — TERRY sizes. **Spawnable by:** PROME / Will.
 
-## 2. File anatomy (where the richness lives)
-
-| Cluster | Files | State |
+| Field | Value | Evidence |
 |---|---|---|
-| **Governing** | `CLAUDE.md` (269 ln) — symmetric BOOT↔CLOSEOUT write-back, CONTRACT block (:14), route matrix, 5-type signal taxonomy, EXIT RULES | LIVE; the boot↔closeout mirror is the fleet **sourcing exemplar** |
-| **Role rubric** ⭐ | `PREDICTION_MARKET_METRICS.md` (272 ln) — entropy, KL-bits dislocation score, tradeable-gap discount stack, k-σ entropy-collapse alert, signal fusion, TERRY handoff packet, anti-patterns | exemplary; far above the utility floor |
-| **Live state** | `STATUS.md` — Alerts-first, 3-tier ~55-market dashboard with per-figure platform/date/volume, Convergence Matrix, Maintenance flags | dense and current (9/4) |
-| **Handoff** ⭐ | `SCRATCH.md` — CARRIED FRAMING / WHAT I DID / NEXT SESSION (dated, priority-flagged) / CARRY-FORWARD / OPEN HYPOTHESES | **the best handoff surface I have read on any desk.** See §4.1 |
-| **Cross-agent** | `NEXUS_BRIEF.md` — mandatory every closeout, `As of:`/`STATUS commit:` stamped | conformant |
-| **Routing** | `TRADE.md` — rebuilt 8/27 (Will-directed): every routed figure carries **its own trajectory**, machine-extracted by `tools/trade_marks.py` → `TRADE_MARKS.tsv` (190 rows), **no vintage hand-typed**, and the tool **refuses to difference across a slug change** (‖) | ⭐ see §4.2 — this is the fix-form for a rot that recurred twice |
-| **Record** | `KB.tsv` 79 (63 ACTIVE / 8 CORRECTED / 5 SUPERSEDED / 2 STALE / 1 RESOLVED, DerivedFrom chains) · `ODDS_LOG.tsv` 1,233 · `HISTORY.tsv` **7,254 daily rows / 42 mkts** · `KALSHI_ODDS_LOG.tsv` 272 (separate schema — ⛔ never merge) · `VX.tsv` 10 · `DISRUPTION_SUPPLY_SPREAD.tsv` 19 · `T6_PIN.tsv` 8 (event-scoped, spent) | exemplary |
-| **Tools** | `scripts/{polymarket,kalshi}.py` (fetchers) · `tools/metrics.py` (entropy/KL/collapse **+ `verify`**) · `trade_marks.py` · `disruption_supply_spread.py` · `t6_pin.py` · `scripts/test_search_coverage.py` | rich; two known limits named in §6 |
+| Domain | real-money prediction markets (Polymarket, Kalshi) on financial stress, geopolitical and macro events | CLAUDE:3 |
+| Class | **Utility** (FLEET_MAP :25); ROSTER section DOMAIN ACTIVE, "Prediction-market diagnostics" | ROSTER:58, :75, :83 |
+| Role | sentiment gauge and contrarian signal; owns the crowd read, never the reality (boundary rule) | CLAUDE:4, :92 |
+| Owns one fleet figure | the December 2026 FOMC priced path: venue odds + fed funds futures cross-check, two caveats on every read; other desks cite ORACLE's dated read (WQ-671 A) | CLAUDE:80 |
+| Produces / consumed by | `NEXUS_BRIEF.md` + `STATUS.md` + KB divergence rows → NEXUS, TERRY, LIQUID, all desks | CLAUDE:16-18 |
+| Authority | reads only; no sizing; tradeable findings route to TERRY, "no card" is an answer | CLAUDE:162; TRADE:10 |
+| Cadence | WEEKLY (owner-declared) plus a weekday cron routine | ROSTER:251; SCHEDULED_RUNS:9 |
 
-## 3. Per-dimension local representation (utility floor + per-role ceiling)
+Market-desk wording that does not apply: ORACLE has no thesis, kill tree or predictions ledger of its own; its "thesis" is that the crowd is informative, and its falsification surfaces are the crowd-accuracy ledger and the threshold table (§ 3b).
 
-| Dimension | Where it lives | Form | Rich? |
+## 2. File anatomy (tracked at `46bee4f26c`)
+
+| Folder | Files | Bytes | Role |
+|---|---:|---:|---|
+| (root) | 13 | 315,187 | charter, STATUS, SCRATCH, NEXUS_BRIEF, METRICS, TRADE, MAINTENANCE, SCHEDULED_RUNS, SIGNAL_INTAKE, MEMORY (frozen), `watchlist.tsv`, `kalshi_watchlist.tsv`, `board_log.tsv` |
+| `workbook/` | 14 | 2,227,169 | ledgers (below) |
+| `tools/` | 8 | 86,031 | routine, ran-check + band scan, metrics, spread, trade marks, T6 pin, two tests |
+| `scripts/` | 5 | 68,856 | `polymarket.py`, `kalshi.py`, three offline tests |
+| `domain/` | 12 | 94,685 | `sources/`: CLOB prices-history evidence files, adjudication briefs |
+| `research/` 5 · `analysis/` 2 · `registry/` 1 · `archive/` 2 | | 83,524 · 39,939 · 2,664 · 8,390 | listed only |
+| `inbox/` | 124 | 330,602 | 2 unprocessed top-level packets + 1 WALTER signal (12/01-12/02); rest in `processed/` |
+| `outbox/` | 33 | 126,261 | listed only |
+
+Key sizes: `CLAUDE.md` 24,179 B (249 lines) · `STATUS.md` 22,099 B (163) · `SCRATCH.md` 9,146 B · `MAINTENANCE.md` 101,123 B (406 lines, over the read cap; written at closeout, not a boot read) · `watchlist.tsv` 85,688 B (57 non-comment rows).
+
+| Ledger | Lines at cutoff | Holds |
+|---|---:|---|
+| `KB.tsv` | 183 | 13-col claims; Status 93 ACTIVE · 58 STALE · 19 SUPERSEDED · 10 CORRECTED · 1 RESOLVED · 1 CONFIRMED; last KB-ORC-182 (12/01) |
+| `ODDS_LOG.tsv` | 4,087 | Polymarket time series, one row per market per pull |
+| `KALSHI_ODDS_LOG.tsv` | 818 | separate schema (OI, cents) |
+| `HISTORY.tsv` | 10,133 | daily CLOB trajectory (`history --write`) |
+| `VX.tsv` | 13 | thresholds VX-ORC-01 to 12 |
+| `F1_BRIER.tsv` | 9 | crowd calibration, bank-failure family |
+| `TRADE_MARKS.tsv` · `DISRUPTION_SUPPLY_SPREAD.tsv` · `ROUTINE_RUNS.tsv` | 625 · 68 · 25 | TRADE provenance · ended spread series · routine receipts |
+| `T6_PIN.tsv` · `V5_*_READS.tsv` · `SCHEMA.tsv` · `LEDGER_GLOB` | | frozen test · v5 read ledgers · KB schema · staleness perimeter |
+
+| Question | Read |
+|---|---|
+| What is the crowd saying now | `STATUS.md` § Alerts :10-32 (current to 12/01); dashboard and matrix :36, :102 are the 11/26 pull, declared at :4 |
+| Where ORACLE left off | `SCRATCH.md` NEXT SESSION :21, CARRY-FORWARD :31 |
+| What peers consume | `NEXUS_BRIEF.md` (As of :3) |
+| Structural history | `MAINTENANCE.md` § Structural log :14 |
+
+## 3. Per-dimension local representation (Utility form)
+
+| Dimension | Where it lives | Local form |
+|---|---|---|
+| CONTRACT | CLAUDE:14-19 | PRODUCES / CONSUMED BY / PROOF OF CONSUMPTION / production evidence |
+| Role rubric | `PREDICTION_MARKET_METRICS.md` (274 lines, §§ 1-10) + `tools/metrics.py` | required fields per read, entropy, KL bits, discount stack, entropy-collapse alert, TERRY handoff; σ ranks, never a p-value (METRICS:5) |
+| Standing disciplines | CLAUDE:56-57, :194 | no naked numbers; thin book (<$5K liq) never marked on one print, ≥3-day re-check; volume and resting depth reported separately |
+| Thresholds | CLAUDE:129-137 (generic table) + `VX.tsv` (live rows) | state emoji + dated Current cell + UTC Updated; VX-ORC-07 = any 48 h move |
+| Calibration loop | `workbook/F1_BRIER.tsv` | one row per resolved bank-failure instance; mean 0.224 (n=6) vs 0.250 coin flip; errors one way (F1_BRIER:9) |
+| Routing | CLAUDE:102-125 (send/receive tables), `SIGNAL_INTAKE.md`, `TRADE.md` (routed reads by consumer), mail rule CLAUDE:213 | condition → target → priority |
+| Scheduled read | `tools/daily_pull.sh`, cron 5 slots weekdays; receipts `ROUTINE_RUNS.tsv` | pulls only, one read per ET weekday (SCHEDULED_RUNS:18-19) |
+| Boot gate | `tools/routine_check.py` (step 2b) | READ / NOT READ per weekday, rc 0/1/2, then read-only band-touch scan; 13 offline fixtures in `test_band_scan.py` |
+| Handoff | `SCRATCH.md` | CHANGES SINCE · WHAT I DID · NEXT SESSION · CARRY-FORWARD (incl. Standing framing, Push state) · OPEN HYPOTHESES |
+
+## 3b. Invalidation-surface inventory
+
+ORACLE is Utility: no thesis kill or predictions ledger. These are the surfaces whose firing changes how much the fleet should trust ORACLE's reads, or a routed state:
+
+| Surface (file) | Kills / flips what | Stamp (in-content) | Fired-state form |
 |---|---|---|---|
-| **CONTRACT** (produces/consumed-by/proof) | `CLAUDE.md:14` | formal 3-line block — **LANDED** since the old profile flagged it missing | conformant |
-| **Role rubric** | `PREDICTION_MARKET_METRICS.md` | entropy / KL-bits / discount stack / fusion / handoff | ⭐ exemplary |
-| **Structured record** | 8 accruing workbook ledgers, valid schemas | KB lifecycle + two machine time-series + daily trajectory spine | ⭐ exemplary |
-| **Standing disciplines** | `CLAUDE.md` + overlay | no-naked-numbers · thin(<$5K)⚠️-never-marked-on-one-print · ≥3-day re-check · anchor-to-surprise-not-headline · `closed`-field authoritative for resolution · **cite MID on wide books** · **record lane state PER-BOX** | ⭐ exemplary |
-| **Cross-agent routing** | route matrix + `SIGNAL_INTAKE.md` + `NEXUS_BRIEF` + 24-file outbox | condition→target→priority; **retractions routed as first-class packets** | ⭐ strong |
-| **CALIBRATION LOOP** (the blueprint's per-role truth-loop) | registered as **"Brier scoreboard"**, `utility-agent.md:53` | **DOES NOT EXIST** — 0 hits for `brier` anywhere in the tree, and ORACLE never claims one | 🔴 **the gap — §7** |
-| **Authority/safety** | `TRADE.md` + METRICS §0 | read-only boundary stated explicitly | conformant |
+| `CLAUDE.md` § EXIT RULES :172-178 | thesis kill: odds no longer reflect sentiment (whale/manipulation); downgrade on "consistently wrong" or volume <$1K | none (charter; last change `ab06498512`, 11/12) | no fired form defined; the reduce-weight rule names no instrument |
+| `workbook/F1_BRIER.tsv` | the "consistently wrong" leg, bank-failure family only | `# SUMMARY 2026-11-29: mean Brier 0.224 (n=6)` (:9) | SUMMARY comment line; no threshold that converts it into reduced weight |
+| `workbook/VX.tsv` | each threshold row's band (Watch/Alert/Critical) | column 9 `Updated`, UTC (e.g. VX-ORC-12 `2026-12-01T19:21Z`) | column 4 State: 🟢 🟡 🟠 🔴, ⚪ for lapsed/closed/unknown; Current cell leads with the dated read |
+| `STATUS.md` § Alerts | routed alerts, GATE-ORC-12 mirror read | `**UPDATED 2026-12-01 (Tue) 14:2x ET` (:4) | "ALERT HELD as of <date>" inline |
 
-## 4. Deviations from standard — three that are better than the standard
+## 4. Deviations from standard (+ why)
 
-**4.1 — The handoff surface carries its corrections ABOVE the text they correct.** `SCRATCH.md` opens with **CARRIED FRAMING — do not re-derive from older text**, and the first entry is ORACLE's own withdrawal of its headline finding of that same session, placed *above* the superseded framing it retracts. A re-reader hits the correction before the claim. This is the fix-form for `[[finding_summary_section_merges_what_the_body_separates]]` — the abstract is where a correction normally lands last, and ORACLE inverted it. **Portable to every desk that keeps a handoff file.**
-
-**4.2 — `TRADE.md` answers rot with visibility rather than freshness.** The file rotted twice (I caught it at 21 days; a Will-directed sweep caught it again at 15). The 8/27 rebuild does not just refresh — every figure now carries its own trajectory, machine-extracted from the append-only logs, so **a stale row announces itself** without a reader checking a header. Its own words: *"A refresh alone only resets the clock on the next rot."* Plus a contract-identity guard that **segments on slug change and refuses to difference across the break** — which is precisely the slug-rot defense (three-slug bank-failure "fade" that is not a move; month-stamped WTI-$100 legs that are four separate contracts).
-
-**4.3 — `metrics.py verify` is a two-direction guard, which is rare.** It re-derives every published `dH` (all reproduce ✓) **and** sweeps every rolling window to ask whether *any* choice could reproduce the published σ — printing `UNREACHABLE` where none can. It confirms what is right and refuses to re-derive what was wrong, in one run. Three published σ stand retracted on its output (`KB-ORC-064 → CORRECTED`) while the directional findings survive. **This is `CHECK_STANDARD` §3 satisfied by an agent that has never read it.**
-
-**Vestigial-but-live (do NOT "fix"):** the Convergence Matrix and `TRADE.md` are market-template labels on genuinely utility content (which markets are firing; no-sizing routing). They are **EQUIVALENT, not DARWIN-dead** — never delete them as market-construct violations, and never grade ORACLE against the market blueprint for having them.
-
-## 5. DO-NOT-TOUCH
-
-1. **Two-venue EXECUTE contract** — every session pulls BOTH fetchers. Kalshi creds live OUTSIDE the repo (`~/.config/kalshi/`, chmod 600), **never committed**; `KALSHI_ODDS_LOG` has a separate schema (OI + cents) — ⛔ do not merge into `ODDS_LOG` (8 mis-shaped rows were appended then scrubbed 6/27).
-2. **Lane state is PER-BOX, never a fleet fact.** Verified live: this laptop has no `~/.config/kalshi/`, so the signed lane is genuinely dead here while STATUS correctly records it LIVE on the desktop. The discipline is load-bearing, not bookkeeping.
-3. **The 0-ships `⛔RESOLVED` flag is a known FALSE POSITIVE** — row annotated DO-NOT-REPLACE; it fires every session by design. ⛔ Do not "clean up" the warning.
-4. **KB lifecycle:** mark SUPERSEDED/CORRECTED with a DerivedFrom pointer — **never delete** a superseded row.
-5. **`polymarket.py history` writes two rows stamped today** (intraday bar + live point). ⛔ Do **not** one-line-dedupe: those duplicate rows are what made the 9/4 NFP pre/post reconstruction possible. ORACLE's call — *decide which consumer you serve first* — is correct and should be left standing.
-6. **Symmetric boot↔closeout.** Breaking the mirror is what previously left SCRATCH/NEXUS_BRIEF broadcasting retracted claims (the 6/22 remediation).
-7. **The three retracted σ stay retracted.** `metrics.py verify` is the receipt.
-
-## 6. Findings (2026-09-05, all verified at the artifact)
-
-**🟠 F-1 — The registered downgrade trigger has no instrument that can ever fire it.** `CLAUDE.md:201` carries a standing rule: *"If prediction markets consistently wrong (track accuracy over time), reduce signal weight."* Nothing in the tree tracks accuracy over time. This is the **untrippable-band class** — a threshold with no metric surface — and ORACLE is the desk that spent its entire 9/4 session catching that exact defect in *other* desks' instruments. It is the same finding as the missing calibration loop (§7), stated where it actually bites.
-
-**🟡 F-2 — Two carried items are ORACLE-lane and have each slipped twice.** `T6_PIN.tsv` freeze-or-drop from `LEDGER_GLOB` (SCRATCH item 10, "was item 11 last session"; now unambiguous — T6 is graded) · the Sept Iran-shipping on-date re-search (item 4; the Hormuz weekly roll has "run late five consecutive times", which ORACLE itself has already converted into a hard literal-date gate). Not defects — correctly carried, dated and self-diagnosed. Recorded so the next refresh can check whether the hard-date gate worked.
-
-**🟡 F-3 — `t6_pin.py` prints no leg summary after `WIN_END`** (PROME 8/30, reproduced by ORACLE 9/4). Correctly **not fixed** — the test is spent — with the design lesson carried forward instead. Right call.
-
-### ⚠️ Where I was wrong — struck before this shipped
-- **"`test_search_coverage.py` exits 0 on a crash"** — **FALSE, struck.** It exits **rc=1**. My first measurement read `$?` after a pipe into `tail`, so I was scoring `tail`'s status, not the script's. **I flagged a silent-failure defect using a silently-failing measurement**; caught on re-measure. `[[finding_test_the_guard_not_just_the_guarded]]` turned on my own instrument.
-- **"The Brier gap is the same shape as the Meta-L5 roadmap leg I struck on 8/17"** — **FALSE, struck before ruling.** I had the precedent lined up and it does not apply: `utility-agent.md:53` registers the calibration loop **per role, in the blueprint itself**, so it is adjudicated per-agent by construction and the "never adjudicated at any grade in the class" argument is void. A correct-looking precedent nearly produced a wrong ruling. See §7.
-- **Came back clean:** CONTRACT block present (:14) · TRADE.md live (8/27, not stale) · KB lifecycle exercised (8 CORRECTED / 5 SUPERSEDED) · both fetchers accruing · 9/4 commits confirmed on origin · `metrics.py verify` reproduces.
-
-## 7. ⚖️ THE RULING I OWED — Brier scoreboard: gap or ceiling? *(open since 2026-06-29; 68 days)*
-
-**The 2026-06-29 question was a false dichotomy.** It asked whether the Brier scoreboard is *"required at L5-utility or DAEDALUS-row-local."* It is **neither**: `BLUEPRINTS/utility-agent.md:53` registers a **per-agent "Calibration loop" column** — WALTER `delivered_but_unconsumed` · NEXUS brief-vs-peer-brief diff · RED steelman/odds hit-rate · TERRY realized-vs-constructed · YEYOU flag-accuracy · **ORACLE Brier scoreboard** — described in the blueprint's own words as *"the role's truth-loop — the utility analogue of a market predictions ledger."* The blueprint's THIN FLOOR + ROLE CEILING design had already answered it; nobody had gone and read the answer.
-
-**VERDICT: GAP, not a PAT-028 structural ceiling.** The 6/29 tractability objection was Polymarket slug-rot — markets resolve and drop, so can resolution even be scored? That objection is substantially answered by artifacts built *since* it was raised: **`HISTORY.tsv` (7,254 daily rows / 42 markets)** is a spine that survives slug rot · the **`closed`-field-authoritative** resolution rule already exists as discipline · **`TRADE_MARKS.tsv` already segments on slug change and refuses to difference across a break** — that *is* the slug-rot defense, built for a different purpose · and ORACLE demonstrably reads settlement (all 30 August Iran on-date legs settled 0.0% except 8/31 at 97.0%).
-
-**But the ask must be re-scoped, and this is the substantive half.** "Brier scoreboard" is ambiguous between scoring *the crowd* and scoring *ORACLE*, and ORACLE mostly does not publish its own forecasts — it reports the crowd's. The loop its own charter already requires is scoring **the crowd**: `CLAUDE.md:201`. So the ask is not *"build a Brier scoreboard"* but **"build the instrument that makes `CLAUDE.md:201` executable"** — one table: slug · resolution date · outcome · ORACLE's logged probability at N days prior · Brier contribution. Every input already exists in the tree.
-
-⚠️ **A real ceiling NOTE survives, scoped to a SUB-PART, not to the instrument:** only markets that resolve inside the log window can score, so early output will be dominated by short-dated legs (CPI/U3/Fed rungs) and will say little about the long-dated geopolitical book — which is where ORACLE's most-routed reads live. **Declare that limit in the scoreboard's own header** rather than letting a thin early score read as a verdict on the desk.
-
-### 🔴 …and the ruling surfaced a defect on MY surface, not ORACLE's
-**The blueprint requires a calibration loop per role and then grades nothing on it.** The utility L-ladder legs are **L3** role rubric applied consistently · **L4** output consumed by others · **L5** clean closeouts, zero YEYOU flags, current. **None of them reads the Calibration-loop column.** So a utility agent can reach **L5 with its registered truth-loop unbuilt**, purely because no leg looks — while at market class the stated analogue (*"predictions resolving"*) is an **L3** leg. The same requirement is load-bearing at L3 in one class and unreachable by any leg in another.
-**Consequence for ORACLE, stated plainly:** its L4 is honest and its L5 line has been keyed to a leg the ladder does not actually contain. **This is a blueprint change, not a map edit — it is Will's to approve, and I am proposing it, not executing it.** Registered as a DAEDALUS build item; ORACLE is not blocked on it and should build the instrument regardless, because `CLAUDE.md:201` requires it independent of any grade.
-
-## 8. Grade — **L4 (H) HELD.** Per-leg verdicts (UPGRADE_PROTOCOL review-rule 2)
-
-| Leg (Utility class) | Verdict | Basis |
+| Deviation | Evidence | Verdict |
 |---|---|---|
-| L1 STATUS + BOTTOM LINE | **PASS** | 139 ln, alerts-first, BOTTOM LINE present |
-| L2 structured record, valid schema, accruing | **PASS** | 8 ledgers accruing; KB lifecycle exercised (8 CORRECTED / 5 SUPERSEDED) |
-| L3 role rubric applied consistently | **PASS** | `PREDICTION_MARKET_METRICS.md` applied live — entropy/KL scored on the 9/4 NFP event study |
-| L4 output consumed by others | **PASS** | NEXUS via brief; SAM *"your verdict applied in full"* (8aca398ce); PROME routed the 9/4 adjudication onward to HENRY/RED/WALTER + DOCKET L125/L272 |
-| L5 clean closeouts | **PASS** | 9/4 closeout clean, 3 commits confirmed on origin, push receipt in SCRATCH |
-| L5 zero YEYOU flags | **WAIVED** | no YEYOU feed exists fleet-wide (charter-standing waiver, not an ORACLE concession) |
-| L5 current | **PASS** | last session 9/4 = yesterday |
-| **Role ceiling — calibration loop (`utility-agent.md:53`)** | **FAIL** | Brier scoreboard does not exist; `CLAUDE.md:201` has no instrument (§7) |
-| *(ladder-leg coverage of the above)* | **NOT-ADJUDICATED** | no utility L-leg reads the calibration column — the defect is mine, §7 |
+| Convergence Matrix and `TRADE.md` exist though the utility blueprint calls them market constructs | utility-agent:39; STATUS:102; TRADE:1 | equivalent: utility content under market labels (which markets fire; routed reads, no sizing) |
+| Reduce-weight rule does not cite `F1_BRIER.tsv`; F1 covers one family only | CLAUDE:177; T3 brier_cites=0 | debt: the calibration instrument exists but the rule it serves still cannot fire |
+| Charter FILES table omits `F1_BRIER.tsv`, `V5_*_READS.tsv`, `LEDGER_GLOB`, `test_band_scan.py`, `test_daily_pull_sync.sh` | CLAUDE:219-243 | debt (minor) |
+| Closeout step 13 sends durable learning to `MEMORY.md`, which is FROZEN since 2026-08-27 and "read by nobody" | CLAUDE:53; MEMORY:1, :10 | debt: two live instructions |
+| Routine pulls but never grades; reads wait for an owner session | SCHEDULED_RUNS:18; STATUS:125 | debt not ORACLE's to close: WQ-599 owner is Will's and PROME's |
+| Band-scan repair tested by ORACLE only; PROME's independent read registered (DOCKET L1332) | STATUS:124 | open, owner-acknowledged |
+| No ORACLE rows in `PROME/registry/READS.tsv` at cutoff (grep) | | gap or by design: unknown (§ 7) |
+| `STATUS.md` at 22,099 B, 68% of the 32,550 B cap; tables carried from 11/26 with vintage declared | STATUS:4 | acceptable, declared |
 
-**Conf H** — read the artifacts and ran the guards. **L4 held, and the hold is now honest rather than vague:** every generic L5 leg passes; what fails is the per-role calibration ceiling, which the ladder does not currently read. Resolve the blueprint question with Will and ORACLE's grade follows in one step either way.
+## 5. Load-bearing context / DO NOT TOUCH
 
-**L5 next-upgrade line:** *build the instrument that makes `CLAUDE.md:201` executable — crowd-resolution scoring off `HISTORY.tsv` + the `closed` field, with the short-dated-bias limit declared in its own header. Blocked on nothing at ORACLE's end; the ladder-leg question is DAEDALUS's to put to Will.*
+| # | Item | Why | Evidence |
+|---|---|---|---|
+| 1 | Two venues every pull; Kalshi creds outside the repo (`~/.config/kalshi/`), never committed | cross-venue agreement is the confidence signal; secret hygiene | CLAUDE:40, :192 |
+| 2 | Kalshi lane state is per box (desktop SIGNED, laptop UNSIGNED); verify with `kalshi.py status` | a laptop session must not report the signed lane dead fleet-wide | CLAUDE:192; STATUS:128; SCRATCH:34 |
+| 3 | `KALSHI_ODDS_LOG.tsv` separate schema; never merge into `ODDS_LOG` | OI and cents columns | CLAUDE:228 |
+| 4 | KB rows are marked STALE / SUPERSEDED / CORRECTED, never deleted | DerivedFrom chains | CLAUDE:49 |
+| 5 | Three published σ stay retracted (KB-ORC-064); `metrics.py verify` is the receipt | | SCRATCH:53; CLAUDE:237 |
+| 6 | Never difference across a slug change (‖) in `trade_marks.py`; never chart the spread across regimes | relisted and month-stamped contracts | CLAUDE:232, :204; TRADE:8 |
+| 7 | Spread tool `SERIES_ENDED` switch: prints SERIES ENDED, exits 0, writes no row; clearing it is part of a relist | keeps the routine OK, not PARTIAL | disruption_supply_spread:130; SCRATCH:48 |
+| 8 | Never `pull --log --force`; Kalshi pull has no double-log guard | duplicate rows | STATUS:130; SCRATCH:55 |
+| 9 | Routine contract: pulls only, commits four files path-scoped, never pushes | grading belongs to a live session | SCHEDULED_RUNS:18-21 |
+| 10 | `routine_check.py` `NYSE_CLOSED` lacks 2027; dates print CANNOT-EVALUATE until added (owed before 2027-01-01) | | routine_check:90; SCRATCH:28 |
+| 11 | Hormuz 0-ships flag is context only, never the disruption leg | a closure is a supply event | CLAUDE:205; STATUS:129 |
+| 12 | `NEXUS_BRIEF.md` folded LAST every session, even no-change | NEXUS reads its stamp | CLAUDE:51 |
+| 13 | CME is unreachable from this box: do not re-attempt; Yahoo + NY Fed EFFR with both caveats | | SCRATCH:53; CLAUDE:80 |
+| 14 | `LEDGER_GLOB` excludes `SCHEMA.tsv` and `T6_PIN.tsv` on purpose | | LEDGER_GLOB:14-16, :29 |
 
-## 9. Owed BY DAEDALUS to ORACLE (from its SCRATCH, both agreed and unmoved)
-1. **The three-window vocabulary** — *"a registered trigger should name (a) close-vs-intraday, (b) the eligibility window explicitly, (c) one-sided vs two-sided."* ORACLE's carry-forward says this *"stays with DAEDALUS as agreed."* It is earned from a live failure: T6's tool was built around the 8/21–8/28 pin window while the trigger stayed eligible from 8/10, and **the mismatch walked PROME into measuring the wrong window.** → `CHECK_STANDARD` / `STATE_VOCABULARY` candidate.
-2. **ORACLE's "spec-has-implementation check" prototype** — Tier-2, agreed with Will, not started, to be sent to me. Its declared honest limit: *it cannot catch "code exists but computes it wrong."*
+Old-profile items checked: still true and kept: 1 (two venues, creds), 2 (per-box lane), 3 (separate Kalshi schema), 4 (KB lifecycle), 7 (retracted σ). **Dead or changed:** "0-ships `⛔RESOLVED` fires every session by design, do not clean up" (KB records a code fix that made "Fires every session" false; now item 11); "SCRATCH opens with CARRIED FRAMING above the text it corrects" (standing framing now sits inside CARRY-FORWARD, SCRATCH:43); "Brier scoreboard DOES NOT EXIST" (F1_BRIER built 11/26); "no utility ladder leg reads the calibration column" (WQ-180 added it to L3, utility-agent:73-75). Not re-verified: the `history --write` two-rows-per-day rule (old item 5); the boot↔closeout mirror is still stated (CLAUDE:25).
 
-## 10. Cross-check candidate (NOT asserted — outside this batch)
-`NEXUS/CONFIRMED.md` is described in NEXUS's own charter as a *"thesis scorecard (trophy case)"*. A scorecard of confirmations only cannot falsify (**PAT-060**, default-zero instrument). NEXUS is L5 Utility with its own registered calibration loop (brief-vs-peer-brief diff / mined-edges) and was refreshed 9/3, so **this is a question to ask at NEXUS's next touch, not a finding.** Flagged only because §7's ladder gap means a scorecard-shaped calibration loop would never have been graded either way.
+## 6. Maturity snapshot
+
+Grade lives in `FLEET_MAP.tsv` (ORACLE Utility L4 / H at cutoff, last scored 2026-11-18). Where a grader reads each leg (utility ladder, utility-agent:72-78):
+
+| Leg | Read |
+|---|---|
+| L0 skeleton | `CLAUDE.md` section list (T1) |
+| L1 STATUS + BOTTOM LINE | STATUS:10 Alerts, :134 BOTTOM LINE |
+| L2 structured record | `KB.tsv` Status column; `ODDS_LOG` / `ROUTINE_RUNS` receipts; `git log -- AGENTS/ORACLE/workbook/` |
+| L3 role rubric + calibration loop built and accruing | METRICS §§ 1-10 applied in STATUS alerts (depth, platform, date per figure); `F1_BRIER.tsv` rows and SUMMARY :9 |
+| L4 output consumed | `NEXUS_BRIEF.md` stamp :3; TERRY / BRENT filings of ORACLE packets (`git log` of their inboxes); WQ-671 A citations |
+| L5 clean closeouts, current | SCRATCH:3, :33 push receipt; `ROUTINE_RUNS.tsv` and `routine_check.py` NOT READ days; STATUS:125 ungraded windows |
+| L5 mechanical QC | N/A (WQ-181 ②) |
+
+## 7. Open questions / comprehension gaps
+
+1. **Calibration leg timing:** the L3 calibration leg was added 2026-09-05; `F1_BRIER.tsv` was built 2026-11-26. Whether ORACLE's L4 between those dates rested on a waiver is a grader question, not answered here.
+2. **F1 scope:** one family (bank failure, n=6, not independent). No crowd-accuracy record for Fed, Iran or recession markets was found; whether one is owed is DAEDALUS's call.
+3. **READS.tsv:** no ORACLE row found at cutoff. Not established whether desks of this kind are meant to declare there.
+4. **Not read:** `scripts/polymarket.py` and `kalshi.py` bodies; `MAINTENANCE.md` beyond head and section list; `research/`, `analysis/`, `outbox/`, `inbox/processed/`; `test_daily_pull_sync.sh`; `trade_marks.py` and `t6_pin.py` bodies; `upgrades/` has no ORACLE card.
+5. **Reader A claims taken at its word:** commit list for the period, TERRY and BRENT filing hashes, settled-pin helper (not replayed).
+6. **After the cutoff:** two unprocessed inbox packets (DAEDALUS gate-basis sweep 12/01, FALCON pause positions 12/02) and PROME's DOCKET L1332 read (due 12/04).

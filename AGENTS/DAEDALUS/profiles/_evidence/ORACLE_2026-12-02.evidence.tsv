@@ -1,0 +1,65 @@
+section	claim	path	line	quote
+1	domain is real-money prediction markets	AGENTS/ORACLE/CLAUDE.md	3	Prediction market monitoring — Polymarket, Kalshi
+1	FLEET_MAP ORACLE row at cutoff (Utility per the utility blueprint table)	AGENTS/DAEDALUS/FLEET_MAP.tsv	25	Owns the December FOMC priced path under WQ-671 A
+1	ROSTER row prediction-market diagnostics	PROME/ROSTER.md	75	| ORACLE | Prediction-market diagnostics
+1	ROSTER DOMAIN ACTIVE section	PROME/ROSTER.md	58	### DOMAIN ACTIVE (17)
+1	role sentiment gauge and contrarian	AGENTS/ORACLE/CLAUDE.md	4	Sentiment gauge and contrarian signal source
+1	boundary rule crowd vs reality	AGENTS/ORACLE/CLAUDE.md	92	You track what the CROWD thinks about these domains
+1	owns December FOMC priced path WQ-671 A	AGENTS/ORACLE/CLAUDE.md	80	December 2026 FOMC priced path (12/8–12/9) — ORACLE is the ONE owner
+1	CONTRACT produces NEXUS_BRIEF	AGENTS/ORACLE/CLAUDE.md	16	canonical artifact = `NEXUS_BRIEF.md`
+1	material findings to TERRY no card is an answer	AGENTS/ORACLE/CLAUDE.md	162	material findings also go to TERRY for a tradeability read
+1	cadence WEEKLY owner-declared	PROME/ROSTER.md	251	| ORACLE | `WEEKLY` | ORACLE, 2026-09-27
+2	CLAUDE.md size	AGENTS/ORACLE/CLAUDE.md	0	BYTES=24179
+2	STATUS.md size	AGENTS/ORACLE/STATUS.md	0	BYTES=22099
+2	SCRATCH.md size	AGENTS/ORACLE/SCRATCH.md	0	BYTES=9146
+2	MAINTENANCE.md size	AGENTS/ORACLE/MAINTENANCE.md	0	BYTES=101123
+2	watchlist size	AGENTS/ORACLE/watchlist.tsv	0	BYTES=85688
+2	KB last row KB-ORC-182 combo diplomacy-drift	AGENTS/ORACLE/workbook/KB.tsv	183	combo: diplomacy-drift data point. PM 'US announces end
+2	STATUS tables are 11/26 pull, declared	AGENTS/ORACLE/STATUS.md	4	Tables below stay the 11/26 pull except rows marked
+2	dashboard vintage 11/26	AGENTS/ORACLE/STATUS.md	36	## Signal Dashboard — 2026-11-26T16:40Z
+2	MAINTENANCE structural log section	AGENTS/ORACLE/MAINTENANCE.md	14	## Structural log
+3	CONTRACT block	AGENTS/ORACLE/CLAUDE.md	14	## CONTRACT (output-consumption)
+3	sigma ranks not p-value	AGENTS/ORACLE/PREDICTION_MARKET_METRICS.md	5	RANKS unusualness within one series. It is not a p-value
+3	thin-liquidity guardrail	AGENTS/ORACLE/CLAUDE.md	194	markets < $5K liquidity are flagged
+3	F1 summary mean Brier	AGENTS/ORACLE/workbook/F1_BRIER.tsv	9	# SUMMARY 2026-11-29: mean Brier 0.224 (n=6)
+3	F1 errors run one way	AGENTS/ORACLE/workbook/F1_BRIER.tsv	9	Errors still run ONE way
+3	routine pulls never grades	AGENTS/ORACLE/SCHEDULED_RUNS.md	18	**Pulls, never grades.**
+3	cron five weekday slots	AGENTS/ORACLE/SCHEDULED_RUNS.md	13	15 10,13,16,19,22 * * 1-5
+3	ran-check rc contract	AGENTS/ORACLE/tools/routine_check.py	9	rc 0 = every weekday read · rc 1 = at least one weekday NOT READ
+3	boot step 2b ran-check	AGENTS/ORACLE/CLAUDE.md	31	Ran-check the scheduled routine:
+3	band scan fixtures test	AGENTS/ORACLE/tools/test_band_scan.py	3	Run: python3 tools/test_band_scan.py  -> ALL PASS / FAIL
+3	SCRATCH CARRY-FORWARD section	AGENTS/ORACLE/SCRATCH.md	31	## CARRY-FORWARD
+3b	EXIT RULES section	AGENTS/ORACLE/CLAUDE.md	172	## EXIT RULES (Falsification)
+3b	reduce-weight rule names no instrument	AGENTS/ORACLE/CLAUDE.md	177	If prediction markets consistently wrong (track accuracy over time)
+3b	VX-ORC-07 Critical on a 48h pair	AGENTS/ORACLE/workbook/VX.tsv	8	48h window as of 2026-12-01T19:16Z: CRITICAL (>20pp)
+3b	VX-ORC-04 unknown no instrument	AGENTS/ORACLE/workbook/VX.tsv	5	UNKNOWN as of 2026-12-01: NO INSTRUMENT
+3b	VX-ORC-12 read 95.05	AGENTS/ORACLE/workbook/VX.tsv	13	12/01 read 95.05 (15:15Z routine, QUALIFIED
+3b	STATUS update stamp	AGENTS/ORACLE/STATUS.md	4	**UPDATED 2026-12-01 (Tue) 14:2x ET
+4	blueprint: no convergence matrix or TRADE for utility	AGENTS/DAEDALUS/BLUEPRINTS/utility-agent.md	39	No convergence matrix · no TRADE.md · no thesis-predictions ledger
+4	closeout sends learning to MEMORY.md	AGENTS/ORACLE/CLAUDE.md	53	ORACLE-specific durable learning → `MEMORY.md`
+4	MEMORY.md frozen	AGENTS/ORACLE/MEMORY.md	1	FROZEN 2026-08-27 — historical only, not maintained
+4	MEMORY read by nobody	AGENTS/ORACLE/MEMORY.md	10	this file is read by nobody
+4	WQ-599 unowned, routine never grades	AGENTS/ORACLE/STATUS.md	125	The routine still pulls and never grades.
+4	band-scan repair awaits PROME re-read	AGENTS/ORACLE/STATUS.md	124	PROME's independent re-read is registered (DOCKET L1332) but NOT yet done
+5	Kalshi creds never in repo	AGENTS/ORACLE/CLAUDE.md	192	**NEVER in repo**
+5	lane per box	AGENTS/ORACLE/STATUS.md	128	Kalshi lane is per-box:** laptop = UNSIGNED
+5	mark superseded rows stale don't delete	AGENTS/ORACLE/CLAUDE.md	49	Mark superseded rows STALE — don't delete.
+5	three sigma retracted	AGENTS/ORACLE/SCRATCH.md	53	Three published σ remain retracted (KB-ORC-064)
+5	never chart across regimes	AGENTS/ORACLE/CLAUDE.md	204	so old rows stay non-comparable. Never chart across regimes.
+5	SERIES_ENDED switch value	AGENTS/ORACLE/tools/disruption_supply_spread.py	130	SERIES_ENDED = "v5-nov26-icewti110 ended 2026-11-30
+5	no force pull, no double-log guard	AGENTS/ORACLE/STATUS.md	130	Kalshi `pull` has no double-log guard
+5	routine commits path-scoped never pushes	AGENTS/ORACLE/SCHEDULED_RUNS.md	21	**never pushes** (the next closeout's safe-push carries it)
+5	NYSE_CLOSED set	AGENTS/ORACLE/tools/routine_check.py	90	NYSE_CLOSED = {dt.date(2026, m, d) for m, d in
+5	2027 holidays owed	AGENTS/ORACLE/SCRATCH.md	28	add 2027 NYSE holidays to `NYSE_CLOSED`
+5	0-ships flag context only	AGENTS/ORACLE/STATUS.md	129	Hormuz 0-ships closure `⛔` is a false flag
+5	0-ships banner fires-every-session made false	AGENTS/ORACLE/workbook/KB.tsv	91	asserted 'Fires every session' (now false)
+5	NEXUS_BRIEF folded last	AGENTS/ORACLE/CLAUDE.md	51	**Fold it LAST:**
+5	CME unreachable	AGENTS/ORACLE/SCRATCH.md	53	CME is unreachable: do NOT re-attempt
+5	SCHEMA excluded from LEDGER_GLOB	AGENTS/ORACLE/workbook/LEDGER_GLOB	14	SCHEMA.tsv is deliberately EXCLUDED
+5	standing framing inside CARRY-FORWARD	AGENTS/ORACLE/SCRATCH.md	43	**Standing framing (do not re-derive):**
+6	L3 calibration leg in utility ladder	AGENTS/DAEDALUS/BLUEPRINTS/utility-agent.md	73	+ the per-role CALIBRATION LOOP built and accruing
+6	ORACLE calibration loop = Brier scoreboard	AGENTS/DAEDALUS/BLUEPRINTS/utility-agent.md	53	| **ORACLE** | prediction-market diagnostics
+6	calibration leg added WQ-180	AGENTS/DAEDALUS/BLUEPRINTS/utility-agent.md	75	THE CALIBRATION LEG — added 2026-09-05, WQ-180
+6	BOTTOM LINE dated 12/01	AGENTS/ORACLE/STATUS.md	136	Update 12/01: Monday's break in the Iran pause markets
+6	push receipt in SCRATCH	AGENTS/ORACLE/SCRATCH.md	33	Pushed. CONFIRMED: HEAD 48ea484f20 is on origin/master
+6	NEXUS_BRIEF as-of stamp	AGENTS/ORACLE/NEXUS_BRIEF.md	3	**As of:** **2026-12-01T19:15Z live pull**
