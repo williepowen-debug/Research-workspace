@@ -1,0 +1,74 @@
+section	claim	path	line	quote
+1	Domain is auto industry fraud and stress	AGENTS/OTTO/CLAUDE.md	10	Auto Industry Fraud & Stress Monitoring
+1	Primary thesis The Cockroach	AGENTS/OTTO/CLAUDE.md	61	**Primary — "The Cockroach":** pattern fraud-discovery
+1	Secondary thesis is an unverified hypothesis	AGENTS/OTTO/CLAUDE.md	62	an unverified hypothesis that immigrant subprime cohort skip-defaults
+1	Signal status fraud leg critical, systemic legs disconfirmed	AGENTS/OTTO/STATUS.md	3	systemic legs DISCONFIRMED (funding 🟢 7/4
+1	Composite 32/50 with 21 points one root	AGENTS/OTTO/STATUS.md	48	Root A and its channels (V1–V3, V7, V8, V10) = 21
+1	Canonical thesis v1.6	AGENTS/OTTO/thesis/THESIS.md	3	**Version:** 1.6 (2026-11-05, s041
+1	WINTERKORN cadence ≥7 days plus T-3	AGENTS/OTTO/CLAUDE.md	336	Every OTTO session with ≥7 days since its last run, plus T-3 pre-hearing
+1	Sub-agents never commit	AGENTS/OTTO/CLAUDE.md	338	Sub-agents never commit or push.
+1	Route via WALTER always	AGENTS/OTTO/CLAUDE.md	328	**Route via WALTER. Always.**
+1	TRADE.md FROZEN 2026-07-04	AGENTS/OTTO/TRADE.md	3	**FROZEN 2026-07-04 — not maintained; STATUS is canonical
+2	Charter size	AGENTS/OTTO/CLAUDE.md	0	BYTES=47079
+2	STATUS size	AGENTS/OTTO/STATUS.md	0	BYTES=23609
+2	STATUS_COLD size	AGENTS/OTTO/STATUS_COLD.md	0	BYTES=204046
+2	THESIS size	AGENTS/OTTO/thesis/THESIS.md	0	BYTES=75756
+2	PREDICTIONS size	AGENTS/OTTO/thesis/PREDICTIONS.tsv	0	BYTES=85913
+2	CATALYSTS size	AGENTS/OTTO/docket/CATALYSTS.tsv	0	BYTES=101581
+2	WINTERKORN_MEMORY size	AGENTS/OTTO/docket/WINTERKORN_MEMORY.md	0	BYTES=32200
+2	ML.tsv size	AGENTS/OTTO/workbook/ML.tsv	0	BYTES=287062
+2	HOLMAN_MONTHLY is a live ledger with vintage header	AGENTS/OTTO/workbook/HOLMAN_MONTHLY.tsv	1	# Status: LIVE ledger. Last real data refresh: 2026-11-06
+2	STATUS_COLD is not a boot read	AGENTS/OTTO/CLAUDE.md	265	Verbatim rows rotated out of STATUS (closeout step 1); not a boot read
+3	Convergence score equals source cell colour	AGENTS/OTTO/STATUS.md	33	the score is that cell's colour
+3	Closeout rewrites composite as arithmetic	AGENTS/OTTO/CLAUDE.md	145	score = the local colour's mapping, never a fresh judgment
+3	PREDICTIONS 9-column schema with Invalidation	AGENTS/OTTO/CLAUDE.md	367	Status | Result | Invalidation | Notes
+3	STUCK is a state not a confidence cut	AGENTS/OTTO/CLAUDE.md	374	STUCK is a state, not a confidence cut
+3	Charter threshold table is single-metric; STATUS operative	AGENTS/OTTO/CLAUDE.md	464	disagree, STATUS is the operative read
+3	PANEL_10D written only by panel_10d.py	AGENTS/OTTO/CLAUDE.md	279	Written ONLY by `scripts/panel_10d.py`
+3b	Break condition section	AGENTS/OTTO/thesis/THESIS.md	64	### Thesis break condition
+3b	Break condition defect acknowledged	AGENTS/OTTO/thesis/THESIS.md	67	the break condition does NOT cover what actually happened
+3b	Replacement break rule is draft only	AGENTS/OTTO/research/2026-12-02_break-rule/DRAFT.md	3	**Status: DRAFT. Nothing is live until Will rules.**
+3b	Risk table fired form MATERIALIZED	AGENTS/OTTO/thesis/THESIS.md	47	**MATERIALIZED (Jul 4)**
+3b	SDT is the armed secondary falsifier	AGENTS/OTTO/thesis/THESIS.md	237	THE SEVERITY-DIVERGENCE TEST (SDT) — the armed Secondary-thesis falsifier
+3b	Invalidation Framework fired form	AGENTS/OTTO/CLAUDE.md	485	✅ met, applied THESIS v1.6, 2026-11-05: DORMANT
+3b	Charter version stamp	AGENTS/OTTO/CLAUDE.md	3	**Version:** 3.3 | **Updated:** 2026-12-02
+3b	STATUS last updated stamp	AGENTS/OTTO/STATUS.md	3	**Last Updated:** 2026-12-02 (s055
+3b	Signal trigger fired form	AGENTS/OTTO/STATUS.md	124	✅ FIRED 9/2; ✅ **RE-FIRED 11/05**
+3b	CHANGELOG newest entry	AGENTS/OTTO/thesis/CHANGELOG.md	16	### 2026-12-01 — s051 Exeter recovery weak a second month
+3b	VX.tsv partial freeze banner	AGENTS/OTTO/workbook/VX.tsv	1	FROZEN 2026-07-04 — registry only
+3b	FLOW.tsv frozen	AGENTS/OTTO/workbook/FLOW.tsv	1	FROZEN 2026-07-04 — transmission-chain map
+4	Charter thresholds cooler than STATUS for V1	AGENTS/OTTO/STATUS.md	37	CLAUDE's mechanical band for 4 is 🟡; STATUS runs hotter and governs
+4	Closeout cross order deliberate	AGENTS/OTTO/CLAUDE.md	136	Do not re-order to match the boot numbering; the cross is deliberate
+4	OTTO-10 NEEDS_VERIFY, re-grade ~12/15	AGENTS/OTTO/STATUS.md	113	re-grade ~12/15 at the edition covering September
+4	predictions_due flags non-OPEN unresolved rows	AGENTS/OTTO/scripts/predictions_due.py	144	NOT OPEN AND NOT RESOLVED
+4	TRADE banner glued words	AGENTS/OTTO/TRADE.md	5	**Factual correction2026-10-19 (s033, CATO OR1)
+4	TRADE plain-text unfreeze condition	AGENTS/OTTO/TRADE.md	10	Unfreeze only when a concrete OTTO auto trade re-emerges
+4	WINTERKORN_MEMORY was over cap on 12/01	PROME/registry/READS.tsv	758	88,625 B, OVER the 32,550 B cap
+4	STATUS pointer to cold history	AGENTS/OTTO/STATUS.md	7	History → STATUS_COLD §20–29
+5	Hand-off STATUS pointer regex	AGENTS/OTTO/scripts/boot.py	125	("STATUS pointer",       OTTO_DIR / "STATUS.md"
+5	Hand-off MEMORY regex	AGENTS/OTTO/scripts/boot.py	127	^## LAST SESSION — s(\d{3})\b
+5	Missing session id fails closed	AGENTS/OTTO/scripts/boot.py	137	no session id found (file missing or heading changed)
+5	Completion marker for predictions_due	AGENTS/OTTO/scripts/boot.py	61	"END OTTO Predictions Due"
+5	predictions_due prints END marker	AGENTS/OTTO/scripts/predictions_due.py	170	END OTTO Predictions Due: scan complete
+5	Keyword filter list	AGENTS/OTTO/scripts/boot.py	222	key = ("🔴", "🟠", "⚠️", "OVERDUE", "IMMINENT"
+5	Sticky sections	AGENTS/OTTO/scripts/boot.py	237	sticky_start = ("RECENTLY FIRED", "IMMINENT")
+5	predictions_due rc 1 on overdue	AGENTS/OTTO/scripts/predictions_due.py	122	OVERDUE — OPEN past Resolve_Date
+5	LEDGER_GLOB declares workbook TSVs	AGENTS/OTTO/workbook/LEDGER_GLOB	4	Workbook ledgers (LIVE and FROZEN
+5	LEDGER_GLOB declares CATALYSTS	AGENTS/OTTO/workbook/LEDGER_GLOB	9	docket/CATALYSTS.tsv
+5	SHELF_ACTIVITY FROZEN banner on line 1	AGENTS/OTTO/workbook/SHELF_ACTIVITY.tsv	1	# FROZEN 2026-09-02 — not maintained
+5	SHELF_ACTIVITY state FROZEN only	AGENTS/OTTO/workbook/SHELF_ACTIVITY.tsv	4	# State: FROZEN only (s054, PROME ONE_LIST A5
+5	panel_10d refuses unknown flags	AGENTS/OTTO/scripts/panel_10d.py	706	Refuse unknown or incomplete flags BEFORE any network call or write
+5	shelf monitor writes only under research	AGENTS/OTTO/scripts/shelf_halt_monitor.py	218	is not under AGENTS/OTTO/research/
+5	Mirror pairs consistency check	AGENTS/OTTO/CLAUDE.md	203	**`docket/CATALYSTS.tsv` ↔ STATUS
+5	WINTERKORN maintains CATALYSTS	AGENTS/OTTO/CLAUDE.md	283	**Maintained by WINTERKORN sub-agent**
+5	CALIBRATION OTTO-owned	AGENTS/OTTO/CLAUDE.md	285	CALIBRATION (OTTO-owned accept/decline log; WINTERKORN reads but never writes)
+5	Recovery trigger re-fire rule	AGENTS/OTTO/CLAUDE.md	320	Re-fire only when a deal NEWLY crosses or the condition clears
+5	Commit WALTER drops yourself	AGENTS/OTTO/CLAUDE.md	224	**WALTER inbox signal drops: COMMIT THEM YOURSELF.**
+5	OTTO-04 convention Will-ratified	AGENTS/OTTO/thesis/PREDICTIONS.tsv	3	RESOLUTION CONVENTION (Will-ratified, s015)
+5	NEXUS brief protect CROSS-DOMAIN and CALIBRATION	AGENTS/OTTO/CLAUDE.md	196	**Protect CROSS-DOMAIN +
+5	Inbox drained at every startup (old rule dead)	AGENTS/OTTO/CLAUDE.md	114	At every startup, whoever opened the session
+5	Stub scripts retired to archive	AGENTS/OTTO/CLAUDE.md	282	The two manual-check stubs were retired to `archive/` 2026-10-14
+5	Charter footer v3.3	AGENTS/OTTO/CLAUDE.md	521	*OTTO CLAUDE.md **v3.3** | 2026-12-02
+6	BOTTOM LINE	AGENTS/OTTO/STATUS.md	136	Fraud-leg 🔴🔴 / systemic legs DISCONFIRMED
+6	LAST_COMPLETION s055 rewritten after Will's question	AGENTS/OTTO/LAST_COMPLETION.md	2	rewritten 08:51 ET after Will's process question found them stale
+6	MEMORY LAST SESSION s055	AGENTS/OTTO/MEMORY.md	38	## LAST SESSION — s055, 2026-12-02
