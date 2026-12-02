@@ -44,9 +44,9 @@ plus a new boot step after 5a:
 
 Not in this edit: root session-end step 1e names `AGENTS/<YOU>/workbook/CATALYSTS.tsv`; OTTO's is `docket/CATALYSTS.tsv`. That is root-side (PROME offered to take it).
 
-## Second edit, drafted 2026-12-01 21:4x ET: NOT APPLIED (PROME result read 2 of ,  § "Result read of ef08c2771b")
+## Second edit, drafted 2026-12-01 21:4x ET: NOT APPLIED (PROME result read 2 of `ef08c2771b`, `PROME/reports/2026-12-01_otto-tuneup/CHARTER_READ.md` § "Result read of ef08c2771b")
 
-Every old text below was checked to occur exactly once in the live charter at . One word from Will applies all of it; for item 3 he picks the default or the alternative.
+Every old text below was checked to occur exactly once in the live charter at `ef08c2771b`. One word from Will applies all of it; for item 2.7 he picks the default or the alternative.
 
 ### 2.1 B2 completion + read-only exemption (INBOX paragraph)
 
