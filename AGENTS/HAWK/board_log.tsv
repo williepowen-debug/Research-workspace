@@ -684,3 +684,8 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-01T05:03:00+00:00	SIG-W-20261130-031	noted	INBOX_WALTER	Read whole; pause-market window check (nothing found 10:30-13:30 ET) logged with ORACLE packet KB-HAWK-575.
 2026-12-01T05:03:00+00:00	SIG-W-20261201-011	acted	INBOX_WALTER	Read whole; DORRA and tug hits KB-HAWK-572 (FALCON graded); Israel request, Trump condition, threats KB-HAWK-575; Houthi proposal, Bank Sepah, rial KB-HAWK-576.
 2026-12-01T05:03:00+00:00	SIG-W-20261201-014	acted	INBOX_WALTER	Read whole; LEADER 11/27 KB-HAWK-572 double-count note (possible match to IRGC 11/27 claim, not summed).
+2026-12-02T13:39:00+00:00	SIG-W-20261201-020	acted	INBOX_WALTER	Read whole; IRGC 12/1 three-tanker mine claim taken as CLAIM ONLY on FALCON's KB-594..597 (grade 12/04); KB-HAWK-580.
+2026-12-02T13:39:00+00:00	SIG-W-20261201-023	noted	INBOX_WALTER	Read whole; oil +4.5% intraday on the claims is BRENT's; used as price-side datum in the card 042 scenario read, KB-HAWK-580.
+2026-12-02T13:39:00+00:00	SIG-W-20261201-024	acted	INBOX_WALTER	Read whole; correction COR-20261201-02 receipted NO-OP (HAWK never carried the ladder-item-2 line).
+2026-12-02T13:39:00+00:00	SIG-W-20261201-042	acted	INBOX_WALTER	Read whole; HAWK scenario read answered in KB-HAWK-580 and STATUS 12/02; decoupling view not re-scored (graded at Ghawar night 7).
+2026-12-02T13:39:00+00:00	2026-12-01_from-ORACLE_iran-pause-recovery	noted	INBOX_DIRECT	Read whole; pause-market recovery and blockade-end drift logged in KB-HAWK-580 (combo); no ask.
