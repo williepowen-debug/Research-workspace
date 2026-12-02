@@ -2,7 +2,7 @@
 
 ## Next session
 
-**Orient and await Will.** December 1 evening OTTO review is delivered; no CATO implementation is assigned. [Review and reproducible checks](runs/2026-12-01_2142_otto-architecture-review.md): prior OT1 CLOSED; remaining tool/content recommendations and pending WQ-802 second edit stay with their owners. Follow-up starts with changed evidence and the saved counterexamples. Earlier context refresh and startup cleanup remain delivered; retain the approvals below.
+**Orient and await Will.** December 2 launcher regrouping is implemented and published: 53 entries in 11 categories, KREW/QUBE together; reopen the app. HENRY/BOND thread advice is delivered; owner follow-through is not a CATO assignment. [Latest delivery and discussion limits](TASK_INDEX.md#december-2--launcher-and-desk-thread-advice). Earlier OTTO review, context refresh and startup cleanup remain delivered; retain the approvals below. Follow-ups start with changed evidence and saved counterexamples, not a new audit.
 
 **Current judgment (December 1):** the system is producing useful research that challenges its own interpretations; demonstrated trading edge and reliable first-pass briefing remain unproved. Prefer completing and using existing work over adding machinery. This is CATO's advice, not a new ruling or recurring evaluation. Will wants the understandable story and consequential uncertainty, not a catalogue of qualifications.
 
