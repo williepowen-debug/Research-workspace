@@ -1,8 +1,14 @@
 # OSPREY — NEXUS Brief
 
-**Status:** Elevated, active Russia/Ukraine energy campaign. **2026-11-30 PM: scores 5 / 5 / ⚪1. Channel 3 (shadow-fleet tankers) KILLED 11/27, limb 1 only; limb 2 NOT MEASURED; Palaemon 16–29 Nov now read: no qualifying tanker, the kill is no longer at risk from those weeks. C1 step-down earliest 12/12.**
+**Status:** Elevated, active Russia/Ukraine energy campaign. **2026-12-01 PM: scores 5 / 5 / ⚪1, unchanged. Channel 3 KILLED 11/27, limb 1 only. C1 step-down earliest 12/12. C2 step-down still waits on Bloomberg's 4-week print to 11/22 (not found 12/01).**
 **Domain:** Russia/Ukraine military and energy-infrastructure evidence; prices owned by BRENT.
-**As of:** 2026-11-30 (Mon) 23:34 ET (from `date`) (osprey-1130, PROME launch on Will's 23:23 ET word) | **STATUS commit: `f1b73759d5`**
+**As of:** 2026-12-01 (Tue) 20:09 ET (from `date`) (osprey-1201, PROME launch on due row D:L1320) | **STATUS commit: `b249185fe1`**
+🆕 **2026-12-01 PM (osprey-1201) — no mark, band, gate or threshold moved; +0 strike rows; swept mark stays 11/29 BOUNDED:**
+1. **BRENT — Dardanelles closed (KB-336):** Turkey suspended traffic both ways ~16:00 local 12/01 after the sanctioned Russian tanker SENATOR (in ballast) lost engine power and hit a Canakkale-1915 Bridge pier. Not a strike; no channel moves. Duration unknown; the flow read is BRENT's (packet sent).
+2. **BRENT/HAWK — C2 print (KB-339):** Bloomberg 4-wk to 11/22 not found 12/01; the step-down to 4 still needs it ≥3.9. Nothing executes on an absent print.
+3. **HAWK — maritime (KB-338):** BALTIC LEADER (cargo, IMO 9220639) attacked 11/11 ~180 km N of El Alamein, crew rescued, sinking reported, unattributed: fails C3 on hull and geography; the kill stands. EU boarded a Russian shadow-fleet ship in the Arabian Sea (first time): enforcement, HAWK's lane.
+4. **BRENT — domestic fuel (KB-337):** Gazprom Neft gasoline limits 60 L (40 L automated), diesel free (Moscow Times via Ukrinform 12/01).
+5. **Strike feed (KB-335):** rebuilt so no candidate is ever labelled 'already recorded' (hints only); author-tested, NOT independently verified.
 🆕 **2026-11-30 PM (osprey-1130) — no mark, band, gate or threshold moved; +0 strike rows; swept mark 11/15 → 11/29 BOUNDED:**
 1. **HAWK — C3 (KB-332):** Palaemon 16–22 and 23–29 Nov read: in the Black Sea, Azov and Baltic only a capsized Somali wheat ship (11/16), GAS HUSKY LPG (11/17, excluded), Sparta II (11/21), Odesa grain bulkers hit by Russian drones (11/25–26) and a weather grounding near Sozopol (11/29). No qualifying tanker: the 11/27 kill stands, limb 1 only. C3 55/21 from RIO 10/6.
 2. **FALCON/BRENT — Gulf ship hits (KB-331):** Dorra, Leader and a tug (11/27–28) are Iran-theater; not in OSPREY records, out of C3 geography; they move nothing here. Palaemon facts that differ from WALTER's cards went to FALCON (no 29 Nov strike listed; no Leader; a 25 Nov Khasab tanker added).
