@@ -76,3 +76,66 @@ Counts: blocking 2, minor 10.
 - PROME's two reads (`PROME/reports/2026-12-01_otto-tuneup/`): content not read.
 - Whether `ledger_staleness.py` discovers HOLMAN_MONTHLY.tsv by default (OTTO has no `workbook/LEDGER_GLOB`). I saw the default-glob help text but did not run it. INFERRED covered.
 - I did not run claim_check.py, read_cap_check.py or any script. MAINTENANCE.md's own byte size and read status were not checked, beyond the fact that it is not a boot read.
+
+---
+
+# Result read of ef08c2771b
+
+Scope: `git show ef08c2771b -- AGENTS/OTTO/CLAUDE.md` and the charter at that commit, read-only. The parent is f3072fc1f4, and CLAUDE.md is identical between 10ee1e09d9 and f3072fc1f4 (`git diff --stat` is empty). The applied text matches option A in `research/2026-12-01_tuneup/CHARTER_DRAFT_WQ802.md` at f3072fc1f4 word for word, including B1 and m1 to m4. VERIFIED.
+
+## Verdicts
+- **B2: NOT FIXED (narrowed).** The trigger can now be read only one way: every session drains. The completion half can still be read two ways, and nothing at closeout carries it (R2 below).
+- **B1: NOT FIXED (half fixed).** The board_log row is back on the boot path and the columns match. Step 6 still sends every file to `inbox/processed/`, which is wrong for the WALTER lane (R3).
+- **New blocking: the restored pull stop conflicts with root (R4).**
+- Pointer fixes m1 and m2: FIXED. The m3 sentence is improved but still over-claims (minor).
+
+## (1) B2: who must do what
+| Session | What the text requires |
+|---|---|
+| Opened by the operator, no task | Full startup sequence. At step 5b: run the census on both lanes, name the count and senders in the report, process every packet per the protocol. The drain happens before step 6, the report. |
+| Spawned by the coordinator for a named task | The specific-task shortcut applies: STATUS.md, then the task, then step 5b (list and drain), and the hand-off names anything left undrained. |
+| Spawned with no task | Same as the operator-opened session ("whoever opened the session"). |
+
+How the three texts compare:
+- INBOX paragraph (line 115): "At every startup, whoever opened the session, list both lanes … (boot step 5b), and process every packet in both … a session opened for a specific task does that task first, then drains the inbox, and its hand-off names any packet it left undrained."
+- Step 5b (line 105): "list both lanes … name the count and senders in the report; process each packet … after the session's task if it has one."
+- Shortcut (lines 110 to 111): "go direct after step 1 (load STATUS.md) and skip the rest of the sweep for now; the inbox drain (step 5b) still runs after the task, and the hand-off names any packet left undrained."
+
+They agree on drain-after-task. They do not agree exactly on two points:
+
+- **R1 (minor), when a task session lists.** The INBOX paragraph says the listing happens "At every startup". Step 5b defers only the processing ("process … after the session's task") and keeps the listing in the report. The shortcut defers all of step 5b, listing included ("skip the rest of the sweep for now"). So a task session either reports the inbox count at boot or only after the task, depending on which text it follows. Nobody skips the listing entirely: it happens after the task at the latest. VERIFIED (text). Fix: in the shortcut, write "the inbox listing (step 5b) still runs now; the drain runs after the task".
+- **R2 (BLOCKING), "names any packet it left undrained".** The clause gives no condition. Reading A: draining is mandatory, and naming is only for packets the session could not reach before it ended. Reading B: naming discharges the duty, so a task session may leave packets on purpose. These lead to different actions, and Will's ruling ("drain the whole inbox") supports only A.
+- The Closing Protocol, which runs "at EVERY session end", has no inbox step. Step 6 lists the LAST_COMPLETION fields (STATUS / CHANGED / RESULT / GAPS / WILL_NEEDS / FOLLOW-UP) and says nothing about undrained packets. So a long task that goes straight to closeout meets no reminder to drain or to write the hand-off line. The duty lives only in text the session read at boot. "After the task" can therefore end with neither the drain nor the line. VERIFIED (grep: no inbox or drain mention in lines 129 to 223).
+- Fix: in the INBOX paragraph, "…names any packet it could not drain before the session ended". At the top of closeout step 6: "If the inbox census is not zero, finish the drain now, or list each undrained packet under FOLLOW-UP."
+- **R5 (minor), read-only spawned instances.** "whoever opened the session … process every packet" makes no exception for a read-only spawned instance. Under BOARD_CONSUMPTION_SPEC §3.5.2, such an instance "MUST NOT move it to `processed/`", and PROME's charter repeats this for its read-only pre-fetch spawns. Fix: add "(a read-only spawned instance lists but does not mark consumed, spec §3.5.2)".
+- **R6 (minor), relative path.** The census command in step 5b and the INBOX paragraph is the relative `python3 PROME/tools/inbox_census.py OTTO`. The tool's usage line says "(repo-root or PROME/ cwd both fine)", and root's launch example is `cd AGENTS/<NAME> && claude`, so the command fails from OTTO's own folder. Every other command in the charter uses `"$(git rev-parse --show-toplevel)/…"`. INFERRED (not run).
+
+## (2) B1
+- On the boot-read path: yes. Step 6 (line 123) reads "write one row per packet to `board_log.tsv` (timestamp, signal id, disposition, source, notes), then move … A packet is consumed only when both are done". There is also a new Doc Ownership row (line 283). VERIFIED.
+- Columns: the actual header is `timestamp_read	signal_id	disposition	source	notes` (`git show ef08c2771b:AGENTS/OTTO/board_log.tsv | head -1`). All five match in order. "timestamp" is short for `timestamp_read` (minor naming only).
+- **R3 (BLOCKING), wrong lane.** Step 6 says "move the file from `inbox/` to `inbox/processed/`". Spec §1 (lines 22 to 34) defines consumed as "logged a disposition in its `board_log.tsv` **and** moved the handoff file to `inbox/WALTER/processed/`". Step 5b now makes the desk drain the `inbox/WALTER/` lane explicitly. A WALTER card handled by the letter of step 6 lands in the wrong folder and does not meet the definition step 6 itself cites. Practice follows the spec: at ef08c2771b, `inbox/WALTER/processed/` holds 67 files, against 3 `SIG-W` files in `inbox/processed/`. VERIFIED. Fix: "then move it to the `processed/` folder of its own lane (`inbox/WALTER/processed/` for WALTER cards, `inbox/processed/` for direct packets)".
+
+## (3) Pull stop (R4, BLOCKING)
+- Text (line 75): "Do NOT pull if other desks have uncommitted work outside `AGENTS/OTTO/`. **If the pull is blocked or skipped, proceed on local state and note it in the boot report**".
+- Root says "Pull at session start" (CLAUDE.md line 74). `GIT_WORKTREE_PROCEDURES.md` § Before pulling, step 2, says "**The dirty-owner stop is Git's own refusal.** … If the blocking files are another agent's: STOP; … continue on your current checkout, `git fetch origin` and read from `origin/master`; pull again after they commit."
+- OTTO's clause skips the pull whenever any other desk has dirty files, whether or not Git would refuse. On a shared tree with live sessions that is the usual state, so the clause turns a root "pull at session start" into a routine skip. It is more than stricter: it overrides a root requirement in the common case. INFERRED that the tree is usually dirty; it was clean at the start of this review.
+- When skipped, the text says only "proceed on local state". It loses root's fetch-and-read-`origin/master` route and its "pull again after they commit", so the desk boots on stale repo state with no retry.
+- It is also unclear whether the stop applies to closeout. Root session-end step 3 non-ff recovery is itself a `git pull --rebase --autostash`, and the stop sits only in boot step 0, so it reads as boot-scoped. That is not stated.
+- This was the pre-batch baseline's rule (base lines 75 to 76), restored. The conflict is old, not new. Whether Will's "Okay A" covered m4 is UNKNOWN: the draft listed the minors as "same edit", and its header now says "with B1 and m1 to m4".
+- Fix: drop the clause, or replace it with "When Git refuses because of another desk's files: do not stash or commit them; `git fetch origin`, read `origin/master`, and retry after they commit (root Before pulling, step 2)."
+
+## (4) Pointer fixes
+- m1 (line 470): "the routing conflict (now in `MAINTENANCE.md` § 2026-12-01 charter history)". It resolves: the heading occurs once and holds the How-to-Signal correction note. True. VERIFIED.
+- m2 (line 210): "LAST_COMPLETION.md FOLLOW-UP". `LAST_COMPLETION.md` line 7 starts `FOLLOW-UP:`, and closeout step 6 names the field. Resolves. VERIFIED.
+- m3 (line 497): "one row per file with an owner role …; the folders `research/`, `sources/`, `inbox/`, `archive/` and `registry/` hold dated records and have no row." This is better but not fully true. `outbox/` is a folder with no row and is not named. `workbook/PANEL_10D_SCHEMA.md` and the six `workbook/STATUS_archive_2026*.md` files have no row and sit outside the named folders. `scripts/` is a folder that does have a row. `registry/corrections_receipts.tsv` is a live receipts ledger, not a dated record. Minor. Fix: "…have no row, nor do `outbox/`, `workbook/PANEL_10D_SCHEMA.md` and the `workbook/STATUS_archive_*` snapshots".
+- STATUS_COLD row (line 260): "not a boot read; hot STATUS wins". This restores my earlier M5(b). VERIFIED.
+
+## (5) Every CLAUDE.md line that changed
+The full diff has 11 hunks. Line 3 (header stamp), boot step 0, new 5b, the shortcut, the INBOX paragraph, inbox step 6, closeout step 8 FOLLOW-UP, the +STATUS_COLD row, the +board_log row, the Thresholds pointer and the File Structure sentence. All are declared items plus the header stamp. Nothing undeclared changed in the charter. VERIFIED. Outside the charter, the same commit changed the MAINTENANCE.md entry (+4 lines) and the CHARTER_DRAFT_WQ802.md title line ("NOT APPLIED" became "option A APPLIED … with B1 and m1 to m4").
+- **R7 (minor), stamps disagree.** The header was updated to name WQ-802 A. The footer (line 516) was not: it still reads "items 7, 8, 9, 13 and 15 on Will's word; inbox rule changed". The version is v3.2 in both, but the two summaries now differ.
+
+## (6) Size
+`git cat-file -s ef08c2771b:AGENTS/OTTO/CLAUDE.md` = 45,407 B, which matches the commit message and is 4,593 B under the 50,000 B ceiling. VERIFIED.
+
+## Not checked (this round)
+I did not run inbox_census.py or any WALTER consumption tool against the lane question. I did not check whether Will's "Okay A" covered m1 to m4, so that is UNKNOWN; I did not open OTTO's window record. The MAINTENANCE entry was only skimmed (its first 700 characters): it makes no claim to verification in the part read.
