@@ -27,6 +27,7 @@
 | 🟠 Wed Dec 9 2026 | FOMC decision (Dec 8-9, SEP meeting) | Rate, dots, dissents | Fed path for the yen differential and 12/18 *(OBSERVED, Fed calendar)* | SAM,HENRY,LIQUID |
 | 🟡 Thu Dec 10 2026 | JGB 5Y auction | BTC, tail | Descriptive *(OBSERVED)* | SAM |
 | 🟡 Thu Dec 10 2026 | US CPI, November, 08:30 ET | Headline / core | Descriptive; US leg of the differential *(date SECONDARY: BLS 403 to automation; re-verify)* | SAM,HENRY |
+| 🟠 Sat Dec 12 2026 | Diet session end: food consumption-tax cut bill in the Upper House | Upper House vote, a Lower House two-thirds override, or carry-over | Unfunded ~¥10T over two years; passed the Lower House 11/6 *(session end and Upper House arithmetic SECONDARY)* | SAM,BOND |
 | 🟠 Mon Dec 14 2026 | BOJ Tankan (Dec.), 08:50 JST | Large-manufacturer DI, price and wage expectations | Input to the 12/18 decision *(OBSERVED, BOJ calendar)* | SAM |
 | 🟡 Wed Dec 16 2026 | Japan trade balance, November, 08:50 JST | Balance, crude volume, ME crude share | Volume not value; ME share 79.6% in October *(OBSERVED, Customs)* | SAM,BRENT |
 | 🟠 Thu Dec 17 2026 | JGB 20Y auction (MPM day 1) | BTC, tail vs frozen bars | 20Y 10/20 FIRM, 11/18 SOFT *(OBSERVED)* | SAM,BOND |
@@ -36,6 +37,7 @@
 | 🟡 Thu Dec 24 2026 | JGB 2Y auction | BTC, tail | Front end after the decision *(OBSERVED)* | SAM,LIQUID |
 | 🟡 Fri Dec 25 2026 | Tokyo CPI, December | 2025 base | *(OBSERVED)* | SAM |
 | 🟡 Mon Dec 28 2026 | BOJ Summary of Opinions, December MPM | Board views on pace | *(OBSERVED)* | SAM |
+| 🟠 ~Fri Dec 25 2026 | FY2027 draft budget and MOF JGB issuance plan (date NOT announced) | Total and super-long issuance vs FY2026 plan | Long-end supply path *(date INFERRED: late December; re-date when announced)* | SAM,BOND,LIQUID |
 | 🔴 Wed Dec 30 2026 | MOF monthly intervention total (11/27 to about 12/25), date est. | Yen-buying amount | Zero = none in window; RED CH-012 grades on the Dec-30 close *(date and window INFERRED)* | SAM,PROME,BOND,LIQUID |
 | 🟠 Mon Jan 25 2027 | NBIM/GPFG bond-index restructure — expert-group report due (JGB weight 4.6% -> 7.4%) | Does the expert group endorse the JGB leg? Any mandate language on phasing | PROPOSAL, not executed flows: JGB benchmark 4.6% to 7.4%; no tenor-specific allocation or implementation date established. Earlier nothing-lands-in-2026 inference withdrawn. | SAM, BOND, LIQUID |
 

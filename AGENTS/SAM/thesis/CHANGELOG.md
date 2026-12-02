@@ -8,6 +8,10 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-12-02 (17:53 ET) — TIMELINE addendum + PREDICTIONS (v1.7 unchanged)
+
+Old view: paths to 12/18 70 / 15 / 15, December unscored. New view: 75 / 10 / 15 on the 2026 intervention playbook (operations need a short-yen crowd and a reason beside the level; neither present); SAM-43 registered at 85% (BOJ hike above 1.25% by 12/31 JST). Fiscal line corrected: the food-tax bill passed the Lower House 11/6. No threshold or thesis change.
+
 ## 2026-12-02 (17:01 ET) — TIMELINE only (v1.7 unchanged)
 
 TIMELINE: new block 12/2. Old view: December about 80% vs Totan 87%; intervention leg LIVE on the 12/1 close, no official remark dated 12/1. New view: December about 85% (unscored) vs Totan 95%, a hold is now the surprise; Katayama 12/2 'decisive action if the situation demands it' graded as words at the 4/24 rung (not the 4/30 rung that preceded the April-May operation); leg LIVE, not FIRED; forward paths to 12/18 hike-no-op ~70 / op-before ~15 / hold ~15 (unscored). No threshold, prediction or thesis change. → `research/outputs/2026-12-02_evening/READ.md`.
