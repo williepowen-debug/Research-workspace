@@ -1079,3 +1079,7 @@ funding (Jul 4 — BBB spreads tightened, issuance robust) and bank contagion (A
 ## 30. December1 s053 rotation (verbatim; hot STATUS wins)
 
 > **s051 (12/01):** Exeter October 10-Ds filed 12/01: **OTTO-36 FALSIFIED** (mean 21.00 vs 25.00, Brier 0.4225); Exeter recovery 🟠 → 🔴; OTTO-34 95% on its pinned ~12/30 filing (ML-403/404). Evening sweep on Will's go: **EART 2026-5 on file** (halt candidate retired); **FB first Ch.7 reports** (cash $177.3M at 10/31); **Vroom's $200M Facility Two lapsed 9/30**, no lender exit found; **Verita blocks this box (Cloudflare 403)**, so Tricolor's 11/30 sales-deadline outcome is UNREAD. OTTO-07/-12/-31 held, OTTO-11 STUCK. No score moved; composite 32. ML-403 to 412; `research/2026-12-01_sweep/READOUT.md`. Earlier pointers cold §29.
+
+## 31. December1 s054 rotation (verbatim; hot STATUS wins)
+
+> **s052 (12/01, evening):** desk tune-up with PROME and DAEDALUS; no score moved, composite 32. Tricolor 11/30 vehicle-sales deadline passed with no extension motion on the docket (Will's own-browser export; outcome of sales UNKNOWN; ML-413). Shelf monitor re-run 21:38 ET: 8/8 shelves have a 2026 vintage (ML-414). Charter v3.2 plus WQ-802 A (inbox drained at every startup); a second WQ-802 edit is drafted, NOT applied, awaiting Will (`research/2026-12-01_tuneup/CHARTER_DRAFT_WQ802.md`). WINTERKORN memory under cap; its 12/04 spawn brief must forbid Verita.
