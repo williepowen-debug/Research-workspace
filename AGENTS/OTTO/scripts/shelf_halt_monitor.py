@@ -40,10 +40,13 @@ INTERPRETATION CORRECTION (2026-10-25, OTS-11):
   or establish uninterrupted/current access. The emitted verdict/schema and
   probe logic are preserved; detector redesign is outside this text repair.
 
-Usage:
-  .venv/bin/python3 AGENTS/OTTO/scripts/shelf_halt_monitor.py            # current-year vintage existence
-  .venv/bin/python3 AGENTS/OTTO/scripts/shelf_halt_monitor.py --year 2026 # explicit vintage year
-  .venv/bin/python3 AGENTS/OTTO/scripts/shelf_halt_monitor.py --dry-run  # no ledger write
+Usage (changed 2026-12-01, DAEDALUS changelist item 4: DRY RUN IS THE DEFAULT):
+  .venv/bin/python3 AGENTS/OTTO/scripts/shelf_halt_monitor.py             # current-year probe, prints the row, writes nothing
+  .venv/bin/python3 AGENTS/OTTO/scripts/shelf_halt_monitor.py --year 2026 # explicit vintage year, writes nothing
+  .venv/bin/python3 AGENTS/OTTO/scripts/shelf_halt_monitor.py --write <path.tsv>  # append the row to a dated research file
+  --dry-run is still accepted and changes nothing. workbook/SHELF_ACTIVITY.tsv is FROZEN
+  (2026-09-02): --write refuses any file whose first line is a FROZEN banner, so a
+  routine run can no longer append a live row to frozen history. Allow 180 s (EFTS limits).
 """
 
 import json
@@ -164,23 +167,60 @@ def probe_shelf(stem, year, convention):
     return found
 
 
-def write_row(row, dry_run=False):
-    if dry_run:
-        print("\n  [--dry-run] ledger row NOT written:")
+def write_row(row, target=None):
+    if target is None:
+        print("\n  [dry run, the default] row NOT written (pass --write <path.tsv> to append it):")
         print("  " + "\t".join(str(row[c]) for c in COLUMNS))
         return
-    new = not LEDGER.exists()
-    with LEDGER.open("a") as f:
+    new = not target.exists()
+    with target.open("a") as f:
         if new:
             f.write("\t".join(COLUMNS) + "\n")
         f.write("\t".join(str(row[c]) for c in COLUMNS) + "\n")
 
 
+def parse_args(argv):
+    """Refuse unknown flags, missing values and a FROZEN write target BEFORE any query.
+    Returns (rc, year, target); rc None means proceed."""
+    year, target, i = datetime.now().year, None, 0
+    while i < len(argv):
+        a = argv[i]
+        if a in ("--help", "-h"):
+            print(__doc__.split("Usage", 1)[1] if "Usage" in __doc__ else __doc__)
+            return 0, year, target
+        if a == "--dry-run":
+            i += 1
+            continue
+        if a in ("--year", "--write"):
+            if i + 1 >= len(argv) or argv[i + 1].startswith("--"):
+                print(f"shelf_halt_monitor.py: REFUSED: {a} needs a value; nothing queried, nothing written", file=sys.stderr)
+                return 2, year, target
+            v = argv[i + 1]
+            if a == "--year":
+                if not v.isdigit():
+                    print(f"shelf_halt_monitor.py: REFUSED: --year needs a 4-digit year, got {v!r}; nothing queried, nothing written", file=sys.stderr)
+                    return 2, year, target
+                year = int(v)
+            else:
+                target = Path(v).resolve()
+                if target.exists():
+                    with target.open(encoding="utf-8") as f:
+                        first = f.readline()
+                    if first.lstrip("# ").upper().startswith("FROZEN"):
+                        print(f"shelf_halt_monitor.py: REFUSED: {target.name} is FROZEN (line 1: {first.strip()[:60]!r}); "
+                              f"write to a dated research file instead; nothing queried, nothing written", file=sys.stderr)
+                        return 2, year, target
+            i += 2
+            continue
+        print(f"shelf_halt_monitor.py: REFUSED: unknown argument {a!r}; nothing queried, nothing written. Run --help.", file=sys.stderr)
+        return 2, year, target
+    return None, year, target
+
+
 def main():
-    dry_run = "--dry-run" in sys.argv
-    year = datetime.now().year
-    if "--year" in sys.argv:
-        year = int(sys.argv[sys.argv.index("--year") + 1])
+    rc, year, target = parse_args(sys.argv[1:])
+    if rc is not None:
+        return rc
     control_year = year - CONTROL_YEAR_OFFSET
     run_ts = datetime.now().strftime("%Y-%m-%dT%H:%M:%S")
 
@@ -246,8 +286,8 @@ def main():
 
     print(f"\n  VERDICT: {row['verdict']}")
     print(f"  {note}")
-    write_row(row, dry_run)
-    print(f"\n  {'(dry run — nothing written)' if dry_run else f'Appended to {LEDGER.name}'}\n")
+    write_row(row, target)
+    print(f"\n  {'(dry run, nothing written)' if target is None else f'Appended to {target}'}\n")
     return 0
 
 

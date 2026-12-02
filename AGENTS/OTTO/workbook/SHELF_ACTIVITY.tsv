@@ -3,6 +3,8 @@
 # Single-run probe (run_ts 2026-07-25, verdict NO HALT — 8/8 validated shelves issued in 2026).
 # Cadence: EVENT-DRIVEN — re-run scripts/shelf_halt_monitor.py when OTTO-07 (>=1 subprime ABS shelf halts
 #   issuance, OPEN 15%, resolve 2026-12-31) needs a fresh reading, or on any reported shelf withdrawal.
+#   (2026-12-01, s052: the script now dry-runs by default and refuses to write to this FROZEN file; a fresh
+#   reading, incl. the 12/31 OTTO-07 grade, is written with --write to a dated research path, never here.)
 # Named in STATUS.md SIGNAL DASHBOARD (Subprime ABS shelf activity row) as of 2026-09-02 — DAEDALUS
 #   staleness sweep #4 / PAT-095 asked for re-run-or-declare-or-freeze; OTTO declares FROZEN + EVENT-DRIVEN.
 # Why frozen and not re-run: OTTO-07 sits at 15% after the 8/8 measurement moved it 55 -> 15; a monthly
