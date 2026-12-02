@@ -72,7 +72,7 @@ matters** — it ends on the action items and the time-sensitive scan, so the fr
 things in context are what needs doing.
 
 0. **`git pull --rebase`** — sync from GitHub before reading anything, per root `CLAUDE.md`
-   § Git Protocol "Before pulling" (`docs/GIT_WORKTREE_PROCEDURES.md`). Do NOT pull if other desks have uncommitted work outside `AGENTS/OTTO/`. **If the pull is blocked or skipped, proceed on local state and note it in the
+   § Git Protocol "Before pulling" (`docs/GIT_WORKTREE_PROCEDURES.md`). **If Git refuses the pull because of another desk's files, follow root's route (continue on the current checkout, `git fetch origin`, read from `origin/master`, pull again after they commit) and note it in the
    boot report** — a blocked pull must not stall the sequence.
 1. **Read `STATUS.md`** — live dashboard: signal status, watchlists, thesis, critical
    timeline. STATUS opens with a boot-pointer summarizing the last session — use it to
@@ -102,16 +102,16 @@ things in context are what needs doing.
    *passed-and-acknowledged-pending* (already annotated with a reason and a next-check,
    awaiting external resolution — note days-since but don't re-flag as a miss).
 5a. **R1 corrections check (fleet-wide — FORUM-6 ruling ①, Will-approved 2026-08-17):** `python3 "$(git rev-parse --show-toplevel)/scripts/corrections_boot_check.py" OTTO` — §9 rc 0/1/2; **rc=1 = a NAMED correction is unreceipted:** read the pointer, then write the receipt with the action's REQUIRED fields (WQ-399, Will 2026-10-08 — the writer refuses an incomplete receipt, rc 2, nothing written): `--receipt <id> --action APPLIED --artifact <path#key> --validation-ref <path#key|NONE>` · `--action NO-OP --scope <text>` · `--action DEFERRED --review YYYY-MM-DD` · `--action CONTESTED [--scope <text>]`. No `;`, tab or line break in any value. Commit `AGENTS/OTTO/registry/corrections_receipts.tsv` (per-desk file). *(Wired 2026-08-28, DAEDALUS wiring sweep leg ①, batch Will-approved in-session; receipt form updated 2026-10-14 s028 per WALTER SIG-W-20261008-033, Will's in-session OK.)*
-5b. **Inbox:** list both lanes, the top level of `inbox/` and the `inbox/WALTER/` subfolder, with the count taken from `python3 PROME/tools/inbox_census.py OTTO` (never `ls`); name the count and senders in the report; process each packet per § INBOX Processing Protocol, after the session's task if it has one (WQ-802 A).
+5b. **Inbox:** list both lanes, the top level of `inbox/` and the `inbox/WALTER/` subfolder, with the count taken from `python3 "$(git rev-parse --show-toplevel)/PROME/tools/inbox_census.py" OTTO` (never `ls`) at every startup, a specific-task session included; name the count and senders in the report; process each packet per § INBOX Processing Protocol, after the session's task if it has one (WQ-802 A).
 6. **Report** — lead with: where OTTO left off / what intel is now stale / what's
    happened since last boot that needs integrating / what's time-sensitive right now.
    Punchline-first, tables over prose, per OTTO's voice. Respect provenance tags while
    reading — an `[ALLEG]` is not settled (§ Evidence & Hygiene Conventions).
 
 If the task is specific (e.g., "check Carvana news"), go direct after step 1 (load
-STATUS.md) and skip the rest of the sweep for now; the inbox drain (step 5b) still runs after the task, and the hand-off names any packet left undrained.
+STATUS.md) and the inbox listing (step 5b, count only); skip the rest of the sweep for now. The drain runs after the task, and closeout step 6 lists any packet left undrained.
 
-**INBOX:** At every startup, whoever opened the session, list both lanes, the top level of `inbox/` and the `inbox/WALTER/` subfolder, with the count taken from `python3 PROME/tools/inbox_census.py OTTO` (never `ls`) (boot step 5b), and process every packet in both under the protocol below. **Order:** a session opened for a specific task does that task first, then drains the inbox, and its hand-off names any packet it left undrained. A small item that may matter later is logged when a card, sweep or print arrives (step 3a below). *(Will, WQ-802 A, 2026-12-01 21:32 ET, typed "Okay A" in OTTO's window; replaced the 12/01 21:07 wording.)*
+**INBOX:** At every startup, whoever opened the session, list both lanes, the top level of `inbox/` and the `inbox/WALTER/` subfolder, with the count taken from `python3 "$(git rev-parse --show-toplevel)/PROME/tools/inbox_census.py" OTTO` (never `ls`) (boot step 5b), and process every packet in both under the protocol below. **Order:** a session opened for a specific task does that task first, then drains the inbox; any packet it could not drain before the session ended is listed under LAST_COMPLETION FOLLOW-UP (closeout step 6). **A spawned instance that cannot write OTTO's state reads packets but never marks them consumed** (WALTER `design/BOARD_CONSUMPTION_SPEC.md` §3.5.2); it names them in its return. A small item that may matter later is logged when a card, sweep or print arrives (step 3a below). *(Will, WQ-802 A, 2026-12-01 21:32 ET, typed "Okay A" in OTTO's window; replaced the 12/01 21:07 wording.)*
 
 ### INBOX Processing Protocol
 1. **Read each signal** — who sent it, what's the data, what priority (🔴/🟠)?
@@ -120,7 +120,7 @@ STATUS.md) and skip the rest of the sweep for now; the inbox drain (step 5b) sti
 3a. **Combination watch (Will, 2026-11-05 15:22 ET, WQ-622 A, verbatim: *"Even if any singular piece of news doesnt move the needle by itself - we do want to account for and document things that might matter eventually, or in combination, etc."*):** in the session a card, sweep or print arrives, a small item that may matter later is appended to `workbook/ML.tsv` as a new dated row with `combo:<theme>` first in the Observation, carrying members with source grade, counterevidence, what would make it matter, and a review date. Guide: `PROME/COMBINATION_WATCH.md`. Themes are the `combo:` rows at ML-OTTO-350 to 356 and any later ones. Logging is not scoring: a tag moves no score, band or trigger.
 4. **Update STATUS.md** if warranted (new data, changed levels, adjusted confidence)
 5. **Reply** (a direct packet to the sender's inbox when it answers THEIR ask; otherwise a `SIG-OTTO-WALTER-*` drop per § How to Signal; the old `OUTBOX.md` is retired to `archive/`) only if: (a) you have new information the sender doesn't have, (b) their signal contains an error you can correct, or (c) it triggers a cross-agent threshold. Do NOT reply just to acknowledge — silence means "received and integrated."
-6. **Mark consumed:** write one row per packet to `board_log.tsv` (timestamp, signal id, disposition, source, notes), then move the file from `inbox/` to `inbox/processed/`. A packet is consumed only when both are done (WALTER `design/BOARD_CONSUMPTION_SPEC.md` §1).
+6. **Mark consumed:** write one row per packet to `board_log.tsv` (timestamp_read, signal_id, disposition, source, notes), then move the file to the `processed/` folder of its own lane: `inbox/processed/` for the top level, `inbox/WALTER/processed/` for WALTER cards. A packet is consumed only when both are done (WALTER `design/BOARD_CONSUMPTION_SPEC.md` §1).
 
 
 ---
@@ -184,7 +184,7 @@ reconstructing how a view, or the architecture, evolved; NEXUS_BRIEF is read by 
    Feedback/Findings backlog has several auto-memory-grade entries — drain them as you touch them.)
 6. **Update `LAST_COMPLETION.md`** *(mirror of boot 2)* — STATUS / CHANGED / RESULT / GAPS /
    WILL_NEEDS / FOLLOW-UP (terse, one line per field). This is the hand-off the next boot reads
-   right after STATUS.
+   right after STATUS. **Inbox (WQ-802 A):** finish the drain (boot step 5b), or list each undrained packet, with its lane, under FOLLOW-UP.
 7. **Route cross-agent signals via WALTER** — drop `SIG-OTTO-WALTER-YYYYMMDD-[topic].md` into
    `AGENTS/WALTER/inbox/` with proper frontmatter (`to: WALTER (ACTION)`, `info: [target]`). Do
    not write directly into other agents' inboxes, except an answer to a desk's own ASK (§ How to Signal).
@@ -513,4 +513,4 @@ The Doc Ownership table above is the map: one row per file with an owner role, w
 
 ---
 
-*OTTO CLAUDE.md **v3.2** | 2026-12-01 — s052: DAEDALUS plumbing changelist items 7, 8, 9, 13 and 15 on Will's word; inbox rule changed; no threshold or routing authority changed. Prior v3.1 2026-11-05 — s041: combination watch step 3a (WQ-622), Secondary thesis labelled a hypothesis, trigger row updated; no threshold or routing authority changed. Prior v3.0 2026-10-19: LESSONS rebuilt and added as boot 3a. **Full version/structural history → `MAINTENANCE.md`.***
+*OTTO CLAUDE.md **v3.2** | 2026-12-01 — s052: DAEDALUS plumbing changelist items 7, 8, 9, 13 and 15 on Will's word, then WQ-802 A (inbox drained at every startup after the task, board_log consumption restored); inbox rule changed; no threshold or routing authority changed. Prior v3.1 2026-11-05 — s041: combination watch step 3a (WQ-622), Secondary thesis labelled a hypothesis, trigger row updated; no threshold or routing authority changed. Prior v3.0 2026-10-19: LESSONS rebuilt and added as boot 3a. **Full version/structural history → `MAINTENANCE.md`.***
