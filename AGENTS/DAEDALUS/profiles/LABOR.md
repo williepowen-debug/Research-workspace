@@ -1,49 +1,151 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L5/H, sustain check owed at the next session. Trigger: FIRED on date and two content legs; whole refresh owed. Detail: `runs/2026-11-16_PR10/reader_B.md` § LABOR (e).
+# Agent Profile — LABOR
 
-> **Δ 2026-11-02 — bounded Production Review through fdfaee04b.** Read this body with the current LABOR row in `runs/2026-11-02_PRODUCTION_REVIEW_READER_B.md` § Additional registered perimeter / Compact per-desk findings and `upgrades/PRODUCTION_REVIEW_2026-11-02.md`. Named current facts there supersede prior delta claims; coverage limits and fired-trigger dispositions travel with them. Whole-profile vintage and body below are unchanged. Further structural work requires the existing firming touch; November 4 remains the post-cutoff review checkpoint.
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-# LABOR — DAEDALUS Comprehension Profile
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `CLAUDE.md`, `STATUS.md` · by head and structure: `CHARTER_DETAIL.md`, `TRADE.md`, `LESSONS.md`, `BUILD_DEBT.md`, `NEXUS_BRIEF.md`, `workbook/PREDICTIONS.tsv` (all rows' ID, confidence, status), `workbook/PREDICTIONS_SCOREBOARD.md`, `workbook/KB.tsv`, `workbook/PUBLISHED.tsv`, `workbook/PAYROLL_VINTAGES.tsv`, `docket/CATALYSTS.tsv`, the three live cards, `scripts/boot.py`, docstrings of `spine_check.py`, `card_required_check.py`, `card_partition_check.py`, `predictions_due.py`, `labor_data.py` · listed only: `archive/`, `domain/`, `sources/`, `inbox/` (incl. processed), `outbox/delivered/`, `docket/graded/`, `STATUS_DETAIL.md`, `BUILD_DEBT_CLOSED.md`
+**Staleness:** refresh when ANY fires — the charter's `## ` section list changes (fingerprint `893edb75` at cutoff) · the set of files named on boot steps B1, B3 and B4 changes (at cutoff: `CHARTER_DETAIL.md` `LESSONS.md` `STATUS.md` `STATUS_DETAIL.md` `workbook/PREDICTIONS.tsv` `workbook/PREDICTIONS_SCOREBOARD.md`) · a top-level file of `AGENTS/LABOR/` appears or disappears (at cutoff: BUILD_DEBT.md BUILD_DEBT_CLOSED.md CHARTER_DETAIL.md CLAUDE.md LESSONS.md NEXUS_BRIEF.md STATUS.md STATUS_DETAIL.md TRADE.md board_log.tsv) · LABOR's FLEET_MAP class or level changes (Market L5) · day clock: 60 days.
+*Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && echo "sections=$(grep '^## ' AGENTS/LABOR/CLAUDE.md | md5sum | cut -c1-8)"; echo "boot_named=$(grep -E '^B(1|3|4)\.' AGENTS/LABOR/CLAUDE.md | grep -oP '\x60[A-Za-z_/]+\.(md|tsv)\x60' | sort -u | tr '\n' ' ')"; echo "root_files=$(git ls-tree --name-only HEAD AGENTS/LABOR/ | grep -F . | sed 's#AGENTS/LABOR/##' | tr '\n' ' ')"; echo "map=$(grep -P '^LABOR\t' AGENTS/DAEDALUS/FLEET_MAP.tsv | cut -f2,3)"`
 
-> **⚠️ STALE — trigger verified 2026-10-21:** named calendar/content/owner-state trigger fired; see the per-desk trigger table in PR8. Backlog disposition checkpoint October 25; accepted whole-refresh order/scope (~October 29 cohort where assigned) and prior body vintage unchanged. Current verified delta: October 8 claims grade executed: v7/v13 downgraded; October 15 next grade retains 26/75. Current read-cap rotation_due=0. October 8 closeout-time read-cap receipt not independently re-run from its historical revision. Profile FIRED by October 7 clock and29-to26 composite move; LAB-18/19 still OPEN. Source/evidence: `upgrades/PRODUCTION_REVIEW_2026-10-21.md` and its named reader companion. This annotation supersedes conflicting current-state claims below only on these inspected facts; no whole-profile refresh or grade change is established by the annotation.
+---
 
-**Built:** 2026-06-29 · **Rewritten:** 2026-07-22 · **Refreshed (delta):** 2026-08-07 · **REFRESHED (parity assessment, 3-reader fan-out + artifact re-verification):** 2026-09-07 — record `runs/2026-09-07_LABOR_PARITY_ASSESSMENT.md` (ladder per-leg table, parity table, F1–F11) · **Class:** Market — head of the LABOR→CARL→REGINALD→HENRY chain · **L5 (H) since 7/25, HOLDS 9/7** · **Staleness (content-derived, greppable):** refresh when `workbook/PREDICTIONS.tsv` shows LAB-18 or LAB-19 at a terminal Status, when LABOR executes the WQ-179 (c) mode change (grep `STATUS.md` for `STATUS_DETAIL` in a grade row's ACTION cell), when the matrix total moves ≥3 points from 29/75, or >30d (2026-10-07) — whichever first.
+## 1. Identity
 
-## Identity in one line
-The fleet's labor-market engine and **falsification reference implementation**: frozen grading cards whose *commit timestamp is the freeze receipt* (5/5 cards 8/13→9/4 verified: 14 h–20 d lead, post-print diffs append-only), invalidation legs graded as separate lines, struck-not-deleted retirement, and pre-commitments honored **against its own book** — on 9/4 the card's headline call (T-03 fires on a flat 58.9 EPOP, ratified WQ-159) MISSED at 59.1 and LABOR recorded the loss, took zero score movement on a card cell it had never enumerated, and registered the un-registered claim as LAB-18 at 15% (L-28).
+| Field | Value | Evidence |
+|---|---|---|
+| Domain | U.S. employment: claims, payrolls, JOLTS, WARN, Challenger, staffing, federal workforce, geographic | `CLAUDE.md:3`, `:167-174` |
+| Class | Market (FLEET_MAP) | `FLEET_MAP.tsv` LABOR row |
+| Role | Early warning; head of the chain LABOR → CARL / REGINALD / LIQUID | `CLAUDE.md:4`; `NEXUS_BRIEF.md:4` |
+| Spawned by | PROME (spawned-mode boot card); also launched in its own dir | `CLAUDE.md:18-20` |
+| Thesis state at cutoff | Freeze ("low-fire, low-hire") thesis **stood down** 2026-11-06 when its own bull-side kill (freeze-thaw v2) fired; low-fire half holds. Composite 22/80 | `STATUS.md:3`, `:33`, `:87` |
+| Position | None; KELYA put expired 2026-08-21 | `TRADE.md:2`, `STATUS.md:91` |
 
-## The month since 8/7 (the delta core)
-84 own commits 8/7→9/4 (peaks 8/27 ×19, 8/28 ×18 — the orchestrated QCEW/Warsh/BLS-403 week). **Thesis:** matrix 32→31 (8/23, v11 on MARCO evidence) →**29/75** (8/28, v8 cut 4→2 on QCEW Band E −79K); LAB-08 walked 65→35→15→**4%** with the BLS-primary replication run by LABOR itself; 9/4 NFP +162K, July −23K revised to +21K, LF +683K — "the count layer is healing and I have to say so." **Structure:** STATUS hot/cold split 9/2 (BD-25, 53,375→24,332 B; `STATUS_DETAIL.md` 59,633 B, 14 verbatim blocks + 6 appends, correctly NOT a boot read) · LESSONS split 8/28 + rotation 2 on 9/4 (L-18/19/20 worked cases → archive) · `spine_check.py` B2a gate automated 8/23 and it fired live 8/27 · `PUBLISHED.tsv` `status` column (G3 CLOSED) · RECIPIENT PATHS table (G1 CLOSED 8/12) · WQ-175 FROZEN-ON-REVISABLE ratified 9/4 off LABOR's L-27 origin. **Read-cap:** the split bought two days — 4 rotations on 9/4 alone, STATUS 31,630 B (97%) + LESSONS 28,944 B (89%) today; WQ-179 escalation (rec (c)) rules 9/11.
+## 2. File anatomy
 
-## §3 Invalidation-surface inventory (PAT-088; kinds per PAT-077)
-| Surface | Kind | Vintage rule | State 9/7 |
+Tracked at cutoff: 410 files, 4,089,836 B.
+
+| Folder | Files | Bytes |
+|---|---|---|
+| (root) | 10 | 631,941 |
+| archive/ | 19 | 434,205 |
+| docket/ | 35 | 518,605 |
+| domain/ | 41 | 898,425 |
+| inbox/ | 245 | 672,947 |
+| outbox/ | 15 | 101,720 |
+| registry/ | 1 | 2,778 |
+| reports/ | 2 | 18,373 |
+| scripts/ | 15 | 176,296 |
+| sources/ | 14 | 93,258 |
+| tools/ | 5 | 47,679 |
+| workbook/ | 8 | 493,609 |
+
+| File | Holds | Bytes | Read when |
 |---|---|---|---|
-| §EXIT RULES Kill A (NFP ≥+200K ×3, REVISED, L-02) | STATE | in-content run | 0-of-3 — ⚠️ **bullet carries the Jul-2 run `214/148/129/57`; KEY THRESHOLDS carries 9/4's `31/21/162`** (G5 class, recurring — F4) |
-| §EXIT RULES Kill B (claims ≤185K ×5) | STATE+count | live counter | 0-of-5, graded 9/3 |
-| §EXIT RULES FREEZE-THAW v2 `LEG A AND (B OR C)` | STATE | dated 8/7 + live-state block | NOT FIRED 9/4, every leg graded (A short 86K after the L-02 recompute 303→248K; B short 0.1pp; C −18K) — **still the fleet-best falsification artifact** |
-| **Section date stamp** | — | — | ⛔ **NONE** — header reads "(recalibrated Jul 2)"; no `Kill rail re-derived:` line ⇒ L3 leg FAIL-grandfathered; `falsification_scan` cannot see it |
-| docket/graded/ frozen cards (9; 5 since 8/13) | EVENT | commit = freeze receipt | all consumed; **grade home inconsistent** — appended (claims, FOMC) / prepended (ISM) / **absent on the card** (QCEW, NFP) — F8 |
-| Band sets on the cards | STATE | pre-committed | **partition-defect class n≥3** (8/13 claims: 209,000–209,999 in no band — the roll-off pivot; NFP §3b U-3≤4.1×LFPR-UP; FOMC §3a/§3b) vs BD-21 booked n=2 — F3 |
-| PREDICTIONS.tsv LAB-01..19 | APPEND-ONLY | Date_Made + terminal vocab | 12 RESOLVED / 6 OPEN / 1 REHOMED; 0 overdue; re-marks in PROSE form (LAB-12 `8% (…AS-MADE 60%)`), not the WQ-112 bracketed machine form — F9 |
-| SCOREBOARD §A | APPEND-ONLY | as-made from git blob | 12 rows, 0.299, current to 8/7 (no resolution since); §C 15 gates |
-| C2-0 stale-high-confidence sweep | STATE | re-derived each run | re-run 9/2: zero rows trip (all OPEN <60%) |
-| INDEPENDENCE_MAP (9/4 NFP) | EVENT | frozen pre-print | witness-TYPE fence (CES/CPS/UI/ISM) — the attribution bar lifted 9/4 by type, not desk count |
-| LESSONS L-01..28 | APPEND-ONLY | dated, newest-at-top | L-16..28 all born of this arc; cold index order violates its own rule (F11) |
-| WQ-175 ② + L274 build (due 9/25) | EVENT | — | ⛔ **on no LABOR surface** (unopened 9/4 packet; no CATALYSTS row) — F5 |
+| `CLAUDE.md` | Charter, 310 lines, 13 `## ` lines (one is the outbox template at `:129`); spawned-mode card + B0–B6 / C1–C6 | 47,819 (ceiling 50,000) | every spawn |
+| `CHARTER_DETAIL.md` | Cold half of charter: origins, `h1119-*` blocks moved 11/19 | 25,120 | grep only, never boot |
+| `STATUS.md` | HOT half: matrix, KEY THRESHOLDS, predictions, EXIT RULES, calendar, pickup, bottom line | 24,391 (rotate ≥24,412) | B1 |
+| `STATUS_DETAIL.md` | COLD half: graded history, per-release evidence, rotated blocks | 335,872 | grep only |
+| `LESSONS.md` | 3 newest lessons full (L-35 to L-37) + cold rule index | 13,841 | B3 |
+| `NEXUS_BRIEF.md` | Tier-1 brief; CROSS-DOMAIN first, then VIEW, CALIBRATION, NEXT, FORWARD | 16,761 | NEXUS reads whole |
+| `TRADE.md` | §1 Transmission Signal Index (T-numbers), §2 KELYA, no marks | 7,325 | on demand |
+| `BUILD_DEBT.md` / `_CLOSED.md` | Live owed-code register (13 rows) / closed rows moved verbatim | 19,360 / 74,168 | C5 |
+| `board_log.tsv` | WALTER-card dispositions, v0.2 header | 67,284 | B5a |
+| `workbook/PREDICTIONS.tsv` | LAB-01..24, 9 columns | 47,534 | B4 / C2 |
+| `workbook/PREDICTIONS_SCOREBOARD.md` | §A as-made Brier book, Stats, §C 15 pre-write gates, §D | 38,649 | B4 |
+| `workbook/KB.tsv` | Append-only evidence, 13-col, through KB-LAB-289 | 304,101 | C3 |
+| `workbook/PUBLISHED.tsv` | Publisher ledger with `suppress_until` and `status` | 72,303 | C2, consumer_check |
+| `workbook/PAYROLL_VINTAGES.tsv` | ALFRED payroll vintage table, two-clock header | 5,722 | on demand |
+| `workbook/VX.tsv`, `FLOW.tsv` | FROZEN 2026-06-26 | 17,513 / 5,958 | never write |
+| `docket/CATALYSTS.tsv` | Catalyst source of truth, 8 columns, 14 rows | 11,503 | B2 / B5 |
+| `docket/GRADING_CARD_*.md` (3 live) | Frozen cards for 12/3 claims, 12/3 Challenger, 12/4 NFP | 37,293 | B5b |
+| `docket/graded/` | 28 consumed cards | in docket/ total | never re-enumerated |
+| `scripts/boot.py` + 5 sub-scripts | B2 orchestrator; also runs root `ledger_staleness.py` over `**/*.tsv` | 10,466 | B2 |
 
-## File anatomy (deltas vs 7/22 structure, which otherwise HOLDS)
-`STATUS.md` 31,630 B / 160 ln hot · `STATUS_DETAIL.md` 59,633 B cold (clean: zero boot references) · **`CLAUDE.md` 54,544 B = AT the 54,250 B single-read cap** (307 ln; auto-load exempt on the launch path, but the SPAWNED card says spawns Read it; 7 internal contradictions — F2; an 8th, "8 vs 10 frameworks", was STRUCK 13:3x on Codex review: 8 primary + 2 supplementary = 10) · **`NEXUS_BRIEF.md` 83,994 B / 149 ln: VIEW 38,385 B (46%) · CALIBRATION 13,240 · CROSS-DOMAIN 6,519 starting at BYTE 55,629 · NEXT 10,667 · FORWARD 10,472** — VIEW-first (amendment 12 unapplied), footer `:149` pin stale (F1) · `BUILD_DEBT.md` 27 live rows: 9 OPEN, 12 closed-class, 2 RETIRED, 2 DEFERRED; BD-14/BD-26 ✅-but-OPEN (G7 recurring — F6) · `PUBLISHED.tsv` 76 rows w/ status · KB 173 rows LIVE ok+0d, **no two-clock header** · VX/FLOW FROZEN-correct · `board_log` current 9/4 · `docket/CATALYSTS.tsv` 5 rows (no 9/25) · `outbox/` root empty, 15 delivered · `inbox/` 4 unread (9/4–9/6), `inbox/WALTER/` drained · no `LEDGER_GLOB`, no `registry/` (0 NAMED corrections ever). **Silent-middle count: ZERO.** Peer parity table → the run file §3.
+## 3. Per-dimension local representation
 
-## DO-NOT-TOUCH (all 15 of 8/7 HELD + 3 new)
-**Held:** CROSS-DOMAIN separation · Kill-A-on-REVISED (L-02) · U-3-jointly-with-LFPR (L-06) · predictions terminal vocab (`predictions_due.py` exact-match) · as-made scoring, never reconcile tsv Confidence to the scoreboard · frozen VX/FLOW · CATALYSTS source-of-truth · TRADE carries no marks · graded cards frozen, commit = receipt · superseded band blocks stay · the 0.64 stays in the mean · suppress_until rows expire, never cleared early · B2a `--verbose` mandatory · struck-not-deleted text is history · the Prior-stamp chain is the cuttable mass, receipts are not. **New:** 16. `STATUS_DETAIL.md` is COLD — never make it a boot read (it would acquire a budget it cannot meet at 59.6 KB). 17. The OPEN_ITEMS inventory form (9/3) is Will-asked, read-only, dated — do not "maintain" it; a new ask makes a new file. 18. The INDEPENDENCE_MAP witness-type fence (§2) is load-bearing for every downstream desk's "N legs" claim — extend it (CARL's 9/5 revision-variance point), never flatten it.
+| Dimension | Where it lives | Local form | Rich? |
+|---|---|---|---|
+| Thesis structure | `CLAUDE.md:10-12` key tension; `STATUS.md:3` status line; `STATUS.md:63-64` FED TRAP (pointer) | "Headline hiring recovery vs thin quality underneath" since 11/6; core tension text cold in DETAIL | yes, mostly cold |
+| Convergence / scoring | `STATUS.md:12-33` | 16 live vectors (v1–v17, v9 merged into v6), 5-point scale, total 22/80; every row carries its own drop/return letter | yes |
+| Invalidation / exit | `STATUS.md:83-91` § EXIT RULES | Kill A, Kill B, FREEZE-THAW v2 (FIRED), break-confirm; heading carries the C1 vintage-sweep stamp | yes |
+| Thresholds | `STATUS.md:37-57` § KEY THRESHOLDS; T-numbers in `TRADE.md` §1 | Metric · current with `obs` date · bands · state with computed distance | yes |
+| Predictions | `workbook/PREDICTIONS.tsv`; `STATUS.md:68-79`; scoreboard | 24 rows: 6 OPEN (LAB-08, 12, 18, 20, 22, 24), 17 RESOLVED (LAB-11 VOID inside), 1 REHOMED; as-made mean Brier 0.310, n=16 | yes |
+| Cross-agent routing | `CLAUDE.md:105-142` outbox + RECIPIENT PATHS; `:184-199` critical sends; `TRADE.md` §1 full table | SIGNALS → WALTER; analysis → recipient inbox; `outbox/` for PROME asks only | yes |
+| Data freshness | `CLAUDE.md:43-49` B2 / B2a; `spine_check.py` | parses STATUS `obs YYYY-MM-DD` tokens vs FRED | yes, automated |
+| Calibration discipline | scoreboard §C (15 gates), charter C2-0 and C2 two books | latest-mark forward-only vs first-call as-made | yes |
 
-## Owner-lane flags (ranked; packet routed 9/7 — F-numbers = run file §4)
-🔴 **F1** brief CROSS-DOMAIN beyond the read cap + amendment 12 unapplied + footer pin stale *(LABOR reordered same day — CROSS-DOMAIN now byte 3,535; footer pin + 84,780 B still open)* · 🔴 **F2** charter at the cap + 8 contradictions (Will-gated batch) · 🟠 **F3** band-partition class n≥3, BD-21 → mechanical exhaustion check before the Oct-2 freeze · 🟠 **F4** Kill A vintage split + no kill-rail stamp · 🟠 **F5** WQ-175 ②/L274 on no surface *(CLOSED same day: rows docketed, ALFRED table delivered `e96453b45`)* · 🟠 F6 BUILD_DEBT: two opposite discharge rules (`:10`/`:55`), 9 of 25 rows malformed vs the 6-col header, BD-18/BD-24 contradict on the BLS curl recipe, ✅-but-OPEN ×2 · 🟡 F7 read-cap rate ~1,460 B/day (WQ-179 input) · 🟡 F8 grade-home convention · 🟠 F9 four SCORED rows plus the OPEN LAB-08 (`4%` vs as-made 65%) carry the walked-down confidence in the ledger the scoreboard calls source-of-truth, no as-made mark *(corrected 13:3x; first cut said "5 of 12 scored")* — the WQ-112 machine form is the fix · 🟡 F10 route-around `:121/:291` *(CLOSED same day: SIGNALS → WALTER wording live, `walter_route_check` 0 hits)* · 🟡 F11 minor hygiene · 🟡 F12 scoreboard §B/§D and the `:14` base-rate bar a vintage behind §A (bar is 0.1875 at 3/12, not 0.234 at 3/8). **Content (not mine):** brief `:3` "no negative print in this cycle" — PROME asked LABOR 9/6.
+*Changed since the prior body:* thesis stood down 11/6; matrix now /80 with 16 vectors; dated stamp on EXIT RULES exists.
 
-## Maturity snapshot
-**L5 HOLDS, Conf H** — every judgment leg PASS on artifacts read today; **the defects sit on decision inputs, not cosmetics** (Codex 13:3x, adopted: a stale-vintage exit rule; a boot sweep firing retired U-3 triggers, found and fixed by LABOR the same day `f2558c075`); L3 dated-falsification leg FAIL-grandfathered (retrofit trigger = next closeout, F4's one edit); L4 TRADE leg WAIVED-cite (input agent, 7/25 ratification); L5 YEYOU leg NOT-ADJUDICATED (no LABOR row in YEYOU's single run; PAT-060, WQ-181 ②). Parity: reference implementation on cards/predictions/exits; at parity with BRENT on hygiene; behind TERRY on LEDGER_GLOB + two-clock headers; **its two outliers are byte-shaped — the family it solved on STATUS and applied to neither the charter nor the brief.** Reader claims rejected at the artifact: 2 (run file §5).
+## 3b. Invalidation-surface inventory
 
-## Open questions
-1. **Amendment-12 rollout has no owner** (schema §4.1 names none; 15 full-variant briefs VIEW-first 6 days on; SAM + LABOR beyond the cap) — packeted to NEXUS cc PROME 9/7; PAT-139 instance. 2. **Should the auto-load `CLAUDE.md` exemption (READ_CAP:37) carry a rider for charters that declare a spawned-Read path?** LABOR's card text is the counter-case. READ_CAP owner = me; take to the 9/12 tooling sitting. 3. **Numeric-axis exhaustion check** for frozen band tables — CHECK_STANDARD candidate (PAT-149); LABOR's BD-21 is the first build site. 4. BD-02 backstop (8/7 Q5) — DISCHARGED 8/23 by `spine_check.py`; the summons gap it named now has no register ID (charter `:68` still cites BD-02) — folded into F2.
+| Surface (file) | Kills / flips what | Stamp (in-content) | Fired-state form |
+|---|---|---|---|
+| `STATUS.md` § EXIT RULES (`:83-91`) | Kill A (NFP ≥+200K ×3 revised) and Kill B (claims ≤185K ×5) kill the bear read; FREEZE-THAW v2 killed the freeze thesis; break-confirm (claims >250K 4+ wk or LT share >30%) confirms the bear | `:83` "## EXIT RULES · vintage sweep (C1) run 2026-12-01 10:16 ET" | `:87` "🔴 **FREEZE-THAW v2 (bull-side kill): FIRED 2026-11-06 …"; counters "0 of 3", "0 of 5" |
+| `docket/GRADING_CARD_*.md`, top level only (3 live) | Pre-committed bands for vectors, LAB rows and T-triggers on one print | claims card `:4` "**Frozen:** 2026-11-25 (stamp on the commit)"; Challenger and NFP cards `:3` "**Written:** 2026-11-26 …" | grade written into STATUS + card, then `git mv` to `docket/graded/` (`CLAUDE.md:65`) |
+| `STATUS.md` § KEY THRESHOLDS (`:37-57`) | T-01..T-13 cross-desk triggers, Kill B bull leg | per-row `obs YYYY-MM-DD` tokens, e.g. `:41` "[w/e Nov 21 · obs 2026-11-21 · DOL 2026-11-25]" | State cell "Not fired" / fired, with computed distance |
+| `STATUS.md` CONVERGENCE MATRIX letters (`:16-31`) | Each vector's drop and return letter | per-row "Graded MM/DD"; no section stamp | "🛑 STOOD DOWN 11/6" in the row |
+| `workbook/PREDICTIONS.tsv` | OPEN rows resolve TRUE/FALSE | `Date_Made` column; dated marks in `Confidence` ("27% [2026-11-25]") | `Status` RESOLVED + `Date_Resolved` + `Outcome` |
+| `TRADE.md` §1 state notes (`:38`) | T-05 = Kill A mirror | `:38` "re-stamped 2026-11-26 on the 11/6 vintage" | "DORMANT" |
 
-## Same-day delta (16:3x, `runs/2026-09-07_LABOR_SAME_DAY_CHANGES_REVIEW.md`)
-24 LABOR commits after the assessment: boot sweep rewired to EMRATIO (windowed, integer tenths; U-3 fires nothing), ICSA/IC4WSA band split (BD-28a), ALFRED vintage table delivered 18 d early (−66.0K first→current, n=44; regime NOT DETECTED), **as-made audit: 4 of 12 scored rows re-scored, Brier 0.299 → 0.342, 0-for-5**, 10 of 12 parity ACTIONs discharged, `card_partition_check.py` v3.1 (849 ln). **New concerns:** every surface grew — `CLAUDE.md` 55,019 B now OVER the single-read cap, STATUS/LESSONS at 98–99% of budget, BUILD_DEBT +16 KB in a day (C1); the checker is red on all 6 real cards and two of those are FALSE (equality band on the ISM card; trigger ladder on the NFP card) — no real clean case observed (C2); review dependency, 5 wrong-object claims in a day none self-caught (C3, L-29). **DO-NOT-TOUCH 19:** `PAYROLL_VINTAGES.tsv` regime labels are computed from FIRST PRINTS only — never re-cut after seeing revisions. *("Pre-registered" is asserted, not receipted: classifier + results share one commit, `e96453b45`.)*
+## 4. Deviations from standard
+
+| Deviation | Verdict | Evidence |
+|---|---|---|
+| Thresholds homed in STATUS, charter holds a pointer only | equivalent (one source per metric) | `CLAUDE.md:248` |
+| Matrix denominator 80 (16 vectors), numbering skips v9 | equivalent; graders must not assume /75 | `STATUS.md:33` |
+| Two cold halves (STATUS_DETAIL 335,872 B, CHARTER_DETAIL 25,120 B), both "never a boot read" | better: hot files meet caps; but verbatim-move claims are self-asserted, not crc-checked by DAEDALUS | `CLAUDE.md:276`, `:294` |
+| Bear thesis stood down with no re-arm letter; re-arming needs Will | equivalent; the desk now runs on low-fire monitoring plus per-vector letters | `STATUS.md:19`, `:89` |
+| `KB.tsv` banner still says "mtime staleness alert" while `boot.py` replaced the mtime leg with root `ledger_staleness.py` (BD-22); KB has no two-clock header, so its vintage falls back to commit time | debt, minor (stale banner) | `KB.tsv:1`; `scripts/boot.py:118` |
+| STATUS records "inbox 2 + WALTER 6 → 0" at 10:16 on 12/1, but ISHM's packet committed at 10:11 sits unconsumed in `inbox/` at cutoff | debt, n=1 closeout defect | `STATUS.md:2`; commit `133038bbe9` |
+| STATUS at 24,391 B is 21 B under its own 24,412 B rotate line | watch | `STATUS.md:6` |
+| LAB-11 recorded `RESOLVED` / `VOID` in the ledger; scoreboard excludes it as VOID | equivalent, but a status grep counts it as resolved | `PREDICTIONS.tsv:12`; scoreboard `:51` |
+
+## 5. Load-bearing context / DO NOT TOUCH
+
+| # | Rule | Evidence (cutoff) |
+|---|---|---|
+| 1 | `STATUS_DETAIL.md` and `CHARTER_DETAIL.md` are cold; making either a boot read gives it a budget it cannot meet | `CLAUDE.md:22`, `CHARTER_DETAIL.md:5` |
+| 2 | Charter `🔒 CHARTER_DETAIL.md § h1119-*` pointers resolve to anchors by name; renaming an anchor orphans a rule's history | `CLAUDE.md:23`; `CHARTER_DETAIL.md:91` |
+| 3 | `docket/` top level = live cards only; B5b's `ls` does not recurse into `docket/graded/`. Never delete a card; repoint citers before moving | `CLAUDE.md:64-65` |
+| 4 | A card's commit is its freeze receipt; graded cards stay frozen | claims card `:4` |
+| 5 | `spine_check.py` parses STATUS `obs YYYY-MM-DD` tokens; changing that token form blinds the B2a gate | `CLAUDE.md:47`, `:297` |
+| 6 | `boot.py --verbose` is mandatory; the default view hides the claims line B2a needs | `CLAUDE.md:48` |
+| 7 | Kill A is on the REVISED series (L-02); U-3 is a reported gauge, never a trigger (L-06); EPOP carries T-03/T-04 | `STATUS.md:85`, `:44-45`; `CLAUDE.md:192` |
+| 8 | Scoring is as-made; latest-mark only with a contemporaneous dated `Confidence` cell, forward-only. LAB-06's 0.64 stays in the mean | scoreboard `:20`, `:53`; `CLAUDE.md:88` |
+| 9 | `PREDICTIONS.tsv` status vocabulary is terminal; `predictions_due.py` reads it | scoreboard `:7` |
+| 10 | VX.tsv and FLOW.tsv are FROZEN; never write | `VX.tsv:1`, `FLOW.tsv:1` |
+| 11 | `docket/CATALYSTS.tsv` is the catalyst source of truth; STATUS calendar is its twin | `CLAUDE.md:52`, `:302` |
+| 12 | TSV rows go through root `scripts/tsv_append.py`, never `printf`/`echo` | `CLAUDE.md:62` |
+| 13 | `boot.py`'s `**/*.tsv` glob for `ledger_staleness.py` is deliberate; the default drops two live docket ledgers | `scripts/boot.py:124-128` |
+| 14 | `PAYROLL_VINTAGES.tsv` regimes are computed from first prints only | `PAYROLL_VINTAGES.tsv:4` |
+| 15 | `INDEPENDENCE_MAP_20260904_NFP.md` (witness-type fence) is still cited by the live 12/4 NFP card | NFP card `:6` |
+| 16 | `scripts/tests/*.py` run directly, not via pytest | `CLAUDE.md:293` |
+
+**Old items now dead:** "CLAUDE.md at the 54,250 B single-read cap" (47,819 B after `d56b476ddf`); "STATUS 31,630 B" (24,391 B); "no section date stamp on EXIT RULES" (`STATUS.md:83` carries one); "NEXUS_BRIEF 83,994 B, VIEW-first" (16,761 B, CROSS-DOMAIN first at `:14`); "the Prior-stamp chain is the cuttable mass" (prior headers now rotated to DETAIL, `STATUS.md:2`); "OPEN_ITEMS inventory, do not maintain" (file archived, `archive/OPEN_ITEMS_2026-09-03.md`); card counts "9; 5 since 8/13" (28 graded + 3 live). Not re-verified at cutoff: "superseded band blocks stay", "suppress_until rows expire, never cleared early", "struck-not-deleted text is history".
+
+## 6. Maturity snapshot
+
+Grade lives in `FLEET_MAP.tsv` (LABOR row). Where a grader reads each leg:
+
+| Leg | Read |
+|---|---|
+| L0 skeleton | `CLAUDE.md` size and `## ` sections; `STATUS.md` size vs 32,550 B |
+| L1 current judgment | `STATUS.md:3`, `:113-121` BOTTOM LINE |
+| L2 logging | `workbook/KB.tsv` tail, `workbook/PUBLISHED.tsv`, `board_log.tsv` |
+| L3 convergence matrix | `STATUS.md:12-33` |
+| L3 exit rules | `STATUS.md:83-91` |
+| L3 predictions resolving | `workbook/PREDICTIONS.tsv`; scoreboard §A `:12` and Stats `:47-53` |
+| L3 dated falsification | live cards' freeze lines + first commit; `STATUS.md:83` stamp |
+| L4 trade leg | `TRADE.md:2`; TERRY NO CARD answers naming LABOR |
+| L4 signals flowing | `NEXUS_BRIEF.md`; `STATUS.md:52` same-day route; `PUBLISHED.tsv` consumers |
+| L5 clean closeouts | `STATUS.md:2` header vs inbox at the closeout commit; `git log -- AGENTS/LABOR/` |
+| L5 mechanical QC | N/A (WQ-181 ②) |
+
+## 7. Open questions / comprehension gaps
+
+1. Not read: `STATUS_DETAIL.md` (335,872 B), `domain/`, `sources/`, `archive/`, processed inboxes, the 28 graded cards, `BUILD_DEBT_CLOSED.md`, `alfred_vintages.py`, `tools/*`. The "verbatim and contiguous" move claims for both cold halves are LABOR's own and unchecked here.
+2. The ladder definition (`AGENTS/DAEDALUS/OPERATIONS.md`) was not read; section 6's leg names follow the PR11 reader's table.
+3. FLEET_MAP's gap cell lists open predictions as LAB-18, 20, 22, 24; the ledger also holds LAB-08 and LAB-12 OPEN (`PREDICTIONS.tsv:9`, `:13`). DAEDALUS's cell, not the desk's, is incomplete.
+4. Whether `ledger_staleness.py` reads KB.tsv by commit time (no two-clock header) was inferred from root Data Hygiene, not run.
+5. Long charter lines (`:12`, `:51`, `:65`, `:83`, `:88`) were read to about 900 characters each; their tails were not read.
+6. Five WALTER cards (12/1 16:58 and 12/2) arrived after LABOR's last session; they are normal pending work, not a defect.

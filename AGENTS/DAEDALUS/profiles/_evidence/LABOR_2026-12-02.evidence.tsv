@@ -1,0 +1,53 @@
+section	claim	path	line	quote
+1	Domain is U.S. employment	AGENTS/LABOR/CLAUDE.md	3	U.S. employment — layoffs, claims, hiring
+1	Role: early warning, LABOR fires downstream	AGENTS/LABOR/CLAUDE.md	4	LABOR fires → CARL (consumer), REGINALD (banks), LIQUID (credit)
+1	Freeze thesis stood down on its letter	AGENTS/LABOR/STATUS.md	3	FREEZE THESIS STOOD DOWN ON ITS LETTER (v2 fired 11/6)
+1	Composite 22/80	AGENTS/LABOR/STATUS.md	33	**Total 22/80** (`22/80 = 27.5%`
+1	No position held	AGENTS/LABOR/TRADE.md	2	**Direct trade:** NONE HELD (KELYA $7.5P expired worthless 2026-08-21)
+2	Charter size	AGENTS/LABOR/CLAUDE.md	0	BYTES=47819
+2	STATUS size	AGENTS/LABOR/STATUS.md	0	BYTES=24391
+2	STATUS_DETAIL size	AGENTS/LABOR/STATUS_DETAIL.md	0	BYTES=335872
+2	CHARTER_DETAIL size	AGENTS/LABOR/CHARTER_DETAIL.md	0	BYTES=25120
+2	NEXUS_BRIEF size	AGENTS/LABOR/NEXUS_BRIEF.md	0	BYTES=16761
+2	LESSONS size	AGENTS/LABOR/LESSONS.md	0	BYTES=13841
+2	STATUS rotate line 24,412 B	AGENTS/LABOR/STATUS.md	6	Budget **32,550 B**; rotate at ≥24,412 B; stop <22,785 B.
+2	STATUS_DETAIL never a boot read	AGENTS/LABOR/CLAUDE.md	22	`STATUS_DETAIL.md` is the COLD half: on-demand only, never a boot read
+2	boot.py runs five sub-scripts	AGENTS/LABOR/CLAUDE.md	47	Runs **five** sub-scripts and feeds B2a/B4/B5/B5b directly
+2	BUILD_DEBT holds 13 live rows	AGENTS/LABOR/BUILD_DEBT.md	10	> **LIVE: 13** (counted 2026-11-29 by listing the rows below
+2	NEXUS_BRIEF CROSS-DOMAIN section first	AGENTS/LABOR/NEXUS_BRIEF.md	14	## CROSS-DOMAIN
+3	Matrix has 16 live vectors	AGENTS/LABOR/STATUS.md	12	## CONVERGENCE MATRIX (16 live vectors · v17 added 2026-10-28
+3	v9 merged into v6	AGENTS/LABOR/STATUS.md	33	v9 merged into v6.
+3	Key tension rewritten 11/6	AGENTS/LABOR/CLAUDE.md	12	a headline hiring recovery vs thin quality underneath
+3	Scoreboard as-made mean Brier 0.310 n=16	AGENTS/LABOR/workbook/PREDICTIONS_SCOREBOARD.md	53	| **Mean Brier (as-made)** | 🔴 **0.310** (2026-12-01)
+3	Scoreboard §C has 15 gates	AGENTS/LABOR/workbook/PREDICTIONS_SCOREBOARD.md	100	Run at boot B4, before registering any new prediction. 15 gates.
+3	LAB-08 open	AGENTS/LABOR/workbook/PREDICTIONS.tsv	9	BLS benchmark revision >500K downward
+3	LAB-12 open	AGENTS/LABOR/workbook/PREDICTIONS.tsv	13	2% [2026-11-19] (was 8% [2026-09-04]; was 60% [2026-05-04])
+3	LAB-24 open, Dec 4	AGENTS/LABOR/workbook/PREDICTIONS.tsv	25	Dec 4 2026 (BLS Employment Situation November, 08:30 ET)
+3	Spine gate parses obs tokens	AGENTS/LABOR/CLAUDE.md	47	parses STATUS's `obs YYYY-MM-DD` tokens and compares them
+3b	EXIT RULES section stamp	AGENTS/LABOR/STATUS.md	83	## EXIT RULES · vintage sweep (C1) run 2026-12-01 10:16 ET
+3b	v2 fired-state form	AGENTS/LABOR/STATUS.md	87	**FREEZE-THAW v2 (bull-side kill): FIRED 2026-11-06
+3b	Kill A on revised series, 0 of 3	AGENTS/LABOR/STATUS.md	85	**Kill A:** NFP ≥+200K ×3, revised.
+3b	Kill B claims	AGENTS/LABOR/STATUS.md	86	**Kill B:** claims ≤185K ×5 clean sessions. 0 of 5
+3b	Claims card freeze stamp	AGENTS/LABOR/docket/GRADING_CARD_20261203_claims.md	4	**Frozen:** 2026-11-25 (stamp on the commit)
+3b	Challenger card written stamp	AGENTS/LABOR/docket/GRADING_CARD_20261203_Challenger.md	3	**Written:** 2026-11-26, 7 days before the release
+3b	NFP card written stamp	AGENTS/LABOR/docket/GRADING_CARD_20261204_NFP.md	3	**Written:** 2026-11-26, 8 days before the print
+3b	Threshold row obs token	AGENTS/LABOR/STATUS.md	41	[w/e Nov 21 · obs 2026-11-21 · DOL 2026-11-25]
+3b	TRADE T-05 state note stamp	AGENTS/LABOR/TRADE.md	38	re-stamped 2026-11-26 on the 11/6 vintage
+4	Thresholds homed in STATUS	AGENTS/LABOR/CLAUDE.md	248	**Durable home: `STATUS.md` § KEY THRESHOLDS**
+4	KB banner still names mtime alert	AGENTS/LABOR/workbook/KB.tsv	1	boot.py surfaces an mtime staleness alert (>21d)
+4	boot.py mtime leg discharged	AGENTS/LABOR/scripts/boot.py	118	The mtime leg below was FALSE-NEGATIVE by construction
+4	STATUS claims inbox drained 12/1	AGENTS/LABOR/STATUS.md	2	inbox 2 + WALTER 6 → 0
+4	No re-arm letter; needs Will	AGENTS/LABOR/STATUS.md	89	No un-fire and no re-arm letter exists; none is improvised
+4	LAB-11 VOID excluded from scoring	AGENTS/LABOR/workbook/PREDICTIONS_SCOREBOARD.md	51	| VOID (unscored) | **1** — LAB-11, 2026-10-28 (Will)
+5	CHARTER_DETAIL never boot read	AGENTS/LABOR/CHARTER_DETAIL.md	5	ON-DEMAND / grep ONLY — this file is NEVER a boot read
+5	h1119 anchor exists	AGENTS/LABOR/CHARTER_DETAIL.md	91	### § `h1119-identity`
+5	B5b top level only	AGENTS/LABOR/CLAUDE.md	64	**top level only; do NOT recurse into `docket/graded/`.**
+5	--verbose mandatory	AGENTS/LABOR/CLAUDE.md	48	`--verbose` is MANDATORY, not optional
+5	TSV append via tsv_append.py	AGENTS/LABOR/CLAUDE.md	62	**Never `printf`/`echo` a TSV row:**
+5	ledger_staleness glob deliberate	AGENTS/LABOR/scripts/boot.py	124	GLOB IS DELIBERATE, do not "simplify" it to the tool default
+5	Regimes from first prints only	AGENTS/LABOR/workbook/PAYROLL_VINTAGES.tsv	4	Regime from FIRST PRINTS ONLY
+5	INDEPENDENCE_MAP cited by live NFP card	AGENTS/LABOR/docket/GRADING_CARD_20261204_NFP.md	6	`docket/INDEPENDENCE_MAP_20260904_NFP.md`
+5	VX frozen	AGENTS/LABOR/workbook/VX.tsv	1	# FROZEN 2026-06-26 — Not maintained.
+5	Tests run directly, not pytest	AGENTS/LABOR/CLAUDE.md	293	RUN DIRECTLY (`python3 scripts/tests/<file>.py`), NOT via `pytest`
+5	As-made scoring convention	AGENTS/LABOR/workbook/PREDICTIONS_SCOREBOARD.md	20	**Scoring convention — AS-MADE, not final (this matters).**
+5	CATALYSTS source of truth	AGENTS/LABOR/CLAUDE.md	52	Source of truth is **`docket/CATALYSTS.tsv`**
