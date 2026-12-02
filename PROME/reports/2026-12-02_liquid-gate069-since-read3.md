@@ -1,0 +1,70 @@
+VERDICT: ACCEPT WITH RESIDUE
+blocking: 0 · minor: 6
+
+# Independent read 3 of 3: `gate069_legs.py --since` repair at commit 75b776bf56
+
+Reader: independent repair reader spawned by PROME, 2026-12-02 (10:05 ET live runs). The previous version of the option is at 60a6b6b83c. I am read-only against the repository; this file is my only write. Every run used copies of the script, `fetch.py` and `a7_harness.py` taken with `git show 75b776bf56:<path>` (60a6b6b83c for the before version) into a `mktemp -d` directory outside the repository. Live runs used `FORGE_CACHE_DIR` pointed at that temporary directory, so the cache and the audit log written by the copied `fetch.py` landed there too. The FRED key was read from the existing `.env` into an environment variable and never printed.
+
+**Bottom line (VERIFIED where marked below):** the repaired `--since` path does what the author claims. I could not find any case where it prints a grade for a session that it did not actually grade, or a grade built from a stale or carried-forward HY, BB or CCC cell. That holds for every date range inside the calendars' coverage. Every row I produced carries a verdict. Live first-published output matches the registered owner grades: L4 FIRED 10/14, 11/05 and 11/20; 11/25, 11/27 and 11/30 NOT FIRED; 11/27 BB 219 and 11/30 BB 213 equal the GATES state cell. The six findings below are labelling and guard gaps. One of them (F1) touches a pre-existing default-path basis issue outside the repair's scope, and that issue could change a grade. It goes to the owner, not into this repair's verdict.
+
+## Findings (five fields each)
+
+| # | Severity | Claim | Exact artifact (at 75b776bf56) | Verification command | Observed result | Proposed change |
+|---|---|---|---|---|---|---|
+| F1 | MINOR for this repair. **Pre-existing and outside scope, it could change a grade: see the note under the table** | The default block and the `--since` block can grade the same session differently in the same printout, and neither the output nor the repair reconciles them. The repair moved `--since` to first-published cells. The default block still reads latest-revised cells (`ser()` → `fred_fetch`) and never names its basis. | `gate069_legs.py` line 635 (default reads `ser()`), lines 576 to 619 (`since_block` reads `fred_fetch_vintage`) | `cx2.py`: stubbed main with `--since 2026-11-27`. 12/01 BB first-published 219, latest-revised 221, CCC flat | VERIFIED: the same run prints `=> L1 🔴 FIRED` (default, BB 221) and `2026-12-01: L1 NOT FIRED (BB 219 …)` (since block). No line says why they differ | Label the default block's basis (LATEST-REVISED). When both blocks grade the same date and disagree, print one line saying so. Whether the default block should move to first-published is an owner or PROME decision, because A7 deliberately kept it byte-identical |
+| F2 | MINOR | The session after a bond-market closure on an NYSE day (10/13 after Columbus Day, 11/12 after Veterans Day) comes out as L4 **INSTRUMENT-FAULT**. The owner's registered record ("11/11 and 11/12 sessions UNGRADEABLE (D:L342)") and the default block's own text ("the next session is UNGRADEABLE too") both call it UNGRADEABLE. INSTRUMENT-FAULT tells a reader to re-pull data when nothing is wrong with the data. | `grade_l4` line 152 (pre-existing), reached from `grade_since` line 267. `grade_since` has no prior check for `prev_session(d) in BOND_CLOSED` | `cx1.py` CX5 (stub); live `--since 2026-10-08` | VERIFIED: `2026-11-12: … L4 INSTRUMENT-FAULT: bond market closed on 2026-11-11 …`; live the same for 10/13 | In `grade_since`, before the `grade_l4` call, map `prev_session(d) in BOND_CLOSED` to `UNGRADEABLE` with the existing reason |
+| F3 | MINOR (no current consequence; the normal use is `--since <last graded date>`) | Nothing guards a `--since` date that is earlier than the calendars or than the gate's letter. ① Before BOND_CLOSED's coverage (2023-11-23), a FRED carry row on a bond holiday is treated as a session and graded. ② Before 2025-01-02, NYSE_CLOSED has no entries and `prev_session` returns None, but the L4 reason then reads "previous session None is before the fetched HY window", which is false: the real cause is calendar coverage. ③ Sessions before the gate was registered (7/06) and before the WQ-114 and WQ-170 rulings (9/1 and 9/3, prospective, no historical re-grade) are printed as FIRED or NOT FIRED with no note. | `since_arg` lines 270 to 279 (date format only); `grade_since` line 261 (reason text) | `cx4.py` (stub, 2023 window with a 7/04 carry row; 2024 to 2025 window). Live `--since 2025-11-20` | VERIFIED: `2023-07-04: L1 FIRED` from the carry row; `L4 INSTRUMENT-FAULT: previous session None is before the fetched HY window`. Live: `2026-02-27: … L4 FIRED (HY +12 …; worst CRWV -18.51%)`, a session before the gate existed, with no label | Either refuse `--since` earlier than 2026-09-03 with rc 2, or label rows before the ruling date "BEFORE THE LETTER — not a grade". Fault `prev_session(d) is None` with the words "outside the covered NYSE calendar (2025-01-02 to 2027-12-31)" |
+| F4 | MINOR | When the BB and CCC windows start on different dates, the "outside the fetched window" test uses the EARLIER start while its message prints the LATER one. A session between the two starts is therefore reported as "CCC cell missing for bond session", which reads as a data gap, not as the window edge. | `grade_since` lines 234 to 238 | `cx3.py` CX11: BB from 10/01, CCC from 11/20, `--since 11/18` | VERIFIED: `2026-11-19: L1 INSTRUMENT-FAULT: CCC cell missing for bond session 2026-11-19`. Still a fault, but the reason is wrong | Compare against `max(min(bb), min(ccc))` (the date the message already prints), or test each series' own start date |
+| F5 | MINOR (fails closed) | A SHORT first-published pull faults the whole leg on every row, even when the only missing date is a non-session row that `drop_nonsession` would discard anyway (for example a month-end weekend row). | `since_block` lines 589 to 591; `fetch.py` `fred_fetch_vintage` (`missing` is not filtered by session) | `cx3.py` CX7 (stub: CCC short, missing `2026-10-31`, a Saturday) | VERIFIED in the stub: `L1 INSTRUMENT-FAULT: BB/CCC pull failed (CCC)` on every row. NOT observed live: the 2025-11-20 window, which contains Sunday 2025-11-30, came back clean. Whether FRED ever produces this is UNKNOWN | Treat the pull as short only when `[m for m in missing if hy_session(m)]` is non-empty, and still print the raw `missing` list |
+| F6 | MINOR | A `--since` date in the future, or on or after the last completed session, prints a reversed header ("after 2026-12-10 through 2026-12-01") and exits rc 0. Every fault and empty-window case also exits rc 0, so a wrapper script cannot tell "nothing graded" from a clean run. A5 is met (the words "NOTHING GRADED" appear); this is a residue. | `since_block` lines 601 and 607; `main` returns 0 at line 692 | `cx1.py` CX1 and CX2; `cx5.py` CX14 and CX15 | VERIFIED: header `EVERY SESSION after 2026-12-10 through 2026-12-01`, then `NOTHING GRADED`. Process rc 0 on the live runs | Say "the since date is after the last completed session (E)" when since ≥ E. Optionally return a non-zero rc when no row was graded or a pull faulted |
+
+**Note on F1, the pre-existing part (outside the repair's scope, INFERRED):** the default block grades L1 and L4 on latest-revised cells. The gate's vintage convention (WQ-162) says first-published. If FRED revised a cell across the 220 line or the +5 line, the default block would print a grade the letter does not support. That gap existed before 75b776bf56: both blocks used to read latest-revised. The owner's grades note "FRED first-published, equal to latest-revised" by hand. I flag this to the owner; it does not count against this repair.
+
+## My counterexamples (not in the author's acceptance file)
+
+All stub runs use `cx.py` helpers that build calendar-true series. Commands were run from the temporary directory as `python3 cxN.py gate069_legs.py`.
+
+| # | Case | Command | Observed | Pass? |
+|---|---|---|---|---|
+| CX1 | `--since` in the future (12/10, today 12/02) | `cx1.py` | `NOTHING GRADED`, reversed header, rc 0 | Passes A5; residue F6 |
+| CX2 | `--since` equal to today (12/02) | `cx1.py` | `NOTHING GRADED` | Pass |
+| CX3 | `--since` on a Saturday (11/28) | `cx1.py` | 11/30 and 12/01 listed; L4 11/30 paired with 11/27 | Pass |
+| CX4 | Thanksgiving 11/26 plus the 11/27 half day | `cx1.py`, since 11/25 | 11/26 not listed (NYSE and bonds both shut); 11/27 graded against 11/25 | Pass |
+| CX5 | Veterans Day and the next session | `cx1.py`, since 11/10 | 11/11 UNGRADEABLE on both legs; 11/12 L4 INSTRUMENT-FAULT | Pass on listing; label residue F2 |
+| CX6 | Revised cell against first-published, default run against `--since` | `cx2.py` | Default says L1 FIRED (221); since block says NOT FIRED (219); no reconciling line | Since block correct; residue F1 |
+| CX7 | SHORT pull whose only missing date is a weekend | `cx3.py` | L1 faulted on every row | Fails closed; residue F5 |
+| CX8 | Spread published, one stock close missing (IREN 11/30) | `cx3.py` | 11/30 and 12/01 L4 INSTRUMENT-FAULT "IREN bar missing for 2026-11-30"; L1 graded | Pass |
+| CX9 | BB gap on one bond session (11/24), CCC and HY present | `cx3.py` | 11/24 L1 INSTRUMENT-FAULT "BB cell missing"; L4 graded; 11/25 graded | Pass |
+| CX10 | Newest date with BB published and CCC not | `cx3.py` | 12/01 L1 PENDING-PUBLICATION; L4 graded | Pass |
+| CX11 | BB and CCC windows start on different dates | `cx3.py` | 11/19 reason reads "CCC cell missing" | Fault correct; reason wrong (F4) |
+| CX12 | Far past (2023) with a carry row on 7/04 | `cx4.py` | 2023-07-04 L1 FIRED on the carry row; L4 reason text wrong | Residue F3 |
+| CX13 | Across CAL_FIRST and the Carter day 2025-01-09 (NYSE shut, bonds priced) | `cx4.py` | Before 2025-01-03 L4 faults; 01-09 L4 UNGRADEABLE (not an NYSE session), L1 graded | Pass, apart from the F3 wording |
+| CX14 | All three FRED pulls raise, and the equity fetch failed | `cx5.py` | Four named INSTRUMENT-FAULT lines; every listed session faults both legs; sessions still listed from the calendar | Pass |
+| CX15 | HY pull returns zero rows with no error key | `cx5.py` | "no rows" fault line; L4 faulted on every row; L1 graded | Pass |
+| CX16 | `--since` forms not in the author's list: `" 2026-11-19"`, `"2026-11-19 "`, `2026-W47-4`, full-width digits | CLI loop | All refused with rc 2 | Pass |
+| CX17 | Live, `--since 2026-11-24` at 10:05 ET 12/02 | live copy | 11/25 (HY +5, BB 228), 11/27 (BB 219), 11/30 (BB 213) NOT FIRED; 12/01 and 12/02 PENDING-PUBLICATION on both legs (12/02 is listed because the vendor returned an intraday bar; it is labelled pending, not graded) | Pass; matches the GATES state |
+| CX18 | Live, `--since 2026-10-08` (Columbus Day and Veterans Day) | live copy | 10/12 and 11/11 UNGRADEABLE; 10/14 L4 FIRED (CRWV -15.46%, HY +9); 11/05 FIRED (IREN -16.95%, HY +16); 11/20 FIRED (IREN -17.97%, HY +24) | Pass; matches the registered history |
+| CX19 | Live, `--since 2025-11-20` (259 rows, including Thanksgiving 2025 and Sunday 2025-11-30) | live copy | No SHORT fault; 2025-11-27 not listed; 2026-04-03 Good Friday L1 graded and L4 UNGRADEABLE; 2026-02-27 L4 FIRED with no pre-letter label | Pass, apart from F3 |
+| CX20 | Can any path grade a session from a stale cell? | Code read of `grade_since` lines 225 to 268, plus CX8 to CX15 | L1 grades only when `d in bb and d in ccc`; L4 only when `d in hy`, its previous session is inside the window, and `grade_l4` then requires `last == d`. Truncation at d means no later value is read | VERIFIED: no such path inside calendar coverage (F3 is the exception before 2023-11-23) |
+
+## A1 to A8 reproduction
+
+| # | Status | Evidence |
+|---|---|---|
+| A1 | REPRODUCED | Selftest passes, 77 ✓, rc 0. CX3, CX4, CX14 and the live runs list sessions from the calendar even when every series is missing (CX14). |
+| A2 | REPRODUCED | No None or dash in any row across CX1 to CX19 or the live runs. Label residue F2. |
+| A3 | REPRODUCED | Selftest cases. Live header shows observations from 45 days before since (2026-10-10 for since 11/24). The outside-window reason text has residues F3 and F4. |
+| A4 | REPRODUCED | All five author cases rc 2 at the CLI, plus the four extra forms in CX16. |
+| A5 | REPRODUCED | CX1, CX2, CX14, CX15, and the selftest's HTTP 500 case. Residue F6 (rc 0, reversed header). |
+| A6 | REPRODUCED | Header names FIRST-PUBLISHED, output_type=4. `fetch.py` sends `output_type: 4` (fetch.py line 484). A SHORT pull faults and never falls back (selftest, CX7). Residue F1 on the default block. |
+| A7 | REPRODUCED | `a7_harness.py`, before (60a6b6b83c) against after, `normal` and `gap1120`: `cmp` identical, 1,732 B each. |
+| A8 | REPRODUCED (selftest case) | The stretch is disclosed and the grade is unchanged. Not exercised live: there was no CCC gap in the live windows. |
+
+## Not covered
+
+- I did not falsify the author's guard check (pre-repair `grade_since` against the new tests). The author reports it; I did not re-run it. UNKNOWN beyond the author's word.
+- I did not check FRED's actual `output_type=4` semantics against FRED documentation. I took the request parameters from `fetch.py`. INFERRED that it returns the initial release.
+- I did not test a real HTTP failure or a real SHORT live; both were stubbed only.
+- I did not audit the rest of the script outside the repaired path, beyond F1 (default basis) and F2 (`grade_l4` line 152, reached from the repaired path).
+- I did not check that the yfinance window reaches the first session's previous close when `--since` is before 2025-01-02 (`prev_session` returns None there, so the equity start falls back to `hd[-6]`). The affected rows fault as "bar missing", which is INFERRED from CX13's L4 faults on the HY side.
+- I did not test an unscheduled bond-market closure that is not in BOND_CLOSED (a carry row there would be graded). This is a pre-existing calendar limitation, not part of the repair.
