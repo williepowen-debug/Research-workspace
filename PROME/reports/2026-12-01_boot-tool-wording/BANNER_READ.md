@@ -89,3 +89,101 @@ The parent's exit code and verdict line are identical in every case.
 - **Other git and bash versions.** Only git 2.43.0 and bash 5.2.21 were used, and only a UTF-8 locale. I did not test `LC_ALL=C`; the pattern `^[^ ?]` matches only ASCII characters in column 1, so the locale should not matter.
 - **The other two scripts in the commit** (`corrections_boot_check`, `read_cap_check`) are out of scope.
 - **Concurrent index writes** by another session while the banner runs. `git status` is still the only git call, and the change adds no new race.
+
+---
+
+## Follow-up re-run: 28cc640fb8 against f5638060c6 (2026-12-01)
+
+### Verdict: VERIFIED
+
+- **Blocking findings:** none.
+- **Minor findings:** two, FU-M1 and FU-M2, described at the end of this section.
+
+### What changed and how I tested it
+
+- **Commit under test:** 28cc640fb86b132d362c81716df1282088bae5d6, the tip of `scripts/session_banner.sh`.
+  - It wraps line 29 (the `set -- $(git rev-list … || echo "? ?")` line) in `set -f` … `set +f`.
+  - It adds `STAGED=${STAGED:-0}` after the grep.
+  - Nothing else in the file changed.
+- **Copy:** saved as `fix.sh` in this directory.
+- **Harness:**
+  - `lib_fu.sh` compares the output of `new.sh` (f5638060c6) with `fix.sh` (28cc640fb8) byte for byte.
+  - `fu_cases1.sh` to `fu_cases3.sh` are the earlier case scripts pointed at the two new copies.
+  - `fu_cases4.sh` holds the new cases.
+  - Raw output is in `fu_out.txt` and `fu_out4.txt`.
+- **Isolation:** same as the first round. Throwaway repos only, local bare origins, a stub hook installer, no `env_doctor.py`, and global and system git config switched off.
+
+### (4) All 20 earlier cases: f5638060c6 vs 28cc640fb8
+
+- **Identical in 18 of 20:** C1, C2, C3, C3b, C4, C5, C6, C7, C7c, C8, C8b, C9, C10, C10b, C10c, C11, C11b and C12.
+  - C3 and C3b were re-run in the working form of `cases3.sh`. The copies in `cases2.sh` failed to create their files in both rounds, so they ran on an untouched tree and are not counted.
+  - The two `bash -e -o pipefail` cases (C11 and C11b) also gave the same output with exit code 0 in both versions.
+- **Different in 2 of 20, exactly where the two fixes apply:**
+  - **C13** (no commits yet, a root file named `q`):
+    - f5638060c6 printed `BEHIND origin/master by q` and `AHEAD by q`.
+    - 28cc640fb8 prints `[SYNC STATE UNVERIFIED — ahead/behind vs origin/master unresolvable; do not trust clean]`.
+    - The DIRTY and STAGED clauses are unchanged.
+  - **C14** (a stand-in `grep` that fails with exit 2):
+    - f5638060c6 printed "; ␠STAGED …" with no number.
+    - 28cc640fb8 prints no clause; the DIRTY flag is still printed. See FU-M1.
+- **Exit codes:** 0 in every run of both versions, 44 runs in all.
+
+### New cases (`fu_cases4.sh`)
+
+| # | State | f5638060c6 | 28cc640fb8 | Result |
+|---|---|---|---|---|
+| F1 | HEAD exists, `origin/master` ref deleted, origin remote removed, root files `q` and `z`, clean tree | `BEHIND origin/master by z`, `AHEAD by q`, no SYNC flag | FETCH FAILED + **SYNC STATE UNVERIFIED**, no garbage | PASS (fix 1) |
+| F1b | F1 plus root files named `?` and `*` | `AHEAD by * unpushed commit(s)` | FETCH FAILED + SYNC STATE UNVERIFIED only | PASS (fix 1) |
+| F2 | ahead 1, behind 2, root file `q` present; `rev-list` succeeds | BEHIND 2 / AHEAD 1 | identical | PASS: `set -f` does not change how the count is split |
+| F3 | shallow `file://` clone, which runs the unshallow branch just before `set -f` | `0/0 … tree clean` | identical | PASS |
+| F4 | script sourced into a shell that had already run `set -f` | caller shell ends at the script's final `exit 0`; nothing after the `source` runs | same | PASS / not applicable (see (2)) |
+| F5 | dirty with nothing staged, then 1 staged | no clause, then "1 STAGED" | identical | PASS (fix 2, normal path) |
+
+### (1) The `"? ?"` fallback
+
+**PASS.** With one-character root filenames and no resolvable `origin/master`, the banner prints `SYNC STATE UNVERIFIED` and no filename garbage. This holds in C13, F1 and F1b, including files literally named `?` and `*`.
+
+### (2) Is `set -f` scoped correctly?
+
+**PASS.** `set +f` runs on the very next line. Nothing can end the script between the two lines:
+- A failing command substitution does not exit.
+- `set -u` has nothing unset to trip on.
+- The only early `exit 0` is on line 8, before `set -f`.
+
+Later lines that pathname expansion could touch, and whether they still work:
+- **Line 31, `AHEAD="${1:-?}"; BEHIND="${2:-?}"`:** quoted, so no expansion.
+- **Line 33, `AHEAD=?; BEHIND=?`:** a plain variable assignment is never pathname-expanded, so it works with or without `set -f`.
+- **Lines 61 to 63 (`[ "$AHEAD" = "?" ]` and the others):** all quoted.
+- **Line 68 (the grep pattern):** single-quoted.
+- **Everything else:** no `for x in *`, no `[ -e path/* ]`, and no unquoted variable expected to expand anywhere in the file.
+
+Nothing after line 30 relies on globbing, so restoring it is harmless, and leaving it off would also have been harmless.
+
+On sourcing:
+- **How the hook runs it:** both hook configs, `.claude/settings.json:12` and `PROME/.claude/settings.json:8`, run it as `bash "$R/scripts/session_banner.sh"`, which is a child process.
+- **No other caller:** a read-only search of the repo found no file that sources the script. `scripts/pipeline_rc_guard.py` only names it in a lint pattern.
+- **If it were sourced:** the script ends with `exit 0` (and also runs `cd`, `set -u` and `set --`), so sourcing it ends the caller's shell in both versions (F4).
+- **Consequence:** a leaked `set -f` cannot reach a surviving caller. The unconditional `set +f` would only matter for a caller that had already set `set -f` and survived, and no caller survives.
+
+### (3) Does the grep-error default of 0 hide a real count?
+
+**PASS.** When grep succeeds, the count is unchanged:
+- the same staged counts (1, 2, 3, 11 and 2,000) appear in C2, C3, C6, C7, C8, C9, C12, C13 and F5;
+- the no-match result stays 0 (C4, C5, C7c, C11, F5).
+
+`${STAGED:-0}` only acts when `STAGED` is empty, which only happens when grep fails outright.
+
+### Minor findings
+
+- **FU-M1: when grep fails, a staged path now disappears from the banner.**
+  - With grep exiting 2, the count defaults to 0, so the STAGED clause is dropped and the staged path is not reported. The earlier version at least printed the clause, without a number.
+  - Only a broken `grep` can trigger it, and in that environment the DIRTY flag is still printed.
+  - It is still a quiet drop rather than a warning. `${STAGED:-?}` would keep a warning in that case.
+- **FU-M2: conflicted files still count as STAGED** (M1 from the first round).
+  - The owner left this as it was on purpose, because it errs toward warning.
+
+### What I did not check in this round
+
+- I did not run the script in the live repository.
+- I did not exercise a real network fetch.
+- I did not test other git or bash versions.

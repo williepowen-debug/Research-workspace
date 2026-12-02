@@ -126,7 +126,7 @@
 | CREED | National CRE / CMBS | committed 6/27; spawn for CMBS / REIT-tape work — **ordinary launch class since 2026-12-01 (Will, WQ-799 A, verbatim "yes you can open when needed you do not need to wait for my permission to spawn"): PROME wakes it on its registered dated rows like any other desk and reports the same day; a new direction is proposed first, as for any desk.** The launch-only-on-Will's-word rule (6/27 to 12/01) and its Florida-thread exception (11/23) are RETIRED; record `PROME/proposals/2026-12-01_wq799-RULED.md` |
 | DEWEY | Deep on-demand research | self-identified Tier-2 "go deep on one question"; stateless (INDEX.tsv only) |
 | HANS | Europe macro (PMI→ISM lead, ECB/Fed divergence, EU UST custody) — US-market lens | ~4 commits/30d; label fixed 7/10 (was "Geopolitics (energy-geo)" — PAT-042, DAEDALUS catch vs `AGENTS/HANS/CLAUDE.md`; military ceded to HAWK) |
-| OTTO | Auto-industry fraud & stress | 13/30d; STATUS 6/09 |
+| OTTO | Auto-industry fraud & stress | 118 commits/30d and STATUS last committed 2026-12-01 (`git log`, read 2026-12-01; the earlier note "13/30d; STATUS 6/09" was months stale) · cadence WEEKLY (row below) · boot reads declared and desk-attested in `PROME/registry/READS.tsv` 2026-12-01 · charter v3.2; 12/01 tune-up record `PROME/reports/2026-12-01_otto-tuneup/README.md` |
 
 ## DORMANT — revive only on explicit need (2)
 | Agent | Domain | Why dormant |
