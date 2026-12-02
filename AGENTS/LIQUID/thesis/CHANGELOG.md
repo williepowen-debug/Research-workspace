@@ -75,7 +75,7 @@
 2. ⚠️ **My calibration today is demonstrably poor and I am the instrument.** I published three wrong numbers on one instrument in one afternoon — a base rate computed over a window I truncated myself, then a mechanism claim disproved by my own data, then a decomposition half-killed by a ninety-second test I ran late. **Each was caught by an external prompt, none by my own review.** A subjective conviction mark is exactly the quantity that should not be moved on a day like that, and *"the evidence supports an uptick"* is precisely how a bad day's judgement gets laundered into a number that outlives it.
 3. **Better evidence is already due.** Three pre-registered cards (Test B, Test C, the 5Y auction) came due inside the 8/24-27 dark window and are ungraded. Those are *measurements*, not judgement. Re-mark after they are graded.
 
-**Standing:** re-mark at the next session that grades the three overdue cards. If those grade and conviction still has not been re-examined, that omission is itself the finding.
+**Standing instruction withdrawn 2026-12-02 (WQ-817):** numeric conviction is retired (THESIS.md header), so there is nothing to re-mark. Prior text: `git log -p -- thesis/CHANGELOG.md`.
 
 ### 2026-08-23 — ★ Two legs graded DOWN on their own evidence; Leg C measured directly for the first time. Conviction 61% → **56%**
 
@@ -103,7 +103,7 @@
 
 **Anchored in:** KB-LIQ-080/091/094/095/096/097/098 · `analysis/2026-07-30_hy-attribution.md` · ZHAO packets 2026-08-21 (both, Will-ruled) · `workbook/DEALER_POSITIONING_NEXUS_WATCH.md` 8/23 grade · STATUS 8/23.
 
-**⛔ Not done here, and owed: THESIS.md itself is still v2.0 (header 6/25) and its §3 Leg B/C text now understates both changes.** This entry logs the POV movement; **a v2.1 cut is a separate job.** Flagged rather than silently done, because re-versioning the thesis is not a changelog edit.
+**Withdrawn 2026-12-02 (WQ-817):** no v2.1 re-cut is owed. THESIS.md stays the dated v2.0 baseline under its 10/14 coverage note, with numeric conviction retired; live state is `STATUS.md`. Prior text: `git log -p -- thesis/CHANGELOG.md`.
 
 ### 2026-06-25 — Conviction re-marked 60 → 61: anchor (FOMC) resolved; bear concentrated into a firming credit root widening toward its X1 confirm
 - **Prior view (6/23, in THESIS):** Conviction 60% "held," explicitly *marked pending FOMC 6/17* — the acute credit-kill threat receded (HY bounced 263→265) but the structural root firmed to offset. Open Questions still posed FOMC 6/17 as the live conviction resolver.
