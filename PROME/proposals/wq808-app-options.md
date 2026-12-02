@@ -6,7 +6,7 @@ Question, options, context and conditions are decision terms. Queue Notes are op
 {
   "schema_version": "decisions-options/3",
   "wq_id": "808",
-  "queue_terms_sha256": "28d7c4202f10d6a7c6b7746e836d0ce1dfd2ad99e8ac259ece7b33761e57d568",
+  "queue_terms_sha256": "1d54be0c5a166927c8721052ebbf83a388cd98b5bc6551aa5861651ca026a3c6",
   "choices": [
     {
       "id": "A",
@@ -25,14 +25,20 @@ Question, options, context and conditions are decision terms. Queue Notes are op
       "label": "The old readings",
       "meaning": "Retirement is final; a case that merely surfaces counts; either recovery measure can retire the recovery claim.",
       "consequence": "An allegation alone restarts the clock, and OTTO's lag in finding a case can decide the thesis."
+    },
+    {
+      "id": "D",
+      "label": "Hold until the wording is repaired and read once more",
+      "meaning": "No ruling on M1 to M3 yet. OTTO repairs the text once, unhurried, and a third and last independent read checks it.",
+      "consequence": "Nothing is encoded. The decision returns with repaired wording and the reader's verdict."
     }
   ],
-  "recommended_choice_id": "A",
+  "recommended_choice_id": "D",
   "context": "Follow-up to WQ-807 A. The independent read found the ruled text left these three meanings open. Nothing is met today and nothing is encoded.",
   "conditions": [
-    "M2 makes retirement easier than the old wording: an allegation alone no longer stops the 18-month clock.",
-    "M1 means a retirement is never final: a later confirmed case brings the forecast back.",
-    "A second independent read on the consolidated text is running; no encode before it is clean."
+    "The second independent read found 7 blocking defects in the consolidated text, two inside M2 as worded: the stated perimeter leaves out the mortgage-finance case that sets the 18-month date, and 'whatever its mechanism' would let an ordinary bankruptcy with no fraud restart the clock.",
+    "A fourth change of meaning is unflagged: 'stops being a forecast' was narrowed to 'on new cases'.",
+    "Two of three allowed reads are spent; the quick repair after the first read opened new holes."
   ],
   "confirmation": {
     "mode": "chat",
