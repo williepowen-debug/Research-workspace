@@ -46,3 +46,13 @@ Material for owners other than DAEDALUS, from the reader reports (each cites its
 ## Clock
 
 REGISTRY `last_run` advances to 2026-11-18: all live rows re-cut at reader depth, directory regenerated, profile triggers dispositioned by annotation with a named checkpoint. Residue (stated, not hidden): 3b Q3 not walked; profile bodies not refreshed; no L5 adjudications.
+
+## Addendum 2026-12-01 22:35 ET (`date`): CRUISE L4, the "signals flowing" leg adjudicated (was NOT-ADJUDICATED at the 11/18 grant)
+
+| L4 leg (`OPERATIONS.md` ladder, Market) | Verdict | Evidence |
+|---|---|---|
+| TRADE surface feeding proposals (reading A, branch 1 as read 11/18) | PASS, on DAEDALUS's reading (Conf M) | unchanged from 11/18: TERRY built `TRY-COND-NCLHDEC14P` from CRUISE row 1 (9/19); `TRY-NOTRADE-INBOX-NOV16` names CRUISE |
+| Signals flowing | **PASS** | A consumer other than PROME recorded consumption: `AGENTS/CARL/board_log.tsv:105` (2026-10-29T09:08 ET) logs `2026-10-28_from-CRUISE_RCL-Q3-premium-cruise-demand-firm` as "noted … top-leg context", with CARL's ruling pointer `research/2026-10-29_inbox/RULINGS.md #1`; CARL filed it to `inbox/processed/` in baa541abce. TERRY holds 13 CRUISE packets in `inbox/processed/` from 9/19 to 11/05. CARL's "noted" is consumption, not use in an open instrument, and the leg asks only that signals flow |
+| L3 legs (matrix, exit rules, predictions resolving, dated falsification surface) | not re-adjudicated here | stand as graded at L3/H before 11/18; CRU-11 FAILED 11/14 is a prediction resolving |
+
+Result: L4/M stands with every L4 leg now carrying a verdict. No FLEET_MAP cell changes: the row's text never claimed the leg, and Conf stays M because the trade leg still rests on the branch-1 reading.

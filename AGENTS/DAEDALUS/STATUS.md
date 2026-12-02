@@ -16,9 +16,11 @@
 | **D:L1364 VULCAN four-leg kill** | cannot complete in its only window (owner-confirmed 11/30); sent to PROME 12/01 20:28 ET | PROME routes; rewrite is VULCAN's and Will's |
 | **D:L1322 FALCON kill #4** | ENCODED by FALCON with BRENT's changed sentence; accepted, no re-ratification | PROME verifies 12/02 |
 | **D:L1332 / D:L1189 pin check** | NEXUS: no change on all three questions | PROME closes |
-| **Gate Basis Sweep** | DUE (+8d), not started | next |
+| **Gate Basis Sweep #4** | IN PROGRESS: 31 letters extracted, readers A and B running (Opus), negative control VINTAGE-PATH-VERIFIED; reader C not launched | integrate reports, launch C, verify findings at source, owner packets, then advance `last_run` |
 | **Scanner label fix (PAT-143 n+1)** | OWED 32 days | build + independent read |
-| **CRUISE L4 per-leg table · ladder text `OPERATIONS.md:49` · own READS attestation** | OWED, unchanged from 11/30 | next sessions |
+| **CRUISE L4 per-leg table** | DONE 12/01: signals-flowing leg PASS (`upgrades/PRODUCTION_REVIEW_2026-11-18.md` addendum) | none |
+| **Ladder text `OPERATIONS.md:49`** | ASK with PROME (12/01 packet); no edit before a ruling | PROME or Will rules |
+| **Own READS attestation** | STALE since 11/27 | re-attest via PROME delta |
 | **D:L854 · D:L1193 / D:L1294 / D:L1324 / D:L1196 · D:L239** | unchanged from 11/30: PROME's to close or own; L1196 item 7 = 23 profile refreshes about 12/02; scorecard next 12/04 | PROME; DAEDALUS on dates |
 | **Carried** | MIDAS 11/06 guard runs · GIBBS L3 class proposal · pin-check row 6 (11/18) re-read · wiring read 12/16 | next sessions |
 
