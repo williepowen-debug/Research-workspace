@@ -38,7 +38,7 @@ Source: CARL's saved copy `AGENTS/CARL/research/2026-11-09_HHDC_prep/raw/HHD_C_R
 |---|---|---|---|---|
 | Auto balance, $T (p.3) | 1.655 | 1.713 | **1.734** | +$21B, +1.23% QoQ (Q2 +1.66%) |
 | Total household debt, $T (p.3) | 18.585 | 18.7705 | **19.1047** | +$334B. Q2's dip reversed |
-| Auto flow into 90+, all ages, 4-quarter sum (p.26) | 2.9893% | 3.0028% | **3.0232%** | +2.0bp QoQ, +3.4bp YoY; second print above 3.00%, a series high |
+| Auto flow into 90+, all ages, 4-quarter sum (p.26) | 2.9893% | 3.0028% | **3.0232%** | +2.0bp QoQ, +3.4bp YoY; second print above 3.00% since 2010. ~~a series high~~ **CORRECTED 2026-12-01 (ML-OTTO-415, NEXUS review): highest since 2010 Q1; seven quarters 2008 Q3 to 2010 Q1 were higher, peak 3.4769% in 2009 Q2 (same p.26 column)** |
 | Same, ages 18–29 (p.26) | 4.861% | 4.835% | **4.789%** | −4.6bp QoQ; the young cohort eased |
 | Same, ages 40–49 (p.26) | 2.912% | 2.787% | **2.972%** | +18.5bp QoQ; the biggest mover |
 | Auto share of balance 90+ (p.12) | 5.02% | 5.49% | **5.66%** | +17bp QoQ, +64bp YoY |
