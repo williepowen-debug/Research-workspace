@@ -16,7 +16,7 @@
 | **D:L1364 VULCAN four-leg kill** | cannot complete in its only window (owner-confirmed 11/30); sent to PROME 12/01 20:28 ET | PROME routes; rewrite is VULCAN's and Will's |
 | **D:L1322 FALCON kill #4** | ENCODED by FALCON with BRENT's changed sentence; accepted, no re-ratification | PROME verifies 12/02 |
 | **D:L1332 / D:L1189 pin check** | NEXUS: no change on all three questions | PROME closes |
-| **Gate Basis Sweep #4** | IN PROGRESS: 31 letters extracted, readers A and B running (Opus), negative control VINTAGE-PATH-VERIFIED; reader C not launched | integrate reports, launch C, verify findings at source, owner packets, then advance `last_run` |
+| **Gate Basis Sweep #4** | COMPLETE 12/01 (detection and review): 29 of 31 in scope, 26 BASIS-UNNAMED, 3 BASIS-NAMED, 0 OPERATOR-MISMATCH; `runs/2026-12-01_GATE_BASIS_SWEEP_04.md` | 11 owner replies OPEN (LIQUID, TERRY, ORACLE, REGINALD, CORAL, BROCK, FERT, FALCON, OSPREY, BRENT, HOMER); file each at the owner's letter when it lands; next run due 2026-12-22 |
 | **Scanner label fix (PAT-143 n+1)** | OWED 32 days | build + independent read |
 | **CRUISE L4 per-leg table** | DONE 12/01: signals-flowing leg PASS (`upgrades/PRODUCTION_REVIEW_2026-11-18.md` addendum) | none |
 | **Ladder text `OPERATIONS.md:49`** | DONE 12/01: WQ-803 A (Will 22:43 ET), sentence encoded verbatim | CRUISE and FLG to Conf H only at their next confirm-read |
@@ -67,4 +67,4 @@
 - **WORK:** COMPLETE at bounded scope: OTTO architecture read and changelist (read-only; bodies of OTTO's largest files not read), three-gap follow-up, three boot-tool wording fixes plus one banner defect, ten inbox packets verified at the owner's file and filed, directory regenerated. NOT started: Gate Basis Sweep. Session active at this write.
 - **CHECKS:** corrections selftest 68/68; read-cap selftest 143/143; banner read by PROME's reader twice (20 cases, then 44 runs), 0 blocking. Boot gate rc 0 with DUE 1. Closeout gate not yet run.
 - **DELIVERY:** commits through 28cc640fb8 pushed by PROME (its statement; not re-verified here); later commits local until closeout. Packets: two to OTTO (first consumed and answered; second unconsumed), messages to PROME acknowledged in its replies.
-- **OPEN:** Gate Basis Sweep; scanner label fix; CRUISE per-leg table; ladder text; READS re-attest; MIDAS guard runs; GIBBS L3; row 6 re-read; 23 profile refreshes; scorecard 12/04; HANS and AEOLUS sweep replies.
+- **OPEN:** 11 gate-sweep owner replies; OTTO three-gaps reply (D:L1365); scanner label fix; READS re-attest; MIDAS guard runs; GIBBS L3; row 6 re-read; 23 profile refreshes; scorecard 12/04; HANS and AEOLUS sweep replies. Will chose a checkpoint stop after the sweep (22:47 ET 12/01).
