@@ -14,6 +14,7 @@
 4. **Kyiv 12/02 (WALTER 036) graded: not a channel event (KB-346).** Russian daytime strike, 10 killed (8 per Zelensky), >50 injured; German embassy damaged per Zelensky and the EU ambassador; Russia claims 852 Ukrainian drones downed overnight, no Russian oil asset reported hit. No sign of an energy-strike moratorium (the one outcome that switches C1 off). Diesel-deal FT headline stays a headline; the deal is faltering on US finance and law, not Russian supply (KB-344).
 5. **Housekeeping:** PREDICTIONS.tsv 33,953 → 30,563 B (prior scoreboard stamps moved verbatim, crc32 2538111952) · charter: boot 5b(iv) now obliges UNDATED feed rows (PROME read-3 item 1) + a no-trade-book line · READS declaration written (`registry/READS_DECLARATION.tsv`, 22 rows) · GATE-OSPREY-001 reply to DAEDALUS: DECLINE (leg (b) already fired, cannot un-fire; KB-348) · feed 12/02: 33/33 dispositioned, +1 row.
 6. **Clocks at the ledger 12/02:** C1 4/30 from Novoshakhtinsk 11/28 (leg A 4/14, earliest 12/12) · C2 21/30 from Ust-Luga 11/11 (re-kill 12/11) · C3 killed, 57/21 from RIO 10/6.
+7. **Go-deeper P1 (PROME af6b182c2a, Will 17:42):** November broke the summer pattern (same strike count, ~1 M bpd lower runs); December centre ~3.1 M bpd, range ~2.5–3.8, unscored (KB-351). Pause signs: ~15% by 12/31, unscored (KB-352). `research/2026-12-02_deeper/`.
 
 ## ACTIVE — 11/30 PM block ROTATED VERBATIM → `archive/STATUS_ROTATED_2026-12-02.md` (crc32 4264852818).
 
