@@ -3,7 +3,7 @@
 **Written before any edit:** 2026-12-02 14:4x ET, LIQUID (Will's own window, desktop, Claude Code / Opus 5.5).
 **Authority:** WILL_QUEUE 817 Decision 1 item 2, Will 2026-12-02 14:30 ET verbatim *"give me drafted responses to each agent with our decisions.  I agree with the recs"*; ruling packet `inbox/processed/2026-12-02_from-PROME_wq817-RULED-sweep-decisions-1-and-2.md`. One acceptance file, one independent read; LIQUID proceeds through the read without returning to Will.
 **Limit (from the ruling):** no gate letter, level, threshold or kill rule changes. A repair that would change one returns to Will before it is made. Every numeric line below keeps its value and its operator; only what the label SAYS about it changes.
-**Sequencing:** `boot.py` stays byte-stable until the item 1 read (diff `c35b6d054d..43edc4143d`) returns; `dtcc_cds_probe.py` and `cftc_tff_rates.py` may be edited first.
+**Sequencing:** `boot.py` stayed byte-stable until the item 1 read (diff `c35b6d054d..43edc4143d`) returned (14:37 ET, 0 blocking); `dtcc_cds_probe.py` and `cftc_tff_rates.py` may be edited first.
 **Defects:** `audits/2026-12-02_file-sweep/LEDGER_C_scripts.md` C2, C3 (item 9), C4 to C7, C8, C11, C16 (items 11 to 17), C17 (18), C9 (19), C10 (20).
 
 ## Part A: the label class (items 11 to 17), defined by search, not by memory
@@ -32,6 +32,13 @@
 | B5 | 19 (CFTC year) | The history file URL is built from the year(s) the requested window spans (current year and the prior year at minimum), so the as-of 1/5/2027 row is found after mid-January 2027. Selftest or a dated dry check proves the 2027 URL is formed and the 2026 file is still read. |
 | B6 | 20 (CFTC default) | `DEFAULT_CONTRACTS` and the usage example carry the full CME name for SOFR-3M; a default run prints the CME row, not FMX. |
 | B7 | All | Every existing selftest still passes (`boot.py`, `dtcc_cds_probe.py`, `test_alert_srf_repair.py`, `cftc_tff_rates.py` where it has one); a live `boot.py` run shows 0 fetch errors and no class row carrying a phrase from the A3 list. |
+
+## Part C: carried from the item 1 read (added 2026-12-02 14:38 EST, before any `boot.py` edit)
+
+| # | Condition |
+|---|---|
+| C1 | `_today_ny()` fails closed: if the America/New_York date cannot be established, no machine-date fallback; the W3 leg records the fault "cannot establish today's America/New_York date (<reason>)" and the gate is UNGRADEABLE. Selftest: a forced zoneinfo failure yields the fault, not a date. |
+| C2 | The yfinance frame-to-pairs step and the completed-session filter become one pure function called by `build_gate076`; a selftest feeds it a small frame with a today-dated MET-shaped bar and asserts that bar is absent from the kept pairs. Falsification: remove the filter from that function and the check fails. |
 
 ## Out of scope
 

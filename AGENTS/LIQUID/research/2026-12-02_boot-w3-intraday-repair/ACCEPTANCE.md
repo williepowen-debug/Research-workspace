@@ -42,3 +42,13 @@
 
 **State: IMPLEMENTED · TESTED (author's tests only) · NOT INDEPENDENTLY VERIFIED.** One read, bounded to this diff, supplied by PROME (WQ-817 item 1).
 
+## Independent read 1 of 1 (PROME-supplied Sonnet cold reader, returned 14:37 ET; recorded 2026-12-02 14:38 EST)
+
+Packet `inbox/processed/2026-12-02_from-PROME_boot-w3-repair-independent-read.md`; ledger `PROME/reports/2026-12-02_liquid-boot-w3-repair-read.md`. **0 blocking, 2 advisory.** A1, A2, A4, A5 hold by read and snippet; A3 by read; A6 selftest re-run PASS (falsification not re-run); A7 not run live (reader not permitted).
+
+| Advisory | Disposition |
+|---|---|
+| CE4: `_today_ny()` falls back to the machine date silently; a clock zone ahead of Eastern keeps the open bar | **Carried into the item 2 batch** as condition C1 (`research/2026-12-02_script-batch-repair/ACCEPTANCE.md`): fail closed, W3 UNGRADEABLE with the reason |
+| The selftest does not cover `build_gate076`'s wiring; deleting the filter call stays green | **Carried into the item 2 batch** as condition C2: the frame-to-pairs path becomes one tested function |
+
+**State: IMPLEMENTED · TESTED · INDEPENDENTLY VERIFIED (read 1, diff-bounded) · STILL UNRESOLVED: CE4 and the wiring test, both carried to the item 2 batch under its own read.** Episode closed for this diff.
