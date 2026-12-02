@@ -1,6 +1,6 @@
 # December 2 afternoon — SPR delivery arithmetic and the Hormuz LNG-carrier strike
 
-Session brent-2026-12-02-e3db6429 (Claude Code, Opus 5.5, desktop), Will-opened, 14:43–15:2x EST (times from `date`). Will asked me to process "new SPR news" and "an alert in the Middle East". **Neither came through WALTER:** my inbox is empty locally and on origin, and WALTER's last card for BRENT is 20261202-017. WALTER closed out at 13:32 ET (STATUS 18:34Z) and no window was running, so nothing after that was carded. Both items below are my own direct reads.
+Session brent-2026-12-02-e3db6429 (Claude Code, Opus 5.5, desktop), Will-opened, 14:43–15:2x EST (times from `date`). Will asked me to process "new SPR news" and "an alert in the Middle East". **Neither came through WALTER:** my inbox is empty locally and on origin, and WALTER's last card for BRENT is 20261202-017. WALTER's STATUS records a full closeout at 13:32 ET (18:34Z) and its route/delivery logs show no write after 13:48 ET, so nothing after that was carded. **Correction 15:14 ET:** I inferred "no window running" from that closeout record; Will says WALTER is running (session walter-b7 is listed live, idle). BRENT messaged walter-b7 at 15:1x ET with both items to dedupe and card. Both items below are my own direct reads.
 
 ## 1. SPR: the end-December date in this morning's note is not supported by the volumes
 
@@ -59,7 +59,7 @@ Session brent-2026-12-02-e3db6429 (Claude Code, Opus 5.5, desktop), Will-opened,
 
 **Assessment**
 - **BG-02 not met:** not crude, not sunk, cargo loss not reported. KILL-LEG2-JWC unaffected.
-- Owners: FALCON and HAWK grade the incident; SAM owns LNG→Japan. **WALTER has not carded it** (closed out 13:32 ET). I do not route around WALTER; the gap is reported to Will.
+- Owners: FALCON and HAWK grade the incident; SAM owns LNG→Japan. **WALTER had not carded it by 15:14 ET** (no WALTER log write after 13:48 ET; walter-b7 messaged). I do not route around WALTER; the gap is reported to Will.
 - Logged to `combo:gulf-access-cost` (docket/CATALYSTS.tsv). This is the first LNG carrier in this row's census since 11/1, so the attack set now reaches gas cargoes, not only crude tankers.
 
 ## Sources read this session
