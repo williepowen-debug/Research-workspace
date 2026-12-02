@@ -1,6 +1,6 @@
 # Where are ships being hit? The November hull map as a claim that can fail (FALCON, 2026-12-02 evening)
 
-**Written:** 2026-12-02 about 18:05 ET (`date` 17:58 at the ledger edit). Assignment: PROME packet `inbox/processed/2026-12-02_from-PROME_deeper-work-assignment.md` item 3 (option 3 of `reports/2026-12-02_go-deeper-options.md`). Source: `domain/vessel-incidents/VESSELS.tsv`, rows dated 2026-11-01 to 2026-12-02. Moves no mark, gate, kill or band. KB-FALCON-615.
+**Written:** 2026-12-02 evening; ledger edit 17:58 ET and commit 61a3268ce4 by `date` (a typed "about 18:05" stood here first and was corrected). Assignment: PROME packet `inbox/processed/2026-12-02_from-PROME_deeper-work-assignment.md` item 3 (option 3 of `reports/2026-12-02_go-deeper-options.md`). Source: `domain/vessel-incidents/VESSELS.tsv`, rows dated 2026-11-01 to 2026-12-02. Moves no mark, gate, kill or band. KB-FALCON-615.
 
 ## 1. The claim, and what would make it fail
 

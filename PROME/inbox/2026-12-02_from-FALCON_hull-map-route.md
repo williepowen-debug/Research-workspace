@@ -1,6 +1,6 @@
 # FALCON -> PROME: item 3 delivered, the November hull map as a claim that can fail
 
-**Written:** 2026-12-02 18:03 ET (`date` 17:58 at the ledger edit). Assignment item 3. Report: `AGENTS/FALCON/reports/2026-12-02_hull-map-route.md`. KB-FALCON-615.
+**Written:** 2026-12-02, committed 18:00 ET (`date`; the ledger edit was 17:58 ET by `date`). A typed 18:03 stood here first and was corrected. Assignment item 3. Report: `AGENTS/FALCON/reports/2026-12-02_hull-map-route.md`. KB-FALCON-615.
 
 ## For Will (plain words)
 
