@@ -10,6 +10,8 @@ What it runs:
   1. Price snapshot — OTTO's tradeable watchlist (CVNA, ALLY) via FORGE fetch.py
   2. Predictions-due scan — thesis/PREDICTIONS.tsv (boot step 4)
   3. Catalyst countdown — docket/CATALYSTS.tsv (boot step 5)
+  4. WINTERKORN cadence, hand-off agreement (STATUS pointer, LAST_COMPLETION top block and
+     MEMORY LAST SESSION name one session; no appended LATER lines), ledger staleness
 
 What it does NOT do: OTTO's domain data (fraud filings, ABS surveillance, bank
 8-Ks) has no clean automated feed — those are news/EDGAR/PACER lookups done
@@ -112,6 +114,46 @@ def winterkorn_last_run(text):
     if not dates:
         return None
     return max(datetime.strptime(d, "%Y-%m-%d").date() for d in dates)
+
+
+# Hand-off agreement (s055, 2026-12-02, Will's "yes go" 08:52 ET). The next session orients
+# on three prose surfaces that no other check reads: the STATUS boot-pointer, the top
+# LAST_COMPLETION block and MEMORY's LAST SESSION heading. At s055's first closeout MEMORY
+# still named s054 and the hand-off block carried appended "LATER" lines that contradicted
+# its own fields; nothing flagged it. This compares the session id each one names.
+HANDOFF_SURFACES = [
+    ("STATUS pointer",       OTTO_DIR / "STATUS.md",          re.compile(r"^> \*\*s(\d{3})\b", re.M)),
+    ("LAST_COMPLETION top",  OTTO_DIR / "LAST_COMPLETION.md", re.compile(r"^## COMPLETION — OTTO — .*?\(s(\d{3})\b", re.M)),
+    ("MEMORY LAST SESSION",  OTTO_DIR / "MEMORY.md",          re.compile(r"^## LAST SESSION — s(\d{3})\b", re.M)),
+]
+
+
+def handoff_check(texts):
+    """texts: {label: file text or None}. Returns (status, lines). Fails closed."""
+    ids, lines = {}, []
+    for label, _path, pat in HANDOFF_SURFACES:
+        m = pat.search(texts.get(label) or "")
+        if not m:
+            lines.append(f"❌ {label}: no session id found (file missing or heading changed)")
+            continue
+        ids[label] = int(m.group(1))
+    if len(ids) < len(HANDOFF_SURFACES):
+        return "FAIL", lines
+    newest = max(ids.values())
+    stale = [f"{l} names s{v:03d}" for l, v in ids.items() if v != newest]
+    lc = texts["LAST_COMPLETION top"]
+    top = lc[lc.index("## COMPLETION"):]
+    nxt = top.find("\n## COMPLETION", 1)
+    later = [l for l in (top if nxt < 0 else top[:nxt]).splitlines() if l.startswith("LATER")]
+    if stale:
+        lines.append(f"🟠 hand-off surfaces disagree: newest s{newest:03d}; STALE: " + "; ".join(stale)
+                     + " (closeout steps 1, 5, 6 not all written back)")
+    if later:
+        lines.append(f"🟠 top LAST_COMPLETION block carries {len(later)} appended LATER line(s): "
+                     "rewrite the block whole (closeout step 6)")
+    if stale or later:
+        return "FINDINGS", lines
+    return "OK", [f"✓ STATUS pointer, LAST_COMPLETION and MEMORY all name s{newest:03d}"]
 
 
 def main():
@@ -254,6 +296,19 @@ def main():
                   f"(due at {WINTERKORN_DUE_DAYS})")
             wk_status = "OK"
     results.append(("WINTERKORN Cadence", wk_status, time.time() - t0))
+
+    print(f"\n  ⏳ Hand-off Agreement...", flush=True)
+    t0 = time.time()
+    texts = {}
+    for label, path, _pat in HANDOFF_SURFACES:
+        try:
+            texts[label] = path.read_text(encoding="utf-8")
+        except OSError:
+            texts[label] = None
+    ho_status, ho_lines = handoff_check(texts)
+    for ln in ho_lines:
+        print(f"    {ln}")
+    results.append(("Hand-off Agreement", ho_status, time.time() - t0))
 
     # N. Ledger staleness — workbook TSVs + trade surface (fleet enforcer, read-only alert; PROME PAT-035)
     if STALENESS.exists():

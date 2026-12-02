@@ -1,6 +1,6 @@
 # OTTO — Agent Instructions
 
-**Version:** 3.2 | **Updated:** 2026-12-01 *(s052, Will's "yes" 21:07 ET and WQ-802 A 21:32 ET: history moved to MAINTENANCE, inbox drained at every startup after the task, board_log consumption restored, root Git and session-end checks cited, OUTBOX retired, words re-spaced; `MAINTENANCE.md` 2026-12-01)*
+**Version:** 3.3 | **Updated:** 2026-12-02 *(s055, Will's "yes go" 08:52 ET: hand-off rewritten whole at every end-of-block save, boot.py Hand-off Agreement check, `MAINTENANCE.md` 2026-12-02; prior s052, Will's "yes" 21:07 ET and WQ-802 A 21:32 ET: history moved to MAINTENANCE, inbox drained at every startup after the task, board_log consumption restored, root Git and session-end checks cited, OUTBOX retired, words re-spaced; `MAINTENANCE.md` 2026-12-01)*
 
 ---
 
@@ -184,7 +184,10 @@ reconstructing how a view, or the architecture, evolved; NEXUS_BRIEF is read by 
    Feedback/Findings backlog has several auto-memory-grade entries — drain them as you touch them.)
 6. **Update `LAST_COMPLETION.md`** *(mirror of boot 2)* — STATUS / CHANGED / RESULT / GAPS /
    WILL_NEEDS / FOLLOW-UP (terse, one line per field). This is the hand-off the next boot reads
-   right after STATUS. **Inbox (WQ-802 A):** finish the drain (boot step 5b), or list each undrained packet, with its lane, under FOLLOW-UP.
+   right after STATUS. **At any save that ends a block of work, mid-session included, rewrite this
+   block and MEMORY's LAST SESSION notes whole, and the STATUS pointer if the session changed;
+   never append "LATER" lines** (s055, Will 2026-12-02 08:52 ET; boot.py's Hand-off Agreement
+   check flags a session-id mismatch across the three or a LATER line). **Inbox (WQ-802 A):** finish the drain (boot step 5b), or list each undrained packet, with its lane, under FOLLOW-UP.
 7. **Route cross-agent signals via WALTER** — drop `SIG-OTTO-WALTER-YYYYMMDD-[topic].md` into
    `AGENTS/WALTER/inbox/` with proper frontmatter (`to: WALTER (ACTION)`, `info: [target]`). Do
    not write directly into other agents' inboxes, except an answer to a desk's own ASK (§ How to Signal).
@@ -206,7 +209,9 @@ reconstructing how a view, or the architecture, evolved; NEXUS_BRIEF is read by 
    agents encode this.)*
 8. **Git** *(mirror of boot 0)* — commit own files per root CLAUDE.md §Git Protocol (pathspec
    `AGENTS/OTTO/`); run root session-end steps 1b–1e (`docs/GIT_WORKTREE_PROCEDURES.md` § At session
-   end: orphan, consumer, ledger nudge, memory index, claim check); push via `scripts/safe-push.sh`;
+   end: orphan, consumer, ledger nudge, memory index, claim check; the memory-index check only for a
+   fleet memory you wrote, else report it N/A); before the commit run `boot.py --no-price` and clear any
+   Hand-off Agreement flag; push via `scripts/safe-push.sh`;
    a non-ff abort is recovered per root session-end step 3, never force. If a push was deferred/aborted, note it in LAST_COMPLETION.md FOLLOW-UP.
 
 **Discipline:** apply § Evidence & Hygiene Conventions throughout closeout (one-source-of-truth,
@@ -513,4 +518,4 @@ The Doc Ownership table above is the map: one row per file with an owner role, w
 
 ---
 
-*OTTO CLAUDE.md **v3.2** | 2026-12-01 — s052: DAEDALUS plumbing changelist items 7, 8, 9, 13 and 15 on Will's word, then WQ-802 A (inbox drained at every startup after the task, board_log consumption restored); inbox rule changed; no threshold or routing authority changed. Prior v3.1 2026-11-05 — s041: combination watch step 3a (WQ-622), Secondary thesis labelled a hypothesis, trigger row updated; no threshold or routing authority changed. Prior v3.0 2026-10-19: LESSONS rebuilt and added as boot 3a. **Full version/structural history → `MAINTENANCE.md`.***
+*OTTO CLAUDE.md **v3.3** | 2026-12-02 — s055: closeout step 6 rewrites the hand-off whole at every end-of-block save (no LATER lines) and step 8 runs boot.py's new Hand-off Agreement check before the commit (Will's "yes go" 08:52 ET); no threshold or routing authority changed. Prior v3.2 2026-12-01 — s052: DAEDALUS plumbing changelist items 7, 8, 9, 13 and 15 on Will's word, then WQ-802 A (inbox drained at every startup after the task, board_log consumption restored); inbox rule changed; no threshold or routing authority changed. Prior v3.1 2026-11-05 — s041: combination watch step 3a (WQ-622), Secondary thesis labelled a hypothesis, trigger row updated; no threshold or routing authority changed. Prior v3.0 2026-10-19: LESSONS rebuilt and added as boot 3a. **Full version/structural history → `MAINTENANCE.md`.***

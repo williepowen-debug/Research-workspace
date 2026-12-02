@@ -38,7 +38,7 @@
 ## LAST SESSION — s055, 2026-12-02 00:35–08:50 ET (Claude Code, Opus 5.5), boot, drain, 12/01 sweep, break-rule draft, DEWEY result
 - Drain: DEWEY ×3 (feasibility ML-426; design read → reply 4e77342849; result ML-428 NO VERDICT, nothing moves), WALTER SIG-W-20261202-002 (R1 receipt COR-20261202-01). 12/01 sweep on Will's word: Hertz not fired; FB McHenry notice late (ML-427), still none 08:47 ET.
 - Break-rule (C1): DRAFT.md written; Will ruled the DESIGN 'A' (WQ-807); Addendum 2 was a seven-minute repair after read 1 and read 2 found 7 ❌ of the same class. Lesson (fleet memory `finding_a_correction_pass_is_unreviewed_work`): one unhurried repair, walk the reader's futures plus own, flag every change of meaning.
-- Closeout lapse caught on Will's process question: MEMORY session notes and the LAST_COMPLETION block were left stale at the first closeout pass and rewritten after it.
+- Closeout lapse caught on Will's process question: MEMORY session notes and the LAST_COMPLETION block were left stale at the first closeout pass and rewritten after it. Fix on Will's word: boot.py Hand-off Agreement check (three surfaces name one sNNN, no LATER lines in the top block) and charter v3.3: rewrite the hand-off whole at every end-of-block save; run `boot.py --no-price` before the closeout commit.
 
 ## SESSION BEFORE — s054, 2026-12-01 late: second boot audit (`AUDIT_2.md`), boot-summary fix (B2 closed by PROME's third read), inbox drain, court reads ML-416 to 425.
 
