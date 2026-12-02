@@ -1,0 +1,33 @@
+# QUBE STATUS
+
+**Last Updated: 2026-12-02 13:50 ET — scaffold by DAEDALUS at build. No QUBE session has run.**
+
+> ⚠️ **FIRST LIVE SESSION: UNSPENT.** Everything below is the builder's seed, not a desk judgment. The first session works `FIRST_SESSION.md` and replaces this page.
+
+## Current judgment
+
+**NONE YET.** QUBE has formed no view on QQQ. The inherited material, not QUBE's own: TERRY's measured findings of 2026-08-04 (`collection/RESEARCH.md`), about 120 days old at build and not re-run. Its first finding is about the data: the QQQ and `^NDX` series disagree in 1999–2003, so any base rate needs its era split. TERRY's playbook of the same date says no measured QQQ edge existed then (`AGENTS/TERRY/qqq/PLAYBOOK.md` § 4).
+
+## Patterns forming
+
+| Pattern | First seen | Observations (count) | Rows | Forward view |
+|---|---|---|---|---|
+| none yet | | 0 | | |
+
+## Open asks
+
+| To | Ask | Sent | State |
+|---|---|---|---|
+| TERRY | accept, partly accept or decline the view-to-card seam and the copy of its QQQ findings | 2026-12-02, by DAEDALUS at build | PENDING |
+| HENRY | accept, partly accept or decline the levels seam | 2026-12-02, by DAEDALUS at build | PENDING |
+
+## Next trigger
+
+Will's first window, or a PROME spawn. Proof test and registration rows: PROME's, asked in the build packet.
+
+## BOTTOM LINE — 2026-12-02 (build)
+
+- **WORK:** scaffold only; TERRY's QQQ findings and script copied (2 files, hashes identical to TERRY's at 79dcc7df44). No analysis done.
+- **CHECKS:** run by DAEDALUS at build; results in `AGENTS/DAEDALUS/builds/QUBE_BUILD_2026-12-02.md`.
+- **DELIVERY:** none owed by QUBE yet.
+- **OPEN:** first live session; two seam asks PENDING; no call registered; no view.

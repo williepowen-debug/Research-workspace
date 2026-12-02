@@ -1,0 +1,3 @@
+# LIVE — Last real data refresh: 2026-12-02 (empty by design) | Staleness sweep (no data): 2026-12-02 | Next: first QUBE session
+# One row per thing noticed, in the session it is noticed. Basis enum: SETTLED | INTRADAY | REPORTED-ONLY | REPRODUCED. IDs OBS-QUB-NNN. Notes starts with combo:<theme> when the row belongs to a combination-watch theme (PROME/COMBINATION_WATCH.md). Logging moves no score, trigger or call.
+ID	Date	Observation	Figure	As_Of	Source	Basis	Pattern	Notes

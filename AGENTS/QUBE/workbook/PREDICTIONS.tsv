@@ -1,0 +1,4 @@
+# LIVE — Last real data refresh: 2026-12-02 (empty by design) | Staleness sweep (no data): 2026-12-02 | Next: first owner call
+# Status enum (STATE_VOCABULARY Class 3): OPEN | HIT | MISS | VOID | STUCK — nuance in parentheticals, narrative in Outcome/Notes. IDs QUB-NN. Confidence = the probability as a number (e.g. 60%), in this column, never only in the Prediction text.
+# Resolve_By = hard YYYY-MM-DD; boot step 4 flags OPEN rows past it. Never a bare expected-event date: name the instrument (QQQ or ^NDX), the bar (settled close, which vendor) and the comparison. Registration and re-marks per FORGE/PREDICTION_DISCIPLINE.md.
+ID	Date	Prediction	Confidence	Timeframe	Resolve_By	Status	Date_Resolved	Outcome	If_Falsified_Action	Notes
