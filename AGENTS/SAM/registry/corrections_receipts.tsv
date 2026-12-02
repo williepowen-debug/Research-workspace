@@ -57,3 +57,5 @@ receipt_date	correction_id	action	note
 2026-12-01T19:17Z	COR-20261201-01	NO-OP	scope=rg of AGENTS/SAM for Meta 120, Nvidia 128 and Mark to Swap: no SAM-owned file cites the corrected CDS figures (only inbox cards); 
 2026-12-01T19:17Z	COR-20261130-04	NO-OP	scope=SAM's own H2 press-conference grade relayed back by WALTER, STATUS already carries H2 about 75pct, primary BOJ transcript kk261201a read 12/1 confirms the walk-back; 
 2026-12-01T19:17Z	COR-20261201-02	NO-OP	scope=SAM holds no FALCON rung or FAL-12 reference outside inbox cards, the IRGC mine claim stays claim-only in SAM's read; 
+2026-12-02T22:00Z	COR-20261202-03	NO-OP	scope=031 item 13 SPR claim never logged by SAM (card 031 not in SAM inbox, no SAM file cites it); 
+2026-12-02T22:00Z	COR-20261202-04	NO-OP	scope=028 NGF27 plus 3.8 pct figure never logged in a SAM file (board_log 028 row notes the supersession); 

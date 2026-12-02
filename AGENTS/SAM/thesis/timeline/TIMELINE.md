@@ -1,5 +1,13 @@
 # SAM TIMELINE
 
+## 2026-12-02 (ET; block written 17:01 ET) — 161 and 'decisive action': Tokyo climbs one rung of its ladder, and December goes to 95%
+
+USD/JPY ran to **161.478** at 06:00 ET (own hourly bars, 12/2 London session in progress; 160.85 at 16:54 ET), the weakest yen since late July. Finance Minister Katayama (FXStreet 01:17 GMT): "Our stance remains unchanged. We will take decisive action if the situation demands it." No rate-check wording, no Mimura remark found, no operation reported. Totan's 15:15 JST chart moved December to **95%** (from 87% on 11/30); SAM moved to **about 85%** (unscored). The BOJ's 12/2 bond buying ran exactly at plan (SAM-33 un-fired).
+
+**Why it matters:** in 2026 Tokyo's sequence was 'decisive' (4/24) → 'the time is approaching' plus Mimura's 'last warning' (4/30) → ¥11.7T of yen-buying. Today is the first rung, not the second. With the hike now fully priced, the yen's surprise path is a BOJ hold (toward 162–164 and then an operation), and an operation would land on speculators already net long yen.
+
+**Forward branch:** 12/2 close at 19:00 ET (CLOSE vs 160); the second rung or a reported rate check; FOMC 12/9; Tankan 12/14; decision 12/18. Paths to 12/18 (unscored): hike with no prior operation ~70%, operation before ~15%, hold ~15%. → `research/outputs/2026-12-02_evening/READ.md`.
+
 ## 2026-12-01 (ET; block written 19:03 ET, grade 19:01 ET) — ✅ RESOLVED: the transcript confirms the walk-back, and USD/JPY closes above 160 for the first time since 9/1
 
 The BOJ transcript of the 11/30 press conference (`kk261201a.pdf`, PRIMARY, read ~14:16 ET) confirms the walk-back in substance: asked whether "including the next meeting" pre-announced December, Ueda said it was "not used to mean anything special" (SAM translation). Band H2 stands; the single-source caveat is lifted. Later the same day Bloomberg reported "BOJ Officials Are Said to See High Chance of December Hike" (title and lede only, body not read): officials' private odds, a different question from the governor's wording. SAM moved December from about 75% to **about 80%** (unscored), against Totan 87%. USD/JPY broke 160 at 10:00 ET (US JOLTS/ISM hour; oil +4.5% on unconfirmed IRGC mine claims; secondary attribution) in a steady grind, and the completed London session closed **≈160.715 (H 160.896)**: TOUCH and CLOSE both YES, the first close above 160 since 9/1 (11/12 and 11/13 had touched and closed under). No MOF or Katayama remark dated 12/1 was found.

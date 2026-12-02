@@ -30,7 +30,7 @@
 | 🟠 Mon Dec 14 2026 | BOJ Tankan (Dec.), 08:50 JST | Large-manufacturer DI, price and wage expectations | Input to the 12/18 decision *(OBSERVED, BOJ calendar)* | SAM |
 | 🟡 Wed Dec 16 2026 | Japan trade balance, November, 08:50 JST | Balance, crude volume, ME crude share | Volume not value; ME share 79.6% in October *(OBSERVED, Customs)* | SAM,BRENT |
 | 🟠 Thu Dec 17 2026 | JGB 20Y auction (MPM day 1) | BTC, tail vs frozen bars | 20Y 10/20 FIRM, 11/18 SOFT *(OBSERVED)* | SAM,BOND |
-| 🔴 Fri Dec 18 2026 | **BOJ MPM decision (Dec 17-18, no Outlook)**, statement time undecided | Hold 1.25% or hike to 1.5%; votes; guidance | Compare with the latest reviewed Totan chart (Dec 87% on 11/30 15:15 JST, after the press conference, same as 11:15 JST; 76% on 11/27). A policy-rate move is not a SAM-33 capping op *(OBSERVED)* | SAM,PROME,HENRY,BOND,LIQUID |
+| 🔴 Fri Dec 18 2026 | **BOJ MPM decision (Dec 17-18, no Outlook)**, statement time undecided | Hold 1.25% or hike to 1.5%; votes; guidance | Compare with the latest reviewed Totan chart (Dec 95% on 12/2 15:15 JST; 87% on 11/30 15:15 JST, after the press conference; 76% on 11/27). A policy-rate move is not a SAM-33 capping op *(OBSERVED)* | SAM,PROME,HENRY,BOND,LIQUID |
 | 🟡 Fri Dec 18 2026 | National CPI, November | Headline / core / core-core, 2025 base | 2025-BASE ONLY. Same day as the decision *(OBSERVED)* | SAM |
 | 🟡 Wed Dec 23 2026 | BOJ MPM minutes, Oct 29-30 meeting, 08:50 JST | October hold discussion | Context after 12/18 *(OBSERVED, BOJ MPM schedule)* | SAM |
 | 🟡 Thu Dec 24 2026 | JGB 2Y auction | BTC, tail | Front end after the decision *(OBSERVED)* | SAM,LIQUID |

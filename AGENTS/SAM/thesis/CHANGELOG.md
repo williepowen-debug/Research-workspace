@@ -8,6 +8,10 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-12-02 (17:01 ET) — TIMELINE only (v1.7 unchanged)
+
+TIMELINE: new block 12/2. Old view: December about 80% vs Totan 87%; intervention leg LIVE on the 12/1 close, no official remark dated 12/1. New view: December about 85% (unscored) vs Totan 95%, a hold is now the surprise; Katayama 12/2 'decisive action if the situation demands it' graded as words at the 4/24 rung (not the 4/30 rung that preceded the April-May operation); leg LIVE, not FIRED; forward paths to 12/18 hike-no-op ~70 / op-before ~15 / hold ~15 (unscored). No threshold, prediction or thesis change. → `research/outputs/2026-12-02_evening/READ.md`.
+
 ## 2026-12-01 (19:03 ET) — TIMELINE + THESIS CURRENT STATE (v1.7 unchanged)
 
 TIMELINE: new block 12/1. Old view: December hike about 75% (H2, single English source); USD/JPY no completed close above 160 since 9/1, intervention leg dormant. New view: transcript confirms the walk-back (caveat lifted); December about 80% (unscored, Bloomberg sourcing story, title only); USD/JPY 12/1 completed close ≈160.715, TOUCH and CLOSE YES, intervention leg LIVE as a risk state (threshold breach, signal via WALTER). THESIS § CURRENT STATE working view: one clause added for the 160 breach. Minor, not a version change: the frame is unchanged and no prediction resolved.
