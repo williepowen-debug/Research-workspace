@@ -131,6 +131,7 @@ flowchart LR
     AEOLUS -->|FL insurance / property| CORAL
     AEOLUS -->|food and goods prices| CARL
     AEOLUS -->|migration| MARCO
+    AEOLUS -->|river levels and freight| HENRY
 
     %% Power (WATT), AI-capex (VULCAN), Metals (MIDAS) — DAEDALUS build 2026-07-10/11
     AEOLUS -->|grid-stress detection| WATT
@@ -220,7 +221,7 @@ flowchart LR
 | Private credit | BROCK → SHADE → LIQUID / REGINALD | Gates, PIK/NAV stress, insurer wrapper funding, NDFI bank bridge |
 | Energy shock / war | {OSPREY, FALCON} → HAWK → BRENT → HENRY/LIQUID/CARL (acute theater signals → BRENT direct, HAWK cc) | Theater kinetic/chokepoint events, cross-war reconciliation, Brent/storage/insurance, inflation/demand destruction |
 | Housing | HOMER → CARL / REGINALD / HENRY | Foreclosure pipeline, GSE-vs-CMBS multifamily divergence, builder margins, HPI, mortgage-rate surface |
-| Climate → economy | AEOLUS → BRENT / CORAL / CARL / MARCO | Insurance losses, ag/food supply shifts, energy-demand swings on a weather/structural horizon |
+| Climate → economy | AEOLUS → BRENT / CORAL / CARL / MARCO / HENRY | Insurance losses, ag/food supply shifts, energy-demand swings on a weather/structural horizon |
 | Power | AEOLUS → WATT → HENRY / CARL; BRENT → WATT | Grid emergencies (PJM EEA), LMP spikes, capacity-auction clears at cap, data-center load |
 | AI-capex | VULCAN → VIOLET / HENRY / WATT; ZHAO / HAWK → VULCAN | Hyperscaler capex guides, Mag-7 concentration, memory cycle, export controls, Taiwan chokepoint |
 | Industrial cycle | HANS → ISHM → HENRY / CARL / LABOR / REGINALD-GIBBS / WATT; ISHM → VULCAN (J1), → LIQUID / RED (J2) — added 2026-10-23 (WQ-507 A; desk built under WQ-506) | ISM/PMI new orders vs inventories, core capex orders, IP/CU, freight volumes (Cass, rail carloads, Class 8), the eight bellwethers' guides; ISM Mfg <47 = the recession trigger (ISHM owns, HENRY informed) |
