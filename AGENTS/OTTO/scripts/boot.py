@@ -30,6 +30,7 @@ from datetime import datetime
 from pathlib import Path
 
 DATE_ROW = re.compile(r"\d{4}-\d{2}-\d{2}")  # identifies catalyst data rows in sub-script output
+TITLE_STAMP = re.compile(r"— \d{4}-\d{2}-\d{2} \d{2}:\d{2}")  # a sub-script title line, not a row
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
 OTTO_DIR = SCRIPTS_DIR.parent
@@ -147,21 +148,35 @@ def main():
             # the exact miss the countdown exists to prevent. (2026-07-25: 3 of 4 fired
             # rows were hidden at boot — incl. the First Brands creditor-vote deadline,
             # a direct dependency of the OTTO-32 resolver.)
-            section_end = ("IMMINENT", "UPCOMING", "HIGH PRIORITY in horizon")
-            in_fired = False
+            # s054 (12/01, Will's "yes fix the boot summary"): the IMMINENT section is
+            # sticky too. The glyph filter hid four 🟡 rows that night, one dated TODAY
+            # (Hertz watch) and one inside the 5-trading-day window (EART 2026-5). A row
+            # inside IMMINENT is due now whatever its priority. Rows dropped elsewhere
+            # are COUNTED on one line, never silently removed.
+            sticky_start = ("RECENTLY FIRED", "IMMINENT")
+            section_end = ("UPCOMING", "HIGH PRIORITY in horizon")
+            in_sticky = False
             shown = False
+            hidden = 0
             for ln in out.splitlines():
-                if "RECENTLY FIRED" in ln:
-                    in_fired = True
-                elif in_fired and any(k in ln for k in section_end):
-                    in_fired = False
-                if in_fired and DATE_ROW.search(ln):
+                if any(k in ln for k in sticky_start) and not DATE_ROW.search(ln):
+                    in_sticky = True
+                elif in_sticky and any(k in ln for k in section_end):
+                    in_sticky = False
+                if in_sticky and DATE_ROW.search(ln):
                     print(f"    {ln}")
                     shown = True
                     continue
                 if any(k in ln for k in key):
                     print(f"    {ln}")
                     shown = True
+                elif (DATE_ROW.search(ln) and not ln.lstrip().startswith("↳")
+                      and not TITLE_STAMP.search(ln)):
+                    hidden += 1
+            if hidden:
+                print(f"    … {hidden} dated row(s) filtered out (not flagged, not in an "
+                      f"IMMINENT or FIRED window); boot.py --verbose lists every row")
+                shown = True
             if not shown:
                 print(f"    ✓ ran cleanly, no alerts")
         # §8 rule 5 — verdict from MARKER-PRESENT alongside rc, never rc alone.
