@@ -14,9 +14,10 @@ Prior SCRATCH (12/1 standard closeout) is in git: `git log -p -- AGENTS/BOND/SCR
 - **Transition-file sweep (Will's ask at closeout):** TRADE row 2 and THESIS channel row still read "Inactive watch 1/5", stale since 10/29 → corrected. FL-BND-03 evidence carried 10/05 → refreshed. THESIS credit leg 3 → 12/1. 5 KB rows past Stale_By dispositioned. STATUS rotated to 24,388 B (`archive/2026-12-02_STATUS_rotation.md`, verbatim).
 - **Packets:** PROME (VX-BND-07 convention ask), TERRY (follow-up: NO CARD stands, four named changers).
 
-## NOT DONE
+## ADDENDUM 14:5x ET (Will: "can we do 1 now?")
 
-- **12/2 10–20Y buyback F2 read:** op 13:40–14:00 ET, results about 14:15, after this closeout. The boot F2 carrier will show it OWED (rc 1) until read and routed to RED.
+- **12/2 10–20Y buyback F2 read DONE:** OFF-THE-RUN, recent share 0.00%, ninth of nine; 99.67% into `912810TC2` (2.000% Nov-2041). Offered **$75.775B**, the largest of 142 nominal ops since 2024-04-03, 12.63x the cap; offers by CUSIP unpublished (GAP). KB-BND-626; ledger row; packet `AGENTS/RED/inbox/2026-12-02_from-BOND_F2-2026-12-02-10-20Y-off-the-run-read.md`. Carrier clean.
+- **WQ-814 RULED A (Will 14:30 ET), received via PROME 14:33 ET, NOT yet encoded.** Packet `inbox/2026-12-02_from-PROME_wq814-RULED-A-vx07-upgrade-rule.md`: consecutive + HY rising into the band; the 10/29 condition retired; score stays 2; no re-grading of past sessions. Owed: replace the STATUS upgrade cell (not annotate), write the checkable form, send PROME the one 'rising' sentence BEFORE grading on it, add the 'would have scored 3 ... retired by Will, WILL_QUEUE 814, 2026-12-02' sentence. Also read `inbox/2026-12-02_from-LIQUID_hy-1201-month-turn-base-rate.md` (month-turn base rate, changes no grade). Both sit in the GENERAL inbox: process them at next boot.
 
 ## NOT MOVED
 
@@ -28,7 +29,7 @@ C1 STATUS rewritten for 12/2 and rotated under 75% of the cap. C2 KB-BND-623 to 
 
 ## NEXT (dated)
 
-1. **Next boot:** 12/2 buyback F2 read → RED (`monitors/buyback_f2.py --op 2026-12-02`) · ICE 12/2 HY (recorded only; no grade on the unratified condition) · Will's ruling on the VX-BND-07 convention, if PROME has registered it.
+1. **Next boot:** encode WQ-814 A and send PROME the 'rising' sentence (see ADDENDUM) · LIQUID month-turn packet · ICE 12/2 HY (recorded only until the 'rising' sentence clears).
 2. **Thu 12/3 after 16:15 ET (D:L1285):**
    - **(a) WQ-291 dealer leg:** `analysis/2026-11-29_catchup/wq291_5y_1124_grade.py 45.931`, MET iff 3–6Y as-of 11/25 ≥ $54.531B. Settles that leg only: not warehousing, not the long end.
    - **(b) November funding leg for the 11/24 fire:** UNGRADED permanently; no window is set after the fact.

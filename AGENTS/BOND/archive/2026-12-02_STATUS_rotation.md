@@ -12,3 +12,7 @@ Prior: 2026-12-01 17:1x ET, evening write-back (not a closeout), fresh context r
 
 | Vendor 5Y/10Y/30Y 12/1 | ^FVX 4.89 / ^TNX 5.05 / ^TYX 5.41 at 11:17 ET (+13/+13/+11bp); 5.00 / 5.38 (10Y/30Y) by 08:20 ET; ZTH27 101.730 [11:00] | [EST vendor intraday, KB-BND-618; official 12/1 above] |
 | Vendor 10Y/30Y | ^TNX 4.923 / ^TYX 5.301 [11/30 session]; ^TNX intraday high about 4.98 near 09:30 | [EST vendor] |
+
+### Fed path dashboard cell, 12/1 11:20 ET and 11/30 readings (moved verbatim 2026-12-02 addendum)
+
+12/1 11:20 ET: 12/9 +27.1bp in-month; Sep-2027 4.745 (+11.0bp), Dec-2027 4.700 (+13.5); peak 4.755 Oct-2027 (+86.5bp vs EFFR 3.89 [11/30])** [rates_context, vendor bars]. 11/30: 12/9 +26.8bp in-month (Dec contract 4.070, EFFR 3.88 [11/27]), more than one 25bp step; Sep-2027 4.665 (4.530 [11/25], 4.595 [11/27]); strip peak 4.670 Oct-2027 (+79.0bp)
