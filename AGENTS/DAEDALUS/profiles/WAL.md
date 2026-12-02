@@ -1,96 +1,124 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L4/M. Trigger: NO Staleness line, so the review cannot test one; bounded delta owed and a trigger line added. Detail: `runs/2026-11-16_PR10/reader_C2.md` § WAL (e).
+# Agent Profile — WAL
 
-> **Δ 2026-11-02 — bounded Production Review through 3b336483d.** Read this body with the current WAL row in `runs/2026-11-02_PRODUCTION_REVIEW_READER_A.md` § Additional registered perimeter / Compact per-desk findings and `upgrades/PRODUCTION_REVIEW_2026-11-02.md`. Named current facts there supersede prior delta claims; coverage limits and fired-trigger dispositions travel with them. Whole-profile vintage and body below are unchanged. Further structural work requires the existing firming touch; November 4 remains the post-cutoff review checkpoint.
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-# Agent Profile — WAL (Western Alliance Bancorp single-name bank desk)
-
-**Profile vintage:** 2026-10-30 (whole-profile refresh; replaces the 2026-08-07 body, preserved verbatim at `profiles/_prior/WAL_2026-10-30_before_refresh.md`, crc32 3865287047).
-
-**Built by:** DAEDALUS · **Date:** 2026-10-30 · **Comprehension method:** 3-reader Mode-A fan-out (R1 architecture · R2 ledgers/falsification/guards · R3 flows/consumers/review reconciliation), raw reports at `runs/2026-10-30_WAL_REFRESH_READERS/`, synthesis `runs/2026-10-30_WAL_REFRESH.md`. Paths below are repo-relative.
-**Subject state at build:** WAL not live; last WAL-authored commit `4a7d83e28` 2026-10-28 23:34 ET (laptop, Opus 5.5, interactive). Four arrivals since are unprocessed (PROME, REGINALD and TERRY packets; WALTER signal SIG-W-20261029-020).
-
-> A Profile is DAEDALUS's durable understanding of a heavy agent. Section-tasks read the relevant slice of this, not the raw agent; re-read the file before applying any change (PAT-009).
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `AGENTS/WAL/CLAUDE.md`, `STATUS.md` · by head and structure: `MEMORY.md`, `THESIS.md` (header), `CHANGELOG.md` (top), `CHARTER_REFERENCE.md` (§ FILES), `INDEX.md`, `AGENTS.md`, `POSITIONS.md`, `NEXUS_BRIEF.md`, `REGINALD_CHANNEL.md` (top), the three Q3 frame/rule files and the Q2 frame (heads), `EARNINGS_PREP.md`, `SCENARIOS.md`, `WEAKNESSES.md`, `LEADERSHIP.md`, `MARKET/TRADE_LOG.md`, `FRAUD/STATUS.md`, `workbook/PREDICTIONS.tsv` (all rows' Status), `KB.tsv` (header, scripted counts), `MI3_SERIES.tsv`, `RETIRED_CLAIMS.tsv`, `DRIFT_HISTORY_2026-10-14.json` (review date), `board_log.tsv`, `registry/corrections_receipts.tsv`, five check scripts plus `market_tracker.py` and one test file (docstrings, exit logic), WAL's rows in `PROME/registry/READS.tsv`, `PROME/ROSTER.md`, DOCKET L1327, TERRY `SETUPS.tsv:24` · listed only: `research/`, `sources/`, `archive/`, `inbox/processed/`, `outbox/delivered/`, `FRAUD/` bodies, the one-shot research scripts
+**Staleness:** refresh when ANY fires — a `TRADE.md` or a new `*GRADING_FRAME*`/`*RESCORE_RULE*` file appears at the desk root, or `POSITIONS.md` loses its FROZEN line 1 · the charter's `## ` section list changes (now IDENTITY · RUNTIME AND DELIVERY · OUTPUT RULES · DOC OWNERSHIP · DOMAIN SCOPE · CROSS-AGENT SIGNALS · GIT PROTOCOL · FILES) · the set of paths in WAL's `READ` rows of `PROME/registry/READS.tsv` changes · WAL's FLEET_MAP Class changes from Market · day clock: 60 days.
+*Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && ls AGENTS/WAL/TRADE.md AGENTS/WAL/*FRAME*.md AGENTS/WAL/*RESCORE*.md 2>&1; head -1 AGENTS/WAL/POSITIONS.md | cut -c1-40; grep '^## ' AGENTS/WAL/CLAUDE.md | tr '\n' '|'; echo; grep -P '^READ\tWAL\t' PROME/registry/READS.tsv | cut -f3 | sort | tr '\n' ' '; echo; grep -P '^WAL\t' AGENTS/DAEDALUS/FLEET_MAP.tsv | cut -f2`
 
 ---
 
 ## 1. Identity
 
-- **What it is:** a market-class single-name desk that owns Western Alliance Bancorporation (NYSE: WAL) completely: "every office-classified migration, every FRAUD/ litigation development, every MI3 data point, every pre-registered grading frame on a WAL print" (`AGENTS/WAL/CLAUDE.md:11`). Promoted out of `AGENTS/REGINALD/WAL/` 2026-07-25 (`builds/wal_promotion/PROMOTION_REVIEW.md`).
-- **Signature discipline:** frozen, pre-registered print and filing grading frames, graded verbatim, plus a pre-registered outcome → weight map (`AGENTS/WAL/Q3_10Q_RESCORE_RULE_2026-10-22.md`, Will-approved 10/22 12:37 ET). The fleet's reference implementation of that pattern.
-- **Current judgment (owner, 10/28):** thesis **v2.4** (8/20); weights Bear-fast 2 / Bear-medium 16 / Base 45 / Bull 30 / Tail 7; EV $75.96, PT $52–76; composite 13/25. Q3 print + call graded 10/19–10/21: WAL-02 INVALIDATED (30 bps), WAL-01 INVALIDATED-PROVISIONAL ($272.75M office classified), migrations DISCONFIRM, coverage 118%. What remains of the bear is the **$99M life-science appraisal**, PENDING the Q3 10-Q (`AGENTS/WAL/STATUS.md:7-34`).
-- **Seams:** REGINALD is the obliged consumer (cohort, KRE, funding, peers, price guards stay REGINALD's; pointer-only seam, `CLAUDE.md:107,136-138`). TERRY constructs trades; WAL books dispositions in `POSITIONS.md` and never sizes. Edges also to OTTO/BROCK (First Brands / Jefferies), OZK, WALTER.
+| Field | Value (evidence) |
+|---|---|
+| Domain | Western Alliance Bancorporation (NYSE: WAL), single-name bank specialist (`CLAUDE.md:3`); "You own one bank, deeply" (`:11`) |
+| Class | FLEET_MAP Class **Market** (ladder); ROSTER responsibility class **EVENT-DRIVEN SPECIALIST**, cadence print-driven (`PROME/ROSTER.md:100,107`). Different axes, not a conflict |
+| Role | Owns the WAL thesis and calibration record, pre-registered print grading, MI3, the FRAUD/ litigation arc and `workbook/` (`CLAUDE.md:120`). Signals REGINALD, TERRY, OTTO/BROCK, OZK (`:4`) |
+| Not owned | cohort, KRE, FHLB, peers → REGINALD; First Brands → OTTO; private credit → BROCK; macro → HENRY/LABOR (`:122`) |
+| Trade seam | WAL never sizes; a "trade idea, trigger NOT fired" packet goes to TERRY, Will decides (`:140`) |
+| Current judgment home | `STATUS.md:30` (v2.5, composite 13/25); version owner is `THESIS.md:3` |
+| Signature discipline | frozen pre-registered frames, graded verbatim, with the PREDICTIONS leg named in the delivery contract (`:20`) |
 
-## 2. File anatomy (where the richness lives)
+## 2. File anatomy (tracked at cutoff: 447 files, 17,914,696 B)
 
-| File | Role | Bytes (% of 32,550 B budget) | Boot read |
+| Path | Files / bytes | Holds | Read how |
 |---|---|---|---|
-| `AGENTS/WAL/CLAUDE.md` | charter: boot 0–8, closeout checklist, doc ownership, signal table; every check carries its born-from incident inline | 28,784 (**88%**, rotate tier; L810 hot/cold split owed) | whole |
-| `AGENTS/WAL/STATUS.md` | BOTTOM LINE, LATEST (sourced rows), JUDGMENT, Q3 frozen-frame grades, convergence matrix `:75-86`, **EXIT RULES `:88-99`** (stamped 10/22, re-checked 10/28), NEXT CARRIERS `:101-110` | 19,714 (61%), 114 lines | whole |
-| `AGENTS/WAL/MEMORY.md` | one current handoff (open question, last/next session) | 7,567 | whole |
-| `AGENTS/WAL/THESIS.md` + `CHANGELOG.md` | v2.4 + superseded versions inline; header line 3 is machine-read | 61,921 + 69,779 | scoped |
-| Frames | Q3 print frame (graded) · **Q3 10-Q frame (frozen 10/22)** · re-score rule (amendable until the 10-Q is on EDGAR) · Q2 frames and `EARNINGS_PREP.md` 🧊 | 6–34 KB each | task-scoped |
-| `AGENTS/WAL/workbook/` | `KB.tsv` 293,696 B (270 rows, 184 ACTIVE, two-clock header) · `PREDICTIONS.tsv` (3 rows) · `RETIRED_CLAIMS.tsv` (40 rows, drift-check patterns) · `MI3_SERIES.tsv` (12 quarters, LIVE, Q3 row owed) · `DRIFT_HISTORY_2026-10-14.json` (identity baseline, review_by 11/9) | — | via scripts |
-| `AGENTS/WAL/scripts/` | `boot.py` (built 10/28, boot step 5) · `predictions_due_check.py` · `kb_expiry_check.py` · `derived_drift_check.py` · `maintenance_state_check.py` · 2 test files (19/19 pass) · 4 dated one-shot research scripts | — | executed |
-| `AGENTS/WAL/REGINALD_CHANNEL.md` | pair log, 204 lines, top entry 10/19 | 29,071 | scoped (top-scan) |
-| `AGENTS/WAL/POSITIONS.md` | only trade surface (no TRADE.md); accepted broker mirror vintage 10/19 | 8,970 | summary |
-| `research/` (61 files) · `sources/` (114 tracked, 35.7 MB on disk) · `FRAUD/` (7) · `archive/` (47) | Q3 grade reports live in `research/`; FRAUD records carry dated riders; archive rotations carry sha256/crc | — | no |
+| `CLAUDE.md` | 21,156 B | boot 0–7c, execute 8, close checklist, signal table | whole every boot |
+| `STATUS.md` | 26,140 B, 139 lines (80% of 32,550 B read cap) | CURRENT blocks, JUDGMENT, CONVERGENCE MATRIX `:98-109`, EXIT RULES `:111-122`, NEXT CARRIERS `:124-135` | whole |
+| `MEMORY.md` | 9,296 B | one handoff block, open question first | whole |
+| `THESIS.md` / `CHANGELOG.md` | 69,553 / 75,921 B | thesis v2.5; header line 3 is machine-read | header + top entry |
+| `CHARTER_REFERENCE.md` | 7,453 B | § DOC OWNERSHIP and § FILES moved out of the charter | on demand |
+| `INDEX.md` · `AGENTS.md` | 7,896 · 1,045 B | cold-start nav · Codex shim | on demand |
+| `NEXUS_BRIEF.md` | 21,256 B | pinned to a STATUS commit, last write of a session | written at close |
+| `REGINALD_CHANNEL.md` | 34,068 B | pair log, newest entry first | top-scan only |
+| `POSITIONS.md` | 10,090 B | FROZEN 2026-11-29 history table (10/19 legs) | checked by script |
+| Frames and rules (7 root files) | Q2 frame, PREPRINT_RECON, EARNINGS_PREP (frozen), Q3 print frame, Q3 10-Q frame, Q3 re-score rule, Q2 10-Q read | graded or spent; no Q4 frame at cutoff | task-scoped |
+| `workbook/` | 7 files, 524,265 B | `KB.tsv` 369,452 B (302 rows: 125 ACTIVE, 177 SUPERSEDED), `PREDICTIONS.tsv` (8 rows), `RETIRED_CLAIMS.tsv`, `MI3_SERIES.tsv`, `MARKET_TRACKER.tsv`, `KB_INDEX.md`, `DRIFT_HISTORY_2026-10-14.json` | via scripts |
+| `scripts/` | 13 files, 111,794 B | 5 boot checks + `market_tracker.py` + 2 tests + 5 dated one-shot research scripts | executed |
+| `research/` | 77 files, 2,214,075 B | grade reports, read-across records | listed |
+| `sources/` | 126 files, 12,952,418 B | primary extracts (binaries gitignored) | listed |
+| `archive/` | 53 files, 967,777 B | verbatim crc/sha rotations | listed |
+| `inbox/` | 104 files, 217,828 B | 1 loose packet (PROME 12/02, after the last session); 79 processed, 23 WALTER processed | boot step 6/7b |
+| `outbox/` | 29 files, 109,469 B | `delivered/` copies | listed |
+| `FRAUD/` | 7 files, 136,194 B | records with dated riders | listed |
+| others | `STATUS_ARCHIVE.md` 72,450 · `MEMORY_ARCHIVE.md` 66,484 · `board_log.tsv` 10,921 · `MARKET/` 831 · `registry/` 166 · `reports/` 8,435 B | | |
 
-Absent by design: `LESSONS.md`, `CALENDAR.md`, `TRADE.md`, `SCRATCH.md` (equivalents named in §4).
+No `TRADE.md`, `LESSONS.md`, `CALENDAR.md` or `SCRATCH.md`.
 
 ## 3. Per-dimension local representation
 
-| Dimension | Local form |
-|---|---|
-| Current judgment | `STATUS.md:7` BOTTOM LINE + `:32-34` JUDGMENT; mirrored pointer-style in INDEX, NEXUS_BRIEF (pinned, `brief_pin_check` rc 0) and MEMORY |
-| Convergence | six scored vectors in STATUS (V1a 1 · V1b-broadening 2 · V1b-magnitude 4 · V2 historical excluded · V3 3 · V4 3 = 13/25) |
-| Exit / kill rules | STATUS §EXIT RULES, six rows with a dated re-derivation stamp |
-| Predictions | `workbook/PREDICTIONS.tsv`: WAL-01 OPEN (provisional INVALIDATED, Resolve_By 11/15), WAL-02 RESOLVED-INVALIDATED 10/19, REG-15 RESOLVED-FAILED 8/20. **No new prediction since 2026-04-24**; Q4 rows promised for the 10-Q session (L793 item 4, ≤11/15) |
-| Logging | KB.tsv with per-row `Stale_By`; RETIRED_CLAIMS; CHANGELOG; board_log; corrections receipts (0 unreceipted) |
-| Trade surface | `POSITIONS.md` (book exists; TERRY constructs, Will orders) |
-| Primary-data falsifier | `MI3_SERIES.tsv` (Bear-fast; Q3 Call Report pull owed, FFIEC token expires 11/5) |
+| Dimension | Where | Form |
+|---|---|---|
+| Thesis | `THESIS.md:3` header; `SCENARIOS.md`; `WEAKNESSES.md` (counter-case) | v2.5, EV $76.60, PT $52-77; CHANGELOG entry required for every THESIS edit (`CLAUDE.md:80`) |
+| Convergence | `STATUS.md:98-109` | six vectors, V2 excluded, composite 13/25; evidence-based re-score owed, DOCKET L1327 dated 2026-12-08 |
+| Invalidation / exit | `STATUS.md:111-122` § EXIT RULES | six rows, State column; stamp `:113` |
+| Thresholds | STATUS EXIT RULES + charter signal table `CLAUDE.md:130-140` | MI3 ≥25%, WAL-01/02 letters, $99M charge-down |
+| Predictions | `workbook/PREDICTIONS.tsv` | 8 rows. **OPEN (5): WAL-03, WAL-04, WAL-05, WAL-06, WAL-07** (made 2026-11-16, Resolve_By 2027-01-31 or 2027-03-01, each with an anchor type). Resolved: WAL-01, WAL-02 RESOLVED-INVALIDATED; REG-15 RESOLVED-FAILED |
+| Logging | `KB.tsv` (per-row `Stale_By`, two-clock header), `RETIRED_CLAIMS.tsv`, CHANGELOG, `board_log.tsv`, corrections receipts | combination watch rows `combo:<theme>` in KB (`CLAUDE.md:71`) |
+| Trade surface | none live at the desk; NOT-FIRED packets to TERRY; `POSITIONS.md` frozen | TERRY `SETUPS.tsv:24` `MGMT-WAL65P-DEC18`, source "WAL / REGINALD" |
+| Boot reads | 25 `READ WAL` rows, `PROME/registry/READS.tsv:548-572` | declared 2026-10-22 |
 
-## §3b. Invalidation-surface inventory (what `falsification_scan` and the sweep read)
+## 3b. Invalidation-surface inventory
 
-| Surface | Stamp | State 2026-10-30 | Mechanical reader |
+| Surface | Kills / flips | Stamp (in-content) | Fired-state form |
 |---|---|---|---|
-| STATUS §EXIT RULES `:88-99` (Bear-medium KILL · Bear-fast KILL · Bear CONFIRM · Thesis RETIRE · GATE-REG-T02 · Robinhood exit guard) | `Kill rail re-derived: 2026-10-22`, re-checked 10/28 (`:90`) | Bear-medium NOT FIRED (leg b PENDING-10-Q); Bear-fast FIRED 8/7; CONFIRM NOT FIRED; RETIRE counter 2 of 3, coverage leg MET; T02 TERMINAL; Robinhood guard run 0 of 3 (REGINALD grades) | **none — hand only.** `falsification_scan.py --agent WAL` sees `CHANGELOG.md` only, so it reads CURRENT whatever the STATUS stamp does (DAEDALUS tool gap) |
-| `PREDICTIONS.tsv` Invalidation column | re-spec 8/20 | WAL-01 open-provisional | `predictions_due_check.py` (both directions verified) |
-| `Q3_10Q_GRADING_FRAME_2026-09-24.md` | registered 9/24, frozen 10/22 | ARMED, awaiting the 10-Q (statutory Mon 11/9) | WAL by hand, verbatim |
-| `Q3_10Q_RESCORE_RULE_2026-10-22.md` | Will-approved 10/22 | ARMED; amendment window closes when the 10-Q is on EDGAR | WAL by hand |
-| `MI3_SERIES.tsv` | data clock 8/07, attention 10/28 | Q3 row owed | `ledger_staleness.py` (rc 1 at every boot until the pull) |
-| `RETIRED_CLAIMS.tsv` | newest row 10/28 | 40 rows | `derived_drift_check.py` CHECK 2 |
+| `STATUS.md` § EXIT RULES (`:111-122`) | Bear-medium kill, Bear-fast kill, Bear CONFIRM, Thesis RETIRE, GATE-REG-T02, Robinhood guard | `:113` "*Kill rail re-derived: 2026-10-22 ... Re-checked 10/28: no carrier has landed since, no state changed.*" (stale: rows below it record the 10-Q, the 11/04 Call Report and the 11/05 retirement) | State cell: `**FIRED 8/7**`, `**NOT FIRED**`, `**TERMINAL**`, `**RETIRED 2026-11-05**` |
+| `workbook/PREDICTIONS.tsv` | each row's Invalidation column | line 1 `# Last real data refresh: 2026-11-16 ...` | Status `RESOLVED-INVALIDATED` / `RESOLVED-FAILED` + `Date_Resolved` + Outcome text |
+| `workbook/MI3_SERIES.tsv` | Bear-fast (MI3 < 25%) | line 2 `# Last real data refresh: 2026-11-04 ...` | new quarter row; the kill is recorded in STATUS, not here |
+| `CHANGELOG.md` | thesis version flips | top heading `## 2026-11-29 — pointer only; v2.5 unchanged (no re-mark)` | new dated entry with a version bump |
 
-⚠️ **Open frame gap (R2 O1, verified by DAEDALUS at the artifact 10/30):** the print frame defines B′₀ / B′ᵤ (appraisal disclosed below carrying, reserve zero or undisclosed) as **adverse** evidence (`AGENTS/WAL/Q3_PRINT_GRADING_FRAME_2026-09-24.md:126-133,187-194`). The 10-Q frame's letter table (`Q3_10Q_GRADING_FRAME_2026-09-24.md:53-58`) has no such letter, so that case reads literally as **B**, and the re-score rule maps B to **Bear-medium 16 → 12** (`Q3_10Q_RESCORE_RULE_2026-10-22.md:24`), a trim on evidence the print frame calls adverse. Only Will can amend the re-score rule, and only before the 10-Q appears on EDGAR.
+Spent, do not scan as live: `Q3_PRINT_GRADING_FRAME_2026-09-24.md`, `Q3_10Q_GRADING_FRAME_2026-09-24.md` (graded 10/19-10/30) and `Q3_10Q_RESCORE_RULE_2026-10-22.md` (applied 10/30; frozen once the 10-Q appeared, rule `:5`). No Q4 frame exists at cutoff; its appearance is a staleness trigger.
 
 ## 4. Deviations from standard (+ why)
 
 | Deviation | Verdict |
 |---|---|
-| No LESSONS / CALENDAR / TRADE / SCRATCH; equivalents are charter rationale, STATUS §NEXT CARRIERS, `POSITIONS.md`, MEMORY | equivalent for a single-name desk |
-| Kill rail in STATUS; outcome mapping in a separate dated, frozen file | better: frozen per-carrier files cannot be edited after the event |
-| Drift detection by tree scan + reviewed identity baseline, not an enumerated fold list | better; fleet-harvestable |
-| NEXUS brief not in schema form (NEXUS census `n/a`); content current and pinned | deviation, not a consumption break |
-| Glued-word tokens in INDEX, SCENARIOS, POSITIONS, RETIRED_CLAIMS, channel entries 10/14 and 10/19 | **debt** (root Output Canon) |
-| `predictions_due_check --quiet` and `kb_expiry_check --quiet` print nothing when clean; `derived_drift_check` exits 0 always | **debt** (CHECK_STANDARD §3(b) clean line; drift advisory at boot) |
+| Kill rail in STATUS; outcome→weight mapping in a separate dated frozen file | better: per-carrier files cannot be edited after the event |
+| Drift found by tree scan plus a reviewed identity baseline, not a fold list (`derived_drift_check.py`) | better; harvestable |
+| No TRADE.md; positions in `FORGE/STATUS.md`; trade ideas as NOT-FIRED packets to TERRY | equivalent under root (position truth off-repo); L4 trade evidence thin |
+| `kb_expiry_check` exits 0 always; `predictions_due_check --quiet` prints nothing when clean and exits 1 only with `--strict`; `derived_drift_check` prints a clean line but returns 0 in every path | **debt** against CHECK_STANDARD §3 (the first two have no clean line; none of the three signals by rc in boot mode) |
+| EXIT RULES stamp `:113` older than its rows | **debt** (currency) |
+| Charter `CLAUDE.md:132` names `GATE-TERRY-ROLL70-EXIT` as the live guard; STATUS `:122` records it RETIRED 2026-11-05 | **debt**, owner fix |
+| `REGINALD_CHANNEL.md` 34,068 B, over 32,550 B | not a breach: declared scoped (top entries), `READS.tsv:569` |
+| `STATUS.md` 26,140 B is 80% of the read cap (above the 75% rotation tier DAEDALUS uses for itself) | watch; WAL's own rule is ≤250 lines (`CLAUDE.md:107`) |
+
+Changed since the prior body: the charter is 21,156 B (was 28,784 B); the glued-word debt row was not re-verified (section 7).
 
 ## 5. Load-bearing context / DO NOT TOUCH
 
-1. Frozen frames: Q2 frame, PREPRINT_RECON, EARNINGS_PREP: path fixes only. Q3 10-Q frame: graded verbatim. Re-score rule: dated note before the filing only. Q3 print frame: graded, never edited.
-2. WAL-01 stays OPEN until the 10-Q cross-check; never closed to quiet a guard.
-3. KB `Stale_By`: never bulk re-dated; `AWAITS:<carrier>@<date>` is the only sanctioned deferral.
-4. RETIRED_CLAIMS rows are drift-check patterns: append, never delete.
-5. THESIS line-3 header format is regex-read by `boot.py:89-93` and `derived_drift_check.py:59-70`; reformatting blinds both silently. STATUS line 3 "Last Updated" is read by `boot.py:84-86`. KB Fact text "FINRA settlement YYYY-MM-DD" is `boot.py`'s short-interest key.
-6. `POSITIONS.md` wording "acquisition October 7 from earlier Activity" is a test fixture anchor (`test_maintenance_state_check.py:22`).
-7. 📼 FRAUD records take dated riders, never in-place edits. GATE-REG-T02 is TERMINAL: never re-signal.
-8. `DRIFT_HISTORY_2026-10-14.json`: new identities need review, never bulk acceptance; `review_by` 11/9 lands on the 10-Q session.
+1. **Frozen frames and graded records: path fixes only, content never** (`CLAUDE.md:114`). The Q3 re-score rule is now frozen too (`Q3_10Q_RESCORE_RULE_2026-10-22.md:5`).
+2. **KB `Stale_By` is never bulk re-dated**; each expired row is judged (`CLAUDE.md:55`). `AWAITS:<carrier>@<date>` is the only sanctioned deferral and moves no date (`kb_expiry_check.py` docstring).
+3. **RETIRED_CLAIMS rows are drift-check patterns**: add a row in the same edit that kills a claim (`CLAUDE.md:60`; `RETIRED_CLAIMS.tsv:1`).
+4. **Machine-read text anchors.** `THESIS.md` header must keep `**Version:** **vX.Y**`, `EV $` and `PT $NN-NN` in its first 1,200 characters (`derived_drift_check.py:62-64`; `boot.py:92`). STATUS `Last Updated: YYYY-MM-DD` sets boot.py's filing window (`boot.py:88`). KB Fact text `FINRA settlement YYYY-MM-DD` is the short-interest key (`boot.py:130`). INDEX's `KB N rows / M groups` token is compared to KB (`maintenance_state_check.py:39-41`).
+5. **`POSITIONS.md` wording "acquisition October 7 from earlier Activity" (`:16`) is a test fixture** (`test_maintenance_state_check.py:22`); the test fails if it is reworded. A charter line `Live book = N` would be compared to POSITIONS legs (`maintenance_state_check.py:58`).
+6. **`POSITIONS.md` stays FROZEN**: never re-copy positions into it (`CLAUDE.md:83`).
+7. **GATE-REG-T02 is TERMINAL**: never re-signal a sub-$78 close (`CLAUDE.md:132`; `STATUS.md:121`).
+8. **NEXUS_BRIEF is the session's last write**, pinned to the STATUS commit (`CLAUDE.md:86`).
+9. **`boot.py` rc 2 = UNCHECKED, never clean** (`CLAUDE.md:66`; `boot.py:78`).
+10. **`DRIFT_HISTORY_2026-10-14.json` `review_by` is 2026-12-02** (line 3): from 2026-12-03 every step-4c run reports `history-review` (`derived_drift_check.py:211-212`). New identities need review, never bulk acceptance.
 
-## 6. Maturity snapshot (references `FLEET_MAP.tsv`; does not restate class)
+Old items dead: "WAL-01 stays OPEN until the 10-Q" (resolved 10/30); the 10-Q frame gap B′₀/B′ᵤ (the 10-Q was graded NO-VERDICT, `STATUS.md:59`); "review_by 11/9".
 
-Re-cut 2026-10-30 from this refresh: 7 of the 8 gaps recorded 10/22 are closed at the artifact (re-score rule, kill-rail stamp, CLOSED-set fix, BOTTOM LINE, inbox/WALTER boot step, 25 READS rows, REGINALD ACKs); `scripts/boot.py` now exists. **L3 dated-falsification leg adjudicated PASS** (dated rail + pre-registered mapping). Open: forward predictions (dated deferral ≤11/15), the 10-Q frame gap above, kill rail with no mechanical reader, charter at 88%, 8 ACTIVE KB rows past `Stale_By` (the 10/28 review missed them by the strict `<` boundary). Consumer leg evidenced: REGINALD (obliged, quotes grades accurately), TERRY (SHA-matched use of the Q3 report), NEXUS and RED (direction).
+## 6. Maturity snapshot (grade lives in `FLEET_MAP.tsv`)
+
+| Leg | Grader reads |
+|---|---|
+| L0 skeleton | `AGENTS/WAL/CLAUDE.md` present |
+| L1 STATUS + judgment | `STATUS.md:30` Present assessment; `:73-77` JUDGMENT |
+| L2 structured record | `workbook/KB.tsv` header line 1 and row count; `PREDICTIONS.tsv` |
+| L3 convergence | `STATUS.md:98-109` |
+| L3 exit rules / dated falsification | `STATUS.md:111-122` and stamp `:113` |
+| L3 predictions resolving | `PREDICTIONS.tsv` Status/Date_Resolved columns (rows 7-14) |
+| L4 trade leg | TERRY `SETUPS.tsv:24`; `CLAUDE.md:140`; TERRY inbox for WAL NOT-FIRED packets |
+| L4 consumed | REGINALD_CHANNEL top (`:17`); TERRY `POSTMORTEMS.md`; NEXUS_BRIEF pin (`:3`) |
+| L5 current closeouts | stamp `STATUS.md:113`, charter `:132`, KB expiry count |
 
 ## 7. Open questions / comprehension gaps
 
-- Has the Q3 10-Q filed? Not on EDGAR at 10/28 22:40 ET; no check since (no reader fetched EDGAR).
-- Bear CONFIRM loses its last carrier at the 10-Q: re-derive or retire it at that session.
-- Not read whole by any reader: THESIS body, CHANGELOG, frame bodies, KB.tsv (header, sample and scripted counts only), research/sources/archive bodies, 71 processed inbox packets.
-- `boot.py` price step not run (network + cache writes).
+- 12 ACTIVE KB rows have `Stale_By` before 2026-12-02 (scripted count at cutoff); not judged, all expired after the last session (11/29).
+- TERRY `SETUPS.tsv:24` still carries the October 21 checkpoint text; the setup ends at the December 18 expiry, after which WAL has no live trade evidence.
+- ROSTER `:107` still calls the thesis-of-record v2.4; WAL is at v2.5 (`THESIS.md:3`). ROSTER's cell, not WAL's.
+- Not re-verified: whether `falsification_scan.py --agent WAL` still reads only CHANGELOG (old profile's claim; DAEDALUS tool not read); the glued-word debt list; the test suites' pass state (no script was run).
+- Not read: THESIS body, CHANGELOG below the top entries, frame bodies, KB rows beyond counts, research/sources/archive bodies, processed inbox packets, the loose PROME 12/02 packet's body.

@@ -1,0 +1,66 @@
+section	claim	path	line	quote
+1	Domain is single-name WAL	AGENTS/WAL/CLAUDE.md	3	Western Alliance Bancorporation (NYSE: WAL) — single-name bank specialist
+1	Owns one bank deeply	AGENTS/WAL/CLAUDE.md	11	You are WAL. You own one bank, deeply.
+1	ROSTER responsibility class	PROME/ROSTER.md	100	### EVENT-DRIVEN SPECIALIST (5)
+1	FLEET_MAP WAL row at cutoff (Class column Market)	AGENTS/DAEDALUS/FLEET_MAP.tsv	37	Q3 10-Q graded October 30 (WAL-01 and WAL-02 final INVALIDATED)
+1	Not-owned cohort scope	AGENTS/WAL/CLAUDE.md	122	multi-bank watchlist / cohort matrix / KRE / FHLB / BANK_EXPOSURE_MATRIX
+1	Trade idea NOT-FIRED route to TERRY	AGENTS/WAL/CLAUDE.md	140	**Trade idea from desk evidence, trigger NOT fired**
+1	Frozen-frame discipline	AGENTS/WAL/CLAUDE.md	20	**Frozen-frame grading heritage:**
+1	Current judgment v2.5 composite 13/25	AGENTS/WAL/STATUS.md	30	v2.5 unchanged (2/12/49/30/7, EV $76.60, PT $52–77, composite 13/25)
+1	THESIS header owns version	AGENTS/WAL/THESIS.md	3	**Version:** **v2.5** (dated 2026-10-30)
+2	Charter size	AGENTS/WAL/CLAUDE.md	0	BYTES=21156
+2	STATUS size	AGENTS/WAL/STATUS.md	0	BYTES=26140
+2	KB size	AGENTS/WAL/workbook/KB.tsv	0	BYTES=369452
+2	REGINALD_CHANNEL size	AGENTS/WAL/REGINALD_CHANNEL.md	0	BYTES=34068
+2	POSITIONS frozen	AGENTS/WAL/POSITIONS.md	1	# WAL — Positions (FROZEN 2026-11-29;
+2	Loose PROME packet in inbox	AGENTS/WAL/inbox/2026-12-02_from-PROME_vector-review-row-registered-nyscef-no-will-row.md	1	your vector review has its DOCKET row (12/08)
+2	STATUS line rule	AGENTS/WAL/CLAUDE.md	107	**STATUS.md ≤250 lines.** Archive prior sections rather than growing.
+3	Convergence matrix section	AGENTS/WAL/STATUS.md	98	## CONVERGENCE MATRIX — scores preserved
+3	Composite and weights pointer	AGENTS/WAL/STATUS.md	109	Composite 13/25; current scenario weights → THESIS.
+3	Vector review DOCKET row	PROME/DOCKET.tsv	1327	WAL — EVIDENCE-BASED VECTOR AND COMPOSITE REVIEW
+3	Predictions ledger header vintage	AGENTS/WAL/workbook/PREDICTIONS.tsv	1	# Last real data refresh: 2026-11-16 (forward Q4 predictions WAL-03..WAL-07
+3	WAL-03 open	AGENTS/WAL/workbook/PREDICTIONS.tsv	10	WAL company-reported annualized net charge-off rate for Q4 2026
+3	WAL-04 open	AGENTS/WAL/workbook/PREDICTIONS.tsv	11	Hotel franchise finance (HFF) nonaccrual loans are above $0
+3	WAL-05 open	AGENTS/WAL/workbook/PREDICTIONS.tsv	12	WAL holds more than 27 OREO properties at 12/31/2026
+3	WAL-06 open	AGENTS/WAL/workbook/PREDICTIONS.tsv	13	WAL's Q4 2026 'deposit costs' line in non-interest expense
+3	WAL-07 open	AGENTS/WAL/workbook/PREDICTIONS.tsv	14	By the FY2026 10-K, WAL discloses a charge-off or a specific reserve
+3	WAL-01 resolved invalidated	AGENTS/WAL/workbook/PREDICTIONS.tsv	7	FINAL INVALIDATED 2026-10-30: Q3 10-Q acc 0001628280-26-0685
+3	REG-15 resolved failed	AGENTS/WAL/workbook/PREDICTIONS.tsv	9	RESOLVED-FAILED
+3	Combination watch step	AGENTS/WAL/CLAUDE.md	71	7c. **Combination watch
+3	TERRY setup from WAL evidence	AGENTS/TERRY/SETUPS.tsv	24	post-print owner read/quote/Will choice owed
+3	WAL boot READS rows	PROME/registry/READS.tsv	556	Mandatory whole continuity read (13.9 KB at 10/22).
+3b	EXIT RULES stamp	AGENTS/WAL/STATUS.md	113	*Kill rail re-derived: 2026-10-22
+3b	Stamp says no carrier since 10/28	AGENTS/WAL/STATUS.md	113	Re-checked 10/28: no carrier has landed since, no state changed.
+3b	Bear-medium leg b carried to Q4 call	AGENTS/WAL/STATUS.md	117	appraisal NO-VERDICT after the 10-Q, carried to the Q4 call
+3b	Bear-fast FIRED 8/7	AGENTS/WAL/STATUS.md	118	**FIRED 8/7**, reflected in v2.4
+3b	Robinhood guard retired	AGENTS/WAL/STATUS.md	122	**RETIRED 2026-11-05** (WQ-610 A, Will 11:03 ET
+3b	MI3 ledger vintage	AGENTS/WAL/workbook/MI3_SERIES.tsv	2	# Last real data refresh: 2026-11-04 (Q3 complete FFIEC SDF
+3b	CHANGELOG top entry	AGENTS/WAL/CHANGELOG.md	3	## 2026-11-29 — pointer only; v2.5 unchanged (no re-mark)
+3b	Re-score rule frozen after filing	AGENTS/WAL/Q3_10Q_RESCORE_RULE_2026-10-22.md	5	After that the file is frozen like the grading frames
+4	Charter names retired guard as live	AGENTS/WAL/CLAUDE.md	132	The live guard is `GATE-TERRY-ROLL70-EXIT` (≥$81.90 ×3)
+4	kb_expiry_check exit 0 always	AGENTS/WAL/scripts/kb_expiry_check.py	14	Advisory, read-only, exit 0 always.
+4	predictions_due_check rc only with --strict	AGENTS/WAL/scripts/predictions_due_check.py	55	help='exit 1 if any OPEN row is overdue or blank'
+4	REGINALD_CHANNEL declared scoped	PROME/registry/READS.tsv	569	Top entries since last boot only.
+5	Frozen frames path fixes only	AGENTS/WAL/CLAUDE.md	114	Frozen frames and graded records: path fixes only, content never.
+5	Never bulk re-date KB	AGENTS/WAL/CLAUDE.md	55	**Never bulk re-date what it prints.**
+5	RETIRED_CLAIMS same-edit rule	AGENTS/WAL/CLAUDE.md	60	add a row to `workbook/RETIRED_CLAIMS.tsv` in the same edit
+5	RETIRED_CLAIMS role	AGENTS/WAL/workbook/RETIRED_CLAIMS.tsv	1	# Claims this desk has KILLED. One row per dead assertion.
+5	THESIS header read in first 1200 chars	AGENTS/WAL/scripts/derived_drift_check.py	62	head = open(p, encoding="utf-8").read(1200)
+5	boot.py reads STATUS Last Updated	AGENTS/WAL/scripts/boot.py	88	re.search(r"Last Updated:\s*(\d{4}-\d{2}-\d{2})", text)
+5	boot.py FINRA settlement key	AGENTS/WAL/scripts/boot.py	130	re.search(r"FINRA settlement (\d{4}-\d{2}-\d{2})"
+5	boot.py rc semantics	AGENTS/WAL/scripts/boot.py	78	return 1 if self.attention else (2 if self.unchecked else 0)
+5	INDEX KB count compared	AGENTS/WAL/scripts/maintenance_state_check.py	41	issues.append(('INDEX-KB-count','header does not match KB'))
+5	Test fixture anchor	AGENTS/WAL/scripts/test_maintenance_state_check.py	22	'acquisition October 7 from earlier Activity'
+5	Fixture text present in POSITIONS	AGENTS/WAL/POSITIONS.md	16	acquisition October 7 from earlier Activity
+5	Live book charter regex	AGENTS/WAL/scripts/maintenance_state_check.py	58	re.search(r'Live book\s*=\s*(one|two|\d+)\b',charter,re.I)
+5	POSITIONS frozen do not re-copy	AGENTS/WAL/CLAUDE.md	83	FROZEN 2026-11-29: do not re-copy positions into it
+5	GATE-REG-T02 terminal	AGENTS/WAL/STATUS.md	121	**TERMINAL** since 9/1; never re-fire on a sub-78 quote
+5	NEXUS brief last write	AGENTS/WAL/CLAUDE.md	86	MANDATORY FOLD, and it is the session's LAST WRITE
+5	boot rc 2 UNCHECKED	AGENTS/WAL/CLAUDE.md	66	rc 2 = UNCHECKED, never clean
+5	Drift baseline review date	AGENTS/WAL/workbook/DRIFT_HISTORY_2026-10-14.json	3	"review_by": "2026-12-02"
+5	history-review issue after review date	AGENTS/WAL/scripts/derived_drift_check.py	212	issues.append(("history-review", "review date passed"))
+5	10-Q graded NO-VERDICT	AGENTS/WAL/STATUS.md	59	that is **NO-VERDICT ("nothing anywhere"), never a cure**
+6	JUDGMENT section	AGENTS/WAL/STATUS.md	75	**11/26:** no new credit evidence; spot $70.76
+6	Channel top entry	AGENTS/WAL/REGINALD_CHANNEL.md	17	## 2026-11-28 20:45 ET — FROM: WAL
+6	NEXUS brief pin	AGENTS/WAL/NEXUS_BRIEF.md	3	pinned to **STATUS commit `ea3f0ead81`**
+7	ROSTER cell still v2.4	PROME/ROSTER.md	107	thesis-of-record v2.4 (since 8/20
