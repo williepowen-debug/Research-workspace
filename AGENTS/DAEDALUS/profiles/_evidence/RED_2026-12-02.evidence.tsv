@@ -1,0 +1,68 @@
+section	claim	path	line	quote
+1	Domain is adversarial analysis	AGENTS/RED/CLAUDE.md	3	**Domain:** Adversarial analysis — thesis stress-testing
+1	Owns no domain data or thesis	AGENTS/RED/CLAUDE.md	14	You own NO domain data and hold no domain thesis of your own
+1	Produces steelman to honest odds	AGENTS/RED/CLAUDE.md	24	the strongest bull-case **steelman → honest odds**
+1	No cross-fleet write power	AGENTS/RED/CLAUDE.md	27	RED holds NO cross-fleet write power
+1	FLEET_MAP row at cutoff (class Utility L5 M, scored 2026-11-18)	AGENTS/DAEDALUS/FLEET_MAP.tsv	22	Review debt 0 (review_debt.py
+1	ROSTER class REVIEW / QC	PROME/ROSTER.md	51	### REVIEW / QC (1)
+1	ROSTER RED row red-team	PROME/ROSTER.md	56	| RED | Adversarial red-team |
+1	Cadence EVENT-DRIVEN	PROME/ROSTER.md	243	| RED | `EVENT-DRIVEN` |
+1	Position implications to TERRY as tradeability read	AGENTS/RED/CLAUDE.md	157	**To TERRY:** position implications, as a tradeability read
+2	Charter size	AGENTS/RED/CLAUDE.md	0	BYTES=29657
+2	STATUS size	AGENTS/RED/STATUS.md	0	BYTES=23666
+2	MEMORY size	AGENTS/RED/MEMORY.md	0	BYTES=22486
+2	CALENDAR size	AGENTS/RED/CALENDAR.md	0	BYTES=21220
+2	SCRATCH size	AGENTS/RED/SCRATCH.md	0	BYTES=4026
+2	NEXUS brief size	AGENTS/RED/NEXUS_BRIEF.md	0	BYTES=9225
+2	Trigger canon size	AGENTS/RED/registry/FALSIFICATION_TRIGGERS.tsv	0	BYTES=135350
+2	SCAN view size	AGENTS/RED/registry/FALSIFICATION_TRIGGERS_SCAN.tsv	0	BYTES=21591
+2	MAINTENANCE size	AGENTS/RED/MAINTENANCE.md	0	BYTES=168613
+2	Rules-only charter, reasons in provenance	AGENTS/RED/CLAUDE.md	6	**Rules only.** The incidents, dates and counts behind every rule
+2	STATUS session header S75	AGENTS/RED/STATUS.md	2	**S75 2026-12-02 00:5x ET
+2	STATUS CURRENT ASSESSMENT heading	AGENTS/RED/STATUS.md	10	## CURRENT ASSESSMENT
+2	STATUS steelman heading	AGENTS/RED/STATUS.md	31	## BULL CASE STEELMAN
+2	STATUS BOTTOM LINE body	AGENTS/RED/STATUS.md	126	**HOLD 72 / net-bear 69.**
+2	Boot-read whole set	AGENTS/RED/CLAUDE.md	129	**Boot-read (whole):** `STATUS.md` · `MEMORY.md`
+2	OUTBOX.md frozen	AGENTS/RED/OUTBOX.md	3	**FROZEN 2026-11-12 — not maintained; nothing reads this file.
+2	Impact ledger frozen	AGENTS/RED/CHALLENGE_IMPACT_LEDGER.md	1	**FROZEN 2026-10-15 (S53) — not maintained
+2	TIMELINE frozen	AGENTS/RED/thesis/TIMELINE.md	1	**FROZEN 2026-10-15 (S53) — not maintained
+3	Confidence 72 with dated basis	AGENTS/RED/STATUS.md	12	**Confidence 72 [S55 2026-10-21 +2 MECHANICAL (FT-02 fire)
+3	Net-bear 69 composition	AGENTS/RED/STATUS.md	25	**Net-bear 69 = Stag 34 + Acute 20 + War 15
+3	Hypothesis bounds 2 to 60 percent	AGENTS/RED/CLAUDE.md	163	no INDIVIDUAL hypothesis below 2% or above 60%
+3	Schema contract co-signed with WALTER	AGENTS/RED/CLAUDE.md	136	`workbook/SCHEMA.tsv` is the column contract, co-signed with WALTER
+3	Prediction tally	AGENTS/RED/STATUS.md	118	14 CORRECT / 11 WRONG / 6 ACTIVE
+3	Outcomes graded at horizon not fire	AGENTS/RED/CLAUDE.md	57	graded at horizon, never at fire
+3	W8 new packet per state-changing ending	AGENTS/RED/CLAUDE.md	73	**Every state-changing ending gets a NEW packet file
+3	BOARD is primary WALTER channel	AGENTS/RED/CLAUDE.md	39	RED's PRIMARY WALTER-signal channel
+3	Closeout gate checks list	AGENTS/RED/scripts/closeout_check.py	13	CHECKS (letters are the spec's):
+3	Closeout gate exit codes	AGENTS/RED/scripts/closeout_check.py	47	EXIT  0 clean · 1 findings · 2 INCOMPLETE
+3	rc 1 blocks commit	AGENTS/RED/CLAUDE.md	75	**rc 1 BLOCKS the commit**
+3b	Registry header has state_detail (col 19)	AGENTS/RED/registry/FALSIFICATION_TRIGGERS.tsv	1	instrument_basis_operative
+3b	FT-02 fired state form	AGENTS/RED/registry/FALSIFICATION_TRIGGERS.tsv	3	FIRED 2026-10-16 obs (published 10/19; EXECUTED 10/21)
+3b	SCAN view banner	AGENTS/RED/registry/FALSIFICATION_TRIGGERS_SCAN.tsv	1	# GENERATED VIEW — do not hand-edit.
+3b	OUTCOME_SPEC two-clock stamp	AGENTS/RED/registry/OUTCOME_SPEC.tsv	1	Last real data refresh: 2026-10-14
+3b	VX two-clock stamp	AGENTS/RED/workbook/VX.tsv	1	Last real data refresh: 2026-10-14
+3b	Resolved_Date reused as re-review	AGENTS/RED/CLAUDE.md	67	every open challenge row carries a parseable re-review date
+3b	Registry 12 rows	AGENTS/RED/STATUS.md	62	(12 rows; columns per `workbook/SCHEMA.tsv`, never counted in prose)
+4	State-token draft closed as unneeded	AGENTS/RED/MAINTENANCE.md	18	PR#7 state-token draft CLOSED AS UNNEEDED
+4	STATUS records closure	AGENTS/RED/STATUS.md	111	State-token draft (PR#7, 10/1) CLOSED UNNEEDED S70
+4	GEN markers for challenge table	AGENTS/RED/STATUS.md	82	<!-- GEN:challenges -->
+4	Mirrors generated, not hand-edited	AGENTS/RED/CLAUDE.md	66	The open-challenge table and the prediction tally are GENERATED
+4	CHANGELOG top entry S71	AGENTS/RED/thesis/CHANGELOG.md	7	## S71 — 2026-11-29
+5	Hard triggers only in registry	AGENTS/RED/CLAUDE.md	53	hard triggers ONLY in `registry/FALSIFICATION_TRIGGERS.tsv`
+5	Never parse TSVs with csv module (charter)	AGENTS/RED/CLAUDE.md	55	**Never parse RED's TSVs with Python's `csv` module — split on tab**
+5	Never parse with csv (script)	AGENTS/RED/scripts/schema_check.py	27	Do NOT parse these TSVs with the csv module
+5	board_log append only via script	AGENTS/RED/CLAUDE.md	43	appended ONLY via `python3 AGENTS/RED/scripts/board_log_append.py`
+5	Only prediction canon	AGENTS/RED/CLAUDE.md	144	the ONLY prediction canon (RED-NN)
+5	FLOW frozen with banner	AGENTS/RED/workbook/FLOW.tsv	1	# FROZEN 2026-07-05 -- NOT maintained.
+5	Kernel submission immutable	AGENTS/RED/MAINTENANCE.md	936	**IMMUTABLE — never edit, move or delete; carve-out ④**
+5	FT-08 core CPI unmapped by design	AGENTS/RED/scripts/boot.py	83	CORE-CPI-3MO-ANN (FT-08) stays unmapped by design
+5	FT-10 grades off Cboe SKEW_History	AGENTS/RED/scripts/boot.py	102	SKEW_History.csv
+5	WATCHLINES CRLF converted to LF	AGENTS/RED/MAINTENANCE.md	148	WATCHLINES.tsv CRLF→LF (the last CRLF file
+5	LAST_COMPLETION archived	AGENTS/RED/CLAUDE.md	131	`archive/LAST_COMPLETION_2026-08-17.md`
+7	CHG-059 still ACTIVE in STATUS	AGENTS/RED/STATUS.md	90	| **CHG-RED-059** | OTTO - V4 Subprime collateral
+7	OTTO reply converged	AGENTS/RED/inbox/2026-12-01_from-OTTO_chg-red-059-v4-age-match-reply.md	1	CHG-RED-059 (V4's 57/57 includes loan aging): CONVERGED on substance
+7	BOND F2 read packet	AGENTS/RED/inbox/2026-12-02_from-BOND_F2-2026-12-02-10-20Y-off-the-run-read.md	1	# BOND -> RED · 2026-12-02 · F2 read
+7	walter_doctor references SCAN view	AGENTS/WALTER/tools/walter_doctor.py	2550	FALSIFICATION_TRIGGERS_SCAN banner-sha rule at boot 6b
+7	SCHEMA declares state_detail, col 19, appended last	AGENTS/RED/workbook/SCHEMA.tsv	131	Col 19, added 2026-09-14 (S45), APPENDED LAST
+7	SCHEMA allows FIRING-BANKED and UN-FIRED state tokens	AGENTS/RED/workbook/SCHEMA.tsv	85	ARMED;FIRING-BANKED;FIRED-BANKED;UN-FIRED;BLOCKED

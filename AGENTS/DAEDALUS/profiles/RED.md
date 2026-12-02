@@ -1,72 +1,131 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L5/M. Trigger: FIRED on date and four content legs; sections 2 and 3b refresh owed. Detail: `runs/2026-11-16_PR10/reader_B.md` § RED (e).
-
-> **Δ 2026-11-02 — bounded review through c61f89016 (11:00:06 EST); L5/M retained.** October 28 S57-b reduced review debt 6 to 1; VX009 retired UNMEASURED, with oldest-live data clock repinned to October 14. This is no measured bear confirmation. KB081 residual has an explicit method-only citation disposition. Will allowed charter at 86% until >90% or next substantive edit. State-token draft/WALTER countersign completion not adjudicated; preserve both evidence conditions and later full read. Supersedes earlier deltas only on these verified facts. Body vintage/triggers unchanged; no whole refresh. Evidence: `runs/2026-11-02_PRODUCTION_REVIEW_READER_A.md`.
-
 # Agent Profile — RED
 
-> **⚠️ STALE — trigger verified 2026-10-21:** named calendar/content/owner-state trigger fired; see the per-desk trigger table in PR8. Backlog disposition checkpoint October 25; accepted whole-refresh order/scope (~October 29 cohort where assigned) and prior body vintage unchanged. Current verified delta: October 21 review_debt: KB047/092 overdue; KB006/012/081 terminal-cited candidates; VX009 is sole >45d live VX and retains intentional June 2 data clock. Old32-review tally superseded. State-token draft still carried MAINTENANCE. Charter rotation tier85%; own cap rc0. Source/evidence: `upgrades/PRODUCTION_REVIEW_2026-10-21.md` and its named reader companion. This annotation supersedes conflicting current-state claims below only on these inspected facts; no whole-profile refresh or grade change is established by the annotation.
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-**Built by:** DAEDALUS · **Body vintage: 2026-09-03** (full refresh; supersedes the 8/12 body + its 9/1 STALE banner) · **Method:** 1-reader Mode-A fan-out (read-only; evidence store = `profiles/RED_REFRESH_2026-09-03_READER_REPORT.md`, every claim there carries file:line or hash) synthesized by DAEDALUS · **Read vintage:** RED tip `9e55d4356` (S40, 9/3 07:20 ET), repo HEAD `658e6cd3b`.
-**Staleness triggers (file-readable, PAT-089 form):** refresh §2/§3b when `workbook/ML.tsv` max ID exceeds **ML-RED-213** OR `registry/FALSIFICATION_TRIGGERS.tsv` header exceeds **18 columns** OR contains **RED-FT-13** OR `workbook/CHALLENGES.tsv` contains **CHG-RED-052** OR `grep -c CARRIED workbook/VX.tsv` ≠ **9**; refresh §4–§6 when the 9/12 VX re-review lands (grep MAINTENANCE.md for `VX` after 2026-09-12). **Day clock: 21d → 2026-09-24.**
-
-> Durable understanding — section-tasks read THIS, not the raw (353-file, 3.37 MB) agent. Re-read the actual file before applying any change (PAT-009). **Corrections this refresh made to DAEDALUS's own map:** RED was NOT dark since 8/28 (two full closeouts 9/2 `b8e61d907` and 9/3 `9e55d4356`); the registry is 18 columns, not 17; SCHEMA.tsv is NOT behind (18/18, `schema_check.py` rc=0 13/13); FT-12 is 5 bps away and widening, not 3.
-
-> **Targeted receipt update 2026-09-08 — applies over the historical September 3 measurements below; full refresh still due on its triggers.** D10 is CLOSED-VERIFIED: `docket/CATALYSTS.tsv` contains the September 12 VX re-review. D2 is CLOSED-VERIFIED for source wiring: `scripts/boot.py` maps SKEW-CBOE to the publisher and removes the competing mirror tape; no live-data run asserted. D1 remains OPEN: RED confirms there was no WALTER vocabulary agreement; joint owner/consumer reconciliation remains owed. Q3 precision finding stands, but RED WITHDREW the universal “both operators unchanged ⇒ floats” test; use exact-boundary fixtures. RED-22's 744-byte Invalidation is restored from history, and original Notes survive with an annotation; DAEDALUS's re-tab instruction is withdrawn. L5/M held until the scheduled currency read. Before this update: `archive/2026-09-08_INBOX_PROFILE_BEFORE_IMAGES.json` (verbatim bodies + SHA-256). Evidence and dispositions: `runs/2026-09-08_INBOX_DISPOSITIONS.md`.
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `CLAUDE.md`, `STATUS.md` · by head and structure: `MAINTENANCE.md` (top 3 entries plus targeted lines), `SCRATCH.md`, `CALENDAR.md`, `NEXUS_BRIEF.md`, `MEMORY.md`, `thesis/CHANGELOG.md` (top), the 6 `registry/` files, `docket/` (2), `workbook/` TSV headers and state counts, `scripts/closeout_check.py`, `status_mirrors.py`, `boot.py`, `schema_check.py` (docstrings and the lines cited), the 2 unprocessed inbox packets, frozen-file banners · only listed: `archive/`, `inbox/processed/`, `inbox/WALTER/`, `reports/`, `research/`, `challenges/`, `outbox/`, `handoff_WALTER/`
+**Staleness:** refresh when ANY fires — the charter's `## ` section list changes (now 11: IDENTITY … ANTI-PATTERNS) · the charter's "Boot-read (whole)" set changes (now STATUS · MEMORY · CALENDAR · SCRATCH · board_log) · a file appears in or leaves `registry/` or `scripts/` · RED's FLEET_MAP class leaves Utility or its ROSTER class leaves REVIEW / QC · day clock: 60 days.
+*Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && grep -c '^## ' AGENTS/RED/CLAUDE.md && grep -o '^\*\*Boot-read (whole):\*\*.\{0,120\}' AGENTS/RED/CLAUDE.md && ls AGENTS/RED/registry AGENTS/RED/scripts | tr '\n' ' ' && echo && grep -P '^RED\t' AGENTS/DAEDALUS/FLEET_MAP.tsv | cut -f2,3`
 
 ---
 
 ## 1. Identity
-The fleet's **adversarial analyst** — the honesty mechanism. Steelman the strongest "we're wrong" case first, then issue honest odds: hypothesis weights, counter-signal weights, falsification triggers. **Class: Utility** (`BLUEPRINTS/utility-agent.md`) — owns no domain data, generates no original research. **PULL_COMPLETE since 2026-07-09**: BOARD scan (boot 1.5) is its sole WALTER-signal channel; `inbox/WALTER/` is a delivery directory that boot 5.5 now scans (S33 found it LIVE while the spec said NO-OP — "audit boot specs by DELIVERY DIRECTORY", `CLAUDE.md:53-56`). Writes challenge packets to `challenges/`, numbered dispatches to `OUTBOX.md` (PROME pickup), loose packets to `outbox/`, and since S39 **immutable Kernel submissions** to `outbox/kernel/submissions/` (carve-out ④). Registry rows are consumed by WALTER through the GENERATED `FALSIFICATION_TRIGGERS_SCAN.tsv` (boot 6b, sha-checked), never the canon. **Grade: L5 conf M (PR#5 9/1; HOLD M at this refresh — §6).** Its distinctive 2026 habit: it finds defects in its OWN apparatus first (CHG-051 self-apparatus challenge 8/27; the FT-11 tie-set defect in its own base rate 9/2 that became fleet canon SL-5).
 
-## 2. File anatomy (where the richness lives) — MEASURED 2026-09-03
-| File | Bytes | State | Notes |
+| Field | Value | Evidence |
+|---|---|---|
+| Domain | adversarial analysis: thesis stress-testing, counter-evidence, confirmation-bias detection | `CLAUDE.md:3` |
+| Class | **Utility** (FLEET_MAP at cutoff: Utility L5 M, last scored 11-18); ROSTER responsibility class REVIEW / QC (sole member) | `FLEET_MAP.tsv:22`; `PROME/ROSTER.md:51`, `:56` |
+| Owns | no domain data and no domain thesis; `research/` holds counter-case work and decision trees only | `CLAUDE.md:14` |
+| Produces | bull-case steelman → honest odds (hypothesis weights, counter-signal weights, falsification triggers); formal challenges | `CLAUDE.md:24` |
+| Consumed by | PROME (`PROME/inbox/` packets), domain desks (`challenges/` + inbox packets), Will via PROME | `CLAUDE.md:25` |
+| Write power | none across the fleet; flags only (sole exception carve-out ① packets) | `CLAUDE.md:27` |
+| Cadence | EVENT-DRIVEN, owner-declared 2026-09-29 | `PROME/ROSTER.md:243` |
+| Market-desk wording | RED trades nothing and holds no positions; "trade surface" is N/A, position implications route to TERRY as a tradeability read | `CLAUDE.md:157` |
+
+## 2. File anatomy (measured at cutoff)
+
+Tracked: **707 files, 5,912,123 B.** Top level, by folder:
+
+| Folder | Files | Bytes | Role |
+|---|---:|---:|---|
+| (root files) | 12 | 614,356 | charter, STATUS, boot reads, logs |
+| `inbox/` | 422 | 1,002,460 | 2 unprocessed at top level; rest `processed/`, `WALTER/` |
+| `workbook/` | 10 | 1,056,456 | permanent record (ML 535,818 · KB 193,588 · CHALLENGES 143,639 · VX 73,945 · PREDICTIONS 50,074) |
+| `reports/` | 84 | 901,441 | finished reports, verbatim STATUS folds, rotated NEXUS briefs |
+| `archive/` | 58 | 766,787 | retired files, MEMORY and board_log rotations |
+| `research/` | 64 | 475,956 | decision trees, specs |
+| `challenges/` | 18 | 230,622 | formal challenge reports |
+| `thesis/` | 4 | 217,022 | CHANGELOG 203,268; FRAMEWORK; TIMELINE (FROZEN); PREDICTIONS_README (moved notice) |
+| `registry/` | 6 | 201,383 | trigger canon 135,350; SCAN view 21,591; outcome spec/grades; corrections; basis hashes |
+| `scripts/` | 15 | 171,519 | 10 tools + 5 `test_*.py` |
+| `docket/` | 2 | 94,819 | CATALYSTS 90,119 · WATCHLINES 4,700 |
+| `handoff_WALTER/` · `outbox/` · `counter-evidence/` · `design/` | 3 · 7 · 1 · 1 | 80,219 · 59,384 · 20,503 · 19,196 | liaison history, dated memos + `outbox/kernel/`, KRE bull case, a May proposal |
+
+Key root files:
+
+| File | Bytes | Read how | Holds |
 |---|---:|---|---|
-| `CLAUDE.md` | 41,489 (352 ln) | governing | CONTRACT :22-28 · BOOT :36-73 (steps 1–9e; 5.5/5.6 inbox scans; 9b schema · 9c review_debt · 9d base_rate_review · 9e corrections) · W1-W10 write-back · A1/A2 addendum blocks :57, :93-99 · discipline overlay :116 · FILES :195-250 (dead-path residue D-6/7) |
-| `STATUS.md` | 30,004 (92% 🟡) | live, boot read | Last Updated 9/3; steelman :40 → counter-signals :52; falsification table :73 pointer-only; BOTTOM LINE :151 body S29 vintage (D-13); re-breached rotate-tier within 6 d of two rotations (D-11) |
-| `MEMORY.md` / `SCRATCH.md` / `CALENDAR.md` | 20,045 / 12,683 / 28,062 (86% 🟡) | boot reads | all rotated 9/2 (`b8e61d907`); SCRATCH carries NEXT SESSION items incl. the tie-set audit 9/4–9/11 and VX 9/12 |
-| `registry/FALSIFICATION_TRIGGERS.tsv` | **57,729 (177%)** — canon, on-demand only | 12 rows × **18 cols** | col 7 `instrument_basis` · 8 `state` · 12-15 exit · 16 `last_reviewed` · 17 `rolling_base_rate` · 18 `instrument_basis_operative` (S39, append-only). Grew +12.6 KB in 3 days (FT-10/11 letters) |
-| `registry/FALSIFICATION_TRIGGERS_SCAN.tsv` | 6,840 (21%) | GENERATED | WALTER 6b whole-read; banner sha256 == canon (verified 9/3). The 139%-cross-agent-read breach of 8/31 is RESOLVED by this view |
-| `registry/OUTCOME_SPEC.tsv` · `TRIGGER_OUTCOMES.tsv` · `corrections_receipts.tsv` | 3,940 · 1,753 · 82 | live | outcome spec 12/12 ids; 11 grades, 4 UNRESOLVED (resolve_after ~9/9 ×2, ~9/26, ~10/29) |
-| `workbook/` (8 TSV + `KRE_EXECUTIVE_SUMMARY.md` + `LEDGER_GLOB`) | 637,108 | permanent record | KB 13-col (39 ACTIVE) · **VX 12-col, banner line 0, clock 2026-06-02 DELIBERATE, 9 CARRIED** · ML 14-col (213 rows, no ID gaps) · CHALLENGES 11-col (51 rows) · PREDICTIONS 10-col (22 rows; RED-04 sole ACTIVE → 9/30) · FLOW FROZEN 7/05 · VX_HISTORY · **SCHEMA.tsv 6-col, 143 ln, declares 13 files, 18/18 for the registry** |
-| `docket/CATALYSTS.tsv` · `WATCHLINES.tsv` | 46,142 (67 rows, 9-col) · 3,010 (12 rows, **sole CRLF file**) | live | boot.py DUE-scan reads CATALYSTS — **D10 closed 9/8: the 9/12 VX re-review now has a row** |
-| `thesis/` (CHANGELOG 138 KB · TIMELINE · FRAMEWORK · PREDICTIONS_README) | 151,546 | durable | CHANGELOG read last 2–3 entries (scoped); README :5 dead archive path (D-7) |
-| `challenges/` (20) · `research/` (21) · `reports/` (10) | 273 KB · 249 KB · 170 KB | working | +5 / +7 / +8 since 8/12; `challenges/SELF_APPARATUS_REGISTRY_2026-08-27.md`; `research/2026-09-02_FT11_v1.1_second_path_partition_AND_tie_set.md` (SL-5 origin) |
-| `scripts/` (5) | 43,018 | tools | boot.py · schema_check.py · review_debt.py (S33) · base_rate_review.py (S36d) · gen_trigger_scan.py (S39, `--check` sha) — all watched printing clean lines in the 9/2 and 9/3 commit bodies |
-| `MAINTENANCE.md` | 97,484 (614 ln) | session ledger | :609 S39; :611 registry column rule; :611-613 Kernel immutability |
-| `NEXUS_BRIEF.md` | 31,811 (97.7% of NEXUS's cap) | consumed by NEXUS | rebuilt S40; fold rule per-ENDING (`CLAUDE.md:110`) |
-| `OUTBOX.md` (144 KB) · `outbox/` (11) · `inbox/` (226; 1 unprocessed, post-close) · `archive/` (22) · `handoff_WALTER/` (HISTORICAL, README stale D-8) · `CHALLENGE_IMPACT_LEDGER.md` (stops at CHG-043, D-9) | | | |
+| `CLAUDE.md` | 29,657 | spawn | rules only; reasons in `CHARTER_PROVENANCE.md` (55,060, never boot-read) |
+| `STATUS.md` | 23,666 (73% of 32,550) | boot, whole | session header lines 2–6, CURRENT ASSESSMENT :10, steelman :31, counter-signals :43, falsification table :60, GEN challenge table :82, priorities, GEN tally :117, BOTTOM LINE :124 |
+| `MEMORY.md` · `SCRATCH.md` · `CALENDAR.md` · `board_log.tsv` | 22,486 · 4,026 · 21,220 · 19,494 | boot, whole | lessons · handoff · catalyst narrative · signal disposition log |
+| `NEXUS_BRIEF.md` | 9,225 | written at closeout | NEXUS input |
+| `MAINTENANCE.md` | 168,613 | written, not boot-read | structural log, newest first |
+| `OUTBOX.md` · `CHALLENGE_IMPACT_LEDGER.md` | 216,761 · 20,620 | FROZEN | history only |
 
-**Boot-read perimeter vs 32,550 B:** MEMORY 62% · STATUS 92% 🟡 · CALENDAR 86% 🟡 · SCRATCH 39% · PROME/STATUS 74% · SCHEMA 68% (closeout). Scoped by design: BOARD/INDEX, CATALYSTS, PREDICTIONS/CHALLENGES DUE-scan, CHANGELOG tail. `read_cap_check --agent RED` rc=0 but misses SCRATCH.md (DAEDALUS-side, READS.tsv fix).
+## 3. Per-dimension local representation (utility floor)
 
-## 3. Per-dimension (utility floor) — all conformant or better
-CONTRACT :22-28 ✓ · role rubric `thesis/FRAMEWORK.md` applied visibly (steelman before attack, base-rate-FIRST on every 2026 registration: FT-10 c7, FT-11 c17, FT-12 c7) ✓ · structured record = best-in-fleet, RED-unique adversarial schema (**NOT debt, do not generic-ize**) with `schema_check.py` rc=0 13/13 ✓ · calibration loop = PREDICTIONS + `TRIGGER_OUTCOMES.tsv` + CHALLENGE_IMPACT_LEDGER (⚠️ population stops at CHG-043, "as of 7/31") · authority = no cross-fleet write power ✓ · closeout battery run and recorded in-body twice since 8/28 ✓.
+| Dimension | Where it lives | Local form |
+|---|---|---|
+| Contract | `CLAUDE.md:22-27` | PRODUCES / CONSUMED BY / PROOF OF CONSUMPTION |
+| Current judgment | `STATUS.md:10-27` | HOLD (confidence) 72 · net-bear 69, six hypotheses, every move dated and labelled MECHANICAL or DISCRETIONARY; bounds 2%–60% per hypothesis (`CLAUDE.md:163`) |
+| Role rubric | `CLAUDE.md:100-115`, `thesis/FRAMEWORK.md` | three modes; WEAK/MODERATE/STRONG/COMPELLING grade with set actions; steelman section in STATUS before counter-signals |
+| Structured record | `workbook/` per `workbook/SCHEMA.tsv` (column contract co-signed with WALTER, `CLAUDE.md:136`) | KB (Admiralty + `Stale_By`), VX (vectors with `Flip_If`), ML (append-only), CHALLENGES, PREDICTIONS, VX_HISTORY |
+| Calibration | `workbook/PREDICTIONS.tsv` + `registry/TRIGGER_OUTCOMES.tsv` | 31 predictions: 14 CORRECT / 11 WRONG / 6 ACTIVE (`STATUS.md:118`); trigger fires graded at horizon, never at fire (`CLAUDE.md:57`) |
+| Cross-agent routing | `CLAUDE.md:73`, `:157` | W8 dated packet to `PROME/inbox/`, a NEW file per state-changing ending; TERRY for tradeability; peers by inbox packet |
+| Intake | `CLAUDE.md:39-49` | BOARD pull (primary) + `inbox/WALTER/` lane + general inbox; every signal logged via `board_log_append.py` |
+| Closeout gate | `CLAUDE.md:75`; `scripts/closeout_check.py:13-47` | checks a–g; rc 1 and rc 2 both block the commit |
 
-### 3b. Invalidation-surface inventory (Falsification-Sweep canonical rows)
-| # | Surface | Where | Stamp form | Vintage @9/3 |
-|---|---|---|---|---|
-| 1 | Hard triggers FT-01…12 | `registry/FALSIFICATION_TRIGGERS.tsv` c8 `state` + c16 `last_reviewed` | **dedicated columns since 8/27** (was notes prose) — ⚠️ tokens non-canonical (D-1) | 9 rows 8/27, 3 rows 9/2; FT-01/07 FIRING-BANKED, FT-06 FIRED-BANKED, FT-11/12 ARMED-UNFIRED |
-| 2 | Trigger exits | same, c12-15 | defined **12/12** (was 2/9); FT-11 `≥0 s=0` = "does not exit on a classification" (deliberate) | 9/2 |
-| 3 | SL-5 tie-set declarations | c7/c18 prose | strictness 3/12 (FT-10/11/12), published precision 1/12 (FT-10) — **9 rows silent, FT-01 (<280) and FT-07 (>930) FIRING on integer-bp series** (D-4) | tie-set audit queued 9/4–9/11 |
-| 4 | Soft watchlines WL-01..12 | `docket/WATCHLINES.tsv` | notes-col prose; CRLF | STATUS :125 "WL-11 firing" vs SCRATCH un-fired (D-3) |
-| 5 | Outcome grades | `registry/TRIGGER_OUTCOMES.tsv` | `resolve_after` dated column | 4 UNRESOLVED, 2 due ~9/9 |
-| 6 | Challenge resolution dates | `CHALLENGES.tsv` col 7 | ISO / dated event | 6 ACTIVE-class rows all dated (027→10/31 · 044→9/15 · 045→11/15 · 047→9/3 · 049→9/15 · 051→10/31) |
-| 7 | Prediction windows | `PREDICTIONS.tsv` Timeframe | boot.py-parsed | RED-04 → 9/30 sole ACTIVE |
-| 8 | VX Flip_If + Last_Reviewed | `VX.tsv` / `VX_HISTORY.tsv` | dedicated date column; **banner clock 6/02 deliberate** | 9 CARRIED unchanged since S33 (8/20); re-trigger 9/12 now docketed (verified 9/8) |
-| 9 | Forward catalysts | `CATALYSTS.tsv` → CALENDAR | date + status enum | 67 rows; **VX 9/12 present (verified 9/8)** |
-| 10 | KB Stale_By | `KB.tsv` | dedicated date column | review_debt.py enforces (KB past-Stale_By 33→9 at S33) |
-| 11 | Harmful-revision ledger | `CHALLENGE_IMPACT_LEDGER.md` | dated rubric | ⚠️ 7/31, CHG-044…051 unscored (D-9); NEXUS-cited |
-| 12 | STATUS falsification narrative | `STATUS.md:73-` | pointer-only since S38g; two mirror-lag rows (D-3) | 9/3 |
+## 3b. Invalidation-surface inventory
 
-**Representation-layer warning (PAT-098, still the sharpest thing to carry):** content is reliably right; defects live in the machine representation — this refresh's instances are the non-canonical `state` tokens that WALTER now parses (D-1) and boot.py grading FT-10 off the mirror its own letter disqualifies (D-2, RED self-declared).
+| Surface (file) | Kills / flips what | Stamp (in-content) | Fired-state form |
+|---|---|---|---|
+| `registry/FALSIFICATION_TRIGGERS.tsv` (12 rows FT-01…12, 19 columns) | hypothesis weights by a registered `action_magnitude` (e.g. FT-02 NET-BEAR +3) | per-row `last_reviewed` column; dated text inside `state`, e.g. `exit 0-of-3 [2026-11-24]` (`:3`) | `state` lead token: `FIRED <date> obs (… EXECUTED <date>); exit armed …`; legacy tokens `UN-FIRED`, `FIRING-BANKED`, `CLASSIFIED <branch>` named as off-vocabulary residue (`MAINTENANCE.md:18`) |
+| `registry/FALSIFICATION_TRIGGERS_SCAN.tsv` (GENERATED) | nothing itself; WALTER's auto-fire read of canon | line 1 banner: `# GENERATED VIEW — do not hand-edit.` + canon sha256 | copies canon `state` |
+| `registry/TRIGGER_OUTCOMES.tsv` + `OUTCOME_SPEC.tsv` | whether a fire was right (proxy at horizon) | `resolve_after` / `graded_date` columns; spec line 1 `Last real data refresh: 2026-10-14` | `outcome` CORRECT / WRONG |
+| `workbook/PREDICTIONS.tsv` | RED's own calls | `Timeframe` column (must parse) | `Status` RESOLVED + `Outcome` CORRECT/WRONG |
+| `workbook/CHALLENGES.tsv` | a desk's thesis claim | `Resolved_Date` reused as re-review date (`CLAUDE.md:67`) | `Status` RESOLVED / RESOLVED-CONVERGED |
+| `workbook/VX.tsv` | per-vector bull/bear weights | `Last_Reviewed` column; line 1 `Last real data refresh: 2026-10-14` (oldest live row, deliberate) | `Strength` FLIPPED-BEAR etc.; grade text in `Counter_Evidence` |
+| `docket/WATCHLINES.tsv` | nothing (display only, no weight) | none in-row; boot.py evaluates live | STATUS prose "FIRING" |
 
-## 4. Known defects & deviations — adjudicated at this refresh, DO NOT RE-DISCOVER
-Full table with file:line = reader report §7 (14 rows, none 🔴; all packeted to RED 9/3). Headline: **D-1 🟠** registry `state` tokens `FIRING-BANKED` / `FIRED-BANKED` / `ARMED-UNFIRED (…)` vs `STATE_VOCABULARY.md:46-57` — a NEW cross-agent-parsed column, grandfathering does not apply · **D-2 🟠** boot.py:69 grades FT-10 from `^SKEW` (disqualified by FT-10 c18) · **D-4 🟠** SL-5 unmet on 9/12 rows · **D-10 🟠** the conf-gating 9/12 VX re-review invisible to the DUE-scan · 🟡 D-3 mirror lag · D-5 `CLAUDE.md:241` LAST_COMPLETION contract stale vs `PROME/COMPLETION_SPEC.md:3` · D-6/7/8/12 8/12 residue (competing-hypotheses row · README dead path · handoff README · KRE basename collision in LEDGER_GLOB) · D-9 impact ledger 34 d · D-11 three surfaces at rotate-tier · D-13 BOTTOM LINE S29 vintage. **Deviations that are BETTER, not debt:** banner-line-0 TSVs · never-csv-module · generated+sha-checked SCAN view · append-only registry columns · deliberate VX clock.
+## 4. Deviations from standard
 
-## 5. DO-NOT-TOUCH (load-bearing; verified in-file 9/3)
-1. RED's adversarial workbook schema is design, never generic-ize (`CLAUDE.md:268-296`). 2. Registry = WALTER auto-fire via the SCAN view; **canon is on-demand only** (`CLAUDE.md:69`); **column additions APPEND-ONLY** (`MAINTENANCE.md:611`). 3. Steelman-before-attack ordering (`CLAUDE.md:26/:199/:352`; STATUS :40 → :52). 4. Discipline overlay: dated stamp = TRIGGER not shield (`CLAUDE.md:116`). 5. Fold rule per-ENDING (`CLAUDE.md:110`, `NEXUS_BRIEF.md:105`). 6. `LAST_COMPLETION.md` is expected permanently stale unless `COMPLETION_SPEC` reverts (re-keyed 8/13 to the outbox memo) — its staleness is not a violation. 7. `FLOW.tsv` FROZEN 7/05. 8. Canonical predictions = `workbook/PREDICTIONS.tsv` only (`CLAUDE.md:249`). 9. CRLF guard: `WATCHLINES.tsv` is CRLF, every other TSV LF. **New:** 10. **Banner-line-0 files (VX · FLOW · SCAN): header is LINE 1** — a naive `NR>1` counts the header as a row (this is how RED itself published "9 of 18"). 11. **Never parse RED TSVs with Python `csv`** (literal `"` in prose cells; split on tab — `schema_check.py:27-30`). 12. **`FALSIFICATION_TRIGGERS_SCAN.tsv` is GENERATED**; regenerate after every canon edit or WALTER treats it as STALE (`gen_trigger_scan.py --check`). 13. **VX banner clock 2026-06-02 is DELIBERATE** — only a re-instrumentation of the stalest live row may move it. 14. **`outbox/kernel/submissions/*.json` are IMMUTABLE** (carve-out ④). 15. SCRATCH template comment lists headings WITHOUT `##` on purpose — anchor edits on body-unique strings (ML-RED-155). 16. boot.py `CORE-CPI-3MO-ANN` deliberately unmapped (:63). 17. **FT-10 grade basis = CBOE `SKEW_History.csv`; never quote a FT-10 margin off boot.py's `^SKEW` line.** 18. A FLOW classification on FT-11 moves NO weight. **Gone:** KB Status case-split (39 ACTIVE / 0 Active); the "historical records stay uncorrected" principle text (practice persists at `CALENDAR.md:7`).
+| Item | Verdict | Evidence |
+|---|---|---|
+| Rules-only charter with a separate provenance file (`→ PROV L<n>` pointers) | better | `CLAUDE.md:6` |
+| STATUS open-challenge table and prediction tally GENERATED between `<!-- GEN:… -->` markers; trigger table still hand-mirrored and graded by check c | better (partial) | `CLAUDE.md:66`; `STATUS.md:82` |
+| Registry `state` carries three legacy off-vocabulary words; RED closed the state-token draft as unneeded on 11-26 because WALTER reads the SCAN view and evaluates thresholds itself | equivalent per RED; premise not confirmed by DAEDALUS (section 7) | `MAINTENANCE.md:18`; `STATUS.md:111` |
+| `Resolved_Date` column reused as the open-row re-review date | equivalent, deliberate, parsed by boot.py | `CLAUDE.md:67` |
+| Canon trigger registry 135,350 B, never a whole boot read; the SCAN view is the read surface | equivalent (by design) | `CLAUDE.md:53`, `:55` |
+| Live ledgers with stale two-clock headers (VX, OUTCOME_SPEC at 10-14; WATCHLINES) owed since S73 | debt, self-declared | `SCRATCH.md` NEXT SESSION item 5; `VX.tsv:1` |
+| CHANGELOG top entry is S71; S73–S75 moved no weight, so no W3 entry was owed | not a defect | `thesis/CHANGELOG.md:7`; `STATUS.md:2` |
 
-## 6. Maturity snapshot
-**L5 conf M — HOLD M at this refresh** (FLEET_MAP row re-cut 9/3; not restated). Per-leg: L0–L4 MET (consumers at the artifact: `WALTER/CLAUDE.md:65` · `BOND/STATUS.md:138` FT-11 obligation · `NEXUS/STATUS.md:116` FT-12 · `PROME/DOCKET.tsv:235` · WALTER FIRED_LOG 5 rows · `SPEC_LETTER_STANDARD.md` SL-5); **L5 MET** — two clean closeouts after 8/28 (S39, S40) with the battery recorded in-body and re-verified 9/3 (schema rc=0, SCAN sha == canon, read_cap rc=0). **The single fact holding M:** `grep -c CARRIED workbook/VX.tsv` = 9, unchanged since 8/20, clock 6/02, and the 9/12 pass is now docketed (verified 9/8). **Re-cut to H on the first post-9/12 commit where that count falls or the banner is re-based** — a one-line check.
+## 5. Load-bearing context / DO NOT TOUCH
 
-## 7. Open questions / fleet context
-Eleven questions packeted to RED 9/3 (reader report §9): the 9/12 VX plan and why it is not a CATALYSTS row · whether the `state` tokens are a WALTER-agreed local vocabulary · the FT-11 v1.0 partition non-reconciliation before the 9/9 go-live · FT-10 wiring remedy · SL-5 backfill scope incl. exit legs and same-operator base rates · LAST_COMPLETION intent · FT-12 mirror row · impact-ledger cadence · NEXUS_BRIEF at 97.7% of the reader's cap · 8/12 residue ownership · canon growth (57.7 KB, +4 KB/day) and the queued "registry prose split". **Fleet context:** the registry defect class is no longer fleet-blind — WALTER's 6b reads a generated, sha-checked view; the remaining fleet-side gap is vocabulary (D-1) and it is DAEDALUS's STATE_VOCABULARY to reconcile with WALTER's recognizer.
+| # | Rule | Evidence |
+|---|---|---|
+| 1 | Workbook schema is RED's adversarial design and a column contract co-signed with WALTER; never generic-ize; verify with `schema_check.py`, never count columns in prose | `CLAUDE.md:136` |
+| 2 | Hard triggers ONLY in the registry; display lines ONLY in WATCHLINES; never add display rows to the registry | `CLAUDE.md:53` |
+| 3 | SCAN view is GENERATED: regenerate with `gen_trigger_scan.py --write` after any registry edit; never hand-edit | `CLAUDE.md:55`; `FALSIFICATION_TRIGGERS_SCAN.tsv:1` |
+| 4 | Never parse RED TSVs with Python `csv`; split on tab (literal `"` in cells) | `CLAUDE.md:55`; `scripts/schema_check.py:27` |
+| 5 | Never hand-edit between `<!-- GEN:… -->` markers; run `status_mirrors.py --write` | `CLAUDE.md:66` |
+| 6 | `board_log.tsv` appended only via `board_log_append.py` (refuses past 24,412 B) | `CLAUDE.md:43` |
+| 7 | Never auto-re-cut a threshold on base-rate drift; re-review the row | `CLAUDE.md:57` |
+| 8 | `PREDICTIONS.tsv` is the only prediction canon | `CLAUDE.md:144` |
+| 9 | Banner-line files (VX, FLOW, SCAN, OUTCOME_SPEC put a banner on line 1 and the header on line 2; PREDICTIONS has a comment on line 2): row counts need care; a naive `NR>1` miscounts | `VX.tsv:1`; `FLOW.tsv:1` |
+| 10 | `outbox/kernel/submissions/*.json` are IMMUTABLE (carve-out ④) | `MAINTENANCE.md:936` |
+| 11 | FT-10 grades off Cboe `SKEW_History.csv`; FT-08 core CPI deliberately unmapped in boot.py | `scripts/boot.py:83`, `:102` |
+| 12 | W8: a NEW packet file per state-changing ending, never an addendum | `CLAUDE.md:73` |
+| 13 | Steelman before attack; hypothesis bounds 2%–60% need a written override line to breach | `CLAUDE.md:119`, `:163` |
+| 14 | New registry columns are appended LAST so positional consumers of earlier columns are unaffected | `workbook/SCHEMA.tsv:131` |
+| 15 | `FLOW.tsv`, `thesis/TIMELINE.md`, `CHALLENGE_IMPACT_LEDGER.md`, `OUTBOX.md` are FROZEN; cite as history only | `CLAUDE.md:130`, `:146` |
+
+**Dead from the old profile:** item 9 "WATCHLINES is CRLF" (converted to LF, `MAINTENANCE.md:148`; 0 CRLF TSVs at cutoff) · item 13 "VX clock 06-02 deliberate" (now 10-14) · item 6 `LAST_COMPLETION.md` (archived, `CLAUDE.md:131`) · the 41,489 B charter and STATUS 30,004 B / 92% figures · the D-1 state-token defect as an open item (closed by RED, item above) · "registry 18 columns" (19 now).
+
+## 6. Maturity snapshot (where a grader reads; grade lives in FLEET_MAP)
+
+| Leg | Read |
+|---|---|
+| L0 skeleton | `CLAUDE.md` section list (11 sections) |
+| L1 current judgment | `STATUS.md:10-27` (weights, dated bases) |
+| L2 logging | `workbook/ML.tsv` tail (ML-RED-347 last at cutoff); `CHALLENGES.tsv` |
+| L3 role rubric applied | `STATUS.md:31-41` steelman; any recent `challenges/` report (e.g. CHG-RED-059) |
+| L4 output consumed | committed `PROME/inbox/*from-RED*` packets; peer replies in `inbox/` (OTTO `c11db01dd0`) |
+| L5 clean closeouts | closeout commit bodies quoting `closeout_check.py` rc 0 (S75 `7612fc11d6`); SCRATCH stamp |
+| L5 mechanical-QC leg | N/A (WQ-181 ②) |
+
+## 7. Open questions / comprehension gaps
+
+- **Premise of the state-token closure not confirmed.** At cutoff three files outside RED name the registry (`AGENTS/WALTER/tools/walter_doctor.py`, `PROME/tools/reads_check.py`, `scripts/read_cap_check.py`); I did not read how each uses the `state` column, so "no machine reader decides a fire on a RED state token" is RED's claim, not verified.
+- **Two inbox packets unprocessed at cutoff:** OTTO's CHG-RED-059 reply (12-01 22:47, "CONVERGED on substance") arrived before the S75 closeout; STATUS still lists CHG-059 ACTIVE re-review 12/16 (`STATUS.md:90`). BOND's 12-02 FT-11 off-the-run read (`9039d5130d`) arrived after it.
+- Not read: `CHARTER_PROVENANCE.md`, `thesis/FRAMEWORK.md` body, `review_debt.py`, `base_rate_review.py`, `basis_check.py`, `gen_trigger_scan.py`, test files, `handoff_WALTER/`, `design/`, any `reports/` or `research/` body. Review-debt counts and the read-cap result were not re-measured (no scripts run).
+- Registry column 19 `state_detail` is declared in `workbook/SCHEMA.tsv:131`, and SCHEMA :85 lists `FIRING-BANKED` and `UN-FIRED` as allowed `state` values, so the "off-vocabulary" words are on RED's own contract. I did not run `schema_check.py`.
