@@ -1,0 +1,71 @@
+section	claim	path	line	quote
+1	Domain is Japan macro	AGENTS/SAM/CLAUDE.md	3	Japan macro: JGBs, BOJ policy, the yen, the carry trade
+1	Japan can trigger independently	AGENTS/SAM/CLAUDE.md	4	A parallel risk vector: Japan can trigger independently.
+1	Charter is rules only, provenance companion	AGENTS/SAM/CLAUDE.md	6	**This file is rules only.**
+1	Sub-agents are SAM's own	AGENTS/SAM/CLAUDE.md	19	KOYOMI / KURA / METSUKE | SAM's own sub-agents
+1	Sub-agents spawned on command, not peers	AGENTS/SAM/RECONCILIATION.md	45	Both spawned on command, not network peers.
+1	ROSTER lists SAM under domain active	PROME/ROSTER.md	63	| SAM | Japan — BOJ / JGB / carry | 85 |
+1	Intervention leg live after 12/1 close	AGENTS/SAM/STATUS.md	9	the intervention leg is LIVE as a risk state
+1	Thesis version line	AGENTS/SAM/thesis/THESIS.md	1	# SAM THESIS — v1.7
+1	v1.6 frame retired to LOW 8/7	AGENTS/SAM/thesis/THESIS.md	6	was **RETIRED TO LOW on 2026-08-07** by its own pre-registered rule
+1	Book flat	AGENTS/SAM/STATUS.md	86	## POSITION — FLAT (last Will confirmation June 29)
+2	CLAUDE.md size	AGENTS/SAM/CLAUDE.md	0	BYTES=20129
+2	STATUS.md size	AGENTS/SAM/STATUS.md	0	BYTES=22774
+2	MEMORY.md size	AGENTS/SAM/MEMORY.md	0	BYTES=23465
+2	STATUS_REFERENCE size	AGENTS/SAM/STATUS_REFERENCE.md	0	BYTES=26725
+2	THESIS size	AGENTS/SAM/thesis/THESIS.md	0	BYTES=38556
+2	PREDICTIONS size	AGENTS/SAM/thesis/PREDICTIONS.tsv	0	BYTES=118865
+2	TIMELINE size	AGENTS/SAM/thesis/timeline/TIMELINE.md	0	BYTES=152812
+2	CLAUDE_PROVENANCE size	AGENTS/SAM/CLAUDE_PROVENANCE.md	0	BYTES=43202
+2	STATUS_REFERENCE is warm, on demand	AGENTS/SAM/STATUS_REFERENCE.md	8	**WARM — read ON DEMAND, not at boot.**
+2	THESIS over cap, boot reads CURRENT STATE	AGENTS/SAM/CLAUDE.md	41	The file is over the read cap; never read it whole.
+2	TIMELINE last two blocks only	AGENTS/SAM/CLAUDE.md	44	read the LAST TWO dated blocks only
+2	MEMORY ends on NEXT SESSION	AGENTS/SAM/MEMORY.md	43	### NEXT SESSION
+2	TRADE bannered historical	AGENTS/SAM/TRADE.md	3	THIS DOCUMENT IS HISTORICAL AS OF 2026-08-07. DO NOT TRADE OFF IT.
+2	STRATEGY bannered historical	AGENTS/SAM/STRATEGY.md	3	THIS DOCUMENT IS HISTORICAL AS OF 2026-08-07. DO NOT TRADE OFF IT.
+2	Evals are Will-run, never boot	AGENTS/SAM/CLAUDE.md	220	Frozen-scenario evals; Will runs them; never a boot read
+3	Pillar 4 broken	AGENTS/SAM/thesis/THESIS.md	39	Positioning fuel load — ⚰️ **BROKEN 2026-08-07.
+3	BOJ December view unscored	AGENTS/SAM/STATUS.md	12	**SAM about 80% hike to 1.5%** (unscored
+3	No fresh probability system	AGENTS/SAM/STATUS.md	72	no fresh probability system declared
+3	Charter thresholds point to STATUS	AGENTS/SAM/CLAUDE.md	179	## KEY THRESHOLDS (reference levels; current values live in STATUS)
+3	Scoreboard line	AGENTS/SAM/STATUS.md	92	16 CONFIRMED / 16 FAILED / 1 special / 1 qualified / 1 OPEN [SAM-33]
+3	Predictions header line	AGENTS/SAM/thesis/PREDICTIONS.tsv	44	Pred_ID	Date_Made
+3	SAM-33 is the OPEN row	AGENTS/SAM/thesis/PREDICTIONS.tsv	50	Through Dec 31 2026 the BOJ does NOT deploy emergency
+3	SAM-42 last registration, failed	AGENTS/SAM/thesis/PREDICTIONS.tsv	79	BOJ OCTOBER HIKE (outcome-only): the Bank of Japan RAISES
+3	Signals via WALTER, analysis direct	AGENTS/SAM/CLAUDE.md	100	**SIGNALS go to WALTER; ANALYSIS and PACKETS go direct.**
+3	boot.py predictions mode	AGENTS/SAM/scripts/boot.py	297	mode.add_argument('--predictions', action='store_true'
+3	Schedule sidecar due date	AGENTS/SAM/docket/PREDICTION_SCHEDULE.json	6	"due_date": "2026-12-31",
+3b	What would change the view fired	AGENTS/SAM/STATUS.md	11	**FIRED 12/1: a completed close above 160 (leg live).**
+3b	STATUS write stamp	AGENTS/SAM/STATUS.md	3	**Last written: 2026-12-01 19:02 ET
+3b	Retired CFTC gates moot in place	AGENTS/SAM/STATUS.md	66	Retired CFTC −108K / −140K / −153K | Moot at net
+3b	THESIS CURRENT STATE stamp	AGENTS/SAM/thesis/THESIS.md	3	## CURRENT STATE (rewritten 2026-11-30
+3b	CFTC gate fired in place	AGENTS/SAM/thesis/THESIS.md	124	**FIRED 2026-08-07 — leg-1 invalidation MET.
+3b	Predictions preamble as-of stamp	AGENTS/SAM/thesis/PREDICTIONS.tsv	3	# As of 2026-10-31 / 2026-11-01 JST
+3b	RED last sweep 10/1	AGENTS/SAM/red/CHALLENGES.md	4	**Last RED sweep:** 2026-10-01
+3b	CH-012 open to 12/30	AGENTS/SAM/red/CHALLENGES.md	7	final at the letter's own horizon, 2026-12-30 MOF close
+3b	Counter-thesis frozen	AGENTS/SAM/red/COUNTER_THESIS.md	1	FROZEN 2026-08-17 — counter-thesis not rewritten
+3b	Playbook stamp	AGENTS/SAM/MOF_INTERVENTION_PLAYBOOK.md	7	**September 8 integration:** monitoring and attribution method only.
+3b	Playbook is method, marks in STATUS	AGENTS/SAM/MOF_INTERVENTION_PLAYBOOK.md	5	Live marks live in STATUS.md; this is the *method*.
+4	Closeout check provisional	AGENTS/SAM/CLAUDE.md	88	PROVISIONAL, not an accepted gate (CATO 2026-09-19)
+4	What a pass does not mean	AGENTS/SAM/scripts/closeout_check.py	29	WHAT A PASS DOES *NOT* MEAN. This checks structure, not judgement.
+4	RECONCILIATION listed live in FILES	AGENTS/SAM/CLAUDE.md	216	`RECONCILIATION.md` | Post-catalyst reconciliation order
+4	LEDGER_CADENCE BIS row stale	AGENTS/SAM/workbook/LEDGER_CADENCE.md	7	| `BIS_GLI.tsv` | LIVE quarterly | 2026-Q1 |
+5	METSUKE forbidden money fields	AGENTS/SAM/METSUKE.md	74	Edit cost basis / position size / stop level
+5	Avg cost stub historical	AGENTS/SAM/TRADE.md	61	**Shares:** 🟢 **FLAT — 0 shares (Will-confirmed 2026-06-29).**
+5	High-confidence failures block	AGENTS/SAM/thesis/PREDICTIONS.tsv	24	# HIGH-CONFIDENCE FAILURES (calibration warning
+5	Closed-as-resolved-special block	AGENTS/SAM/thesis/PREDICTIONS.tsv	35	# CLOSED-AS-RESOLVED-SPECIAL
+5	R = -188,077	AGENTS/SAM/TRADE.md	6	net **−45,473 = 24.2% of R = −188,077**
+5	USD/JPY sessions basis rule	AGENTS/SAM/CLAUDE.md	54	never from a live bar or `fetch.py` daily
+5	WQ-162 basis section	AGENTS/SAM/STATUS_REFERENCE.md	69	## USD/JPY MEASUREMENT BASIS (WQ-162 convention)
+5	CALENDAR and CATALYSTS identical	AGENTS/SAM/CLAUDE.md	81	keep `docket/CATALYSTS.tsv` identical in content (scripts read it)
+5	Closeout check A/B/C docket sync	AGENTS/SAM/scripts/closeout_check.py	62	CALENDAR<->CATALYSTS sync', 'CHECKED A/B/C'
+5	NEXUS brief last write on change	AGENTS/SAM/CLAUDE.md	86	rewrite only when a figure, threshold, or cross-desk send
+5	Totan chart fails closed	AGENTS/SAM/CLAUDE.md	52	A changed Totan chart fails closed until reviewed
+5	red read never edit	AGENTS/SAM/CLAUDE.md	219	RED's counter-thesis and log. Read, never edit
+5	Sub-agent closeout rollers	AGENTS/SAM/CLAUDE.md	90	Never `--all` while a sub-agent is live. Sub-agents propose; SAM applies.
+5	MANUAL-ONLY script list	AGENTS/SAM/CLAUDE.md	223	deliberately not boot-wired, so boot's drift flag stays signal
+5	PROME inbox at repo root	AGENTS/SAM/CLAUDE.md	101	**PROME's inbox is `PROME/inbox/` at the repo root.**
+5	CH-0NN citation collision	AGENTS/SAM/red/CHALLENGES.md	15	**CITATION COLLISION — say WHICH `CH-0NN` you mean.
+6	Re-entry needs thesis, review, approval	AGENTS/SAM/STATUS.md	88	Re-entry requires a separately argued thesis, review and Will approval
+7	SIGNAL_INTAKE not in use	AGENTS/SAM/CLAUDE.md	221	Stale since 2026-04-08; not in use
+7	SIGNAL_INTAKE names WALTER as consumer	AGENTS/SAM/SIGNAL_INTAKE.md	5	**Consumer:** WALTER (routing)
