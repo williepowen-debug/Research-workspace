@@ -1,0 +1,67 @@
+section	claim	path	line	quote
+1	Three live jobs under WQ-435	AGENTS/CRUISE/CLAUDE.md	3	operator dispersion + NCLH credit/demand · cruise as a consumer-demand read
+4	Live scope overrides March-era text	AGENTS/CRUISE/CLAUDE.md	16	conflicts with this subsection, this subsection governs
+1	Fuel is a cost line only	AGENTS/CRUISE/CLAUDE.md	22	A **cost line** only (exit rule 2 fired 9/29
+1	Wake carrier is DOCKET; CADENCE wakes nobody	AGENTS/CRUISE/CLAUDE.md	23	`CADENCE.md` alone wakes nobody
+5	VX-CRU-01 fixed raw reference	AGENTS/CRUISE/CLAUDE.md	28	fixed raw-price reference ($33.99, the 2026-02-06 raw close)
+4	Absence-phrase self-check is advisory	AGENTS/CRUISE/CLAUDE.md	29	DAEDALUS may wire a blocking version
+4	Charter step 3d requires two-clock header on LIVE ledgers	AGENTS/CRUISE/CLAUDE.md	47	with a `# Last real data refresh: YYYY-MM-DD` header line
+4	WALTER intake step 4 combination watch	AGENTS/CRUISE/CLAUDE.md	56	4. **Combination watch (WQ-622 A, Will 2026-11-05
+4	Second step 4 execute the task	AGENTS/CRUISE/CLAUDE.md	60	4. **Execute the task**
+4	Charter STATUS line cap 250	AGENTS/CRUISE/CLAUDE.md	75	STATUS.md should stay under 250 lines
+5	Thresholds live in VX.tsv	AGENTS/CRUISE/CLAUDE.md	135	The live thresholds are the bands in `workbook/VX.tsv`
+5	Exit rules live only in STATUS	AGENTS/CRUISE/CLAUDE.md	159	that section is the only live copy
+5	Signals route via WALTER	AGENTS/CRUISE/CLAUDE.md	168	a registered threshold firing, a cross-agent trip
+5	Packets go direct to recipient inbox	AGENTS/CRUISE/CLAUDE.md	169	go direct to that recipient's `inbox/`
+4	Charter says keep outbox copy	AGENTS/CRUISE/CLAUDE.md	196	Keep your own copy in `outbox/` so the work exists in your dir too
+4	Charter still instructs FLOW logging	AGENTS/CRUISE/CLAUDE.md	217	When a transmission channel is confirmed, changes speed
+1	Outputs to CARL LABOR TERRY	AGENTS/CRUISE/CLAUDE.md	4	CRUISE outputs to CARL (port city consumer impact
+1	Last session stamp 11/29 night	AGENTS/CRUISE/STATUS.md	3	*Last updated: **2026-11-29 23:0x ET** — Sunday-night drain
+1	L1315 armed for 12/10	AGENTS/CRUISE/STATUS.md	11	L1315 stays armed for 12/10
+6	No TERRY packet in period	AGENTS/CRUISE/STATUS.md	33	No TERRY packet: nothing here changes the Norwegian WATCH 2 read
+3b	VX-CRU-05 ORANGE 3 is row 1 of matrix	AGENTS/CRUISE/STATUS.md	77	NCLH leverage and deposits against capacity (`VX-CRU-05`) | 3
+1	Fuel is observation line	AGENTS/CRUISE/STATUS.md	80	OBSERVATION line since WQ-532 A (10/29)
+1	Desk total 9/20	AGENTS/CRUISE/STATUS.md	83	Summary: 9/20 across four scored vectors
+3b	Exit rules stamp	AGENTS/CRUISE/STATUS.md	87	live copy, verdicts current to 2026-11-05
+1	Fuel and operator-split theses dead	AGENTS/CRUISE/STATUS.md	89	are both dead on their letters
+1	CRU-12..14 open	AGENTS/CRUISE/STATUS.md	100	Open: `CRU-12..14` registered 11/5
+5	Fuel ladder kill-on-sight	AGENTS/CRUISE/STATUS.md	104	kill-on-sight as a live trigger
+3	Cadence points to CADENCE.md	AGENTS/CRUISE/STATUS.md	110	Live wake set: **`CADENCE.md`**
+6	BOTTOM LINE states current judgment	AGENTS/CRUISE/STATUS.md	129	All three big operators have raised this year
+1	Only trade row NCLH puts conviction 2	AGENTS/CRUISE/TRADE.md	9	| 1 | NCLH puts | Bear | **2** (was 3; WQ-628 A
+3b	TRADE row 1 stamp	AGENTS/CRUISE/TRADE.md	3	Conviction on row 1 set to 2 on 2026-11-06 under WQ-628 A
+5	CCL WATCH row retired	AGENTS/CRUISE/TRADE.md	52	**CCL puts — WATCH row 2** (conviction 2, set by WQ-218
+5	Ladder kill-on-sight in TRADE	AGENTS/CRUISE/TRADE.md	54	Kill-on-sight as a live trigger.
+2	OPERATORS frozen	AGENTS/CRUISE/OPERATORS.md	3	FROZEN 2026-11-29 — not maintained; STATUS is canonical
+5	CCL watchlist frozen	AGENTS/CRUISE/WATCHLIST_CCL_PREANNOUNCE.md	1	# FROZEN 2026-10-25 — completed CCL Q3 watch
+5	RCL watchlist frozen letter	AGENTS/CRUISE/WATCHLIST_RCL_Q3.md	5	the grade columns below are fixed at the commit that adds this file
+2	NCLH watchlist is a reading guide	AGENTS/CRUISE/WATCHLIST_NCLH_Q3.md	3	A reading guide, NOT registered predictions and NOT gates.
+2	FLOW frozen	AGENTS/CRUISE/workbook/FLOW.tsv	1	# FROZEN 2026-10-25 — not maintained; STATUS is canonical
+3b	CRU-12 open prediction	AGENTS/CRUISE/workbook/PREDICTIONS.tsv	13	CCL's FIRST FY2027 net yield
+3b	CRU-11 graded row	AGENTS/CRUISE/workbook/PREDICTIONS.tsv	12	K-SHAPE DISPERSION HOLDS, RATIO FORM
+5	VX-CRU-05 row	AGENTS/CRUISE/workbook/VX.tsv	6	NCLH leverage and deposits against capacity
+2	VX-CRU-06 retired	AGENTS/CRUISE/workbook/VX.tsv	7	RETIRED 2026-10-14
+2	VX-CRU-02 observation no weight	AGENTS/CRUISE/workbook/VX.tsv	3	NO COLOUR, NO WEIGHT in the convergence score
+2	Latest KB row 279	AGENTS/CRUISE/workbook/KB.tsv	280	Carnival fiscal Q4 2026 release date re-checked
+3	CADENCE is live wake surface	AGENTS/CRUISE/CADENCE.md	3	This is the LIVE surface for the wake set
+3b	CADENCE trigger 2 RED line	AGENTS/CRUISE/CADENCE.md	17	**CCL closes ≤ $22.0935**
+5	Stub keeps frozen refs resolving	AGENTS/CRUISE/domain/2026-09-19_DRAFT_FL-CRU-10_identifying_test.md	3	This stub keeps the frozen references
+2	Term set landed, historical	AGENTS/CRUISE/domain/CRUISE_TERM_SET.md	1	LANDED 2026-10-14
+4	PROTOCOL still says update FLOW	AGENTS/CRUISE/inbox/PROTOCOL.md	14	**Update FLOW.tsv** if a transmission pathway
+2	Registry NO-OP receipt	AGENTS/CRUISE/registry/corrections_receipts.tsv	4	scope=CRUISE never logged the SoftBank junk-bond item
+2	Latest inbox receipt	AGENTS/CRUISE/inbox/RECEIPT.md	1	Inbox Processing Receipt — 2026-11-30 04:01 UTC
+1	ROSTER class EVENT-DRIVEN	PROME/ROSTER.md	264	| CRUISE | `EVENT-DRIVEN` |
+1	ROSTER live scope row	PROME/ROSTER.md	109	| CRUISE | Cruise-sector desk — **live scope re-set under WQ-435
+1	DOCKET L1315 Carnival Q4 date check	PROME/DOCKET.tsv	1315	CRUISE — CARNIVAL Q4 DATE CHECK
+1	DOCKET L1074 NCLH Q4 wake	PROME/DOCKET.tsv	1074	CRUISE WAKE: first reading of the WQ-640 VX-CRU-05 cells
+3b	DOCKET L982 CRU-12 resolution	PROME/DOCKET.tsv	982	PREDICTION RESOLUTION CRU-12 (WQ-596)
+6	FLEET_MAP row at cutoff	AGENTS/DAEDALUS/FLEET_MAP.tsv	46	ROSTER:active (re-classed 8df2837e5 2026-08-21
+6	L4 ladder reading A ratified	AGENTS/DAEDALUS/OPERATIONS.md	49	reading A, ratified
+6	Signals leg PASS addendum	AGENTS/DAEDALUS/upgrades/PRODUCTION_REVIEW_2026-11-18.md	55	| Signals flowing | **PASS** |
+5	Old profile CCL is the vehicle (dead)	AGENTS/DAEDALUS/profiles/CRUISE.md	71	**CCL is the vehicle; RCL/NCLH are the comparator set.**
+2	STATUS size	AGENTS/CRUISE/STATUS.md	0	BYTES=24245
+2	CLAUDE size	AGENTS/CRUISE/CLAUDE.md	0	BYTES=20978
+2	TRADE size	AGENTS/CRUISE/TRADE.md	0	BYTES=10727
+2	KB size	AGENTS/CRUISE/workbook/KB.tsv	0	BYTES=355033
+2	CADENCE size	AGENTS/CRUISE/CADENCE.md	0	BYTES=7718
+2	CCL watchlist size	AGENTS/CRUISE/WATCHLIST_CCL_PREANNOUNCE.md	0	BYTES=24078
