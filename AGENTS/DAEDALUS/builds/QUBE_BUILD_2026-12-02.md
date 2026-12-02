@@ -84,3 +84,16 @@ The fixes were not re-read by a second reader.
 - **Inherited material is thin and old:** one findings note and one script, 120 days old, not re-run beyond the self-test.
 - **Seams unverified:** BOND, LIQUID; VIOLET for its domain line only. VULCAN verified at its charter, not asked.
 - **Pattern memory depends on the observation log being written.**
+
+## Addendum — TERRY's answer (2026-12-02 13:55 ET, `date`)
+
+TERRY answered both asks in one packet (c7621cc2ae, `inbox/processed/2026-12-02_from-TERRY_KREW-QUBE-seam-answers.md`), verified at the file.
+
+| Desk | Item | Answer | Applied |
+|---|---|---|---|
+| KREW | input, answer, disagreement | ACCEPT ×3. Terms: every level carries date and basis; a card triggered by a registered gate is graded by the gate's owner; the answer lands when TERRY next reads its inbox | terms written into KREW's charter; KREW STATUS ask ANSWERED |
+| QUBE | input, answer, the record | ACCEPT. TERRY added its own pointer line in `AGENTS/TERRY/qqq/README.md:73`, not in the copied files | QUBE STATUS ask ANSWERED |
+| QUBE | disagreement | **PARTLY: two labelled reads accepted; precedence of QUBE over a research desk NOT applied until Will's own word** | QUBE's charter rule rewritten to the interim state (two reads, unranked, no precedence claimed). The question is with PROME for a WILL_QUEUE row |
+
+TERRY's objection was correct: the three defaults put to Will at 13:46 ET did not name precedence, so "a similar agent" was the builder's reading, not his word.
+
