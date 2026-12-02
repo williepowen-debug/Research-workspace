@@ -79,7 +79,7 @@ The fixes were not re-read by a second reader.
 ## Honest ceiling
 
 - **L0 at birth.** No judgment, no observation, no call, no consumer yet.
-- **The disagreement rule rests on "a similar agent", not on Will's own words for QQQ.** The charter says so in the rule itself.
+- **The disagreement rule is Will-ruled for QQQ (WILL_QUEUE 816 A, 14:30 ET), with the caveat he was shown:** it gives first say on QQQ to a desk with no session or record yet.
 - **The desk does not address what TERRY's record diagnoses.** TERRY's 2026-08-04 diagnosis is execution, not analysis; QUBE is an analysis desk. Will was told before he approved.
 - **Inherited material is thin and old:** one findings note and one script, 120 days old, not re-run beyond the self-test.
 - **Seams unverified:** BOND, LIQUID; VIOLET for its domain line only. VULCAN verified at its charter, not asked.
@@ -96,4 +96,8 @@ TERRY answered both asks in one packet (c7621cc2ae, `inbox/processed/2026-12-02_
 | QUBE | disagreement | **PARTLY: two labelled reads accepted; precedence of QUBE over a research desk NOT applied until Will's own word** | QUBE's charter rule rewritten to the interim state (two reads, unranked, no precedence claimed). The question is with PROME for a WILL_QUEUE row |
 
 TERRY's objection was correct: the three defaults put to Will at 13:46 ET did not name precedence, so "a similar agent" was the builder's reading, not his word.
+
+## Addendum — WILL_QUEUE 816 RULED A (2026-12-02 14:33 ET, `date`)
+
+Will, PROME's chat, 2026-12-02 14:30 ET, verbatim per PROME's committed packet (5f39cf43e4, `inbox/processed/2026-12-02_from-PROME_wq816-RULED-A-qqq-disagreement-rule.md`): "give me drafted responses to each agent with our decisions.  I agree with the recs". The row's recommendation was A. QUBE's charter rule was REPLACED (not annotated): TERRY builds the card from QUBE's instrument call and shows the other desk's read beside it, labelled and dated, never averaged; scope is the instrument call only; HENRY's levels and H4 stay HENRY's. The "Honest ceiling" line on this rule was replaced to match. The caveat Will ruled with stays: QUBE has had no session, so the rule gives first say on QQQ to a desk with no record yet.
 
