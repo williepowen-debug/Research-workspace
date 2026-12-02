@@ -111,9 +111,9 @@ things in context are what needs doing.
 If the task is specific (e.g., "check Carvana news"), go direct after step 1 (load
 STATUS.md) — skip the full sweep.
 
-**INBOX:** Do NOT process on normal spawns. INBOX processing is a separate task — wait to be spawned specifically for it.
+**INBOX:** Process the inbox when spawned for it or directed by Will or PROME; small news is logged whenever a card is read (step 3a below). *(Will, 2026-12-01 21:07 ET, "yes" to this wording; replaced "Do NOT process on normal spawns".)*
 
-### INBOX Processing Protocol (when spawned for it)
+### INBOX Processing Protocol
 1. **Read each signal** — who sent it, what's the data, what priority (🔴/🟠)?
 2. **Cross-reference workbook + thesis** — check `STATUS.md`, `workbook/ML.tsv`, `workbook/PANEL_10D.tsv` + `thesis/PREDICTIONS.tsv` for related vectors, prior research, or transmission mechanics (`VX.tsv` and `FLOW.tsv` are FROZEN: history only, never a current read). Does this signal connect to something you already track?
 3. **Assess thesis impact** — does this change any prediction, threshold, or position view?
