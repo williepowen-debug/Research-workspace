@@ -1,6 +1,6 @@
 # OTTO MEMORY
 
-**Updated:** 2026-12-01, s051. Boot navigation and continuity; live metrics belong to STATUS/workbooks. Mistake patterns live in boot-read `LESSONS.md`. Prior memory preserved byte-for-byte in `archive/MEMORY_2026-10-19_pre-s031.md`; old entries are history, not pending work.
+**Updated:** 2026-12-01, s052. Boot navigation and continuity; live metrics belong to STATUS/workbooks. Mistake patterns live in boot-read `LESSONS.md`. Prior memory preserved byte-for-byte in `archive/MEMORY_2026-10-19_pre-s031.md`; old entries are history, not pending work.
 
 ## Desk boundaries
 - OTTO owns auto-fraud mechanisms, collateral evidence and identification of exposed counterparties. REGINALD owns bank sizing; BROCK owns CRMT financing grades and BDC marks; TERRY constructs trades and Will decides.
@@ -34,17 +34,17 @@
 
 - EDGAR company filings: read `data.sec.gov/submissions/CIK##########.json` (acceptance times, items, amendments), not the browse-edgar atom feed, which lagged 11/19. Car-Mart claims agent (omniagentsolutions.com/ACM) 403s this box (11/27): blocked, never work around it.
 
-## LAST SESSION — s051, 2026-12-01 (Claude Code, Opus 5.5), boot + WALTER card 033
-- Exeter October 10-Ds filed 12/01 15:49–16:00 ET (a day after the modeled date). OTTO-36 FALSIFIED (mean 21.00 vs 25.00; Brier 0.4225). Recovery row 🟠 → 🔴; no matrix score moved. OTTO-34 kept on its pinned ~12/30 filing, other reading recorded. ML-403/404.
-- SEC 504s on archive exhibits are transient: the panel run's one HTTPError cleared on the next pull. `exhibit_text()` returns a (text, url) tuple.
-- Evening sweep on Will's go: EART 2026-5 on file (ABS-15G 11/25; FTS caught it once indexed); FB first Ch.7 operating reports filed 11/30 (image scans: render with Read, pdfminer gets 13 words); VRM Facility Two lapsed 9/30; Verita blocked; OTTO-31 instrument named (DAEDALUS reply DONE). `research/2026-12-01_sweep/READOUT.md`; ML-405 to 412.
-- Pull blocked at boot by other desks' dirty files; nothing pushed.
+## LAST SESSION — s052, 2026-12-01 evening (Claude Code, Opus 5.5), desk tune-up on Will's deep-pass ask
+- Split: DAEDALUS proposed 17 plumbing items, OTTO made every edit in AGENTS/OTTO/, PROME ran independent reads. Done: WINTERKORN_MEMORY 126 -> 31.8 KB (all 29 PENDING dispositioned, archive § Moved 2026-12-01); THESIS history split to THESIS_HISTORY.md; panel_10d.py and shelf_halt_monitor.py refuse bad flags; HOLMAN_MONTHLY.tsv LIVE; charter v3.2 on Will's "yes", then WQ-802 A (Will 21:32 ET, "Okay A": inbox drained at every startup after the task; board_log consumption restored).
+- Lessons: a "pure move" of a descriptive block (the File Structure tree) carried the only statement of a rule (board_log), PROME read B1; a disposition line said a punchlist row existed when none did (fixed fd4db50b67); an unquoted python heredoc emptied backticked ids in a draft (fixed 5179cacceb). Ids and paths go in quoted heredocs only.
+- Weil wind-down handed to WALTER at PROME's request (94d02c2c29); OTTO NO-OP stands.
 
-## SESSION BEFORE — s050, 2026-11-29 (Claude Code, Opus 5.5), PROME fix-now wave
-- Reader-sweep list (6 rows) worked; memo `PROME/inbox/2026-11-29_from-OTTO_fix-now.md`. Nothing moved. V2's downgrade cell now carries THESIS v1.6's rung; Tier 2 screen PARKED (own gate, not a commission); L5 landed 10/20 (FLEET_MAP), WAL files stay in place (peers reference the path). STATUS rotated to §28, 70%.
-- Lesson already in LESSONS ("rules carry conditions, state carries outcomes"): a mirror cell that says "owed" needs a check at the owner file each closeout; this one ran 24 days stale.
+## SESSION BEFORE — s051, 2026-12-01 (Exeter October 10-Ds, OTTO-36 FALSIFIED; 11/30 sweep)
+- Detail: LAST_COMPLETION of s051 is superseded; see ML-403 to 412 and `research/2026-12-01_sweep/READOUT.md`.
 
 ## NEXT SESSION — keep last
-1. **Owed now:** FB McHenry successful-bidder notice (deadline 12/01 11:59 PM CT) decides the 12/04 vs 12/09 branch; US objection deadline 12/07 noon CT (Dkt 4160). EART 2026-5 pricing ~12/08 (compare coupons/spreads to 2026-4; combo:funding-cost review 12/10). Tricolor: Verita blocked, so the 11/30 sales-deadline outcome and the Holman November application (by 12/10) need another source or Will's word. Then BROAD's turn rule on the ~12/15 SDART/BLAST print; OTTO-34 on the ~12/30 EART filing; year-end grades 12/31 (OTTO-07/-11/-12/-31/-33) with the instruments named in each row.
-2. **CRMT 12/2 suspension and 12/3 rollover documents:** BROCK grades; OTTO re-colours V9 only after. A servicer termination notice, a missed 12/3 with no extension, or conversion to Chapter 7 changes the case; a sale order with servicing continued changes it the other way.
-3. **12/07 Manheim November** (use `MID_TO_FINAL.tsv` before any mid-month forecast). 12/09 FB sale (contested branch) + Chu FPTC; 12/10 Tricolor mediation hearing; 12/15 FB D&O; 12/16 Tricolor Chu D&O; 12/30 Ares. OTTO-33 grades 12/31 on its Prediction text (Manheim as a mediation party reads not met). SDT redesign question open (state before ~2027-02, no credit). OTTO-10 ~12/15, OTTO-11 STUCK keep their follow-ups. WQ-678 B deferred trims at a non-bounded session.
+0. **Charter, waiting on Will:** second WQ-802 edit drafted, NOT applied (`research/2026-12-01_tuneup/CHARTER_DRAFT_WQ802.md` § Second edit; pairs `wq802b_pairs.py`, checked unique at `ef08c2771b`). Will types "yes" (root pull rule alone, recommended) or "yes, keep the stricter pull stop". Until then the live charter carries the restored desk-local pull stop, which PROME and OTTO now say is wrong: follow root's route (fetch, read origin/master, pull again later) if Git refuses. PROME does the third and last read after the edit.
+1. **WINTERKORN on or after 12/04:** the spawn brief must forbid any veritaglobal.net request (Tricolor docket only from Will's exports in `research/2026-12-01_sweep/manual/`). December baseline audit fires. Its memory is at 98% of cap: rotate again after grading its run.
+2. **Owed now:** FB McHenry successful-bidder notice (due 12/01 11:59 PM CT; decides 12/04 vs 12/09); US objection deadline 12/07 noon CT (Dkt 4160). EART 2026-5 pricing ~12/08 (compare coupons/spreads to 2026-4; combo:funding-cost review 12/10). Tricolor: the 11/30 sales outcome and Holman's November application (by 12/10) need Will's export or the Dkt 1484 PDF. Then BROAD's turn rule on the ~12/15 SDART/BLAST print; OTTO-34 on the ~12/30 EART filing; year-end grades 12/31 (OTTO-07/-11/-12/-31/-33) with the instruments named in each row.
+3. **CRMT 12/2 suspension and 12/3 rollover documents:** BROCK grades; OTTO re-colours V9 only after. A servicer termination notice, a missed 12/3 with no extension, or conversion to Chapter 7 changes the case; a sale order with servicing continued changes it the other way.
+4. **12/07 Manheim November** (use `MID_TO_FINAL.tsv` before any mid-month forecast). 12/09 FB sale (contested branch) + Chu FPTC; 12/10 Tricolor mediation hearing; 12/15 FB D&O; 12/16 Tricolor Chu D&O; 12/30 Ares. OTTO-33 grades 12/31 on its Prediction text. SDT redesign question open. OTTO-10 ~12/15, OTTO-11 STUCK keep their follow-ups. STALE_PUNCHLIST #24 (CATALYSTS 100 KB). WQ-678 B deferred trims at a non-bounded session.
