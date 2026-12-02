@@ -14,6 +14,7 @@ Canonical paths remain `AGENTS/<NAME>/`. This file is an index only.
 | HANS | [`HANS/`](./HANS/) | Europe through US-risk lens: ECB, sovereign spreads, UST demand. |
 | VULCAN | [`VULCAN/`](./VULCAN/) | AI-capex / semis / memory / concentration risk — systemic market-structure surface (DAEDALUS-built 2026-07-10/11); feeds VIOLET (concentration), HENRY (capex/FCF), WATT (power demand); ZHAO (export controls) + HAWK (Taiwan chokepoint) feed in. |
 | ISHM | [`ISHM/`](./ISHM/) | US industrial cycle: ISM/PMI, regional Feds, IP, core capex, freight volumes, eight frozen bellwethers (DAEDALUS-built 2026-10-23, WQ-506); J1 core capex → VULCAN, J2 freight → LIQUID / RED. |
+| QUBE | [`QUBE/`](./QUBE/) | QQQ instrument desk (the ETF itself: record, patterns, instrument view for TERRY); Tier-2, on demand; built 2026-12-02. |
 
 ## Transmission map
 
