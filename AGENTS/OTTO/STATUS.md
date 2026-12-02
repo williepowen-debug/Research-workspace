@@ -71,12 +71,6 @@
 
 ---
 
-## LENDER WATCHLIST
-
-> Five-name lender watchlist, no current rating colour → verbatim `STATUS_COLD.md` §23 (s044); older rows cold §15/§19.
-
----
-
 ## CRITICAL TIMELINE
 
 Forward events plus unresolved past events. Canonical full definitions, provenance and windows: `docket/CATALYSTS.tsv`. Pre-fire verified by WINTERKORN 11/27 for rows 11/27–12/11 (2 revisions: Ares 11/30 → 12/30, Goodgame 12/04 → 2027-05-18). Settled rows → `docket/CATALYSTS_ARCHIVE.tsv`; dispositions at `research/2026-10-19_quickwins/calendar_dispositions.tsv`.
@@ -135,6 +129,8 @@ Forward events plus unresolved past events. Canonical full definitions, provenan
 ## KEY DOCS
 
 `thesis/` (THESIS · PREDICTIONS · CHANGELOG) · `docket/CATALYSTS.tsv` · `workbook/` · `research/outputs/` · `TRADE.md`. Older KEY DOCS → `STATUS_COLD.md` §11.
+
+> Five-name lender watchlist, no current rating colour → verbatim `STATUS_COLD.md` §23 (s044); older rows cold §15/§19.
 
 ---
 
