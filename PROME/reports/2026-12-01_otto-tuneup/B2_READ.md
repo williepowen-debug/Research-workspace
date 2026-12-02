@@ -55,3 +55,74 @@ Workspace: `/tmp/claude-1000/-home-willi-Research-workspace-PROME/af3c4aae-10e2-
 - Non-code consumers of the old verdict text (markdown docs, human readers).
 - Windows / CRLF ledgers, and a header-only ledger (inferred to be a legitimate quiet OK).
 - The timeout case (C10) ran on a copy of boot.py whose only change is the `run()` default timeout 60→2. Every other case ran the commit's code unmodified, with synthetic or mutated ledgers or fake producers.
+
+---
+
+**Read 2 of this episode, saved by PROME 2026-12-01 22:53 ET (`date`).** The same reader, resumed, bounded to diff 135ea27ad0..a670f64d33. **States after it:** earlier blocking #4 and #6 CLOSED; #5 PARTLY; six minors CLOSED. STILL UNRESOLVED, two blocking: F1 (introduced by the fix: a calendar with nothing inside 150 days returns before the END line, so a healthy quiet boot reads FAIL rc 1) and F8 (pre-existing: an overdue OPEN forecast with a missing field is counted nowhere and boot reads OK). One read remains in this episode (3 of 3). The follow-up, verbatim:
+
+## Follow-up: re-check of a670f64d33
+
+Scope: `git diff 135ea27ad0..a670f64d33` for boot.py, predictions_due.py, catalyst_countdown.py and shelf_halt_monitor.py. Between the two commits the scripts changed only in a670f64d33; the other commit, c69f7674f9, changed data rows only.
+Fresh copies: `b2_read/ws_fix/` holds the four scripts plus PREDICTIONS.tsv and CATALYSTS.tsv at a670f64d33. Each case runs on its own copy `b2_read/f_<case>/`, driven by `fx.sh` and `sh.sh`. All boot runs used `--no-price`; no network; repository untouched. I did not rely on the owner's test matrix; every result below is my own run.
+
+### A. Earlier findings, re-run on the new code
+
+| # | Claim | Artifact | Command | Observed | Proposed change | Grade | Token |
+|---|---|---|---|---|---|---|---|
+| R4 | #4 (crash after the banner reads "ran cleanly" / FINDINGS / rc 0) is closed for the real producers. The marker is now the END line, which predictions_due and catalyst_countdown print only after a complete scan. | boot.py@a670f64d33:57-58, 141-160; predictions_due.py@a670f64d33:146; catalyst_countdown.py@a670f64d33:287 | f_c2 (ledger is a directory), f_c3 (undecodable bytes) | Both ❌ FAIL, BOOT_RC=1. The step shows "❌ did not complete a scan … Last output:" with the exception line (IsADirectoryError / UnicodeDecodeError). | none | CLOSED | VERIFIED |
+| R5 | #5 (malformed predictions ledger certified OK) is closed at the header level. | predictions_due.py@a670f64d33:60-67 | f_c4 (0 bytes), f_c5 (commas), f_c5b (Status renamed) | All three: "ERROR: … malformed or empty: header lacks …", ❌ FAIL, BOOT_RC=1. Not closed at row level: see F8. | see F8 | PARTLY | VERIFIED |
+| R6 | #6 (malformed calendar certified OK) is closed at the header level, and a missing calendar still FAILs. | catalyst_countdown.py@a670f64d33:179-186 | f_c14 (0 bytes), f_c15 (`date` renamed), f_c6 (missing) | All ❌ FAIL, BOOT_RC=1, ERROR shown. | none | CLOSED | VERIFIED |
+| R8 | #8 (FAIL printed beside "ran cleanly") is closed. | boot.py@a670f64d33:204-210 | f_c7 (syntax error before the banner), f_c10 (timeout; see B) | C7: the FAIL block shows "SyntaxError: invalid syntax". No "ran cleanly" on any FAIL in this round. | none | CLOSED | VERIFIED |
+| R9 | #9 (an ERROR: written to stderr was missed) is closed. | boot.py@a670f64d33:148-153 | f_c12: fake producer prints END, then `ERROR:` on stderr, rc 1 | ❌ FAIL, BOOT_RC=1 (previously FINDINGS, rc 0) | none | CLOSED | VERIFIED |
+| R11 | #11 (a row ID beginning "ERROR" caused a false FAIL) is closed for `ERROR-1`. The colon form `ERROR:1` as an ID still FAILs; that is contrived, since real IDs are `OTTO-NN`. | boot.py@a670f64d33:152 | f_c9 (`ERROR-1` overdue), f_c9c (`ERROR:1` overdue) | ERROR-1: ⚠️ FINDINGS, rc 0. ERROR:1: ❌ FAIL, rc 1. | none | CLOSED (contrived residue) | VERIFIED |
+| R13 | #13 (stderr cut before the exception name) is closed: the tail of stderr is kept, so the exception line is visible. It interacts badly with the Traceback test; see F3. | boot.py@a670f64d33:76 | f_c3, f_c5c | "UnicodeDecodeError: …" and "PermissionError: …" are visible in the FAIL block. | see F3 | CLOSED | VERIFIED |
+| R18 / R19 | #18 and #19 (shelf wording) are closed. A partial run's note opens "The N shelves read show"; a full run keeps "All N validated shelves". The docstring now names the s054 verdict change. Every scenario still avoids NO HALT / zero-halts / REAL observed, and error paths still return rc 1 with "NO VERDICT". | shelf_halt_monitor.py@a670f64d33:36-44, 309-311 | `shelf_harness.py <ws_fix copy>` for all_hit, hit_plus_err, hit_plus_inv, one_hit_rest_err, some_quiet, all_err, all_neterr; `sed -n 36,45p` | As stated. One cosmetic residue: "The 1 shelves read". | none | CLOSED | VERIFIED |
+| R0 | The ordinary paths are unchanged: a healthy boot is OK with rc 0, an overdue forecast is FINDINGS with rc 0, and the fix makes no healthy run on the live ledgers FAIL. | boot.py@a670f64d33 | Healthy boot on ws_fix, diffed against the 135ea27ad0 scripts on the SAME a670f64d33 ledgers (timings stripped); f_c1 (overdue row) | Healthy output IDENTICAL, all OK, BOOT_RC=0. Overdue: ⚠️ FINDINGS, BOOT_RC=0. A missing script is still FAIL with "SKIP: … not found". | none | (pass) | VERIFIED |
+
+### B. The two cases the owner did not run
+
+| # | Claim | Artifact | Command | Observed | Proposed change | Grade | Token |
+|---|---|---|---|---|---|---|---|
+| B-T | A sub-step timeout gives FAIL with a visible reason and boot rc 1. | boot.py@a670f64d33:78-79, 204-210 | f_c10: a copy whose only change to boot.py is `run()` timeout 60→2; the producer sleeps 5 s | "TIMEOUT after 2s" shown twice (key filter and FAIL tail), ❌ FAIL, BOOT_RC=1 | none | (pass) | VERIFIED |
+| B-P | An unreadable ledger (chmod 000) gives FAIL with a visible reason and boot rc 1. | predictions_due.py@a670f64d33:32 via boot.py | f_c5c | "PermissionError: [Errno 13] Permission denied: …" in the FAIL tail, ❌ FAIL, BOOT_RC=1 | none | (pass) | VERIFIED |
+
+### C. Fresh counterexamples aimed at the fix
+
+| # | Claim | Artifact | Command | Observed | Proposed change | Grade | Token |
+|---|---|---|---|---|---|---|---|
+| F1 | **New false FAIL on a legitimately quiet calendar.** catalyst_countdown has an early `return 0` that prints "No catalysts within 150 days." but no END line. A complete, healthy scan of a calendar with no rows in the horizon therefore grades FAIL and boot exits 1. Under 135ea27ad0 the same input was ✅ OK, rc 0, so this is a regression introduced by the END-marker change. Today's live calendar has upcoming rows, so it does not fire now. | catalyst_countdown.py@a670f64d33:232-234 | f_f1 (only a 2027-09-01 row), f_f1b (only a 2026-01-05 row, outside the fired window); f_f1b against the 135ea27ad0 copy for comparison | Fix: "❌ did not complete a scan … No catalysts within 150 days.", ❌ FAIL, BOOT_RC=1 for both. 135ea27ad0: ✅ OK, BOOT_RC=0. | Print the END line before `return 0` at line 234. Better still, print END once from a single exit point; this is the missed-return-path failure the marker design invites. | **BLOCKING** (fails a healthy run; low present likelihood) | VERIFIED |
+| F8 | **A malformed ROW still disappears silently.** An OPEN, overdue row missing one field is shifted one column, so its Status cell is empty and it is counted nowhere. Boot reports "6 OPEN \| 🔴 0 overdue", OK, rc 0. That is the "OPEN-but-stale" miss the producer exists to prevent. The header check cannot see row-level damage. This predates the fix (same result on 135ea27ad0's logic) and is a residual of #5, not a regression. | predictions_due.py@a670f64d33:35-38, 69-77 | f_f8: `OTTO-98\tShifted overdue call\t2026-01-01\t2026-11-01\tOPEN\t\t\t` appended | ✅ Predictions Due OK, BOOT_RC=0; OTTO-98 appears nowhere | In load_predictions, count rows whose field count differs from the header (or whose Resolve_Date does not parse while Status is blank). Print `ERROR:` with the row IDs and return 2, or at minimum a ⚠️ line plus rc 1. | **BLOCKING** (certifies 0 overdue it did not establish; pre-existing) | VERIFIED |
+| F3 | **The Traceback test is defeated by the #13 tail cut.** The 400-character stderr tail drops the "Traceback (most recent call last)" header whenever a traceback is longer than 400 characters, which multi-frame tracebacks at real repo path lengths will be. A producer that prints END and then crashes therefore grades FINDINGS, rc 0, with only a STDERR fragment shown. For the two real producers END is the last statement before `return`, so this is latent. A one-frame (short) traceback is caught (f_f3b: FAIL). | boot.py@a670f64d33:76, 153 | f_f3: fake producer prints END, then raises through 3 frames (stderr 1,063 B); f_f3b: one frame | f_f3: ⚠️ FINDINGS, BOOT_RC=0. f_f3b: ❌ FAIL, BOOT_RC=1. | Test for "Traceback" (and `ERROR:`) on the full `result.stderr` before truncating, or carry a flag out of `run()`. | MINOR (latent for the current producers) | VERIFIED |
+| F6 | A content-valid ledger saved with a UTF-8 BOM FAILs with the misleading message "header lacks ID". The check opens with `encoding="utf-8"`, not `utf-8-sig`. This is the fail-closed direction. | predictions_due.py@a670f64d33:62-64 (catalyst_countdown.py:181-183 is the same) | f_f6: BOM prepended to the live ledger | ❌ FAIL, BOOT_RC=1 | Open with `utf-8-sig` in both the check and `load_*`. | MINOR | VERIFIED |
+| F8b | A row whose Status is blank is excluded from every count, by the `not in ("", "OPEN")` clause. Whether a blank-Status row is ever legitimate (a comment row?) is the owner's call. | predictions_due.py@a670f64d33:76-78 | f_f8b: overdue row with an empty Status | OK, rc 0; the row is not shown | Owner to decide whether blank Status should be surfaced. | MINOR | VERIFIED (behaviour) / INFERRED (that this is unintended) |
+| F2 | The END marker text inside a row's content can satisfy the marker check. Here it coincided with a scan that had in fact completed (the F1 early-return path), so the OK was correct by accident. | boot.py@a670f64d33:154 | f_f2: fired row whose event is "END OTTO Catalyst Countdown test", early-return path | ✅ OK, rc 0 | Optional: match the whole line `END OTTO … : scan complete` as the last non-blank stdout line. | MINOR (contrived) | VERIFIED |
+| F-ok | The following do not break the fix: a header-only ledger (OK, "0 OPEN"; a legitimate quiet scan); reordered columns plus an extra column (overdue row found, FINDINGS); CRLF line endings (Python's universal newlines handle them; same `~` modeled count, 6 = 6); `ERROR:` inside a prediction's text or a catalyst's event or check text (no false FAIL). | predictions_due.py / catalyst_countdown.py / boot.py @a670f64d33 | f_f4, f_f5, f_f7, f_f7b, f_f9 | f_f4: OK rc 0. f_f5: FINDINGS rc 0. f_f7: FINDINGS rc 0. f_f7b: OK. f_f9: FINDINGS / OK, rc 0. | none | (pass) | VERIFIED |
+
+### D. Changes in the diff beyond the stated repairs
+
+| # | Claim | Artifact | Command | Observed | Proposed change | Grade | Token |
+|---|---|---|---|---|---|---|---|
+| D1 | The comment above BOOT_SEQUENCE still says "Pick a banner line, not a conditional alert line", which now contradicts the END-line marker. | boot.py@a670f64d33:52 | `grep -n "banner line"` | Line 52 | Reword to "the producer's END line". | MINOR | VERIFIED |
+| D2 | A malformed ledger now makes the producer itself exit 2 (it used to exit 0). The only code caller found is boot.py, which maps 2 to FAIL. | predictions_due.py:67, catalyst_countdown.py:186 | `git grep` for the producer names at a670f64d33 | Callers: boot.py, plus a CATO probe that only lists file names | none | (info) | SEARCH-NOT-FOUND (other rc consumers) |
+| D3 | In non-verbose mode, a FAIL prints its ERROR line twice (once through the key filter, once in the "Last output" tail). | boot.py@a670f64d33:194-210 | f_c0, f_c10 | Duplicate line | cosmetic | MINOR | VERIFIED |
+
+### Verdict on a670f64d33
+
+- **Earlier BLOCKING findings:** #4 CLOSED. #6 CLOSED. #5 PARTLY: the header-level case is closed, but row-level malformation (F8) is still certified OK, and that is pre-existing.
+- **Minors the owner fixed:** #8, #9, #11, #13, #18 and #19 are all CLOSED by execution.
+- **The two cases the owner did not run:** a timeout and a chmod 000 ledger both give FAIL, rc 1, with a visible reason.
+- **New findings:** 2 BLOCKING:
+  - F1, a false FAIL on a quiet calendar. This is a regression introduced by the fix.
+  - F8, a shifted row disappears from the overdue scan. This is pre-existing.
+
+  4 MINOR: F3, F6, F8b and F2. 3 diff-level notes: D1 and D3 MINOR, D2 info.
+- **Ordinary paths:** unchanged on the live ledgers. Healthy is OK rc 0 with output identical to before; overdue is FINDINGS rc 0.
+
+### Not checked in this follow-up
+
+- The price snapshot and ledger_staleness steps (no network; staleness script not in the copy).
+- `--verbose` rendering of FAIL steps beyond C2-era output.
+- The shelf monitor's `--write` path.
+- Signal-killed producers (negative rc), which fall to FAIL by the `else` branch (INFERRED from boot.py@a670f64d33:158-160, not run).
+- Behaviour on Windows locales, where `open()` without an encoding is not UTF-8.
+- The timeout case ran on a boot.py copy whose only edit is the timeout constant; every other case ran the commit's code unmodified, with mutated ledgers or fake producers.

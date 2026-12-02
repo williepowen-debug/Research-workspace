@@ -8,7 +8,7 @@ Will's word, 2026-12-01 20:27 ET (PROME chat): go deep on OTTO; architecture and
 | `CODE_READ.md` | panel_10d.py and shelf_halt_monitor.py repairs, the Holman ledger move | Verified with residue; the one blocking gap fixed and re-checked (6f1888648c). OTTO's minor fixes d91b2ade1a unreviewed | first read and one bounded re-check |
 | `CHARTER_READ.md` | Six charter commits on Will's 21:07 ET yes, then the WQ-802 A edit (ef08c2771b) | Second edit applied on Will's 22:16 ET word (e1ef206c99); third read: the three blocking defects CLOSED, 0 blocking, 4 minor as declared residue | 3 of 3, ceiling |
 | `DISPOSITIONS_29_READ.md` | OTTO's closure of 29 WINTERKORN PENDING blocks (Will's named read, 21:44 ET) | Nothing wrongly closed, no dated obligation dropped; nine judgment asks and two unraised findings open | 1, named |
-| `B2_READ.md` | OTTO's boot.py and shelf_halt_monitor.py repairs (135ea27ad0) | Shelf wording verified. Boot repair holds for a missing ledger; three blocking cases STILL UNRESOLVED (crash after the banner, malformed or empty ledger, the catalysts step) | 1 |
+| `B2_READ.md` | OTTO's boot.py and shelf_halt_monitor.py repairs (135ea27ad0) | Shelf wording verified. Boot repair holds for a missing ledger; after OTTO's fix a670f64d33 two blocking cases STILL UNRESOLVED: F1, a quiet calendar would read FAIL (a regression from the fix); F8, an overdue forecast on a short row is counted nowhere | 2 of 3 |
 
 Rulings: WILL_QUEUE 801 A (Will reads the Tricolor docket by hand; Verita blocks the automated client) and 802 A (inbox drained at every startup, task first), both in `PROME/WILL_QUEUE.md` § RECENTLY DONE.
 
