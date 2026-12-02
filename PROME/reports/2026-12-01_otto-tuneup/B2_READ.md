@@ -126,3 +126,85 @@ Fresh copies: `b2_read/ws_fix/` holds the four scripts plus PREDICTIONS.tsv and 
 - Signal-killed producers (negative rc), which fall to FAIL by the `else` branch (INFERRED from boot.py@a670f64d33:158-160, not run).
 - Behaviour on Windows locales, where `open()` without an encoding is not UTF-8.
 - The timeout case ran on a boot.py copy whose only edit is the timeout constant; every other case ran the commit's code unmodified, with mutated ledgers or fake producers.
+
+---
+
+**Read 3 of 3 (the ceiling), saved by PROME 2026-12-01 23:31 ET (`date`).** The same reader, resumed, bounded to diff a670f64d33..f0ae91135d. **Final states:** the repair of the defects named in reads 1 and 2 is INDEPENDENTLY VERIFIED (F1, F8, F8b, F3, F6, F2 CLOSED; earlier #4, #5, #6 hold; no regression; the live ledgers at f0ae91135d pass). **DECLARED RESIDUE, no further read without Will's named word; any fix to these is unreviewed:** G5, blocking and latent, pre-existing: an OPEN prediction whose Resolve_Date does not parse reads "0 overdue" OK rc 0, and a calendar row whose date does not parse disappears; every date in both live ledgers parses at f0ae91135d. Minors L2, G2, G1, G3, G8, X2. What OTTO's boot OK now establishes: both ledgers were readable, well-shaped and scanned to the end. What it does not: that every date in them parsed. The final read, verbatim:
+
+## Final read: f0ae91135d
+
+Scope: `git diff a670f64d33..f0ae91135d` for boot.py, catalyst_countdown.py and predictions_due.py; f0ae91135d is the only commit touching them in that range.
+Fresh copies: `b2_read/ws_final/` holds the three scripts plus the LIVE ledgers at f0ae91135d (`thesis/PREDICTIONS.tsv`, `docket/CATALYSTS.tsv`; these are the paths the scripts read). Each case runs on its own copy `b2_read/g_<case>/`, created by `gx.sh` and run with `sh.sh`, always `--no-price`. No network; repository untouched. I did not use the owner's 26-case matrix; every result below is my own run.
+
+### 1. The six follow-up findings, re-run
+
+| # | Claim | Artifact | Command | Observed | Proposed change | Grade | Token |
+|---|---|---|---|---|---|---|---|
+| F1 | CLOSED: a quiet calendar is OK again. END is now printed from one exit point under `__main__` for rc 0 or 1. | catalyst_countdown.py@f0ae91135d:299-305 | g_f1 (only a 2027-09-01 row), g_f1b (only a 2026-01-05 row), g_f1c (header only) | All: "✓ ran cleanly, no alerts", ✅ OK, BOOT_RC=0 | none | CLOSED | VERIFIED |
+| F8 | CLOSED: a shifted row (wrong field count) is refused, with the line named. | predictions_due.py@f0ae91135d:35-49, 77-82; catalyst_countdown.py@f0ae91135d:140-154, 193-195 | g_f8 (predictions row with 8 fields), g_f8c (calendar row with 3 fields), g_g8b message | "ERROR: … has rows that cannot be scanned: line 24 (short: 2 fields, header 9)." ❌ FAIL, BOOT_RC=1 | none | CLOSED | VERIFIED |
+| F8b | CLOSED: an empty Status is refused. | predictions_due.py@f0ae91135d:77-82 | g_f8b | ERROR, ❌ FAIL, BOOT_RC=1 | none | CLOSED | VERIFIED |
+| F3 | CLOSED: a crash after END is caught even with a long traceback. The Traceback test now reads the full stderr, and the last-line rule fails it independently. | boot.py@f0ae91135d:77-88, 163-168 | g_f3: END, then a 3-frame raise (stderr 1,063 B) | ❌ FAIL, BOOT_RC=1; the RuntimeError line shown | none | CLOSED | VERIFIED |
+| F6 | CLOSED: a BOM no longer causes a false FAIL. Both loaders read utf-8-sig. | predictions_due.py@f0ae91135d:39; catalyst_countdown.py@f0ae91135d:144 | g_f6: BOM on both live ledgers | Both ✅ OK, BOOT_RC=0, "6 OPEN" as live | none | CLOSED | VERIFIED |
+| F2 | CLOSED: END text inside a row can no longer satisfy the marker, because END must be the LAST non-blank stdout line. A completed scan whose fired row contains the END text is still correctly OK. | boot.py@f0ae91135d:165-168 | g_f2b: fake producer, END text inside a line followed by another line; g_f2: real producer, fired row whose event is the END text | g_f2b: ❌ FAIL, BOOT_RC=1. g_f2: ✅ OK, BOOT_RC=0 | none | CLOSED | VERIFIED |
+
+### 2. Regression checks
+
+| # | Claim | Artifact | Command | Observed | Proposed change | Grade | Token |
+|---|---|---|---|---|---|---|---|
+| RG | Nothing regressed on the earlier blocking cases #4, #5 and #6, on the timeout, or on the unreadable (chmod 000) ledger. Each still FAILs with a visible reason and boot exit 1. | boot.py / predictions_due.py / catalyst_countdown.py @f0ae91135d | g_c2 (directory), g_c3 (undecodable), g_c4 (0 B), g_c5 (commas), g_c5b (Status renamed), g_c0 (missing), g_c14 / g_c15 / g_c6 (calendar 0 B / renamed / missing), g_c5c (chmod 000), g_c10 (boot.py copy with only the timeout changed 60→2; producer sleeps 5 s), g_c12 (END then `ERROR:` on stderr) | All ❌ FAIL, BOOT_RC=1. The reason shown: IsADirectoryError / UnicodeDecodeError / "ERROR: … malformed / not found" / PermissionError / "TIMEOUT after 2s" / "STDERR: ERROR: …" | none | (pass) | VERIFIED |
+| RO | The ordinary paths are unchanged. | same | ws_final healthy boot, diffed against the a670f64d33 scripts on the same live ledgers (timings stripped); g_c1 (overdue OPEN row); g_c9 (overdue row with ID `ERROR-1`); g_g4 (overdue rows with Status `open ` and `Open`) | Healthy: IDENTICAL, ✅ OK, BOOT_RC=0. Overdue: ⚠️ FINDINGS, BOOT_RC=0. ERROR-1: FINDINGS, rc 0. Stray case or space: both counted overdue, FINDINGS, rc 0 | none | (pass) | VERIFIED |
+
+### 3. Real current ledgers
+
+| # | Claim | Artifact | Command | Observed | Proposed change | Grade | Token |
+|---|---|---|---|---|---|---|---|
+| L1 | Both live ledgers pass the new strict checks, and a live boot is OK with rc 0. No false FAIL. | PREDICTIONS.tsv@f0ae91135d (82,271 B), CATALYSTS.tsv@f0ae91135d (100,404 B) | `git show f0ae91135d:<path>`; boot on ws_final; byte and row profiler (`python3 -I`) | PREDICTIONS: 9-field header, 22 rows, all 9 fields; Status ∈ {FALSIFIED 9, OPEN 6, CONFIRMED 5, NEEDS_VERIFY 1, STUCK 1}; every Resolve_Date parses. CATALYSTS: 8-field header, 59 rows, all 8 fields; every date parses. Neither file has a BOM, CRLF, blank line, comment line, trailing tab or trailing empty field, and both end with a newline. Double quotes appear in 4 + 2 rows; none hides a tab, since the field counts are exact. Live boot: ✅ OK / ✅ OK, BOOT_RC=0. | none | (pass) | VERIFIED |
+| L2 | One-edit-away exposure, measured on history: 2 of the last 63 committed versions of CATALYSTS.tsv (07ac943447, 2026-08-14: a 9-field row; 1ce1d8f700, 2026-06-09: a 14-field row, CRLF) would FAIL the new check. Both are GENUINE defects: in the 8/14 case a tab inside `notes` pushed the notes text into `date_class`, so the old parser read the wrong `date_class`. 0 of the last 40 PREDICTIONS.tsv versions would trip it. A future stray tab will therefore FAIL the whole step. That is the intended, loud direction, but it suppresses that boot's entire countdown display until the row is fixed. | git history of both ledgers | loop over `git log -n 120 f0ae91135d -- <ledger>`, field count per version | As stated | Optional: still scan and print the good rows, then FAIL with the bad-row list, so one stray tab does not hide every imminent catalyst. | MINOR | VERIFIED |
+
+### 4. Fresh counterexamples aimed at this fix
+
+| # | Claim | Artifact | Command | Observed | Proposed change | Grade | Token |
+|---|---|---|---|---|---|---|---|
+| G5 | **An OPEN row whose Resolve_Date does not parse is certified "0 overdue", OK, rc 0.** The new row checks refuse a wrong field count and a blank Status, but not an unreadable due date on an OPEN row. Boot's filter hides the "(bad date)" line (no key, no date pattern), so only `--verbose` shows it. The calendar has the same hole: a row whose `date` does not parse is silently dropped, even in `--verbose`. Both predate the fix and neither fires on today's ledgers (L1), but they are the same class as F8: a row the scan did not grade. | predictions_due.py@f0ae91135d:96-102; catalyst_countdown.py@f0ae91135d:~207-211 (`except (ValueError, KeyError): continue`) | g_g5 (`OTTO-93 … 2026-11-?? … OPEN`); g_g5b (a 🔴 calendar row dated `2026-12-0?`) | g_g5: "7 OPEN \| 🔴 0 overdue", ✅ OK, BOOT_RC=0; the row is visible only with --verbose. g_g5b: ✅ OK, BOOT_RC=0; the row appears 0 times even with --verbose | Treat an unparseable date on an OPEN prediction row, and on any calendar row, like BAD_ROWS: print `ERROR:` naming the row and return 2. At minimum, give a ⚠️ line plus rc 1. | **BLOCKING** by the stated test (certifies a status it did not establish). Latent: pre-existing, not a regression, not on the live ledgers. | VERIFIED |
+| G2 | A trailing tab (an empty extra field) on an otherwise good row FAILs the whole step. Trailing spaces without a tab do not. This is one edit away (a spreadsheet re-save, a stray Tab key), but it fails loudly and names the line. | predictions_due.py@f0ae91135d:45; catalyst_countdown.py@f0ae91135d:150 | g_g2 (trailing tab, predictions row 3), g_g2b (trailing tab and space, calendar row 5), g_g2c (trailing spaces) | g_g2 and g_g2b: ❌ FAIL, BOOT_RC=1. g_g2c: ✅ OK | Optional: drop trailing empty fields beyond the header width before counting. | MINOR (fail-closed) | VERIFIED |
+| G1 | A comment or banner line above the header FAILs as "header lacks …", because the header is taken from line 1. Neither live file has one. | predictions_due.py@f0ae91135d:40 | g_g1 | ❌ FAIL, BOOT_RC=1 | none needed; document "line 1 is the header" | MINOR (fail-closed) | VERIFIED |
+| G3 | A header-only predictions ledger reads OK, "0 OPEN", rc 0; a header-only calendar also reads OK. For the calendar that is the right answer, since an empty forward calendar is possible. For PREDICTIONS it is probably not: the ledger keeps its final rows (14 CONFIRMED or FALSIFIED today), so a header-only file almost certainly means truncation. | predictions_due.py@f0ae91135d:66-82 | g_g3, g_f1c | Both ✅ OK, BOOT_RC=0 | Make zero data rows an `ERROR:` (rc 2) for PREDICTIONS only. | MINOR | VERIFIED (behaviour) / INFERRED (that it is damage) |
+| G6/G7 | A producer that returns 2 (with or without END) FAILs. A producer killed by SIGKILL before END FAILs, and so does one killed after a flushed END, because rc −9 falls to the `else` branch. | boot.py@f0ae91135d:169-176 | g_g6, g_g7, g_g7b | All ❌ FAIL, BOOT_RC=1 | none | (pass) | VERIFIED |
+| G8 | Imported rather than run, `main()` prints no END line (END lives under `__main__`). The module-level `BAD_ROWS` is never cleared, so a second `main()` in the same process reports the first call's bad rows even after the file is fixed. No importer of OTTO's producers exists; `git grep` finds only LABOR's own `predictions_due`. | predictions_due.py@f0ae91135d:31-33, 158-165 | g_g8 (import, call `main()`); g_g8b (bad row, `main()`, fix the file, `main()` again) | g_g8: RC 0, no END. g_g8b: "first 2", then "second 2" with the stale "line 24" error | Clear `BAD_ROWS` at the start of each load (`BAD_ROWS[:] = []`). | MINOR (no current caller) | VERIFIED |
+
+### 5. Changes in the diff beyond the stated repairs
+
+| # | Claim | Artifact | Command | Observed | Proposed change | Grade | Token |
+|---|---|---|---|---|---|---|---|
+| X1 | The return code for a missing ledger changed from 1 to 2 in both producers. Boot grades FAIL either way; anyone running the producers standalone sees 2. There is no other code caller. | predictions_due.py@f0ae91135d:69; catalyst_countdown.py@f0ae91135d:187 | g_c0, g_c6; `git grep` | FAIL in boot | none | (info) | VERIFIED |
+| X2 | After the D3 de-duplication, a FAIL whose only reason was already shown prints "Last output:" followed by nothing. | boot.py@f0ae91135d:224-229 | g_f8, g_c4 | An empty "Last output:" block | Print "(reason shown above)" when every tail line was already printed. | MINOR (cosmetic) | VERIFIED |
+| X3 | The D1 comment is fixed: line 52 now names the END-line design. | boot.py@f0ae91135d:52-54 | reading | As stated | none | (pass) | VERIFIED |
+
+### Final verdict on this repair
+
+- **Follow-up findings:** F1, F8, F8b, F3, F6 and F2 are all CLOSED by execution.
+- **Regressions:** none on #4, #5, #6, the timeout, chmod 000, a healthy boot (OK rc 0, output identical) or an overdue boot (FINDINGS rc 0).
+- **Live ledgers:** both pass. No false FAIL; live boot OK rc 0.
+- **Still standing, BLOCKING by the stated test:** G5. An OPEN prediction with an unparseable Resolve_Date is certified "0 overdue" (OK rc 0), and a calendar row with an unparseable date vanishes entirely.
+  - Pre-existing, not a regression of this repair, and not present in today's ledgers.
+  - Fix size: one condition beside the new blank-Status check in predictions_due, and one beside BAD_ROWS in catalyst_countdown.
+- **Known residue, MINOR:**
+  - L2: one stray tab hides the whole countdown (loud, fail-closed). It has happened twice in 63 calendar versions, both genuine misparses.
+  - G2: a trailing tab FAILs the step.
+  - G1: a comment line above the header FAILs.
+  - G3: a header-only PREDICTIONS ledger reads OK.
+  - G8: no END line when imported, and `BAD_ROWS` is never reset.
+  - X2: an empty "Last output:" block.
+
+Counts this round: 1 BLOCKING (latent, pre-existing). 6 MINOR. 6 of 6 re-checked findings CLOSED. 0 regressions.
+
+### Not checked in this final read
+
+- `boot.py --verbose` rendering of FAIL steps.
+- The price snapshot and both ledger_staleness steps (network; script not in the copy).
+- shelf_halt_monitor.py, which is not in this diff.
+- Real EDGAR.
+- Non-UTF-8 locales.
+- A ledger with a quoted field that embeds a newline. Inferred: it splits the row, changes the field count, and FAILs.
+- Concurrent writes to a ledger during a boot.
+- The timeout case ran on a boot.py copy whose only edit is the timeout constant. All other cases ran f0ae91135d code unmodified, with mutated ledgers or fake producers.
