@@ -123,7 +123,7 @@ Key sizes: `CLAUDE.md` 32,796 B (266 lines; the desk-charter ceiling is 50,000 B
 
 ## 7. Open questions / comprehension gaps
 
-- **FLEET_MAP open list: fixed at install.** The row re-cut at `4a5dc73470` named only ZHA-25 to ZHA-27; the ledger has 7 OPEN rows (ZHA-01, 06, 07, 10 and ZHA-25 to 27). DAEDALUS corrected the cell on 12/02 before this profile was installed.
+- **FLEET_MAP open list: fixed at install.** The row re-cut at `4a5dc73470` named only ZHA-25 to ZHA-27; the ledger has 7 OPEN rows (ZHA-01, 06, 07, 10 and ZHA-25 to 27). DAEDALUS corrected the cell on 12/02 before this profile was installed. ZHA-05 is STUCK. Four OPEN rows and the STUCK row come due 12/31, so one grading session is owed in early January (the drafter's observation, kept).
 - The 21 top-level `outbox/` packets (oldest 2026-07-16): whether each was routed by PROME and simply not moved to `delivered/`, or is still unrouted, was not checked.
 - `catalyst_countdown.py` body not read: the October profile's DOCKET-leg false-alert finding is neither confirmed nor cleared.
 - Recipient consumption of the 2026-12-02 TERRY packets was not checked (reader D1 (f) flags the same).
