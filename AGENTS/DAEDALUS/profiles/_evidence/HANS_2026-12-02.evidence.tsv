@@ -1,0 +1,70 @@
+section	claim	path	line	quote
+1	Domain line	AGENTS/HANS/CLAUDE.md	3	European macro through the U.S.-market lens
+1	UK is in	AGENTS/HANS/CLAUDE.md	4	The UK is IN — gilts, the BoE, and UK sovereign/LDI stress are mine.
+1	BOND takes time-critical	AGENTS/HANS/CLAUDE.md	4	BOND takes anything TIME-CRITICAL
+1	Tier-2 section	PROME/ROSTER.md	120	## TIER-2 — spawned as needed (9)
+1	HANS roster row	PROME/ROSTER.md	130	| HANS | Europe macro (PMI→ISM lead, ECB/Fed divergence
+1	EU bank full depth	AGENTS/HANS/CLAUDE.md	102	IN SCOPE AT FULL DEPTH
+1	T-14 fire trigger	AGENTS/HANS/CLAUDE.md	103	`HANS-T-14` stays as the fire trigger
+1	ceded scopes list	AGENTS/HANS/CLAUDE.md	116	**You do NOT own:**
+1	energy is cost input	AGENTS/HANS/CLAUDE.md	187	tracked as a **cost/inflation input to European macro**
+2	boot step 0	AGENTS/HANS/CLAUDE.md	31	RUN THE BOOT SCRIPT FIRST
+2	boot exit codes	AGENTS/HANS/CLAUDE.md	36	Exit codes: 0 clean · 1 attention · 2 BLOCKING
+2	R1 corrections check step 1a	AGENTS/HANS/CLAUDE.md	38	R1 corrections check (fleet-wide
+2	closeout doc	AGENTS/HANS/CLAUDE.md	46	`AGENTS/HANS/CLOSEOUT.md` — tiered, numbered
+2	doc_audit 14 checks	AGENTS/HANS/CLAUDE.md	199	14 checks, offline, ~1s.
+2	150 tests temp copy	AGENTS/HANS/CLAUDE.md	200	**150 offline tests, no network/keys.
+2	hns09 rules frozen	AGENTS/HANS/CLAUDE.md	201	rules FROZEN 2026-10-21 before any result
+2	SESSION_LOG not boot-read	AGENTS/HANS/CLAUDE.md	215	LIVE and maintained, **NOT boot-read**
+2	STATUS cap	AGENTS/HANS/CLAUDE.md	214	Cap 250 lines **AND the 32,550 B budget
+2	charter size	AGENTS/HANS/CLAUDE.md	0	BYTES=24293
+2	STATUS size	AGENTS/HANS/STATUS.md	0	BYTES=22391
+2	THRESHOLDS size	AGENTS/HANS/registry/THRESHOLDS.tsv	0	BYTES=29645
+2	KILL_TREE size	AGENTS/HANS/thesis/KILL_TREE.md	0	BYTES=35240
+2	test suite size	AGENTS/HANS/scripts/test_hans.py	0	BYTES=88518
+2	test suite uses temp copy	AGENTS/HANS/scripts/test_hans.py	37	tempfile.mkdtemp(prefix=
+2	STATUS updated 12/02	AGENTS/HANS/STATUS.md	2	**Updated:** 2026-12-02 ~00:5x ET
+3	thresholds registry 17 rows	AGENTS/HANS/CLAUDE.md	147	`registry/THRESHOLDS.tsv` (HANS-T, 17 rows)
+3	6 of 17 scannable	AGENTS/HANS/CLAUDE.md	151	ONLY 6 OF 17 ROWS ARE NUMERICALLY SCANNABLE DAILY
+3	bands only mirror	AGENTS/HANS/CLAUDE.md	149	THIS TABLE CARRIES BANDS ONLY — NO LIVE VALUES, BY RULE
+3	registry header	AGENTS/HANS/registry/THRESHOLDS.tsv	1	recipient_chain
+3	last registry row T-17	AGENTS/HANS/registry/THRESHOLDS.tsv	18	UK-CORE-CPI-YOY-PCT
+3	T-12 uninstrumented row	AGENTS/HANS/registry/THRESHOLDS.tsv	13	EURUSD-3M-CROSS-CURRENCY-BASIS
+3	open fires 6 of 17	AGENTS/HANS/STATUS.md	72	Open fires: 6 of 17 thresholds
+3	T-16 no exit rule owed	AGENTS/HANS/STATUS.md	119	**`T-16` has no written exit rule**
+3	HNS-08 continuous monitoring anchor	AGENTS/HANS/workbook/PREDICTIONS.tsv	9	CONTINUOUS-MONITORING anchor
+3	last prediction HNS-16	AGENTS/HANS/workbook/PREDICTIONS.tsv	17	Yahoo NYM daily close of the named front
+3	STATUS predictions table	AGENTS/HANS/STATUS.md	78	| ID | Prediction | Conf | Resolves | State 2026-12-02 |
+3	calibration line	AGENTS/HANS/STATUS.md	91	my HITs are momentum continuations; my MISSes needed a TURN
+3b	kill tree re-graded 12/02	AGENTS/HANS/thesis/KILL_TREE.md	2	**Last re-graded:** 2026-12-02 (hans-1202
+3b	kill tree summary 12/02	AGENTS/HANS/thesis/KILL_TREE.md	5	## 🔴 RE-GRADE 2026-12-02 — SUMMARY
+3b	C-3 killed	AGENTS/HANS/thesis/KILL_TREE.md	11	🔴 **KILLED — unchanged**
+3b	C-4 holds strengthened	AGENTS/HANS/thesis/KILL_TREE.md	12	🟡 **HOLDS — strengthened**
+3b	kill tree cadence	AGENTS/HANS/thesis/KILL_TREE.md	3	**Cadence (the one this desk actually keeps):**
+3b	T-16/T-17 falsifiers	AGENTS/HANS/CLAUDE.md	155	are FALSIFIERS, not alarms
+3b	fired log header	AGENTS/HANS/registry/HANS_T_FIRED_LOG.tsv	1	dispatch_artifact
+3b	F-008 T-16 watch	AGENTS/HANS/registry/HANS_T_FIRED_LOG.tsv	9	WATCH (>=2.5, sustain 2, FINAL)
+3b	prereg historical	AGENTS/HANS/thesis/ECB_2026-09-10_PREREGISTRATION.md	3	HISTORICAL — the pre-registration is CLOSED
+3b	grade historical	AGENTS/HANS/thesis/ECB_2026-09-10_GRADE.md	3	HISTORICAL — cite as the 2026-09-10 grade, never as current
+3b	rotated kill tree cold	AGENTS/HANS/thesis/KILL_TREE_ROTATED_2026-10-21.md	2	COLD record, not boot-read.
+4	paired spread and level	AGENTS/HANS/CLAUDE.md	153	EVERY SOVEREIGN THRESHOLD IS PAIRED
+4	closeout runner does not certify	AGENTS/HANS/scripts/closeout_check.py	14	THIS SCRIPT DOES NOT CERTIFY THE CLOSEOUT.
+4	closeout tiers	AGENTS/HANS/CLOSEOUT.md	25	| **Standard** *(default)* |
+4	doc_audit C14	AGENTS/HANS/scripts/doc_audit.py	62	C14 NO-NARRATIVE  STATUS.md must carry no per-session heading
+4	README stale 14 rows	AGENTS/HANS/registry/README.md	12	| `THRESHOLDS.tsv` | **14 rows.** The registry.
+4	README stale 6 of 14	AGENTS/HANS/registry/README.md	17	only 6 of the 14 rows are numerically scannable
+4	THRESHOLDS 91 percent	AGENTS/HANS/STATUS.md	121	is **91% of the read budget** and WALTER reads it whole
+4	WALTER reads registry whole	PROME/registry/READS.tsv	136	AGENTS/HANS/registry/THRESHOLDS.tsv
+5	PMI final rule	AGENTS/HANS/CLAUDE.md	182	PMI rows take the FINAL, never the flash
+5	regime caveat retracted	AGENTS/HANS/CLAUDE.md	177	The capex-vs-demand regime caveat is RETRACTED
+5	VX append to Notes	AGENTS/HANS/CLAUDE.md	209	**Append to `Notes`, never assign**
+5	PUBLISHED append-only	AGENTS/HANS/CLAUDE.md	207	append-only, superseded values RETAINED
+5	no inbox on normal spawns	AGENTS/HANS/CLAUDE.md	48	Do NOT process inbox on normal spawns.
+5	one file at a time	AGENTS/HANS/CLAUDE.md	63	ONE FILE AT A TIME, AND ONLY AFTER YOU HAVE READ THAT FILE
+5	T-12 vs T-14 classes	AGENTS/HANS/registry/README.md	30	`T-14` and `T-12` look alike and are NOT the same class.
+5	F-002 backdated caveat	AGENTS/HANS/registry/HANS_T_FIRED_LOG.tsv	3	BACKDATED AT REGISTRY CREATION
+5	ML dup IDs owed	AGENTS/HANS/STATUS.md	127	`ML.tsv` legacy key collision
+5	FSR and ESRB read	AGENTS/HANS/CLAUDE.md	103	read at primary 9/5, `KB-HANS-041`
+6	two sentence summary	AGENTS/HANS/STATUS.md	130	## TWO-SENTENCE SUMMARY
+6	last completion done	AGENTS/HANS/LAST_COMPLETION.md	3	**STATUS:** ✅ DONE — 2026-12-02 (Wed) hans-1202
+7	combination watch line	AGENTS/HANS/CLAUDE.md	60	Combination watch (WQ-622 A, Will 2026-11-05
