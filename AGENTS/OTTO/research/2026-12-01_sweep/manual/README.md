@@ -11,3 +11,8 @@
 - **Dkt 1484** (2026-10-29, Notice of No-Title Vehicles): how the trustee treats the vehicles that cannot be sold with title, which is the post-deadline tail.
 - **Holman's Twelfth Interim Compensation Application** (November 2026), once it appears, about 12/07 to 12/10: vehicles sold and net proceeds for November.
 - Optional, lower priority: Dkt 1504 (11/19, joint objection to Chu's Old Republic D&O motion; for the 12/16 hearing).
+
+## Received s054 (Will's own browser, 12/01 23:09 ET)
+- `Dkt1484_notice-of-no-title-vehicles.pdf`, 1,243,384 B, sha256 `ddb17bc187b7c897f9f6aa3b41bd0b453cf3eaa19e771f1fda233517c092ca30`: 3-page notice plus 14-page Exhibit A, **531 no-title VINs** (ML-OTTO-423).
+- A second docket-list export (23:01 ET) was identical to `CourtDocs1.xlsx` (1,512 entries, newest Dkt 1515): not kept.
+- Still owed: Holman's twelfth application (~12/07–12/10); Superior Risk amended complaint (NYSCEF 650228/2026, before 12/31).
