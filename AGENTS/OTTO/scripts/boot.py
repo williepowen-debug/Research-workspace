@@ -49,7 +49,9 @@ WATCHLIST = ["CVNA", "ALLY"]  # OTTO's tradeable names (TRADE.md)
 # predictions_due returns 1 on overdue rows — a real flag, not a failure — but that same
 # widening made "crashed after printing nothing" and "ran, found overdue" indistinguishable
 # in the summary table. Marker splits them: marker present grades FINDINGS vs OK on rc;
-# marker ABSENT is FAIL whatever rc says. Pick a banner line, not a conditional alert line.
+# marker ABSENT is FAIL whatever rc says. The marker is the producer's END line, which it
+# prints only from its single exit point after a completed scan (s054), and it must be the
+# LAST non-blank stdout line, so the same text inside a row cannot satisfy it.
 BOOT_SEQUENCE = [
     # s054 (PROME B2_READ #4): the marker is the producer's END line, printed only after a
     # complete scan. The opening banner was printed before any work, so a crash after it
@@ -73,7 +75,17 @@ def run(cmd, timeout=60):
         # this report, which is the one layer above them. A warning nobody can see is
         # indistinguishable from no warning. (DAEDALUS silent-fallback green sweep 8/17.)
         if result.stderr and result.stderr.strip():
-            output += f"\n  STDERR: {result.stderr.strip()[-400:]}"  # s054: the TAIL holds the exception (B2_READ #13)
+            err = result.stderr.strip()
+            tail = err[-400:]  # s054: the TAIL holds the exception (B2_READ #13)
+            # s054 (follow-up F3): decide on the FULL stderr, then keep the verdict-bearing
+            # lines even when the tail cut drops them.
+            tb = "Traceback (most recent call last)"
+            if tb in err and tb not in tail:
+                output += f"\n  STDERR: {tb} [header cut from the tail below]"
+            errs = [l.strip() for l in err.splitlines() if l.strip().startswith("ERROR:")]
+            if errs and errs[0] not in tail:
+                output += f"\n  STDERR: {errs[0][:200]}"
+            output += f"\n  STDERR: {tail}"
         return result.returncode, output, elapsed
     except subprocess.TimeoutExpired:
         return 124, f"  TIMEOUT after {time.time()-start:.0f}s", time.time() - start
@@ -150,7 +162,10 @@ def main():
             return t[len("STDERR:"):].strip() if t.startswith("STDERR:") else t
         producer_error = (any(_bare(ln).startswith("ERROR:") for ln in out.splitlines())
                           or "Traceback (most recent call last)" in out)
-        if marker not in out or producer_error:
+        stdout_part = out.split("\n  STDERR: ")[0]
+        last = [ln.strip() for ln in stdout_part.splitlines() if ln.strip()]
+        marker_ok = bool(last) and last[-1].startswith(marker)
+        if not marker_ok or producer_error:
             status = "FAIL"          # did not run to completion, whatever rc claims
         elif rc == 0:
             status = "OK"
@@ -182,6 +197,7 @@ def main():
             in_sticky = False
             shown = False
             hidden = 0
+            printed = set()
             for ln in out.splitlines():
                 if any(k in ln for k in sticky_start) and not DATE_ROW.search(ln):
                     in_sticky = True
@@ -189,10 +205,12 @@ def main():
                     in_sticky = False
                 if in_sticky and DATE_ROW.search(ln):
                     print(f"    {ln}")
+                    printed.add(ln)
                     shown = True
                     continue
                 if any(k in ln for k in key):
                     print(f"    {ln}")
+                    printed.add(ln)
                     shown = True
                 elif (DATE_ROW.search(ln) and not ln.lstrip().startswith("↳")
                       and not TITLE_STAMP.search(ln)):
@@ -206,6 +224,8 @@ def main():
                 tail = [ln for ln in out.splitlines() if ln.strip()][-4:]
                 print(f"    ❌ did not complete a scan (END marker absent, ERROR or Traceback). Last output:")
                 for ln in tail or ["(no output)"]:
+                    if ln in printed:
+                        continue  # follow-up D3: already shown above
                     print(f"      {ln.strip()[:200]}")
             elif not shown:
                 print(f"    ✓ ran cleanly, no alerts")

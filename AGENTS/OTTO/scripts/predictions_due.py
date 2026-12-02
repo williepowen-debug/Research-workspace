@@ -25,17 +25,27 @@ PRED_TSV = OTTO_DIR / "thesis" / "PREDICTIONS.tsv"
 DEFAULT_SOON = 14  # days
 
 
+# s054 (PROME B2_READ follow-up F6, F8): utf-8-sig so a BOM does not hide the header;
+# a non-blank row whose field count differs from the header is recorded in BAD_ROWS
+# (a shifted row used to vanish from every count), never silently skipped.
+HEADER = []
+BAD_ROWS = []
+
+
 def load_predictions():
     if not PRED_TSV.exists():
         return None
     rows = []
-    with open(PRED_TSV) as f:
-        header = f.readline().rstrip("\n").split("\t")
-        for line in f:
-            parts = line.rstrip("\n").split("\t")
-            if len(parts) < 2:
+    with open(PRED_TSV, encoding="utf-8-sig") as f:
+        HEADER[:] = f.readline().rstrip("\r\n").split("\t")
+        for n, line in enumerate(f, start=2):
+            if not line.strip():
                 continue
-            rows.append(dict(zip(header, parts + [""] * (len(header) - len(parts)))))
+            parts = line.rstrip("\r\n").split("\t")
+            if len(parts) != len(HEADER):
+                BAD_ROWS.append(f"line {n} ({parts[0][:20]}: {len(parts)} fields, header {len(HEADER)})")
+                continue
+            rows.append(dict(zip(HEADER, parts)))
     return rows
 
 
@@ -56,14 +66,19 @@ def main():
     rows = load_predictions()
     if rows is None:
         print(f"\n  ERROR: {PRED_TSV} not found.")
-        return 1
+        return 2
     # s054 (PROME B2_READ #5): an empty or malformed ledger (wrong delimiter, renamed
     # column, 0 bytes) parsed to "0 OPEN" and boot certified OK. Check the shape first.
-    with open(PRED_TSV, encoding="utf-8") as f:
-        header = f.readline().rstrip("\r\n").split("\t")
-    missing = [c for c in ("ID", "Status", "Resolve_Date") if c not in header]
+    missing = [c for c in ("ID", "Status", "Resolve_Date") if c not in HEADER]
     if missing:
         print(f"\n  ERROR: {PRED_TSV} malformed or empty: header lacks {', '.join(missing)}.")
+        return 2
+    # s054 (B2_READ follow-up F8, F8b): a shifted row, or a row with a blank Status, was
+    # counted nowhere, so "0 overdue" was certified without reading it. Refuse instead.
+    blank = [r.get("ID", "?") for r in rows if not r.get("Status", "").strip()]
+    if BAD_ROWS or blank:
+        detail = "; ".join(BAD_ROWS + [f"{i}: blank Status" for i in blank])
+        print(f"\n  ERROR: {PRED_TSV} has rows that cannot be scanned: {detail}.")
         return 2
 
     open_rows = [r for r in rows if r.get("Status", "").strip().upper() == "OPEN"]
@@ -143,9 +158,14 @@ def main():
     if overdue:
         print(f"  ⚠️  {len(overdue)} prediction(s) OPEN-but-stale — must resolve/re-arm/push this session.")
     print()
-    print("  END OTTO Predictions Due: scan complete")  # boot.py completion marker (s054)
     return rc
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    # s054 (B2_READ follow-up F1): ONE exit point prints the completion marker that boot.py
+    # keys on, for every completed scan (rc 0 quiet, rc 1 findings). Error returns are 2;
+    # an exception never reaches this line.
+    _rc = main()
+    if _rc in (0, 1):
+        print("  END OTTO Predictions Due: scan complete")
+    sys.exit(_rc)

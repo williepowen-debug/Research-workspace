@@ -130,18 +130,27 @@ def ack_marker(row, edate, early=False):
     return None
 
 
+# s054 (PROME B2_READ follow-up F6, F8): utf-8-sig so a BOM does not hide the header;
+# a non-blank row whose field count differs from the header is recorded in BAD_ROWS
+# (a shifted row used to vanish from every count), never silently skipped.
+HEADER = []
+BAD_ROWS = []
+
+
 def load_catalysts():
     if not CATALYSTS_TSV.exists():
         return None
     catalysts = []
-    with open(CATALYSTS_TSV) as f:
-        header = f.readline().rstrip("\n").split("\t")
-        for line in f:
-            parts = line.rstrip("\n").split("\t")
-            if len(parts) < 2:
+    with open(CATALYSTS_TSV, encoding="utf-8-sig") as f:
+        HEADER[:] = f.readline().rstrip("\r\n").split("\t")
+        for n, line in enumerate(f, start=2):
+            if not line.strip():
                 continue
-            d = dict(zip(header, parts + [""] * (len(header) - len(parts))))
-            catalysts.append(d)
+            parts = line.rstrip("\r\n").split("\t")
+            if len(parts) != len(HEADER):
+                BAD_ROWS.append(f"line {n} ({parts[0][:12]}: {len(parts)} fields, header {len(HEADER)})")
+                continue
+            catalysts.append(dict(zip(HEADER, parts)))
     return catalysts
 
 
@@ -175,18 +184,18 @@ def main():
     catalysts = load_catalysts()
     if catalysts is None:
         print(f"\n  ERROR: {CATALYSTS_TSV} not found.")
-        return 1
+        return 2
     # s054 (PROME B2_READ #6): an empty or malformed calendar parsed to "no rows" and boot
-    # certified OK. Check the header first.
-    with open(CATALYSTS_TSV, encoding="utf-8") as f:
-        header = f.readline().rstrip("\r\n").split("\t")
-    missing = [c for c in ("date", "event", "priority") if c not in header]
+    # certified OK. Check the header first, then row shape (follow-up F8, same class).
+    missing = [c for c in ("date", "event", "priority") if c not in HEADER]
     if missing:
         print(f"\n  ERROR: {CATALYSTS_TSV} malformed or empty: header lacks {', '.join(missing)}.")
         return 2
+    if BAD_ROWS:
+        print(f"\n  ERROR: {CATALYSTS_TSV} has rows that cannot be scanned: {'; '.join(BAD_ROWS)}.")
+        return 2
     if not catalysts:
         print(f"\n  (No catalyst rows in docket.)")
-        print("  END OTTO Catalyst Countdown: scan complete")
         return 0
 
     upcoming = []
@@ -284,9 +293,13 @@ def main():
             print(f"     • {edate.strftime('%a %b %d')} ({cal_days}d) — {c.get('event','')}")
 
     print()
-    print("  END OTTO Catalyst Countdown: scan complete")  # boot.py completion marker (s054)
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    # s054 (B2_READ follow-up F1): ONE exit point prints the completion marker for every
+    # completed scan, including the quiet early returns; error returns are 2.
+    _rc = main()
+    if _rc in (0, 1):
+        print("  END OTTO Catalyst Countdown: scan complete")
+    sys.exit(_rc)
