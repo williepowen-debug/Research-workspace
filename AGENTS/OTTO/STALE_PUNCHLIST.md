@@ -29,13 +29,14 @@ The October20/21 Ally, shelf and T-7 attempts were completed late on October25, 
 
 | Item | Who | Since | Where |
 |---|---|---|---|
-| Charter (CLAUDE.md) batch from DAEDALUS's 12/01 changelist: items 7, 8, 9, 13-rest, 15 | Will's own word (relayed requests do not authorize a charter edit) | 2026-12-01 | `AGENTS/DAEDALUS/inbox/2026-12-01_from-OTTO_plumbing-changelist-dispositions.md` |
-| WINTERKORN_MEMORY PENDING dispositions 10/28 to 11/27 (file 88,625 B, over the 32,550 B cap) | OTTO, before WINTERKORN's next run (on or after 12/04). **The 12/04 spawn brief must itself say: no request to veritaglobal.net; the Tricolor docket comes only from Will's hand exports in research/2026-12-01_sweep/manual/** (PROME DOCKET row, 12/01) | 2026-12-01 | commits 552cf996b2 (moves) and fd9ebec8d3 (Verita banner) |
+| WINTERKORN's 12/04 spawn brief must itself say: no request to veritaglobal.net; the Tricolor docket comes only from Will's hand exports in research/2026-12-01_sweep/manual/ (PROME DOCKET row, 12/01) | OTTO, at the spawn (on or after 12/04) | 2026-12-01 | `docket/WINTERKORN_MEMORY.md` top banner (fd9ebec8d3) |
 
 ## Closed
 
 | Item | Closed | Commit |
 |---|---|---|
+| Charter batch, DAEDALUS 12/01 changelist items 7, 8, 9, 13-rest and 15, on Will's own "yes" (21:07 ET): history to MAINTENANCE, inbox rule, root Git cites, OUTBOX archived, re-spacing; charter v3.2, 43,759 B | 2026-12-01 s052 | `04f0367727`..`10ee1e09d9` |
+| WINTERKORN_MEMORY PENDING disposition pass: all 29 blocks 8/14 to 11/27 dispositioned and moved verbatim with older CHANGES, the 11/19 LAST RUN and five superseded CALIBRATION entries; file 90,816 → 31,827 B (98%, rotate-tier, under cap). Dispositions: archive § Moved 2026-12-01 (PENDING disposition pass) | 2026-12-01 s052 | this commit |
 | "Will (optional) veto of retiring the FLG 8-K forwarding duty" wait: closed without an ask. The duty was one OTTO wrote for itself on 8/27 and never ran; FLG's own desk reads FLG's filings, so retiring it was OTTO's call (s029, `ec06e74daf`). Never a Will ruling or queue row; PROME asked 12/01 and was told | 2026-12-01 s052 | this commit |
 | L5 ruling wait (DAEDALUS): landed. OTTO packet consumed (`AGENTS/DAEDALUS/inbox/processed/2026-10-14_from-OTTO_L5-…`); FLEET_MAP rates OTTO **L5** since DAEDALUS `1e997b58b8` (10/20), last scored 11/18. Wait was stale 40 days | 2026-11-29 s050 (reader sweep row 5) | this commit |
 | `research/WAL/` disposition wait (REGINALD / PROME, since 7/07): no hand-over owed; files stay in place as peers' referenced path (item #14) | 2026-11-29 s050 (reader sweep row 5) | this commit |
