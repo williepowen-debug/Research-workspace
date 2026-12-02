@@ -1,0 +1,120 @@
+1 | None | normal | Wed, 02 Dec 2026 | TheTravel | Carnival Cruise Line Reverses Ban On Particular Luggage With New Guidelines For Concerned Guests - TheTravel | CRUISE  
+2 | None | normal | Wed, 02 Dec 2026 | The Globe and Mail | Royal Caribbean (RCL) Receives a Buy from Wells Fargo - The Globe and Mail | CRUISE  
+3 | None | normal | Wed, 02 Dec 2026 | TheTravel | Royal Caribbean Guests Face Unexpected Charges As New Towel Rules Quietly Appear - TheTravel | CRUISE  
+4 | None | normal | Wed, 02 Dec 2026 | Yahoo Finance | Norwegian Cruise Stock Outlook Gets A Lift From Premium Demand And Operational Improvements - Yahoo Finance | CRUISE  
+5 | None | normal | Wed, 02 Dec 2026 | WSJ | Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ | BOND,HENRY  
+6 | None | normal | Wed, 02 Dec 2026 | Moomoo | Oil prices and U.S. Treasury yields rise in tandem; this may not signal a crisis - Moomoo | BOND,HENRY  
+7 | None | normal | Tue, 01 Dec 2026 | Convera | USD reigns supreme with 10-year yields back above 5.00% - Convera | BOND,HENRY  
+8 | None | normal | Wed, 02 Dec 2026 | Seeking Alpha | Sibanye Stillwater: My Top 2027 Long Idea - Seeking Alpha | MIDAS  
+9 | None | normal | Tue, 01 Dec 2026 | Investing News Network | Platinum Price Forecast: Top Trends for Platinum in 2027 - Investing News Network | MIDAS  
+10 | None | normal | Wed, 02 Dec 2026 | Alternative Credit Investor | Ardian closes sixth generation private credit platform at record €8bn - Alternative Credit Investor | BROCK  
+11 | None | normal | Wed, 02 Dec 2026 | AltAssets Private Equity News | Ardian seals record €8bn private credit fundraise as North American investor participation surges fivefold - AltAssets Private Equity News | BROCK  
+12 | None | normal | Wed, 02 Dec 2026 | Dealroom | Golding raises €188m for second direct lending fund at first close - Dealroom | BROCK  
+13 | None | normal | Wed, 02 Dec 2026 | MonitorDaily | Financial Partners Group Invests in Prime Equipment Finance - MonitorDaily | BROCK  
+14 | None | normal | Wed, 02 Dec 2026 | PitchBook | Ardian raises €8B for its largest direct lending fund - PitchBook | BROCK  
+15 | None | normal | Wed, 02 Dec 2026 | Alternative Credit Investor | Golding secures €188m for second senior direct lending fund at first close - Alternative Credit Investor | BROCK  
+16 | None | normal | Tue, 01 Dec 2026 | Racer | Wolff wants responsible Cadillac owners, accuses TWG of ‘flipping the entry’ - Racer | SHADE  
+17 | None | normal | Wed, 05 Nov 2025 | Quiver Quantitative | Wisdom Short Duration Income ETF Holdings - Quiver Quantitative | SHADE  STALE
+18 | None | normal | Wed, 25 Nov 2026 | Yahoo Finance | Egan-Jones Notes Higher Borrowing Costs Alongside Steady Credit Fundamentals - Yahoo Finance | SHADE  
+19 | None | normal | Wed, 02 Dec 2026 | Reuters | Oil extends rally as attacks on Gulf shipping mount - Reuters | HENRY,BRENT  
+20 | None | normal | Wed, 02 Dec 2026 | Bloomberg.com | Dangote Refinery Falls After Africa’s Biggest Trading Debut - Bloomberg.com | HENRY,BRENT  
+21 | None | normal | Wed, 02 Dec 2026 | Rigzone | Diesel Major Russia Turns to Imports amid Refinery Strikes - Rigzone | HENRY,BRENT  
+22 | None | normal | Wed, 02 Dec 2026 | Energy Industry Review | bp and Iberdrola Start Operation of Green H2 Plant at Castellón Refinery - Energy Industry Review | HENRY,BRENT  
+23 | None | normal | Wed, 02 Dec 2026 | Pipeline Technology Journal | Gulf Energy Weighs Turkana-to-Coast Pipeline to Fuel Proposed Lamu Refinery - Pipeline Technology Journal | HENRY,BRENT  
+24 | None | normal | Wed, 02 Dec 2026 | Semafor | Dangote Refinery bullish about high margins post-IPO - Semafor | HENRY,BRENT  
+25 | None | normal | Wed, 02 Dec 2026 | WSJ | Exclusive | Dangote Oil Refinery Would Mull International Listing After Nigeria IPO Raises $2 Billion - WSJ | HENRY,BRENT  
+26 | None | normal | Wed, 02 Dec 2026 | Bloomberg.com | Why Dangote’s Mega-Refinery IPO Is Such a Big Deal for Africa - Bloomberg.com | HENRY,BRENT  
+27 | None | normal | Wed, 02 Dec 2026 | The Japan Times | Yen breaks ¥160 to the dollar and weakens to July levels - The Japan Times | SAM  
+28 | None | normal | Wed, 02 Dec 2026 | WSJ | Yen Crumbles Past 160, Putting Markets on Intervention Watch - WSJ | SAM  
+29 | None | normal | Wed, 02 Dec 2026 | CNBC | Dollar holds near 21-month high, yen faces rising intervention risk - CNBC | SAM  
+30 | None | normal | Wed, 02 Dec 2026 | South China Morning Post | Why Japan may wait before stepping in as yen weakens beyond key level - South China Morning Post | SAM  
+31 | None | normal | Wed, 02 Dec 2026 | ing think | FX Daily: Yen is back in intervention territory - ing think | SAM  
+32 | None | normal | Wed, 02 Dec 2026 | Briefs Finance | Yen slips past 160 as Japan warns on intervention - Briefs Finance | SAM  
+33 | None | normal | Wed, 02 Dec 2026 | The Dark Side Of The Boom | FX Daily (Part 2): The Yen's 160 Dilemma — Tokyo Holds Its Fire as the Dollar Keeps Climbing - The Dark Side Of The Boom | SAM  
+34 | None | normal | Wed, 02 Dec 2026 | Reuters | Dollar holds near 21-month high on Fed bets as yen breaches 160 - Reuters | SAM  
+35 | None | normal | Wed, 02 Dec 2026 | Briefs Finance | Japanese Bond Yields Jump and Yen Slides Past 160 After U.S. Selloff - Briefs Finance | SAM  
+36 | None | normal | Wed, 02 Dec 2026 | Inside Higher Ed | Layoffs Put Education Department’s Research Arm “At Risk” - Inside Higher Ed | LABOR  
+37 | None | normal | Wed, 02 Dec 2026 | HR Executive | SAP weighing 10K-person layoffs, reports say - HR Executive | LABOR  
+38 | None | normal | Wed, 02 Dec 2026 | KFOR | Stillwater Medical announce layoffs to 44 positions amid financial pressure - KFOR | LABOR  
+39 | WARN notice | watch | Wed, 02 Dec 2026 | Cincinnati Enquirer | 4 Ohio companies lay off more than 500 workers in November WARN notices - Cincinnati Enquirer | LABOR  
+40 | None | normal | Wed, 02 Dec 2026 | Peoria Journal Star | Illinois employer reports layoffs at four facilities in the state - Peoria Journal Star | LABOR  
+41 | None | normal | Wed, 02 Dec 2026 | Deadline | Skydance DTC Communications Chief Jeff Cusson Unveils Leadership Team, Six Executives To Depart - Deadline | LABOR  
+42 | None | normal | Wed, 02 Dec 2026 | CTech | Playtika to cut another 15% of workforce as AI reshapes operations - CTech | LABOR  
+43 | None | normal | Wed, 02 Dec 2026 | businessnewssouthafrica.co.za | Eighty20 credit stress report: middle class hit hardest - businessnewssouthafrica.co.za | LIQUID  
+44 | None | normal | Sun, 29 Nov 2026 | Seeking Alpha | QQQ: Black Friday Prices On The Nasdaq, Leverage Sold Separately - Seeking Alpha | LIQUID  
+45 | None | normal | Mon, 30 Nov 2026 | MLQ.ai | US gasoline falls to $3.51 a gallon, down from $4.20 a month ago, AAA says - MLQ.ai | LIQUID  
+46 | None | normal | Wed, 02 Dec 2026 | FinanceX Magazine | ESM Digital Bond Now Serves as Collateral in Europe's Repo Market - FinanceX Magazine | LIQUID  
+47 | None | normal | Wed, 02 Dec 2026 | The Dark Side Of The Boom | Year-End Funding Stress Arrives Early: Is the Dollar About to Get Another Call? - The Dark Side Of The Boom | LIQUID  
+48 | None | normal | Tue, 01 Dec 2026 | BigGo Finance | Betting Against the Tide of Rate Hikes: $40 Million Options Wager on a Fed Pivot to Cuts by Late 2027 - BigGo Finance | LIQUID  
+49 | None | normal | Wed, 02 Dec 2026 | PropTech Connect | Re-Leased Secures $120 Million Investment Led by FTV Capital to Bring Agentic AI to Commercial Real Estate - PropTech Connect | REGINALD  
+50 | subprime | watch | Wed, 02 Dec 2026 | scanx.trade | America's Car-Mart in talks for sale amid subprime sector pressures - scanx.trade | CARL  
+51 | None | normal | Wed, 02 Dec 2026 | Africa.com | United States (U.S.) Embassy Cairo and the American Research Center in Egypt Convene Regional Conference on Cultural Property Protection - Africa.com | BROCK  
+52 | None | normal | Wed, 02 Dec 2026 | Africa.com | Sierra Leone Sends First Commercial Shipment of High-Quality Cocoa Beans to China - Africa.com | BROCK  
+53 | None | normal | Wed, 02 Dec 2026 | Africa.com | Ambassador Xiao Yewen Visits Border Crossing Points in The Gambia - Africa.com | BROCK  
+54 | None | normal | Wed, 02 Dec 2026 | Businesskorea | Nvidia Partners with Cerebras, Challenging HBM Dominance - Businesskorea | VULCAN  
+55 | None | normal | Wed, 02 Dec 2026 | Howl.Link | [News] Tencent, Alibaba, ByteDance Reportedly Shift 2027 NVIDIA Budgets Toward Domestic Chips as U.S. Curbs Tighten - Howl.Link | VULCAN  
+56 | None | normal | Wed, 02 Dec 2026 | InvestmentNews | AI capex growth peaked in Q3, and the Mag 7 may contract: Synergy - InvestmentNews | VULCAN,HENRY  
+57 | None | normal | Wed, 02 Dec 2026 | SunStar Publishing Inc. | VinFast hosts symposium to advance green mobility transition in the Philippines - SunStar Publishing Inc. | VULCAN,BROCK  
+58 | None | normal | Mon, 30 Nov 2026 | Moomoo | CoreWeave Secures $4.3 Billion Loan Backed by Meta’s Long-Term Compute Agreement; Facility Expected to Receive Investment-Grade Rating - Moomoo | LIQUID,BROCK,VULCAN  
+59 | None | normal | Mon, 30 Nov 2026 | BigGo Finance | CoreWeave Packages GPUs Into Standalone Entity as $4.3 Billion Syndicated Loan Aims for Investment-Grade Status on Meta Contract - BigGo Finance | LIQUID,BROCK,VULCAN  
+60 | None | normal | Wed, 02 Dec 2026 | The Globe and Mail | SPY Reclaims Its Averages. Vol Is Cheap. Credit Isn't Buying It. - The Globe and Mail | VIOLET  
+61 | None | normal | Wed, 02 Dec 2026 | KuCoin | Morgan Nikko: Systematic Buyers May Drive US Stock Christmas Rally, Potential Buy Orders Reach $47 Billion - KuCoin | VIOLET  
+62 | None | normal | Wed, 02 Dec 2026 | Bloomberg.com | Europe Power Prices Surge to 2022 High as Wind Output Collapses - Bloomberg.com | WATT,VULCAN  
+63 | None | normal | Wed, 02 Dec 2026 | QuotedData | Morning briefing: NextEnergy Solar benefits from high power prices as it seeks a buyer - QuotedData | WATT,VULCAN  
+64 | None | normal | Wed, 02 Dec 2026 | EnergyWatch | Norwegian businesses face higher power prices as country turns net importer, DNV warns - EnergyWatch | WATT,VULCAN  
+65 | None | normal | Wed, 02 Dec 2026 | PR Newswire | Amperon Launches PJM Electricity Price Forecasts as Wholesale Electricity Prices Rise - PR Newswire | WATT,VULCAN  
+66 | None | normal | Tue, 01 Dec 2026 | Kitco | Copper price bounces after worst monthly loss in 15 years as stocks gain - Kitco | MIDAS  
+67 | None | normal | Wed, 02 Dec 2026 | BigGo Finance | Goldman Sachs Research Warns of "Deglobalization Trap": Oil and Copper Price Gains Now Drive Only Half the Investment Response, Commodity Volatility M | MIDAS  
+68 | None | normal | Sun, 29 Nov 2026 | BeInCrypto | How The AI Stock Selloff Is Hurting Copper Price - BeInCrypto | MIDAS  
+69 | None | normal | Wed, 02 Dec 2026 | Anadolu Ajansı | Global warming makes extreme El Nino events 6 times more likely: Study - Anadolu Ajansı | AEOLUS  
+70 | None | normal | Wed, 02 Dec 2026 | Funds Europe | Super El Nino could threaten private equity valuations and exits in 2027 - Funds Europe | AEOLUS  
+71 | None | normal | Wed, 02 Dec 2026 | France 24 | Fiji exports luxury water even as El Nino dries up rivers - France 24 | AEOLUS  
+72 | None | normal | Wed, 02 Dec 2026 | Charleston Gazette-Mail | In the Know: El Niño causes warmer winter weather, higher precipitation across WV - Charleston Gazette-Mail | AEOLUS  
+73 | None | normal | Tue, 09 Jun 2026 | Realtor.com | Home Sales Surge to 5-Month High Powered by Uptick in First-Time Buyers - Realtor.com | HOMER,CARL  STALE
+74 | None | normal | Tue, 01 Dec 2026 | Al Jazeera | Yemeni government forces attack Houthi-held territory as battles spread - Al Jazeera | FALCON,BRENT  
+75 | None | normal | Wed, 02 Dec 2026 | EnergyNow.com | Drones and Mines: Taking Kharg Island Would Pose Risks for US Troops - EnergyNow.com | FALCON,BRENT  
+76 | None | normal | Thu, 26 Nov 2026 | Splash247 | BIMCO puts ship-to-ship transfer costs on charterers - Splash247 | FALCON,BRENT  
+77 | None | normal | Wed, 02 Dec 2026 | DAZN | Ver Al Jazira Al Hamra vs. Dibba Al Hisn Online en Vivo | DAZN US - DAZN | FALCON,BRENT  
+78 | None | normal | Tue, 01 Dec 2026 | اسلام تايمز | IRGC: Two Tankers Strike Naval Mines off Oman’s Musandam - اسلام تايمز | FALCON,BRENT  
+79 | None | normal | Tue, 01 Dec 2026 | Orange County Register | New Orleans honors first responders who saved all passengers after a tanker hit a river cruise boat - Orange County Register | FALCON,BRENT  
+80 | None | normal | Tue, 01 Dec 2026 | KYMA | Suspected drug-trafficking vessel struck by U.S. military forces - KYMA | FALCON,BRENT  
+81 | None | normal | Tue, 01 Dec 2026 | Bozeman Daily Chronicle | New Orleans honors first responders who saved all passengers after a tanker hit a river cruise boat - Bozeman Daily Chronicle | FALCON,BRENT  
+82 | None | normal | Tue, 01 Dec 2026 | Indiana Gazette Online | New Orleans honors first responders who saved all passengers after a tanker hit a river cruise boat - Indiana Gazette Online | FALCON,BRENT  
+83 | None | normal | Tue, 01 Dec 2026 | Muslim Network TV | Omani women expand their role in Musandam tourism industry - Muslim Network TV | FALCON,BRENT  
+84 | None | normal | Tue, 01 Dec 2026 | Tasnim | Two Tankers Hit Naval Mines off Oman's Musandam - Tasnim | FALCON,BRENT  
+85 | None | normal | Wed, 02 Dec 2026 | FXStreet | PBOC sets USD/CNY reference rate at 6.7079 vs. 6.7069 previous - FXStreet | ZHAO  
+86 | None | normal | Wed, 02 Dec 2026 | TradingView | Asian equities advance on U.S. tech strength as investors await China PMI and U.S. jobs figures - TradingView | ZHAO  
+87 | None | normal | Wed, 02 Dec 2026 | TradingPedia | PBOC Nudges Yuan Fix Weaker at 6.7079 vs US Dollar - TradingPedia | ZHAO  
+88 | None | normal | Wed, 02 Dec 2026 | AsianInvestor | AI boom creates two-speed Asia - AsianInvestor | ZHAO  
+89 | None | normal | Wed, 02 Dec 2026 | Asia Times | Bank of Korea’s every move is now a bet on AI - Asia Times | ZHAO  
+90 | Yanbu | watch | Thu, 17 Sep 2026 | Kpler | Saudi Yanbu Outage Shakes Crude, Freight, LNG Markets - Kpler | FALCON,BRENT  STALE
+91 | None | normal | Mon, 30 Nov 2026 | Nasdaq | Steering Profits: How Supertankers Capitalize on Global Friction - Nasdaq | FALCON,HAWK  
+92 | TrendForce | watch | Mon, 30 Nov 2026 | TrendForce | [News] Samsung May Be Second Foundry for Amazon, Google Next-Gen Server CPUs from 2028 Amid TSMC Capacity Crunch - TrendForce | VULCAN  
+93 | None | normal | Wed, 02 Dec 2026 | Global Banking & Finance Review | ECB's Kocher: November Inflation Drop Won’t Change Rate Hike Outlook - Global Banking & Finance Review | HANS  
+94 | None | normal | Wed, 02 Dec 2026 | www.tmgm.com | ECB's Kocher: Further rate hike is necessary - www.tmgm.com | HANS  
+95 | None | normal | Tue, 01 Dec 2026 | Capmad | European gas rebound on cold weather and Gulf tensions reshapes the cards for Africa - Capmad | HANS  
+96 | None | normal | Wed, 02 Dec 2026 | Credit Union Daily | In Latest Update, TruStage Says Its Restored Lending Services for Approximately 700 CUs; Claims, Servicing Backlogs Remain - Credit Union Daily | CYPHER  
+97 | None | normal | Tue, 01 Dec 2026 | CU Today | Waters Puts CU Vendor Authority Back In Spotlight As Crews Draws Little Fire On Capitol Hill - CU Today | CYPHER  
+98 | None | normal | Tue, 01 Dec 2026 | Reuters | BoE's Breeden says December rate hike is 'in play' but not assured - Reuters | LIQUID,BROCK,REGINALD,HANS,HENRY  
+99 | None | normal | Wed, 02 Dec 2026 | FT | ‘I will miss him terribly’: Bill Gates and Jamie Dimon lead tributes |   
+100 | None | normal | Wed, 02 Dec 2026 | FT | The six deals that shaped Buffett’s career |   
+101 | None | normal | Wed, 02 Dec 2026 | FT | Buffett proved you don’t need to be a genius to get rich |   
+102 | None | normal | Wed, 02 Dec 2026 | FT | Huang admits Nvidia chips were smuggled into China |   
+103 | None | normal | Wed, 02 Dec 2026 | FT | Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill |   
+104 | None | normal | Wed, 02 Dec 2026 | FT | Ukraine war risks ‘metastasising’ into other countries, warns Rubio |   
+105 | None | normal | Wed, 02 Dec 2026 | FT | US futures fall after Huang’s testimony in Washington |   
+106 | None | normal | Wed, 02 Dec 2026 | BBC Business | Open second bank account in case of cyber shutdown, Britons told |   
+107 | None | normal | Wed, 02 Dec 2026 | BBC Business | Where will Warren Buffett's billions go? |   
+108 | None | normal | Wed, 02 Dec 2026 | BBC Business | Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96 |   
+109 | None | normal | Wed, 02 Dec 2026 | BBC Business | Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal |   
+110 | None | normal | Wed, 02 Dec 2026 | BBC World | Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine |   
+111 | None | normal | Wed, 02 Dec 2026 | BBC World | US considering new Arctic strategy that would push allies to ramp up security spending |   
+112 | None | normal | Wed, 02 Dec 2026 | BBC World | China tested a new space-based weapon, Pentagon says |   
+113 | None | normal | Wed, 02 Dec 2026 | BBC World | North Korea and China pledged closer ties in Kim's first state visit |   
+114 | None | normal | Wed, 02 Dec 2026 | BBC World | Several injured in fire at Central African Republic facility housing US-deported migrants |   
+115 | None | normal | Wed, 02 Dec 2026 | BBC World | Chinese cuisine gains Unesco cultural heritage status |   
+116 | None | normal | Wed, 02 Dec 2026 | BBC World | UK to sanction 'Russia's answer' to Starlink satellite system |   
+117 | None | normal | Wed, 02 Dec 2026 | BBC World | Ugandan music legend Jose Chameleone dies aged 47 |   
+118 | None | normal | Wed, 02 Dec 2026 | BBC World | Chinese man to be charged with murder after pushing woman onto Tokyo train tracks |   
+119 | None | normal | Wed, 02 Dec 2026 | BBC World | California officials vote to strip John Wayne's name from airport |   
+120 | None | normal | Wed, 02 Dec 2026 | BBC World | MLB lockout begins after failure to agree deal |   

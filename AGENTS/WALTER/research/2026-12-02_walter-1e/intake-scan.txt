@@ -1,0 +1,35 @@
+RESEARCH-INTAKE scan — 2026-12-02 14:51Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-02T13:09:54Z (0 missed weekday runs, 0 calendar days)
+  OK   news search items saved: 98 (trailing median 80 over 10 batches)
+  OK   data/2026-12-02/news.json: 3 of 120 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-02/news.json was rewritten by the collector after --mark (fingerprint 310fd9e7376f -> d7f0251ceb6d): re-scanning it whole; read its ordinary headlines too
+
+[news batches scanned — 1: 2026-12-02..2026-12-02]  (catch-up from last_marked_batch data/2026-12-02/news.json)
+
+[NEW breaches to ROUTE — 1]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  ROUTINE   INFO   -> (per-item agents field)  [4 NEW_WATCH]
+      4 NEW_WATCH item(s) — read data/2026-12-02/news.json
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 1 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:44fa54aa6f0b  1 row(s), 2026-12-02..2026-12-02
+      VinFast hosts symposium to advance green mobility transition in the Philippines - SunStar Publishing Inc.
+      https://news.google.com/rss/articles/CBMiyAFBVV95cUxQakpURi16enFaTW1KVndjVHNqMm5KRXZwdl9TVWNVdjQwalBmUUJpLS1ZckdCQkYtQmcwQ21ENG1ON3FYOXRNbFZwRUtBRGVaa0tPdkJ2SEpLcjQ3cVN3MkFwN1MyMzBGemxCQUw0T29YNU11ZjMzMFBPN0g3eHVad05OSlR6ck56XzZMYzlaV1lLRzNWT3Y5M05PRzlqVkdrRy14U0dtdER3RUNhbmZ5X3FnQ055bHc4aWFzSFpKcGNNZFNBUXh1UNIByAFBVV95cUxQakpURi16enFaTW1KVndjVHNqMm5KRXZwdl9TVWNVdjQwalBmUUJpLS1ZckdCQkYtQmcwQ21ENG1ON3FYOXRNbFZwRUtBRGVaa0tPdkJ2SEpLcjQ3cVN3MkFwN1MyMzBGemxCQUw0T29YNU11ZjMzMFBPN0g3eHVad05OSlR6ck56XzZMYzlaV1lLRzNWT3Y5M05PRzlqVkdrRy14U0dtdER3RUNhbmZ5X3FnQ055bHc4aWFzSFpKcGNNZFNBUXh1UA?oc=5
+
+[suppressed — still-true, already seen — 5]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=360.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=360bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:CCL_2026_11_27_5_02_9_01_  (CCL 2026-11-27 ['5.02', '9.01'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-02/news.json  d7f0251ceb6d
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-02/news.json --receipt 6715ffaefe57

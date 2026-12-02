@@ -962,3 +962,9 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-02	CARL	SIG-W-20261202-010	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 13:39:21Z (2 peers: otto-6d idle, prome-f5 busy)
 2026-12-02	HENRY	SIG-W-20261202-010	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 13:39:21Z (2 peers: otto-6d idle, prome-f5 busy)
 2026-12-02	LIQUID	SIG-W-20261202-011	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 13:39:21Z (2 peers: otto-6d idle, prome-f5 busy)
+2026-12-02	VULCAN	SIG-W-20261202-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 14:55:17Z (3 peers: terry-b1 idle, dewey-86 idle, prome-99 busy)
+2026-12-02	FALCON	SIG-W-20261202-013	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 14:55:17Z (3 peers: terry-b1 idle, dewey-86 idle, prome-99 busy)
+2026-12-02	LIQUID	SIG-W-20261202-014	NONE	IN-FLIGHT	NO	NA	NA	NA		not in my ListAgents read before 14:55:17Z (3 peers: terry-b1 idle, dewey-86 idle, prome-99 busy); ORCH_INFLIGHT 12/2 LIQUID subagent 1-SPAWN-DUE-ROW open
+2026-12-02	VIOLET	SIG-W-20261202-014	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 14:55:17Z (3 peers: terry-b1 idle, dewey-86 idle, prome-99 busy)
+2026-12-02	HOMER	SIG-W-20261202-014	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 14:55:17Z (3 peers: terry-b1 idle, dewey-86 idle, prome-99 busy)
+2026-12-02	CORAL	SIG-W-20261202-014	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 14:55:17Z (3 peers: terry-b1 idle, dewey-86 idle, prome-99 busy)
