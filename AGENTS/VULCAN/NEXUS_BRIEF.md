@@ -2,8 +2,8 @@
 
 **Status:** S1 3 / S2 2 / S3 3 / S4 3 / S5 4 = **15/25**, unchanged. One fired channel, S5; two events (Firmus and Volta under Will's B choice). WQ-464 retains 4; S5 read together with S1 (WQ-689 B).
 **Domain:** AI-capex / semiconductor / memory systemic transmission; shared demand root counted once.
-**As of:** 2026-12-02T17:04:06-05:00 | **STATUS commit:** ce82e6a579
-**Variant:** FULL. 🆕 12/02 evening (Will's window, PROME brief): Nvidia's House leaders of both parties say Huang acknowledged under oath that some chips were diverted (their words, transcript pending); DOJ subpoenaed Nvidia as a WITNESS in diversion probes incl. Megaspeed (ABC, unnamed sources); Warren and Wyden letter, reply by 12/14. No enacted control: no S4 band, VULCAN-193 untouched [KB-513]. Amazon's $13B 0.75% convertible: cheap payer money, no S5 letter [KB-514]. Nothing graded, 15/25. Earlier variant text and rows dated 11/10 to 11/20 → `archive/NEXUS_BRIEF_EXCERPTS_2026-12-02.md`.
+**As of:** 2026-12-02T18:34:58-05:00 | **STATUS commit:** e87a028416
+**Variant:** FULL. 🆕 12/02 evening (Will's window, PROME brief): Nvidia's House leaders of both parties say Huang acknowledged under oath that some chips were diverted (their words, transcript pending); DOJ subpoenaed Nvidia as a WITNESS in diversion probes incl. Megaspeed (ABC, unnamed sources); Warren and Wyden letter, reply by 12/14. No enacted control: no S4 band, VULCAN-193 untouched [KB-513]. Amazon's $13B 0.75% convertible: cheap payer money, no S5 letter [KB-514]. Nothing graded, 15/25. Go-deeper (PROME af6b182c2a): Micron FQ1 call CONFIRMED 12/17 with a pre-stated TURN / AMBIGUOUS / NO TURN test [KB-516]; Nvidia pre-statement committed before the 10-Q; who-pays map skeleton, first full version 12/04 (`reports/2026-12-02_evening/`). Earlier variant text and rows dated 11/10 to 11/20 → `archive/NEXUS_BRIEF_EXCERPTS_2026-12-02.md`.
 
 ## CROSS-DOMAIN
 
@@ -43,6 +43,7 @@ Exact event set generated from `docket/CATALYSTS.tsv` at this write; the registe
 | 2026-12-03 | Senate Banking Committee hearing 'Protecting America's AI Advantage: Oversight of U.S. Export Controls', 10:00 ET, Hart 216 (was Dirksen 106; room re-read at banking.senate.gov 12/02), sole witness Jensen Huang (VERIF... | VULCAN, ZHAO, HENRY, TERRY |
 | 2026-12-03 | CoreWeave Meta-backed GPU loan (LAUNCHED 11/30 at about $4.3B): clearing vs launch talk (S5 letter test); commitments due Thu 12/03 5 pm New York | VULCAN, LIQUID, BROCK, TERRY |
 | 2026-12-04 | NVDA Q3 FY27 10-Q (RE-DATED 2026-11-21 with PROME's D:L322: issuer said 'We plan to file our 10-Q in the coming weeks' on 11/17; 12-04 is the filing deadline by VULCAN's arithmetic, period end 2026-10-25 plus 40 days; 12-09 with a Form 12b-25) — VULCAN-17 READING 1 + DOCKET L322's T-tests (T1 MoU→definitive · T2 escrow vs SB Energy · T3 revenue attribution quantified · T4 DSO >60d a 2nd qtr · T6 3.8 GW option) | VULCAN · PROME (L322 consumer read), HENRY (earnings-quality thread is its own row), LIQUID, BROCK, VIOLET |
+| 2026-12-04 | Who-pays map, first full version (PROME assignment af6b182c2a item 3, Will's word 12/02 17:42 ET): fill the skeleton's UNKNOWN cells, the CoreWeave Meta-backed loan cell after pricing, TERRY packet with the map | VULCAN, LIQUID, HENRY, TERRY, PROME |
 | 2026-12-04 | GPU-rental panel reading 13 — cadence extension 2 (registered 2026-11-21, before reading 12, the prior extension's last slot) | VULCAN, PROME, WATT |
 | 2026-12-04 | mag7.py POST-CLOSE reading — pre-committed Friday cadence slot 13 of 16 (renewal 2, S1 band + thesis-kill leg 2 + the breadth leg) | VULCAN, VIOLET |
 | 2026-12-07 | Project Jupiter air permit public hearing (NMED, Hearing Officer Browning; date retained per NMED spokesperson, ABQ Journal 10/27) | VULCAN, WATT |
@@ -53,7 +54,7 @@ Exact event set generated from `docket/CATALYSTS.tsv` at this write; the registe
 | 2026-12-11 | Nasdaq-100 annual reconstitution announcement (estimated): CoreWeave and Nebius membership (removal claim UNVERIFIED, KB-499) | VULCAN, TERRY, VIOLET |
 | 2026-12-15 | ORCL $3.3B lessor guarantee — estimated Q2 filing/disclosure follow-up; stated September maturity passed, outcome UNKNOWN | BROCK,LIQUID |
 | 2026-12-15 | ORCL Q2 FY27 10-Q — thesis-kill LEG 4 reading 1 of 2 (off-BS DC leases not yet commenced) | VULCAN, LIQUID, BROCK |
-| 2026-12-16 | Micron FQ1 FY27 results (INFERRED by third-party calendars; Micron has not confirmed; prior year 12/17/2025): VULCAN-190 reading | HENRY, CARL |
+| 2026-12-17 | Micron FQ1 FY27 results, earnings call Thu 12/17 2:30 pm MT (CONFIRMED by Micron's own release, GlobeNewswire, Boise, 2026-11-19; was 12/16 INFERRED by third-party calendars): VULCAN-190 reading + the pre-stated TURN / AMBIGUOUS /... | HENRY, CARL |
 | 2026-12-17 | PUCT open meeting after the ERCOT Batch Zero reports | VULCAN, WATT |
 | 2026-12-18 | GPU-rental panel reading 15 — cadence extension 2 (registered 2026-11-21, before reading 12, the prior extension's last slot) | VULCAN, PROME, WATT |
 | 2026-12-18 | mag7.py POST-CLOSE reading — pre-committed Friday cadence slot 15 of 16 (renewal 2, S1 band + thesis-kill leg 2 + the breadth leg) | VULCAN, VIOLET |
