@@ -968,3 +968,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-02	VIOLET	SIG-W-20261202-014	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 14:55:17Z (3 peers: terry-b1 idle, dewey-86 idle, prome-99 busy)
 2026-12-02	HOMER	SIG-W-20261202-014	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 14:55:17Z (3 peers: terry-b1 idle, dewey-86 idle, prome-99 busy)
 2026-12-02	CORAL	SIG-W-20261202-014	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 14:55:17Z (3 peers: terry-b1 idle, dewey-86 idle, prome-99 busy)
+2026-12-02	LABOR	SIG-W-20261202-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 15:01:09Z (3 peers: terry-b1 idle, dewey-86 busy, prome-99 busy)
+2026-12-02	CORAL	SIG-W-20261202-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 15:01:09Z (3 peers: terry-b1 idle, dewey-86 busy, prome-99 busy)
