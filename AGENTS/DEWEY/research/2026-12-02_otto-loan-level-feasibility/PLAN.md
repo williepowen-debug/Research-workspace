@@ -16,3 +16,14 @@
 **Verdict rule:** GO if F1, F2 (a, b, d) and F3 are YES and F4 is YES or not testable. PARTIAL if a core field is missing but extension or state data is usable. NO-GO if F1 fails or (a) and (b) are both missing.
 
 **Not in scope tonight:** any skip-share figure, any comparison across states or deals. One month of one deal measures nothing about the thesis.
+
+## Addendum 1, written 2026-12-02 00:31 ET (`date`), before any pull for these issuers
+**Commission:** Will, DEWEY chat 2026-12-02 00:31 ET, "ok go ahead" (one file each from Santander, Bridgecrest, AmeriCredit; then a study design shown before any run).
+
+**Deals:** the newest ABS-EE for SDART 2024-1 (Santander, OTTO panel), BLAST 2024-1 (Bridgecrest, OTTO panel), and one AmeriCredit (GM Financial) trust of a 2023 or 2024 vintage, chosen by vintage before its file is opened. If a deal's trust CIK cannot be resolved, a same-shelf sibling of the nearest vintage substitutes, recorded as such.
+
+**Per issuer, graded as F1–F5 above, plus:**
+- F6 Recovery reach: are `repossessedIndicator` and at least one of `repossessedProceedsAmount` / `recoveredAmount` populated on charged-off loans? (The question: does the loan file carry the recovery data the issuer's 10-D lacks?)
+- F4 is graded only against figures that issuer's 10-D actually prints.
+
+**Verdict per issuer:** GO / PARTIAL / NO-GO by the original rule. A shelf that is GO on F6 becomes eligible for the study panel. No thesis figure is computed.
