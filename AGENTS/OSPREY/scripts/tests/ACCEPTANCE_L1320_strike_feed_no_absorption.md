@@ -34,3 +34,25 @@
 ## State at commit
 
 Filled in below the line after the build.
+
+---
+
+## Result, 2026-12-01 20:06 ET (`date`), osprey-1201
+
+| Condition | Result |
+|---|---|
+| AC-N1 | `diff()` returns `("NONE", hints)` or `("UNDATED", [])`; `main()` writes the label it returns. On 57 inputs (49 replay + 6 probes + 2 author) on the live-ledger fixture, every row is `NONE`/`UNDATED`, none is a ledger id, and the word MATCHED is absent from the FEED file. |
+| AC-N2 | `hint` column added LAST; two named in ranking order, the rest counted (`+1 more`); strong first in both ledger orders; no sharing row ⇒ empty hint. Ranking code unchanged (`rank()` is the old loop collecting every sharing row, sorted stably by the old key). |
+| AC-N3 | `HINTS_<date>.tsv` written with the eight MATCHES columns, `HINTn_STRONG/WEAK:<id>`; `MATCHES_<date>.tsv` no longer written; the F7 tell writes HINTS (OWED45c AC-F7c reads it). |
+| AC-N4 | `conservation_check()` re-reads the FEED file from disk. Clean run prints `conservation OK: <src> kept=n written=n`. Fault injection: a writer that drops one row ⇒ rc 2, `RUN_FAILED (conservation: rss1: kept=2 written=1 …)` first row, banner header, stderr line; a ranking stand-in returning a strike_id ⇒ rc 2, named on stderr. |
+| AC-N5 | All 49 historical absorptions are `NONE` rows (49 of 49 written, `kept=49 written=49`); the six probes are `NONE`; Leader 9/12 and 9/13 hint `RU-20260912-ARMADA-LEADER`, Aframax 10/6 hints `RU-20261006-AFRAMAX-RIO-SOCHI`; the three Gulf titles on their real dates have no hint. |
+| AC-N6 | Old code (fixture e9df7fe734) and new code on the same 57 inputs: same rows, same order, same six leading fields; old absorbed 17 ⇒ each now `NONE` with a STRONG first hint naming that row; old WEAK 18 ⇒ same `NONE`, WEAK first hint naming the same row; all other rows unchanged, empty hint. Pinned (17, 18). |
+| AC-N7 | `READER_TITLES` empty and wired; the author's two (`Maltese-flagged tanker … off Bulgaria` 10/13, `Novoshakhtinskiy refinery` 11/28) are `NONE` rows. |
+| AC-N8 | 121/121 pass: 107 old (L624 32, L661 44, OWED45 8, OWED45b 13, OWED45c 10) + 14 new. Re-pins, each with its reason beside it: OWED45/45b ranking and strength tests read through `l1320_view.sv()` ("absorbs into X" ⇒ "first hint STRONG names X"); four end-to-end assertions moved from `note` to `hint` and from MATCHES to HINTS; `MATCHED=0` ⇒ no MATCHED count; L624 column pin + `hint`; OWED45c declared cost ⇒ `NONE` + STRONG hint. L661 untouched. Against the old code the new file fails (38 failures, 50 errors): it discriminates. |
+| Live run | 2026-12-01 20:04 ET: rc 0, 36 rows (NONE 35, of which hinted 2, STRONG first hint 0; NOT_READ 1 = Palaemon 23–29 Nov, BULLETIN_NEWEST_UNSURE on its AC27 louder cost, already read by hand 11/30); conservation OK on all seven sources. |
+
+**Found while testing, not changed (out of scope, decision packet):** the live keep rule keeps 4 of the 6 probe titles on the title alone: `Saudi VLCC Dorra hit by projectile …` and `Tug hit 10 nm NE of Dibba` carry no keep token (`VLCC` is not `tanker`). Filter recall; pinned in the suite so it is on record. Four replayed titles also fail the live keep rule on their stand-in summaries (their real summaries were not kept), so the replay runs with a keep-all asset token; the keep rule is not under test here.
+
+**Not tested:** a reader's own titles (the list is empty until the reader fills it) · Cyrillic-script candidates · a real summary in place of the carried-token stand-in · the KB lexicon in the old-vs-new comparison (the harness passes no lexicon; the live run did).
+
+**State at commit:** IMPLEMENTED · TESTED (author's tests and one live run only) · NOT INDEPENDENTLY VERIFIED. The third and last read of this episode is PROME's to place on the built tool.

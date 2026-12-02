@@ -14,6 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 import test_strike_feed_L624 as t624  # noqa: E402
+from l1320_view import sv  # noqa: E402  L1320 re-pin: 'absorbs into X' now reads 'first hint STRONG names X' (see l1320_view.py)
 
 MOD_PATH = t624.MOD_PATH
 FIX_LEDGER = os.path.join(HERE, "fixtures", "owed45_ledger_2026-11-29.tsv")
@@ -32,7 +33,7 @@ def result(m, ledger, title, carry, date):
     The stand-in summary spells each token as a name (capitalised), as an outlet does: since OWED-45 part 2 a word
     the CANDIDATE writes in lower case is read as an ordinary word (AC-W8 iii), so a lower-cased stand-in would
     test the harness, not the feed."""
-    r = m.diff({"title": title, "summary": " ".join(t.capitalize() for t in carry), "date": D(date)}, ledger)
+    r = sv(m, {"title": title, "summary": " ".join(t.capitalize() for t in carry), "date": D(date)}, ledger)
     return r[0], (r[3] if len(r) > 3 else "")
 
 
@@ -148,7 +149,7 @@ class OWED45(unittest.TestCase):
         cand = {"title": "Drone strike on Bravoport oil terminal in Zedland", "summary": "", "date": D("2026-11-12")}
         for order in ([weak_row, strong_row], [strong_row, weak_row]):
             with self.subTest(first=order[0][0]):
-                self.assertEqual(self.m.diff(cand, led(order))[0], "B-STRONG")
+                self.assertEqual(sv(self.m, cand, led(order))[0], "B-STRONG")
 
     def test_name_head_keeps_aliases_and_cuts_prose(self):
         h = self.m.facility_head
@@ -175,9 +176,10 @@ class OWED45(unittest.TestCase):
         r = t624.src_rows(rows, "rss1")
         self.assertEqual(len(r), 1)
         self.assertEqual(r[0]["ledger_match"], "NONE")
-        self.assertIn("WEAK near-match NOT absorbed: RU-20261111-ALPHA-PORT", r[0]["note"])
-        self.assertIn("NONE=1 (of which WEAK near-match=1)", out)
-        self.assertIn("MATCHED=0", out)
+        # L1320 re-pin: the weak near-match moved from the note to the hint column; no MATCHED count exists any more
+        self.assertIn("HINT RU-20261111-ALPHA-PORT WEAK", r[0]["hint"])
+        self.assertIn("NONE=1 (of which hinted=1, STRONG first hint=0)", out)
+        self.assertNotIn("MATCHED", out)
 
 
 if __name__ == "__main__":

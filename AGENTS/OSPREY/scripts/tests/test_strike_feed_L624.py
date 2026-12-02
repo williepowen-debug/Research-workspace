@@ -268,7 +268,8 @@ class AC7_NoChangeElsewhere(unittest.TestCase):
 
     def test_columns_unchanged(self):
         rows, _, _ = run("2026-10-09", {BASE: index(OCT), OCT[0]: BODY_OK})
-        self.assertEqual(list(rows[0].keys()), ["run_date", "pub_date", "source", "title", "url", "matched_tokens", "ledger_match", "note"])
+        # L1320 re-pin (AC-N2): one column added at the END, "hint"; the eight before it are unchanged in name and order
+        self.assertEqual(list(rows[0].keys()), ["run_date", "pub_date", "source", "title", "url", "matched_tokens", "ledger_match", "note", "hint"])
 
 
 # ---------------------------------------------------------------- PASS 2 (READ 2 ❌8, ⚠️16-18) ----

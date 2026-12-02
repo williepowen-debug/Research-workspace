@@ -63,7 +63,7 @@ def read_feed(feed):
 
 
 def read_matches(feed):
-    with open(os.path.join(feed, f"MATCHES_{RUN}.tsv"), encoding="utf-8") as f:
+    with open(os.path.join(feed, f"HINTS_{RUN}.tsv"), encoding="utf-8") as f:  # L1320 re-pin: HINTS replaces MATCHES (same header lines)
         return f.read()
 
 
@@ -89,7 +89,9 @@ class OWED45c(unittest.TestCase):
             self.assertEqual(rc, 0)
             rows = read_feed(feed)
             mt = read_matches(feed)
-        self.assertEqual(rows[0]["ledger_match"], "RU-ZC")           # declared cost: Part 1 behaviour for that one word
+        # L1320 re-pin: the declared cost now shows as a STRONG first hint, never an absorption (the row stays NONE)
+        self.assertEqual(rows[0]["ledger_match"], "NONE")
+        self.assertIn("HINT RU-ZC STRONG", rows[0]["hint"])           # declared cost: Part 1 behaviour for that one word
         self.assertIn("NOT VALID UTF-8", mt)
         self.assertIn("WARNING", err)
 
@@ -190,7 +192,7 @@ class OWED45c(unittest.TestCase):
             mt = read_matches(feed)
         self.assertEqual(err, "")
         self.assertEqual(rows[0]["ledger_match"], "NONE")
-        self.assertIn("WEAK near-match NOT absorbed: RU-ZC", rows[0]["note"])
+        self.assertIn("HINT RU-ZC WEAK", rows[0]["hint"])   # L1320 re-pin: the weak near-match moved from the note to the hint column
         self.assertNotIn("NOT VALID UTF-8", mt)
         self.assertNotIn("RUN_FAILED", mt)
         self.assertIn("NONE=1", out)

@@ -13,6 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 import test_strike_feed_L624 as t624  # noqa: E402
+from l1320_view import sv  # noqa: E402  L1320 re-pin: 'absorbs into X' now reads 'first hint STRONG names X' (see l1320_view.py)
 
 MOD_PATH = t624.MOD_PATH
 LIVE = os.path.join(HERE, "fixtures", "owed45b_ledger_live_2026-11-29.tsv")  # byte copy of STRIKES.tsv, 2026-11-29
@@ -89,7 +90,7 @@ class OWED45b(unittest.TestCase):
         for tag, title, date, old in READER_A:
             with self.subTest(case=tag):
                 self.assertEqual(part1_rule(self.m, cand(title, date), self.live), old, "fixture drift: Part 1 no longer absorbs this")
-                r = self.m.diff(cand(title, date), self.live)
+                r = sv(self.m, cand(title, date), self.live)
                 self.assertEqual(r[0], "NONE", f"{tag} still absorbed into {r[0]} on {r[1]}")
                 self.assertEqual(r[3], old, "the refused near-match is named (AC-W2)")
 
@@ -105,35 +106,35 @@ class OWED45b(unittest.TestCase):
                 n += 1
                 c = cand(f"Drones hit {w.capitalize()} site, officials say", r["date"].isoformat())
                 with self.subTest(row=r["id"], word=w):
-                    self.assertEqual(self.m.diff(c, self.live)[0], "NONE")
+                    self.assertEqual(sv(self.m, c, self.live)[0], "NONE")
         self.assertGreater(n, 5)
 
     def test_AC_W8_two_ordinary_words_are_still_no_identity(self):
         c = cand("Gas Condensate Processing plant hit overnight", "2026-09-10")
         self.assertEqual(part1_rule(self.m, c, self.live), "RU-20260909-PUROVSKY-GCPP")
-        self.assertEqual(self.m.diff(c, self.live)[0], "NONE")
+        self.assertEqual(sv(self.m, c, self.live)[0], "NONE")
 
     def test_AC_W10_a_sixth_word_the_code_has_never_seen(self):
         rows = [row("RU-20261201-QUARRY", "2026-12-01", "Quarry depot — fire after drone attack", "Zedland Oblast"),
                 row("RU-20261120-OTHER", "2026-11-20", "Bravoport terminal", "Kappaville", notes="crews worked at a quarry nearby")]
         led, st = small_ledger(self.m, rows)
         self.assertIn("quarry", st["ordinary_name_tokens"])
-        self.assertEqual(self.m.diff(cand("Drones hit Quarry site in Bryansk", "2026-12-01"), led)[:1], ("NONE",))
+        self.assertEqual(sv(self.m, cand("Drones hit Quarry site in Bryansk", "2026-12-01"), led)[:1], ("NONE",))
         # the boundary: if nothing we hold writes it in lower case, it is an identity (the declared blind spot) ...
         rows2 = [rows[0], row("RU-20261120-OTHER", "2026-11-20", "Bravoport terminal", "Kappaville")]
         led2, _ = small_ledger(self.m, rows2)
-        self.assertEqual(self.m.diff(cand("Drones hit Quarry site in Bryansk", "2026-12-01"), led2)[0], "RU-20261201-QUARRY")
+        self.assertEqual(sv(self.m, cand("Drones hit Quarry site in Bryansk", "2026-12-01"), led2)[0], "RU-20261201-QUARRY")
         # ... unless the candidate itself writes it in lower case (AC-W8 iii)
-        r = self.m.diff(cand("Drones hit a quarry site in Bryansk", "2026-12-01"), led2)
+        r = sv(self.m, cand("Drones hit a quarry site in Bryansk", "2026-12-01"), led2)
         self.assertEqual((r[0], r[3]), ("NONE", "RU-20261201-QUARRY"))
 
     def test_AC_W8_lexicon_file_demotes_and_a_missing_one_is_reported(self):
         rows = [row("RU-20261201-ZC", "2026-12-01", "Zedcorp Consortium terminal — fire", "Zedland")]
         led, _ = small_ledger(self.m, rows)
-        self.assertEqual(self.m.diff(cand("Drone hits Consortium berth", "2026-12-01"), led)[0], "RU-20261201-ZC")
+        self.assertEqual(sv(self.m, cand("Drone hits Consortium berth", "2026-12-01"), led)[0], "RU-20261201-ZC")
         led, st = small_ledger(self.m, rows, lexicon_text="KB-1\tthe pipeline consortium said loadings resumed\n")
-        self.assertEqual(self.m.diff(cand("Drone hits Consortium berth", "2026-12-01"), led)[0], "NONE")
-        self.assertEqual(self.m.diff(cand("Drone hits Zedcorp berth", "2026-12-01"), led)[0], "RU-20261201-ZC")
+        self.assertEqual(sv(self.m, cand("Drone hits Consortium berth", "2026-12-01"), led)[0], "NONE")
+        self.assertEqual(sv(self.m, cand("Drone hits Zedcorp berth", "2026-12-01"), led)[0], "RU-20261201-ZC")
         with tempfile.TemporaryDirectory() as td:
             lp = os.path.join(td, "L.tsv")
             with open(lp, "w", encoding="utf-8") as f:
@@ -146,16 +147,16 @@ class OWED45b(unittest.TestCase):
         notes = "see https://news.example/syzran-refinery-fire and domain/energy-strikes/syzran.md; token `syzran`; carrier 'syzran'"
         led, st = small_ledger(self.m, [row("RU-SYZ", "2026-09-15", "Syzran Oil Refinery (Rosneft)", "Samara Oblast", notes=notes)])
         self.assertNotIn("syzran", st["ordinary_name_tokens"])
-        self.assertEqual(self.m.diff(cand("Drones hit Syzran refinery", "2026-09-16"), led)[0], "RU-SYZ")
+        self.assertEqual(sv(self.m, cand("Drones hit Syzran refinery", "2026-09-16"), led)[0], "RU-SYZ")
         # but an ordinary lower-case use in prose does demote it
         led, _ = small_ledger(self.m, [row("RU-SYZ", "2026-09-15", "Syzran Oil Refinery (Rosneft)", "Samara Oblast", notes="the syzran unit")])
-        self.assertEqual(self.m.diff(cand("Drones hit Syzran refinery", "2026-09-16"), led)[0], "NONE")
+        self.assertEqual(sv(self.m, cand("Drones hit Syzran refinery", "2026-09-16"), led)[0], "NONE")
 
     def test_AC_W8_hyphen_compound_with_an_ordinary_part_is_ordinary(self):
         rows = [row("RU-LIB", "2026-10-28", "Liberian-flagged containership — hit", "Black Sea", notes="a tanker flagged in Liberia")]
         led, st = small_ledger(self.m, rows)
         self.assertIn("liberian-flagged", st["ordinary_name_tokens"])
-        self.assertEqual(self.m.diff(cand("Drone hits Liberian-flagged bulk carrier off Odesa", "2026-10-28"), led)[0], "NONE")
+        self.assertEqual(sv(self.m, cand("Drone hits Liberian-flagged bulk carrier off Odesa", "2026-10-28"), led)[0], "NONE")
 
     # ---- AC-W11: neighbours that must still pass --------------------------------------------------------------
     def test_AC_W11_true_duplicates_on_real_names_still_absorb(self):
@@ -164,7 +165,7 @@ class OWED45b(unittest.TestCase):
         for title, date, sid in cases:
             with self.subTest(title=title):
                 self.assertIn(sid, self.by_id)
-                self.assertEqual(self.m.diff(cand(title, date), self.live)[0], sid)
+                self.assertEqual(sv(self.m, cand(title, date), self.live)[0], sid)
 
     def test_AC_W11_every_identity_name_token_still_absorbs_into_a_row_that_carries_it(self):
         n = 0
@@ -173,7 +174,7 @@ class OWED45b(unittest.TestCase):
                 n += 1
                 c = cand(f"Drones hit {w.upper()} overnight", r["date"].isoformat())  # all caps, as D1
                 with self.subTest(row=r["id"], word=w):
-                    got = self.m.diff(c, self.live)[0]
+                    got = sv(self.m, c, self.live)[0]
                     self.assertIn(got, self.by_id, f"{w} no longer absorbs")
                     self.assertIn(w, self.by_id[got]["name_words"] & self.by_id[got]["ident"])
                     self.assertLessEqual(abs((self.by_id[got]["date"] - r["date"]).days), 1)
@@ -187,17 +188,17 @@ class OWED45b(unittest.TestCase):
         for order in ([w2, s], [s, w2]):
             with self.subTest(first=order[0][:5]):
                 led, _ = small_ledger(self.m, order)
-                self.assertEqual(self.m.diff(c, led)[0], "RU-S")
+                self.assertEqual(sv(self.m, c, led)[0], "RU-S")
         # neighbour: with no name-row present, the two identity words still absorb (AC-W4 unchanged)
         led, _ = small_ledger(self.m, [w2])
-        self.assertEqual(self.m.diff(c, led)[0], "RU-W2")
+        self.assertEqual(sv(self.m, c, led)[0], "RU-W2")
 
     # ---- AC-W13: reader D5 --------------------------------------------------------------------------------------
     def test_AC_W13_reader_D5_hyphen_glued_name_is_named_never_absorbed(self):
         led, _ = small_ledger(self.m, [row("RU-SYZ", "2026-09-15", "Syzran Oil Refinery", "Samara Oblast")])
-        r = self.m.diff(cand("Drones hit Syzran-based refinery", "2026-09-16"), led)
+        r = sv(self.m, cand("Drones hit Syzran-based refinery", "2026-09-16"), led)
         self.assertEqual((r[0], r[3]), ("NONE", "RU-SYZ"))
-        r = self.m.diff(cand("Drones hit Syzran-based refinery in Samara", "2026-09-16"), led)  # part + region: still weak
+        r = sv(self.m, cand("Drones hit Syzran-based refinery in Samara", "2026-09-16"), led)  # part + region: still weak
         self.assertEqual((r[0], r[3]), ("NONE", "RU-SYZ"))
 
     # ---- AC-W6: direction against Part 1, deterministic fuzz on the live ledger ------------------------------
@@ -212,7 +213,7 @@ class OWED45b(unittest.TestCase):
             ws = [w.capitalize() if rng.random() < 0.8 else w for w in ws]
             c = cand(" ".join(ws), (rng.choice(dates) + _dt.timedelta(days=rng.randint(-2, 2))).isoformat())
             old = part1_rule(self.m, c, self.live)
-            new = self.m.diff(c, self.live)
+            new = sv(self.m, c, self.live)
             if old == "NONE":
                 self.assertEqual(new[0], "NONE", f"NONE -> absorbed: {c}")
             elif new[0] == "NONE":
@@ -264,16 +265,16 @@ class OWED45bEndToEnd(unittest.TestCase):
                 sys.argv = argv
             with open(os.path.join(td, "feed", "FEED_CANDIDATES_2026-10-01.tsv"), encoding="utf-8") as f:
                 feed = list(csv.DictReader([ln for ln in f if not ln.startswith("#")], delimiter="\t"))
-            with open(os.path.join(td, "feed", "MATCHES_2026-10-01.tsv"), encoding="utf-8") as f:
+            with open(os.path.join(td, "feed", "HINTS_2026-10-01.tsv"), encoding="utf-8") as f:  # L1320: HINTS replaces MATCHES
                 mt = f.read()
         self.assertEqual(len(feed), 1)
         self.assertEqual(feed[0]["ledger_match"], "NONE")
-        self.assertIn("WEAK near-match NOT absorbed: RU-20260930-UNNAMED-VESSEL", feed[0]["note"])
-        self.assertIn("NOT_ABSORBED_WEAK:RU-20260930-UNNAMED-VESSEL", mt)
+        self.assertIn("HINT RU-20260930-UNNAMED-VESSEL WEAK", feed[0]["hint"])   # L1320 re-pin (was the note)
+        self.assertIn("HINT1_WEAK:RU-20260930-UNNAMED-VESSEL", mt)                # L1320 re-pin (was NOT_ABSORBED_WEAK)
         self.assertIn("facility-name tokens read as ORDINARY words", mt)
         self.assertIn("unnamed", mt.split("ORDINARY words")[1].split("\n")[0])
         self.assertIn("MISSING: ", mt)
-        self.assertIn("MATCHED=0", out.getvalue())
+        self.assertNotIn("MATCHED", out.getvalue())   # L1320 re-pin: no MATCHED count exists any more
 
 
 if __name__ == "__main__":

@@ -6,18 +6,21 @@ AGENTS/DAEDALUS/inbox/2026-09-08_from-OSPREY_BUILD-SPEC-strike-feed-*.md.
 
 What it does:  fetch a small config-listed set of dated sources (a weekly maritime
 security bulletin index, a vessel-intelligence blog, four RSS feeds), keep items whose
-title/summary matches any config token, and DIFF them against STRIKES.tsv on
+title/summary matches any config token, and HINT the nearest STRIKES.tsv rows on
 date +/-1 day + shared facility/vessel token. Emits one TSV per run under
-domain/energy-strikes/FEED_CANDIDATES_YYYY-MM-DD.tsv. Fetch failures are ROWS,
-never silent skips (an absent feed must look different from a quiet one).
+domain/energy-strikes/feed/FEED_CANDIDATES_YYYY-MM-DD.tsv (+ committed HINTS_YYYY-MM-DD.tsv).
+Fetch failures are ROWS, never silent skips (an absent feed must look different from a quiet one).
+L1320 (2026-12-01): no candidate is ever absorbed into a ledger row; every kept candidate is a row a
+person dispositions, and a conservation check re-reads the file to prove it (AC-N4).
 
 What it must NOT do: classify, score, write STATUS/KB, commit, push, or fetch
-paywalled sources. A human rows every NONE.
+paywalled sources. A human rows or dismisses every candidate row.
 
 Usage:  python3 scripts/strike_feed.py [--days N] [--config PATH] [--quiet]
-Exit codes: 0 = ran (see summary); 2 = config/ledger unreadable (today's FEED/MATCHES then hold a RUN_FAILED
-tell unless an earlier run today wrote them; OWED-45 part 3). A lexicon problem never stops the run: it is
-named on stderr and in the MATCHES header.
+Exit codes: 0 = ran (see summary); 2 = config/ledger unreadable (today's FEED/HINTS then hold a RUN_FAILED
+tell unless an earlier run today wrote them; OWED-45 part 3), or the conservation check failed (FEED then
+starts with a RUN_FAILED row; L1320). A lexicon problem never stops the run: it is named on stderr and in the
+HINTS header.
 """
 import argparse, csv, datetime as dt, html, io, json, os, re, sys, urllib.request, urllib.error
 import xml.etree.ElementTree as ET
@@ -27,7 +30,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)  # AGENTS/OSPREY
 UA = {"User-Agent": "research-bot/1.0",  # WQ-735 A (Will 2026-11-23): honest client name; was a browser string
       "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8", "Accept-Language": "en-US,en;q=0.8,ru;q=0.5,uk;q=0.5"}
-COLS = ["run_date", "pub_date", "source", "title", "url", "matched_tokens", "ledger_match", "note"]
+COLS = ["run_date", "pub_date", "source", "title", "url", "matched_tokens", "ledger_match", "note", "hint"]  # L1320: + hint
+HINT_COLS = ["run_date", "pub_date", "source", "title", "url", "ledger_match", "carrying_tokens", "ledger_facility"]  # = the old MATCHES columns
+MAX_HINTS = 2
 
 def fetch(url, timeout=25):
     req = urllib.request.Request(url, headers=UA)
@@ -265,6 +270,12 @@ def pick_newest(items, today):
 
 NOT_READ_TITLES = ("FETCH_FAILED", "EMPTY_FEED", "PARSER_STALE", "RUN_FAILED")
 NOT_READ_MATCHES = ("BULLETIN_STALE", "BULLETIN_UNDATED", "BULLETIN_NEWEST_UNSURE")
+FEED_HEADER = ("# OSPREY strike feed — fetch-and-diff output (L1320, 2026-12-01: NO ABSORPTION). Every kept candidate is a row to disposition:"
+               " NONE (dated) or UNDATED; a person rows it or dismisses it with a reason. No row is ever labelled as already in STRIKES.tsv."
+               " The 'hint' column names up to two ledger rows within ±1 day that share a token, best first: STRONG = the pre-L1320 rule would have absorbed"
+               " the candidate into that row, WEAK = it would have named it as a weak near-match. A hint is NEVER evidence the strike is recorded:"
+               " open the row and the headline. FETCH_FAILED / EMPTY_FEED / PARSER_STALE / RUN_FAILED (title) and BULLETIN_STALE / BULLETIN_UNDATED /"
+               " BULLETIN_NEWEST_UNSURE (ledger_match) mean the source was NOT read (absent ≠ quiet; stale ≠ quiet; a possibly-newer link not read ≠ quiet).\n")
 CADENCE_DAYS = 10   # weekly bulletin (7 d) + ~3 d publication lag: below this days_back, an on-time bulletin can read STALE
 
 DF_MAX = 4          # a token shared by >=4 ledger rows is a CATEGORY, not an identity (DAEDALUS 9/10)
@@ -355,10 +366,22 @@ def facility_head(facility):
     return re.split(FACILITY_HEAD_SEP, facility or "", maxsplit=1)[0]
 
 def diff(cand, ledger):
-    """Return (ledger_match, carrying_tokens, ledger_facility, weak_near_match_id).
+    """Return (label, hints). label is "NONE" (dated) or "UNDATED"; it is NEVER a ledger strike_id.
 
-    A <strike_id> result is a CLAIM, not a fact -- it is the row a human does not open,
-    so it must carry the evidence for its own match (DAEDALUS review finding (2)).
+    L1320 redesign (2026-12-01; PROME decision on Will's 00:02 ET word; acceptance
+    scripts/tests/ACCEPTANCE_L1320_strike_feed_no_absorption.md): no candidate is ever labelled as already
+    recorded. Two repairs closed the words the readers named and the class stayed open (nationality adjectives,
+    'Aframax', transliterations, Title-Case sources), because the rule decided IDENTITY from shared words. The
+    ranking below is kept unchanged; it now only orders HINTS. hints = rank(cand, ledger): every ledger row within
+    +/-1 day sharing a token, as (key, strike_id, shared_tokens, facility), best first; key[0] is True exactly when
+    the pre-L1320 rule would have absorbed the candidate into that row (labelled STRONG, still only a hint)."""
+    if not cand["date"]:
+        return ("UNDATED", [])
+    return ("NONE", rank(cand, ledger))
+
+def rank(cand, ledger):
+    """The pre-L1320 ranking, unchanged, returning EVERY sharing row in order (best first; ties keep ledger order,
+    as the old strict '>' did). Former diff() docstring, kept for the ranking's history:
 
     OWED-45 part 2 (2026-11-29, same acceptance file, AC-W8..W13): strength counts IDENTITY tokens only
     (r["ident"]: not written in lower case anywhere in the ledger or the desk's KB, and not in lower case in
@@ -376,12 +399,12 @@ def diff(cand, ledger):
     the near-match is returned for the note and the committed audit trail. A strong row beats a weak
     one whatever the ledger order; among equals, more shared tokens wins, then ledger order."""
     if not cand["date"]:
-        return ("UNDATED", [], "", "")
+        return []
     raw = cand["title"] + " " + cand["summary"][:600]
     words = set(re.findall(CAND_RE, raw.lower())) - STOP
     parts = {p for w in words if "-" in w for p in w.split("-") if len(p) >= 5} - words - STOP
     cand_ordinary = ordinary_words(raw)
-    best = None
+    found = []
     for r in ledger:
         if abs((r["date"] - cand["date"]).days) <= 1:
             shared = (words | parts) & r["words"]
@@ -392,13 +415,41 @@ def diff(cand, ledger):
             strong = name_hit or len(ident) >= 2
             # hyphen parts rank last: they may NAME a weak near-match, never decide between rows (AC-W13)
             key = (strong, name_hit, len(ident), len(words & r["words"]), len(shared))
-            if best is None or key > best[0]:
-                best = (key, r["id"], sorted(shared), r["facility"])
-    if not best:
-        return ("NONE", [], "", "")
-    if not best[0][0]:
-        return ("NONE", best[2], best[3], best[1])
-    return (best[1], best[2], best[3], "")
+            found.append((key, r["id"], sorted(shared), r["facility"]))
+    return sorted(found, key=lambda x: x[0], reverse=True)   # stable: equal keys keep ledger order
+
+def hint_cell(hints):
+    """L1320 AC-N2: the FEED 'hint' cell. Never the word MATCHED; a hint is never evidence a strike is recorded."""
+    if not hints:
+        return ""
+    out = "; ".join(f"HINT {h[1]} {'STRONG' if h[0][0] else 'WEAK'} (shares {','.join(h[2])}; ledger facility: {h[3]})" for h in hints[:MAX_HINTS])
+    return out + (f"; +{len(hints) - MAX_HINTS} more sharing row(s) not named" if len(hints) > MAX_HINTS else "")
+
+def write_feed(path, rows, extra_header=""):
+    """Write the FEED_CANDIDATES file (one home, so the conservation check can be fault-tested)."""
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        f.write(extra_header)
+        f.write(FEED_HEADER)
+        w = csv.writer(f, delimiter="\t", lineterminator="\n"); w.writerow(COLS)
+        for r in rows: w.writerow([str(x).replace("\t", " ") for x in list(r) + [""] * (len(COLS) - len(r))])
+
+def conservation_check(path, kept_by_source, ledger_ids):
+    """L1320 AC-N4: re-read the FEED file FROM DISK; per source, rows that are not a NOT_READ title row must equal
+    the items that source kept; and no row's ledger_match may be a ledger strike_id. Returns (problems, written)."""
+    with open(path, encoding="utf-8") as f:
+        rows = list(csv.DictReader([ln for ln in f if not ln.startswith("#")], delimiter="\t"))
+    written, problems = {}, []
+    for r in rows:
+        if str(r.get("title") or "").startswith(NOT_READ_TITLES):
+            continue
+        written[r["source"]] = written.get(r["source"], 0) + 1
+        if (r.get("ledger_match") or "") in ledger_ids:
+            problems.append(f"{r['source']}: a candidate row carries the ledger strike_id {r['ledger_match']} (no candidate may be labelled recorded)")
+    for sid in sorted(set(kept_by_source) | set(written)):
+        k, n = kept_by_source.get(sid, 0), written.get(sid, 0)
+        if k != n:
+            problems.append(f"{sid}: kept={k} written={n}")
+    return problems, written
 
 DEFAULT_OUT_DIR = "domain/energy-strikes/feed"
 
@@ -412,7 +463,7 @@ def run_failed_tell(cfg, err):
         today = dt.date.today().isoformat()
         os.makedirs(od, exist_ok=True)
         msg = str(err).replace("\t", " ").replace("\n", " ")[:300]
-        fp, mp = os.path.join(od, f"FEED_CANDIDATES_{today}.tsv"), os.path.join(od, f"MATCHES_{today}.tsv")
+        fp, mp = os.path.join(od, f"FEED_CANDIDATES_{today}.tsv"), os.path.join(od, f"HINTS_{today}.tsv")  # L1320: HINTS replaces MATCHES
         if os.path.exists(fp):
             print(f"strike_feed: {os.path.relpath(fp, ROOT)} already exists from an earlier run today; NOT overwritten with the RUN_FAILED tell", file=sys.stderr)
         else:
@@ -422,9 +473,9 @@ def run_failed_tell(cfg, err):
                 w.writerow([today, "", "ALL", "RUN_FAILED (config/ledger unreadable; no source read — treat as NOT read)", "", "", "", msg])
         if not os.path.exists(mp):
             with open(mp, "w", encoding="utf-8", newline="") as f:
-                f.write(f"# OSPREY strike feed — RUN_FAILED {today}: no source was read and nothing was matched. Error: {msg}\n")
+                f.write(f"# OSPREY strike feed — RUN_FAILED {today}: no source was read and no hint was computed. Error: {msg}\n")
                 w = csv.writer(f, delimiter="\t", lineterminator="\n")
-                w.writerow(["run_date", "pub_date", "source", "title", "url", "ledger_match", "carrying_tokens", "ledger_facility"])
+                w.writerow(HINT_COLS)
         print(f"strike_feed: RUN_FAILED tell written under {os.path.relpath(od, ROOT)} for {today}", file=sys.stderr)
     except Exception as ex:
         print(f"strike_feed: could not write the RUN_FAILED tell either: {ex}", file=sys.stderr)
@@ -452,11 +503,11 @@ def main():
     for lp in lstats["lexicon_missing"]:   # AC-F7b: said where a reader looks, --quiet included
         print(f"strike_feed: WARNING lexicon NOT read (missing or unreadable): {os.path.relpath(lp, ROOT)}; ordinary-word demotion uses the remaining lexicon only", file=sys.stderr)
     for lp, n in lstats["lexicon_replaced"].items():   # AC-F7a
-        print(f"strike_feed: WARNING lexicon {os.path.relpath(lp, ROOT)}: {n} byte(s) not valid UTF-8 replaced; the words they sit in may read as names (see MATCHES header)", file=sys.stderr)
+        print(f"strike_feed: WARNING lexicon {os.path.relpath(lp, ROOT)}: {n} byte(s) not valid UTF-8 replaced; the words they sit in may read as names (see HINTS header)", file=sys.stderr)
     days = a.days or cfg.get("days_back", 10)
     today = dt.date.today(); cutoff = today - dt.timedelta(days=days)
     atok = [t.lower() for t in cfg["asset_tokens"]]; ptok = [t.lower() for t in cfg["place_tokens"]]; ctok = [t.lower() for t in cfg["context_tokens"]]; mtok = [t.lower() for t in cfg.get("maritime_tokens", [])]
-    out_rows, summary, match_rows = [], [], []
+    out_rows, summary, hint_rows, kept_by_source = [], [], [], {}
     for src in cfg["sources"]:
         sid = src["id"]
         followed, f_notes, f_label, f_sum = None, [], "", ""
@@ -540,7 +591,7 @@ def main():
             # freshness is carried by f_label instead (BULLETIN_STALE / BULLETIN_UNDATED count as NOT read).
             if it["date"] and it["date"] < cutoff and not it.get("followed"):
                 continue
-            note, carry, lfac, weak = "", [], "", ""
+            note, hints = "", []
             text = it["title"] + " " + it["summary"]
             ah, ph, ch, mh = tokens_in(text, atok), tokens_in(text, ptok), tokens_in(text, ctok), tokens_in(text, mtok)
             if it.get("followed"):
@@ -552,45 +603,48 @@ def main():
                 if not (ah or (ph and (ch or mh)) or (mh and ch)):
                     continue
                 hit = ah + ph + mh + ch
-                match, carry, lfac, weak = diff(it, ledger)
-                if weak:
-                    note = (f"WEAK near-match NOT absorbed: {weak} shares only {','.join(carry)}, no identity word in its facility name | ledger facility: {lfac}"
-                            " — row it, or dismiss it with a reason (OWED-45: a Region/prose word, or an ordinary word such as 'unnamed', is not an identity)")
-                elif carry:
-                    note = f"matched on: {','.join(carry)} | ledger facility: {lfac} — CLAIM, not a fact: confirm this is the facility in the headline before dismissing"
-            out_rows.append([today.isoformat(), it["date"].isoformat() if it["date"] else "", sid, it["title"][:200], it["url"], ",".join(hit[:8]), match, note])
-            if carry and not it.get("followed"):
-                match_rows.append([today.isoformat(), it["date"].isoformat() if it["date"] else "", sid, it["title"][:200], it["url"],
-                                   f"NOT_ABSORBED_WEAK:{weak}" if weak else match, ",".join(carry), lfac])
+                match, hints = diff(it, ledger)   # L1320: match is NONE or UNDATED, never a strike_id
+            pub = it["date"].isoformat() if it["date"] else ""
+            out_rows.append([today.isoformat(), pub, sid, it["title"][:200], it["url"], ",".join(hit[:8]), match, note, hint_cell(hints)])
+            for k, h in enumerate(hints[:MAX_HINTS], 1):
+                hint_rows.append([today.isoformat(), pub, sid, it["title"][:200], it["url"],
+                                  f"HINT{k}_{'STRONG' if h[0][0] else 'WEAK'}:{h[1]}", ",".join(h[2]), h[3]])
             kept += 1
+        kept_by_source[sid] = kept_by_source.get(sid, 0) + kept
         summary.append(f"{sid}: {n_index} items, {kept} kept" + (f" (followed: {f_sum})" if followed is not None else ""))
     os.makedirs(os.path.join(ROOT, cfg["out_dir"]), exist_ok=True)
     outp = os.path.join(ROOT, cfg["out_dir"], f"FEED_CANDIDATES_{today.isoformat()}.tsv")
-    with open(outp, "w", encoding="utf-8", newline="") as f:
-        f.write("# OSPREY strike feed — fetch-and-diff output. NONE = no STRIKES.tsv row within ±1 day sharing a PROPER-NOUN facility/vessel token (df<4, and not an ordinary word our records write in lower case) in its facility name, or two such tokens anywhere (a weaker near-match is named in the note as WEAK, OWED-45): a human rows it or dismisses it with a reason. A <strike_id> row is a CLAIM, not a fact — its note carries the tokens that made the match; confirm the named ledger facility is the one in the headline before dismissing. FETCH_FAILED / EMPTY_FEED / PARSER_STALE (title) and BULLETIN_STALE / BULLETIN_UNDATED / BULLETIN_NEWEST_UNSURE (ledger_match) mean the source was NOT read (absent ≠ quiet; stale ≠ quiet; a possibly-newer link not read ≠ quiet).\n")
-        w = csv.writer(f, delimiter="\t", lineterminator="\n"); w.writerow(COLS)
-        for r in out_rows: w.writerow([str(x).replace("\t", " ") for x in r])
-    # The COMMITTED audit trail: one line per <strike_id> match with its carrying evidence.
-    # FEED_CANDIDATES_*.tsv is git-ignored, so without this file the precision side of the
-    # feed is unfalsifiable after the run (DAEDALUS finding (b)); recall alone cannot see a
-    # false absorption, because a false <strike_id> produces no NONE row and no KB mention.
-    mp = os.path.join(ROOT, cfg["out_dir"], f"MATCHES_{today.isoformat()}.tsv")
+    write_feed(outp, out_rows)
+    # The COMMITTED audit trail (L1320: HINTS replaces MATCHES, same columns). FEED_CANDIDATES_*.tsv is git-ignored;
+    # this file keeps, after the run, which ledger rows each candidate was near and which of them the pre-L1320
+    # rule would have absorbed it into (HINT1_STRONG rows) -- the precision record DAEDALUS finding (b) asked for.
+    mp = os.path.join(ROOT, cfg["out_dir"], f"HINTS_{today.isoformat()}.tsv")
     with open(mp, "w", encoding="utf-8", newline="") as f:
-        f.write(f"# OSPREY strike feed — COMMITTED match audit trail, run {today.isoformat()}. One row per candidate the diff absorbed into an existing strike_id.\n")
+        f.write(f"# OSPREY strike feed — COMMITTED hint audit trail, run {today.isoformat()} (L1320, replaces MATCHES_*.tsv). One row per hint: a ledger row within ±1 day sharing a token with a kept candidate, at most {MAX_HINTS} per candidate, best first. NO ROW HERE IS AN ABSORPTION: every candidate is a NONE/UNDATED row in FEED_CANDIDATES. HINTn_STRONG = the pre-L1320 rule would have absorbed the candidate into that row; HINTn_WEAK = it would have named it as a weak near-match.\n")
         f.write(f"# ledger: {lstats['total']} data lines, {lstats['usable']} usable, {len(lstats['skipped'])} skipped" + (f" ({'; '.join(lstats['skipped'])})" if lstats["skipped"] else "") + f"; {len(lstats['generic'])} generic tokens dropped at df>={DF_MAX}: {','.join(lstats['generic'])}\n")
         f.write("# lexicon (OWED-45 part 2): ledger + " + (", ".join(os.path.relpath(p, ROOT) for p in lstats["lexicon"]) or "nothing else")
                 + (f" (MISSING: {', '.join(os.path.relpath(p, ROOT) for p in lstats['lexicon_missing'])})" if lstats["lexicon_missing"] else "")
                 + (f" (NOT VALID UTF-8, bytes replaced: {', '.join(f'{os.path.relpath(p, ROOT)} {n}' for p, n in lstats['lexicon_replaced'].items())})" if lstats["lexicon_replaced"] else "")
                 + f"; {len(lstats['ordinary_name_tokens'])} facility-name tokens read as ORDINARY words (no match strength): {','.join(lstats['ordinary_name_tokens'])}\n")
-        f.write("# Each row is a CLAIM. Precision leg of the acceptance test: of N rows here, M confirmed at the named ledger facility.\n")
-        f.write("# A ledger_match of NOT_ABSORBED_WEAK:<strike_id> is NOT an absorption: no identity token in that row's facility name and fewer than two identity tokens shared (a Region/prose word, or an ordinary word); the candidate was emitted as NONE (OWED-45, 2026-11-29). Exclude these rows from N.\n")
+        f.write("# Each row is a HINT, never a claim that the strike is recorded: the FEED row is dispositioned by a person whatever this file says.\n")
         w = csv.writer(f, delimiter="\t", lineterminator="\n")
-        w.writerow(["run_date", "pub_date", "source", "title", "url", "ledger_match", "carrying_tokens", "ledger_facility"])
-        for r in match_rows: w.writerow([str(x).replace("\t", " ") for x in r])
-    weak_n = sum(1 for r in match_rows if str(r[5]).startswith("NOT_ABSORBED_WEAK:")); none_n = sum(1 for r in out_rows if r[6] == "NONE"); fail_n = sum(1 for r in out_rows if str(r[3]).startswith(NOT_READ_TITLES) or str(r[6]).startswith(NOT_READ_MATCHES))
+        w.writerow(HINT_COLS)
+        for r in hint_rows: w.writerow([str(x).replace("\t", " ") for x in r])
+    # L1320 AC-N4: conservation, checked at the artifact (the file just written, re-read from disk).
+    problems, written = conservation_check(outp, kept_by_source, {r["id"] for r in ledger})
+    cons = " · ".join(f"{s} kept={kept_by_source.get(s, 0)} written={written.get(s, 0)}" for s in sorted(set(kept_by_source) | set(written)))
+    if problems:
+        msg = "; ".join(problems)
+        write_feed(outp, [[today.isoformat(), "", "ALL", f"RUN_FAILED (conservation: {msg[:240]}) — the rows below are kept but the run is NOT trusted: treat every source as NOT read", "", "", "", msg[:300]]] + out_rows,
+                   extra_header="# ⛔ RUN_FAILED: the conservation check failed (a kept candidate was not written as a row to disposition, or a row carried a strike_id). Treat every source as NOT read.\n")
+        print(f"strike_feed: RUN_FAILED conservation check: {msg}", file=sys.stderr)
+        return 2
+    hinted = sum(1 for r in out_rows if r[8:] and r[8]); strong = sum(1 for r in hint_rows if str(r[5]).startswith("HINT1_STRONG:"))
+    none_n = sum(1 for r in out_rows if r[6] == "NONE"); fail_n = sum(1 for r in out_rows if str(r[3]).startswith(NOT_READ_TITLES) or str(r[6]).startswith(NOT_READ_MATCHES))
     if not a.quiet:
         print(f"ledger {lstats['total']} lines, {lstats['usable']} usable, {len(lstats['skipped'])} skipped" + (f" ({'; '.join(lstats['skipped'])})" if lstats["skipped"] else ""))
-        print(f"strike_feed {today}: {len(out_rows)} rows -> {os.path.relpath(outp, ROOT)} | NONE={none_n} (of which WEAK near-match={weak_n}) NOT_READ={fail_n} MATCHED={len(match_rows) - weak_n} (audit -> {os.path.relpath(mp, ROOT)}) | " + " · ".join(summary))
+        print(f"strike_feed {today}: {len(out_rows)} rows -> {os.path.relpath(outp, ROOT)} | NONE={none_n} (of which hinted={hinted}, STRONG first hint={strong}) NOT_READ={fail_n} (hints -> {os.path.relpath(mp, ROOT)}) | " + " · ".join(summary)
+              + f" | conservation OK: {cons}")
     return 0
 
 if __name__ == "__main__":
