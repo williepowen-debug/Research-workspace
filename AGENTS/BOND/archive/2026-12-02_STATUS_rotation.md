@@ -16,3 +16,11 @@ Prior: 2026-12-01 17:1x ET, evening write-back (not a closeout), fresh context r
 ### Fed path dashboard cell, 12/1 11:20 ET and 11/30 readings (moved verbatim 2026-12-02 addendum)
 
 12/1 11:20 ET: 12/9 +27.1bp in-month; Sep-2027 4.745 (+11.0bp), Dec-2027 4.700 (+13.5); peak 4.755 Oct-2027 (+86.5bp vs EFFR 3.89 [11/30])** [rates_context, vendor bars]. 11/30: 12/9 +26.8bp in-month (Dec contract 4.070, EFFR 3.88 [11/27]), more than one 25bp step; Sep-2027 4.665 (4.530 [11/25], 4.595 [11/27]); strip peak 4.670 Oct-2027 (+79.0bp)
+
+### 12/1 intraday paragraph and two dashboard rows (moved verbatim 2026-12-02, WQ-814 encode)
+
+**12/1 intraday, vendor basis (morning read):** two legs of about equal size, about +8bp overnight with the Fed path flat, then about +5 after the 10:00 ISM with the path; detail in KB-BND-618, the paragraph verbatim in `archive/2026-12-01_STATUS_header-prior-sessions_11-29-to-11-30.md`.
+
+| Treasury futures (Mar-2027) | ZNH27 106.359 / ZTH27 101.906 / ZBH27 106.750 [11/30 bar]; 107.078 / 102.152 / 108.125 [11/25] | [EST vendor daily bars, not settlement; the continuous ZN=F rolled Dec to Mar, do not use it across 11/27–11/30] |
+
+| Settlement Mon 11/30 (settled) | $218B coupons (2Y 69, 5Y 70, 7Y 44, 20Y 16, 10Y TIPS-R 19) vs about $160B maturing = about $58B net | [EST TA_WS offering amounts, read 23:00 ET 11/29; outstanding after buybacks not checked] |

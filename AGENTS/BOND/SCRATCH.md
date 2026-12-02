@@ -17,7 +17,9 @@ Prior SCRATCH (12/1 standard closeout) is in git: `git log -p -- AGENTS/BOND/SCR
 ## ADDENDUM 14:5x ET (Will: "can we do 1 now?")
 
 - **12/2 10–20Y buyback F2 read DONE:** OFF-THE-RUN, recent share 0.00%, ninth of nine; 99.67% into `912810TC2` (2.000% Nov-2041). Offered **$75.775B**, the largest of 142 nominal ops since 2024-04-03, 12.63x the cap; offers by CUSIP unpublished (GAP). KB-BND-626; ledger row; packet `AGENTS/RED/inbox/2026-12-02_from-BOND_F2-2026-12-02-10-20Y-off-the-run-read.md`. Carrier clean.
-- **WQ-814 RULED A (Will 14:30 ET), received via PROME 14:33 ET, NOT yet encoded.** Packet `inbox/2026-12-02_from-PROME_wq814-RULED-A-vx07-upgrade-rule.md`: consecutive + HY rising into the band; the 10/29 condition retired; score stays 2; no re-grading of past sessions. Owed: replace the STATUS upgrade cell (not annotate), write the checkable form, send PROME the one 'rising' sentence BEFORE grading on it, add the 'would have scored 3 ... retired by Will, WILL_QUEUE 814, 2026-12-02' sentence. Also read `inbox/2026-12-02_from-LIQUID_hy-1201-month-turn-base-rate.md` (month-turn base rate, changes no grade). Both sit in the GENERAL inbox: process them at next boot.
+- **WQ-814 RULED A ENCODED 15:0x ET** (Will pasted PROME's recommendation to do it now): STATUS matrix row 7 and gate table replaced (not annotated), retirement sentence beside the score verbatim, VX-BND-07, TRADE, THESIS, NEXUS_BRIEF. 'Rising' = the in-band run containing both sessions was entered from below 338bp. NOT MET today (entered from above, 368 [11/27]). Score 2. KB-BND-627.
+- **Packet to PROME:** the 'rising' sentence for PROME's check (no grade on it until cleared), and the band-trough correction for Will (band written 7/1 off 263 [6/17]; 2026 low 260 [8/28]; recommend 335–360, no grade changes). LIQUID KB-LIQ-144 read: month-turn, no grade change. Both inbox packets → processed.
+- **Routing miss, owned:** the record buyback offer went to RED only; it should have gone to TERRY unasked (material finding → tradeability read). PROME routed it to TERRY and LIQUID at 15:00 ET.
 
 ## NOT MOVED
 
@@ -29,7 +31,7 @@ C1 STATUS rewritten for 12/2 and rotated under 75% of the cap. C2 KB-BND-623 to 
 
 ## NEXT (dated)
 
-1. **Next boot:** encode WQ-814 A and send PROME the 'rising' sentence (see ADDENDUM) · LIQUID month-turn packet · ICE 12/2 HY (recorded only until the 'rising' sentence clears).
+1. **Next boot:** PROME's check of the 'rising' sentence (grade nothing on it before) · Will's word on the band trough (335–360) via PROME · ICE 12/2 HY (cannot qualify: run entered from above) · TERRY's read of the buyback record (PROME routed).
 2. **Thu 12/3 after 16:15 ET (D:L1285):**
    - **(a) WQ-291 dealer leg:** `analysis/2026-11-29_catchup/wq291_5y_1124_grade.py 45.931`, MET iff 3–6Y as-of 11/25 ≥ $54.531B. Settles that leg only: not warehousing, not the long end.
    - **(b) November funding leg for the 11/24 fire:** UNGRADED permanently; no window is set after the fact.
