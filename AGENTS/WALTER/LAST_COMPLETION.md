@@ -58,8 +58,8 @@ Unchanged. Verbatim at research/2026-11-11_light-closeout/LC-ROTATED.md § OPEN 
 ## CLOSEOUT RECEIPT
 
 Tier 2 FULL closeout, walter-db, laptop, 2026-12-02. Publication is not consumption.
-- Publication: 5955a08c5e and 1e8c269569 on origin/master (verified after a fresh fetch at closeout); the closeout commit is pushed by scripts/safe-push.sh (receipt line in the session).
-- Delivery: signal date 20261202, reconciled after publication by reconcile_delivery_log --apply. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD.
+- Publication: 5955a08c5e and 1e8c269569 on origin/master (verified after a fresh fetch at closeout); the closeout commit 8d1ad724c3 is on origin ("Pushed. CONFIRMED: HEAD 8d1ad724c3 is on origin/master (fresh fetch)"); this receipt-and-reconcile commit is verified by safe-push.
+- Delivery: signal date 20261202, 35 of 35 rows delivered after reconcile_delivery_log --apply following 8d1ad724c3. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD.
 - Full tier: REGISTRY step 13, NETWORK AWARENESS, MEMORY, FILTER POSTURE (unchanged; labor toward LOOSE to payrolls 12/4), retirement review (no item newly past the 60-day cutoff of 2026-10-03 since the 12/1 review) done.
 - Selected checks: closeout_run full at research/2026-12-02_walter-db/closeout-full/.
 - Root session-end steps: 1b orphan; 1c consumer (one own figure superseded: 20261111-028 by 002, R1 row in the same commit); 1d memory index (no auto-memory written); 1e claim check at commit.
@@ -75,6 +75,8 @@ Tier 2 FULL closeout, walter-db, laptop, 2026-12-02. Publication is not consumpt
  ],
  "delivery": {
   "signal_date": "20261202",
+  "total": 35,
+  "delivered": 35,
   "note": "reconcile_delivery_log --apply after the closeout commit. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD"
  },
  "owner_review": {
