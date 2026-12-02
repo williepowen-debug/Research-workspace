@@ -39,7 +39,7 @@ Listed so they are not mistaken for PROME work, and so their standing instructio
 **Scope and authority**
 - **No agent domain edits** unless scoped by Will.
 - **No REITS / TRADES / HERMES revival** without Will — revival is a history-restore plus approval, not a launch. *(Pre-ROSTER history, not ROSTER rows: HERMES retired; the REIT tape absorbed into CREED and the TRADES playbook into TERRY — § Live Surfaces. `PROME/ROSTER.md` is the retired/dormant canon.)*
-- **No CREED full migration** unless explicitly approved; CREED remains explicit-permission roster.
+- **No CREED full migration** unless explicitly approved. CREED's launch class is ordinary since 2026-12-01 (WQ-799 A; `PROME/ROSTER.md`).
 - **Do not move or delete legacy source archives** unless scoped.
 
 **Process and git**
@@ -60,7 +60,7 @@ Listed so they are not mistaken for PROME work, and so their standing instructio
 
 | Surface | Owner / role | Current note |
 |---|---|---|
-| `AGENTS/CREED/` | National CRE / CMBS + public REIT equity tape | REIT tape absorbed; explicit-permission roster. |
+| `AGENTS/CREED/` | National CRE / CMBS + public REIT equity tape | REIT tape absorbed; launch class per `PROME/ROSTER.md` (ordinary since 2026-12-01, WQ-799 A). |
 | `AGENTS/TERRY/` | Trade construction | Owns the former TRADES verification playbook and `AGENTS/TERRY/RISK_SCORING.md` (edge, capped Kelly, Brier calibration, execution-block checklist). |
 | `AGENTS/ORACLE/PREDICTION_MARKET_METRICS.md` | Prediction-market diagnostics | Entropy, KL bits, entropy-collapse alerts, ORACLE→TERRY packet. |
 | `HEARTBEAT.md` (hot) + `PROME/HEARTBEAT_COLD.md` (cold) | Regime read | Base date and amendment count live in HEARTBEAT's own header and are **not** mirrored here. Why that rule exists → `PROME/archive/STATUS_HISTORY.md` §ownership. |

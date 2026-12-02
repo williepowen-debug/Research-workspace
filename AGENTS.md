@@ -36,7 +36,7 @@ Potash is triage-only at FERT (root `CLAUDE.md`; full rule `AGENTS/FERT/CLAUDE.m
 
 Domain agents own their evidence, state and judgment. Do not edit another agent's files while it is working, and never silently replace its canonical figures — send it a packet.
 
-Launch eligibility comes from `PROME/ROSTER.md`: dormant or retired agents do not launch unless Will revives them. CREED launches only with Will's explicit permission (recorded on its `PROME/ROSTER.md` row).
+Launch eligibility comes from `PROME/ROSTER.md`: dormant or retired agents do not launch unless Will revives them.
 
 Trade proposals require Will's explicit approval; TERRY proposes structure, never executes. Agent research/tracking proposals → Will. External sends → ask first.
 

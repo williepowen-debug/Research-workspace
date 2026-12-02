@@ -32,7 +32,7 @@ Active + Tier-2 agents and meta-agents with live folders. Full verified classifi
 | BROCK | [`BROCK/`](./BROCK/) | Private Credit |
 | CARL | [`CARL/`](./CARL/) | Credit |
 | CORAL | [`CORAL/`](./CORAL/) | Credit |
-| CREED | [`CREED/`](./CREED/) | Credit · Tier-2 (explicit-permission spawn) |
+| CREED | [`CREED/`](./CREED/) | Credit · Tier-2 (launch class: `PROME/ROSTER.md`) |
 | DAEDALUS | [`DAEDALUS/`](./DAEDALUS/) | Meta — fleet architect (on-demand) |
 | DEWEY | [`DEWEY/`](./DEWEY/) | Synthesis / Ops · Tier-2 |
 | HANS | [`HANS/`](./HANS/) | Funding / Macro · Tier-2 |
