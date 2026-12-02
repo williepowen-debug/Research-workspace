@@ -1,0 +1,58 @@
+section	claim	path	line	quote
+1	Class is Market-agent	AGENTS/MIDAS/CLAUDE.md	4	Market-agent — precious + industrial metals as macro signals
+1	Transmission line	AGENTS/MIDAS/CLAUDE.md	6	Transmission line: `{BOND, ZHAO} ↔ MIDAS → {LIQUID, HENRY}`
+1	Channels-first guard	AGENTS/MIDAS/CLAUDE.md	24	Never expand into "track commodities broadly."
+1	Silver/Pt/Pd first-class coverage	AGENTS/MIDAS/CLAUDE.md	67	Silver, platinum and palladium are **first-class coverage
+1	ROSTER authority	PROME/ROSTER.md	93	Full domain authority; proof criteria pending
+1	Last session launched by PROME on Will's word	AGENTS/MIDAS/SCRATCH.md	5	launched by PROME prome-54 on Will's word
+2	Boot reads SCRATCH	AGENTS/MIDAS/CLAUDE.md	31	**Read `SCRATCH.md`** — where you left off
+2	Boot reads OPEN_ITEMS	AGENTS/MIDAS/CLAUDE.md	33	**Read `OPEN_ITEMS.md`** — the standing open-items register
+2	STATUS size	AGENTS/MIDAS/STATUS.md	0	BYTES=13400
+2	CLAUDE size	AGENTS/MIDAS/CLAUDE.md	0	BYTES=27369
+2	THESIS size	AGENTS/MIDAS/THESIS.md	0	BYTES=24213
+2	OPEN_ITEMS size	AGENTS/MIDAS/OPEN_ITEMS.md	0	BYTES=9330
+2	SCRATCH size	AGENTS/MIDAS/SCRATCH.md	0	BYTES=1291
+2	TRADE size	AGENTS/MIDAS/TRADE.md	0	BYTES=11126
+2	Kernel staged commands not submitted	AGENTS/MIDAS/kernel/staged_submissions/README.md	1	NOT SUBMITTED, NOT LIVE COMMANDS.
+2	Pending PROME Treasury packet	AGENTS/MIDAS/inbox/2026-12-01_from-PROME_treasury-curve-csv-links-retired.md	1	Treasury retired its old daily-curve CSV links
+3	Composite 11/20	AGENTS/MIDAS/STATUS.md	14	Composite 11/20 (2+4+1+4).
+3	M1 latched at 2	AGENTS/MIDAS/STATUS.md	9	M1 gold / real rates | **2** (latched)
+3	Band legs not computed by boot watch	AGENTS/MIDAS/STATUS.md	49	the boot watch does not compute these legs
+3	OPEN_ITEMS is the one action list	AGENTS/MIDAS/OPEN_ITEMS.md	3	This is the desk's one action list (since 2026-11-30).
+3	Open MIDAS-12	AGENTS/MIDAS/workbook/PREDICTIONS.tsv	13	Positive GLD price return from the fixed October19 reference
+3	Open MIDAS-18	AGENTS/MIDAS/workbook/PREDICTIONS.tsv	19	GOLD HOLDERS COME BACK: the issuer GLD trust holds at least 1,045.64
+3	Open MIDAS-19	AGENTS/MIDAS/workbook/PREDICTIONS.tsv	20	SILVER LEAVES RED: SLV close / 200-session SMA is above -20.00%
+3	Open MIDAS-21	AGENTS/MIDAS/workbook/PREDICTIONS.tsv	22	PALLADIUM SHORTS COVER: CFTC palladium non-commercial net position
+3	Open MIDAS-22	AGENTS/MIDAS/workbook/PREDICTIONS.tsv	23	LME COPPER STOCKS KEEP BUILDING: LME copper stock is at least 350,000
+3	Lessons go in both places	AGENTS/MIDAS/CLAUDE.md	55	in BOTH places: the full row to `analysis/LESSONS_ARCHIVE_2026-08.md`
+3	NEXUS rewritten only on change	AGENTS/MIDAS/CLAUDE.md	54	rewrite and commit it at closeout only when a figure, threshold
+3b	Kill rail stamp	AGENTS/MIDAS/STATUS.md	53	Kill rail re-derived: 2026-08-07.
+3b	Fired-count 1 of 4	AGENTS/MIDAS/STATUS.md	62	Fired-count: 1 of 4
+3b	STATUS as-of stamp	AGENTS/MIDAS/STATUS.md	3	As of 2026-11-30 00:34 ET, on the Friday 11/27 closes
+3b	THESIS top stamp	AGENTS/MIDAS/THESIS.md	3	November 29, 23:30 ET (WQ-771 A):
+3b	TRADE data vintage	AGENTS/MIDAS/TRADE.md	3	Last real data refresh: 2026-11-29
+3b	Accumulation line fired, lean neutral	AGENTS/MIDAS/TRADE.md	48	Fired: the positive three-month lean is withdrawn to NEUTRAL
+3b	WQ-451 letter stamp	AGENTS/MIDAS/gold/research/2026-10-23_WQ451-decomposition-letter.md	3	MIDAS · dated 2026-10-23 (Fri), committed 14:05:12 ET
+3b	M1 successor retired	AGENTS/MIDAS/analysis/2026-10-12_M1-successor-DRAFT.md	3	RETIRED 2026-10-29 00:03 ET
+4	Charter points to THESIS Standing rules	AGENTS/MIDAS/CLAUDE.md	139	in full in `THESIS.md` § Standing rules
+4	THESIS has bold paragraph not heading	AGENTS/MIDAS/THESIS.md	31	**Standing rules retained:** gold shelf US$3317 from 7/10/2025
+4	VX M2 pointer to dated producer	AGENTS/MIDAS/workbook/VX.tsv	3	SLV band legs are NOT computed there
+4	Boot watch reads FRED DFII10 MIRROR	AGENTS/MIDAS/metals_watch.py	13	SCOPE: real yield (FRED DFII10 MIRROR, latest-revised)
+4	SOURCES names Treasury curves PRIMARY	AGENTS/MIDAS/sources/SOURCES.md	68	US Treasury daily par yield curves (nominal + **real**)
+4	Docstring says browser UA	AGENTS/MIDAS/metals_watch.py	26	scraped with a browser UA, fail-loud
+4	Code sends honest client name	AGENTS/MIDAS/metals_watch.py	352	BROWSER_UA = "research-bot/1.0"
+4	Charter test count dated October	AGENTS/MIDAS/CLAUDE.md	244	(42 passed 2026-10-23)
+5	Instrument is MIRROR not settlement	AGENTS/MIDAS/STATUS.md	18	carried as MIRROR (a vendor copy, not an exchange record)
+5	Kill line with DFII10 under 2.6	AGENTS/MIDAS/STATUS.md	21	a gold close below **$3,317** with DFII10 **under 2.6%**
+5	Latch rebound alone does not restore 4	AGENTS/MIDAS/STATUS.md	19	A price rebound above $4,050 alone does not restore 4 (WQ-768 B)
+5	Predictions read verbatim	AGENTS/MIDAS/CLAUDE.md	173	read it verbatim
+5	Graders not boot-wired	AGENTS/MIDAS/boot.py	35	NOT WIRED — grade_cot3.py, grade_midas07.py, settle_check.py.
+5	Frozen COT reference	AGENTS/MIDAS/CLAUDE.md	241	FROZEN reference distribution
+5	Never edit generated views	AGENTS/MIDAS/CLAUDE.md	215	Never edit generated views directly.
+5	Capture files never re-run	AGENTS/MIDAS/OPEN_ITEMS.md	19	are records: never re-run them
+5	fetch.py is FORGE	AGENTS/MIDAS/CLAUDE.md	209	imports the shared FORGE client
+5	M-F1 repaired 11/06	AGENTS/MIDAS/boot.py	151	(DAEDALUS M-F1, repaired 2026-11-06)
+5	LME baseline coverage limits	AGENTS/MIDAS/metals_watch.py	358	LME_BASELINE_MIN_OBS, LME_BASELINE_MAX_AGE_DAYS = 450, 10
+5	Contract-map review 12/04	AGENTS/MIDAS/metals_watch.py	130	FRONT_MONTHS_REVIEW_ON = "2026-12-04"
+6	TRADE declared flat	AGENTS/MIDAS/TRADE.md	9	Its inherited surface status remains **DECLARED FLAT
+6	Unfreeze condition	AGENTS/MIDAS/TRADE.md	57	This surface leaves DECLARED FLAT and becomes a **live, maintained**
