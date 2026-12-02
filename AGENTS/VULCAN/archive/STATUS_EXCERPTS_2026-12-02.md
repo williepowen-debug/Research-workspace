@@ -117,3 +117,23 @@ October 26 sweep [KB-304/305/307]: reported China NAND upgrades/TSMC rare-earth 
 ## From STATUS.md BOTTOM LINE pointer chain
 
 Bottom lines 12/01 and 11/30 night → `archive/STATUS_EXCERPTS_2026-12-02.md`; Bottom line 11/30 morning → `archive/STATUS_EXCERPTS_2026-12-01.md`; Bottom line 11/27 → `archive/STATUS_EXCERPTS_2026-12-01.md`; 11/25 midday → `archive/STATUS_EXCERPTS_2026-11-27.md`.
+
+## Eighth pass, closeout 2026-12-02, 216 B, crc32 0x3d7f6575
+
+## From STATUS.md (closeout pass)
+
+BIS stay and MOFCOM package both to January 10, 2027; USTR ship fees to 11:59 p.m. ET 2027-01-09 [KB-381/411/413]: do not merge the clocks.
+
+## From STATUS.md (closeout pass)
+
+(slot 10: 32.6020%, +1.72pp)
+
+## From STATUS.md (closeout pass)
+
+MSFT $25.0B priced inside talk 10/29 [KB-338].
+
+## Ninth pass, closeout 2026-12-02, 175 B, crc32 0x4d523446
+
+## From STATUS.md S4 live read
+
+**11/29 [KB-494]:** Senate Banking 'Oversight of U.S. Export Controls', 12/03 10:00 ET, sole witness Huang (committee site); testimony is a statement, not a control: no band.
