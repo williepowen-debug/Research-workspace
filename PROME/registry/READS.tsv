@@ -747,3 +747,12 @@ READ	HOMER	AGENTS/HOMER/MEMORY.md	whole	HOMER:CLAUDE.md-FILES	HOMER	2026-11-25	C
 READ	HOMER	AGENTS/HOMER/CLOSEOUT.md	whole	HOMER:CLOSEOUT.md-1-6	HOMER	2026-11-25	Conditional: read whole at every session end.
 READ	HOMER	AGENTS/HOMER/registry/SERVICER_WATCH.md	whole	HOMER:CLAUDE.md-FILES	HOMER	2026-11-25	Conditional: read before grading any servicer event.
 READ	HOMER	AGENTS/HOMER/thesis/FORMAL_GRADES.md	whole	HOMER:docket-THESIS-KILL-RAIL	HOMER	2026-11-25	Conditional: not boot-read; frozen grades, read at a formal grade.
+READ	OTTO	AGENTS/OTTO/CLAUDE.md	whole	OTTO:explicit charter read (COMPLETION_SPEC)	OTTO	2026-12-01	48,965 B; charter ceiling 50,000 B
+READ	OTTO	AGENTS/OTTO/STATUS.md	whole	OTTO:Startup-1	OTTO	2026-12-01	22,912 B
+READ	OTTO	AGENTS/OTTO/LAST_COMPLETION.md	whole	OTTO:Startup-2	OTTO	2026-12-01	2,771 B
+READ	OTTO	AGENTS/OTTO/MEMORY.md	whole	OTTO:Startup-3	OTTO	2026-12-01	9,883 B
+READ	OTTO	AGENTS/OTTO/LESSONS.md	whole	OTTO:Startup-3a	OTTO	2026-12-01	11,209 B
+READ	OTTO	AGENTS/OTTO/thesis/PREDICTIONS.tsv	summary	OTTO:Startup-4 (scripts/boot.py)	OTTO	2026-12-01	read through predictions_due.py, never whole at boot
+READ	OTTO	AGENTS/OTTO/docket/CATALYSTS.tsv	summary	OTTO:Startup-5 (scripts/boot.py)	OTTO	2026-12-01	read through catalyst_countdown.py
+READ	WINTERKORN	AGENTS/OTTO/docket/WINTERKORN.md	whole	WINTERKORN:spec line 19	OTTO	2026-12-01	31,750 B
+READ	WINTERKORN	AGENTS/OTTO/docket/WINTERKORN_MEMORY.md	whole	WINTERKORN:step 0 (spec line 69)	OTTO	2026-12-01	88,625 B, OVER the 32,550 B cap: OTTO-owned follow-up, see below
