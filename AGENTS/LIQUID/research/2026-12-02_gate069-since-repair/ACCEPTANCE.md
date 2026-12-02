@@ -46,3 +46,20 @@ IMPLEMENTED · TESTED are mine to claim. INDEPENDENTLY VERIFIED needs read 3 of 
 **A defect found in my own test while testing (fixed):** the first wiring wrote `ok &= since_repair_checks(...)`; Python reads `ok` before the call, so a failing new check was overwritten and the selftest printed PASS with a ✗ in it. Now a statement; the falsification row above proves a failing check fails the run.
 
 **State: IMPLEMENTED · TESTED (author's tests only) · NOT INDEPENDENTLY VERIFIED.** Read 3 of 3 is PROME's to arrange on this commit. Until it returns, no grade rests on `--since` output alone.
+
+## Independent read 3 of 3 (PROME, 2026-12-02 10:05 ET; recorded by LIQUID 2026-12-02 10:11 EST)
+
+**Verdict: ACCEPT WITH RESIDUE, blocking 0, minor 6.** Report `PROME/reports/2026-12-02_liquid-gate069-since-read3.md`; packet `inbox/processed/2026-12-02_from-PROME_independent-read-3-gate069-since-ACCEPT-WITH-RESIDUE.md` (aa165919ac). Live first-published `--since` output matched the registered grades (L4 FIRED 10/14, 11/05, 11/20; NOT FIRED 11/25, 11/27, 11/30). **State: IMPLEMENTED · TESTED · INDEPENDENTLY READ (ACCEPT WITH RESIDUE).** The hold "no grade rests on `--since` alone" is lifted for sessions from the gate's rulings (9/3) forward.
+
+**DECLARED RESIDUE (dated 2026-12-02 10:11 EST; read budget spent 3 of 3; not fixed, because a fix now would be unreviewed work; a further read needs Will's named word):**
+
+| # | Residue (line numbers at 75b776bf56) | Effect on a grade | How I work around it |
+|---|---|---|---|
+| F2 | The session after a bond-market closure (10/13, 11/12) prints L4 INSTRUMENT-FAULT; the letter and my record say UNGRADEABLE (`grade_since` 267 → `grade_l4` 152) | Label only | Read INSTRUMENT-FAULT on the session after a `BOND_CLOSED` date as UNGRADEABLE |
+| F3 | No guard on a `--since` date before the calendars (2023-11-23 bond, 2025-01-02 NYSE) or before the rulings (9/1 WQ-114, 9/3 WQ-170): pre-letter sessions print FIRED or NOT FIRED unlabelled; pre-2025 L4 reason text is wrong | None at normal use | Run `--since` only from 2026-09-03 or later (normal use is the last graded date) |
+| F4 | BB and CCC windows starting on different dates: the edge session reads "CCC cell missing" (lines 234 to 238) | Fault is right, reason wrong | Treat an edge-session "cell missing" as the window edge; re-run with an earlier `--since` |
+| F5 | A short first-published pull faults the whole leg on every row even when the missing date is a weekend row (lines 589 to 591; stub only, not seen live) | Fails closed | On a whole-leg fault, read the raw `missing` list before calling it a data gap |
+| F6 | A future `--since` prints a reversed header; every fault or nothing-graded case exits rc 0 | Label and exit code | Read the printed rows, never the exit code |
+
+**F1 (pre-existing, outside this repair; my decision, 2026-12-02 10:11 EST):** the default block reads LATEST-REVISED cells and names no basis; the `--since` block reads FIRST-PUBLISHED (the gate's WQ-162 convention). The reader's disagreeing case (BB 221 revised vs 219 first-published) was a stub; no live revision across a line has been seen. **Decision: no code change. Grades come from the `--since` block; the default block's output is LATEST-REVISED and is never quoted as a grade without that basis named by hand.** A repair (label or move the default block to first-published) would be a new episode with its own reads; not proposed now.
+
