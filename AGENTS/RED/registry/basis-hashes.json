@@ -1,6 +1,6 @@
 {
   "boot_step_range": "RED:0-9e",
-  "declared_on": "2026-11-25",
+  "declared_on": "2026-12-02",
   "desk": "RED",
   "hashes": {
     "AGENTS/RED/CLAUDE.md": "4a6ed58ed56de8c688c55ecad45fca26315e9199a4d0006089589c77e9853bb3",
@@ -15,7 +15,7 @@
     "AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md": "74603baff6d688742beb400ce2f08d47692aeedec90119a0abe5f7f2397dd7fe",
     "CLAUDE.md": "ee0c41debcd0c98b9da78a308a4c790edfc5798fae8318e5c2aefdead8fbbefc",
     "FORGE/tools/market-data/fetch.py": "69a2567b83973dcf67cce4372b1c3507ca2b3e453ca242f5deff3ec249dfc1bc",
-    "scripts/corrections_boot_check.py": "0c01347df227938c66ac72b3b5b064a9787f14587f1858aa0fa2e5b83f31bc7f",
+    "scripts/corrections_boot_check.py": "a749691422abaa51afdf4c57f3f715910211e81e6312aa824c633e8782cf6d04",
     "scripts/ledger_staleness.py": "bfff9fd5f281e373791bcee230700398a0f4c18fe5cc273d4b12b8ac63f1931e"
   },
   "history": [
@@ -174,6 +174,13 @@
       "moved": [
         "AGENTS/RED/scripts/boot.py",
         "CLAUDE.md"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "note": "S75 12/02: corrections_boot_check.py f5638060c6 DAEDALUS wording-only fix (no verdict change), diff read",
+      "moved": [
+        "scripts/corrections_boot_check.py"
       ]
     }
   ],

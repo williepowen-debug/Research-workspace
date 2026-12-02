@@ -145,3 +145,4 @@ receipt_date	correction_id	action	note
 2026-12-02T02:44Z	COR-20261201-02	NO-OP	scope=RED carries no FALCON ladder item 2 or FAL-12 claim, grep 2026-12-01 found none; 
 2026-12-02T02:44Z	COR-20261201-03	NO-OP	scope=RED carries no CRWV cause attribution or 2031 note yield from card 026, grep 2026-12-01 found none; 
 2026-12-02T02:44Z	COR-20261201-04	DEFERRED	review=2026-12-04; 
+2026-12-02T05:36Z	COR-20261201-04	APPLIED	artifact=AGENTS/RED/workbook/CHALLENGES.tsv#CHG-RED-058; validation_ref=NONE; 

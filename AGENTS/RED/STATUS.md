@@ -1,5 +1,5 @@
 # RED STATUS
-**S75 2026-12-01 22:5x ET (from `date`; WSL, Claude Code Opus 5.5; boot catch-up, then Targeted Challenge on Will's ~22:40 ET word "focus on OTTO"; mid-session checkpoint, full closeout still owed today): **HOLD 72 · net-bear 69, unchanged; no weight, trigger or prediction moved.** Boot: 62 BOARD signals plus 1 FALCON packet logged; 11 corrections receipted (10 NO-OP, COR-20261201-04 DEFERRED to 12/04); CHG-RED-058 has converged at WQ-786 A (TERRY `6a5c28efb2`), close owed. **CHG-RED-059 OPENED, STRONG, target OTTO V4** (`challenges/2026-12-01_CHG-RED-059_OTTO-V4-age-match.md`, ML-RED-346): OTTO's 57 of 57 worse YoY pairs the same deal 12 months older, so loan aging is inside every pair. The age-matched read on OTTO's own ledger: Santander +0.39pp fading to +0.03 in Oct; Exeter −0.19 and −1.25; Carvana tier untestable. This reads as a plateau, not deterioration; OTTO decides V4's colour; no position, NO CARD; re-review 12/16. ML-RED-347 (MODERATE): V1 runs 🔴 above OTTO's 🟡 band with no reason given. Packets: OTTO, PROME.**
+**S75 2026-12-02 00:5x ET (from `date`; WSL, Claude Code Opus 5.5; boot 12/01 21:4x, Targeted Challenge on Will's ~22:40 ET word "focus on OTTO", then the owed queue on his 00:35 ET word; first ending of 12/02, full W1–W10): **HOLD 72 · net-bear 69, unchanged; no weight, trigger or prediction moved.** **CHG-RED-059 OPENED, STRONG, OTTO V4** (`challenges/2026-12-01_CHG-RED-059_OTTO-V4-age-match.md`, ML-RED-346). OTTO's 57 of 57 worse YoY pairs the same deal 12 months older. Age-matched on OTTO's ledger: Santander +0.39pp fading to +0.03 in Oct, Exeter −0.19 and −1.25, Carvana tier untestable. Reads as a plateau, not deterioration; OTTO decides the colour; NO CARD; re-review 12/16. ML-RED-347 MODERATE: V1 is 🔴 above OTTO's 🟡 band, no reason given. **Dispositions:** CHG-058 RESOLVED-CONVERGED (WQ-786 A, TERRY 6a5c28efb2); CHG-044 converged on the 11/30 leg (BROCK STUCK, Cliffwater named, KB-BRK-556) and carried to 1/31/2027 because the amendment is unencoded; CHG-054 Nov legs out of the money on the underlying (OZK 47.93 [11/20] vs 40, KRE 70.35 [11/27] vs 67), position outcomes not in FORGE, re-review 12/21; CHG-027 carried to EGBN Q4 per its tree; FT-10 base-rate flag re-reviewed (rolling 7.5% = as-registered, not re-cut). Boot: 62 BOARD + 1 FALCON logged, 11 corrections receipted (COR-20261201-04 now APPLIED). MEMORY rotated 75.2% → 69%. Packets: OTTO, PROME ×2.**
 **S74 2026-11-30 17:5x ET (from `date`; desktop, Claude Code Opus 5.5; PROME prome-62 evening wake, session red-2026-11-30-51110cc6; second ending of the day, Addendum Closeout): **HOLD 72 · net-bear 69, unchanged; no weight, trigger or prediction moved.** **Four comfortable conclusions challenged** (memo `PROME/inbox/2026-11-30_from-RED_monday-four-comfortable-conclusions.md`, ML-RED-345), weakest first, unscored odds they hold: (1) SRF draws = month-end plumbing ~65% to 12/04 (LIQUID 75): the 2025 precedents are the Fed's reserve-scarcity episode (runoff ended 12/1/2025, bill purchases from 12/11/2025); 'both ops >$25B' = a $50B day, reached twice since 2021; SOFR 99th 4.08 [11/27] above the 4.00 facility rate; MODERATE. (2) 'Wait on the CRWV card' ~65% costless: void and kill key on ANY loan pricing, so TERRY's 'flex = card live' is void on the letter; **CHG-RED-058 STRONG** (wording, not odds). (3) Bank failure not spreading ~80% to 12/02, ~70% to Q4 releases; two of REGINALD's three pre-written benign causes contradicted (10Y flat; IWM −0.14 vs KRE −1.32); MODERATE. (4) Credit followed stocks ~80%: right on direction, overstated in size: HY OAS −9 vs yield −3, 5Y +9 [11/25→11/27] (KB-RED-120); **RED's own decoupling test is OAS-keyed and rate-contaminated** (apparatus defect, no re-spec tonight). Shared frame: the calendar used asymmetrically, plus the AI-financing reopening. Flood wordings settled (conjunction governs, either alone ~20%; 'moderate at best' governs; Seacoast reserve ~45% on REGINALD's definition). KB-RED-109 SoftBank wording corrected (S&P threshold for CONSIDERING a downgrade, S&P's measure; the folded S71 header keeps the superseded phrase as a record). Packets: LIQUID, TERRY, REGINALD, HENRY. Inbox 2 → 0.**
 **S73 2026-11-30 01:0x ET (from `date`; laptop, Claude Code Opus 5.5; PROME launch on D:L1316, WQ-760 B, run a day early on Will's 00:12 ET word; first ending of the day): **HOLD 72 · net-bear 69, unchanged; no weight, trigger or prediction moved.** **Florida flood counter-case WRITTEN** (`reports/2026-11-30_S73_florida-flood-counter-case.md`, ML-RED-344): the loss sits mostly off bank books; the 2022 records on the same gauges left basin banks clean (REGINALD); Seacoast named a $2.1M Ian reserve in Q3 2022 two days after landfall and released it Q4 2022 (EDGAR, KB-RED-119). REGINALD's analog limit sharpened at OpenFEMA: the 2022 basin difference is household aid (DR-4673 IH in Seminole, Volusia, Lake; about $101M to owners), not wind cover; 2026's record stretch has emergency work only. Unscored: ~85% no nameable flood credit effect by Q1 2027 reports; ~50% Seacoast names a reserve at Q4 (disclosure, not loss); ~15% visible transmission; ~10% hiding signature. Test row docket 2027-01-29. Strong for listed banks, moderate at best for basin community banks and the southeast (A4 not used). Inbox 5 → 0 (CARL CRL-29 deferred to its 1/20/2027 docket row). TERRY packeted (no implication).
 **S72 to S70 headers (11/26 to 11/29) folded VERBATIM (4651 B, crc32 `2142440829`) → [`reports/2026-11-30_S74_status_headers_S70-S72_folded.md`](reports/2026-11-30_S74_status_headers_S70-S72_folded.md).**
@@ -48,12 +48,12 @@
 |---|---|---|
 | 5y5y breakeven | 2.14 [11/27] | bull: near the cycle low; no inflation scare in the selloff |
 | 30Y / 10Y / 2Y | 5.24 / 4.85 / 4.61 [11/25] | front-end-led rally since 11/13 (FT-11 FUNDAMENTAL, four windows) |
-| HY / BB / B / CCC OAS | 377 / 228 / 413 / 1,417 [11/25] | bear: broad widening, LIQUID composition confirms (FT-02 exit 77bp away) |
-| IG OAS | 99 [11/25] | bear, mild: +10 since 11/12 |
-| SOFR | 3.95 [11/25] | bull: funding untouched ⚠️ [S72] qualified: Standing Repo Facility $23.15B on 11/27 after ~0 for two weeks (KB-RED-118; one day, calendar plausible); SOFR 11/27 posts Mon 11/30 08:00 ET |
-| VIX close / SKEW | 28.29 [FRED 11/25], 23.81 [vendor 11/27 half day] / 145.90 [Cboe 11/27] | bear, easing: 8 closes >22 through 11/25; 11/27 back toward 23 |
+| HY / BB / CCC OAS | 360 / 213 / 1,371 [11/30] (2026 HY high 377 [11/25]) | bear, easing: three cells tighter; 11/30 is the index month-end rebalance (FT-02 exit 60bp away) |
+| IG OAS | 96 [11/30] | bear, mild, easing from 99 [11/25] |
+| SOFR | 4.03 [11/30], +13bp over IORB 3.90 | bull qualified: SRF $23.15B [11/27], $41.67B [11/30], $34.0B AM and $1M PM [12/01]; the empty afternoon fits month-end plumbing (~65%, S74); SOFR 12/01 posts Wed 12/02 08:00 ET (KB-RED-118; LIQUID grades) |
+| VIX close / SKEW | 21.96 [FRED 11/30], 19.26 [vendor 12/01] / 152.58 [Cboe 12/01] | easing: back under 22; SKEW 12.58 above FT-10's exit |
 | Claims | 189K [w/e 11/21] | bull: far from FT-05's 250 |
-| Brent paper | 90.84 [BZ=F vendor 11/27] | bull for Stag's input-cost leg (front-month basis; WALTER's January 95.44 settle is a different contract) |
+| Brent paper | 92.41 [BZ=F vendor 12/01]; settled 94.79 [12/01] on the unconfirmed IRGC tanker-mine claim | bull for Stag's input-cost leg (front-month basis; WALTER's January 95.44 settle is a different contract) |
 
 Live per-vector weights are `workbook/VX.tsv` (14 live vectors; VX-RED-021 flipped S70).
 
@@ -83,30 +83,30 @@ Live per-vector weights are `workbook/VX.tsv` (14 live vectors; VX-RED-021 flipp
 | ID | Target | Grade | Status | Re-review | Key finding (canon, truncated) |
 |---|---|---|---|---|---|
 | **CHG-RED-027** | Self-bifurcation-framing | MODERATE | ACTIVE-GRADED | 1/28 | Pre-registered self-falsifier on "structural confirms / paper disagrees / position-timeline mismatched" bifurcation fra… |
-| **CHG-RED-044** | BROCK (BRK-32 spec + register escalation li… | STRONG | ACTIVE-CONCEDED | 11/30 | BRK-32 red-team (BROCK-invited 7/27, RED-assigned register). ATTRIBUTION FIRST: the 7-fold day-one escalation line was… |
-| **CHG-RED-054** | Will-direct bank-put book (OZK Nov-20 40P x… | MODERATE | ACTIVE | 11/30 | [Grade by leg: STRONG (OZK) / MODERATE (WAL, KRE Dec-60) / WEAK (KRE Nov-67) - lead token STRONG kept in the Grade cell… |
+| **CHG-RED-044** | BROCK (BRK-32 spec + register escalation li… | STRONG | ACTIVE-CONCEDED | 1/31 | BRK-32 red-team (BROCK-invited 7/27, RED-assigned register). ATTRIBUTION FIRST: the 7-fold day-one escalation line was… |
+| **CHG-RED-054** | Will-direct bank-put book (OZK Nov-20 40P x… | MODERATE | ACTIVE | 12/21 | [Grade by leg: STRONG (OZK) / MODERATE (WAL, KRE Dec-60) / WEAK (KRE Nov-67) - lead token STRONG kept in the Grade cell… |
 | **CHG-RED-055** | Self - RED-FT-11 v1.1 classifier (FLOW bran… | MODERATE-STRONG | ACTIVE | 12/15 | The FLOW branch is a shape test that a haven bid reproduces; BOND measured the buyback bid at ~30pct of new long-bond D… |
 | **CHG-RED-057** | PROME and fleet working model - AI funding… | MODERATE | ACTIVE | 12/4 | CURRENT [S70 2026-11-26]: MODERATE unchanged, graded early on available evidence (PROME prome-80 task, D:L1206). No qua… |
-| **CHG-RED-058** | TERRY - CRWV card (GATE-TERRY-CRWV-AIFIN-01… | STRONG | ACTIVE | 12/4 | Card void (card :26, :114) and post-entry kill (:77) key on the loan launching AND PRICING, with no at-or-inside-talk q… |
 | **CHG-RED-059** | OTTO - V4 Subprime collateral (10-D panel),… | STRONG | ACTIVE | 12/16 | The YoY pairs the SAME deal one year apart, so every pair is also 12 months older (panel_10d.py L238); it removes calen… |
 
-*Generated from canon 2026-12-01 by `scripts/status_mirrors.py`: 59 rows, 7 open, 52 RESOLVED*. Do not hand-edit between the markers; `boot.py` §④ lists the open set live.*
+*Generated from canon 2026-12-02 by `scripts/status_mirrors.py`: 59 rows, 6 open, 53 RESOLVED*. Do not hand-edit between the markers; `boot.py` §④ lists the open set live.*
 <!-- /GEN:challenges -->
 
 **Live notes [prose — not a claim about the TSV; resolved-row notes folded S70]:**
 - **CHG-RED-027** — **DETERIORATION 10/22** on the letter (E3: inflows $73.7M > reductions $18.8M; NPAs up $52.9M). 76% of inflows = one already-substandard $56.0M loan; ex-loan = CLEARING. Re-review EGBN Q4; any single-name clause written before that print, binary scoring (ML-303, ML-334)
-- **CHG-RED-044** — Conceded S28b; E3b validation claim withdrawn S50; BRK-32 final leg 11/30
-- **CHG-RED-054** — S62 11/10: OZK leg MODERATE by the pre-stated rule (OZK-09 STUCK); re-review 11/30. RED grades reasoning only; dispositions are Will's
+- **CHG-RED-044** — Conceded S28b; E3b validation claim withdrawn S50; S75 12/02: BROCK held BRK-32 STUCK with Cliffwater named (RED's read adopted); carried to 1/31/2027 until the coverage amendment is encoded
+- **CHG-RED-054** — S75 12/02: Nov legs out of the money on the underlying (OZK 47.93 [11/20] vs 40; KRE 70.35 [11/27] vs 67); position outcomes not in FORGE, not inferred; MODERATE; Dec legs re-review 12/21. RED grades reasoning only; dispositions are Will's
 - **CHG-RED-055** — precedence half CLOSED (BOND 10/29); FLOW half STANDS, untested by three FUNDAMENTAL windows; re-review 12/15 or the first FLOW window
-- **CHG-RED-057** — S70 11/26 MODERATE, graded early; 10-Q unfiled; re-review 12/04
+- **CHG-RED-057** — S70 11/26 MODERATE, graded early; 10-Q unfiled; re-review 12/04 (inputs since: the FT 'OpenAI struggles to close $20B' headline, title only; The Information's 30–40% Blackwell rent cut, one unnamed source)
+- **CHG-RED-059** — S75 12/01 STRONG: OTTO V4's 57 of 57 is mostly loan aging; OTTO disposes; re-review 12/16 after the 12/15 SDART/BLAST 10-Ds
 
 ---
 
 ## TOP ADVERSARIAL PRIORITIES (live queue = `SCRATCH.md` § NEXT SESSION; dated headline only, 2026-11-26)
 
 1. ✅ **Fri 11/27 items done S71 11/29:** VX-RED-006 CORRECT · FT-11 11/18→11/25 FUNDAMENTAL · SKEW exit 0 of 4. Armed: BB 11/27 cell (decoupling test) and FT-11 11/19→11/27, both ~Mon 11/30.
-2. 🟡 **11/30:** CHG-044, CHG-054, CHG-027 close-vs-carry · **12/04** payrolls → next discretionary re-derivation (ledger in § CURRENT ASSESSMENT) and CHG-057 (Nvidia 10-Q deadline).
-3. 🟡 **12/09** FOMC · **12/10** Nov CPI (RED-28) · **12/15** CHG-055, RED-31 · **12/31** RED-25/26/27/30 (⚠️ RED-27's HY <3.95 line is 19bp above the 3.76 high [11/20]) · ~1/28 EGBN Q4.
+2. ✅ **11/30 items done S75 12/02:** CHG-044, CHG-054, CHG-027, CHG-058. 🟡 **12/02** SOFR 12/01 (SRF plumbing reading) · **12/03** CoreWeave loan pricing (TERRY) · **12/04** payrolls → next discretionary re-derivation (ledger in § CURRENT ASSESSMENT) and CHG-057 (Nvidia 10-Q deadline).
+3. 🟡 **12/09** FOMC · **12/10** Nov CPI (RED-28) · **12/15** CHG-055, RED-31 · **12/16** CHG-059 (OTTO) · **12/21** CHG-054 Dec legs · **12/31** RED-25/26/27/30 (⚠️ RED-27's HY <3.95 line is 19bp above the 3.76 high [11/20]) · ~1/28 EGBN Q4.
 4. 🟡 Owed: FT-11 second-path scanner (ML-RED-336) · ledger staleness on WATCHLINES, OUTCOME_SPEC, VX headers · CRL-29 window ruling to CARL by 1/20/2027 (deferred S71, S73) · Florida flood case WRITTEN S73 11/30 (test ~1/29/2027).
 5. 🟢 Charter at 58.5% of the 50,000 B desk ceiling (WQ-701); the 10/28 ruling A stands. State-token draft (PR#7, 10/1) CLOSED UNNEEDED S70 → `MAINTENANCE.md` S70.
 
@@ -115,7 +115,7 @@ Live per-vector weights are `workbook/VX.tsv` (14 live vectors; VX-RED-021 flipp
 ## PREDICTIONS SCORECARD — pointer only (canonical: `workbook/PREDICTIONS.tsv`)
 
 <!-- GEN:tally -->
-**TALLY 2026-12-01 (generated off canon TSV, 31 rows): 14 CORRECT / 11 WRONG / 6 ACTIVE (RED-25 2026-12-31; RED-26 2026-12-31; RED-27 2026-12-31; RED-28 2026-12-10; RED-30 2026-12-31; RED-31 2026-12-15).**
+**TALLY 2026-12-02 (generated off canon TSV, 31 rows): 14 CORRECT / 11 WRONG / 6 ACTIVE (RED-25 2026-12-31; RED-26 2026-12-31; RED-27 2026-12-31; RED-28 2026-12-10; RED-30 2026-12-31; RED-31 2026-12-15).**
 <!-- /GEN:tally -->
 
 Last resolutions: RED-29 WRONG 11/12 · RED-23 CORRECT 11/06 · RED-04 CORRECT 10/01. History and the 10/01 tally note → the S70 fold file.

@@ -5,6 +5,13 @@ Reverse-chronological log of **structural** changes to RED's docs, folders, sche
 ---
 
 
+## S75 — 2026-12-02 00:5x ET (from `date`; WSL, Claude Code Opus 5.5; Will's "work on what is still owed")
+
+- **Trigger:** MEMORY.md at 75.2% of the 32,550 B read cap (rotation owed since S73); board_log append refused at boot (would reach 82.1%); basis_check drift on `scripts/corrections_boot_check.py`.
+- **What changed:** (1) MEMORY.md lines 7-21 (Analytical Findings, the 6/10 Calibration Record) moved VERBATIM to `archive/MEMORY_rotation_2026-12-02.md` (2,822 B, crc32 1132694880, verified on the archive slice); MEMORY.md 24,477 → 22,486 B (69%); one lesson line kept as a pointer, one new lesson (same-pool YoY holds the calendar, not the age). (2) board_log rotated twice at boot to `archive/board_log_pre-2026-11-18.tsv` and `archive/board_log_pre-2026-11-19.tsv`; live 59.9%. (3) BASIS re-attested after reading the diff (f5638060c6, DAEDALUS wording-only, no verdict change). (4) New read-only research script `research/2026-12-01_otto_age_match.py` (an artifact of CHG-RED-059, not a boot tool). (5) NEXUS brief vS74 rotated verbatim to `reports/2026-12-02_NEXUS_BRIEF_vS74_rotated.md`.
+- **Files:** `MEMORY.md`, `archive/MEMORY_rotation_2026-12-02.md`, `board_log.tsv`, `archive/board_log_pre-2026-11-1{8,9}.tsv`, `registry/basis-hashes.json`, `research/2026-12-01_otto_age_match.py`, `NEXUS_BRIEF.md`, `reports/2026-12-02_NEXUS_BRIEF_vS74_rotated.md`.
+- **Boot-impact:** none to the step set or order.
+
 ## S70 — 2026-11-26 11:5x ET (from `date`; laptop, PROME prome-80 task in Will's window)
 
 - **Trigger:** PROME task items 1 and 4; DAEDALUS wiring-17 run 5 packet (11/25); DAEDALUS FLEET_MAP 11/18 (STATUS 78% then 90% of the read cap; PR#7 state-token draft unwritten since 10/1).
