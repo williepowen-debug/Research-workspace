@@ -24,7 +24,7 @@
 
 ## Next trigger
 
-Will's first window, or a PROME spawn. Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027-01-04. Route-map edit: DOCKET line 1388, PROME's, pending. Precedence question: WILL_QUEUE 816, OPEN.
+Will's first window, or a PROME spawn. Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027-01-04. Route map: QUBE is on `AGENTS/_NETWORK.md` (PROME, a03f2b80e2; DOCKET line 1388 RESOLVED). Precedence question: WILL_QUEUE 816, OPEN.
 
 ## BOTTOM LINE — 2026-12-02 (build)
 
