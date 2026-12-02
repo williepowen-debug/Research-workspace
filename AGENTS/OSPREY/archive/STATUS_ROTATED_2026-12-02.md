@@ -13,3 +13,7 @@ The 11/30 PM block of `STATUS.md`, moved VERBATIM to keep STATUS under the 32,55
 6. **§12 falsification check (11/30):** no kill or re-arm fired: C1 2/30 (leg A 2/14, earliest 12/12) · C2 19/30 (re-kill 12/11) · C3 killed, 55/21 from RIO 10/6 · §2 theater clock NOT running · §3 BRENT-owned · §5 re-read by 12/27.
 
 ---
+
+## Second move 2026-12-02 (osprey-1202): the 11/30 feed/sweep line, VERBATIM. crc32 2194866285
+
+- **Feed / sweep (11/30):** `strike_feed.py` 42 rows (NONE 40 incl. WEAK 2, NOT_READ 1 = Palaemon 23–29 Nov, read by hand with 16–22 Nov, MATCHED 1 = Nurlino, true duplicate); every MATCHES row read by hand; all 42 dispositioned. EN/RU name-free queries for 11/30: none in geography (search returned 2025 items). +0 rows. **Mark 11/15 → 11/29 BOUNDED.** KB-332, KB-333.
