@@ -1,0 +1,80 @@
+{
+ "20261015": {
+  "url": "https://cdn.finra.org/equity/otcmarket/biweekly/shrt20261015.csv",
+  "status": 200,
+  "bytes": 2743335,
+  "sha256": "5a9920a8b271ad0bc24aa84257a1dd23c94e126104b6017c99c36f510476b59e",
+  "retrieved_at": "2026-12-02T17:1x-05:00",
+  "USO_rows": [
+   {
+    "accountingYearMonthNumber": "20261015",
+    "symbolCode": "USO",
+    "issueName": "United States Oil Fund, LP",
+    "issuerServicesGroupExchangeCode": "E",
+    "marketClassCode": "ARCA",
+    "currentShortPositionQuantity": "12404590",
+    "previousShortPositionQuantity": "10437989",
+    "stockSplitFlag": "",
+    "averageDailyVolumeQuantity": "4217181",
+    "daysToCoverQuantity": "2.94",
+    "revisionFlag": "",
+    "changePercent": "18.84",
+    "changePreviousNumber": "1966601",
+    "settlementDate": "2026-10-15"
+   }
+  ]
+ },
+ "20261030": {
+  "url": "https://cdn.finra.org/equity/otcmarket/biweekly/shrt20261030.csv",
+  "status": 200,
+  "bytes": 2745352,
+  "sha256": "ec19325a888e992e977538d7d2d0691fd32f5709e0c77ec6a1bbdeb11d007f22",
+  "retrieved_at": "2026-12-02T17:1x-05:00",
+  "USO_rows": [
+   {
+    "accountingYearMonthNumber": "20261030",
+    "symbolCode": "USO",
+    "issueName": "United States Oil Fund, LP",
+    "issuerServicesGroupExchangeCode": "E",
+    "marketClassCode": "ARCA",
+    "currentShortPositionQuantity": "13933375",
+    "previousShortPositionQuantity": "12404590",
+    "stockSplitFlag": "",
+    "averageDailyVolumeQuantity": "5386628",
+    "daysToCoverQuantity": "2.59",
+    "revisionFlag": "",
+    "changePercent": "12.32",
+    "changePreviousNumber": "1528785",
+    "settlementDate": "2026-10-30"
+   }
+  ]
+ },
+ "20261113": {
+  "url": "https://cdn.finra.org/equity/otcmarket/biweekly/shrt20261113.csv",
+  "status": 200,
+  "bytes": 2742509,
+  "sha256": "ab6ee0440dc0deaa3f5a7596555704e84f077b25395a5bbda8a97eac67de0461",
+  "retrieved_at": "2026-12-02T17:1x-05:00",
+  "USO_rows": [
+   {
+    "accountingYearMonthNumber": "20261113",
+    "symbolCode": "USO",
+    "issueName": "United States Oil Fund, LP",
+    "issuerServicesGroupExchangeCode": "E",
+    "marketClassCode": "ARCA",
+    "currentShortPositionQuantity": "10839362",
+    "previousShortPositionQuantity": "13933375",
+    "stockSplitFlag": "",
+    "averageDailyVolumeQuantity": "5468432",
+    "daysToCoverQuantity": "1.98",
+    "revisionFlag": "",
+    "changePercent": "-22.21",
+    "changePreviousNumber": "-3094013",
+    "settlementDate": "2026-11-13"
+   }
+  ]
+ },
+ "not_yet_published": {
+  "20261126_class_probes": "403 for 20261125, 20261126, 20261127 (and 20261031, 20261114, 20261128 naming probes) at 2026-12-02 17:1x EST; end-November settlement normally publishes about 12/09"
+ }
+}

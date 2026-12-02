@@ -42,10 +42,23 @@ Prices [EST vendor, yfinance, not settles; daily closes 12/02 read 17:02 EST]: U
 
 | | Base case | Basis |
 |---|---|---|
-| What USO is | WTI front-month futures, rolled monthly, **not Brent**. The Gulf premium sits mostly in Brent (Brent−WTI about 9.5) | Issuer structure (README); holdings and roll dates NOT read today |
+| What USO is | WTI front-month futures, rolled monthly, **not Brent**. The Gulf premium sits mostly in Brent (Brent−WTI about 9.5) | Issuer holdings 12/01, read 12/02 17:1x EST (below) |
 | Near term (to 12/05) | USO tracks WTI inside about 84–89, i.e. USO about **140–148** [EST via the ratio], the "premium holds" path (about 45%) | BRENT THESIS 12/02 forward view |
 | Roll | Backwardation gives a **roll tailwind of about 1.4% a month** while the curve keeps its shape: each roll sells the dearer expiring month and buys the cheaper next | Curve above |
 | The real bet in holding USO | The curve already prices a fade (WTI December 2027 at 74.34). USO gains if the premium **outlasts** what the curve expects (roll plus spot); it goes roughly flat if spot fades along the curve, and loses on a faster fade (deal, Hormuz normalising): WTI 80 ≈ USO 133 [EST] | Arithmetic |
 | Upside | A confirmed Gulf loss: Brent leads; WTI follows less if the US stays long crude, so USO lags Brent on a Gulf-only event | Brent−WTI widening 12/01–12/02 |
 
-Gaps: issuer holdings and roll window not read; the `observations.tsv` series is stale (last real data 10/19); October 15 short interest ungraded. **No expiry or position content here (USER.md); positions → FORGE.**
+**Issuer and FINRA update, 12/02 17:1x EST [CONF primary; `research-2026-12-02_holdings/`, rows in `observations.tsv`]:**
+
+| Item | Value |
+|---|---|
+| Holdings 12/01 | WTI January (CLF7) 14,772 contracts, $1,276.4M, **64.7%** of NAV; WTI February (CLG7) 3,745, $319.2M, **16.2%**; total return swaps on WTI indices (Macquarie 6.95%, SocGen 6.36%); the rest T-bills, money market and cash as collateral |
+| Oil exposure | futures plus swaps about $1,858M on NAV $1,973.3M ≈ **94%** [own arithmetic] |
+| Roll | **under way:** about 80/20 January/February by contracts at 12/01. On 12/01 settles the roll sells 86.41 and buys 85.23, about **+1.4%** roll gain. Completion date not stated by the issuer |
+| NAV / price | NAV 143.79 (12/01, +6.69); market 143.55; premium −0.15% |
+| Shares outstanding | **13,723,603** (12/01) against 12,323,603 (10/19): +1.40M, +11.4% since October; **net redemption of 800,000 shares on 12/01** (holders cashing in on the jump) |
+| Short interest (FINRA) | 9/30 10.44M → 10/15 **12.40M** (+18.8%) → 10/30 **13.93M** (+12.3%, the high) → 11/13 **10.84M** (−22.2%; days to cover 1.98). End-November settlement not yet published (403 at 17:1x; normally about 12/09) |
+
+Reading: shorts covered about 3.1M shares between 10/30 and 11/13 and remain large next to a fund of about 13.7M shares (different dates, so no ratio is claimed). No squeeze claim follows: no current loan or borrow data was read.
+
+Gaps: borrow fee and availability not refreshed (last 10/20); options chain not read; end-November short interest pending. **No expiry or position content here (USER.md); positions → FORGE.**

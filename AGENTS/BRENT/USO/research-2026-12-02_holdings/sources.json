@@ -1,0 +1,9 @@
+{
+ "retrieved_at": "2026-12-02T17:1x-05:00",
+ "issuer_api": "uscfinvestments.com public page API (api_url_v2 dailyprice/USO and holding/USO/full, the same public client token the fund page uses; token neither printed nor saved), as in the 10/20 report",
+ "files": [
+  "issuer-dailyprice-2026-12-01.json",
+  "issuer-holding-full-2026-12-01.json",
+  "finra-USO-2026-10-15_to_11-13.json"
+ ]
+}
