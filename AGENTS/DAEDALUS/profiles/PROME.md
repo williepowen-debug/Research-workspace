@@ -1,46 +1,134 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L4/M. Trigger: FIRED; the November 9 NOW migration defeats the body, whole refresh owed. Detail: `runs/2026-11-16_PR10/reader_A.md` § PROME (e).
+# Agent Profile — PROME
 
-> **Δ 2026-11-02 — bounded review through c61f89016 (11:00:06 EST); L4/M retained.** Latest owner spine audit is #18 October 29; the old October 23 checkpoint is superseded. November 2 spine sweep completed with four routed findings and explicit coverage limits, without zero-own-rule/L5 clearance. Helm remains retired; Deck paused. L911 repair already delivered and production view regenerated through normal owner operations; final reconciliation is PROME-owned. Supersedes earlier deltas only on these verified facts. Body vintage/triggers unchanged; no whole refresh. Evidence: `runs/2026-11-02_PRODUCTION_REVIEW_READER_A.md`.
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-# PROFILE — PROME (coordinator / chief of staff)
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `PROME/CLAUDE.md`, `PROME/BOOT.md`, `PROME/CLOSEOUT.md`, `PROME/STATUS.md` · by head and structure: `SCRATCH.md` (header, section list), `DOCKET.tsv` (header, L247, L1345, line count), `GATES.tsv` (header, every row's id, state lead and last_checked), `GATES_README.md`, `WILL_QUEUE.md` (header, section list, :44, :67), `AUTONOMY.md` (sections, change-log tail), `ROSTER.md` (sections, PROME row), `COMPLETION_SPEC.md`, `ORCHESTRATION_PLAYBOOK.md`, `SYSTEM.md`, `BOOT_MODULES.md`, `CLOSEOUT_PROCEDURES.md`, `ACTIVE_DECISIONS.md` (index head), `MACHINE_LOCAL.md`, `HANDOFF.md`, `HANDBOOK.md`, root `HEARTBEAT.md` (header, sections), `state/CALENDAR.md` head, `registry/READS.tsv` (header and every PROME row), `tools/prome_gate.py` (docstring, check functions), `tools/spine_audit.workflow.js` (pair set), `tools/hooks/git_guard.py` head · listed only: `tools/` (262 files), `state/`, `registry/`, `.claude/`, `inbox/`, `archive/`, `reports/`, `proposals/`, `plans/`, `experiments/`, `themes/`, `codex/`, `KERNEL/` not opened.
+**Staleness:** refresh when ANY fires — (T1) the `PROME/CLAUDE.md` `## ` section list changes (today: Identity · Boot Sequence · What You Own · Ask First / Do Not Do Autonomously · Session Process Controls · Handoff Requirement) · (T2) the set of PROME `whole` boot reads in `registry/READS.tsv` changes (today: `USER.md`, `PROME/BOOT.md`, `PROME/SCRATCH.md`, `PROME/state/CALENDAR.md`, `PROME/STATUS.md`, `HEARTBEAT.md`, `PROME/inbox/*.md`) · (T3) the `BOOT.md` numbered step list 0 to 9 changes in title · (T4) the spine-audit pair set changes, `HANDOFF.md` or `HANDBOOK.md` loses its RETIRED head, or `AGENTS/PROME/` appears · day clock: 60 days.
+*Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && R=${REV:-HEAD} && echo "T1 $(git show $R:PROME/CLAUDE.md | grep '^## ' | cut -c4-30 | tr '\n' '|')" && echo "T2 $(git show $R:PROME/registry/READS.tsv | awk -F'\t' '$1=="READ" && $2=="PROME" && $4=="whole"{print $3}' | tr '\n' '|')" && echo "T3 $(git show $R:PROME/BOOT.md | grep -oE '^[0-9]+\. \*\*[^*]{0,24}' | tr '\n' '|')" && echo "T4 $(git show $R:PROME/tools/spine_audit.workflow.js | grep -E "^  \['" | tr -d " []'" | tr '\n' '|') retired=$(for f in HANDOFF.md HANDBOOK.md; do git show $R:PROME/$f | sed -n '1,3p' | grep -oiE 'retired' | head -1; done | tr '\n' ',') agents_prome=$(git ls-tree $R AGENTS/PROME | wc -l)"`
+*Values at cutoff:* T1 = the six headings above · T2 = the seven paths above (HANDOFF's row reads `RETIRED-2026-11-09`) · T3 = 0 repo state · 1 Retired (WQ-658 A) · 2 SCRATCH · 3 ACTIVE_DECISIONS · 4 STATUS · 5 market-data gate · 6 conditional reads · 7 declare · 8 report · 9 proposals · T4 = nine pairs (root+PROME CLAUDE · BOOT+CLOSEOUT · STATUS+SCRATCH · ACTIVE_DECISIONS+HEARTBEAT · GIT_COORDINATION+SYSTEM · HANDOFF+AUTONOMY · MACHINE_LOCAL+COMPLETION_SPEC · boot+closeout skills · CLOSEOUT_PROCEDURES+BOOT_MODULES), retired=retired,RETIRED, agents_prome=0.
 
-> **⚠️ STALE — trigger verified 2026-10-21:** named calendar/content/owner-state trigger fired; see the per-desk trigger table in PR8. Backlog disposition checkpoint October 25; accepted whole-refresh order/scope (~October 29 cohort where assigned) and prior body vintage unchanged. Current verified delta: Spine audit run16 completed October 15; prior overdue-since-September 27 claim withdrawn. Helm retired WQ461 and Deck paused WQ460 October 19. L5 zero-own-rule ledger not re-adjudicated. Declared read cap rc0, rotation0. Profile September 3 body stale; bounded delta only. Source/evidence: `upgrades/PRODUCTION_REVIEW_2026-10-21.md` and its named reader companion. This annotation supersedes conflicting current-state claims below only on these inspected facts; no whole-profile refresh or grade change is established by the annotation.
+---
 
-> **Owner-response follow-through October 3:** CONSUMED. Five source/local gaps verified repaired at observed bytes, S3 CARRIED, S4 WQ381. Changed generated Helm/Deck action checked; hosted UNKNOWN; owner closeout a2009b1ff and publication07d7806de recorded, declared post-read fixes unreviewed. Full current dispositions at `upgrades/PROME_SWEEP_2026-10-03.md` opening; no grade/body/whole-sweep clock change.
+## 1. Identity
 
-> **TARGETED judgment review 2026-10-03 — bounded package COMPLETE; whole sweep PARTIAL:** seven supported findings (O-NEW-1–3, S1–S4), two readers plus post-blind challenge. Current Helm/Deck semantics, 12 mirror rows, spine, rebase receipts and nine closure chains inspected; hosted content and complete historical consumer receipts UNKNOWN. Full result `upgrades/PROME_SWEEP_2026-10-03.md` and reader companion. Grade remains **L4 / M, assessed October 1**; full-body vintage remains September 3 and full-sweep last_run September 8. September 8 findings were repaired September 9, not reopened.
-
-> **HISTORICAL targeted judgment-tail review 2026-09-08:** current grade **L4 / M**, reverting the conditional L5 at its registered confirm read. Five current repairs O1/O2/O3/S1/S2 and per-leg verdict → `upgrades/PROME_SWEEP_2026-09-08.md`; hosted pages UNKNOWN, local rendered defects verified. Prior §5 body findings below are September 3 history unless reverified there. This annotation changes the grade/findings summary, not the full-body vintage.
-
-**Built:** 2026-07-28 (4-reader audit) · **Body vintage: 2026-09-03** (full refresh; supersedes the 7/28 body + its 9/1 STALE banner) · **Method:** 1-reader Mode-A fan-out, read-only (evidence store = `profiles/PROME_REFRESH_2026-09-03_READER_REPORT.md`; every byte `wc -c` at HEAD `658e6cd3b`, every claim file:line or hash, confidence tokens per PROME's own `CLAUDE.md:77`) synthesized by DAEDALUS · **Class:** Meta · **Home:** repo-root `PROME/` (NOT `AGENTS/` — deliberate; the `AGENTS/PROME/` regression regrew twice and is gated).
-**Refresh triggers (file-readable):** any commit touching `PROME/BOOT.md` or `PROME/CLOSEOUT.md` that changes a step count · `registry/READS.tsv` PROME whole-read rows ≠ **7** · `prome_gate.py` check-family count ≠ **22** · GATES.tsv step-3 design landing (DOCKET L256) · HEARTBEAT re-base #11 (DOCKET L257). **Day clock: 21d → 2026-09-24.** ⚠️ **The 9/1 trigger "spine re-base 8/20" was a phantom** — no commit touches BOOT/CLOSEOUT/CLAUDE/SYSTEM on 8/20; only HEARTBEAT re-based that day (`cf3a0d5bf`). The real spine events were the 8/9 CLOSEOUT prune (`b2ada2fa0`) and the 8/29 runner day; the clause above names things git can see.
-
-## 1. What it is (charter, in its own shape)
-Chief of staff, not universal analyst: prioritization, decision rails, state files, operational tasking, Will-facing synthesis; signal routing is WALTER's. Runs live near-daily — **1,491 commits touching `PROME/` since 7/28**, the fleet's highest change rate. Since 7/28 it has also become: the **enforcer** (`prome_gate.py`, 22 scripted check families at boot and closeout, run LAST at closeout), the **Kernel/Gate C acceptance custodian** (94 `KERNEL/` commits; Sitting 2 convened and closed clean 9/2; additions-only, exact pathspecs), the **Will-facing publisher** (THE HELM: `will_handbook.py` + `HANDBOOK.md` + `BRIEF.md`; standalone Desk-brief RETIRED), and the desk that **declares its own boot perimeter** (`registry/READS.tsv`, 8/31). Everything downstream consumes PROME; Will reads HEARTBEAT and THE HELM directly. **Current grade: L4 conf M at the 9/8 judgment-tail sweep. Historical 9/3 grade was L5/M pending this confirm read; current verdict and repairs are in the targeted annotation above.**
-
-## 2. File anatomy — where the richness lives (MEASURED 2026-09-03)
-| Layer | Surfaces (bytes) | Character |
+| Field | Value | Evidence |
 |---|---|---|
-| **Auto-injected** | `CLAUDE.md` 11,012 (95 ln) — Boot steps 1–2 · Ask-First · **Spawn-tier block :57-61** (mirrors AUTONOMY, "AUTONOMY is not boot-read and this file is") · **Session Process Controls :74-80** (WQ-140: `measure.py` sole byte source · confidence tokens · two-correction stop · pre-edit cold read) | No longer thin — a rule-bearing surface |
-| **Protocol spine** | `BOOT.md` 17,890 (124 ln; steps 0–9, Conditional Modules ×11, 14 memory embeds) · `CLOSEOUT.md` 30,038 (174 ln; tiers Bounce/Light/Standard/Heavy, 11-row symmetry table, 16-row write-back contract, Chunks 1–4, gate LAST) · `.claude/skills/{boot,closeout,coldread,reconcile,spineaudit}` (8/29 runners = ordered indexes; **layering rule: manuals own rules, skills own sequence; a manual step absent from its runner is a defect both directions**) · 4 harness hooks (`git_guard` = lint NOT boundary · `prompt_clock` · `forge_validate` · banner) | BOOT = the FAST surface, fenced: "new fleet-wide checks go in the SCRIPT, not this prose" |
-| **Boot whole-reads (READS.tsv, 7)** | USER 4,126 · BOOT 17,890 (55%) · HANDOFF 22,503 (**69%, unmetered**) · SCRATCH 16,432 · ACTIVE_DECISIONS 17,325 · STATUS 24,171 (**74.3%, 241 B under its own trigger**) · HEARTBEAT 23,799 (73%) — **Σ 126,246 B = 3.9 budgets** + ~52 KB auto-injected. `read_cap_check --agent PROME` sees **1 of 7**. | Per-surface clean; no total exists (the "per-surface budget with no total" question NEXUS also raised) |
-| **Decision rails** | `DOCKET.tsv` 255,948 (251 rows × 6; **append-only, cited by PHYSICAL LINE NUMBER**, tombstones in place) · `GATES.tsv` 51,849 (20 rows: 18 LIVE; two-step split 9/3; **state cell = lead token + ≤220 chars + `hist→GATES_STATE_HISTORY`**; step 3 = a DESIGN, L256) · `WILL_QUEUE.md` 71,327 (Will's actor ledger; row-before-the-ask) · `ACTIVE_DECISIONS.md` 17,325 · `ROSTER.md` 34,725 (**107%, conditional read, undeclared**) | Consumed by script (`check_gates_tsv`, `check_docket_overdue`, `check_will_queue`); the VIEW of DOCKET is SCRATCH's calendar (→ `scripts/docket_view.py`, PROME's flip pending) |
-| **Live state** | `state/ORCH_LOG.tsv` **114,667 B = 352%, +97% in 3 days, no rotation rule, WALTER scoped-reads it every boot** · `HEARTBEAT.md` (root, hot; Am. chain, re-base #11 docketed 9/4) + `HEARTBEAT_COLD.md` 55,776 (grep-mode) · `SCRATCH.md` · `HANDOFF.md` (5 entries, crc rotation per block) · `registry/READS.tsv` 29,284 (no byte column on purpose) | The silent-rot candidate is ORCH_LOG (§5 T5) |
-| **Governance** | `SYSTEM.md` 24,596 (Boot Trust Stack + Mirror Map :46-65) · `AUTONOMY.md` 10,086 · `COMPLETION_SPEC.md` 8,329 (8/13: delivery = dated outbox memo) · `ORCHESTRATION_PLAYBOOK.md` 43,558 (two-tier orchestrated-desk model §L203, stamp 8/10 = ride-under) · `ORCHESTRAL_LAYER_DESIGN.md` 15,653 (stamp 7/1, oldest; retirement-eligible test) · `GIT_COORDINATION.md` · `MACHINE_LOCAL.md` | Mirror Map still load-bearing for any cross-agent change |
-| **Tools** (`tools/`, 12 + hooks) | `prome_gate.py` 42,160 (BOOT :60 · CLOSEOUT :36) · `will_handbook.py` / `will_brief.py` (Standard+) · `fleet_dashboard.py` · `commit_check.py` (every commit, CLOSEOUT :121) · `reads_check.py` 45,998 (**invoked only by WALTER, never by PROME's own boot**) · `measure.py` (rule only, no step) · `recurrence_rate.py` (no invocation site) · `spine_audit.workflow.js` (16 files / 8 pairs incl. the runners) · `gates_step2_rotation_2026-09-03.py` (one-shot) | Wired above fleet norm; two tools unwired (§5) |
-| **Flow / record** | `inbox/` 2.86 MB (sole delivery surface; 471 processed; 4 unprocessed = tonight's DAEDALUS packets) · `proposals/` 76 ruling records · `codex/` = the live RAV cross-vendor lane (no longer dormant) · `archive/` 10.2 MB / 168 entries (66 HANDOFF rotations, 17 HEARTBEAT snapshots; `HANDOFF_2026Q2.md` frozen 8/7, **no longer a boot read**) | |
+| Role | chief of staff: coordination, decision rails, Will-facing synthesis, repo implementation; not a market-domain analyst | CLAUDE:10 |
+| Class | Meta (FLEET_MAP); ROSTER "Coordinator / chief of staff" | ROSTER:47 |
+| Home | repo-root `PROME/`; `AGENTS/PROME/` absent at cutoff and migrated away if it reappears | CLOSEOUT:35; `git ls-tree` empty |
+| Not owned | signal routing (WALTER), trade construction (TERRY), domain judgment (desks) | root CLAUDE.md § How The System Works |
+| Will-facing surface | chat brief (BOOT step 8) and the NOW page; Helm RETIRED (WQ-461), Decision Deck RETIRED (WQ-693) | BOOT:72; STATUS:3; BOOT:53 |
+| Other duties | Gate C Kernel custodian (root CLAUDE.md); FORGE mirror owner; librarian of two theme homes (ELLISON, ASCL) | STATUS:70-71 |
 
-## 3. How it expresses the meta-dimensions (its own forms)
-- **Conformance checking:** `prome_gate.py` boot + closeout (22 families; BLOCK vs ADVISE preserved; rc=1 only on BLOCKING) · spine audit every ≤7 d (#11 8/29; 8 pairs / 16 files incl. runners; 8th reader samples DOCKET) · `.claude` parity · `commit_check` wrapper · `coldreader` agent + `/coldread` as the standing second reader (T3 of the 7/28 audit — LANDED; WQ-165 two-read stop 9/3).
-- **Records / learning:** rails-as-ledgers with honest per-row dates; `WILL_QUEUE.md` as the operator ledger; `state/ORCH_LOG.tsv` as the touch ledger (feeds the DAEDALUS coordination scorecard); ruling records in `proposals/`; 40 PATTERNS rows since 8/1 cite PROME.
-- **Falsification analog:** blind cold read before any rotation/re-base commit (CLOSEOUT :99; GATES step 2 ran 2 pre-edit + 3 post-edit reads); two-correction stop; `measure.py` as the sole byte source (**breached once this window — §5 T4**).
-- **Delivery:** THE HELM (handbook + brief tab, Standard+ mandatory, regenerated LAST) · HEARTBEAT amendment chain · packets self-committed (carve-out ①) · Kernel views through the registered renderer only.
+## 2. File anatomy (tracked at `46bee4f26c`)
 
-## 4. DO-NOT-TOUCH (verified design decisions, not debt)
-1. **Root-level placement** (`AGENTS/PROME/` must not be recreated; gated). 2. **DOCKET-wins-on-drift; append-only; cited by physical line** — reordering breaks every `L<n>` consumer. 3. **AUTONOMY tiers**, mirrored into `CLAUDE.md:57-61` with the reason. 4. **HEARTBEAT re-base + amendment ritual**, now hot/cold + crc + cold read; `check_heartbeat_chain` counts the `> **AMENDMENT #N` heading form — a style change disarmed it once (8/4). 5. **codex lane = the live RAV lane** (was "dormant" 7/28). **New 9/3:** 6. **GATES state cell = lead token + ≤220 chars + hist pointer**; `will_handbook.py:468` string-searches it. 7. **`BOOT.md` `Read`-directive lines ARE the symmetry contract** — `check_symmetry` harvests backticked names on lines containing "Read"; rewording a step can silently drop a surface. 8. **SCRATCH `Pending Will:` label** is parsed by the dashboard. 9. **`board_scan --advance` runs INSIDE `prome_gate boot`** — one gate invocation per boot (error #81). 10. **Kernel accepted events / rejected receipts are additions-only; views only via the registered renderer.** 11. **`PROME/.claude/` shadows root `.claude/`** for launches from `PROME/`; parity is a gate check, not a symlink. 12. **STATUS Next Best Action is a FROZEN pointer banner** — re-enabling is a Will ruling. 13. **READS.tsv has NO byte column on purpose.** 14. **`HANDOFF.md` Archive line stays ONE pointer.** 15. **`git_guard.py` is lint, not a boundary** — never cite it as enforcement. **Struck:** #5 of 7/28 (`HANDOFF_2026Q2.md` boot-read) — GONE, fixed.
+| Folder | Files | Bytes | Role |
+|---|---:|---:|---|
+| (root) | 26 | 4,496,339 | charter, BOOT/CLOSEOUT + companions, STATUS, SCRATCH, rails, governance docs |
+| `tools/` | 262 | 3,525,406 | gate, generators, checkers, `hooks/` (6), `tests/` (203) |
+| `state/` | 16 | 4,408,245 | ORCH_LOG 3,388,832 B, CALENDAR (generated), argus baseline/review, board cursor |
+| `registry/` | 6 | 3,428,318 | READS.tsv 199,184 B, WQ_LEDGER (sealed, crc), corrections receipts |
+| `.claude/` | 10 | 70,349 | 4 agents (anvil, argus, coldreader, desk), 5 skills, settings |
+| `inbox/` | 3,084 | 15,271,593 | 4 unprocessed top-level packets (12/02), 3,080 in `processed/` |
+| `reports/` | 953 | 31,064,187 | spine audits, reviews |
+| `proposals/` | 448 | 3,592,531 | ruling records (`…-RULED.md`) |
+| `archive/` | 613 | 14,099,184 | rotations, NOW-migration snapshots |
+| `plans/` 108 · `experiments/` 88 · `research/` 64 · `tasks/` 37 · `data/` 36 · `themes/` 34 · `codex/` 14 · `decisions/` 12 · 13 other folders of 1 to 9 files | | | listed only |
 
-## 5. Known tensions + active program (grade-relevant)
-**T1** mirror-heavy × highest change-rate (unchanged; ride-under stamps recur, `CLOSEOUT.md:3` n≥3) · **T2** protocol mass > session capacity — **one 9/3 afternoon session ended without a closeout** (self-reported STATUS :2, folded into the evening close) · **T3** second reader — LANDED (`coldreader`), tension closed · **T4 (new) own-rules-unexecuted, the named L5 blocker class:** 22 scripted families vs **10 self-authored mechanical rules with NO invocation site**, two breached inside the current 21-d window — **R1** GATES cell ≤220 (8/29) vs `GATE-LIQ-079` at **350 chars** (registered 9/3, no check — **PROME 9/3 EVE: a BREACH, not an exception; trimmed in the cold-read-gated GATES pass, clauses rotated verbatim; R1 gained an invocation site in PROME's apply script, prome_gate wiring noted for sweep #2**) · **R4** `measure.py` sole-source (8/30) vs the HEARTBEAT "24,448 B = 75.1%" claim on SCRATCH §5 / DOCKET L257 that **matches no committed vintage** (HEAD 23,799 B = 73.1%, below the trigger — **PROME 9/3 EVE: an in-session PRE-ROTATION size, INFERRED; L257 annotated by `measure.py`; the re-base stands on the <70% stop + the four ≤600 B/§ breaches**) — plus **R19** `reads_check.py` never run by PROME for itself, R15 HEARTBEAT ≤600 B/§ self-declared over on four sections, and the gate's two `MANUAL:` rows printing ✅ unconditionally (PAT-074) · **T5 (new) ORCH_LOG unbounded** — 352% of budget, doubling in 3 days, a cross-agent read (WALTER 9b): **owner = PROME (9/3 EVE), 115,917 B measured, rotation rule registered DOCKET L262 (9/8) — closed-out desks' touches to archive with crc, or a generated in-flight view for WALTER; schema v2 makes the split mechanical** · **T6** three of seven whole boot reads unmetered by `check_byte_budgets` (HANDOFF 69%, BOOT, USER); CLOSEOUT.md 92% read whole at closeout with no manifest leg; ROSTER 107% conditional and undeclared. **Historical 9/3 confirm question — adjudicated FAIL at sweep #2 on 9/8 (report above):** if the class "own rule unexecuted" must be ZERO in the window, R1 alone fails it; if the test is scripted-family execution, every family fired. That adjudication is the sweep's, pre-registered here so it cannot be re-argued at the grade.
+Key sizes: `CLAUDE.md` 28,021 B (80 lines) · `BOOT.md` 23,025 B (98) · `CLOSEOUT.md` 23,154 B (139) · `STATUS.md` 13,642 B (77) · `SCRATCH.md` 32,502 B (66; 48 B under the 32,550 B read cap) · root `HEARTBEAT.md` 23,996 B · `DOCKET.tsv` 2,942,517 B (1,393 lines) · `GATES.tsv` 136,384 B (33 lines, 31 gate rows) · `WILL_QUEUE.md` 348,367 B · `ROSTER.md` 73,258 B · `AUTONOMY.md` 34,623 B · `prome_gate.py` 119,293 B.
 
-## 6. Reading protocol for future DAEDALUS sessions
-Start: `STATUS.md` head + `SCRATCH.md` (★ NEXT SESSION, errors, operator card) + `WILL_QUEUE.md` OPEN table (what Will owes) + `state/ORCH_LOG.tsv` (who is in flight) + `registry/READS.tsv` (what boot actually loads) + `DOCKET.tsv`/`GATES.tsv` by `L<n>` / `gate_id`. On any canon change touching PROME: walk `SYSTEM.md`'s Mirror Map + grep the old token (PAT-068) + check the `Read`-directive symmetry harvest (N7). Never edit anything here — PROME is near-always live; packets only, doorbell on ListAgents. Its self-reports are reliable at the level of what it DID; verify byte figures at the artifact (T4's R4 instance is the counter-example this refresh found).
+| Question | Read |
+|---|---|
+| What PROME is doing now | `SCRATCH.md` (NOW page): § Next, in order :12 · Waiting on :31 · Open with Will :39 (generated) · This session :48 |
+| Standing rules, restrictions, ownership | `STATUS.md` :17-71 |
+| Dated obligations | `DOCKET.tsv` by physical line; view = `state/CALENDAR.md` |
+| Gate state | `GATES.tsv` (rules in `GATES_README.md`) |
+| Decisions owed by Will | `WILL_QUEUE.md` § OPEN :51 |
+| Session account | `memory/YYYY-MM-DD.md` (not in `PROME/`) |
+| Authority | `CLAUDE.md` § Ask First :32-55; `AUTONOMY.md` |
+
+## 3. Per-dimension local representation (Meta form)
+
+| Dimension | Where it lives | Local form |
+|---|---|---|
+| Conformance checking | `tools/prome_gate.py` boot and closeout; own weekly spine audit (`spine_audit.workflow.js`, 9 pairs + DOCKET sampler); ARGUS once per day | rc 0 / 1 BLOCKING / 2 INCOMPLETE (prome_gate:33-35); stamp STATUS:5 |
+| Boot perimeter | `registry/READS.tsv` PROME rows :105-120, :217-232, :328, :428-431, :715-716 | modes `whole` · `scoped` · `summary` · `grep` · `RETIRED-<date>`; ATTESTATION row :105 |
+| Records | DOCKET (append-only), GATES, WILL_QUEUE + sealed WQ_LEDGER, ORCH_LOG, `proposals/*-RULED.md` | one home per fact (CLOSEOUT:54-74) |
+| Delivery | CLOSEOUT step 10: commit → verify-review → push; three states COMMITTED · PUSHED · PUBLISHED | CLOSEOUT:103-127 |
+| Review discipline | WQ-178 read budget, pre-edit cold read, confidence tokens, `measure.py` sole byte source | CLAUDE:63-67 |
+| Spawn authority | three tiers + C1-C13 done-without-asking, WQ-184 due-row wakes, no count cap | CLAUDE:42-53 |
+
+## 3b. Invalidation-surface inventory
+
+PROME has **no market falsification surface**: no thesis, kill tree or predictions ledger of its own (theme homes aside, § 7). A staleness check reads these dated control surfaces instead:
+
+| Surface (file) | What goes stale | Stamp (in-content) | Fired / stale form |
+|---|---|---|---|
+| `PROME/STATUS.md` :5 | weekly spine audit | `**Last spine audit:** 2026-11-25 (21st run` | BOOT step 8 flags it when >7 d (BOOT:74) |
+| `PROME/DOCKET.tsv` | dated obligations | column 1 ISO date per row; state in column 4 | non-terminal state past its date |
+| `PROME/GATES.tsv` | gate mirrors of owner grades | column 7 `last_checked`, column 12 `review_by` | state lead `FIRED-UNEXECUTED` must never leave a session unescalated (CLOSEOUT:66) |
+| `PROME/SCRATCH.md` :9 | NOW page | `**Page last edited:** 2026-12-02 15:48 ET` | disposition line OPEN / RESTART CHECKPOINT / CLOSED OUT (:3) |
+| `HEARTBEAT.md` :2 | regime read | `**Base:** Monday 2026-11-30 … FORTY-SEVENTH base` | >48 h stale in a market week (CLOSEOUT:71) |
+| `PROME/WILL_QUEUE.md` | RECENTLY DONE roll-off | `## RECENTLY DONE (rolls off ~7d)` :67 | rows older than 7 d still listed |
+| DAEDALUS `sweeps/REGISTRY.tsv` PROME Spine row | external judgment sweep | last_run 2026-11-30, cadence 21 d | owned by DAEDALUS, not PROME |
+
+## 4. Deviations from standard (+ why)
+
+| Deviation | Evidence | Verdict |
+|---|---|---|
+| Directory at repo root, not `AGENTS/` | CLOSEOUT:35; root CLAUDE.md | by design |
+| STATUS holds standing material only; current state on the NOW page | STATUS:9 | by design (WQ-658 A); a STATUS-only grader misses current state |
+| Session account in `memory/`, not a desk handoff file; `HANDOFF.md` a stub | CLAUDE:78-80; HANDOFF:3 | by design |
+| GATES, DOCKET, WILL_QUEUE are over the read cap and read by `summary`/`scoped` mode or by gate | BOOT:52; READS:113, :117-118 | by design; DOCKET 2.9 MB and ORCH_LOG 3.4 MB have no rotation rule found in the files read (§ 7) |
+| `prome_gate.py` no longer checks DOCKET overdue rows or boot↔closeout symmetry (retired WQ-578) | prome_gate:20, :1649 | ruled; overdue rows rely on CALENDAR and the spawn slate |
+| WILL_QUEUE says "the gate flags overdue roll-offs" while RECENTLY DONE holds rows back to October | WILL_QUEUE:44, :67; reader A G8 | debt (sweep #5 item, D:L1345) |
+| GATE-ORC-12 mirror cell still at the 10/28 read | GATES:29 | debt (sweep #5 item) |
+| DOCKET L247 dated 2026-09-09, non-terminal | DOCKET:247 | debt (sweep #5 item) |
+| AUTONOMY change-log ends 2026-11-17 (WQ-709); the 11/27 dark-desk grant not logged | AUTONOMY:116 | debt per reader A G6; the grant itself not re-read |
+| SCRATCH at 32,502 B, rotation "owed at the end-of-day closeout" | SCRATCH:9 | live risk, owner-acknowledged |
+
+## 5. Load-bearing context / DO NOT TOUCH
+
+| # | Item | Why | Evidence |
+|---|---|---|---|
+| 1 | `AGENTS/PROME/` must not exist | the regrowth regression; packets go to `PROME/inbox/` | CLOSEOUT:35 |
+| 2 | DOCKET append-only, cited by physical line | every `L<n>` / `D:L<n>` citation breaks on insert or reorder | DOCKET:1; CLOSEOUT:65 |
+| 3 | GATES state cell contract: lead token + one line + `hist→` pointer, ≤220 chars | consumers parse the lead token | GATES_README:23 |
+| 4 | Generated blocks: `state/CALENDAR.md` and SCRATCH's `WILLQ-VIEW` block | written by `docket_view.py` / `willq_view.py`, never by hand | CLOSEOUT:76; SCRATCH:40-42; CALENDAR:3 |
+| 5 | `board_scan --advance` runs inside `prome_gate boot` via `boot_session.py`; never also standalone | double advance consumes BOARD items | BOOT:60 |
+| 6 | BOOT step numbers are stable citations, not running order | the execution-order line and READS `source_boot_step` cite them | BOOT:36; READS header :104 |
+| 7 | READS.tsv has no byte column | sizes come from the instrument, never a declared figure | READS:104; CLAUDE:63 |
+| 8 | `PROME/.claude/` copies mirror root `.claude/`; parity is a gate check | launches from `PROME/` read the local copy | CLAUDE:19; prome_gate:1148 |
+| 9 | `git_guard.py` is lint, not a boundary | never cite it as enforcement | hooks/git_guard:10 |
+| 10 | Freeze ≠ review; push only after `--verify-review` rc 0; `--push` forbidden at step 10 | the delivery control | CLOSEOUT:99, :103-111 |
+| 11 | WQ_LEDGER sealed, append-only, generated | hand edits break its crc | CLOSEOUT:73 |
+| 12 | Kernel events and receipts additions-only | Gate C integrity | root CLAUDE.md § Gate C custody |
+| 13 | STATUS Next Best Action is gone; re-enabling is a Will ruling | | STATUS:49 |
+| 14 | HEARTBEAT base date and amendment count are never mirrored elsewhere | | STATUS:48 |
+
+Old-profile items that are **dead**: `check_heartbeat_chain` (no such check in `prome_gate.py` at cutoff); `check_symmetry` and the "BOOT `Read`-directive lines are the symmetry contract" item (retired WQ-578, prome_gate:20); SCRATCH `Pending Will:` label parsed by the dashboard (now the generated `WILLQ-VIEW` block; dashboard retired); `will_handbook.py` string-search of GATES cells (Helm retired); `HANDOFF.md` archive-line rule (stub); THE HELM as delivery; HANDOFF as a boot read; "22 check families"; every byte figure and line anchor in the old body. Still true and kept: items 1, 2, 3, 5, 8, 9, 12, 13 above. Not re-verified: "codex = live RAV lane" (`codex/` last commit 2026-09-06).
+
+## 6. Maturity snapshot
+
+Grade lives in `FLEET_MAP.tsv` (L4 / M at this cutoff). Where a grader reads each leg:
+
+| Leg | Read |
+|---|---|
+| L0 skeleton | `PROME/CLAUDE.md` sections (T1) |
+| L1 current judgment | `SCRATCH.md` NOW page :1-48; STATUS:7-13 |
+| L2 logging | DOCKET (append-only), ORCH_LOG, `registry/WQ_LEDGER.tsv`, `proposals/*-RULED.md` |
+| L3 conformance checks run, map current | STATUS:5 spine stamp + `reports/2026-11-25_spine-audit-21.md`; ARGUS receipts in `state/argus_review.json`; READS rows current |
+| L4 builds / retirements executed clean | HANDOFF READS row :108; HANDBOOK:3; STATUS:67 |
+| L5 zero own-rule-unexecuted | D:L1345 items and DAEDALUS sweep #6 (registry row, due by 21-day cadence) |
+| L5 clean closeouts, current | SCRATCH:3-6 disposition lines; closeout and ARGUS commits in `git log -- PROME/` |
+| L5 mechanical QC | N/A (WQ-181 ②) |
+
+## 7. Open questions / comprehension gaps
+
+1. **Rotation of the big rails:** no rotation rule for `DOCKET.tsv` (2.9 MB) or `state/ORCH_LOG.tsv` (3.4 MB) was found in the files read; `CLOSEOUT_PROCEDURES.md` § Byte-flow was not read whole and may hold one.
+2. **Theme homes:** `themes/ellison/` carries "one thesis with falsifiers" and a `catalysts.tsv` (STATUS:70). Not opened. Decide whether the falsification scanner should read them or treat them as out of fleet scope.
+3. **Not read:** `prome_gate.py` beyond docstring and function list; the 262 `tools/` files; `.claude/` skills and agents; `SYSTEM.md` and `ORCHESTRATION_PLAYBOOK.md` bodies; `KERNEL/`; `codex/` current role; `BOOT_MODULES.md` and `CLOSEOUT_PROCEDURES.md` bodies.
+4. **Reader A claims taken at its word:** the 11/27 dark-desk grant's text (USER.md:62); the 40 PROME-owner rows dated 12/04; ACTIVE_DECISIONS lacking the two TERRY card rows. I verified only AUTONOMY:116 as the last change-log row.
+5. **After the cutoff:** the 12/02 end-of-day closeout, its ARGUS audit and the owed SCRATCH rotation post-date `46bee4f26c`.
+6. `upgrades/PROME_CARD.md` and the 2026-11-30 sweep #5 reader record were not read.

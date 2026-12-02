@@ -1,0 +1,67 @@
+section	claim	path	line	quote
+1	PROME is chief of staff, not a market-domain analyst	PROME/CLAUDE.md	10	chief of staff for Will's research operation
+1	ROSTER classes PROME as coordinator	PROME/ROSTER.md	47	Coordinator / chief of staff
+1	AGENTS/PROME reappearance is migrated to PROME/inbox	PROME/CLOSEOUT.md	35	reappears, migrate its contents to
+1	Helm retired under WQ-461	PROME/STATUS.md	3	Helm RETIRED (WQ-461, 2026-10-19)
+1	Decision Deck retired under WQ-693	PROME/BOOT.md	53	Decision Deck RETIRED (WQ-693, 2026-11-16
+1	Research-first briefing governs the Will-facing brief	PROME/BOOT.md	72	Research-first briefing (WQ-525
+1	PROME is librarian of theme homes	PROME/STATUS.md	70	one thesis with falsifiers, catalysts.tsv
+2	BOOT.md owns the boot sequence	PROME/CLAUDE.md	16	owns the authoritative boot sequence; no competing copy
+2	SCRATCH is the NOW page	PROME/SCRATCH.md	1	NOW (what PROME is doing, waiting on and limited by)
+2	SCRATCH rotation owed at end-of-day closeout	PROME/SCRATCH.md	9	no rotation: owed at the end-of-day closeout
+2	STATUS holds standing material only	PROME/STATUS.md	9	This file holds PROME's STANDING material only
+2	HANDOFF is a retired stub	PROME/HANDOFF.md	3	It is no longer read at boot and no longer written at closeout.
+2	Session account goes to the daily note	PROME/CLAUDE.md	78	(the NOW page) current as work happens
+2	WILL_QUEUE OPEN section and its table header	PROME/WILL_QUEUE.md	52	| # | Item | Type | Needed by |
+2	size CLAUDE.md	PROME/CLAUDE.md	0	BYTES=28021
+2	size BOOT.md	PROME/BOOT.md	0	BYTES=23025
+2	size CLOSEOUT.md	PROME/CLOSEOUT.md	0	BYTES=23154
+2	size STATUS.md	PROME/STATUS.md	0	BYTES=13642
+2	size SCRATCH.md	PROME/SCRATCH.md	0	BYTES=32502
+2	size HEARTBEAT.md	HEARTBEAT.md	0	BYTES=23996
+2	size DOCKET.tsv	PROME/DOCKET.tsv	0	BYTES=2942517
+2	size GATES.tsv	PROME/GATES.tsv	0	BYTES=136384
+2	size WILL_QUEUE.md	PROME/WILL_QUEUE.md	0	BYTES=348367
+2	size ORCH_LOG.tsv	PROME/state/ORCH_LOG.tsv	0	BYTES=3388832
+2	size ROSTER.md	PROME/ROSTER.md	0	BYTES=73258
+2	size prome_gate.py	PROME/tools/prome_gate.py	0	BYTES=119293
+3	gate rc 2 means checks did not run	PROME/tools/prome_gate.py	35	one or more checks did NOT RUN
+3	new fleet-wide checks go in the gate, not prose	PROME/tools/prome_gate.py	9	NEW FLEET-WIDE CHECKS GET ADDED HERE, NOT TO BOOT/CLOSEOUT PROSE.
+3	spine audit covers 9 readers / 18 files	PROME/tools/spine_audit.workflow.js	91	9 readers / 18 files
+3	ARGUS once per day at last Standard/Heavy closeout	PROME/CLOSEOUT.md	44	ARGUS only at the day's LAST Standard/Heavy closeout (WQ-485 A)
+3	measure.py is the sole byte source	PROME/CLAUDE.md	63	every REPORTED byte count / line count / crc receipt comes from
+3	spawn authority is tiered	PROME/CLAUDE.md	42	Spawn default — TIERED, not universally ask-first
+3	push receipt line	PROME/CLOSEOUT.md	113	Pushed. CONFIRMED: HEAD <sha> is on origin/master (fresh fetch).
+3	READS ATTESTATION row for PROME	PROME/registry/READS.tsv	105	manifest-complete
+3	process ceiling suspended	PROME/CLAUDE.md	72	Process ceiling (WQ-299 R1) SUSPENDED by Will 2026-10-31
+3b	spine audit stamp	PROME/STATUS.md	5	Last spine audit:** 2026-11-25 (21st run
+3b	boot flags a spine stamp older than 7 days	PROME/BOOT.md	74	"Last spine audit" >7d
+3b	FIRED-UNEXECUTED never leaves a session unescalated	PROME/CLOSEOUT.md	66	A row must NEVER leave a session
+3b	GATES header columns	PROME/GATES.tsv	2	consequence_on_fire
+3b	NOW page edit stamp	PROME/SCRATCH.md	9	**Page last edited:** 2026-12-02 15:48 ET
+3b	HEARTBEAT base stamp	HEARTBEAT.md	2	FORTY-SEVENTH base
+3b	WILL_QUEUE roll-off heading	PROME/WILL_QUEUE.md	67	## RECENTLY DONE (rolls off ~7d)
+4	WILL_QUEUE claims the gate flags overdue roll-offs	PROME/WILL_QUEUE.md	44	the gate flags overdue roll-offs
+4	GATE-ORC-12 mirror still at 10/28 read	PROME/GATES.tsv	29	read 1 (ET 10/28, 2026-10-29T00:44Z)
+4	DOCKET L247 dated 2026-09-09	PROME/DOCKET.tsv	247	KERNEL three-outcome projection vocabulary
+4	sweep #5 seven items on D:L1345	PROME/DOCKET.tsv	1345	DAEDALUS PROME-SPINE SWEEP #5, THE SEVEN STANDARD ITEMS
+4	AUTONOMY change-log last row WQ-709	PROME/AUTONOMY.md	116	WALTER started at a weekday boot when no WALTER window is live
+4	symmetry check retired WQ-578	PROME/tools/prome_gate.py	20	symmetry diff RETIRED 2026-10-31 WQ-578
+4	HANDOFF READS row retired	PROME/registry/READS.tsv	108	RETIRED-2026-11-09
+5	DOCKET cited by physical line	PROME/DOCKET.tsv	1	rows are cited by PHYSICAL LINE NUMBER
+5	DOCKET append at EOF only	PROME/CLOSEOUT.md	65	Append at EOF only; rows are cited by physical line
+5	GATES state cell contract	PROME/GATES_README.md	23	STATE CELL CONTRACT (WQ-131, Will-approved 2026-08-29)
+5	generated blocks never hand-written	PROME/CLOSEOUT.md	76	Generated blocks are written by their generator, never by hand
+5	SCRATCH WILLQ-VIEW generated block	PROME/SCRATCH.md	40	<!-- WILLQ-VIEW BEGIN -->
+5	CALENDAR generated	PROME/state/CALENDAR.md	3	Generated, never hand-edited.
+5	one-shot gate	PROME/BOOT.md	60	the ONE run of the mechanical stack
+5	step numbers are citations, not running order	PROME/BOOT.md	36	step numbers are stable citations, not running order
+5	READS header has no byte column	PROME/registry/READS.tsv	104	source_boot_step
+5	.claude parity check	PROME/tools/prome_gate.py	1148	def check_claude_dir_drift():
+5	git_guard is lint	PROME/tools/hooks/git_guard.py	10	a BEST-EFFORT LINT LAYER, not a security boundary
+5	freezing is not reviewing	PROME/CLOSEOUT.md	99	Freezing is NOT reviewing.
+5	Next Best Action gone	PROME/STATUS.md	49	the section is GONE from this file
+5	HEARTBEAT base not mirrored	PROME/STATUS.md	48	Do not mirror HEARTBEAT's base date or amendment count here
+6	Helm handbook retired	PROME/HANDBOOK.md	3	Helm-only presentation upkeep has ended
+6	BOOT step 1 retired	PROME/BOOT.md	50	(Retired 2026-11-09, WQ-658 A.)
+6	SCRATCH read whole at step 2	PROME/BOOT.md	51	whole (the NOW page)
