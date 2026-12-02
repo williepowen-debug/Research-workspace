@@ -3,7 +3,7 @@
 *Draft for review. Not published.*
 
 ## The answer
-Four simple screens built from banks' public quarterly reports caught almost every US bank that failed between April 2006 and November 2026, but mostly when the bank was already close to being shut. Used as an early warning, they are noisy: about nine of every ten banks they flag in a given quarter are still open a year later. They are useful as a short watch list for closer reading, not as a prediction that any listed bank will fail.
+Four simple screens built from banks' public quarterly reports caught almost every US bank that failed between April 2006 and November 2026, but mostly when the bank was already close to being shut. Used as an early warning, they are noisy: about nine of every ten banks they flag in a given quarter have not failed a year later (some of those were merged into other banks, so "not failed" is not the same as "still open"). They are useful as a short watch list for closer reading, not as a prediction that any listed bank will fail.
 
 ## The finding in one table
 "Flagged" means a bank met at least one of the four screens at a quarter-end. Each bank counts once for every quarter it was flagged. The base rate is the share of all banks that failed over the same horizon.
