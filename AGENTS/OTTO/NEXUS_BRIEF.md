@@ -4,7 +4,7 @@
 **Domain:** Auto fraud, subprime collateral, conditional financing access and named-counterparty transmission.
 **Thesis version:** v1.6 (2026-11-05), `4e765ec13`.
 **Recent thesis pivots:** s051 (12/01): Exeter recovery 🟠 → 🔴 on a second weak month (October mean 21.00); OTTO-36 FALSIFIED; no matrix score moved. Evening sweep: EART 2026-5 on file (halt candidate retired); no probability moved. s041 (11/05): THESIS v1.6: Carvana DORMANT (registered −40% applied, V5 2→1, composite 33→32); borrower exit relabelled an unverified hypothesis (CATO OT1); the SDT's noise floor withdrawn because the test compares two single months; vintage claim widened past 2022 on Credit Acceptance Q3. Prior: s040 (10/28) SEC closure at Carvana.
-**As of:** 2026-12-01 21:57 ET | STATUS commit: `971ef1ae599c5bae9f3e64eb885acac6f6f1dc64`
+**As of:** 2026-12-01 22:15 ET | STATUS commit: `c72ba6e05d8995b00aa588c6166d81c78970713e`
 
 ---
 
