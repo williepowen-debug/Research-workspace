@@ -718,9 +718,17 @@ def check_args(argv):
             if i + 1 >= len(argv) or argv[i + 1].startswith("--"):
                 print(f"panel_10d.py: REFUSED: {a} needs a value; nothing fetched, nothing written", file=sys.stderr)
                 return 2
-            if a == "--history" and not argv[i + 1].isdigit():
-                print(f"panel_10d.py: REFUSED: --history needs a whole number, got {argv[i + 1]!r}; nothing fetched, nothing written", file=sys.stderr)
-                return 2
+            if a == "--history":
+                # int() inside try, then >= 1: "0" used to pass isdigit(), fetch zero filings and
+                # append 9 INVALID rows to the LIVE ledger with rc 0 (PROME code read B1, 12/01);
+                # isdigit() also accepted "²", which then crashed int() (M7).
+                try:
+                    n = int(argv[i + 1])
+                except ValueError:
+                    n = 0
+                if n < 1 or not argv[i + 1].isascii():
+                    print(f"panel_10d.py: REFUSED: --history needs a whole number of 1 or more, got {argv[i + 1]!r}; nothing fetched, nothing written", file=sys.stderr)
+                    return 2
             i += 2
             continue
         if a not in bare:
