@@ -781,3 +781,46 @@ READ	VIOLET	scripts/corrections_boot_check.py	summary	VIOLET:CLAUDE.md-boot-5c	V
 BASIS	VIOLET	CLAUDE.md	boot-defining	VIOLET:0-5c	VIOLET	2026-11-21	Root canon, read explicitly at spawn.
 BASIS	VIOLET	AGENTS/VIOLET/CLAUDE.md	boot-defining	VIOLET:0-5c	VIOLET	2026-11-21	My charter; defines boot steps 0 to 5c.
 ATTESTATION	VIOLET	AGENTS/VIOLET/CLAUDE.md	manifest-complete	VIOLET:0-5c	VIOLET	2026-11-21	First filing. METHOD: enumerated boot steps 0, 1, 2, 3, 4, 5, 5a, 5b, 5c of my charter at 2026-11-21 and the whole-inbox drain the PROME task letters add; classified each by what the session does. Steps 0 (git pull) and 6 onward read nothing at boot. Not independently read.
+# OSPREY first declaration: 22 reader-signed rows (22 READ) transcribed verbatim by PROME 2026-12-02 17:04 ET from AGENTS/OSPREY/registry/READS_DECLARATION.tsv (OSPREY commit dfb6cd9999; memo PROME/inbox/processed/2026-12-02_from-OSPREY_evening-brief-drain-runs-azov.md; D:L1196 item 8). OSPREY declares; PROME transcribes and attests nothing about completeness.
+READ	OSPREY	CLAUDE.md	whole	OSPREY:startup explicit load	OSPREY	2026-12-02	Root rules; read whole every session (COMPLETION_SPEC brief).
+READ	OSPREY	AGENTS.md	whole	OSPREY:startup explicit load	OSPREY	2026-12-02	Read whole.
+READ	OSPREY	USER.md	whole	OSPREY:startup explicit load	OSPREY	2026-12-02	Read whole.
+READ	OSPREY	PROME/COMPLETION_SPEC.md	whole	OSPREY:startup explicit load	OSPREY	2026-12-02	Read whole; delivery and completion block.
+READ	OSPREY	AGENTS/OSPREY/CLAUDE.md	whole	OSPREY:startup explicit load	OSPREY	2026-12-02	Desk charter incl. EXIT RULES; 50,000 B charter ceiling.
+READ	OSPREY	PROME/ORCHESTRATION_PLAYBOOK.md	scoped	OSPREY:runtime selection	OSPREY	2026-12-02	Runtime mechanics section only, when a capability is in question.
+READ	OSPREY	docs/GIT_WORKTREE_PROCEDURES.md	scoped	OSPREY:BOOT-0 and CLOSEOUT-15	OSPREY	2026-12-02	Before pulling / Before committing / At session end sections, before each action.
+READ	OSPREY	AGENTS/OSPREY/STATUS.md	whole	OSPREY:BOOT-1	OSPREY	2026-12-02	
+READ	OSPREY	AGENTS/OSPREY/SCRATCH.md	whole	OSPREY:BOOT-2	OSPREY	2026-12-02	
+READ	OSPREY	AGENTS/OSPREY/LESSONS.md	whole	OSPREY:BOOT-3	OSPREY	2026-12-02	
+READ	OSPREY	AGENTS/VOCABULARIES.tsv	scoped	OSPREY:BOOT-4	OSPREY	2026-12-02	Grep for Group, Entity, Source terms before a KB write; not read whole.
+READ	OSPREY	AGENTS/OSPREY/workbook/SCHEMA.tsv	whole	OSPREY:BOOT-4	OSPREY	2026-12-02	Enum check before a KB write.
+READ	OSPREY	AGENTS/OSPREY/thesis/PREDICTIONS.tsv	whole	OSPREY:BOOT-5	OSPREY	2026-12-02	Due-row scan and scoreboard preamble; under the 32,550 B cap since 2026-12-02 rotation.
+READ	OSPREY	AGENTS/OSPREY/workbook/WARRISK.tsv	scoped	OSPREY:BOOT-5a-2	OSPREY	2026-12-02	Via ledger_staleness.py --days 7 plus the two-clock header lines.
+READ	OSPREY	AGENTS/WALTER/registry/CORRECTIONS.tsv	scoped	OSPREY:BOOT-5a-3	OSPREY	2026-12-02	Via corrections_boot_check.py OSPREY; pointer files read when rc=1.
+READ	OSPREY	AGENTS/OSPREY/domain/energy-strikes/STRIKES.tsv	scoped	OSPREY:BOOT-5b	OSPREY	2026-12-02	Header swept-complete line plus newest Date; rows read at the ledger when a clock is quoted.
+READ	OSPREY	AGENTS/OSPREY/domain/energy-strikes/feed/FEED_CANDIDATES_<date>.tsv	whole	OSPREY:BOOT-5b(iv)	OSPREY	2026-12-02	Newest run; every NONE and UNDATED row dispositioned.
+READ	OSPREY	AGENTS/OSPREY/inbox/	whole	OSPREY:BOOT-6a	OSPREY	2026-12-02	Every packet, every sender, when mail is pending.
+READ	OSPREY	BOARD/INDEX.md	scoped	OSPREY:BOOT-6b	OSPREY	2026-12-02	Cluster overview ToC plus HYDROCARBON_INFRA section and grep OSPREY; NEVER read whole.
+READ	OSPREY	AGENTS/OSPREY/inbox/WALTER/	whole	OSPREY:BOOT-6c	OSPREY	2026-12-02	Every card not yet in board_log.tsv.
+READ	OSPREY	AGENTS/OSPREY/templates/SCRATCH.template.md	whole	OSPREY:CLOSEOUT-13	OSPREY	2026-12-02	
+READ	OSPREY	AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md	scoped	OSPREY:CLOSEOUT-14	OSPREY	2026-12-02	Section 4.1 only, when the brief changes.
+# SAM first declaration: 19 reader-signed rows (19 READ) transcribed verbatim by PROME 2026-12-02 17:04 ET from AGENTS/SAM/registry/READS_DECLARATION.tsv (SAM commit 0c9c0aee86; memo PROME/inbox/processed/2026-12-02_from-SAM_yen-161-intervention-leg-and-boj-95.md; D:L1196 item 8). SAM declares; PROME transcribes and attests nothing about completeness.
+READ	SAM	CLAUDE.md	whole	SAM:startup explicit load (root)	SAM	2026-12-02	
+READ	SAM	AGENTS.md	whole	SAM:startup explicit load	SAM	2026-12-02	
+READ	SAM	USER.md	whole	SAM:startup explicit load	SAM	2026-12-02	
+READ	SAM	AGENTS/SAM/CLAUDE.md	whole	SAM:startup explicit load	SAM	2026-12-02	Desk charter; 50,000 B charter ceiling applies, not 32,550 B.
+READ	SAM	docs/GIT_WORKTREE_PROCEDURES.md	scoped	SAM:BOOT-0 + closeout (root Git Protocol pointers)	SAM	2026-12-02	Named section read before its action: Before pulling at boot; Before committing and At session end at closeout.
+READ	SAM	AGENTS/SAM/thesis/THESIS.md	scoped	SAM:BOOT-1	SAM	2026-12-02	CURRENT STATE read whole, then a grep -n '^## ' map and the needed sections. File is over the read cap; never whole.
+READ	SAM	AGENTS/SAM/STATUS.md	whole	SAM:BOOT-2	SAM	2026-12-02	Must stay under 32,550 B.
+READ	SAM	AGENTS/SAM/STATUS_REFERENCE.md	scoped	SAM:BOOT-2 on demand	SAM	2026-12-02	Only when a claim turns on intervention evidence, carry-unwind method, channel or policy interpretation, or a durable reference figure.
+READ	SAM	AGENTS/SAM/docket/CALENDAR.md	scoped	SAM:BOOT-3	SAM	2026-12-02	FORWARD rows only.
+READ	SAM	AGENTS/SAM/thesis/timeline/TIMELINE.md	scoped	SAM:BOOT-4	SAM	2026-12-02	Last two dated blocks only (file far over cap).
+READ	SAM	AGENTS/SAM/MEMORY.md	whole	SAM:BOOT-5	SAM	2026-12-02	Must stay under 32,550 B; never read partially (tail is the handoff).
+READ	SAM	AGENTS/SAM/thesis/PREDICTIONS.tsv	summary	SAM:BOOT-6	SAM	2026-12-02	boot.py --predictions derives the OPEN set and prints terms; the calibration preamble is read scoped before writing a new prediction. Never whole.
+READ	SAM	AGENTS/SAM/workbook/*.tsv (script ledgers)	summary	SAM:BOOT-7	SAM	2026-12-02	boot.py runs the market scripts; each emits a bounded summary; ledgers never enter context whole.
+READ	SAM	registry/CORRECTIONS.tsv	summary	SAM:BOOT-7a	SAM	2026-12-02	scripts/corrections_boot_check.py SAM prints only unreceipted named corrections.
+READ	SAM	AGENTS/SAM/inbox/WALTER/*.md	whole	SAM:BOOT inbox lane 1 conditional	SAM	2026-12-02	Each card whose signal_id is absent from board_log.tsv column 2.
+READ	SAM	AGENTS/SAM/board_log.tsv	grep	SAM:BOOT inbox lane 1	SAM	2026-12-02	rg -n -F <signal_id>; never whole.
+READ	SAM	AGENTS/SAM/inbox/MSG-*.md	whole	SAM:BOOT inbox lane 2 conditional	SAM	2026-12-02	Direct Messaging v1 messages addressed to SAM, after validate.py.
+READ	SAM	AGENTS/SAM/inbox/*.md	whole	SAM:inbox-processing spawn conditional	SAM	2026-12-02	Peer and PROME packets; read at boot only when Will or the launch message points at one.
+READ	SAM	PROME/COMPLETION_SPEC.md	whole	SAM:spawn by coordinator	SAM	2026-12-02	Read when spawned by PROME.
