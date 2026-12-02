@@ -747,7 +747,7 @@ READ	HOMER	AGENTS/HOMER/MEMORY.md	whole	HOMER:CLAUDE.md-FILES	HOMER	2026-11-25	C
 READ	HOMER	AGENTS/HOMER/CLOSEOUT.md	whole	HOMER:CLOSEOUT.md-1-6	HOMER	2026-11-25	Conditional: read whole at every session end.
 READ	HOMER	AGENTS/HOMER/registry/SERVICER_WATCH.md	whole	HOMER:CLAUDE.md-FILES	HOMER	2026-11-25	Conditional: read before grading any servicer event.
 READ	HOMER	AGENTS/HOMER/thesis/FORMAL_GRADES.md	whole	HOMER:docket-THESIS-KILL-RAIL	HOMER	2026-11-25	Conditional: not boot-read; frozen grades, read at a formal grade.
-READ	OTTO	AGENTS/OTTO/CLAUDE.md	whole	OTTO:explicit charter read (COMPLETION_SPEC)	OTTO	2026-12-01	48,965 B; charter ceiling 50,000 B
+READ	OTTO	AGENTS/OTTO/CLAUDE.md	whole	OTTO:explicit charter read (COMPLETION_SPEC)	OTTO	2026-12-01	charter v3.2 after Will's 21:07 ET batch; size from measure.py; charter ceiling 50,000 B
 READ	OTTO	AGENTS/OTTO/STATUS.md	whole	OTTO:Startup-1	OTTO	2026-12-01	22,912 B
 READ	OTTO	AGENTS/OTTO/LAST_COMPLETION.md	whole	OTTO:Startup-2	OTTO	2026-12-01	2,771 B
 READ	OTTO	AGENTS/OTTO/MEMORY.md	whole	OTTO:Startup-3	OTTO	2026-12-01	9,883 B
@@ -756,3 +756,8 @@ READ	OTTO	AGENTS/OTTO/thesis/PREDICTIONS.tsv	summary	OTTO:Startup-4 (scripts/boo
 READ	OTTO	AGENTS/OTTO/docket/CATALYSTS.tsv	summary	OTTO:Startup-5 (scripts/boot.py)	OTTO	2026-12-01	read through catalyst_countdown.py
 READ	WINTERKORN	AGENTS/OTTO/docket/WINTERKORN.md	whole	WINTERKORN:spec line 19	OTTO	2026-12-01	31,750 B
 READ	WINTERKORN	AGENTS/OTTO/docket/WINTERKORN_MEMORY.md	whole	WINTERKORN:step 0 (spec line 69)	OTTO	2026-12-01	88,625 B, OVER the 32,550 B cap: OTTO-owned follow-up, see below
+READ	OTTO	AGENTS/WALTER/registry/CORRECTIONS.tsv	summary	OTTO:Startup-5a (scripts/corrections_boot_check.py)	OTTO	2026-12-01	script-mediated; added at OTTO's 21:10 ET protocol walk
+READ	OTTO	AGENTS/OTTO/registry/corrections_receipts.tsv	summary	OTTO:Startup-5a (scripts/corrections_boot_check.py)	OTTO	2026-12-01	script-mediated; same script
+READ	OTTO	AGENTS/OTTO/docket/WINTERKORN_MEMORY.md	summary	OTTO:Startup-4/5 (scripts/boot.py)	OTTO	2026-12-01	WINTERKORN cadence, last-run date only; the whole read is WINTERKORN's own row
+READ	OTTO	AGENTS/OTTO/workbook/*.tsv	summary	OTTO:Startup-4/5 (scripts/boot.py -> ledger_staleness)	OTTO	2026-12-01	headers only
+ATTESTATION	OTTO	AGENTS/OTTO/CLAUDE.md	manifest-complete	OTTO:Startup Protocol v3.2	OTTO	2026-12-01	Desk-attested by OTTO (message to PROME 21:10 ET 12/01, transcribed by PROME): "OTTO attests this manifest is complete as of 2026-12-01 21:10 ET: walked charter v3.2 Startup Protocol steps 0, 1, 2, 3, 3a, 4, 5, 5a and 6 plus the explicit charter read, and the reads inside scripts/boot.py and corrections_boot_check.py; step 0 is a git pull, not a file read; inbox processing (now on direction, item 8) reads inbox packets plus STATUS, ML.tsv, PANEL_10D.tsv and PREDICTIONS.tsv per the protocol, which is task-time, not boot." WINTERKORN's two rows are NOT covered: a sub-agent's reads cannot be attested by its spawner under this file's declared_by == reader rule.
