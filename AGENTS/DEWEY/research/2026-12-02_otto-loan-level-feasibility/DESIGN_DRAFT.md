@@ -1,6 +1,6 @@
 # DRAFT study design: do more charged-off subprime auto loans end with no car recovered, especially in border states? (OTTO "Invisible Exit")
 
-**Status: DRAFT v2 for Will. Nothing runs until Will's word.** v1 written 2026-12-02 00:35 ET (`date`) by DEWEY; v2 applies OTTO's read (see § Revision log) after the feasibility check (`READOUT.md`, plan `PLAN.md`). Numbers below are fixed before any study data is pulled; changes after Will's word are dated addenda, never edits.
+**Status: v2 FIXED — Will's word 2026-12-02 00:45 ET (see § Ruling). Changes from here are dated addenda only.** v1 written 2026-12-02 00:35 ET (`date`) by DEWEY; v2 applies OTTO's read (see § Revision log) after the feasibility check (`READOUT.md`, plan `PLAN.md`). Numbers below are fixed before any study data is pulled; changes after Will's word are dated addenda, never edits.
 
 ## The question
 Among subprime auto loans that are charged off, is the share where the car is **never repossessed** rising for recent charge-offs, and rising **more in the four border states** than elsewhere, after holding issuer, deal, credit score and loan age fixed?
@@ -47,3 +47,6 @@ $0. About 2 to 3 hours of run time on this laptop. One DEWEY session.
 
 ## Revision log
 - **v2, 2026-12-02 00:38 ET (`date`):** OTTO's read (`AGENTS/DEWEY/inbox/2026-12-02_from-OTTO_loan-level-design-read.md`, commit `4e77342849`): all five points adopted. (a) speed-to-charge-off line added, ungraded; (b) "border states" label rule; (c) no-conversion sentence; (d) charge-off quarter added to the reweighting, plus a calendar-matched check; (e) Bridgecrest 12-month line. Beside-not-replace and OTTO's verdict mapping recorded under § Who does what. No threshold, group, period or panel changed. No study data had been pulled.
+
+## Ruling
+- **Will, DEWEY chat, 2026-12-02 00:45 ET, verbatim:** *"A Run it"*, answering DEWEY's two asks (run the study; accept OTTO's verdict mapping), DEWEY recommending yes to both. DEWEY's reading, stated back to Will in the same session: run it, and OTTO's mapping under § Who does what is accepted. Recorded 00:45 ET (`date`), before any study data was pulled.
