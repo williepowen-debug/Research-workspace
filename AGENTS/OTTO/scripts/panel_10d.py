@@ -715,8 +715,13 @@ def check_args(argv):
             print(USAGE)
             return 0
         if a in takes_value:
-            if i + 1 >= len(argv) or argv[i + 1].startswith("--"):
+            if i + 1 >= len(argv) or argv[i + 1].startswith("-"):
                 print(f"panel_10d.py: REFUSED: {a} needs a value; nothing fetched, nothing written", file=sys.stderr)
+                return 2
+            if a == "--only" and not any(argv[i + 1].lower() in d[0].lower() for d in PANEL):
+                # M6 (PROME code read 12/01): a value matching no deal used to run the network
+                # checks and rewrite the live ledger with identical content.
+                print(f"panel_10d.py: REFUSED: --only {argv[i + 1]!r} matches no deal on the panel; nothing fetched, nothing written", file=sys.stderr)
                 return 2
             if a == "--history":
                 # int() inside try, then >= 1: "0" used to pass isdigit(), fetch zero filings and

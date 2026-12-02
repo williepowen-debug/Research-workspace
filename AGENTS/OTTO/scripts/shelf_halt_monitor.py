@@ -172,6 +172,7 @@ def write_row(row, target=None):
         print("\n  [dry run, the default] row NOT written (pass --write <path.tsv> to append it):")
         print("  " + "\t".join(str(row[c]) for c in COLUMNS))
         return
+    target.parent.mkdir(parents=True, exist_ok=True)
     new = not target.exists()
     with target.open("a") as f:
         if new:
@@ -192,24 +193,38 @@ def parse_args(argv):
             i += 1
             continue
         if a in ("--year", "--write"):
-            if i + 1 >= len(argv) or argv[i + 1].startswith("--"):
+            if i + 1 >= len(argv) or argv[i + 1].startswith("-") or not argv[i + 1].strip():
                 print(f"shelf_halt_monitor.py: REFUSED: {a} needs a value; nothing queried, nothing written", file=sys.stderr)
                 return 2, year, target
             v = argv[i + 1]
             if a == "--year":
-                if not v.isdigit():
-                    print(f"shelf_halt_monitor.py: REFUSED: --year needs a 4-digit year, got {v!r}; nothing queried, nothing written", file=sys.stderr)
+                # M4 (PROME code read 12/01): a 4-digit ASCII year between 2000 and next year.
+                if not (v.isascii() and v.isdigit() and len(v) == 4 and 2000 <= int(v) <= datetime.now().year + 1):
+                    print(f"shelf_halt_monitor.py: REFUSED: --year needs a 4-digit year from 2000 to {datetime.now().year + 1}, got {v!r}; nothing queried, nothing written", file=sys.stderr)
                     return 2, year, target
                 year = int(v)
             else:
+                # M1/M3/M5 (PROME code read 12/01): the only legal target is a .tsv file under
+                # AGENTS/OTTO/research/ (a dated research path). That refuses the FROZEN
+                # workbook ledger by PATH, whatever its banner looks like, and any other
+                # workbook ledger (e.g. PANEL_10D.tsv), a directory or an empty name.
                 target = Path(v).resolve()
-                if target.exists():
-                    with target.open(encoding="utf-8") as f:
-                        first = f.readline()
-                    if first.lstrip("# ").upper().startswith("FROZEN"):
-                        print(f"shelf_halt_monitor.py: REFUSED: {target.name} is FROZEN (line 1: {first.strip()[:60]!r}); "
-                              f"write to a dated research file instead; nothing queried, nothing written", file=sys.stderr)
-                        return 2, year, target
+                research = (OTTO_DIR / "research").resolve()
+                why = None
+                if research not in target.parents:
+                    why = f"{v!r} is not under AGENTS/OTTO/research/ (fresh readings go to a dated research file)"
+                elif target.suffix != ".tsv":
+                    why = f"{v!r} is not a .tsv file"
+                elif target.is_dir():
+                    why = f"{v!r} is a directory"
+                elif target.exists():
+                    with target.open(encoding="utf-8-sig", errors="replace") as f:
+                        head = [f.readline() for _ in range(8)]
+                    if any(l.strip().lstrip("#").strip().upper().startswith(("FROZEN", "STATUS: FROZEN")) for l in head):
+                        why = f"{target.name} carries a FROZEN banner in its first 8 lines"
+                if why:
+                    print(f"shelf_halt_monitor.py: REFUSED: {why}; nothing queried, nothing written", file=sys.stderr)
+                    return 2, year, target
             i += 2
             continue
         print(f"shelf_halt_monitor.py: REFUSED: unknown argument {a!r}; nothing queried, nothing written. Run --help.", file=sys.stderr)
@@ -266,6 +281,15 @@ def main():
                shelves_invalid=len(invalid),
                per_issuer_vintages=";".join(f"{k}={v}" for k, v in per.items()))
 
+    if not issuing and not quiet:
+        # M2 (PROME code read 12/01): every probe failed or was INVALID. That is no reading
+        # at all, never an observed zero; the old code printed "NO HALT ... REAL observed".
+        row.update(status="ERROR", verdict="NO VERDICT — no shelf probe succeeded")
+        row["notes"] = (f"0 of {len(SHELVES)} shelves returned a usable probe (errors: {','.join(errors) or 'none'}; "
+                        f"INVALID: {','.join(invalid) or 'none'}). Nothing about halts can be read from this run.")
+        print(f"\n  VERDICT: {row['verdict']}\n  {row['notes']}")
+        write_row(row, target)
+        return 1
     if quiet:
         row["verdict"] = f"OTTO-07 CANDIDATE — quiet: {','.join(quiet)}"
         note = (f"{len(quiet)} shelf/shelves issued in {control_year} but show NO {year} vintage. "
@@ -273,7 +297,8 @@ def main():
                 f"acquired, renamed, or simply slower than annual cadence — a shelf halt requires intent "
                 f"or inability to issue, not merely a gap.")
     else:
-        row["verdict"] = "NO HALT — every validated shelf issued this year"
+        row["verdict"] = ("NO HALT — every validated shelf issued this year" if not (errors or invalid)
+                          else f"NO HALT on the {len(issuing)} shelves read; {len(errors) + len(invalid)} not read")
         note = (f"All {len(issuing)} validated shelves show at least one {year} vintage. This is a REAL "
                 f"observed zero-halts reading, attributable to a run that executed at {run_ts} with "
                 f"per-issuer controls passing against {control_year}.")
