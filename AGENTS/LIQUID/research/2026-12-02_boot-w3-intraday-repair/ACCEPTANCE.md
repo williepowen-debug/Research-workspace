@@ -23,3 +23,22 @@
 - The gate letter, the 85 and 20 lines, the 14-day window, the 1.00-point EDGE rule, W1 and W2.
 - **12/01 still prints as W3 EDGE (ungraded) on the yfinance witness** (VIX 19.26 within 1.00 of 20). That is the witness rule working as written; the owner grade of record (W3 MET 12/01 on FRED VIXCLS and VIOLET's recorded MOVE) lives in STATUS §2. Not changed here.
 - The label class (report items 11 to 17) and the other script items: the next batch under WQ-817 item 2.
+
+## Result (written after the edit, 2026-12-02 14:35 EST)
+
+**Diff:** `scripts/boot.py` only: new pure `w3_completed(w3, today)` and `_today_ny()` beside `build_gate076`; the fetch layer applies the filter right after the yfinance pairs are built; the W3 display row appends each dropped bar as "INTRADAY, not graded"; five selftest checks. Nothing else changed.
+
+| # | Result | Evidence |
+|---|---|---|
+| A1 | MET | selftest: the 12/02 pair (90.74 / 18.38) is dropped, is not a hit, not EDGE, and the anchor stays before 12/02; a future-dated pair is dropped |
+| A2 | MET | selftest: `grade_076` output identical with and without the filter on the 9/22 to 9/28 fixture (state MET, anchor 9/28) |
+| A3 | MET | live 14:34 ET: "⚪ 076 W3 MOVE/VIX 90.55 / 19.26 EDGE … · 2026-12-02 bar 89.93 / 18.44 is INTRADAY, not graded (obs 2026-12-01)" |
+| A4 | MET | selftest: a Saturday (11/28) boot keeps Friday 11/27 |
+| A5 | MET | selftest: all pairs today-dated → nothing kept; the fetch layer's existing "no same-session MOVE/VIX pairs" fault then fires (code read, unchanged) |
+| A6 | MET | full selftest PASS rc 0; **falsification:** with `w3_completed` replaced in memory by a no-op, A1 (both) and A5 FAIL and the selftest exits rc 1; the A1 failure reproduces the defect (12/02 a hit and the anchor) |
+| A7 | MET | live `--verbose` 14:34 ET: "🟢 GATE-LIQ-076 NOT MET (0 of 3) window 2026-11-18→2026-12-01 · … · W3 EDGE (ungraded) 2026-12-01"; anchor 12/01 |
+
+**Note for the reader (out of scope, unchanged):** the boot witness now reads 0 of 3 because it cannot see VIOLET's MOVE or FRED VIXCLS and 12/01 sits within 1.00 of the VIX line; the owner grade of record is W3 MET 12/01, 1 of 3 (STATUS §2). Before this repair the witness printed 1 of 3 only because it graded the open 12/02 session.
+
+**State: IMPLEMENTED · TESTED (author's tests only) · NOT INDEPENDENTLY VERIFIED.** One read, bounded to this diff, supplied by PROME (WQ-817 item 1).
+

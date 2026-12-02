@@ -757,11 +757,30 @@ def grade_076(w1, w3, w2=None):
             "anchor": anchor, "window_start": start}
 
 
+def w3_completed(w3, today):
+    """PURE. WQ-817 item 1 (2026-12-02): W3 reads COMPLETED sessions only. Splits w3 = [(date, move, vix)]
+    into (kept, dropped): a pair dated `today` ('YYYY-MM-DD', America/New_York) or later is dropped, because
+    yfinance returns the open session's in-progress bar. Conservative: after the 16:15 ET close today's bar
+    stays dropped until the next calendar day (fails toward 'not graded'; gate069_legs.last_completed_session
+    uses the same rule). Acceptance: research/2026-12-02_boot-w3-intraday-repair/ACCEPTANCE.md."""
+    kept = [p for p in w3 if p[0] < today]
+    dropped = [p for p in w3 if p[0] >= today]
+    return kept, dropped
+
+
+def _today_ny():
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    except Exception:
+        return date.today().isoformat()
+
+
 def build_gate076():
     """Fetch layer for grade_076. Fails CLOSED: a leg that cannot be read is INSTRUMENT-FAULT, and the
     conjunction is then UNGRADEABLE, never 'NOT MET' (an unmeasured leg is not a quiet leg)."""
     global ERRORS
-    faults, w1, w3 = [], [], []
+    faults, w1, w3, w3_intraday = [], [], [], []
     try:
         import cftc_tff_rates as _c
         rows, src_h, src_w, _seen = _c.load_rows()
@@ -783,6 +802,7 @@ def build_gate076():
             mv, vx = row.get("^MOVE"), row.get("^VIX")
             if mv == mv and vx == vx:                     # both present (NaN != NaN): same-session pairs only
                 w3.append((ts.strftime("%Y-%m-%d"), float(mv), float(vx)))
+        w3, w3_intraday = w3_completed(w3, _today_ny())   # WQ-817 item 1: completed sessions only
         if not w3:
             faults.append("no same-session MOVE/VIX pairs")
     except Exception as e:
@@ -819,7 +839,8 @@ def build_gate076():
         add("DOMESTIC", "076 W3 MOVE/VIX", f"{mv:.2f} / {vx:.2f}",
             "⚪" if edge else ("🔴" if d in g["w3_hits"] else "🟢"),
             ("EDGE — within 1.00pt of a line: VIOLET's figure required, NOT graded off the witness" if edge
-             else ("MET" if d in g["w3_hits"] else "not met")) + " (MOVE>85 while VIX<20) · yfinance WITNESS — VIOLET's figure governs", d)
+             else ("MET" if d in g["w3_hits"] else "not met")) + " (MOVE>85 while VIX<20) · yfinance WITNESS — VIOLET's figure governs"
+            + "".join(f" · {xd} bar {xm:.2f} / {xv:.2f} is INTRADAY, not graded" for xd, xm, xv in w3_intraday), d)
     if w2:
         d, g10, g5 = w2[-1]
         hit = [h for h in g["w2_hits"] if h[0] == d]
@@ -1183,6 +1204,20 @@ def selftest():
          grade_076(W1[:2], W3Q, W2)["legs"]["W1"], "UNKNOWN")
     g076("W3 witness at MOVE 85.9 is EDGE, not a hit", (grade_076([], [("2026-09-23", 85.9, 15.0)])["w3_hits"],
          grade_076([], [("2026-09-23", 85.9, 15.0)])["w3_edge"]), ([], ["2026-09-23"]))
+    # WQ-817 item 1 (2026-12-02): W3 reads completed sessions only (acceptance A1, A2, A4, A5)
+    live = [("2026-11-30", 94.37, 21.96), ("2026-12-01", 90.55, 19.26), ("2026-12-02", 90.74, 18.38)]
+    k, x = w3_completed(live, "2026-12-02")
+    g = grade_076(W1, k)
+    g076("A1 a today-dated MET-shaped bar is dropped, not a hit, not EDGE, not the anchor",
+         (x, "2026-12-02" in g["w3_hits"], "2026-12-02" in g["w3_edge"], g["anchor"] >= "2026-12-02"),
+         ([("2026-12-02", 90.74, 18.38)], False, False, False))
+    g076("A1 a future-dated bar is dropped too", w3_completed([("2026-12-03", 90.0, 15.0)], "2026-12-02")[0], [])
+    g076("A2 no today-or-later pair: grade identical with and without the filter",
+         grade_076(W1, w3_completed(W3, "2026-12-02")[0], W2), grade_076(W1, W3, W2))
+    g076("A4 a Saturday boot keeps Friday's bar", w3_completed([("2026-11-27", 90.0, 15.0)], "2026-11-28")[0],
+         [("2026-11-27", 90.0, 15.0)])
+    g076("A5 every pair dated today → nothing kept (fetch layer then faults UNGRADEABLE)",
+         w3_completed([("2026-12-02", 90.0, 15.0)], "2026-12-02")[0], [])
 
     print(f"\n  SELFTEST: {'PASS' if ok else 'FAIL'}")
     return 0 if ok else 1
