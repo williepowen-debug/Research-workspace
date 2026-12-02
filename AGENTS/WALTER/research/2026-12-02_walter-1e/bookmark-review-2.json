@@ -19,7 +19,7 @@
   {
    "id": "2128143401904189509",
    "disposition": "FOLD",
-   "read_state": "partly_read",
+   "read_state": "fully_read",
    "follow_up": "BOARD/SIG-W-20261202-020-Small-items-Dec-2-midday-Treasury-FinCEN-proposes-cutting-UBL-UAE-from-US-correspondent-banking-Iran-775M-Fermi-Form-144-Trepp-December-CMBS-hard-maturities-4.88B-62pct-special-servicing-NAR-condo-low-FedNow.md",
    "ask_user": null
   },
@@ -33,21 +33,21 @@
   {
    "id": "2127964620803493910",
    "disposition": "DISPATCH",
-   "read_state": "partly_read",
+   "read_state": "fully_read",
    "follow_up": "BOARD/SIG-W-20261202-019-Meeks-says-Huang-told-House-the-White-House-solicited-a-ballroom-donation-Nvidia-gave-25M-H200-China-approval-followed-within-months-lawmaker-account-no-transcript-VULCAN.md",
    "ask_user": null
   },
   {
    "id": "2128101121613037711",
    "disposition": "FOLD",
-   "read_state": "partly_read",
+   "read_state": "fully_read",
    "follow_up": "BOARD/SIG-W-20261202-020-Small-items-Dec-2-midday-Treasury-FinCEN-proposes-cutting-UBL-UAE-from-US-correspondent-banking-Iran-775M-Fermi-Form-144-Trepp-December-CMBS-hard-maturities-4.88B-62pct-special-servicing-NAR-condo-low-FedNow.md",
    "ask_user": null
   },
   {
    "id": "2127941635707490537",
    "disposition": "DUP",
-   "read_state": "partly_read",
+   "read_state": "fully_read",
    "follow_up": "BOARD/SIG-W-20261202-014-Small-items-Dec-2-morning-lane-and-Will-bookmarks-SOFR-first-2026-prints-above-4pct-confirmed-repo-3-day-98.83B-largest-of-2026-VIX-6-day-minus-46pct-MBA-apps-minus-3.6pct-Car-Mart-suspension-flood-check-unchanged.md",
    "ask_user": null
   },
@@ -75,21 +75,21 @@
   {
    "id": "2128132231260443098",
    "disposition": "FOLD",
-   "read_state": "partly_read",
+   "read_state": "fully_read",
    "follow_up": "BOARD/SIG-W-20261202-020-Small-items-Dec-2-midday-Treasury-FinCEN-proposes-cutting-UBL-UAE-from-US-correspondent-banking-Iran-775M-Fermi-Form-144-Trepp-December-CMBS-hard-maturities-4.88B-62pct-special-servicing-NAR-condo-low-FedNow.md",
    "ask_user": null
   },
   {
    "id": "2128105903262175448",
    "disposition": "FOLD",
-   "read_state": "partly_read",
+   "read_state": "fully_read",
    "follow_up": "BOARD/SIG-W-20261202-020-Small-items-Dec-2-midday-Treasury-FinCEN-proposes-cutting-UBL-UAE-from-US-correspondent-banking-Iran-775M-Fermi-Form-144-Trepp-December-CMBS-hard-maturities-4.88B-62pct-special-servicing-NAR-condo-low-FedNow.md",
    "ask_user": null
   },
   {
    "id": "2127940357937598722",
    "disposition": "DUP",
-   "read_state": "partly_read",
+   "read_state": "fully_read",
    "follow_up": "BOARD/SIG-W-20261202-014-Small-items-Dec-2-morning-lane-and-Will-bookmarks-SOFR-first-2026-prints-above-4pct-confirmed-repo-3-day-98.83B-largest-of-2026-VIX-6-day-minus-46pct-MBA-apps-minus-3.6pct-Car-Mart-suspension-flood-check-unchanged.md",
    "ask_user": null
   },
@@ -108,5 +108,6 @@
    "ask_user": null
   }
  ],
- "stage_id": "7f1149fc07f64ec89339dfad6d919023"
+ "stage_id": "7f1149fc07f64ec89339dfad6d919023",
+ "addendum": "2026-12-02T16:07:36Z: on Will's ask, the six images (posts 3, 5, 7, 13) viewed and full texts of posts 3, 6, 7, 11, 12 read; read states raised to fully_read. Nothing changes cards 019/020: NY Fed 12/2 result $2.6B (Treasury 2.5, MBS 0.1, rate 4.00) matches 011; repo chart shows no comparable take in the prior 3 months except about $1B near 10/1; 10-year 5.068% at 8:35 pm 12/1 (CNBC/Tradeweb); AFP image is a photo only. Unchecked extras: silver lease-rate link (post 3), 'SOFR above the 4% standing repo rate' (post 7: SOFR 4.03 11/30, 4.02 12/1, FRED), Redfin '7% average cut' (post 12)."
 }
