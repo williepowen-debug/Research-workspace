@@ -109,6 +109,19 @@ def load_active_roster():
     return agents
 
 
+def load_tier2_names():
+    """Names in ROSTER's TIER-2 table. Empty set if the section is not found: the drift catch
+    below then keeps its louder wording for those names (fail toward the alert)."""
+    text = open(ROSTER, encoding="utf-8").read()
+    m = re.search(r"^## TIER-2\b.*?$(.*?)(?=^## )", text, re.M | re.S)
+    names = set()
+    for line in (m.group(1).splitlines() if m else []):
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) >= 2 and re.fullmatch(r"[A-Z][A-Z0-9]{2,}", cells[0]):
+            names.add(cells[0])
+    return names
+
+
 def load_query_coverage(lane_dir):
     """ast-parse GOOGLE_NEWS_QUERIES -> ({AGENT: [labels]}, [config_agent_names])."""
     cfg = os.path.join(lane_dir, "scripts", "newsweep_config.py")
@@ -177,10 +190,18 @@ def main():
                 f"intake reaches this domain via Will's channel + the agent's own pulls only")
 
     # Drift catch: config names an agent the ACTIVE roster doesn't know.
-    for a in sorted(named_in_config - set(active) - {"ALL"}):
+    # 2026-12-02 (Production Review 11): a TIER-2 desk with a query row is not drift. Before this
+    # the four Tier-2 desks with lanes printed as "retired/renamed agent or typo" at every run
+    # (carried as a known artefact through two reviews). They are named on one neutral line; the
+    # drift wording is kept for a name that is in neither table.
+    tier2 = load_tier2_names()
+    unknown = named_in_config - set(active) - {"ALL"}
+    tier2_named = sorted(unknown & tier2)
+    for a in sorted(unknown - tier2):
         findings.append(
-            f"INFO: newsweep_config names {a!r} in an agents list but it is not in the "
-            f"ROSTER ACTIVE table — retired/renamed agent or typo; review the query row")
+            f"INFO: newsweep_config names {a!r} in an agents list but it is in neither the "
+            f"ROSTER ACTIVE table nor the TIER-2 table — retired/renamed agent or typo; "
+            f"review the query row")
 
     if not args.quiet:
         print(f"Lane coverage — {len(active)} ACTIVE roster agents, "
@@ -189,6 +210,9 @@ def main():
               f"{len(covered)} covered, {len(findings)} INFO finding(s).\n")
         for agent, domain, via in covered:
             print(f"  ✅ {agent:<9} {via}")
+        if tier2_named:
+            print(f"\n  TIER-2 desks with a query row (on-demand; outside this check's ACTIVE "
+                  f"scope, their coverage is not assessed): {', '.join(tier2_named)}")
         print()
     for f in findings:
         print(f"  ◦ {f}")
