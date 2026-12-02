@@ -1,0 +1,4 @@
+# Small items pending the next small-items card (walter-b7, 12/2)
+
+1. Fermi (FRMI) Form 144, accepted 2026-12-01 22:31Z (accession 0001958244-26-000755, read at data.sec.gov / sec.gov Archives, saved fermi/144.xml): Toby Neugebauer (10% stockholder) proposes selling 2,389,213 common shares, aggregate $5,495,190 (about $2.30 a share), via Goldman Sachs, approx sale date 12/01/2026; 0.37% of 646,953,440 outstanding. Listed sales in the past 3 months by the Neugebauer trust and Vicksburg Investments: 12 rows, 27,934,604 shares, $61.8M gross (10/13 at about $3.73 to 11/23 at about $2.17; three dates appear twice with identical figures, one per entity or a duplicate, not resolved). Repeat of the pattern on 20261120-004 (five Form 144s) and 20261124-018. No new 8-K since 11/23 (Item 8.01 prepayment received). Route: VULCAN action (as 20261120-004), BROCK info.
+-> Folded on SIG-W-20261202-020 item 2 (15:37:53Z).

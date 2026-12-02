@@ -1,54 +1,85 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-02T14:56:33Z",
-  "items": 8,
+  "checked_at": "2026-12-02T15:38:05Z",
+  "items": 15,
   "scan": {
-    "checked_at": "2026-12-02T14:52:41Z",
-    "head_checked_at": "2026-12-02T14:52:40Z",
+    "checked_at": "2026-12-02T15:36:04Z",
+    "head_checked_at": "2026-12-02T15:36:04Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 3
+    "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 8
+    "fully_read": 8,
+    "partly_read": 7
   },
   "dispositions": {
-    "FOLD": 7,
-    "DUP": 1
+    "FOLD": 9,
+    "DISPATCH": 1,
+    "DUP": 4,
+    "NO-ACTION": 1
   },
   "follow_ups": [
     {
-      "id": "2127814986160328767",
+      "id": "2127870806701302146",
+      "ref": "BOARD/SIG-W-20261202-020-Small-items-Dec-2-midday-Treasury-FinCEN-proposes-cutting-UBL-UAE-from-US-correspondent-banking-Iran-775M-Fermi-Form-144-Trepp-December-CMBS-hard-maturities-4.88B-62pct-special-servicing-NAR-condo-low-FedNow.md"
+    },
+    {
+      "id": "2128049649915486415",
+      "ref": "BOARD/SIG-W-20261202-020-Small-items-Dec-2-midday-Treasury-FinCEN-proposes-cutting-UBL-UAE-from-US-correspondent-banking-Iran-775M-Fermi-Form-144-Trepp-December-CMBS-hard-maturities-4.88B-62pct-special-servicing-NAR-condo-low-FedNow.md"
+    },
+    {
+      "id": "2128143401904189509",
+      "ref": "BOARD/SIG-W-20261202-020-Small-items-Dec-2-midday-Treasury-FinCEN-proposes-cutting-UBL-UAE-from-US-correspondent-banking-Iran-775M-Fermi-Form-144-Trepp-December-CMBS-hard-maturities-4.88B-62pct-special-servicing-NAR-condo-low-FedNow.md"
+    },
+    {
+      "id": "2127932547460128970",
+      "ref": "BOARD/SIG-W-20261202-020-Small-items-Dec-2-midday-Treasury-FinCEN-proposes-cutting-UBL-UAE-from-US-correspondent-banking-Iran-775M-Fermi-Form-144-Trepp-December-CMBS-hard-maturities-4.88B-62pct-special-servicing-NAR-condo-low-FedNow.md"
+    },
+    {
+      "id": "2127964620803493910",
+      "ref": "BOARD/SIG-W-20261202-019-Meeks-says-Huang-told-House-the-White-House-solicited-a-ballroom-donation-Nvidia-gave-25M-H200-China-approval-followed-within-months-lawmaker-account-no-transcript-VULCAN.md"
+    },
+    {
+      "id": "2128101121613037711",
+      "ref": "BOARD/SIG-W-20261202-020-Small-items-Dec-2-midday-Treasury-FinCEN-proposes-cutting-UBL-UAE-from-US-correspondent-banking-Iran-775M-Fermi-Form-144-Trepp-December-CMBS-hard-maturities-4.88B-62pct-special-servicing-NAR-condo-low-FedNow.md"
+    },
+    {
+      "id": "2127941635707490537",
       "ref": "BOARD/SIG-W-20261202-014-Small-items-Dec-2-morning-lane-and-Will-bookmarks-SOFR-first-2026-prints-above-4pct-confirmed-repo-3-day-98.83B-largest-of-2026-VIX-6-day-minus-46pct-MBA-apps-minus-3.6pct-Car-Mart-suspension-flood-check-unchanged.md"
     },
     {
-      "id": "2127879238229315845",
+      "id": "2127943410590114030",
+      "ref": "BOARD/SIG-W-20261202-020-Small-items-Dec-2-midday-Treasury-FinCEN-proposes-cutting-UBL-UAE-from-US-correspondent-banking-Iran-775M-Fermi-Form-144-Trepp-December-CMBS-hard-maturities-4.88B-62pct-special-servicing-NAR-condo-low-FedNow.md"
+    },
+    {
+      "id": "2127892667413516648",
       "ref": "BOARD/SIG-W-20261202-014-Small-items-Dec-2-morning-lane-and-Will-bookmarks-SOFR-first-2026-prints-above-4pct-confirmed-repo-3-day-98.83B-largest-of-2026-VIX-6-day-minus-46pct-MBA-apps-minus-3.6pct-Car-Mart-suspension-flood-check-unchanged.md"
     },
     {
-      "id": "2128134597888094234",
+      "id": "2128140381888123025",
+      "ref": "BOARD/SIG-W-20261202-020-Small-items-Dec-2-midday-Treasury-FinCEN-proposes-cutting-UBL-UAE-from-US-correspondent-banking-Iran-775M-Fermi-Form-144-Trepp-December-CMBS-hard-maturities-4.88B-62pct-special-servicing-NAR-condo-low-FedNow.md"
+    },
+    {
+      "id": "2128132231260443098",
+      "ref": "BOARD/SIG-W-20261202-020-Small-items-Dec-2-midday-Treasury-FinCEN-proposes-cutting-UBL-UAE-from-US-correspondent-banking-Iran-775M-Fermi-Form-144-Trepp-December-CMBS-hard-maturities-4.88B-62pct-special-servicing-NAR-condo-low-FedNow.md"
+    },
+    {
+      "id": "2128105903262175448",
+      "ref": "BOARD/SIG-W-20261202-020-Small-items-Dec-2-midday-Treasury-FinCEN-proposes-cutting-UBL-UAE-from-US-correspondent-banking-Iran-775M-Fermi-Form-144-Trepp-December-CMBS-hard-maturities-4.88B-62pct-special-servicing-NAR-condo-low-FedNow.md"
+    },
+    {
+      "id": "2127940357937598722",
       "ref": "BOARD/SIG-W-20261202-014-Small-items-Dec-2-morning-lane-and-Will-bookmarks-SOFR-first-2026-prints-above-4pct-confirmed-repo-3-day-98.83B-largest-of-2026-VIX-6-day-minus-46pct-MBA-apps-minus-3.6pct-Car-Mart-suspension-flood-check-unchanged.md"
     },
     {
-      "id": "2128097048490823819",
-      "ref": "BOARD/SIG-W-20261202-014-Small-items-Dec-2-morning-lane-and-Will-bookmarks-SOFR-first-2026-prints-above-4pct-confirmed-repo-3-day-98.83B-largest-of-2026-VIX-6-day-minus-46pct-MBA-apps-minus-3.6pct-Car-Mart-suspension-flood-check-unchanged.md"
+      "id": "2128062803533582827",
+      "ref": "BOARD/SIG-W-20261202-020-Small-items-Dec-2-midday-Treasury-FinCEN-proposes-cutting-UBL-UAE-from-US-correspondent-banking-Iran-775M-Fermi-Form-144-Trepp-December-CMBS-hard-maturities-4.88B-62pct-special-servicing-NAR-condo-low-FedNow.md"
     },
     {
-      "id": "2128002021911376148",
-      "ref": "BOARD/SIG-W-20261202-014-Small-items-Dec-2-morning-lane-and-Will-bookmarks-SOFR-first-2026-prints-above-4pct-confirmed-repo-3-day-98.83B-largest-of-2026-VIX-6-day-minus-46pct-MBA-apps-minus-3.6pct-Car-Mart-suspension-flood-check-unchanged.md"
-    },
-    {
-      "id": "2127974089000165563",
-      "ref": "BOARD/SIG-W-20261202-014-Small-items-Dec-2-morning-lane-and-Will-bookmarks-SOFR-first-2026-prints-above-4pct-confirmed-repo-3-day-98.83B-largest-of-2026-VIX-6-day-minus-46pct-MBA-apps-minus-3.6pct-Car-Mart-suspension-flood-check-unchanged.md"
-    },
-    {
-      "id": "2128005030133256639",
-      "ref": "BOARD/SIG-W-20261202-014-Small-items-Dec-2-morning-lane-and-Will-bookmarks-SOFR-first-2026-prints-above-4pct-confirmed-repo-3-day-98.83B-largest-of-2026-VIX-6-day-minus-46pct-MBA-apps-minus-3.6pct-Car-Mart-suspension-flood-check-unchanged.md"
-    },
-    {
-      "id": "2122639252878172586",
-      "ref": "BOARD/SIG-W-20261129-017-Small-items-Nov-29-evening-QQQ-Oct-Nov-minus-12pct-third-worst-since-1999-checked-Turkey-joins-Saudi-pledge-ECB-expectations-memory-40pct-capex-Nvidia-290M-settlement-dups.md"
+      "id": "2128115958547878177",
+      "ref": "BOARD/SIG-W-20261202-010-ADP-November-private-payrolls-plus-76000-Oct-revised-to-67000-from-86000-consensus-75000-base-pay-3.3pct-SECONDARY-CNBC-issuer-page-not-read-LABOR-CARL-HENRY.md"
     }
   ],
   "requests": []
