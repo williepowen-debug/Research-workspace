@@ -6,6 +6,13 @@ Trigger to log here: any closeout that updates `thesis/VIX_THESIS.md`.
 
 ---
 
+## December 2, 2026 — v4.1.13: LOW_VOL on History; post-spike coiled-spring arming is the weaker kind
+
+**Basis:** Cboe History 12/01 pulled 10:02 ET 12/02 (VIX 19.26, SKEW 152.58, equal to the vendor close); FRED HY 351 [12/01]; `research/2026-12-02_boot/COILED_SPRING_CHECK.md`. KB-VIO-417, KB-VIO-418. No ruling needed: a regime classification change and a refinement; no line, gate, threshold or size moved.
+**Old view → new view (regime):** RISING_VOL (11/23 to 11/30 on History), LOW_VOL PROVISIONAL on the 12/01 vendor close → **LOW_VOL on History**. 35.89 [11/20] → 19.26 [12/01] is −46.34% in six sessions, rank 2 since 1990 behind 2024-08-13 (−53.02%). Credit followed: HY 377 [11/25] → 351 [12/01].
+**Old view → new view (DIET/STRICT, § The DIET Coiled-Spring Trade):** the L1 table's ≥ +15% rate (92 to 94%) applied to every arming → **it overstates an arming within 25 sessions of a VIX close at 30 or more**: 24 such fire days hit ≥ +15% in 67% and ≥ +50% in 38% (59 slow-build fire days: 95% and 73%). Fire days, not episodes (about 8 post-spike episodes). The L1 table itself is unchanged; this is a conditioning note for a live post-spike case.
+**Live case:** the trigger is NOT met on 12/01 (ΔSKEW −0.20 over 20 sessions); at 12/01 levels it would arm about 12/17 to 12/18, SKEW the binding leg. Unscored: arms 12/16 to 12/22 about 40%.
+
 ## November 29, 2026 — v4.1.12: prediction 2' FAILED on close 1
 
 **Basis:** Cboe History pulled 22:42 ET 11/29 (KB-VIO-413, `research/2026-11-29_sunday-night/GRADE.md`). No ruling needed: a prediction resolved by its own written rule (class C10); no line, gate or threshold moved.

@@ -147,7 +147,7 @@ def reports_behind(spec: dict, last: date, today: date) -> int:
 # Rows with a registered threshold but NO backing ledger — they cannot be checked
 # mechanically, which is itself worth surfacing rather than silently passing.
 UNLEDGERED = [
-    ("MOVE (rates vol)", "investing.com primary; yf ^MOVE unreliable as sole source"),
+    ("MOVE (rates vol)", "yf ^MOVE only, UNCORROBORATED (investing.com DISABLED, refused source; Will 12/07 list)"),
     ("CCC-BB dispersion + CCC OAS", "FRED via fred_fetch --summary (cache dir, not a dated ledger)"),
     ("Broad equity put/call", "WALTER-intake only — genuinely un-pullable, declared dark at v1.2"),
 ]
