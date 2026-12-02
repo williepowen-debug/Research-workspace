@@ -22,7 +22,12 @@ timeout 10 git fetch origin --quiet 2>/dev/null
 FETCH_RC=$?
 SHALLOW=$(git rev-parse --is-shallow-repository 2>/dev/null) || SHALLOW=unknown
 
+# set -f (2026-12-01, PROME banner read): the "? ?" fallback is word-split unquoted, and with
+# globbing on a one-character filename at the repo root turned "?" into that name, printed
+# "BEHIND by <name>" and dropped the SYNC STATE UNVERIFIED flag.
+set -f
 set -- $(git rev-list --left-right --count HEAD...origin/master 2>/dev/null || echo "? ?")
+set +f
 AHEAD="${1:-?}"; BEHIND="${2:-?}"
 if [ "$UNSHALLOW_RC" -ne 0 ] || [ "$SHALLOW" != false ]; then
     AHEAD=?; BEHIND=?
@@ -61,6 +66,7 @@ FLAGS=""
 # INDEX state; anything there but a space or "?" is staged in the SHARED index, and a commit
 # with no pathspec sweeps it in whoever staged it. Same flag, one more clause; no new gate.
 STAGED=$(printf '%s\n' "$STATUS_OUT" | grep -c '^[^ ?]' || true)
+STAGED=${STAGED:-0}
 STAGED_NOTE=""
 [ "$STAGED" != "0" ] && STAGED_NOTE="; $STAGED STAGED in the shared index: a commit without a pathspec would sweep them in"
 [ "$DIRTY" != "0" ] && FLAGS="$FLAGS [DIRTY TREE: $DIRTY path(s)$STAGED_NOTE — may be another agent's live work; check ownership before ANY git op]"
