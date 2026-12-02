@@ -4,7 +4,7 @@
 
 > **s054 (12/01, late):** second boot audit (`AUDIT_2.md`); boot summary shows every row within 5 trading days, FAILs on a producer error. Inbox drained (`research/2026-12-01_inbox-drain/`), ML-416 to 422; WQ-804 A on OTTO-33/34; CHG-RED-059 labelled, V4 colour by 12/16. No score moved. Later: B2 boot repair verified by PROME (residue G5, PUNCHLIST #25); Dkt 1484 531 no-title vehicles; OTTO-33 hinges on the bank-suit plaintiff list. CourtListener pages, NYSCEF block us. Older pointers cold §31.
 
-> **Next:** FB McHenry successful-bidder notice (due 12/01 11:59 PM CT; decides 12/04 vs 12/09) · CRMT 12/2–12/3 (BROCK grades; V9 after) · 12/07 Manheim and the US McHenry objection deadline · EART 2026-5 pricing ~12/08 · 12/09 FB sale hearing and Chu FPTC · 12/10 Tricolor mediation hearing and Holman application (source needed) · year-end grades 12/31. History → STATUS_COLD §20–29.
+> **Next:** FB McHenry successful-bidder notice (late; Dkt 4177 says 'as soon as practicable'; decides 12/04 vs 12/09) · CRMT 12/2–12/3 (BROCK grades; V9 after) · 12/07 Manheim and the US McHenry objection deadline · EART 2026-5 pricing ~12/08 · 12/09 FB sale hearing and Chu FPTC · 12/10 Tricolor mediation hearing and Holman application (source needed) · year-end grades 12/31. History → STATUS_COLD §20–29.
 
 ---
 
@@ -77,10 +77,10 @@ Forward events plus unresolved past events. Canonical full definitions, provenan
 
 | Date | Event | Status / next read |
 |---|---|---|
-| ~2026-12-01 (Tue) | Hertz fleet-disposal watch: $199M notes and HVF III 2021-2 ($1,000M at 9/30) mature 12/2026 | 🟡 modeled; no 8-K since 11/05 (EDGAR 12/01); not fired, not closed; LIQUID owns credit. Full row cold §23 |
-| 2026-12-01 (Tue) | First Brands McHenry All Cash auction (only if two or more binding bids) + successful-bidder notice | 🟠 PENDING: no notice on the docket at ~18:35 ET; deadline 11:59 PM CT. First Ch.7 operating reports filed 11/30 (Dkt 4168/4169): cash $177.3M at 10/31 (ML-407) |
+| ~2026-12-01 (Tue) | Hertz fleet-disposal watch: $199M notes and HVF III 2021-2 ($1,000M at 9/30) mature 12/2026 | 🟡 SWEPT 12/02: EDGAR 00:40 ET, nothing since the 11/09 Form 144, no 8-K since 11/05; not fired, not closed; next check 12/31 (notes retired, Class B funded). LIQUID owns credit. Full row cold §23 |
+| 2026-12-01 (Tue) | First Brands McHenry All Cash auction (only if two or more binding bids) + successful-bidder notice | 🟠 SWEPT 12/02: **no notice; deadline effectively missed.** Joint status update Dkt 4177 (12/01): All Cash Auction held 12/01 (so ≥2 binding cash bids; the no-cash uncontested branch is out), bids still being evaluated, notice 'as soon as practicable'. 12/03 noon CT objection deadline and the 12/04 vs 12/09 branch both hang on it (ML-427) |
 | 2026-12-03 (Thu) | CRMT rollover-debt documents in agreed form, or the APA can be terminated | 🔴 BROCK-owned; OTTO's interest: ACMAT servicing continuity. V9 re-colours only after BROCK's grade. (Nasdaq suspension at the open Wed 12/2 is BROCK's equity date, in BROCK's calendar, not OTTO's CATALYSTS) |
-| 2026-12-04 (Fri) | FB McHenry sale hearing if uncontested 11:00 CT | 🟠 confirmed. |
+| 2026-12-04 (Fri) | FB McHenry sale hearing if uncontested 11:00 CT | 🟠 at risk: the successful-bidder notice it depends on was not filed by 12/01 (Dkt 4177) |
 | 2026-12-07 (Mon) | Manheim November full-month release · FB: United States' McHenry objection deadline 12:00 CT (Dkt 4160) and trustee personnel-services motion 14:00 CT (Dkt 4176) | 🟠 confirmed |
 | ~2026-12-08 (Tue) | EART 2026-5 pricing/closing (424H, 424B5) | 🟡 modeled on 2026-4's pace; terms against 2026-4 feed combo:funding-cost (ML-410) |
 | 2026-12-09 (Wed) | FB McHenry sale hearing if contested, 13:00 CT · Chu Final Pretrial Conference 14:00 ET | 🟠 confirmed. Chu checks: NPA witness name (ECF 208), ECF 199/200 movant (ML-420) |
