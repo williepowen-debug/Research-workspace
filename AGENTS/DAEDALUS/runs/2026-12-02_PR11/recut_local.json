@@ -1,0 +1,9 @@
+{
+"RAV": {"Level":"L2","Conf":"M",
+ "Gaps":"Will-driven standing QC; no commit to any RAV file in the period (last inbox packet October 2). runs/ still contains only the August 5 preflight addendum; no six-section run report verified. Charter is builds/RAV_CHARTER.md, not an absent desk CLAUDE.md; generic read-cap rc2 is wrong-perimeter, not desk failure.",
+ "Next_upgrade":"L3 on first charter section 5 run report when Will commissions it. No autonomous launch or enforceable desk deadline."},
+"KREW": {"Level":"L0","Conf":"M",
+ "Gaps":"Built 2026-12-02 (2162840ee0), ROSTER Tier-2 d9b0299ba0, WQ-813 A. Zero owner sessions: L1 leg fails by design (STATUS 'Current judgment: NONE YET', FIRST_SESSION UNSPENT). OBSERVATIONS 0 rows, PREDICTIONS 0 rows, INSTRUMENT_VIEW and REGINALD_BRIEF 'State: NONE YET'. Collection is a copy of REGINALD's research/KRE (305 files, not refreshed since 2026-11-03) plus its October 12 studies (51 files, copied December 2 with a manifest); originals stay REGINALD's. No boot script, fetcher, KB, VX or thresholds by design. No READS declaration. TERRY, HENRY and REGINALD seams answered, terms in the charter (REGINALD: accepted with one boundary, its United Fidelity tests T1 and T3 and REG-T-01 stay REGINALD's; it reads KREW's brief when KRE is in play and at boot only after KREW's first brief plus PROME's check and READS registration). LIQUID, BOND, VIOLET seams unverified. On the route map (d1f2dfaccf).",
+ "Next_upgrade":"L1 requires a first owner session that replaces the seed STATUS with its own judgment and writes first observation rows. The proof test (DOCKET L1385, 2027-01-04) decides keep or retire; zero sessions means a retirement proposal to Will.",
+ "Notes":"→ HISTORY"}
+}

@@ -24,7 +24,7 @@ Follow the template's section order: 1 Identity · 2 File anatomy · 3 Per-dimen
 
 **Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
 **Sources read:** [files read whole · files read by head · what was only listed]
-**Staleness:** refresh when ANY fires — [2 to 4 triggers] · day clock 60 days.
+**Staleness:** refresh when ANY fires — [2 to 4 triggers] · day clock: 60 days.
 *Machine-evaluable:* `[one shell line that prints each trigger's current value]`
 ```
 

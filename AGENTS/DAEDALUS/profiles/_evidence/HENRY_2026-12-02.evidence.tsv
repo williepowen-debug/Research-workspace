@@ -1,0 +1,62 @@
+section	claim	path	line	quote
+1	Domain line	AGENTS/HENRY/CLAUDE.md	3	**Domain:** Market structure, macro data releases, volatility
+1	Velocity layer role	AGENTS/HENRY/CLAUDE.md	12	You own the "velocity" layer
+1	Not trade-position management	AGENTS/HENRY/CLAUDE.md	18	Macro + market trends, NOT trade-position management.
+1	Vol is input; VIOLET broadcasts	AGENTS/HENRY/CLAUDE.md	19	Vol is an INPUT, not a broadcast.
+1	Dashboard same URL	AGENTS/HENRY/CLAUDE.md	20	refresh the SAME URL, never mint a new one
+1	ISM <47 owned by ISHM	AGENTS/HENRY/CLAUDE.md	148	owned by ISHM since 2026-10-23 (WQ-507 A)
+1	TRADE.md retired	AGENTS/HENRY/CLAUDE.md	265	RETIRED as an output class
+2	Charter size	AGENTS/HENRY/CLAUDE.md	0	BYTES=38341
+2	STATUS size	AGENTS/HENRY/STATUS.md	0	BYTES=31947
+2	LESSONS size	AGENTS/HENRY/LESSONS.md	0	BYTES=22525
+2	MEMORY size	AGENTS/HENRY/MEMORY.md	0	BYTES=18773
+2	boot.py size	AGENTS/HENRY/scripts/boot.py	0	BYTES=37720
+2	Archive recreated 2026-10-21	AGENTS/HENRY/archive/README.md	1	# HENRY archive — recreated 2026-10-21
+2	Econ calendar window to 12-23	AGENTS/HENRY/domain/ECON_CALENDAR.md	7	**Window verified:** 2026-11-19 → 2026-12-23
+2	Evals latest PASS row	AGENTS/HENRY/evals/results.tsv	9	structural-vs-war attribution test + Credit-Primary Rule H4
+3	Boot step 1 STATUS	AGENTS/HENRY/CLAUDE.md	27	1. **Read `STATUS.md`**
+3	Boot step 3c boot.py	AGENTS/HENRY/CLAUDE.md	35	3c. **Run the boot orchestrator**
+3	Boot step 3e corrections check	AGENTS/HENRY/CLAUDE.md	43	3e. **R1 corrections check
+3	Routing split signals via WALTER	AGENTS/HENRY/CLAUDE.md	51	the split is by WHAT IT IS, not by who it is for
+3	Current judgment	AGENTS/HENRY/STATUS.md	7	**Judgment: not yet durable repair; the most likely path is still a range
+3	Grading order	AGENTS/HENRY/STATUS.md	11	**Grading order (written 12:07 ET 12/02; mutually exclusive and exhaustive
+3	Thesis/invalidation section	AGENTS/HENRY/STATUS.md	96	## THESIS / INVALIDATION TRIAD
+3	Active thresholds section	AGENTS/HENRY/STATUS.md	106	## ACTIVE THRESHOLDS — ALL STANDING LEVELS UNCHANGED
+3	Cross-desk section	AGENTS/HENRY/STATUS.md	127	## CROSS-DESK / CATALYST STACK / GAPS
+3	Evidence-type convergence rule	AGENTS/HENRY/LESSONS.md	32	Count Convergence by EVIDENCE TYPE, Not by Agent Headcount
+3	Predictions header lacks Invalidation column	AGENTS/HENRY/workbook/PREDICTIONS.tsv	1	Resolution_Date
+3	HEN-61 open	AGENTS/HENRY/workbook/PREDICTIONS.tsv	57	S&P 500 sets a new record close by 2026-12-31.
+3	HEN-63 open	AGENTS/HENRY/workbook/PREDICTIONS.tsv	59	FOMC raises the federal funds target range at the December 2026 meeting.
+3	HEN-65 open	AGENTS/HENRY/workbook/PREDICTIONS.tsv	61	S&P 500 closes at or under 6,700.00 on at least one session
+3	No publishable gamma map	AGENTS/HENRY/STATUS.md	57	Since 2026-11-30 the published map is UNAVAILABLE
+3b	STATUS owner stamp	AGENTS/HENRY/STATUS.md	3	**Last owner update:** 2026-12-02 12:07 ET
+3b	Will joint rule and count	AGENTS/HENRY/STATUS.md	104	**Standing Will rule (8/10):** VIX < 15 AND HY < 260
+3b	VIX kill leg row	AGENTS/HENRY/STATUS.md	124	| VIX kill leg | 19.26 [Cboe and VIXCLS 12/01]
+3b	HY kill observable row	AGENTS/HENRY/STATUS.md	125	| HY kill observable | 351bp [FRED 12/01]
+3b	THESIS_VALIDATION superseded	AGENTS/HENRY/workbook/THESIS_VALIDATION.md	1	# SUPERSEDED 2026-08-06
+3b	VX frozen	AGENTS/HENRY/workbook/VX.tsv	1	# FROZEN 2026-08-27 — not maintained
+3b	FLOW frozen	AGENTS/HENRY/workbook/FLOW.tsv	1	# FROZEN 2026-08-27 — not maintained
+4	Charter names an Invalidation column	AGENTS/HENRY/CLAUDE.md	248	`workbook/PREDICTIONS.tsv` Invalidation column
+4	Charter STATUS line cap 250	AGENTS/HENRY/CLAUDE.md	113	STATUS.md stays under 250 lines.
+4	Ledger staleness keyed on mtime	AGENTS/HENRY/scripts/boot.py	397	(e) LEDGER STALENESS  ·  mtime vs
+4	MARKET_DATA two-clock header	AGENTS/HENRY/workbook/MARKET_DATA.tsv	1	# Last real data refresh: 2026-12-01
+4	MAINTENANCE newest-first top	AGENTS/HENRY/MAINTENANCE.md	7	### 2026-11-24 — honest client name on `gamma_flip.py`
+4	MAINTENANCE newest entry at bottom	AGENTS/HENRY/MAINTENANCE.md	291	## 2026-11-30 — Cboe delayed-quote requests stopped
+4	STATUS rotation owed at 98%	AGENTS/HENRY/STATUS.md	144	STATUS at 98% of the read cap
+5	Banner guard in boot.py	AGENTS/HENRY/scripts/boot.py	437	if "SUPERSEDED" not in head:
+5	FROZEN skip in boot.py	AGENTS/HENRY/scripts/boot.py	408	startswith("# FROZEN")
+5	Due-scan leg	AGENTS/HENRY/scripts/boot.py	13	(d) PREDICTIONS-DUE — scan workbook/PREDICTIONS.tsv
+5	Positional reader went blind	AGENTS/HENRY/MAINTENANCE.md	214	a POSITIONAL ledger reader went silently blind
+5	LAST_COMPLETION protected	AGENTS/HENRY/CLAUDE.md	57	Do not "retire" it on a protocol audit
+5	NEXUS_BRIEF WQ-719 A rule	AGENTS/HENRY/CLAUDE.md	54	rewrite and commit it at closeout only when a figure, threshold
+5	NEXUS_BRIEF pin	AGENTS/HENRY/NEXUS_BRIEF.md	3	STATUS commit: `a9460b82ad`
+5	--publish gate	AGENTS/HENRY/CLAUDE.md	190	Since 2026-10-29 the ledger is written only with `--publish`
+5	Static thresholds	AGENTS/HENRY/CLAUDE.md	161	Static reference only. **Current levels live in `STATUS.md`**
+5	Do not over-tune keywords	AGENTS/HENRY/CLAUDE.md	68	Do not over-tune the keyword list to chase individual misses
+5	Cascade dollars unsourced	AGENTS/HENRY/CLAUDE.md	181	The five dollar magnitudes below are UNSOURCED
+5	KB 15-column schema	AGENTS/HENRY/CLAUDE.md	243	Knowledge base — **15**-column REGINALD schema
+5	LESSONS read-cap budget	AGENTS/HENRY/CLAUDE.md	232	≤32,550 B (P1 read-cap budget)
+5	MEMORY 100-line cap	AGENTS/HENRY/CLAUDE.md	235	≤100 lines; check `wc -l AGENTS/HENRY/MEMORY.md`
+5	refresh_status.py only a docstring note	AGENTS/HENRY/scripts/boot.py	6	refresh_status.py was RETIRED 2026-06-15
+6	Memory handoff section	AGENTS/HENRY/MEMORY.md	58	### CHANGES SINCE — 2026-12-02 Wednesday
+6	TERRY NO CARD answer	AGENTS/HENRY/STATUS.md	142	**TERRY answered NO CARD (18:16 ET
