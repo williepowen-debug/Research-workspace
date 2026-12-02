@@ -27,22 +27,22 @@ The one charter rule my 11/19 trim moved out is back, word for word. The inbox i
 | Heating degree days, 30-d | Mid-Atlantic −20.6%, E N Central −19.3% (report only until 12/30); Henry Hub $3.30 [11/24] vs WQ-736 line $4.50, run 0 | to 11/30 | CPC, FRED | PRIMARY |
 
 ## 1. The charter fix
-Restored to closeout step 2b of `AGENTS/AEOLUS/CLAUDE.md`, word for word from line 13 of the archive (archive untouched, nothing else changed): **"Anything I add to a closeout must be run from the launch cwd once, before it is written down as a step."** Commit **09a6cd985a**. `measure.py`: **48,622 B** (was 48,512; ceiling 50,000). `read_cap_check.py --agent AEOLUS`: rc 0.
+Restored to closeout step 2b of `AGENTS/AEOLUS/CLAUDE.md`, word for word from line 13 of the archive (archive untouched, nothing else changed): **"Anything I add to a closeout must be run from the launch cwd once, before it is written down as a step."** Commit **b4f5c33224**. `measure.py`: **48,622 B** (was 48,512; ceiling 50,000). `read_cap_check.py --agent AEOLUS`: rc 0.
 **The reworded 9/28 → 10/22 sentence:** I agree it is covered. Boot step 6c's "Never back-fill a score from a historical fire, and never let a historical fire silently expire" is the general rule, and the C5 →5 block's "Do NOT re-derive the historical fire from this rule … The resolution stands" keeps graded fires as graded. Nothing is missing; not restored.
 
 ## 2. Route practice (for DOCKET line 890)
 Counted from packets in each desk's `inbox/` + `inbox/processed/`. **HENRY receives in practice** (6 packets, C5 Rhine and Mississippi, last 11/19). **CARL receives on freight/goods prices** (11 C5 packets, live) **but water only in August** (3 C6 packets, last 8/21). **MARCO's water route is dormant** (Colorado/SW municipal packets ended 8/27). **VULCAN (3, last 8/27), REGINALD (4, last 8/27) and CREED (1, 7/22) are dormant; HAWK has never received one.** So the live AEOLUS routes not on the map are HENRY (C5) and TERRY (findings).
 
 ## 3. Inbox drain
-`inbox_census.py AEOLUS`: **before 2 top-level + 15 WALTER (your 11:03 count); after 0 + 0 (11:11 ET, re-checked 11:16 ET).** No new card arrived during the session. Logged in `board_log.tsv` (17 rows), moved to processed (commits 8d508b79b0 + 5448a1d22c). DAEDALUS's sweep #6 ask: DONE (STATUS triad now labels each row KILL or CONFIRM, carries the C5/C6 kill rows, dated 12/02); reply packet 0ed828a3eb.
+`inbox_census.py AEOLUS`: **before 2 top-level + 15 WALTER (your 11:03 count); after 0 + 0 (11:11 ET, re-checked 11:16 ET).** No new card arrived during the session. Logged in `board_log.tsv` (17 rows), moved to processed (commits cb63c61012 + 40b9ed65b1). DAEDALUS's sweep #6 ask: DONE (STATUS triad now labels each row KILL or CONFIRM, carries the C5/C6 kill rows, dated 12/02); reply packet 4e0ef42434.
 
 ## 4. WILL_QUEUE 809 (WALTER's flood cards) — my evidence
-I used the record cards (California record tides 11/23–11/25; St. Johns forecast-raised and record cards 11/25–11/29) and the 12/01 California flash-flood warning cards; the "levels unchanged" St. Johns re-reads I only confirmed against my own gauge read, so folding those onto the small-items card costs me nothing. The narrowing as written (new record, Flash Flood Emergency, new Florida warning) would cost me two kinds of alert: **a forecast or observation reaching a registered line that is not a record** (Sanford 9.5 ft, Astor 4.5, Cocoa 17.2, a warning naming a multifamily building), and **a first Flash Flood Warning outside Florida short of an Emergency** (the 12/01 Los Angeles burn-scar warnings would not have been carded). Adding those two cases to WALTER's three would keep everything I used. Sent to WALTER (5cca4f8369).
+I used the record cards (California record tides 11/23–11/25; St. Johns forecast-raised and record cards 11/25–11/29) and the 12/01 California flash-flood warning cards; the "levels unchanged" St. Johns re-reads I only confirmed against my own gauge read, so folding those onto the small-items card costs me nothing. The narrowing as written (new record, Flash Flood Emergency, new Florida warning) would cost me two kinds of alert: **a forecast or observation reaching a registered line that is not a record** (Sanford 9.5 ft, Astor 4.5, Cocoa 17.2, a warning naming a multifamily building), and **a first Flash Flood Warning outside Florida short of an Emergency** (the 12/01 Los Angeles burn-scar warnings would not have been carded). Adding those two cases to WALTER's three would keep everything I used. Sent to WALTER (d4e6b5cb3e).
 
 ## 5. Owed rows
 | DOCKET line | What I did | Not done |
 |---|---|---|
-| 784 (12/04, FEMA cost-shift) | Inputs to CORAL by packet (e785120aa0, corrected 4bb333d591): declaration facts, flood duration; CORAL's trigger re-base is yours | No new FEMA document read |
+| 784 (12/04, FEMA cost-shift) | Inputs to CORAL by packet (1fe5f50c99, corrected 78b8e1fa03): declaration facts, flood duration; CORAL's trigger re-base is yours | No new FEMA document read |
 | 1243 (12/04, Florida flood sweep) | Hazard + winter-outlook contribution to CORAL in the same packet, with a forward view: Sanford does not reach 9.5 ft (~90%, unscored) through 12/13; wet DJF (CPC 70%, AEO-19 75%) keeps the basin from draining | — |
 | 1319 (12/07, reader sweep) | My three items were closed 11/29 (low water ended KB-343; Henry Hub refreshed KB-345; alert pass KB-348); Henry Hub re-read today, still $3.30 [11/24] (FRED has no later cell) | — |
 | 1013 (AEO-14, 12/10) | Not graded. Note: through 11/30 the longest AO run ≤ −1.0 is 4 days and only 12/01–12/04 remain, so the 5-day run can no longer occur unless CPC revises earlier days | — |
@@ -61,12 +61,12 @@ None. (C1 2→1 is a score move inside my charter's written exit rule, forced by
 - Not run from the instrument: none of my closeout checks were skipped (domain log clean, read cap rc 0, claim check, orphan check, consumer check; the consumer hits on "15/30" are dated NEXUS digests, no packet sent).
 
 ## Commits
-09a6cd985a (charter) · 8d508b79b0 + 5448a1d22c (drain, ledgers) · 0ed828a3eb (DAEDALUS) · e785120aa0 + 4bb333d591 (CORAL) · edbb4d3522 (TERRY) · 5cca4f8369 (WALTER) · 5f84455230 (closeout: STATUS, NEXUS_BRIEF, SCRATCH, CALENDAR, KB) · this memo.
+b4f5c33224 (charter) · cb63c61012 + 40b9ed65b1 (drain, ledgers) · 4e0ef42434 (DAEDALUS) · 1fe5f50c99 + 78b8e1fa03 (CORAL) · 2933da523f (TERRY) · d4e6b5cb3e (WALTER) · 22a2203adb (closeout: STATUS, NEXUS_BRIEF, SCRATCH, CALENDAR, KB) · memo d67e7d5c22 · stamp fixes c8cf668168 and four packet stamp commits. *(Hashes are the post-rebase ones: safe-push aborted non-ff on BRENT's 4b11c3ba90, no path overlap, rebased and re-pushed at 11:18 ET.)*
 
 ```
 STATUS: ✅ DONE
 CHANGED: AGENTS/AEOLUS/{CLAUDE.md, STATUS.md, NEXUS_BRIEF.md, SCRATCH.md, CALENDAR.md, board_log.tsv, workbook/KB.tsv, workbook/PREDICTIONS.tsv, water|hurricane|regime|wildfire/workbook/LOG.tsv, inbox/ (17 to processed)}; packets to CORAL, TERRY, WALTER, DAEDALUS; this memo
-RESULT: Charter rule restored word for word (09a6cd985a, 48,622 B). Inbox 2+15 → 0+0. AEO-01 HIT (final ACE 19.53, 15.9% of normal), C1 2→1, composite 14/30; C6 agreement band ORANGE 12/02; St. Johns above record to 12/09+ (Sanford 9.24, line 9.5 not forecast); CA 12/01 storm no loss figure; TERRY: no implication ×4.
+RESULT: Charter rule restored word for word (b4f5c33224, 48,622 B). Inbox 2+15 → 0+0. AEO-01 HIT (final ACE 19.53, 15.9% of normal), C1 2→1, composite 14/30; C6 agreement band ORANGE 12/02; St. Johns above record to 12/09+ (Sanford 9.24, line 9.5 not forecast); CA 12/01 storm no loss figure; TERRY: no implication ×4.
 GAPS: Hurricane worker proposals, water/SOURCES.md rotation, Contargo/barge/Panama reads carried; Nevada v. Burgum docket unread (account required).
 WILL_NEEDS: None (WQ-809 evidence paragraph in § 4 for PROME to carry).
 FOLLOW-UP: MWD vote 12/08 (AEO-18 grade 12/11); AEO-14 grade 12/10; C5 re-judge after 12/07; CORAL wakes 12/04 with my packet.
