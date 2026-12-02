@@ -1,6 +1,6 @@
 # analyze.py positive and null control (synthetic data), run before any real study output
 
-**Run:** 2026-12-02 ~00:55 ET, on generated extracts only (no SEC data).
+**Run:** 2026-12-02, before 00:49 ET (committed `f7030cd9b1` at 00:49:38 ET; the earlier "~00:55" stamp was typed, not read from the clock), on generated extracts only (no SEC data).
 
 | Run | Built in | Recovered | Verdict |
 |---|---|---|---|
