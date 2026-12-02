@@ -30,18 +30,22 @@ overwriting it. Removed/unavailable names stay in the preference file but cannot
 appear as launch targets; other favorites keep working.
 
 **Consumer specialists:** CARL's six specialists are collapsed beneath CARL in
-All agents and Consumers & housing. Click **Show consumer specialists**, or
+All agents and Jobs & consumers. Click **Show consumer specialists**, or
 highlight the section and press Enter/Space, to expand it. Collapsing preserves
 checked specialists and their instructions, and the section shows how many are
 selected. Search, Favorites and Due today / overdue show matching specialists
 directly. Opening a specialist from Selected & groups or the Instructions dropdown
 expands its section automatically. A section heading is never a launch target.
 
-The browsing categories are **Coordination & research**, **Banks & credit**,
-**Consumers & housing**, **Markets & liquidity**, **Global economies**,
-**Industry & technology**, **Energy & resources**, and **Geopolitics & cyber**.
-GIBBS is in Banks & credit; ISHM and VULCAN are in Industry & technology; ORACLE is
-in Coordination & research; CORAL is with HOMER and MARCO in Consumers & housing.
+The browsing categories are **System & coordination**, **Research & decisions**,
+**Markets & instruments**, **Banks & credit**, **Jobs & consumers**,
+**Housing & property**, **Industry & technology**, **Energy & resources**,
+**Global economies**, **Politics & conflicts**, and **Personal learning**.
+KREW and QUBE join HENRY, LIQUID, BOND and VIOLET in Markets & instruments.
+HOMER, CREED and CORAL share Housing & property; MARCO joins LABOR and CARL
+in Jobs & consumers. OTTO, CRUISE and CYPHER join ISHM and VULCAN in
+Industry & technology. Favorites and saved groups remain available for your
+own combinations across subjects.
 These are personal browsing categories, not changes to desk responsibilities.
 
 With multiple agents checked, **Apply edits to all selected agents** defaults on.
@@ -305,8 +309,9 @@ new model choices and history format. Agent terminal sessions can remain open.
   New and resumed sessions launch without Telegram channel flags.
 - CARL's specialists use their nested folders. Project folders and startup files
   are checked; the launcher never creates missing desks or substitutes another.
-- The configuration contains 51 launch targets, including GIBBS (Banks & credit),
-  ISHM (Industry & technology), CYPHER and YURI (Geopolitics & cyber), and VIRGIL
+- The configuration contains 53 launch targets, including KREW and QUBE
+  (Markets & instruments), CYPHER (Industry & technology), YURI
+  (Politics & conflicts), and VIRGIL
   (Personal learning). ARCHITECT, CAREER and ZION remain removed from the menu;
   their folders and saved sessions are untouched. Legacy reference is absent.
   VIRGIL needs its private project at `WILL/private/fellowship/` on each machine.

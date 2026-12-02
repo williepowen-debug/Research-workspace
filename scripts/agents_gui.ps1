@@ -1587,7 +1587,7 @@ if ($SmokeTest) {
             }
             $search.Text='Student loans'
             if ($list.Items.Count -ne 1 -or $list.Items[0].Entry.name -ne 'STUE' -or $list.Items[0].Display -notmatch 'Student loans') {throw 'Short descriptions are not displayed/searchable'}
-            $search.Clear(); Select-Category 'Consumers & housing'
+            $search.Clear(); Select-Category 'Jobs & consumers'
             $section=@($list.SectionRows)[0]; $list.SelectedIndex=$section
             $list.SetItemChecked($section,$true)
             if ($start.Enabled -or $resume.Enabled -or $list.GetItemChecked($section) -or $script:checked.Count -ne 0) {throw 'Section header can launch or enter selection'}
@@ -1616,7 +1616,7 @@ if ($SmokeTest) {
             if ($script:checked.Count -ne 0 -or $batch.Visible) {throw 'Checkbox click did not clear batch'}
             Focus-Agent 'STUE' 'Agents'
             $list.SetItemChecked($list.SelectedIndex,$true); $task.Text='Preserve this specialist task'
-            Select-Category 'Consumers & housing'; $search.Clear()
+            Select-Category 'Jobs & consumers'; $search.Clear()
             $list.SelectedIndex=@($list.SectionRows)[0]; $list.ToggleSection()
             if (@($list.Items | Where-Object {$_.Entry.parent}).Count -ne 0 -or $script:checked.Count -ne 1 -or @(Selected-Requests)[0].name -ne 'STUE' -or $script:settings['STUE'].task -cne 'Preserve this specialist task') {throw 'Collapse lost hidden selection/task'}
             if (@($list.Items | Where-Object {$_.SectionParent}).Display -notmatch '1 selected') {throw 'Collapsed section hides selected count'}
@@ -2063,7 +2063,7 @@ if ($SmokeTest) {
             $bitmap=New-Object Drawing.Bitmap($form.Width,$form.Height)
             $form.DrawToBitmap($bitmap,(New-Object Drawing.Rectangle(0,0,$form.Width,$form.Height)))
             $bitmap.Save((Join-Path $data.directory 'favorites.png')); $bitmap.Dispose()
-            Focus-Agent 'CARL' 'Agents'; Select-Category 'Consumers & housing'; $search.Clear(); Filter-Agents 'CARL'; $form.Refresh()
+            Focus-Agent 'CARL' 'Agents'; Select-Category 'Jobs & consumers'; $search.Clear(); Filter-Agents 'CARL'; $form.Refresh()
             $bitmap=New-Object Drawing.Bitmap($form.Width,$form.Height)
             $form.DrawToBitmap($bitmap,(New-Object Drawing.Rectangle(0,0,$form.Width,$form.Height)))
             $bitmap.Save((Join-Path $data.directory 'specialists-collapsed.png')); $bitmap.Dispose()

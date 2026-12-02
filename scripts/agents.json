@@ -5,7 +5,7 @@
       "name": "PROME",
       "path": "PROME",
       "purpose": "Coordination, decisions, and final synthesis.",
-      "group": "Coordination & research",
+      "group": "System & coordination",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Coordination & decisions"
@@ -14,7 +14,7 @@
       "name": "WALTER",
       "path": "AGENTS/WALTER",
       "purpose": "Signal intake and routing.",
-      "group": "Coordination & research",
+      "group": "System & coordination",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Signals & news"
@@ -23,7 +23,7 @@
       "name": "CATO",
       "path": "AGENTS/CATO",
       "purpose": "Independent advice on system direction, productivity, and reliability.",
-      "group": "Coordination & research",
+      "group": "System & coordination",
       "kind": "cato",
       "default_runtime": "astra",
       "short_description": "System advice"
@@ -32,7 +32,7 @@
       "name": "DAEDALUS",
       "path": "AGENTS/DAEDALUS",
       "purpose": "Agent architecture, structure, and lifecycle.",
-      "group": "Coordination & research",
+      "group": "System & coordination",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Agent architecture"
@@ -41,7 +41,7 @@
       "name": "NEXUS",
       "path": "AGENTS/NEXUS",
       "purpose": "Cross-agent synthesis and contradictions.",
-      "group": "Coordination & research",
+      "group": "Research & decisions",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Research synthesis"
@@ -50,7 +50,7 @@
       "name": "RED",
       "path": "AGENTS/RED",
       "purpose": "Adversarial review and thesis challenges.",
-      "group": "Coordination & research",
+      "group": "Research & decisions",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Challenge the thesis"
@@ -59,7 +59,7 @@
       "name": "DEWEY",
       "path": "AGENTS/DEWEY",
       "purpose": "Focused, source-backed research.",
-      "group": "Coordination & research",
+      "group": "Research & decisions",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Source research"
@@ -68,7 +68,7 @@
       "name": "TERRY",
       "path": "AGENTS/TERRY",
       "purpose": "Trade construction and risk structure; Will approves trades.",
-      "group": "Coordination & research",
+      "group": "Research & decisions",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Trade construction"
@@ -77,10 +77,64 @@
       "name": "ORACLE",
       "path": "AGENTS/ORACLE",
       "purpose": "Prediction-market evidence.",
-      "group": "Coordination & research",
+      "group": "Research & decisions",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Prediction markets"
+    },
+    {
+      "name": "HENRY",
+      "path": "AGENTS/HENRY",
+      "purpose": "Macro releases, market structure, and positioning.",
+      "group": "Markets & instruments",
+      "kind": "fleet",
+      "default_runtime": "opus",
+      "short_description": "Macro & positioning"
+    },
+    {
+      "name": "LIQUID",
+      "path": "AGENTS/LIQUID",
+      "purpose": "Funding markets and financial plumbing.",
+      "group": "Markets & instruments",
+      "kind": "fleet",
+      "default_runtime": "opus",
+      "short_description": "Funding & liquidity"
+    },
+    {
+      "name": "BOND",
+      "path": "AGENTS/BOND",
+      "purpose": "Rates, Treasury markets, and credit spreads.",
+      "group": "Markets & instruments",
+      "kind": "fleet",
+      "default_runtime": "opus",
+      "short_description": "Rates & credit spreads"
+    },
+    {
+      "name": "VIOLET",
+      "path": "AGENTS/VIOLET",
+      "purpose": "Volatility and its transmission to markets.",
+      "group": "Markets & instruments",
+      "kind": "fleet",
+      "default_runtime": "opus",
+      "short_description": "Volatility"
+    },
+    {
+      "name": "KREW",
+      "path": "AGENTS/KREW",
+      "purpose": "KRE the regional-bank ETF as an instrument: its record, patterns, and a standing view.",
+      "group": "Markets & instruments",
+      "kind": "fleet",
+      "default_runtime": "opus",
+      "short_description": "KRE instrument desk"
+    },
+    {
+      "name": "QUBE",
+      "path": "AGENTS/QUBE",
+      "purpose": "QQQ the Nasdaq-100 ETF as an instrument: its record, patterns, and a standing view.",
+      "group": "Markets & instruments",
+      "kind": "fleet",
+      "default_runtime": "opus",
+      "short_description": "QQQ instrument desk"
     },
     {
       "name": "REGINALD",
@@ -128,24 +182,6 @@
       "short_description": "Flagstar"
     },
     {
-      "name": "KREW",
-      "path": "AGENTS/KREW",
-      "purpose": "KRE the regional-bank ETF as an instrument: its record, patterns, and a standing view.",
-      "group": "Banks & credit",
-      "kind": "fleet",
-      "default_runtime": "opus",
-      "short_description": "KRE instrument desk"
-    },
-    {
-      "name": "CREED",
-      "path": "AGENTS/CREED",
-      "purpose": "National commercial real estate and CMBS.",
-      "group": "Banks & credit",
-      "kind": "fleet",
-      "default_runtime": "opus",
-      "short_description": "Commercial property credit"
-    },
-    {
       "name": "BROCK",
       "path": "AGENTS/BROCK",
       "purpose": "Private credit and business development companies.",
@@ -167,7 +203,7 @@
       "name": "LABOR",
       "path": "AGENTS/LABOR",
       "purpose": "Employment, claims, hiring, and workforce stress.",
-      "group": "Consumers & housing",
+      "group": "Jobs & consumers",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Jobs & employment"
@@ -176,7 +212,7 @@
       "name": "CARL",
       "path": "AGENTS/CARL",
       "purpose": "Consumer credit, spending, and household stress.",
-      "group": "Consumers & housing",
+      "group": "Jobs & consumers",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Consumer credit & spending"
@@ -185,7 +221,7 @@
       "name": "STUE",
       "path": "AGENTS/CARL/sub_agents/STUE",
       "purpose": "Federal student-loan stress; CARL specialist.",
-      "group": "Consumers & housing",
+      "group": "Jobs & consumers",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Student loans",
@@ -195,7 +231,7 @@
       "name": "POLLY",
       "path": "AGENTS/CARL/sub_agents/POLLY",
       "purpose": "Insurance affordability and market stress; CARL specialist.",
-      "group": "Consumers & housing",
+      "group": "Jobs & consumers",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Insurance affordability",
@@ -205,7 +241,7 @@
       "name": "DOC",
       "path": "AGENTS/CARL/sub_agents/DOC",
       "purpose": "Healthcare costs and medical debt; CARL specialist.",
-      "group": "Consumers & housing",
+      "group": "Jobs & consumers",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Healthcare costs",
@@ -215,7 +251,7 @@
       "name": "GIG",
       "path": "AGENTS/CARL/sub_agents/GIG",
       "purpose": "Gig-economy saturation and worker stress; CARL specialist.",
-      "group": "Consumers & housing",
+      "group": "Jobs & consumers",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Gig workers",
@@ -225,7 +261,7 @@
       "name": "PHAN",
       "path": "AGENTS/CARL/sub_agents/PHAN",
       "purpose": "Phantom debt and shadow credit; CARL specialist.",
-      "group": "Consumers & housing",
+      "group": "Jobs & consumers",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Shadow consumer debt",
@@ -235,128 +271,47 @@
       "name": "POP",
       "path": "AGENTS/CARL/sub_agents/POP",
       "purpose": "Small-business stress; CARL specialist.",
-      "group": "Consumers & housing",
+      "group": "Jobs & consumers",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Small businesses",
       "parent": "CARL"
     },
     {
-      "name": "OTTO",
-      "path": "AGENTS/OTTO",
-      "purpose": "Auto-industry fraud and credit stress.",
-      "group": "Consumers & housing",
-      "kind": "fleet",
-      "default_runtime": "opus",
-      "short_description": "Auto credit & industry"
-    },
-    {
-      "name": "HOMER",
-      "path": "AGENTS/HOMER",
-      "purpose": "Housing-market conditions.",
-      "group": "Consumers & housing",
-      "kind": "fleet",
-      "default_runtime": "opus",
-      "short_description": "Housing"
-    },
-    {
       "name": "MARCO",
       "path": "AGENTS/MARCO",
       "purpose": "Population movement, migration, and visitor flows.",
-      "group": "Consumers & housing",
+      "group": "Jobs & consumers",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Migration & tourism"
     },
     {
-      "name": "CRUISE",
-      "path": "AGENTS/CRUISE",
-      "purpose": "Cruise operators, demand, and financial health.",
-      "group": "Consumers & housing",
+      "name": "HOMER",
+      "path": "AGENTS/HOMER",
+      "purpose": "Housing-market conditions.",
+      "group": "Housing & property",
       "kind": "fleet",
       "default_runtime": "opus",
-      "short_description": "Cruise demand & operators"
+      "short_description": "Housing"
+    },
+    {
+      "name": "CREED",
+      "path": "AGENTS/CREED",
+      "purpose": "National commercial real estate and CMBS.",
+      "group": "Housing & property",
+      "kind": "fleet",
+      "default_runtime": "opus",
+      "short_description": "Commercial property credit"
     },
     {
       "name": "CORAL",
       "path": "AGENTS/CORAL",
       "purpose": "Florida economic and property-risk convergence.",
-      "group": "Consumers & housing",
+      "group": "Housing & property",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Florida property & economy"
-    },
-    {
-      "name": "HENRY",
-      "path": "AGENTS/HENRY",
-      "purpose": "Macro releases, market structure, and positioning.",
-      "group": "Markets & liquidity",
-      "kind": "fleet",
-      "default_runtime": "opus",
-      "short_description": "Macro & positioning"
-    },
-    {
-      "name": "LIQUID",
-      "path": "AGENTS/LIQUID",
-      "purpose": "Funding markets and financial plumbing.",
-      "group": "Markets & liquidity",
-      "kind": "fleet",
-      "default_runtime": "opus",
-      "short_description": "Funding & liquidity"
-    },
-    {
-      "name": "BOND",
-      "path": "AGENTS/BOND",
-      "purpose": "Rates, Treasury markets, and credit spreads.",
-      "group": "Markets & liquidity",
-      "kind": "fleet",
-      "default_runtime": "opus",
-      "short_description": "Rates & credit spreads"
-    },
-    {
-      "name": "VIOLET",
-      "path": "AGENTS/VIOLET",
-      "purpose": "Volatility and its transmission to markets.",
-      "group": "Markets & liquidity",
-      "kind": "fleet",
-      "default_runtime": "opus",
-      "short_description": "Volatility"
-    },
-    {
-      "name": "QUBE",
-      "path": "AGENTS/QUBE",
-      "purpose": "QQQ the Nasdaq-100 ETF as an instrument: its record, patterns, and a standing view.",
-      "group": "Markets & liquidity",
-      "kind": "fleet",
-      "default_runtime": "opus",
-      "short_description": "QQQ instrument desk"
-    },
-    {
-      "name": "SAM",
-      "path": "AGENTS/SAM",
-      "purpose": "Japan, the Bank of Japan, and carry trades.",
-      "group": "Global economies",
-      "kind": "fleet",
-      "default_runtime": "opus",
-      "short_description": "Japan & carry trades"
-    },
-    {
-      "name": "ZHAO",
-      "path": "AGENTS/ZHAO",
-      "purpose": "China and capital flows.",
-      "group": "Global economies",
-      "kind": "fleet",
-      "default_runtime": "opus",
-      "short_description": "China & capital flows"
-    },
-    {
-      "name": "HANS",
-      "path": "AGENTS/HANS",
-      "purpose": "Europe and its financial transmission channels.",
-      "group": "Global economies",
-      "kind": "fleet",
-      "default_runtime": "opus",
-      "short_description": "European economy"
     },
     {
       "name": "ISHM",
@@ -375,6 +330,37 @@
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "AI & semiconductors"
+    },
+    {
+      "name": "OTTO",
+      "path": "AGENTS/OTTO",
+      "purpose": "Auto-industry fraud and credit stress.",
+      "group": "Industry & technology",
+      "kind": "fleet",
+      "default_runtime": "opus",
+      "short_description": "Auto credit & industry"
+    },
+    {
+      "name": "CRUISE",
+      "path": "AGENTS/CRUISE",
+      "purpose": "Cruise operators, demand, and financial health.",
+      "group": "Industry & technology",
+      "kind": "fleet",
+      "default_runtime": "opus",
+      "short_description": "Cruise demand & operators"
+    },
+    {
+      "name": "CYPHER",
+      "path": "AGENTS/CYPHER",
+      "purpose": "Cyber incidents and market consequences.",
+      "group": "Industry & technology",
+      "kind": "fleet",
+      "default_runtime": "opus",
+      "claude_args": [
+        "--model",
+        "claude-opus-5-5"
+      ],
+      "short_description": "Cybersecurity & markets"
     },
     {
       "name": "BRENT",
@@ -422,10 +408,37 @@
       "short_description": "Fertilizer & food"
     },
     {
+      "name": "SAM",
+      "path": "AGENTS/SAM",
+      "purpose": "Japan, the Bank of Japan, and carry trades.",
+      "group": "Global economies",
+      "kind": "fleet",
+      "default_runtime": "opus",
+      "short_description": "Japan & carry trades"
+    },
+    {
+      "name": "ZHAO",
+      "path": "AGENTS/ZHAO",
+      "purpose": "China and capital flows.",
+      "group": "Global economies",
+      "kind": "fleet",
+      "default_runtime": "opus",
+      "short_description": "China & capital flows"
+    },
+    {
+      "name": "HANS",
+      "path": "AGENTS/HANS",
+      "purpose": "Europe and its financial transmission channels.",
+      "group": "Global economies",
+      "kind": "fleet",
+      "default_runtime": "opus",
+      "short_description": "European economy"
+    },
+    {
       "name": "HAWK",
       "path": "AGENTS/HAWK",
       "purpose": "Cross-war geopolitical synthesis.",
-      "group": "Geopolitics & cyber",
+      "group": "Politics & conflicts",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Geopolitical synthesis"
@@ -434,7 +447,7 @@
       "name": "FALCON",
       "path": "AGENTS/FALCON",
       "purpose": "Iran and Gulf war theater.",
-      "group": "Geopolitics & cyber",
+      "group": "Politics & conflicts",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Iran & Gulf"
@@ -443,7 +456,7 @@
       "name": "YURI",
       "path": "AGENTS/YURI",
       "purpose": "Russian state decisions and intent across channels; cites dated state instruments.",
-      "group": "Geopolitics & cyber",
+      "group": "Politics & conflicts",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Russian state decisions"
@@ -452,7 +465,7 @@
       "name": "OSPREY",
       "path": "AGENTS/OSPREY",
       "purpose": "Russia and Ukraine war theater.",
-      "group": "Geopolitics & cyber",
+      "group": "Politics & conflicts",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Russia & Ukraine"
@@ -461,23 +474,10 @@
       "name": "BARON",
       "path": "AGENTS/BARON",
       "purpose": "Political-financial networks and policy beneficiaries.",
-      "group": "Geopolitics & cyber",
+      "group": "Politics & conflicts",
       "kind": "fleet",
       "default_runtime": "opus",
       "short_description": "Politics & beneficiaries"
-    },
-    {
-      "name": "CYPHER",
-      "path": "AGENTS/CYPHER",
-      "purpose": "Cyber incidents and market consequences.",
-      "group": "Geopolitics & cyber",
-      "kind": "fleet",
-      "default_runtime": "opus",
-      "claude_args": [
-        "--model",
-        "claude-opus-5-5"
-      ],
-      "short_description": "Cybersecurity & markets"
     },
     {
       "name": "VIRGIL",
