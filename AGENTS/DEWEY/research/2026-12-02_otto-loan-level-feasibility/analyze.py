@@ -59,10 +59,12 @@ def load_trust(d):
                 present[m].add(a)
                 if f(r["currentDelinquencyStatus"]) >= 30 and a not in first30:
                     first30[a] = m
-                if r["zeroBalanceCode"] == "4" and f(r["chargedoffPrincipalAmount"]) > 0:
+                if r["zeroBalanceCode"] == "4":
+                    # The charged-off amount is reported only in the charge-off month (0 afterwards),
+                    # so the follow-up lookup keys on the zero-balance code alone (fix, 2026-12-02 01:15 ET).
                     flags[m][a] = r["repossessedIndicator"]
                     zb = r["zeroBalanceEffectiveDate"]
-                    if zb and ym(zb) == m and a not in events:
+                    if zb and ym(zb) == m and f(r["chargedoffPrincipalAmount"]) > 0 and a not in events:
                         events[a] = dict(month=m, state=r["obligorGeographicLocation"],
                                          score=score_band(r["obligorCreditScore"]),
                                          mob=(m - ym(r["originationDate"])) // 12 if r["originationDate"] else -1,
