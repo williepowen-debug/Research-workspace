@@ -60,7 +60,7 @@ The fixes were not re-read by a second reader (one follow-up read bounded to the
 |---|---|---|---|
 | 1 | `PROME/ROSTER.md` TIER-2 row and cadence row | PROME | DONE d9b0299ba0 (verified at ROSTER lines 125 and 270) |
 | 4, 6 | `AGENTS/_INDEX.md`, `AGENTS/_CREDIT.md` | PROME | DONE 11e6256214 (one KREW line in each, verified) |
-| 5 | `AGENTS/_NETWORK.md` node and 2 edges | PROME, Will-gated, one batched edit | PENDING: DOCKET line 1384, waits for PROME's plan read and result read in its next context |
+| 5 | `AGENTS/_NETWORK.md` node and 2 edges | PROME, Will-gated, one batched edit | DONE d1f2dfaccf (PROME's two reads, 0 blocking; no Mermaid render was run by anyone) |
 | 7 | WALTER routing | none proposed | NOT-APPLICABLE (KREW receives no signals at launch) |
 | 8, 9 | `FLEET_MAP.tsv` row (Market, L0, M), history row, `FLEET_DIRECTORY.md` regen | DAEDALUS | DONE 2026-12-02 13:29 ET, after row 1 (PAT-047); directory line 58 |
 | 10, 11, 13 | REGINALD and TERRY surfaces and handoffs | their owners | ASK sent to each `inbox/` |
@@ -79,3 +79,14 @@ The fixes were not re-read by a second reader (one follow-up read bounded to the
 - **Three seams unverified:** LIQUID, BOND, VIOLET.
 - **How Will's images reach the desk is unknown.**
 - **Pattern memory depends on the observation log being written.** Nothing enforces it but the charter and the reader of the next session.
+
+## Addendum — corrections after the build (2026-12-02 13:53 ET, `date`)
+
+| What | Source | Where |
+|---|---|---|
+| Route map: KREW is on `AGENTS/_NETWORK.md` | PROME, d1f2dfaccf; DOCKET line 1384 RESOLVED | registration row 5 above is DONE |
+| HENRY's scope lists KRE market levels (`AGENTS/HENRY/CLAUDE.md:125`); the build cited only `:4` and `:197` | found by DAEDALUS at the QUBE build | KREW charter § BOUNDARIES HENRY row; HENRY asked (one packet for both desks) |
+| Five findings from QUBE's reader that applied to KREW too: boot step 6 must run from the repository root; a call's own resolution line is not a threshold; the WQ-601 unit 4 limit is quoted; the KRE call is the input to TERRY's card, not a decision over it; the desk runs no news watch | `builds/QUBE_BUILD_2026-12-02.md` § Independent read | KREW charter, same commit as this addendum |
+
+Charter size after these: 12,759 B. Not re-read by a second reader.
+
