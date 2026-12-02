@@ -17,6 +17,8 @@
 
 - [2026-10-30] **Carried from the rotated 10/30 session note (own catches):** after any `--publish`, write the wall rows by hand in the same edit (the script writes flips and GEX only); comparing a gamma profile across days mixes in expiry roll-off, so compare flips, not $B, across an expiry; Cboe chain open interest after the close is the PRIOR day's trades (the day's trading reaches OCC the next morning).
 
+- [2026-12-02] **Will's corrections, one session (all mine):** (1) a bond fund's price move on its ex-date is not a return: HYG/LQD went ex 12/01 (first business day, monthly) and my 'junk funds fell on rates' died on total return; the vendor's dividend history was EMPTY, so read the issuer's table (fleet memory `finding_a_spread_needs_a_basis_neutral_to_what_its_legs_do_not_share` n+1). (2) SKEW is a PRICE-shape index; never write 'protection buying' from it without strike volume or open interest. (3) My outlook buckets left a rates-led break unnamed (LESSONS § enumerate the outcome space, recurrence); write an explicit grading order (a break wins over a later recovery). (4) Label judgment-sized odds moves DISCRETIONARY; report a pre-registered cell as an observation, causes qualified. (5) Chips need not lead a healthy session: grade breadth, report SMH.
+
 ## Findings
 
 - [2026-04-17] When oil shocks reverse on unilateral headlines, regional-bank beta (KRE, APO) gives back most of the AM rally by close — conviction bid is small vs beta bid.
@@ -53,17 +55,18 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-01 Tuesday close (Will's own window, launched 13:42 ET; desktop; Claude Code, Opus 5.5; session henry-d2, the ListAgents name)
+### CHANGES SINCE — 2026-12-02 Wednesday (Will's own window, launched 10:01 ET; desktop; Claude Code, Opus 5.5; session 78a7dcde)
 
-- **Morning (henry-2026-12-01-285aad5a):** D:L1305 leg 2 NOT MET (FRED HY 11/30 360, posted 11:18–11:30 ET; use `curl -sSL`, plain `-s` returned empty once); 11/30 VIX 22.08 → settle 21.96, RSP 217.51 → 217.70 final. **A 16:17 ET vendor daily bar is not final for ETFs either:** re-pull it next morning before quoting a margin.
-- **Close (18:13 ET vendor bars):** repair test MET on all three legs ⇒ view 60/15/25 → **55/10/35**. S&P 7,404.20, 200-day incl. today 7,359.67 (first close above since 11/16); RSP 218.59 (+0.41%); HY 360. The named risk ALSO happened (10Y par 5.06 RED, junk funds down on rates, chip-led): rule applied, disagreement recorded. KB ML-HEN-275. TERRY: NO CARD. Dashboard v8 published.
-- **Treasury par URL moved:** `daily-treasury-rates.csv/2026/all?...` now 404; use `https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-yield-curve/csv/current-month.csv` (archive: `.../daily-treasury-rate-archives/par-yield-curve-rates-2026.csv`, per BOND's `curve_1201.py`).
-- **Vendor gamma after the close is junk:** `gamma_flip.py --source vendor --both` at 18:32 ET gave walls 8,050 put / 5,575 call and a 14d/35d sign split. Read gamma pre-open or mid-session only.
-- **Typed stamp again:** wrote "18:2x ET" on the TERRY packet; the clock read 18:16 (TERRY caught it). Stamp from `date` in the same command.
-- HOMER FMHPI packet noted (ML-HEN-274, combo:household-wealth-effect); the −20% Punta Gorda line is HOMER's own packet edge, not mine (HOMER relabelled).
+- **Boot:** 12/01 legs confirmed (RSP 218.59 held; VIX settle 19.26 Cboe and FRED; FRED SP500 7,404.20); SKEW 12/01 152.58 ORANGE; WALTER lane 9 → 0; corrections rc 0. Vendor gamma 14d/35d sign split, no regime.
+- **FRED 12/01:** HY 351 (−9), BB 206, B 386, CCC 1,353; IG 95. Treasury par 12/01 3Y–10Y +11 to +13bp.
+- **View re-cut (Will's question):** range / credit-led / break without credit leading (mostly rates) / repair = **55 / 5 / 10 / 30** to the 12/9 close, unscored; grading order in STATUS § MIDDAY (break wins; repair is an END test).
+- **Corrections:** HYG/LQD ex-distribution (KB ML-HEN-282); SKEW price not flow (ML-HEN-281). TERRY packet on the rates-led bucket (3ea05f06de).
+- **12/02 close read pre-registered (e12e94f7e0, 12:07 ET; labels a9460b82ad):** A/B/C/D on RSP vs 218.59 and 10Y par vs 5.06; odds moves DISCRETIONARY. Session wake 16:37 ET (CronCreate, session-only: dies if the window closes).
+- STATUS at 96% of the read cap after four verbatim rotations (STATUS_COLD § ROT-12/02 to -12/02d).
 
 ### NEXT SESSION
 
-1. Wed 12/02 morning: FRED SP500 and VIXCLS 12/01, Cboe VIX history row, RSP bar re-pull, FRED HY 12/01. RSP at or under 217.70 or S&P under 7,359.45 reverses the view move.
-2. HEN-65 and payrolls 12/4 (unscored about 1%); FOMC 12/9 (HEN-63 0.70, own ~85%); CPI 12/10; PCE Nov 12/23.
-3. LESSONS rotation (78%); DAEDALUS K38–K52; broadening letter still unregistered; ECON_CALENDAR rebuild before 12/21.
+1. If the 12/02 close was not graded in-session: grade the A/B/C/D cell exactly as committed (STATUS § MIDDAY), observation only, then lead with what held or failed and whether positioning changes.
+2. FRED HY 12/02 and SP500 12/02; HEN-65 and payrolls 12/4; FOMC 12/9 grades the 55/5/10/30 buckets (HEN-63 same day); CPI 12/10.
+3. **Fund-gauge repair PENDING:** `credit_monitor.py` HY fund proxy is price-only; fix must reproduce HYG 11/30 → 12/01 +0.02% (with $0.395001) and LQD −0.66% (with $0.439215) before closing.
+4. LESSONS rotation (78%) then promote the ex-date lesson; DAEDALUS K38–K52; broadening letter; ECON_CALENDAR rebuild before 12/21.
