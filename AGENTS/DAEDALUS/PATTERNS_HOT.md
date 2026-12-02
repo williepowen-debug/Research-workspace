@@ -1,5 +1,5 @@
 # PATTERNS — HOT INDEX (GENERATED — do not hand-edit; regenerate via scripts/regen_patterns_hot.py)
-> One line per pattern dated within the last 45 days or tagged `[HOT]` in Notes; older rows → `PATTERNS_COLD_INDEX.md` (grep on demand); full sourced rows in `PATTERNS.tsv`. Boot reads THIS file. Generated 2026-11-30 · 5 hot + 186 cold = 191 rows · conservation-checked.
+> One line per pattern dated within the last 45 days or tagged `[HOT]` in Notes; older rows → `PATTERNS_COLD_INDEX.md` (grep on demand); full sourced rows in `PATTERNS.tsv`. Boot reads THIS file. Generated 2026-12-02 · 5 hot + 186 cold = 191 rows · conservation-checked.
 
 - **PAT-143** (2026-09-04, ANTI/A1, HELD-HOT) — A RULE ALREADY WRITTEN IN CHECKABLE FORM IS THE CHEAPEST MECHANIZATION ON THE DESK AND THE ONE MOST LIKELY TO STAY A SENTENCE — an…
 - **PAT-188** (2026-10-14, ANTI/A1, HELD-HOT) — A TIME WRITTEN FROM A SENSE OF ELAPSED WORK RUNS AHEAD OF THE CLOCK, AND IT DOES SO IN ONE DIRECTION — an agent that stamps a reco…

@@ -90,3 +90,5 @@ The fixes were not re-read by a second reader (one follow-up read bounded to the
 
 Charter size after these: 12,759 B. Not re-read by a second reader.
 
+**Seam re-check at closeout (the new step in `builds/REGISTRATION_CHECKLIST.md` row 10, applied to both desks 2026-12-02 15:2x ET):** word search for KRE across every desk charter: CARL, CORAL, GIBBS, HOMER, OZK, WAL (each points at REGINALD for KRE as a bank-stress indicator; unchanged, and KREW's charter now says it is not that source), plus REGINALD, HENRY and TERRY already handled. Word search for QQQ: HENRY, VULCAN, TERRY only, all handled. No new seam found. TERRY and HENRY answers and the route map: see `builds/QUBE_BUILD_2026-12-02.md` addenda.
+
