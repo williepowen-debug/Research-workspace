@@ -154,7 +154,7 @@
 **OWED — in priority order; full rationale per item → COLD_20260918b §ⓠ + §ⓝ.**
 
 2. ✅ 11/10 clocks graded (moved → `archive/STATUS_COLD_20261116.md` §ⓔ). Next cluster 1/9 to 1/11/2027 (CATALYSTS rows).
-5. 🟠 **Primaries owed on the two NEW rows:** ChinaBond for `VX-2.08` (currently a secondary carrier) · **a single-source matched-basis figure for `VX-2.09`** — today's legs are mixed carriers/dates/conventions and **only the DIRECTION is quotable** (KB-171).
+5. 🟠 **Primary owed on `VX-2.09`** (✅ `VX-2.08` now read at ChinaBond, 1.5509% on 12/02, KB-329) · **a single-source matched-basis figure for `VX-2.09`** — today's legs are mixed carriers/dates/conventions and **only the DIRECTION is quotable** (KB-171).
 6. 🟠 **PBOC central-parity SERIES** — ✅ first primary read 10/29 (CFETS via Xinhua: 6.7147 vs market 6.6607, KB-212); still owed: a series from `chinamoney.com.cn`, since **the gap between fix and market IS the signal** and one day is not a series.
 9-bis. 🟠 **Residue of items 3, 4, 8 (full text → COLD_20261111 §ⓖ):** explain the Aug −$12.25B China / +$19.85B Belgium holdings residuals · Vector 1 rescore question · refresh `VX-1.04`/`VX-7.01` · CFETS 16:30 close as the primary market leg · GACC tables, Sep credit + activity data.
 9. 🟠 **Owed from 11/06:** V5b rescore on the October cluster (data now in: KB-270, 271) · ✅ **WQ-622 charter line and B24 `CLAUDE.md:37` DONE 11/11 on Will's WQ-660 / 660 A** (KB-264; charter 32,509 B, 41 B of cap room) · read SoftBank's and ABB's own text (KB-236 is WALTER's read) · Vector 8 4→5 question · rural NPL base rate → ZHA-05 successor · ZHA-10 `Date_Made` defect. History → COLD_20261106 §ⓕ-2.
