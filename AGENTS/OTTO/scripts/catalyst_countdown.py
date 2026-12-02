@@ -176,8 +176,17 @@ def main():
     if catalysts is None:
         print(f"\n  ERROR: {CATALYSTS_TSV} not found.")
         return 1
+    # s054 (PROME B2_READ #6): an empty or malformed calendar parsed to "no rows" and boot
+    # certified OK. Check the header first.
+    with open(CATALYSTS_TSV, encoding="utf-8") as f:
+        header = f.readline().rstrip("\r\n").split("\t")
+    missing = [c for c in ("date", "event", "priority") if c not in header]
+    if missing:
+        print(f"\n  ERROR: {CATALYSTS_TSV} malformed or empty: header lacks {', '.join(missing)}.")
+        return 2
     if not catalysts:
         print(f"\n  (No catalyst rows in docket.)")
+        print("  END OTTO Catalyst Countdown: scan complete")
         return 0
 
     upcoming = []
@@ -275,6 +284,7 @@ def main():
             print(f"     • {edate.strftime('%a %b %d')} ({cal_days}d) — {c.get('event','')}")
 
     print()
+    print("  END OTTO Catalyst Countdown: scan complete")  # boot.py completion marker (s054)
     return 0
 
 

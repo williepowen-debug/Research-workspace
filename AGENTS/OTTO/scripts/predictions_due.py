@@ -57,6 +57,14 @@ def main():
     if rows is None:
         print(f"\n  ERROR: {PRED_TSV} not found.")
         return 1
+    # s054 (PROME B2_READ #5): an empty or malformed ledger (wrong delimiter, renamed
+    # column, 0 bytes) parsed to "0 OPEN" and boot certified OK. Check the shape first.
+    with open(PRED_TSV, encoding="utf-8") as f:
+        header = f.readline().rstrip("\r\n").split("\t")
+    missing = [c for c in ("ID", "Status", "Resolve_Date") if c not in header]
+    if missing:
+        print(f"\n  ERROR: {PRED_TSV} malformed or empty: header lacks {', '.join(missing)}.")
+        return 2
 
     open_rows = [r for r in rows if r.get("Status", "").strip().upper() == "OPEN"]
     # ⚠ 2026-10-14 (s028 file review): the scan counted only Status == OPEN, so a row moved
@@ -135,6 +143,7 @@ def main():
     if overdue:
         print(f"  ⚠️  {len(overdue)} prediction(s) OPEN-but-stale — must resolve/re-arm/push this session.")
     print()
+    print("  END OTTO Predictions Due: scan complete")  # boot.py completion marker (s054)
     return rc
 
 

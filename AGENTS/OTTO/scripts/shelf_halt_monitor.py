@@ -37,8 +37,11 @@ INTERPRETATION CORRECTION (2026-10-25, OTS-11):
   The producer probes existence of annual trust vintages, not a rolling 90-day
   issuance series. Its historical NO HALT verdict means only that every
   validated shelf has a vintage in that year. It cannot exclude a later halt
-  or establish uninterrupted/current access. The emitted verdict/schema and
-  probe logic are preserved; detector redesign is outside this text repair.
+  or establish uninterrupted/current access. Probe logic and schema are
+  preserved; detector redesign is outside this text repair.
+  s054 (2026-12-01, CATO OA4): the emitted verdict itself changed. A run where
+  shelves issued now reads "ANNUAL VINTAGE PRESENT ... current halt status NOT
+  determined"; "NO HALT" survives only in historical rows.
 
 Usage (changed 2026-12-01, DAEDALUS changelist item 4: DRY RUN IS THE DEFAULT):
   .venv/bin/python3 AGENTS/OTTO/scripts/shelf_halt_monitor.py             # current-year probe, prints the row, writes nothing
@@ -303,7 +306,9 @@ def main():
                           f"current halt status NOT determined" if not (errors or invalid)
                           else f"ANNUAL VINTAGE PRESENT on the {len(issuing)} shelves read, "
                                f"{len(errors) + len(invalid)} not read; current halt status NOT determined")
-        note = (f"All {len(issuing)} validated shelves show at least one {year} vintage (run {run_ts}, "
+        lead = (f"All {len(issuing)} validated shelves show" if not (errors or invalid)
+                else f"The {len(issuing)} shelves read show")  # s054, B2_READ #18
+        note = (f"{lead} at least one {year} vintage (run {run_ts}, "
                 f"per-issuer controls passing against {control_year}). This is annual coverage only: "
                 f"it cannot exclude issuance early in the year followed by a later stop, and does not "
                 f"by itself resolve OTTO-07 negatively.")

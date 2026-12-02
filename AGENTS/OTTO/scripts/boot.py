@@ -51,8 +51,11 @@ WATCHLIST = ["CVNA", "ALLY"]  # OTTO's tradeable names (TRADE.md)
 # in the summary table. Marker splits them: marker present grades FINDINGS vs OK on rc;
 # marker ABSENT is FAIL whatever rc says. Pick a banner line, not a conditional alert line.
 BOOT_SEQUENCE = [
-    ("Predictions Due",    "predictions_due.py",    [], "OTTO Predictions Due"),
-    ("Catalyst Countdown", "catalyst_countdown.py", [], "OTTO Catalyst Countdown"),
+    # s054 (PROME B2_READ #4): the marker is the producer's END line, printed only after a
+    # complete scan. The opening banner was printed before any work, so a crash after it
+    # passed the check and graded FINDINGS.
+    ("Predictions Due",    "predictions_due.py",    [], "END OTTO Predictions Due"),
+    ("Catalyst Countdown", "catalyst_countdown.py", [], "END OTTO Catalyst Countdown"),
 ]
 
 
@@ -70,7 +73,7 @@ def run(cmd, timeout=60):
         # this report, which is the one layer above them. A warning nobody can see is
         # indistinguishable from no warning. (DAEDALUS silent-fallback green sweep 8/17.)
         if result.stderr and result.stderr.strip():
-            output += f"\n  STDERR: {result.stderr[:400]}"
+            output += f"\n  STDERR: {result.stderr.strip()[-400:]}"  # s054: the TAIL holds the exception (B2_READ #13)
         return result.returncode, output, elapsed
     except subprocess.TimeoutExpired:
         return 124, f"  TIMEOUT after {time.time()-start:.0f}s", time.time() - start
@@ -135,6 +138,26 @@ def main():
             results.append((label, "FAIL", 0))
             continue
         rc, out, elapsed = run([str(VENV_PYTHON), str(script_path)] + args)
+        # §8 rule 5 — verdict from MARKER-PRESENT alongside rc, never rc alone.
+        # predictions_due returns 1 when overdue rows exist: a flag, not a failure. But
+        # rc alone cannot tell that apart from a crash, so the END marker gates it.
+        # s054 (CATO OA2, PROME ONE_LIST B2 and B2_READ): a producer that prints ERROR:
+        # (missing or malformed ledger), or raised a Traceback, could not scan; its rc is
+        # inability, not findings. FAIL, so boot exits 1. The STDERR: prefix is stripped
+        # before the test (B2_READ #9); the colon form avoids a row ID like "ERROR-1" (#11).
+        def _bare(ln):
+            t = ln.strip()
+            return t[len("STDERR:"):].strip() if t.startswith("STDERR:") else t
+        producer_error = (any(_bare(ln).startswith("ERROR:") for ln in out.splitlines())
+                          or "Traceback (most recent call last)" in out)
+        if marker not in out or producer_error:
+            status = "FAIL"          # did not run to completion, whatever rc claims
+        elif rc == 0:
+            status = "OK"
+        elif rc == 1:
+            status = "FINDINGS"      # ran, and is telling you something
+        else:
+            status = "FAIL"
         if verbose:
             if out.strip():
                 print(out)
@@ -142,7 +165,7 @@ def main():
             key = ("🔴", "🟠", "⚠️", "OVERDUE", "IMMINENT", "HIGH PRIORITY",
                    "RECENTLY FIRED", "due soon", "overdue", "OPEN |",
                    "ACKNOWLEDGED in notes", "RESOLVED EARLY",  # s053: countdown's ack lines
-                   "ERROR")  # s054 (CATO OA2): a producer that could not scan is never filtered away
+                   "ERROR", "STDERR", "TIMEOUT", "Traceback")  # s054: inability is never filtered away
             # Section-sticky pass for RECENTLY FIRED: every fired row must surface
             # regardless of its priority glyph. A 🟡 fired catalyst is still an UNSWEPT
             # catalyst, and filtering the past-due-catch by priority silently re-creates
@@ -178,22 +201,14 @@ def main():
                 print(f"    … {hidden} dated row(s) filtered out (not flagged, not in an "
                       f"IMMINENT or FIRED window); boot.py --verbose lists every row")
                 shown = True
-            if not shown:
+            if status == "FAIL":
+                # s054 (B2_READ #8): never "ran cleanly" beside a FAIL; show the reason.
+                tail = [ln for ln in out.splitlines() if ln.strip()][-4:]
+                print(f"    ❌ did not complete a scan (END marker absent, ERROR or Traceback). Last output:")
+                for ln in tail or ["(no output)"]:
+                    print(f"      {ln.strip()[:200]}")
+            elif not shown:
                 print(f"    ✓ ran cleanly, no alerts")
-        # §8 rule 5 — verdict from MARKER-PRESENT alongside rc, never rc alone.
-        # predictions_due returns 1 when overdue rows exist: a flag, not a failure. But
-        # rc alone cannot tell that apart from a crash, so the banner marker gates it.
-        # s054 (CATO OA2, PROME ONE_LIST B2): a producer that prints ERROR (e.g. a missing
-        # ledger) could not scan; its rc 1 is inability, not findings. FAIL, so boot exits 1.
-        producer_error = any(ln.strip().startswith("ERROR") for ln in out.splitlines())
-        if marker not in out or producer_error:
-            status = "FAIL"          # did not run to completion, whatever rc claims
-        elif rc == 0:
-            status = "OK"
-        elif rc == 1:
-            status = "FINDINGS"      # ran, and is telling you something
-        else:
-            status = "FAIL"
         results.append((label, status, elapsed))
 
     # WINTERKORN cadence — printed directly (not through the keyword filter above).
