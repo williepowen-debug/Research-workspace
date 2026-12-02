@@ -57,7 +57,7 @@
 | Indicator | Value | Status |
 |-----------|-------|--------|
 | Confirmed Fraud Cases | **4** (MFS confirmed) | 🔴 |
-| Tricolor Auction Recovery `[CONF Verita Dkt 1494, 1482, read 11/06]` | **9,082 sold, $63.09M net, 1/11 to 10/31** (Holman, sworn, summed). **Trustee at 9/30: $53.78M received, $65.0M estimated, ~2,000 cars left**; $2.53M gap to Holman unexplained. **~3% of ~$2B stands.** Sales deadline 11/30 (Dkt 1467): outcome UNREAD (Verita 403 since 12/01, ML-408); Holman November application due 12/10, source needed. Full row cold §23; `research/2026-11-06_close-refresh/READOUT.md` §1 | 🔴🔴 |
+| Tricolor Auction Recovery `[CONF Verita Dkt 1494, 1482, read 11/06]` | **9,082 sold, $63.09M net, 1/11 to 10/31** (Holman, sworn, summed). **Trustee at 9/30: $53.78M received, $65.0M estimated, ~2,000 cars left**; $2.53M gap to Holman unexplained. **~3% of ~$2B stands.** Sales deadline 11/30 (Dkt 1467) **passed with no extension sought** (Will's docket export 12/01, ML-413); whether every car sold is unknown. Holman November application due ~12/10; Will pulls the PDF (WQ-801 A). Full row cold §23; `research/2026-11-06_close-refresh/READOUT.md` §1 | 🔴🔴 |
 | Tricolor Missing Vehicles | **~30,000 missing, up to $1.1B** | 🔴🔴 |
 | Tricolor Disputed Receivables | **$113M frozen — distribution gridlocked** | 🔴 |
 | Wilmington Trust | Narrow Tricolor resignation 9/20/2025 confirmed; broad exit `[ALLEG]`, denied; OTTO-31 8%. Cold §19 | 🟠 |
@@ -83,7 +83,7 @@ Forward events plus unresolved past events. Canonical full definitions, provenan
 
 | Date | Event | Status / next read |
 |---|---|---|
-| 2026-11-30 (Mon) | Year-end follow-up OTTO-11/-12 · Tricolor Vehicle Sales Deadline (Dkt 1467) | ✅ OTTO-11/-12 swept 12/01. ⚠️ Sales-deadline outcome UNREAD: Verita 403 (ML-408) |
+| 2026-11-30 (Mon) | Year-end follow-up OTTO-11/-12 · Tricolor Vehicle Sales Deadline (Dkt 1467) | ✅ OTTO-11/-12 swept 12/01. Sales deadline passed with no extension sought (docket list via Will, ML-413); unsold tail unknown |
 | ~2026-12-01 (Tue) | Hertz fleet-disposal watch: $199M notes and HVF III 2021-2 ($1,000M at 9/30) mature 12/2026 | 🟡 modeled; no 8-K since 11/05 (EDGAR 12/01); not fired, not closed; LIQUID owns credit. Full row cold §23 |
 | 2026-12-01 (Tue) | First Brands McHenry All Cash auction (only if two or more binding bids) + successful-bidder notice | 🟠 PENDING: no notice on the docket at ~18:35 ET; deadline 11:59 PM CT. First Ch.7 operating reports filed 11/30 (Dkt 4168/4169): cash $177.3M at 10/31 (ML-407) |
 | 2026-12-03 (Thu) | CRMT rollover-debt documents in agreed form, or the APA can be terminated | 🔴 BROCK-owned; OTTO's interest: ACMAT servicing continuity. V9 re-colours only after BROCK's grade. (Nasdaq suspension at the open Wed 12/2 is BROCK's equity date, in BROCK's calendar, not OTTO's CATALYSTS) |
