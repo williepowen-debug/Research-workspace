@@ -1,30 +1,49 @@
-# MARCO SCRATCH — session 45 (WQ-776 B airport baseline)
-**Last Updated:** 2026-11-30 12:3x ET — woken by PROME prome-62 (desktop, context 51110cc6) on Will's WQ-776 B ruling (12:14 ET). Session id `marco-2026-11-30-51110cc6`. Bounded; commits by exact path; NOT pulled, NOT pushed (PROME pushes).
+# MARCO SCRATCH — session 46 (due-row wake: MAR-28, MAR-30, week row)
+**Last Updated:** 2026-12-01 20:04 ET. PROME prome-f5 woke this session (laptop, context f4ef38d3) on D:L986, D:L988 and D:L1288. Commits use exact paths; push via safe-push.
 
-## CHANGES SINCE (s44, 11/29 22:5x ET → now)
-- Will ruled WQ-776 B: ONE read of SFB/DAB passenger traffic, then he decides on a standing read (packet consumed, `inbox/processed/`).
-- Census FT-900 September posted (exh3.xlsx last-modified 11/25). BTS T-100 still through Aug (added 11/12). LVCVA Oct, Banxico Oct not posted.
+## CHANGES SINCE (s45, 11/30 12:3x ET → now)
+- LVCVA October posted 11/30 at about 14:07 ET (server last-modified 19:07 GMT), after the 12:22 ET check.
+- Banxico CE81 October was in the file at 19:56 ET 12/01.
+- DEWEY delivered DR-2 to DR-5 (11/30), the Canadian-owner sales report (11/30) and the Canadian vs out-of-state report (12/01).
+- WALTER sent card SIG-W-20261201-041.
 
 ## WHAT I DID
 | Item | Result |
 |---|---|
-| WQ-776 B baseline | SFB/DAB 24 months + year-earlier, latest Aug 2026 (posted 11/12, lag 70–73 days). Post-flood read **2027-03-12** (Nov+Dec). Pre-read written. Ian 2022 = no signal; SFB 99% Allegiant. `KB-APT-52`, study `domain/sources/TOURISM/2026-11-30_wq776_sfb-dab-airport-baseline.md`, CATALYSTS row 2027-03-12 |
-| Tool repair | `bts_airport_pull.py` dropped blank-cell months silently (DAB 206 of 287). Fixed: blank = 0 only on sum identity, else raise. MCO/FLL/MIA unaffected (regression). IMPLEMENTED · TESTED, not independently verified. `KB-APT-53` |
-| VX-1.03 | Sep FT-900: trailing 12m −$2,304M ⇒ ELEVATED unchanged; Aug revised up $114M. `KB-IVF-49` |
-| Dated rows | MAR-30 PENDING (LVCVA checked 12:22 ET); MAR-28 PENDING (Banxico 12:23 ET); MAR-29 Fri 12/4 08:30 ET |
-| Inbox | census 1 top + 1 WALTER → 0 + 0. SIG-W-20261130-016 `noted` |
-| Grades | None. TERRY: nothing material, no packet |
+| MAR-28 | **MISS** (58%). October count −0.32% YoY; record Sep→Oct +13.34%; 2-yr −4.55% ends the 6-month run. `KB-REM-13`; VX-2.08 CRITICAL on the letter by 46.2k operations |
+| MAR-30 | **MISS** (62%). RevPAR +2.7%, driven by convention rotation; Strip −0.7%, air −5.0%. `KB-NV-08` |
+| TOUR-06 | Re-marked 70% → 15% (WQ-112; question unchanged). Broward TDT June +8.9%, verified at the memo. `KB-IVF-50` |
+| EMG-01 | Q3 list 1,331 names, verified at FR; trailing 4Q 5,528, ELEVATED unchanged; three text corrections. `KB-EMG-03` |
+| DR-3 / DR-5 | Channel 1 stays demoted, with the null strengthened; Channel 4 LOW unchanged; frozen figures re-characterized in FIGURES § 5. `KB-WFD-33`, `KB-TX-15` |
+| Owner sales | `KB-CAN-55`; CORAL one-figure packet |
+| Inbox | Census 6 top-level + 1 WALTER → 0 + 0. All seven logged in board_log.tsv |
+| STATUS | Read-cap rotation to under 70%, verbatim, to `domain/sources/_archive/STATUS_rotated_s46_20261201.md` |
+| TERRY | Packet sent: no card from MARCO's side |
 
 ## NEXT SESSION
-- Tue 12/1 Banxico October (`MAR-28`) · ~12/1+ LVCVA October (`MAR-30`; NO-VERDICT if not posted by 12/31) · 12/3 H-2A court reports · **Fri 12/4 08:30 ET BLS November CPS (`MAR-29`, `SDL-01`, THESIS pre-reg)** · ~12/4 Realtor.com Nov (`AZ-01`) · **~12/10–12/14 BTS September** (earlier than the 12/28 docket row assumed) · ~mid-Dec FL DOS voter rolls by county · 12/16 FL Realtors Nov · 12/17 CA check · ~12/18 BLS state Nov · ~12/21 MIA own Oct+Nov, Amendment 3 certification · ~12/28 NTTO Nov · **2027-03-12 WQ-776 post-flood SFB/DAB read** (always `--out`).
-- Charter lines still HELD for Will's own word in a MARCO window: WQ-712/719 and WQ-678 A14/A15; then `ID-01` THESIS/CHANGELOG promotion.
-- PREDICTIONS archive pass: move MAR-11 to the resolved set.
+- **Fri 12/4 08:30 ET BLS November CPS** (`MAR-29`, 90%; SDL-01; THESIS pre-reg). With October remittances flat, a NORMAL November moves the review toward "completed level shift".
+- ~12/4: Realtor.com November (`AZ-01`).
+- ~12/10–12/14: BTS September.
+- ~mid-Dec: FL DOS voter rolls by county.
+- 12/16: FL Realtors November.
+- 12/17: CA check.
+- ~12/18: BLS state November.
+- ~12/21: MIA own Oct+Nov and Amendment 3 certification.
+- ~12/28: NTTO November.
+- ~12/29: LVCVA November.
+- 12/30: AEWR IFR.
+- **~2027-01-04: Banxico November + MAR-28 revision watch.**
+- 2027-03-12: SFB/DAB read.
+- Will's answers on the four WILL_NEEDS items (STATUS UNRESOLVED): EMG ELEVATED re-base · Canada >500/mo leg · T-100 FJE Canada→FL adoption · owner-exit series adoption.
+- Charter lines are still HELD for Will's own word in a MARCO window (WQ-712/719, WQ-678 A14/A15; WILL_QUEUE 773).
+- PREDICTIONS archive pass: move MAR-11, MAR-28 and MAR-30 to the resolved set.
 
 ## OPEN THREADS
-- `bts_airport_pull.py` without `--out` on any airport set overwrites the MCO/FLL/MIA baseline (all-carrier case unguarded); `baselines/bts_airport_pax.tsv` itself dates from 9/19 (rows appended since).
-- MIA October own report: not found 11/29.
-- STATUS 73% of budget after a header rotation; MEMORY.md 74%.
-- NV GCB path; `h2a_pull.py` needs .venv; `banxico_monthly.py` needs .venv (pandas); FLDOE leg overdue (Survey 2 ~12/15); `mia_airport_reported.tsv` duplicate rows.
+- Laredo Firefighters funded ratio: 68.32% (PRB GASB 67) vs carried 64.63%, UNRESOLVED.
+- Nogales TPT basis: city basis vs ADOR collections basis.
+- Cause of the October remittance jump is unidentified.
+- Carried from s45: `bts_airport_pull.py` all-carrier `--out` guard · MIA October own report · FLDOE leg overdue · `mia_airport_reported.tsv` duplicate rows.
+- MEMORY.md is at 74% of budget (252 B to the trigger).
 
 ## MAIL
-Inbox empty. Sent: PROME (`PROME/inbox/2026-11-30_from-MARCO_airport-baseline-wq776.md`). No TERRY packet (nothing material). No WALTER signal (no threshold fired).
+Inbox empty. Sent: TERRY (tradeability, no card) · CORAL (Canadian owner sales, one figure) · PROME memo `PROME/inbox/2026-12-01_from-MARCO_due-row-wake.md`. No WALTER signal: no cross-agent threshold fired.

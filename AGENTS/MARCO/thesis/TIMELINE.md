@@ -111,3 +111,9 @@ Miami-Dade Sep 2026: −1.82% YoY (2-yr −5.85%) after Aug −5.69% ⇒ charter
 - **NTTO October (Preliminary):** overseas −19.31% vs 2019 ⇒ `VX-1.02` CRITICAL unchanged; YoY −7.24% (base effect, Oct-25 strong); Florida −2.71% YoY vs national −7.24% (`KB-IVF-48`).
 - **BTS August:** all three FL airports negative raw (MCO −6.85 / FLL −5.88 / MIA −5.99), index −6.34% ELEVATED, CONFOUNDED; July revised, MIA +0.08% (was −1.47%). `MAR-24` not graded (resolver first pull ≥2027-02-01) (`KB-APT-51`).
 - **Flood sweep question 5 (L1243):** no MARCO instrument measures the flood yet; first county-resolution migration read = FL DOS voter rolls by county (~mid-Dec); no investment implication (`KB-FLI-12`).
+
+## 2026-12-01 — session 46 (PROME prome-f5 due-row wake)
+- **Banxico October ⇒ `MAR-28` MISS (58%):** remittance count −0.32% YoY after a record +13.34% Sep→Oct rise; 2-yr −4.55% ends the Apr–Sep sub-−5% run at 6 months; dollars +6.28%, average flat (`KB-REM-13`).
+- **LVCVA October ⇒ `MAR-30` MISS (62%):** RevPAR +2.7% on a +11.5% convention rotation; Strip RevPAR −0.7%, Downtown −9.6%, air −5.0% (`KB-NV-08`).
+- **TOUR-06 re-marked 70% → 15%:** Broward TDT monthly instrument found (June +8.9%, verified at the memo) (`KB-IVF-50`).
+- **DEWEY DR-2..DR-5 + Canadian-owner sales drained:** EMG-01 Q3 1,331 names, trailing 4Q 5,528, ELEVATED unchanged, three text corrections; Channel 4 LOW unchanged; Channel 1 transmission null strengthened; two base-rate threshold questions and two adoption questions to Will (`KB-EMG-03`, `KB-TX-15`, `KB-WFD-33`, `KB-CAN-55`).

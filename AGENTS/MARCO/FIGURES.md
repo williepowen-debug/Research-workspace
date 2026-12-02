@@ -16,6 +16,14 @@
 
 ---
 
+## December 1, session 46 — due-row wake verification
+- **VERIFIED-PRIMARY (Banxico CE81, 19:56 ET):** Oct-26 count 14,252.377k vs Oct-25 14,298.544k = −0.32% YoY; $6,068.7M; average $426. Sep revised 12,575.243k. `KB-REM-13`.
+- **VERIFIED-PRIMARY (LVCVA ES October 2026 PDF, sha256 93eb17a8…):** RevPAR $175.23 vs $170.66 (+2.7%). `KB-NV-08`.
+- **VERIFIED-PRIMARY (Broward RTT memo 2026-08-07):** June 2026 GFLCVB portion $6,194,177.44 +8.9%; total $9,287,011. `KB-IVF-50`.
+- **VERIFIED-PRIMARY (FR 2026-22229 HTML):** Q3-2026 expatriate list 1,331 names. `KB-EMG-03`.
+- **CARRIED (DEWEY, not re-pulled by MARCO):** EMG annual counts 2016/2017/2020; Canadian owner-sale figures; DR-3 and DR-5 figures (`KB-EMG-03`, `KB-CAN-55`, `KB-WFD-33`, `KB-TX-15`).
+- **CORRECTED (DEWEY 11/30, adopted; see § 4 rows dated 12/01):** EMG "2025 record" · "covered expatriates" · FBI 13,110 vs IRS 5,986 · DR-1 48,107 snapshot date · four frozen Channel-4 figures re-characterized (§ 5 note).
+
 ## November 29 night, session 44 — Sunday-night drain verification
 - **VERIFIED-PRIMARY (BLS API v2, 22:5x ET):** construction employment Oct-26 prelim YoY US +1.50 · TX +2.98 · FL +0.75 · CA −0.02 ⇒ class gap −0.27pp; FL L&H AHE $24.60 vs US $23.90. Sep revised values recorded in `KB-WFD-32`.
 - **VERIFIED-PRIMARY (issuer files):** Zillow ZHVI through 2026-10-31 — Aug +4.9273 / Sep +4.4827 spreads reproduce, Oct **+3.83pp**; Austin Sep −4.3084% reproduces, Oct −4.09%, 45 months. Realtor.com FL DOM Aug 81 / Sep 81 reproduce, Oct 79 vs 75.67 = +4.41%. `KB-IMG-40`.
@@ -245,6 +253,9 @@ Every new print below was taken only after the SAME pull reproduced the figure M
 
 | Retracted claim | Why it was wrong | ✅ The accurate figure | Fixed |
 |---|---|---|---|
+| **"IRS expatriate list 4,889 = 2025 record"** (VX-EMG-01) | False on the list's own counts (DEWEY DR-4) | **2020 6,705 · 2016 5,409 · 2017 5,132** (DEWEY row counts; 2024/2025 reproduce). Q3-2026 1,331 (MARCO verified); trailing 4Q 5,528 | 2026-12-01 s46 |
+| **"IRS undercounts ~2x (FBI 13,110 vs IRS 5,986)"** (VX-EMG-01, EMG_DATA_STREAMS) | 5,986 matches no annual total; NICS figure is an unverified cumulative stock | **No undercount ratio is supported.** The list = citizenship losses under §877(a)/877A received by IRS + long-term residents ending residency | 2026-12-01 s46 |
+| **"48,107 Canadian-owned homes as of 1/1/2026"** (DEWEY DR-1's dating; MARCO's KB row says "2026 final rolls", undated) | Wrong snapshot date | **48,107 at the rolls' ~September 2026 snapshot** (DEWEY correction 11/30) | 2026-12-01 s46 |
 | **"FL Canadian snowbird spending hole $600M–$1.2B"** (STATUS, FLOW-ENR-01; cited fleet-wide) | Three-county derivation with no sourced base; "3.4M" = Visit FL 2024 trips excluding owners, "$1,800/visitor" has no source anywhere (DEWEY DR-1) | **No defensible current figure exists.** Counts: Visit FL 3,174,000 Canadian trips 2025 (−6.8%). Owner floor 48,107 homes / $21.32B just value (ownership, not spending). Only methoded estimate: Tourism Economics forecast −$23/resident ≈ −$0.5B (2025 vs 2024) | 2026-10-28 (`KB-CAN-52`) |
 | **"FL international migration 2025 = −56.5% vs 2024 (+411K)"** (VX-3.04; CORAL carries −56.5/−57%) | Compared ACROSS Census vintages: +411K was Vintage-2024's 2024 estimate, revised to +283,664 in Vintage 2025 | Same-vintage **−37.0%** (178,674 vs 283,664) | 2026-09-24 |
 | **"TX net domestic +67K (2024)"** (VX-TX-04) | Year label wrong — +67K is the 2025 value | V2025: 2024 +86,067 · **2025 +67,299** | 2026-09-24 |
@@ -314,6 +325,8 @@ Every new print below was taken only after the SAME pull reproduced the figure M
 The 17 border-fiscal vectors were frozen 7/31 at **Feb-2026** vintage. **We do not know the current values.** The figures below are a **historical snapshot** and must not be quoted as current:
 
 > Laredo Mexican-shopper share 51%→13% · McAllen 36%→28% · Nogales residential −43.2% YoY · El Paso $55-62M deficit + 60% pension funded ratio · Pharr S&P negative outlook
+
+> ⚠️ **Re-characterized 2026-12-01 (DEWEY DR-5, not re-pulled by MARCO):** Laredo 51%→13% and McAllen 36%→28% are Dallas Fed *Southwest Economy* (2026-01-16) **long-run averages over different periods, not a recent decline** · "Pharr negative Nov 2025" is **not corroborated** · "Nogales 60%" (sales-tax dependency, NOG-02) is a **2024 port-authority estimate with no stated method** · Laredo Firefighters funded ratio: PRB GASB 67 **68.32%** (9/30/24) vs the 64.63% carried above — **UNRESOLVED** (likely a GASB 67 vs 68 basis difference; not checked). `KB-TX-15`.
 
 **One useful data point on how these aged:** MAR-01 resolved 7/2 and found Nogales residential **still ~−43%** ("stabilizing-soft," median ~$245K) — so that February figure was **approximately still true five months later**. Freezing is a statement that *we stopped verifying*, **not** that the numbers were wrong.
 
