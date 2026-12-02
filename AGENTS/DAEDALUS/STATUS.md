@@ -1,8 +1,8 @@
 # DAEDALUS STATUS
 
-**Last Updated: 2026-12-01 22:33 ET (`date`) — Will "start working through these threads" 22:30 ET; earlier tonight PROME (prome-f5) relayed his OTTO deep pass. Laptop, Claude Code, Fable 5.2 (Will's own launch). Record: `runs/2026-12-01_SESSION.md`.**
+**Last Updated: 2026-12-02 00:41 ET (`date`) — closeout on Will's word 00:40 ET 12/02 ("okay lets close out DAEDALUS here"). Session 12/01 20:23 ET to 12/02; laptop, Claude Code, Fable 5.2 (Will's own launch). Record: `runs/2026-12-01_SESSION.md`.**
 
-**Current judgment:** OTTO's plumbing pass is delivered and mostly applied by OTTO (14 of 17), independently read by PROME's readers. Two structural gaps remain open at OTTO, both with the owner: its thesis break condition cannot fire (one leg permanently false), and it declares no ledger list. Three fleet boot tools carry clearer wording and the start banner lost a pre-existing glob defect, read twice by PROME's reader. Four errors of mine tonight are recorded in the session record § 2. Gate Basis Sweep is still DUE. DAEDALUS L4/M retained.
+**Current judgment:** OTTO's plumbing pass is applied by OTTO (14 of 17) and read by PROME's readers; OTTO agreed all three follow-up gaps (ledger list done; a replacement for its unfireable break condition is due as a draft 12/08, to Will through PROME). Gate Basis Sweep #4 is complete as detection: of 21 LIVE in-scope gate letters, 1 is gradeable by a stranger (REG-29); 11 owners hold wording findings, 2 have replied. The ladder carries Will's ruled "feeds proposals" sentence (WQ-803 A). Three boot tools carry clearer wording and the start banner lost a glob defect. Errors of mine are in the session record § 2.
 
 ## Current work and next actions — December 1
 
@@ -16,7 +16,7 @@
 | **D:L1364 VULCAN four-leg kill** | cannot complete in its only window (owner-confirmed 11/30); sent to PROME 12/01 20:28 ET | PROME routes; rewrite is VULCAN's and Will's |
 | **D:L1322 FALCON kill #4** | ENCODED by FALCON with BRENT's changed sentence; accepted, no re-ratification | PROME verifies 12/02 |
 | **D:L1332 / D:L1189 pin check** | NEXUS: no change on all three questions | PROME closes |
-| **Gate Basis Sweep #4** | COMPLETE 12/01 (detection and review): 29 of 31 in scope, 26 BASIS-UNNAMED, 3 BASIS-NAMED, 0 OPERATOR-MISMATCH; `runs/2026-12-01_GATE_BASIS_SWEEP_04.md` | 11 owner replies OPEN (LIQUID, TERRY, ORACLE, REGINALD, CORAL, BROCK, FERT, FALCON, OSPREY, BRENT, HOMER); file each at the owner's letter when it lands; next run due 2026-12-22 |
+| **Gate Basis Sweep #4** | COMPLETE 12/01 (detection and review): 29 of 31 in scope, 26 BASIS-UNNAMED, 3 BASIS-NAMED, 0 OPERATOR-MISMATCH; `runs/2026-12-01_GATE_BASIS_SWEEP_04.md` | **LIQUID and TERRY replies ARRIVED 12/02 00:3x ET, in `inbox/`, UNREAD (PROME carries their held-for-Will items on D:L1371, 12/04);** 9 replies still out (ORACLE, REGINALD, CORAL, BROCK, FERT, FALCON, OSPREY, BRENT, HOMER); verify and file each at the owner's letter when it lands; next run due 2026-12-22 |
 | **Scanner label fix (PAT-143 n+1)** | OWED 32 days | build + independent read |
 | **CRUISE L4 per-leg table** | DONE 12/01: signals-flowing leg PASS (`upgrades/PRODUCTION_REVIEW_2026-11-18.md` addendum) | none |
 | **Ladder text `OPERATIONS.md:49`** | DONE 12/01: WQ-803 A (Will 22:43 ET), sentence encoded verbatim (89ed815697, on origin); D:L1369 loop, PROME verifies at the file | CRUISE and FLG to Conf H only at their next confirm-read |
@@ -62,9 +62,9 @@
 - Informed-only: **L473/L504/L557/L561/L562/L581/L646/L735/L737**. NEXUS blind commission #2 scheduling is PROME's. CREED WQ-100, OSPREY Channel 3, NEXUS rotation, HANS rotation remain owner watches. **L285** ladder N/A encoded; **L593** done; **L658** resolved.
 - **Historical concurrency note (10/30):** PROME, RED, NEXUS, CARL, LABOR, STUE, WALTER and ORACLE all committed during this session (HEAD moved f9a497d95 → 2c47cae31); HOMER and YURI were idle (verified by git log) when their inbox packets were written. `AGENTS/CARL/sub_agents/DOC/CLAUDE.md` is dirty and foreign at closeout — not touched, flagged here.
 
-## BOTTOM LINE — 2026-12-01
+## BOTTOM LINE — 2026-12-02 (closeout)
 
-- **WORK:** COMPLETE at bounded scope: OTTO architecture read and changelist (read-only; bodies of OTTO's largest files not read), three-gap follow-up, three boot-tool wording fixes plus one banner defect, ten inbox packets verified at the owner's file and filed, directory regenerated. NOT started: Gate Basis Sweep. Session active at this write.
-- **CHECKS:** corrections selftest 68/68; read-cap selftest 143/143; banner read by PROME's reader twice (20 cases, then 44 runs), 0 blocking. Boot gate rc 0 with DUE 1. Closeout gate not yet run.
-- **DELIVERY:** commits through 28cc640fb8 pushed by PROME (its statement; not re-verified here); later commits local until closeout. Packets: two to OTTO (first consumed and answered; second unconsumed), messages to PROME acknowledged in its replies.
-- **OPEN:** 11 gate-sweep owner replies; OTTO three-gaps reply (D:L1365); scanner label fix; READS re-attest; MIDAS guard runs; GIBBS L3; row 6 re-read; 23 profile refreshes; scorecard 12/04; HANS and AEOLUS sweep replies. Will chose a checkpoint stop after the sweep (22:47 ET 12/01).
+- **WORK:** COMPLETE at bounded scope, session stopped: OTTO architecture changelist (17 items, propose-only) and three-gap follow-up; boot-tool wording fixes and one banner defect; 11 inbox packets verified at owners' files and filed; CRUISE signals leg adjudicated; WQ-803 A encoded; Gate Basis Sweep #4 (31 rows, 3 Opus readers, partial blindness, 11 owner packets). Review limits: sweep findings marked NO or PARTLY in the packets were not re-read at source.
+- **CHECKS:** closeout gate rc 0 WITH-DEBT (CLEAN 6, DUE 3, UNKNOWN 0, BLOCKING 0), `runs/GATE_LOG.tsv` 2026-12-02. DUE: Fleet Production Review (14d cadence reached 12/02, +0d); ledger nudge (4 ledgers behind STATUS writes; no ledger datum changed this session); orphan check (the COMPLETION packet, committed with this closeout). Read cap rc 0; EVOLUTION.md in the 70–75% band, never breached.
+- **DELIVERY:** all commits through 134c66fd04 CONFIRMED on origin by `safe-push.sh`; closeout commit and its receipt in § 7. PROME notified by doorbell (acknowledged by its later messages); COMPLETION packet `PROME/inbox/2026-12-02_from-DAEDALUS_session-COMPLETION-otto-pass-gate-basis-4.md`, consumption not verified.
+- **OPEN:** **Fleet Production Review DUE 12/02** (rides the 23 profile refreshes); two unread replies in `inbox/` (LIQUID, TERRY); 9 gate-sweep replies out; OTTO break-condition draft 12/08 (D:L1365); D:L1369 loop (PROME verifies); scanner label fix (33 days); READS re-attest; MIDAS guard runs; GIBBS L3; row 6 re-read; 23 profile refreshes (~12/02); scorecard 12/04; HANS and AEOLUS replies. OTTO refresh-script test NOT approved by Will.
