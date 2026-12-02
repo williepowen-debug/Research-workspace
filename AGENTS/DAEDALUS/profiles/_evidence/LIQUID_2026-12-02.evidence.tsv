@@ -1,0 +1,61 @@
+section	claim	path	line	quote
+1	Domain is financial plumbing	AGENTS/LIQUID/CLAUDE.md	3	Financial plumbing — repo markets, funding rates, credit spreads
+1	Core question: credit deterioration vs financing constraint	AGENTS/LIQUID/CLAUDE.md	10	Detect whether credit deterioration transmits into financing constraints
+1	Startup framing rewritten 10/14	AGENTS/LIQUID/CLAUDE.md	14	Startup framing updated October 14, 2026, on Will's instruction
+1	Roster lists LIQUID	PROME/ROSTER.md	64	| LIQUID | HY / credit spreads / liquidity |
+1	Outbound edge to REGINALD	AGENTS/_NETWORK.md	175	LIQUID -->|funding amplification| REGINALD
+1	Outbound edge to TERRY	AGENTS/_NETWORK.md	214	LIQUID --> TERRY
+1	Kill side cut-list empty, book flat	AGENTS/LIQUID/workbook/KILL_MEMO_HY_OAS_260.md	76	book is FLAT, so the cut-list is empty
+1	HY breadth lane terminal-gated	AGENTS/LIQUID/CLAUDE.md	98	HY breadth / spread dispersion
+2	Charter size	AGENTS/LIQUID/CLAUDE.md	0	BYTES=20929
+2	STATUS size	AGENTS/LIQUID/STATUS.md	0	BYTES=22554
+2	MEMORY size	AGENTS/LIQUID/MEMORY.md	0	BYTES=30915
+2	THESIS size	AGENTS/LIQUID/thesis/THESIS.md	0	BYTES=20591
+2	Kill memo size	AGENTS/LIQUID/workbook/KILL_MEMO_HY_OAS_260.md	0	BYTES=43262
+2	KB size	AGENTS/LIQUID/workbook/KB.tsv	0	BYTES=401514
+2	boot.py size	AGENTS/LIQUID/scripts/boot.py	0	BYTES=92576
+2	STATUS has six sections	AGENTS/LIQUID/CLAUDE.md	23	six sections (§1 Now · §2 Gates · §3 Owed · §4 Carried states
+2	MEMORY current session block 12/02	AGENTS/LIQUID/MEMORY.md	5	### CURRENT SESSION — 2026-12-02, Will's own window from 10:01 ET
+2	KB range through 169 cited by STATUS pointers	AGENTS/LIQUID/STATUS.md	92	KB-LIQ-001..169
+3	Thesis legs section	AGENTS/LIQUID/thesis/THESIS.md	34	## §3 — Three Structural Failure Legs
+3	Channel-kill vs full-thesis-kill	AGENTS/LIQUID/thesis/THESIS.md	101	Channel-kill vs full-thesis-kill is the key distinction.
+3	Charter carries no live levels; STATUS and letters own them	AGENTS/LIQUID/CLAUDE.md	146	Current state and registered gate definitions:
+3	Signals via WALTER, analysis direct	AGENTS/LIQUID/CLAUDE.md	72	SIGNALS go to WALTER for routing. ANALYSIS goes direct.
+3	Main research question	AGENTS/LIQUID/STATUS.md	16	Has price deterioration become an actual financing constraint?
+3b	Kill memo drill-log stamp	AGENTS/LIQUID/workbook/KILL_MEMO_HY_OAS_260.md	7	Drill log current through the November 30 observation (graded 2026-12-01)
+3b	Drill log section	AGENTS/LIQUID/workbook/KILL_MEMO_HY_OAS_260.md	221	## Drill log (when fired)
+3b	Thesis conviction retired 12/02	AGENTS/LIQUID/thesis/THESIS.md	6	**Conviction: RETIRED 2026-12-02** (WQ-817
+3b	Thesis kill conditions section	AGENTS/LIQUID/thesis/THESIS.md	88	## §7 — Kill Conditions
+3b	CHANGELOG two-stated banner	AGENTS/LIQUID/thesis/CHANGELOG.md	3	TWO-STATED 2026-08-28 (DAEDALUS falsification-sweep #2 ASK 1
+3b	CHANGELOG re-mark instruction withdrawn	AGENTS/LIQUID/thesis/CHANGELOG.md	78	Standing instruction withdrawn 2026-12-02 (WQ-817)
+3b	GATE-HY-REKILL row in GATES (owner column LIQUID)	PROME/GATES.tsv	3	HY OAS (FRED BAMLH0A0HYM2; bp = published percent × 100
+3b	GATE-LIQ-079 row in GATES	PROME/GATES.tsv	7	Funding-origin-scoped seizure conjunction: ARM = SOFR99-IORB
+3b	076 rail stamp	AGENTS/LIQUID/workbook/DEALER_POSITIONING_NEXUS_WATCH.md	2	Available-observation follow-through November 4, 2026
+3b	Expected signals review stamp	AGENTS/LIQUID/workbook/EXPECTED_SIGNALS_TRACKER.md	3	Review 2026-10-19, Will-directed sweep
+3b	T3 token INSTRUMENT-FAULT	AGENTS/LIQUID/STATUS.md	71	T3 v2 L238 token = `INSTRUMENT-FAULT`
+3b	BDC card state stamp	AGENTS/LIQUID/workbook/BDC_MARK_CONVERGENCE_MONITOR.md	5	State November 5:** the live card is the Q3 card below
+4	MAIL rule beside WALTER drain	AGENTS/LIQUID/CLAUDE.md	45	Do NOT process inbox on normal spawns
+4	STATUS line rule	AGENTS/LIQUID/CLAUDE.md	88	STATUS.md stays under 250 lines.
+4	TSV stamping parked on DOCKET L869	AGENTS/LIQUID/STATUS.md	64	TSV ledger stamps — waits on DOCKET L869
+4	Kernel README says not submitted	AGENTS/LIQUID/kernel_staging/README.md	3	These are NOT submitted and are NOT live commands.
+4	Sweep D2 kernel finding	AGENTS/LIQUID/audits/2026-12-02_file-sweep/REPORT.md	50	the corrected pair was submitted and accepted 8/27
+5	Kill memo filename locked	AGENTS/LIQUID/workbook/KILL_MEMO_HY_OAS_260.md	3	Filename kept `KILL_MEMO_HY_OAS_260.md`
+5	Kill memo is definition surface	AGENTS/LIQUID/workbook/KILL_MEMO_HY_OAS_260.md	35	this file is the registry's `definition_surface`
+5	Pending publication never NOT-FIRED	AGENTS/LIQUID/workbook/KILL_MEMO_HY_OAS_260.md	45	never `NOT-FIRED`, never an observation
+5	Terminal after fire	AGENTS/LIQUID/workbook/KILL_MEMO_HY_OAS_260.md	47	the gate is TERMINAL — one kill, no re-count, no re-fire
+5	STRATEGY matches the two-observation letter	AGENTS/LIQUID/STRATEGY.md	11	strictly <260.0 bp on TWO CONSECUTIVE published observations
+5	X1 closed / don't size	AGENTS/LIQUID/STATUS.md	22	X1 CLOSED / DON'T-SIZE
+5	No private-credit gate count	AGENTS/LIQUID/STATUS.md	36	this desk keeps NO private-credit-gate count
+5	Belgium bare level crossed 500	AGENTS/LIQUID/STATUS.md	12	Belgium holdings $507.9B, first print above $500B
+5	Rule Zero level is not flow	AGENTS/LIQUID/CLAUDE.md	101	Rule Zero on every TIC read: a holdings LEVEL change is NOT a flow.
+5	board_log grep-only	AGENTS/LIQUID/CLAUDE.md	31	is COLD-class: grep only, never read it whole.
+5	boot.py exit code fetch health only	AGENTS/LIQUID/scripts/boot.py	24	Exit code = FETCH health only
+5	Watcher imports config	AGENTS/LIQUID/scripts/hy_oas_watch.py	168	from config import classify, get_agent
+5	Watcher delivers to root PROME inbox	AGENTS/LIQUID/scripts/hy_oas_watch.py	313	PROME_INBOX = WORKSPACE / "PROME" / "inbox"
+5	alerts gitignored as runtime state	AGENTS/LIQUID/.gitignore	1	P1b HY OAS watcher runtime state — regenerated each run, never commit
+5	FLOW frozen	AGENTS/LIQUID/workbook/FLOW.tsv	1	# FROZEN 2026-07-11 — not maintained
+5	Energy OAS cannot fire	AGENTS/LIQUID/STATUS.md	77	HY-Energy OAS permanently unmeasured
+5	Swap-line shelved	AGENTS/LIQUID/scripts/usd_swapline.py	2	SHELVED — WITHHELD (WQ-534 RULED B
+6	LIQUID-sourced TERRY setup	AGENTS/TERRY/SETUPS.tsv	37	IDEA-CRWV-AIFIN-NOV24
+6	Gate review_by table header	AGENTS/LIQUID/STATUS.md	28	| Gate | State (obs-dated) | `review_by` |
+7	Sweep written before WQ-817 commits	AGENTS/LIQUID/audits/2026-12-02_file-sweep/REPORT.md	3	**Written:** 2026-12-02 13:3x ET, LIQUID

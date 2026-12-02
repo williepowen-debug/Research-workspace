@@ -1,158 +1,136 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L4/H. Trigger: FIRED on date and content; whole refresh owed. Detail: `runs/2026-11-16_PR10/reader_C1.md` § LIQUID (e).
-
-> **Δ 2026-11-02 — bounded review through c61f89016 (11:00:06 EST); L4/H retained.** WQ534 B shelves swap-line WITHHELD with no further read absent a live European dollar-funding event. WQ535 A FIRE bands encoded; ARM unchanged/NOT ARMED. Drill log now records MET/reset/nonfires and dated historical witnesses; old n=1 empty-history claim withdrawn. Historical thesis coverage note plus live owner state refutes an age-only version-bump demand; full structural currency unadjudicated. Existing November 2 arithmetic packet is not a new route. Supersedes earlier deltas only on these verified facts. Body vintage/triggers unchanged; no whole refresh. Evidence: `runs/2026-11-02_PRODUCTION_REVIEW_READER_A.md`.
-
-<!-- INSTALLED 2026-09-17 by DAEDALUS (PR#6 profile-refresh queue). Mode-A: reader draft P2 + independent locator verification (evidence: profiles/REFRESH_2026-09-17_VERIFY_P2_CARL_LIQUID.md — verification table, totals, §4b missed-🔴). Prior body preserved verbatim at profiles/_prior/LIQUID_PRIOR_2026-09-17.md. -->
-
-> **⚠️ STALE — trigger verified 2026-10-21:** named calendar/content/owner-state trigger fired; see the per-desk trigger table in PR8. Backlog disposition checkpoint October 25; accepted whole-refresh order/scope (~October 29 cohort where assigned) and prior body vintage unchanged. Current verified delta: THESIS v2.0 now carries an October 14 historical-baseline coverage note and points to live STATUS/NEXUS/KB; the old unqualified-current-June claim is refuted, but full structural re-cut remains unverified. read-cap rotation_due=0. Swap-line instrument remains WITHHELD pending the further named review; funding channel UNMEASURED. Profile clock FIRED October 17 and budget-cure trigger FIRED. Source/evidence: `upgrades/PRODUCTION_REVIEW_2026-10-21.md` and its named reader companion. This annotation supersedes conflicting current-state claims below only on these inspected facts; no whole-profile refresh or grade change is established by the annotation.
 # Agent Profile — LIQUID
 
-**Profile vintage:** 2026-09-17 (Mode-A: reader draft P2 + independent locator verification; installed by DAEDALUS)
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-**Built by:** DAEDALUS · **Date:** 2026-09-17 · **Comprehension method:** Mode-A — 1-reader full re-read (fan-out slot P2) + an independent adversarial locator verification pass (slot P2-VERIFY); read-only, artifact-verified; live FRED pull for the level claims.
-**Sources read:** `AGENTS/LIQUID/CLAUDE.md` (227 ln / 31,873 B), `STATUS.md` (124 ln / 34,662 B), `MEMORY.md` (306 ln / 64,873 B), `NEXUS_BRIEF.md`, `CALENDAR.md`, `CLOSEOUT.md`, `IDENTITY.md`, `STRATEGY.md`, `USER.md`, `CREDIT_THRESHOLDS.md`, `CATCHUP_PUNCHLIST.md`, `LAST_COMPLETION.md`, `thesis/{THESIS.md, CHANGELOG.md, TIMELINE.md}`, all 19 `workbook/` files, all 7 `scripts/`, `registry/corrections_receipts.tsv`, `kernel_staging/`, `reports/`, `research/`, `analysis/`, `inbox/` + `inbox/WALTER/` listings, `alerts/` runtime (gitignored), plus `PROME/GATES.tsv` (5 LIQUID-owned rows + GATE-BRK-R2), and tool runs `read_cap_check.py --agent LIQUID` (rc=1), `ledger_staleness.py LIQUID` (0 stale, 5 scanned), `corrections_boot_check.py LIQUID` (rc=1), `AGENTS/LIQUID/scripts/boot.py --selftest` (PASS), `falsification_scan.py` (whole + `--agent LIQUID --tsv`), and a live `fetch.py fred BAMLH0A0HYM2` (276bp, obs 2026-09-15).
-**Staleness:** 30-day clock from the Profile vintage above (refresh at ≥30 days) OR earlier when ANY ONE of these fires — refresh when **ANY** of —
-1. the version token on `AGENTS/LIQUID/thesis/THESIS.md:1` ≠ `v2.0`; **or**
-2. the `## Drill log` table at `workbook/KILL_MEMO_HY_OAS_260.md:229` holds a row count ≠ **1**; **or**
-3. any row in `PROME/GATES.tsv` with `owner == LIQUID` changes its `state` cell (currently: HY-REKILL *LIVE 0-of-2* · 069 *LIVE — ARMED 1-of-2* · 072 *LIVE* · 076 *LIVE 0-of-3* · 079 *LIVE / NOT ARMED*); **or**
-4. `python3 scripts/read_cap_check.py --agent LIQUID` returns **rc=0** (i.e. the `STATUS.md` budget breach is cured); **or**
-5. **> 30 days** (the desk's declared window) — hard checkpoint **2026-10-17**.
-
-> Durable understanding — section-tasks read THIS, not the raw agent. Re-read the actual file before applying any change (PAT-009).
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `CLAUDE.md`, `STATUS.md`, `audits/2026-12-02_file-sweep/REPORT.md` · by head and structure: `thesis/{THESIS,CHANGELOG,TIMELINE}.md`, `workbook/KILL_MEMO_HY_OAS_260.md` (letter and drill log), `workbook/PREDICTIONS.tsv`, `KB.tsv`, `CATALYSTS.tsv`, `FLOW.tsv`, `VX.tsv`, 10 workbook rails, `CLOSEOUT.md`, `MEMORY.md`, `CALENDAR.md`, `NEXUS_BRIEF.md`, `IDENTITY.md`, `STRATEGY.md`, `CREDIT_THRESHOLDS.md`, `CATCHUP_PUNCHLIST.md`, `kernel_staging/README.md`, docstrings of all 12 scripts, LIQUID rows of `PROME/GATES.tsv`, `AGENTS/_NETWORK.md`, `PROME/ROSTER.md` · listed only: `archive/`, `inbox/`, `outbox/`, `research/`, `domain/`, `analysis/`, `reports/`, `audits/` (other than the 12/02 sweep).
+**Staleness:** refresh when ANY fires — (1) the charter's `## ` section list changes (today IDENTITY · SPAWN PROTOCOL · OUTPUT RULES · DOMAIN SCOPE · CROSS-AGENT SIGNALS · KEY THRESHOLDS · DASHBOARD STRUCTURE · FILES); (2) the STATUS `## ` section list changes (today 1 NOW · 2 GATES · 3 OWED · 4 CARRIED STATES · 5 CAVEATS · 6 POINTERS); (3) the set of `workbook/*.md` rails changes (a rail appears, disappears or is renamed — the kill memo above all); (4) the set of `PROME/GATES.tsv` rows owned by LIQUID changes (today HY-REKILL, 069, 072, 076, 079) · day clock: 60 days.
+*Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && grep '^## ' AGENTS/LIQUID/CLAUDE.md | cut -c4-30 | tr '\n' '|'; echo; grep '^## ' AGENTS/LIQUID/STATUS.md | cut -c4-20 | tr '\n' '|'; echo; ls AGENTS/LIQUID/workbook/*.md | xargs -n1 basename | tr '\n' ' '; echo; awk -F'\t' '$3=="LIQUID"{print $1}' PROME/GATES.tsv | tr '\n' ' '; echo`
 
 ---
 
 ## 1. Identity
 
-Financial plumbing + the credit axis. **Class:** Market (`FLEET_MAP.tsv` LIQUID row col 2) — **the amplification node**, `{BOND, ZHAO} ↔ MIDAS → LIQUID → HENRY`; **no book by design**. **Spawnable by:** PROME / Will.
-
-**Owns** (`CLAUDE.md:99-115`): repo markets (SOFR/SRF/RRP/dealer positioning) · credit spreads (HY/IG OAS, CLO tranches) · **HY breadth / spread dispersion as its own named lane** (WALTER ROUTING_TABLE v0.27, Will-authorized 2026-08-18 — *"breadth is what the level cannot see,"* since RED-FT-01/-02 both key on the HY **level**) · Treasury auctions · foreign official flows (TIC / Belgium **bare level**) · basis-trade leverage · Fed balance sheet · private-credit→public transmission · war-risk/shipping insurance. **Mandate extension (Will-approved 6/27, integrated 7/1):** funding-market microstructure (dealer capacity, GC-vs-special, SOFR dispersion, MMF flows, PB constraints) · IG OAS + HY−IG basis · Eurozone credit as a USD-funding contagion vector.
-
-**Cedes** (`CLAUDE.md:116-124`): individual banks → REGINALD · AI-capex/semis **fundamentals** → VULCAN (LIQUID keeps the AI-credit **spread tells**; seam registered 2026-07-12) · BDC/private-credit fundamentals → BROCK · Japan/BOJ → SAM · equity market structure → HENRY · oil/geopolitical → HAWK · rates/bund/ECB → BOND.
-
-**Outputs:** the **X1 conjunction** (HY>280 sustained **AND** BROCK's wrapper-leads half — *conjunctive; no HY level alone can make this "X1 MET"*) · the **two-sided KILL_MEMO ladder** (kill <260 / confirm >280 / confirmation >320) · the **funding-seizure scoped gate** GATE-LIQ-079 (a separate root, never "X1 MET") · and four more registry gates. **Durable fleet contribution:** PAT-013 (channel-kill ≠ thesis-kill + the migration theorem — DAEDALUS's label for `THESIS.md:98`).
-
-**Characteristic strength:** grades itself against its own instruments and loses honestly — in-period self-authored commit subjects include *"I misapplied my own delta rule within an hour of writing it"* and *"4 of 5 gates unpinned"* (both 2026-09-02); the same habit produced *"I published a scary number measured off its own peak"* on 2026-08-23. **Characteristic failure (unchanged, and now measurable):** the record of a fired event lives in prose no boot-independent process reads — the drill log is still **n=1**.
-
-## 2. File anatomy (where the richness lives)
-
-| File | Holds | Richness? |
+| Field | Value | Evidence |
 |---|---|---|
-| `CLAUDE.md` (227 ln / 31,873 B) | charter. **SPAWN PROTOCOL 0→6** (`:18-36`) with the read→board-intake→execute→write-back ordering rule and a **live-event override** · inbox/outbox protocols (`:37-65`, the routing correction at `:64-65`) · the **retired-and-repointed private-credit-gate row** with BROCK's 2026-09-09 ruling folded in verbatim (`:69-74`) · DOMAIN SCOPE (`:97`) · CROSS-AGENT SIGNALS (`:126`) · **KEY THRESHOLDS** (`:152`) — a 2026-07-01 snapshot table **explicitly self-labelled STALE**, preceded by a re-stamped state-flip list (`:156-166`) and the **basis canon** (`:167`) · DASHBOARD STRUCTURE (`:185`) · FILES (`:196`) | charter — **the basis canon at `:167` is the single most reusable paragraph on this desk** |
-| `STATUS.md` (124 ln / **34,662 B = 106% of budget**) | `## BOTTOM LINE` (`:4`) — a long, dated, observation-stamped block, rotated verbatim to `archive/status_snapshots/` · `## Current State` (`:23`) + `### LIVE STATE` (`:27`) · **`## Triggers & Thresholds`** (`:57`, durable reference, live levels delegated to boot.py) · `## Catalyst Calendar` (`:79`, pointers only — the human mirror table was **rotated out 9/2 as a third copy**) · **`## Active Playbooks / Monitors`** (`:85`, the index of the falsification layer) · `## Open Monitors` (`:101`) · `## Durable Signals Log → KB.tsv` (`:120`) | live state — **and the desk's only over-budget boot read** |
-| `thesis/THESIS.md` (21,443 B) | **v2.0 (`:1`), Last Updated 2026-06-25, Conviction 61% (`:3`) — 84d.** §1 Core Frame · §2 What LIQUID Actively Owns · **§3 Three Structural Failure Legs (A Fed-control / B foreign-bid / C basis-leverage)** (`:31`) · §4 Transmission Channel Map · §5 Bilateral Credit Framework (`:56`) · §6 Stagflation Trap · **§7 Kill Conditions** (`:85`) · **channel-kill vs full-thesis-kill** (`:98`) · §8 Cross-Agent Interface Table · §9 Epistemic Notes · Open Questions (as of 6/25) | durable frame — **architecturally sound and 84 days unversioned; see §4 (a)** |
-| `thesis/CHANGELOG.md` (32,978 B) | **⚠️ TWO-STATED 2026-08-28** (`:3`, DAEDALUS sweep #2 ASK 1): *"This file is NO LONGER how this desk records thesis change, and pretending otherwise is the defect."* Pivots now live as dated `KB-LIQ-NNN` rows. Carries a **"Running revision log since v2.0 — pointers, not a version history"** table (`:7`, **8 data rows**) and a **named rewrite trigger** (`:5`): a v3.0 is authored the next time a *structural leg* is added, retired or inverted — not for a level move, band recut or gate grade; nearest candidate named as the **tail-recognition leg (KB-LIQ-101)**. ⚠️ **This is one of only two LIQUID surfaces `falsification_scan` can see** (CURRENT, stamp 2026-08-28) | **the 8/23–8/28 rework lives HERE, not in THESIS.md** — this table is the substitute for a version bump |
-| `thesis/TIMELINE.md` (9,681 B, 7/06) | forward-only Active Branch Points (8 decision windows) | aging (73d); branches not re-walked this pass |
-| `workbook/KB.tsv` (**125 rows, max KB-LIQ-125**, 13 cols, 267,966 B) | the durable-findings track and, since 8/28, **the de-facto thesis pivot log** | permanent record — the real brain |
-| `workbook/KILL_MEMO_HY_OAS_260.md` (36,259 B, 233 ln) | the two-sided ladder. Header state block (`:7`, "STATE AS-OF 2026-08-23") · **H-2 same-kill counting rule (`:26`)** · **★ GATE-HY-REKILL — THE CANONICAL LETTER** (`:45`, WQ-162 Will-ruled 2026-09-02 21:29 ET, folded 9/03; **this file is the registry's `definition_surface`**) with 5 grader's conventions incl. `UNGRADEABLE-PENDING-PUBLICATION` and post-fire TERMINAL · trigger ladder (`:64`) · Trigger B RETIRED as a kill (`:93`, WQ-106) · tape-vs-substance guard (`:123`) · **`## Drill log` (`:229`) — n=1, the 2026-07-01 row** | **the fleet's best-written trigger ladder — with an empty fire history**, and the one surface the sweep flags (STALE 25d) |
-| `workbook/FUNDING_SEIZURE_GATE_SCOPED.md` (18,548 B) | GATE-LIQ-079 spec (`:2` Registered 2026-07-17), **signed off with riders R1–R4 by BROCK 2026-07-20**; DEWEY calibration input | live rail |
-| `workbook/DEALER_POSITIONING_NEXUS_WATCH.md` (34,770 B) | GATE-LIQ-076's 3-leg amplification conjunction (SOFR-short / dealer warehouse / MOVE), 2-of-3 fire rule; "as-of 8/18" | live rail — **largest workbook .md** |
-| `workbook/EXPECTED_SIGNALS_TRACKER.md` (10,319 B) | absence-is-data ES-LIQ-01..05 (`:2` Born 2026-07-11). **`## ★ REVIEW 2026-08-24`** (`:21`) — "two bands and two SOURCES were wrong; one nearly produced a false 🔴"; ES-LIQ-04 band **re-derived**; **`## Resolved / fired log` (`:57`) carries its FIRST row** — ES-02/03/04 cluster, 2026-08-24, 🟢 `DID_NOT_APPEAR`, episode *"HY 7/23→8/03 excursion to 287bps"* | live rail — **the old profile's "empty through the qualifying episode" is CLOSED** |
-| `workbook/ORCL_FALLEN_ANGEL_MAP.md` (8,237 B) | GATE-LIQ-069 leg-5 sharpener; cross-agency ladder; **"⚠️ CHECKED 2026-08-24 … NO CHANGE"** (`:3`) | live rail, 24d stamp |
-| `workbook/{DECOUPLING_TESTS_VIX_HY_2026-08-10, T3_DECOUPLING_TEST_A_DRYRUN, HY_HORMUZ_LAGGING_TELL_WATCH, DEMAND_HOLE_AUCTION_PREREG_2026-07, BDC_MARK_CONVERGENCE_MONITOR}.md` | the pre-registration layer: forum-registered test battery (Tests B/C CLOSED; Test A v1 ruled **UNGRADEABLE-UNDERPOWERED**, WQ-113 Will-ruled 8/28, no grade owed — `STATUS.md:96`) · the 8/28 dry-run that **grades nothing by instruction** · the Hormuz tell that **graded NEITHER pre-registered path** · auction demand-hole (Built 2026-07-06) · BDC Q2 mark card (Built 2026-04-16, light-populated 6/12, card 7/18) | **pre-registration discipline is this desk's signature** |
-| `workbook/{TIC_FRAMEWORK, AUCTION_FRAMEWORK}.md` | TIC rewritten 2026-08-23 on ZHAO's Belgium-proxy falsification (`:38-49`) + China-rotation withdrawal (`:62`); auction grading template | method |
-| `workbook/{CATALYSTS.tsv (26 rows, 8 cols incl. `date_class`), PREDICTIONS.tsv (LIQ-01..06), FLOW.tsv, VX.tsv}` | machine docket (boot countdown) · small durable prediction log · **FLOW/VX FROZEN 2026-07-11** | ledgers |
-| `workbook/LIQ-04_KERNEL_NATIVE_COMPANION.json` + `kernel_staging/` (4 CMD JSONs + README) | Gate C Increment 2 **staged, explicitly NOT live** — "a LIQUID command exists only at `outbox/kernel/submissions/` under carve-out ④, and that path is inactive until Will's window ruling" | correctly fenced |
-| `scripts/` (7 `.py`) | **`boot.py` (36,748 B)** — 3-dashboard live sweep + catalyst countdown + predictions due-scan + `watcher_echo()` (`:539`); `--selftest` **PASS** at HEAD (CATALYSTS 26 rows/8 cols · PREDICTIONS timeframes parse · KB 125 rows/13 cols); **exit code = FETCH health only, never alert state (`:24`)** · **`hy_oas_watch.py`** — systemd-timed daily unattended watcher (`:12`), **now with a delivery leg** (see §4) · `sofr_dispersion.py` (drift-robust successor to a dead band; `--baserate` re-prints realised fire rates, `:212`) · `fp_backtest_079.py` (calibration artifact — see the ⚠️ in §5.12) · `t3_decoupling.py` · `cftc_tff_rates.py` · `gate069_legs.py` | tooling — **strong, and self-base-rated** |
-| `MEMORY.md` (**64,873 B**, 306 ln) | `## Session Notes` with dated CURRENT/PRIOR blocks back to 6/13 (log stops 2026-09-03), then **`### NEXT SESSION`** (`:283`) = the owed-work table + standing cautions. **Also the canonical record of two retracted own-figures** (`:20`, `:111-113`) | **the richest narrative surface and the one most at risk** |
-| `NEXUS_BRIEF.md` (20,328 B) · `CALENDAR.md` (32,060 B) · `CLOSEOUT.md` (11,476 B) · `IDENTITY.md` · `STRATEGY.md` · `USER.md` · `CREDIT_THRESHOLDS.md` (`:2` Date 2026-02-28, Status HISTORICAL) · `CATCHUP_PUNCHLIST.md` (`:3` **FROZEN 2026-07-10**) · `LAST_COMPLETION.md` | cross-agent brief (rewritten not re-stamped 8/23, with a banner-history block at `:9`) · event twin of CATALYSTS, **"NO LIVE LEVELS IN THIS FILE" rule adopted 2026-08-20 (`:17`)** · 4-tier closeout (Bounce/Light/Standard/Heavy) · boot docs · decision playbook · frozen episode punchlist · last-delivery record | state + boot docs |
-| `board_log.tsv` (167,390 B, 264 ln) | WALTER v0.2 delivery-lane ledger | intake ledger |
-| `registry/corrections_receipts.tsv` (4 receipts + header) | R1 correction receipts | compliance — **1 named correction currently unreceipted**, see §4 (i) |
-| `archive/` (53) · `domain/sources/` (26) · `outbox/` (25) · `reports/` (2, 7/11) · `research/` (1, 7/11) · `analysis/` (1) | rotation + foundations. **`analysis/2026-07-30_hy-attribution.md` (17,782 B) is load-bearing**, not archive: it is the artifact behind "the level fired on a mechanism the ladder was not built for" | reference + one live analysis |
+| Domain | Financial plumbing: repo, funding rates, credit spreads, foreign Treasury demand, dealer capacity, basis trade | `CLAUDE.md:3` |
+| Class | Market (`FLEET_MAP.tsv` row; ROSTER domain-active table) | `PROME/ROSTER.md:64` |
+| Question it answers | Does credit deterioration become a financing constraint, or is it absorbed through repricing and refinancing? | `CLAUDE.md:10`; STATUS "Main research question" `STATUS.md:16` |
+| Inbound edges | FLG, GIBBS, ISHM, CREED, SHADE, BRENT, MIDAS (and BROCK, SAM, HAWK, VULCAN per charter) | `AGENTS/_NETWORK.md:77-154`; `CLAUDE.md:136-140` |
+| Outbound edges | REGINALD (funding amplification), HENRY (plumbing regime), NEXUS, TERRY | `AGENTS/_NETWORK.md:175-214` |
+| Spawned by | PROME due-row wakes and Will's own windows (MEMORY session headers) | `MEMORY.md:5-12` |
+| Book | None. The desk feeds TERRY reads; the kill side's "cut-list is empty" | `KILL_MEMO…:76` |
+
+Owns HY breadth as a named lane, terminal-gated (`CLAUDE.md:98`). Cedes banks → REGINALD, AI-capex fundamentals → VULCAN (keeps AI-credit spread tells), BDC fundamentals → BROCK, BOJ → SAM, equity structure → HENRY, oil → HAWK (`CLAUDE.md:112-118`). Startup framing re-written 10/14 on Will's instruction (`CLAUDE.md:14`).
+
+## 2. File anatomy
+
+Tracked at cutoff: **1,941 files**. Per top-level folder (files / bytes): `research/` 502 / 30,706,202 · `inbox/` 1,128 / 3,079,065 (803 under `WALTER/`) · `archive/` 115 / 1,457,768 · `workbook/` 23 / 749,523 · `audits/` 53 / 354,774 · `domain/` 26 / 311,063 · `scripts/` 12 / 307,352 · `analysis/` 25 / 242,820 · `outbox/` 25 / 130,994 · `reports/` 9 / 91,717 · `thesis/` 3 / 56,155 · `kernel_staging/` 5 / 22,696 · `registry/` 1 / 16,119 · root files 13 (incl. `board_log.tsv` 341,169).
+
+| File | Holds | Bytes |
+|---|---|---|
+| `CLAUDE.md` | charter, 197 lines; SPAWN 0→6 with 2a corrections check; MAIL; domain; signals table; basis canon; FILES table | 20,929 |
+| `STATUS.md` | six sections, 92 lines; §2 is the current-state home of the five gates; §3 the only owed list | 22,554 |
+| `MEMORY.md` | dated session blocks (CURRENT 12/02 back to 11/11) | 30,915 |
+| `thesis/THESIS.md` | v2.0 baseline, §1–§9; conviction RETIRED 12/02 (WQ-817) | 20,591 |
+| `thesis/CHANGELOG.md` | DORMANT-BY-DESIGN banner; running revision table; re-mark instructions withdrawn 12/02 | 32,932 |
+| `thesis/TIMELINE.md` | navigation to existing decision windows, reconciled 10/19 | 2,632 |
+| `workbook/KILL_MEMO_HY_OAS_260.md` | two-sided ladder; canonical GATE-HY-REKILL letter (registry definition surface); drill log, 239 lines | 43,262 |
+| `workbook/KB.tsv` | KB-LIQ-001..170, 13 columns | 401,514 |
+| `workbook/PREDICTIONS.tsv` | LIQ-01..11 | 22,334 |
+| `workbook/CATALYSTS.tsv` | 8-column forward docket read by `boot.py`; twin of `CALENDAR.md` | 57,109 |
+| `workbook/` rails | FUNDING_SEIZURE (079), DEALER_POSITIONING (076), ORCL map (069 L5), EXPECTED_SIGNALS, DECOUPLING + T3 files, HY_HORMUZ, DEMAND_HOLE, BDC card, TIC, AUCTION, OPEN_MONITORS, REFERENCE_TABLES | see `ls` |
+| `workbook/GATE079_CALENDAR_EXCLUDED.tsv` | 079 calendar-day exclusions | 2,786 |
+| `scripts/boot.py` | live 3-dashboard sweep + catalyst countdown + predictions scan | 92,576 |
+| `scripts/hy_oas_watch.py` | systemd-timed HY watcher with delivery leg | 29,942 |
+| `scripts/gate069_legs.py`, `crwv_cds_grade.py` | 069 L1/L4 grader; 069 L2 CDS grader | 44,522 · 19,911 |
+| `NEXUS_BRIEF.md` | cross-agent brief, pinned to a STATUS commit | 24,236 |
+| `CLOSEOUT.md` | four tiers, five chunks | 13,545 |
+| `board_log.tsv` | WALTER lane ledger, grep-only | 341,169 |
 
 ## 3. Per-dimension local representation
 
-| Dimension | Where it lives | Form / local titling | Rich? |
-|---|---|---|---|
-| Thesis structure | `thesis/THESIS.md` §1/§3 + `thesis/CHANGELOG.md` running-revision table | **legs A / B / C** (Fed-control / foreign-bid / basis-leverage) — unchanged since v2.0 (5/19). ⚠️ *"Path A/B" was never a LIQUID construct* (LIQ-02/03 resolution-path residue). **Channel-kill vs full-thesis-kill** at `THESIS.md:98` (DAEDALUS calls this the *migration theorem*, PAT-013), used live 7/30 | strong frame, stale version |
-| Convergence / scoring | **no 5-point overlay** — LIQUID uses a **conviction %** on `THESIS.md:3` plus gate STATE tokens | **DORMANT → ARMED → TAGGED → TRIGGERED** vocabulary; conviction re-marked with a written both-ways derivation | local form, coherent; **not blueprint-shaped** |
-| Invalidation / exit | `THESIS.md:85` §7 Kill Conditions · `KILL_MEMO_HY_OAS_260.md` (the ladder + **the canonical letter at `:45`**) · `STRATEGY.md:29` (playbook restatement — ⚠️ **disagrees with the letter**, see §4 (e)) · 5 `PROME/GATES.tsv` rows · the pre-registration layer (§2) | **two-sided by construction** (kill AND confirm on one series) · a **tape-vs-substance false-kill guard** with an arbiter (`KILL_MEMO…:123-188`) · `UNGRADEABLE-PENDING-PUBLICATION` ≠ `NOT-FIRED` · post-fire **TERMINAL, one kill, no re-count** · **H-2 counting rule** (`:26`) | **letter-quality is fleet-best; the fire RECORD is the weak half** |
-| Thresholds | `CLAUDE.md:152-183` KEY THRESHOLDS (snapshot **self-labelled stale**) + the re-stamped state-flip list (`:156-166`) + **the basis canon (`:167`)** · `STATUS.md:57` · GATES condition cells | **The basis canon is the durable asset:** yields on FRED H.15 (CBOE same-day proxy only) · price triggers on **raw unadjusted closes** (`auto_adjust=False`) · auction % on accepted basis · Brent on the **ICE front-month settle** · USD/JPY on the **5pm ET NY close** · H.4.1 dated by its **as-of Wednesday**. *Declare the basis when you write a number.* Plus **Rule Zero on TIC: a holdings LEVEL change is NOT a flow** | exemplary |
-| Predictions | `workbook/PREDICTIONS.tsv` (6 rows) | LIQ-01 ACHIEVED · LIQ-02 MISS (graded at the letter) · **LIQ-03 ACHIEVED — a MISS reversed by adversarial verify**, successor arm split out as LIQ-04 · LIQ-04 OPEN · **LIQ-05 VOID by Will-approved pre-registration discipline** · LIQ-06 ACHIEVED. Small ledger, **method fleet-exemplary** | exemplary method, thin volume |
-| Gates (the real forward rail) | `PROME/GATES.tsv` (5 owned rows) + per-gate `definition_surface` files in `workbook/` | Every owned row carries a `review_by`. State at HEAD: **HY-REKILL** LIVE 0-of-2 (review 9/30) · **069** LIVE — ARMED 1-of-2, **graded 2026-09-12 against an owner-set `review_by` of 2026-09-15, i.e. three days early** (successor 10/15, set by PROME on LIQUID's *recommendation* — LIQUID explicitly declined to self-set it) · **072** LIVE (9/30) · **076** LIVE 0-of-3, legs moving away [8/28] (9/30) · **079** LIVE / NOT ARMED, FIRE legs `UNGRADEABLE-until-banded` (10/31) | **the strongest gate hygiene measured this pass** |
-| Cross-agent routing | `CLAUDE.md:126-150` send/receive · `CLOSEOUT.md:90-99` Chunk 3 · `outbox/` · `board_log.tsv` | **SIGNALS → WALTER; ANALYSIS/PACKETS → direct**, corrected 2026-09-03 (`CLAUDE.md:64-65`) on the DAEDALUS route-around census. ⚠️ **`CLOSEOUT.md:95` ("self-commit it, carve-out ①") and `:96` ("Do NOT commit files outside `AGENTS/LIQUID/`") contradict each other** — live defect | conformant with one live defect |
-| Unattended monitoring | `scripts/hy_oas_watch.py` + `alerts/` (gitignored) + `boot.py:539 watcher_echo()` | systemd `liquid-hy-watch.timer`, Mon–Fri 13:00 ET (`hy_oas_watch.py:12`). **Live at HEAD**: `alerts/watch.log` last line `2026-09-16 13:00 HY OAS 276bps 🟡yellow (sev 1, prev 1yellow, sub260 0, obs 2026-09-15 NEW) ok` — matches a live FRED pull (2.76, obs 2026-09-15). **Delivery leg BUILT 2026-08-27** (`d0126416e`): `:179-227` writes an idempotent packet to `PROME/inbox/` (repo ROOT — the constant carries its own `# repo ROOT, not AGENTS/PROME/` comment at `:179`) **and** appends a row to `AGENTS/SIGNALS.md`, never raises, and discloses in the packet body (`:211-212`) that it is machine-authored and uncommitted | **fleet-first: an unattended process with a routed output** |
+| Dimension | Where it lives | Local form |
+|---|---|---|
+| Thesis structure | `thesis/THESIS.md` §3 three failure legs (A Fed-control, B foreign bid, C basis leverage) | dated v2.0 baseline; live judgement is STATUS §1 "Read" line and main research question |
+| Convergence / scoring | no matrix. Conjunctions: X1 (HY>280 sustained AND BROCK's wrapper-leads half), 076 any 2 of 3, 069 any 1 of 5 | gate STATE tokens in STATUS §2; numeric conviction retired 12/02 |
+| Invalidation / exit | THESIS §7 channel-kill table; KILL_MEMO two-sided ladder + canonical letter | channel-kill vs full-thesis-kill (`THESIS.md:101`) |
+| Thresholds | STATUS §6 load-bearing line; `workbook/REFERENCE_TABLES.md`; charter basis canon | charter carries no live levels (`CLAUDE.md:146`) |
+| Predictions | `workbook/PREDICTIONS.tsv`: 3 ACHIEVED, 1 MISS, 1 VOID, 1 RESOLVED-S2, 5 OPEN | LIQ-08..11 resolve on named prints 12/29–12/31; LIQ-04 after mid-January |
+| Cross-agent routing | charter Outbox Protocol: signals via WALTER, analysis direct (carve-out ①), PROME at root `PROME/inbox/` | `CLAUDE.md:72` |
 
-## §3b. Invalidation-surface inventory (Falsification-Sweep canonical rows — PAT-088)
-
-⚠️ **`falsification_scan.py` sees TWO LIQUID surfaces** (run 2026-09-17 on the fixed working-tree build, `--agent LIQUID --tsv`): `workbook/KILL_MEMO_HY_OAS_260.md` **STALE-FLAGGED** at 25d (stamp 2026-08-23 vs live ref 2026-09-17, threshold 21d), and `thesis/CHANGELOG.md` **CURRENT** (stamp 2026-08-28, 20d, CitedVer v2.0). The other nine rails below are invisible to it because they do not match `SURFACE_PATTERNS` (`falsification_scan.py:38-43`). Full hand-derived inventory:
+## 3b. Invalidation-surface inventory
 
 | Surface (file) | Kills / flips what | Stamp (in-content) | Fired-state form |
 |---|---|---|---|
-| `thesis/THESIS.md:85` §7 Kill Conditions | the **thesis** (6 conditions, legs A/B/C) | `THESIS.md:3` `Last Updated: 2026-06-25` — **84d** | conviction re-mark + a CHANGELOG/KB pivot row |
-| `workbook/KILL_MEMO_HY_OAS_260.md` — the ladder + **§★ canonical letter (`:45`)** | the **credit axis**: `GATE-HY-REKILL` = HY OAS strictly <260.0 bp on **TWO consecutive published observations**, as-first-published, terminal on fire | `:7` "STATE AS-OF **2026-08-23**" (**25d — the scan's flag**); body current to 2026-09-03 (WQ-162 fold) | `## Drill log` (`:229`) — **n=1, the 2026-07-01 TAGGED row** |
-| `thesis/CHANGELOG.md` — running revision table (`:7`) | records what moved in the thesis without a version bump | `:3` TWO-STATED 2026-08-28 | 8 pointer rows, each naming its own dated record |
-| `PROME/GATES.tsv` — 5 `owner=LIQUID` rows | per-gate arm/fire | each row's `last_checked` + `review_by` cells | `state` cell + a `STATE_HISTORY` pointer |
-| `workbook/FUNDING_SEIZURE_GATE_SCOPED.md` | GATE-LIQ-079 — funding seizure as a **separate root** (R1: never "X1 MET") | `:2` Registered 2026-07-17 · BROCK sign-off 2026-07-20 | GATES 079 state cell (`FIRE legs UNGRADEABLE-until-banded`, declared 9/3) |
-| `workbook/DEALER_POSITIONING_NEXUS_WATCH.md` | GATE-LIQ-076 — 2-of-3 amplification conjunction ⇒ a **write-up deliverable, NOT a position trigger** | "as-of 8/18" | GATES 076 `0-of-3, legs moving away [8/28]` |
-| `workbook/ORCL_FALLEN_ANGEL_MAP.md` | GATE-LIQ-069 leg-5 / R1 second-agency fire | `:3` "CHECKED **2026-08-24** … NO CHANGE" (**24d**) | in-file ladder + GATES 069 `ARMED 1-of-2` |
-| `workbook/EXPECTED_SIGNALS_TRACKER.md` | **absence-is-data** ES-LIQ-01..05 (FHLB / sponsored-repo / MMF WAM / FTD / CCY-basis) | `:2` Born 2026-07-11 · **`## ★ REVIEW 2026-08-24`** (`:21`) | `## Resolved / fired log` (`:57`) — **1 row**, ES-02/03/04 cluster `DID_NOT_APPEAR` |
-| `workbook/DECOUPLING_TESTS_VIX_HY_2026-08-10.md` + `T3_DECOUPLING_TEST_A_DRYRUN.md` | VIX-vs-HY **independence** (is HENRY's VIX leg and the HY leg one factor measured twice?) | filename dates · dry-run "Run: 2026-08-28" | Tests B and C **CLOSED**; Test A v1 **UNGRADEABLE-UNDERPOWERED** (WQ-113, Will-ruled 8/28, no grade owed — `STATUS.md:96`); only live leg = T3 v2, **first decidable 2026-09-23** (`archive/status_snapshots/STATUS_PROSE_2026-09-12_rotation.md:39`) |
-| `workbook/HY_HORMUZ_LAGGING_TELL_WATCH.md` | the oil→HY lagging tell | `:2` Registered 2026-07-17, KB-LIQ-081 | **graded NEITHER pre-registered path** — base case died on its own antecedent (Brent never round-tripped <$75; KB-LIQ-101). A pre-registration defect, recorded as such (`CHANGELOG.md:16`) |
-| `workbook/DEMAND_HOLE_AUCTION_PREREG_2026-07.md` · `BDC_MARK_CONVERGENCE_MONITOR.md` | auction demand-hole · BDC Q2 mark pre-reg card (KB-083; NEXUS R3 / BROCK wrapper-leads X1 half) | Built 2026-07-06 · Built 2026-04-16, light-populated 2026-06-12, card added 2026-07-18 | card lines; the BDC Q2 window (7/25→early-Aug) is **past and the card is ungraded** |
-| `archive/CONSUMER_CREDIT_MONOLINES_PREREG_GRADED_2026-08-24.md` | *(retired)* consumer-monolines pre-reg | filename | **GRADED REFUTE + ARCHIVED 2026-08-24** (KB-LIQ-103) — the correct terminal form |
+| `workbook/KILL_MEMO_HY_OAS_260.md` | credit axis: GATE-HY-REKILL (<260.0 bp strict, two consecutive first-published observations, TERMINAL) and the >280 / >320 confirm ladder | `:7` "Drill log current through the November 30 observation (graded 2026-12-01)" | row in `## Drill log (when fired)` (`:221`) |
+| `thesis/THESIS.md` §7 (`:88`) | six channel-kill conditions (credit, duration, legs A/B, stagflation, yen) | `:6` "Last Updated: 2026-06-25 \| Conviction: RETIRED 2026-12-02"; coverage note `:3` dated 2026-10-14 | no in-file form; a fired channel is recorded as a KB row and STATUS §1 (CHANGELOG `:3`) |
+| `thesis/CHANGELOG.md` | revision bridge, DORMANT-BY-DESIGN; v3.0 only when a structural leg is added, retired or inverted | `:3` "TWO-STATED 2026-08-28" | pointer row in the running table (`:7`) |
+| `PROME/GATES.tsv` rows 3–7 | HY-REKILL, 069, 072, 076, 079 | each row's own state and review_by cells; mirrored in STATUS §2 | `state` cell; owner's graded line in STATUS §2 |
+| `workbook/FUNDING_SEIZURE_GATE_SCOPED.md` | GATE-LIQ-079, a separate root from X1 | `:3` "Current-state navigation 2026-10-14…" | STATUS §2 079 row |
+| `workbook/DEALER_POSITIONING_NEXUS_WATCH.md` | GATE-LIQ-076, 2 of 3 within 14 days ⇒ one write-up | `:2` "Available-observation follow-through November 4, 2026" | STATUS §2 076 row |
+| `workbook/ORCL_FALLEN_ANGEL_MAP.md` | GATE-LIQ-069 leg 5 | `:3` "Current-state navigation 2026-10-14…" | STATUS §2 069 row |
+| `workbook/EXPECTED_SIGNALS_TRACKER.md` | absence-is-data ES-LIQ-01..05 | `:3` "Review 2026-10-19, Will-directed sweep" | resolved/fired log inside the file |
+| `workbook/DECOUPLING_TESTS_VIX_HY_2026-08-10.md` (+ `T3*` files) | VIX-vs-HY independence; T3 v2 token | `:3` "Navigation reconciliation October19"; `:5` Test B graded 2026-11-29 | STATUS §4 token (`INSTRUMENT-FAULT`) |
+| `workbook/PREDICTIONS.tsv` | LIQ-04, LIQ-08..11 (OPEN) | per-row `Date_Made` and `Timeframe` | `Status` / `Date_Resolved` / `Outcome` cells |
+| `workbook/HY_HORMUZ_LAGGING_TELL_WATCH.md`, `BDC_MARK_CONVERGENCE_MONITOR.md` | oil→HY tell (energy leg CANNOT-FIRE); BDC Q3 card | `:3` navigation October19; BDC `:5` "State November 5" | in-file card lines |
 
 ## 4. Deviations from standard (+ why)
 
-**Better than blueprint**
-1. **Two-sided falsification on one series.** A single instrument carries both the kill (<260) and the confirm (>280/>320), with the counting rule, the vintage rule, the publication rule and the terminality rule all written down in one Will-ruled letter. Most desks write a kill and forget the confirm.
-2. **The pre-registration layer, including its own defects.** Two registered tests resolved to *"the letter was unusable"* rather than a market verdict — the Hormuz tell graded **neither path** and Test A v1 was ruled **UNGRADEABLE-UNDERPOWERED** with **no grade owed**. Recording a pre-registration defect as a defect is the harder discipline and it is this desk's habit.
-3. **Bands get base-rated, and the base rates themselves get audited.** `SOFR75−IORB ≥0 ×3 non-Q-end days` is **dead as a 2026 tripwire** — *"cleared by the median day; satisfied 27 consecutive sessions while STATUS read 'need 3'"* — but **dead by DRIFT, not by construction** (`MEMORY.md:25`). ⚠️ **Do NOT cite the 59.9% figure**: LIQUID retracted it the same session — it was computed on a window truncated by its own `limit=900` fetch arg; the **true full-window figure is 30.7%** (`MEMORY.md:20`). Its successor `sofr_dispersion.py` ships with `--baserate`, and that script's own first drift flag was re-cut after firing on **60.8%** of sessions (`sofr_dispersion.py:92,:205`). **Four registered bands died in six days, three of them dead-LOUD** (`thesis/CHANGELOG.md:19`).
-4. **The unattended watcher now routes.** The old profile's flag #2 (detection correct, delivery zero) is **BUILT**: `hy_oas_watch.py:179-227` writes an idempotent `(kind, obs_date)`-keyed packet to `PROME/inbox/` (repo root, correctly, with the comment on the constant) and appends to `AGENTS/SIGNALS.md`, wrapped so a delivery failure never costs the detection — and the packet says in its own body *"written to disk by an unattended process and is NOT committed by it… If you are reading it, it survived to a session — commit it."*
-5. **Levels are banned from state files.** "NO LIVE LEVELS IN THIS FILE — run `scripts/boot.py`" is adopted in `CALENDAR.md:17` and in `STATUS.md`'s pointer block, after the same list went inverted three times. The failure was a hand-restamped list; the fix was to stop carrying levels, not to restamp harder.
-6. **Correction provenance is kept, not overwritten.** `CATCHUP_PUNCHLIST.md:5` carries `🔴 CORRECTED 2026-08-24: "Tracked in STATUS.md Open Monitors" was FALSE — it was never tracked there`; `NEXUS_BRIEF.md:9` keeps a **banner history** block precisely because this file has a record of banners going stale.
-
-**Divergences that are equivalent, not debt**
-- **No 5-point convergence overlay and no Independence column.** LIQUID runs conviction-% + gate STATE tokens instead. Months of evidence say the local form works. **The open question is whether the overlay is worth building at all, or whether this is the map's problem** — carried as Q2.
-- **Multi-doc threshold split** (`CREDIT_THRESHOLDS.md` HISTORICAL-by-banner, dated 2026-02-28; live thresholds in STATUS + KILL_MEMO + GATES) is deliberate and correct; not an archival candidate.
-- **`outbox/` is crisis-only.** Not a volume gap.
-- **`alerts/` is `.gitignore`d BY DESIGN** (`AGENTS/LIQUID/.gitignore`: *"P1b HY OAS watcher runtime state — regenerated each run, never commit"*). Never "fix" the gitignore; write packets elsewhere (the watcher already does).
-
-**Live debt (verified at HEAD 2026-09-17)**
-- **(a) THESIS.md is unversioned since v2.0 (6/25) through a documented 8/23–8/28 rework.** The rework is real and is recorded — in `CHANGELOG.md`'s running-revision table and in KB rows — but `THESIS.md:1` still reads `v2.0` and `:3` still reads `Conviction: 61%`. The CHANGELOG's own rewrite trigger says v3.0 waits for a structural leg to move; **five of the eight rows in its revision table are leg-level**. Whether that clears the trigger is LIQUID's call — but the *header* is what every reader grades.
-- **(b) `STATUS.md` is over the read-cap budget** (34,662 B = 106%; `read_cap_check --agent LIQUID` rc=1, over budget but not over the 54,250 B cap).
-- **(c) `MEMORY.md` session log stops at 2026-09-03** and its `NEXT SESSION` block (`:283`) is re-cut 2026-08-27.
-- **(d) `IDENTITY.md:18` carries a live-sounding level from 6/24** — *"HY OAS **276** (6/24), cushion above the 260 KILL 16bps"*, 85 days old and phrased as current. The nastiest one on the desk (and coincidentally 276 is also today's print, which makes it harder, not easier, to catch).
-- **(e) `STRATEGY.md:29` states a kill count that disagrees with the ruled letter** — "<260 sustained **≥3 sessions**" vs the WQ-162 letter's **TWO consecutive published observations**.
-- **(f) 18 of 26 `CATALYSTS.tsv` rows are past-dated.**
-- **(g) no LIQUID `.tsv` carries a two-clock header** and there is **no `workbook/LEDGER_GLOB`**, so `ledger_staleness.py` sees 5 TSVs (0 stale) and **none of the 13 `workbook/*.md` rails**. Unchanged from the old profile.
-- **(h) `thesis/TIMELINE.md` (7/06) branch tree** — resolved rows still unretired; 73d; **NOT re-verified in detail this pass**.
-- **(i) One named R1 correction is unreceipted** — `corrections_boot_check.py LIQUID` → **rc=1 BLOCK**: `COR-20260915-02 [LIVE] 2026-09-15`, pointer `BOARD/SIG-W-20260915-002-CORRECTION-wal-cycle-two-already-fired.md`. This blocks LIQUID's own boot check until receipted.
+| # | Deviation | Verdict |
+|---|---|---|
+| 1 | One series carries both the kill (<260) and the confirm (>280 / >320) under one Will-ruled letter with counting, vintage, publication and terminality rules | better |
+| 2 | Numeric conviction retired 12/02 (WQ-817); live judgement is the STATUS §1 "Read" sentence with stated shares | equivalent; graders must not look for a % |
+| 3 | No convergence matrix; conjunction gates instead | equivalent; PR11 reader left L3 convergence NOT-ADJUDICATED |
+| 4 | THESIS stays a dated v2.0 baseline; change recorded in KB rows (CHANGELOG `:3`) | equivalent, declared in both files |
+| 5 | MAIL rule "do not process inbox on normal spawns" (`CLAUDE.md:45`) sits beside SPAWN step 2, which drains the WALTER lane every boot | equivalent in practice (different lanes); wording invites misreading |
+| 6 | Charter says STATUS "under 250 lines" (`CLAUDE.md:88`); root read cap is bytes | debt only in wording; byte cap governs |
+| 7 | No `READS.tsv` declaration for LIQUID (0 rows) | debt (FLEET_MAP gap) |
+| 8 | Charter FILES table omits NEXUS_BRIEF, most scripts, several live rails (sweep A29, C12) | debt |
+| 9 | Desk TSVs have no two-clock header; stamping waits on DOCKET L869 (STATUS §3 `:64`) | debt, owner-declared and parked |
+| 10 | `kernel_staging/README.md:3` says commands "NOT submitted"; four commands sit at `outbox/kernel/submissions/` and the Gate C activation record names one (sweep D2) | debt (stale prose) |
 
 ## 5. Load-bearing context / DO NOT TOUCH
 
-1. **⛔ KILL_MEMO filename LOCK.** `workbook/KILL_MEMO_HY_OAS_260.md` is referenced by CLAUDE/STATUS/IDENTITY/STRATEGY/THESIS/TIMELINE/CHANGELOG **and is the `definition_surface` for `GATE-HY-REKILL` in `PROME/GATES.tsv`.** Never rename — including while fixing its drill log. The `_260` in the name is now historically inaccurate (it is two-sided) and that is fine.
-2. **The canonical GATE-HY-REKILL letter is Will-ruled (WQ-162, 2026-09-02 21:29 ET) and lives at `KILL_MEMO…:45`.** Strictly **<260.0 bp**, **TWO consecutive published observations**, **as-first-published**, **terminal on fire**, unit = FRED percent × 100. **A count is CLOSED at 2 or reset by a published obs ≥260.0.** Do not restate this count anywhere in a different number — `STRATEGY.md:29` currently does.
-3. **`UNGRADEABLE-PENDING-PUBLICATION` is never `NOT-FIRED`.** BAMLH0A0HYM2 is T+1.
-4. **H-2 counting rule (Will-ruled 2026-08-10, `KILL_MEMO…:26`):** a joint fire of `GATE-HY-REKILL` and HENRY's `<260-sustained-5` soft-kill leg is **ONE event on ONE series** — never reported as two confirmations.
-5. **X1 is CONJUNCTIVE.** HY>280 sustained **AND** BROCK's wrapper-leads half. **No HY level alone can make this "X1 MET"** — even 287 with sustain 3-of-3 did not fire it. **BROCK adjudicated its half NOT ARMED on 2026-08-28** (KB-BRK-219, commit `17d87df22`; recorded at `STATUS.md:105`). **The `contested` branch in the memo is SPENT and must not be actioned.**
-6. **GATE-LIQ-079 is a SEPARATE ROOT** under riders R1–R4 (BROCK 2026-07-20): R1 never "X1 MET" · R2 opens no X1 sizing gate · R3 suspends BROCK's wrapper-leads read · R4 RRP is the wrong regime variable.
-7. **⛔ The private-credit gate count is RETIRED-AND-REPOINTED (`CLAUDE.md:69`, closed 2026-09-12).** LIQUID holds no gate count; the registered instrument is **BROCK's `GATE-BRK-R2`** (definition surface `AGENTS/BROCK/workbook/PC_REDEMPTION_REGISTER.tsv`, header + `gate_status` column). **Read BROCK's count; never keep a second, coarser one here.** BROCK's 2026-09-09 ruling stands (`CLAUDE.md:74`): **a pro-rated tender is NOT a gate** — it is the facility operating as designed at its stated cap.
-8. **The Belgium-as-China-proxy INFERENCE is FALSIFIED** (ZHAO 8/21, Will-ruled; rho = **+0.050**, n=41; Belgium bought in **15 of 27 (56%)** China-selling months — `TIC_FRAMEWORK.md:40,:45`). The **>$500B route survives as a BARE LEVEL alert with no China attribution** (`:49`; Belgium $482.5B [Jun-26], $17.5B from the line). Reinstate only at **rho < −0.5 rolling-24m** (`:48`). **Rule Zero on every TIC read: a holdings LEVEL change is NOT a flow.**
-9. **The basis canon (`CLAUDE.md:167`) binds every count.** FRED H.15 for yields · raw unadjusted closes for price triggers · accepted basis for auction % · ICE front-month **settle** for Brent · 5pm-ET NY close for USD/JPY · H.4.1 dated by its as-of Wednesday. **Declare the basis when you write a number.** (LIQ-03's grade once flipped on `auto_adjust`.)
-10. **GATE-079 false-positive figures cite in DENOMINATOR FORM ONLY** — **5 of 8 → 2 of 8 episodes, n=1 TP** (`MEMORY.md:111,:113`). LIQUID's own fleet-routed rule, adopted 7/30 on BROCK's flag: *never a bare "62%"* — a bare percentage travels stripped of its denominator.
-11. **LIQ-05 VOID is Will-approved pre-registration discipline — never re-grade, and a sweep must not read VOID as incomplete.** **LIQ-03's long `Notes` cell is the audit trail of a reversed grade — never compress.**
-12. **⚠️ `fp_backtest_079.py` should be treated as pinned evidence — but nothing in LIQUID's tree says so.** Re-running it on a moved window would silently change a published false-positive census (the 5-of-8 → 2-of-8 figures above). The "pinned calibration artifact" designation exists only in DAEDALUS's prior profile (`profiles/LIQUID.md:34`); the script header carries no banner. **Owner ask: write the pin into the script.** **`ofr_stfm.py` lives in DEWEY's tree** (`AGENTS/DEWEY/scripts/ofr_stfm.py`) — the planned stage-2 extension is a cross-agent ask, not a LIQUID build.
-13. **`config.py` is imported, never forked** — `from config import classify, get_agent` (`hy_oas_watch.py:108`), resolving to **`FORGE/tools/market-data/config.py`**, not a LIQUID file; the watcher and boot share SENTRY-retuned bands so a retune flows through automatically. **`boot.py`'s exit code is FETCH health only** (`:24`) — a red thesis trigger still exits 0; parse stdout.
-14. **`alerts/` is gitignored by design; `hy_oas_watch.py` delivers OUTSIDE it** (to `PROME/inbox/` + `AGENTS/SIGNALS.md`). Never move delivery back into `alerts/`, and never commit `alerts/`.
-15. **`kernel_staging/` is NOT live.** A LIQUID Kernel command exists only at `outbox/kernel/submissions/` under root carve-out ④, and that path is inactive until Will's window ruling.
-16. **FLOW.tsv / VX.tsv hard-FROZEN 2026-07-11; `CREDIT_THRESHOLDS.md` is HISTORICAL-by-banner (dated 2026-02-28) and is correct as-is; `CATCHUP_PUNCHLIST.md` is FROZEN 2026-07-10.** None is an archival candidate.
-17. **Migration/attribution redundancy — never dedupe.** `THESIS.md:98` ("Channel-kill vs full-thesis-kill is the key distinction") and the 7/30 attribution are restated in several places on purpose. The attribution is the evidence: **68–84% broad DM HY beta · 15–30% AI/data-center · ~0% bank/CRE, HIGH confidence** (`CLAUDE.md:163`; `analysis/2026-07-30_hy-attribution.md`; `KILL_MEMO…:12`; `CHANGELOG.md:89`). ⚠️ *The slogan "the level fired on a mechanism the ladder was not built for" is a DAEDALUS gloss, not a LIQUID quotation — do not attribute it to a LIQUID file.*
-18. **Read any future 280-cross against that attribution before treating it as credit recognition.**
+1. **Kill memo filename is locked** (`KILL_MEMO…:3`): it is the registry `definition_surface` for GATE-HY-REKILL (`:35`). Never rename.
+2. **The canonical letter** (`KILL_MEMO…:37`): strictly <260.0 bp, two consecutive first-published observations, TERMINAL on fire (`:47`); a pending print is `UNGRADEABLE-PENDING-PUBLICATION`, never NOT-FIRED (`:45`). `STRATEGY.md:11` now matches the letter.
+3. **H-2:** GATE-HY-REKILL and HENRY's <260-sustained-5 leg are ONE kill on one series (`KILL_MEMO…:18`).
+4. **X1 is conjunctive** and CLOSED / DON'T-SIZE: price half met, BROCK's half not (`STATUS.md:22`). >320 persistence is not sizing permission.
+5. **079 is a separate root** from X1; FIRE not graded while unarmed (`STATUS.md:32`).
+6. **No private-credit gate count here**; read BROCK's GATE-BRK-R2 (`CLAUDE.md:133`, `STATUS.md:36`).
+7. **Belgium-as-China-proxy is FALSIFIED**; >$500B is a bare level (`CLAUDE.md:100`). Belgium crossed at $507.9B (`STATUS.md:12`). Rule Zero: holdings level ≠ flow (`CLAUDE.md:101`).
+8. **Basis canon binds every count** (`CLAUDE.md:148`).
+9. **`board_log.tsv` is grep-only**, never read whole, never rotated (`CLAUDE.md:31-32`).
+10. **`boot.py` exit code is fetch health only** (`boot.py:24`); parse stdout.
+11. **`hy_oas_watch.py` imports `config.py`** (`:168`) and delivers to root `PROME/inbox/` (`:313`) and `AGENTS/SIGNALS.md`; `alerts/` is gitignored by design (`.gitignore:1-2`).
+12. **FLOW.tsv / VX.tsv FROZEN 2026-07-11** (line 1 of each); `CREDIT_THRESHOLDS.md` HISTORICAL; `CATCHUP_PUNCHLIST.md` frozen with a 10/14 navigation note.
+13. **`fp_backtest_079.py` carries no pin banner** (no "pin"/"frozen" in its file); re-running on a moved window would change the published 079 false-positive census. Still an owner ask.
+14. **HY-Energy OAS is CANNOT-FIRE** since 9/26 (WQ-300); never read as "no energy dislocation" (`STATUS.md:77`).
+15. **`usd_swapline.py` is SHELVED (WQ-534 B)**; no reading to cite (`usd_swapline.py:2`).
+
+Old items now dead: old §5 item 2's "STRATEGY.md:29 disagrees" (fixed, `STRATEGY.md:11`); old item 15's "kernel commands inactive" (they exist at `outbox/kernel/submissions/`); old §4 (d) IDENTITY 6/24 level (IDENTITY rewritten, no level); old §4 (i) unreceipted correction (not re-checked; receipts file now 92 lines).
 
 ## 6. Maturity snapshot
 
-**Per `FLEET_MAP.tsv` LIQUID row at HEAD: L4 / conf H / last-scored 2026-09-17** (re-cut by PR#6, commit `7bfee0060`, 2026-09-17 09:53 ET; classification not restated here). Work queue → `AGENTS/DAEDALUS/upgrades/LIQUID_CARD.md`.
+Grade lives in `FLEET_MAP.tsv` (LIQUID row: L4 / H, last scored 2026-12-02). Where a grader reads each leg:
 
-Section read at 2026-09-17: **exemplary** on Invalidation-letter quality, Thresholds/basis canon, Gate hygiene, Pre-registration discipline, and Prediction *method*; **strong** on Tooling (7 scripts, selftested, base-rated, and self-retracting on its own figures); **weak** on the **fire RECORD** (drill log n=1 through the ladder's only ever tag) and on **header currency** (THESIS v2.0 / conviction 61% / IDENTITY 6/24 levels).
-
-The current `Next_upgrade` cell names four legs: rotate STATUS under 32,550 B and then under 22,785 B · bump THESIS off v2.0 to reflect the 8/23-8/28 rework · restate the (a)-(d) legs on a live surface or strike them · add the 8/28 HY-260 row to the KILL_MEMO drill log. **All four are TRUE-STILL at HEAD.** The prior row's `Gaps` claim *"Dark since 8/28"* was **REFUTED** and has been removed: LIQUID self-authored **31** commits after 2026-08-28, the last on 2026-09-12.
+| Leg | Read here |
+|---|---|
+| L0 charter | `CLAUDE.md` (20,929 B) |
+| L1 current judgement | `STATUS.md:2` "Read" sentence; `:16` main research question |
+| L2 structured record | `workbook/KB.tsv` (KB-LIQ-001..170); `STATUS.md:92` |
+| L3 exit rules | `KILL_MEMO…:35-51`; `THESIS.md:88-101` |
+| L3 predictions | `workbook/PREDICTIONS.tsv` Status column |
+| L3 dated falsification | `STATUS.md:30-34` review_by cells vs `PROME/GATES.tsv` rows 3–7 |
+| L3 convergence | no matrix; X1 and gate conjunctions (`STATUS.md:22`, §2) — undecided |
+| L4 trade leg / signals | `AGENTS/TERRY/SETUPS.tsv` LIQUID-sourced rows; STATUS §3 TERRY rows (`:52`, `:55`) |
+| L5 clean closeouts | STATUS size at each closeout commit (`git log -- AGENTS/LIQUID/STATUS.md`); `MEMORY.md` CURRENT block |
 
 ## 7. Open questions / comprehension gaps
 
-- **Q1 — Does an UN-FIRE deserve delivery?** `hy_oas_watch.py` is escalation-only by construction (`:5-8` docstring; no de-escalation branch at HEAD). It correctly watched the entire 7/31→8/6 round-trip and, per spec, said nothing — and the 8/3 break is exactly what made five surfaces go stale in the ARM direction. Adding un-fire delivery is a **spec change, LIQUID's call, Will-visible.** Carried from 2026-08-07, unresolved.
-- **Q2 — Is the 5-point convergence overlay worth building here, or is the blocker the map's?** Carried from the 8/7 profile. Read: the conviction-% + gate-token form is coherent and the gate layer is doing the work an overlay would. **Recommend DAEDALUS adjudicate the requirement before asking LIQUID to build it.**
-- **Q3 — Does the 8/23–8/28 rework clear the CHANGELOG's own v3.0 trigger?** The trigger is "a structural leg added, retired, or inverted." The revision table records a channel *retired as specified*, an instrument *permanently lost*, an inference *falsified*, a mechanism *re-based*, and a *candidate new leg not promoted* — ≥1 leg-level event on a plain reading, but the call is LIQUID's and the file names the arbiter. **NOT-ADJUDICATED.**
-- **Q4 — What are "the 8/7 legs (a)–(d)"?** No (a)-(d) enumeration was located in either the old profile or the LIQUID tree, so the FLEET_MAP row's claim that they are ungradeable cannot itself be graded. **CANNOT-EVALUATE** — needs the PR#4/8-07 source.
-- **Q5 — Is the BDC Q2 mark pre-reg card owed a grade?** `BDC_MARK_CONVERGENCE_MONITOR.md:4` holds a 7/18 pre-reg card for the 7/25→early-Aug window; the window is 7 weeks past and no grade was found. KB-083 was re-dated and the X1 wrapper half was adjudicated by BROCK on 8/28, which may have mooted it. **CANNOT-EVALUATE.**
-- **Q6 — `thesis/TIMELINE.md` branch-tree currency.** Carried from the old profile ("4-of-8 resolved rows unretired, 43d"); the file is unchanged since 7/06 (now 73d) and the 8 branches were not re-walked. **NOT-ADJUDICATED this pass.**
+- The 12/02 file sweep exists at the cutoff (committed `9406f0e195`, 13:3x ET) but was written before the 14:37–15:00 ET WQ-817 commits; which of its items those commits closed I checked only for the thesis conviction, CHANGELOG withdrawals and STATUS size. Its items 2, 5–10 and §§3–5 are unverified at the cutoff.
+- I did not read `MEMORY.md`, `CALENDAR.md`, `NEXUS_BRIEF.md`, `CLOSEOUT.md` or the rails beyond heads; the T3 token change to VOID (sweep B1) is not reflected in STATUS §4 at the cutoff.
+- I did not verify that the Kernel accepted the LIQ-04 commands (only that the activation record names one id).
+- I did not run any script; self-test results quoted in the sweep are its claim.
+- L3 convergence: whether the conjunction gates count as the convergence surface is a grading call, not a fact.
+- `archive/`, `research/`, `domain/`, `inbox/`, `outbox/` were listed only.
