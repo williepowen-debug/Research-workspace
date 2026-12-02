@@ -16,7 +16,7 @@
 2. Live gauges + impact tables + warnings; one figure with AEOLUS; OpenFEMA declarations, IHP, PA, NFIP → STATUS_DETAIL § AS1, § AS3.
 3. MSI reading #17 taken early (due 12/03) → § AS2; CALENDAR #18 by 12/10.
 4. Packets: WALTER (FLOOD_LINES rows SNFF1 9.5, ASTF1 4.5, owner CORAL, wake YES), DAEDALUS (sweep #4 reply; DAEDALUS filed it c2bc5c9afe; line refs moved after, told by message), MARCO (one figure), TERRY (facts, no card). Commit 4029ccf9f1.
-5. Read-cap rotation: STATUS 94% → 74% (§ AS0, 52 lines verbatim, no future date dropped), MEMORY 94% → ~57% (`archive/MEMORY_ROTATED_20261202.md`), CALENDAR 90% → ~53% (`archive/CALENDAR_RESOLVED_ROTATED_20261202.md`), NEXUS_BRIEF 70%.
+5. Read-cap rotation: STATUS 94% → 74% (§ AS0, 52 lines verbatim, no future date dropped), MEMORY 94% → 58% (`archive/MEMORY_ROTATED_20261202.md`), CALENDAR 90% → ~53% (`archive/CALENDAR_RESOLVED_ROTATED_20261202.md`), NEXUS_BRIEF 70%.
 6. KB ML-CORAL-218 to -221; MEMORY finding (withdrawn NWS rows); `registry/READS_DECLARATION.tsv` (26 rows + attestation).
 
 ## NEXT SESSION / OWED
