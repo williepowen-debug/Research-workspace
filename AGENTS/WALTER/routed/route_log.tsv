@@ -2541,3 +2541,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-02T15:35:03Z	SIG-W-20261202-018	WALTER step 7i, walter-b7 2026-12-02	Adobe: Cyber Monday record $15.6B +9.5%; Cyber Week $48.6B +9.9%; BNPL $1.10B +6.0%; nominal	ROUTINE		CARL,OTTO,HENRY,RED	0.85
 2026-12-02T15:37:53Z	SIG-W-20261202-019	WALTER Will bookmarks scan 2, walter-b7 2026-12-02	Meeks: Huang said White House solicited ballroom donation; $25M gift preceded H200 China decision; lawmaker's account	PRIORITY	VULCAN	ZHAO,HENRY,RED	0.7
 2026-12-02T15:37:53Z	SIG-W-20261202-020	WALTER Will bookmarks scan 2, walter-b7 2026-12-02	Small items: UBL UAE FinCEN proposal (Iran), Fermi 144, Trepp Dec CMBS maturities, NAR condo low, FedNow rule	ROUTINE	VULCAN,CREED,HOMER	FALCON,LIQUID,BROCK,HANS,CORAL,HAWK,RED	0.8
+2026-12-02T17:19:57Z	SIG-W-20261202-021	WALTER walter-b7 step 7 gap read, 2026-12-02	Buffett death confirmed by Berkshire (died 12/1, 96); BRK-B flat midday	ROUTINE		HENRY,SHADE,SAM,RED	0.97

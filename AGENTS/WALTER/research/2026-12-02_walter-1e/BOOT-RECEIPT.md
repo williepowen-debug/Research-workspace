@@ -27,3 +27,5 @@ Written 2026-12-02T14:57:55Z. Runtime: Claude Code, Opus 5.5 (claude-opus-5-5); 
 | 9b | ListAgents 14:55Z: terry-b1, dewey-86, prome-99; ORCH_INFLIGHT read for action recipients; doorbell rows written |
 
 Boot status: PARTIAL on reads (step 7 agent STATUS heads and trailing kill/route log reads not done whole; step 8 deferred), COMPLETE on operations.
+
+**Gap fill, 2026-12-02T17:20:14Z (Will "yes" 12:17 ET):** step 8 done (REGISTRY rows BRENT, HENRY, HAWK, OTTO, FERT, AEOLUS, DEWEY refreshed from owner heads at HEAD; CATO absent by design, ROSTER SPECIAL without routing eligibility; RAV and DARWIN dormant, unchanged). Step 7 reads done: kill_log and route_log trailing 48h (4 and 95 rows), lead lines of 33 desk STATUS files active since 11/20. Found: card 006 (Buffett) carried at headline level; confirmed by Berkshire announcement via CNBC, card 021. Boot now COMPLETE on reads and operations.
