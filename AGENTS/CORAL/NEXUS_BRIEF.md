@@ -3,7 +3,7 @@
 **Status:** 🟠 ELEVATED — thesis split holds: **household/condo stress confirmed; bank-loss transmission NOT confirmed.** Bank rail **NOT met, NOT armed** (Q3 frame FINAL 11/06, REGINALD: NO TRANSMISSION; SBCF, SSB, AMTB HOLDS; BKU MIXED). Supply-side MSI leg **🟠 since 9/13**; reading #17 (12/01) **2-of-5**, Cape Coral 5.67, re-fire fails (narrowest of 17 readings). Falsify grade 11/15 run 11/16: 1.5 of 6, 🟠 holds. **GSE financing leg: "not yet" — CORAL-02 FALSE (11/17).** Next: MSI #18 by 12/10; FL Realtors Nov 12/16.
 **Domain:** Whole-Florida stress surface — condo/SF/CRE real estate, insurance, FL banks, migration/tourism, state fiscal/property-tax, labor/construction, coastal/climate
 **Thesis version:** Coral Bleaching v1.1 — rails `thesis/THESIS.md`; changelog `thesis/CHANGELOG.md` (9/28 entry)
-**As of:** 2026-12-02 17:09 ET (Wed, coral-2026-12-02-evening, PROME prome-99 brief on Will's word 16:51 ET; CHANGED: new 12/02 block (first FEMA household registrations, Sanford apartment rows gone, MSI #17 2-of-5), status line, NEXT DECISION POINT and WATCH refreshed; 11/11 block rotated to `archive/NEXUS_BRIEF_ROTATED_20261202.md`) | STATUS commit: 596f327506 (prior: 2026-11-29 22:5x ET, 43aa0386be)
+**As of:** 2026-12-02 18:34 ET (Wed, coral-2026-12-02-evening closeout; CHANGED: rows 6–7 added (flood damage ESTIMATE, flood ledger; association-lender session 12/10 with REGINALD and DEWEY waits); WATCH 12/09–12/10 rows) | STATUS commit: 1733e792e1 (prior: 17:09 ET, 596f327506)
 
 ⚠️ Prior dated blocks (9/13, 8/23) are superseded by the one below; verbatim in git history at `cd8da96a9`. **One 9/13 instruction is RETRACTED: "Parcl listings render a literal 0 with no backing field" — the counts ARE in `__NEXT_DATA__ seo.totalCount/nCutting`; the visible `0` is still a placeholder, but do not repeat "no field exists".**
 
@@ -15,6 +15,8 @@
 | 3 | ⚠️ **NWS removed Sanford's 9.5–11.0 ft apartment rows from its impact table (ends 9.0 ft, 12/02; cause UNKNOWN)** ⇒ a warning at 9.5 may not name a building; CORAL's 9.5 and Astor 4.5 wake rows sent to WALTER's FLOOD_LINES (WQ-809 D) | WALTER, AEOLUS, PROME |
 | 4 | **MSI #17 (Parcl data 12/01): 2-of-5 > 6.00**, all five down 0.09–0.20 in a week with listings and cut shares flat ⇒ driver not decomposed; one reading | TERRY, HOMER — not an all-clear; 4-of-5 within two readings would make it noise |
 | 5 | CREED corrected CMBS screen adopted (two declarations): household-aid counties $3,808.0M, 0.95% delinquent pre-flood; Canadian owner sales one figure with MARCO (Gulf 3 counties, ~1% of sales, at market) | CREED, MARCO — no condo-supply or price read changes |
+| 6 | **Flood damage, all November floods: ESTIMATE ~$0.4B ($0.15–1.3B); St. Johns stretch ~$120M; owners ~half, NFIP ~25%, home insurers ~0** (Ian 2022 records + 11,631 registrations; § AS5). Standing event ledger `workbook/FLOOD_EVENTS.tsv` (Will 12/02); re-size ~12/09–12/16 | AEOLUS (one figure sent), TERRY (no card), REGINALD |
+| 7 | **Condo window test written before 12/11–1/04** (vintage pending $310/sf 11/17, secondary) and **association-lender session 12/10** (county records sample; only Avidia and USCB disclose books, both clean) | WAIT: REGINALD (five banks' association books), DEWEY (county records access), both by 12/09; HOMER |
 
 ## 2026-11-29 night — RECORDS OBSERVED · DR-4957 FOUND · AVIDIA CLEAN · L227 PROPOSED CLOSED (no colour moves; evidence `STATUS_DETAIL.md` § AR; research `research/2026-11-29_st-johns-records-dr4957-l1244.md`)
 | # | What | So what / who |
@@ -122,6 +124,7 @@
 |------|-------|---------------------|
 | to 12/09 | Sanford fc 9.2 → 9.1 | ≥9.5 (obs or fc) = first apartment building (row no longer in NWS table; WALTER FLOOD_LINES catches it); Astor ≥4.5 = homes |
 | ≈12/05–12/09 | St. Johns crest reads (DeLand fc 6.6 12/04; Cocoa to 17.2 12/09) | Gradeable once observations fall |
+| by 12/09 | REGINALD + DEWEY answers for the lender session | 25%+ of sampled association loans at listed lenders refutes "bank link not there" (session reading guide) |
 | by 12/10 | MSI-01 reading #18 | All five > 6.00 starts a re-fire clock; 2-of-5 at #17 (Cape Coral 5.67) |
 | ≈12/07 | DR-4956/4957 amendment watch | Household aid for Seminole, Volusia or Lake |
 | ~12/10 | Citizens December board (date unconfirmed) | 2027 rate recommendation above zero |
