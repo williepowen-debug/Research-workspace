@@ -57,3 +57,5 @@ receipt_date	correction_id	action	note
 2026-11-28T00:17Z	COR-20261127-04	NO-OP	scope=carrier count is HAWK and FALCON domain and no BRENT figure, row or note cites a carrier count; 
 2026-11-30T03:47Z	COR-20261130-02	NO-OP	scope=Card 009 corrects card 006 denominators (37 pct is seaborne crude share, ton-miles is a Clarksons projection). No BRENT STATUS, THESIS, REGISTRY or CATALYSTS figure carries either value. board_log row 2026-11-29 21:25 records the read.; 
 2026-12-01T19:20Z	COR-20261201-02	NO-OP	scope=BRENT holds no FALCON ladder or rung claim from card 020. combo:gulf-access-cost carries the IRGC mine claim as CLAIM ONLY and is unchanged; 
+2026-12-02T20:24Z	COR-20261202-03	APPLIED	artifact=AGENTS/BRENT/research/2026-12-02_spr-lng-pm/NOTE.md#3-walter-cards-027-028-031; validation_ref=AGENTS/BRENT/board_log.tsv#SIG-W-20261202-031; 
+2026-12-02T20:24Z	COR-20261202-04	APPLIED	artifact=AGENTS/BRENT/research/2026-12-02_spr-lng-pm/NOTE.md#2-middle-east-alert; validation_ref=AGENTS/BRENT/board_log.tsv#SIG-W-20261202-028; 
