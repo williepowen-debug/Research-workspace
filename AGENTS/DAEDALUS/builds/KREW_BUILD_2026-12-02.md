@@ -30,7 +30,7 @@
 | `scripts/ledger_staleness.py KREW` | rc 0, 2 ledgers ok |
 | `scripts/tsv_append.py --check` on the 3 TSVs | OK, 0 data rows each |
 | `FORGE/tools/market-data/fetch.py price KRE` from the root | works: 68.98 dollars, +0.13%, intraday quote, 2026-12-02 (a check that the command runs, not a figure to cite) |
-| `scripts/corrections_boot_check.py KREW` | **UNKNOWN: "CANNOT-EVALUATE: unknown agent 'KREW' — not in AGENTS/DAEDALUS/FLEET_DIRECTORY.md".** Clears when the FLEET_MAP row lands, which waits on PROME's ROSTER row (PAT-047). The charter now says what rc 2 means |
+| `scripts/corrections_boot_check.py KREW` | at build: UNKNOWN ("CANNOT-EVALUATE: unknown agent 'KREW'"). **Re-run 2026-12-02 13:29 ET after registration: rc 0, "0 unreceipted NAMED rows for KREW".** The charter says what rc 2 means |
 | `scripts/tests/test_agents_launcher.py` (this one file) | 43 tests OK with the count at 52. The repository test suite was NOT run (desks are live) |
 | Name collision, word search for KREW | 0 text hits (1 hit inside a binary PDF) |
 
@@ -42,7 +42,7 @@
 |---|---|---|
 | 1 | corrections check cannot evaluate KREW; the charter described rc 1 only | FIXED in charter (rc 2 = UNKNOWN, report to PROME); root cause clears at registration |
 | 2 | this build record did not exist yet | FIXED (this file) |
-| 3 | KREW not on the roster, index, route map or docket | OPEN, PROME's rows; text sent in the build packet |
+| 3 | KREW not on the roster, index, route map or docket | DONE by PROME except the route map (DOCKET line 1384) |
 | 4 | no READS declaration; rc 0 could be read as clean | FIXED in charter (say so beside the result); declaration is FIRST_SESSION item 5 |
 | 5 | REGINALD citation named lines that carry the level but not the ID `REG-T-01` | FIXED: cites `registry/THRESHOLDS.tsv` for the ID and the three lines for the level |
 | 6 | HENRY `:190` is the gamma-source bullet, not "dealer positioning" | FIXED: `:4` (role) and `:197` (H4) |
@@ -58,18 +58,18 @@ The fixes were not re-read by a second reader (one follow-up read bounded to the
 
 | # | Surface | Owner | State |
 |---|---|---|---|
-| 1 | `PROME/ROSTER.md` TIER-2 row and cadence row | PROME | PENDING, text in the build packet |
-| 4, 6 | `AGENTS/_INDEX.md`, `AGENTS/_CREDIT.md` | PROME | PENDING |
-| 5 | `AGENTS/_NETWORK.md` node and 2 edges | PROME, Will-gated, one batched edit | PENDING |
+| 1 | `PROME/ROSTER.md` TIER-2 row and cadence row | PROME | DONE d9b0299ba0 (verified at ROSTER lines 125 and 270) |
+| 4, 6 | `AGENTS/_INDEX.md`, `AGENTS/_CREDIT.md` | PROME | DONE 11e6256214 (one KREW line in each, verified) |
+| 5 | `AGENTS/_NETWORK.md` node and 2 edges | PROME, Will-gated, one batched edit | PENDING: DOCKET line 1384, waits for PROME's plan read and result read in its next context |
 | 7 | WALTER routing | none proposed | NOT-APPLICABLE (KREW receives no signals at launch) |
-| 8, 9 | `FLEET_MAP.tsv` row, `FLEET_DIRECTORY.md` regen | DAEDALUS | PENDING on row 1 (PAT-047) |
+| 8, 9 | `FLEET_MAP.tsv` row (Market, L0, M), history row, `FLEET_DIRECTORY.md` regen | DAEDALUS | DONE 2026-12-02 13:29 ET, after row 1 (PAT-047); directory line 58 |
 | 10, 11, 13 | REGINALD and TERRY surfaces and handoffs | their owners | ASK sent to each `inbox/` |
-| 12 | `scorecards/LEDGERS.tsv` row for KREW's ledger | DAEDALUS | PENDING, with rows 8 and 9 |
+| 12 | `scorecards/LEDGERS.tsv` row for KREW's ledger | DAEDALUS | DONE; `PROME/tools/forecast_report.py --no-history` ran rc 0 with the empty ledger registered |
 | 12 | `scripts/agents.json` | DAEDALUS | DONE |
 | 14 | seeding: unrepresentable shocks named (PAT-073) | DAEDALUS | DONE, charter § BOUNDARIES last paragraph |
 | 15 | state tokens and STRICT text | DAEDALUS | DONE for ledger headers and packet ACTION lines |
 | 16 | sub-agent layer | | NOT-APPLICABLE |
-| | 30-day proof test docket row | PROME | PENDING, six legs in the build packet |
+| | 30-day proof test docket row | PROME | DONE: DOCKET line 1385, dated 2027-01-04 |
 
 ## Honest ceiling
 
