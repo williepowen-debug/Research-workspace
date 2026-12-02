@@ -33,6 +33,10 @@
 - **Retired-but-unfrozen kill tree → FROZEN banner** is surfaced for approval (mechanical, reversible, PAT-023 form), idle-verified first.
 - Cross-agent consumed-doc staleness → flag BOTH sides (owner + consumer).
 
+## Scanner label set (2026-12-02)
+
+The scanner reads the freshness words desks already write (re-graded, graded, newest entry, restated, amended, reconciled, reviewed, re-checked, re-read), month-name dates, and a later claim written after an in-STATUS stamp; no desk re-labels (run #5 ruling 3, closed 33 days late). Replay on the 11/30 tree: 15 flags become 11, all 4 REAL kept; GIBBS, HOMER, MIDAS and VIOLET no longer over-flagged. Eight stated limits, seven of them false-fresh, so **a label is the owner's claim**: when a CURRENT row's date comes from a label and the surface matters, a reader still opens it. Fewer flags also means fewer accidental catches of append-log omissions: **run #7 readers sample CURRENT append-only logs for a missing entry.** Record `runs/2026-12-02_SCANNER_LABEL_FIX.md`.
+
 ## Run Log
 
 | Date | Scope | Findings | Dispositions |

@@ -1,0 +1,47 @@
+Agent	Group	Surface	Class	Verdict	Stamp	LiveRef	AgeDays	CitedVer	LiveVer	Why
+CYPHER	TIER-2	workbook/EXIT_PROTOCOL.md	thesis/validation	STALE-FLAGGED	2026-10-22	2026-12-01	40	-	-	stamp 2026-10-22 is 40d behind live ref 2026-12-01 (threshold 21d) — ⚠ header also carries 2026-11-18, 27d newer than its own stamp: check which one describes the surface
+FLG	ACTIVE	workbook/EXIT_PROTOCOL.md	thesis/validation	STALE-FLAGGED	2026-11-07	2026-11-29	22	v1.0	v1.0	stamp 2026-11-07 is 22d behind live ref 2026-11-29 (threshold 21d)
+ISHM	TIER-2	workbook/EXIT_PROTOCOL.md	thesis/validation	STALE-FLAGGED	2026-11-06	2026-12-01	25	-	-	stamp 2026-11-06 is 25d behind live ref 2026-12-01 (threshold 21d)
+LIQUID	ACTIVE	thesis/CHANGELOG.md	changelog/pivot log	STALE-FLAGGED	2026-08-28	2026-12-02	96	v2.0	thesis-BANNERED	stamp 2026-08-28 is 96d behind live ref 2026-12-02 (threshold 21d) — vintage = NEWEST ENTRY (append-only surface) — ⚠ header also carries 2026-12-02, 96d newer than its own stamp: check which one describes the surface
+MARCO	ACTIVE	thesis/CHANGELOG.md	changelog/pivot log	STALE-FLAGGED	2026-11-05	2026-12-02	27	-	v3.2	stamp 2026-11-05 is 27d behind live ref 2026-12-02 (threshold 21d) — vintage = NEWEST ENTRY (append-only surface)
+REGINALD	ACTIVE	STATUS.md:103	kill rail (in-STATUS)	STALE-FLAGGED	2026-10-22	2026-12-02	41	-	thesis-BANNERED	rail stamp 2026-10-22 is 41d behind its own STATUS 2026-12-02 (threshold 21d)
+WAL	ACTIVE	STATUS.md:113	kill rail (in-STATUS)	STALE-FLAGGED	2026-10-28	2026-12-01	34	-	v2.5	rail stamp 2026-10-28 is 34d behind its own STATUS 2026-12-01 (threshold 21d) — rail letters re-derived 2026-10-22; 2026-10-28 is a later labelled date on the same line, taken as the owner's claim and NOT verified as a freshness claim
+WATT	ACTIVE	KILL_MEMO.md	kill tree/memo	STALE-FLAGGED	2026-09-25	2026-12-02	68	-	-	stamp 2026-09-25 is 68d behind live ref 2026-12-02 (threshold 21d) — ⚠ header also carries 2026-11-05, 41d newer than its own stamp: check which one describes the surface
+BOND	ACTIVE	thesis/CHANGELOG.md	changelog/pivot log	CURRENT	2026-11-05	2026-12-02	27	v1.2	v1.2	logged v1.2 = the LIVE thesis version, so no entry is owed; the 27d age measures how long the THESIS has been stable, not the log — vintage = NEWEST ENTRY (append-only surface)
+BRENT	ACTIVE	thesis/CHANGELOG.md	changelog/pivot log	CURRENT	2026-12-02	2026-12-02	0	v5.13	v5.13	logged v5.13 = the LIVE thesis version, so no entry is owed; the 0d age measures how long the THESIS has been stable, not the log — vintage = NEWEST ENTRY (append-only surface)
+CARL	ACTIVE	thesis/CHANGELOG.md	changelog/pivot log	CURRENT	2026-11-29	2026-12-01	2	-	v2.6	stamp 2026-11-29, 2d behind ref — vintage = NEWEST ENTRY (append-only surface)
+CORAL	ACTIVE	thesis/CHANGELOG.md	changelog/pivot log	CURRENT	2026-11-16	2026-12-02	16	-	v1.1	stamp 2026-11-16, 16d behind ref — vintage = NEWEST ENTRY (append-only surface)
+CREED	TIER-2	thesis/CHANGELOG.md	changelog/pivot log	CURRENT	2026-11-30	2026-12-02	2	-	-	stamp 2026-11-30, 2d behind ref — vintage = NEWEST ENTRY (append-only surface)
+FALCON	ACTIVE	thesis/CHANGELOG.md	changelog/pivot log	CURRENT	2026-11-06	2026-12-02	26	v3.1	v3.1	logged v3.1 = the LIVE thesis version, so no entry is owed; the 26d age measures how long the THESIS has been stable, not the log — vintage = NEWEST ENTRY (append-only surface)
+FALCON	ACTIVE	workbook/EXIT_PROTOCOL.md	thesis/validation	CURRENT	2026-12-01	2026-12-02	1	-	v3.1	stamp 2026-12-01, 1d behind ref
+FERT	ACTIVE	STATUS.md:79	kill rail (in-STATUS)	CURRENT	2026-11-16	2026-12-02	16	-	-	stamp 2026-11-16, 16d behind its own STATUS
+FERT	ACTIVE	workbook/EXIT_PROTOCOL.md	thesis/validation	CURRENT	2026-11-16	2026-12-02	16	-	-	stamp 2026-11-16, 16d behind ref
+GIBBS	TIER-2	workbook/EXIT_PROTOCOL.md	thesis/validation	CURRENT	2026-11-19	2026-11-29	10	-	-	stamp 2026-11-19, 10d behind ref
+HANS	TIER-2	thesis/KILL_TREE.md	kill tree/memo	CURRENT	2026-12-02	2026-12-02	0	-	-	stamp 2026-12-02, 0d behind ref
+HAWK	ACTIVE	thesis/FALSIFICATION.md	falsification/conviction	CURRENT	2026-12-01	2026-12-02	1	-	thesis-BANNERED	stamp 2026-12-01, 1d behind ref
+HOMER	ACTIVE	thesis/THESIS.md	kill rail (in-thesis)	CURRENT	2026-11-20	2026-12-01	11	-	-	stamp 2026-11-20, 11d behind ref
+LIQUID	ACTIVE	workbook/KILL_MEMO_HY_OAS_260.md	kill tree/memo	CURRENT	2026-12-01	2026-12-02	1	-	thesis-BANNERED	stamp 2026-12-01, 1d behind ref
+MIDAS	ACTIVE	STATUS.md:53	kill rail (in-STATUS)	CURRENT	2026-11-30	2026-11-30	0	-	-	stamp 2026-11-30, 0d behind its own STATUS — rail letters re-derived 2026-08-07; 2026-11-30 is a later labelled date on the same line, taken as the owner's claim and NOT verified as a freshness claim
+OTTO	TIER-2	thesis/CHANGELOG.md	changelog/pivot log	CURRENT	2026-12-01	2026-12-02	1	-	v1.6	stamp 2026-12-01, 1d behind ref — vintage = NEWEST ENTRY (append-only surface)
+OZK	ACTIVE	CHANGELOG.md	changelog/pivot log	CURRENT	2026-11-07	2026-11-29	22	v1.7	v1.7	logged v1.7 = the LIVE thesis version, so no entry is owed; the 22d age measures how long the THESIS has been stable, not the log — vintage = NEWEST ENTRY (append-only surface)
+RED	ACTIVE	registry/FALSIFICATION_TRIGGERS_SCAN.tsv	falsification/conviction	CURRENT	2026-12-02	2026-12-02	0	v1.1	-	stamp 2026-12-02, 0d behind ref — vintage = NEWEST ENTRY (append-only surface)
+RED	ACTIVE	thesis/CHANGELOG.md	changelog/pivot log	CURRENT	2026-11-29	2026-12-02	3	-	-	stamp 2026-11-29, 3d behind ref — vintage = NEWEST ENTRY (append-only surface)
+REGINALD	ACTIVE	thesis/CHANGELOG.md	changelog/pivot log	CURRENT	2026-12-01	2026-12-02	1	-	thesis-BANNERED	stamp 2026-12-01, 1d behind ref — vintage = NEWEST ENTRY (append-only surface)
+SAM	ACTIVE	thesis/CHANGELOG.md	changelog/pivot log	CURRENT	2026-12-01	2026-12-01	0	v1.7	v1.7	logged v1.7 = the LIVE thesis version, so no entry is owed; the 0d age measures how long the THESIS has been stable, not the log — vintage = NEWEST ENTRY (append-only surface)
+VIOLET	ACTIVE	thesis/CHANGELOG.md	changelog/pivot log	CURRENT	2026-12-02	2026-12-02	0	v4.1	-	stamp 2026-12-02, 0d behind ref — vintage = NEWEST ENTRY (append-only surface)
+VULCAN	ACTIVE	workbook/EXIT_PROTOCOL.md	thesis/validation	CURRENT	2026-11-30	2026-12-01	1	-	-	stamp 2026-11-30, 1d behind ref
+WAL	ACTIVE	CHANGELOG.md	changelog/pivot log	CURRENT	2026-11-29	2026-12-01	2	v2.5	v2.5	logged v2.5 = the LIVE thesis version, so no entry is owed; the 2d age measures how long the THESIS has been stable, not the log — vintage = NEWEST ENTRY (append-only surface)
+WALTER	ACTIVE	filtered/kill_log.tsv	kill tree/memo	CURRENT	2026-12-01	2026-12-02	1	-	-	stamp 2026-12-01, 1d behind ref — vintage = NEWEST ENTRY (append-only surface)
+HAWK	ACTIVE	thesis/CHANGELOG.md	changelog/pivot log	FROZEN-OK	2026-04-20	2026-12-02	226	v1.0	thesis-BANNERED	dead-state banner in header — deliberately frozen, not rot — ⚠ header also carries 2026-07-12, 83d newer than its own stamp: check which one describes the surface
+HAWK	ACTIVE	workbook/EXIT_PROTOCOL.md	thesis/validation	FROZEN-OK	2026-08-10	2026-12-02	114	-	thesis-BANNERED	dead-state banner in header — deliberately frozen, not rot
+HENRY	ACTIVE	workbook/THESIS_VALIDATION.md	thesis/validation	FROZEN-OK	2026-06-23	2026-12-02	162	-	-	dead-state banner in header — deliberately frozen, not rot — ⚠ header also carries 2026-08-06, 44d newer than its own stamp: check which one describes the surface
+RED	ACTIVE	registry/FALSIFICATION_TRIGGERS.tsv	falsification/conviction	FROZEN-OK	2026-12-02	2026-12-02	0	v1.1	-	dead-state banner in header — deliberately frozen, not rot
+REGINALD	ACTIVE	workbook/THESIS_VALIDATION.md	thesis/validation	FROZEN-OK	2026-03-05	2026-12-02	272	-	thesis-BANNERED	dead-state banner in header — deliberately frozen, not rot — ⚠ header also carries 2026-07-10, 127d newer than its own stamp: check which one describes the surface
+SAM	ACTIVE	red/COUNTER_THESIS.md	thesis/validation	FROZEN-OK	2026-08-17	2026-12-01	106	v1.6	v1.7	dead-state banner in header — deliberately frozen, not rot
+WALTER	ACTIVE	registry/FALSIFICATION_FIRED_LOG.tsv	falsification/conviction	EVENT-LOG	2026-11-06	2026-12-02	26	-	-	fills only when a trigger fires (last entry 2026-11-06) — age measures the WORLD, not the surface; not a staleness signal. Whether nothing SHOULD have fired is a domain question for the owner, not this sweep
+SENTRY	DORMANT	CHANGELOG.md	changelog/pivot log	DORMANT-SKIP	2026-05-09	2026-09-24	138	v0.6	-	dormant agent: surface may lag legitimately (check the dormant book's own clock) — ⚠ header also carries 2026-06-06, 28d newer than its own stamp: check which one describes the surface
+# NO-RAIL (2): AEOLUS, OSPREY — thesis w/o separate rail, candidate findings
+# MARKET-NO-THESIS (8): BROCK, CRUISE, KREW, LABOR, QUBE, SHADE, YURI, ZHAO — no visible rail, candidate findings; owner judgment required
+# NO-THESIS (8): BARON, CATO, DAEDALUS, DEWEY, NEXUS, ORACLE, RAV, TERRY — falsification n/a (utility/meta)
+# BANNERED-THESIS (3): HAWK, LIQUID, REGINALD — graded on STATUS clock
+# NO-CLOCK (4): BARON, CATO, DEWEY, RAV — age comparisons unavailable

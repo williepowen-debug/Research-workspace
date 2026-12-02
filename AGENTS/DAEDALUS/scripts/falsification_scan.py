@@ -95,6 +95,17 @@ STALE_VINTAGE_BANNER = re.compile(
     r"(?:^[\s>#*_\-—⛔🔴🟠⚠️\[\('\"]*STALE-VINTAGE\b|\bSTALE-VINTAGE\s+[—–-]\s*v\d|\bSTALE-VINTAGE\s+20\d{2}-\d{2}-\d{2})", re.M | re.I)
 ISO = re.compile(r"(20\d{2})-(\d{2})-(\d{2})")
 US = re.compile(r"\b(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?\b")
+# 2026-12-02 (label fix, sweep runs #5 and #6): a date written with a month NAME and a year
+# ("November 29, 2026", "Nov 5 2026", and the glued "October19,2026"). Changelog entry headings in
+# this form were invisible, so the log was dated by an older ISO heading (VIOLET, 73d false flag).
+# A month and day with NO year is not read: a bare "November 30 observation" names an event.
+MONTHS = {m: i for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+_MONTH = (r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?"
+          r"|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)")
+_MONTH_DATE = r"\b" + _MONTH + r"\.?\s*\d{1,2}(?:st|nd|rd|th)?,?\s*20\d{2}\b"
+MONTH_NAME = re.compile(
+    r"\b(" + _MONTH + r")\.?\s*(\d{1,2})(?:st|nd|rd|th)?,?\s*(20\d{2})\b", re.I)
 VERSION = re.compile(r"\bv(\d+)\.(\d+)\b", re.I)
 VERSION_FIELD = re.compile(r"\*\*Version:\*\*\s*(\d+)\.(\d+)", re.I)
 
@@ -131,11 +142,17 @@ def read(p, limit=None):
 
 
 def dates_in(text, year_hint=None):
-    """Every parseable date, ISO first then US M/D (year inferred — the fleet writes '(7/17)')."""
+    """Every parseable date: ISO, month-name with a year, then US M/D (year inferred — the fleet
+    writes '(7/17)')."""
     out = []
     for m in ISO.finditer(text):
         try:
             out.append(date(int(m.group(1)), int(m.group(2)), int(m.group(3))))
+        except ValueError:
+            pass
+    for m in MONTH_NAME.finditer(text):
+        try:
+            out.append(date(int(m.group(3)), MONTHS[m.group(1)[:3].lower()], int(m.group(2))))
         except ValueError:
             pass
     for m in US.finditer(text):
@@ -148,9 +165,17 @@ def dates_in(text, year_hint=None):
             yr = year_hint or TODAY.year
         try:
             d = date(yr, mo, dy)
+            # 2026-12-02: a bare M/D that lands MORE THAN 183 DAYS ahead was written last year
+            # (in January, "12/28" is days old, not 360 days ahead). Read it one year back; before
+            # this it was dropped, which would have blanked those dates at the year turn.
+            # A bare M/D up to 183 days ahead ("next 12/15") is a real future date and stays dropped.
+            # ⚠️ Known limit, same class as before the change: in January a bare "12/17" that MEANT
+            # next December is read as last December. Bare M/D has no year; this is a best reading.
+            if not m.group(3) and not year_hint and (d - TODAY).days > 183:
+                d = date(yr - 1, mo, dy)
         except ValueError:
             continue
-        if d <= TODAY:            # a bare M/D in the future is almost always a next-year artifact
+        if d <= TODAY:            # near-future bare dates and explicit future years stay excluded
             out.append(d)
     return out
 
@@ -167,10 +192,66 @@ def newest(text, year_hint=None):
 # sitting in a confirm-criterion. Same class as PAT-044, one layer down.
 # 2026-10-23: `re-derived` added — blueprint §4 mandates the stamp `Kill rail re-derived: YYYY-MM-DD`,
 # and this regex could not read it (FERT/GIBBS/CYPHER/ISHM fell back to INFERRED; PAT-162 class).
+# 2026-12-02 (label fix): NEW_LABEL below is the set of freshness words desks ALREADY write in
+# rail headers and that this scanner could not read, each from a named instance in sweep runs #5
+# and #6: re-graded (HANS), graded (HOMER "Formally graded"), newest entry (VULCAN), restated
+# (GIBBS), amended (WATT), reconciled (LIQUID), reviewed (BROCK), re-checked (WAL), re-read
+# (OSPREY). Run #6 over-flagged 11 of 15 mostly on these.
+# The new words are held to a TIGHTER form than the older group (independent read 12/02, F3/F4):
+#   * not preceded by a letter, digit or hyphen ("downgraded", "self-reviewed" are not labels);
+#   * the date follows the word DIRECTLY (only spaces, a colon, markdown marks or "on" between),
+#     so "Rating reviewed by S&P 2026-11-18" and "restated Q2 financials on 2026-11-14" are not;
+#   * the clause before the word does not schedule or negate it (_NOT_A_CLAIM: "to be reviewed",
+#     "next", "not", "due", "owed", "unless", "if" ...) -- those cleared a surface the day after
+#     the due date (follow-up read 12/02, N1);
+#   * a bare M/D followed by a word is a count, not a date ("reviewed: 11/12 legs intact",
+#     "graded: 9/10 correct") (N3). Both of the last two fail toward STALE, the loud direction.
+# The older group keeps its looser form unchanged (any date within 40 characters, no left bound);
+# tightening that is a separate decision with its own fleet diff.
+# ⚠️ What a label proves: the OWNER wrote a freshness word beside that date. It does not prove the
+# look was right. Two known limits, both pinned by tests and left to the sweep's readers:
+#   (1) an EVENT in exact label form still reads as a label ("Credit agreement amended 2026-11-20");
+#   (2) a claim about ONE leg dates the whole surface ("K3 re-graded 11/28; K2, K4 not reviewed").
+# Four more, from the final confirm read 12/02, all false-fresh, none on the live fleet that day,
+# recorded and NOT fixed (a word list cannot be completed; the claim stays the owner's):
+#   (3) scheduling or negation outside the _NOT_A_CLAIM list reads as a claim ("must be refreshed",
+#       "hasn't been reviewed", "Planned: re-checked", "No leg re-graded");
+#   (4) a guard word more than 28 characters before the label is not seen;
+#   (5) a count followed by punctuation, not a word, reads as a date ("reviewed: 11/12.");
+#   (6) the older label group has no scheduling or negation guard ("to be refreshed 11/30" in a header).
+# Nuisance side (fails toward STALE): a real claim followed by prose with a bare M/D ("re-graded
+# 11/28 HIT"), a negation earlier in the same clause, day-month order ("30 Nov 2026").
+_DATE = r"(20\d{2}-\d{2}-\d{2}|\b\d{1,2}/\d{1,2}(?:/\d{2,4})?\b|" + _MONTH_DATE + r")"
+_NEW_LABEL = (r"(?<![A-Za-z0-9-])(?:(?:re-?)?graded|newest\s+entry|restated|amended|reconciled|reviewed"
+              r"|re-?checked|re-?read)\b")
+_ADJACENT = r"[ \t:*_]{0,6}(?:on[ \t]+)?"      # same line only
 STAMP_LABEL = re.compile(
-    r"(last\s+updated|updated|as\s+of|reframed|rewritten|rewrite|revised|revision|built|created|re-?derived"
-    r"|current\s+state|refreshed|refresh|stamp(?:ed)?|version|vintage|run)\b[^\n]{0,40}?"
-    r"(20\d{2}-\d{2}-\d{2}|\b\d{1,2}/\d{1,2}(?:/\d{2,4})?\b)", re.I)
+    r"(?:last\s+updated|updated|as\s+of|reframed|rewritten|rewrite|revised|revision|built|created|re-?derived"
+    r"|current\s+state|refreshed|refresh|stamp(?:ed)?|version|vintage|run)\b[^\n]{0,40}?" + _DATE, re.I)
+NEW_CLAIM = re.compile(_NEW_LABEL + _ADJACENT + _DATE, re.I)
+_NOT_A_CLAIM = re.compile(
+    r"\b(?:to\s+be|next|not|never|due|owed|unless|if|until|will\s+be|pending)\b", re.I)
+# The claim a STATUS rail's stamp line may carry beside its derivation date (status_rails). Tighter
+# again (independent read 12/02, F1): a short word set, left-bounded, date directly after the word.
+# STATUS lines are long prose; the header regex above would read "inversion since 2026-11-20" or
+# "rerun 11/28" on such a line as a claim and clear a stale rail.
+RAIL_LINE_CLAIM = re.compile(
+    r"(?<![A-Za-z0-9-])(?:refreshed|re-?checked|re-?graded|reviewed)\b" + _ADJACENT + _DATE, re.I)
+
+
+def _claims(rx, text, pos=0, year_hint=None):
+    """Dates from tight-form claims (NEW_CLAIM, RAIL_LINE_CLAIM), minus scheduled or negated ones
+    and minus counts written like dates. Fails toward 'no claim'."""
+    out = []
+    for c in rx.finditer(text, pos):
+        clause = re.split(r"[.;()|\n]", text[max(0, c.start() - 28):c.start()])[-1]
+        if _NOT_A_CLAIM.search(clause):
+            continue
+        raw = c.group(1)
+        if re.fullmatch(r"\d{1,2}/\d{1,2}", raw) and re.match(r"[ \t]*[A-Za-z]", text[c.end():]):
+            continue
+        out.extend(dates_in(raw, year_hint))
+    return out
 
 
 # A kill rail embedded in the thesis file announces itself by the blueprint §4 stamp (labelled,
@@ -182,7 +263,8 @@ def labelled_stamp(text, year_hint=None):
     """Newest date that carries an explicit freshness LABEL. None if the header makes no claim."""
     found = []
     for m in STAMP_LABEL.finditer(text):
-        found.extend(dates_in(m.group(2), year_hint))
+        found.extend(dates_in(m.group(1), year_hint))
+    found.extend(_claims(NEW_CLAIM, text, 0, year_hint))
     found = [d for d in found if d <= TODAY]
     return max(found) if found else None
 
@@ -431,7 +513,17 @@ def status_rails(name, group, agent_dir, sdate, ver, tbannered):
         m = IN_THESIS_RAIL.search(ln)
         if not m:
             continue
-        stamp = newest(m.group(0))
+        derived = newest(m.group(0))
+        # 2026-12-02 (label fix; sweep #6 reader note 2 and its MIDAS question): the stamp line may
+        # carry a NEWER labelled claim beside the derivation date ("Kill rail re-derived: 2026-08-07.
+        # (Levels refreshed 2026-11-30 ...)"). The letters were derived once and the cells are kept
+        # current; grading the line on the derivation date alone flagged that as rot at 115d. Take
+        # the newest RAIL_LINE_CLAIM that follows the stamp ON THE STAMP LINE ONLY (never other
+        # lines, never text before the stamp), and print both dates.
+        after = [d for d in _claims(RAIL_LINE_CLAIM, ln, m.end()) if d <= TODAY]
+        claim = max(after) if after else None
+        stamp = max(derived, claim) if (derived and claim) else derived
+        later = bool(derived and stamp and stamp > derived)
         age = (sdate - stamp).days if (stamp and sdate) else None
         if group == "DORMANT":
             verdict, why = "DORMANT-SKIP", "dormant agent: surface may lag legitimately (check the dormant book's own clock)"
@@ -443,6 +535,9 @@ def status_rails(name, group, agent_dir, sdate, ver, tbannered):
             verdict, why = "STALE-FLAGGED", f"rail stamp {stamp} is {age}d behind its own STATUS {sdate} (threshold {STALE_DAYS}d)"
         else:
             verdict, why = "CURRENT", f"stamp {stamp}, {age}d behind its own STATUS"
+        if later and verdict in ("CURRENT", "STALE-FLAGGED"):
+            why += (f" — rail letters re-derived {derived}; {stamp} is a later labelled date on the "
+                    "same line, taken as the owner's claim and NOT verified as a freshness claim")
         out.append(dict(agent=name, group=group, surface=f"STATUS.md:{i}", cls="kill rail (in-STATUS)",
                         verdict=verdict, stamp=stamp, live_ref=sdate, age=age, cited="-",
                         live_ver=(f"v{ver[0]}.{ver[1]}" if ver else
