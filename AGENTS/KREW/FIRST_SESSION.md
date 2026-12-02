@@ -6,7 +6,7 @@
 |---|---|---|
 | 1 | Read `collection/README.md`, `SYNTHESIS.md`, `OPEN_QUESTIONS.md` whole; `EVIDENCE_GUIDE.md` as needed | `STATUS.md` § Current judgment is KREW's own words, with what is still unknown |
 | 2 | Pull KRE live and say what has happened since the collection's data ended (2026-10-30 prices, 2026-11-02 flows) | first rows in `workbook/OBSERVATIONS.tsv`, each with as-of date, source and basis |
-| 3 | Read REGINALD's and TERRY's replies to the seam asks in `inbox/`; apply accept, partly accept or decline | `STATUS.md` § Open asks updated; any charter change proposed to DAEDALUS or Will, not made silently |
+| 3 | Read `STATUS.md` § Open asks: REGINALD, TERRY and HENRY answered the seam asks on 2026-12-02 and DAEDALUS applied each answer to the charter. Confirm the charter matches each answer as recorded there | a mismatch is reported to DAEDALUS or Will, not fixed silently |
 | 4 | Choose 3 to 9 combination-watch themes per `PROME/COMBINATION_WATCH.md`; send PROME the list | themes named as questions in `STATUS.md`; list in the delivery packet |
 | 5 | Declare this desk's boot reads to PROME for `PROME/registry/READS.tsv` (the desk declares, PROME transcribes) | rows sent in the delivery packet |
 | 6 | Write the first `REGINALD_BRIEF.md` and, only if the evidence supports one, the first `INSTRUMENT_VIEW.md` | both carry a date and "what this does not show"; "no implication, and why" is a complete view |
