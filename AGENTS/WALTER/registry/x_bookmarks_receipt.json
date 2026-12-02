@@ -1,13 +1,56 @@
 {
-  "kind": "fetched",
-  "checked_at": "2026-12-02T18:18:42Z",
-  "items": 0,
+  "kind": "marked",
+  "checked_at": "2026-12-02T18:47:01Z",
+  "items": 8,
   "scan": {
-    "checked_at": "2026-12-02T18:18:42Z",
-    "head_checked_at": "2026-12-02T18:18:42Z",
+    "checked_at": "2026-12-02T18:41:36Z",
+    "head_checked_at": "2026-12-02T18:41:35Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 2
   },
-  "review_recorded": false
+  "review_recorded": true,
+  "read_counts": {
+    "fully_read": 8
+  },
+  "dispositions": {
+    "FOLD": 3,
+    "DISPATCH": 4,
+    "DUP": 1
+  },
+  "follow_ups": [
+    {
+      "id": "2127953282123333760",
+      "ref": "BOARD/SIG-W-20261202-025-Small-items-Dec-2-afternoon-bookmarks-Houston-office-27pct-vacancy-spec-building-former-Big-Lots-Collins-NY-auction-SPX-bounce-stat-n3-ON-RRP-0.876B-SRF-repeat-of-014.md"
+    },
+    {
+      "id": "2128193927010455720",
+      "ref": "BOARD/SIG-W-20261202-022-Follow-up-to-20261201-007-NSA-tells-security-system-owners-and-vendors-to-move-to-post-quantum-now-citing-unnamed-AI-company-disclosures-agencies-say-no-immediate-widespread-threat-CYPHER.md"
+    },
+    {
+      "id": "2128143933033369776",
+      "ref": "BOARD/SIG-W-20261202-023-BRED-Banque-Populaire-BPCE-cyberattack-Dec-1-data-leak-website-and-app-suspended-to-block-fraudulent-transfers-no-financial-impact-found-CNIL-notified-CYPHER-HANS.md"
+    },
+    {
+      "id": "2127892804907028906",
+      "ref": "BOARD/SIG-W-20261202-014-Small-items-Dec-2-morning-lane-and-Will-bookmarks-SOFR-first-2026-prints-above-4pct-confirmed-repo-3-day-98.83B-largest-of-2026-VIX-6-day-minus-46pct-MBA-apps-minus-3.6pct-Car-Mart-suspension-flood-check-unchanged.md"
+    },
+    {
+      "id": "2128168608832291256",
+      "ref": "BOARD/SIG-W-20261202-022-Follow-up-to-20261201-007-NSA-tells-security-system-owners-and-vendors-to-move-to-post-quantum-now-citing-unnamed-AI-company-disclosures-agencies-say-no-immediate-widespread-threat-CYPHER.md"
+    },
+    {
+      "id": "2128149999997591741",
+      "ref": "BOARD/SIG-W-20261202-025-Small-items-Dec-2-afternoon-bookmarks-Houston-office-27pct-vacancy-spec-building-former-Big-Lots-Collins-NY-auction-SPX-bounce-stat-n3-ON-RRP-0.876B-SRF-repeat-of-014.md"
+    },
+    {
+      "id": "2127937186938921312",
+      "ref": "BOARD/SIG-W-20261202-025-Small-items-Dec-2-afternoon-bookmarks-Houston-office-27pct-vacancy-spec-building-former-Big-Lots-Collins-NY-auction-SPX-bounce-stat-n3-ON-RRP-0.876B-SRF-repeat-of-014.md"
+    },
+    {
+      "id": "2128137108913308007",
+      "ref": "BOARD/SIG-W-20261202-024-Amazon-prices-13B-0.75pct-convertible-notes-due-2030-conversion-about-341-dollars-30pct-premium-capped-call-at-525-Rule-144A-first-Amazon-convert-since-2000-general-corporate-purposes-LIQUID-VULCAN.md"
+    }
+  ],
+  "requests": []
 }

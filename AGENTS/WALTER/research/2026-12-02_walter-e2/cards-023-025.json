@@ -1,0 +1,77 @@
+[
+ {
+  "id": "SIG-W-20261202-023",
+  "slug": "BRED-Banque-Populaire-BPCE-cyberattack-Dec-1-data-leak-website-and-app-suspended-to-block-fraudulent-transfers-no-financial-impact-found-CNIL-notified-CYPHER-HANS",
+  "title": "BRED Banque Populaire (BPCE group, France) says it was hit by a cyberattack on Tue 12/1 with a data leak; it suspended its website, app and some transactions to block fraudulent transfers; no financial impact or fraudulent transaction found so far; CNIL notified (bank statement 12/2, read)",
+  "body": "**What happened (bank's own statement, read):** BRED Banque Populaire, a BPCE group bank, 'a été la cible d'une attaque informatique' (was the target of a cyberattack) on Tue 12/1, with a data leak. It suspended its website, mobile app and some transactions on purpose, 'pour prévenir tout mouvement frauduleux et protéger vos avoirs financiers' (to prevent fraudulent movements and protect customers' funds). No financial impact or fraudulent transaction found so far. The French data-protection authority (CNIL) has been notified. The statement does not say what data was taken.\n\n| Item | Source | Read? |\n|---|---|---|\n| Attack 12/1, data leak, services suspended, no financial impact so far, CNIL notified | BRED newsroom statement dated 12/2 (newsroom.bred.fr) | **P** (WALTER's Rule 9 helper) |\n| BRED told AFP there is 'aucune comparaison' (no comparison) with the Crédit Mutuel Arkéa case | Next.ink 12/2 17:25 citing AFP | **P** |\n| 'Under 3% of customers' affected | Le Parisien, attributed to the bank | **S** (snippet), not read |\n| About 51,000 of roughly 1.7M customers | press calculation, not official | **S** |\n| Criminal complaint, Paris prosecutor's investigation | press | **S**; not confirmed |\n| Ransomware or a named actor | — | not stated in anything read |\n| Banking supervisor (ACPR) or cyber agency (ANSSI) statement | — | not found by the helper's search (no evidence either way) |\n\n**Date traps (not this event):** Crédit Mutuel Arkéa (Fortuneo), early November 2026, about EUR 100M reported harm (CYPHER and HANS already hold it, HANS-T-14 notes); Banque Delubac 11/20 (snippet only); FICOBA national account register, February 2026, about 1.2M accounts, a state register, not a bank.\n\n- **So what:** a second French bank incident in about a month, this one with a deliberate shutdown of digital banking. No money channel is shown yet (no losses, no outage length beyond the suspension); the questions are how long the app stays down, whether BPCE's shared systems are involved, and whether the leaked data feeds fraud. It is not a HANS-T-14 fire (that row needs a private-credit loss warning or an ECB/ESRB warning naming banks).\n- **Asks.** CYPHER: ledger entry; check whether the BPCE group or a shared vendor is involved and how long services stay down. HANS info (European banks; Arkéa precedent). REGINALD, RED info. PROME by BOARD.",
+  "source": "BRED Banque Populaire newsroom statement 2026-12-02 (newsroom.bred.fr/actualites/information-acces-aux-services-bred-et-appli-a67fc-9c1c2.html) and Next.ink 2026-12-02 17:25 citing AFP, both read by WALTER's Rule 9 helper (returned 2026-12-02 by 18:46:35Z); X post @WorldInMotionHQ 15:07Z (Will's bookmark)",
+  "origin": [
+   "Will's X bookmark 2026-12-02 @WorldInMotionHQ 15:07:07Z 'French bank suffers cybersecurity breach'",
+   "Rule 9 helper: BRED statement (P), Next.ink (P); Le Parisien, BFMTV, AFP (S)"
+  ],
+  "action": ["CYPHER"],
+  "info": ["HANS", "REGINALD", "RED"],
+  "precedence": "IMMEDIATE",
+  "signal_type": "catalyst",
+  "confidence": 0.9,
+  "confidence_language": "the bank's own statement read; size of the leak from snippets only",
+  "cluster": "CYBER",
+  "domain": "CYBER",
+  "entities": ["BRED Banque Populaire", "BPCE", "CNIL", "Crédit Mutuel Arkéa", "Fortuneo"],
+  "dispatch_note": "CYBER row v0.48/v0.49: a named bank hit sets IMMEDIATE; HANS is the channel owner for Europe. Not a US bank, so GIBBS not added; no bank-by-bank exposure list. verify_research_verdict: CONFIRMED (bank, date, suspension, CNIL); INDETERMINATE (customers affected, ransomware). @WorldInMotionHQ named no bank.",
+  "event_window": "open",
+  "route_origin": "WALTER walter-b7 boot 2, step 7h bookmarks, 2026-12-02",
+  "route_summary": "BRED Banque Populaire (BPCE) cyberattack 12/1, data leak, app and site suspended, no financial impact found yet",
+  "safety_net": "clear"
+ },
+ {
+  "id": "SIG-W-20261202-024",
+  "slug": "Amazon-prices-13B-0.75pct-convertible-notes-due-2030-conversion-about-341-dollars-30pct-premium-capped-call-at-525-Rule-144A-first-Amazon-convert-since-2000-general-corporate-purposes-LIQUID-VULCAN",
+  "title": "On Tue 2026-12-01 Amazon priced $13B of 0.75% convertible senior notes due January 15, 2030 (conversion about $341.23 a share, about 30% over $262.48; capped call to $524.96; Rule 144A; up to $2B more); its first convertible since 2000; proceeds for general corporate purposes, the release does not mention AI (Amazon release read)",
+  "body": "**Terms (Amazon's own release, dated 12/1, read):**\n\n| Term | Value |\n|---|---|\n| Size | $13.0B; initial purchasers may buy up to $2.0B more within 13 days of issue |\n| Coupon, maturity | 0.75%, due January 15, 2030; interest Jan 15 and Jul 15, first Jul 15, 2027 |\n| Conversion | 2.9306 shares per $1,000 = about $341.23 a share, about 30% over the 12/1 last sale $262.48 |\n| Capped call | cap $524.96 (double the reference); cost about $1,385M (about $1,598M with the option) |\n| Form | private placement to qualified institutional buyers under Rule 144A; closing expected Fri 12/4 |\n| Net proceeds | about $12.96B (about $14.95B with the option) |\n| Use | 'general corporate purposes', which may include capital spending, debt repayment and acquisitions; **no mention of AI** |\n\n- **Timing:** launched and priced Tue 12/1 (GeekWire 06:57 PT). The bookmarked post of Wed 12/2 14:40Z read as new; it is about a day old.\n- **History:** Amazon's last converts were $1.25B in January 1999 and EUR 690M at 6 7/8% in February 2000 (24/7 Wall St via Yahoo, 12/2 10:08 EST, read). 'First since the dot-com era' holds; 'first since 2000' is exact.\n- **Not yet on EDGAR:** no 8-K after the 11/24 Form 4s at 18:44Z 12/2 (common for a 144A deal before closing; not a warning sign).\n- **Not read:** Reuters 'Amazon aims to raise $13 billion through convertible bonds sale' (headline via a data site only); no Bloomberg, WSJ or CNBC article found by the helper.\n- **So what:** a hyperscaler chose equity-linked debt at 0.75% for $13B to $15B, the week after Moody's put six cloud firms' capex above $1T next year (card 20261201-006). It is cheap money, not stress, but it adds to the pile of capex funded by debt, and hedging by convertible buyers and the capped-call dealers is a possible flow in AMZN shares around pricing and closing (not measured). The AI link is the outlets' framing, not Amazon's words.\n- **Asks.** LIQUID: financing leg (convertible supply, AI capex funded by debt, by mechanism per the substance-vs-financing boundary). VULCAN info (capex sustainability). HENRY info (AMZN hedging flow). BROCK, RED info.",
+  "source": "Amazon release 'Amazon.com, Inc. Announces Pricing of $13 Billion 0.75% Convertible Senior Notes' dated 2026-12-01 (press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes); GeekWire 2026-12-01 06:57 PT; 24/7 Wall St via Yahoo 2026-12-02 10:08 EST; EDGAR CIK 0001018724 checked 18:44Z; all read by WALTER's Rule 9 helper; X post @PolymarketMoney 14:40Z (Will's bookmark)",
+  "origin": [
+   "Will's X bookmark 2026-12-02 @PolymarketMoney 14:40:00Z",
+   "Rule 9 helper: Amazon release (P), GeekWire (P), 24/7 Wall St via Yahoo (P), EDGAR feed (P)"
+  ],
+  "action": ["LIQUID"],
+  "info": ["VULCAN", "HENRY", "BROCK", "RED"],
+  "precedence": "PRIORITY",
+  "signal_type": "context",
+  "confidence": 0.95,
+  "confidence_language": "issuer's release read; history from one secondary read",
+  "cluster": "AI_INFRA_CAPEX",
+  "domain": "FUNDING_LIQUIDITY",
+  "entities": ["Amazon", "AMZN", "convertible senior notes", "capped call", "Rule 144A", "Moody's"],
+  "dispatch_note": "AI-capex carve-out: financing leg routes by mechanism (LIQUID), VULCAN info on capex sustainability; cluster AI_INFRA_CAPEX per CLUSTER_TAXONOMY rule 1. verify_research_verdict: CONFIRMED (terms, first since 2000); CORRECTED-FRAMING (priced 12/1, not 12/2; release does not mention AI).",
+  "event_window": "closed",
+  "route_origin": "WALTER walter-b7 boot 2, step 7h bookmarks, 2026-12-02",
+  "route_summary": "Amazon $13B 0.75% convertible due 2030 priced 12/1, conversion about $341, capped call $525; first convert since 2000",
+  "safety_net": "clear"
+ },
+ {
+  "id": "SIG-W-20261202-025",
+  "slug": "Small-items-Dec-2-afternoon-bookmarks-Houston-office-27pct-vacancy-spec-building-former-Big-Lots-Collins-NY-auction-SPX-bounce-stat-n3-ON-RRP-0.876B-SRF-repeat-of-014",
+  "title": "Small items, Dec 2 afternoon (Will's bookmarks and NY Fed): Houston office about 27% vacant while trophy availability is about 11% and spec building starts; a vacant former Big Lots in Collins NY at auction ($200,000 bid); an S&P 500 bounce statistic (n=3); ON RRP 12/2 $0.876B; the repo-facility chart is a repeat of 014",
+  "body": "| # | Item (theme) | Source, date | Read? |\n|---|---|---|---|\n| 1 | Houston office: about 27% vacancy; trophy availability about 11%, lowest in more than a decade; more than 32% of the broader Class-A segment available; developers broke ground this year on speculative office space (combo:CREED/office-bifurcation) | @FCNightingale 12/2 02:29Z relaying Bisnow (URL slug reads 'spec developers are eyeing a 25 vacant office market', so the 25% vs 27% figure is unresolved) | post text only; Bisnow page **not read** |\n| 2 | Former Big Lots (earlier Ames), 2221 Main St and US Hwy 62, Collins NY, 32,800 SF on 12 acres, built 1975, 100% vacant, auction ending 12/3, current bid $200,000 (combo:CREED/retail-box-vacancy) | @FCNightingale 12/2 01:25Z; photo opened | post and photo; auction page not read |\n| 3 | S&P 500 has bounced at least 6.5% in 4 days or less off the second-lowest low in 100 days with VIX under 30; prior cases n=3, all since 2007 (chart marks late 2000, mid 2007, mid 2015) (combo:none, positioning) | @OddStats 12/2 15:31Z, chart opened (stooq and CBOE data) | chart read; not checked |\n| 4 | **Repeat:** Standing Repo Facility 3-day $98.8B (11/27 $23.2B, 11/30 $41.7B, 12/1 $34.0B) | @FinanceLancelot 12/1 22:29Z, chart opened | already carded in SIG-W-20261202-014 (events 11/27 to 12/1); no new figure |\n| 5 | Overnight reverse repo 12/2: $0.876B accepted (12/1 $0.57B); the 13:30 ET repo operation closes 13:45 ET, result not read at this card | NY Fed markets API, read 18:42Z | **read** |\n\n- **So what:** items 1 and 2 add to CREED's office and retail-box record (two-tier office market, dead retail boxes selling for land value); none moves a band. Item 3 is a small-sample pattern, logged for combination only. Item 5 is LIQUID's table.\n- No asks. CREED, HENRY, LIQUID, RED info; PROME by BOARD.",
+  "source": "Will's X bookmarks 2026-12-02 (@FCNightingale 01:25Z and 02:29Z, @OddStats 15:31Z, @FinanceLancelot 12/1 22:29Z; images opened); NY Fed markets API all/all/results/lastTwoWeeks read 2026-12-02 18:42:34Z",
+  "origin": [
+   "Will's X bookmarks 2026-12-02, scan 18:41:36Z",
+   "NY Fed markets API 18:42:34Z"
+  ],
+  "action": [],
+  "info": ["CREED", "HENRY", "LIQUID", "RED"],
+  "precedence": "ROUTINE",
+  "signal_type": "context",
+  "confidence": 0.6,
+  "confidence_language": "post text and charts read; linked articles not read; ON RRP read at the NY Fed",
+  "cluster": "MISC",
+  "domain": "BANK_CRE",
+  "entities": ["Houston office", "Bisnow", "Big Lots", "Collins NY", "S&P 500", "VIX", "Standing Repo Facility", "ON RRP"],
+  "dispatch_note": "Small-items card (step 10.6, WQ-622 A). Item 4 is a DUP of 014 listed as a repeat. No item meets a card of its own.",
+  "event_window": "closed",
+  "route_origin": "WALTER walter-b7 boot 2, step 7h bookmarks, 2026-12-02",
+  "route_summary": "Small items: Houston office 27% vacant with spec building; Collins NY Big Lots auction; SPX bounce stat; ON RRP 0.876B",
+  "safety_net": "clear"
+ }
+]
