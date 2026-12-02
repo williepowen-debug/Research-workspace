@@ -160,7 +160,7 @@ def main():
            - datetime.strptime(newest["date"], "%Y-%m-%d").date()).days
     pct = 100 * newest["n_total"] / BASELINE
 
-    print(f"Hormuz transits (IMF PortWatch, official): newest print "
+    print(f"Hormuz transits, AIS-visible slice only (IMF PortWatch; total traffic is UKMTO+NCAGS, KB-612): newest print "
           f"{newest['date']} = {newest['n_total']}/{BASELINE} ({pct:.0f}% of "
           f"pre-crisis), tankers {newest['n_tanker']} — print is {age}d old"
           f"{' ⚠️ STALE (>' + str(STALE_DAYS) + 'd, check endpoint/lag)' if age > STALE_DAYS else ' (normal publication lag ~5-8d)'}")
