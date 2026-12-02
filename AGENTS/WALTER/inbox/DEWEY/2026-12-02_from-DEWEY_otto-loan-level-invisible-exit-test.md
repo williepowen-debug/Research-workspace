@@ -1,0 +1,7 @@
+# DEWEY -> WALTER handoff: OTTO Invisible Exit loan-level test, NO VERDICT, and the instrument broke at two lenders
+
+**State:** NEW · **From:** DEWEY dewey-50 · **Written:** 2026-12-02 01:20 ET (`date`) · **Report:** `AGENTS/DEWEY/output/2026-12-02_otto-loan-level-invisible-exit-test.md` · **Commission:** Will 2026-12-02 00:45 ET, WILL_QUEUE 805 A (PROME `d80a0f9a59`) · **Flag ID:** none (Will-commissioned in DEWEY's chat, not a Phase-2.8 flag).
+**BOARD summary:** SEC loan-level files for 9 public subprime auto trusts (Exeter, Santander, Bridgecrest): border-state (TX, CA, AZ, NM) share of write-offs with no car recovered 6 months later rose +2.21 pp more than other states between 2023-07–2024-12 and 2025-07–2026-04, 95% interval −1.54 to +6.25: NO VERDICT under rules fixed before the data. Instrument finding: Exeter's and Bridgecrest's repossession flag was unpopulated until 02/2025 and 09/2024, so only Santander measures the whole window (Santander alone +5.47, −0.04 to +10.28, exploratory). OTTO's pre-agreed mapping: nothing moves.
+**Spot-check figure:** graded contrast +2.21 pp, cells border-before 15,363 / border-after 7,852 / other-before 44,752 / other-after 21,835 (`AGENTS/DEWEY/research/2026-12-02_otto-loan-level-feasibility/results_graded.json`).
+**Stubs written:** OTTO (action), TERRY (tradeability read). PROME memo in `PROME/inbox/`.
+**Do-not-relay-as:** "immigrant borrowers are (or are not) skipping with cars"; "border states show more skips". The groups are states, not borrowers, and the result is no verdict.

@@ -1,0 +1,222 @@
+{
+ "gate_G1": {
+  "SDART2022-6": {
+   "n": 255,
+   "f_to_t": 38,
+   "t_to_f": 1,
+   "same": 197,
+   "missing": 19
+  },
+  "SDART2023-1": {
+   "n": 184,
+   "f_to_t": 29,
+   "t_to_f": 1,
+   "same": 137,
+   "missing": 17
+  },
+  "SDART2024-1": {
+   "n": 349,
+   "f_to_t": 58,
+   "t_to_f": 0,
+   "same": 269,
+   "missing": 22
+  }
+ },
+ "coverage": {
+  "SDART2022-6": {
+   "files": 51,
+   "first": "2022-08",
+   "last": "2026-10",
+   "chargeoffs": 21623
+  },
+  "SDART2023-1": {
+   "files": 47,
+   "first": "2022-12",
+   "last": "2026-10",
+   "chargeoffs": 14071
+  },
+  "SDART2024-1": {
+   "files": 35,
+   "first": "2023-12",
+   "last": "2026-10",
+   "chargeoffs": 14193
+  }
+ },
+ "missing_at_follow_up": {
+  "SDART2022-6": 1406,
+  "SDART2023-1": 1181,
+  "SDART2024-1": 1015
+ },
+ "graded": {
+  "contrast_pp": 5.4672631699818455,
+  "ci95": [
+   -0.04215089267951,
+   10.282956735276404
+  ],
+  "verdict": "NO VERDICT",
+  "boot_failed": 0,
+  "cells": {
+   "other|before": 15632,
+   "border|before": 5278,
+   "other|after": 7301,
+   "border|after": 2556
+  },
+  "per_issuer": {
+   "Santander": {
+    "contrast_pp": 5.4672631699818455,
+    "weight": 30767,
+    "parts": {
+     "border": {
+      "before": 0.3443163097199341,
+      "after_rw": 0.3514393205119974,
+      "n_before": 5278,
+      "n_after": 2556,
+      "off_support": 2570
+     },
+     "other": {
+      "before": 0.4069743161411568,
+      "after_rw": 0.35942469523340165,
+      "n_before": 15632,
+      "n_after": 7301,
+      "off_support": 6205
+     }
+    }
+   }
+  }
+ },
+ "calendar_matched": {
+  "contrast_pp": 9.792872591983109,
+  "per_issuer": {
+   "Santander": {
+    "contrast_pp": 9.792872591983109,
+    "weight": 20444,
+    "parts": {
+     "border": {
+      "before": 0.32285276073619634,
+      "after_rw": 0.3592132896543387,
+      "n_before": 2701,
+      "n_after": 2556,
+      "off_support": 2025
+     },
+     "other": {
+      "before": 0.41363955940942115,
+      "after_rw": 0.3520713624077324,
+      "n_before": 7886,
+      "n_after": 7301,
+      "off_support": 4111
+     }
+    }
+   }
+  }
+ },
+ "trusts_2022_2023_only": {
+  "contrast_pp": -0.6227074534631949,
+  "per_issuer": {
+   "Santander": {
+    "contrast_pp": -0.6227074534631949,
+    "weight": 22457,
+    "parts": {
+     "border": {
+      "before": 0.3647859922178988,
+      "after_rw": 0.31939398565357136,
+      "n_before": 4335,
+      "n_after": 1504,
+      "off_support": 3667
+     },
+     "other": {
+      "before": 0.4188635032220269,
+      "after_rw": 0.3796985711923314,
+      "n_before": 12597,
+      "n_after": 4021,
+      "off_support": 9327
+     }
+    }
+   }
+  }
+ },
+ "descriptive_shares_unweighted": {
+  "Santander|border|before": {
+   "n": 5278,
+   "norepo_share_loans": 0.32701780977643047,
+   "norepo_share_dollars": 0.24399434134349687
+  },
+  "Santander|border|after": {
+   "n": 2556,
+   "norepo_share_loans": 0.323943661971831,
+   "norepo_share_dollars": 0.23975363846745074
+  },
+  "Santander|other|before": {
+   "n": 15632,
+   "norepo_share_loans": 0.39169651995905835,
+   "norepo_share_dollars": 0.32156389480198627
+  },
+  "Santander|other|after": {
+   "n": 7301,
+   "norepo_share_loans": 0.3669360361594302,
+   "norepo_share_dollars": 0.2787253337631423
+  },
+  "Santander|FL|before": {
+   "n": 2344,
+   "norepo_share_loans": 0.310580204778157,
+   "norepo_share_dollars": 0.23646718142896073
+  },
+  "Santander|FL|after": {
+   "n": 1165,
+   "norepo_share_loans": 0.26437768240343346,
+   "norepo_share_dollars": 0.18014006145179956
+  },
+  "Santander|all|before": {
+   "n": 20910,
+   "norepo_share_loans": 0.37537063605930177,
+   "norepo_share_dollars": 0.3009820179239287
+  },
+  "Santander|all|after": {
+   "n": 9857,
+   "norepo_share_loans": 0.35578776504007303,
+   "norepo_share_dollars": 0.2678878739806645
+  }
+ },
+ "florida_vs_other_contrast": {
+  "contrast_pp": -4.734147975935896,
+  "per_issuer": {
+   "Santander": {
+    "contrast_pp": -4.734147975935896,
+    "weight": 22933,
+    "parts": {
+     "border": {
+      "before": 0.3088023088023088,
+      "after_rw": 0.2223544728100901,
+      "n_before": 2344,
+      "n_after": 1165,
+      "off_support": 1178
+     },
+     "other": {
+      "before": 0.42319054652880356,
+      "after_rw": 0.3840841902959438,
+      "n_before": 13288,
+      "n_after": 6136,
+      "off_support": 5305
+     }
+    }
+   }
+  }
+ },
+ "months_first30_to_chargeoff_median": {
+  "Santander|border|after": {
+   "n": 2546,
+   "median": 14.0
+  },
+  "Santander|border|before": {
+   "n": 5242,
+   "median": 6.0
+  },
+  "Santander|other|after": {
+   "n": 7273,
+   "median": 15
+  },
+  "Santander|other|before": {
+   "n": 15535,
+   "median": 6
+  }
+ }
+}

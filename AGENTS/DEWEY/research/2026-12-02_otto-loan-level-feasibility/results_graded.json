@@ -1,0 +1,583 @@
+{
+ "gate_G1": {
+  "BLAST2023-1": {
+   "n": 290,
+   "f_to_t": 195,
+   "t_to_f": 1,
+   "same": 94,
+   "missing": 0
+  },
+  "BLAST2024-1": {
+   "n": 342,
+   "f_to_t": 234,
+   "t_to_f": 0,
+   "same": 108,
+   "missing": 0
+  },
+  "EART2022-2": {
+   "n": 264,
+   "f_to_t": 25,
+   "t_to_f": 0,
+   "same": 220,
+   "missing": 19
+  },
+  "EART2022-3": {
+   "n": 289,
+   "f_to_t": 22,
+   "t_to_f": 1,
+   "same": 242,
+   "missing": 24
+  },
+  "EART2023-1": {
+   "n": 220,
+   "f_to_t": 23,
+   "t_to_f": 0,
+   "same": 184,
+   "missing": 13
+  },
+  "EART2024-1": {
+   "n": 355,
+   "f_to_t": 37,
+   "t_to_f": 0,
+   "same": 302,
+   "missing": 16
+  },
+  "SDART2022-6": {
+   "n": 255,
+   "f_to_t": 38,
+   "t_to_f": 1,
+   "same": 197,
+   "missing": 19
+  },
+  "SDART2023-1": {
+   "n": 184,
+   "f_to_t": 29,
+   "t_to_f": 1,
+   "same": 137,
+   "missing": 17
+  },
+  "SDART2024-1": {
+   "n": 349,
+   "f_to_t": 58,
+   "t_to_f": 0,
+   "same": 269,
+   "missing": 22
+  }
+ },
+ "coverage": {
+  "BLAST2023-1": {
+   "files": 38,
+   "first": "2023-09",
+   "last": "2026-10",
+   "chargeoffs": 13615
+  },
+  "BLAST2024-1": {
+   "files": 35,
+   "first": "2023-12",
+   "last": "2026-10",
+   "chargeoffs": 13511
+  },
+  "EART2022-2": {
+   "files": 56,
+   "first": "2022-03",
+   "last": "2026-10",
+   "chargeoffs": 25833
+  },
+  "EART2022-3": {
+   "files": 54,
+   "first": "2022-05",
+   "last": "2026-10",
+   "chargeoffs": 24400
+  },
+  "EART2023-1": {
+   "files": 46,
+   "first": "2023-01",
+   "last": "2026-10",
+   "chargeoffs": 12391
+  },
+  "EART2024-1": {
+   "files": 35,
+   "first": "2023-12",
+   "last": "2026-10",
+   "chargeoffs": 11166
+  },
+  "SDART2022-6": {
+   "files": 51,
+   "first": "2022-08",
+   "last": "2026-10",
+   "chargeoffs": 21623
+  },
+  "SDART2023-1": {
+   "files": 47,
+   "first": "2022-12",
+   "last": "2026-10",
+   "chargeoffs": 14071
+  },
+  "SDART2024-1": {
+   "files": 35,
+   "first": "2023-12",
+   "last": "2026-10",
+   "chargeoffs": 14193
+  }
+ },
+ "missing_at_follow_up": {
+  "BLAST2023-1": 42,
+  "BLAST2024-1": 51,
+  "EART2022-2": 196,
+  "EART2022-3": 200,
+  "EART2023-1": 155,
+  "EART2024-1": 196,
+  "SDART2022-6": 1406,
+  "SDART2023-1": 1181,
+  "SDART2024-1": 1015
+ },
+ "graded": {
+  "contrast_pp": 2.2148795683448443,
+  "ci95": [
+   -1.5432852359369027,
+   6.248030338874919
+  ],
+  "verdict": "NO VERDICT",
+  "boot_failed": 0,
+  "cells": {
+   "other|before": 44752,
+   "border|before": 15363,
+   "border|after": 7852,
+   "other|after": 21835
+  },
+  "per_issuer": {
+   "Bridgecrest": {
+    "contrast_pp": 2.5241866973099962,
+    "weight": 17949,
+    "parts": {
+     "border": {
+      "before": 0.2273201251303441,
+      "after_rw": 0.23133330701646448,
+      "n_before": 2479,
+      "n_after": 1994,
+      "off_support": 1868
+     },
+     "other": {
+      "before": 0.2482638888888889,
+      "after_rw": 0.2270352038019093,
+      "n_before": 7643,
+      "n_after": 5833,
+      "off_support": 5606
+     }
+    }
+   },
+   "Exeter": {
+    "contrast_pp": -0.3557732070375519,
+    "weight": 41086,
+    "parts": {
+     "border": {
+      "before": 0.7992004361257495,
+      "after_rw": 0.31079762654444665,
+      "n_before": 7606,
+      "n_after": 3302,
+      "off_support": 2505
+     },
+     "other": {
+      "before": 0.8019183726020342,
+      "after_rw": 0.3170732950911069,
+      "n_before": 21477,
+      "n_after": 8701,
+      "off_support": 6680
+     }
+    }
+   },
+   "Santander": {
+    "contrast_pp": 5.4672631699818455,
+    "weight": 30767,
+    "parts": {
+     "border": {
+      "before": 0.3443163097199341,
+      "after_rw": 0.3514393205119974,
+      "n_before": 5278,
+      "n_after": 2556,
+      "off_support": 2570
+     },
+     "other": {
+      "before": 0.4069743161411568,
+      "after_rw": 0.35942469523340165,
+      "n_before": 15632,
+      "n_after": 7301,
+      "off_support": 6205
+     }
+    }
+   }
+  }
+ },
+ "calendar_matched": {
+  "contrast_pp": 2.321678676733921,
+  "per_issuer": {
+   "Bridgecrest": {
+    "contrast_pp": -3.5527478986567163,
+    "weight": 10461,
+    "parts": {
+     "border": {
+      "before": 0.8,
+      "after_rw": 0.222192745514181,
+      "n_before": 632,
+      "n_after": 1994,
+      "off_support": 2232
+     },
+     "other": {
+      "before": 0.8620689655172413,
+      "after_rw": 0.3197891900179895,
+      "n_before": 2002,
+      "n_after": 5833,
+      "off_support": 5470
+     }
+    }
+   },
+   "Exeter": {
+    "contrast_pp": -0.8888689774193104,
+    "weight": 28434,
+    "parts": {
+     "border": {
+      "before": 0.9757639620653319,
+      "after_rw": 0.32089825364168634,
+      "n_before": 4279,
+      "n_after": 3302,
+      "off_support": 2511
+     },
+     "other": {
+      "before": 0.9712419942232827,
+      "after_rw": 0.32526497557383033,
+      "n_before": 12152,
+      "n_after": 8701,
+      "off_support": 5947
+     }
+    }
+   },
+   "Santander": {
+    "contrast_pp": 9.792872591983109,
+    "weight": 20444,
+    "parts": {
+     "border": {
+      "before": 0.32285276073619634,
+      "after_rw": 0.3592132896543387,
+      "n_before": 2701,
+      "n_after": 2556,
+      "off_support": 2025
+     },
+     "other": {
+      "before": 0.41363955940942115,
+      "after_rw": 0.3520713624077324,
+      "n_before": 7886,
+      "n_after": 7301,
+      "off_support": 4111
+     }
+    }
+   }
+  }
+ },
+ "trusts_2022_2023_only": {
+  "contrast_pp": -5.236431859933581,
+  "per_issuer": {
+   "Bridgecrest": {
+    "contrast_pp": -17.444561251420435,
+    "weight": 9225,
+    "parts": {
+     "border": {
+      "before": 0.26334519572953735,
+      "after_rw": 0.06460329482771705,
+      "n_before": 1384,
+      "n_after": 932,
+      "off_support": 1332
+     },
+     "other": {
+      "before": 0.2689352360043908,
+      "after_rw": 0.24463894761677482,
+      "n_before": 4232,
+      "n_after": 2677,
+      "off_support": 3944
+     }
+    }
+   },
+   "Exeter": {
+    "contrast_pp": -4.974692721000318,
+    "weight": 34422,
+    "parts": {
+     "border": {
+      "before": 0.5641352903637524,
+      "after_rw": 0.28502596082372644,
+      "n_before": 6749,
+      "n_after": 2240,
+      "off_support": 5582
+     },
+     "other": {
+      "before": 0.5837768788588461,
+      "after_rw": 0.3544144765288233,
+      "n_before": 19271,
+      "n_after": 6162,
+      "off_support": 15309
+     }
+    }
+   },
+   "Santander": {
+    "contrast_pp": -0.6227074534631949,
+    "weight": 22457,
+    "parts": {
+     "border": {
+      "before": 0.3647859922178988,
+      "after_rw": 0.31939398565357136,
+      "n_before": 4335,
+      "n_after": 1504,
+      "off_support": 3667
+     },
+     "other": {
+      "before": 0.4188635032220269,
+      "after_rw": 0.3796985711923314,
+      "n_before": 12597,
+      "n_after": 4021,
+      "off_support": 9327
+     }
+    }
+   }
+  }
+ },
+ "descriptive_shares_unweighted": {
+  "Bridgecrest|border|before": {
+   "n": 2479,
+   "norepo_share_loans": 0.37232755143202906,
+   "norepo_share_dollars": 0.3548742861839151
+  },
+  "Bridgecrest|border|after": {
+   "n": 1994,
+   "norepo_share_loans": 0.19809428284854563,
+   "norepo_share_dollars": 0.17552005470398668
+  },
+  "Bridgecrest|other|before": {
+   "n": 7643,
+   "norepo_share_loans": 0.3935627371451001,
+   "norepo_share_dollars": 0.37086174590489507
+  },
+  "Bridgecrest|other|after": {
+   "n": 5833,
+   "norepo_share_loans": 0.22235556317503857,
+   "norepo_share_dollars": 0.1959196967589524
+  },
+  "Bridgecrest|FL|before": {
+   "n": 1361,
+   "norepo_share_loans": 0.33210874357090375,
+   "norepo_share_dollars": 0.3172594924917897
+  },
+  "Bridgecrest|FL|after": {
+   "n": 1003,
+   "norepo_share_loans": 0.1365902293120638,
+   "norepo_share_dollars": 0.1194412665779888
+  },
+  "Bridgecrest|all|before": {
+   "n": 10122,
+   "norepo_share_loans": 0.38836198379766845,
+   "norepo_share_dollars": 0.36688350815252824
+  },
+  "Bridgecrest|all|after": {
+   "n": 7827,
+   "norepo_share_loans": 0.2161747796090456,
+   "norepo_share_dollars": 0.19064559650745957
+  },
+  "Exeter|border|before": {
+   "n": 7606,
+   "norepo_share_loans": 0.8443334209834341,
+   "norepo_share_dollars": 0.8330159704465291
+  },
+  "Exeter|border|after": {
+   "n": 3302,
+   "norepo_share_loans": 0.26680799515445186,
+   "norepo_share_dollars": 0.20180227725674935
+  },
+  "Exeter|other|before": {
+   "n": 21477,
+   "norepo_share_loans": 0.8484890813428319,
+   "norepo_share_dollars": 0.8320207499120226
+  },
+  "Exeter|other|after": {
+   "n": 8701,
+   "norepo_share_loans": 0.28445006321112515,
+   "norepo_share_dollars": 0.22178100735073125
+  },
+  "Exeter|FL|before": {
+   "n": 2354,
+   "norepo_share_loans": 0.8411214953271028,
+   "norepo_share_dollars": 0.8210779286769
+  },
+  "Exeter|FL|after": {
+   "n": 1028,
+   "norepo_share_loans": 0.2247081712062257,
+   "norepo_share_dollars": 0.16779592119326714
+  },
+  "Exeter|all|before": {
+   "n": 29083,
+   "norepo_share_loans": 0.8474022624901145,
+   "norepo_share_dollars": 0.8322908937479508
+  },
+  "Exeter|all|after": {
+   "n": 12003,
+   "norepo_share_loans": 0.27959676747479795,
+   "norepo_share_dollars": 0.21613329029408734
+  },
+  "Santander|border|before": {
+   "n": 5278,
+   "norepo_share_loans": 0.32701780977643047,
+   "norepo_share_dollars": 0.24399434134349687
+  },
+  "Santander|border|after": {
+   "n": 2556,
+   "norepo_share_loans": 0.323943661971831,
+   "norepo_share_dollars": 0.23975363846745074
+  },
+  "Santander|other|before": {
+   "n": 15632,
+   "norepo_share_loans": 0.39169651995905835,
+   "norepo_share_dollars": 0.32156389480198627
+  },
+  "Santander|other|after": {
+   "n": 7301,
+   "norepo_share_loans": 0.3669360361594302,
+   "norepo_share_dollars": 0.2787253337631423
+  },
+  "Santander|FL|before": {
+   "n": 2344,
+   "norepo_share_loans": 0.310580204778157,
+   "norepo_share_dollars": 0.23646718142896073
+  },
+  "Santander|FL|after": {
+   "n": 1165,
+   "norepo_share_loans": 0.26437768240343346,
+   "norepo_share_dollars": 0.18014006145179956
+  },
+  "Santander|all|before": {
+   "n": 20910,
+   "norepo_share_loans": 0.37537063605930177,
+   "norepo_share_dollars": 0.3009820179239287
+  },
+  "Santander|all|after": {
+   "n": 9857,
+   "norepo_share_loans": 0.35578776504007303,
+   "norepo_share_dollars": 0.2678878739806645
+  }
+ },
+ "florida_vs_other_contrast": {
+  "contrast_pp": -5.00626109188379,
+  "per_issuer": {
+   "Bridgecrest": {
+    "contrast_pp": 1.9951744618399048,
+    "weight": 13476,
+    "parts": {
+     "border": {
+      "before": 0.17346938775510204,
+      "after_rw": 0.16765321023338253,
+      "n_before": 1361,
+      "n_after": 1003,
+      "off_support": 1202
+     },
+     "other": {
+      "before": 0.2643581081081081,
+      "after_rw": 0.23859018596798956,
+      "n_before": 6282,
+      "n_after": 4830,
+      "off_support": 4896
+     }
+    }
+   },
+   "Exeter": {
+    "contrast_pp": -8.339540819169017,
+    "weight": 30178,
+    "parts": {
+     "border": {
+      "before": 0.7816944959802102,
+      "after_rw": 0.2203916872188094,
+      "n_before": 2354,
+      "n_after": 1028,
+      "off_support": 1065
+     },
+     "other": {
+      "before": 0.8037558685446009,
+      "after_rw": 0.32584846797489025,
+      "n_before": 19123,
+      "n_after": 7673,
+      "off_support": 5932
+     }
+    }
+   },
+   "Santander": {
+    "contrast_pp": -4.734147975935896,
+    "weight": 22933,
+    "parts": {
+     "border": {
+      "before": 0.3088023088023088,
+      "after_rw": 0.2223544728100901,
+      "n_before": 2344,
+      "n_after": 1165,
+      "off_support": 1178
+     },
+     "other": {
+      "before": 0.42319054652880356,
+      "after_rw": 0.3840841902959438,
+      "n_before": 13288,
+      "n_after": 6136,
+      "off_support": 5305
+     }
+    }
+   }
+  }
+ },
+ "months_first30_to_chargeoff_median": {
+  "Bridgecrest|border|after": {
+   "n": 1810,
+   "median": 10.0
+  },
+  "Bridgecrest|border|before": {
+   "n": 2175,
+   "median": 3
+  },
+  "Bridgecrest|other|after": {
+   "n": 5370,
+   "median": 10.0
+  },
+  "Bridgecrest|other|before": {
+   "n": 6856,
+   "median": 3.0
+  },
+  "Exeter|border|after": {
+   "n": 3285,
+   "median": 15
+  },
+  "Exeter|border|before": {
+   "n": 7474,
+   "median": 7.0
+  },
+  "Exeter|other|after": {
+   "n": 8644,
+   "median": 17.0
+  },
+  "Exeter|other|before": {
+   "n": 21168,
+   "median": 8.0
+  },
+  "Santander|border|after": {
+   "n": 2546,
+   "median": 14.0
+  },
+  "Santander|border|before": {
+   "n": 5242,
+   "median": 6.0
+  },
+  "Santander|other|after": {
+   "n": 7273,
+   "median": 15
+  },
+  "Santander|other|before": {
+   "n": 15535,
+   "median": 6
+  }
+ },
+ "bridgecrest_6_vs_12_before": {
+  "n": 10055,
+  "norepo6": 0.39094977623073096,
+  "norepo12": 0.21700646444554947
+ }
+}
