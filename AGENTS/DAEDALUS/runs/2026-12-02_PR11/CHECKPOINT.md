@@ -33,14 +33,17 @@
 | D1 | VIOLET, BRENT, SAM, BOND, ZHAO | DELIVERED 16:23 ET, `reader_D1.md` 35,098 B; helper ended. As delivered all retain; DAEDALUS adjudicated BRENT L5 / M to L4 / M (reader called the L5 leg borderline and left it to DAEDALUS) |
 | D2 | HANS, VULCAN, WATT, MIDAS, FERT | DELIVERED 16:25 ET, `reader_D2.md` 39,554 B; helper ended. All retain |
 | E | CYPHER, FALCON, HAWK, OSPREY, YURI, ISHM | DELIVERED 16:26 ET, `reader_E.md` 39,719 B; helper ended. As delivered all retain; DAEDALUS made the one read the reader named for YURI and raised it L2 / M to L3 / M |
-| F | OTTO, CORAL, MARCO, AEOLUS, HOMER, CRUISE | launched 16:23 ET |
+| F | OTTO, CORAL, MARCO, AEOLUS, HOMER, CRUISE | DELIVERED, `reader_F.md` 44,264 B, ends `END OF REPORT`; helper ended. As delivered all retain; the reader misread OTTO's prior grade as L4, so DAEDALUS used its findings, verified `AGENTS/OTTO/LAST_COMPLETION.md:2` and `563c6ce821`, and lowered OTTO L5 / M to L4 / M (PAT-192) |
 
-**Map state (16:27 ET):** 35 rows re-cut from `recut_AB.json`, `recut_C.json`, `recut_D1.json`, `recut_D2.json`, `recut_E.json` by `apply_recut.py` (before-image of each row appended to `FLEET_MAP_HISTORY.tsv` first). Level or confidence changes so far: CARL L4 / H to L5 / M, SHADE L3 / H to L4 / M, YURI L2 / M to L3 / M, BRENT L5 / M to L4 / M, GIBBS L2 Conf M to H. Still on their 11/18 rows: OTTO, CORAL, MARCO, AEOLUS, HOMER, CRUISE (reader F), RAV, and DAEDALUS (11/30). Directory NOT yet regenerated.
+**State at 2026-12-02 16:45 ET (`date`) — supersedes every "not done yet" above this line.**
 
-**Profile drafters:** HENRY launched 16:25 ET, OSPREY 16:27 ET, under `PROFILE_REFRESH_BRIEF.md`; drafts land in `profiles/_drafts/`.
+| Leg | State |
+|---|---|
+| Grades | DONE. 43 live rows re-cut (`recut_*.json`), DAEDALUS's own row excepted (re-cut at closeout). Changes: CARL L5 / M, SHADE L4 / M, YURI L3 / M up; BRENT L4 / M, OTTO L4 / M down; GIBBS Conf H. Directory regenerated rc 0 |
+| Record | `upgrades/PRODUCTION_REVIEW_2026-12-02.md` written; its Profiles section and title are finished at the end of the session |
+| Packet to PROME | SENT: `PROME/inbox/2026-12-02_from-DAEDALUS_PR11-grades-and-routed-observations.md` (committed; doorbell to prome-99 16:43 ET). Info packets to BRENT and OTTO on their grade change, committed |
+| Profiles | 9 of 23 installed: HENRY, OSPREY, DEWEY, WALTER, PROME, VIOLET, CORAL, CRUISE, FERT. Drafting: HANS, OZK, WATT. Queue, oldest body first: MARCO, FLG, OTTO, BRENT, LABOR, LIQUID, BOND, SHADE, VULCAN, HAWK, FALCON. Method: one Opus drafter per desk under `PROFILE_REFRESH_BRIEF.md`; `profile_draft_check.py <DESK>` rc 0; DAEDALUS reads sections 4, 5 and 7; `install_profile.sh <DESK>`; commit the three paths |
+| Carried items | MIDAS guard runs DONE 20 of 20; pin-check row 6 read DONE (ACCEPT WITH RESIDUE, one message branch, 681ce0e626); READS delta written and routed; GIBBS L3 closed without an ask |
+| Still to do | remaining profiles; record's Profiles section; Run Log row and `sweeps/REGISTRY.tsv` `last_run`; DAEDALUS's own map row; STATUS BOTTOM LINE; closeout packet to PROME; closeout battery and push on Will's word |
 
-**Memory rule (PROME 16:01 ET):** each helper is its own process of about 350 MB on a 10.9 GB machine with nine desks live. At most three helpers at once; `free -m` available at or above 2,500 MB before each launch; end each helper when it delivers.
-
-## Not done yet
-
-Reader F; the six F rows, RAV and DAEDALUS's own row; directory regeneration; profile drafts checked and installed (order: oldest body first); one packet to PROME with the cross-desk observations; 3c distillation (`memory_citation_census.py` is NOT to be run in its 11/18 form: it held 6.8 GB); the review record `upgrades/PRODUCTION_REVIEW_2026-12-02.md`; Run Log row; REGISTRY clock.
+**Memory rule (PROME 16:01 ET):** at most three helpers at once; `free -m` available at or above 2,500 MB before each launch; end each helper when it delivers.
