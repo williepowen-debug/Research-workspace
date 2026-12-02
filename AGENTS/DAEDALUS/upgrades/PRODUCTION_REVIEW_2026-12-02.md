@@ -58,6 +58,8 @@ One packet with the cross-desk observations by owner: `PROME/inbox/2026-12-02_fr
 |---|---|---|
 | LABOR draft § 7 | the re-cut LABOR map cell listed four open predictions; the ledger holds six (LAB-08 and LAB-12 too) | cell, `recut_AB.json` |
 | SHADE draft § 7 | the re-cut SHADE map cell said 17 WALTER cards unprocessed; the cutoff tree has 16 | cell, `recut_C.json` |
+| CARL draft § 7 | the re-cut CARL map cell listed 7 open predictions; the ledger holds 12 (CRL-10, 12, 13, 20 and 22 too) | cell, `recut_AB.json` |
+| DAEDALUS, after the third such miss | every map row's open list compared by script with the Status column of the desk's prediction ledger at the cutoff (33 desks with OPEN rows): one more incomplete list, ZHAO (4 older rows, ZHA-01, 06, 07, 10, omitted); the other rows match or state no list. The script reads only files named PREDICTIONS*.tsv with a Status column and the token OPEN, so a desk with another ledger name or token is not covered | ZHAO cell, `recut_D1.json` |
 | MARCO draft § 7 | the draft could not find Will's queue row for MARCO's charter lines | row 773 exists at `PROME/WILL_QUEUE.md:56` (written `\| 773 \|`); the draft line was corrected at install |
 | FERT draft § 7 | asked which stamp the falsification scanner reads for FERT | answered by today's label fix: the scanner takes the newest labelled header date (2026-11-16), and FERT is not flagged |
 | FALCON draft § 4 | DAEDALUS's carried findings 7, 8, 10 to 13 (promised by 12/09) re-checked at the cutoff: 7, 8, 10, 11 STAND; 12 and 13 CHANGED (partly fixed) | the table in `profiles/FALCON.md` § 4 is the answer owed to FALCON; routed by packet |
