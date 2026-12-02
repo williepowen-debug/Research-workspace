@@ -20,3 +20,10 @@ Written 2026-11-17 by PROME (outside audit 2026-11-16, item 15; DOCKET row dated
 **Known gaps by machine:** the laptop had no `pytest` in `.venv` or in system Python on 2026-11-16 (seen by PROME). The desktop's system Python has no `pytest`; its `.venv` does.
 
 **Limits:** an import inside a function or behind a try block is counted like any other; a package a test reaches only through a script it calls is not seen; versions are what this machine has, not a tested minimum. The 78-file figure is the auditor's and was not reproduced.
+
+## Run method for PROME's own tests (recorded 2026-12-02, DOCKET line 1294 item d)
+
+- Run per file from the repository root; a whole-directory run cannot complete (one script-style file exits at import).
+- `PROME/tools/tests/test_argus_scope.py` needs `PYTHONPATH=PROME/tools`; `scripts/tests/test_orch_log_closed_rows.py` needs `PYTHONPATH=PROME/tools:scripts`.
+- Files under `PROME/archive/tests_retired/` are retired and fail at import (4 on the 2026-11-25 laptop run); they are kept as history and are not maintained.
+- A path setting in the root `pytest.ini` would be a new collection rule and is Will's word, not made here.
