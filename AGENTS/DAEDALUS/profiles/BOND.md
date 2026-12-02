@@ -1,151 +1,156 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L4/H. Trigger: FIRED on five of six legs; whole refresh owed. Detail: `runs/2026-11-16_PR10/reader_D1.md` § BOND (e).
-
-> **Δ 2026-11-02 — bounded Production Review through fdfaee04b.** Read this body with the current BOND row in `runs/2026-11-02_PRODUCTION_REVIEW_READER_B.md` § Additional registered perimeter / Compact per-desk findings and `upgrades/PRODUCTION_REVIEW_2026-11-02.md`. Named current facts there supersede prior delta claims; coverage limits and fired-trigger dispositions travel with them. Whole-profile vintage and body below are unchanged. Further structural work requires the existing firming touch; November 4 remains the post-cutoff review checkpoint.
-
-<!-- INSTALLED 2026-09-17 by DAEDALUS (PR#6 profile-refresh queue, resolve_by 9/15 passed). Mode-A: reader draft + independent locator verification (evidence: profiles/REFRESH_2026-09-17_VERIFY_P1_BOND_BROCK.md — verification table, totals, missed-🔴 list). Prior body (vintage from the old header) preserved verbatim at profiles/_prior/BOND_PRIOR_2026-09-17.md. -->
-
-> **⚠️ STALE — trigger verified 2026-10-21:** named calendar/content/owner-state trigger fired; see the per-desk trigger table in PR8. Backlog disposition checkpoint October 25; accepted whole-refresh order/scope (~October 29 cohort where assigned) and prior body vintage unchanged. Current verified delta: workbook/LEDGER_GLOB remains absent; KB/VX/FLOW/thesis-PREDICTIONS still start with schema, without two-clock headers. MEMORY 24635 B triggers rotation_due=1. October 20 frozen-bar/monitor repairs and current evidence landed; old predictions-unresolved scanner premise remains false (BND-30/31 TRUE October 1). Profile FIRED: thesisv1.2.11, TRADEOctober 20. Source/evidence: `upgrades/PRODUCTION_REVIEW_2026-10-21.md` and its named reader companion. This annotation supersedes conflicting current-state claims below only on these inspected facts; no whole-profile refresh or grade change is established by the annotation.
 # Agent Profile — BOND
 
-**Profile vintage:** 2026-09-17 (Mode-A: reader draft P1 + independent locator verification; installed by DAEDALUS)
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-**Built by:** DAEDALUS · **Date:** 2026-09-17 · **Comprehension method:** Mode-A — 1 reader solo read at HEAD + 1 independent locator verifier (fan-out leg P1 of the 2026-09-17 refresh wave)
-**Sources read:** `CLAUDE.md` (250 ln / 36,493 B, whole) · `STATUS.md` (146 ln / 23,401 B, whole) · `thesis/{THESIS.md,CHANGELOG.md,PREDICTIONS.tsv}` · `TRADE.md` · `PROTOCOL.md` · `MEMORY.md` (head) · `SCRATCH.md` · `AUDIT.md` (head) · `NEXUS_BRIEF.md` (head) · `workbook/{KB,VX,FLOW,SCHEMA}.tsv` · `docket/CATALYSTS.tsv` · `registry/{corrections_receipts,f2_reads}.tsv` · `monitors/` (6 `.md` headers + 12 `.py` docstrings + 3 `.tsv`; `docket_check`/`assertion_check`/`closeout_check` `--selftest` RUN) · newest `analysis/` (9/14–9/17) · `outbox/` filename census · `git log --after=2026-09-01 -- AGENTS/BOND/`. **SKIPPED:** `data/*.csv` (auction history), `domain/sources/*.pdf` (KBRA), the rotated `domain/sources/*STATUS_archive*` files, `inbox/` (233 processed across two lanes).
-**Staleness:** refresh when ANY fires — (1) `AGENTS/BOND/thesis/THESIS.md:3` `Version:` leaves **1.2.7**; (2) `AGENTS/BOND/TRADE.md:3` `Last Updated:` leaves **2026-09-09**; (3) `python3 scripts/read_cap_check.py --agent BOND` returns **rc≠0**; (4) the count of `AGENTS/BOND/monitors/*.py` leaves **12**; (5) `AGENTS/BOND/STATUS.md` composite leaves **12/35**; or (6) **> 45 days** from the vintage above ⇒ **2026-11-01**.
-*Machine-evaluable in one command:* `python3 scripts/read_cap_check.py --agent BOND >/dev/null; echo rc=$?; grep -c '^\*\*Version:\*\* 1\.2\.7' AGENTS/BOND/thesis/THESIS.md; grep -c '2026-09-09' <(sed -n 3p AGENTS/BOND/TRADE.md); ls AGENTS/BOND/monitors/*.py | wc -l; grep -c 'Composite: 12/35' AGENTS/BOND/STATUS.md` — all five legs read from named artifacts. **YES, evaluable.**
-
-> A Profile is DAEDALUS's **durable understanding** of a heavy agent — the map of the labyrinth. Section-tasks read the relevant slice of THIS, not the raw agent. Compressed but faithful; never a substitute for reading the actual file when applying a change.
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `CLAUDE.md`, `STATUS.md` · by head and structure: `CLOSEOUT.md`, `TRADE.md`, `thesis/{THESIS.md,CHANGELOG.md,PREDICTIONS.tsv}`, `MEMORY.md`, `SCRATCH.md`, `NEXUS_BRIEF.md`, `PROTOCOL.md`, `board_log.tsv`, `docs/PROTOCOL_PROVENANCE.md`, `workbook/{KB,VX,FLOW}.tsv` (headers, VX and FLOW state columns), `docket/CATALYSTS.tsv`, `registry/{f2_reads,CLOSEOUT_LOG}.tsv`, `monitors/` (AUCTION_HEALTH section list, RETIRED_TOKENS, WATCH_DATES, docstrings of closeout_run, mirror_check, fr2004_join, test_monitor_repairs; grep of boot_recompute, grade_auction, kb_lint), BOND rows of `PROME/registry/READS.tsv` · listed only: `analysis/`, `inbox/`, `outbox/`, `archive/`, `domain/`, `data/`, `reports/`, `setups/`, `proposals/`, `research/`.
+**Staleness:** refresh when ANY fires — (1) the `## ` section list of `AGENTS/BOND/CLAUDE.md` changes from the 14 headings recorded in §7; (2) the set of files named under `### BOOT` in `CLAUDE.md` changes; (3) `CLOSEOUT.md` or `monitors/closeout_run.py` disappears, or `workbook/LEDGER_GLOB` appears · day clock: 60 days.
+*Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && git show HEAD:AGENTS/BOND/CLAUDE.md | grep '^## ' | tr '\n' '|'; echo; git show HEAD:AGENTS/BOND/CLAUDE.md | sed -n '/^### BOOT/,/^### EXECUTE/p' | grep -oP '\x60[^\x60 ]*\.(md|tsv|py)\x60' | sort -u | tr '\n' ' '; echo; for f in CLOSEOUT.md monitors/closeout_run.py workbook/LEDGER_GLOB; do git cat-file -e HEAD:AGENTS/BOND/$f 2>/dev/null && echo "$f present" || echo "$f absent"; done`
 
 ---
 
 ## 1. Identity
-US **bond-market structure as a transmission mechanism**: Treasury auction health (composition / cover / dealer take), corporate issuance (HY/IG), dealer positioning (FR2004), curve shape, credit-spread structure, credit-leads-equity (Hamilton ~3mo). **Class:** Market (`FLEET_MAP.tsv` owns the grade; not restated). **Spawnable by:** PROME / Will.
 
-**Scope is now THREE layers, and two were added after the 6/29 profile:**
-1. **Core** (`CLAUDE.md:67-73`) — auctions, issuance, dealer inventory, curve, credit spreads, issuance-freeze thresholds, credit→equity lead.
-2. **Coverage extension**, Will-approved 6/27, **integrated 7/1** (`CLAUDE.md:74-76`) — **MBS / housing finance + GSE capital**, **FHLB advances** (the 2023-SVB regional-bank funding backstop, coordinated with REGINALD), **Eurozone rates** (bund curve + ECB shocks, RATES leg only; LIQUID owns the EU credit leg).
-3. **Sovereign-credibility instrument set**, Will-ruled in-session 2026-08-10 (`CLAUDE.md:77`) — **30Y term-premium decomposition** (the charter line names **ACM 10Y TP level + BOND's own curve-shape/attribution falsifier structure**; the *daily* Kim-Wright leg `THREEFYTP10` is carried separately at `STATUS.md:33` / `VX-BND-12`) + **DM sovereign-spread cross-section** as a standing series at BOND's own primaries (tool: `monitors/dm_cross_section.py`). Three **named declines** live in the same line so nobody re-proposes them: gold/real-yield decoupling → MIDAS · auction **tails** → nobody, retired for cause · US sovereign CDS → unowned. ⚠️ **Two dates are live for that last sub-item and they disagree:** the charter at `:77` still says *"reconsider 8/24"* (24 days past), while `STATUS.md:107` and `PROTOCOL.md:19` carry a **12/1** re-test (`KB-BND-261`). The charter is the stale copy.
-
-**Transmission (`CLAUDE.md:91-110`, `thesis/THESIS.md:183-194`):** sits between LIQUID (plumbing/funding) and ZHAO (foreign demand). Sends auction-composition-failure→LIQUID 🔴, cover-marker→LIQUID+ZHAO 🟠, credit-equity lead→HENRY 🟠, issuance-freeze→REGINALD 🔴, auction weakness→ZHAO 🟠; **↔ SAM** (JGB long-end / BOJ / yen ↔ US term-premium, channel 6, `THESIS.md:193`) and **↔ REGINALD** (FHLB, `THESIS.md:194`) are carried in THESIS only. Consumes LIQUID (SOFR/repo, energy-HY OAS), ZHAO (TIC), HENRY/HAWK (vol, geopolitics). One-source-of-truth cessions: energy-HY OAS→LIQUID · TIC→ZHAO · rate-expectations→HENRY · bank-level credit→REGINALD · private credit/BDC→BROCK · USD/JPY→SAM · Brent→BRENT · VIX→VIOLET (`STATUS.md:42` keeps NO copy of the last three).
-
-**What it's for:** *"Is the bond market still* ***clearing****, or starting to* ***break****?"* — and the load-bearing distinction that answers it is **"expensive, not broken."**
-
-## 2. File anatomy (where the richness lives) — HEAVY, 431 tracked files, 7 layers
-| File | Holds | Richness? |
+| Field | Value | Evidence |
 |---|---|---|
-| `STATUS.md` (146 ln / **23,401 B = 72% of budget**) | Regime one-liner · **16-row** live dashboard with `[CONF src date]`/`[STALE]` tags (`:23-42`) · **Gate-distance table** `:44-55` (the decision numbers, recomputed never carried) · FR2004 block `:56-60` · 7-vector convergence matrix `:61-79` w/ **`Rolls up (workbook/VX.tsv)` column** (`:63`) · prediction scoreboard `:80-86` · Trade Interface `:87-94` · 4-category Exit/Falsification `:95-108` · catalyst twin `:112-130` · BOTTOM LINE `:131` | **live state — the single densest surface** |
-| `thesis/THESIS.md` (199 ln / **65,206 B**, v1.2.7) | "expensive, not broken" core · **6 transmission channels** (`:64-69`) · `INSTRUMENT CONTEXT` block (the 30Y ≥5.00% history that cuts AGAINST the thesis, `:22-40`) · REGIME-LABEL CONTESTED banner (`:6-16`) · full EXIT/FALSIFICATION (`:91-131`) · KEY THRESHOLDS (`:135-150`) · scoreboard · cross-agent links (`:182-194`) | **durable thesis — and the fleet's most self-adversarial one** |
-| `thesis/CHANGELOG.md` (389 ln / 71,910 B) | v1.2.7→v1.1.x, every entry **old view → new view** with the bump rule stated | version history |
-| `thesis/PREDICTIONS.tsv` (5 live rows `BND-25`→`BND-29`, 11 cols incl. `If_Falsified_Action`) + `thesis/archive/PREDICTIONS_resolved_*.tsv` ×3 (crc-stamped) | falsifiable rows with **named basis** and pre-registered if-FALSE branches. Resolved tally **13 TRUE · 11 FALSE · 1 VOID** (`STATUS.md:83`) | **a STRONGEST dimension** |
-| `TRADE.md` (89 ln / 14,334 B) | `:3` declares **RE-BASED 2026-09-09 to POSTURE + GATES ONLY — "No marks."** ⚠️ **The declaration is refuted eight lines later:** `:11` carries a $0.035 vendor mid, a TLT $81.73 close and a $76.89 breakeven (🔴 R-B2 below). The view (4 numbered paras `:11`–`:17`) · add-gate table + **breach protocol** `:21-37` · Active/Legacy `:38-45` · Reactivation Matrix `:56-67` · Cross-Agent Deps `:68-79` · dated Next Review `:80+` | trade truth (posture; construction is TERRY's) |
-| `workbook/KB.tsv` (**297 data rows**, 13 col, 494,685 B) | canonical record; Admiralty `Conf` A1–F6 · `Epistemic` EMPIRICAL/ESTIMATE/ASSUMPTION · `Status` lifecycle · `Stale_By` | permanent record |
-| `workbook/VX.tsv` (**20 vectors**) | `VX-BND-01`→`-20`. **14 of them** (`-01`…`-08`, `-10`…`-14`, `-16`) roll up into the 7 headline matrix rows; `VX-BND-09` is **RETIRED**; `-15/-17/-18/-19/-20` are explicitly **"Tracked OUTSIDE the composite"** (`STATUS.md:76`) | permanent record |
-| `workbook/FLOW.tsv` (**15 pathways**) | `FL-BND-01`→`-15` w/ Speed + Status ∈ {LATENT, WATCH, CONFIRMED, **CONTRADICTED**, CONDITIONAL, FIRED}. `FL-BND-15` = "the channel that actually fired, and NOT the one the position expresses" (FIRED); `FL-BND-09` and `-13` both carry CONTRADICTED | **permanent record; the CONTRADICTED token is unusual and load-bearing** |
-| `docket/CATALYSTS.tsv` (**24 data rows**, 8 col, **24,049 B = 74% of budget**, 363 B of headroom) | source of truth for dated catalysts; `date_class` observed set = **confirmed (17) · recurring (3) · watch (3) · estimated (1)** | forward state |
-| `monitors/` — **6 `.md` + 12 `.py` + 3 `.tsv` + `fixtures/`** (22 tracked) | see §2b. `AUCTION_HEALTH.md` (44,774 B) is **canonical for the `I'` grading bars** — `STATUS.md:98` points at its §GRADING BASIS, which sits at `AUCTION_HEALTH.md:134`; the §3d percentile rail is at `:111` | **tooling layer — the single biggest change since 6/29** |
-| `registry/f2_reads.tsv` · `registry/corrections_receipts.tsv` | per-op F2 buyback read ledger (15 col, built 9/17) · R1 corrections receipts (boot 7b) | ledgers |
-| `NEXUS_BRIEF.md` (310 ln / **66,985 B**) | steady-state rates feed for NEXUS; **RE-PIN block at the top supersedes everything below it** (`:5`) | cross-agent channel — **EXISTS now (it did not on 6/29)** |
-| `PROTOCOL.md` (96 ln / 11,726 B) | mail/refresh SOP + **§DELIVERY MODEL declared 2026-08-27** (`:39`) + per-source data-pull recipes (FR2004 series breaks, H.4.1 custody, TA_WS) | durable method |
-| `MEMORY.md` (56 ln / **29,072 B = 89% of budget 🟠**) | durable BOND-local learnings (boot read 3) | durable — **rotate-tier, see §7** |
-| `SCRATCH.md` (51 ln / 9,727 B) · `RECEIPT.md` · `LAST_COMPLETION.md` | session handoff (must be executable COLD) · run receipt · legacy | ephemeral |
-| `AUDIT.md` (299 ln / 32,927 B) | the 2026-08-21 Will-tasked boot-document audit, incl. **dismissed candidate findings** | one-off audit record |
-| `analysis/` (26) · `setups/` (3) · `proposals/` (2) · `research/` (2) | per-event grade/pre-print records — **the pre-print-before-the-print discipline lives here** | deep analysis — read the newest 2–3 only |
-| `data/` (5 tracked, incl. 2 auction-history CSVs) · `domain/sources/` (**46 files total**: rotated STATUS/CATALYSTS blocks + 2 KBRA PDFs + LIQUID-donated frameworks) · `archive/` (4 crc-stamped snapshots) · `inbox/` (**112 in `WALTER/processed/` + 121 in `processed/`**; both pending lanes EMPTY) | raw + rotated history, each crc-stamped in its own header | SKIP |
+| Domain | US bond-market structure: auctions, dealer positioning, issuance, curve, credit spreads, credit-leads-equity, duration risk | `CLAUDE.md:3` |
+| Class | Market (grade lives in `FLEET_MAP.tsv`) | FLEET_MAP row |
+| Place in chain | Between LIQUID (plumbing/funding) and ZHAO (foreign demand) | `CLAUDE.md:4` |
+| Scope extensions | MBS / housing finance, FHLB advances, Eurozone rates leg (Will 6/27, integrated 7/1); sovereign-credibility set: 30Y term-premium decomposition + DM sovereign-spread cross-section (Will 2026-08-10) | `CLAUDE.md:65-68` |
+| Named declines | gold/real-yield → MIDAS; auction tails → nobody (retired); US sovereign CDS → unowned | `CLAUDE.md:68` |
+| Current state | THESIS v1.2.13; position FLAT since 10/30; composite 18/35 | `THESIS.md:1`, `STATUS.md:27`, `STATUS.md:101` |
 
-### §2b. The `monitors/` tool layer (12 scripts — grade this as a dimension in its own right)
-| Script | Wired into | What it is |
-|---|---|---|
-| `docket_check.py` | **boot 5** (`CLAUDE.md:28`) | v2 rebuild 8/27. Diffs TreasuryDirect `upcoming` vs CATALYSTS **keyed on CUSIP**. **rc0 ≠ "window covered"** — read the `VERIFIED ONLY THROUGH` line; names the ~5-day BLIND SPAN and refuses to adjudicate it. **`--selftest` green at HEAD: 17 assertions across 11 fixtures, rc=0** |
-| `boot_recompute.py` | **boot 6** (`CLAUDE.md:29`) | cache-busted recompute of LEVELS **and DERIVED** stats with aggregation method stamped; prints `TRADE.md`'s gate table; drift-checks the **boot-unread** surfaces (`TRADE.md`, `monitors/*.md`, `NEXUS_BRIEF.md`); runs `check_fr2004()`; invokes `buyback_f2.py`. `rc=1` is NOT a pass, `rc=2` is not either |
-| `closeout_check.py` | **closeout 16** (`CLAUDE.md:44`) | THE single closeout invocation — 3 checks, 1 fetch, 1 rc (0 clean / 1 finding / 2 fetch-failure, **2 is not a pass**). `--selftest` aggregates **54 fixtures** (8 numeric + 14 workbook-lint + 32 assertion). 🔴 **RED at HEAD — see R-B1** |
-| `assertion_check.py` | component of 16 | stale-**assertion** sweep for claims with **no number in them**: DIRECTIONAL · FILE-STATE · EXPIRED · CAPABILITY. Reads ISO **and** slash dates; resolves bare `m/d` BACKWARD; **32 fixtures**. 🔴 **`--selftest` rc=1 at HEAD, 1 failure (R-B1)** |
-| `kb_lint.py` | component of 16 (part 0/3) | workbook conformance vs `SCHEMA.tsv` + `AGENTS/VOCABULARIES.tsv` + the PREDICTIONS `Status` enum (**OPEN·TRUE·FALSE·VOID**, `kb_lint.py:316`, declared 8/21 because it was declared nowhere) |
-| `grade_auction.py` | per-event | grades a print or pre-freezes the BARS; per-tenor benchmarks, median **and** mean, margins on every leg, residual branch, **refuses a gate below `MIN_N_FOR_GATE = 6`**, **computes no tail** (`:23`, `:408`) |
-| `buyback_f2.py` + `registry/f2_reads.tsv` | boot, via `boot_recompute` | **BUILT 2026-09-17** (DOCKET L401). The standing **class carrier** for the per-op F2 read — *"keyed to the OPERATION SCHEDULE, not to a date"* (`:11`), because a RESOLVED docket row cannot drive the next op |
-| `fr2004_fetch.py` | per-pull | NY Fed primary-dealer fetch; **resolves the SBN2015/SBN2022/SBN2024 series breaks at runtime** — the fix for a 6-week false "access gap" |
-| `cdx_proxy.py` | `VX-BND-06` | free HYG/IEF + LQD/IEF proxy, explicit about what it cannot see (true CDX is paywalled — canonical statement + `re-test: 2026-12-01` at `PROTOCOL.md:19`) |
-| `dm_cross_section.py` | 8/10 scope claim | 4 primary legs (FRED · ECB SDW · BoE IADB · MOF) — built 2026-09-01 to make the "standing series" actually standing |
-| `matrix_v2_base_rate.py` | one-off/periodic (built 9/02) | per-tenor out-of-sample base-rating of the `I'` test |
-| `watchers.py` (+ `WATCH_DATES.tsv`) | **NOTHING — built 2026-08-20, zero invocation sites repo-wide** | the **missing-watcher** class: *"a state change with NO PUBLISHER"* (`:11`). 🟠 An un-invoked guard is unowned in practice — R-B4 |
+What it is for: is the bond market still clearing, or starting to break. Last BOND commit at cutoff: `2e58a9686e` (2026-12-02).
 
-*The key question this answers: when I grade section X, which file do I actually read?* — **and for BOND the answer is increasingly a SCRIPT, not a document. Which is why a red selftest is a thesis-surface problem here, not a housekeeping one.**
+## 2. File anatomy
+
+Tracked at cutoff: **1,283 files**.
+
+| Top-level | Files | Bytes | Role |
+|---|---:|---:|---|
+| (root files) | 13 | 224,896 | charter, state, handoff, trade, closeout |
+| analysis/ | 524 | 39,907,704 | dated event folders (newest `2026-12-01_close`); list only |
+| inbox/ | 487 | 1,431,283 | `processed/` 254, `WALTER/` 233 |
+| registry/ | 39 | 1,392,994 | CLOSEOUT_LOG, closeout_runs (24), auction_bars (11), f2_reads, cusip_vintage, corrections_receipts |
+| domain/ | 72 | 1,092,168 | `sources/`: rotated history, raw sources |
+| workbook/ | 4 | 988,447 | KB, VX, FLOW, SCHEMA |
+| monitors/ | 30 | 520,597 | 18 `.py`, 6 `.md` (one a vintage note), 4 `.tsv`, 2 fixture JSON |
+| archive/ | 21 | 366,708 | rotated snapshots; `outbox_unverified/` 8 |
+| thesis/ | 8 | 354,838 | THESIS, CHANGELOG, PREDICTIONS + 4 resolved archives + 1 THESIS snapshot |
+| outbox/ | 62 | 290,889 | `delivered/` 47 |
+| data/ | 5 | 208,820 | auction-history CSVs (PROME-spawned) |
+| docket/ | 4 | 49,366 | CATALYSTS + 3 monthly fired archives |
+| proposals/ 2 · reports/ 6 · research/ 2 · setups/ 3 · docs/ 1 | 14 | 125,590 | history and provenance |
+
+| File | Bytes | Holds |
+|---|---:|---|
+| `CLAUDE.md` | 34,905 | charter, 247 lines; 14 `## ` headings |
+| `STATUS.md` | 24,403 (74.97% of 32,550) | Current judgment `:7`, bond-state token `:26`, dashboard `:29`, auction grades `:53`, gates `:73`, matrix `:89`, exit `:103`, catalysts `:107`, BOTTOM LINE `:127` |
+| `MEMORY.md` | 24,348 (74.80%) | durable BOND learnings, boot read 3 (`CLAUDE.md:26`) |
+| `SCRATCH.md` | 8,634 | handoff; STATE AT WRITING block (`CLOSEOUT.md:27`) |
+| `CLOSEOUT.md` | 11,251 | tiered closeout C1–C12 + addendum floor; the only boot↔closeout pair list (`CLOSEOUT.md:65`) |
+| `TRADE.md` | 16,209 | posture and add-gates only; token `:5`; gate table `:26` |
+| `thesis/THESIS.md` | 73,681 | v1.2.13; EXIT `:94`, KEY THRESHOLDS `:143`, CROSS-AGENT LINKS `:193` |
+| `thesis/CHANGELOG.md` | 84,795 | newest v1.2.13 at `:5` |
+| `thesis/PREDICTIONS.tsv` | 17,549 | 8 rows BND-30–37; 11 columns ending `If_Falsified_Action` |
+| `NEXUS_BRIEF.md` | 5,716 | owner pointers for NEXUS; rewritten, never appended (`CLOSEOUT.md:28`) |
+| `workbook/KB.tsv` | 885,017 | 629 data rows, 13 columns |
+| `workbook/VX.tsv` | 68,277 | 20 vectors VX-BND-01–20; -09 RETIRED |
+| `workbook/FLOW.tsv` | 33,324 | 16 pathways FL-BND-01–16 |
+| `docket/CATALYSTS.tsv` | 22,740 | 30 data rows, 8 columns incl. `date_class` |
+| `board_log.tsv` | 34,454 | one row per WALTER signal (C8, `CLOSEOUT.md:44`) |
+| `monitors/AUCTION_HEALTH.md` | 60,570 | grading basis `:176`, percentile rail `:153` |
+
+**Tool layer (18 scripts).** Boot 5 `docket_check.py`; boot 6 `boot_recompute.py`, which also runs `watchers.py` (`boot_recompute.py:442`), `buyback_f2.py` (`:456`) and `rates_context.py` (`:467`); closeout C12 `closeout_run.py`, which runs `closeout_check.py` (numeric drift + `assertion_check.py`), `kb_lint.py`, `mirror_check.py`. Per-event: `grade_auction.py`, `fr2004_fetch.py`, `fr2004_join.py` (the WQ-157 pairing instrument), `cdx_proxy.py`, `dm_cross_section.py`, `matrix_v2_base_rate.py`. Tests: `test_monitor_repairs.py` (unittest).
+
+Changed since the prior body: monitors 12 → 18 scripts; closeout moved to `CLOSEOUT.md` + runner.
 
 ## 3. Per-dimension local representation
-| Dimension | Where it lives | Form / local titling | Rich? |
-|---|---|---|---|
-| Thesis structure | `thesis/THESIS.md:41-90` CORE + `TRANSMISSION CHANNELS` (6, `:64-69`) + `ACTIVE EPISODE` (`:77`) + `FLOW.tsv` | "expensive, not broken"; channels carry Mechanism + **regime-level posture with no dated numbers** (`:71`); episode-not-break framing; a **third explanation deliberately held open** (basis-trade withdrawal, `:83`) | **exemplary** |
-| Convergence / scoring | `STATUS.md:61-79` | 7 headline vectors (`:65-71`), cols `# \| Vector \| Score \| Status \| **Rolls up (workbook/VX.tsv)** \| Key Signal \| Upgrade Trigger` (`:63`); composite **re-summed and the arithmetic printed** (`:74`); `Tracked OUTSIDE the composite` line for the 5 non-rolling vectors (`:76`); **an OPEN MIRROR DIVERGENCE is declared rather than silently reconciled** (`:78`) | **strong — the roll-up column now does the independence work** |
-| Invalidation / exit | `STATUS.md:95-108` (4 categories) + `thesis/THESIS.md:91-131` (full) + `TRADE.md:21-37` (gates) | every line carries a number **and** a session/date count; **PAIRED kill** with a dated pairing instrument (`STATUS.md:97`); **dual-print of OLD and NEW composition tests** while a ruling beds in; explicit "⛔ the ADD re-arm runs on the OLD, STRICTER test — never loosen an add gate as a side effect of a definition reconcile" (`:99`) | **exemplary — best-in-fleet on this dimension** |
-| Thresholds | `CLAUDE.md:114-129` + `THESIS.md:135-150` + `VX.tsv` bands + `monitors/AUCTION_HEALTH.md:134` §GRADING BASIS | durable docs carry the RULE, never a tenor's instance; live values point to STATUS; **retired thresholds stay visible with the reason** (auction tail, struck-through at `CLAUDE.md:125` and `THESIS.md:145`); secular-norm caveats baked in (BTC 3.0→2.5 GAO) | **conformant→exemplary** |
-| Predictions | `thesis/PREDICTIONS.tsv` + 3 crc-stamped archives + `STATUS.md:80-86` | 11 cols incl. `If_Falsified_Action`; **every row registers its own named basis and base rate before the number exists**; resolution states the margin on every leg | **a STRONGEST dimension** |
-| Cross-agent routing | `CLAUDE.md:91-110` matrix + `THESIS.md:182-194` + `TRADE.md:68-79` + `NEXUS_BRIEF.md` + `outbox/` (47 live + 15 `delivered/`) | condition→target→priority 🔴/🟠; **outbox 🔴-acute-only** restraint; steady state now goes to `NEXUS_BRIEF.md`; `outbox/delivered/` created 8/20 and verification is **by CONTENT, not filename** (`CLAUDE.md:176-179`) | **conformant — but the charter table under-states live routes, see §4** |
 
-## §3b. Invalidation-surface inventory (Falsification-Sweep canonical rows)
+| Dimension | Where it lives | Local form |
+|---|---|---|
+| Thesis structure | `thesis/THESIS.md` CORE `:42`, TRANSMISSION CHANNELS `:61`, regime banner `:6` | "C-36 TWO-PART" regime ruled 9/1; INSTRUMENT CONTEXT block that cuts against the thesis `:21` |
+| Convergence / scoring | `STATUS.md:89-101` | 7 rows, each naming its VX roll-ups; composite re-summed with arithmetic (`:101`); non-rolling vectors listed "Outside composite" |
+| Invalidation / exit | `STATUS.md:103-105`, `THESIS.md:94` onward, `TRADE.md:26` | falsifier 10Y<4.15 AND 30Y<5.00 for 3 sessions plus a clean refunding (`STATUS.md:105`); WQ-291 paired kill in gates table (`STATUS.md:79`) |
+| Thresholds | `CLAUDE.md:105-118`, `THESIS.md:143`, VX bands, `AUCTION_HEALTH.md:176` | rule-only in durable docs; live values on STATUS; retired tail struck through |
+| Predictions | `thesis/PREDICTIONS.tsv` + 4 `thesis/archive/PREDICTIONS_resolved_*.tsv` | each row names its anchor type and an if-FALSE action; live file: 5 resolved (BND-30, 31, 33, 34 TRUE; 32 FALSE), 3 OPEN (BND-35–37) |
+| Cross-agent routing | `CLAUDE.md:82-101`, `THESIS.md:193`, `NEXUS_BRIEF.md`, `outbox/` | outbox 🔴-acute; steady state to NEXUS_BRIEF; live outbox targets include PROME, SAM, LIQUID, RED, TERRY, HENRY |
+| Trade surface | `TRADE.md` | posture + add-gates + breach protocol; no marks (`CLOSEOUT.md:26`); construction is TERRY's |
+
+## 3b. Invalidation-surface inventory
+
 | Surface (file) | Kills / flips what | Stamp (in-content) | Fired-state form |
 |---|---|---|---|
-| `thesis/THESIS.md:91-131` §EXIT/FALSIFICATION | the whole duration-short thesis; 4 categories | `Version:` + `Last Updated:` at `:3-4`, plus per-clause dated `⚠️ RE-SPECIFIED`/`CORRECTED` riders | prose verdict + a ⚠️/🔴 rider naming the date and the ruling record |
-| `STATUS.md:95-108` §Exit/Falsification | the compact live mirror of the above | `**Last session:**` at `:4` | `🔴🔴 / 🔴 / ⛔` + explicit `NOT FIRED` / counter value |
-| `STATUS.md:44-55` Gate-distance table | the TLT-put **add** gates (entry-side) | "recomputed every boot, never carried" caption at `:44` | `🔴 THROUGH by Nbp` / `🟡 Nbp` / `🟢` |
-| `TRADE.md:21-37` add-gate table + breach protocol | the position's add authority | `**Last Updated:** 2026-09-09` at `:3` | `🔴 LEVEL LEG THROUGH` / `🟠 UNFIRED, not dead` / `❌ RESOLVED, DID NOT FIRE` |
-| `thesis/PREDICTIONS.tsv` `Status` col | each registered claim | `Date_Made` / `Timeframe` / `Date_Resolved` cells | enum **OPEN·TRUE·FALSE·VOID** (declared 8/21, lint-enforced at `kb_lint.py:316`) |
-| `workbook/VX.tsv` `Threshold_Yellow`/`_Red` | per-vector state | `Last_Updated` cell | score + `Last_Signal` |
-| `workbook/FLOW.tsv` `Status` (col 8) | a transmission channel's existence | `Last_Updated` cell | `LATENT/WATCH/CONFIRMED/**CONTRADICTED**/CONDITIONAL/FIRED` — `FL-BND-09` reads "CONTRADICTED — do not cite without this note" |
-| `monitors/AUCTION_HEALTH.md:134` §GRADING BASIS + `:111` §3d rail | the `I'` bars and the downgrade counter | `**Last Updated:** 2026-09-17` at `:4` | frozen per-tenor bars + counter integer |
-| `monitors/RETIRED_TOKENS.tsv` | retired thresholds/tokens that must never fire again | `Retired_On` col | row presence + `Guard_Words` |
+| `thesis/THESIS.md` §EXIT / FALSIFICATION (`:94`) | the duration-short thesis; four categories from "1. Thesis kill" (`:98`) | `:4` "**Last Updated:** 2026-12-02 13:5x ET" (plus Version `:3`) | prose verdict with dated ⚠️/🔴 rider naming the ruling |
+| `STATUS.md` §Exit / falsification (`:103`) and §Gates (`:73`) | live mirror of the kill; WQ-291 5Y window; add gates | `:3` "**Last session update:** 2026-12-02 15:5x ET, ADDENDUM" | `MET` / `NOT MET` / `MET-REC <date>` / `UNGRADED` in gate cells |
+| `TRADE.md` add-gate table (`:26`) | add authority on any new expression | `:3` "**Last Updated:** 2026-12-02 15:0x ET" | 🔴 MET / SPENT / ❌ RESOLVED, DID NOT FIRE |
+| bond-state token (STATUS `:26`, TRADE `:5`, THESIS, NEXUS_BRIEF) | regime, gate_a, rearm, add, kill, posture | each field carries `@date` | `kill=MET-REC@2026-10-01`, `posture=FLAT@2026-10-30` |
+| `thesis/PREDICTIONS.tsv` `Status` | each registered claim | `Date_Made` / `Timeframe` / `Date_Resolved` cells | OPEN·TRUE·FALSE·VOID (`kb_lint.py:316`) |
+| `workbook/FLOW.tsv` `Status` | a transmission channel | `Last_Updated` cell | WATCH/LATENT/CONFIRMED/CONTRADICTED/CONDITIONAL/FIRED (FL-BND-09 `:10` CONTRADICTED; FL-BND-15 `:16` FIRED) |
+| `workbook/VX.tsv` | per-vector score and band | `Last_Updated` cell; `[date]` prefix in Last_Signal | Score; `RETIRED` (VX-BND-09 `:10`) |
+| `monitors/AUCTION_HEALTH.md` §GRADING BASIS (`:176`) + §3d rail (`:153`) | the `I'` bars | no file-level Last Updated; `:5` "Tool alignment repaired October20" and per-section declared dates | frozen per-tenor bars; JSON snapshots in `registry/auction_bars/` |
+| `monitors/RETIRED_TOKENS.tsv` | retired thresholds that must never fire | `Retired_On` column | row presence + `Guard_Words` |
 
 ## 4. Deviations from standard (+ why)
-**BETTER than blueprint — five, and they are why this desk reads as an exemplar:**
-1. **Boot⇄closeout is a declared symmetric read→write pairing** (`CLAUDE.md:18`): STATUS r1→w9, SCRATCH r2→w13, PREDICTIONS r4→w10, CATALYSTS r5→w12. Plus a **mirror-consistency check** (step 17, `:45`) and a **composite re-sum** (step 9, `:37`) whose arithmetic is printed on the surface.
-2. **Invocation, not detection, is treated as the gap.** Guards are *wired into a tool that boot/closeout already runs*, explicitly because "conditional self-assessed steps get skipped" (`CLAUDE.md:29`, `:44`). Three separate rc-contract corrections are documented in-charter with the failure that earned each. ⚠️ **The rule has one live exception the desk has not noticed: `watchers.py` (R-B4).**
-3. **A retired instrument keeps its tombstone.** The auction tail is struck-through **in both threshold tables** with "UNSCOREABLE BY CONSTRUCTION" and a do-not-revive clause (`CLAUDE.md:125`, `THESIS.md:145`, `STATUS.md:108`), plus a machine-readable `monitors/RETIRED_TOKENS.tsv`.
-4. **Pre-registration before the print, committed with a timestamp.** The 9/15 20Y-R ceiling was committed at **10:06:44 ET before the auction existed** precisely so a bearish print could not be promoted afterwards (`CHANGELOG.md:21`).
-5. **Rulings that go against the desk's own book are recorded as such.** *"The recommendation to pair was BOND's, made against its own book, and Will adopted it verbatim"* (`THESIS.md:100`); the 8/27 dealer-leg question was **halted and asked rather than self-ruled** because answering it would make BOND's own bear thesis easier to confirm (`THESIS.md:124`, now marked SUPERSEDED-and-retained after the ruling landed).
 
-**DEBT (real, verified at the artifact):**
-- 🔴 **The desk's own regression suite is RED at HEAD.** `python3 AGENTS/BOND/monitors/assertion_check.py --selftest` exits **rc=1** with *"1 FAILURE(S) — 32 fixtures"*; `closeout_check.py --selftest` therefore also exits 1 (*"FAILURES PRESENT"*, 54 fixtures). Cause: fixture C9 at `assertion_check.py:614-616` pins a payload dated `[8/19]`/`8/20` and grades it against a **live MIN_AGE floor**, so it rots by the calendar. See R-B1.
-- 🔴 **`TRADE.md` refutes its own re-base declaration.** `:3`: *"This file carries POSTURE and GATES only. **No marks.**"* `:11`: *"25× TLT Sep-30 77P at 21 DTE [9/9], vendor mid **$0.035** … against TLT **$81.73** [9/9 close] and a fees-in breakeven of **$76.89**."* Eight lines apart. See R-B2.
-- 🔴 **`CLAUDE.md:43` (closeout 15) still routes the steady-state feed "→ `NEXUS_BRIEF.md` once Packet 7 lands"** — future tense for a 66,985 B file refreshed today. See R-B3.
-- **`MEMORY.md` is at 89% of the read-cap budget** (29,072 B / 32,550) — rotate-tier, not rotated; **6,288 B still owed** to the <70% stop. `SCRATCH.md:11` already carries the receipt: *"MEMORY 89% — rotate-tier, NOT rotated; next session that adds to MEMORY must rotate first."* Declared, not fixed.
-- **BOND has ZERO rows in `PROME/registry/READS.tsv`** — so `read_cap_check --agent BOND` runs on the charter **heuristic**, and says so: *"this desk has no declaration … 'clean within what the scan found', NOT a clean bill."* BROCK declared 16 rows on 9/12.
-- **The `CLAUDE.md` FILES table (`:224-250`) has fallen behind the tree.** Absent: `NEXUS_BRIEF.md`, `PROTOCOL.md`, `AUDIT.md`, `registry/`, `analysis/`, `setups/`, `proposals/`, `research/`, and 4 of the 12 monitor scripts (`buyback_f2.py`, `dm_cross_section.py`, `watchers.py`, `matrix_v2_base_rate.py`). `NEXUS_BRIEF.md` is named in the charter only at `:29`, `:43` and `:247` — never as a file of record.
-- **The charter's CROSS-AGENT SIGNALS table under-states live routing.** `CLAUDE.md:91-110` lists 4 outbound targets (LIQUID/HENRY/REGINALD/ZHAO) and 4 inbound. The live `outbox/` carries packets to **SAM, MIDAS, RED, TERRY, ORACLE, WALTER, VIOLET, LABOR, ZHAO, HENRY, LIQUID, NEXUS**; `THESIS.md:193-194` adds SAM and the REGINALD-FHLB leg. The charter's copy is the thinnest of the three.
-- **`CLAUDE.md` §EXIT RULES (`:151-161`) is still generic template text** ("Conditions that completely invalidate the thesis. 1-2 hard stops") while the real four-category apparatus lives in STATUS/THESIS.
-- **`monitors/CDX_CASH_BASIS.md` lags STATUS on its own vector.** Monitor `:4`: *"Last Updated: 2026-08-27 … HYG/IEF 0.8567, z20 +0.82."* `STATUS.md:70`: *"HYG/IEF 0.8585, z20 +1.28 [9/8, STALE]."* Both marked, neither wrong; the explainer is 21 days behind.
-- **`docket/CATALYSTS.tsv` sits at 74% of budget with 363 B of headroom** to the rotate trigger.
+**Better than blueprint (verified at cutoff):**
+1. Boot↔closeout pairing declared as one table (`CLOSEOUT.md:65-74`), and closeout is a runner, not a self-assessed list: rc ≠ 0 ⇒ no commit (`CLOSEOUT.md:52`), `--verify` freeze digest.
+2. Mirror sync is mechanical: one `bond-state` token on STATUS, THESIS and TRADE, compared field-by-field by `mirror_check.py` (`CLOSEOUT.md:25`).
+3. Retired instruments keep tombstones: auction tail struck in `CLAUDE.md:116`, `VX-BND-09` RETIRED, `RETIRED_TOKENS.tsv`.
+4. A declared read manifest exists: 19 BOND rows in `PROME/registry/READS.tsv` (`:373`–`:391`), with an ATTESTATION row.
 
-**Floor-not-ceiling note:** BOND's rich local form (the `Rolls up` column, the `Tracked OUTSIDE the composite` list, the `date_class` docket column, the dual-print convention) is **not** blueprint divergence to be corrected. It is the blueprint expressed better.
+**Debt:**
+- No `workbook/LEDGER_GLOB` at the cutoff; KB, VX, FLOW and PREDICTIONS open on their column header (line 1) with no `Last real data refresh` two-clock line, so `ledger_staleness.py` keys on git time.
+- `TRADE.md:8` reads "OPEN 4 … BND-34 to BND-37"; BND-34 resolved TRUE (`PREDICTIONS.tsv:6`) and STATUS says OPEN 3 (`STATUS.md:105`). Fresh header (`TRADE.md:3`, 12/2) over a stale line.
+- STATUS (74.97%) and MEMORY (74.80%) sit within 10 B and 64 B of the 24,412 B rotation line.
+- Charter §EXIT RULES (`CLAUDE.md:142-151`) is generic template text ("1-2 hard stops", `:148`); the real apparatus is on STATUS/THESIS.
+- Charter §FILES (`CLAUDE.md:215-247`) omits `NEXUS_BRIEF.md`, `PROTOCOL.md`, `AUDIT.md`, `board_log.tsv`, `registry/`, `analysis/` and the scripts `watchers.py`, `buyback_f2.py`, `fr2004_join.py`, `dm_cross_section.py`, `matrix_v2_base_rate.py`, `test_monitor_repairs.py`.
+- Charter CROSS-AGENT table (`CLAUDE.md:84-101`) lists four targets; live outbox has packets to PROME (17), SAM (8), RED (5), TERRY (4) among others.
+- Charter `:68` still says sovereign CDS "reconsider 8/24"; STATUS `:111` records the 12/1 re-test and next re-test 3/1/2027.
 
-**Grounding errors a prior pass made — do NOT re-apply:** the 6/29 profile's headline debt *"NEXUS_BRIEF.md ABSENT"* is **REFUTED** — it exists, 310 ln, refreshed 2026-09-17 (`NEXUS_BRIEF.md:3`). *"CLAUDE.md still treats HERMES as a live mail carrier"* is **REFUTED** — zero HERMES occurrences in `CLAUDE.md` or `PROTOCOL.md`. *"MATRIX_V2 approved-but-not-implemented"* is **REFUTED** — adopted and executed 2026-08-27 on Will's ruling (`THESIS.md:102`, `:121`) and **fired for the first time on 2026-09-15** (`CHANGELOG.md:17-27`).
+**Old-profile debt items that are dead at cutoff:** `watchers.py` un-invoked (now `boot_recompute.py:442`); BOND has zero READS rows (19 now); MEMORY at 89% (74.80%); `CLAUDE.md:43` "once Packet 7 lands" (closeout moved to `CLOSEOUT.md`); TRADE marks at `:11` (no option marks found; TRADE `:30` declares "posture file, no marks"). Red `assertion_check` selftest: **not re-checked** (no scripts run).
 
 ## 5. Load-bearing context / DO NOT TOUCH
-- **"Expensive, not broken."** The term-premium-digestion (slow, absorbed) **vs** demand-hole (fast, mechanical, systemic) axis IS the thesis. Do not flatten it.
-- **Threshold-vs-mechanism discipline.** `[[finding_threshold_vs_mechanism]]` is wired into closeout 10 (`CLAUDE.md:38`). A threshold can fire while the mechanism holds — the 9/15 20Y-R is the canonical instance (indirect lowest ever recorded on a 20Y **while** direct set a modern-series record and BTC held 2.57). Any edit that collapses these two into one verdict breaks the desk.
-- **Durable docs carry NO live values.** `CLAUDE.md`, `THESIS.md` and `TRADE.md` deliberately point at STATUS. Do not "helpfully" backfill numbers — `THESIS.md:17` documents what happens when someone does: *"a durable doc that declares two sentences later that it 'deliberately carries none' of the live values, while carrying a retracted one, is the worst case of the class: **the disclaimer stops the reader checking**."* ⚠️ `TRADE.md:3`-vs-`:11` is a live second instance.
-- **Source tags are mandatory on the dashboard.** Every value `[CONF src date]` or `[EST]`; `[STALE date]` beats carried-forward.
-- **Composite re-sum, 7 headline rows only.** `VX-BND-01`…`-08`, `-10`…`-14` and `-16` roll up; `VX-BND-09` is RETIRED; `VX-BND-15/17/18/19/20` are explicitly outside the composite. Do not fold them into the /35.
-- **⛔ The TLT-put ADD re-arm runs on the OLD, STRICTER conjunctive test** (`STATUS.md:99`, WQ-99 Will 9/1) even though the kill now runs on the NEW `I'` test. Deliberate: *"never loosen an add gate as a side effect of a definition reconcile."*
-- **The auction TAIL is retired and NOT revivable** — TreasuryDirect publishes no when-issued. Wire-reported tails are `[med-conf]` and **may never fire anything** (`STATUS.md:108`). `grade_auction.py` computes none by design.
-- **Dealer take >18% is contrarian-BULLISH, and dealer is DROPPED as a bearish kill criterion** (Will-ruled 8/27; `STATUS.md:98`, `THESIS.md:102`). Backtest-grounded, counterintuitive; do not "restore" a dealer-stuffing bearish trigger.
-- **`rc=0` semantics differ per tool and are load-bearing.** `docket_check` rc0 = "nothing ACTIONABLE", **not** "the window is covered" — read the `VERIFIED ONLY THROUGH` line. `closeout_check` rc2 = fetch failure = **not a pass**. `boot_recompute` rc1 = unguarded drift = **not a pass**.
-- **Percentages are of COMPETITIVE ACCEPTED, and bars are derived PER TENOR at grade time.** `MIN_N_FOR_GATE = 6` — a thinner base cannot support a composition gate. Never reuse another tenor's numbers (the 7Y-hardcoded defect, corrected 8/18).
-- **outbox 🔴-acute-only** + **WALTER lane at boot vs general inbox as a separate task** (`CLAUDE.md:48`) — protocol-deliberate.
-- **`outbox/delivered/` verification is by CONTENT, not filename.** A filename scan flagged 7 of 22 as orphans; HENRY demonstrably had one under a different filing convention (`CLAUDE.md:176-179`).
-- **STATUS/CATALYSTS rotation is verbatim + crc32-stamped, never deletion.** `STATUS.md:6` asserts *"NOTHING HAS EVER BEEN DELETED FROM IT"* and names the 160,077 B pre-split snapshot (crc32 `1210262`). Preserve the crc convention on any rotation.
+
+| Item | Why | Evidence |
+|---|---|---|
+| Composition-failure **outbound** trigger to LIQUID stays on the old conjunctive test | changing it changes what LIQUID is told; deliberately not extended by the 8/27 ruling | `CLAUDE.md:88` |
+| Dealer take dropped as bearish criterion; >18% contrarian-bullish | Will-ruled 8/27 | `CLAUDE.md:115` |
+| Auction tail retired, unscoreable; never key a gate on it | Treasury publishes no when-issued | `CLAUDE.md:116`, `RETIRED_TOKENS.tsv:2` |
+| `grade_auction.py` refuses a gate below n=6; bars per tenor | thin base cannot support a gate | `grade_auction.py:63` |
+| `docket_check` rc0 = nothing actionable, NOT window covered | read the VERIFIED ONLY THROUGH line; blind span is a human step | `CLAUDE.md:233`, `CLAUDE.md:28` |
+| `outbox/delivered/` verified by content, not filename | filename scan misread 7 of 22 | `CLAUDE.md:167` |
+| bond-state token identical on all surfaces; edit the prose and the token together | `mirror_check` fails closed | `CLOSEOUT.md:25`, `STATUS.md:26`, `TRADE.md:5` |
+| Runner rc ≠ 0 ⇒ no commit; FREEZE MATCH before commit | closeout gate | `CLOSEOUT.md:52-53` |
+| TRADE.md carries no marks | root rule #4 | `CLOSEOUT.md:26` |
+| Composite re-sum covers only the 7 matrix rows; VX-BND-13, 15–20 listed outside | do not fold into /35 | `STATUS.md:101` |
+| NEXUS_BRIEF re-pin is rewritten, never appended | fold rule | `CLOSEOUT.md:28` |
+| `watchers.py`, `buyback_f2.py`, `rates_context.py` run only inside `boot_recompute.py` | renaming or moving them breaks boot 6 silently | `boot_recompute.py:442`, `:456`, `:467` |
+
+Dead old items: the ADD re-arm "old stricter test" (gate (b) MET and SPENT, add DECLINED, position flat; not re-verified as live); the crc claim at `STATUS.md:6` (line no longer carries it).
 
 ## 6. Maturity snapshot
-Grade + confidence live in `FLEET_MAP.tsv` (**not restated here**; the row reads L4 / conf **H**, last_scored 2026-09-01). What this read establishes about the L5 legs:
-- The **9/1 FLEET_MAP `Gaps` cell is materially out of date on its own headline blocker**: it says *"NO declared byte tier — STATUS 160,077 B / 250 ln = 492% of the read budget and 295% of the PHYSICAL ceiling (BOND cannot read its own STATUS whole once)."* At HEAD, STATUS is **23,401 B / 146 ln = 72% of budget**, with a declared rotation banner and crc'd archive (`STATUS.md:6-7`). **That leg is DONE.** Re-cut the row.
-- The `Next_upgrade` legs that survive as written: **LEDGER_GLOB** (`AGENTS/BOND/workbook/LEDGER_GLOB` does not exist — verified; the workbook holds only FLOW/KB/SCHEMA/VX — so root closeout 1c-bis cannot run for this desk), **PAT-044 two-clock headers on 5 TSVs**, and **the derived-inheritance class fix**.
-- **New legs this read adds, not on the map:** (a) a `READS.tsv` declaration — 0 rows; (b) the **red selftest** (R-B1), which is an L4 "signals flowing"/L5 "clean closeouts" problem, not cosmetic; (c) `MEMORY.md` at rotate-tier; (d) `watchers.py` un-invoked.
-- New since 9/1 and NOT yet on the map: the F2 per-op carrier + `registry/f2_reads.tsv` (9/17), `dm_cross_section.py` (9/1), `matrix_v2_base_rate.py` (9/2).
-- The old profile's `conf M` reasoning (`profiles/BOND.md:67` — "the cross-agent-routing dimension has a live structural hole" = NEXUS_BRIEF absent) **no longer holds**; the map already carries conf H.
-Work queue → `upgrades/BOND_CARD.md`; the 8/20 3-reader review → `upgrades/BOND_REVIEW_2026-08-20.md` + `_reader_raw.md`.
+
+Grade, confidence and gaps live in `FLEET_MAP.tsv` (row `BOND`). Where a grader reads each leg:
+
+| Leg | Read |
+|---|---|
+| L0 charter | `CLAUDE.md` (34,905 B; 50,000 B charter ceiling) |
+| L1 live state | `STATUS.md:3`, `:7`, `:127` |
+| L2 record | `workbook/KB.tsv` newest rows; `board_log.tsv` |
+| L3 matrix | `STATUS.md:89-101` |
+| L3 exit rules | `STATUS.md:103-105`, `THESIS.md:94` |
+| L3 predictions | `thesis/PREDICTIONS.tsv` Status column vs `STATUS.md:105` and `TRADE.md:8` |
+| L4 trade leg | `TRADE.md:5-8`, `STATUS.md:27` |
+| L4 signals flowing | `outbox/`, `outbox/delivered/`, `NEXUS_BRIEF.md:2` |
+| L5 ledger vintage | `workbook/LEDGER_GLOB` (absent), line 1 of KB/VX/FLOW/PREDICTIONS |
+| L5 clean closeout | `registry/CLOSEOUT_LOG.tsv`, `registry/closeout_runs/` |
 
 ## 7. Open questions / comprehension gaps
-1. **Is the TLT Sep-30 77P leg still live at HEAD?** `TRADE.md:11` marks it 25× at **$0.035** vendor mid on 9/9 with expiry **9/30** — thirteen days out at this read. Position truth is off-repo (Will/broker). **NOT-ADJUDICATED** by design; do not resolve from STATUS or TRADE (root rule #4 / §Position truth).
-2. **Does the 9/18 FR2004 weekly join land?** The desk's declared critical path (`STATUS.md:144`): a live `I'` fire from 9/15 sits on the far side of an **unbuilt** pairing instrument, so the thesis kill is currently **UNEVALUABLE with one leg lit**. **NOT-SEEN** by any instrument available to a reader.
-3. **WQ-246 — "sustained" has no session count.** The add-gate's level leg has been through for 4 published sessions and the desk has correctly refused to pick the count *after* knowing the answer. Open with Will. Until ruled, gate (a) **cannot be graded** and silently converts to "never add."
-4. **The declared MIRROR DIVERGENCE is in its 9th session un-reconciled** (`STATUS.md:78`): `VX-BND-05`=4 and `VX-BND-16`=4 in `workbook/VX.tsv` vs matrix rows scoring 3 and 2. BOND states the direction (components HOTTER ⇒ the divergence UNDER-states risk) and flags rather than reconciles. Right disposition at 9 sessions, or now debt?
-5. **Is `AUCTION_HEALTH.md` (44,774 B) at risk of becoming an unreadable canon surface?** Cited as canonical for the `I'` bars (`STATUS.md:98` → `AUCTION_HEALTH.md:134`) but not a declared boot-read, so no cap binds it. FALSE-POSITIVE-CANDIDATE as a read-cap breach; a real question as a *comprehension* surface.
-6. ~~Where does `watchers.py` get invoked?~~ **CLOSED by verification: nowhere.** Zero invocation sites in `CLAUDE.md`, `boot_recompute.py`, `closeout_check.py`, or anywhere else in the repo. It is an un-invoked guard (R-B4). The remaining question is the disposition — wire it, or declare it DELIBERATE and say so in its own docstring the way `gen_automemory_index` does.
-7. **NEW — how long has the assertion_check selftest been red?** A time-rotting fixture fails on a calendar boundary, so the break date is not the last-edit date. Needs a `git bisect`-style walk the reader did not run. **NOT-ADJUDICATED.**
+
+1. **Selftests not run** (brief forbids scripts). Whether `assertion_check`/`closeout_check` selftests are green, and whether `closeout_run.py` v4 (STATUS `:116`, "independent reader … owed") holds, is NOT-ADJUDICATED.
+2. **THESIS.md not read whole** (209 lines, 73,681 B): only head, section list, exit and threshold heads. Category 2–4 kill text not verified.
+3. **AUCTION_HEALTH.md** has no file-level stamp; the scanner must use per-section dates. Whether that is sufficient is open.
+4. **WQ-291 5Y dealer leg** resolves after cutoff (about 12/3, `STATUS.md:114`); a 3b state change is expected within days.
+5. Not read: `PROTOCOL.md` body, `AUDIT.md`, `MEMORY.md` body, `analysis/`, `domain/`, `data/`, inboxes, closeout transcripts; FLOW/VX rows beyond the state columns; VX-BND-07 band text after WQ-814/818 only via STATUS.
+6. Staleness record at cutoff (rerun the command with `46bee4f26c` in place of HEAD to reproduce): CLAUDE.md headings = IDENTITY · SPAWN PROTOCOL · OUTPUT RULES · DOMAIN SCOPE · CROSS-AGENT SIGNALS · KEY THRESHOLDS · CONVERGENCE MATRIX · EXIT RULES (Falsification) · MAIL SYSTEM · (code-block line `## YYYY-MM-DD — To:`) · WORKBOOK LOGGING RULES · TRADE.md (Required) · BOTTOM LINE (Required) · FILES. 15 boot-named files (STATUS, SCRATCH, MEMORY, PREDICTIONS, CATALYSTS, SCHEMA, KB, TRADE, NEXUS_BRIEF, monitors/*.md, cdx_proxy.py, corrections_receipts, VOCABULARIES, COMBINATION_WATCH, FORGE fetch.py). CLOSEOUT.md and closeout_run.py present; LEDGER_GLOB absent.

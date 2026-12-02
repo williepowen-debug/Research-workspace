@@ -1,0 +1,66 @@
+section	claim	path	line	quote
+1	Domain line names auctions, dealer positioning, issuance, curve, credit	AGENTS/BOND/CLAUDE.md	3	US bond market structure — auctions, dealer positioning, issuance dynamics
+1	Sits between LIQUID and ZHAO	AGENTS/BOND/CLAUDE.md	4	Sits between LIQUID (plumbing/funding) and ZHAO
+1	Scope extension MBS / housing finance, Will-approved 6/27	AGENTS/BOND/CLAUDE.md	65	coverage extension, Will-approved 6/27, integrated 7/1
+1	Sovereign-credibility instrument set, Will-ruled 2026-08-10	AGENTS/BOND/CLAUDE.md	68	Sovereign-credibility instrument set** *(new scope claim
+4	Charter still says sovereign CDS reconsider 8/24	AGENTS/BOND/CLAUDE.md	68	Will HELD this sub-item, DOCKET deferral, reconsider 8/24
+4	STATUS carries the CDS re-test done 12/1, next 3/1/2027	AGENTS/BOND/STATUS.md	111	decline stands, next re-test 3/1/2027
+2	Closeout lives in CLOSEOUT.md and ends in closeout_run.py	AGENTS/BOND/CLAUDE.md	18	The closeout is **`CLOSEOUT.md`** (rules only, tiered, run at EVERY session end
+2	Boot step 6 runs boot_recompute.py	AGENTS/BOND/CLAUDE.md	29	Run **`python3 monitors/boot_recompute.py`**
+2	Boot step 3 reads MEMORY.md	AGENTS/BOND/CLAUDE.md	26	**Read `MEMORY.md`** — durable BOND learnings
+2	Boot step 7b corrections check	AGENTS/BOND/CLAUDE.md	31	**R1 corrections check (fleet-wide — FORUM-6 ruling ①
+2	CLOSEOUT.md tiers include addendum, BOND's own	AGENTS/BOND/CLOSEOUT.md	4	**Addendum is BOND's own**, taken from RED's W-A.
+2	C12 freeze run verify commit push	AGENTS/BOND/CLOSEOUT.md	48	**C12. FREEZE → RUN → VERIFY → COMMIT → PUSH.**
+5	Runner rc not 0 means no commit	AGENTS/BOND/CLOSEOUT.md	52	**rc ≠ 0 ⇒ no commit.** Fix, then restart C12 at 1.
+5	bond-state token compared by mirror_check	AGENTS/BOND/CLOSEOUT.md	25	compared field-by-field by `monitors/mirror_check.py`
+5	TRADE.md carries no marks	AGENTS/BOND/CLOSEOUT.md	26	**Marks:** live prices or option quotes. TRADE.md carries none
+2	Boot-read to closeout-write pair list lives in CLOSEOUT.md	AGENTS/BOND/CLOSEOUT.md	65	## Surfaces boot reads ↔ closeout writes (the only pair list
+3	Composite 18/35 re-summed on STATUS	AGENTS/BOND/STATUS.md	101	**Composite 18/35 = 5+3+2+4+1+1+2** (unchanged since 11/25
+3	Matrix row 7 credit-equity scored 2	AGENTS/BOND/STATUS.md	99	| 7 | Credit-equity VX-BND-07 | 2 | 🟡 |
+3b	STATUS exit section header	AGENTS/BOND/STATUS.md	103	## Exit / falsification
+3b	Thesis falsifier 10Y<4.15 AND 30Y<5.00 for 3 sessions	AGENTS/BOND/STATUS.md	105	Thesis falsifier 10Y<4.15 AND 30Y<5.00 for 3 sessions plus a clean refunding
+3b	STATUS in-content stamp	AGENTS/BOND/STATUS.md	3	**Last session update:** 2026-12-02 15:5x ET, ADDENDUM
+3b	Gates table on STATUS	AGENTS/BOND/STATUS.md	73	## Gates and derived statistics
+3	Position FLAT since 10/30	AGENTS/BOND/STATUS.md	27	**Position FLAT since 10/30** (FORGE 10/30 reconcile, TBT ×10 sold)
+5	bond-state token on STATUS	AGENTS/BOND/STATUS.md	26	<!-- bond-state: thesis=v1.2.13; regime=C-36-TWO-PART@2026-09-01;
+5	bond-state token on TRADE	AGENTS/BOND/TRADE.md	5	<!-- bond-state: thesis=v1.2.13; regime=C-36-TWO-PART@2026-09-01;
+3b	THESIS version v1.2.13	AGENTS/BOND/thesis/THESIS.md	1	# BOND THESIS — v1.2.13
+3b	THESIS Last Updated stamp	AGENTS/BOND/thesis/THESIS.md	4	**Last Updated:** 2026-12-02 13:5x ET
+3b	THESIS exit section	AGENTS/BOND/thesis/THESIS.md	94	## EXIT / FALSIFICATION
+3b	Thesis kill category	AGENTS/BOND/thesis/THESIS.md	98	**1. Thesis kill (exit all duration shorts):**
+3	THESIS key thresholds section	AGENTS/BOND/thesis/THESIS.md	143	## KEY THRESHOLDS (live values owned by STATUS)
+3	THESIS cross-agent links section	AGENTS/BOND/thesis/THESIS.md	193	## CROSS-AGENT LINKS
+3	Changelog newest entry v1.2.13	AGENTS/BOND/thesis/CHANGELOG.md	5	## v1.2.13 — 2026-11-05 (**November QRA graded; auction health 4→3**)
+3	PREDICTIONS header has If_Falsified_Action	AGENTS/BOND/thesis/PREDICTIONS.tsv	1	If_Falsified_Action
+3	BND-35 OPEN	AGENTS/BOND/thesis/PREDICTIONS.tsv	7	Anchor type: fixed calendar date, Treasury daily par curve for 2026-12-31
+4	TRADE.md line 8 still counts OPEN 4 including BND-34	AGENTS/BOND/TRADE.md	8	**Registered predictions:** OPEN 4
+3b	TRADE stamp	AGENTS/BOND/TRADE.md	3	**Last Updated:** 2026-12-02 15:0x ET
+3b	TRADE add-gate table	AGENTS/BOND/TRADE.md	26	## Add-gates — status and the breach protocol
+3b	BND-34 resolved TRUE	AGENTS/BOND/thesis/PREDICTIONS.tsv	6	Anchor type: daily data publication. Sessions 2026-11-06 through 2026-12-30
+2	monitors/watchers.py now invoked by boot_recompute	AGENTS/BOND/monitors/boot_recompute.py	442	drift += watchers.run(gates=gates)
+2	buyback_f2 run inside boot_recompute	AGENTS/BOND/monitors/boot_recompute.py	456	drift += buyback_f2.pending_check()
+2	rates_context run inside boot_recompute	AGENTS/BOND/monitors/boot_recompute.py	467	drift += rates_context.run()
+5	grade_auction refuses gate below n=6	AGENTS/BOND/monitors/grade_auction.py	63	MIN_N_FOR_GATE = 6   # below this, a composition gate is not supportable
+3b	PREDICTIONS status enum in kb_lint	AGENTS/BOND/monitors/kb_lint.py	316	PRED_STATUS = {"OPEN", "TRUE", "FALSE", "VOID"}
+3b	AUCTION_HEALTH grading basis section	AGENTS/BOND/monitors/AUCTION_HEALTH.md	176	GRADING BASIS OF THE SEVEN FROZEN
+3b	AUCTION_HEALTH percentile rail	AGENTS/BOND/monitors/AUCTION_HEALTH.md	153	Percentile Snapshot — indirect, per-tenor trailing-12 15th percentile
+3b	RETIRED_TOKENS carries the retired tail token	AGENTS/BOND/monitors/RETIRED_TOKENS.tsv	2	TreasuryDirect publishes NO when-issued
+3b	FLOW FL-BND-09 CONTRADICTED	AGENTS/BOND/workbook/FLOW.tsv	10	FOI Convergence → Term Premium
+3b	FLOW FL-BND-15 FIRED channel	AGENTS/BOND/workbook/FLOW.tsv	16	Policy-Path Repricing -> REAL yields
+3	VX-BND-09 auction tail RETIRED	AGENTS/BOND/workbook/VX.tsv	10	RETIRED — the metric is UNSCOREABLE
+4	Charter EXIT RULES still generic template text	AGENTS/BOND/CLAUDE.md	148	Conditions that completely invalidate the thesis. 1-2 hard stops.
+5	Outbound composition-failure trigger deliberately unchanged	AGENTS/BOND/CLAUDE.md	88	**THIS OUTBOUND TRIGGER IS DELIBERATELY UNCHANGED.
+5	Auction tail retired unscoreable	AGENTS/BOND/CLAUDE.md	116	**RETIRED 2026-07-28 — UNSCOREABLE BY CONSTRUCTION.**
+5	Dealer take dropped as bearish criterion	AGENTS/BOND/CLAUDE.md	115	**dealer take is DROPPED as a bearish criterion**
+5	outbox delivered verify by content not filename	AGENTS/BOND/CLAUDE.md	167	AND VERIFY BY CONTENT, NOT FILENAME
+5	docket_check rc0 not window covered	AGENTS/BOND/CLAUDE.md	233	rc0 = nothing ACTIONABLE, NOT "window covered"
+4	READS.tsv carries BOND rows (STATUS whole)	PROME/registry/READS.tsv	378	Dashboard, matrix, gates, catalysts twin, exits, bottom line
+4	READS.tsv BOND attestation	PROME/registry/READS.tsv	391	manifest-complete
+2	CLAUDE.md size	AGENTS/BOND/CLAUDE.md	0	BYTES=34905
+2	STATUS.md size	AGENTS/BOND/STATUS.md	0	BYTES=24403
+2	MEMORY.md size	AGENTS/BOND/MEMORY.md	0	BYTES=24348
+2	THESIS.md size	AGENTS/BOND/thesis/THESIS.md	0	BYTES=73681
+2	KB.tsv size	AGENTS/BOND/workbook/KB.tsv	0	BYTES=885017
+2	NEXUS_BRIEF size	AGENTS/BOND/NEXUS_BRIEF.md	0	BYTES=5716
+2	CATALYSTS size	AGENTS/BOND/docket/CATALYSTS.tsv	0	BYTES=22740
+2	AUCTION_HEALTH size	AGENTS/BOND/monitors/AUCTION_HEALTH.md	0	BYTES=60570
