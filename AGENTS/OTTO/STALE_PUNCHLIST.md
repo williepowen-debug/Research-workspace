@@ -29,12 +29,14 @@ The October20/21 Ally, shelf and T-7 attempts were completed late on October25, 
 
 | Item | Who | Since | Where |
 |---|---|---|---|
-| Veto, or not, the retirement of the FLG 8-K forwarding duty | Will (optional) | 2026-10-14 | `EDGAR_8K_MONITOR.md` footer |
+| Charter (CLAUDE.md) batch from DAEDALUS's 12/01 changelist: items 7, 8, 9, 13-rest, 15 | Will's own word (relayed requests do not authorize a charter edit) | 2026-12-01 | `AGENTS/DAEDALUS/inbox/2026-12-01_from-OTTO_plumbing-changelist-dispositions.md` |
+| WINTERKORN_MEMORY PENDING dispositions 10/28 to 11/27 (file 88,625 B, over the 32,550 B cap) | OTTO, before WINTERKORN's next run (on or after 12/04) | 2026-12-01 | commit 552cf996b2 |
 
 ## Closed
 
 | Item | Closed | Commit |
 |---|---|---|
+| "Will (optional) veto of retiring the FLG 8-K forwarding duty" wait: closed without an ask. The duty was one OTTO wrote for itself on 8/27 and never ran; FLG's own desk reads FLG's filings, so retiring it was OTTO's call (s029, `ec06e74daf`). Never a Will ruling or queue row; PROME asked 12/01 and was told | 2026-12-01 s052 | this commit |
 | L5 ruling wait (DAEDALUS): landed. OTTO packet consumed (`AGENTS/DAEDALUS/inbox/processed/2026-10-14_from-OTTO_L5-…`); FLEET_MAP rates OTTO **L5** since DAEDALUS `1e997b58b8` (10/20), last scored 11/18. Wait was stale 40 days | 2026-11-29 s050 (reader sweep row 5) | this commit |
 | `research/WAL/` disposition wait (REGINALD / PROME, since 7/07): no hand-over owed; files stay in place as peers' referenced path (item #14) | 2026-11-29 s050 (reader sweep row 5) | this commit |
 | #2a V2 rung mirror: STATUS matrix V2 downgrade cell still said "No case-level rung (owed)" 24 days after THESIS v1.6 added it; cell now carries the rung | 2026-11-29 s050 (reader sweep row 1) | this commit |
