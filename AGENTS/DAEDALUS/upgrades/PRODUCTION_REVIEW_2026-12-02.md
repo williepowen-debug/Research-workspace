@@ -1,4 +1,4 @@
-# Production Review #11 — 2026-12-02 (grades COMPLETE at bounded reader depth; profile refreshes IN PROGRESS)
+# Production Review #11 — 2026-12-02 (grades COMPLETE at bounded reader depth; the 23 owed profile whole refreshes INSTALLED)
 
 **Authority:** Will "yes go" 2026-12-02 15:52 ET in DAEDALUS's chat, to the boot order. **Cutoff:** `46bee4f26c` (12/02 15:59 ET). **Period:** 2026-11-18 to cutoff, 3,276 commits (readers A and E from `916e683f5d`, the rest from `208bd704ea`, their review-10 cutoffs). **Runtime:** Claude Code, Fable 5.2, desktop; eight Opus readers, read-only at the pinned commit, each writing only its own report (`runs/2026-12-02_PR11/reader_*.md`; brief `READER_BRIEF.md` saved before launch). **Record written:** 2026-12-02 16:33 ET (`date`).
 
@@ -39,13 +39,35 @@ Before-image of every re-cut row: `FLEET_MAP_HISTORY.tsv`, rows dated 2026-12-02
 
 ## Routed to PROME
 
-One packet with the cross-desk observations by owner: see the Run Log row for its path. Owners read their own re-cut rows in `FLEET_DIRECTORY.md`.
+One packet with the cross-desk observations by owner: `PROME/inbox/2026-12-02_from-DAEDALUS_PR11-grades-and-routed-observations.md` (four ACTION lines; doorbell 16:43 ET). BRENT and OTTO each got a short INFO packet on their grade change, quoting the row's Next_upgrade cell. Owners read their own re-cut rows in `FLEET_DIRECTORY.md`. Correction to the packet: SHADE had 16 WALTER cards unprocessed at the cutoff, not 17 (carried in the closeout packet).
 
 ## 3b / 3c
 
 - 3b: lane coverage rc 0 with 4 INFO, and its long-carried false "retired or typo" line for four Tier-2 desks fixed and watched (`021d5a6c83`); canon check rc 1 advisory, the same four explanatory hits as review 10; CHECKS Q1, Q2 and Q3 walked (Q3 for the first time: 12 changed scripts, no stale null-meaning; seven Last_verified cells noted behind their script). Detail: `runs/2026-12-02_PR11/CHECKPOINT.md`.
 - 3c: `memory_citation_census.py` NOT RUN (its 11/18 form held 6.8 GB; not to be re-run while desks are live). Answered by hand for DAEDALUS's own ledger only: PAT-143 (scanner label set) is now embedded in the scanner, its tests and the blueprint, and is closed in its Evidence cell; the hot pattern index is generated on a 45-day window, so nothing is demoted by hand. The fleet hot memory index was not surveyed this pass (PROME's flow pass owns it).
 
-## Profiles
+## Profiles — 23 of the 23 whole refreshes owed since review 10 are installed (written 2026-12-02 17:13 ET, `date`)
 
-See the closing section, written at the end of the session.
+**Method.** One Opus drafter per desk, read-only at the cutoff `46bee4f26c`, under `runs/2026-12-02_PR11/PROFILE_REFRESH_BRIEF.md`: a draft of at most 16,000 B plus an evidence table (claim, path, line, quote). `profile_draft_check.py` re-found every quote at the cutoff within two lines before install: **1452 of 1452 citations across the 23** (BOND 65 · BRENT 72 · CORAL 63 · CRUISE 66 · DEWEY 48 · FALCON 68 · FERT 63 · FLG 62 · HANS 69 · HAWK 65 · HENRY 61 · LABOR 52 · LIQUID 60 · MARCO 63 · OSPREY 66 · OTTO 73 · OZK 65 · PROME 66 · SHADE 67 · VIOLET 73 · VULCAN 77 · WALTER 27 · WATT 61). DAEDALUS read each draft's Staleness line and sections 4 (deviations), 5 (do not touch) and 7 (open questions) before install; prior bodies are kept under `profiles/_prior/`, evidence under `profiles/_evidence/`. Order: oldest body first (PROME's 16:0x ET message).
+
+⚠️ **Limits.** A found citation proves the quoted text exists, not that the claim drawn from it is true. Sections 1 to 3 and 6 of each draft were not read by DAEDALUS. Sections 4, 5 and 7 were read through a terminal cut of about 360 to 600 characters per line, so the tails of the longest table cells were not read. No drafter ran a script. Each profile is at the cutoff; desks kept working after it (CORAL, for one, rotated its superseded 8/23 gate letter out of STATUS at about 17:05 ET, after its profile was installed). Every new Staleness line names a set (the charter's section list, the boot read set, named files), never a count, plus a 60-day clock that `scripts/profile_clock_check.py` reads.
+
+**What the drafts corrected in DAEDALUS's own surfaces (each verified at the artifact before the edit):**
+
+| Found by | Defect | Fix |
+|---|---|---|
+| LABOR draft § 7 | the re-cut LABOR map cell listed four open predictions; the ledger holds six (LAB-08 and LAB-12 too) | cell, `recut_AB.json` |
+| SHADE draft § 7 | the re-cut SHADE map cell said 17 WALTER cards unprocessed; the cutoff tree has 16 | cell, `recut_C.json` |
+| MARCO draft § 7 | the draft could not find Will's queue row for MARCO's charter lines | row 773 exists at `PROME/WILL_QUEUE.md:56` (written `\| 773 \|`); the draft line was corrected at install |
+| FERT draft § 7 | asked which stamp the falsification scanner reads for FERT | answered by today's label fix: the scanner takes the newest labelled header date (2026-11-16), and FERT is not flagged |
+| FALCON draft § 4 | DAEDALUS's carried findings 7, 8, 10 to 13 (promised by 12/09) re-checked at the cutoff: 7, 8, 10, 11 STAND; 12 and 13 CHANGED (partly fixed) | the table in `profiles/FALCON.md` § 4 is the answer owed to FALCON; routed by packet |
+
+**Design findings from reading 23 drafts side by side (DAEDALUS's lane; no new rule, each is a blueprint or tool note):**
+
+8. **A line cap written into charters no longer binds anywhere.** CORAL, CRUISE, FERT, OZK, MARCO, LIQUID and FALCON still say "STATUS under 250 lines"; the binding limit is the root 32,550 B read cap, and CORAL is at 94% of it at 141 lines. It is a template fossil, not seven desk defects: the fix is one sentence in the charter blueprint, picked up at each desk's next charter touch.
+9. **A `## ` line inside a code fence defeats any section-list parser** (WALTER's consumption spec, OZK's and BOND's charters). The new Staleness triggers keyed on "the charter's `## ` section list" must be evaluated fence-aware; several drafters recorded a fingerprint, and a fingerprint taken without the fence rule will read a false change.
+10. **Prediction and KB status columns carry desk-local tokens a status-keyed scan cannot see**: HANS mixes RESOLVED with HIT/MISS, LABOR records a void as RESOLVED, FERT has `MISS (so far — Q4 still open)` which its own boot scan (keyed on OPEN) skips, WATT keeps a HIT row in its open-only file, FLG's 16 past-date rows are CONFIRMED or OPEN while its scan reads ACTIVE. Same class as the fleet memory on status-token membership tests; each instance is in its desk's profile § 4.
+11. **Ledgers without a content-derived vintage line fall back to commit time** (CRUISE KB, VX and PREDICTIONS; BOND's four; LIQUID's; LABOR and VIOLET KB). Parked fleet-wide on DOCKET L869 (PROME's convention); recorded here so the count is known when that row is ruled.
+12. **LIQUID's convergence leg was never adjudicated**: it has conjunction gates and no matrix; the row holds L4 / H on the earlier record. A grading call for the next review, named in its profile § 7.
+
+**Still owed after the 23 (the clock check at 17:13 ET, rc 1):** ten profiles past their own day clock that were not in the review-10 list (NEXUS, RED, ORACLE, TERRY, CARL, SAM, ZHAO, AEOLUS, MIDAS; YEYOU is retired and historical), two with no dated clock (HOMER, whose reader asked for a whole refresh; WAL, which lacks a Staleness line), and four desks with no profile (YURI, GIBBS, CYPHER, ISHM; KREW and QUBE are L0, built today). Their disposition is the closing note below.
