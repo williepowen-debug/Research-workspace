@@ -1,0 +1,68 @@
+section	claim	path	line	quote
+1	Core question of the desk	AGENTS/SHADE/CLAUDE.md	9	when private-credit stress enters an insurance wrapper
+1	BROCK boundary citation form	AGENTS/SHADE/CLAUDE.md	22	reference BROCK for fund-level facts with `[CONF BROCK date]`
+1	Primary target is Apollo/Athene	AGENTS/SHADE/CLAUDE.md	57	## Primary Target: Apollo/Athene
+1	Last desk session 11/29 23:14	AGENTS/SHADE/STATUS.md	3	**Last Updated:** 2026-11-29T23:14-05:00
+1	T-SHADE-01 NOT MET at the 11/27 close	AGENTS/SHADE/STATUS.md	6	`T-SHADE-01` NOT MET at the 11/27 close (read 11/29)
+1	Composite 20/30	AGENTS/SHADE/STATUS.md	66	**Composite (#1–5,7): 20/30, unchanged.**
+2	CLAUDE.md size	AGENTS/SHADE/CLAUDE.md	0	BYTES=28676
+2	STATUS.md size	AGENTS/SHADE/STATUS.md	0	BYTES=22250
+2	REFERENCE.md size	AGENTS/SHADE/REFERENCE.md	0	BYTES=44173
+2	MEMORY.md size	AGENTS/SHADE/MEMORY.md	0	BYTES=23123
+2	TRADE.md size	AGENTS/SHADE/TRADE.md	0	BYTES=2536
+2	PREDICTIONS.tsv size	AGENTS/SHADE/thesis/PREDICTIONS.tsv	0	BYTES=3146
+2	KB reports stale-flagged Mar 26	AGENTS/SHADE/domain/sources/01_PE_INSURANCE_NEXUS_LANDSCAPE.md	1	**LAST_REVIEWED:** 2026-03 (Mar'26 vintage
+2	Canary spec not yet graded	AGENTS/SHADE/instruments/FABN_SUPPLY_ADJUSTED_CANARY_SPEC_2026-08-13.md	3	**Dated spec:** 2026-08-13 · **State:** REGISTERED, **NOT YET GRADED**
+2	Adopted letter: transcribe never improve	AGENTS/SHADE/instruments/KEY_RATIOS_2_4_ADOPTED_LETTER.md	5	**Ruled letter: transcribe, never improve.**
+3	Kill paths section	AGENTS/SHADE/CLAUDE.md	66	## Kill Paths (4 Independent)
+3	Convergence index handle	AGENTS/SHADE/STATUS.md	52	**Convergence index:** 5 🔴🔴 firing → 4 🔴 → 3 🟠
+3	Single-name guard	AGENTS/SHADE/STATUS.md	66	The firing vector is SINGLE-NAME and moved on mechanism
+3	Resolution dates carried to PROME, no Resolve_By column	AGENTS/SHADE/thesis/PREDICTIONS.tsv	2	Resolution dates carried to PROME for DOCKET rows under WQ-596
+3	SHD-01 NO-VERDICT	AGENTS/SHADE/thesis/PREDICTIONS.tsv	4	Resolves at the deck's posting, read by 2026-11-30
+3	SHD-02 HIT 11/18	AGENTS/SHADE/thesis/PREDICTIONS.tsv	5	Read by 2026-12-15
+3	SHD-03 open to 12/31	AGENTS/SHADE/thesis/PREDICTIONS.tsv	6	DELAWARE LIFE DOWNGRADED. Claim: at least one of S&P
+3	TRADE declared flat 11/29	AGENTS/SHADE/TRADE.md	3	DECLARED FLAT — 2026-11-29. No position, by design.
+3	Read the owner never re-derive	AGENTS/SHADE/STATUS.md	105	## 7. Cross-agent dependencies — read the OWNER, never re-derive
+3b	Kill path 1 stamp is 6/22	AGENTS/SHADE/CLAUDE.md	67	(Currently YELLOW per 6/22 ladder
+3b	FABN red threshold 250bp	AGENTS/SHADE/CLAUDE.md	75	| Athene FABN spreads | <150bps | 150-250bps | >250bps |
+3b	Sign-leg window amendment stamp	AGENTS/SHADE/CLAUDE.md	99	prospective amendment registered 2026-10-12T16:53:12-04:00
+3b	WQ-756 A branch	AGENTS/SHADE/CLAUDE.md	102	WRAPPERS DOWN / MANAGERS UP — WQ-756 A
+3b	On fire executes the dig; no dig absent trigger	AGENTS/SHADE/CLAUDE.md	106	**Standing rule: no dig absent a trigger.**
+3b	Delaware Life ladder status	AGENTS/SHADE/STATUS.md	88	**Live — (0) MET, (4) EXECUTING**
+3b	W3 test row dated 11/30	AGENTS/SHADE/STATUS.md	98	**W3 deterioration test** (BROCK grades)
+3b	W2 ordering test standing	AGENTS/SHADE/STATUS.md	99	**W2 ordering test** (shared with BROCK)
+3b	F-SHADE-01 location and date	AGENTS/SHADE/research/L185_Q3_INSURER_READ_2026-11-06.md	262	## 11. Thesis-level falsifier F-SHADE-01
+3b	F-SHADE-01 test date	AGENTS/SHADE/research/L185_Q3_INSURER_READ_2026-11-06.md	266	**Test date 2027-03-31, on FY2026 filings**
+3b	F-SHADE-01 pointer only in STATUS	AGENTS/SHADE/STATUS.md	124	**F-SHADE-01 thesis falsifier written**
+3b	Predictions creation stamp	AGENTS/SHADE/thesis/PREDICTIONS.tsv	2	# Created 2026-11-06 under PROME/reports
+4	Charter stale domain/sources pointer	AGENTS/SHADE/CLAUDE.md	175	If future `domain/sources/` scaffolding is built, update this pointer.
+4	Files table header	AGENTS/SHADE/CLAUDE.md	177	## Files SHADE Maintains
+4	STATUS boot-read whole	AGENTS/SHADE/CLAUDE.md	129	1. **Read `STATUS.md` WHOLE**
+4	STATUS top line stale at 11/6 close	AGENTS/SHADE/STATUS.md	46	grade was NOT MET at the 11/6 close (read 11/6, dated reading)
+4	Glued words in section 3	AGENTS/SHADE/STATUS.md	71	FiveQ2AMAPS positions$13.515B namedfloor
+4	Glued words in section 10	AGENTS/SHADE/STATUS.md	134	cross-check COMPLETE10/12** (Notes4/16/17); AMAPSfloor
+4	REFERENCE declared by-section	AGENTS/SHADE/REFERENCE.md	3	READ IT BY SECTION, NEVER WHOLE
+4	Symmetric read-write pairing	AGENTS/SHADE/CLAUDE.md	123	Read→write pairings: STATUS (read 1 → write 6)
+4	Session delta lives in research	AGENTS/SHADE/CLAUDE.md	154	the session delta lives in `research/`; STATUS carries only the VERDICT
+5	crc32 rotation pointer	AGENTS/SHADE/STATUS.md	39	crc32 `38f4414b`, `tail -n +5`
+5	Verify rotation by recomputing crc	AGENTS/SHADE/CLAUDE.md	163	Verify a rotation by recomputing the crc32 of the archived copy
+5	Sign leg directional	AGENTS/SHADE/CLAUDE.md	96	Sign leg is DIRECTIONAL, not relative
+5	Dated reading not standing state	AGENTS/SHADE/CLAUDE.md	103	THE SIGN LEG IS A DATED READING, NOT A STANDING STATE
+5	LIQUID owns HY series	AGENTS/SHADE/CLAUDE.md	98	LIQUID owns the HY OAS SERIES and its readings
+5	Sign leg not BROCK wrapper half	AGENTS/SHADE/CLAUDE.md	105	SIGN LEG ≠ BROCK's WRAPPER HALF
+5	T-SHADE-01 not the environment band	AGENTS/SHADE/CLAUDE.md	108	IS NOT THE SAME SYSTEM AS THE HY OAS ENVIRONMENT BAND
+5	CCC ratios registered by neither	AGENTS/SHADE/STATUS.md	109	SHADE registers neither.
+5	Guards: 12x retracted; post-pause guard retired	AGENTS/SHADE/STATUS.md	42	12× leverage RETRACTED, filing says 5.1×
+5	Post-pause flow guard retired 11/18	AGENTS/SHADE/STATUS.md	42	Guard (1) "no post-pause flow figure" RETIRED 11/18
+5	Four denominators	AGENTS/SHADE/REFERENCE.md	193	FOUR DENOMINATORS ARE IN CIRCULATION FOR DELAWARE LIFE
+5	Peer-relative sub-row	AGENTS/SHADE/MEMORY.md	31	A funding-spread threshold needs a peer-relative sub-row.
+5	board_log searched never read	AGENTS/SHADE/CLAUDE.md	140	a SEARCH, never a Read
+5	NEXUS fold only on change	AGENTS/SHADE/CLAUDE.md	162	`NEXUS_BRIEF.md` fold — only on change, and then THE SESSION'S LAST
+5	TRADE creates no new consequence	AGENTS/SHADE/TRADE.md	9	this page creates no new consequence
+6	SPAWN PROTOCOL section	AGENTS/SHADE/CLAUDE.md	119	## SPAWN PROTOCOL
+6	BOTTOM LINE dated 11/29 night	AGENTS/SHADE/STATUS.md	142	[2026-11-29 night] Nothing moved
+6	W3 channel 3 not reversed	AGENTS/SHADE/STATUS.md	32	**NOT REVERSED, final:** FABN −$1.3B (kill needs >0)
+6	NEXUS brief STATUS pin	AGENTS/SHADE/NEXUS_BRIEF.md	5	**STATUS commit:** `2835f9834d`
+7	REFERENCE 10b predictions ask still OPEN	AGENTS/SHADE/REFERENCE.md	90	Seed a light `PREDICTIONS.tsv` — confidences AT REGISTRATION.
+7	WQ-678 Changelist B deferred	AGENTS/SHADE/STATUS.md	129	WQ-678 Changelist B** (9 optional charter trims C66–C74
+7	PROME packet on S&P outlook line	AGENTS/SHADE/inbox/2026-11-30_from-PROME_softbank-sp-read-at-source.md	1	PROME -> SHADE: SoftBank and S&P

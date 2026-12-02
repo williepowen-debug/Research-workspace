@@ -1,126 +1,137 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L3/H. Trigger: FIRED on date and every content leg; whole refresh owed. Detail: `runs/2026-11-16_PR10/reader_C2.md` § SHADE (e).
-
-> **November 7 bounded reply integration:** WQ-473/474 definitions retain conditional DLIC classifier and diagnostic-only R/T limits. Thesis-level falsifier F-SHADE-01 now recorded in November 6 report section 11: March 31 FY2026 test, stress-environment gate and all-three-leg conjunction. This accepts presence/write-back, not authority or substantive test validation. Other prediction/conditioned-flat and memory debt not rechecked. No repeat missing-thesis-falsifier request. Remaining owner surfaces and whole comprehension of new definitions precede ratio-guard changes; no new grade or re-score. Evidence/limits: `runs/2026-11-07_REPLY_INTEGRATION.md`. Prior body vintage and grade unchanged.
-
-> **Δ 2026-11-02 — bounded Production Review; cutoff c61f89016 (2026-11-02 11:00:06 -05:00):** L781 ruled definitions encoded Oct29: DLIC ceiling 28.68% NOT RED conditional on L1; without L1 INDETERMINATE. SHADE-R/T diagnostics computed, never TSR or threshold signals. Prediction/flat-trade/falsifier disposition and memory rotation debt still owner-carried past Oct23; next authorized session before Q3 cluster. T-SHADE-01 last assessment Oct15 NOT MET; no new dig. Grade L3/H retained. Supersedes prior delta claims only on these inspected facts; whole Profile vintage/body and trigger unchanged, no full firming. Evidence: `runs/2026-11-02_PRODUCTION_REVIEW_READER_B.md`.
-
-<!-- INSTALLED 2026-09-17 by DAEDALUS (PR#6 profile-refresh queue, resolve_by 9/15 passed). Mode-A: reader draft + independent locator verification (evidence: profiles/REFRESH_2026-09-17_VERIFY_P3_SAM_SHADE.md — verification table, totals, missed-🔴 list). Prior body (vintage from the old header) preserved verbatim at profiles/_prior/SHADE_PRIOR_2026-09-17.md. -->
-
-> **⚠️ STALE — trigger verified 2026-10-21:** named calendar/content/owner-state trigger fired; see the per-desk trigger table in PR8. Backlog disposition checkpoint October 25; accepted whole-refresh order/scope (~October 29 cohort where assigned) and prior body vintage unchanged. Current verified delta: PREDICTIONS.tsv and declared-flat TRADE surface remain absent; owner renewed target to October 23 after October 8 lapse, adding thesis-falsifier-or-reasoned-charter-disposition. MEMORY 31944 B, rotation_due=1. T-SHADE-01 first prospective October 15 grade NOT MET; no dig follows. Profile FIRED on owner stamp and intake changes. Source/evidence: `upgrades/PRODUCTION_REVIEW_2026-10-21.md` and its named reader companion. This annotation supersedes conflicting current-state claims below only on these inspected facts; no whole-profile refresh or grade change is established by the annotation.
 # Agent Profile — SHADE
 
-**Profile vintage:** 2026-09-17 (Mode-A: reader draft P3 + independent locator verification; installed by DAEDALUS)
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-**Built by:** DAEDALUS · **Date:** 2026-09-17 · **Comprehension method:** solo full-core read (P3 reader) + independent second-reader locator verification.
-**Sources read:** `CLAUDE.md` (whole, 170 ln) · `STATUS.md` (whole, 150 ln) · `SCRATCH.md` (whole) · `MEMORY.md` (section map) · `REFERENCE.md` (§8, §10b, section map) · `NEXUS_BRIEF.md` · `MAINTENANCE.md` (top) · `board_log.tsv` · `registry/corrections_receipts.tsv` · `instruments/FABN_SUPPLY_ADJUSTED_CANARY_SPEC_2026-08-13.md` · `research/` + `domain/sources/` + `sources/` listings · `inbox/WALTER/` listing · `2026-08-04_athene-q2-m11-grade-card.md`
-**Staleness:** 45-day clock from the Profile vintage above (refresh at ≥45 days) OR earlier when ANY ONE of these fires — (a) a file matching `AGENTS/SHADE/*PREDICT*` or `AGENTS/SHADE/**/PREDICTIONS.tsv` exists (the standing L4 trigger — still unfired); (b) `AGENTS/SHADE/STATUS.md:3` `**Last Updated:**` advances past 2026-08-28; (c) `ls AGENTS/SHADE/inbox/WALTER/*.md | wc -l` returns anything other than **14** (the desk booted and drained, wholly or partly); (d) hard floor **2026-11-01**.
-*(The prior profile's floor of 2026-09-15 has PASSED — this profile is the response to it.)*
-
-> A Profile is DAEDALUS's **durable understanding** of a heavy agent — the map of the labyrinth. Section-tasks read the relevant slice of THIS, not the raw agent. Compressed but faithful; never a substitute for reading the actual file when applying a change.
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `CLAUDE.md`, `STATUS.md`, `TRADE.md`, `thesis/PREDICTIONS.tsv`, `SCRATCH.md` (body), the open PROME inbox packet (head) · by head and structure: `MEMORY.md`, `REFERENCE.md` (section list, §10b), `MAINTENANCE.md` (entry list, newest entry), `NEXUS_BRIEF.md`, `LAST_COMPLETION.md`, `instruments/` (both headers), `research/L185_Q3_INSURER_READ_2026-11-06.md` §11, `domain/sources/` 01, 05, 08 headers, `sources/athene_statutory_2026-06-15/MANIFEST.md` header, `PROME/registry/READS.tsv` (desk column) · listed only: `archive/`, `inbox/` and `inbox/WALTER/` (open and processed), `outbox/`, `research/`, `sources/`, `board_log.tsv` (line count)
+**Staleness:** refresh when ANY fires — (1) the charter's `## ` section list changes (fingerprint at cutoff `f8a9292f`); (2) the boot whole-read set changes (at cutoff: `STATUS.md`, `SCRATCH.md`, `MEMORY.md`; `REFERENCE.md` on demand by section); (3) `TRADE.md` disappears or loses its DECLARED FLAT banner, or the `thesis/` file set changes (at cutoff: `PREDICTIONS.tsv` only); (4) a READS row with desk SHADE appears in `PROME/registry/READS.tsv` (at cutoff: none) · day clock: 60 days.
+*Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)/AGENTS/SHADE" && (grep '^## ' CLAUDE.md | md5sum | cut -c1-8; grep -oE '^[0-9]+\. \*\*Read `[^`]+`' CLAUDE.md | tr '\n' ' '; echo; grep -c 'DECLARED FLAT' TRADE.md 2>&1; ls thesis/ | tr '\n' ' '; echo; awk -F'\t' '$2=="SHADE"' ../../PROME/registry/READS.tsv | wc -l)`
 
 ---
 
-### 1. Identity
+## 1. Identity
 
-PE-owned life-insurer / captive-reinsurance forensics — the *shadow insurance system*: affiliated reinsurance, offshore captives, synthetic surplus, FABN/FHLB funding, AMAPS/CFO rated wrappers, Egan-Jones ratings machinery, AG 55 / NAIC / SVO. **Class:** Market (`FLEET_MAP.tsv` SHADE row). **Core question** (`CLAUDE.md:9`): *when private-credit stress enters an insurance wrapper, does it become hidden leverage, funding fragility, or forced capital pressure?*
+| Field | Value | Evidence |
+|---|---|---|
+| Domain | PE-owned life insurers: captive and affiliated reinsurance, offshore entities, statutory forensics, FABN/FHLB funding, NAIC/SVO and rating machinery | `CLAUDE.md:4`, `:24-30` |
+| Core question | When private-credit stress enters an insurance wrapper, does it become hidden leverage, funding fragility, or forced capital pressure? | `CLAUDE.md:9` |
+| Class | Market (FLEET_MAP row: L4 / M, scored 2026-12-02) | `FLEET_MAP.tsv` |
+| Boundary | BROCK owns fund, BDC and gate facts; SHADE adds the insurer balance-sheet, regulatory and funding consequence, cited `[CONF BROCK date]` | `CLAUDE.md:15-22` |
+| Primary target | Apollo/Athene; single firing vector is Delaware Life (single-name) | `CLAUDE.md:57`; `STATUS.md:6` |
+| Routing | To BROCK, LIQUID, REGINALD, NEXUS/PROME; reads owners, never re-derives | `CLAUDE.md:168-172`; `STATUS.md:105` |
+| Live state at cutoff | 🟠 structural/latent; T-SHADE-01 NOT MET at the 11/27 close; composite 20/30; TRADE declared flat | `STATUS.md:6`, `:66`; `TRADE.md:3` |
+| Last desk session | 2026-11-29 23:14 ET (`2835f9834d`) | `STATUS.md:3` |
 
-**Transmission:** signals to BROCK / LIQUID / REGINALD / NEXUS+PROME (`CLAUDE.md:147-151`); reads those desks as owners rather than re-deriving (`STATUS.md:111-123`). **Spawnable by:** PROME / Will. **SHADE-canonical owner of insurer-exposure figures**; the BROCK boundary is a four-row table at `CLAUDE.md:15-22`.
+## 2. File anatomy
 
-One line: *the desk that asks whether stressed credit is being made to look contained by an insurance balance sheet.*
+Tracked at cutoff: 451 files, 5,278,572 B (`git ls-tree -r -l 46bee4f26c AGENTS/SHADE/`). No `scripts/` folder: the desk's code lives in `research/`.
 
-### 2. File anatomy (where the richness lives)
+| Folder | Files | Bytes | Holds |
+|---|---:|---:|---|
+| (root) | 13 | 466,969 | `CLAUDE.md` 28,676 B, 191 lines; `STATUS.md` 22,250 B, 144 lines (68% of 32,550 B); `SCRATCH.md` 4,011 B; `MEMORY.md` 23,123 B; `REFERENCE.md` 44,173 B (over the cap, declared by-section); `MAINTENANCE.md` 63,453 B; `NEXUS_BRIEF.md` 16,347 B; `TRADE.md` 2,536 B; `board_log.tsv` 213,065 B, 313 rows; legacy `LAST_COMPLETION.md` (10/15), `OPEN_THREADS_2026-07-09.md`, `ARCH_REPORT_2026-06-26.md`, the 8/4 Athene grade card |
+| thesis/ | 1 | 3,146 | `PREDICTIONS.tsv`: SHD-01..03 |
+| research/ | 57 | 1,022,276 | per-session records (newest `SUNDAY_NIGHT_W3_CH3_FHLB_COLLATERAL_2026-11-29.md`); L673 close snapshots (JSON); NPORT crawlers (`.py`); `L781_scripts/` classifier for DLIC Schedule D |
+| instruments/ | 2 | 28,250 | FABN supply-adjusted canary spec (8/13, "REGISTERED, NOT YET GRADED"); Key Ratios #2/#4 adopted letter (WQ-473 A / WQ-474 A) |
+| domain/ | 8 | 221,650 | `domain/sources/01-08` KB reports, `LAST_REVIEWED: 2026-03`, stale-flagged |
+| sources/ | 31 | 1,322,143 | Athene statutory text with `MANIFEST.md` (6/15); 10/12 freshness, gap-investigation and primary-gap receipts (AG55 PDF and template) |
+| inbox/ | 286 | 842,172 | **17 open at cutoff:** 1 PROME packet (11/30 SoftBank/S&P) + 16 WALTER cards (11/30 to 12/02); rest processed |
+| outbox/ | 16 | 69,585 | packets and receipts to PROME, HENRY, BROCK (7/09 to 10/13); `delivered/` holds only `.gitkeep` |
+| archive/ | 36 | 1,297,784 | crc-stamped STATUS rotations (eight `STATUS_ROTATED_SECTIONS_*`, two `PRE-ROTATION`), MEMORY rotations, prior T-SHADE-01 letter, `tmp_aaia_extract/` |
+| registry/ | 1 | 4,597 | `corrections_receipts.tsv` |
 
-162 tracked files (`git ls-files AGENTS/SHADE/ | wc -l`) — a **small, dense** tree, the opposite shape from SAM. Cluster mass: `inbox/` 85 · `research/` 20 · `archive/` 18 · root `.md` 11 · `sources/…` 9 · `domain/sources/` 8 · `outbox/` 8 · `instruments/` 1 · `registry/` 1.
+*Changed since the prior body:* `thesis/PREDICTIONS.tsv`, `TRADE.md` and the Key Ratios adopted letter now exist; STATUS fell from 32,462 B to 22,250 B.
 
-| File / cluster | Holds | Bytes | Richness |
-|---|---|---|---|
-| `CLAUDE.md` (170 ln) | identity, BROCK boundary table `:15-22`, 5 key ratios `:32-37`, Athene target block `:39-46`, **4 independent kill paths `:48-52`**, environment threshold band `:54-62`, 🆕 **§REGISTERED TRIGGERS / T-SHADE-01 `:64-87`**, historical precedents `:91-96`, symmetric boot↔closeout `:98-145` | 22,082 | **durable method + the desk's only registered trigger** |
-| `STATUS.md` (150 ln) | **the canonical live surface.** §0 where-everything-is + the rotation receipt `:12-26` · §0l live rails `:30-43` · §1 top-line `:47-51` · **§3 signal dashboard with a 5-pt stackable handle + Independence column `:55-78`** · §4 transmission map incl. 🆕 stage 4b `:81-85` · §6 forward regulatory calendar + the Delaware Life escalation ladder `:89-102` · §7 cross-agent deps `:111-123` · §10 owed list `:127-140` · **BOTTOM LINE `:146-150`** | **32,462 = 100% of budget** | live state; **rotate-tier** |
-| `REFERENCE.md` (201 ln) | **the cold half, born 2026-08-28.** §2 carried figures `:11` · §2Q Delaware Life Q2 statutory `:156` · §2Q-bis the four-denominator warning `:189` · §3D per-vector evidence `:100` · §3R per-vector one-liners `:172` · §4 full transmission map `:137` · §5 watchlist `:40` · §6M standing monitor rows `:123` · §8 active questions (10) `:56` · §9 retired rails `:73` · **§10b DAEDALUS maturity asks `:84`** | 36,669 | **NOT boot-read; consulted by section before citing any figure** (`CLAUDE.md:111`) |
-| `SCRATCH.md` (88 ln) | **canonical session handoff** — CHANGES SINCE / WHAT I DID / 🔴 NEXT SESSION (`:31`, 13 dated priority-ordered items) / open threads / mail state | 10,288 | handoff |
-| `MEMORY.md` (111 ln) | BROCK boundary, source-quality caveats, forensic-discipline lessons, the peer-relative-spread canary `:32`, a rotated-lessons one-line index `:56`, per-session lesson blocks | **31,745 = 98% of budget** | learning; **rotate-tier** |
-| `MAINTENANCE.md` (186 ln) | structural-change log; the 8/28 entry `:7-14` records an Amendment-10 self-violation `:13` and a stamp defect `:14`, both caught and repaired | 46,312 | architecture record |
-| `NEXUS_BRIEF.md` (32 ln) | board-facing synthesis; folded LAST per Amendment 10 `:3` | 13,145 | cross-agent |
-| `research/` (**20 files** — 15 `.md` + 2 `.py` + 3 `.json`) | per-thread deep work: ATHENE_FABN_MATURITY_LADDER + `AGF_NPORT_crawl_2026-06-22.py`/`.json` · FABN_PEER_SPREAD_NPORT `.py`/`.json` + the 8/28 RERUN + RUNLOG · DELAWARE_LIFE ×4 · ATHENE_FUNDING_MIX · BMA_EGAN_JONES · COMBINED_INSURER_SINK_WELD2 · ARCC pre-registration · INSURER_LENDER_DOUBLE_JEOPARDY · the 8/13 news-sweep pair | — | **crown jewels + the only executable code on the desk** |
-| `instruments/FABN_SUPPLY_ADJUSTED_CANARY_SPEC_2026-08-13.md` | **new anatomy.** A pre-registered instrument spec (S1/S2/S3), `:3` `State: REGISTERED, NOT YET GRADED`, with an explicit companion-not-replacement constraint | — | pre-registration discipline |
-| `domain/sources/01-08` | 8 deep KB reference reports (PE nexus → captive/XOL → statutory reserves → liquidity transmission → filing forensic manual → Apollo fee dependency → FABN wall → Egan-Jones) | — | KB library, **Mar'26 vintage, stale-flagged at `STATUS.md:8`** |
-| `sources/athene_statutory_2026-06-15/` (9) | raw statutory text (AANY/ALIRT/ALRE) + `MANIFEST.md` | — | primary-filing chain (SKIP for grading) |
-| `registry/corrections_receipts.tsv` | **new anatomy** — R1 corrections receipts; exactly 1 data row (`COR-20260828-03`, NO-OP) | — | protocol compliance |
-| `board_log.tsv` (**96 data rows** + v0.2 header) | WALTER signal-consumption ledger, `timestamp_read/signal_id/disposition/source/notes` | — | record |
-| `archive/` (**18 files**) | incl. the three **crc32-stamped** 8/28 pre-rotation files (STATUS 125,359 B crc `0502fd27`; SCRATCH 50,727 B crc `34385c68`; MEMORY 35,782 B crc `fdf1e872`) and `STATUS_section0_deltas_retired_2026-07-27.md` | — | **the fleet's cleanest byte-cap rotation receipt** |
-| `2026-08-04_athene-q2-m11-grade-card.md` | the M-11 dual-test grade card, **at agent root** (1 of 11 root `.md`) | — | ⚠️ still not in any ledger |
-| `outbox/` (7 + `delivered/.gitkeep`) · `inbox/` (**85**) | delivery memos to PROME; `inbox/WALTER/` top-level **14 UNPROCESSED** · `inbox/WALTER/processed/` 47 · `inbox/processed/` 24 | — | see flag H1 |
-
-*Key question this answers:* live state → `STATUS.md`; **any figure before citing it** → `REFERENCE.md` §2/§2Q; what fires the dig → `CLAUDE.md:64-87`; what happened last session → `SCRATCH.md`; why the structure is this shape → `MAINTENANCE.md`.
-
-### 3. Per-dimension local representation
+## 3. Per-dimension local representation
 
 | Dimension | Where it lives | Form / local titling | Rich? |
 |---|---|---|---|
-| **Thesis structure** | `CLAUDE.md:48-52` (4 independent kill paths) + `STATUS.md:47-51` (top-line + SHADE-specific thesis) + `STATUS.md:81-85` / `REFERENCE.md:137` §4 (6-stage transmission map) | Kill paths are numbered and independent; the transmission map gained **stage 4b (distribution channel closes — the LIABILITY side)** on 2026-08-28 after an event the map had no rung for | **strong** |
-| **Convergence / scoring** | `STATUS.md:55-71` | 🆕 **"Convergence index (5-pt stackable handle)"** `:57` — 9 vectors, per-vector score, **Independence column with a shared-antecedent flag**, and a **composite over SHADE-owned independent roots only: 20/30** `:71`, plus a written guard against reading a single-name firing vector as cohort stress | **NOW CONFORMANT** — the handle the old profile recorded as missing |
-| **Invalidation / exit** | `CLAUDE.md:48-52` kill paths · `CLAUDE.md:64-87` **T-SHADE-01** · `STATUS.md:95` escalation ladder (markers 0-6) · `STATUS.md:101` C2 self-executing withdrawal test | T-SHADE-01 is a **two-leg conjunctive** trigger with a named `value_basis`, a *directional-not-relative* sign leg `:78`, a window-sensitivity guard `:79`, an ownership split `:80`, and a **counted fired-state: 4-for-4 NOT MET** `:82`. C2 is a **self-executing withdrawal** dated 2026-11-18 | **strong; the FIRED-triad ask is effectively answered in counted form** |
-| **Thresholds** | `CLAUDE.md:54-62` durable environment band · `STATUS.md:43` live tape · `REFERENCE.md:11` §2 carried figures | Durable-vs-live split with an **explicit do-not-confuse note** (`CLAUDE.md:87`): the environment band and T-SHADE-01's level leg *will disagree by construction* | **conformant (strong)** |
-| **Predictions** | **no ledger.** Named binaries live scattered: `PRED-006` with a confidence chain 65%→30% (`STATUS.md:98`), the canary spec `REGISTERED, NOT YET GRADED`, the 2026-11-18 C2 test (`:101`), the ladder's dated Q3 step (`:96`) | Dated, falsifiable, confidence-bearing — and **with no scoring surface**. Self-flagged 🔴 in three places | **MISSING — the single L4 blocker** |
-| **Cross-agent routing** | `CLAUDE.md:147-151` · `STATUS.md:111-123` · `NEXUS_BRIEF.md` | §7 is written as *"read the OWNER, never re-derive"*, with the **CCC channel reconciled to one-owner-each** `:115` and an explicit **independence bar** `:120` (both ratios read the same 787-obs series ⇒ agreement is arithmetic, not corroboration) | **strong** |
-| **Session handle** | `STATUS.md:146-150` | **BOTTOM LINE present**, dated, and it leads with the session's own instrument failures | **present** |
+| Thesis structure | `CLAUDE.md:66-70` Kill Paths (4 Independent); `STATUS.md` §1 `:46`, §4 `:80` (stages 1, 2, 3, 4, 4b, 5; full map `REFERENCE.md` §4) | Four independent kill paths plus a staged transmission map; no thesis file | Yes |
+| Convergence / scoring | `STATUS.md:50-66` §3 Signal dashboard | 9 vectors on a 5-point stackable handle with an Independence column; composite over #1–5 and #7 = 20/30; single-name guard | Yes |
+| Invalidation / exit | Kill paths `CLAUDE.md:66-70`; T-SHADE-01 `:86-106`; Delaware Life ladder `STATUS.md:88`; F-SHADE-01 in a research record | See §3b | Yes |
+| Thresholds | `CLAUDE.md:72-80` environment band; Key Ratios `:32-55` with the adopted letter in `instruments/` | Band and T-SHADE-01 level leg disagree by construction, stated at `:108` | Yes |
+| Predictions | `thesis/PREDICTIONS.tsv` | 3 rows: SHD-01 NO-VERDICT (11/16), SHD-02 HIT (11/18), SHD-03 OPEN to 12/31; confidence at registration; no Resolve_By column, dates in free-text Timeframe | Thin but resolving |
+| Trade surface | `TRADE.md` | DECLARED FLAT 11/29 with four existing-letter conditions that send a finding to TERRY | Present |
+| Cross-agent routing | `CLAUDE.md:168-172`; `STATUS.md:105-112` §7; `NEXUS_BRIEF.md` | "Read the OWNER, never re-derive"; CCC channel one owner each | Yes |
+| Session handle | `STATUS.md:140-142` BOTTOM LINE; `SCRATCH.md` | Plain-language dated bottom line; SCRATCH is the canonical handoff | Yes |
 
-### §3b. Invalidation-surface inventory (Falsification-Sweep canonical rows)
-
-⚠️ **SHADE has no thesis-class file. Its rails live in `CLAUDE.md` and `STATUS.md` §6, which is why `falsification_scan.py` reports "no surface this scan can see" for SHADE** — a scanner blind spot, **not** an L3 gap (verified independently at the artifact by both readers). Hand-derived inventory:
+## 3b. Invalidation-surface inventory
 
 | Surface (file) | Kills / flips what | Stamp (in-content) | Fired-state form |
 |---|---|---|---|
-| `CLAUDE.md:48-52` — the 4 independent kill paths | the whole SHADE thesis, four ways | path 1 `:49` carries `(Currently YELLOW per 6/22 ladder …)` — **the only stamp, and it is 6/22** | per-path colour + a named RED bar (FABN spread >250bp per `:57`, **or** a pulled/failed syndication) |
-| `CLAUDE.md:64-87` — **T-SHADE-01** wrapper-decoupling | arms the pre-registered statutory entity+fund dig (`STATUS.md:137`) | `**State 2026-08-28**` row `:85`; sign-leg reading row `:82` dated 8/13→8/28 | ❌ **NOT ARMED — ZERO legs, both freshly measured**; level leg HY OAS 263 = 17bp below bar; sign leg **4-for-4 NOT MET** |
-| `CLAUDE.md:54-62` — environment threshold band | the credit-environment read (not an arming condition) | none in-row; live values at `STATUS.md:43` | green/yellow/red per signal; explicit non-conflict note `:87` |
-| `STATUS.md:95` — **Delaware Life escalation ladder** (markers 0-6) | vector #1's escalation state | `**AMENDED 2026-08-28**` in-row | **🆕 marker (0) COUNTERPARTY/DISTRIBUTION — ✅ MET 2026-08-28** (Truist + Fifth Third paused), with a pre-registered false-positive reversion |
-| `STATUS.md:96` — Delaware Life Q3-2026 statutory | the ladder's **first DATED step** | `~2026-11-15` in the Date column | instruments named (Exhibit 1, SoO L15) differenced against the 1H-26 baseline |
-| `STATUS.md:98` — `PRED-006` MBA Q2 bar | the CRE/multifamily holdings leg | `~2026-09-mid` in the Date column; confidence chain **65% → 30%** | **≥ +$10.0B as printed**; graded jointly with `PRED-CREED-010`. ⚠️ **date window is NOW** |
-| `STATUS.md:101` — **C2 withdrawal test** | SHADE's own C2 claim — *self-executing against itself* | `2026-11-18` in-row | three-conjunct bar (peer penalty ≤+48bp AND S1 ≥$2.0B AND S2 ≥36.2%) ⇒ *"I withdraw C2 and record the quiet as informative health"* |
-| `STATUS.md:102` — **W2 ordering test** (shared with BROCK) | the bloc's instrument set | `Standing, no expiry` | a gated instrument firing before/with the non-gated one ⇒ **the bloc owes a RETRACTION, not a re-spec** |
-| `instruments/FABN_SUPPLY_ADJUSTED_CANARY_SPEC_2026-08-13.md:3` | kill-path 1's second reading | `**Dated spec:** 2026-08-13 · **State:** REGISTERED, NOT YET GRADED` | S1/S2/S3, no-bands rule; first graded reading at the Athene Q3 cluster (`STATUS.md:99`) |
-| `REFERENCE.md:56` §8 (10 active questions) | the research agenda, several with pre-stated expected results | section header only | item 7 CLOSED-with-verdict-retained; 8/9/10 OPEN; item 2 `:59` flagged *"No EDGAR screen exists"* |
+| `CLAUDE.md:66-70` Kill Paths | The insurer-wrapper thesis, four ways (FABN rollover, AG 55, Egan-Jones, war/macro) | `:67` "(Currently YELLOW per 6/22 ladder" (the only stamp; live colour is at `STATUS.md:72`) | Path colour; RED = FABN spread >250 bp or a pulled syndication (`:67`, `:75`); routed to TERRY per `TRADE.md:13` |
+| `CLAUDE.md:86-106` T-SHADE-01 | Arms the pre-registered statutory dig (STATUS §10 item 8, a→d) | `:99` "registered 2026-10-12T16:53:12-04:00"; `:102` WQ-756 A "Will 2026-11-26 12:41 ET" | Dated reading MET / NOT MET at a named close in STATUS Signal Status (`STATUS.md:6`) and §6 (`:89`); records in `research/L673_*`; on MET, the dig (`:106`) |
+| `CLAUDE.md:72-80` environment band | Credit-environment colour only, not an arming condition | none in-row; live values `STATUS.md:6`, `:74` | Green/yellow/red per signal |
+| `STATUS.md:88` Delaware Life escalation ladder | Vector #1 escalation, rungs (0)–(6), independent | in-row: "(0) … ✅ MET 8/28", "(4) … EXECUTING (Q3 Note 22, 11/18)" | Status cell "Live — (0) MET, (4) EXECUTING"; rungs 1, 2, 3, 6 route to TERRY (`TRADE.md:14`) |
+| `STATUS.md:98-99` W3 and W2 tests (shared with BROCK) | W3: the deterioration read; W2: the bloc's instrument set (retraction owed) | W3 row dated 2026-11-30; W2 "Standing" | W3 graded by BROCK; SHADE channel 3 NOT REVERSED (`:32`) |
+| `research/L185_Q3_INSURER_READ_2026-11-06.md:262-266` F-SHADE-01 | Withdraws "live transmission channel" for Athene; re-score proposal to PROME | `:262` "written 2026-11-06"; test date 2027-03-31; gate HY >300 bp on 30 sessions | Pointer only in `STATUS.md:124`; not in charter or `thesis/` |
+| `thesis/PREDICTIONS.tsv` | Each SHD row's Invalidation column | `:2` "# Created 2026-11-06" (no as-of scoreboard line) | Status cell HIT / NO-VERDICT / OPEN + Date_Resolved + Outcome |
+| `instruments/FABN_SUPPLY_ADJUSTED_CANARY_SPEC_2026-08-13.md` | Kill-path-1's supply-adjusted second reading (S1/S2/S3) | `:3` "**Dated spec:** 2026-08-13 · **State:** REGISTERED, **NOT YET GRADED**" | State token in the header |
 
-### 4. Deviations from standard (+ why)
+The scanner should also read `TRADE.md:3` (flat state) and `STATUS.md:3` (Last Updated) as clocks, not kill surfaces.
 
-- **No thesis file; the thesis is distributed across `CLAUDE.md` (kill paths) + `STATUS.md` §1/§3/§4.** *Equivalent, with one cost:* it is invisible to the fleet falsification scanner, which then prints a Market-class gap over a desk that has rails. Fix is a scanner/registry fix, not a SHADE restructure.
-- **Hot/cold split into `STATUS.md` + `REFERENCE.md` with a crc32-stamped verbatim archive.** *Better than standard* — 125,359 B → 32,462 B with a byte-exact reproduction recipe written into the receipt (`STATUS.md:20`). This is the form to copy fleet-wide.
-- **`SCRATCH.md` as the canonical handoff, `LAST_COMPLETION.md` demoted to legacy** (`CLAUDE.md:167`). *Equivalent.*
-- **Read→write pairing declared as one symmetric sequence** (`CLAUDE.md:102`): STATUS read 1 → write 6, SCRATCH read 2 → write 8, MEMORY read 3 → prune 9, NEXUS_BRIEF write 11a LAST. *Better* — makes the closeout auditable against the boot.
-- **A trigger registered with an ownership split rather than a copied series** (`CLAUDE.md:80`). *Better* — SHADE reads LIQUID's HY OAS and owns only the firing decision, which is exactly the anti-fork form.
-- **Predictions absent while resolution behaviour is present.** *Debt, and DAEDALUS's own promotion logic said so*: SHADE was promoted L2→L3 on behaviour rather than shelves (`REFERENCE.md:86`). The debt is one file.
-- **`domain/sources/` exists but `CLAUDE.md:154` still says "If future `domain/sources/` scaffolding is built, update this pointer."** *Pure debt* — a stale pointer in the charter (flag H4).
+## 4. Deviations from standard
 
-### 5. Load-bearing context / DO NOT TOUCH
+| Deviation | Verdict | Evidence |
+|---|---|---|
+| No thesis file; thesis is the charter's kill paths plus STATUS §1, §3, §4 | Equivalent, but the thesis falsifier F-SHADE-01 sits in a research record reached only by a STATUS pointer | `STATUS.md:124`; `research/L185…:262` |
+| Charter never names `TRADE.md`, `thesis/PREDICTIONS.tsv` or F-SHADE-01; Files table lists neither | Debt (stale charter anatomy) | `CLAUDE.md:177-188` |
+| Charter §Source Documents still says "If future `domain/sources/` scaffolding is built"; it exists | Debt (stale pointer, carried from the prior body) | `CLAUDE.md:175` |
+| No READS rows for SHADE although STATUS, SCRATCH and MEMORY are whole boot reads | Debt; PROME commits READS | `CLAUDE.md:129-131`; READS desk column, 0 rows |
+| `PREDICTIONS.tsv` has no Resolve_By column; resolve dates are free text | Debt | `PREDICTIONS.tsv:3` |
+| STATUS §1 top-line still cites the 11/6 close while the header carries 11/25 and 11/27 | Debt (stale line) | `STATUS.md:46` vs `:6` |
+| Glued words in STATUS §3 and §10 ("FiveQ2AMAPS positions$13.515B namedfloor") | Debt against the root Output Canon | `STATUS.md:71`, `:133-134` |
+| 17 inbox items open since the last session (11/29) | Debt (currency) | inbox listing |
+| `REFERENCE.md` over the read cap, declared on-demand by section | Equivalent, declared | `CLAUDE.md:132`; `REFERENCE.md:3` |
+| Symmetric read→write boot/closeout pairing | Better | `CLAUDE.md:123` |
+| Session delta in `research/`, STATUS keeps verdict and live rails | Better; this is what holds the byte budget | `CLAUDE.md:154`; `STATUS.md:21` |
+| No desk check scripts; closeout uses root `read_cap_check.py` | Equivalent | `CLAUDE.md:163` |
 
-1. **The 8/28 crc32 rotation receipts** (`STATUS.md:20-21`) — `tail -n +8` reproduces the pre-rotation STATUS byte-for-byte. Never edit the archived copies; the crc is the proof.
-2. **T-SHADE-01's sign leg is DIRECTIONAL, not relative** (`CLAUDE.md:78`) and **is a DATED READING, not a standing state** (`CLAUDE.md:81`) — any level-leg crossing obliges a **fresh** close-based read before the trigger state is restated. Do not collapse it into a relative spread.
-3. **The window-sensitivity guard** (`CLAUDE.md:79`): the *relative* spread flips sign with the start date (+1.04pp from 8/3 vs −0.88pp from 7/31, same end date). Never quote it without its window.
-4. **T-SHADE-01's sign leg ≠ BROCK's wrapper half** (`CLAUDE.md:83`) — BROCK's additionally requires HY widening, CCC-led. One can flip with the other unmoved.
-5. **HY OAS series ownership is LIQUID's; SHADE keeps no parallel series and no parallel sustain count** (`CLAUDE.md:80`, `STATUS.md:114`).
-6. **CCC ratios: SHADE registers NEITHER** (`STATUS.md:115-120`). `CCC/HY` → REGINALD `VX-REG-18.04`; `CCC/BB` → BROCK `KB-BRK-221`. **The independence bar never lifts** — both read the same 787-obs series (`:120`), so agreement is arithmetic.
-7. **The retracted 12× leverage figure stays retracted — the filing says 5.1×** (`STATUS.md:38` guard 2).
-8. **No post-pause flow figure exists** (`STATUS.md:38` guard 1); *"regulatory margin call"* and *"flows going the wrong way"* are the relayer's words, stripped by WALTER, and are on **no SHADE surface**.
-9. **Four denominators circulate for Delaware Life; concentration swings ~9pp on the choice** (`REFERENCE.md:189` §2Q-bis). Quote the **pair** (dollars up 2.75%, share down 2.85pp), never one leg.
-10. **Peer-relative spread sub-row** — an absolute T+123 green can mask a cohort-widest +43-48bp penalty. Codified at `MEMORY.md:32`.
-11. **Standing rule: no dig absent a trigger** (`CLAUDE.md:84`). The statutory dig is deploy-on-trigger, ordered a→d (`STATUS.md:137`).
-12. **The BROCK boundary and `[CONF BROCK date]` citation form** (`CLAUDE.md:22`); do not maintain a duplicate BROCK dashboard.
-13. **Statutory provenance tree** (`sources/athene_statutory_2026-06-15/MANIFEST.md`) and the reusable EDGAR/NPORT crawlers (`research/AGF_NPORT_crawl_2026-06-22.py`, `research/FABN_PEER_SPREAD_NPORT_2026-07-27.py`) — the desk's unique forensic capability.
-14. **Session delta lives in `research/`; STATUS carries only the verdict and the live rails** (`STATUS.md:26` standing rule ①). This is what stops §0 accreting; it is the rule that made the byte fix hold.
+## 5. Load-bearing context / DO NOT TOUCH
 
-### 6. Maturity snapshot
+1. **crc-stamped verbatim rotations.** Each archived STATUS block carries a crc32 and a `tail -n +N` offset; verify by recomputing, never by the banner (`STATUS.md:4`, `:39`; `CLAUDE.md:163`). Never edit archived copies.
+2. **T-SHADE-01 letter.** The sign leg is directional, not relative (`CLAUDE.md:96`); it is a dated reading, never a standing state (`:103`); the window-sensitivity guard (`:97`); the 10/12 prospective window with no retrofit (`:99-100`); the WQ-756 A branch (`:102`). All are ruled text.
+3. **Ownership split:** LIQUID owns the HY OAS series and its readings; SHADE keeps no parallel series or sustain count (`CLAUDE.md:98`; `STATUS.md:108`). X1 and T-SHADE-01 stay two named tests (WQ-644 A, `STATUS.md:108`).
+4. **T-SHADE-01's sign leg ≠ BROCK's wrapper half** (`CLAUDE.md:105`); **T-SHADE-01 ≠ the HY environment band** (`:108`). Cite each by name.
+5. **CCC ratios: SHADE registers neither;** agreement between the two is arithmetic (`STATUS.md:109`).
+6. **Live guards:** 12× leverage retracted (filing says 5.1×); n=2 distributors, "paused" ≠ terminated, refutation pre-registered; never quote S2 without S1 (`STATUS.md:42`).
+7. **Four Delaware Life denominators** — quote the pair (`REFERENCE.md:193`).
+8. **Peer-relative sub-row on funding spreads** (`MEMORY.md:31`).
+9. **No dig absent a trigger** (`CLAUDE.md:106`; `STATUS.md:135`).
+10. **BROCK boundary and `[CONF BROCK date]` form;** no duplicate BROCK dashboard (`CLAUDE.md:22`).
+11. **Key Ratios #2 and #4 adopted letter:** "transcribe, never improve"; any change is Will-gated (`instruments/KEY_RATIOS_2_4_ADOPTED_LETTER.md:5`; `CLAUDE.md:34`, `:51`).
+12. **board_log.tsv is searched with grep, never read** (over the cap; a truncated read drops the newest rows) (`CLAUDE.md:140`).
+13. **NEXUS_BRIEF fold only on change, and then last** (`CLAUDE.md:162`).
+14. **TRADE.md creates no consequence;** its conditions cite existing letters only (`TRADE.md:9`). Do not add thresholds there.
+15. Statutory provenance tree (`sources/athene_statutory_2026-06-15/MANIFEST.md`) and the NPORT crawlers in `research/`.
 
-Grades and classification live in `AGENTS/DAEDALUS/FLEET_MAP.tsv` (SHADE row). Work queue → `upgrades/SHADE_CARD.md`; the desk mirrors the asks itself at `REFERENCE.md:84-92` (§10b).
+*Old items now dead:* "No post-pause flow figure exists" guard — retired 11/18 (`STATUS.md:42`). Every line number in the prior body's list has moved; items 1–6, 9–10 and 14 of the old list survive under the citations above.
 
-Of the three L2→L3 asks recorded 2026-07-27: **#3 (STATUS compress) ✅ DONE 2026-08-28** (`REFERENCE.md:92`) under a harder constraint than asked; **#2 (standing FIRED-triad) effectively answered** in counted form at `CLAUDE.md:82` (*4-for-4*) though `REFERENCE.md:91` still marks it 🔴 OPEN; **#1 (`PREDICTIONS.tsv` with confidences at registration) 🔴 OPEN and untouched across six sessions** by the desk's own count (`SCRATCH.md:42`, `REFERENCE.md:90`). That one file is the whole L4 path.
+## 6. Maturity snapshot
 
-### 7. Open questions / comprehension gaps
+Grade lives in `FLEET_MAP.tsv` (SHADE row: L4 / M, 2026-12-02). Where a grader reads each leg:
 
-1. **Why hasn't SHADE booted since 2026-08-28?** Zero self-authored commits in the review period; the last three real sessions were Will-directed or PROME-orchestrated. Correct watch-agent cadence for a latent-vector desk, or a scheduling gap? **NOT-ADJUDICATED** from inside SHADE's tree.
-2. **`PRED-006`'s MBA Q2 window (~2026-09-mid) is now.** Whether the print has landed is **CANNOT-EVALUATE** without an external source.
-3. **Is the FIRED-triad ask (#2) actually still open?** `CLAUDE.md:82` carries a counted standing form; `REFERENCE.md:91` still says 🔴 OPEN. One of the two is stale (flag H6).
-4. **How light should the predictions ledger be?** A full directional calibration scoreboard is lower-value for a watch agent than for a directional one. The risk of over-building is real; the risk of the current state is that **every session adds an ungraded binary** (`STATUS.md:135`).
-5. **Does NEXUS actually consume SHADE's brief?** The brief exists and is folded last, correctly. Whether it is read is outside SHADE's tree. **NOT-SEEN.**
+| Leg | Read |
+|---|---|
+| L0 skeleton | `CLAUDE.md` §SPAWN PROTOCOL `:119-164` |
+| L1 live state and judgment | `STATUS.md:3`, `:6`, BOTTOM LINE `:140-142`; §1 `:46` (stale) |
+| L2 accruing record | `thesis/PREDICTIONS.tsv`; `research/` records; `board_log.tsv` row count; `REFERENCE.md` §2 |
+| L3 convergence | `STATUS.md:50-66` |
+| L3 exit rules | `CLAUDE.md:66-70`, `:72-80`, `:86-106` |
+| L3 predictions resolving | `PREDICTIONS.tsv:4-6` Status column |
+| L3 dated falsification | F-SHADE-01 `research/L185…:262-266`; T-SHADE-01 dated reads `STATUS.md:6`, `:89` |
+| L4 trade leg | `TRADE.md:3`, `:9-17` |
+| L4 signals flowing | `NEXUS_BRIEF.md:5`; W3 channel 3 to BROCK `STATUS.md:32`; TERRY no-card notes (TERRY's tree) |
+| L5 currency | open inbox count; READS rows; `STATUS.md:46` against `:6` |
 
----
+Upgrade card: `upgrades/SHADE_CARD.md` (not opened this pass).
+
+## 7. Open questions / comprehension gaps
+
+- **Inbox count disagrees with FLEET_MAP.** At the cutoff I count 16 WALTER cards plus 1 PROME packet (17 items); the FLEET_MAP row and the reader say 17 WALTER cards plus one PROME packet.
+- Not read: `research/` bodies (except F-SHADE-01 §11), `MAINTENANCE.md` beyond its entry list and newest entry, `MEMORY.md` beyond lines 30–34, `REFERENCE.md` beyond §10b and headers, `NEXUS_BRIEF.md` past its header, `outbox/` bodies, WALTER cards, archives. `upgrades/SHADE_CARD.md` not opened.
+- TERRY's no-card notes (11/18, 11/26) were not re-read; the L4 signals leg relies on the reader's citations.
+- Whether `falsification_scan.py` now sees `thesis/PREDICTIONS.tsv` or F-SHADE-01 was not tested (no scripts run).
+- The FABN canary spec still says NOT YET GRADED while STATUS quotes S1 and S2 readings (`STATUS.md:72`, `:97`); whether a graded reading exists was not established.
+- REFERENCE §10b still lists the predictions ask as 🔴 OPEN (`REFERENCE.md:90`) after the ledger was built: a stale cold-half line, not checked further.
+- The open PROME packet asks SHADE to correct an "S&P negative outlook since March 2026" line; where that line lives was not traced.
+- WQ-678 Changelist B (nine optional charter trims) deferred, none applied (`STATUS.md:129`); contents not read.
