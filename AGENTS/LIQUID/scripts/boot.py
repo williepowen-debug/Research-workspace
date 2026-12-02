@@ -202,10 +202,16 @@ def _add_srf_total(t_v, t_d, t_err, m_v, m_d, m_err, total, agency):
     elif not ok(x_v, x_err):
         add("DOMESTIC", "SRF usage", "PARTIAL", "🟠",
             f"UNGRADEABLE — total RPONTTLD unavailable ({x_err}); {comp}; grade withheld")
+    elif all(ok(v, e) for _, v, _, e in legs) and abs(sum(v for _, v, _, _ in legs) - x_v) > 0.01:
+        # batch read advisory 1: legs that do not add to the published total are a vintage or series fault
+        add("DOMESTIC", "SRF usage", "UNGRADEABLE", "⚪",
+            f"total RPONTTLD ${x_v:.3f}B ≠ legs sum ${sum(v for _, v, _, _ in legs):.3f}B [{x_d}]; {comp}; grade withheld")
     else:
         m = "🔴" if x_v > 50 else "🟢"
+        xc = ("legs add to the total" if all(ok(v, e) for _, v, _, e in legs)
+              else "a leg is unavailable, total NOT cross-checked")
         add("DOMESTIC", "SRF usage", f"${x_v:.2f}B", m,
-            f"{usd(x_v - 50, 2, 'B')} vs the $50B line (above = 🔴, signal to REGINALD/HENRY/PROME) · total RPONTTLD (all legs); {comp}", x_d)
+            f"{usd(x_v - 50, 2, 'B')} vs the $50B line (above = 🔴, signal to REGINALD/HENRY/PROME) · total RPONTTLD (all legs), {xc}; {comp}", x_d)
 
 
 # ---------------------------------------------------------------------------
@@ -291,7 +297,9 @@ def above_zero_rate(sofr_pairs, iorb_pairs, m=30):
 
 
 def _range_tail(sid_pairs, err, year, mult=1.0):
+    global ERRORS
     if err or not sid_pairs:
+        ERRORS += 1                                   # batch read advisory 6: a failed pull is counted
         return " · range unavailable"
     r = ytd_range([(d, v * mult) for d, v in sid_pairs], year)
     return f" · {r}" if r else " · range unavailable"
@@ -573,10 +581,11 @@ def build_domestic():
             m, n = cls_sofr_iorb(spr)
             _sp, _se = fred_pairs("SOFR", 30)
             _ip, _ie = fred_pairs("IORB", 60)
-            if _se or _ie:
+            k, cnt = (0, 0) if (_se or _ie) else above_zero_rate(_sp, _ip, 30)
+            if cnt == 0:                              # batch read advisories 3 and 6
+                ERRORS += 1
                 n += " · base rate unavailable"
             else:
-                k, cnt = above_zero_rate(_sp, _ip, 30)
                 n += f" · above 0 on {k} of the last {cnt} date-matched sessions"
             n += f"  [date-matched: SOFR {sofr:.2f} − IORB {i_al:.2f}, both {d}]"
             if not exact:
@@ -738,6 +747,10 @@ def build_prices():
             continue
         p = d["price"]
         chg = d.get("change_pct")
+        if p is None or not math.isfinite(p):          # batch read advisory 2: missing data never prints green
+            ERRORS += 1
+            add(dash, label, "N/A", "⚪", f"UNGRADEABLE — vendor returned no finite price ({p})")
+            continue
         m, n = check(p)
         disp = f"{p:,.2f}" if (label in ("USD/JPY", "VIX") or p >= 1000) else f"${p:,.2f}"
         if chg is not None:
@@ -1180,7 +1193,7 @@ def hy320_run(tr):
 
 def selftest():
     """Validate the data files + fetch import (fail-loud parser test). Returns 0 pass / 1 fail."""
-    global LIQUID_DIR
+    global LIQUID_DIR, ERRORS, price_fetch
     ok = True
     print("  ✓ FORGE fetch.py import OK")   # module-load would have exited 2 otherwise
     for lbl, got, exp in [("WQ-444 run: 325,316 → 1", hy320_run([3.25, 3.16, 3.24]), 1),
@@ -1394,9 +1407,32 @@ def selftest():
         r = RESULTS[0]; RESULTS.clear()
         return r["display"], r["marker"]
     g076("B4 facility total graded on RPONTTLD; leg off-date, total missing, and the $50B line",
-         [srf(), srf(m_d="2026-12-01"), srf(total=(None, None, "down")), srf(total=(50.0, "2026-12-02", None)),
-          srf(total=(50.01, "2026-12-02", None))],
+         [srf(), srf(m_d="2026-12-01"), srf(total=(None, None, "down")), srf(t_v=49.897, total=(50.0, "2026-12-02", None)),
+          srf(t_v=49.907, total=(50.01, "2026-12-02", None))],   # legs add to the total (read adv 1 cross-check)
          [("$2.60B", "🟢"), ("UNGRADEABLE", "⚪"), ("PARTIAL", "🟠"), ("$50.00B", "🟢"), ("$50.01B", "🔴")])
+    def srf_note(**kw):
+        RESULTS.clear()
+        base = dict(t_v=2.501, t_d="2026-12-02", t_err=None, m_v=0.102, m_d="2026-12-02", m_err=None,
+                    total=(2.604, "2026-12-02", None), agency=(0.001, "2026-12-02", None))
+        base.update(kw)
+        add_srf_usage(**base)
+        r = RESULTS[0]; RESULTS.clear()
+        return r["display"], r["marker"], ("NOT cross-checked" in r["note"]), ("legs add to the total" in r["note"])
+    g076("B4 read adv 1: legs not adding to the total withhold the grade; a missing leg is named, not hidden",
+         [srf_note(t_v=50.0, m_v=10.0, total=(40.0, "2026-12-02", None)), srf_note(agency=(None, None, "down")), srf_note()],
+         [("UNGRADEABLE", "⚪", False, False), ("$2.60B", "🟢", True, False), ("$2.60B", "🟢", False, True)])
+    _e0 = ERRORS
+    _range_tail([], "synthetic down", "2026")
+    g076("read adv 6: a failed range pull is counted as a fetch error", ERRORS - _e0, 1)
+    _pf = price_fetch
+    try:
+        price_fetch = lambda tickers: {t: {"price": float("nan"), "asof": "2026-12-02"} for t in tickers}
+        RESULTS.clear(); _e0 = ERRORS
+        build_prices()
+        g076("read adv 2: a NaN price is UNGRADEABLE ⚪ and counted, never green",
+             ({r["marker"] for r in RESULTS}, ERRORS - _e0), ({"⚪"}, len(PRICE_SPECS)))
+    finally:
+        price_fetch = _pf; RESULTS.clear(); ERRORS = _e0
     g076("C1 an unknown time zone yields no date (fails closed), never the machine date",
          _today_ny("Not/AZone")[0], None)
     try:

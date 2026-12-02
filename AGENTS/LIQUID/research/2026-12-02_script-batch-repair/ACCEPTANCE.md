@@ -73,3 +73,20 @@ Gate letters and thresholds (Will's); the item 1 W3 lines (under their own read)
 
 **State: IMPLEMENTED · TESTED (author's tests) · NOT INDEPENDENTLY VERIFIED.** One read, bounded to this batch diff (WQ-817 item 2); LIQUID proceeds through it without returning to Will.
 
+## Independent read 1 of 1 (PROME-supplied Sonnet cold reader, returned 14:49 ET; recorded 2026-12-02 14:51 EST)
+
+Packet `inbox/processed/2026-12-02_from-PROME_script-batch-independent-read.md`; ledger `PROME/reports/2026-12-02_liquid-script-batch-read.md`. **0 blocking, 6 advisory.** Old-vs-new: 13 rows, 12 SAME on boundary grids and against the code at 536fd7b98c (this closes my declared by-read gap on the six formerly inline classifiers), 1 DIFFERENT = the facility figure moving to RPONTTLD (authorized item 18). Three selftests and the unittest module re-run by the reader; one live `boot.py` run rc 0, 0 fetch errors. Part C (item 1 read advisories) confirmed closed by the reader's counterexamples.
+
+| Advisory | Disposition | Evidence (author's, after the read) |
+|---|---|---|
+| 1 Facility total not cross-checked against its legs | **FIXED, unreviewed** | when all three legs are present and their sum differs from RPONTTLD by >$0.01B the grade is withheld (⚪ UNGRADEABLE); with a leg missing the note says "total NOT cross-checked". Selftest (50 + 10 vs 40 → ⚪); the earlier B4 fixture's legs did not add to its totals and were corrected so they do. Falsified: branch removed → check fails. Live: "legs add to the total" |
+| 2 A NaN price prints green (pre-existing) | **FIXED, unreviewed** | non-finite vendor price → ⚪ UNGRADEABLE and counted as a fetch error. Selftest with every price NaN: all 7 rows ⚪, 7 errors. Falsified → check fails. FRED levels: a missing value arrives as "." and is skipped by `fred_series`; not changed |
+| 3 SOFR base rate "0 of the last 0" | **FIXED, unreviewed, by read only** | cnt 0 prints "base rate unavailable" and counts an error; no selftest (the path is inline in `build_domestic`) |
+| 4 CDS short-dated test measured from the effective date | **FIXED, unreviewed** | term is measured from the later of the effective and execution dates. Selftest (effective 1/1, executed 11/06, expiry 11/20 → SHORT-DATED). Falsified → check fails. Live Oracle 11/06 rc 0 |
+| 5 W1 fetches two history files; either failing faults W1 | **DECLARED RESIDUE** | fails closed and loud (INSTRUMENT-FAULT, UNGRADEABLE), never quiet; the prior-year file is needed for January windows, so dropping it would trade a loud fault for a silent gap |
+| 6 Failed range or base-rate pull does not raise the fetch-error count | **FIXED, unreviewed** | `_range_tail` and the base-rate path increment ERRORS. Selftest; falsified → check fails |
+
+Also still open from the reader's not-checked list: `cftc_tff_rates.py` was run live by the author only (B5, B6 above); the BIZD direction waits on BROCK.
+
+**State: IMPLEMENTED · TESTED · INDEPENDENTLY VERIFIED for the batch diff (536fd7b98c..fada8e60c2) · the post-read fixes for advisories 1, 2, 3, 4 and 6 are UNREVIEWED (author's tests and falsifications only) · STILL UNRESOLVED: advisory 5 (declared), BIZD direction (BROCK).** Episode closed under Will's one-read ruling; no further read requested.
+

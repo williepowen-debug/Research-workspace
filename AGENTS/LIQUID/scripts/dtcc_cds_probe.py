@@ -103,7 +103,10 @@ def level(r):
         if r.get("Spread-Leg 1"):
             return f"spread {float(r['Spread-Leg 1'])*1e4:.0f}bp (disseminated)"
         if r.get("Other payment type") == "UFRO" and r.get("Other payment amount") and r.get("Fixed rate-Leg 1"):
-            T = (dt.date.fromisoformat(r["Expiration Date"]) - dt.date.fromisoformat(r["Effective Date"])).days / 365.25
+            # batch read advisory 4: term is the REMAINING life from the later of the effective and execution dates
+            start = max(dt.date.fromisoformat(r["Effective Date"]),
+                        dt.date.fromisoformat((r.get("Execution Timestamp") or r["Effective Date"])[:10]))
+            T = (dt.date.fromisoformat(r["Expiration Date"]) - start).days / 365.25
             if T <= 0:
                 return "MATURED, not converted"
             if T < SHORT_T:
@@ -173,6 +176,8 @@ def selftest():
         ("an untouched trade survives", lt([tr("1", "NEWT"), tr("3", "NEWT")]) == ["1", "3"]),
         ("T < 0.125 prints SHORT-DATED, not a number", level(tr("1", "NEWT", exp="2026-12-20")).startswith("SHORT-DATED")),
         ("a matured contract prints MATURED", level(tr("1", "NEWT", exp="2026-11-01")).startswith("MATURED")),
+        ("read adv 4: back-dated effective date, 2 weeks left from execution -> SHORT-DATED",
+         level(dict(tr("1", "NEWT", exp="2026-11-20"), **{"Effective Date": "2026-01-01"})).startswith("SHORT-DATED")),
         ("a bad row is labelled, never raises", level(dict(tr("1", "NEWT"), **{"Notional amount-Leg 1": "x"})).startswith("NOT CONVERTED")),
     ]
     for t, ok in checks:
