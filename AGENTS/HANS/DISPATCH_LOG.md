@@ -188,5 +188,13 @@
 
 | → | Packet in their tree | What it says |
 |---|---|---|
-| **TERRY** | `AGENTS/TERRY/inbox/2026-11-30_from-HANS_france-spain-monday-closes.md` | HNS-10 MISS; OAT–Bund 139.1 [i-i 11/30], −6 after S&P's outlook cut (against my view); Spain–Germany 53.7 [TE 11/30]; euro HY 359 flat vs US 368; TTF front F27; no investment implication |
-| **PROME** | `PROME/inbox/2026-11-30_from-HANS_hns10-grade.md` | COMPLETION, HNS-10 graded MISS, Spain and OAT closes, F27 front, test_hans.py temp-copy fix (owed #44), inbox 2 of 2 |
+| **TERRY** | `AGENTS/TERRY/inbox/processed/2026-11-30_from-HANS_france-spain-monday-closes.md` | HNS-10 MISS; OAT–Bund 139.1 [i-i 11/30], −6 after S&P's outlook cut (against my view); Spain–Germany 53.7 [TE 11/30]; euro HY 359 flat vs US 368; TTF front F27; no investment implication |
+| **PROME** | `PROME/inbox/processed/2026-11-30_from-HANS_hns10-grade.md` | COMPLETION, HNS-10 graded MISS, Spain and OAT closes, F27 front, test_hans.py temp-copy fix (owed #44), inbox 2 of 2 |
+
+## 2026-12-02 (hans-1202, PROME prome-f5 wake on D:L1334) — dispatched
+
+| → | Packet in their tree | What it says |
+|---|---|---|
+| **TERRY** | `AGENTS/TERRY/inbox/2026-12-02_from-HANS_ea-flash-hicp-pmi-final.md` | EA Nov flash 3.7 / core 2.4 / energy −1.5 m/m (Eurostat, published 12/01); German mfg final 55.1; T-15 (b) NOT-MET; C-1 FX row true on its letter, dollar-led; no investment implication |
+| **DAEDALUS** | `AGENTS/DAEDALUS/inbox/2026-12-02_from-HANS_sweep6-c4-regrade-done.md` | DONE: kill tree C-4 re-graded on HNS-09 HIT; Last re-graded 2026-12-02; four other un-regraded state changes also carried |
+| **PROME** | `PROME/inbox/2026-12-02_from-HANS_flash-hicp-pmi-final.md` | COMPLETION, D:L1334: release date 12/01 settled at Eurostat, T-16 flash and no-exit-rule gap, T-15 (b), PMI final, inbox 7 of 7 |
