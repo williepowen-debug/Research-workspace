@@ -1,4 +1,5 @@
 row_kind	reader	path	mode	source_boot_step	declared_by	declared_on	notes
+ATTESTATION	OSPREY	AGENTS/OSPREY/CLAUDE.md	manifest-complete	OSPREY:SPAWN PROTOCOL boot 0-7 + closeout 9-15	OSPREY	2026-12-02	Full enumeration 2026-12-02 (osprey-1202): walked the charter SPAWN PROTOCOL boot steps 0-7 and closeout steps 9-15 plus the COMPLETION_SPEC explicit-read preamble; every surface read is a READ row in this file. FEED_CANDIDATES is a glob (newest run read whole).
 READ	OSPREY	CLAUDE.md	whole	OSPREY:startup explicit load	OSPREY	2026-12-02	Root rules; read whole every session (COMPLETION_SPEC brief).
 READ	OSPREY	AGENTS.md	whole	OSPREY:startup explicit load	OSPREY	2026-12-02	Read whole.
 READ	OSPREY	USER.md	whole	OSPREY:startup explicit load	OSPREY	2026-12-02	Read whole.
@@ -15,7 +16,7 @@ READ	OSPREY	AGENTS/OSPREY/thesis/PREDICTIONS.tsv	whole	OSPREY:BOOT-5	OSPREY	2026
 READ	OSPREY	AGENTS/OSPREY/workbook/WARRISK.tsv	scoped	OSPREY:BOOT-5a-2	OSPREY	2026-12-02	Via ledger_staleness.py --days 7 plus the two-clock header lines.
 READ	OSPREY	AGENTS/WALTER/registry/CORRECTIONS.tsv	scoped	OSPREY:BOOT-5a-3	OSPREY	2026-12-02	Via corrections_boot_check.py OSPREY; pointer files read when rc=1.
 READ	OSPREY	AGENTS/OSPREY/domain/energy-strikes/STRIKES.tsv	scoped	OSPREY:BOOT-5b	OSPREY	2026-12-02	Header swept-complete line plus newest Date; rows read at the ledger when a clock is quoted.
-READ	OSPREY	AGENTS/OSPREY/domain/energy-strikes/feed/FEED_CANDIDATES_<date>.tsv	whole	OSPREY:BOOT-5b(iv)	OSPREY	2026-12-02	Newest run; every NONE and UNDATED row dispositioned.
+READ	OSPREY	AGENTS/OSPREY/domain/energy-strikes/feed/FEED_CANDIDATES_*.tsv	whole	OSPREY:BOOT-5b(iv)	OSPREY	2026-12-02	Newest run; every NONE and UNDATED row dispositioned.
 READ	OSPREY	AGENTS/OSPREY/inbox/	whole	OSPREY:BOOT-6a	OSPREY	2026-12-02	Every packet, every sender, when mail is pending.
 READ	OSPREY	BOARD/INDEX.md	scoped	OSPREY:BOOT-6b	OSPREY	2026-12-02	Cluster overview ToC plus HYDROCARBON_INFRA section and grep OSPREY; NEVER read whole.
 READ	OSPREY	AGENTS/OSPREY/inbox/WALTER/	whole	OSPREY:BOOT-6c	OSPREY	2026-12-02	Every card not yet in board_log.tsv.
