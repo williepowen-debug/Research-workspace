@@ -134,3 +134,14 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-30T22:48:30Z	SIG-W-20261130-019	noted	INBOX_WALTER	SUPERSEDES 004's SAM figure. ZHAO carries no 004 figure, correction COR-20261130-04 receipted NO-OP. Logged KB-ZHAO-320.
 2026-11-30T22:48:30Z	SIG-W-20261130-023	noted	INBOX_WALTER	Items 2 (Kim visit to China) and 4 (Chinese banks interbank demand-deposit rate cut, titles) logged KB-ZHAO-319, combination watch. Items 1, 3, 5-9 not ZHAO's.
 2026-11-30T22:48:30Z	SIG-W-20261130-024	acted	INBOX_WALTER	Both announcements read at mofcom.gov.cn: 公告62 = scheduled expiry review (2020 order, review opened 2025-11-30), rates confirmed; 公告63 = country-neutral licence control on quadruped and wheel-legged robots, joints, and all-legged-robot software and technology, effective 12/29. s.301 watch NOT FIRED. KB-ZHAO-316 to 318; packets to VULCAN and TERRY.
+2026-12-02T20:09:28Z	SIG-W-20261201-001	noted	INBOX_WALTER	Blackwell rent fall 30-40% (one unnamed source), cause given as Chinese cancellations after the 11/19 rule. VULCAN's; ZHAO logs the export-control seam KB-ZHAO-328.
+2026-12-02T20:09:28Z	SIG-W-20261201-002	acted	INBOX_WALTER	RatingDog Nov 51.6 re-read at TradingEconomics 12/02; gap 2.2 vs NBS 49.4, VX-6.14 ORANGE held (KB-ZHAO-324). Korea exports to China +154.3% logged KB-ZHAO-328. Japan items SAM's.
+2026-12-02T20:09:28Z	SIG-W-20261201-005	acted	INBOX_WALTER	US China Business Advisory: MOFCOM's 12/01 20:10 Q&A read at the primary, no countermeasure, s.301 watch closed NOT FIRED (KB-ZHAO-321, 328).
+2026-12-02T20:09:28Z	SIG-W-20261201-008	noted	INBOX_WALTER	No ZHAO item (copper is MIDAS's, Pemex/Iran BRENT/HAWK). Nothing logged.
+2026-12-02T20:09:28Z	SIG-W-20261201-013	noted	INBOX_WALTER	Item 5 China wealth-product outflow ~RMB 400B week to 11/22 logged KB-ZHAO-327 (combo:property-wealth). Other items not ZHAO's.
+2026-12-02T20:09:28Z	SIG-W-20261201-018	noted	INBOX_WALTER	Titles only; India diesel windfall-tax cut is in ZHAO's India-oil scope but no Russia-import figure, not logged. Nscale Chinese deals: VULCAN's. Nothing else ZHAO's.
+2026-12-02T20:09:28Z	SIG-W-20261201-037	noted	INBOX_WALTER	Huang spy-claim title: VULCAN's. No ZHAO item.
+2026-12-02T20:09:28Z	SIG-W-20261202-007	acted	INBOX_WALTER	Item 5 PBoC fix 6.7079 vs 6.6670 estimate confirmed at CFETS (KB-ZHAO-326, VX-2.01/2.10); item 6 LGFV issuance near decade low logged KB-ZHAO-327, 'decade low' not corroborated by search.
+2026-12-02T20:09:28Z	SIG-W-20261202-012	noted	INBOX_WALTER	Meeks on Huang (diversion), lawmaker's characterisation, logged KB-ZHAO-328 (combo:export-controls). VULCAN's lead.
+2026-12-02T20:09:28Z	SIG-W-20261202-014	acted	INBOX_WALTER	SOFR 4.03/4.02 first 2026 prints at or above 4% used in HIBOR-SOFR -50.6bp (VX-2.04, KB-ZHAO-326). Other items not ZHAO's.
+2026-12-02T20:09:28Z	SIG-W-20261202-019	noted	INBOX_WALTER	Meeks ballroom-donation account, logged KB-ZHAO-328. No ZHAO line moved.
