@@ -1,5 +1,5 @@
 # AGENTS/WALTER/registry/FLOOD_LINES.tsv — owner-registered river and tide gauge lines for charter step 7j (WQ-809 D, Will 2026-12-02 11:25 ET; record research/2026-12-02_walter-1e/WQ809-RULING.md).
-# ROWS ARE WRITTEN BY THE OWNING DESK (AEOLUS, CORAL, ...), never by WALTER. WALTER owns this header and reads the rows with tools/flood_alerts.py at every 7j run.
+# ROWS ARE THE OWNING DESK'S WORDS (AEOLUS, CORAL, ...): the desk sends its rows to WALTER by inbox packet in these ten columns; WALTER inserts them unchanged and commits (a desk committing here would be outside its own directory; PROME 2026-12-02). WALTER never writes or edits a row's content. tools/flood_alerts.py reads the rows at every 7j run.
 # Columns: gauge_lid = NOAA NWPS gauge ID (e.g. SNFF1 St. Johns near Sanford; find IDs at water.noaa.gov) · gauge_name · line = stage that counts as reached, at or above · unit (ft) · basis (e.g. wake line, homes flood, record) · owner = one desk token · wake = YES if reaching it should wake the owner (WALTER also tells PROME at once) · registered = ISO date · expires = ISO date or blank · note.
 # A row is matched against the latest NWPS observation and the highest NWPS forecast point. Florida and California only; nothing between WALTER sessions is caught.
 gauge_lid	gauge_name	line	unit	basis	owner	wake	registered	expires	note
