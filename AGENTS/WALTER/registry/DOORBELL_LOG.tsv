@@ -986,3 +986,8 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-02	CYPHER	SIG-W-20261202-031	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 2026-12-02T20:20:09Z: no session listed for desk (9 peers: violet terry zhao henry brent prome bond liquid daedalus); L1-UNKNOWN, not DARK
 2026-12-02	HANS	SIG-W-20261202-032	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 2026-12-02T20:20:09Z (re-used at 2026-12-02T20:21:45Z, 3 min): no session listed for desk; L1-UNKNOWN, not DARK
 2026-12-02	VULCAN	SIG-W-20261202-032	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 2026-12-02T20:20:09Z (re-used at 2026-12-02T20:21:45Z, 3 min): no session listed for desk; L1-UNKNOWN, not DARK
+2026-12-02	HOMER	SIG-W-20261202-033	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 2026-12-02T20:20:09Z (re-used at 2026-12-02T20:23:39Z): no session listed for desk; L1-UNKNOWN, not DARK
+2026-12-02	CREED	SIG-W-20261202-033	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 2026-12-02T20:20:09Z (re-used at 2026-12-02T20:23:39Z): no session listed for desk; L1-UNKNOWN, not DARK
+2026-12-02	CYPHER	SIG-W-20261202-033	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 2026-12-02T20:20:09Z (re-used at 2026-12-02T20:23:39Z): no session listed for desk; L1-UNKNOWN, not DARK
+2026-12-02	FALCON	SIG-W-20261202-033	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 2026-12-02T20:20:09Z (re-used at 2026-12-02T20:23:39Z): no session listed for desk; L1-UNKNOWN, not DARK
+2026-12-02	SAM	SIG-W-20261202-033	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 2026-12-02T20:20:09Z (re-used at 2026-12-02T20:23:39Z): no session listed for desk; L1-UNKNOWN, not DARK
