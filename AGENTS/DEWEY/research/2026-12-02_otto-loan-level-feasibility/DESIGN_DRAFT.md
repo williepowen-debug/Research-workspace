@@ -50,3 +50,6 @@ $0. About 2 to 3 hours of run time on this laptop. One DEWEY session.
 
 ## Ruling
 - **Will, DEWEY chat, 2026-12-02 00:45 ET, verbatim:** *"A Run it"*, answering DEWEY's two asks (run the study; accept OTTO's verdict mapping), DEWEY recommending yes to both. DEWEY's reading, stated back to Will in the same session: run it, and OTTO's mapping under § Who does what is accepted. Recorded 00:45 ET (`date`), before any study data was pulled.
+
+## Addendum A1 — GM Financial dropped, recorded 2026-12-02 00:50 ET (`date`), before any study outcome was computed
+Under § Data ("GM Financial enters only after its charge-off definition is pinned; otherwise it is dropped and the drop recorded"): its charge-off definition is not pinned (feasibility F4 PARTIAL, +6.6%). A second reason, found in the feasibility pull: its monthly file holds only loans open at the start of the month, so a charged-off loan is no longer in the file 6 months later and the primary measure cannot be read for it. The graded run therefore covers Exeter, Santander and Bridgecrest (9 trusts). GM Financial's extracts are still pulled and its follow-up coverage is reported. No threshold, group, period or other trust changes.
