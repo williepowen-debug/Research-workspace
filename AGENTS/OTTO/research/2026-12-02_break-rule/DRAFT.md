@@ -65,3 +65,9 @@ The live rule breaks the primary thesis only when **all three** hold: (a) no new
 **Why this shape and not a renewing F2 test:** a renewing test would need a new date or horizon that is not on OTTO's record, against design rule 2. F1 already renews itself: its 18-month clock restarts at each new confirmed case, so as long as cases keep surfacing it does not fire, which is the thesis being right.
 
 **Joint-line check, rerun on the repaired text:** benign future after 12/31 with OTTO-33 CONFIRMED: F1 still fires on 2027-08-26 if no case is confirmed, and the thesis becomes a record. With OTTO-33 FALSIFIED: the same, with the expansion leg already retired. Cases keep surfacing: F1 never fires and the thesis stays a forecast. No joint condition remains that a past event can block. Still author-only; PROME arranges the independent read on this amended text before any encode.
+
+---
+
+## Ruling record — 2026-12-02 01:08 ET
+
+**Will, WILL_QUEUE 807, typed in OTTO's window at 01:08 ET, verbatim: "A"** (adopt as drafted, which includes Addendum 1, committed 33a0cd79bb before the ruling). Relayed to PROME with his exact word. **Encoding waits for the independent read PROME is arranging** on the amended text (PROME's condition on its A recommendation, accepted by OTTO). If that read finds a defect, the fix comes back to Will before any encode.
