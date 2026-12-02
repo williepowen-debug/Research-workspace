@@ -1,0 +1,755 @@
+{
+ "head": "32e8f2f",
+ "change_utc": "2026-11-17T15:26:03+00:00",
+ "periods": {
+  "before": {
+   "runs": 13,
+   "days_with_a_run": 8,
+   "first": "2026-11-10T21:08:16+00:00",
+   "last": "2026-11-17T13:35:02+00:00"
+  },
+  "after1": {
+   "runs": 15,
+   "days_with_a_run": 8,
+   "first": "2026-11-17T18:14:31+00:00",
+   "last": "2026-11-24T14:58:54+00:00"
+  },
+  "after2": {
+   "runs": 20,
+   "days_with_a_run": 9,
+   "first": "2026-11-24T23:56:01+00:00",
+   "last": "2026-12-02T13:09:54+00:00"
+  }
+ },
+ "rows": [
+  {
+   "search": "Gulf (gulf-theater, then -1/-2/-3; -4 from 12/02)",
+   "before": {
+    "saved": 2,
+    "per_run": 0.15,
+    "median_age_h": 64.4,
+    "under48h": 1,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after1": {
+    "saved": 151,
+    "per_run": 10.07,
+    "median_age_h": 9.6,
+    "under48h": 119,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 106,
+    "per_run": 5.3,
+    "median_age_h": 25.6,
+    "under48h": 65,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "China (china-asia, then -1/-2/-3)",
+   "before": {
+    "saved": 4,
+    "per_run": 0.31,
+    "median_age_h": 3079.9,
+    "under48h": 1,
+    "over7d": 3,
+    "over30d": 3
+   },
+   "after1": {
+    "saved": 157,
+    "per_run": 10.47,
+    "median_age_h": 34.1,
+    "under48h": 92,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 107,
+    "per_run": 5.35,
+    "median_age_h": 13.5,
+    "under48h": 92,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "aramco-osp",
+   "before": {
+    "saved": 2,
+    "per_run": 0.15,
+    "median_age_h": 7534.4,
+    "under48h": 0,
+    "over7d": 2,
+    "over30d": 2
+   },
+   "after1": {
+    "saved": 2,
+    "per_run": 0.13,
+    "median_age_h": 87.9,
+    "under48h": 1,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 1,
+    "per_run": 0.05,
+    "median_age_h": 2.2,
+    "under48h": 1,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "pgm-producers",
+   "before": {
+    "saved": 19,
+    "per_run": 1.46,
+    "median_age_h": 1716.5,
+    "under48h": 5,
+    "over7d": 14,
+    "over30d": 13
+   },
+   "after1": {
+    "saved": 46,
+    "per_run": 3.07,
+    "median_age_h": 31.7,
+    "under48h": 26,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 43,
+    "per_run": 2.15,
+    "median_age_h": 8.2,
+    "under48h": 33,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "flg-rent-freeze-litigation",
+   "before": {
+    "saved": 8,
+    "per_run": 0.62,
+    "median_age_h": 4638.6,
+    "under48h": 0,
+    "over7d": 8,
+    "over30d": 8
+   },
+   "after1": {
+    "saved": 6,
+    "per_run": 0.4,
+    "median_age_h": 7.0,
+    "under48h": 5,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 36,
+    "per_run": 1.8,
+    "median_age_h": 10.7,
+    "under48h": 31,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "pe-insurance",
+   "before": {
+    "saved": 2,
+    "per_run": 0.15,
+    "median_age_h": 15.5,
+    "under48h": 2,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after1": {
+    "saved": 14,
+    "per_run": 0.93,
+    "median_age_h": 97.4,
+    "under48h": 4,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 15,
+    "per_run": 0.75,
+    "median_age_h": 11.8,
+    "under48h": 10,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "shade-D1",
+   "before": {
+    "saved": 3,
+    "per_run": 0.23,
+    "median_age_h": 41.7,
+    "under48h": 2,
+    "over7d": 1,
+    "over30d": 1
+   },
+   "after1": {
+    "saved": 23,
+    "per_run": 1.53,
+    "median_age_h": 12.8,
+    "under48h": 20,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 14,
+    "per_run": 0.7,
+    "median_age_h": 6.4,
+    "under48h": 12,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "shade-D2",
+   "before": {
+    "saved": 5,
+    "per_run": 0.38,
+    "median_age_h": 7188.1,
+    "under48h": 0,
+    "over7d": 5,
+    "over30d": 5
+   },
+   "after1": {
+    "saved": 1,
+    "per_run": 0.07,
+    "median_age_h": 2.3,
+    "under48h": 1,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 0,
+    "per_run": 0.0,
+    "median_age_h": null,
+    "under48h": 0,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "shade-D3",
+   "before": {
+    "saved": 2,
+    "per_run": 0.15,
+    "median_age_h": 1846.4,
+    "under48h": 0,
+    "over7d": 2,
+    "over30d": 2
+   },
+   "after1": {
+    "saved": 6,
+    "per_run": 0.4,
+    "median_age_h": 17.1,
+    "under48h": 6,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 16,
+    "per_run": 0.8,
+    "median_age_h": 9.2,
+    "under48h": 12,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "shade-D4",
+   "before": {
+    "saved": 11,
+    "per_run": 0.85,
+    "median_age_h": 1957.1,
+    "under48h": 1,
+    "over7d": 10,
+    "over30d": 10
+   },
+   "after1": {
+    "saved": 16,
+    "per_run": 1.07,
+    "median_age_h": 27.7,
+    "under48h": 11,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 22,
+    "per_run": 1.1,
+    "median_age_h": 8.5,
+    "under48h": 16,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "shade-D6",
+   "before": {
+    "saved": 0,
+    "per_run": 0.0,
+    "median_age_h": null,
+    "under48h": 0,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after1": {
+    "saved": 3,
+    "per_run": 0.2,
+    "median_age_h": 5.6,
+    "under48h": 3,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 1,
+    "per_run": 0.05,
+    "median_age_h": 2.3,
+    "under48h": 1,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "shade-E1",
+   "before": {
+    "saved": 3,
+    "per_run": 0.23,
+    "median_age_h": 6300.1,
+    "under48h": 0,
+    "over7d": 3,
+    "over30d": 3
+   },
+   "after1": {
+    "saved": 1,
+    "per_run": 0.07,
+    "median_age_h": 9.6,
+    "under48h": 1,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 10,
+    "per_run": 0.5,
+    "median_age_h": 6.5,
+    "under48h": 10,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "shade-E2",
+   "before": {
+    "saved": 12,
+    "per_run": 0.92,
+    "median_age_h": 198.2,
+    "under48h": 6,
+    "over7d": 6,
+    "over30d": 5
+   },
+   "after1": {
+    "saved": 7,
+    "per_run": 0.47,
+    "median_age_h": 18.8,
+    "under48h": 5,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 8,
+    "per_run": 0.4,
+    "median_age_h": 14.4,
+    "under48h": 6,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "labor-nfp",
+   "before": {
+    "saved": 20,
+    "per_run": 1.54,
+    "median_age_h": 35.9,
+    "under48h": 10,
+    "over7d": 7,
+    "over30d": 1
+   },
+   "after1": {
+    "saved": 34,
+    "per_run": 2.27,
+    "median_age_h": 44.2,
+    "under48h": 17,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 36,
+    "per_run": 1.8,
+    "median_age_h": 11.9,
+    "under48h": 32,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "credit-spreads",
+   "before": {
+    "saved": 6,
+    "per_run": 0.46,
+    "median_age_h": 267.6,
+    "under48h": 3,
+    "over7d": 3,
+    "over30d": 1
+   },
+   "after1": {
+    "saved": 44,
+    "per_run": 2.93,
+    "median_age_h": 21.6,
+    "under48h": 30,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 35,
+    "per_run": 1.75,
+    "median_age_h": 21.2,
+    "under48h": 24,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "funding-stress",
+   "before": {
+    "saved": 7,
+    "per_run": 0.54,
+    "median_age_h": 13.1,
+    "under48h": 6,
+    "over7d": 1,
+    "over30d": 1
+   },
+   "after1": {
+    "saved": 46,
+    "per_run": 3.07,
+    "median_age_h": 21.2,
+    "under48h": 29,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 39,
+    "per_run": 1.95,
+    "median_age_h": 11.2,
+    "under48h": 32,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "bank-stress",
+   "before": {
+    "saved": 27,
+    "per_run": 2.08,
+    "median_age_h": 1952.3,
+    "under48h": 4,
+    "over7d": 17,
+    "over30d": 15
+   },
+   "after1": {
+    "saved": 20,
+    "per_run": 1.33,
+    "median_age_h": 33.4,
+    "under48h": 11,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 59,
+    "per_run": 2.95,
+    "median_age_h": 7.2,
+    "under48h": 49,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "consumer-stress",
+   "before": {
+    "saved": 13,
+    "per_run": 1.0,
+    "median_age_h": 1137.2,
+    "under48h": 5,
+    "over7d": 8,
+    "over30d": 7
+   },
+   "after1": {
+    "saved": 19,
+    "per_run": 1.27,
+    "median_age_h": 54.7,
+    "under48h": 9,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 11,
+    "per_run": 0.55,
+    "median_age_h": 7.1,
+    "under48h": 8,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "gpu-obsolescence-1",
+   "before": {
+    "saved": 5,
+    "per_run": 0.38,
+    "median_age_h": 885.8,
+    "under48h": 2,
+    "over7d": 3,
+    "over30d": 3
+   },
+   "after1": {
+    "saved": 21,
+    "per_run": 1.4,
+    "median_age_h": 31.2,
+    "under48h": 11,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 9,
+    "per_run": 0.45,
+    "median_age_h": 19.7,
+    "under48h": 5,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "gpu-obsolescence-2",
+   "before": {
+    "saved": 7,
+    "per_run": 0.54,
+    "median_age_h": 2169.0,
+    "under48h": 0,
+    "over7d": 7,
+    "over30d": 7
+   },
+   "after1": {
+    "saved": 14,
+    "per_run": 0.93,
+    "median_age_h": 41.4,
+    "under48h": 7,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 15,
+    "per_run": 0.75,
+    "median_age_h": 8.4,
+    "under48h": 15,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "gpu-obsolescence-3",
+   "before": {
+    "saved": 3,
+    "per_run": 0.23,
+    "median_age_h": 2246.5,
+    "under48h": 0,
+    "over7d": 3,
+    "over30d": 3
+   },
+   "after1": {
+    "saved": 9,
+    "per_run": 0.6,
+    "median_age_h": 30.4,
+    "under48h": 5,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 16,
+    "per_run": 0.8,
+    "median_age_h": 7.7,
+    "under48h": 14,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "gpu-obsolescence-4",
+   "before": {
+    "saved": 4,
+    "per_run": 0.31,
+    "median_age_h": 2494.5,
+    "under48h": 0,
+    "over7d": 4,
+    "over30d": 4
+   },
+   "after1": {
+    "saved": 21,
+    "per_run": 1.4,
+    "median_age_h": 17.5,
+    "under48h": 13,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 14,
+    "per_run": 0.7,
+    "median_age_h": 10.1,
+    "under48h": 12,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "vol-regime",
+   "before": {
+    "saved": 13,
+    "per_run": 1.0,
+    "median_age_h": 43.5,
+    "under48h": 9,
+    "over7d": 3,
+    "over30d": 3
+   },
+   "after1": {
+    "saved": 39,
+    "per_run": 2.6,
+    "median_age_h": 23.7,
+    "under48h": 24,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 28,
+    "per_run": 1.4,
+    "median_age_h": 18.4,
+    "under48h": 20,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "russia-ukraine-energy",
+   "before": {
+    "saved": 13,
+    "per_run": 1.0,
+    "median_age_h": 12.0,
+    "under48h": 10,
+    "over7d": 3,
+    "over30d": 3
+   },
+   "after1": {
+    "saved": 37,
+    "per_run": 2.47,
+    "median_age_h": 10.0,
+    "under48h": 26,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 42,
+    "per_run": 2.1,
+    "median_age_h": 49.3,
+    "under48h": 21,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "florida",
+   "before": {
+    "saved": 21,
+    "per_run": 1.62,
+    "median_age_h": 17.6,
+    "under48h": 13,
+    "over7d": 7,
+    "over30d": 5
+   },
+   "after1": {
+    "saved": 37,
+    "per_run": 2.47,
+    "median_age_h": 18.2,
+    "under48h": 26,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 30,
+    "per_run": 1.5,
+    "median_age_h": 12.5,
+    "under48h": 18,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "memory-pricing",
+   "before": {
+    "saved": 18,
+    "per_run": 1.38,
+    "median_age_h": 11.9,
+    "under48h": 12,
+    "over7d": 6,
+    "over30d": 4
+   },
+   "after1": {
+    "saved": 22,
+    "per_run": 1.47,
+    "median_age_h": 39.1,
+    "under48h": 16,
+    "over7d": 0,
+    "over30d": 0
+   },
+   "after2": {
+    "saved": 25,
+    "per_run": 1.25,
+    "median_age_h": 41.2,
+    "under48h": 14,
+    "over7d": 0,
+    "over30d": 0
+   }
+  },
+  {
+   "search": "CONTROL: the searches left unchanged (\"leave\" list)",
+   "before": {
+    "saved": 897,
+    "per_run": 69.0,
+    "median_age_h": 6.9,
+    "under48h": 842,
+    "over7d": 32,
+    "over30d": 26
+   },
+   "after1": {
+    "saved": 907,
+    "per_run": 60.47,
+    "median_age_h": 5.6,
+    "under48h": 856,
+    "over7d": 20,
+    "over30d": 13
+   },
+   "after2": {
+    "saved": 1014,
+    "per_run": 50.7,
+    "median_age_h": 5.4,
+    "under48h": 960,
+    "over7d": 19,
+    "over30d": 12
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "run_utc": "2026-12-02T17:22:03.814496+00:00",
+ "rows": {
+  "housing (A, 6 terms)": {
+   "retrieved": 100,
+   "top15_under48h": 8,
+   "top15_over7d": 0,
+   "top15_max_h": 166.4,
+   "titles": [
+    "Today's Mortgage Rates: December 2, 2026 - MONEY",
+    "Mortgage Rates Jump Higher - Mortgage News Daily",
+    "Compare Today\u2019s Mortgage Rates - Forbes",
+    "Mortgage rates remain stubbornly high: Is now a good time to buy a house? - Yahoo Finance",
+    "County sees more pending home sales, growing housing inventory entering the holiday season",
+    "Mortgage rates have put Colorado\u2019s homebuyers and sellers on the side lines - Colorado Pub",
+    "Trending mortgage rates - firsttuesday Journal",
+    "Chase Is Putting Mortgage Rates on Sale for Cyber Monday - National Mortgage Professional",
+    "AI stock sell-off complicates mortgage rates and 10-year yield - HousingWire",
+    "Mortgage rates Thursday, Nov. 26, 2026 - Fortune",
+    "Stock Market and Mortgage Rates Keep on Rising - The Truth About Mortgage",
+    "Housing Forecast 2027: Mortgage Rates Near 7% Will Strain Affordability, but Buyers Gain N",
+    "Mortgage Rates Only Modestly Higher - Mortgage News Daily",
+    "Mortgage Rates Forecast For 2026: Experts Predict Whether Interest Rates Will Drop - Forbe",
+    "When will mortgage rates go down? Thanksgiving for slightly lower home loan rates - Yahoo "
+   ]
+  },
+  "housing-2 (B, 8 terms)": {
+   "retrieved": 73,
+   "top15_under48h": 9,
+   "top15_over7d": 0,
+   "top15_max_h": 159.4,
+   "titles": [
+    "After the Crisis: The Lasting Impact of Foreclosure on Children - Joint Center for Housing",
+    "Taxed Out: New Report Examines the Consequences of Property Tax Foreclosure - NCLC",
+    "Foreclosure filings keep inching up\u2014and are now just a hair below pre-pandemic 2019 levels",
+    "Alert Center \u2022 Preliminary Bid Report-Tuesday - Jefferson County",
+    "News | Luxury apartment foreclosure shows strain at high end of Los Angeles market - CoSta",
+    "Property tax surge fuels push to rewrite foreclosure rules - National Mortgage News",
+    "Steinhardt bill to extend Hurricane Ida foreclosure protections sails through committee - ",
+    "Multifamily CMBS delinquency rate continues rise in November - Yield PRO",
+    "Appeals court lets BNY Mellon correct mislabeled modification in foreclosure filing - Mort",
+    "HUD Opens Ginnie Mae Multiclass Securities Notice - CASRAI",
+    "Charter school landlord named in $3M foreclosure lawsuit - The Business Journals",
+    "Cleveland weighs asking Cuyahoga County for special foreclosure court to speed up cases - ",
+    "Oakland Moxy hotel heads to foreclosure auction as Bay Area lodging defaults continue to p",
+    "2026 CMBS Delinquency Rates - CommercialSearch",
+    "Homeowner's late FAPA play fails to derail Wells Fargo foreclosure - Mortgage Professional"
+   ]
+  }
+ }
+}
