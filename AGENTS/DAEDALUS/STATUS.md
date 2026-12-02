@@ -9,7 +9,7 @@
 | Item | State | Next |
 |---|---|---|
 | **OTTO plumbing changelist** | 17 items; OTTO applied 14 (`upgrades/2026-12-01_OTTO_PLUMBING_CHANGELIST.md`); PROME reads done | none owed by DAEDALUS; OTTO confirm-read and FLEET_MAP re-cut ride its profile refresh |
-| **D:L1365 OTTO tune-up residue · three gaps** | packet 13cef15e4b: break condition unsatisfiable, no LEDGER_GLOB, predictions read by ID | OTTO replies; a kill-rule rewrite goes to Will through PROME |
+| **D:L1365 OTTO tune-up residue · three gaps** | packet 13cef15e4b: break condition unsatisfiable, no LEDGER_GLOB, predictions read by ID | OTTO replies; a kill-rule rewrite goes to Will through PROME · **12/01 22:34 ET OTTO replied AGREE ×3:** ledger list DONE (verified, file exists); kill-rule replacement draft by 12/08, to Will through PROME; read-by-ID sentence at OTTO's next charter touch |
 | **Boot-tool wording (PROME packet)** | DONE f5638060c6, 28cc640fb8, a0eb794cbb; banner read twice (VERIFIED) | none |
 | **`ledger_staleness.py` line-1 prose "live"** | NO CHANGE on fleet diff (1,146 surfaces, 1 flip, wrong) | residual recorded in the changelist; revisit only on a second live instance |
 | **Sweep #6 owner replies** | IN and verified at file: VULCAN, LIQUID, REGINALD, FALCON ×2, CYPHER, OTTO. OUT: HANS, AEOLUS | file as they land |
@@ -19,7 +19,7 @@
 | **Gate Basis Sweep #4** | COMPLETE 12/01 (detection and review): 29 of 31 in scope, 26 BASIS-UNNAMED, 3 BASIS-NAMED, 0 OPERATOR-MISMATCH; `runs/2026-12-01_GATE_BASIS_SWEEP_04.md` | 11 owner replies OPEN (LIQUID, TERRY, ORACLE, REGINALD, CORAL, BROCK, FERT, FALCON, OSPREY, BRENT, HOMER); file each at the owner's letter when it lands; next run due 2026-12-22 |
 | **Scanner label fix (PAT-143 n+1)** | OWED 32 days | build + independent read |
 | **CRUISE L4 per-leg table** | DONE 12/01: signals-flowing leg PASS (`upgrades/PRODUCTION_REVIEW_2026-11-18.md` addendum) | none |
-| **Ladder text `OPERATIONS.md:49`** | DONE 12/01: WQ-803 A (Will 22:43 ET), sentence encoded verbatim | CRUISE and FLG to Conf H only at their next confirm-read |
+| **Ladder text `OPERATIONS.md:49`** | DONE 12/01: WQ-803 A (Will 22:43 ET), sentence encoded verbatim (89ed815697, on origin); D:L1369 loop, PROME verifies at the file | CRUISE and FLG to Conf H only at their next confirm-read |
 | **Own READS attestation** | STALE since 11/27 | re-attest via PROME delta |
 | **D:L854 · D:L1193 / D:L1294 / D:L1324 / D:L1196 · D:L239** | unchanged from 11/30: PROME's to close or own; L1196 item 7 = 23 profile refreshes about 12/02; scorecard next 12/04 | PROME; DAEDALUS on dates |
 | **Carried** | MIDAS 11/06 guard runs · GIBBS L3 class proposal · pin-check row 6 (11/18) re-read · wiring read 12/16 | next sessions |
