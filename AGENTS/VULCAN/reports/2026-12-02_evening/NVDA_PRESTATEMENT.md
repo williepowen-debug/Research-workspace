@@ -1,0 +1,52 @@
+# Nvidia as a single point of failure — PRE-STATEMENT (written before the Q3 FY27 10-Q)
+
+**Written:** 2026-12-02, 17:51 to 17:52 ET (`date`), VULCAN, on PROME's assignment item 2 (`inbox/2026-12-02_from-PROME_deeper-work-assignment.md`, af6b182c2a; Will's word 17:42 ET).
+**Before the data:** Nvidia's 10-Q for the quarter ended 2026-10-25 was NOT on EDGAR at 22:51:40Z (17:51:40 ET) 12/02 (`tools/edgar_watch.py`, newest NVDA filings the 8-Ks of 11/17 and 11/23). **first public (the 10-Q): none found after search.** Deadline 12/04, or 12/09 with a Form 12b-25 (my arithmetic, KB-473).
+**Scope:** a written READING inside the existing S1 (concentration) and S4 (export controls) areas. **It adds no trigger, threshold, gate, score rule or recurring report.** If a trigger ever seems needed, that is a separate decision for Will. Graded at the filing (assignment item 4) against this file, in a dated section appended below, never by editing the text above it.
+
+## Why this exists
+
+STATUS carries a known blind spot: **"S1 red cannot see a supplier-led break."** S1 fires only on (Mag-7 ≥40% AND breadth RSP−SPY 63d ≤ −7.5pp) OR a hyperscaler capex cut. Nvidia is 5.8245% of SPY (holdings 11/25, slot 12 [KB-485]) and now carries legal and political risk on top of China revenue risk [KB-513]. A break that starts at the chip supplier would hurt the index without tripping either S1 branch.
+
+## (a) What I will pull from the 10-Q, and from where
+
+Amounts in US$ millions as first published; any percentage I compute is labelled mine.
+
+| # | Figure | Where in the 10-Q | Comparison already on record |
+|---|---|---|---|
+| A1 | Revenue by geographic area, customer HEADQUARTERS basis: China incl. Hong Kong, United States, each other line shown; total | Segment Information note (geographic revenue table) | Q2 FY27: China incl. HK $7,880M of $96,221M (8.2%); a year earlier $3,985M; non-US HQ 38% [KB-435] |
+| A2 | Any BILLING-location table or Singapore line | Same note and MD&A | Last shown Q2 FY26 (Singapore $10,156M, 22% of that quarter); dropped from the Q3 FY26 10-Q onward [KB-435]. Expected ABSENT; presence is recorded as a change |
+| A3 | Direct customers at or above 10% of revenue: count and each share; any indirect-customer concentration statement | Concentration of revenue (segment note or MD&A) | Record as first read; no VULCAN baseline yet |
+| A4 | China export-licence revenue (H20, H200), any China-related inventory or purchase-obligation charge | MD&A (revenue by end market; gross margin discussion) and inventory note | No 2026 charge on record; the 2025 H20 charge is the precedent type |
+| A5 | Government matters: any SEC inquiry, DOJ subpoena (Megaspeed, Super Micro), 'investigations and inquiries' wording, any accrual or estimate of reasonably possible loss | Commitments and Contingencies note (Litigation) and Part II Item 1 Legal Proceedings | 11/23 8-K says only 'ongoing government investigations and inquiries' [KB-474]; DOJ witness subpoenas reported 12/2 (ABC, unnamed sources) [KB-513] |
+| A6 | Export-control and diversion risk-factor changes (new or changed paragraphs) | Part II Item 1A | Record what is new versus the Q2 FY27 10-Q |
+| A7 | Subsequent events (to the filing date): any licence revocation, settlement, customer termination | Subsequent events note | None on record |
+
+The rest of this filing's registered reads (VULCAN-17 guarantee line re-read, DOCKET L322 T-tests, DSO, purchase commitments) stay in the CATALYSTS 12/04 row and are not part of this piece.
+
+**Expected (unscored, VULCAN 12/02):** A1 China incl. HK between 5% and 12% of revenue, about 0.70 (the period ends 10/25, before the 11/19 remote-access rule); A2 absent, about 0.90; A5 names the DOJ subpoenas or Megaspeed specifically about 0.30, generic 'investigations and inquiries' wording only about 0.60, nothing about 0.10; A4 a new China-related charge about 0.15.
+
+## (b) What a supplier-led break looks like in my existing readings
+
+**Reference days (vendor daily closes via yfinance, pulled 12/02 ~17:51 ET; close-to-close %):**
+
+| Day | NVDA | SMH | MU | Payer mean (MSFT, GOOGL, AMZN, META, AAPL) | SMH minus payer mean | SPY | RSP | RSP minus SPY | HYG |
+|---|---|---|---|---|---|---|---|---|---|
+| 11/20 | −14.01 | −10.60 | −13.89 | −3.48 | −7.12 pp | −3.64 | −1.98 | +1.66 pp | −0.26 |
+| 11/24 | −5.86 | −7.26 | −11.01 | −0.28 | −6.98 pp | −0.49 | +0.54 | +1.03 pp | −0.12 |
+| 11/25 | −3.91 | −1.01 | −4.53 | −0.53 | −0.48 pp | −0.29 | +0.83 | +1.12 pp | +0.12 |
+| 12/02 (today, for comparison) | −3.16 | −2.51 | −1.65 | −0.58 | −1.93 pp | −0.03 | +0.47 | +0.50 pp | +0.12 |
+
+Payer means are my arithmetic. 11/25 at the close is far milder than its 09:32 ET open (NVDA −8.37%, SMH −6.26% intraday [KB-479]); the close is the reference. 11/23 (+31.48% NVDA on the reinstatement 8-K) sits between 11/20 and 11/24.
+
+**The signature, read off those days:**
+
+1. **The supplier tier falls far more than the payers.** On the two full-strength days the gap was about −7 pp.
+2. **Equal weight beats cap weight** (RSP minus SPY positive every day). Concentration FALLS and the breadth leg moves AWAY from S1 red. **So S1 red is structurally unable to fire on this kind of break:** both of its legs improve as it happens.
+3. **The capex branch is silent:** payers are not cutting; their stocks fall modestly.
+4. **Credit is quiet:** HYG within ±0.3% each day.
+5. Where it does show in my instruments: the Mag-7 weight drop concentrated in NVDA (slot-to-slot, `mag7.py`); the layer leg's supplier-tier contribution to the SPY move; the S2 memory equity drawdown (a thermometer, no band); and nothing in S4 unless a control is ENACTED.
+
+**When it stops being contained (a reading, not a trigger):** a supplier-led break becomes my systemic problem only when it reaches (i) the payers' capex (S1's existing capex-cut branch), or (ii) neocloud and developer financing (S5's existing letters: a +150bp flex, a PULLED deal, or failed collateral), or (iii) credit broadly (LIQUID's spread tells). Until one of those moves, a supplier-led break is an index-weight event that the S1 bands correctly ignore and the cross-domain brief should name. That is the reason no new trigger is proposed: the three escalation paths already have owners and letters.
+
+**What would change this reading:** a supplier-led day on which RSP LOSES to SPY (the break dragging the broad market, not just the leaders), or HYG at or below −0.5% on the same day. Either would mean the 11/20 pattern no longer describes how the break transmits.

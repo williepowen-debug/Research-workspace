@@ -30,6 +30,22 @@ Written 2026-10-23 before either print (first public: none). Registered at `dock
 
 **GRADED 2026-10-29 [KB-326]: Ambiguous (consumer-only), S2 stays 2.** No server order cuts; 4Q DRAM bits guided up at both (hynix +mid-20%, Samsung +mid-to-high teens); no price-down guide; 2027 HBM sold out (Samsung) and LTAs cover >50% of 2027–28 capacity (hynix). Both cite PC/mobile unit declines caused by memory cost, which is the Ambiguous row. No TrendForce 1Q27 forecast found. Since this is not the 2018 path, the working model leans toward the 2021 (shallow) analog, but the unit-decline language keeps it short of a clean bounce. STATUS is canonical.
 
+## Pre-stated test for Micron FQ1 FY27 (call Thu 2026-12-17, 2:30 pm MT)
+
+Written 2026-12-02 ~17:5x ET (`date` 17:50:24 ET at the price pull), BEFORE the print, on PROME's assignment of Will's 17:42 ET word (`inbox/2026-12-02_from-PROME_deeper-work-assignment.md`). **first public (the outcome): none found after search** (results not released; Micron's own date release, GlobeNewswire, Boise, 11/19: "fiscal first quarter earnings conference call on Thursday, Dec. 17, 2026, at 2:30 p.m. Mountain time", read at finviz's copy 12/02; investors.micron.com events list rendered empty to this client). Registered at `docket/CATALYSTS.tsv` (re-dated 12/16 → 12/17) and KB-516. MU $719.51, −1.65% (vendor close 12/02).
+
+**What it reads (all published at the release, 8-K Ex 99.1 and the prepared remarks):** (G) FQ2 revenue guide midpoint vs FQ1 actual revenue; (P) management's stated SEQUENTIAL price direction for DRAM and, separately, NAND in FQ2; (D) any data-center, AI or cloud customer order reduction, cancellation, push-out or inventory digestion. The FQ2 gross-margin guide is **VULCAN-190's** figure and is graded there only; this test does not re-grade or move it.
+
+| Outcome | Condition (first match wins, top to bottom) | Consequence |
+|---|---|---|
+| **TURN (2018 path)** | ANY of: G midpoint **below** FQ1 actual revenue · DRAM price stated to **decline** sequentially in FQ2 · a data-center/AI/cloud order cut, push-out or digestion **cited** (D) | S2 2 → 3, the consequence the 10/23 hynix/Samsung table gave its 2018 path; no band moves (bands key on contract prices); route HENRY and CARL; TERRY tradeability packet |
+| **AMBIGUOUS** | Not TURN, and ANY of: G midpoint 0.0% to under +2.0% above FQ1 actual · NAND (only) stated to decline · cuts named only in PC, phone or consumer | Record; no score change; read the stated reason |
+| **NO TURN** | Not TURN or AMBIGUOUS: G midpoint ≥ +2.0% above FQ1 actual, DRAM and NAND described up or flat, no (D) | Record; S2 stays 2; the equity drawdown stays a thermometer |
+
+Rules: G uses revenue in dollars as first published (midpoint if a range); "stated" means management's own words in the release or the prepared remarks, not an analyst's question or a third party's summary; a quantity-only statement (bits) is not a price statement. If no release by 12/31, the test is VOID (same as VULCAN-190). Unscored: no PREDICTIONS row (a read, not a forecast).
+
+**Forward view (unscored, VULCAN 12/02):** NO TURN about 0.65, AMBIGUOUS about 0.25 (most likely via a NAND-only decline; TrendForce's 11/19 forecast is NAND 0 to −5% in 1Q27 [KB-502]), TURN about 0.10. Why: DRAM contracts still rising into 4Q, 2027 HBM mostly contracted ('Micron Has Deals for Most of Its 2027 HBM Supply', title 12/02 [KB-515]), TrendForce 2027 DRAM revenue +69% [KB-486]. What would change it before the print: a TrendForce DRAM 1Q27 forecast at or below 0%, or hynix/Samsung naming server order cuts.
+
 ## Instrument (basket changed 2026-10-23, Will-approved)
 
 `tools/semi_watch.py` now reports **`memory_core_1mo_pct` = Micron + SanDisk** as the headline memory measure, with hard-disk makers WDC/STX in `hdd_1mo_pct`. The old four-name `memory_1mo_pct` stays as a legacy column so no past reading changes meaning; earlier rows were backfilled from their own per-stock figures [KB-285]. Core vs legacy: 10/16 −14.80% vs −17.91%; 10/23 **−24.09%** vs −25.56%. In August the old basket hid that memory itself was flat to up. `mag7.py`'s layer decomposition still groups WDC/STX with memory (separate tool, not changed).
