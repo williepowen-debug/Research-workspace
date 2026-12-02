@@ -65,9 +65,9 @@ The successor regime to the 2007 Interim Guidelines — governs Lake Powell + La
 | **2026-11-26** | Memphis observed vs NWPS −5.1 ft; St. Louis barge print (Thursday; holiday shift not checked) | C5 | forecast issued 11/23 · weekly | levels only, NO GRADE; then C5 3 or 2 (KB-304) |
 | **2026-11-27** | PROME's WQ-735 recipe test (D:L1239) | — | confirmed (DOCKET) | no recipe switch before its packet |
 | **~2026-11-27** | Kaub 10th complete day ≥77 cm if it holds (run began 11/18) | C5 | estimated | grade 'European low water ended' (WQ-741 A, charter); 7 of 10 at 11/24 |
-| **2026-11-30** | Atlantic season ends | C1 | fixed | AEO-01 + C1 channel-kill, grade next session |
-| **2026-12-02** | C6 agreement band ORANGE if unexecuted | C6 | confirmed (KB-205) | grade on the letter |
-| **2026-12-02** | Flood-alert check review with WALTER | C4 | confirmed (WALTER 7j) | keep or drop; send WALTER a line |
+| **2026-11-30** | Atlantic season ends | C1 | fixed | ✅ DONE 12/02: AEO-01 HIT, C1 kill fired, C1 2→1 (KB-355) |
+| **2026-12-02** | C6 agreement band ORANGE if unexecuted | C6 | confirmed (KB-205) | ✅ ORANGE recorded 12/02 (KB-356) |
+| **2026-12-02** | Flood-alert check review with WALTER | C4 | confirmed (WALTER 7j) | ✅ view sent to WALTER and PROME 12/02 (WQ-809 is Will's) |
 | **2026-12-03** | CAP board | C6 | confirmed (CAP look-ahead, KB-291) | read for agreement action |
 | **2026-12-04** | FAO Food Price Index · AEO-14 window closes · FEMA cost-shift study (D:L784, CORAL lead) | C2 · C3 · C4 | confirmed | WQ-737 leg read (needs ~126.7) · contribute by packet if CORAL asks |
 | **2026-12-07** | PROME's WQ-735 refusal list to Will (D:L1237) · MWD committees | — · C6 | confirmed | artemis.bm, FICH on the list |
