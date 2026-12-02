@@ -81,7 +81,7 @@ things in context are what needs doing.
    follow-up queue.
 3. **Read `MEMORY.md`** — cross-session feedback, findings, references, and Session
    Notes (ends on NEXT SESSION action items).
-3a. **Read `LESSONS.md`** — OTTO's Mistake → Rule → evidence table. Use the relevant row before a grade or route; it references canonical rules rather than duplicating them. (Will-approved rebuild October14, reaffirmed October19.)
+3a. **Read `LESSONS.md`** — OTTO's Mistake → Rule → evidence table. Use the relevant row before a grade or route; it references canonical rules rather than duplicating them. (Will-approved rebuild October 14, reaffirmed October 19.)
 4. **Scan `thesis/PREDICTIONS.tsv`** — **automated by the boot kit.** Run it once,
    covers this step + step 5 + a price snapshot (~2s):
    ```
@@ -263,27 +263,27 @@ else references it. *(Finalized via the Phase-3b cross-doc audit, 2026-06-02. Ro
 | `thesis/PREDICTIONS.tsv` | The falsifiable-claim ledger (9-col schema) — every OTTO-NN + status. *Moved from `workbook/` → `thesis/` on 2026-06-09; boot scripts updated.* | Narrative; dashboard values; resolved-row post-mortems (→ PREDICTIONS_ARCHIVE) |
 | `thesis/PREDICTIONS_ARCHIVE.md` | Post-mortems for resolved PREDICTIONS rows: substance vs window outcome, calibration lesson. Calibration scoreboard at top. Read at calibration-review pass, not at boot | The active TSV rows (those stay in `PREDICTIONS.tsv` with status); failure-pattern *rules* (those live in THESIS § Predictions) |
 | `workbook/ML.tsv` | Append-only dated master-log of observations (the event record) | Forward predictions (→ PREDICTIONS); live dashboard state (→ STATUS) |
-| `workbook/VX.tsv` | **FROZEN registry/history** sinceJuly4: retained vector IDs/rungs/category; no maintained current values | Current decisions → STATUS; do not cite frozen Current_Value |
-| `workbook/VX_HISTORY.tsv` | **FROZEN2026-10-14**, two January26 historical rows | Live values → STATUS; VX is also frozen |
-| `workbook/FLOW.tsv` | **FROZEN2026-07-04** historical transmission map | Operative chain → thesis/THESIS.md; no live telemetry |
-| `workbook/KB.tsv` | **FROZEN2026-07-25** structured historical facts/STALE_BY tagging precedent | Current evidence → STATUS; expired rows are not live facts |
-| `workbook/ABS_ISSUANCE.tsv`, `workbook/EXTENSION_PROXY.tsv` | **FROZEN2026-07-25** manual-stub artifacts; stub scripts archivedOctober14 | Not maintained feeds; no default-zero issuance/extension inference |
+| `workbook/VX.tsv` | **FROZEN registry/history** since July 4: retained vector IDs/rungs/category; no maintained current values | Current decisions → STATUS; do not cite frozen Current_Value |
+| `workbook/VX_HISTORY.tsv` | **FROZEN 2026-10-14**, two January 26 historical rows | Live values → STATUS; VX is also frozen |
+| `workbook/FLOW.tsv` | **FROZEN 2026-07-04** historical transmission map | Operative chain → thesis/THESIS.md; no live telemetry |
+| `workbook/KB.tsv` | **FROZEN 2026-07-25** structured historical facts/STALE_BY tagging precedent | Current evidence → STATUS; expired rows are not live facts |
+| `workbook/ABS_ISSUANCE.tsv`, `workbook/EXTENSION_PROXY.tsv` | **FROZEN 2026-07-25** manual-stub artifacts; stub scripts archived October 14 | Not maintained feeds; no default-zero issuance/extension inference |
 | `workbook/HOLMAN_MONTHLY.tsv` | **LIVE** (since 2026-12-01): Holman's sworn monthly Tricolor auction applications, one row each (vehicles, net proceeds, deficiency). Feeds STATUS row "Tricolor Auction Recovery", matrix V2's source. Header carries `Last real data refresh:` | Trustee Form 1 figures (→ STATUS); derived recovery % |
 | `workbook/PANEL_10D.tsv` | **LIVE** 10-D deal panel (9 deals, 3 tiers): 60+ DQ, CNL, ANL, recovery, extension rate, disclosed `collection_period`, issuer `months_seasoned` (Bridgecrest: exhibit-derived). Written ONLY by `scripts/panel_10d.py` | Hand edits; an index or blended average |
-| `workbook/SHELF_ACTIVITY.tsv` | **FROZEN2026-09-02** July25 annual-vintage probe record; fresh dry-run evidence saved with dated research | Annual existence does not prove uninterrupted access/no later halt; live interpretation → STATUS |
-| `workbook/CROSS_AGENT_LOG.tsv` | **FROZEN2026-07-25** partial outbound history | Current delivery evidence → committed WALTER packets/receipts, not this subset |
+| `workbook/SHELF_ACTIVITY.tsv` | **FROZEN 2026-09-02** July 25 annual-vintage probe record; fresh dry-run evidence saved with dated research | Annual existence does not prove uninterrupted access/no later halt; live interpretation → STATUS |
+| `workbook/CROSS_AGENT_LOG.tsv` | **FROZEN 2026-07-25** partial outbound history | Current delivery evidence → committed WALTER packets/receipts, not this subset |
 | `scripts/` | Boot automation (`boot.py` orchestrator → `predictions_due.py` + `catalyst_countdown.py` + price snapshot) and instruments (`panel_10d.py`, `severity_divergence.py`, `shelf_halt_monitor.py`). The two manual-check stubs were retired to `archive/` 2026-10-14: run bare, they appended placeholder rows to FROZEN ledgers | — |
 | `docket/CATALYSTS.tsv` | Machine-readable forward-event feed (8-col: date/event/what_to_check/threshold_signal/priority/who_cares/notes/date_class). Read by `catalyst_countdown.py` at boot. Source of truth for dated events. **Maintained by WINTERKORN sub-agent** (not edited by OTTO directly during normal sessions; OTTO applies WINTERKORN's flagged-for-OTTO escalations). Swept rows >30 days old move verbatim to `docket/CATALYSTS_ARCHIVE.tsv` (not a boot read) | Narrative (→ STATUS CRITICAL TIMELINE, the human twin); the prediction ledger (→ thesis/PREDICTIONS.tsv); live dashboard values |
 | `docket/WINTERKORN.md` | **Sub-agent spec** (mandate, autonomy gradient, read/write-set, truth model, the job, return format). OTTO-internal docket steward — spawned every OTTO session with ≥7 days since its last run, plus T-3 pre-hearing. Not a network peer. Auto-domain reference (VW Dieselgate executive-knew archetype). | Live state (→ WINTERKORN_MEMORY); analytical judgment (→ THESIS); anything outside docket/ scope |
 | `docket/WINTERKORN_MEMORY.md` | **Sub-agent state** — LAST RUN (history), PENDING (OTTO-side decisions queued), STANDING MONITORS (recurring watches), CALIBRATION (OTTO-owned accept/decline log; WINTERKORN reads but never writes), NEXT RUN HINTS. Superseded run entries and cleared PENDING → `docket/WINTERKORN_MEMORY_ARCHIVE.md` (verbatim, not a read) | The durable spec (→ WINTERKORN.md); CATALYSTS data itself |
 | `MEMORY.md` | Cross-session feedback, findings, references, Session Notes (CHANGES/LAST/NEXT) | Recaps of STATUS values (reference, don't copy) |
 | `LAST_COMPLETION.md` | The per-session hand-off | Durable learnings (→ MEMORY) |
-| `TRADE.md` | **FROZEN2026-07-04** dated historical ideas, with later factual correction banners | No current holdings/prices/instructions; TERRY constructs, Will approves |
+| `TRADE.md` | **FROZEN 2026-07-04** dated historical ideas, with later factual correction banners | No current holdings/prices/instructions; TERRY constructs, Will approves |
 | `RESEARCH_STATUS.md` | Completed-research index + exhausted-sources / research queue | ⚠ Live monitoring snapshots (those duplicate STATUS § CRITICAL TIMELINE) |
 | `STALE_PUNCHLIST.md` | Standing stale-doc inventory + priority-ordered refresh plan; re-audit each major session. The "what needs work next" list — check it when planning a maintenance/refresh pass | Live state; the actual refreshed content (this is the to-do, not the fix) |
-| `EDGAR_8K_MONITOR.md` | Live EDGAR search **method**; bank-watchlist half archivedOctober14 | No live bank sizing/watchlist; REGINALD owns sizing, dedicated desks own their filings |
+| `EDGAR_8K_MONITOR.md` | Live EDGAR search **method**; bank-watchlist half archived October 14 | No live bank sizing/watchlist; REGINALD owns sizing, dedicated desks own their filings |
 | `archive/OUTBOX_deprecated.md` | *(Retired 2026-12-01 — legacy HERMES transport buffer; superseded by WALTER inbox routing)* | Anything live |
-| `LESSONS.md` | Desk mistake patterns and pointers to evidence; read at boot3a | Live metrics, duplicated canonical prediction/gate rules |
+| `LESSONS.md` | Desk mistake patterns and pointers to evidence; read at boot 3a | Live metrics, duplicated canonical prediction/gate rules |
 | `CLAUDE.md` | Identity, domain scope, boot/closeout protocol, threshold *rules*, these conventions, one-line pointer to canonical thesis | **The canonical thesis** (→ thesis/THESIS.md); **any current value or case status** (all live state → STATUS) |
 
 ---
@@ -363,7 +363,7 @@ All predictions go in `thesis/PREDICTIONS.tsv` with 9-col schema (matches BROCK/
 - **Confidence:** Percentage
 - **Resolve_Date:** Specific date (not a range like "Q2 2026")
 - **Invalidation:** What observation would falsify it
-- **Status:** OPEN / CONFIRMED / FALSIFIED / NEEDS_VERIFY; **STUCK** for an instrument/window that cannot resolve, per fleet STATE_VOCABULARY Class3. STUCK is a state, not a confidence cut; preserve original terms.
+- **Status:** OPEN / CONFIRMED / FALSIFIED / NEEDS_VERIFY; **STUCK** for an instrument/window that cannot resolve, per fleet STATE_VOCABULARY Class 3. STUCK is a state, not a confidence cut; preserve original terms.
 
 Review predictions weekly. Update on new data.
 
@@ -383,7 +383,7 @@ OTTO's job: Generate signal. Not position sizing.
 
 ### Historical Activist Reference
 
-**Metadata reconciled October25 (s039):** the table below is historical reference, not a verified current-firm roster. The September28/30 adoption in `board_log.tsv` retired the Hindenburg phrase and records the nine accepted monitoring phrases. No current firm-status claim or new route/phrase is adopted here; root/WALTER routing and existing dated report checks govern.
+**Metadata reconciled October 25 (s039):** the table below is historical reference, not a verified current-firm roster. The September 28/30 adoption in `board_log.tsv` retired the Hindenburg phrase and records the nine accepted monitoring phrases. No current firm-status claim or new route/phrase is adopted here; root/WALTER routing and existing dated report checks govern.
 
 | Firm | Style | Typical Targets | Alert Level |
 |------|-------|-----------------|-------------|
@@ -414,11 +414,11 @@ OTTO's job: Generate signal. Not position sizing.
 
 - We had CVNA put position with correct thesis (GPU compression, margin miss)
 - Closed for $86 loss before EOD
-- Gotham published a FOLLOW-UP on February18 earnings day; the January28 initial report was21days earlier
+- Gotham published a FOLLOW-UP on February 18 earnings day; the January 28 initial report was 21 days earlier
 - Stock dropped 24% after we closed
 - **Root cause:** Short-seller report timing not factored into exit decision
 
-**Research rule (reconciled s034):** perform the existing T-7/earnings report check, record initial versus follow-up identity, and infer no dependable publication calendar. Historical offsets48/21/0/18days are small and partly dependent (`research/2026-10-19_readiness/SHORT_REPORT_TIMING.md`). Any holding/exit/sizing decision remains TERRY/Will.
+**Research rule (reconciled s034):** perform the existing T-7/earnings report check, record initial versus follow-up identity, and infer no dependable publication calendar. Historical offsets 48/21/0/18 days are small and partly dependent (`research/2026-10-19_readiness/SHORT_REPORT_TIMING.md`). Any holding/exit/sizing decision remains TERRY/Will.
 
 ---
 
@@ -510,4 +510,4 @@ The Doc Ownership table above is the map: one row per file or folder, what it ow
 
 ---
 
-*OTTO CLAUDE.md **v3.1** | 2026-11-05 — s041: combination watch step 3a (WQ-622), Secondary thesis labelled a hypothesis, trigger row updated; no threshold or routing authority changed. Prior v3.0 2026-10-19: LESSONS rebuilt and added as boot3a. **Full version/structural history → `MAINTENANCE.md`.***
+*OTTO CLAUDE.md **v3.1** | 2026-11-05 — s041: combination watch step 3a (WQ-622), Secondary thesis labelled a hypothesis, trigger row updated; no threshold or routing authority changed. Prior v3.0 2026-10-19: LESSONS rebuilt and added as boot 3a. **Full version/structural history → `MAINTENANCE.md`.***
