@@ -692,7 +692,48 @@ def selftest():
     return 0 if n_fail == 0 else 1
 
 
+USAGE = """usage: panel_10d.py [--dry-run] [--only <deal substring>] [--history <N>] [--backfill] | --selftest | --help
+  (no flag)   full refresh: fetch the latest 10-D per deal and rewrite workbook/PANEL_10D.tsv
+  --dry-run   fetch and print, write nothing
+  --only S    restrict to deals whose name contains S (case-insensitive)
+  --history N fetch the last N filings per deal
+  --backfill  re-parse every filing already on the ledger, plus anything newer
+  --selftest  run the offline tests, no network
+Any other argument is refused before any fetch (rc 2)."""
+
+
+def check_args(argv):
+    """Refuse unknown or incomplete flags BEFORE any network call or write (added
+    2026-12-01, DAEDALUS changelist item 3: a misspelled --dryrun or a --help used to
+    fall through to a full refresh that rewrites the LIVE ledger). Returns an rc or None."""
+    takes_value = {"--history", "--only"}
+    bare = {"--dry-run", "--selftest", "--backfill"}
+    i = 0
+    while i < len(argv):
+        a = argv[i]
+        if a in ("--help", "-h"):
+            print(USAGE)
+            return 0
+        if a in takes_value:
+            if i + 1 >= len(argv) or argv[i + 1].startswith("--"):
+                print(f"panel_10d.py: REFUSED: {a} needs a value; nothing fetched, nothing written", file=sys.stderr)
+                return 2
+            if a == "--history" and not argv[i + 1].isdigit():
+                print(f"panel_10d.py: REFUSED: --history needs a whole number, got {argv[i + 1]!r}; nothing fetched, nothing written", file=sys.stderr)
+                return 2
+            i += 2
+            continue
+        if a not in bare:
+            print(f"panel_10d.py: REFUSED: unknown argument {a!r}; nothing fetched, nothing written. Run --help for the flags.", file=sys.stderr)
+            return 2
+        i += 1
+    return None
+
+
 def main():
+    rc = check_args(sys.argv[1:])
+    if rc is not None:
+        return rc
     want = 1
     if "--history" in sys.argv:
         want = int(sys.argv[sys.argv.index("--history") + 1])
