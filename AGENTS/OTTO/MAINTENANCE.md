@@ -15,6 +15,98 @@ routine content edits. Archive to `archive/` if it grows past ~300 lines (SAM ca
 ---
 
 
+### 2026-12-01 s052 — charter history moved out verbatim (DAEDALUS changelist item 7, Will "yes" 21:07 ET)
+
+**Trigger:** charter at 48,965 of 50,000 B. **What changed:** the blocks below left `CLAUDE.md` byte-for-byte, each replaced by a one-line pointer here; no rule changed. **Boot-impact:** none. **Lessons:** history kept inside a charter crowds out the next rule.
+
+#### 2026-12-01 charter history
+
+**Header stamp note (was line 5):**
+
+> *Stamp reconciled 2026-09-12 (s022), DAEDALUS profile finding **F-2**: this header read `v2.5 | 2026-06-08` while the footer read `v2.7 | 2026-06-09`, and the file had been edited as recently as 9/2. **The footer's version is the true one** — v2.7 is the WINTERKORN introduction — so the header is moved to it and the date to this session's edit. The 7/4, 8/27 and 9/2 content edits carried no version bump; that is a convention, not a defect. **Structural history is `MAINTENANCE.md`, not this line.** A booting reader takes the header at face value, and two stamps that disagree mean neither can be trusted.*
+
+**§ Git, WALTER-drop amendment note (was lines 224-234):**
+
+  > ⚠️ **AMENDED 2026-08-27 — this line previously read: *"the WALTER inbox signal drop stays
+  > untracked — WALTER processes + commits it himself; never commit it."*** That wording stood from
+  > its authoring until 2026-08-27 and **directly contradicted root carve-out ①.** The conflict went
+  > live **twice in one day** (four OTTO-authored signal packets left untracked with the recipients
+  > dark, including CARL's overdue V2 downgrade-leg spec; PROME repaired delivery both times with
+  > committed pointer packets). **Will ruled it 2026-08-27, verbatim "row 102 ruled (a)": root
+  > carve-out ① OVERRIDES this local line.** Ruling record — including the deciding check, that
+  > WALTER's `BOARD_CONSUMPTION_SPEC.md` contains **no** requirement that drops stay untracked —
+  > `PROME/proposals/2026-08-27_row102-carveout1-vs-otto-local-RULED-a.md` (`2dca890e8`).
+  > **Amended with provenance, never silently deleted.** The PROME pointer-packet class retires for
+  > future OTTO drops: the author's own commit is now the delivery guarantee.
+
+**§ How to Signal, correction note (was lines 328-329):**
+
+> ⛔ **CORRECTED 2026-09-02 — this section previously said *"Append to `AGENTS/SIGNALS.md`"* and the trigger table above still names recipient desks directly. Read together at 🔴 URGENT speed, that instructed OTTO to route AROUND WALTER, which root canon forbids and closeout step 7 explicitly contradicts (*"Do not write directly into other agents' inboxes"*).**
+> **Found by auditing rules whose consequence is currently MOOT** (LIQUID, KB-LIQ-124, 2026-09-02): **not one of these triggers has ever fired**, so the conflict had never been exercised — and the first time it would be exercised is the single highest-consequence event on this desk, at maximum urgency, when nobody re-reads the protocol.
+
+**§ Related-Party Manipulation, the superseded wording (was line 449):**
+
+**What OTTO's line used to say:** *"Bridgecrest services $26B at 0.117% fee (below market)"* — stated as fact, **no `[EST]` tag, no attribution, and the perimeter widened from third-party whole-loan sales to the ENTIRE $26B managed portfolio.** That portfolio includes the ABS trusts, and **the trusts demonstrably do not pay 0.117%.**
+
+**Step 7a, ordering-rule rationale:**
+
+*(Why an ORDERING rule and not a reminder: the 7/31 fleet audit found 5-of-5 content-stale briefs had refreshed and then kept working — **zero** had skipped the refresh. "Refresh every closeout" cannot fix a brief that is written mid-session and then outrun by the session's own later findings. Objections route to NEXUS, which owns the schema — not PROME.)*
+
+**Step 7a, wording before s048:**
+
+*(Until s048, 2026-11-19, this step read "Mandatory every session, even no-change — minimum is refreshing the As of stamp + STATUS commit hash"; replaced on PROME's prome-36 letter relaying WQ-719 A / WQ-721 A. History: `git log -p -- AGENTS/OTTO/CLAUDE.md`.)*
+
+**## File Structure tree (was lines 503-550; duplicated Doc Ownership and was wrong by 12/01):**
+
+## File Structure
+
+```
+AGENTS/OTTO/
+├── CLAUDE.md           # This file — instructions + domain
+├── STATUS.md           # Live dashboard — signals, watchlists, timeline, thesis-state MIRROR (root byte cap 32,550 B)
+├── STATUS_COLD.md      # Verbatim rotated rows + old session pointers (NOT a boot read; hot STATUS wins)
+├── board_log.tsv       # Inbox consumption log (one row per packet consumed)
+├── registry/corrections_receipts.tsv  # R1 correction receipts (WQ-399 field form)
+├── MAINTENANCE.md      # Structural change-log — docs/scripts/protocol (why it's built this way)
+├── NEXUS_BRIEF.md      # Cross-agent synthesis brief (Tier-2 opt-in; rewritten only when owed, WQ-719 A)
+├── MEMORY.md           # Cross-session memory (feedback/findings/references)
+├── LAST_COMPLETION.md  # Prior session hand-off
+├── TRADE.md            # FROZEN 2026-07-04 — history only
+├── RESEARCH_STATUS.md  # What's been researched
+├── STALE_PUNCHLIST.md  # Standing stale-doc inventory + ordered refresh plan (re-audit each major session)
+├── thesis/
+│   ├── THESIS.md           # Canonical versioned thesis (v1.0+) — Primary/Secondary/Carvana sub-thesis/transmission/why-now/conviction/risk
+│   ├── CHANGELOG.md        # Thesis/POV-pivot audit trail (analytical Was→Is + Trigger + Touches)
+│   ├── PREDICTIONS.tsv     # Falsifiable claims (9-col standard schema)
+│   └── PREDICTIONS_ARCHIVE.md  # Resolved-row post-mortems + calibration scoreboard
+├── scripts/
+│   ├── boot.py             # Boot orchestrator — price + predictions + catalysts + WINTERKORN cadence (~3s)
+│   ├── predictions_due.py  # Boot step 4 — OVERDUE/DUE-SOON scan of thesis/PREDICTIONS.tsv
+│   ├── catalyst_countdown.py # Boot step 5 — countdown off docket/CATALYSTS.tsv
+│   ├── panel_10d.py        # 10-D performance panel → workbook/PANEL_10D.tsv (--backfill, --selftest, seasoning control)
+│   ├── severity_divergence.py  # Severity-Divergence Test (Secondary-thesis falsifier; quarterly)
+│   ├── shelf_halt_monitor.py   # OTTO-07 shelf-halt probe → workbook/SHELF_ACTIVITY.tsv
+│   └── backfill_collection_period.py # one-off 2026-09-02 (spent)   [stubs abs_issuance_tracker.py + extension_proxy.py → archive/ 2026-10-14]
+├── docket/
+│   ├── CATALYSTS.tsv         # Machine-readable forward-event feed (8-col) — boot step 5 source; WINTERKORN-maintained
+│   ├── CATALYSTS_ARCHIVE.tsv # Swept rows >30 days old, verbatim (not a boot read)
+│   ├── WINTERKORN.md         # Sub-agent spec — docket steward (each OTTO session ≥7d since last run + T-3 pre-hearing)
+│   ├── WINTERKORN_MEMORY.md  # Sub-agent state — LAST RUN / PENDING / STANDING MONITORS / CALIBRATION / NEXT RUN HINTS
+│   └── WINTERKORN_MEMORY_ARCHIVE.md # Superseded run entries + cleared PENDING, verbatim (not a read)
+├── research/
+│   └── outputs/        # RP-OTT-x.x research packages
+├── workbook/
+│   ├── ML.tsv          # Master Log (append-only observations)
+│   ├── PANEL_10D.tsv   # 10-D deal panel (LIVE; key = deal + collection_period)
+│   ├── SHELF_ACTIVITY.tsv # OTTO-07 shelf probe (event-driven)
+│   ├── VX.tsv          # Vectors (FROZEN — history only)
+│   └── FLOW.tsv        # Transmission pathways (FROZEN)
+├── sources/            # Raw materials
+└── briefings/          # Audio briefings
+```
+
+---
+
 ### 2026-11-19 s048 — NEXUS_BRIEF write-back cadence moved to WQ-719 A / WQ-721 A
 
 **Trigger:** PROME prome-36 launch letter (11/19), carrying Will's WQ-719 A (2026-11-18 12:10 ET) and WQ-721 A (15:44 ET) in NEXUS's wording (schema § 4.1). **What changed:** closing step 7a no longer says "Mandatory every session, even no-change"; the brief is rewritten only when a figure, threshold, or cross-desk send or wait in it changed, PIN-UNRESOLVED is repaired pin-only, STALE-PIN is advisory. Amendment 10 ordering kept for sessions that do rewrite. Doc Ownership row and File Structure comment updated to match. No version bump (wording within an existing step). **Files touched:** `CLAUDE.md` (step 7a, Doc Ownership row, File Structure line). **Boot-impact:** none at boot; closeout writes the brief less often. **Lessons:** the old line's "even no-change" refresh is what WQ-719 A retires; a lagging pin is now the normal state of an unchanged brief.

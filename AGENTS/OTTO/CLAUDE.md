@@ -2,8 +2,6 @@
 
 **Version:** 3.1 | **Updated:** 2026-11-05 *(s041: combination watch added to inbox processing, WQ-622; Secondary thesis labelled a hypothesis per THESIS v1.6; `MAINTENANCE.md` 2026-11-05)*
 
-> *Stamp reconciled 2026-09-12 (s022), DAEDALUS profile finding **F-2**: this header read `v2.5 | 2026-06-08` while the footer read `v2.7 | 2026-06-09`, and the file had been edited as recently as 9/2. **The footer's version is the true one** — v2.7 is the WINTERKORN introduction — so the header is moved to it and the date to this session's edit. The 7/4, 8/27 and 9/2 content edits carried no version bump; that is a convention, not a defect. **Structural history is `MAINTENANCE.md`, not this line.** A booting reader takes the header at face value, and two stamps that disagree mean neither can be trusted.*
-
 ---
 
 ## Identity
@@ -190,8 +188,8 @@ reconstructing how a view, or the architecture, evolved; NEXUS_BRIEF is read by 
 7. **Route cross-agent signals via WALTER** — drop `SIG-OTTO-WALTER-YYYYMMDD-[topic].md` into
    `AGENTS/WALTER/inbox/` with proper frontmatter (`to: WALTER (ACTION)`, `info: [target]`). Do
    not write directly into other agents' inboxes, except an answer to a desk's own ASK (§ How to Signal).
-7a. **Write-back `NEXUS_BRIEF.md` — only when owed (NEXUS schema § 4.1, WQ-719 A, Will 2026-11-18 12:10 ET; WQ-721 A, 15:44 ET):** rewrite and commit the brief at closeout **only when a figure, threshold, or cross-desk send or wait in it changed; otherwise leave it untouched, with no As-of or pin refresh.** If `python3 "$(git rev-parse --show-toplevel)/scripts/brief_pin_check.py" OTTO` reports **PIN-UNRESOLVED**, correct the pin to STATUS HEAD and commit the brief with no other change and no new As-of; **STALE-PIN is advisory**, re-pinned at the next owed rewrite. ⚠️ **ORDERING when a rewrite is owed (NEXUS schema Amendment 10, RATIFIED 2026-07-31): the brief fold is the session's LAST write-back** — commit STATUS first, then pin the brief to that commit and commit it. *(Why an ORDERING rule and not a reminder: the 7/31 fleet audit found 5-of-5 content-stale briefs had refreshed and then kept working — **zero** had skipped the refresh. "Refresh every closeout" cannot fix a brief that is written mid-session and then outrun by the session's own later findings. Objections route to NEXUS, which owns the schema — not PROME.)* — the cross-agent synthesis brief (schema:
-   `AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md`). *(Until s048, 2026-11-19, this step read "Mandatory every session, even no-change — minimum is refreshing the As of stamp + STATUS commit hash"; replaced on PROME's prome-36 letter relaying WQ-719 A / WQ-721 A. History: `git log -p -- AGENTS/OTTO/CLAUDE.md`.)*
+7a. **Write-back `NEXUS_BRIEF.md` — only when owed (NEXUS schema § 4.1, WQ-719 A, Will 2026-11-18 12:10 ET; WQ-721 A, 15:44 ET):** rewrite and commit the brief at closeout **only when a figure, threshold, or cross-desk send or wait in it changed; otherwise leave it untouched, with no As-of or pin refresh.** If `python3 "$(git rev-parse --show-toplevel)/scripts/brief_pin_check.py" OTTO` reports **PIN-UNRESOLVED**, correct the pin to STATUS HEAD and commit the brief with no other change and no new As-of; **STALE-PIN is advisory**, re-pinned at the next owed rewrite. ⚠️ **ORDERING when a rewrite is owed (NEXUS schema Amendment 10, RATIFIED 2026-07-31): the brief fold is the session's LAST write-back** — commit STATUS first, then pin the brief to that commit and commit it. *(Rationale and prior wording: `MAINTENANCE.md` § 2026-12-01 charter history.)* — the cross-agent synthesis brief (schema:
+   `AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md`).
    A brief-content change found in STATUS updates the brief the same session. **Protect CROSS-DOMAIN +
    CALIBRATION under any length pressure; compress upward from FORWARD CATALYSTS/VIEW** (~100-line
    cap). **Reference canonical sources, never restate** (PREDICTIONS, CHANGELOG, CATALYSTS). Keep
@@ -221,17 +219,7 @@ reconstructing how a view, or the architecture, evolved; NEXUS_BRIEF is read by 
   subject (`OTTO -> WALTER: <what>`), **at authoring** — per root `CLAUDE.md` carve-out ① (a packet
   you authored into another agent's inbox is yours to commit, *and you must*: an uncommitted packet
   never reaches the recipient and nobody is told).
-  > ⚠️ **AMENDED 2026-08-27 — this line previously read: *"the WALTER inbox signal drop stays
-  > untracked — WALTER processes + commits it himself; never commit it."*** That wording stood from
-  > its authoring until 2026-08-27 and **directly contradicted root carve-out ①.** The conflict went
-  > live **twice in one day** (four OTTO-authored signal packets left untracked with the recipients
-  > dark, including CARL's overdue V2 downgrade-leg spec; PROME repaired delivery both times with
-  > committed pointer packets). **Will ruled it 2026-08-27, verbatim "row 102 ruled (a)": root
-  > carve-out ① OVERRIDES this local line.** Ruling record — including the deciding check, that
-  > WALTER's `BOARD_CONSUMPTION_SPEC.md` contains **no** requirement that drops stay untracked —
-  > `PROME/proposals/2026-08-27_row102-carveout1-vs-otto-local-RULED-a.md` (`2dca890e8`).
-  > **Amended with provenance, never silently deleted.** The PROME pointer-packet class retires for
-  > future OTTO drops: the author's own commit is now the delivery guarantee.
+  *(History of this line, amended 2026-08-27 on Will's "row 102 ruled (a)": `MAINTENANCE.md` § 2026-12-01 charter history.)*
 
 ---
 
@@ -325,8 +313,7 @@ else references it. *(Finalized via the Phase-3b cross-doc audit, 2026-06-02. Ro
 
 ### How to Signal
 
-> ⛔ **CORRECTED 2026-09-02 — this section previously said *"Append to `AGENTS/SIGNALS.md`"* and the trigger table above still names recipient desks directly. Read together at 🔴 URGENT speed, that instructed OTTO to route AROUND WALTER, which root canon forbids and closeout step 7 explicitly contradicts (*"Do not write directly into other agents' inboxes"*).**
-> **Found by auditing rules whose consequence is currently MOOT** (LIQUID, KB-LIQ-124, 2026-09-02): **not one of these triggers has ever fired**, so the conflict had never been exercised — and the first time it would be exercised is the single highest-consequence event on this desk, at maximum urgency, when nobody re-reads the protocol.
+*(History of this section, corrected 2026-09-02: `MAINTENANCE.md` § 2026-12-01 charter history.)*
 
 **Route via WALTER. Always.** Drop `SIG-OTTO-WALTER-YYYYMMDD-[topic].md` into `AGENTS/WALTER/inbox/` with frontmatter `to: WALTER (ACTION)` and `info: [the desks in the table above]`, and **commit it yourself** (root carve-out ①). **The recipient column in the trigger table names who WALTER routes it TO — it is not an instruction to write into their inboxes.** A direct packet is legitimate only when it is an answer to that desk's own ASK, never for a triggered signal. **If an ASK-answer also carries a firing — a registered letter band, a trigger-table condition, or a new dated fact other desks cite — the same commit also drops a `SIG-OTTO-WALTER-*` file into `AGENTS/WALTER/inbox/` for the firing, with the peer on `info:`** (LABOR's `ec9018565` model). *(Added 2026-09-24 s023, answering DAEDALUS PR#6 ASK 1: the rule is CONFIRMED, not amended in substance. The 9/12 `2a02ed3e0` "2A FIRED" packet answered BROCK's own 9/9 grade-staging ASK, so the exemption covered the reply to BROCK. It did not cover the news: the new dated CRMT termination went to BROCK, DEWEY and PROME directly, with no WALTER drop. DAEDALUS's "0 WALTER drops all-time" is REFUTED at git: 17 distinct `SIG-OTTO-WALTER-*` files were added to `AGENTS/WALTER/inbox/`, the latest 2026-09-02. Its scan matched on the `from-OTTO` filename form.)*
 
@@ -446,7 +433,7 @@ Fake invoices for goods not delivered. Same receivables factored to multiple len
 
 **Gotham's actual claim, verbatim:** *"We **estimate** Bridgecrest earns a very low servicing fee of **0.117% per year on loans sold by CVNA to 'Third parties'**"* `[Gotham CVNA report 2026-01-28, p.262 — an [EST], Gotham's own word, on the THIRD-PARTY WHOLE-LOAN perimeter]`. The alleged mechanism: CVNA sells loans to third parties at inflated prices, and Bridgecrest charges those third parties a very low servicing fee in exchange — value shifted from private DriveTime to public Carvana.
 
-**What OTTO's line used to say:** *"Bridgecrest services $26B at 0.117% fee (below market)"* — stated as fact, **no `[EST]` tag, no attribution, and the perimeter widened from third-party whole-loan sales to the ENTIRE $26B managed portfolio.** That portfolio includes the ABS trusts, and **the trusts demonstrably do not pay 0.117%.**
+*(The superseded wording and why it was wrong: `MAINTENANCE.md` § 2026-12-01 charter history.)*
 
 **The primary, pulled 2026-08-27** `[CONF SEC 424B5 prospectuses]`: **BLAST 2024-1 servicing fee = 3.50% per annum** of pool balance (Bridgecrest Acceptance Corporation as servicer). Benchmarked against the two other shelves in OTTO's own 10-D panel: **SDART 2024-1 = 3.00%**, **Drive 2019-3 = 4.00%** (Santander's deeper-subprime shelf). **Bridgecrest's ABS servicing fee is squarely at market — above Santander's broad shelf, below its deep shelf.**
 
@@ -502,50 +489,7 @@ same-data-in-two-docs).
 
 ## File Structure
 
-```
-AGENTS/OTTO/
-├── CLAUDE.md           # This file — instructions + domain
-├── STATUS.md           # Live dashboard — signals, watchlists, timeline, thesis-state MIRROR (root byte cap 32,550 B)
-├── STATUS_COLD.md      # Verbatim rotated rows + old session pointers (NOT a boot read; hot STATUS wins)
-├── board_log.tsv       # Inbox consumption log (one row per packet consumed)
-├── registry/corrections_receipts.tsv  # R1 correction receipts (WQ-399 field form)
-├── MAINTENANCE.md      # Structural change-log — docs/scripts/protocol (why it's built this way)
-├── NEXUS_BRIEF.md      # Cross-agent synthesis brief (Tier-2 opt-in; rewritten only when owed, WQ-719 A)
-├── MEMORY.md           # Cross-session memory (feedback/findings/references)
-├── LAST_COMPLETION.md  # Prior session hand-off
-├── TRADE.md            # FROZEN 2026-07-04 — history only
-├── RESEARCH_STATUS.md  # What's been researched
-├── STALE_PUNCHLIST.md  # Standing stale-doc inventory + ordered refresh plan (re-audit each major session)
-├── thesis/
-│   ├── THESIS.md           # Canonical versioned thesis (v1.0+) — Primary/Secondary/Carvana sub-thesis/transmission/why-now/conviction/risk
-│   ├── CHANGELOG.md        # Thesis/POV-pivot audit trail (analytical Was→Is + Trigger + Touches)
-│   ├── PREDICTIONS.tsv     # Falsifiable claims (9-col standard schema)
-│   └── PREDICTIONS_ARCHIVE.md  # Resolved-row post-mortems + calibration scoreboard
-├── scripts/
-│   ├── boot.py             # Boot orchestrator — price + predictions + catalysts + WINTERKORN cadence (~3s)
-│   ├── predictions_due.py  # Boot step 4 — OVERDUE/DUE-SOON scan of thesis/PREDICTIONS.tsv
-│   ├── catalyst_countdown.py # Boot step 5 — countdown off docket/CATALYSTS.tsv
-│   ├── panel_10d.py        # 10-D performance panel → workbook/PANEL_10D.tsv (--backfill, --selftest, seasoning control)
-│   ├── severity_divergence.py  # Severity-Divergence Test (Secondary-thesis falsifier; quarterly)
-│   ├── shelf_halt_monitor.py   # OTTO-07 shelf-halt probe → workbook/SHELF_ACTIVITY.tsv
-│   └── backfill_collection_period.py # one-off 2026-09-02 (spent)   [stubs abs_issuance_tracker.py + extension_proxy.py → archive/ 2026-10-14]
-├── docket/
-│   ├── CATALYSTS.tsv         # Machine-readable forward-event feed (8-col) — boot step 5 source; WINTERKORN-maintained
-│   ├── CATALYSTS_ARCHIVE.tsv # Swept rows >30 days old, verbatim (not a boot read)
-│   ├── WINTERKORN.md         # Sub-agent spec — docket steward (each OTTO session ≥7d since last run + T-3 pre-hearing)
-│   ├── WINTERKORN_MEMORY.md  # Sub-agent state — LAST RUN / PENDING / STANDING MONITORS / CALIBRATION / NEXT RUN HINTS
-│   └── WINTERKORN_MEMORY_ARCHIVE.md # Superseded run entries + cleared PENDING, verbatim (not a read)
-├── research/
-│   └── outputs/        # RP-OTT-x.x research packages
-├── workbook/
-│   ├── ML.tsv          # Master Log (append-only observations)
-│   ├── PANEL_10D.tsv   # 10-D deal panel (LIVE; key = deal + collection_period)
-│   ├── SHELF_ACTIVITY.tsv # OTTO-07 shelf probe (event-driven)
-│   ├── VX.tsv          # Vectors (FROZEN — history only)
-│   └── FLOW.tsv        # Transmission pathways (FROZEN)
-├── sources/            # Raw materials
-└── briefings/          # Audio briefings
-```
+The Doc Ownership table above is the map: one row per file or folder, what it owns and what it does not. The old tree drawing (wrong by 12/01: it listed `briefings/`, called SHELF_ACTIVITY event-driven, omitted LESSONS) is in `MAINTENANCE.md` § 2026-12-01 charter history.
 
 ---
 
