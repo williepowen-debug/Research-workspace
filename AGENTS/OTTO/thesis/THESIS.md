@@ -53,7 +53,7 @@ Live dashboard values are in [`../STATUS.md`](../STATUS.md). Threshold *rules* (
 |-----------|--------|
 | 5th fraud case discovered (any archetype) | Pattern +20% |
 | Bank loss >$500M new disclosure | Magnitude +15%. Does not reopen the retired bank channel, which needs a new counterparty first disclosed after 2026-04-15 |
-| Recovery ratio <28% | Invisible Exit +15% ⚠️ **MET and NOT applied:** it is a level test, recovery is noisy month to month, and it does not identify cause. Weigh it with the SDT limit above. |
+| Recovery ratio <28% | Invisible Exit +15% ⚠️ **MET and NOT applied:** it is a level test, recovery is noisy month to month, and it does not identify cause. Weigh it with the SDT's "⚠️ Instrument limit" paragraph (§ SECONDARY THESIS, under THE SEVERITY-DIVERGENCE TEST). |
 | Cooperating witness reveals new participants (Chu trial prep) | Pattern +15%, Tricolor magnitude +10% |
 | 2022 vintage CNL crosses 25% — deep-subprime tranche confirmed >25% (Exeter **28.66%**, September collections/10/29 filing) | Loss magnitude +15% **BANKED** (v1.6: magnitude only; a loss level does not test skip). ⚠ **OTTO-04 is CLOSED** (resolved early 2026-07-25, falsified-on-metric / confirmed-on-substance, no calibration credit); the live forward claim is **OTTO-34** (≥29.0% on the Dec-2026 filing, current estimate 85%; projection is not a realized crossing) |
 | Carvana discovery production surfaces specific manipulation evidence | Sub-thesis re-promotes to primary (case-count → 5 confirmed) |
