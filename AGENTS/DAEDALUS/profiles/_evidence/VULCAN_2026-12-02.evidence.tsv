@@ -1,0 +1,78 @@
+section	claim	path	line	quote
+1	Class is Market, AI-capex/semi/memory	AGENTS/VULCAN/CLAUDE.md	4	Market-agent — AI-capex / semiconductor / memory cycle
+1	Not an earnings desk	AGENTS/VULCAN/CLAUDE.md	5	not a semiconductor-earnings desk
+1	ROSTER row	PROME/ROSTER.md	92	| VULCAN | AI-capex / semiconductor / memory cycle
+1	Five core channels composite /25	AGENTS/VULCAN/CLAUDE.md	77	Five core channels, composite /25; S5 has been core since August 3, 2026
+1	Shared AI-demand root counted once	AGENTS/VULCAN/CLAUDE.md	19	Count the AI-demand root ONCE
+1	S4 only clean independent root	AGENTS/VULCAN/STATUS.md	31	S4 is the only cleanly independent root
+1	Composite 15/25	AGENTS/VULCAN/STATUS.md	25	**Composite: 15/25
+1	Fired count 1 of 5, two events	AGENTS/VULCAN/STATUS.md	65	**Fired-count: 1 of 5 channels** (S5; **two events**
+1	Role line names VIOLET HENRY WATT	AGENTS/VULCAN/CLAUDE.md	6	Standing AI-capex/semi signal feeding VIOLET
+1	Reports to PROME, built 2026-07-10	AGENTS/VULCAN/CLAUDE.md	7	**Reports to:** PROME · **Built by:** DAEDALUS 2026-07-10
+2	CLAUDE.md size	AGENTS/VULCAN/CLAUDE.md	0	BYTES=34931
+2	STATUS.md size	AGENTS/VULCAN/STATUS.md	0	BYTES=31620
+2	NEXUS_BRIEF size	AGENTS/VULCAN/NEXUS_BRIEF.md	0	BYTES=31250
+2	SCRATCH size	AGENTS/VULCAN/SCRATCH.md	0	BYTES=23965
+2	THESIS size	AGENTS/VULCAN/THESIS.md	0	BYTES=28890
+2	TRADE size	AGENTS/VULCAN/TRADE.md	0	BYTES=8287
+2	EXIT_PROTOCOL size	AGENTS/VULCAN/workbook/EXIT_PROTOCOL.md	0	BYTES=36074
+2	PREDICTIONS size	AGENTS/VULCAN/workbook/PREDICTIONS.tsv	0	BYTES=11509
+2	LESSONS size	AGENTS/VULCAN/LESSONS.md	0	BYTES=60755
+2	CHANNEL_DETAIL size	AGENTS/VULCAN/CHANNEL_DETAIL.md	0	BYTES=49612
+2	Charter repaired 10/20, prior archived	AGENTS/VULCAN/CLAUDE.md	13	Pre-repair charter preserved verbatim at `archive/CLAUDE_PRE_REPAIR_2026-10-20.m
+2	THESIS header dated 10/20	AGENTS/VULCAN/THESIS.md	3	Updated 2026-10-20T12:51:51-04:00
+2	L-01 to L-30 archived	AGENTS/VULCAN/LESSONS.md	7	Moved verbatim 2026-10-15 → `archive/LESSONS_ARCHIVE_L01-L30.md`
+2	FILES table heading	AGENTS/VULCAN/CLAUDE.md	202	## FILES (navigation; authoritative roles above)
+2	CHANNEL_DETAIL not a boot read	AGENTS/VULCAN/CHANNEL_DETAIL.md	1	CHANNEL DETAIL (live, cold, on-demand — NOT a boot read)
+2	CRWV company KB authoritative	AGENTS/VULCAN/CRWV/README.md	9	authoritative company rows, stable KB-VULCAN IDs
+2	LEDGER_GLOB exists	AGENTS/VULCAN/workbook/LEDGER_GLOB	1	# Desk ledgers plus maintained company evidence; archived snapshots excluded.
+3	Boot whole read SCRATCH	AGENTS/VULCAN/CLAUDE.md	25	Read `SCRATCH.md` whole for session continuity.
+3	Boot whole read STATUS	AGENTS/VULCAN/CLAUDE.md	26	Read `STATUS.md` whole — canonical scores
+3	Matrix columns	AGENTS/VULCAN/STATUS.md	17	| # | Channel | Score (1–5) | Local state | Independence |
+3	Arithmetic line machine-read	AGENTS/VULCAN/STATUS.md	27	per-channel arithmetic line is **machine-read** by `scripts/validate_workbook.py
+3	Thresholds table	AGENTS/VULCAN/CLAUDE.md	112	## THRESHOLDS (banded + routed)
+3	PULLED definition Will-ruled	AGENTS/VULCAN/CLAUDE.md	125	what counts as PULLED (Will-ruled 2026-10-09)
+3	Prediction calibration counts	AGENTS/VULCAN/STATUS.md	63	**24 registered · 17 RESOLVED (HIT 11
+3	Six open predictions named	AGENTS/VULCAN/STATUS.md	63	6 OPEN** (VULCAN-08 · -10 · -189 · -190 · -192 · -193)
+3	New calls carry a probability	AGENTS/VULCAN/workbook/PREDICTIONS.tsv	7	P(TRUE) = 0.20. By 2027-02-28
+3	Outbox crisis-only	AGENTS/VULCAN/CLAUDE.md	162	Outbox = crisis-only (🔴 async)
+3	boot.py ten legs	AGENTS/VULCAN/boot.py	9	Boot step 4 in CLAUDE.md. TEN legs (1–7 below; 8–10 follow):
+3	closeout_check merged list	AGENTS/VULCAN/tools/closeout_check.py	3	VULCAN closeout check — ONE merged list of every closeout obligation
+3b	EXIT_PROTOCOL stamp	AGENTS/VULCAN/workbook/EXIT_PROTOCOL.md	3	**Newest entry: 2026-11-30 23:26 ET**
+3b	Channel kill section	AGENTS/VULCAN/workbook/EXIT_PROTOCOL.md	30	## 2. CHANNEL KILL — per-channel, with the migration path
+3b	Section 4c live flip	AGENTS/VULCAN/workbook/EXIT_PROTOCOL.md	90	4c. SUCCESSOR FLIP — REGISTERED 2026-10-30
+3b	Dated rewrite trigger	AGENTS/VULCAN/workbook/EXIT_PROTOCOL.md	127	rewrite this rail on the FIRST of {§4c resolves at the Q4 2026 cluster
+3b	STATUS stamp	AGENTS/VULCAN/STATUS.md	3	**Last Updated:** 2026-12-01T14:20 ET
+3b	S5 fired form	AGENTS/VULCAN/STATUS.md	58	🔴 **FIRED 2026-10-09 (n=1)**
+3b	TRADE stamp	AGENTS/VULCAN/TRADE.md	3	Mechanism review as of 2026-11-29T13:47:39-05:00. Last real data refresh
+3b	TRADE falsifiers withdraw rule	AGENTS/VULCAN/TRADE.md	30	any one met ⇒ VULCAN withdraws the thesis
+3b	TRADE falsifier tally	AGENTS/VULCAN/TRADE.md	32	**0 of 5 met: two resolved NOT MET, three open to 2027-01-15.**
+3b	MU resolver frozen	AGENTS/VULCAN/workbook/MU_FQ4_RESOLVER.md	3	FROZEN 2026-10-01 — GRADED.
+3b	S2_PREDICTIONS generated	AGENTS/VULCAN/MEMORY_CYCLE/README.md	46	**GENERATED** — never edit
+3b	THESIS falsification pointer	AGENTS/VULCAN/THESIS.md	105	## Falsification and next resolvers
+4	Two KB authorities, combined generated	AGENTS/VULCAN/CLAUDE.md	198	CRWV/KB and KB_GENERAL are the two editable authorities; workbook/KB is generate
+4	Content-bound reconciliation	AGENTS/VULCAN/CLAUDE.md	48	**Content-bound reconciliation:**
+4	SCRATCH RECONCILE line	AGENTS/VULCAN/SCRATCH.md	8	STATUS UPDATED: header, S5 live read (12/01 KB-510 entry)
+4	Charter warns at 85 percent	AGENTS/VULCAN/CLAUDE.md	42	Watch the read-cap (checker warns >85% of 32,550 B)
+4	Firmus counts under leg 4	AGENTS/VULCAN/workbook/EXIT_PROTOCOL.md	166	Does the Firmus withdrawal count under leg 4? YES.
+4	Four-leg kill cannot complete	AGENTS/VULCAN/workbook/EXIT_PROTOCOL.md	167	Earliest date the four-leg kill can complete under the current text: none
+4	GPU spec header cadence to 11/27	AGENTS/VULCAN/workbook/GPU_INSTRUMENT_SPEC.md	4	CADENCE PRE-COMMITTED (10/09 → 11/27 registered 9/29)
+4	GPU slots through December 24	AGENTS/VULCAN/CLAUDE.md	196	CATALYSTS owns slots through December 24
+5	EXIT references predictions by ID	AGENTS/VULCAN/workbook/EXIT_PROTOCOL.md	6	this file REFERENCES it by ID and does NOT restate it
+5	Useful-life row never a pointer	AGENTS/VULCAN/STATUS.md	59	Never reduce it to a pointer
+5	Frozen source hashes	AGENTS/VULCAN/CLAUDE.md	198	never regenerate hashes to hide changed evidence
+5	Two processed dirs never merged	AGENTS/VULCAN/CLAUDE.md	31	The two processed directories represent different sources; never merge them.
+5	NEXUS_BRIEF last write	AGENTS/VULCAN/CLAUDE.md	50	When it is rewritten it is the LAST write before the commit.
+5	Missed slot stays MISSED	AGENTS/VULCAN/CLAUDE.md	191	A missed slot stays MISSED; never rescue off-cadence.
+5	GPU panel frozen	AGENTS/VULCAN/workbook/GPU_INSTRUMENT_SPEC.md	4	PANEL FROZEN 2026-09-13
+5	GPU threshold gate	AGENTS/VULCAN/CLAUDE.md	196	≥4 GRADEABLE values AND a stated base rate are required before any threshold
+5	Will approve for positions	AGENTS/VULCAN/TRADE.md	3	Any position needs a TERRY card and Will's [Approve]
+5	CRLF preserved	AGENTS/VULCAN/CLAUDE.md	198	Preserve CRLF when round-tripping EDGAR.
+6	TRADE names live TERRY card	AGENTS/VULCAN/TRADE.md	19	APPROVED NOT-FIRED (WQ-745 A, Will 11/25); thesis owner LIQUID
+6	TERRY card cites VULCAN	AGENTS/TERRY/setups/CRWV_feb19-40-30P_ai-financing-rally-fade_2026-11-24.md	109	no financing-specific evidence (VULCAN: valuation de-rating
+6	VIOLET cites VULCAN	AGENTS/VIOLET/STATUS.md	94	Huang Senate Banking testimony (CONFIRMED, VULCAN)
+6	HENRY cites VULCAN	AGENTS/HENRY/STATUS.md	101	Q3 hyperscaler cluster closed with **no capex cut** (VULCAN 10/30
+6	WATT cites VULCAN	AGENTS/WATT/STATUS.md	79	(ZHAO/VULCAN own the clocks)
+6	NEXUS_BRIEF pin	AGENTS/VULCAN/NEXUS_BRIEF.md	5	**STATUS commit:** b8f6fea3fc
+6	SCRATCH top block	AGENTS/VULCAN/SCRATCH.md	1	READ THIS BLOCK FIRST. CLOSED (self-closeout at delivery)
+6	BOTTOM LINE present	AGENTS/VULCAN/STATUS.md	88	CoreWeave's Meta-backed loan is drawing more orders than it needs
