@@ -1,0 +1,22 @@
+pull start: 2026-12-02T21:17:28Z
+
+ Ticker     Name                        Price     Change              As-of        Volume
+ ---------------------------------------------------------------------------------------
+ ^VIX       VIX                        $18.36     -4.67%         2026-12-02             0
+ ^GSPC      ^GSPC                    7,401.26     -0.04%         2026-12-02 2,931,660,000
+ KRE        Regional Banks ETF         $68.45     -0.64%         2026-12-02     9,562,045
+ WAL        Western Alliance           $68.73     -0.89%         2026-12-02     1,053,675
+ ZION       ZION                       $61.60     -0.28%         2026-12-02     1,747,544
+ HYG        HY Bond ETF                $76.33     +0.12%         2026-12-02    34,149,533
+ CRWV       CRWV                       $52.11     +2.12%         2026-12-02    44,374,307
+ BZG27.NYM  BZG27.NYM                  $95.68     +0.94%         2026-12-02        22,926
+            └─ contract: UNKNOWN (name-cut-inferred-from-width-at-31:'Brent Crude Oil Last Day Financ')
+ CLF27.NYM  CLF27.NYM                  $87.43        N/A 2026-12-02⚠unverif       178,854
+            └─ ⚠ unverified: withheld: session unverified (quote/chart price mismatch: fast_info 87.43000030517578 vs history_metadata 87.4) · unverified: quote/chart price mismatch: fast_info 87.43000030517578 vs history_metadata 87.4
+            └─ contract: Jan 2027 (CLF27)
+ NGF27.NYM  NGF27.NYM                 $3.5180     +0.95%         2026-12-02       177,276
+            └─ contract: Jan 2027 (NGF27)
+ ^TNX       10Y Treasury Yield          $5.08     +0.44%         2026-12-02             0
+ JPY=X      USD/JPY                   $160.82     +0.07%         2026-12-02             0
+ ⚠ vendor futures quotes run about 10 minutes behind (median, measured 2026-11-05, L925)
+pull end: 2026-12-02T21:17:43Z

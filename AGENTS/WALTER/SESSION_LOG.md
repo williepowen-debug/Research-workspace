@@ -1,3 +1,7 @@
+## 2026-12-02T21:20:51Z light-closeout — full deferred (post-closeout bookmarks, Will 16:16 ET)
+
+Cards 035 CRWV leg (a), 036 Kyiv strike/Zakharova repeat, 037 small items; BM-20261202-05 closed 10/10 (declared after triage); flood no new; detail LAST_COMPLETION addendum.
+
 ## 2026-12-02T20:49:39Z TIER 2 FULL CLOSEOUT — WALTER walter-b7 boot 2 (walter-e2), desktop, Will's word 15:47 ET ('Okay lets close out here')
 
 Boot 13:38 ET (Will-launched, 'Hi WALTER please boot up'), PARTIAL (research/2026-12-02_walter-e2/BOOT-RECEIPT.md: per-desk STATUS heads and 48-hour ledger tails not re-read).

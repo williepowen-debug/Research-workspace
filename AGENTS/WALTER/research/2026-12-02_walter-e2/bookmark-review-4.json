@@ -1,0 +1,77 @@
+{
+ "schema": 2,
+ "staged_at": 1796246215.0388231,
+ "items": [
+  {
+   "id": "2128235976438771862",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261202-037-Small-items-Dec-2-evening-bookmarks-House-Foreign-Affairs-Huang-takeaways-Venezuela-November-exports-969k-bpd-Witkoff-Kushner-Senate-briefing-repo-101B-4-day-sum-buyback-repeats.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128214978465571209",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128150256760299555",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261202-017-EIA-WPSR-week-Nov-27-Cushing-25.023M-minus-0.59-above-20M-line-commercial-crude-plus-3.29M-SPR-minus-3.01M-to-270.5M-distillate-106.8-BRENT-graded-BRT-31-NO-VERDICT.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128232767246721165",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261202-037-Small-items-Dec-2-evening-bookmarks-House-Foreign-Affairs-Huang-takeaways-Venezuela-November-exports-969k-bpd-Witkoff-Kushner-Senate-briefing-repo-101B-4-day-sum-buyback-repeats.md",
+   "ask_user": null
+  },
+  {
+   "id": "2127922631668310521",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261202-037-Small-items-Dec-2-evening-bookmarks-House-Foreign-Affairs-Huang-takeaways-Venezuela-November-exports-969k-bpd-Witkoff-Kushner-Senate-briefing-repo-101B-4-day-sum-buyback-repeats.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128059609785172118",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261202-036-Kyiv-drone-strike-Dec-2-rush-hour-10-killed-German-Embassy-entrance-hit-Zakharova-repeats-May-call-to-evacuate-missions-after-UK-residence-protest-not-a-new-warning-OSPREY-YURI.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128220416791495135",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261202-037-Small-items-Dec-2-evening-bookmarks-House-Foreign-Affairs-Huang-takeaways-Venezuela-November-exports-969k-bpd-Witkoff-Kushner-Senate-briefing-repo-101B-4-day-sum-buyback-repeats.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128205979208781855",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261202-037-Small-items-Dec-2-evening-bookmarks-House-Foreign-Affairs-Huang-takeaways-Venezuela-November-exports-969k-bpd-Witkoff-Kushner-Senate-briefing-repo-101B-4-day-sum-buyback-repeats.md",
+   "ask_user": null
+  },
+  {
+   "id": "2127831245677900091",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261202-037-Small-items-Dec-2-evening-bookmarks-House-Foreign-Affairs-Huang-takeaways-Venezuela-November-exports-969k-bpd-Witkoff-Kushner-Senate-briefing-repo-101B-4-day-sum-buyback-repeats.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128142371770781933",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261202-037-Small-items-Dec-2-evening-bookmarks-House-Foreign-Affairs-Huang-takeaways-Venezuela-November-exports-969k-bpd-Witkoff-Kushner-Senate-briefing-repo-101B-4-day-sum-buyback-repeats.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "bc847473cc6246008c6b585eb711fb30"
+}
