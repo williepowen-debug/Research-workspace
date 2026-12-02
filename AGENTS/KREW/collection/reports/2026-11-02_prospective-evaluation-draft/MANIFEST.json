@@ -1,0 +1,47 @@
+{
+  "archived": "2026-11-02",
+  "status": "UNAPPROVED_DRAFT_ARCHIVE_ONLY",
+  "source": {
+    "source": "/mnt/c/Users/willi/Downloads/PREREGISTRATION.md",
+    "saved_as": "reports/2026-11-02_prospective-evaluation-draft/PREREGISTRATION.md",
+    "bytes": 8806,
+    "sha256": "65d8f6e1b7e7989a8f0aed9147946d0b4cdd37cd6994180e9467e47e88a31158"
+  },
+  "resolver_supplied": false,
+  "claimed_resolver_sha256": "b98e22f29d3f49a7bd9add75021ba4621d139e49d4d1ba707861eaf45dc9fae3",
+  "resolver_hash_verified": false,
+  "combined_package": {
+    "source": "/mnt/c/Users/willi/Downloads/KRE_prereg_combined.pdf",
+    "copy": "KRE_prereg_combined.pdf",
+    "bytes": 176416,
+    "sha256": "9f36a6cdf6399f3f63ed572febc78db639fcc6447ae25be0825b69ecb5cb0e3d",
+    "pages": 15,
+    "code_status": "Resolver and two base-rate scripts visible in PDF; exact standalone bytes/hash not verified",
+    "data_status": "Selected rounded rows only; full 5059-row file absent",
+    "text_extraction": "combined_pdf_text.txt"
+  },
+  "resolver_supplied_note": "Complete code now supplied in chat and archived; original byte identity remains unverified.",
+  "state_series_upload": {
+    "source": "/mnt/c/Users/willi/Downloads/base_rate_state_series_thru_20261030.csv",
+    "copy": "base_rate_state_series_thru_20261030.csv",
+    "bytes": 448680,
+    "sha256": "f66f171c75db421be60dd1358c35db610c483a0eb17f7fe2d6830d3d8d8f3f7a",
+    "rows": 5059
+  },
+  "chat_resolver": {
+    "source": "Will chat message, November 2, 2026",
+    "copy": "resolver_chat_copy.py",
+    "sha256": "8b0fc5d8ecb56982480d3b12100b23c07d7801171197c79425f38ee3e07f7d4d",
+    "claimed_original_hash_matches": false,
+    "stats_ast_matches_pdf": true
+  },
+  "base2_chat_upload": {
+    "source": "Will chat message, November 2, 2026",
+    "copy": "prereg_base2_chat_copy.py",
+    "sha256": "ca07af9554077a0027ea662eb01d1f5e4d527df8ca287bcc6daf02516d20a9b6",
+    "preservation_note": "Trailing whitespace on one line removed; not a byte-identity attestation",
+    "offline_execution": "Only input CSV path replaced in memory with archived full state series",
+    "output": "prereg_base2_reproduced_output.txt",
+    "output_sha256": "fc15f9c318f0c5efbdcf8564c844b9cf3ad47c58004a0ab34b58a4c38a945971"
+  }
+}

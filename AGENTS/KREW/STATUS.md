@@ -1,0 +1,33 @@
+# KREW STATUS
+
+**Last Updated: 2026-12-02 13:19 ET (`date`) — scaffold by DAEDALUS at build. No KREW session has run.**
+
+> ⚠️ **FIRST LIVE SESSION: UNSPENT.** Everything below is the builder's seed, not a desk judgment. The first session works `FIRST_SESSION.md` and replaces this page.
+
+## Current judgment
+
+**NONE YET.** KREW has formed no view on KRE. The inherited reading, not KREW's own: the collection's synthesis (price and co-movement data to 2026-10-30, fund flows to 2026-11-02) finds KRE's daily moves became less synchronized with broader bank stocks, and that no dependable directional forecast follows (`collection/README.md`, `collection/SYNTHESIS.md`). It is 30 days old at build and has not been refreshed.
+
+## Patterns forming
+
+| Pattern | First seen | Observations (count) | Rows | Forward view |
+|---|---|---|---|---|
+| none yet | | 0 | | |
+
+## Open asks
+
+| To | Ask | Sent | State |
+|---|---|---|---|
+| REGINALD | accept, partly accept or decline the seam; add `REGINALD_BRIEF.md` as a declared read; say whether the 10/12 studies and sources should be copied too | 2026-12-02, by DAEDALUS at build | PENDING |
+| TERRY | accept, partly accept or decline the view-to-card seam | 2026-12-02, by DAEDALUS at build | PENDING |
+
+## Next trigger
+
+Will's first window, or a PROME spawn. Proof test (PROME's docket row): 30 days after build.
+
+## BOTTOM LINE — 2026-12-02 (build)
+
+- **WORK:** scaffold only; collection copied (305 files, hashes identical to REGINALD's at 1571d2c4b6). No analysis done.
+- **CHECKS:** run by DAEDALUS at build; results in `AGENTS/DAEDALUS/builds/KREW_BUILD_2026-12-02.md`.
+- **DELIVERY:** none owed by KREW yet.
+- **OPEN:** first live session; two seam asks PENDING; no call registered; no view; no brief.
