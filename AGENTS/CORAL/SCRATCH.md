@@ -1,35 +1,36 @@
 # CORAL — SCRATCH (ephemeral session handoff)
 
-**Session:** 2026-11-29 (Sun) 22:40 → ~23:00 ET — **coral-2026-11-29-sunday-night**, PROME prome-54 launch on Will's 22:37 ET word (whole inbox + D:L1244 brought forward from Mon 11/30). Opus 5.5 in Claude Code (in-process desk spawn). Boot: root CLAUDE.md (4 pages), AGENTS.md (1), USER.md (3), CORAL CLAUDE.md (6), all by `boot_read.py` to eof; STATUS and SCRATCH read whole. Not read: THESIS, LESSONS, MEMORY, CALENDAR whole; boot.py not run. Pull and push NOT run (brief: PROME pushes once). Fetches `research-bot/1.0` (public APIs); SEC via `scripts/sec_contact.py`.
-**Previous:** 2026-11-27 late, coral-2026-11-27-8654c74a (United Fidelity Florida leg).
+**Session:** 2026-12-02 (Wed) 16:54 → ~17:50 ET — **coral-2026-12-02-evening** (cross-session name `coral-fb`), PROME prome-99 brief on Will's word 16:51 ET, launched from Will's launcher. Opus 5.5 in Claude Code. Boot: root CLAUDE.md, AGENTS.md, USER.md, CORAL CLAUDE.md, docs/GIT_WORKTREE_PROCEDURES.md, PROME/COMPLETION_SPEC.md (late, before the memo) whole; STATUS, SCRATCH, LESSONS, MEMORY whole; CALENDAR December rows; **THESIS head only (not whole)**; boot.py `--quick`; corrections check rc 0. Pull: local 0 behind origin; `git pull --rebase` refused on DAEDALUS's dirty file (theirs, left alone). Fetches `research-bot/1.0`.
+**Previous:** 2026-11-29 night, coral-2026-11-29-sunday-night.
 
-## CHANGES SINCE 11/27 (what the world did)
+## CHANGES SINCE 11/29 (what the world did)
 
-- St. Johns broke its 2022 records 11/28: Sanford (8.97 at 06:15 ET) and DeLand (6.34 at 09:00 ET); 9.12 and 6.43 at 21:30 ET 11/29.
-- DR-4957-FL declared 11/26 (incident from 11/16): PA-B + direct aid 8 counties incl. Seminole, Volusia; household aid Brevard and Broward only.
-- First-Citizens' release: whole-bank purchase, substantially all loans (WALTER 022); outside report tested the fleet's United Fidelity claims (PROME 11/28).
+- St. Johns held above its 2022 records; no line reached; Cocoa above its homes line since 11/18, fc back to it 12/09.
+- NWS removed Sanford's 9.5–11.0 ft apartment rows from its impact table (ends 9.0 ft).
+- OpenFEMA: first household registrations (11,631; $10,500 paid); no household aid yet for Seminole, Volusia, Lake.
+- Parcl MSI fell at all five metros (data 12/01): 2-of-5 > 6.00.
 
 ## WHAT I DID
 
-1. Inbox 12 of 12 drained (5 top-level, 7 WALTER) → `board_log.tsv`; R1 COR-20261129-01, -02 NO-OP.
-2. Research note `research/2026-11-29_st-johns-records-dr4957-l1244.md`; evidence § AR (+ AR0 rotation); KB ML-CORAL-214 to -217.
-3. Avidia 10-Q read (filed 11/12): association book clean at 9/30; owed row N item closed.
-4. Reader sweep rows dispositioned (STATUS line); FROZEN banners on `GRID_PER_METRO.md`, `CLUSTER_FL_BANK_LEG.md`; CALENDAR passed hearings marked NOT READ.
-5. NEXUS_BRIEF: new 11/29 block, NEXT DECISION and WATCH refreshed, three oldest blocks rotated verbatim → `archive/NEXUS_BRIEF_ROTATED_20261129.md`.
-6. Packets: TERRY (facts, no card), REGINALD, AEOLUS, WALTER (DR-4957), PROME memo.
+1. Inbox 20 of 20 (9 packets, 11 WALTER cards) → `board_log.tsv`, `processed/` (commit 1648c3b808).
+2. Live gauges + impact tables + warnings; one figure with AEOLUS; OpenFEMA declarations, IHP, PA, NFIP → STATUS_DETAIL § AS1, § AS3.
+3. MSI reading #17 taken early (due 12/03) → § AS2; CALENDAR #18 by 12/10.
+4. Packets: WALTER (FLOOD_LINES rows SNFF1 9.5, ASTF1 4.5, owner CORAL, wake YES), DAEDALUS (sweep #4 reply; DAEDALUS filed it c2bc5c9afe; line refs moved after, told by message), MARCO (one figure), TERRY (facts, no card). Commit 4029ccf9f1.
+5. Read-cap rotation: STATUS 94% → 74% (§ AS0, 52 lines verbatim, no future date dropped), MEMORY 94% → ~57% (`archive/MEMORY_ROTATED_20261202.md`), CALENDAR 90% → ~53% (`archive/CALENDAR_RESOLVED_ROTATED_20261202.md`), NEXUS_BRIEF 70%.
+6. KB ML-CORAL-218 to -221; MEMORY finding (withdrawn NWS rows); `registry/READS_DECLARATION.tsv` (26 rows + attestation).
 
 ## NEXT SESSION / OWED
 
-- **Mon 11/30:** nothing that needs a CORAL session. L227 close is PROME's to record; L1244 answered (memo). Re-wake only on: Sanford ≥9.5 ft or Astor ≥4.5 ft (obs or fc), water entering a named condo or apartment building, or household aid added for Seminole, Volusia or Lake.
-- **≈12/04–12/06:** crest reads (Sanford, DeLand) once observations fall — the next real CORAL session, with D:L784 (12/04) and MSI #17 (by 12/03).
-- Carried: county agendas (Seminole, Volusia, Lake); NFIP reload; OIR 2026-109 (needs OCR); Citizens December board date; HOMER's flooded-home counts; FDIC P&A posting; Pembroke Lakes; ATTOM refresh; Juno Trail county and storeys.
-- ⚠️ Rotation owed (READ_CAP rotate-tier): STATUS ~94%, MEMORY ~94%, CALENDAR ~90%. NEXUS_BRIEF brought down to ~68% tonight.
+- **≈12/05 (D:L1244):** DeLand crest (fc 6.6 12/04), Cocoa fall (fc 17.2 at 12/09), Sanford flat to 12/09. Wake earlier only on Sanford ≥9.5 or Astor ≥4.5 (now in WALTER's list), water entering a named building, or household aid for Seminole, Volusia or Lake.
+- **12/04 D:L784:** trigger re-base is PROME's; CORAL has nothing new beyond § AS3.
+- **12/10:** MSI #18. Pending Will: the same-data-date build rule for GATE-CORAL-MSI-01 (proposed via PROME memo 12/02).
+- Carried: county agendas (Seminole, Volusia, Lake); IHP dollars after inspections; NFIP reload; OIR 2026-109 (needs OCR); Citizens December board date; FDIC P&A posting (United Fidelity); Pembroke Lakes; ATTOM refresh; Juno Trail county; STATUS still 74% (STOP is 70%; remainder is the governing MSI letter and live rows).
 
 ## OPEN THREADS
 
-- fema.gov refusal cause not isolated (11/25); OpenFEMA answers.
-- L784's cost-share trigger cannot resolve via the Federal Register by 12/04 (batched notices): proposed re-base in the PROME memo.
+- Why NWS dropped Sanford's apartment rows: UNKNOWN (not asked of NWS).
+- MSI #17 fall: driver not decomposed (seasonality vs firming).
 
 ## MAIL STATE
 
-`inbox/` top-level: empty · `inbox/WALTER/`: empty · outbound: PROME, TERRY, REGINALD, AEOLUS, WALTER (committed).
+`inbox/` top-level: empty · `inbox/WALTER/`: empty at 16:59 ET · outbound: WALTER, DAEDALUS, MARCO, TERRY (committed 4029ccf9f1), PROME memo.

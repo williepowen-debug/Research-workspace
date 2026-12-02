@@ -1,0 +1,27 @@
+row_kind	reader	path	mode	source_boot_step	declared_by	declared_on	notes
+READ	CORAL	CLAUDE.md	whole	CORAL:startup explicit load	CORAL	2026-12-02	Root rules; read whole by explicit read (not assumed auto-loaded).
+READ	CORAL	AGENTS.md	whole	CORAL:startup explicit load	CORAL	2026-12-02	Root navigation and authority surface.
+READ	CORAL	USER.md	whole	CORAL:startup explicit load	CORAL	2026-12-02	Operator model.
+READ	CORAL	PROME/COMPLETION_SPEC.md	whole	CORAL:startup explicit load (spawned/briefed sessions)	CORAL	2026-12-02	Spawn brief and COMPLETION block standard; read when a coordinator brief launches the session.
+READ	CORAL	AGENTS/CORAL/CLAUDE.md	whole	CORAL:startup explicit load	CORAL	2026-12-02	Desk charter; the SPAWN PROTOCOL below is its boot list.
+READ	CORAL	PROME/ORCHESTRATION_PLAYBOOK.md	scoped	CORAL:runtime selection	CORAL	2026-12-02	Runtime mechanics section only, when a messaging or spawn method is needed.
+READ	CORAL	docs/GIT_WORKTREE_PROCEDURES.md	whole	CORAL:SPAWN-0 and closeout 19	CORAL	2026-12-02	Before pulling and before committing; 29 lines.
+READ	CORAL	AGENTS/CORAL/STATUS.md	whole	CORAL:SPAWN-1	CORAL	2026-12-02	Hot state; re-measure with read_cap_check at any append.
+READ	CORAL	AGENTS/CORAL/STATUS_DETAIL.md	grep	CORAL:SPAWN-1 (cold half)	CORAL	2026-12-02	NOT a boot read; sectional reads by section id only (~510 KB). Never whole.
+READ	CORAL	AGENTS/CORAL/archive/STATUS_SESSIONS_*.md	grep	CORAL:SPAWN-1 (cold half)	CORAL	2026-12-02	NOT a boot read; sectional only.
+READ	CORAL	AGENTS/CORAL/thesis/THESIS.md	whole	CORAL:SPAWN-2	CORAL	2026-12-02	
+READ	CORAL	AGENTS/CORAL/SCRATCH.md	whole	CORAL:SPAWN-3	CORAL	2026-12-02	
+READ	CORAL	AGENTS/CORAL/LESSONS.md	whole	CORAL:SPAWN-4	CORAL	2026-12-02	
+READ	CORAL	AGENTS/CORAL/CALENDAR.md	whole	CORAL:SPAWN-5	CORAL	2026-12-02	
+READ	CORAL	AGENTS/CORAL/COVERAGE.md	whole	CORAL:SPAWN-5 conditional	CORAL	2026-12-02	Only when the task spans pillars.
+READ	CORAL	AGENTS/CORAL/MEMORY.md	whole	CORAL:SPAWN-6	CORAL	2026-12-02	
+READ	CORAL	AGENTS/CORAL/scripts/boot.py	summary	CORAL:SPAWN-6a	CORAL	2026-12-02	Read-only card; its output (continuity, mail, prices, cross-agent snippets, calendar gates) enters context, not the files it reads.
+READ	CORAL	AGENTS/MARCO/STATUS.md	scoped	CORAL:SPAWN-7 conditional	CORAL	2026-12-02	Florida Triple Exposure block only, when the task touches condo inventory, airports, snowbird money or migration.
+READ	CORAL	AGENTS/CORAL/inbox/WALTER/*.md	whole	CORAL:SPAWN-8 conditional	CORAL	2026-12-02	Pending WALTER handoffs only; processed/ excluded.
+READ	CORAL	AGENTS/CORAL/board_log.tsv	grep	CORAL:SPAWN-8	CORAL	2026-12-02	Check logged signal IDs and append rows; not read whole.
+READ	CORAL	PROME/COMBINATION_WATCH.md	scoped	CORAL:SPAWN-8 conditional	CORAL	2026-12-02	Logging rule for sub-threshold items, when one arrives.
+READ	CORAL	AGENTS/CORAL/inbox/*.md	summary	CORAL:SPAWN-9	CORAL	2026-12-02	Listing (count and senders) on a normal spawn; each packet read whole only when spawned for inbox processing or briefed to drain.
+READ	CORAL	AGENTS/WALTER/registry/CORRECTIONS.tsv	summary	CORAL:SPAWN-9b	CORAL	2026-12-02	Via scripts/corrections_boot_check.py; on rc=1 read the named pointer.
+READ	CORAL	AGENTS/CORAL/registry/corrections_receipts.tsv	summary	CORAL:SPAWN-9b	CORAL	2026-12-02	Via scripts/corrections_boot_check.py.
+READ	CORAL	AGENTS/CORAL/NEXUS_BRIEF.md	whole	CORAL:closeout 16 conditional	CORAL	2026-12-02	Read for rewrite only when a figure, threshold, or cross-desk send or wait in it changed (WQ-719 A); not a boot read.
+ATTESTATION	CORAL	AGENTS/CORAL/CLAUDE.md	manifest-complete	CORAL:SPAWN 0-9b and write-back 11-19	CORAL	2026-12-02	Owner enumeration of the charter SPAWN PROTOCOL boot reads (0-9b) and the closeout reads it requires, made 2026-12-02 (coral-2026-12-02-evening, PROME prome-99 brief) by walking AGENTS/CORAL/CLAUDE.md. Not claimed: ad hoc research reads, sources/ and research/ files, primary-source fetches. Known gap at this session: THESIS.md was read to its head only, not whole; a declaration says what boot requires, not what one session did. Registry ingestion pending PROME transcription.
