@@ -1,0 +1,42 @@
+# Production Review #11 — checkpoint (IN PROGRESS)
+
+**Authority:** Will "yes go" 2026-12-02 15:52 ET in DAEDALUS's chat, to the boot order (scanner label fix, then Production Review 11 with the 23 profile refreshes, then carried items). **Runtime:** Claude Code, Fable 5.2 (Will's own launch), desktop `DESKTOP-BC6EF81`; readers are Opus helpers, read-only, each writing only its own report. **Cutoff:** `46bee4f26c` (12/02 15:59 ET). **Brief:** `READER_BRIEF.md` (saved before launch).
+
+**If this session ends before the review is complete, resume here.** Reader reports are in this folder; a report without a final `END OF REPORT` line is partial.
+
+## Step 1, detection (done 12/02, commands run by DAEDALUS)
+
+| Instrument | Result |
+|---|---|
+| `git log --after="2026-11-18 00:00"` | 3,276 commits. PROME 887 · WALTER 304 · TERRY 126 · BRENT 115 · LIQUID 113 · REGINALD 108 · OTTO 108 · DAEDALUS 108 · HENRY 105 · HOMER 103 · AEOLUS 94 · FALCON 72 · VULCAN 70 · ORACLE 66 · VIOLET 58 · DEWEY 54 · CORAL 52 · OSPREY 47 · SAM 43 · LABOR 42 · CYPHER 40 · CARL 39 · HAWK 38 · BROCK 37 · NEXUS 35 · CREED 35 · CATO 33 · RED 31 · BOND 31 · YURI 29 · HANS 28 · SHADE 27 · ZHAO 26 · ISHM 26 · MIDAS 25 · WATT 24 · GIBBS 19 · FERT 17 · WAL 16 · MARCO 13 · FLG 13 · CRUISE 8 · OZK 7 |
+| `maturity_scan.py` | rc 0. Floor reads L2 for KREW and QUBE, which is an over-read: both are empty scaffolds with seed STATUS pages and 0 ledger rows (map L0 stands; the floor cannot see "accruing") |
+| `profile_clock_check.py` | rc 1 (fired clocks; output kept in the session scratchpad, re-run to reproduce). OK inside window: BROCK, CREED, FALCON, REGINALD (bodies 10/30) |
+
+## Step 3b (done 12/02)
+
+| Instrument | Result |
+|---|---|
+| `lane_coverage_check.py` | rc 0, 4 INFO (MARCO, ORACLE, OZK, YURI have no autonomous lane). **Fixed this pass:** the four Tier-2 desks with query rows (CREED, CYPHER, DEWEY, HANS) printed as "retired/renamed agent or typo" at every run, carried as a known artefact through reviews 9 and 10. They now print on one neutral line; a name in neither roster table still gets the drift wording. Watched both: live run (neutral line, 4 INFO) and a temporary config naming `HANZ` (drift line printed). Not independently read (wording and one set difference) |
+| `canon_check.py` | rc 1 advisory, 4 hits, the same four as review 10, each a doc that quotes a forbidden command to explain it; none instructs anyone |
+| `CHECKS.tsv` Q1 | one new script in the period, `PROME/tools/staged_stamp_check.py` (PROME's own tool, in PROME's directory; outside this register's scope unless it has no owner invoker, not checked further) |
+| `CHECKS.tsv` Q2 | 0 rows UNWIRED |
+| `CHECKS.tsv` Q3 (not walked at review 10) | WALKED at commit and diff depth for the 12 registered scripts changed since 11/02: no Null_meaning cell describes behaviour the script no longer has. Last_verified cells behind their script: RED `closeout_check.py` (4 owner commits 11/12), VULCAN `closeout_check.py` (11/19), `session_banner.sh` (12/01), `docket_view.py` (budget default 6,000 to 16,000 B, WQ-729), `prose_remedy_candidates.py` (11/25), `read_cap_check.py` and `corrections_boot_check.py` (12/01 wording). Limit: the 45 unchanged rows were not re-read |
+
+## Readers
+
+| Reader | Cohort | State |
+|---|---|---|
+| A | PROME, WALTER, ORACLE, DEWEY | launched 16:00 ET |
+| B | TERRY, RED, NEXUS, HENRY, LABOR, CARL | launched 16:00 ET |
+| C1 | REGINALD, LIQUID, BROCK, GIBBS, OZK | not launched |
+| C2 | WAL, FLG, CREED, SHADE | not launched |
+| D1 | VIOLET, BRENT, SAM, BOND, ZHAO | not launched |
+| D2 | HANS, VULCAN, WATT, MIDAS, FERT | not launched |
+| E | CYPHER, FALCON, HAWK, OSPREY, YURI, ISHM | not launched |
+| F | OTTO, CORAL, MARCO, AEOLUS, HOMER, CRUISE | not launched |
+
+**Memory rule (PROME 16:01 ET):** each helper is its own process of about 350 MB on a 10.9 GB machine with nine desks live. At most three helpers at once; `free -m` available at or above 2,500 MB before each launch; end each helper when it delivers.
+
+## Not done yet
+
+Reader cohorts C1 to F; verification of every grade change at the artifact; map re-cuts and HISTORY rows; directory regeneration; profile dispositions (PROME asked 16:02 ET for a priority order for the 23 whole refreshes); 3c distillation (`memory_citation_census.py` is NOT to be run in its 11/18 form: it held 6.8 GB); the review record `upgrades/PRODUCTION_REVIEW_2026-12-02.md`; REGISTRY clock.
