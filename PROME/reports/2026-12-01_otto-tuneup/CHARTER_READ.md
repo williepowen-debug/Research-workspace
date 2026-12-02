@@ -139,3 +139,87 @@ The full diff has 11 hunks. Line 3 (header stamp), boot step 0, new 5b, the shor
 
 ## Not checked (this round)
 I did not run inbox_census.py or any WALTER consumption tool against the lane question. I did not check whether Will's "Okay A" covered m1 to m4, so that is UNKNOWN; I did not open OTTO's window record. The MAINTENANCE entry was only skimmed (its first 700 characters): it makes no claim to verification in the part read.
+
+---
+
+# Third and last read (3 of 3): the second WQ-802 edit, ef08c2771b to e1ef206c99
+
+Saved by PROME 2026-12-01 22:21 ET (`date`), context af3c4aae. A fresh Opus reader, read-only, bounded to the one diff. Verdict: the three blocking defects CLOSED; blocking 0, minor 4 (m1 to m4 below are DECLARED RESIDUE: the read ceiling is reached, no further read without Will's named word; OTTO may fix them at its next ordinary charter touch, and such a fix is unreviewed). The reader ran no pull or fetch: Git's refusal behaviour is INFERRED. Its ledger, verbatim:
+
+# OTTO charter, third read: diff ef08c2771b..e1ef206c99 (AGENTS/OTTO/CLAUDE.md)
+
+Reviewer: independent, read-only. Date 2026-12-01. Result text: `git show e1ef206c99:AGENTS/OTTO/CLAUDE.md` (46,158 B by `git cat-file -s`). Line numbers below are result-file lines (R:n).
+
+## Headline
+No blocking finding. All three earlier blocking defects are closed in the result text. Four minor wording points and two pre-existing observations follow. The applied text matches `AGENTS/OTTO/research/2026-12-01_tuneup/wq802b_pairs.py` (the six PAIRS plus PULL_DEFAULT, not PULL_ALT) word for word, which agrees with the commit message "default pull rule". VERIFIED.
+
+## A. The three defects
+
+### Defect 1: drain skippable by naming leftovers; no closeout inbox step
+
+| # | Claim | Artifact | Command | Observed | Proposed change | Grade / confidence |
+|---|---|---|---|---|---|---|
+| A1.1 | The rule's home now makes the drain mandatory and limits listing to packets the session *could not* drain. | CLAUDE.md@e1ef206c99:114 | `git diff ef08c2771b e1ef206c99 -- AGENTS/OTTO/CLAUDE.md` | "process every packet in both … a session opened for a specific task does that task first, then drains the inbox; any packet it could not drain before the session ended is listed under LAST_COMPLETION FOLLOW-UP (closeout step 6)." | none | CLOSED · VERIFIED |
+| A1.2 | Step 5b and the shortcut both require the drain; the shortcut now runs the listing at startup and the drain after the task. | :105, :111-112 | same diff | 5b: "at every startup, a specific-task session included … process each packet … after the session's task if it has one". Shortcut: "go direct after step 1 (load STATUS.md) and the inbox listing (step 5b, count only) … The drain runs after the task, and closeout step 6 lists any packet left undrained." | none | VERIFIED |
+| A1.3 | The Closing Protocol now has an inbox step. | :185-187 | `awk 'NR>=128&&NR<=211' otto_result.md` | Closeout step 6: "**Inbox (WQ-802 A):** finish the drain (boot step 5b), or list each undrained packet, with its lane, under FOLLOW-UP." | none | CLOSED · VERIFIED |
+| A1.4 (m1) | Residue: closeout step 6 offers drain-OR-list with no condition. Read alone, it lets a session with time left list instead of drain; the INBOX paragraph (R:114) permits listing only for packets it "could not drain". The rule's home and 5b are unambiguous, so a careful reader resolves it; the closeout line is the one in hand at closeout. | :187 vs :114 | grep `undrained` in result | Three texts: 114 conditional ("could not drain"), 112 neutral ("lists any packet left undrained"), 187 alternative ("finish the drain … or list"). | R:187: "finish the drain (boot step 5b); list under FOLLOW-UP, with its lane, only a packet you could not reach before the session ends." | MINOR · VERIFIED (text); INFERRED (that an agent would take the shortcut) |
+| A1.5 (m2) | Counterexample, packet arrives mid-session. The shared working tree means a packet can land on disk after the boot census (the 22:13 PROME packet in `AGENTS/OTTO/inbox/` is one: mtime 22:13, after OTTO's boot that evening). Closeout step 6 does not say to re-run the census, so a session can "finish the drain" of the boot list and neither drain nor list the late packet. Harm is bounded: it stays in the inbox and the next boot's census catches it. The first read's suggested fix had the condition "If the inbox census is not zero"; the applied text dropped it. | :187 | `ls -la AGENTS/OTTO/inbox/`; `python3 "$(git rev-parse --show-toplevel)/PROME/tools/inbox_census.py" OTTO` (read-only, from AGENTS/OTTO) | Census: top-level 3, WALTER/ 0. | Prefix closeout step 6's inbox clause with "Re-run the census;". | MINOR · INFERRED |
+| A1.6 | Counterexample, read-only spawned instance. The new clause says it reads but never marks consumed and names packets in its return. That agrees with spec §3.5.2 ("A read-only spawned instance … MUST NOT move it to `processed/`") and with PROME's dark-owner triage. A PROME full-session spawn that integrates and commits can write OTTO's state, so it consumes; that is consistent too. | :114; BOARD_CONSUMPTION_SPEC.md@e1ef206c99:136-145 | `sed -n '136,145p' AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md` | Matches. | none | VERIFIED (text), INFERRED (PROME-spawn case) |
+
+### Defect 2: WALTER cards sent to the wrong processed/ folder
+
+| # | Claim | Artifact | Command | Observed | Proposed change | Grade / confidence |
+|---|---|---|---|---|---|---|
+| A2.1 | Step 6 now routes by lane and the WALTER lane goes where spec §1 says. | :123; spec:30, :597 | `sed -n '22,34p;585,600p'` spec | Charter: "move the file to the `processed/` folder of its own lane: `inbox/processed/` for the top level, `inbox/WALTER/processed/` for WALTER cards." Spec §1: "moved the handoff file to `inbox/WALTER/processed/`". Both folders exist (`git ls-tree -d`): 75 and 67 files. | none | CLOSED · VERIFIED |
+| A2.2 | Columns now use the real header names. | :123; board_log.tsv@e1ef206c99:1 | `git show e1ef206c99:AGENTS/OTTO/board_log.tsv \| head -1` | `timestamp_read signal_id disposition source notes`, which matches. | none | VERIFIED |
+| A2.3 | Counterexample, non-WALTER packet (PROME/NEXUS/DAEDALUS) at the top level goes to `inbox/processed/`, which is correct and matches practice (board_log has top-level rows with source INBOX, INBOX_PROME, INBOX_DAEDALUS). | :123 | `awk -F'\t' '{print $2" \| "$4}'` board_log.tsv | Correct. | none | VERIFIED |
+| A2.4 | Counterexample, WALTER-authored file at the TOP level (board_log has one `INBOX_WALTER_TOPLEVEL` row). "WALTER cards" could be read by sender, but "of its own lane" governs, so the file goes to `inbox/processed/`. That is right, because the spec's WALTER-lane rule concerns handoffs delivered into `inbox/WALTER/`. | :123 | same | Resolves correctly on a literal read. | none | INFERRED |
+| A2.5 | Counterexample, a third lane (for example `inbox/PROME/`). The census enumerates every subfolder except processed/, while the charter names "both lanes" and two processed/ targets. No third lane exists today (`git ls-tree -d`), and this text predates the diff. | :105, :114, :123; inbox_census.py:24-30 | read census source | Not reachable now. | none | MINOR-latent, not counted · VERIFIED (no third lane) |
+
+### Defect 3: desk-local pull stop
+
+| # | Claim | Artifact | Command | Observed | Proposed change | Grade / confidence |
+|---|---|---|---|---|---|---|
+| A3.1 | The skip clause is gone. The only stop left is Git's refusal, with root's route. | :74-76 | diff | Removed: "Do NOT pull if other desks have uncommitted work outside `AGENTS/OTTO/`." New: "If Git refuses the pull because of another desk's files, follow root's route (continue on the current checkout, `git fetch origin`, read from `origin/master`, pull again after they commit) and note it in the boot report". Root (GIT_WORKTREE_PROCEDURES.md:16-18): "The dirty-owner stop is Git's own refusal … If the blocking files are another agent's: STOP; do not stash, reset or commit them; continue on your current checkout, `git fetch origin` and read from `origin/master`; pull again after they commit." | none | CLOSED · VERIFIED |
+| A3.2 | Counterexample, another desk has dirty TRACKED files. `pull.rebase=true`, `rebase.autostash` unset, git 2.43, so `git pull --rebase` refuses ("cannot pull with rebase: You have unstaged changes"). OTTO takes root's route, which is correct. With only another desk's untracked files there is no refusal, so the pull proceeds; also correct (the old text would have skipped it). | :75 | `git config --get pull.rebase; git config --get rebase.autostash` | true / (unset) | none | INFERRED (git behaviour from documented semantics, not executed; no pull run) |
+| A3.3 | Counterexample, OTTO's OWN dirty files block the pull. The explicit sentence covers only "another desk's files"; the own-file case (commit pathspec-scoped, or `git stash push -- AGENTS/OTTO/`, then pull and pop) is reached only through the opening pointer "per root … 'Before pulling'". The trailing "a blocked pull must not stall the sequence" could be misread as "skip the pull". Root's own text says the named section is read in full before its action, so the pointer carries it. | :74-76 | read | Correct with the pointer. | Optional: "…another desk's files (your own: commit them and pull, per root)". | MINOR (m4a) · INFERRED |
+| A3.4 (m4) | The restatement drops "STOP; do not stash, reset or commit them" from root's route. Nothing in the charter invites stashing, and root's Never list bans `--autostash`, so the omission is narrower in words than root, not contrary to it. | :75 vs GIT_WORKTREE_PROCEDURES.md:18 | read both | Five of six elements of root's route match; the prohibition is missing. | Add "do not stash, reset or commit them;" inside the parenthesis, or replace the parenthesis with "(root Before pulling, step 2)". | MINOR · VERIFIED |
+| A3.5 | Closeout pull scope is no longer ambiguous: step 8 and § Git cite root session-end step 3 ("never force", "its dirty-path overlap check comes first"). | :207-210, :217-218 | grep `pull\|stash` in result | No other pull or stash text in the charter. | none | VERIFIED |
+| A3.6 (obs) | Inherited from root, not introduced by the diff: on a blocked pull, "read from `origin/master`" is not wired to the boot reads. Steps 1-5b read the working tree, and the census reads disk (inbox_census.py uses os.listdir). After a laptop-to-desktop switch, packets on origin are not counted. Root's route has the same gap. | :75, :105 | read census source | os.listdir only. | Optional, owner's call; not a diff defect. | not counted · INFERRED |
+
+## B. New defects introduced by the diff?
+
+| # | Claim | Artifact | Command | Observed | Proposed change | Grade / confidence |
+|---|---|---|---|---|---|---|
+| B1 | Paths resolve. `"$(git rev-parse --show-toplevel)/PROME/tools/inbox_census.py"` runs from AGENTS/OTTO, rc 0. `docs/GIT_WORKTREE_PROCEDURES.md`, `AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md`, `board_log.tsv` and `LAST_COMPLETION.md` exist at e1ef206c99. `inbox/processed/` and `inbox/WALTER/processed/` exist. | :105, :114, :123 | `git cat-file -e e1ef206c99:<path>`; census run from AGENTS/OTTO | All OK. The earlier R6 (relative path) is fixed. | none | VERIFIED |
+| B2 | No contradiction with other inbox/processed/pull/stash/closeout lines. I grepped the whole result. The other hits are :219-223 (commit your WALTER drops, carve-out ①), :283 (board_log Doc Ownership row), :323 (route via WALTER) and :3 (header stamp); none conflicts. | result file | `grep -n -i "inbox\|processed\|pull\|stash\|board_log\|undrained\|hand-off\|consumed\|origin/master\|fetch"` | No conflict. | none | VERIFIED |
+| B3 (m3) | Shortcut "(step 5b, count only)" vs step 5b "name the count and senders in the report" vs INBOX "list both lanes". A task session could report a bare number without senders. Senders tell whether an ACTION packet from PROME is waiting, which is the reason to list before the task. | :112 vs :105, :114 | read | Wording mismatch. | :112: "(step 5b, count and senders; no drain yet)". | MINOR · VERIFIED (text) |
+| B4 | Footer and header stamps now agree (the earlier R7 is fixed). | :3, :516 | diff | Both name WQ-802 A, inbox drained after the task, board_log restored. | none | VERIFIED |
+| B5 (obs) | Pre-existing, not changed in meaning by the diff. Step 6 says "move", not `git mv`, and does not mention the spec §5.1 declaration (`consume:OTTO` in the moving commit, or else FILED). walter_doctor corroborates through board_log, so impact is LOW. Doc Ownership row :283 still says "timestamp, signal id" while step 6 now says timestamp_read, signal_id; this is cosmetic. | :123, :283; spec:480-494 | `git log -i --grep="consume:OTTO" \| wc -l` → 2 | Practice rarely uses the token. | Optional: "`git mv` … (spec §5.1: declare `consume:OTTO` in the commit)". | not counted · VERIFIED (text) |
+
+## C. Every changed pair, classified (7 of 7)
+
+| Pair | Lines | Classification |
+|---|---|---|
+| 1 Step 0 pull | :75 | Defect 3 fix (PULL_DEFAULT). |
+| 2 Step 5b | :105 | Prior minors R6 (git-root census path) and R1 (list at every startup, task sessions included). Outside the three blocking defects; supports defect 1. |
+| 3 Specific-task shortcut | :111-112 | Defect 1 (leftovers go to closeout step 6) plus R1. |
+| 4 INBOX paragraph | :114 | Defect 1 ("could not drain"), R6 path, and **R5 (new sentence: a read-only spawned instance never marks consumed)**. R5 is outside the three defects and adds rule text, but it aligns with spec §3.5.2, a higher-priority spec. It is listed in wq802b_pairs.py, which Will's 22:16 word applied. |
+| 5 Inbox step 6 | :123 | Defect 2 fix plus column-name correction (prior minor). |
+| 6 Closeout step 6 | :187 | Defect 1, second half (closeout inbox step). |
+| 7 Footer | :516 | Prior minor R7 (stamp agreement). |
+
+Nothing undeclared: the applied text equals the pairs file (VERIFIED by reading the script against the diff). Will's coverage of R5/R1/R6/R7 rests on the commit message's quoted word "apply the second edit, default pull rule". I did not open OTTO's window record, so the scope of that word is INFERRED.
+
+## Verdicts
+- Defect 1 (drain skippable; no closeout step): **CLOSED**, with minor wording residue m1 (closeout "or list" without condition) and m2 (no census re-run at closeout).
+- Defect 2 (WALTER lane processed/ path): **CLOSED**.
+- Defect 3 (desk-local pull stop): **CLOSED**, with minor m4 (root's "do not stash, reset or commit them" not carried in the parenthesis).
+- **Blocking: 0. Minor: 4** (m1 closeout drain-or-list; m2 no census re-run at closeout; m3 shortcut "count only"; m4 pull restatement drops the prohibition, own-file case by pointer only). Not counted: A2.5 third-lane latent, A3.6 origin/master not wired to reads, B5 consume token and git mv.
+
+## Not checked
+- I did not run `git pull`, `git fetch` or any writing script. Git refusal behaviour (A3.2) is from documented semantics and config, not observed.
+- I did not open OTTO's window record or MAINTENANCE.md s053 entry, so the scope of Will's 22:16 word is unverified.
+- I did not review the other three files in the commit (LAST_COMPLETION.md, MAINTENANCE.md, MEMORY.md), except LAST_COMPLETION line 7 FOLLOW-UP for existence.
+- I did not run walter_doctor, read_cap_check.py or claim_check.py. The charter size 46,158 B is under the 50,000 B ceiling by `git cat-file -s` only.
+- I did not re-litigate the earlier closed findings, or check charter sections outside the diff beyond the grep in B2.
