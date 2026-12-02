@@ -935,3 +935,8 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-01	HAWK	SIG-W-20261201-042	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at 22:08Z (14 peers, no HAWK)
 2026-12-01	AEOLUS	SIG-W-20261201-043	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at about 23:40Z (11 peers, no AEOLUS)
 2026-12-01	BROCK	SIG-W-20261201-044	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at about 23:40Z (11 peers, no BROCK)
+2026-12-02	HENRY	SIG-W-20261202-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at 05:13Z (6 peers: otto, nexus, red, prome, dewey, daedalus); ORCH_INFLIGHT rows for this desk are 11/25-11/26 IN-FLIGHT, not liveness
+2026-12-02	GIBBS	SIG-W-20261202-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at 05:13Z (6 peers: otto, nexus, red, prome, dewey, daedalus); ORCH_INFLIGHT rows for this desk are 11/25-11/26 IN-FLIGHT, not liveness
+2026-12-02	REGINALD	SIG-W-20261202-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at 05:13Z (6 peers: otto, nexus, red, prome, dewey, daedalus); ORCH_INFLIGHT rows for this desk are 11/25-11/26 IN-FLIGHT, not liveness
+2026-12-02	BROCK	SIG-W-20261202-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at 05:13Z (6 peers: otto, nexus, red, prome, dewey, daedalus); ORCH_INFLIGHT rows for this desk are 11/25-11/26 IN-FLIGHT, not liveness
+2026-12-02	BROCK	SIG-W-20261202-004	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents at 05:13Z (6 peers: otto, nexus, red, prome, dewey, daedalus); ORCH_INFLIGHT rows for this desk are 11/25-11/26 IN-FLIGHT, not liveness

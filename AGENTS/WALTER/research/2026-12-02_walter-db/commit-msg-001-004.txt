@@ -1,0 +1,12 @@
+WALTER: cards 20261202-001 to -004, inbox drained (SAM yen 160 close, three OTTO packets)
+
+001 IMMEDIATE HENRY, PROME: SAM's grade, USD/JPY 12/1 London close ~160.715 (H 160.896),
+first completed-session close above 160 since 9/1; intervention leg LIVE to BoJ 12/18.
+002 correction of 20261111-028 (OTTO): auto 90+ flow 3.0232% is highest since 2010 Q1,
+not a series high; R1 row COR-20261202-01, same commit (WEAKEN).
+003 PRIORITY GIBBS, REGINALD, BROCK: Rakoff Tricolor dismissal, First-Citizens not new,
+First Brands Dkt 4009/4162. 004 ROUTINE BROCK: Weil wind-down small item.
+Packets moved to inbox/processed with .consumed.tsv; boot scan record; boot-basis hashes
+re-attested for three wording-only changes (AGENTS.md, corrections_boot_check, read_cap_check).
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
