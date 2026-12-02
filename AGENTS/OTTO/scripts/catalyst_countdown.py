@@ -15,6 +15,7 @@ Usage:
   .venv/bin/python3 AGENTS/OTTO/scripts/catalyst_countdown.py --days 200
 """
 
+import re
 import subprocess
 import sys
 from datetime import date, datetime, timedelta
@@ -96,6 +97,39 @@ def _last_closeout():
         return date.today() - timedelta(days=PAST_RETENTION_MIN), "floor"
 
 
+_ACK_TOKEN = re.compile(r"\b(RESOLVED|SWEPT|PASSED|FIRED|GRADED|CLOSED|MOOT)\b")
+_ISO_DATE = re.compile(r"\b(20\d\d-\d\d-\d\d)\b")
+ACK_WINDOW = 80  # chars either side of the token in which its dated stamp must sit
+
+
+def ack_marker(row, edate, early=False):
+    """Return a short acknowledgement snippet from the row's notes, or None.
+
+    Added 2026-12-01 (s053, boot audit F2, Will's go 22:17 ET): the fired list
+    showed 5 of 5 rows as "sweep now" when every one was already annotated.
+    Fail-closed by design (fleet finding: loosening a check inverts its failure
+    direction): a row counts as acknowledged ONLY if an upper-case outcome token
+    sits within ACK_WINDOW chars of an ISO date ON OR AFTER the event date (so a
+    note's older history cannot acknowledge a later firing). For a future row
+    (early=True) only "RESOLVED EARLY" with any ISO date counts. The token may
+    sit anywhere in the note (row 28 carried it mid-note). Acknowledged rows are
+    still PRINTED, one line each, never hidden.
+    """
+    notes = row.get("notes", "") or ""
+    for m in _ACK_TOKEN.finditer(notes):
+        if early and not notes[m.start():m.start() + 14] == "RESOLVED EARLY":
+            continue
+        lo, hi = max(0, m.start() - ACK_WINDOW), m.end() + ACK_WINDOW
+        for d in _ISO_DATE.findall(notes[lo:hi]):
+            try:
+                dd = datetime.strptime(d, "%Y-%m-%d").date()
+            except ValueError:
+                continue
+            if early or dd >= edate:
+                return f"{m.group(1)}{' EARLY' if early else ''} {d}"
+    return None
+
+
 def load_catalysts():
     if not CATALYSTS_TSV.exists():
         return None
@@ -166,11 +200,24 @@ def main():
     # Past-due-catch: recently fired, surface for sweep
     if recent_past:
         recent_past.sort(key=lambda x: x[0])
-        print(f"\n  ⚠️  RECENTLY FIRED (last {past_retention} days = since last closeout, basis={retention_basis} — sweep now)")
-        print(f"  {'-'*68}")
-        for edate, c in recent_past:
-            days_since = (today - edate).days
-            print(f"  {c.get('priority','').strip() or '  '} {edate.strftime('%Y-%m-%d')} ({edate.strftime('%a')})  {days_since}d ago  {c.get('event','')}")
+        window = (f"last {past_retention} days: STATUS last committed + 3 days grace, "
+                  f"floor {PAST_RETENTION_MIN}, basis={retention_basis}")
+        unswept = [(e, c) for e, c in recent_past if not ack_marker(c, e)]
+        acked = [(e, c, ack_marker(c, e)) for e, c in recent_past if ack_marker(c, e)]
+        if unswept:
+            print(f"\n  ⚠️  RECENTLY FIRED, NO DATED OUTCOME IN NOTES ({window}) — sweep now")
+            print(f"  {'-'*68}")
+            for edate, c in unswept:
+                days_since = (today - edate).days
+                print(f"  {c.get('priority','').strip() or '  '} {edate.strftime('%Y-%m-%d')} ({edate.strftime('%a')})  {days_since}d ago  {c.get('event','')}")
+        else:
+            print(f"\n  ✓ RECENTLY FIRED: every row in the window carries a dated outcome in its notes ({window})")
+        if acked:
+            print(f"  ✓ ACKNOWLEDGED in notes ({len(acked)}) — no sweep owed unless the note is wrong:")
+            for edate, c, mk in acked:
+                ev = c.get("event", "")
+                ev = ev[:55] + "..." if len(ev) > 58 else ev
+                print(f"     {edate.strftime('%Y-%m-%d')}  [{mk}]  {ev}")
 
     upcoming.sort(key=lambda x: x[0])
     if not upcoming:
@@ -193,6 +240,10 @@ def main():
             pri = c.get("priority", "").strip() or "  "
             cal_days = (edate - today).days
             marker = "~" if c.get("date_class", "").strip() == "modeled" else " "
+            early = ack_marker(c, edate, early=True)
+            if early:
+                print(f"  ✓ {marker}{edate.strftime('%Y-%m-%d')} ({edate.strftime('%a')})  {cal_days:>2}d cal / {trd:>2}d trd  [{early}, notes]  {c.get('event','')}")
+                continue
             print(f"  {pri} {marker}{edate.strftime('%Y-%m-%d')} ({edate.strftime('%a')})  {cal_days:>2}d cal / {trd:>2}d trd  {c.get('event','')}")
             check = c.get("what_to_check", "")
             if check:

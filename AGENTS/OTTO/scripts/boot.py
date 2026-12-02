@@ -139,7 +139,8 @@ def main():
                 print(out)
         else:
             key = ("🔴", "🟠", "⚠️", "OVERDUE", "IMMINENT", "HIGH PRIORITY",
-                   "RECENTLY FIRED", "due soon", "overdue", "OPEN |")
+                   "RECENTLY FIRED", "due soon", "overdue", "OPEN |",
+                   "ACKNOWLEDGED in notes", "RESOLVED EARLY")  # s053: countdown's ack lines
             # Section-sticky pass for RECENTLY FIRED: every fired row must surface
             # regardless of its priority glyph. A 🟡 fired catalyst is still an UNSWEPT
             # catalyst, and filtering the past-due-catch by priority silently re-creates
@@ -225,7 +226,10 @@ def main():
         print(f"  {icon} {label:<20} {status:>6} {elapsed:>6.1f}s")
     print(f"\n  Total boot time: {total:.1f}s")
     print(f"  Date: {now.strftime('%Y-%m-%d')} ({now.strftime('%A')})")
-    print(f"\n  Next: read STATUS.md → LAST_COMPLETION.md → MEMORY.md, then report.")
+    # s053 (12/01, boot audit F3, Will's go 22:17 ET): this kit is charter step 4-5, run
+    # AFTER STATUS/LAST_COMPLETION/MEMORY/LESSONS; the old line sent readers back to them.
+    print(f"\n  Next (charter Startup): 5a corrections check, 5b inbox census (both lanes), then report (step 6).")
+    print(f"  Steps 1-3a (STATUS, LAST_COMPLETION, MEMORY, LESSONS) come BEFORE this kit; read them first if you have not.")
     print(f"  (Domain intel — fraud filings, ABS surveillance, bank 8-Ks — is in-session web/EDGAR work.)\n")
 
     return 0 if all(r[1] != "FAIL" for r in results) else 1

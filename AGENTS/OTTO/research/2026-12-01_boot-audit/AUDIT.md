@@ -38,6 +38,12 @@
 - **Tricolor owed item corrected:** the docket list is already exported (ML-413); what is owed is PDFs (Dkt 1484; Holman's twelfth application ~12/07–12/10).
 - F7a, F7b, F9 sent to PROME for routing: `PROME/inbox/2026-12-01_from-OTTO_boot-tool-wording.md`.
 
+## Fixes applied (Will's go, 22:17 ET 12/01)
+
+- **F2:** `scripts/catalyst_countdown.py` `ack_marker()`: a fired row is acknowledged only if an upper-case outcome token (RESOLVED/SWEPT/PASSED/FIRED/GRADED/CLOSED/MOOT) sits within 80 chars of an ISO date on or after the event date; future rows only on "RESOLVED EARLY". Acknowledged rows still print, one line each. Tested: 6 matcher cases incl. 4 that must NOT acknowledge (no outcome, outcome dated before event, lower-case, token without nearby date); live run 5/5 acknowledged, OTTO-36 shown resolved early. Window label now states its basis. `boot.py` keep-list extended so the new lines surface.
+- **F3:** `scripts/boot.py` footer now names 5a, 5b and step 6, and says 1–3a come before the kit.
+- **F6:** MEMORY tooling: Verita block bullet holds only legitimate routes; all Verita how-tos fenced in one HISTORY bullet; superseded "CourtListener search works unauthenticated" dropped; glued words re-spaced on touched lines.
+
 ## What works well
 
 | Item | Why it helps a cold model |
