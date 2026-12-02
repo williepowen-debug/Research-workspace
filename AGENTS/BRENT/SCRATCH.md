@@ -3,7 +3,7 @@
 ## CHANGES SINCE LAST SESSION (12/01 night-4 wake, 21:5x EST)
 - IRGC claim grew from three to four tankers mined in 24 hours (CBS 05:46 ET, Reuters 12/02): no hull named, no UKMTO or CENTCOM confirmation (FALCON grades). UKMTO tally 17 tankers struck since 11/1 (via CBS).
 - Brent February up again: BZG27 96.19 at 09:45 ET, 96.21 at 10:19 (vendor, not settles), about +1.4 on the 12/01 settle 94.79. Vendor `BZ=F` still prices March (93.4).
-- WPSR week 11/27 released 10:30 ET 12/02 (own capture).
+- WPSR week 11/27 released 10:30 ET 12/02 (own capture); tape reaction muted (BZG27 95.83–95.98, 10:30–10:32 vendor).
 
 ## WHAT I DID THIS SESSION
 - Boot rc 2, known classes only (BRT-31 due today, now resolved; USO expiry rows, Will manages expiries; USO ledger stale). Pull refused on other desks' dirty files (PROME, WALTER); origin had nothing newer.
@@ -38,5 +38,5 @@
 - None from BRENT; nothing armed (BG-02 unmet, WQ-192 stands). TERRY packet 12/02 sent; TERRY's 12/01 answer was NO CARD (4c0762a77a). Position record: FORGE/STATUS (PROME).
 
 ## MAIL STATE
-- Inbox: clear (5 consumed this session: PROME WQ-781 ruling, DAEDALUS sweep #4, WALTER 007, 013, 014; all logged in `board_log.tsv` and moved).
+- Inbox: clear (6 consumed this session: PROME WQ-781 ruling, DAEDALUS sweep #4, WALTER 007, 013, 014, 017; all logged in `board_log.tsv` and moved).
 - Outbox: none. Sent direct: DAEDALUS reply packet; TERRY packet; PROME memo.

@@ -35,4 +35,14 @@ Evaluation order, data-week order, first terminal event wins: (1) price precondi
 
 ## Prices around the release (vendor one-minute bars, yfinance, about 10 minutes behind; not settles)
 
-See § Reaction (added after the 10:4x pull).
+### Reaction (capture p3, pulled 10:43 EST; `prices_p3.json`)
+
+| Contract | 10:29 | 10:30 | 10:31 | 10:32 | Read |
+|---|---|---|---|---|---|
+| Brent February BZG27 (pin) | 95.86 | 95.83 | 95.84 | 95.98 | ±0.15, noise |
+| WTI January CLF27 | 87.62 | 87.54 (537 lots) | 87.58 (791) | 87.71 | dip 0.08 then back |
+| WTI February CLG27 | 86.45 | 86.39 | 86.43 | 86.55 | same |
+| Heating oil January HOF27 | 3.7764 | 3.7774 | 3.7768 | 3.7830 | flat |
+| RBOB January RBF27 | 2.5728 | 2.5740 | 2.5781 | 2.5803 | flat to +0.008 |
+
+**Muted.** A crude build at 97.8% runs and builds in both products gave the tape nothing new; the day's rise (BZG27 about +1.2 on the 12/01 settle 94.79) came before the release, on the Hormuz mine claims. BZG27−BZH27 +2.61 at 10:31; BZJ27 printed nothing after 09:50, so February−April is NOT MEASURABLE. Brent−WTI February 95.84 − 86.43 = +9.41 at 10:31 (under the $10 tell).
