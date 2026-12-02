@@ -11,3 +11,4 @@ receipt_date	correction_id	action	note
 2026-11-27T23:05Z	COR-20261123-13	NO-OP	scope=GPU-finance items (GMI Cloud loan, FT guarantees relay) outside OTTO domain, never cited in any OTTO file, nothing to correct; 
 2026-11-27T23:05Z	COR-20261124-21	NO-OP	scope=CIA and ODNI breach item is CYPHER lane, never cited in any OTTO file, nothing to correct; 
 2026-11-27T23:05Z	COR-20261127-01	NO-OP	scope=SoftBank OpenAI junk-bond item is SAM and LIQUID lane, never cited in any OTTO file, nothing to correct; 
+2026-12-02T05:37Z	COR-20261202-01	APPLIED	artifact=AGENTS/OTTO/workbook/ML.tsv#ML-OTTO-415; validation_ref=NONE; 
