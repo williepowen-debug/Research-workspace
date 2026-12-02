@@ -323,6 +323,15 @@
       "short_description": "Volatility"
     },
     {
+      "name": "QUBE",
+      "path": "AGENTS/QUBE",
+      "purpose": "QQQ the Nasdaq-100 ETF as an instrument: its record, patterns, and a standing view.",
+      "group": "Markets & liquidity",
+      "kind": "fleet",
+      "default_runtime": "opus",
+      "short_description": "QQQ instrument desk"
+    },
+    {
       "name": "SAM",
       "path": "AGENTS/SAM",
       "purpose": "Japan, the Bank of Japan, and carry trades.",
