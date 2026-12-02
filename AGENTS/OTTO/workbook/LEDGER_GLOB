@@ -1,0 +1,9 @@
+# OTTO ledger declaration — read by scripts/ledger_staleness.py
+# Globs are relative to AGENTS/OTTO/. Whitespace-separated, '#' comments allowed.
+#
+# Workbook ledgers (LIVE and FROZEN; each FROZEN file carries its own banner):
+workbook/*.tsv
+#
+# The court and filing calendar: boot's source of truth for dates (WINTERKORN maintains it).
+# Added 2026-12-01 s054 on DAEDALUS's 12/01 packet item 2; before this it was "not scanned".
+docket/CATALYSTS.tsv
