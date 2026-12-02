@@ -122,3 +122,5 @@
 **What this does not fix (carried so it is not lost):** TERRY's QQQ record of 2026-08-04 found that the losses were "not coming from the analysis" and that four of five failure modes were a rule written and not followed. A desk with a better view improves the view and its grading; it does not change what happens at the order. That record is QQQ only and four months old.
 
 **For Will, replacing section 6 item 3 and adding item 5:** 3. seat TIER-2, ladder class Market. 5. Is this the role: the new desk holds the instrument view and consults the research desks, and TERRY remains the only desk that constructs a trade?
+
+**Amendment 1a (2026-12-02 13:08 ET, `date`; closes the gap PROME named on row 813, PROPOSED):** when the two desks disagree, TERRY takes the instrument call on KRE from the new desk; `REG-T-01` (KRE under 60 dollars) stays REGINALD's bank-stress trigger and is not a price forecast; the new desk's view page must carry REGINALD's current read and that trigger's state as named inputs, and a disagreement it cannot resolve goes on TERRY's card as two labelled reads for Will, never averaged and never silently picked.
