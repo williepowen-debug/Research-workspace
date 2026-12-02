@@ -1,5 +1,5 @@
 # REGINALD ROADMAP — "Where are we"
-**Updated:** 2026-12-01 18:55 ET: Will-window closeout (10Y-vs-banks thread, per-bank folders, 12/01 evening resolved entry). Prior: 2026-12-01 10:38 ET: D:L1301 session (12/01 resolved entry added). Prior: 2026-11-30 00:23 ET: organisation pass (Will 00:20 ET); stale counts and a dead reference fixed, nothing re-graded. Earlier stamp chain → `archive/ROADMAP_rotation_2026-11-30.md` BLOCK R23, crc32 `f9b7b7b3`. Each row keeps its own observation dates; dated items live in `CALENDAR.md` only.
+**Updated:** 2026-12-02 16:25 ET: D:L1339 wake (12/02 resolved entry). Prior: 2026-12-01 18:55 ET: Will-window closeout (10Y-vs-banks thread, per-bank folders, 12/01 evening resolved entry). Prior: 2026-12-01 10:38 ET: D:L1301 session (12/01 resolved entry added). Prior: 2026-11-30 00:23 ET: organisation pass (Will 00:20 ET); stale counts and a dead reference fixed, nothing re-graded. Earlier stamp chain → `archive/ROADMAP_rotation_2026-11-30.md` BLOCK R23, crc32 `f9b7b7b3`. Each row keeps its own observation dates; dated items live in `CALENDAR.md` only.
 
 October20 key-file audit: `reports/2026-10-20_key-file-sweep/REPORT.md` inventories owed work and stale reminders; rows below retain their dates. Persistent state-of-REGINALD tracker across sessions. **SCRATCH** = loose notes, intra-day workspace. **MEMORY.md Session Notes** = session-bridge handoff (what just happened, what's next). **STATUS** = live dashboard. **ROADMAP** = what threads are open, what data we're waiting on, what questions are unresolved, what we want to investigate next, what just got done.
 
@@ -81,6 +81,8 @@ October20 key-file audit: `reports/2026-10-20_key-file-sweep/REPORT.md` inventor
 
 
 ## RECENTLY RESOLVED (about the last two weeks, newest first)
+
+**12/02 D:L1339 (PROME prome-99 wake):** leg 8 CLOSED: T2 NOT MET (basket +1.61% price, +1.94% with ex-dividends; HY 351 [12/01] still wide), no transmission on T1 to T4; KRE lag 4.15 pts over the window, UNATTRIBUTED → `reports/2026-12-02_leg8-T2-verdict/`. REG-T-04 exit run 0 through 12/01; REG-T-08 +12 [12/01]. M&T Tricolor trustee suit sized (ceilings 1.6% to 5.7% of TCE; 10-Q not material; KB ML-REG-365). KREW four items answered; gate-basis sweep 4 answered (three FIX proposals to PROME). 10 inbox items filed. Open: motion-to-dismiss ruling (no date), M&T 10-K ~late Feb 2027. Last touched 2026-12-02.
 
 **12/01 evening (Will window, session 2cd83c92):** 10-year vs bank stocks report (rate day, not credit day; fit held out of sample relative to SPY, confounded); §3b why the exposed names are exposed; TERRY packet and addendum, NOT-FIRED; per-bank research folders; WALTER 7 cards and the PROME Treasury-link packet filed; KB ML-REG-362, 363. Last touched 2026-12-01.
 
