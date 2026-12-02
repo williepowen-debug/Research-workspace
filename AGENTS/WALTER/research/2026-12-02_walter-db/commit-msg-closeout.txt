@@ -1,0 +1,8 @@
+WALTER: Tier 2 closeout 12/2 overnight (walter-db, laptop, Will's word 01:03 ET)
+
+STATUS, SESSION_LOG (12/1 day paragraph rotated verbatim), MEMORY (12/1 note rotated
+verbatim to MEMORY_PROMOTED), LAST_COMPLETION (prior version at research LC-ROTATED.md),
+REGISTRY step 13 (DAEDALUS, HANS, RED, TERRY, WATT, WALTER), closeout checks.
+Not done: the 12/2 release cards need a new WALTER window; 7j flood review due 12/2.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
