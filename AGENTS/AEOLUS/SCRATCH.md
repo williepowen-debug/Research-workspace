@@ -8,7 +8,7 @@
 **Maintain first-class tracking on MAJOR RIVER water shortages — especially where they affect SHIPPING / TRADE.** Will confirmed C6 water stays inside AEOLUS (no standalone agent for now) AND named the river→navigation→freight nexus as a priority. Coverage split: **C5 = river NAVIGATION→freight** (Rhine, Mississippi/Ohio; the "affects shipping/trade" leg; current score in STATUS); **C6 = water ALLOCATION** (Colorado reservoirs/shortage-tiers/hydropower). Keep a standing scan on the major navigable trade rivers: **Rhine, Mississippi/Ohio, Yangtze, Danube, Paraná** + Panama chokepoint. An empty river read is a gap to close (the #1 guard applies to this watch).
 *(August trade lines resolved 8/12 → `archive/SCRATCH_ARCHIVE_2026-11-23_august-trade-lines.md`. No live trade instruction stands here; TRADE.md row 1 = not armed.)*
 
-## 🔴 NEXT SESSION — START HERE (2026-12-02 ~11:35 ET close, session aeolus-2026-12-02-f3a3f5cb, PROME launch on Will's word 11:02 ET, Claude Code Opus 5.5)
+## 🔴 NEXT SESSION — START HERE (2026-12-02 11:16 ET close, session aeolus-2026-12-02-f3a3f5cb, PROME launch on Will's word 11:02 ET, Claude Code Opus 5.5)
 
 1. **12/03 CAP board; 12/07 MWD committees; 🔴 12/08 MWD board item 8-7** (AEO-18 50%, grade 12/11, NV 12/18): read the vote same day or next session; packet TERRY, WATT, PROME. C6 agreement band ORANGE since 12/02 (KB-356); RED at 1/1/27 if unexecuted (unscored view ~75%, TERRY packet).
 2. **St. Johns (#24):** Sanford 9.24 / DeLand 6.50 / Astor 4.25 / Cocoa 17.84 [12/02 morning]; NWS keeps Sanford and DeLand above record to 12/09+, Cocoa at its 17.2 homes line 12/09. Lines: Sanford 9.5, Astor 4.5, any warning naming a multifamily building. CORAL wakes 12/04 with my packet (e785120aa0, corrected 4bb333d591).
