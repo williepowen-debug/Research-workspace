@@ -4,7 +4,7 @@
 **Domain:** U.S. consumer financial stress and household transmission; ISHM owns manufacturing/freight, REGINALD bank credit.
 **Thesis version:** v2.6.7
 **Recent thesis pivot:** 11/25 v2.6.7: V5 Gas Squeeze 4→3 on its registered AAA rule (below $4.00 every observed day 11/10–11/25), 53→52/70. 11/06: masking framework's intermediate falsifier CRL-21 MISSED: Ally FY2025 −38.0 bp vs FY2023 at the same age, FY2026 −5.0 bp; outer falsifier CRL-20 at 1%. Mechanism not killed: FY2026 early delinquency is above FY2023, one nine-month reading. Aggregate buffer drawdown (saving 3.8%) stands.
-**As of:** 2026-11-29 23:02 ET | STATUS commit: `1c2e3e2ad7`
+**As of:** 2026-12-01 20:03 ET | STATUS commit: `8c62aee2fe`
 **Position:** No capital authority. Seven paper rows CLOSED 10/28 at the 10/27 opening-print fallback (+$313.57 paper); scoring gates shut, no performance claim.
 
 ## CROSS-DOMAIN
@@ -39,7 +39,7 @@
 |---|---|---|---|---|
 | RED | CRL-29 window rule after the first grade (stepped 30-32 vs rolling vs seasonal match); CARL's stepping was proposed after the 28-30 result | before ~2027-01-27 | Two trusts showed one-month Band A cells | Decides whether EART's already-filed age-31 month counts |
 | BEA | November income/outlays (CRL-32 resolved 11/25; no letter grades this print) | Wed 12/23 08:30 ET | Does the October rebuild survive the rebate dropping out? | Unscored forward view: about 60% the saving rate is ≤3.9% |
-| OTTO / SEC | November collection-month 10-Ds, broad SDART and deep EART (EART October still unfiled 11/29, record only) | mid-December | Existing V2 tiers | October GRADED 11/29: broad SDART 0/3 at SEC, so October is not a qualifying month and V2 holds 4; November is the earliest qualifying month 1 |
+| OTTO / SEC | November collection-month 10-Ds, broad SDART and deep EART (EART October read 12/01 at SEC: deep 0/4, YoY +1.48 to +2.27pp, record only, KB-660) | SDART mid-December, EART ~12/30 | Existing V2 tiers | October GRADED 11/29: broad SDART 0/3 at SEC, so October is not a qualifying month and V2 holds 4; November is the earliest qualifying month 1 |
 | STUE / FSA | FSA Data Center refresh with 9/30 data (AFT v. ED stipulated to dismissal 11/18, secondary, so no court backlog figure) | ~12/18 | CRL-13 denominator | First public SAVE/RAP counts |
 | STUE | ES-02 / CRL-28 MOHELA complaint read after the payment wave | 2027-01-15 | Student-loan servicing stress | GRADED 11/14 DID_NOT_APPEAR: 60-day avg 23.3/day vs frozen 55; CRL-28 50 → 20%, OPEN |
 | Fed | December meeting | Dec 8–9 | V12 un-fire count | Presser 10/28 read: no easing signal, 0 of 2 |
@@ -52,7 +52,7 @@
 - 11/06 catch-up: October payrolls firm, V16 1 of 2 toward 3, a hiring read, not a layoffs read. V2 September 0/4 deep, 0/3 broad, verified at SEC. SLOOS: banks more likely to approve prime card applicants, less likely subprime, small banks driving it (text only). Q3 platforms and Dave show no break among gig and small-dollar users; driver supply not read.
 - 11/06 close (Michigan superseded by the 11/20 final, below): G.19 September revolving +14.5% after −4.4%, mostly rebound, no delinquency read; Q3 nonrevolving pickup is credit unions, finance companies and auto. Manheim 206.8, YoY mostly a low base.
 - Concentrated strain persists; broad collapse is still not established. October Conference Board rebounded across the present-situation and expectations indexes. Its six-month average rises only for under-35 and $100K+ households, and write-ins on prices, groceries and diesel rose. These are attitudes, not outlays.
-- Fuel (refreshed 11/29 night): EIA weekly regular $3.642 and on-highway diesel $5.695 w/e 11/23 (FRED GASREGW, GASDESW; $4.153 and $6.292 at 11/02); AAA regular $3.517 and diesel $5.657 at 22:53 ET 11/29. Diesel down about 60 cents in four weeks, not normalized. HY OAS 377bp is the 11/25 session (FRED's 11/26 cell is a holiday carry). Distillate stocks 99.3M bbl w/e 10/30, cover 23.8 days, the lowest late-October since 1991 (freight-cost context; no household pass-through coefficient).
+- Fuel (refreshed 12/01 night): EIA weekly regular $3.505 w/e 11/30 and on-highway diesel $5.695 w/e 11/23 (FRED GASREGW, GASDESW; $4.153 and $6.292 at 11/02); AAA regular $3.489 (first observed day under $3.50, V5's next-step clock day 1) and diesel $5.615 at 19:59 ET 12/01. Diesel down about 60 cents in four weeks, not normalized. HY OAS 377bp is the 11/25 session (FRED's 11/26 cell is a holiday carry). Distillate stocks 99.3M bbl w/e 10/30, cover 23.8 days, the lowest late-October since 1991 (freight-cost context; no household pass-through coefficient).
 - Corporate credit: 11/05 HY 348bp (318 on 10/27) with CCC−B narrowing to 953bp from 999, reversing the 10/27 split; three sessions, one shock. RED/REGINALD own the thresholds; CARL's L708 found consumer-facing B/CCC names did not lead.
 - Single-name items (True Food Ch.11, JetBlue fuel-driven loss, Carvana unit growth) are context, not breadth evidence.
 - **Q3 HHDC (11/10, KB-610):** card flow into 90+ 6.87% (Q2 6.97, Q3-2025 7.05): CRL-33 MISSED, CRL-30 not fired. Kill rule: RE-SPEC (official) NOT FIRED, 7.10→6.97→6.87 = 23bp vs the 100bp floor; superseded AS-WRITTEN shadow MET (card 90+ share 12.92→12.90, decline 2 of 2). Divergence sent to PROME as a fact; the −2bp share move is inside its 29bp noise and is all denominator growth (card 90+ dollars about +$2.6B). Student 90+ stock 10.92% with 30+ inflow up 7.83→7.95.
@@ -75,7 +75,7 @@
 
 ## NEXT DECISION POINT
 
-- **What:** the Section 301 notice (CRL-23 bearing; not in the Federal Register as of 11/29); then NFP print 2 (V16) and Michigan December. The 11/10 kill-rule divergence sits with Will via PROME (RED's CHG-RED-045 re-review 11/17); CARL proposes nothing.
+- **What:** the Section 301 notice (CRL-23 bearing already answered 11/26; not in the Federal Register as of 12/01 20:00 ET, re-check 12/08); then NFP print 2 (V16) and Michigan December. The 11/10 kill-rule divergence sits with Will via PROME (RED's CHG-RED-045 re-review 11/17); CARL proposes nothing.
 - **When:** 12/01; Fri 12/04.
 - **What would falsify the trigger:** card flow fell a second quarter (6.87%), which already weakens the card-credit leg; the official kill still needs a cumulative 100bp decline. No frozen letter changes.
 
@@ -87,7 +87,7 @@
 | 12/10 | Z.1 / DFA | Descriptive cohort read of who drew down in Q3 |
 | 12/23 08:30 ET | November income and outlays | Unscored saving-rate forward view |
 | 12/04 10:00 ET | Michigan December preliminary | First interviews after the 11/19–20 S&P legs; top-stockholder finances (V14 mechanism); long-run <3.0% is V12's trigger |
-| mid-December | SDART/EART November 10-Ds | V2 qualifying month 1 at the earliest |
+| mid-December / ~12/30 | SDART / EART November 10-Ds | V2 qualifying month 1 at the earliest |
 | 12/04 | November payrolls | V16 print 2 of 2 |
 | 12/09 | FOMC | V12 un-fire count |
 | 12/16 | November retail | Does the control group hold? |
