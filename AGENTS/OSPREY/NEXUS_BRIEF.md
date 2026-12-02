@@ -1,8 +1,14 @@
 # OSPREY — NEXUS Brief
 
-**Status:** Elevated, active Russia/Ukraine energy campaign. **2026-12-01 PM: scores 5 / 5 / ⚪1, unchanged. Channel 3 KILLED 11/27, limb 1 only. C1 step-down earliest 12/12. C2 step-down still waits on Bloomberg's 4-week print to 11/22 (not found 12/01).**
+**Status:** Elevated, active Russia/Ukraine energy campaign. **2026-12-02: scores 5 / 5 / ⚪1, unchanged. Russian refining ~3.2 M bpd in November (Kpler), ~2.7 at month end; band ~30% STALE. C2 step-down to 4 probably met on the letter, NOT established (one Bloomberg print unreadable; DOCKET 12/04). OSP-14 registered: December runs < 3.50, 70%.**
 **Domain:** Russia/Ukraine military and energy-infrastructure evidence; prices owned by BRENT.
-**As of:** 2026-12-01 (Tue) 20:09 ET (from `date`) (osprey-1201, PROME launch on due row D:L1320) | **STATUS commit: `b249185fe1`**
+**As of:** 2026-12-02 (Wed) 18:34 ET (from `date`) (osprey-1202, closeout on Will's 18:32 ET word via PROME) | **STATUS commit: `571493ba49`**
+🆕 **2026-12-02 (osprey-1202) — no mark, band, gate or threshold moved; +1 strike row; swept mark stays 11/29 BOUNDED:**
+1. **BRENT/TERRY — refining (KB-342, KB-351):** November runs ~3.2 M bpd vs 4.2 in October (Kpler via Bloomberg 12/01), ~2.7 at month end; gasoline output −26% m/m (Reuters sources); fuel imports at the most since 2006 (Vortexa ~106 kb/d). November broke the summer pattern: ~20 strikes cut runs ~1 M bpd more than Aug–Sep's ~18/month did. **December forward view (now scored as OSP-14): centre ~3.1, 80% range 2.5–3.8; < 3.50 at 70%, against Kpler's 3.5–3.6.** Band ~30% stale against a ~42–47% runs proxy; PROME recorded NO CHANGE pending EA's November print.
+2. **BRENT/HAWK — C2 (KB-347, KB-350):** Bloomberg 4-wk 3.8 (to ~11/29, lb.ua relay). Self-correction: the letter is "≥ 3.9" at one decimal; 11/15 printed 3.9; 11/22 not read at any page (~3.91 derived; 3.92 per an unverified summary). Step-down 5→4 probably met (~75%), NOT executed on relays; leg 2 (pipeline rows) is PROME's. Direction: against this desk.
+3. **HAWK — C3 (KB-341):** two unnamed commercial vessels damaged in the Azov roadstead overnight 12/01–02 (governor; no Ukrainian claim). Re-arms C3 at 3 only if a hull is a tanker AND the strike Ukraine-side; Palaemon ~12/07.
+4. **YURI/HAWK — theater (KB-346, KB-349, KB-352):** Russian daytime strike on Kyiv 12/02, ~10 killed, German embassy area damaged; Russia claims 852 Ukrainian drones downed overnight, no Russian oil asset hit; no refinery strike since 11/28, last three nights' targets military. Pause on energy strikes by 12/31 ~15% (unscored); Kremlin half asked of YURI.
+5. **BRENT — fuel policy (KB-344):** Trump–Putin diesel deal faltering on US finance and law (FT 'dead in the water' = headline only).
 🆕 **2026-12-01 PM (osprey-1201) — no mark, band, gate or threshold moved; +0 strike rows; swept mark stays 11/29 BOUNDED:**
 1. **BRENT — Dardanelles closed (KB-336):** Turkey suspended traffic both ways ~16:00 local 12/01 after the sanctioned Russian tanker SENATOR (in ballast) lost engine power and hit a Canakkale-1915 Bridge pier. Not a strike; no channel moves. Duration unknown; the flow read is BRENT's (packet sent).
 2. **BRENT/HAWK — C2 print (KB-339):** Bloomberg 4-wk to 11/22 not found 12/01; the step-down to 4 still needs it ≥3.9. Nothing executes on an absent print.
