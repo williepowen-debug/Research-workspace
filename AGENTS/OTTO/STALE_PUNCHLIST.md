@@ -30,7 +30,7 @@ The October20/21 Ally, shelf and T-7 attempts were completed late on October25, 
 | Item | Who | Since | Where |
 |---|---|---|---|
 | Charter (CLAUDE.md) batch from DAEDALUS's 12/01 changelist: items 7, 8, 9, 13-rest, 15 | Will's own word (relayed requests do not authorize a charter edit) | 2026-12-01 | `AGENTS/DAEDALUS/inbox/2026-12-01_from-OTTO_plumbing-changelist-dispositions.md` |
-| WINTERKORN_MEMORY PENDING dispositions 10/28 to 11/27 (file 88,625 B, over the 32,550 B cap) | OTTO, before WINTERKORN's next run (on or after 12/04) | 2026-12-01 | commit 552cf996b2 |
+| WINTERKORN_MEMORY PENDING dispositions 10/28 to 11/27 (file 88,625 B, over the 32,550 B cap) | OTTO, before WINTERKORN's next run (on or after 12/04). **The 12/04 spawn brief must itself say: no request to veritaglobal.net; the Tricolor docket comes only from Will's hand exports in research/2026-12-01_sweep/manual/** (PROME DOCKET row, 12/01) | 2026-12-01 | commits 552cf996b2 (moves) and fd9ebec8d3 (Verita banner) |
 
 ## Closed
 
