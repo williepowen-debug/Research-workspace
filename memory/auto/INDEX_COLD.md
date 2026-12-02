@@ -42,6 +42,7 @@
 - finding_expiry_dated_suppression_register — every suppression row carries a MANDATORY expiry, so none outlives its check
 - finding_composite_least_reliable_at_extreme_amplitude — a composite is least reliable at the amplitude that makes you want to cite it: e
 - reference_bright_data_web_unlocker — free-tier bot-wall bypass; WALTER-only; key per-machine; budget API 403s
+- finding_offrepo_public_data_is_not_machine_bound — off-repo public data is re-pullable; name the real limit, not the box
 
 ## Demotion waves 2026-08-12 to 2026-08-21 — MOVED to `memory/auto/INDEX_COLD_2026-08-waves.md` (shard 2026-11-07)
 - Moved verbatim, 169 rows, crc32 1501470166; every slug stays indexed through the `INDEX_COLD*.md` glob. "Every demotion wave" in this header now means this file plus that closed shard; the append-at-END rule applies to this file.
