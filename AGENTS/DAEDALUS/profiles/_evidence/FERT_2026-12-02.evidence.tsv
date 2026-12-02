@@ -1,0 +1,64 @@
+section	claim	path	line	quote
+1	Class: event-driven specialist	AGENTS/FERT/CLAUDE.md	3	EVENT-DRIVEN SPECIALIST** (wakes on named triggers, not standing cadence)
+1	Re-chartered 2026-08-16, Will-ruled	AGENTS/FERT/CLAUDE.md	4	**Re-chartered:** 2026-08-16, Will-ruled
+1	Domain tagline	AGENTS/FERT/CLAUDE.md	7	Fertilizer supply, price and policy → food-CPI transmission → CF positioning
+1	Not-owned lanes	AGENTS/FERT/CLAUDE.md	53	**You do NOT own:** gas/LNG price (BRENT
+1	March charter superseded banner	AGENTS/FERT/archive/CLAUDE_2026-03_SUPERSEDED.md	1	CHARTER SUPERSEDED — RE-CHARTER RULED 2026-08-16
+1	G5 fired 11-25 and held 12-02	AGENTS/FERT/STATUS.md	41	**GATE-FERT-G5 — 🔴 FIRED 2026-11-25, HELD at the 2026-12-02 post-fire read
+1	G3 not fired at 8th re-read	AGENTS/FERT/STATUS.md	43	**GATE-FERT-G3 — NOT FIRED (both legs; 8th re-read 2026-12-02
+1	GATES.tsv carries the G5 row	PROME/GATES.tsv	13	DTN retail DAP OR MAP > $1,000/ton (instrument = DTN Progressive Farmer
+1	TRADE frozen, next re-look 12-16	AGENTS/FERT/TRADE.md	5	**Next mandatory re-look: 2026-12-16**
+1	Zero capital, zero trades	AGENTS/FERT/TRADE.md	15	FERT holds **zero capital and proposes zero trades this session.**
+2	CLAUDE.md size	AGENTS/FERT/CLAUDE.md	0	BYTES=23017
+2	STATUS.md size	AGENTS/FERT/STATUS.md	0	BYTES=20385
+2	TRADE.md size	AGENTS/FERT/TRADE.md	0	BYTES=6624
+2	boot.py size	AGENTS/FERT/boot.py	0	BYTES=6904
+2	KB.tsv size	AGENTS/FERT/workbook/KB.tsv	0	BYTES=220774
+2	PREDICTIONS.tsv size	AGENTS/FERT/workbook/PREDICTIONS.tsv	0	BYTES=30388
+2	TRIGGERS.tsv size	AGENTS/FERT/workbook/TRIGGERS.tsv	0	BYTES=22541
+2	Last KB row is KB-FERT-165	AGENTS/FERT/workbook/KB.tsv	168	POTASH TRIAGE: China 2027 potash
+2	data/ are baselines, not live feeds	AGENTS/FERT/CLAUDE.md	191	refreshed at named wakes, **not live feeds**
+2	BOTTOM LINE location	AGENTS/FERT/STATUS.md	113	Retail MAP fertilizer is still above $1,000 a ton
+3	Convergence 16/40	AGENTS/FERT/STATUS.md	60	**Convergence: 16/40** — unchanged since 11/10.
+3	Vector table has Score /5 and Independence	AGENTS/FERT/STATUS.md	49	| State | Score /5 | Independence | Next re-read |
+3	Channel A dead	AGENTS/FERT/workbook/EXIT_PROTOCOL.md	30	**STATUS: DEAD as of 2026-08-17.
+3	Channel B live	AGENTS/FERT/workbook/EXIT_PROTOCOL.md	39	**STATUS: LIVE. This is the channel that carries FERT's current relevance.**
+3	Channel C open question	AGENTS/FERT/workbook/EXIT_PROTOCOL.md	49	**STATUS: OPEN INSTRUMENTED QUESTION. Explicitly NOT a carried prediction.**
+3	Bidirectional flip section	AGENTS/FERT/workbook/EXIT_PROTOCOL.md	57	## 2. Bidirectional flip test
+3	4 OPEN, 13 resolved	AGENTS/FERT/STATUS.md	71	## Open Predictions (the live loop — 4 OPEN, 13 resolved)
+3	Status enum in header	AGENTS/FERT/workbook/PREDICTIONS.tsv	1	# Status enum (STATE_VOCABULARY Class 3): OPEN | HIT | MISS | VOID | STUCK
+3	Packets committed by FERT into recipient inbox	AGENTS/FERT/CLAUDE.md	140	write the packet into the recipient's `inbox/` and **commit it yourself**
+3b	STATUS kill-rail stamp 11-16	AGENTS/FERT/STATUS.md	79	**Kill rail re-derived: 2026-11-16** (D:L579; rules UNCHANGED)
+3b	EXIT stamp line still 08-17	AGENTS/FERT/workbook/EXIT_PROTOCOL.md	3	**Kill rail re-derived: 2026-08-17**
+3b	EXIT re-derived 11-16 on line 7	AGENTS/FERT/workbook/EXIT_PROTOCOL.md	7	**Re-derived 2026-11-16 (D:L579, one day late; rules UNCHANGED):**
+3b	EXIT next mandatory 12-16	AGENTS/FERT/workbook/EXIT_PROTOCOL.md	8	**Next mandatory re-derivation: 2026-12-16**
+3b	TRADE re-looked 11-16	AGENTS/FERT/TRADE.md	3	**Re-looked 2026-11-16 (D:L579, due 11/15, run one day late)
+3b	Grading card frozen stamp	AGENTS/FERT/workbook/GRADING_CARD_2026-11-10_NASS-CPI.md	3	**Frozen:** 2026-11-09, at commit
+3b	GATES state cell FIRED	PROME/GATES.tsv	13	LIVE — FIRED 2026-11-25, HELD at the 12/02 post-fire read
+4	PREDICTIONS header vintage 11-05	AGENTS/FERT/workbook/PREDICTIONS.tsv	2	# LIVE — Last real data refresh: 2026-11-05
+4	FERT-13 HIT 2026-11-25	AGENTS/FERT/workbook/PREDICTIONS.tsv	16	HIT on the early-resolution clause: DTN 11/25/26 article
+4	FERT-05 provisional MISS invisible to boot scan	AGENTS/FERT/STATUS.md	73	the boot scan cannot see it
+4	STATUS line cap 250 in charter	AGENTS/FERT/CLAUDE.md	159	STATUS.md ≤250 lines, REWRITTEN not prepended
+4	No fetch scripts by design	AGENTS/FERT/workbook/TRIGGERS.tsv	3	this desk has no standing fetch scripts BY DESIGN
+4	Every-sender consumption log	AGENTS/FERT/CLAUDE.md	32	this desk logs **one row per item consumed from EVERY sender**
+4	TRADE Last Updated March	AGENTS/FERT/TRADE.md	9	**Last Updated:** 2026-03-20
+5	Boot card first	AGENTS/FERT/CLAUDE.md	11	## ⚡ SPAWNED-MODE BOOT CARD (coordinator spawns
+5	Urea is not one price	AGENTS/FERT/CLAUDE.md	14	"urea" is NOT one price.
+5	Potash triage-only	AGENTS/FERT/CLAUDE.md	58	**Unchanged: log one KB row + flag PROME. DO NOT DEEP-DIVE.**
+5	Potash triage form	AGENTS/FERT/CLAUDE.md	90	**Never a comparison, a trend adjective, or a transmission claim**
+5	FERT-02 VOID	AGENTS/FERT/workbook/PREDICTIONS.tsv	5	VOID (unfalsifiable-as-written)
+5	FERT-06 VOID	AGENTS/FERT/workbook/PREDICTIONS.tsv	9	VOID (broken-as-instrument)
+5	EXIT carries no live values	AGENTS/FERT/workbook/EXIT_PROTOCOL.md	10	It deliberately carries **no live values**
+5	boot predictions scan keys	AGENTS/FERT/boot.py	135	rc, lines = dated_scan(PREDICTIONS, "Resolve_By", "predictions",
+5	boot triggers scan keys	AGENTS/FERT/boot.py	141	rc, lines = dated_scan(TRIGGERS, "Next_Check", "triggers")
+5	workbook board_log frozen orphan	AGENTS/FERT/workbook/board_log.tsv	1	# 🧊 FROZEN 2026-10-01 — not maintained; ORPHANED DUPLICATE.
+5	Charter names root board_log canonical	AGENTS/FERT/CLAUDE.md	188	`workbook/board_log.tsv` is a FROZEN orphaned duplicate — never append there
+5	LEDGER_GLOB perimeter	AGENTS/FERT/workbook/LEDGER_GLOB	1	including approved October26 research baselines outside workbook
+5	Gate letters canonical in GATES.tsv	AGENTS/FERT/CLAUDE.md	114	Letters are canonical in `PROME/GATES.tsv`
+5	No hold clause in G5 letter	AGENTS/FERT/STATUS.md	41	a print at or under $1,000 does not un-fire it
+5	closeout_check does not certify	AGENTS/FERT/closeout_check.py	13	THIS SCRIPT DOES NOT CERTIFY THE CLOSEOUT.
+5	closeout_check gates on marker	AGENTS/FERT/closeout_check.py	17	Gate = the tool's OWN verdict marker in its output, not its exit code
+5	Do-not-re-register NOLA >$800	AGENTS/FERT/CLAUDE.md	116	**Do-not-re-register: `urea NOLA >$800`**
+5	Grading cards frozen above RESULTS	AGENTS/FERT/CLAUDE.md	187	frozen above § RESULTS; after the print only RESULT cells fill
+6	Boot legs	AGENTS/FERT/boot.py	14	2. predictions-due  — workbook/PREDICTIONS.tsv rows past Resolve_By still OPEN.
+6	TERRY tradeability packet sent	AGENTS/FERT/STATUS.md	66	TERRY tradeability packet sent.
