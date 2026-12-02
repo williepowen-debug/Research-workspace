@@ -1,3 +1,5 @@
+FROZEN 2026-12-02 — dated BOND record, true as of its own date; not maintained; its levels and bands are historical, do not cite as current (VX-BND-07 band is 335–360 since WQ-818 A).
+
 # BOND — Status
 
 **Agent:** BOND · **Domain:** US bond-market structure (+ MBS/FHLB + EU rates per the 6/27 extension; + the sovereign-credibility instrument set per the 8/10 forum — scope in `CLAUDE.md`)

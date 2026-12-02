@@ -24,3 +24,7 @@ Prior: 2026-12-01 17:1x ET, evening write-back (not a closeout), fresh context r
 | Treasury futures (Mar-2027) | ZNH27 106.359 / ZTH27 101.906 / ZBH27 106.750 [11/30 bar]; 107.078 / 102.152 / 108.125 [11/25] | [EST vendor daily bars, not settlement; the continuous ZN=F rolled Dec to Mar, do not use it across 11/27–11/30] |
 
 | Settlement Mon 11/30 (settled) | $218B coupons (2Y 69, 5Y 70, 7Y 44, 20Y 16, 10Y TIPS-R 19) vs about $160B maturing = about $58B net | [EST TA_WS offering amounts, read 23:00 ET 11/29; outstanding after buybacks not checked] |
+
+### STATUS header, 12/2 addenda 15:0x and 14:5x (moved verbatim 2026-12-02 15:5x)
+
+15:0x: SRF 12/2 $2.604B (Treasury about $2.5B), month-end draw faded (KB-BND-628, context only; the 12/3 window is ahead). 14:5x: 12/2 10–20Y buyback F2 read OFF-THE-RUN (ninth of nine), record $75.775B offered, 12.63x cap (KB-BND-626, routed to RED); WQ-814 RULED A ENCODED 15:0x ET (VX-BND-07 upgrade rule replaced; score 2 held; 'rising' sentence and band-trough line sent to PROME).

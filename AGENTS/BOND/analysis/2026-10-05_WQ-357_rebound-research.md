@@ -1,3 +1,5 @@
+FROZEN 2026-12-02 — dated BOND record, true as of its own date; not maintained; its levels and bands are historical, do not cite as current (VX-BND-07 band is 335–360 since WQ-818 A).
+
 # BOND — latest market evidence and the WQ-357 rebound question
 Written 2026-10-05T10:38:00-04:00; primary/API capture 2026-10-05 10:23 ET. Research requested by Will, authorized under WQ-357 LATER and PROME DOCKET line 608, due 10/5. This is the written deliverable; recipient acknowledgement is separate.
 

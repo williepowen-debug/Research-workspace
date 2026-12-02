@@ -1,3 +1,5 @@
+FROZEN 2026-12-02 — dated BOND record, true as of its own date; not maintained; its levels and bands are historical, do not cite as current (VX-BND-07 band is 335–360 since WQ-818 A).
+
 # BOND — Trade Recommendations
 
 **Last Updated:** 2026-10-07T19:48:50.620577-04:00 — document write-back verified; evidence through October 7, approvals unchanged. Posture/gates only; marks → STATUS. Pre-refresh full snapshot: `domain/sources/2026-10-05_TRADE.md_pre-live-refresh`.

@@ -1,3 +1,5 @@
+FROZEN 2026-12-02 — dated BOND record, true as of its own date; not maintained; its levels and bands are historical, do not cite as current (VX-BND-07 band is 335–360 since WQ-818 A).
+
 # BOND catch-up — October 20, 2026
 
 **Capture:** 11:55–11:57 ET; OpenAI Codex, session `01a15a02-565d-76c1-9d89-07653c5d3b62`. Scope: Will's instruction to catch BOND up to live news and files. Primary bytes and retrieval receipts → `raw/manifest.json`, `raw/extra-manifest.json`; computations → `derive.py`, `derived.json`. Live source frontiers differ: Treasury October19; ICE/FRED October19; ACM October16; FR2004 October7; repo October19; vendor October20 intraday. No current claim below is an executable quote.

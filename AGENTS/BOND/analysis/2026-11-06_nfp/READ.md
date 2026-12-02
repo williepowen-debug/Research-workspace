@@ -1,3 +1,5 @@
+FROZEN 2026-12-02 — dated BOND record, true as of its own date; not maintained; its levels and bands are historical, do not cite as current (VX-BND-07 band is 335–360 since WQ-818 A).
+
 # October payrolls and the December hike: BOND's rates read, 2026-11-06
 
 Written on Will's word, relayed by PROME 15:24 ET. BOND's lane: the Treasury curve, real yields, term premium, auctions, HY function. HENRY owns the fed funds series, December odds, market reaction and the event map (`AGENTS/HENRY/research/2026-11-06_nfp/DECEMBER_HIKE_READ.md`, 15:36 ET commit). ORACLE owns venue odds. LABOR owns the jobs grade. $0, no paid data, no trade. Official figures are Treasury's 11/6 file, read 15:53 ET.
