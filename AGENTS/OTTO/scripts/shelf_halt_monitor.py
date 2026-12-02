@@ -297,11 +297,16 @@ def main():
                 f"acquired, renamed, or simply slower than annual cadence — a shelf halt requires intent "
                 f"or inability to issue, not merely a gap.")
     else:
-        row["verdict"] = ("NO HALT — every validated shelf issued this year" if not (errors or invalid)
-                          else f"NO HALT on the {len(issuing)} shelves read; {len(errors) + len(invalid)} not read")
-        note = (f"All {len(issuing)} validated shelves show at least one {year} vintage. This is a REAL "
-                f"observed zero-halts reading, attributable to a run that executed at {run_ts} with "
-                f"per-issuer controls passing against {control_year}.")
+        # s054 (CATO OA4, PROME ONE_LIST A5): annual-vintage existence cannot exclude a
+        # stop later in the year, so the producer reports coverage, never "no halt".
+        row["verdict"] = (f"ANNUAL VINTAGE PRESENT on all {len(issuing)} validated shelves; "
+                          f"current halt status NOT determined" if not (errors or invalid)
+                          else f"ANNUAL VINTAGE PRESENT on the {len(issuing)} shelves read, "
+                               f"{len(errors) + len(invalid)} not read; current halt status NOT determined")
+        note = (f"All {len(issuing)} validated shelves show at least one {year} vintage (run {run_ts}, "
+                f"per-issuer controls passing against {control_year}). This is annual coverage only: "
+                f"it cannot exclude issuance early in the year followed by a later stop, and does not "
+                f"by itself resolve OTTO-07 negatively.")
     if invalid:
         note += (f" | {len(invalid)} shelf/shelves marked INVALID (no {control_year} vintage — "
                  f"name stem wrong, not quiet): {','.join(invalid)}. FIX THE STEM, do not read as a halt.")

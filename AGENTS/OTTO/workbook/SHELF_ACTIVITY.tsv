@@ -1,7 +1,7 @@
 # FROZEN 2026-09-02 — not maintained; STATUS is canonical, do not cite rows as current.
 # INTERPRETATION CORRECTION2026-10-25 OTS-11: annual-vintage existence is not proof of uninterrupted/current financing access or no later halt. The historical NO HALT/zero-halts labels below overstate that scope; original frozen records retained unchanged. Latest dated run evidence and precise limits live in research/2026-10-25_catchup/READOUT.md, not a refreshed row here. Producer logic/schema unchanged.
 # Single-run probe (run_ts 2026-07-25, verdict NO HALT — 8/8 validated shelves issued in 2026).
-# Cadence: EVENT-DRIVEN — re-run scripts/shelf_halt_monitor.py when OTTO-07 (>=1 subprime ABS shelf halts
+# State: FROZEN only (s054, PROME ONE_LIST A5; was "FROZEN + EVENT-DRIVEN"). Re-run rule for the SCRIPT, not this file: re-run scripts/shelf_halt_monitor.py when OTTO-07 (>=1 subprime ABS shelf halts
 #   issuance, OPEN 15%, resolve 2026-12-31) needs a fresh reading, or on any reported shelf withdrawal.
 #   (2026-12-01, s052: the script now dry-runs by default and refuses to write to this FROZEN file; a fresh
 #   reading, incl. the 12/31 OTTO-07 grade, is written with --write to a dated research path, never here.)

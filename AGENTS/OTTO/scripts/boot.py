@@ -141,7 +141,8 @@ def main():
         else:
             key = ("🔴", "🟠", "⚠️", "OVERDUE", "IMMINENT", "HIGH PRIORITY",
                    "RECENTLY FIRED", "due soon", "overdue", "OPEN |",
-                   "ACKNOWLEDGED in notes", "RESOLVED EARLY")  # s053: countdown's ack lines
+                   "ACKNOWLEDGED in notes", "RESOLVED EARLY",  # s053: countdown's ack lines
+                   "ERROR")  # s054 (CATO OA2): a producer that could not scan is never filtered away
             # Section-sticky pass for RECENTLY FIRED: every fired row must surface
             # regardless of its priority glyph. A 🟡 fired catalyst is still an UNSWEPT
             # catalyst, and filtering the past-due-catch by priority silently re-creates
@@ -182,7 +183,10 @@ def main():
         # §8 rule 5 — verdict from MARKER-PRESENT alongside rc, never rc alone.
         # predictions_due returns 1 when overdue rows exist: a flag, not a failure. But
         # rc alone cannot tell that apart from a crash, so the banner marker gates it.
-        if marker not in out:
+        # s054 (CATO OA2, PROME ONE_LIST B2): a producer that prints ERROR (e.g. a missing
+        # ledger) could not scan; its rc 1 is inability, not findings. FAIL, so boot exits 1.
+        producer_error = any(ln.strip().startswith("ERROR") for ln in out.splitlines())
+        if marker not in out or producer_error:
             status = "FAIL"          # did not run to completion, whatever rc claims
         elif rc == 0:
             status = "OK"

@@ -101,7 +101,7 @@ Notes from the most recent run for the next-WINTERKORN to read first. Captures o
 3. **Pre-fire next time (window ~12/04–12/15):** 12/04 FB uncontested hearing · 12/07 Manheim · 12/09 FB contested sale + Chu FPTC · 12/10 Tricolor mediation hearing + CRMT 10-Q · 12/11 James conference · 12/15 FB D&O, CRMT bidding order, SDART/BLAST November 10-Ds, OTTO-10 Equifax · 12/16 Tricolor D&O at T-3.
 4. **Rolling rows to add when predecessors fire:** ~1/29/2027 EART December collections once the ~11/30 EART cycle fires · MTB/ALLY Q4 dates when announced (~mid-December) · NY Fed Q4-2026 (propose mid-January) · OTTO-35 resolve (~1/31/2027 horizon entry) · the next James dates from the 12/11 conference.
 5. **Archive step:** next eligible rows: 10/28 ×2 (from 11/28), 10/29 (11/29), 10/30 (11/30), 11/01 (12/02), 11/02 (12/03), 11/05 (12/06), 11/06 (12/07); all carry an outcome word (SWEPT / FIRED). Word-match, case-insensitive, never the substring.
-6. **Baseline audit (first December run):** carry Bridgecrest ~1/15, transcript-release dates, §365 1/29, the Tricolor Proceeds Bar Date 1/31/2027 (PENDING 11/27), and the CRMT ~12/29 sale-order proposal.
+6. **Baseline audit (first December run):** carry Bridgecrest ~1/15, transcript-release dates, §365 1/29, the Tricolor Proceeds Bar Date 1/31/2027 (Dkt 1408, per Dkt 1510 ¶9; source block archived 12/01), and the CRMT ~12/29 sale-order proposal.
 7. **Do NOT re-run:** omniagentsolutions.com (blocked; root rule) · Kroll data endpoint · Carvana Chancery web search · Cox mid-month PDF hunt · web search for a Car-Mart CourtListener docket (one null 11/27) · RECAP storage for FB 4090, Chu 202/205–207, James 168/173/174 until a feed shows a storage link · the GoDaddy HTTPS cert URL (use HTTP DER and verify the chain).
 
 ### Standing context (durable)
@@ -111,7 +111,7 @@ Notes from the most recent run for the next-WINTERKORN to read first. Captures o
 - **The Tricolor SDNY criminal case is the highest-activity case** (First Brands is in Ch.7 trustee administration since 9/1).
 - **TRADE.md is FROZEN (2026-07-04), OTTO holds no position.** Skip position-expiry additions entirely.
 - **Spawn cadence:** every OTTO session with ≥7 days since your last run, plus T-3 before a tracked hearing (spec CALIBRATION HINTS, re-written 10/14).
-- **Do not docket unobservable obligations (OTTO rule, 2026-08-14):** before adding a deadline, ask what artifact the obligation produces and whether it lands in a channel you can read. If it is a private exchange (serving a Rule 17 subpoena, a privilege log, a mediation brief), key the row to the first docketed artifact downstream instead. Full text: archive § Moved 2026-12-01 (PENDING disposition pass).
+- **Do not docket unobservable obligations (OTTO rule, 2026-08-14):** before adding a deadline, ask what artifact the obligation produces and whether it lands in a channel you can read. If it is a private exchange (serving a Rule 17 subpoena, a privilege log, a mediation brief), key the row to the first docketed artifact downstream instead. **Grading half: on rows of this class, absence of a docket entry is NOT evidence of absence; never report one as a negative finding** (restored s054 from the archive, PROME reader item 6). Full text: archive § Moved 2026-12-01 (PENDING disposition pass).
 Future format for new PENDING items:
 ```
 ### YYYY-MM-DD — [category: SCOPE / DATE-ESCALATION / STATUS-SYNC / PREDICTIONS-SYNC / CALENDAR-AMBIGUITY]
@@ -124,7 +124,7 @@ Future format for new PENDING items:
 
 - **OTTO:** no OTTO commit to STATUS, THESIS, CHANGELOG or PREDICTIONS since s048 (26e7870651, 11/19 09:45 ET). This run is OTTO s049. The read-set is unchanged; the movement is in the sources and in BROCK's packets.
 - **CRMT (BROCK-owned, consumed):** fourteenth bridge NOT GRADED at BROCK's 11/23 read (D:L1201); backstop #10 FINAL EMPTY (D:L1202); Car-Mart filed a prepackaged Chapter 11 in S.D. Tex. on Tue 11/24 (8-K 0001171843-26-007671; D:L1232 GRADED, KB-BRK-526; BRK-33 RESOLVED TRUE); 8-K/A 0001171843-26-007728 (11/25): Nasdaq delisting notice, no appeal, suspended at the open Wed 12/2 (KB-BRK-538). OTTO re-read both 8-Ks at EDGAR 11/27.
-- **Blocked:** omniagentsolutions.com/ACM (Car-Mart claims agent) returned HTTP 403 to OTTO 11/27. Not retried. CourtListener token still absent on this laptop.
+- **Blocked:** omniagentsolutions.com/ACM (Car-Mart claims agent) returned HTTP 403 to OTTO 11/27. Not retried. CourtListener token still absent on this laptop; **OTTO decision s054: per-docket feeds plus RECAP storage suffice, no token at spawn** (revisit only if a feed misses an entry a run needed).
 - **EART October 10-Ds:** none filed as of 18:04 ET 11/27 for the four EART trusts (OTTO's read; latest 10-D 10/29 each).
 - **Fired since 11/19 and unswept at start:** 11/16 ×3, 11/17, 11/18 ×2, 11/20 ×2, 11/21, 11/22 (the boot kit's list).
 - **Diff I ran against:** 51 hot rows + 48 archive rows = 99 at start.
