@@ -1,0 +1,73 @@
+section	claim	path	line	quote
+1	Domain is oil and energy markets	AGENTS/BRENT/CLAUDE.md	3	Oil & energy markets — supply/demand fundamentals, price structure
+1	Owns the two-phase oil thesis	AGENTS/BRENT/CLAUDE.md	10	Own the **two-phase oil thesis**
+1	Thesis version v5.13	AGENTS/BRENT/thesis/THESIS.md	1	# BRENT THESIS — v5.13
+1	Core thesis is a race between deficit closing and buffers	AGENTS/BRENT/thesis/THESIS.md	27	race between the supply deficit closing and inventory buffers declining
+1	Stance WAIT, nothing armed	AGENTS/BRENT/STATUS.md	7	Nothing armed. Nothing awaiting Will's approval.
+1	Re-arm needs BG-02, WQ-192 lifted and Approve	AGENTS/BRENT/STATUS.md	8	All three together: BG-02 met, WQ-192 lifted in Will's own words
+1	BRENT carries no legs	AGENTS/BRENT/STATUS.md	13	BRENT carries no legs.
+1	Routing canonical at _NETWORK.md, no mirror	AGENTS/BRENT/CLAUDE.md	189	is canonical and wins disagreements. Do not rebuild a mirror
+1	Four live cloud routines	AGENTS/BRENT/SCHEDULED_RUNS.md	29	## Live routines (4)
+1	Routines read TRACKER alert block at run time	AGENTS/BRENT/demand_destruction/TRACKER.md	43	THIS BLOCK IS READ AT RUN TIME BY THE FOUR CLOUD ROUTINES
+1	DM v1 first cohort	AGENTS/BRENT/CLAUDE.md	201	## DIRECT MESSAGING V1 — FIRST COHORT (WILL-APPROVED 2026-07-14)
+2	Charter size	AGENTS/BRENT/CLAUDE.md	0	BYTES=23335
+2	STATUS size	AGENTS/BRENT/STATUS.md	0	BYTES=32279
+2	TRADE size	AGENTS/BRENT/TRADE.md	0	BYTES=22599
+2	NEXUS_BRIEF size	AGENTS/BRENT/NEXUS_BRIEF.md	0	BYTES=27816
+2	RULINGS size	AGENTS/BRENT/RULINGS.md	0	BYTES=78278
+2	LESSONS size	AGENTS/BRENT/LESSONS.md	0	BYTES=15694
+2	REGISTRY size	AGENTS/BRENT/workbook/REGISTRY.tsv	0	BYTES=108104
+2	PREDICTIONS size	AGENTS/BRENT/thesis/PREDICTIONS.tsv	0	BYTES=87817
+2	STATUS has NOW box	AGENTS/BRENT/STATUS.md	3	## ▶ NOW — read this first
+2	STATUS standing state section	AGENTS/BRENT/STATUS.md	32	## 📌 STANDING STATE
+2	TRADE POSITIONS table FROZEN 2026-11-29	AGENTS/BRENT/TRADE.md	49	**FROZEN 2026-11-29 — not maintained; the position record is FORGE/STATUS.md
+2	TRADE carries Decision read paths	AGENTS/BRENT/TRADE.md	88	## Decision read paths
+2	SCRATCH NEXT SESSION is the one ordered list	AGENTS/BRENT/SCRATCH.md	28	## NEXT SESSION (the ONE ordered list; NEXUS and STATUS point here)
+2	REGISTRY header names its consumer scripts	AGENTS/BRENT/workbook/REGISTRY.tsv	5	scripts/thresholds.py        — grades level rows
+2	PREDICTIONS preamble carries pre-flight check	AGENTS/BRENT/thesis/PREDICTIONS.tsv	1	# PRE-FLIGHT CHECK before writing the next prediction:
+2	BRT-32 open, window to 2026-12-31	AGENTS/BRENT/thesis/PREDICTIONS.tsv	45	2026-11-06 → 2026-12-31 (IMMOVABLE calendar end
+2	KB.tsv frozen	AGENTS/BRENT/workbook/KB.tsv	1	# FROZEN 2026-07-01 — NOT MAINTAINED.
+2	TIMELINE frozen	AGENTS/BRENT/thesis/TIMELINE.md	1	**⛔ FROZEN 2026-07-01 — SUPERSEDED, last maintained Apr-16.**
+2	boot.py sequence starts with threshold monitor	AGENTS/BRENT/scripts/boot.py	33	("Threshold Monitor",    "thresholds.py"
+2	boot.py derived views entry	AGENTS/BRENT/scripts/boot.py	186	("Derived Views",        "render_calendar.py"
+2	LEDGER_GLOB includes TRADE.md	AGENTS/BRENT/workbook/LEDGER_GLOB	0	BYTES=6180
+3	Convergence matrix is a point-in-time record	AGENTS/BRENT/STATUS.md	53	convergence matrix: 7/21 score is a point-in-time record
+3	Thresholds never recreated in charter	AGENTS/BRENT/CLAUDE.md	195	NEVER recreate a threshold table here.
+3	Transmission channels table	AGENTS/BRENT/thesis/THESIS.md	53	## TRANSMISSION CHANNELS
+3	NEXUS brief schema path	AGENTS/BRENT/CLAUDE.md	64	schema `AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md`
+3b	F-a and F-b falsifiers, F-b fired	AGENTS/BRENT/thesis/THESIS.md	39	F-b (Cushing) FIRED on its letter at wk-9/25
+3b	F-a NOT MEASURABLE rule	AGENTS/BRENT/thesis/THESIS.md	43	F-a is NOT MEASURABLE that session
+3b	THESIS in-content stamp	AGENTS/BRENT/thesis/THESIS.md	3	**Update — December 2 (10:3x EST, WPSR week 11/27):**
+3b	SPECS_GATES stamp	AGENTS/BRENT/setups/SPECS_GATES.md	3	Reconciled 2026-09-08 under Will’s approved BRENT cleanup.
+3b	BG-02 section	AGENTS/BRENT/setups/SPECS_GATES.md	22	## BG-02 — Frame-breaker, prospective capacity floor and constraints
+3b	Instance 4 lapsed NOT MET	AGENTS/BRENT/TRADE.md	28	LAPSED 2026-09-25 17:0x ET ⇒ NOT MET
+3b	TRADE authority stamp	AGENTS/BRENT/TRADE.md	7	**Authority (current 2026-12-01):**
+3b	instrument_check probes every REGISTRY row	AGENTS/BRENT/workbook/REGISTRY.tsv	6	probes every row's instrument for existence/reachability
+3b	JWC kill not fired	AGENTS/BRENT/STATUS.md	43	`KILL-LEG2-JWC-LISTING` NOT FIRED
+3b	TRACKER checkpoint stamp	AGENTS/BRENT/demand_destruction/TRACKER.md	44	December 2 afternoon checkpoint
+3b	TRACKER line 3 stays crossed	AGENTS/BRENT/demand_destruction/TRACKER.md	135	**STAYS CROSSED**
+3b	CHANGELOG newest heading	AGENTS/BRENT/thesis/CHANGELOG.md	1	## 2026-12-02 afternoon — current assessment refreshed
+4	REGISTRY is the single threshold home	AGENTS/BRENT/workbook/REGISTRY.tsv	7	It must NOT carry a second live table.
+4	No new archives under workbook	AGENTS/BRENT/CLAUDE.md	154	add no new archives there
+4	FASTOW still named in step 10	AGENTS/BRENT/CLAUDE.md	62	FASTOW may maintain catalysts.
+4	Audit A finding TRACKER Current column stale	AGENTS/BRENT/research/2026-12-01_key-file-audit/audit_A.md	5	(lines 1–6, the "Current" column the routines read)
+4	Audit A finding COT #16 never reached brief	AGENTS/BRENT/research/2026-12-01_key-file-audit/audit_A.md	8	COT #16 never reached the brief
+4	TRACKER line 1 now week 11/27	AGENTS/BRENT/demand_destruction/TRACKER.md	133	**25.023M bbl**, week 11/27
+4	CME IP block boundary	AGENTS/BRENT/STATUS.md	22	CME has **IP-blocked this machine**
+4	Gulf throughput unresolved	AGENTS/BRENT/STATUS.md	24	current comparable Gulf volume UNRESOLVED on a measured basis
+4	Morning session SCOPED-PARTIAL	AGENTS/BRENT/STATUS.md	18	SCOPED-PARTIAL:** v5.13 / WAIT unchanged
+5	Closeout numbers not renumbered	AGENTS/BRENT/CLAUDE.md	56	**do not renumber** (11 SCRATCH; 12 NEXUS fold)
+5	TRACKER refreshed every closeout for routines	AGENTS/BRENT/CLAUDE.md	62	cloud routines read it on THEIR schedule
+5	NEXUS reads brief instead of STATUS	AGENTS/BRENT/CLAUDE.md	69	NEXUS reads this instead of raw STATUS.
+5	Brief rewrite only on change	AGENTS/BRENT/CLAUDE.md	64	Rewrite and commit it at closeout only when a figure, threshold
+5	Calendar generated, do not hand-edit	AGENTS/BRENT/STATUS.md	67	CALENDAR:BEGIN generated from docket/CATALYSTS.tsv — do not hand-edit
+5	KB VX FLOW frozen never write	AGENTS/BRENT/CLAUDE.md	60	KB.tsv, VX.tsv and FLOW.tsv are FROZEN; never write them.
+5	COT base carry the .5	AGENTS/BRENT/STATUS.md	42	**Base `122,904.5`
+5	17 sentinels retained	AGENTS/BRENT/STATUS.md	44	ALL 17 CORRECTED-CLAIM SENTINELS FROM THE ROTATED ROWS
+5	F3/F4 stay retired	AGENTS/BRENT/CLAUDE.md	197	BOTH stay RETIRED.
+5	Rulings cited by section name	AGENTS/BRENT/CLAUDE.md	70	binding letter stays in its operational surface, cited by SECTION NAME
+5	MSG lane does not convert WALTER signals	AGENTS/BRENT/CLAUDE.md	216	never convert or double-receipt them through this lane
+5	Retirement ratchet	AGENTS/BRENT/CLAUDE.md	96	**RETIREMENT RATCHET:** every new check, registry row or protocol step
+5	Positions record is FORGE, TRADE table frozen	AGENTS/BRENT/CLAUDE.md	174	its POSITIONS table is FROZEN history (2026-11-29)
+7	Live routine acceptance unverified	AGENTS/BRENT/STATUS.md	58	live-routine acceptance still unverified
+7	L25 identity string never varied	AGENTS/BRENT/workbook/LESSONS_INDEX.tsv	27	identity_string=HONEST_NEVER_VARIED
