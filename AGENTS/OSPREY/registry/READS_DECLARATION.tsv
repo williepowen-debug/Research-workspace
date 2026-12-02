@@ -1,0 +1,23 @@
+row_kind	reader	path	mode	source_boot_step	declared_by	declared_on	notes
+READ	OSPREY	CLAUDE.md	whole	OSPREY:startup explicit load	OSPREY	2026-12-02	Root rules; read whole every session (COMPLETION_SPEC brief).
+READ	OSPREY	AGENTS.md	whole	OSPREY:startup explicit load	OSPREY	2026-12-02	Read whole.
+READ	OSPREY	USER.md	whole	OSPREY:startup explicit load	OSPREY	2026-12-02	Read whole.
+READ	OSPREY	PROME/COMPLETION_SPEC.md	whole	OSPREY:startup explicit load	OSPREY	2026-12-02	Read whole; delivery and completion block.
+READ	OSPREY	AGENTS/OSPREY/CLAUDE.md	whole	OSPREY:startup explicit load	OSPREY	2026-12-02	Desk charter incl. EXIT RULES; 50,000 B charter ceiling.
+READ	OSPREY	PROME/ORCHESTRATION_PLAYBOOK.md	scoped	OSPREY:runtime selection	OSPREY	2026-12-02	Runtime mechanics section only, when a capability is in question.
+READ	OSPREY	docs/GIT_WORKTREE_PROCEDURES.md	scoped	OSPREY:BOOT-0 and CLOSEOUT-15	OSPREY	2026-12-02	Before pulling / Before committing / At session end sections, before each action.
+READ	OSPREY	AGENTS/OSPREY/STATUS.md	whole	OSPREY:BOOT-1	OSPREY	2026-12-02	
+READ	OSPREY	AGENTS/OSPREY/SCRATCH.md	whole	OSPREY:BOOT-2	OSPREY	2026-12-02	
+READ	OSPREY	AGENTS/OSPREY/LESSONS.md	whole	OSPREY:BOOT-3	OSPREY	2026-12-02	
+READ	OSPREY	AGENTS/VOCABULARIES.tsv	scoped	OSPREY:BOOT-4	OSPREY	2026-12-02	Grep for Group, Entity, Source terms before a KB write; not read whole.
+READ	OSPREY	AGENTS/OSPREY/workbook/SCHEMA.tsv	whole	OSPREY:BOOT-4	OSPREY	2026-12-02	Enum check before a KB write.
+READ	OSPREY	AGENTS/OSPREY/thesis/PREDICTIONS.tsv	whole	OSPREY:BOOT-5	OSPREY	2026-12-02	Due-row scan and scoreboard preamble; under the 32,550 B cap since 2026-12-02 rotation.
+READ	OSPREY	AGENTS/OSPREY/workbook/WARRISK.tsv	scoped	OSPREY:BOOT-5a-2	OSPREY	2026-12-02	Via ledger_staleness.py --days 7 plus the two-clock header lines.
+READ	OSPREY	AGENTS/WALTER/registry/CORRECTIONS.tsv	scoped	OSPREY:BOOT-5a-3	OSPREY	2026-12-02	Via corrections_boot_check.py OSPREY; pointer files read when rc=1.
+READ	OSPREY	AGENTS/OSPREY/domain/energy-strikes/STRIKES.tsv	scoped	OSPREY:BOOT-5b	OSPREY	2026-12-02	Header swept-complete line plus newest Date; rows read at the ledger when a clock is quoted.
+READ	OSPREY	AGENTS/OSPREY/domain/energy-strikes/feed/FEED_CANDIDATES_<date>.tsv	whole	OSPREY:BOOT-5b(iv)	OSPREY	2026-12-02	Newest run; every NONE and UNDATED row dispositioned.
+READ	OSPREY	AGENTS/OSPREY/inbox/	whole	OSPREY:BOOT-6a	OSPREY	2026-12-02	Every packet, every sender, when mail is pending.
+READ	OSPREY	BOARD/INDEX.md	scoped	OSPREY:BOOT-6b	OSPREY	2026-12-02	Cluster overview ToC plus HYDROCARBON_INFRA section and grep OSPREY; NEVER read whole.
+READ	OSPREY	AGENTS/OSPREY/inbox/WALTER/	whole	OSPREY:BOOT-6c	OSPREY	2026-12-02	Every card not yet in board_log.tsv.
+READ	OSPREY	AGENTS/OSPREY/templates/SCRATCH.template.md	whole	OSPREY:CLOSEOUT-13	OSPREY	2026-12-02	
+READ	OSPREY	AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md	scoped	OSPREY:CLOSEOUT-14	OSPREY	2026-12-02	Section 4.1 only, when the brief changes.
