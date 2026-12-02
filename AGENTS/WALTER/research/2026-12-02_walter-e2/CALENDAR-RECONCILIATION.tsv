@@ -1,3 +1,3 @@
 release	period	scheduled_et	outcome	ref
-NY Fed repo facility 13:30 ET operation	12/02	12/02 13:30	CARDED (day total 2.604B; read 18:47:33Z)	SIG-W-20261202-026
+NY Fed repo facility 13:30 ET operation	12/02	12/02 13:30	CARDED (day total 2.604B; read 18:47:33Z); LIQUID graded it independently the same minute (liquid-fd message 13:48 ET; calendar read holds)	SIG-W-20261202-026
 NY Fed ON RRP 12:45 ET operation	12/02	12/02 12:45	CARDED as a small item (0.876B)	SIG-W-20261202-025
