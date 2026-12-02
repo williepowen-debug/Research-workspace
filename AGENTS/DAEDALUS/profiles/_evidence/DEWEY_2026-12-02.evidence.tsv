@@ -1,0 +1,49 @@
+section	claim	path	line	quote
+1	Domain is deep on-demand cited research	AGENTS/DEWEY/CLAUDE.md	3	**Domain:** Deep, on-demand, cited research
+1	Tier 2, spawned on demand	AGENTS/DEWEY/CLAUDE.md	5	**Tier:** 2 — spawned on demand, not a continuous monitor.
+1	Not an analyst	AGENTS/DEWEY/CLAUDE.md	14	**You are NOT an analyst, strategist, or advisor.**
+1	scripts/ is the fleet data-pull home	AGENTS/DEWEY/CLAUDE.md	19	**Data-pull script home.** Your `scripts/` directory is the canonical home
+1	Claude Code tools assumed only when exposed	AGENTS/DEWEY/CLAUDE.md	10	describe Claude Code methods when actually exposed
+1	WALTER commissions land in inbox/WALTER as REQ files	AGENTS/DEWEY/CLAUDE.md	150	WALTER writes commissions create-only to `inbox/WALTER/REQ-DEWEY-
+1	Rule: never write the BOARD; sub-agents never route	AGENTS/DEWEY/CLAUDE.md	244	I never write to the BOARD directly
+2	CLAUDE.md size	AGENTS/DEWEY/CLAUDE.md	0	BYTES=35944
+2	CONTEXT.md size	AGENTS/DEWEY/CONTEXT.md	0	BYTES=24001
+2	REVIVAL_PLAN.md size	AGENTS/DEWEY/REVIVAL_PLAN.md	0	BYTES=14120
+2	board_log.tsv size	AGENTS/DEWEY/board_log.tsv	0	BYTES=21210
+2	INDEX.tsv size	AGENTS/DEWEY/output/INDEX.tsv	0	BYTES=203270
+2	BACKLOG.md size	AGENTS/DEWEY/scripts/BACKLOG.md	0	BYTES=102402
+2	INDEX last row is the 12/02 loan-level report (row 139)	AGENTS/DEWEY/output/INDEX.tsv	140	output/2026-12-02_otto-loan-level-invisible-exit-test.md
+2	CONTEXT 12/02 continuity paragraph is current state	AGENTS/DEWEY/CONTEXT.md	7	**Scoped continuity update — 2026-12-02:**
+2	Collier run open, D:L1349 due 12/03	AGENTS/DEWEY/CONTEXT.md	7	Collier out-of-state run (D:L1349, due 12/03)
+2	board_log records inbox dispositions	AGENTS/DEWEY/board_log.tsv	2	ALREADY DONE 2026-07-24 (commit 889597b18)
+2	corrections receipts registry	AGENTS/DEWEY/registry/corrections_receipts.tsv	2	2026-09-10T17:34Z
+3	Report template Source Quality heading	AGENTS/DEWEY/CLAUDE.md	122	## Source Quality Assessment
+3	Process Report mandatory	AGENTS/DEWEY/CLAUDE.md	137	The Process Report is mandatory
+3	Vintage refresh is a standing step	AGENTS/DEWEY/CLAUDE.md	67	VINTAGE-REFRESH every load-bearing headline figure
+3	Completeness-critic pass	AGENTS/DEWEY/CLAUDE.md	68	Completeness-critic pass before writing
+3	CONTEXT domain sections are historical orientation	AGENTS/DEWEY/CONTEXT.md	29	## Research Domains (historical orientation; owner records govern current state)
+3	CONTEXT is a routing convenience	AGENTS/DEWEY/CONTEXT.md	21	It is a *routing convenience* refreshed at DEWEY boot, not a canonical surface.
+3b	No predictions or thesis surfaces by design	AGENTS/DEWEY/CLAUDE.md	230	It does NOT keep a STATUS dashboard, SCRATCH handoff, NEXUS_BRIEF
+3b	Pre-registration written before any pull	AGENTS/DEWEY/research/2026-12-01_weak-bank-backtest/PREREG_2026-11-30.md	3	BEFORE any FDIC pull for this study
+4	Charter claims INDEX is the only state file	AGENTS/DEWEY/CLAUDE.md	230	this is deliberately the ONLY state file
+4	KEY FILES calls INDEX the only standing state file	AGENTS/DEWEY/CLAUDE.md	262	DEWEY's only standing state file
+4	Boot step 4 scans only inbox/WALTER	AGENTS/DEWEY/CLAUDE.md	169	Scan `AGENTS/DEWEY/inbox/WALTER/` (not `processed/`) for queued
+4	TOOLS line names fred_pull and edgar_fetch plus the 10/22-23 builds	AGENTS/DEWEY/CLAUDE.md	144	`fred_pull.py` (FRED series), `edgar_fetch.py` (SEC filings)
+4	KEY FILES describes scripts as FRED, EDGAR	AGENTS/DEWEY/CLAUDE.md	259	Data-pull tooling (FRED, EDGAR)
+4	CONTEXT refreshed date is August	AGENTS/DEWEY/CONTEXT.md	19	**Refreshed:** 2026-08-02
+4	CONTEXT historical date section	AGENTS/DEWEY/CONTEXT.md	97	## Historical date context — August 2026
+5	INDEX row per report, invariant	AGENTS/DEWEY/CLAUDE.md	200	The invariant is **one row per `output/*.md`, no exceptions**
+5	Never delete a row to pass the check	AGENTS/DEWEY/CLAUDE.md	207	never delete a row to make the check pass
+5	ROUTING-CHECK NOTE annotation in INDEX row	AGENTS/DEWEY/output/INDEX.tsv	8	ROUTING-CHECK NOTE (2026-08-02)
+5	DATA-RETURN default for sub-agents	AGENTS/DEWEY/CLAUDE.md	56	**DATA-RETURN (default — say this verbatim):**
+5	Reap filter on own parent-session-id	AGENTS/DEWEY/CLAUDE.md	193	Filter on YOUR OWN `parent-session-id`
+5	DEWEY never touches WALTER processed	AGENTS/DEWEY/CLAUDE.md	157	DEWEY never touches WALTER's `processed/`.
+5	Create-only delivery	AGENTS/DEWEY/CLAUDE.md	231	You only ever CREATE
+5	recap_pull shared cache and budget	AGENTS/DEWEY/scripts/recap_pull.py	3	CourtListener / RECAP retrieval helper: one shared cache and one shared
+5	research-bot client string on non-SEC hosts	AGENTS/DEWEY/scripts/fetch_url.py	46	BROWSER_UA = "research-bot/1.0"
+5	WQ-735 replaced the browser string	AGENTS/DEWEY/scripts/fetch_url.py	44	WQ-735 (Will 2026-11-23): the honest client name replaces the browser
+5	SEC hosts get contact UA	AGENTS/DEWEY/scripts/fetch_url.py	53	CONTACT_UA_HOSTS = ("sec.gov", "data.sec.gov", "efts.sec.gov")
+5	fetch_url imports root sec_contact	AGENTS/DEWEY/scripts/fetch_url.py	51	from sec_contact import sec_ua
+5	fred_pull key path parents[3]	AGENTS/DEWEY/scripts/fred_pull.py	68	parents[3] / "FORGE/tools/market-data/.env"
+6	CONTEXT 11/26 continuity paragraph	AGENTS/DEWEY/CONTEXT.md	9	**Scoped continuity update — 2026-11-26:**
+6	INDEX row format named in closeout step 8	AGENTS/DEWEY/CLAUDE.md	198	append one row per delivered report
