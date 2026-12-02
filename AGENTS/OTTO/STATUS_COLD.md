@@ -1074,3 +1074,8 @@ funding (Jul 4 — BBB spreads tightened, issuance robust) and bank contagion (A
 10-Ds filed 12/01, accessions 0000929638-26-004524/-004525/-004529/-004534]
 
  noteholder suit amended 8/21, motion to dismiss 10/2.
+
+
+## 30. December1 s053 rotation (verbatim; hot STATUS wins)
+
+> **s051 (12/01):** Exeter October 10-Ds filed 12/01: **OTTO-36 FALSIFIED** (mean 21.00 vs 25.00, Brier 0.4225); Exeter recovery 🟠 → 🔴; OTTO-34 95% on its pinned ~12/30 filing (ML-403/404). Evening sweep on Will's go: **EART 2026-5 on file** (halt candidate retired); **FB first Ch.7 reports** (cash $177.3M at 10/31); **Vroom's $200M Facility Two lapsed 9/30**, no lender exit found; **Verita blocks this box (Cloudflare 403)**, so Tricolor's 11/30 sales-deadline outcome is UNREAD. OTTO-07/-12/-31 held, OTTO-11 STUCK. No score moved; composite 32. ML-403 to 412; `research/2026-12-01_sweep/READOUT.md`. Earlier pointers cold §29.
