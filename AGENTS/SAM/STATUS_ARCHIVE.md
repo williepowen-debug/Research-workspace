@@ -605,3 +605,7 @@ Completed event narratives, the VECTOR-5 arithmetic and as-registered readings a
 
 ### Header superseded 2026-12-01 14:18 ET
 **Last written: 2026-11-30 15:4x ET (clock, `date` 15:38)** — desktop, PROME-spawned session `sam-b-2026-11-30-51110cc6` (D:L1277, CFTC 11/24 only), Claude Code / Opus 5.5; research only, $0. Prior write 09:4x ET (`sam-2026-11-30-51110cc6`). Each table row keeps its own source clock. Superseded header and view blocks → `STATUS_ARCHIVE.md`; reference detail (SoftBank Q2 record, older intervention evidence, SAM-33 October audit) → `STATUS_REFERENCE.md`.
+
+### Header superseded 2026-12-01 19:02 ET
+
+**Last written: 2026-12-01 14:18 ET (clock, `date` 14:18)** — desktop, Will-launched SAM window, Claude Code / Opus 5.5; boot plus the BOJ transcript read; research only, $0. Prior write 2026-11-30 15:4x ET (`sam-b-2026-11-30-51110cc6`). Each table row keeps its own source clock. Superseded header and view blocks → `STATUS_ARCHIVE.md`; reference detail (SoftBank Q2 record, older intervention evidence, SAM-33 October audit) → `STATUS_REFERENCE.md`.

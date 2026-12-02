@@ -41,6 +41,12 @@
 
 ---
 
+## ✅ RESOLVED December 1
+
+| Original event / obligation | Outcome |
+|---|---|
+| Dec 1 USD/JPY London session vs 160 (completes 19:00 ET; WALTER card SIG-W-20261201-036) | 🔴 **TOUCH YES H 160.896 · CLOSE YES ≈160.715** (graded 19:01 ET, WQ-162 basis; 20 hourly bars + 1-minute fill, gap low 160.676). First close above 160 since 9/1; intervention leg LIVE; signal via WALTER (`../research/outputs/2026-12-01_usdjpy160/GRADE_160_20261201.md`). Dec 30 MOF total row stays forward. |
+
 ## ✅ RESOLVED November 30
 
 | Original event / obligation | Outcome |
