@@ -532,3 +532,31 @@ Disposition: current updates are available from the existing shortcut; no reinst
 **Disposition:** missing-project condition resolved. Will should close/reopen Agent Launcher and choose **Start VIRGIL** for the first local conversation. No remaining installation; actual live boot is Will's next observation. Desktop history stays separate. Prior approvals and unrelated United Fidelity/forecast work survive unchanged. Shared baseline at installation accounting was `ea0b04f9aaefafaf7ab5316aaeb09794a25fd16b`; concurrent owner work preserved. Commit only this nonprivate repair record, continuity/index and the authorized launcher guide; never stage the private project.
 
 **Delivery checks:** verified input readability before checking seven weekday paths: the three root PROME inputs, CATO continuity, task index, this report and `scripts/AGENT_LAUNCHER.md`. Six CATO startup inputs checked explicitly for read cap; private startup-file sizes checked separately. All seven weekday and six startup checks passed; scoped whitespace passed and the shared index was empty. Orphan advisory identified only `scripts/AGENT_LAUNCHER.md`, which is CATO-authored under this launcher repair, despite its path-based label. No ledger, auto-memory or financial-figure change.
+
+## December 2 — grouping review and brainstorm, no implementation approved
+
+Will asked to review and brainstorm better launcher groupings after finding KREW and QUBE. Both were already added by DAEDALUS (`87d63a3bf1`, `b761bb7593`); CATO's prior in-session default Opus/Sol new-session dry runs and actual GUI catalogue construction passed for both, without a live launch. Current configuration has 53 entries in nine subject categories. Source inspection and the October 31/November 11 delivery records establish existing Favorites, global search, saved groups and collapsible CARL specialists. Earlier topic tags/additional team navigation were deferred; brainstorming is not implementation authorization.
+
+Current counts: Coordination & research 9; Banks & credit 9; Consumers & housing 13 (six nested CARL specialists); Markets & liquidity 5; Global economies 3; Industry & technology 2; Energy & resources 5; Geopolitics & cyber 6; Personal learning 1. Main friction inferred from the layout, not measured user behavior: mixed system/research purposes in the first group; overloaded consumer heading; instrument peers KREW/QUBE separated; some sector desks under consumer/geopolitical headings. Unequal counts alone are not a defect. Directory navigation in AGENTS/_INDEX.md is a separate surface, not launcher authority.
+
+Options: (A) light cleanup of current categories, minimal relearning but mixed purposes remain; (B, recommended) clearer subjects with eleven categories plus existing Favorites/saved groups for everyday workflows; (C) multiple topic/instrument/workflow views, flexible for overlaps but requires UI/schema work and more maintenance. Reuse saved groups for an instrument pair or a research-to-trade team rather than build new tags now. These example teams are navigation conveniences, not automatic spawn slates.
+
+Concrete option B preview:
+
+| Category | Entries |
+|---|---|
+| System & coordination | PROME, WALTER, CATO, DAEDALUS |
+| Research & decisions | NEXUS, RED, DEWEY, TERRY, ORACLE |
+| Markets & instruments | HENRY, LIQUID, BOND, VIOLET, KREW, QUBE |
+| Banks & credit | REGINALD, GIBBS, OZK, WAL, FLG, BROCK, SHADE |
+| Jobs & consumers | LABOR, CARL, MARCO; CARL's six existing nested specialists STUE, POLLY, DOC, GIG, PHAN, POP |
+| Housing & property | HOMER, CREED, CORAL |
+| Industry & technology | ISHM, VULCAN, OTTO, CRUISE, CYPHER |
+| Energy & resources | BRENT, MIDAS, WATT, AEOLUS, FERT |
+| Global economies | SAM, ZHAO, HANS |
+| Politics & conflicts | HAWK, FALCON, YURI, OSPREY, BARON |
+| Personal learning | VIRGIL |
+
+A bounded in-memory mapping check confirms all 53 configured names occur exactly once in this preview. This is display organization, not a change to roles, owners, eligibility or paths. Tradeoff: two more sidebar categories in exchange for clearer first choices; cross-domain agents still have imperfect single homes. CYPHER and CRUISE could reasonably retain their current homes if those are more natural to Will. User usefulness has not been tested. No launcher code, catalogue, preferences, shortcuts or agent files changed; no new tests or native UI run needed for a prose proposal. Recommendation delivered in chat; await Will's preference, with no implementation assignment. Existing approvals and resume point unchanged.
+
+Delivery checks: weekday check passed four readable inputs (three root PROME docket/gates/queue files and this report); scoped whitespace passed. Orphan advisory identified concurrent PROME, DAEDALUS, VIOLET, WALTER and related packet work, all preserved. PROME's staged packet moves were left alone; commit only this report by exact path. No startup, ledger, auto-memory or canonical financial figure changed. Publication receipt in-session.
