@@ -1,65 +1,125 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L3/H. Trigger: FIRED; body of August 7 is the most defeated in its cohort, whole refresh owed. Detail: `runs/2026-11-16_PR10/reader_E.md` § OSPREY (e).
+# Agent Profile — OSPREY
 
-> **Δ 2026-11-02 — bounded Production Review through 3b336483d.** Read this body with the current OSPREY row in `runs/2026-11-02_PRODUCTION_REVIEW_READER_A.md` § Additional registered perimeter / Compact per-desk findings and `upgrades/PRODUCTION_REVIEW_2026-11-02.md`. Named current facts there supersede prior delta claims; coverage limits and fired-trigger dispositions travel with them. Whole-profile vintage and body below are unchanged. Further structural work requires the existing firming touch; November 4 remains the post-cutoff review checkpoint.
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-# OSPREY — DAEDALUS Comprehension Profile
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `CLAUDE.md`, `STATUS.md` · by head and structure: `thesis/PREDICTIONS.tsv`, `thesis/THESIS.md`, `thesis/PREDICTIONS_ARCHIVE.md`, `SCRATCH.md`, `NEXUS_BRIEF.md`, `LESSONS.md`, `workbook/KB.tsv`, `VX.tsv`, `FLOW.tsv`, `WARRISK.tsv`, `domain/energy-strikes/STRIKES.tsv`, `feed/README.md`, `feed/HINTS_2026-12-01.tsv`, `domain/war-risk/BLACK_SEA_WAR_RISK.md`, `scripts/strike_feed.py` (docstring, function list), `.gitignore`, the two open root inbox packets, `PROME/GATES.tsv` row 9, `PROME/registry/READS.tsv` (grep) · listed only: `archive/`, `inbox/WALTER/processed/`, `outbox/delivered/`, `scripts/tests/`, `research/`, `proposals/`, dated `ANALYSIS_*` and event files, `feed/MATCHES_*`
+**Staleness:** refresh when ANY fires — (1) `AGENTS/OSPREY/TRADE.md` appears, or the charter gains a no-book line; (2) the charter's `## ` section list changes (fingerprint at cutoff `0209dffe`); (3) the boot read set changes (at cutoff: `STATUS.md`, `SCRATCH.md`, `LESSONS.md`, `AGENTS/VOCABULARIES.tsv` + `workbook/SCHEMA.tsv`, plus the `thesis/PREDICTIONS.tsv` scan); (4) the `thesis/` file set changes (at cutoff: `PREDICTIONS.tsv PREDICTIONS_ARCHIVE.md THESIS.md`) · day clock: 60 days.
+*Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)/AGENTS/OSPREY" && (ls TRADE.md 2>&1 | head -1; grep -ci 'no-book line\|no book by charter' CLAUDE.md; grep '^## ' CLAUDE.md | md5sum | cut -c1-8; grep -oE '^[0-9]+\. \*\*Read `[^`]+`' CLAUDE.md | tr '\n' ' '; echo; ls thesis/ | tr '\n' ' '; echo)`
 
-> **Owner-relative comparison verified 2026-11-02:** named owner STATUS header 2026-11-02 leads the 2026-08-07 whole-body vintage by 87 days (>21): trigger FIRED. Existing checker now evaluates this declared predicate; no whole-profile refresh or body-date reset. Evidence `runs/2026-11-02_PROFILE_CLOCK_AFTER.txt`.
+---
 
-> **⚠️ STALE — trigger verified 2026-10-21:** named calendar/content/owner-state trigger fired; see the per-desk trigger table in PR8. Backlog disposition checkpoint October 25; accepted whole-refresh order/scope (~October 29 cohort where assigned) and prior body vintage unchanged. Current verified delta: No TRADE.md still exists; no-book-by-charter branch not established. OSP-06 is CONFIRMED 10/15. C2 was killed 10/9 and re-armed at 5 on 10/18 PNT, written 10/20; Azov L666 remains unresolved. Strike parser L661 read 2 remains HOLD; read 3 owed 10/23. Source/evidence: `upgrades/PRODUCTION_REVIEW_2026-10-21.md` and its named reader companion. This annotation supersedes conflicting current-state claims below only on these inspected facts; no whole-profile refresh or grade change is established by the annotation.
+## 1. Identity
 
-> **Receipt update 2026-09-08:** OSPREY is working again; strike-feed proposal received, not build-authorized. Intake/design questions: `design/2026-09-08_OSPREY_STRIKE_FEED_INTAKE.md`, reviewed at September 12 tooling sitting. Full profile remains stale; its existing >21d relative trigger is real, despite the older no-trigger banner below. No clock reset or grade change.
-
-> ✅ **RETRACTED 2026-09-24 (FLEET_MAP catch-up re-cut): the 9/01 "NO DATED STALENESS TRIGGER" banner that stood here was wrong — this profile's trigger is the STATUS-stamp-relative >21d clock named in the Built line below, which `scripts/profile_clock_check.py` reports as CANNOT-EVALUATE (owner-stamp comparison needed), never NO-DATED-CLOCK. The 2026-09-15 checkpoint it named is superseded by the 9/25 profile-refresh queue.**
-
-**Built:** 2026-08-07 (first profile — build-queue slot serviced; Mode-A single-reader full read) · **Grade at build:** L3-blocked-on-instrumentation (FLEET_MAP owns it) · **Class:** Market (war theater Russia/Ukraine; HAWK-split sibling of FALCON, spun out 7/12 — Will-approved concept, DAEDALUS build) · **Staleness (content-derived):** ~~re-read when the Will rules session adjudicates the two defective falsifiers~~ **(FIRED 8/10 + 8/15 — see Δ-block)**; next key: re-read when THESIS v0.2 lands, when the ~8/20 Channel-3 kill clock resolves, or when STATUS's stamp leads this vintage >21d.
-
-> ⚠️ **Δ-BLOCK 2026-08-15 (war-triad review; full evidence `upgrades/WAR_TRIAD_REVIEW_2026-08-15_READER_REPORTS.md` §READER 2).** ① **The LIVE-DEFECTIVE-ESCALATED era is OVER — both defects carry dated ruling blocks:** §2 self-ruled 8/10 (legitimate under DELEGATION_TIER test 4 — makes the falsifier EASIER; SELF_RULINGS row + riders, commit `9def20160`) · §3 **Will-ruled 8/15 at the OSPREY window** (my review found the record thin — the ruling was real, in Will's morning batch; PROME completed the record same day: 33b TERMINAL + 8/12-artifact ADDENDUM + authorization packet, consumed). **DO-NOT-TOUCH #1 re-worded, not retired: nobody re-opens these blocks without citing the ruling record.** ② The 8-day escalation discipline + the 11:49 explicitly-not-self-ruled routing are cited in the review as exemplary. ③ Hygiene = best of the triad: inbox 0/0 both lanes, STRIKES 70 rows swept-complete 8/15, VX/FLOW two-clocked 8/10, WARRISK deliberate-stale w/ rationale (exemplar class). ④ Still open (my 8/15 hygiene packet): KB 3-ACTIVE canonical bands (011/025/029), rail band-pointer at CLAUDE:190 still names 011, KB no two-clock header, 22 rows past Stale_By, :143 anchor rot, outbox delivered/ never used. ⑤ **THESIS.md still v0.1** — bannered 8/15 (good banner, NO clock; v0.2 registration pending). ⑥ Anatomy deltas: CLAUDE 266ln · STATUS 105ln/8-15 · KB 39 rows · band = KB-029. ⑦ Open question replaced: ~~who wakes the rules session~~ → answered by events; the live one — the ~8/17/~8/20/~8/24 clocks now have DOCKET rows (8/15) but OSPREY still has NO spawn driver (PAT-051). ⑧ **L3 promotion review owed at next touch** — dated rail (re-derived 8/15) + resolving predictions + ruled exit rules now all exist; verify OSP-01/02/03 at the TSV letter first (reader read them only via STATUS restatement).
-
-## Identity in one line
-Tracks the Ukrainian strike campaign on Russian oil/energy infrastructure with ledger discipline and reads whether its **three parallel channels** (refinery strikes · crude-export terminal strikes · shadow-fleet kinetics) are converting into a genuine world-crude-supply event or staying a contained products/crack story — **the origin of the LIVE-DEFECTIVE-ESCALATED disposition class**: it found two defects in its own falsification rail and refused to self-repair either, because amending your own falsifier to be harder (or easier) to trigger is the self-approval that must not happen.
-
-## Routing & boundaries
-Routine → HAWK synthesis via NEXUS_BRIEF (HAWK reads at boot). Acute 🔴 → BRENT direct, HAWK cc'd ("do not hold a time-sensitive signal for HAWK's next synthesis pass", CLAUDE:202). Receives BRENT levels (never re-derives), HAWK reconciliation; FALCON contact = teams-mode only. NOT owned: Iran/Gulf (FALCON), Venezuela/Taiwan (HAWK dormant/ZHAO), **cross-war shadow-fleet enforcement synthesis (HAWK — OSPREY owns only the kinetic strikes)**, price/storage (BRENT), consumer (CARL), VIX (HENRY), HY OAS (LIQUID). No standing spawn driver — both real sessions externally triggered (build 7/12; NEXUS lapse escalation 7/31) = PAT-051, same as parent.
-
-## File anatomy
-| Cluster | Files | State |
+| Field | Value | Evidence |
 |---|---|---|
-| Core | `CLAUDE.md` 250 ln — **the falsification rail lives INSIDE it** (EXIT RULES §1-5 :141-175; no EXIT_PROTOCOL.md BY DESIGN — build spec §2b sent that file 100%-Iran-coded to FALCON; THESIS §"what would change this" is a deliberate pointer, single-home) + CHANNEL MODEL spec :135-137 + honest no-scripts note :248 (PAT-048) · `STATUS.md` 90 ln, 7/31 (ACTIVE-top consumer warnings → 3-channel dashboard → predictions → cross-agent table → BOTTOM LINE) · `SCRATCH.md` 76 ln w/ **★ FALSIFICATION CHECK section :47-60** (the run that found defect #2) · `NEXUS_BRIEF.md` 67 ln — **2 live residues, see flags** · `LESSONS.md` (items 3+5 own, rest inherited-tagged) · `MEMORY.md`/`SOURCES.md` untouched since 7/12 | LIVE 7/31 / flagged |
-| Thesis | `THESIS.md` **v0.1 SPINOUT-SEED untouched since 7/12** despite its own "owner firms at first live sessions" and 2 sessions since — body carries superseded figures (Brent ~$76-79 vs $86-100 since 7/23; "limited fast-repair damage" vs Sheskharis 5-day halt + OSP-01 FAILED on it); honest banner is the mitigant · `PREDICTIONS.tsv` OSP-01..05, 17.9KB of dense cells | frozen-seed / LIVE |
-| Workbook | `KB.tsv` 27 rows (canonical band ~30% [25-35% EST] = KB-025 superseding -011, w/ consumer PROXY CAVEAT; KB-001..006 Stale_By 8/1 now past, dark) · `VX.tsv` (3 inherited VX-HAWK-* + VX-OSPREY-GAS-01; three rows tagged "[Jul31 REFRESH — 19d stale, FALCON-flagged]" — the fix visible in-row) · `FLOW.tsv` (FLOW-HAWK-07/08/20 verbatim-migrated + FLOW-OSPREY-01 ARMED / -02 DORMANT; **no date column — structurally weakest clock**) · `WARRISK.tsv` — **the FALCON borrow, wholesale + credited** (two-clock header, 8-outlet source set, ABSENCE row "UNOBSERVED IS NOT UNCHANGED", VINTAGE-TRAP decoy row "caught 8x") · `SCHEMA.tsv` verbatim-from-HAWK | LIVE 7/31 |
-| Domain | `energy-strikes/STRIKES.tsv` 58 rows — ~1,900-char swept-complete header narrative (the vintage clock boot 5b reads + residual-gap list + scope limit) · `ANALYSIS_7/12, 7/23` (regenerate-not-append) — **newest is 8d behind the raw ledger, predates OSP-01's failure** · `CPC_HALT_2026-07-21.md` 148 ln (day-3/4/5 gate adjudications) · `war-risk/BLACK_SEA_WAR_RISK.md` — **correctly de-canonicalized by banner** ("TSV wins", successor named, B-01..05 preserved) | LIVE / flagged |
-| Mail | inbox: 3 root unprocessed (7/31 PROME · 8/5 PROME · 8/7 DAEDALUS) + 5 WALTER signals 8/2-8/3 unlogged · **outbox: 7 sitting, oldest 17d, delivered/ EMPTY — incl. the 7/31 session report carrying BOTH Will asks** · board_log 22 rows | 🔴 see flags |
-| Absent | `scripts/` (the sole surviving L3 blocker — self-indicted: "the 7-day dark period is exactly the failure mode automation would cover") · TIMELINE · CHANGELOG · PREDICTIONS_ARCHIVE · LAST_COMPLETION | documented |
+| Domain | Russia/Ukraine war theater: Ukrainian strikes on Russian oil infrastructure, crude-vs-products channel model, Ukraine-side shadow-fleet strikes, Druzhba, Baltic/Black-Sea ports | `CLAUDE.md:3` |
+| Class | Market (FLEET_MAP row, map L3 / H) | `FLEET_MAP.tsv` |
+| Origin | Spun out of HAWK 2026-07-12; sibling FALCON (Iran/Gulf); HAWK is parent and synthesis | `CLAUDE.md:5` |
+| Framework | Three independently scored channels (C1 refineries/products, C2 crude-export terminals, C3 shadow-fleet tankers), no composite, no scenario ladder | `CLAUDE.md:15`, `:140` |
+| Routing | Routine reads via `NEXUS_BRIEF.md` to HAWK; acute 🔴 direct to BRENT with HAWK copied | `CLAUDE.md:246` |
+| Boundaries | Prices, storage, tankers belong to BRENT; cross-war enforcement and war-risk insurance read belongs to HAWK | `CLAUDE.md:7`, `:235` |
+| Live state at cutoff | Marks 5 / 5 / ⚪1; C3 killed 11/27 "limb 1 only; limb 2 NOT MEASURED" | `STATUS.md:2`, `:19` |
 
-## The defective rail (§4 locus — LIVE-DEFECTIVE-ESCALATED, the class-origin case)
-**Where:** CLAUDE:141-175, sole stamp "v1.0, firmed 2026-07-12 PM". **Defect #1 (:153):** primary thesis-kill requires ceasefire AND all-3-channels-quiet-60d AND terminals-pre-war — **decorative by the ledger's own record** (no 30-day Ch1 gap since escalation; owner: "No — and not remotely… and now says so"). Exposure bounded: :154 settlement-path and :156 model-falsification both work (:156 independently praised — "good design, nothing to add"). **Defect #2 (:159, EXIT RULES §3):** Brent >$85 × 3 sessions ⇒ decoupling broken — **FIRED ON ITS LETTER ~7/23 and NOT-APPLIED, correctly**: no attribution clause, and the rally was FALCON's theater ("a Brent rally caused by Iran does not falsify a claim about Russia. As written, §3 would have me mark my own thesis broken on someone else's war"). **The refusal, verbatim (SCRATCH:60):** "NOT self-amended — deliberately. Adding an attribution clause makes my own falsifier *harder to trigger*, which is precisely the change that must not be self-approved." Both defects → Will-gated rules session via outbox §4(b)+(c) ("🔴 ASKS THAT NEED WILL, NOT ME"). **Working parts:** §1 channel-kills run in full 7/31 and recorded as CHECKED not assumed; §4 per-row VOID paths w/ OSP-03's VOID **refused** ("VOID would have been an evasion"); §5 Stale_By expiry honored (band re-derived, not extended).
+## 2. File anatomy
 
-## §3 Invalidation-surface inventory (PAT-088 rows; kinds per PAT-077)
-| Surface | Kind | Vintage rule | State 8/7 |
+Tracked at cutoff: 434 files, 3,851,641 B (`git ls-tree -r -l 46bee4f26c AGENTS/OSPREY/`).
+
+| Folder | Files | Bytes | Holds |
+|---|---:|---:|---|
+| (root) | 10 | 236,712 | `CLAUDE.md` 48,860 B (98% of the 50,000 B charter ceiling); `STATUS.md` 31,288 B, 118 lines (96% of 32,550 B); `SCRATCH.md`; `LESSONS.md` (12 lessons); `MEMORY.md` 37 lines; `NEXUS_BRIEF.md` 29,640 B; `SOURCES.md`; `board_log.tsv` 79,020 B; `PLAN_2026-09-08_remediation.md` |
+| thesis/ | 3 | 82,328 | `THESIS.md` v1.1 (2026-10-29); `PREDICTIONS.tsv` 33,953 B (over 32,550 B); `PREDICTIONS_ARCHIVE.md` |
+| workbook/ | 5 | 531,763 | `KB.tsv` 461,034 B, 340 `KB-OSPREY` rows; `VX.tsv` 4 vectors; `FLOW.tsv` 9 pathways; `WARRISK.tsv`; `SCHEMA.tsv` |
+| domain/ | 51 | 609,732 | `energy-strikes/STRIKES.tsv` 291,630 B, 219 `RU-` rows; 7 dated `ANALYSIS_*` (newest 2026-11-06); 16 event and ruling write-ups; `feed/` (README, `HINTS_2026-12-01.tsv`, 24 `MATCHES_*`); `war-risk/BLACK_SEA_WAR_RISK.md` (narrative, rates de-canonicalised) |
+| scripts/ | 20 | 937,223 | `strike_feed.py` 44,120 B + `strike_feed_config.json`; `tests/`: 4 acceptance files, 6 test modules, fixtures |
+| inbox/ | 280 | 853,209 | 2 open root packets (PROME third read, DAEDALUS gate sweep 4); 4 open WALTER cards dated 12/02; rest processed |
+| outbox/ | 18 | 95,175 | 1 undelivered (`2026-10-20_to-BRENT-HAWK_C2-re-armed-PNT.md`); 16 in `delivered/` |
+| archive/ | 34 | 415,167 | rotated STATUS (crc-stamped), `CLAUDE_HISTORY_2026-11-18.md`, retired WARRISK and NEXUS blocks |
+| research/ · proposals/ · reports/ · registry/ · templates/ | 7 · 3 · 1 · 1 · 1 | 42,523 · 33,693 · 9,601 · 2,498 · 2,017 | cross-war oil study 9/16; three proposals (latest strike-feed no-absorption 11/30); domain sweep 7/12; `corrections_receipts.tsv`; SCRATCH template |
+
+Git-ignored: `feed/FEED_CANDIDATES_*.tsv` (`.gitignore:1`), so per-run candidate dispositions exist only on the machine that ran the feed.
+
+*Changed since the prior body:* the desk is about ten times larger; scripts, tests, THESIS v1.1 and a predictions archive now exist.
+
+## 3. Per-dimension local representation
+
+| Dimension | Where it lives | Form / local titling | Rich? |
 |---|---|---|---|
-| CLAUDE:141-175 EXIT RULES §1-5 | STATE | needs re-derivation stamp; only the 7/12 creation stamp exists | **LIVE-DEFECTIVE-ESCALATED** — §1 clean+exercised · §2 :153 decorative (owner-confirmed) · §3 :159 fired-on-letter NOT-APPLIED escalated · §4/§5 honored. **Stamp question adjudicated in the packet addendum: stamp the AUDIT date; defect lines stamp after the ruling** |
-| :145-151 §1 channel-kills | STATE | vintage derived from STRIKES newest in-channel Date | HEALTHY (7/30 conjunctive-kill flag was WITHDRAWN on reading :145's rationale) |
-| :156 model-falsification clause | STATE | event-conditioned, no clock | HEALTHY, independent |
-| THESIS §what-would-change | STATE pointer | inherits rail vintage by reference | valid pointer inside a 7/12 v0.1 doc |
-| PREDICTIONS.tsv Invalidation col | APPEND-ONLY rows + STATE header | rows FROZEN at registration ("TSV wins on wording conflict"); header restamped per resolution | CURRENT 7/31 — 1C/2F/0P/0V/2 OPEN (OSP-05→8/24, OSP-04→8/31) |
-| SCRATCH ★ FALSIFICATION CHECK | EVENT (per-session run record) | session date | 7/31 run recorded — the run that found defect #2 |
-| STRIKES swept-complete header | STATE | boot 5b: >7d + theater ACTIVE = completeness trap | at the 7d boundary — next boot must re-sweep |
-| WARRISK two-clock + ABSENCE rows | STATE + APPEND-ONLY | PAT-044, graded --days 7 | 🔴 data clock 17d; 4 rows Recheck_By 8/3 past due |
-| VX Last_Updated | STATE | 30d default — **FALCON's --days 7 recipe NOT extended here** (the 19d rot it caught is still ungated) | 7d |
-| GATE-OSPREY-001 (external, PROME/GATES.tsv) | STATE PROME-owned | 5d LIVE-row rule | 🔴 14d stale + wording mismatch vs STATUS Ch2 cell (GATES governs) |
+| Thesis structure | `thesis/THESIS.md` §1–7 | v1.1 (2026-10-29): core thesis, price ownership, diplomatic overlay, model errors, channel state, known holes; §7 points to the charter rail | Yes |
+| Convergence / scoring | `STATUS.md:23-28` THREE-CHANNEL DASHBOARD; spec `CLAUDE.md:140` | Per channel: Score, mark state, evidence / upgrade test, clock / downgrade test; deliberately no composite | Yes |
+| Invalidation / exit | `CLAUDE.md:144-218` EXIT RULES §1, §1b, §2, §3, §4, §5 | Channel kills with geography and hull letters, downgrade path, sequenced thesis kill, Brent attribution test, prediction retirement, review cadence | Yes |
+| Thresholds | Rail numbers in `CLAUDE.md` §1/§1b (30/30/21 days; Bloomberg 4-wk ≥3.9 / ≥4.1; runs ≥4.5); refining band KB-OSPREY-029 (`CLAUDE.md:217`); `GATE-OSPREY-001` in `PROME/GATES.tsv:9` | Inline in the rail; band in KB; gate PROME-owned | Yes |
+| Predictions | `thesis/PREDICTIONS.tsv` | OSP-01..13; scoreboard 4 CONFIRMED / 4 FAILED / 5 OPEN (OSP-09..13) stamped 2026-11-20 | Yes |
+| Cross-agent routing | `CLAUDE.md:244-260`; `NEXUS_BRIEF.md`; `outbox/` | Send/receive tables; acute-direct rule; outbox is 🔴 only | Yes |
+| Trade surface | none | No `TRADE.md`, no charter no-book line; only "dormant-book" as a thesis-kill outcome (`CLAUDE.md:184`) | Absent |
+| Instrumentation | `scripts/strike_feed.py`, boot step 5b(iv) | Fetch-and-diff, hints never absorbed (L1320, 12/01); PROME third read VERIFIED WITH RESIDUE, 0 blocking, 8 minor | Yes |
 
-## Per-dimension notes (beyond the rail)
-§1 blueprint-shaped but frozen v0.1 (D5). §2 satisfied in local form — **CHANNEL MODEL, deliberately composite-free** ("do not force a composite sum… let BRENT/HAWK weigh them" — correct consumer discipline); live: Ch1 4🔴 · Ch2 4🔴 (re-scored-on-corrected-evidence, not carried) · Ch3 3🟠, every row w/ a named upgrade trigger + fired/unfired verdict. §5 grading discipline HIGH: OSP-01 FAILED@65% resolved 1d early w/ the asymmetry stated ("a fired FAILED leg cannot un-fire — early resolution is safe in the FAILED direction only"); OSP-03 FAILED@35% w/ residual risk accepted in writing; OSP-02 CONFIRMED on-scope (decree = graded object, BRENT's instrument = mechanism check not resolver); OSP-05 registered w/ base-rate-at-registration check first; OSP-04 logs its own 19d lateness in-row. §6 rich: 7/31 shipped two 🔴 corrections out + two classification corrections (Golden Leo mis-relay routed back at BOTH HAWK and FALCON, credit to WALTER for having it right); BOARD inverse check (keywords where OSPREY is absent) w/ scope limits stated on its own zero.
+## 3b. Invalidation-surface inventory
 
-## DO-NOT-TOUCH
-1. **★★ The two defective falsifiers (:153, :159) — NOBODY "helpfully" fixes these, DAEDALUS included.** Owner found, diagnosed, wrote the fix shape, and refused on principle; both are queued to a Will rules session. A third party editing them executes the exact self-approval the refusal prevents, one seat over. Correct action = help the adjudication happen. 2. **The NOT-APPLIED flag** (3 surfaces) must survive any edit — removing it converts flagged-reasoned-escalated into ignored. 3. STRIKES swept-complete header narrative (the boot clock + residual-gap list; advance only on a completed in-window pass). 4. WARRISK two clocks + ABSENCE row + **VINTAGE-TRAP decoy row** ("caught 8x" — looks stale, is a guard). 5. The in-session retraction pair (wrong claim preserved NEXT TO its correction — the pairing is the lesson). 6. Verbatim-migrated FLOW rows w/ superseded framing ("correction lives in the dated ANALYSIS file, never edit row history in place"). 7. ANALYSIS_*/CPC files — regenerate, never edit in place (CLAUDE:243-244). 8. THESIS §pointer — do not "complete" it by copying the rail in. 9. HAWK-frozen-assets pointer block CLAUDE:250 (incl. known dup-IDs in the frozen source).
+| Surface (file) | Kills / flips what | Stamp (in-content) | Fired-state form |
+|---|---|---|---|
+| `CLAUDE.md` §1 Channel-Kill (`:150-175`) | C1, C2, C3 to dormant-armed; re-arm restores last score | `:146` "**Newest rail amendment: 2026-11-06**" | Score ⚪1 + "KILLED <date>" in the STATUS dashboard and VX header; KB row; C3 kill written "limb 1 only; limb 2 NOT MEASURED" when limb 2 is (c) (`CLAUDE.md:164`) |
+| `CLAUDE.md` §1b Downgrade (`:177-182`) | Steps a channel down one mark (C2 on Bloomberg 4-wk prints; C1 on runs or capacity-offline aggregate; blackout clause flags UNREACHABLE) | `:177` "RULED 2026-09-08 — in force" | Mark change in dashboard, KB row, routed to BRENT/HAWK same session; UNREACHABLE flag to PROME |
+| `CLAUDE.md` §2 Thesis-Kill (`:184-192`) | Whole theater overlay; model-falsification clause kills the framework | `:185` "SELF-RULED 2026-08-10" | Theater clock in STATUS (`STATUS.md:39` "NOT RUNNING"); model-falsification escalates to Will + HAWK |
+| `CLAUDE.md` §3 Cross-Agent Thresholds (`:194-203`) | Brent >$85 x3 with Russia-named driver breaks decoupling; fade confirms de-escalation | `:196` "RULED 2026-08-15" | BRENT-owned call; STATUS §12 line records "§3 BRENT-owned" |
+| `thesis/PREDICTIONS.tsv` | Each OSP row's Invalidation column (TSV wins on wording, `CLAUDE.md:206`) | `:2` "# As of 2026-11-20: 4 CONFIRMED / 4 FAILED…" | Status cell CONFIRMED / FAILED / VOIDED + Date_Resolved + Outcome; scoreboard restamped |
+| `thesis/THESIS.md` §7 | Pointer only; no independent kill text | `:1` "v1.1 (2026-10-29)" | n/a (single home is the charter) |
+| `PROME/GATES.tsv:9` GATE-OSPREY-001 | CPC C2 upgrade tripwire (a)/(b)/(c) | row Last-graded cell (PROME-owned); owner grade `STATUS.md:70` (11/18, next 12/18) | GATES cell; OSPREY does not edit it (`STATUS.md:105`) |
 
-## Owner-lane flags (ranked)
-🔴 **The rules session is STUCK 7d** — carrier is an undelivered outbox packet (7 sitting, delivered/ empty), owner dark; PROME's 7/31+8/5 packets don't mention it. Delivery/adjudication failure, NOT owner refusal — do not re-diagnose (HAWK-F4 shape). Routed to PROME in the batch packet. 🔴 **PROME's unprocessed 7/31 finding outranks the stamp retrofit**: "CPC reopened 7/27" has NO dated primary anywhere in OSPREY's ledgers — and it is the sole evidence for the "willingness-bounded" conclusion STATUS claims and HAWK credits; conflation risk w/ Bloomberg's Sheskharis 7/26 story named. 🔴 NEXUS_BRIEF residues in the surface HAWK/NEXUS read: the WITHDRAWN war-risk ask still lives in item (a) + the WAITING-FOR table (commit claimed withdrawal "across all surfaces"); pinned STATUS hash 3 commits stale — the exact failure Amendment-10 exists to prevent, in a brief whose footer claims compliance. 🟠 WARRISK recheck 4d past due · ANALYSIS layer 8d behind its ledger · KB Stale_By sweep owed · 5 WALTER signals unlogged. 🟡 THESIS firm-up (D5) · VX --days 7 extension (FALCON's own recipe, applied only to WARRISK) · MEMORY/SOURCES 26-42d (8-outlet expansion never reached SOURCES) · STRIKES header "9 rows" vs 10 listed (cosmetic, in the vintage block).
+Supporting clocks the scanner should read, not kill surfaces: `STRIKES.tsv:2` "# swept-complete through: 2026-11-29"; `WARRISK.tsv:3` "Last real data refresh: 2026-10-21"; `VX.tsv:1`; `FLOW.tsv:1`.
 
-## Corrections applied to the FLEET_MAP row (8/7 PM)
-"3 Will-gated asks standing" → **2** (war-risk ask WITHDRAWN in-session 7/31, `5c2117b63` "withdraw across all surfaces"; the row's 3 was read off an intermediate commit superseded 8 minutes later). FALCON-borrow premise corrected: OSPREY had **no EXIT_PROTOCOL.md to rewrite** (build spec §2b sent it Iran-coded to FALCON) — what transferred 7/31 was FALCON's **WARRISK two-clock pattern wholesale + credited**, NOT the rail rewrite; **what did NOT transfer = FALCON's per-condition dated Status column**, which is the whole content of the 8/7 retrofit. Cheapest close: point OSPREY at FALCON's dated-Status form as the exemplar (done in the packet addendum).
+## 4. Deviations from standard
 
-## Open questions
-Who owns waking the rules session if PROME's docket doesn't pick it up (fold into the dark-agent boot-priority mechanism)? Should the channel-model (composite-free, reasoned) enter the blueprint §2 as a sanctioned variant alongside the matrix? VX tight-gate extension — owner call or fleet default?
+| Deviation | Verdict | Evidence |
+|---|---|---|
+| Falsification rail lives inside the charter, no `EXIT_PROTOCOL.md` (FALCON's is Iran-coded) | Equivalent, deliberate | `CLAUDE.md:148` |
+| Channel model instead of a summed convergence matrix | Equivalent, reasoned | `CLAUDE.md:140` |
+| No trade surface and no no-book line | Debt (blocks the L4 trade leg) | no `TRADE` path in `ls-tree`; FLEET_MAP Next_upgrade |
+| `thesis/PREDICTIONS.tsv` 33,953 B, over 32,550 B; boot step 5 says "scan", whole-read status undeclared; 0 READS.tsv rows name OSPREY | Debt | `CLAUDE.md:33`; `git show 46bee4f26c:PROME/registry/READS.tsv \| grep -c OSPREY` = 0 |
+| Charter at 98% and STATUS at 96% of their caps | Rotation pressure, not a breach | sizes in §2 |
+| Charter FILES table says THESIS "v1.0 (2026-09-08)"; file is v1.1 (2026-10-29); table omits OSPREY's own `PREDICTIONS_ARCHIVE.md`, `proposals/`, `registry/` | Debt (stale pointer) | `CLAUDE.md:285`; `THESIS.md:1` |
+| Boot step 5b(iv) obliges dispositions only for NONE rows; PROME's third read flags UNDATED rows as skippable | Open residue, owner to disposition | `CLAUDE.md:37`; inbox PROME packet `:10` |
+| STRIKES.tsv is outside `ledger_staleness.py`'s glob; a manual in-content check covers it | Better than git-time | `CLAUDE.md:37` |
+| WARRISK checked at `--days 7`, not the 30-day default | Better | `CLAUDE.md:35` |
+
+## 5. Load-bearing context / DO NOT TOUCH
+
+1. **Ruled rail blocks are not re-opened without citing the ruling record.** §2 sequencing (self-ruled 8/10, `CLAUDE.md:185`), §3 attribution (Will 8/15, `:196`), C3 geography and hull letter (8/8 and 9/19, `:159`, `:169`), C2 geography (9/19, `:158`), condensate rule (10/29, `:154`), C3 limb 2 (WQ-637 A, 11/6, `:160`). Each carries a direction line; keep it.
+2. **"limb 1 only; limb 2 NOT MEASURED"** is the required wording of a C3 kill under clause (c); dropping it turns an unmeasured limb into a measured one (`CLAUDE.md:164`, `STATUS.md:19`).
+3. **STRIKES.tsv swept-complete header** with its PRIOR lines and BOUNDED qualifiers: the boot clock; advance only on a completed in-window pass (`STRIKES.tsv:2-3`, `CLAUDE.md:52`).
+4. **WARRISK two clocks, ABSENCE rows and the VINTAGE TRAP row** (`WARRISK.tsv:3-4`, `:34`, `:38`): the trap row looks stale and is a guard.
+5. **Strike feed contract:** no classification, no writes outside the feed folder, no commits; FETCH_FAILED is a row; hints are never evidence a strike is recorded (`strike_feed.py:18`, `STATUS.md:6`). Its acceptance files and the pre-L1320 fixture are test evidence; do not edit them.
+6. **The theater clock counter in STATUS** is the reachability proof for §2; removing it makes the thesis kill decorative again (`CLAUDE.md:189`).
+7. **ANALYSIS and event files are regenerated, never edited in place**; live analysis is the newest-dated file (`CLAUDE.md:287-288`).
+8. **THESIS §7 is a pointer**; do not copy the rail into it (`THESIS.md:65`).
+9. **Frozen HAWK pointer block** (`CLAUDE.md:294`), verbatim-migrated `VX-HAWK-*` and `FLOW-HAWK-*` rows.
+10. **Canonical refining band KB-OSPREY-029** and its proxy caveat; re-centre is Will-gated (`CLAUDE.md:217-218`).
+
+*Old items now dead:* "do not fix the two defective falsifiers (:153, :159)" and "the NOT-APPLIED flag must survive" — both defects were ruled (8/10, 8/15) and the line numbers now point at different text; item 1 above replaces them. The "in-session retraction pair" item was not re-located at the cutoff.
+
+## 6. Maturity snapshot
+
+Grade lives in `FLEET_MAP.tsv` (OSPREY row: L3 / H, last scored 2026-11-18). Where a grader reads each leg:
+
+| Leg | Read |
+|---|---|
+| L0–L2 structure, live state, accruing record | `CLAUDE.md` §SPAWN PROTOCOL `:23-81`; `STATUS.md:1-3`; `KB.tsv` and `STRIKES.tsv` row counts |
+| L3 convergence | `STATUS.md:23-28`; spec `CLAUDE.md:140` |
+| L3 exit rules | `CLAUDE.md:144-218` |
+| L3 predictions resolving | `PREDICTIONS.tsv:2` scoreboard and Status column; `STATUS.md:53-56` |
+| L3 dated falsification | `STATUS.md:16` (§12 check), `:69`, `:79` (dated kill/step-down dates) |
+| L4 trade leg | `TRADE.md` (absent) or a charter no-book line (absent) |
+| L4 signals flowing | `NEXUS_BRIEF.md:1-4`; HAWK's C3 limb-2 grade eaad1fcb4d consumed at `STATUS.md:19` |
+| Instrumentation | `scripts/strike_feed.py`, `scripts/tests/ACCEPTANCE_*`; PROME third-read packet in `inbox/` |
+
+Upgrade card: `upgrades/OSPREY_CARD.md` (not opened this pass).
+
+## 7. Open questions / comprehension gaps
+
+- Not read: `scripts/tests/` bodies, `strike_feed_config.json`, the 16 event write-ups, `research/`, `proposals/`, `MEMORY.md` and `SOURCES.md` bodies, `board_log.tsv` rows, archives. `upgrades/OSPREY_CARD.md` not opened.
+- `KB.tsv:2` data clock reads 2026-11-30 while the last KB row (KB-OSPREY-340) is dated 2026-12-01; whether the 12/01 session skipped the header or the rows do not count as data refresh was not established.
+- Whether boot step 5 is a whole read of `PREDICTIONS.tsv` (which would put it over the read cap) is undeclared; READS.tsv has no OSPREY rows.
+- Unattended operation: no evidence either way at the cutoff (FLEET_MAP's "separately UNAVAILABLE" not re-checked).
+- Two open root inbox packets at cutoff: the DAEDALUS gate-basis sweep 4 reply (GATE-OSPREY-001) is owed; PROME's 8 residue items await the owner's disposition.
+- DOCKET's C1 leg-A date (STATUS says DOCKET still reads 12/10, re-date to 12/12 asked) not checked at `PROME/DOCKET.tsv`.
+- The single undelivered outbox file (10/20) may be a delivered packet's local copy; recipients' inboxes were not checked.

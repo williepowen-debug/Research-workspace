@@ -1,0 +1,67 @@
+section	claim	path	line	quote
+1	Domain statement	AGENTS/OSPREY/CLAUDE.md	3	Russia/Ukraine war theater — energy-strike campaign
+1	Spun out of HAWK 2026-07-12	AGENTS/OSPREY/CLAUDE.md	5	Spun out of HAWK 2026-07-12
+1	Oil fundamentals owned by BRENT	AGENTS/OSPREY/CLAUDE.md	7	are owned by **BRENT**
+1	Channel model, not a scenario ladder	AGENTS/OSPREY/CLAUDE.md	15	CHANNEL MODEL, not a scenario ladder
+1	Acute signals direct to BRENT, HAWK cc	AGENTS/OSPREY/CLAUDE.md	246	Acute 🔴 signals go DIRECT to BRENT, with HAWK cc'd
+1	HAWK owns cross-war enforcement/insurance read	AGENTS/OSPREY/CLAUDE.md	235	HAWK owns the cross-war enforcement/insurance read
+1	Marks 5/5/1 at last update	AGENTS/OSPREY/STATUS.md	2	No mark moved: 5 / 5 / ⚪1.
+1	C3 killed 11/27 limb 1 only	AGENTS/OSPREY/STATUS.md	19	C3 KILLED 11/27, written
+2	Charter size	AGENTS/OSPREY/CLAUDE.md	0	BYTES=48860
+2	STATUS size	AGENTS/OSPREY/STATUS.md	0	BYTES=31288
+2	PREDICTIONS size over cap	AGENTS/OSPREY/thesis/PREDICTIONS.tsv	0	BYTES=33953
+2	KB size	AGENTS/OSPREY/workbook/KB.tsv	0	BYTES=461034
+2	STRIKES size	AGENTS/OSPREY/domain/energy-strikes/STRIKES.tsv	0	BYTES=291630
+2	strike_feed.py size	AGENTS/OSPREY/scripts/strike_feed.py	0	BYTES=44120
+2	NEXUS_BRIEF size	AGENTS/OSPREY/NEXUS_BRIEF.md	0	BYTES=29640
+2	THESIS is v1.1	AGENTS/OSPREY/thesis/THESIS.md	1	# OSPREY THESIS — v1.1 (2026-10-29)
+2	FEED_CANDIDATES git-ignored	AGENTS/OSPREY/.gitignore	1	domain/energy-strikes/feed/FEED_CANDIDATES_*.tsv
+2	Last KB row KB-OSPREY-340 dated 12/01 (combo theme)	AGENTS/OSPREY/workbook/KB.tsv	346	combo:energy-tit-for-tat - Russian daytime strike
+2	Founding lesson is LESSONS item 1	AGENTS/OSPREY/LESSONS.md	7	## 1. [2026-07-12] A prediction's literal wording
+3	Boot reads STATUS	AGENTS/OSPREY/CLAUDE.md	29	1. **Read `STATUS.md`** — three-channel dashboard
+3	Boot reads SCRATCH	AGENTS/OSPREY/CLAUDE.md	30	2. **Read `SCRATCH.md`**
+3	Boot reads LESSONS	AGENTS/OSPREY/CLAUDE.md	31	3. **Read `LESSONS.md`**
+3	Boot scans PREDICTIONS	AGENTS/OSPREY/CLAUDE.md	33	scan `thesis/PREDICTIONS.tsv`
+3	No composite sum	AGENTS/OSPREY/CLAUDE.md	140	Do not force a composite sum
+3	Dashboard heading	AGENTS/OSPREY/STATUS.md	23	## THREE-CHANNEL DASHBOARD
+3	Scoreboard 4/4/5	AGENTS/OSPREY/thesis/PREDICTIONS.tsv	2	# As of 2026-11-20: 4 CONFIRMED / 4 FAILED
+3	Canonical band KB-029	AGENTS/OSPREY/CLAUDE.md	217	the live canonical refining-offline band is **KB-OSPREY-029**
+3	GATE-OSPREY-001 row	PROME/GATES.tsv	9	CPC Channel-2 UPGRADE tripwire, ANY:
+3	Strike feed contract docstring	AGENTS/OSPREY/scripts/strike_feed.py	18	What it must NOT do: classify, score, write STATUS/KB, commit, push
+3	PROME third read verdict	AGENTS/OSPREY/inbox/2026-12-01_from-PROME_strike-feed-third-read-VERIFIED-WITH-RESIDUE.md	5	VERIFIED WITH RESIDUE on build ea6e7a51ac. 0 blocking, 8 minor.
+3b	Exit rules heading	AGENTS/OSPREY/CLAUDE.md	144	## EXIT RULES (Falsification) — Russia-coded.
+3b	Rail amendment stamp	AGENTS/OSPREY/CLAUDE.md	146	**Newest rail amendment: 2026-11-06**
+3b	C1 kill letter	AGENTS/OSPREY/CLAUDE.md	153	**Channel 1 (refineries/products) kill:**
+3b	C2 kill letter	AGENTS/OSPREY/CLAUDE.md	158	**Channel 2 (crude-export terminals) kill:**
+3b	C3 kill letter	AGENTS/OSPREY/CLAUDE.md	159	**Channel 3 (shadow-fleet tankers) kill:**
+3b	Limb 2 NOT MEASURED does not block	AGENTS/OSPREY/CLAUDE.md	164	**NOT MEASURED. It does not block.**
+3b	Downgrade path ruled	AGENTS/OSPREY/CLAUDE.md	177	### 1b. Channel DOWNGRADE path (RULED 2026-09-08
+3b	Theater-kill sequencing self-ruled	AGENTS/OSPREY/CLAUDE.md	185	**SELF-RULED 2026-08-10 (DELEGATION_TIER):**
+3b	Model-falsification clause	AGENTS/OSPREY/CLAUDE.md	192	**Model-falsification (kills the framework, not the theater):**
+3b	Section 3 ruled 8/15	AGENTS/OSPREY/CLAUDE.md	196	**RULED 2026-08-15 (Will, in-session via PROME
+3b	TSV wins on wording	AGENTS/OSPREY/CLAUDE.md	206	on any wording conflict, the TSV wins
+3b	Theater clock not running	AGENTS/OSPREY/STATUS.md	39	**Theater clock:** NOT RUNNING.
+3b	STRIKES swept-complete mark	AGENTS/OSPREY/domain/energy-strikes/STRIKES.tsv	2	# swept-complete through: 2026-11-29
+3b	WARRISK data clock	AGENTS/OSPREY/workbook/WARRISK.tsv	3	# Last real data refresh: 2026-10-21
+3b	VX data clock C3 killed	AGENTS/OSPREY/workbook/VX.tsv	1	# Last real data refresh: 2026-11-27 — C3 KILLED
+3b	FLOW data clock	AGENTS/OSPREY/workbook/FLOW.tsv	1	# Last real data refresh: 2026-11-06
+3b	GATE-001 owner graded 11/18	AGENTS/OSPREY/STATUS.md	70	GATE-OSPREY-001 owner-graded 11/18
+3b	Owner does not edit GATES	AGENTS/OSPREY/STATUS.md	105	I do not edit `GATES.tsv`.
+4	No EXIT_PROTOCOL by design	AGENTS/OSPREY/CLAUDE.md	148	OSPREY does NOT inherit `AGENTS/FALCON/workbook/EXIT_PROTOCOL.md`
+4	FILES table says THESIS v1.0	AGENTS/OSPREY/CLAUDE.md	285	| `thesis/THESIS.md` | **v1.0 (2026-09-08)**
+4	Step 5b(iv) NONE-only disposition	AGENTS/OSPREY/CLAUDE.md	37	disposition every `NONE` row
+4	UNDATED residue item	AGENTS/OSPREY/inbox/2026-12-01_from-PROME_strike-feed-third-read-VERIFIED-WITH-RESIDUE.md	10	UNDATED rows can still be skipped
+4	WARRISK tight bar	AGENTS/OSPREY/CLAUDE.md	35	War-risk staleness check at a TIGHT bar
+4	STATUS cap rule in closeout	AGENTS/OSPREY/CLAUDE.md	50	Keep under 250 lines AND under the 32,550 B read cap
+5	Reachability counter	AGENTS/OSPREY/CLAUDE.md	189	**Reachability must be a visible number, not an inference.**
+5	WARRISK vintage trap row	AGENTS/OSPREY/workbook/WARRISK.tsv	34	⚠️ VINTAGE TRAP
+5	WARRISK absence row	AGENTS/OSPREY/workbook/WARRISK.tsv	38	★ ABSENCE ROW — GAP
+5	ANALYSIS live = newest dated	AGENTS/OSPREY/CLAUDE.md	287	**Live = the newest-dated file in the directory**
+5	THESIS section 7 pointer	AGENTS/OSPREY/thesis/THESIS.md	65	→ `CLAUDE.md` § EXIT RULES (v1.0, firmed 7/12
+5	Frozen HAWK pointer	AGENTS/OSPREY/CLAUDE.md	294	**Pointer to frozen HAWK assets
+5	Closeout sweep advances mark	AGENTS/OSPREY/CLAUDE.md	52	**advance the swept-complete mark** in the header
+6	C1 leg B unreachable	AGENTS/OSPREY/STATUS.md	79	leg B UNREACHABLE until an admitted instrument prints
+6	Section 12 check line	AGENTS/OSPREY/STATUS.md	16	§12 falsification check (11/30)
+6	OWED register heading	AGENTS/OSPREY/STATUS.md	58	## OWED REGISTER — every live obligation, dated
+7	KB data clock 11/30	AGENTS/OSPREY/workbook/KB.tsv	2	# Last real data refresh: 2026-11-30
+7	DOCKET still reads 12/10	AGENTS/OSPREY/STATUS.md	79	DOCKET still reads 12/10
