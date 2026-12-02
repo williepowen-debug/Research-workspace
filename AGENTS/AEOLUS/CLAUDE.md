@@ -73,6 +73,7 @@ python3 "$(git rev-parse --show-toplevel)/AGENTS/AEOLUS/scripts/domain_log_check
 **Flags any domain folder that was TOUCHED today but whose event log gained no row, and any folder whose channels gained central `KB.tsv` rows while its own log stayed silent.** Advisory (exit 0 always) — **the loudness is the control, not the exit code.**
 
 > *(The 8/21 path fix and why its failure was invisible: moved verbatim to `archive/CHARTER_HISTORY_2026-11-19.md` §2.)*
+> **Anything I add to a closeout must be run from the launch cwd once, before it is written down as a step.**
 
 > *(The 8/13 incident behind this check: moved verbatim to `archive/CHARTER_HISTORY_2026-11-19.md` §3.)*
 > **The contract binds whoever DID the work, not whoever was spawned.** If you do domain work directly, write the domain's observation layer exactly as a worker would have.
