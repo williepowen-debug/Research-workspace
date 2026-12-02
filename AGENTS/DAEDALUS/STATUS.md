@@ -19,7 +19,7 @@
 | **Gate Basis Sweep #4** | IN PROGRESS: 31 letters extracted, readers A and B running (Opus), negative control VINTAGE-PATH-VERIFIED; reader C not launched | integrate reports, launch C, verify findings at source, owner packets, then advance `last_run` |
 | **Scanner label fix (PAT-143 n+1)** | OWED 32 days | build + independent read |
 | **CRUISE L4 per-leg table** | DONE 12/01: signals-flowing leg PASS (`upgrades/PRODUCTION_REVIEW_2026-11-18.md` addendum) | none |
-| **Ladder text `OPERATIONS.md:49`** | ASK with PROME (12/01 packet); no edit before a ruling | PROME or Will rules |
+| **Ladder text `OPERATIONS.md:49`** | DONE 12/01: WQ-803 A (Will 22:43 ET), sentence encoded verbatim | CRUISE and FLG to Conf H only at their next confirm-read |
 | **Own READS attestation** | STALE since 11/27 | re-attest via PROME delta |
 | **D:L854 · D:L1193 / D:L1294 / D:L1324 / D:L1196 · D:L239** | unchanged from 11/30: PROME's to close or own; L1196 item 7 = 23 profile refreshes about 12/02; scorecard next 12/04 | PROME; DAEDALUS on dates |
 | **Carried** | MIDAS 11/06 guard runs · GIBBS L3 class proposal · pin-check row 6 (11/18) re-read · wiring read 12/16 | next sessions |
