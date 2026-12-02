@@ -2,7 +2,7 @@
 
 ## Next session
 
-**Orient and await Will.** December 1 context refresh and startup cleanup are delivered; no active CATO assignment remains. Follow Will's next request, retaining the approvals below. Owner work is not a CATO work order.
+**Orient and await Will.** December 1 evening OTTO review is delivered; no CATO implementation is assigned. [Review and reproducible checks](runs/2026-12-01_2142_otto-architecture-review.md): prior OT1 CLOSED; remaining tool/content recommendations and pending WQ-802 second edit stay with their owners. Follow-up starts with changed evidence and the saved counterexamples. Earlier context refresh and startup cleanup remain delivered; retain the approvals below.
 
 **Current judgment (December 1):** the system is producing useful research that challenges its own interpretations; demonstrated trading edge and reliable first-pass briefing remain unproved. Prefer completing and using existing work over adding machinery. This is CATO's advice, not a new ruling or recurring evaluation. Will wants the understandable story and consequential uncertainty, not a catalogue of qualifications.
 

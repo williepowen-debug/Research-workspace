@@ -2,6 +2,8 @@
 
 ## Current assessment and recommendation
 
+**December 1 follow-up:** OT1 is **CLOSED** in the inspected active thesis/mirrors at `5179caccebc0d6cc4d455559c36d8eb8babf96f0`. v1.6 distinguishes charged lender conduct from the unverified borrower-exit explanation; the illustrative positioning section is reconciled and the V2 rung is present. This is bounded correction verification, not external-source certification. New architecture/content findings are separate: [December 1 review](2026-12-01_2142_otto-architecture-review.md). Earlier dated assessments below remain history; OR1's prior closure and limits stand.
+
 **October 19, 14:16 ET follow-up:** OR1 is CLOSED within the inspected owner copies at `990753244`. The s034 forecast repairs are acceptable within their bounded scope; they do not complete the thesis review. Remaining OT1 causal overstatement and illustrative positioning residue belong in the existing October 30 owner review. See the dated follow-up below. Original 13:22 assessment follows as history.
 
 The useful new finding is a materially incomplete Ally–Carvana commitment correction. OTTO correctly rejects the old October-2027 duration for the earlier $6B agreement, but its preparation stops at Ally's June reporting and misses Carvana's subsequently disclosed July amendment. That amendment increases purchase capacity while explicitly allowing immediate purchaser cancellation. Update the preview before the October20 earnings read; assess actual purchases, performance and continued access separately from stated capacity. This is advice to Will, not an owner assignment or implemented repair.

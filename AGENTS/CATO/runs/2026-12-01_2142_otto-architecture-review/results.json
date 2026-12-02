@@ -1,0 +1,133 @@
+{
+  "pin": "5179caccebc0d6cc4d455559c36d8eb8babf96f0",
+  "hashes": {
+    "docket/WINTERKORN_MEMORY.md": "8d81851be9a6841adad8d360fe1fd700c62316e1059f7e567851c078fc5c03a5",
+    "workbook/PANEL_10D.tsv": "0a9a6e9b3598ffbe798e2cb987c790d8d0e8d611b81a0a2b472a0d9e02afba9e",
+    "scripts/panel_10d.py": "1b6639aa12aa23e38f70af52fa6b144f8f3355a44e7ed38ccb1833246a1507cc",
+    "scripts/catalyst_countdown.py": "a2e856fb5974f32060edd3a95de191832578a291991240084bc6767afd9cca2f",
+    "scripts/boot.py": "f60c1dcdeaf3f0c50376c00caeef8fa260755206fe3a2716162b2ea3f9d1a39f",
+    "scripts/severity_divergence.py": "2bfd81c3b891c5212e6c7e0901c5e9e11c58c2c61da74a94b50dc8fab86a4549",
+    "scripts/shelf_halt_monitor.py": "0d464b1dd55f247a49409491189deb8c627a00837d35a6922e0eedb03596eeeb",
+    "scripts/predictions_due.py": "c8141766a896a37515366250daccd1243def50367579199855431e9b11531580"
+  },
+  "panel_args": {
+    "['--help']": 0,
+    "['--dryrun']": 2,
+    "['--history', '0']": 2,
+    "['--history', '3', '--history', '0']": 2,
+    "['--only', 'ZZZ']": 2,
+    "['--only', 'EART', '--history', '15', '--dry-run']": null
+  },
+  "panel_selftest": [
+    0,
+    "  PASS  double-filing date: two December filings stay TWO rows (distinct periods)\n  PASS  issuer-clock series passes the seasoning check\n  PASS  10-D/A on the double-filing row SUPERSEDES it (no extra row)\n  PASS  amended values carried\n  PASS  the other December row is untouched\n  PASS  original 10-D re-read after its amendment does NOT overwrite it\n  PASS  an INVALID re-parse never overwrites a good row\n  PASS  a period-less row keys on its filing date, never collides\n  PASS  old non-monotone clock (41\u00b743\u00b743\u00b744) FAILS closed\n  PASS  coverage gap with a consistent clock passes\n  PASS  a seasoning skip across one month FAILS\n  PASS  an OK row with empty months_seasoned FAILS\n\n  selftest: 12/12 PASS\n"
+  ],
+  "shelf_target_args": {
+    "['--write', '/tmp/cato-otto-review-nf9450xu/workbook/PANEL_10D.tsv']": 2,
+    "['--write', '/tmp/cato-otto-review-nf9450xu/research/frozen.tsv']": 2,
+    "['--year', '26']": 2,
+    "['--write', '/tmp/cato-otto-review-nf9450xu/research/new.tsv']": null
+  },
+  "shelf_all_errors": [
+    1,
+    "\n==========================================================================\n  OTTO Shelf-Activity Monitor (OTTO-07 instrument) \u2014 2026-12-01T21:43:37\n  Probing 2026 vintages; per-issuer control year 2025\n==========================================================================\n\n  Shelf         control  2026 vintages\n  --------------------------------------------------------\n  Exeter            ERR  \u26a0\ufe0f query failed \u2014 NOT counted as quiet\n  Santander         ERR  \u26a0\ufe0f query failed \u2014 NOT counted as quiet\n  CPS               ERR  \u26a0\ufe0f query failed \u2014 NOT counted as quiet\n  Westlake          ERR  \u26a0\ufe0f query failed \u2014 NOT counted as quiet\n  Lendbuzz          ERR  \u26a0\ufe0f query failed \u2014 NOT counted as quiet\n  GLS               ERR  \u26a0\ufe0f query failed \u2014 NOT counted as quiet\n  ACA               ERR  \u26a0\ufe0f query failed \u2014 NOT counted as quiet\n  Bridgecrest       ERR  \u26a0\ufe0f query failed \u2014 NOT counted as quiet\n\n  VERDICT: NO VERDICT \u2014 no shelf probe succeeded\n  0 of 8 shelves returned a usable probe (errors: Exeter:OSError,Santander:OSError,CPS:OSError,Westlake:OSError,Lendbuzz:OSError,GLS:OSError,ACA:OSError,Bridgecrest:OSError; INVALID: none). Nothing about halts can be read from this run.\n\n  [dry run, the default] row NOT written (pass --write <path.tsv> to append it):\n  2026-12-01T21:43:37\tERROR\t2026\t2025\t8\t0\t0\t0\tExeter=ERR;Santander=ERR;CPS=ERR;Westlake=ERR;Lendbuzz=ERR;GLS=ERR;ACA=ERR;Bridgecrest=ERR\tNO VERDICT \u2014 no shelf probe succeeded\t0 of 8 shelves returned a usable probe (errors: Exeter:OSError,Santander:OSError,CPS:OSError,Westlake:OSError,Lendbuzz:OSError,GLS:OSError,ACA:OSError,Bridgecrest:OSError; INVALID: none). Nothing about halts can be read from this run.\n"
+  ],
+  "shelf_annual_hit_only": [
+    0,
+    "\n==========================================================================\n  OTTO Shelf-Activity Monitor (OTTO-07 instrument) \u2014 2026-12-01T21:43:37\n  Probing 2026 vintages; per-issuer control year 2025\n==========================================================================\n\n  Shelf         control  2026 vintages\n  --------------------------------------------------------\n  Exeter              1  \u2713 2026-1\n  Santander           1  \u2713 2026-1\n  CPS                 1  \u2713 2026-1\n  Westlake            1  \u2713 2026-1\n  Lendbuzz            1  \u2713 2026-1\n  GLS                 1  \u2713 2026-1\n  ACA                 1  \u2713 2026-1\n  Bridgecrest         1  \u2713 2026-1\n\n  VERDICT: NO HALT \u2014 every validated shelf issued this year\n  All 8 validated shelves show at least one 2026 vintage. This is a REAL observed zero-halts reading, attributable to a run that executed at 2026-12-01T21:43:37 with per-issuer controls passing against 2025.\n\n  [dry run, the default] row NOT written (pass --write <path.tsv> to append it):\n  2026-12-01T21:43:37\tOK\t2026\t2025\t8\t8\t0\t0\tExeter=2026-1;Santander=2026-1;CPS=2026-1;Westlake=2026-1;Lendbuzz=2026-1;GLS=2026-1;ACA=2026-1;Bridgecrest=2026-1\tNO HALT \u2014 every validated shelf issued this year\tAll 8 validated shelves show at least one 2026 vintage. This is a REAL observed zero-halts reading, attributable to a run that executed at 2026-12-01T21:43:37 with per-issuer controls passing against 2025.\n\n  (dry run, nothing written)\n\n"
+  ],
+  "real_sdt": [
+    0,
+    "==============================================================================\n  SEVERITY-DIVERGENCE TEST \u2014 Secondary-thesis ('Invisible Exit') falsifier\n==============================================================================\n  POSITIVE CONTROL (synthetic \u2014 tests the arithmetic, not the world)\n    [ok ] clean CONFIRM                      dS=+3.00 dF=+0.10 manheim= +0.0%  -> CONFIRM\n    [ok ] clean REFUTE                       dS=+0.10 dF=+2.00 manheim= +0.0%  -> REFUTE\n    [ok ] boundary dS just under CONFIRM     dS=+1.99 dF=+0.10 manheim= +0.0%  -> NO VERDICT\n    [ok ] boundary dF just over CONFIRM      dS=+3.00 dF=+0.51 manheim= +0.0%  -> NO VERDICT\n    [ok ] both move (ambiguous)              dS=+3.00 dF=+2.00 manheim= +0.0%  -> NO VERDICT\n    [ok ] CONFIRM shape but Manheim crash    dS=+3.00 dF=+0.10 manheim= -8.0%  -> NO VERDICT\n    [ok ] REFUTE shape but Manheim rally     dS=+0.10 dF=+2.00 manheim= +8.0%  -> NO VERDICT\n    [ok ] Manheim just inside band           dS=+0.10 dF=+2.00 manheim= +2.9%  -> REFUTE\n    [ok ] Manheim just outside band          dS=+0.10 dF=+2.00 manheim= +3.1%  -> NO VERDICT\n    [ok ] nothing moves                      dS=+0.10 dF=+0.10 manheim= +0.0%  -> NO VERDICT\n  CONTROL: PASS\n\n  Ledger: PANEL_10D.tsv   window: 12 month(s)   Manheim YoY: +2.0%\n\n  deal            n       first        last  dSeverity    dFreq   signature\n  EART 2022-2    13  2025-12-01  2026-12-01      +5.15    +1.96   -\n  EART 2022-3    13  2025-12-01  2026-12-01      -0.63    +2.27   ordinary-credit\n  EART 2023-1    13  2025-12-01  2026-12-01      +1.69    +1.48   -\n  EART 2024-1    13  2025-12-01  2026-12-01      +9.37    +1.69   -\n\n  panel mean:   dSeverity +3.89pp    dFrequency +1.85pp    deals=4  window=12mo\n\n  ==========================================================================\n  VERDICT: NO VERDICT\n  ==========================================================================\n  dS=+3.89 dF=+1.85 falls in the deliberate dead band between CONFIRM and REFUTE\n\n  SCOPE: measures the MECHANISM (collateral-less default) in deep subprime.\n         Does NOT identify the immigrant cohort \u2014 Tricolor's own deals were\n         144A with no public performance data. Do not over-claim a CONFIRM.\n\n"
+  ],
+  "real_sdt_endpoints": {
+    "EART 2022-2": [
+      "2025-12-01",
+      "2025-12-23",
+      "2026-01-28",
+      "2026-03-03",
+      "2026-03-31",
+      "2026-04-28",
+      "2026-05-28",
+      "2026-06-30",
+      "2026-07-30",
+      "2026-08-31",
+      "2026-09-29",
+      "2026-10-29",
+      "2026-12-01"
+    ],
+    "EART 2022-3": [
+      "2025-12-01",
+      "2025-12-23",
+      "2026-01-28",
+      "2026-03-03",
+      "2026-03-31",
+      "2026-04-28",
+      "2026-05-28",
+      "2026-06-30",
+      "2026-07-30",
+      "2026-08-31",
+      "2026-09-29",
+      "2026-10-29",
+      "2026-12-01"
+    ],
+    "EART 2023-1": [
+      "2025-12-01",
+      "2025-12-23",
+      "2026-01-28",
+      "2026-03-03",
+      "2026-03-31",
+      "2026-04-28",
+      "2026-05-28",
+      "2026-06-30",
+      "2026-07-30",
+      "2026-08-31",
+      "2026-09-29",
+      "2026-10-29",
+      "2026-12-01"
+    ],
+    "EART 2024-1": [
+      "2025-12-01",
+      "2025-12-23",
+      "2026-01-28",
+      "2026-03-03",
+      "2026-03-31",
+      "2026-04-28",
+      "2026-05-28",
+      "2026-06-30",
+      "2026-07-30",
+      "2026-08-31",
+      "2026-09-29",
+      "2026-10-29",
+      "2026-12-01"
+    ]
+  },
+  "sdt_valid_control": [
+    0,
+    "==============================================================================\n  SEVERITY-DIVERGENCE TEST \u2014 Secondary-thesis ('Invisible Exit') falsifier\n==============================================================================\n  POSITIVE CONTROL (synthetic \u2014 tests the arithmetic, not the world)\n    [ok ] clean CONFIRM                      dS=+3.00 dF=+0.10 manheim= +0.0%  -> CONFIRM\n    [ok ] clean REFUTE                       dS=+0.10 dF=+2.00 manheim= +0.0%  -> REFUTE\n    [ok ] boundary dS just under CONFIRM     dS=+1.99 dF=+0.10 manheim= +0.0%  -> NO VERDICT\n    [ok ] boundary dF just over CONFIRM      dS=+3.00 dF=+0.51 manheim= +0.0%  -> NO VERDICT\n    [ok ] both move (ambiguous)              dS=+3.00 dF=+2.00 manheim= +0.0%  -> NO VERDICT\n    [ok ] CONFIRM shape but Manheim crash    dS=+3.00 dF=+0.10 manheim= -8.0%  -> NO VERDICT\n    [ok ] REFUTE shape but Manheim rally     dS=+0.10 dF=+2.00 manheim= +8.0%  -> NO VERDICT\n    [ok ] Manheim just inside band           dS=+0.10 dF=+2.00 manheim= +2.9%  -> REFUTE\n    [ok ] Manheim just outside band          dS=+0.10 dF=+2.00 manheim= +3.1%  -> NO VERDICT\n    [ok ] nothing moves                      dS=+0.10 dF=+0.10 manheim= +0.0%  -> NO VERDICT\n  CONTROL: PASS\n\n  Ledger: fixture.tsv   window: 12 month(s)   Manheim YoY: +0.0%\n\n  deal            n       first        last  dSeverity    dFreq   signature\n  EART 2022-2    13  2025-12-01  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n  EART 2022-3    13  2025-12-01  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n  EART 2023-1    13  2025-12-01  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n  EART 2024-1    13  2025-12-01  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n\n  panel mean:   dSeverity +3.00pp    dFrequency +0.00pp    deals=4  window=12mo\n\n  ==========================================================================\n  VERDICT: CONFIRM\n  ==========================================================================\n  severity +3.00pp (>= 2.0) while frequency +0.00pp (<= 0.5) \u2014 loss severity rose without a delinquency precursor\n\n  SCOPE: measures the MECHANISM (collateral-less default) in deep subprime.\n         Does NOT identify the immigrant cohort \u2014 Tricolor's own deals were\n         144A with no public performance data. Do not over-claim a CONFIRM.\n\n"
+  ],
+  "sdt_missing_manheim": [
+    0,
+    "==============================================================================\n  SEVERITY-DIVERGENCE TEST \u2014 Secondary-thesis ('Invisible Exit') falsifier\n==============================================================================\n  POSITIVE CONTROL (synthetic \u2014 tests the arithmetic, not the world)\n    [ok ] clean CONFIRM                      dS=+3.00 dF=+0.10 manheim= +0.0%  -> CONFIRM\n    [ok ] clean REFUTE                       dS=+0.10 dF=+2.00 manheim= +0.0%  -> REFUTE\n    [ok ] boundary dS just under CONFIRM     dS=+1.99 dF=+0.10 manheim= +0.0%  -> NO VERDICT\n    [ok ] boundary dF just over CONFIRM      dS=+3.00 dF=+0.51 manheim= +0.0%  -> NO VERDICT\n    [ok ] both move (ambiguous)              dS=+3.00 dF=+2.00 manheim= +0.0%  -> NO VERDICT\n    [ok ] CONFIRM shape but Manheim crash    dS=+3.00 dF=+0.10 manheim= -8.0%  -> NO VERDICT\n    [ok ] REFUTE shape but Manheim rally     dS=+0.10 dF=+2.00 manheim= +8.0%  -> NO VERDICT\n    [ok ] Manheim just inside band           dS=+0.10 dF=+2.00 manheim= +2.9%  -> REFUTE\n    [ok ] Manheim just outside band          dS=+0.10 dF=+2.00 manheim= +3.1%  -> NO VERDICT\n    [ok ] nothing moves                      dS=+0.10 dF=+0.10 manheim= +0.0%  -> NO VERDICT\n  CONTROL: PASS\n\n  Ledger: fixture.tsv   window: 12 month(s)   Manheim YoY: NOT SUPPLIED\n\n  deal            n       first        last  dSeverity    dFreq   signature\n  EART 2022-2    13  2025-12-01  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n  EART 2022-3    13  2025-12-01  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n  EART 2023-1    13  2025-12-01  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n  EART 2024-1    13  2025-12-01  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n\n  panel mean:   dSeverity +3.00pp    dFrequency +0.00pp    deals=4  window=12mo\n\n  ==========================================================================\n  VERDICT: CONFIRM\n  ==========================================================================\n  severity +3.00pp (>= 2.0) while frequency +0.00pp (<= 0.5) \u2014 loss severity rose without a delinquency precursor\n\n  \u26a0 Manheim YoY was NOT supplied. The verdict above is UNCONTROLLED for the\n    used-vehicle market. Re-run with --manheim <yoy%> before recording it.\n\n  SCOPE: measures the MECHANISM (collateral-less default) in deep subprime.\n         Does NOT identify the immigrant cohort \u2014 Tricolor's own deals were\n         144A with no public performance data. Do not over-claim a CONFIRM.\n\n"
+  ],
+  "sdt_nan_manheim": [
+    0,
+    "==============================================================================\n  SEVERITY-DIVERGENCE TEST \u2014 Secondary-thesis ('Invisible Exit') falsifier\n==============================================================================\n  POSITIVE CONTROL (synthetic \u2014 tests the arithmetic, not the world)\n    [ok ] clean CONFIRM                      dS=+3.00 dF=+0.10 manheim= +0.0%  -> CONFIRM\n    [ok ] clean REFUTE                       dS=+0.10 dF=+2.00 manheim= +0.0%  -> REFUTE\n    [ok ] boundary dS just under CONFIRM     dS=+1.99 dF=+0.10 manheim= +0.0%  -> NO VERDICT\n    [ok ] boundary dF just over CONFIRM      dS=+3.00 dF=+0.51 manheim= +0.0%  -> NO VERDICT\n    [ok ] both move (ambiguous)              dS=+3.00 dF=+2.00 manheim= +0.0%  -> NO VERDICT\n    [ok ] CONFIRM shape but Manheim crash    dS=+3.00 dF=+0.10 manheim= -8.0%  -> NO VERDICT\n    [ok ] REFUTE shape but Manheim rally     dS=+0.10 dF=+2.00 manheim= +8.0%  -> NO VERDICT\n    [ok ] Manheim just inside band           dS=+0.10 dF=+2.00 manheim= +2.9%  -> REFUTE\n    [ok ] Manheim just outside band          dS=+0.10 dF=+2.00 manheim= +3.1%  -> NO VERDICT\n    [ok ] nothing moves                      dS=+0.10 dF=+0.10 manheim= +0.0%  -> NO VERDICT\n  CONTROL: PASS\n\n  Ledger: fixture.tsv   window: 12 month(s)   Manheim YoY: +nan%\n\n  deal            n       first        last  dSeverity    dFreq   signature\n  EART 2022-2    13  2025-12-01  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n  EART 2022-3    13  2025-12-01  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n  EART 2023-1    13  2025-12-01  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n  EART 2024-1    13  2025-12-01  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n\n  panel mean:   dSeverity +3.00pp    dFrequency +0.00pp    deals=4  window=12mo\n\n  ==========================================================================\n  VERDICT: CONFIRM\n  ==========================================================================\n  severity +3.00pp (>= 2.0) while frequency +0.00pp (<= 0.5) \u2014 loss severity rose without a delinquency precursor\n\n  SCOPE: measures the MECHANISM (collateral-less default) in deep subprime.\n         Does NOT identify the immigrant cohort \u2014 Tricolor's own deals were\n         144A with no public performance data. Do not over-claim a CONFIRM.\n\n"
+  ],
+  "sdt_gapped_window": [
+    0,
+    "==============================================================================\n  SEVERITY-DIVERGENCE TEST \u2014 Secondary-thesis ('Invisible Exit') falsifier\n==============================================================================\n  POSITIVE CONTROL (synthetic \u2014 tests the arithmetic, not the world)\n    [ok ] clean CONFIRM                      dS=+3.00 dF=+0.10 manheim= +0.0%  -> CONFIRM\n    [ok ] clean REFUTE                       dS=+0.10 dF=+2.00 manheim= +0.0%  -> REFUTE\n    [ok ] boundary dS just under CONFIRM     dS=+1.99 dF=+0.10 manheim= +0.0%  -> NO VERDICT\n    [ok ] boundary dF just over CONFIRM      dS=+3.00 dF=+0.51 manheim= +0.0%  -> NO VERDICT\n    [ok ] both move (ambiguous)              dS=+3.00 dF=+2.00 manheim= +0.0%  -> NO VERDICT\n    [ok ] CONFIRM shape but Manheim crash    dS=+3.00 dF=+0.10 manheim= -8.0%  -> NO VERDICT\n    [ok ] REFUTE shape but Manheim rally     dS=+0.10 dF=+2.00 manheim= +8.0%  -> NO VERDICT\n    [ok ] Manheim just inside band           dS=+0.10 dF=+2.00 manheim= +2.9%  -> REFUTE\n    [ok ] Manheim just outside band          dS=+0.10 dF=+2.00 manheim= +3.1%  -> NO VERDICT\n    [ok ] nothing moves                      dS=+0.10 dF=+0.10 manheim= +0.0%  -> NO VERDICT\n  CONTROL: PASS\n\n  Ledger: fixture.tsv   window: 12 month(s)   Manheim YoY: +0.0%\n\n  deal            n       first        last  dSeverity    dFreq   signature\n  EART 2022-2    13  2025-09-30  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n  EART 2022-3    13  2025-09-30  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n  EART 2023-1    13  2025-09-30  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n  EART 2024-1    13  2025-09-30  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n\n  panel mean:   dSeverity +3.00pp    dFrequency +0.00pp    deals=4  window=12mo\n\n  ==========================================================================\n  VERDICT: CONFIRM\n  ==========================================================================\n  severity +3.00pp (>= 2.0) while frequency +0.00pp (<= 0.5) \u2014 loss severity rose without a delinquency precursor\n\n  SCOPE: measures the MECHANISM (collateral-less default) in deep subprime.\n         Does NOT identify the immigrant cohort \u2014 Tricolor's own deals were\n         144A with no public performance data. Do not over-claim a CONFIRM.\n\n"
+  ],
+  "sdt_mixed_endpoints": [
+    0,
+    "==============================================================================\n  SEVERITY-DIVERGENCE TEST \u2014 Secondary-thesis ('Invisible Exit') falsifier\n==============================================================================\n  POSITIVE CONTROL (synthetic \u2014 tests the arithmetic, not the world)\n    [ok ] clean CONFIRM                      dS=+3.00 dF=+0.10 manheim= +0.0%  -> CONFIRM\n    [ok ] clean REFUTE                       dS=+0.10 dF=+2.00 manheim= +0.0%  -> REFUTE\n    [ok ] boundary dS just under CONFIRM     dS=+1.99 dF=+0.10 manheim= +0.0%  -> NO VERDICT\n    [ok ] boundary dF just over CONFIRM      dS=+3.00 dF=+0.51 manheim= +0.0%  -> NO VERDICT\n    [ok ] both move (ambiguous)              dS=+3.00 dF=+2.00 manheim= +0.0%  -> NO VERDICT\n    [ok ] CONFIRM shape but Manheim crash    dS=+3.00 dF=+0.10 manheim= -8.0%  -> NO VERDICT\n    [ok ] REFUTE shape but Manheim rally     dS=+0.10 dF=+2.00 manheim= +8.0%  -> NO VERDICT\n    [ok ] Manheim just inside band           dS=+0.10 dF=+2.00 manheim= +2.9%  -> REFUTE\n    [ok ] Manheim just outside band          dS=+0.10 dF=+2.00 manheim= +3.1%  -> NO VERDICT\n    [ok ] nothing moves                      dS=+0.10 dF=+0.10 manheim= +0.0%  -> NO VERDICT\n  CONTROL: PASS\n\n  Ledger: fixture.tsv   window: 12 month(s)   Manheim YoY: +0.0%\n\n  deal            n       first        last  dSeverity    dFreq   signature\n  EART 2022-2    13  2025-12-01  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n  EART 2022-3    13  2025-12-01  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n  EART 2023-1    13  2025-12-01  2026-12-01      +3.00    +0.00   SEVERITY-DIVERGENT\n  EART 2024-1    13  2025-09-28  2026-09-28      +3.00    +0.00   SEVERITY-DIVERGENT\n\n  panel mean:   dSeverity +3.00pp    dFrequency +0.00pp    deals=4  window=12mo\n\n  ==========================================================================\n  VERDICT: CONFIRM\n  ==========================================================================\n  severity +3.00pp (>= 2.0) while frequency +0.00pp (<= 0.5) \u2014 loss severity rose without a delinquency precursor\n\n  SCOPE: measures the MECHANISM (collateral-less default) in deep subprime.\n         Does NOT identify the immigrant cohort \u2014 Tricolor's own deals were\n         144A with no public performance data. Do not over-claim a CONFIRM.\n\n"
+  ],
+  "predictions_missing": [
+    1,
+    "\n========================================================================\n  OTTO Predictions Due \u2014 2026-12-01 21:43  (soon = next 14 days)\n========================================================================\n\n  ERROR: /tmp/cato-otto-review-nf9450xu/thesis/does-not-exist.tsv not found.\n"
+  ],
+  "boot_missing_predictions": [
+    0,
+    "\n########################################################################\n#                          OTTO BOOT SEQUENCE                          #\n#                  Tuesday, December 01, 2026  21:43                 #\n########################################################################\n\n  \u23e9 Skipping price snapshot (--no-price)\n\n  \u23f3 Predictions Due...\n    \u2713 ran cleanly, no alerts\n\n  \u23f3 WINTERKORN Cadence...\n    \u2713 WINTERKORN last ran 2026-11-27 (4 days ago) \u2014 not due (due at 7)\n\n========================================================================\n  BOOT SUMMARY\n========================================================================\n\n  Step                     Status     Time\n  ------------------------------------------\n  \u23e9 Price Snapshot         SKIP    0.0s\n  \u26a0\ufe0f Predictions Due      FINDINGS    0.0s\n  \u2705 WINTERKORN Cadence       OK    0.0s\n\n  Total boot time: 0.0s\n  Date: 2026-12-01 (Tuesday)\n\n  Next: read STATUS.md \u2192 LAST_COMPLETION.md \u2192 MEMORY.md, then report.\n  (Domain intel \u2014 fraud filings, ABS surveillance, bank 8-Ks \u2014 is in-session web/EDGAR work.)\n\n"
+  ]
+}
