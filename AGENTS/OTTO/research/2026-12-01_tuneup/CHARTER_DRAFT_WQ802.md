@@ -1,4 +1,4 @@
-# OTTO charter: draft edit for WILL_QUEUE 802 (NOT APPLIED)
+# OTTO charter: draft edit for WILL_QUEUE 802 — option A APPLIED 2026-12-01 21:3x ET (Will, "Okay A", 21:32 ET), with B1 and m1 to m4
 
 Drafted 2026-12-01 ~21:20 ET, amended 21:2x ET with DAEDALUS's two additions via PROME (task-first order under A; both inbox lanes and the census count under every option) by OTTO (s052) in answer to PROME's charter read (`PROME/reports/2026-12-01_otto-tuneup/CHARTER_READ.md`, B1, B2 and minors). **Nothing here is in `CLAUDE.md`.** OTTO applies it only after Will types his ruling in OTTO's window. All old texts below are copied from the live file at `10ee1e09d9`.
 

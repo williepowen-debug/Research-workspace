@@ -15,6 +15,10 @@ routine content edits. Archive to `archive/` if it grows past ~300 lines (SAM ca
 ---
 
 
+### 2026-12-01 s052 — WQ-802 A applied: inbox drained at every startup; board_log consumption restored (Will typed "Okay A" in OTTO's window, 21:32 ET)
+
+**Trigger:** PROME's charter read of the 12/01 batch (`PROME/reports/2026-12-01_otto-tuneup/CHARTER_READ.md`): B1, the board_log rule lost with the File Structure tree; B2, the 21:07 inbox wording read two ways. **What changed:** line 113 and new boot step 5b (both inbox lanes, counted by `PROME/tools/inbox_census.py`, drained after the session's task, undrained packets named in the hand-off); the specific-task shortcut reconciled with 5b; inbox step 6 "Mark consumed" (board_log row plus the move) and a Doc Ownership row for `board_log.tsv`; minors m1 to m4 from `research/2026-12-01_tuneup/CHARTER_DRAFT_WQ802.md` (dangling pointer, LAST_COMPLETION FOLLOW-UP, STATUS_COLD row and the File Structure sentence scoped, the stricter desk-local pull stop restored). **Boot-impact:** YES: every boot now runs step 5b. **Lessons:** a "pure move" of a descriptive block (the tree) can carry the only statement of a rule; grep a block for "one row per", "must", "only" before retiring it.
+
 ### 2026-12-01 s052 — tune-up pass on DAEDALUS's 17-item plumbing changelist (PROME split, Will's deep-pass ask; charter items on Will's own "yes" 21:07 ET)
 
 **Trigger:** Will asked for OTTO "in top shape tonight"; DAEDALUS proposed 17 items (`AGENTS/DAEDALUS/upgrades/2026-12-01_OTTO_PLUMBING_CHANGELIST.md`), OTTO's dispositions at `AGENTS/DAEDALUS/inbox/2026-12-01_from-OTTO_plumbing-changelist-dispositions.md`; PROME ran two independent reads (`PROME/reports/2026-12-01_otto-tuneup/`).

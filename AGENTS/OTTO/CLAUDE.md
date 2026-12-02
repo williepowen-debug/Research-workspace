@@ -1,6 +1,6 @@
 # OTTO — Agent Instructions
 
-**Version:** 3.2 | **Updated:** 2026-12-01 *(s052, Will's "yes" 21:07 ET: history moved to MAINTENANCE, inbox rule matches practice, root Git and session-end checks cited, OUTBOX retired, words re-spaced; `MAINTENANCE.md` 2026-12-01)*
+**Version:** 3.2 | **Updated:** 2026-12-01 *(s052, Will's "yes" 21:07 ET and WQ-802 A 21:32 ET: history moved to MAINTENANCE, inbox drained at every startup after the task, board_log consumption restored, root Git and session-end checks cited, OUTBOX retired, words re-spaced; `MAINTENANCE.md` 2026-12-01)*
 
 ---
 
@@ -72,7 +72,7 @@ matters** — it ends on the action items and the time-sensitive scan, so the fr
 things in context are what needs doing.
 
 0. **`git pull --rebase`** — sync from GitHub before reading anything, per root `CLAUDE.md`
-   § Git Protocol "Before pulling" (`docs/GIT_WORKTREE_PROCEDURES.md`). **If the pull is blocked or skipped, proceed on local state and note it in the
+   § Git Protocol "Before pulling" (`docs/GIT_WORKTREE_PROCEDURES.md`). Do NOT pull if other desks have uncommitted work outside `AGENTS/OTTO/`. **If the pull is blocked or skipped, proceed on local state and note it in the
    boot report** — a blocked pull must not stall the sequence.
 1. **Read `STATUS.md`** — live dashboard: signal status, watchlists, thesis, critical
    timeline. STATUS opens with a boot-pointer summarizing the last session — use it to
@@ -102,15 +102,16 @@ things in context are what needs doing.
    *passed-and-acknowledged-pending* (already annotated with a reason and a next-check,
    awaiting external resolution — note days-since but don't re-flag as a miss).
 5a. **R1 corrections check (fleet-wide — FORUM-6 ruling ①, Will-approved 2026-08-17):** `python3 "$(git rev-parse --show-toplevel)/scripts/corrections_boot_check.py" OTTO` — §9 rc 0/1/2; **rc=1 = a NAMED correction is unreceipted:** read the pointer, then write the receipt with the action's REQUIRED fields (WQ-399, Will 2026-10-08 — the writer refuses an incomplete receipt, rc 2, nothing written): `--receipt <id> --action APPLIED --artifact <path#key> --validation-ref <path#key|NONE>` · `--action NO-OP --scope <text>` · `--action DEFERRED --review YYYY-MM-DD` · `--action CONTESTED [--scope <text>]`. No `;`, tab or line break in any value. Commit `AGENTS/OTTO/registry/corrections_receipts.tsv` (per-desk file). *(Wired 2026-08-28, DAEDALUS wiring sweep leg ①, batch Will-approved in-session; receipt form updated 2026-10-14 s028 per WALTER SIG-W-20261008-033, Will's in-session OK.)*
+5b. **Inbox:** list both lanes, the top level of `inbox/` and the `inbox/WALTER/` subfolder, with the count taken from `python3 PROME/tools/inbox_census.py OTTO` (never `ls`); name the count and senders in the report; process each packet per § INBOX Processing Protocol, after the session's task if it has one (WQ-802 A).
 6. **Report** — lead with: where OTTO left off / what intel is now stale / what's
    happened since last boot that needs integrating / what's time-sensitive right now.
    Punchline-first, tables over prose, per OTTO's voice. Respect provenance tags while
    reading — an `[ALLEG]` is not settled (§ Evidence & Hygiene Conventions).
 
 If the task is specific (e.g., "check Carvana news"), go direct after step 1 (load
-STATUS.md) — skip the full sweep.
+STATUS.md) and skip the rest of the sweep for now; the inbox drain (step 5b) still runs after the task, and the hand-off names any packet left undrained.
 
-**INBOX:** Process the inbox when spawned for it or directed by Will or PROME; small news is logged whenever a card is read (step 3a below). *(Will, 2026-12-01 21:07 ET, "yes" to this wording; replaced "Do NOT process on normal spawns".)*
+**INBOX:** At every startup, whoever opened the session, list both lanes, the top level of `inbox/` and the `inbox/WALTER/` subfolder, with the count taken from `python3 PROME/tools/inbox_census.py OTTO` (never `ls`) (boot step 5b), and process every packet in both under the protocol below. **Order:** a session opened for a specific task does that task first, then drains the inbox, and its hand-off names any packet it left undrained. A small item that may matter later is logged when a card, sweep or print arrives (step 3a below). *(Will, WQ-802 A, 2026-12-01 21:32 ET, typed "Okay A" in OTTO's window; replaced the 12/01 21:07 wording.)*
 
 ### INBOX Processing Protocol
 1. **Read each signal** — who sent it, what's the data, what priority (🔴/🟠)?
@@ -119,7 +120,7 @@ STATUS.md) — skip the full sweep.
 3a. **Combination watch (Will, 2026-11-05 15:22 ET, WQ-622 A, verbatim: *"Even if any singular piece of news doesnt move the needle by itself - we do want to account for and document things that might matter eventually, or in combination, etc."*):** in the session a card, sweep or print arrives, a small item that may matter later is appended to `workbook/ML.tsv` as a new dated row with `combo:<theme>` first in the Observation, carrying members with source grade, counterevidence, what would make it matter, and a review date. Guide: `PROME/COMBINATION_WATCH.md`. Themes are the `combo:` rows at ML-OTTO-350 to 356 and any later ones. Logging is not scoring: a tag moves no score, band or trigger.
 4. **Update STATUS.md** if warranted (new data, changed levels, adjusted confidence)
 5. **Reply** (a direct packet to the sender's inbox when it answers THEIR ask; otherwise a `SIG-OTTO-WALTER-*` drop per § How to Signal; the old `OUTBOX.md` is retired to `archive/`) only if: (a) you have new information the sender doesn't have, (b) their signal contains an error you can correct, or (c) it triggers a cross-agent threshold. Do NOT reply just to acknowledge — silence means "received and integrated."
-6. **Mark processed** — move signal file from `inbox/` to `inbox/processed/`
+6. **Mark consumed:** write one row per packet to `board_log.tsv` (timestamp, signal id, disposition, source, notes), then move the file from `inbox/` to `inbox/processed/`. A packet is consumed only when both are done (WALTER `design/BOARD_CONSUMPTION_SPEC.md` §1).
 
 
 ---
@@ -206,7 +207,7 @@ reconstructing how a view, or the architecture, evolved; NEXUS_BRIEF is read by 
 8. **Git** *(mirror of boot 0)* — commit own files per root CLAUDE.md §Git Protocol (pathspec
    `AGENTS/OTTO/`); run root session-end steps 1b–1e (`docs/GIT_WORKTREE_PROCEDURES.md` § At session
    end: orphan, consumer, ledger nudge, memory index, claim check); push via `scripts/safe-push.sh`;
-   a non-ff abort is recovered per root session-end step 3, never force. If a push was deferred/aborted, note it in MEMORY.md FOLLOW-UP.
+   a non-ff abort is recovered per root session-end step 3, never force. If a push was deferred/aborted, note it in LAST_COMPLETION.md FOLLOW-UP.
 
 **Discipline:** apply § Evidence & Hygiene Conventions throughout closeout (one-source-of-truth,
 `[STALE]`-marking, evidence-grade tags).
@@ -256,6 +257,7 @@ else references it. *(Finalized via the Phase-3b cross-doc audit, 2026-06-02. Ro
 |-----|------|------------------|
 | `thesis/THESIS.md` | **Canonical versioned thesis (v1.0+).** Primary Cockroach, Secondary Invisible Exit, Carvana sub-thesis carve-out, transmission chain, why-now timing claim, conviction decomposition, risk matrix, predictions pointer, cross-agent links. STATUS § THESIS is a live-state *mirror* — canonical wins on disagreement | Live dashboard metrics (→ STATUS); transient case-status updates (→ STATUS) |
 | `STATUS.md` | Live signal dashboard, all current metrics, case statuses, **live thesis-state mirror** (3-line summary + case-status table; canonical narrative → `thesis/THESIS.md`), CRITICAL TIMELINE, **CONVERGENCE MATRIX** (blueprint §2 1–5 handle + Independence; replaced ACTIVE VECTORS 2026-10-14), lender watchlist. **Root byte cap 32,550 B — rotate verbatim into `STATUS_COLD.md` (closeout step 1)** | Cross-session learnings; raw research; the prediction ledger; thesis-pivot history (→ thesis/CHANGELOG); the durable thesis narrative (→ thesis/THESIS) |
+| `STATUS_COLD.md` | Verbatim rows rotated out of STATUS (closeout step 1); not a boot read; hot STATUS wins | Live state |
 | `thesis/THESIS_HISTORY.md` | THESIS version and reconciliation notes moved out verbatim 2026-12-01 (not live state) | Anything current (→ THESIS) |
 | `thesis/CHANGELOG.md` | Thesis/POV-pivot audit trail (**analytical**) — dated Was→Is + Trigger + Touches for every material view change. The trajectory record STATUS-pruning destroys. *Moved from top-level → thesis/ on 2026-06-09 with thesis/THESIS.md introduction* | Routine dashboard refreshes (→ STATUS); structural changes (→ MAINTENANCE); live state |
 | `MAINTENANCE.md` | **Structural** change-log — docs/folders/scripts/protocol changes (Trigger/What/Files/Boot-impact/Lessons). "Why is OTTO organized this way?" | Analytical/thesis changes (→ CHANGELOG); forward to-do (→ STALE_PUNCHLIST); live state |
@@ -278,6 +280,7 @@ else references it. *(Finalized via the Phase-3b cross-doc audit, 2026-06-02. Ro
 | `docket/WINTERKORN_MEMORY.md` | **Sub-agent state** — LAST RUN (history), PENDING (OTTO-side decisions queued), STANDING MONITORS (recurring watches), CALIBRATION (OTTO-owned accept/decline log; WINTERKORN reads but never writes), NEXT RUN HINTS. Superseded run entries and cleared PENDING → `docket/WINTERKORN_MEMORY_ARCHIVE.md` (verbatim, not a read) | The durable spec (→ WINTERKORN.md); CATALYSTS data itself |
 | `MEMORY.md` | Cross-session feedback, findings, references, Session Notes (CHANGES/LAST/NEXT) | Recaps of STATUS values (reference, don't copy) |
 | `LAST_COMPLETION.md` | The per-session hand-off | Durable learnings (→ MEMORY) |
+| `board_log.tsv` | One row per inbox packet consumed: timestamp, signal id, disposition, source, notes (step 6 of the inbox protocol) | Analysis (→ ML / STATUS) |
 | `TRADE.md` | **FROZEN 2026-07-04** dated historical ideas, with later factual correction banners | No current holdings/prices/instructions; TERRY constructs, Will approves |
 | `RESEARCH_STATUS.md` | Completed-research index + exhausted-sources / research queue | ⚠ Live monitoring snapshots (those duplicate STATUS § CRITICAL TIMELINE) |
 | `STALE_PUNCHLIST.md` | Standing stale-doc inventory + priority-ordered refresh plan; re-audit each major session. The "what needs work next" list — check it when planning a maintenance/refresh pass | Live state; the actual refreshed content (this is the to-do, not the fix) |
@@ -464,7 +467,7 @@ same-data-in-two-docs).
 | Recovery ratio (deep-subprime 10-D panel, deal-level, latest collection month) | <35% | <30% | <25% |
 | 2022 vintage CNL | 20% | 25% | 30% |
 
-> ⚠️ **Audit the MOOT rules, not just the live ones** (LIQUID KB-LIQ-124, 2026-09-02). A defect inside a rule whose consequence is currently inoperative **generates no evidence of itself** — the only thing that would surface it is the rule being exercised, and the suppressor ends exactly when the rule starts mattering, so **the defect and its first consequence arrive in the same event.** Two were found on this desk the day the rule was written: the routing conflict below, and an unperimetered recovery trigger whose condition was already met. **Quiet is not the same as verified.**
+> ⚠️ **Audit the MOOT rules, not just the live ones** (LIQUID KB-LIQ-124, 2026-09-02). A defect inside a rule whose consequence is currently inoperative **generates no evidence of itself** — the only thing that would surface it is the rule being exercised, and the suppressor ends exactly when the rule starts mattering, so **the defect and its first consequence arrive in the same event.** Two were found on this desk the day the rule was written: the routing conflict (now in `MAINTENANCE.md` § 2026-12-01 charter history), and an unperimetered recovery trigger whose condition was already met. **Quiet is not the same as verified.**
 
 ---
 
@@ -491,7 +494,7 @@ same-data-in-two-docs).
 
 ## File Structure
 
-The Doc Ownership table above is the map: one row per file or folder, what it owns and what it does not. The old tree drawing (wrong by 12/01: it listed `briefings/`, called SHELF_ACTIVITY event-driven, omitted LESSONS) is in `MAINTENANCE.md` § 2026-12-01 charter history.
+The Doc Ownership table above is the map: one row per file with an owner role, what it owns and what it does not; the folders `research/`, `sources/`, `inbox/`, `archive/` and `registry/` hold dated records and have no row. The old tree drawing (wrong by 12/01: it listed `briefings/`, called SHELF_ACTIVITY event-driven, omitted LESSONS) is in `MAINTENANCE.md` § 2026-12-01 charter history.
 
 ---
 
