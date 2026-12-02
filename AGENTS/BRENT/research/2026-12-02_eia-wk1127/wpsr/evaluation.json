@@ -1,0 +1,87 @@
+{
+ "data_week": "2026-11-27",
+ "release": "2026-12-02 10:30 ET (EIA schedule)",
+ "capture": "release seen at 2026-12-02 10:30:12 EST (http 200)\ntable1.csv http 200\ntable2.csv http 200\ntable4.csv http 200\ntable9.csv http 200\npsw01.xls http 200\npsw09.xls http 200\nwpsr.csv http 403\neia-retail.xls http 200\nfiles saved 2026-12-02 10:30:14 EST",
+ "BRT31": {
+  "basis": {
+   "file": "psw01.xls",
+   "sheet": "Data 2",
+   "column": 27,
+   "series": "WGFUPUS2",
+   "title": "Weekly U.S. Product Supplied of Finished Motor Gasoline  (Thousand Barrels per Day)"
+  },
+  "current_rows": {
+   "2026-11-27": "8655.0",
+   "2026-11-20": "8714.0",
+   "2026-11-13": "8790.0",
+   "2026-11-06": "8767.0"
+  },
+  "base_rows": {
+   "2025-11-28": "8326.0",
+   "2025-11-21": "8726.0",
+   "2025-11-14": "8528.0",
+   "2025-11-07": "9028.0"
+  },
+  "current_avg": "8731.5",
+  "base_avg": "8652.0",
+  "yoy_pct": "0.918862690707350901525658807212205270500",
+  "qualifying_week_le_-1.5": false,
+  "above_-1.0": true,
+  "revisions_vs_11_25_capture": {},
+  "price_basis": {
+   "file": "eia-retail.xls",
+   "sheet": "Data 3",
+   "column": 1,
+   "series": "EMM_EPMR_PTE_NUS_DPG",
+   "title": "Weekly U.S. Regular All Formulations Retail Gasoline Prices  (Dollars per Gallon)"
+  },
+  "price_current": {
+   "2026-11-30": "3.505"
+  },
+  "price_base": {
+   "2025-12-01": "2.985"
+  },
+  "price_yoy_pct": "17.42043551088777219430485762144053601340",
+  "price_below_20": true,
+  "latest_retail_date": "2026-11-30"
+ },
+ "BRT34": {
+  "basis": {
+   "file": "psw01.xls",
+   "sheet": "Data 1",
+   "column": 10,
+   "series": "WDISTUS1",
+   "title": "Weekly U.S. Ending Stocks of Distillate Fuel Oil  (Thousand Barrels)"
+  },
+  "print": "106809.0",
+  "prior_week": "105616.0",
+  "below_95000": false,
+  "distance_to_line": "11809.0"
+ },
+ "context": {
+  "commercial_crude_WCESTUS1": {
+   "level": "422194.0",
+   "wow": "3288.0"
+  },
+  "SPR_WCSSTUS1": {
+   "level": "270458.0",
+   "wow": "-3007.0"
+  },
+  "total_gasoline_WGTSTUS1": {
+   "level": "218820.0",
+   "wow": "1138.0"
+  }
+ },
+ "sha256": {
+  "capture.txt": "8f40bc203c3f3077f856f3a8dc284478a6338d306aca63e1e9b9ffd4674bb9d2",
+  "eia-retail.xls": "911e85e9508cc6be341ee102a92a2f1b1388de9e1547e4d2f855cf1cfbf1f151",
+  "psw01.xls": "b6efa5955ed9103e10726c373df9cb0145f395a3653dafd55c9e52135eb11860",
+  "psw09.xls": "090cdd03d358df61790abb33bebb31aa91bd4e7524faa4ab927a86f3d7a88e93",
+  "summary.txt": "2c513d127dc94bea3bcb1fd55663530f55f2af5088d2dd7c69d07529cc3ad724",
+  "table1.csv": "8a4ddba23ad593bb1c4442231a059bc8a583389fc8600e94d86d52e1d8ede9c7",
+  "table2.csv": "f71c854b0c3068c1aa9faebe1151a2db25177775d74e8317e46bb52028e83c75",
+  "table4.csv": "98ef2240c914022e7b1f61af3cb846ec070490ae2d62648fe49f0acba0c2213c",
+  "table9.csv": "a23df8b22e0f0b5651a84908a6f96e3836816606643cc0d5cb66c9d22fa36c1a",
+  "wpsr.csv": "70fc674ff32291e76f487638c73c0e6ffb3af44c6648b8e39539a54ee29061d5"
+ }
+}

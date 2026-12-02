@@ -1,3 +1,7 @@
+## 2026-12-02 — BRT-31 resolved NO-VERDICT at window end (week 11/27 print); v5.13 unchanged
+
+Old: BRT-31 OPEN, window-end label pending the week-11/27 print. New: week eight +0.9189% (non-qualifying), price counter 2 of 3, no contamination; NO-VERDICT on the letter, excluded from calibration. No thesis claim changes: the row never fired, and volume through November (8.65–8.8 mb/d) neither confirms nor refutes Phase-2 demand weakening. Same print: SPR 270.458M, lowest weekly level since the series began (8/20/1982 270.455M); BRT-34 fourth print 106,809, 11,809 above its line. Note: research/2026-12-02_eia-wk1127/NOTE.md.
+
 ## 2026-12-01 evening (2) — buffers framing added to the current assessment; unscored forward view revised 55/30/15 → 45/35/20; v5.13 unchanged
 
 Old: forward view built on one driver (the IRGC mine claim) fading or confirming. New: three reported drivers, two of which do not fade on a non-confirmation, so less weight on a fade; and the assessment now states that every buffer is thin at once (SPR lowest since Aug 1982, OPEC+ lever parked, spare 0.01–0.45 mb/d, WTI shorts near the ledger high), so a confirmed loss would transmit harder. Unscored; no row; no gate moved.
