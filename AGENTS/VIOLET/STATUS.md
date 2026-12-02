@@ -1,6 +1,6 @@
 # VIOLET STATUS
 
-**As of:** December 2, 2026 (Wednesday), 15:18 ET (from `date`). Mid-session checkpoint on Will's "go" (15:15 ET); 12/02 close read follows after 16:15 ET. Claude Code, Opus 5.5, desktop.
+**As of:** December 2, 2026 (Wednesday), 15:49 ET (from `date`). Closeout on Will's word (15:47 ET), before the 16:00 close: the 12/02 close read was SKIPPED and carries to the next session. Claude Code, Opus 5.5, desktop.
 - **Close basis:** Cboe History **12/01 complete**: VIX **19.26**, SKEW **152.58** posted, equal to the vendor close; `backfill.py` 12/02 stamped the 12/01 row **SETTLE** (2856 cells agreed, 0 corrected). 12/02 is intraday TICK only.
 - **Credit:** HY first-published **351 [12/01]**, 360 [11/30], 377 [11/25] high [LIQUID owns].
 - **Sources (binding, PROME 11/29 and 11/30):** Cboe delayed-quote endpoint and investing.com are **DISABLED** in my scripts (refused sources; Will's 12/07 list). MOVE reads on yfinance only, UNCORROBORATED.
@@ -90,13 +90,13 @@ Position truth is off-repo (Will and the broker), with the separately dated FORG
 
 ## RESEARCH QUEUE AND OPERATING LIMITS
 
-1. **DONE 12/02:** LOW_VOL confirmed on History, 12/01 SETTLE, cheap-tail 12/01 graded, thesis v4.1.13, HY 351. **Today after 16:15 ET:** 12/02 close read (VIX under 20? VIX9D/VIX into the testimony).
+1. **DONE 12/02:** LOW_VOL confirmed on History, 12/01 SETTLE, cheap-tail 12/01 graded, thesis v4.1.13, HY 351. **SKIPPED (closeout 15:47 ET, before the close): the 12/02 close read** → next session: Cboe History 12/02 (`backfill.py --spot-only`), VIX under 20?, VIX9D/VIX into the 12/03 10:00 ET testimony.
 2. **Thu 12/03 10:00 ET:** Huang Senate Banking testimony (CONFIRMED, VULCAN). **About 12/04:** Nvidia 10-Q (VULCAN owns). Carrier test: VIX9D/VIX over 1.05 on a close.
 3. **12/16:** December expiry (Z6 SOQ) and VIO-PRED-11 resolves (D:L1228); L441 M1:M2 recheck. **12/16 to 12/22:** coiled-spring arming window (SKEW at or over about 151; KB-VIO-418).
 4. **OPEN tool defect (found 11/29):** `implied_corr.py` and `vix_options.py` stamp the wall-clock date on weekend boots, and `implied_corr.py` stamps SETTLE by the clock (12/01 values matched History); need the `thresholds.py` session guard (KB-VIO-395 class). With DAEDALUS 8/17 script ACTIONs (B1).
 5. **Refused sources, disabled 12/01 (PROME packets 11/29, 11/30):** replacements wait for Will's 12/07 list (D:L1237). MOVE is a single weak source until then.
 6. **C2:** validator cannot check ledgers other than KB (SCHEMA has no ledger column): known limitation, workbook README; a schema migration.
 
-**Done this session (12/01):** boot checkpoint 14:18 ET (refused sources disabled, vix_options NaN crash fixed, 11/30 backfilled, inbox 3 → 0, corrections receipted); VULCAN Huang 12/03 confirmation applied and acknowledged; closeout 18:40 ET: 12/01 History read, VX_DAILY row superseded, matrix 33 → 29, MAINTENANCE rotated under its cap, both Artifacts refreshed. Prior session record: `research/2026-11-29_sunday-night/GRADE.md`.
+**Done this session (12/02, boot 10:01 ET to closeout 15:49 ET):** boot (pull refused on other desks' dirty files, fetch 0 behind); 12/01 Cboe History confirmed VIX 19.26 and SKEW 152.58, row SETTLE, cheap-tail 12/01 graded (CANARY_MAP dark ledger cleared); SIG-W-20261202-014 acted (Bilello −46.3% confirmed, rank 2, KB-VIO-417); PROME packet 12/02: `test_wq719_exemption.py` renamed `check_…`, T4/T5 re-keyed, guard verified, no regression; HY 351, convergence 29 → 28; coiled-spring check (KB-VIO-418) and TERRY packet; thesis v4.1.13; MOVE source text corrected in 3 docs and one script label; both Artifacts refreshed (cheat-sheet v21-22, Operating Picture v23). Prior session record: STATUS at `7949f10c92`.
 
-**Persistence / coordination (12/01):** commit by exact path; push via safe-push.
+**Persistence / coordination (12/02):** commit by exact path; push via safe-push.

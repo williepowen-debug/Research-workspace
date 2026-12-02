@@ -3,7 +3,7 @@
 **Status:** 🟠 **REGIME SHIFT CONFIRMED on Cboe History: VIX 19.26 [12/01], RISING_VOL → LOW_VOL.** Credit confirms the fade: HY 351 [12/01]. Tails stay bid (SKEW 152.58).
 **Domain:** Volatility term structure, tail pricing and credit-to-vol timing.
 **Thesis version:** v4.1.13 (12/02). No live gate moved.
-**As of:** 2026-12-02 15:19 ET (from `date`) | **STATUS commit:** `same-commit`.
+**As of:** 2026-12-02 15:19 ET (from `date`) | **STATUS commit:** `f314a25e2d`.
 Canonical numbers: [STATUS](STATUS.md). KB-VIO-417, KB-VIO-418.
 
 ## CROSS-DOMAIN
