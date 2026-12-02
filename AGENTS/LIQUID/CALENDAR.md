@@ -14,7 +14,7 @@ Swap-line tool/letter WITHHELD; ETF issuer histories recoveredOctober14. Prior f
 | 2026-08-03 | CRWV $2.6B DDTL final allocation -- did it CLEAR, get cut, or get pulled? | ESTIMATED: exact criteria/outcome/source limits in machine row |
 | 2026-08-14 | Q2 10-Q cycle (FSK/OBDC/broader BDC marks) | modeled: exact criteria/outcome/source limits in machine row |
 | 2026-08-24 | ✅ GRADED 2026-11-29 (97 days late) DECOUPLING-TOWARD-VOL — DECOUPLING Test B grades — 10-session fresh-extreme race (VIX vs HY) | CONFIRMED: exact criteria/outcome/source limits in machine row |
-| 2026-08-26 | OPEN, OVERDUE (window closed 8/26; not graded) — DECOUPLING Test C closes — AI-credit leg on the 8/12 CPI | CONFIRMED: exact criteria/outcome/source limits in machine row |
+| 2026-08-26 | ✅ CLOSED UNGRADED 2026-12-02, OVERTAKEN by GATE-LIQ-069 L4 and the RED BB test (DOCKET L19) — DECOUPLING Test C closes — AI-credit leg on the 8/12 CPI | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-08-26 | 5Y Treasury auction — KB-BND-092 basis-trade adjudication test | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-08-28 | GATE-LIQ-076 review_by — dealer-positioning amplification conjunction (3-leg, 2-of-3 fire) | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-08-28 | T6 LAST GRADEABLE DATA — 30Y benign-bucket (Option C, Will-ruled 8/21) | CONFIRMED: exact criteria/outcome/source limits in machine row |
@@ -38,7 +38,7 @@ Swap-line tool/letter WITHHELD; ETF issuer histories recoveredOctober14. Prior f
 | 2026-10-16 | ✅ RESOLVED S2 (graded 2026-10-16 16:2x ET, both lists) — LIQ-07 S1/S2 branch VERDICT (trigger fired 9/30) — funding look-forward closes | TEST_WINDOW: exact criteria/outcome/source limits in machine row |
 | 2026-10-16 | ✅ READ 2026-10-16 (aggregate; country flows → ZHAO L405) — August TIC release — Japan and Cayman UST holdings check | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-11-04 | Treasury long-end buyback program ENDS (refunding quarter close) | CONFIRMED: exact criteria/outcome/source limits in machine row |
-| 2026-12-04 | GATE-LIQ-076 review (owner-recommended 12/02; PROME sets review_by) — VIXCLS 12/01 (W3: MOVE 90.55 VIOLET-recorded, VIX witness 19.26), W2 as-of 11/25, W1 as-of 12/01 (CFTC Fri 12/04 about 15:30 ET); the re-arm completed end of 11/30 on graded legs, so a new 2-of-3 owes a write-up | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
+| 2026-12-04 | GATE-LIQ-076 review (owner-recommended 12/02; PROME sets review_by) — W3 MET 12/01 (graded 12/02; first leg of the 12/01 to 12/14 window), W2 as-of 11/25, W1 as-of 12/01 (CFTC Fri 12/04 about 15:30 ET); the re-arm completed end of 11/30 on graded legs, so a new 2-of-3 owes a write-up | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
 | 2026-12-04 | GATE-LIQ-069 review (owner-recommended 12/02; PROME sets review_by) — the 12/01, 12/02 and 12/03 ICE cells and sessions; L2 CoreWeave 5Y from the 12/02 and 12/03 DTCC files | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
 | 2026-12-31 | Warsh Balance-Sheet Policy review outcome | modeled: exact criteria/outcome/source limits in machine row |
 | 2026-12-31 | NAIC CLO RBC charges BITE (insurer capital treatment) | EST: exact criteria/outcome/source limits in machine row |
