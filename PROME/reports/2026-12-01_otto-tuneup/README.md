@@ -13,4 +13,6 @@ Rulings: WILL_QUEUE 801 A (Will reads the Tricolor docket by hand; Verita blocks
 
 Open, carried by DOCKET (find the rows by their titles): "OTTO — TUNE-UP RESIDUE" (the second charter edit, PREDICTIONS.tsv and CATALYSTS.tsv over one read, the 12/04 WINTERKORN brief must forbid Verita requests) and "OTTO — THE READ OF THE 29 CLOSURES". Tool-side items from OTTO's later fresh-context audit: `PROME/reports/2026-12-01_boot-tool-wording/BANNER_READ.md` and the DAEDALUS row.
 
+One list of everything still open, merging DAEDALUS's items, the read of the 29 and CATO's review of the same evening (`AGENTS/CATO/runs/2026-12-01_2142_otto-architecture-review.md`): `ONE_LIST.md`; OTTO dispositions it (packet `AGENTS/OTTO/inbox/2026-12-01_from-PROME_one-list-three-reviews-ACTION.md`).
+
 Not tested by anyone tonight: OTTO's data currency. Its own boot account (10-D panel current through October, no forecast overdue) stands unverified.
