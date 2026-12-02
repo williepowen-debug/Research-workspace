@@ -1,3 +1,7 @@
+## 2026-12-02 afternoon — current assessment refreshed; unscored forward view revised 45/35/20 → 35/45/20; v5.13 unchanged
+
+Old: 45% give back at least half the 12/01 gain by 12/05, 35% hold mid-$90s, 20% test $100. New: 35 / 45 / 20. Reason: the premium held a second session (BZG27 95.28 at 15:39 ET vs the 94.79 settle) while drivers added (Hormuz LNG-carrier strike, Gulf embassy alerts, Ghawar heat with no statement); the near spread is still flat, so it remains a premium, not scarcity. Added: the SPR delivery remainder (about 27M) and the 2027 return as a Phase-2 cushion. No gate, line, card or prediction moves.
+
 ## 2026-12-02 — BRT-31 resolved NO-VERDICT at window end (week 11/27 print); v5.13 unchanged
 
 Old: BRT-31 OPEN, window-end label pending the week-11/27 print. New: week eight +0.9189% (non-qualifying), price counter 2 of 3, no contamination; NO-VERDICT on the letter, excluded from calibration. No thesis claim changes: the row never fired, and volume through November (8.65–8.8 mb/d) neither confirms nor refutes Phase-2 demand weakening. Same print: SPR 270.458M, lowest weekly level since the series began (8/20/1982 270.455M); BRT-34 fourth print 106,809, 11,809 above its line. Note: research/2026-12-02_eia-wk1127/NOTE.md.
