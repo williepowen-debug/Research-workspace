@@ -59,8 +59,8 @@
 
 | Link | Instrument | Amount | Date, basis | Recourse / guarantee, to whom | Leg owner | Source |
 |---|---|---|---|---|---|---|
-| Nvidia guarantees, total | Maximum gross exposure | $118.0B at 10/25 (from $108,529M baseline) | 8-K Ex 99.2, 11/17 | THIRD-PARTY GUARANTEE by Nvidia | VULCAN (VULCAN-17) | KB-454 |
-| — of which SB Energy | Credit support guarantees | $105.0B | same | Nvidia for SB Energy | VULCAN | KB-454 |
+| Nvidia guarantees, total | Maximum gross exposure (a CAP, not drawn) | $118.0B cap at 10/25 (from $108,529M baseline); amount drawn or outstanding UNKNOWN | 8-K Ex 99.2, 11/17 | THIRD-PARTY GUARANTEE by Nvidia | VULCAN (VULCAN-17) | KB-454 |
+| — of which SB Energy | Credit support guarantees | $105.0B cap; drawn UNKNOWN | same | Nvidia for SB Energy | VULCAN | KB-454 |
 | — of which neocloud land, power and shell | Guarantees | $3.5B | same | Nvidia for neoclouds (named UNKNOWN) | VULCAN | KB-454 |
 | — of which power and systems | Credit support | $9.5B (new line) | same | Nvidia; counterparty UNKNOWN | VULCAN | KB-454 |
 | Wall Street $500B chip-financing pledge | MoUs | $0 disbursed reported in three months (titles); MoUs not definitive | 11/19 | — | VULCAN | KB-466 |
@@ -80,7 +80,7 @@
 ## Where it could break first — WORKING HYPOTHESIS, to test Friday
 
 1. **Developers and the thinnest neoclouds (Tier 5, then Tier 3)** depend on deals clearing; both S5 events so far sit here (Firmus, Volta). Thursday's CoreWeave loan is the live test.
-2. **Nvidia's guarantee book (Tier 4)** is the bridge that lets risk travel UP from developers to the largest index weight: a developer default becomes an Nvidia exposure. SB Energy is 89% of it ($105.0B of $118.0B), so one counterparty dominates.
+2. **Nvidia's guarantee book (Tier 4)** is the bridge that lets risk travel UP from developers to the largest index weight: a developer default becomes an Nvidia exposure. SB Energy is 89% of the CAP ($105.0B of $118.0B, both maximum exposures, not drawn amounts), so one counterparty dominates the ceiling; what is actually drawn is UNKNOWN.
 3. **Payers (Tier 1)** have the most room (Aaa bonds inside talk, 0.75% converts) but run a free-cash gap (−$169.6B 2026E, mixed basis) they are now funding with debt.
 4. **The labs (Tier 0)** are the root: every lower link assumes their revenue. OpenAI's downsized round is the first sign the root is being priced.
 

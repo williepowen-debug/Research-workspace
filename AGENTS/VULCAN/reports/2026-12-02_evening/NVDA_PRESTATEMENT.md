@@ -50,3 +50,11 @@ Payer means are my arithmetic. 11/25 at the close is far milder than its 09:32 E
 **When it stops being contained (a reading, not a trigger):** a supplier-led break becomes my systemic problem only when it reaches (i) the payers' capex (S1's existing capex-cut branch), or (ii) neocloud and developer financing (S5's existing letters: a +150bp flex, a PULLED deal, or failed collateral), or (iii) credit broadly (LIQUID's spread tells). Until one of those moves, a supplier-led break is an index-weight event that the S1 bands correctly ignore and the cross-domain brief should name. That is the reason no new trigger is proposed: the three escalation paths already have owners and letters.
 
 **What would change this reading:** a supplier-led day on which RSP LOSES to SPY (the break dragging the broad market, not just the leaders), or HYG at or below −0.5% on the same day. Either would mean the 11/20 pattern no longer describes how the break transmits.
+
+## Clarification 2026-12-02 22:55:54Z (17:55 ET), still BEFORE the 10-Q (not on EDGAR at that time), on PROME's wording note
+
+The text above stands as committed (027cc67f4d); this note narrows how it is read and is binding at the Friday grade.
+
+- **Signature item 1 (supplier tier falls far more than payers) held on TWO of the three reference days, not three:** 11/20 (−7.12 pp) and 11/24 (−6.98 pp). At the 11/25 CLOSE the gap was only −0.48 pp; 11/25 met item 1 at the OPEN only (SMH −6.26% vs payers −2.3% to −5.5% at 09:32 ET [KB-479]) and recovered through the day. My memo to PROME of this evening said "11/20, 11/24 and 11/25" for item 1; that was wrong.
+- **Signature item 2 (equal weight beats cap weight) held on all three closes** (+1.66, +1.03, +1.12 pp); item 4 (HYG within ±0.3%) also held on all three.
+- **So the reference pattern is: items 1 to 4 together on 11/20 and 11/24; 11/25 is a faded case (items 2 to 4 at the close, item 1 only intraday).** Friday's sizing is graded against that, not against a three-day item 1.
