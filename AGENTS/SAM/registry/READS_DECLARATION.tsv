@@ -12,7 +12,7 @@ READ	SAM	AGENTS/SAM/thesis/timeline/TIMELINE.md	scoped	SAM:BOOT-4	SAM	2026-12-02
 READ	SAM	AGENTS/SAM/MEMORY.md	whole	SAM:BOOT-5	SAM	2026-12-02	Must stay under 32,550 B; never read partially (tail is the handoff).
 READ	SAM	AGENTS/SAM/thesis/PREDICTIONS.tsv	summary	SAM:BOOT-6	SAM	2026-12-02	boot.py --predictions derives the OPEN set and prints terms; the calibration preamble is read scoped before writing a new prediction. Never whole.
 READ	SAM	AGENTS/SAM/workbook/*.tsv (script ledgers)	summary	SAM:BOOT-7	SAM	2026-12-02	boot.py runs the market scripts; each emits a bounded summary; ledgers never enter context whole.
-READ	SAM	registry/CORRECTIONS.tsv	summary	SAM:BOOT-7a	SAM	2026-12-02	scripts/corrections_boot_check.py SAM prints only unreceipted named corrections.
+READ	SAM	AGENTS/WALTER/registry/CORRECTIONS.tsv	summary	SAM:BOOT-7a	SAM	2026-12-02	scripts/corrections_boot_check.py SAM prints only unreceipted named corrections.
 READ	SAM	AGENTS/SAM/inbox/WALTER/*.md	whole	SAM:BOOT inbox lane 1 conditional	SAM	2026-12-02	Each card whose signal_id is absent from board_log.tsv column 2.
 READ	SAM	AGENTS/SAM/board_log.tsv	grep	SAM:BOOT inbox lane 1	SAM	2026-12-02	rg -n -F <signal_id>; never whole.
 READ	SAM	AGENTS/SAM/inbox/MSG-*.md	whole	SAM:BOOT inbox lane 2 conditional	SAM	2026-12-02	Direct Messaging v1 messages addressed to SAM, after validate.py.
