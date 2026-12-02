@@ -1,0 +1,66 @@
+section	claim	path	line	quote
+1	Domain line	AGENTS/ZHAO/CLAUDE.md	3	China macro — property crisis, PBOC policy, capital flows
+1	Korea in scope	AGENTS/ZHAO/CLAUDE.md	85	Korea crisis / UST anchor (USD/KRW, BoK, NPS, KOSPI contagion)
+1	Role and primary links	AGENTS/ZHAO/CLAUDE.md	6	Tracks China dynamics that transmit to U.S. markets.
+1	ROSTER domain line	PROME/ROSTER.md	79	| ZHAO | China macro — UST demand / capital flows / Korea |
+1	Cadence WEEKLY in ROSTER	PROME/ROSTER.md	255	| ZHAO | `WEEKLY` | ZHAO, 2026-09-30
+1	CGB clearing is BOND	AGENTS/ZHAO/CLAUDE.md	5	*"How is the CGB market clearing"*
+1	Single firms belong to VULCAN	AGENTS/ZHAO/CLAUDE.md	97	Company-level semiconductor capacity / bit output / node mix
+1	No book, re-arm rule	AGENTS/ZHAO/TRADE.md	1	unfreeze only when TERRY carries a card whose primary rationale cites
+1	FILES row: research/signal, no book	AGENTS/ZHAO/CLAUDE.md	260	ZHAO is research/signal, no book.
+1	Dated PROME memo delivery	AGENTS/ZHAO/CLAUDE.md	55	write `PROME/inbox/{YYYY-MM-DD}_from-ZHAO_{slug}.md`
+2	CLAUDE.md size	AGENTS/ZHAO/CLAUDE.md	0	BYTES=32796
+2	STATUS.md size	AGENTS/ZHAO/STATUS.md	0	BYTES=26334
+2	NEXUS_BRIEF size	AGENTS/ZHAO/NEXUS_BRIEF.md	0	BYTES=20163
+2	boot.py size	AGENTS/ZHAO/scripts/boot.py	0	BYTES=24705
+2	PREDICTIONS size	AGENTS/ZHAO/workbook/PREDICTIONS.tsv	0	BYTES=75324
+2	VX size	AGENTS/ZHAO/workbook/VX.tsv	0	BYTES=66037
+2	Charter ceiling 50,000 B	AGENTS/ZHAO/CLAUDE.md	49	this charter under root's **50,000 B** desk-charter ceiling
+2	Rotations 1 to 16 listed	AGENTS/ZHAO/STATUS.md	8	**#16 `…_20261202.md` (§ⓐ–ⓓ)**
+2	CATALYSTS is source of truth	AGENTS/ZHAO/docket/README.md	5	Source of truth for ZHAO's dated events.
+3	Overall Status 29/60	AGENTS/ZHAO/STATUS.md	6	**Overall Status:** 🟠 ELEVATED — **29/60**
+3	Total computed from rows	AGENTS/ZHAO/STATUS.md	94	5+1+2+2+5+3+1+1+4+1+2+2 = **29** across 12 vectors
+3	Matrix total lives in STATUS only	AGENTS/ZHAO/CLAUDE.md	193	The total lives in STATUS.md ONLY
+3	Kill letter re-specified 10/29	AGENTS/ZHAO/STATUS.md	106	**The kill letter — RE-SPECIFIED 2026-10-29
+3	Doctrine wording	AGENTS/ZHAO/CLAUDE.md	174	Use **"SAFE-reported Treasury-line reduction."**
+3	Anchor_Type cell on new rows	AGENTS/ZHAO/workbook/PREDICTIONS.tsv	26	fixed calendar window
+3	ZHA-01 OPEN	AGENTS/ZHAO/workbook/PREDICTIONS.tsv	2	USD/CNY breaks 7.30
+3	ZHA-05 STUCK row	AGENTS/ZHAO/workbook/PREDICTIONS.tsv	6	Regional bank NPL >12% (any province)
+3	ZHA-06 OPEN	AGENTS/ZHAO/workbook/PREDICTIONS.tsv	7	>250 small banks consolidated in 2026
+3	ZHA-07 OPEN	AGENTS/ZHAO/workbook/PREDICTIONS.tsv	8	Liquidity crunch forcing UST sales (again)
+3	ZHA-10 OPEN	AGENTS/ZHAO/workbook/PREDICTIONS.tsv	11	Yuan oil settlement (petro-yuan) >$5B cumulative
+3	ZHA-25 OPEN	AGENTS/ZHAO/workbook/PREDICTIONS.tsv	26	HKMA daily-figures-interbank-liquidity market_activities
+3	ZHA-26 OPEN	AGENTS/ZHAO/workbook/PREDICTIONS.tsv	27	the PBOC lowers the overnight reverse repo operating rate
+3	ZHA-27 OPEN	AGENTS/ZHAO/workbook/PREDICTIONS.tsv	28	Vanke's 22 Vanke MTN004 (RMB 1.199B, due 2026-12-15)
+3	Outbox for PROME to route	AGENTS/ZHAO/CLAUDE.md	214	list the proposed route for PROME rather than delivering it yourself
+3b	Updated stamp	AGENTS/ZHAO/STATUS.md	3	**Updated:** 2026-12-02 15:58 ET
+3b	Korea tripwire fired form	AGENTS/ZHAO/STATUS.md	114	**Korea KRW <1,450 FIRED 8/12, graded 8/21**
+3b	Belgium leg retired form	AGENTS/ZHAO/STATUS.md	108	Belgium leg RETIRED 2026-10-29
+3b	RESPEC stamp	AGENTS/ZHAO/reports/2026-10-29_RESPEC_belgium-kill-leg_and_V6-V9-two-directional.md	1	(2026-10-29, Will-approved desk sweep step 4)
+3b	Belgium rules tested	AGENTS/ZHAO/CLAUDE.md	145	interpretation rules below were TESTED 2026-08-21
+3b	Reinstatement rule	AGENTS/ZHAO/CLAUDE.md	155	Reinstate the migration reading only if rho < −0.5 on a rolling 24m window
+3b	Rotation refuted	AGENTS/ZHAO/CLAUDE.md	177	**🔴 REFUTED 2026-08-21 by direct measurement.**
+3b	Pre-registration stamp	AGENTS/ZHAO/reports/2026-12-02_PREREGISTRATION_vanke-vote_credit-spreads_october-tic.md	3	**Registered 2026-12-02 15:56 ET (by `date`) by ZHAO
+4	Read-cap rule and 50,000 B	AGENTS/ZHAO/CLAUDE.md	49	READ-CAP IS THE BINDING CONSTRAINT, NOT THE LINE COUNT
+4	Stale PREDICTIONS label	AGENTS/ZHAO/STATUS.md	133	## PREDICTIONS (status Nov 29 evening)
+4	ZHA-27 in the table	AGENTS/ZHAO/STATUS.md	145	Vanke 22 MTN004 in declared default by 12/31
+4	_read_tsv no comment skip	AGENTS/ZHAO/scripts/boot.py	102	body = [r.split("\t") for r in rows[1:] if r.strip()]
+4	Vector 10 stale	AGENTS/ZHAO/STATUS.md	89	**[STALE] BRENT/HAWK Jul 4**
+4	FILES row line cap	AGENTS/ZHAO/CLAUDE.md	253	Live dashboard — ≤250 lines.
+4	Retired framing gone from role line	AGENTS/ZHAO/CLAUDE.md	6	SAFE-reported Treasury-line selling, FOI demand hole
+4	NEXUS domain line	AGENTS/ZHAO/NEXUS_BRIEF.md	4	SAFE-reported Treasury-line selling (Belgium proxy falsified 8/21)
+4	Git exception follows root	AGENTS/ZHAO/CLAUDE.md	241	commit and push per root closeout, unless an explicit coordinator handoff
+5	venv requirement	AGENTS/ZHAO/CLAUDE.md	30	use `.venv/bin/python`, **NOT** system `python3`
+5	TIC parse from 1.02 Source	AGENTS/ZHAO/scripts/boot.py	349	china = next((r for r in body if r and r[0] == "VX-ZHAO-1.02"), None)
+5	1.02 Source cell format	AGENTS/ZHAO/workbook/VX.tsv	3	TIC Sep 2026 slt_table3.txt (Treasury)
+5	Schema read before KB write	AGENTS/ZHAO/CLAUDE.md	32	read `workbook/SCHEMA.tsv`
+5	Retired rule kept	AGENTS/ZHAO/CLAUDE.md	157	RETIRED RULE — DEAD RECORD, kept deliberately
+5	Do not apply retired rule	AGENTS/ZHAO/CLAUDE.md	165	**⛔ DO NOT APPLY THE ABOVE.**
+5	No live magnitude in charter	AGENTS/ZHAO/CLAUDE.md	182	NO LIVE MAGNITUDE IS HARDCODED HERE, deliberately.
+5	Confidence trail	AGENTS/ZHAO/workbook/PREDICTIONS.tsv	2	18% [2026-08-21] (was 25% [2026-07-04]
+5	LEDGER_GLOB catalysts	AGENTS/ZHAO/workbook/LEDGER_GLOB	8	docket/CATALYSTS.tsv
+5	One reader over three registries	AGENTS/ZHAO/scripts/catalyst_countdown.py	3	ONE READER over ZHAO's THREE dated-event registries
+5	NEXUS rewrite only on change	AGENTS/ZHAO/CLAUDE.md	38	rewrite and commit it at closeout only when a figure, threshold
+5	Brief fold is last write	AGENTS/ZHAO/CLAUDE.md	54	the brief fold is the session's LAST write-back
+6	Overall Status line	AGENTS/ZHAO/STATUS.md	6	Thesis kill re-specified 10/29
+6	Proxy rho row	AGENTS/ZHAO/STATUS.md	37	PROXY STILL FALSIFIED

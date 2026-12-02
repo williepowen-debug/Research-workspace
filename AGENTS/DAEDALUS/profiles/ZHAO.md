@@ -1,91 +1,131 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L4/H. Trigger: AMBIGUOUS (date not fired, due November 28; content fired only on a literal reading); bounded delta owed and the trigger to be reworded. Detail: `runs/2026-11-16_PR10/reader_D1.md` § ZHAO (e).
-
-> **Δ 2026-11-02 — bounded Production Review through 3b336483d.** Read this body with the current ZHAO row in `runs/2026-11-02_PRODUCTION_REVIEW_READER_A.md` § Additional registered perimeter / Compact per-desk findings and `upgrades/PRODUCTION_REVIEW_2026-11-02.md`. Named current facts there supersede prior delta claims; coverage limits and fired-trigger dispositions travel with them. Whole-profile vintage and body below are unchanged. Further structural work requires the existing firming touch; November 4 remains the post-cutoff review checkpoint.
-
 # Agent Profile — ZHAO
 
-> **BOUNDED DELTA 2026-10-21:** named date/event triggers not established as fired on the inspected legs; this is not all-content clearance. Current verified delta: ZHA-18 NO, branch B, graded 10/16; old ungraded claim refuted. GACC August reconciliation and SAFE August reserves/gold remain owed. Reading A branch 2 PASS: TRADE freeze explicitly lasts until a concrete position re-emerges. Profile was wholly refreshed 10/14; do not carry September stale-body claim. Source/evidence: `upgrades/PRODUCTION_REVIEW_2026-10-21.md` and its named reader companion. This annotation supersedes conflicting current-state claims below only on these inspected facts; no whole-profile refresh or grade change is established by the annotation.
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-**Built by:** DAEDALUS · **Body vintage: 2026-10-14** · **Body:** 2026-07-04 · refreshed 2026-09-05 · **WHOLE refresh 2026-10-14** (queue slot 10/12, done +2d)
-**Method:** Mode-A fan-out, 2 readers over 2 clusters (R1 operating layer · R2 evidence + consumption), synthesized here. Raw tables, ranked route lists and every not-read limit live in `runs/2026-10-14_ZHAO_PROFILE_READER_REPORTS.md` (index → R1, R2). Prior body verbatim: `profiles/_prior/ZHAO_2026-09-05.md`.
-**Staleness:** refresh at the next post-TIC session that changes the matrix, or >45d → checkpoint **2026-11-28**.
-
-> **Grade input for PR#8 (10/15): L4 holds under ratified READING A, on route 2 with a weak condition; route 3 passes in substance.** Detail and the one fix that makes it robust in §6. No promotion or demotion is made by this profile.
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `CLAUDE.md`, `STATUS.md` · by head and structure: `TRADE.md`, `LAST_COMPLETION.md`, `NEXUS_BRIEF.md`, `board_log.tsv`, `workbook/PREDICTIONS.tsv` (header, every Status cell, open and stuck rows), `workbook/{VX,FLOW,KB,SCHEMA}.tsv` (header, row counts, line endings), `workbook/LEDGER_GLOB`, `docket/CATALYSTS.tsv` and `docket/README.md`, `scripts/boot.py` (docstring, `_read_tsv`, TIC watch, verdict layer), `scripts/catalyst_countdown.py` and `scripts/test_pboc_omo.py` (docstrings only), five `reports/` files (2026-10-29 RESPEC and DESK_SWEEP, 2026-11-06 two pre-registrations, 2026-12-02 pre-registration), `PROME/ROSTER.md` ZHAO rows, `PROME/registry/READS.tsv` (grep) · listed only: `archive/`, `sources/`, `inbox/`, `outbox/`, `registry/`, the rest of `reports/`.
+**Staleness:** refresh when ANY fires — (T1) the charter's `## ` section list changes · (T2) the SPAWN PROTOCOL step set changes (today: 1 inbox triage, 1b boot.py, 2 STATUS, 3 SCHEMA, 3b VOCABULARIES, 3c corrections check, 4 to 7 execute and write back) · (T3) `TRADE.md` loses its RE-ARM first line, `LAST_COMPLETION.md` loses its FROZEN banner, or a `VX_HISTORY` file reappears under `workbook/` · (T4) STATUS loses `## CONVERGENCE MATRIX`, `## EXIT RULES` or `## PREDICTIONS`, or the PREDICTIONS.tsv header changes · day clock: 60 days.
+*Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && R=${REV:-HEAD} Z=AGENTS/ZHAO && echo "T1 $(git show $R:$Z/CLAUDE.md | grep '^## ' | cut -c4-24 | tr '\n' '|')" && echo "T2 $(git show $R:$Z/CLAUDE.md | sed -n '/^## SPAWN PROTOCOL/,/^## CLOSEOUT/p' | grep -oE '^[0-9]+[a-c]?\. \*\*[^*]{0,24}' | tr '\n' '|')" && echo "T3 $(for f in TRADE.md LAST_COMPLETION.md; do git show $R:$Z/$f | head -1 | cut -c1-30; done | tr '\n' '|') vxhist_in_workbook=$(git ls-tree -r --name-only $R $Z/workbook | grep -c VX_HISTORY)" && echo "T4 status_sections=$(git show $R:$Z/STATUS.md | grep -cE '^## (CONVERGENCE MATRIX|EXIT RULES|PREDICTIONS)') pred=$(git show $R:$Z/workbook/PREDICTIONS.tsv | head -1 | tr '\t' ',')"`
+*Values at cutoff:* T1 = 14 headings, IDENTITY through FILES · T2 = 1, 1b, 2, 3, 3b, 3c, 4, 5, 6, 7 · T3 = RE-ARM RULE, FROZEN 2026-09-17, vxhist_in_workbook=0 · T4 = 3, `Pred_ID,Date_Made,Prediction,Confidence,Timeframe,Resolve_By,Anchor_Type,Status,Date_Resolved,Outcome,Invalidation,Notes`.
 
 ---
 
 ## 1. Identity
-China macro through the U.S.-market lens — **UST demand / capital flows / Korea**. Market class, ACTIVE, **CADENCE WEEKLY** (declared to PROME 9/30, WQ-295; board_log.tsv:12 — ⚠️ not written in CLAUDE.md). Research/signal desk with **no position by design** — stated in NEXUS_BRIEF.md:5 and OPEN_THREADS:3, ⚠️ not in the charter. `TRADE.md` FROZEN 2026-07-04 with an unfreeze condition (§6).
-Signature asset: the **Belgium (Euroclear) direction-discriminator METHOD** — the proxy it validated is falsified by ZHAO itself (rho +0.067, n=42, STATUS.md:39; VX-1.09).
 
-## 2. State (2026-10-14)
-| | |
+| Field | Value | Evidence |
+|---|---|---|
+| Domain | China macro: property, PBOC, capital flows, trade war, HK peg, LGFV, Taiwan (economic), China sovereign yields; also India oil imports and Korea (USD/KRW, BoK, NPS, KOSPI) | CLAUDE:3, :78-85 |
+| Class | Market (FLEET_MAP row, L4/H); ROSTER: active, "China macro — UST demand / capital flows / Korea" | FLEET_MAP `ZHAO` row; ROSTER:79 |
+| Cadence | `WEEKLY`, declared by ZHAO 2026-09-30, recorded in ROSTER only; the charter carries no cadence | ROSTER:255 |
+| Role in chain | China dynamics that transmit to U.S. markets; primary links LIQUID, SAM, HAWK | CLAUDE:6 |
+| Not owned | Japan (SAM), Europe (HANS), U.S. Treasury mechanics (LIQUID), military (HAWK), oil price (HAWK/BRENT), CGB market clearing (BOND), single Chinese firms' capacity (VULCAN) | CLAUDE:5, :88-92, :97-98 |
+| Position surface | none: research/signal, no book; TRADE.md frozen under a re-arm rule | TRADE:1; CLAUDE:260 |
+| Delivery | dated memo `PROME/inbox/{date}_from-ZHAO_{slug}.md` with a COMPLETION block; `LAST_COMPLETION.md` frozen; outbox packets for PROME to route | CLAUDE:55, :214 |
+
+## 2. File anatomy (tracked at `46bee4f26c`: 384 files, 2,568,005 B)
+
+| Folder | Files | Bytes | Role |
+|---|---:|---:|---|
+| (root) | 6 | 124,307 | charter, STATUS, NEXUS_BRIEF, TRADE (frozen), LAST_COMPLETION (frozen), `board_log.tsv` (146 WALTER-card dispositions) |
+| `workbook/` | 6 | 644,388 | KB (332 rows), VX (47), FLOW (15), PREDICTIONS (27), SCHEMA, `LEDGER_GLOB` |
+| `docket/` | 2 | 52,675 | `CATALYSTS.tsv` (46 rows, 8 columns, `date_class` enum) + README |
+| `scripts/` | 3 | 39,215 | `boot.py`, `catalyst_countdown.py`, `test_pboc_omo.py` |
+| `reports/` | 23 | 254,571 | pre-registrations, results, re-specs, sessions, desk sweep (latest 2026-12-02) |
+| `registry/` | 1 | 4,229 | `corrections_receipts.tsv` |
+| `outbox/` | 39 | 143,894 | 21 top-level packets (2026-07-16 to 2026-12-02) + 18 in `delivered/` |
+| `inbox/` | 252 | 740,651 | 1 unprocessed (`WALTER/SIG-W-20261202-030.md`); 159 in `WALTER/processed/`, 92 in `processed/` |
+| `sources/` | 10 | 83,480 | RP-ZHAO-1 to 9 research packs + one LNG note |
+| `archive/` | 42 | 480,595 | 17 STATUS_COLD files (20260902 to 20261202), older STATUS archives, NEXUS_BRIEF colds, `VX_HISTORY_FROZEN_20260213.tsv`, `CLAUDE_COLD_20261029.md` |
+
+Key sizes: `CLAUDE.md` 32,796 B (266 lines; the desk-charter ceiling is 50,000 B) · `STATUS.md` 26,334 B (177 lines; 80.9% of the 32,550 B read cap) · `NEXUS_BRIEF.md` 20,163 B (95 lines) · `boot.py` 24,705 B · `PREDICTIONS.tsv` 75,324 B · `VX.tsv` 66,037 B.
+
+| Question | Read |
 |---|---|
-| Last session | **2026-10-09** (PROME-spawned, DOCKET L482; `011af3188` on origin). Sessions since 9/05: 9/17 · 9/18 · 9/19 · 9/25 · 9/30 · 10/09 |
-| STATUS | 189 ln / **26,235 B = 80.6%** of 32,550 B → 🟡 rotate-tier; 3,451 B to the <70% stop |
-| CLAUDE.md | 267 ln / **32,539 B = 11 B under** ZHAO's own self-binding cap (CLAUDE.md:50). Any charter fix must be byte-neutral or follow a rotation |
-| Ledgers | PREDICTIONS 18 (6 open) · KB 196 · VX 42 · FLOW 15 · SCHEMA 13 (static) · **VX_HISTORY 5 rows, all 2026-02-13, unbannered** (`--strict` STALE +238d) · `docket/CATALYSTS.tsv` 21 rows |
-| Inbox | **9 unprocessed** (4 root MIDAS 10/12 · 5 WALTER lane 10/10–10/14), oldest 10/10 — all after the 10/09 closeout |
-| Boot | `boot.py` rc 1 REVIEW, 10 alerts (10/14 run) — ≥2 false (D3/D4) and the 14-day key-figure bar is structurally red on monthly series |
-| Archive | 5 STATUS_COLD splits (0902 · 0917 · 0918 · 0918b · 0925) + NEXUS_BRIEF_COLD_20261009 + NEXUS_BRIEF_PIVOT_HISTORY. STATUS:9 pointer skips #5/#6 |
+| Current judgment | STATUS:3 (Updated line), :6 (Overall Status), :170 (BOTTOM LINE) |
+| What is next | STATUS:4 (NEXT, in order), :150-166 (OWED list), :16-22 (RESUME NOTES) |
+| Kill / falsification | STATUS:102-116; CLAUDE:141-187 |
+| Score | STATUS:73-94 |
+| Dated events | `docket/CATALYSTS.tsv` (source of truth); STATUS:118-129 is the hot mirror |
+| Rotation map | STATUS:5, :8 (rotations 1 to 16) |
 
-## 3. Per-dimension
-| Dimension | Local form | Read |
+## 3. Per-dimension local representation
+
+| Dimension | Where it lives | Local form | Rich? |
+|---|---|---|---|
+| Thesis structure | CLAUDE:141-187 (§BELGIUM PROXY METHODOLOGY); STATUS:175 points there | doctrine "SAFE-reported Treasury-line reduction"; proxy falsified, rotation refuted, entity-shifting untestable; magnitudes only in VX-1.02/1.03 | yes |
+| Convergence / scoring | STATUS:73-94 | 12 vectors (1 to 11 plus 5b) × 5 = /60; total 29 computed from rows; two-sided shadow 32 shown, not counted | yes |
+| Invalidation / exit | STATUS:102-116 | kill letter with legs F (6-month flow), L (level), S (fiscal), re-specified 10/29; six live tripwires | yes |
+| Thresholds | CLAUDE:126-137 (static, no values); STATUS:26-71 and `VX.tsv` (live) | six charter thresholds; VX rows carry Green/Yellow/Orange/Red | yes |
+| Predictions | `workbook/PREDICTIONS.tsv` (12 columns incl. Resolve_By, Anchor_Type, Invalidation); STATUS:133-146 mirror; letters in `reports/*PREREGISTRATION*` | 27 rows: 7 OPEN, 1 STUCK, 7 RESOLVED YES, 7 RESOLVED NO, 1 RESOLVED NEUTRAL, 1 RESOLVED, 1 CONFIRMED, 1 FALSIFIED, 1 VOID | yes |
+| Cross-agent routing | CLAUDE:102-122 (send/receive tables), :214 and :242 (outbox, PROME routes) | intake logged in `board_log.tsv`; sends in `outbox/` | yes |
+
+**Every OPEN row at the cutoff** (PREDICTIONS.tsv Status = OPEN): ZHA-01 USD/CNY breaks 7.30, 18%, resolve 2026-12-31 · ZHA-06 >250 small banks consolidated in 2026, 72%, 12-31 · ZHA-07 liquidity crunch forcing UST sales, 70%, 12-31 · ZHA-10 petro-yuan >$5B, 40%, 12-31 · ZHA-25 HKMA weak-side intervention, 18%, 2027-01-04 · ZHA-26 PBOC overnight rate cut from 1.25%, 12%, 2027-01-04 · ZHA-27 Vanke 22 MTN004 declared default, 12%, 2027-01-04. **STUCK:** ZHA-05 regional bank NPL >12%, 55%, 12-31 (anchor cannot discriminate; STATUS:142).
+
+## 3b. Invalidation-surface inventory
+
+| Surface (file) | Kills / flips what | Stamp (in-content) | Fired-state form |
+|---|---|---|---|
+| `STATUS.md` § EXIT RULES (:102-116) | thesis kill (legs F, L, S all met); tripwires flip vectors (property V5, Korea leg, China TIC >$680B, Belgium reinstatement) | STATUS:3 `**Updated:** 2026-12-02 15:58 ET`; kill letter "RE-SPECIFIED 2026-10-29" at :106 | tripwire bullet rewritten with ✅ and dates, e.g. :114 "FIRED 8/12, graded 8/21"; a retired leg gets 🪦 RETIRED with date (:108) |
+| `reports/2026-10-29_RESPEC_belgium-kill-leg_and_V6-V9-two-directional.md` | defines the kill letter and the two-way V6/V9 | title line :1 "(2026-10-29, Will-approved desk sweep step 4)" | a spec, not fired; replaced only by a new RESPEC |
+| `CLAUDE.md` § BELGIUM PROXY METHODOLOGY (:141-187) | Belgium migration reading (reinstate only if rho < −0.5 rolling 24m, :155); Treasury→Agency rotation | :145 "TESTED 2026-08-21" | 🪦 RETIRED RULE block kept verbatim (:157); struck mechanism marked REFUTED with date (:177) |
+| `workbook/PREDICTIONS.tsv` | each row's own claim, via the Invalidation column | Date_Made (col 2), Date_Resolved (col 9) | Status (col 8): OPEN → `RESOLVED YES/NO — branch …`, STUCK, VOID (…), FALSIFIED |
+| `reports/*_PREREGISTRATION_*.md` (latest 2026-12-02) | branch letters: Vanke vote 12/08, VX-6.16 V4 rule, October TIC Vector 1 hold 5/4/3 | 2026-12-02 file :3 "Registered 2026-12-02 15:56 ET" | graded in a `*_RESULT.md` and in the PREDICTIONS Status cell |
+| `workbook/VX.tsv` | per-indicator band; VX-1.09 holds the proxy rho | Last_Updated (col 9) | Status (col 4) colour token; FROZEN on a dead row (14 rows) |
+
+## 4. Deviations from standard (+ why)
+
+| # | Deviation | Where | Verdict |
+|---|---|---|---|
+| 1 | Cadence `WEEKLY` lives in ROSTER only; the charter names none | ROSTER:255 | equivalent (ROSTER owns it) |
+| 2 | No rows in `PROME/registry/READS.tsv` for ZHAO | READS.tsv grep count 0 | debt (fleet registry, not desk-local) |
+| 3 | STATUS 26,334 B = 80.9% of cap, above the 75% rotation tier DAEDALUS uses, after rotation 16 | STATUS:8 | debt; the FLEET_MAP L5 leg asks for under 70% |
+| 4 | STATUS PREDICTIONS header says "status Nov 29 evening" but the table carries ZHA-27, registered 12/02 | STATUS:133, :145 | debt: stale label over a current body |
+| 5 | `VX.tsv` is CRLF except two LF rows (VX-2.08, VX-2.09, lines 42-43) | VX.tsv | debt: mixed line endings |
+| 6 | `boot.py` `_read_tsv` does not skip `#` lines, so its ledgers cannot carry the two-clock freshness header | boot.py:95-103 | debt (unchanged since the October profile) |
+| 7 | Vectors 10 and 11 held at 2 on inputs from July 4, marked [STALE] | STATUS:89-90 | declared stale, honest; owed from BRENT/HAWK (STATUS:19) |
+| 8 | Charter FILES row still states STATUS "≤250 lines"; the binding rule is bytes | CLAUDE:253 vs :49 | equivalent (:49 names the line cap a proxy) |
+| 9 | Calendar is a registry plus a hot mirror, with one reader over three registries | docket/README:5; catalyst_countdown.py:3-14 | better than standard |
+
+*Changed since the prior body:* the retired "UST exit (Belgium proxy)" framing is gone from CLAUDE:6 and NEXUS_BRIEF:4; the local git exception now matches root (CLAUDE:241); `VX_HISTORY` is archived as FROZEN.
+
+## 5. Load-bearing context / DO NOT TOUCH
+
+| # | Item | Evidence |
 |---|---|---|
-| Convergence | 12-vector matrix, **28/60** computed from rows (STATUS.md:95). Path 28 (9/02) → 29 (9/17, V8 LNG) → 28 (10/09, V5 tripwire) | Current total; ⚠️ header :76 omits 10/09 and several vector As-Of cells are 26–102 days old |
-| Exit rules | STATUS.md:104–118 — thesis kill letter + print-counted tripwires | Correct for a monthly-data domain |
-| Predictions | 4 graded since 9/05 on registered letters (ZHA-11 YES · ZHA-12 YES · ZHA-17 NO · ZHA-16 NO via declared residual), mean Brier 0.162. ZHA-18 pre-registered 9/18, resolves 10/23 | ⚠️ ZHA-05/07/10 (12/31) have **no live resolving instrument** |
-| Falsification | Exercised, in the unflattering direction: property tripwire fired 10/09 and was applied against ZHAO's own read; ZHA-16 VOID declined; Belgium kill leg declared degenerate before the print, re-spec dated 10/23 | Strongest dimension |
-| Consumption | Shown at recipients' artifacts (§6) | Stronger than at 9/05 |
-| Ledger hygiene | KB enum 100% valid except 1 Group tag (KB.tsv:126 `CHINA`). **Facts land in KB and are not written back** to VX/FLOW/CATALYSTS (KB-162 pattern, recurring) | Weakest dimension |
+| 1 | `boot.py` must run under `.venv/bin/python` (yfinance is venv-only) | CLAUDE:30; boot.py:22-23 |
+| 2 | TIC watch parses the data month ("Mon YYYY") from `VX-ZHAO-1.02`'s Source cell (column 10); reformatting that cell breaks boot leg 3 | boot.py:349-351; VX.tsv:3 |
+| 3 | KB enums are validated against `SCHEMA.tsv` and `AGENTS/VOCABULARIES.tsv` before any KB write | CLAUDE:32-33 |
+| 4 | `TRADE.md` first line is the DAEDALUS D9 re-arm rule (TERRY card citing a ZHAO vector, or ZHAO proposes one); keep it as line 1 | TRADE:1 |
+| 5 | The Belgium retired rule is kept verbatim on purpose as a dead record; do not delete it or restore the proxy as an adjustment | CLAUDE:157-165 |
+| 6 | No live magnitude in the charter: China selling figures live in VX-1.02/1.03; the matrix total lives in STATUS, summed from rows | CLAUDE:182, :193; STATUS:94 |
+| 7 | Confidence trails in the PREDICTIONS Confidence cell (`18% [2026-08-21] (was 25% …)`) are deliberate machine-readable history | PREDICTIONS.tsv:2 |
+| 8 | `VX.tsv` is a CRLF file; a text-mode rewrite flips it (the 11/18 session did, and restored it next commit) | VX.tsv line endings; commit `99c3f66e5e` |
+| 9 | `workbook/LEDGER_GLOB` declares the six ledgers incl. `docket/CATALYSTS.tsv` and `board_log.tsv`; renaming or moving them silently drops staleness coverage | LEDGER_GLOB:4-9 |
+| 10 | One reader over three dated registries (CATALYSTS, PREDICTIONS Resolve_By, PROME DOCKET); never add a fourth | catalyst_countdown.py:3-14 |
+| 11 | NEXUS_BRIEF is rewritten only when a figure, threshold or send/wait changed, and then as the last write before commit | CLAUDE:38, :54 |
 
-## 4. Drift since 9/05 — what a cold reader trips on
-| # | Item | Where |
-|---|---|---|
-| 1 | **10/16 August TIC row lacks the letter's rule** that Aug/Sep Belgium prints record SATISFIED-ON-BASE-EFFECT, not as evidence; its note to "register the letter" is stale (done 9/18) | CATALYSTS.tsv:14 vs `reports/2026-09-18_PREREGISTRATION_ZHA-18_august-tic.md` §2, KB-159 |
-| 2 | **7 KB Vectors cross-refs point at the wrong VX row**, 2 written 10/09 after ZHAO's own 9/18 audit named the class | KB.tsv:167,168,169,173,176,195,197 |
-| 3 | **Write-back gap:** 9/20 LPR (VX-6.06), Sept mfg PMI 50.1 (only in VX-6.12, canonical 6.11 still Aug 49.8), FLOW-02 tripwire fired, FLOW-11 July TIC, FLOW-14 "three clocks" after IEEPA VOID | VX.tsv:27,35 · FLOW.tsv:3,12,15 · CATALYSTS.tsv:16,18 |
-| 4 | **Routing claim inverted:** STATUS says 9/25 packets "await PROME routing" (routed 9/25); the **9/30 MOFCOM-1/10 packet has no routed file copy** (content reached recipients only as WALTER SIG-W-20260930-003) | STATUS.md:99,167 · `outbox/2026-09-30_*` |
-| 5 | **catalyst_countdown false alerts:** DOCKET leg matches "ZHAO" anywhere and ignores state (RESOLVED L670 fires "SWEEP NOW"; VOID L436 shows upcoming); `DONE` in the priority column counts as fired | catalyst_countdown.py:186–196, 222–232 |
-| 6 | **Retired framing on shared surfaces:** "China UST exit (Belgium/Euroclear proxy)" | NEXUS_BRIEF.md:4 · CLAUDE.md:6 (charter :12 retires both) |
-| 7 | **NEXUS_BRIEF content-stale under a fresh As-of** (CALIBRATION/SENDING from 8/21; ":81 all three clocks land 11/10" vs :83 VOID) | NEXUS_BRIEF.md:25–85 |
-| 8 | **Stacked dated blocks** in STATUS header and BOTTOM LINE, against the desk's own rewrite-the-spine rule — also the cheapest source of the 3,451 B rotation | STATUS.md:4–6, :171–183; rule CLAUDE.md:49,69 |
-| 9 | **Local git rules diverge from root:** "when SPAWNED: commit, do NOT push" (not a root-listed exception); non-ff recurrence escalated (root: ordinary traffic) | CLAUDE.md:235, :242 — **PROME/Will word needed before change** |
-| 10 | VX rows FROZEN in Notes but live-coloured in Status (6.03 reads RED; it is ZHA-05's resolver) | VX.tsv:23,24,25,28,30 |
-| 11 | ZHAO's `_read_tsv` does not skip `#` lines, so ledgers cannot carry the two-clock freshness header; FLOW has no date column | boot.py:94–101 · FLOW.tsv:1 |
+**Old items verified dead:** "the charter is 11 B under its own cap" (the charter now sits under the 50,000 B desk-charter ceiling, CLAUDE:49) · "local git rules diverge from root" (CLAUDE:241 now follows root) · "TRADE freeze banner wording, unfreeze needs a ZHAO position" (superseded by the operational re-arm rule, TRADE:1). Old items 1 to 4 and 6 are carried above, re-verified.
 
-**9/05 drift list:** all six items still resolved. One 9/05 "deliberate/fine" note was already false then — boot.py has no in-script catalyst list; it reads `docket/CATALYSTS.tsv` (since 8/21).
+## 6. Maturity snapshot (where a grader reads; the grade is in `FLEET_MAP.tsv`)
 
-## 5. DO NOT TOUCH — carried, re-verified 2026-10-14
-1. **The Belgium METHOD + falsification record** (CLAUDE.md:142–189; STATUS.md:39). Do not restore the proxy as a live adjustment.
-2. **`boot.py` MUST run under `.venv/bin/python`** (yfinance is venv-only); CLAUDE.md:29's wrap keeps the interpreter.
-3. **TIC-release watch parses the data-month from `VX-ZHAO-1.02`'s Source cell** ("Mon YYYY", boot.py:182–187) — reformatting that cell silently breaks boot [3].
-4. **KB enum discipline is schema-enforced** (SCHEMA.tsv + VOCABULARIES.tsv); SPAWN 3/3b are load-bearing.
-5. **`TRADE.md` freeze banner is DAEDALUS-authored**; wording updates sanctioned, unfreeze needs a ZHAO position (§6 on making that operational).
-6. **Confidence-move trails** are deliberate history — now also in machine form in the Confidence cell (`18% [2026-08-21] (was 25% …)`, WQ-112 write 9/18).
-7. **NEW — the charter is 11 B under its own cap.** Never add bytes to CLAUDE.md without rotating first.
+| Leg | Read |
+|---|---|
+| L0 charter | `CLAUDE.md` (14 sections, CLAUDE:10-249) |
+| L1 dated judgment | STATUS:3, :6, :170 |
+| L2 accruing ledgers | `workbook/KB.tsv`, `VX.tsv`, `FLOW.tsv`, `PREDICTIONS.tsv`; `LEDGER_GLOB` |
+| L3 convergence matrix | STATUS:73-94 |
+| L3 exit rules | STATUS:102-116; the 2026-10-29 RESPEC report |
+| L3 predictions resolving | PREDICTIONS.tsv Status and Date_Resolved; `reports/*PREREGISTRATION*` and `*_RESULT.md` |
+| L3 dated falsification | STATUS:37 (proxy rho row), :106-108; CLAUDE:145-155 |
+| L4 trade leg | TRADE:1; CLAUDE:260 |
+| L4 signals consumed | `outbox/` and `outbox/delivered/`; consumption is read at the recipients' artifacts, not here |
+| L5 clean closeouts | `PROME/inbox/*_from-ZHAO_*.md` (CLAUDE:55); STATUS bytes against the cap |
 
-## 6. Maturity legs (Market class) — PR#8 input, no grade change made here
-| Leg | Verdict | Basis |
-|---|---|---|
-| L1–L2 | **PASS** | `Overall Status` STATUS:7 + BOTTOM LINE dated OCT 9 (:171). **4 accruing ledgers** (KB · VX · PREDICTIONS · FLOW) — the 9/05 "6 accruing" was wrong (VX_HISTORY never accrued; SCHEMA is static) |
-| L3 convergence / exits / predictions / falsification | **PASS** | §3 |
-| **L4 trade leg — READING A** | **PASS on route 2, weak.** Route 1 FAIL (TRADE body dated 3/09). Route 2: banner TRADE.md:1 "…the freeze itself stands until a concrete position re-emerges" + CLAUDE.md:261 "Unfreeze only if a concrete position re-emerges" — a written condition, but no trigger, owner or detector. WALTER's SIG-W-20261010-004 says Will holds a TLT Oct-16 put (TLT puts were TRADE.md's #1 row) and nothing tests whether that is "re-emerging" (position truth off-repo; not verified). Route 3: consumer half PASSES (below); charter half not literally met (no "no book" line in CLAUDE.md) | Fix (owner): declare research/signal, no book, in IDENTITY and write an operational re-arm — then route 3 passes on the letter |
-| **L4 signals consumed** | **PASS, stronger than 9/05** | At recipients' artifacts: HAWK acted twice (KB-HAWK-409/410) · VULCAN CATALYSTS.tsv:10–12 + KB-191 · WATT STATUS.md:29 (channel built on ZHAO's trigger wording) · LIQUID 9/17 session report §④ · BOND KB-BND-339 · HANS ML-HANS-461 · PROME DOCKET L436 voided on ZHAO's finding. Weak: factory-gate correction moved-only at HENRY/MARCO/MIDAS; HENRY no row on IEEPA VOID |
-| L5 clean closeouts | **PASS, with hygiene debt** | 3 consecutive dated PROME memos with COMPLETION blocks (9/25 · 9/30 · 10/09), all consumed; NEXUS ordering held. Debt: D-items 4, 7, 8 above |
-| L5 current | **PASS** | 5 days at a WEEKLY cadence. ZHA-18 needs a session between 10/16 and 10/23 |
+## 7. Open questions / comprehension gaps
 
-## 7. Findings
-**🟡 F-1 — "write it to KB" has replaced "write it where the reader travels."** Seven wrong cross-refs, three stale VX rows, three stale FLOW rows and a P1 catalyst row missing its own rule all share one shape: the fact is recorded correctly in KB and the surface a reader or boot.py actually consults is not updated. ZHAO named this class itself on 9/18 (KB-162) and proposed a check; the check is **ours and unbuilt** (`runs/2026-09-24_CATCHUP_DISPOSITIONS.md:21`, item ②). A desk-local discipline fix will not hold against the next busy session — this wants the semantic cross-ref check.
-
-**🟡 F-2 — STATUS regrowth persists (PAT-055, n=3 at this desk).** Four cold splits 9/17–9/25; back at 80.6% by 10/09. The stacked dated blocks (§4 #8) are the regrowth mechanism this time — the rule against them exists in the charter and is not followed.
-
-**🟢 F-3 — falsification discipline is exemplary.** Tripwire applied against its own read; VOID declined when it would have flattered the record; kill leg declared degenerate *before* the print. Cite as the market-class exemplar for the dated-falsification leg.
-
-**🟡 F-4 — a vague unfreeze condition is a READING-A weak pass, not a fail.** "Until a concrete position re-emerges" satisfies the letter of route 2 and supplies no detector. Generalizes: grade the condition's operability, not its existence, when the ladder next tightens.
-
-## 8. Open questions
-- Korea figures vs SAM's Asia lane — reconcile at the next SAM firming. **Still open (not checked this pass).**
-- `VX_HISTORY` — FROZEN-banner or resume appends? **Now flagged by tooling** (`--strict` +238d). ZHAO's call; routed.
-- Cadence question **CLOSED: ACTIVE, WEEKLY** (6 sessions in 23 days; declared 9/30).
-- Root-divergent local git rules (§4 #9) — **PROME/Will**, not ZHAO alone.
+- **FLEET_MAP open list: fixed at install.** The row re-cut at `4a5dc73470` named only ZHA-25 to ZHA-27; the ledger has 7 OPEN rows (ZHA-01, 06, 07, 10 and ZHA-25 to 27). DAEDALUS corrected the cell on 12/02 before this profile was installed.
+- The 21 top-level `outbox/` packets (oldest 2026-07-16): whether each was routed by PROME and simply not moved to `delivered/`, or is still unrouted, was not checked.
+- `catalyst_countdown.py` body not read: the October profile's DOCKET-leg false-alert finding is neither confirmed nor cleared.
+- Recipient consumption of the 2026-12-02 TERRY packets was not checked (reader D1 (f) flags the same).
+- Korea figures against SAM's Asia lane: still not reconciled; not checked.
+- Not read: KB.tsv body, FLOW.tsv rows, CATALYSTS.tsv rows beyond the header, `archive/`, `sources/`, inbox and outbox contents, `registry/corrections_receipts.tsv`.
