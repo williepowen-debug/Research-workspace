@@ -1,0 +1,77 @@
+section	claim	path	line	quote
+1	domain line	AGENTS/CARL/CLAUDE.md	3	U.S. consumer stress — credit delinquencies, housing, spending
+1	middle of LABOR to REGINALD chain	AGENTS/CARL/CLAUDE.md	4	LABOR feeds employment signals in; CARL measures how they convert
+1	housing promoted to HOMER	AGENTS/CARL/CLAUDE.md	23	**PROMOTED to `AGENTS/HOMER/` 2026-07-12**
+1	ROSTER class line	PROME/ROSTER.md	68	| CARL | Consumer & credit-transmission macro |
+1	thesis version 2.6.7	AGENTS/CARL/thesis/THESIS.md	2	**Version:** 2.6.7 | **Updated:** 2026-11-25
+1	60% fragile is assumption	AGENTS/CARL/CLAUDE.md	12	The 60/40 split is a framework assumption, not a measured fragile
+1	TRADE.md retired stub	AGENTS/CARL/TRADE.md	1	# ⛔ RETIRED — CARL TRADE.md
+1	sub-agents propose CARL disposes	AGENTS/CARL/TEAM.md	35	CARL remains system of record — sub-agents propose, CARL disposes
+2	charter size	AGENTS/CARL/CLAUDE.md	0	BYTES=45180
+2	STATUS size	AGENTS/CARL/STATUS.md	0	BYTES=24055
+2	THESIS size	AGENTS/CARL/thesis/THESIS.md	0	BYTES=100784
+2	PREDICTIONS size	AGENTS/CARL/thesis/PREDICTIONS.tsv	0	BYTES=151966
+2	STUE STATUS size	AGENTS/CARL/sub_agents/STUE/STATUS.md	0	BYTES=69632
+2	STUE charter size	AGENTS/CARL/sub_agents/STUE/CLAUDE.md	0	BYTES=47588
+2	consistency_check size	AGENTS/CARL/scripts/consistency_check.py	0	BYTES=60338
+2	PHAN STATUS frozen, dossier entry	AGENTS/CARL/sub_agents/PHAN/STATUS.md	1	DEMOTED TO DOSSIER 2026-07-10 (DAEDALUS audit, Will-approved)
+2	PHAN charter unfrozen 10/28	AGENTS/CARL/sub_agents/PHAN/CLAUDE.md	3	**Live charter since 2026-10-28**
+2	META frozen	AGENTS/CARL/sub_agents/META/CLAUDE.md	1	FROZEN 2026-07-10 — META retired
+2	POP demoted	AGENTS/CARL/sub_agents/POP/STATUS.md	4	DEMOTED 2026-07-24 — dossier-mode, no standing refresh
+2	POLLY dossier-mode, data 10/28	AGENTS/CARL/sub_agents/POLLY/STATUS.md	2	**Last real data refresh:** 2026-10-28 (Q3 2026 primaries
+2	DOC last real data 10/28	AGENTS/CARL/sub_agents/DOC/STATUS.md	2	**Last real data refresh:** 2026-10-28
+2	GIG last updated 10/29	AGENTS/CARL/sub_agents/GIG/STATUS.md	3	**Last Updated:** 2026-10-29 00:03 ET
+2	STUE last updated 11/14	AGENTS/CARL/sub_agents/STUE/STATUS.md	3	**Last Updated:** 2026-11-14 11:30 EST
+2	STUE STATUS bounded head read	AGENTS/CARL/sub_agents/STUE/CLAUDE.md	15	`STATUS.md` BOUNDED HEAD ONLY
+2	current judgment heading	AGENTS/CARL/STATUS.md	109	## Current judgment
+3	convergence mirror heading	AGENTS/CARL/STATUS.md	65	## CONVERGENCE MATRIX *(mirror — canonical in `thesis/THESIS.md`)*
+3	score 52/70 total	AGENTS/CARL/STATUS.md	97	**Total: 52/70 (74%), v2.6.7 (V5 4→3, 11/25).**
+3	independence map 10 roots	AGENTS/CARL/STATUS.md	86	14 vectors ≈ **~10 independent roots**
+3	canonical score heading	AGENTS/CARL/thesis/THESIS.md	280	## Convergence Score: 52/70
+3	predictions cadence declaration	AGENTS/CARL/thesis/PREDICTIONS.tsv	2	this ledger is EVENT-DRIVEN, not calendar-driven
+3	CRL-10 still OPEN at 1%	AGENTS/CARL/thesis/PREDICTIONS.tsv	13	was 62 - 2026-09-11 REACHABILITY RE-GRADE
+3	CRL-36 latest row	AGENTS/CARL/thesis/PREDICTIONS.tsv	39	Named print: ALLY FY2026 10-K, expected late February 2027
+3	signals to WALTER, analysis direct	AGENTS/CARL/CLAUDE.md	102	SIGNALS GO TO WALTER; ANALYSIS AND PACKETS GO DIRECT
+3	consistency check six checks	AGENTS/CARL/CLAUDE.md	112	It runs six checks
+3b	exit rules heading	AGENTS/CARL/thesis/THESIS.md	399	## Exit / Invalidation Rules
+3b	kill re-specced v2.6.6	AGENTS/CARL/thesis/THESIS.md	401	**Full thesis kill (both required) — RE-SPECCED 2026-08-27, v2.6.6:**
+3b	standing count form	AGENTS/CARL/thesis/THESIS.md	414	CURRENT STANDING: 0 OF 2
+3b	current kill grade not fired	AGENTS/CARL/STATUS.md	3	Q3 flow 7.10→6.97→6.87% fell 23bp, so NOT FIRED
+3b	fast kill table heading	AGENTS/CARL/thesis/THESIS.md	358	### Fast Early-Warning Kill Mechanism *(v2.5)*
+3b	V5 fast kill row	AGENTS/CARL/thesis/THESIS.md	364	AAA pump retreats below $4.00 sustained 2 weeks
+3b	CRL-21 intermediate window	AGENTS/CARL/thesis/THESIS.md	431	**Intermediate (CRL-21, Q3 2026):**
+3b	CRL-20 outer window	AGENTS/CARL/thesis/THESIS.md	432	**Outer (CRL-20, Q1 2027):**
+3b	predictions stamp line	AGENTS/CARL/thesis/PREDICTIONS.tsv	1	# Last real data refresh: 2026-11-25
+3b	tradedown stamp	AGENTS/CARL/thesis/TRADEDOWN_INSTRUMENTS.md	3	**Created 2026-09-05, Will-directed re-base.**
+3b	tradedown STATUS row	AGENTS/CARL/STATUS.md	58	**K-Shape TRADE-DOWN** (`thesis/TRADEDOWN_INSTRUMENTS.md`)
+3b	child predictions resolve at child	AGENTS/CARL/CLAUDE.md	81	resolution routes to the owning sub-agent's next spawn
+3b	Q3 card still template	AGENTS/CARL/thesis/HHDC_Q3_2026_GRADING_CARD_TEMPLATE.md	1	NY Fed Q3 2026 HHDC GRADING CARD **(TEMPLATE — not yet frozen)**
+4	LEDGER_GLOB reaches children	AGENTS/CARL/workbook/LEDGER_GLOB	5	sub_agents/*/workbook/*.tsv
+4	charter names old thesis version	AGENTS/CARL/CLAUDE.md	271	v2.6.6 at 2026-10-28
+4	charter STATUS 250-line cap	AGENTS/CARL/CLAUDE.md	158	STATUS.md stays under 250 lines.
+4	docstring says B unbuilt	AGENTS/CARL/scripts/consistency_check.py	12	Checks B (score/matrix) and C (catalyst set) remain unbuilt.
+4	check_b exists	AGENTS/CARL/scripts/consistency_check.py	794	def check_b(thesis_path, status_path):
+4	TEAM DOC row Aug 10	AGENTS/CARL/TEAM.md	49	| **DOC** | Healthcare costs (medical debt, OOP, care avoidance
+4	TEAM rows are hand-written snapshots	AGENTS/CARL/TEAM.md	17	the Status/ages below are hand-written snapshots
+4	packet age is a finding	AGENTS/CARL/TEAM.md	33	**Packet AGE is a finding**
+4	two BOARD ledgers not duplicates	AGENTS/CARL/CLAUDE.md	75	Both ledgers are live and they are not duplicates
+5	Page 14 never Page 28	AGENTS/CARL/thesis/THESIS.md	404	**Never substitute Pg 28**
+5	one vintage per grade	AGENTS/CARL/thesis/THESIS.md	406	grade both quarters from **one vintage
+5	shadow grade mandatory	AGENTS/CARL/thesis/THESIS.md	424	THE SHADOW GRADE IS MANDATORY AND IS NOW LOAD-BEARING
+5	leg 1 filters nothing	AGENTS/CARL/thesis/THESIS.md	416	LEG 1 CURRENTLY FILTERS NOTHING — SO LEG 2 IS THE ENTIRE KILL
+5	never re-arm 13.74	AGENTS/CARL/CLAUDE.md	232	**Never re-arm anything on 13.74%.**
+5	frozen ledgers list	AGENTS/CARL/CLAUDE.md	100	**FROZEN (2026-06-26):** `VX.tsv`, `FLOW.tsv`, `BNPL_STRESS.tsv`
+5	VX frozen banner	AGENTS/CARL/workbook/VX.tsv	1	# FROZEN 2026-06-26 — not maintained
+5	ABS_BASELINE frozen banner	AGENTS/CARL/workbook/ABS_BASELINE.tsv	1	# FROZEN 2026-07-10 — not maintained
+5	Check C declined	AGENTS/CARL/CLAUDE.md	179	HAND-VERIFY ONLY: Check C was evaluated and DECLINED
+5	ROADMAP index generated	AGENTS/CARL/CLAUDE.md	105	the index in `ROADMAP.md` is GENERATED and hand-edits are overwritten
+5	board_log path load-bearing	AGENTS/CARL/CLAUDE.md	74	The path is load-bearing and is NOT `board/BOARD_LOG.tsv`.
+5	walter_doctor reads exact path	AGENTS/CARL/board_log.tsv	2	walter_doctor.py at EXACTLY this path
+5	never pipe boot.py	AGENTS/CARL/CLAUDE.md	79	DO NOT PIPE IT TO `tail`/`head`.
+5	board_gap closeout unconditional	AGENTS/CARL/CLAUDE.md	109	AGENTS/CARL/scripts/board_gap.py --closeout` unconditionally
+5	META no reader	AGENTS/CARL/TEAM.md	37	META is FROZEN with an explicit do-not-spawn
+5	brief rewritten only on change	AGENTS/CARL/CLAUDE.md	111	Rewrite and commit it at closeout only when a figure, threshold
+5	NOT RUN never PASS	AGENTS/CARL/CLAUDE.md	91	Record an unavailable check as NOT RUN, never PASS.
+5	boot.py calls root ledger_staleness	AGENTS/CARL/scripts/boot.py	144	checker = WORKSPACE / "scripts" / "ledger_staleness.py"
+5	WALTER lane running since 9/11	AGENTS/CARL/CLAUDE.md	68	that lane has run since September 11
+5	STUE scoped read declared	PROME/registry/READS.tsv	679	AGENTS/CARL/sub_agents/STUE/STATUS.md

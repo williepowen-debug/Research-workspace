@@ -1,159 +1,144 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L4/H. Trigger: FIRED on date and check 4; bounded delta owed, check 4 to be reworded. Detail: `runs/2026-11-16_PR10/reader_B.md` § CARL (e).
-
-> **November 7 scoring completion:** Assigned scoring review independently ACCEPTED: original/earliest-known Brier 0.4795 versus eligible marks 0.4209 on 11 binary resolutions; CRL-21 preserved at 60%. CRL-15 evidence/basis/public-outcome timing withheld; CRL-23 prospective timing supported but numerical rationale contested. Both OPEN/unscored. See `runs/2026-11-07_CARL_SCORING.md` for lineage and sample limits. Child-ledger/STUE scope, profile vintage and maturity grade unchanged. Earlier pending-scoring text below is superseded.
-
-> **November 7 bounded reply integration:** Current judgment/reading B and repaired content-clock wiring retain prior acceptance. PHAN-P04/P07 and POLLY-P07 now name instruments; POLLY policy-count leg explicitly has no dated read, DOC-P08 untouched. Child-ledger/STUE scope not remeasured; CARL aggregate and CRL-15/23 mark review remain pending separate work. L5 requires current child-ledger/STUE dispositions and clean-closeout verification. DAEDALUS CARL scoring review remains in two PROME inbox requests; no scoring verdict in this integration pass. Evidence/limits: `runs/2026-11-07_REPLY_INTEGRATION.md`. Prior body vintage and grade unchanged.
-
-> **Δ 2026-11-02 — bounded Production Review through fdfaee04b.** Read this body with the current CARL row in `runs/2026-11-02_PRODUCTION_REVIEW_READER_B.md` § Additional registered perimeter / Compact per-desk findings and `upgrades/PRODUCTION_REVIEW_2026-11-02.md`. Named current facts there supersede prior delta claims; coverage limits and fired-trigger dispositions travel with them. Whole-profile vintage and body below are unchanged. Further structural work requires the existing firming touch; November 4 remains the post-cutoff review checkpoint.
-
-<!-- INSTALLED 2026-09-17 by DAEDALUS (PR#6 profile-refresh queue). Mode-A: reader draft P2 + independent locator verification (evidence: profiles/REFRESH_2026-09-17_VERIFY_P2_CARL_LIQUID.md — verification table, totals, §4b missed-🔴). Prior body preserved verbatim at profiles/_prior/CARL_PRIOR_2026-09-17.md. -->
-
-> **BOUNDED DELTA 2026-10-21:** named date/event triggers not established as fired on the inspected legs; this is not all-content clearance. Current verified delta: October 21 ledger run:17 STALE plus6 UNATT child surfaces (23 combined warnings); parent ledgers clean/FROZEN. STUE read-cap still over hard cap; boot.py:152 still uses getmtime. CARL own read-cap rotation_due=0. Current-judgment local form passes reading B. Profile named triggers NOT FIRED on measured version/score/7 children/STUE legs; TEAM lifecycle diff still requires confirmation, clock November 1. Source/evidence: `upgrades/PRODUCTION_REVIEW_2026-10-21.md` and its named reader companion. This annotation supersedes conflicting current-state claims below only on these inspected facts; no whole-profile refresh or grade change is established by the annotation.
 # Agent Profile — CARL
 
-**Profile vintage:** 2026-09-17 (Mode-A: reader draft P2 + independent locator verification; installed by DAEDALUS)
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-**Built by:** DAEDALUS · **Date:** 2026-09-17 · **Comprehension method:** Mode-A — 1-reader full re-read (fan-out slot P2) + an independent adversarial locator verification pass (slot P2-VERIFY), both read-only, artifact-verified.
-**Sources read:** `AGENTS/CARL/CLAUDE.md` (290 ln / 48,543 B), `STATUS.md` (118 ln / 22,780 B), `TEAM.md`, `NEXUS_BRIEF.md`, `ROADMAP.md` + `ROADMAP_THREADS.md` (index check run), `thesis/THESIS.md` (471 ln / 94,117 B), `thesis/PREDICTIONS.tsv` (30 data rows + 3 header lines), `thesis/` dir listing (11 tracked), `workbook/` (KB.tsv 482 rows, SCHEMA, LEDGER_GLOB, 6 frozen ledgers), `docket/CATALYSTS.tsv` (24 rows) + `CALENDAR.md`, `scripts/` listing + `boot.py` KEY_MARKERS/FAILURE_MARKERS_CF, `board_log.tsv` + `board/BOARD_LOG.tsv`, `handoff_RED/` listing, all seven `sub_agents/*/`, plus tool runs: `scripts/read_cap_check.py --agent CARL` and `--agent {DOC,GIG,META,PHAN,POLLY,POP,STUE}`, `scripts/ledger_staleness.py CARL`, `scripts/corrections_boot_check.py CARL`, `AGENTS/CARL/scripts/roadmap_index.py --check`, `AGENTS/DAEDALUS/scripts/falsification_scan.py` (whole + `--agent CARL --tsv`).
-**Staleness:** 45-day clock from the Profile vintage above (refresh at ≥45 days) OR earlier when ANY ONE of these fires — refresh when **ANY** of —
-1. `AGENTS/CARL/thesis/THESIS.md:2` `**Version:**` ≠ `2.6.6`; **or**
-2. the score token on `AGENTS/CARL/STATUS.md:2` ≠ `53/70` *(⚠️ **not line 1** — line 1 is the bare title `# CARL STATUS`; a clause keyed there fires every run)*; **or**
-3. the count of `AGENTS/CARL/sub_agents/*/` directories ≠ **7**, or a row moves between the ROSTER / Dossier-mode / Frozen tables of `AGENTS/CARL/TEAM.md`; **or**
-4. `python3 scripts/read_cap_check.py --agent STUE` stops returning a 🔴 on `STATUS.md` (i.e. the sub-agent read-cap breach is cured — at 2026-09-17 it is rc=1, **124,067 B = 381% of budget, 229% of the hard cap**); **or**
-5. **> 45 days** — hard checkpoint **2026-11-01**.
-
-> Durable understanding — section-tasks read THIS, not the raw (heavy) agent. Re-read the actual file before applying any change (PAT-009).
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `CLAUDE.md`, `STATUS.md` · by head and structure: `thesis/THESIS.md` (headings, :358-372, :399-446), `thesis/PREDICTIONS.tsv` (header, state counts, open rows), `TEAM.md` :1-70, heads of `TRADE.md`, `MEMORY.md`, `SCRATCH.md`, `NEXUS_BRIEF.md`, `ROADMAP.md`, `PREDICTIONS_MIRROR.md`, `LAST_COMPLETION.md`, both BOARD ledgers, `docket/CATALYSTS.tsv`, every `workbook/` line 1, four `thesis/` cards, `scripts/{boot,consistency_check,board_gap}.py` (docstrings, wiring), each child's STATUS head, `PROME/registry/READS.tsv` CARL-path rows · listed only: `archive/`, `status_archive/`, `research/`, `domain/`, `inbox/`, `outbox/`, `handoff_*/`, child interiors.
+**Staleness:** refresh when ANY fires — (T1) the charter's `## ` section list changes · (T2) the boot step set changes (today: pull, SCRATCH, MEMORY, STATUS, SCHEMA, TEAM, BOARD diff, WALTER lane, ROADMAP, boot scans, corrections check) · (T3) a directory appears in or leaves `sub_agents/`, or a child STATUS gains or loses a FROZEN/DEMOTED banner in its first four lines · (T4) `TRADE.md` loses its RETIRED first line, a `workbook/` FROZEN banner is lost, or THESIS loses `## Exit / Invalidation Rules` · day clock: 60 days.
+*Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && R=${REV:-HEAD} C=AGENTS/CARL && echo "T1 $(git show $R:$C/CLAUDE.md | grep '^## ' | cut -c4-22 | tr '\n' '|')" && echo "T2 $(git show $R:$C/CLAUDE.md | sed -n '/^### BOOT/,/^### EXECUTE/p' | grep -oE '^[0-9]+[a-e]?\. \*\*[^*]{0,22}' | tr '\n' '|')" && echo "T3 $(git ls-tree --name-only $R $C/sub_agents/ | xargs -n1 basename | tr '\n' ' ')banner=$(for s in DOC GIG PHAN POLLY POP STUE; do git show $R:$C/sub_agents/$s/STATUS.md | head -4 | grep -qE 'FROZEN|DEMOTED' && printf "$s "; done)" && echo "T4 trade=$(git show $R:$C/TRADE.md | head -1 | cut -c1-14) frozen=$(for f in VX FLOW BNPL_STRESS STATE_DIFFUSION TRENDS ABS_BASELINE; do git show $R:$C/workbook/$f.tsv | head -1; done | grep -c '^# FROZEN') exit=$(git show $R:$C/thesis/THESIS.md | grep -c '^## Exit / Invalidation Rules')"`
+*Values at cutoff:* T1 = 12 headings, IDENTITY to FILES · T2 = 0, 1, 1b, 2, 3, 4, 5, 5b, 6, 7, 7e · T3 = DOC GIG META PHAN POLLY POP STUE, banner = PHAN POP (META has no STATUS; its charter line 1 is FROZEN) · T4 = `# ⛔ RETIRED`, frozen = 6, exit = 1.
 
 ---
 
 ## 1. Identity
 
-U.S. consumer financial stress: credit delinquency (CC / auto / student / mortgage-consumer-read), K-shape bifurcation, consumer spending and trade-down, gas-pump and energy-CPI pass-through, ABS (subprime auto / card trusts), consumer-cost insurance & healthcare, small-business owner-income. **Class:** Market (`FLEET_MAP.tsv` CARL row col 2). **Transmission seat — the MIDDLE:** `LABOR → CARL → REGINALD` (`AGENTS/CARL/CLAUDE.md:4`), i.e. CARL measures how employment + cost stress *converts* into credit deterioration; also feeds HENRY (V14 wealth effect), LIQUID (ABS subordinate-CE breach), MARCO/CORAL (FL), BROCK (private-credit pointer). **Spawnable by:** PROME / Will.
-
-**Cedes (one-source-of-truth), `CLAUDE.md:34-39`:** employment → LABOR · bank-level impact → REGINALD · migration/tourism → MARCO · oil/Brent spot → HAWK/BRENT (CARL owns pump + downstream energy CPI) · counter-thesis → RED (CARL *stages* in `handoff_RED/`, does not maintain) · HY OAS series → LIQUID · private-credit gate-count → BROCK. **Housing promoted out:** foreclosures/builders/MF → `AGENTS/HOMER/` since 2026-07-12; CARL retains the consumer-transmission reads (`CLAUDE.md:23`; STATUS Housing section at `STATUS.md:26-34`).
-
-**Sub-agent layer — 7 dirs at HEAD** (`AGENTS/CARL/sub_agents/`, 155 tracked files): **STUE** student loans (52 files, the heaviest child) · **PHAN** phantom debt — **DOSSIER form** (24) · **GIG** gig economy (20) · **DOC** healthcare (18) · **POP** small business — **dossier-mode since 2026-07-24** (18) · **POLLY** insurance — **dossier-mode since 2026-08-10** (16) · **META** — **FROZEN, do-not-spawn** (7). Roster + demotion record: `TEAM.md` §ROSTER / §Dossier-mode / §Frozen-dead. All seven carry an `inbox/` (Will-ruled 2026-08-02, built 8/3 — `TEAM.md:9-20`).
-
-**One line:** *"Is the U.S. consumer cracking, and how fast does the cost/employment squeeze convert into credit deterioration that lands on banks?"*
-
-## 2. File anatomy (where the richness lives) — HEAVY: `thesis/` + `workbook/` + `docket/` + `sub_agents/` + two board ledgers
-
-| File | Holds | Richness? |
+| Field | Value | Evidence |
 |---|---|---|
-| `CLAUDE.md` (290 ln / **48,543 B**) | charter: identity, domain scope, K-shape methodology, **the fleet's longest BOOT+CLOSEOUT contract** (steps 0→16 with a September-16 "execution contract" reconciliation at `:90-92`), doc-ownership/mirror-pair table (`:162-179`), workbook-mutation discipline (`:182-197`), send/receive matrices (`:200-223`), key thresholds (`:226-237`), FILES map (`:252-290`). ⚠️ **Boot steps are numbered separately from lines** — step 5b = `:73-74`, step 12 = `:101`, step 14b = `:110`, step 15 = `:111`. Cite the line, never the step, in a locator | charter — **the densest in the fleet**; excluded from the read-cap rule (`BLUEPRINTS/READ_CAP.md:38`) but auto-loaded every boot |
-| `STATUS.md` (118 ln / 22,780 B; 70% of the 32,550 B budget) | live dashboard — 4 dashboard tables (Credit `:11` / Housing-consumer `:26` / Insurance-Health `:35` / Macro-Energy `:39`) with Value·AsOf·Status, **CONVERGENCE MATRIX mirror** (`:64`), score histogram (`:87`), **Active obligations and limitations** (`:98`), **Current judgment** (`:113`). Score token lives on `:2`. Prediction mirror MOVED OUT 2026-09-01 → `PREDICTIONS_MIRROR.md` (`CLAUDE.md:177`) | live state |
-| `thesis/THESIS.md` (471 ln / 94,117 B) — **canonical** | "Beneath the Ice" **v2.6.6** (`:2`, updated 2026-08-27). Core thesis · 5 Load-Bearing Vectors (`:69`) · **Cross-Industry Data Masking Framework** (`:100`, 4 issuers, narrowed 6→4 at `:102`) · K-shape Selection + Tariff Transmission siblings (`:137`, separation argument `:171`) · Path C ladder + provisional/firm distinction (`:183,:193`) · Path C **Bifurcated Timing Axis** (`:205`) · Path PC (`:225`) · Trade Duration (`:241`) · **Convergence Score 53/70** (`:277`) + histogram (`:306`) + **Independence map** (`:319`, reading rule `:331`) + honest commentary (`:333`) + upgrade path (`:344`) + **Fast Early-Warning 1-mo Kill** (`:355`) · Thesis Evolution (`:370`) · **Exit / Invalidation Rules** (`:395`, instrument pin `:400`, superseded text `:405-407`, masking windows `:426-428`) · Counter-Signals→RED (`:443`) · Open Work Items (`:457`) | **the brain — fleet-exemplary** |
-| `thesis/PREDICTIONS.tsv` (11 cols, **30 CRL rows** + 3 header lines: 2 comment/declaration + 1 column header; 103,186 B) | canonical ledger CRL-01..CRL-30. **15 OPEN · 7 MISSED · 4 CONFIRMED · 1 CONFIRMED\* · 1 MIXED · 1 RETIRED · 1 NO-VERDICT.** Cols: Pred_ID/Date_Made/Prediction/Confidence/Timeframe/Status/Date_Resolved/Outcome/**Invalidation**(9)/Notes/**Instrument**(11). Header line 1 = two-clock (`Last real data refresh: 2026-09-11`); line 2 = a **cadence declaration** answering Staleness Sweep #4 (event-driven, not calendar) | institutional learning loop |
-| `thesis/CHANGELOG.md` (229,073 B) | every version bump + prediction change, old→new. ⚠️ **This is the ONE CARL surface `falsification_scan.py` sees** (class `changelog/pivot log`, CURRENT, stamp 2026-09-16) | history — **SKIP at grade** |
-| `thesis/KILL_RULE_RESPEC_2026-08-15.md` · `HHDC_Q2_2026_GRADING_CARD.md` · `HHDC_Q3_..._TEMPLATE.md` · `TRADEDOWN_INSTRUMENTS.md` · `BRIER_AUDIT_2026-07-24.md` · `CARL_BOOK_DESIGN.md` · `FOMC_JUL28-29_CARL_CONSUMER_LEG.md` | the grading-card layer: pre-registered grade defs + the v2.6.6 kill re-spec working + the T1/T2 trade-down instrument spec + the Brier calibration audit | **where falsification actually gets executed** |
-| `workbook/KB.tsv` (482 rows, max **KB-CARL-486**, 561,702 B, 15 cols, LIVE) | canonical record — Admiralty conf + EMPIRICAL/ESTIMATE/ASSUMPTION epistemic + **Delegated_To** (7 sub-agents) | permanent record |
-| `workbook/{VX,FLOW,BNPL_STRESS,STATE_DIFFUSION,TRENDS}.tsv` | **FROZEN 2026-06-26** banners verified on all five (line 1 of each) | frozen — do NOT append |
-| `workbook/ABS_BASELINE.tsv` | **FROZEN 2026-07-10** banner verified (line 1) — *the old profile's open debt item (d) is CLOSED* | frozen |
-| `workbook/SCHEMA.tsv` (4,211 B) · `workbook/LEDGER_GLOB` | col defs (boot step 3) · **glob extended to `sub_agents/*/workbook/*.tsv` and `*.md`** (STUE 7/31 fix — 37 child ledgers were outside enforcement) | durable method |
-| `PREDICTIONS_MIRROR.md` (20,529 B) | human mirror of the TSV; **machine-checked by consistency_check Check A**. Never resolve here | mirror |
-| `ROADMAP.md` (18,617 B) + `ROADMAP_THREADS.md` (38,755 B) | **RESTRUCTURED 2026-09-05 (Will-directed read-cap fix, `ROADMAP.md:4-6`):** ROADMAP carries a **GENERATED index** (`roadmap_index.py --rebuild`; `--check` is a closeout gate — verified 2026-09-17: `✓ byte-for-byte, 35 thread(s)`, rc=0); the per-thread narrative lives in THREADS, **grep-only, never read whole** | cross-session process state |
-| `docket/CATALYSTS.tsv` (24 rows, 7 cols) + `docket/CALENDAR.md` | **single source of truth for forward catalysts**; boot countdown inside `boot.py`; past-due rows flagged "integrate & prune". **Check C (TSV↔CALENDAR) was EVALUATED AND DECLINED — no script checks this pair** (`CLAUDE.md:178`; reasoning in `scripts/CONSISTENCY_CHECK_SPEC.md:249`) | forward state |
-| `NEXUS_BRIEF.md` (9,160 B) | cross-agent twin of SCRATCH; **mandatory every session**, and the **fold must be the LAST write-back** (NEXUS Amendment 10; checkable as brief-commit-ts ≥ STATUS-commit-ts, `CLAUDE.md:110`, boot step 14b). Header at HEAD: `As of: 2026-09-17 08:46 ET \| STATUS commit: a5bfc743b` | sync surface |
-| `SCRATCH.md` (7,392 B) / `MEMORY.md` (11,908 B) / `TEAM.md` (14,029 B) / `SPAWN_PROTOCOL.md` (13,461 B) | handoff (template-rewritten every session) / persistent feedback+findings / sub-agent roster+freshness+spawn rules / how to spawn | process memory |
-| `board/BOARD_LOG.tsv` (766 ln, 9 cols) **and** `board_log.tsv` (70 ln, 5 cols) | **TWO live, non-duplicate ledgers**: `board/BOARD_LOG.tsv` = v0.1 canonical disposition scan of `BOARD/INDEX.md`; root `board_log.tsv` = v0.2 delivery-lane mirror **read by `AGENTS/WALTER/tools/walter_doctor.py` at exactly that path with NO fallback** (`CLAUDE.md:73-74`, boot step 5b) | intake ledgers |
-| `TRADE.md` (51 ln) | **⛔ RETIRED BY DESIGN (Jun 26)** — transmission-middle desk holds no book. **NOT a gap** (see §4; FILES row at `CLAUDE.md:262`) | retired stub |
-| `scripts/` (16 files + `data/` + `__pycache__`; 20 tracked paths) | `boot.py` (boot step 7.0 orchestrator, `:34-61` — thresholds · gas_tracker · consumer_pulse · housing_pulse · docket_countdown · abs_monitor · consistency_check · **board_gap unconditionally, fail-closed rc=2**) · `consistency_check.py` (**60,338 B — Checks A/B/D/E/F/G SHIPPED**; C declined) + its 24,336 B spec · `roadmap_index.py` · `board_gap.py` + `test_board_gap.py` · `brier_audit.py` · domain pulls | **the fleet's deepest agent-local check suite** |
-| `handoff_RED/` (6 files) | counter-evidence staged for RED. `COUNTER_LOG.md` fresh (last commit 2026-09-11); the other four are Apr–Jun vintage **by design** — CARL stages, RED owns, **do NOT maintain** | cross-agent stage |
-| `sub_agents/` (155 tracked files) | see §1 and §5. Per-agent anatomy → `upgrades/CARL_SUBAGENT_AUDIT_2026-07-10.md` | audited layer |
-| `archive/`, `status_archive/`, `research/`, `domain/sources/` | rotation blocks, retired docs, deep dives; `domain/sources/2026-09-16_{key-file-audit,news-catchup,closeout-procedure-review}.md` are the freshest reports | reference |
+| Domain | U.S. consumer stress: card, auto, student, mortgage delinquency; spending and K-shape; gas pass-through; ABS; insurance, health and small-business cost (via children) | CLAUDE:3, :20-32 |
+| Class | Market (FLEET_MAP row; ROSTER active, "Consumer & credit-transmission macro") | ROSTER:68 |
+| Role in chain | middle of LABOR → CARL → REGINALD: converts employment and cost stress into credit deterioration | CLAUDE:4 |
+| Thesis | "Beneath the Ice" v2.6.7, 52/70 under registered rules; "60% fragile" is an assumption, broad spending collapse not established | THESIS:2; CLAUDE:12; STATUS:5 |
+| Not owned | employment (LABOR), bank impact (REGINALD), migration (MARCO), oil spot (HAWK/BRENT), counter-thesis (RED), housing assets (HOMER since 7/12) | CLAUDE:23, :34-39 |
+| Position surface | none: `TRADE.md` is a RETIRED stub; tradeability reads go to TERRY by packet | TRADE:1; CLAUDE:261 |
+| Unusual feature | seven named sub-agents, each with charter, inbox and ledgers; parent is system of record | CLAUDE:287; TEAM:35 |
+
+## 2. File anatomy (tracked at `46bee4f26c`)
+
+| Folder | Files | Bytes | Role |
+|---|---:|---:|---|
+| (root) | 20 | 311,588 | charter, STATUS, TEAM, MEMORY, SCRATCH, NEXUS_BRIEF, ROADMAP (+THREADS, BACKLOG), PREDICTIONS_MIRROR, SPAWN_PROTOCOL, SIGNAL_INTAKE, retired TRADE, `board_log.tsv` |
+| `thesis/` | 13 | 710,675 | THESIS (canonical), PREDICTIONS.tsv, CHANGELOG, kill re-spec, HHDC cards, TRADEDOWN_INSTRUMENTS, REVISION_LEDGER |
+| `workbook/` | 10 | 904,541 | KB.tsv (live, last KB-CARL-663, 12/01); VX, FLOW, BNPL_STRESS, STATE_DIFFUSION, TRENDS, ABS_BASELINE all FROZEN; SCHEMA; LEDGER_GLOB |
+| `scripts/` | 23 | 460,592 | `boot.py`, `consistency_check.py` + spec, `board_gap.py`, `roadmap_index.py`, `revision_ledger.py`, `brier_audit.py`, domain pulls, `data/` |
+| `sub_agents/` | 203 | 5,601,041 | seven children (table below) |
+| `docket/`, `board/` | 2, 2 | 60,763, 307,843 | CATALYSTS.tsv (38 rows, none past-dated) + CALENDAR twin; `BOARD_LOG.tsv` v0.1 disposition ledger |
+| `handoff_RED/`, `handoff_WALTER/` | 6, 2 | 65,785, 48,016 | staged counter-evidence (RED owns); WALTER liaison |
+| `registry/`, `templates/`, `book/`, `outbox/` | 1, 1, 2, 15 | 44,238 + 95,323 | receipts; SCRATCH template; paper sleeve; PROME asks (newest 9/30) |
+| `inbox/` | 459 | 1,209,101 | 1 unprocessed (`WALTER/SIG-W-20261202-010.md`) |
+| `domain/`, `research/`, `archive/`, `status_archive/` | 121, 174, 35, 7 | 9,350,369, 32,910,773, 957,010, 440,516 | sources, deep dives, rotations; `archive/CHARTER_HISTORY.md` holds the charter's H-notes |
+
+Key sizes: `CLAUDE.md` 45,180 B (289 lines; 90% of the 50,000 B charter ceiling) · `STATUS.md` 24,055 B (115 lines; 73.9% of 32,550 B) · `MEMORY.md` 13,726 B (67 lines) · `TEAM.md` 16,942 B · `thesis/THESIS.md` 100,784 B · `thesis/PREDICTIONS.tsv` 151,966 B · `thesis/CHANGELOG.md` 277,438 B · `scripts/consistency_check.py` 60,338 B.
+
+**Sub-agents** (charter / STATUS bytes; ledgers under `workbook/`; state from each child's own header):
+
+| Child | Charter | STATUS | Ledgers | State at cutoff |
+|---|---:|---:|---|---|
+| STUE (student loans) | 47,588 | 69,632 | CASCADE, SERVICER, STATE_DQ, TIMELINE, EXPECTED_SIGNALS_TRACKER | standing; last updated 11/14 (ES-02 graded); STATUS read as declared bounded head |
+| DOC (health cost) | 18,249 | 19,993 | COST_DRIVER, COVERAGE, ML, PREDICTIONS, VX, FLOW | standing; last real data 10/28, parent read 11/10 |
+| GIG (gig economy) | 12,920 | 24,194 | AV_TRACKER, DRIVER_ECONOMICS, PLATFORM, ML, PREDICTIONS, VX, FLOW | standing; last updated 10/29 |
+| POLLY (insurance) | 13,132 | 7,073 | CARRIER, HOTSPOTS, STATE_MARKET, ML, PREDICTIONS, VX, FLOW | dossier-mode; last real data 10/28 |
+| POP (small business) | 13,364 | 22,784 | SECTOR, TARIFF, ML, PREDICTIONS, VX, FLOW | DEMOTED to dossier 7/24; data 4/17 |
+| PHAN (phantom debt) | 3,982 | 14,751 | COCKROACH, PROVIDER, REGULATORY, ML, PREDICTIONS, VX, FLOW | dossier; STATUS FROZEN, entry `DOSSIER.md` (23,290 B); charter unfrozen 10/28 |
+| META (methodology) | 5,005 | none | none | FROZEN 7/10, do not spawn |
 
 ## 3. Per-dimension local representation
 
-| Dimension | Where it lives | Form / local titling | Rich? |
+| Dimension | Where it lives | Local form | Rich? |
 |---|---|---|---|
-| Thesis structure | `thesis/THESIS.md` (canonical) → STATUS header line summary | "Beneath the Ice" **v2.6.6**; 5 Load-Bearing Vectors + Paths A/B/C/F/PC + **3 separately-held mechanisms** (Masking `:100` / K-shape Selection `:137` / Tariff Transmission) | exemplary |
-| Convergence / scoring | `THESIS.md:277` Convergence Score (canonical) → `STATUS.md:64` matrix mirror + `:87` histogram | 14 vectors, 5-pt definition biased AGAINST 5, **53/70 (76%)**, per-vector version history + reason-for-change + downgrade trigger; **Independence map** (`THESIS.md:319`) says 14 vectors ≈ **~10 effectively independent roots** (`:331`) — "never read 53/70 as 14 confirmations" | exemplary |
-| Invalidation / exit | `THESIS.md:395` Exit/Invalidation + `:355` Fast Early-Warning 1-mo Kill + per-vector downgrade triggers + the CRL-20/21 masking windows (`:426-428`) + the Path-C ladder; STATUS `:98` Active obligations | **the deepest falsification loop in the fleet**, and it got *deeper* this period: the **full-thesis kill was RE-SPECCED v2.6.6 (8/27)** — leg 2 moved off the CC 90+ balance SHARE onto the NY Fed **Page 14 Data** transition rate into 90+, with a **≥100bp cumulative floor** over 2 consecutive quarters, **base-rated at 5.4% over 94 quarters** against the incumbent's **25.0%** and a direction-only draft's **43.5%** (`THESIS.md:412-418`). The count **RESET 1-of-2 → 0-of-2** (`:410`) and CARL is the beneficiary and said so before Will ruled. **Rider 1: the AS-WRITTEN shadow grade is MANDATORY on every future card** (`:420`) | exemplary |
-| Thresholds | `CLAUDE.md:226-237` KEY THRESHOLDS + STATUS dashboard (live) + PREDICTIONS `Instrument` column + per-vector triggers | named anchors with implication and source-tag discipline. **Live state:** the CC-90+ **13.74% GFC bar is RETIRED** (CRL-05 closed 2026-09-10, Status `NO-VERDICT`, Outcome `NO-VERDICT-BY-BASIS`) and replaced by **CRL-30 flow ≥7.50%**; the send-matrix row for it is struck through in place at **`CLAUDE.md:207`** and the KEY-THRESHOLDS row at **`:232`**, rather than deleted | conformant, and self-correcting |
-| Predictions | `thesis/PREDICTIONS.tsv` (canonical) → `PREDICTIONS_MIRROR.md` (mirror, Check-A-enforced) | 30 IDs; resolved rows carry failure-mode notes; CRL-21/24 carry **literal position-action commitments** | exemplary |
-| Cross-agent routing | `CLAUDE.md:200-223` send/receive matrices + `NEXUS_BRIEF.md` CROSS-DOMAIN + `outbox/` + `board/` | condition→target→priority; **⛔ SIGNALS → WALTER, ANALYSIS/PACKETS → direct** (`CLAUDE.md:101` boot step 12, and the FILES row `:269`, corrected 2026-09-02 off the DAEDALUS route-around census) | conformant |
-| Sub-agent governance | `TEAM.md` + `SPAWN_PROTOCOL.md` + `sub_agents/*/inbox/` | **catalyst-driven, not calendar** (`TEAM.md:64` REFRESH RULES, rewritten 7/10): *"Staleness is a citation rule, not a spawn alarm"* (`:67`). Three lifecycle states: **standing** (STUE/DOC/GIG) · **dossier-mode** (POP/POLLY/PHAN) · **FROZEN** (META). **WQ-183 ② (Will 2026-09-07): the PARENT holds the pen on a sub-agent card** | **fleet-unique — no other desk has this layer** |
+| Thesis structure | THESIS (canonical) | five load-bearing vectors, masking framework, K-shape Selection and Tariff siblings, Path C, Path PC | yes |
+| Convergence / scoring | THESIS:280, :322; STATUS:65-97 | 14 vectors on a 5-point scale, 52/70; independence map: about 10 roots | yes |
+| Invalidation / exit | THESIS:399-446, :358-369 | two-leg full kill (re-specced v2.6.6), per-vector downgrade triggers, fast one-month table, CRL-20/21 masking windows | yes |
+| Thresholds | CLAUDE:226-235, STATUS dashboard, PREDICTIONS `Instrument` | 13.74% bar retired; CRL-30 flow ≥7.50% | yes |
+| Predictions | `thesis/PREDICTIONS.tsv`, 11 columns incl. Invalidation and Instrument | 36 rows CRL-01 to CRL-36: 12 OPEN, 11 MISSED, 5 NO-VERDICT, 4 RETIRED, 3 CONFIRMED, 1 MIXED; event-driven cadence declared on line 2 | yes |
+| Cross-agent routing | CLAUDE:102, :201-222 | signals to WALTER; analysis and packets direct to recipient inbox; `outbox/` for PROME asks | yes |
+| Sub-agent governance | TEAM.md, SPAWN_PROTOCOL.md, child inboxes | catalyst-driven spawns; standing / dossier / frozen | fleet-unique |
+| Agent-local checks | `consistency_check.py` (A, B, D, E, F, G), `board_gap.py`, `roadmap_index.py --check` | closeout gates, exit 1 blocks commit | yes |
 
-## §3b. Invalidation-surface inventory (Falsification-Sweep canonical rows — PAT-088)
-
-⚠️ **Scanner reality, 2026-09-17, and it changed mid-day.** Under the **committed** `falsification_scan.py`, CARL was reported in the prose bucket *"Thesis file is itself dead-bannered"* and emitted **zero** surface rows — a **false positive**: the committed `live_thesis()` tested `"STALE-VINTAGE" in head.upper()`, which matches the *prose* phrase "two stale-vintage recirculation traps" at `thesis/THESIS.md:2`, so a LIVE v2.6.6 thesis was graded dead. DAEDALUS fixed that the same day (banner-FORM regex + `.md` H1 no longer skipped as a comment). Under the **fixed** build the scan emits exactly **ONE** CARL row — `thesis/CHANGELOG.md`, class `changelog/pivot log`, verdict **CURRENT** (stamp 2026-09-16) — and CARL appears in no prose bucket at all.
-
-**Both readings are bad and the second is worse.** A desk whose falsification loop is the fleet benchmark is now represented in the sweep by its **changelog**, graded CURRENT — a clean verdict on a surface that is not a rail. `thesis/THESIS.md` is consumed as the live-version *reference*, never enumerated; `KILL_RULE_RESPEC_2026-08-15.md` cannot match `SURFACE_PATTERNS`' `KILL[_A-Z0-9]*` because the hyphens in the date fall outside the character class. That is a DAEDALUS-lane defect in `SURFACE_PATTERNS` (`falsification_scan.py:38-43`), not a CARL gap. Inventory hand-derived:
+## 3b. Invalidation-surface inventory
 
 | Surface (file) | Kills / flips what | Stamp (in-content) | Fired-state form |
 |---|---|---|---|
-| `thesis/THESIS.md:395` "Exit / Invalidation Rules" | **FULL THESIS KILL** — leg 1 claims <220K × 8wk **AND** leg 2 CC transition-into-90+ falling 2 consecutive quarters with ≥100bp cumulative (`:398-399`) | `THESIS.md:2` `**Updated:** 2026-08-27` + the v2.6.6 clause | 🔢 "CURRENT STANDING: **0 OF 2**" written inline (`:410`); superseded text preserved verbatim at `:405-407`; **shadow grade (AS-WRITTEN vs RE-SPEC) recorded side-by-side on every card** (`:420`) |
-| `thesis/THESIS.md:355` Fast Early-Warning Kill Mechanism | 1-month-cadence early-warning kill table | inherits THESIS header stamp | table rows |
-| Per-vector downgrade triggers inside `THESIS.md:277` Convergence Score table | **single-vector partial invalidation** (V1 <12%×2, V3 <0.65%×2 [FIRED Jul 2, `:292`], V4 <9%, …). ⚠️ **V5's $4.00 AAA gate at `:294` is an UPGRADE gate, not a downgrade trigger** — *"still ≥$4.00 at Monday 8/3 close → EXECUTE 3→4; retrace <$4.00 first → hold 3"*, executed 2026-08-03 | per-row version + reason-for-change cells | vector score moves + a CHANGELOG entry + the STATUS mirror |
-| `thesis/PREDICTIONS.tsv` `Invalidation` column (col 9) on all 30 CRL rows | per-prediction kill/re-arm | header line 1 two-clock `Last real data refresh: 2026-09-11` + a **cadence declaration** (line 2) declaring the ledger EVENT-driven | `Status` cell → CONFIRMED / MISSED / MIXED / RETIRED / **NO-VERDICT** + `Outcome` + `Notes` failure-mode prose |
-| **CRL-20 / CRL-21** masking falsification windows (`THESIS.md:426-428`) | kills the **data-masking sub-thesis**; CRL-21 (Q3-2026 intermediate) carries a literal position action; CRL-20 (Q1-2027 outer) invalidates masking and validates CONTAINMENT | dated in-row | prediction Status + a THESIS version bump |
-| `thesis/KILL_RULE_RESPEC_2026-08-15.md` (26,220 B) | the working that produced the v2.6.6 re-spec — base rates, the rejected drafts, the demonstration that a direction-only rule *would already have killed the thesis at 25:Q2* | filename + 8/27 body stamps | n/a (a derivation, not a live rail) |
-| `thesis/HHDC_Q2_2026_GRADING_CARD.md` (28,817 B) + `HHDC_Q3_2026_GRADING_CARD_TEMPLATE.md` | the **executed** and **pre-registered** grading instruments for the kill's own instrument (NY Fed HHDC Page 14) | filenames carry the quarter | a completed card |
-| `thesis/TRADEDOWN_INSTRUMENTS.md` (10,426 B) | **T1 trade-down disconfirmation battery** — August graded **3 of 3 AGAINST** (`STATUS.md:59`, mirrored at `:77`); "T1 only disconfirms"; DG Q2 IN-SAMPLE, first OOS ~Dec | in-file + STATUS row | STATUS cell ⚪ "hypothesis unsupported"; V8 held at 4 on other evidence |
-| `handoff_RED/COUNTER_LOG.md` (30,513 B, last commit 2026-09-11) | the counter-evidence running log **staged for RED** | in-file dated entries | **CARL stages, RED grades** — CARL must not maintain it |
-| `sub_agents/*/workbook/PREDICTIONS.tsv` (**DOC 10 · GIG 8 · POLLY 8 · POP 8 · PHAN 7**; STUE keeps none) | child-level falsification, in-scope of boot step 7b's due-scan since 7/10 | each file's own header | child `Status` cell; **resolution routes to the owning sub-agent's next spawn, never a CARL-side edit** |
+| `thesis/THESIS.md` § Exit / Invalidation Rules (:399-426) | full thesis: claims <220K for 8+ weeks AND card flow into 90+ (HHDC `Page 14 Data`) falls two consecutive quarters by ≥100bp total; shadow grade mandatory | THESIS:2 `**Version:** 2.6.7 \| **Updated:** 2026-11-25` | standing count `CURRENT STANDING: 0 OF 2` (:414); current grade on STATUS:3 ("NOT FIRED") |
+| THESIS § Fast Early-Warning Kill (:358-369) | one-month vector moves (V5, V12, V10, V16, convergence) | inherits THESIS:2 | score change + CHANGELOG entry + STATUS mirror (V5 4→3 executed 11/25) |
+| THESIS § Convergence Score per-vector triggers (:280-) | single-vector partial invalidation (e.g. V1 <12% two quarters) | inherits THESIS:2 | vector score cell, STATUS:65-97 |
+| THESIS masking windows (:431-432) | CRL-21 intermediate (MISSED 11/06), CRL-20 outer Q1 2027 (OPEN, 1%) | dated in-row | prediction Status + THESIS version bump |
+| `thesis/PREDICTIONS.tsv` col 9 Invalidation | per-prediction kill | line 1 `# Last real data refresh: 2026-11-25` | Status token CONFIRMED / MISSED / MIXED / RETIRED / NO-VERDICT |
+| `thesis/TRADEDOWN_INSTRUMENTS.md` | V8 trade-down hypothesis (Tier 1 can only disconfirm) | `**Created 2026-09-05, Will-directed re-base.**` (:3) | STATUS:58 row tally (October 2/3 AGAINST) |
+| `sub_agents/{DOC,GIG,PHAN,POLLY,POP}/workbook/PREDICTIONS.tsv` | child predictions; in boot step 7b's due-scan | each child header | child Status cell; resolved by the child's next spawn, not a CARL edit (CLAUDE:81) |
+
+Do not scan as live rails: `thesis/CHANGELOG.md` (audit log), `KILL_RULE_RESPEC_2026-08-15.md` (ratified derivation), `HHDC_Q3_2026_GRADING_CARD_TEMPLATE.md` (still titled TEMPLATE), `handoff_RED/` (RED grades).
 
 ## 4. Deviations from standard (+ why)
 
-**Better than blueprint**
-1. **The falsification loop is the fleet benchmark, and it got harder on itself this period.** v2.6.6 didn't loosen the kill, it *base-rated three candidate rules and picked the 5.4% one over the incumbent 25.0%* — then wrote the rejected draft's counterfactual kill (25:Q2) into the file. The mandatory shadow grade means the two counts now start one apart and a divergence **cannot be absorbed silently**. No other desk re-specs a kill against its own base rate and keeps the loser on the page.
-2. **Three-mechanism discrimination held SEPARATE** (masking vs K-shape selection vs tariff transmission, `THESIS.md:100,:137,:171`) — the §"Why this section exists separately" is an explicit falsifiability argument.
-3. **The Independence map** (`THESIS.md:319`) — 14 vectors, ~10 roots, co-rooted pairs named. A convergence score that tells you not to over-read it.
-4. **KB `Delegated_To`** = 7-way fan-out ownership orthogonal to `Status` — richer than a single-desk KB.
-5. **Agent-local mechanical checks that actually gate:** `consistency_check.py` at 60,338 B with Checks **A** (prediction mirror), **B** (convergence score across surfaces), **D** (every OPEN prediction must NAME its resolving series), **E** (cross-ledger threshold monotonicity **across parent AND sub-agent**), **F** (bias tripwire), **G** (registration-time failure-shape lint). Check **C** was evaluated and **declined with reasoning** (`scripts/CONSISTENCY_CHECK_SPEC.md:249`) — and the charter says so in the mirror-pair table (`CLAUDE.md:178`) rather than implying coverage.
-6. **Two structural read-mode splits executed under Will direction, both with a guard:** ROADMAP→ROADMAP_THREADS (2026-09-05, generated index + `--check` gate) and the PREDICTIONS mirror out of STATUS (2026-09-01). CARL argued *why a split is safe here and was not safe for STUE* — it ruled against a hot/cold split on STUE's surface **because no coherence checker reaches a sub-agent, and CARL has one** (`ROADMAP.md:6`).
-
-**Not a gap, do not flag**
-- **`TRADE.md` RETIRED BY DESIGN.** CARL is the transmission *middle*; the L4 trade-feed criterion is met by cross-agent routing to REGINALD/HENRY/OZK/FORGE. Any mechanical "no TRADE.md ⇒ sub-L4" scan produces a false negative here (`CLAUDE.md:262`, TRADE.md's own banner).
-- **`handoff_RED/` files at Apr–Jun vintage.** Staging surface; RED owns. Age is not rot.
-- **`thesis/CHANGELOG.md` at 229 KB.** Append-only audit trail, explicitly SKIP-at-grade.
-- **`CLAUDE.md` at 48,543 B.** `BLUEPRINTS/READ_CAP.md:38` rules charters OUT of the byte budget ("auto-loaded into context, not a Read… watch, don't rotate on this rule"). Watch-worthy (149% of budget in context cost) but **not a breach**.
-
-**Live debt (verified at HEAD 2026-09-17)**
-- (a) **`CLAUDE.md` asserts thesis `v2.5.1` in two places** (`:10`, `:272`) while canon is **v2.6.6** since 8/27.
-- (b) **7 of 24 docket rows are past-dated** (8/29, 8/31 ×2, 9/10, 9/14, 9/15, 9/16) — the boot's own integrate-&-prune flag class.
-- (c) **STUE's bounded-head read rule is self-contradictory and over the hard read cap** — the rule at `sub_agents/STUE/CLAUDE.md:246` names top→end-of-`## CATALYSTS` + `## ROUTED TO PARENT` + `## BOTTOM LINE`, which measures **80,967 B** (verified twice independently) against a 54,250 B hard cap; the whole file is 124,067 B = 381% of budget. **The single largest structural item on this desk.**
-- (d) **17 sub-agent ledgers flagged STALE** by `ledger_staleness.py CARL` — **DOC 5 · GIG 6 · POLLY 5 · STUE 1**; parent ledgers 0 stale. `TEAM.md:3` (9/16) declares that no sub-agent was launched and no child ledger refreshed — the non-refresh is *declared*, the count is not.
-- (e) **4 sub-agent inbox packets unprocessed**, two of them >30d (**DOC 37d**, **POP 33d**; STUE 7d, PHAN 6d) — and TEAM.md's own build spec says packet AGE is a finding. CARL's own top-level `inbox/` is drained (0).
-- (f) **No literal `BOTTOM LINE` heading** in `STATUS.md` (`grep -i` → 0 hits); the function is served by `## Current judgment` (`STATUS.md:113`). Naming-only, not substance.
-- ~~ABS_BASELINE LIVE-stale~~ ✅ **CLOSED** — FROZEN 2026-07-10 banner verified.
-- ~~consistency_check.py IN BUILD~~ ✅ **CLOSED** — A/B/D/E/F/G shipped.
-- ~~STATUS over 250 lines / over cap~~ ✅ **CLOSED** — 118 ln, 70% of budget, `read_cap_check --agent CARL` rc=0, 0 over budget.
+| Deviation | Evidence | Verdict |
+|---|---|---|
+| Two-tier desk: seven sub-agents with own charters and ledgers; LEDGER_GLOB extends staleness scans into `sub_agents/*/workbook/` | CLAUDE:287; LEDGER_GLOB:5-6 | better (layer governed by TEAM.md and Check E across tiers) |
+| No position file; L4 trade leg met by routing | TRADE:1; CLAUDE:261 | by design |
+| Charter states the thesis as "v2.6.6 at 2026-10-28"; THESIS is v2.6.7 since 11/25 | CLAUDE:271; THESIS:2 | debt (minor, owner lane) |
+| Charter caps STATUS at 250 lines; binding limit is the 32,550 B read cap | CLAUDE:158, :257 | debt: stated cap is the non-binding one |
+| `consistency_check.py` docstring says Check B is unbuilt; `check_b` exists and the charter lists six checks | consistency_check:12, :794; CLAUDE:112 | debt (docstring only) |
+| TEAM roster rows date DOC and GIG to Aug 10; child headers say 10/28 and 10/29 | TEAM:49-50; TEAM:17 declares rows hand-written snapshots | debt |
+| Three CARL packets in child inboxes are 34 days old (GIG, PHAN, POP); TEAM calls age over 30 days a finding | TEAM:33; STATUS:107 | debt |
 
 ## 5. Load-bearing context / DO NOT TOUCH
 
-1. **K-shape methodology.** Every datum decomposed bottom-60 vs top-40; "aggregate improvement is NOT improvement if the bottom is still deteriorating." Public issuers (SYF/ALLY) carry survivorship bias. **Payment hierarchy Auto → Mortgage → Student → CC** (`CLAUDE.md:51`).
-2. **The masking framework's 3-mechanism separation** and its deliberate **4-issuer** load-bearing scope (narrowed 6→4 on external review, `THESIS.md:102`). Collapsing them re-breaks falsifiability.
-3. **The v2.6.6 kill spec is Will-ruled and instrument-pinned** (`THESIS.md:400`, verbatim): leg 2 reads **`HHD_C_Report_<QTR>.xlsx`, sheet `Page 14 Data`**, numeric only — **the report prose is chart-only for this series and must not be used**, and **"Never substitute Pg 28" (tracked Pg 14 within ±0.01pp for five quarters, then diverged +0.39pp in 26:Q2)**. Grade both quarters from **ONE vintage** (`:401`). **The AS-WRITTEN shadow grade is mandatory and the two counts start one apart.**
-4. **⛔ 13.74% is DEAD.** CRL-05 closed 2026-09-10 (`NO-VERDICT-BY-BASIS`) — charged-off balances stay on bureau reports ~40%→80% at 1yr (`CLAUDE.md:232`), so a 2010:Q2 peak and a 2026 print are different measurements. **Never re-arm anything on 13.74%.** Successor is **CRL-30** (flow ≥7.50%).
-5. **Bifurcated timing axis** (`THESIS.md:205-211`). Axis A (unsecured monoline, FFIEC-mandated charge-off, un-maskable) is the leading tell but **NEVER a proxy for Axis B** (CRE/regional, extend-and-pretend). A monoline-only break confirms A; it does not flip B.
-6. **Frozen ledgers** — VX / FLOW / BNPL_STRESS / STATE_DIFFUSION / TRENDS (6/26) and **ABS_BASELINE (7/10)**: do not append. KB.tsv is the only live parent ledger.
-7. **KB `Delegated_To` is orthogonal to `Status`** — never overload; a delegated row keeps its ACTIVE/CONFIRMED state.
-8. **Mirror pairs, canonical wins:** THESIS matrix → STATUS matrix (Check B) · PREDICTIONS.tsv OPEN IDs → `PREDICTIONS_MIRROR.md` (Check A) · CATALYSTS.tsv → CALENDAR.md (**hand-verify only — Check C declined, `CLAUDE.md:178`; no script covers this pair**).
-9. **`ROADMAP.md`'s index block is GENERATED.** Edit `ROADMAP_THREADS.md`, then `roadmap_index.py --rebuild`; `--check` is a closeout gate. **Hand-edits to the index are overwritten.**
-10. **`board_log.tsv` must stay at the repo-relative path `AGENTS/CARL/board_log.tsv`.** `walter_doctor.py` reads it there with **no fallback** (`CLAUDE.md:73`); for ~3 months CARL's work sat one directory down and read to WALTER's telemetry as "keeps no board_log" (`board_log.tsv:3`). **Both ledgers are live and are not duplicates.**
-11. **CARL is `BOARD_CONSUMPTION_SPEC` §3.5 pull-complete EXEMPT** (`AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md:116`) — WALTER does **not** deliver to `inbox/WALTER/`. An empty `inbox/WALTER/` is **not evidence of anything** for this desk; the INDEX scan (boot step 5) is the sole channel and it runs unconditionally inside `boot.py` via `board_gap.py`, fail-closed (rc=2 if it cannot read INDEX). ⚠️ §3.5.6 of that spec records the exemption's failure mode materialising on RED — the exemption removes the only artifact that would show the pull was skipped.
-12. **Before any non-acting disposition** (`INFO_ONLY`/`NOTED`/`SKIPPED`) **grep the signal against the OPEN-prediction instrument list.** If it names or bears on a registered series the only legal dispositions are `acted` or `deferred` WITH A DATE. (KB-CARL-450: a resolvability hazard filed INFO_ONLY on 2026-08-15 sat **27 days** inside CARL's own note before CRL-10 was cut **62%→8%** on 2026-09-11 using that same argument.)
-13. **⛔ Never pipe `boot.py` to `tail`/`head`.** It prints progressively with `flush=True` (`boot.py:214`); a piped slow run is indistinguishable from a dead one. Redirect to a file.
-14. **`handoff_RED/` — CARL stages, RED owns. Do not maintain.**
-15. **The PARENT holds the pen on a sub-agent card** (WQ-183 ②, ruled 2026-09-07), with riders: a card edit is a **dated ruling in the parent's tree**, plus the two-correction stop. A peer session's word does not move a child charter.
-16. **META is FROZEN with an explicit do-not-spawn, and POP/PHAN are dossier-mode** — a packet placed in META's inbox has **no scheduled reader whatsoever** (`TEAM.md:25`). Route methodology to DAEDALUS or CARL.
-17. **Cede lines:** HY OAS = LIQUID's series (counter-signal, never double-counted) · labor = LABOR · bank = REGINALD · oil spot = HAWK/BRENT · private-credit gate-count = BROCK · housing assets = HOMER.
-18. **Boot-step numbers are not line numbers.** CARL's charter numbers its boot contract 0→16 with sub-steps (5b, 14b); a locator must cite the line. Map at HEAD: step 5b = `:73-74` · step 12 = `:101` · step 14b = `:110` · step 15 = `:111`.
+| # | Item | Why it matters | Evidence |
+|---|---|---|---|
+| 1 | Kill leg 2 reads HHDC `Page 14 Data` only; never Page 28; one vintage per grade | the kill rule was ratified on this instrument | THESIS:404, :406 |
+| 2 | Shadow grade (as-written vs re-spec) on every card | the two counts start one apart; divergence must stay visible | THESIS:424 |
+| 3 | Leg 1 filters nothing now; leg 2 is the whole kill | do not cite the conjunction as screening | THESIS:416 |
+| 4 | 13.74% card bar is dead; CRL-30 is the successor | never re-arm on 13.74% | CLAUDE:207, :232 |
+| 5 | Six FROZEN `workbook/` ledgers; KB.tsv is the only live parent ledger | appending to a frozen ledger reintroduces rot | CLAUDE:100; VX:1 |
+| 6 | Mirror pairs: THESIS → STATUS matrix (Check B), PREDICTIONS.tsv → PREDICTIONS_MIRROR (Check A); CATALYSTS → CALENDAR hand-verify only | canonical wins; Check B still reads STATUS | CLAUDE:176-179 |
+| 7 | `ROADMAP.md` index is generated; edit `ROADMAP_THREADS.md` and rebuild | hand edits are overwritten; `--check` gates closeout | CLAUDE:77, :105 |
+| 8 | `board_log.tsv` stays at `AGENTS/CARL/board_log.tsv` | `walter_doctor.py` reads that path with no fallback | CLAUDE:74; board_log:2 |
+| 9 | Before a non-acting BOARD/WALTER disposition, grep OPEN-prediction instruments; a match allows only `acted` or dated `deferred` | prior miss | CLAUDE:68, :71 |
+| 10 | Never pipe `boot.py` to `tail`/`head` | a slow run looks dead | CLAUDE:79 |
+| 11 | `board_gap.py --closeout` runs unconditionally; a clean result proves logging, not review | fail-closed BOARD control | CLAUDE:109 |
+| 12 | Child predictions resolve at the child's spawn, never by a CARL edit; CARL holds the pen on child cards | two-tier ownership | CLAUDE:81; TEAM:35 |
+| 13 | META FROZEN, do-not-spawn; PHAN and POP dossier-mode | a packet to META has no reader | TEAM:37 |
+| 14 | `handoff_RED/`: CARL stages, RED owns | never maintain | CLAUDE:269 |
+| 15 | NEXUS_BRIEF rewritten only when a figure, threshold or send/wait changed; last write-back; pin equals STATUS HEAD | WQ-719 A / WQ-721 A | CLAUDE:111 |
+| 16 | A skipped mandatory check makes the closeout partial; record NOT RUN, never PASS | honesty contract | CLAUDE:91, :93 |
+
+Old-profile items that are **dead**: charter 48,543 B (now 45,180 B); "CRL-01..CRL-30, 15 OPEN" (now 36 rows, 12 OPEN); STUE STATUS 124,067 B (now 69,632 B, scoped read at READS:679); `boot.py` mtime staleness (now root `ledger_staleness.py`, boot:144); seven past-dated docket rows (none); "WALTER does not deliver to `inbox/WALTER/`" (lane live since 9/11, CLAUDE:68); NEXUS_BRIEF every session (now on change only); charter "v2.5.1"; PHAN charter FROZEN (unfrozen 10/28); every old line anchor.
 
 ## 6. Maturity snapshot
 
-**Per `FLEET_MAP.tsv` CARL row at HEAD commit: L4 / conf H / last-scored 2026-09-01** (classification not restated here). Work queue → `AGENTS/DAEDALUS/upgrades/CARL_CARD.md`; sub-agent layer → `upgrades/CARL_SUBAGENT_AUDIT_2026-07-10.md`.
+Grade lives in `FLEET_MAP.tsv` (row dated 2026-12-02 after this cutoff). Where a grader reads each leg:
 
-Section-level read at 2026-09-17: **exemplary** on Thesis / Convergence / Invalidation-exit / Predictions / Agent-local checks; **conformant** on Thresholds / Cross-agent routing; **fleet-unique** on sub-agent governance. Both L4 criteria are met (trade-feed via cross-agent routing; signals flowing via NEXUS_BRIEF + outbox + SIGNALS.md).
+| Leg | Read |
+|---|---|
+| L0 skeleton | CLAUDE.md sections (T1) |
+| L1 current judgment | STATUS:2-3, :109-112 |
+| L2 logging | `workbook/KB.tsv` (last KB-CARL-663, 12/01); PREDICTIONS.tsv `Date_Made` |
+| L3 convergence | THESIS:280-335; STATUS:65-97 |
+| L3 exit rules | THESIS:399-446, :358-369 |
+| L3 predictions resolving | PREDICTIONS.tsv Status and `Date_Resolved` (CRL-32 MISSED 11/25, CRL-34 CONFIRMED 11/17) |
+| L3 dated falsification | § 3b rows; `docket/CATALYSTS.tsv` |
+| L4 trade leg | no book (TRADE:1, CLAUDE:261); TERRY packets (not read here) |
+| L4 signals flowing | NEXUS_BRIEF.md; CLAUDE:201-215 send table |
+| L5 clean closeouts | SCRATCH.md checks list; STATUS bytes against 32,550 B; consistency_check exit |
+| L5 sub-agent layer | child STATUS headers (§ 2 table); TEAM roster |
+| L5 mechanical QC | N/A (WQ-181 ②) |
 
-⚠️ **The committed row's three `Next_upgrade` legs are all discharged at HEAD** — the `boot.py` failure-marker whitelist was widened on 2026-09-01 at **21:51** (`052c36faf`) and casefolded at **22:05** (`dcfdb9037`), i.e. **23 minutes after the row was cut** (Production Review #5, `31e0b90d7`, 21:28:53); `FAILURE_MARKERS_CF` now carries `"ERROR"` at `boot.py:91-97`. PREDICTIONS carries a graded cadence declaration; PHAN hygiene clocks were bumped 9/10-9/11. **DAEDALUS has already begun encoding this: the working tree carries an uncommitted CARL row at last-scored 2026-09-17 with Gaps reading "L5 DENIAL REFUTED … All three prior Next_upgrade legs are discharged or re-homed."** The ladder's `zero YEYOU flags` leg is a **default-zero instrument that can never fire** (PAT-060 / WQ-181 ②, ruled N/A) — adjudicate L5 on the remaining legs only.
+`upgrades/CARL_CARD.md` was not re-read.
 
 ## 7. Open questions / comprehension gaps
 
-- **Q1 — What is the live L5 verdict?** The row's three named blockers are cured. Is there a *new* blocker, or is CARL an L5 candidate at the 2026-09-19 sitting? **NOT-ADJUDICATED** from a reader/verifier seat.
-- **Q2 — Who owns the STUE bounded-head fix?** WQ-183 ② says the parent holds the pen, and the defect is in `sub_agents/STUE/CLAUDE.md:246` (CARL's tree). The measurement that the head is **80,967 B** under the literal rule has now been made twice independently and agrees to the byte; CARL may still read the boundary differently. Needs CARL's own re-measure before the fix.
-- **Q3 — Are the two dossier-mode inboxes (POP, PHAN) doing net harm?** TEAM.md names the risk and the READMEs disclose it, but there are live packets sitting in them (POP 33d). Is "an inbox with no scheduled reader, disclosed" the right design, or should dossier-mode packets route to the parent?
-- **Q4 — CRL-06 metric ambiguity (FC filings vs starts basis).** `STATUS.md:33` says "CRL-06 closed CONFIRMED July16 on starts." Reads resolved at HEAD; the underlying grade was not verified against ATTOM. **CANNOT-EVALUATE.**
-- **Q5 — Is the `docket/CATALYSTS.tsv` ↔ `CALENDAR.md` hand-verify pair actually being run?** Check C is declined by design, so the only evidence of a pass is a session saying so. No receipt found.
-- **Q6 — The GIG ratification thread.** `sub_agents/GIG/RECONCILIATION_DRAFT_2026-07-10.md` still exists at HEAD alongside `GIG/STATUS.md` (refreshed 8/10). Whether the draft was ratified or superseded is not readable from the files. **CANNOT-EVALUATE** — needs CARL's word.
+1. **FLEET_MAP open list**: the row names CRL-23, 28, 29, 30, 31, 35, 36; the ledger also has CRL-10, 12, 13, 20 and 22 OPEN (several at 1%).
+2. **Q3 HHDC card**: the Q3 kill grade (NOT FIRED) is on STATUS:3; the `thesis/` card is still titled TEMPLATE. Where the graded card lives, and whether it was frozen before the 11/10 print, is unverified.
+3. **READS.tsv**: I found READS rows for STUE and PHAN under CARL's tree but none with CARL as reader. Whether CARL's own boot reads are declared elsewhere was not checked.
+4. **Not read**: `ROADMAP_THREADS.md`, `ROADMAP_BACKLOG.md`, `SPAWN_PROTOCOL.md`, `SIGNAL_INTAKE.md` past their heads; the domain pull scripts; child charter interiors; `upgrades/CARL_CARD.md`.
+5. **Root clutter**: `ARCH_REPORT_2026-06-26.md`, `STARTUP_2026-09-16.md`, `2026-07-16_gas-4dollar-crossing-card.md` at the desk root; retirement test not run.
+6. **After the cutoff**: the FLEET_MAP L5 / M raise and any 12/02 CARL session.
