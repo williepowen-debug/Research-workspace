@@ -1,0 +1,55 @@
+section	claim	path	line	quote
+1	Domain line	AGENTS/HOMER/CLAUDE.md	35	Monitor U.S. housing market stress across the foreclosure pipeline
+1	Class Market	AGENTS/HOMER/CLAUDE.md	38	**Class:** Market (graded against
+1	No book by charter	AGENTS/HOMER/CLAUDE.md	39	HOMER holds no positions and has no TRADE surface
+1	FLEET_MAP class and grade at cutoff	AGENTS/DAEDALUS/FLEET_MAP.tsv	35	L4 passes reading A3 (charter no-book clause
+1	ROSTER responsibility class	PROME/ROSTER.md	96	Full domain authority; proof criteria pending
+1	Trepp MF ownership	AGENTS/HOMER/CLAUDE.md	54	HOMER is primary owner of the Trepp CMBS-MF row
+1	No statewide Florida figure	AGENTS/HOMER/CLAUDE.md	63	HOMER PUBLISHES NO STATEWIDE FLORIDA FIGURE. CORAL RULES.
+2	Charter size	AGENTS/HOMER/CLAUDE.md	0	BYTES=39026
+2	STATUS size	AGENTS/HOMER/STATUS.md	0	BYTES=22750
+2	PREDICTIONS size	AGENTS/HOMER/thesis/PREDICTIONS.tsv	0	BYTES=52753
+2	THESIS size	AGENTS/HOMER/thesis/THESIS.md	0	BYTES=21953
+2	LESSONS size	AGENTS/HOMER/LESSONS.md	0	BYTES=18599
+2	Docket size	AGENTS/HOMER/docket/CATALYSTS.tsv	0	BYTES=120908
+2	STATUS soft line	AGENTS/HOMER/CLOSEOUT.md	12	['OK','SOFT-BREACH','HARD-BREACH'][(b>22785)+(b>32550)]
+3	Thesis paragraph	AGENTS/HOMER/thesis/THESIS.md	12	U.S. housing credit stress is BUILDING AND CONVERTING at once.
+3	Convergence join	AGENTS/HOMER/thesis/THESIS.md	129	CARL scores its vectors; HOMER feeds.
+3	Open prediction HOM-07	AGENTS/HOMER/thesis/PREDICTIONS.tsv	9	ICE First Look for OCTOBER 2026: U.S. foreclosure SALES
+3	Open prediction HOM-09	AGENTS/HOMER/thesis/PREDICTIONS.tsv	11	NAR Existing-Home Sales for NOVEMBER 2026 prints BELOW 3.65M
+3	Open prediction HOM-11	AGENTS/HOMER/thesis/PREDICTIONS.tsv	13	Freddie Mac MULTIFAMILY delinquency rate for NOVEMBER 2026
+5	PREDICTIONS line 1 preamble keeps CRL-06/23 with CARL	AGENTS/HOMER/thesis/PREDICTIONS.tsv	1	remain on CARL's thesis/PREDICTIONS.tsv — parent-retained
+3	HOM-05 missed	AGENTS/HOMER/thesis/PREDICTIONS.tsv	7	RESOLVED MISSED 2026-12-01 — Trepp November MF DQ 8.25%
+3	HOM-06 hit	AGENTS/HOMER/thesis/PREDICTIONS.tsv	8	RESOLVED HIT 2026-12-01 — November breadth 30/100
+3	Packets to HENRY and TERRY	AGENTS/HOMER/STATUS.md	148	Packets: HENRY (af158f8643), TERRY tradeability (6b11e34dbd)
+3b	Kill rail stamp	AGENTS/HOMER/thesis/THESIS.md	3	**Kill rail re-derived: 2026-09-29** · **Criteria FROZEN
+3b	Fired-count form	AGENTS/HOMER/thesis/THESIS.md	169	LITERAL FIRED-COUNT: 0 of 5 legs
+3b	Decision rule both cores	AGENTS/HOMER/thesis/THESIS.md	79	**C1 AND C2 both KILLED** | **THESIS FALSIFIED.**
+3b	Formal grade record	AGENTS/HOMER/thesis/FORMAL_GRADES.md	9	0 of 5 legs KILLED (4 NOT FIRED, 1 UNGRADED)
+3b	Two-arm kill rule	AGENTS/HOMER/STATUS.md	142	stay EMPTY while one arm of a two-arm kill has fired
+3b	Servicer watch moved	AGENTS/HOMER/registry/SERVICER_WATCH.md	3	Moved 2026-11-25 from `docket/CATALYSTS.tsv` row 3
+3b	Servicer class A fired	AGENTS/HOMER/STATUS.md	33	CLASS A FIRED AGAIN 2026-11-16
+3b	Prereg written	AGENTS/HOMER/registry/PREREG_2026-10_TREPP_MF_PRINT.md	3	**Written:** 2026-10-28 (Wed)
+4	Charter stale PREDICTIONS size	AGENTS/HOMER/CLAUDE.md	23	the file is ~36 KB, over the 32,550 B read cap
+4	READS stale PREDICTIONS size	PROME/registry/READS.tsv	739	file ~41 KB over cap, declared scoped 2026-10-28
+4	Boot numbering 6b before 6a	AGENTS/HOMER/CLAUDE.md	18	6b. **Threshold scan (built 2026-10-28, Will-approved):**
+4	LESSONS dated re-measure	AGENTS/HOMER/LESSONS.md	6	Re-measure at every append** and by **2026-12-02**
+4	Docket read-cap row	AGENTS/HOMER/docket/CATALYSTS.tsv	36	READ-CAP re-measure — LESSONS.md + STATUS.md boot reads
+4	Prior headers moved to line 2	AGENTS/HOMER/workbook/PIPELINE.tsv	2	moved off line 1 on 2026-10-28 so the staleness reader sees one clock
+5	Band retune Will-gated	AGENTS/HOMER/CLAUDE.md	142	Re-levelling any pinned rung is a RETUNE and is WILL-GATED
+5	Ratio band annual only	AGENTS/HOMER/CLAUDE.md	175	RATIO BAND — ATTOM YEAR-END DATA ONLY
+5	Registry moves nothing	AGENTS/HOMER/registry/THRESHOLDS.tsv	2	*** THIS FILE MOVES NOTHING. ***
+5	board_log never rotate	AGENTS/HOMER/CLAUDE.md	24	Never rotate `board_log.tsv` to fix this
+5	KB frozen	AGENTS/HOMER/workbook/KB.tsv	1	# FROZEN 2026-07-10 — not maintained since 2026-05-02
+5	corrected SV hazard	AGENTS/HOMER/MEMORY.md	20	`state_vectors/corrected/` is a retrieval hazard
+5	Formal grades frozen	AGENTS/HOMER/thesis/FORMAL_GRADES.md	3	never write a new print here.
+5	fetch_series scope	AGENTS/HOMER/tools/fetch_series.py	5	It writes ONLY under data/series/
+5	filing_reader draft only	AGENTS/HOMER/tools/filing_reader.py	6	Markdown file under reports/filing_drafts/ and nothing else
+5	Prereg frozen on commit	AGENTS/HOMER/registry/PREREG_2026-10_TREPP_MF_PRINT.md	4	FROZEN ON COMMIT OF THIS FILE.
+5	Closeout step numbers citable	AGENTS/HOMER/CLAUDE.md	31	step numbers are unchanged and stay citable
+5	MF wall dead	AGENTS/HOMER/CLAUDE.md	82	RETIRED 2026-09-02, DO NOT CITE EITHER FIGURE
+5	Spread survey-matched	AGENTS/HOMER/STATUS.md	54	Tue 11/24 10Y, survey-matched
+6	READS HOMER declaration	PROME/registry/READS.tsv	717	# HOMER first declaration: 28 reader-signed rows
+6	Next formal grade docket row	AGENTS/HOMER/docket/CATALYSTS.tsv	32	2027-02-20 — FORMAL GRADE (THESIS §4)
+7	Plan of record fetch_series	AGENTS/HOMER/SCRATCH.md	28	keep or delete by the end of the December refreshes
+7	Gate registration	PROME/GATES.tsv	21	GATE-HOMER-THESIS-KILL
