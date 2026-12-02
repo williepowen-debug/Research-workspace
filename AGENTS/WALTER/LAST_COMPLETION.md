@@ -34,7 +34,7 @@ Calendar coverage cutoff: 2026-12-02T20:49:39Z (research/2026-12-02_walter-e2/CA
 
 - Will's two items that BRENT asked about (the 'Middle East alert' and SPR news) were found in Will's third bookmark scan and carded within about 7 minutes of BRENT's message, with two recirculations caught (the Saudi departure order is 10/21; the Trump quote is 12/1).
 - The Hormuz LNG carrier hit reached FALCON and SAM with its corrections (ADNOC-managed, GasLog bareboat; no attribution); PROME woke FALCON.
-- **Own errors:** 031 item 13 framed a bookmark SPR claim as conflicting with BRENT's reading (it does not; corrected by 033); 034 carded the Cocoa line that the prior carry called a registration baseline (kept, disclosed; folds from now); typed stamps replaced from `date`; the 03964b7a0c message stamp reads as PROME's send time (noted in e657d50f2e); told Will of a duplicate doorbell row for 023 that does not exist (a truncated display); BM-20261202-04 declared after triage rather than before (charter 10.5). Cards 030, 031 and 033 were typed with clusters not in CLUSTER_TAXONOMY (SEMIS, MULTI) and 033 lacked `corrects:`; doctor caught both at closeout; frontmatter fixed inline (030 AI_INFRA_CAPEX, 031 and 033 MISC; 033 corrects 031 and 028), bodies unchanged, index rebuilt.
+- **Own errors:** 031 item 13 framed a bookmark SPR claim as conflicting with BRENT's reading (it does not; corrected by 033); 034 carded the Cocoa line that the prior carry called a registration baseline (kept, disclosed; folds from now); typed stamps replaced from `date`; the 03964b7a0c message stamp reads as PROME's send time (noted in e657d50f2e); told Will of a duplicate doorbell row for 023 that does not exist (a truncated display); BM-20261202-04 declared after triage rather than before (charter 10.5). Cards 030, 031 and 033 were typed with clusters not in CLUSTER_TAXONOMY (SEMIS, MULTI) and 033 lacked `corrects:`; doctor caught both at closeout; frontmatter fixed inline (030 AI_INFRA_CAPEX, 031 and 033 MISC; 033 corrects 031 and 028), bodies unchanged, index rebuilt. R1 rows COR-20261202-03/-04 first named only each corrected card's recipients; closeout_check REVIEW; widened to the corrected-and-correcting union, then PASS.
 
 ## GAPS
 
@@ -59,7 +59,7 @@ Unchanged. Verbatim at research/2026-11-11_light-closeout/LC-ROTATED.md § OPEN 
 
 Tier 2 FULL closeout, walter-b7 boot 2 (walter-e2), desktop, 2026-12-02. Publication is not consumption.
 - Publication: the 8 session commits above were on origin/master before closeout (fresh fetch 20:50Z); the closeout commit and this receipt are verified by safe-push.
-- Delivery: signal date 20261202; counts after reconcile_delivery_log --apply are recorded in the JSON below. Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD. Consumed per the recipients' own messages: BRENT (027, 028, 031), TERRY (032 NO CARD), LIQUID (024 acted, 026 overlap).
+- Delivery: signal date 20261202, 155 of 155 rows delivered after reconcile_delivery_log --apply following the closeout push d462abf6c1 (43 flipped, 0 orphans). Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD. Consumed per the recipients' own messages: BRENT (027, 028, 031), TERRY (032 NO CARD), LIQUID (024 acted, 026 overlap).
 - Full tier: REGISTRY step 13, NETWORK AWARENESS, MEMORY, FILTER POSTURE (unchanged; labor toward LOOSE to payrolls 12/4; FOMC window decision Sat 12/5), 7j pre-commit flood run (Cocoa above its line, carded 034; Inyo CA update, no card case; marked), session-end threshold scan (no fire), retirement review (no WALTER research item newly past the 60-day cutoff since the 18:34Z review, same day).
 - Selected checks: closeout_run full at research/2026-12-02_walter-e2/closeout-full/.
 - Root session-end steps: 1b orphan (three leftover paths fixed at 03964b7a0c; bookmarks-scan*.txt ignored); 1c consumer (own figure superseded: 031 item 13 and 028 by 033, R1 rows in the same commit 7f231cba99); 1d memory index (no auto-memory written); 1e claim check at commit.
@@ -71,13 +71,14 @@ Tier 2 FULL closeout, walter-b7 boot 2 (walter-e2), desktop, 2026-12-02. Publica
  "next_review": "2026-12-03",
  "publication": [
   {"commit": "a2b0d8646e", "state": "published", "note": "20261202-022"},
-  {"commit": "7f231cba99", "state": "published", "note": "20261202-033; 023 to 032 in the commits between"}
+  {"commit": "7f231cba99", "state": "published", "note": "20261202-033; 023 to 032 in the commits between"},
+  {"commit": "d462abf6c1", "state": "published", "note": "closeout commit, 20261202-034; safe-push CONFIRMED"}
  ],
  "delivery": {
   "signal_date": "20261202",
-  "total": 0,
-  "delivered": 0,
-  "note": "PLACEHOLDER until reconcile_delivery_log --apply after the closeout push"
+  "total": 155,
+  "delivered": 155,
+  "note": "reconcile_delivery_log --apply after the closeout push d462abf6c1 (43 pending to delivered, 0 orphans). Delivered is not consumed. RED, PROME, CARL INFO by BOARD diff; TERRY by BOARD"
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
