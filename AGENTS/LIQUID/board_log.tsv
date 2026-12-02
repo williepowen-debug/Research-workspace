@@ -977,3 +977,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-02T13:48:20-0500	SIG-W-20261202-017	info-only	INBOX_WALTER	Cushing 25.023M, above the 20M line; no LIQUID row moves.
 2026-12-02T13:48:20-0500	SIG-W-20261202-020	info-only	INBOX_WALTER	FedNow intermediary rule (LIQUID info): no funding gauge moves. Trepp December CMBS hard maturities $4.88B, 62% with special servicers: CREED's; no LIQUID row.
 2026-12-02T13:48:20-0500	SIG-W-20261202-022	info-only	INBOX_WALTER	NSA post-quantum guidance: CYPHER's; no LIQUID funding read.
+2026-12-02T13:48:47-0500	SIG-W-20261202-026	noted	INBOX_WALTER	Duplicate of my own 13:47 ET read (13:30 ET op $4M, day $2.604B); figures match; already in STATUS §1 and logged on 025.
