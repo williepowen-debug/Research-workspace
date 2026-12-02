@@ -1,6 +1,6 @@
 # BOND — Trade Recommendations
 
-**Last Updated:** 2026-11-05 — November QRA graded (F1/F3 NOT FIRED), auction health 4→3, WQ-592 decline confirmed at Treasury's statement; no new card, threshold or trade proposal.
+**Last Updated:** 2026-12-02 — credit-equity row corrected (it read 'Inactive watch 1/5' since the 10/29 move to 2); no gate, position or token change · prior 2026-11-05 — November QRA graded (F1/F3 NOT FIRED), auction health 4→3, WQ-592 decline confirmed at Treasury's statement; no new card, threshold or trade proposal.
 **Regime:** 🟠 ELEVATED — `thesis/THESIS.md` **v1.2.13** (November QRA graded, auction health 3) (C-36 TWO-PART, ruled 9/1: policy-path channel alive · term premium drove the July delta) · STATUS carries the same. *(This line read "🟡 WATCH escalating · v1.2.3" until 9/29 — a stale header, not a disagreement.)*
 <!-- bond-state: thesis=v1.2.13; regime=C-36-TWO-PART@2026-09-01; gate_a=MET@2026-09-10; rearm=MET@2026-09-23; add=DECLINED@WQ-280; kill=MET-REC@2026-10-01; posture=FLAT@2026-10-30 -->
 
@@ -45,7 +45,7 @@
 | # | Trade | Posture | Conviction | Hold / Add / Kill |
 |---|---|---|---|---|
 | 1 | **Duration-short sleeve** (Sep-30 77P — **GONE, sold 9/30**; Oct-16 82P also CLOSED10/12; TBT ×10 SOLD 10/30 per FORGE) | **FLAT — no live line; no add** | 2.5/5 | **NO-ADD under WQ-280 and Will’s standing ruling.** Fired analytical gates do not authorize an add. **Kill: 10Y <4.15 AND 30Y <5.0 for 3 sessions AND a clean refunding** — the THESIS §2 letter, now the ONE spec *(STATUS carried a different exit, "DFII10 <2.00 sustained 5 sessions", introduced by the 9/1 read-cap compression and never in THESIS — corrected to the THESIS letter 9/9)*. The 82P card closed on broker disposal; TBT sold 10/30; nothing left for TERRY to manage on this sleeve. |
-| 2 | Credit-equity lead | Inactive watch | 1/5 | Reactivate on HY OAS +75–100bp from the 263 trough (≈338–363) while VIX <20; strongest if the fast layer leads cash. Distance → STATUS. |
+| 2 | Credit-equity lead | Active watch (no trade) | 2/5 | Reactivation letter: HY OAS +75–100bp from the 263 trough (≈338–363) while VIX <20; satisfied 10/22, 10/23, 10/30, 12/1. Upgrade condition (BOND-written 10/29) unratified; convention sent to Will via PROME 12/2. Credit retaining stress as both markets recover, not leading. State → STATUS. |
 | 3 | Short AI-credit basket | NOT proposed — structure note | 1/5 | GS/JPM 18-name neocloud baskets (7/23), TRS-executable: a crowding-formation mechanism, not a signal. VULCAN owns the thesis. |
 
 ## Closed / Expired · Rejected
