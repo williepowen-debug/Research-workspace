@@ -171,6 +171,12 @@ Notes from the most recent run for the next-WINTERKORN to read first. Captures o
 - **The Tricolor SDNY criminal case is the highest-activity case** (First Brands is in Ch.7 trustee administration since 9/1).
 - **TRADE.md is FROZEN (2026-07-04), OTTO holds no position.** Skip position-expiry additions entirely.
 - **Spawn cadence:** every OTTO session with ≥7 days since your last run, plus T-3 before a tracked hearing (spec CALIBRATION HINTS, re-written 10/14).
+Future format for new PENDING items:
+```
+### YYYY-MM-DD — [category: SCOPE / DATE-ESCALATION / STATUS-SYNC / PREDICTIONS-SYNC / CALENDAR-AMBIGUITY]
+- [one-line description + source + suggested resolution]
+```
+
 ## CHANGES SINCE LAST RUN
 
 *(2026-11-27 18:04 ET, WINTERKORN run start: what moved in the read-set between the 11/19 run and today, 8 days)*
@@ -429,16 +435,11 @@ OTTO-side decisions / actions queued from prior runs. WINTERKORN adds new items;
 - **PREDICTIONS-SYNC:** no resolver date moved. Ares now 12/30, one day before OTTO-33's 12/31 resolve; noted, not a resolver change.
 
 ### 2026-11-27 — TOOLING / BLOCKED (ESCALATION-LOG)
-- omniagentsolutions.com/ACM: 403 to OTTO 11/27; per the root blocked-site rule, not retried and not worked around. Will should be told by OTTO (the rule says "tell Will").
+- omniagentsolutions.com/ACM: 403 to OTTO 11/27; per the root blocked-site rule, not retried and not worked around. Will should be told by OTTO (the rule says "tell Will"). ✅ **OTTO 2026-12-01 (s052): done, Will told in OTTO's boot report 12/01 ~20:2x ET** ("Blocked sites: Verita (Tricolor) and the Car-Mart claims agent both block this computer"); nothing left for WINTERKORN to act on.
 - GoDaddy G2 HTTPS URL failed again; HTTP DER chained to the system root (verify 0). Same as 11/19.
 
 *(The cleared 2026-07-25 and 2026-06-09 PENDING blocks, dispositions inline → `WINTERKORN_MEMORY_ARCHIVE.md`, moved verbatim 2026-10-14.)*
 
-Future format for new PENDING items:
-```
-### YYYY-MM-DD — [category: SCOPE / DATE-ESCALATION / STATUS-SYNC / PREDICTIONS-SYNC / CALENDAR-AMBIGUITY]
-- [one-line description + source + suggested resolution]
-```
 
 ---
 
