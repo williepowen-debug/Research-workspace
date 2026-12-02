@@ -251,7 +251,6 @@
 - finding_crash_residue_over_claims_toward_completion — crash residue reads as FINISHED, to a scanner too; the owner commits it (n=2)
 - finding_frozen_spec_and_the_surfaces_describing_it_drift_apart — the LETTER can't drift; its describing surfaces do; read the letter (n=5)
 - finding_float_precision_empties_the_tie_set_and_voids_the_operator — float ×100 empties the tie set; exact-boundary rows mis-grade BOTH ways (n=4)
-- finding_a_spread_needs_a_basis_neutral_to_what_its_legs_do_not_share — same basis on unlike legs IS the bias; one leg's dividend flips the spread
 - finding_a_named_unchecked_fallback_makes_an_absence_closable — name the unchecked doc; CHECK a declared-empty cell; NEGATIVE result = a fence
 - finding_rereading_a_rows_conditions_without_its_verdict_cell_regrades_a_dead_card — read the REC/verdict cell before re-grading a row; a kill is a WINDOW property
 - finding_a_verbatim_cell_without_its_column_header_reads_as_the_wrong_claim — verbatim is (header + cell); a loss cell under one label read as a payoff
