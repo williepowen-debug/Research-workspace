@@ -70,6 +70,8 @@ This desk has already killed one directory for being a fork waiting to happen (`
 | `PLAYBOOK.md` | What this desk will and will not trade on QQQ, and the pre-ticket gate |
 | `scripts/v_episodes.py` | Re-runnable episode analyzer. `--selftest`, `--integrity`, `--json` |
 
+**Copies (2026-12-02):** `RESEARCH.md` and `scripts/v_episodes.py` were copied byte-identical at commit 79dcc7df44 to `AGENTS/QUBE/collection/` (QUBE, the QQQ instrument desk; DAEDALUS build, Will's word 13:45/13:47 ET). These files stay TERRY's; QUBE's copies are QUBE's. After that commit the two may differ: cite the copy you read, with its path. This README, `PLAYBOOK.md` and `daytrading/QQQ_DESK_CARD.md` were not copied.
+
 ## 🔁 Re-run before quoting anything
 
 ```bash
