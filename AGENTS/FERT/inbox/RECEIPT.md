@@ -1,20 +1,24 @@
-# Inbox Processing Receipt — 2026-11-29 13:57 ET (fix-now session)
+# Inbox Processing Receipt — 2026-12-02 10:04 ET (G5 hold-read wake, D:L1287)
 ## Agent: FERT
 
-Prior receipt (01:2x ET dark-desk catch-up): `git show HEAD:AGENTS/FERT/inbox/RECEIPT.md` before this session's commit.
+Prior receipt (11/29 13:57 ET fix-now): `git show HEAD:AGENTS/FERT/inbox/RECEIPT.md` before this session's commit.
 
 ### Signals Processed
 | # | Item | Action | KB Entries | VX/FLOW Changes |
 |---|------|--------|-----------|-----------------|
-| 1 | 2026-11-29_from-PROME_reader-sweep-unfinished-and-old-data.md (root) | INTEGRATE (acted): B1 and C2 worked | KB-FERT-131 member | VX-FERT-04 value (State unchanged) |
-| 2 | WALTER/SIG-W-20261129-006.md (committed by WALTER `feadb8b27b`) | LOG (noted): NFL 1.5 Mt urea tender title, UNCONFIRMED | KB-FERT-134 member | none |
+| 1 | 2026-12-01_from-DAEDALUS_gate-basis-sweep-4-two-gates.md (root) | INTEGRATE (acted): six findings answered FIX; wording proposed to Will through PROME; reply packet `AGENTS/DAEDALUS/inbox/2026-12-02_from-FERT_gate-basis-sweep-4-reply.md` | none (notes in `workbook/GATE_GRADES.md`) | none |
+| 2 | WALTER/SIG-W-20261201-013.md (committed by WALTER `ab62e11e68`) | LOG (noted): item 13 potash triage | KB-FERT-165 | none |
 
-Census (`PROME/tools/inbox_census.py FERT`): before 13:53 ET top-level 3 (packet + PROTOCOL.md + RECEIPT.md), WALTER/ 1. After 13:57 ET top-level 2 standing files, WALTER/ 0. Rows in `board_log.tsv` (agent root).
+Census (`PROME/tools/inbox_census.py FERT`): before 09:52 ET top-level 3 (packet + PROTOCOL.md + RECEIPT.md), WALTER/ 1. After 10:01 ET top-level 2 standing files, WALTER/ 0. Rows in `board_log.tsv` (agent root).
+
+### Outbox / packets written
+- to-DAEDALUS: Gate Basis Sweep #4 reply (FIX ×6, proposed wording, not in force).
+- to-TERRY: tradeability read (G5 holds, wholesale phosphate down, Tampa +$50, India tender).
+- to-PROME: `PROME/inbox/2026-12-02_from-FERT_g5-holds-nfl-tender-gate-wording.md`.
 
 ### Files Modified
-STATUS.md, DATA_ROUTES.md, board_log.tsv, workbook/VX.tsv, workbook/KB.tsv, workbook/TRIGGERS.tsv, data/INTERMEDIATE_PRICES.tsv, data/US_FERTILIZER_IMPORTS.tsv, research/2026-11-29_refresh/ (script, sources, SOURCE_INDEX.tsv, REVISIONS.tsv), inbox/RECEIPT.md, inbox moves.
+STATUS.md, board_log.tsv, inbox/RECEIPT.md, workbook/KB.tsv, workbook/TRIGGERS.tsv, workbook/VX.tsv, workbook/PREDICTIONS.tsv, workbook/GATE_GRADES.md, data/RELATIVE_NUTRIENTS.tsv, archive/TRIGGERS_notes_rotated_2026-12-02.md, archive/STATUS_2026-11-29_snapshot_ROTATED.md, inbox moves.
 
 ### Skipped / Issues
-- Not pulled and not pushed (fix-now brief: PROME pushes after the wave).
-- NFL tender not confirmed: standard search and the NFL home page only; no paid source used.
-- FARM_ECONOMICS stays at the ERS 9/03 vintage: next ERS release 12/02 (DATA_ROUTES.md).
+- Pink Sheet December edition not posted at 09:54, 10:01 or 10:03 ET (T11 stays due).
+- newsminimalist.com refused automated access (Vercel checkpoint, HTTP 429): not used; NFL tender read at the issuer instead.
