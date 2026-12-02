@@ -1,6 +1,6 @@
 # CORAL — SCRATCH (ephemeral session handoff)
 
-**Session:** 2026-12-02 (Wed) 16:54 → ~17:50 ET — **coral-2026-12-02-evening** (cross-session name `coral-fb`), PROME prome-99 brief on Will's word 16:51 ET, launched from Will's launcher. Opus 5.5 in Claude Code. Boot: root CLAUDE.md, AGENTS.md, USER.md, CORAL CLAUDE.md, docs/GIT_WORKTREE_PROCEDURES.md, PROME/COMPLETION_SPEC.md (late, before the memo) whole; STATUS, SCRATCH, LESSONS, MEMORY whole; CALENDAR December rows; **THESIS head only (not whole)**; boot.py `--quick`; corrections check rc 0. Pull: local 0 behind origin; `git pull --rebase` refused on DAEDALUS's dirty file (theirs, left alone). Fetches `research-bot/1.0`.
+**Session:** 2026-12-02 (Wed) 16:54 → 17:10 ET (memo commit 00bd017a5a; times corrected at 17:11 ET from `date` and commit times after PROME flagged narrative stamps 17:2x–17:50) — **coral-2026-12-02-evening** (cross-session name `coral-fb`), PROME prome-99 brief on Will's word 16:51 ET, launched from Will's launcher. Opus 5.5 in Claude Code. Boot: root CLAUDE.md, AGENTS.md, USER.md, CORAL CLAUDE.md, docs/GIT_WORKTREE_PROCEDURES.md, PROME/COMPLETION_SPEC.md (late, before the memo) whole; STATUS, SCRATCH, LESSONS, MEMORY whole; CALENDAR December rows; **THESIS head only (not whole)**; boot.py `--quick`; corrections check rc 0. Pull: local 0 behind origin; `git pull --rebase` refused on DAEDALUS's dirty file (theirs, left alone). Fetches `research-bot/1.0`.
 **Previous:** 2026-11-29 night, coral-2026-11-29-sunday-night.
 
 ## CHANGES SINCE 11/29 (what the world did)

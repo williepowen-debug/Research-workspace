@@ -1,6 +1,6 @@
 # CORAL — Forward Calendar
 
-*Forward-looking FL catalysts. Mark resolved ✅, add new dates, prune past events at closeout. **Last refreshed 2026-12-02 17:3x ET** (coral-2026-12-02-evening: ✅ MSI #17 early, + #18 12/10; river row re-read and re-dated to ~12/09; 26 resolved rows rotated) · prior **2026-11-29 22:5x ET** (coral-1129 night: ✅ St. Johns records observed, river row re-dated; ✅ DR-4957 answers the second request; two passed hearings marked NOT READ) · earlier refresh history → `archive/CALENDAR_RESOLVED_ROTATED_20261202.md`.*
+*Forward-looking FL catalysts. Mark resolved ✅, add new dates, prune past events at closeout. **Last refreshed 2026-12-02 17:09 ET** (coral-2026-12-02-evening: ✅ MSI #17 early, + #18 12/10; river row re-read and re-dated to ~12/09; 26 resolved rows rotated) · prior **2026-11-29 22:5x ET** (coral-1129 night: ✅ St. Johns records observed, river row re-dated; ✅ DR-4957 answers the second request; two passed hearings marked NOT READ) · earlier refresh history → `archive/CALENDAR_RESOLVED_ROTATED_20261202.md`.*
 
 | Date | Event | What to check | Who cares |
 |------|-------|---------------|-----------|
