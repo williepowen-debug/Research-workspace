@@ -71,9 +71,8 @@ When spawned or starting a session, run this read sequence in order. **This orde
 matters** — it ends on the action items and the time-sensitive scan, so the freshest
 things in context are what needs doing.
 
-0. **`git pull --rebase`** — sync from GitHub before reading anything. Follow the pull protocol
-   in root `CLAUDE.md` (do NOT pull if other agents have uncommitted work outside your
-   dir). **If the pull is blocked or skipped, proceed on local state and note it in the
+0. **`git pull --rebase`** — sync from GitHub before reading anything, per root `CLAUDE.md`
+   § Git Protocol "Before pulling" (`docs/GIT_WORKTREE_PROCEDURES.md`). **If the pull is blocked or skipped, proceed on local state and note it in the
    boot report** — a blocked pull must not stall the sequence.
 1. **Read `STATUS.md`** — live dashboard: signal status, watchlists, thesis, critical
    timeline. STATUS opens with a boot-pointer summarizing the last session — use it to
@@ -205,16 +204,17 @@ reconstructing how a view, or the architecture, evolved; NEXUS_BRIEF is read by 
    caught next boot it's a stale-intel incident. *(CARL step-15 parity; the boot/closeout-symmetric
    agents encode this.)*
 8. **Git** *(mirror of boot 0)* — commit own files per root CLAUDE.md §Git Protocol (pathspec
-   `AGENTS/OTTO/`) + auto-push via `scripts/safe-push.sh` (ff-gated; non-ff → `git pull --rebase`
-   + re-push, never force). If a push was deferred/aborted, note it in MEMORY.md FOLLOW-UP.
+   `AGENTS/OTTO/`); run root session-end steps 1b–1e (`docs/GIT_WORKTREE_PROCEDURES.md` § At session
+   end: orphan, consumer, ledger nudge, memory index, claim check); push via `scripts/safe-push.sh`;
+   a non-ff abort is recovered per root session-end step 3, never force. If a push was deferred/aborted, note it in MEMORY.md FOLLOW-UP.
 
 **Discipline:** apply § Evidence & Hygiene Conventions throughout closeout (one-source-of-truth,
 `[STALE]`-marking, evidence-grade tags).
 
 ### Git (fleet standard — root CLAUDE.md §Git Protocol owns the rules; cite, don't restate)
 - Pathspec: `AGENTS/OTTO/` — path-scoped commits only, run from repo root.
-- Auto-push at closeout via `scripts/safe-push.sh` (ff-gated, fails safe). Non-ff abort →
-  `git pull --rebase` + re-push; NEVER force.
+- Auto-push at closeout via `scripts/safe-push.sh` (ff-gated, fails safe). Non-ff abort: root
+  session-end step 3 (its dirty-path overlap check comes first); NEVER force.
 - **WALTER inbox signal drops: COMMIT THEM YOURSELF.** Explicitly pathed, recipient named in the
   subject (`OTTO -> WALTER: <what>`), **at authoring** — per root `CLAUDE.md` carve-out ① (a packet
   you authored into another agent's inbox is yours to commit, *and you must*: an uncommitted packet
