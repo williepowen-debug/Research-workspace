@@ -1,5 +1,7 @@
 # KRE research — start here
 
+**Working copy moved to KREW (2026-12-02):** since 2026-12-02 the working copy of this collection is `AGENTS/KREW/collection/` (KREW desk, WILL_QUEUE 813 A); this folder is the frozen original and takes no new studies or images. Only this line differs from the copied files.
+
 Organized by PROME at Will's request, November 2, 2026. The main price/co-movement analysis ends **October 30, 2026**; the November 3 redemption study uses official State Street observations through **November 2**. The November 2 snapshot is intraday, potentially delayed, and separate. This is a frozen research collection; it does not change REGINALD's canonical thesis, grades, trading authority or monitoring duties.
 
 **November 3 addition:** [KRE creations and redemptions](REDEMPTIONS.md) consolidates the mechanics, 2025–2026 monthly evidence, rolling windows, source data and interpretation. KRE's wrapper has contracted while NAV rose; redemption alone is not a directional price or bank-credit signal.
