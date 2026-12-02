@@ -1101,3 +1101,7 @@ BOTTOM LINE (tail, s051): Earlier session clauses → cold §23–26. s051: Exet
 CRITICAL TIMELINE header clause (s054 rotation): Pre-fire verified by WINTERKORN 11/27 for rows 11/27–12/11 (2 revisions: Ares 11/30 → 12/30, Goodgame 12/04 → 2027-05-18). Settled rows → `docket/CATALYSTS_ARCHIVE.tsv`; dispositions at `research/2026-10-19_quickwins/calendar_dispositions.tsv`.
 
 | Carvana 10-K delayed or GT resigns | ❌ not fired; Q3 10-Q on time 10/28. Full row cold §23 |
+
+## 32. December2 s055 rotation (verbatim; hot STATUS wins)
+
+> **s054 (12/01, late):** second boot audit (`AUDIT_2.md`); boot summary shows every row within 5 trading days, FAILs on a producer error. Inbox drained (`research/2026-12-01_inbox-drain/`), ML-416 to 422; WQ-804 A on OTTO-33/34; CHG-RED-059 labelled, V4 colour by 12/16. No score moved. Later: B2 boot repair verified by PROME (residue G5, PUNCHLIST #25); Dkt 1484 531 no-title vehicles; OTTO-33 hinges on the bank-suit plaintiff list. CourtListener pages, NYSCEF block us. Older pointers cold §31.
