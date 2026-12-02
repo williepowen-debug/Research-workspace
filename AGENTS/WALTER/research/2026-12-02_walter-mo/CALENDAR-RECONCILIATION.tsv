@@ -1,0 +1,8 @@
+release	period	scheduled_et	outcome	ref
+12/01 SOFR (NY Fed)	2026-12-01	12/02 08:00	CARDED	SIG-W-20261202-011
+Standing repo facility 08:15	2026-12-02	12/02 08:15	CARDED	SIG-W-20261202-011
+ADP National Employment Report	November 2026	12/02 08:15	CARDED (secondary; on no fleet calendar)	SIG-W-20261202-010
+BEA county GDP 2025	2025	12/02 08:30	UNKNOWN (not reviewed; low priority, HENRY)	-
+Car-Mart Nasdaq suspension	-	12/02 09:30	NOT-YET-ELAPSED at cutoff	-
+BLS metro employment	October 2026	12/02 10:00	NOT-YET-ELAPSED	-
+EIA WPSR	w/e 11/27	12/02 10:30	NOT-YET-ELAPSED	-

@@ -1,0 +1,34 @@
+pull start: 2026-12-02T13:35:43Z / 08:35:43 ET
+
+ Ticker     Name                        Price     Change              As-of        Volume
+ ---------------------------------------------------------------------------------------
+ ^GSPC      ^GSPC                    7,404.20     +0.81%  2026-12-01 ⚠stale 5,674,420,000
+ ^VIX       VIX                        $19.27     +0.05%         2026-12-02             0
+ KRE        Regional Banks ETF         $68.89     -0.76%  2026-12-01 ⚠stale    18,980,100
+ WAL        Western Alliance           $69.35     -1.25%  2026-12-01 ⚠stale     1,134,400
+ ZION       ZION                       $61.77     -0.95%  2026-12-01 ⚠stale     1,858,900
+ CRWV       CRWV                       $51.03     +6.40%  2026-12-01 ⚠stale    50,901,600
+ HYG        HY Bond ETF                $76.24     -0.50%  2026-12-01 ⚠stale    40,623,300
+ ^TNX       10Y Treasury Yield          $5.05     -0.12%         2026-12-02             0
+ BZF27.NYM  BZF27.NYM                  $95.82        N/A 2026-12-01⚠unverif             0
+            └─ ⚠ unverified: withheld: session unverified (last trade 2026-11-30T14:25:32-05:00 is stale or mismatched for bar 2026-12-01: not the immediately preceding evening session) · unverified: last trade 2026-11-30T14:25:32-05:00 is stale or mismatched for bar 2026-12-01: not the immediately preceding evening session
+            └─ contract: UNKNOWN (name-cut-inferred-from-width-at-31:'Brent Crude Oil Last Day Financ')
+ BZG27.NYM  BZG27.NYM                  $95.57     +0.82%         2026-12-02        10,283
+            └─ contract: UNKNOWN (name-cut-inferred-from-width-at-31:'Brent Crude Oil Last Day Financ')
+ CLF27.NYM  CLF27.NYM                  $87.26     +0.98%         2026-12-02        60,814
+            └─ contract: Jan 2027 (CLF27)
+ RBF27.NYM  RBF27.NYM                 $2.5706     +1.45%         2026-12-02         6,293
+            └─ contract: Jan 2027 (RBF27)
+ HOF27.NYM  HOF27.NYM                 $3.7981        N/A 2026-12-02⚠unverif         6,337
+            └─ ⚠ unverified: withheld: session unverified (quote/chart price mismatch: fast_info 3.798099994659424 vs history_metadata 3.7983) · unverified: quote/chart price mismatch: fast_info 3.798099994659424 vs history_metadata 3.7983
+            └─ contract: Jan 2027 (HOF27)
+ USO        USO                       $143.55     +4.42%  2026-12-01 ⚠stale     3,129,600
+ JPY=X      USD/JPY                   $161.17     +0.28%         2026-12-02             0
+ EURUSD=X   EURUSD=X                    $1.09     -0.01%         2026-12-02             0
+ ^SKEW      ^SKEW                     $152.58     +2.78%  2026-12-01 ⚠stale             0
+ TTFF27.NYM TTFF27.NYM                 $83.89     +0.18%         2026-12-02            21
+            └─ contract: UNKNOWN (name-cut-inferred-from-width-at-31:'Dutch TTF Natural Gas Calendar ')
+ ES=F       ES=F                     7,428.75        N/A 2026-12-02⚠unverif       151,718
+            └─ ⚠ unverified: withheld: session unverified (quote/chart price mismatch: fast_info 7428.75 vs history_metadata 7429.0) · unverified: quote/chart price mismatch: fast_info 7428.75 vs history_metadata 7429.0
+            └─ contract: Dec 2026 (ESZ26)
+ ⚠ vendor futures quotes run about 10 minutes behind (median, measured 2026-11-05, L925)

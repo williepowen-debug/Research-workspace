@@ -957,3 +957,8 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-02	SAM	SIG-W-20261202-007	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 05:24:20Z (6 peers: otto, nexus, red, prome, dewey, daedalus)
 2026-12-02	CORAL	SIG-W-20261202-008	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 05:24:20Z (6 peers: otto, nexus, red, prome, dewey, daedalus)
 2026-12-02	AEOLUS	SIG-W-20261202-008	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 05:24:20Z (6 peers: otto, nexus, red, prome, dewey, daedalus)
+2026-12-02	TERRY	SIG-W-20261202-009	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 13:37:37Z (2 peers: otto-6d idle, prome-f5 busy); DEWEY stub also in TERRY inbox
+2026-12-02	LABOR	SIG-W-20261202-010	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 13:39:21Z (2 peers: otto-6d idle, prome-f5 busy)
+2026-12-02	CARL	SIG-W-20261202-010	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 13:39:21Z (2 peers: otto-6d idle, prome-f5 busy)
+2026-12-02	HENRY	SIG-W-20261202-010	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 13:39:21Z (2 peers: otto-6d idle, prome-f5 busy)
+2026-12-02	LIQUID	SIG-W-20261202-011	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in my ListAgents read before 13:39:21Z (2 peers: otto-6d idle, prome-f5 busy)

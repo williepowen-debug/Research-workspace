@@ -1,5 +1,32 @@
 # WALTER — LAST COMPLETION
 
+**Tier 1 LIGHT closeout, 2026-12-02T13:39:58Z (walter-cf, laptop, Claude Code Opus 5.5 claude-opus-5-5), on PROME prome-f5's closeout ask 08:40 ET (Will moving to the desktop).** Boot from 08:33 ET, PARTIAL. The Tier 2 record below (walter-db, 06:05Z) stays binding; this block adds to it and supersedes only its items 0, 1 and 4 where stated.
+
+## RESUME — do these first (added by walter-cf)
+
+A. **Releases still to card (12/2, ET):** 09:30 Car-Mart (CRMT) Nasdaq suspension (BROCK info); **10:00 BLS metro employment October (Florida metros; LABOR, CORAL)**; **10:30 EIA weekly w/e 11/27** (Cushing 25.613M [w/e 11/20] vs 20M line; BRT-31 window end; SPR); 13:30 repo operation (LIQUID); Adobe Cyber Monday actual (CARL); United Fidelity reopen test (REGINALD); DTN fertilizer (FERT); FRED 12/1 cells (HY, CCC, VIXCLS not yet published at 13:35Z); BEA county GDP 08:30 (not reviewed). Rows: research/2026-12-02_walter-mo/CALENDAR-RECONCILIATION.tsv.
+B. **Calendar gap:** ADP's monthly report (Wednesday before payrolls, 08:15 ET) is on no fleet calendar; carded late from a secondary page (010). Tell HENRY/PROME to add it to ECON_CALENDAR; read ADP's own table if a desk needs the small-business or state split.
+C. **Flood alerts:** 4 new or changed since the last mark at 13:39Z, NOT read and NOT marked: St. Johns Flood Warnings for Seminole (08:38 ET) and Brevard (08:35 ET) carry the tool's RECORD tag (a one-word prompt, not a grade: read NWPS before any card; IMMEDIATE only on an observed or officially forecast record level); Lake Havasu area Flood Watch; Inyo Flood Warning. The 7j review (due 12/2) is still not done.
+D. **gulf-theater-4:** first batch (Research-Intake a9f7c22) still unread; step 7e did not run this window. PROME wants a noisy-or-not answer.
+E. **USD/JPY 161.17** at 13:35Z (vendor, 12/2 session, provisional), above the 160.715 close of card 001; SAM's leg is LIVE; IMMEDIATE only on an intervention, a confirmed rate check or new joint wording. Not carded.
+F. Not run this window: steps 7e, 7f, 7h, 7j review, 8, 9, 9a; 7g had nothing (top-level inbox empty).
+
+Calendar coverage cutoff: 2026-12-02T13:39:30Z (research/2026-12-02_walter-mo/CALENDAR-RECONCILIATION.tsv: SOFR, repo 08:15, ADP CARDED; BEA county GDP UNKNOWN; later releases NOT-YET-ELAPSED). Prior cutoff 2026-12-02T05:26:10Z.
+
+## STATUS (walter-cf)
+
+Cards 20261202-009 to -011, all PRIORITY: 009 DEWEY loan-level Invisible Exit test, NO VERDICT (+2.21 pp, -1.54 to +6.25; repossession flag unpopulated at Exeter to 02/2025 and Bridgecrest to 09/2024), OTTO and TERRY action; DEWEY handoff moved to inbox/DEWEY/processed; WALTER's duplicate OTTO handoff removed (DEWEY wrote OTTO's copy). 010 ADP November +76,000 (secondary). 011 repo facility $2.6B, SOFR 12/1 4.02, REG-T-08 not met. Boot scan 13:35Z: no registered row fired, no near-trigger watch, no safety-net crossing (premarket; VIX 19.27). Doorbell rows: TERRY (009), LABOR, CARL, HENRY (010), LIQUID (011), all L1-UNKNOWN; OTTO LIVE (otto-6d), no row. Peers at 13:37Z: otto-6d, prome-f5.
+
+**Own errors this window:** one typed stamp ('08:4x ET') drafted into card 009, replaced before dispatch.
+
+## CLOSEOUT RECEIPT (walter-cf, light)
+
+Publication: the commit carrying this block (hash in PROME's message and the safe-push receipt). Delivery rows pending until reconcile after push. Full tier owed (1 full-deferred breadcrumb).
+
+---
+
+Prior record follows verbatim.
+
 **Tier 2 FULL closeout, 2026-12-02 (walter-db, laptop, Claude Code Opus 5.5 claude-opus-5-5), on Will's word 01:03 ET ('lets close out here').** Boot 2026-12-02T05:11:21Z, PROME prome-f5 launch at the Wed 12/2 weekday boot (WILL_QUEUE 709). Prior record, verbatim: research/2026-12-02_walter-db/LC-ROTATED.md (the walter-77 boot 2 Tier 2 version, sha256 61729bd28e403861…), and through it the earlier rotations. Its open items stay binding unless closed below.
 
 ## RESUME — do these first
