@@ -1,0 +1,63 @@
+section	claim	path	line	quote
+2	charter size	AGENTS/NEXUS/CLAUDE.md	0	BYTES=32230
+2	STATUS size	AGENTS/NEXUS/STATUS.md	0	BYTES=22783
+2	PREDICTIONS_MONITOR size	AGENTS/NEXUS/PREDICTIONS_MONITOR.md	0	BYTES=24149
+2	BRIEFS_MAP size	AGENTS/NEXUS/BRIEFS_MAP.md	0	BYTES=24090
+2	LAST_COMPLETION size	AGENTS/NEXUS/LAST_COMPLETION.md	0	BYTES=23981
+2	CONFIRMED size	AGENTS/NEXUS/CONFIRMED.md	0	BYTES=14074
+2	STATUS_COLD size	AGENTS/NEXUS/STATUS_COLD.md	0	BYTES=482410
+2	schema size	AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md	0	BYTES=20407
+1	domain	AGENTS/NEXUS/CLAUDE.md	3	cross-agent signal synthesis — convergence detection, contradiction flagging
+5	step numbers are a citation API	AGENTS/NEXUS/CLAUDE.md	5	are a stable citation API; retired steps keep their numbers
+1	produces schema and template	AGENTS/NEXUS/CLAUDE.md	17	schema and template (briefs are INPUTS)
+5	0a audited by obligation	AGENTS/NEXUS/CLAUDE.md	26	audited by OBLIGATION (every live L-row, ACTIVE row, matrix row and docket row
+5	board_log source tokens	AGENTS/NEXUS/CLAUDE.md	31	(`source=INBOX_<SENDER>` or `INBOX_TOPLEVEL`)
+4	SIGNALS retired at boot 5	AGENTS/NEXUS/CLAUDE.md	32	**RETIRED 2026-09-29** (file FROZEN; intake is BOOT 4 + 7)
+3	briefs via digest readers	AGENTS/NEXUS/CLAUDE.md	33	via three fresh-context read-only digest readers
+5	brief-gap is the quality signal	AGENTS/NEXUS/CLAUDE.md	34	`brief-gap` is the quality signal
+5	skipped discloses never waives	AGENTS/NEXUS/CLAUDE.md	49	`skipped:` DISCLOSES, never WAIVES.
+1	standing Tuesday wake	AGENTS/NEXUS/CLAUDE.md	65	Standing: **DOCKET L554, the Tuesday wake.**
+5	explicit pathspecs	AGENTS/NEXUS/CLAUDE.md	66	explicit pathspecs under `AGENTS/NEXUS/`, never the directory
+5	stamp rule	AGENTS/NEXUS/CLAUDE.md	70	**Stamp rule:** never type a clock.
+3	gating count is root count	AGENTS/NEXUS/CLAUDE.md	77	The gating count is the Disc-F ROOT count on the STATUS antecedent map
+5	cold homes verbatim crc32	AGENTS/NEXUS/CLAUDE.md	116	cold home `STATUS_COLD.md` §H (verbatim, crc32)
+5	confirmed fired legs only	AGENTS/NEXUS/CLAUDE.md	118	**FIRED LEGS ONLY:** a forward leg never sits inside a confirmed row
+4	LAST_COMPLETION substitutes SCRATCH	AGENTS/NEXUS/CLAUDE.md	120	NEXUS's intentional substitute for the fleet SCRATCH standard
+5	schema citation API and cap	AGENTS/NEXUS/CLAUDE.md	122	iterations route through NEXUS; §4.1–§4.6 is a citation API
+4	retired surfaces historical	AGENTS/NEXUS/CLAUDE.md	126	**FROZEN / RETIRED 2026-09-29 — historical only**
+1	not owned	AGENTS/NEXUS/CLAUDE.md	129	**You do NOT own:** domain data · trading decisions
+5	raw signals to WALTER	AGENTS/NEXUS/CLAUDE.md	135	goes to `AGENTS/WALTER/inbox/` and WALTER routes it.
+5	bare L vs DOCKET L	AGENTS/NEXUS/CLAUDE.md	156	PROME rows are always `DOCKET L<n>`
+1	Tuesday wake in WHEN TO RUN	AGENTS/NEXUS/CLAUDE.md	163	**DOCKET L554, every Tuesday**
+3b	STATUS header stamp	AGENTS/NEXUS/STATUS.md	3	**OTTO ADDITION — 2026-12-02T00:11:10-05:00
+2	last full review 10/31	AGENTS/NEXUS/STATUS.md	3	last full review 10/31
+5	hot pointers name lines and crc32	AGENTS/NEXUS/STATUS.md	5	§H27–§H41 (each names its lines and crc32)
+4	split retired to judgment	AGENTS/NEXUS/STATUS.md	7	RETIRED to judgment, no number (Will WQ-664 B, 11/10)
+3	no three-root alert	AGENTS/NEXUS/STATUS.md	28	**No three-root convergence alert.**
+3b	PREDICTIONS header stamp	AGENTS/NEXUS/PREDICTIONS_MONITOR.md	3	**L554 weekly + L850 2026-11-25T00:33:45-05:00
+3b	LIVE OBLIGATIONS header	AGENTS/NEXUS/PREDICTIONS_MONITOR.md	20	LIVE OBLIGATIONS — the only things this header carries
+5	L13 terminal	AGENTS/NEXUS/PREDICTIONS_MONITOR.md	27	C#2 EXHAUSTED, TERMINAL (graded 2026-11-09)
+3	PRED-24 active	AGENTS/NEXUS/PREDICTIONS_MONITOR.md	49	| PRED-24 | Mar 2026 | NEXUS |
+3	PRED-51 active	AGENTS/NEXUS/PREDICTIONS_MONITOR.md	51	| PRED-51 | **2026-11-20** | NEXUS |
+3	PRED-52 active	AGENTS/NEXUS/PREDICTIONS_MONITOR.md	52	| PRED-52 | **2026-11-20** | NEXUS |
+4	cap with two exceptions	AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md	1	two Will-ruled exceptions, WQ-719 A and WQ-721 A 2026-11-18
+3	write-back on change	AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md	106	**Write-back on change (WQ-719 A, Will 2026-11-18 12:10 ET
+5	13th amendment is re-spec sitting	AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md	151	Not a 13th amendment — a **RE-SPEC SITTING**
+5	exceptions approve that change only	AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md	152	applied past the cap without an R4 sitting and approves that change only
+3b	cap's own falsifier	AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md	153	**The cap's own falsifier:**
+4	SIGNALS frozen banner	AGENTS/NEXUS/SIGNALS.md	1	**FROZEN 2026-09-29 — not maintained; STATUS is canonical
+4	briefing still READ THIS FIRST	AGENTS/NEXUS/BRIEFING_2026-08-29_SYSTEMS_REVIEW.md	1	READ THIS FIRST — NEXUS SYSTEMS REVIEW (DOCKET 206)
+4	README stale	AGENTS/NEXUS/README.md	3	**Latest pass November 6:**
+5	C-36 now SPLIT	AGENTS/NEXUS/CONFIRMED.md	30	label OWNER-RULED 2026-09-01 = SPLIT
+3b	CONFIRMED stamp	AGENTS/NEXUS/CONFIRMED.md	2	**Correction 2026-11-02T10:01:47-05:00:**
+5	order cell regenerated by command	AGENTS/NEXUS/BRIEFS_MAP.md	44	Regenerated at 2026-11-02T10:05:10-05:00 from exact byte offsets
+6	last closeout tier line	AGENTS/NEXUS/LAST_COMPLETION.md	3	SESSION CLOSED — 2026-12-02T00:35:08-05:00 — LIGHT tail
+2	STATUS_COLD runs to H41	AGENTS/NEXUS/STATUS_COLD.md	2183	## §H41 — 2026-12-02T00:13:14-05:00
+2	board_log last row	AGENTS/NEXUS/board_log.tsv	373	combo:subprime-auto OTTO correction of card 20261111-028
+1	ROSTER class section	PROME/ROSTER.md	42	### ORGANIZING / SERVICE (3)
+1	ROSTER NEXUS row	PROME/ROSTER.md	49	| NEXUS | Cross-agent synthesis | Dense cross-agent synthesis
+3b	SEAT-01 terminal	PROME/GATES.tsv	10	RESOLVED(TERMINAL — Will's verdict 2026-10-14 21:20 ET
+3b	T12S terminal	PROME/GATES.tsv	19	RESOLVED(TERMINAL 2026-11-09) — C#2 EXHAUSTED per owner grade
+3b	WQ459 resolved	PROME/GATES.tsv	23	RESOLVED 2026-11-03 — L16 UP HIT cell11
+1	DOCKET L554 weekly wake	PROME/DOCKET.tsv	554	NEXUS WEEKLY WAKE (TUESDAY) — WQ-343 RULED APPROVE
+2	STATUS whole boot read	PROME/registry/READS.tsv	333	BOOT 1, whole (rule 14).

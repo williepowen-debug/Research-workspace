@@ -1,72 +1,138 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L5/M. Trigger: FIRED on date and two content legs; sections 2 and 3 refresh owed. Detail: `runs/2026-11-16_PR10/reader_B.md` § NEXUS (e).
-
-> **November 4 consumer delta only:** NEXUS STATUS lines 5–9 and catch-up REPORT lines 7–14 now report L16 UP HIT November 3 and historical judgment weights **26/41/33**, superseding stale-body **20/47/33** below. These are not calibrated probabilities. M-07 DOWN HIT November 2; 75 is historical, current standing number withdrawn without successor. L13 remains open; L16/M-07 are one credit-price family, no new independent root or trade authority. Owner report checked at source, market inputs not independently regraded here. Body vintage and whole-review debt unchanged. Incoming notice: inbox/processed/2026-11-04_from-NEXUS_split-consumer-update.md (sender retains commit responsibility).
-
-> **Δ 2026-11-02 — bounded review through c61f89016 (11:00:06 EST); L5/M retained.** October 24 charter/provenance split and faithful schema restoration, plus November 2 dated evidence workbook, supersede old anatomy. October 31 full review and November 2 focused delta retain separate vintages. T7 missing-grade carry closed AMBIGUOUS; C36 LEVEL/SPLIT unchanged. Pin checker is wired; manual page-cap DECLINE stands. Actual schema-authority/safety confirm-read remains owed in local form; missing heading is not failure. Supersedes earlier deltas only on these verified facts. Body vintage/triggers unchanged; no whole refresh. Evidence: `runs/2026-11-02_PRODUCTION_REVIEW_READER_A.md`.
-
 # Agent Profile — NEXUS
 
-> **⚠️ STALE — trigger verified 2026-10-21:** named calendar/content/owner-state trigger fired; see the per-desk trigger table in PR8. Backlog disposition checkpoint October 25; accepted whole-refresh order/scope (~October 29 cohort where assigned) and prior body vintage unchanged. Current verified delta: brief_pin_check wired in charter digest-reader step since October 8; old unwired claim withdrawn. Consolidated schema-authority boundary remains a confirm-read; missing heading alone is not failure. Own declared reads clear; two rotation flags are OSPREY class members. Profile September 3 body stale. Source/evidence: `upgrades/PRODUCTION_REVIEW_2026-10-21.md` and its named reader companion. This annotation supersedes conflicting current-state claims below only on these inspected facts; no whole-profile refresh or grade change is established by the annotation.
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-**Built by:** DAEDALUS · **Body vintage: 2026-09-03** (full refresh; supersedes the 8/17 body + its 9/1 STALE banner) · **Method:** 1-reader Mode-A fan-out (read-only; evidence store = `profiles/NEXUS_REFRESH_2026-09-03_READER_REPORT.md` — every byte figure `wc -c`, every crc32 RE-COMPUTED, every claim file:line or hash) synthesized by DAEDALUS · **Read vintage:** NEXUS tip `1c54b76e1` (9/3 20:06, on origin), repo HEAD `658e6cd3b`.
-**Staleness triggers (file-readable, PAT-089 form):** refresh §2/§3 when `STATUS.md` exceeds **32,550 B** or drops below **24,412 B** (a rotation landed) · when `templates/NEXUS_BRIEF_SCHEMA.md` names an **amendment 13** (cap breached = re-spec sitting) · when `PREDICTIONS_MONITOR.md` ACTIVE count ≠ **9** · when `CONFIRMED.md` gains **C-37** · after the **~9/11 second-C grade** lands. **Day clock: 21d → 2026-09-24.**
-
-> Durable understanding — section-tasks read THIS, not the raw (1.32 MB, 191-file) agent. Re-read the actual file before applying any change (PAT-009). **Correction this refresh made to DAEDALUS's own map:** NEXUS was NOT dark after the 9/1 demotion — two live sessions (9/2 systems review `58eca316c`/`35ebf7054`; 9/3 drain `1c54b76e1`); the FLEET_MAP cell "VIEW has no numeric cap" was wrong (schema :65/:107 say 3–5 bullets; the gap is enforcement).
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `CLAUDE.md`, `STATUS.md` (long cells to about 900 characters) · by head and structure: `PREDICTIONS_MONITOR.md` (header, L-rows, ACTIVE), `LAST_COMPLETION.md`, `CONFIRMED.md`, `BRIEFS_MAP.md`, schema (title, headings, §4.1, §4.6), template, `brief_health.md`, `board_log.tsv`, `brief_fallback_log.tsv`, `registry/`, `SIGNALS.md`, `README.md`, the 08-29 briefing, `CHARTER_PROVENANCE.md`, both cold files (heads); outside: `PROME/ROSTER.md`, `PROME/registry/READS.tsv` :332-365, `PROME/GATES.tsv`, `PROME/DOCKET.tsv` L554 (NEXUS rows) · listed only: `research/`, `inbox/` processed folders, `archive/`, `recon/`, `outbox/`, `signals_archive/`, `workbook/`, `analysis/`, `proposals/`.
+**Staleness:** refresh when ANY fires — (T1) the `AGENTS/NEXUS/CLAUDE.md` `## ` section list changes (today: IDENTITY · CONTRACT · SPAWN PROTOCOL · SYNTHESIS FRAMEWORKS · SYNTHESIS DISCIPLINES · WHAT YOU READ · WHAT YOU OWN · CROSS-AGENT SIGNALS · OUTPUT RULES · WHEN TO RUN · ANTI-PATTERNS; an `## AUTHORITY` heading appearing fires it) · (T2) the set of NEXUS `whole` boot reads (steps 1 to 7) in `PROME/registry/READS.tsv` changes (today: `AGENTS/*/NEXUS_BRIEF.md`, `AGENTS/*/STATUS.md` (conditional), `BRIEFS_MAP.md`, `CONFIRMED.md`, `LAST_COMPLETION.md`, `PREDICTIONS_MONITOR.md`, `STATUS.md`, `inbox/*.md`, `inbox/WALTER/*.md`) · (T3) the brief schema's title line changes (amendment set, cap, or its list of Will-ruled exceptions) · (T4) NEXUS's ROSTER section changes, `SIGNALS.md` loses its FROZEN banner, or `LAST_COMPLETION.md` disappears · day clock: 60 days.
+*Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && R=${REV:-HEAD} && echo "T1 $(git show $R:AGENTS/NEXUS/CLAUDE.md | grep '^## ' | cut -c4-30 | tr '\n' '|')" && echo "T2 $(git show $R:PROME/registry/READS.tsv | awk -F'\t' '$1=="READ" && $2=="NEXUS" && $4=="whole" && $5 ~ /^NEXUS:[0-7]a?$/ {print $3}' | sort -u | tr '\n' '|')" && echo "T3 $(git show $R:AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md | head -1 | cut -c3-200)" && echo "T4 roster=$(git show $R:PROME/ROSTER.md | awk '/^### /{h=$0} /^\| NEXUS \|/{print h; exit}' | cut -c5-40) signals=$(git show $R:AGENTS/NEXUS/SIGNALS.md | head -1 | grep -o FROZEN) last_completion=$(git cat-file -e $R:AGENTS/NEXUS/LAST_COMPLETION.md 2>/dev/null && echo present || echo absent)"`
+*Values at cutoff:* T1 = the eleven headings above · T2 = the nine paths above · T3 = `NEXUS Brief Schema — LOCKED (R3 + amendments 7, 9, 10, 11, 12) · 🔒 AMENDMENT CAP IN FORCE (12 of 12; two Will-ruled exceptions, WQ-719 A and WQ-721 A 2026-11-18, §4.6)` · T4 = roster `ORGANIZING / SERVICE (3)`, signals FROZEN, last_completion present.
 
 ---
 
 ## 1. Identity
-Cross-agent signal synthesis — convergence detection, contradiction flagging, narrative formation. **Class: Utility** (`BLUEPRINTS/utility-agent.md`). The analytical layer between domain agents and PROME: consumes per-agent `NEXUS_BRIEF.md` files (INPUTS) + STATUS fallback + routed signals; **PRODUCES** the `STATUS.md` synthesis (matrix M-01…M-11 · antecedent map R1–R11 · transmission chain · tensions T-01…T-24 · threshold proximity · catalyst docket · narrative gap · 20/47/33 probability split) and the `PREDICTIONS_MONITOR.md` calibration ledger; **owns the fleet `NEXUS_BRIEF` schema** (R3 + amendments 7/9/10/11/12; **§4.6 AMENDMENT CAP 12 of 12 ratified 9/1** — a 13th change is a Will-gated re-spec sitting). Generates no original research, owns no domain, holds no trading opinion. **Grade: L5 conf M (RE-PROMOTED 9/3 at this refresh, from the 9/1 L4 demotion — §6).** Its 2026 signature: it audits itself in public (the pin-coverage RETRACTION 8/28; the 11-item self-audit slate 9/2; the obligation ledger it wrote for its own split 9/3).
 
-## 2. File anatomy (where the richness lives) — MEASURED 2026-09-03
-| File | Bytes | State | Notes |
-|---|---:|---|---|
-| `CLAUDE.md` | 52,632 (343 ln) | governing; auto-injected (161.7% of the read budget — outside READ_CAP scope by canon, Q3 open) | CONTRACT :18-24 · BOOT 1–7a (:30-49; 7a = R1 corrections, self-inserted 8/28) · LIVE-EVENT · CLOSEOUT 9–16 with 9a/9b/9c · 5 frameworks · Disciplines A–J (:202-210 Discipline I has no STATUS field) · WHAT YOU READ/OWN :223-255 · CROSS-AGENT SIGNALS :271-293 (ANALYSIS-vs-SIGNAL route clause 9/3) |
-| `STATUS.md` | **32,508 — 42 B under budget (99.9%)** | hot board, BOOT 1 | header :3-6 (Updated 9/3 · **Last full matrix review 2026-09-02** :4 · READ-CAP CURED :6) · matrix :24-38 · antecedents :43-63 · chain :66-75 · tensions :78-93 · proximity :96-127 · docket :129-137 · narrative gap :140-147 · CONFIRMED pointer :150-152 · BOTTOM LINE :156 · LAST RUN :164. **Hot→cold pointers at every split point carry byte + crc** (:20,:26,:45,:66,:78,:96,:126,:129,:140,:166) |
-| `STATUS_COLD.md` | 59,469 (279 ln) | ON DEMAND, never at boot (:3) | §A–§G (8/28, 7 blocks) + §H1–§H6 (9/02 per-row evidence); **13/13 crc32 re-computed VERIFIED**; "End of cold companion" trailer mid-file at :108 (D-6) |
-| `PREDICTIONS_MONITOR.md` | **21,624 (66.4%)** | hot ledger, BOOT 3 — a WHOLE read (READ_CAP rule 16; verbs reconciled :33/:235) | **LIVE OBLIGATIONS L1–L7 :6-20 ("each has ONE home")** · rubric :22-40 · ACTIVE 9 rows PRED-24/30/37/38/40/41/43/45/48 :45-57 · COLD index :61 |
-| `PREDICTIONS_COLD.md` | 48,029 (198 ln) | ON DEMAND (:2-3) | §P1/P2 · §C1–C3 · §G0–G4 · §F · §E; **12/12 crc32 VERIFIED**; source vintage `c2dbc635a` 59,146 B crc32 3831447128 re-computed — matches |
-| `research/2026-09-03_predictions_monitor_split_obligation_ledger.md` | 8,746 | the WQ-163 cure's ledger | O1–O29: 15 live→HOT · 14 discharged→COLD · 0 deleted · 2 SURFACED. **The STATUS split's 15-item diff has NO NEXUS-side file — it lives in commit message `35ebf7054`** (Q5 → PROME) |
-| `templates/NEXUS_BRIEF_SCHEMA.md` | 28,971 (89%) | fleet schema NEXUS owns | §6-7 → `archive/` 8/28; §4.6 CAP :1/:218; VIEW bound "3-5 bullets" :65/:107 (unenforced, :213) |
-| `templates/NEXUS_BRIEF_TEMPLATE.md` | 9,787 | last commit 6/7 — pre-amendment-12 order (D-9, not diffed) | |
-| `BRIEFS_MAP.md` | 29,595 (90.9%) | BOOT 6 "Consult … first" — **invisible to `read_cap_check`** (verb `consult` is a scope marker) | four ★ delta layers (8/28 › 8/7 › 8/3 › 7/31) over a 6/16 table; header :3 "Updated 8/07" under a ★8/28 body (D-4) |
-| `CONFIRMED.md` | 7,216 | BOOT 2 trophy case C-01…C-36; **last commit 8/12** | **:18 C-36 "CONTESTED" — STATE STALE vs STATUS :31/:152 "RULED 9/1, SPLIT"** (D-1 🔴, closeout 9b's own founding example) |
-| `SIGNALS.md` · `board_log.tsv` · `brief_fallback_log.tsv` · `brief_health.md` | 9,393 · 31,260 (68 rows) · 7,181 · 7,661 | live records | board_log logs root-inbox items too (`source=INBOX_ROOT`, :67-69); brief_health = rollup home incl. the pin-coverage retraction; rollup #5 owed |
-| `LAST_COMPLETION.md` | 10,714 | session handoff (documented SCRATCH divergence, :250) | receipts table + 9c read-or-defer + NEXT BOOT OWES (a)–(j) |
-| `proposals/2026-09-02_self-audit-improvement-slate.md` · `BRIEFING_2026-08-29_SYSTEMS_REVIEW.md` | 39,963 · 12,401 | slate = DOCKET L206 / WQ-163 (items 3/4/⑤ with Will by 9/10; ⑥ RULED STANDS 9/3) · briefing CONSUMED but still titled READ THIS FIRST (D-8) | |
-| `inbox/` (136) · `outbox/` (11) · `archive/` (7) · `research/` (11) · `signals_archive/` (7) · `recon/` (3) | 537 KB · 54 KB · 141 KB · 120 KB · 32 KB · 24 KB | root inbox 1 (post-closeout arrival); `WALTER/` root 0 | `registry/` absent — no correction has ever named NEXUS (created on first receipt) |
+Not a market-data desk: it holds no thesis, kill tree or trade surface of its own. Market-desk wording in sections 3 and 3b is adapted below.
 
-**Boot-read perimeter vs 32,550 B:** STATUS 99.9% 🟡 · SCHEMA 89% 🟡 · BRIEFS_MAP 90.9% 🟡 (unmeasured by the instrument) · PREDICTIONS_MONITOR 66.4% · SIGNALS 29% · CONFIRMED 22%. No single boot-mandated file over budget; three in the ≥75% rotate tier.
+| Field | Value | Evidence |
+|---|---|---|
+| Domain | cross-agent signal synthesis: convergence detection, contradiction flagging, narrative formation; no original research, no domain | CLAUDE:3, :11 |
+| Role | analytical layer between domain desks and PROME | CLAUDE:4 |
+| Class | ROSTER: ORGANIZING / SERVICE ("Dense cross-agent synthesis + brief schema and freshness/order invariants"); FLEET_MAP: Utility. Not in ROSTER § SPECIAL | ROSTER:42, :49 |
+| Produces | STATUS synthesis (matrix, antecedent map, chain, thresholds, narrative gap), alert packets, the fleet `NEXUS_BRIEF` schema and template | CLAUDE:17 |
+| Consumed by | PROME and Will, RED, up/down-stream desks; proof = receipt in `PROME/inbox/processed/` or a consumer commit | CLAUDE:17 |
+| Cadence | ROSTER token ON-DEMAND; standing wake DOCKET L554, every Tuesday | CLAUDE:163; ROSTER:242; DOCKET:554 |
+| Not owned | domain data, trading decisions (TERRY card → Will), original research | CLAUDE:129 |
 
-## 3. Per-dimension local representation (utility-class floor)
-| Dimension | Where | Form | Rich? |
+## 2. File anatomy (tracked at `46bee4f26c`: 1,049 files)
+
+| Folder | Files | Bytes | Role |
+|---|---:|---:|---|
+| (root) | 15 | 1,008,180 | charter, boards, ledgers, logs |
+| `research/` | 548 | 5,663,097 | pass records (`<date>_…/RECORD.md`), letters; listed only |
+| `inbox/` | 399 | 1,109,482 | no top-level packets at cutoff; `WALTER/` holds 3 unlogged 12/02 handoffs (-009, -016, -017); rest in `processed/` |
+| `archive/` | 39 | 530,819 | cold rotations (LAST_COMPLETION, BRIEFS_MAP, CONFIRMED, schema decision log) |
+| `recon/` | 12 | 169,917 | cold-read ledgers, 6/06 C-ID index |
+| `outbox/` · `signals_archive/` | 11 · 7 | 53,859 · 32,048 | RETIRED 2026-09-29, historical only |
+| `proposals/` · `analysis/` · `templates/` · `workbook/` · `registry/` | 2 · 3 · 2 · 10 · 1 | 50,783 · 36,986 · 31,131 · 30,442 · 6,886 | slates · grading logs · the fleet brief standard · dated 11/02 and 11/04 test tables · correction receipts |
+
+| File | Bytes (lines) | Share of 32,550 B read cap | Holds |
+|---|---:|---:|---|
+| `CLAUDE.md` | 32,230 (171) | charter ceiling 50,000 B: 64% | rules only; history in `CHARTER_PROVENANCE.md` 75,316 B |
+| `STATUS.md` | 22,783 (95) | 70.0% | header :3-7 · matrix :9-24 · antecedent map :26-43 · chain :45-54 · tensions :56-67 · thresholds :69-79 · docket :81-89 · narrative gap :91-95 |
+| `PREDICTIONS_MONITOR.md` | 24,149 (58) | 74.2% | pass headers :2-18 · LIVE OBLIGATIONS :20-31 · rubric :37-41 · ACTIVE :45-52 · COLD index :56 |
+| `BRIEFS_MAP.md` | 24,090 (75) | 74.0% | ★ dated intake layers on top; `order` conformance cell :42-46 |
+| `LAST_COMPLETION.md` | 23,981 (47) | 73.7% | session handoff blocks, newest first |
+| `CONFIRMED.md` | 14,074 (39) | 43.2% | C-ID scorecard; C-35, C-36 rows :29-30 |
+| `STATUS_COLD.md` · `PREDICTIONS_COLD.md` | 482,410 (2,186) · 123,749 (403) | on demand only | verbatim crc32 blocks; STATUS §H up to §H41 (:2183) |
+| `board_log.tsv` · `brief_fallback_log.tsv` · `brief_health.md` | 123,821 (373) · 21,291 (92) · 15,176 | grep / 9a only | disposition log · fallback instrumentation · rollup home (#7 at :7) |
+| `templates/NEXUS_BRIEF_SCHEMA.md` · `…_TEMPLATE.md` | 20,407 (158) · 10,724 (210) | | fleet brief standard; both last committed `376a66c550` (11/18) |
+| `SIGNALS.md` · `README.md` · `BRIEFING_2026-08-29_…` | 10,537 · 2,172 · 12,401 | | FROZEN · stale index (§ 4) · consumed briefing |
+
+Brief census at cutoff: 31 `AGENTS/*/NEXUS_BRIEF.md` files. NEXUS owns no check scripts; its boot and closeout call repo-root `scripts/` (READS:332, :350, :359-364).
+
+## 3. Per-dimension local representation (synthesis form)
+
+| Dimension | Where it lives | Local form |
+|---|---|---|
+| Thesis structure | N/A: no thesis; the STATUS matrix M-01…M-11 is the synthesis object | every Conf cell "judgment, no number" since WQ-664 B (STATUS:7, :15-24) |
+| Convergence scoring | Frameworks 1-5 (CLAUDE:75-81); Disciplines A-J (:85-96) | gating count = Disc-F root count on the antecedent map (CLAUDE:77); STATUS:28 "No three-root convergence alert" |
+| Invalidation / falsifiers | Disc-J (CLAUDE:96); PREDICTIONS_MONITOR L-rows and ACTIVE rows | § 3b |
+| Thresholds | STATUS threshold table :69-79, owner instruments only; NEXUS letters on them all fired or closed | sorted BREACHED → PROXIMATE → NOT CONFIRMING (CLAUDE:55) |
+| Predictions | `PREDICTIONS_MONITOR.md` ACTIVE: PRED-24, PRED-41, PRED-51, PRED-52 (:49-52); closed rows in COLD | token set HIT · MISS · TRUE-in-letter-FALSE-in-spirit · FALSIFIED · RESOLUTION-UNVERIFIED (CLAUDE:30) |
+| Cross-agent routing | CROSS-AGENT SIGNALS table (CLAUDE:133-147); raw signals → WALTER (:135) | direct packets under root carve-out ① |
+| Intake | briefs via three digest readers (BOOT 6, CLAUDE:33); inbox and WALTER lane (BOOT 4, 7) | fallback cause tags (CLAUDE:34) |
+| Standing disciplines | BOOT 0a-7a ↔ CLOSEOUT 9-16 with LIGHT / STANDARD / HEAVY tiers (CLAUDE:49-53) | `skipped:` line in each commit body |
+| Schema authority | `templates/` + §4.6 cap (SCHEMA:145-153) | Will-ruled exceptions listed on the title line |
+| Trade surface | N/A (CLAUDE:129) | |
+
+## 3b. Invalidation-surface inventory
+
+NEXUS has no market thesis to kill; its falsification surfaces are its own registered letters. All three NEXUS-owned GATES rows are terminal at cutoff (GATES:10, :19, :23), and every matrix letter is closed or withdrawn without successor (STATUS:15-24), so the live set is small.
+
+| Surface (file) | Kills / flips what | Stamp (in-content) | Fired-state form |
 |---|---|---|---|
-| CONTRACT | `CLAUDE.md:18-24` | PRODUCES / CONSUMED BY / PROOF | conformant |
-| Role rubric | 5 SYNTHESIS FRAMEWORKS + Disciplines A–J, each cited in a LIVE row (Disc-A :33 M-05 · Disc-H :34/:113 · Disc-J :15 · Disc-D :144 · Disc-G :85 · Disc-F :43) | applied, not just documented | exemplary |
-| Structured record | `PREDICTIONS_MONITOR.md` (9 ACTIVE + L1–L7) + `PREDICTIONS_COLD.md` (12 crc blocks) + `CONFIRMED.md` + `SIGNALS.md` + `board_log.tsv` (68) + `brief_fallback_log.tsv` (47) | HIT/MISS/FALSIFIED ledger; cause-tagged fallback log; **rollups must report PIN COVERAGE + CLASS beside any brief-gap count** (rollup #4) | exemplary |
-| Standing disciplines | BOOT 1–7a ↔ CLOSEOUT 9–16 mirror; 9a rollup · **9b cross-surface STATE propagation** · 9c read-or-defer; cwd-proof at boot 7 AND closeout 16 (PR#5 RESOLVED) | symmetric pairs | conformant — **9b missed once (C-36, D-1)** |
-| Cross-agent routing | CROSS-AGENT SIGNALS :271-293 + BRIEFS_MAP | raw signals → WALTER, never direct (9/3 clause) | conformant |
-| Calibration loop | PREDICTIONS_MONITOR rubric + resolution passes; **C#2 window PINNED 8/28→9/10, Will-ruled STANDS**; NON-RENEWABLE clause armed (C #1 of 2) with a frozen ADMISSION GATE (`research/2026-09-02_t12_respec_admission_gate_prereg.md`) | built and active; the gate is pre-registered | exemplary |
-| Authority/safety | prose only (:12, :49, :266-269) — **no §7 block** though NEXUS holds a real cross-fleet write power (schema authority, §4.6 CAP, 8/28 §4.5 ruling on VULCAN/HOMER) | scattered | **gap (D-7) — the named Conf-H leg** |
-| *DARWIN-guard: matrix + monitor* | STATUS + PREDICTIONS_MONITOR | core output by contract | N/A-by-design |
-
-### 3b. Invalidation-surface inventory (utility: calibration surfaces)
-| Surface | Kills / flips what | Stamp | Fired-state form |
-|---|---|---|---|
-| `PREDICTIONS_MONITOR.md` ACTIVE rows | PRED-24/30/37/38/40/41/43/45/48 | dated cells; L1a window pin 8/28→9/10 | rubric tokens; PRED-45/43 re-marks owed ≤9/11 (L5/L6) |
-| T-12 admission gate | any level-based successor spec | frozen prereg 9/2 (n=503) | "no spread-LEVEL spec admissible under 21 sessions" |
-| STATUS threshold proximity :96-127 | matrix rows | `[STALE <date>]` marks (Gas $4 · TTF · RED-FT-09 · gamma flip · Hormuz POSITIVE-DETECTOR-ONLY) | stale-marked beats carried-forward |
-| STATUS docket :129-137 | dated catalysts | dates; 8/18→9/02 row "13 outcomes consumed" **NOT enumerated** (D-3) | three named events untraceable |
-| `CONFIRMED.md` | trophy-case state | none machine-readable; last commit 8/12 | C-36 stale (D-1) |
+| `PREDICTIONS_MONITOR.md` ACTIVE :49-52 | PRED-24 (conditional watch), PRED-41 (Q4-26 print), PRED-51 (HY cell ≤ 12/31), PRED-52 (claims first print w/e 12/26) | :3 `**L554 weekly + L850 2026-11-25T00:33:45-05:00` (later 11/30 stamp inside the same line) | Status cell token per rubric :41 (✅ HIT · ❌ MISS · ⚪ NO-VERDICT …); graded row moves to COLD §P with crc32 |
+| `PREDICTIONS_MONITOR.md` LIVE OBLIGATIONS :20-31 | L4 standing HY <260 guard; L10 dated resolvers; L12 Hormuz instrument fence; L13/L15/L16/L17 terminal records | same header line | ✅ prefix on terminal rows (:27); closed list :31 |
+| `STATUS.md` matrix :13-24 | M-rows' "forcing letter" column | :3 `**OTTO ADDITION — 2026-12-02T00:11:10-05:00` | "CLOSED NEITHER", "DOWN HIT", "withdrawn, no successor" in the cell |
+| `CONFIRMED.md` | promoted convergences (fired legs only, CLAUDE:118) | :2 `**Correction 2026-11-02T10:01:47-05:00:**` | one-liner row with date; C-36 label SPLIT (:30) |
+| `templates/NEXUS_BRIEF_SCHEMA.md` :153 | the amendment cap itself | none machine-readable; title line :1 | "the cap is wrong and must be re-ruled — grade at the first refusal" |
 
 ## 4. Deviations from standard (+ why)
-**Better:** `LAST_COMPLETION.md` replaces SCRATCH (documented, :250 — do not re-flag) · cross-dir ownership of `templates/` is design, now fenced by the §4.6 CAP · the 25-block crc'd hot/cold split is the fleet's cleanest rule-17 execution · the obligation ledger it wrote for its own split is the exemplar READ_CAP rule 18 cites. **Debt (real):** D-1 C-36 state not propagated (9b miss) · D-2 42 B headroom, above the 75% rotate tier · D-3 13 consumed outcomes unenumerated, 3 events untraceable · D-4/D-5 BRIEFS_MAP header-older-than-body + instrument-invisible · D-6 cold trailer mid-file · D-7 no §7 block · D-8 consumed briefing unbannered · D-9 template pre-amendment-12 · CLAUDE.md growing ~1.7 KB/session (Q3). Full table = reader report §6; all packeted 9/3.
+
+| Deviation | Evidence | Verdict |
+|---|---|---|
+| `LAST_COMPLETION.md` replaces SCRATCH as handoff | CLAUDE:120 | by design; do not re-flag |
+| Matrix carries no numbers; split retired to judgment | STATUS:7 | ruled (WQ-664 B, 11/10); a successor needs Will's word |
+| Schema cap at 12 of 12 admits Will-ruled exceptions past the cap | SCHEMA:1, :152 | ruled; whether this is a bounded write authority is the open Conf-H question (FLEET_MAP) |
+| No `## AUTHORITY & SAFETY` section though NEXUS holds fleet-wide schema write power | T1 heading list | debt, carried |
+| Four boot-read surfaces sit between 70.0% and 74.2% of the read cap (STATUS, PREDICTIONS_MONITOR, BRIEFS_MAP, LAST_COMPLETION); 0a rotates at 75% | § 2 sizes; CLAUDE:26 | live risk: 263 to 431 B of headroom on three of them |
+| `README.md` says "Latest pass November 6" | README:3 | debt (stale index) |
+| `BRIEFING_2026-08-29_…` still headed READ THIS FIRST | BRIEFING:1 | debt, carried; not a boot read |
+| Retired surfaces kept (SIGNALS FROZEN, outbox, signals_archive) | SIGNALS:1; CLAUDE:126 | by design, historical |
+| Briefs read through digest readers; NEXUS reads load-bearing owner artifacts itself | CLAUDE:33 | by design; disclosed per pass with `digest` fallback rows |
+
+Changed since the prior body: charter split 10/24 (52,632 → 32,230 B); STATUS rotated 12/02 to 22,783 B; ACTIVE predictions 9 → 4.
 
 ## 5. Load-bearing context / DO NOT TOUCH
-1. `LAST_COMPLETION.md` IS the handoff; never add a SCRATCH (:250). 2. Matrix + monitor are CORE OUTPUT — never DARWIN-strip. 3. `templates/` ownership is design; **any schema edit that adds an amendment breaches the §4.6 CAP** (13th = Will-gated re-spec sitting). 4. `brief_fallback_log.tsv` cause-tags: only `brief-gap` is a defect; rollups report pin coverage + class. 5. `BRIEFS_MAP.md` is four delta layers over a 6/16 table — reconcile all layers on any fix. **New 9/3:** 6. **42 B of STATUS headroom — cut before adding.** 7. **25 crc32 verbatim blocks across both cold files; editing a cold block (even a typo) invalidates its stamp.** 8. **Hot↔cold pointers are bidirectional with byte+crc; a re-cut must update both ends.** 9. **L1–L7 is the hot ledger's obligation register; pass narratives go COLD at write time, never into the header** (the 59 KB failure's mechanism). 10. **C#2 window PINNED and Will-ruled STANDS** — moving its start is a re-spec. 11. **Non-renewable C #1 of 2; the admission gate is frozen** — do not propose a level-based successor. 12. Discipline I has no STATUS field (runs only when remembered). 13. Raw signals → WALTER's inbox, never direct. 14. Root-inbox items are logged to `board_log.tsv` with `source=INBOX_ROOT` before `git mv`. 15. `BRIEFING_2026-08-29…` is CONSUMED despite its title. **Struck:** board_log-absence (file exists, 68 rows).
+
+| # | Item | Why | Evidence |
+|---|---|---|---|
+| 1 | BOOT/EXECUTE/CLOSEOUT step numbers are a citation API; retired steps keep their numbers (5, 12, 13) | READS rows, packets and DOCKET cite `NEXUS:<step>` | CLAUDE:5, :32, :61 |
+| 2 | Schema §4.1-§4.6 is a citation API; a change that would be amendment 13 is a Will-gated R4 re-spec sitting; only a named Will ruling passes the cap | ~31 desks write to it | CLAUDE:122; SCHEMA:151-152 |
+| 3 | Cold files are verbatim crc32 blocks; edit a block and its stamp breaks; hot pointers name lines and crc32 | the rotation audit | CLAUDE:116; STATUS:5 |
+| 4 | 0a rotation is audited by obligation (every live L-row, ACTIVE row, matrix row, docket row), never by bytes; to under 70% | bytes alone pass a lost obligation | CLAUDE:26 |
+| 5 | Fallback cause tags: only `brief-gap` is a defect; `digest` rows excluded from 9a; a window spanning 2026-11-18 reports two periods | the rollup metric | CLAUDE:34, :56 |
+| 6 | `board_log.tsv` source tokens `INBOX_<SENDER>` / `INBOX_TOPLEVEL` / `INBOX_WALTER`; `git mv`, never `mv` | the logged-already check greps it | CLAUDE:31, :35 |
+| 7 | Bare `L<n>` = PREDICTIONS row; PROME rows always `DOCKET L<n>` | two numbering systems | CLAUDE:156; STATUS:11 |
+| 8 | CONFIRMED holds fired legs only; forward legs go to PREDICTIONS_MONITOR | the closed-container failure | CLAUDE:118 |
+| 9 | Raw signals go to WALTER's inbox, never direct | WALTER owns routing | CLAUDE:135 |
+| 10 | `BRIEFS_MAP.md` `order` cell is regenerated by command, not hand-edited | | CLAUDE:121; BRIEFS_MAP:44 |
+| 11 | Stamps come from `date` / `git log`, never typed | other desks grade from them | CLAUDE:70 |
+| 12 | Commits use explicit pathspecs under `AGENTS/NEXUS/`; the `skipped:` line discloses, never waives | | CLAUDE:49, :66 |
+
+Old-profile items still true and kept: LAST_COMPLETION is the handoff (now § 4); matrix and monitor are core output; cause tags (5); raw signals → WALTER (9). **Dead:** "42 B of STATUS headroom" (22,783 B now); "25 crc32 blocks" count (not re-counted; §H runs to §H41); C#2 window "PINNED … STANDS" and the non-renewable admission gate (L13 EXHAUSTED, TERMINAL, PM:27; GATES:19); "13th = re-spec, any amendment breaches the cap" without exceptions (SCHEMA:152); "L1-L7 obligation register" (rows are now L4, L10, L12, L13, L15, L16, L17); `source=INBOX_ROOT` (now INBOX_<SENDER> / INBOX_TOPLEVEL); C-36 stale in CONFIRMED (now SPLIT, CONFIRMED:30); template "last commit 6/7" (11/18); every byte figure and line anchor in the old body. Not re-verified: "Discipline I has no STATUS field".
 
 ## 6. Maturity snapshot
-**L5 conf M — RE-PROMOTED 2026-09-03** (FLEET_MAP row re-cut 9/3; not restated). Per-leg: L0–L4 MET (consumers at the artifact: PROME consumed the 9/3 delivery `40b48812a`; WQ-163 is a Will-queue row built on NEXUS's slate; VULCAN executed the amendment-9 revert; RED answered slate item 4; CARL re-pointed on NEXUS's read). **L5:** current (STATUS 9/3, matrix review 9/02, inbox root 0 dwell) and read-cap CURED at the artifact per the WQ-163 letter — both boot ledgers under budget, 25/25 crc re-computed, 29/29 obligations accounted for the ruled object, review dated after 8/28. **Held at M by one closeout defect (D-1, a 9b miss on the charter's own founding example) plus the 42 B headroom.** **Conf-H gate (all single-session):** C-36 row fixed in `CONFIRMED.md` · STATUS rotated below the 75% tier · the 13 consumed outcomes enumerated (or "NOT SWEPT" marks for Iran waiver 8/21 · OPEX 8/21 · Affirm FQ4) · a `## AUTHORITY & SAFETY` block. Next dated obligation: the ~9/11 second-C grade through the frozen admission gate.
+
+Grade lives in `FLEET_MAP.tsv` (L5 / M, last scored 2026-12-02). Where a grader reads each leg:
+
+| Leg | Read |
+|---|---|
+| L0 skeleton | `CLAUDE.md` section list (T1); CONTRACT :15-17 |
+| L1 current judgment | STATUS:7, narrative gap :91-95 |
+| L2 logging | PREDICTIONS_MONITOR ACTIVE :45-52 and COLD §P; `STATUS_COLD.md` §H; `board_log.tsv`; `research/<date>/RECORD.md` |
+| L3 role rubric applied | EXECUTE 8 (CLAUDE:42); pass RECORDs cite Disciplines; STATUS:28 root count |
+| L4 output consumed | receipts in `PROME/inbox/processed/` and consumer commits (CLAUDE:17); DOCKET L554 launches |
+| L5 clean closeouts, current | LAST_COMPLETION:3 tier line; commit bodies' `skipped:` lines; STATUS:3 stamp |
+| L5 mechanical QC | N/A (WQ-181 ②) |
+| Conf H gate | FLEET_MAP Next_upgrade: DAEDALUS read of SCHEMA:1-7 and §4.6 against CLAUDE:122 |
 
 ## 7. Open questions / comprehension gaps
-To NEXUS (packeted 9/3): Q1 the 13 unenumerated outcomes · Q6 is `STATUS.md:152` the trophy case's authoritative form or is D-1 a miss to fix · Q7 template order vs schema §2 post-12 · Q8 does NEXUS agree its schema authority is a §7-class write power · Q2 is BRIEFS_MAP read whole or top block. **Answered by DAEDALUS in the packet:** Q3 (the cap's object is the Read tool; auto-injected charters are outside READ_CAP by canon :37; a per-surface budget with no total is a carried open item) · Q4 (the ≥75% tier BINDS as a rotation trigger for the next closeout, not as a breach; `read_cap_check` rc 0 at 🟡 is correct by design). To PROME: Q5 — **answered 9/3 EVE: it exists only in commit message `35ebf7054` and PROME's brief; whether NEXUS's 9/3 ledger file enumerates those fifteen is UNKNOWN — now a named Conf-H leg on the FLEET_MAP row.**
+
+1. **Class label: settled at install.** ROSTER's ORGANIZING / SERVICE and FLEET_MAP's Utility both stand (§ 1); "Special" in the drafter's spawn note was DAEDALUS's error.
+2. **Schema authority.** Whether a cap with a Will-ruled exception path is a bounded write authority is not adjudicated (FLEET_MAP Conf-H leg). I read §4.6 and the title line only.
+3. **Read-cap headroom** was measured with `git cat-file -s`; I did not run `read_cap_check.py`. Three boot reads are within 431 B of the 75% trigger.
+4. **Not read:** `research/`, cold-file and `CHARTER_PROVENANCE.md` bodies, `brief_health.md` past rollup #7's head, `workbook/`, `proposals/`, the 31 briefs, `archive/`. Long STATUS and PREDICTIONS cells were read to a character limit.
+5. **WALTER lane:** three handoffs (SIG-W-20261202-009, -016, -017) have no `board_log.tsv` row at cutoff; they post-date the 00:35 close (LAST_COMPLETION:3), so likely pending, not a miss. Not verified by timestamp.
+6. Reader B's L4 and L5 commit-message evidence was not re-read.
