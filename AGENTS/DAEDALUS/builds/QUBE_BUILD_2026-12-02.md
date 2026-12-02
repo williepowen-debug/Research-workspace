@@ -35,7 +35,7 @@
 | `scripts/tsv_append.py --check` on the 3 TSVs | OK, 0 data rows each |
 | `FORGE/tools/market-data/fetch.py price QQQ` from the root | works: 667.91 dollars, -0.31%, intraday quote, 2026-12-02 (a check that the command runs, not a figure to cite) |
 | Boot step 6 greps | targets exist: HENRY STATUS 3 matching lines, VULCAN STATUS 1, TERRY SETUPS.tsv 4 |
-| `scripts/corrections_boot_check.py QUBE` | NOT RUN at build: it cannot evaluate a desk before the map row exists (seen with KREW); run after registration |
+| `scripts/corrections_boot_check.py QUBE` | not run at build (it cannot evaluate a desk before the map row exists). **Run 2026-12-02 13:57 ET after registration: rc 0, "0 unreceipted NAMED rows for QUBE"** |
 | `scripts/tests/test_agents_launcher.py` (this one file) | 43 tests OK with the count at 53. The repository test suite was NOT run (desks are live) |
 | Name collision, word search for QUBE | 0 hits |
 
@@ -45,7 +45,7 @@
 
 | # | Finding | Disposition |
 |---|---|---|
-| 1 | QUBE not on the roster yet | OPEN, PROME's row; text in the build packet |
+| 1 | QUBE not on the roster yet | DONE by PROME, b21ca3f923 |
 | 2 | boot step 6 paths fail when run from the desk folder | FIXED ("from the repository root"); **same defect in KREW's step 6, FIXED there too** |
 | 3 | filing every image Will supplies could create a second record of his trades | FIXED: trade captures are not filed, they go to TERRY |
 | 4 | "sets no threshold" against registering calls that carry a resolution line | FIXED in both charters |
@@ -64,17 +64,17 @@ The fixes were not re-read by a second reader.
 
 | # | Surface | Owner | State |
 |---|---|---|---|
-| 1 | `PROME/ROSTER.md` TIER-2 row and cadence row | PROME | PENDING, text in the build packet |
-| 4, 6 | `AGENTS/_INDEX.md` and the group page that holds HENRY | PROME | PENDING |
-| 5 | `AGENTS/_NETWORK.md` node and 1 edge (QUBE to TERRY) | PROME | PENDING |
+| 1 | `PROME/ROSTER.md` TIER-2 row and cadence row | PROME | DONE b21ca3f923 (verified at ROSTER lines 126 and 272); Will's words are WILL_QUEUE row 815 |
+| 4, 6 | `AGENTS/_INDEX.md` and `AGENTS/_FUNDING_MACRO.md` | PROME | DONE b21ca3f923 (one QUBE line in each, verified) |
+| 5 | `AGENTS/_NETWORK.md` node and 1 edge (QUBE to TERRY) | PROME | PENDING: DOCKET line 1388, after PROME's plan read |
 | 7 | WALTER routing | none proposed | NOT-APPLICABLE at launch |
-| 8, 9 | `FLEET_MAP.tsv` row, history row, `FLEET_DIRECTORY.md` regen | DAEDALUS | PENDING on row 1 (PAT-047) |
-| 10, 11, 13 | TERRY and HENRY surfaces and handoffs | their owners | ASK sent to each `inbox/` |
-| 12 | `scorecards/LEDGERS.tsv` row | DAEDALUS | PENDING, with rows 8 and 9 |
+| 8, 9 | `FLEET_MAP.tsv` row (Market, L0, M), history row, `FLEET_DIRECTORY.md` regen | DAEDALUS | DONE 2026-12-02 13:57 ET, after row 1 (PAT-047); directory line 59 |
+| 10, 11, 13 | TERRY and HENRY surfaces and handoffs | their owners | ANSWERED by both 2026-12-02 (c7621cc2ae, 3e5820b800); terms in the charter; precedence is WILL_QUEUE 816, OPEN |
+| 12 | `scorecards/LEDGERS.tsv` row | DAEDALUS | DONE; `PROME/tools/forecast_report.py --no-history` ran rc 0 |
 | 12 | `scripts/agents.json` | DAEDALUS | DONE |
 | 14 | seeding: unrepresentable shocks named (PAT-073) | DAEDALUS | DONE, charter § BOUNDARIES last paragraph |
 | 15 | state tokens and STRICT text | DAEDALUS | DONE for ledger headers and packet ACTION lines |
-| | 30-day proof test docket row | PROME | PENDING, six legs in the build packet |
+| | 30-day proof test docket row | PROME | DONE: DOCKET line 1389, dated 2027-01-04 |
 
 ## Honest ceiling
 
