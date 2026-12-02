@@ -1,0 +1,69 @@
+section	claim	path	line	quote
+1	domain line	AGENTS/TERRY/CLAUDE.md	3	**Domain:** Trade expression, timing, risk structure
+1	role turns thesis into plan	AGENTS/TERRY/CLAUDE.md	4	Turns a thesis into a survivable trade plan
+1	consumers Will and PROME	AGENTS/TERRY/CLAUDE.md	13	**CONSUMED BY** — **Will** (approve/reject gate
+1	owns no thesis	AGENTS/TERRY/CLAUDE.md	20	You do **not** decide what is true about the world
+1	never executes	AGENTS/TERRY/CLAUDE.md	37	You propose trade plans. **Will approves/rejects. You never execute.**
+1	no execution boundary	AGENTS/TERRY/CLAUDE.md	45	1. **No execution.** Never place trades
+1	October 20 override pauses commissions	AGENTS/TERRY/CLAUDE.md	95	expiry-reminder/sell-push duty are PAUSED
+1	day-trading review dormant	AGENTS/TERRY/CLAUDE.md	125	The full day-trading review is DORMANT from 2026-12-01
+1	TERRY FLEET_MAP row at line 23 (class cell Utility)	AGENTS/DAEDALUS/FLEET_MAP.tsv	23	Ledger sweep A to H clean at the November 16 and 17
+1	ROSTER DOMAIN ACTIVE section	PROME/ROSTER.md	58	### DOMAIN ACTIVE (17)
+1	ROSTER ruling note	PROME/ROSTER.md	82	**ruled `DOMAIN ACTIVE` 2026-08-05 (Will)
+2	charter size	AGENTS/TERRY/CLAUDE.md	0	BYTES=24510
+2	STATUS size	AGENTS/TERRY/STATUS.md	0	BYTES=23525
+2	RISK_RULES size	AGENTS/TERRY/RISK_RULES.md	0	BYTES=23990
+2	construction register size	AGENTS/TERRY/RISK_RULES_CONSTRUCTION.md	0	BYTES=23582
+2	MEMORY size	AGENTS/TERRY/MEMORY.md	0	BYTES=38893
+2	STATUS current state block	AGENTS/TERRY/STATUS.md	3	★ CURRENT STATE — 2026-12-02 15:2x EST
+2	STATUS rotation index	AGENTS/TERRY/STATUS.md	73	ROTATED SESSION BLOCKS — index
+2	card registry	AGENTS/TERRY/setups/INDEX.md	1	# TERRY CARD INDEX — the master registry of every trade card
+3	boundary 3 instrument desks	AGENTS/TERRY/CLAUDE.md	47	**Instrument desks (Will 2026-12-02: KREW for KRE
+3	BOARD sole WALTER channel	AGENTS/TERRY/CLAUDE.md	107	this desk's SOLE WALTER CHANNEL
+3	calibration encode rule	AGENTS/TERRY/CALIBRATION.tsv	2	WQ-493 A, prospective encode 2026-10-25
+3	calibration grading rule	AGENTS/TERRY/CALIBRATION.tsv	4	Grade at the deadline: outcome 1/0; Brier
+3	template invalidation field	AGENTS/TERRY/TRADE_CARD_TEMPLATE.md	81	- **Invalidation:** [price / thesis / time]
+3	template trigger forecast	AGENTS/TERRY/TRADE_CARD_TEMPLATE.md	98	## 8b. Trigger forecast — REQUIRED
+3	effective-N section	AGENTS/TERRY/RISK_SCORING.md	74	## 2b. EFFECTIVE-N — the independence discount
+3b	registry stamp	AGENTS/TERRY/setups/INDEX.md	4	**Latest update:** 2026-12-01T18:26:51-05:00
+3b	calibration stamp	AGENTS/TERRY/CALIBRATION.tsv	7	# Last real data refresh: 2026-11-18 — CAL-0006 graded 1
+3b	OP-SCALE-01 TERRY falsifier	PROME/GATES.tsv	11	TERRY proposed it against the operation itself
+3b	state agreement check A	AGENTS/TERRY/scripts/ledger_sweep.py	33	A. STATE AGREEMENT — for each setup_id
+4	citation form rule	AGENTS/TERRY/RISK_RULES.md	129	cite these as "construction rule #N"
+4	index row missing blockquote	AGENTS/TERRY/STATUS.md	113	| **2026-09-11** | 2026-09-14 |
+4	seam packet pointer	AGENTS/TERRY/CLAUDE.md	47	Seam terms: `AGENTS/DAEDALUS/inbox/2026-12-02_from-TERRY_KREW
+4	seam packet actually in processed	AGENTS/DAEDALUS/inbox/processed/2026-12-02_from-TERRY_KREW-QUBE-seam-answers.md	1	# TERRY -> DAEDALUS: answers to the KREW ask
+4	KEY FILES names grades	AGENTS/TERRY/CLAUDE.md	185	| `grades/` · `research/` · `archive/` |
+4	ledger glob wiring	AGENTS/TERRY/workbook/LEDGER_GLOB	2	DO NOT DELETE: this file IS the enforcement wiring
+4	self-push exception	AGENTS/TERRY/CLAUDE.md	141	TERRY is the named live self-sweep exception
+4	size cap rotated	AGENTS/TERRY/STATUS.md	53	STATUS is bound by the root read-cap only (WQ-678 U-T02)
+5	Non-Negotiables heading	AGENTS/TERRY/RISK_RULES.md	12	## Non-Negotiables
+5	Non-Negotiable 1	AGENTS/TERRY/RISK_RULES.md	14	1. **Approval required:** Terry proposes
+5	durable findings heading	AGENTS/TERRY/RISK_RULES.md	87	## Durable findings — EMBEDDED FROM AUTO-MEMORY
+5	construction hot index	AGENTS/TERRY/RISK_RULES.md	127	### Construction rules 14–23 — **HOT INDEX over a cold register**
+5	construction register live	AGENTS/TERRY/RISK_RULES_CONSTRUCTION.md	3	NOT an archive and NOT frozen
+5	boot step 7 reads rules in full	AGENTS/TERRY/CLAUDE.md	111	Those ten rules are LIVE and cited by number
+5	rule 6 break test	AGENTS/TERRY/RISK_RULES.md	37	## Breaking root rule #6 (day colour)
+5	no guard relaxed	AGENTS/TERRY/RISK_RULES.md	60	1. **No hard guard may be relaxed to make it fit.**
+5	approval line charter	AGENTS/TERRY/CLAUDE.md	59	**APPROVAL REQUIRED — Will must approve/reject before execution.**
+5	approval line template	AGENTS/TERRY/TRADE_CARD_TEMPLATE.md	122	**APPROVAL REQUIRED — Will must approve/reject before execution.
+5	live canon section	AGENTS/TERRY/STATUS.md	121	## Standing rules + risk unit — **LIVE CANON
+5	risk unit home	AGENTS/TERRY/STATUS.md	124	**Risk unit (Will-ratified 2026-08-04): DOLLARS
+5	ledger sweep blocks closeout	AGENTS/TERRY/CLAUDE.md	134	**Exit 1 blocks closeout.**
+5	check I never blocks	AGENTS/TERRY/CLAUDE.md	175	Check I never blocks
+5	NONMONO never fatal	AGENTS/TERRY/CLAUDE.md	177	Never make `NONMONO` fatal to quiet it
+5	board_log warrant	AGENTS/TERRY/CLAUDE.md	187	**BOARD consumption ledger — the §3.5 exemption's warrant.**
+5	banner discipline	AGENTS/TERRY/CLOSEOUT.md	55	CURRENT STATE ON TOP, ALWAYS
+5	paper book is paper	AGENTS/TERRY/PAPER_BOOK.tsv	1	PHASE-1 SHADOW BOOK (PAPER — NOT REAL
+5	never delete losing row	AGENTS/TERRY/CLAUDE.md	173	Survivorship: never delete a losing row
+5	wrap scripts from root	AGENTS/TERRY/CLAUDE.md	115	All `AGENTS/TERRY/scripts/…` paths are **repo-root-relative**
+5	postmortems header now scope line	AGENTS/TERRY/POSTMORTEMS.md	3	chronological trade and process postmortems
+5	self-defect paragraph kept	AGENTS/TERRY/POSTMORTEMS.md	440	No Terry-reviewed trades have been closed yet
+6	card ledger refresh	AGENTS/TERRY/CARD_LEDGER.tsv	2	# Last real data refresh: 2026-12-01
+6	inbox drained with NO CARD	AGENTS/TERRY/STATUS.md	8	**Inbox drained 15:0x EST, every read NO CARD:**
+6	BOARD scan closeout line	AGENTS/TERRY/CLAUDE.md	135	`BOARD scan run, N new since <last id>, N logged`
+6	CRWV grade docket row	PROME/DOCKET.tsv	1373	TERRY WAKE Wed 12/02 AFTER THE 16:00 ET CLOSE
+7	RISK_RULES re-trigger date	AGENTS/TERRY/RISK_RULES.md	5	or on 2026-12-03, whichever comes first
+7	SETUPS recheck date	AGENTS/TERRY/SETUPS.tsv	1	recheck size at any append or2026-12-03
+7	closeout updates MEMORY	AGENTS/TERRY/CLOSEOUT.md	63	**`MEMORY.md` (lean):** update the Current-Session block
+1	daytrading ledger frozen	AGENTS/TERRY/daytrading/LEDGER.tsv	1	# FROZEN 2026-12-01 — not maintained
