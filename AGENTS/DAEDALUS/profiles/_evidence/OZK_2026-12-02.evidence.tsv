@@ -1,0 +1,66 @@
+section	claim	path	line	quote
+1	Domain and FDIC cert	AGENTS/OZK/CLAUDE.md	3	Bank OZK (ticker OZK, FDIC cert #110)
+1	Roster row active, L4	PROME/ROSTER.md	106	Bank OZK specialist (RESG construction / classified-migration watch)
+1	Directed edge to REGINALD	AGENTS/_NETWORK.md	103	OZK -->|single-name print / credit reads| REGINALD
+1	Convergence matrix owned by REGINALD	AGENTS/OZK/CLAUDE.md	169	Multi-bank watchlist / convergence matrix → REGINALD
+1	Thesis v1.7 conviction LOW	AGENTS/OZK/THESIS.md	3	**Version:** v1.7 (2026-10-22)
+1	Spawned-mode boot card	AGENTS/OZK/CLAUDE.md	25	SPAWNED-MODE boot card (read FIRST when PROME spawns you)
+1	Insider filings at FDIC not EDGAR	AGENTS/OZK/CLAUDE.md	19	NOT SEC EDGAR. Most insider tools miss OZK entirely.
+2	Charter size	AGENTS/OZK/CLAUDE.md	0	BYTES=21193
+2	STATUS size	AGENTS/OZK/STATUS.md	0	BYTES=24561
+2	Cold charter size	AGENTS/OZK/CHARTER_REFERENCE.md	0	BYTES=10186
+2	THESIS size	AGENTS/OZK/THESIS.md	0	BYTES=40961
+2	KB size	AGENTS/OZK/workbook/KB.tsv	0	BYTES=197551
+2	PREDICTIONS size	AGENTS/OZK/workbook/PREDICTIONS.tsv	0	BYTES=22588
+2	TRADE size	AGENTS/OZK/TRADE.md	0	BYTES=6925
+2	INDEX size	AGENTS/OZK/INDEX.md	0	BYTES=16073
+2	Boot read list	AGENTS/OZK/CLAUDE.md	38	**Read `STATUS.md`** — price, positions, thesis state
+2	INDEX mirrors KB count	AGENTS/OZK/INDEX.md	4	KB **281 / 37**
+3	KB id format and mirrors	AGENTS/OZK/workbook/KB.tsv	1	# OZK knowledge base — KB-OZK-xxx.
+3	Predictions ledger canonical	AGENTS/OZK/workbook/PREDICTIONS.tsv	1	canonical for every OZK-xx confidence, status and resolver
+3	Scenario weights and EV	AGENTS/OZK/STATUS.md	104	Bear 20 / Base 50 / Bull 28 / Tail 2
+3	REGINALD scores OZK 2	AGENTS/REGINALD/STATUS.md	54	**OZK/WAL/SSB/BKU/SBCF 2**
+3	NCO kill line	AGENTS/OZK/STATUS.md	71	**≤55bps kill**
+3	Send threshold price	AGENTS/OZK/CLAUDE.md	188	| OZK price <$45 | REGINALD, PROME |
+3	Candidate-idea route to TERRY	AGENTS/OZK/TRADE.md	18	## Candidate-idea route → TERRY
+3	Directed edge reporting rule	AGENTS/OZK/CLAUDE.md	73	OZK reports into REGINALD (directed edge, WQ-484)
+3	OZK-11 RESOLVE_BY	AGENTS/OZK/workbook/PREDICTIONS.tsv	29	RESOLVE_BY 2027-03-01
+3	Calendar Q4 print section	AGENTS/OZK/CALENDAR.md	28	## Q4 2026 PRINT (~mid/late Jan 2027)
+3b	Invalidation section heading	AGENTS/OZK/THESIS.md	168	## WHAT WOULD INVALIDATE THIS THESIS
+3b	Section stamp	AGENTS/OZK/THESIS.md	170	**Section stamped 2026-10-22 (Q3 print + call read; FDIC FLNG 12022).**
+3b	Rows 6-8 stamp	AGENTS/OZK/THESIS.md	194	rows 6–8 stamped 2026-11-07
+3b	Item 8 fired	AGENTS/OZK/THESIS.md	206	✅ **FIRED 2026-11-07**
+3b	Item 7 open	AGENTS/OZK/THESIS.md	205	**OPEN, not fired**
+3b	6+7 retire proposal, Will-gated	AGENTS/OZK/THESIS.md	192	6 + 7 together = the desk proposes retiring RESERVOIR to Will
+3b	Predictions data stamp	AGENTS/OZK/workbook/PREDICTIONS.tsv	2	# Last real data refresh: 2026-11-11
+3b	STATUS updated stamp	AGENTS/OZK/STATUS.md	3	**Updated:** 2026-11-29
+3b	SIGNALS.md append rule	AGENTS/OZK/CLAUDE.md	123	append to `AGENTS/SIGNALS.md`
+3b	WEAKNESSES last updated	AGENTS/OZK/WEAKNESSES.md	2	**Last updated:** 2026-10-22
+3b	IQHQ position section retired	AGENTS/OZK/IQHQ_PLAYBOOK.md	243	## 6. POSITION IMPLICATIONS — ⏹️ RETIRED
+4	STATUS line cap 250	AGENTS/OZK/CLAUDE.md	140	**STATUS.md stays under 250 lines.**
+4	KB_INDEX lists lag	AGENTS/OZK/workbook/KB_INDEX.md	3	the per-group row lists below still lag for rows 264–279 (owed)
+4	146 past Stale_By	AGENTS/OZK/STATUS.md	3	146 ACTIVE rows remain past Stale_By
+4	KB review clock old	AGENTS/OZK/workbook/KB.tsv	7	# Last reviewed: 2026-08-28
+4	boot.py inlined catalysts	AGENTS/OZK/scripts/boot.py	11	Self-contained v0.1: inlines the catalyst list
+4	boot.py July catalyst	AGENTS/OZK/scripts/boot.py	33	OZK Q2 2026 earnings (after close; call Jul 22 8:30am ET)
+4	CHARTER_REFERENCE STATUS convergence score	AGENTS/OZK/CHARTER_REFERENCE.md	18	Current price, positions table, convergence score
+4	CHARTER_REFERENCE IQHQ Aug tree	AGENTS/OZK/CHARTER_REFERENCE.md	21	Four-scenario resolution tree for Aug 2026 RaDD maturity
+4	TRADE Now table frozen	AGENTS/OZK/TRADE.md	9	FROZEN 2026-11-29 — not maintained
+4	POSITIONS frozen	AGENTS/OZK/POSITIONS.md	18	FROZEN 2026-11-29 — not maintained
+5	$140M never global-replace	AGENTS/OZK/CLAUDE.md	214	never global-replace it
+5	MI3 scope fence	AGENTS/OZK/CLAUDE.md	16	RESG and every secured book are untouched by the retraction
+5	OZK-09 Option-2 frozen	AGENTS/OZK/workbook/PREDICTIONS.tsv	27	EVENT-ANCHORED (Option-2, FROZEN 2026-07-23 Will-approved)
+5	OZK-09 resolver is Will's	AGENTS/OZK/STATUS.md	97	Close-as-ungradeable or a prospective resolver definition are Will's options
+5	boot.py git-commit first	AGENTS/OZK/scripts/boot.py	341	Order: git-commit vintage first, mtime last-resort
+5	flng_watch do not switch back	AGENTS/OZK/scripts/flng_watch.py	24	do NOT switch back
+5	flng_watch baseline	AGENTS/OZK/scripts/flng_watch.py	30	BASELINE_ID = 12040
+5	PREDICTIONS keep prose in key lines	AGENTS/OZK/workbook/PREDICTIONS.tsv	13	Keep prose in key lines.
+5	Both price tokens	AGENTS/OZK/CLAUDE.md	65	the header line AND the Signal Dashboard `OZK price` row must agree
+5	Core-thesis line carries no figures	AGENTS/OZK/CLAUDE.md	13	this line carries no figures
+5	Will manages expiries	AGENTS/OZK/CLAUDE.md	163	**Will manages his own expiries**
+5	Code-fence heading quirk	AGENTS/OZK/CLAUDE.md	112	## YYYY-MM-DD — To: [TARGET_AGENT]
+5	MI3 retraction in KB_INDEX table	AGENTS/OZK/workbook/KB_INDEX.md	15	**RETRACTED 2026-08-23 — both halves.
+6	BOTTOM LINE post-10-Q	AGENTS/OZK/STATUS.md	118	did not reopen the stress case
+6	KB data refresh stamp	AGENTS/OZK/workbook/KB.tsv	2	# Last real data refresh: 2026-11-29
+7	Nov-20 put outcome not shown	AGENTS/OZK/STATUS.md	11	no capture read here shows its outcome
+7	REGINALD QBP OREO reading	AGENTS/REGINALD/STATUS.md	33	~3/4 of the regional foreclosed-CRE rise at Bank OZK
