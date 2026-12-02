@@ -51,3 +51,17 @@ The live rule breaks the primary thesis only when **all three** hold: (a) no new
 - **A (recommended): adopt as drafted.**
 - **B:** adopt, but anchor F1's 18 months elsewhere: say which date.
 - **C:** keep the old rule and state that the primary thesis has no break condition until a dated rewrite (DAEDALUS shape iii). Not recommended: it leaves the forward call unretirable, which is the defect.
+
+---
+
+## Addendum 1 — 2026-12-02 01:05 ET: whole-thesis line repaired (PROME read, WILL_QUEUE 807)
+
+**Finding (PROME, cross-session about 01:05 ET; accepted):** the proposed line "When F1 and F2 have both failed, the primary thesis stops being a forecast" fails after 2026-12-31. F2 is one dated forecast (OTTO-33). If OTTO-33 CONFIRMS (70% on the ledger), F2 can never fail afterwards, so "both failed" can never happen: the unfireable-conjunction defect again, one level up. My author check ran "can each test fire" per test, not on the joint line past 12/31.
+
+**Repair (supersedes that line in the proposed text):**
+
+> **When F1 fails, the primary thesis stops being a forecast**, whatever F2 and F3 did: the ONE-LINER and STATUS say "historical fraud record, no forward call" that session. **F2 is a single dated test and resolves once, at 2026-12-31:** FALSIFIED retires the counterparty-expansion leg (thesis = fraud-magnitude call, as in the table); CONFIRMED makes the newly implicated counterparty part of the record, and F2 then carries no live forward claim unless a successor prediction is registered under the normal rules. F3 and F4 never retire the thesis as a whole: F3 retires only the recovery headline, F4 only lowers the prior on F1.
+
+**Why this shape and not a renewing F2 test:** a renewing test would need a new date or horizon that is not on OTTO's record, against design rule 2. F1 already renews itself: its 18-month clock restarts at each new confirmed case, so as long as cases keep surfacing it does not fire, which is the thesis being right.
+
+**Joint-line check, rerun on the repaired text:** benign future after 12/31 with OTTO-33 CONFIRMED: F1 still fires on 2027-08-26 if no case is confirmed, and the thesis becomes a record. With OTTO-33 FALSIFIED: the same, with the expansion leg already retired. Cases keep surfacing: F1 never fires and the thesis stays a forecast. No joint condition remains that a past event can block. Still author-only; PROME arranges the independent read on this amended text before any encode.
