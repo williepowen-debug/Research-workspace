@@ -1,100 +1,132 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L4/M. Trigger: FIRED on date and the November 16 outside audit; whole refresh owed. Detail: `runs/2026-11-16_PR10/reader_D1.md` § VIOLET (e).
-
-> **Δ 2026-11-02 — bounded Production Review through fdfaee04b.** Read this body with the current VIOLET row in `runs/2026-11-02_PRODUCTION_REVIEW_READER_B.md` § Additional registered perimeter / Compact per-desk findings and `upgrades/PRODUCTION_REVIEW_2026-11-02.md`. Named current facts there supersede prior delta claims; coverage limits and fired-trigger dispositions travel with them. Whole-profile vintage and body below are unchanged. Further structural work requires the existing firming touch; November 4 remains the post-cutoff review checkpoint.
-
 # Agent Profile — VIOLET
 
-> **⚠️ STALE — trigger verified 2026-10-21:** named calendar/content/owner-state trigger fired; see the per-desk trigger table in PR8. Backlog disposition checkpoint October 25; accepted whole-refresh order/scope (~October 29 cohort where assigned) and prior body vintage unchanged. Current verified delta: KB.tsv still opens directly on its schema: two-clock vintage-header leg NOT MET. October 19 official-check/feed-repair evidence and STATUS are current within their declared windows; read-cap rotation_due=0. Full standard-match confirmation and whole-profile refresh remain DAEDALUS-owed; profile clock FIRED September 25. Source/evidence: `upgrades/PRODUCTION_REVIEW_2026-10-21.md` and its named reader companion. This annotation supersedes conflicting current-state claims below only on these inspected facts; no whole-profile refresh or grade change is established by the annotation.
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-**Built by:** DAEDALUS · **Body vintage: 2026-09-04 (Fri, EVE) — FULL REFRESH** (prior body 7/22, Δ-bannered since PR#4 8/17; this replaces it) · **Comprehension method:** Mode-A 4-reader fan-out on Opus, read-only, no VIOLET script executed beyond `--help`/`--selftest`; reports persisted (PAT-100): `VIOLET_REFRESH_2026-09-04_READER_A.md` (identity/state/handoff) · `_B.md` (thesis/gates/trade) · `_C.md` (quant engine/workbook) · `_D.md` (predictions/KB/research). **Every 🔴/🟠 finding below was re-verified at the artifact by DAEDALUS after the readers reported**; where a reader was wrong the corrected figure is given and the reader's is struck. **Refresh clock: 21 d → 2026-09-25**, or at the first of: the 9/16 letter grade · KB.tsv two-state ruling · the next external review round.
-**Occasion:** Will, 2026-09-04 EVE: *"analyze the rest of VIOLET — what else could use some help or attention from us?"* — the day after two external review rounds on this desk (KB-VIO-242/243) and the DESK_HARDENING_PATTERNS extraction.
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `CLAUDE.md`, `STATUS.md`, `README.md`, `workbook/README.md`, `workbook/PREDICTIONS.tsv`, `workbook/LEDGER_GLOB` · by head and structure: `thesis/VIX_THESIS.md` (headings, predictions table, tail), `thesis/CHANGELOG.md`, `TRADE.md`, `CANARY_MAP.md`, `SIGNAL_INTAKE.md`, `CALENDAR.md`, `SCRATCH.md`, `MEMORY.md`, `MAINTENANCE.md`, `NEXUS_BRIEF.md`, `LAST_COMPLETION.md`, `workbook/KB.tsv` (header, row count), scripts `boot.py`, `closeout_guard.py`, `run_tests.py`, `canary_staleness.py`, `convergence_score.py` (docstrings and check lists), VIOLET rows in `PROME/registry/READS.tsv`, `PROME/DOCKET.tsv`, `PROME/GATES.tsv` · listed only: `archive/`, `inbox/`, `outbox/`, `research/`, `reports/`, other scripts and workbook ledgers
+**Staleness:** refresh when ANY fires — (1) `workbook/PREDICTIONS.tsv` disappears, or `workbook/KB.tsv` line 1 stops being the column header (a two-clock vintage line lands); (2) the set of files the charter's boot steps tell the desk to Read changes (today STATUS, SCRATCH, MEMORY, CALENDAR); (3) the charter's `## ` section list changes; (4) the script set in `closeout_guard.py` BLOCKING changes · day clock: 60 days.
+*Machine-evaluable:* `cd /home/willi/Research-workspace && git show HEAD:AGENTS/VIOLET/workbook/KB.tsv | head -1 | cut -c1-10; git cat-file -e HEAD:AGENTS/VIOLET/workbook/PREDICTIONS.tsv && echo PRED=present; git show HEAD:AGENTS/VIOLET/CLAUDE.md | grep -o '^[0-9]*[a-z]*\. \*\*Read `[^`]*`' | tr '\n' ' '; echo; git show HEAD:AGENTS/VIOLET/CLAUDE.md | grep '^## ' | tr '\n' '|'; echo; git show HEAD:AGENTS/VIOLET/scripts/closeout_guard.py | sed -n '/^BLOCKING/,/^]/p' | grep -o '"[a-z_]*\.py"' | tr '\n' ' '`
 
-> Durable understanding — section-tasks read THIS, not the raw (heavy) agent. Re-read the actual file before applying any change (PAT-009). VIOLET is LIVE (`violet-2a`); every disposition is a task packet, never an edit (AUTHORITY, both guards).
+> Durable understanding: section tasks read this, not the raw desk. Re-read the actual file before applying any change. VIOLET is a live desk: every change to its files is a task packet, never a direct edit (DAEDALUS AUTHORITY, both guards).
 
 ---
 
-## 1. Identity and shape
+## 1. Identity
 
-VIX / vol-term-structure desk; the fleet's **modulation layer** (dual channel: Path A credit-led, Path B concentration-unwind; `thesis/VIX_THESIS.md:236-268`). Market class, ROSTER active. **Cadence:** ~1 commit/day over 30 d; 2026-09-04 alone = 8 commits, one crash, two Codex review rounds. **Posture today:** FLAT since `TRY-VIOLET-VIXCS` closed 7/30 (−$111.60); nothing fired; cheap-tail window OPEN 4/4 into CPI 9/11 + FOMC 9/16 (operator surface, no proposal).
-
-**File anatomy (bytes, HEAD `f4950fa8b`):** `CLAUDE.md` 25,322 · `STATUS.md` **32,546** · `SCRATCH.md` 17,997 · `MEMORY.md` 21,457 · `CALENDAR.md` 20,880 · `NEXUS_BRIEF.md` 30,826 · `CANARY_MAP.md` 31,301 · `TRADE.md` 37,386 · `MAINTENANCE.md` 49,179 · `SIGNAL_INTAKE.md` 18,781 · `board_log.tsv` 76,193 (112 rows) · `thesis/VIX_THESIS.md` 58,233 + `CHANGELOG.md` 49,754 · `workbook/` 31 files 2.77 MB (`KB.tsv` **548,743**, 243 rows · `VX_TERM_HISTORY.tsv` 988,592 · `vix_historical.csv` 645,998) · `scripts/` 34 files · `research/` 47 files · `reports/` 3 · `archive/` 20.
-
-**Boot whole-read set (`CLAUDE.md:22-25`):** STATUS 32,546 · SCRATCH 17,997 · MEMORY 21,457 · CALENDAR 20,880 · CATALYSTS 3,930 — each under the 32,550 B budget; STATUS at **99.99 %** (4 B headroom). *(Reader A's "96,810 B = 178 % of cap" is a context-cost sum, not a cap breach — the read cap is per surface. The SCRATCH read WAS invisible to `read_cap_check` until 2026-09-04 EVE: bare `'last '` scope marker matched "from last session"; fixed fleet-wide, 11 desks recovered, commit `3a0924400`.)* `boot.py` then runs 14 stages whose internal reads no byte checker sees (by design, declared in the tool's perimeter line).
-
-## 2. Where the richness lives (read these, in this order, for any section task)
-
-| Dimension | Local form | Read |
+| Field | Value | Evidence |
 |---|---|---|
-| Thesis | v4.0 (8/27) — dual channels; "level-signal decay is a CLASS"; 7 numbered predictions + scoring rules `:426-448`; **tail §"Current status" is 2026-06-10, 86 d stale, present-tense** (`:479-511`), footer still v3.5 (`:515`) | `thesis/VIX_THESIS.md` |
-| Convergence | 11-vector / 55-pt matrix, **STATUS-only** (not in the thesis; untagged by thesis version) `STATUS.md:95-111`; `scripts/convergence_score.py` sums it mechanically — **in no boot or closeout step** | `STATUS.md` + `scripts/convergence_score.py` |
-| Gates / kill tree | STATUS `:83-90` register: RED-FT-10 (ARMED 1-of-4, CBOE basis, chain 9/3·9/4·9/8·9/9) · KB-VIO-123 6-leg tree (0/6 FADE) · GATE-VIO-116 F1 72.41 re-arm · RV1 RETIRED (F2-killed 8/27) · T9 conjunctive falsifier (one leg measured by an instrument STATUS:72 calls UNUSABLE) · **no VIOLET row in `PROME/GATES.tsv`** (letter routed "as a READ, not a gate row", `letter:177`) | `STATUS.md`, RED `FALSIFICATION_TRIGGERS.tsv` |
-| Pre-registration | **Exemplary form:** `research/2026-09-16_FOMC_VIXEXPIRY_PREREG_LETTER.md` (5 legs, frozen 9/2, both-sided bands, INCONCLUSIVE + whole-map NULL declared, anchor TYPE per leg, own weaknesses listed); `research/2026-09-04_nfp_vol_reaction_prereg.md` (same-day card, H-5 of DESK_HARDENING) | `research/*PREREG*` |
-| Predictions registry | **SPLIT, no `PREDICTIONS.tsv`:** thesis table #1–7 · the letter's 5 legs · `KB.tsv Stale_By` as de-facto resolver for everything else; no Brier/score surface | see §4 |
-| Canaries | `CANARY_MAP.md` — 6 CURRENT cells + tier-3 GEX; DARK contract >2× cadence `:57`; standing `^SKEW` at-moment-of-use rule `:48-53` (H-3) | `CANARY_MAP.md` + `scripts/canary_staleness.py` |
-| Trade | `TRADE.md` — FLAT; 7/1 tail-hedge framework RETIRED-SUPERSEDED (WQ-177, Will 9/4 11:11) but its `## LIVE DECISION FRAMEWORK` heading, PENDING gates on a 7/02 print, and re-arm block survive (`:108-119`); footer `Last Updated 2026-07-28` (`:261`); **TRADE LOG `:242` still shows the 7/30-closed spread as OPEN** | `TRADE.md` |
-| Quant engine | 34 scripts: 14 boot stages (`boot.py:31-66`), 5 blocking + 1 advisory closeout contracts (`closeout_guard.py:67-75`), 12 research/one-shot tools, 3 unowned-in-practice (`test_daily_log.py` · `skew_integrity.py` · `convergence_score.py`) | reader C §1-3 |
-| KB | 243 rows, **schema-perfect** (0 ragged, 0 orphan refs, 0 id gaps — best measured on the fleet); +11.7 rows/wk lifetime, +30 rows/wk now; **100/216 live rows (46 %) past `Stale_By`, 93 empty**; no two-state plan | `workbook/KB.tsv` |
-| Handoff | SCRATCH (own next boot) · LAST_COMPLETION (PROME) · NEXUS_BRIEF (NEXUS, Amendment-10 ordering — mechanized 9/4 after 31 d as a sentence) | reader A §3 |
-| Mail | inbox empty (7/7 drained 9/4); `outbox/` **8 top-level packets, 7 delivered and never moved to `delivered/`, 1 no trace** (`2026-08-27_to-PROME_GATE-VIO-RV1-transcription-verified-clean.md`) — reader A's "3 no trace" was wrong: the LIQUID and TERRY packets sit in those desks' `inbox/processed/` | `outbox/` |
+| Domain | VIX, volatility term structure, implied vol, vol-of-vol | `CLAUDE.md:3` |
+| Class / roster | Market; ROSTER active | `FLEET_MAP.tsv` VIOLET row; `PROME/ROSTER.md:65` |
+| Role | Early-warning layer for regime shifts; broadcasts the vol regime to HENRY, LIQUID, RED through `NEXUS_BRIEF.md`; inbound routed by WALTER per `SIGNAL_INTAKE.md` | `CLAUDE.md:4` |
+| Owns / does not own | Owns VIX curve, VIX9D/3M/6M ratios, VVIX, SKEW, VIX options and CFTC VIX positioning, credit-to-vol timing. Does not own credit spreads (LIQUID), equity and gamma (HENRY), sizing (TERRY) | `CLAUDE.md:83-100` |
+| Posture at cutoff | LOW_VOL confirmed on Cboe History 12/01 (VIX 19.26); thesis v4.1.13; no position, $0 moved | `STATUS.md:7,11,21` |
 
-## 3. Boot and closeout mechanics — what is code and what is a sentence
+## 2. File anatomy
 
-Mechanized (code, blocking at closeout): KB enums (`validate_workbook`) · grading-note citations · CANARY ledger staleness (`--strict`) · write-back ORDERING vintage (`writeback_order_check`, built 9/4) · CALENDAR⇄CATALYSTS twin (`twin_check`, bidirectional v2). Advisory only: thesis bump. **Sentence-only:** promotion scan (step 13) · MAINTENANCE entry (13a) · **the entire root closeout battery 1b–1e** (charter step 14 cites only §Git Protocol) · "run `skew_integrity` at the moment of use" · "run `test_daily_log.py`". **Two caps advertise a mechanism that does not exist:** `MAINTENANCE.md:131` *"enforced at boot by `check_maintenance_cap()`"* — zero hits repo-wide; `README.md:12,17` "boot-enforced" line caps — nothing in `boot.py`.
+Tracked at the cutoff, per top-level folder (files / bytes): root 13 / 359,709 · `archive/` 43 / 676,364 · `artifacts/` 2 / 50,294 · `inbox/` 412 / 1,149,938 (no packet outside `processed/`) · `outbox/` 31 / 169,066 · `registry/` 2 / 8,002 · `reports/` 33 / 122,497 · `research/` 476 / 16,585,596 · `scripts/` 52 / 532,175 · `thesis/` 2 / 156,819 · `workbook/` 35 / 3,187,672.
 
-**Guard integrity (verified at the lines):** `closeout_guard.run()` returns rc 0 `(skipped — not present)` on a missing script → **all five blocking contracts fail OPEN on file absence** (`:81-82`, clean line `:122`). `boot.py` prints `✓ ran cleanly, no alerts` for a stage whose output carries no KEY_MARKER even when rc≠0 (`:147-156`), and `move.py` returns **0** on primary failure unless `--strict`, which `boot.py:42` does not pass → MOVE dark reads ✅ at the line a session reads. `canary_staleness` CANARY_MAP leg: matcher `:193-195` recognises `Current [M/D]` and `[M/D] STATE` only — **1 of 6 live cells** (basis tokens inside the bracket, e.g. `[8/4 SETTLE]`, escape it); `date(today.year, mon, day)` `:207` goes blind across New Year; missing map returns clean `:176-177`; rc 1 only under `--strict`, boot runs `--quiet`.
+| File | Bytes | Holds | Role |
+|---|---:|---|---|
+| `CLAUDE.md` | 22,142 | Charter: boot 0 to 5c, write-back 7 to 14, domain, outbound triggers, files table | charter |
+| `STATUS.md` | 10,129 | As-of block, BOTTOM LINE, dashboard, GATE STATUS, convergence matrix, regime, queue | live state, boot read 1 |
+| `SCRATCH.md` | 3,594 | Own next-boot handoff | boot read 2 |
+| `MEMORY.md` | 22,584 | Regime definitions, divergence framework, metric semantics | boot read 3 |
+| `CALENDAR.md` + `workbook/CATALYSTS.tsv` | 13,451 + 1,885 | Human and machine twins of dated catalysts | boot read 4 |
+| `thesis/VIX_THESIS.md` | 75,111 | Framework, L1 base-rate table, Path A / Path B, predictions table | durable thesis |
+| `thesis/CHANGELOG.md` | 81,708 | Old view to new view per version | history |
+| `workbook/KB.tsv` | 844,259 | 418 evidence rows (KB-VIO-001 to -418), 13 columns | permanent record |
+| `workbook/PREDICTIONS.tsv` | 3,583 | 11 registered predictions, 10 resolved, 1 OPEN | prediction index |
+| `TRADE.md` | 34,347 | Construction boundary, closed trades, historical frameworks, trade log | trade surface |
+| `CANARY_MAP.md` | 17,393 | v1.3 instrument map, tiers 1 to 3, staleness contract | early-warning map |
+| `SIGNAL_INTAKE.md` | 16,907 | WALTER subscription, ACTIVE THRESHOLDS lines | thresholds |
+| `NEXUS_BRIEF.md` | 2,654 | Cross-agent brief | outbound |
+| `MAINTENANCE.md` | 41,043 | Reverse-chronological structural log | structure history |
+| `LAST_COMPLETION.md` | 10,031 | FROZEN 2026-09-06, not maintained | historical |
+| `board_log.tsv` | 162,257 | WALTER intake log, exact-ID lookup only | event log |
+| `scripts/` | 52 files | 43 top-level scripts, 8 suites in `scripts/tests/`, 1 fixture | quant engine |
 
-## 4. Per-leg maturity read (ladder, market class) — **L4 held, Conf H**
+## 3. Per-dimension local representation
 
-| Leg | Verdict | Evidence |
+| Dimension | Where it lives | Form / local titling |
 |---|---|---|
-| L3 convergence matrix | ⚠️ present, **arithmetic does not reconcile**: header 25/55 (`STATUS.md:97`), prose "FLAT at 26" (`:113`), cells sum 33 (`:101-111`) | reader B §1, verified |
-| L3 exit rules | ✅ named per gate; RV1 killed by its own pre-registered F2 (exemplary) | `STATUS.md:86`, KB-VIO-211 |
-| L3 predictions resolving | ✅ resolving (6 graded in 30 d, KB-VIO-196…233) — ⚠️ registry split three ways; thesis table row #7 still "Untested" while KB-VIO-220 graded it HIT 9/2; no score surface | reader D §1 |
-| L3 dated falsification surface | ✅ letter + NFP card exemplary · 🔴 thesis tail 86 d stale present-tense (invalidation "CLOSE-AND-HOLD above 23", HY 2.75 [6/8], "Iran/oil leg LIVE") | `thesis:479-515` |
-| L4 TRADE.md feeding proposals | ⚠️ has fed (7/1 packet → VIXCS via TERRY); today FLAT; **two-state banner FAILS** (no FROZEN, no vintage header, footer 7/28) and the ledger contradicts itself (`:242` OPEN vs `:15` closed) | reader B §3 |
-| L4 signals flowing | ✅ NEXUS_BRIEF every session, 454 routing arrows in KB `Vectors`, packets to HENRY/VULCAN/RED/PROME 9/4 | reader D §6 |
-| L5 clean closeouts | ⛔ 9/4: two external rounds found defects in a "5/5 green" closeout; 8 cross-surface contradictions survive (C1–C8, reader A §3) | KB-VIO-242/243 |
-| L5 current | ⛔ CANARY_MAP six CURRENT cells 31–38 d (cheap-tail cell reads DORMANT 1/4 vs live OPEN 4/4; GEX band sign inverted since) | `CANARY_MAP.md:19-41,106` |
+| Thesis structure | `thesis/VIX_THESIS.md` | Version in line 1; sections OPERATIONAL LAYER STACK, CENTRAL CLAIM, REGIME-DEPENDENT BEHAVIOR, TRANSMISSION CHAIN (Path A `:290`, Path B `:306`), TRADE IMPLICATIONS, RISK FACTORS, PREDICTIONS `:477`. Canonical base rates at `:159`. The thesis holds no live state; `:536` points to STATUS |
+| Convergence / scoring | `STATUS.md:59-74` | 10 vectors × 5 = 50; 28/50 at the cutoff with a dated basis per cell (cells sum to 28). `scripts/convergence_score.py` recomputes the sum and is a BLOCKING closeout contract (`closeout_guard.py:84`) |
+| Invalidation / exit | `STATUS.md:19` and `STATUS.md:40-57` | "What would change my mind" with dated levels; GATE STATUS table per instrument. No VIOLET-owned row in `PROME/GATES.tsv` (0 rows with owner VIOLET) |
+| Thresholds | `SIGNAL_INTAKE.md:115-130` | ACTIVE THRESHOLDS: LEVEL + INSTRUMENT + WINDOW per line (VVIX 120, VIX3M/VIX 1.000, 20d SKEW 140, VIX 30/40, JPY RV and OVX/VIX percentiles); live margins in STATUS; outbound trigger table `CLAUDE.md:110-116` |
+| Predictions | `workbook/PREDICTIONS.tsv` + thesis table `:477-498` + frozen letters in `research/` | TSV is a navigation index (`workbook/README.md:12`); the frozen letter and dated grade govern. States: CONFIRMED 4, KILLED 2, VOID 1, RESOLVED_MISS 1, HELD 1, HELD_WITH_DEFECT 1, OPEN 1 (VIO-PRED-11, resolves 12/16, DOCKET L1228) |
+| Cross-agent routing | `NEXUS_BRIEF.md` (primary), `outbox/` for 🔴-acute only, dated memo to `PROME/inbox/` at every closeout | `CLAUDE.md:52-53,118`; inbound via `inbox/WALTER/` and `board_log.tsv` (`CLAUDE.md:31-34`) |
+| Trade | `TRADE.md` | FLAT; `## CURRENT CONSTRUCTION BOUNDARY` `:54` says TERRY owns structure, Will approves; frameworks below are headed HISTORICAL |
+| Boot / closeout mechanics | `scripts/boot.py` (17 stages in `BOOT_SEQUENCE`, `:31`); `scripts/closeout_guard.py` (11 BLOCKING contracts `:78-116`, 1 ADVISORY `:117-119`) | A missing guard script returns rc 2 "CANNOT CERTIFY" (`closeout_guard.py:129`); a boot stage that fails prints STAGE FAILED (`boot.py:189`) |
 
-**Conf H** because every cell above was read at the file this evening, by four readers and re-verified by DAEDALUS. The 6/6-handles re-verification the 9/1 row still owed is discharged by this read.
+**Changed since the prior body (2026-09-04):** a PREDICTIONS.tsv exists, the matrix is 10 × 5 = 50, the closeout guard has 11 blocking contracts and fails closed on a missing script, and STATUS is 10,129 B, not near the cap.
 
-## 5. Findings register 2026-09-04 — what could use help, ranked (owner in the last column)
+## 3b. Invalidation-surface inventory
 
-> **CLOSURE 2026-09-04 ~22:xx — VIOLET `e40654616`, verified at HEAD by DAEDALUS:** rows **1–5 CLOSED** (thesis tail re-cut; convergence scale declared 10×5=50 with cheap-tail removed from the stress sum, 29/50 computed==declared; CANARY cells refreshed + matcher widened; MEMORY:168 re-written as a do-not-encode line; guard missing-check ⇒ RED, boot STAGE FAILED line, `--strict` on MOVE). Rows 6–18 accepted with per-row order on VIOLET's STATUS § RESEARCH QUEUE, 9/16 checkpoint, except two **DECLINED-BY-DESIGN** with the why written there: **#13** outbox retirement (a routing change, PROME's) and **#11b** the implied_corr rc change (display fix accepted; a non-zero rc on a documented source switch is the bypass class). VIOLET's reading of rows 1–5, adopted into PAT-074: *four instruments were present, executed, and green over the thing each was built for — "is there a check?" and "does it SEE my data?" are different questions, and the second decays.* Rows below are left as found (the record of the read); the map cell carries the current state.
-
-| # | Finding (exact locator) | Failure it risks | Owner · route |
+| Surface (file) | Kills / flips what | Stamp (in-content) | Fired-state form |
 |---|---|---|---|
-| 1 🔴 | **Thesis tail 86 d stale, present-tense** (`thesis/VIX_THESIS.md:479-515`) | the canonical falsification tail names a dead kill (VIX 23) and a retired posture; the 9/16 grader inherits it | VIOLET · packet |
-| 2 🔴 | **Convergence matrix does not add up** (`STATUS.md:97/113/101-111` = 25 / 26 / 33) and `convergence_score.py` is wired nowhere | the number other desks quote out of this surface is three numbers | VIOLET · packet (wire the script into `closeout_guard`) |
-| 3 🔴 | **CANARY_MAP CURRENT cells 31–38 d stale, two state-inverted; the guard sees 1 of 6** (`CANARY_MAP.md:19-41,106`; `canary_staleness.py:193-195,207,326`; `boot.py:52`) | the fleet's cross-domain early-warning surface is wrong on the day the window is OPEN | VIOLET · packet |
-| 4 🔴 | **`MEMORY.md:168` still teaches the CFTC Tue→Fri calendar retracted the same day** (KB-VIO-243; boot whole-read) | the desk re-derives v3 from its own memory within two sessions | VIOLET · packet (one line) |
-| 5 🔴 | **Closeout guard fails OPEN on a missing check; boot prints clean over a crashed stage; MOVE rc 0 on primary failure under `--boot`** (`closeout_guard.py:81-82`; `boot.py:147-156`; `move.py:163` + `boot.py:42`) | the guard built to convert detection into action certifies health it never checked | VIOLET · packet |
-| 6 🟠 | **STATUS 4 B under budget after three rotations in one day; +9 KB in 24 h** (23,520 → 32,546 B across `756bf3397`→`f4950fa8b`) | the next sentence breaches; same shape as LABOR's WQ-179 escalation | VIOLET (rotate before the next write) · **PROME: second live instance for WQ-179 rec (c) / H-8** |
-| 7 🟠 | **VX_DAILY missing 8/28, 8/31, 9/1, 9/3; nothing checks completeness; `CALENDAR.md:107` says `ledger_staleness` does** | the FT-10 chain and 20d avg cannot be reproduced from the desk's own ledger; max-date reads green | VIOLET (backfill + completeness check) · DAEDALUS (`CHECKS.tsv`: ledger_staleness PASS proves vintage, not completeness) |
-| 8 🟠 | **Prediction registry split; thesis table row #7 "Untested" vs KB-VIO-220 HIT; no score surface; `VIO-FOMC-0916` legs in neither registry** | hit-rate unreadable; the 7/11 domain-sweep defect (row #6) returned on row #7 in 54 d | VIOLET · packet |
-| 9 🟠 | **KB.tsv 46 % of live rows past `Stale_By`, 93 empty; 549 KB, +34.6 KB on 9/4, no two-state plan** | ACTIVE certifies currency nothing checks; the desk's richest artifact in the silent-rot middle | VIOLET (triage + plan) · DAEDALUS (Stale_By check is a fleet-KB pattern → build queue) |
-| 10 🟠 | **TRADE.md: two-state banner fails; log row `:242` OPEN vs `:15` closed; retired framework still headed LIVE with PENDING gates on a 7/02 print** | a reader takes a retired framework as armed | VIOLET · packet |
-| 11 🟠 | **`skew_integrity.py` covers 1 of 10 mirrors, invoked by nothing; `cheap_tail.py:92` consumes `^SKEW` unchecked on an OPEN operator surface; `implied_corr.py:62-74` degrades CBOE→yfinance with no trace** | H-3 exists as a rule on this desk and is not run where it matters most | VIOLET · packet (call it from `cheap_tail`; stamp the verdict) |
-| 12 🟠 | **Three ledgers in the silent-rot middle** (`VX_M1_HISTORY.tsv` 37 d no writer/reader · `VX_TERM_HISTORY.tsv` 32 d no reader · `vix_historical.csv` 147 d un-bannered while both siblings are FROZEN); `MOVE.tsv`/`IMPLIED_CORR.tsv` outside `CANARIES`; **no `workbook/LEDGER_GLOB`** | root two-state rule unmet; closeout 1c-bis nudges on nothing | VIOLET (banners + CANARIES) · **DAEDALUS/PROME: LEDGER_GLOB exists on 7 of 43 desks — a fleet gap, sweep #2 leg** |
-| 13 🟠 | **Grade dates 9/16 · 9/18 · 9/23 (letter) and FT-10's 9/9 earliest fire live only in VIOLET/RED files**; DOCKET L125 names the FOMC with `CALENDAR.md` as artifact and no grade dates; letter reached PROME 9/2 as a read | if VIOLET is dark on 9/16 nothing on the coordination layer knows a grade is due | **PROME** · DOCKET rows with the artifact path |
-| 14 🟡 | **`outbox/` lifecycle stopped**: 7 of 8 delivered and never moved to `delivered/`, 1 no trace; 9/4 packets bypassed the directory | the directory's only signal is noise; the 7/30 audit is owed again | VIOLET (`git mv` the 7) · PROME (to-PROME consumption is unverifiable from the sender: convention question) |
-| 15 🟡 | **8 cross-surface contradictions after the 17:17 close** (convergence 25/26; KB-rows-since-v4 12/29/20; 3 vs 6 sessions; NFP measurement owed-vs-graded; footer 09:0x on a 17:17 commit; short-vol "deepened three running" vs "stopped") | summary blocks not rewritten with the body — the vintage-only guard's declared blind spot, landing on its author | VIOLET · packet; **DAEDALUS: a within-file same-metric-two-values check is buildable** |
-| 16 🟡 | **Two phantom caps** (`MAINTENANCE.md:131` `check_maintenance_cap()`; `README.md:12,17` "boot-enforced") | a named non-existent check reads as coverage — the ritual≠mechanism class the desk logged n=6 that day | VIOLET · delete the claim or build the 15 lines |
-| 17 🟡 | **12 research files retirement-eligible** (>60 d, unreferenced by any live doc; VIOLET's own transitive rule `README.md:28`; last sweep 7/30) and `reports/2026-07-11_threads-sweep.md` carries open items with zero closure markers | corpus rot; silently-abandoned triage | VIOLET · sweep (moves only, never rewrites) |
-| 18 🟡 | **DOCKET L115 (8/5 VIXCS exit-evaluation, TERRY-owned) PENDING 30 d** | a July trade's pre-registered grade never closed on the coordination layer | **PROME/TERRY** |
+| `STATUS.md` § BOTTOM LINE "What would change my mind" (`:19`) | The LOW_VOL read and the faded-stress view | `**As of:** December 2, 2026 (Wednesday), 15:49 ET` (`:3`); `**Last real data refresh:** 2026-12-02` (`:7`) | BOTTOM LINE rewritten with the regime change; regime line in REGIME STATUS (`:78`) |
+| `STATUS.md` § GATE STATUS (`:40-57`) | Per-instrument lines: VIX 30/40, +30% in 5 days, VIX3M/VIX inversion, VVIX 120, cheap-tail, coiled spring | same As-of stamp (`:3`) | State cell word: **FIRED** with date and value, **NOT MET**, **FAILED**, **ARMING n/4**, **CLOSED** |
+| `thesis/VIX_THESIS.md` § PREDICTIONS (`:477-498`) | Thesis predictions 1 to 7 (2' FAILED 11/29) | Version and date in line 1: `# VIX THESIS (v4.1.13 — ... 2026-12-02` | Outcome column per the scoring rules `:492-498` (PASSED, FAILED, PARTIAL HIT, INCONCLUSIVE / CLOSED, FALSIFIED) |
+| `workbook/PREDICTIONS.tsv` | Registered letters VIO-FOMC-0916 legs, F-B, VIO-PRED-07 to -11 | per-row `resolve_date` and `Date_Made` columns; no file-level stamp | `status` column: CONFIRMED, KILLED, VOID, RESOLVED_MISS, HELD, HELD_WITH_DEFECT; OPEN while live |
+| `research/*/LETTERS.md`, `research/*PREREG*` (frozen letters) | The registered call itself; governs over the TSV | the letter's own frozen date | Dated GRADE file beside it, never a rewrite (`README.md:25`) |
+| `thesis/CHANGELOG.md` | Records each thesis-level flip | `## December 2, 2026 — v4.1.13: ...` (`:9`) | New dated entry, old view to new view |
 
-**Not findings (checked, clean):** inbox lanes · R1 corrections (rc 0, one NO-OP receipt correctly reasoned) · CALENDAR⇄CATALYSTS 1:1 today · no MODELED date carrying a decision · KB schema · walter_route_check leg A clean · every letter leg gradeable from a named source at a named time.
+RED owns RED-FT-10 / FT-06 / RED-29 (the SKEW falsifiers); VIOLET supplies the bars only (`STATUS.md:50`). The scanner should not read them as VIOLET surfaces.
 
-## 6. Do-not-touch quirks
+## 4. Deviations from standard
 
-- `research/`, `reports/`, `outbox/delivered/` are immutable record (`MAINTENANCE.md:72`): retirement **moves** are legitimate, content rewrites are not. KB rows are marked SUPERSEDED/CORRECTED in place, never deleted (`CLAUDE.md:47`).
-- The FOMC letter is FROZEN (`§4`): a dated addendum, never a rewrite — two of its five declared weaknesses (#2 MOVE gap "unexplained"; #3 gamma "UNMEASURED") went stale 9/4 and want an addendum, not an edit.
-- `thesis_bump_check` is advisory by design; do not propose making it block (its own docstring explains why).
-- STATUS rotation = byte-verbatim + crc32 into `archive/STATUS_SESSION_LOG_<date>.md`; the desk does this correctly, three times on 9/4.
-- The desk's self-diagnosis is unusually sharp (KB-VIO-234/240/242/243 are the fleet's best-written instances of ritual≠mechanism); the recurring shape is **instance fixed, mechanism not** — row #6 → row #7 in 54 d; 8/04 reference-gap fix → same gap in 12 files; three STATUS rotations in a day and 4 B headroom. Route mechanisms, not lists.
+| Deviation | Verdict | Evidence |
+|---|---|---|
+| `workbook/KB.tsv` opens on its column header with no `Last real data refresh` line; the workbook register forbids prepending banners that break readers, so the staleness tool reads it on git time | debt (declared; the L5 leg names it) | `workbook/README.md:3`; KB row 1 at line 2 |
+| `README.md:14` and `workbook/README.md:12` say PREDICTIONS.tsv holds "six resolved" entries; the file holds 11 rows, 10 resolved and 1 OPEN | debt (stale navigation) | `workbook/PREDICTIONS.tsv:2-12` |
+| The thesis tail says open predictions live in "`workbook/KB.tsv` + this file's prediction table" and never names PREDICTIONS.tsv | debt (three-way registry pointer) | `thesis/VIX_THESIS.md:539` |
+| The charter FILES table still says MOVE is "investing.com PRIMARY, yfinance cross-check only"; STATUS and boot.py say investing.com is DISABLED and MOVE reads on yfinance only | debt (charter behind a 12/01 change) | `CLAUDE.md:173`; `STATUS.md:6`; `scripts/boot.py:48` |
+| The thesis carries its own `## CHANGELOG` section (`:19-145`) beside `thesis/CHANGELOG.md` | equivalent (short pointers to the full entries) | `thesis/VIX_THESIS.md:21` |
+| Three root-level `scripts/test_*.py` files sit outside `scripts/tests/`, which `run_tests.py` globs; they are in neither BLOCKING nor BOOT_SEQUENCE | debt or deliberate, unverified | `scripts/run_tests.py:39,57` |
+| `TRADE.md` review stamp: only the header and Credit-Vol Lag section were re-read on 11/5; other historical frameworks not re-read | equivalent (bannered HISTORICAL) | `TRADE.md:221` |
+| Open tool defect: `implied_corr.py` and `vix_options.py` stamp wall-clock dates on weekend boots; `implied_corr.py` stamps SETTLE by the clock | debt (desk-owned, queued) | `STATUS.md:96` |
 
-## 7. Open questions for the owner (asked in the packet, not answered here)
+Rich local forms that are not defects: the ACTIVE THRESHOLDS LEVEL + INSTRUMENT + WINDOW format, the frozen-letter plus dated-grade prediction method, and per-cell dated convergence bases.
 
-1. ~~Is the 55-pt scale still 11 × 5, and is cheap-tail (an opportunity vector) meant to ADD to a stress score?~~ **ANSWERED 9/4 EVE:** the scale was undeclared and the opportunity vector did not belong in it — removed; 10×5=50 declared; the score had been rising as conditions calmed.
-2. Which registry is meant to be canonical for forward predictions — the thesis table, the KB `Stale_By` column, or a `PREDICTIONS.tsv` the fleet form expects (`FORGE/PREDICTION_DISCIPLINE.md`)?
-3. ~~KB.tsv: FROZEN-by-date rotation or LIVE with a vintage header?~~ **ANSWERED 9/4 EVE:** LIVE with a vintage header — rows are cited by ID across desks and a cold split breaks inbound references; the defect is unfalsifiable age, which a header fixes. Header not yet on file (L5 leg (c)).
+## 5. Load-bearing context / DO NOT TOUCH
+
+Verified at the cutoff:
+- **Frozen letters and research are immutable record.** Grades go in a dated file beside the letter; never rewrite a letter (`README.md:25`). The TSV defers to the letter (`workbook/README.md:12`).
+- **Do not prepend a banner to any raw workbook TSV** (`workbook/README.md:3`): readers parse line 1 as the schema. A KB two-clock fix must be designed around this, not pasted in.
+- **`thesis_bump_check.py` is ADVISORY by design**; do not move it into BLOCKING (`closeout_guard.py:117-119`; charter `CLAUDE.md:60`).
+- **Boot warns, closeout blocks**: the asymmetry is deliberate (`closeout_guard.py:29`).
+- **`run_tests.py` fails closed below MIN_SUITES = 4**; renaming or moving a suite out of `scripts/tests/` blocks closeout (`run_tests.py:45`).
+- **NEXUS_BRIEF is rewritten only when a figure, threshold or cross-desk send changed, and then as the last write-back** (`CLAUDE.md:53`); a `writeback_order_check.py` BLOCKING contract enforces the order (`closeout_guard.py:82`).
+- **`board_log.tsv` is lookup-only**: exact field-2 search, never a whole read, never rotated (`CLAUDE.md:32`).
+- **`^SKEW` values are integrity-checked at the moment of use, not at boot** (`CANARY_MAP.md:41-43`): do not "fix" this into a boot check.
+- **Refused sources (Cboe delayed-quote endpoint, investing.com) stay disabled** until Will's 12/07 list (`STATUS.md:6`, `STATUS.md:97`).
+- **`LAST_COMPLETION.md` is FROZEN**; the PROME delivery is the dated memo in `PROME/inbox/` (`CLAUDE.md:52,161`).
+
+Dead items from the old profile: "STATUS at 99.99% of the cap" (now 10,129 B); "no PREDICTIONS.tsv"; "11-vector / 55-point matrix"; "closeout guard fails OPEN on a missing script" (now rc 2, `closeout_guard.py:129`); "boot prints clean over a crashed stage" (now STAGE FAILED, `boot.py:189`); "TRADE.md log shows the closed spread OPEN" (log now shows CLOSED, `TRADE.md` trade log); "thesis tail 86 days stale" (rotated out, `thesis/VIX_THESIS.md:532`). The old findings register (rows 1 to 18) is history, not current state.
+
+## 6. Maturity snapshot
+
+Grade lives in `FLEET_MAP.tsv` (VIOLET row). Where a grader reads each leg:
+
+| Leg | Read |
+|---|---|
+| L0 skeleton | `CLAUDE.md` whole |
+| L1 live + current judgment | `STATUS.md:3-21` (As-of, BOTTOM LINE) |
+| L2 logging | `workbook/KB.tsv` tail; `workbook/SCHEMA.tsv`; `validate_workbook.py` verdict |
+| L3 convergence matrix | `STATUS.md:59-74`; `convergence_score.py` |
+| L3 exit rules | `STATUS.md:40-57`; `SIGNAL_INTAKE.md:115-130` |
+| L3 predictions resolving | `workbook/PREDICTIONS.tsv`; dated GRADE files named in its `source` column |
+| L3 dated falsification surface | `STATUS.md:19`; `thesis/VIX_THESIS.md:477-498` |
+| L4 trade leg | `TRADE.md:54-58`; TERRY's STATUS card and VIOLET packets to TERRY |
+| L4 signals flowing | `NEXUS_BRIEF.md`; `outbox/` top level; `workbook/FLOW.tsv` |
+| L5 clean closeouts, current | latest closeout commit and its STATUS "Done this session" (`STATUS.md:100`); KB.tsv line 1; same-session stamp corrections in `git log` |
+
+## 7. Open questions / comprehension gaps
+
+- No script was run: whether the 11 closeout contracts pass at the cutoff, and whether `canary_staleness.py` sees every CURRENT cell, are unverified.
+- `MEMORY.md`, `SCRATCH.md`, `CALENDAR.md`, `MAINTENANCE.md` and `NEXUS_BRIEF.md` were read by head only; their bodies were not checked for contradictions with STATUS.
+- Whether the three root-level `scripts/test_*.py` files are run by anything (another caller, a manual step) was not traced beyond the guard, boot and `run_tests.py` lists.
+- `check_wq719_exemption.py` lives in `research/2026-11-21_late-wake/`, a folder the desk treats as immutable record; who invokes it was not traced.
+- `outbox/` holds 7 top-level packets (8/27 to 11/21) outside `delivered/`; whether that is the desk's sender's-record convention or an unfinished move was not checked.
+- `PROME/registry/READS.tsv` VIOLET rows (`:766-780`) carry declaration-time sizes (MEMORY 25,741 B); that is their vintage, not an error.
+- The 43 archive files, 476 research files and 33 reports were listed, not read.

@@ -1,0 +1,74 @@
+section	claim	path	line	quote
+1	Domain is VIX and vol term structure	AGENTS/VIOLET/CLAUDE.md	3	VIX, volatility term structure, implied volatility dynamics
+1	Role: early warning, broadcasts via NEXUS_BRIEF	AGENTS/VIOLET/CLAUDE.md	4	Early warning system for regime shifts
+1	Does not own position sizing	AGENTS/VIOLET/CLAUDE.md	100	Position sizing → TERRY
+1	Credit spreads owned by LIQUID	AGENTS/VIOLET/CLAUDE.md	95	Credit spreads (HY OAS, CCC OAS) → LIQUID
+1	Thesis v4.1.13 and data refresh 12/02	AGENTS/VIOLET/STATUS.md	7	**Last real data refresh:** 2026-12-02. Thesis **v4.1.13**
+1	No trade, $0 moved	AGENTS/VIOLET/STATUS.md	21	No Will decision, trade, threshold or letter change
+1	Roster lists VIOLET	PROME/ROSTER.md	65	| VIOLET | VIX / vol term structure / vol-of-vol |
+2	Boot read 1 STATUS	AGENTS/VIOLET/CLAUDE.md	22	1. **Read `STATUS.md`**
+2	Boot read 2 SCRATCH	AGENTS/VIOLET/CLAUDE.md	23	2. **Read `SCRATCH.md`**
+2	Boot read 3 MEMORY	AGENTS/VIOLET/CLAUDE.md	24	3. **Read `MEMORY.md`**
+2	Boot read 4 CALENDAR	AGENTS/VIOLET/CLAUDE.md	25	4. **Read `CALENDAR.md`**
+2	LAST_COMPLETION frozen	AGENTS/VIOLET/LAST_COMPLETION.md	3	FROZEN 2026-09-06 — NOT MAINTAINED
+2	CLAUDE.md size	AGENTS/VIOLET/CLAUDE.md	0	BYTES=22142
+2	STATUS.md size	AGENTS/VIOLET/STATUS.md	0	BYTES=10129
+2	MEMORY.md size	AGENTS/VIOLET/MEMORY.md	0	BYTES=22584
+2	SCRATCH.md size	AGENTS/VIOLET/SCRATCH.md	0	BYTES=3594
+2	KB.tsv size	AGENTS/VIOLET/workbook/KB.tsv	0	BYTES=844259
+2	VIX_THESIS size	AGENTS/VIOLET/thesis/VIX_THESIS.md	0	BYTES=75111
+2	TRADE.md size	AGENTS/VIOLET/TRADE.md	0	BYTES=34347
+2	CANARY_MAP size	AGENTS/VIOLET/CANARY_MAP.md	0	BYTES=17393
+2	PREDICTIONS.tsv size	AGENTS/VIOLET/workbook/PREDICTIONS.tsv	0	BYTES=3583
+2	MAINTENANCE size	AGENTS/VIOLET/MAINTENANCE.md	0	BYTES=41043
+2	First KB data row at line 2 (line 1 is header)	AGENTS/VIOLET/workbook/KB.tsv	2	VIX spot price 19.23 as of Apr 11 2026
+3	Convergence 28/50, 10 vectors x 5	AGENTS/VIOLET/STATUS.md	61	**Convergence Score: 28/50** (10 vectors × 5)
+3	Live matrix lives in STATUS	AGENTS/VIOLET/CLAUDE.md	134	The live matrix lives in `STATUS.md`
+3	Convergence arithmetic is a blocking contract	AGENTS/VIOLET/scripts/closeout_guard.py	84	("Convergence matrix arithmetic", "convergence_score.py", []),
+3	Blocking list starts	AGENTS/VIOLET/scripts/closeout_guard.py	79	("CANARY_MAP staleness contract", "canary_staleness.py"
+3	Forward calendar is the 11th contract	AGENTS/VIOLET/scripts/closeout_guard.py	115	("Forward calendar coverage (14d HIGH/MED)"
+3	Thesis currency advisory only	AGENTS/VIOLET/scripts/closeout_guard.py	118	("Thesis currency", "thesis_bump_check.py", []),
+3	Missing guard script = cannot certify	AGENTS/VIOLET/scripts/closeout_guard.py	129	CANNOT CERTIFY — {script} IS MISSING
+3	Boot sequence definition	AGENTS/VIOLET/scripts/boot.py	31	BOOT_SEQUENCE = [
+3	Failed boot stage prints loud line	AGENTS/VIOLET/scripts/boot.py	189	STAGE FAILED (non-zero exit), no recognised markers
+3	Thresholds section	AGENTS/VIOLET/SIGNAL_INTAKE.md	115	## ACTIVE THRESHOLDS — durable structural lines only
+3	VIX 30/40 regime lines settle basis	AGENTS/VIOLET/SIGNAL_INTAKE.md	126	| VIX | **30 / 40** | `^VIX` cash spot
+3	Path A canonical	AGENTS/VIOLET/thesis/VIX_THESIS.md	290	### Path A — Standard credit-led (canonical)
+3	Path B	AGENTS/VIOLET/thesis/VIX_THESIS.md	306	### Path B — Concentration-unwind parallel
+3	L1 canonical base rates	AGENTS/VIOLET/thesis/VIX_THESIS.md	159	### L1 canonical base rates (CANONICAL
+3	Thesis points live state to STATUS	AGENTS/VIOLET/thesis/VIX_THESIS.md	536	**Live state — regime, posture, positions, gates, convergence:**
+3	PREDICTIONS.tsv is a navigation index	AGENTS/VIOLET/workbook/README.md	12	| PREDICTIONS | Navigation index, six resolved entries |
+3	VIO-PRED-11 OPEN, 12/16	AGENTS/VIOLET/workbook/PREDICTIONS.tsv	12	VIX close > 35.89 at least once 11/23-12/16 (17 sessions), 50%
+3	DOCKET row for VIO-PRED-11	PROME/DOCKET.tsv	1228	PREDICTION RESOLUTION VIO-PRED-11
+3	TRADE construction boundary	AGENTS/VIOLET/TRADE.md	56	TERRY owns structure and sizing; Will approves execution.
+3	PROME memo at every closeout	AGENTS/VIOLET/CLAUDE.md	52	Write a DATED delivery memo to
+3b	What would change my mind line	AGENTS/VIOLET/STATUS.md	19	**What would change my mind:** first-published HY back at 370
+3b	STATUS As-of stamp	AGENTS/VIOLET/STATUS.md	3	**As of:** December 2, 2026 (Wednesday), 15:49 ET
+3b	Gate status table	AGENTS/VIOLET/STATUS.md	42	| Instrument | State | Existing letter / limit |
+3b	VIX 30 line FIRED 11/20	AGENTS/VIOLET/STATUS.md	44	**FIRED 11/20 (35.89)**
+3b	Thesis version stamp line 1	AGENTS/VIOLET/thesis/VIX_THESIS.md	1	# VIX THESIS (v4.1.13 — regime RISING_VOL → LOW_VOL
+3b	Thesis predictions section	AGENTS/VIOLET/thesis/VIX_THESIS.md	477	## PREDICTIONS (Falsifiable)
+3b	Prediction 2' failed	AGENTS/VIOLET/thesis/VIX_THESIS.md	485	**FAILED 2026-11-29 on Cboe History (KB-VIO-413):**
+3b	Changelog dated entry	AGENTS/VIOLET/thesis/CHANGELOG.md	9	## December 2, 2026 — v4.1.13
+3b	RED owns SKEW falsifiers	AGENTS/VIOLET/STATUS.md	50	| RED-FT-10 / FT-06 / RED-29 | **RED-owned** |
+3b	Frozen letters not rewritten	AGENTS/VIOLET/README.md	25	do not rewrite frozen letters
+4	No banners on raw TSVs	AGENTS/VIOLET/workbook/README.md	3	do not prepend banners that would break their readers
+4	README says six resolved	AGENTS/VIOLET/README.md	14	Navigation to six resolved registered tests
+4	Thesis registry pointer omits PREDICTIONS.tsv	AGENTS/VIOLET/thesis/VIX_THESIS.md	539	**Open predictions and their grades:** `workbook/KB.tsv`
+4	Charter still says investing.com primary	AGENTS/VIOLET/CLAUDE.md	173	**investing.com PRIMARY, yfinance cross-check only.**
+4	STATUS: investing.com disabled	AGENTS/VIOLET/STATUS.md	6	investing.com are **DISABLED** in my scripts
+4	boot.py MOVE label	AGENTS/VIOLET/scripts/boot.py	48	MOVE rates-vol (investing.com DISABLED 12/01; yfinance UNCORROBORATED only)
+4	run_tests globs scripts/tests only	AGENTS/VIOLET/scripts/run_tests.py	39	TESTS = HERE / "tests"
+4	Thesis has in-file changelog pointers	AGENTS/VIOLET/thesis/VIX_THESIS.md	21	**v4.1.8 (2026-11-05):** Will's ruling WQ-614 A
+4	TRADE review stamp partial	AGENTS/VIOLET/TRADE.md	221	Header and the Credit-Vol Lag Trade section reviewed November 5, 2026
+4	Weekend stamp tool defect	AGENTS/VIOLET/STATUS.md	96	stamp the wall-clock date on weekend boots
+5	Boot warns closeout blocks	AGENTS/VIOLET/scripts/closeout_guard.py	29	BOOT WARNS; CLOSEOUT BLOCKS. That asymmetry is deliberate.
+5	MIN_SUITES floor	AGENTS/VIOLET/scripts/run_tests.py	58	if len(suites) < MIN_SUITES:
+5	NEXUS_BRIEF last write-back	AGENTS/VIOLET/CLAUDE.md	53	it is the session's LAST write-back
+5	board_log never whole-read	AGENTS/VIOLET/CLAUDE.md	32	never a whole-file read
+5	SKEW integrity at moment of use	AGENTS/VIOLET/CANARY_MAP.md	41	INTEGRITY-CHECKED AT THE MOMENT OF USE, NOT AT BOOT
+5	Refused sources wait for 12/07 list	AGENTS/VIOLET/STATUS.md	97	replacements wait for Will's 12/07 list
+5	Thesis tail rotated out	AGENTS/VIOLET/thesis/VIX_THESIS.md	532	HAS BEEN ROTATED OUT
+5	LAST_COMPLETION frozen in charter	AGENTS/VIOLET/CLAUDE.md	161	**FROZEN 2026-09-06 — no longer required.**
+7	READS declaration MEMORY 25,741 B	PROME/registry/READS.tsv	769	25,741 B at declaration = 79.1% of 32,550 B
+7	READS VIOLET first declaration	PROME/registry/READS.tsv	765	VIOLET first declaration: 15 reader-signed rows
