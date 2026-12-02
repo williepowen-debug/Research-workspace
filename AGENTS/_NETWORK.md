@@ -62,6 +62,7 @@ flowchart LR
         ZHAO[ZHAO<br/>China / TIC / capital flows]
         HANS[HANS<br/>Europe / UST demand]
         VULCAN[VULCAN<br/>AI-capex / semis / memory]
+        QUBE[QUBE<br/>QQQ instrument desk]
     end
 
     subgraph RESEARCH[Research / ops]
@@ -103,6 +104,7 @@ flowchart LR
     WAL -->|single-name print / credit reads| REGINALD
     KREW -->|KRE record brief| REGINALD
     KREW -->|KRE instrument view| TERRY
+    QUBE -->|QQQ instrument view| TERRY
 
     BROCK -->|private-credit vehicle stress| SHADE
     SHADE -->|insurer/funding wrapper stress| LIQUID
