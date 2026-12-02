@@ -23,7 +23,7 @@
 
 ## Next trigger
 
-Will's first window, or a PROME spawn. Proof test (PROME's docket row): 30 days after build.
+Will's first window, or a PROME spawn. Proof test: `PROME/DOCKET.tsv` line 1385, dated 2027-01-04. Route-map edit: DOCKET line 1384, PROME's, pending.
 
 ## BOTTOM LINE — 2026-12-02 (build)
 
