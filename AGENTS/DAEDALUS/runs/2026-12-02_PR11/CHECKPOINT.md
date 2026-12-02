@@ -1,4 +1,4 @@
-# Production Review #11 — checkpoint (IN PROGRESS)
+# Production Review #11 — checkpoint (COMPLETE at bounded reader depth; nothing to resume)
 
 **Authority:** Will "yes go" 2026-12-02 15:52 ET in DAEDALUS's chat, to the boot order (scanner label fix, then Production Review 11 with the 23 profile refreshes, then carried items). **Runtime:** Claude Code, Fable 5.2 (Will's own launch), desktop `DESKTOP-BC6EF81`; readers are Opus helpers, read-only, each writing only its own report. **Cutoff:** `46bee4f26c` (12/02 15:59 ET). **Brief:** `READER_BRIEF.md` (saved before launch).
 
@@ -45,5 +45,15 @@
 | Profiles | 9 of 23 installed: HENRY, OSPREY, DEWEY, WALTER, PROME, VIOLET, CORAL, CRUISE, FERT. Drafting: HANS, OZK, WATT. Queue, oldest body first: MARCO, FLG, OTTO, BRENT, LABOR, LIQUID, BOND, SHADE, VULCAN, HAWK, FALCON. Method: one Opus drafter per desk under `PROFILE_REFRESH_BRIEF.md`; `profile_draft_check.py <DESK>` rc 0; DAEDALUS reads sections 4, 5 and 7; `install_profile.sh <DESK>`; commit the three paths |
 | Carried items | MIDAS guard runs DONE 20 of 20; pin-check row 6 read DONE (ACCEPT WITH RESIDUE, one message branch, 681ce0e626); READS delta written and routed; GIBBS L3 closed without an ask |
 | Still to do | remaining profiles; record's Profiles section; Run Log row and `sweeps/REGISTRY.tsv` `last_run`; DAEDALUS's own map row; STATUS BOTTOM LINE; closeout packet to PROME; closeout battery and push on Will's word |
+
+**State at 2026-12-02 17:48 ET (`date`) — supersedes the 16:45 ET table above.**
+
+| Leg | State |
+|---|---|
+| Grades | DONE; DAEDALUS's own row re-cut (`recut_self.json`, L4 / M retained). Four cells corrected after the re-cut (LABOR, SHADE, CARL, ZHAO open lists); `open_list_compare.py` in this folder is the compare that found the fourth |
+| Profiles | DONE: 34 bodies installed (the 23 owed plus NEXUS, RED, ORACLE, TERRY, CARL, SAM, ZHAO, AEOLUS, MIDAS, HOMER, WAL); 2,158 of 2,158 citations re-found; every helper ended on delivery. Not profiled: YURI, GIBBS, CYPHER, ISHM (checkpoint 12/16) |
+| Record | complete: `upgrades/PRODUCTION_REVIEW_2026-12-02.md`; Run Log row and `sweeps/REGISTRY.tsv` `last_run` 2026-12-02 written |
+| Packets | PROME review packet consumed (f42fbd0d81); BRENT and OTTO INFO; FALCON carried findings; closeout packet to PROME |
+| Not run | step 3c citation census (tool defect, 11/18); the closeout battery and push wait for Will's word |
 
 **Memory rule (PROME 16:01 ET):** at most three helpers at once; `free -m` available at or above 2,500 MB before each launch; end each helper when it delivers.

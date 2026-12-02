@@ -1,4 +1,4 @@
-# Production Review #11 — 2026-12-02 (grades COMPLETE at bounded reader depth; the 23 owed profile whole refreshes INSTALLED)
+# Production Review #11 — 2026-12-02 (grades COMPLETE at bounded reader depth; 34 profile bodies whole-refreshed; 3c census NOT RUN)
 
 **Authority:** Will "yes go" 2026-12-02 15:52 ET in DAEDALUS's chat, to the boot order. **Cutoff:** `46bee4f26c` (12/02 15:59 ET). **Period:** 2026-11-18 to cutoff, 3,276 commits (readers A and E from `916e683f5d`, the rest from `208bd704ea`, their review-10 cutoffs). **Runtime:** Claude Code, Fable 5.2, desktop; eight Opus readers, read-only at the pinned commit, each writing only its own report (`runs/2026-12-02_PR11/reader_*.md`; brief `READER_BRIEF.md` saved before launch). **Record written:** 2026-12-02 16:33 ET (`date`).
 
@@ -72,4 +72,19 @@ One packet with the cross-desk observations by owner: `PROME/inbox/2026-12-02_fr
 11. **Ledgers without a content-derived vintage line fall back to commit time** (CRUISE KB, VX and PREDICTIONS; BOND's four; LIQUID's; LABOR and VIOLET KB). Parked fleet-wide on DOCKET L869 (PROME's convention); recorded here so the count is known when that row is ruled.
 12. **LIQUID's convergence leg was never adjudicated**: it has conjunction gates and no matrix; the row holds L4 / H on the earlier record. A grading call for the next review, named in its profile § 7.
 
-**Still owed after the 23 (the clock check at 17:13 ET, rc 1):** ten profiles past their own day clock that were not in the review-10 list (NEXUS, RED, ORACLE, TERRY, CARL, SAM, ZHAO, AEOLUS, MIDAS; YEYOU is retired and historical), two with no dated clock (HOMER, whose reader asked for a whole refresh; WAL, which lacks a Staleness line), and four desks with no profile (YURI, GIBBS, CYPHER, ISHM; KREW and QUBE are L0, built today). Their disposition is the closing note below.
+## Profiles beyond the 23 — 11 more installed, so no profile of a live desk is past its own clock (written 2026-12-02 17:48 ET, `date`)
+
+The playbook's profile-trigger step says a fired trigger is refreshed in the review or bannered stale. After the 23, the clock check still showed nine live desks past their own day clock and two with no dated clock, none of them on the review-10 list. All eleven were refreshed by the same method, oldest body first: **NEXUS 62 · RED 67 · ORACLE 64 · TERRY 68 · CARL 76 · SAM 70 · ZHAO 65 · AEOLUS 58 · MIDAS 57 · HOMER 54 · WAL 65 = 706 citations, all re-found at the cutoff.** Day total: **34 bodies, 2,158 of 2,158 citations found.** The same limits apply as for the 23 (sections 4, 5 and 7 read by DAEDALUS through a line cut; a found citation is not a proven claim).
+
+| State after this review | Desks |
+|---|---|
+| Body dated 2026-12-02, 60-day clock | the 34 |
+| Inside their own window, not refreshed | REGINALD, BROCK, CREED (bodies 10/30) |
+| Retired, historical; the one remaining clock alert (rc 1) | YEYOU. Its 45-day line predates the retirement; the alert is expected and names no work |
+| No profile | YURI, GIBBS, CYPHER, ISHM (checkpoint: the 12/16 review, profile or a recorded reason); KREW and QUBE are L0, built 12/02 |
+
+**Corrections made at install (each verified at the artifact):** NEXUS and TERRY drafts raised a class question that DAEDALUS's own spawn note caused (the map's Class picks the ladder; ROSTER's responsibility class is a separate descriptive axis); both lines rewritten, and the later spawn notes say so. ZHAO's draft independently found the open-list miss in the map (fixed above). HOMER's draft corrects reader F: HOMER has 32 READS rows, not none; the map row never repeated that claim. RED's draft left open whether any outside file reads its registry's `state` column: at grep depth, `scripts/read_cap_check.py`, `PROME/tools/reads_check.py` and `AGENTS/WALTER/tools/walter_doctor.py` name the registry only in comments, messages and one fixture row; none was read whole for this.
+
+**Carried to the next upgrade pass for the owner, each in its profile § 4:** WAL's three boot checks that print nothing when clean or exit 0 on every path (against `BLUEPRINTS/CHECK_STANDARD.md` § 3); ORACLE's closeout step that writes to a memory file frozen since 8/27; SAM's sub-agents with no boot-time staleness check (dark 10/20 to 11/30); AEOLUS's `domain_log_check.py` perimeter missing `crops/`; TERRY's charter pointer to a seam packet that has moved to `inbox/processed/`; four desks with no rows in PROME's READS registry (ORACLE, TERRY, ZHAO, MIDAS: 0 rows each in the working tree at 17:49 ET; SAM had 0 at the cutoff and has 20 now, added after it), which is PROME's registry and is named in the delivery packet.
+
+**Tool left for the next review:** `runs/2026-12-02_PR11/open_list_compare.py <commit>` (run-local, read-only, always rc 0; watched printing no lead on the four corrected rows and a lead on REGINALD, which was read and stands at 9 open in its main ledger).

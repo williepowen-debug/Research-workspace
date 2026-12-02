@@ -73,7 +73,7 @@ WF source: `/home/willi/Research-Intake/scripts/newsweep_config.py` · SHA256 `e
 
 | Agent | Class | Lvl | Cf | Scored | What it does | Missing / next | WF |
 |---|---|---|---|---|---|---|---|
-| DAEDALUS | Meta | L4 | M | 2026-11-30 | Fleet architect — design / structure / maturity / lifecycle | Finish the three DUE sweeps | n/a |
+| DAEDALUS | Meta | L4 | M | 2026-12-02 | Fleet architect — design / structure / maturity / lifecycle | Run the Fleet Staleness Sweep | n/a |
 | RAV | Meta | L2 | M | 2026-12-02 | Deep factual/analytical reviewer + bounded repair (Codex, Will-driven) | L3 on first charter section 5 run report when Will commissions it | — |
 | CATO | — | — | — | — | Will's manual Codex/Astra adviser + independent reviewer | UNGRADED BY RULING (WQ-255, 2026-09-26): manual-only — no launch, no routing, no ladder row | — |
 
