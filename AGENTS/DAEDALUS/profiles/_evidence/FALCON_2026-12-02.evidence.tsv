@@ -1,0 +1,69 @@
+section	claim	path	line	quote
+1	Domain line	AGENTS/FALCON/CLAUDE.md	4	US/Israel/Iran-Gulf war theater — Hormuz, Gulf-state targeting
+1	Spun out of HAWK, sibling OSPREY	AGENTS/FALCON/CLAUDE.md	5	Spun out of HAWK 2026-07-12
+1	Acute signals direct to BRENT with HAWK cc	AGENTS/FALCON/CLAUDE.md	126	acute theater signals may go **direct to BRENT with HAWK cc'd**
+1	3-tier ladder, no Scenario A	AGENTS/FALCON/workbook/EXIT_PROTOCOL.md	43	SCENARIO LADDER — 3-tier B/C/D (no Scenario A)
+1	Marks held at 12/02 review	AGENTS/FALCON/STATUS.md	9	**1 / 14 / 85 HELD at the weekly review December 2
+1	Convergence 43/50	AGENTS/FALCON/STATUS.md	106	**Convergence: 43/50.**
+1	7 confirmed losses	AGENTS/FALCON/STATUS.md	13	**7 confirmed, unchanged 12/2.**
+2	Charter size	AGENTS/FALCON/CLAUDE.md	0	BYTES=47738
+2	STATUS size	AGENTS/FALCON/STATUS.md	0	BYTES=28976
+2	PREDICTIONS size	AGENTS/FALCON/thesis/PREDICTIONS.tsv	0	BYTES=30619
+2	LESSONS size	AGENTS/FALCON/LESSONS.md	0	BYTES=24319
+2	MEMORY size	AGENTS/FALCON/MEMORY.md	0	BYTES=23886
+2	EXIT_PROTOCOL size	AGENTS/FALCON/workbook/EXIT_PROTOCOL.md	0	BYTES=19264
+2	Charter history moved out 11/19	AGENTS/FALCON/CLAUDE.md	3	History moved out verbatim 2026-11-19 (WQ-701 A2)
+3	EXIT v4	AGENTS/FALCON/workbook/EXIT_PROTOCOL.md	1	Exit Protocol & Falsification Criteria (v4)
+3	THESIS v3.1 rewrite trigger in footer	AGENTS/FALCON/thesis/THESIS.md	81	Next rewrite trigger (DATED; read at every closeout step 11)
+3	Predictions scoreboard header	AGENTS/FALCON/thesis/PREDICTIONS.tsv	3	4 CONFIRMED / 3 FAILED / 1 PARTIALLY / 0 VOIDED / 5 OPEN
+3	Gate row	PROME/GATES.tsv	8	Bab el-Mandeb EXECUTION tripwire, ANY of 3
+3	Gate leg 2 NOT MET 78.2%	AGENTS/FALCON/STATUS.md	18	7-day 68 vs 87 = 78.2% on 12/01
+3	READS registered 11/04	PROME/registry/READS.tsv	699	# FALCON registered 2026-11-04 21:11 ET from its own declaration
+3	READS MEMORY whole	PROME/registry/READS.tsv	704	whole, incl. CARRIED OPEN
+3b	EXIT §1 stamp	AGENTS/FALCON/workbook/EXIT_PROTOCOL.md	27	all 7 required; status 2026-11-06
+3b	EXIT §3 stamp	AGENTS/FALCON/workbook/EXIT_PROTOCOL.md	76	SCENARIO D CONFIRMATION INDICATORS (8; status 2026-11-06)
+3b	EXIT §2a amended	AGENTS/FALCON/workbook/EXIT_PROTOCOL.md	6	**Amended 2026-10-01 ~21:5x ET:** production rung D 85
+3b	Rung armed not fired	AGENTS/FALCON/STATUS.md	11	REGISTERED October 1, WQ-355; ARMED, NOT FIRED
+3b	THESIS version stamp	AGENTS/FALCON/thesis/THESIS.md	3	**Version:** 3.1 (2026-11-06
+3b	WARRISK data clock	AGENTS/FALCON/workbook/WARRISK.tsv	5	# Last real data refresh: 2026-09-25
+3b	WARRISK all rows expired	AGENTS/FALCON/STATUS.md	20	All 5 rows EXPIRED (registered falsifier +29d)
+4	Item 7 packet definition	AGENTS/FALCON/inbox/processed/2026-10-30_from-DAEDALUS_profile-refresh.md	17	**The route matrix disagrees with `_NETWORK.md`.**
+4	Item 7 route table header	AGENTS/FALCON/CLAUDE.md	271	| Condition | Target | Priority | Routing |
+4	Item 7 oil trade to LIQUID	AGENTS/FALCON/CLAUDE.md	259	Oil as a trade → LIQUID (tanker/crude positions live there)
+4	Item 7 canon FERT edge	AGENTS/_NETWORK.md	160	FALCON -.->|Hormuz / Gulf ammonia-urea shocks| FERT
+4	Item 7 canon CRUISE edge	AGENTS/_NETWORK.md	161	FALCON -.->|Gulf theater; info-only| CRUISE
+4	Item 8 packet definition	AGENTS/FALCON/inbox/processed/2026-10-30_from-DAEDALUS_profile-refresh.md	18	**Three boot reads are about to cross 75%:**
+4	Item 10 A/B/C/D heading	AGENTS/FALCON/CLAUDE.md	290	SCENARIO FRAMEWORK (War) — A/B/C/D ladder inherited wholesale
+4	Item 10 boot step A/B/C/D	AGENTS/FALCON/CLAUDE.md	38	scenario framework (A/B/C/D)
+4	Item 10 250-line cap	AGENTS/FALCON/CLAUDE.md	145	STATUS.md stays under 250 lines.
+4	Item 10 dir created clause	AGENTS/FALCON/CLAUDE.md	233	(dir created when first needed)
+4	Item 10 spawned card checks	AGENTS/FALCON/CLAUDE.md	31	Run PortWatch transit + bypass (5b-2 / 5b-3) + 2 staleness checks (5a / 5c)
+4	Item 11 FLOW data clock	AGENTS/FALCON/workbook/FLOW.tsv	2	# Last real data refresh: 2026-10-01
+4	Item 11 CASUALTY-01 last recompute	AGENTS/FALCON/domain/CASUALTY_RATCHET.md	20	From CASUALTIES.tsv, recomputed 2026-11-06
+4	Item 11 recompute owed	AGENTS/FALCON/STATUS.md	116	CASUALTY-01 recompute
+4	Item 12 docstring 18/day bar	AGENTS/FALCON/scripts/hormuz_transit_watch.py	12	a fresh officially-dated count <= ~18/day (~20% of baseline)
+4	Item 12 rc1 text 18/day	AGENTS/FALCON/scripts/hormuz_transit_watch.py	32	1 = new print(s) at/below the 18/day bar
+4	Item 12 7/5 fallback text	AGENTS/FALCON/scripts/hormuz_transit_watch.py	143	Do NOT assume unchanged; the 7/5-vintage
+4	Item 12 short row skipped	AGENTS/FALCON/scripts/warrisk_row_staleness.py	106	if len(c) <= i_role:
+4	Item 12 kharg re-scoped not retired	AGENTS/FALCON/CLAUDE.md	81	This step no longer serves a gate
+4	Item 12 baghdad withdrawn in code	AGENTS/FALCON/scripts/baghdad_watch.py	68	SOURCE_WITHDRAWN = True
+4	Item 13 LAST_COMPLETION current	AGENTS/FALCON/LAST_COMPLETION.md	1	## COMPLETION — FALCON — 2026-12-02
+4	Item 13 template titled HAWK	AGENTS/FALCON/templates/SCRATCH.template.md	1	# HAWK SCRATCH — [DATE]
+4	Item 13 CHANGELOG titled HAWK	AGENTS/FALCON/thesis/CHANGELOG.md	3	# HAWK CHANGELOG
+4	Item 13 BOTTOM LINE rule 2-4	AGENTS/FALCON/CLAUDE.md	306	must end with a `## BOTTOM LINE` section: 2-4 sentences
+4	Carry re-dated to 12/09	AGENTS/FALCON/STATUS.md	120	DAEDALUS items 6, 7, 8, 10–13 CARRIED to December 9
+4	D1 EXIT §5 single home	AGENTS/FALCON/workbook/EXIT_PROTOCOL.md	4	**Review dates: §5 is their single home**
+4	D1 EXIT §5 next due 12-02	AGENTS/FALCON/workbook/EXIT_PROTOCOL.md	105	**Next due 2026-12-02.**
+4	D2 charter Scenario Posture pointer	AGENTS/FALCON/CLAUDE.md	225	(see STATUS.md ⚖️ Scenario Posture)
+4	D2 STATUS section title	AGENTS/FALCON/STATUS.md	5	## Current marks and authority
+4	D3 STRIKES sweep mark	AGENTS/FALCON/domain/energy-strikes/STRIKES.tsv	2	# swept-complete through: 2026-11-25
+5	VX-HAWK prefix kept	AGENTS/FALCON/workbook/VX.tsv	1	IDs RETAIN the VX-HAWK- prefix for provenance
+5	bypass empty-series guard	AGENTS/FALCON/scripts/bypass_watch.py	126	Empty-series guard (2026-10-29): Sohar port988 began returning ZERO
+5	NEXUS pin rule	AGENTS/FALCON/CLAUDE.md	104	its `STATUS commit:` pin must equal STATUS's HEAD hash
+5	board_log not rotated	AGENTS/FALCON/CLAUDE.md	88	DO NOT rotate, split or truncate `board_log.tsv`
+5	rc-inverted scripts	AGENTS/FALCON/CLAUDE.md	32	VETO-SEMANTICS TRAP (rc-INVERTED scripts)
+5	WARRISK 7-day override	AGENTS/FALCON/CLAUDE.md	54	Do not paper over a stale carry by widening `--days`.
+5	Four loss instruments never summed	AGENTS/FALCON/STATUS.md	111	Four loss instruments never summed
+6	NEXUS brief pin	AGENTS/FALCON/NEXUS_BRIEF.md	6	STATUS commit: `eb012e7469`
+7	Transit pull worked 12/1	AGENTS/FALCON/STATUS.md	21	PortWatch transit pull WORKED again (failed 11/30)
+7	Convergence cell says 12/1 fetch failed	AGENTS/FALCON/STATUS.md	95	(12/1 fetch failed, not assumed unchanged)

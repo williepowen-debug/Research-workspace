@@ -1,118 +1,129 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L4/H. Trigger: FIRED on five of six legs; refresh owed. Detail: `runs/2026-11-16_PR10/reader_E.md` § FALCON (e).
-
-> **November 7 bounded reply integration:** October 30 whole-profile basis retained, L5 not awarded. Current EXIT v4 dated November 6 has updated stamps and 6–10% expired war-risk quote; FAL-07 WQ-559 wording encoded and row resolved by owner. READS declaration, BABMANDAB restoration and Sohar recovery are owner-reported in November 4 reply, not fully re-accepted here. Charter/route/read-cap and other profile residue remains at owner November 11 checkpoint; no current-byte claim from old measurements. Verify remaining November 11 profile dispositions and clean/current closeout before L5. Do not repeat WQ-559 encoding or October 1 stamp asks. Memory-reader heuristic and context-port failure remain distinct tool questions; EVENT-DRIVEN quiet policy WQ-147 unchanged. Evidence/limits: `runs/2026-11-07_REPLY_INTEGRATION.md`. Prior body vintage and grade unchanged.
-
-> **November 4 bounded follow-through:** WQ-559 remains unencoded at operative FAL-07 row/STATUS; owner applies existing ruling. EVENT-DRIVEN quiet is approved WQ-147 policy, not an age-expiry repair authorization. Current read/limits: `runs/2026-11-04_CATCHUP_OWNER_READER.md`; whole body/vintage unchanged.
-
-> **Δ 2026-11-02 — bounded Production Review through 3b336483d.** Read this body with the current FALCON row in `runs/2026-11-02_PRODUCTION_REVIEW_READER_A.md` § Additional registered perimeter / Compact per-desk findings and `upgrades/PRODUCTION_REVIEW_2026-11-02.md`. Named current facts there supersede prior delta claims; coverage limits and fired-trigger dispositions travel with them. Whole-profile vintage and body below are unchanged. Further structural work requires the existing firming touch; November 4 remains the post-cutoff review checkpoint.
-
-<!-- INSTALLED 2026-10-30 by DAEDALUS (whole-profile refresh, eighth of the accepted nine). Mode-A: three Opus readers (R1 architecture, R2 ledgers/guards, R3 flows/ladder), read-only, FALCON never launched or messaged; DAEDALUS re-verified every 🟠 at the artifact. Record: runs/2026-10-30_FALCON_REFRESH.md; reader reports runs/2026-10-30_FALCON_REFRESH_READERS/ (index FALCON_REFRESH_READER_REPORTS.md). Prior body (8/07 + 8/15 Δ + banners to 10/21) preserved at profiles/_prior/FALCON_2026-10-30_before_refresh.md (crc32 3140782960). -->
 # Agent Profile — FALCON
 
-**Profile vintage:** 2026-10-30 · **FULLY REWRITTEN: 2026-10-30** (Mode-A, HEAD `b2188833f`; FALCON's last commit `475f2dea6` 10/30 16:49:55 after an L886 wake; `git status -- AGENTS/FALCON/` clean at every reader check 17:38–17:48, no FALCON commit during the read)
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-**Built by:** DAEDALUS · **Method:** Mode-A, 3 parallel readers; synthesis + artifact re-verification by DAEDALUS
-**Sources read:** charter whole (chunked) · STATUS, SCRATCH, MEMORY, LESSONS, NEXUS_BRIEF, LAST_COMPLETION, SOURCES whole · `thesis/` (THESIS, PREDICTIONS every row, CHANGELOG/ARCHIVE heads) · `workbook/` (VX every row, EXIT_PROTOCOL, FLOW, KB census, WARRISK) · `registry/` · all 5 watch scripts (run on copies only; four write state files) · git since 8/15 · inbox/outbox/board_log · DOCKET/GATES rows · research/reports/domain census. **Not read:** the 8/15 war-triad review files directly (taken via the prior profile), TIMELINE body, PREDICTIONS_ARCHIVE body. Exact coverage: each reader's coverage section.
-**Staleness (dated):** refresh when ANY fires — (1) **2026-11-05**: FAL-06 resolves and THESIS v3.0's dated rewrite trigger falls due; (2) the 2026-11-04 weekly/gate review lands (EXIT §1/§3 re-stamped, IRAN-01/DIPLOMACY-01 band proposal); (3) Will rules WQ-559 (FAL-07 search window); (4) STATUS marks leave **B 1 / C 14 / D 85** or confirmed losses leave **6**; (5) FALCON gains READS rows (the read-cap perimeter changes); (6) >45 days (→ 2026-12-14).
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `CLAUDE.md`, `STATUS.md` · by head and structure: `SCRATCH.md`, `MEMORY.md`, `LESSONS.md`, `NEXUS_BRIEF.md`, `LAST_COMPLETION.md`, `SOURCES.md` (grep), `workbook/EXIT_PROTOCOL.md`, `VX.tsv`, `FLOW.tsv`, `WARRISK.tsv`, `KB.tsv` (Status and Stale_By columns), `thesis/THESIS.md`, `thesis/PREDICTIONS.tsv` (header, Status column), `thesis/CHANGELOG.md`, `domain/` instrument headers (VESSELS, CASUALTIES, STRIKES, CASUALTY_RATCHET, FRESH_LEG_BASELINE), all five `scripts/*.py` (docstring, exit paths), `templates/SCRATCH.template.md`, `board_log.tsv:272-273`, `PROME/GATES.tsv` row 8, `PROME/registry/READS.tsv` FALCON rows, `AGENTS/_NETWORK.md` FALCON edges, the 2026-10-30 DAEDALUS packet and FALCON's 11-04 reply · listed only: `archive/`, `inbox/` (all processed), `outbox/`, `research/`, `reports/`, `domain/sources/`, `domain/firms/`, `domain/tankermap/`
+**Staleness:** refresh when ANY fires — (1) the charter's `## ` section list changes (md5 fingerprint at cutoff `a1a76ee5`); (2) the boot read set changes (at cutoff: `STATUS.md`, `SCRATCH.md`, `LESSONS.md`, `MEMORY.md`, `AGENTS/VOCABULARIES.tsv` + `workbook/SCHEMA.tsv`); (3) the tracked file set of `thesis/`, `scripts/` or `workbook/` changes (a script retired or added, `workbook/LEDGER_GLOB` appearing, the FAL-01 scaffold leaving) · day clock: 60 days.
+*Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)/AGENTS/FALCON" && (grep '^## ' CLAUDE.md | md5sum | cut -c1-8; grep -oE '^[0-9a-z]+\. \*\*Read `[^`]+`' CLAUDE.md | tr '\n' ' '; echo; git ls-files thesis scripts workbook | tr '\n' ' '; echo)`
+
+---
 
 ## 1. Identity
 
-US/Israel/Iran–Gulf war-theater desk (spun out of HAWK 7/12): converts kinetic events into a molecule-scoped premium-vs-supply-loss read that HAWK synthesises and BRENT prices; also routes Gulf ammonia/urea shocks to FERT and Gulf theater info to CRUISE (`_NETWORK.md:151-152`). Owner of the fleet's **reference dated falsification rail** (`workbook/EXIT_PROTOCOL.md` v3). The live ladder is **3-tier B/C/D** (THESIS, EXIT "no Scenario A", `CLAUDE.md:298`); "A/B/C/D" at charter `:37, :223, :288` is inherited HAWK wording. Current marks (STATUS 10/30): **B 1 / C 14 / D 85**, convergence 43/50, 6 confirmed losses, FAL-06 and FAL-07 OPEN.
+| Field | Value | Evidence |
+|---|---|---|
+| Domain | US/Israel/Iran–Gulf war theater: Hormuz, Gulf-state targeting, Iran leadership, tanker attacks, Bab al-Mandab/Houthi, Baghdad/Iraq PMF discriminator | `CLAUDE.md:4` |
+| Class | Market (FLEET_MAP row, map L4 / H) | `FLEET_MAP.tsv` FALCON row |
+| Origin | Spun out of HAWK 2026-07-12; sibling OSPREY; HAWK is parent and synthesis layer | `CLAUDE.md:5` |
+| Routing | Routine reads via `NEXUS_BRIEF.md` to HAWK; acute 🔴 direct to BRENT with HAWK copied | `CLAUDE.md:126`, `:279` |
+| Boundaries | Oil prices, storage, tankers belong to BRENT; Suez/Malacca and global war-risk synthesis to HAWK | `CLAUDE.md:8`, `:251-263` |
+| Ladder | 3-tier B / C / D (no Scenario A) | `EXIT_PROTOCOL.md:43` |
+| Live state at cutoff | B 1 / C 14 / D 85 held at the 12/02 weekly review; convergence 43/50; 7 confirmed ship losses | `STATUS.md:9`, `:106`, `:13` |
 
-Operating pattern: weekly cycle + event wakes. 25 commit-days of 76 since 8/15, longest gap 11 days (8/20–8/31). The 10/30 L886 wake graded a WALTER IMMEDIATE card in ~1h28m on its letter (first spawn went dark 50 min, runtime incident, PROME-handled).
+## 2. File anatomy
 
-## 2. File anatomy (~520 files; inbox 328 mostly processed)
+Tracked at cutoff: 753 files, 7,002,983 B (`git ls-tree -r -l 46bee4f26c AGENTS/FALCON/`).
 
-| Cluster | State 10/30 (bytes; % of 32,550 B budget) |
-|---|---|
-| **Charter** `CLAUDE.md` **50,986 B = 157%** (94% of the 54,250 B cap) | +8.8 KB since 8/06; spawned card makes it an explicit whole read; no READS declaration |
-| Boot reads: STATUS 13,634 (42%) · SCRATCH 3,354 · **LESSONS 24,319 (74.7%, 93 B to the rotate line)** · **MEMORY 23,209 (71%, ~200 B/day, uncounted by the tool)** · **thesis/PREDICTIONS.tsv 23,664 (73%; comment header 12,840 B)** · SCHEMA · shared VOCABULARIES | three surfaces projected to cross 75% ~11/04–11/05 (inferred) |
-| Derived: NEXUS_BRIEF (pin = STATUS commit ✓) · LAST_COMPLETION (one session behind) · SOURCES (last additions 9/08; missing NAVAREA IX, IMO, TankerMap API) | |
-| `thesis/` THESIS v3.0 (10/01; rewrite trigger 11/05) · PREDICTIONS (FAL-01..07) · CHANGELOG (titled `# HAWK CHANGELOG`, says reverse-chronological, is ascending) · TIMELINE 41,650 · PREDICTIONS_ARCHIVE 69,796 (header scoreboard 7/30) · FAL-01 scaffold (DEAD, retirement-eligible) | |
-| `workbook/` EXIT_PROTOCOL v3 · VX.tsv (IDs keep `VX-HAWK-` prefix by design) · KB.tsv 376×13 · FLOW.tsv + frozen HAWK migrant · WARRISK.tsv | §4 |
-| `domain/` instrument ledgers (VESSELS, CASUALTIES, STRIKES, FIRMS, TankerMap) + gate letters (FRESH_LEG_BASELINE, FALSE_FIRE_REGISTER, CASUALTY_RATCHET, BYPASS_INTEGRITY_BASELINE) | none in the charter FILES table; no `workbook/LEDGER_GLOB` (open since 8/15) |
-| `scripts/` 5 watchers + 4 state JSONs (transit, bypass, baghdad, kharg, warrisk rows) | kharg dead since 9/16; bypass can't give a verdict (§4) |
-| `research/` 46 (one 10/26 session) · `reports/` 38 · `outbox/` 25 (22 legacy 7/17–8/20) · `archive/` 7 + `domain/sources/` 20 | ~13 outbox memos + 2 reports retirement-eligible |
+| Folder | Files | Bytes | Holds |
+|---|---:|---:|---|
+| (root) | 9 | 339,919 | `CLAUDE.md` 47,738 B (95.5% of the 50,000 B charter ceiling; history moved out 11/19); `STATUS.md` 28,976 B, 134 lines (89% of 32,550 B); `LESSONS.md` 24,319 B (74.7%); `MEMORY.md` 23,886 B (73.4%); `SCRATCH.md`; `NEXUS_BRIEF.md`; `LAST_COMPLETION.md`; `SOURCES.md`; `board_log.tsv` 171,660 B (grep-only cold) |
+| thesis/ | 6 | 201,731 | `THESIS.md` v3.1; `PREDICTIONS.tsv` 30,619 B (94%); `PREDICTIONS_ARCHIVE.md`; `TIMELINE.md`; `CHANGELOG.md`; `FAL-01_REREGISTRATION_SCAFFOLD.md` |
+| workbook/ | 7 | 889,616 | `KB.tsv` 742,271 B; `VX.tsv` 10 vectors; `FLOW.tsv` 5 rows; `FLOW_HAWK_MIGRATED_FROZEN.tsv`; `EXIT_PROTOCOL.md` v4 19,264 B; `WARRISK.tsv`; `SCHEMA.tsv` |
+| domain/ | 75 | 1,174,801 | gate and baseline letters (FRESH_LEG_BASELINE, BYPASS_INTEGRITY_BASELINE, FALSE_FIRE_REGISTER, CASUALTY_RATCHET, GCC_INPORT_HULL_WATCH, IRAQ_PMF review, KHARG source); ledgers `vessel-incidents/VESSELS.tsv`, `casualties/CASUALTIES.tsv`, `energy-strikes/STRIKES.tsv` + 6 dated ANALYSIS files; `firms/` 9, `tankermap/` 13 raw pulls; `sources/` 37 STATUS rotations |
+| scripts/ | 9 | 41,137 | 5 watchers + 4 state JSONs |
+| inbox/ · outbox/ | 499 · 25 | 1,578,575 · 124,920 | inbox fully processed (0 open packets); outbox 22 legacy memos 7/17–8/20 + 2 later, `delivered/` empty |
+| archive/ | 10 | 243,294 | `CHARTER_HISTORY_2026-11-19.md`, EXIT v2/v3 archives, PREDICTIONS snapshots |
+| research/ · reports/ · proposals/ · registry/ · templates/ | 46 · 63 · 2 · 1 · 1 | 1,664,018 · 715,219 · 18,978 · 8,733 · 2,042 | dated grade reports; `corrections_receipts.tsv`; SCRATCH template |
+
+*Changed since the prior body:* charter under its ceiling after the 11/19 move-out; PREDICTIONS grew from 73% to 94%.
 
 ## 3. Per-dimension local representation
 
-| Dimension | Local form |
-|---|---|
-| Current judgment | STATUS:5-18 "Current marks and authority" (10/30) + BOTTOM LINE :74-76 (plain language, 9 sentences vs the charter's 2–4) |
-| Convergence matrix | STATUS:45-62, 10 vectors, 43/50, per-row threshold→next level, dated 10/29–10/30 |
-| Exit / falsification | EXIT_PROTOCOL v3: §1 kill (0/7), §2 ladder, §2a production rung letter, §3 D-indicators, §4 cross-agent thresholds, §5 review clock (next 11/04) |
-| Predictions | FAL-01..05 RESOLVED (1C/3F/1P); FAL-06 OPEN to 11/05 with a WQ-433 dated search; FAL-07 OPEN to 12/31; interim grades as dated header lines, rows never edited |
-| Gate | GATE-FALCON-001 LIVE, review_by 11/04 (the day after the US midterms) |
-| Trade | none by charter (reading A3): oil as a trade routed out (`CLAUDE.md:257`), oil levels → BRENT (`:261`); consumers HAWK, BRENT, TERRY, NEXUS |
-| Mail | grep-membership inbox discipline; one board_log row per signal since 8/15 |
+| Dimension | Where it lives | Form / local titling |
+|---|---|---|
+| Current judgment | `STATUS.md:5-21` "Current marks and authority" + `## BOTTOM LINE` (`:122`) | per-state table: marks, rung, losses, each FAL, gate, WARRISK, EXIT/prices |
+| Convergence | `STATUS.md:89-106` | 10 vectors, 43/50, threshold column, Last Updated with KB ids |
+| Exit / falsification | `workbook/EXIT_PROTOCOL.md` v4 | §0 two true statements · §1 kill 0/7 · §2 ladder · §2a production rung D 85→92 · §3 eight D indicators · §4 owners' thresholds · §5 review clock and rewrite trigger |
+| Thesis | `thesis/THESIS.md` v3.1 | five channels; dated rewrite trigger in footer (`:81`) |
+| Predictions | `thesis/PREDICTIONS.tsv` | FAL-01..13: 4 CONFIRMED, 3 FAILED, 1 PARTIALLY, 5 OPEN (FAL-08..12, all 12/31); `# As of` header lines carry interim grades |
+| Gate | `PROME/GATES.tsv:8` GATE-FALCON-001; letter in `domain/FRESH_LEG_BASELINE.md` | weekly owner grade; leg 2 NOT MET 78.2% vs ≤65% on 12/01 |
+| Trade | none by charter; FALCON asks TERRY for tradeability reads | commits `e0edb52c00`, `a8cb1c0739`; TERRY NO CARD `c61578d605` |
+| Read perimeter | `PROME/registry/READS.tsv:699-714` | 14 rows + attestation, registered 2026-11-04 |
 
-## 3b. Invalidation-surface inventory (Falsification-Sweep canonical rows)
+## 3b. Invalidation-surface inventory
 
-| Surface | Kind | Stamp | State |
+| Surface (file) | Kills / flips what | Stamp (in-content) | Fired-state form |
 |---|---|---|---|
-| EXIT §5 review clock | STATE | 10/29 (next 11/04) | in force ✓ |
-| **EXIT §1 kill table + §3 indicators** | STATE | **"status 2026-10-01"** (`EXIT_PROTOCOL.md:24`) | 🟠 29 days; cell #3 `:30` "6–9% (Reuters 9/25)" vs own `WARRISK.tsv:30` 6–10 (10/06), which FALCON told HAWK superseded 6–9 on 10/14 (`030882ae3`) |
-| EXIT §3 indicator #7 (Fujairah + Sohar bypass) | STATE | 10/26 | 🟠 Sohar series gone upstream; `bypass_watch.py` always rc 2, no combined verdict |
-| `thesis/PREDICTIONS.tsv` | APPEND-ONLY | 10/30 header | live ✓; FAL-07 search date conflict → WQ-559 (Will) |
-| THESIS v3.0 | STATE | 10/01, rewrite trigger 11/05 | dated ✓ |
-| VX.tsv band rows | STATE | mixed | 🟡 IRAN-01 + DIPLOMACY-01 Green ">25/day" on the retired UKMTO basis; 5 band cells with stale "(current …)" wording; BABMANDAB-01 Notes overwritten (§4) |
-| WARRISK.tsv | STATE | data 9/25, re-pull attempted 10/26 | own per-row check fires ✓; shared staleness check silenced (§4) |
-| FLOW.tsv | STATE | header 10/01 under a 10/29 row | 🟡 |
-| KB.tsv | APPEND-ONLY | 10/30 | 🟡 179 ACTIVE rows past own Stale_By |
+| `workbook/EXIT_PROTOCOL.md` §1 | 100% geopolitical overlay exit; 7 conditions all required | `:27` "all 7 required; status 2026-11-06" | per-row Status cell; STATUS:21 "Thesis-kill 0/7" |
+| `EXIT_PROTOCOL.md` §2a | production rung D 85→92 | `:6` "Amended 2026-10-01" | STATUS:11 "ARMED, NOT FIRED" |
+| `EXIT_PROTOCOL.md` §3 | Scenario D confirmation indicators (8) | `:76` "(8; status 2026-11-06)" | 🔴 LIT / not met per row |
+| `EXIT_PROTOCOL.md` §5 | weekly review clock + rewrite trigger | `:105` "**Next due 2026-12-02.**" | dated limb; ⚠️ not advanced after the 12/02 review (§4 D1) |
+| `thesis/THESIS.md` | thesis structure; rewrite trigger FAL-08 or 2026-12-31 | `:3` "**Version:** 3.1 (2026-11-06" | version line + CHANGELOG |
+| `thesis/PREDICTIONS.tsv` | FAL rows (append-only) | `:3` "# As of 2026-11-25 19:59 ET" | Status + Date_Resolved; interim grades as header lines |
+| `domain/FRESH_LEG_BASELINE.md` | GATE-FALCON-001 legs | dated "Leg state as of" lines | FIRED / NOT MET per leg |
+| `workbook/WARRISK.tsv` | war-risk premium falsifier legs | `:5` "# Last real data refresh: 2026-09-25" | per-row EXPIRED; STATUS:20 CANNOT-FIRE |
 
-## 4. Deviations from standard (+ why)
+## 4. Deviations from standard
 
-| # | Sev | Deviation | Receipt | Owner |
-|---|---|---|---|---|
-| 1 | 🟠 | **Reference falsification rail stale:** EXIT §1/§3 "status 2026-10-01"; cell #3 contradicts the desk's own ledger | `EXIT_PROTOCOL.md:24,:30`; `WARRISK.tsv:30` | FALCON |
-| 2 | 🟠 | **Boot perimeter undeclared and undercounted:** 0 READS rows (`reads_check` rc 2); the root tool drops MEMORY (71%) because "the CARRIED OPEN **section**" at `CLAUDE.md:40` reads as a scoped marker | READS grep = 0; `read_cap_check --agent FALCON` lists no MEMORY | FALCON (declare) · DAEDALUS (tool) |
-| 3 | 🟠 | **Charter 157% of budget, 94% of the harness cap** | `wc -c` 50,986 | FALCON (hot/cold split) |
-| 4 | 🟠 | **WARRISK staleness gate silenced by `Cadence: EVENT-DRIVEN`** (added 10/26): `scripts/ledger_staleness.py:566-568` treats any parseable re-pull date as quiet, against its own docstring (`:40-48`: the declaration affects `--nudge` only). R2: 29-day re-pull → rc 0; line removed → rc 1 | code + R2 copy test | **DAEDALUS** (shared tool) |
-| 5 | 🟠 | **VX-HAWK-BABMANDAB-01 Notes cell overwritten** with a bare `2026-09-14` by `a8d259b44`; 695 B of history lost for 46 days; recoverable from `c4b8c83b9` | VX row field 11 = `2026-09-14` | FALCON |
-| 6 | 🟠 | **EXIT §3 indicator #7 lost a leg:** Sohar (port988) returns zero rows; `bypass_watch.py:124,144,157` return 2, so a real Fujairah collapse shows only as a per-port line under the code the boot card reads as a fetch failure | script :126-129 comment (10/29) | FALCON |
-| 7 | 🟠 | **FAL-07's key word settled inside a grade note:** row says "OFFENSIVE strike"; KB-FALCON-372 (10/30) rules a "defensive" launcher strike would count; the same note says the row's four wires are unsearchable from this box | R2 rank 4 | FALCON → PROME (bundle with WQ-559 for Will) |
-| 8 | 🟠 | **Charter route matrix disagrees with canon:** no FERT or CRUISE row (`_NETWORK.md:151-152`); FERT has never received a FALCON packet; `CLAUDE.md:257` points oil-as-a-trade at LIQUID, whose charter routes oil/geopolitical to HAWK (`AGENTS/LIQUID/CLAUDE.md:131`) — TERRY constructs trades, BRENT owns oil | greps | FALCON |
-| 9 | 🟡 | Three boot reads at 71–74.7%; PREDICTIONS header half the file | §2 | FALCON |
-| 10 | 🟡 | Charter internal: A/B/C/D wording ×3; FILES table missing 9+ live surfaces; 250-line STATUS cap (`:143`) conflicts with the size check (`:96`); spawned card skips 5a-2, 5a-3, 5b and 7b (corrections); no explicit root-canon / COMPLETION_SPEC read | R1 ranks 4–7 | FALCON |
-| 11 | 🟡 | Instrument TSVs (VESSELS, CASUALTIES, STRIKES) outside `ledger_staleness`; no LEDGER_GLOB (76 days open) | R2 rank 7 | FALCON |
-| 12 | 🟡 | `kharg_loadings_watch.py` dead (400 / 0 rows since 9/16) but still in the boot triad; `hormuz_transit_watch.py` docstring describes the retired 18/day bar; `warrisk_row_staleness.py` skips short rows silently | R2 ranks 11–13, R1 rank 8 | FALCON |
+**Carried findings (10/30 packet numbering; at cutoff `46bee4f26c`).** The numbers 6–13 are the 10/30 DAEDALUS packet's, not the old profile table's (the old table merged items and runs 1–12). Item 6 (charter size) is closed: 47,738 B under the 50,000 B ceiling.
+
+| # | Restatement | Verdict | Evidence |
+|---|---|---|---|
+| 7 | Route matrix lacks the canon FERT and CRUISE edges; oil-as-a-trade points at LIQUID, not TERRY | STANDS | `CLAUDE.md:271-279` (no FERT/CRUISE row), `:259`; `_NETWORK.md:160-161` |
+| 8 | Boot reads at or over the 75% rotate line | STANDS, worse | PREDICTIONS 30,619 B (94%); STATUS 28,976 B (89%); LESSONS 24,319 B (74.7%); MEMORY 23,886 B (73.4%) |
+| 10 | Charter internals: A/B/C/D wording, FILES table gaps, 250-line STATUS cap, "dir doesn't exist" clauses, spawned card omits 7b, no explicit root-canon / COMPLETION_SPEC read | STANDS | `CLAUDE.md:8,38,225,290`; FILES `:310-342` has no VESSELS, WARRISK, FRESH_LEG, CASUALTY, LAST_COMPLETION or script rows; `:145`; `:233`; card `:31`; grep COMPLETION_SPEC = 0 |
+| 11 | No `workbook/LEDGER_GLOB`; FLOW data clock behind its rows; CASUALTY-01 not recomputed | STANDS | file absent; `FLOW.tsv:2` 2026-10-01; `CASUALTY_RATCHET.md:20` recomputed 11-06; `STATUS.md:116` owed |
+| 12 | Scripts: kharg dead but in the triad; transit docstring on the retired 18/day bar and 7/5 fallback; WARRISK row checker skips short rows | CHANGED | kharg demoted to optional (`CLAUDE.md:31`, `:81`) but still listed; `hormuz_transit_watch.py:12,32,143` unchanged; `warrisk_row_staleness.py:106-107` still `continue`; new: `baghdad_watch.py:68` withdrawn in code |
+| 13 | Hygiene: SOURCES gaps, KB stale/off-enum rows, HAWK titles, FAL-01 scaffold, legacy outbox, BOTTOM LINE length, LAST_COMPLETION | CHANGED | fixed: `LAST_COMPLETION.md:1` dated 12-02; stands: SOURCES has 0 hits for NAVAREA, IMO, TankerMap; KB 120 ACTIVE rows past Stale_By and 4 off-enum Status values; `SCRATCH.template.md:1` and `CHANGELOG.md:3` titled HAWK; scaffold and 22 legacy outbox memos present; BOTTOM LINE 5 sentences vs `CLAUDE.md:306` "2-4" |
+
+**Other deviations found at the cutoff.**
+
+| # | Sev | Deviation | Evidence |
+|---|---|---|---|
+| D1 | 🟡 | EXIT §5, the declared single home for review dates, still reads last review 11/25 and "Next due 2026-12-02" after the 12/02 review was held | `EXIT_PROTOCOL.md:4`, `:105`; `STATUS.md:9` |
+| D2 | 🟡 | Charter points at "STATUS.md ⚖️ Scenario Posture", a section STATUS no longer has (it is "Current marks and authority") | `CLAUDE.md:225`, `:292`; `STATUS.md:5` |
+| D3 | 🟡 | STRIKES sweep mark 11/25, 7 days behind; ANALYSIS last regenerated 11/11 | `STRIKES.tsv:2`; `STATUS.md:114` |
 
 ## 5. Load-bearing context / DO NOT TOUCH
 
-- **`VX-HAWK-` ID prefix** is kept for provenance by design (VX.tsv header); new FALCON vectors use `VX-F…`.
-- **Interim grades append as dated PREDICTIONS header lines; rows are never edited** (Will-registered letters). FALCON routes letter conflicts to Will rather than fixing them (WQ-559) — correct, protect it.
-- **FAL-06's dated-search letter** is the cleanest WQ-433 encoding in the fleet; copy it, don't "improve" it.
-- **IRAN-02** is a model single-instrument band row (re-based 10/14, `ede013415`).
-- **`bypass_watch.py`'s empty-series guard (10/29) fails toward "unknown", not "collapse"** — the remedy for §4 #6 is restoring a second leg or re-lettering the indicator, never removing the guard.
-- Oil levels and oil-as-a-trade stay OUT of FALCON's charter (reading A3): the L4 trade leg depends on it.
-- NEXUS_BRIEF pinned to the exact STATUS commit every session; same-day PROME consumption chain with a COMPLETION block.
-- board_log is append-only; corrections go in as new rows (the `SIG-W-20261004-011` repeat is a dated correction, not a re-process).
+Kept from the old profile (verified at cutoff):
+- **`VX-HAWK-` ID prefix** kept for provenance (`VX.tsv:1`).
+- **Interim grades append as dated `# As of` header lines; FAL rows are never edited** (`PREDICTIONS.tsv:3`).
+- **`bypass_watch.py`'s empty-series guard fails toward "unknown"** (`:126`); never remove it.
+- **Oil levels and oil-as-a-trade stay out of FALCON** (`CLAUDE.md:8`, `:259-263`); the L4 trade leg (TERRY tradeability reads) rests on it. Re-pointing the trade line to TERRY (item 7) must keep the exclusion.
+- **NEXUS_BRIEF pin equals the STATUS commit** when the brief is written (`CLAUDE.md:104`); since WQ-719 A the brief is rewritten only when a figure, threshold or send changes, so an older pin is not a defect.
+- **`board_log.tsv` is grep-only and must not be rotated**; the phrasing at `CLAUDE.md:87-88` is load-bearing for `read_cap_check.py`'s literal matcher.
 
-**Distinctive strengths:** IMMEDIATE-to-grade latency ~1.5 h with every claim graded on its letter; DOCKET rows closed on or before date; wall-clock stamp self-correction (`87a5097a9`); raw evidence captured beside reports with sha256 before-images.
+New:
+- **Rc-inverted scripts:** bypass and kharg read rc 0/1 opposite to the others (`CLAUDE.md:32`).
+- **WARRISK 7-day override** (`CLAUDE.md:51-54`): never widen `--days` to quiet it.
+- **Charter `[H<n>]` markers** point into `archive/CHARTER_HISTORY_2026-11-19.md` (`CLAUDE.md:3`); keep them when editing.
+- **EXIT §5 is the single home of review dates** (`EXIT_PROTOCOL.md:4`); fix dates there, not in copies.
+- **Four loss instruments are never summed** (`STATUS.md:111`).
 
-## 6. Maturity snapshot (per-leg; Market class; readings A and B ratified)
+Dead from the old profile: FAL-06 dated-search letter as a live model (FAL-06 resolved 11/06); "FAL-07 OFFENSIVE wording" (resolved by WQ-559); "11/04 review after the midterms"; IRAN-02 "model row" (not re-checked).
 
-| Level | Leg | Verdict | Receipt |
-|---|---|---|---|
-| L0 | dir + charter | PASS | 50,986 B |
-| L1 | STATUS + current judgment (reading B) | PASS | STATUS:5-18 (10/30) |
-| L2 | structured record, accruing | PASS | KB 376×13 (KB-370..376 on 10/30); VESSELS 87 rows; board_log |
-| L3 | convergence matrix | PASS | STATUS:45-62 |
-| L3 | exit rules | PASS | EXIT v3 §1–§5 |
-| L3 | predictions resolving | PASS | FAL-01..05 resolved; FAL-06/07 dated |
-| L3 | dated falsification surface | PASS with debits | §5 clock 10/29 → 11/04; THESIS trigger 11/05; §1/§3 stamped 10/01 (§4 #1) |
-| L4 | signals flowing | PASS | HAWK STATUS:16-18, BRENT, TERRY, NEXUS, PROME same-day |
-| L4 | trade leg (reading A3: no book by charter + consumers) | PASS | `CLAUDE.md:257,:261`; pointer target needs correcting (§4 #8) |
-| L5 | clean closeouts | PASS with debit | 6/6 recent sessions pushed, STATUS + BOTTOM LINE, NEXUS pinned, inbox drained; LAST_COMPLETION one behind |
-| L5 | current | **FAIL** | reference rail cells 29 days old and contradicting own ledger (§4 #1); one EXIT indicator without a verdict (§4 #6); perimeter undeclared (§4 #2) |
-| L5 | registered-date grading | PASS with one slip | 10/28 review graded 10/29, disclosed |
-| L5 | mechanical-QC | N/A | WQ-181 ② |
+## 6. Maturity snapshot (where a grader reads; grade lives in FLEET_MAP)
 
-**Grade: L4 / H retained. L5 NOT AWARDED** on §4 #1, #2, #5, #6 (owner-fixable; #1 and #6 naturally land at the 11/04 review). §4 #4 is DAEDALUS's tool and does not count against the desk.
+| Level | Leg | Read |
+|---|---|---|
+| L0 | dir + charter | `CLAUDE.md` (size by `git cat-file -s`) |
+| L1 | current judgment | `STATUS.md:5-21`, BOTTOM LINE `:122-124` |
+| L2 | structured record accruing | `workbook/KB.tsv` high-water id; `VESSELS.tsv`; `STRIKES.tsv`; `board_log.tsv` tail (grep) |
+| L3 | convergence matrix | `STATUS.md:89-106` |
+| L3 | exit rules | `EXIT_PROTOCOL.md` §1–§5 |
+| L3 | predictions resolving | `PREDICTIONS.tsv` Status column + `:3` header |
+| L3 | dated falsification surface | `EXIT_PROTOCOL.md:105-106`; `THESIS.md:81` |
+| L4 | signals flowing | `NEXUS_BRIEF.md:6` pin; HAWK STATUS citations; `PROME/inbox` memos |
+| L4 | trade leg (no book by charter) | `CLAUDE.md:259-263`; FALCON → TERRY commits; TERRY replies |
+| L5 | clean closeouts / current | `LAST_COMPLETION.md`; `STATUS.md:116,120` carry list; root read-cap run record |
+| L5 | mechanical QC | N/A (WQ-181 ②) |
 
 ## 7. Open questions / comprehension gaps
 
-- FAL-07: search window (WQ-559) and the "OFFENSIVE" adjective plus unsearchable wires — Will's, via PROME.
-- Should dated prediction resolutions (FAL-06 11/05, FAL-07 12/31) carry DOCKET rows so a missed search is visible to PROME's due-row scan? Fleet convention, PROME's call.
-- `PUBLISHED.tsv` (8/07 "real debt") still absent: waive or build at the next blueprint pass (DAEDALUS).
-- 11/04 review is the day after the US midterms, the date FAL-07's posture evidence points at — treat as hard.
+- Not run: any script, including `read_cap_check.py`, `ledger_staleness.py` and the watchers; percentages are `git cat-file -s` over 32,550 B, not the tool's verdict.
+- Not read: VX.tsv row cells (BABMANDAB Notes repair and IRAN-02 not re-verified), KB rows beyond two columns, TIMELINE, PREDICTIONS_ARCHIVE, research/reports bodies, the FRESH_LEG_BASELINE gate letter body.
+- The transit-script ArcGIS token question (KB-493 per the reader) and the 12/01 "PortWatch pull WORKED again" vs the convergence cell's "12/1 fetch failed" (`STATUS.md:21` vs `:95`) were not reconciled.
+- Whether FERT and CRUISE edges are still wanted is PROME's (L890); item 7 can close as DECLINED if PROME retires them.
+- FAL-13 void window closed 12/02 per SCRATCH; no PROME receipt checked.
