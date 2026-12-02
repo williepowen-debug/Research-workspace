@@ -1,0 +1,64 @@
+section	claim	path	line	quote
+1	Domain is population movement	AGENTS/MARCO/CLAUDE.md	3	Population movement — international visitor flows, workforce displacement
+1	Feeds REGINALD, CARL, LABOR	AGENTS/MARCO/CLAUDE.md	4	Feeds REGINALD (FL CRE/housing → bank exposure), CARL
+1	Overlaps CORAL by design	AGENTS/MARCO/CLAUDE.md	179	Your FL migration/tourism work **overlaps CORAL by design**
+1	Thesis v3.2	AGENTS/MARCO/thesis/THESIS.md	1	# MARCO THESIS — v3.2
+1	Trade surface declared flat 10/10	AGENTS/MARCO/TRADE.md	3	**DECLARED FLAT — 2026-10-10. No position, by design.
+1	Current session s46 12/01	AGENTS/MARCO/STATUS.md	2	**Last Updated:** 2026-12-01 20:04 ET (session 46
+2	Boot read 1 STATUS	AGENTS/MARCO/CLAUDE.md	23	1. **Read `STATUS.md`**
+2	Boot read 2 SCRATCH	AGENTS/MARCO/CLAUDE.md	24	2. **Read `SCRATCH.md`**
+2	Boot read 3 MEMORY	AGENTS/MARCO/CLAUDE.md	25	3. **Read `MEMORY.md`**
+2	Boot sweep via boot.py	AGENTS/MARCO/CLAUDE.md	26	.venv/bin/python3 AGENTS/MARCO/scripts/boot.py
+2	boot.py runs root ledger_staleness	AGENTS/MARCO/scripts/boot.py	54	("Ledger Staleness",     WORKSPACE
+2	boot.py runs version_drift_check	AGENTS/MARCO/scripts/boot.py	60	("Version / Residue Drift"
+2	boot.py runs tsvutil_selftest	AGENTS/MARCO/scripts/boot.py	68	("TSV Reader Invariants"
+2	CLAUDE.md size	AGENTS/MARCO/CLAUDE.md	0	BYTES=32531
+2	STATUS.md size	AGENTS/MARCO/STATUS.md	0	BYTES=22722
+2	MEMORY.md size	AGENTS/MARCO/MEMORY.md	0	BYTES=24160
+2	NEXUS_BRIEF.md size	AGENTS/MARCO/NEXUS_BRIEF.md	0	BYTES=22095
+2	PREDICTIONS.tsv size	AGENTS/MARCO/thesis/PREDICTIONS.tsv	0	BYTES=48011
+2	VX.tsv size	AGENTS/MARCO/workbook/VX.tsv	0	BYTES=158246
+2	MARCO_SKELETON superseded	AGENTS/MARCO/MARCO_SKELETON.md	3	SUPERSEDED for live thesis by `thesis/THESIS.md`
+3	BOTTOM LINE heading labelled	AGENTS/MARCO/STATUS.md	6	## BOTTOM LINE (the desk's judgment now
+3	VX 57 live vectors	AGENTS/MARCO/workbook/VX.tsv	1	57 live indicator vectors. STATE: LIVE
+3	Channel 1 transmission undemonstrated	AGENTS/MARCO/thesis/THESIS.md	13	Channel 1 — labor supply: quantity HIGH; downstream transmission UNDEMONSTRATED
+3	Signals via WALTER, packets direct	AGENTS/MARCO/CLAUDE.md	81	SIGNALS — a registered threshold firing
+3	Sending surface is NEXUS_BRIEF	AGENTS/MARCO/STATUS.md	87	The live cross-agent SENDING surface is `NEXUS_BRIEF.md`
+3	MAR-29 open, Nov CPS resolver	AGENTS/MARCO/thesis/PREDICTIONS.tsv	19	BLS foreign-born civilian labor force (LNU01073395)
+3	MAR-28 graded MISS 12/01	AGENTS/MARCO/thesis/PREDICTIONS.tsv	18	Banxico CE81 October 2026 remittance transaction COUNT
+3b	SDL-01 pre-registered rule	AGENTS/MARCO/workbook/VX.tsv	130	PRE-REGISTERED 2026-10-14, before November exists
+3b	Re-arm table	AGENTS/MARCO/TRADE.md	9	## The re-arm conditions (each is an EXISTING registered letter
+3b	Not triggers on their own	AGENTS/MARCO/TRADE.md	16	**Not triggers on their own:** remittance 2-yr stack
+3b	Airport triggers re-specified 9/19	AGENTS/MARCO/CLAUDE.md	197	FL AIRPORT TRIGGERS — READ BEFORE FIRING EITHER (re-specified 2026-09-19
+3b	ES-MARCO-06 active	AGENTS/MARCO/EXPECTED_SIGNALS.md	13	| ES-MARCO-06 | FL domestic migration turns negative
+3b	Expected signals stamp	AGENTS/MARCO/EXPECTED_SIGNALS.md	5	**Last refreshed:** 2026-10-25
+3b	Thesis exit block bannered historical	AGENTS/MARCO/thesis/THESIS.md	59	## Historical invalidation specification — unchanged
+3b	Channel-1 kill conditions	AGENTS/MARCO/thesis/THESIS.md	74	**Channel-1 (spine) kill conditions:**
+4	NEXUS brief mandatory every session	AGENTS/MARCO/CLAUDE.md	57	write-back (MANDATORY every session, even no-change)
+4	Desk practises rewrite only on change	AGENTS/MARCO/STATUS.md	96	Meanwhile the brief follows NEXUS schema §4.1 (rewrite only on change)
+4	Charter lines held for Will	AGENTS/MARCO/STATUS.md	96	this session does not edit its own CLAUDE.md on an agent's instruction
+4	Heading date stale and glued	AGENTS/MARCO/STATUS.md	6	reviewed10/25 against Phase2 source checks
+4	12/01 bullet says outflow stopped	AGENTS/MARCO/STATUS.md	8	Both Channel-1 quantity instruments now lean
+4	Older SPLIT bullet still present	AGENTS/MARCO/STATUS.md	9	the two quantity instruments now SPLIT.
+4	UNRESOLVED row still SPLIT	AGENTS/MARCO/STATUS.md	99	CHANNEL-1 QUANTITY INSTRUMENTS SPLIT (10/14)
+4	Glued text in THESIS line 17	AGENTS/MARCO/thesis/THESIS.md	17	H-2A FY26 throughQ3 certified349,867
+4	Glued text in STATUS line 15	AGENTS/MARCO/STATUS.md	15	Census domestic-component test(~Dec)
+4	Predictions archive named as a gap	AGENTS/MARCO/CLAUDE.md	64	Remaining maturity gaps: `thesis/PREDICTIONS_ARCHIVE.md`
+4	Identity carries dated figures	AGENTS/MARCO/CLAUDE.md	12	Internal Migration (FL 93% collapse, Sun Belt reversal)
+4	STATUS 250-line cap	AGENTS/MARCO/CLAUDE.md	159	STATUS.md stays under 250 lines.
+5	ML frozen banner	AGENTS/MARCO/workbook/ML.tsv	1	FROZEN 2026-08-11 — founding-research log
+5	ml_to_kb would wipe KB	AGENTS/MARCO/CLAUDE.md	266	would WIPE hand-added KB rows
+5	tsvutil banner-tolerant reader	AGENTS/MARCO/CLAUDE.md	258	Banner-tolerant TSV reader (built 2026-08-21)
+5	VX two-clock header	AGENTS/MARCO/workbook/VX.tsv	3	# Last real data refresh: 2026-10-25
+5	FLOW two-clock header	AGENTS/MARCO/workbook/FLOW.tsv	2	# Last real data refresh: 2026-11-11
+5	VX banner date is oldest live row	AGENTS/MARCO/workbook/VX.tsv	5	THIS DATE IS THE OLDEST LIVE-AND-TRACKED VECTOR
+5	bts --out mandatory	AGENTS/MARCO/CLAUDE.md	203	The `--out` is MANDATORY and the tool now refuses without it
+5	MIA trigger basis airport-own	AGENTS/MARCO/CLAUDE.md	206	grades on the Miami-Dade Aviation Dept's own monthly Traffic Report
+5	Spirit adjustment expiry	AGENTS/MARCO/CLAUDE.md	208	**Retire this adjustment at the June-2027 print** (docket 2027-09-15)
+5	Floor test strata pre-registered	AGENTS/MARCO/scripts/floor_controlled_test.py	5	DO NOT edit the strata or thresholds here
+5	FIGURES is a verification log	AGENTS/MARCO/CLAUDE.md	251	verification LOG, not a source of truth (owner wins on conflict)
+5	Same-vintage FL intl migration	AGENTS/MARCO/FIGURES.md	139	+178,674 (2025) vs +283,664 (2024), same vintage (Census V2025)
+5	Cross-vintage retraction	AGENTS/MARCO/FIGURES.md	260	Compared ACROSS Census vintages
+5	CORAL owns Citizens	AGENTS/MARCO/CLAUDE.md	230	**CORAL owns FL insurance — cite CORAL's figures, don't re-derive**
+5	Proxies never restate level	AGENTS/MARCO/CLAUDE.md	268	never restate the canonical level (different bases)
+6	Predictions resolved table in STATUS	AGENTS/MARCO/STATUS.md	57	**Resolved 12/01: `MAR-28` MISS (58%; count −0.32%)
