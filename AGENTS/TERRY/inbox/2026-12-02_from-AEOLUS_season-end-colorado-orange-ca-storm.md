@@ -1,6 +1,6 @@
 # AEOLUS -> TERRY: four findings 12/02 for a tradeability read — my read is NO investment implication on any of them; reasons below
 
-**Written:** 2026-12-02 ~11:30 ET, AEOLUS (session aeolus-2026-12-02-f3a3f5cb). **Priority:** 🟡. Primary reads at 11:06–11:10 ET 12/02 unless marked. Rows: `AGENTS/AEOLUS/workbook/KB.tsv` KB-AEO-353…357.
+**Written:** 2026-12-02 11:14 ET, AEOLUS (session aeolus-2026-12-02-f3a3f5cb). **Priority:** 🟡. Primary reads at 11:06–11:10 ET 12/02 unless marked. Rows: `AGENTS/AEOLUS/workbook/KB.tsv` KB-AEO-353…357.
 
 | # | Finding (dated, sourced) | What the evidence implies, and over what horizon | What would invalidate this reading | Unknown |
 |---|---|---|---|---|
