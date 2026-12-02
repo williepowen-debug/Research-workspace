@@ -59,3 +59,4 @@ date	cor1m	cor3m	cor30d	vix	constituent_vol_est	cor1m_prev_close	basis	source_ts
 2026-11-25	25.45	22.18	16.61	28.29	56.1		SETTLE	2026-11-25T21:38:01+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-11-27	19.96	19.11	14.88	23.81	53.3		SETTLE	2026-11-30T03:41:23+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY; row re-dated 11/29 -> 11/27 by VIOLET 2026-11-29 22:45 ET: the Sunday boot stamped wall-clock date on the 11/27 close (COR1M 19.96 = Cboe History 11/27), supersedes the 11/27 10:00 ET TICK row (23.97)
 2026-12-01	14.42	15.14	11.53	19.26	50.7		SETTLE	2026-12-01T23:36:53+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-12-02	14.2	15.3	11.64	19.15	50.8		TICK	2026-12-02T15:02:17+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
