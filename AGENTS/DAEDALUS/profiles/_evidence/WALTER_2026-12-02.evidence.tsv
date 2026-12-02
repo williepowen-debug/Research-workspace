@@ -1,0 +1,28 @@
+section	claim	path	line	quote
+1	Domain is signal routing and readiness	AGENTS/WALTER/CLAUDE.md	3	Signal routing and receiving-layer readiness.
+1	Telegram retired	AGENTS/WALTER/CLAUDE.md	5	WALTER's Telegram connection is disabled.
+1	WALTER recommends wakes, PROME spawns	AGENTS/WALTER/CLAUDE.md	19	WALTER recommends domain wakes; PROME triages/spawns
+1	Full WALTER only	AGENTS/WALTER/CLAUDE.md	27	Quick/route-only retired.
+1	Router not thesis adjudicator	AGENTS/WALTER/CLAUDE.md	124	Router, not thesis adjudicator.
+1	Rule 9 helpers, no domain launch	AGENTS/WALTER/CLAUDE.md	132	No domain-desk launch grant.
+staleness	Boot order line	AGENTS/WALTER/CLAUDE.md	11	Boot order: **0 → 0.5 → 1–6c → 7–7d → 7g → 7i
+4	Commands repository-root relative	AGENTS/WALTER/CLAUDE.md	11	Commands are written from the repository root
+4	Root launch example starts in desk dir	CLAUDE.md	15	launch example:** `cd AGENTS/<NAME> && claude`
+4	LAST_COMPLETION sole duty list	AGENTS/WALTER/CLAUDE.md	23	LAST_COMPLETION is the sole current duty/approval list
+3b	Iran pre-dispatch guard	AGENTS/WALTER/CLAUDE.md	29	carry `anchor_unverified_as_of: YYYY-MM-DD`
+3b	Iran next re-verify stamp	AGENTS/WALTER/anchors/IRAN_WAR.md	13	NEXT FULL RE-VERIFY ~2026-12-07 (stamp fixed 11/30)
+3b	Iran last full sweep	AGENTS/WALTER/anchors/IRAN_WAR.md	3	FULL SWEEP 2026-11-30T00:45Z
+3	Threshold registries read by header name	AGENTS/WALTER/CLAUDE.md	47	Use HEADER NAMES for instrument/basis
+5	Retired step keeps its line	AGENTS/WALTER/CLAUDE.md	51	never revive by deleting this line
+5	Phone sweep retired	AGENTS/WALTER/CLAUDE.md	65	7e(f) RETIRED 2026-10-21: phone sweep
+5	Burst window step retired	AGENTS/WALTER/CLAUDE.md	50	7b. Retired October 31, 2026 (burst-window)
+5	Intake lane read-only	AGENTS/WALTER/CLAUDE.md	56	lane is READ-ONLY to WALTER, never push/write
+4	Title skim self-sunset	AGENTS/WALTER/CLAUDE.md	64	PROME checks December 14 and drops this step
+3b	Flood alerts rc 2 UNKNOWN	AGENTS/WALTER/CLAUDE.md	68	rc 2 is UNKNOWN, never clear.
+5	BOARD index generated	AGENTS/WALTER/CLAUDE.md	85	(never hand-edit index)
+5	Closeout order 13 before 12	AGENTS/WALTER/CLAUDE.md	93	→ 13 → 12(a–f) → 14 → 15 → 16
+5	Sub-labels externally cited	AGENTS/WALTER/CLAUDE.md	95	qualified sub-labels are externally cited
+5	One BOTTOM LINE heading	AGENTS/WALTER/CLAUDE.md	100	exactly one standalone ## BOTTOM LINE heading
+5	Verbatim rotation to SESSION_LOG	AGENTS/WALTER/CLAUDE.md	101	rotate oldest contiguous demoted blocks VERBATIM to SESSION_LOG
+5	Create-only recipient lanes	AGENTS/WALTER/CLAUDE.md	106	create-only recipient inbox/WALTER
+4	Push at every closeout	AGENTS/WALTER/CLAUDE.md	108	push at every closeout and on §3.4 FLASH/IMMEDIATE

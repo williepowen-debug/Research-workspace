@@ -1,98 +1,140 @@
-> **Δ 2026-11-18 — Production Review #10, bounded reader review (cutoff 208bd704ea; readers A and E at 916e683f5d). Body NOT refreshed in this review; checkpoint: Production Review #11 (about 2026-12-02).** Grade RETAIN L4/H. Trigger: FIRED; the November 11 charter cut defeats the body, whole refresh owed. Detail: `runs/2026-11-16_PR10/reader_A.md` § WALTER (e).
-
-> **Δ 2026-11-02 — bounded review through c61f89016 (11:00:06 EST); L4/H retained.** November 2 bounded credit follow-through completed a FULL narrative closeout; operational boot remains explicitly PARTIAL. The push-authority conflict stays closed. Seven-instance procedural verification and current utility-ladder confirm-read remain owed; FULL narrative does not certify them. October 31 process retirements and verdict amendment require later whole comprehension. Supersedes earlier deltas only on these verified facts. Body vintage/triggers unchanged; no whole refresh. Evidence: `runs/2026-11-02_PRODUCTION_REVIEW_READER_A.md`.
-
 # Agent Profile — WALTER
 
-> **⚠️ STALE — trigger verified 2026-10-21:** named calendar/content/owner-state trigger fired; see the per-desk trigger table in PR8. Backlog disposition checkpoint October 25; accepted whole-refresh order/scope (~October 29 cohort where assigned) and prior body vintage unchanged. Current verified delta: Charter step16 now matches BCS Will-coordinated push with sole FLASH/IMMEDIATE clean-tree exception; old authority conflict closed. October 20 bounded bookmark closeout explicitly leaves general boot/READS/procedural regeneration PARTIAL. Two-binding seven-instance verification remains DAEDALUS-owed. Own cap clear; generated PROME view rotation belongs upstream. Source/evidence: `upgrades/PRODUCTION_REVIEW_2026-10-21.md` and its named reader companion. This annotation supersedes conflicting current-state claims below only on these inspected facts; no whole-profile refresh or grade change is established by the annotation.
+**Profile vintage:** 2026-12-02 (whole refresh at cutoff `46bee4f26c`; one Opus drafter, citations checked mechanically and sections 4, 5 and 7 read by DAEDALUS)
 
-## Δ 2026-08-27T02:5xZ — same-night deltas off WALTER's R1 CONCUR reply (verified at artifact + origin `aad4ed4da`; packet → my `inbox/processed/`). **(P) leg P2 FIRED hours after this profile shipped — by design, not embarrassment:** BCS **v0.20 → v0.21**. What v0.21 is: **§3.2's TERRY falsifier FIRED and the revert is EXECUTED** — `walter_doctor`'s `fromisoformat` threw on WALTER's own anti-false-precision `~HH:1xZ` prose stamps in delivery_log, **silently skipped the rows, and printed "falsifier unfired" over the fired §3.5.5 condition**; TERRY reverted to RED-class exemption, lane closed, override log read (`aad4ed4da`). D-list sibling minted by WALTER itself: *a machine-parsed field carrying a prose honesty convention = parse failure = silent row-skip = clean verdict over a fired falsifier* — the `x`-stamp convention now survives only in prose (SPEC v0.21). Also discharged same night: §3.4's elapsed 8/24 carry (WAL Monday close **78.39 = 0.39 above the <78 bar, no fire**, live levels regenerated `f7db709fb`) · D3 (12(f) re-pointed) · D2's RED-FT count · **D1 routed to Will in WALTER's next boot reply.** Body below otherwise stands at 8/26 vintage; read v0.21 wherever it says v0.20.
-
-**Built by:** DAEDALUS · **Date:** 2026-08-26 · **Comprehension method:** Mode-A FULL REBUILD — 4-reader fan-out (① governing docs · ② memory+registry · ③ design+tools · ④ audit-trails+zones), synthesized same session. Replaces the 2026-07-04 body and both Δ-banners (7/22, 8/17); this rebuild discharges the 8/17 "FULL REBUILD = queue head" obligation, **1 day past the 8/25 `resolve_by` commitment (slip named at the queue row)**.
-**Vintage:** WALTER's last own closeout = 2026-08-23 evening Tier-2 FULL (`4029f89e4`). ⚠️ **WALTER WAS LIVE DURING THIS READ** (its session appended `registry/BATCH_MANIFEST.tsv` row `BM-20260827-01` at 22:30:29 EDT mid-read; `debug/` hook fired 22:23). All figures below are as-measured 2026-08-26 ~22:30–23:10 EDT. Nothing was edited (read-only comprehension). **Re-check idle before any direct file edit** — root Critical Rule #2.
-**Sources read (by cluster):** ① `CLAUDE.md` (full, 66,691 B / 231 ln) + `STATUS.md` (full, 28,674 B / 139 ln) + `LAST_COMPLETION.md` (full, 13,677 B / 84 ln) · ② `MEMORY.md` (full, 79,860 B / 110 ln) + `SESSION_LOG.md` (structure + head/tail of 745,964 B) + `REGISTRY.tsv` (full, 45 rows) · ③ all 24 top-level `design/` specs + `CROSS_REFS/` + `history/` (37 files) + all 7 `tools/` scripts (incl. `walter_doctor.py` CHECKS parse) + `proposals/` + `outbox/` · ④ `routed/` + `filtered/` + `registry/` ledgers (schemas + row counts + last rows) + `anchors/` + `inbox/` structure + all 33 outbound lanes + `debug/` + `sources/` + both `handoff_*/` relics.
-
-**(P) STALENESS TRIGGER — machine-evaluable form (each leg is one grep/command; wiring-sweep leg ㉕ compliance):**
-- P1 `git log --oneline --since=2026-08-26 -- AGENTS/WALTER/ | wc -l` **> 300** (WALTER runs ~15 path-commits/day incl. inbound; ~20d at that tempo — the profile's own 20d rule, made countable)
-- P2 `grep -m1 "Version" AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md` ≠ **v0.20**, or `SIGNAL_PROCESSING_CHECKLIST.md` title ≠ **v0.37** (a bump of either core spec = the operating contract moved)
-- P3 `grep -c "^    (" AGENTS/WALTER/tools/walter_doctor.py` — doctor CHECKS count ≠ **30**, or CLAUDE.md RULES count ≠ **13** (RULE 13 = doorbell, added 8/23)
-- P4 the §3.5.7 doorbell soak resolution (due **~8/28**) or the ROUTING_COVERAGE / leg-3b Will rulings land — the readiness-monitor half of the charter is young and every one of these re-shapes it
-Any leg true ⇒ refresh §1/§4 at minimum. *(Durable understanding — section-tasks read THIS, not the raw agent. Re-read the actual file before applying any change — PAT-009.)*
+**Built by:** DAEDALUS · **Comprehension method:** single drafter over the desk at a pinned commit, plus the Production Review 11 reader section
+**Sources read:** whole: `CLAUDE.md`, `STATUS.md` · by head and structure: `MEMORY.md`, `LAST_COMPLETION.md`, `REGISTRY.tsv` (header, agent column), `anchors/IRAN_WAR.md` (head), `SESSION_LOG.md` (head), `design/BOARD_CONSUMPTION_SPEC.md` (section list, §7, §3.5.5 clocks), `design/FILTER_SPEC.md` (head, review cadence), `design/EVENT_WINDOW_STATE.md`, `design/BOOT_PROTOCOL.md` (head), `registry/FALSIFICATION_FIRED_LOG.tsv` and `registry/REG_THRESHOLDS_FIRED_LOG.tsv` (whole, small), `registry/FLOOD_LINES.tsv` (header), docstrings of eight tools (doctor with its CHECKS lists, closeout_run, closeout_check, flood_alerts, boot_basis_check, version_drift_check, signal_read_check, reconcile_delivery_log); WALTER rows of `PROME/registry/READS.tsv`; `PROME/DOCKET.tsv` line 1386 · listed only: every other `design/` spec (title line), `research/`, `inbox/`, `archive/`, `outbox/`, `sources/`, `routed/`, `filtered/`, the other `registry/` files, `handoff_*`, `proposals/`.
+**Staleness:** refresh when ANY fires — (T1) the charter's `## ` section list changes · (T2) the charter's boot-order line changes (today: 0, 0.5, 1–6c, 7–7d, 7g, 7i, 7e, 7f, 7h, 7j, 8–9b) · (T3) either fire log loses its FIRE-ONLY first line, `EVENT_WINDOW_STATE.md` stops being the retired-procedure file, or `anchors/IRAN_WAR.md` disappears (an empty slot means the file is missing) · (T4) the WALTER class in `FLEET_MAP.tsv` changes or BOARD_CONSUMPTION_SPEC loses its `## 7. Sync & push authority` heading · day clock: 60 days.
+*Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && R=${REV:-HEAD} W=AGENTS/WALTER && echo "T1 $(git show $R:$W/CLAUDE.md | grep '^## ' | cut -c4-30 | tr '\n' '|')" && echo "T2 $(git show $R:$W/CLAUDE.md | grep -m1 '^Boot order:' | grep -oE '\*\*[^*]+\*\*')" && echo "T3 $(for f in registry/FALSIFICATION_FIRED_LOG.tsv registry/REG_THRESHOLDS_FIRED_LOG.tsv design/EVENT_WINDOW_STATE.md anchors/IRAN_WAR.md; do git show $R:$W/$f 2>/dev/null | head -1 | cut -c1-16; done | tr '\n' '|')" && echo "T4 class=$(grep -P '^WALTER\t' AGENTS/DAEDALUS/FLEET_MAP.tsv | cut -f2) bcs7=$(git show $R:$W/design/BOARD_CONSUMPTION_SPEC.md | grep -c '^## 7. Sync & push authority')"`
+*Values at cutoff:* T1 = Runtime and boot receipt, IDENTITY, RUN MODE, SPAWN PROTOCOL, SPEC OWNERSHIP, EMBEDDED AUTO-MEMORY, RULES (7) · T2 = the order above · T3 = `# ⚠️ FIRE-ON`, `# ⚠️ FIRE-ON`, `# EVENT_WINDOW_S`, `# IRAN-WAR ANCHO` · T4 = Utility, 1.
 
 ---
 
 ## 1. Identity
 
-Signal/news routing — the fleet's **single entry point for external information**, and **since 2026-08-23 (Will-directed, in-session) also a READINESS MONITOR for the receiving layer**: the charter's three questions (reach the network? who? how urgent?) gained a fourth — *"is there an OWNER IN A STATE TO RECEIVE IT — and if not, what does that warrant?"* Concretely: boot step **9b** (receiving-layer readiness scan, three-state LIVE/IN-FLIGHT/DARK), **RULE 13** ("DOORBELL THE DARK OWNER"), `registry/DOORBELL_LOG.tsv` (one row per DARK-recipient `action:` dispatch — non-doorbelled rows ARE the miss counter's denominator), and BCS **v0.20 §3.5.7**. ⛔ **The role does NOT include spawning** — WALTER recommends, PROME triages/spawns per autonomy tier (RULE 13's own text). WALTER *does* autonomously spawn verify-research sub-agents (RULE 9, ~$0.05, no per-spawn ask).
-
-**Class:** Utility (grade vs `BLUEPRINTS/utility-agent.md`; the blueprint's named sourcing exemplar for delivery infra + telemetry). **Run mode:** Full WALTER ONLY (Quick retired 2026-06-26; survivors: UTC-`Z` stamps + the Iran-anchor pre-dispatch guard). **Spawned by:** Will (Telegram-driven, effectively always-on). **13 RULES** (was 12; RULE 10 alone is 6,808 chars carrying §3.5.x inline). **CONTRACT block: PRESENT** (CLAUDE.md:28-31, bold-labelled not `##`-headed — a grep for `## CONTRACT` misses it; proof layer self-described "instrumented (best-in-fleet)").
-
-**Owns (9 surfaces):** `REGISTRY.tsv` · `/BOARD/` (repo root, append-only, all writes) · the per-recipient `AGENTS/{R}/inbox/WALTER/` delivery lane (create-only) · `outbox/` · `registry/DOORBELL_LOG.tsv` · the three audit ledgers (`route_log`/`delivery_log`/`kill_log`) · `design/` · `STATUS.md` · `MEMORY.md`+`LAST_COMPLETION.md`. Plus the IRAN_WAR anchor and self-declared (with ROUTING_TABLE v0.23+) **owner-of-record for every routing/delivery fact about an agent** — where ROSTER and these disagree, these win, **but "owner-of-record means AUTHORITATIVE, not CORRECT" (own 8/18 amendment, bought by the HANS row describing a different agent for ~2 months while ROSTER was right)**.
-
-## 2. File anatomy (where the richness lives) — five layers, sizes 2026-08-26
-
-| File | Holds | State |
+| Field | Value | Evidence |
 |---|---|---|
-| `CLAUDE.md` **66,691 B / 231 ln** (2× the 7/4 read) | IDENTITY+4th question · CONTRACT · RUN MODE · 19-step BOOT (17 live + tombstones 5/7c; sub-steps 7e(a)-(f); 9b new 8/23) · Execute (10.5 batch-manifest / 10.7 axis-sweep / 11 archive) · **TIERED CLOSEOUT** (Tier 0 data-layer auto / Tier 1 LIGHT default / Tier 2 FULL steps 12-16, 12(a)-(f); Tier-2 trigger incl. ≥3 stacked `full deferred` breadcrumbs) · 13 RULES · KEY DESIGN FILES (19 rows) · CANONICAL-SOURCE LOOKUP (27 rows) · embedded auto-memory block (canonical home of 7 de-indexed slugs — deleting loses them fleet-wide) | Governing. **No byte cap declared on itself.** Cited BY NUMBER from outside — tombstoned step numbers + qualified sub-labels are load-bearing (§5) |
-| `STATUS.md` **28,674 B / 139 ln** (was 122,303 B at 8/18 cap adoption — rotated down) | `## BOTTOM LINE` **AT TOP** (regenerated 12(e)) · MISSION · STATE POINTERS · NETWORK AWARENESS (registry-refresh stamps · IRAN pointer-only subsection · LIAISON manifest 7 channels · stale-agents 3-state block, 12(b)) · FILTER POSTURE (12(c); restored 8/20 after the same 7/23 regen ate it 28d) · SESSION LOG (pointer only — **STATUS keeps ZERO rows, deliberate**) | Live state. **Cap 48,000 B (12(f)), at 59.7%.** ⚠️ but see §4-D3: the rotation handle is dead |
-| `LAST_COMPLETION.md` 13,677 B / 84 ln | STATUS/CHANGED/RESULT · `# 🔵 FOR WILL` (A. NEEDS WILL / B. WAITING ON DESK / C. CLOCK / D. KNOW-not-do) · GAPS · OPEN DESIGN DECISIONS ×2 headings · FOLLOW-UP (10 items) | Load-bearing handoff, overwritten each Tier-2. Section names ≠ CLAUDE.md's declared list (§4-D6) |
-| `MEMORY.md` 79,860 B / **110 ln vs 100-line cap** | 1 Feedback + ~40 Findings + collapsed 30-slug prune ledger + References + Session Notes. Promote-then-DELETE discipline is real (straight-to-auto-memory since ~8/13) | **OVER CAP by 10; banner claims 28 (stale since 8/19).** Cap is discipline-only — nothing fires it, by own admission |
-| `SESSION_LOG.md` **745,964 B** | Newest-FIRST session archive, 5 format generations, ~125+ entries Apr→Aug; STATUS rotation destination (12(d)/12(f), verbatim-never-summarise ×11 markers) | **NO cap by design; +19 KB/day; the only self-reported figure (STATUS: "670 KB") is 10% low.** Unreadable whole; nothing measures it |
-| `REGISTRY.tsv` 31,508 B, **45 rows × 11 cols** | Agent directory; Status = RAG enum (ORANGE 16/YELLOW 15/GREEN 6/RED 5/**RED2 1**/— 2); Focus cells up to 2,000+ chars carrying per-agent falsification rails | 80% of rows ≤6d old (step 13 works). Dead rows §4-D8 |
-| `routed/route_log.tsv` **802 rows** (446 at 7/4) · `routed/delivery_log.tsv` **1,941 rows** (539) · `filtered/kill_log.tsv` **509 rows** (236) | dispatch / per-recipient delivery (9-col, `written_state`: `delivered` 1907 = committed+on-origin post-OpenClaw; 34 legacy-case rows) / kill audit | Append-only, mode 0600. delivery_log is signal×recipient — **different cardinality from route_log, don't conflate** |
-| `registry/` ledgers | FALSIFICATION_FIRED_LOG (3 rows; `#`-banner then 5-col header at L7 — **fire-only, cannot express un-fires; RED's registry is canonical for current state**) · REG_THRESHOLDS_FIRED_LOG (1 row, last write 5/11) · DEEP_RESEARCH_FLAGGED_LOG (30 rows, 13-col, read by column NAME) · DOORBELL_LOG (3 rows, all 8/23; CORAL = first fire→spawn) · BATCH_MANIFEST (45 rows; 44 CLOSED + tonight's OPEN) · STALENESS_SWEEP_* (6 sweeps, ~15d cadence vs 14 declared; 8/18: 164 candidates/745, 3 tags, §3.6.1 backfill 22/22) · UNOWNED_DOMAINS_2026-08-18 (5 rows — EM-FX-CARRY "the real gap" scattered over 6 desks; CHINA-10Y the only Will-call) · intake_seen.json + phone_seen.json (tool-owned, never hand-edit) | The telemetry layer. |
-| `design/` 24 live-tier files + `CROSS_REFS/` + `history/` (11) | **BOARD_CONSUMPTION_SPEC v0.20** (91 KB, 8/23) · **SIGNAL_PROCESSING_CHECKLIST v0.37** (102 KB) · **ROUTING_TABLE v0.30** (119 KB) · **SIGNAL_FORMAT_SPEC v0.19** (20 domains, 5-value status enum) · FILTER_SPEC v0.6 + FILTER_V3_REVIEW (v3 verdict: structurally healthy, BALANCED holds; **v4 trigger ~2026-10-04**) · BOOT_PROTOCOL (rationale companion — CLAUDE.md owns ACTION, BP owns WHY) · STATE.md (§1 spec-version index, **the one axis `version_drift_check.py` guards — exit 0 clean 8/26**) · CLUSTER_TAXONOMY v0.7 · EVENT_WINDOW_STATE (CLOSED, un-rottable by design — stale-gate only fires when OPEN) · NEWS_SWEEP_TARGETS (self-expiring, 8/22) | The spec stack. FILTER_V2_PLAN.md **exists** at `design/history/` (old profile's "does not exist" was wrong — archived ≠ absent) |
-| `tools/` 7 scripts | **walter_doctor.py 30 checks** (16→26→30; +4 on 8/19-20 incl. `action_line_rule` #27) · version_drift_check (6 specs, header↔STATE §1 only) · reconcile_delivery_log (dry-run default; **runs AFTER push** — `delivered` is defined against origin) · batch_manifest · intake_scan/phone_scan (read-only lane consumers; "NEVER SILENTLY DROP A WILL SIGNAL") · staleness_sweep (candidates only, never auto-tags) | All read-only or write-gated. |
-| zones | `inbox/` 53 MB (**almost all `WILL/processed/` image/PDF drops, gitignored**; own unconsumed = 2) · `debug/` 1,153 files gitignored, hook-written, **unmanaged since the 6/28 purge** · `sources/` **48 MB Trepp PDFs COMMITTED** (no gitignore rule, unlike REGINALD/WAL/SHADE) · `handoff_BRENT/`+`handoff_RED/` May relics, "HELD for Will" since 6/27 | §4-D9/D10 |
+| Domain | signal routing and receiving-layer readiness | CLAUDE:3 |
+| Class | Utility (FLEET_MAP row; ROSTER active); not a market desk | FLEET_MAP `WALTER` row |
+| Role | router, not thesis adjudicator: domain owners judge evidence and grades; WALTER recommends wakes, PROME triages and spawns | CLAUDE:19, :124 |
+| Run mode | Full WALTER only, Will-launched; Quick and route-only retired; Telegram retired 2026-10-27 | CLAUDE:5, :27 |
+| Owns | BOARD dispatch cards and `BOARD/INDEX.md` (generated), create-only recipient `inbox/WALTER/` lanes, route, delivery and kill logs, REGISTRY.tsv mirror, `registry/CORRECTIONS.tsv` (R1), the Iran anchor | CLAUDE:85, :106, :126 |
+| Not owned | membership and class (ROSTER), topology (`_NETWORK.md`), threshold registries (read at 6b), domain launches (Rule 9 helpers only) | CLAUDE:21, :47, :132 |
 
-## 3. Invalidation / falsification surfaces (the §3 inventory — canonical rows for the falsification sweep)
+## 2. File anatomy (tracked at `46bee4f26c`)
 
-| # | Surface | Form | Vintage/state 2026-08-26 |
+| Folder | Files | Bytes | Role |
+|---|---:|---:|---|
+| (root) | 8 | 1,752,214 | charter, STATUS, MEMORY, MEMORY_PROMOTED, LAST_COMPLETION, REGISTRY.tsv, SESSION_LOG, `.gitignore` |
+| `design/` | 79 | 1,832,811 | 36 top-level specs plus `CROSS_REFS/` (2), `history/` (32), `pilot_runs/` (9) |
+| `tools/` | 44 | 589,745 | 21 tools, 23 `test_*.py` |
+| `registry/` | 40 | 1,949,114 | BATCH_MANIFEST, CORRECTIONS, DOORBELL_LOG, fire logs, FLOOD_LINES, staleness sweeps, tool state JSON |
+| `routed/` | 2 | 3,616,937 | `route_log.tsv`, `delivery_log.tsv` |
+| `filtered/` | 1 | 645,206 | `kill_log.tsv` |
+| `anchors/` | 3 | 568,973 | `IRAN_WAR.md` (boot), `_GUARDS.md` (dispatch), `_HISTORY.md` (grep) |
+| `inbox/` | 795 | 2,338,381 | `processed/` 666, `DEWEY/` 126, `WILL/` 3; no top-level packet |
+| `outbox/` | 66 | 331,116 | 62 top-level (REQ packets and others), `processed/` 3 |
+| `research/` | 4,755 | 125,745,934 | 267 subfolders, mostly dated session evidence (boot receipts, scans, closeouts) |
+| `archive/` | 113 | 46,510,394 | dated retirements; `archive/sources/` 3 files, 36,917,046 B |
+| `sources/` | 4 | 27,128,567 | three Trepp PDFs and one CBOE SKEW csv, committed |
+| other | 11 | 121,207 | `handoff_BRENT/` 3, `handoff_RED/` 2, `proposals/` 3, `reading/` 1, `workbook/LEDGER_GLOB`, `.claude/settings.json` |
+
+Key sizes: `CLAUDE.md` 26,730 B (138 lines) · `STATUS.md` 22,175 B (134 lines) · `MEMORY.md` 23,435 B (81 lines) · `LAST_COMPLETION.md` 14,123 B (97 lines) · `SESSION_LOG.md` 1,493,373 B · `MEMORY_PROMOTED.md` 149,550 B · `REGISTRY.tsv` 22,751 B (49 agent rows, 11 columns) · BCS 144,421 B (v0.37) · CHECKLIST 120,336 B (v0.58) · `walter_doctor.py` 154,456 B.
+
+Design specs (one line each; title line read only): BOARD_CONSUMPTION_SPEC v0.37 (delivery and consumption, push §7) · SIGNAL_PROCESSING_CHECKLIST v0.58 (actions; not a whole boot read) · ROUTING_TABLE v0.53 and ROUTING_OVERLAYS v0.53 (boot step 6) · ROUTING_CARVEOUTS v0.53 (step 10.7) · THRESHOLD_SCAN v0.58 (step 6b) · FILTER_SPEC v0.11 · SIGNAL_FORMAT_SPEC v0.30 · OPERATOR_BRIEF_SPEC v0.4 · CLUSTER_TAXONOMY · BOOT_PROTOCOL (rationale companion) · STATE (version index) · SPEC_OWNERSHIP · EVENT_WINDOW_STATE (retired) · LIAISON_PLAYBOOK · X_BOOKMARKS_{ACCEPTANCE, SETUP_CARD, WORKFLOW} · NEWS_SWEEP_TARGETS · BOARD_INDEX_GENERATION_DESIGN (DRAFT v0.1) · FILTER_V3_REVIEW · DEEP_RESEARCH_FLAG_PROPOSAL · ROUTING_COVERAGE_PROPOSAL_2026-08-19 · OPENCLAW_CUTOVER_{PLAN, ROOT_PROME_SIGNOFF} · PHONE_{PART_A_CARD, SIGNAL_INGESTION} · PILOT_STEP_FORM_2026-09-06 · SCOUT_BUILD_PLAN · SIGNAL_INTAKE_TEMPLATE · V0_9_STACK · five AI_CAPEX_AXIS_CHECK files (7/16 to 11/11).
+
+| Question | Read |
+|---|---|
+| Current state | STATUS:2 (Updated), STATUS:4-8 (BOTTOM LINE, two newest closeout paragraphs) |
+| Duties, approvals, carries | LAST_COMPLETION (sole duty list, CLAUDE:23): RESUME, WILL_NEEDS, FOLLOW-UP, CLOSEOUT RECEIPT |
+| Boot and closeout procedure | CLAUDE:37-109; rationale in BOOT_PROTOCOL by `[→ BP §n]` |
+| Filter posture and kill strings | STATUS:102-128 |
+| Routing rules | ROUTING_TABLE + ROUTING_OVERLAYS (whole at boot), CARVEOUTS on demand |
+| Delivery truth | `routed/delivery_log.tsv` `written_state`, swept by `reconcile_delivery_log.py` |
+| Durable rules learned | MEMORY § Findings (trigger index, one line each) |
+
+## 3. Per-dimension local representation
+
+| Dimension | Where it lives | Local form | Rich? |
 |---|---|---|---|
-| 3.1 | `anchors/IRAN_WAR.md` re-verify trigger | kinetic state-change OR 7d OR pre-dispatch on Iran-cluster; pre-dispatch guard mandatory (CLAUDE.md:41); 3 named kill-on-sight recirculation classes + "ceasefire" KILL-ON-SIGHT | banner stamp 8/18, inline amendments through 8/22; GATE 1 FIRM-NEGATIVE, GATE 2 NOT FIRED; MOU **EXPIRED 8/17 no deal** |
-| 3.2 | TERRY gate falsifier (RULE 10 §3.5.5, Will-confirmed 8/7) | **non-renewable**: one TERRY `action:` unconsumed >72h ⇒ revert to RED-class exemption, do NOT tune. Override clause 90d/≤10%/n≥10. **TWO CLOCKS DELIBERATELY UNHARMONISED — do not "fix"** | armed; doctor #28 `terry_override_ratio` watches |
-| 3.3 | Doorbell gate §3.5.7 + leg-3b bar | MISS test: "referent first = a miss, doorbelled or not" — misses silent, over-spawns loud. **Fired once ever (CORAL 8/23, spawned); under the def Will ruled hours later that fire would NOT have fired; 0-of-6 fleet-wide** | 🔴 **soak review ~8/28; v1/v2 doorbells = TWO POPULATIONS, do not pool**; ≥7d bar STANDS pending Will (proposal title half-withdrawn — do not cite "wrong not stale" unqualified) |
-| 3.4 | `REG-T-02` re-arm | any close <78 from 8/21 = FIRST FIRE OF NEW CYCLE, no dup suppression | armed; **WAL $79.67 [8/21] = 2.1% away; the "Monday 8/24 next evaluable, run 9b first" carry is now 2d past its date un-evaluated** |
-| 3.5 | FILTER_SPEC review clock | v3→v4: quarterly pulse **~2026-10-04** OR first filter-behavior surprise | armed. ⚠️ the Apr-11 "provisional, review in 30d" clause still sits in the live spec, long-expired, never removed |
-| 3.6 | AI_CAPEX axis-check checkpoints (7/16 file:8) | "MU FQ4 ~8/04 must surface in the lane · first TrendForce hit ends 0-in-764. If either fails, the fix failed — flag PROME" | 🔴 **8/04 ELAPSED, no resolution recorded in either axis-check file** — open falsification with elapsed date (flagged to WALTER in packet) |
-| 3.7 | EVENT_WINDOW_STATE stale-gate | >7d AND state=OPEN → flag + revert BALANCED | state CLOSED since ~5/21 ⇒ **un-rottable by design, therefore un-monitored** — a (P)-class blind spot, not a defect |
-| 3.8 | FRED T+1 bias guard (6c, VIOLET 8/18) | boot before ~16:00 ET reads the print before last; never publish "N bp away" without print date | encoded after a live miss (13bp claimed, 10 true) |
-| 3.9 | Correction health triple (MEMORY L49) | mechanism-caught / external-caught / **propagated-uncorrected**; "the third number is the alarm" | last measured **4/2/1 on 7/27 — not measured since (30d)** |
-| 3.10 | §3.6 correction lifecycle + baseline gap | corrections carry `corrects:`; 8/18 sweep backfilled linkage 22/22 | 🔴 standing offer at Will: **all recorded corrections post-date the 8/07 mechanism — the clean Apr-Jul record across 647 signals is NO INSTRUMENT, not no defects** |
-| 3.11 | LIAISON auto-flag | ACTIVE→DORMANT after 30d without a turn; calibration 14d OR N=20 early-fire | working (CARL auto-flagged 6/20) |
-| 3.12 | PROME pull-complete self-kill | 0 action-lines in 605 signals all-time; scanner exit-1s if that changes | armed |
-| 3.13 | walter_doctor 30 checks | exit N = HIGH+MED count; 0 HIGH at 8/23 close | ⚠️ a PASS proves the 30 axes it names — batch_manifest's own docstring: green ≠ "no inputs dropped" (undeclared batches invisible); registry_staleness measures Updated-col, not row truth (§4-D8) |
-| 3.14 | MEMORY prune trigger | "the SHIP is the trigger to prune" — **fired by nothing, discipline-only, own admission** | file 10 over cap; banner stale |
+| Thesis structure | none | N/A for class: WALTER holds no thesis (Rule 1) | N/A |
+| Convergence / scoring | ROUTING_OVERLAYS convergence and safety-net rows; CHECKLIST precedence | per-signal precedence FLASH / IMMEDIATE / PRIORITY / ROUTINE / INFO, `cluster_mediating` count (CLAUDE:96) | yes |
+| Invalidation / exit | §3b below; Iran anchor re-verify trigger | dated re-verify clock plus event list | yes |
+| Thresholds | reads owners' registries at 6b, scans at 6c; owns none except FLOOD_LINES rows written by owners; FILTER_SPEC pre-gate | THRESHOLD_SCAN v0.58, header-name reads (CLAUDE:47-48) | yes |
+| Predictions | none | N/A: no PREDICTIONS file in the tree | N/A |
+| Cross-agent routing | core product: BOARD card, route_log, per-recipient handoff and delivery row, doorbell for DARK ACTION owners | CLAUDE:85, :133-138; BCS §3.5 | yes |
+| Telemetry / self-check | `walter_doctor.py` (31 CHECKS, 4 STATIC_CHECKS), `closeout_run.py`, `closeout_check.py`, `boot_basis_check.py`, `version_drift_check.py` | exit-code graded, scoped PASS | yes |
 
-## 4. Defects found at this read (all routed to WALTER by packet 2026-08-26 — flag-never-fix; graded here for the map)
+## 3b. Invalidation-surface inventory
 
-**D1 — PUSH-AUTHORITY TWO-BINDINGS (the material one).** BCS §7 (v0.20): "pushing is Will-coordinated… the single standing exception is §3.4 FLASH/IMMEDIATE clean-tree scoped-push" + "the **only** standing auto-push authorization." Root CLAUDE.md's exception list cites exactly that clause ("WALTER (architectural, per its BOARD_CONSUMPTION_SPEC §7)"). But WALTER's own CLAUDE.md:129 says routine "closeout auto-push via scripts/safe-push.sh per root §Git Protocol," closeout step 16 says "commit + push," and practice matches step 16 (8/23 pushes on non-FLASH sessions). **Two canon surfaces on one side, the desk's own charter + practice on the other; PAT-109 — every prose claim points at the loser.** Needs a WALTER-proposed reconciliation and probably a Will word; not mine to pick the winner.
-**D2 — Two-bindings class, n=8 in one file.** Boot 7c "Do NOT read" vs 4 live "reads at boot (step 7c)" bindings (KEY DESIGN FILES ×3 + CANONICAL-SOURCE) · BCS version cited v0.12/v0.16/v0.20 in one file · CHECKLIST cited v0.33 vs actual v0.37 · "full boot (steps 0–9)" vs 9b existing · 6b forbids hardcoded counts THEN hardcodes them, and its RED-FT "9 rows" is stale vs actual 10 (STATUS+LC both say 10) · STATUS MISSION still carries the COP evolution line vs COP RETIRED 6/28 (L129, same file) · LAST_COMPLETION `WILL_NEEDS`/`ARCH-INFRA-BACKLOG` declared in CLAUDE.md ×4, neither exists (renamed `# 🔵 FOR WILL`) · STATUS L139 flags 12(d) for amendment that CLAUDE.md already carries (discharged flag standing).
-**D3 — THE ROTATION HANDLE IS DEAD.** 12(f) rotates "oldest contiguous `[Prior] Updated:` blocks" — **STATUS contains ZERO** (demotion convention changed to italic `*(Prior:…)*` + full rotation). At 59.7% of cap nothing notices; at breach, the mechanism greps for a pattern that no longer exists. PAT-069 (format is an interface) on the desk's own cap mechanism.
-**D4 — Version-citation skew, guarded-axis-clean.** `version_drift_check.py` exit 0 (all 6 header↔STATE §1 pairs match) while the UNGUARDED citation axis holds ≥5 skews: ROUTING_TABLE cites FORMAT_SPEC "v0.3, Apr 11" (**16 versions stale**) · CLAUDE.md "15 codes as of v0.4" (actual 20 @ v0.17) · status enum cited 3-value (actual 5 since v0.16) · REGISTRY row cites ROUTING_TABLE v0.25 (actual v0.30) · STATE §5 "16 codes @ v0.12." Plus count skew: STATE §4 "walter_doctor 15 checks" (actual 30) · STATE §1/§8 "5 live consumers incl. BRENT" vs CLAUDE.md corrected to 4 (**one correction, two surfaces, PAT-068**). PAT-084: the guard's scope is narrower than the failure class and announces nothing.
-**D5 — MEMORY.md over its cap with a stale banner** (110 vs 100; banner says "28 over" since 8/19; LAST_COMPLETION states it 111 AND 109 in one file). Cap fired by nothing.
-**D6 — SESSION_LOG.md: 746 KB, no cap, +19 KB/day, self-reported "670 KB" stale, L249 still declares the retired keep-5 policy.** By-design overflow sink, but it is the desk's only un-measured surface and its one advertised figure is wrong.
-**D7 — STATUS lead vintage split**: `Updated:` line says 8/23 ~11:3x (midday) while BOTTOM LINE above it says ~21:3xZ (evening) — the evening Tier-2 re-cut 12(e) but not 12(a); the 8/22 session paragraph sits un-demoted at equal weight; L59 unterminated italic + orphaned prior-notes scaffolding L55-60.
-**D8 — REGISTRY dead rows**: DARWIN (archived, dir gone) YELLOW · HERMES (no dir) · **ATHENA GREEN @ 165d on an ARCHIVE-SOURCES row — the most misleading cell in the file** · SENTRY row carries "as of 6/22" arithmetic 65d stale · `RED2` one-off breaks the Status enum · **PROME structurally invisible to the step-8 fs-scan (lives at repo root, scan walks `AGENTS/*/`)**.
-**D9 — Unmanaged zones**: `debug/` regrown to 1,153 files since the 6/28 purge (spike hooks from the deferred Path B still firing; no prune; zero CLAUDE.md mentions) · **48 MB Trepp PDFs committed** (`sources/` lacks the gitignore rule its sibling desks have) · `handoff_BRENT/`+`handoff_RED/` relics, the RED open-loop "HELD for Will" since 6/27.
-**D10 — Delivery-lane pileups moved, not drained**: fleet unconsumed 121→98 since 8/17, but HENRY/LIQUID→~0 while **ZHAO 18 (oldest 34d — SIG-W-20260723-011), BROCK 16, HAWK 14, SHADE 12, OTTO 7 (oldest ~32d)**. WALTER's own 9b block tracks the ACTION subset honestly (ZHAO's 23d = "fleet's oldest unconsumed ACTION"). The HENRY top-level-vs-lane regression (lane dead since 7/31, 53 unconsumed, while top-level drains) is FOLLOW-UP #1, with Will.
-**D11 — Elapsed, unresolved**: AI-capex 8/04 checkpoint (§3.6) · the 8/24 WAL evaluable-session carry (§3.4) · ROUTING_COVERAGE_PROPOSAL header still "PROPOSAL, nothing executed" while Fix A (doctor #27) demonstrably shipped Will-approved 8/19 (stale status header, PAT-052) · OPENCLAW signoff §B/§C "awaiting Will" since 7/03 · PHONE Part A blocked on Will since 8/03.
+WALTER is a Utility desk: it owns no thesis and no falsification trigger of its own. The surfaces below are routing guards and fire records the scanner may read; none kills a WALTER view.
 
-**What is genuinely strong (the map should say so):** the tiered closeout is the fleet's most load-conscious; the PAT-113 encode (12(e)/(f) "steps of the regenerator, not content") is the reference implementation; delivery telemetry (route/delivery/kill + written_state defined against ORIGIN + doctor #16/#23) remains best-in-fleet; MEMORY promote-then-delete is real and pruned; the 8/18 unowned-domains census self-caught two of its own errors before they reached Will; the leg-3b proposal carries its own refutation above the fold; batch_manifest/10.5 states its own blind spot; qualified sub-labels + tombstoned step numbers show interface discipline other desks lack. **The defect mass is almost entirely CITATION-VINTAGE rot on a desk whose specs bump faster than any other (BCS v0.17→v0.20 in 11 days) — the guarded axis is clean; every defect lives on an axis no guard covers.**
+| Surface (file) | Kills / flips what | Stamp (in-content) | Fired-state form |
+|---|---|---|---|
+| `anchors/IRAN_WAR.md` | forces re-verify before any Iran-cluster dispatch; stale anchor means route with `anchor_unverified_as_of` (CLAUDE:29) | IRAN_WAR:13 "NEXT FULL RE-VERIFY ~2026-12-07 (stamp fixed 11/30)"; last sweep IRAN_WAR:3 "FULL SWEEP 2026-11-30T00:45Z" | new dated `> **FULL SWEEP …**` or `> **ADDENDUM …**` block at the top |
+| `registry/FALSIFICATION_FIRED_LOG.tsv` | record of RED-FT fires dispatched by WALTER; not current state (RED's registry is) | header line 3 "Last re-pull ATTEMPTED: 2026-11-06" | one TSV row per fire (6 rows; newest RED-FT-02 2026-10-19) |
+| `registry/REG_THRESHOLDS_FIRED_LOG.tsv` | record of REG-T fires; not current state | header line 3 "Last re-pull ATTEMPTED: 2026-11-05" | one TSV row per fire (4 rows; newest REG-T-04 2026-11-24) |
+| `design/FILTER_SPEC.md` review clock | v3 to v4 filter review | FILTER_SPEC:254 "a quarterly pulse (~Oct 4 2026)" | a new review doc; none found by my file-name search (section 7) |
+| `design/EVENT_WINDOW_STATE.md` | none: retired 2026-10-31, final state CLOSED | EVENT_WINDOW_STATE:3 | N/A |
 
-## 5. Do-not-touch quirks (future-editor hazards, consolidated)
+## 4. Deviations from standard
 
-1. **Step numbers and sub-labels are external API**: tombstones 5/7c/10 keep their numbers; sub-labels stay QUALIFIED (`12(e)`, `7e(a)`) — a bare grep already produced one false UNVERIFIED against a true claim (mine, 8/17).
-2. **Regenerated STATUS sections** (12(a) lead · 12(b) stale-agents · 12(c) FILTER POSTURE · 12(e) BOTTOM LINE): edit the SOURCE (REGISTRY, step 13 BEFORE 12(b)) or the regenerating step — content hand-placed here gets eaten (the 7/23 lesson, encoded at CLAUDE.md:120).
-3. **Deliberately-empty sections that must NOT be re-filled**: IRAN state in STATUS (pointer only, rotated 8/20 — a summary re-creates the 1-week-lag copy) · in-STATUS session rows (ZERO, "a derived copy rots") · NETWORK AWARENESS per-agent table (dropped 5/5).
-4. **Append-only / create-only**: `/BOARD/` · all TSV ledgers (0600) · handoff files (recipient moves to `processed/`; **a read-only spawned instance reading a handoff does NOT consume it** §3.5.2) · DEWEY handoffs move by `git mv` only · RESEARCH-INTAKE lane read-only (`pull --ff-only`); `phone_seen.json` on WALTER's side IS the Will-approved deviation — do not "fix" it back.
-5. **Shared-write / other-owner**: EVENT_WINDOW_STATE (BRENT co-writes) · LIAISON.md zones · RED's FALSIFICATION_TRIGGERS (**read by HEADER — schema went 8→12→15 cols**) · CREED THRESHOLDS FROZEN ("read; never edit") + CREED_T_FIRED_LOG ("never mirror") · MESSAGING rule 6b Will-gated (WALTER holds NO standing permission — 8/23 edit "must NOT be cited as precedent," own words) · ROUTING_TABLE has taken a DAEDALUS registration edit before (v0.17) — precedented under permission+idle, not free.
-6. **Self-exampling hazard**: BCS §3.2's fenced template uses real `##` headings (`## Kernel` etc.) — any `^## ` section map of BCS mis-parses (auto-memory `finding_a_file_that_examples_its_own_structure_is_ambiguous`).
-7. **Two-clocks-on-purpose**: TERRY falsifier (30d/n=1) vs override (90d/ratio/n≥10) — "do NOT harmonise" · REG-T-07 vs REG-T-02 bars "diverge DELIBERATELY, must NOT be reconciled."
-8. **The embedded auto-memory block in CLAUDE.md (L164-172) is the canonical home of 7 slugs** — deleting it loses them fleet-wide.
-9. `reconcile_delivery_log.py --apply` only AFTER push (reads origin); real orphans are reported and LEFT ALONE.
-10. `design/history/` citations are provenance-only, don't need to resolve; SIGNAL_INTAKE_TEMPLATE must NOT be archived (VIOLET/ORACLE cite the path).
+| Deviation | Verdict | Evidence |
+|---|---|---|
+| Charter commands are repository-root relative, but the root launch example starts a session in the desk directory | debt (declared, so a careful reader is safe; a bare run from the desk dir misses) | CLAUDE:11; root CLAUDE:15 |
+| `SESSION_LOG.md` is the rotation sink for STATUS and has no cap; 1,493,373 B | equivalent (not a boot read), but nothing measures it | CLAUDE:99, :101 |
+| LAST_COMPLETION, not STATUS, is the sole current duty and approval list | better: one duty home, STATUS links | CLAUDE:23; STATUS:37 |
+| Fire logs are fire-only and say so in the first line | equivalent: limits declared above the data | FALSIFICATION_FIRED_LOG:1, :9 |
+| Boot step IDs are stable, not execution order; retired steps keep their numbers | better: external citations survive | CLAUDE:11, :45, :50, :82 |
+| READS attestation dated 2026-12-01 sits one boot change behind (step 7j changed 12/02) | debt, owed: PROME DOCKET line 1386 due 2026-12-03 | READS.tsv:177; DOCKET:1386 |
+| About 64 MB of Trepp PDFs committed in `sources/` and `archive/sources/`; `.gitignore` has no `sources/` rule | debt (repository weight) | `.gitignore` lines 1-4; section 2 sizes |
+| Boot often PARTIAL at first pass and completed later in session (latest 12/02 13:38 boot PARTIAL) | equivalent: PARTIAL stated with exact gaps as the charter requires | STATUS:6; CLAUDE:13 |
+| Step 7e(h) title skim carries its own sunset: PROME drops it after December 14 if no card came from it | better: self-expiring rule | CLAUDE:64 |
 
-## 6. Maturity read (feeds FLEET_MAP — Utility class)
+Changed since the prior body: the charter cut (66,691 B to 26,730 B) moved rationale into BOOT_PROTOCOL; the push-authority conflict is closed (one rule, BCS §7).
 
-**L4 CONFIRMED, Cf H.** L0-L2 floor: trivially met. L3 (role rubric applied consistently): yes — the routing rubric is versioned, doctor-checked, and applied per-dispatch with audit rows. L4 (output consumed by others): proven by construction — 1,941 delivery rows, board_logs, consume telemetry. **L5 (clean closeouts, current): NOT YET — but the blocker has CHANGED.** The FLEET_MAP row's standing blocker (BOTTOM LINE regression) is **DISCHARGED**: present, regenerated by named step 12(e), guard encoded, sibling casualty (FILTER POSTURE) found-and-restored with the lesson written. The honest new blockers, in order: **(a) D1 push-authority two-bindings** — a desk cannot be L5 while its charter and its governing spec disagree about push authority and practice follows the loser; **(b) the D2 two-bindings mass** (8 in the governing file — each cheap, the class is the finding); **(c) D3 dead rotation handle** on the one capped surface. All three are self-serviceable in ≤1 Tier-2 except D1's Will word. Not blockers: D10 (consumption is the RECIPIENTS' half — PAT-028 ceiling note, per WALTER's own CONTRACT), D6 (by-design sink, wants a measure not a cap).
+## 5. Load-bearing context / DO NOT TOUCH
+
+| # | Item | Evidence |
+|---|---|---|
+| 1 | Step IDs and qualified sub-labels (`12(e)`, `7e(a)`) are cited from outside; retired steps 5, 7b, 7c, 7e(f), 10 keep their lines ("never revive by deleting this line") | CLAUDE:11, :51, :65, :93, :95 |
+| 2 | Closeout order is 13 before 12(b): REGISTRY refresh first, then NETWORK AWARENESS regenerates from it | CLAUDE:93, :97, :102 |
+| 3 | STATUS keeps exactly one `## BOTTOM LINE`; the doctor's `status_bottom_line` check reads that anchor | CLAUDE:100; doctor CHECKS list |
+| 4 | Rotation is verbatim to SESSION_LOG in the same commit; never summarize, never raise the cap | CLAUDE:101; STATUS:10-34 |
+| 5 | `BOARD/INDEX.md` is generated by `gen_board_index.py`; never hand-edit | CLAUDE:85 |
+| 6 | Recipient lanes are create-only; WALTER never touches a recipient's `processed/`; delivered is not consumed | CLAUDE:106, :109, :133 |
+| 7 | `reconcile_delivery_log.py --apply` runs only after publication (delivered is defined against origin) | CLAUDE:109 |
+| 8 | Research-Intake lane is read-only to WALTER; nothing pulls or writes it between scan start and mark | CLAUDE:56, :61 |
+| 9 | Threshold registries are read by HEADER NAME, never by position | CLAUDE:47 |
+| 10 | FLOOD_LINES rows are the owning desk's words; WALTER inserts unchanged | FLOOD_LINES:2 |
+| 11 | BCS §3.5.5 "TWO CLOCKS, DELIBERATELY UNHARMONISED — do not fix" (override 90d vs revert 30d) | BCS:227 |
+| 12 | BCS's fenced card template uses real `## ` headings (`## Kernel` at line 60): any `^## ` section map of BCS mis-parses | BCS:60-69 |
+| 13 | Rule 13 doorbell: IN-FLIGHT never doorbells, UNKNOWN is not DARK; MESSAGING rule 6b is read, never restated | CLAUDE:15, :138 |
+
+Old-profile items now dead: the EVENT_WINDOW_STATE shared-write item (file retired, CLAUDE:50); the `phone_seen.json` deviation (phone sweep retired, CLAUDE:65; no such file in `registry/`); "embedded auto-memory block is the canonical home of 7 slugs" (block now 4 bullets, no such claim, CLAUDE:115-120); the TERRY falsifier as a live armed gate (fired, revert executed 2026-08-26, BCS:199). Not re-verified: SIGNAL_INTAKE_TEMPLATE must not be archived (VIOLET and ORACLE still cite it, `git grep` at cutoff; the "must not" wording was not found in WALTER's files).
+
+## 6. Maturity snapshot
+
+Grade lives in `FLEET_MAP.tsv` (`grep -P '^WALTER\t'`); Utility ladder in DAEDALUS `OPERATIONS.md`.
+
+| Leg | What a grader reads |
+|---|---|
+| L0 charter | `CLAUDE.md` whole (138 lines) |
+| L1 current state | STATUS:2 Updated line and STATUS:4-8 BOTTOM LINE |
+| L2 records | `routed/route_log.tsv`, `routed/delivery_log.tsv`, `filtered/kill_log.tsv`; latest closeout receipt commit (`4fd424ecb3`) |
+| L3 rubric applied | BOARD card frontmatter (precedence, owners); `registry/CORRECTIONS.tsv` R1 rows; doctor `dispatch_frontmatter` and `action_line_rule` checks |
+| L4 consumed | recipients' `board_log.tsv` rows and owners' replies; `delivery_log.tsv` `written_state` |
+| L5 clean closeouts, current | LAST_COMPLETION:58 CLOSEOUT RECEIPT; `research/<dated>/BOOT-RECEIPT.md` (28 at cutoff); Tier 2 closeouts `1f4d992c03`, `d462abf6c1`; charter steps 7g to 7j and 12 to 16 |
+| L5 mechanical QC | N/A for class (ladder not re-read here) |
+
+## 7. Open questions / comprehension gaps
+
+- Did not read whole: BCS, CHECKLIST, ROUTING_TABLE, ROUTING_OVERLAYS, THRESHOLD_SCAN, BOOT_PROTOCOL, SIGNAL_FORMAT_SPEC, CARVEOUTS. Their contents are described from charter citations only.
+- FILTER v4 review: the clock at FILTER_SPEC:254 elapsed about 2026-10-04; I found no v4 review file by name, but did not search research folders by content. Unverified either way.
+- READS attestation: DOCKET:1386 says `reads_check.py` reads UNKNOWN for WALTER; I did not run it (rule: no scripts).
+- Did not verify the doctor's run state, delivery counts (reader A's 155/155 is from commit `4fd424ecb3` subject only), or doorbell row counts.
+- SESSION_LOG growth rate and whether any tool measures it: not checked beyond the charter.
+- `outbox/` 62 top-level files: not read; how many REQ packets are unresolved past 14 days (step 9 alarm) is unknown.
+- `handoff_BRENT/`, `handoff_RED/` relics still tracked; disposition not read.
+- STATUS lines over about 600 characters were read only that far.
+- Root CLAUDE:87 still lists WALTER as an auto-push exception per BCS §7, while BCS §7 now says WALTER pushes at every closeout "as other desks do". Consistent in effect; the root clause may be redundant (Will-gated text).
