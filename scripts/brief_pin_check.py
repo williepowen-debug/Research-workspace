@@ -178,6 +178,8 @@ def check_desk(root, desk):
                 if is_anc:   # count by ancestry, never by position in a date-ordered log (independent read #2, row 6)
                     n_at = git(root, "rev-list", "--count", f"{full}..{s_at_b}", "--", rel_s)
                     rel = f"is {n_at} STATUS commit(s) older"
+                elif not full:   # the owner's pin names no STATUS commit at all (row 6 re-read 2026-12-02, case 6)
+                    rel = "is not a commit that touched STATUS"
                 else:
                     rel = "is not an ancestor of it (another line of history)"
                 return "STALE-AT-COMMIT", (f"brief commit {b[:9]} was made when STATUS HEAD was {s_at_b[:9]}, but "
