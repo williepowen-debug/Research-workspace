@@ -1,0 +1,64 @@
+section	claim	path	line	quote
+1	Domain is whole-state Florida	AGENTS/CORAL/CLAUDE.md	11	You own Florida — comprehensively.
+1	Core thesis named The Coral Bleaching	AGENTS/CORAL/CLAUDE.md	13	**Core thesis: "The Coral Bleaching."**
+1	Overlap with MARCO is intentional	AGENTS/CORAL/CLAUDE.md	17	Overlap with MARCO is intentional, not a bug.
+1	Roster row for CORAL	PROME/ROSTER.md	77	| CORAL | Florida (whole-state, 10 pillars) | 23 |
+1	AEOLUS boundary: CORAL FL-canonical	PROME/ROSTER.md	113	CORAL FL-canonical, reconcile-to-one-number
+1	Thesis split: bank transmission not confirmed	AGENTS/CORAL/STATUS.md	12	bank-loss transmission NOT confirmed
+1	Last session launched by PROME prome-54	AGENTS/CORAL/STATUS.md	4	coral-2026-11-29-sunday-night**, PROME prome-54 launch
+1	Declared flat 2026-09-28	AGENTS/CORAL/TRADE.md	3	DECLARED FLAT — 2026-09-28. No position, by design.
+2	STATUS size	AGENTS/CORAL/STATUS.md	0	BYTES=30720
+2	MEMORY size	AGENTS/CORAL/MEMORY.md	0	BYTES=30669
+2	CALENDAR size	AGENTS/CORAL/CALENDAR.md	0	BYTES=29356
+2	STATUS_DETAIL size	AGENTS/CORAL/STATUS_DETAIL.md	0	BYTES=479915
+2	Charter size	AGENTS/CORAL/CLAUDE.md	0	BYTES=29906
+2	THESIS size	AGENTS/CORAL/thesis/THESIS.md	0	BYTES=21891
+2	STATUS_DETAIL is not a boot read	AGENTS/CORAL/CLAUDE.md	32	are NOT boot reads — do NOT read either whole.
+2	KB last row ML-CORAL-217	AGENTS/CORAL/workbook/KB.tsv	218	Small items 11/28-29 and a method fact
+2	boot.py is a situational card	AGENTS/CORAL/scripts/boot.py	3	CORAL Boot Sequence — Florida situational card
+3	Decision rule middle band amended WQ-691	AGENTS/CORAL/thesis/THESIS.md	102	any score from 2 up to but below 4 MET ⇒ HOLD 🟠
+3	Bank-upgrade rail	AGENTS/CORAL/thesis/THESIS.md	67	at least **two FL-exposed banks** show synchronized deterioration
+3	MSI amended letter strict above	AGENTS/CORAL/STATUS.md	81	**"Above" is strict:** MSI > 6.00 (6.00 is not above).
+3	MSI band 5.90-6.00	AGENTS/CORAL/STATUS.md	85	**5.90–6.00 is a policy buffer.**
+3	GATES row is a pointer	AGENTS/CORAL/STATUS.md	66	`GATE-CORAL-MSI-01` is a POINTER — on disagreement, this surface wins
+3	CORAL-02 resolved FALSE	AGENTS/CORAL/STATUS.md	32	CORAL-02 FALSE — financed condo −8.34% vs SF −12.43%
+3	Predictions ledger header	AGENTS/CORAL/workbook/PREDICTIONS.tsv	1	Resolution_Criteria
+3	CORAL-01 registered 2026-11-06	AGENTS/CORAL/workbook/PREDICTIONS.tsv	2	Cape Coral prints above 6.00 on the Parcl Motivated Seller Index
+3	Small items logged combo theme	AGENTS/CORAL/CLAUDE.md	50	`combo:<theme>` first in Tags
+3b	Last and next falsify grade stamp	AGENTS/CORAL/thesis/THESIS.md	4	Last falsify grade: 2026-11-15 (graded 11/16, 1.5 of 6
+3b	Grade of record 11/15 run one day late	AGENTS/CORAL/thesis/THESIS.md	122	graded Mon 2026-11-16 11:3x ET, ONE DAY LATE
+3b	Score line form	AGENTS/CORAL/thesis/THESIS.md	133	**SCORE: 1.5 of 6 (unchanged from 8/23) ⇒ 🟠 HOLDS.
+3b	Next MSI reading stamp	AGENTS/CORAL/STATUS.md	89	**Next reading #17 by 2026-12-03.**
+3b	Fire-time registration four fields	AGENTS/CORAL/thesis/THESIS.md	94	`gate_id` · `condition` · `consequence` · `consumed_by`
+3b	TRADE re-arm packets TERRY and REGINALD	AGENTS/CORAL/TRADE.md	12	Bank rail MET → CORAL packets TERRY + REGINALD
+3b	CHANGELOG latest entry	AGENTS/CORAL/thesis/CHANGELOG.md	8	## 2026-11-16 (latest) — Decision-rule band amended
+3b	Bank rail not met not armed	AGENTS/CORAL/STATUS.md	60	**Rail NOT met, NOT armed**
+4	Forward log FROZEN	AGENTS/CORAL/workbook/FL_Forward_Log.md	3	**FROZEN 2026-10-29 — not maintained; `CALENDAR.md` is the live forward calendar
+4	Charter still routes catalysts to forward log	AGENTS/CORAL/CLAUDE.md	62	dated catalysts → `workbook/FL_Forward_Log.md`
+4	Charter FILES lists forward log as live	AGENTS/CORAL/CLAUDE.md	239	Upcoming dated catalysts; passed events archived.
+4	Line cap not byte cap	AGENTS/CORAL/CLAUDE.md	60	Keep under 250 lines
+4	Do not process inbox on normal spawns	AGENTS/CORAL/CLAUDE.md	82	Do NOT process inbox on normal spawns.
+4	Only READS row naming CORAL is REGINALD's	PROME/registry/READS.tsv	484	Conditional relevant-peer read; existing read, no launch
+4	Stale MARCO reconcile line	AGENTS/CORAL/STATUS.md	129	Months supply Sep condo 7.7 / SF 4.4 (CORAL) vs MARCO's Aug pair 7.7 / 4.3
+4	Dashboard October condo months supply	AGENTS/CORAL/STATUS.md	27	**8.0 mo (Oct; 9.3 a year ago)**
+4	MARCO carries October 8.0 citing CORAL	AGENTS/MARCO/STATUS.md	27	CORAL's canonical cell, read 11/25
+4	STATUS file map	AGENTS/CORAL/STATUS.md	6	**`TRADE.md`** = FLAT (9/28)
+4	CALENDAR stamp chain	AGENTS/CORAL/CALENDAR.md	3	**Last refreshed 2026-11-29 22:5x ET**
+5	8/23 letter stays verbatim	AGENTS/CORAL/STATUS.md	78	the 8/23 letter above stays verbatim as the record
+5	9/13 stand-down stands	AGENTS/CORAL/STATUS.md	94	**(c) The 9/13 stand-down STANDS**
+5	Criteria frozen	AGENTS/CORAL/thesis/THESIS.md	88	**The criteria below are FROZEN as written.
+5	No rewording at grading time	AGENTS/CORAL/thesis/THESIS.md	104	No criterion may be reworded, split or merged at grading time.
+5	State vs provenance canon	AGENTS/CORAL/CLAUDE.md	33	**STATUS is canonical for STATE; `STATUS_DETAIL.md` is canonical
+5	MSI-01 went 31 days unregistered	AGENTS/CORAL/thesis/THESIS.md	97	went 31 DAYS UNREGISTERED
+5	WALTER consume via git mv	AGENTS/CORAL/CLAUDE.md	48	then `git mv` the file to `AGENTS/CORAL/inbox/WALTER/processed/`
+5	GRID frozen	AGENTS/CORAL/GRID_PER_METRO.md	3	**FROZEN 2026-11-29 — not maintained
+5	CLUSTER frozen	AGENTS/CORAL/CLUSTER_FL_BANK_LEG.md	3	**FROZEN 2026-11-29 — not maintained
+5	Spinout record in git history	AGENTS/CORAL/CLAUDE.md	5	`1cb18fbc3^:AGENTS/CORAL/archive/CORAL_SPINOUT_2026-06-19.md`
+5	Mix label on condo median	AGENTS/CORAL/STATUS.md	23	Condo/TH median (**mix**)
+5	Amendment 3 passed unofficial, certification unconfirmed	AGENTS/CORAL/STATUS.md	56	certification (scheduled 11/17) NOT CONFIRMED
+5	Migration same-vintage −37.0%	AGENTS/CORAL/STATUS.md	50	**+178,674, −37.0% same-vintage**
+7	Ocala row three routes dead	AGENTS/CORAL/STATUS.md	108	next route FloridaCommerce LMS
+7	Amendment 3 certification state site blocked	AGENTS/CORAL/STATUS.md	120	certification count (state site blocked)
+6	NEXUS CROSS-DOMAIN section	AGENTS/CORAL/NEXUS_BRIEF.md	92	## CROSS-DOMAIN
+6	BOTTOM LINE body (section at line 133)	AGENTS/CORAL/STATUS.md	135	the St. Johns broke its 2022 records at Sanford and DeLand
+2	board_log v0.2 header rule	AGENTS/CORAL/CLAUDE.md	47	create it with the v0.2 header
