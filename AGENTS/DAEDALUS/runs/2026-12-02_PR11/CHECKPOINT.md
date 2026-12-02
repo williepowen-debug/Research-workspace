@@ -26,13 +26,13 @@
 
 | Reader | Cohort | State |
 |---|---|---|
-| A | PROME, WALTER, ORACLE, DEWEY | launched 16:00 ET |
-| B | TERRY, RED, NEXUS, HENRY, LABOR, CARL | launched 16:00 ET |
-| C1 | REGINALD, LIQUID, BROCK, GIBBS, OZK | not launched |
-| C2 | WAL, FLG, CREED, SHADE | not launched |
-| D1 | VIOLET, BRENT, SAM, BOND, ZHAO | not launched |
-| D2 | HANS, VULCAN, WATT, MIDAS, FERT | not launched |
-| E | CYPHER, FALCON, HAWK, OSPREY, YURI, ISHM | not launched |
+| A | PROME, WALTER, ORACLE, DEWEY | DELIVERED by 16:11 ET, `reader_A.md` 33,787 B, ends `END OF REPORT`; helper ended. Verdicts as delivered: all four retain (PROME L4 / M, WALTER L4 / H, ORACLE L4 / H, DEWEY L4 / M) |
+| B | TERRY, RED, NEXUS, HENRY, LABOR, CARL | DELIVERED 16:07 ET, `reader_B.md` 39,604 B, ends `END OF REPORT`; helper ended. Verdicts as delivered (not yet verified at the artifact): TERRY, RED, NEXUS, LABOR retain; HENRY retain L4; CARL raise to L5 / M proposed |
+| C1 | REGINALD, LIQUID, BROCK, GIBBS, OZK | DELIVERED by 16:18 ET, `reader_C1.md` 37,244 B, ends `END OF REPORT`; helper ended. As delivered: REGINALD, LIQUID, BROCK, OZK retain L4 / H; GIBBS retain L2, Conf M to H proposed |
+| C2 | WAL, FLG, CREED, SHADE | DELIVERED by 16:18 ET, `reader_C2.md` 36,599 B, ends `END OF REPORT`; helper ended. As delivered: WAL L4 / M, FLG L4 / M, CREED L4 / H retain; SHADE raise L3 / H to L4 / M proposed |
+| D1 | VIOLET, BRENT, SAM, BOND, ZHAO | launched 16:16 ET |
+| D2 | HANS, VULCAN, WATT, MIDAS, FERT | launched 16:18 ET |
+| E | CYPHER, FALCON, HAWK, OSPREY, YURI, ISHM | launched 16:18 ET |
 | F | OTTO, CORAL, MARCO, AEOLUS, HOMER, CRUISE | not launched |
 
 **Memory rule (PROME 16:01 ET):** each helper is its own process of about 350 MB on a 10.9 GB machine with nine desks live. At most three helpers at once; `free -m` available at or above 2,500 MB before each launch; end each helper when it delivers.
