@@ -26,7 +26,7 @@ Auto-industry **fraud & stress** — Market class, **Tier-2** spawn-on-need. Two
 | `CLAUDE.md` (558 ln) | edited 9/2 (the SIGNALS.md correction) — ⚠️ **both version stamps untouched since June**, F-2 |
 | `thesis/PREDICTIONS.tsv` | **20 rows, 11 OPEN, 0 overdue.** ⚠️ lives at `thesis/`, **not** `workbook/` — my own map row cited a bare "PREDICTIONS.tsv:6" and I tripped on it this pass |
 | `workbook/` | PANEL_10D (137 rows, `collection_period` 137/137 zero blanks) · KB · VX (partial-FROZEN) · FLOW · ML · SHELF_ACTIVITY (**FROZEN + EVENT-DRIVEN 9/2**) · ABS_ISSUANCE · EXTENSION_PROXY · CROSS_AGENT_LOG · VX_HISTORY |
-| `scripts/` | boot · predictions_due · catalyst_countdown · panel_10d (35 KB) · severity_divergence · shelf_halt_monitor · backfill_collection_period · 2 declared stubs |
+| `scripts/` | boot · predictions_due · catalyst_countdown · panel_10d (35 KB) · severity_divergence · shelf_halt_monitor *(cell corrected 2026-12-01: `backfill_collection_period.py` archived by OTTO dabbfdecda; the 2 stubs archived 2026-10-14; SHELF_ACTIVITY is FROZEN only, the probe writes to a dated research path since 41fa36de49; rest of this profile is its dated body, whole refresh owed)* |
 | 3-log taxonomy | `CHANGELOG` analytical · `MAINTENANCE` structural · `STALE_PUNCHLIST` forward — ⚠️ the punchlist is itself stale, F-3 |
 
 ## 3. Per-dimension — unchanged in form
