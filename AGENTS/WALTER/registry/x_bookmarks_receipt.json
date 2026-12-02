@@ -1,55 +1,144 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-02T18:47:01Z",
-  "items": 8,
+  "checked_at": "2026-12-02T20:20:33Z",
+  "items": 30,
   "scan": {
-    "checked_at": "2026-12-02T18:41:36Z",
-    "head_checked_at": "2026-12-02T18:41:35Z",
+    "checked_at": "2026-12-02T20:15:04Z",
+    "head_checked_at": "2026-12-02T20:15:04Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 8
+    "fully_read": 30
   },
   "dispositions": {
-    "FOLD": 3,
-    "DISPATCH": 4,
-    "DUP": 1
+    "DISPATCH": 6,
+    "FOLD": 18,
+    "NO-ACTION": 3,
+    "DUP": 3
   },
   "follow_ups": [
     {
-      "id": "2127953282123333760",
-      "ref": "BOARD/SIG-W-20261202-025-Small-items-Dec-2-afternoon-bookmarks-Houston-office-27pct-vacancy-spec-building-former-Big-Lots-Collins-NY-auction-SPX-bounce-stat-n3-ON-RRP-0.876B-SRF-repeat-of-014.md"
+      "id": "2128212233544958160",
+      "ref": "BOARD/SIG-W-20261202-030-Warren-and-Wyden-letter-to-Huang-Dec-2-why-Nvidia-stopped-reporting-Singapore-billed-sales-23.7B-18pct-of-FY2025-revenue-after-Megaspeed-probe-asks-tax-filings-and-criminal-probe-status-reply-by-Dec-14-VULCAN.md"
     },
     {
-      "id": "2128193927010455720",
-      "ref": "BOARD/SIG-W-20261202-022-Follow-up-to-20261201-007-NSA-tells-security-system-owners-and-vendors-to-move-to-post-quantum-now-citing-unnamed-AI-company-disclosures-agencies-say-no-immediate-widespread-threat-CYPHER.md"
+      "id": "2128104377785131147",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
     },
     {
-      "id": "2128143933033369776",
-      "ref": "BOARD/SIG-W-20261202-023-BRED-Banque-Populaire-BPCE-cyberattack-Dec-1-data-leak-website-and-app-suspended-to-block-fraudulent-transfers-no-financial-impact-found-CNIL-notified-CYPHER-HANS.md"
+      "id": "2127903318035104003",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
     },
     {
-      "id": "2127892804907028906",
-      "ref": "BOARD/SIG-W-20261202-014-Small-items-Dec-2-morning-lane-and-Will-bookmarks-SOFR-first-2026-prints-above-4pct-confirmed-repo-3-day-98.83B-largest-of-2026-VIX-6-day-minus-46pct-MBA-apps-minus-3.6pct-Car-Mart-suspension-flood-check-unchanged.md"
+      "id": "2128207248837247468",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
     },
     {
-      "id": "2128168608832291256",
-      "ref": "BOARD/SIG-W-20261202-022-Follow-up-to-20261201-007-NSA-tells-security-system-owners-and-vendors-to-move-to-post-quantum-now-citing-unnamed-AI-company-disclosures-agencies-say-no-immediate-widespread-threat-CYPHER.md"
+      "id": "2127995417904152890",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
     },
     {
-      "id": "2128149999997591741",
-      "ref": "BOARD/SIG-W-20261202-025-Small-items-Dec-2-afternoon-bookmarks-Houston-office-27pct-vacancy-spec-building-former-Big-Lots-Collins-NY-auction-SPX-bounce-stat-n3-ON-RRP-0.876B-SRF-repeat-of-014.md"
+      "id": "2128203104655131058",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
     },
     {
-      "id": "2127937186938921312",
-      "ref": "BOARD/SIG-W-20261202-025-Small-items-Dec-2-afternoon-bookmarks-Houston-office-27pct-vacancy-spec-building-former-Big-Lots-Collins-NY-auction-SPX-bounce-stat-n3-ON-RRP-0.876B-SRF-repeat-of-014.md"
+      "id": "2128181101281562710",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
     },
     {
-      "id": "2128137108913308007",
-      "ref": "BOARD/SIG-W-20261202-024-Amazon-prices-13B-0.75pct-convertible-notes-due-2030-conversion-about-341-dollars-30pct-premium-capped-call-at-525-Rule-144A-first-Amazon-convert-since-2000-general-corporate-purposes-LIQUID-VULCAN.md"
+      "id": "2128203162331038105",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
+    },
+    {
+      "id": "2128147597894328768",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
+    },
+    {
+      "id": "2128050679461933491",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
+    },
+    {
+      "id": "2128097157072707793",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
+    },
+    {
+      "id": "2128208069364719981",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
+    },
+    {
+      "id": "2127871401403248685",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
+    },
+    {
+      "id": "2127757672891974102",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
+    },
+    {
+      "id": "2127838928472310027",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
+    },
+    {
+      "id": "2127959483410231382",
+      "ref": "BOARD/SIG-W-20261202-019-Meeks-says-Huang-told-House-the-White-House-solicited-a-ballroom-donation-Nvidia-gave-25M-H200-China-approval-followed-within-months-lawmaker-account-no-transcript-VULCAN.md"
+    },
+    {
+      "id": "2128141119741419637",
+      "ref": "BOARD/SIG-W-20261202-019-Meeks-says-Huang-told-House-the-White-House-solicited-a-ballroom-donation-Nvidia-gave-25M-H200-China-approval-followed-within-months-lawmaker-account-no-transcript-VULCAN.md"
+    },
+    {
+      "id": "2128202493964484640",
+      "ref": "BOARD/SIG-W-20261202-029-Outages-Dec-2-Wells-Fargo-online-login-and-transfers-from-about-11-45-ET-no-statement-no-cause-GitHub-Actions-Webhooks-database-cause-Keeper-vault-API-errors-no-attack-attributed-CYPHER.md"
+    },
+    {
+      "id": "2127871324877922674",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
+    },
+    {
+      "id": "2128203367717667129",
+      "ref": "BOARD/SIG-W-20261202-027-US-embassies-Kuwait-and-Bahrain-security-alerts-Dec-2-hostilities-may-escalate-rapidly-Saudi-alert-text-unread-Saudi-ordered-departure-is-Oct-21-Trump-quote-is-Dec-1-card-042-FALCON-BRENT.md"
+    },
+    {
+      "id": "2128189956753363132",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
+    },
+    {
+      "id": "2128203043338621249",
+      "ref": "BOARD/SIG-W-20261202-029-Outages-Dec-2-Wells-Fargo-online-login-and-transfers-from-about-11-45-ET-no-statement-no-cause-GitHub-Actions-Webhooks-database-cause-Keeper-vault-API-errors-no-attack-attributed-CYPHER.md"
+    },
+    {
+      "id": "2128187449218421166",
+      "ref": "BOARD/SIG-W-20261202-017-EIA-WPSR-week-Nov-27-Cushing-25.023M-minus-0.59-above-20M-line-commercial-crude-plus-3.29M-SPR-minus-3.01M-to-270.5M-distillate-106.8-BRENT-graded-BRT-31-NO-VERDICT.md"
+    },
+    {
+      "id": "2128198219532234964",
+      "ref": "BOARD/SIG-W-20261202-029-Outages-Dec-2-Wells-Fargo-online-login-and-transfers-from-about-11-45-ET-no-statement-no-cause-GitHub-Actions-Webhooks-database-cause-Keeper-vault-API-errors-no-attack-attributed-CYPHER.md"
+    },
+    {
+      "id": "2127892630398959733",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
+    },
+    {
+      "id": "2128147507527946623",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
+    },
+    {
+      "id": "2128102607210283108",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
+    },
+    {
+      "id": "2128172346381099467",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
+    },
+    {
+      "id": "2128173642777522643",
+      "ref": "BOARD/SIG-W-20261202-027-US-embassies-Kuwait-and-Bahrain-security-alerts-Dec-2-hostilities-may-escalate-rapidly-Saudi-alert-text-unread-Saudi-ordered-departure-is-Oct-21-Trump-quote-is-Dec-1-card-042-FALCON-BRENT.md"
+    },
+    {
+      "id": "2128187077783077117",
+      "ref": "BOARD/SIG-W-20261202-031-Small-items-Dec-2-afternoon-bookmarks-Reuters-poll-93-of-93-see-Fed-hike-Dec-9-OMFIF-central-bank-payments-survey-BPI-stablecoin-capital-letter-Reventure-demand-0.7-MBA-apps-minus-3.6-SPR-repeat-of-017.md"
     }
   ],
   "requests": []
