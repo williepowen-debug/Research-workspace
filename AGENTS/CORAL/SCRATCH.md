@@ -1,6 +1,6 @@
 # CORAL — SCRATCH (ephemeral session handoff)
 
-**Session:** 2026-12-02 (Wed) 16:54 → 17:10 ET (memo commit 00bd017a5a; times corrected at 17:11 ET from `date` and commit times after PROME flagged narrative stamps 17:2x–17:50) — **coral-2026-12-02-evening** (cross-session name `coral-fb`), PROME prome-99 brief on Will's word 16:51 ET, launched from Will's launcher. Opus 5.5 in Claude Code. Boot: root CLAUDE.md, AGENTS.md, USER.md, CORAL CLAUDE.md, docs/GIT_WORKTREE_PROCEDURES.md, PROME/COMPLETION_SPEC.md (late, before the memo) whole; STATUS, SCRATCH, LESSONS, MEMORY whole; CALENDAR December rows; **THESIS head only (not whole)**; boot.py `--quick`; corrections check rc 0. Pull: local 0 behind origin; `git pull --rebase` refused on DAEDALUS's dirty file (theirs, left alone). Fetches `research-bot/1.0`.
+**Session:** 2026-12-02 (Wed) 16:54 → 18:34 ET closeout on Will's 18:32 ET word via PROME (first memo commit 00bd017a5a; times corrected at 17:11 ET from `date` and commit times after PROME flagged narrative stamps 17:2x–17:50) — **coral-2026-12-02-evening** (cross-session name `coral-fb`), PROME prome-99 brief on Will's word 16:51 ET, launched from Will's launcher. Opus 5.5 in Claude Code. Boot: root CLAUDE.md, AGENTS.md, USER.md, CORAL CLAUDE.md, docs/GIT_WORKTREE_PROCEDURES.md, PROME/COMPLETION_SPEC.md (late, before the memo) whole; STATUS, SCRATCH, LESSONS, MEMORY whole; CALENDAR December rows; **THESIS head only (not whole)**; boot.py `--quick`; corrections check rc 0. Pull: local 0 behind origin; `git pull --rebase` refused on DAEDALUS's dirty file (theirs, left alone). Fetches `research-bot/1.0`.
 **Previous:** 2026-11-29 night, coral-2026-11-29-sunday-night.
 
 ## CHANGES SINCE 11/29 (what the world did)
@@ -38,4 +38,4 @@
 
 ## MAIL STATE
 
-`inbox/` top-level: empty · `inbox/WALTER/`: empty at 16:59 ET · outbound: WALTER, DAEDALUS, MARCO, TERRY (committed 4029ccf9f1), PROME memo.
+`inbox/` top-level: empty · `inbox/WALTER/`: empty at 16:59 ET (re-checked at closeout: empty) · outbound tonight: WALTER, DAEDALUS, MARCO, TERRY (4029ccf9f1); AEOLUS (e335dee960); REGINALD, DEWEY (27aa5d94d0, answers due 12/09); PROME memos ×4 (evening, flood sizing, condo-window test, lender scoping), all consumed by PROME. Flags to PROME: orphans `memory/auto/feedback_close_finished_subagent_panes.md` (17:0x) and `AGENTS/FALCON/domain/FRESH_LEG_BASELINE.md` (closeout), not CORAL's. `workbook/FL_ENROLLMENT.tsv` reads STALE +66d: event-driven, waiting on FLDOE Survey 2 (header says so); left as is.

@@ -1,7 +1,7 @@
 # CORAL — Florida Real Estate Stress Monitor
 ## Comprehensive Florida Agent | 10 pillars (real estate · insurance · banks · migration · tourism · fiscal · labor · climate)
 
-**Last Updated:** 2026-12-02 17:09 ET (Wed, **coral-2026-12-02-evening**, PROME prome-99 brief on Will's word 16:51 ET; inbox 20 of 20): St. Johns still above its 2022 records, no line reached; **first FEMA household registrations 11,631, $10,500 paid**; NWS dropped Sanford's apartment rows; **MSI #17 2-of-5**; flood-line rows sent to WALTER. **No colour, gate or grade moved.** Detail in the flood and MSI rows; evidence § AS; prior header → § AS0.
+**Last Updated:** 2026-12-02 18:33 ET (Wed, **coral-2026-12-02-evening**, closeout on Will's 18:32 ET word via PROME). Prior header (17:09) → STATUS_DETAIL § AS0. Evening adds: flood damage ESTIMATE ~$0.4B ($0.15–1.3B, § AS5); flood event ledger `workbook/FLOOD_EVENTS.tsv`; condo-window test and lender scoping (`research/2026-12-02_*`); 12/10 lender session. No colour, gate, grade or card moved.
 
 **File map:** **`STATUS.md`** = state, colours, levels, owed actions (boot-read whole) · **`STATUS_DETAIL.md`** = evidence, sources, vintages + rotated blocks verbatim (latest § AA0) · **`archive/STATUS_SESSIONS_20260721-20260823.md`** = 7/17→8/23 narrative. **State disagreement ⇒ this file wins; provenance ⇒ `STATUS_DETAIL.md` wins; either is a defect.** · **`TRADE.md`** = FLAT (9/28) · **`tools/bkcy/`** = bankruptcy instrument.
 
