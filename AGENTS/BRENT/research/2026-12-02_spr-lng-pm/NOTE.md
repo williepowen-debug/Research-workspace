@@ -84,6 +84,14 @@ Session brent-2026-12-02-e3db6429 (Claude Code, Opus 5.5, desktop), Will-opened,
 - **SPR:** no new DOE action today. Both DOE listings (`/ceser/` and the newer `/hgeo/opr/`) show the newest SPR item as the 10/29 award; the newsroom's newest item is a 12/01 LNG export approval. The "additional emergency exchange" releases found by search date from April. "Pulled from again today" matches the EIA weekly released today (week 11/27: −3.007M to 270.458M, graded this morning), i.e. the ongoing delivery of the October award. Already encountered.
 - **China:** partly encountered. Restocking was logged on combo:paper-physical-gap on 11/17 and 11/27, and the '5th day' X claim on WALTER 031. New today: November import estimates (11.04–11.4 mb/d seaborne; Russell 12.43 total, about 1.88 mb/d to stockpiles) and Vortexa's ~150M-barrel crisis drawdown (search summaries, secondary). Logged on combo:paper-physical-gap; moves nothing.
 
+## 5. Base case, oil in general (Will's question, 17:0x EST; unscored)
+
+- **Curve [EST vendor daily closes 12/02]:** Brent BZG27 95.81 · BZM27 86.76 · BZZ27 79.96; WTI CLF27 87.48 · CLZ27 74.34. The market's own base case is a fade of about 16% in Brent over 2027 (a Phase-2 path).
+- **BRENT base case:** Phase 1 (route premium) persists through at least Q1 2027. Hormuz is not normalised, the US says it is not seeking a deal, OPEC+ is parked to 6 June 2027, and spare capacity is about nil. The fade comes later and softer than the curve prices, because two buyers sit under the 2027 market: SPR exchange returns (more than 216M barrels) and China restocking (about 150M barrels of room, per Vortexa). Rough three-month odds, low confidence: about 40% Brent front stays above the curve's path, about 40% it tracks the curve (high $80s by end-February), about 20% a deal or Hormuz normalisation takes it to about $80.
+- **Alternatives:** up, a confirmed Gulf loss ($100+, fast, buffers thin); down, a deal or ceasefire with flows recovering (the premium collapses toward the back of the curve).
+- **What changes it:** an Aramco volume; a named laden hull lost; a US-Iran deal; measured Gulf exports (none available, the biggest gap).
+- USO detail: `USO/TRACKER.md` § Dated base case 2026-12-02.
+
 ## Sources read this session
 - energy.gov petroleum-reserves listing; DOE 10/29 award; DOE 10/23 Phillips 66 exchange; DOE 9/29 RFP (curl, honest client string, HTTP 200)
 - EIA `LeafHandler.ashx?n=PET&s=WCSSTUS1&f=W` (HTTP 200)
