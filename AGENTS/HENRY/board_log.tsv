@@ -1129,3 +1129,5 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-02T15:22:08-05:00	SIG-W-20261202-026	info-only	INBOX_WALTER	SRF 12/2 day $2.604B vs $34.01B 12/1; month-end draw faded. LIQUID grades its calendar line.
 2026-12-02T15:22:08-05:00	SIG-W-20261202-030	info-only	INBOX_WALTER	Warren/Wyden letter to Huang on Singapore-billed sales; reply by 12/14. VULCAN owns.
 2026-12-02T15:22:08-05:00	SIG-W-20261202-031	acted	INBOX_WALTER	Logged item 1 (Reuters poll 93/93 Dec 9 hike) as KB ML-HEN-283, HEN-63 not re-marked; item 6 (MBA apps, X only) as ML-HEN-284. Rest owned elsewhere.
+2026-12-02T17:30:05-05:00	SIG-W-20261202-033	info-only	INBOX_WALTER	BRENT correction of 031 item 13 and 028: HENRY logged neither line (KB, STATUS, NEXUS_BRIEF grep 0), so nothing to replace.
+2026-12-02T17:30:05-05:00	SIG-W-20261202-040	acted	INBOX_WALTER	Item 3 Dragosch excess-liquidity chart logged as KB ML-HEN-286 (strategist indicator, undefined; moves nothing). Items 1-2 BRENT, 4-5 repeats.
