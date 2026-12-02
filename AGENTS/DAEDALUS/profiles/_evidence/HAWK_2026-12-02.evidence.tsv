@@ -1,0 +1,66 @@
+section	claim	path	line	quote
+1	Domain is cross-war synthesis plus dormant book	AGENTS/HAWK/CLAUDE.md	3	Cross-war geopolitical synthesis + dormant geopolitical portfolio
+1	Canonical decoupling home is FLOW-HAWK-19	AGENTS/HAWK/CLAUDE.md	4	canonical home `workbook/FLOW.tsv` FLOW-HAWK-19
+1	Reconcile by belligerent dyad	AGENTS/HAWK/CLAUDE.md	29	Reconcile by belligerent dyad, not merely by agent-theater
+1	No trade book by charter	AGENTS/HAWK/CLAUDE.md	18	HAWK holds no trade book (unchanged from pre-split).
+1	Acute theater signals go sibling to BRENT direct	AGENTS/HAWK/CLAUDE.md	133	OSPREY's and FALCON's own right to send direct to BRENT
+1	Roster row for HAWK	PROME/ROSTER.md	71	Geopolitical synthesis (cross-war reconciliation, oil-decoupling thesis
+1	Network edge OSPREY to HAWK	AGENTS/_NETWORK.md	115	OSPREY -->|Russia theater read| HAWK
+1	Network edge HAWK to BRENT	AGENTS/_NETWORK.md	119	HAWK -->|reconciled geopol oil-risk read| BRENT
+1	Network edge HAWK to VULCAN	AGENTS/_NETWORK.md	150	HAWK -->|Taiwan chip chokepoint| VULCAN
+1	Network edge WALTER to HAWK	AGENTS/_NETWORK.md	184	WALTER -->|routed signals| HAWK
+1	STATUS header dated December 1	AGENTS/HAWK/STATUS.md	3	**Updated:** December 1, 2026 (Tue; block written from 00:03 ET
+1	December 2 block cut short by machine switch	AGENTS/HAWK/STATUS.md	5	PROME wake D:L1355, cut short by the machine switch
+1	Closeout items not done	AGENTS/HAWK/STATUS.md	13	**Not done (machine switch):** derived-freshness record
+2	Charter size	AGENTS/HAWK/CLAUDE.md	0	BYTES=18683
+2	STATUS size	AGENTS/HAWK/STATUS.md	0	BYTES=21202
+2	FALSIFICATION size	AGENTS/HAWK/thesis/FALSIFICATION.md	0	BYTES=43377
+2	PREDICTIONS size	AGENTS/HAWK/thesis/PREDICTIONS.tsv	0	BYTES=103699
+2	LESSONS size	AGENTS/HAWK/LESSONS.md	0	BYTES=10116
+2	FILES.md size	AGENTS/HAWK/FILES.md	0	BYTES=26951
+2	KB size	AGENTS/HAWK/workbook/KB.tsv	0	BYTES=587754
+2	VX size	AGENTS/HAWK/workbook/VX.tsv	0	BYTES=90624
+2	FLOW size	AGENTS/HAWK/workbook/FLOW.tsv	0	BYTES=45128
+2	board_log size	AGENTS/HAWK/board_log.tsv	0	BYTES=212224
+2	Last KB row is KB-HAWK-581 dated 12/02	AGENTS/HAWK/workbook/KB.tsv	585	Session 12/02 (PROME wake, D:L13
+2	board_log is live	AGENTS/HAWK/FILES.md	14	**Live**, continues (not reset)
+2	LAST_COMPLETION is frozen	AGENTS/HAWK/LAST_COMPLETION.md	3	FROZEN 2026-10-29 — not maintained; STATUS is canonical
+2	TRADE.md is frozen	AGENTS/HAWK/TRADE.md	4	FROZEN 2026-07-01 — not maintained
+2	DECK_EVIDENCE is frozen	AGENTS/HAWK/DECK_EVIDENCE.md	1	FROZEN 2026-07-12 — not maintained; STATUS is canonical
+2	derived_freshness is the sole live checker	AGENTS/HAWK/CLAUDE.md	147	`scripts/derived_freshness.py` is the sole live local checker
+3	Boot reads STATUS	AGENTS/HAWK/CLAUDE.md	42	1. Read `STATUS.md`.
+3	Boot reads sibling briefs	AGENTS/HAWK/CLAUDE.md	45	4. Read `AGENTS/OSPREY/NEXUS_BRIEF.md` and `AGENTS/FALCON/NEXUS_BRIEF.md`
+3	Explicit-read boot step 0	AGENTS/HAWK/CLAUDE.md	41	Explicitly read root `CLAUDE.md`, `AGENTS.md`, `USER.md`
+3	Closeout names root 1b-1e	AGENTS/HAWK/CLAUDE.md	72	root session-end 1b–1e (orphan, consumer, ledger nudge
+3	Predictions tally	AGENTS/HAWK/thesis/PREDICTIONS.tsv	2	7 CONFIRMED / 9 FAILED / 1 PARTIALLY / 1 VOIDED / 2 REHOMED
+3	Double-count check in STATUS	AGENTS/HAWK/STATUS.md	69	**Double-count check:** the 11/25 Ras Tanura attack
+3	Combined oil-risk read	AGENTS/HAWK/STATUS.md	71	**Combined oil-risk read:** no measured net crude loss in either war.
+3	Bottom line rule	AGENTS/HAWK/CLAUDE.md	139	Every STATUS.md update must end with a `## BOTTOM LINE` section
+3	NEXUS_BRIEF conditional rewrite	AGENTS/HAWK/CLAUDE.md	71	Rewrite and commit NEXUS_BRIEF at closeout only when a figure
+3	Gates stated as band transitions	AGENTS/HAWK/thesis/FALSIFICATION.md	111	EVERY GATE BELOW IS WRITTEN AS "MOVES THE ROW FROM BAND X TO BAND Y"
+3b	FALSIFICATION refreshed stamp	AGENTS/HAWK/thesis/FALSIFICATION.md	11	**Refreshed: 2026-12-01** (prior 11-29, 11-27
+3b	K1 row	AGENTS/HAWK/thesis/FALSIFICATION.md	43	| **K1** | **Branch (c) fails to reproduce.**
+3b	K2 partial coverage	AGENTS/HAWK/thesis/FALSIFICATION.md	44	**PARTIAL COVERAGE ONLY (10/25):**
+3b	K3 declared untestable	AGENTS/HAWK/thesis/FALSIFICATION.md	180	**K3 (the level-vs-willingness confound) is untestable today**
+3b	EURMIL section	AGENTS/HAWK/thesis/FALSIFICATION.md	190	## §EURMIL — `VX-HAWK-EURMIL-01` (registered 2026-09-18
+3b	HAW-22 open row	AGENTS/HAWK/thesis/PREDICTIONS.tsv	45	undisclosed damage can produce a misleading CONFIRM
+3b	LADDER review stamp	AGENTS/HAWK/domain/europe-rearm/LADDER.md	3	**Reviewed October 25, 2026; residual checks October 29, 2026
+3b	FLOW-HAWK-21 row	AGENTS/HAWK/workbook/FLOW.tsv	10	Chokepoint ton-miles -> freight INDEX -> listed tanker
+3b	FLOW-21 WQ-772 encoded	AGENTS/HAWK/STATUS.md	44	**ENCODED 12/01** in FLOW-HAWK-21 Notes
+3b	EXIT_PROTOCOL frozen	AGENTS/HAWK/workbook/EXIT_PROTOCOL.md	3	FROZEN 2026-08-10 — NOT MAINTAINED. Do not cite
+4	Stale size banner in FALSIFICATION	AGENTS/HAWK/thesis/FALSIFICATION.md	5	**SIZE — 34,306 B as of 2026-09-18 (was 31,537 B).**
+4	FALSIFICATION re-read at closeout 13b	AGENTS/HAWK/CLAUDE.md	69	13b. Re-read `thesis/FALSIFICATION.md` against canonical FLOW/VX
+4	derived_freshness docstring reader pointer	AGENTS/HAWK/scripts/derived_freshness.py	4	Reader: HAWK CLAUDE boot 6a-3 and closeout 13b.
+4	Fingerprints recorded at 13a-2	AGENTS/HAWK/CLAUDE.md	68	13a-2. Record fingerprints only after both aggregates are reconciled.
+4	Past-dated pending catalyst (Syria MOU)	AGENTS/HAWK/workbook/CATALYSTS.tsv	11	Syria/Russia Mediterranean MOU review
+5	Never read PREDICTIONS whole	AGENTS/HAWK/CLAUDE.md	47	never read `thesis/PREDICTIONS.tsv` whole; by id / scoped slices only
+5	KB writes 224+ only	AGENTS/HAWK/CLAUDE.md	64	Update KB (224+ only), VX (11 rows including historical anchor)
+5	Frozen boot.py refuses rc 2	AGENTS/HAWK/scripts/boot.py	211	FROZEN: HAWK refuses this legacy entrypoint.
+5	VX eyeball-graded by declaration	AGENTS/HAWK/workbook/VX.tsv	1	THIS BOOK IS EYEBALL-GRADED BY DESIGN
+5	EURMIL 14-day separate from 45-day backstop	AGENTS/HAWK/CLAUDE.md	54	Its 14-day rule is separate from VX's 45-day backstop.
+5	WQ-698 withdrawn	AGENTS/HAWK/STATUS.md	47	**WQ-698 WITHDRAWN by Will, 11/16 18:26 ET
+5	HAW-22 disclosure caveat	AGENTS/HAWK/STATUS.md	45	a CONFIRM on this letter is a claim about what was DISCLOSED
+5	TRADE01 extended to 2027-01-27	AGENTS/HAWK/STATUS.md	86	suspension extended to 2027-01-27 by MOFCOM No. 59
+5	Dormant RED promotion flagged to Will/PROME	AGENTS/HAWK/CLAUDE.md	65	Dormant RED promotion is flagged to Will/PROME, not silently made.
+6	Trade-assessment line	AGENTS/HAWK/STATUS.md	77	## Trade-assessment line (WQ-696, HAWK's own words)
+6	Dormant marks line	AGENTS/HAWK/STATUS.md	83	Marks unchanged: VEN GREEN; TWN/TWNMIL/IRAQ/FININFRA YELLOW
