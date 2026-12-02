@@ -1,0 +1,63 @@
+section	claim	path	line	quote
+1	class print-driven single-name	AGENTS/FLG/CLAUDE.md	3	PRINT-DRIVEN SINGLE-NAME SPECIALIST
+1	identity RSSD and CIK	AGENTS/FLG/CLAUDE.md	37	FFIEC RSSD **694904** · SEC CIK **0000910073**
+1	mechanism owned	AGENTS/FLG/CLAUDE.md	41	NYC rent-regulated multifamily repricing → CRE concentration
+1	not-owned list	AGENTS/FLG/CLAUDE.md	56	the bank cohort or peer ranking (**REGINALD**
+1	REGINALD seam	AGENTS/FLG/CLAUDE.md	157	Seam with REGINALD — read this before your first cross-agent write
+1	STATUS self-describes L3	AGENTS/FLG/STATUS.md	7	**Level:** L3 (DAEDALUS bank review 10/22
+1	specific reserve thesis	AGENTS/FLG/STATUS.md	35	$155M = 5.5%** *(REMAINING reserve
+1	roster row	PROME/ROSTER.md	108	Flagstar Financial specialist (NYC rent-regulated multifamily
+T2	boot card desk reads	AGENTS/FLG/CLAUDE.md	13	`AGENTS/FLG/STATUS.md` · `AGENTS/FLG/workbook/TRIGGERS.tsv`
+2	boot step boot.py	AGENTS/FLG/CLAUDE.md	26	predictions-due scan
+2	corrections boot check	AGENTS/FLG/CLAUDE.md	27	corrections_boot_check.py" FLG
+2	inbox protocol	AGENTS/FLG/CLAUDE.md	28	Process `inbox/` per `inbox/PROTOCOL.md`
+2	CLAUDE size	AGENTS/FLG/CLAUDE.md	0	BYTES=21929
+2	STATUS size	AGENTS/FLG/STATUS.md	0	BYTES=21900
+2	THESIS size	AGENTS/FLG/THESIS.md	0	BYTES=31530
+2	EXIT size	AGENTS/FLG/workbook/EXIT_PROTOCOL.md	0	BYTES=42566
+2	KB size	AGENTS/FLG/workbook/KB.tsv	0	BYTES=164934
+2	boot.py size	AGENTS/FLG/boot.py	0	BYTES=10221
+3	thesis version	AGENTS/FLG/THESIS.md	3	v1.0.6 — THESIS OF RECORD
+3	5-pt score asked	AGENTS/FLG/CLAUDE.md	165	universal **5-pt score + Independence column**
+3	triggers prompts not gates	AGENTS/FLG/CLAUDE.md	103	rows are wake **PROMPTS, not gates**
+3	zero live gates	AGENTS/FLG/STATUS.md	89	Registered gates: ZERO LIVE; one TERMINAL.
+3	prediction enum	AGENTS/FLG/CLAUDE.md	130	OPEN | HIT | MISS | VOID | STUCK
+3	FLG-01 open	AGENTS/FLG/STATUS.md	97	H2-2026 gross nonaccrual formation **< $600M**
+3	FLG-02 hit	AGENTS/FLG/STATUS.md	98	HIT 11/07, 30.85%
+3	packets carve-out 1	AGENTS/FLG/CLAUDE.md	140	subject `FLG -> <RECIPIENT>: <what>`
+3b	kill rail stamp	AGENTS/FLG/workbook/EXIT_PROTOCOL.md	3	**Kill rail re-derived: 2026-11-07 (FLG, Q3-2026 10-Q session
+3b	K-1 state	AGENTS/FLG/workbook/EXIT_PROTOCOL.md	24	**NOT FIRED, 0 of 2.** Instrument alive
+3b	confirm leg spent	AGENTS/FLG/workbook/EXIT_PROTOCOL.md	28	The registered 31.04% is now spent
+3b	re-derivation log row	AGENTS/FLG/workbook/EXIT_PROTOCOL.md	267	Rail re-derived, both directions, on Q3 primaries; stamp moved
+3b	predictions header	AGENTS/FLG/workbook/PREDICTIONS.tsv	1	# LIVE — Last real data refresh: 2026-11-07
+3b	triggers not gates	AGENTS/FLG/workbook/TRIGGERS.tsv	4	NOTHING HERE IS A LIVE REGISTERED GATE
+3b	trade banner	AGENTS/FLG/TRADE.md	3	re-arm table updated 2026-11-07 at the Q3 10-Q
+4	falsify direction unset	AGENTS/FLG/workbook/EXIT_PROTOCOL.md	237	STILL UNSET pending the K-3 requirement
+4	requirement assumes one regime	AGENTS/FLG/STATUS.md	65	**assumes one regime**. FLG's history has a break
+4	KB-068 CONFIRMED past stale	AGENTS/FLG/workbook/KB.tsv	73	Sell-side context not previously logged: RBC cut its FLG
+4	expected-stale MI3	AGENTS/FLG/workbook/MI3_FLG.tsv	5	EXPECTED-STALE BY CONSTRUCTION
+4	MI3 cadence line	AGENTS/FLG/workbook/MI3_FLG.tsv	2	# Cadence: SCHEDULED next_due=2027-02-14
+4	trade header A and B only	AGENTS/FLG/TRADE.md	3	re-arm readings A and B FIRED 10/23
+4	reading C fired	AGENTS/FLG/TRADE.md	20	**FIRED 11/07** — 30.85%. NOT-FIRED packet DELIVERED by PROME 11/07
+4	extract_filings contract in charter	AGENTS/FLG/CLAUDE.md	190	`scripts/extract_filings.py` | Contract: argv = local EDGAR
+5	SR 07-1 denominator	AGENTS/FLG/CLAUDE.md	78	**total risk-based capital**
+5	coverage basis	AGENTS/FLG/CLAUDE.md	80	grading on the wrong one flips FLG-02
+5	entity break	AGENTS/FLG/CLAUDE.md	85	Any comparison spanning 2025Q3/2025Q4 is a BASIS CHANGE
+5	stamp read by sweep	AGENTS/FLG/CLAUDE.md	116	the Falsification Freshness Sweep dates it from that stamp
+5	K-1 listed first	AGENTS/FLG/workbook/EXIT_PROTOCOL.md	37	**This leg is listed first deliberately.**
+5	K-1 re-cut defect	AGENTS/FLG/workbook/EXIT_PROTOCOL.md	52	K-1 AS WRITTEN WOULD HAVE FIRED ON THE WRONG BOOK
+5	K-4 base rate	AGENTS/FLG/workbook/EXIT_PROTOCOL.md	188	base rate 0 of 5 post-HSTPA votes
+5	FLG-01 threshold frozen	AGENTS/FLG/STATUS.md	101	**The $600M threshold is NOT moved and both confidences grade.**
+5	idle wake needs GATES row	AGENTS/FLG/CLAUDE.md	95	A local register nobody boots to read is not a wake owner.
+5	trade position frozen	AGENTS/FLG/TRADE.md	8	FROZEN 2026-11-29 — not maintained; the position record is FORGE/STATUS.md
+5	FLG proposes no trade	AGENTS/FLG/TRADE.md	14	FLG proposes no trade; construction is TERRY's
+5	VX ladder REGINALD's	AGENTS/FLG/STATUS.md	103	REGINALD owns the row and its detector
+5	MSR no owner	AGENTS/FLG/CLAUDE.md	64	**NO OWNER — and it is inside your own name**
+5	boot rc contract	AGENTS/FLG/boot.py	23	Combined exit (CHECK_STANDARD §9): 0 = quiet · 1 = REVIEW
+5	banner struck	AGENTS/FLG/STATUS.md	5	FIRST-LIVE-SESSION BANNER STRUCK.
+5	TERRY pass on reading C	AGENTS/TERRY/research/2026-11-08_wq650-pass/IDEAS.md	35	**PASS. Recorded here, no card.**
+5	TERRY no card 11/29	AGENTS/TERRY/research/2026-11-29_fix-now/TABLE.md	3	**NO CARD.** It confirms the base case already priced
+6	KB header grade counts	AGENTS/FLG/workbook/KB.tsv	3	SEEDED AT BUILD 2026-08-20 by DAEDALUS as MIRROR rows
+7	boot trade staleness call	AGENTS/FLG/boot.py	194	run_alert([str(STALENESS), "FLG", "--trade", "--quiet"])
+7	FFIEC token expiry	AGENTS/FLG/STATUS.md	117	FFIEC token expires 2027-01-31
+2	ffiec_pull contract	AGENTS/FLG/scripts/ffiec_pull.py	1	FLG-only FFIEC CDR Call Report facsimile pull (RSSD 694904)
