@@ -19,6 +19,7 @@ Prior SCRATCH (12/1 standard closeout) is in git: `git log -p -- AGENTS/BOND/SCR
 - **12/2 10–20Y buyback F2 read DONE:** OFF-THE-RUN, recent share 0.00%, ninth of nine; 99.67% into `912810TC2` (2.000% Nov-2041). Offered **$75.775B**, the largest of 142 nominal ops since 2024-04-03, 12.63x the cap; offers by CUSIP unpublished (GAP). KB-BND-626; ledger row; packet `AGENTS/RED/inbox/2026-12-02_from-BOND_F2-2026-12-02-10-20Y-off-the-run-read.md`. Carrier clean.
 - **WQ-814 RULED A ENCODED 15:0x ET** (Will pasted PROME's recommendation to do it now): STATUS matrix row 7 and gate table replaced (not annotated), retirement sentence beside the score verbatim, VX-BND-07, TRADE, THESIS, NEXUS_BRIEF. 'Rising' = the in-band run containing both sessions was entered from below 338bp. NOT MET today (entered from above, 368 [11/27]). Score 2. KB-BND-627.
 - **Packet to PROME:** the 'rising' sentence for PROME's check (no grade on it until cleared), and the band-trough correction for Will (band written 7/1 off 263 [6/17]; 2026 low 260 [8/28]; recommend 335–360, no grade changes). LIQUID KB-LIQ-144 read: month-turn, no grade change. Both inbox packets → processed.
+- **WALTER 026 (15:0x ET):** SRF 12/2 day $2.604B, Treasury about $2.5B (12/1 $34.01B): month-end draw faded; context only, the KB-BND-619 window opens 12/3. KB-BND-628.
 - **Routing miss, owned:** the record buyback offer went to RED only; it should have gone to TERRY unasked (material finding → tradeability read). PROME routed it to TERRY and LIQUID at 15:00 ET.
 
 ## NOT MOVED
