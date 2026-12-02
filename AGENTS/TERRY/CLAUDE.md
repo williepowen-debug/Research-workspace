@@ -122,7 +122,7 @@ Input: closed/failed trade. Output: thesis right/wrong, timing right/wrong, stru
 ### Standing context — two things that are true every session
 *(Embedded from auto-memory 2026-08-04, Phase-2 restructure — these no longer auto-load at boot, so they live here.)*
 
-- **The day-trading review loop is STANDING, not ad hoc.** TERRY runs a continuous day-trade review out of `daytrading/` — **Will wants trades tracked regularly so the mistakes become visible.** Fed by `inbox/WILL/` drops. Subordinate to the thesis book (Will 6/27) and must not displace core work, but it is **not optional and not trigger-gated.** `[[project_terry_daytrading_review_system]]`
+- **The full day-trading review is DORMANT from 2026-12-01 on Will's word** (WQ-798 A, Will 2026-12-01 20:20 ET, verbatim *"797 and 798 A both"*; record `PROME/proposals/2026-12-01_wq797-798-RULED.md`). It restarts the day Will sends a full broker-activity file; captures he posts are still booked and journaled as now (`daytrading/`, fed by `inbox/WILL/` drops). Subordinate to the thesis book (Will 6/27). (Was: STANDING, not ad hoc, not optional and not trigger-gated.) `[[project_terry_daytrading_review_system]]`
 - **The desk dashboard is an Artifact with a Will-set refresh cadence: ON REQUEST ONLY.** Shadow book + card pipeline + live positions. **Redeploy to the SAME URL** — do **not** auto-regenerate it at boot or closeout. `[[reference_terry_desk_dashboard]]`
 
 ---

@@ -1,3 +1,5 @@
+> 🧊 **HISTORY, archived 2026-12-02: DECLINED by Will, WQ-797 A (2026-12-01 20:20 ET, verbatim "797 and 798 A both"; record `PROME/proposals/2026-12-01_wq797-798-RULED.md`). Not a TERRY rule; `RISK_RULES.md` unchanged.**
+
 # PENDING AMENDMENT to `RISK_RULES` — the TWO-PULL RULE and the FLATTERING-DIRECTION AUDIT
 
 **Status:** 🟡 **PROPOSED, NOT ADOPTED. Nothing here is a TERRY rule yet.**

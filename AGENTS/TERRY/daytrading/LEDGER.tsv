@@ -1,3 +1,4 @@
+# FROZEN 2026-12-01 — not maintained until Will sends a full broker-activity file (WQ-798 A, Will 2026-12-01 20:20 ET; record PROME/proposals/2026-12-01_wq797-798-RULED.md). STATUS is canonical, do not cite rows as current.
 # TERRY daytrading/LEDGER.tsv — LIVE full-review metrics. Standing subordinate loop; no duplicate realized-booking ledger.
 # Cadence: EVENT-DRIVEN — refreshed at each full broker-activity intake (full-review metrics). Last re-pull ATTEMPTED: 2026-11-05 — partial capture 10/30–11/5 in JOURNAL.md, no metrics row; prior 2026-10-22 — inbox/WILL 0 new files; no broker intake this session.
 # Last real data refresh: 2026-08-03 | Last staleness check: 2026-10-19T18:02:50-04:00 — full-window metrics unchanged. October19 partial broker intake is in JOURNAL.md and ../research/2026-10-19_broker-reconcile/ACTIVITY.tsv, not missing evidence or a new full review.
