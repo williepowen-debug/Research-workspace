@@ -128,6 +128,15 @@
       "short_description": "Flagstar"
     },
     {
+      "name": "KREW",
+      "path": "AGENTS/KREW",
+      "purpose": "KRE the regional-bank ETF as an instrument: its record, patterns, and a standing view.",
+      "group": "Banks & credit",
+      "kind": "fleet",
+      "default_runtime": "opus",
+      "short_description": "KRE instrument desk"
+    },
+    {
       "name": "CREED",
       "path": "AGENTS/CREED",
       "purpose": "National commercial real estate and CMBS.",
