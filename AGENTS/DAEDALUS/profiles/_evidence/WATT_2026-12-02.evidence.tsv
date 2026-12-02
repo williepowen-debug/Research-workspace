@@ -1,0 +1,62 @@
+section	claim	path	line	quote
+1	Class Market-agent	AGENTS/WATT/CLAUDE.md	4	**Class:** Market-agent — grid stress / wholesale power price
+1	Transmission line	AGENTS/WATT/CLAUDE.md	6	Transmission line: `AEOLUS C3 → WATT → {HENRY, CARL}`
+1	Built by DAEDALUS 2026-07-10	AGENTS/WATT/CLAUDE.md	7	**Built by:** DAEDALUS 2026-07-10
+1	Channels-first guard	AGENTS/WATT/CLAUDE.md	21	### The #1 guard — channels-first, no drift
+1	P5 not in live matrix	AGENTS/WATT/CLAUDE.md	77	Do NOT build P5 into the live matrix until promoted
+1	VULCAN sizes, WATT prices	AGENTS/VULCAN/CLAUDE.md	67	You size the compute→MW demand; WATT prices the grid response.
+1	WATT owns the PJM docket	AGENTS/WATT/THESIS.md	107	**WATT** prices the MW and owns the PJM docket
+1	Spawnable by Will/PROME	AGENTS/WATT/STATUS.md	6	spawnable by Will/PROME
+1	Composite 14/20	AGENTS/WATT/STATUS.md	17	**Composite 14/20**, transparent arithmetic 3+5+4+2
+1	DM2 key refused since Nov 16	AGENTS/WATT/STATUS.md	64	|DM2 key refused (HTTP 401)|Since 14:12 ET November 16
+2	STATUS size	AGENTS/WATT/STATUS.md	0	BYTES=22378
+2	CLAUDE size	AGENTS/WATT/CLAUDE.md	0	BYTES=19243
+2	KILL_MEMO size	AGENTS/WATT/KILL_MEMO.md	0	BYTES=10284
+2	THESIS size	AGENTS/WATT/THESIS.md	0	BYTES=22386
+2	CLOSEOUT size	AGENTS/WATT/CLOSEOUT.md	0	BYTES=10786
+2	SCRATCH size	AGENTS/WATT/SCRATCH.md	0	BYTES=4485
+2	LESSONS size	AGENTS/WATT/LESSONS.md	0	BYTES=75977
+2	Last KB row	AGENTS/WATT/workbook/KB.tsv	239	THEMES REVIEW (due December 1, done December 2)
+3	Convergence matrix heading	AGENTS/WATT/STATUS.md	8	## CONVERGENCE MATRIX
+3	Required matrix columns	AGENTS/WATT/CLAUDE.md	100	**Required columns:** `# | Channel | Score (1–5) | Local state
+3	Exit triad heading	AGENTS/WATT/STATUS.md	49	## EXIT / INVALIDATION — standing rule and current state
+3	Red band constant	AGENTS/WATT/power_watch.py	130	LMP_RED = 1000.0
+3	Prediction ID format	AGENTS/WATT/CLAUDE.md	133	Prediction ID format: `WATT-NN`.
+3	Probability in prediction text	AGENTS/WATT/workbook/PREDICTIONS.tsv	5	PROBABILITY 88%. PJM's 2029/2030 Base Residual Auction
+3	Outbox crisis-only	AGENTS/WATT/CLAUDE.md	61	`outbox/` is crisis-only
+3b	KILL_MEMO stamp	AGENTS/WATT/KILL_MEMO.md	3	**Created 2026-08-17 · last amended 2026-09-25 (A1).**
+3b	A2 dated 2026-11-05	AGENTS/WATT/KILL_MEMO.md	11	**A2 — 2026-11-05 (quiet day; no trigger live
+3b	C5 thesis-kill	AGENTS/WATT/KILL_MEMO.md	31	materially BELOW cap** **AND** interconnection queues
+3b	C5 slower ladder	AGENTS/WATT/KILL_MEMO.md	84	## 4. If C5 fires (the thesis-kill) — a different, slower ladder
+3b	Falsification memo not STATUS edit	AGENTS/WATT/KILL_MEMO.md	88	Write a **falsification memo**, not a STATUS edit
+3b	Fired-on-letter form	AGENTS/WATT/KILL_MEMO.md	75	Record **FIRED-ON-LETTER / MECHANISM-REFUTED**
+3b	STATUS record stamp	AGENTS/WATT/STATUS.md	3	**Record maintained:** 2026-12-02 EST.
+3b	P1 fired count	AGENTS/WATT/STATUS.md	53	FIRED-ON-LETTER 6 days: 9/2, 9/16, 9/17, 10/7, 10/13, 10/27
+3b	P3 unknown limb	AGENTS/WATT/STATUS.md	55	UNKNOWN limb; no new grade or upgrade
+3b	Firing count	AGENTS/WATT/STATUS.md	58	**Current firing channels: 1 (P2)**
+3b	THESIS stamp	AGENTS/WATT/THESIS.md	3	**Last evidence refresh: 2026-10-20, except stage P2-5
+3b	Archive carries grades	AGENTS/WATT/workbook/PREDICTIONS_ARCHIVE.tsv	2	GRADES ARE FINAL AND LIVE HERE; PREDICTIONS.tsv
+4	Closeout approved by Will	AGENTS/WATT/CLOSEOUT.md	3	**ACTIVE — 2026-10-12.** Approved directly by Will
+4	Tape scan rationale	AGENTS/WATT/tape_scan.py	11	WHY: power_watch.py reads only the current EPT day.
+4	No book	AGENTS/WATT/TRADE.md	5	WATT supplies power evidence; TERRY constructs and Will approves each trade.
+4	STATUS self-states grade	AGENTS/WATT/STATUS.md	6	**Maturity:** L4, ConfH (DAEDALUS September 5)
+4	WATT-09 HIT still in live file	AGENTS/WATT/workbook/PREDICTIONS.tsv	3	GRADED 2026-11-29 HIT (WATT, PROME catch-up wave
+4	L-62 probability lesson	AGENTS/WATT/LESSONS.md	75	**A probability written where the scorer does not look is not on the record.**
+4	boot.py docstring three checks	AGENTS/WATT/boot.py	3	boot.py — WATT boot instrument. Runs three checks, one combined verdict.
+4	boot banner five legs	AGENTS/WATT/boot.py	235	power_watch · tape scan · ledger staleness · read cap
+5	Tape cutoff line	AGENTS/WATT/STATUS.md	5	**Tape cutoff (machine-read):** 2026-11-14T11:00 EPT
+5	Missing cutoff rc 2	AGENTS/WATT/tape_scan.py	19	Missing / duplicated / unparseable / future => NO API call, rc 2.
+5	LMP_RED imported	AGENTS/WATT/tape_scan.py	28	power_watch.py, never retyped
+5	Never assume quiet	AGENTS/WATT/CLAUDE.md	32	check manually, never assume quiet
+5	KILL_MEMO decoupled	AGENTS/WATT/KILL_MEMO.md	7	**THIS FILE IS DECOUPLED FROM STATUS ON PURPOSE.**
+5	Read-cap surfaces	AGENTS/WATT/boot.py	192	BOOT_READ_SURFACES = ("STATUS.md", "SCRATCH.md", "CLOSEOUT.md"
+5	DM2 rate limit	AGENTS/WATT/SCRATCH.md	4	non-member tier = **6 calls/min**
+5	At most 2 DM2 calls	AGENTS/WATT/tape_scan.py	26	At most 2 DM2 calls; power_watch spends 2
+5	FORGE fetch.py boundary	AGENTS/WATT/CLAUDE.md	168	that's a FORGE edit — flag to PROME
+5	32 vs 55 GW never netted	AGENTS/WATT/STATUS.md	39	never netted or averaged
+5	WATT canonical for power	AGENTS/WATT/THESIS.md	103	**WATT canonical for power**
+5	Dead 28/29 flip named	AGENTS/WATT/THESIS.md	43	CORRECTED, this was the dead flip.
+5	IRAS rejected Oct 9	AGENTS/WATT/STATUS.md	37	197 FERC ¶ 61,019 (October 9) rejects integrated IRAS/BYONC
+6	BOTTOM LINE dated 12/02	AGENTS/WATT/STATUS.md	91	The December 2 due boot produced no new price signal
+6	Closeout receipt C9	AGENTS/WATT/CLOSEOUT.md	52	**C9 — Bounded receipt and close.**
+7	Staleness vs STATUS mtime	AGENTS/WATT/boot.py	13	ledger staleness — workbook/*.tsv AND the TRADE.md surface vs STATUS mtime
