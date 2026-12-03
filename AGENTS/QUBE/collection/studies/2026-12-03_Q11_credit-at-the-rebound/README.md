@@ -34,3 +34,12 @@
 - Episodes are de-clustered at 20 sessions, but their 63-session windows overlap.
 - One vendor.
 - Credit is LIQUID's domain; this is QQQ's response only.
+
+## Reader check (PROME, 2026-12-03 12:50 ET; reproduced by QUBE 12:51 ET with its own code, every figure matched)
+
+Record: `PROME/reports/2026-12-03_qube-q11-reader-check/README.md` (packet 03f102ce75). All of it was run after the result was known, so it is descriptive. **The label above stands as run; it is NOT established as a credit signal.**
+- **Rebound age, no credit input, sorts as well or better:** the same situation split by QQQ's own 20-session return gives 13 of 21 (62%) vs 9 of 26 (35%), p 0.082. HYG's trailing return is ≤ 0 mostly in a rebound's first days, because its window still holds the sell-off: the median is 4 sessions since the 20-session low in LAGS vs 10 in CONFIRMS.
+- **Credit with rebound age held fixed** (QQQ 20-session return > 0): 6 of 14 vs 8 of 23, a gap of 8 points, under the 15-point bar.
+- **The arms were not separate samples.** De-clustering ran inside each arm, so 10 of the 23 LAGS episodes have a CONFIRMS episode within 10 sessions (e.g. 2009-01-28/29, 2020-04-08/09). Labelling each rebound once: 10 of 17 vs 7 of 18, p 0.318.
+- **Today** (12/01): QQQ 20-session return −1.63%, 6 sessions since the 20-session low. It is a young rebound on QQQ's own measure, whatever credit does.
+- **Method defect, QUBE's:** per-arm de-clustering is also in Q1, Q3 and Q10. All three were NO EDGE, so no label moves; it is recorded in each README. From 2026-12-03 every test de-clusters the situation first and labels each episode once.

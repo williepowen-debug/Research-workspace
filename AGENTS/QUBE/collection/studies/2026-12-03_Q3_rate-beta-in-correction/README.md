@@ -22,3 +22,5 @@
 - Two episodes print beta +0.000: they are positive by under 0.0005.
 - The data ends at 2026-12-01 (A1's 12/02 ETF bar was blank). On that day the situation is MET: QQQ 11.8% under its 252-session high close, beta +0.101.
 - pandas prints a deprecation warning on the concat sort. Both inputs are date-sorted, so the result is unaffected.
+
+**Method note (2026-12-03 12:51 ET, after the PROME reader check of Q11, packet 03f102ce75):** the arms here were de-clustered separately, so one rebound can count in both arms and the arms are not separate samples. The result was NO EDGE, so no label moves; it was not re-run with one label per episode.

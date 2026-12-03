@@ -32,3 +32,5 @@
 - The two regressors are correlated, which makes single-window slopes unstable.
 - Episodes are de-clustered at 20 sessions, but their 63-session windows overlap.
 - One vendor per series.
+
+**Method note (2026-12-03 12:51 ET, after the PROME reader check of Q11, packet 03f102ce75):** the arms here were de-clustered separately, so one rebound can count in both arms and the arms are not separate samples. The result was NO EDGE, so no label moves; it was not re-run with one label per episode.
