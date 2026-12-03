@@ -71,3 +71,14 @@
 | 2C studies Q4 (holdings), Q5 (big banks not held), Q6 (macro by year) | `studies/2026-12-02_SET2C/` | as above, plus constituents | to 12/02 (Q6 to 11/27) | one vendor + FRED | `q4.py`, `q5.py`, `q6.py` | R |
 | 2C Q7: HENRY's KRE/QQQ transition signature re-run | `studies/2026-12-02_Q7_kre-qqq-rerun/` | Yahoo, FRED, VIOLET's frozen HY archive | to 12/02 | one + FRED | `build.py --cache <its source> --asof 2026-12-02` | R |
 | 2A literature | `literature/` | papers, free copies | 2026-12-02 | per row in `SOURCES.tsv` | by hand | I |
+
+## SET 3 and SET 4 (added 2026-12-02, PROME packets on Will's word 22:40 ET)
+
+| Dataset | Where | Source | Observed | Sources | Rebuild | Basis |
+|---|---|---|---|---|---|---|
+| 3A episode ledger (64 swing declines), events at lows | `episodes/` | A1 closes, Yahoo adjusted, FRED, State Street shares, constituents; events from fetched news pages | to 12/02 | one vendor + FRED + official | `.venv/bin/python -I AGENTS/KREW/collection/episodes/build.py` | R (events I) |
+| 3B event days 2015–2026 | `events/` | Yahoo adjusted; FRED release calendar; Fed calendar; SEC 8-K 2.02 | to 12/02 | per class | `events/build_dates.py` (network) then `events/build.py` | R |
+| 3C rate beta by year and regime | `rates/` | Yahoo adjusted; FRED DGS2, DGS10 | to 12/01 | one vendor + FRED | `rates/build.py` | R |
+| 4A calendar effects | `calendar/` | Yahoo adjusted | to 12/02 | one | `calendar/build.py` | R |
+| 4B 13F holders, 2026-06-30 and 2026-09-30 | `holders/` | SEC EDGAR 13F-HR | filings to 12/02 | one (SEC) | `holders/pull.py` (network) then `holders/build.py` | R |
+| 4C liquidity | `liquidity/` | Yahoo close and volume; State Street NAV, shares, fund page (spread) | to 12/01 | vendor + official | `liquidity/build.py` | R (spread RO) |
