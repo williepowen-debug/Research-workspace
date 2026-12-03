@@ -52,3 +52,9 @@
 | Constituent daily closes, 170 tickers since 2016 | `relationships/2026-12-02/constituents/` | Yahoo, one ticker at a time | read 2026-12-02 21:3x ET | one | `pull_constituents.py` (skips files present) | source |
 | FRED 10-year and 2-year | `relationships/2026-12-02/source/` | FRED fredgraph CSV | observations to 12/01 | one (official) | curl per `MANIFEST.tsv` | source |
 | Q1 study | `studies/2026-12-02_Q1/` | as defined in `QUESTIONS.md` (5ac027a5a5) | bars to 12/01 | one + FINRA | `.venv/bin/python -I AGENTS/KREW/collection/studies/2026-12-02_Q1/run.py` | R |
+
+## Per-session routine (from 2026-12-02 22:2x ET, DAEDALUS packet 4fef62a1f8 on Will's word 22:18 ET)
+
+| Dataset | Where | Source | Observed | Sources | Rebuild | Basis |
+|---|---|---|---|---|---|---|
+| Routine: running prices, marking states, relationship rows, charts | `scripts/routine.py`; output `routine/<asof>/`; running price files `prices/<TICKER>.csv` (seeded once from A1, 2026-12-02, then append-only); other desks' levels `scripts/owner_levels.tsv` (re-dated each session) | Yahoo daily bars and dividends; FRED API; State Street workbook (fresh each run); newest held short-interest and options folders (not refreshed); constituents only with `--refresh-members` | per run, printed first | per row | `.venv/bin/python -I AGENTS/KREW/collection/scripts/routine.py [--append] [--refresh-members]`; `--selftest` (9 known answers); `--append-only` re-tries a completed run's readings | R; returns = close plus dividend over previous close (12/01 reproduced: KRE/SPY 63-session −1.90% vs −1.91% on Yahoo adj; KRE–KBWB 0.906 both) |

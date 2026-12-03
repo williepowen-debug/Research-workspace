@@ -1,0 +1,14 @@
+marking test (from the ledger header): MET within 0.5% of a level or inside a zone; BROKE more than 1% beyond; HELD after 5 sessions
+CM-KRW-001 zone: NOT MET — 0 closes since 2026-12-02
+CM-KRW-002 zone: NOT MET — 0 closes since 2026-12-02
+CM-KRW-003 zone: NOT MET — 0 closes since 2026-12-02
+CM-KRW-004 trend line: NOT MET — 0 closes since 2026-12-02
+CM-KRW-005 low: NOT MET — 0 closes since 2026-12-02
+CM-KRW-006 high: NOT MET — 0 closes since 2026-12-02
+CM-KRW-007 low: NOT MET — 0 closes since 2026-12-02
+0 OPEN markings MET, HELD, BROKE or FILLED: 7 markings tested against up to 0 closes after their drawing dates (nothing to write in the ledger this session)
+FRED DGS10 last observation 2026-12-01, DGS2 2026-12-01
+State Street workbook downloaded 2026-12-02 22:23 ET; last date 2026-12-01
+short interest: newest held 2026-12-02_short-interest, settlement 2026-11-13 (refresh with that folder's build.py)
+options open interest: newest held 2026-12-02_options-oi (as of the prior OCC report, 2026-12-01)
+SKIPPED participation rows: constituent closes are refreshed only with --refresh-members (sequential pull of about 170 tickers); run with it to add them
