@@ -263,8 +263,8 @@ def cls_apo(p):
                                          f"KILL_MEMO Trigger C also needs HY compression)")
 
 def cls_bizd(p):
-    return ("🟡" if p > 12.50 else "🟢"), (f"{usd(p - 12.50, 2)} vs the $12.50 line · marker DIRECTION UNREGISTERED "
-                                           f"(asked of BROCK 12/02); raw close, ex-dividend dates move it")
+    return ("🟡" if p < 12.50 else "🟢"), (f"{usd(p - 12.50, 2)} vs the $12.50 line (below = 🟡 stress side, BROCK 12/03 "
+                                           f"answer; raw close; a crossing on an ex-dividend date carries the dividend caveat)")
 
 def cls_vix(p):
     m = "🟠" if p > 25 else ("🟡" if p > 20 else "🟢")
@@ -1424,7 +1424,7 @@ def selftest():
           (cls_reserves, [(2.79, "🟠"), (2.8, "🟡"), (2.89, "🟡"), (2.9, "🟢")]),
           (cls_rrp, [(5, "🟢"), (5.01, "🟡")]),
           (cls_apo, [(130, "🟠"), (130.01, "🟡")]),
-          (cls_bizd, [(12.50, "🟢"), (12.51, "🟡")]),
+          (cls_bizd, [(12.49, "🟡"), (12.50, "🟢"), (12.51, "🟢")]),
           (cls_vix, [(20, "🟢"), (20.01, "🟡"), (25, "🟡"), (25.01, "🟠")]),
           (cls_jpy, [(160, "🟢"), (160.01, "🔴")])]
     got = [(f.__name__, v, f(v)[0]) for f, cases in A4 for v, _ in cases]
