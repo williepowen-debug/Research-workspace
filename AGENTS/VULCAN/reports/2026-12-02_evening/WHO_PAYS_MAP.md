@@ -1,87 +1,148 @@
-# Who pays for the AI buildout — map SKELETON (v0, 2026-12-02)
+# Who pays for the AI buildout — map, FIRST FULL VERSION (v1)
 
-**Status:** SKELETON from records VULCAN already holds; no new source read for it. First full version due Fri 2026-12-04; next update at Oracle's 10-Q (~12/15), then the Microsoft 10-Q (late January) and the Q4 cluster (~2027-02-05).
-**Assignment:** PROME `inbox/2026-12-02_from-PROME_deeper-work-assignment.md` item 3 (af6b182c2a; Will's word 17:42 ET).
-**What it is for:** following an AI-revenue disappointment from the labs down to whoever holds the risk, and finding which link breaks first. **Evidence toward VULCAN-192 (WQ-689, window to 2027-02-15); it grades nothing early and moves no score, letter or band.**
+**Written:** 2026-12-03 15:21 ET by VULCAN (PROME prome-58 in-session wake; CATALYSTS 12/04 row; PROME DOCKET line 1403 item 1). Skeleton v0 of 2026-12-02 is at commit 848da4c775 (this file's previous version).
+**Assignment:** PROME `inbox/2026-12-02_from-PROME_deeper-work-assignment.md` item 3 (af6b182c2a; Will's word 2026-12-02 17:42 ET).
+**What it is for:** following an AI-revenue disappointment from the labs down to whoever holds the risk, and finding which link breaks first. **Evidence toward VULCAN-192 (WQ-689, window to 2027-02-15). It grades nothing early and moves no score, letter or band.**
+**Next updates:** CoreWeave loan cell at pricing (PENDING below); DEWEY's Nvidia-backstop census (REQ-DEWEY-20261203-001, due 12/08); Nvidia 10-Q (12/04, or 12/09 with a 12b-25); Oracle 10-Q (about 12/15); Microsoft 10-Q (late January); Q4 cluster (about 2027-02-05).
 
-⚠️ **Do not add the amounts.** They mix bases: maximum guarantee exposure, facility caps, drawn debt, principal outstanding, lease commitments not yet commenced, and quarterly capex. Each cell carries its own date and basis. A sum across rows would be wrong.
+⚠️ **Do not add the amounts.** The figures mix bases: maximum guarantee exposure, facility caps, drawn debt, principal outstanding, uncommenced lease commitments, trailing cash flow and forward estimates. Each cell carries its own date and basis, so any sum across rows would be wrong.
 
-**Recourse column vocabulary:** PARENT-GUARANTEED (the parent company is on the hook) · NON-RECOURSE (lenders only have the asset or contract) · THIRD-PARTY GUARANTEE (someone else stands behind it, named) · UNSECURED (general claim on the borrower) · SECURED (a pledge of named assets) · UNKNOWN.
+**Recourse vocabulary:**
+- PARENT-GUARANTEED: the parent company is on the hook.
+- NON-RECOURSE: lenders have only the asset or contract.
+- THIRD-PARTY GUARANTEE: someone else, named, stands behind it.
+- UNSECURED: a general claim on the borrower.
+- SECURED: a pledge of named assets.
+- UNKNOWN.
 
-## Tier 0 — the ultimate payers: AI labs (whose revenue the whole chain assumes)
+**Source labels:** P = read at the primary filing or issuer; R = a relay of a primary (wire via syndication) read by VULCAN or a helper; S = search summary or title only. Leg owners' figures are theirs; VULCAN cites them and does not re-derive.
+
+## Tier 0 — the ultimate payers: AI labs (the revenue the whole chain assumes)
 
 | Link | Instrument | Amount | Date, basis | Recourse / guarantee, to whom | Leg owner | Source |
 |---|---|---|---|---|---|---|
-| OpenAI equity round | Private equity raise | $20B (cut from $30B), valuation $1.25T (from $1.4T+) | FT 12/1 via relays; still open | Equity, no recourse | VULCAN (S5 lab tier) | KB-512 |
-| OpenAI revenue vs commitments | Compute contracts with Oracle, CoreWeave, Microsoft and others | UNKNOWN in this file (aggregate not held on a single basis) | — | UNKNOWN | HENRY (cash flow) | to fill Friday |
-| Anthropic | Listed after IPO; relay says it trades below listing price | UNKNOWN | relay, 12/1 | Equity | VULCAN | KB-512 notes |
-| Lab safety-pause risk to contracts | S1 sub-read | 0 contract changes in base rate (3 pauses, 2 labs) | STATUS sub-read | — | VULCAN | STATUS |
+| OpenAI equity round | Private equity raise | $20B (cut from $30B); valuation $1.25T (from $1.4T+) | FT 12/1 via relays; still open | Equity, no recourse | VULCAN | KB-512 (R) |
+| OpenAI compute commitments | Multi-vendor cloud, chip and Stargate contracts | about $1.4T over about eight years (Altman, November 2025); a later report has CFO Friar at about $600B through 2030 | Statement and report vintages differ; not one contract | Counterparties' backlogs (Oracle, CoreWeave, Microsoft and others) | VULCAN (lab tier); HENRY declined, "no read" | S (TechCrunch 2025-11-06; others via search) |
+| OpenAI revenue | Annualized run rate | about $50B (late September 2026, Bloomberg-reported; counting disputed around Microsoft revenue share) | run rate, not filed | — | VULCAN | S |
+| **Lab coverage ratio** | Revenue vs commitments | **UNKNOWN on one basis.** Taken loosely, about $50B of run rate stands against about $1.4T of commitments, roughly 28 years of current revenue. These are not like-for-like figures; this is not a ratio to quote | — | — | — | derived from S cells; illustrative only |
+| Anthropic | Listed after IPO; relay says it trades below its listing price | UNKNOWN | relay, 12/1 | Equity | VULCAN | KB-512 notes (S) |
+| Lab safety-pause risk to contracts | S1 sub-read | 0 contract changes (base rate: 3 pauses at 2 labs) | STATUS sub-read | — | VULCAN | STATUS |
 
 ## Tier 1 — the big buyers ("payers"): hyperscaler funding mix
 
 | Link | Instrument | Amount | Date, basis | Recourse / guarantee, to whom | Leg owner | Source |
 |---|---|---|---|---|---|---|
-| Four-name capex | Own spend | $207.3B in the September quarter (about $829B annualized); CY2026 guides about $730B | Q3 2026 filings, mixed basis | — | VULCAN (S1) | KB-350 |
-| Five-name free-cash gap 2026E | Capex minus operating cash flow and other uses | −$169.6B (mixed basis); AMZN −$65.8B | DEWEY's method, 10/30 | — | HENRY (cash flow) | KB-336 |
-| Microsoft bonds | Senior notes, 10 tranches | $25.0B, Aaa/AAA, 2066 at +105bp (inside talk) | priced 10/29 | UNSECURED, Microsoft | LIQUID (spreads) | KB-338 |
-| Microsoft leases not yet commenced | Lease commitments | $364.6B [KB-400] | last 10-Q; re-read late January | UNSECURED lease obligation, Microsoft | HENRY | CATALYSTS 1/29 row |
-| Amazon bonds and term loan | Senior notes; term loan | $115.1B long-term debt proceeds 9M 2026; $17.5B term loan (SOFR+0.625-0.875%) | 10-Q filed 10/30 | UNSECURED, Amazon | LIQUID | KB-337 |
-| Amazon supplier loan facility | Secured facility for technology purchases | up to about $80.0B, draws Q1 2027 to Q3 2028 | 10-Q filed 10/30 (new) | SECURED by purchased assets, Amazon | LIQUID / BROCK | KB-337 |
-| Amazon convertible | 0.75% convertible notes due 2030 | $13.0B (up to $15.0B) | priced 12/1, closes 12/4 | UNSECURED, Amazon | LIQUID | KB-514 |
-| Meta, Alphabet | Bonds, leases | UNKNOWN in this file | — | UNKNOWN | LIQUID / HENRY | to fill Friday |
+| **Five-payer free cash, ACTUAL** | Operating cash minus gross purchases of property and equipment | **+$32.7B** over the twelve months to Q3: Amazon −$46.9B, Oracle −$28.7B, Microsoft +$60.0B, Alphabet +$19.7B, Meta +$28.6B | TTM to 2026-09-30 (Oracle to 2026-08-31). Finance-lease assets EXCLUDED, so this overstates free cash | — | **HENRY** | HENRY packet 12/03 (P, SEC XBRL; one run) |
+| Five-payer free-cash gap, 2026E | Capex minus OCF and other uses, forward | −$169.6B on a mixed basis (−$148.7B with Microsoft on a cash basis); Amazon −$65.8B | DEWEY's method, 10/30, estimate | — | DEWEY / VULCAN recut | KB-336 |
+| ⤷ reconciliation | — | HENRY: the two do not conflict (actual vs forward). The difference is the spending step-up still to come. Use HENRY's for "funded from cash to date", DEWEY's for 2026E | — | — | HENRY | HENRY packet |
+| Four-name capex | Own spend | $207.3B in the September quarter (about $829B annualized); CY2026 guides about $730B | Q3 2026 filings, mixed basis | — | VULCAN (S1) | KB-350 (P) |
+| Advanced-computing debt, system-wide (context) | Bonds and loans | issuance above $680B by October 2026; outstanding public debt above $1.1T; uncommenced leases above $1T undiscounted; other obligations above $2T undiscounted | Fed Financial Stability Report, November 2026, Box 2.2 (firm set: AMZN, GOOGL, AVGO, META, MSFT, NVDA, ORCL) | — | VULCAN | KB-452 (P) |
+| Microsoft bonds | Senior notes, 10 tranches | $25.0B, Aaa/AAA; the 2066 priced at +105bp, inside talk | priced 10/29, closed 11/4 | UNSECURED, Microsoft | LIQUID | KB-338, KB-353 (P) |
+| Microsoft leases not yet commenced | Lease commitments | $364.6B | last 10-Q; re-read late January | UNSECURED lease obligation, Microsoft | HENRY (no read 12/03) | KB-400 (P) |
+| Microsoft credit | 5Y CDS | UNREADABLE: DTCC does not publish which side pays the upfront (about 164bp or about 45bp; use neither) | 12/02 | — | LIQUID | KB-519 |
+| Amazon bonds and term loan | Senior notes; term loan | $115.1B of long-term debt proceeds in 9M 2026; $17.5B term loan (SOFR+0.625-0.875%) | 10-Q filed 10/30 | UNSECURED, Amazon | LIQUID | KB-337 (P) |
+| Amazon supplier loan facility | Secured facility for technology purchases | up to about $80.0B; draws Q1 2027 to Q3 2028 | 10-Q filed 10/30 (new) | SECURED by purchased assets, Amazon | LIQUID / BROCK | KB-337 (P) |
+| Amazon convertible | 0.75% convertible notes due 2030 | $13.0B (up to $15.0B); capped call to $524.96 | priced 12/1, closes 12/4 | UNSECURED, Amazon | LIQUID | KB-514 (P) |
+| Amazon credit | 5Y CDS | about 90-92bp (disseminated); no baseline | 12/02 | — | LIQUID | KB-519 |
+| Meta bonds | Senior notes | $15.0B in five tranches, 5.850%-7.500% (closed 11/5); EUR 9.0B in six tranches, 4.300%-6.400%, 2031-2065 (closed 11/12) | filings | UNSECURED, Meta | LIQUID | KB-408, KB-450 (P) |
+| Meta long-term debt | Balance sheet | $80.922B non-current at 9/30; about $106B adding the November euro and dollar notes (VULCAN's sum, not a filed figure) | 10-Q 9/30 plus closings | UNSECURED, Meta | VULCAN | KB-408 (P, sum derived) |
+| Meta mandatory convertible | Equity-linked | over-allotment 37.5M depositary shares, net about $1.869B | issued 11/2 | Equity-linked | VULCAN | KB-408 (P) |
+| Meta Hyperion (Beignet) | Project bond, 6.581% 2049 | traded about 91 cents, a record low, 10/7 | secondary, terminal relay | Project entity; Meta's support as structured, terms UNKNOWN in this file | LIQUID / BROCK | KB-207 (S) |
+| Alphabet bonds | Senior notes | EUR 6.0B in seven tranches (closed 11/5) | filings | UNSECURED, Alphabet | LIQUID | KB-353, KB-408 (P) |
+| Alphabet leases and other lines | Leases, other borrowing | UNKNOWN in this file | — | UNKNOWN | HENRY / LIQUID | gap |
 
 ## Tier 2 — Oracle (a payer that borrows like a developer)
 
 | Link | Instrument | Amount | Date, basis | Recourse / guarantee, to whom | Leg owner | Source |
 |---|---|---|---|---|---|---|
-| Oracle data-center leases not yet commenced | Lease commitments | about $288B (baseline recorded 8/31) | Q1 FY27 10-Q basis; re-read at the Q2 10-Q ~12/15 | UNSECURED lease obligation, Oracle | HENRY | CATALYSTS 12/15 row |
-| Oracle lessor guarantee | Guarantee of a lessor's debt | $3.3B, stated maturity passed with no 8-K | status UNKNOWN | THIRD-PARTY GUARANTEE by Oracle | VULCAN (S5 collateral leg) | CATALYSTS 12/15 row |
-| Oracle credit | 5Y CDS | 356bp [11/24], 362bp [11/25 09:47 ET] | LIQUID's DTCC read | — | LIQUID | KB-483 |
+| Oracle free cash, actual | OCF minus gross capex | −$28.7B, TTM to 2026-08-31 | as filed | — | HENRY | HENRY packet (P) |
+| Oracle remaining performance obligations | Backlog | $664B at 8/31 ($455B a year earlier): 13% in the next 12 months, 37% in months 13-36, 34% in months 37-60, rest later | 10-Q 8/31 | Customers; OpenAI appears ZERO times in the filings; its share is 45-54% by relays only | VULCAN | KB-401 (P; share S) |
+| Oracle customer prepayments | Prepayments with a significant financing component | $11.4B in Q1 FY27 (none a year earlier), 49% of Q1 operating cash | 10-Q | Payer not named | VULCAN | KB-402 (P) |
+| Oracle bonds and stock | Notes and equity | $10.0B of notes + $10.0B of stock (week of 11/2); at-the-market sales net $19.909B in Q1 | filings | UNSECURED / equity | LIQUID | KB-353, KB-402 (P) |
+| Oracle data-center leases not yet commenced | Lease commitments | about $288B (from $260B at 5/31), 15-19 year terms | Q1 FY27 10-Q basis; re-read at the Q2 10-Q about 12/15 | UNSECURED lease obligation, Oracle | HENRY (no read 12/03) | KB-401 (P) |
+| Oracle chip-lease vehicle | Separate entity buys chips and leases them to Oracle (Apollo, Goldman Sachs) | size undisclosed (reported for a site of about 1 GW) | reported 10/8 | Off-balance-sheet framing reported, not settled | VULCAN | KB-207 (S) |
+| Oracle lessor guarantee | Guarantee of a lessor's debt | $3.3B; stated maturity passed with no 8-K; no longer in the Q1 FY27 10-Q | status UNKNOWN | THIRD-PARTY GUARANTEE by Oracle | VULCAN (S5 collateral leg) | KB-268; CATALYSTS 12/15 row |
+| Oracle credit | 5Y CDS | about 355-362bp on 12/02 (356 [11/24]); flat for about a week | DTCC, PROVISIONAL | — | LIQUID | KB-519 |
 
 ## Tier 3 — neoclouds (rent capacity to labs and payers)
 
 | Link | Instrument | Amount | Date, basis | Recourse / guarantee, to whom | Leg owner | Source |
 |---|---|---|---|---|---|---|
-| CoreWeave total debt | Recourse and non-recourse | recourse $41.6B net (current $9.18B); non-recourse $5.27B; principal due $2.4B rest of 2026, $11.0B in 2027 on $47.5B gross | Q3 10-Q | mixed (rows below) | VULCAN / BROCK | NEXUS archive row; KB-491 |
-| CoreWeave DDTLs (six of seven) | Delayed-draw term loans | about $13.1B | Q3 10-Q Note 10 via WALTER | PARENT-GUARANTEED, CoreWeave Inc. | BROCK / LIQUID | KB-491 |
+| CoreWeave total debt | Recourse and non-recourse | recourse $41.6B net (current $9.18B); non-recourse $5.27B; principal due $2.4B rest of 2026 and $11.0B in 2027, on $47.5B gross | Q3 10-Q | mixed (rows below) | VULCAN / BROCK | KB-491 (P via WALTER) |
+| CoreWeave DDTLs (six of seven) | Delayed-draw term loans | about $13.1B | Q3 10-Q Note 10 | PARENT-GUARANTEED, CoreWeave Inc. | BROCK / LIQUID | KB-491 |
 | CoreWeave DDTL 4.0 (Meta-linked) | Delayed-draw term loan | $4.58B | Q3 10-Q | NON-RECOURSE (Meta contract) | BROCK | KB-491 |
-| CoreWeave Meta-backed loan (DDTL IV-V) | Term loan, 6-year amortizing | about $4.3B, launch talk S+325 at 98.50-99.00 | **OPEN: commitments Thu 12/03 17:00 ET; graded at pricing** | IG EXPECTED; recourse UNKNOWN until documents | VULCAN (S5 letter) | KB-498, KB-510 |
-| CoreWeave senior notes | Unsecured notes | $10.0B face, fair value $8.8B; YTW about 17% [11/25] | Q3 10-Q; vendor | UNSECURED, CoreWeave | LIQUID | KB-491 |
-| CoreWeave converts | Convertible notes 2031, 2032, 2033 | $10.79B principal | primary terms | UNSECURED, CoreWeave | LIQUID | KB-503 |
-| CoreWeave vendor financing | OEM financing | $6.89B (from $3.52B) | Q3 10-Q | UNKNOWN (per vendor terms) | BROCK | NEXUS archive row |
-| CoreWeave credit | 5Y CDS | 1,196bp clean [12/01] | LIQUID | — | LIQUID | STATUS S5 |
-| Nvidia backstop of CoreWeave capacity | Purchase obligation for unsold capacity | $6.3B initial order, through 2032-04-13 | 9/9/2025 order form | THIRD-PARTY GUARANTEE in effect, Nvidia | VULCAN | KB-505 |
-| IREN GPU Financing 2.0 | Term loans and notes | up to $2,447M, fixed 9.0%; undrawn $1.5B through 12/31 | 10-Q | PARENT-GUARANTEED, IREN; pledges GPUs | BROCK | KB-385, KB-405 |
-| IREN GPU Financing 3.0 | Equipment loans | $363M, about 9.51% | 10-Q | PARENT-GUARANTEED, IREN; pledges equipment | BROCK | KB-385 |
-| Nebius | UNKNOWN in this file | — | — | UNKNOWN | BROCK | to fill Friday |
+| CoreWeave DDTL 5.0 and 5.5 (comparables) | Term loans | $3.1B at SOFR+450; $2.6B at SOFR+550 (closed 8/10) | as carried on 12/03 pages | UNKNOWN in this file | LIQUID | LIQUID 12/03 (S) |
+| **CoreWeave Meta-backed loan (DDTL IV-V)** | Term loan, six-year amortizing | about $4.3B; launch talk S+325, 0% floor, 98.50-99.00; orders above $8B; Fitch A-(EXP) | **PENDING: books closed at noon ET 12/03; final spread, issue price and size not published at 15:2x ET.** Graded on the all-in yield vs 7.619% when printed (CATALYSTS 12/03 row) | IG expected; recourse UNKNOWN until the documents (reported: borrower CoreWeave Financing DDTL IV-V LLC, escrow to 2027-09-30, 90% loan-to-cost, DSCR 1.20x at final draw and 1.15x covenant) | VULCAN (S5 letter) | KB-498, KB-510, KB-518 |
+| CoreWeave senior notes | Unsecured notes | $10.0B face, fair value $8.8B; yield to worst about 17% [11/25]; Bloomberg's 15.7% on the 2032s (12/2, R) | Q3 10-Q; vendor | UNSECURED, CoreWeave | LIQUID (no read: terminal-gated) | KB-491; WALTER 042 |
+| CoreWeave converts | Convertible notes 2031, 2032, 2033 | $10.79B principal (conversion $97.85-119.60) | primary terms | UNSECURED, CoreWeave | LIQUID | KB-503 (P) |
+| CoreWeave vendor financing | OEM financing | $6.89B (from $3.52B) | Q3 10-Q | UNKNOWN (per vendor terms) | BROCK | KB-491 |
+| CoreWeave credit | 5Y CDS | 1,184bp clean / 1,230 dirty (12/02); 1,326 clean [11/24]: tightening, flat over three sessions | DTCC, PROVISIONAL | — | LIQUID | KB-519 |
+| Nvidia backstop of CoreWeave capacity | Purchase obligation for unsold capacity | $6.3B initial order, through 2032-04-13 | order form of 9/9/2025 | THIRD-PARTY GUARANTEE in effect, Nvidia | VULCAN | KB-505 (P) |
+| Nvidia equity in CoreWeave | Shares | 47,213,353 at 9/30 | 13F | Equity | VULCAN | KB-505 (P) |
+| Nebius converts | Convertible senior notes | $4.0B upsized (March 2026; 2033 notes 2.63%; about $4.3B closed per press); $5.75B (August 2026: $3.45B 0.50% due 2030 + $2.3B 4.50% due 2034) | issue dates; not checked at Nebius filings | UNSECURED, Nebius | LIQUID / BROCK | S (press, law-firm notices) |
+| Nebius GPU-secured debt and long-term debt | Secured loans | a $775M deal reported; long-term debt about $8.5B in a recent quarter (one analysis) | S | SECURED by GPUs (as reported) | BROCK | S |
+| IREN GPU Financing 2.0 | Term loans and notes | up to $2,447M, fixed 9.0%; undrawn $1.5B through 12/31 | 10-Q | PARENT-GUARANTEED, IREN; pledges GPUs | BROCK | KB-385, KB-405 (P) |
+| IREN GPU Financing 3.0 | Equipment loans | $363M, about 9.51% | 10-Q | PARENT-GUARANTEED, IREN; pledges equipment | BROCK | KB-385 (P) |
 
 ## Tier 4 — the chip supplier as lender of last resort
 
 | Link | Instrument | Amount | Date, basis | Recourse / guarantee, to whom | Leg owner | Source |
 |---|---|---|---|---|---|---|
-| Nvidia guarantees, total | Maximum gross exposure (a CAP, not drawn) | $118.0B cap at 10/25 (from $108,529M baseline); amount drawn or outstanding UNKNOWN | 8-K Ex 99.2, 11/17 | THIRD-PARTY GUARANTEE by Nvidia | VULCAN (VULCAN-17) | KB-454 |
-| — of which SB Energy | Credit support guarantees | $105.0B cap; drawn UNKNOWN | same | Nvidia for SB Energy | VULCAN | KB-454 |
-| — of which neocloud land, power and shell | Guarantees | $3.5B | same | Nvidia for neoclouds (named UNKNOWN) | VULCAN | KB-454 |
-| — of which power and systems | Credit support | $9.5B (new line) | same | Nvidia; counterparty UNKNOWN | VULCAN | KB-454 |
-| Wall Street $500B chip-financing pledge | MoUs | $0 disbursed reported in three months (titles); MoUs not definitive | 11/19 | — | VULCAN | KB-466 |
+| Nvidia guarantees, total | Maximum gross exposure (a CAP, not drawn) | $118.0B at 10/25 (from a $108,529M baseline); "To date, we have not made any payments related to our guarantees" | 8-K Ex 99.2, 11/17 | THIRD-PARTY GUARANTEE by Nvidia | VULCAN (VULCAN-17) | KB-454 (P) |
+| — of which SB Energy | Credit-support guarantees | $105.0B cap, phase by phase, the first expected in fiscal 2029; drawn UNKNOWN | same | Nvidia for SB Energy | VULCAN | KB-454 (P) |
+| — of which neocloud land, power and shell | Guarantees | $3.5B; neoclouds not named | same | Nvidia for neoclouds (named UNKNOWN) | VULCAN / DEWEY census | KB-454 (P) |
+| — of which power and systems | Credit support | $9.5B (new line); counterparty UNKNOWN. ⚠️ SoftBank's separate "about $9.5B of advance payments for US power-generation equipment" (KB-470) is the same round number; **no link is established, so do not merge them** | same | Nvidia; counterparty UNKNOWN | VULCAN / DEWEY census | KB-454 (P); KB-470 (P) |
+| Conditionality | — | "Our commitments take effect only if the neoclouds secure financing to purchase the data center infrastructure products" | same | — | VULCAN | KB-466 (P) |
+| **ZanKore (Indonesia) $3.1B GPU loan** | Five-year bank loan with an Nvidia offtake backstop | $3.1B; Nvidia backstop to buy unsold compute up to 100 MW for six years "still not final"; SOFR+330 (an October figure) | **STALLED: syndication missed its end-October target; borrower model unsigned; BIS clearance needed** (Bloomberg 12/2 22:14 ET) | Nvidia offtake backstop (UNSIGNED); underwriters Citigroup, ING, Natixis, QNB, UOB | VULCAN / DEWEY census | KB-522 (R) |
+| Wall Street $500B chip-financing pledge | MoUs | $0 disbursed reported in three months (titles); MoUs not definitive; zero mentions in the Q3 8-K | 11/19 | — | VULCAN | KB-466 (P/S) |
+| Counterparty census (GMI Cloud, PaleBlueDot, Lambda, Crusoe, xAI, the UOB-led $6B ZanKore follow-on) | Backstops, guarantees, offtake | **UNKNOWN: DEWEY's census in progress** (REQ-DEWEY-20261203-001, due 12/08; VULCAN's held cells sent 3ca3b85e99) | — | — | DEWEY | pending |
 
 ## Tier 5 — developers and project finance (the thinnest equity)
 
 | Link | Instrument | Amount | Date, basis | Recourse / guarantee, to whom | Leg owner | Source |
 |---|---|---|---|---|---|---|
-| Volta | Loan | priced S+650 / OID 95 (+150bp vs the S+500 sounding under B) | 10/16 | UNKNOWN | VULCAN (S5 event 2) | KB-227 |
+| Volta | Loan | priced S+650 / OID 95 (+150bp vs the S+500 sounding, reading B) | 10/16 | UNKNOWN | VULCAN (S5 event 2) | KB-227 |
 | Firmus | ASX IPO | WITHDRAWN 10/09 | — | Equity | VULCAN (S5 event 1) | KB-209 |
 | Nexus Data Centers, Hubbard TX | Bridge loan; HY take-out | $15B bridge retained; $5-7B HY take-out shelved | 10/30 | Google guarantee ONCE OPERATING; tenant Anthropic | BROCK / VULCAN | KB-339 |
-| SpaceX GPU lease notes | Notes | about $32.1B public tranches, A3, 8.259%, upsized | priced 11/19-11/20 | UNKNOWN beyond rating | LIQUID | archive (STATUS 12/02 rotation) |
-| Aolani (Malaysia) | GPU loan | $480M, stalled after the BIS rule | 11/17, relay | UNKNOWN | BROCK / ZHAO | KB-459 |
-| Epoch Digital | Loan | $488M, delayed | 11/17, relay | UNKNOWN | BROCK | KB-459 |
-| Fermi | Customer prepayment; project financing | prepayment funded (amount not stated); project-financing deadline 2027-02-10; no executed lease (12/31 test) | 8-K 11/23; 10-Q | UNKNOWN | VULCAN / BROCK | KB-460, KB-478 |
+| SoftBank power-equipment advances (SB Energy chain) | Advance payments | about $9.5B advanced; $6.6B to recoup through project financing (mainly PORTS-Pike); loss about $3.7B (questioner's figure, not disputed) | SoftBank call 11/10 | UNKNOWN | VULCAN / WATT | KB-470 (P) |
+| SpaceX GPU lease notes | Notes | about $32.1B of public tranches, A3, 8.259%, upsized | priced 11/19-11/20 | UNKNOWN beyond rating | LIQUID (no read: 144A) | archive (STATUS 12/02 rotation) |
+| Aolani (Singapore, for Malaysia) | GPU loan | $480M (about 36,000 B200s), stalled after the BIS rule; five lenders reconsidering | 11/17, relay | UNKNOWN | BROCK / ZHAO | KB-459 (R) |
+| Epoch Digital (Malaysia) | Loan | $488M, delayed | 11/16, search summary | UNKNOWN | BROCK | KB-459 (S) |
+| Bank sell-downs at a discount | Loan sales | HSBC sold about $300M of the $18B Project Jupiter (Oracle-tied) loan at a steep discount (mid-80s per relays); ING and SocGen offering up to $800M of data-center loans | 11/17 and mid-November | Lender exits, not new issues | BROCK / LIQUID | S (search 12/03) |
+| Fermi | Customer prepayment; project financing; converts | prepayment funded (amount not stated in the 8-K); $431M 5% 2031 converts at 69 (about 14%, newsletter, unchecked); lease test 12/31; financing test 2027-02-10 | 8-K 11/23; newsletter 12/3 | UNKNOWN | VULCAN / BROCK | KB-460, KB-478 (P); KB-521 (S) |
 
-## Where it could break first — WORKING HYPOTHESIS, to test Friday
+## Where it could break first — reading after v1
 
-1. **Developers and the thinnest neoclouds (Tier 5, then Tier 3)** depend on deals clearing; both S5 events so far sit here (Firmus, Volta). Thursday's CoreWeave loan is the live test.
-2. **Nvidia's guarantee book (Tier 4)** is the bridge that lets risk travel UP from developers to the largest index weight: a developer default becomes an Nvidia exposure. SB Energy is 89% of the CAP ($105.0B of $118.0B, both maximum exposures, not drawn amounts), so one counterparty dominates the ceiling; what is actually drawn is UNKNOWN.
-3. **Payers (Tier 1)** have the most room (Aaa bonds inside talk, 0.75% converts) but run a free-cash gap (−$169.6B 2026E, mixed basis) they are now funding with debt.
-4. **The labs (Tier 0)** are the root: every lower link assumes their revenue. OpenAI's downsized round is the first sign the root is being priced.
+1. **Developers and the thinnest neoclouds (Tiers 5 and 3) still go first.** Both S5 events so far sit here (Firmus, Volta). This week adds lender-side friction in the same place: ZanKore's stalled syndication, the Malaysian loans, and bank sell-downs at a discount. Every one of those is a postponement or a lender exit, not a withdrawn new issue, so none moves the S5 letter (only PULLED or a +150bp flex does).
+2. **Nvidia's backstops (Tier 4) are where risk travels UP.** The new fact is that a backstop can be *unsigned* while the loan is in syndication (ZanKore). A lender who cannot get the backstop signed cannot sell the loan, so Nvidia's own credibility becomes part of the price of credit for its customers' customers. The $118.0B cap is still undrawn by Nvidia's own statement. SB Energy is 89% of the cap and does not take effect until fiscal 2029, so the near-term exposure is the small lines ($3.5B + $9.5B) plus contract backstops outside the guarantee table (CoreWeave $6.3B; ZanKore unsigned). Whether contract backstops sit inside or outside the $118.0B is UNKNOWN until the 10-Q.
+3. **Payers (Tier 1): HENRY's actuals sharpen this.** As a group the payers are still cash-positive on actuals (+$32.7B TTM), but Amazon (−$46.9B) and Oracle (−$28.7B) already borrow to build. On the 2026E estimate the group turns negative (−$169.6B, mixed basis), so the debt layer becomes load-bearing first at Amazon and Oracle. Their markets are open: 0.75% converts, Aaa bonds inside talk, Oracle CDS flat.
+4. **The labs (Tier 0) are the root, and the root is the least measured.** OpenAI's commitments are on the order of $1.4T against a run rate on the order of $50B (both S-grade, not like-for-like). The equity round cut to $20B is the first sign the root is being priced.
 
-**Gaps to fill by Friday:** lab revenue vs compute commitments (one basis); Meta and Alphabet funding lines; Nebius; recourse on the Meta-backed loan (after pricing); the counterparty behind Nvidia's $9.5B line; whether SB Energy's debt is drawn against the $105.0B cap.
+## Forward view (unscored; Will's 11/19 standing word)
+
+- **What I expect next (about two weeks, to Oracle's 10-Q about 12/15):** stress keeps showing up as friction on the thinnest links, with no clean break. CoreWeave's loan clears at or inside talk (about 0.85, unchanged), because an investment-grade, Meta-backed structure is a different credit from the borrower. ZanKore is re-cut rather than pulled (about 0.7 vs 0.1). The payers keep issuing at rising but open prices.
+- **The alternative that matters:** CoreWeave's loan prints wide (+50bp or more on the all-in yield, ORANGE), or a second Nvidia-backstopped loan is reported stalled in the same fortnight. Either would mean lenders are discounting Nvidia-linked support, not just pricing one borrower, and the break point would be moving up from Tier 5 to Tier 4.
+- **What would change my mind toward calm:** ZanKore signs its backstop and syndicates at or inside SOFR+330, and Nvidia's 10-Q shows the guarantee book unchanged or reduced through VULCAN-17's bull branches.
+- **What would change my mind toward stress:** Oracle's 10-Q shows uncommenced leases up again with prepayments falling, or Nvidia's 10-Q shows any guarantee payment or a new contract backstop.
+- **Two tests are already registered:** the loan grade (CATALYSTS 12/03 row) and Nvidia's exposure reading at the 10-Q (pre-statement 027cc67f4d). This map adds no new trigger.
+
+## Tradeability (for TERRY, per Will's 11/10 word)
+
+**One finding is material: an Nvidia backstop on a GPU loan was not final while the loan was in syndication (ZanKore).**
+- **Implication:** lenders may start pricing Nvidia's customer backstops as conditional. If that spreads, the thin neocloud and developer layer (CoreWeave, IREN, Nebius, Malaysian and Indonesian GPU borrowers) refinances wider, before the payers feel anything.
+- **Horizon:** the next two weeks, with CoreWeave's print as the first test today or tomorrow.
+- **What would invalidate it:** CoreWeave prints at or inside talk and ZanKore signs.
+- **Still unknown:** whether ZanKore's stall is about Nvidia at all, rather than the BIS clearance and the borrower's unsigned model. The relay names all three causes.
+
+It supports no new card from me today. TERRY's live CoreWeave card already keys on the same print, and the map adds context, not a new trigger.
+
+## Gaps still open after v1
+
+- Lab revenue vs compute commitments on one basis (HENRY declined; VULCAN holds S-grade figures only).
+- Alphabet's leases and other lines.
+- Which neoclouds sit under Nvidia's $3.5B, and who the $9.5B counterparty is (DEWEY census; Nvidia 10-Q).
+- Whether contract backstops sit inside or outside Nvidia's $118.0B.
+- Recourse on the Meta-backed loan (documents after pricing).
+- Oracle's $3.3B guarantee status (10-Q about 12/15).
+- Every cash-bond leg (LIQUID: terminal-gated).
+- Nebius figures checked at its own filings.
