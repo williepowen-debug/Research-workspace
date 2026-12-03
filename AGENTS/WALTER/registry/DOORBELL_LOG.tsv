@@ -1036,3 +1036,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-03	CREED	SIG-W-20261203-018	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T17:59:50Z (peers prome-58, terry-2e, krew-55, qube-19); handoff in inbox/WALTER; UNKNOWN, not DARK
 2026-12-03	REGINALD	SIG-W-20261203-018	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T17:59:50Z (peers prome-58, terry-2e, krew-55, qube-19); handoff in inbox/WALTER; UNKNOWN, not DARK
 2026-12-03	TERRY	SIG-W-20261203-017	NONE	LIVE	NO	NA	NA	NA		terry-2e live in ListAgents 2026-12-03T17:59:50Z; BOARD-only, SendMessage sent
+2026-12-03	HOMER	SIG-W-20261203-019	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T19:24:43Z; handoff in inbox/WALTER; UNKNOWN, not DARK
