@@ -1,0 +1,496 @@
+class	event_date	session_date	source	confirmed	notes
+CPI	2015-01-16	2015-01-16	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2015-02-20	2015-02-20	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2015-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2015-02-26	2015-02-26	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2015-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2015-03-24	2015-03-24	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2015-04-17	2015-04-17	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2015-05-22	2015-05-22	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2015-06-18	2015-06-18	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2015-07-17	2015-07-17	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2015-08-19	2015-08-19	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2015-09-16	2015-09-16	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2015-10-15	2015-10-15	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2015-11-17	2015-11-17	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2015-12-15	2015-12-15	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2016-01-20	2016-01-20	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2016-02-19	2016-02-19	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2016-03-16	2016-03-16	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2016-04-14	2016-04-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2016-05-17	2016-05-17	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2016-06-16	2016-06-16	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2016-07-15	2016-07-15	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2016-08-16	2016-08-16	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2016-09-16	2016-09-16	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2016-10-18	2016-10-18	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2016-11-17	2016-11-17	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2016-12-15	2016-12-15	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2017-01-18	2017-01-18	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2017-02-13	2017-02-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2017-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2017-02-15	2017-02-15	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2017-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2017-03-15	2017-03-15	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2017-04-14	2017-04-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2017-05-12	2017-05-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2017-06-14	2017-06-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2017-07-14	2017-07-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2017-08-11	2017-08-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2017-09-14	2017-09-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2017-10-13	2017-10-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2017-11-15	2017-11-15	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2017-12-13	2017-12-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2018-01-12	2018-01-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2018-02-14	2018-02-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2018-03-13	2018-03-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2018-04-11	2018-04-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2018-05-10	2018-05-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2018-06-12	2018-06-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2018-07-12	2018-07-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2018-08-10	2018-08-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2018-09-13	2018-09-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2018-10-11	2018-10-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2018-11-14	2018-11-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2018-12-12	2018-12-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2019-01-11	2019-01-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2019-02-11	2019-02-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2019-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2019-02-13	2019-02-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2019-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2019-03-12	2019-03-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2019-04-10	2019-04-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2019-05-10	2019-05-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2019-06-12	2019-06-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2019-07-11	2019-07-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2019-08-13	2019-08-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2019-09-12	2019-09-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2019-10-10	2019-10-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2019-11-13	2019-11-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2019-12-11	2019-12-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2020-01-14	2020-01-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2020-02-11	2020-02-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2020-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2020-02-13	2020-02-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2020-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2020-03-11	2020-03-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2020-04-10	2020-04-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2020-05-12	2020-05-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2020-06-10	2020-06-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2020-07-14	2020-07-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2020-08-12	2020-08-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2020-09-11	2020-09-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2020-10-13	2020-10-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2020-11-12	2020-11-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2020-12-10	2020-12-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2021-01-13	2021-01-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2021-02-08	2021-02-08	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2021-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2021-02-10	2021-02-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2021-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2021-03-10	2021-03-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2021-04-13	2021-04-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2021-05-12	2021-05-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2021-06-10	2021-06-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2021-07-13	2021-07-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2021-08-11	2021-08-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2021-09-14	2021-09-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2021-10-13	2021-10-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2021-11-10	2021-11-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2021-12-10	2021-12-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2022-01-12	2022-01-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2022-02-08	2022-02-08	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2022-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2022-02-10	2022-02-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2022-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2022-03-10	2022-03-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2022-04-12	2022-04-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2022-05-11	2022-05-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2022-06-10	2022-06-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2022-07-13	2022-07-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2022-08-10	2022-08-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2022-09-13	2022-09-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2022-10-13	2022-10-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2022-11-10	2022-11-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2022-12-13	2022-12-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2023-01-12	2023-01-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2023-02-10	2023-02-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2023-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2023-02-14	2023-02-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2023-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2023-03-14	2023-03-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2023-04-12	2023-04-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2023-05-10	2023-05-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2023-06-13	2023-06-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2023-07-12	2023-07-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2023-08-10	2023-08-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2023-09-13	2023-09-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2023-10-12	2023-10-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2023-11-14	2023-11-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2023-12-12	2023-12-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2024-01-11	2024-01-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2024-02-09	2024-02-09	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2024-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2024-02-13	2024-02-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2024-02 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+CPI	2024-03-12	2024-03-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2024-04-10	2024-04-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2024-05-15	2024-05-15	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2024-06-12	2024-06-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2024-07-11	2024-07-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2024-08-14	2024-08-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2024-09-11	2024-09-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2024-10-10	2024-10-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2024-11-13	2024-11-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2024-12-11	2024-12-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2025-01-15	2025-01-15	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2025-02-12	2025-02-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2025-03-12	2025-03-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2025-04-10	2025-04-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2025-05-13	2025-05-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2025-06-11	2025-06-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2025-07-15	2025-07-15	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2025-08-12	2025-08-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2025-09-11	2025-09-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2025-10-24	2025-10-24	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2025-12-18	2025-12-18	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2026-01-13	2026-01-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2026-02-13	2026-02-13	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2026-03-11	2026-03-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2026-04-10	2026-04-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2026-05-12	2026-05-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2026-06-10	2026-06-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2026-07-14	2026-07-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2026-08-12	2026-08-12	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2026-09-11	2026-09-11	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2026-10-14	2026-10-14	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2026-11-10	2026-11-10	FRED release/dates release_id=10	CONFIRMED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session
+CPI	2026-12-10	2026-12-10	FRED release/dates release_id=10	EXPECTED	FRED release 10 'Consumer Price Index'; 08:30 ET release -> that session; future date on FRED's release calendar only (BLS schedule page not saved: BLS refused this client, HTTP 403, see source/BLOCKED.tsv)
+FOMC	2015-01-28	2015-01-28	federalreserve.gov fed_fomchistorical2015.htm	CONFIRMED	scheduled; meeting 'January 27-28 Meeting - 2015'; statement monetary20150128a.htm; decision day = statement day
+FOMC	2015-03-18	2015-03-18	federalreserve.gov fed_fomchistorical2015.htm	CONFIRMED	scheduled; meeting 'March 17-18 Meeting - 2015'; statement monetary20150318a.htm; decision day = statement day
+FOMC	2015-04-29	2015-04-29	federalreserve.gov fed_fomchistorical2015.htm	CONFIRMED	scheduled; meeting 'April 28-29 Meeting - 2015'; statement monetary20150429a.htm; decision day = statement day
+FOMC	2015-06-17	2015-06-17	federalreserve.gov fed_fomchistorical2015.htm	CONFIRMED	scheduled; meeting 'June 16-17 Meeting - 2015'; statement monetary20150617a.htm; decision day = statement day
+FOMC	2015-07-29	2015-07-29	federalreserve.gov fed_fomchistorical2015.htm	CONFIRMED	scheduled; meeting 'July 28-29 Meeting - 2015'; statement monetary20150729a.htm; decision day = statement day
+FOMC	2015-09-17	2015-09-17	federalreserve.gov fed_fomchistorical2015.htm	CONFIRMED	scheduled; meeting 'September 16-17 Meeting - 2015'; statement monetary20150917a.htm; decision day = statement day
+FOMC	2015-10-28	2015-10-28	federalreserve.gov fed_fomchistorical2015.htm	CONFIRMED	scheduled; meeting 'October 27-28 Meeting - 2015'; statement monetary20151028a.htm; decision day = statement day
+FOMC	2015-12-16	2015-12-16	federalreserve.gov fed_fomchistorical2015.htm	CONFIRMED	scheduled; meeting 'December 15-16 Meeting - 2015'; statement monetary20151216a.htm; decision day = statement day
+FOMC	2016-01-27	2016-01-27	federalreserve.gov fed_fomchistorical2016.htm	CONFIRMED	scheduled; meeting 'January 26-27 Meeting - 2016'; statement monetary20160127a.htm; decision day = statement day
+FOMC	2016-03-16	2016-03-16	federalreserve.gov fed_fomchistorical2016.htm	CONFIRMED	scheduled; meeting 'March 15-16 Meeting - 2016'; statement monetary20160316a.htm; decision day = statement day
+FOMC	2016-04-27	2016-04-27	federalreserve.gov fed_fomchistorical2016.htm	CONFIRMED	scheduled; meeting 'April 26-27 Meeting - 2016'; statement monetary20160427a.htm; decision day = statement day
+FOMC	2016-06-15	2016-06-15	federalreserve.gov fed_fomchistorical2016.htm	CONFIRMED	scheduled; meeting 'June 14-15 Meeting - 2016'; statement monetary20160615a.htm; decision day = statement day
+FOMC	2016-07-27	2016-07-27	federalreserve.gov fed_fomchistorical2016.htm	CONFIRMED	scheduled; meeting 'July 26-27 Meeting - 2016'; statement monetary20160727a.htm; decision day = statement day
+FOMC	2016-09-21	2016-09-21	federalreserve.gov fed_fomchistorical2016.htm	CONFIRMED	scheduled; meeting 'September 20-21 Meeting - 2016'; statement monetary20160921a.htm; decision day = statement day
+FOMC	2016-11-02	2016-11-02	federalreserve.gov fed_fomchistorical2016.htm	CONFIRMED	scheduled; meeting 'November 1-2 Meeting - 2016'; statement monetary20161102a.htm; decision day = statement day
+FOMC	2016-12-14	2016-12-14	federalreserve.gov fed_fomchistorical2016.htm	CONFIRMED	scheduled; meeting 'December 13-14 Meeting - 2016'; statement monetary20161214a.htm; decision day = statement day
+FOMC	2017-02-01	2017-02-01	federalreserve.gov fed_fomchistorical2017.htm	CONFIRMED	scheduled; meeting 'Jan/Feb 31-1 Meeting - 2017'; statement monetary20170201a.htm; decision day = statement day
+FOMC	2017-03-15	2017-03-15	federalreserve.gov fed_fomchistorical2017.htm	CONFIRMED	scheduled; meeting 'March 14-15 Meeting - 2017'; statement monetary20170315a.htm; decision day = statement day
+FOMC	2017-05-03	2017-05-03	federalreserve.gov fed_fomchistorical2017.htm	CONFIRMED	scheduled; meeting 'May 2-3 Meeting - 2017'; statement monetary20170503a.htm; decision day = statement day
+FOMC	2017-06-14	2017-06-14	federalreserve.gov fed_fomchistorical2017.htm	CONFIRMED	scheduled; meeting 'June 13-14 Meeting - 2017'; statement monetary20170614a.htm; decision day = statement day
+FOMC	2017-07-26	2017-07-26	federalreserve.gov fed_fomchistorical2017.htm	CONFIRMED	scheduled; meeting 'July 25-26 Meeting - 2017'; statement monetary20170726a.htm; decision day = statement day
+FOMC	2017-09-20	2017-09-20	federalreserve.gov fed_fomchistorical2017.htm	CONFIRMED	scheduled; meeting 'September 19-20 Meeting - 2017'; statement monetary20170920a.htm; decision day = statement day
+FOMC	2017-11-01	2017-11-01	federalreserve.gov fed_fomchistorical2017.htm	CONFIRMED	scheduled; meeting 'Oct/Nov 31-1 Meeting - 2017'; statement monetary20171101a.htm; decision day = statement day
+FOMC	2017-12-13	2017-12-13	federalreserve.gov fed_fomchistorical2017.htm	CONFIRMED	scheduled; meeting 'December 12-13 Meeting - 2017'; statement monetary20171213a.htm; decision day = statement day
+FOMC	2018-01-31	2018-01-31	federalreserve.gov fed_fomchistorical2018.htm	CONFIRMED	scheduled; meeting 'January 30-31 Meeting - 2018'; statement monetary20180131a.htm; decision day = statement day
+FOMC	2018-03-21	2018-03-21	federalreserve.gov fed_fomchistorical2018.htm	CONFIRMED	scheduled; meeting 'March 20-21 Meeting - 2018'; statement monetary20180321a.htm; decision day = statement day
+FOMC	2018-05-02	2018-05-02	federalreserve.gov fed_fomchistorical2018.htm	CONFIRMED	scheduled; meeting 'May 1-2 Meeting - 2018'; statement monetary20180502a.htm; decision day = statement day
+FOMC	2018-06-13	2018-06-13	federalreserve.gov fed_fomchistorical2018.htm	CONFIRMED	scheduled; meeting 'June 12-13 Meeting - 2018'; statement monetary20180613a.htm; decision day = statement day
+FOMC	2018-08-01	2018-08-01	federalreserve.gov fed_fomchistorical2018.htm	CONFIRMED	scheduled; meeting 'Jul/Aug 31-1 Meeting - 2018'; statement monetary20180801a.htm; decision day = statement day
+FOMC	2018-09-26	2018-09-26	federalreserve.gov fed_fomchistorical2018.htm	CONFIRMED	scheduled; meeting 'September 25-26 Meeting - 2018'; statement monetary20180926a.htm; decision day = statement day
+FOMC	2018-11-08	2018-11-08	federalreserve.gov fed_fomchistorical2018.htm	CONFIRMED	scheduled; meeting 'November 7-8 Meeting - 2018'; statement monetary20181108a.htm; decision day = statement day
+FOMC	2018-12-19	2018-12-19	federalreserve.gov fed_fomchistorical2018.htm	CONFIRMED	scheduled; meeting 'December 18-19 Meeting - 2018'; statement monetary20181219a.htm; decision day = statement day
+FOMC	2019-01-30	2019-01-30	federalreserve.gov fed_fomchistorical2019.htm	CONFIRMED	scheduled; meeting 'January 29-30 Meeting - 2019'; statement monetary20190130a.htm; decision day = statement day
+FOMC	2019-03-20	2019-03-20	federalreserve.gov fed_fomchistorical2019.htm	CONFIRMED	scheduled; meeting 'March 19-20 Meeting - 2019'; statement monetary20190320a.htm; decision day = statement day
+FOMC	2019-05-01	2019-05-01	federalreserve.gov fed_fomchistorical2019.htm	CONFIRMED	scheduled; meeting 'April/May 30-1 Meeting - 2019'; statement monetary20190501a.htm; decision day = statement day
+FOMC	2019-06-19	2019-06-19	federalreserve.gov fed_fomchistorical2019.htm	CONFIRMED	scheduled; meeting 'June 18-19 Meeting - 2019'; statement monetary20190619a.htm; decision day = statement day
+FOMC	2019-07-31	2019-07-31	federalreserve.gov fed_fomchistorical2019.htm	CONFIRMED	scheduled; meeting 'July 30-31 Meeting - 2019'; statement monetary20190731a.htm; decision day = statement day
+FOMC	2019-09-18	2019-09-18	federalreserve.gov fed_fomchistorical2019.htm	CONFIRMED	scheduled; meeting 'September 17-18 Meeting - 2019'; statement monetary20190918a.htm; decision day = statement day
+FOMC	2019-10-11	2019-10-11	federalreserve.gov fed_fomchistorical2019.htm	CONFIRMED	UNSCHEDULED; meeting 'October 4 (unscheduled) - 2019'; statement monetary20191011a.htm; decision day = statement day
+FOMC	2019-10-30	2019-10-30	federalreserve.gov fed_fomchistorical2019.htm	CONFIRMED	scheduled; meeting 'October 29-30 Meeting - 2019'; statement monetary20191030a.htm; decision day = statement day
+FOMC	2019-12-11	2019-12-11	federalreserve.gov fed_fomchistorical2019.htm	CONFIRMED	scheduled; meeting 'December 10-11 Meeting - 2019'; statement monetary20191211a.htm; decision day = statement day
+FOMC	2020-01-29	2020-01-29	federalreserve.gov fed_fomchistorical2020.htm	CONFIRMED	scheduled; meeting 'January 28-29 Meeting - 2020'; statement monetary20200129a.htm; decision day = statement day
+FOMC	2020-03-03	2020-03-03	federalreserve.gov fed_fomchistorical2020.htm	CONFIRMED	UNSCHEDULED; meeting 'March 2 (unscheduled) Meeting - 2020'; statement monetary20200303a.htm; decision day = statement day
+FOMC	2020-03-15	2020-03-15	federalreserve.gov fed_fomchistorical2020.htm	CONFIRMED	UNSCHEDULED; meeting 'March 15 (unscheduled) Meeting - 2020'; statement monetary20200315a.htm; decision day = statement day
+FOMC	2020-03-23	2020-03-23	federalreserve.gov fed_fomchistorical2020.htm	CONFIRMED	UNSCHEDULED; meeting 'March 23 (notation vote) - 2020'; statement monetary20200323a.htm; decision day = statement day
+FOMC	2020-04-29	2020-04-29	federalreserve.gov fed_fomchistorical2020.htm	CONFIRMED	scheduled; meeting 'April 28-29 Meeting - 2020'; statement monetary20200429a.htm; decision day = statement day
+FOMC	2020-06-10	2020-06-10	federalreserve.gov fed_fomchistorical2020.htm	CONFIRMED	scheduled; meeting 'June 9-10 Meeting - 2020'; statement monetary20200610a.htm; decision day = statement day
+FOMC	2020-07-29	2020-07-29	federalreserve.gov fed_fomchistorical2020.htm	CONFIRMED	scheduled; meeting 'July 28-29 Meeting - 2020'; statement monetary20200729a.htm; decision day = statement day
+FOMC	2020-09-16	2020-09-16	federalreserve.gov fed_fomchistorical2020.htm	CONFIRMED	scheduled; meeting 'September 15-16 Meeting - 2020'; statement monetary20200916a.htm; decision day = statement day
+FOMC	2020-11-05	2020-11-05	federalreserve.gov fed_fomchistorical2020.htm	CONFIRMED	scheduled; meeting 'November 4-5 Meeting - 2020'; statement monetary20201105a.htm; decision day = statement day
+FOMC	2020-12-16	2020-12-16	federalreserve.gov fed_fomchistorical2020.htm	CONFIRMED	scheduled; meeting 'December 15-16 Meeting - 2020'; statement monetary20201216a.htm; decision day = statement day
+FOMC	2021-01-27	2021-01-27	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'January 26-27 2021'; statement monetary20210127a.htm; decision day = statement day
+FOMC	2021-03-17	2021-03-17	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'March 16-17* 2021'; statement monetary20210317a.htm; decision day = statement day
+FOMC	2021-04-28	2021-04-28	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'April 27-28 2021'; statement monetary20210428a.htm; decision day = statement day
+FOMC	2021-06-16	2021-06-16	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'June 15-16* 2021'; statement monetary20210616a.htm; decision day = statement day
+FOMC	2021-07-28	2021-07-28	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'July 27-28 2021'; statement monetary20210728a.htm; decision day = statement day
+FOMC	2021-09-22	2021-09-22	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'September 21-22* 2021'; statement monetary20210922a.htm; decision day = statement day
+FOMC	2021-11-03	2021-11-03	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'November 2-3 2021'; statement monetary20211103a.htm; decision day = statement day
+FOMC	2021-12-15	2021-12-15	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'December 14-15* 2021'; statement monetary20211215a.htm; decision day = statement day
+FOMC	2022-01-26	2022-01-26	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'January 25-26 2022'; statement monetary20220126a.htm; decision day = statement day
+FOMC	2022-03-16	2022-03-16	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'March 15-16* 2022'; statement monetary20220316a.htm; decision day = statement day
+FOMC	2022-05-04	2022-05-04	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'May 3-4 2022'; statement monetary20220504a.htm; decision day = statement day
+FOMC	2022-06-15	2022-06-15	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'June 14-15* 2022'; statement monetary20220615a.htm; decision day = statement day
+FOMC	2022-07-27	2022-07-27	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'July 26-27 2022'; statement monetary20220727a.htm; decision day = statement day
+FOMC	2022-09-21	2022-09-21	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'September 20-21* 2022'; statement monetary20220921a.htm; decision day = statement day
+FOMC	2022-11-02	2022-11-02	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'November 1-2 2022'; statement monetary20221102a.htm; decision day = statement day
+FOMC	2022-12-14	2022-12-14	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'December 13-14* 2022'; statement monetary20221214a.htm; decision day = statement day
+FOMC	2023-02-01	2023-02-01	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'Jan/Feb 31-1 2023'; statement monetary20230201a.htm; decision day = statement day
+FOMC	2023-03-22	2023-03-22	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'March 21-22* 2023'; statement monetary20230322a.htm; decision day = statement day
+FOMC	2023-05-03	2023-05-03	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'May 2-3 2023'; statement monetary20230503a.htm; decision day = statement day
+FOMC	2023-06-14	2023-06-14	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'June 13-14* 2023'; statement monetary20230614a.htm; decision day = statement day
+FOMC	2023-07-26	2023-07-26	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'July 25-26 2023'; statement monetary20230726a.htm; decision day = statement day
+FOMC	2023-09-20	2023-09-20	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'September 19-20* 2023'; statement monetary20230920a.htm; decision day = statement day
+FOMC	2023-11-01	2023-11-01	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'Oct/Nov 31-1 2023'; statement monetary20231101a.htm; decision day = statement day
+FOMC	2023-12-13	2023-12-13	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'December 12-13* 2023'; statement monetary20231213a.htm; decision day = statement day
+FOMC	2024-01-31	2024-01-31	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'January 30-31 2024'; statement monetary20240131a.htm; decision day = statement day
+FOMC	2024-03-20	2024-03-20	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'March 19-20* 2024'; statement monetary20240320a.htm; decision day = statement day
+FOMC	2024-05-01	2024-05-01	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'Apr/May 30-1 2024'; statement monetary20240501a.htm; decision day = statement day
+FOMC	2024-06-12	2024-06-12	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'June 11-12* 2024'; statement monetary20240612a.htm; decision day = statement day
+FOMC	2024-07-31	2024-07-31	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'July 30-31 2024'; statement monetary20240731a.htm; decision day = statement day
+FOMC	2024-09-18	2024-09-18	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'September 17-18* 2024'; statement monetary20240918a.htm; decision day = statement day
+FOMC	2024-11-07	2024-11-07	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'November 6-7 2024'; statement monetary20241107a.htm; decision day = statement day
+FOMC	2024-12-18	2024-12-18	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'December 17-18* 2024'; statement monetary20241218a.htm; decision day = statement day
+FOMC	2025-01-29	2025-01-29	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'January 28-29 2025'; statement monetary20250129a.htm; decision day = statement day
+FOMC	2025-03-19	2025-03-19	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'March 18-19* 2025'; statement monetary20250319a.htm; decision day = statement day
+FOMC	2025-05-07	2025-05-07	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'May 6-7 2025'; statement monetary20250507a.htm; decision day = statement day
+FOMC	2025-06-18	2025-06-18	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'June 17-18* 2025'; statement monetary20250618a.htm; decision day = statement day
+FOMC	2025-07-30	2025-07-30	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'July 29-30 2025'; statement monetary20250730a.htm; decision day = statement day
+FOMC	2025-09-17	2025-09-17	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'September 16-17* 2025'; statement monetary20250917a.htm; decision day = statement day
+FOMC	2025-10-29	2025-10-29	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'October 28-29 2025'; statement monetary20251029a.htm; decision day = statement day
+FOMC	2025-12-10	2025-12-10	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'December 9-10* 2025'; statement monetary20251210a.htm; decision day = statement day
+FOMC	2026-01-28	2026-01-28	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'January 27-28 2026'; statement monetary20260128a.htm; decision day = statement day
+FOMC	2026-03-18	2026-03-18	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'March 17-18* 2026'; statement monetary20260318a.htm; decision day = statement day
+FOMC	2026-04-29	2026-04-29	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'April 28-29 2026'; statement monetary20260429a.htm; decision day = statement day
+FOMC	2026-06-17	2026-06-17	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'June 16-17* 2026'; statement monetary20260617a.htm; decision day = statement day
+FOMC	2026-07-29	2026-07-29	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'July 28-29 2026'; statement monetary20260729a.htm; decision day = statement day
+FOMC	2026-09-16	2026-09-16	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'September 15-16* 2026'; statement monetary20260916a.htm; decision day = statement day
+FOMC	2026-10-28	2026-10-28	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled; meeting 'October 27-28 2026'; statement monetary20261028a.htm; decision day = statement day
+FOMC	2026-12-09	2026-12-09	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled meeting 'December 8-9* 2026' listed on the FOMC calendar (future); decision day = last meeting day; 14:00 ET statement -> that session
+FOMC	2027-01-27	2027-01-27	federalreserve.gov fed_fomccalendars.htm	CONFIRMED	scheduled meeting 'January 26-27 2027' listed on the FOMC calendar (future); decision day = last meeting day; 14:00 ET statement -> that session
+JPM_EARN	2015-01-14	2015-01-14	SEC EDGAR 0000019617-15-000045 (sec_sub_JPM_CIK0000019617-submissions-061.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2015-01-14 07:01 ET
+JPM_EARN	2015-04-14	2015-04-14	SEC EDGAR 0000019617-15-000301 (sec_sub_JPM_CIK0000019617-submissions-060.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2015-04-14 07:02 ET
+JPM_EARN	2015-07-14	2015-07-14	SEC EDGAR 0000019617-15-000362 (sec_sub_JPM_CIK0000019617-submissions-060.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2015-07-14 07:02 ET
+JPM_EARN	2015-10-13	2015-10-14	SEC EDGAR 0000019617-15-000421 (sec_sub_JPM_CIK0000019617-submissions-059.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2015-10-13 16:15 ET
+JPM_EARN	2016-01-14	2016-01-14	SEC EDGAR 0000019617-16-000642 (sec_sub_JPM_CIK0000019617-submissions-059.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2016-01-14 06:39 ET
+JPM_EARN	2016-04-13	2016-04-13	SEC EDGAR 0000019617-16-000950 (sec_sub_JPM_CIK0000019617-submissions-058.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2016-04-13 06:40 ET
+JPM_EARN	2016-07-14	2016-07-14	SEC EDGAR 0000019617-16-001048 (sec_sub_JPM_CIK0000019617-submissions-058.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2016-07-14 06:40 ET
+JPM_EARN	2016-10-14	2016-10-14	SEC EDGAR 0000019617-16-001142 (sec_sub_JPM_CIK0000019617-submissions-057.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2016-10-14 06:39 ET
+JPM_EARN	2017-01-13	2017-01-13	SEC EDGAR 0000019617-17-000058 (sec_sub_JPM_CIK0000019617-submissions-057.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2017-01-13 07:54 ET
+JPM_EARN	2017-04-13	2017-04-13	SEC EDGAR 0000019617-17-000353 (sec_sub_JPM_CIK0000019617-submissions-056.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2017-04-13 06:40 ET
+JPM_EARN	2017-07-14	2017-07-14	SEC EDGAR 0000019617-17-000472 (sec_sub_JPM_CIK0000019617-submissions-055.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2017-07-14 06:54 ET
+JPM_EARN	2017-10-12	2017-10-12	SEC EDGAR 0000019617-17-000545 (sec_sub_JPM_CIK0000019617-submissions-055.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2017-10-12 06:48 ET
+JPM_EARN	2018-01-12	2018-01-12	SEC EDGAR 0000019617-18-000004 (sec_sub_JPM_CIK0000019617-submissions-054.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2018-01-12 06:46 ET
+JPM_EARN	2018-04-13	2018-04-13	SEC EDGAR 0000019617-18-000082 (sec_sub_JPM_CIK0000019617-submissions-053.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2018-04-13 06:47 ET
+JPM_EARN	2018-07-13	2018-07-13	SEC EDGAR 0000019617-18-000147 (sec_sub_JPM_CIK0000019617-submissions-053.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2018-07-13 06:45 ET
+JPM_EARN	2018-10-12	2018-10-12	SEC EDGAR 0000019617-18-000196 (sec_sub_JPM_CIK0000019617-submissions-052.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2018-10-12 06:46 ET
+JPM_EARN	2019-01-15	2019-01-15	SEC EDGAR 0000019617-19-000002 (sec_sub_JPM_CIK0000019617-submissions-051.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2019-01-15 06:46 ET
+JPM_EARN	2019-04-12	2019-04-12	SEC EDGAR 0000019617-19-000060 (sec_sub_JPM_CIK0000019617-submissions-050.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2019-04-12 06:46 ET
+JPM_EARN	2019-07-16	2019-07-16	SEC EDGAR 0000019617-19-000120 (sec_sub_JPM_CIK0000019617-submissions-050.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2019-07-16 06:45 ET
+JPM_EARN	2019-10-15	2019-10-15	SEC EDGAR 0000019617-19-000194 (sec_sub_JPM_CIK0000019617-submissions-049.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2019-10-15 06:44 ET
+JPM_EARN	2020-01-14	2020-01-14	SEC EDGAR 0000019617-20-000082 (sec_sub_JPM_CIK0000019617-submissions-047.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2020-01-14 06:46 ET
+JPM_EARN	2020-04-14	2020-04-14	SEC EDGAR 0000019617-20-000280 (sec_sub_JPM_CIK0000019617-submissions-046.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2020-04-14 06:43 ET
+JPM_EARN	2020-07-14	2020-07-14	SEC EDGAR 0000019617-20-000362 (sec_sub_JPM_CIK0000019617-submissions-045.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2020-07-14 06:45 ET
+JPM_EARN	2020-10-13	2020-10-13	SEC EDGAR 0000019617-20-000427 (sec_sub_JPM_CIK0000019617-submissions-044.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2020-10-13 06:45 ET
+JPM_EARN	2021-01-15	2021-01-15	SEC EDGAR 0000019617-21-000071 (sec_sub_JPM_CIK0000019617-submissions-043.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2021-01-15 06:45 ET
+JPM_EARN	2021-04-14	2021-04-14	SEC EDGAR 0000019617-21-000281 (sec_sub_JPM_CIK0000019617-submissions-042.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2021-04-14 06:45 ET
+JPM_EARN	2021-07-13	2021-07-13	SEC EDGAR 0000019617-21-000363 (sec_sub_JPM_CIK0000019617-submissions-040.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2021-07-13 06:45 ET
+JPM_EARN	2021-10-13	2021-10-13	SEC EDGAR 0000019617-21-000446 (sec_sub_JPM_CIK0000019617-submissions-039.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2021-10-13 06:45 ET
+JPM_EARN	2022-01-14	2022-01-14	SEC EDGAR 0000019617-22-000079 (sec_sub_JPM_CIK0000019617-submissions-037.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2022-01-14 06:45 ET
+JPM_EARN	2022-04-13	2022-04-13	SEC EDGAR 0000019617-22-000313 (sec_sub_JPM_CIK0000019617-submissions-035.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2022-04-13 06:46 ET
+JPM_EARN	2022-07-14	2022-07-14	SEC EDGAR 0000019617-22-000410 (sec_sub_JPM_CIK0000019617-submissions-033.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2022-07-14 06:45 ET
+JPM_EARN	2022-10-14	2022-10-14	SEC EDGAR 0000019617-22-000486 (sec_sub_JPM_CIK0000019617-submissions-031.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2022-10-14 06:45 ET
+JPM_EARN	2023-01-13	2023-01-13	SEC EDGAR 0000019617-23-000063 (sec_sub_JPM_CIK0000019617-submissions-029.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2023-01-13 06:45 ET
+JPM_EARN	2023-04-14	2023-04-14	SEC EDGAR 0001628280-23-011546 (sec_sub_JPM_CIK0000019617-submissions-027.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2023-04-14 06:48 ET
+JPM_EARN	2023-07-14	2023-07-14	SEC EDGAR 0000019617-23-000425 (sec_sub_JPM_CIK0000019617-submissions-025.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2023-07-14 06:46 ET
+JPM_EARN	2023-10-13	2023-10-13	SEC EDGAR 0000019617-23-000508 (sec_sub_JPM_CIK0000019617-submissions-022.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2023-10-13 06:47 ET
+JPM_EARN	2024-01-12	2024-01-12	SEC EDGAR 0000019617-24-000049 (sec_sub_JPM_CIK0000019617-submissions-020.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2024-01-12 06:47 ET
+JPM_EARN	2024-04-12	2024-04-12	SEC EDGAR 0000019617-24-000315 (sec_sub_JPM_CIK0000019617-submissions-017.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2024-04-12 06:45 ET
+JPM_EARN	2024-07-12	2024-07-12	SEC EDGAR 0000019617-24-000446 (sec_sub_JPM_CIK0000019617-submissions-015.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2024-07-12 06:46 ET
+JPM_EARN	2024-10-11	2024-10-11	SEC EDGAR 0000019617-24-000555 (sec_sub_JPM_CIK0000019617-submissions-012.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2024-10-11 06:46 ET
+JPM_EARN	2025-01-15	2025-01-15	SEC EDGAR 0000019617-25-000040 (sec_sub_JPM_CIK0000019617-submissions-010.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2025-01-15 06:46 ET
+JPM_EARN	2025-04-11	2025-04-11	SEC EDGAR 0000019617-25-000332 (sec_sub_JPM_CIK0000019617-submissions-007.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2025-04-11 06:45 ET
+JPM_EARN	2025-07-15	2025-07-15	SEC EDGAR 0000019617-25-000518 (sec_sub_JPM_CIK0000019617-submissions-005.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2025-07-15 06:30 ET
+JPM_EARN	2025-10-14	2025-10-14	SEC EDGAR 0001628280-25-044845 (sec_sub_JPM_CIK0000019617-submissions-002.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2025-10-14 06:30 ET
+JPM_EARN	2026-01-13	2026-01-13	SEC EDGAR 0001628280-26-001902 (sec_sub_JPM_CIK0000019617.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2026-01-13 06:41 ET
+JPM_EARN	2026-04-14	2026-04-14	SEC EDGAR 0001628280-26-024990 (sec_sub_JPM_CIK0000019617.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2026-04-14 06:32 ET
+JPM_EARN	2026-07-14	2026-07-14	SEC EDGAR 0001628280-26-048078 (sec_sub_JPM_CIK0000019617.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2026-07-14 06:30 ET
+JPM_EARN	2026-10-13	2026-10-13	SEC EDGAR 0001628280-26-065582 (sec_sub_JPM_CIK0000019617.json)	CONFIRMED	8-K items 2.02,9.01; accepted 2026-10-13 06:30 ET
+JPM_EARN	2027-01-12..2027-01-15		pattern of JPM January 8-K 2.02 sessions 2015-2026	EXPECTED	not announced on a saved primary page (JPM IR page saved but has no 2027 date in its HTML (page is script-rendered)); January sessions 2015-01-14, 2016-01-14, 2017-01-13, 2018-01-12, 2019-01-15, 2020-01-14, 2021-01-15, 2022-01-14, 2023-01-13, 2024-01-12, 2025-01-15, 2026-01-13
+PAYROLLS	2015-01-09	2015-01-09	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2015-02-06	2015-02-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2015-03-06	2015-03-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2015-04-03	2015-04-03	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2015-05-08	2015-05-08	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2015-06-05	2015-06-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2015-07-02	2015-07-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2015-08-07	2015-08-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2015-09-04	2015-09-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2015-10-02	2015-10-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2015-11-06	2015-11-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2015-12-04	2015-12-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2016-01-08	2016-01-08	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2016-02-05	2016-02-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2016-03-04	2016-03-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2016-04-01	2016-04-01	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2016-05-06	2016-05-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2016-06-03	2016-06-03	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2016-07-08	2016-07-08	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2016-08-05	2016-08-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2016-09-02	2016-09-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2016-10-07	2016-10-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2016-11-04	2016-11-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2016-12-02	2016-12-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2017-01-06	2017-01-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2017-02-03	2017-02-03	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2017-03-10	2017-03-10	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2017-04-07	2017-04-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2017-05-05	2017-05-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2017-06-02	2017-06-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2017-07-07	2017-07-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2017-08-04	2017-08-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2017-09-01	2017-09-01	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2017-10-06	2017-10-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2017-11-03	2017-11-03	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2017-12-08	2017-12-08	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2018-01-05	2018-01-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2018-02-02	2018-02-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2018-03-09	2018-03-09	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2018-04-06	2018-04-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2018-05-04	2018-05-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2018-06-01	2018-06-01	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2018-07-06	2018-07-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2018-08-03	2018-08-03	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2018-09-07	2018-09-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2018-10-05	2018-10-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2018-11-02	2018-11-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2018-12-07	2018-12-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2019-01-04	2019-01-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2019-02-01	2019-02-01	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2019-03-08	2019-03-08	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2019-04-05	2019-04-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2019-05-03	2019-05-03	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2019-06-07	2019-06-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2019-07-05	2019-07-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2019-08-02	2019-08-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2019-09-06	2019-09-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2019-10-04	2019-10-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2019-11-01	2019-11-01	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2019-12-06	2019-12-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2020-01-10	2020-01-10	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2020-02-07	2020-02-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2020-03-06	2020-03-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2020-04-03	2020-04-03	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2020-05-08	2020-05-08	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2020-05 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+PAYROLLS	2020-05-11	2020-05-11	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2020-05 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+PAYROLLS	2020-06-05	2020-06-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2020-07-02	2020-07-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2020-08-07	2020-08-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2020-09-04	2020-09-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2020-10-02	2020-10-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2020-11-06	2020-11-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2020-12-04	2020-12-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2021-01-08	2021-01-08	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2021-02-05	2021-02-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2021-03-05	2021-03-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2021-04-02	2021-04-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2021-05-07	2021-05-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2021-06-04	2021-06-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2021-07-02	2021-07-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2021-08-06	2021-08-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2021-09-03	2021-09-03	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2021-10-08	2021-10-08	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2021-11-05	2021-11-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2021-12-03	2021-12-03	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2022-01-07	2022-01-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2022-02-04	2022-02-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2022-03-04	2022-03-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2022-04-01	2022-04-01	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2022-05-06	2022-05-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2022-06-03	2022-06-03	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2022-07-08	2022-07-08	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2022-08-05	2022-08-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2022-09-02	2022-09-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2022-10-07	2022-10-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2022-11-04	2022-11-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2022-12-02	2022-12-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2023-01-06	2023-01-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2023-02-03	2023-02-03	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2023-03-10	2023-03-10	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2023-04-07	2023-04-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2023-05-05	2023-05-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2023-06-02	2023-06-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2023-07-07	2023-07-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2023-08-04	2023-08-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2023-09-01	2023-09-01	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2023-10-06	2023-10-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2023-11-03	2023-11-03	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2023-12-08	2023-12-08	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2024-01-05	2024-01-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2024-01 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+PAYROLLS	2024-01-10	2024-01-10	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2024-01 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+PAYROLLS	2024-02-02	2024-02-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2024-03-08	2024-03-08	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2024-04-05	2024-04-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2024-05-03	2024-05-03	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2024-06-07	2024-06-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2024-07-05	2024-07-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2024-08-02	2024-08-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2024-08 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+PAYROLLS	2024-08-21	2024-08-21	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session; MULTI-DATE MONTH: FRED lists 2 dates in 2024-08 and does not say which is the month's headline release (one is likely a revision or seasonal-factor date); all kept, the rule names FRED's calendar
+PAYROLLS	2024-09-06	2024-09-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2024-10-04	2024-10-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2024-11-01	2024-11-01	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2024-12-06	2024-12-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2025-01-10	2025-01-10	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2025-02-07	2025-02-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2025-03-07	2025-03-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2025-04-04	2025-04-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2025-05-02	2025-05-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2025-06-06	2025-06-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2025-07-03	2025-07-03	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2025-08-01	2025-08-01	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2025-09-05	2025-09-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2025-11-20	2025-11-20	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2025-12-16	2025-12-16	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2026-01-09	2026-01-09	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2026-02-11	2026-02-11	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2026-03-06	2026-03-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2026-04-03	2026-04-03	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2026-05-08	2026-05-08	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2026-06-05	2026-06-05	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2026-07-02	2026-07-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2026-08-07	2026-08-07	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2026-09-04	2026-09-04	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2026-10-02	2026-10-02	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2026-11-06	2026-11-06	FRED release/dates release_id=50	CONFIRMED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session
+PAYROLLS	2026-12-04	2026-12-04	FRED release/dates release_id=50	EXPECTED	FRED release 50 'Employment Situation'; 08:30 ET release -> that session; future date on FRED's release calendar only (BLS schedule page not saved: BLS refused this client, HTTP 403, see source/BLOCKED.tsv)
+REGIONAL_PEAK	2015-01-21	2015-01-21	SEC EDGAR 8-K item 2.02; calendar quarter of session 2015Q1	CONFIRMED	3 of top-20 names' 8-K 2.02 map to this session (FULT,NIC,UCB); names filing in quarter: 17; TIE with 2015-01-29: earliest session taken
+REGIONAL_PEAK	2015-04-22	2015-04-22	SEC EDGAR 8-K item 2.02; calendar quarter of session 2015Q2	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (EWBC,FULT,NIC,UCB); names filing in quarter: 17
+REGIONAL_PEAK	2015-07-24	2015-07-24	SEC EDGAR 8-K item 2.02; calendar quarter of session 2015Q3	CONFIRMED	6 of top-20 names' 8-K 2.02 map to this session (ABCB,COLB,GBCI,PB,SSB,WSFS); names filing in quarter: 17
+REGIONAL_PEAK	2015-10-23	2015-10-23	SEC EDGAR 8-K item 2.02; calendar quarter of session 2015Q4	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (ABCB,GBCI,PB,SSB); names filing in quarter: 17
+REGIONAL_PEAK	2016-01-20	2016-01-20	SEC EDGAR 8-K item 2.02; calendar quarter of session 2016Q1	CONFIRMED	3 of top-20 names' 8-K 2.02 map to this session (FULT,NIC,UCB); names filing in quarter: 17; TIE with 2016-01-22,2016-01-28,2016-01-29: earliest session taken
+REGIONAL_PEAK	2016-04-22	2016-04-22	SEC EDGAR 8-K item 2.02; calendar quarter of session 2016Q2	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (ABCB,ASB,GBCI,SSB); names filing in quarter: 17
+REGIONAL_PEAK	2016-07-22	2016-07-22	SEC EDGAR 8-K item 2.02; calendar quarter of session 2016Q3	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (ABCB,ASB,GBCI,SSB); names filing in quarter: 17
+REGIONAL_PEAK	2016-10-21	2016-10-21	SEC EDGAR 8-K item 2.02; calendar quarter of session 2016Q4	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (ASB,GBCI,SSB,TXCP); names filing in quarter: 17
+REGIONAL_PEAK	2017-01-27	2017-01-27	SEC EDGAR 8-K item 2.02; calendar quarter of session 2017Q1	CONFIRMED	5 of top-20 names' 8-K 2.02 map to this session (COLB,FIBK,GBCI,SSB,WSFS); names filing in quarter: 17
+REGIONAL_PEAK	2017-04-21	2017-04-21	SEC EDGAR 8-K item 2.02; calendar quarter of session 2017Q2	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (ABCB,ASB,GBCI,SSB); names filing in quarter: 17; TIE with 2017-04-26: earliest session taken
+REGIONAL_PEAK	2017-07-21	2017-07-21	SEC EDGAR 8-K item 2.02; calendar quarter of session 2017Q3	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (ABCB,ASB,GBCI,SSB); names filing in quarter: 17
+REGIONAL_PEAK	2017-10-19	2017-10-19	SEC EDGAR 8-K item 2.02; calendar quarter of session 2017Q4	CONFIRMED	5 of top-20 names' 8-K 2.02 map to this session (ABCB,EWBC,HOMB,TXCP,WTFC); names filing in quarter: 17
+REGIONAL_PEAK	2018-01-23	2018-01-23	SEC EDGAR 8-K item 2.02; calendar quarter of session 2018Q1	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (FULT,SSB,WSFS,WTFC); names filing in quarter: 17; TIE with 2018-01-26: earliest session taken
+REGIONAL_PEAK	2018-04-19	2018-04-19	SEC EDGAR 8-K item 2.02; calendar quarter of session 2018Q2	CONFIRMED	3 of top-20 names' 8-K 2.02 map to this session (EWBC,HOMB,TXCP); names filing in quarter: 17; TIE with 2018-04-20,2018-04-26: earliest session taken
+REGIONAL_PEAK	2018-07-18	2018-07-18	SEC EDGAR 8-K item 2.02; calendar quarter of session 2018Q3	CONFIRMED	3 of top-20 names' 8-K 2.02 map to this session (FULT,NIC,WTFC); names filing in quarter: 17; TIE with 2018-07-19,2018-07-26: earliest session taken
+REGIONAL_PEAK	2018-10-18	2018-10-18	SEC EDGAR 8-K item 2.02; calendar quarter of session 2018Q4	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (EWBC,HOMB,TXCP,WTFC); names filing in quarter: 17
+REGIONAL_PEAK	2019-01-23	2019-01-23	SEC EDGAR 8-K item 2.02; calendar quarter of session 2019Q1	CONFIRMED	3 of top-20 names' 8-K 2.02 map to this session (UCB,WSFS,WTFC); names filing in quarter: 17; TIE with 2019-01-24,2019-01-25: earliest session taken
+REGIONAL_PEAK	2019-04-26	2019-04-26	SEC EDGAR 8-K item 2.02; calendar quarter of session 2019Q2	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (ASB,COLB,FIBK,WSFS); names filing in quarter: 17
+REGIONAL_PEAK	2019-07-18	2019-07-18	SEC EDGAR 8-K item 2.02; calendar quarter of session 2019Q3	CONFIRMED	3 of top-20 names' 8-K 2.02 map to this session (EWBC,HOMB,TXCP); names filing in quarter: 16; TIE with 2019-07-26: earliest session taken
+REGIONAL_PEAK	2019-10-17	2019-10-17	SEC EDGAR 8-K item 2.02; calendar quarter of session 2019Q4	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (EWBC,HOMB,TXCP,WTFC); names filing in quarter: 17; TIE with 2019-10-24: earliest session taken
+REGIONAL_PEAK	2020-01-22	2020-01-22	SEC EDGAR 8-K item 2.02; calendar quarter of session 2020Q1	CONFIRMED	5 of top-20 names' 8-K 2.02 map to this session (FULT,NIC,UCB,WSFS,WTFC); names filing in quarter: 17
+REGIONAL_PEAK	2020-04-22	2020-04-22	SEC EDGAR 8-K item 2.02; calendar quarter of session 2020Q2	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (FULT,NIC,UCB,WTFC); names filing in quarter: 17; TIE with 2020-04-24: earliest session taken
+REGIONAL_PEAK	2020-07-24	2020-07-24	SEC EDGAR 8-K item 2.02; calendar quarter of session 2020Q3	CONFIRMED	5 of top-20 names' 8-K 2.02 map to this session (ASB,COLB,GBCI,UBSI,WSFS); names filing in quarter: 17
+REGIONAL_PEAK	2020-10-23	2020-10-23	SEC EDGAR 8-K item 2.02; calendar quarter of session 2020Q4	CONFIRMED	5 of top-20 names' 8-K 2.02 map to this session (ABCB,ASB,GBCI,UBSI,WSFS); names filing in quarter: 17
+REGIONAL_PEAK	2021-01-28	2021-01-28	SEC EDGAR 8-K item 2.02; calendar quarter of session 2021Q1	CONFIRMED	5 of top-20 names' 8-K 2.02 map to this session (COLB,EWBC,SSB,UBSI,VLY); names filing in quarter: 18
+REGIONAL_PEAK	2021-04-23	2021-04-23	SEC EDGAR 8-K item 2.02; calendar quarter of session 2021Q2	CONFIRMED	5 of top-20 names' 8-K 2.02 map to this session (ABCB,ASB,GBCI,UBSI,WSFS); names filing in quarter: 18
+REGIONAL_PEAK	2021-07-23	2021-07-23	SEC EDGAR 8-K item 2.02; calendar quarter of session 2021Q3	CONFIRMED	6 of top-20 names' 8-K 2.02 map to this session (ABCB,ASB,GBCI,SSB,UBSI,WSFS); names filing in quarter: 18
+REGIONAL_PEAK	2021-10-20	2021-10-20	SEC EDGAR 8-K item 2.02; calendar quarter of session 2021Q4	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (FULT,NIC,UCB,WTFC); names filing in quarter: 18
+REGIONAL_PEAK	2022-01-28	2022-01-28	SEC EDGAR 8-K item 2.02; calendar quarter of session 2022Q1	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (ABCB,EBC,FIBK,GBCI); names filing in quarter: 18
+REGIONAL_PEAK	2022-04-21	2022-04-21	SEC EDGAR 8-K item 2.02; calendar quarter of session 2022Q2	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (COLB,EWBC,HOMB,TXCP); names filing in quarter: 17
+REGIONAL_PEAK	2022-07-21	2022-07-21	SEC EDGAR 8-K item 2.02; calendar quarter of session 2022Q3	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (EWBC,HOMB,TXCP,WTFC); names filing in quarter: 18
+REGIONAL_PEAK	2022-10-21	2022-10-21	SEC EDGAR 8-K item 2.02; calendar quarter of session 2022Q4	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (ASB,COLB,GBCI,WTFC); names filing in quarter: 18; TIE with 2022-10-26: earliest session taken
+REGIONAL_PEAK	2023-01-27	2023-01-27	SEC EDGAR 8-K item 2.02; calendar quarter of session 2023Q1	CONFIRMED	7 of top-20 names' 8-K 2.02 map to this session (ABCB,ASB,EBC,FIBK,GBCI,SSB,WSFS); names filing in quarter: 18
+REGIONAL_PEAK	2023-04-20	2023-04-20	SEC EDGAR 8-K item 2.02; calendar quarter of session 2023Q2	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (EWBC,HOMB,TXCP,WTFC); names filing in quarter: 17
+REGIONAL_PEAK	2023-07-20	2023-07-20	SEC EDGAR 8-K item 2.02; calendar quarter of session 2023Q3	CONFIRMED	5 of top-20 names' 8-K 2.02 map to this session (COLB,EWBC,HOMB,TXCP,WTFC); names filing in quarter: 18
+REGIONAL_PEAK	2023-10-19	2023-10-19	SEC EDGAR 8-K item 2.02; calendar quarter of session 2023Q4	CONFIRMED	4 of top-20 names' 8-K 2.02 map to this session (COLB,EWBC,HOMB,TXCP); names filing in quarter: 18
+REGIONAL_PEAK	2024-01-26	2024-01-26	SEC EDGAR 8-K item 2.02; calendar quarter of session 2024Q1	CONFIRMED	6 of top-20 names' 8-K 2.02 map to this session (ABCB,EBC,GBCI,SSB,UBSI,WSFS); names filing in quarter: 18
+REGIONAL_PEAK	2024-04-26	2024-04-26	SEC EDGAR 8-K item 2.02; calendar quarter of session 2024Q2	CONFIRMED	6 of top-20 names' 8-K 2.02 map to this session (ABCB,ASB,COLB,EBC,SSB,WSFS); names filing in quarter: 18
+REGIONAL_PEAK	2024-07-26	2024-07-26	SEC EDGAR 8-K item 2.02; calendar quarter of session 2024Q3	CONFIRMED	6 of top-20 names' 8-K 2.02 map to this session (ABCB,ASB,COLB,EBC,FIBK,WSFS); names filing in quarter: 18
+REGIONAL_PEAK	2024-10-25	2024-10-25	SEC EDGAR 8-K item 2.02; calendar quarter of session 2024Q4	CONFIRMED	6 of top-20 names' 8-K 2.02 map to this session (ABCB,ASB,EBC,FIBK,GBCI,WSFS); names filing in quarter: 18
+REGIONAL_PEAK	2025-01-24	2025-01-24	SEC EDGAR 8-K item 2.02; calendar quarter of session 2025Q1	CONFIRMED	7 of top-20 names' 8-K 2.02 map to this session (ASB,COLB,EBC,EWBC,GBCI,SSB,UBSI); names filing in quarter: 18
+REGIONAL_PEAK	2025-04-25	2025-04-25	SEC EDGAR 8-K item 2.02; calendar quarter of session 2025Q2	CONFIRMED	5 of top-20 names' 8-K 2.02 map to this session (ASB,EBC,GBCI,SSB,WSFS); names filing in quarter: 18
+REGIONAL_PEAK	2025-07-25	2025-07-25	SEC EDGAR 8-K item 2.02; calendar quarter of session 2025Q3	CONFIRMED	5 of top-20 names' 8-K 2.02 map to this session (ASB,COLB,EBC,GBCI,WSFS); names filing in quarter: 18
+REGIONAL_PEAK	2025-10-23	2025-10-23	SEC EDGAR 8-K item 2.02; calendar quarter of session 2025Q4	CONFIRMED	5 of top-20 names' 8-K 2.02 map to this session (EWBC,SSB,TXCP,UBSI,VLY); names filing in quarter: 17
+REGIONAL_PEAK	2026-01-23	2026-01-23	SEC EDGAR 8-K item 2.02; calendar quarter of session 2026Q1	CONFIRMED	6 of top-20 names' 8-K 2.02 map to this session (ASB,COLB,EBC,EWBC,GBCI,SSB); names filing in quarter: 19
+REGIONAL_PEAK	2026-04-24	2026-04-24	SEC EDGAR 8-K item 2.02; calendar quarter of session 2026Q2	CONFIRMED	6 of top-20 names' 8-K 2.02 map to this session (ABCB,COLB,EBC,GBCI,SSB,WSFS); names filing in quarter: 18
+REGIONAL_PEAK	2026-07-24	2026-07-24	SEC EDGAR 8-K item 2.02; calendar quarter of session 2026Q3	CONFIRMED	8 of top-20 names' 8-K 2.02 map to this session (ABCB,ASB,COLB,EBC,FIBK,GBCI,SSB,WSFS); names filing in quarter: 19
+REGIONAL_PEAK	2026-10-23	2026-10-23	SEC EDGAR 8-K item 2.02; calendar quarter of session 2026Q4	CONFIRMED	7 of top-20 names' 8-K 2.02 map to this session (ABCB,ASB,COLB,EBC,FIBK,GBCI,WSFS); names filing in quarter: 19
+REGIONAL_PEAK	2027-01-20..2027-01-28		pattern of January REGIONAL_PEAK sessions 2015-2026	EXPECTED	no top-20 bank date checked at a primary page; January peak sessions 2015-01-21, 2016-01-20, 2017-01-27, 2018-01-23, 2019-01-23, 2020-01-22, 2021-01-28, 2022-01-28, 2023-01-27, 2024-01-26, 2025-01-24, 2026-01-23
