@@ -75,6 +75,7 @@
 .lv-table .lv-td-desk_note,.lv-table .lv-td-id{color:var(--color-fg-muted)}
 .lv-table .lv-row-inside .lv-td-level,.lv-table .lv-row-inside .lv-td-position{color:var(--color-warn)}
 .lv-view{margin:0;max-width:90ch}
+.lv-opt:empty{display:none}
 .lv-table .lv-td-area{color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium);border-bottom:none;padding-bottom:1px}
 .lv-table .lv-row-grouped .lv-td-level{padding-left:12px}
 .lv-table .lv-td-touches,.lv-table .lv-td-kind{white-space:nowrap}
@@ -96,8 +97,8 @@
   <section class="lv-card" id="sec-qqq">
     <h2 class="lv-h2" id="h-qqq">QQQ<span class="lv-sub">Nasdaq-100 fund · levels kept by the QUBE desk</span></h2>
     <p class="lv-now" id="now-qqq">Last settled close <b class="lv-big dash-skeleton" data-draw="close-qqq" data-source="summary" data-field="last_close" data-where="ticker=QQQ">—</b> on <span class="dash-skeleton" data-draw="date-qqq" data-source="summary" data-field="last_date" data-where="ticker=QQQ">—</span> (<span class="lv-num dash-skeleton" data-draw="chg-qqq" data-source="summary" data-field="chg_pct" data-where="ticker=QQQ">—</span>% on the day). Tracked zone or gap it sits inside: <span class="lv-num dash-skeleton" data-draw="in-qqq" data-source="summary" data-field="inside" data-where="ticker=QQQ">—</span>. Nearest level above: <span class="lv-num dash-skeleton" data-draw="up-qqq" data-source="summary" data-field="next_above" data-where="ticker=QQQ">—</span>. Nearest level below: <span class="lv-num dash-skeleton" data-draw="dn-qqq" data-source="summary" data-field="next_below" data-where="ticker=QQQ">—</span>. <span class="dash-skeleton" data-draw="track-qqq" data-source="summary" data-field="track" data-where="ticker=QQQ">—</span> <span data-draw="areas-qqq" data-source="summary" data-field="areas" data-where="ticker=QQQ"></span></p>
-    <p class="lv-view" id="view-qqq" data-draw="view-qqq" data-source="summary" data-field="view" data-where="ticker=QQQ" hidden></p>
-    <p class="lv-note" id="others-qqq" data-draw="others-qqq" data-source="summary" data-field="others" data-where="ticker=QQQ" hidden></p>
+    <p class="lv-view dash-skeleton" id="view-qqq" data-draw="view-qqq" data-source="summary" data-field="view" data-where="ticker=QQQ">—</p>
+    <p class="lv-note lv-opt" id="others-qqq" data-draw="others-qqq" data-source="summary" data-field="others" data-where="ticker=QQQ"></p>
     <div class="lv-controls" role="group" aria-label="Chart window for QQQ">
       <button type="button" class="lv-btn" data-for="qqq" data-range="126" aria-pressed="false">6 months</button>
       <button type="button" class="lv-btn" data-for="qqq" data-range="252" aria-pressed="true">1 year</button>
@@ -153,8 +154,8 @@
   <section class="lv-card" id="sec-kre">
     <h2 class="lv-h2" id="h-kre">KRE<span class="lv-sub">Regional-bank fund · levels kept by the KREW desk</span></h2>
     <p class="lv-now" id="now-kre">Last settled close <b class="lv-big dash-skeleton" data-draw="close-kre" data-source="summary" data-field="last_close" data-where="ticker=KRE">—</b> on <span class="dash-skeleton" data-draw="date-kre" data-source="summary" data-field="last_date" data-where="ticker=KRE">—</span> (<span class="lv-num dash-skeleton" data-draw="chg-kre" data-source="summary" data-field="chg_pct" data-where="ticker=KRE">—</span>% on the day). Tracked zone or gap it sits inside: <span class="lv-num dash-skeleton" data-draw="in-kre" data-source="summary" data-field="inside" data-where="ticker=KRE">—</span>. Nearest level above: <span class="lv-num dash-skeleton" data-draw="up-kre" data-source="summary" data-field="next_above" data-where="ticker=KRE">—</span>. Nearest level below: <span class="lv-num dash-skeleton" data-draw="dn-kre" data-source="summary" data-field="next_below" data-where="ticker=KRE">—</span>. <span class="dash-skeleton" data-draw="track-kre" data-source="summary" data-field="track" data-where="ticker=KRE">—</span> <span data-draw="areas-kre" data-source="summary" data-field="areas" data-where="ticker=KRE"></span></p>
-    <p class="lv-view" id="view-kre" data-draw="view-kre" data-source="summary" data-field="view" data-where="ticker=KRE" hidden></p>
-    <p class="lv-note" id="others-kre" data-draw="others-kre" data-source="summary" data-field="others" data-where="ticker=KRE" hidden></p>
+    <p class="lv-view dash-skeleton" id="view-kre" data-draw="view-kre" data-source="summary" data-field="view" data-where="ticker=KRE">—</p>
+    <p class="lv-note lv-opt" id="others-kre" data-draw="others-kre" data-source="summary" data-field="others" data-where="ticker=KRE"></p>
     <div class="lv-controls" role="group" aria-label="Chart window for KRE">
       <button type="button" class="lv-btn" data-for="kre" data-range="126" aria-pressed="false">6 months</button>
       <button type="button" class="lv-btn" data-for="kre" data-range="252" aria-pressed="true">1 year</button>
@@ -224,8 +225,8 @@
       </table>
     </div>
     <h3 class="lv-h3" id="h-events">Dates ahead: market dates, and grades each desk owes</h3>
-    <p class="lv-note" id="cal-qqq" data-draw="cal-qqq" data-source="summary" data-field="cal" data-where="ticker=QQQ" hidden></p>
-    <p class="lv-note" id="cal-kre" data-draw="cal-kre" data-source="summary" data-field="cal" data-where="ticker=KRE" hidden></p>
+    <p class="lv-note lv-opt" id="cal-qqq" data-draw="cal-qqq" data-source="summary" data-field="cal" data-where="ticker=QQQ"></p>
+    <p class="lv-note lv-opt" id="cal-kre" data-draw="cal-kre" data-source="summary" data-field="cal" data-where="ticker=KRE"></p>
     <div class="lv-tablewrap">
       <table class="lv-table" id="table-events" data-source="events" data-row-key="key">
         <thead><tr>
@@ -289,7 +290,8 @@
       if (d.status === 'loading') return;
       const r = d.status === 'ok' ? d.data.find((x) => x.ticker === ticker) : null;
       const v = r ? r[field] : null;
-      el.hidden = !v; el.textContent = v || '';
+      el.classList.remove('dash-skeleton');
+      el.textContent = v || '';  // an empty note is collapsed by its own style; a drawing under `hidden` would never run again
     });
   }
 
