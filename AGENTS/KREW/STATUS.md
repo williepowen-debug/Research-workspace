@@ -1,6 +1,6 @@
 # KREW STATUS
 
-**Last Updated: 2026-12-02 21:42 ET (`date`) — SET 1 built (markings, charts, relationships, Q1 run; PROME packet on Will's program 21:27 ET). Prior: 2026-12-02 21:29 ET (`date`) — tranche A data build-out (PROME packet, Will's word 21:18 ET): `collection/DATA_MAP.md`. Prior: 2026-12-02 21:14 ET first session (Will's window; Claude Code, Claude Opus 5.5). Prior: 2026-12-02 13:19 ET scaffold by DAEDALUS → `git log -p -- AGENTS/KREW/STATUS.md`.**
+**Last Updated: 2026-12-02 22:11 ET (`date`) — charter changes (WALTER route; THE PROGRAM; file-arrival line) on Will's word in this window; SET 1 built earlier this evening.**
 
 ## Current judgment (2026-12-02, KREW's own)
 
@@ -66,9 +66,7 @@ Payrolls Fri 12/04 (10Y reaction, KRE on a yield-up day); FOMC 12/09; index reba
 
 ## BOTTOM LINE — 2026-12-02
 
-- **WORK:** first session; `FIRST_SESSION.md` spent. Refresh `collection/refresh_2026-12-02/` (State Street flows to 12/01, prices to 12/02); 7 observations; first view for TERRY and first brief for REGINALD; 4 themes.
-- **CHECKS:** corrections rc 0 (0 unreceipted); ledger staleness rc 0; read cap rc 0 (heuristic perimeter: KREW has no READS.tsv rows yet); no OPEN prediction rows.
-- **DELIVERY:** packets to PROME (completion, themes, READS rows), TERRY (first view), REGINALD (brief and vendor-field caution).
-- **TRANCHE A (same evening):** six datasets plus a fleet index, each in a dated folder with script and hashes (`collection/DATA_MAP.md`); 4 more observations; view facts filled, view unchanged.
-- **SET 1 (same evening):** marking ledger (7 markings, selection rule first), weekly and daily charts by script, 15 relationship readings (REL-KRW-001 to -015), Q1 defined and committed before it ran: TOO FEW TO SAY; P-01 TESTED, NO EDGE, P-02 SEEN; handovers from REGINALD and TERRY indexed in `collection/FLEET_INDEX.tsv`.
-- **OPEN:** charter line for Will's files (his word here); READS registration (PROME); REGINALD's boot-read of the brief (REGINALD, after PROME's check); FINRA daily short-volume history (HOLD, Will's word); constituent histories (HOLD, second build); second build on PROME's word after Will sees QUBE's set.
+- **WORK:** first session, tranche A and SET 1: refresh, six datasets with fleet index (`collection/DATA_MAP.md`), 13 observations, 7 chart markings with a written marking test, 2 charts, 15 relationship readings, Q1 run (TOO FEW TO SAY); first view for TERRY and brief for REGINALD; charter now carries THE PROGRAM, the WALTER route and the file-arrival line.
+- **CHECKS:** corrections rc 0; ledger staleness rc 0; read cap rc 0 (heuristic perimeter: no READS.tsv rows yet); no OPEN prediction rows.
+- **DELIVERY:** packets to PROME (first session, tranche A, SET 1, charter changes), TERRY (first view), REGINALD (brief); REGINALD and TERRY handovers indexed.
+- **OPEN:** READS registration (PROME); REGINALD's boot read of the brief (after PROME's check, DOCKET 12/04); FINRA daily short-volume history (HOLD, Will's word); next session runs THE PROGRAM's routine.

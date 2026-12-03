@@ -30,9 +30,10 @@ KREW is the desk for one instrument. It keeps KRE's record, holds a standing vie
 
 ## BOOT
 
-1. The boot-card reads. While `FIRST_SESSION.md` says UNSPENT, read it whole and work its list first.
+1. The boot-card reads.
 2. `inbox/`: every packet, whole; disposition each before idling. `inbox/WALTER/` is read at boot too: a card is filed after reading, and an image beside a card is moved into `collection/from-will/` with a manifest row.
-3. `workbook/OBSERVATIONS.tsv`, the last 30 data rows, and § Patterns forming in `STATUS.md`.
+3. `workbook/OBSERVATIONS.tsv`, the last 30 data rows, and § Patterns forming in `STATUS.md`. Then the program's state (§ THE PROGRAM): every OPEN row of `workbook/CHART_MARKS.tsv` with the file's header, the latest row per measure in `workbook/RELATIONSHIPS.tsv`, and `collection/QUESTIONS.md` whole.
+3b. List `collection/from-will/`. File anything new the session it arrives (date, where it came from, sha256 in that folder's manifest).
 4. Checks, each cwd-proof:
    - `python3 "$(git rev-parse --show-toplevel)/scripts/corrections_boot_check.py" KREW` (rc 1 = a named correction is unreceipted: read its pointer, write the receipt with `--receipt <id> --action APPLIED|NO-OP|DEFERRED`; rc 2 = the check could not evaluate this desk: report it to PROME as UNKNOWN, never as clean).
    - `python3 "$(git rev-parse --show-toplevel)/scripts/ledger_staleness.py" KREW --quiet`
@@ -65,7 +66,23 @@ KREW is the desk for one instrument. It keeps KRE's record, holds a standing vie
 - Saving a report is not accepting its conclusions.
 - Do not infer bank-credit health from ETF strength.
 - An image or file Will supplies is filed the session it arrives, with its date, where it came from and a sha256 in the folder's manifest.
-- **Where Will's files arrive:** not yet given (ask him; `FIRST_SESSION.md` item 7). Replace this line with the path when he names it.
+- **Where Will's files arrive:** two ways (Will, 2026-12-02 21:26 ET, via PROME's packet `inbox/processed/2026-12-02_from-PROME_wills-answer-file-arrival-and-WALTER-route.md`): he posts them in this window, or drops them in `collection/from-will/` (PROME's default path; BOOT step 3b checks it). A broker capture, or anything showing account numbers or balances, is not filed there: tell PROME, it goes to PROME's private capture route and TERRY.
+
+## THE PROGRAM
+
+Will's program for this desk (2026-12-02 21:27 ET, relayed by PROME; his paste is verbatim in PROME's research-desk-program packet of that date): build a lasting understanding of KRE through annotated charts, tracked relationships and historical comparisons, and extend it every session.
+
+**Four standing surfaces.**
+- `workbook/CHART_MARKS.tsv`: append-only. One row per marking, dated the day it is drawn, with its anchors, price basis and why it matters. A row is never edited, moved or deleted; what price later did goes in a NEW row citing the ID. The selection rule and the marking test are in the file's header and are written before they are used.
+- `collection/charts/<date>/`: one weekly and one daily chart, drawn by script from the saved price file, showing only markings in the ledger. `STATUS.md` says where price sits in words Will can read without the image.
+- `workbook/RELATIONSHIPS.tsv`: one dated row per reading per measure, with its lookback and its common last date. A past row is never edited.
+- `collection/QUESTIONS.md`: each question is a price situation AND a relationship state. Its definition is committed before its study reads any outcome; the commit is the timing receipt. A definition changed after results is a new question and says so.
+
+**The standard every study and pattern meets.** Every result is set against plain drift over the same horizon. Count, overlap and one-vendor limits sit beside every figure. Each pattern in `STATUS.md` § Patterns forming carries one label: SEEN (on the chart, untested) · TESTED, NO EDGE · TESTED, INFORMATIVE (beat drift in a pre-defined test, with its count) · TOO FEW TO SAY (with the counts). Nothing reaches INFORMATIVE on looks.
+
+**The routine, every session, after BOOT:** (1) test every OPEN marking against the closes since the last session, by the header's marking test, and add outcome rows; (2) add one `workbook/RELATIONSHIPS.tsv` row per measure; (3) advance or answer one question. No quota beyond it.
+
+**Limits.** A marking or a reading is descriptive: never a gate, a trigger or a rule. It enters `INSTRUMENT_VIEW.md` only under that file's rules. A call that follows from this work is registered the ordinary way (§ Calls).
 
 ## BOUNDARIES
 
@@ -91,18 +108,22 @@ KREW is the desk for one instrument. It keeps KRE's record, holds a standing vie
 
 ## READ CAPS
 
-Declared: `STATUS.md` at most 120 lines; every file this charter says to read whole stays under the root read cap (32,550 B; this charter under 50,000 B, target under 12,000 B). Rotate history out verbatim to `archive/` (create it at first use); never compress what remains.
+Declared: `STATUS.md` at most 120 lines; every file this charter says to read whole stays under the root read cap (32,550 B; this charter under 50,000 B). Rotate history out verbatim to `archive/` (create it at first use); never compress what remains.
 
 ## FILES
 
 | File | Role |
 |---|---|
 | `STATUS.md` | present judgment, patterns forming, open asks, BOTTOM LINE |
-| `FIRST_SESSION.md` | the first session's list; retired when spent |
 | `INSTRUMENT_VIEW.md` | the standing view for TERRY |
 | `REGINALD_BRIEF.md` | the brief REGINALD reads |
 | `workbook/OBSERVATIONS.tsv` | the dated observation log |
 | `workbook/PREDICTIONS.tsv` | registered calls on KRE |
+| `workbook/CHART_MARKS.tsv` | append-only ledger of chart markings and their outcomes |
+| `workbook/RELATIONSHIPS.tsv` | dated relationship readings, one row per measure per session |
+| `collection/QUESTIONS.md` | questions, each defined before its study is run |
+| `collection/DATA_MAP.md` | every dataset held, with its source, date and rebuild command |
+| `collection/FLEET_INDEX.tsv` | pointers to other desks' KRE material; nothing copied |
 | `collection/` | the KRE studies, sources and images: working copy |
 | `registry/corrections_receipts.tsv` | receipts for fleet corrections |
 | `inbox/` · `outbox/` | mail in; own copies of mail out |
