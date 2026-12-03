@@ -1,5 +1,21 @@
 # KREW — open questions (definitions written BEFORE outcomes are read)
 
+## Index (status labels only; added 2026-12-03 after a cold-boot review; definitions below are unchanged)
+
+| Q | Subject | State | Record |
+|---|---|---|---|
+| Q1 | pressing the lows, short interest above 100%, re-coupled | TOO FEW TO SAY (12/02) | `studies/2026-12-02_Q1/` |
+| Q2 | retest of a twice-held zone with weak participation | TOO FEW TO SAY (12/02); re-check after the 12/04 pivot test | `studies/2026-12-02_Q2/` |
+| Q3 | big share drop inside a 10% decline | TESTED, INFORMATIVE, fragile (12/03) | `studies/2026-12-03_Q3/` |
+| Q4 | holdings' beta and who leads a KRE break | SEEN | `studies/2026-12-02_SET2C/` |
+| Q5 | big banks one day ahead | TESTED, NO EDGE | `studies/2026-12-02_SET2C/` |
+| Q6 | 2-year, curve, high-yield, dollar, small-cap value | per series (HY and IWN STABLE; 2-year REGIME-BOUND) | `studies/2026-12-02_SET2C/` |
+| Q7 | HENRY's KRE/QQQ signature re-run | reads the same | `studies/2026-12-02_Q7_kre-qqq-rerun/` |
+| Q8 | KRE −3% on a market-holds, yields-down day | TESTED, NO EDGE (12/03) | `studies/2026-12-03_Q8/` |
+| SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
+
+**Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.
+
 **Rule:** each question's definition is committed before its study reads any outcome; the commit is the timing receipt (`git log -- AGENTS/KREW/collection/QUESTIONS.md`). A definition changed after seeing results is a NEW question and says so. Every result is set against plain drift and the base rate. Labels: SEEN (on the chart, untested) · TESTED, NO EDGE · TESTED, INFORMATIVE (beat drift in a pre-defined test, with its count).
 
 ## Q1 — Pressing the lows of a 12% decline with short interest above the share count, while moving with bank stocks: what followed? (written 2026-12-02, to run 2026-12-02)
@@ -24,13 +40,13 @@
 
 **Pre-stated reading:** the short-interest state is INFORMATIVE only if the 63-session further-fall rate of the situation arm differs from SI-LOW by 15 points or more AND each arm has at least 8 episodes; otherwise TESTED, NO EDGE, or TOO FEW TO SAY with the counts. The return comparison against DRIFT and DEPTH is reported either way. Today's case is in none of the outcome counts (its window is not complete).
 
-## Q2 — Retesting a twice-held support zone while few holdings are above their averages (written 2026-12-02, NOT yet run)
+## Q2 — Retesting a twice-held support zone while few holdings are above their averages (written 2026-12-02; run 2026-12-02: TOO FEW TO SAY)
 
 **Situation:** KRE closes within 1% above the top of a zone of 2+ close-basis turning-point lows (±10-session pivots within 1.5%, the CHART_MARKS rule), after a decline of at least 8% from the prior 63-session high close, while the share of KRE members above their own 50-day average (REL participation, unweighted count, unadjusted closes) is at or under 20%. **Comparison:** the same retest with the share at or above 50%; DRIFT. **Outcome within 21 sessions:** a close 5% or more below the zone's low versus a close 5% or more above the retest close, whichever comes first, or neither. **Membership caveat before running:** point-in-time membership is held only at 6/30, 10/09 and 12/01/2026; earlier dates would apply the 12/01 list backwards (survivorship: banks that failed or merged are missing). Run only with that caveat stated beside every count. **Applies today:** KRE is 0.2% above CM-KRW-002 (68.32–68.54).
 
 **Run 2026-12-02 22:40 ET** (`studies/2026-12-02_Q2/`; implementation choices committed before the run, 9f6a2b521d; definition above unchanged): **TOO FEW TO SAY.** Low participation 7 episodes (5 rose 5% first, 2 fell first), high participation 1; 8 each required. Retests after an 8% decline almost never occur with broad participation. Today is not yet a situation day: the 11/20 anchor is provisional until Fri 12/04.
 
-## Q3 — A big share-count drop inside a 10% decline (written 2026-12-02, NOT yet run)
+## Q3 — A big share-count drop inside a 10% decline (written 2026-12-02; run 2026-12-03: TESTED, INFORMATIVE, fragile)
 
 **Disclosure:** the unconditional version of this was already read in tranche A (A2: after five-session drops past 15%, NAV over 21 sessions had median +0.6% against +0.9% for all windows). This question adds a depth condition and is therefore partly informed by seen results; it says so.
 
