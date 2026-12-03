@@ -1,8 +1,9 @@
 # KREW STATUS
 
-**Last Updated: 2026-12-03 11:0x ET (`date` 11:01) — session 12/03 B (Will's window, launched from the desk directory) in progress, before the close: boot, inbox filed, COR-20261203-02 receipted NO-OP, 12/02 share count read (creations, OBS-KRW-029), causes from REGINALD and WALTER logged (OBS-KRW-030, -031). Earlier 12/03: closed out 09:56 ET for Will's machine switch; SET 5 built; Q3 and Q8 run.**
+**Last Updated: 2026-12-03 12:5x ET (`date` 12:55) — session 12/03 B (Will's window) before the close: cause asks (REGINALD: nothing dated 04:00–05:30 ET, OBS-KRW-036, -040); day context (volume about 5x, puts 8.6 to 1, OBS-KRW-037 to -039); Q9 TOO FEW TO SAY; patterns program wave 1 (PROME brief, Will 12:46 ET): plan `collection/RESEARCH_PLAN_2026-12-03.md`, Q10–Q12 all NO EDGE (OBS-KRW-042 to -044); TERRY and PROME packets sent. Earlier 12/03: closed out 09:56 ET; SET 5; Q3, Q8.**
 
 ## RESUME HERE (written at closeout 2026-12-03; read this first)
+- **12/03 B, after 12:55 ET:** next is the 16:30 grade (BOTTOM LINE § OPEN 1). Today's settled close also classifies 12/03 under Q9, Q10, Q11 and Q12 (each study's README § Today); write those rows at the grade. Wave 2 of the plan waits on Will.
 - **12/03 B, 11:01 ET:** KRE $66.61 (−2.69%, intraday) vs KBWB −1.87%, SPY −0.22%, 10Y 5.07 (down); volume 29.2M by 11:01 (OBS-KRW-032). Cause on the record: no bank, credit or regulator event (REGINALD 10:43 ET); fall began overnight with bitcoin after the 12/02 post-quantum alert, link INFERRED (WALTER 001). Shares outstanding ROSE 3.3% into 12/02 (OBS-KRW-029); 12/03's posts tomorrow.
 - **Price:** last settled close $68.45 (12/02, Yahoo). On 12/03 KRE traded $66.09 (−3.45%) at 09:44 ET, intraday, under the support zone, on a yield-DOWN day, broad across all holdings (OBS-KRW-025, -026). The 12/03 close is NOT yet graded.
 - **View (12/02, unchanged until graded):** about $65–72 through 12/31, rates first; 30% a close under $65, 5% under $60 (unscored). The published copy for TERRY is `INSTRUMENT_VIEW.md`. It changes if 12/03 closes under 68.32 with KRE lagging KBWB.
