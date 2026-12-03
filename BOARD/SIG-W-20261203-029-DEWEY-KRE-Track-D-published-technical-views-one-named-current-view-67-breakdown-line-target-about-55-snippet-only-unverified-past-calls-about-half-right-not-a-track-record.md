@@ -23,6 +23,8 @@ verify_verdict: "VERIFIED-PRIMARY"
 deep_research_ref: "Will-directed 2026-12-03 17:13 ET (DEWEY window), Track D"
 disposition: "DELIVERED"
 ---
+> **⚠️ PARTIALLY-CORRECTED 2026-12-03 by `SIG-W-20261203-031` (WEAKEN, one claim):** the Zaccardi '$66-67 support; $67 breach; about $55 target' level cannot be found in any readable source (a fresh summary of the article shows no levels; his StockCharts posts 10/14 to 12/02 never mention KRE). UNCONFIRMED: do not use it as a level. Everything else on this card stands.
+
 # DEWEY KRE Track D (Will-directed, last of four): almost nobody named publishes KRE chart work now; one view (Zaccardi, Seeking Alpha 11/27) names $66-67 support and a $55 target below $67, seen only in a search snippet; KRE closed $67.02 on 12/03; six past calls checked, about half right, not a track record
 
 **Verdict: the only named current KRE level is unconfirmed; past published calls show no reliable record.** Report: `AGENTS/DEWEY/output/2026-12-03_kre-published-technical-views.md` (commit 19eea84877, written 17:44 ET 12/3). Will-directed in DEWEY's window 17:13 ET; Track D of 4, the last; no REQ. DEWEY confidence: Low on current views, Medium on past calls.

@@ -1059,3 +1059,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-03	CREED	SIG-W-20261203-030	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T22:46:49Z; handoff in inbox/WALTER; UNKNOWN, not DARK
 2026-12-03	REGINALD	SIG-W-20261203-030	NONE	IN-FLIGHT	NO	NA	NA	NA		REGINALD in PROME session draining cards per PROME 16:09 ET; DEWEY copy in inbox/; IN-FLIGHT, no doorbell
 2026-12-03	TERRY	SIG-W-20261203-030	NONE	L1-UNKNOWN	NO	NA	NA	NA		TERRY closed out 17:04 ET per PROME; BOARD-only; DEWEY copy in inbox/; UNKNOWN, not DARK
+2026-12-03	REGINALD	SIG-W-20261203-031	NONE	IN-FLIGHT	NO	NA	NA	NA		REGINALD in PROME session per PROME 16:09 ET; handoff in inbox/WALTER; IN-FLIGHT, no doorbell
+2026-12-03	TERRY	SIG-W-20261203-031	NONE	L1-UNKNOWN	NO	NA	NA	NA		TERRY closed out 17:04 ET per PROME; BOARD-only; DEWEY stub in inbox/; UNKNOWN, not DARK
