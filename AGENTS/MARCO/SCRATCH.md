@@ -34,7 +34,9 @@
 - 12/30: AEWR IFR.
 - **~2027-01-04: Banxico November + MAR-28 revision watch.**
 - 2027-03-12: SFB/DAB read.
-- ✅ 12/03 s47 (interim, before closeout): WQ-800 A encoded (EMG-01 now NORMAL on the >6,705 line; Canada leg retired; T-100 Canada→FL docketed 2027-02-11; owner-exit not adopted) · WQ-773 charter lines applied + step 12 routing fixed (Will's word in this window) · NEXUS_BRIEF still says "EMG-01 ELEVATED": REWRITE it at closeout (a threshold changed) · CORAL 12/02 reply still in top-level inbox (info; condo slice 441→540).
+- ✅ 12/03 s47 (interim, before closeout): WQ-800 A encoded (EMG-01 now NORMAL on the >6,705 line; Canada leg retired; T-100 Canada→FL docketed 2027-02-11; owner-exit not adopted) · WQ-773 charter lines applied + step 12 routing fixed (Will's word in this window) · NEXUS_BRIEF still says "EMG-01 ELEVATED": REWRITE it at closeout (a threshold changed).
+- ✅ 12/03 s47 open-items pass: H-2A court checkpoint read (ECF 111; no new rule; next 12/24, `KB-WFD-34`) · MIA own October NOT yet posted (Sep control 200) · MIA baseline sorted (no duplicate months existed) · `bts_airport_pull.py` guard now covers any non-MCO/FLL/MIA set · CORAL reply processed, condo 441→540 into `KB-CAN-55`, inbox 0 · MAR-11 off the active STATUS table · Canadian license exchanges SoFla Q1–Q3 1,386 (+17%) `KB-CAN-56`; statewide FLHSMV leg still OVERDUE (Q3 report PDF 403, not evaded) · October remittance jump: calendar and Sep-rebound ruled out, cause open (`KB-REM-14`) · NEW `tools/sdl01_pull.py` for Fri 12/4 (`--month 2026-11`; MAR-29 line 31,955k; pull early).
+- NOT done (low priority, Channel 4 LOW): Laredo FF funded ratio, Nogales TPT basis. FLDOE leg waits on the ~12/15 release.
 - PREDICTIONS archive pass: move MAR-11, MAR-28 and MAR-30 to the resolved set.
 
 ## OPEN THREADS
