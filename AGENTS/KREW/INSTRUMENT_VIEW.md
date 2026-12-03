@@ -17,7 +17,7 @@
 | Level | What | Date and basis | Frozen or tracked |
 |---|---|---|---|
 | $67.02 | last close | 12/03 regular-session close, Yahoo | tracked |
-| $68.32–68.54 | support zone CM-KRW-002, TESTED-BROKE 12/03 (CM-KRW-011); a descriptive line drawn on two past lows, not tested as resistance (Q15: a broken low acts like any level at that distance) | closes 10/14, 11/20, Yahoo | frozen |
+| $68.32–68.54 | support zone CM-KRW-002, TESTED-BROKE 12/03 (CM-KRW-011); a descriptive line drawn on two past lows, not tested as resistance (Q15: no difference of 15 points or more from any level at that distance; a small one, like Osler's 4.6 points in currencies, would not show) | closes 10/14, 11/20, Yahoo | frozen |
 | $66.01 | 12/03 low | intraday, Yahoo | frozen |
 | $62.62 | 2026 low close (CM-KRW-005) | 3/18 close, Yahoo | frozen |
 | $70.80 / $71.09 | 50-day / 200-day average (20-day $70.68) | 12/03 close, KREW's routine (unadjusted Yahoo closes) | tracked |
