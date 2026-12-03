@@ -19,6 +19,8 @@
 
 - [2026-12-02] **Will's corrections, one session (all mine):** (1) a bond fund's price move on its ex-date is not a return: HYG/LQD went ex 12/01 (first business day, monthly) and my 'junk funds fell on rates' died on total return; the vendor's dividend history was EMPTY, so read the issuer's table (fleet memory `finding_a_spread_needs_a_basis_neutral_to_what_its_legs_do_not_share` n+1). (2) SKEW is a PRICE-shape index; never write 'protection buying' from it without strike volume or open interest. (3) My outlook buckets left a rates-led break unnamed (LESSONS § enumerate the outcome space, recurrence); write an explicit grading order (a break wins over a later recovery). (4) Label judgment-sized odds moves DISCRETIONARY; report a pre-registered cell as an observation, causes qualified. (5) Chips need not lead a healthy session: grade breadth, report SMH.
 
+- [2026-12-02] **A test line set AT the prior close makes the cell a coin flip on the smallest move.** The 12/02 rates leg was 10Y par ≥ 5.06 (the 12/01 close); it printed 5.07, and A vs C (a five-point odds move vs none) turned on 1bp. RSP had a $0.20 provisional margin; the rates leg had none. Next pre-registration: give every leg a margin band or set the line away from the prior close, and say which.
+
 ## Findings
 
 - [2026-04-17] When oil shocks reverse on unilateral headlines, regional-bank beta (KRE, APO) gives back most of the AM rally by close — conviction bid is small vs beta bid.
@@ -55,18 +57,17 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-02 Wednesday (Will's own window, launched 10:01 ET; desktop; Claude Code, Opus 5.5; session 78a7dcde)
+### CHANGES SINCE — 2026-12-02 Wednesday afternoon and close (session henry-6c; peer-message window opened by DAEDALUS 13:53 ET, no full boot; desktop, Claude Code, Opus 5.5)
 
-- **Boot:** 12/01 legs confirmed (RSP 218.59 held; VIX settle 19.26 Cboe and FRED; FRED SP500 7,404.20); SKEW 12/01 152.58 ORANGE; WALTER lane 9 → 0; corrections rc 0. Vendor gamma 14d/35d sign split, no regime.
-- **FRED 12/01:** HY 351 (−9), BB 206, B 386, CCC 1,353; IG 95. Treasury par 12/01 3Y–10Y +11 to +13bp.
-- **View re-cut (Will's question):** range / credit-led / break without credit leading (mostly rates) / repair = **55 / 5 / 10 / 30** to the 12/9 close, unscored; grading order in STATUS § MIDDAY (break wins; repair is an END test).
-- **Corrections:** HYG/LQD ex-distribution (KB ML-HEN-282); SKEW price not flow (ML-HEN-281). TERRY packet on the rates-led bucket (3ea05f06de).
-- **12/02 close read pre-registered (e12e94f7e0, 12:07 ET; labels a9460b82ad):** A/B/C/D on RSP vs 218.59 and 10Y par vs 5.06; odds moves DISCRETIONARY. Session wake 16:37 ET (CronCreate, session-only: dies if the window closes); closeout ran 12:4x ET BEFORE the market close, so PROME holds a backup wake (packet 2026-12-02_from-HENRY_close-grade-wake-request).
-- STATUS at 96% of the read cap after four verbatim rotations (STATUS_COLD § ROT-12/02 to -12/02d).
+- **Earlier the same day** (Will's window 78a7dcde, 10:01–12:4x ET): boot, view re-cut 55/5/10/30, HYG/LQD ex-date correction, close test pre-registered (e12e94f7e0). Detail in `git log -p -- AGENTS/HENRY/MEMORY.md`.
+- **KREW (KRE) and QUBE (QQQ) instrument desks** built by DAEDALUS today. HENRY answered (3e5820b800): they quote HENRY's levels with date; gamma flip, net GEX and walls from either fund's options stay HENRY's; QUBE may get a fresh QQQ map only by asking. Will ruled WQ-816 A at 14:30 ET: TERRY builds QQQ cards from QUBE's call; HENRY's levels, walls and H4 stay HENRY's.
+- **12/02 close graded cell A** (RSP 219.62 vs 218.59; 10Y par 5.07 vs 5.06, by 1bp) ⇒ view **50 / 5 / 10 / 35** to the 12/9 close (ML-HEN-285). S&P 7,401.26, 38.80 over the 200-day; SMH −2.51%; KRE −0.64%.
+- WALTER 017–031, 033, 040 consumed: Reuters poll 93/93 Dec 9 hike (ML-HEN-283, HEN-63 not re-marked), MBA apps X-only (-284), Dragosch excess-liquidity chart (-286).
+- Treasury par: use `…/interest-rates/current-month/par-yield-curve/csv/current-month.csv`; the old `daily-treasury-rates.csv` forms 404. Cboe VIX history redirects to cdn-api.cboe.com (plain 307, not a block).
 
 ### NEXT SESSION
 
-1. If the 12/02 close was not graded in-session: grade the A/B/C/D cell exactly as committed (STATUS § MIDDAY), observation only, then lead with what held or failed and whether positioning changes.
-2. FRED HY 12/02 and SP500 12/02; HEN-65 and payrolls 12/4; FOMC 12/9 grades the 55/5/10/30 buckets (HEN-63 same day); CPI 12/10.
-3. **Fund-gauge repair PENDING:** `credit_monitor.py` HY fund proxy is price-only; fix must reproduce HYG 11/30 → 12/01 +0.02% (with $0.395001) and LQD −0.66% (with $0.439215) before closing.
-4. LESSONS rotated 12/02 (69%, ex-date rule added). STATUS is at 98% of the read cap: rotate § TUE 12/01 CLOSE after the 12/02 grade. DAEDALUS K38–K52; broadening letter; ECON_CALENDAR rebuild before 12/21.
+1. **12/03 AM:** VIX 12/02 settle (no Cboe or FRED row at 19:30 ET; vendor 18.38); FRED SP500 and HY 12/02 (repair needs HY ≤ 350 on 12/9; last 351); RSP 12/02 re-pull.
+2. **Inbox, both opened, carried:** VULCAN who-pays legs 1–4 by **Fri 12/04** ('no read' is allowed; HEN-36 FCF owner); PROME: add ADP's monthly report to ECON_CALENDAR from ADP's own schedule.
+3. HEN-65 and payrolls **Fri 12/4** (a hot print taking the 10Y over about 5.10 with S&P and RSP down = the rates-led break); FOMC **12/9** grades HEN-63 and the 50/5/10/35 buckets; CPI 12/10.
+4. Fund-gauge repair PENDING (`credit_monitor.py` price-only; must reproduce HYG +0.02% and LQD −0.66% for 11/30 → 12/01). ECON_CALENDAR rebuild before 12/21. DAEDALUS K38–K52; broadening letter.
