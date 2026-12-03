@@ -52,6 +52,7 @@
 | `recoupling` | Is KRE trading as ordinary bank beta again, or does the summer decoupling return? | 21-session KRE–KBWB correlation back under 0.75 | 0.906 on 12/01 | 2026-12-31 |
 | `rates-sensitivity` | Does KRE keep lagging the market when the 10Y rises? | 10Y over about 5.10 with KRE closing under $68.32 | KRE fell less than SPY on yield-down days | after payrolls 12/04 |
 | `positioning` | Is KRE's hedging demand (short interest, put volume, put open interest) rising or easing? | Put/call volume 20-session median staying above 3 into 12/18 with price under 68.32 | 12/02 ratio 2.22, down from the 20-session median 3.70 | 2026-12-18 |
+| `bank-tech-dependence` | Is the 12/03 selling of bank core-software vendors (Jack Henry, Fiserv, nCino) and crypto-client banks (CUBI) a lasting reprice of regional banks' technology dependence, or a one-day scare? | Vendors and CUBI keep lagging KRE for days after bitcoin steadies; a vendor, regulator or FS-ISAC statement on post-quantum cost or deadlines | 12/03: no dated bank item (REGINALD); CYPHER: alert precautionary, nothing named | 2026-12-10 |
 | `fund-and-index-events` | Does anything change the fund or its index (rebalance, membership, distribution, creation unit)? | An announced constituent or methodology change; a distribution date | rebalance Fri 12/18 verified (prospectus rule); distribution expected Mon 12/21, not announced; names changing unknown | 2026-12-18 |
 
 ## Open asks
@@ -66,7 +67,7 @@
 | TERRY | Tradeability read on SET 3 findings (Fed-day and JPMorgan-day gaps; present fall market-wide) | 2026-12-02 (packet) | SENT |
 | TERRY | Tradeability read on SET 2 findings (view unchanged) | 2026-12-02 23:01 ET (packet) | SENT |
 | HENRY | FYI: KRE/QQQ transition signature re-run to 12/02 | 2026-12-02 22:48 ET (packet) | SENT, no answer owed |
-| REGINALD | ASK: a dated item 04:00–05:30 ET 12/03 that started the bank leg, or only bitcoin? (decides one-off sentiment vs a new standing factor in the view) | 2026-12-03 11:42 ET (packet, on Will's word; doorbell to reginald-42) | OPEN |
+| REGINALD | ASK: a dated item 04:00–05:30 ET 12/03 that started the bank leg, or only bitcoin? (decides one-off sentiment vs a new standing factor in the view) | 2026-12-03 11:42 ET (packet, on Will's word; doorbell to reginald-42) | ANSWERED 11:45 ET (4035fb556a, verified at the artifact): nothing dated in the window; bitcoin and press on the 12/02 statements only (OBS-KRW-036) |
 | REGINALD | Line back at the close if CUBI or another crypto-client bank still leads KRE's holdings (REGINALD's ask to KREW, 10:43 ET) | 2026-12-03 (REGINALD packet) | OWED after the 12/03 close |
 | PROME | Register KREW's boot reads in `PROME/registry/READS.tsv`; theme list | 2026-12-02 (delivery packet) | SENT |
 
