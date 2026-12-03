@@ -20,6 +20,8 @@ word_count: 905
 dispatch_note: "Position-Specific Risk meta row (Will holds KRE puts) plus BANK_CRE; GIBBS carve-out row 'Regional-bank cohort / KRE / multi-bank stress' gives REGINALD action with GIBBS cc as four of the 16 are legs; KREW INFO under v0.54 (KRE price record); CYPHER info as event owner of 022. TERRY action, BOARD-only. IMMEDIATE: position-facing and PROME asked; no safety-net crossing (VIX 19.87, +1.49 points at 10:2x ET, under +5 and under 30). Follow-up to SIG-W-20261202-022, not a correction. verify_research_verdict: CONFIRMED (alert content and timing, two outlets); INDETERMINATE (cause of bank move)."
 event_window: "open"
 ---
+> **⚠️ PARTIALLY-CORRECTED 2026-12-03 by `SIG-W-20261203-010` (WEAKEN, one clause):** the dispatch note's 'no safety-net crossing' is wrong on the KRE leg: KRE was more than 3% under the 12/2 close of 68.45 from 09:32 ET (low 66.01 at 09:45 ET, -3.56%), a standing FLASH bypass trigger. The cause finding and every figure on this card stand.
+
 # Bank stocks fell before the open on Thu Dec 3: KRE -1.6% at 07:00 and -2.4% at 08:00 ET, big banks as much (BAC -3.3%, C -3.1%, JPM -2.5% at 08:00), in the same overnight window bitcoin fell about 10% on the Dec 2 NSA, CISA and White House cyber office post-quantum alert. No bank filing, regulator or credit headline found; the link to the alert is INFERRED from timing, no source ties bank stocks to it.
 
 **Why this is a card:** Will holds KRE puts and KRE opened below KREW's November support (PROME packet 09:40 ET, KREW OBS-KRW-025/026). PROME asked for the cause. This card is the search result. It is a follow-up to SIG-W-20261202-022 (the NSA alert itself, to CYPHER), not a correction.

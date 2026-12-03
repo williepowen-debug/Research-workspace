@@ -1,0 +1,12 @@
+line (-3%) = 66.3965
+minutes with low under line: 32 first 2026-12-03 09:32:00-05:00 last 2026-12-03 10:53:00-05:00
+min low 66.01 2026-12-03 09:45:00-05:00  last 66.46 2026-12-03 10:54:00-05:00
+Open                 66.040001
+High                 66.165001
+Low                  66.010002
+Close                66.025002
+Volume           977404.000000
+Dividends             0.000000
+Stock Splits          0.000000
+Capital Gains         0.000000
+Name: 2026-12-03 09:45:00-05:00, dtype: float64
