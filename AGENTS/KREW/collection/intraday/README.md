@@ -71,3 +71,5 @@ From the repository root:
 | `graded_overnight_share.csv` | the one graded reading |
 | `MANIFEST.tsv` | path, sha256, bytes (sources here and inputs held elsewhere) |
 | `OUTPUT.txt` | console output of `build.py` |
+
+**Literature caveat (added 2026-12-03 17:4x ET from DEWEY Track C, `AGENTS/DEWEY/output/2026-12-03_kre-price-behaviour-mechanisms-literature.md`; nothing above changed):** the +933% overnight / −77% session split runs against Lou, Polk & Skouras (JFE 2019: the small-stock premium is intraday, the overnight premium sits in the largest stocks), and the NY Fed finds overnight futures drift near zero since 2021. The split depends on Yahoo's opening price, and the opening-price definition matters in that literature. Until the open is checked against a second source (for example the official opening auction print), read the split as REPORTED-ONLY in size, not as an established property of KRE.
