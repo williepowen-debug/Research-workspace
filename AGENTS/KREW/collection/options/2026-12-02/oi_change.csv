@@ -1,0 +1,427 @@
+expiry,side,strike,prior_oi,occ_oi,change,session_volume,class,basis
+2026-12-04,put,71.0,4367.0,1022,-3345,2331,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,69.0,3894.0,2466,-1428,3262,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,65.0,68526.0,67170,-1356,73,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,75.0,11195.0,9853,-1342,1,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,68.0,36307.0,35481,-826,1246,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,68.0,34409.0,33609,-800,82,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,68.0,2450.0,2122,-328,542,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,69.0,5755.0,5512,-243,109,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-17,put,75.0,1980.0,1766,-214,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,50.0,17110.0,16902,-208,18,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,75.0,3902.0,3694,-208,2,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,72.0,2113.0,1906,-207,1200,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,71.0,12429.0,12227,-202,13,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,70.0,2792.0,2612,-180,316,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,65.0,39195.0,39021,-174,94,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,68.0,2240.0,2080,-160,4,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,70.0,6200.0,6047,-153,84,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,70.0,22724.0,22578,-146,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,call,70.0,498.0,354,-144,196,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,62.0,82415.0,82309,-106,121,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,72.5,106.0,1,-105,100,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,30.0,104.0,0,-104,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,74.0,2607.0,2509,-98,2,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,30.0,93.0,2,-91,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,71.5,121.0,34,-87,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,33.0,86.0,0,-86,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,70.0,7589.0,7512,-77,50,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,55.0,8450.0,8373,-77,13,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,34.0,70.0,0,-70,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,put,60.0,5623.0,5556,-67,2,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,76.0,1316.0,1252,-64,5,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,put,68.0,2488.0,2427,-61,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,74.0,6283.0,6226,-57,60,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,36.0,56.0,0,-56,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,28.0,54.0,0,-54,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,29.0,54.0,0,-54,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-12-17,put,55.0,5656.0,5603,-53,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,40.0,2875.0,2825,-50,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,put,56.0,1198.0,1148,-50,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,64.0,71.0,22,-49,2,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,67.0,3071.0,3022,-49,11,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,61.0,1937.0,1888,-49,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,call,73.0,829.0,787,-42,12,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,37.0,38.0,0,-38,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,55.0,21702.0,21667,-35,133,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,63.0,670.0,639,-31,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,put,72.0,778.0,747,-31,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,73.0,28.0,0,-28,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,59.0,15386.0,15360,-26,25,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,put,63.0,6993.0,6967,-26,45,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,72.0,135.0,110,-25,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,60.0,30955.0,30931,-24,54,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,40.0,6148.0,6125,-23,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,65.0,19437.0,19414,-23,145,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,put,75.0,1973.0,1951,-22,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,70.0,21365.0,21343,-22,41,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,66.0,834.0,812,-22,28,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,73.0,2533.0,2513,-20,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,put,64.0,2349.0,2330,-19,19,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,call,76.0,1008.0,989,-19,39,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,put,60.0,5142.0,5123,-19,1,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,call,75.0,758.0,739,-19,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,77.0,5503.0,5485,-18,6,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,68.0,4195.0,4178,-17,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,74.0,2969.0,2952,-17,1,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,81.0,17.0,0,-17,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,71.0,1966.0,1950,-16,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,put,71.0,99.0,84,-15,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,call,75.0,72.0,60,-12,14,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,put,65.0,291.0,279,-12,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,call,78.0,41.0,30,-11,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,call,72.0,232.0,222,-10,11,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,45.0,237.0,227,-10,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,65.0,1623.0,1613,-10,45,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,72.0,14735.0,14725,-10,13,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,77.0,16.0,6,-10,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,54.0,7669.0,7659,-10,10,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,put,66.0,3503.0,3495,-8,63,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,73.0,24305.0,24297,-8,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,call,68.0,784.0,777,-7,2,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-05-21,put,65.0,1201.0,1194,-7,13,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,50.0,2144.0,2138,-6,100,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,45.0,125.0,119,-6,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,72.0,8686.0,8681,-5,5,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,85.0,27.0,22,-5,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,72.0,8.0,3,-5,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,80.0,8529.0,8524,-5,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,78.0,10863.0,10859,-4,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,put,60.0,392.0,388,-4,1,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,put,71.0,1340.0,1336,-4,25,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,70.5,212.0,208,-4,4,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,put,73.0,22.0,18,-4,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-12-17,put,57.0,25.0,21,-4,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,call,95.0,12.0,9,-3,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,80.0,4509.0,4506,-3,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,61.0,539.0,536,-3,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,35.0,2.0,0,-2,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,82.0,3.0,1,-2,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,77.0,2504.0,2502,-2,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,put,77.0,12539.0,12537,-2,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,call,60.0,32.0,30,-2,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-24,put,66.0,16.0,14,-2,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-05-21,put,55.0,923.0,921,-2,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,put,90.0,2.0,0,-2,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-05-21,put,60.0,240.0,238,-2,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-05-21,put,70.0,75.0,73,-2,1,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,73.0,39.0,37,-2,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,62.0,7814.0,7812,-2,2,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,75.0,1273.0,1271,-2,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,71.0,1860.0,1858,-2,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,call,45.0,80.0,78,-2,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,71.0,37482.0,37480,-2,7,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,64.0,1098.0,1096,-2,4,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,71.5,94.0,92,-2,78,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-12-17,call,25.0,2.0,0,-2,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,put,70.0,5624.0,5623,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,67.0,90.0,89,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,24.0,1.0,0,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,call,65.0,3.0,2,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,put,65.0,5051.0,5050,-1,32,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-12-17,call,62.0,9.0,8,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,put,67.0,61.0,60,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,call,77.0,1120.0,1119,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,call,65.0,54.0,53,-1,3,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-12-17,call,80.0,37569.0,37568,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,74.5,1.0,0,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-24,call,71.5,13.0,12,-1,5,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,call,75.0,20668.0,20667,-1,2,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,put,66.0,15.0,14,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,put,69.0,496.0,495,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,put,61.0,1172.0,1171,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,60.0,868.0,867,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,put,66.0,5.0,4,-1,2,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,call,70.0,1.0,0,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,put,79.0,15.0,14,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,67.0,902.0,901,-1,37,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,put,71.5,2.0,1,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-17,call,50.0,2.0,1,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,72.0,4322.0,4321,-1,8,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,put,70.0,22.0,21,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,48.0,5220.0,5219,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-12-17,call,30.0,28.0,27,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,call,75.0,222.0,221,-1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,put,57.0,84.0,83,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-24,call,71.0,1.0,0,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,71.5,83.0,82,-1,4,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,call,77.0,376.0,375,-1,82,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-24,put,69.0,1140.0,1139,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-24,put,71.0,28.0,27,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-24,put,73.0,140.0,139,-1,0,drop exceeds the day's volume (exercise or prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,40.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,64.5,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-05-21,put,80.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,call,70.5,268.0,269,1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,call,68.5,15.0,16,1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,call,71.5,79.0,80,1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,put,63.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,77.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,69.0,1514.0,1515,1,11,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,put,63.0,2133.0,2134,1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,put,67.0,7148.0,7149,1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,put,62.0,126.0,127,1,2,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-24,call,72.5,6.0,7,1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-24,call,72.0,2.0,3,1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,put,67.0,2989.0,2990,1,3,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,call,100.0,471.0,472,1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,70.5,167.0,168,1,4,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,73.5,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,call,72.0,2564.0,2565,1,13,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,66.5,143.0,144,1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,66.0,1985.0,1986,1,4,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,66.5,2745.0,2746,1,6,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,call,105.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,put,55.0,3355.0,3356,1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,call,74.0,2.0,3,1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,put,65.0,97.0,98,1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,call,63.0,4.0,5,1,2,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,put,73.5,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,75.0,8490.0,8491,1,114,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,call,65.5,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,put,68.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,call,63.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,put,75.0,148.0,149,1,2,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,put,60.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,65.0,235.0,236,1,7,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,51.0,17153.0,17154,1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-17,put,95.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,put,64.5,427.0,428,1,2,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,put,70.5,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,put,67.0,0.0,1,1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,put,64.0,428.0,429,1,2,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-17,call,35.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,63.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,call,85.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,50.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,55.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,put,85.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,65.5,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,call,68.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,call,67.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,put,69.0,47.0,48,1,1,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,put,73.0,0.0,1,1,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,call,90.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,put,68.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,put,67.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,65.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,put,64.0,13.0,15,2,2,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,61.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-30,call,83.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,55.0,15338.0,15340,2,4,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-30,put,65.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-30,put,68.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,70.5,53.0,55,2,4,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-12-17,call,59.0,75.0,77,2,3,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,call,70.0,147.0,149,2,5,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,put,68.5,1.0,3,2,3,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,put,95.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,call,72.0,1.0,3,2,5,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,put,56.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,call,67.0,381.0,383,2,3,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-12-17,put,69.0,2260.0,2262,2,2,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,67.5,197.0,199,2,4,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,put,55.0,3121.0,3123,2,11,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,call,110.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,call,61.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,put,60.0,25.0,27,2,2,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-05-21,put,45.0,15020.0,15022,2,2,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,put,63.0,35.0,37,2,2,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,call,60.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,64.5,154.0,156,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,call,56.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,call,64.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,65.0,101.0,103,2,18,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,64.0,1607.0,1609,2,2,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,45.0,0.0,2,2,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-17,call,75.0,2173.0,2176,3,59,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,put,40.0,0.0,3,3,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,call,60.0,0.0,3,3,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-12-17,put,80.0,0.0,3,3,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,67.5,39.0,42,3,4,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,85.0,36356.0,36359,3,3,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-24,put,63.0,34.0,37,3,11,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,call,79.0,0.0,3,3,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,57.0,6225.0,6228,3,3,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,call,76.0,2.0,5,3,7,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,call,79.0,0.0,3,3,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,63.5,0.0,3,3,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,60.0,0.0,3,3,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,64.0,0.0,3,3,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,call,57.0,0.0,4,4,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,put,67.0,0.0,4,4,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-24,put,67.0,57.0,61,4,11,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,call,95.0,0.0,4,4,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,call,69.5,169.0,173,4,25,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,call,68.0,1118.0,1122,4,4,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,67.5,360.0,364,4,6,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-30,call,69.0,0.0,5,5,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-12-17,put,90.0,0.0,5,5,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,put,73.0,0.0,5,5,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,call,73.0,172.0,177,5,5,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,put,59.0,0.0,5,5,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,put,70.0,480.0,485,5,5,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,call,71.0,273.0,278,5,5,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,66.0,155.0,160,5,7,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,put,55.0,76.0,82,6,12,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,put,90.0,0.0,6,6,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,call,69.0,506.0,512,6,6,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,call,82.0,0.0,7,7,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,call,72.0,0.0,7,7,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,72.5,0.0,7,7,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-17,call,60.0,0.0,7,7,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,put,61.0,0.0,7,7,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,call,70.0,974.0,982,8,32,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,call,77.0,0.0,8,8,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,57.0,875.0,883,8,13,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,put,53.0,0.0,8,8,1,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,62.0,257.0,266,9,10,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,call,57.0,0.0,9,9,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,call,71.0,537.0,546,9,9,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,64.5,2.0,11,9,10,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-17,put,70.0,3306.0,3315,9,92,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,call,65.0,0.0,9,9,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-24,put,68.5,749.0,759,10,10,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,60.0,8.0,18,10,10,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-24,put,64.0,6.0,16,10,10,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,put,66.0,235.0,245,10,11,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,call,74.0,364.0,374,10,10,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,68.5,81.0,92,11,28,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,put,68.0,32.0,43,11,12,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,put,76.0,0.0,12,12,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-17,call,95.0,0.0,13,13,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,64.0,848.0,861,13,14,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,77.0,10.0,23,13,13,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,110.0,0.0,14,14,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,put,55.0,63580.0,63594,14,20,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,70.0,5952.0,5966,14,214,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,46.0,0.0,15,15,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,put,63.0,558.0,573,15,17,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-30,call,77.0,0.0,16,16,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,66.0,22996.0,23012,16,20,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,call,69.0,1470.0,1486,16,20,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,68.5,1.0,18,17,23,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,38.0,0.0,17,17,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,call,85.0,0.0,18,18,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,call,110.0,0.0,19,19,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-05-21,call,50.0,0.0,20,20,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,41.0,0.0,20,20,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,call,105.0,0.0,22,22,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,put,35.0,15.0,37,22,22,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,call,77.0,0.0,23,23,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,call,68.0,0.0,24,24,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,call,76.0,0.0,24,24,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-17,call,70.0,4646.0,4671,25,25,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,47.0,0.0,28,28,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,call,61.0,0.0,29,29,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,put,58.0,0.0,30,30,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,call,72.0,45.0,76,31,33,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,call,63.0,0.0,33,33,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,67.0,32764.0,32798,34,83,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,46.0,0.0,34,34,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-12-17,call,76.0,0.0,34,34,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,put,65.0,52189.0,52224,35,465,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,call,79.0,1433.0,1469,36,167,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,call,63.0,0.0,37,37,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,64.0,7382.0,7419,37,186,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,call,83.0,0.0,39,39,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,call,73.0,0.0,40,40,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,69.0,182.0,222,40,51,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-17,put,60.0,53440.0,53481,41,73,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,call,71.0,0.0,41,41,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,call,64.0,0.0,42,42,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,put,66.0,0.0,42,42,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,69.0,280.0,323,43,101,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,call,74.0,73.0,118,45,49,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,call,50.0,0.0,46,46,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,call,55.0,0.0,46,46,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,47.0,0.0,49,49,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2029-01-19,put,76.0,0.0,50,50,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,59.0,5095.0,5148,53,251,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,66.0,12323.0,12376,53,551,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,call,69.0,0.0,54,54,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,call,80.0,0.0,56,56,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,69.0,66385.0,66445,60,619,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,call,57.0,0.0,60,60,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,51.0,0.0,60,60,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,64.0,8356.0,8417,61,295,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,put,68.0,4.0,73,69,71,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,put,53.0,0.0,69,69,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,69.5,137.0,206,69,71,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,24.0,0.0,69,69,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,call,66.0,345.0,418,73,73,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,call,75.0,0.0,74,74,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,68.0,1081.0,1156,75,77,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,call,54.0,0.0,76,76,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,71.5,0.0,78,78,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,call,71.0,0.0,81,81,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,56.0,0.0,88,88,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,64.0,8982.0,9070,88,162,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,70.5,249.0,338,89,130,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,put,70.0,6982.0,7073,91,93,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,call,95.0,0.0,92,92,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,put,74.0,0.0,96,96,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,put,84.0,0.0,101,101,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,53.0,0.0,104,104,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,70.0,703.0,807,104,430,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,60.0,40493.0,40597,104,273,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,call,53.0,0.0,111,111,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,call,50.0,0.0,116,116,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,put,64.0,0.0,125,125,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-30,put,76.0,0.0,126,126,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,54.0,0.0,126,126,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,call,70.0,23128.0,23264,136,258,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,call,70.0,0.0,139,139,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,71.0,356.0,496,140,433,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,40.0,0.0,151,151,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,call,52.0,0.0,159,159,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,69.0,4760.0,4946,186,218,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,call,73.0,0.0,187,187,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,35.0,0.0,197,197,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,105.0,0.0,198,198,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,68.5,5013.0,5211,198,214,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,36.0,0.0,218,218,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,call,54.0,0.0,219,219,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,put,66.0,0.0,224,224,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,37.0,0.0,232,232,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,70.5,220.0,454,234,254,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,69.5,418.0,652,234,302,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,put,75.0,0.0,257,257,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,56.0,0.0,270,270,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,put,62.0,0.0,283,283,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,call,80.0,16376.0,16661,285,324,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,call,45.0,0.0,298,298,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,call,67.0,0.0,301,301,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-06-17,put,60.0,4692.0,4998,306,563,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,call,68.0,0.0,310,310,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,call,69.5,144.0,455,311,322,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,65.5,46.0,361,315,404,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,put,68.0,24705.0,25044,339,729,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,68.5,756.0,1100,344,671,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-17,put,55.0,1199.0,1550,351,396,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,67.5,163.0,529,366,416,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-19,put,60.0,21080.0,21448,368,1396,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,put,53.0,5330.0,5778,448,508,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,call,69.0,0.0,461,461,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,68.5,460.0,932,472,507,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,66.0,15.0,516,501,536,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,call,69.5,87.0,681,594,598,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-17,put,50.0,1482.0,2145,663,725,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,put,63.0,0.0,673,673,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,67.0,9044.0,9841,797,1285,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,put,69.0,427.0,1283,856,885,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-31,put,70.0,189.0,1047,858,1000,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-08,call,69.5,0.0,883,883,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,52.0,0.0,990,990,88,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-12-15,put,56.0,0.0,1061,1061,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-12-17,put,30.0,0.0,1149,1149,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,69.5,1771.0,3125,1354,1627,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-04,put,67.0,1086.0,2567,1481,1935,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,70.0,985.0,2586,1601,1915,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-11,put,68.0,88.0,3078,2990,3039,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2028-01-21,put,57.0,0.0,3063,3063,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,call,73.0,3376.0,6661,3285,4785,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2026-12-18,put,45.0,0.0,3499,3499,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-03-31,put,53.0,0.0,5506,5506,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-01-15,put,42.0,0.0,6112,6112,0,NOT a one-day change: increase exceeds the day's volume (prior vendor gap),OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
+2027-09-17,call,80.0,441.0,8096,7655,8040,one-day change,OCC 2026-12-02 close vs Yahoo read 2026-12-02T21:26-05:00 (OI as of the 2026-12-01 close): two vendors named
