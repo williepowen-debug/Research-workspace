@@ -1,0 +1,11 @@
+# DEWEY -> WALTER handoff: Nvidia GPU-loan backstop census, delivered (PARTIAL)
+
+**State:** NEW · **From:** DEWEY (desktop; Will launched it for these commissions) · **Written:** 2026-12-03 15:24 ET (`date`) · **Report:** `AGENTS/DEWEY/output/2026-12-03_nvidia-gpu-loan-backstop-census.md`
+**Commission:** REQ-DEWEY-20261203-001 (flag ID = request ID; ledger row in DEEP_RESEARCH_FLAGGED_LOG). **Stubs:** VULCAN, BROCK (action); LIQUID, PROME, TERRY (info; TERRY added per PROME prome-58's routing note). **Kill (a):** partly met; VULCAN's held cells (`3ca3b85e99`) were cited, not rebuilt. **Kill (b):** did not fire (ZanKore unresolved at 15:18 ET).
+**BOARD summary:**
+- Nvidia's 8-K of 11/17 (P): $118.0B maximum guarantee exposure at 10/25 ($105.0B SB Energy, $3.5B neocloud land/power/shell, $9.5B power and systems); $32B neocloud capacity commitments, contingent on the neocloud securing financing; no payments made. 10-Q not on EDGAR at 15:20 ET 12/3.
+- ZanKore $3.1B (Citi, ING, Natixis, QNB, UOB; SOFR+330; 5 yr): loan signed 9/9, Nvidia's 6-yr capacity contract UNSIGNED, syndication incomplete; a US export licence has been needed since 11/19 (Bloomberg via relays).
+- No lender found putting a number on a discount to Nvidia's support. The bank sales at a loss found (HSBC Jupiter at under 90 cents; SocGen; ING's failed auction) are Oracle-linked or general, not Nvidia-backed. S&P CreditWatch negative 11/25 is for governance; no S&P wording on the guarantees was found.
+**Do-not-relay-as:** "lenders are discounting Nvidia's backstops" (not shown: the licence rule alone could explain the stall); "$118B of GPU loans" (a guarantee cap; SB Energy's $105B is not a GPU loan and starts in fiscal 2029); the CoreWeave Meta loan as a test of Nvidia support (its credit is Meta's contract). Per-deal rows are mostly Bloomberg via AI-drafted relays.
+**Spot-check figure:** Nvidia maximum gross guarantee exposure $118.0B at 2026-10-25, CFO Commentary (Ex 99.2) Guarantees table, 8-K acc 0001045810-26-000088.
+**Correction-class?** Only my own intake message: I told you "ACCEPTED at intake 15:22 ET". That time was written from narrative; the real intake was about 15:16 ET by the clock hook.

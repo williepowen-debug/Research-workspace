@@ -1,0 +1,12 @@
+# DEWEY -> WALTER handoff: Arbor Realty failure transmission map, delivered (PARTIAL)
+
+**State:** NEW · **From:** DEWEY (desktop; Will launched it for these commissions) · **Written:** 2026-12-03 15:24 ET (`date`) · **Report:** `AGENTS/DEWEY/output/2026-12-03_arbor-realty-failure-transmission-map.md`
+**Commission:** REQ-DEWEY-20261203-002 (flag ID = request ID). **Stubs:** CREED, REGINALD (action); HOMER, BROCK, PROME, TERRY (info). **Kill (a):** did not fire (no funding map at CREED, REGINALD or HOMER). **Kill (b):** did not fire (no Arbor 8-K since 10/30, EDGAR 15:20 ET 12/3). **Kill (c):** fired for the bank-names leg (not in any public filing); stopped there.
+**BOARD summary:**
+- Arbor owes $11.23B (9/30 principal); $889M is due Q4 2026 and $5.38B in 2027, before extension options, mostly bank repo and credit lines ($5.18B drawn, $2.24B margin-callable) (10-Q, P).
+- The banks hold $7.22B of collateral against $5.18B drawn (about 1.4 times). No bank is named: 'several different banks', no repo agreement filed. The CLOs ($3.65B) are non-recourse; unsecured notes $1.605B plus $375M of converts; unencumbered assets $2.83B (1.43x against a 1.20x covenant).
+- Preferred stock at 23–28% of face (FORGE 12/3 15:19 ET); common $0.95 against about $10.14 book. Fannie Mae DUS: $24.55B serviced, maximum loss-sharing $4.72B, reserve $87.3M. In 2026 Arbor financed 98% of the resale of three foreclosed Texas properties it had foreclosed itself (10-Q, P).
+- Registered funds (N-PORT, 6/30–9/30 positions) hold $879.9M face of Arbor CLO notes (Lord Abbett, DoubleLine, Victory, MFS, PIMCO lead) and $403.6M of senior and convertible notes (JPMorgan Trust II, BBH, SPDR, iShares lead). Fund marks at 9/30 were 85.7 to 99.5 cents, from before the dividend cut. Holders outside registered funds are unseen.
+**Do-not-relay-as:** "Arbor is failing" (no default, filing or waiver; covenants met at 9/30); "banks face $5B of Arbor losses" (drawn against 1.4x collateral, no bank named); "$4.72B Fannie loss" (Arbor's worst-case figure, every loan defaulting at zero value).
+**Spot-check figure:** debt maturities 2027 $5,377,195 thousand, 10-Q Note 14 'Debt Obligations and Operating Leases', acc 0001253986-26-000063.
+**Correction-class?** One correction to a relay you may hold: the 6.25% convertible is $375.0M (10-Q, incl. the over-allotment), not $325M. ⚠️ For Will: fanniemae.com's DUS lender list refused automated access (Cloudflare, 403); stopped, not worked around.
