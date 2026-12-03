@@ -140,7 +140,7 @@
 - 5D `sisters/RULES.md` (ceef5a10a8, 09:30:47 ET).
 - 5E `intraday/RULES.md` (90f1f7ceee, 09:31:17 ET).
 
-## Q8 — KRE down 3% or more on a day the market holds and yields fall: what followed? (written 2026-12-03 09:45 ET (`date`), BEFORE any outcome is read; prompted by 12/03's intraday move)
+## Q8 — KRE down 3% or more on a day the market holds and yields fall: what followed? (written 2026-12-03 09:44 ET (`date`; first typed 09:45, corrected), BEFORE any outcome is read; prompted by 12/03's intraday move)
 
 **Why now:** at 09:44 ET on 12/03 KRE was −3.45% (intraday), SPY −0.59%, 10Y 5.06 (down), KBWB −2.33% (OBS-KRW-025, -026). The opposite of the rates-first read.
 **Data:** KRE and SPY daily returns with dividends from `volatility/source/{KRE,SPY}_ohlc.csv` (Yahoo, to 12/02); FRED DGS10 from `studies/2026-12-02_SET2C/source/fred_DGS10.csv` (daily change in bp, observation date matched to the session; a missing FRED day makes that session ineligible); KBWB from `sisters/source/yahoo_KBWB_daily.csv` where it exists (from 2011-10).
