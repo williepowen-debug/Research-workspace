@@ -59,3 +59,33 @@ Unchanged; pointer carried through LC-ROTATED.md.
 ## CLOSEOUT RECEIPT
 
 Tier 1 LIGHT closeout, walter-e6, desktop, 2026-12-03T15:48:26Z, on PROME's ask (Will opening his own WALTER window). Full closeout deferred to Will's window. Publication: the 10 session commits above, each verified on origin/master after its push or by `git merge-base --is-ancestor`; the closeout commit is verified by safe-push. Delivery: reconcile_delivery_log --apply at closeout, 39 pending to delivered, 0 orphans. Delivered is not consumed.
+- Selected checks (closeout_run light, research/2026-12-03_walter-e6/closeout/): read-cap, archives, weekdays PASS; orphans ADVISORY clean; ledger-nudge REVIEW: kill_log.tsv not updated although card 006 killed a DW Iran-tanker date trap (an old 9/5 CENTCOM item re-dated); the kill_log row is OWED, carried to Will's window's full closeout. REGISTRY and route_log: no substantive change this window.
+
+<!-- CLOSEOUT_RECEIPT_JSON
+{
+ "schema": 1,
+ "as_of": "2026-12-03T15:48:26Z",
+ "next_review": "2026-12-03",
+ "publication": [
+  {"commit": "af8d03515d", "state": "published", "note": "20261203-001"},
+  {"commit": "c3b764ce00", "state": "published", "note": "20261203-009"}
+ ],
+ "delivery": {
+  "signal_date": "20261203",
+  "total": 39,
+  "delivered": 39,
+  "note": "reconcile_delivery_log --apply at closeout (39 pending to delivered, 0 orphans). Delivered is not consumed"
+ },
+ "owner_review": {
+  "scope": "manual evidence review; no automatic completion",
+  "evidence": [
+   {"path": "AGENTS/WALTER/research/2026-12-03_walter-e6/LC-ROTATED.md", "sha256": "0bc2993ef73b9919b2da2142443d10e14ca3ee17f156cf2a0a7a68aa5370479f"}
+  ]
+ },
+ "procedure": {
+  "tier": "light",
+  "boot": "walter-e6, PROME-spawned about 10:30 ET 2026-12-03, desktop",
+  "session": "cards 20261203-001 to -009; light closeout on PROME's ask, Will opening his own WALTER window"
+ }
+}
+END_CLOSEOUT_RECEIPT -->
