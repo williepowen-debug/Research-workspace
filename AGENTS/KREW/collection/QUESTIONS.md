@@ -28,6 +28,8 @@
 
 **Situation:** KRE closes within 1% above the top of a zone of 2+ close-basis turning-point lows (±10-session pivots within 1.5%, the CHART_MARKS rule), after a decline of at least 8% from the prior 63-session high close, while the share of KRE members above their own 50-day average (REL participation, unweighted count, unadjusted closes) is at or under 20%. **Comparison:** the same retest with the share at or above 50%; DRIFT. **Outcome within 21 sessions:** a close 5% or more below the zone's low versus a close 5% or more above the retest close, whichever comes first, or neither. **Membership caveat before running:** point-in-time membership is held only at 6/30, 10/09 and 12/01/2026; earlier dates would apply the 12/01 list backwards (survivorship: banks that failed or merged are missing). Run only with that caveat stated beside every count. **Applies today:** KRE is 0.2% above CM-KRW-002 (68.32–68.54).
 
+**Run 2026-12-02 22:40 ET** (`studies/2026-12-02_Q2/`; implementation choices committed before the run, 9f6a2b521d; definition above unchanged): **TOO FEW TO SAY.** Low participation 7 episodes (5 rose 5% first, 2 fell first), high participation 1; 8 each required. Retests after an 8% decline almost never occur with broad participation. Today is not yet a situation day: the 11/20 anchor is provisional until Fri 12/04.
+
 ## Q3 — A big share-count drop inside a 10% decline (written 2026-12-02, NOT yet run)
 
 **Disclosure:** the unconditional version of this was already read in tranche A (A2: after five-session drops past 15%, NAV over 21 sessions had median +0.6% against +0.9% for all windows). This question adds a depth condition and is therefore partly informed by seen results; it says so.

@@ -1,0 +1,15 @@
+KRE bars 2016-03-15 to 2026-12-02; last eligible day 2026-11-02; members with files 167
+                                                      arm  days  episodes  down_first_pct  up_first_pct  neither_pct  ret21_median  ret21_mean
+                                  LOW participation <=20%    16         7            28.6          71.4          0.0          2.14        1.59
+                                  MID 20-50% (not graded)    11         3            33.3          33.3         33.3          5.10        3.04
+                                 HIGH participation >=50%     1         1             0.0           0.0        100.0         -0.76       -0.76
+                                 ALL RETESTS (8% decline)    28         8            37.5          50.0         12.5          2.35        1.73
+DRIFT (every day, 5%/5% from the close, not de-clustered)  2675      2675            37.6          39.7         22.7          1.04        0.89
+
+LOW participation <=20% episodes (date, participation %, outcome, 21-session return %): [('2018-03-23', np.float64(9.9), 'UP', np.float64(5.47)), ('2018-10-01', np.float64(6.4), 'DOWN', np.float64(-9.01)), ('2022-04-05', np.float64(10.4), 'DOWN', np.float64(-5.23)), ('2022-12-16', np.float64(16.4), 'UP', np.float64(2.14)), ('2024-04-10', np.float64(9.6), 'UP', np.float64(7.48)), ('2025-03-11', np.float64(0.6), 'UP', np.float64(-4.5)), ('2025-11-17', np.float64(9.0), 'UP', np.float64(14.77))]
+MID 20-50% (not graded) episodes (date, participation %, outcome, 21-session return %): [('2018-04-06', np.float64(21.1), 'UP', np.float64(5.1)), ('2020-09-09', np.float64(37.3), 'DOWN', np.float64(5.61)), ('2022-12-07', np.float64(44.2), 'NEITHER', np.float64(-1.6))]
+HIGH participation >=50% episodes (date, participation %, outcome, 21-session return %): [('2022-12-06', np.float64(52.7), 'NEITHER', np.float64(-0.76))]
+ALL RETESTS (8% decline) episodes (date, participation %, outcome, 21-session return %): [('2018-03-23', np.float64(9.9), 'UP', np.float64(5.47)), ('2018-10-01', np.float64(6.4), 'DOWN', np.float64(-9.01)), ('2020-09-09', np.float64(37.3), 'DOWN', np.float64(5.61)), ('2022-04-05', np.float64(10.4), 'DOWN', np.float64(-5.23)), ('2022-12-06', np.float64(52.7), 'NEITHER', np.float64(-0.76)), ('2024-04-10', np.float64(9.6), 'UP', np.float64(7.48)), ('2025-03-11', np.float64(0.6), 'UP', np.float64(-4.5)), ('2025-11-17', np.float64(9.0), 'UP', np.float64(14.77))]
+today's state (2026-12-02): close 68.45; participation 5.4% of 166; decline vs 63-session high -9.1%; confirmed-pivot retest False (zone nan-nan); note the 11/20 anchor is provisional until 10 sessions pass
+pre-stated reading: TOO FEW TO SAY (LOW episodes 7, HIGH episodes 1; need 8 each)
+CAVEAT on every count: participation uses the 2026-12-01 membership applied backwards (survivorship); one vendor (Yahoo); forward windows of neighbouring episodes can overlap.

@@ -1,6 +1,6 @@
 # KREW STATUS
 
-**Last Updated: 2026-12-02 22:31 ET (`date`) — closeout on Will's word: routine.py built and run (as-of 12/02); FINRA daily short-volume year pulled by curl on Will's word in this window; charter changes earlier this evening.**
+**Last Updated: 2026-12-02 22:42 ET (`date`) — Q2 run on Will's word in this window (TOO FEW TO SAY); SET 2 from PROME (Will 22:37 ET) next, run unattended (Will away from 22:40 ET, per PROME). Previous: 22:31 ET closeout.**
 
 ## Current judgment (2026-12-02, KREW's own)
 
@@ -26,6 +26,8 @@
 **Relationships (as of 12/01, one vendor unless named):** moving with bank stocks again (KRE–KBWB 21-session correlation 0.906, percentile 33); ahead of KBWB over 63 sessions (+5.61%, percentile 93), slightly behind over 21 (−0.59%); with small caps about as usual relative to IWM (63-session ratio +0.35%) but loosely tied to SPY (63-session correlation 0.463, percentile 16). Rates: 63-session beta to the 10-year −0.046% per bp (percentile 12: KRE falls when yields rise, unusually so; TERRY measured −0.130 at the 4th percentile on 10/22); curve +0.22 pp (FRED). **Participation is very weak: 12 of 167 banks above their 50-day average (7%), 66 above their 200-day (40%)** (unadjusted closes, 12/01 membership; the 10/09 cross-check gives 2 of 166, matching REGINALD's count). Shares +1.80% vs NAV −4.38% over 21 sessions (divergent); short interest 112.7% of shares (percentile 94 since 2017); put/call open interest 3.64.
 
 **Q1 run (`collection/studies/2026-12-02_Q1/`; definition committed 5ac027a5a5 before the run):** TOO FEW TO SAY. Five past cases matched tonight's full situation (2 fell hard in 2020, 3 rose in 2025–2026); eight were required. The wider arm (12% decline, pressing the lows, coupled; 56 cases since 2011) had a better 63-session median than an ordinary day (+4.26% vs +2.33%), labelled SEEN only.
+
+**Q2 run (`collection/studies/2026-12-02_Q2/`; definition 5ac027a5a5, implementation choices committed 9f6a2b521d before the run):** TOO FEW TO SAY. Retesting a twice-held support zone after an 8% decline with 20% or fewer banks above their 50-day average: 7 episodes since 2016 (5 rose 5% first, 2 fell 5% under the zone first; ordinary day 40% / 38%); with 50% or more: 1 episode. Weak breadth at a retest is the usual case, not a distinguishing one. ⚠️ 12/01 membership applied backwards (survivorship). Today is not yet a situation day: the 11/20 anchor is provisional until Fri 12/04 (no close under 68.32 by then confirms it). Participation 12/02: 9 of 166 (5.4%, OBS-KRW-016).
 
 ## Patterns forming
 
@@ -69,4 +71,4 @@ Payrolls Fri 12/04 (10Y reaction, KRE on a yield-up day); FOMC 12/09; index reba
 - **WORK:** first session, tranche A and SET 1: refresh, six datasets with fleet index (`collection/DATA_MAP.md`), 13 observations, 7 chart markings with a written marking test, 2 charts, 15 relationship readings, Q1 run (TOO FEW TO SAY); first view for TERRY and brief for REGINALD; charter now carries THE PROGRAM, the WALTER route, the file-arrival line and routine.py; routine.py (self-test 9/9) run once, REL-KRW-016 to -022 as of 12/02; FINRA daily short volume, one year; WALTER sweep indexed, Fifth Third not a KRE holding (OBS-KRW-014, WALTER correction 046).
 - **CHECKS:** corrections rc 0 after NO-OP receipt COR-20261202-05; ledger staleness rc 0; read cap rc 0 (heuristic perimeter: no READS.tsv rows yet); no OPEN prediction rows.
 - **DELIVERY:** packets to PROME (first session, tranche A, SET 1, charter changes), TERRY (first view), REGINALD (brief); REGINALD and TERRY handovers indexed.
-- **OPEN:** READS registration (PROME); REGINALD's boot read of the brief (after PROME's check, DOCKET 12/04); next session runs THE PROGRAM's routine with `collection/scripts/routine.py` (first test of the 7 markings against new closes); Q2 or Q3 next.
+- **OPEN:** READS registration (PROME); REGINALD's boot read of the brief (after PROME's check, DOCKET 12/04); next session runs THE PROGRAM's routine with `collection/scripts/routine.py` (first test of the 7 markings against new closes); Q2 run 12/02 (TOO FEW TO SAY), Q3 open; SET 2 (PROME, Will 22:37 ET) in progress.

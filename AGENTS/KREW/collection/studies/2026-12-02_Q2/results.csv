@@ -1,0 +1,6 @@
+arm,days,episodes,down_first_pct,up_first_pct,neither_pct,ret21_median,ret21_mean
+LOW participation <=20%,16,7,28.6,71.4,0.0,2.14,1.59
+MID 20-50% (not graded),11,3,33.3,33.3,33.3,5.1,3.04
+HIGH participation >=50%,1,1,0.0,0.0,100.0,-0.76,-0.76
+ALL RETESTS (8% decline),28,8,37.5,50.0,12.5,2.35,1.73
+"DRIFT (every day, 5%/5% from the close, not de-clustered)",2675,2675,37.6,39.7,22.7,1.04,0.89
