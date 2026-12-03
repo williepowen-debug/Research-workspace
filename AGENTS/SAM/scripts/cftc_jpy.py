@@ -3,7 +3,10 @@
 SAM CFTC JPY Positioning Monitor
 Fetches CFTC Commitments of Traders (futures-only short report) for JPY.
 
-Source: https://www.cftc.gov/dea/newcot/deafut.txt
+Source (2026-12-02): CFTC Public Reporting API, legacy futures-only dataset
+  https://publicreporting.cftc.gov/resource/6dca-aqww.json (code 097741), first;
+  the flat file https://www.cftc.gov/dea/newcot/deafut.txt as fallback (it drew a
+  bot challenge 11/30; a challenged source is a stop, never a workaround).
 Release: Fridays ~3:30pm ET, reflects positions through the prior Tuesday.
 
 Extracts JPY non-commercial (speculative) long, short, and net position.
@@ -33,6 +36,8 @@ WORKBOOK = SAM_DIR / "workbook"
 CFTC_TSV = WORKBOOK / "CFTC_JPY.tsv"
 
 CFTC_URL = "https://www.cftc.gov/dea/newcot/deafut.txt"
+CFTC_API_URL = "https://publicreporting.cftc.gov/resource/6dca-aqww.json"
+JPY_CODE = "097741"
 HEADERS = {"User-Agent": "research-bot/1.0"}
 
 JPY_NAME = "JAPANESE YEN - CHICAGO MERCANTILE EXCHANGE"
@@ -183,6 +188,74 @@ def fetch_cftc_text():
     except Exception as e:
         print(f"  ERROR fetching CFTC data: {e}")
         return None
+
+
+def fetch_cftc_api():
+    """Latest JPY legacy futures-only row from the CFTC Public Reporting API.
+
+    Returns the same dict as parse_jpy_fields(), or None. Field names are the
+    dataset's own (note CFTC's spelling 'noncomm_postions_spread_all').
+    Verified 2026-12-02: the 11/24 row equals the ledger row exactly.
+    """
+    try:
+        resp = requests.get(
+            CFTC_API_URL,
+            params={"cftc_contract_market_code": JPY_CODE,
+                    "$order": "report_date_as_yyyy_mm_dd DESC", "$limit": 1},
+            headers=HEADERS, timeout=10)
+        resp.raise_for_status()
+        if "json" not in resp.headers.get("Content-Type", ""):
+            print(f"  ERROR: CFTC API answered {resp.headers.get('Content-Type')}, not JSON (a challenge page is a stop)")
+            return None
+        rows = resp.json()
+    except Exception as e:
+        print(f"  ERROR fetching CFTC API: {e}")
+        return None
+    if not rows:
+        print("  ERROR: CFTC API returned no JPY row")
+        return None
+    r = rows[0]
+
+    def ival(k):
+        try:
+            return int(str(r.get(k)).replace(",", "").strip())
+        except (ValueError, TypeError):
+            return None
+
+    nc_long = ival("noncomm_positions_long_all")
+    nc_short = ival("noncomm_positions_short_all")
+    if nc_long is None or nc_short is None or "JAPANESE YEN" not in r.get("market_and_exchange_names", ""):
+        print("  ERROR: CFTC API row missing JPY non-commercial fields")
+        return None
+    cl = ival("change_in_noncomm_long_all")
+    cs = ival("change_in_noncomm_short_all")
+    return {
+        "date": str(r.get("report_date_as_yyyy_mm_dd", ""))[:10],
+        "oi": ival("open_interest_all"),
+        "nc_long": nc_long,
+        "nc_short": nc_short,
+        "nc_net": nc_long - nc_short,
+        "nc_spread": ival("noncomm_postions_spread_all"),
+        "change_oi": ival("change_in_open_interest_all"),
+        "change_nc_long": cl,
+        "change_nc_short": cs,
+        "change_nc_net": (cl - cs) if cl is not None and cs is not None else None,
+    }
+
+
+def fetch_cftc_flatfile():
+    """Fallback: the deafut.txt flat file. Returns parsed dict or None."""
+    text = fetch_cftc_text()
+    if not text:
+        return None
+    fields = find_jpy_row(text)
+    if not fields:
+        print("  ERROR: JPY row not found in CFTC flat file.")
+        return None
+    data = parse_jpy_fields(fields)
+    if not data:
+        print("  ERROR: JPY row parse failed (flat file).")
+    return data
 
 
 def find_jpy_row(text):
@@ -379,20 +452,15 @@ def main():
     print(f"  SAM CFTC JPY Positioning Monitor — {now}")
     print(f"{'='*70}")
 
-    text = fetch_cftc_text()
-    if not text:
-        print("\n  ERROR: Failed to fetch CFTC data.")
-        return 1
-
-    fields = find_jpy_row(text)
-    if not fields:
-        print("\n  ERROR: JPY row not found in CFTC data.")
-        return 1
-
-    data = parse_jpy_fields(fields)
+    data = fetch_cftc_api()
+    source = "CFTC Public Reporting API (6dca-aqww)"
     if not data:
-        print("\n  ERROR: JPY row parse failed.")
+        data = fetch_cftc_flatfile()
+        source = "CFTC flat file deafut.txt (fallback)"
+    if not data:
+        print("\n  ERROR: Failed to fetch CFTC data from either source.")
         return 1
+    print(f"\n  Source:            {source}")
 
     print(f"\n  As of:             {data['date']}")
     print(f"  Open Interest:     {data['oi']:>10,}")
