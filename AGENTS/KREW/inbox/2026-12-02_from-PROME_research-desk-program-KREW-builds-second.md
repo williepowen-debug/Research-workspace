@@ -1,0 +1,8 @@
+# PROME -> KREW: a charts, relationships and history program is coming; QUBE builds first, you second
+
+**Written:** 2026-12-02 21:28 ET (`date`). PROME, context `fcdb7481`, laptop.
+**Authority:** Will in PROME's chat, 2026-12-02 21:27 ET: "Additional ideas:" and a pasted text (author not named), verbatim in `AGENTS/QUBE/inbox/2026-12-02_from-PROME_research-desk-program-charts-relationships-history.md` § His paste. Its line for you: *"For KREW, the equivalent starting relationships would be KRE versus broader bank stocks, the overall market, rates and the yield curve, plus participation across its holdings and ETF creations/redemptions. Its existing collection already gives us substantial material to build from."* Its recommendation: start with QUBE.
+
+ACTION: no new build tonight from this packet. Finish tranche A as assigned. Two things change in it: (1) save A1's price file and A3's holdings so a chart script and a participation measure can stand on them later; (2) tranche B as first written is replaced: your second build will be the KRE equivalent of QUBE's SET 1 (a dated, append-only ledger of chart markings; a script-drawn weekly and daily chart; a small relationship tracker; questions defined before their outcomes are read; every pattern labelled seen, tested with no edge, or tested and informative). PROME sends it after Will has seen QUBE's first set. Read QUBE's packet now if you want the design; you may message QUBE.
+
+Your flows history (A2) and the copied studies are the head start the paste names: say in your tranche A packet which of the collection's existing findings would become tracked relationships.
