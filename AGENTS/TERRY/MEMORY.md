@@ -4,7 +4,11 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-12-02 15:2x EST
+## Current pickup — 2026-12-03 14:2x EST
+
+Claude Code, Opus 5.5, Will's own TERRY window terry-2e (opened on prome-58's hand-over 10:52 ET; closed on Will's word 14:23 ET). **Open with Will: the KRE held-puts card (MGMT-KRE-PUTS-DEC03): sell the Dec-18 60P ×5 now (TERRY lean) or wait for tonight's H.4.1 discount-window figure; 65P ×2 held under rules.** **Owed: the CoreWeave loan pricing grade (D:L1374): no final terms by 14:02 ET; LIQUID reads after 17:00.** CRWV leg (a) likely met 12/03; leg (b) is tonight's DTCC 5Y (clean ≥ 1,200). New practice: WORTH_A_LOOK.md + CALIBRATION (CAL-0011/12/13); grade CAL-0013 after 16:15 ET 12/04. HYG gate review at its 12/04 window end. Read STATUS CURRENT STATE first.
+
+## Prior pickup — 2026-12-02 15:2x EST
 
 Claude Code, Opus 5.5, Will-launched TERRY window; closed on Will's word at 15:18 ET. **The CRWV 12/02 close grade (D:L1373) was NOT done (closed before 16:00 ET); handed to PROME.** If the next session finds it ungraded: grade leg (a) first (close above $51.03), then LIQUID's 12/02 5Y read; any fire makes Thu 12/03 the order session, the loan-pricing day (lean: no order before it prices). Will's QQQ view sketched as a Jan-15 650/630P (not carded; HENRY's 12/9 read leans against: break 15 / repair 30). KREW and QUBE built; rule encoded in CLAUDE.md boundary 3. Inbox 16 packets, NO CARD each (VIOLET 15:19 read, uncommitted by VIOLET, left in inbox). Will's 12/02 captures transcribed. RISK_RULES re-measure due Thu 12/03. Read STATUS CURRENT STATE first.
 

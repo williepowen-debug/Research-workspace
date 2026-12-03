@@ -32,3 +32,4 @@ receipt_date	correction_id	action	note
 2026-12-01T04:31Z	COR-20261130-05	NO-OP	scope=GATE-LIQ-069 is LIQUID's gate. No TERRY trigger, leg or kill keys on its leg 1. The CRWV card's precondition line (3 legs fired, L4 11/20) does not count leg 1, which is unmet before and after the correction.; 
 2026-12-01T04:31Z	COR-20261201-01	NO-OP	scope=No TERRY card cites the essay's CDS levels or the 'undated' label. CRWV card leg (b) keys on LIQUID's own 5Y read (1,235 clean, 09:59 ET 11/30), not the essay's 1,145. The campus-table tradeability ask is logged separately in board_log.; 
 2026-12-02T20:20Z	COR-20261202-02	APPLIED	artifact=AGENTS/TERRY/research/2026-12-02_preopen/NOTE.md#Correction to §4 a; validation_ref=NONE; 
+2026-12-03T19:24Z	COR-20261203-02	NO-OP	scope=TERRY never carried card 001's no-safety-net-crossing clause. NOTE 2026-12-03 s2 s6 s11 record KRE under 66.40 from TERRY's own pulls and the 010 flash was read whole and logged NO CARD in s11; 
