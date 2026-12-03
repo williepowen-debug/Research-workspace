@@ -1,0 +1,40 @@
+RESEARCH-INTAKE scan — 2026-12-03 17:27Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-03T17:21:19Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 54 (trailing median 98 over 10 batches)
+  OK   data/2026-12-03/news.json: 2 of 55 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-03/news.json was rewritten by the collector after --mark (fingerprint 8ee5409001b8 -> ec813d51d64b): re-scanning it whole; read its ordinary headlines too
+
+[news batches scanned — 1: 2026-12-03..2026-12-03]  (catch-up from last_marked_batch data/2026-12-03/news.json)
+
+[NEW breaches to ROUTE — 3]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [1 NEW_ALERT]
+      1 NEW_ALERT item(s) — read data/2026-12-03/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [2 NEW_WATCH]
+      2 NEW_WATCH item(s) — read data/2026-12-03/news.json
+  PRIORITY  ACTION -> BRENT  [WATCH_HIT [BRENT:'Russia diesel export'] [STALE: pubDate 20 days before collection]]
+      Russian Diesel Exports Slump After Renewed Attacks On Refineries - Briefs Finance
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 1 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:4e79cad7543d  1 row(s), 2026-12-03..2026-12-03
+      CoreWeave speeds up $4.3 billion loan sale as orders top $8 billion - Bloomberg - Yahoo Finance
+      https://news.google.com/rss/articles/CBMimAFBVV95cUxNY0p5MDhzUTFFMkpCU2VqdHFHZ2REZ0U3YjNyUUM2dUdXZnRVeFpJdG53QzVJX0YtVHBnVmZfVVNVdE5WWWNoal8tZWpGN3J5a2otT0pXMnhja0wyMjhkZHVQbFNIdWFlNk82Y3g1Y2plYnFkZ2JrWnVwaVByRVo2dzNYVlhEY2x6elowT29SVU95bzZtTktCQg?oc=5
+
+[suppressed — still-true, already seen — 5]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=348.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=348bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:CCL_2026_11_27_5_02_9_01_  (CCL 2026-11-27 ['5.02', '9.01'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-03/news.json  ec813d51d64b
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-03/news.json --receipt cb7cca420ef5

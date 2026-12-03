@@ -1,46 +1,21 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-03T17:04:23Z",
-  "items": 30,
+  "checked_at": "2026-12-03T17:28:32Z",
+  "items": 2,
   "scan": {
-    "checked_at": "2026-12-03T16:54:15Z",
-    "head_checked_at": "2026-12-03T16:54:15Z",
+    "checked_at": "2026-12-03T17:27:16Z",
+    "head_checked_at": "2026-12-03T17:27:16Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 25,
-    "partly_read": 5
+    "fully_read": 2
   },
   "dispositions": {
-    "DISPATCH": 5,
-    "FOLD": 20,
-    "DUP": 2,
-    "NO-ACTION": 3
+    "FOLD": 2
   },
-  "follow_ups": [
-    {
-      "id": "2128496960600682800",
-      "ref": "BOARD/SIG-W-20261203-015-Will-bookmarks-Dec-3-Arbor-Realty-closed-0.95-Dec-2-under-1-dollar-about-0.10-of-book-AMA-Plaza-Chicago-marketed-near-180M-Bravern-sold-Treasury-12.5B-buyback-BofA-SPR-refill-and-more.md"
-    },
-    {
-      "id": "2128298184757633354",
-      "ref": "BOARD/SIG-W-20261203-015-Will-bookmarks-Dec-3-Arbor-Realty-closed-0.95-Dec-2-under-1-dollar-about-0.10-of-book-AMA-Plaza-Chicago-marketed-near-180M-Bravern-sold-Treasury-12.5B-buyback-BofA-SPR-refill-and-more.md"
-    },
-    {
-      "id": "2127807633013039389",
-      "ref": "BOARD/SIG-W-20261203-015-Will-bookmarks-Dec-3-Arbor-Realty-closed-0.95-Dec-2-under-1-dollar-about-0.10-of-book-AMA-Plaza-Chicago-marketed-near-180M-Bravern-sold-Treasury-12.5B-buyback-BofA-SPR-refill-and-more.md"
-    },
-    {
-      "id": "2128234701055762735",
-      "ref": "BOARD/SIG-W-20261203-015-Will-bookmarks-Dec-3-Arbor-Realty-closed-0.95-Dec-2-under-1-dollar-about-0.10-of-book-AMA-Plaza-Chicago-marketed-near-180M-Bravern-sold-Treasury-12.5B-buyback-BofA-SPR-refill-and-more.md"
-    },
-    {
-      "id": "2128232580466282915",
-      "ref": "BOARD/SIG-W-20261203-015-Will-bookmarks-Dec-3-Arbor-Realty-closed-0.95-Dec-2-under-1-dollar-about-0.10-of-book-AMA-Plaza-Chicago-marketed-near-180M-Bravern-sold-Treasury-12.5B-buyback-BofA-SPR-refill-and-more.md"
-    }
-  ],
+  "follow_ups": [],
   "requests": []
 }

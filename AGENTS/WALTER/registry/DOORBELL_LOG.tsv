@@ -1029,3 +1029,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-03	REGINALD	SIG-W-20261203-014	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T17:03:59Z (peers prome-58, terry-2e only); handoff in inbox/WALTER; UNKNOWN, not DARK
 2026-12-03	HOMER	SIG-W-20261203-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T17:03:59Z (peers prome-58, terry-2e only); handoff in inbox/WALTER; UNKNOWN, not DARK
 2026-12-03	CREED	SIG-W-20261203-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T17:03:59Z (peers prome-58, terry-2e only); handoff in inbox/WALTER; UNKNOWN, not DARK
+2026-12-03	BOND	SIG-W-20261203-016	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T17:28:29Z (peers prome-58, terry-2e only); handoff in inbox/WALTER; UNKNOWN, not DARK
