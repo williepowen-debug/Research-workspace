@@ -1,0 +1,30 @@
+routine run 2026-12-02T22:24:06 ET box; as-of 2026-12-02
+
+MARKINGS (13 OPEN in workbook/CHART_MARKS.tsv; test = header line 3; tested against closes after each Date_Drawn, to 2026-12-02):
+  CM-QUB-001 high    NOT MET: 0 sessions after 2026-12-02 to test
+  CM-QUB-002 low     NOT MET: 0 sessions after 2026-12-02 to test
+  CM-QUB-003 zone    NOT MET: 0 sessions after 2026-12-02 to test
+  CM-QUB-004 zone    NOT MET: 0 sessions after 2026-12-02 to test
+  CM-QUB-005 zone    NOT MET: 0 sessions after 2026-12-02 to test
+  CM-QUB-006 zone    NOT MET: 0 sessions after 2026-12-02 to test
+  CM-QUB-007 gap     NOT MET: 0 sessions after 2026-12-02 to test
+  CM-QUB-008 gap     NOT MET: 0 sessions after 2026-12-02 to test
+  CM-QUB-009 gap     NOT MET: 0 sessions after 2026-12-02 to test
+  CM-QUB-010 gap     NOT MET: 0 sessions after 2026-12-02 to test
+  CM-QUB-011 average NOT MET: 0 sessions after 2026-12-02 to test
+  CM-QUB-012 average NOT MET: 0 sessions after 2026-12-02 to test
+  CM-QUB-013 average NOT MET: 0 sessions after 2026-12-02 to test
+  => 0 of 13 OPEN markings MET, HELD, BROKE or FILLED: 13 markings tested against 0 close(s) after 2026-12-02.
+
+RELATIONSHIPS:
+  QQQ/SPY 20-session -0.74% (28th pctile) as of 2026-12-02
+  QQQ/SPY 63-session -2.72% (17th pctile) as of 2026-12-02
+  QQEW/QQQ 20-session -0.35% (48th pctile) as of 2026-12-02
+  QQEW/QQQ 63-session -3.87% (15th pctile) as of 2026-12-02
+  SMH/QQQ 20-session -9.66% (1st pctile) as of 2026-12-02
+  SMH/QQQ 63-session -11.93% (3rd pctile) as of 2026-12-02
+  rate beta +0.101%/bp (corr +0.30) as of 2026-12-01; 10Y 5.06 on 2026-12-01
+  participation rows SKIPPED: --refresh-members not given; the newest saved member closes are a dated snapshot (last row 2026-12-02), and a reading from it would not be as of 2026-12-02. Pass --refresh-members to pull 101 members sequentially.
+  VXN 26.46 (2026-12-02); FRED VXNCLS 27.26 (2026-12-01)
+
+CHARTS: qqq_daily_1y.png, qqq_weekly_5y.png in AGENTS/QUBE/collection/routine/2026-12-02
