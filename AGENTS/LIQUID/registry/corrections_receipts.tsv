@@ -90,3 +90,6 @@ receipt_date	correction_id	action	note
 2026-12-01T14:41Z	COR-20261130-05	APPLIED	artifact=AGENTS/LIQUID/STATUS.md#GATE-LIQ-069; validation_ref=NONE; 
 2026-12-01T19:15Z	COR-20261201-03	NO-OP	scope=LIQUID carried no claim from card 026 cause-not-found. CRWV equity cause is VULCAN's. Card 027 items 2 to 5 logged to KB-LIQ-153 as REPORTED; 
 2026-12-01T22:10Z	COR-20261201-04	NO-OP	scope=LIQUID never restated card 026's void-on-any-pricing wording. The WQ-745 letter is TERRY's; 
+2026-12-03T15:31Z	COR-20261202-03	NO-OP	scope=LIQUID info-only on 031, its 031 use (KB-LIQ-171) is item 14 not item 13 SPR, no LIQUID artifact carries the SPR claim; 
+2026-12-03T15:31Z	COR-20261202-04	NO-OP	scope=LIQUID carries no NGF27 figure from 028, grep of AGENTS/LIQUID found none; 
+2026-12-03T15:31Z	COR-20261202-05	NO-OP	scope=LIQUID carries no FITB or CMA KRE-constituent line, 015 logged info-only 7/24, grep of live LIQUID files found none; 
