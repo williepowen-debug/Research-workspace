@@ -44,3 +44,5 @@ Basis: vendor (yfinance) daily bars for 12/03 pulled 16:10 ET, after the 16:00 E
 Registered close-basis rows: REG-T-01 KRE <60 close: 66.99, 11.6% above, not met. REG-T-02 WAL <78 close: 66.32, re-entry inside cycle 2, not a new fire (REGINALD grades; its own close read 16:30 ET). HANS-T-11 EURUSD <1.05: 1.0819 at 21:09Z (low 1.0811), 3.0% above, near-trigger watch carried, not a fire. Brent BZG27 92.78 is a bar read after the 14:30 ET evening open, not a settle; far from either line. S&P 500 7,405.98 (+0.06%).
 
 **Fires at the close: none. No card.**
+
+**Addendum 2026-12-03T22:41:39Z (additive; the table above is unchanged):** the vendor revised KRE's 12/03 close from 66.99 (read 16:10 ET) to **67.02** (re-pulled 17:4x ET; flagged by HENRY henry-82). Change -2.09% (not -2.13%); REG-T-01 margin 11.7% (not 11.6%). No state changes: no fire either way. My 16:1x ET message to PROME carried 66.99.
