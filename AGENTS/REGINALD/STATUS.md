@@ -152,5 +152,5 @@ This desk instruments **2 channels**: CRE and Hidden CRE (MI3, `workbook/MI3_COH
 |---|---|---|
 | *(six DONE rows: Prose-Remedy #1 · F#4 minor · F#4 flags · F#4 neg-res · wiring ⑰ · PR#6 ask 3)* | → BLOCK T32, `2f23b1f6` | — |
 | *(V1V3 token rename, DONE 11/17)* | → `archive/STATUS_rotation_2026-11-27.md` BLOCK T77, crc32 `d7660f9a` | — |
-| L546 float-tie: `kre_float.py:102`, `si_refresh.py:45` round before compare | DEFERRED to next touch of either file (DAEDALUS: no deadline, LATENT) | next touch |
+| L546 float-tie: `kre_float.py:102`, `si_refresh.py:45` round before compare | `kre_float.py` RETIRED 2026-12-02 (Will; dropped from boot.py), so its half is moot. `si_refresh.py:45` DEFERRED to next touch (DAEDALUS: no deadline, LATENT; ledger FROZEN, not run at boot) | next touch |
 | *(WALTER -033, DONE 10/9)* | → BLOCK T33, `a100038c` | — |

@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
 """
+RETIRED 2026-12-02 (Will, 21:49 ET: "yes you may drop the broken share-count tracker"). Removed from boot.py.
+Defect (KREW packet 2026-12-02): Yahoo totalAssets was State Street's 10/30 figure while navPrice was 12/01, so
+totalAssets / navPrice gave 58.15M shares vs the official 56.60M and missed the 11/13-11/24 swing. Do not cite its
+output. KRE's share count belongs to KREW (State Street navhist workbook). Kept for history; not maintained.
+
 REGINALD KRE Float Monitor
 Tracks KRE shares outstanding via yfinance (totalAssets / NAV).
 Compares against last known value to detect AP redemption activity.

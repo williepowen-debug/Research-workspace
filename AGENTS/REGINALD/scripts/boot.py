@@ -8,7 +8,6 @@ Usage:
   .venv/bin/python3 AGENTS/REGINALD/scripts/boot.py
   .venv/bin/python3 AGENTS/REGINALD/scripts/boot.py --skip-slow   # skip EDGAR queries (insider, 8k)
   .venv/bin/python3 AGENTS/REGINALD/scripts/boot.py --check-only  # verification run: no script writes any tracked file
-                                                                  # (only kre_float.py writes state; it gets --no-state)
 
 Exit code (2026-10-22, D:L793): 0 = every leg read cleanly · 1 = at least one ALERT · 2 = any FAIL or INCOMPLETE.
 Built-in legs (no subprocess) added 2026-10-22: inbox lanes (general + WALTER, BOARD_LOG-aware) ·
@@ -45,7 +44,9 @@ BOOT_SEQUENCE = [
     # Dark Pool + Short Vol and Short Interest removed 2026-10-22: their ledgers are FROZEN (2026-06-27, 0 consumers)
     # and PROME marked the READS rows RETIRED-2026-10-22 (ed5e51ea6). Scripts kept in place, not deleted.
     ("Thresholds",         SCRIPTS_DIR / "thresholds.py",      "ALERTS",    False),
-    ("KRE Float",          SCRIPTS_DIR / "kre_float.py",       "STRUCTURE", False),
+    # KRE Float removed 2026-12-02 (Will, in REGINALD's window, 21:49 ET: "yes you may drop the broken share-count tracker"):
+    # Yahoo totalAssets and navPrice carry different vintages (KREW packet 12/02); KRE's share count is KREW's, from
+    # State Street's official workbook. Script kept in place, not deleted.
     ("Earnings Countdown", SCRIPTS_DIR / "earnings_countdown.py", "CALENDAR", False),
     ("Insider Activity",   SCRIPTS_DIR / "insider.py",         "EDGAR",     True),
     ("8-K Monitor",        SCRIPTS_DIR / "8k_monitor.py",      "EDGAR",     True),
@@ -161,7 +162,7 @@ def main():
     skip_slow = "--skip-slow" in sys.argv
     check_only = "--check-only" in sys.argv
     if check_only:
-        print("  CHECK-ONLY run: kre_float.py gets --no-state; no tracked file is written by this boot.")
+        print("  CHECK-ONLY run: no tracked file is written by this boot.")
     start_time = time.time()
     now = datetime.now()
 
@@ -178,8 +179,6 @@ def main():
     for item in BOOT_SEQUENCE:
         name, script_path, category, is_slow = item[:4]
         args = list(item[4]) if len(item) > 4 else []
-        if check_only and script_path.name == "kre_float.py":
-            args.append("--no-state")
         if is_slow and skip_slow:
             print(f"\n  ⏩ Skipping {name} (--skip-slow)")
             results.append((name, "SKIP", 0))
