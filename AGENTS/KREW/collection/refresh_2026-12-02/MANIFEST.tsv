@@ -1,0 +1,5 @@
+path	sha256	bytes	observed	source
+source/kre_navhist.xlsx	5974ee50375b0e018ac6efa8f49898e11890a7ccd391d14276966a9cb7b0c717	250167	2026-12-02	State Street (ssga.com navhist-us-en-kre.xlsx), downloaded 21:09 ET
+source/yahoo_daily_2026-07-01_to_2026-12-01_read-2026-12-02.csv	8ea6ebb5cc6835d8cfafbfb8cd6a4ba6be1b5a4f09ea45b35c62d6ef36023693	14871	2026-12-02	Yahoo via yfinance, read 21:11 ET
+flows.py	fc0bef30130a9bb48122cb96e45bdb65e8a5425ebf07c2d50273ae75c09b862b	1547	2026-12-02	KREW, derived
+kre_shares_2026-10-30_to_2026-12-01.csv	a0e6ff672ab7720e0fc8581b062c1aa082db9fa3290d72794eb1d5570178f237	1391	2026-12-02	KREW, derived

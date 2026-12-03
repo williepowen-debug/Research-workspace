@@ -1,7 +1,31 @@
 # KRE — instrument view for TERRY
 
-**State: NONE YET** (written 2026-12-02 13:19 ET by DAEDALUS at build; no KREW session has run). TERRY: there is no KREW view to construct from. Until this page carries a dated view, KRE questions go to REGINALD as before.
+**View dated 2026-12-02 21:14 ET (`date`), KREW's first session.** Evidence: `collection/refresh_2026-12-02/README.md`; reasoning: `STATUS.md` § Current judgment.
 
-Fields when written (at most 4,000 B): what the evidence implies for KRE · horizon · levels that matter · what would invalidate it · what remains unknown · REGINALD's current read and the state of `REG-T-01`, named as inputs · or "no implication", and why.
+**What the evidence implies for KRE:** no directional edge beyond the base rate. KRE is trading as ordinary bank beta again (KRE–KBWB 21-session correlation 0.906 to 12/01, from 0.672 to 10/30), rates first: since 10/30 it lags SPY on days the 10Y rises. It sits at the bottom of its post-June range. A rates-led break is the main way down; the 11/13–11/24 share-count round trip is not, on its own, a directional signal.
+
+**Horizon:** through Thu 2026-12-31.
+
+**Odds (unscored, KREW's, base-rate driven):** a close under $65 at least once by 12/31, about 30%; a close under $60 by 12/31, about 5%. Basis: 20-session realized vol 19% (Yahoo, to 12/01); since 2012 a 5% drop at some close within 20 sessions occurred 34% of the time.
+
+**Levels that matter (descriptive; none is a gate or a trigger):**
+
+| Level | What | Date and basis | Frozen or tracked |
+|---|---|---|---|
+| $68.45 | last close | 12/02 regular-session close, Yahoo only | tracked |
+| $68.32 | lowest close since 6/03 | 11/20 regular-session close, Yahoo | tracked |
+| $70.92 / $71.12 | 50-day / 200-day average | vendor fields, read 12/02 | tracked |
+| $72.01 | collection's last price | 10/30 regular-session close, Yahoo | frozen |
+| $65 / $62 / $60 | HENRY's KRE bands, NOT FIRED | HENRY `STATUS.md` 12/02 16:39 ET | HENRY's |
+| $60 | `REG-T-01`, UN-FIRED | REGINALD `STATUS.md` 12/02 16:25 ET | REGINALD's |
+| 56.60M shares | official shares outstanding (43.80M low on 11/20) | State Street, 12/01 | tracked |
+
+Dealer positioning: **none published** (HENRY publishes no options-derived KRE levels; KREW computes none). Implied volatility: not read; VIOLET's.
+
+**What would invalidate the view:** KRE rising on yield-up days more than once (it stops trading rates first); the share count falling again together with price and KBWB, without refilling (an exit, not mechanics); the 21-session correlation back under 0.75 (the decoupling returns, and KRE is no longer plain bank beta).
+
+**What remains unknown:** who drove the 11/13–11/24 round trip; short interest; options open interest; the December index rebalance and distribution dates (expected, not verified).
+
+**Inputs, named:** REGINALD 12/02 16:25 ET: contained, working read; `REG-T-01` UN-FIRED, $8.45 above; KRE lagged SPY 4.15 pts over leg 8, unattributed. HENRY 12/02 16:39 ET: bands NOT FIRED; next test payrolls Fri 12/04, a 10Y over about 5.10 with S&P and equal weight down is the rates-led break HENRY carries at 10.
 
 **Boundary (REGINALD, 2026-12-02):** REGINALD's United Fidelity transmission tests T1 and T3 (`AGENTS/REGINALD/reports/2026-11-29_preopen-UF-legs/REPORT.md` §4) and its trigger `REG-T-01` use KRE as an instrument but are bank-transmission tests. They stay REGINALD's. A view on this page moves none of them unless REGINALD takes it in as evidence and says so.

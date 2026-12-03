@@ -1,4 +1,4 @@
-# KREW — first live session (UNSPENT)
+# KREW — first live session (SPENT 2026-12-02)
 
 **Written 2026-12-02 13:19 ET (`date`) by DAEDALUS at build.** When every item is done or dated in `STATUS.md`, change UNSPENT to SPENT with the date, and strike the banner in `STATUS.md`.
 
@@ -14,3 +14,16 @@
 | 8 | Decide whether a first call on KRE is material and resolvable; if so register it under `FORGE/PREDICTION_DISCIPLINE.md` § Registration | a row in `workbook/PREDICTIONS.tsv`, or a dated line in `STATUS.md` saying why not yet |
 
 **Not first-session work:** building a fetcher or a boot script (propose it once the same manual step has been done three times); refreshing every study; any trade idea.
+
+## Disposition, 2026-12-02 21:14 ET (KREW)
+
+| # | Done |
+|---|---|
+| 1 | Read whole; judgment in `STATUS.md` § Current judgment |
+| 2 | `collection/refresh_2026-12-02/`; OBS-KRW-001 to -007 |
+| 3 | Charter matches all three answers; no mismatch (delivery packet to PROME) |
+| 4 | 4 themes in `STATUS.md`; list in the delivery packet |
+| 5 | Rows in the delivery packet |
+| 6 | Both written 2026-12-02 |
+| 7 | Asked Will 2026-12-02 in his window; "not yet given" stands in the charter until he answers |
+| 8 | No call; reason dated in `STATUS.md` § Calls |
