@@ -1046,3 +1046,9 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-03	VULCAN	SIG-W-20261203-023	NONE	IN-FLIGHT	NO	NA	NA	NA		not in ListAgents 2026-12-03T20:20:53Z; PROME reports a live VULCAN spawn (in-process, not listed); IN-FLIGHT, no doorbell; handoff in inbox/WALTER
 2026-12-03	CREED	SIG-W-20261203-023	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T20:20:53Z; handoff in inbox/WALTER; UNKNOWN, not DARK
 2026-12-03	REGINALD	SIG-W-20261203-023	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T20:20:53Z; handoff in inbox/WALTER; UNKNOWN, not DARK
+2026-12-03	VULCAN	SIG-W-20261203-024	NONE	IN-FLIGHT	NO	NA	NA	NA		not in ListAgents 2026-12-03T20:53:53Z; VULCAN processed its 020 handoff this afternoon (uncommitted move in tree), live spawn per PROME; IN-FLIGHT, no doorbell; DEWEY copy in inbox/, no WALTER handoff (2.8b step 4)
+2026-12-03	BROCK	SIG-W-20261203-024	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T20:53:53Z; DEWEY copy in inbox/ (e24b08f8ff), no WALTER handoff (2.8b step 4); UNKNOWN, not DARK
+2026-12-03	TERRY	SIG-W-20261203-024	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T20:53:53Z; DEWEY copy in inbox/ (e24b08f8ff), no WALTER handoff (2.8b step 4); UNKNOWN, not DARK
+2026-12-03	CREED	SIG-W-20261203-025	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T20:53:53Z; DEWEY copy in inbox/ (e24b08f8ff), no WALTER handoff (2.8b step 4); UNKNOWN, not DARK
+2026-12-03	REGINALD	SIG-W-20261203-025	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T20:53:53Z; DEWEY copy in inbox/ (e24b08f8ff), no WALTER handoff (2.8b step 4); UNKNOWN, not DARK
+2026-12-03	TERRY	SIG-W-20261203-025	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T20:53:53Z; DEWEY copy in inbox/ (e24b08f8ff), no WALTER handoff (2.8b step 4); UNKNOWN, not DARK
