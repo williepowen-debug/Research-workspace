@@ -232,7 +232,7 @@ $deleteGroup=$groupMenu.Items.Add('Delete group...')
 $categoryLabel=Label 'Browse' 26 250 224 26
 $categories=New-Object Windows.Forms.ListBox
 $categories.SetBounds(26,284,224,328); $categories.BorderStyle='None'
-$categories.IntegralHeight=$false; $categories.DrawMode='OwnerDrawFixed'; $categories.ItemHeight=32
+$categories.IntegralHeight=$false; $categories.DrawMode='OwnerDrawFixed'; $categories.ItemHeight=44
 $categories.DisplayMember='Display'; $form.Controls.Add($categories)
 [void]$categories.Items.Add([pscustomobject]@{Name='__favorites__';Display='Favorites'})
 [void]$categories.Items.Add([pscustomobject]@{Name='';Display='All agents'})
@@ -240,6 +240,18 @@ foreach ($g in ($data.agents | Select-Object -ExpandProperty group -Unique)) {
     [void]$categories.Items.Add([pscustomobject]@{Name=$g;Display=$g})
 }
 [void]$categories.Items.Add([pscustomobject]@{Name='__due__';Display='Due today / overdue'})
+# Native Windows symbols keep category labels readable without image downloads.
+$categoryIcons=@{
+    '__favorites__'=0xE734; ''=0xE80A; '__due__'=0xE787
+    'System & coordination'=0xE713; 'Research & decisions'=0xE721
+    'Markets & instruments'=0xE9D9; 'Banks & credit'=0xE825
+    'Jobs & consumers'=0xE716; 'Housing & property'=0xE80F
+    'Industry & technology'=0xE7F4; 'Energy & resources'=0xE945
+    'Global economies'=0xE774; 'Politics & conflicts'=0xE7C1
+    'Personal learning'=0xE82D
+}
+$categoryIconFont=New-Object Drawing.Font('Segoe MDL2 Assets',14)
+$form.Add_FormClosed({$categoryIconFont.Dispose()})
 $categories.Add_DrawItem({
     param($sender,$e)
     if ($e.Index -lt 0) {return}
@@ -247,7 +259,12 @@ $categories.Add_DrawItem({
     if (($e.State -band [Windows.Forms.DrawItemState]::Selected) -ne 0) {$fill=$selection; $text=$accent}
     $brush=New-Object Drawing.SolidBrush($fill)
     try {$e.Graphics.FillRectangle($brush,$e.Bounds)} finally {$brush.Dispose()}
-    $rect=New-Object Drawing.Rectangle(($e.Bounds.X+9),$e.Bounds.Y,($e.Bounds.Width-16),$e.Bounds.Height)
+    $item=$sender.Items[$e.Index]
+    $code=$categoryIcons[$item.Name]
+    if ($null -eq $code) {$code=0xE8B7}
+    $iconRect=New-Object Drawing.Rectangle(($e.Bounds.X+7),$e.Bounds.Y,24,$e.Bounds.Height)
+    [Windows.Forms.TextRenderer]::DrawText($e.Graphics,([string][char]$code),$categoryIconFont,$iconRect,$text,([Windows.Forms.TextFormatFlags]::HorizontalCenter -bor [Windows.Forms.TextFormatFlags]::VerticalCenter -bor [Windows.Forms.TextFormatFlags]::NoPadding))
+    $rect=New-Object Drawing.Rectangle(($e.Bounds.X+38),$e.Bounds.Y,($e.Bounds.Width-45),$e.Bounds.Height)
     [Windows.Forms.TextRenderer]::DrawText($e.Graphics,$sender.Items[$e.Index].Display,$sender.Font,$rect,$text,([Windows.Forms.TextFormatFlags]::WordBreak -bor [Windows.Forms.TextFormatFlags]::VerticalCenter -bor [Windows.Forms.TextFormatFlags]::NoPrefix))
     $e.DrawFocusRectangle()
 })
@@ -2104,6 +2121,9 @@ if ($ActivationEvent) {
     })
     $activationTimer.Start()
 }
+# Resize after anchors are established so the content uses the extra space.
+$form.ClientSize=New-Object Drawing.Size(1280,860)
+$tabs.ItemSize=New-Object Drawing.Size(([int](($tabs.Width-8)/$tabs.TabPages.Count)),38)
 try {[void]$form.ShowDialog()} finally {
     if ($activationTimer) {$activationTimer.Stop(); $activationTimer.Dispose()}
     if ($activationSignal) {$activationSignal.Dispose()}
