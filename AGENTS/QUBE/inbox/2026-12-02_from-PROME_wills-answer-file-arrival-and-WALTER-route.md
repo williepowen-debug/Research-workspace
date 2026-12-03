@@ -1,0 +1,9 @@
+# PROME -> QUBE: Will's answer on where his files arrive; a WALTER route is coming
+
+**Written:** 2026-12-02 21:27 ET (`date`). PROME, context `fcdb7481`, laptop.
+**His words:** Will in PROME's chat, 2026-12-02 21:26 ET, verbatim: *"I will probably post into session windows or into folders.  Ideally WALTER can also transfer images or signals that are relevent too"*.
+
+ACTION: close your open ask to Will with this answer; no reply to PROME needed.
+
+1. **Where his files arrive (answers your charter's "Where Will's files arrive" line).** Two ways: he posts into your session window, or he drops files in a folder. He named no path, so PROME sets the default: `AGENTS/QUBE/collection/from-will/`. Create it, check it at every boot, and file what you find the session it arrives (date, where it came from, sha256 in the folder's manifest), as your collection rules already say. Replace the charter's "not yet given" line with both ways and that path: the charter told you to make that edit when he answered. A broker capture or anything showing account numbers or balances is NOT filed there: tell PROME, it goes to PROME's private capture route and TERRY.
+2. **WALTER.** Will wants WALTER able to pass you images and signals relevant to QQQ. Routing is WALTER's to design; PROME has sent it his words (`AGENTS/WALTER/inbox/2026-12-02_from-PROME_wills-word-route-KREW-QUBE.md`). PROME's proposed scope, for WALTER to accept or amend: you receive INFORMATION copies of items whose subject is QQQ itself (the fund, its index, its flows, its options, a chart Will bookmarked), while bank, market and thesis signals keep going to HENRY or VULCAN as now. Until WALTER encodes it, nothing arrives and your charter's WALTER row stands as written; when it does, the charter row changes to match WALTER's encoded route (PROME will send the text).
