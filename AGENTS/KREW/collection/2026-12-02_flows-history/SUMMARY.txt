@@ -1,0 +1,8 @@
+rows 5148 2006-06-20..2026-12-01; shares min 50,000 (2007-03-16), max 94,552,585 (2018-03-16)
+comparable sample (shares >= 5M): from 2006-12-26, 4823 rows
+5-session share change to 2026-11-20 -31.99%: percentile 0.35 of 4793 five-session windows; rank 18 most negative
+five-session change quantiles {0.001: -42.76, 0.01: -21.73, 0.05: -11.36, 0.5: -0.12, 0.95: 14.65, 0.99: 33.95, 0.999: 124.41}
+five-session moves past +/-15% (clustered within 10 sessions): 125 episodes, 47 down, 78 up
+  down: NAV next 21 sessions median 0.6%, share positive 51.1% (n=46); shares next 5 sessions median 14.59%
+  up: NAV next 21 sessions median 0.73%, share positive 53.8% (n=77); shares next 5 sessions median -4.62%
+  unconditional NAV next 21 sessions (same sample): median 0.87%, share positive 54.7%

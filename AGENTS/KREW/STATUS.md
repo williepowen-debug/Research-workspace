@@ -1,6 +1,6 @@
 # KREW STATUS
 
-**Last Updated: 2026-12-02 21:14 ET (`date`) — KREW's first session (Will's window; Claude Code, Claude Opus 5.5). Prior: 2026-12-02 13:19 ET scaffold by DAEDALUS → `git log -p -- AGENTS/KREW/STATUS.md`.**
+**Last Updated: 2026-12-02 21:29 ET (`date`) — tranche A data build-out (PROME packet, Will's word 21:18 ET): `collection/DATA_MAP.md`. Prior: 2026-12-02 21:14 ET first session (Will's window; Claude Code, Claude Opus 5.5). Prior: 2026-12-02 13:19 ET scaffold by DAEDALUS → `git log -p -- AGENTS/KREW/STATUS.md`.**
 
 ## Current judgment (2026-12-02, KREW's own)
 
@@ -9,9 +9,11 @@
 1. **Price.** 10/30 → 12/02: KRE −4.94%, KBWB −3.59%, SPY −2.23% (no distribution in the window). KRE is under its vendor 50-day (70.92) and 200-day (71.12) averages.
 2. **The summer decoupling, the collection's main finding, has faded.** KRE–KBWB 21-session correlation 0.906 to 12/01, against 0.672 to 10/30; that is the 33rd percentile of history since 2012, i.e. ordinary. One month of data: faded, not proven over.
 3. **Rates.** Since 10/30 KRE lags SPY on days the 10Y rises and holds up better when it falls (OBS-KRW-004, small sample). The 10Y is about 5.05 to 5.08 (vendor, 12/01–12/02).
-4. **Flows.** The share count fell 32% in five sessions to 11/20 (about $1.44B redeemed, shares and price falling together), the largest five-session drop since at least 2015, larger than the SVB week (−30.9%, 3/24/2023). It refilled +34.7% in the next two sessions; by 12/01 it is 1.8% above 10/30. Interpretive: wrapper mechanics (an authorized participant or one large holder moving in and out in kind), not a sustained exit. The data cannot say who or why.
+4. **Flows.** The share count fell 32% in five sessions to 11/20 (about $1.44B redeemed, shares and price falling together), the largest five-session drop since 2015, larger than the SVB week (−30.9%, 3/24/2023), but only the 18th most negative since 12/2006; across the full history such drops told nothing about the next month's price (OBS-KRW-010). It refilled +34.7% in the next two sessions; by 12/01 it is 1.8% above 10/30. Interpretive: wrapper mechanics (an authorized participant or one large holder moving in and out in kind), not a sustained exit. The data cannot say who or why.
 
-**What remains unknown:** who drove the 11/13–11/24 round trip; KRE short interest (no vendor field today); options open interest (not read); whether the decoupling returns. **What this does not show:** anything about bank credit, deposits or capital; that is REGINALD's (inputs below).
+5. **Positioning (tranche A).** Short interest 112.7% of shares outstanding (FINRA 11/13; 159.1% on 10/15, highest since 2017); open interest 3.6 puts to 1 call (Yahoo). KRE is heavily used as a hedge; for an ETF, short interest above 100% is possible and is not by itself a squeeze signal.
+
+**What remains unknown:** who drove the 11/13–11/24 round trip; which names change at the 12/18 rebalance; whether the decoupling returns. **What this does not show:** anything about bank credit, deposits or capital; that is REGINALD's (inputs below).
 
 **Inputs named, not KREW's:** REGINALD 12/02 16:25 ET: contained, working read; `REG-T-01` (KRE under $60) UN-FIRED, $8.45 above; leg 8 ended with no transmission, with KRE lagging SPY 4.15 pts unattributed. HENRY 12/02 16:39 ET: KRE bands under $65 / $62 / $60 NOT FIRED; "KRE up on a day yields rise" is on HENRY's would-strengthen list and was not met 12/02.
 
@@ -31,13 +33,14 @@
 | `wrapper-flows` | Is KRE's wrapper shrinking together with price (an exit) or swinging two ways? | Shares down more than 10% over 21 sessions with NAV down and KBWB also falling | 11/20 drop refilled by 11/24; shares +1.8% since 10/30 | next session |
 | `recoupling` | Is KRE trading as ordinary bank beta again, or does the summer decoupling return? | 21-session KRE–KBWB correlation back under 0.75 | 0.906 on 12/01 | 2026-12-31 |
 | `rates-sensitivity` | Does KRE keep lagging the market when the 10Y rises? | 10Y over about 5.10 with KRE closing under $68.32 | KRE fell less than SPY on yield-down days | after payrolls 12/04 |
-| `fund-and-index-events` | Does anything change the fund or its index (rebalance, membership, distribution, creation unit)? | An announced constituent or methodology change; a distribution date | none seen; quarterly rebalance and a distribution are expected in December, both unverified | 2026-12-18 |
+| `fund-and-index-events` | Does anything change the fund or its index (rebalance, membership, distribution, creation unit)? | An announced constituent or methodology change; a distribution date | rebalance Fri 12/18 verified (prospectus rule); distribution expected Mon 12/21, not announced; names changing unknown | 2026-12-18 |
 
 ## Open asks
 
 | To | Ask | Sent | State |
 |---|---|---|---|
-| Will | Where do you save images and studies for KREW (charter "Where Will's files arrive")? | 2026-12-02, this window | OPEN |
+| Will | Where do you save images and studies for KREW (charter "Where Will's files arrive")? | 2026-12-02, this window | ANSWERED 21:26 ET via PROME: "I will probably post into session windows or into folders"; PROME's default folder `collection/from-will/` created. Charter line edit held for Will's word in this window (he named no path) |
+| PROME | Tranche A delivered (`collection/DATA_MAP.md`); tranche B waits | 2026-12-02 (packet) | SENT |
 | REGINALD | FYI, no answer owed: Yahoo `totalAssets` is the 10/30 figure, so `kre_float.py`'s share count mixes vintages; first brief written | 2026-12-02 (packet) | SENT |
 | PROME | Register KREW's boot reads in `PROME/registry/READS.tsv`; theme list | 2026-12-02 (delivery packet) | SENT |
 
@@ -49,11 +52,12 @@ Seam asks to REGINALD, TERRY and HENRY: all answered 2026-12-02 and checked agai
 
 ## Next trigger
 
-Payrolls Fri 12/04 (10Y reaction, KRE on a yield-up day); FOMC 12/09; expected quarterly index rebalance effective after the close Fri 12/18 (S&P's usual schedule, not verified for this quarter); KRE's December distribution (prior ex-dates 6/22 and 9/21; not announced). Proof test: `PROME/DOCKET.tsv` line 1385, 2027-01-04.
+Payrolls Fri 12/04 (10Y reaction, KRE on a yield-up day); FOMC 12/09; index rebalance Fri 12/18 (verified from the prospectus rule; same day as quarterly options expiry) and secondary reweighting Tue 12/29; KRE's December distribution expected Mon 12/21 (pattern, not announced); FINRA 11/28 short interest (publishes about 12/09). Proof test: `PROME/DOCKET.tsv` line 1385, 2027-01-04.
 
 ## BOTTOM LINE — 2026-12-02
 
 - **WORK:** first session; `FIRST_SESSION.md` spent. Refresh `collection/refresh_2026-12-02/` (State Street flows to 12/01, prices to 12/02); 7 observations; first view for TERRY and first brief for REGINALD; 4 themes.
 - **CHECKS:** corrections rc 0 (0 unreceipted); ledger staleness rc 0; read cap rc 0 (heuristic perimeter: KREW has no READS.tsv rows yet); no OPEN prediction rows.
 - **DELIVERY:** packets to PROME (completion, themes, READS rows), TERRY (first view), REGINALD (brief and vendor-field caution).
-- **OPEN:** Will's file path; READS registration (PROME); REGINALD's boot-read of the brief (REGINALD, after PROME's check).
+- **TRANCHE A (same evening):** six datasets plus a fleet index, each in a dated folder with script and hashes (`collection/DATA_MAP.md`); 4 more observations; view facts filled, view unchanged.
+- **OPEN:** charter line for Will's files (his word here); READS registration (PROME); REGINALD's boot-read of the brief (REGINALD, after PROME's check); FINRA daily short-volume history (client refusal, PROME or Will to decide); tranche B on PROME's or Will's word.

@@ -1,6 +1,6 @@
 # KRE — instrument view for TERRY
 
-**View dated 2026-12-02 21:14 ET (`date`), KREW's first session.** Evidence: `collection/refresh_2026-12-02/README.md`; reasoning: `STATUS.md` § Current judgment.
+**View dated 2026-12-02 21:14 ET (`date`), KREW's first session; facts added 21:29 ET from tranche A, direction, horizon, levels and invalidation unchanged.** Evidence: `collection/refresh_2026-12-02/README.md`, `collection/DATA_MAP.md`; reasoning: `STATUS.md` § Current judgment.
 
 **What the evidence implies for KRE:** no directional edge beyond the base rate. KRE is trading as ordinary bank beta again (KRE–KBWB 21-session correlation 0.906 to 12/01, from 0.672 to 10/30), rates first: since 10/30 it lags SPY on days the 10Y rises. It sits at the bottom of its post-June range. A rates-led break is the main way down; the 11/13–11/24 share-count round trip is not, on its own, a directional signal.
 
@@ -24,7 +24,9 @@ Dealer positioning: **none published** (HENRY publishes no options-derived KRE l
 
 **What would invalidate the view:** KRE rising on yield-up days more than once (it stops trading rates first); the share count falling again together with price and KBWB, without refilling (an exit, not mechanics); the 21-session correlation back under 0.75 (the decoupling returns, and KRE is no longer plain bank beta).
 
-**What remains unknown:** who drove the 11/13–11/24 round trip; short interest; options open interest; the December index rebalance and distribution dates (expected, not verified).
+**What remains unknown:** who drove the 11/13–11/24 round trip; which names change at the 12/18 rebalance; the 11/28 short interest (FINRA, not yet published).
+
+**Context added (tranche A, `collection/DATA_MAP.md`):** large five-session share drops have not told direction over KRE's full history (NAV next 21 sessions median +0.6%, up 51%, against +0.9%, 55% for all windows). Short interest 72.6M shares against 64.4M outstanding (112.7%, FINRA 11/13; 159.1% on 10/15, highest since 2017). Open interest is mostly puts (1.71M put against 0.47M call contracts, Yahoo, plain open interest). Index rebalance Fri 12/18 (prospectus rule, verified), the same day as the quarterly options expiry; next distribution expected Mon 12/21 (not announced). Since 10/24/2011, 17 of 29 swing declines that reached −12% went to −15% or deeper (this leg: $66.24), no time limit.
 
 **Inputs, named:** REGINALD 12/02 16:25 ET: contained, working read; `REG-T-01` UN-FIRED, $8.45 above; KRE lagged SPY 4.15 pts over leg 8, unattributed. HENRY 12/02 16:39 ET: bands NOT FIRED; next test payrolls Fri 12/04, a 10Y over about 5.10 with S&P and equal weight down is the rates-led break HENRY carries at 10.
 

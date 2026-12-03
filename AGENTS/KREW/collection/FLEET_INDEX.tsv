@@ -1,0 +1,29 @@
+# FLEET_INDEX — pointers to other desks' KRE material (2026-12-02, KREW). Copy nothing; quote nothing as KREW's. Owners keep their figures.
+path	date	owner	what_it_says	state
+AGENTS/REGINALD/registry/THRESHOLDS.tsv (row REG-T-01)	2026-11-17	REGINALD	REG-T-01: KRE regular-session close, unadjusted, under $60 on 1 close = acute bank-stress trigger; clears at $63+ on 3 consecutive closes	current (REGINALD grades it)
+AGENTS/REGINALD/STATUS.md	2026-12-02	REGINALD	bank thesis: contained, working read; REG-T-01 UN-FIRED $8.45 above at $68.45 [12/02]; live unscored projections through 12/11 and 12/31	current
+AGENTS/REGINALD/reports/2026-12-02_leg8-T2-verdict/REPORT.md	2026-12-02	REGINALD	leg 8 final: no transmission; KRE lagged SPY 4.15 pts 11/27-12/02, unattributed	current
+AGENTS/REGINALD/reports/2026-12-01_10Y-vs-banks/REPORT.md	2026-12-01	REGINALD	KRE about -1.11% vs SPY per +10bp of 10Y out of sample 10/23-11/30; name exposure tracks CRE concentration (EGBN, FLG, VLY, BKU)	current
+AGENTS/REGINALD/reports/2026-11-29_preopen-UF-legs/REPORT.md	2026-11-29	REGINALD	United Fidelity transmission tests T1 to T4; T1 and T3 use KRE as instrument and stay REGINALD's	current
+AGENTS/REGINALD/research/market-technicals/studies/2026-10-12_KRE_whole_basket_study.md	2026-10-12	REGINALD	weakness reached almost the whole basket to 10/09; survives dividend adjustment; volume does not show heavy distribution	historical (data to 10/09)
+AGENTS/REGINALD/research/market-technicals/studies/2026-10-12_KRE_price_patterns.md	2026-10-12	REGINALD	price windows Jul-Oct 2026 by top-10 holding; uniform weakness among heaviest names	historical (data to 10/09)
+AGENTS/REGINALD/domain/sources/2026-10-12_KRE_basket_study/	2026-10-12	REGINALD	raw basket data: N-PORT 6/30 holdings, basket metrics, breadth, issuer-weight cross-check, daily-history.csv.gz, dgs10.csv	historical source (KREW reads in place; copy in reginald_2026-10-12/)
+AGENTS/REGINALD/domain/sources/2026-10-12_KRE_holdings/	2026-10-12	REGINALD	State Street holdings as of 10/09 (top-10 11.34%), weighting-rules record from S&P methodology (May 2025)	historical source; KREW's 12/01 pull in 2026-12-02_holdings/
+AGENTS/REGINALD/scripts/kre_float.py	2026-10-22	REGINALD	vendor share count = Yahoo totalAssets / navPrice; the totalAssets field was a month stale on 12/02 (KREW packet 12/02)	current tool, known caution
+AGENTS/TERRY/SETUPS.tsv (grep -w KRE)	2026-12-02	TERRY	2 KRE mentions: no-trade drain 11/29 (KRE vs SPY on UF); KRE-QQQ-SEESAW card rotated to archive 10/24	current ledger; cards are TERRY's
+AGENTS/TERRY/RISK_RULES.md	2026-11-08	TERRY	construction rules and non-negotiables that govern any KRE card	current
+AGENTS/HENRY/STATUS.md (ACTIVE THRESHOLDS)	2026-12-02	HENRY	KRE bands under $65 / $62 / $60, NOT FIRED at $68.45 [12/02]	current
+AGENTS/HENRY/evals/case_03_kre_rate_vs_credit_INPUT.md and _RUBRIC.md	n/a	HENRY	eval case: tell a rate-driven KRE move from a credit-driven one	current method reference
+AGENTS/HENRY/workbook/MARKET_DATA.tsv	2026-12-02	HENRY	HENRY's market data ledger incl. KRE closes	current
+AGENTS/HENRY/workbook/FLOW.tsv	2026-08-27	HENRY	flow ledger; last commit 8/27	stale (check its banner before citing)
+AGENTS/RED/workbook/KRE_EXECUTIVE_SUMMARY.md	2026-10-15	RED	Feb 2026 bull counter-case to 'KRE below $59.84 by 12/31/2026': thesis 75% valid, timing mispriced; FHLB figures corrected 10/14	live per RED, numbers dated Feb 2026
+AGENTS/RED/counter-evidence/KRE_BULL_CASE.md	2026-10-14	RED	strongest case against the bearish KRE read; employment the lynchpin; corrected FHLB series	dated Feb 2026 with 10/14 correction
+AGENTS/RED/archive/KRE_DEBATE_PREP_2026-04-02.md, KRE_CHALLENGE_*.md, RED_ADVERSARIAL_KRE_FEB19.md	2026-02/04	RED	Feb-Apr 2026 KRE debate record	historical; RED marks: cite nothing as current
+AGENTS/LIQUID/archive/research_tactical_resolved/KRE_HYG_ROLL_ANALYSIS.md	2026-03-26	LIQUID	Mar 2026 roll pricing of then-held KRE and HYG puts	historical
+AGENTS/WAL/workbook/MARKET_TRACKER.tsv; AGENTS/WAL/scripts/market_tracker.py	2026-11-26	WAL	WAL short interest, volume, days to cover (FINRA) tracked against KRE	current (WAL's)
+AGENTS/OZK/sources/2026-10-12/MARKET_OZK_KRE.json	2026-10-12	OZK	OZK vs KRE market snapshot	historical
+AGENTS/NEXUS/research/{2026-11-02_transmission-update,2026-11-04_catchup,2026-11-06_ai-funding-read}/KRE_VENDOR.json	2026-11-02..06	NEXUS	dated vendor snapshots of KRE	historical snapshots
+AGENTS/CATO/runs/2026-11-04_1531_kre-check.json	2026-11-04	CATO	independent recomputation of KRE share-count windows 2025 and 2026 (matches the collection's redemption figures)	historical check
+AGENTS/DEWEY/output/2026-10-22_bank-legacy-technology_kre-tech-map.tsv	2026-10-22	DEWEY	core and digital banking vendor for each KRE constituent, with SEC evidence, weights as of 10/21	historical reference
+FORGE/STATUS.md (§ KRE — regional banks)	2026-12-02	PROME	position mirror (not live, not position truth): KRE put lines expiring Dec-18 and Dec-31	mirror; read so a view knows what it lands on
+AGENTS/WALTER (signal archive)	n/a	WALTER	no KRE-the-fund signal indexed this session (flows, fund or index items); not swept	open: sweep in tranche B

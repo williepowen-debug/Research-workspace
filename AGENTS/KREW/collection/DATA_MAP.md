@@ -1,0 +1,43 @@
+# KRE data map
+
+**Written 2026-12-02 21:28 ET (`date`) by KREW**, tranche A of PROME's packet `inbox/processed/2026-12-02_from-PROME_data-buildout-assignment.md` (Will's word, 21:18 ET). One row per dataset held. Commands run from the repository root. Basis: **R** reproduced (KREW's script regenerates it from saved sources) · **RO** reported-only (a source's figure, not recomputed) · **I** interpretive.
+
+## New tonight (tranche A)
+
+| Dataset | Folder | Source | Observed | Sources | Rebuild | Basis |
+|---|---|---|---|---|---|---|
+| A1 Daily price and volume, KRE with KBWB, KBE, XLF, IWM, SPY, 2006-06-22 → 12/01 | `2026-12-02_price-history/` | Yahoo (yfinance); State Street NAV as second source for KRE | read 2026-12-02 21:2x ET | **two for KRE's price path** (Yahoo close vs State Street NAV: median gap 0.000%, 99% of days within 0.75%); one for peers and volume | `.venv/bin/python -I AGENTS/KREW/collection/2026-12-02_price-history/build.py [--fetch]` | R |
+| A1 Drawdowns: peak-to-recovery (6 of 10%+ on price; 10 on total return) and swing declines of 10%+ (64 Yahoo, 65 NAV; 57 with identical dates) | same | as above | to 12/01 | two | same | R |
+| A1 Volatility regimes (21-session realized) | same, `kre_vol21.csv` | Yahoo adj close | to 12/01 | one | same | R |
+| A2 Shares outstanding, NAV, assets, full history; five-session moves past ±15% (125 clusters) with NAV next 5/21/63 sessions | `2026-12-02_flows-history/` | State Street `navhist-us-en-kre.xlsx` (saved in `refresh_2026-12-02/source/`) | through 12/01 | one (official) | `.venv/bin/python -I AGENTS/KREW/collection/2026-12-02_flows-history/build.py` | R |
+| A3 Holdings 12/01 (167 lines); change vs 10/09 and 6/30 | `2026-12-02_holdings/` | State Street daily holdings; REGINALD's 10/09 file and 6/30 N-PORT, read in place | as of 12/01, pulled 21:22 ET | one per date (issuer; SEC N-PORT for 6/30) | `.venv/bin/python -I AGENTS/KREW/collection/2026-12-02_holdings/build.py [--fetch]` | R |
+| A4 Fund and index mechanics (rebalance rule, expense, turnover, distributions, creation unit) | `2026-12-02_fund-index-mechanics/` | SEC prospectus 485BPOS 10/26/2026; State Street fund page and factsheet; Yahoo distributions | 2026-12-02 | mixed, per row in its README | `bash AGENTS/KREW/collection/2026-12-02_fund-index-mechanics/build.sh <new folder>` | RO, creation unit I |
+| A5 Short interest, twice monthly, 2017-12-29 → 11/13 (214 dates), against official shares | `2026-12-02_short-interest/` | FINRA consolidated short interest API; State Street shares | settlement 11/13 (11/28 not yet published) | one (FINRA) | `.venv/bin/python -I AGENTS/KREW/collection/2026-12-02_short-interest/build.py [--fetch]` | R |
+| A5 Daily short-sale VOLUME (not short interest), FINRA facilities only | same, `regsho_daily_short_volume_KRE.csv` | FINRA Reg SHO daily file | **12/01 only** (see gaps) | one | same | R |
+| A6 Options open interest, plain, 18 expiries | `2026-12-02_options-oi/` | Yahoo option chain | read 21:26 ET (OI as of the prior OCC report) | one | `.venv/bin/python -I AGENTS/KREW/collection/2026-12-02_options-oi/build.py [--fetch]` | R |
+| A7 Fleet index of KRE material (27 pointers) | `FLEET_INDEX.tsv` | other desks' files, read in place | 2026-12-02 | — | by hand | pointers only |
+| Files from Will (drop folder, empty) | `from-will/` | Will | — | — | — | — |
+
+## Held before tonight
+
+| Dataset | Folder | Observed | Basis |
+|---|---|---|---|
+| Refresh: State Street NAV history workbook, Yahoo dailies 7/01 → 12/01, share windows | `refresh_2026-12-02/` | 2026-12-02 | R (`flows.py`) |
+| Studies 3, 4, 6, stress tests, redemption history, prospective draft (to 10/30 prices, 11/02 flows) | `reports/`, `SYNTHESIS.md`, `REDEMPTIONS.md` | 2026-11-02/03 | per study: R, RO and I as marked there |
+| KRE/QQQ transition signature (shared with QUBE on request) | `reports/2026-10-23_kre-qqq-transition-signature/` | 2026-10-23 | R (`build.py`) |
+| REGINALD's 10/12 KRE studies and sources (51 files, copied) | `reginald_2026-10-12/` | 2026-10-12 | as REGINALD marked |
+| Will's screenshots | `screenshots/` | before 11/02 | source images |
+
+## What the new data says (detail in each folder's `SUMMARY.txt` or `README.md`)
+
+1. **Where KRE sits:** 12.6% under its all-time closing high ($78.78, 1/14/2022) at the 12/01 close; the current swing from $77.93 (8/14) is −12.2% and still open. Since the index change (10/24/2011), 29 swing declines reached −12% and 17 of them (59%) went on to −15% or deeper ($66.24 on this leg) before a 10% rally; no time limit on that count. Realized volatility 20.8%, the 39th percentile since 2006: calm, not stressed.
+2. **Flows carry no direction:** across the full history, after a five-session share drop past 15% (46 clusters), NAV over the next 21 sessions had a median of +0.6% and rose 51% of the time, against +0.9% and 55% for all windows. The count typically refills (median +14.6% in the next five sessions). The 11/20 drop is the 18th most negative five-session change since 12/2006, not a record; it was the largest since 2015.
+3. **Short interest exceeds the share count:** 72.6M shares short on 11/13 against 64.4M outstanding (112.7%); 159.1% on 10/15, the highest in FINRA's file since 2017; 31 settlement dates at or above 100% since 2019. For an ETF this is possible because shares are lent on and new ones can be created; it is not by itself a squeeze signal.
+4. **Options are mostly puts:** 1.71M put contracts against 0.47M calls open (ratio 3.64). Biggest lines: Jan-15-2027 puts at 62, 65, 58; Dec-18-2026 puts at 69 and 65. Plain open interest only; what it means for dealer positioning is HENRY's to say, and implied volatility is VIOLET's.
+5. **December mechanics:** index rebalance Fri 12/18 (verified from the prospectus rule), the same day as the quarterly options expiry; secondary reweighting Tue 12/29; next distribution expected Mon 12/21 (pattern, not announced).
+
+## Gaps
+
+- **S&P methodology PDF: 403 to automated access** (2026-12-02 21:23 ET). Stopped; rule taken from the SEC prospectus instead.
+- **FINRA daily short-sale volume history:** the 10/01 → 12/02 files returned 403 to Python's default client while single curl requests to the same host succeeded (12/01 twice). KREW did not switch clients to get past it; only 12/01 is held. Whether a plain curl pull is acceptable is Will's or PROME's call.
+- Creation unit size is inferred (50,000), not read in a document. Distribution dates are one vendor. Index count (159 at 7/31) and fund line count (167 on 12/01) not reconciled.

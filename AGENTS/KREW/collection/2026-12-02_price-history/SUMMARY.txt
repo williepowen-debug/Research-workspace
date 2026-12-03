@@ -1,0 +1,9 @@
+Yahoo KRE rows 5143, 2006-06-22 to 2026-12-01
+Close vs NAV overlap 5143 days 2006-06-22..2026-12-01: premium/discount median -0.000%, 99th pct of |gap| 0.754%, max |gap| 5.86% on 2008-10-10
+drawdowns >=10%: Yahoo close 6, State Street NAV 6, Yahoo adj (total return) 10
+swing declines >=10% (zigzag, 10% reversal): Yahoo close 64, State Street NAV 65; same high and low dates in both: 57
+current price drawdown from all-time closing high 78.78: -12.55% (last 2026-12-01 68.89)
+21-session realized vol (adj, annualized) now 20.8% = 38.6th percentile since 2006-07-24; quantiles {0.1: 14.2, 0.25: 17.5, 0.5: 23.3, 0.75: 31.5, 0.9: 48.5}
+share of sessions by regime: {'normal 20-30': 36.3, 'calm <20': 35.3, 'stressed 30-45': 17.0, 'crisis >45': 11.4}
+adj-close returns to last bar: {'KRE': {'5d': np.float64(-0.93), '21d': np.float64(-4.33), '63d': np.float64(-4.6), '252d': np.float64(11.97)}, 'KBWB': {'5d': np.float64(1.47), '21d': np.float64(-3.77), '63d': np.float64(-9.67), '252d': np.float64(9.63)}, 'KBE': {'5d': np.float64(-0.28), '21d': np.float64(-3.53), '63d': np.float64(-4.8), '252d': np.float64(10.0)}, 'XLF': {'5d': np.float64(2.14), '21d': np.float64(0.58), '63d': np.float64(-0.28), '252d': np.float64(8.26)}, 'IWM': {'5d': np.float64(3.68), '21d': np.float64(-1.36), '63d': np.float64(-4.93), '252d': np.float64(11.89)}, 'SPY': {'5d': np.float64(2.32), '21d': np.float64(-2.21), '63d': np.float64(-2.74), '252d': np.float64(9.31)}}
+KRE 20-session avg volume 15,381,749 = 85.0th pct since 2016

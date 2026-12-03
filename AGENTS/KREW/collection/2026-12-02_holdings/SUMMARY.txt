@@ -1,0 +1,11 @@
+State Street daily As of 01-Dec-2026: 169 lines, top-10 weight 11.658%, max 1.192% (UCB), min equity -0.108%, median 0.469%
+State Street daily (REGINALD's copy) As of 09-Oct-2026: 169 lines, top-10 weight 11.342%, max 1.151% (EWBC), min equity 0.001%, median 0.483%
+vs 10/09: names in 0: 
+vs 10/09: names out 0: 
+largest weight gains vs 10/09: CBC 0.823->0.929, VLY 1.079->1.182, BBT 0.758->0.846, ESQ 0.557->0.637, BANF 0.561->0.638
+largest weight losses vs 10/09: HWC 1.144->0.953, FBP 1.130->1.018, - 0.001->-0.108, FLG 1.004->0.906, FHB 1.134->1.063
+N-PORT 2026-06-30: 161 equity lines, top-10 equity weight 13.575% (percent of net assets; other lines: State Street Navigator Securities Lendin, State Street Institutional US Government, State Street Institutional US Government, State Street Institutional US Government)
+vs 6/30 N-PORT (by CUSIP): in 10: CLBK, FMBH, FSBC, HBT, CBAN, BMRC, ACNB, FBIZ, PFIS, UNTY; out 4: Columbia Financial Inc, Northfield Bancorp Inc, Stellar Bancorp Inc, Webster Financial Corp
+top 10 on 12/01: UCB 1.192, VLY 1.182, EBC 1.175, GBCI 1.173, UBSI 1.165, PB 1.160, WTFC 1.159, NIC 1.153, EWBC 1.149, FIBK 1.149
+cash/fund lines 12/01: SSI US GOV MONEY MARKET CLASS 0.156%, US DOLLAR -0.108%
+note: Columbia Financial appears in both but under a new CUSIP (197641103 on 6/30, 197914104 on 12/01), so it shows as one in and one out by CUSIP
