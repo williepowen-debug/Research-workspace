@@ -66,6 +66,7 @@
 | TERRY | Tradeability read on SET 3 findings (Fed-day and JPMorgan-day gaps; present fall market-wide) | 2026-12-02 (packet) | SENT |
 | TERRY | Tradeability read on SET 2 findings (view unchanged) | 2026-12-02 23:01 ET (packet) | SENT |
 | HENRY | FYI: KRE/QQQ transition signature re-run to 12/02 | 2026-12-02 22:48 ET (packet) | SENT, no answer owed |
+| REGINALD | ASK: a dated item 04:00–05:30 ET 12/03 that started the bank leg, or only bitcoin? (decides one-off sentiment vs a new standing factor in the view) | 2026-12-03 11:42 ET (packet, on Will's word; doorbell to reginald-42) | OPEN |
 | REGINALD | Line back at the close if CUBI or another crypto-client bank still leads KRE's holdings (REGINALD's ask to KREW, 10:43 ET) | 2026-12-03 (REGINALD packet) | OWED after the 12/03 close |
 | PROME | Register KREW's boot reads in `PROME/registry/READS.tsv`; theme list | 2026-12-02 (delivery packet) | SENT |
 
