@@ -1,0 +1,8 @@
+# STATUS rotation 2026-12-03 09:40 ET — BOTTOM LINE of 2026-12-02 (late), moved verbatim
+
+## BOTTOM LINE — 2026-12-02 (late)
+
+- **WORK:** SET 4 committed: calendar (nothing survives correction), 13F holders (558 filers, dealers on top), liquidity (heavy, tight, held up in 2023). SET 3 committed: 64-episode ledger with 25 sourced events, event-day table (Fed and JPMorgan days differ), rate beta by regime (flip confirmed). Q2 run (TOO FEW TO SAY). SET 2 all committed: 2A literature (42 sources, 7 full), 2B options volume and open interest with two years of OCC history (run 1 of 2), 2C Q4–Q7 relationships (2-year yield link flipped; KRE–QQQ in lockstep; no single name leads). Earlier this evening: first session, tranche A, SET 1, routine.py, FINRA short volume.
+- **CHECKS:** boot checks clean (corrections rc 0, staleness rc 0, read cap rc 0 on the heuristic perimeter); Q2 participation cross-checked against two recorded counts; 2B figures recomputed from the saved sources; 2A one citation verified at its source.
+- **DELIVERY:** SET 4, SET 3 and SET 2 packets to PROME; TERRY packets for SET 2, 3 and 4; TERRY (tradeability read), HENRY (FYI) packets; WALTER bookmarks filed.
+- **OPEN:** NEXT SESSION FIRST: the 12/18 rebalance preview with an after-check (PROME's order; then holdings' earnings calendar, volatility profile, sister funds, intraday shape, two-minute fact sheet). 2B second hand run (12/03) before routine.py; Fri 12/04 confirms or voids the 11/20 pivot for Q2; READS registration (PROME); REGINALD's boot read of the brief; Q3 and the literature's untested measures (short-interest change, rebalance window) as candidate next questions.
