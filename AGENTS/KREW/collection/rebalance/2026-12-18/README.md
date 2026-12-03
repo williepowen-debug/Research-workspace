@@ -11,7 +11,7 @@
 
 ## The rule, and what is modelled
 
-The primary sources held say only: "modified equal weighted"; a quarterly rebalance on the third Friday of March, June, September and December; a secondary reweighting on the third-to-last business day; membership screens (`../../2026-12-02_fund-index-mechanics/README.md`). S&P's methodology PDF answered **403** to automated access (2026-12-02): a stop, not retried. A Morgan Stanley index supplement filed with the SEC (4/8/2026, sha256 `f2a8e8d8…`) quotes the screens and the corporate-action treatment, but not the weighting formula.
+The primary sources held say only: "modified equal weighted"; a quarterly rebalance on the third Friday of March, June, September and December; a secondary reweighting on the third-to-last business day; membership screens (`../../2026-12-02_fund-index-mechanics/README.md`). S&P's methodology PDF answered **403** to automated access (2026-12-02): a stop, not retried. **WQ-820 A** (Will 2026-12-03 09:32 ET, `PROME/WILL_QUEUE.md` row 820): one plain curl try, 2026-12-03 09:33 ET: **403 again** (S&P's error page, kept as `source/sp_methodology_REFUSED_403_2026-12-03_0933.html`). Full stop; no further tries. A Morgan Stanley index supplement filed with the SEC (4/8/2026, sha256 `f2a8e8d8…`) quotes the screens and the corporate-action treatment, but not the weighting formula.
 
 **Model L (MODELLED, not S&P's formula).** Target weight = min(E, k × the name's 63-session median dollar volume). k is the median weight-to-liquidity ratio of the capped names in the previous quarter-end N-PORT. E is solved so the targets sum to 100%. Expected trade = target − current weight.
 
