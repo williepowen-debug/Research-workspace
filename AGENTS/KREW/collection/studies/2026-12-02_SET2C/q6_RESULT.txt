@@ -1,0 +1,16 @@
+Q6: common dates 2015-01-02 to 2026-11-27 (2954 days); HY OAS overlap check 616 days, max diff 0.0; KRE and IWN Yahoo, rest FRED
+
+dDGS2_bp: full +0.196 (beta +0.0728); same sign 9/12 (+), |corr|>=0.15 in 10/12 -> REGIME-BOUND -> TESTED, NO EDGE (as a standing relationship)
+  by year: 2015:+0.45(n247) 2016:+0.52(n247) 2017:+0.45(n248) 2018:+0.43(n247) 2019:+0.61(n247) 2020:+0.36(n249) 2021:+0.24(n248) 2022:-0.05(n249) 2023:+0.27(n248) 2024:-0.01(n250) 2025:+0.23(n248) 2026:-0.16(n226)
+
+d2s10s_bp: full +0.102 (beta +0.0543); same sign 8/12 (+), |corr|>=0.15 in 8/12 -> REGIME-BOUND -> TESTED, NO EDGE (as a standing relationship)
+  by year: 2015:+0.38(n247) 2016:+0.40(n247) 2017:+0.39(n248) 2018:+0.21(n247) 2019:+0.02(n247) 2020:+0.48(n249) 2021:+0.36(n248) 2022:+0.03(n249) 2023:-0.37(n248) 2024:+0.00(n250) 2025:-0.24(n248) 2026:-0.04(n226)
+
+dHYOAS_bp: full -0.541 (beta -0.1034); same sign 12/12 (-), |corr|>=0.15 in 12/12 -> STABLE -> TESTED, INFORMATIVE (as a co-movement, not a forecast)
+  by year: 2015:-0.55(n247) 2016:-0.66(n247) 2017:-0.52(n248) 2018:-0.34(n247) 2019:-0.61(n247) 2020:-0.61(n249) 2021:-0.42(n248) 2022:-0.47(n249) 2023:-0.55(n248) 2024:-0.40(n250) 2025:-0.62(n248) 2026:-0.33(n226)
+
+USD_pct: full -0.184 (beta -1.1024); same sign 10/12 (-), |corr|>=0.15 in 8/12 -> REGIME-BOUND -> TESTED, NO EDGE (as a standing relationship)
+  by year: 2015:-0.03(n247) 2016:-0.15(n247) 2017:+0.21(n248) 2018:-0.14(n247) 2019:-0.21(n247) 2020:-0.40(n249) 2021:-0.19(n248) 2022:-0.37(n249) 2023:-0.21(n248) 2024:-0.15(n250) 2025:+0.09(n248) 2026:-0.20(n226)
+
+IWN_pct: full +0.873 (beta +1.1912); same sign 12/12 (+), |corr|>=0.15 in 12/12 -> STABLE -> TESTED, INFORMATIVE (as a co-movement, not a forecast)
+  by year: 2015:+0.83(n247) 2016:+0.80(n247) 2017:+0.83(n248) 2018:+0.82(n247) 2019:+0.86(n247) 2020:+0.94(n249) 2021:+0.87(n248) 2022:+0.85(n249) 2023:+0.87(n248) 2024:+0.85(n250) 2025:+0.89(n248) 2026:+0.76(n226)

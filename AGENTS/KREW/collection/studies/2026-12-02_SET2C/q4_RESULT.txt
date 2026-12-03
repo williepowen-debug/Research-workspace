@@ -1,0 +1,72 @@
+Q4 as of 2026-12-02; members with files 167; KRE events (breaks of prior 63-session low, de-clustered 20 sessions) from 2016-04-05: 24
+event dates: 2016-06-27, 2017-03-21, 2017-08-17, 2018-09-26, 2018-12-10, 2019-08-12, 2020-02-24, 2020-09-23, 2021-06-18, 2022-04-05, 2022-05-09, 2022-06-10, 2022-07-14, 2022-12-14, 2023-03-09, 2023-04-25, 2023-10-03, 2024-04-12, 2025-03-06, 2025-04-04, 2025-10-16, 2026-03-11, 2026-09-22, 2026-11-20
+63-session beta to KRE: median 0.94 (IQR 0.86-1.04); correlation median 0.86 (IQR 0.79-0.89)
+contribution check: sum of weight x return 21 sessions -7.43 pp vs KRE -7.16%; 63 sessions -7.34 pp vs KRE -7.80% (unadjusted closes both sides)
+largest negative contributions, 21 sessions:
+ticker  weight_1201  ret21_pct  contrib21_pp
+   HWC     0.953256     -18.86        -0.180
+   WAL     1.028919     -12.64        -0.130
+  CBSH     1.066323     -11.56        -0.123
+  BANC     1.048081     -11.24        -0.118
+  TXCP     1.141467     -10.27        -0.117
+   FHB     1.063479     -11.01        -0.117
+  GBCI     1.173287      -9.75        -0.114
+  SFNC     0.989990     -11.42        -0.113
+  COLB     1.129946      -9.38        -0.106
+   CFR     1.036348     -10.27        -0.106
+largest negative contributions, 63 sessions:
+ticker  weight_1201  ret63_pct  contrib63_pp
+  TBBK     0.805886     -29.87        -0.241
+   FLG     0.906304     -24.76        -0.224
+   HWC     0.953256     -20.36        -0.194
+   FBP     1.018363     -16.64        -0.169
+  WAFD     0.572688     -28.21        -0.162
+  CBSH     1.066323     -14.86        -0.158
+  BPOP     1.055775     -13.83        -0.146
+  HBAN     1.044527     -13.09        -0.137
+   BOH     0.916868     -14.85        -0.136
+  BANC     1.048081     -12.89        -0.135
+largest positive contributions, 63 sessions:
+ticker  weight_1201  ret63_pct  contrib63_pp
+   CBC     0.928551      13.41         0.124
+   ESQ     0.637189      17.04         0.109
+  EGBN     0.330859      19.96         0.066
+  BANF     0.637714       5.98         0.038
+  CUBI     0.859917       0.58         0.005
+lowest 63-session correlation to KRE:
+ticker  weight_1201  beta63  corr63
+  HBCP     0.188192   0.431   0.316
+  TBBK     0.805886   1.222   0.405
+   MPB     0.174669   0.473   0.412
+   CCB     0.254943   1.443   0.473
+  UVSP     0.306319   0.683   0.565
+   ESQ     0.637189   0.879   0.575
+   FLG     0.906304   1.031   0.606
+  BPOP     1.055775   0.625   0.614
+reference: median LEAD share across members (10+ events) 0.375; median LAG share 0.167; median NONE share 0.292
+ten that most often LEAD (10+ events):
+ticker  events  LEAD  SAME  LAG  NONE  median_offset  lead_share  lag_share
+  CFFN      24    15     1    2     6           -5.0       0.625      0.083
+   BBT      24    15     2    3     4           -2.0       0.625      0.125
+  LKFN      24    14     2    6     2           -2.0       0.583      0.250
+   LOB      24    13     2    4     5           -3.0       0.542      0.167
+  HOPE      24    13     4    3     4           -1.0       0.542      0.125
+  ZION      24    13     5    1     5           -1.0       0.542      0.042
+   PFS      24    13     2    3     6           -1.0       0.542      0.125
+   CAC      24    12     1    4     7           -4.0       0.500      0.167
+  AROW      24    12     1    3     8           -4.0       0.500      0.125
+  SMBC      24    12     2    2     8           -2.5       0.500      0.083
+ten that most often LAG (10+ events):
+ticker  events  LEAD  SAME  LAG  NONE  median_offset  lead_share  lag_share
+  TFIN      24     5     3   10     6            1.0       0.208      0.417
+   MCB      21     9     0    9     3            0.0       0.429      0.429
+   WAL      24     8     2    9     5            0.0       0.333      0.375
+  TBBK      24     7     0    8     9            1.0       0.292      0.333
+   CPF      24     8     3    8     5            0.0       0.333      0.333
+   ESQ      21     3     0    7    11            3.0       0.143      0.333
+  FBIZ      24     4     1    7    12            1.0       0.167      0.292
+    BY      21     6     1    7     7            0.5       0.286      0.333
+  PEBO      24     8     5    7     4            0.0       0.333      0.292
+   CBU      24     9     3    7     5            0.0       0.375      0.292
+POST-HOC CHANCE CHECK (added after the first run, not in the definition): names with LEAD >= 13: observed 7, expected by chance 11.9 (binomial, p = 0.375, n = 24, names treated as independent); names with LEAD >= 15: observed 2, expected by chance 1.9 (binomial, p = 0.375, n = 24, names treated as independent)
+LABEL: SEEN for every name (descriptive; not a forecast test). Survivorship: 12/01 membership applied backwards; unadjusted closes; one vendor.

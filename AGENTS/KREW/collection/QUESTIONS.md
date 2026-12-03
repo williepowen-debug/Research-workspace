@@ -36,7 +36,7 @@
 
 **Situation:** a five-session drop in State Street shares outstanding of 15% or more while KRE NAV is at least 10% below its 252-session high, from 2011-10-24. **Comparison:** the same depth with no share drop; DRIFT. **Outcome:** NAV 21 and 63 sessions later; further fall and recovery as in Q1 (5%).
 
-## SET 2C — relationships to other names (written 2026-12-02 22:5x ET, BEFORE any result is read; PROME packet SET 2, Will 22:37 ET)
+## SET 2C — relationships to other names (written 2026-12-02, committed a12af1b1f7 at 22:43:26 ET BEFORE any result was read; first typed here as "22:5x ET", a typed clock corrected after the run, nothing else changed; PROME packet SET 2, Will 22:37 ET)
 
 **Common to Q4–Q7:** Yahoo daily bars, one vendor unless a second is named; FRED series on their observation dates; returns close-to-close. Constituent files hold unadjusted closes only (a dividend day shows as a small drop). Membership = State Street 12/01 file applied to every past date (survivorship: failed or merged banks missing). Every reading: sample period, count, vendor count, label. A relationship that held in one period and not another is recorded per period, never averaged.
 
