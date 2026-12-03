@@ -1,0 +1,6 @@
+period,issuer_days_in_period,trading_days_here,issuer_above,here_above,issuer_below,here_below,here_zero,issuer_below_0_26_to_0_50pct,here_below_minus25bp
+09/30/2026,64,64,37,37,27,27,0,0,0
+06/30/2026,62,62,25,25,37,37,0,1,1
+03/31/2026,61,61,27,26,35,35,0,0,0
+Year ended 2025,250,250,113,112,138,138,0,0,0
+12/31/2025,64,64,37,37,27,27,0,0,0

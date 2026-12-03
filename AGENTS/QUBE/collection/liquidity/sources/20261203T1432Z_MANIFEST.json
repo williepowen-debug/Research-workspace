@@ -1,0 +1,111 @@
+{
+ "pull_stamp": "20261203T1432Z",
+ "client_string": "QUBE research script",
+ "invesco_stopped": null,
+ "requests": [
+  {
+   "file": "20261203T1432Z_invesco_QQQ_prices.json",
+   "url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103/prices?idType=cusip&variationType=priceListing&productType=ETF",
+   "status": 200,
+   "bytes": 531,
+   "sha256": "aaaa95bc2fb20b9d83e36a6ab49d81b20073744b7fd2fd99e421bd1bbf93f40f",
+   "pulled_utc": "2026-12-03T14:32:38Z"
+  },
+  {
+   "file": "20261203T1432Z_invesco_QQQ_funddetails.json",
+   "url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103?expand=nav&idType=cusip&variationType=fundDetails&productType=ETF",
+   "status": 200,
+   "bytes": 291,
+   "sha256": "f752dfac940410d6910add12899c750625f2f5d678d1c7812061d2312a6e3bb5",
+   "pulled_utc": "2026-12-03T14:32:39Z"
+  },
+  {
+   "file": "20261203T1432Z_invesco_QQQ_premdisc_history.json",
+   "url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103/navs?idType=cusip&productType=ETF&variationType=premiumDiscounts",
+   "status": 200,
+   "bytes": 56820,
+   "sha256": "40a0bc581fca3df104c3c15b75acff32de570528b8f1209e750f6774910765af",
+   "pulled_utc": "2026-12-03T14:32:40Z"
+  },
+  {
+   "file": "20261203T1432Z_invesco_QQQ_premdisc_frequency.json",
+   "url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103/frequencyPremiumDiscounts?idType=cusip&productType=ETF",
+   "status": 200,
+   "bytes": 2137,
+   "sha256": "7ca0df8bb7160d38ee6c949d471467fc73bb620206384a4d1c191de84d9b18e5",
+   "pulled_utc": "2026-12-03T14:32:42Z"
+  },
+  {
+   "file": "20261203T1432Z_invesco_QQQ_nav_history.json",
+   "url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103/navs?idType=cusip&productType=ETF&inceptionDate=1999-03-10",
+   "status": 200,
+   "bytes": 173615,
+   "sha256": "8de38c7f542150ae594749798c75d3b9c0ef4bf341fa6a24fa8b0af486565bc4",
+   "pulled_utc": "2026-12-03T14:32:43Z"
+  },
+  {
+   "file": "20261203T1432Z_invesco_QQQ_product_page.html",
+   "url": "https://www.invesco.com/us/en/financial-products/etfs/invesco-qqq-trust-series-1.html",
+   "status": 200,
+   "bytes": 637706,
+   "sha256": "1832bdb753d2c8dcedbb5b204a21047d0b503348d853418bc682ca6f3905c546",
+   "pulled_utc": "2026-12-03T14:32:44Z"
+  },
+  {
+   "file": "20261203T1432Z_invesco_QQQM_prices.json",
+   "url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138G649/prices?idType=cusip&variationType=priceListing&productType=ETF",
+   "status": 200,
+   "bytes": 517,
+   "sha256": "ff568f671eef448aea2cbe61bd2bac58bc90567d0db7c8617bbb8e62bc479a18",
+   "pulled_utc": "2026-12-03T14:32:46Z"
+  },
+  {
+   "file": "20261203T1432Z_invesco_QQQM_funddetails.json",
+   "url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138G649?expand=nav&idType=cusip&variationType=fundDetails&productType=ETF",
+   "status": 200,
+   "bytes": 291,
+   "sha256": "1633034b9a8e499ad41ad6655b76ebd7114e918656526ea9972cf1987c335470",
+   "pulled_utc": "2026-12-03T14:32:47Z"
+  },
+  {
+   "file": "20261203T1432Z_invesco_QQQM_premdisc_history.json",
+   "url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138G649/navs?idType=cusip&productType=ETF&variationType=premiumDiscounts",
+   "status": 200,
+   "bytes": 56777,
+   "sha256": "b43fc5d56db1a72ca31e87cd51b8b786d10c485a895d541c859be5eb013eaac7",
+   "pulled_utc": "2026-12-03T14:32:48Z"
+  },
+  {
+   "file": "20261203T1432Z_invesco_QQQM_premdisc_frequency.json",
+   "url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138G649/frequencyPremiumDiscounts?idType=cusip&productType=ETF",
+   "status": 200,
+   "bytes": 2137,
+   "sha256": "d2d68a6742126e273b4242cb235bfd595be7122e55d44fbb8dd74c015a9a1816",
+   "pulled_utc": "2026-12-03T14:32:50Z"
+  },
+  {
+   "file": "20261203T1432Z_invesco_QQQM_nav_history.json",
+   "url": "https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138G649/navs?idType=cusip&productType=ETF&inceptionDate=2020-10-13",
+   "status": 200,
+   "bytes": 105559,
+   "sha256": "14732c0df6af4ba6a8e8e105c9afd82dacf37f2da4003b2900c55a23ec88084f",
+   "pulled_utc": "2026-12-03T14:32:51Z"
+  },
+  {
+   "file": "20261203T1432Z_invesco_QQQM_product_page.html",
+   "url": "https://www.invesco.com/us/en/financial-products/etfs/invesco-nasdaq-100-etf.html",
+   "status": 200,
+   "bytes": 640860,
+   "sha256": "3ebc617f0af7e84cf57e414818bd34482d9f7c5f46fe8bbecb58876ae2c731db",
+   "pulled_utc": "2026-12-03T14:32:52Z"
+  },
+  {
+   "file": "20261203T1432Z_yahoo_QQQM_daily.csv",
+   "url": "yfinance download QQQM 2020-10-01..2026-12-02 auto_adjust=False",
+   "status": "OK",
+   "bytes": 168625,
+   "sha256": "9042f75781be883e5f6629046d10feba30aff240aaf793c0baa5dad1fede0e7b",
+   "pulled_utc": "2026-12-03T14:32:54Z"
+  }
+ ]
+}

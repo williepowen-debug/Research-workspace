@@ -1,0 +1,3 @@
+fund,net_expense_ratio_pct,total_expense_ratio_pct,expense_source,net_assets_usd,net_assets_date,shares_outstanding,median_spread_pct,spread_date,dv20_usd,dv20_end,premdisc_median_bp,premdisc_p5_bp,premdisc_p95_bp,premdisc_span,premdisc_days
+QQQ,0.18,0.18,Invesco product page read 2026-12-03T14:32:44Z (no effective date on the field),460693868224.3900,2026-12-02,691600000,0.0000,2026-12-02,40248215158.2996,2026-12-02,-0.1946,-5.2233,3.4799,2025-01-02 to 2026-09-30,437
+QQQM,0.15,0.15,Invesco product page read 2026-12-03T14:32:52Z (no effective date on the field),109374631220.7800,2026-12-02,398760001,0.0100,2026-12-02,1713577745.6153,2026-12-02,-0.0979,-5.0210,3.6280,2025-01-02 to 2026-09-30,437

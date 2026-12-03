@@ -1,0 +1,114 @@
+4D QQQ liquidity and trading cost. Run: Thu Dec  3 09:34:55 EST 2026 (system `date`).
+Pull stamp 20261203T1432Z; manifest AGENTS/QUBE/collection/liquidity/sources/20261203T1432Z_MANIFEST.json; client string "QUBE research script"; Invesco stopped: no (every issuer request answered HTTP 200)
+
+SOURCES
+  200  2026-12-03T14:32:38Z  20261203T1432Z_invesco_QQQ_prices.json  sha256 aaaa95bc2fb20b9d  https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103/prices?idType=cusip&variationType=priceListing&productType=ETF
+  200  2026-12-03T14:32:39Z  20261203T1432Z_invesco_QQQ_funddetails.json  sha256 f752dfac940410d6  https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103?expand=nav&idType=cusip&variationType=fundDetails&productType=ETF
+  200  2026-12-03T14:32:40Z  20261203T1432Z_invesco_QQQ_premdisc_history.json  sha256 40a0bc581fca3df1  https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103/navs?idType=cusip&productType=ETF&variationType=premiumDiscounts
+  200  2026-12-03T14:32:42Z  20261203T1432Z_invesco_QQQ_premdisc_frequency.json  sha256 7ca0df8bb7160d38  https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103/frequencyPremiumDiscounts?idType=cusip&productType=ETF
+  200  2026-12-03T14:32:43Z  20261203T1432Z_invesco_QQQ_nav_history.json  sha256 8de38c7f542150ae  https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103/navs?idType=cusip&productType=ETF&inceptionDate=1999-03-10
+  200  2026-12-03T14:32:44Z  20261203T1432Z_invesco_QQQ_product_page.html  sha256 1832bdb753d2c8dc  https://www.invesco.com/us/en/financial-products/etfs/invesco-qqq-trust-series-1.html
+  200  2026-12-03T14:32:46Z  20261203T1432Z_invesco_QQQM_prices.json  sha256 ff568f671eef448a  https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138G649/prices?idType=cusip&variationType=priceListing&productType=ETF
+  200  2026-12-03T14:32:47Z  20261203T1432Z_invesco_QQQM_funddetails.json  sha256 1633034b9a8e499a  https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138G649?expand=nav&idType=cusip&variationType=fundDetails&productType=ETF
+  200  2026-12-03T14:32:48Z  20261203T1432Z_invesco_QQQM_premdisc_history.json  sha256 b43fc5d56db1a72c  https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138G649/navs?idType=cusip&productType=ETF&variationType=premiumDiscounts
+  200  2026-12-03T14:32:50Z  20261203T1432Z_invesco_QQQM_premdisc_frequency.json  sha256 d2d68a6742126e27  https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138G649/frequencyPremiumDiscounts?idType=cusip&productType=ETF
+  200  2026-12-03T14:32:51Z  20261203T1432Z_invesco_QQQM_nav_history.json  sha256 14732c0df6af4ba6  https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46138G649/navs?idType=cusip&productType=ETF&inceptionDate=2020-10-13
+  200  2026-12-03T14:32:52Z  20261203T1432Z_invesco_QQQM_product_page.html  sha256 3ebc617f0af7e84c  https://www.invesco.com/us/en/financial-products/etfs/invesco-nasdaq-100-etf.html
+  OK  2026-12-03T14:32:54Z  20261203T1432Z_yahoo_QQQM_daily.csv  sha256 9042f75781be883e  yfinance download QQQM 2020-10-01..2026-12-02 auto_adjust=False
+  input AGENTS/QUBE/collection/prices/QQQ.csv  sha256 7905aa04d69433f2
+  input AGENTS/QUBE/collection/episodes/EPISODES.tsv  sha256 d97b09c42bee65dd
+  input AGENTS/QUBE/collection/2026-12-02_A4_flows/net_assets_nport.csv  sha256 214ed5557bbb4478
+  input AGENTS/QUBE/collection/liquidity/sources/20261203T1432Z_yahoo_QQQM_daily.csv  sha256 9042f75781be883e
+
+1. BASIS OF THE LAST BAR
+  QQQ.csv last bar 2026-12-02: close 666.26, volume 37,118,600 (Yahoo).
+  Invesco prices file, effective 2026-12-02: closing price 666.26, previous-day trading volume 37,065,502 (REPORTED-ONLY).
+  Basis of the 2026-12-02 bar: settled regular-session close (equals the issuer closing price for that date); volumes differ by 53,098 shares (+0.14%), vendor against issuer. No overnight-session bar is in the data (it ends 12/02).
+
+2. DOLLAR VOLUME (close x volume, Yahoo, one vendor) - REPRODUCED
+  QQQ: 20-session average to 2026-12-02 $40.25B (2026-11-04 to 2026-12-02); 252-session average $32.19B (2025-12-02 to 2026-12-02); 20-session average volume 61.5M shares.
+  QQQM: 20-session average to 2026-12-02 $1.71B (2026-11-04 to 2026-12-02); 252-session average $1.15B (2025-12-02 to 2026-12-02); 20-session average volume 6.4M shares.
+  QQQ median daily dollar volume by calendar year (1999 starts 03-10; 2026 ends 12-02; 1999-2003 carries the collection's QQQ/^NDX integrity caveat):
+  year  sessions  median $B  ratio to prior year
+  1999       207       0.76        
+  2000       252       2.49    3.28
+  2001       248       3.02    1.21
+  2002       252       2.47    0.82
+  2003       252       2.26    0.92
+  2004       252       3.50    1.55
+  2005       252       3.36    0.96
+  2006       251       4.12    1.23
+  2007       251       5.53    1.34
+  2008       253       6.95    1.26
+  2009       252       4.26    0.61
+  2010       252       3.74    0.88
+  2011       252       3.41    0.91
+  2012       250       2.73    0.80
+  2013       252       2.13    0.78
+  2014       252       3.14    1.47
+  2015       252       3.24    1.03
+  2016       252       2.66    0.82
+  2017       251       3.39    1.28
+  2018       251       6.65    1.96
+  2019       252       5.07    0.76
+  2020       253       9.48    1.87
+  2021       252      13.31    1.40
+  2022       251      19.20    1.44
+  2023       250      17.49    0.91
+  2024       252      16.01    0.92
+  2025       250      25.08    1.57
+  2026       231      29.97    1.20
+  Cross-check: Invesco's 30-day average trading volume 61,537,923 (REPORTED-ONLY, window not defined in the file); Yahoo last 30 sessions 55,597,660; Yahoo last 30 calendar days 60,375,100 (REPRODUCED).
+
+3. PREMIUM OR DISCOUNT TO NAV (Invesco's published daily history: closing bid/ask midpoint against NAV)
+  QQQ: span 2025-01-02 to 2026-09-30 (437 trading days of 638 calendar rows; periods published: 3rd Quarter 2026 (Jul 1 - Sep 30); 2nd Quarter 2026 (Apr 1 - Jun 30); 1st Quarter 2026 (Jan 1 - Mar 31); Previous Year 2025 (Jan 1 - Dec 31)).
+    median -0.19 bp; 5th percentile -5.22 bp; 95th percentile +3.48 bp; lowest -33.97 bp on 2026-06-26; highest +10.57 bp on 2025-04-08; days beyond +/-25 bp: 1 (0 above, 1 below). Daily values REPORTED-ONLY; statistics REPRODUCED.
+    Latest single day published (prices file, 2026-12-02): +1.39 bp (midpoint 666.22, NAV 666.127629) - REPORTED-ONLY.
+  QQQM: span 2025-01-02 to 2026-09-30 (437 trading days of 638 calendar rows; periods published: 3rd Quarter 2026 (Jul 1 - Sep 30); 2nd Quarter 2026 (Apr 1 - Jun 30); 1st Quarter 2026 (Jan 1 - Mar 31); Previous Year 2025 (Jan 1 - Dec 31)).
+    median -0.10 bp; 5th percentile -5.02 bp; 95th percentile +3.63 bp; lowest -32.04 bp on 2026-06-26; highest +9.14 bp on 2025-04-08; days beyond +/-25 bp: 1 (0 above, 1 below). Daily values REPORTED-ONLY; statistics REPRODUCED.
+    Latest single day published (prices file, 2026-12-02): +1.94 bp (midpoint 274.34, NAV 274.286867) - REPORTED-ONLY.
+  QQQ value on the episode trough dates (EPISODES.tsv, QQQ rows; troughs from 2024 shown):
+    2024-08-07: outside the published span (no value)
+    2025-04-08: +10.57 bp (REPORTED-ONLY)
+    2026-03-30: +0.18 bp (REPORTED-ONLY)
+    2026-07-29: +1.33 bp (REPORTED-ONLY)
+    2026-11-20: outside the published span (no value)
+  Reproduction of Invesco's published frequency table (QQQ, trading days, days above / below NAV):
+    09/30/2026: issuer 64 days, above 37, below 27 (sum 64) | here 64 days, above 37, below 27, zero 0
+    06/30/2026: issuer 62 days, above 25, below 37 (sum 62) | here 62 days, above 25, below 37, zero 0
+    03/31/2026: issuer 61 days, above 27, below 35 (sum 62) | here 61 days, above 26, below 35, zero 0
+    Year ended 2025: issuer 250 days, above 113, below 138 (sum 251) | here 250 days, above 112, below 138, zero 0
+    12/31/2025: issuer 64 days, above 37, below 27 (sum 64) | here 64 days, above 37, below 27, zero 0
+    (Same issuer data counted two ways: a consistency check, not an independent validation.)
+
+4. MEDIAN BID-ASK SPREAD (Invesco's published figure; QUBE computes no spread from quotes)
+  QQQ: "Median bid/ask spread" = 0 (field type: percentage; published as 0.00%, i.e. two decimals of a percent: 0.0 bp, true value between 0.0 and 0.5 bp), effective 2026-12-02 - REPORTED-ONLY.
+    One cent at the 2026-12-02 close $666.26: 0.150 bp (REPRODUCED arithmetic). Published value 0% means a median under 0.005% = 0.0333 dollars a share at that close.
+  QQQM: "Median bid/ask spread" = 0.01 (field type: percentage; published as 0.01%, i.e. two decimals of a percent: 1.0 bp, true value between 0.5 and 1.5 bp), effective 2026-12-02 - REPORTED-ONLY.
+    One cent at the 2026-12-02 close $274.35: 0.364 bp (REPRODUCED arithmetic). Published value 0.01% means a median under 0.015% = 0.0412 dollars a share at that close.
+  Window, in the issuer's words (QQQ page tooltip): "The median bid-ask spread is calculated by identifying national best bid and national best offer (&quot;NBBO&quot;) for each Fund as of the end of each 10 second interval during each trading day of the last 30 calendar days and dividing the difference between each such bid and offer by the midpoint of the NBBO. The median of those values is identified and posted on each business day."
+
+5. TURNOVER (daily volume / shares outstanding)
+  Shares outstanding points: 29 quarter ends 2019-09-30 to 2026-09-30 derived from the fund's N-PORT net assets divided by Invesco's NAV on that date (REPRODUCED), plus Invesco's published 2026-12-02 figure 691,600,000 (REPORTED-ONLY). Invesco publishes no daily history of shares outstanding in the files read.
+  Consistency: Invesco 12/02 net assets / NAV = 691,600,000 shares vs published 691,600,000.
+    2025-12-31: 663.8M shares (derived: N-PORT net assets / Invesco NAV)
+    2026-03-31: 645.1M shares (derived: N-PORT net assets / Invesco NAV)
+    2026-06-30: 665.5M shares (derived: N-PORT net assets / Invesco NAV)
+    2026-09-30: 674.6M shares (derived: N-PORT net assets / Invesco NAV)
+    2026-12-02: 691.6M shares (published: Invesco prices file)
+  20-session average turnover to 2026-12-02: 8.89% of shares a day (shares used: 2026-12-02, published: Invesco prices file) - REPRODUCED.
+  Percentile of that value among all 1,785 20-session averages from 2019-10-25 to 2026-12-02: 56.1 (share of readings at or below it). Range: low 4.06% (2024-12-16), high 25.21% (2020-03-25), median 8.37%.
+  Caveat: shares outstanding move daily with creations and redemptions; between quarter ends the nearest point is used, so a daily turnover figure can be off by the change in shares since that point.
+
+6. QQQ AGAINST QQQM
+  fund  net expense  net assets ($B, date)   median spread (date)   20-sess $ volume  prem/disc median [p5, p95] bp (span)
+  QQQ   0.18%         460.69 (2026-12-02)   0.0% (2026-12-02)        $ 40.25B         -0.19 [-5.22, +3.48] (2025-01-02 to 2026-09-30)
+  QQQM  0.15%         109.37 (2026-12-02)   0.01% (2026-12-02)        $  1.71B         -0.10 [-5.02, +3.63] (2025-01-02 to 2026-09-30)
+  Labels: expense ratio, net assets, spread REPORTED-ONLY (issuer); dollar volume REPRODUCED (Yahoo); premium/discount statistics REPRODUCED from the issuer's daily values.
+  Ratio QQQ/QQQM: net assets 4.2x; 20-session dollar volume 23.5x.
+
+7. FIGURES FOR THE TERRY PARAGRAPH (REPRODUCED arithmetic on the figures above)
+      1 shares: $666 at the 12/02 close; half of a one-cent spread = $0.01; share of the 20-session average daily volume = 0.000002%; of an average minute (390 a session) = 0.0006%.
+    100 shares: $66,626 at the 12/02 close; half of a one-cent spread = $0.50; share of the 20-session average daily volume = 0.000163%; of an average minute (390 a session) = 0.0634%.
+   1000 shares: $666,260 at the 12/02 close; half of a one-cent spread = $5.00; share of the 20-session average daily volume = 0.001626%; of an average minute (390 a session) = 0.6340%.
+  Premium/discount 5th-95th range at the close: -5.22 to +3.48 bp = $-0.348 to $+0.232 a share at the 12/02 close.
