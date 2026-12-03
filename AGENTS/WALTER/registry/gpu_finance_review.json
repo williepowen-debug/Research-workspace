@@ -1653,6 +1653,24 @@
         "2026-12-02"
       ],
       "closed": "2026-12-02T14:56:14Z"
+    },
+    "gpu:2cfefb39c020": {
+      "title": "Claude Paper Claims to Settle the Invariant Subspace Problem - FourWeekMBA",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed (math-paper headline, not GPU finance)",
+      "days": [
+        "2026-12-03"
+      ],
+      "closed": "2026-12-03T02:33:25Z"
+    },
+    "gpu:1bfb799f0dc2": {
+      "title": "Nvidia Unveils Space Supercomputer As SpaceX Prepares Orbital Data Centers - tippinsights",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed (Nvidia space computer, no financing term)",
+      "days": [
+        "2026-12-03"
+      ],
+      "closed": "2026-12-03T02:33:26Z"
     }
   }
 }

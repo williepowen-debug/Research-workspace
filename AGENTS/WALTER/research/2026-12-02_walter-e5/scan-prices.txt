@@ -1,0 +1,26 @@
+pull start: 2026-12-03T02:22:29Z
+
+ Ticker     Name                        Price     Change              As-of        Volume
+ ---------------------------------------------------------------------------------------
+ ^VIX       VIX                        $18.38     -4.57%         2026-12-02             0
+ ^GSPC      ^GSPC                    7,401.26     -0.04%         2026-12-02 2,947,009,000
+ KRE        Regional Banks ETF         $68.45     -0.64%         2026-12-02     9,597,378
+ WAL        Western Alliance           $68.73     -0.89%         2026-12-02     1,053,676
+ ZION       ZION                       $61.60     -0.28%         2026-12-02     1,747,544
+ HYG        HY Bond ETF                $76.33     +0.12%         2026-12-02    34,149,740
+ CRWV       CRWV                       $52.11     +2.12%         2026-12-02    44,551,341
+ BZG27.NYM  BZG27.NYM                  $95.51        N/A    12-02⚠eve→12-03           543
+            └─ ⚠ evening-next-session: withheld: evening bar spans two sessions — regularMarketPreviousClose is the settle BEFORE the overwritten session · last trade at/after the day-session close on the bar date; last trade 2026-12-02 21:12:10 [America/New_York; source America/New_York] vs bar 2026-12-02; quote/chart price joined at 95.51000213623047; day-session close 17:00 ET assumed (CME Globex energy/metals)
+            └─ contract: UNKNOWN (name-cut-inferred-from-width-at-31:'Brent Crude Oil Last Day Financ')
+ CLF27.NYM  CLF27.NYM                  $87.14        N/A    12-02⚠eve→12-03         4,770
+            └─ ⚠ evening-next-session: withheld: evening bar spans two sessions — regularMarketPreviousClose is the settle BEFORE the overwritten session · last trade at/after the day-session close on the bar date; last trade 2026-12-02 21:12:13 [America/New_York; source America/New_York] vs bar 2026-12-02; quote/chart price joined at 87.13999938964844; day-session close 17:00 ET assumed (CME Globex energy/metals)
+            └─ contract: Jan 2027 (CLF27)
+ NGF27.NYM  NGF27.NYM                 $3.5050        N/A    12-02⚠eve→12-03         1,810
+            └─ ⚠ evening-next-session: withheld: evening bar spans two sessions — regularMarketPreviousClose is the settle BEFORE the overwritten session · last trade at/after the day-session close on the bar date; last trade 2026-12-02 21:12:22 [America/New_York; source America/New_York] vs bar 2026-12-02; quote/chart price joined at 3.505000114440918; day-session close 17:00 ET assumed (CME Globex energy/metals)
+            └─ contract: Jan 2027 (NGF27)
+ ^TNX       10Y Treasury Yield          $5.08     +0.44%         2026-12-02             0
+ JPY=X      USD/JPY                   $160.79     -0.02%  2026-12-03 ⚠stale             0
+ ES=F       ES=F                     7,416.75        N/A    12-02⚠eve→12-03        40,286
+            └─ ⚠ evening-next-session: withheld: evening bar spans two sessions — regularMarketPreviousClose is the settle BEFORE the overwritten session · last trade at/after the day-session close on the bar date; last trade 2026-12-02 21:12:32 [America/New_York; source America/New_York] vs bar 2026-12-02; quote/chart price joined at 7416.75; day-session close 17:00 ET assumed (CME Globex energy/metals)
+            └─ contract: Dec 2026 (ESZ26)
+ ⚠ vendor futures quotes run about 10 minutes behind (median, measured 2026-11-05, L925)

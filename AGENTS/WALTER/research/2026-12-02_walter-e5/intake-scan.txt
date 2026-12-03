@@ -1,0 +1,75 @@
+RESEARCH-INTAKE scan — 2026-12-03 02:25Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-03T02:25:40Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 225 (trailing median 98 over 10 batches)
+  OK   data/2026-12-03/news.json: 4 of 251 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+
+[news batches scanned — 1: 2026-12-03..2026-12-03]  (catch-up from last_marked_batch data/2026-12-02/news.json)
+
+[NEW breaches to ROUTE — 14]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  ROUTINE   INFO   -> (per-item agents field)  [11 NEW_WATCH]
+      11 NEW_WATCH item(s) — read data/2026-12-03/news.json
+  PRIORITY  ACTION -> FLG  [WATCH_HIT [FLG:'Lantry rent freeze'; FLG:'upholds rent freeze']]
+      Judge Brendan Lantry Upholds Zohran Mamdani’s Two-Year NYC Rent Freeze: 7 outlets compared - NewsCord
+  PRIORITY  ACTION -> FLG  [WATCH_HIT [FLG:'rent freeze upheld']]
+      New York City Rent Freeze Upheld in Court, Putting Real Estate Investors on Alert - citybiz
+  PRIORITY  ACTION -> FLG  [WATCH_HIT [FLG:'upholds rent freeze']]
+      Judge Upholds Mamdani Rent Freeze in New York City - Demokratis.co.id
+  PRIORITY  ACTION -> FLG  [WATCH_HIT [FLG:'rent freeze appeal'; FLG:'rent freeze upheld']]
+      NYC rent freeze upheld: What's next for New York housing? Appeals, 2027 renewals explained - The News International
+  PRIORITY  ACTION -> FLG  [WATCH_HIT [FLG:'upholds rent freeze']]
+      Court Upholds New York City Rent Freeze After Landlord Challenge - Peradaban.id
+  ROUTINE   INFO   -> HENRY,BRENT,SAM  [DEVELOPMENT [known entity Hormuz + escalation qualifier]]
+      CNN sees ships seized by Iranian navy near the Strait of Hormuz - CNN
+  PRIORITY  ACTION -> REGINALD  [WATCH_HIT [REGINALD:'WAL earnings miss'] [STALE: pubDate 134 days before collection]]
+      Western Alliance (WAL) Q2 Earnings Miss Estimates - Yahoo Finance
+  ROUTINE   INFO   -> BROCK  [DEVELOPMENT [known entity Apollo + escalation qualifier]]
+      Apollo-backed Brightspeed weighing possible bankruptcy - Bloomberg - TradingView
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 20 days before collection]]
+      Colette Kress named interim CEO as Nvidia begins search for permanent leader - The Business Journals
+  PRIORITY  ACTION -> CREED  [WATCH_HIT [CREED:'CMBS delinquency rate']]
+      Multifamily CMBS delinquency rate continues rise in November - Yield PRO
+  ROUTINE   INFO   -> FALCON,BRENT,HENRY,SAM  [DEVELOPMENT [known entity Hormuz + escalation qualifier]]
+      CNN sees ships seized by Iranian navy near the Strait of Hormuz - WKYC
+  PRIORITY  ACTION -> HANS  [WATCH_HIT [HANS:'EU gas storage']]
+      European Commission proposes replacing EU gas storage targets with emergency measures - Mezha.net
+  PRIORITY  ACTION -> HANS  [WATCH_HIT [HANS:'EU gas storage']]
+      EU gas storage reserves are falling at their fastest pace in a decade - Mezha.net
+
+[CRUISE_CAPITAL_REVIEW — 4 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  cruise:4652da0c5f93  Royal Caribbean  1 row(s), 2026-12-03..2026-12-03
+      Royal Caribbean, Sandals bring back former CEO to lead $3B joint venture deal - The Business Journals
+      https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNUZ2bkU1MzJmTnNfazBVekUtU1NuaHVya0Y1YlRxUE5BNFJCZmt0LTZzUEJFTFg5el9xcDFPYjgtVEVhM05RTnc1X1F2U1ZNWEtlbzdwbGpKWlNVY2E4bHYxbWN2VVh1blBxUjNjZnFxMHdBclk5dXZyanA4ZzNMMkxJdWZYR1plSm9tNlNoM3RSQVd2S1hLUS1Vakd6VExjd3dtdDJ2Y3hleUU?oc=5
+  cruise:7c6ac70bf647  Royal Caribbean  1 row(s), 2026-12-03..2026-12-03
+      Sandals and Beaches Are Bringing Back a Former CEO to Run Their Royal Caribbean Joint Venture - Caribbean Journal
+      https://news.google.com/rss/articles/CBMieEFVX3lxTE4wLUNkYWFFMnplclFxeVd6QjdQU0F4c1Rra3N1SE1ockkwb3k2cFRueUszTjBEbFA3elpMWS00MFNnNXQtbHVSR0t3WXI3MUFWRXpWOEdwNENLOHlSTnFnVHBtTEJOZnpuN3hpTGJlTmdBQ3ZRY0EySQ?oc=5
+  cruise:8e54d7e36463  Royal Caribbean  1 row(s), 2026-12-03..2026-12-03
+      Sandals and Royal Caribbean Name Gebhard Rainer CEO of New Joint Venture - citybiz
+      https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmo0cGtTNDhqRGt3LS1aRTc4cHRyZ3hqVWZDV3NxR1FFVElCbXFtdUFOektjSmdYaTNyUDUyZkRfejMxODJ0YzRpdGdUSnZyanZYMVZ1UER3U2psTjRQVnRxZXlMM0E5TnZSSGVvdjdrT19NZ3RMT3F3YXk1TmZ6T2NzendKMzMyVTkxcGdaYVdZcXhJOHRuczNPbFNFTVBkdDNUOGhrQklCRGlwdVlNbQ?oc=5
+  cruise:bad2f9e6530b  Royal Caribbean  1 row(s), 2026-12-03..2026-12-03
+      Gebhard Rainer Will Lead Sandals-Royal Caribbean Joint Venture as CEO - Travel Market Report
+      https://news.google.com/rss/articles/CBMivgFBVV95cUxQNmFYdFQtdlhTVDh6cUF5UWtGamxmQUZUdFlkLWp3LV9mdUpFdDVXV3h4c2Nla3NOMXQyNzNvUzlEYWRiN0J6bjZqV0J0dFAxS1JTdy1qQnFhQTVlRkh3NVVOb2NjbVhhalV6dzBjV0lFejlkUU0xUnhic1lrcDV6OEY1V0hBSlFVMWVpZzV1czc1WDNkaURyR3pkX3BEV25OZW1IbnpCMnRhMUFyTmpxQkMxTEpTdGUxUERFdUFB?oc=5
+
+[GPU_FINANCE_REVIEW — 2 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:2cfefb39c020  1 row(s), 2026-12-03..2026-12-03
+      Claude Paper Claims to Settle the Invariant Subspace Problem - FourWeekMBA
+      https://news.google.com/rss/articles/CBMikgFBVV95cUxQTEsyUENxVk9TaHg2eUttTWVsaGE4Vi1mYXF4RE1pd0FiY2RER2dLdGgwNXY2Vm9oTkxQYUpUNUpvY1E5S05TUktvMEUwVHRxQ25JVTV0SUZrOHZ5aURSeE1mc2pGbDJ1bzdUVzMtamp1V05wNmo0bEY2cWRTaUE5dnZoN3d6YnZyMW5Dd1FaTjh3QQ?oc=5
+  gpu:1bfb799f0dc2  1 row(s), 2026-12-03..2026-12-03
+      Nvidia Unveils Space Supercomputer As SpaceX Prepares Orbital Data Centers - tippinsights
+      https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1AzOU10LXYxa0xBaVFWc1AwMEJrVVJtcTRUN3RBc0hMX2NveEs0bWdrSGJ0RWJVeVlnT2ZGUmtYNnBuR3hYcEZrQ1IzZG1wQ0tmY2xYVVFCVGNZYXZEcWlGR0psUE01Q25scEdEQUpxeFktLVYycy1EejdIY29MN1JwakFUcE44S0tVWlM5dEhPN2wxVVlGcF9QM2Q3S3hrN2c?oc=5
+
+[suppressed — still-true, already seen — 5]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=351.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=351bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:CCL_2026_11_27_5_02_9_01_  (CCL 2026-11-27 ['5.02', '9.01'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-03/news.json  42d21d4d8699
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-03/news.json --receipt ca9d7cec2f27

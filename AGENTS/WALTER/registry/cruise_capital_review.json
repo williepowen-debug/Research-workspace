@@ -27,6 +27,42 @@
         "2026-11-17"
       ],
       "closed": "2026-11-17T16:55:38Z"
+    },
+    "cruise:4652da0c5f93": {
+      "title": "Royal Caribbean, Sandals bring back former CEO to lead $3B joint venture deal - The Business Journals",
+      "disposition": "FOLD",
+      "ref": "SIG-W-20261202-045",
+      "days": [
+        "2026-12-03"
+      ],
+      "closed": "2026-12-03T02:33:24Z"
+    },
+    "cruise:7c6ac70bf647": {
+      "title": "Sandals and Beaches Are Bringing Back a Former CEO to Run Their Royal Caribbean Joint Venture - Caribbean Journal",
+      "disposition": "FOLD",
+      "ref": "SIG-W-20261202-045 (relay of cruise:4652da0c5f93)",
+      "days": [
+        "2026-12-03"
+      ],
+      "closed": "2026-12-03T02:33:24Z"
+    },
+    "cruise:8e54d7e36463": {
+      "title": "Sandals and Royal Caribbean Name Gebhard Rainer CEO of New Joint Venture - citybiz",
+      "disposition": "FOLD",
+      "ref": "SIG-W-20261202-045 (relay of cruise:4652da0c5f93)",
+      "days": [
+        "2026-12-03"
+      ],
+      "closed": "2026-12-03T02:33:25Z"
+    },
+    "cruise:bad2f9e6530b": {
+      "title": "Gebhard Rainer Will Lead Sandals-Royal Caribbean Joint Venture as CEO - Travel Market Report",
+      "disposition": "FOLD",
+      "ref": "SIG-W-20261202-045 (relay of cruise:4652da0c5f93)",
+      "days": [
+        "2026-12-03"
+      ],
+      "closed": "2026-12-03T02:33:25Z"
     }
   }
 }
