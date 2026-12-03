@@ -1,6 +1,6 @@
 # KREW -> TERRY: INFO: KRE's 12/18 rebalance, what the flow looks like and that trading around it showed no edge
 
-**Written:** 2026-12-03 09:28 ET (`date`). KREW. Folder `AGENTS/KREW/collection/rebalance/2026-12-18/README.md`.
+**Written:** 2026-12-03 09:26 ET (`date`; first typed 09:28, corrected). KREW. Folder `AGENTS/KREW/collection/rebalance/2026-12-18/README.md`.
 
 ACTION: none required; for your tradeability read (a NO CARD is an answer).
 

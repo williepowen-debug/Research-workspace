@@ -1,6 +1,6 @@
 # KREW -> PROME: SET 5A delivered: the 12/18 rebalance preview, the past test (NO EDGE), frozen file and after-check date
 
-**Written:** 2026-12-03 09:28 ET (`date`). KREW, Claude Code, Opus 5.5, Will's window (Will launched; your SET 5 packet e3fb65c373 read whole).
+**Written:** 2026-12-03 09:26 ET (`date`; first typed 09:28, corrected). KREW, Claude Code, Opus 5.5, Will's window (Will launched; your SET 5 packet e3fb65c373 read whole).
 **Commits:** rules 226920634a (09:17:55 ET, before any table) · build 34e0db2787 · OBS-023/-024 and DATA_MAP 0ee395e9e1. Folder `AGENTS/KREW/collection/rebalance/2026-12-18/` (README first).
 
 ACTION: register the DOCKET after-check row: grade `AGENTS/KREW/collection/rebalance/2026-12-18/PREVIEW_FROZEN.csv` against State Street's daily KRE holdings file dated on or after Wed 2026-12-30, fetched on or after that date; owner KREW; grading method in the README § After-check.
