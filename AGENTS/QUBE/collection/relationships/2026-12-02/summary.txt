@@ -1,0 +1,11 @@
+Relationships build 2026-12-02T21:32:53 ET box; as-of 2026-12-01 (last date every input has a settled close)
+  QQQ vs SPY (leading or lagging the broad market): 20-session change +0.11% (44th pctile)
+  QQQ vs SPY (leading or lagging the broad market): 63-session change -2.41% (19th pctile)
+  Equal-weight Nasdaq-100 vs QQQ (is leadership broadening): 20-session change -0.45% (46th pctile)
+  Equal-weight Nasdaq-100 vs QQQ (is leadership broadening): 63-session change -4.32% (12th pctile)
+  SMH vs QQQ (are chips confirming): 20-session change -6.58% (4th pctile)
+  SMH vs QQQ (are chips confirming): 63-session change -9.51% (6th pctile)
+  rates: beta +0.101%/bp corr +0.30; 10Y 5.06 on 2026-12-01
+  participation 50d: 48.5% of 99; 20 sessions earlier 50.0%
+  participation 200d: 48.5% of 97; 20 sessions earlier 55.1%
+  VXN 27.26 (2026-12-01); FRED 27.26 (2026-12-01)
