@@ -37,4 +37,24 @@ No instruction attached (USER.md: no expiry or sell-or-roll pushes). No harvest 
 - **Calls (root rule #6's red-day side):** no evidence of a rebound edge. KREW: large five-session drops have not told direction; its Dec 3→31 base rate (+2.39% median, 14 of 20 up) is a base rate only; its market-wide-episode study leans the other way (falls kept falling). Paying 29–34% implied for a base-rate bounce is not a trade.
 - **What would make a card:** (1) a KREW view-change packet after the settled close (direction, horizon, levels) — TERRY then builds on KREW's call, per CLAUDE.md boundary 3; (2) a named credit cause from WALTER/REGINALD; (3) for any put structure, a green KRE session or a live chain showing near-money implied back toward realized. Reference shape only, not a card: Jan-15 65/60P screen mid about $1.13, outer about $1.23 (×1 max loss about $124 plus fees), inside the $500 default.
 
-## §3 KREW SET 2, 3, 4, 5, 5A and QUBE packets — see §4 below
+## §3 Inbox drained (10 packets), every one read whole
+
+| Packet | Disposition |
+|---|---|
+| LIQUID 12/03 CoreWeave leg (b) | ACTED: card §8i, NOT FIRED; re-run at DTCC matches |
+| PROME 12/03 KRE break + 09:42 addendum | ACTED: §2, NO CARD |
+| KREW SET 5 + intraday break (12/03) | ACTED: §2 (realized vol 17–19%, first-half-hour 62% of range, 12/09 and 1/14 dates) |
+| KREW SET 5A rebalance (12/03) | NO CARD: tested NO EDGE both sides; 12/18 rebalance coincides with quarterly expiry, where the largest KRE put OI sits (Dec-18 69P 66,445 · 68P 33,609 · 60P 30,931) |
+| KREW SET 4 trading cost, holders, calendar (12/02) | NO CARD: KRE costs about 1 bp to trade; 13F shows hedges, not views; calendar tests none survive correction |
+| KREW SET 2 (12/02): put/call volume, OI at support, 2Y link flipped, KRE–QQQ lockstep | NO CARD: volume carries no buyer/seller; the lockstep study's warning reads did not beat chance; no construction follows |
+| KREW SET 3 (12/02): Fed-day moves 1.28×, JPM-day lag, episodes, rate beta | NO CARD: a 1.28× Fed-day move does not pay for implied at 1.6–1.9× realized (a straddle into 12/09 is paying up); JPM-day lag (median −0.66 pt) is too small for an option spread after costs; episode class is hindsight |
+| QUBE SET 2 (12/02): chip correction, positioning, put/call volume | NO CARD naming QUBE's view (QUB-01 65% at or above 650 on 1/15, unchanged); P4 leg withdrawn by QUBE's own SET 4 item 5 |
+| QUBE SET 4 (12/03): QQQ realized 47% vs Jan-15 implied about 24% | NO CARD: implied under realized is VIOLET's to read; QUBE's own record says RV21 falls after lows (26 of 34). The 650/630P Jan-15 sketch stays a sketch, on Will's ask only |
+| QUBE reconstitution preview (12/03) | NO CARD on QQQ (QUBE expects no fund-level effect). CoreWeave predicted REMOVE logged to `combo:ai-financing-epicentre`; it moves no card term (removals bounced after the effective date, NO EDGE) |
+
+## §4 Wake brief of 12/02 (seven items)
+All seven answered in `PROME/inbox/processed/2026-12-02_from-TERRY_wake-brief-answers.md` (7073b917fc). Still open from it only: Russian fuel stays CONDITIONAL (no BRENT confirmation of fuel margins found in git since 12/02 21:00 ET); the USO 145C 12/02 disposition stays `[POSITION_STATE_UNKNOWN]`. Nothing redone.
+
+## §5 Housekeeping
+- RISK_RULES re-measure (date re-trigger 12/03): `read_cap_check.py --agent TERRY` rc 0 at 10:31 EST; RISK_RULES.md 23,990 B (74%), CONSTRUCTION 23,582 B (72%); no rotation owed; next re-trigger 2027-03-03 or any append.
+- GATE-TERRY-HYG-FOLLOW-01 review (due 12/04, entry window ends 12/04): NOT done today; graded at window end tomorrow.
