@@ -14,3 +14,5 @@ receipt_date	correction_id	action	note
 2026-11-26T16:18Z	COR-20261120-10	APPLIED	artifact=AGENTS/CYPHER/workbook/INCIDENTS.tsv#CYB-INC-089; validation_ref=AGENTS/CYPHER/research/2026-11-20_r1-flip-test/RECORD.md#section-5; 
 2026-11-26T16:18Z	COR-20261124-21	APPLIED	artifact=AGENTS/CYPHER/workbook/KB.tsv#KB-CYP-148; validation_ref=NONE; 
 2026-11-26T16:18Z	COR-20261123-23	NO-OP	scope=No CYPHER row cited the DNI glitches quote as NOT FOUND or the Delta item, and the Araghchi lines are FALCON's; 
+2026-12-03T15:44Z	COR-20261202-03	NO-OP	scope=CYPHER logged neither corrected line (031 item 13 BRENT SPR claim, 028 NGF27 figure), board_log 2026-12-03 row for SIG-W-20261202-033; 
+2026-12-03T15:44Z	COR-20261202-04	NO-OP	scope=CYPHER logged neither corrected line (031 item 13 BRENT SPR claim, 028 NGF27 figure), board_log 2026-12-03 row for SIG-W-20261202-033; 

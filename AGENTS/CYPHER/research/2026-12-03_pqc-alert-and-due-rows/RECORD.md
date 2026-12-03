@@ -74,3 +74,31 @@ Market reading taken at 10:35-10:36 ET (FORGE `fetch.py`, one vendor, change vs 
 - `workbook/KB.tsv`: KB-CYP-160 (the joint statement, primary read), KB-CYP-161 (the 12/03 market reading, cyber channel absent).
 - `docket/CATALYSTS.tsv`: new 2026-12-10 row (post-quantum follow-up: NSA advisory text, any second disclosure, regulator or FS-ISAC note, Treasury meeting agenda).
 - Packets: TERRY (tradeability read asked), REGINALD (woken on the same move), PROME memo.
+
+## 2. Due catalyst rows (all three consumed)
+
+| Row | Reading 12/03 | Label | Disposition |
+|---|---|---|---|
+| **Abrigo Sageworks (CYB-INC-060)** | status.abrigo.com RSS (built 12/03 08:34 EST): "Borrower-facing functionality is unavailable" RESOLVED 11/30 20:30 EST, "Access to Online Portal Now has been restored" (only that portal named). Data taken, root cause: unstated. CA AG breach list page 1 (11/06-11/30): no Abrigo or Sageworks entry. No news hit | VERIFIED (status feed, CA AG page) | Nothing met. Re-dated 2026-12-30 at P3 (~60 days from the 10/30 detection: state breach notices) |
+| **Arkéa weekly (CYB-INC-059)** | cm-arkea.com newsroom: no incident item after 11/04 (newest: 12/03 water policy, 12/02 CDP rating, 11/26 biodiversity fund). Provider not named by the bank. No second institution by the same route (BRED, section 3, denies a comparison). One French search found nothing dated December. ⚠️ ACPR, ECB, EBA, ANSSI/CERT-FR, SWIFT/STET/EBA Clearing/TARGET and Moody's/Fitch NOT specifically searched this week | VERIFIED (newsroom); rest SEARCH-NOT-FOUND, partial | Nothing met. Re-dated 12/10 at P2, with the BRED restoration look |
+| **Bank-vendor and payment-plumbing cluster watch** | 0 NEW confirmed incidents or outages at CHK-01..11, 33, 36, 37 suppliers since 11/26. Outage limb not met on evidence. Finzly and Abrigo have left the 30-day window: **window count 0**. Open, NOT counted: VSoft (094: no statement, cause or restoration found; latest is the 12/01 relay that VSoft and FIS were still restoring) and a **Fiserv directory-exposure allegation** (106, below). Outside the list: TruStage restored lending for ~700 CUs (017, CU Daily title); Wells Fargo online outage 12/02 (105, no cause) | VERIFIED for CU Daily article; rest SEARCH-NOT-FOUND (CU Daily, BankInfoSecurity, The Record, Banking Dive front pages; CUToday 403, not bypassed) | No escalation. Re-dated 12/10 while the two leads are open (desk choice; the count is 0). VSoft leaves the count question at 12/10 if still unsourced |
+
+**CYB-INC-106, Fiserv (new, REPORTED).** Antwerp Exchange Bank (Toledo, Ohio), already suing Fiserv, says in a 49-page amended complaint filed 11/30 in the Northern District of Ohio (CU Daily 12/03; docket not read) that on or about 10/23 a Fiserv employee sending the bank its own extract through MOVEit instead gave it "a directory listing folders for 649 other financial institutions across seven pages"; for one institution 13 files of "conversion reports and data files"; the bank says it opened none; Fiserv withdrew access; "Fiserv has not told AEB how the exposure occurred". The article: the complaint "does not establish that customer records at all 649 institutions were accessed or stolen". Fiserv: no comment reported. An access-control error alleged in litigation, not an intrusion: Class UNCLASSIFIED, does not count for the cluster watch (single claim, company silent). CHK-01 note: MOVEit still used for client extracts (as alleged). Guardrail 2: the 649 institutions are not named anywhere in this desk's files.
+
+## 3. Inbox (2 top-level packets, 7 WALTER cards by `inbox_census.py` at 10:36 ET; PROME's brief said 6 cards, SIG-W-20261203-001 arrived since)
+
+| Item | Disposition | Surface |
+|---|---|---|
+| SIG-W-20261202-022 (NSA post-quantum push) | INTEGRATE | CYB-INC-102, KB-CYP-160, catalyst 12/10; starts no escalation row |
+| SIG-W-20261203-001 (12/03 bank selloff) | INTEGRATE | CYB-INC-103 FALSE, KB-CYP-161; P1 TERRY, REGINALD |
+| SIG-W-20261202-023 (BRED Banque Populaire) | INTEGRATE | CYB-INC-104 CONFIRMED (bank statement read): attack 12/01, data leak, portal and app suspended, no financial impact or fraud identified so far, CNIL informed, complaint filed; no vendor, BPCE system, count or vector named; BRED to AFP "aucune comparaison" with Arkéa. HANS P2 |
+| SIG-W-20261202-029 (12/02 outages) | INTEGRATE | CYB-INC-105 Wells Fargo INFRA-OUTAGE REPORTED (no cause found); GitHub and Keeper non-attack, board_log only; "cyberattacks so far today" post CORRECTED-FRAMING |
+| SIG-W-20261202-014 (small items) | LOG | item 12: TruStage lending restored for ~700 CUs -> 017 note; BBC "second bank account" title, no row |
+| SIG-W-20261202-031 (small items) | LOG | item 2 = repeat of KB-CYP-159 |
+| SIG-W-20261202-033 (BRENT correction) | LOG | nothing of CYPHER's to replace; COR-20261202-03/04 receipted NO-OP |
+| DAEDALUS 12/02 (two charter findings) | INTEGRATE | charter "You own" table split back to one row per surface; boot card step 1 now names root `CLAUDE.md`, `AGENTS.md`, `USER.md`. Pointer-only edits, no authority, route or threshold moved (C4 class: PROME to verify) |
+| PROTOCOL.md | not a packet (the protocol file) | — |
+
+**Escalation watch, 7-day clock (due 12/03):** rows 1, 3-9 re-read; all NOT-FIRED, State_As_Of 2026-12-03; readings in each row's Notes. Row 9 note: HACK $141.29 +9.76%, PANW $472.97 +16.90% at 10:42 ET is the post-quantum rally (off-wave), not this wave.
+
+**Not done this session (carried, with reason):** the 12 leg-5 14-day incident re-checks (023, 024, 028, 029, 038, 042, 045, 049, 050, 054 and two more): deferred to 12/08 behind the position-facing work; the Arkéa supervisory and rail searches (above); NSA advisory text (403).

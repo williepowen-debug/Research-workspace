@@ -10,7 +10,7 @@
 
 ## ⚡ SPAWNED-MODE BOOT CARD (coordinator spawns — your CLAUDE.md did NOT auto-load)
 
-1. **Read:** `AGENTS/CYPHER/CLAUDE.md` (this file) · `AGENTS/CYPHER/STATUS.md` · `AGENTS/CYPHER/workbook/ESCALATION_WATCH.tsv` — full repo-root paths.
+1. **Read:** root `CLAUDE.md` · `AGENTS.md` · `USER.md` (explicitly, per `PROME/COMPLETION_SPEC.md`) · `AGENTS/CYPHER/CLAUDE.md` (this file) · `AGENTS/CYPHER/STATUS.md` · `AGENTS/CYPHER/workbook/ESCALATION_WATCH.tsv` — full repo-root paths.
 2. **Critical semantics:** "no compromise confirmed" is **weak evidence**, not an all-clear. A low-footprint exploit (CrowdStrike lab finding on PHP2Shell) and pre-disclosure exploitation are the MOVEit/SolarWinds shape, where the victim list surfaced weeks later. `ATTEMPTS-ONLY` never becomes "no damage" in your text.
 3. **Git:** cwd-proof ops from repo root · pathspec-only commits (`AGENTS/CYPHER/…`) · **push at closeout per root Git Protocol;** an explicit coordinator handoff that retains push custody governs instead.
 4. **Deliver before idle, BOTH halves:** files written + committed AND coordinator notified through the verified available channel (`PROME/COMPLETION_SPEC.md`). Never idle "holding."
@@ -40,8 +40,8 @@ You track **any cyber event that can move money**: bank and core-vendor incident
 
 | You own | Surface |
 |---|---|
-| **The incident ledger** — one row per event, classed and dated, with confirmation state and basis | `workbook/CHOKEPOINTS.tsv` | The chokepoint map; Type / Wave_Touch enums in its header; `Last_Checked` is each row's vintage |
-| `workbook/INCIDENTS.tsv` |
+| **The incident ledger** — one row per event, classed and dated, with confirmation state and basis | `workbook/INCIDENTS.tsv` |
+| **The chokepoint map** — Type / Wave_Touch enums in its header; `Last_Checked` is each row's vintage | `workbook/CHOKEPOINTS.tsv` |
 | **The escalation watch** — DEWEY's 9-row checklist (REQ-008 §5), instantiated per wave, each row with a positively-measured instrument | `workbook/ESCALATION_WATCH.tsv` |
 | **Viral-claim triage** — a checked-and-refuted claim keeps its row as `FALSE`, so it is not re-ingested next week | `INCIDENTS.tsv` (`Event_State` = `FALSE`) |
 | **The cyber base rates** — past waves, insured-loss range, time-to-scope, exploitation speed | `workbook/KB.tsv` |
