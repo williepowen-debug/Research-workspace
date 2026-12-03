@@ -1,0 +1,11 @@
+episodes 64 (63 complete, 1 open); classes: {'BANK-LED': 34, 'MARKET-WIDE': 18, 'MIXED': 12}
+BASELINE every day: median 21 +0.69%, 63 +1.13%, 126 +3.18%
+BANK-LED: n=34 | Fwd21_Trig median +4.04 (n 34, up 68%) | Fwd63_Trig median +3.52 (n 34, up 65%) | Fwd126_Trig median +10.92 (n 34, up 68%) | Fwd63_Low median +10.62 (n 34, up 76%)
+MIXED: n=12 | Fwd21_Trig median +8.39 (n 12, up 75%) | Fwd63_Trig median +4.20 (n 12, up 67%) | Fwd126_Trig median +11.75 (n 12, up 75%) | Fwd63_Low median +7.62 (n 12, up 75%)
+MARKET-WIDE: n=17 | Fwd21_Trig median -9.01 (n 17, up 29%) | Fwd63_Trig median -9.60 (n 17, up 24%) | Fwd126_Trig median -9.99 (n 17, up 18%) | Fwd63_Low median +12.29 (n 17, up 76%)
+ALL (pooled, for reference only): n=63 | Fwd21_Trig median +2.83 (n 63, up 59%) | Fwd63_Trig median +0.59 (n 63, up 54%) | Fwd126_Trig median +6.10 (n 63, up 56%) | Fwd63_Low median +11.43 (n 63, up 76%)
+PRESENT EP-KRW-64: high 2026-08-14 77.93, low so far 2026-11-20 68.32 (-12.33%), class MARKET-WIDE (SPY -10.93%), corr KRE-d10Y -0.18, breadth at low 5.4, dDGS10 24 bp, dDGS2 46 bp
+SIMILAR S1+S2+S3: n=3 | Fwd21_Trig median +2.97 (n 3, up 67%) | Fwd63_Trig median -3.04 (n 3, up 33%) | Fwd126_Trig median -3.05 (n 3, up 33%) | Fwd63_Low median -15.52 (n 3, up 33%)
+  EP-KRW-54 2022-12-19 (-13.22%, BANK-LED), EP-KRW-58 2024-04-16 (-14.99%, BANK-LED), EP-KRW-60 2025-01-10 (-15.37%, BANK-LED)
+SIMILAR + S4 breadth<=20% (2016-03 on only): n=3 | Fwd21_Trig median +2.97 (n 3, up 67%) | Fwd63_Trig median -3.04 (n 3, up 33%) | Fwd126_Trig median -3.05 (n 3, up 33%) | Fwd63_Low median -15.52 (n 3, up 33%)
+  EP-KRW-54 2022-12-19, EP-KRW-58 2024-04-16, EP-KRW-60 2025-01-10
