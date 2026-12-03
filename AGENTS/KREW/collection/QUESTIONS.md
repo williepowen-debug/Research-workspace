@@ -36,6 +36,21 @@
 
 **Situation:** a five-session drop in State Street shares outstanding of 15% or more while KRE NAV is at least 10% below its 252-session high, from 2011-10-24. **Comparison:** the same depth with no share drop; DRIFT. **Outcome:** NAV 21 and 63 sessions later; further fall and recovery as in Q1 (5%).
 
+**Q3 reading and implementation, added 2026-12-03 09:44 ET BEFORE the run (no Q3 outcome read; the definition above is unchanged):**
+- **Cases:** situation days are de-clustered into episodes (first qualifying day, then none for 20 sessions); episodes are the n quoted, with days printed beside.
+- **Arms:**
+  - SITUATION: share drop and depth.
+  - DEPTH: depth, five-session share change above −15% (no big drop).
+  - DRIFT: every eligible day from 2011-10-24.
+  - A window must be complete (63 sessions before the last NAV date).
+- **Data:** State Street NAV and shares outstanding (`refresh_2026-12-02/source/kre_navhist.xlsx`). NAV is not total return: a distribution lowers it about 0.6% a quarter, and that is stated.
+- **Reading:**
+  - TESTED, INFORMATIVE if the SITUATION arm's 63-session further-fall rate (any NAV 5% or more below the situation-day NAV within 63 sessions) differs from DEPTH's by 15 points or more, AND SITUATION has at least 8 episodes.
+  - TESTED, NO EDGE if the difference is under 15 points with at least 8 episodes.
+  - Otherwise TOO FEW TO SAY, with the counts.
+  - Median 21- and 63-session NAV change reported for every arm.
+- **Today:** 12/03 is not a situation day. The 11/13–11/20 drop (−32%) came at NAV about 12% under its high, so 11/20 may qualify. Its 63-session window is incomplete, and it is excluded from every count.
+
 ## SET 2C — relationships to other names (written 2026-12-02, committed a12af1b1f7 at 22:43:26 ET BEFORE any result was read; first typed here as "22:5x ET", a typed clock corrected after the run, nothing else changed; PROME packet SET 2, Will 22:37 ET)
 
 **Common to Q4–Q7:** Yahoo daily bars, one vendor unless a second is named; FRED series on their observation dates; returns close-to-close. Constituent files hold unadjusted closes only (a dividend day shows as a small drop). Membership = State Street 12/01 file applied to every past date (survivorship: failed or merged banks missing). Every reading: sample period, count, vendor count, label. A relationship that held in one period and not another is recorded per period, never averaged.
