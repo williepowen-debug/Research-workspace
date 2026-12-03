@@ -75,7 +75,7 @@ High-yield spreads tightened five sessions running into the print: HY 377 → 34
 | 5ca919ea9b | WALTER 12/03 cards 001–020 drained; boot.py BIZD marker set to below $12.50 = stress (BROCK's answer; selftest PASS) |
 | 054783f08d | **Rated-CCC composition line restored, NEVER-ROTATE (DOCKET L1387)**: XCCC as of 12/02, AI builders 0%, cable/telecom/media 18.27%, software 6.30% |
 | 647e175cb0 | TERRY: loan terms SOFR+300 at 98.75, inside both void legs, unconfirmed |
-| FINAL_COMMIT_PLACEHOLDER | this memo; STATUS §1/§3 with H.4.1 and loan status |
+| db6bd100c9 | this memo; STATUS header, §1 and §3 with H.4.1 and loan status |
 
 **Standing ask:** the primary funding-microstructure leg stays **PARTIALLY INSTRUMENTED / SUPERVISOR-BLIND**. No new reachable instrument appeared today; the FR2004 dealer series is BOND's read and covers positions, not haircuts or balance-sheet capacity.
 
