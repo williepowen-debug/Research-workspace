@@ -1,50 +1,48 @@
-# MARCO SCRATCH — session 46 (due-row wake: MAR-28, MAR-30, week row)
-**Last Updated:** 2026-12-01 20:04 ET. PROME prome-f5 woke this session (laptop, context f4ef38d3) on D:L986, D:L988 and D:L1288. Commits use exact paths; push via safe-push.
+# MARCO SCRATCH — session 47 (Will-launched MARCO window, Thu 12/03 morning)
+**Last Updated:** 2026-12-03 10:10 ET. Claude Code, Opus 5.5 (session id not exposed). Launched by Will in a MARCO window; closed out on his word ("lets close out here", 10:06 ET). Commits use exact paths; push via safe-push.
 
-## CHANGES SINCE (s45, 11/30 12:3x ET → now)
-- LVCVA October posted 11/30 at about 14:07 ET (server last-modified 19:07 GMT), after the 12:22 ET check.
-- Banxico CE81 October was in the file at 19:56 ET 12/01.
-- DEWEY delivered DR-2 to DR-5 (11/30), the Canadian-owner sales report (11/30) and the Canadian vs out-of-state report (12/01).
-- WALTER sent card SIG-W-20261201-041.
+## CHANGES SINCE (s46, 12/01 20:04 ET → now)
+- Will ruled WQ-800 A (12/01 20:24 ET, all four MARCO questions as recommended); PROME's packet arrived 12/01.
+- CORAL replied 12/02 (one figure confirmed; condo slice added).
+- WALTER sent cards 20261202-009, -015 and correction -016 (COR-20261202-02).
+- Origin: PROME pushed this morning (KREW/QUBE closeout), carrying MARCO's earlier s47 commits.
 
 ## WHAT I DID
 | Item | Result |
 |---|---|
-| MAR-28 | **MISS** (58%). October count −0.32% YoY; record Sep→Oct +13.34%; 2-yr −4.55% ends the 6-month run. `KB-REM-13`; VX-2.08 CRITICAL on the letter by 46.2k operations |
-| MAR-30 | **MISS** (62%). RevPAR +2.7%, driven by convention rotation; Strip −0.7%, air −5.0%. `KB-NV-08` |
-| TOUR-06 | Re-marked 70% → 15% (WQ-112; question unchanged). Broward TDT June +8.9%, verified at the memo. `KB-IVF-50` |
-| EMG-01 | Q3 list 1,331 names, verified at FR; trailing 4Q 5,528, ELEVATED unchanged; three text corrections. `KB-EMG-03` |
-| DR-3 / DR-5 | Channel 1 stays demoted, with the null strengthened; Channel 4 LOW unchanged; frozen figures re-characterized in FIGURES § 5. `KB-WFD-33`, `KB-TX-15` |
-| Owner sales | `KB-CAN-55`; CORAL one-figure packet |
-| Inbox | Census 6 top-level + 1 WALTER → 0 + 0. All seven logged in board_log.tsv |
-| STATUS | Read-cap rotation to under 70%, verbatim, to `domain/sources/_archive/STATUS_rotated_s46_20261201.md` |
-| TERRY | Packet sent: no card from MARCO's side |
+| Boot | Sweep clean; WALTER 3 → 0 (009 info-only, 015 noted, 016 info-only); COR-20261202-02 receipted NO-OP (MARCO never carried 009); corrections check PASS |
+| WQ-773 (Will's word in this window) | Charter lines applied: NEXUS brief rewritten only on change (intro, step 11, FILES row); PROME requests → `PROME/inbox/` (MAIL, Outbox, FILES); TOURISM identity line. Step 12 signal routing → WALTER (Will "do both") |
+| WQ-800 A | `VX-EMG-01` ELEVATED ≥5,000 → >6,705/yr ⇒ 5,528 now NORMAL; Canada >500/mo leg retired (FINDINGS, MIGRATION STATUS, EMG_DATA_STREAMS); T-100 Canada→FL winter read docketed 2027-02-11; owner-exit series not adopted |
+| H-2A court (due 12/03) | ECF 111 read: DOL on track for 12/30 IFR, DHS/USDA consultation begun; UFW to seek back pay. 11/12 and 12/3 reports not in RECAP; no FR document since 8/3. `KB-WFD-34`; row re-dated 12/24 |
+| Remittance Oct jump | Calendar ruled out; Sep rebound ruled out; cause open. `KB-REM-14` |
+| Canadian license exchanges | SoFla Q1–Q3 2026 1,386 (+17%). `KB-CAN-56`. Q3 report PDF 403 (not evaded) ⇒ statewide FLHSMV leg still overdue |
+| CORAL reply | Condo 441→540 (+22%) verified at DEWEY line 113 → `KB-CAN-55`; inbox 0 |
+| Tools | `bts_airport_pull.py` refuses any non-MCO/FLL/MIA write to the baseline (tested, checksum unchanged). NEW `tools/sdl01_pull.py` (reproduced Sep/Oct exactly) |
+| Housekeeping | MIA baseline sorted (no duplicate months existed); MIA own October not yet posted; MAR-11 off the active STATUS table |
+| TERRY | No card: nothing material this session |
 
 ## NEXT SESSION
-- **Fri 12/4 08:30 ET BLS November CPS** (`MAR-29`, 90%; SDL-01; THESIS pre-reg). With October remittances flat, a NORMAL November moves the review toward "completed level shift".
+- **Fri 12/4 08:30 ET BLS November CPS:** `python3 tools/sdl01_pull.py --month 2026-11` EARLY (BLS API limit shared across desks; fallback data.bls.gov/timeseries/LNU01073395 via WebFetch). Line 31,955k (Nov-25 32,205k) ⇒ above = `MAR-29` HIT (90%). Then the THESIS pre-reg (VX SDL-01): another decline <250K or an increase ⇒ review "ongoing outflow" → "completed level shift"; ≥250K ⇒ September was noise. ⚠️ Carry `KB-WFD-19` (Jan-2026 population controls may lift foreign-born; size unknown).
 - ~12/4: Realtor.com November (`AZ-01`).
-- ~12/10–12/14: BTS September.
-- ~mid-Dec: FL DOS voter rolls by county.
-- 12/16: FL Realtors November.
-- 12/17: CA check.
-- ~12/18: BLS state November.
-- ~12/21: MIA own Oct+Nov and Amendment 3 certification.
-- ~12/28: NTTO November.
-- ~12/29: LVCVA November.
-- 12/30: AEWR IFR.
-- **~2027-01-04: Banxico November + MAR-28 revision watch.**
-- 2027-03-12: SFB/DAB read.
-- ✅ 12/03 s47 (interim, before closeout): WQ-800 A encoded (EMG-01 now NORMAL on the >6,705 line; Canada leg retired; T-100 Canada→FL docketed 2027-02-11; owner-exit not adopted) · WQ-773 charter lines applied + step 12 routing fixed (Will's word in this window) · NEXUS_BRIEF still says "EMG-01 ELEVATED": REWRITE it at closeout (a threshold changed).
-- ✅ 12/03 s47 open-items pass: H-2A court checkpoint read (ECF 111; no new rule; next 12/24, `KB-WFD-34`) · MIA own October NOT yet posted (Sep control 200) · MIA baseline sorted (no duplicate months existed) · `bts_airport_pull.py` guard now covers any non-MCO/FLL/MIA set · CORAL reply processed, condo 441→540 into `KB-CAN-55`, inbox 0 · MAR-11 off the active STATUS table · Canadian license exchanges SoFla Q1–Q3 1,386 (+17%) `KB-CAN-56`; statewide FLHSMV leg still OVERDUE (Q3 report PDF 403, not evaded) · October remittance jump: calendar and Sep-rebound ruled out, cause open (`KB-REM-14`) · NEW `tools/sdl01_pull.py` for Fri 12/4 (`--month 2026-11`; MAR-29 line 31,955k; pull early).
-- NOT done (low priority, Channel 4 LOW): Laredo FF funded ratio, Nogales TPT basis. FLDOE leg waits on the ~12/15 release.
-- PREDICTIONS archive pass: move MAR-11, MAR-28 and MAR-30 to the resolved set.
+- ~12/10–12/14: BTS September (`bts_airport_pull.py MCO FLL MIA`, then NK side query with `--out`).
+- ~12/15: FLDOE Survey 2 (fldoe.org blocked from this box — Will's browser).
+- ~mid-Dec: FL DOS voter rolls by county (first flood read).
+- 12/16: FL Realtors November. 12/17: CA farm check. ~12/18: BLS state November (`VX-2.06`).
+- ~12/21: MIA own Oct + Nov; Amendment 3 certification.
+- 12/24: H-2A joint report. 12/30: H-2A replacement rule due.
+- ~12/28: NTTO November. ~12/29: LVCVA November.
+- ~2027-01-04: Banxico November + October revision (tests `KB-REM-14`).
+- 2027-02-11: T-100 Canada→FL first winter read (new, WQ-800 A).
+- 2027-03-12: SFB/DAB read (use `--out`).
 
 ## OPEN THREADS
-- Laredo Firefighters funded ratio: 68.32% (PRB GASB 67) vs carried 64.63%, UNRESOLVED.
-- Nogales TPT basis: city basis vs ADOR collections basis.
-- Cause of the October remittance jump is unidentified.
-- Carried from s45: `bts_airport_pull.py` all-carrier `--out` guard · MIA October own report · FLDOE leg overdue · `mia_airport_reported.tsv` duplicate rows.
-- MEMORY.md is at 74% of budget (252 B to the trigger).
+- Cause of the October remittance jump: unidentified (first-print revision, one-off sending, reporting change untested).
+- FLHSMV statewide license leg OVERDUE: Q3 report PDF refused (403); Will could open it in his browser: miamirealtors.com/wp-content/uploads/bsk-pdf-manager/2026/10/2026-Q3-South-Florida-Driver-License-Exchanges-Report.pdf
+- FLDOE leg overdue until ~12/15 release.
+- H-2A 11/12 and 12/3 joint reports unread (not in RECAP; PACER costs money).
+- Laredo Firefighters funded ratio 68.32% (PRB) vs carried 64.63%; Nogales TPT basis — both Channel 4 LOW, not worked.
+- WQ-678 Changelist B (8 optional trims) unjudged.
+- MEMORY.md near its budget (checked at closeout).
 
 ## MAIL
-Inbox empty. Sent: TERRY (tradeability, no card) · CORAL (Canadian owner sales, one figure) · PROME memo `PROME/inbox/2026-12-01_from-MARCO_due-row-wake.md`. No WALTER signal: no cross-agent threshold fired.
+Inbox 0 · WALTER 0. Sent to PROME: `PROME/inbox/2026-12-03_from-MARCO_wq773-charter-lines-applied.md` and `2026-12-03_from-MARCO_wq800-encoded.md`. No WALTER signal: no cross-agent threshold fired.

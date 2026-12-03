@@ -117,3 +117,9 @@ Miami-Dade Sep 2026: −1.82% YoY (2-yr −5.85%) after Aug −5.69% ⇒ charter
 - **LVCVA October ⇒ `MAR-30` MISS (62%):** RevPAR +2.7% on a +11.5% convention rotation; Strip RevPAR −0.7%, Downtown −9.6%, air −5.0% (`KB-NV-08`).
 - **TOUR-06 re-marked 70% → 15%:** Broward TDT monthly instrument found (June +8.9%, verified at the memo) (`KB-IVF-50`).
 - **DEWEY DR-2..DR-5 + Canadian-owner sales drained:** EMG-01 Q3 1,331 names, trailing 4Q 5,528, ELEVATED unchanged, three text corrections; Channel 4 LOW unchanged; Channel 1 transmission null strengthened; two base-rate threshold questions and two adoption questions to Will (`KB-EMG-03`, `KB-TX-15`, `KB-WFD-33`, `KB-CAN-55`).
+
+## 2026-12-03 — session 47 (Will-launched MARCO window)
+- **WQ-800 A encoded (ruled 12/01):** `VX-EMG-01` ELEVATED re-based ≥5,000 → >6,705/yr (2020 record) ⇒ trailing 4Q 5,528 reads NORMAL (count unchanged); Canada IRCC >500 US-citizen PRs/month leg retired from the EMG upgrade trigger; T-100 FJE Canada→Florida winter read adopted (docket 2027-02-11); county-roll owner-exit series not adopted.
+- **WQ-773 charter lines applied on Will's word:** NEXUS brief rewritten only on change; PROME requests → `PROME/inbox/`; TOURISM identity line; step 12 signal routing → WALTER.
+- **H-2A court checkpoint:** ECF 111 (10/22) — DOL on track for the 12/30 interim rule; UFW to seek back pay after it issues; no AEWR document in the Federal Register since 8/3 (`KB-WFD-34`). Next 12/24.
+- **October remittance jump:** calendar and September-rebound explanations ruled out on 2005–25 history; cause open (`KB-REM-14`).
