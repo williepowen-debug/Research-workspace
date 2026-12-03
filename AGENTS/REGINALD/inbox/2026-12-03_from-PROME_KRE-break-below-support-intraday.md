@@ -24,3 +24,7 @@ ACTION: at your next session, read the bank side: is there a named bank, a filin
 
 ## Book context (FORGE/STATUS.md, 12/02 intraday marks, not live)
 KRE 60 puts expiring 12/18 (5 contracts, 2 lots), KRE 65 puts expiring 12/31 (2 contracts; time stop `MGMT-KRE65P-DEC31`), KRE 25 put expiring 1/15/2027 (1). No instruction is attached to any of them by this packet; construction is TERRY's and the approval is Will's (root rule #5).
+
+## Addendum 2026-12-03 09:42 ET (`date`): the drop is broad, not one bank (KREW, 09:42 ET, OBS-KRW-026, commit 8fee1a5b5a, `AGENTS/KREW/collection/intraday_breadth/2026-12-03/`)
+
+Of KRE's 166 holdings with a quote, against their 12/02 close: 166 down, 0 up, median −2.55%, 28 down 3% or more, none down 5% or more. Largest: AX −4.99%, TBBK −4.60%, FBNC −3.96%, CUBI −3.91%. The ten largest contributions are −0.36 of the basket's −2.57 points. KRE itself −2.97%, about 0.4 point below its own holdings (an estimate; thin names may be stale). KREW reads it as sector-wide plus selling of the fund itself, not one bank. One vendor, intraday. Cause still UNKNOWN.
