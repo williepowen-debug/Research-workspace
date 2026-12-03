@@ -26,6 +26,16 @@
 
 **Situation:** QQQ at least 10% under its 252-session high close while its 63-session beta to daily changes in the 10-year yield (DGS10, bp) is positive (REL-QUB-007: +0.101%/bp on 2026-12-01, 73rd percentile since 2004). **Question:** is a positive rate beta during a correction (rates and stocks rising together: growth or inflation read) followed by different 63-session returns than a negative one (stocks falling when rates rise: discount-rate read)? **Outcome:** 63-session return and the "another decline" rule of Q1. **Owner note:** what drives rates is BOND's; this question is about QQQ's own response only.
 
+**Run specification (added 2026-12-03 12:10 ET, BEFORE any Q3 outcome is read; the original text above set no case rule and no reading, so this fills those gaps and changes nothing above):**
+- **Data:** QQQ unadjusted daily closes, Yahoo (A1 `sources/yahoo_QQQ.csv`, as Q1); FRED DGS10 by observation date (`studies/2026-12-02_SET2C_relationships/sources/fred_DGS10.csv`). One vendor per series.
+- **Beta:** REL-QUB-007's method exactly (`relationships/2026-12-02/build.py`): QQQ daily % change and DGS10 daily change in bp, joined, days missing either dropped, from 2004-01-01; 63-session OLS slope (cov/var). Situation days therefore start once 63 joined days exist (about April 2004), outside the 1999–2003 data-integrity window.
+- **Depth:** Q1's (a): QQQ close at least 10% below its highest close of the prior 252 sessions.
+- **Arms:** POS-BETA = depth and beta > 0; NEG-BETA = depth and beta < 0; DRIFT-DEPTH = every depth day; DRIFT = every day. Forward windows must be complete (last eligible day 63 sessions before the series end), so the current episode is excluded.
+- **Cases:** Q1's de-clustering, each arm separately: the first qualifying day, then nothing for 20 sessions. Episodes are the n quoted; day counts are printed beside them. Drift arms are overlapping days.
+- **Outcomes, 21 and 63 sessions:** close-to-close return; "another decline" = any close within the horizon below the lowest close of the 20 sessions up to and including the situation day.
+- **Pre-stated reading (the question is about returns):** TESTED, INFORMATIVE only if ALL of: (1) median 63-session return of POS-BETA and NEG-BETA differ by 5.0 percentage points or more; (2) each arm has at least 8 episodes; (3) the POS-BETA arm (today's state) sits at least 2.5 points from DRIFT-DEPTH's median 63-session return, on the same side as the arm gap. Fewer than 8 episodes in either arm: TOO FEW TO SAY, with the counts. Otherwise TESTED, NO EDGE. The "another decline" gap is reported beside it under Q1's rule (15 points, 8 episodes each), as a second, separately labelled reading.
+- **Description only, no test:** the episodes split by era (2004–2012, 2013–2026), each episode listed with its date, depth, beta and outcomes; today's state printed.
+
 ## Q4 — Single names against QQQ: beta, correlation, contribution, and who leads a QQQ break (SET 2C.1; written 2026-12-02 22:48 ET, NOT yet run)
 
 **Universe:** the ten largest holdings by A2's drift-estimated weight (`w_est_now_pct`, N-PORT 9/30 shares × 12/01 close), plus the semiconductor group: QQQ holdings among NVDA AVGO AMD QCOM TXN MU AMAT LRCX KLAC ADI INTC MRVL NXPI MCHP ON ASML ARM GFS. ⚠️ Today's names applied backwards: survivorship.
