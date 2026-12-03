@@ -46,3 +46,15 @@ Rebound age (placebo) splits 58% vs 35% on its own, but volatility still separat
 - One vendor.
 - Windows can overlap.
 - Implied volatility is VIOLET's; this is realized only.
+
+## Reader check (TERRY, terry-2e message 2026-12-03 13:12 ET; TERRY NOTE §17, 09ca7b3dea), reproduced by QUBE at 13:12 ET. Post-result, so descriptive; the label above stands as run
+
+TERRY: most of the 71% is what the volatility implies on its own. QUBE checked it in two ways.
+- **TERRY's arithmetic reproduces:** with no drift, a close at or below 608.45 by 2/19/2027 from 673.40 has about a 0.63 chance at 46% volatility and about 0.39 at 26%.
+- **Per-episode baseline:** QUBE computed each episode's own driftless random-walk chance of touching its 20-session low within 63 sessions, at that day's RV21.
+  - HIGH-VOL: observed 71%, random walk 74%.
+  - NORMAL-VOL: observed 38%, random walk 62%.
+
+**So the gap is volatility arithmetic, not a pattern.** High-volatility rebounds re-tested their low about as often as their volatility alone predicts. Normal rebounds re-tested *less* often than theirs predicts. The test lacked a volatility-scaled baseline; future tests on touching a level will carry one.
+
+**Consequence:** the instrument view does NOT move toward a re-test on this result. Whether 608.45 is touched by February depends on whether realized volatility stays near 46% or falls toward the about 26% that options imply (implied is VIOLET's). After past lows, realized volatility fell in 26 of 34 cases (4F).
