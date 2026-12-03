@@ -40,7 +40,9 @@
 | To | Ask | Sent | State |
 |---|---|---|---|
 | Will | Where do you save images and studies for KREW (charter "Where Will's files arrive")? | 2026-12-02, this window | ANSWERED 21:26 ET via PROME: "I will probably post into session windows or into folders"; PROME's default folder `collection/from-will/` created. Charter line edit held for Will's word in this window (he named no path) |
-| PROME | Tranche A delivered (`collection/DATA_MAP.md`); tranche B waits | 2026-12-02 (packet) | SENT |
+| PROME | Tranche A delivered (`collection/DATA_MAP.md`); tranche B waits | 2026-12-02 (packet) | READ by PROME 21:30 ET, verified on origin 7b80eededb |
+| Will (via PROME) | FINRA daily short-volume history: the host refused Python's client; is a curl pull a plain read or evasion? | 2026-12-02 | **HOLD** (PROME 21:30 ET): stay stopped, keep 12/01 only until Will's word; PROME puts it to him |
+| PROME | Pull 165 constituent price histories for a participation measure | 2026-12-02 | **HOLD** (PROME 21:30 ET): not tonight; belongs to the second build (KRE's SET 1), sent after Will sees QUBE's set; then sequential, once, saved |
 | REGINALD | FYI, no answer owed: Yahoo `totalAssets` is the 10/30 figure, so `kre_float.py`'s share count mixes vintages; first brief written | 2026-12-02 (packet) | SENT |
 | PROME | Register KREW's boot reads in `PROME/registry/READS.tsv`; theme list | 2026-12-02 (delivery packet) | SENT |
 
@@ -60,4 +62,4 @@ Payrolls Fri 12/04 (10Y reaction, KRE on a yield-up day); FOMC 12/09; index reba
 - **CHECKS:** corrections rc 0 (0 unreceipted); ledger staleness rc 0; read cap rc 0 (heuristic perimeter: KREW has no READS.tsv rows yet); no OPEN prediction rows.
 - **DELIVERY:** packets to PROME (completion, themes, READS rows), TERRY (first view), REGINALD (brief and vendor-field caution).
 - **TRANCHE A (same evening):** six datasets plus a fleet index, each in a dated folder with script and hashes (`collection/DATA_MAP.md`); 4 more observations; view facts filled, view unchanged.
-- **OPEN:** charter line for Will's files (his word here); READS registration (PROME); REGINALD's boot-read of the brief (REGINALD, after PROME's check); FINRA daily short-volume history (client refusal, PROME or Will to decide); tranche B on PROME's or Will's word.
+- **OPEN:** charter line for Will's files (his word here); READS registration (PROME); REGINALD's boot-read of the brief (REGINALD, after PROME's check); FINRA daily short-volume history (HOLD, Will's word); constituent histories (HOLD, second build); second build on PROME's word after Will sees QUBE's set.
