@@ -148,3 +148,11 @@ Moved verbatim 2026-10-22 (read-cap rotation, crc32 `cf201721`, 4591 B).
 | `PRED-CREED-014` | November office DQ a clear new high | 60% | Trepp November DQ, ~12/1 to 12/3 | TRUE > 12.40 · FALSE < 12.28 |
 
 Prints between the bounds are NO-VERDICT and leave Brier.
+
+## Open, registered 2026-12-03 (CREED's own confidence, standing authority of 7/21; analysis `analysis/2026-12-03_arbor-property-credit-read.md`)
+
+| ID | Call | Conf | Resolver | Bounds |
+|---|---|:--:|---|---|
+| `PRED-CREED-015` | Arbor Realty discloses a default, forbearance, covenant waiver or amendment, a lender's refusal to extend, a missed/exchanged/extended March 2027 note, or a bankruptcy, by 2027-03-31 | 30% | Arbor 8-Ks, releases, FY2026 10-K, any docket, read 2027-04-07 | TRUE if any; FALSE if none; STUCK if no 10-K by 2027-04-07 |
+
+⚠️ Arbor does not 8-K routine facility extensions, so the 10-K is the main resolver: no news before it proves nothing.
