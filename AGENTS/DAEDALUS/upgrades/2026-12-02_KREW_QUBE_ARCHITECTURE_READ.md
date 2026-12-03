@@ -55,3 +55,21 @@ C1 to C5 are one batch. C3 is the only item with a clock: it should be in place 
 ## Map
 
 `FLEET_MAP.tsv` rows for both desks re-cut this session (DOCKET line 1391 leg (b)): L0 to L2 on the scripted floor, confidence M.
+
+## Addendum, 2026-12-02 22:2x ET — tooling read (Will's question "is it all set up properly?")
+
+Read whole, not run: each desk's price build, relationships build and chart script (six files). Libraries checked by import in `.venv` (yfinance 1.4.1, pandas 3.0.3, matplotlib 3.11.2, numpy, openpyxl, scipy, requests): present. State: PROPOSED (T1 to T4), nothing sent.
+
+| # | Desk | Finding | Evidence |
+|---|---|---|---|
+| T1 | KREW | The price build cannot fetch a bar after 12/02: the vendor call ends at a typed date, and it writes into the 12/02 folder, so a later `--fetch` overwrites the dated source file the charter says is never overwritten. No `--out` | `collection/2026-12-02_price-history/build.py` line 12 (`end="2026-12-03"`), line 7 |
+| T2 | KREW | The relationships build stamps every row `2026-12-02` from a typed constant, reads the 12/02 price file and a typed open-interest date, and holds no code that pulls its two FRED files. Re-run with `--append` next session, it adds 15 rows of tonight's figures under tonight's date | `collection/relationships/2026-12-02/build.py` (`DR = "2026-12-02"`; `fred()` reads saved CSVs only; `"2026-12-01"` literal) |
+| T3 | both | Chart scripts write their images into the folder they sit in and default to tonight's typed closing price; QUBE's raises an error if the fill date is not already a row in the price file. A new chart set means copying the script to a new folder and passing three arguments by hand | both `collection/charts/2026-12-02/draw.py` |
+| T4 | both | Step 1 of the routine (test OPEN markings by the header's test) has no script. The test is now written in checkable form on both desks | `workbook/CHART_MARKS.tsv` headers |
+| T5 | QUBE | Closer to re-runnable: the price build takes `--out` and pulls full history; the relationships build takes `--asof`. It still reads the 12/02 price folder by typed path, keeps a once-pulled member file, and writes `readings.csv` without appending to the workbook (a hand copy) | QUBE `2026-12-02_A1_price-history/scripts/build.py`, `relationships/2026-12-02/build.py` |
+| T6 | QUBE | The copied episode script silently leaves out current-year episodes (QUBE found it; flagged in `DATA_MAP.md`). The original is TERRY's; the copy is unfixed | QUBE `DATA_MAP.md` row 2 |
+| T7 | both | No script except `v_episodes.py` has a self-test | file read |
+
+**Consequence:** tonight's tooling reproduces tonight. The second session's routine would be run by editing dates inside copied scripts, which is where a stale row or an overwritten snapshot comes from. This reverses the earlier advice in C7 to wait three sessions: the wait assumed a hand-run was safe.
+
+**Proposed (one packet per desk, owner builds):** one `collection/scripts/routine.py` per desk, taking `--asof` (default: last date every input has a settled close) and writing only into a new `collection/routine/<asof>/` folder: (1) append new bars to one running price file, never touching a dated snapshot; (2) pull FRED; (3) print each OPEN marking's MET, HELD or BROKE state by the header test, writing nothing to the ledger; (4) compute the relationship rows and append them stamped with the run date, refusing if rows for that as-of date exist; (5) draw the two charts. A `--selftest` on a small fixed sample for (3) and (4). Member and constituent histories are refreshed only on an explicit flag (memory on the laptop is tight).
