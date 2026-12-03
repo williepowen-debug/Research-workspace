@@ -1,4 +1,4 @@
-# Current continuation — checkpoint 2026-12-02 21:28 ET (third window 12/02; Will "yes go" 21:18 ET)
+# Current continuation — closed 2026-12-02 21:47 ET (third window 12/02; Will "yes go" 21:18 ET, "close out" 21:45 ET)
 
 Done tonight: **Fleet Staleness Sweep #8** (`runs/2026-12-02_STALENESS_SWEEP_08.md`; 3 real of 36 flags; packets to CARL, AEOLUS, RED; rollup to PROME) and **two L5 confirm-reads** (`upgrades/2026-12-02_L5_CONFIRM_READS.md`: HOMER to L5 / M, AEOLUS stays L4). Start here next:
 
