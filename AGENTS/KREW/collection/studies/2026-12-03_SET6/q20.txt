@@ -1,0 +1,10 @@
+holdings with weight 167, ranked (n>=500) 166; median rate beta net of SPY -0.0167 %/bp; negative 90%; t<-2 18%; t>+2 1%
+weight-weighted sum -0.0120 vs KRE own (same model, adj closes) -0.0046 (t -0.5, n 726)
+15 most negative: EGBN -0.45/10bp (t -2.4); SFBS -0.44/10bp (t -3.3); CFFN -0.43/10bp (t -3.7); BHRB -0.42/10bp (t -3.2); DCOM -0.40/10bp (t -2.7); WAFD -0.38/10bp (t -3.2); FLG -0.37/10bp (t -1.4); TFIN -0.34/10bp (t -2.1); HIFS -0.33/10bp (t -2.0); HTH -0.33/10bp (t -3.2); RRBI -0.32/10bp (t -2.8); FMNB -0.31/10bp (t -2.6); CWBC -0.30/10bp (t -2.9); HFWA -0.30/10bp (t -2.4); VLY -0.29/10bp (t -2.1)
+15 most positive: CFR +0.28/10bp (t 2.7); ZION +0.22/10bp (t 1.7); FHN +0.20/10bp (t 1.8); FBP +0.18/10bp (t 1.6); EWBC +0.17/10bp (t 1.6); WTFC +0.16/10bp (t 1.5); BPOP +0.16/10bp (t 1.6); MTB +0.16/10bp (t 1.6); CFG +0.16/10bp (t 1.4); PNFP +0.14/10bp (t 1.1); FNB +0.10/10bp (t 0.9); HBAN +0.09/10bp (t 0.9); ASB +0.04/10bp (t 0.3); PFBC +0.01/10bp (t 0.1); TRMK +0.01/10bp (t 0.1)
+not ranked (n<500): CBC
+  EGBN: -0.45/10bp t -2.4, rank 1 of 166
+  FLG: -0.37/10bp t -1.4, rank 7 of 166
+  VLY: -0.29/10bp t -2.1, rank 15 of 166
+  BKU: -0.16/10bp t -1.2, rank 86 of 166
+  CUBI: -0.09/10bp t -0.6, rank 126 of 166
