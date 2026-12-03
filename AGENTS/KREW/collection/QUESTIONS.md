@@ -13,6 +13,9 @@
 | Q7 | HENRY's KRE/QQQ signature re-run | READS THE SAME on criteria 1 and 2; **CHANGED on 3**: KRE–QQQ is now in the lockstep state that preceded the nine joint declines | `studies/2026-12-02_Q7_kre-qqq-rerun/` |
 | Q8 | KRE −3% on a market-holds, yields-down day | TESTED, NO EDGE (12/03) | `studies/2026-12-03_Q8/` |
 | Q9 | KRE put-volume spike on a down day | TOO FEW TO SAY (12/03): 4 episodes in two years; 21-session median +7.0% vs +3.1% down days, +1.0% all; the high put/call case (2/23/2026) kept falling | `studies/2026-12-03_Q9/` |
+| Q10 | close under the prior 60-session low: follow-through, reclaim, tail | DEFINED 12/03 12:53 ET (before the 12/03 close) | `studies/2026-12-03_Q10/` |
+| Q11 | realized volatility after a down day in a calm regime | DEFINED 12/03 12:53 ET | `studies/2026-12-03_Q11/` |
+| Q12 | KRE trailing KBWB by 1 point in a day | DEFINED 12/03 12:53 ET | `studies/2026-12-03_Q12/` |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
 
 **Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.
@@ -180,3 +183,40 @@
 **Pre-stated reading (one reading graded):** SPIKE is TESTED, INFORMATIVE if its 21-session median return differs from DOWN-ONLY's by 3 points or more AND from DRIFT's by 3 points or more, with SPIKE at least 8 episodes; TESTED, NO EDGE if both differences are under 3 points with at least 8 episodes; otherwise TOO FEW TO SAY, with counts. Descriptive only: the 5- and 10-session readings, the further-5% frequency, and a sensitivity check at 2.0 and 4.0 times instead of 3.0.
 **Limits stated before the run:** two years, one regime; volume does not show who bought or sold, or whether positions opened or closed; Yahoo and OCC are two sources, but the options and price legs measure different things, so they do not validate each other.
 **Today:** 12/03 qualifies only on its settled close and OCC's posted 12/03 volume (evening). It is in no count.
+
+## Q10 — A close under the prior 60-session low: follow-through, reclaim and tail odds (written 2026-12-03 12:5x ET (`date` 12:53), BEFORE any outcome is read and BEFORE the 12/03 close; PROME's patterns brief, Will 12:46 ET; plan `RESEARCH_PLAN_2026-12-03.md`)
+
+**Why now:** 12/03 is likely to close under $68.32, the lowest close of the prior 60 sessions (11/20). TERRY's card on Will's KRE puts gives back on a close at or above $68.32.
+**Data:** `volatility/source/KRE_ohlc.csv` (Yahoo, 2006-06-22 to 2026-12-02). LEVEL tests use unadjusted closes (the marking basis). RETURNS use closes with dividends added back (total-return index). SPY from `volatility/source/SPY_ohlc.csv`.
+**Situation (BREAK):** a close below the lowest close of the prior 60 sessions. The first 252 sessions are warm-up. **De-cluster the situation first:** the first qualifying day, then none for 20 sessions. Each episode is labelled once.
+**Labels on each episode (once):** DEEP if that close is 10% or more under the highest close of the prior 252 sessions; MARKET-WIDE if SPY also closed under its own prior 60-session low on the same day or within 2 sessions before it, otherwise KRE-ONLY.
+**Arms:** BREAK episodes. DRIFT: every 20th eligible session from the first eligible day (the same spacing). PLACEBO: days that are not BREAK days with a trailing 21-session return at or below the median trailing 21-session return of the BREAK episodes, de-clustered the same way. It asks whether the break adds anything beyond having just fallen a lot.
+**Periods:** TEST = episodes through 2018-12-31; HOLDOUT = 2019-01-01 to 2026-12-02. Windows must be complete.
+**Outcomes per episode:** total return at 5, 21 and 63 sessions. RECLAIM5 / RECLAIM20: any unadjusted close at or above the broken level (the prior 60-session low close) within 5 or 20 sessions. FALL10: any unadjusted close 10% or more below the episode close within 63 sessions.
+**Graded readings (two):**
+- **A (follow-through):** BREAK's 21-session median return against DRIFT's. INFORMATIVE if the difference is 3 points or more in TEST with at least 8 episodes, AND HOLDOUT has the same sign at half the size or more with at least 8 episodes, AND the PLACEBO arm's TEST difference against DRIFT is smaller than BREAK's. NO EDGE if TEST is under 3 points, or the holdout fails, with 8+ in each. Otherwise TOO FEW TO SAY.
+- **B (tail):** among DEEP BREAK episodes, the FALL10 frequency against DRIFT's. INFORMATIVE if 15 points or more higher (or lower) in TEST with at least 8 DEEP episodes, the HOLDOUT has the same sign with at least 5, and PLACEBO's frequency sits nearer DRIFT's than DEEP BREAK's does. NO EDGE if under 15 points with 8+. Otherwise TOO FEW TO SAY.
+**Descriptive only:** RECLAIM5 and RECLAIM20 rates by arm and label; MARKET-WIDE against KRE-ONLY.
+**Today:** 12/03 qualifies on its settled close (Yahoo regular session) if under 68.32; it is labelled then. It is in no count.
+
+## Q11 — Realized volatility after a down day in a calm regime (written 2026-12-03 12:5x ET (`date` 12:53), BEFORE any outcome is read)
+
+**Why now:** TERRY's card prices the fear premium on Will's puts at 34–43% implied against about 19% realized. How fast that premium bleeds depends on realized volatility after days like 12/03. Implied volatility is VIOLET's; this reads realized only.
+**Data:** `volatility/source/KRE_ohlc.csv`; daily total returns as in Q10; RV = standard deviation of daily returns × sqrt(252), in volatility points.
+**Situation (CALM-DOWN):** a daily return of −2.0% or worse while the prior 21-session RV (the 21 days ending the day before) is in the bottom third of all prior-21-session RV readings up to that day (expanding window, no look-ahead; at least 252 prior readings). De-cluster the situation first: the first day, then none for 21 sessions.
+**Arms:** CALM-DOWN. CALM-DRIFT: days in the bottom-third regime without a −2% day, every 21st eligible such day. DOWN-ELSE: −2% days in the other regimes, de-clustered the same way (descriptive).
+**Periods:** TEST through 2018-12-31; HOLDOUT 2019-01-01 to 2026-12-02.
+**Outcomes:** RV over the next 10 and the next 21 sessions (excluding the situation day); the ratio of the next-21 RV to the prior-21 RV.
+**Graded reading (one):** CALM-DOWN's median next-21 RV against CALM-DRIFT's. INFORMATIVE if 3 volatility points or more higher in TEST (8+ episodes) and HOLDOUT the same sign at half the size or more (8+). NO EDGE if under 3 points. Otherwise TOO FEW TO SAY. A placebo is not needed: the sorting variable (one day's return) is not a trailing-window measure. The calm-regime filter is one, and the CALM-DRIFT arm holds it fixed.
+**Today:** 12/03 qualifies on its settled close if −2.0% or worse (prior 21-session RV 18.6% to 12/02, `volatility/`; its tercile is computed by the run).
+
+## Q12 — KRE trailing the big banks by a point or more in one day: does the gap close? (written 2026-12-03 12:5x ET (`date` 12:53), BEFORE any outcome is read)
+
+**Why now:** on 12/03 deposit-and-lending banks and KRE fell more than the trading banks (REGINALD 10:43 ET); Q8 tested only the absolute form.
+**Data:** KRE and KBWB daily closes with dividends: `volatility/source/KRE_ohlc.csv`; `sisters/source/yahoo_KBWB_daily.csv` (from 2011-10). Relative return = KRE return minus KBWB return, in points.
+**Situation (GAP):** a one-day relative return of −1.0 point or worse. De-cluster the situation first: the first day, then none for 20 sessions.
+**Arms:** GAP. DRIFT: every 20th session. PLACEBO: days with KRE's own one-day return at or below the median KRE return of the GAP episodes but a relative return better than −0.25 point (KRE fell as much, but with the big banks), de-clustered the same way.
+**Periods:** TEST 2011-10 to 2018-12-31; HOLDOUT 2019-01-01 to 2026-12-02.
+**Outcomes:** cumulative relative return (KRE minus KBWB) over the next 5 and 20 sessions.
+**Graded reading (one):** GAP's median 20-session relative return against DRIFT's. INFORMATIVE if the difference is 1.0 point or more in TEST (8+), HOLDOUT the same sign at half the size or more (8+), and PLACEBO's difference against DRIFT smaller than GAP's. NO EDGE if under 1.0 point. Otherwise TOO FEW TO SAY.
+**Today:** 12/03 qualifies on its settled closes if KRE trails KBWB by 1.0 point or more.
