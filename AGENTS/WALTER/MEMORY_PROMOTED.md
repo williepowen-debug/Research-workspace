@@ -567,3 +567,7 @@ December 2 afternoon (desktop, walter-b7 boot 2 = walter-e2, Will-launched): (1)
 ## Rotation 2026-12-03T14:25:38Z
 
 December 2 evening (same session, post-closeout bookmarks, then Tier 2 at 00:34:12Z 12/3): (1) In the shared working tree another desk's push can carry WALTER's commit to origin and its pull can bring WALTER's inbox packet in; check `git log origin/master..HEAD` and `ls inbox/` rather than assuming. (2) A two-leg card whose second leg an owner defers to its next session stays unfired overnight; the carry names the owner, the file and the session, and WALTER grades neither leg. (3) An owner's basis correction to its own reading (FALCON 612) is not R1 unless a WALTER card stated the corrected reading; grep the cards and say which were checked. Prior note: MEMORY_PROMOTED.md § Rotation 2026-12-03T00:34:12Z.
+
+## Rotation 2026-12-03T19:25:17Z
+
+December 2 night to December 3 (walter-e5, Will-launched): (1) dispatch_card.py takes extra front-matter fields (corrects, kill_strings, corrects_direction) only inside `extra_fm`; top-level JSON keys are dropped without an error, and gen_board_index catches a correction card without kill_strings only at index time. (2) A new desk's evidence can correct an old WALTER card (KREW's holdings file against 20260723-015): run the §3.6 four surfaces and R1 the same night, WEAKEN with what survives. (3) The X bookmarks API returns the whole history by pagination (2,120 items, 43 pages); a read-only dump reads it without touching the seen-set. Prior note: MEMORY_PROMOTED.md § Rotation 2026-12-03T14:25:38Z.

@@ -13,7 +13,7 @@ confidence: 0.7
 confidence_language: "major outlet, named reporters, anonymous US officials; newsletter summary, article not opened; Israeli-plan detail secondhand"
 resources: 1
 safety_net: "clear"
-cluster: "IRAN_WAR"
+cluster: "IRAN_HORMUZ"
 domain: "WAR_IRAN_GULF"
 entities: ["Strait of Hormuz", "Iran", "United States", "Israel", "Netanyahu", "Eisenkot", "Trump"]
 word_count: 395
