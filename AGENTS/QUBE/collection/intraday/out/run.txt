@@ -1,0 +1,29 @@
+run 2026-12-03 09:41 ET; QQQ adjusted daily 1999-03-10 .. 2026-12-02 (6977 sessions)
+
+1. $1 HELD ONLY OVERNIGHT vs ONLY IN THE SESSION
+  from 1999-03-10: overnight $37.01, session $0.42, buy-and-hold $15.50
+  from 2004-01-01: overnight $13.03, session $1.66, buy-and-hold $21.76
+  from 2016-01-01: overnight $3.64, session $1.76, buy-and-hold $6.56
+  by year (overnight / session, %): 1999 +93.6/-7.7; 2000 +44.7/-55.9; 2001 -5.4/-29.6; 2002 -15.1/-26.2; 2003 +26.1/+18.7; 2004 +15.9/-4.6; 2005 +17.1/-13.3; 2006 +7.1/+0.1; 2007 +19.9/-0.8; 2008 -15.3/-31.2; 2009 +12.7/+37.3; 2010 +17.4/+2.4; 2011 +2.4/+1.1; 2012 +13.5/+4.1; 2013 +19.8/+14.0; 2014 +17.5/+1.4; 2015 +12.1/-2.4; 2016 -0.6/+7.7; 2017 +20.5/+10.1; 2018 +15.3/-13.4; 2019 +15.4/+20.4; 2020 +26.0/+17.8; 2021 +16.3/+9.6; 2022 -20.9/-14.8; 2023 +11.5/+38.9; 2024 +32.1/-5.0; 2025 +16.1/+4.0; 2026 +15.1/-5.5
+  years with overnight > session: 23 of 28
+
+2. ON EVENT DAYS (3B reaction sessions; medians, %)
+  non-event days since 2015: n=2456 overnight +0.069 |abs| 0.367; session +0.083 |abs| 0.534
+  cpi: n=142 overnight +0.149 |abs| 0.446; session +0.118 |abs| 0.534
+  earn_AAPL: n=48 overnight +0.331 |abs| 0.619; session -0.070 |abs| 0.654
+  earn_AMZN: n=48 overnight +0.103 |abs| 0.584; session +0.032 |abs| 0.785
+  earn_MSFT: n=48 overnight +0.258 |abs| 0.730; session -0.139 |abs| 0.505
+  earn_MU: n=48 overnight +0.242 |abs| 0.355; session -0.047 |abs| 0.592
+  earn_NVDA: n=48 overnight +0.146 |abs| 0.564; session +0.150 |abs| 0.515
+  fomc: n=98 overnight +0.193 |abs| 0.270; session -0.022 |abs| 0.532
+  payrolls: n=142 overnight +0.140 |abs| 0.466; session +0.113 |abs| 0.732
+
+3. FIRST AND LAST HALF HOUR (Yahoo 5-minute bars, regular session)
+  sessions 58 (2026-09-10 .. 2026-12-02); full sessions only
+  high or low of the day printed in 09:30-10:00: 69% of sessions; in 15:30-16:00: 28%
+  share of session volume: first half hour median 13.9% (mean 15.1); last half hour median 11.1% (mean 11.9); an even spread would be 7.7%
+
+4. WHAT THE VENDOR'S DAILY OPEN AND CLOSE ARE (before 2026-12-07)
+  daily Open vs first 5-minute bar open (09:30): n=58, exact 9, within $0.05 44, median |diff| $0.020, max |diff| $1.86
+  daily Close vs last 5-minute bar close (15:55-16:00): n=58, exact 2, within $0.05 33, median |diff| $0.050, max |diff| $1.59
+  12/02 daily Close (Yahoo, unadjusted) vs Invesco's published closing price: see 4D (both 666.26).
