@@ -147,3 +147,31 @@ Arithmetic re-run in python at freeze: 784,000/4 = 196,000; trio 593,000; bound 
 ## §9 — GRADE (write 2026-12-03 off this frozen card — never re-read a band)
 
 *Blank until print. Order: ① regenerate the four §4 quantities on the as-published vintage · ② grade §2 · §5a · §5b · §5c · §5d separately · ③ write into `STATUS.md` (KEY THRESHOLDS, matrix v13 if band C+ or R13-a, score, calendar) · ④ `git mv` to `docket/graded/` and build the next card the same session (w/e Dec 5, Thu 12/10).*
+
+**GRADED 2026-12-03 10:35 ET (`date`), PROME wake prome-58 (D:L943).**
+
+**Source.** DOL/ETA *Unemployment Insurance Weekly Claims*, "8:30 A.M. (Eastern) Thursday, December 3, 2026" (release day as modeled), `dol.gov/ui/data.pdf` read through `scripts/fetch_primary.py` as `research-bot/1.0` at 10:32 ET: HTTP 200, 487,092 B, sha256 `85909e1277051ae5`; `--expect` 181,000 · 1,730,000 · 194,000 FOUND. FRED ICSA / IC4WSA / CCSA agree (boot.py 10:31 ET).
+
+**① The four §4 quantities, regenerated on the as-published vintage BEFORE the level:**
+
+| Quantity | Frozen (11/25 vintage) | As published 12/3 |
+|---|---|---|
+| Window `W1/W2/W3/W4` | 191,000 / 202,000 / 202,000 / 189,000 | 191,000 / 202,000 / 202,000 / **191,000** (w/e Nov 21 revised up 2,000; its MA 196,000 → 196,500) |
+| `ΔMA = (X − R)/4`, `R` = 191,000 | `(X − 191,000)/4` | `(181,000 − 191,000)/4 = −2,500` = DOL's "decrease of 2,500 from the previous week's revised average" ✅ (`R` unrevised) |
+| `MA_next` | `(593,000 + X)/4` | trio now `202,000 + 202,000 + 191,000 = 595,000`; `(595,000 + 181,000)/4 = 776,000/4 = 194,000` = published MA ✅ |
+| T-01 MA bound | `X > 407,000` | `X > 1,000,000 − 595,000 = 405,000` |
+| R13-c 52-week MA minimum | 195,250 (w/e Oct 31) | **195,250** (w/e Oct 31) on FRED IC4WSA read 10:32 ET, 52 weeks w/e 2025-11-29 to 2026-11-21; w/e Nov 21's revised 196,500 does not lower it |
+
+**② Letters, each separately.**
+- **§2: band A** (`181,000 ≤ 185,000`, `4,000` under the edge): **Kill B leg, count 0 → 1 of 5.** ⚠️ The Kill B letter reads "≤185K ×5 clean sessions"; it does not say whether a later band-B print resets the count. Not decided here; flagged to PROME in the delivery memo.
+- **§5a: T01-a** (`181,000 ≤ 405,000`): T-01 does not fire. MA 194,000, `250,000 − 194,000 = 56,000` below.
+- **§5b: V13-a** (`181,000 ≤ 199,000`; trailing w/e Nov 21 revised 191,000 still `< 200,000`): run **1 → 2**, record only.
+- **§5c: CC-1** (`1,730,000 < 1,750,000`; w/e Nov 14 revised 1,697,000 → 1,686,000, still `< 1,750,000`): run **1 → 2**, record only. CC rose 44,000 SA while NSA fell 47,659 where the factors expected −86,004: a third straight week where the seasonal factors, not the filings, made the SA move.
+- **§5d: R13-b** (`rel = 194,000 / 195,250 = 0.99360 < 1.15`): no action. The published MA 194,000 is the lowest 4-week MA on FRED's current vintage in the 60 weeks read (back to w/e 2025-10-11).
+
+**Score unchanged, 22/80.** v13 stays at 1. Routing (§7): band A ⇒ STATUS only.
+
+**Holiday-week caveat (§4), measured, not attributed:** w/e Nov 28 contains Thanksgiving (Thu 11/26). NSA claims fell 31,972 where the factors expected −22,679, so the SA drop is the holiday-week NSA drop running `31,972 − 22,679 = 9,293` past the factors. Against the comparable 2025 week DOL prints (198,173 NSA; INFERRED to be the Thanksgiving week w/e 2025-11-29), NSA is `182,427 / 198,173 − 1 = −7.9%` lower. On FRED's current SA vintage the week after Thanksgiving rose 15,000 to 19,000 in all four late-Thanksgiving years read (Nov 26–28: 2015 +15K, 2019 +16K, 2024 +16K, 2025 +19K; 2020 excluded), and moved −15K to +2K in the six early years (2016–18, 2021–23). n = 4, revised data, not advance prints: a caveat for the w/e Dec 5 card, not a band. 181,000 is the lowest SA weekly level on FRED's current ICSA vintage since w/e 1969-05-24 (180,000); a band-A print in a holiday week is graded as printed.
+**LAB-22 (not this card's letter, §6):** draw 4 of 8, advance print 181,000 `≤ 185,000` ⇒ its own row resolves TRUE (graded in `PREDICTIONS.tsv`).
+**Next card:** `docket/GRADING_CARD_20261210_claims.md` (w/e Dec 5, Thu 12/10), built this session.
+

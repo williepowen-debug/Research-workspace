@@ -117,3 +117,28 @@ All four tests are counter or threshold mechanics on what employers **say**. The
 ## 8. GRADE (write 2026-12-03 off this frozen card — never re-read a band)
 
 *Blank until print. Order: ① source through `fetch_primary.py`, figures FOUND · ② compute `X`, `s`, `g` exactly, with a no-free-parameter cross-check (printed November tech figure = YTD₂₀₂₆ − 171,501 if the base is unrevised) · ③ letters §3a–§3e · ④ STATUS, PREDICTIONS, SCOREBOARD, KB, combo themes · ⑤ `git mv` to `docket/graded/`.*
+
+**GRADED 2026-12-03 10:35 ET (`date` 10:34:56), same day, PROME wake prome-58 (D:L943).**
+
+**① Source.** *Challenger Report, November 2026*, "FOR RELEASE AT 5:30 A.M. ET, THURSDAY, DECEMBER 3, 2026", PDF `challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf`, read through `scripts/fetch_primary.py` as `research-bot/1.0` at 10:31 and 10:34 ET: HTTP 200, 720,798 B, sha256 `071ef63890c5a85b`, date line checked. `--expect` FOUND for every figure below: 75,321 · 6,949 · 178,450 · 153,536 · 12,377 · 20,992 · 142,393. No refusal; nothing read off a summary.
+
+**② Values, exact, with the zero-free-parameter cross-checks.**
+
+| Quantity | Printed | Exact | Cross-check (would have failed if a base were revised or a figure misread) |
+|---|---|---|---|
+| `X` November cuts | 75,321 | — | "up 71% from the 43,994 in October": `75,321 / 43,994 − 1 = 0.7121` ✅ |
+| AI-cited, November | 20,992 | `s = 20,992 / 75,321 = 0.27870` | AI YTD `121,401 + 20,992 = 142,393` = printed ✅ |
+| Tech November | 6,949 | — | `171,501 + 6,949 = 178,450` = printed YTD₂₀₂₆ ✅ (2026 base unrevised) |
+| Tech YTD 2026 / 2025 through Nov | 178,450 / 153,536 | `g = 178,450 / 153,536 − 1 = 0.16227` | `141,159 + 12,377 = 153,536` = printed YTD₂₀₂₅ ✅ (2025 base unrevised) |
+
+**③ Letters.**
+- **§3a: 3a-1** (`75,321 ≤ 80,000`, `4,679` under the bar): v2 re-spike counter **stays 0 of 2**.
+- **§3b: 3b-2** (`0.20 ≤ 0.27870 ≤ 0.40`): v5 share leg **resets 2 of 2 → 0 of 2**; T-09 0 of 2.
+- **§3c: 3c-1** (`0.16227 < 0.20`): v5 tech leg **MET**, for the first time (Oct 0.2149).
+- **§3d: cell 4 (share reset ∧ tech MET) ⇒ v5 HOLDS at 4.** Score stays **22/80**. The two legs met in different months (share Sep + Oct; tech Nov), so the conjunction is not met in any one read.
+- **§3e: 3e-1** (`0.16227 < 0.199`): ✅ **LAB-20 RESOLVES TRUE.** Brier `(1 − 0.55)² = 0.2025` (as-made 55% [2026-11-05], `asmade_audit.py` SAME; no re-mark, so the same in both books). Margin: the bar needed November tech `< 12,742`; it printed 6,949, `12,742 − 6,949 = 5,793` under.
+
+**Largest named contributors (§5.1, recorded, not re-banded):** Consumer Products 16,807 in November (Procter & Gamble's product-supply workforce cut of 20% to 30% by 2030 named; the sector's highest month since at least 2012); Challenger ties P&G's and Allstate's announcements to automation and AI. Market/Economic Conditions 25,107 (33%) led reasons for a third month. No Microsoft voluntary-exit entry is named in the text (§5.2). Hiring plans up 36% (record only, §5.4).
+**Mechanism (§4):** the AI share is a label: 28% in November against 2.9% in October says more firms *named* AI, led by consumer-products makers and an insurer, not that displacement jumped 10-fold in a month. Tech YTD growth fell under +20% because November 2026 tech cuts (6,949) ran at `6,949 / 12,377 = 56.1%` of November 2025's.
+**Routing (§6):** LAB-20 resolution → PREDICTIONS.tsv + SCOREBOARD §A + STATUS. No counter moved up (3a-2, 3b-3 not hit): no packet owed; `combo:ai-restructuring` and `combo:corporate-cuts` updated in KB.
+
