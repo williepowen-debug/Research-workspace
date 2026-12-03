@@ -1254,3 +1254,29 @@ VOL REGIME rows rotated in the same move:
 | **11/20 close** | **6,910.39 (−3.70%; FRED SP500 11/20)** | **35.89 (FRED VIXCLS 11/20, confirms the vendor bar)** | 40.72 | 30.94 | **inverted, steep (0.862)** |
 | **11/23 close** | **7,237.17 (+4.73%; FRED SP500 11/23)** | **26.62 (FRED VIXCLS 11/23)** | 27.76 | 25.50 | inverted (0.958) |
 | **11/24 close** | **7,201.09 (−0.50%; FRED SP500 11/24, read 11:39 ET 11/25, = vendor bar)** | **26.36 (FRED VIXCLS 11/24 = vendor bar;** pre-open vendor prints 30.00–30.40 at 08:13–08:20 ET, regular-session high 29.57, WALTER 20261124-001) | 26.68 | 25.47 | inverted (0.966) |
+
+
+## §ROT-12/03b — moved VERBATIM out of STATUS 2026-12-03T15:21:13-05:00 (HENRY henry-82 [6ed35f], before the 12/03 close grade) for the read cap: the WED 12/02 CLOSE block (cell A graded, view 50/5/10/35), and from § WED 12/02 MIDDAY the judgment paragraph, the 'rates-led selloff had no bucket' paragraph, the ROT-12/03 pointer and the would-strengthen/weaken list. The grading order stays live in STATUS. Historical only. Payload 4061 B, crc32 1cc3029f.
+
+## WED 12/02 CLOSE — CELL A, BREADTH HELD THROUGH RATES ⇒ VIEW 50 / 5 / 10 / 35 (graded 16:39 ET, henry-6c; read exactly as pre-registered at 12:07 ET, e12e94f7e0)
+
+| Leg (pre-registered) | Line | 12/02 close | Result |
+|---|---|---|---|
+| Broad strength | RSP over 218.59 | **219.62 (+0.47%)**, vendor daily bar read 16:37 ET | **MET, margin $1.03** (over $0.20, so FINAL, not provisional; FRED has no RSP; re-pull 12/03 AM as routine) |
+| Rates pressure | 10Y par at or over 5.06 | **5.07 (+1bp)**, Treasury current-month par CSV read 16:38:03 ET (vendor ^TNX 5.076 agrees) | **PRESENT, by 1bp** |
+
+**Cell A ⇒ odds move as pre-committed (discretionary five-point size, labelled pre-close): repair 30 → 35, range 55 → 50.** View to the FOMC 12/9 close, unscored: **range 50 / credit-led break 5 / break without credit leading 10 / repair 35.** Grading order and every line unchanged (§ MIDDAY). ⚠️ **The cell turned on 1bp:** at a 5.05 par close it was C, no change. The letter governs; the rates test was the mildest that qualifies.
+
+Reported, not graded (vendor closes, 16:37 ET): S&P **7,401.26 (−0.04%)**, **38.80 over its 200-day 7,362.46** (own calc, vendor closes; second close over); SPY 738.86 (−0.03%); **SMH 455.42 (−2.51%)**; **KRE 68.45 (−0.64%)**; VIX **18.38 vendor bar (−4.6%)**, Cboe VIX_History.csv had no 12/02 row at 16:38 ET (VIX settle PENDING; confirm with Cboe or FRED VIXCLS 12/03). 2Y par 4.86 (+2), 30Y 5.42 (+1).
+
+**Read:** on the 'would strengthen' list, today hit the first item: the index held over its 200-day with chips down 2.5% and equal weight up 0.5%. Two days running a different group carried (chips 12/01, equal weight 12/02) and neither gave the index back, which is the opposite of the swap weakener ('RSP gives back while chips bounce'). Not met: KRE fell on a day yields rose. Not yet known: FRED HY 12/02 (publishes 12/03; repair needs 350 or under on 12/9, last 351). **Next test is payrolls Fri 12/4:** a hot print that takes the 10Y over about 5.10 with S&P and RSP down is the rates-led break this view still carries at 10.
+
+From § WED 12/02 MIDDAY:
+
+**Judgment: not yet durable repair; the most likely path is still a range, with day-to-day rotation inside it.** The two things that caused the selloff are unwinding: junk spreads fell 26bp from the 11/25 high (HY **351 [FRED 12/01]**; CCC−BB 1,147) and VIX fell from 35.89 [11/20] to 18.85 (vendor 11:56 ET). That is repair evidence. But equity leadership is swapping, not broadening: chips carried 12/01 (SMH +3.99%, RSP +0.41%); equal weight carries today (11:56 ET: RSP +0.62%, IWM +0.48%, SMH −2.37%, S&P +0.01%). And the 10Y (5.06 par close 12/01; 5.07 vendor now) is the constraint nothing has resolved. Rates pressure is visible in Treasuries (3Y–10Y +11 to +13bp on 12/01) and LQD, not in junk funds (`STATUS_COLD.md` § ROT-12/03).
+
+**The rates-led selloff had no bucket.** The 55 / 10 / 35 cut named range / credit-led broadening / repair; a mild rates selloff sat inside 'range' and a break below the range without credit leading had no home (LESSONS § enumerate the outcome space). Re-cut, horizon to the FOMC 12/9 close, unscored, every region named. Breaks are path tests (any close by 12/9); repair is an END test, so it means the move survived payrolls and the Fed, which is what 'durable' asks:
+
+**12/02 junk-fund CORRECTION, the 12/02 close-read pre-registration with its A–D table (graded A), and the SKEW measured-vs-inferred note:** rotated verbatim to `STATUS_COLD.md` § ROT-12/03. The rule they produced binds via LESSONS [Data] (ex-date) and MEMORY 12/02.
+
+**Would strengthen repair (today's close first):** S&P holds over its 200-day (about 7,360) with SMH down and RSP up, i.e. the index holds without chips; FRED HY 12/02 at or under 350; 10Y closes under 5.10 through payrolls 12/4; KRE up on a day yields rise. **Would weaken it:** a close under the 200-day; RSP gives back today while chips bounce (it was a swap); 10Y close over about 5.10 with S&P and RSP down (rates-led); HY back over 365.
