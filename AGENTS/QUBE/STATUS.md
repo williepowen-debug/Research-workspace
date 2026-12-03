@@ -1,6 +1,6 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-03 16:58 EST — 12/03 close routine (PROME 16:10 ET relaying Will's 16:09 ET word): 13 markings graded on the settled close, none reached; routine.py cent-rounding fix; options snapshot 3; positioning run 3; payroll prospective rule; Will's pace question answered (OBS-QUB-049). Judgment unchanged. Prior header: `git log -p -- AGENTS/QUBE/STATUS.md`.**
+**Last Updated: 2026-12-03 17:08 EST (closed out on Will's word 17:07 ET; body as of 2026-12-03 16:58 EST) — 12/03 close routine (PROME 16:10 ET relaying Will's 16:09 ET word): 13 markings graded on the settled close, none reached; routine.py cent-rounding fix; options snapshot 3; positioning run 3; payroll prospective rule; Will's pace question answered (OBS-QUB-049). Judgment unchanged. Prior header: `git log -p -- AGENTS/QUBE/STATUS.md`.**
 
 ## Current judgment
 
@@ -102,9 +102,9 @@ QUB-01 resolves 2027-01-15. Before that, re-read the view after the 12/03–12/0
 
 Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, open interest, event box) plus the fleet index: `collection/DATA_MAP.md`. Next index event: Nasdaq-100 annual reconstitution announcement after the close Fri 12/11, effective Mon 12/21 (derived from Nasdaq's rules). Next top-10 results: Micron 12/17 (vendor date; VULCAN agrees).
 
-## BOTTOM LINE — 2026-12-03 16:58 EST (12/03 close routine)
+## BOTTOM LINE — 2026-12-03 16:58 EST (12/03 close routine; session closed out on Will's word 17:07 ET)
 
 - **WORK:** 12/03 close graded: 13 markings, none reached (closest CM-QUB-004 top, 0.3%); `routine.py` cent-rounding fix; options snapshot 3 (`collection/options/2026-12-03_1616/`, Yahoo volume put/call 0.88, OI unchanged); positioning run 3 (flip 663–666, POSITIVE, walls withheld); payroll prospective rule committed 16:11 ET before the 12/04 release (`collection/events/README.md`, `PROSPECTIVE.tsv`); Will's pace question: `collection/studies/2026-12-03_sharp-rebound-pace/`, OBS-QUB-049 (SEEN). SET 2 and 3 rotated to `archive/STATUS_history.md`.
-- **CHECKS:** routine.py stopped at as-of 12/02 by design (Yahoo ^VXN 12/03 bar missing at 16:56 ET); markings graded with its own functions on the settled QQQ bar; selftest 9 of 9 PASS; the new check fails on the old code. Prices live (QQQ 672.16 settled). OCC 12/03 volume not pulled (weekly refresh ran 12/02).
-- **DELIVERY:** PROME packet `PROME/inbox/2026-12-03_from-QUBE_close-routine-1203.md` (levels-page inputs named).
+- **CHECKS:** routine.py stopped at as-of 12/02 by design (Yahoo ^VXN 12/03 bar missing at 16:56 ET); markings graded with its own functions on the settled QQQ bar; selftest 9 of 9 PASS; the new check fails on the old code. Prices live (QQQ 672.16 settled). OCC 12/03 volume not pulled (weekly refresh ran 12/02). Closeout: orphan check (none of QUBE's), consumer check (flip 662-663 → 663-666: no consumer), claim check clean, corrections rc 0, read cap rc 0 (READS undeclared); ^VXN still missing at 17:08 ET.
+- **DELIVERY:** PROME packets `PROME/inbox/2026-12-03_from-QUBE_close-routine-1203.md` (levels-page inputs named; 9d0b67ac17) and `PROME/inbox/2026-12-03_from-QUBE_closeout-evening.md`.
 - **OPEN:** routine re-run when ^VXN posts (RELATIONSHIPS rows, charts for 12/03); 12/04: payroll obs 1 after 16:15 ET, OCC OI post before the open (OI change); 12/07 bar check (23x5); READS.tsv rows (PROME); 4A grades 12/11 and 12/22; QUB-01 resolves 2027-01-15.
