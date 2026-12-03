@@ -17,7 +17,7 @@
 | 1 GATES advisory | **RE-DATE**: last_checked / consumer to 2026-12-03 (this grade); review_by 2026-12-11 unchanged. PROME edits GATES; TERRY does not | — |
 | 2 KRE break | **NO CARD** (puts: red day, implied 29–34% vs realized 17–19%, root rule #6 break not legitimate; calls: no rebound edge). Card only on a KREW view change after the settled close or a named credit cause | NOTE §2 |
 | 3 Wake brief 12/02 | All seven answered in 7073b917fc; open only: Russian fuel CONDITIONAL (no BRENT margin confirmation found), USO 145C 12/02 `[POSITION_STATE_UNKNOWN]` | NOTE §4 |
-| 4 Inbox | 10 packets drained to `processed/` (KREW ×6 incl. LIQUID-adjacent, QUBE ×3, PROME ×1, LIQUID ×1): all NO CARD or acted | NOTE §3 |
+| 4 Inbox | 10 packets drained to `processed/` (KREW ×5, QUBE ×3, PROME ×1, LIQUID ×1): all NO CARD or acted | NOTE §3 |
 | 4 GATE-TERRY-HYG-FOLLOW-01 | Not reviewed today; graded at window end 12/04 | NOTE §5 |
 | Housekeeping | RISK_RULES date re-trigger honoured: rc 0, 74% / 72% of budget; next 2027-03-03 | NOTE §5 |
 
