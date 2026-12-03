@@ -171,3 +171,10 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-01T18:07:38-05:00	SIG-W-20261201-035	acted	INBOX_WALTER	EA Nov flash HICP 3.7 / core 2.4 / energy -1.5 m/m (Eurostat 12/1, via WALTER). KB-BND-622 combo:global-long-end. HANS grades T-15/T-16 (T-16 on the 12/17 final). BOND leg = Bund/ECB 12/17; no score moved.
 2026-12-02T10:03:06-05:00	SIG-W-20261202-014	acted	INBOX_WALTER	Small items: VIX 19.26 [12/1] first sub-20 close since 10/30 with HY 360 [11/30] in the VX-BND-07 band; ICE 12/1 HY pending. KB-BND-623 combo:credit-equity. SOFR/repo items LIQUID's; Polymarket 5.3% odds ORACLE's; 10Y move already KB-BND-621. No score moved.
 2026-12-02T15:04:21-05:00	SIG-W-20261202-026	acted	INBOX_WALTER	SRF 12/2 day $2.604B, Treasury about $2.5B (12/1 $34.01B). KB-BND-628. Context only for KB-BND-619 (window opens 12/3); LIQUID grades its calendar letter. No score moved.
+2026-12-03T13:52:58-05:00	SIG-W-20261202-037	noted	INBOX_WALTER	Buyback 12/2 record dollars offered, not record multiple (12.6x vs 18.0x 3/26). KB-BND-631
+2026-12-03T13:52:58-05:00	SIG-W-20261202-038	noted	INBOX_WALTER	ZHAO China onshore credit widening, year-end ordinary, not a forced UST sale. KB-BND-632
+2026-12-03T13:52:58-05:00	SIG-W-20261202-043	noted	INBOX_WALTER	Katayama-Bessent online meeting 12/3 09:00 ET, topic unstated. KB-BND-633
+2026-12-03T13:52:58-05:00	SIG-W-20261202-044	noted	INBOX_WALTER	ECB Lane: prudent to hike at 12/17, measured. KB-BND-634
+2026-12-03T13:52:58-05:00	SIG-W-20261203-012	noted	INBOX_WALTER	ECB Rehn, Stournaras on a December hike; French bonds; BoE gilt sensitivity (titles). KB-BND-635
+2026-12-03T13:52:58-05:00	SIG-W-20261203-015	noted	INBOX_WALTER	Treasury buyback 12/3 max $12.5B 1/2027-11/2028; federal interest $1.33T annualized Q3. KB-BND-636
+2026-12-03T13:52:58-05:00	SIG-W-20261203-016	noted	INBOX_WALTER	Intraday vendor 10Y 5.093, 30Y 5.441 at 11:05 ET (relay). KB-BND-637
