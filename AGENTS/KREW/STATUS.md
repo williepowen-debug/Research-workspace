@@ -52,6 +52,7 @@
 ## Open asks
 
 - **PROME, READS registration (owed 12/04, DOCKET 1412):** KREW's 13 declared boot reads plus `THESIS.md` and an attestation row go into `PROME/registry/READS.tsv`. Until then, say "reads undeclared" beside the read-cap result. PROME rebuilt the levels page on the v2 odds at 18:55 ET, and Q22 is filed (DOCKET 1436 resolved).
+
 | To | Ask | Sent | State |
 |---|---|---|---|
 | Will | Where do you save images and studies for KREW (charter "Where Will's files arrive")? | 2026-12-02, this window | ANSWERED 21:26 ET via PROME: "I will probably post into session windows or into folders"; PROME's default folder `collection/from-will/` created. CLOSED: the charter carries the line (§ The collection, "Where Will's files arrive"), on Will's word in this window 12/02 |
