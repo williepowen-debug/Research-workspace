@@ -1,0 +1,15 @@
+# STATUS rotation 2026-12-03 (LIQUID, PROME prome-58 wake)
+
+Moved verbatim from `AGENTS/LIQUID/STATUS.md`; crc32 of each block as UTF-8.
+
+## Header line as of 12/02 19:31 ET (crc32 7292d655)
+
+**Last Updated:** 2026-12-02 19:31 ET (LIQUID, Will's own window from 10:01 ET; closed out 15:00 ET, then again at 19:31 ET on Will's 19:29 ET word relayed by PROME; desktop, Claude Code / Opus 5.5). Since 15:00: WALTER lane 029 to 040 drained (5c976ad92c; KB-LIQ-169 four-day sum, KB-LIQ-171 logged). **The 12/02 DTCC file and CoreWeave leg (b) for TERRY's card are NOT read: first row of §3.** Last real data refresh: 2026-12-02 (FRED RPONTTLD 17:31 ET; boot.py 14:51 ET). **Read: funding calendar plumbing about 85%, squeeze start about 15% (unscored, through 12/04; §1); credit tighter through HY 360 [11/30]; the 12/01 to 12/03 ICE cells are graded at the 12/04 review (§3); CoreWeave latest 5Y 1,196 clean [12/01 15:34 ET].** Prior header (14:57 ET) rotated verbatim (crc32 4ba0e3dd).
+
+## §3 row: 12/02 DTCC file and CoreWeave leg (b), owed (DONE 12/03 10:29 ET, f6ebbd2953) (crc32 fd61a5e9)
+
+| **FIRST at the next session, before the 12/03 open if a session starts by then** | **The 12/02 DTCC file was NOT READ.** It returned 404 at 16:18 ET (it posts about 20:15 ET), and LIQUID closed out at 19:3x ET on Will's word, relayed by PROME, before it posted. **Owed: CoreWeave leg (b) of TERRY's card** (DOCKET L1373, GATE-TERRY-CRWV-AIFIN-01; WALTER SIG-W-20261202-035). Report the latest 5Y executed by 16:00 ET 12/02, clean, from the main column of `crwv_cds_grade.py`, against the 1,200 bar. With it, give the number of 12/02 prints, the time the file runs through, and any cancels or corrections. Then read the 12/03 file for late cancels. The 12/01 full-file row (read 00:11 ET 12/02, neither reopen path met) rotated verbatim (crc32 885e55db). Deliver a packet to `AGENTS/TERRY/inbox/` and send PROME one line naming the commit. TERRY grades the card. The latest known print is still 1,196 clean (12/01 15:34 ET). Leg (a) is MET on PROME's read: CRWV closed $52.11 against the $51.03 line (Yahoo, one vendor). | LIQUID reads; TERRY grades |
+
+## §3 row: freeze test week as of 12/02 (crc32 52d32b7f)
+
+| **week of 11/30 to 12/4 (DOCKET L1257)** | Freeze test: TeamHealth, Internet Brands, ADT bank debt price, widen or pull; any non-AI pull; IG concessions; servicer bonds. 12/01 search: all SEARCH-NOT-FOUND (detail rotated verbatim, crc32 08611d75). Octus weekly resumes 12/04; CoreWeave loan commitments 12/03 5 pm. | LIQUID |
