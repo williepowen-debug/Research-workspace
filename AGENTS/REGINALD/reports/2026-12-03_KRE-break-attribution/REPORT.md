@@ -63,3 +63,17 @@
 
 - PROME packet `2026-12-03_from-PROME_KRE-break-below-support-intraday.md`: answered by this report (the bank-side read, REG-T-01 against a settled close only, replies to PROME and KREW) → `inbox/processed/`.
 - WALTER `SIG-W-20261202-046` (Fifth Third is not a KRE holding): ACTION done. One permanent-fact clause in `CALENDAR.md` said "re-point to FITB" for KRE membership; it now says FITB is not a KRE holding (State Street 12/01 file, via WALTER and KREW). No other KRE-constituent list of mine carries FITB (grep of the owned tree, archives excluded). BOARD_LOG row → INTEGRATED.
+
+## Addendum 2026-12-03 10:44 ET (`date`): bank technology vendors fell more than the banks (CYPHER packet 9a3c0059cb)
+
+CYPHER's packet (`inbox/processed/2026-12-03_from-CYPHER_pqc-alert-no-bank-channel.md`) settles the event side. The 12/02 alert is precautionary: no algorithm, deadline or incident is named, there is no regulator or FS-ISAC statement, and no theft, outage or abnormal withdrawal was found. The "run on banks" line is unsourced (CYPHER's FALSE row CYB-INC-103: do not relay). I re-pulled at 10:43:54 ET (Yahoo, intraday, `data/p4vendor.json`):
+
+| Group | Names | Change vs 12/02 close |
+|---|---|---|
+| Bank core and digital-banking vendors | nCino −6.23%, Fiserv (FISV) −4.67%, Alkami −4.69%, Jack Henry −4.64%, Q2 −4.17%, FIS −3.34% | all worse than or equal to KRE |
+| Regional fund | KRE −3.24% | — |
+| Payments processor | Global Payments −0.99% | — |
+| Software overall | IGV +1.77% | up |
+| Cybersecurity | CIBR +8.54% | up sharply |
+
+**Read (INFERRED, pattern only):** the market is selling the **bank technology chain**. That means the vendors that hold regional banks' cryptography, plus the deposit banks that depend on them, while it buys cybersecurity and leaves software as a whole up. This is the "vendor dependence" pattern in PROME's question 1, and it fits CYPHER's structural point that the regionals' post-quantum migration timetable and cost sit with their core vendors. It is a cost and dependency repricing, not a credit or deposit event, so **the investment implication is unchanged: none from the bank side.** It also explains why the trading banks (which run their own technology) fell less, better than size does. Logged under the existing combination theme bank-vendor-breaches (KB ML-REG-369); no new row.
