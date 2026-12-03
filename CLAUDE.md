@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-**Latest amendment:** 2026-11-23, WQ-744, a trim batch (`PROME/proposals/2026-11-23_wq744-root-trim-RULED.md`). Every dated amendment: `git log -p -- CLAUDE.md`.
+**Latest amendment:** 2026-12-03, WQ-822 A, the already-loaded exception (`PROME/proposals/2026-12-03_wq822-RULED.md`). Every dated amendment: `git log -p -- CLAUDE.md`.
 
 This file provides shared operating guidance to every agent runtime working in this repository. **Rules only.** The reasons, incidents, dates and counts behind every rule live in `docs/CANON_PROVENANCE.md` (linked, never auto-loaded); exact amendment history is `git log -p -- CLAUDE.md`.
 
@@ -10,7 +10,7 @@ A multi-agent financial research operation tracking systemic risk transmission. 
 
 ## How The System Works
 
-A desk may run with an OpenAI or Anthropic model. Its identity, responsibilities, evidence standards, owned paths and approved work remain the same. At boot, identify the actual model/provider when exposed, the runtime, session identity and available operational tools; do not infer tool availability from the model name. Load the root rules and the desk's own instructions explicitly as required by PROME/COMPLETION_SPEC.md; do not assume a runtime auto-loads another runtime's instruction files. Select the matching runtime mechanics in PROME/ORCHESTRATION_PLAYBOOK.md and report unavailable capabilities. Existing approvals retain their scope and conditions across runtimes; technical permissions remain enforced by the receiving runtime and do not constitute a new research approval.
+A desk may run with an OpenAI or Anthropic model. Its identity, responsibilities, evidence standards, owned paths and approved work remain the same. At boot, identify the actual model/provider when exposed, the runtime, session identity and available operational tools; do not infer tool availability from the model name. Load the root rules and the desk's own instructions explicitly as required by PROME/COMPLETION_SPEC.md, whose already-loaded exception (WQ-822 A) says when a desk session may take this file and its own charter as read; do not assume a runtime auto-loads another runtime's instruction files. Select the matching runtime mechanics in PROME/ORCHESTRATION_PLAYBOOK.md and report unavailable capabilities. Existing approvals retain their scope and conditions across runtimes; technical permissions remain enforced by the receiving runtime and do not constitute a new research approval.
 
 Agents share this git repo on Will's current box under serial multi-machine operation (desktop ⇄ laptop, ONE at a time; `PROME/MACHINE_LOCAL.md`). Canonical desk directories are `AGENTS/<NAME>/`; PROME uses `PROME/`. **Claude Code launch example:** `cd AGENTS/<NAME> && claude`. Verify root/local loading for the actual launch path; other runtime launch methods and inherited-directory cases are in `PROME/ORCHESTRATION_PLAYBOOK.md` § Runtime mechanics.
 
