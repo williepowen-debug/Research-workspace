@@ -20,6 +20,8 @@ word_count: 434
 dispatch_note: "LABOR row: data day IMMEDIATE, issuer read (v0.53 met). LABOR desk on action as on 20261202-010 (ADP). No registered line crossed (RED-FT-05 >250k, REG-T-05 >300k). Closes the 7i elapsed items for claims and Challenger in LAST_COMPLETION RESUME item 3."
 event_window: "closed"
 ---
+> **⚠️ PARTIALLY-CORRECTED 2026-12-03 by `SIG-W-20261203-007` (WEAKEN, one clause):** unadjusted claims fell MORE than the seasonal factors expected (-14.9% against -10.6%), not less; that excess is why the adjusted figure fell to 181,000. Every figure on this card and the 'flatters the adjusted figure' conclusion stand.
+
 # Labor prints Thu 12/3, read at the issuers: initial claims 181,000 for the week ending 11/28 (prior revised up to 191,000; 4-week average 194,000); continuing 1,730,000 for the week ending 11/21 (+44,000). Challenger November announced job cuts 75,321 (+71% from October's 43,994, +6% from November 2025), AI cited for 20,992 (28%), hiring plans 22,884.
 
 **Why this is a card:** release-day labor data, read at the issuers (v0.53 secondhand rule met), the day before November payrolls (Fri 12/4 08:30 ET).
