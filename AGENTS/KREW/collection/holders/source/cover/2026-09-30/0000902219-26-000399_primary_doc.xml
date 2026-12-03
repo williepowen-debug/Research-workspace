@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edgarSubmission xsi:schemaLocation="http://www.sec.gov/edgar/thirteenffiler eis_13F_Filer.xsd" xmlns="http://www.sec.gov/edgar/thirteenffiler" xmlns:ns1="http://www.sec.gov/edgar/common" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <schemaVersion>X0202</schemaVersion>
+  <headerData>
+    <submissionType>13F-HR/A</submissionType>
+    <filerInfo>
+      <liveTestFlag>LIVE</liveTestFlag>
+      <flags>
+        <confirmingCopyFlag>false</confirmingCopyFlag>
+        <returnCopyFlag>false</returnCopyFlag>
+        <overrideInternetFlag>false</overrideInternetFlag>
+      </flags>
+      <filer>
+        <credentials>
+          <cik>0000902219</cik>
+          <ccc>XXXXXXXX</ccc>
+        </credentials>
+      </filer>
+      <periodOfReport>09-30-2026</periodOfReport>
+    </filerInfo>
+  </headerData>
+  <formData>
+    <coverPage>
+      <reportCalendarOrQuarter>09-30-2026</reportCalendarOrQuarter>
+      <isAmendment>true</isAmendment>
+      <amendmentNo>1</amendmentNo>
+      <amendmentInfo>
+        <amendmentType>RESTATEMENT</amendmentType>
+      </amendmentInfo>
+      <filingManager>
+        <name>WELLINGTON MANAGEMENT GROUP LLP</name>
+        <address>
+          <ns1:street1>c/o Wellington Management Company LLP</ns1:street1>
+          <ns1:street2>280 Congress Street</ns1:street2>
+          <ns1:city>Boston</ns1:city>
+          <ns1:stateOrCountry>MA</ns1:stateOrCountry>
+          <ns1:zipCode>02210</ns1:zipCode>
+        </address>
+      </filingManager>
+      <reportType>13F HOLDINGS REPORT</reportType>
+      <form13FFileNumber>028-04557</form13FFileNumber>
+      <provideInfoForInstruction>N</provideInfoForInstruction>
+    </coverPage>
+    <signatureBlock>
+      <name>Jason Cronin</name>
+      <title>Managing Director</title>
+      <phone>617-790-8887</phone>
+      <signature>Jason Cronin, Managing Director</signature>
+      <city>Boston</city>
+      <stateOrCountry>MA</stateOrCountry>
+      <signatureDate>11-16-2026</signatureDate>
+    </signatureBlock>
+    <summaryPage>
+      <otherIncludedManagersCount>10</otherIncludedManagersCount>
+      <tableEntryTotal>7574</tableEntryTotal>
+      <tableValueTotal>564206148900</tableValueTotal>
+      <isConfidentialOmitted>false</isConfidentialOmitted>
+      <otherManagers2Info>
+        <otherManager2>
+          <sequenceNumber>10</sequenceNumber>
+          <otherManager>
+            <form13FFileNumber>028-06325</form13FFileNumber>
+            <crdNumber>000109591</crdNumber>
+            <secFileNumber>801-57396</secFileNumber>
+            <name>New York Life Investment Management LLC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>1</sequenceNumber>
+          <otherManager>
+            <form13FFileNumber>028-16899</form13FFileNumber>
+            <crdNumber>000106595</crdNumber>
+            <secFileNumber>801-15908</secFileNumber>
+            <name>Wellington Management Company LLP</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>2</sequenceNumber>
+          <otherManager>
+            <form13FFileNumber>028-16903</form13FFileNumber>
+            <crdNumber>000172386</crdNumber>
+            <secFileNumber>801-80256</secFileNumber>
+            <name>Wellington Managment Canada LLC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>3</sequenceNumber>
+          <otherManager>
+            <form13FFileNumber>028-16904</form13FFileNumber>
+            <crdNumber>000165208</crdNumber>
+            <secFileNumber>801-77319</secFileNumber>
+            <name>Wellington Management Hong Kong Ltd</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>4</sequenceNumber>
+          <otherManager>
+            <form13FFileNumber>028-16900</form13FFileNumber>
+            <crdNumber>000165192</crdNumber>
+            <secFileNumber>801-77317</secFileNumber>
+            <name>Wellington Management Japan Pte Ltd</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>5</sequenceNumber>
+          <otherManager>
+            <form13FFileNumber>028-16901</form13FFileNumber>
+            <secFileNumber>801-80253</secFileNumber>
+            <name>Wellington Management Singapore Pte. Ltd.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>6</sequenceNumber>
+          <otherManager>
+            <form13FFileNumber>028-16902</form13FFileNumber>
+            <secFileNumber>801-77318</secFileNumber>
+            <name>Wellington Management International Ltd</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>7</sequenceNumber>
+          <otherManager>
+            <form13FFileNumber>028-02407</form13FFileNumber>
+            <name>Wellington Trust Company, NA</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>8</sequenceNumber>
+          <otherManager>
+            <form13FFileNumber>028-24305</form13FFileNumber>
+            <name>Wellington Management Australia Pty Ltd</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>9</sequenceNumber>
+          <otherManager>
+            <form13FFileNumber>028-24306</form13FFileNumber>
+            <name>Wellington Management Europe GmbH</name>
+          </otherManager>
+        </otherManager2>
+      </otherManagers2Info>
+    </summaryPage>
+  </formData>
+</edgarSubmission>

@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edgarSubmission xmlns="http://www.sec.gov/edgar/thirteenffiler" xmlns:com="http://www.sec.gov/edgar/common">
+  <schemaVersion>X0202</schemaVersion>
+  <headerData>
+    <submissionType>13F-HR/A</submissionType>
+    <filerInfo>
+      <liveTestFlag>LIVE</liveTestFlag>
+      <flags>
+        <confirmingCopyFlag>false</confirmingCopyFlag>
+        <returnCopyFlag>true</returnCopyFlag>
+        <overrideInternetFlag>false</overrideInternetFlag>
+      </flags>
+      <filer>
+        <credentials>
+          <cik>0000895421</cik>
+          <ccc>XXXXXXXX</ccc>
+        </credentials>
+      </filer>
+      <periodOfReport>09-30-2026</periodOfReport>
+    </filerInfo>
+  </headerData>
+  <formData>
+    <coverPage>
+      <reportCalendarOrQuarter>09-30-2026</reportCalendarOrQuarter>
+      <isAmendment>true</isAmendment>
+      <amendmentNo>1</amendmentNo>
+      <amendmentInfo>
+        <amendmentType>RESTATEMENT</amendmentType>
+      </amendmentInfo>
+      <filingManager>
+        <name>MORGAN STANLEY</name>
+        <address>
+          <com:street1>1585 BROADWAY</com:street1>
+          <com:city>NEW YORK</com:city>
+          <com:stateOrCountry>NY</com:stateOrCountry>
+          <com:zipCode>10036</com:zipCode>
+        </address>
+      </filingManager>
+      <reportType>13F COMBINATION REPORT</reportType>
+      <form13FFileNumber>028-03432</form13FFileNumber>
+      <otherManagersInfo>
+        <otherManager>
+          <cik>0002026079</cik>
+          <form13FFileNumber>028-24289</form13FFileNumber>
+          <name>Morgan Stanley Institutional Investment Advisors LLC</name>
+        </otherManager>
+      </otherManagersInfo>
+      <provideInfoForInstruction>Y</provideInfoForInstruction>
+      <additionalInformation>Morgan Stanley is restating its 13F due to the erroneous inclusion of holdings in CUSIPs 958669103 and 464289529. There are no other changes to the positions reported.</additionalInformation>
+    </coverPage>
+    <signatureBlock>
+      <name>Claire Gordon</name>
+      <title>Authorized Signatory</title>
+      <phone>44 141 245-8893</phone>
+      <signature>Claire Gordon</signature>
+      <city>Glasgow</city>
+      <stateOrCountry>X0</stateOrCountry>
+      <signatureDate>11-24-2026</signatureDate>
+    </signatureBlock>
+    <summaryPage>
+      <otherIncludedManagersCount>24</otherIncludedManagersCount>
+      <tableEntryTotal>45240</tableEntryTotal>
+      <tableValueTotal>1946292192940</tableValueTotal>
+      <isConfidentialOmitted>false</isConfidentialOmitted>
+      <otherManagers2Info>
+        <otherManager2>
+          <sequenceNumber>1</sequenceNumber>
+          <otherManager>
+            <cik>0000924186</cik>
+            <form13FFileNumber>028-04312</form13FFileNumber>
+            <name>MORGAN STANLEY &amp; CO INTERNATIONAL PLC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>2</sequenceNumber>
+          <otherManager>
+            <cik>0001359291</cik>
+            <form13FFileNumber>028-11873</form13FFileNumber>
+            <name>MORGAN STANLEY &amp; CO. LLC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>3</sequenceNumber>
+          <otherManager>
+            <cik>0001442737</cik>
+            <form13FFileNumber>028-13197</form13FFileNumber>
+            <name>Morgan Stanley Canada LTD</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>4</sequenceNumber>
+          <otherManager>
+            <cik>0001891397</cik>
+            <form13FFileNumber>028-21416</form13FFileNumber>
+            <name>MORGAN STANLEY CAPITAL SERVICES, LLC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>5</sequenceNumber>
+          <otherManager>
+            <cik>0001230207</cik>
+            <form13FFileNumber>028-14710</form13FFileNumber>
+            <name>MORGAN STANLEY AIP GP LP</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>6</sequenceNumber>
+          <otherManager>
+            <cik>0001270238</cik>
+            <form13FFileNumber>028-11366</form13FFileNumber>
+            <name>MORGAN STANLEY INVESTMENT MANAGEMENT CO</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>7</sequenceNumber>
+          <otherManager>
+            <cik>0001230193</cik>
+            <form13FFileNumber>028-11866</form13FFileNumber>
+            <name>MORGAN STANLEY INVESTMENT MANAGEMENT INC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>8</sequenceNumber>
+          <otherManager>
+            <cik>0001358504</cik>
+            <form13FFileNumber>028-11867</form13FFileNumber>
+            <name>Morgan Stanley Investment Management LTD</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>9</sequenceNumber>
+          <otherManager>
+            <cik>0001466170</cik>
+            <form13FFileNumber>028-13935</form13FFileNumber>
+            <name>MORGAN STANLEY SMITH BARNEY LLC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>10</sequenceNumber>
+          <otherManager>
+            <cik>0001399427</cik>
+            <form13FFileNumber>028-12509</form13FFileNumber>
+            <name>Morgan Stanley Strategic Investments, Inc</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>11</sequenceNumber>
+          <otherManager>
+            <cik>0001340040</cik>
+            <form13FFileNumber>028-11533</form13FFileNumber>
+            <name>MORGAN STANLEY LATAM LLC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>12</sequenceNumber>
+          <otherManager>
+            <cik>0001599632</cik>
+            <form13FFileNumber>028-15873</form13FFileNumber>
+            <name>Parametric Sas</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>13</sequenceNumber>
+          <otherManager>
+            <cik>0001767825</cik>
+            <form13FFileNumber>028-19344</form13FFileNumber>
+            <name>Morgan Stanley Wealth Management Australia Pty Ltd</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>14</sequenceNumber>
+          <otherManager>
+            <cik>0001697376</cik>
+            <form13FFileNumber>028-17710</form13FFileNumber>
+            <name>Morgan Stanley Bank Asia Ltd</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>15</sequenceNumber>
+          <otherManager>
+            <cik>0001790614</cik>
+            <form13FFileNumber>028-25325</form13FFileNumber>
+            <name>MS Credit Partners Holdings Inc.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>16</sequenceNumber>
+          <otherManager>
+            <cik>0001871769</cik>
+            <form13FFileNumber>028-22054</form13FFileNumber>
+            <name>Morgan Stanley Bank, N.A.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>17</sequenceNumber>
+          <otherManager>
+            <cik>0000932859</cik>
+            <form13FFileNumber>028-04558</form13FFileNumber>
+            <name>PARAMETRIC PORTFOLIO ASSOCIATES LLC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>18</sequenceNumber>
+          <otherManager>
+            <cik>0001076598</cik>
+            <form13FFileNumber>028-04139</form13FFileNumber>
+            <name>EATON VANCE MANAGEMENT</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>19</sequenceNumber>
+          <otherManager>
+            <cik>0001717509</cik>
+            <form13FFileNumber>028-23036</form13FFileNumber>
+            <name>Calvert Research &amp; Management</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>20</sequenceNumber>
+          <otherManager>
+            <cik>0001027817</cik>
+            <form13FFileNumber>028-05936</form13FFileNumber>
+            <name>ATLANTA CAPITAL MANAGEMENT CO L L C</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>21</sequenceNumber>
+          <otherManager>
+            <cik>0000910820</cik>
+            <form13FFileNumber>028-23040</form13FFileNumber>
+            <name>BOSTON MANAGEMENT &amp; RESEARCH</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>22</sequenceNumber>
+          <otherManager>
+            <cik>0001966572</cik>
+            <form13FFileNumber>028-23139</form13FFileNumber>
+            <name>Eaton Vance Advisers International Ltd</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>23</sequenceNumber>
+          <otherManager>
+            <cik>0001535639</cik>
+            <form13FFileNumber>028-15520</form13FFileNumber>
+            <name>MS Capital Partners Adviser Inc</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>24</sequenceNumber>
+          <otherManager>
+            <cik>0002011230</cik>
+            <form13FFileNumber>028-23757</form13FFileNumber>
+            <name>Eaton Vance Trust Co</name>
+          </otherManager>
+        </otherManager2>
+      </otherManagers2Info>
+    </summaryPage>
+  </formData>
+</edgarSubmission>

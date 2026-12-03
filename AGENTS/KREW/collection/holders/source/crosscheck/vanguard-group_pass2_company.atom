@@ -1,0 +1,875 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+  <feed xmlns="http://www.w3.org/2005/Atom">
+    <author>
+      <email>webmaster@sec.gov</email>
+      <name>Webmaster</name>
+    </author>
+    <company-info>
+      <addresses>
+        <address type="mailing">
+          <city>WAYNE</city>
+          <state>PA</state>
+          <street1>400 DEVON PARK DR</street1>
+          <zip>19087</zip>
+        </address>
+        <address type="business">
+          <city>MALVERN</city>
+          <phone>610-669-1000</phone>
+          <state>PA</state>
+          <street1>100 VANGUARD BLVD</street1>
+          <zip>19355</zip>
+        </address>
+      </addresses>
+      <cik>0000735286</cik>
+      <cik-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000735286&amp;owner=include&amp;count=40</cik-href>
+      <conformed-name>VANGUARD GROUP INC</conformed-name>
+      <formerly-names count="1">
+        <names>
+          <date>2005-02-02</date>
+          <name>VANGUARD GROUP INC                                      /TA</name>
+        </names>
+      </formerly-names>
+      <state-location>PA</state-location>
+      <state-location-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;State=PA&amp;owner=include&amp;count=40</state-location-href>
+    </company-info>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-26-000013</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-10-16</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528626000013/0000735286-26-000013-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>261608694</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>113 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-26-000013</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528626000013/0000735286-26-000013-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-10-16 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-26-000013  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 113 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2026-11-28T08:52:48-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-26-000011</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-09-22</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528626000011/0000735286-26-000011-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>261462362</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>112 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-26-000011</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528626000011/0000735286-26-000011-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-09-22 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-26-000011  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 112 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2026-10-15T12:44:12-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-26-000009</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-08-21</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528626000009/0000735286-26-000009-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>261358011</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>112 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-26-000009</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528626000009/0000735286-26-000009-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-08-21 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-26-000009  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 112 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2026-09-03T14:59:48-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-2" />
+      <content type="text/xml">
+        <accession-number>0000735286-26-000007</accession-number>
+        <act>34</act>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-03-30</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528626000007/0000735286-26-000007-index.htm</filing-href>
+        <filing-type>TA-2</filing-type>
+        <film-number>26812720</film-number>
+        <form-name>Annual disclosure filing made by all bank and non-bank Transfer Agents</form-name>
+        <size>6 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-26-000007</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528626000007/0000735286-26-000007-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-03-30 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-26-000007  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 6 KB</summary>
+      <title>TA-2  - Annual disclosure filing made by all bank and non-bank Transfer Agents</title>
+      <updated>2026-03-30T15:57:53-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-26-000004</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-03-19</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528626000004/0000735286-26-000004-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>26774119</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>111 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-26-000004</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528626000004/0000735286-26-000004-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-03-19 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-26-000004  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 111 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2026-03-19T16:01:00-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-26-000002</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-03-05</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528626000002/0000735286-26-000002-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>26743983</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>115 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-26-000002</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528626000002/0000735286-26-000002-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-03-05 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-26-000002  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 115 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2026-03-11T16:39:10-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-25-000036</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-12-19</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528625000036/0000735286-25-000036-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>251593677</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>115 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-25-000036</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528625000036/0000735286-25-000036-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-12-19 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-25-000036  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 115 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2025-12-22T17:55:50-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-25-000034</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-11-21</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528625000034/0000735286-25-000034-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>251593660</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>108 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-25-000034</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528625000034/0000735286-25-000034-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-11-21 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-25-000034  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 108 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2025-12-22T17:50:58-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-25-000032</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-10-10</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528625000032/0000735286-25-000032-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>251593622</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>105 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-25-000032</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528625000032/0000735286-25-000032-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-10-10 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-25-000032  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 105 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2025-12-22T17:40:53-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-25-000030</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-08-26</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528625000030/0000735286-25-000030-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>251314237</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>97 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-25-000030</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528625000030/0000735286-25-000030-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-08-26 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-25-000030  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 97 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2025-09-15T15:44:18-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-25-000028</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-07-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528625000028/0000735286-25-000028-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>251314234</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>87 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-25-000028</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528625000028/0000735286-25-000028-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-07-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-25-000028  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 87 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2025-09-15T15:44:03-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-25-000022</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-07-25</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528625000022/0000735286-25-000022-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>251314233</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>85 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-25-000022</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528625000022/0000735286-25-000022-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-07-25 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-25-000022  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 85 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2025-09-15T15:43:45-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-25-000020</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-04-30</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528625000020/0000735286-25-000020-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>251130465</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>64 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-25-000020</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528625000020/0000735286-25-000020-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-04-30 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-25-000020  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 64 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2025-07-17T15:37:53-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-25-000018</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-04-10</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528625000018/0000735286-25-000018-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>25830410</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>52 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-25-000018</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528625000018/0000735286-25-000018-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-04-10 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-25-000018  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 52 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2025-04-11T10:34:21-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-25-000016</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-04-04</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528625000016/0000735286-25-000016-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>25815037</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>38 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-25-000016</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528625000016/0000735286-25-000016-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-04-04 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-25-000016  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 38 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2025-04-04T16:20:31-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-2" />
+      <content type="text/xml">
+        <accession-number>0000735286-25-000014</accession-number>
+        <act>34</act>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-03-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528625000014/0000735286-25-000014-index.htm</filing-href>
+        <filing-type>TA-2</filing-type>
+        <film-number>25791654</film-number>
+        <form-name>Annual disclosure filing made by all bank and non-bank Transfer Agents</form-name>
+        <size>6 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-25-000014</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528625000014/0000735286-25-000014-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-03-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-25-000014  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 6 KB</summary>
+      <title>TA-2  - Annual disclosure filing made by all bank and non-bank Transfer Agents</title>
+      <updated>2025-03-31T14:18:11-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-25-000012</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-03-28</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528625000012/0000735286-25-000012-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>25928697</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>38 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-25-000012</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528625000012/0000735286-25-000012-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-03-28 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-25-000012  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 38 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2025-05-09T10:00:49-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-25-000008</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-02-20</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528625000008/0000735286-25-000008-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>25682836</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>32 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-25-000008</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528625000008/0000735286-25-000008-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-02-20 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-25-000008  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 32 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2025-02-28T08:17:49-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-25-000004</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-01-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528625000004/0000735286-25-000004-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>25682853</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>30 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-25-000004</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528625000004/0000735286-25-000004-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-01-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-25-000004  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 30 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2025-02-28T08:21:05-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-24-000020</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-12-20</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528624000020/0000735286-24-000020-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>25539681</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>30 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-24-000020</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528624000020/0000735286-24-000020-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-12-20 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-24-000020  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 30 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2025-01-17T17:27:52-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-24-000018</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-10-24</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528624000018/0000735286-24-000018-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>241453083</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>28 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-24-000018</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528624000018/0000735286-24-000018-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-10-24 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-24-000018  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 28 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2024-11-13T13:56:19-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-24-000016</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-08-28</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528624000016/0000735286-24-000016-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>241299478</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>26 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-24-000016</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528624000016/0000735286-24-000016-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-08-28 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-24-000016  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 26 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2024-09-16T09:00:23-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-24-000014</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-08-06</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528624000014/0000735286-24-000014-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>241273902</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>26 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-24-000014</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528624000014/0000735286-24-000014-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-08-06 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-24-000014  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 26 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2024-09-03T15:59:01-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-24-000012</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-06-28</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528624000012/0000735286-24-000012-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>241089706</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>26 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-24-000012</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528624000012/0000735286-24-000012-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-06-28 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-24-000012  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 26 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2024-07-01T13:54:11-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-24-000010</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-05-23</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528624000010/0000735286-24-000010-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>241061520</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>25 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-24-000010</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528624000010/0000735286-24-000010-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-05-23 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-24-000010  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 25 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2024-06-21T17:39:08-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-2" />
+      <content type="text/xml">
+        <accession-number>0000735286-24-000008</accession-number>
+        <act>34</act>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-03-27</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528624000008/0000735286-24-000008-index.htm</filing-href>
+        <filing-type>TA-2</filing-type>
+        <film-number>24786806</film-number>
+        <form-name>Annual disclosure filing made by all bank and non-bank Transfer Agents</form-name>
+        <size>6 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-24-000008</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528624000008/0000735286-24-000008-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-03-27 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-24-000008  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 6 KB</summary>
+      <title>TA-2  - Annual disclosure filing made by all bank and non-bank Transfer Agents</title>
+      <updated>2024-03-27T11:00:19-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-24-000005</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-02-27</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528624000005/0000735286-24-000005-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>24770102</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>25 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-24-000005</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528624000005/0000735286-24-000005-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-02-27 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-24-000005  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 25 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2024-03-21T11:45:09-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-23-000017</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-08-15</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528623000017/0000735286-23-000017-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>231247080</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>26 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-23-000017</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528623000017/0000735286-23-000017-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-08-15 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-23-000017  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 26 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2023-09-11T10:40:16-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-23-000015</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-08-08</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528623000015/0000735286-23-000015-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>231206111</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>24 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-23-000015</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528623000015/0000735286-23-000015-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-08-08 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-23-000015  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 24 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2023-08-25T13:32:30-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-23-000013</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-06-30</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528623000013/0000735286-23-000013-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>231110625</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>23 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-23-000013</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528623000013/0000735286-23-000013-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-06-30 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-23-000013  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 23 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2023-07-26T10:21:31-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-2/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-23-000010</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-06-06</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528623000010/0000735286-23-000010-index.htm</filing-href>
+        <filing-type>TA-2/A</filing-type>
+        <film-number>23995170</film-number>
+        <form-name>Annual disclosure filing made by all bank and non-bank Transfer Agents</form-name>
+        <size>5 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-23-000010</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528623000010/0000735286-23-000010-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-06-06 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-23-000010  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 5 KB</summary>
+      <title>TA-2/A [Amend]  - Annual disclosure filing made by all bank and non-bank Transfer Agents</title>
+      <updated>2023-06-06T10:40:59-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-23-000008</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-05-08</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528623000008/0000735286-23-000008-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>23948366</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>22 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-23-000008</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528623000008/0000735286-23-000008-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-05-08 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-23-000008  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 22 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2023-05-23T14:22:37-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-2" />
+      <content type="text/xml">
+        <accession-number>0000735286-23-000006</accession-number>
+        <act>34</act>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-03-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528623000006/0000735286-23-000006-index.htm</filing-href>
+        <filing-type>TA-2</filing-type>
+        <film-number>23787432</film-number>
+        <form-name>Annual disclosure filing made by all bank and non-bank Transfer Agents</form-name>
+        <size>5 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-23-000006</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528623000006/0000735286-23-000006-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-03-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-23-000006  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 5 KB</summary>
+      <title>TA-2  - Annual disclosure filing made by all bank and non-bank Transfer Agents</title>
+      <updated>2023-03-31T16:02:39-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-23-000002</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-01-03</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528623000002/0000735286-23-000002-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>23523310</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>21 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-23-000002</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528623000002/0000735286-23-000002-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-01-03 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-23-000002  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 21 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2023-01-11T14:11:10-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-2" />
+      <content type="text/xml">
+        <accession-number>0000735286-22-000005</accession-number>
+        <act>34</act>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2022-03-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528622000005/0000735286-22-000005-index.htm</filing-href>
+        <filing-type>TA-2</filing-type>
+        <film-number>22792143</film-number>
+        <form-name>Annual disclosure filing made by all bank and non-bank Transfer Agents</form-name>
+        <size>5 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-22-000005</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528622000005/0000735286-22-000005-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2022-03-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-22-000005  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 5 KB</summary>
+      <title>TA-2  - Annual disclosure filing made by all bank and non-bank Transfer Agents</title>
+      <updated>2022-03-31T15:44:16-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-21-000014</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2021-11-22</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528621000014/0000735286-21-000014-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>211460600</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>18 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-21-000014</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528621000014/0000735286-21-000014-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2021-11-22 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-21-000014  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 18 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2021-11-30T17:43:34-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-21-000012</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2021-09-08</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528621000012/0000735286-21-000012-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>211253443</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>17 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-21-000012</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528621000012/0000735286-21-000012-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2021-09-08 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-21-000012  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 17 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2021-09-14T17:55:38-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-1/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-21-000010</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2021-07-23</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528621000010/0000735286-21-000010-index.htm</filing-href>
+        <filing-type>TA-1/A</filing-type>
+        <film-number>211132280</film-number>
+        <form-name>Registration of Transfer Agent</form-name>
+        <size>17 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-21-000010</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528621000010/0000735286-21-000010-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2021-07-23 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-21-000010  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 17 KB</summary>
+      <title>TA-1/A [Amend]  - Registration of Transfer Agent</title>
+      <updated>2021-07-30T15:45:15-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-2/A" />
+      <content type="text/xml">
+        <accession-number>0000735286-21-000008</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2021-03-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528621000008/0000735286-21-000008-index.htm</filing-href>
+        <filing-type>TA-2/A</filing-type>
+        <film-number>21793448</film-number>
+        <form-name>Annual disclosure filing made by all bank and non-bank Transfer Agents</form-name>
+        <size>6 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-21-000008</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528621000008/0000735286-21-000008-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2021-03-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-21-000008  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 6 KB</summary>
+      <title>TA-2/A [Amend]  - Annual disclosure filing made by all bank and non-bank Transfer Agents</title>
+      <updated>2021-03-31T16:14:00-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="TA-2" />
+      <content type="text/xml">
+        <accession-number>0000735286-21-000005</accession-number>
+        <act>34</act>
+        <file-number>084-00772</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=084-00772&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2021-03-25</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/735286/000073528621000005/0000735286-21-000005-index.htm</filing-href>
+        <filing-type>TA-2</filing-type>
+        <film-number>21773490</film-number>
+        <form-name>Annual disclosure filing made by all bank and non-bank Transfer Agents</form-name>
+        <size>6 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000735286-21-000005</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/735286/000073528621000005/0000735286-21-000005-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2021-03-25 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000735286-21-000005  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 6 KB</summary>
+      <title>TA-2  - Annual disclosure filing made by all bank and non-bank Transfer Agents</title>
+      <updated>2021-03-25T17:12:02-04:00</updated>
+    </entry>
+    <id>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000735286</id>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;company=vanguard+group&amp;owner=include&amp;start=0&amp;count=40" rel="alternate" type="text/html" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;company=vanguard+group&amp;owner=include&amp;start=0&amp;count=40&amp;output=atom" rel="self" type="application/atom+xml" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000735286&amp;type=&amp;datea=&amp;dateb=&amp;owner=include&amp;count=40&amp;output=atom&amp;start=40" rel="next" type="application/atom+xml" />
+    <title>VANGUARD GROUP INC (0000735286)</title>
+    <updated>2026-12-02T23:35:55-05:00</updated>
+</feed>

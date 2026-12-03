@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edgarSubmission xmlns="http://www.sec.gov/edgar/thirteenffiler" xmlns:com="http://www.sec.gov/edgar/common">
+  <schemaVersion>X0202</schemaVersion>
+  <headerData>
+    <submissionType>13F-HR/A</submissionType>
+    <filerInfo>
+      <liveTestFlag>LIVE</liveTestFlag>
+      <flags>
+        <confirmingCopyFlag>false</confirmingCopyFlag>
+        <returnCopyFlag>true</returnCopyFlag>
+        <overrideInternetFlag>false</overrideInternetFlag>
+      </flags>
+      <filer>
+        <credentials>
+          <cik>0000853758</cik>
+          <ccc>XXXXXXXX</ccc>
+        </credentials>
+      </filer>
+      <periodOfReport>06-30-2026</periodOfReport>
+    </filerInfo>
+  </headerData>
+  <formData>
+    <coverPage>
+      <reportCalendarOrQuarter>06-30-2026</reportCalendarOrQuarter>
+      <isAmendment>true</isAmendment>
+      <amendmentNo>1</amendmentNo>
+      <amendmentInfo>
+        <amendmentType>RESTATEMENT</amendmentType>
+      </amendmentInfo>
+      <filingManager>
+        <name>MERCER GLOBAL ADVISORS INC /ADV</name>
+        <address>
+          <com:street1>1200 17TH STREET</com:street1>
+          <com:street2>SUITE 2000</com:street2>
+          <com:city>DENVER</com:city>
+          <com:stateOrCountry>CO</com:stateOrCountry>
+          <com:zipCode>80202</com:zipCode>
+        </address>
+      </filingManager>
+      <reportType>13F HOLDINGS REPORT</reportType>
+      <form13FFileNumber>028-19468</form13FFileNumber>
+      <provideInfoForInstruction5>Y</provideInfoForInstruction5>
+      <additionalInformation>This Amendment (No. 1) restates the Form 13F Information Table for the quarter ended June 30, 2026 in its entirety. The restatement adds holdings of two affiliated entities, Singer Burke Zimmer &amp; Kogan, LLP, and Long Run Wealth Advisors, LLC, that were inadvertently omitted from the original Form 13F filed on August 11, 2026. </additionalInformation>
+    </coverPage>
+    <signatureBlock>
+      <name>Spencer Ferguson</name>
+      <title>Dir, Business Intelligence</title>
+      <phone>5403230903</phone>
+      <signature>Spencer Ferguson</signature>
+      <city>Midlothian</city>
+      <stateOrCountry>VA</stateOrCountry>
+      <signatureDate>08-19-2026</signatureDate>
+    </signatureBlock>
+    <summaryPage>
+      <otherIncludedManagersCount>0</otherIncludedManagersCount>
+      <tableEntryTotal>3717</tableEntryTotal>
+      <tableValueTotal>80931989213</tableValueTotal>
+      <isConfidentialOmitted>false</isConfidentialOmitted>
+    </summaryPage>
+  </formData>
+</edgarSubmission>

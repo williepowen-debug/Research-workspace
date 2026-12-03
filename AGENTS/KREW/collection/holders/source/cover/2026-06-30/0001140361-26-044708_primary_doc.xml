@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edgarSubmission xmlns="http://www.sec.gov/edgar/thirteenffiler" xmlns:com="http://www.sec.gov/edgar/common">
+  <schemaVersion>X0202</schemaVersion>
+  <headerData>
+    <submissionType>13F-HR/A</submissionType>
+    <filerInfo>
+      <liveTestFlag>LIVE</liveTestFlag>
+      <flags>
+        <confirmingCopyFlag>false</confirmingCopyFlag>
+        <returnCopyFlag>false</returnCopyFlag>
+        <overrideInternetFlag>false</overrideInternetFlag>
+      </flags>
+      <filer>
+        <credentials>
+          <cik>0001000275</cik>
+          <ccc>XXXXXXXX</ccc>
+        </credentials>
+      </filer>
+      <periodOfReport>06-30-2026</periodOfReport>
+    </filerInfo>
+  </headerData>
+  <formData>
+    <coverPage>
+      <reportCalendarOrQuarter>06-30-2026</reportCalendarOrQuarter>
+      <isAmendment>true</isAmendment>
+      <amendmentNo>2</amendmentNo>
+      <amendmentInfo>
+        <amendmentType>RESTATEMENT</amendmentType>
+      </amendmentInfo>
+      <filingManager>
+        <name>ROYAL BANK OF CANADA</name>
+        <address>
+          <com:street1>ROYAL BANK PLAZA</com:street1>
+          <com:street2>200 BAY STREET</com:street2>
+          <com:city>TORONTO</com:city>
+          <com:stateOrCountry>A6</com:stateOrCountry>
+          <com:zipCode>M5J 2J5</com:zipCode>
+        </address>
+      </filingManager>
+      <reportType>13F HOLDINGS REPORT</reportType>
+      <form13FFileNumber>028-11396</form13FFileNumber>
+      <provideInfoForInstruction>N</provideInfoForInstruction>
+    </coverPage>
+    <signatureBlock>
+      <name>Terry Fallon</name>
+      <title>MD, Head of Regulatory Services</title>
+      <phone>44207-653-4000</phone>
+      <signature>/s/ Terry Fallon</signature>
+      <city>London</city>
+      <stateOrCountry>X0</stateOrCountry>
+      <signatureDate>11-18-2026</signatureDate>
+    </signatureBlock>
+    <summaryPage>
+      <otherIncludedManagersCount>20</otherIncludedManagersCount>
+      <tableEntryTotal>26635</tableEntryTotal>
+      <tableValueTotal>671602663000</tableValueTotal>
+      <isConfidentialOmitted>false</isConfidentialOmitted>
+      <otherManagers2Info>
+        <otherManager2>
+          <sequenceNumber>1</sequenceNumber>
+          <otherManager>
+            <cik>0001508208</cik>
+            <form13FFileNumber>028-14116</form13FFileNumber>
+            <name>RBC Global Asset Management Inc.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>2</sequenceNumber>
+          <otherManager>
+            <cik>0001316278</cik>
+            <form13FFileNumber>028-11273</form13FFileNumber>
+            <name>RBC CMA LTD.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>3</sequenceNumber>
+          <otherManager>
+            <cik>0000050916</cik>
+            <form13FFileNumber>028-04069</form13FFileNumber>
+            <name>RBC Capital Markets, LLC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>4</sequenceNumber>
+          <otherManager>
+            <cik>0001179454</cik>
+            <form13FFileNumber>028-10228</form13FFileNumber>
+            <name>RBC Global Asset Management (U.S.) Inc.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>5</sequenceNumber>
+          <otherManager>
+            <cik>0001317808</cik>
+            <form13FFileNumber>028-11322</form13FFileNumber>
+            <name>RBC Dominion Securities Inc.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>7</sequenceNumber>
+          <otherManager>
+            <cik>0001317823</cik>
+            <form13FFileNumber>028-11271</form13FFileNumber>
+            <name>RBC Phillips, Hager &amp; North Investment Counsel Inc.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>8</sequenceNumber>
+          <otherManager>
+            <cik>0001332123</cik>
+            <form13FFileNumber>028-11454</form13FFileNumber>
+            <name>RBC Private Counsel (USA) Inc.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>9</sequenceNumber>
+          <otherManager>
+            <cik>0001082817</cik>
+            <form13FFileNumber>028-11393</form13FFileNumber>
+            <name>ROYAL TRUST CORP OF CANADA/</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>11</sequenceNumber>
+          <otherManager>
+            <cik>0001368871</cik>
+            <form13FFileNumber>028-13008</form13FFileNumber>
+            <name>RBC TRUSTEES (Jersey) LTD</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>15</sequenceNumber>
+          <otherManager>
+            <cik>0001483254</cik>
+            <form13FFileNumber>028-13779</form13FFileNumber>
+            <name>RBC Trust Co (Delaware) Ltd</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>16</sequenceNumber>
+          <otherManager>
+            <cik>0001628493</cik>
+            <form13FFileNumber>028-16409</form13FFileNumber>
+            <name>RBC GLOBAL ASSET MANAGEMENT (UK) Ltd</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>18</sequenceNumber>
+          <otherManager>
+            <cik>0001409526</cik>
+            <form13FFileNumber>028-12564</form13FFileNumber>
+            <name>Royal Bank of Canada (Channel Islands) Ltd</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>19</sequenceNumber>
+          <otherManager>
+            <cik>0000275216</cik>
+            <form13FFileNumber>028-04805</form13FFileNumber>
+            <name>CITY NATIONAL BANK</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>21</sequenceNumber>
+          <otherManager>
+            <cik>0001009289</cik>
+            <form13FFileNumber>028-05392</form13FFileNumber>
+            <name>RBC Rochdale, LLC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>25</sequenceNumber>
+          <otherManager>
+            <cik>0001456584</cik>
+            <form13FFileNumber>028-13471</form13FFileNumber>
+            <name>RBC Trust Co (International) Ltd</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>29</sequenceNumber>
+          <otherManager>
+            <cik>0001666157</cik>
+            <form13FFileNumber>028-17163</form13FFileNumber>
+            <name>RBC Dominion Securities Global Ltd</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>31</sequenceNumber>
+          <otherManager>
+            <cik>0001407543</cik>
+            <form13FFileNumber>028-13411</form13FFileNumber>
+            <name>ENVESTNET ASSET MANAGEMENT INC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>32</sequenceNumber>
+          <otherManager>
+            <cik>0001582681</cik>
+            <form13FFileNumber>028-20231</form13FFileNumber>
+            <name>Alaska Permanent Fund Corp</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>33</sequenceNumber>
+          <otherManager>
+            <cik>0001954243</cik>
+            <form13FFileNumber>028-22689</form13FFileNumber>
+            <name>RBC Europe Ltd</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>34</sequenceNumber>
+          <otherManager>
+            <cik>0001954056</cik>
+            <form13FFileNumber>028-22683</form13FFileNumber>
+            <name>BREWIN DOLPHIN WEALTH MANAGEMENT LTD</name>
+          </otherManager>
+        </otherManager2>
+      </otherManagers2Info>
+    </summaryPage>
+  </formData>
+</edgarSubmission>

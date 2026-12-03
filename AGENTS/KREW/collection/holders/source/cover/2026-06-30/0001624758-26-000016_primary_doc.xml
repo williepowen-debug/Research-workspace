@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edgarSubmission xmlns="http://www.sec.gov/edgar/thirteenffiler" xmlns:com="http://www.sec.gov/edgar/common">
+  <schemaVersion>X0202</schemaVersion>
+  <headerData>
+    <submissionType>13F-HR/A</submissionType>
+    <filerInfo>
+      <liveTestFlag>LIVE</liveTestFlag>
+      <flags>
+        <confirmingCopyFlag>false</confirmingCopyFlag>
+        <returnCopyFlag>false</returnCopyFlag>
+        <overrideInternetFlag>false</overrideInternetFlag>
+      </flags>
+      <filer>
+        <credentials>
+          <cik>0001624758</cik>
+          <ccc>XXXXXXXX</ccc>
+        </credentials>
+      </filer>
+      <periodOfReport>06-30-2026</periodOfReport>
+    </filerInfo>
+  </headerData>
+  <formData>
+    <coverPage>
+      <reportCalendarOrQuarter>06-30-2026</reportCalendarOrQuarter>
+      <isAmendment>true</isAmendment>
+      <amendmentNo>1</amendmentNo>
+      <amendmentInfo>
+        <amendmentType>RESTATEMENT</amendmentType>
+      </amendmentInfo>
+      <filingManager>
+        <name>Capital Analysts, LLC</name>
+        <address>
+          <com:street1>601 OFFICE CENTER DRIVE</com:street1>
+          <com:street2>SUITE 300</com:street2>
+          <com:city>FORT WASHINGTON</com:city>
+          <com:stateOrCountry>PA</com:stateOrCountry>
+          <com:zipCode>19034</com:zipCode>
+        </address>
+      </filingManager>
+      <reportType>13F HOLDINGS REPORT</reportType>
+      <form13FFileNumber>028-16292</form13FFileNumber>
+      <crdNumber>000162200</crdNumber>
+      <secFileNumber>801-74614</secFileNumber>
+      <provideInfoForInstruction>Y</provideInfoForInstruction>
+      <additionalInformation>This quarterly filing is being amended to correct a formatting error in market values. Specifically, market values were rounded to the nearest thousand in the initial filing. Market values have been rounded to the nearest dollar for this restatement.</additionalInformation>
+    </coverPage>
+    <signatureBlock>
+      <name>Valerie Widhson</name>
+      <title>Director, RIA Compliance</title>
+      <phone>215-881-4504</phone>
+      <signature>Valerie Widhson</signature>
+      <city>Fort Washington</city>
+      <stateOrCountry>PA</stateOrCountry>
+      <signatureDate>11-12-2026</signatureDate>
+    </signatureBlock>
+    <summaryPage>
+      <otherIncludedManagersCount>1</otherIncludedManagersCount>
+      <tableEntryTotal>2319</tableEntryTotal>
+      <tableValueTotal>4339916580</tableValueTotal>
+      <isConfidentialOmitted>false</isConfidentialOmitted>
+      <otherManagers2Info>
+        <otherManager2>
+          <sequenceNumber>1</sequenceNumber>
+          <otherManager>
+            <cik>0000059546</cik>
+            <form13FFileNumber>028-21251</form13FFileNumber>
+            <crdNumber>000000519</crdNumber>
+            <secFileNumber>801-14059</secFileNumber>
+            <name>LINCOLN INVESTMENT PLANNING, LLC</name>
+          </otherManager>
+        </otherManager2>
+      </otherManagers2Info>
+    </summaryPage>
+  </formData>
+</edgarSubmission>

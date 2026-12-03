@@ -1,0 +1,1341 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+  <feed xmlns="http://www.w3.org/2005/Atom">
+    <author>
+      <email>webmaster@sec.gov</email>
+      <name>Webmaster</name>
+    </author>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>CAMP HILL</city>
+              <phone>717-761-2633</phone>
+              <state>PA</state>
+              <street1>30 HUNTER LANE</street1>
+              <zip>17011</zip>
+            </address>
+            <address type="mailing">
+              <city>CAMP HILL</city>
+              <state>PA</state>
+              <street1>30 HUNTER LANE</street1>
+              <zip>17011</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001312431</cik>
+          <fiscal-year-end>0228</fiscal-year-end>
+          <irs-number>000000000</irs-number>
+          <name>State Street &amp; Hill Road-Gerard, Ohio, LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>PA</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001312431</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001312431&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001312431, &lt;strong&gt;State:&lt;/strong&gt; PA</summary>
+      <title>State Street &amp; Hill Road-Gerard, Ohio, LLC</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business" />
+            <address type="mailing" />
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001281875</cik>
+          <irs-number>232446105</irs-number>
+          <name>STATE STREET ASSOCIATES INC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state-of-incorporation>MA</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001281875</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001281875&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001281875</summary>
+      <title>STATE STREET ASSOCIATES INC</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business" />
+            <address type="mailing">
+              <city>KENNETT SQ</city>
+              <state>PA</state>
+              <street1>101 EAST STATE ST</street1>
+              <zip>19348</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001281525</cik>
+          <fiscal-year-end>0930</fiscal-year-end>
+          <irs-number>232799332</irs-number>
+          <name>STATE STREET ASSOCIATES LP</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state-of-incorporation>PA</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001281525</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001281525&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001281525</summary>
+      <title>STATE STREET ASSOCIATES LP</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>BOSTON</city>
+              <phone>617-664-5273</phone>
+              <state>MA</state>
+              <street1>1 CONGRESS STREET, SUITE 1</street1>
+              <zip>02114</zip>
+            </address>
+            <address type="mailing">
+              <city>BOSTON</city>
+              <state>MA</state>
+              <street1>1 CONGRESS STREET, SUITE 1</street1>
+              <zip>02114</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0000093748</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>041867445</irs-number>
+          <name>STATE STREET BANK &amp; TRUST CO</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>MA</state>
+          <state-of-incorporation>MA</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000093748</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000093748&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000093748, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>STATE STREET BANK &amp; TRUST CO</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>Boston</city>
+              <phone>617 664 4360</phone>
+              <state>MA</state>
+              <street1>1 Lincoln Street</street1>
+              <street2>5th Floor</street2>
+              <zip>02111</zip>
+            </address>
+            <address type="mailing">
+              <city>Boston</city>
+              <state>MA</state>
+              <street1>1 Lincoln Street</street1>
+              <street2>5th Floor</street2>
+              <zip>02111</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001528143</cik>
+          <name>State Street Bank &amp; Trust Co</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001528143</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001528143&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001528143, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>State Street Bank &amp; Trust Co</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>BOSTON</city>
+              <phone>6176543523</phone>
+              <state>MA</state>
+              <street1>225 FRANKLIN ST</street1>
+              <zip>02110</zip>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0000351938</cik>
+          <irs-number>000000000</irs-number>
+          <name>STATE STREET BANK &amp; TRUST CO                            /MSD</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000351938</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000351938&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000351938, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>STATE STREET BANK &amp; TRUST CO                            /MSD</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>NORTH QUINCY</city>
+              <phone>617-662-5000</phone>
+              <state>MA</state>
+              <street1>1776 HERITAGE DRIVE</street1>
+              <street2>JOHN ADAMS BUILDING</street2>
+              <zip>02171</zip>
+            </address>
+            <address type="mailing">
+              <city>NORTH QUINCY</city>
+              <state>MA</state>
+              <street1>1776 HERITAGE DRIVE</street1>
+              <street2>JOHN ADAMS BUILDING</street2>
+              <zip>02171</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0000839287</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <formerly-names>&lt;name&gt;STATE STREET BANK &amp;amp; TRUST CO                            /TA&lt;/name&gt;&lt;last_date&gt;Wed Mar 30 2022 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <irs-number>043086138</irs-number>
+          <name>STATE STREET BANK &amp; TRUST CO /TA</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>MA</state>
+          <state-of-incorporation>MA</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000839287</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000839287&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000839287, &lt;strong&gt;State:&lt;/strong&gt; MA&lt;br /&gt;formerly: STATE STREET BANK &amp;amp; TRUST CO                            /TA (filings through Wed Mar 30 2022 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>STATE STREET BANK &amp; TRUST CO /TA</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>BOSTON</city>
+              <phone>617-664-8797</phone>
+              <state>MA</state>
+              <street1>1 Lincoln Street</street1>
+              <zip>02111</zip>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0000823722</cik>
+          <irs-number>000000000</irs-number>
+          <name>STATE STREET BANK &amp; TRUST CO /G-FIN</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000823722</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000823722&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000823722, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>STATE STREET BANK &amp; TRUST CO /G-FIN</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>BOSTON</city>
+              <phone>8005310368</phone>
+              <state>MA</state>
+              <street1>2 INTERNATIONAL PLACE</street1>
+              <street2>4TH FL</street2>
+              <zip>02110</zip>
+            </address>
+            <address type="mailing">
+              <city>BOSTON</city>
+              <state>MA</state>
+              <street1>2 INTERNATIONAL PLACE</street1>
+              <street2>4TH FL</street2>
+              <zip>02110</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001006319</cik>
+          <irs-number>066288868</irs-number>
+          <name>STATE STREET BANK &amp; TRUST CO /MA</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001006319</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001006319&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001006319, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>STATE STREET BANK &amp; TRUST CO /MA</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>CHICAGO</city>
+              <phone>617-985-7940</phone>
+              <state>IL</state>
+              <street1>WEST AM, 10 SOUTH WACKER DR</street1>
+              <street2>SUITE 2960</street2>
+              <zip>60606</zip>
+            </address>
+            <address type="mailing">
+              <city>CHICAGO</city>
+              <state>IL</state>
+              <street1>WEST AM, 10 SOUTH WACKER DR</street1>
+              <street2>SUITE 2960</street2>
+              <zip>60606</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001303327</cik>
+          <irs-number>136692740</irs-number>
+          <name>State Street Bank &amp; Trust Co as Trustee for the Northrop Grumman Corp Master Trust</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>IL</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001303327</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001303327&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001303327, &lt;strong&gt;State:&lt;/strong&gt; IL</summary>
+      <title>State Street Bank &amp; Trust Co as Trustee for the Northrop Grumman Corp Master Trust</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>HARTFORD</city>
+              <phone>6176621703</phone>
+              <state>CT</state>
+              <street1>STAE STREET BANK &amp; TRUST CO OF CT</street1>
+              <street2>750 MAIN STREET, SUITE 1114</street2>
+              <zip>06103</zip>
+            </address>
+            <address type="mailing">
+              <city>HARTFORD</city>
+              <state>CT</state>
+              <street1>STAE STREET BANK &amp; TRUST CO OF CT</street1>
+              <street2>750 MAIN STREET, SUITE 1114</street2>
+              <zip>06103</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001097105</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>061304336</irs-number>
+          <name>STATE STREET BANK &amp; TRUST CO CT AS OWN TR FOR BASIN ELECTRIC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>CT</state>
+          <state-of-incorporation>CT</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001097105</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001097105&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001097105, &lt;strong&gt;State:&lt;/strong&gt; CT</summary>
+      <title>STATE STREET BANK &amp; TRUST CO CT AS OWN TR FOR BASIN ELECTRIC</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <phone>617 662 2976</phone>
+            </address>
+            <address type="mailing">
+              <city>BOSTON</city>
+              <state>MA</state>
+              <street1>ATTN: FUND ADMIN</street1>
+              <street2>2 AVENUE DE LAFAYETTE, 4TH FLOOR</street2>
+              <zip>02111</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001410368</cik>
+          <irs-number>000113132</irs-number>
+          <name>State Street Bank &amp; Trust CO Fund Admin Dept.</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001410368</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001410368&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001410368</summary>
+      <title>State Street Bank &amp; Trust CO Fund Admin Dept.</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>NEW YORK</city>
+              <phone>2126123442</phone>
+              <state>NY</state>
+              <street1>61 BROADWAY</street1>
+              <zip>10006</zip>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001145958</cik>
+          <irs-number>000000000</irs-number>
+          <name>STATE STREET BANK &amp; TRUST CO NA NY</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001145958</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001145958&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001145958, &lt;strong&gt;State:&lt;/strong&gt; NY</summary>
+      <title>STATE STREET BANK &amp; TRUST CO NA NY</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>LOS ANGELES</city>
+              <phone>2133627399</phone>
+              <state>CA</state>
+              <street1>633 WEST FIFTH STREET, 12TH FLOOR</street1>
+              <zip>90071-2005</zip>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001145960</cik>
+          <name>STATE STREET BANK &amp; TRUST CO OF CALIFORNIA NA</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>CA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001145960</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001145960&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001145960, &lt;strong&gt;State:&lt;/strong&gt; CA</summary>
+      <title>STATE STREET BANK &amp; TRUST CO OF CALIFORNIA NA</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>HARTFORD</city>
+              <phone>617-662-1377</phone>
+              <state>CT</state>
+              <street1>255 ASYLUM STREET</street1>
+              <zip>06103</zip>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001179132</cik>
+          <name>STATE STREET BANK &amp; TRUST CO OF CONNECTICUT NA</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>CT</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001179132</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001179132&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001179132, &lt;strong&gt;State:&lt;/strong&gt; CT</summary>
+      <title>STATE STREET BANK &amp; TRUST CO OF CONNECTICUT NA</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>BOSTON</city>
+              <state>MA</state>
+              <street1>225 FRANKLIN ST</street1>
+              <zip>02110</zip>
+            </address>
+            <address type="mailing">
+              <city>BOSTON</city>
+              <state>MA</state>
+              <street1>225 FRANKLIN ST</street1>
+              <zip>02110</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001327241</cik>
+          <irs-number>000000000</irs-number>
+          <name>State Street Bank &amp; Trust Co/MA</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>MA</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001327241</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001327241&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001327241, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>State Street Bank &amp; Trust Co/MA</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>PARIS</city>
+              <phone>(33)(1)5375-8080</phone>
+              <state>I0</state>
+              <street1>21/25 RUE BALZAC</street1>
+              <zip>75008</zip>
+            </address>
+            <address type="mailing">
+              <city>PARIS</city>
+              <state>I0</state>
+              <street1>21/25 RUE BALZAC</street1>
+              <zip>75008</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001324604</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>000000000</irs-number>
+          <name>State Street Banque, SA</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>I0</state>
+          <state-of-incorporation>I0</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001324604</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001324604&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001324604, &lt;strong&gt;State:&lt;/strong&gt; I0</summary>
+      <title>State Street Banque, SA</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>BOSTON</city>
+              <phone>6173577800</phone>
+              <state>MA</state>
+              <street1>ONE FINANCIAL CTR</street1>
+              <street2>RM 3800</street2>
+              <zip>02111</zip>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0000727101</cik>
+          <fiscal-year-end>0930</fiscal-year-end>
+          <formerly-names>&lt;name&gt;STATE STREET CAPITAL TRUST&lt;/name&gt;&lt;last_date&gt;Fri May 27 1994 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <irs-number>046171663</irs-number>
+          <name>STATE STREET RESEARCH CAPITAL TRUST</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>MA</state>
+          <state-of-incorporation>MA</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000727101</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000727101&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000727101, &lt;strong&gt;State:&lt;/strong&gt; MA&lt;br /&gt;formerly: STATE STREET CAPITAL TRUST (filings through Fri May 27 1994 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>STATE STREET RESEARCH CAPITAL TRUST</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>NEW YORK</city>
+              <phone>2126123425</phone>
+              <state>NY</state>
+              <street1>C/O STATE STREET BANK &amp; TRUST CO</street1>
+              <street2>61 BROADWAY</street2>
+              <zip>10006</zip>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001058978</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <name>STATE STREET CAPITAL TRUST I</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>NY</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001058978</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001058978&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001058978, &lt;strong&gt;State:&lt;/strong&gt; NY</summary>
+      <title>STATE STREET CAPITAL TRUST I</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>WILMINGTON</city>
+              <phone>2126123425</phone>
+              <state>DE</state>
+              <street1>C/O BANK ONE DELAWARE INC</street1>
+              <street2>201 N WALNUT ST</street2>
+              <zip>19801</zip>
+            </address>
+            <address type="mailing">
+              <city>WILMINGTON</city>
+              <state>DE</state>
+              <street1>C/O BANK ONE DELAWARE INC</street1>
+              <street2>201 N WALNUT ST</street2>
+              <zip>19801</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001058979</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>137147835</irs-number>
+          <name>STATE STREET CAPITAL TRUST II</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <sic>6022</sic>
+          <state>DE</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001058979</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001058979&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001058979, &lt;strong&gt;State:&lt;/strong&gt; DE&lt;br /&gt;&lt;strong&gt;SIC:&lt;/strong&gt; STATE COMMERCIAL BANKS</summary>
+      <title>STATE STREET CAPITAL TRUST II</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>WILMINGTON</city>
+              <phone>2126123425</phone>
+              <state>DE</state>
+              <street1>C/O BANK ONE DELAWARE INC</street1>
+              <street2>201 N WALNUT ST</street2>
+              <zip>19801</zip>
+            </address>
+            <address type="mailing">
+              <city>WILMINGTON</city>
+              <state>DE</state>
+              <street1>C/O BANK ONE DELAWARE INC</street1>
+              <street2>201 N WALNUT ST</street2>
+              <zip>19801</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001058657</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>137147836</irs-number>
+          <name>STATE STREET CAPITAL TRUST III</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <sic>6022</sic>
+          <state>DE</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001058657</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001058657&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001058657, &lt;strong&gt;State:&lt;/strong&gt; DE&lt;br /&gt;&lt;strong&gt;SIC:&lt;/strong&gt; STATE COMMERCIAL BANKS</summary>
+      <title>STATE STREET CAPITAL TRUST III</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>WILMINGTON</city>
+              <phone>2126123425</phone>
+              <state>DE</state>
+              <street1>C/O BANK ONE DELAWARE INC</street1>
+              <street2>3 CHRISTIANA CENTER, 201 N. WALNUT ST</street2>
+              <zip>19801</zip>
+            </address>
+            <address type="mailing">
+              <city>WILMINGTON</city>
+              <state>DE</state>
+              <street1>C/O BANK ONE DELAWARE INC</street1>
+              <street2>201 N WALNUT ST</street2>
+              <zip>19801</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001111546</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>000000000</irs-number>
+          <name>STATE STREET CAPITAL TRUST IV</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>DE</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001111546</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001111546&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001111546, &lt;strong&gt;State:&lt;/strong&gt; DE</summary>
+      <title>STATE STREET CAPITAL TRUST IV</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>NEW YORK</city>
+              <phone>617-786-3000</phone>
+              <state>NY</state>
+              <street1>TWO WORLD FINANCIAL CENTER</street1>
+              <street2>225 LIBERTY STREET</street2>
+              <zip>10281</zip>
+            </address>
+            <address type="mailing">
+              <city>NEW YORK</city>
+              <state>NY</state>
+              <street1>TWO WORLD FINANCIAL CENTER</street1>
+              <street2>225 LIBERTY STREET</street2>
+              <zip>10281</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001458242</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>266815721</irs-number>
+          <name>State Street Capital Trust V</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>NY</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001458242</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001458242&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001458242, &lt;strong&gt;State:&lt;/strong&gt; NY</summary>
+      <title>State Street Capital Trust V</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>NEW YORK</city>
+              <phone>617-786-3000</phone>
+              <state>NY</state>
+              <street1>TWO WORLD FINANCIAL CENTER</street1>
+              <street2>225 LIBERTY STREET</street2>
+              <zip>10281</zip>
+            </address>
+            <address type="mailing">
+              <city>NEW YORK</city>
+              <state>NY</state>
+              <street1>TWO WORLD FINANCIAL CENTER</street1>
+              <street2>225 LIBERTY STREET</street2>
+              <zip>10281</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001458241</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>266815740</irs-number>
+          <name>State Street Capital Trust VI</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>NY</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001458241</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001458241&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001458241, &lt;strong&gt;State:&lt;/strong&gt; NY</summary>
+      <title>State Street Capital Trust VI</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>DENVER</city>
+              <phone>6465462681</phone>
+              <state>CO</state>
+              <street1>1144 15TH STREET</street1>
+              <zip>80202</zip>
+            </address>
+            <address type="mailing">
+              <city>DENVER</city>
+              <state>CO</state>
+              <street1>1144 15TH STREET</street1>
+              <zip>80202</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0002108037</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>413509076</irs-number>
+          <name>State Street Digital Ltd</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>CO</state>
+          <state-of-incorporation>CO</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0002108037</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002108037&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0002108037, &lt;strong&gt;State:&lt;/strong&gt; CO</summary>
+      <title>State Street Digital Ltd</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>BOSTON</city>
+              <phone>6174823920</phone>
+              <state>MA</state>
+              <street1>ONE FINANCIAL CTR</street1>
+              <zip>02111</zip>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0000766768</cik>
+          <fiscal-year-end>0930</fiscal-year-end>
+          <formerly-names>&lt;name&gt;STATE STREET EXCHANGE TRUST&lt;/name&gt;&lt;last_date&gt;Wed Feb 28 1996 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <irs-number>000000000</irs-number>
+          <name>STATE STREET RESEARCH EXCHANGE TRUST</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>MA</state>
+          <state-of-incorporation>MA</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000766768</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000766768&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000766768, &lt;strong&gt;State:&lt;/strong&gt; MA&lt;br /&gt;formerly: STATE STREET EXCHANGE TRUST (filings through Wed Feb 28 1996 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>STATE STREET RESEARCH EXCHANGE TRUST</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>BOSTON</city>
+              <phone>6174823920</phone>
+              <state>MA</state>
+              <street1>ONE FINANCIAL CTR</street1>
+              <street2>RM 3800</street2>
+              <zip>02111</zip>
+            </address>
+            <address type="mailing" />
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0000774202</cik>
+          <fiscal-year-end>0630</fiscal-year-end>
+          <name>STATE STREET FUND FOR FOUNDATIONS &amp; ENDOWMENTS</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <sic>0000</sic>
+          <state>MA</state>
+          <state-of-incorporation>MA</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000774202</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000774202&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000774202, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>STATE STREET FUND FOR FOUNDATIONS &amp; ENDOWMENTS</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>GRAND CAYMAN</city>
+              <phone>345-949-8066</phone>
+              <street1>C/O MAPLES CORPORATE SERVICES LIMITED</street1>
+              <street2>UGLAND HOUSE, P.O. BOX 309</street2>
+              <zip>KY1-1104</zip>
+            </address>
+            <address type="mailing">
+              <city>GRAND CAYMAN</city>
+              <street1>C/O MAPLES CORPORATE SERVICES LIMITED</street1>
+              <street2>UGLAND HOUSE, P.O. BOX 309</street2>
+              <zip>KY1-1104</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0002130288</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>000000000</irs-number>
+          <name>State Street Galaxy Onchain Liquidity Sweep Offshore Fund, Ltd.</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state-of-incorporation>E9</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0002130288</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002130288&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0002130288</summary>
+      <title>State Street Galaxy Onchain Liquidity Sweep Offshore Fund, Ltd.</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>BOSTON</city>
+              <phone>617-664-6800</phone>
+              <state>MA</state>
+              <street1>ONE CONGRESS STREET</street1>
+              <zip>02114</zip>
+            </address>
+            <address type="mailing">
+              <city>BOSTON</city>
+              <state>MA</state>
+              <street1>ONE CONGRESS STREET</street1>
+              <zip>02114</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0002130185</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>394970080</irs-number>
+          <name>State Street Galaxy Onchain Liquidity Sweep Onshore Fund, LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>MA</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0002130185</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002130185&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0002130185, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>State Street Galaxy Onchain Liquidity Sweep Onshore Fund, LLC</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>TOKYO</city>
+              <phone>(81)(3)5408-7390</phone>
+              <street1>TORANOMON HILLS MORI TOWER 25F</street1>
+              <street2>1-23-1 TORANOMON, MINATO-KU</street2>
+              <zip>105-6325</zip>
+            </address>
+            <address type="mailing">
+              <city>TOKYO</city>
+              <street1>TORANOMON HILLS MORI TOWER 25F</street1>
+              <street2>1-23-1 TORANOMON, MINATO-KU</street2>
+              <zip>105-6325</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001324600</cik>
+          <fiscal-year-end>0331</fiscal-year-end>
+          <irs-number>000000000</irs-number>
+          <name>State Street Global Advisors (Japan) Co., Ltd.</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state-of-incorporation>M0</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001324600</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001324600&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001324600</summary>
+      <title>State Street Global Advisors (Japan) Co., Ltd.</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>HONG KONG</city>
+              <phone>(852)2103-0288</phone>
+              <street1>68TH FLR, 2 INTERNATIONAL FINANCE CTR</street1>
+              <street2>8 FINANCE STREET, CENTRAL</street2>
+              <zip>999077</zip>
+            </address>
+            <address type="mailing">
+              <city>HONG KONG</city>
+              <street1>68TH FLR, 2 INTERNATIONAL FINANCE CTR</street1>
+              <street2>8 FINANCE STREET, CENTRAL</street2>
+              <zip>999077</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001324598</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>000000000</irs-number>
+          <name>State Street Global Advisors Asia LTD</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state-of-incorporation>F4</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001324598</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001324598&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001324598</summary>
+      <title>State Street Global Advisors Asia LTD</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>CENTRAL</city>
+              <phone>852 2103 0288</phone>
+              <state>K3</state>
+              <street1>68/F., TWO INTERNATIONAL FINANCE CENTRE</street1>
+              <street2>8 FINANCE STREET</street2>
+              <zip>00000</zip>
+            </address>
+            <address type="mailing">
+              <city>CENTRAL</city>
+              <state>K3</state>
+              <street1>68/F., TWO INTERNATIONAL FINANCE CENTRE</street1>
+              <street2>8 FINANCE STREET</street2>
+              <zip>00000</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001645838</cik>
+          <name>STATE STREET GLOBAL ADVISORS ASIA Ltd</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>K3</state>
+          <state-of-incorporation>K3</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001645838</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001645838&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001645838, &lt;strong&gt;State:&lt;/strong&gt; K3</summary>
+      <title>STATE STREET GLOBAL ADVISORS ASIA Ltd</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>BOSTON</city>
+              <phone>603 589-4068, X223</phone>
+              <state>MA</state>
+              <street1>ONE LINCOLN STREET</street1>
+              <zip>02111</zip>
+            </address>
+            <address type="mailing">
+              <city>NASHUA</city>
+              <state>NH</state>
+              <street1>20 TRAFALGAR SQUARE</street1>
+              <street2>SUITE 12</street2>
+              <zip>03063</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001409781</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>421704580</irs-number>
+          <name>State Street Global Advisors Capital Management Trust Company, LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>MA</state>
+          <state-of-incorporation>NH</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001409781</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001409781&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001409781, &lt;strong&gt;State:&lt;/strong&gt; MA</summary>
+      <title>State Street Global Advisors Capital Management Trust Company, LLC</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>DUBLIN 2</city>
+              <phone>011 353 1 637 8120</phone>
+              <street1>78 SIR JOHN ROGERSON&apos;S QUAY</street1>
+              <zip>D02 HD32</zip>
+            </address>
+            <address type="mailing">
+              <city>DUBLIN 2</city>
+              <street1>78 SIR JOHN ROGERSON&apos;S QUAY</street1>
+              <zip>D02 HD32</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001520010</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <formerly-names>&lt;name&gt;Bank of Ireland Asset Management Ltd&lt;/name&gt;&lt;last_date&gt;Wed Aug 10 2011 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;State Street Global Advisors Ireland Ltd&lt;/name&gt;&lt;last_date&gt;Mon Aug 16 2021 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <irs-number>000000000</irs-number>
+          <name>State Street Global Advisors Europe Ltd</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state-of-incorporation>L2</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001520010</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001520010&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001520010&lt;br /&gt;formerly: Bank of Ireland Asset Management Ltd (filings through Wed Aug 10 2011 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;State Street Global Advisors Ireland Ltd (filings through Mon Aug 16 2021 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>State Street Global Advisors Europe Ltd</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>PARIS LA DEFENSE</city>
+              <phone>330144454000</phone>
+              <state>I0</state>
+              <street1>DEFENSE PLAZA</street1>
+              <street2>23-25 RUE DELARIVIERE-LEFOULLON</street2>
+              <zip>92064</zip>
+            </address>
+            <address type="mailing">
+              <city>PARIS LA DEFENSE</city>
+              <state>I0</state>
+              <street1>DEFENSE PLAZA</street1>
+              <street2>23-25 RUE DELARIVIERE-LEFOULLON</street2>
+              <zip>92064</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001484069</cik>
+          <irs-number>000000000</irs-number>
+          <name>State Street Global Advisors France, S.A.</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>I0</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001484069</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001484069&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001484069, &lt;strong&gt;State:&lt;/strong&gt; I0</summary>
+      <title>State Street Global Advisors France, S.A.</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>BOSTON</city>
+              <phone>617-664-3619</phone>
+              <state>MA</state>
+              <street1>ONE CONGRESS STREET</street1>
+              <street2>1 IRON STREET</street2>
+              <zip>02114</zip>
+            </address>
+            <address type="mailing">
+              <city>BOSTON</city>
+              <state>MA</state>
+              <street1>ONE CONGRESS STREET</street1>
+              <street2>ONE LINCOLN STREET, 32ND FLOOR</street2>
+              <zip>02114</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0000885750</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <formerly-names>&lt;name&gt;STATE STREET GLOBAL MARKETS, LLC&lt;/name&gt;&lt;last_date&gt;Wed Mar 01 2017 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <irs-number>043464336</irs-number>
+          <name>STATE STREET GLOBAL ADVISORS FUNDS DISTRIBUTORS, LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>MA</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000885750</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000885750&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000885750, &lt;strong&gt;State:&lt;/strong&gt; MA&lt;br /&gt;formerly: STATE STREET GLOBAL MARKETS, LLC (filings through Wed Mar 01 2017 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>STATE STREET GLOBAL ADVISORS FUNDS DISTRIBUTORS, LLC</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>MUNCHEN</city>
+              <phone>(49)(89)558-78-400</phone>
+              <state>2M</state>
+              <street1>BRIENNER STRASSE 59</street1>
+              <zip>80333</zip>
+            </address>
+            <address type="mailing">
+              <city>MUNCHEN</city>
+              <state>2M</state>
+              <street1>BRIENNER STRASSE 59</street1>
+              <zip>80333</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001324597</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>000000000</irs-number>
+          <name>State Street Global Advisors GmbH</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>2M</state>
+          <state-of-incorporation>2M</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001324597</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001324597&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001324597, &lt;strong&gt;State:&lt;/strong&gt; 2M</summary>
+      <title>State Street Global Advisors GmbH</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>dublin, Ireland</city>
+              <phone>353-1-776-3000</phone>
+              <state>L2</state>
+              <street1>two park place</street1>
+              <street2>upper hatch Street, dublin 2</street2>
+              <zip>00000</zip>
+            </address>
+            <address type="mailing">
+              <city>dublin, Ireland</city>
+              <state>L2</state>
+              <street1>two park place</street1>
+              <street2>upper hatch Street, dublin 2</street2>
+              <zip>00000</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001701407</cik>
+          <name>State Street Global Advisors Ireland /ADV/</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>L2</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001701407</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001701407&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001701407, &lt;strong&gt;State:&lt;/strong&gt; L2</summary>
+      <title>State Street Global Advisors Ireland /ADV/</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>LONDON, ENGLAND</city>
+              <phone>(44)(20)7698-6000</phone>
+              <street1>20 CHURCHILL PLACE</street1>
+              <zip>E14 5HJ</zip>
+            </address>
+            <address type="mailing">
+              <city>LONDON, ENGLAND</city>
+              <street1>20 CHURCHILL PLACE</street1>
+              <zip>E14 5HJ</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001324602</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>000000000</irs-number>
+          <name>State Street Global Advisors LTD</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state-of-incorporation>X0</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001324602</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001324602&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001324602</summary>
+      <title>State Street Global Advisors LTD</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>MONTREAL</city>
+              <phone>(514) 282-2400</phone>
+              <street1>1981 MCGILL COLLEGE AVENUE</street1>
+              <street2>SUITE 500</street2>
+              <zip>H3A 3A8</zip>
+            </address>
+            <address type="mailing">
+              <city>MONTREAL</city>
+              <street1>1981 MCGILL COLLEGE AVENUE</street1>
+              <street2>SUITE 500</street2>
+              <zip>H3A 3A8</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001324601</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>000000000</irs-number>
+          <name>State Street Global Advisors Ltd.</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state-of-incorporation>A8</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001324601</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001324601&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001324601</summary>
+      <title>State Street Global Advisors Ltd.</title>
+      <updated>2026-12-02T23:35:54-05:00</updated>
+    </entry>
+    <id>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;company=state+street&amp;owner=include&amp;count=40</id>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;company=state+street&amp;owner=include&amp;count=40&amp;start=0&amp;output=atom" rel="self" type="application/atom+xml" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;company=state+street&amp;owner=include&amp;count=40&amp;start=0" rel="alternate" type="text/html" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;company=state+street&amp;owner=include&amp;count=40&amp;output=atom&amp;start=40" rel="next" type="application/atom+xml" />
+    <title>Company Search Feed</title>
+    <updated>2026-12-02T23:35:54-05:00</updated>
+</feed>

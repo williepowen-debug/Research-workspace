@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edgarSubmission xmlns="http://www.sec.gov/edgar/thirteenffiler" xmlns:com="http://www.sec.gov/edgar/common">
+  <schemaVersion>X0202</schemaVersion>
+  <headerData>
+    <submissionType>13F-HR/A</submissionType>
+    <filerInfo>
+      <liveTestFlag>LIVE</liveTestFlag>
+      <flags>
+        <confirmingCopyFlag>false</confirmingCopyFlag>
+        <returnCopyFlag>false</returnCopyFlag>
+        <overrideInternetFlag>false</overrideInternetFlag>
+      </flags>
+      <filer>
+        <credentials>
+          <cik>0002130487</cik>
+          <ccc>XXXXXXXX</ccc>
+        </credentials>
+      </filer>
+      <periodOfReport>09-30-2026</periodOfReport>
+    </filerInfo>
+  </headerData>
+  <formData>
+    <coverPage>
+      <reportCalendarOrQuarter>09-30-2026</reportCalendarOrQuarter>
+      <isAmendment>true</isAmendment>
+      <amendmentNo>1</amendmentNo>
+      <amendmentInfo>
+        <amendmentType>NEW HOLDINGS</amendmentType>
+      </amendmentInfo>
+      <filingManager>
+        <name>Militia Capital Management LLC</name>
+        <address>
+          <com:street1>500 W. 2ND STREET SUITE 1900</com:street1>
+          <com:city>AUSTIN</com:city>
+          <com:stateOrCountry>TX</com:stateOrCountry>
+          <com:zipCode>78701</com:zipCode>
+        </address>
+      </filingManager>
+      <reportType>13F HOLDINGS REPORT</reportType>
+      <form13FFileNumber>028-26906</form13FFileNumber>
+      <crdNumber>000335763</crdNumber>
+      <secFileNumber>801-132606</secFileNumber>
+      <provideInfoForInstruction>Y</provideInfoForInstruction>
+      <additionalInformation>This amendment has two changes: 1) It corrects an error in Item 286, where the cusip and name were wrong. 2) adds Item 315.</additionalInformation>
+    </coverPage>
+    <signatureBlock>
+      <name>Samuel Lee</name>
+      <title>Chief Compliance Officer</title>
+      <phone>512-910-4954</phone>
+      <signature>Samuel Lee</signature>
+      <city>Austin</city>
+      <stateOrCountry>TX</stateOrCountry>
+      <signatureDate>11-19-2026</signatureDate>
+    </signatureBlock>
+    <summaryPage>
+      <otherIncludedManagersCount>0</otherIncludedManagersCount>
+      <tableEntryTotal>315</tableEntryTotal>
+      <tableValueTotal>4065976855</tableValueTotal>
+    </summaryPage>
+  </formData>
+</edgarSubmission>

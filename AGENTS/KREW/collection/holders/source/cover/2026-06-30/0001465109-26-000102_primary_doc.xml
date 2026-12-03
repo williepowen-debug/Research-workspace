@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edgarSubmission xmlns="http://www.sec.gov/edgar/thirteenffiler" xmlns:ns1="http://www.sec.gov/edgar/common" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <schemaVersion>X0202</schemaVersion>
+  <headerData>
+    <submissionType>13F-HR/A</submissionType>
+    <filerInfo>
+      <liveTestFlag>LIVE</liveTestFlag>
+      <flags>
+        <confirmingCopyFlag>false</confirmingCopyFlag>
+        <returnCopyFlag>false</returnCopyFlag>
+        <overrideInternetFlag>false</overrideInternetFlag>
+      </flags>
+      <filer>
+        <credentials>
+          <cik>0001465109</cik>
+          <ccc>XXXXXXXX</ccc>
+        </credentials>
+      </filer>
+      <periodOfReport>06-30-2026</periodOfReport>
+    </filerInfo>
+  </headerData>
+  <formData>
+    <coverPage>
+      <reportCalendarOrQuarter>06-30-2026</reportCalendarOrQuarter>
+      <isAmendment>true</isAmendment>
+      <amendmentNo>1</amendmentNo>
+      <amendmentInfo>
+        <amendmentType>RESTATEMENT</amendmentType>
+      </amendmentInfo>
+      <filingManager>
+        <name> NEUBERGER BERMAN GROUP LLC</name>
+        <address>
+          <ns1:street1>1290 AVENUE OF THE AMERICAS</ns1:street1>
+          <ns1:city>NEW YORK</ns1:city>
+          <ns1:stateOrCountry>NY</ns1:stateOrCountry>
+          <ns1:zipCode>10104</ns1:zipCode>
+        </address>
+      </filingManager>
+      <reportType>13F HOLDINGS REPORT</reportType>
+      <form13FFileNumber>028-13573</form13FFileNumber>
+      <provideInfoForInstruction>N</provideInfoForInstruction>
+    </coverPage>
+    <signatureBlock>
+      <name>Brad E. Cetron</name>
+      <title>Managing Director</title>
+      <phone>212-476-4654</phone>
+      <signature>Brad E. Cetron</signature>
+      <city>New York</city>
+      <stateOrCountry>NY</stateOrCountry>
+      <signatureDate>10-27-2026</signatureDate>
+    </signatureBlock>
+    <summaryPage>
+      <otherIncludedManagersCount>7</otherIncludedManagersCount>
+      <tableEntryTotal>4226</tableEntryTotal>
+      <tableValueTotal>150418538382</tableValueTotal>
+      <isConfidentialOmitted>false</isConfidentialOmitted>
+      <otherManagers2Info>
+        <otherManager2>
+          <sequenceNumber>1</sequenceNumber>
+          <otherManager>
+            <cik>0001469000</cik>
+            <form13FFileNumber>028-13575</form13FFileNumber>
+            <crdNumber>000149822</crdNumber>
+            <secFileNumber>801-70009</secFileNumber>
+            <name>NB Alternatives Advisers LLC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>2</sequenceNumber>
+          <otherManager>
+            <cik>0001230440</cik>
+            <form13FFileNumber>028-17085</form13FFileNumber>
+            <crdNumber>000124687</crdNumber>
+            <secFileNumber>801-61757</secFileNumber>
+            <name>Neuberger Berman Investment Advisers LLC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>3</sequenceNumber>
+          <otherManager>
+            <cik>0001640762</cik>
+            <form13FFileNumber>028-16869</form13FFileNumber>
+            <crdNumber>000154286</crdNumber>
+            <secFileNumber>801-71669</secFileNumber>
+            <name>Neuberger Berman Asia Ltd</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>4</sequenceNumber>
+          <otherManager>
+            <cik>0001497372</cik>
+            <form13FFileNumber>028-13985</form13FFileNumber>
+            <name>Neuberger Berman Trust Co N.A.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>5</sequenceNumber>
+          <otherManager>
+            <cik>0001497476</cik>
+            <form13FFileNumber>028-13986</form13FFileNumber>
+            <name>Neuberger Berman Trust Co of Delaware N.A.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>6</sequenceNumber>
+          <otherManager>
+            <cik>0001531987</cik>
+            <form13FFileNumber>028-15258</form13FFileNumber>
+            <crdNumber>000284803</crdNumber>
+            <secFileNumber>801-108509</secFileNumber>
+            <name>Neuberger Berman Canada ULC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>7</sequenceNumber>
+          <otherManager>
+            <cik>0001944468</cik>
+            <form13FFileNumber>028-22653</form13FFileNumber>
+            <name>Neuberger Berman Taiwan (SITE) Ltd</name>
+          </otherManager>
+        </otherManager2>
+      </otherManagers2Info>
+    </summaryPage>
+  </formData>
+</edgarSubmission>

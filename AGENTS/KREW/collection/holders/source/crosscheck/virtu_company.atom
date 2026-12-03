@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+  <feed xmlns="http://www.w3.org/2005/Atom">
+    <author>
+      <email>webmaster@sec.gov</email>
+      <name>Webmaster</name>
+    </author>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>NEW YORK</city>
+              <phone>212-418-0100</phone>
+              <state>NY</state>
+              <street1>900 3RD AVENUE</street1>
+              <street2>29TH FLOOR</street2>
+              <zip>10022</zip>
+            </address>
+            <address type="mailing">
+              <city>NEW YORK</city>
+              <state>NY</state>
+              <street1>900 3RD AVENUE</street1>
+              <street2>29TH FLOOR</street2>
+              <zip>10022</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001480926</cik>
+          <irs-number>830511589</irs-number>
+          <name>Virtu Financial BD LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001480926</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001480926&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001480926, &lt;strong&gt;State:&lt;/strong&gt; NY</summary>
+      <title>Virtu Financial BD LLC</title>
+      <updated>2026-12-02T23:35:03-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>NEW YORK</city>
+              <phone>212-418-0100</phone>
+              <state>NY</state>
+              <street1>900 3RD AVENUE</street1>
+              <street2>29TH FLOOR</street2>
+              <zip>10022</zip>
+            </address>
+            <address type="mailing">
+              <city>NEW YORK</city>
+              <state>NY</state>
+              <street1>900 3RD AVENUE</street1>
+              <street2>29TH FLOOR</street2>
+              <zip>10022</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001426489</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <formerly-names>&lt;name&gt;EWT, LLC&lt;/name&gt;&lt;last_date&gt;Mon Nov 14 2011 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <irs-number>200337804</irs-number>
+          <name>VIRTU FINANCIAL CAPITAL MARKETS</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>NY</state>
+          <state-of-incorporation>NY</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001426489</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001426489&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001426489, &lt;strong&gt;State:&lt;/strong&gt; NY&lt;br /&gt;formerly: EWT, LLC (filings through Mon Nov 14 2011 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>VIRTU FINANCIAL CAPITAL MARKETS</title>
+      <updated>2026-12-02T23:35:03-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>NEW YORK</city>
+              <phone>646-682-6000</phone>
+              <state>NY</state>
+              <street1>1633 BROADWAY</street1>
+              <street2>41ST FLOOR</street2>
+              <zip>10019</zip>
+            </address>
+            <address type="mailing">
+              <city>NEW YORK</city>
+              <state>NY</state>
+              <street1>1633 BROADWAY</street1>
+              <street2>41ST FLOOR</street2>
+              <zip>10019</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001533964</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>200337804</irs-number>
+          <name>Virtu Financial LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>NY</state>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001533964</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001533964&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001533964, &lt;strong&gt;State:&lt;/strong&gt; NY</summary>
+      <title>Virtu Financial LLC</title>
+      <updated>2026-12-02T23:35:03-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>NEW YORK</city>
+              <phone>646-682-6000</phone>
+              <state>NY</state>
+              <street1>300 VESEY STREET</street1>
+              <zip>10282</zip>
+            </address>
+            <address type="mailing">
+              <city>NEW YORK</city>
+              <state>NY</state>
+              <street1>300 VESEY STREET</street1>
+              <zip>10282</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001569391</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <formerly-names>&lt;name&gt;KCG Holdings, Inc.&lt;/name&gt;&lt;last_date&gt;Wed Jul 19 2017 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;Knight Holdco, Inc.&lt;/name&gt;&lt;last_date&gt;Mon Apr 15 2013 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <irs-number>000000000</irs-number>
+          <name>Virtu KCG Holdings LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <sic>6211</sic>
+          <state>NY</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001569391</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001569391&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001569391, &lt;strong&gt;State:&lt;/strong&gt; NY&lt;br /&gt;&lt;strong&gt;SIC:&lt;/strong&gt; SECURITY BROKERS, DEALERS &amp;amp; FLOTATION COMPANIES&lt;br /&gt;formerly: KCG Holdings, Inc. (filings through Wed Jul 19 2017 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;Knight Holdco, Inc. (filings through Mon Apr 15 2013 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>Virtu KCG Holdings LLC</title>
+      <updated>2026-12-02T23:35:03-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>BARRINGTON</city>
+              <phone>847-892-7145</phone>
+              <state>IL</state>
+              <street1>308 W. MAIN STREET</street1>
+              <zip>60010</zip>
+            </address>
+            <address type="mailing">
+              <city>BARRINGTON</city>
+              <state>IL</state>
+              <street1>308 W. MAIN STREET</street1>
+              <zip>60010</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0002094533</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>812135663</irs-number>
+          <name>VIRTUE ASSET MANAGEMENT LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>IL</state>
+          <state-of-incorporation>IL</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0002094533</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002094533&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0002094533, &lt;strong&gt;State:&lt;/strong&gt; IL</summary>
+      <title>VIRTUE ASSET MANAGEMENT LLC</title>
+      <updated>2026-12-02T23:35:03-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>BRENTWOOD</city>
+              <phone>6153400801</phone>
+              <state>TN</state>
+              <street1>12 CADILLAC DRIVE</street1>
+              <street2>SUITE 280</street2>
+              <zip>37027</zip>
+            </address>
+            <address type="mailing">
+              <city>BRENTWOOD</city>
+              <state>TN</state>
+              <street1>12 CADILLAC DRIVE</street1>
+              <street2>SUITE 280</street2>
+              <zip>37027</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001729985</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>462394304</irs-number>
+          <name>Virtue Capital Management, LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>TN</state>
+          <state-of-incorporation>TN</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001729985</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001729985&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001729985, &lt;strong&gt;State:&lt;/strong&gt; TN</summary>
+      <title>Virtue Capital Management, LLC</title>
+      <updated>2026-12-02T23:35:03-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>HARTFORD</city>
+              <phone>860-503-1346</phone>
+              <state>CT</state>
+              <street1>ONE FINANCIAL PLAZA</street1>
+              <street2>26TH FLOOR</street2>
+              <zip>06103</zip>
+            </address>
+            <address type="mailing">
+              <city>HARTFORD</city>
+              <state>CT</state>
+              <street1>ONE FINANCIAL PLAZA</street1>
+              <street2>26TH FLOOR</street2>
+              <zip>06103</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001587281</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <formerly-names>&lt;name&gt;Etfis Capital LLC&lt;/name&gt;&lt;last_date&gt;Thu Sep 19 2013 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;Virtus ETF Advisers LLC&lt;/name&gt;&lt;last_date&gt;Fri Feb 14 2025 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <irs-number>463348593</irs-number>
+          <name>VIRTUS ADVISERS, LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>CT</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001587281</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001587281&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001587281, &lt;strong&gt;State:&lt;/strong&gt; CT&lt;br /&gt;formerly: Etfis Capital LLC (filings through Thu Sep 19 2013 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;Virtus ETF Advisers LLC (filings through Fri Feb 14 2025 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>VIRTUS ADVISERS, LLC</title>
+      <updated>2026-12-02T23:35:03-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>HARTFORD</city>
+              <phone>646.376.5905</phone>
+              <state>CT</state>
+              <street1>ONE FINANCIAL PLAZA</street1>
+              <street2>26TH FLOOR</street2>
+              <zip>06103</zip>
+            </address>
+            <address type="mailing">
+              <city>HARTFORD</city>
+              <state>CT</state>
+              <street1>ONE FINANCIAL PLAZA</street1>
+              <street2>26TH FLOOR</street2>
+              <zip>06103</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001591068</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <formerly-names>&lt;name&gt;VIRTUS ALTERNATIVE INVESTMENT ADVISERS, INC.&lt;/name&gt;&lt;last_date&gt;Fri Apr 11 2025 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <irs-number>208924509</irs-number>
+          <name>VIRTUS ALTERNATIVE INVESTMENT ADVISERS, LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>CT</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001591068</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001591068&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001591068, &lt;strong&gt;State:&lt;/strong&gt; CT&lt;br /&gt;formerly: VIRTUS ALTERNATIVE INVESTMENT ADVISERS, INC. (filings through Fri Apr 11 2025 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>VIRTUS ALTERNATIVE INVESTMENT ADVISERS, LLC</title>
+      <updated>2026-12-02T23:35:03-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>HARTFORD</city>
+              <phone>800-248-7971</phone>
+              <state>CT</state>
+              <street1>ONE FINANCIAL PLAZA</street1>
+              <street2>26TH FLOOR</street2>
+              <zip>06103</zip>
+            </address>
+            <address type="mailing">
+              <city>HARTFORD</city>
+              <state>CT</state>
+              <street1>ONE FINANCIAL PLAZA</street1>
+              <street2>26TH FLOOR</street2>
+              <zip>06103</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001319111</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <formerly-names>&lt;name&gt;RidgeWorth Capital Management LLC&lt;/name&gt;&lt;last_date&gt;Tue May 09 2017 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;RidgeWorth Capital Management, Inc.&lt;/name&gt;&lt;last_date&gt;Thu Apr 24 2014 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;Trusco Capital Management, Inc.&lt;/name&gt;&lt;last_date&gt;Mon Apr 28 2008 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;Virtus Fund Advisers, LLC&lt;/name&gt;&lt;last_date&gt;Fri Feb 14 2025 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <irs-number>581604573</irs-number>
+          <name>VIRTUS CAPITAL ADVISERS, LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>CT</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001319111</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001319111&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001319111, &lt;strong&gt;State:&lt;/strong&gt; CT&lt;br /&gt;formerly: RidgeWorth Capital Management LLC (filings through Tue May 09 2017 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;RidgeWorth Capital Management, Inc. (filings through Thu Apr 24 2014 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;Trusco Capital Management, Inc. (filings through Mon Apr 28 2008 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;Virtus Fund Advisers, LLC (filings through Fri Feb 14 2025 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>VIRTUS CAPITAL ADVISERS, LLC</title>
+      <updated>2026-12-02T23:35:03-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>EL PASO</city>
+              <phone>9157303885</phone>
+              <state>TX</state>
+              <street1>500 W. OVERLAND AVE</street1>
+              <street2>STE 250-Q</street2>
+              <zip>79901</zip>
+            </address>
+            <address type="mailing">
+              <city>EL PASO</city>
+              <state>TX</state>
+              <street1>500 W. OVERLAND AVE</street1>
+              <street2>STE 250-Q</street2>
+              <zip>79901</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001913482</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>831282274</irs-number>
+          <name>Virtus Family Office LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>TX</state>
+          <state-of-incorporation>TX</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001913482</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001913482&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001913482, &lt;strong&gt;State:&lt;/strong&gt; TX</summary>
+      <title>Virtus Family Office LLC</title>
+      <updated>2026-12-02T23:35:03-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>HARTFORD</city>
+              <phone>877-332-8172</phone>
+              <state>CT</state>
+              <street1>ONE FINANCIAL PLAZA - 26TH FLOOR</street1>
+              <zip>06103</zip>
+            </address>
+            <address type="mailing">
+              <city>HARTFORD</city>
+              <state>CT</state>
+              <street1>ONE FINANCIAL PLAZA - 26TH FLOOR</street1>
+              <zip>06103</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0002079921</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>954191764</irs-number>
+          <name>Virtus Fixed Income Advisers, LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>CT</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0002079921</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002079921&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0002079921, &lt;strong&gt;State:&lt;/strong&gt; CT</summary>
+      <title>Virtus Fixed Income Advisers, LLC</title>
+      <updated>2026-12-02T23:35:03-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>HARTFORD</city>
+              <phone>800-248-7971</phone>
+              <state>CT</state>
+              <street1>ONE FINANCIAL PLAZA</street1>
+              <street2>26TH FLOOR</street2>
+              <zip>06103</zip>
+            </address>
+            <address type="mailing">
+              <city>HARTFORD</city>
+              <state>CT</state>
+              <street1>ONE FINANCIAL PLAZA</street1>
+              <street2>26TH FLOOR</street2>
+              <zip>06103</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0000019481</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <formerly-names>&lt;name&gt;PHOENIX INVESTMENT COUNSEL INC&lt;/name&gt;&lt;last_date&gt;Tue Sep 02 2008 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;Virtus Investment Advisers, Inc.&lt;/name&gt;&lt;last_date&gt;Fri Feb 14 2025 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <irs-number>042453743</irs-number>
+          <name>Virtus Investment Advisers, LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>CT</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0000019481</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000019481&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0000019481, &lt;strong&gt;State:&lt;/strong&gt; CT&lt;br /&gt;formerly: PHOENIX INVESTMENT COUNSEL INC (filings through Tue Sep 02 2008 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;Virtus Investment Advisers, Inc. (filings through Fri Feb 14 2025 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>Virtus Investment Advisers, LLC</title>
+      <updated>2026-12-02T23:35:03-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>GREENFIELD</city>
+              <phone>800-243-1574</phone>
+              <state>MA</state>
+              <street1>101 MUNSON STREET</street1>
+              <zip>01301</zip>
+            </address>
+            <address type="mailing">
+              <city>HARTFORD</city>
+              <state>CT</state>
+              <street1>ONE FINANCIAL PLAZA</street1>
+              <street2>26TH FLOOR</street2>
+              <zip>06103</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001005020</cik>
+          <fiscal-year-end>0930</fiscal-year-end>
+          <formerly-names>&lt;name&gt;PHOENIX OPPORTUNITIES TRUST&lt;/name&gt;&lt;last_date&gt;Wed Oct 15 2008 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;PHOENIX SENECA FUNDS&lt;/name&gt;&lt;last_date&gt;Wed Jan 11 2006 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;&lt;name&gt;SENECA FUNDS&lt;/name&gt;&lt;last_date&gt;Tue Dec 15 1998 00:00:00 GMT+0000 (Coordinated Universal Time)&lt;/last_date&gt;</formerly-names>
+          <irs-number>000000000</irs-number>
+          <name>VIRTUS OPPORTUNITIES TRUST</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>MA</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001005020</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001005020&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001005020, &lt;strong&gt;State:&lt;/strong&gt; MA&lt;br /&gt;formerly: PHOENIX OPPORTUNITIES TRUST (filings through Wed Oct 15 2008 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;PHOENIX SENECA FUNDS (filings through Wed Jan 11 2006 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;SENECA FUNDS (filings through Tue Dec 15 1998 00:00:00 GMT+0000 (Coordinated Universal Time))&lt;br /&gt;</summary>
+      <title>VIRTUS OPPORTUNITIES TRUST</title>
+      <updated>2026-12-02T23:35:03-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>CRANFORD</city>
+              <phone>908-967-6360</phone>
+              <state>NJ</state>
+              <street1>517 CENTENNIAL AVE</street1>
+              <street2>SUITE 200</street2>
+              <zip>07016</zip>
+            </address>
+            <address type="mailing">
+              <city>CRANFORD</city>
+              <state>NJ</state>
+              <street1>517 CENTENNIAL AVE</street1>
+              <street2>SUITE 200</street2>
+              <zip>07016</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0002045870</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>814770601</irs-number>
+          <name>Virtus Wealth Solutions LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>NJ</state>
+          <state-of-incorporation>DE</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0002045870</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0002045870&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0002045870, &lt;strong&gt;State:&lt;/strong&gt; NJ</summary>
+      <title>Virtus Wealth Solutions LLC</title>
+      <updated>2026-12-02T23:35:03-05:00</updated>
+    </entry>
+    <id>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;company=virtu&amp;type=13F-HR&amp;owner=include&amp;count=40</id>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;company=virtu&amp;type=13F-HR&amp;owner=include&amp;count=40&amp;start=0&amp;output=atom" rel="self" type="application/atom+xml" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;company=virtu&amp;type=13F-HR&amp;owner=include&amp;count=40&amp;start=0" rel="alternate" type="text/html" />
+    <title>Company Search Feed</title>
+    <updated>2026-12-02T23:35:03-05:00</updated>
+</feed>

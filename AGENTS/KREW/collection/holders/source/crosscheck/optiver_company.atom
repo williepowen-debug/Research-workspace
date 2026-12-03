@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+  <feed xmlns="http://www.w3.org/2005/Atom">
+    <author>
+      <email>webmaster@sec.gov</email>
+      <name>Webmaster</name>
+    </author>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>AMSTERDAM</city>
+              <phone>310207087000</phone>
+              <state>P7</state>
+              <street1>STRAWINSKYLAAN 3095</street1>
+              <zip>1077 ZX</zip>
+            </address>
+            <address type="mailing">
+              <city>AMSTERDAM</city>
+              <state>P7</state>
+              <street1>STRAWINSKYLAAN 3095</street1>
+              <zip>1077 ZX</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001859606</cik>
+          <irs-number>980685157</irs-number>
+          <name>Optiver Holding B.V.</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>P7</state>
+          <state-of-incorporation>P7</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001859606</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001859606&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001859606, &lt;strong&gt;State:&lt;/strong&gt; P7</summary>
+      <title>Optiver Holding B.V.</title>
+      <updated>2026-12-02T23:35:22-05:00</updated>
+    </entry>
+    <entry>
+      <content type="text/xml">
+        <company-info>
+          <addresses>
+            <address type="business">
+              <city>CHICAGO</city>
+              <phone>3128219500</phone>
+              <state>IL</state>
+              <street1>130 E. RANDOLPH STREET</street1>
+              <street2>SUITE 800</street2>
+              <zip>60601</zip>
+            </address>
+            <address type="mailing">
+              <city>CHICAGO</city>
+              <state>IL</state>
+              <street1>130 E. RANDOLPH STREET</street1>
+              <street2>SUITE 800</street2>
+              <zip>60601</zip>
+            </address>
+          </addresses>
+          <cancelled-ma-flag>N</cancelled-ma-flag>
+          <cik>0001716559</cik>
+          <fiscal-year-end>1231</fiscal-year-end>
+          <irs-number>274414889</irs-number>
+          <name>Optiver US LLC</name>
+          <revoke-flag>N</revoke-flag>
+          <revoked-ma-flag>N</revoked-ma-flag>
+          <state>IL</state>
+          <state-of-incorporation>IL</state-of-incorporation>
+        </company-info>
+      </content>
+      <id>urn:tag:www.sec.gov:cik=0001716559</id>
+      <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001716559&amp;owner=exclude&amp;hidefilings=0" type="text/html" />
+      <summary type="html">&lt;strong&gt;CIK:&lt;/strong&gt; 0001716559, &lt;strong&gt;State:&lt;/strong&gt; IL</summary>
+      <title>Optiver US LLC</title>
+      <updated>2026-12-02T23:35:22-05:00</updated>
+    </entry>
+    <id>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;company=optiver&amp;type=13F-HR&amp;owner=include&amp;count=40</id>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;company=optiver&amp;type=13F-HR&amp;owner=include&amp;count=40&amp;start=0&amp;output=atom" rel="self" type="application/atom+xml" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;company=optiver&amp;type=13F-HR&amp;owner=include&amp;count=40&amp;start=0" rel="alternate" type="text/html" />
+    <title>Company Search Feed</title>
+    <updated>2026-12-02T23:35:22-05:00</updated>
+</feed>

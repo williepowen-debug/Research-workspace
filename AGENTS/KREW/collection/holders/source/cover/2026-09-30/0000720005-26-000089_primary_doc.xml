@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edgarSubmission xmlns="http://www.sec.gov/edgar/thirteenffiler" xmlns:com="http://www.sec.gov/edgar/common">
+  <schemaVersion>X0202</schemaVersion>
+  <headerData>
+    <submissionType>13F-HR/A</submissionType>
+    <filerInfo>
+      <liveTestFlag>LIVE</liveTestFlag>
+      <flags>
+        <confirmingCopyFlag>false</confirmingCopyFlag>
+        <returnCopyFlag>false</returnCopyFlag>
+        <overrideInternetFlag>false</overrideInternetFlag>
+      </flags>
+      <filer>
+        <credentials>
+          <cik>0000720005</cik>
+          <ccc>XXXXXXXX</ccc>
+        </credentials>
+      </filer>
+      <periodOfReport>09-30-2026</periodOfReport>
+    </filerInfo>
+  </headerData>
+  <formData>
+    <coverPage>
+      <reportCalendarOrQuarter>09-30-2026</reportCalendarOrQuarter>
+      <isAmendment>true</isAmendment>
+      <amendmentNo>1</amendmentNo>
+      <amendmentInfo>
+        <amendmentType>RESTATEMENT</amendmentType>
+      </amendmentInfo>
+      <filingManager>
+        <name>RAYMOND JAMES FINANCIAL INC</name>
+        <address>
+          <com:street1>880 CARILLON PKWY</com:street1>
+          <com:city>ST. PETERSBURG</com:city>
+          <com:stateOrCountry>FL</com:stateOrCountry>
+          <com:zipCode>33716</com:zipCode>
+        </address>
+      </filingManager>
+      <reportType>13F HOLDINGS REPORT</reportType>
+      <form13FFileNumber>028-24793</form13FFileNumber>
+      <provideInfoForInstruction>Y</provideInfoForInstruction>
+      <additionalInformation>The quarter ending [Sept, 30,2026], the Reporting Person is filing Form 13F-HR to report the positions in Section 13(f) Securities over which its subsidiaries exercise investment discretion, and the subsidiaries that exercise investment discretion over $100 million in Section 13(f) Securities will file Form 13F-NT and identify the reporting person as the other manager reporting for this manager. Prior to this quarter, certain of the reporting person's subsidiaries had filed Form 13F-HR to report the positions in Section 13 (f) Securities over which such subsidiary directly or indirectly exercised investment discretion, and certain other subsidiaries filed Form 13F-NT.</additionalInformation>
+    </coverPage>
+    <signatureBlock>
+      <name>Rachel Jacobson</name>
+      <title>Senior Manager, Operations</title>
+      <phone>727-567-3466</phone>
+      <signature>Rachel Jacobson</signature>
+      <city>St. Petersburg</city>
+      <stateOrCountry>FL</stateOrCountry>
+      <signatureDate>12-01-2026</signatureDate>
+    </signatureBlock>
+    <summaryPage>
+      <otherIncludedManagersCount>13</otherIncludedManagersCount>
+      <tableEntryTotal>13977</tableEntryTotal>
+      <tableValueTotal>377500603588</tableValueTotal>
+      <isConfidentialOmitted>false</isConfidentialOmitted>
+      <otherManagers2Info>
+        <otherManager2>
+          <sequenceNumber>1</sequenceNumber>
+          <otherManager>
+            <cik>0001084208</cik>
+            <form13FFileNumber>028-04393</form13FFileNumber>
+            <crdNumber>000000705</crdNumber>
+            <secFileNumber>801-69815</secFileNumber>
+            <name>RAYMOND JAMES &amp; ASSOCIATES</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>2</sequenceNumber>
+          <otherManager>
+            <cik>0001462284</cik>
+            <form13FFileNumber>028-13494</form13FFileNumber>
+            <crdNumber>000149018</crdNumber>
+            <secFileNumber>801-10418</secFileNumber>
+            <name>Raymond James Financial Services Advisors, Inc.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>3</sequenceNumber>
+          <otherManager>
+            <cik>0001161927</cik>
+            <form13FFileNumber>028-10260</form13FFileNumber>
+            <crdNumber>000111787</crdNumber>
+            <secFileNumber>801-60188</secFileNumber>
+            <name>SCOUT INVESTMENTS, INC.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>4</sequenceNumber>
+          <otherManager>
+            <cik>0001388167</cik>
+            <form13FFileNumber>028-12126</form13FFileNumber>
+            <name>ClariVest Asset Management LLC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>5</sequenceNumber>
+          <otherManager>
+            <cik>0000790502</cik>
+            <form13FFileNumber>028-01666</form13FFileNumber>
+            <name>EAGLE ASSET MANAGEMENT INC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>6</sequenceNumber>
+          <otherManager>
+            <cik>0001616525</cik>
+            <form13FFileNumber>028-16224</form13FFileNumber>
+            <name>CHARTWELL INVESTMENT PARTNERS, LLC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>7</sequenceNumber>
+          <otherManager>
+            <cik>0001088950</cik>
+            <form13FFileNumber>028-05081</form13FFileNumber>
+            <name>RAYMOND JAMES TRUST N.A.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>8</sequenceNumber>
+          <otherManager>
+            <cik>0001927067</cik>
+            <form13FFileNumber>028-22532</form13FFileNumber>
+            <name>RAYMOND JAMES TRUST CO. OF NH</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>9</sequenceNumber>
+          <otherManager>
+            <cik>0001582681</cik>
+            <form13FFileNumber>028-20231</form13FFileNumber>
+            <name>Alaska Permanent Fund Corp</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>11</sequenceNumber>
+          <otherManager>
+            <cik>0001715163</cik>
+            <form13FFileNumber>028-18365</form13FFileNumber>
+            <name>CARILLON TOWER ADVISERS, INC.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>14</sequenceNumber>
+          <otherManager>
+            <cik>0001125816</cik>
+            <form13FFileNumber>028-06487</form13FFileNumber>
+            <name>FIRST TRUST ADVISORS LP</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>15</sequenceNumber>
+          <otherManager>
+            <cik>0000919086</cik>
+            <form13FFileNumber>028-04108</form13FFileNumber>
+            <name>PEAR TREE ADVISORS INC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>16</sequenceNumber>
+          <otherManager>
+            <cik>0000916490</cik>
+            <secFileNumber>811-08228</secFileNumber>
+            <name>TIMOTHY PLAN</name>
+          </otherManager>
+        </otherManager2>
+      </otherManagers2Info>
+    </summaryPage>
+  </formData>
+</edgarSubmission>

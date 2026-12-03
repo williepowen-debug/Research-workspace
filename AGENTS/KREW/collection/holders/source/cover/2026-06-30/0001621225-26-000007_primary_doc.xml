@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edgarSubmission xmlns="http://www.sec.gov/edgar/thirteenffiler" xmlns:com="http://www.sec.gov/edgar/common">
+  <schemaVersion>X0202</schemaVersion>
+  <headerData>
+    <submissionType>13F-HR/A</submissionType>
+    <filerInfo>
+      <liveTestFlag>LIVE</liveTestFlag>
+      <flags>
+        <confirmingCopyFlag>false</confirmingCopyFlag>
+        <returnCopyFlag>false</returnCopyFlag>
+        <overrideInternetFlag>false</overrideInternetFlag>
+      </flags>
+      <filer>
+        <credentials>
+          <cik>0001621225</cik>
+          <ccc>XXXXXXXX</ccc>
+        </credentials>
+      </filer>
+      <periodOfReport>06-30-2026</periodOfReport>
+    </filerInfo>
+  </headerData>
+  <formData>
+    <coverPage>
+      <reportCalendarOrQuarter>06-30-2026</reportCalendarOrQuarter>
+      <isAmendment>true</isAmendment>
+      <amendmentNo>1</amendmentNo>
+      <amendmentInfo>
+        <amendmentType>RESTATEMENT</amendmentType>
+      </amendmentInfo>
+      <filingManager>
+        <name>Merit Financial Group, LLC</name>
+        <address>
+          <com:street1>2400 LAKEVIEW PARKWAY</com:street1>
+          <com:street2>SUITE 550</com:street2>
+          <com:city>ALPHARETTA</com:city>
+          <com:stateOrCountry>GA</com:stateOrCountry>
+          <com:zipCode>30009</com:zipCode>
+        </address>
+      </filingManager>
+      <reportType>13F HOLDINGS REPORT</reportType>
+      <form13FFileNumber>028-18446</form13FFileNumber>
+      <crdNumber>000142457</crdNumber>
+      <secFileNumber>801-67462</secFileNumber>
+      <provideInfoForInstruction5>N</provideInfoForInstruction5>
+    </coverPage>
+    <signatureBlock>
+      <name>Doug Baxley</name>
+      <title>CCO</title>
+      <phone>678-867-7050</phone>
+      <signature>Doug Baxley</signature>
+      <city>Knoxville</city>
+      <stateOrCountry>TN</stateOrCountry>
+      <signatureDate>07-20-2026</signatureDate>
+    </signatureBlock>
+    <summaryPage>
+      <otherIncludedManagersCount>15</otherIncludedManagersCount>
+      <tableEntryTotal>10700</tableEntryTotal>
+      <tableValueTotal>16381119841</tableValueTotal>
+      <isConfidentialOmitted>false</isConfidentialOmitted>
+      <otherManagers2Info>
+        <otherManager2>
+          <sequenceNumber>22</sequenceNumber>
+          <otherManager>
+            <secFileNumber>801-57265</secFileNumber>
+            <name>Orion Custom Indexing</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>25</sequenceNumber>
+          <otherManager>
+            <secFileNumber>801-62058</secFileNumber>
+            <name>ACM (Advisor Capital Management)</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>26</sequenceNumber>
+          <otherManager>
+            <secFileNumber>801-55543</secFileNumber>
+            <name>AQR Capital Management</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>29</sequenceNumber>
+          <otherManager>
+            <secFileNumber>802-117880</secFileNumber>
+            <name>Nuveen</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>30</sequenceNumber>
+          <otherManager>
+            <secFileNumber>801-60485</secFileNumber>
+            <name>Parametric</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>32</sequenceNumber>
+          <otherManager>
+            <secFileNumber>801-40592</secFileNumber>
+            <name>Zacks Investment Management</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>33</sequenceNumber>
+          <otherManager>
+            <secFileNumber>801-27265</secFileNumber>
+            <name>City National Rochdale (CNR)</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>34</sequenceNumber>
+          <otherManager>
+            <secFileNumber>801-60673</secFileNumber>
+            <name>Atlanta Capital Management</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>35</sequenceNumber>
+          <otherManager>
+            <secFileNumber>801-8948</secFileNumber>
+            <name>Fiera Capital Inc.</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>37</sequenceNumber>
+          <otherManager>
+            <secFileNumber>801-48408</secFileNumber>
+            <name>Natixis UMA</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>43</sequenceNumber>
+          <otherManager>
+            <secFileNumber>801-80178</secFileNumber>
+            <name>SpiderRock Advisors</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>46</sequenceNumber>
+          <otherManager>
+            <secFileNumber>801-57184</secFileNumber>
+            <name>Aperio</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>47</sequenceNumber>
+          <otherManager>
+            <secFileNumber>801-114487</secFileNumber>
+            <name>Vanguard Direct Indexing</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>48</sequenceNumber>
+          <otherManager>
+            <secFileNumber>801-71483</secFileNumber>
+            <name>RJA Asset Management, LLC</name>
+          </otherManager>
+        </otherManager2>
+        <otherManager2>
+          <sequenceNumber>49</sequenceNumber>
+          <otherManager>
+            <secFileNumber>801-16283</secFileNumber>
+            <name>Dimensional Fund Advisors</name>
+          </otherManager>
+        </otherManager2>
+      </otherManagers2Info>
+    </summaryPage>
+  </formData>
+</edgarSubmission>

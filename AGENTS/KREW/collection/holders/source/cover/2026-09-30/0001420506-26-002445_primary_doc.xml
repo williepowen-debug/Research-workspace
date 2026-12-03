@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edgarSubmission xsi:schemaLocation="http://www.sec.gov/edgar/thirteenffiler eis_13F_Filer.xsd" xmlns="http://www.sec.gov/edgar/thirteenffiler" xmlns:ns1="http://www.sec.gov/edgar/common" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <!--EDGARfilingagent.com Form 13F Online Workstation (https://form13f.com)-->
+  <schemaVersion>X0202</schemaVersion>
+  <headerData>
+    <submissionType>13F-HR/A</submissionType>
+    <filerInfo>
+      <liveTestFlag>LIVE</liveTestFlag>
+      <flags>
+        <confirmingCopyFlag>false</confirmingCopyFlag>
+        <returnCopyFlag>true</returnCopyFlag>
+        <overrideInternetFlag>false</overrideInternetFlag>
+      </flags>
+      <filer>
+        <credentials>
+          <cik>0001818604</cik>
+          <ccc>XXXXXXXX</ccc>
+        </credentials>
+      </filer>
+      <periodOfReport>09-30-2026</periodOfReport>
+    </filerInfo>
+  </headerData>
+  <!--Start Form-->
+  <formData>
+    <coverPage>
+      <reportCalendarOrQuarter>09-30-2026</reportCalendarOrQuarter>
+      <!--Amendment-->
+      <isAmendment>true</isAmendment>
+      <amendmentNo>1</amendmentNo>
+      <amendmentInfo>
+        <amendmentType>RESTATEMENT</amendmentType>
+        <confDeniedExpired>false</confDeniedExpired>
+      </amendmentInfo>
+      <!--Institutional Investment Manager-->
+      <filingManager>
+        <name>INTERNATIONAL ASSETS INVESTMENT MANAGEMENT, LLC</name>
+        <address>
+          <ns1:street1>111 NORTH ORANGE AVE</ns1:street1>
+          <ns1:street2>SUITE 1000</ns1:street2>
+          <ns1:city>ORLANDO</ns1:city>
+          <ns1:stateOrCountry>FL</ns1:stateOrCountry>
+          <ns1:zipCode>32801</ns1:zipCode>
+        </address>
+      </filingManager>
+      <reportType>13F HOLDINGS REPORT</reportType>
+      <form13FFileNumber>028-20301</form13FFileNumber>
+      <provideInfoForInstruction>N</provideInfoForInstruction>
+    </coverPage>
+    <!--Signature-->
+    <signatureBlock>
+      <name>Jacob Godfrey</name>
+      <title>Compliance Officer</title>
+      <phone>407-254-1577</phone>
+      <signature>Jacob Godfrey</signature>
+      <city>ORLANDO</city>
+      <stateOrCountry>FL</stateOrCountry>
+      <signatureDate>11-02-2026</signatureDate>
+    </signatureBlock>
+    <!--Summary Page-->
+    <summaryPage>
+      <otherIncludedManagersCount>0</otherIncludedManagersCount>
+      <tableEntryTotal>927</tableEntryTotal>
+      <tableValueTotal>1672168775</tableValueTotal>
+      <isConfidentialOmitted>false</isConfidentialOmitted>
+    </summaryPage>
+  </formData>
+</edgarSubmission>

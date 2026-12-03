@@ -1,0 +1,871 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+  <feed xmlns="http://www.w3.org/2005/Atom">
+    <author>
+      <email>webmaster@sec.gov</email>
+      <name>Webmaster</name>
+    </author>
+    <company-info>
+      <addresses>
+        <address type="mailing">
+          <city>ATLANTA</city>
+          <state>GA</state>
+          <street1>1331 SPRING STREET NW</street1>
+          <street2>SUITE 2500</street2>
+          <zip>30309</zip>
+        </address>
+        <address type="business">
+          <city>ATLANTA</city>
+          <phone>404-892-0896</phone>
+          <state>GA</state>
+          <street1>1331 SPRING STREET NW</street1>
+          <street2>SUITE 2500</street2>
+          <zip>30309</zip>
+        </address>
+      </addresses>
+      <assigned-sic>6282</assigned-sic>
+      <assigned-sic-desc>INVESTMENT ADVICE</assigned-sic-desc>
+      <assigned-sic-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;SIC=6282&amp;owner=include&amp;count=40</assigned-sic-href>
+      <cik>0000914208</cik>
+      <cik-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000914208&amp;owner=include&amp;count=40</cik-href>
+      <conformed-name>Invesco Ltd.</conformed-name>
+      <fiscal-year-end>1231</fiscal-year-end>
+      <formerly-names count="6">
+        <names>
+          <date>1999-12-17</date>
+          <name>AMVESCAP /LONDON/</name>
+        </names>
+        <names>
+          <date>2007-05-24</date>
+          <name>AMVESCAP PLC/LONDON/</name>
+        </names>
+        <names>
+          <date>2021-11-08</date>
+          <name>Invesco Asset Management Deutschland GMBH</name>
+        </names>
+        <names>
+          <date>2008-05-16</date>
+          <name>Invesco Ltd</name>
+        </names>
+        <names>
+          <date>1994-01-07</date>
+          <name>INVESCO PLC /LONDON</name>
+        </names>
+        <names>
+          <date>2007-12-04</date>
+          <name>INVESCO PLC/LONDON/</name>
+        </names>
+      </formerly-names>
+      <state-location>GA</state-location>
+      <state-location-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;State=GA&amp;owner=include&amp;count=40</state-location-href>
+      <state-of-incorporation>D0</state-of-incorporation>
+    </company-info>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-26-000462</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-11-12</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420826000462/0000914208-26-000462-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>261546224</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>13 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-26-000462</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420826000462/0000914208-26-000462-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-11-12 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-26-000462  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 13 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2026-11-12T15:20:43-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-26-000343</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-08-14</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420826000343/0000914208-26-000343-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>261280089</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>14 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-26-000343</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420826000343/0000914208-26-000343-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-08-14 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-26-000343  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 14 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2026-08-14T14:42:32-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR/A" />
+      <content type="text/xml">
+        <accession-number>0000914208-26-000216</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-07-15</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420826000216/0000914208-26-000216-index.htm</filing-href>
+        <filing-type>13F-HR/A</filing-type>
+        <film-number>261177302</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>66 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-26-000216</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420826000216/0000914208-26-000216-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-07-15 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-26-000216  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 66 KB</summary>
+      <title>13F-HR/A [Amend]  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2026-07-15T15:29:41-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR/A" />
+      <content type="text/xml">
+        <accession-number>0000914208-26-000214</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-07-15</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420826000214/0000914208-26-000214-index.htm</filing-href>
+        <filing-type>13F-HR/A</filing-type>
+        <film-number>261177284</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>66 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-26-000214</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420826000214/0000914208-26-000214-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-07-15 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-26-000214  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 66 KB</summary>
+      <title>13F-HR/A [Amend]  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2026-07-15T15:22:36-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-26-000193</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-05-12</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420826000193/0000914208-26-000193-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>26968621</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>12 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-26-000193</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420826000193/0000914208-26-000193-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-05-12 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-26-000193  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 12 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2026-05-12T16:11:18-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-26-000071</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-02-19</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420826000071/0000914208-26-000071-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>26653085</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>12 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-26-000071</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420826000071/0000914208-26-000071-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-02-19 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-26-000071  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 12 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2026-02-19T12:52:46-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-25-000430</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-11-13</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420825000430/0000914208-25-000430-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>251478099</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>12 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-25-000430</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420825000430/0000914208-25-000430-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-11-13 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-25-000430  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 12 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2025-11-13T15:58:20-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-25-000341</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-08-13</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420825000341/0000914208-25-000341-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>251210961</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>13 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-25-000341</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420825000341/0000914208-25-000341-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-08-13 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-25-000341  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 13 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2025-08-13T15:13:35-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-25-000230</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-05-12</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420825000230/0000914208-25-000230-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>25935402</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>12 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-25-000230</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420825000230/0000914208-25-000230-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-05-12 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-25-000230  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 12 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2025-05-12T16:33:03-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-25-000103</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-02-13</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420825000103/0000914208-25-000103-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>25617827</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>12 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-25-000103</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420825000103/0000914208-25-000103-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-02-13 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-25-000103  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 12 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2025-02-13T10:07:56-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-24-000547</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-11-12</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420824000547/0000914208-24-000547-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>241446207</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>12 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-24-000547</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420824000547/0000914208-24-000547-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-11-12 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-24-000547  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 12 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2024-11-12T12:49:28-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-24-000380</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-08-13</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420824000380/0000914208-24-000380-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>241200708</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>11 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-24-000380</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420824000380/0000914208-24-000380-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-08-13 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-24-000380  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 11 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2024-08-13T14:48:22-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-24-000311</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-05-14</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420824000311/0000914208-24-000311-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>24943558</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>11 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-24-000311</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420824000311/0000914208-24-000311-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-05-14 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-24-000311  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 11 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2024-05-14T14:45:02-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-24-000213</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-02-13</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420824000213/0000914208-24-000213-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>24621792</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>11 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-24-000213</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420824000213/0000914208-24-000213-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-02-13 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-24-000213  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 11 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2024-02-12T18:12:00-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-23-000534</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-11-13</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420823000534/0000914208-23-000534-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>231395571</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>11 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-23-000534</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420823000534/0000914208-23-000534-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-11-13 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-23-000534  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 11 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2023-11-13T08:59:23-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-23-000438</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-08-11</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420823000438/0000914208-23-000438-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>231162351</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>10 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-23-000438</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420823000438/0000914208-23-000438-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-08-11 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-23-000438  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 10 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2023-08-11T11:45:15-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-23-000391</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-05-12</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420823000391/0000914208-23-000391-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>23914460</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>10 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-23-000391</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420823000391/0000914208-23-000391-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-05-12 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-23-000391  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 10 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2023-05-12T12:50:34-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-23-000284</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-02-13</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420823000284/0000914208-23-000284-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>23616199</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>11 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-23-000284</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420823000284/0000914208-23-000284-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-02-13 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-23-000284  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 11 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2023-02-13T12:32:53-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-22-000532</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2022-11-14</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420822000532/0000914208-22-000532-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>221382793</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>11 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-22-000532</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420822000532/0000914208-22-000532-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2022-11-14 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-22-000532  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 11 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2022-11-14T12:26:27-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-22-000479</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2022-08-15</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420822000479/0000914208-22-000479-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>221164237</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>11 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-22-000479</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420822000479/0000914208-22-000479-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2022-08-15 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-22-000479  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 11 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2022-08-15T12:56:50-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-22-000379</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2022-05-16</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420822000379/0000914208-22-000379-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>22925533</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>10 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-22-000379</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420822000379/0000914208-22-000379-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2022-05-16 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-22-000379  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 10 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2022-05-16T07:45:34-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-22-000313</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2022-02-14</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420822000313/0000914208-22-000313-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>22625552</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>10 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-22-000313</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420822000313/0000914208-22-000313-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2022-02-14 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-22-000313  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 10 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2022-02-14T08:25:38-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-21-000585</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2021-11-15</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420821000585/0000914208-21-000585-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>211407967</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>10 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-21-000585</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420821000585/0000914208-21-000585-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2021-11-15 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-21-000585  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 10 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2021-11-15T11:58:04-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-21-000482</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2021-08-17</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420821000482/0000914208-21-000482-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>211180048</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>9 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-21-000482</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420821000482/0000914208-21-000482-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2021-08-17 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-21-000482  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 9 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2021-08-16T17:32:30-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-21-000429</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2021-05-17</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420821000429/0000914208-21-000429-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>21928958</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>7 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-21-000429</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420821000429/0000914208-21-000429-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2021-05-17 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-21-000429  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 7 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2021-05-17T12:34:29-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-21-000251</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2021-02-16</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420821000251/0000914208-21-000251-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>21634259</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>7 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-21-000251</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420821000251/0000914208-21-000251-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2021-02-16 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-21-000251  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 7 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2021-02-16T11:04:17-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-20-000486</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2020-11-16</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420820000486/0000914208-20-000486-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>201314773</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>7 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-20-000486</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420820000486/0000914208-20-000486-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2020-11-16 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-20-000486  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 7 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2020-11-16T11:57:48-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-20-000401</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2020-08-14</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420820000401/0000914208-20-000401-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>201102599</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>7 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-20-000401</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420820000401/0000914208-20-000401-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2020-08-14 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-20-000401  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 7 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2020-08-14T11:01:08-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-20-000332</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2020-05-15</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420820000332/0000914208-20-000332-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>20884074</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>7 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-20-000332</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420820000332/0000914208-20-000332-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2020-05-15 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-20-000332  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 7 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2020-05-15T14:41:59-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-20-000233</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2020-02-14</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420820000233/0000914208-20-000233-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>20614902</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>6 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-20-000233</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420820000233/0000914208-20-000233-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2020-02-14 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-20-000233  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 6 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2020-02-14T09:57:39-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-19-000451</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2019-11-14</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420819000451/0000914208-19-000451-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>191218028</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>6 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-19-000451</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420819000451/0000914208-19-000451-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2019-11-14 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-19-000451  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 6 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2019-11-14T11:56:29-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR/A" />
+      <content type="text/xml">
+        <accession-number>0000914208-19-000377</accession-number>
+        <act>34</act>
+        <amend>[Amend]</amend>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2019-08-14</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420819000377/0000914208-19-000377-index.htm</filing-href>
+        <filing-type>13F-HR/A</filing-type>
+        <film-number>191025887</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>6 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-19-000377</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420819000377/0000914208-19-000377-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2019-08-14 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-19-000377  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 6 MB</summary>
+      <title>13F-HR/A [Amend]  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2019-08-14T15:46:15-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-19-000375</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2019-08-14</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420819000375/0000914208-19-000375-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>191024657</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>6 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-19-000375</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420819000375/0000914208-19-000375-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2019-08-14 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-19-000375  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 6 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2019-08-14T12:35:12-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-19-000256</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2019-05-15</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420819000256/0000914208-19-000256-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>19826956</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>5 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-19-000256</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420819000256/0000914208-19-000256-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2019-05-15 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-19-000256  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 5 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2019-05-15T13:51:38-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-19-000182</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2019-02-14</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420819000182/0000914208-19-000182-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>19602202</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>6 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-19-000182</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420819000182/0000914208-19-000182-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2019-02-14 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-19-000182  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 6 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2019-02-14T10:31:07-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-18-000432</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2018-11-14</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420818000432/0000914208-18-000432-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>181182356</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>6 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-18-000432</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420818000432/0000914208-18-000432-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2018-11-14 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-18-000432  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 6 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2018-11-14T13:30:16-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-18-000380</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2018-08-14</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420818000380/0000914208-18-000380-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>181015401</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>6 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-18-000380</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420818000380/0000914208-18-000380-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2018-08-14 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-18-000380  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 6 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2018-08-14T11:34:11-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-18-000321</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2018-05-15</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420818000321/0000914208-18-000321-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>18835161</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>6 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-18-000321</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420818000321/0000914208-18-000321-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2018-05-15 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-18-000321  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 6 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2018-05-15T13:53:39-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-18-000216</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2018-02-14</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420818000216/0000914208-18-000216-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>18609218</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>6 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-18-000216</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420818000216/0000914208-18-000216-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2018-02-14 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-18-000216  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 6 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2018-02-14T11:34:51-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="13F-HR" />
+      <content type="text/xml">
+        <accession-number>0000914208-17-000502</accession-number>
+        <act>34</act>
+        <file-number>028-11246</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=028-11246&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2017-11-14</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/914208/000091420817000502/0000914208-17-000502-index.htm</filing-href>
+        <filing-type>13F-HR</filing-type>
+        <film-number>171200508</film-number>
+        <form-name>Quarterly report filed by institutional managers, Holdings</form-name>
+        <size>6 MB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0000914208-17-000502</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/914208/000091420817000502/0000914208-17-000502-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2017-11-14 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0000914208-17-000502  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 6 MB</summary>
+      <title>13F-HR  - Quarterly report filed by institutional managers, Holdings</title>
+      <updated>2017-11-14T14:20:07-05:00</updated>
+    </entry>
+    <id>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000914208</id>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;company=invesco+ltd&amp;type=13F-HR&amp;owner=include&amp;start=0&amp;count=40" rel="alternate" type="text/html" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;company=invesco+ltd&amp;type=13F-HR&amp;owner=include&amp;start=0&amp;count=40&amp;output=atom" rel="self" type="application/atom+xml" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0000914208&amp;type=13F-HR%25&amp;datea=&amp;dateb=&amp;owner=include&amp;count=40&amp;output=atom&amp;start=40" rel="next" type="application/atom+xml" />
+    <title>Invesco Ltd. (0000914208)</title>
+    <updated>2026-12-02T23:35:20-05:00</updated>
+</feed>
