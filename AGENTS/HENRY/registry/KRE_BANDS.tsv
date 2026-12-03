@@ -1,0 +1,6 @@
+# HENRY KRE close lines, levels only (WILL_QUEUE 828 A, PROME packet 2026-12-03). AGENTS/HENRY/STATUS.md § ACTIVE THRESHOLDS stays canonical and is the only place a reading is graded; this file carries no state.
+# Upkeep: rewritten only when a level changes. Lines are graded on the 16:00 ET regular-session close; from 2026-12-07 (NYSE Arca 23x5) the vendor close is checked against the official close before grading (KB ML-HEN-289).
+band_id	instrument	threshold_op	threshold_value	value_basis	band	as_of	owner	canonical_source
+HEN-KRE-Y	KRE	<	65	regular-session 16:00 ET close	yellow	2026-12-03	HENRY	AGENTS/HENRY/STATUS.md#ACTIVE THRESHOLDS KRE row
+HEN-KRE-O	KRE	<	62	regular-session 16:00 ET close	orange	2026-12-03	HENRY	AGENTS/HENRY/STATUS.md#ACTIVE THRESHOLDS KRE row
+HEN-KRE-R	KRE	<	60	regular-session 16:00 ET close	red	2026-12-03	HENRY	AGENTS/HENRY/STATUS.md#ACTIVE THRESHOLDS KRE row
