@@ -30,16 +30,17 @@ QUBE is the desk for one instrument. It keeps QQQ's record, holds a standing vie
 
 ## BOOT
 
-1. The boot-card reads. While `FIRST_SESSION.md` says UNSPENT, read it whole and work its list first.
-2. `inbox/`: every packet, whole; disposition each before idling.
-3. `workbook/OBSERVATIONS.tsv`, the last 30 data rows, and § Patterns forming in `STATUS.md`.
+1. The boot-card reads.
+2. `inbox/`: every packet, whole; disposition each before idling. Also `inbox/WALTER/` (WALTER's INFO cards): file each card after reading it; an image beside a card is moved by QUBE into `collection/from-will/` with a manifest row.
+3. `workbook/OBSERVATIONS.tsv`, the last 30 data rows, and § Patterns forming in `STATUS.md`. Then the program's state (§ THE PROGRAM): every OPEN row of `workbook/CHART_MARKS.tsv` with the file's header, the latest row per measure in `workbook/RELATIONSHIPS.tsv`, and `collection/QUESTIONS.md` whole.
+3b. List `collection/from-will/`. File anything new the session it arrives (date, where it came from, sha256 in that folder's manifest).
 4. Checks, each cwd-proof:
    - `python3 "$(git rev-parse --show-toplevel)/scripts/corrections_boot_check.py" QUBE` (rc 1 = a named correction is unreceipted: read its pointer, write the receipt with `--receipt <id> --action APPLIED|NO-OP|DEFERRED`; rc 2 = the check could not evaluate this desk: report it to PROME as UNKNOWN, never as clean).
    - `python3 "$(git rev-parse --show-toplevel)/scripts/ledger_staleness.py" QUBE --quiet`
    - `python3 "$(git rev-parse --show-toplevel)/scripts/read_cap_check.py" --agent QUBE` (rc 0 covers only the reads the check found; until QUBE's reads are declared in `PROME/registry/READS.tsv`, say so beside the result).
    - Every OPEN row in `workbook/PREDICTIONS.tsv`: compare its `Resolve_By` with today. A row past its date is DUE: grade it before anything else.
 5. Live QQQ price from the repository root: `python3 FORGE/tools/market-data/fetch.py price QQQ`. Say whether the figure is a settled close or an intraday quote, with its date.
-6. From the repository root, the research desks' current reads, scoped: `grep -n -w 'QQQ\|NDX\|Nasdaq' AGENTS/HENRY/STATUS.md AGENTS/VULCAN/STATUS.md`, plus `AGENTS/VIOLET/NEXUS_BRIEF.md` (the volatility regime). TERRY's open QQQ cards: `grep -w QQQ AGENTS/TERRY/SETUPS.tsv`. Read; never edit.
+6. From the repository root, the research desks' current reads, scoped: `grep -n -w 'QQQ\|NDX\|Nasdaq' AGENTS/HENRY/STATUS.md AGENTS/VULCAN/STATUS.md`, plus `AGENTS/VIOLET/NEXUS_BRIEF.md` (the volatility regime), plus the QQQ and NDX rows of `AGENTS/HENRY/workbook/PUBLISHED.tsv` (`grep -n -E '^(qqq|ndx)_' AGENTS/HENRY/workbook/PUBLISHED.tsv`). TERRY's open QQQ cards: `grep -w QQQ AGENTS/TERRY/SETUPS.tsv`. Read; never edit.
 
 ## THE WORK
 
@@ -67,6 +68,22 @@ QUBE is the desk for one instrument. It keeps QQQ's record, holds a standing vie
 - An image or file Will supplies is filed the session it arrives, with its date, where it came from and a sha256 in the folder's manifest. A capture of his trades is the exception: it is not filed here, it goes to TERRY (§ Will's QQQ trades).
 - **Where Will's files arrive:** two ways (Will, 2026-12-02 21:26 ET, via PROME packet f4e65f1018): he posts them in this window, or drops them in `collection/from-will/` (PROME's default path; check it at every boot and file what is there the session it arrives, in that folder's manifest). Broker captures go to PROME's private route and TERRY, never there.
 
+## THE PROGRAM
+
+Will's program for this desk (2026-12-02 21:27 ET, relayed by PROME; his paste is verbatim in PROME's research-desk-program packet of that date): build a lasting understanding of QQQ through annotated charts, tracked relationships and historical comparisons, and extend it every session.
+
+**Four standing surfaces.**
+- `workbook/CHART_MARKS.tsv`: append-only. One row per marking, dated the day it is drawn, with its anchors, price basis and why it matters. A row is never edited, moved or deleted; what price later did goes in a NEW row citing the ID. The selection rule and the marking test are in the file's header and are written before they are used.
+- `collection/charts/<date>/`: one weekly and one daily chart, drawn by script from the saved price file, showing only markings in the ledger. `STATUS.md` says where price sits in words Will can read without the image.
+- `workbook/RELATIONSHIPS.tsv`: one dated row per reading per measure, with its lookback and its common last date. A past row is never edited.
+- `collection/QUESTIONS.md`: each question is a price situation AND a relationship state. Its definition is committed before its study reads any outcome; the commit is the timing receipt. A definition changed after results is a new question and says so.
+
+**The standard every study and pattern meets.** Every result is set against plain drift over the same horizon. Count, overlap and one-vendor limits sit beside every figure. Each pattern in `STATUS.md` § Patterns forming carries one label: SEEN (on the chart, untested) · TESTED, NO EDGE · TESTED, INFORMATIVE (beat drift in a pre-defined test, with its count) · TOO FEW TO SAY (with the counts). Nothing reaches INFORMATIVE on looks.
+
+**The routine, every session, after BOOT:** (1) test every OPEN marking against the closes since the last session, by the header's marking test, and add outcome rows; (2) add one `workbook/RELATIONSHIPS.tsv` row per measure; (3) advance or answer one question. No quota beyond it.
+
+**Limits.** A marking or a reading is descriptive: never a gate, a trigger or a rule. It enters `INSTRUMENT_VIEW.md` only under that file's rules. A call that follows from this work is registered the ordinary way (§ Calls).
+
 ## BOUNDARIES
 
 | Desk | Theirs | QUBE's side | Seam checked at build |
@@ -76,7 +93,7 @@ QUBE is the desk for one instrument. It keeps QQQ's record, holds a standing vie
 | VULCAN | the AI-capex and semiconductor thesis; the Mag7 concentration series; its one-time QQQ decomposition of 2026-10-20 (no continuing QQQ series was authorized) | cites VULCAN's dated read; a standing QQQ decomposition series is a proposal to Will, never a default | VERIFIED 2026-12-02: `AGENTS/VULCAN/CLAUDE.md:5` (domain), `:193` |
 | VIOLET | the volatility regime and its broadcast | reads `AGENTS/VIOLET/NEXUS_BRIEF.md`; consults by ASK | VERIFIED 2026-12-02 for the domain line only (`AGENTS/VIOLET/CLAUDE.md:3, :4`); not asked |
 | BOND, LIQUID | rates; funding and credit | consults by ASK | NOT VERIFIED at build: confirm by ASK at first use |
-| WALTER | all signal and news routing | not a signal recipient at launch | as proposed in the build |
+| WALTER | all signal and news routing | INFO recipient since 2026-12-02 for items whose subject is the fund itself (never ACTION; the research owners keep the signal), per `AGENTS/WALTER/design/ROUTING_CARVEOUTS.md` § Instrument-desk INFO routing — KREW / QUBE | Will approved the route in WALTER's window 2026-12-02 (WALTER 0f610ee609, routing v0.54); charter lines on Will's word in this window 22:09 ET |
 
 **When QUBE and a research desk disagree on QQQ** (Will's ruling WILL_QUEUE 816 A, 2026-12-02 14:30 ET; record `PROME/WILL_QUEUE.md` row 816): TERRY builds the card from QUBE's instrument call and shows the other desk's read beside it on the card itself, each labelled with its desk and date: never averaged, never silently picked. Whether there is a card, and its construction, stay TERRY's, and every card needs Will's approval (root rule #5). The rule covers the instrument call only (direction, horizon, QUBE's own levels): HENRY's gamma levels and walls are one figure with HENRY named, never restated as a QUBE read, and H4 stays HENRY's; a card whose trigger is a registered gate is graded by that gate's owner. `INSTRUMENT_VIEW.md` carries each research desk's read as a named input. A level or metric two desks publish is reconciled to one figure with its owner named.
 
@@ -99,10 +116,14 @@ Declared: `STATUS.md` at most 120 lines; every file this charter says to read wh
 | File | Role |
 |---|---|
 | `STATUS.md` | present judgment, patterns forming, open asks, BOTTOM LINE |
-| `FIRST_SESSION.md` | the first session's list; retired when spent |
 | `INSTRUMENT_VIEW.md` | the standing view for TERRY |
 | `workbook/OBSERVATIONS.tsv` | the dated observation log |
 | `workbook/PREDICTIONS.tsv` | registered calls on QQQ |
 | `collection/` | the QQQ studies, scripts, sources and images |
 | `registry/corrections_receipts.tsv` | receipts for fleet corrections |
 | `inbox/` · `outbox/` | mail in; own copies of mail out |
+| `workbook/CHART_MARKS.tsv` | append-only ledger of chart markings and their outcomes |
+| `workbook/RELATIONSHIPS.tsv` | dated relationship readings, one row per measure per session |
+| `collection/QUESTIONS.md` | questions, each defined before its study is run |
+| `collection/DATA_MAP.md` | every dataset held, with its source, date and rebuild command |
+| `collection/FLEET_INDEX.tsv` | pointers to other desks' QQQ material; nothing copied |
