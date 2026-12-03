@@ -1,6 +1,6 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-03 09:58 EST — 12/03 morning session (Will's window, from 09:11 ET): options hand run 2 and positioning run 2 pre-open; SET 4 (PROME packet, Will's order 09:13 ET) COMPLETE, 4A–4I delivered in three packets; `FACT_SHEET.md` written. WQ-820 ruled A (09:32 ET). Judgment unchanged; P4's inside-Nasdaq breadth leg flagged (OBS-QUB-037).**
+**Last Updated: 2026-12-03 09:54 EST — 12/03 morning session (Will's window, from 09:11 ET): options hand run 2 and positioning run 2 pre-open; SET 4 (PROME packet, Will's order 09:13 ET) COMPLETE, 4A–4I delivered in three packets; `FACT_SHEET.md` written. WQ-820 ruled A (09:32 ET). Judgment unchanged; P4's inside-Nasdaq breadth leg flagged (OBS-QUB-037).**
 
 ## Current judgment
 
@@ -97,7 +97,7 @@ QUB-01 resolves 2027-01-15. Before that, re-read the view after the 12/03–12/0
 
 Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, open interest, event box) plus the fleet index: `collection/DATA_MAP.md`. Next index event: Nasdaq-100 annual reconstitution announcement after the close Fri 12/11, effective Mon 12/21 (derived from Nasdaq's rules). Next top-10 results: Micron 12/17 (vendor date; VULCAN agrees).
 
-## BOTTOM LINE — 2026-12-03 09:58 EST (12/03 morning session; SET 4 complete)
+## BOTTOM LINE — 2026-12-03 09:54 EST (12/03 morning session; SET 4 complete)
 
 - **WORK:** options hand run 2 and positioning run 2 (pre-open); SET 4A (frozen list) through 4I (fact sheet), all nine; WQ-820 A recorded in the options README.
 - **CHECKS:** boot: corrections rc 0, staleness rc 0, read cap rc 0 (READS undeclared); pull refused on DAEDALUS/WALTER dirty files (not touched; origin had nothing new); rules committed before every SET 4 table; helper output (4A history list, 4C, 4D, 4E) verified at the artifact; two bugs fixed before use (4A step-3 overfill and ADR regex; 4B partial December).
