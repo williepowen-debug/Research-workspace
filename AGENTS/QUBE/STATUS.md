@@ -33,6 +33,13 @@ Labels: SEEN (on the chart, untested) · TESTED, NO EDGE · TESTED, INFORMATIVE 
 | P1 (SEEN): sharp QQQ V-rebounds in 2026, and the recent ones fail more often than the long-run record says | 2026-12-02 | 2 episodes (Aug, Nov 2026) plus 2 in 2022 from the record | OBS-QUB-002, -003, -004, -009, -010 | the November V is not yet graded; QUB-01 is the first test |
 | P2 (TESTED, NO EDGE): chips lagging during a rebound under the 200-day makes another leg down more likely | 2026-12-02 | Q1: 13 vs 21 episodes since 2004 | `collection/studies/2026-12-02_Q1_rebound-under-200d-chips-lag/` | no edge on the pre-stated test (38% vs 43%); lower median return under chip lag (+1.2% vs +7.7%) is SEEN only |
 | P3 (TESTED, NO EDGE): a sharp V near the highs beats ordinary post-drawdown drift | 2026-12-02 | 18 episodes vs 722 days | `collection/2026-12-02_first-session-rerun/` | 83% vs 83% up at 3 months |
+| P4 (SEEN): this is a chip correction, not a market one: semis gave −6.24 pp of QQQ's −5.96% over 63 sessions while breadth outside tech is the strongest of 13 rebound points since 2006 | 2026-12-02 | 1 episode; Q6 past set 8 repairs vs 4 failures, TOO FEW TO SAY | OBS-QUB-030, -031, -032; REL-QUB-018, -022 | QUBE expects QQQ to keep tracking the chips, not the broad market, until semis' betas (MU 2.53, AMD 2.47) come down. If chips stabilize, the strong broad tape argues for repair; if chips break again, QQQ falls even with SPY firm. Changes mind: QQEW/QQQ turning up with SMH/QQQ |
+
+## SET 2 (PROME 15f1acc4b6, Will 22:37 ET; run 2026-12-02 from 22:41 ET)
+
+- **2B options record** (`collection/options/`): QQQ put/call VOLUME 0.95 on 12/02, 11th percentile of 502 days (OCC, primary, 2 years only). Total volume was ordinary for its trend. Yahoo chain volume is a fraction of OCC's: volume is quoted from OCC only. Open-interest change is unreadable until OCC's 12/03 post. ⚠️ Not flow: free data cannot say who initiated a trade.
+- **2C relationships** (`collection/studies/2026-12-02_SET2C_relationships/`): P4 above. QQQ–10-year correlation turned positive on 2026-11-03 (REGIME-BOUND, 22 flips since 2010). QQQ–high-yield spread −0.75, its strongest in a 3-year record. QQQ–bitcoin +0.64 (REGIME-BOUND since 2020). KREW's KRE–QQQ lockstep +0.71 is read on QQQ's side: QQQ has already corrected, so the nine-episode template does not fit.
+- **2A literature:** see the delivery packet.
 
 ## Combination-watch themes (questions; rows tagged `combo:<theme>` in `workbook/OBSERVATIONS.tsv`)
 
