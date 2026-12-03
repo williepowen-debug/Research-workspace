@@ -1,0 +1,49 @@
+section	claim	path	line	quote
+1	class line	AGENTS/CYPHER/CLAUDE.md	3	TIER-2, EVENT-DRIVEN CYBER → MARKETS DESK
+1	tagline	AGENTS/CYPHER/CLAUDE.md	7	Did it happen, is it confirmed, and could it move money?
+staleness	boot card read set	AGENTS/CYPHER/CLAUDE.md	13	AGENTS/CYPHER/workbook/ESCALATION_WATCH.tsv
+5	weak evidence	AGENTS/CYPHER/CLAUDE.md	14	"no compromise confirmed" is **weak evidence**, not an all-clear
+5	rc 2 not quiet	AGENTS/CYPHER/CLAUDE.md	25	rc 2 = a leg could not certify; check it by hand, never read it as quiet
+1	scope	AGENTS/CYPHER/CLAUDE.md	37	You track **any cyber event that can move money**
+5	event not consequence	AGENTS/CYPHER/CLAUDE.md	39	**You own the EVENT. The desks that own the money own the CONSEQUENCE.**
+4	table splice line 43	AGENTS/CYPHER/CLAUDE.md	43	| `workbook/CHOKEPOINTS.tsv` | The chokepoint map
+4	table splice line 44	AGENTS/CYPHER/CLAUDE.md	44	| `workbook/INCIDENTS.tsv` |
+5	FALSE rows kept	AGENTS/CYPHER/CLAUDE.md	46	a checked-and-refuted claim keeps its row as `FALSE`
+1	crypto narrow ownership	AGENTS/CYPHER/CLAUDE.md	72	**OWNED BY CYPHER, NARROWLY** (WQ-589 B-narrow, Will 2026-11-02
+1	recorded disagreement	AGENTS/CYPHER/CLAUDE.md	82	**a mechanical watch run by WALTER, not a standing desk**
+5	no scanning	AGENTS/CYPHER/CLAUDE.md	90	**No scanning or probing of named institutions**
+5	no exposed-bank lists	AGENTS/CYPHER/CLAUDE.md	91	packets carry counts and the channel
+3	escalation states	AGENTS/CYPHER/CLAUDE.md	101	holds one block of nine rows per **wave** (`Wave_ID`)
+5	machine flags owner sets	AGENTS/CYPHER/CLAUDE.md	104	The machine **flags; you set the State.**
+5	composite rule	AGENTS/CYPHER/CLAUDE.md	115	**Composite = MECHANISM rows only**
+3	idle wakes no one	AGENTS/CYPHER/CLAUDE.md	138	**A KEV listing or an 8-K filed while you are idle wakes no one**
+3b	stamp is the vintage	AGENTS/CYPHER/CLAUDE.md	144	its `Kill rail re-derived:` stamp is the vintage
+4	catalysts no header	AGENTS/CYPHER/CLAUDE.md	192	`docket/CATALYSTS.tsv` carries NONE
+5	test_boot must pass	AGENTS/CYPHER/CLAUDE.md	201	`scripts/test_boot.py` must pass after any `boot.py` edit
+2	current judgment heading	AGENTS/CYPHER/STATUS.md	15	## Current judgment
+3	stance mechanical	AGENTS/CYPHER/STATUS.md	17	MECHANICAL (Log4Shell-shaped): no organisation named at disclosure +30 days
+3	composite totals	AGENTS/CYPHER/STATUS.md	29	**25/40 raw · 16/40 shared-root-adjusted**
+3	escalation gauge	AGENTS/CYPHER/STATUS.md	28	**1 FIRED (row 2, KEV 10/26) · 8 NOT-FIRED**
+5	boundary owners confirmed	AGENTS/CYPHER/STATUS.md	85	**All 11 boundary owners confirmed**
+2	bottom line heading	AGENTS/CYPHER/STATUS.md	120	## BOTTOM LINE
+3b	rail stamp	AGENTS/CYPHER/workbook/EXIT_PROTOCOL.md	3	**Kill rail re-derived: 2026-10-22**
+3	prior no thesis	AGENTS/CYPHER/workbook/EXIT_PROTOCOL.md	5	At build there is a strong prior and no thesis.
+5	R0 review date	AGENTS/CYPHER/workbook/EXIT_PROTOCOL.md	12	| Review date | **2026-12-17**
+5	R0 never automatic	AGENTS/CYPHER/workbook/EXIT_PROTOCOL.md	15	**Never automatic** — dormancy is a ROSTER change (Will's)
+5	quiet first cycle expected	AGENTS/CYPHER/workbook/EXIT_PROTOCOL.md	17	A quiet first cycle is therefore the EXPECTED outcome
+5	letter risk	AGENTS/CYPHER/workbook/EXIT_PROTOCOL.md	55	The R1 sentence requires a named organisation
+3b	R1 result heading	AGENTS/CYPHER/workbook/EXIT_PROTOCOL.md	58	## R1 RESULT — 2026-11-20
+3b	R1 state	AGENTS/CYPHER/workbook/EXIT_PROTOCOL.md	61	**R1 state: MECHANICAL (Log4Shell-shaped).**
+5	quiet about names	AGENTS/CYPHER/workbook/EXIT_PROTOCOL.md	62	the quiet is a quiet about NAMES
+1	frozen no book	AGENTS/CYPHER/TRADE.md	3	**FROZEN 2026-10-22 — NO BOOK BY CHARTER.**
+4	files moved verbatim	AGENTS/CYPHER/FILES.md	3	Moved here VERBATIM from `CLAUDE.md` § FILES at 2026-10-29 13:58 EDT
+4	FILES has incidents right	AGENTS/CYPHER/FILES.md	19	| `workbook/INCIDENTS.tsv` | The incident ledger
+3	predictions header	AGENTS/CYPHER/workbook/PREDICTIONS.tsv	1	Next: CYP-05..08 dated search 2026-12-29..12-31
+5	KEV-SEEN token	AGENTS/CYPHER/boot.py	24	owner adds `KEV-SEEN:<CVE>@<dateAdded>` to the row's Watch_Keys
+2	boot built from GIBBS pattern	AGENTS/CYPHER/boot.py	7	Built by DAEDALUS 2026-10-22 (CYPHER build; pattern = GIBBS boot.py 2026-10-14).
+2	escalation header	AGENTS/CYPHER/workbook/ESCALATION_WATCH.tsv	2	# Cadence: EVENT-DRIVEN | Last re-pull ATTEMPTED: 2026-11-26
+2	KB seed rows	AGENTS/CYPHER/workbook/KB.tsv	2	Rows 001-012 SEEDED AT BUILD by DAEDALUS
+2	charter size	AGENTS/CYPHER/CLAUDE.md	0	BYTES=23480
+2	status size	AGENTS/CYPHER/STATUS.md	0	BYTES=23990
+2	incidents size	AGENTS/CYPHER/workbook/INCIDENTS.tsv	0	BYTES=222125
+2	boot size	AGENTS/CYPHER/boot.py	0	BYTES=37724

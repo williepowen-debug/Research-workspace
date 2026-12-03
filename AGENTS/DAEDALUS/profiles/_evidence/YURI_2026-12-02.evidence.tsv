@@ -1,0 +1,52 @@
+section	claim	path	line	quote
+1	class line	AGENTS/YURI/CLAUDE.md	4	**Class:** Market (feeder/intent — NEVER proposes trades)
+1	wired	AGENTS/YURI/CLAUDE.md	5	**Wired:** 2026-09-24 by DAEDALUS on Will's word
+5	L443 standing obligation	AGENTS/YURI/CLAUDE.md	6	**Standing obligation:** DOCKET **L443**
+1	tagline	AGENTS/YURI/CLAUDE.md	8	Hold the actor whole. Cite the channel desks, never copy them.
+1	domain	AGENTS/YURI/CLAUDE.md	14	You own **Russian STATE ACTION AND INTENT, irrespective of target**
+1	never proposes trades	AGENTS/YURI/CLAUDE.md	16	**You NEVER propose Russia trades**
+1	not macro	AGENTS/YURI/CLAUDE.md	18	**NOT Russia macro.** GDP, Rosstat, the rouble are pricing-desk inputs.
+1	three conditions	AGENTS/YURI/CLAUDE.md	22	## THE THREE NON-NEGOTIABLE CONDITIONS (WQ-267)
+1	chain	AGENTS/YURI/CLAUDE.md	31	### DECISION → OBJECT → TARGET → REACTION
+5	OSPREY phrases kept	AGENTS/YURI/CLAUDE.md	33	the two phrases are load-bearing and are kept
+5	HAWK null	AGENTS/YURI/CLAUDE.md	34	**HAWK = the REACTION, INCLUDING ITS NULL**
+5	document test	AGENTS/YURI/CLAUDE.md	37	NAMED, DATED, PUBLISHED INSTRUMENT OF THE RUSSIAN STATE
+5	vintage on not located	AGENTS/YURI/CLAUDE.md	39	The reason of record for such a call carries its own VINTAGE
+5	undetermined legitimate	AGENTS/YURI/CLAUDE.md	40	**UNDETERMINED is a legitimate close**
+5	boundary failure rule	AGENTS/YURI/CLAUDE.md	49	flag PROME for re-ruling; do not widen it locally
+5	one decision one row	AGENTS/YURI/CLAUDE.md	52	A decision is NOT re-logged per object
+5	empty pointer	AGENTS/YURI/CLAUDE.md	54	**EMPTY-POINTER CHECK (OSPREY amendment 2 of 9/18):**
+3	cite never copy	AGENTS/YURI/CLAUDE.md	57	**Desks you CITE, never copy:**
+3	part A	AGENTS/YURI/CLAUDE.md	61	**Part A — `workbook/INTENT_LEDGER.tsv` (thesis-level, dated).**
+5	class 3 tokens only	AGENTS/YURI/CLAUDE.md	63	**`status` uses Class 3 tokens ONLY**
+5	bands banned	AGENTS/YURI/CLAUDE.md	65	the TWN-01 defect. Bands are banned here.
+3b	registered in LEDGERS	AGENTS/YURI/CLAUDE.md	66	registered in `AGENTS/DAEDALUS/scorecards/LEDGERS.tsv`
+3b	part B heading	AGENTS/YURI/CLAUDE.md	68	**Part B — the DESK-level self-falsifier (anti-commentary)
+3b	live letter sentence	AGENTS/YURI/CLAUDE.md	69	**The live letter is the open YUR-F0x row in `workbook/INTENT_LEDGER.tsv`**
+5	graded by DAEDALUS	AGENTS/YURI/CLAUDE.md	71	Graded by DAEDALUS at the row's date
+3	score handle	AGENTS/YURI/CLAUDE.md	74	Independence: actions sharing one root instrument count once.
+5	never around WALTER	AGENTS/YURI/CLAUDE.md	77	**Never route a signal around WALTER**
+5	boot never grades	AGENTS/YURI/CLAUDE.md	86	It never grades evidence.
+5	fetched not read	AGENTS/YURI/CLAUDE.md	90	Never mark a body read merely because its title or PDF was fetched.
+4	boot card position	AGENTS/YURI/CLAUDE.md	92	## ⚡ SPAWNED-MODE BOOT CARD
+staleness	boot card read set	AGENTS/YURI/CLAUDE.md	94	`AGENTS/YURI/workbook/INTENT_LEDGER.tsv`; then `AGENTS/YURI/inbox/`
+4	monthly archive rule	AGENTS/YURI/CLAUDE.md	104	into `archive/STATUS_ARCHIVE_<YYYY-MM>.md` until <70% (22,785 B)
+2	last updated	AGENTS/YURI/STATUS.md	3	**Last Updated: 2026-11-30**: PROME prome-62 wake on the due row DOCKET L1198
+3	score line	AGENTS/YURI/STATUS.md	11	**Convergence handle `Score (1–5)`: 3**, set by YURI 2026-11-20 12:05 ET
+3	band 3 meaning	AGENTS/YURI/STATUS.md	13	**3 = announced, not yet fired:**
+6	no consumers	AGENTS/YURI/STATUS.md	16	**Consumers:** GATES.tsv has 0 YURI rows
+2	intent reads heading	AGENTS/YURI/STATUS.md	18	`workbook/INTENT_LEDGER.tsv` is canonical; this table mirrors it
+5	F02 counts calls made	AGENTS/YURI/STATUS.md	26	4 of 3 at 28.11 (3 without C01)
+3	YUR-009 open	AGENTS/YURI/STATUS.md	30	| YUR-009 | Russia agrees an energy or Black Sea strike moratorium
+2	bottom line heading	AGENTS/YURI/STATUS.md	69	## BOTTOM LINE
+3b	ledger header	AGENTS/YURI/workbook/INTENT_LEDGER.tsv	1	# YURI INTENT_LEDGER — LIVE — Last real data refresh: 2026-11-30
+5	ledger token rule	AGENTS/YURI/workbook/INTENT_LEDGER.tsv	2	# CLASS 3 status tokens ONLY (BLUEPRINTS/STATE_VOCABULARY.md)
+5	ledger schema rule	AGENTS/YURI/workbook/INTENT_LEDGER.tsv	3	# SCHEMA RULE: one row per citable Russian-state INSTRUMENT
+3b	F01 rotated	AGENTS/YURI/workbook/INTENT_LEDGER.tsv	7	# YUR-F01 (MISS 2026-10-28, unscored desk falsifier
+2	ledger glob	AGENTS/YURI/workbook/LEDGER_GLOB	2	INTENT_LEDGER.tsv is BOTH the desk's falsification surface and its prediction ledger
+5	boot perimeter	AGENTS/YURI/scripts/boot.py	4	CHECK_STANDARD perimeter: row dates and YUR-004 registered checkpoints only.
+5	boot rc	AGENTS/YURI/scripts/boot.py	9	rc 0 no work due; 1 due; 2 cannot certify.
+2	charter size	AGENTS/YURI/CLAUDE.md	0	BYTES=15886
+2	status size	AGENTS/YURI/STATUS.md	0	BYTES=23369
+2	ledger size	AGENTS/YURI/workbook/INTENT_LEDGER.tsv	0	BYTES=23827
+2	brief size	AGENTS/YURI/NEXUS_BRIEF.md	0	BYTES=19130

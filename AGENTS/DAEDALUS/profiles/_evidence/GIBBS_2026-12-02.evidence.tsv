@@ -1,0 +1,41 @@
+section	claim	path	line	quote
+1	tier-2 event-driven class	AGENTS/GIBBS/CLAUDE.md	3	TIER-2, EVENT-DRIVEN MULTI-NAME COMPARISON DESK
+1	tagline question	AGENTS/GIBBS/CLAUDE.md	7	Is it the banks, or is it the regionals?
+1	two questions only	AGENTS/GIBBS/CLAUDE.md	38	for **two questions and only two**
+staleness	boot card read set	AGENTS/GIBBS/CLAUDE.md	13	AGENTS/GIBBS/workbook/PERIMETER.tsv
+5	named list not asset line	AGENTS/GIBBS/CLAUDE.md	14	the perimeter is a **NAMED LIST**, not an asset line
+2	boot.py legs	AGENTS/GIBBS/CLAUDE.md	17	ledger staleness · predictions-due · prints-due · perimeter re-cut
+3	WALTER intake via board_log	AGENTS/GIBBS/CLAUDE.md	28	search each signal_id with `grep -F` in `board_log.tsv`
+5	NEXUS brief last write-back	AGENTS/GIBBS/CLAUDE.md	31	it is the last write-back, after the final STATUS commit
+5	HBAN stays REGINALD's	AGENTS/GIBBS/CLAUDE.md	46	**HBAN stays REGINALD's**
+3	three tag tokens	AGENTS/GIBBS/CLAUDE.md	52	tagged `INDUSTRY-WIDE` / `REGIONAL-ONLY` / `NOT-YET-DETERMINABLE`
+5	one figure with BROCK	AGENTS/GIBBS/CLAUDE.md	59	the NDFI / private-credit leg is ONE figure with BROCK
+5	foreign IHCs no owner	AGENTS/GIBBS/CLAUDE.md	65	**NO OWNER** (HANS reads the European parents)
+3	no thresholds at build	AGENTS/GIBBS/CLAUDE.md	84	**No thresholds and no grades at build** (WQ-426)
+5	FFIEC NIC blocked	AGENTS/GIBBS/CLAUDE.md	96	**BLOCKED — CAPTCHA (HTTP 403) on every endpoint**
+5	priority tokens	AGENTS/GIBBS/CLAUDE.md	106	Priority cells hold `P1/P2/P3` text tokens only
+3b	kill rail stamp is the vintage	AGENTS/GIBBS/CLAUDE.md	114	its `Kill rail re-derived:` stamp is the vintage
+3	predictions empty at build	AGENTS/GIBBS/CLAUDE.md	125	**empty at build by design**
+4	STATUS budget rule	AGENTS/GIBBS/CLAUDE.md	154	**STATUS.md ≤250 lines and under the 32,550 B read budget**
+4	catalysts carries no header	AGENTS/GIBBS/CLAUDE.md	157	`docket/CATALYSTS.tsv` carries NONE
+2	current judgment heading	AGENTS/GIBBS/STATUS.md	9	## Current judgment
+3	tag counts	AGENTS/GIBBS/STATUS.md	23	Tags 17 INDUSTRY-WIDE · 6 REGIONAL-ONLY · 41 NOT-YET-DETERMINABLE
+3	GIB-01 open	AGENTS/GIBBS/STATUS.md	35	GIB-01 OPEN, 70% [2026-11-19], Resolve_By 2027-03-15
+2	bottom line heading	AGENTS/GIBBS/STATUS.md	59	## BOTTOM LINE
+1	WQ-692 keep	AGENTS/GIBBS/STATUS.md	5	**WQ-692 RULED KEEP (Will, 2026-11-16 13:24 ET, verbatim):**
+3b	rail stamp	AGENTS/GIBBS/workbook/EXIT_PROTOCOL.md	3	**Kill rail re-derived: 2026-10-21**
+3b	dormancy struck	AGENTS/GIBBS/workbook/EXIT_PROTOCOL.md	14	**struck 2026-11-19 per WQ-692:**
+3b	zero cites result	AGENTS/GIBBS/workbook/EXIT_PROTOCOL.md	18	**0 qualifying cites.**
+3	questions not a thesis	AGENTS/GIBBS/workbook/EXIT_PROTOCOL.md	5	At build there is no thesis to kill, only questions.
+1	frozen no book	AGENTS/GIBBS/TRADE.md	3	**FROZEN 2026-10-14 — NO BOOK BY CHARTER.**
+3	predictions header	AGENTS/GIBBS/workbook/PREDICTIONS.tsv	1	Last real data refresh: 2026-11-19 (GIB-01 registered, first row)
+5	membership is this list	AGENTS/GIBBS/workbook/PERIMETER.tsv	2	Membership is THIS LIST, never an asset line.
+2	reads row grain	AGENTS/GIBBS/workbook/READS.tsv	2	One row per firm x item x quarter.
+5	KB seed rows	AGENTS/GIBBS/workbook/KB.tsv	2	Rows 001-008 SEEDED AT BUILD by DAEDALUS
+5	boot exit codes	AGENTS/GIBBS/boot.py	19	0 quiet · 1 REVIEW · 2 a leg FAILED / cannot certify
+5	drill clock	AGENTS/GIBBS/boot.py	20	GIBBS_BOOT_TODAY=YYYY-MM-DD overrides today for drills ONLY
+3	inbox unprocessed by definition	AGENTS/GIBBS/inbox/PROTOCOL.md	3	Everything present is **unprocessed by definition**
+2	charter size	AGENTS/GIBBS/CLAUDE.md	0	BYTES=19828
+2	status size	AGENTS/GIBBS/STATUS.md	0	BYTES=24448
+2	reads size	AGENTS/GIBBS/workbook/READS.tsv	0	BYTES=52191
+2	kb size	AGENTS/GIBBS/workbook/KB.tsv	0	BYTES=100768

@@ -1,0 +1,55 @@
+section	claim	path	line	quote
+1	class line	AGENTS/ISHM/CLAUDE.md	3	TIER-2, PRINT-DRIVEN US INDUSTRIAL-CYCLE DESK
+1	built	AGENTS/ISHM/CLAUDE.md	4	**Built:** 2026-10-23 by DAEDALUS
+1	tagline	AGENTS/ISHM/CLAUDE.md	16	Is the factory upturn real demand, or borrowed from next year?
+4	boot card names root reads	AGENTS/ISHM/CLAUDE.md	23	root `CLAUDE.md` and `USER.md`, in full;
+5	survey is not output	AGENTS/ISHM/CLAUDE.md	26	**Critical semantics:** a survey is not output.
+1	the question	AGENTS/ISHM/CLAUDE.md	63	Is the US manufacturing upturn real end-demand
+1	composition	AGENTS/ISHM/CLAUDE.md	65	**What separates the readings is composition**
+5	J1 import caveat	AGENTS/ISHM/CLAUDE.md	79	**GPUs and servers are largely imported**
+5	J2 volumes not rates	AGENTS/ISHM/CLAUDE.md	80	Volumes, not rates, are the test
+1	never re-grade	AGENTS/ISHM/CLAUDE.md	82	You never re-grade their theses.
+5	frozen eight	AGENTS/ISHM/CLAUDE.md	93	**The list changes only by a Will-gated re-cut**
+5	one figure owner	AGENTS/ISHM/CLAUDE.md	110	## BOUNDARIES — one figure owner per metric
+5	47 trigger moved from HENRY	AGENTS/ISHM/CLAUDE.md	116	moved from HENRY by WQ-507 A (Will 2026-10-23 10:38 ET)
+3	other bands owed	AGENTS/ISHM/CLAUDE.md	152	**None registered.** Set at the first session with base rates
+5	final not flash	AGENTS/ISHM/CLAUDE.md	154	a ledger row takes the FINAL, never the flash
+5	vintage mismatch	AGENTS/ISHM/CLAUDE.md	156	Comparing a first print with a revised one is a basis mismatch
+5	shared root	AGENTS/ISHM/CLAUDE.md	164	a strong ISM and a strong IP are not two confirmations
+5	ISM history paywalled	AGENTS/ISHM/CLAUDE.md	173	**Full ISM history is paywalled and is not on FRED.
+3	summons registration	AGENTS/ISHM/CLAUDE.md	179	**PROME registers it in `SUMMONS_LEDGERS`
+3	predictions empty by design	AGENTS/ISHM/CLAUDE.md	204	`workbook/PREDICTIONS.tsv` is **empty at build by design**
+3	WQ-601 unit 4	AGENTS/ISHM/CLAUDE.md	210	Approval for new prediction rows follows WQ-601 unit 4
+4	archive rule	AGENTS/ISHM/CLAUDE.md	266	into `archive/STATUS_ARCHIVE_<date>.md` until under 70%
+4	catalysts no header	AGENTS/ISHM/CLAUDE.md	271	`docket/CATALYSTS.tsv` carries NONE
+2	current judgment heading	AGENTS/ISHM/STATUS.md	7	## Current judgment
+3	judgment sentence	AGENTS/ISHM/STATUS.md	9	the factory upturn is real, narrow, and its durability unproved
+5	all vintages preserved	AGENTS/ISHM/STATUS.md	11	(**124 rows**, all prior vintages preserved)
+3	trigger not fired	AGENTS/ISHM/STATUS.md	16	**NOT-FIRED**, November 55.4; strict <47, first-published, WQ-507 A
+3b	R1 cannot fire	AGENTS/ISHM/STATUS.md	18	**CANNOT-FIRE on source, both branches** (issuer blocked)
+3	mechanism scores	AGENTS/ISHM/STATUS.md	32	**18/35 raw**, shared-root **13/25**, unchanged since November 6
+3	zero predictions	AGENTS/ISHM/STATUS.md	33	Zero prediction rows; TRADE.md FROZEN
+4	git log pointer	AGENTS/ISHM/STATUS.md	45	Earlier history: `git log -p -- AGENTS/ISHM/STATUS.md`.
+3	no survey band	AGENTS/ISHM/STATUS.md	47	desk recommendation is to register no survey band
+2	bottom line heading	AGENTS/ISHM/STATUS.md	51	## BOTTOM LINE
+3b	rail stamp	AGENTS/ISHM/workbook/EXIT_PROTOCOL.md	3	**Kill rail re-derived: 2026-11-06** — R1 only, re-pointed by WQ-643 A.
+3b	R0 review	AGENTS/ISHM/workbook/EXIT_PROTOCOL.md	7	Review **January 29, 2027**, registered in docket/CATALYSTS.tsv.
+3	FROM state	AGENTS/ISHM/workbook/EXIT_PROTOCOL.md	11	**FROM state:** mixed, selective industrial upturn
+3b	no live print precedent	AGENTS/ISHM/workbook/EXIT_PROTOCOL.md	81	This grade left R1 with no live named print
+3b	Dec 1 grade heading	AGENTS/ISHM/workbook/EXIT_PROTOCOL.md	93	## December 1 grade at the November S&P final
+5	stopped on 403	AGENTS/ISHM/workbook/EXIT_PROTOCOL.md	99	all HTTP 403); stopped, no retry or workaround
+1	frozen no book	AGENTS/ISHM/TRADE.md	3	**FROZEN 2026-10-23 — NO BOOK BY CHARTER.**
+6	signals route is L4 leg	AGENTS/ISHM/TRADE.md	9	Until then the signals route is the L4 leg
+5	perimeter banner	AGENTS/ISHM/PERIMETER.tsv	1	a proposed ninth name is a proposal, never an addition
+3	predictions header	AGENTS/ISHM/workbook/PREDICTIONS.tsv	1	Last real data refresh: 2026-10-23 (empty by design)
+2	prints grain	AGENTS/ISHM/workbook/PRINTS.tsv	3	# One row per Series x Ref_Period x Vintage.
+2	VX direction	AGENTS/ISHM/workbook/VX.tsv	3	a HIGH score means evidence that the upturn is BORROWED or ROLLING OVER
+2	FLOW seeded untested	AGENTS/ISHM/workbook/FLOW.tsv	4	# ALL ROWS SEEDED UNTESTED BY DAEDALUS AT BUILD
+2	KB seed rows	AGENTS/ISHM/workbook/KB.tsv	2	Rows 001-004 SEEDED AT BUILD by DAEDALUS
+5	missed prints leg	AGENTS/ISHM/boot.py	14	every PAST catalyst whose event cell starts with a [SERIES-KEY]
+5	perimeter leg	AGENTS/ISHM/boot.py	20	PERIMETER.tsv carries the FROZEN banner and EXACTLY the eight ruled tickers
+5	drill hooks	AGENTS/ISHM/boot.py	32	Drill hooks (never set in a real boot
+2	charter size	AGENTS/ISHM/CLAUDE.md	0	BYTES=23619
+2	status size	AGENTS/ISHM/STATUS.md	0	BYTES=18105
+2	prints size	AGENTS/ISHM/workbook/PRINTS.tsv	0	BYTES=76555
+2	exit size	AGENTS/ISHM/workbook/EXIT_PROTOCOL.md	0	BYTES=19305
