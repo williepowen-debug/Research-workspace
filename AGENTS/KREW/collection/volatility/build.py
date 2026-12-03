@@ -64,7 +64,7 @@ for a in ("Low", "Trigger"):
 # 6 implied vol
 ivf = sorted(f for f in S.glob("kre_iv_read_*.csv") if "UNUSABLE" not in f.name)
 say("\n6. IMPLIED VOLATILITY (Yahoo impliedVolatility field, strike nearest spot, average of call and put)")
-if not ivf: say("no usable chain read held (the 09:27 ET pre-open read had zero bids and asks: kept, marked UNUSABLE)")
+if not ivf: say("no usable chain read held: Yahoo reads at 09:27 ET (pre-open) and 09:38 ET (after the open) both returned zero bids and asks and near-zero impliedVolatility fields; both kept, marked UNUSABLE")
 else:
     iv = pd.read_csv(ivf[-1]); say(f"read {iv.read.iloc[0]}, spot {iv.spot.iloc[0]:.2f}, file {ivf[-1].name}")
     for exp, g in iv.groupby("expiry"):
