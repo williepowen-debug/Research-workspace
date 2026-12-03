@@ -1,28 +1,44 @@
 #!/usr/bin/env python3
-"""levels_page.py — build the data files behind the QQQ and KRE levels page (WILL_QUEUE 827 A, Will 2026-12-03).
+"""levels_page.py — build the data files behind the QQQ and KRE levels page (WILL_QUEUE 827 A and 828 A, Will 2026-12-03).
 
 The page is a DRAWING of records the desks already keep; this script adds no level of its own.
-  levels  <- AGENTS/QUBE/workbook/CHART_MARKS.tsv and AGENTS/KREW/workbook/CHART_MARKS.tsv (append-only ledgers)
-  calls   <- AGENTS/{QUBE,KREW}/workbook/PREDICTIONS.tsv (scored calls)
-  events  <- PROME/DOCKET.tsv (PENDING rows dated today or later whose owner cell names KREW or QUBE)
-  prices  <- Yahoo daily bars, unadjusted closes (the basis the ledgers name), settled sessions only
+  levels   <- AGENTS/QUBE/workbook/CHART_MARKS.tsv and AGENTS/KREW/workbook/CHART_MARKS.tsv (append-only ledgers):
+              markings, and the outcome, met, filled and correction rows that cite them
+  others   <- other desks' KRE lines, drawn under the owner's name and never as a KREW marking:
+              AGENTS/REGINALD/registry/THRESHOLDS.tsv (metric KRE-PRICE) and AGENTS/HENRY/registry/KRE_BANDS.tsv
+  calls    <- AGENTS/{QUBE,KREW}/workbook/PREDICTIONS.tsv (scored calls)
+  dates    <- AGENTS/{QUBE,KREW}/workbook/CALENDAR.tsv (market dates with the desk's measured effect) and
+              PROME/DOCKET.tsv (PENDING rows dated today or later whose first owner is KREW or QUBE alone)
+  view     <- the line beginning "**Page line (UNSCORED, dated YYYY-MM-DD):**" in each desk's INSTRUMENT_VIEW.md
+  prices   <- Yahoo daily bars, unadjusted closes (the basis the ledgers name), settled sessions only
+  relative <- KRE against KBWB and SMH against QQQ, on dividend-adjusted closes (a ratio of unadjusted closes
+              jumps on ex-dividend dates); context only, no desk level depends on it
+What the script computes itself, each from a desk's own written rule and labelled on the page: a level's distance
+from the last close; which markings sit within 0.5% of each other (one area); how many dated turns a marking rests
+on and which are provisional (fewer than 10 sessions since the turn: the ledgers' selection rule).
 
-Run from the repository root:  .venv/bin/python -I PROME/tools/levels_page.py [--offline]
-  --offline  use the desks' saved price files instead of a fresh pull (they may end a session or two earlier)
+Run from the repository root:  .venv/bin/python -I PROME/tools/levels_page.py [--offline] [--allow-evening] [--selftest]
+  --offline  use the desks' saved price files instead of a fresh pull (they may end a session or two earlier;
+             the relative line is then left out)
 Writes CSV files to PROME/state/levels_page/ and prints one line per file. It publishes nothing. To republish,
 PROME uploads the seven CSV files to the artifact as assets and points each dataset at its new file address
 (the page itself, PROME/state/levels_page/index.html, changes only when the drawing changes). Prices are as of the last settled close in the file, never live
-(root rule #4 governs any fill). One vendor.
+(root rule #4 governs any fill). One vendor. Rebuilt after each settled close on days PROME is in session (828 A).
 """
-import argparse, csv, datetime as dt, pathlib, re, sys
+import argparse, csv, datetime as dt, pathlib, re, subprocess, sys
 import pandas as pd
 
 ROOT = next(p for p in pathlib.Path(__file__).resolve().parents if (p / ".git").exists())
 OUT = ROOT / "PROME/state/levels_page"
 DESKS = {
-    "QQQ": {"desk": "QUBE", "saved": "AGENTS/QUBE/collection/2026-12-02_A1_price-history/sources/yahoo_QQQ.csv"},
-    "KRE": {"desk": "KREW", "saved": "AGENTS/KREW/collection/volatility/source/KRE_ohlc.csv"},
+    "QQQ": {"desk": "QUBE", "saved": "AGENTS/QUBE/collection/2026-12-02_A1_price-history/sources/yahoo_QQQ.csv",
+            "peer": "SMH", "rel": "peer/fund", "rel_name": "Chips (SMH) against QQQ"},
+    "KRE": {"desk": "KREW", "saved": "AGENTS/KREW/collection/volatility/source/KRE_ohlc.csv",
+            "peer": "KBWB", "rel": "fund/peer", "rel_name": "KRE against the large banks (KBWB)"},
 }
+NEAR = 0.005        # markings within 0.5% of each other are one area: the ledgers' own "within 0.5% of a level" tolerance
+PROVISIONAL = 10    # a turn with fewer than 10 sessions after it is provisional: the ledgers' selection rule
+OPS = {"<": "under", "<=": "at or under", ">": "over", ">=": "at or over"}
 DRAWABLE = {"high", "low", "zone", "gap", "average", "trend line"}
 ET = dt.timezone(dt.timedelta(hours=-5))  # EST; the settled-bar cut below only needs the hour
 
@@ -53,17 +69,36 @@ def load_prices(ticker, offline, cut):
             import yfinance as yf
             h = yf.Ticker(ticker).history(period="2y", auto_adjust=False)
             if len(h) > 250:
-                df = h[["Close"]].copy(); df.index = pd.to_datetime(df.index.date); src = "Yahoo daily bars, fresh pull"
+                df = h[["Close", "Adj Close"]].rename(columns={"Adj Close": "Adj"}).copy()
+                df.index = pd.to_datetime(df.index.date); src = "Yahoo daily bars, fresh pull"
         except Exception as e:  # fall back, and say so
             print(f"  ! {ticker}: fresh pull failed ({type(e).__name__}); using the saved desk file", file=sys.stderr)
     if df is None:
         s = pd.read_csv(ROOT / DESKS[ticker]["saved"], index_col=0, parse_dates=True)
         df = s[["Close"]].copy(); df.index = pd.to_datetime(pd.to_datetime(df.index, utc=True).date)
-    df = df.dropna()
+    df = df.dropna(subset=["Close"])
     df = df[df.index.date <= cut]
     for w in (20, 50, 200):
         df[f"sma{w}"] = df["Close"].rolling(w).mean()
-    return df.tail(505), src
+    return df.tail(505).copy(), src
+
+
+def add_relative(ticker, df, offline):
+    """Adds df['rel'], the fund against its peer on dividend-adjusted closes. Returns a note when it cannot."""
+    k = DESKS[ticker]; df["rel"] = float("nan")
+    if offline or "Adj" not in df:
+        return "The relative line is left out of this build: it needs a fresh price pull."
+    try:
+        import yfinance as yf
+        h = yf.Ticker(k["peer"]).history(period="2y", auto_adjust=False)
+        p = h["Adj Close"].copy(); p.index = pd.to_datetime(p.index.date); p = p.reindex(df.index)
+        df["rel"] = df["Adj"] / p if k["rel"] == "fund/peer" else p / df["Adj"]
+    except Exception as e:
+        print(f"  ! {ticker}: peer pull failed ({type(e).__name__}); no relative line", file=sys.stderr)
+        return "The relative line is left out of this build: the comparison fund's prices did not load."
+    if df["rel"].notna().sum() < 60:
+        return "The relative line is left out of this build: too few sessions of the comparison fund."
+    return ""
 
 
 def read_tsv(path):
@@ -71,16 +106,103 @@ def read_tsv(path):
     return list(csv.DictReader(rows, delimiter="\t"))
 
 
-def short_status(s):
-    s = (s or "").strip()
-    for k in ("TESTED-HELD", "TESTED-BROKE", "RETIRED"):
-        if s.startswith(k):
-            return k.replace("TESTED-", "Tested: ").replace("HELD", "held").replace("BROKE", "broke").replace("RETIRED", "Retired")
-    if "hindsight" in s:
-        return "Open, untested (drawn on past prices)"
+def base_state(status, drawn):
+    s = (status or "").strip()
     if "tracked level" in s:
-        return "Open (recomputed each session)"
+        return "Recomputed each session"
+    if "hindsight" in s:
+        return f"Not yet tested (drawn {drawn} on past prices)"
     return "Open" if s.startswith("OPEN") else s[:40]
+
+
+def outcome_state(status, row_date):
+    """(rank, text) for a ledger row that cites a marking; rank 0 = not a state row (a correction or a note)."""
+    s = (status or "").strip()
+    d = (re.search(r"\d{4}-\d{2}-\d{2}", s) or [row_date])[0]  # the session named in Status; a backfilled row is dated the day written
+    if s.startswith("TESTED-HELD"):
+        return 3, f"Tested: held ({d})"
+    if s.startswith("TESTED-BROKE"):
+        return 3, f"Tested: broke ({d})"
+    if s.startswith("RETIRED"):
+        return 3, f"Retired ({d})"
+    if s.startswith("FILLED"):
+        return 3, f"Filled ({d})"
+    if s.startswith("MET"):
+        return 2, f"Met, under test since {d}"
+    return 0, ""
+
+
+def rests_on(kind, pts, index):
+    """How many dated turns a marking rests on, and how many are provisional by the ledgers' 10-session rule."""
+    if kind in ("gap", "average") or not pts:
+        return "—"
+    n = len(pts)
+    if kind == "trend line":
+        return f"{n} points"
+    prov = sum(1 for d, _ in pts if int((index > pd.Timestamp(d)).sum()) < PROVISIONAL)
+    return f"{n} turn{'s' if n != 1 else ''}" + (f", {prov} provisional" if prov else "")
+
+
+def assign_areas(levels):
+    """Markings within NEAR of each other become one area. Other desks' lines and the sloping trend line stay out."""
+    own = sorted((l for l in levels if l["owner_kind"] == "own" and l["kind"] != "trend line"), key=lambda l: float(l["lo"]))
+    groups = []
+    for l in own:
+        if groups and float(l["lo"]) <= groups[-1]["hi"] * (1 + NEAR):
+            groups[-1]["rows"].append(l); groups[-1]["hi"] = max(groups[-1]["hi"], float(l["hi"]))
+        else:
+            groups.append({"rows": [l], "lo": float(l["lo"]), "hi": float(l["hi"])})
+    for g in groups:
+        if len(g["rows"]) > 1:
+            for l in g["rows"]:
+                l["area"] = f"{g['lo']:.2f} to {g['hi']:.2f}"; l["area_n"] = str(len(g["rows"]))
+    n_own = len(own) + sum(1 for l in levels if l["owner_kind"] == "own" and l["kind"] == "trend line")
+    n_areas = len(groups) + (n_own - len(own))
+    return f"{n_own} markings in {n_areas} places" if n_areas < n_own else f"{n_own} markings, none overlapping"
+
+
+def position(lo, hi, last_close):
+    if lo <= last_close <= hi:
+        return "inside", 0.0
+    if last_close < lo:
+        return "above price", (lo / last_close - 1) * 100
+    return "below price", (hi / last_close - 1) * 100
+
+
+def other_lines(ticker, last_close):
+    """Other desks' lines on this fund, read from a table the owner keeps. Returns (rows, sentence)."""
+    if ticker != "KRE":
+        return [], ""
+    rows, said = [], []
+    def add(owner, rid, op, val, basis, tail, as_of, date_label):
+        v = float(val); pos, dist = position(v, v, last_close)
+        rows.append({"id": rid, "ticker": ticker, "owner": owner, "owner_kind": "other", "kind": f"{owner}'s line",
+                     "lo": f"{v:.2f}", "hi": f"{v:.2f}", "level": f"{v:.2f}", "position": pos,
+                     "dist_pct": f"{dist:+.1f}" if pos != "inside" else "0.0",
+                     "why": f"{owner} watches for a close {OPS.get(op, op)} {v:g} ({basis}){tail}",
+                     "status": f"{owner}'s line: whether it has fired is graded only in {owner}'s own records",
+                     "touches": "—", "drawn": as_of, "anchors": "", "desk_note": f"{date_label} {as_of}", "updates": "",
+                     "area": "", "area_n": "", "fold": "", "line_x1": "", "line_y1": "", "sort": f"{v:.4f}"})
+    rp = ROOT / "AGENTS/REGINALD/registry/THRESHOLDS.tsv"
+    if rp.exists():
+        when = subprocess.run(["git", "-C", str(ROOT), "log", "-1", "--format=%cs", "--", str(rp)], capture_output=True, text=True).stdout.strip() or "date unknown"
+        n = 0
+        for r in read_tsv(rp):
+            if (r.get("metric") or "").strip() == f"{ticker}-PRICE" and re.fullmatch(r"[\d.]+", (r.get("threshold_value") or "").strip()):
+                ex = (r.get("exit_condition") or "").strip()
+                add("REGINALD", r["trigger_id"].strip(), r["threshold_op"].strip(), r["threshold_value"], (r.get("value_basis") or "").strip(),
+                    f". REGINALD's acute trigger. It clears on: {ex}" if ex else ". REGINALD's acute trigger", when, "registry file last changed"); n += 1
+        said.append(f"REGINALD {n} (its registry, last changed {when})")
+    hp = ROOT / "AGENTS/HENRY/registry/KRE_BANDS.tsv"
+    if hp.exists():
+        hr = [r for r in read_tsv(hp) if (r.get("instrument") or "").strip() == ticker and re.fullmatch(r"[\d.]+", (r.get("threshold_value") or "").strip())]
+        for r in hr:
+            add("HENRY", r["band_id"].strip(), r["threshold_op"].strip(), r["threshold_value"], (r.get("value_basis") or "").strip(),
+                f". HENRY's {(r.get('band') or '').strip()} line", (r.get("as_of") or "").strip(), "level confirmed by HENRY")
+        said.append(f"HENRY {len(hr)} (its own table, levels as of {max((r.get('as_of') or '') for r in hr) if hr else 'n/a'})")
+    else:
+        said.append("HENRY none yet (HENRY keeps its close lines in prose; a table has been asked for)")
+    return rows, "Other desks' lines drawn here under their owner's name: " + "; ".join(said) + ". They are not KREW markings, and whether one has fired is graded only by its owner."
 
 
 def build_levels(ticker, px):
@@ -92,6 +214,7 @@ def build_levels(ticker, px):
         kind = (r.get("Kind") or "").strip().lower()
         anchors = r.get("Anchors") or ""; note = r.get("Notes") or ""
         cites = (r.get("Cites") or "").strip() or (re.search(r"cites\s+(CM-[A-Z]+-\d+)", anchors) or [None, ""])[1]
+        cites = (re.search(r"CM-[A-Z]+-\d+", cites or "") or [""])[0]
         if kind not in DRAWABLE:
             notes.append((cites, kind, r)); continue
         pts = [(d, float(p)) for d, p in re.findall(r"(\d{4}-\d{2}-\d{2})@([\d.]+)", anchors)]
@@ -113,48 +236,58 @@ def build_levels(ticker, px):
                 continue
             slope = (p2 - p1) / (i2 - i1); v = p1 + slope * (len(idx) - 1 - i1)
             lo = hi = round(v, 2); x1, y1 = d1, p1
-        if lo <= last_close <= hi:
-            pos, dist = "inside", 0.0
-        elif last_close < lo:
-            pos, dist = "above price", (lo / last_close - 1) * 100
-        else:
-            pos, dist = "below price", (hi / last_close - 1) * 100
+        pos, dist = position(lo, hi, last_close)
+        drawn = r.get("Date_Drawn") or ""
         out[r["ID"]] = {
-            "id": r["ID"], "ticker": ticker, "kind": label, "lo": f"{lo:.2f}", "hi": f"{hi:.2f}",
+            "id": r["ID"], "ticker": ticker, "owner": desk, "owner_kind": "own", "kind": label, "lo": f"{lo:.2f}", "hi": f"{hi:.2f}",
             "level": f"{lo:.2f}" if lo == hi else f"{lo:.2f} to {hi:.2f}",
             "position": pos, "dist_pct": f"{dist:+.1f}" if pos != "inside" else "0.0",
-            "why": (r.get("Why_It_Matters") or "").strip(), "status": short_status(r.get("Status")),
-            "drawn": r.get("Date_Drawn") or "", "anchors": anchors.strip(), "desk_note": note.strip(),
-            "line_x1": x1, "line_y1": f"{y1:.2f}" if y1 != "" else "", "sort": f"{(lo + hi) / 2:.4f}",
+            "why": (r.get("Why_It_Matters") or "").strip(), "status": base_state(r.get("Status"), drawn),
+            "touches": rests_on(kind, pts, px.index), "drawn": drawn, "anchors": anchors.strip(), "desk_note": note.strip(),
+            "updates": "", "area": "", "area_n": "", "fold": "far" if note.strip().lower() == "weekly chart" else "",
+            "line_x1": x1, "line_y1": f"{y1:.2f}" if y1 != "" else "", "sort": f"{(lo + hi) / 2:.4f}", "_rank": 1,
         }
-    for cites, kind, r in notes:  # outcome and correction rows never draw; they annotate the row they cite
-        if cites in out:
-            st = (r.get("Status") or "").strip()
-            if st.startswith(("TESTED", "RETIRED")):
-                out[cites]["status"] = short_status(st) + f" ({r.get('Date_Drawn', '')})"
-            else:
-                txt = (r.get("Why_It_Matters") or "").strip()
-                out[cites]["desk_note"] = (out[cites]["desk_note"] + f" | {kind} {r['ID']} ({r.get('Date_Drawn', '')}): {txt}").strip(" |")
-        else:
-            print(f"  ! {ticker}: ledger row {r.get('ID')} ({kind}) cites nothing drawable; not shown", file=sys.stderr)
-    return sorted(out.values(), key=lambda d: -float(d["sort"])), last_close, last_date
+    for cites, kind, r in notes:  # rows that cite a marking never draw; they change its state or sit in front of its text
+        if cites not in out:
+            print(f"  ! {ticker}: ledger row {r.get('ID')} ({kind}) cites nothing drawable; not shown", file=sys.stderr); continue
+        o = out[cites]; when = r.get("Date_Drawn", "")
+        rank, text = outcome_state(r.get("Status"), when)
+        if rank >= o["_rank"]:
+            o["status"], o["_rank"] = text, rank
+        txt = (r.get("Why_It_Matters") or "").strip()
+        if txt:
+            o["updates"] = (o["updates"] + f" ¶ {r['ID']}, written {when}: {txt}").strip(" ¶")
+    levels = list(out.values())
+    others, others_note = other_lines(ticker, last_close)
+    levels += others
+    areas = assign_areas(levels)
+    return sorted(levels, key=lambda d: -float(d["sort"])), last_close, last_date, others_note, areas
 
 
 def track_line(levels):
-    """One sentence on how much track record the drawn levels have; counts only, from the status cells."""
-    n = len(levels)
-    u = sum(1 for l in levels if l["status"].startswith("Open, untested"))
-    r = sum(1 for l in levels if l["status"].startswith("Open (recomputed"))
-    g = sum(1 for l in levels if l["status"].startswith(("Tested", "Retired")))
-    drawn = sorted({l["drawn"] for l in levels if l["status"].startswith("Open, untested") and l["drawn"]})
-    parts = [f"Track record: {g} of {n} levels graded by the desk"]
+    """One sentence on how much track record the desk's own markings have; counts only, from the state cells."""
+    own = [l for l in levels if l["owner_kind"] == "own"]
+    n = len(own); st = lambda *k: sum(1 for l in own if l["status"].startswith(k))
+    g, m, u, r = st("Tested", "Retired", "Filled"), st("Met"), st("Not yet tested"), st("Recomputed")
+    parts = [f"Track record: {g} of {n} markings graded by the desk"]
+    if m:
+        parts.append(f"{m} met and under test")
     if u:
-        parts.append(f"{u} drawn on past prices" + (f" ({', '.join(drawn)})" if len(drawn) <= 2 else "") + ", no grade yet")
+        parts.append(f"{u} drawn on past prices and not yet tested")
     if r:
         parts.append(f"{r} recomputed each session")
-    if n - u - r - g:
-        parts.append(f"{n - u - r - g} open")
+    if n - g - m - u - r:
+        parts.append(f"{n - g - m - u - r} open")
     return "; ".join(parts) + "."
+
+
+def page_line(desk):
+    """The desk's one dated, unscored line for this page, from its INSTRUMENT_VIEW.md."""
+    p = ROOT / f"AGENTS/{desk}/INSTRUMENT_VIEW.md"
+    m = re.search(r"^\*\*Page line \(UNSCORED, dated (\d{4}-\d{2}-\d{2})\):\*\*\s*(.+)$", p.read_text(encoding="utf-8"), re.M) if p.exists() else None
+    if not m:
+        return f"{desk} has not written a one-line view for this page yet; its view is in its own file."
+    return f"{desk}'s own view, UNSCORED, dated {m[1]}: " + re.sub(r"[*`]", "", m[2]).strip()
 
 
 def build_calls(today):
@@ -173,7 +306,7 @@ def build_calls(today):
 
 
 def build_events(today):
-    rows, horizon, left_off = [], today + dt.timedelta(days=75), []
+    rows, horizon, left_off, said = [], today + dt.timedelta(days=75), [], {}
     for n, line in enumerate(open(ROOT / "PROME/DOCKET.tsv", encoding="utf-8").read().split("\n"), start=1):
         c = line.split("\t")
         if len(c) < 4 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", c[0]) or not c[3].lstrip().startswith("PENDING"):
@@ -193,10 +326,24 @@ def build_events(today):
                 title = re.sub(r"\b(qqq|kre|krew|qube|prome|[a-z]{2,4}-\d+)\b", lambda m: m[0].upper(), title).replace("nasdaq", "Nasdaq")
                 if len(title) > 110:
                     title = title[:110].rsplit(" ", 1)[0] + "…"
-                rows.append({"key": f"L{n}-{t}", "date": c[0], "ticker": t, "desk": k["desk"],
-                             "what": title, "docket_line": str(n)})
+                rows.append({"key": f"L{n}-{t}", "date": c[0], "ticker": t, "desk": k["desk"], "what": title, "docket_line": str(n),
+                             "kind": "desk grade", "effect": "", "source": f"coordinator's calendar, line {n}"})
+    for t, k in DESKS.items():  # market dates the desk keeps, each with what the desk has measured the date to do
+        p = ROOT / f"AGENTS/{k['desk']}/workbook/CALENDAR.tsv"
+        if not p.exists():
+            said[t] = f"{k['desk']} keeps no calendar file yet, so no market dates are shown for {t}."
+            continue
+        n = 0
+        for i, r in enumerate(read_tsv(p), start=1):
+            ds = (r.get("Date") or "").strip()
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", ds) or not (today <= dt.date.fromisoformat(ds) <= horizon):
+                continue
+            rows.append({"key": f"CAL-{t}-{i}", "date": ds, "ticker": t, "desk": k["desk"], "what": (r.get("Event") or "").strip(), "docket_line": "",
+                         "kind": "market date", "effect": (r.get("Measured_Effect") or "").strip() or "not tested",
+                         "source": f"{k['desk']}: {(r.get('Source') or '').strip()}"}); n += 1
+        said[t] = "" if n else f"{k['desk']}'s calendar file has no date in the next 75 days."
     print(f"  events: {len(rows)} shown; left off as PROME co-owned (process work or a scored call's own date): {', '.join(left_off) or 'none'}")
-    return sorted(rows, key=lambda r: (r["date"], r["ticker"]))
+    return sorted(rows, key=lambda r: (r["date"], r["ticker"], r["kind"] != "market date")), said
 
 
 def selftest():
@@ -213,13 +360,25 @@ def selftest():
         (t(2026, 12, 9, 9, 0), False, False, False),    # morning: cut is yesterday; the bar dated yesterday is not guarded (declared limit)
     ]
     bad = [c for c in cases if (evening_refusal(c[0], c[1], c[2]) is not None) != c[3]]
-    lv = lambda s, d="2026-12-02": {"status": s, "drawn": d}
-    tl = track_line([lv("Open, untested (drawn on past prices)"), lv("Open (recomputed each session)"), lv("Tested: held")])
-    ok_tl = tl == "Track record: 1 of 3 levels graded by the desk; 1 drawn on past prices (2026-12-02), no grade yet; 1 recomputed each session."
+    lv = lambda st: {"status": st, "owner_kind": "own"}
+    tl = track_line([lv(base_state("OPEN (hindsight: drawn 2026-12-02)", "2026-12-02")), lv(base_state("OPEN (tracked level)", "")),
+                     lv(outcome_state("TESTED-HELD", "2026-12-09")[1]), lv(outcome_state("MET 2026-12-02 close 68.45", "2026-12-03")[1]),
+                     {"status": "REGINALD's line", "owner_kind": "other"}])
+    ok_tl = tl == "Track record: 1 of 4 markings graded by the desk; 1 met and under test; 1 drawn on past prices and not yet tested; 1 recomputed each session."
+    ok_st = (outcome_state("MET 2026-12-02 close 68.45", "2026-12-03") == (2, "Met, under test since 2026-12-02")  # the met session, not the day written
+             and outcome_state("FILLED 2026-12-04", "2026-12-04") == (3, "Filled (2026-12-04)") and outcome_state("CORRECTION (no outcome)", "x")[0] == 0
+             and outcome_state("TESTED-BROKE", "2026-12-03") == (3, "Tested: broke (2026-12-03)"))
+    mk = lambda i, lo, hi, kind="zone", ok="own": {"id": i, "lo": str(lo), "hi": str(hi), "kind": kind, "owner_kind": ok}
+    al = [mk("a", 100, 101), mk("b", 101.4, 101.4, "low"), mk("c", 102.5, 103), mk("t", 101, 101, "trend line"), mk("o", 100.5, 100.5, "x", "other")]
+    ok_ar = assign_areas(al) == "4 markings in 3 places" and al[0].get("area") == "100.00 to 101.40" and "area" not in al[2] and "area" not in al[3] and "area" not in al[4]
+    idx = pd.to_datetime(["2026-11-%02d" % d for d in range(2, 27)])
+    ok_ro = (rests_on("zone", [("2026-11-03", 1.0), ("2026-11-20", 1.0)], idx) == "2 turns, 1 provisional" and rests_on("gap", [("2026-11-03", 1.0)], idx) == "—"
+             and rests_on("low", [("2026-11-03", 1.0)], idx) == "1 turn" and rests_on("trend line", [("2026-11-03", 1.0), ("2026-11-04", 1.0)], idx) == "2 points")
     own = lambda cell: bool(re.search(r"/\s*PROME\b", cell))
     ok_own = own("QUBE/PROME") and own("KREW and QUBE (owners) / PROME (wakes each)") and not own("KREW (owner) · REGINALD and TERRY informed · PROME reads the result") and not own("QUBE")
-    print(f"selftest: evening guard {len(cases) - len(bad)}/{len(cases)}; track line {'ok' if ok_tl else 'FAIL: ' + tl}; owner rule {'ok' if ok_own else 'FAIL'}")
-    sys.exit(0 if not bad and ok_tl and ok_own else 1)
+    print(f"selftest: evening guard {len(cases) - len(bad)}/{len(cases)}; track line {'ok' if ok_tl else 'FAIL: ' + tl}; owner rule {'ok' if ok_own else 'FAIL'}; "
+          f"states {'ok' if ok_st else 'FAIL'}; areas {'ok' if ok_ar else 'FAIL'}; rests-on {'ok' if ok_ro else 'FAIL'}")
+    sys.exit(0 if not bad and ok_tl and ok_own and ok_st and ok_ar and ok_ro else 1)
 
 
 def write(name, rows, cols):
@@ -238,31 +397,36 @@ def main():
     msg = evening_refusal(now, a.offline, a.allow_evening)
     if msg:
         print(msg); sys.exit(2)
+    events, cal_said = build_events(today)
     summary = []
+    LCOLS = ["id", "ticker", "owner", "owner_kind", "kind", "level", "lo", "hi", "position", "dist_pct", "why", "updates", "status", "touches",
+             "area", "area_n", "fold", "drawn", "anchors", "desk_note", "line_x1", "line_y1"]
     for t in DESKS:
         px, src = load_prices(t, a.offline, cut)
-        levels, last_close, last_date = build_levels(t, px)
+        rel_note = add_relative(t, px, a.offline)
+        levels, last_close, last_date, others_note, areas = build_levels(t, px)
         prev = float(px["Close"].iloc[-2])
         above = [l for l in levels if l["position"] == "above price"]; below = [l for l in levels if l["position"] == "below price"]
         inside = [l for l in levels if l["position"] == "inside"]
         na, nb = (above[-1] if above else None), (below[0] if below else None)
+        name = lambda l: l["id"] if l["owner_kind"] == "own" else f"{l['kind']}, {l['id']}"
         summary.append({"ticker": t, "desk": DESKS[t]["desk"], "last_date": last_date.date().isoformat(), "last_close": f"{last_close:.2f}",
                         "chg_pct": f"{(last_close / prev - 1) * 100:+.2f}", "levels": str(len(levels)),
-                        "inside": "; ".join(f"{l['level']} ({l['id']})" for l in inside) or "none",
-                        "next_above": f"{na['level']} ({na['id']}, {na['dist_pct']}%)" if na else "none",
-                        "next_below": f"{nb['level']} ({nb['id']}, {nb['dist_pct']}%)" if nb else "none",
-                        "track": track_line(levels),
+                        "inside": "; ".join(f"{l['level']} ({name(l)})" for l in inside) or "none",
+                        "next_above": f"{na['level']} ({name(na)}, {na['dist_pct']}%)" if na else "none",
+                        "next_below": f"{nb['level']} ({name(nb)}, {nb['dist_pct']}%)" if nb else "none",
+                        "track": track_line(levels), "areas": areas, "view": page_line(DESKS[t]["desk"]), "others": others_note,
+                        "cal": cal_said.get(t, ""), "rel_name": DESKS[t]["rel_name"], "rel_note": rel_note,
                         "price_source": src, "built": now.strftime("%Y-%m-%d %H:%M ET")})
         prows = [{"date": d.date().isoformat(), "close": f"{r.Close:.2f}",
                   "sma20": "" if pd.isna(r.sma20) else f"{r.sma20:.2f}", "sma50": "" if pd.isna(r.sma50) else f"{r.sma50:.2f}",
-                  "sma200": "" if pd.isna(r.sma200) else f"{r.sma200:.2f}"} for d, r in px.iterrows()]
-        write(f"prices_{t.lower()}.csv", prows, ["date", "close", "sma20", "sma50", "sma200"])
-        write(f"levels_{t.lower()}.csv", levels, ["id", "ticker", "kind", "level", "lo", "hi", "position", "dist_pct", "why", "status", "drawn", "anchors", "desk_note", "line_x1", "line_y1"])
-        print(f"  {t}: closes through {last_date.date()} ({src}); last close {last_close:.2f}")
+                  "sma200": "" if pd.isna(r.sma200) else f"{r.sma200:.2f}", "rel": "" if pd.isna(r.rel) else f"{r.rel:.5f}"} for d, r in px.iterrows()]
+        write(f"prices_{t.lower()}.csv", prows, ["date", "close", "sma20", "sma50", "sma200", "rel"])
+        write(f"levels_{t.lower()}.csv", levels, LCOLS)
+        print(f"  {t}: closes through {last_date.date()} ({src}); last close {last_close:.2f}; {areas}; {sum(1 for l in levels if l['owner_kind'] == 'other')} other-desk lines")
     write("summary.csv", summary, list(summary[0].keys()))
     write("calls.csv", build_calls(today), ["id", "ticker", "desk", "registered", "resolve_by", "confidence", "level", "side", "status", "call"])
-    write("events.csv", build_events(today), ["key", "date", "ticker", "desk", "what", "docket_line"])
-
+    write("events.csv", events, ["key", "date", "ticker", "desk", "what", "docket_line", "kind", "effect", "source"])
 
 if __name__ == "__main__":
     main()
