@@ -5,3 +5,4 @@ receipt_date	correction_id	action	note
 2026-11-29T06:18Z	COR-20261127-05	NO-OP	scope=France Q3 and S&P outlook are HANS's, ISHM carried no France figure; 
 2026-11-30T03:53Z	COR-20261130-02	APPLIED	artifact=AGENTS/ISHM/workbook/KB.tsv#KB-ISH-087; validation_ref=NONE; 37pct seaborne-crude share, 36pct orderbook, Clarksons 1.5pct ton-miles recorded as corrected
 2026-11-30T03:53Z	COR-20261129-01	NO-OP	scope=ISHM carries no France GDP or recession figure, and KB-ISH-054 (HANS PMI relay) is unaffected; Card 001 read 11/29 night session, HANS owns France
+2026-12-03T15:43Z	COR-20261203-01	NO-OP	scope=ISHM logged no claims figure or mechanism from card 20261203-002 (LABOR's figures), so no ISHM surface carries the corrected sentence; 
