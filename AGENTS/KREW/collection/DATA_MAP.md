@@ -39,7 +39,7 @@
 ## Gaps
 
 - **S&P methodology PDF: 403 to automated access** (2026-12-02 21:23 ET). Stopped; rule taken from the SEC prospectus instead.
-- **FINRA daily short-sale volume history:** the 10/01 → 12/02 files returned 403 to Python's default client while single curl requests to the same host succeeded (12/01 twice). KREW did not switch clients to get past it; only 12/01 is held. Whether a plain curl pull is acceptable is Will's or PROME's call.
+- **FINRA daily short-sale volume history:** CLOSED 2026-12-02 22:34 ET. Will's word in KREW's window (22:27 ET) allowed plain curl; one year is held in `2026-12-02_regsho-daily/` (253 trading days). The A5 row's single 12/01 file stays as it was pulled.
 - Creation unit size is inferred (50,000), not read in a document. Distribution dates are one vendor. Index count (159 at 7/31) and fund line count (167 on 12/01) not reconciled.
 
 ## SET 1 (added 2026-12-02, PROME packet 2d80aedde8)
@@ -58,3 +58,4 @@
 | Dataset | Where | Source | Observed | Sources | Rebuild | Basis |
 |---|---|---|---|---|---|---|
 | Routine: running prices, marking states, relationship rows, charts | `scripts/routine.py`; output `routine/<asof>/`; running price files `prices/<TICKER>.csv` (seeded once from A1, 2026-12-02, then append-only); other desks' levels `scripts/owner_levels.tsv` (re-dated each session) | Yahoo daily bars and dividends; FRED API; State Street workbook (fresh each run); newest held short-interest and options folders (not refreshed); constituents only with `--refresh-members` | per run, printed first | per row | `.venv/bin/python -I AGENTS/KREW/collection/scripts/routine.py [--append] [--refresh-members]`; `--selftest` (9 known answers); `--append-only` re-tries a completed run's readings | R; returns = close plus dividend over previous close (12/01 reproduced: KRE/SPY 63-session −1.90% vs −1.91% on Yahoo adj; KRE–KBWB 0.906 both) |
+| FINRA daily short-sale volume, KRE, 253 trading days 2025-12-01 to 12-02 | `2026-12-02_regsho-daily/` | FINRA Reg SHO consolidated daily files, plain curl (Will 22:27 ET) | to 12/02 | one | `bash AGENTS/KREW/collection/2026-12-02_regsho-daily/fetch.sh <first> <last> <scratch dir>` then `build.py` | R |

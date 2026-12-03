@@ -1,6 +1,6 @@
 # KREW STATUS
 
-**Last Updated: 2026-12-02 22:11 ET (`date`) — charter changes (WALTER route; THE PROGRAM; file-arrival line) on Will's word in this window; SET 1 built earlier this evening.**
+**Last Updated: 2026-12-02 22:31 ET (`date`) — closeout on Will's word: routine.py built and run (as-of 12/02); FINRA daily short-volume year pulled by curl on Will's word in this window; charter changes earlier this evening.**
 
 ## Current judgment (2026-12-02, KREW's own)
 
@@ -49,7 +49,7 @@
 |---|---|---|---|
 | Will | Where do you save images and studies for KREW (charter "Where Will's files arrive")? | 2026-12-02, this window | ANSWERED 21:26 ET via PROME: "I will probably post into session windows or into folders"; PROME's default folder `collection/from-will/` created. Charter line edit held for Will's word in this window (he named no path) |
 | PROME | Tranche A delivered (`collection/DATA_MAP.md`); tranche B waits | 2026-12-02 (packet) | READ by PROME 21:30 ET, verified on origin 7b80eededb |
-| Will (via PROME) | FINRA daily short-volume history: the host refused Python's client; is a curl pull a plain read or evasion? | 2026-12-02 | **HOLD** (PROME 21:30 ET): stay stopped, keep 12/01 only until Will's word; PROME puts it to him |
+| Will | FINRA daily short-volume history | 2026-12-02 | DONE: Will in this window 22:27 ET, "yes, use curl for the FINRA files"; one year pulled sequentially by plain curl, trading days only (the CDN answers 403 for a missing holiday file), KRE rows kept, `collection/2026-12-02_regsho-daily/` |
 | PROME | Pull 167 constituent price histories for a participation measure | 2026-12-02 | DONE: PROME approved it in the SET 1 packet (21:36 ET); pulled sequentially, once, 170 of 171 tickers (STEL returned nothing), saved in `collection/relationships/2026-12-02/constituents/` |
 | REGINALD | FYI, no answer owed: Yahoo `totalAssets` is the 10/30 figure, so `kre_float.py`'s share count mixes vintages; first brief written | 2026-12-02 (packet) | SENT |
 | PROME | Register KREW's boot reads in `PROME/registry/READS.tsv`; theme list | 2026-12-02 (delivery packet) | SENT |
@@ -66,7 +66,7 @@ Payrolls Fri 12/04 (10Y reaction, KRE on a yield-up day); FOMC 12/09; index reba
 
 ## BOTTOM LINE — 2026-12-02
 
-- **WORK:** first session, tranche A and SET 1: refresh, six datasets with fleet index (`collection/DATA_MAP.md`), 13 observations, 7 chart markings with a written marking test, 2 charts, 15 relationship readings, Q1 run (TOO FEW TO SAY); first view for TERRY and brief for REGINALD; charter now carries THE PROGRAM, the WALTER route and the file-arrival line.
-- **CHECKS:** corrections rc 0; ledger staleness rc 0; read cap rc 0 (heuristic perimeter: no READS.tsv rows yet); no OPEN prediction rows.
+- **WORK:** first session, tranche A and SET 1: refresh, six datasets with fleet index (`collection/DATA_MAP.md`), 13 observations, 7 chart markings with a written marking test, 2 charts, 15 relationship readings, Q1 run (TOO FEW TO SAY); first view for TERRY and brief for REGINALD; charter now carries THE PROGRAM, the WALTER route, the file-arrival line and routine.py; routine.py (self-test 9/9) run once, REL-KRW-016 to -022 as of 12/02; FINRA daily short volume, one year; WALTER sweep indexed, Fifth Third not a KRE holding (OBS-KRW-014, WALTER correction 046).
+- **CHECKS:** corrections rc 0 after NO-OP receipt COR-20261202-05; ledger staleness rc 0; read cap rc 0 (heuristic perimeter: no READS.tsv rows yet); no OPEN prediction rows.
 - **DELIVERY:** packets to PROME (first session, tranche A, SET 1, charter changes), TERRY (first view), REGINALD (brief); REGINALD and TERRY handovers indexed.
-- **OPEN:** READS registration (PROME); REGINALD's boot read of the brief (after PROME's check, DOCKET 12/04); FINRA daily short-volume history (HOLD, Will's word); next session runs THE PROGRAM's routine.
+- **OPEN:** READS registration (PROME); REGINALD's boot read of the brief (after PROME's check, DOCKET 12/04); next session runs THE PROGRAM's routine with `collection/scripts/routine.py` (first test of the 7 markings against new closes); Q2 or Q3 next.

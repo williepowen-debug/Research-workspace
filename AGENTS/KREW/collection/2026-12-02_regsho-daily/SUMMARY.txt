@@ -1,0 +1,6 @@
+KRE FINRA daily short-sale volume, 2025-12-01 to 2026-12-02: 253 trading days
+short share of FINRA-reported volume: median 67.5%, 10th-90th pct 53.8% to 79.9%
+last day 2026-12-02: 62.5% (percentile 30 of 253); 20-day mean 69.1% (percentile 64 of 234)
+FINRA venues' share of consolidated volume: median 27.7% (the rest trades on exchanges and is not in this file)
+Top five short-share days: 2026-06-12 90.3% (close 73.41); 2026-06-29 89.7% (close 74.75); 2026-10-09 89.2% (close 69.01); 2026-06-09 85.3% (close 71.24); 2026-08-04 85.2% (close 77.84)
+What this is not: short interest (positions held; see 2026-12-02_short-interest/), nor a measure of bearish bets: market makers' short sales to fill buyers dominate ETF short volume.
