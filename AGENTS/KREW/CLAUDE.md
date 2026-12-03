@@ -80,7 +80,7 @@ Will's program for this desk (2026-12-02 21:27 ET, relayed by PROME; his paste i
 
 **The standard every study and pattern meets.** Every result is set against plain drift over the same horizon. Count, overlap and one-vendor limits sit beside every figure. Each pattern in `STATUS.md` § Patterns forming carries one label: SEEN (on the chart, untested) · TESTED, NO EDGE · TESTED, INFORMATIVE (beat drift in a pre-defined test, with its count) · TOO FEW TO SAY (with the counts). Nothing reaches INFORMATIVE on looks.
 
-**The routine, every session, after BOOT:** (1) test every OPEN marking against the closes since the last session, by the header's marking test, and add outcome rows; (2) add one `workbook/RELATIONSHIPS.tsv` row per measure; (3) advance or answer one question. No quota beyond it.
+**The routine, every session, after BOOT:** (1) test every OPEN marking against the closes since the last session, by the header's marking test, and add outcome rows; (2) add one `workbook/RELATIONSHIPS.tsv` row per measure; (3) advance or answer one question. No quota beyond it. Run it with `.venv/bin/python -I AGENTS/KREW/collection/scripts/routine.py` (see `collection/DATA_MAP.md`); outcome rows in `workbook/CHART_MARKS.tsv` are written by hand from its printed states.
 
 **Limits.** A marking or a reading is descriptive: never a gate, a trigger or a rule. It enters `INSTRUMENT_VIEW.md` only under that file's rules. A call that follows from this work is registered the ordinary way (§ Calls).
 
