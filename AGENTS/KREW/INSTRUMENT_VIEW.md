@@ -10,7 +10,7 @@
 
 **Odds basis:** since 2012, at some close within 19 sessions: a 3.0% fall 50% (48% at today's volatility); a 10.5% fall 8%; back up 1.9% 67% (62%). On 12/02 the odds were 30% under $65 and 5% under $60.
 
-**Payrolls Fri 12/04 (SET 6, descriptive):** on payroll days since 2022 a 10Y rise of 8 bp or more went with KRE beating SPY by a median +1.13 pts (16 days); a fall of 8 bp or more with KRE trailing by −0.43 (9). The adverse case is yields up with the S&P down (a real-rate reading; HENRY's rates-led break over about 5.10).
+**Payrolls Fri 12/04 (SET 6, descriptive; corrected 17:08 ET after REGINALD's recount):** no reliable sign. On payroll days with a 10Y rise of 8 bp or more, KRE beat SPY on 6 of 7 in 2022–23 (median +1.37 pts) but only 4 of 9 since 2024 (median −0.32). The 16-day +1.13 median is the 2022–23 half. The adverse case remains yields up with the S&P down (HENRY's rates-led break over about 5.10).
 
 **Levels that matter (descriptive; none is a gate or a trigger):**
 
