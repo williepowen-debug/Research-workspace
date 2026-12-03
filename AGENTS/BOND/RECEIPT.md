@@ -10,4 +10,4 @@ Also: KB-BND-624 (ACM 12/1), KB-BND-625 (VX-BND-07 band history and authority tr
 
 **Addendum 15:0x ET:** PROME WQ-814 ruling packet ACTED (encoded; KB-BND-627; reply packet to PROME) · LIQUID KB-LIQ-144 month-turn packet LOG (no grade change) · 12/2 buyback F2 read to RED (KB-BND-626). · WALTER SIG-W-20261202-026 (SRF 12/2 $2.604B) ACTED → KB-BND-628, board_log row. · PROME 15:18 packet (rising sentence CLEARED; band trough = WQ-818; boot-step ask) LOGGED to SCRATCH, filed to processed.
 
-Inbox: WALTER lane before 1, after 0; general inbox 4 → 0 (all ruling-related; WQ-818 A packet ACTED 15:5x, KB-BND-629, reply packet to PROME); general inbox not swept (separate task).
+Inbox: WALTER lane before 1, after 0; general inbox 4 → 0 (all ruling-related; WQ-818 A packet ACTED 15:5x, KB-BND-629, reply packet to PROME); 19:3x: SAM JGB supply dates + addendum processed (KB-BND-630, CATALYSTS 12/8 row); general inbox not swept (separate task).
