@@ -1,0 +1,21 @@
+# Step 7i calendar reconciliation, walter-e6, Thu 2026-12-03 (read before 10:46:41 ET (`date`) from PROME/DOCKET.tsv rows dated 2026-12-03, AGENTS/HENRY/domain/ECON_CALENDAR.md, AGENTS/*/workbook|docket/CATALYSTS.tsv rows dated 12-03 and 12-04)
+date	time_ET	event	owner	BOARD_state	next_act
+2026-12-03	07:30	Challenger November job cuts	LABOR	CARDED 20261203-002 (LAB-20 resolution is LABOR's)	none
+2026-12-03	08:30	Weekly claims w/e 11/28	LABOR CARL	CARDED 002; corrected 007	none
+2026-12-03	morning Tokyo	Katayama-Bessent meeting	SAM	CARDED 004 (no intervention)	IMMEDIATE only on an actual intervention, confirmed rate check or new joint wording
+2026-12-03	Tokyo	JGB 10-year auction	SAM	NOT CARDED: result not found by two searches before 10:46 ET; MOF site not tried	SAM owns; low priority
+2026-12-03	10:00	ISM Services November	ISHM CARL	CARDED 003	none
+2026-12-03	10:00	Factory orders October	ISHM	CARDED 008	none
+2026-12-03	10:00	Huang Senate Banking testimony (export controls)	VULCAN VIOLET	hearing in progress; no post-hearing coverage before 10:46 ET	card the outcome after the hearing
+2026-12-03	12:00	CoreWeave $4.3B Meta-tied loan books close (card 20261202-042)	TERRY VULCAN LIQUID	talk SOFR+325 at 98.50 to 99 (secondary relays of Bloomberg); final terms not printed before 10:46 ET	card final terms; SendMessage PROME
+2026-12-03	12:00	Freddie Mac PMMS weekly	HOMER	pending	card if a registered line moves
+2026-12-03	day	CRMT rollover documents in agreed form	BROCK	BROCK's due row	EDGAR check at the afternoon pass
+2026-12-03	16:15+	BOND wake (FR2004 dealer leg)	BOND	PROME's wake	none for WALTER
+2026-12-03	afternoon	ICI money-fund weekly	LIQUID	pending	card the print
+2026-12-03	any	First Citizens 8-K (UFB)	REGINALD	none on EDGAR at 10:30 ET search	re-check EDGAR at the afternoon pass
+2026-12-04	00:01	Polysilicon Section 232 applicability	HAWK	HAWK's row	none unless a proclamation changes
+2026-12-04	08:30	November payrolls	LABOR CARL HENRY	pending	card at 08:30 ET at bls.gov (403 on 11/19: fall back to DOL or FRED and say so)
+2026-12-04	10:00	UMich December preliminary	CARL HENRY	pending	card at the issuer
+2026-12-04	any	BCRED and Monroe tender results; CABO SDNY hearing; CRMT follow-through	BROCK	BROCK's rows	none for WALTER unless a primary prints
+2026-12-04	any	Nvidia 10-Q deadline (12/09 with a 12b-25)	VULCAN VIOLET	VIOLET's row	EDGAR check
+2026-12-04	any	OPEC+ JMMC and ministerial	BRENT	BRENT's row	card the primary statement
