@@ -59,3 +59,15 @@
 |---|---|---|---|---|---|---|
 | Routine: running prices, marking states, relationship rows, charts | `scripts/routine.py`; output `routine/<asof>/`; running price files `prices/<TICKER>.csv` (seeded once from A1, 2026-12-02, then append-only); other desks' levels `scripts/owner_levels.tsv` (re-dated each session) | Yahoo daily bars and dividends; FRED API; State Street workbook (fresh each run); newest held short-interest and options folders (not refreshed); constituents only with `--refresh-members` | per run, printed first | per row | `.venv/bin/python -I AGENTS/KREW/collection/scripts/routine.py [--append] [--refresh-members]`; `--selftest` (9 known answers); `--append-only` re-tries a completed run's readings | R; returns = close plus dividend over previous close (12/01 reproduced: KRE/SPY 63-session −1.90% vs −1.91% on Yahoo adj; KRE–KBWB 0.906 both) |
 | FINRA daily short-sale volume, KRE, 253 trading days 2025-12-01 to 12-02 | `2026-12-02_regsho-daily/` | FINRA Reg SHO consolidated daily files, plain curl (Will 22:27 ET) | to 12/02 | one | `bash AGENTS/KREW/collection/2026-12-02_regsho-daily/fetch.sh <first> <last> <scratch dir>` then `build.py` | R |
+
+## SET 2 (added 2026-12-02, PROME packet SET 2 on Will's word 22:37 ET)
+
+| Dataset | Where | Source | Observed | Sources | Rebuild | Basis |
+|---|---|---|---|---|---|---|
+| Q2 study (support retest, participation) | `studies/2026-12-02_Q2/` | prices/KRE.csv, constituents, 12/01 membership | bars to 12/02 | one | `.venv/bin/python -I AGENTS/KREW/collection/studies/2026-12-02_Q2/run.py` | R |
+| 2B options: volume beside open interest by expiry and strike; OI change; OI near markings | `options/<date>/` | Yahoo chain (volume 12/02 session; OI 12/01) and OCC per-line OI (12/02) | read 2026-12-02 22:50 ET | two for OI change (Yahoo vs OCC) | `.venv/bin/python -I AGENTS/KREW/collection/options/build.py [--fetch]` | R (run 1 of 2 before routine.py) |
+| 2B options: daily KRE volume and put/call volume ratio | `options/history/kre_options_volume_daily.csv` | OCC volume query, monthly files (free query limit: 2 years) | 2024-12-02 to 12/02 (502 sessions) | one (OCC, halved: both sides counted); 12/02 agrees with Yahoo within 2% | `build.py --backfill` | R |
+| 2C sources: JPM, BAC, WFC, C, USB, PNC, COF, FITB, KEY, IWN, KRE, SPY (Yahoo); DGS2, DGS10, DTWEXBGS, BAMLH0A0HYM2 (FRED) | `studies/2026-12-02_SET2C/source/` | Yahoo; FRED fredgraph | read 22:44 ET; bars to 12/02, FRED to 12/01 (dollar 11/27) | per row | `.venv/bin/python -I AGENTS/KREW/collection/studies/2026-12-02_SET2C/pull.py` (skips files present) | source |
+| 2C studies Q4 (holdings), Q5 (big banks not held), Q6 (macro by year) | `studies/2026-12-02_SET2C/` | as above, plus constituents | to 12/02 (Q6 to 11/27) | one vendor + FRED | `q4.py`, `q5.py`, `q6.py` | R |
+| 2C Q7: HENRY's KRE/QQQ transition signature re-run | `studies/2026-12-02_Q7_kre-qqq-rerun/` | Yahoo, FRED, VIOLET's frozen HY archive | to 12/02 | one + FRED | `build.py --cache <its source> --asof 2026-12-02` | R |
+| 2A literature | `literature/` | papers, free copies | 2026-12-02 | per row in `SOURCES.tsv` | by hand | I |
