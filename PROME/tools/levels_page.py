@@ -27,9 +27,22 @@ DRAWABLE = {"high", "low", "zone", "gap", "average", "trend line"}
 ET = dt.timezone(dt.timedelta(hours=-5))  # EST; the settled-bar cut below only needs the hour
 
 
+EVENING_FROM = dt.date(2026, 12, 7)  # NYSE Arca trades these funds nearly round the clock from Sun 2026-12-06 21:00 ET (QUBE OBS-QUB-034)
+
+
 def settled_cut(now):
     """Last date whose daily bar is a settled close: today only after 16:30 ET, else yesterday."""
     return now.date() if (now.hour, now.minute) >= (16, 30) else now.date() - dt.timedelta(days=1)
+
+
+def evening_refusal(now, offline, allow):
+    """From 2026-12-07 a fresh pull at or after 20:00 ET may return a bar dated today that is not the 16:00 close.
+    Returns the refusal text, or None when the run may go on. Fails closed: nobody has checked the vendor's bars yet."""
+    if offline or allow or now.date() < EVENING_FROM or now.hour < 20:
+        return None
+    return ("levels_page: REFUSED. It is " + now.strftime("%H:%M ET") + ", at or after 20:00 ET, and from 2026-12-07 the vendor's bar dated today "
+            "may include the evening session. Run between 16:30 and 20:00 ET, or use --offline, or pass --allow-evening after checking "
+            "the last close against the official 16:00 close.")
 
 
 def load_prices(ticker, offline, cut):
@@ -127,6 +140,23 @@ def build_levels(ticker, px):
     return sorted(out.values(), key=lambda d: -float(d["sort"])), last_close, last_date
 
 
+def track_line(levels):
+    """One sentence on how much track record the drawn levels have; counts only, from the status cells."""
+    n = len(levels)
+    u = sum(1 for l in levels if l["status"].startswith("Open, untested"))
+    r = sum(1 for l in levels if l["status"].startswith("Open (recomputed"))
+    g = sum(1 for l in levels if l["status"].startswith(("Tested", "Retired")))
+    drawn = sorted({l["drawn"] for l in levels if l["status"].startswith("Open, untested") and l["drawn"]})
+    parts = [f"Track record: {g} of {n} levels graded by the desk"]
+    if u:
+        parts.append(f"{u} drawn on past prices" + (f" ({', '.join(drawn)})" if len(drawn) <= 2 else "") + ", no grade yet")
+    if r:
+        parts.append(f"{r} recomputed each session")
+    if n - u - r - g:
+        parts.append(f"{n - u - r - g} open")
+    return "; ".join(parts) + "."
+
+
 def build_calls(today):
     rows = []
     for t, c in DESKS.items():
@@ -143,13 +173,17 @@ def build_calls(today):
 
 
 def build_events(today):
-    rows, horizon = [], today + dt.timedelta(days=75)
+    rows, horizon, left_off = [], today + dt.timedelta(days=75), []
     for n, line in enumerate(open(ROOT / "PROME/DOCKET.tsv", encoding="utf-8").read().split("\n"), start=1):
         c = line.split("\t")
         if len(c) < 4 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", c[0]) or not c[3].lstrip().startswith("PENDING"):
             continue
         d = dt.date.fromisoformat(c[0])
         if not (today <= d <= horizon):
+            continue
+        desk_first = any(c[2].strip().startswith(k["desk"]) for k in DESKS.values())
+        if desk_first and re.search(r"/\s*PROME\b", c[2]):  # a desk row PROME co-owns ("QUBE/PROME", "KREW and QUBE (owners) / PROME (...)")
+            left_off.append(f"L{n}")  # is process work, or the resolution of a scored call already drawn as a diamond: off the page
             continue
         for t, k in DESKS.items():
             if c[2].strip().startswith(k["desk"]):  # the desk is the row's FIRST owner; PROME's own process rows stay off the page
@@ -161,7 +195,31 @@ def build_events(today):
                     title = title[:110].rsplit(" ", 1)[0] + "…"
                 rows.append({"key": f"L{n}-{t}", "date": c[0], "ticker": t, "desk": k["desk"],
                              "what": title, "docket_line": str(n)})
+    print(f"  events: {len(rows)} shown; left off as PROME co-owned (process work or a scored call's own date): {', '.join(left_off) or 'none'}")
     return sorted(rows, key=lambda r: (r["date"], r["ticker"]))
+
+
+def selftest():
+    """Falsification set for the two guards added 2026-12-03 (WILL_QUEUE 828 corrections)."""
+    t = lambda y, m, d, hh, mm: dt.datetime(y, m, d, hh, mm, tzinfo=ET)
+    cases = [  # (now, offline, allow, refused?)
+        (t(2026, 12, 4, 21, 0), False, False, False),   # before the change date: evening run allowed
+        (t(2026, 12, 7, 16, 45), False, False, False),  # ordinary after-close run
+        (t(2026, 12, 7, 19, 59), False, False, False),
+        (t(2026, 12, 7, 20, 0), False, False, True),    # the boundary refuses
+        (t(2026, 12, 8, 23, 30), False, False, True),
+        (t(2026, 12, 8, 23, 30), True, False, False),   # offline never pulls
+        (t(2026, 12, 8, 23, 30), False, True, False),   # explicit override
+        (t(2026, 12, 9, 9, 0), False, False, False),    # morning: cut is yesterday; the bar dated yesterday is not guarded (declared limit)
+    ]
+    bad = [c for c in cases if (evening_refusal(c[0], c[1], c[2]) is not None) != c[3]]
+    lv = lambda s, d="2026-12-02": {"status": s, "drawn": d}
+    tl = track_line([lv("Open, untested (drawn on past prices)"), lv("Open (recomputed each session)"), lv("Tested: held")])
+    ok_tl = tl == "Track record: 1 of 3 levels graded by the desk; 1 drawn on past prices (2026-12-02), no grade yet; 1 recomputed each session."
+    own = lambda cell: bool(re.search(r"/\s*PROME\b", cell))
+    ok_own = own("QUBE/PROME") and own("KREW and QUBE (owners) / PROME (wakes each)") and not own("KREW (owner) · REGINALD and TERRY informed · PROME reads the result") and not own("QUBE")
+    print(f"selftest: evening guard {len(cases) - len(bad)}/{len(cases)}; track line {'ok' if ok_tl else 'FAIL: ' + tl}; owner rule {'ok' if ok_own else 'FAIL'}")
+    sys.exit(0 if not bad and ok_tl and ok_own else 1)
 
 
 def write(name, rows, cols):
@@ -172,8 +230,14 @@ def write(name, rows, cols):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--offline", action="store_true"); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("--offline", action="store_true"); ap.add_argument("--allow-evening", action="store_true")
+    ap.add_argument("--selftest", action="store_true"); a = ap.parse_args()
+    if a.selftest:
+        return selftest()
     now = dt.datetime.now(ET); cut = settled_cut(now); today = now.date()
+    msg = evening_refusal(now, a.offline, a.allow_evening)
+    if msg:
+        print(msg); sys.exit(2)
     summary = []
     for t in DESKS:
         px, src = load_prices(t, a.offline, cut)
@@ -187,6 +251,7 @@ def main():
                         "inside": "; ".join(f"{l['level']} ({l['id']})" for l in inside) or "none",
                         "next_above": f"{na['level']} ({na['id']}, {na['dist_pct']}%)" if na else "none",
                         "next_below": f"{nb['level']} ({nb['id']}, {nb['dist_pct']}%)" if nb else "none",
+                        "track": track_line(levels),
                         "price_source": src, "built": now.strftime("%Y-%m-%d %H:%M ET")})
         prows = [{"date": d.date().isoformat(), "close": f"{r.Close:.2f}",
                   "sma20": "" if pd.isna(r.sma20) else f"{r.sma20:.2f}", "sma50": "" if pd.isna(r.sma50) else f"{r.sma50:.2f}",

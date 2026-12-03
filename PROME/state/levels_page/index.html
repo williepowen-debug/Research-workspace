@@ -19,24 +19,24 @@
 .lv-legend .lv-li{display:flex;align-items:center;gap:6px}
 .lv-sw{display:inline-block;width:18px;height:10px;box-sizing:border-box;flex:none}
 .lv-sw-price{height:0;border-top:2px solid var(--lv-c0)}
-.lv-sw-zone{background:var(--lv-c1);opacity:.4}
+.lv-sw-zone{background:var(--color-fg);opacity:.2}
 .lv-sw-gap{border-top:1px dashed var(--lv-c2);border-bottom:1px dashed var(--lv-c2)}
 .lv-sw-hl{height:0;border-top:1px solid var(--color-fg-muted)}
 .lv-sw-avg{height:0;border-top:2px dotted var(--lv-c3)}
-.lv-sw-trend{height:0;border-top:2px dashed var(--lv-c4)}
+.lv-sw-trend{height:0;border-top:2px dashed var(--lv-c3)}
 .lv-sw-call{width:9px;height:9px;transform:rotate(45deg);background:var(--color-fg)}
 .lv-sw-event{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:9px solid var(--color-fg-muted)}
 .lv-chart{position:relative;min-height:300px}
 .lv-svg{display:block;max-width:100%}
 .lv-svg .lv-price{fill:none;stroke:var(--lv-c0);stroke-width:1.6;stroke-linejoin:round}
 .lv-svg .lv-dot{fill:var(--lv-c0)}
-.lv-svg .lv-zone{fill:var(--lv-c1);fill-opacity:.24}
+.lv-svg .lv-zone{fill:var(--color-fg);fill-opacity:.12}
 .lv-svg .lv-gap{fill:var(--lv-c2);fill-opacity:.1;stroke:var(--lv-c2);stroke-width:1;stroke-dasharray:4 3}
 .lv-svg .lv-hl{stroke:var(--color-fg-muted);stroke-width:1}
 .lv-svg .lv-avg{fill:none;stroke:var(--lv-c3);stroke-width:1.2}
 .lv-svg .lv-avg20{stroke-dasharray:1 3}
 .lv-svg .lv-avg50{stroke-dasharray:5 3}
-.lv-svg .lv-trend{stroke:var(--lv-c4);stroke-width:1.4;stroke-dasharray:7 4}
+.lv-svg .lv-trend{stroke:var(--lv-c3);stroke-width:1.4;stroke-dasharray:7 4}
 .lv-svg .lv-broke{opacity:.45}
 .lv-svg .lv-grid{stroke:var(--cds-chart-grid);stroke-width:1}
 .lv-svg .lv-today{stroke:var(--cds-chart-reference);stroke-width:1;stroke-dasharray:2 3}
@@ -74,11 +74,11 @@
     <p class="lv-lede" id="lv-lede">Two charts of settled daily closes, each with the price levels its desk has written into its own ledger: QUBE for QQQ, KREW for KRE. The page draws the desks' records and adds no level of its own.</p>
   </header>
 
-  <p class="lv-caveat" id="lv-caveat"><b>Not live.</b> Prices are settled daily closes from one vendor (Yahoo daily bars, unadjusted), through the date shown beside each chart. Check a live quote before acting on any level here.</p>
+  <p class="lv-caveat" id="lv-caveat"><b>Not live.</b> Prices are settled daily closes from one vendor (Yahoo daily bars, unadjusted), through the date shown beside each chart; distances and averages are as of that close, not today. Check a live quote before acting on any level here.</p>
 
   <section class="lv-card" id="sec-qqq">
     <h2 class="lv-h2" id="h-qqq">QQQ<span class="lv-sub">Nasdaq-100 fund · levels kept by the QUBE desk</span></h2>
-    <p class="lv-now" id="now-qqq">Last settled close <b class="lv-big dash-skeleton" data-draw="close-qqq" data-source="summary" data-field="last_close" data-where="ticker=QQQ">—</b> on <span class="dash-skeleton" data-draw="date-qqq" data-source="summary" data-field="last_date" data-where="ticker=QQQ">—</span> (<span class="lv-num dash-skeleton" data-draw="chg-qqq" data-source="summary" data-field="chg_pct" data-where="ticker=QQQ">—</span>% on the day). Tracked zone or gap it sits inside: <span class="lv-num dash-skeleton" data-draw="in-qqq" data-source="summary" data-field="inside" data-where="ticker=QQQ">—</span>. Nearest level above: <span class="lv-num dash-skeleton" data-draw="up-qqq" data-source="summary" data-field="next_above" data-where="ticker=QQQ">—</span>. Nearest level below: <span class="lv-num dash-skeleton" data-draw="dn-qqq" data-source="summary" data-field="next_below" data-where="ticker=QQQ">—</span>.</p>
+    <p class="lv-now" id="now-qqq">Last settled close <b class="lv-big dash-skeleton" data-draw="close-qqq" data-source="summary" data-field="last_close" data-where="ticker=QQQ">—</b> on <span class="dash-skeleton" data-draw="date-qqq" data-source="summary" data-field="last_date" data-where="ticker=QQQ">—</span> (<span class="lv-num dash-skeleton" data-draw="chg-qqq" data-source="summary" data-field="chg_pct" data-where="ticker=QQQ">—</span>% on the day). Tracked zone or gap it sits inside: <span class="lv-num dash-skeleton" data-draw="in-qqq" data-source="summary" data-field="inside" data-where="ticker=QQQ">—</span>. Nearest level above: <span class="lv-num dash-skeleton" data-draw="up-qqq" data-source="summary" data-field="next_above" data-where="ticker=QQQ">—</span>. Nearest level below: <span class="lv-num dash-skeleton" data-draw="dn-qqq" data-source="summary" data-field="next_below" data-where="ticker=QQQ">—</span>. <span class="dash-skeleton" data-draw="track-qqq" data-source="summary" data-field="track" data-where="ticker=QQQ">—</span></p>
     <div class="lv-controls" role="group" aria-label="Chart window for QQQ">
       <button type="button" class="lv-btn" data-for="qqq" data-range="126" aria-pressed="false">6 months</button>
       <button type="button" class="lv-btn" data-for="qqq" data-range="252" aria-pressed="true">1 year</button>
@@ -90,8 +90,8 @@
       <li class="lv-li"><span class="lv-sw lv-sw-gap"></span>Gap</li>
       <li class="lv-li"><span class="lv-sw lv-sw-hl"></span>High or low</li>
       <li class="lv-li"><span class="lv-sw lv-sw-avg"></span>20, 50 and 200-day averages</li>
-      <li class="lv-li"><span class="lv-sw lv-sw-call"></span>Scored call</li>
-      <li class="lv-li"><span class="lv-sw lv-sw-event"></span>Dated desk work</li>
+      <li class="lv-li"><span class="lv-sw lv-sw-call"></span>Scored call (graded on its date; not a level)</li>
+      <li class="lv-li"><span class="lv-sw lv-sw-event"></span>Dated desk grade</li>
     </ul>
     <div class="lv-chart dash-skeleton" id="chart-qqq" data-draw="chart-qqq" data-source="prices_qqq levels_qqq calls events"></div>
     <h3 class="lv-h3" id="h-table-qqq">Every QQQ level, highest first</h3>
@@ -114,7 +114,7 @@
 
   <section class="lv-card" id="sec-kre">
     <h2 class="lv-h2" id="h-kre">KRE<span class="lv-sub">Regional-bank fund · levels kept by the KREW desk</span></h2>
-    <p class="lv-now" id="now-kre">Last settled close <b class="lv-big dash-skeleton" data-draw="close-kre" data-source="summary" data-field="last_close" data-where="ticker=KRE">—</b> on <span class="dash-skeleton" data-draw="date-kre" data-source="summary" data-field="last_date" data-where="ticker=KRE">—</span> (<span class="lv-num dash-skeleton" data-draw="chg-kre" data-source="summary" data-field="chg_pct" data-where="ticker=KRE">—</span>% on the day). Tracked zone or gap it sits inside: <span class="lv-num dash-skeleton" data-draw="in-kre" data-source="summary" data-field="inside" data-where="ticker=KRE">—</span>. Nearest level above: <span class="lv-num dash-skeleton" data-draw="up-kre" data-source="summary" data-field="next_above" data-where="ticker=KRE">—</span>. Nearest level below: <span class="lv-num dash-skeleton" data-draw="dn-kre" data-source="summary" data-field="next_below" data-where="ticker=KRE">—</span>.</p>
+    <p class="lv-now" id="now-kre">Last settled close <b class="lv-big dash-skeleton" data-draw="close-kre" data-source="summary" data-field="last_close" data-where="ticker=KRE">—</b> on <span class="dash-skeleton" data-draw="date-kre" data-source="summary" data-field="last_date" data-where="ticker=KRE">—</span> (<span class="lv-num dash-skeleton" data-draw="chg-kre" data-source="summary" data-field="chg_pct" data-where="ticker=KRE">—</span>% on the day). Tracked zone or gap it sits inside: <span class="lv-num dash-skeleton" data-draw="in-kre" data-source="summary" data-field="inside" data-where="ticker=KRE">—</span>. Nearest level above: <span class="lv-num dash-skeleton" data-draw="up-kre" data-source="summary" data-field="next_above" data-where="ticker=KRE">—</span>. Nearest level below: <span class="lv-num dash-skeleton" data-draw="dn-kre" data-source="summary" data-field="next_below" data-where="ticker=KRE">—</span>. <span class="dash-skeleton" data-draw="track-kre" data-source="summary" data-field="track" data-where="ticker=KRE">—</span></p>
     <div class="lv-controls" role="group" aria-label="Chart window for KRE">
       <button type="button" class="lv-btn" data-for="kre" data-range="126" aria-pressed="false">6 months</button>
       <button type="button" class="lv-btn" data-for="kre" data-range="252" aria-pressed="true">1 year</button>
@@ -125,8 +125,8 @@
       <li class="lv-li"><span class="lv-sw lv-sw-zone"></span>Zone</li>
       <li class="lv-li"><span class="lv-sw lv-sw-hl"></span>High or low</li>
       <li class="lv-li"><span class="lv-sw lv-sw-trend"></span>Trend line</li>
-      <li class="lv-li"><span class="lv-sw lv-sw-call"></span>Scored call</li>
-      <li class="lv-li"><span class="lv-sw lv-sw-event"></span>Dated desk work</li>
+      <li class="lv-li"><span class="lv-sw lv-sw-call"></span>Scored call (graded on its date; not a level)</li>
+      <li class="lv-li"><span class="lv-sw lv-sw-event"></span>Dated desk grade</li>
     </ul>
     <div class="lv-chart dash-skeleton" id="chart-kre" data-draw="chart-kre" data-source="prices_kre levels_kre calls events"></div>
     <h3 class="lv-h3" id="h-table-kre">Every KRE level, highest first</h3>
@@ -179,7 +179,7 @@
 
   <details class="lv-details" id="lv-how">
     <summary>How to read the levels, and where they come from</summary>
-    <p class="lv-p"><b>Zone:</b> a band between two or more past turning points that sit close together. <b>Gap:</b> a price range the fund jumped over between one close and the next open. <b>High or low:</b> a single past closing extreme. <b>Average:</b> the mean close over the last 20, 50 or 200 sessions, recomputed to the last close shown. <b>Trend line:</b> a straight line through two past highs, read at the last close.</p>
+    <p class="lv-p"><b>Zone:</b> a band between two or more past turning points that sit close together. <b>Gap:</b> a price range no trade has touched: one session's high sat below the next session's low (or the reverse), and no later session's range has covered it. Gaps and their fills are measured on intraday highs and lows; the line on the chart shows closes, so a close can sit inside a gap that is still open. <b>High or low:</b> a single past closing extreme. <b>Average:</b> the mean close over the last 20, 50 or 200 sessions, recomputed to the last close shown. <b>Trend line:</b> a straight line through two past highs, read at the last close.</p>
     <p class="lv-p"><b>Open, untested (drawn on past prices):</b> the desk marked the level with hindsight and price has not met it since, so it has no track record yet. <b>Tested: held</b> or <b>Tested: broke</b> is the desk's own grade once price meets the level, by the rule in its ledger.</p>
     <p class="lv-p">Levels come from each desk's chart ledger (workbook/CHART_MARKS.tsv), scored calls from its predictions ledger, and dated work from the coordinator's calendar. One script, PROME/tools/levels_page.py, rebuilds the files; the page changes only when that script is run and its files are uploaded again.</p>
   </details>
@@ -290,7 +290,7 @@
       return l.kind === 'zone' ? v : l.kind + ' ' + v;
     };
     const labels = shown.map((l) => ({l: l, text: labText(l)}));
-    calls.forEach((c) => { if (c.d <= xEnd) labels.push({l: {lo: c.v, hi: c.v, kind: 'call'}, text: c.id + ' call ' + c.v}); });
+    calls.forEach((c) => { if (c.d <= xEnd) labels.push({l: {lo: c.v, hi: c.v, kind: 'call'}, text: c.id + ': ' + ({'at or above': '≥', 'at or below': '≤', 'above': '>', 'below': '<'}[c.side] || c.side) + ' ' + c.v + ' by ' + d3.utcFormat('%-m/%-d')(c.d) + ', ' + c.conf}); });
     const mr = Math.ceil(d3.max(labels, (d) => measure(d.text, 'lv-lab')) || 0) + 16;
     const mt = 12, mb = 26;
     const y = d3.scaleLinear().domain([lo - pad, hi + pad]).range([H - mb, mt]);
@@ -393,6 +393,7 @@
     stat('in-' + t, T, 'inside');
     stat('up-' + t, T, 'next_above');
     stat('dn-' + t, T, 'next_below');
+    stat('track-' + t, T, 'track');
     dash.draw('chart-' + t, (el) => chart(el, t));
     table('rows-' + t, 'levels_' + t, levelCols, 'id', null, {dist_pct: pct});
   });
