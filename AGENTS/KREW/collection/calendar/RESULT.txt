@@ -1,0 +1,40 @@
+daily returns 2006-06-23 to 2026-12-02 (5143 sessions); 36 tests; Bonferroni threshold 0.00139; BH 10% survivors 0
+                   reading series    n  median_pct  share_pos  base_median_pct  base_share_pos       p  bonferroni_survives  bh10_survives
+                       TOM    KRE 1478       0.000       49.7            0.048            51.1 0.77543                False          False
+                       TOM    REL 1478      -0.071       47.2           -0.031            48.8 0.08794                False          False
+                      OPEX    KRE 1200       0.071       51.9            0.023            50.3 0.80951                False          False
+                      OPEX    REL 1200      -0.015       49.5           -0.050            48.0 0.53049                False          False
+                     QOPEX    KRE  401       0.054       51.6            0.035            50.6 0.81101                False          False
+                     QOPEX    REL  401       0.017       51.6           -0.050            48.1 0.29161                False          False
+                     REBAL    KRE  395       0.000       49.6            0.040            50.8 0.49489                False          False
+                     REBAL    REL  395      -0.023       48.9           -0.042            48.3 0.94847                False          False
+                  MONTH-01    KRE   20       2.754       55.0            1.059            55.9 0.78362                False          False
+                  MONTH-01    REL   20      -0.109       50.0           -0.663            44.5 0.83772                False          False
+                  MONTH-02    KRE   20       0.459       50.0            1.059            55.9 0.70786                False          False
+                  MONTH-02    REL   20      -0.190       40.0           -0.663            44.5 0.82116                False          False
+                  MONTH-03    KRE   20       0.982       55.0            1.059            55.9 0.71918                False          False
+                  MONTH-03    REL   20       0.559       60.0           -0.663            44.5 0.85911                False          False
+                  MONTH-04    KRE   20      -0.306       50.0            1.059            55.9 0.98184                False          False
+                  MONTH-04    REL   20      -1.999       25.0           -0.663            44.5 0.32036                False          False
+                  MONTH-05    KRE   20      -0.106       50.0            1.059            55.9 0.27269                False          False
+                  MONTH-05    REL   20      -1.876       35.0           -0.663            44.5 0.16787                False          False
+                  MONTH-06    KRE   20       1.404       55.0            1.059            55.9 0.71691                False          False
+                  MONTH-06    REL   20      -0.651       45.0           -0.663            44.5 0.85197                False          False
+                  MONTH-07    KRE   21       1.128       61.9            1.059            55.9 0.31566                False          False
+                  MONTH-07    REL   21      -0.613       47.6           -0.663            44.5 0.87203                False          False
+                  MONTH-08    KRE   21       0.720       52.4            1.059            55.9 0.45371                False          False
+                  MONTH-08    REL   21      -1.566       38.1           -0.663            44.5 0.48640                False          False
+                  MONTH-09    KRE   21      -0.261       47.6            1.059            55.9 0.45371                False          False
+                  MONTH-09    REL   21      -1.236       38.1           -0.663            44.5 0.86505                False          False
+                  MONTH-10    KRE   21       2.103       57.1            1.059            55.9 0.69753                False          False
+                  MONTH-10    REL   21      -0.680       42.9           -0.663            44.5 0.70410                False          False
+                  MONTH-11    KRE   21       3.278       66.7            1.059            55.9 0.15130                False          False
+                  MONTH-11    REL   21       0.675       52.4           -0.663            44.5 0.11828                False          False
+                  MONTH-12    KRE   20       2.155       70.0            1.059            55.9 0.56120                False          False
+                  MONTH-12    REL   20       1.056       60.0           -0.663            44.5 0.30011                False          False
+ YE-DEC (last 10 sessions)    KRE   19       1.730       73.7            0.404            53.7 0.22450                False          False
+ YE-DEC (last 10 sessions)    REL   19       0.806       63.2           -0.347            45.2 0.13547                False          False
+YE-JAN (first 10 sessions)    KRE   20       2.676       55.0            0.404            53.7 0.61192                False          False
+YE-JAN (first 10 sessions)    REL   20      -0.427       50.0           -0.347            45.2 0.75970                False          False
+
+DECEMBER base rates (first session on/after 12/03 to 12/31, and to 1/15), years 2006-2025, n 20: to 12/31 median +2.39% (up 70%); to 1/15 median +3.81% (up 65%); to 12/31 worst -15.38% (2018), best +10.76%
