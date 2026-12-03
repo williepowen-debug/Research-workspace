@@ -1,11 +1,12 @@
 {
  "line|ASTF1|4.5|AEOLUS": [],
+ "line|ASTF1|4.5|CORAL": [],
  "line|COCF1|17.2|AEOLUS": [
   "OBSERVED",
   "FORECAST"
  ],
  "line|SNFF1|9.5|AEOLUS": [],
- "urn:oid:2.49.0.1.840.0.0bed3f623ae98c6e6ae36ed687ea7a9557ffae9d.001.1": [],
+ "line|SNFF1|9.5|CORAL": [],
  "urn:oid:2.49.0.1.840.0.0f24daf3cef72d3d4760b52fa86142dccc1137c8.001.1": [
   "RECORD"
  ],

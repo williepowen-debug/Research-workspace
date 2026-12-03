@@ -15,7 +15,7 @@
   "cluster": "IRAN_HORMUZ",
   "domain": "GEOPOL_ENERGY",
   "entities": ["Strait of Hormuz", "IMF PortWatch", "UKMTO", "NCAGS", "JMIC", "Vortexa", "AIS"],
-  "dispatch_note": "Owner basis correction carried at FALCON's request ('your format and routing'). Not R1: no WALTER card stated the corrected reading (checked). Iran framing here is a basis definition, not current war-state, so the Iran pre-dispatch guard's war-state check does not gate it. ROUTINE: no gate or threshold changes.",
+  "dispatch_note": "not correction-class; owner corrects its own reading, no prior WALTER claim superseded (four WALTER cards checked). Owner basis correction carried at FALCON's request ('your format and routing'). Iran framing here is a basis definition, not current war-state, so the Iran pre-dispatch guard's war-state check does not gate it. ROUTINE: no gate or threshold changes.",
   "event_window": "open",
   "route_summary": "FALCON: Hormuz PortWatch 3/88 is the AIS-visible slice; UKMTO total 38-46/day, about a third of pre-war",
   "route_origin": "WALTER walter-b7 boot 2, Tier 2 closeout inbox step 7g, 2026-12-02",

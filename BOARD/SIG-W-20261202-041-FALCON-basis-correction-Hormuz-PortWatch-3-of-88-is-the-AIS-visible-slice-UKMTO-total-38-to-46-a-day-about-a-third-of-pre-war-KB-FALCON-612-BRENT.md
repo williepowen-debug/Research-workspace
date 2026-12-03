@@ -17,7 +17,7 @@ cluster: "IRAN_HORMUZ"
 domain: "GEOPOL_ENERGY"
 entities: ["Strait of Hormuz", "IMF PortWatch", "UKMTO", "NCAGS", "JMIC", "Vortexa", "AIS"]
 word_count: 319
-dispatch_note: "Owner basis correction carried at FALCON's request ('your format and routing'). Not R1: no WALTER card stated the corrected reading (checked). Iran framing here is a basis definition, not current war-state, so the Iran pre-dispatch guard's war-state check does not gate it. ROUTINE: no gate or threshold changes."
+dispatch_note: "not correction-class; owner corrects its own reading, no prior WALTER claim superseded (four WALTER cards checked). Owner basis correction carried at FALCON's request ('your format and routing'). Iran framing here is a basis definition, not current war-state, so the Iran pre-dispatch guard's war-state check does not gate it. ROUTINE: no gate or threshold changes."
 event_window: "open"
 ---
 # FALCON owner correction (KB-FALCON-612): FALCON's Hormuz 'PortWatch 3 of 88, DEEPENING' counts only ships broadcasting AIS; on UKMTO's basis total traffic was 38 to 46 a day (277 / 325 / 308 / 263 a week, weeks to 10/28 to 11/18), about 65 to 70% below pre-war, mostly US-facilitated with AIS off; read Hormuz as 'about a third of pre-war (UKMTO)', not 'closed' or '3% of normal'
