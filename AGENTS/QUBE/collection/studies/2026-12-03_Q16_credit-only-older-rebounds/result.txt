@@ -1,0 +1,62 @@
+Q16 run. Splice check: overlap 2023-12-04..2026-04-09, 616 days, max abs diff 0.000 pct pts, days differing 0
+Spread spliced 1996-12-31..2026-12-01 (7813 rows; VIOLET's frozen copy before 2023-12-04, live FRED after)
+
+Episodes 42 (1997-12-10..2025-04-09); OLDER 21, YOUNG 21
+TEST (OLDER only):
+  WIDENING (d20 > 0)    : 3/9 broken = 33.3%
+  NARROWING (d20 <= 0)  : 5/12 broken = 41.7%
+  ALL OLDER             : 8/21 broken = 38.1%
+Reading: WIDENING minus NARROWING -8.3 pts (need >= +15); n 9 vs 12 (need >= 8); WIDENING minus ALL OLDER -4.8 (need >= 7.5) => TESTED, NO EDGE; Fisher p 1.000
+
+Description: YOUNG episodes
+  WIDENING              : 12/18 broken = 66.7%
+  NARROWING             : 1/3 broken = 33.3%
+Description: all episodes
+  WIDENING              : 15/27 broken = 55.6%
+  NARROWING             : 6/15 broken = 40.0%
+
+Episodes (date, age, r20, spread d20 bp, broken):
+  1997-12-10 OLDER r20  +2.20% dOAS    +2 bp True
+  1998-01-13 OLDER r20  +1.69% dOAS   +20 bp False
+  1998-09-01 YOUNG r20  -7.76% dOAS  +178 bp True
+  1998-10-01 OLDER r20  +4.28% dOAS   +80 bp True
+  2004-08-23 OLDER r20  +0.18% dOAS    +6 bp False
+  2006-08-15 OLDER r20  +4.22% dOAS    +2 bp False
+  2008-03-18 YOUNG r20  -0.21% dOAS  +114 bp False
+  2008-04-17 OLDER r20  +7.30% dOAS  -101 bp False
+  2008-05-20 OLDER r20  +6.33% dOAS   -39 bp True
+  2008-08-06 OLDER r20  +4.18% dOAS   +23 bp True
+  2008-09-19 YOUNG r20  -8.48% dOAS   +92 bp True
+  2008-10-20 YOUNG r20 -18.80% dOAS  +655 bp True
+  2008-11-24 YOUNG r20  -1.32% dOAS  +306 bp False
+  2008-12-24 OLDER r20  +3.65% dOAS    -7 bp True
+  2009-01-27 OLDER r20  +0.76% dOAS  -279 bp True
+  2009-03-10 YOUNG r20 -13.20% dOAS  +273 bp False
+  2009-04-08 OLDER r20 +15.52% dOAS  -202 bp False
+  2009-05-08 OLDER r20  +4.02% dOAS  -378 bp False
+  2009-06-09 OLDER r20  +7.58% dOAS  -199 bp False
+  2009-07-15 OLDER r20  +4.00% dOAS    +4 bp False
+  2009-08-13 OLDER r20  +7.23% dOAS  -166 bp False
+  2010-07-09 YOUNG r20  -0.84% dOAS   -31 bp False
+  2011-08-11 YOUNG r20  -6.80% dOAS  +190 bp True
+  2016-02-17 OLDER r20  +1.25% dOAS   +33 bp False
+  2018-11-29 YOUNG r20  -1.07% dOAS   +41 bp True
+  2019-01-02 YOUNG r20  -8.46% dOAS  +106 bp False
+  2019-02-01 OLDER r20 +11.85% dOAS  -115 bp False
+  2020-03-10 YOUNG r20 -12.03% dOAS  +263 bp True
+  2020-04-08 OLDER r20  +2.79% dOAS  +220 bp False
+  2022-02-08 YOUNG r20  -5.56% dOAS   +31 bp True
+  2022-03-16 YOUNG r20  -4.54% dOAS   +29 bp True
+  2022-05-04 YOUNG r20  -8.67% dOAS   +83 bp True
+  2022-06-03 YOUNG r20  -2.35% dOAS   +18 bp True
+  2022-07-06 YOUNG r20  -5.93% dOAS  +161 bp True
+  2022-08-04 OLDER r20  +9.93% dOAS   -95 bp True
+  2022-09-12 YOUNG r20  -6.09% dOAS   +25 bp True
+  2022-10-21 YOUNG r20  -0.01% dOAS   -13 bp True
+  2022-11-21 OLDER r20  +1.08% dOAS   -27 bp True
+  2023-01-11 YOUNG r20  -2.60% dOAS   -10 bp False
+  2023-02-10 OLDER r20  +7.38% dOAS    -5 bp False
+  2023-03-16 YOUNG r20  -0.84% dOAS   +75 bp False
+  2025-04-09 YOUNG r20  -2.30% dOAS  +117 bp False
+
+Today: ^NDX 2026-12-02 r20 -2.88%; spread 20-session change +11 bp as of 2026-12-02 (spread last 3.51%)

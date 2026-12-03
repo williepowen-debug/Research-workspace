@@ -33,6 +33,7 @@
 | Q13 (W5) | `studies/2026-12-03_Q13_W5-reconcile-terry-studies/` | TERRY's panic-bounce and −5%-day studies rebuilt and reconciled | A1 QQQ adjusted; Yahoo ^VIX, ^VIX3M (pulled 2026-12-03) | 2006-07-17 to 2026-12-01 | one | `pull.py`, `run.py` there | REPRODUCED (both TERRY results exactly); descriptive |
 | Q14 (W7) | `studies/2026-12-03_Q14_W7-realized-vol-at-rebound/` | rebounds split by realized-vol top decile (expanding) | A1 ^NDX | 1989-10 to 2026-09 ex 1999–2003 | one | `run.py` there | REPRODUCED; TESTED, INFORMATIVE (p 0.041) |
 | Q15 (W6) | `studies/2026-12-03_Q15_W6-qqq-vs-spy-lag/` | QQQ/SPY 63-session lag in its bottom 20% vs the next 63 sessions | A1 QQQ, SPY adjusted | 2006-03 to 2026-09 | one | `run.py` there | REPRODUCED; TESTED, NO EDGE |
+| Q16 study | `studies/2026-12-03_Q16_credit-only-older-rebounds/` | older rebounds split by 20-session HY spread change | A1 ^NDX; HY OAS = VIOLET's frozen copy (to 2026-04-09, read only) + QUBE's live FRED copy | 1997-12 to 2026-09 ex 1999–2003 | two (one each) | `run.py` there | REPRODUCED; TESTED, NO EDGE |
 | Questions | `QUESTIONS.md` | Q1–Q3 definitions, written before outcomes | QUBE | 2026-12-02 (definitions commit e10869ac25) | — | — | definitions |
 | Marking ledger | `../workbook/CHART_MARKS.tsv` | 13 markings, append-only | QUBE from A1 | drawn 2026-12-02 | — | rule in its header | descriptive; hindsight until tested |
 | Relationship ledger | `../workbook/RELATIONSHIPS.tsv` | one dated row per reading | relationships script | 2026-12-01 | — | — | descriptive |
