@@ -26,7 +26,7 @@
 
 **Situation:** QQQ at least 10% under its 252-session high close while its 63-session beta to daily changes in the 10-year yield (DGS10, bp) is positive (REL-QUB-007: +0.101%/bp on 2026-12-01, 73rd percentile since 2004). **Question:** is a positive rate beta during a correction (rates and stocks rising together: growth or inflation read) followed by different 63-session returns than a negative one (stocks falling when rates rise: discount-rate read)? **Outcome:** 63-session return and the "another decline" rule of Q1. **Owner note:** what drives rates is BOND's; this question is about QQQ's own response only.
 
-## Q4 — Single names against QQQ: beta, correlation, contribution, and who leads a QQQ break (SET 2C.1; written 2026-12-02 22:5x ET, NOT yet run)
+## Q4 — Single names against QQQ: beta, correlation, contribution, and who leads a QQQ break (SET 2C.1; written 2026-12-02 22:48 ET, NOT yet run)
 
 **Universe:** the ten largest holdings by A2's drift-estimated weight (`w_est_now_pct`, N-PORT 9/30 shares × 12/01 close), plus the semiconductor group: QQQ holdings among NVDA AVGO AMD QCOM TXN MU AMAT LRCX KLAC ADI INTC MRVL NXPI MCHP ON ASML ARM GFS. ⚠️ Today's names applied backwards: survivorship.
 **Data:** Yahoo daily closes, dividend-adjusted (auto_adjust=True) for returns, QQQ and each name; one vendor.
@@ -34,7 +34,7 @@
 **Lead/lag at a QQQ break:** event = a QQQ close below its lowest close of the prior 63 sessions, the first such day after at least 21 sessions without one; 2004-01-02 onward. For each name and event: k = sessions from the QQQ event to the name's first close below its own prior-63-session low within [−21, +21]; k < 0 led, k = 0 same day, k > 0 lagged, no break = none. Per name: events covered, counts led / same / lagged / none, median k. "Most often leads" = highest led share among names with at least 10 events covered.
 **Reading:** descriptive. No forward-return test is made, so nothing here can reach INFORMATIVE; lead/lag counts are labelled SEEN with their counts.
 
-## Q5 — QQQ against rates, the dollar, credit, bitcoin and small caps: stable or regime-bound? (SET 2C.2; written 2026-12-02 22:5x ET, NOT yet run)
+## Q5 — QQQ against rates, the dollar, credit, bitcoin and small caps: stable or regime-bound? (SET 2C.2; written 2026-12-02 22:48 ET, NOT yet run)
 
 **Series:** QQQ daily return (Yahoo, adjusted) against: daily change in the 10-year (FRED DGS10, bp) and the 2-year (DGS2, bp); the broad dollar (FRED DTWEXBGS, % change); high-yield spread (FRED BAMLH0A0HYM2, bp change; if FRED serves a shorter history, the span is stated); bitcoin (Yahoo BTC-USD close on QQQ trading dates, % change from the prior QQQ trading date); small caps (IWM, adjusted, % change). Dates aligned on QQQ trading days; a day missing in a series is dropped for that pair.
 **Measures:** correlation per calendar year 2010–2026 (2026 year to date), full-sample 2010–2026 correlation, the current 63-session correlation.
@@ -42,13 +42,13 @@
 **Rate sign flips:** for the 10-year, the dates of every sign change of the 63-session rolling correlation since 2010 (a flip counts when the sign holds for at least 10 sessions after it), the most recent flip date, and the length of each regime. This dates when REL-QUB-007's positive sign began.
 **Reading:** descriptive; no outcome test. Labels per relationship: STABLE / REGIME-BOUND (descriptive), not INFORMATIVE.
 
-## Q6 — Breadth before past repairs and past failures (SET 2C.3; written 2026-12-02 22:5x ET, NOT yet run)
+## Q6 — Breadth before past repairs and past failures (SET 2C.3; written 2026-12-02 22:48 ET, NOT yet run)
 
 **Episodes (2006-06 onward, the QQEW history plus 63 sessions):** a correction starts on the first QQQ close at least 10% under its prior 252-session high close and ends at the next close at a new 252-session high. **Rebound point** = the first day in the correction that QQQ closes at least 8% above the correction's lowest close to date while still at least 5% under the 252-session high. One rebound point per correction.
 **Outcome:** REPAIR = a new 252-session high close comes before any close below the correction's low as of the rebound point; FAILURE = a close below that low comes first; OPEN = neither yet (the current episode).
 **Breadth at the rebound point:** (1) QQEW/QQQ 63-session % change; (2) RSP/SPY 63-session % change; (3) ex-tech proxy: the equal-weight average daily return of XLF XLI XLV XLP XLE XLU XLB XLY, compounded over 63 sessions, minus SPY's 63-session return (pp). Each episode is listed with all three and its outcome; today's values are placed beside them.
 **Pre-stated reading:** a breadth measure is INFORMATIVE only if its median differs between REPAIR and FAILURE by at least 2 percentage points AND each arm has at least 5 episodes; with fewer than 5 in either arm, TOO FEW TO SAY, with the counts.
 
-## Q7 — QQQ's side of KREW's KRE/QQQ transition-signature re-run (SET 2C.4; written 2026-12-02 22:5x ET)
+## Q7 — QQQ's side of KREW's KRE/QQQ transition-signature re-run (SET 2C.4; written 2026-12-02 22:48 ET)
 
 Read KREW's 12/02 re-run of the 2026-10-23 transition-signature study (`PROME/reports/2026-10-23_kre-qqq-transition-signatur*`) when it lands; one paragraph on whether QQQ's side of each joint decline agrees, quoting KREW's figures with their date as KREW's.
