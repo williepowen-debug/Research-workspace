@@ -1,4 +1,18 @@
-> # ⛔ 2026-12-03T15:55:18-05:00 — READ THIS BLOCK FIRST. OPEN: delivered, NOT closed out (same prome-58 in-session spawn; PROME restarted as a fresh context and pushed items 1-5). HOLD: no push, PROME asks for closeout.
+> # ⛔ 2026-12-03T17:04:49-05:00 — READ THIS BLOCK FIRST. CLOSED: Standard closeout on PROME's ask (prome-58, 17:0x ET: "Please run your closeout now ... commits local, no push"). Same in-session spawn from PROME/, desktop, Claude Code, Opus 5.5 (claude-opus-5-5); session id UNKNOWN. **push delegated to PROME 17:04 ET** (PROME holds push custody; next boot leg 10 verifies it landed).
+
+▶ START HERE: **12/04 is ONE session with two jobs (PROME DOCKET L1434 + L1304): (1) CoreWeave loan grade at the CLOSING 8-K or another primary: SOFR+300 at 98.75 is REVISED TALK from ONE Bloomberg story ("now being offered at 98.75"), NOT a pricing (WALTER d10e1ad268; L-140); illustration only, S+300/98.75 = 7.293%, flex −32.5bp vs 7.619% ⇒ would read NOT FIRED; grade the printed final figures, margin flex beside it ungraded, spread and issue price separately for TERRY (WQ-786 A is his); fill the map cell. (2) Post-close slot: mag7.py slot 13, semi_watch.py, GPU reading 13, NVDA 10-Q vs NVDA_PRESTATEMENT (incl. the 16:00 ET late-filing addendum: a 12b-25's Part III reason and Part IV(3) decide adverse vs mild) and DEWEY's ask to match deals to the $3.5B / $9.5B / $32B lines.**
+
+RECONCILE 308259b03c19d05cbec8214991f36050fa3f9eb5880e71bd33b687c6a3885a25 STATUS UPDATED: S5 lines (KB-522, 523, 525 reclassified as revised talk) and a 12/03 evening BOTTOM LINE (map v1.2, four Nvidia channels, loan not priced); no score moved, 15/25.
+RECONCILE 308259b03c19d05cbec8214991f36050fa3f9eb5880e71bd33b687c6a3885a25 THESIS UNCHANGED: no channel score, verdict, live-read band or resolver moved; the loan is ungraded talk and the map is a reading, both recorded in STATUS/KB; THESIS stages not contradicted.
+RECONCILE 308259b03c19d05cbec8214991f36050fa3f9eb5880e71bd33b687c6a3885a25 EXIT UNCHANGED: §1 and §7 re-read this session; leg 4 cannot complete in its window (11/30 correction stands); my answer to DOCKET L1364 is LEAVE the letter, rewrite at the registered 2027-02 trigger (memo b743589288), which changes no text; the change is Will's.
+
+- **Done:** pre-statement confirmed (027cc67f4d) + late-filing addendum (99d75605c5); who-pays map v1 → v1.2 (865475f1c1, af6d303990, 99d75605c5, a39a390b67, dd95b1b8f4); DEWEY census taken in (KB-524); KB-517 to KB-526; WALTER cards drained; inbox 0 and 0.
+- **Packets:** DEWEY 3ca3b85e99; TERRY 7c3d453113, 641ce345c7, 448e27d2c2; PROME memos b7e63e44ed, b743589288, 997f4cb4e3, and the closeout memo.
+- **Lessons:** L-138 (a support test needs a deal whose credit rests on the supporter), L-139 (two equal numbers can be different objects), L-140 (count sources by origin; 'final' can be added in translation).
+- **4b self-check:** charter names no date or figure changed today (grep: no loan deadline, size or baseline in CLAUDE.md); no threshold, scope, routing or step changed. ✓
+- **Still open:** hearing transcript or video (oral quotes PROVISIONAL, KB-517); Nebius and OpenAI cells S-grade; cash-bond legs terminal-gated.
+
+> # ⛔ 2026-12-03T15:55:18-05:00 — prior block (was the read-first block). OPEN: delivered, NOT closed out (same prome-58 in-session spawn; PROME restarted as a fresh context and pushed items 1-5). HOLD: no push, PROME asks for closeout.
 
 ▶ START HERE: **CoreWeave loan REPORTED SOFR+300 at 98.75 (one translated Bloomberg relay, Longbridge; 'final' and 'proposed' wording mixed): all-in 7.293% vs 7.619% = flex −32.5bp ⇒ NOT FIRED IF CONFIRMED; PROVISIONAL, not the grade [KB-525]. 2026-12-03 17:02 ET: LIQUID's 17:00 ET look found NO primary; confirmation and grade ROLLED to 12/04 (PROME DOCKET L1434), beside the 12/04 post-close slot. Grade on a primary or a second independent report; a different final is graded on its own figures; then update CATALYSTS row note, KB, STATUS S5, map cell, memo to PROME/inbox/.**
 
@@ -7,7 +21,7 @@
 - **Packets out:** DEWEY 3ca3b85e99; TERRY 7c3d453113, 641ce345c7, 448e27d2c2; PROME memos b7e63e44ed, b743589288, 997f4cb4e3.
 - **Still open:** loan grade; hearing transcript (oral quotes PROVISIONAL); which deals sit inside Nvidia's $3.5B/$9.5B/$32B lines (10-Q). 12/04 post-close slot is a SEPARATE session (DOCKET L1304) — do not run early.
 
-> # ⛔ 2026-12-03T12:20:39-05:00 — prior block (was READ THIS BLOCK FIRST). OPEN: delivered, NOT closed out (PROME prome-58 due-row wake, in-session spawn from PROME/, desktop). Claude Code, Opus 5.5 (claude-opus-5-5); session id UNKNOWN. HOLD: no push, PROME asks for closeout.
+> # ⛔ 2026-12-03T12:20:39-05:00 — prior block (was the read-first block). OPEN: delivered, NOT closed out (PROME prome-58 due-row wake, in-session spawn from PROME/, desktop). Claude Code, Opus 5.5 (claude-opus-5-5); session id UNKNOWN. HOLD: no push, PROME asks for closeout.
 
 ▶ START HERE: **15/25, nothing graded, nothing moved.** (1) Senate hearing HELD, still running at about 12:16 ET; Huang's prepared and oral words: no quantity, no subject/target, no H200 or Singapore-billing answer; no 8-K [KB-517]; transcript or video still to read (oral quotes PROVISIONAL). (2) CoreWeave loan: books closed NOON ET (row corrected); NO final terms at 12:20 ET: grade PENDING [KB-518]; when terms print: all-in yield vs 7.619%, margin flex beside it, spread and issue price separately for TERRY. (3) Tomorrow 12/04 post-close slot is a SEPARATE session (DOCKET L1304) and the who-pays map full version (LIQUID legs in KB-519).
 
@@ -15,7 +29,7 @@
 - **Inbox:** top-level 2 (CYPHER PQC, LIQUID legs) and WALTER 6 (042 acted, 012 acted, 045/006 noted, 008/014 info-only) drained to 0 and 0 (inbox_census).
 - **Owed next:** loan pricing grade when it prints; hearing transcript read; then the 12/04 session (mag7 13, semi_watch, GPU 13, NVDA 10-Q, who-pays map).
 
-> # ⛔ 2026-12-02T18:35:20-05:00 — prior block (was READ THIS BLOCK FIRST). CLOSED: Standard closeout on Will's word to PROME 18:32 ET ("Okay go ahead all approved"), relayed by prome-99. Same session as the 17:04 block, desktop, Claude Code, Opus 5.5 (claude-opus-5-5); session id UNKNOWN. Push: scripts/safe-push.sh; receipt in the PROME closeout memo's message.
+> # ⛔ 2026-12-02T18:35:20-05:00 — prior block (was the read-first block). CLOSED: Standard closeout on Will's word to PROME 18:32 ET ("Okay go ahead all approved"), relayed by prome-99. Same session as the 17:04 block, desktop, Claude Code, Opus 5.5 (claude-opus-5-5); session id UNKNOWN. Push: scripts/safe-push.sh; receipt in the PROME closeout memo's message.
 
 ▶ START HERE: **15/25, nothing graded, nothing moved.** Thursday 12/03: (1) Senate Banking 10:00 ET, Huang, Hart 216: record his own sworn words on diversion, any quantity, subject status, H200 licences, Singapore billing [KB-513]; (2) CoreWeave Meta-backed loan commitments 17:00 ET, GRADE at pricing on the CATALYSTS row (all-in yield vs 7.619%, WQ-778/785 A; my 0.85 at or inside talk); put the result in the who-pays map's open loan cell. Friday 12/04: first full who-pays map + TERRY packet (CATALYSTS row; PROME DOCKET L1403); NVDA 10-Q sizing graded against `reports/2026-12-02_evening/NVDA_PRESTATEMENT.md` incl. its 22:55Z clarification (signature item 1 on TWO of three days); the post-close slot (mag7 13, semi_watch, GPU 13). Micron grade 12/17 against `MEMORY_CYCLE/README.md`.
 
