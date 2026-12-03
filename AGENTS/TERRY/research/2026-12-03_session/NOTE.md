@@ -110,3 +110,6 @@ Read whole at BOARD. KRE low 66.01 at 09:45 ET (−3.56% vs 68.45), 32 one-minut
 - **Q12 (rebound age, out of sample, ^NDX 1986–2007):** young rebounds broke their low 50% vs 33% (p 0.47); **at today's depth (10–15% under the high) 3 of 7 vs 4 of 11: no reliable extra warning.** QQQ's "young" label rolls off mechanically.
 - **Q8–Q10:** nothing found (a further 10% fall after depth days 15% vs 19% of all days).
 - **Verdict:** NO CARD. QUBE's instrument view is unchanged (QUB-01, QQQ close ≥ 650 on 1/15, 65%), and nothing here is a dated edge. The QQQ Jan-15 650/630P sketch stays a sketch, built only if Will asks. HYG note for Will's HYG 76P ×2: QUBE measured about half of HYG's −0.85% (11/02→12/01) as rates, not credit (10Y 4.91→5.06; HY OAS 3.43→3.51, peak 3.77 on 11/25); the gate review is at its 12/04 window end.
+
+## §14 KREW history figures for MGMT-KRE-PUTS-DEC03 (b45aa01f76), read 12:5x EST
+Every graded test NO EDGE; descriptive rates: the broken 60-session low is reclaimed within 5 sessions 58% (30 of 52), within 20 sessions 82%; next-21 realized vol after a calm-regime −2% day median 21.3, above 34 in 9%; a further 10% fall within 63 sessions after a deep break 41% vs 32% base. Card addendum §11: recommendation A stands, C now close to it. No rule changed. KREW's view packet follows the 16:30 grade only if its view changes.
