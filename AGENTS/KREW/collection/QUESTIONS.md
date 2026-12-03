@@ -139,3 +139,14 @@
 - 5C `volatility/RULES.md` (6fefc3f1c6, 09:27:51 ET).
 - 5D `sisters/RULES.md` (ceef5a10a8, 09:30:47 ET).
 - 5E `intraday/RULES.md` (90f1f7ceee, 09:31:17 ET).
+
+## Q8 — KRE down 3% or more on a day the market holds and yields fall: what followed? (written 2026-12-03 09:45 ET (`date`), BEFORE any outcome is read; prompted by 12/03's intraday move)
+
+**Why now:** at 09:44 ET on 12/03 KRE was −3.45% (intraday), SPY −0.59%, 10Y 5.06 (down), KBWB −2.33% (OBS-KRW-025, -026). The opposite of the rates-first read.
+**Data:** KRE and SPY daily returns with dividends from `volatility/source/{KRE,SPY}_ohlc.csv` (Yahoo, to 12/02); FRED DGS10 from `studies/2026-12-02_SET2C/source/fred_DGS10.csv` (daily change in bp, observation date matched to the session; a missing FRED day makes that session ineligible); KBWB from `sisters/source/yahoo_KBWB_daily.csv` where it exists (from 2011-10).
+**Situation day (SPLIT), all three:** KRE return −3.0% or worse; SPY return better than −1.0%; DGS10 change 0 bp or lower.
+**Comparison arms:** MARKET: KRE −3.0% or worse AND SPY −1.0% or worse (any yield). RATES: KRE −3.0% or worse, SPY better than −1.0%, DGS10 up. DRIFT: every day.
+**Cases:** de-clustered: first qualifying day, then none for 10 sessions; episodes are the n quoted, with days beside. From 2006-06-23; windows must be complete (to 12/02).
+**Outcomes per case, from the situation-day close:** KRE return at 5, 21 and 63 sessions; KRE minus SPY at 21 and 63; any close 5% or more further below within 21 sessions.
+**Pre-stated reading:** SPLIT is TESTED, INFORMATIVE if its 21-session median KRE return differs from MARKET's by 3 points or more AND from DRIFT's by 3 points or more AND SPLIT has at least 8 episodes; TESTED, NO EDGE if both differences are under 3 points with at least 8 episodes; otherwise TOO FEW TO SAY, with counts. Readings graded: 1. Everything else is descriptive.
+**Today:** 12/03 qualifies only if its settled close meets all three conditions (FRED's 12/03 DGS10 posts the next day). It is in no count.
