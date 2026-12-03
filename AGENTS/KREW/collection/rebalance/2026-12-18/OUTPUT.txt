@@ -1,0 +1,46 @@
+note: third Friday 2026-06-19 was not a session (market holiday); rebalance day taken as the last session before it, 2026-06-18 (implementation choice, stated in README)
+PAST REBALANCES (Model L, continuing names; spreads in percentage points, BUY10 minus SELL10 mean price return)
+     rebal  names  E_pct  corr_exp_act  same_sign  pre_exp  post_exp  pre_act  post_act  adds  deletes
+2024-12-20    118  9.032        -0.086      0.644    2.068     0.778    1.213     1.162     0        0
+2025-03-21    116  6.506        -0.515      0.552   -0.378    -0.439   -0.884     0.211     3        4
+2025-06-20    125  4.023        -0.196      0.680    0.084    -1.413   -0.567    -1.550     5        2
+2025-09-19    121  2.717         0.647      0.802   -1.152     0.099   -0.847     0.021     5        2
+2025-12-19    132  2.549         0.130      0.621    0.626     0.422    0.691    -0.167     1        2
+2026-03-20    116  2.064         0.521      0.690   -0.051    -1.030   -0.944    -0.348     6        3
+2026-06-18    137  1.673         0.166      0.650    0.020    -1.189    0.202    -1.705    14        3
+2026-09-18    142  1.352         0.698      0.761    0.125    -0.103   -0.786     0.474     9        3
+dropped name-rebalances: 153 (past_dropped.csv)
+PRE expected: 5 of 8 in the stated direction; median +0.05 pp; share positive 62% -> TESTED, NO EDGE
+POST expected: 5 of 8 in the stated direction; median -0.27 pp; share positive 38% -> TESTED, NO EDGE
+pre_act (hindsight ceiling, not graded): median -0.68 pp; positive 3 of 8
+post_act (hindsight ceiling, not graded): median -0.07 pp; positive 4 of 8
+model check: corr(expected, actual) median 0.15 (range -0.51 to 0.70); same sign median 66%
+wrote PREVIEW_FROZEN.csv
+
+PREVIEW 12/18/2026: holdings as of 02-Dec-2026; liquidity to 2026-12-02; k, E fitted on N-PORT 2026-09-30; E = 1.112% ; net assets $3.899B (2026-12-01); names 167; dropped (no data): none
+names at the uncapped weight E: 43; liquidity-capped: 124
+gross expected two-way trade: $173M one side
+TEN LARGEST EXPECTED BUYS (days of 20-session average dollar volume):
+ticker  w_now_pct  target_pct  exp_pct  exp_usd  exp_shares  exp_days
+  WAFD      0.566       0.873    0.307    11.97    464100.0     0.695
+  PEBO      0.321       0.483    0.163     6.35    174200.0     0.546
+  OSBC      0.336       0.502    0.166     6.46    268800.0     0.480
+  CFFN      0.223       0.310    0.087     3.40    432100.0     0.465
+  FSUN      0.305       0.435    0.129     5.05    137300.0     0.383
+   FBK      0.668       0.826    0.158     6.15    120400.0     0.376
+   FCF      0.528       0.654    0.126     4.91    248000.0     0.343
+   CCB      0.251       0.319    0.068     2.66     72100.0     0.318
+   HTH      0.330       0.423    0.093     3.63    103900.0     0.313
+  AMAL      0.270       0.328    0.058     2.25     47400.0     0.303
+TEN LARGEST EXPECTED SELLS:
+ticker  w_now_pct  target_pct  exp_pct  exp_usd  exp_shares  exp_days
+  CARE      0.375       0.207   -0.169    -6.57   -232500.0    -1.212
+  CWBC      0.283       0.163   -0.120    -4.68   -195900.0    -0.969
+   PGC      0.280       0.178   -0.102    -3.98    -92900.0    -0.840
+  SFST      0.258       0.174   -0.084    -3.28    -57700.0    -0.686
+  BMRC      0.140       0.107   -0.034    -1.32    -50600.0    -0.538
+  BFST      0.263       0.197   -0.066    -2.56    -83600.0    -0.529
+   NIC      1.160       0.890   -0.270   -10.51    -63400.0    -0.513
+  ORRF      0.183       0.133   -0.050    -1.96    -47900.0    -0.493
+  CNOB      0.514       0.384   -0.130    -5.08   -168500.0    -0.479
+  RRBI      0.299       0.222   -0.076    -2.97    -29400.0    -0.472

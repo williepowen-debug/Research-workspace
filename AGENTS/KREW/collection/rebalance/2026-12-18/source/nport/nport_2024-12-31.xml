@@ -1,0 +1,3924 @@
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/nport" xmlns:com="http://www.sec.gov/edgar/common" xmlns:ncom="http://www.sec.gov/edgar/nportcommon" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sec.gov/edgar/nport eis_NPORT_Filer.xsd">
+  <headerData>
+    <submissionType>NPORT-P</submissionType>
+    <isConfidential>false</isConfidential>
+    <filerInfo>
+
+      <filer>
+        <issuerCredentials>
+          <cik>0001064642</cik>
+          <ccc>XXXXXXXX</ccc>
+        </issuerCredentials>
+      </filer>
+
+
+      <seriesClassInfo>
+        <seriesId>S000012325</seriesId>
+        <classId>C000033541</classId>
+      </seriesClassInfo>
+
+
+    </filerInfo>
+  </headerData>
+  <formData>
+    <genInfo>
+      <regName>SPDR SERIES TRUST</regName>
+      <regFileNumber>811-08839</regFileNumber>
+      <regCik>0001064642</regCik>
+      <regLei>5493004JVD6CQEEJSS37</regLei>
+      <regStreet1>One Iron Street</regStreet1>
+      <regCity>Boston</regCity>
+      <regStateConditional regCountry="US" regState="US-MA"/>
+      <regZipOrPostalCode>02210</regZipOrPostalCode>
+      <regPhone>617-664-8594</regPhone>
+      <seriesName>SPDR(R) S&amp;P Regional Banking(SM) ETF</seriesName>
+      <seriesId>S000012325</seriesId>
+      <seriesLei>549300EFWJBKUN6WJX52</seriesLei>
+      <repPdEnd>2025-06-30</repPdEnd>
+      <repPdDate>2024-12-31</repPdDate>
+      <isFinalFiling>N</isFinalFiling>
+    </genInfo>
+    <fundInfo>
+      <totAssets>5259158788.19</totAssets>
+      <totLiabs>155686876.55</totLiabs>
+      <netAssets>5103471911.64</netAssets>
+      <assetsAttrMiscSec>0.00000000</assetsAttrMiscSec>
+      <assetsInvested>0.00000000</assetsInvested>
+      <amtPayOneYrBanksBorr>0.00000000</amtPayOneYrBanksBorr>
+      <amtPayOneYrCtrldComp>0.00000000</amtPayOneYrCtrldComp>
+      <amtPayOneYrOthAffil>0.00000000</amtPayOneYrOthAffil>
+      <amtPayOneYrOther>0.00000000</amtPayOneYrOther>
+      <amtPayAftOneYrBanksBorr>0.00000000</amtPayAftOneYrBanksBorr>
+      <amtPayAftOneYrCtrldComp>0.00000000</amtPayAftOneYrCtrldComp>
+      <amtPayAftOneYrOthAffil>0.00000000</amtPayAftOneYrOthAffil>
+      <amtPayAftOneYrOther>0.00000000</amtPayAftOneYrOther>
+      <delayDeliv>0.00000000</delayDeliv>
+      <standByCommit>0.00000000</standByCommit>
+      <liquidPref>0.00000000</liquidPref>
+      <cshNotRptdInCorD>0.00000000</cshNotRptdInCorD>
+      <borrowers>
+        <borrower aggrVal="64681548.13000000" lei="MBNUM2BPBDO7JBLYG310" name="Citigroup Global Markets Inc."/>
+        <borrower aggrVal="3384374.55000000" lei="AC28XWWI3WIBK2824319" name="Barclays Capital Inc."/>
+        <borrower aggrVal="475962.20000000" lei="549300F35UE0BOM1WJ55" name="SG Americas Securities, LLC"/>
+        <borrower aggrVal="4143117.12000000" lei="BFM8T61CT2L1QCEMIK50" name="UBS AG"/>
+        <borrower aggrVal="16885844.87000000" lei="549300HN4UKV1E2R3U73" name="BofA Securities, Inc."/>
+        <borrower aggrVal="8889267.08000000" lei="549300JRHF1MHHWUAW04" name="National Financial Services LLC"/>
+        <borrower aggrVal="9259888.71000000" lei="549300BLWPABP1VNME36" name="Scotia Capital (USA) Inc."/>
+        <borrower aggrVal="54393879.85000000" lei="G5GSEF7VJP5I7OUK5573" name="Barclays Bank PLC"/>
+        <borrower aggrVal="10239696.36000000" lei="549300L8G1E7ZHVEOG75" name="Natixis Securities Americas LLC"/>
+        <borrower aggrVal="254541.00000000" lei="VYVVCKR63DVZZN70PB21" name="Wells Fargo Securities, LLC"/>
+        <borrower aggrVal="33420695.73000000" lei="RCNB6OTYUAMMP879YW96" name="BNP Paribas Securities Corp."/>
+        <borrower aggrVal="4770.90000000" lei="MP6I5ZYZBEU3UXPYFY54" name="HSBC Bank PLC"/>
+        <borrower aggrVal="8792.00000000" lei="OXTKY6Q8X53C9ILVV871" name="Nomura Securities International, Inc."/>
+        <borrower aggrVal="62073.00000000" lei="RUC0QBLBRPRCU4W1NE59" name="BMO Capital Markets Corp."/>
+        <borrower aggrVal="36387.00000000" lei="58PU97L1C0WSRCWADL48" name="Jefferies LLC"/>
+        <borrower aggrVal="400642.71000000" lei="549300LCO2FLSSVFFR64" name="RBC Capital Markets, LLC"/>
+        <borrower aggrVal="13174286.25000000" lei="9R7GPTSO7KV3UQJZQ078" name="Morgan Stanley &amp; Co. LLC"/>
+        <borrower aggrVal="1844139.81000000" lei="T6FIZBDPKLYJKFCRVK44" name="UBS Securities LLC"/>
+      </borrowers>
+      <aggregateCondition isNonCashCollateral="Y">
+        <aggregateInfos>
+          <aggregateInfo amt="77443926.28000000" collatrl="72641726.88000000">
+            <invstCat>UST</invstCat>
+          </aggregateInfo>
+        </aggregateInfos>
+      </aggregateCondition>
+      <returnInfo>
+        <monthlyTotReturns>
+          <monthlyTotReturn classId="C000033541" rtn1="4.15000000" rtn2="14.80000000" rtn3="-10.20000000"/>
+        </monthlyTotReturns>
+        <monthlyReturnCats>
+          <equityContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+          </equityContracts>
+        </monthlyReturnCats>
+        <othMon1 netRealizedGain="76972583.72000000" netUnrealizedAppr="50062045.11000000"/>
+        <othMon2 netRealizedGain="173272162.34000000" netUnrealizedAppr="312899107.52000000"/>
+        <othMon3 netRealizedGain="8493168.22000000" netUnrealizedAppr="-627774392.95000000"/>
+      </returnInfo>
+      <mon1Flow redemption="1525434917.75000000" reinvestment="0.00000000" sales="1525587247.35000000"/>
+      <mon2Flow redemption="2069404806.45000000" reinvestment="0.00000000" sales="3477754596.10000000"/>
+      <mon3Flow redemption="966492797.80000000" reinvestment="0.00000000" sales="1181979948.20000000"/>
+
+
+
+    </fundInfo>
+    <invstOrSecs>
+      <invstOrSec>
+        <name>United Bankshares Inc/WV</name>
+        <lei>5299005O3BAMJ9Z92V62</lei>
+        <title>United Bankshares Inc/WV</title>
+        <cusip>909907107</cusip>
+        <identifiers>
+          <isin value="US9099071071"/>
+        </identifiers>
+        <balance>868662.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>32618258.10000000</valUSD>
+        <pctVal>0.639138583786</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Dime Community Bancshares Inc</name>
+        <lei>N/A</lei>
+        <title>Dime Community Bancshares Inc</title>
+        <cusip>25432X102</cusip>
+        <identifiers>
+          <isin value="US25432X1028"/>
+        </identifiers>
+        <balance>343311.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>10551663.59000000</valUSD>
+        <pctVal>0.206754612794</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="141381.00000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Stock Yards Bancorp Inc</name>
+        <lei>549300YERP9H5TDIQW16</lei>
+        <title>Stock Yards Bancorp Inc</title>
+        <cusip>861025104</cusip>
+        <identifiers>
+          <isin value="US8610251048"/>
+        </identifiers>
+        <balance>186252.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>13337505.72000000</valUSD>
+        <pctVal>0.261341807125</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="5023727.94000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>First BanCorp/Puerto Rico</name>
+        <lei>N/A</lei>
+        <title>First BanCorp/Puerto Rico</title>
+        <cusip>318672706</cusip>
+        <identifiers>
+          <isin value="PR3186727065"/>
+        </identifiers>
+        <balance>1958344.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>36405614.96000000</valUSD>
+        <pctVal>0.713349962345</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>PR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>BancFirst Corp</name>
+        <lei>549300EJEHGBP4IO2J30</lei>
+        <title>BancFirst Corp</title>
+        <cusip>05945F103</cusip>
+        <identifiers>
+          <isin value="US05945F1030"/>
+        </identifiers>
+        <balance>150350.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>17618013.00000000</valUSD>
+        <pctVal>0.345216223485</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="1277262.00000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>First Interstate BancSystem Inc</name>
+        <lei>549300WRWYTYX0RCNJ43</lei>
+        <title>First Interstate BancSystem Inc</title>
+        <cusip>32055Y201</cusip>
+        <identifiers>
+          <isin value="US32055Y2019"/>
+        </identifiers>
+        <balance>961365.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>31215521.55000000</valUSD>
+        <pctVal>0.611652657062</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Bank OZK</name>
+        <lei>549300VYK2WBD7SST478</lei>
+        <title>Bank OZK</title>
+        <cusip>06417N103</cusip>
+        <identifiers>
+          <isin value="US06417N1037"/>
+        </identifiers>
+        <balance>2027576.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>90287959.28000000</valUSD>
+        <pctVal>1.769147765349</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Byline Bancorp Inc</name>
+        <lei>549300W7ODP4YL2H4823</lei>
+        <title>Byline Bancorp Inc</title>
+        <cusip>124411109</cusip>
+        <identifiers>
+          <isin value="US1244111092"/>
+        </identifiers>
+        <balance>239687.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>6950923.00000000</valUSD>
+        <pctVal>0.136199887455</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Mercantile Bank Corp</name>
+        <lei>P16VZZCKTJ5IONL6XE37</lei>
+        <title>Mercantile Bank Corp</title>
+        <cusip>587376104</cusip>
+        <identifiers>
+          <isin value="US5873761044"/>
+        </identifiers>
+        <balance>93881.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>4176765.69000000</valUSD>
+        <pctVal>0.081841651376</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Hanmi Financial Corp</name>
+        <lei>549300MSZ7RCG7EA6587</lei>
+        <title>Hanmi Financial Corp</title>
+        <cusip>410495204</cusip>
+        <identifiers>
+          <isin value="US4104952043"/>
+        </identifiers>
+        <balance>284464.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>6719039.68000000</valUSD>
+        <pctVal>0.131656248850</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Simmons First National Corp</name>
+        <lei>549300IVR5AJKUVOGN05</lei>
+        <title>Simmons First National Corp</title>
+        <cusip>828730200</cusip>
+        <identifiers>
+          <isin value="US8287302009"/>
+        </identifiers>
+        <balance>985109.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>21849717.62000000</valUSD>
+        <pctVal>0.428134375936</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ServisFirst Bancshares Inc</name>
+        <lei>N/A</lei>
+        <title>ServisFirst Bancshares Inc</title>
+        <cusip>81768T108</cusip>
+        <identifiers>
+          <isin value="US81768T1088"/>
+        </identifiers>
+        <balance>341444.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>28933964.56000000</valUSD>
+        <pctVal>0.566946679847</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="1645057.62000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Live Oak Bancshares Inc</name>
+        <lei>N/A</lei>
+        <title>Live Oak Bancshares Inc</title>
+        <cusip>53803X105</cusip>
+        <identifiers>
+          <isin value="US53803X1054"/>
+        </identifiers>
+        <balance>382830.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>15140926.50000000</valUSD>
+        <pctVal>0.296678942534</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Eastern Bankshares Inc</name>
+        <lei>549300J245MBQU3DO403</lei>
+        <title>Eastern Bankshares Inc</title>
+        <cusip>27627N105</cusip>
+        <identifiers>
+          <isin value="US27627N1054"/>
+        </identifiers>
+        <balance>1510950.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>26063887.50000000</valUSD>
+        <pctVal>0.510708943857</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="1007400.00000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>International Bancshares Corp</name>
+        <lei>549300Y16R531AU8TX77</lei>
+        <title>International Bancshares Corp</title>
+        <cusip>459044103</cusip>
+        <identifiers>
+          <isin value="US4590441030"/>
+        </identifiers>
+        <balance>310966.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>19640612.56000000</valUSD>
+        <pctVal>0.384848058342</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Old National Bancorp/IN</name>
+        <lei>549300MMK90CL5KMVX16</lei>
+        <title>Old National Bancorp/IN</title>
+        <cusip>680033107</cusip>
+        <identifiers>
+          <isin value="US6800331075"/>
+        </identifiers>
+        <balance>3036849.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>65914807.55000000</valUSD>
+        <pctVal>1.291567950039</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="61732948.60000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Pathward Financial Inc</name>
+        <lei>5493004X52BH1NBLW813</lei>
+        <title>Pathward Financial Inc</title>
+        <cusip>59100U108</cusip>
+        <identifiers>
+          <isin value="US59100U1088"/>
+        </identifiers>
+        <balance>297055.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>21857306.90000000</valUSD>
+        <pctVal>0.428283084112</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Univest Financial Corp</name>
+        <lei>4WII2HCR8UEWNU03U507</lei>
+        <title>Univest Financial Corp</title>
+        <cusip>915271100</cusip>
+        <identifiers>
+          <isin value="US9152711001"/>
+        </identifiers>
+        <balance>176474.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>5207747.74000000</valUSD>
+        <pctVal>0.102043233119</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Nicolet Bankshares Inc</name>
+        <lei>N/A</lei>
+        <title>Nicolet Bankshares Inc</title>
+        <cusip>65406E102</cusip>
+        <identifiers>
+          <isin value="US65406E1029"/>
+        </identifiers>
+        <balance>72027.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>7556352.57000000</valUSD>
+        <pctVal>0.148062979493</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>NBT Bancorp Inc</name>
+        <lei>N/A</lei>
+        <title>NBT Bancorp Inc</title>
+        <cusip>628778102</cusip>
+        <identifiers>
+          <isin value="US6287781024"/>
+        </identifiers>
+        <balance>306204.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>14624303.04000000</valUSD>
+        <pctVal>0.286555962160</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="5287577.41000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>First Merchants Corp</name>
+        <lei>TZTBT0OTGQ2FEK6XMX94</lei>
+        <title>First Merchants Corp</title>
+        <cusip>320817109</cusip>
+        <identifiers>
+          <isin value="US3208171096"/>
+        </identifiers>
+        <balance>403668.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>16102316.52000000</valUSD>
+        <pctVal>0.315516902978</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Customers Bancorp Inc</name>
+        <lei>549300WLBCHYKZ53FN68</lei>
+        <title>Customers Bancorp Inc</title>
+        <cusip>23204G100</cusip>
+        <identifiers>
+          <isin value="US23204G1004"/>
+        </identifiers>
+        <balance>643734.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>31336971.12000000</valUSD>
+        <pctVal>0.614032401129</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Flagstar Financial Inc</name>
+        <lei>529900HVXOTLY61GL030</lei>
+        <title>Flagstar Financial Inc</title>
+        <cusip>649445400</cusip>
+        <identifiers>
+          <isin value="US6494454001"/>
+        </identifiers>
+        <balance>9981854.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>93130697.82000000</valUSD>
+        <pctVal>1.824849816604</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="59762614.65000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>ConnectOne Bancorp Inc</name>
+        <lei>549300E2M5ZYAZKUK134</lei>
+        <title>ConnectOne Bancorp Inc</title>
+        <cusip>20786W107</cusip>
+        <identifiers>
+          <isin value="US20786W1071"/>
+        </identifiers>
+        <balance>371953.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>8521443.23000000</valUSD>
+        <pctVal>0.166973452142</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>OFG Bancorp</name>
+        <lei>549300Q4QEXJ37LEXQ06</lei>
+        <title>OFG Bancorp</title>
+        <cusip>67103X102</cusip>
+        <identifiers>
+          <isin value="PR67103X1020"/>
+        </identifiers>
+        <balance>464017.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>19637199.44000000</valUSD>
+        <pctVal>0.384781179949</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>PR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Hingham Institution For Savings The</name>
+        <lei>2549009GDCGUR2T6KU55</lei>
+        <title>Hingham Institution For Savings The</title>
+        <cusip>433323102</cusip>
+        <identifiers>
+          <isin value="US4333231029"/>
+        </identifiers>
+        <balance>24206.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>6151712.84000000</valUSD>
+        <pctVal>0.120539760902</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Great Southern Bancorp Inc</name>
+        <lei>5493000ZL7DLNMN1AB26</lei>
+        <title>Great Southern Bancorp Inc</title>
+        <cusip>390905107</cusip>
+        <identifiers>
+          <isin value="US3909051076"/>
+        </identifiers>
+        <balance>33802.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>2017979.40000000</valUSD>
+        <pctVal>0.039541305114</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Park National Corp</name>
+        <lei>984500Q3E941TDF87712</lei>
+        <title>Park National Corp</title>
+        <cusip>700658107</cusip>
+        <identifiers>
+          <isin value="US7006581075"/>
+        </identifiers>
+        <balance>86018.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>14746065.74000000</valUSD>
+        <pctVal>0.288941841854</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="159107.20000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Columbia Banking System Inc</name>
+        <lei>N/A</lei>
+        <title>Columbia Banking System Inc</title>
+        <cusip>197236102</cusip>
+        <identifiers>
+          <isin value="US1972361026"/>
+        </identifiers>
+        <balance>2746517.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>74183424.17000000</valUSD>
+        <pctVal>1.453587390200</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>WSFS Financial Corp</name>
+        <lei>549300SU7VQHD6QRG886</lei>
+        <title>WSFS Financial Corp</title>
+        <cusip>929328102</cusip>
+        <identifiers>
+          <isin value="US9293281021"/>
+        </identifiers>
+        <balance>436364.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>23184019.32000000</valUSD>
+        <pctVal>0.454279355728</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="239490.00000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>OceanFirst Financial Corp</name>
+        <lei>N/A</lei>
+        <title>OceanFirst Financial Corp</title>
+        <cusip>675234108</cusip>
+        <identifiers>
+          <isin value="US6752341080"/>
+        </identifiers>
+        <balance>439849.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>7961266.90000000</valUSD>
+        <pctVal>0.155997074890</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Associated Banc-Corp</name>
+        <lei>549300N3CIN473IW5094</lei>
+        <title>Associated Banc-Corp</title>
+        <cusip>045487105</cusip>
+        <identifiers>
+          <isin value="US0454871056"/>
+        </identifiers>
+        <balance>2269468.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>54240285.20000000</valUSD>
+        <pctVal>1.062811476953</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Prosperity Bancshares Inc</name>
+        <lei>N/A</lei>
+        <title>Prosperity Bancshares Inc</title>
+        <cusip>743606105</cusip>
+        <identifiers>
+          <isin value="US7436061052"/>
+        </identifiers>
+        <balance>920724.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>69376553.40000000</valUSD>
+        <pctVal>1.359399142410</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>First Horizon Corp</name>
+        <lei>TF3RXI1ZB1TQ30H9JV10</lei>
+        <title>First Horizon Corp</title>
+        <cusip>320517105</cusip>
+        <identifiers>
+          <isin value="US3205171057"/>
+        </identifiers>
+        <balance>9047410.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>182214837.40000000</valUSD>
+        <pctVal>3.570409332211</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="14098.00000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Amalgamated Financial Corp</name>
+        <lei>N/A</lei>
+        <title>Amalgamated Financial Corp</title>
+        <cusip>022671101</cusip>
+        <identifiers>
+          <isin value="US0226711010"/>
+        </identifiers>
+        <balance>297114.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>9944405.58000000</valUSD>
+        <pctVal>0.194855693382</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Hope Bancorp Inc</name>
+        <lei>549300UTF4QGMBHIZ219</lei>
+        <title>Hope Bancorp Inc</title>
+        <cusip>43940T109</cusip>
+        <identifiers>
+          <isin value="US43940T1097"/>
+        </identifiers>
+        <balance>1165861.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>14328431.69000000</valUSD>
+        <pctVal>0.280758509855</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Truist Financial Corp</name>
+        <lei>549300DRQQI75D2JP341</lei>
+        <title>Truist Financial Corp</title>
+        <cusip>89832Q109</cusip>
+        <identifiers>
+          <isin value="US89832Q1094"/>
+        </identifiers>
+        <balance>4944820.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>214506291.60000000</valUSD>
+        <pctVal>4.203144355722</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Triumph Financial Inc</name>
+        <lei>5493003RNRMEVYDZ1Q52</lei>
+        <title>Triumph Financial Inc</title>
+        <cusip>89679E300</cusip>
+        <identifiers>
+          <isin value="US89679E3009"/>
+        </identifiers>
+        <balance>205838.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>18706557.44000000</valUSD>
+        <pctVal>0.366545711701</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Huntington Bancshares Inc/OH</name>
+        <lei>549300XTVCVV9I7B5T19</lei>
+        <title>Huntington Bancshares Inc/OH</title>
+        <cusip>446150104</cusip>
+        <identifiers>
+          <isin value="US4461501045"/>
+        </identifiers>
+        <balance>12983361.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>211239283.47000000</valUSD>
+        <pctVal>4.139128952355</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Southside Bancshares Inc</name>
+        <lei>549300TC83207VQA2K65</lei>
+        <title>Southside Bancshares Inc</title>
+        <cusip>84470P109</cusip>
+        <identifiers>
+          <isin value="US84470P1093"/>
+        </identifiers>
+        <balance>186098.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>5910472.48000000</valUSD>
+        <pctVal>0.115812775740</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>First Commonwealth Financial Corp</name>
+        <lei>549300ZHLQ42NXDETL24</lei>
+        <title>First Commonwealth Financial Corp</title>
+        <cusip>319829107</cusip>
+        <identifiers>
+          <isin value="US3198291078"/>
+        </identifiers>
+        <balance>884268.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>14961814.56000000</valUSD>
+        <pctVal>0.293169332937</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>NB Bancorp Inc</name>
+        <lei>N/A</lei>
+        <title>NB Bancorp Inc</title>
+        <cusip>63945M107</cusip>
+        <identifiers>
+          <isin value="US63945M1071"/>
+        </identifiers>
+        <balance>245261.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>4429413.66000000</valUSD>
+        <pctVal>0.086792162995</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Community Financial System Inc</name>
+        <lei>5299008N6YHE6GCP1E80</lei>
+        <title>Community Financial System Inc</title>
+        <cusip>203607106</cusip>
+        <identifiers>
+          <isin value="US2036071064"/>
+        </identifiers>
+        <balance>403869.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>24910639.92000000</valUSD>
+        <pctVal>0.488111629715</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Synovus Financial Corp</name>
+        <lei>549300EIUS8UN5JTLE54</lei>
+        <title>Synovus Financial Corp</title>
+        <cusip>87161C501</cusip>
+        <identifiers>
+          <isin value="US87161C5013"/>
+        </identifiers>
+        <balance>2169944.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>111166231.12000000</valUSD>
+        <pctVal>2.178247143213</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="8194706.48000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Trustmark Corp</name>
+        <lei>5493000HPQ4D2RZ79739</lei>
+        <title>Trustmark Corp</title>
+        <cusip>898402102</cusip>
+        <identifiers>
+          <isin value="US8984021027"/>
+        </identifiers>
+        <balance>465835.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>16476583.95000000</valUSD>
+        <pctVal>0.322850487575</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Ameris Bancorp</name>
+        <lei>PBJHNT51T5V6G5UQFV42</lei>
+        <title>Ameris Bancorp</title>
+        <cusip>03076K108</cusip>
+        <identifiers>
+          <isin value="US03076K1088"/>
+        </identifiers>
+        <balance>657063.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>41112431.91000000</valUSD>
+        <pctVal>0.805577705174</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Kearny Financial Corp/MD</name>
+        <lei>N/A</lei>
+        <title>Kearny Financial Corp/MD</title>
+        <cusip>48716P108</cusip>
+        <identifiers>
+          <isin value="US48716P1084"/>
+        </identifiers>
+        <balance>502081.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>3554733.48000000</valUSD>
+        <pctVal>0.069653238844</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>TrustCo Bank Corp NY</name>
+        <lei>N/A</lei>
+        <title>TrustCo Bank Corp NY</title>
+        <cusip>898349204</cusip>
+        <identifiers>
+          <isin value="US8983492047"/>
+        </identifiers>
+        <balance>132398.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>4410177.38000000</valUSD>
+        <pctVal>0.086415237633</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Wintrust Financial Corp</name>
+        <lei>Q774KI4AW80FHFW33O61</lei>
+        <title>Wintrust Financial Corp</title>
+        <cusip>97650W108</cusip>
+        <identifiers>
+          <isin value="US97650W1080"/>
+        </identifiers>
+        <balance>644251.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>80344542.21000000</valUSD>
+        <pctVal>1.574311441329</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Axos Financial Inc</name>
+        <lei>529900D8M56422GK9O25</lei>
+        <title>Axos Financial Inc</title>
+        <cusip>05465C100</cusip>
+        <identifiers>
+          <isin value="US05465C1009"/>
+        </identifiers>
+        <balance>838454.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>58566011.90000000</valUSD>
+        <pctVal>1.147571945412</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>First Financial Bankshares Inc</name>
+        <lei>549300XN3GTGOENGNV49</lei>
+        <title>First Financial Bankshares Inc</title>
+        <cusip>32020R109</cusip>
+        <identifiers>
+          <isin value="US32020R1095"/>
+        </identifiers>
+        <balance>810001.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>29200536.05000000</valUSD>
+        <pctVal>0.572170015933</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>First Financial Bancorp</name>
+        <lei>549300D3F5B3EZMY7P77</lei>
+        <title>First Financial Bancorp</title>
+        <cusip>320209109</cusip>
+        <identifiers>
+          <isin value="US3202091092"/>
+        </identifiers>
+        <balance>684377.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>18396053.76000000</valUSD>
+        <pctVal>0.360461546149</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>First Hawaiian Inc</name>
+        <lei>5493002DJSH46F5OLV06</lei>
+        <title>First Hawaiian Inc</title>
+        <cusip>32051X108</cusip>
+        <identifiers>
+          <isin value="US32051X1081"/>
+        </identifiers>
+        <balance>941476.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>24431302.20000000</valUSD>
+        <pctVal>0.478719244917</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Banc of California Inc</name>
+        <lei>549300ZKWUJDP6LJ1X87</lei>
+        <title>Banc of California Inc</title>
+        <cusip>05990K106</cusip>
+        <identifiers>
+          <isin value="US05990K1060"/>
+        </identifiers>
+        <balance>3864315.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>59742309.90000000</valUSD>
+        <pctVal>1.170620921097</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Horizon Bancorp Inc/IN</name>
+        <lei>549300U2OQ2EIT5MXG39</lei>
+        <title>Horizon Bancorp Inc/IN</title>
+        <cusip>440407104</cusip>
+        <identifiers>
+          <isin value="US4404071049"/>
+        </identifiers>
+        <balance>264240.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>4256906.40000000</valUSD>
+        <pctVal>0.083411968826</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Western Alliance Bancorp</name>
+        <lei>5493003VJXZ5JXT9S762</lei>
+        <title>Western Alliance Bancorp</title>
+        <cusip>957638109</cusip>
+        <identifiers>
+          <isin value="US9576381092"/>
+        </identifiers>
+        <balance>2106782.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>176000568.28000000</valUSD>
+        <pctVal>3.448643812040</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="17883980.00000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>SouthState Corp</name>
+        <lei>549300JZUANXM0YQ4W53</lei>
+        <title>SouthState Corp</title>
+        <cusip>840441109</cusip>
+        <identifiers>
+          <isin value="US8404411097"/>
+        </identifiers>
+        <balance>834679.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>83033866.92000000</valUSD>
+        <pctVal>1.627007424702</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="689041.50000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Independent Bank Corp/MI</name>
+        <lei>N/A</lei>
+        <title>Independent Bank Corp/MI</title>
+        <cusip>453838609</cusip>
+        <identifiers>
+          <isin value="US4538386099"/>
+        </identifiers>
+        <balance>144498.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>5032865.34000000</valUSD>
+        <pctVal>0.098616499260</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>First Foundation Inc</name>
+        <lei>254900TQZQ6LBCK77E82</lei>
+        <title>First Foundation Inc</title>
+        <cusip>32026V104</cusip>
+        <identifiers>
+          <isin value="US32026V1044"/>
+        </identifiers>
+        <balance>911903.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>5662917.63000000</valUSD>
+        <pctVal>0.110962061279</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="796598.33000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Origin Bancorp Inc</name>
+        <lei>54930055DO2Z4KO3NB45</lei>
+        <title>Origin Bancorp Inc</title>
+        <cusip>68621T102</cusip>
+        <identifiers>
+          <isin value="US68621T1025"/>
+        </identifiers>
+        <balance>127443.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>4242577.47000000</valUSD>
+        <pctVal>0.083131200552</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>UMB Financial Corp</name>
+        <lei>549300MGEH3N3CUCV828</lei>
+        <title>UMB Financial Corp</title>
+        <cusip>902788108</cusip>
+        <identifiers>
+          <isin value="US9027881088"/>
+        </identifiers>
+        <balance>614307.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>69330688.02000000</valUSD>
+        <pctVal>1.358500433045</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="7696949.98000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Zions Bancorp NA</name>
+        <lei>8WH0EE09O9V05QJZ3V89</lei>
+        <title>Zions Bancorp NA</title>
+        <cusip>989701107</cusip>
+        <identifiers>
+          <isin value="US9897011071"/>
+        </identifiers>
+        <balance>2296712.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>124596626.00000000</valUSD>
+        <pctVal>2.441409067341</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Lakeland Financial Corp</name>
+        <lei>N/A</lei>
+        <title>Lakeland Financial Corp</title>
+        <cusip>511656100</cusip>
+        <identifiers>
+          <isin value="US5116561003"/>
+        </identifiers>
+        <balance>180986.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>12444597.36000000</valUSD>
+        <pctVal>0.243845710831</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="1764925.83000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>BankUnited Inc</name>
+        <lei>96OVUWEW5D4YX6PFXD91</lei>
+        <title>BankUnited Inc</title>
+        <cusip>06652K103</cusip>
+        <identifiers>
+          <isin value="US06652K1034"/>
+        </identifiers>
+        <balance>1349078.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>51494307.26000000</valUSD>
+        <pctVal>1.009005401647</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>WesBanco Inc</name>
+        <lei>N/A</lei>
+        <title>WesBanco Inc</title>
+        <cusip>950810101</cusip>
+        <identifiers>
+          <isin value="US9508101014"/>
+        </identifiers>
+        <balance>576967.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>18774506.18000000</valUSD>
+        <pctVal>0.367877133548</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>First Bancorp/Southern Pines NC</name>
+        <lei>N/A</lei>
+        <title>First Bancorp/Southern Pines NC</title>
+        <cusip>318910106</cusip>
+        <identifiers>
+          <isin value="US3189101062"/>
+        </identifiers>
+        <balance>270447.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>11891554.59000000</valUSD>
+        <pctVal>0.233009112147</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="2365118.59000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>M&amp;T Bank Corp</name>
+        <lei>549300WYXDDBYRASEG81</lei>
+        <title>M&amp;T Bank Corp</title>
+        <cusip>55261F104</cusip>
+        <identifiers>
+          <isin value="US55261F1049"/>
+        </identifiers>
+        <balance>1117888.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>210174122.88000000</valUSD>
+        <pctVal>4.118257659077</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>TFS Financial Corp</name>
+        <lei>N/A</lei>
+        <title>TFS Financial Corp</title>
+        <cusip>87240R107</cusip>
+        <identifiers>
+          <isin value="US87240R1077"/>
+        </identifiers>
+        <balance>470374.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>5907897.44000000</valUSD>
+        <pctVal>0.115762319109</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="1902978.16000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>State Street Global Advisors</name>
+        <lei>549300BZ5TGIFZUZDZ37</lei>
+        <title>State Street Institutional US Government Money Market Fund</title>
+        <cusip>857492706</cusip>
+        <identifiers>
+          <isin value="US8574927062"/>
+        </identifiers>
+        <balance>1089458.61000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>1089458.61000000</valUSD>
+        <pctVal>0.021347400923</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>STIV</assetCat>
+        <issuerCat>RF</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Bancorp Inc/The</name>
+        <lei>N/A</lei>
+        <title>Bancorp Inc/The</title>
+        <cusip>05969A105</cusip>
+        <identifiers>
+          <isin value="US05969A1051"/>
+        </identifiers>
+        <balance>1047142.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>55111083.46000000</valUSD>
+        <pctVal>1.079874336807</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="84364.33000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>BOK Financial Corp</name>
+        <lei>GRI2NT5QHYW751NMR949</lei>
+        <title>BOK Financial Corp</title>
+        <cusip>05561Q201</cusip>
+        <identifiers>
+          <isin value="US05561Q2012"/>
+        </identifiers>
+        <balance>237820.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>25315939.00000000</valUSD>
+        <pctVal>0.496053264097</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Flushing Financial Corp</name>
+        <lei>N/A</lei>
+        <title>Flushing Financial Corp</title>
+        <cusip>343873105</cusip>
+        <identifiers>
+          <isin value="US3438731057"/>
+        </identifiers>
+        <balance>241508.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>3448734.24000000</valUSD>
+        <pctVal>0.067576236329</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Hilltop Holdings Inc</name>
+        <lei>54930010TA543US0PM65</lei>
+        <title>Hilltop Holdings Inc</title>
+        <cusip>432748101</cusip>
+        <identifiers>
+          <isin value="US4327481010"/>
+        </identifiers>
+        <balance>578461.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>16561338.43000000</valUSD>
+        <pctVal>0.324511209559</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FB Financial Corp</name>
+        <lei>5493000B2LD2C2A6C435</lei>
+        <title>FB Financial Corp</title>
+        <cusip>30257X104</cusip>
+        <identifiers>
+          <isin value="US30257X1046"/>
+        </identifiers>
+        <balance>229643.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>11828910.93000000</valUSD>
+        <pctVal>0.231781640710</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Old Second Bancorp Inc</name>
+        <lei>549300XVJC1MPUT81C04</lei>
+        <title>Old Second Bancorp Inc</title>
+        <cusip>680277100</cusip>
+        <identifiers>
+          <isin value="US6802771005"/>
+        </identifiers>
+        <balance>446576.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>7940121.28000000</valUSD>
+        <pctVal>0.155582736957</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>First Busey Corp</name>
+        <lei>549300X4ZNLYSX7GUY60</lei>
+        <title>First Busey Corp</title>
+        <cusip>319383204</cusip>
+        <identifiers>
+          <isin value="US3193832041"/>
+        </identifiers>
+        <balance>481734.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>11354470.38000000</valUSD>
+        <pctVal>0.222485213528</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Premier Financial Corp</name>
+        <lei>N/A</lei>
+        <title>Premier Financial Corp</title>
+        <cusip>74052F108</cusip>
+        <identifiers>
+          <isin value="US74052F1084"/>
+        </identifiers>
+        <balance>239988.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>6136493.16000000</valUSD>
+        <pctVal>0.120241538823</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Tompkins Financial Corp</name>
+        <lei>254900QDQ6V0QJ0Z2348</lei>
+        <title>Tompkins Financial Corp</title>
+        <cusip>890110109</cusip>
+        <identifiers>
+          <isin value="US8901101092"/>
+        </identifiers>
+        <balance>76054.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>5158742.82000000</valUSD>
+        <pctVal>0.101083006026</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>State Street Global Advisors</name>
+        <lei>5493008BJIBKQ5KTIF74</lei>
+        <title>State Street Navigator Securities Lending Portfolio II</title>
+        <cusip>857492706</cusip>
+        <identifiers>
+          <isin value="US8574927062"/>
+        </identifiers>
+        <balance>154062600.50000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>154062600.50000000</valUSD>
+        <pctVal>3.018780218004</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>STIV</assetCat>
+        <issuerCat>RF</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <cashCollateralCondition cashCollateralVal="154062600.50000000" isCashCollateral="Y"/>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Home BancShares Inc/AR</name>
+        <lei>N/A</lei>
+        <title>Home BancShares Inc/AR</title>
+        <cusip>436893200</cusip>
+        <identifiers>
+          <isin value="US4368932004"/>
+        </identifiers>
+        <balance>1613515.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>45662474.50000000</valUSD>
+        <pctVal>0.894733532202</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Popular Inc</name>
+        <lei>5493008CARDZMVQ3LO89</lei>
+        <title>Popular Inc</title>
+        <cusip>733174700</cusip>
+        <identifiers>
+          <isin value="PR7331747001"/>
+        </identifiers>
+        <balance>911805.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>85764378.30000000</valUSD>
+        <pctVal>1.680510440439</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>PR</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Amerant Bancorp Inc</name>
+        <lei>54930071V6LIG79MTL10</lei>
+        <title>Amerant Bancorp Inc</title>
+        <cusip>023576101</cusip>
+        <identifiers>
+          <isin value="US0235761014"/>
+        </identifiers>
+        <balance>277625.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>6221576.25000000</valUSD>
+        <pctVal>0.121908699758</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>HarborOne Bancorp Inc</name>
+        <lei>549300CNOEY2QUB7F917</lei>
+        <title>HarborOne Bancorp Inc</title>
+        <cusip>41165Y100</cusip>
+        <identifiers>
+          <isin value="US41165Y1001"/>
+        </identifiers>
+        <balance>308723.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>3652193.09000000</valUSD>
+        <pctVal>0.071562911547</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Veritex Holdings Inc</name>
+        <lei>549300F3SMOML02SC814</lei>
+        <title>Veritex Holdings Inc</title>
+        <cusip>923451108</cusip>
+        <identifiers>
+          <isin value="US9234511080"/>
+        </identifiers>
+        <balance>648202.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>17605166.32000000</valUSD>
+        <pctVal>0.344964499164</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Community Trust Bancorp Inc</name>
+        <lei>N/A</lei>
+        <title>Community Trust Bancorp Inc</title>
+        <cusip>204149108</cusip>
+        <identifiers>
+          <isin value="US2041491083"/>
+        </identifiers>
+        <balance>80271.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>4256771.13000000</valUSD>
+        <pctVal>0.083409318277</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Towne Bank/Portsmouth VA</name>
+        <lei>54930039UO39UJGI7078</lei>
+        <title>Towne Bank/Portsmouth VA</title>
+        <cusip>89214P109</cusip>
+        <identifiers>
+          <isin value="US89214P1093"/>
+        </identifiers>
+        <balance>394948.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>13451928.88000000</valUSD>
+        <pctVal>0.263583872173</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Eagle Bancorp Inc</name>
+        <lei>549300B47NZODRMG3D47</lei>
+        <title>Eagle Bancorp Inc</title>
+        <cusip>268948106</cusip>
+        <identifiers>
+          <isin value="US2689481065"/>
+        </identifiers>
+        <balance>455121.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>11846799.63000000</valUSD>
+        <pctVal>0.232132160911</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Heritage Financial Corp/WA</name>
+        <lei>N/A</lei>
+        <title>Heritage Financial Corp/WA</title>
+        <cusip>42722X106</cusip>
+        <identifiers>
+          <isin value="US42722X1063"/>
+        </identifiers>
+        <balance>248212.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>6081194.00000000</valUSD>
+        <pctVal>0.119157979220</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Heartland Financial USA Inc</name>
+        <lei>549300QF7B0DFZT32C73</lei>
+        <title>Heartland Financial USA Inc</title>
+        <cusip>42234Q102</cusip>
+        <identifiers>
+          <isin value="US42234Q1022"/>
+        </identifiers>
+        <balance>318687.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>19537106.54000000</valUSD>
+        <pctVal>0.382819909235</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Independent Bank Group Inc</name>
+        <lei>N/A</lei>
+        <title>Independent Bank Group Inc</title>
+        <cusip>45384B106</cusip>
+        <identifiers>
+          <isin value="US45384B1061"/>
+        </identifiers>
+        <balance>271577.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>16476576.59000000</valUSD>
+        <pctVal>0.322850343359</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United Community Banks Inc/GA</name>
+        <lei>549300GVW0FV66X3U703</lei>
+        <title>United Community Banks Inc/GA</title>
+        <cusip>90984P303</cusip>
+        <identifiers>
+          <isin value="US90984P3038"/>
+        </identifiers>
+        <balance>937550.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>30292240.50000000</valUSD>
+        <pctVal>0.593561422977</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="578284.38000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Washington Trust Bancorp Inc</name>
+        <lei>J66MZFCNJPP3PERHZW54</lei>
+        <title>Washington Trust Bancorp Inc</title>
+        <cusip>940610108</cusip>
+        <identifiers>
+          <isin value="US9406101082"/>
+        </identifiers>
+        <balance>161557.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>5064811.95000000</valUSD>
+        <pctVal>0.099242477232</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="2664.75000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Peapack-Gladstone Financial Corp</name>
+        <lei>549300G8DN2UK8K0ET30</lei>
+        <title>Peapack-Gladstone Financial Corp</title>
+        <cusip>704699107</cusip>
+        <identifiers>
+          <isin value="US7046991078"/>
+        </identifiers>
+        <balance>123131.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>3946348.55000000</valUSD>
+        <pctVal>0.077326741840</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Enterprise Financial Services Corp</name>
+        <lei>5493001XTU5DLD632129</lei>
+        <title>Enterprise Financial Services Corp</title>
+        <cusip>293712105</cusip>
+        <identifiers>
+          <isin value="US2937121059"/>
+        </identifiers>
+        <balance>242368.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>13669555.20000000</valUSD>
+        <pctVal>0.267848151937</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Banner Corp</name>
+        <lei>N/A</lei>
+        <title>Banner Corp</title>
+        <cusip>06652V208</cusip>
+        <identifiers>
+          <isin value="US06652V2088"/>
+        </identifiers>
+        <balance>349881.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>23361554.37000000</valUSD>
+        <pctVal>0.457758066948</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>East West Bancorp Inc</name>
+        <lei>N/A</lei>
+        <title>East West Bancorp Inc</title>
+        <cusip>27579R104</cusip>
+        <identifiers>
+          <isin value="US27579R1041"/>
+        </identifiers>
+        <balance>1213923.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>116245266.48000000</valUSD>
+        <pctVal>2.277768321108</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Pinnacle Financial Partners Inc</name>
+        <lei>54930098EZ8JMSAZGS24</lei>
+        <title>Pinnacle Financial Partners Inc</title>
+        <cusip>72346Q104</cusip>
+        <identifiers>
+          <isin value="US72346Q1040"/>
+        </identifiers>
+        <balance>848682.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>97080733.98000000</valUSD>
+        <pctVal>1.902248815332</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>City Holding Co</name>
+        <lei>N/A</lei>
+        <title>City Holding Co</title>
+        <cusip>177835105</cusip>
+        <identifiers>
+          <isin value="US1778351056"/>
+        </identifiers>
+        <balance>81844.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>9696877.12000000</valUSD>
+        <pctVal>0.190005496020</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="82936.00000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Heritage Commerce Corp</name>
+        <lei>549300CLIS851ELSR406</lei>
+        <title>Heritage Commerce Corp</title>
+        <cusip>426927109</cusip>
+        <identifiers>
+          <isin value="US4269271098"/>
+        </identifiers>
+        <balance>616671.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>5784373.98000000</valUSD>
+        <pctVal>0.113341938197</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Camden National Corp</name>
+        <lei>549300ZVEDL2L8UW4F28</lei>
+        <title>Camden National Corp</title>
+        <cusip>133034108</cusip>
+        <identifiers>
+          <isin value="US1330341082"/>
+        </identifiers>
+        <balance>100583.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>4298917.42000000</valUSD>
+        <pctVal>0.084235153919</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Preferred Bank/Los Angeles CA</name>
+        <lei>5493007K6HGI9G0ECX16</lei>
+        <title>Preferred Bank/Los Angeles CA</title>
+        <cusip>740367404</cusip>
+        <identifiers>
+          <isin value="US7403674044"/>
+        </identifiers>
+        <balance>113806.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>9830562.28000000</valUSD>
+        <pctVal>0.192624990402</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="421016.12000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Stellar Bancorp Inc</name>
+        <lei>54930070P8Z0WHFBB536</lei>
+        <title>Stellar Bancorp Inc</title>
+        <cusip>858927106</cusip>
+        <identifiers>
+          <isin value="US8589271068"/>
+        </identifiers>
+        <balance>265783.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>7534948.05000000</valUSD>
+        <pctVal>0.147643568544</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Cathay General Bancorp</name>
+        <lei>549300K1SLJ8C97H5L68</lei>
+        <title>Cathay General Bancorp</title>
+        <cusip>149150104</cusip>
+        <identifiers>
+          <isin value="US1491501045"/>
+        </identifiers>
+        <balance>481679.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>22932737.19000000</valUSD>
+        <pctVal>0.449355607066</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="4761.00000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Atlantic Union Bankshares Corp</name>
+        <lei>N/A</lei>
+        <title>Atlantic Union Bankshares Corp</title>
+        <cusip>04911A107</cusip>
+        <identifiers>
+          <isin value="US04911A1079"/>
+        </identifiers>
+        <balance>890869.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>33746117.72000000</valUSD>
+        <pctVal>0.661238433448</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="22792335.88000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Seacoast Banking Corp of Florida</name>
+        <lei>549300V6IC06XYQYPG88</lei>
+        <title>Seacoast Banking Corp of Florida</title>
+        <cusip>811707801</cusip>
+        <identifiers>
+          <isin value="US8117078019"/>
+        </identifiers>
+        <balance>643330.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>17710874.90000000</valUSD>
+        <pctVal>0.347035806342</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Sandy Spring Bancorp Inc</name>
+        <lei>N/A</lei>
+        <title>Sandy Spring Bancorp Inc</title>
+        <cusip>800363103</cusip>
+        <identifiers>
+          <isin value="US8003631038"/>
+        </identifiers>
+        <balance>539749.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>18194938.79000000</valUSD>
+        <pctVal>0.356520798096</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Northwest Bancshares Inc</name>
+        <lei>N/A</lei>
+        <title>Northwest Bancshares Inc</title>
+        <cusip>667340103</cusip>
+        <identifiers>
+          <isin value="US6673401039"/>
+        </identifiers>
+        <balance>1021071.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>13467926.49000000</valUSD>
+        <pctVal>0.263897337404</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Cullen/Frost Bankers Inc</name>
+        <lei>529900V2E9G9AY665O34</lei>
+        <title>Cullen/Frost Bankers Inc</title>
+        <cusip>229899109</cusip>
+        <identifiers>
+          <isin value="US2298991090"/>
+        </identifiers>
+        <balance>763319.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>102475575.75000000</valUSD>
+        <pctVal>2.007958063142</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>National Bank Holdings Corp</name>
+        <lei>N/A</lei>
+        <title>National Bank Holdings Corp</title>
+        <cusip>633707104</cusip>
+        <identifiers>
+          <isin value="US6337071046"/>
+        </identifiers>
+        <balance>339688.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>14626965.28000000</valUSD>
+        <pctVal>0.286608127432</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>WaFd Inc</name>
+        <lei>N/A</lei>
+        <title>WaFd Inc</title>
+        <cusip>938824109</cusip>
+        <identifiers>
+          <isin value="US9388241096"/>
+        </identifiers>
+        <balance>906196.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>29215759.04000000</valUSD>
+        <pctVal>0.572468302869</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="29983.80000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Central Pacific Financial Corp</name>
+        <lei>549300W3YEAOZ4KGG849</lei>
+        <title>Central Pacific Financial Corp</title>
+        <cusip>154760409</cusip>
+        <identifiers>
+          <isin value="US1547604090"/>
+        </identifiers>
+        <balance>381109.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>11071216.45000000</valUSD>
+        <pctVal>0.216934993308</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Hancock Whitney Corp</name>
+        <lei>549300GRNBWY8HIICT41</lei>
+        <title>Hancock Whitney Corp</title>
+        <cusip>410120109</cusip>
+        <identifiers>
+          <isin value="US4101201097"/>
+        </identifiers>
+        <balance>882706.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>48301672.32000000</valUSD>
+        <pctVal>0.946447304036</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Renasant Corp</name>
+        <lei>549300OVE6OZHW2UUH81</lei>
+        <title>Renasant Corp</title>
+        <cusip>75970E107</cusip>
+        <identifiers>
+          <isin value="US75970E1073"/>
+        </identifiers>
+        <balance>770917.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>27560282.75000000</valUSD>
+        <pctVal>0.540030066338</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="3027815.52000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>S&amp;T Bancorp Inc</name>
+        <lei>N/A</lei>
+        <title>S&amp;T Bancorp Inc</title>
+        <cusip>783859101</cusip>
+        <identifiers>
+          <isin value="US7838591011"/>
+        </identifiers>
+        <balance>287732.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>10997117.04000000</valUSD>
+        <pctVal>0.215483052133</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Citizens Financial Group Inc</name>
+        <lei>2138004JDDA4ZQUPFW65</lei>
+        <title>Citizens Financial Group Inc</title>
+        <cusip>174610105</cusip>
+        <identifiers>
+          <isin value="US1746101054"/>
+        </identifiers>
+        <balance>4883849.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>213717232.24000000</valUSD>
+        <pctVal>4.187683129058</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Texas Capital Bancshares Inc</name>
+        <lei>549300466Q2SXRX0YM48</lei>
+        <title>Texas Capital Bancshares Inc</title>
+        <cusip>88224Q107</cusip>
+        <identifiers>
+          <isin value="US88224Q1076"/>
+        </identifiers>
+        <balance>735599.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>57523841.80000000</valUSD>
+        <pctVal>1.127151139380</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Pacific Premier Bancorp Inc</name>
+        <lei>549300Q1KIC3KLI0XG98</lei>
+        <title>Pacific Premier Bancorp Inc</title>
+        <cusip>69478X105</cusip>
+        <identifiers>
+          <isin value="US69478X1054"/>
+        </identifiers>
+        <balance>978305.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>24379360.60000000</valUSD>
+        <pctVal>0.477701475036</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Fulton Financial Corp</name>
+        <lei>5493005QLZ6O1BNC0C11</lei>
+        <title>Fulton Financial Corp</title>
+        <cusip>360271100</cusip>
+        <identifiers>
+          <isin value="US3602711000"/>
+        </identifiers>
+        <balance>2331999.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>44960940.72000000</valUSD>
+        <pctVal>0.880987325852</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="553336.00000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Coastal Financial Corp/WA</name>
+        <lei>549300XG5L36T6IU0B47</lei>
+        <title>Coastal Financial Corp/WA</title>
+        <cusip>19046P209</cusip>
+        <identifiers>
+          <isin value="US19046P2092"/>
+        </identifiers>
+        <balance>95756.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>8130641.96000000</valUSD>
+        <pctVal>0.159315895154</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>1st Source Corp</name>
+        <lei>N/A</lei>
+        <title>1st Source Corp</title>
+        <cusip>336901103</cusip>
+        <identifiers>
+          <isin value="US3369011032"/>
+        </identifiers>
+        <balance>120564.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>7038526.32000000</valUSD>
+        <pctVal>0.137916431046</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>QCR Holdings Inc</name>
+        <lei>549300MWKWM7KWJVQO33</lei>
+        <title>QCR Holdings Inc</title>
+        <cusip>74727A104</cusip>
+        <identifiers>
+          <isin value="US74727A1043"/>
+        </identifiers>
+        <balance>117857.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>9503988.48000000</valUSD>
+        <pctVal>0.186225938822</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Webster Financial Corp</name>
+        <lei>KMRURHT0VWKYS6Z5KU67</lei>
+        <title>Webster Financial Corp</title>
+        <cusip>947890109</cusip>
+        <identifiers>
+          <isin value="US9478901096"/>
+        </identifiers>
+        <balance>1832490.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>101190097.80000000</valUSD>
+        <pctVal>1.982769760507</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>First Bancshares Inc/The</name>
+        <lei>5493006DL5RXJODMAF36</lei>
+        <title>First Bancshares Inc/The</title>
+        <cusip>318916103</cusip>
+        <identifiers>
+          <isin value="US3189161033"/>
+        </identifiers>
+        <balance>227486.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>7962010.00000000</valUSD>
+        <pctVal>0.156011635565</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Brookline Bancorp Inc</name>
+        <lei>N/A</lei>
+        <title>Brookline Bancorp Inc</title>
+        <cusip>11373M107</cusip>
+        <identifiers>
+          <isin value="US11373M1071"/>
+        </identifiers>
+        <balance>871352.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>10281953.60000000</valUSD>
+        <pctVal>0.201469779358</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>CrossFirst Bankshares Inc</name>
+        <lei>N/A</lei>
+        <title>CrossFirst Bankshares Inc</title>
+        <cusip>22766M109</cusip>
+        <identifiers>
+          <isin value="US22766M1099"/>
+        </identifiers>
+        <balance>495360.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>7504704.00000000</valUSD>
+        <pctVal>0.147050951390</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Cadence Bank</name>
+        <lei>Q7C315HKI8VX0SSKBS64</lei>
+        <title>Cadence Bank</title>
+        <cusip>12740C103</cusip>
+        <identifiers>
+          <isin value="US12740C1036"/>
+        </identifiers>
+        <balance>2159257.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>74386403.65000000</valUSD>
+        <pctVal>1.457564672401</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Regions Financial Corp</name>
+        <lei>CW05CS5KW59QTC0DG824</lei>
+        <title>Regions Financial Corp</title>
+        <cusip>7591EP100</cusip>
+        <identifiers>
+          <isin value="US7591EP1005"/>
+        </identifiers>
+        <balance>8889016.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>209069656.32000000</valUSD>
+        <pctVal>4.096616184820</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Berkshire Hills Bancorp Inc</name>
+        <lei>549300AS2OC6UMMBNO37</lei>
+        <title>Berkshire Hills Bancorp Inc</title>
+        <cusip>084680107</cusip>
+        <identifiers>
+          <isin value="US0846801076"/>
+        </identifiers>
+        <balance>407897.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>11596511.71000000</valUSD>
+        <pctVal>0.227227893300</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Commerce Bancshares Inc/MO</name>
+        <lei>N/A</lei>
+        <title>Commerce Bancshares Inc/MO</title>
+        <cusip>200525103</cusip>
+        <identifiers>
+          <isin value="US2005251036"/>
+        </identifiers>
+        <balance>1070321.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>66691701.51000000</valUSD>
+        <pctVal>1.306790801726</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>First Financial Corp/IN</name>
+        <lei>N/A</lei>
+        <title>First Financial Corp/IN</title>
+        <cusip>320218100</cusip>
+        <identifiers>
+          <isin value="US3202181000"/>
+        </identifiers>
+        <balance>62851.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>2903087.69000000</valUSD>
+        <pctVal>0.056884562906</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Metropolitan Bank Holding Corp</name>
+        <lei>N/A</lei>
+        <title>Metropolitan Bank Holding Corp</title>
+        <cusip>591774104</cusip>
+        <identifiers>
+          <isin value="US5917741044"/>
+        </identifiers>
+        <balance>115903.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>6768735.20000000</valUSD>
+        <pctVal>0.132630007908</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Northfield Bancorp Inc</name>
+        <lei>N/A</lei>
+        <title>Northfield Bancorp Inc</title>
+        <cusip>66611T108</cusip>
+        <identifiers>
+          <isin value="US66611T1088"/>
+        </identifiers>
+        <balance>272463.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>3166020.06000000</valUSD>
+        <pctVal>0.062036592241</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Peoples Bancorp Inc/OH</name>
+        <lei>N/A</lei>
+        <title>Peoples Bancorp Inc/OH</title>
+        <cusip>709789101</cusip>
+        <identifiers>
+          <isin value="US7097891011"/>
+        </identifiers>
+        <balance>197031.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>6243912.39000000</valUSD>
+        <pctVal>0.122346365339</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Columbia Financial Inc</name>
+        <lei>254900B9UDXFOJAZKN61</lei>
+        <title>Columbia Financial Inc</title>
+        <cusip>197641103</cusip>
+        <identifiers>
+          <isin value="US1976411033"/>
+        </identifiers>
+        <balance>130893.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>2069418.33000000</valUSD>
+        <pctVal>0.040549225425</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="1345968.54000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Glacier Bancorp Inc</name>
+        <lei>549300SMJAUKZB5D7V74</lei>
+        <title>Glacier Bancorp Inc</title>
+        <cusip>37637Q105</cusip>
+        <identifiers>
+          <isin value="US37637Q1058"/>
+        </identifiers>
+        <balance>965542.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>48489519.24000000</valUSD>
+        <pctVal>0.950128071233</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="4276698.98000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Westamerica BanCorp</name>
+        <lei>N/A</lei>
+        <title>Westamerica BanCorp</title>
+        <cusip>957090103</cusip>
+        <identifiers>
+          <isin value="US9570901036"/>
+        </identifiers>
+        <balance>181454.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>9519076.84000000</valUSD>
+        <pctVal>0.186521587750</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Bank of Hawaii Corp</name>
+        <lei>5493006Q8BQ8AD8M2U33</lei>
+        <title>Bank of Hawaii Corp</title>
+        <cusip>062540109</cusip>
+        <identifiers>
+          <isin value="US0625401098"/>
+        </identifiers>
+        <balance>536289.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>38205228.36000000</valUSD>
+        <pctVal>0.748612494032</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="3685389.48000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Valley National Bancorp</name>
+        <lei>549300ET52S1UBIB9762</lei>
+        <title>Valley National Bancorp</title>
+        <cusip>919794107</cusip>
+        <identifiers>
+          <isin value="US9197941076"/>
+        </identifiers>
+        <balance>10137669.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>91847281.14000000</valUSD>
+        <pctVal>1.799701903531</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="518232.00000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Independent Bank Corp</name>
+        <lei>549300C5K3W8THR3GE10</lei>
+        <title>Independent Bank Corp</title>
+        <cusip>453836108</cusip>
+        <identifiers>
+          <isin value="US4538361084"/>
+        </identifiers>
+        <balance>430956.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>27663065.64000000</valUSD>
+        <pctVal>0.542044046071</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>FNB Corp/PA</name>
+        <lei>PCYSKIGYNYFDTBLVZU83</lei>
+        <title>FNB Corp/PA</title>
+        <cusip>302520101</cusip>
+        <identifiers>
+          <isin value="US3025201019"/>
+        </identifiers>
+        <balance>3704511.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>54752672.58000000</valUSD>
+        <pctVal>1.072851453441</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>TriCo Bancshares</name>
+        <lei>N/A</lei>
+        <title>TriCo Bancshares</title>
+        <cusip>896095106</cusip>
+        <identifiers>
+          <isin value="US8960951064"/>
+        </identifiers>
+        <balance>161713.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>7066858.10000000</valUSD>
+        <pctVal>0.138471578218</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Capitol Federal Financial Inc</name>
+        <lei>N/A</lei>
+        <title>Capitol Federal Financial Inc</title>
+        <cusip>14057J101</cusip>
+        <identifiers>
+          <isin value="US14057J1016"/>
+        </identifiers>
+        <balance>1198900.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>7085499.00000000</valUSD>
+        <pctVal>0.138836837405</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Midland States Bancorp Inc</name>
+        <lei>5493006RHXW9TTBWYC94</lei>
+        <title>Midland States Bancorp Inc</title>
+        <cusip>597742105</cusip>
+        <identifiers>
+          <isin value="US5977421057"/>
+        </identifiers>
+        <balance>132056.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>3222166.40000000</valUSD>
+        <pctVal>0.063136751916</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>State Street Global Advisors</name>
+        <lei>549300BZ5TGIFZUZDZ37</lei>
+        <title>State Street Institutional US Government Money Market Fund</title>
+        <cusip>857492706</cusip>
+        <identifiers>
+          <isin value="US8574927062"/>
+        </identifiers>
+        <balance>1954676.73000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>1954676.73000000</valUSD>
+        <pctVal>0.038300920703</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>STIV</assetCat>
+        <issuerCat>RF</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>CVB Financial Corp</name>
+        <lei>N/A</lei>
+        <title>CVB Financial Corp</title>
+        <cusip>126600105</cusip>
+        <identifiers>
+          <isin value="US1266001056"/>
+        </identifiers>
+        <balance>1174955.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>25155786.55000000</valUSD>
+        <pctVal>0.492915156300</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <loanByFundCondition isLoanByFund="Y" loanVal="6571157.20000000"/>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Provident Financial Services Inc</name>
+        <lei>529900JOSO3SXEDVE477</lei>
+        <title>Provident Financial Services Inc</title>
+        <cusip>74386T105</cusip>
+        <identifiers>
+          <isin value="US74386T1051"/>
+        </identifiers>
+        <balance>1128553.00000000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>21295795.11000000</valUSD>
+        <pctVal>0.417280539184</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>EC</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+    </invstOrSecs>
+    <explntrNotes>
+
+
+
+    </explntrNotes>
+    <signature>
+      <ncom:dateSigned>2025-01-28</ncom:dateSigned>
+      <ncom:nameOfApplicant>SPDR SERIES TRUST</ncom:nameOfApplicant>
+      <ncom:signature>Arthur Jensen</ncom:signature>
+      <ncom:signerName>Arthur Jensen</ncom:signerName>
+      <ncom:title>Deputy Treasurer</ncom:title>
+    </signature>
+  </formData>
+</edgarSubmission>

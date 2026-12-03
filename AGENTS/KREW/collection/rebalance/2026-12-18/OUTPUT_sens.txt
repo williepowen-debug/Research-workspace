@@ -1,0 +1,18 @@
+note: third Friday 2026-06-19 was not a session (market holiday); rebalance day taken as the last session before it, 2026-06-18 (implementation choice, stated in README)
+SENSITIVITY RUN (not graded): corporate-action filter off
+PAST REBALANCES (Model L, continuing names; spreads in percentage points, BUY10 minus SELL10 mean price return)
+     rebal  names  E_pct  corr_exp_act  same_sign  pre_exp  post_exp  pre_act  post_act  adds  deletes
+2024-12-20    124  6.161         0.218      0.734    0.378    -0.015    0.126     0.232     0        0
+2025-03-21    125  5.015         0.114      0.720   -1.342     0.624   -1.704     1.139     3        4
+2025-06-20    128  3.873        -0.132      0.688   -0.411    -1.643   -0.714    -1.572     5        2
+2025-09-19    131  2.445         0.876      0.840   -0.346    -0.926   -0.199     0.705     5        2
+2025-12-19    136  2.369         0.466      0.669    0.332     0.269   -0.165    -0.400     1        2
+2026-03-20    138  1.763         0.931      0.884   -0.067    -0.850   -0.522     0.086     6        3
+2026-06-18    144  1.615         0.349      0.701    0.061    -0.658    0.444    -1.253    14        3
+2026-09-18    156  1.220         0.926      0.872    0.112     0.041   -0.396     0.105     9        3
+dropped name-rebalances: 78 (past_dropped.csv)
+PRE expected: 4 of 8 in the stated direction; median -0.00 pp; share positive 50% -> TESTED, NO EDGE
+POST expected: 5 of 8 in the stated direction; median -0.34 pp; share positive 38% -> TESTED, NO EDGE
+pre_act (hindsight ceiling, not graded): median -0.30 pp; positive 2 of 8
+post_act (hindsight ceiling, not graded): median +0.10 pp; positive 5 of 8
+model check: corr(expected, actual) median 0.41 (range -0.13 to 0.93); same sign median 73%
