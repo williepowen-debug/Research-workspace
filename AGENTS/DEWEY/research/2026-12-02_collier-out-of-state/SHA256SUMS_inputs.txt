@@ -1,3 +1,9 @@
 8ade5dff89d6e84ba0c1d3596641f780bd7f54386826d1cf41c6625a48e1092a  int_sales_csv.zip
 46dcf1d4b2c2437aa3734e2aa39001004e7008e792e748f32032c23bfe837d10  int_parcels_csv.zip
 52c52463031d38bb913bf31dae1df0ff1fcedd1d4ae6abb5161769c462b5fee4  int_values_rp_history_csv.zip
+# 2026-12-03 desktop re-download (one attempt per file, 10:55 ET; inputs of the run), files dated 2026-12-03 05:38-05:40 inside the zips
+7c12e835df34ed625476ad5bbd72f2ace67aec89d75245e056a349d7d2611115  int_sales_csv.zip
+eecc2eea513808b96175a3dc49d47fde400d9533b5acefb0fc918535d844239f  int_parcels_csv.zip
+311361fa59cb8045259b509693138d68af125f14018b362172f8c4934805202c  int_values_rp_history_csv.zip
+# Lee monthly parcel file (forward measure), downloaded 2026-12-03 ~11:00 ET, Last-Modified 2026-12-01 12:07 GMT, member LCPA2611.txt
+456ea42cf3dbdfa79ed91aedaa7ca3ba398947d5a8adfa016cd7871774d007de  LCPA_Parcel_Data_TXT_2026-12-01.zip

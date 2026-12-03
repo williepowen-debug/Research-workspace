@@ -1,6 +1,7 @@
 # Was the 2025 Canadian selling in Southwest Florida Canadian, or did every out-of-state owner sell more? Lee and Charlotte, 2019 to 2026
 **Date:** 2026-11-30, 22:53–23:05 ET (`date`); filename dated 2026-12-01 as commissioned | **Mode:** Thesis | **Commission:** WQ-787 lead 2, on Will's word 22:28 ET 11/30; DOCKET row dated 2026-12-02. Session `dewey-oos-2026-11-30-70978bf5`. | **Confidence:** High for Lee and Charlotte counts (primary appraiser files, byte-identical to the 11/30 inputs; author-TESTED, not independently verified). **Collier not run** (download refused, see Method). **Nothing measured** for Broward, Palm Beach, Pinellas, Sarasota or Manatee.
 **Pre-registration:** `research/2026-12-01_out-of-state-comparison/PREREG.md`, committed before any rate was computed (commit `95407aec0a`).
+**Collier leg, added 2026-12-03 (receipt, changes no figure here):** run on 12/03 and reported in `output/2026-12-03_collier-out-of-state-owner-sales.md`: Collier 2025 period Canadian 5.97% vs out-of-state 3.95%, Canadian-specific; 2026 mixed. The "Collier not run" lines below are as of 11/30.
 
 ## Key finding
 - **2025 was Canadian-specific.** In the year after Hurricanes Helene and Milton (October 2024 to September 2025), US owners with a mailing address in another state sold at **their normal rate** (Lee 3.92%, against 3.87% and 3.67% in the two years before; Charlotte 3.90%, against 4.32%). Canadian-addressed owners sold at 6.70% (Lee) and 6.15% (Charlotte). Both counties pass the pre-registered "Canadian-specific" test.

@@ -1,0 +1,98 @@
+{
+ "all owners|2025|2020-24 main": {
+  "D": 1.661,
+  "L_US": 0.61,
+  "reading": "Canadian-specific",
+  "excess_simple": 79.9,
+  "band": 30.1,
+  "excess_adj": 93.9,
+  "Rb": 0.9103,
+  "stratified": {
+   "full": 156.4,
+   "fallback_zip_use": 2,
+   "fallback_use": 0
+  }
+ },
+ "all owners|2026|2020-24 main": {
+  "D": 1.34,
+  "L_US": 0.729,
+  "reading": "Canadian-specific",
+  "excess_simple": 39.2,
+  "band": 28.9,
+  "excess_adj": 55.3,
+  "Rb": 0.9103,
+  "stratified": {
+   "full": 183.2,
+   "fallback_zip_use": 2,
+   "fallback_use": 0
+  }
+ },
+ "all owners|2025|2023-24 post-boom": {
+  "D": 1.534,
+  "L_US": 0.919,
+  "reading": "Canadian-specific",
+  "excess_simple": 79.9,
+  "band": 30.1,
+  "excess_adj": 82.1,
+  "Rb": 0.9856,
+  "stratified": {
+   "full": 156.4,
+   "fallback_zip_use": 2,
+   "fallback_use": 0
+  }
+ },
+ "all owners|2026|2023-24 post-boom": {
+  "D": 1.237,
+  "L_US": 1.099,
+  "reading": "Mixed",
+  "excess_simple": 39.2,
+  "band": 28.9,
+  "excess_adj": 41.8,
+  "Rb": 0.9856,
+  "stratified": {
+   "full": 183.2,
+   "fallback_zip_use": 2,
+   "fallback_use": 0
+  }
+ },
+ "companies dropped|2025|2020-24 main": {
+  "D": 1.722,
+  "L_US": 0.607,
+  "reading": "Canadian-specific",
+  "excess_simple": 81.6,
+  "band": 29.0,
+  "excess_adj": 91.8,
+  "Rb": 0.9258,
+  "stratified": null
+ },
+ "companies dropped|2026|2020-24 main": {
+  "D": 1.326,
+  "L_US": 0.746,
+  "reading": "Canadian-specific",
+  "excess_simple": 36.7,
+  "band": 27.6,
+  "excess_adj": 48.7,
+  "Rb": 0.9258,
+  "stratified": null
+ },
+ "companies dropped|2025|2023-24 post-boom": {
+  "D": 1.546,
+  "L_US": 0.945,
+  "reading": "Canadian-specific",
+  "excess_simple": 81.6,
+  "band": 29.0,
+  "excess_adj": 77.3,
+  "Rb": 1.031,
+  "stratified": null
+ },
+ "companies dropped|2026|2023-24 post-boom": {
+  "D": 1.191,
+  "L_US": 1.159,
+  "reading": "Mixed",
+  "excess_simple": 36.7,
+  "band": 27.6,
+  "excess_adj": 31.7,
+  "Rb": 1.031,
+  "stratified": null
+ }
+}

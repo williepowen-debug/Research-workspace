@@ -1,5 +1,8 @@
 """Collier: Canadian vs other absentee owners, sale rates by owner mailing-address group (pre-registered in PREREG_COLLIER.md).
 Deed chain: owner at a date = grantee(s) on the parcel's latest deed before it (method of research/2026-11-30_canadian-sellers/collier_panel.py).
+Revised 2026-12-03 before any rate was read, to match the pre-registration: county-wide value terciles over all residential parcels in stock;
+strata use group condo/house/other; calibration restricted to parcels whose current owner shares a name token with the latest deed's buyer.
+Third fallback level (use group only) is an addition the pre-registration does not name; its count is reported.
 Period y = Oct 1 of y-1 .. Sep 30 of y (Lee/Charlotte windows). Exit = parcel in the starting stock with >=1 qualified deed (Y, >= $10,000) in the period.
 Inputs (collierappraiser.com/Main_Data/DataDownloads.html, tokenised links redirecting to Google Drive):
   int_sales_csv.zip -> SALES_DIR/*.csv ; int_parcels_csv.zip -> int_parcels.csv ; int_values_rp_history_csv.zip -> VALS_DIR/int_values_rp_history_{2022..2026}.csv
@@ -10,7 +13,9 @@ PCRE = re.compile(r'\b(ON|QC|BC|AB|MB|SK|NS|NB|NL|PE|YT|NT|NU|PQ)\b[ ,]*[A-Z]\d[
 STATES = set('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC'.split())
 MWNE = set('IL IN IA KS MI MN MO NE ND OH SD WI CT ME MA NH NJ NY PA RI VT'.split())
 USE = {'1':'sf','4':'condo','5':'coop','2':'mobile','3':'other','6':'other','7':'other','8':'other'}
+SG = {'sf':'house','condo':'condo'}  # strata use group: condo / house / other (parent PREREG output 4)
 ENT = re.compile(r'\b(LLC|L L C|INC|CORP|CORPORATION|COMPANY|CO|LTD|LP|LLP|PLLC|PA|HOLDINGS|PROPERTIES|PROPERTY|INVESTMENTS|INVESTMENT|ASSOCIATION|ASSN|BANK|PARTNERS|PARTNERSHIP|ENTERPRISES|GROUP|FUND|ULC|REALTY|VENTURES|CAPITAL|MANAGEMENT|MGMT|HOMES|CHURCH)\b')
+STOP = set('THE AND TRUST TRUSTEE TRS LLC INC CORP LIVING REVOCABLE FAMILY ESTATE ETAL JTWROS COMPANY'.split())
 RANK = {'CAN': 0, 'FOR': 1, 'USOOS': 2, 'FL': 3, 'UNK': 4}
 def grp(atype, state, text):
     if atype == 'F': return 'CAN' if PCRE.search(text.upper()) else 'FOR'
@@ -23,7 +28,7 @@ for r in csv.DictReader(open(pc, encoding='utf-8-sig')):
     u = r['UseCode'].strip()
     if u not in USE: continue
     cg = grp(r['AddressType'], r['OwnerState'], r['OwnerForeignMailCode']+' '+r['OwnerCountry']+' '+r['OwnerState'])
-    par[r['ParcelId']] = dict(g=USE[u], jv=float(r['TotalJustValue'] or 0), zip=r['SiteZipCode'].strip()[:5], cur=cg)
+    par[r['ParcelId']] = dict(g=USE[u], jv=float(r['TotalJustValue'] or 0), zip=r['SiteZipCode'].strip()[:5], cur=cg, own=r['OwnerLine1'].upper())
 hm = collections.defaultdict(dict); jvh = collections.defaultdict(dict)
 for f in sorted(glob.glob(vd+'/int_values_rp_history_*.csv')):
     for r in csv.DictReader(open(f, encoding='utf-8-sig')):
@@ -40,7 +45,7 @@ for f in glob.glob(sd+'/*.csv'):
         e = ev[p].get(k)
         if e is None:
             ev[p][k] = dict(d=r['SaleDate'], amt=float(r['SaleAmount'] or 0), q=r['Qualified'] == 'Y', grp=g, st=r['GranteeState'].strip().upper(),
-                            ent=bool(ENT.search(r['GranteeLine1'].upper())), n=1)
+                            ent=bool(ENT.search(r['GranteeLine1'].upper())), gl1=r['GranteeLine1'].upper(), n=1)
         else:
             e['n'] += 1; multi['rows>1'] += 1
             if g != e['grp']: multi['conflict'] += 1
@@ -69,10 +74,8 @@ for p, d in ev.items():
             for gg in (g, '*'):
                 st[(y, k, gg)] += 1
                 if sold: ex[(y, k, gg)] += 1
-        if G in ('CAN', 'USOOS'):
-            jv = jvh[p].get(ty, P['jv'])
-            strata[(y, G, 'jv', P['zip'], g)] = strata.get((y, G, 'jv', P['zip'], g), 0)
-            strata[(y, 'J', jv, G, P['zip'], g, sold)] += 1
+        jv = jvh[p].get(ty, P['jv'])
+        strata[(y, 'J', jv, G, P['zip'], SG.get(g, 'other'), sold)] += 1
     # 11/30 calendar-year reproduction (seller = previous deed's buyer; per-deed counting)
     for t in range(2016, 2027):
         prior = [e for e in es if e['d'] < f'{t}0101']
@@ -81,17 +84,20 @@ for p, d in ev.items():
         if i == 0: continue
         yy = int(e['d'][:4])
         if yy >= 2016 and es[i-1]['grp'] == 'CAN' and e['q'] and e['amt'] >= 10000: cal_sales[yy] += 1
-    calib[(es[-1]['grp'], P['cur'])] += 1
+    tok = lambda x: {w for w in re.findall(r'[A-Z]{3,}', x) if w not in STOP}
+    if tok(es[-1]['gl1']) & tok(P['own']): calib[(es[-1]['grp'], P['cur'])] += 1
+    else: calib[('owner_changed_or_unmatched', P['cur'])] += 1
 # stratified expectation per period: ZIP x use x JV tercile (county-wide terciles over all residential parcels in stock), fallbacks as parent
 exp = {}
 for y in Y:
     rows = [(k[2], k[3], k[4], k[5], k[6], v) for k, v in strata.items() if k[0] == y and k[1] == 'J']
-    jvs = sorted(jv for jv, *_ , n in [(r[0], r[5]) for r in rows] for _ in range(n)) if rows else []
+    jvs = sorted(jv for jv, G, zp, g, sold, n in rows for _ in range(n))  # county-wide: all groups in stock
     if not jvs: continue
     t1, t2 = jvs[len(jvs)//3], jvs[2*len(jvs)//3]
     tier = lambda jv: 'T1' if jv < t1 else ('T2' if jv < t2 else 'T3')
     cnt = collections.Counter()
     for jv, G, zp, g, sold, n in rows:
+        if G not in ('CAN', 'USOOS'): continue
         for sk in ((zp, g, tier(jv)), (zp, g), (g,)):
             cnt[(G, sk, 'n')] += n
             if sold: cnt[(G, sk, 'x')] += n
