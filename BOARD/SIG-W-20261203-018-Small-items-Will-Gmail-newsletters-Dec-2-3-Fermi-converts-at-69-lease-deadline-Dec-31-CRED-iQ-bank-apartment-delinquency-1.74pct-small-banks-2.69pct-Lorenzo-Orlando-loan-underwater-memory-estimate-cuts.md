@@ -21,6 +21,8 @@ dispatch_note: "Small-items fold (WQ-622). Named-case feed: row 3 Lorenzo at Eas
 event_window: "open"
 case: "Lorenzo at East Mil, Orlando FL (400 units): value $48.9M Aug 2026 vs $50.8M loan, foreclosure possible (CRE Daily 12/2)"
 ---
+> **⚠️ PARTIALLY-CORRECTED 2026-12-03 by `SIG-W-20261203-023` (WEAKEN, one row):** row 10's Bank OZK short interest 16.66% (November, Seeking Alpha's most-shorted financials above $2B) stands; 'of float' and 'second-most-shorted' are not in the source (snippet: 'Bank OZK (OZK) – 16.66%', no basis, no rank; DAVE tops the list) and are withdrawn. Every other row on this card stands.
+
 # Small items, Will's newsletters 12/2 to 12/3: Fermi 5% 2031 converts at 69 (about 14% yield), lease deadline Dec 31 and financing Feb 10; CRED iQ: bank apartment-loan delinquency 1.74% in Q3, banks with $1B to $10B of assets 2.69% (from 1.05%), Midwest 74% of the rise; Lorenzo at East Mil, Orlando, value $48.9M against a $50.8M loan; memory earnings-estimate cuts; Nvidia lawyer 'contradicted' Huang
 
 # Small items, Will's Gmail newsletters, 12/2 to 12/3
