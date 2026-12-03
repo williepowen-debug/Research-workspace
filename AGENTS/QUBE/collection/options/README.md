@@ -7,7 +7,7 @@
 | Daily chain snapshot: volume beside OI by expiry and strike; OI change vs the prior snapshot; large OI lines near chart markings | `scripts/options_daily.py` | `<date>_<HHMM>/` | Yahoo chain | REPORTED-ONLY, one vendor |
 | Daily volume and put/call VOLUME ratio history | `scripts/occ_volume_history.py` | `occ_history_<date>_<HHMM>/` | OCC public volume query (2 years only) | REPORTED-ONLY, primary |
 
-Run from the repository root with `.venv/bin/python -I <script>`. Every run writes a new dated folder; nothing is overwritten. Hand runs: snapshot 1 = `2026-12-02_2243`. `routine.py` takes the daily pull only after a second hand run (PROME SET 2 packet, item 5); its charter line is Will's.
+Run from the repository root with `.venv/bin/python -I <script>`. Every run writes a new dated folder; nothing is overwritten. Hand runs: snapshot 1 = `2026-12-02_2243`; snapshot 2 = `2026-12-03_0913`. `routine.py` takes the daily pull only after a second hand run (PROME SET 2 packet, item 5); its charter line is Will's.
 
 ## First read, 2026-12-02 (runs 22:43 and 22:45 ET)
 
@@ -16,6 +16,14 @@ Run from the repository root with `.venv/bin/python -I <script>`. Every run writ
 **Open interest (Yahoo, likely 12/01 OCC end of day):** calls 6,685,355, puts 7,749,957, put/call 1.16. The largest lines are puts 650, 600, 550, 670 and calls 700, 715, 680, 800 (first 21 expiries). The heaviest single expiry is Dec 18, with 4.00M contracts.
 **OI change:** none yet. Tonight's chain carries the same OCC vintage as the 12/02 21:29 snapshot (A6), so 0 of 8,331 lines changed. The first real change is readable after OCC's 12/03 pre-open post.
 **Large lines near the chart markings (within 1%, descriptive):** 650 put by the 651–653 gap (CM-QUB-010); 670 put and call inside the 661.73–670.01 zone where price sits (CM-QUB-004); 680 call at the 200-day (684.64, CM-QUB-013); 700 call at the 50-day and in the 698.63–711.62 gap (CM-QUB-012, -007); 600 put at the November low zone (CM-QUB-006). None near the 608.45 low or the 759.66 high as single levels.
+
+## Hand run 2, 2026-12-03 09:13 ET (`2026-12-03_0913/`, Yahoo chain only; OCC on hold)
+
+**Open interest (Yahoo, most likely OCC's 12/02 end of day, posted before the 12/03 open):** calls 6,825,536 (+140,181), puts 7,931,394 (+181,437), put/call 1.16 unchanged. 4,328 of 8,331 lines changed, net +321,618: the first real OI change in this record.
+**Largest single change:** the Dec 31 715 call, 118,643 to 152,899 (+34,256), about three times the next. Next: Dec 18 620 put +11,051, Mar 19 605 put +8,785, Dec 9 600 put +7,620, Dec 7 649 put +7,474, Jan 15 630 put +7,264. Largest falls: Dec 18 700 call −8,220, Dec 18 600 put −7,551, Mar 19 550 put −7,181.
+**Largest lines (first 21 expiries):** puts 650, 600, 550, 670, 620; calls 700, 715, 680, 800, 720. Unchanged order at the top except 715 calls now second.
+**⚠️ This snapshot's VOLUME is not usable:** Yahoo shows 524,958 contracts for the 12/02 session at 09:13 ET against 2,183,333 for the same session at 22:43 ET the night before (put/call 1.53 against 1.18). The vendor's per-contract volume field appears to reset before the open. Pre-open snapshots are for open interest only; volume comes from OCC (on hold) or a snapshot taken after the close.
+**Reading:** descriptive. A rise in open interest says contracts were opened on 12/02, not by whom or in which direction.
 
 ## ⚠️ Source caveats
 1. **Yahoo's chain volume is not total volume.** Yahoo summed 2,183,333 contracts for 12/02 against OCC's 16,705,158 side count (about 8.35M contracts if OCC counts both sides, UNVERIFIED). The two sources also disagree on the ratio: Yahoo put/call 1.18, OCC 0.95. Quote volume from OCC; use Yahoo only for strike and expiry SHAPE, and say so.

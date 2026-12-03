@@ -1,0 +1,26 @@
+===== QQQ GAMMA FLIP  (asof 2026-12-03, <= 14d, 1,072 contracts, src=yfinance) =====
+  ⛔ NOT THE CANONICAL CHAIN (cboe delayed-quote endpoint DISABLED (blocked since 2026-11-20; no request sent)): sign, flip and walls here are unreliable, publish nothing.
+  QQQ spot        666.26   (--spot override; feed price 666.26)
+  Net GEX @ spot  +0.7 $B/1%   -> POSITIVE (dealers dampen)
+  Zero-gamma FLIP ~662
+                  spot is +5 pts ABOVE (pos-gamma) the flip
+  Call wall       670  (clean #1, +22% over #2)
+  Put wall       650  (clean #1, +16% over #2)
+  (FREE-TIER proxy: absolute $B assumes long-call/short-put dealer gamma; the FLIP + sign are the robust reads)
+
+===== QQQ GAMMA FLIP  (asof 2026-12-03, <= 35d, 2,134 contracts, src=yfinance) =====
+  ⛔ NOT THE CANONICAL CHAIN (cboe delayed-quote endpoint DISABLED (blocked since 2026-11-20; no request sent)): sign, flip and walls here are unreliable, publish nothing.
+  QQQ spot        666.26   (--spot override; feed price 666.26)
+  Net GEX @ spot  +0.9 $B/1%   -> POSITIVE (dealers dampen)
+  Zero-gamma FLIP ~663
+                  spot is +3 pts ABOVE (pos-gamma) the flip
+  Call wall       670  ⚠️ NEAR-TIE (3% over #2) — report the BAND 670-680, not this strike
+  Put wall       650  (clean #1, +11% over #2)
+  (FREE-TIER proxy: absolute $B assumes long-call/short-put dealer gamma; the FLIP + sign are the robust reads)
+
+===== CROSS-HORIZON CHECK (audit E2) =====
+  Flip band       662-663  (14d ~662 · 35d ~663)
+  Regime          14d POSITIVE · 35d POSITIVE
+  Call  wall      ✓ PUBLISH: 670 at both horizons (35d near-tie band 670-680)
+  Put   wall      ✓ PUBLISH: 650 at both horizons (clean at both)
+  PUBLISHED.tsv NOT written (pass --publish to record this read)
