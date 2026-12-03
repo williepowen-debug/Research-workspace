@@ -1,6 +1,6 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-02 23:19 EST — second session of 12/02 (Will's window 22:33 ET, then unattended under PROME from 22:40 ET): charter took options positioning on Will's word; SETs 2 and 3 delivered.**
+**Last Updated: 2026-12-03 09:00 EST — closeout on Will's word ("lets close out", this window) of the second 12/02 session (Will's window 22:33 ET, then unattended under PROME from 22:40 ET): charter took options positioning on Will's word; SETs 2 and 3 delivered. Judgment unchanged since 12/02 23:19 EST; no new data read at closeout.**
 
 ## Current judgment
 
@@ -83,9 +83,9 @@ QUB-01 resolves 2027-01-15. Before that, re-read the view after the 12/03–12/0
 
 Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, open interest, event box) plus the fleet index: `collection/DATA_MAP.md`. Next index event: Nasdaq-100 annual reconstitution announcement after the close Fri 12/11, effective Mon 12/21 (derived from Nasdaq's rules). Next top-10 results: Micron 12/17 (vendor date; VULCAN agrees).
 
-## BOTTOM LINE — 2026-12-02 23:19 EST (second 12/02 session; not a full closeout)
+## BOTTOM LINE — 2026-12-03 09:00 EST (second 12/02 session, closed out)
 
 - **WORK:** charter § Options positioning (Will 22:38 ET) and the first positioning read (vendor chain; Cboe blocked); SET 2 (2A literature, 2B options record with 1 hand run, 2C relationships: P4 chip correction); SET 3 (3A episode ledger, 3B event days, 3C rate beta, 3D 23x5 check); WALTER bookmark addendum filed (19 images); TERRY's NO CARD on the first view recorded.
 - **CHECKS:** boot: corrections rc 0, staleness rc 0, read cap rc 0 (READS undeclared); every study's definitions committed before its run (Q4–Q7 2a9c51e745, 3A d6df436997, 3B c0d11c8c6f); two typed clock stamps corrected to `date`; one path bug (stray AGENTS/AGENTS folder) trashed and fixed; the 2C contribution basis fixed before use.
 - **DELIVERY:** PROME (charter, SET 2, SET 3 packets); TERRY (SET 2 findings); HENRY (seam changed, ASK withdrawn); WALTER (23x5 pointer).
-- **OPEN:** WQ-820 (OCC); TERRY's read on SET 2; hand run 2 after 12/03's OCC post (Yahoo only); routine at the 12/03 close; QUB-01 resolves 2027-01-15; the remaining PROME topics (calendar effects, 13F, liquidity, reconstitution preview, earnings calendar, volatility profile, sister funds, intraday shape, fact sheet) are next session's.
+- **OPEN:** WQ-820 (OCC; still OPEN at 2026-12-03 09:00 EST); TERRY's read on SET 2 (no reply at 2026-12-03 09:00 EST); hand run 2 after 12/03's OCC post (Yahoo only); routine at the 12/03 close; QUB-01 resolves 2027-01-15; the remaining PROME topics (calendar effects, 13F, liquidity, reconstitution preview, earnings calendar, volatility profile, sister funds, intraday shape, fact sheet) are next session's.
