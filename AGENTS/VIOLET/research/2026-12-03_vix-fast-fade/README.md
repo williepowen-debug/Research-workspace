@@ -14,3 +14,5 @@
 - VIX 21 sessions after the low: 19.0, 15.6, 24.0, 16.6, 18.1.
 - Highest close in the next 63 sessions: 24.9, 21.4, 28.9, 23.2, 33.8. **Back above 35 in 0 of 5; above 28 in 2 of 5.**
 - The other 19 spikes (slower fades) closed at or above their own spike level within 63 sessions in **7 of 19** (1990, 1998, Jul and Sep 2002, Sep 2008, Mar and May 2020 counted from the table), against 0 of 5 fast fades. Many of the 19 had not yet fallen far, so this is not like for like.
+
+**Case studies of the five:** [REPORT.md](REPORT.md) (Will's follow-up, 12/03).

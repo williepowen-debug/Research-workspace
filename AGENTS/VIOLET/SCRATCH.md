@@ -15,6 +15,7 @@
 - Boot; 4 WALTER cards consumed (board_log); KB-VIO-419 (12/02 History).
 - PROME direction: QQQ RV21 46% = three days (26.9% without; VXN 26.46); payroll Friday straddle 1.20% at the close vs about 1.33% fair (fair to slightly cheap); base rates n=5. KB-VIO-420. Packets: `PROME/inbox/2026-12-03_from-VIOLET_close-reads-and-qqq-rv-iv.md`, `AGENTS/TERRY/inbox/2026-12-03_from-VIOLET_qqq-rv-iv-gap-is-three-days.md`.
 - CATALYSTS + CALENDAR: testimony fired; payrolls 12/04, FOMC 12/09, CPI 12/10 added (they were missing).
+- Will 17:42 ET: VIX fast-fade base rates and five case studies (Feb 2018, Dec 2018, Jan 2021, Aug 2024, Apr 2025): back to peak 0/5, second rise of 30%+ 3/5, each on a new catalyst; now differs on SKEW (89th pct), rates (10Y 5.07%), VVIX 86.95. KB-VIO-421, `research/2026-12-03_vix-fast-fade/REPORT.md`.
 
 ## NEXT SESSION
 
