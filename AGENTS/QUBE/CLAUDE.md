@@ -65,7 +65,7 @@ QUBE is the desk for one instrument. It keeps QQQ's record, holds a standing vie
 - Preserve source snapshots with their observation dates. Every refresh goes in a new dated folder; never overwrite a study.
 - Saving a report is not accepting its conclusions.
 - An image or file Will supplies is filed the session it arrives, with its date, where it came from and a sha256 in the folder's manifest. A capture of his trades is the exception: it is not filed here, it goes to TERRY (§ Will's QQQ trades).
-- **Where Will's files arrive:** not yet given (ask him; `FIRST_SESSION.md` item 8). Replace this line with the path when he names it.
+- **Where Will's files arrive:** two ways (Will, 2026-12-02 21:26 ET, via PROME packet f4e65f1018): he posts them in this window, or drops them in `collection/from-will/` (PROME's default path; check it at every boot and file what is there the session it arrives, in that folder's manifest). Broker captures go to PROME's private route and TERRY, never there.
 
 ## BOUNDARIES
 

@@ -1,0 +1,11 @@
+A7 build run 2026-12-02T21:35:58 ET box
+  AAPL    8.68%  last results 8-K 2026-11-02  last 10-K filed 2026-11-03 (period 2026-09-26)  next (vendor) 2027-01-28
+  NVDA    6.40%  last results 8-K 2026-11-17  last 10-Q filed 2026-08-26 (period 2026-07-26)  next (vendor) 2027-02-24
+  MSFT    5.98%  last results 8-K 2026-10-28  last 10-Q filed 2026-10-28 (period 2026-09-30)  next (vendor) 2027-01-27
+  GOOGL   5.76%  last results 8-K 2026-10-28  last 10-Q filed 2026-10-29 (period 2026-09-30)  next (vendor) 2027-02-03
+  AMZN    4.80%  last results 8-K 2026-10-29  last 10-Q filed 2026-10-30 (period 2026-09-30)  next (vendor) 2027-02-04
+  MU      3.86%  last results 8-K 2026-09-30  last 10-K filed 2026-10-09 (period 2026-09-03)  next (vendor) 2026-12-17
+  TSLA    3.78%  last results 8-K 2026-10-21  last 10-Q filed 2026-10-22 (period 2026-09-30)  next (vendor) 2027-01-27
+  AMD     3.54%  last results 8-K 2026-11-03  last 10-Q filed 2026-11-04 (period 2026-09-26)  next (vendor) 2027-02-02
+  META    3.26%  last results 8-K 2026-10-21  last 10-Q filed 2026-10-22 (period 2026-09-30)  next (vendor) 2027-01-27
+  WMT     2.90%  last results 8-K 2026-11-19  last 10-Q filed 2026-11-30 (period 2026-10-31)  next (vendor) 2027-02-18

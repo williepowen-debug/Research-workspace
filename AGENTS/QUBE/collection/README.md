@@ -35,3 +35,4 @@ New studies, script runs and Will's images go in dated folders here (`YYYY-MM-DD
 | Date | Folder | Source | sha256 |
 |---|---|---|---|
 | 2026-12-02 | `2026-12-02_first-session-rerun/` (QUBE's first session: script re-run at 5.07% and 6.78%, episode rows, any-day baseline, QQQ snapshot) | Yahoo Finance via `yfinance`, read 21:12–21:13 ET | per file in the folder's `README.md` (folder README itself: see git) |
+| 2026-12-02 | A1–A7 data folders, `charts/`, `relationships/`, `studies/`, `QUESTIONS.md`, `FLEET_INDEX.tsv`, `from-will/` | see `DATA_MAP.md` (one row per dataset, with source, date and rebuild command) | per folder README |

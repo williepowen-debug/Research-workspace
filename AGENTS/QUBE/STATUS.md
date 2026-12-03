@@ -44,7 +44,7 @@ The charter's existing observation-log line already carries the `combo:` rule; n
 
 | To | Ask | Sent | State |
 |---|---|---|---|
-| Will | where he saves images and studies for this desk (charter § The collection) | 2026-12-02, this window | OPEN; the charter line stays "not yet given" |
+| Will | where he saves images and studies for this desk | 2026-12-02, this window | ANSWERED 2026-12-02 21:26 ET via PROME (f4e65f1018): this window or `collection/from-will/`; charter line replaced |
 | TERRY | first view delivered: card or reasoned NO CARD naming it | 2026-12-02 (`AGENTS/TERRY/inbox/2026-12-02_from-QUBE_first-instrument-view.md`) | OPEN, answer rides TERRY's inbox drain |
 | PROME | DOCKET row for QUB-01 (resolves 2027-01-15); READS.tsv rows for QUBE's boot reads | 2026-12-02 delivery packet | OPEN |
 
@@ -54,9 +54,13 @@ Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUE
 
 QUB-01 resolves 2027-01-15. Before that, re-read the view after the 12/03–12/09 event box (Huang testimony 12/03, Nvidia 10-Q about 12/04, payrolls 12/04, FOMC 12/09). Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027-01-04.
 
-## BOTTOM LINE — 2026-12-02 (first session)
+## Data held
 
-- **WORK:** first view written; QUB-01 registered (65%); 15 observations logged; TERRY's script re-run at 5.07% and 6.78% and saved with hashes in `collection/2026-12-02_first-session-rerun/`.
-- **CHECKS:** corrections rc 0; ledger staleness rc 0; read cap rc 0 (no READS.tsv declaration yet: perimeter is the charter heuristic, declaration sent to PROME); script self-test PASS, integrity reproduced; no OPEN rows were due.
-- **DELIVERY:** TERRY packet (view); PROME packet (COMPLETION, themes, call, reads).
-- **OPEN:** Will's file location; TERRY's answer; QUB-01.
+Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, open interest, event box) plus the fleet index: `collection/DATA_MAP.md`. Next index event: Nasdaq-100 annual reconstitution announcement after the close Fri 12/11, effective Mon 12/21 (derived from Nasdaq's rules). Next top-10 results: Micron 12/17 (vendor date; VULCAN agrees).
+
+## BOTTOM LINE — 2026-12-02 (first session, extended on PROME's assignments)
+
+- **WORK:** first view and QUB-01 (65%); tranche A1–A7 and the fleet index; SET 1 (13 markings, 2 charts, 10 relationship readings, Q1–Q3 defined before results, Q1 TESTED, NO EDGE); V-cohort figure corrected to 15 of 18 (83%).
+- **CHECKS:** corrections rc 0; ledger staleness rc 0; read cap rc 0 (READS rows sent to PROME); script self-test PASS; no OPEN rows due; definitions commit e10869ac25 precedes the Q1 run.
+- **DELIVERY:** PROME packets (first session, SET 1, tranche A); TERRY packet (first view).
+- **OPEN:** TERRY's card or NO CARD; QUB-01 (resolves 2027-01-15); Q2 blocked on membership history; Invesco data refused (406).

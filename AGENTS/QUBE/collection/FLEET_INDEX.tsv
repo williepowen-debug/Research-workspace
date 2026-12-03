@@ -1,0 +1,82 @@
+# FLEET_INDEX — pointers to the fleet's existing QQQ / Nasdaq-100 material (pointers only; nothing copied; no figure here is QUBE's). Built 2026-12-02 ~21:35 ET from a read-only sweep by a Sonnet reader subagent (grep, ls, head, git dates), QUBE rows corrected by QUBE. Not verified line by line: open the file before relying on a summary. Status: CURRENT | SUPERSEDED | HISTORICAL (FORGE/_archive and FORGE/timing are FROZEN, always HISTORICAL). FORGE/timing had no QQQ material.
+path	date	owner	what_it_says	status
+AGENTS/TERRY/qqq/README.md	2026-08-04	TERRY	QQQ lane charter and boundary contract: the record of Will's QQQ trades and its diagnosis; what may live in that folder (pointer to QUBE copies added 2026-12-02)	CURRENT
+AGENTS/TERRY/qqq/PLAYBOOK.md	2026-08-04	TERRY	Construction rules for trading QQQ: gates G1-G5, setups S1-S4	CURRENT
+AGENTS/TERRY/qqq/RESEARCH.md	2026-08-04	TERRY	Measured QQQ findings incl. the 1999-2003 data-integrity warning and V-recovery base rates; dated snapshot; QUBE holds a byte-identical copy	CURRENT
+AGENTS/TERRY/qqq/scripts/v_episodes.py	2026-08-04	TERRY	QQQ/^NDX V-episode analyzer; QUBE holds a byte-identical copy (note: its cohorts drop current-year episodes)	CURRENT
+AGENTS/TERRY/daytrading/QQQ_DESK_CARD.md	2026-08-04	TERRY	Will's pre-trade card for QQQ options (from 116 closed trades, 2026-06-24): puts into weakness, $500 cap, no-hold-to-zero	CURRENT
+AGENTS/TERRY/daytrading/PROFILE.md	2026-10-12	TERRY	Will's day-trading profile and rulebook (QQQ is the main book)	CURRENT
+AGENTS/TERRY/daytrading/JOURNAL.md	2026-11-27	TERRY	Append-only day-trading review journal, many QQQ short-dated option entries; latest a partial Robinhood intake 11/20-11/27	CURRENT
+AGENTS/TERRY/daytrading/LEDGER.tsv	2026-12-01	TERRY	Full-review metrics per window; FROZEN 2026-12-01 until a full broker-activity file arrives	HISTORICAL
+AGENTS/TERRY/SETUPS.tsv#IDEA-QQQ-200D-NOV05	2026-11-05	TERRY	QQQ Dec-18 670/680C call spread (200-day reclaim), conditional; lapsed unfired 2026-11-20, never approved	HISTORICAL
+AGENTS/TERRY/SETUPS.tsv#IDEA-QQQ-CAPIT-NOV20	2026-11-20	TERRY	QQQ Dec-18 640/650C call spread (capitulation base rate, n=17); WQ-724 DECLINED 2026-11-23	HISTORICAL
+AGENTS/TERRY/setups/QQQ_dec18-670-680C_200day-reclaim_2026-11-05.md	2026-11-05	TERRY	Card behind IDEA-QQQ-200D-NOV05	HISTORICAL
+AGENTS/TERRY/setups/QQQ_dec18-640-650C_capitulation-base-rate_2026-11-20.md	2026-11-20	TERRY	Card behind IDEA-QQQ-CAPIT-NOV20	HISTORICAL
+AGENTS/TERRY/setups/QQQ_nov20-690-670P_gamma-negative-putwall_2026-10-22.md	2026-10-22	TERRY	Card for IDEA-QQQ-PUTWALL-OCT22 (Nov-20 690/670 puts); closed, rotated 2026-11-05	HISTORICAL
+AGENTS/TERRY/setups/QQQ_dec18-put-spread_dated-downside_2026-10-02.md	2026-10-02	TERRY	Dated-downside QQQ Dec-18 put-spread card; WQ-365 lapsed, retired 2026-10-15	HISTORICAL
+AGENTS/TERRY/setups/QQQ7*P_* and QQQ75*C_* (13 management cards)	2026-10-22	TERRY	Per-contract management cards for short-dated QQQ options, 2026-09-28 to 2026-10-22; terminal	HISTORICAL
+AGENTS/TERRY/POSTMORTEMS.md	2026-11-27	TERRY	Trade and process postmortems; QQQ trades are the bulk	CURRENT
+AGENTS/TERRY/research/2026-10-23_KRE-QQQ-relationship.md	2026-10-23	TERRY	Context read of KRE vs QQQ late Sept to 10/22, no card	HISTORICAL
+AGENTS/TERRY/research/2026-10-23_KRE-QQQ-report/REPORT.md	2026-10-23	TERRY	KRE vs QQQ divergence report and episode study (small n)	HISTORICAL
+AGENTS/TERRY/research/2026-10-23_seesaw-backtest/seesaw_bt.py	2026-10-23	TERRY	Model backtest of KRE/QQQ put strategies (modelled prices, not quotes)	HISTORICAL
+AGENTS/TERRY/research/2026-11-20_wake-L831-L929/NOTE.md	2026-11-20	TERRY	QQQ 200-day question and the capitulation tape read behind the Nov-20 card	HISTORICAL
+AGENTS/TERRY/research/2026-10-19_broker-reconcile/broker-source.md	2026-10-19	TERRY	Broker-source reconcile incl. QQQ option fills	HISTORICAL
+AGENTS/TERRY/research/2026-11-27_robinhood-capture/TRANSCRIPTION.md	2026-11-27	TERRY	Transcription of Will's 11/27 Robinhood capture	HISTORICAL
+AGENTS/HENRY/scripts/gamma_flip.py	2026-11-30	HENRY	Dealer zero-gamma flip and walls estimator (SPX, QQQ, NDX): the tool behind every QQQ/NDX map	CURRENT
+AGENTS/HENRY/workbook/PUBLISHED.tsv (qqq_* rows)	2026-11-19	HENRY	Canonical published QQQ dealer-gamma family; newest 11/19: flip about 668-669, put-wall band 640-650, call wall WITHHELD	CURRENT
+AGENTS/HENRY/workbook/PUBLISHED.tsv (ndx_* rows)	2026-11-12	HENRY	Canonical published NDX dealer-gamma family; newest 11/12	CURRENT
+AGENTS/HENRY/research/2026-11-20_map/MAP.md	2026-11-20	HENRY	SPX and QQQ map on the 11/20 vendor chain (Cboe 403); NOT published (non-canonical source)	CURRENT
+AGENTS/HENRY/research/2026-11-20_map/profile.py	2026-11-20	HENRY	Net-gamma-by-spot profiles for SPX and QQQ	CURRENT
+AGENTS/HENRY/research/2026-11-19_second-touch/MAP.md	2026-11-19	HENRY	Newest published QQQ map (values in PUBLISHED.tsv)	CURRENT
+AGENTS/HENRY/research/2026-11-18_post-results/MAP.md	2026-11-18	HENRY	First map after Nvidia results incl. QQQ	SUPERSEDED
+AGENTS/HENRY/research/2026-11-17_nvda-day/MAP.md	2026-11-17	HENRY	Nvidia-day map, not published	SUPERSEDED
+AGENTS/HENRY/research/2026-11-12_nvda-ceo/OPEN_READ.md	2026-11-12	HENRY	Index and dealer-gamma effect at the open after the Nvidia CEO resignation	SUPERSEDED
+AGENTS/HENRY/research/2026-11-09_cpi-wake/gamma_QQQ_both_midday.txt (+NDX)	2026-11-09	HENRY	QQQ/NDX gamma midday 11/9	SUPERSEDED
+AGENTS/HENRY/research/2026-11-06_nfp/ (gamma_qqq_both.txt, gamma_ndx_both.txt, QQQ.json, gamma_profile.txt, fred_NASDAQ100.csv)	2026-11-06	HENRY	NFP-day QQQ/NDX gamma maps; also a saved FRED NASDAQ100 pull	SUPERSEDED
+AGENTS/HENRY/research/2026-11-06_close/gamma_qqq_both.txt (+NDX)	2026-11-06	HENRY	11/5-close-vintage maps	SUPERSEDED
+AGENTS/HENRY/research/2026-11-05_midday/gamma_QQQ.txt (+NDX)	2026-11-05	HENRY	Midday 11/5 maps during the selloff	SUPERSEDED
+AGENTS/HENRY/research/2026-11-05_catchup/ (gamma_*_published.txt, ladder_oi.py, ladder_1105.txt)	2026-11-05	HENRY	11/5 published maps and put-OI ladder	SUPERSEDED
+AGENTS/HENRY/research/2026-11-02_L888/ (gamma_*_1102pre.txt, oi_delta.py, oi_vintage_check.py)	2026-11-02	HENRY	Monday pre-open maps with new OI vintage	SUPERSEDED
+AGENTS/HENRY/research/2026-10-30_L885/ (gamma_*_1030close_PUBLISHED.txt, qqq_ladder_1030close.txt)	2026-10-30	HENRY	10/30 close maps and ladder	SUPERSEDED
+AGENTS/HENRY/research/2026-10-29_catchup/ (qqq_ladder_1029close.txt, gamma_*_1029close.txt)	2026-10-29	HENRY	First QQQ gamma read (10/29 close)	SUPERSEDED
+AGENTS/HENRY/research/2026-10-29_L773/gamma_both_1028close.txt (+2026-10-22_L769/gamma_both_postopen.txt)	2026-10-29	HENRY	Earlier combined SPX/QQQ gamma reads	SUPERSEDED
+AGENTS/HENRY/research/2026-10-31_L616_breadth/NOTES.md	2026-10-31	HENRY	Market-breadth study (S&P universes) incl. QQEW/QQQ; the basis QUBE's participation measure follows	CURRENT
+AGENTS/HENRY/research/2026-11-10_cpi-grade/CITI_NOTE_READ.md	2026-11-10	HENRY	Coverage read of a Citi note behind a QQQ-up/Nvidia-down signal; note unreachable	HISTORICAL
+AGENTS/HENRY/inbox/processed/2026-12-02_from-PROME_wq816-RULED-A-qqq-disagreement-rule.md	2026-12-02	PROME	WQ-816 A: on a QQQ disagreement TERRY builds from QUBE's read	CURRENT
+AGENTS/VULCAN/tools/mag7.py	2026-11-29	VULCAN	Mag-7 weight series for the S&P 500, not QQQ (records the Invesco 406)	CURRENT
+AGENTS/VULCAN/tools/semi_watch.py	2026-11-29	VULCAN	Memory and chip series with QQQ and SOXX as benchmarks	CURRENT
+AGENTS/VULCAN/reports/2026-10-20_catchup/QQQ.md	2026-10-20	VULCAN	QQQ contribution by layer (compute, memory, equipment, platform) from Invesco holdings effective 10/19; one-time	HISTORICAL
+AGENTS/VULCAN/reports/2026-10-20_catchup/qqq-contribution.json	2026-10-19	VULCAN	Machine-readable holdings and weights as of 2026-10-19	HISTORICAL
+AGENTS/VULCAN/reports/2026-10-20_catchup/replay_qqq.py	2026-10-20	VULCAN	Replay of the one-time contribution method	HISTORICAL
+AGENTS/VULCAN/reports/2026-10-20_catchup/sources/ (qqq-adjusted-closes.csv, qqq-holdings-response.json, Invesco pages)	2026-10-20	VULCAN	Raw sources for the contribution report	HISTORICAL
+AGENTS/VULCAN/docket/CATALYSTS.tsv (rows 2026-12-04, 2026-12-11, 2027-01-29, 2027-02-05)	2026-12-02	VULCAN	Nvidia 10-Q by 12/4; Nasdaq-100 reconstitution announcement about 12/11; Microsoft and the Q4 cluster late Jan/early Feb	CURRENT
+AGENTS/VIOLET/NEXUS_BRIEF.md	2026-12-02	VIOLET	Volatility regime broadcast (no QQQ line; the regime QUBE reads)	CURRENT
+AGENTS/VIOLET/research/2026-10-29_WQ545/earnings_implied.py	2026-10-29	VIOLET	Implied earnings moves vs history; realized FOMC SPX/QQQ move	HISTORICAL
+AGENTS/VIOLET/research/2026-11-05_live-spike/analogs.py	2026-11-05	VIOLET	VIX term-structure analogs (QQQ tangential)	HISTORICAL
+AGENTS/LIQUID/workbook/KB.tsv#KB-LIQ-156	2026-11-06	LIQUID	Combination watch: levered-fund selling and funding (gamma negative on three indices)	CURRENT
+AGENTS/NEXUS/research/2026-10-26_full_pass/EQUITY_VENDOR.json	2026-10-26	NEXUS	Vendor closes for KRE, SPY, QQQ, RSP, IWM, HYG, LQD, 10/15-10/26	HISTORICAL
+AGENTS/MIDAS/gold/sources/2026-11-18_close_grade/QQQ.json	2026-11-18	MIDAS	Yahoo daily QQQ 2025-01-02 to 2026-11-18	CURRENT
+AGENTS/MIDAS/gold/sources/2026-10-30_july-low-break/QQQ.json (+intraday_QQQ.json)	2026-10-30	MIDAS	Older vintage of the same series; 5-minute bars 10/26-10/30	SUPERSEDED
+AGENTS/KREW/collection/reports/2026-10-23_kre-qqq-transition-signature/ (REPORT.md, episodes.csv, build.py)	2026-10-23	KREW	KRE/QQQ transition into a joint decline (HENRY's report; copies at PROME/reports and REGINALD); same subject as HENRY's H4	CURRENT
+AGENTS/KREW/collection/reports/2026-11-02_kre-etf-relationships/REPORT.md	2026-11-02	KREW	KRE vs other ETFs incl. QQQ, through 10/30; QQQ_daily.csv and analyze.py	CURRENT
+AGENTS/KREW/collection/reports/2026-11-02_study4-market-leadership/REVIEW.md	2026-11-02	KREW	Market leadership review with QQQ as comparator; daily QQQ 2005-2026	CURRENT
+PROME/research/2026-08-04_qqq-v-recovery-base-rate.md	2026-08-04	PROME	QQQ V-recovery base rate, 7/30-8/4	HISTORICAL
+PROME/research/2026-08-04_qqq-v-credit-conditioning.md	2026-08-04	PROME	V cohort conditioned on HY spreads	HISTORICAL
+PROME/research/2026-08-04_qqq-v-june-twin-comparison.md	2026-08-04	PROME	The failed 2026-06-15 V vs the 8/4 V	HISTORICAL
+FORGE/STATUS.md (QQQ lines)	2026-12-02	PROME	Position mirror (not live; PROME's): Robinhood QQQ puts as of Will's 12/02 13:25 ET captures	CURRENT
+FORGE/position_management.tsv	2026-11-11	PROME	Management table with QQQ put rows; FROZEN 2026-11-11	HISTORICAL
+FORGE/_archive/ (STATUS_ROTATION_*.md, RECONCILE_2026-08-29_RECORD.md, scratch/REHAB_RECON_2026-05-21.md, snapshots/2026-04-10.md, JOURNAL.md)	2026-12-02	PROME	Frozen past position records with QQQ lines	HISTORICAL
+BOARD/SIG-W-20260526-006-spacex-ipo-nasdaq-index-rule-rewrite-*.md	2026-05-26	WALTER	Nasdaq-100 methodology change effective 2026-05-01 and SpaceX fast entry	HISTORICAL
+BOARD/SIG-W-20261130-017-Small-items-Nov-30-*.md	2026-11-30	WALTER	Claim that CoreWeave/Nebius leave the Nasdaq-100: not found	CURRENT
+BOARD/SIG-W-20261129-017-Small-items-Nov-29-evening-QQQ-Oct-Nov-minus-12pct-*.md	2026-11-29	WALTER	QQQ Oct-Nov about -12%, third worst since 1999, checked	CURRENT
+BOARD/SIG-W-20261031-014-qqq-short-interest-oct15-not-oct30-selling.md	2026-10-31	WALTER	QQQ short-interest figure is as of 10/15, not 10/30	HISTORICAL
+BOARD/SIG-W-20261025-022-qqq-fifty-five-replicated-final-down-day-condition.md	2026-10-25	WALTER	QQQ 55-instance pattern replicated (conditionally); check in WALTER/research/2026-10-25_verify/	HISTORICAL
+BOARD/SIG-W-20261030-002-tech-selloff-ndx-minus-3-qqq-under-690-*.md	2026-10-30	WALTER	NDX -3%, QQQ under 690, HENRY gamma read	HISTORICAL
+BOARD/SIG-W-20261105-014-QQQ-below-its-200-day-*.md	2026-11-05	WALTER	QQQ below its 200-day	HISTORICAL
+BOARD/SIG-W-20261102-009, -20261105-020, -20261105-027, -20261106-011 (HENRY gamma-negative series)	2026-11-06	WALTER	HENRY: walls broken, gamma negative, QQQ/NDX under 200-day	SUPERSEDED
+BOARD/SIG-W-20260624-003, -20260702-017, -20260416-003, -20260419-004	2026-07-02	WALTER	Older QQQ/NDX pattern and internals signals	HISTORICAL
+AGENTS/WALTER/research/2026-10-25_verify/RESULTS.md	2026-10-25	WALTER	Verification pack incl. the QQQ 55-window replication	HISTORICAL
+AGENTS/WALTER/research/2026-10-31_queue/consumer-qqq.txt	2026-10-31	WALTER	Who still carried a superseded QQQ number	HISTORICAL
+AGENTS/DAEDALUS/design/2026-12-02_QQQ_KRE_SUBAGENT_ASSESSMENT.md	2026-12-02	DAEDALUS	Assessment that QQQ was an ownership gap; led to QUBE	HISTORICAL
+AGENTS/DAEDALUS/builds/QUBE_BUILD_2026-12-02.md	2026-12-02	DAEDALUS	QUBE build record	CURRENT
+AGENTS/QUBE/collection/DATA_MAP.md	2026-12-02	QUBE	QUBE's own datasets, one row each (start here for QUBE's data)	CURRENT
