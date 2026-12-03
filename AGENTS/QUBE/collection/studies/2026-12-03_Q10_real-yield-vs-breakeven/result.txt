@@ -1,0 +1,15 @@
+Q10 run. QQQ 1999-03-10..2026-12-01 (Yahoo unadjusted, A1); DFII10 to 2026-12-01, T10YIE to 2026-12-02 (FRED); eligible 2004-04-01..2026-09-01
+DRIFT-DEPTH: 1122 days: 63s median +8.6%, up 71%, another decline 58%
+Today (2026-12-01): real-yield beta +0.103 %/bp, breakeven beta +0.089 %/bp (last beta date 2026-12-01); depth True
+
+Test A (real-yield beta sign):
+  POS: 57 episodes | 21s median +3.3% | 63s median +8.9% (mean +5.5%), up 70% | another decline 60% | years {2004: np.int64(3), 2005: np.int64(1), 2006: np.int64(1), 2007: np.int64(1), 2008: np.int64(12), 2009: np.int64(8), 2010: np.int64(4), 2011: np.int64(3), 2012: np.int64(2), 2015: np.int64(2), 2016: np.int64(3), 2018: np.int64(5), 2019: np.int64(2), 2020: np.int64(3), 2022: np.int64(5), 2025: np.int64(2)}
+  NEG: 28 episodes | 21s median +2.9% | 63s median +9.6% (mean +8.7%), up 79% | another decline 61% | years {2004: np.int64(1), 2005: np.int64(1), 2006: np.int64(4), 2009: np.int64(1), 2018: np.int64(1), 2020: np.int64(2), 2021: np.int64(1), 2022: np.int64(7), 2023: np.int64(5), 2024: np.int64(2), 2025: np.int64(1), 2026: np.int64(2)}
+  Reading: POS minus NEG -0.7 pts (need >= 5.0); episodes 57 vs 28; today's arm POS vs DRIFT-DEPTH +0.3 pts (need >= 2.5, same side: False) => TESTED, NO EDGE
+  Second reading (another decline): POS minus NEG -1 pts (need >= 15) => TESTED, NO EDGE
+
+Test B (breakeven beta sign):
+  POS: 70 episodes | 21s median +4.2% | 63s median +9.6% (mean +8.0%), up 77% | another decline 59% | years {2004: np.int64(2), 2006: np.int64(4), 2007: np.int64(1), 2008: np.int64(10), 2009: np.int64(8), 2010: np.int64(4), 2011: np.int64(3), 2012: np.int64(2), 2015: np.int64(2), 2016: np.int64(3), 2018: np.int64(5), 2019: np.int64(2), 2020: np.int64(5), 2022: np.int64(10), 2023: np.int64(4), 2024: np.int64(2), 2025: np.int64(2), 2026: np.int64(1)}
+  NEG: 20 episodes | 21s median -1.0% | 63s median +3.5% (mean +0.6%), up 60% | another decline 70% | years {2004: np.int64(3), 2005: np.int64(2), 2006: np.int64(3), 2008: np.int64(5), 2021: np.int64(1), 2022: np.int64(5), 2026: np.int64(1)}
+  Reading: POS minus NEG +6.1 pts (need >= 5.0); episodes 70 vs 20; today's arm POS vs DRIFT-DEPTH +1.0 pts (need >= 2.5, same side: False) => TESTED, NO EDGE
+  Second reading (another decline): POS minus NEG -11 pts (need >= 15) => TESTED, NO EDGE
