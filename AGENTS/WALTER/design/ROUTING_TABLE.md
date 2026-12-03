@@ -1,4 +1,4 @@
-# WALTER Routing Table v0.53
+# WALTER Routing Table v0.54
 
 Default routing rules. WALTER uses this table to determine recipients and precedence when classifying incoming information. These are defaults — WALTER can override based on context, safety net triggers, or MINIMIZE state.
 
@@ -7,7 +7,7 @@ Default routing rules. WALTER uses this table to determine recipients and preced
 **Canonical domain vocabulary:** The `Domain` column uses codes from `SIGNAL_FORMAT_SPEC.md` Domain Vocabulary section (v0.3, Apr 11). Don't invent new domain codes here without updating FORMAT_SPEC first per the canonical-source rule in `WALTER/CLAUDE.md`.
 
 
-**Version history → [`history/ROUTING_TABLE_VERSION_HISTORY.md`](history/ROUTING_TABLE_VERSION_HISTORY.md)** (v0.1 → v0.31, moved verbatim 2026-08-30; `git log -p -- AGENTS/WALTER/design/ROUTING_TABLE.md` is the other copy). **Current: v0.53 (2026-11-23, Will 17:18 ET in the WALTER terminal)** — edit 4 (El Niño state and season outlooks: AEOLUS ACTION, CORAL info on every one) and the secondhand-release rule below the domain table. Prior: v0.52 (same day, 17:12 ET) is verbatim in the history file. Prior: v0.51, v0.50 and v0.49 moved verbatim to the history file (§ Moved 2026-11-23). Earlier entries, verbatim in [`history/ROUTING_TABLE_VERSION_HISTORY.md`](history/ROUTING_TABLE_VERSION_HISTORY.md): § "Moved 2026-10-29" (v0.48 → v0.45) and § "Moved 2026-10-23" (v0.44 → v0.32).
+**Version history → [`history/ROUTING_TABLE_VERSION_HISTORY.md`](history/ROUTING_TABLE_VERSION_HISTORY.md)** (v0.1 → v0.31, moved verbatim 2026-08-30; `git log -p -- AGENTS/WALTER/design/ROUTING_TABLE.md` is the other copy). **Current: v0.54 (2026-12-02, Will in the WALTER terminal, answer recorded by 21:55 ET, AskUserQuestion 'Yes, as recommended', on PROME's packet of his 21:26 ET word)** — instrument-desk INFO route to KREW (KRE) and QUBE (QQQ), carve-out section 24. Prior: v0.53 and v0.52 are verbatim in the history file. Prior: v0.51, v0.50 and v0.49 moved verbatim to the history file (§ Moved 2026-11-23). Earlier entries, verbatim in [`history/ROUTING_TABLE_VERSION_HISTORY.md`](history/ROUTING_TABLE_VERSION_HISTORY.md): § "Moved 2026-10-29" (v0.48 → v0.45) and § "Moved 2026-10-23" (v0.44 → v0.32).
 
 > **Size re-trigger (split 2026-09-08):** measure both boot files at every Tier-2 closeout and after an append; apply READ_CAP.md rotation tiers. Calendar size check completed 2026-10-16; receipt: `../research/2026-10-16_instruction-fixes/RESULT.md`. Both halves remain on the boot path: this controls per-read size, not total context. Exact pre-split record: `history/ROUTING_TABLE_BEFORE_SPLIT_2026-09-08.md`; obligation/byte receipt: `../research/2026-09-08_boot-maintenance/rotation-receipt.json`.
 
@@ -17,12 +17,12 @@ Default routing rules. WALTER uses this table to determine recipients and preced
 |---|---|---|
 | **`ROUTING_TABLE.md`** (this) | Domain table, meta rows and backup semantics | ✅ **BOOT — read whole first** |
 | **[`ROUTING_OVERLAYS.md`](ROUTING_OVERLAYS.md)** | By Type/Tag/Boundary/Convergence, safety net, escalation and MINIMIZE | ✅ **BOOT — read whole second; also consult at dispatch** |
-| **[`ROUTING_CARVEOUTS.md`](ROUTING_CARVEOUTS.md)** | **AT DISPATCH**, when a signal is in that agent's lane — the 23 per-agent carve-outs | ❌ not at boot |
+| **[`ROUTING_CARVEOUTS.md`](ROUTING_CARVEOUTS.md)** | **AT DISPATCH**, when a signal is in that agent's lane — the 24 per-agent carve-outs | ❌ not at boot |
 | **[`history/ROUTING_TABLE_VERSION_HISTORY.md`](history/ROUTING_TABLE_VERSION_HISTORY.md)** | provenance, on demand | ❌ not at boot |
 
 > ⚠️ **The carve-outs are ROUTING LAW, not commentary** — they are what puts CORAL on a Florida signal and the current TERRY delivery exemption. Historical T-1 gate text remains marked superseded at its owner. They moved because they are read at DISPATCH, not at boot. **A pointer nobody travels is how a rule dies** (`[[finding_required_field_satisfied_by_a_pointer_passes_every_presence_audit]]`), so the full inventory is named here and the dispatch step names the file.
 
-### Carve-out inventory (23 sections — text in `ROUTING_CARVEOUTS.md`)
+### Carve-out inventory (24 sections — text in `ROUTING_CARVEOUTS.md`)
 - Residential-housing stress exception (Apr 20 2026)
 - Florida-specific routing — CORAL (Jun 19 2026)
 - National CRE / CMBS market-stress routing — CREED (Jun 22 2026)
@@ -46,6 +46,7 @@ Default routing rules. WALTER uses this table to determine recipients and preced
 - 🆕 Sector-name routing — CRUISE (Sep 11 2026) — **the lane was ABSENT, not narrow: 0 hits across all three routing files at v0.32 while the desk sat ACTIVE with a live ruled falsifier (WQ-222 / `VX-CRU-06`, window open through the CCL Q3 print ~10/5)**
 - 🆕 **Named-case feed — CREED (Sep 29 2026)** — any named-property CRE distress signal carries `case:` and CREED on the lines (INFO when another desk owns it); feeds CREED's case ledger. Will-approved
 - 🆕 **Large-bank multi-name routing — GIBBS (Oct 14 2026)** — the 16 Category I–III firms (PERIMETER.tsv) → GIBBS action / REGINALD info; NDFI → BROCK primary, COF/AXP card → CARL, BK/STT custody → LIQUID + GIBBS; ⛔ HBAN, foreign-bank US IHCs, KRE. WQ-426 RULED
+- 🆕 **Instrument-desk INFO routing — KREW / QUBE (Dec 2 2026)** — items about the KRE or QQQ fund ITSELF (price record, flows and share counts, index changes and rebalances, short interest, options, Will's charts of either) → KREW / QUBE **INFO only**; the research owner keeps ACTION; images ride in the desk's `inbox/WALTER/` beside the card. Will-approved
 
 
 ---

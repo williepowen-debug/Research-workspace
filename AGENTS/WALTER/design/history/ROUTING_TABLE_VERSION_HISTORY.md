@@ -60,3 +60,7 @@ Prior: **v0.48 (October 23, evening)** — **the `CYBER` row stops filtering on 
 **What routes to CORAL (FL-transmitting climate):**
 - **ENSO state** — El Niño / La Niña / ONI prints + forecasts (NOAA CPC, ECMWF, CSU). They set the Atlantic hurricane-activity prior, which prices directly into FL insurance + coastal RE.
 - **Atlantic hurricane-season outlooks** — NOAA / CSU / TSR named-storm / ACE forecasts; in-season named-storm tracks/intensity threatening FL landfall.
+
+## Moved 2026-12-03 — v0.53 'Current:' entry from `ROUTING_TABLE.md` line 10, verbatim (v0.54 bump, 2026-12-03T02:54:57Z)
+
+Prior: **v0.53 (2026-11-23, Will 17:18 ET in the WALTER terminal)** — edit 4 (El Niño state and season outlooks: AEOLUS ACTION, CORAL info on every one) and the secondhand-release rule below the domain table.
