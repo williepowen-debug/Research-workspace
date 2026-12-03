@@ -117,3 +117,38 @@ Japan intervention funding: MOF total ¥0 for 10/29 to 11/26 (§1), so no interv
 ## §6 Forward dates: KB prose-index pointer (crc32 bc309c25)
 
 ; the 138 to 168 prose index rotated → `STATUS_rotated_2026-12-01.md`, crc32 a4db4fad
+
+
+## Fourth pass: closeout 19:31 ET 2026-12-02, pre-rotation commit 36f5d8a4d8 (blocks as committed there)
+
+## Header line as of 12/02 14:57 ET (crc32 4ba0e3dd)
+
+**Last Updated:** 2026-12-02 14:57 ET (LIQUID, Will's own window from 10:01 ET, CLOSED OUT on Will's word; desktop, Claude Code / Opus 5.5): file sweep (`audits/2026-12-02_file-sweep/REPORT.md`) and WILL_QUEUE 817 done: boot.py W3 repair, script batch (sweep items 9 and 11 to 20), facility operations and EFFR99 reference rows, thesis conviction retired (§3). Last real data refresh: 2026-12-02 (FRED and NY Fed repo API, boot.py 14:51 ET). **Read: funding calendar plumbing about 85%, squeeze start about 15% (unscored, through 12/04; §1); credit tighter through HY 360 [11/30]; the 12/01 to 12/03 ICE cells are graded at the 12/04 review (§3); CoreWeave 12/01 full file: neither reopen path met (§3).** Prior header (12/02 10:0x ET) rotated verbatim (crc32 2e2e54b7).
+
+## §3 row: 12/02 and 12/03 DTCC files (12/01 full-file detail) (crc32 885e55db)
+
+| **12/02 and 12/03 files (12/01 full file DONE 00:11 ET 12/02)** | **12/01 FULL FILE READ 00:11 ET 12/02 (fresh cache; grader plus raw ID scan): neither reopen path met; both 12/01 5Y prints stand, 12/01 5Y max 1,196 clean (15:34 ET, latest); two more 12/01 5Y, 1,163 (12:26 ET) and 1,173 clean (12:29 ET, NONSTD), both under 1,200; 11/30 09:59 ET 1,235 clean uncancelled, uncorrected; all PROVISIONAL; 12/02 file not posted at 00:11 ET. TERRY packet `AGENTS/TERRY/inbox/2026-12-02_from-LIQUID_crwv-5y-1201-full-file.md`.** Prior text rotated verbatim (crc32 0432005e). | LIQUID |
+
+## §3 row: 12/02 to 12/04 facility and SOFR (crc32 b2659c3f)
+
+| **12/02 to 12/04** | **12/02 DONE 10:0x ET: 08:15 ET Treasury leg $2.500B = calendar; SOFR [12/01] 4.02 / 99th 4.09, neither line met (§1). 13:30 ET op $4M, day $2.604B (read 13:47 ET). Still: the conditions below.** Prior text rotated verbatim (crc32 b1435318). Next: SOFR at or above 4.03 with the 99th above 4.10 on 12/02 or 12/03 publication, or a facility draw of $5B or more on 12/03 or 12/04, changes the forward view (not a gate); tell TERRY if it changes. | LIQUID |
+
+## §1 Funding: facility day totals re-verified 12/01 (crc32 2d7fe6ca)
+
+**Facility day totals $23.150B [11/27], $41.668B [11/30] and the 12/01 figures below re-verified 18:16 ET 12/01 against FRED RPONTTLD, RPONTSYD, RPONMBSD: exact match; every bid filled; bidder counts not published.** 
+
+## §1 Credit: earlier CoreWeave level and rotation pointers (crc32 093c8da3)
+
+ Prior: CoreWeave 5Y **1,371 [1,326] at 16:07 ET 11/24**; 11/24-11/27 detail and Oracle/Alphabet/SpaceX/SoftBank 11/25-26 readings rotated verbatim → `archive/status_snapshots/STATUS_rotated_2026-11-30.md` (crc32 4173adca); SoftBank equity, the 11/25 deal search and the servicers pointer rotated → `STATUS_rotated_2026-12-01.md` (crc32 dd246c2d).
+
+## §3 row: with PROME (12/02), DAEDALUS sweep 4 (crc32 2267011a)
+
+| **with PROME (12/02)** | DAEDALUS sweep 4: three wording FIXes encoded (KB-LIQ-069 L2 pointer, KB-LIQ-072 basis rounding, 079 fire-leg rounding); four items NOT edited, with PROME: REKILL holiday-dated row, 079 leg 3b ">" vs ties inclusive, 076 W2 hit date / window / reset calendar, 069 any-one-name vs every-name-observed. Reply `AGENTS/DAEDALUS/inbox/2026-12-02_from-LIQUID_gate-basis-sweep-4-replies.md`. | PROME (Will where an operator moves) |
+
+## §3 row: after-close research 10/19, first two cells (crc32 d5503994)
+
+| **after-close research, 10/19** | PARTIAL attribution; conditional shortlist received4261b747e,9funding checks delivered. Remaining actual-redemption/cash bridges,current certificates and issuer-credit panel; primary4 unmatched. Detail/WHY → `research/2026-10-19_equity-financing/conditional/RESULT.md`. Recipient final-version consumption unverified.
+
+## §1 Funding: three-day-total pointer clause (crc32 94b573e4)
+
+; the 11/27 to 12/01 three-day total against 2025, 9/2008 and 3/2020 is in KB-LIQ-169; comparison text rotated verbatim (crc32 40e14269).

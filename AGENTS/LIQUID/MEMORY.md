@@ -7,7 +7,11 @@
 - **Context:** 00:2x ET (overnight, PROME wake): CoreWeave 12/01 full file read (neither reopen path met; TERRY told); GATE-LIQ-069 and 076 reviewed; `gate069_legs.py --since` repaired (75b776bf56). Will's window: facility and SOFR reads, WALTER cards, a full file sweep of LIQUID at Will's request, then WILL_QUEUE 817 (Will 14:30 ET, verbatim "give me drafted responses to each agent with our decisions.  I agree with the recs"). Peer traffic (PROME prome-99, WALTER walter-b7) came by cross-session message.
 - **Delivered:** facility 12/02 08:15 ET Treasury leg $2.500B = calendar on my written line (KB-LIQ-169); 13:30 ET op $4M, day $2.604B. GATE-LIQ-076 W3 MET 12/01 (owner grade, STATUS §2). Test C CLOSED UNGRADED, OVERTAKEN (DOCKET L19), now in both calendar twins. gate069 `--since` read 3 ACCEPT WITH RESIDUE. Month-turn base rate (KB-LIQ-144): the 12/01 HY move is not a rebalance artifact (BOND told). Sweep: `audits/2026-12-02_file-sweep/REPORT.md` (about 88 findings, 3 HIGH). WQ-817 in order: (1) `boot.py` W3 reads completed sessions only (43edc4143d; read 0 blocking); (2) script batch, sweep items 9 and 11 to 20 (fada8e60c2; read 0 blocking, 12 of 13 rows same, 1 authorized); five post-read fixes UNREVIEWED (fcd13f69e2); (3) facility last two operations and EFFR99 reference rows (8d5e43e8e8). Decision 2: thesis numeric conviction retired. BIZD $12.50 marker direction asked of BROCK (ea641e7879). STATUS rotated 28,330 to 22,554 B (28 blocks, crc32 verified, `archive/status_snapshots/STATUS_rotated_2026-12-02.md`).
 - **Lesson:** a falsification copy run from outside `scripts/` failed its own import and printed nothing; a silent run is not a failed check. Load the modified source text with `exec(compile(src, <real path>, 'exec'))` into a module whose `__file__` is the real path, so its imports resolve, and require a ✗ line.
-- **Open:** tonight's 12/02 DTCC full file (about 20:15 ET); then the NEXT SESSION list.
+- **After the 15:00 closeout:**
+  - **16:18 ET:** PROME and WALTER asked for CoreWeave leg (b) of TERRY's card (D:L1373). The 12/02 DTCC file returned 404 (it posts about 20:15 ET), so both were told "not yet posted".
+  - **17:31 ET:** WALTER lane 029 to 040 drained (5c976ad92c). KB-LIQ-169 got the '$101B in 4 days' check: $101.43B, below 9/2008 ($240.0B), so "surpasses the GFC" is false. KB-LIQ-171 logs Dragosch's excess-liquidity charts; the indicator's definition is not given, so it is logged and not adopted.
+  - **19:3x ET:** closed out again on Will's 19:29 ET word, relayed by PROME.
+- **Open:** the 12/02 DTCC file and leg (b) are not read; they are the FIRST item of the next session (STATUS §3, row 1). Then the NEXT SESSION list.
 
 ### PRIOR SESSION — 2026-12-01, two LIQUID sessions: liquid-2026-12-01-285aad5a 09:5x ET (PROME prome-9a wake on D:L1257, stopped 13:4x ET on Will's word) and Will's own window from 14:13 ET (key-file write-back 2026-12-01T18:26 ET on Will's word; desktop, Claude Code / Opus 5.5)
 
@@ -144,5 +148,13 @@
 
 ### NEXT SESSION
 
-**STATUS §3 is the list.** In order: the 12/02 DTCC full file (posts about 20:15 ET 12/02), then 12/03, for a late cancel or a new CoreWeave 5Y; message TERRY only on the written conditions (§3). 12/03: H.4.1 as-of 12/2 (Japan funding legs, primary and secondary credit); facility draws of $5B or more on 12/03 or 12/04; CoreWeave loan commitments 12/03. 12/04: GATE-LIQ-069 and 076 reviews (grade the 12/01 to 12/03 ICE cells from the `--since` block; 076 W2 as-of 11/25, W1 as-of 12/01 from the CFTC Friday file), the 079 first countable SOFR date (12/03, publishes 12/04), the rated-CCC standing line (DOCKET L1387). BROCK's BIZD answer, then set the marker. Sweep report sections 3 to 5 ride ordinary closeouts (Will, WQ-817): owed-list pass, the remaining stale-document items, about 31 retirement-eligible files; NEXUS_BRIEF fold of the 12/02 state when a figure it carries changes.
+**STATUS §3 is the list.** In order:
+- **FIRST, before the 12/03 open if a session starts by then:** the 12/02 DTCC full file, for CoreWeave leg (b) of TERRY's card (D:L1373, WALTER SIG-W-20261202-035).
+  - Report the latest 5Y executed by 16:00 ET 12/02, clean, from `crwv_cds_grade.py`, against the 1,200 bar.
+  - With it, give the 12/02 print count, the time the file runs through, and any cancels or corrections.
+  - Deliver a packet to `AGENTS/TERRY/inbox/`, and send PROME one line with the commit.
+- Then the 12/03 file, for late cancels.
+- Inbox, waiting:
+  - VULCAN's who-pays spread legs, by Fri 12/04;
+  - SAM's H.4.1 half of the "day Tokyo buys yen" page, by 12/11. 12/03: H.4.1 as-of 12/2 (Japan funding legs, primary and secondary credit); facility draws of $5B or more on 12/03 or 12/04; CoreWeave loan commitments 12/03. 12/04: GATE-LIQ-069 and 076 reviews (grade the 12/01 to 12/03 ICE cells from the `--since` block; 076 W2 as-of 11/25, W1 as-of 12/01 from the CFTC Friday file), the 079 first countable SOFR date (12/03, publishes 12/04), the rated-CCC standing line (DOCKET L1387). BROCK's BIZD answer, then set the marker. Sweep report sections 3 to 5 ride ordinary closeouts (Will, WQ-817): owed-list pass, the remaining stale-document items, about 31 retirement-eligible files; NEXUS_BRIEF fold of the 12/02 state when a figure it carries changes.
 
