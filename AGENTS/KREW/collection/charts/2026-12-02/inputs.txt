@@ -1,0 +1,5 @@
+prices AGENTS/KREW/collection/2026-12-02_price-history/source/yahoo_daily_full.csv sha256 89a5f5bbca6f71fb74d5a5ccc91e3ee837e4560d91a026badaa7c30c587b3afb
+marks AGENTS/KREW/workbook/CHART_MARKS.tsv sha256 83e922af38d148a0cb32d02802e7f9975e041abc36b82ff35a95c49d47da5ed2
+fill 2026-12-02=68.45
+kre_daily_1y.png sha256 f3eaa179e4b6c2ebe1a9ea9589fda094a0790a433bfd131ce3c3c36b278f58ae
+kre_weekly_5y.png sha256 e43c12e17d972a64e26fa860cc3d9c968bce9e335cfd88bf89f2ceae5df0721a
