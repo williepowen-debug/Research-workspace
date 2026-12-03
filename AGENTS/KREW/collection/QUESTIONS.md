@@ -243,3 +243,13 @@
 **Periods:** TEST = 2015 to 2020 (24 events); HOLDOUT = 2021 to 2026 (24).
 **Graded reading (one):** POST's median KRE minus SPY against DRIFT's. INFORMATIVE if the difference is 1.0 point or more in TEST, HOLDOUT the same sign at half the size or more (24 each, above the 8 minimum). NO EDGE if under 1.0 point. PRE, DAY and POST10 are descriptive. No placebo is needed: the sort is a calendar date, not a trailing return.
 **Limits stated before the run:** 48 events, overlapping with CPI on 11; JPMorgan only (Citi and Wells Fargo report the same day or close by, so the event is "big-bank earnings day", not JPMorgan alone).
+
+## Q15 — Is a broken 60-session low reclaimed more often than any level the same distance away? (written 2026-12-03, BEFORE any outcome is read; Will's word in KREW's window 13:16 ET, "go on 1")
+
+**Why now:** Q10 found KRE closed back at or above a broken 60-session low within 5 sessions in 30 of 52 episodes (58%) and within 20 in 42 of 51 (82%). TERRY's give-back on Will's Dec-31 65P is a close at or above $68.32. This asks whether the broken low behaves like a level, or whether 58% is only what KRE's day-to-day swings give for that distance.
+**Data:** as Q10 (`volatility/source/KRE_ohlc.csv`, unadjusted closes, 2006-06-22 to 2026-12-02); Q10's 52 BREAK episodes from `studies/2026-12-03_Q10/cases.csv` (the episode list only, re-derived by the same rule).
+**Measure per BREAK episode:** distance up = broken level ÷ episode close − 1. RECLAIM5 / RECLAIM20 as in Q10 (any close at or above the level within 5 or 20 sessions).
+**Matched control (MATCH):** for each BREAK episode, every other eligible day (from 2007-06-25, windows complete, not a BREAK day and not within 20 sessions after a BREAK episode) whose prior-21-session realized volatility is within ±25% of the episode's. Its hit rate is the share of those days on which some close within 5 (and 20) sessions reaches that day's close × (1 + the episode's distance). The control rate for the whole arm is the mean of the per-episode match rates. It answers: at the same volatility, how often does KRE climb back the same distance on any day?
+**Periods:** TEST = episodes through 2018-12-31; HOLDOUT = 2019 on.
+**Graded reading (one):** BREAK's RECLAIM5 rate against MATCH's. A LEVEL if BREAK is 15 points or more higher in TEST (8+ episodes) and HOLDOUT the same sign at half the size or more (8+). NO EDGE (the line is the volatility) if under 15 points. Otherwise TOO FEW TO SAY. RECLAIM20 and the per-episode table are descriptive. A placebo is built in: MATCH holds the distance and the volatility fixed and drops only "it was a broken low".
+**Today:** 12/03's distance (to $68.32) is computed at its settled close; it is in no count.
