@@ -1,6 +1,6 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-03 13:23 EST — closeout on Will's word in this window ("lets close out here." 13:22 ET) of the 12/03 midday session (boot commit 11:01 ET): patterns program run to PROME's stop point (15 tests, synthesis written). Judgment unchanged. Prior header: `git log -p -- AGENTS/QUBE/STATUS.md`.**
+**Last Updated: 2026-12-03 14:02 EST — short reopened session (boot 13:24 ET; PROME relayed Will's 13:56 ET objective): levels-page feedback sent (DOCKET 1428). Judgment unchanged. Prior header: `git log -p -- AGENTS/QUBE/STATUS.md`.**
 
 ## Current judgment
 
@@ -107,9 +107,9 @@ QUB-01 resolves 2027-01-15. Before that, re-read the view after the 12/03–12/0
 
 Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, open interest, event box) plus the fleet index: `collection/DATA_MAP.md`. Next index event: Nasdaq-100 annual reconstitution announcement after the close Fri 12/11, effective Mon 12/21 (derived from Nasdaq's rules). Next top-10 results: Micron 12/17 (vendor date; VULCAN agrees).
 
-## BOTTOM LINE — 2026-12-03 13:23 EST (12/03 midday session, closed out; patterns program done to PROME's stop point)
+## BOTTOM LINE — 2026-12-03 14:02 EST (short reopened session, closed out)
 
-- **WORK:** Q3; research plan; wave 1 (Q8–Q11); PROME reader check of Q11 recorded; Q12 holdout; wave 2 (Q13/W5 descriptive, Q14/W7, Q15/W6); Q16 credit only (LIQUID method); synthesis `collection/studies/2026-12-03_SYNTHESIS_patterns-program.md`. 15 pre-defined tests, 4 passed their bar, 1 survives scrutiny (3B payrolls). QUB-01 65% unchanged; unscored outlook about 70%. INSTRUMENT_VIEW unchanged.
-- **CHECKS:** every definition committed before its data was read; two reader checks (PROME on Q11, TERRY on Q14) reproduced with QUBE's own code, labels kept as run, findings beside them; orphan check (memory/auto files [not yours], untouched); ledger nudge (no ledger data changed beyond OBSERVATIONS); claim check no QUBE flag; read cap rc 0 (READS undeclared). Routine steps 1, 2, 4 SKIPPED this session: no new close since the 12/02 readings, and step 4 forbids an intraday pull (12/03 pre-open snapshot exists, `collection/options/2026-12-03_0913/`).
-- **DELIVERY:** PROME (results and synthesis, DOCKET 1426, f6c8273585; closeout packet); TERRY (4 info packets: wave-1 credit, addendum, Q12, W5 with the 11/20 close fix 608.45 not 627.32, Q14; TERRY NO CARD on Q14 stands); LIQUID (HYG ask, answered b86f6c2597). PROME and LIQUID packets filed to `inbox/processed/`.
-- **OPEN:** after the 12/03 close: routine (first post-drawing grade of 13 markings), options snapshot, positioning re-run; READS.tsv rows (PROME); 4A grades 12/11 and 12/22; QUB-01 resolves 2027-01-15; new questions only on Will's word.
+- **WORK:** levels-page feedback (DOCKET 1428; `outbox/2026-12-03_from-QUBE_levels-page-feedback.md`): page matches the ledger and price file exactly; gap definition wrong (intraday, not close-to-open); top 3 = rebuild after the routine with a MET state, market dates with measured effect (new `workbook/CALENDAR.tsv` if Will adopts), group overlapping markings and relabel QUB-01 as a floor. From tonight, outcome rows use Kind `outcome`. Earlier 12/03 midday: patterns program, 15 tests, 1 survives (3B payrolls), synthesis `collection/studies/2026-12-03_SYNTHESIS_patterns-program.md`. QUB-01 65% unchanged.
+- **CHECKS:** boot checks rc 0 (read cap: READS undeclared); no new pull or test; QQQ 672.28 at 13:25 ET (intraday, not graded). Routine SKIPPED: no new close yet.
+- **DELIVERY:** PROME (feedback packet = this closeout); PROME ask filed to `inbox/processed/`.
+- **OPEN:** after the 12/03 close (DOCKET 1427): routine (first grade of 13 markings), options snapshot, positioning re-run; READS.tsv rows (PROME); 4A grades 12/11 and 12/22; QUB-01 resolves 2027-01-15; new questions only on Will's word.
