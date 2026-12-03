@@ -1,0 +1,4 @@
+KRE settled close 67.02 on 2026-12-03; 21-session realized volatility 19.4; horizon 19 sessions; windows since 2012: 3733 (volatility-matched 1866)
+  65.00 (-3.01%): unconditional 50.0% | volatility-matched 48.0%
+  60.00 (-10.47%): unconditional 8.3% | volatility-matched 7.0%
+  68.32 (+1.94%): unconditional 66.8% | volatility-matched 61.9%

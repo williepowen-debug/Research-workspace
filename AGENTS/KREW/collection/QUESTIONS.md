@@ -21,7 +21,7 @@
 | Q15 | broken-low reclaim vs a volatility-matched level | NO EDGE (12/03): the line behaves like volatility; past breaks were a median 0.84% under it, today's about 2.3% (5-session reach about 28% at today's volatility) | `studies/2026-12-03_Q15/` |
 | Q16 | rate beta: yield level or distance above the last 5 years? | TESTED, NO EDGE (NEITHER) (12/03): 1990–2005 regional banks had about zero beta; the S&P 500's own yield beta follows the same eras | `studies/2026-12-03_SET6/` |
 | Q17 | large yield gap → next quarter vs the market | TOO FEW TO SAY (12/03): no such quarter before 2022 | `studies/2026-12-03_SET6/` |
-| Q18 | payroll days and big yield moves | descriptive (12/03): on payroll days a big yield rise went with KRE beating SPY (+1.13, 16 days since 2022) | `studies/2026-12-03_SET6/` |
+| Q18 | payroll days and big yield moves | descriptive (12/03), CORRECTED 17:08 ET: the +1.13 over 16 days was the 2022–23 half (6 of 7); since 2024 4 of 9, median −0.32: no reliable sign (THESIS.md RC-02) | `studies/2026-12-03_SET6/` |
 | Q19 | real yield vs inflation part of the 10Y | NO EDGE by the letter (12/03): KRE falls with real yields and rises with breakevens in both halves; one interval missed by 0.004 | `studies/2026-12-03_SET6/` |
 | Q20 | which holdings carry the rate sensitivity | SEEN (12/03): 90% negative net of SPY; largest holdings positive | `studies/2026-12-03_SET6/` |
 | Q21 | from 12–16% under the one-year high, a further 10.5% fall within 19 sessions (100 years of US bank stocks) | TESTED, INFORMATIVE (12/03): 9 of 54 vs 5.2% (1927–89), 3 of 30 vs 2.7% (1990–2026); holdout short of t 3; KRE alone not significant | `studies/2026-12-03_Q21/` |

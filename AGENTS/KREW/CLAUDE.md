@@ -30,7 +30,7 @@ KREW is the desk for one instrument. It keeps KRE's record, holds a standing vie
 
 ## BOOT
 
-1. The boot-card reads. In `STATUS.md`, read § RESUME HERE first: it names the first job for the time of day. Then `INSTRUMENT_VIEW.md` (the view TERRY holds; at most 4,000 B).
+1. The boot-card reads. In `STATUS.md`, read § RESUME HERE first: it names the first job for the time of day. Then `THESIS.md` whole (the base case, the evidence ladder and the rule that moves the odds; added 2026-12-03 18:54 ET on Will's word in this window), then `INSTRUMENT_VIEW.md` (the view TERRY holds; at most 4,000 B).
 2. `inbox/`: every packet, whole; disposition each before idling. `inbox/WALTER/` is read at boot too: a card is filed after reading, and an image beside a card is moved into `collection/from-will/` with a manifest row.
 3. `workbook/OBSERVATIONS.tsv`, the last 30 data rows, and § Patterns forming in `STATUS.md`. Then the program's state (§ THE PROGRAM): every OPEN row of `workbook/CHART_MARKS.tsv` with the file's header, the latest row per measure in `workbook/RELATIONSHIPS.tsv` (from the repository root: `awk -F'\t' '!/^#/ && $1!="ID" {k=$3 FS $4 FS $9; r[k]=$0} END{for(k in r) print r[k]}' AGENTS/KREW/workbook/RELATIONSHIPS.tsv`; keyed by relationship, measure and basis), and the § Index table at the top of `collection/QUESTIONS.md` (read a question's definition only when working on it).
 3b. List `collection/from-will/`. File anything new the session it arrives (date, where it came from, sha256 in that folder's manifest).
@@ -49,6 +49,8 @@ KREW is the desk for one instrument. It keeps KRE's record, holds a standing vie
 **Observation log** (`workbook/OBSERVATIONS.tsv`). One row per thing noticed, in the session it is noticed: date, what, the figure, its as-of date, its source, its basis (settled, intraday, reported-only). A session starts with no memory, so a trend exists only if earlier sessions wrote their rows. Small items are logged too, with `combo:<theme>` first in Notes (`PROME/COMBINATION_WATCH.md`). Logging moves no score, trigger or call.
 
 **Patterns forming** (`STATUS.md`). Each pattern carries its first-seen date and its count of observations, and the rows it rests on. State a pattern only with its count beside it. Give the forward view on a pattern that matters: what KREW expects, why, the meaningful alternative, the horizon, what would change its mind (`USER.md`, 2026-11-19). No quota.
+
+**Base case and evidence ladder** (`THESIS.md`, under the root read cap). It owns the odds on KRE, the ladder that says how much each kind of evidence may move them, the regime, retired claims and a version log. An odds line moves only by its § 2 rule, applied and logged; a change to a weight or to the rule itself is Will's. `INSTRUMENT_VIEW.md` and `STATUS.md` restate its numbers and never set them. A claim found wrong gets a retired-claims row in the same edit.
 
 **Instrument view** (`INSTRUMENT_VIEW.md`, at most 4,000 B). The standing view for TERRY, in these fields: what the evidence implies for KRE; over what horizon; the levels that matter (descriptive: each says whether it is frozen or tracked, and none is a gate or a trigger); what would invalidate the view; what remains unknown; or that the evidence supports no implication, and why. Every level carries its date and basis (regular-session close, intraday or vendor); TERRY reads a view without dates as NONE YET. It names REGINALD's current read and the state of `REG-T-01` as inputs. No strikes, sizes or entry mechanics: construction is TERRY's alone. Send TERRY a dated packet when the view changes in substance (its direction, its horizon, a level, or what would invalidate it); a card or NO CARD is a complete answer.
 
@@ -115,6 +117,7 @@ Declared: `STATUS.md` at most 120 lines; every file this charter says to read wh
 | File | Role |
 |---|---|
 | `STATUS.md` | present judgment, patterns forming, open asks, BOTTOM LINE |
+| `THESIS.md` | base case and odds, evidence ladder and update rule, regime, retired claims, version log |
 | `INSTRUMENT_VIEW.md` | the standing view for TERRY |
 | `REGINALD_BRIEF.md` | the brief REGINALD reads |
 | `workbook/OBSERVATIONS.tsv` | the dated observation log |
@@ -122,6 +125,7 @@ Declared: `STATUS.md` at most 120 lines; every file this charter says to read wh
 | `workbook/CHART_MARKS.tsv` | append-only ledger of chart markings and their outcomes |
 | `workbook/RELATIONSHIPS.tsv` | dated relationship readings, one row per measure per session |
 | `collection/QUESTIONS.md` | questions, each defined before its study is run |
+| `collection/odds/base_odds.py` | rung 0 of the ladder: KRE's unconditional touch rates from the latest settled close |
 | `collection/DATA_MAP.md` | every dataset held, with its source, date and rebuild command |
 | `collection/FLEET_INDEX.tsv` | pointers to other desks' KRE material; nothing copied |
 | `collection/` | the KRE studies, sources and images: working copy |

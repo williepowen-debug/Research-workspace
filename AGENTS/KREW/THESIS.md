@@ -2,6 +2,20 @@
 
 **Scope:** KRE as a traded instrument: direction, horizon, levels, odds. Bank fundamentals and every bank-stress trigger stay REGINALD's; construction stays TERRY's. Created 2026-12-03 18:52 ET (`date`) on Will's word in KREW's window ("Okay lets create this please", 18:51 ET 12/03). **This file owns the odds and the rules that move them; `INSTRUMENT_VIEW.md` and `STATUS.md` restate them and never set them.**
 
+## 1. Base case (v2, dated 2026-12-03 after the close; the first version set by § 2's rule)
+
+**KRE broke its $68.32–68.54 support on 12/03 (close $67.02, −2.09%) in a sector-wide fear sell-off with no bank cause on the record (REGINALD 12/03 11:45 ET). Inside the fund the fall sorted by ordinary beta, not by crypto or fintech exposure or core-software supplier (Q22). KREW has no directional edge beyond the base rate: the base case is a volatile range around the mid-60s through year-end, with the odds below.**
+
+| Line, through Thu 2026-12-31 (19 sessions) | Odds | Anchor (rung 0) | Moved by | Basis |
+|---|---:|---:|---|---|
+| a close at or under $65 (−3.0%) | **50%** | 50.0% (volatility-matched 48.0%) | nothing: Q21's 3% outcome was descriptive, no lift in KRE | `collection/odds/RESULT_2026-12-03.txt` |
+| a close at or under $60 (−10.5%) | **10%** | 8.3% (7.0%) | Q21, rung 2, fragile: holdout odds ratio 4.00 ^ 0.125 = ×1.19 → 9.7% | `collection/studies/2026-12-03_Q21/` |
+| a close back at or above $68.32 (+1.9%) | **65%** | 66.8% (61.9%) | nothing: Q10's reclaim count is descriptive, Q15 NO EDGE | same |
+
+**What KREW weighs most, and why:** KRE's own long record first (many cases, the right instrument); a question defined before its outcome next, at half its effect, because a desk that runs 22 questions in two days will find some by chance; a longer proxy history at a quarter; everything else (positioning, other desks' reads, published views) informs the regime and the unknowns but does not move a number until a test says it should.
+
+**Not supported (tested 12/03):** a repricing by crypto or fintech exposure inside KRE (Q22: flagged names +0.07 points beyond beta, t +0.2); the broken line as resistance (Q15); follow-through after the break (Q10, Q8).
+
 ## 2. The evidence ladder (written before its first application)
 
 | Rung | What | Weight on an odds line | Why |
@@ -26,3 +40,32 @@
 **When the odds are recomputed:** at each settled close that the view is graded against; when a level in the view breaks; when a new rung-1 or rung-2 result lands. **A new version** is written when a line moves 2 points or more under 20% (5 points or more above), or the direction, horizon or an invalidator changes. Each version gets one line in § 6 with the evidence that caused it.
 
 **Disclosure for the first application:** this ladder was written after Q21's numbers were seen (18:0x ET). Its weights are generic and set for every future result, but its first application, to Q21, is not blind.
+
+## 3. Regime and invalidators
+
+- **Regime now:** no bank, credit, funding or regulator event (REGINALD); the odds above cover a market-driven sector move. **A bank-specific event named by REGINALD suspends them:** the view then says the odds do not cover it, until a test or a rule says otherwise.
+- **The view is wrong if:** a close above $68.54 within 5 sessions (the break was noise); KRE rising on yield-up days more than once; shares outstanding falling with price and KBWB without refilling (an exit from the fund); the KRE–KBWB correlation under 0.75.
+- **Unknown, and what would resolve it:** who opened the 12/03 puts (OCC open-interest change); 12/03 shares outstanding (State Street); whether the crypto and encryption fear has a channel into banks (REGINALD's; Q22 found none inside KRE's cross-section).
+
+## 4. Inputs, named (never restated as KREW's own)
+
+REGINALD's read and `REG-T-01` (KRE under $60, UN-FIRED, $7.02 away at the 12/03 close); HENRY's KRE bands ($65, $62, $60, NOT FIRED 12/02). TERRY holds construction. Will holds KRE puts: these odds are an input, never a position recommendation.
+
+## 5. Retired claims (never revive without a new test)
+
+| ID | Claim | Retired | Why |
+|---|---|---|---|
+| RC-01 | A published "$66–67 support, a breach of $67 targets about $55" (Seeking Alpha 11/27) | 2026-12-03 17:54 ET | unconfirmed by its own finder, DEWEY: a fuller summary shows no levels (OBS-KRW-059) |
+| RC-02 | On payroll days with a big yield rise, KRE beat SPY by a median +1.13 points (16 days) | 2026-12-03 17:08 ET | the +1.13 is the 2022–23 half (6 of 7); since 2024 4 of 9, median −0.32 (REGINALD's recount, OBS-KRW-057) |
+| RC-03 | $68.32 is "now overhead" as resistance | 2026-12-03 | untested; Q15 found the line behaves like any level at that distance |
+| RC-04 | Under $60 by 12/31 about 12% | 2026-12-03, v2 | set by judgment; § 2's rule gives 10% |
+| RC-05 | Back at $68.32 by 12/31 about 60% | 2026-12-03, v2 | set by judgment below both anchors; § 2's rule gives 65% |
+
+## 6. Version log (one line per version; the view and STATUS follow this)
+
+| Version | When | $65 / $60 / $68.32 | What caused it |
+|---|---|---|---|
+| v0 | 2026-12-02 | 30% / 5% / (above) | 12/02 view, price above the support |
+| v1 | 2026-12-03 16:32 ET | 50% / 8% / 60% | support broke on the settled close; anchor re-read at the new price (60% by judgment) |
+| v1.1 | 2026-12-03 17:56 ET | 50% / 12% / 60% | Q21 INFORMATIVE; raised by judgment, no written rule |
+| **v2** | 2026-12-03 18:53 ET | **50% / 10% / 65%** | § 2's rule applied: Q21 is a fragile rung-2 result (×1.19); the 60% had no test behind it |
