@@ -1,6 +1,6 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-02 21:39 ET — first live session (Will's window; Claude Code, Opus 5.5, session ca65e95b), extended on PROME's data build-out and SET 1. First-session list SPENT; item 8 answered 21:26 ET (via PROME).**
+**Last Updated: 2026-12-02 22:31 ET — CLOSED OUT. First live session (Will's window; Claude Code, Opus 5.5, session ca65e95b), extended on PROME's data build-out, SET 1, and the program/routine charter changes. First-session list SPENT and archived.**
 
 ## Current judgment
 
@@ -61,9 +61,9 @@ QUB-01 resolves 2027-01-15. Before that, re-read the view after the 12/03–12/0
 
 Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, open interest, event box) plus the fleet index: `collection/DATA_MAP.md`. Next index event: Nasdaq-100 annual reconstitution announcement after the close Fri 12/11, effective Mon 12/21 (derived from Nasdaq's rules). Next top-10 results: Micron 12/17 (vendor date; VULCAN agrees).
 
-## BOTTOM LINE — 2026-12-02 (first session, extended on PROME's assignments)
+## BOTTOM LINE — 2026-12-02 closeout
 
-- **WORK:** first view and QUB-01 (65%); tranche A1–A7 and the fleet index; SET 1 (13 markings, 2 charts, 10 relationship readings, Q1–Q3 defined before results, Q1 TESTED, NO EDGE); V-cohort figure corrected to 15 of 18 (83%).
-- **CHECKS:** corrections rc 0; ledger staleness rc 0; read cap rc 0 (READS rows sent to PROME); script self-test PASS; no OPEN rows due; definitions commit e10869ac25 precedes the Q1 run.
-- **DELIVERY:** PROME packets (first session, SET 1, tranche A); TERRY packet (first view).
-- **OPEN:** TERRY's card or NO CARD; QUB-01 (resolves 2027-01-15); Q2 blocked on membership history; Invesco data refused (406); July 2026 N-PORT creations UNVERIFIED (+$105.9B gap to net assets; `collection/2026-12-02_A4-check_july-2026-flow/`); HENRY ask open. Routine script built (`collection/scripts/routine.py`, self-test 8/8); first run as of 12/02 appended REL-QUB-011..017.
+- **WORK:** first view and QUB-01 (65%); tranche A1–A8, DATA_MAP, fleet index; SET 1 (13 markings, charts, relationships, Q1–Q3 defined before results; Q1 TESTED, NO EDGE); V cohort corrected to 15 of 18 (83%); July 2026 N-PORT creations found inconsistent with net assets (UNVERIFIED); `collection/scripts/routine.py` built, first run as of 12/02 (REL-QUB-011..017); charter: WALTER INFO route, § THE PROGRAM, routine line (each on Will's word in this window).
+- **CHECKS:** corrections rc 0; ledger staleness rc 0; read cap rc 0 (READS rows asked of PROME); routine self-test 8/8 (5 of 5 breakages caught); no OPEN prediction rows due; definitions commit e10869ac25 precedes the Q1 run; orphan, consumer, claim checks at closeout (see the closeout packet).
+- **DELIVERY:** PROME packets (first session, SET 1, tranche A, July-flow check, charter lines, routine, closeout); TERRY (first view); HENRY (fresh QQQ map ASK); DAEDALUS (both packets applied).
+- **OPEN:** TERRY's card or NO CARD on the first view; HENRY's map (his 12/04 session); QUB-01 resolves 2027-01-15; Q2 blocked on membership history; Invesco refused (406); July 2026 creations unexplained; participation rows need `--refresh-members`; re-run TERRY's panic-bounce and −5%-day studies before quoting; next session starts with `routine.py` (12/03 is the first gradeable close).
