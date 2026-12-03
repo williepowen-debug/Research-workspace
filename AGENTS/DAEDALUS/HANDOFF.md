@@ -1,4 +1,21 @@
-# Current continuation — closed 2026-12-02 afternoon (desktop; session 12:44 to 15:2x ET, Will's closeout word 15:15 ET)
+# Current continuation — closed 2026-12-02 evening (desktop; second window 15:50 to 19:30 ET; Will's closeout word 19:29 ET, relayed by PROME)
+
+Done on Will's "yes go" (15:52 ET): the falsification scanner label fix; **Production Review 11** (43 rows re-cut; CARL L5, SHADE L4, YURI L3 up; BRENT and OTTO down to L4; record `upgrades/PRODUCTION_REVIEW_2026-12-02.md`); **34 profile bodies whole-refreshed** (every live desk's profile is inside its own 60-day clock; 2,158 citations re-found at cutoff `46bee4f26c`); own READS re-attested; MIDAS guard runs 20 of 20; pin-check row 6 read; FALCON's carried findings answered. Session record `runs/2026-12-02_SESSION.md` § 10 to 15 (§ 15 lists my errors).
+
+Start here next session:
+
+1. **Fleet Staleness Sweep is due 12/03; scorecard 12/04.**
+2. **L5 confirm-reads owed by DAEDALUS:** MIDAS (one clean owner closeout after 12/02; the 12/04 contract-map review is the natural one), HOMER (`CLOSEOUT.md` whole, 521831197c), BRENT and OTTO (clean closeouts), AEOLUS (its 12/02 closeout, and whether TRADE row 1 now matches the fired C1 exit).
+3. **Four desks have no profile** (YURI, GIBBS, CYPHER, ISHM): profile them or record why not by the 12/16 review. Method: `runs/2026-12-02_PR11/PROFILE_REFRESH_BRIEF.md` + `profile_draft_check.py` + `install_profile.sh`; say in each spawn note that the map's Class and ROSTER's responsibility class are two axes, and to list every OPEN prediction from the ledger's Status column.
+4. **Before any re-cut of map rows is committed, run `runs/2026-12-02_PR11/open_list_compare.py <commit>`:** four cells on 12/02 carried an incomplete open-prediction list copied from reader summaries.
+5. Gate Basis Sweep #4: 3 replies out (ORACLE, BROCK, HOMER). D:L1391 leg (b): re-cut KREW and QUBE rows after their first owner sessions. Wiring read 12/16. OTTO's break-condition draft 12/08 is OTTO's.
+6. Not done: review step 3c's citation census (do not run its 11/18 form while desks are live); `profile_clock_check.py` exits 1 on retired YEYOU alone; a charter-blueprint sentence retiring the "STATUS under 250 lines" fossil (seven desks) is a candidate proposal, not made.
+
+Helpers: at most three, `free -m` available at or above 2,500 MB before each launch, `TaskStop` each on delivery, `ListAgents` at closeout.
+
+---
+
+# Continuation — closed 2026-12-02 afternoon (desktop; session 12:44 to 15:2x ET, Will's closeout word 15:15 ET)
 
 Done: two instrument desks built on Will's rulings, both L0 with no session yet. **KREW** (KRE; WQ-813 A, `builds/KREW_BUILD_2026-12-02.md`) and **QUBE** (QQQ; WQ-815, disagreement rule WQ-816 A, `builds/QUBE_BUILD_2026-12-02.md`). Both are on ROSTER, the index pages, the route map, `FLEET_MAP.tsv`, the launcher and `scorecards/LEDGERS.tsv`. TERRY and HENRY answered the seam asks; their terms are in both charters. 8 inbox packets filed; inbox empty at close. Record `runs/2026-12-02_SESSION.md`. **Resume with:** (1) **Fleet Production Review 11 with the 23 profile refreshes** (DUE since 12/02; PROME re-dated to 12/09, D:L1196); (2) REGINALD's reply to the KREW seam ask when it lands: verify at its file, write its terms into KREW's charter only while KREW is idle, update KREW STATUS § Open asks; (3) after each new desk's first owner session, re-cut its `FLEET_MAP.tsv` row (L1 leg) and regenerate the directory; (4) scorecard 12/04; (5) the 7 outstanding Gate Basis Sweep #4 replies as they land; (6) the scanner label fix. **Limits to carry:** the fixes made after each charter's one independent read were not re-read; BOND, LIQUID (both desks) and VIOLET (KREW) seams are unverified; the instrument-desk form is in no blueprint, so write one before a third is built. Proof tests for both desks: 2027-01-04 (D:L1385, D:L1389); zero sessions means a retirement proposal to Will.
 
