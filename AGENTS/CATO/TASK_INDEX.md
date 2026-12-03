@@ -2,6 +2,12 @@
 
 Read only entries relevant to Will's current assignment. This is historical evidence and retained authority, not an automatic task queue. Moved from CONTINUITY.md on October 1, 2026; pre-move record at `c8a8fb86a969688c4b8e9ee25b130770d40be0c2`. Current resume point: [CONTINUITY.md](CONTINUITY.md). Dates and owner states below are last-checked observations, not fresh verification. Moving a record neither closes a finding nor revokes its approval.
 
+## December 3 — instrument-desk review and launcher icons
+
+**KREW/QUBE review delivered:** [Continuing report and reproducible checks](runs/2026-12-03_1325_instrument-desk-review/README.md). Ranked: existing QQQ/VIOLET volatility handoff; bounded KRE overnight execution/data check; KRE changing-basket attribution; diagnosis of QUBE's broad 1999–2003 exclusion. KRE historical returns/volatility and holdings concentration independently computed on saved inputs; QQQ Q8 rates reproduced and source/era sensitivity checked. Twelve 2003 Nasdaq month-end anchors matched against the contemporaneous prospectus, not a validation of the whole era. No new trade signal claimed, owner files edited, desks launched, messages sent, or studies assigned. Future research proposals need their existing owner process; CATO awaits Will. Forecast pilot remains held.
+
+**Launcher:** December 2 regrouping remains delivered (53 entries / 11 categories). December 3 native category icons and larger 1280 × 860 opening window implemented and published at `ce6bcd1e93`, native Windows smoke and visual check passed. Reopen app; no reinstall. [Delivery, first-pass corrections and limits](runs/2026-10-26_2115_agent-launcher.md#december-3--category-icons-and-larger-window). HENRY/BOND/OTTO discussion limits below remain in force; no automatic follow-up audit.
+
 ## December 2 — launcher and desk-thread advice
 
 **Launcher:** Will approved the eleven-category layout; implemented/published at `014fdf7959`. All 53 entries retained, including DAEDALUS's KREW/QUBE additions. All 43 Python tests, 212 unchanged default/Sol new/resume plan comparisons, actual GUI catalogue validation and native Windows smoke pass. Reopen the launcher; no reinstall or agent launch. [Implementation and limits](runs/2026-10-26_2115_agent-launcher.md#december-2--approved-grouping-implementation-delivered). This supersedes the November 11 catalogue count below. Ordinary usefulness remains to be observed; no automatic follow-up audit.

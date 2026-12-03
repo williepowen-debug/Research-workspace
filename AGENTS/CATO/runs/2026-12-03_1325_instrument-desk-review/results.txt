@@ -1,0 +1,50 @@
+QQQ / index discrepancies, saved data (percentage points of daily return):
+1999–2003 Yahoo_NDX n 1209 mean 0.4926 max 6.7173 >1pp 137
+1999–2003 FRED_NDX n 1209 mean 0.5905 max 6.7173 >1pp 204
+2004+ Yahoo_NDX n 5765 mean 0.0642 max 3.7001 >1pp 8
+2004+ FRED_NDX n 5765 mean 0.0874 max 3.7002 >1pp 64
+Largest five Yahoo-index/ETF daily gaps:
+            Yahoo_NDX  FRED_NDX  QQQ_adj     gap
+2000-01-07     5.6510    5.6510  12.3683  6.7173
+2000-12-11     2.6774    2.6774   9.3750  6.6976
+2000-09-22    -0.4564   -0.4564   5.9117  6.3681
+2000-09-21    -1.9074   -1.9074  -7.2656  5.3581
+2000-12-08     6.4517    6.4517   2.2556  4.1960
+2003 month-end checks vs contemporary SEC prospectus (percentage level error):
+Yahoo max_abs 5e-06 errors [-0.0, -0.0, -0.0, 0.0, 0.0, -0.0, -0.0, -0.0, -0.0, 0.0, 0.0, 0.0]
+FRED max_abs 1.712688 errors [1.3214, 0.3565, 1.3989, 0.9755, 0.2805, -0.1548, 1.7127, 0.2639, -0.1105, -0.3269, 0.1762, -0.6036]
+Q8 reproduction / source and era diagnostics; horizon 30, threshold 650/666.26; NO forecast revision:
+Yahoo ex1999-2003 days n 722 successes 599 rate 82.96
+Yahoo ex1999-2003 gap20 n 75 successes 64 rate 85.33
+Yahoo ex1999-2003 gap63 n 40 successes 32 rate 80.0
+Yahoo all days n 745 successes 614 rate 82.42
+Yahoo all gap20 n 83 successes 69 rate 83.13
+Yahoo all gap63 n 44 successes 35 rate 79.55
+FRED ex1999-2003 days n 722 successes 600 rate 83.1
+FRED ex1999-2003 gap20 n 75 successes 64 rate 85.33
+FRED ex1999-2003 gap63 n 40 successes 32 rate 80.0
+FRED all days n 745 successes 615 rate 82.55
+FRED all gap20 n 83 successes 69 rate 83.13
+FRED all gap63 n 44 successes 35 rate 79.55
+KRE RV21 latest: {Timestamp('2026-12-01 00:00:00'): 20.798570903592058, Timestamp('2026-12-02 00:00:00'): 18.571092981557754} shifted last value: 20.798570903592058
+KRE overnight/session reproduction, gross, no execution or financing assumptions:
+ALL n 5143 overnight cumulative pct 933.1335769405939 session cumulative pct -77.44223586298175 overnight mean log bps/day 4.540504733602193
+2006-2015 n 2398 overnight cumulative pct 224.6299993847455 session cumulative pct -66.25105880883868 overnight mean log bps/day 4.910408191694445
+2016-2026 n 2745 overnight cumulative pct 218.24956994074554 session cumulative pct -33.16008342529597 overnight mean log bps/day 4.217361384784262
+KRE calendar years overnight > session 15 of 21
+Q11 independently summarize saved cases:
+                    count     median
+arm        period
+CALM-DOWN  HOLDOUT     11  26.727529
+           TEST        33  20.852065
+CALM-DRIFT HOLDOUT     12  21.483760
+           TEST        55  17.859719
+DOWN-ELSE  HOLDOUT     53  27.480359
+           TEST        58  33.030680
+CALM-DOWN n 44 complete 44 above34 4 median 21.29344548213853
+CALM-DRIFT adjacent anchors within 21 sessions: 22 of 66
+Max absolute Q11 saved-vs-recomputed forward RV error: 1.4210854715202004e-14
+KRE concentration independently extracted from saved SEC N-PORT XML:
+nport_2024-09-30.xml equities 143 sum_pct 99.758187286035 max_pct 4.829631281479 top10_pct 36.888780414635 effective_names 48.10367362063517
+nport_2026-09-30.xml equities 167 sum_pct 99.78351176815602 max_pct 1.14460008335 top10_pct 11.289305138284 effective_names 120.14397673411895
+INPUT_SHA256 {"AGENTS/KREW/collection/rebalance/2026-12-18/source/nport/nport_2024-09-30.xml": "81c5794a27186aabc5e33c69246b7c29569a21aaae8a36cdf3c1f9c6c95243c2", "AGENTS/KREW/collection/rebalance/2026-12-18/source/nport/nport_2026-09-30.xml": "df7b9d02c469e0408eef8a2e95b8434ce738cd15d705d159c9cabf1976cd1e00", "AGENTS/KREW/collection/studies/2026-12-03_Q11/cases.csv": "9dbedeaf2426947352a03117e16e5c89d655554cd64b168dc2b4a9b94bf09dfe", "AGENTS/KREW/collection/volatility/source/KRE_ohlc.csv": "c95bbc211b483dcc5eca9d2e896b5dac90c2f76514bcbc10ca19629487762ab4", "AGENTS/QUBE/collection/2026-12-02_A1_price-history/sources/fred_NASDAQ100.csv": "a47ac33b66ffc9b9528b3f72ca5019e24c25c64cd5d8f353ba54f499b5bf77c7", "AGENTS/QUBE/collection/2026-12-02_A1_price-history/sources/yahoo_NDX.csv": "f66b23f7262f044bb3e567796563d1aa4bf8c5008daf5220f1a1a02ec12f29fb", "AGENTS/QUBE/collection/2026-12-02_A1_price-history/sources/yahoo_QQQ.csv": "3fa034d861f33bdbbec8092d838ce5f3d7163ac404c253f100cbd78fc5fb7267"}
