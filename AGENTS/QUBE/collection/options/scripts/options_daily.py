@@ -25,7 +25,7 @@ What it is (definitions written 2026-12-02 22:42 ET, BEFORE the first run read a
 import argparse, datetime as dt, pathlib, re, time, sys
 import pandas as pd, yfinance as yf
 
-ROOT = pathlib.Path(__file__).resolve().parents[4]
+ROOT = pathlib.Path(__file__).resolve().parents[5]
 QUBE = ROOT / "AGENTS" / "QUBE"
 BASE = QUBE / "collection" / "options"
 A6 = QUBE / "collection" / "2026-12-02_A6_options-oi" / "sources" / "qqq_chain_oi_vendor.csv"
