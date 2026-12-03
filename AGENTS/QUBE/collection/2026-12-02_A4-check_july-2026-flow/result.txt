@@ -1,0 +1,33 @@
+2019-12-31  NA   75.1 ->   87.2B  QQQ  +12.6%  implied    +2.7B  reported    +2.6B  gap    -0.1B
+2020-03-31  NA   87.2 ->   83.5B  QQQ  -10.4%  implied    +5.4B  reported    +5.0B  gap    -0.4B
+2020-06-30  NA   83.5 ->  114.7B  QQQ  +30.0%  implied    +6.1B  reported    +5.5B  gap    -0.6B
+2020-09-30  NA  114.7 ->  135.7B  QQQ  +12.2%  implied    +7.0B  reported    +6.8B  gap    -0.3B
+2020-12-31  NA  135.7 ->  151.9B  QQQ  +12.9%  implied    -1.3B  reported    -0.5B  gap    +0.8B
+2021-03-31  NA  151.9 ->  153.8B  QQQ   +1.7%  implied    -0.8B  reported    -0.3B  gap    +0.5B
+2021-06-30  NA  153.8 ->  177.0B  QQQ  +11.1%  implied    +6.2B  reported    +5.9B  gap    -0.3B
+2021-09-30  NA  177.0 ->  182.5B  QQQ   +1.0%  implied    +3.7B  reported    +4.0B  gap    +0.4B
+2021-12-31  NA  182.5 ->  216.0B  QQQ  +11.1%  implied   +13.2B  reported   +12.9B  gap    -0.2B
+2022-03-31  NA  216.0 ->  198.8B  QQQ   -8.9%  implied    +2.1B  reported    +2.1B  gap    +0.1B
+2022-06-30  NA  198.8 ->  153.2B  QQQ  -22.7%  implied    -0.6B  reported    -1.6B  gap    -1.1B
+2022-09-30  NA  153.2 ->  147.8B  QQQ   -4.6%  implied    +1.8B  reported    +1.9B  gap    +0.2B
+2022-12-31  NA  147.8 ->  145.4B  QQQ   -0.4%  implied    -1.9B  reported    -2.2B  gap    -0.4B
+2023-03-31  NA  145.4 ->  172.4B  QQQ  +20.5%  implied    -2.8B  reported    -2.2B  gap    +0.6B
+2023-06-30  NA  172.4 ->  201.6B  QQQ  +15.1%  implied    +3.1B  reported    +3.0B  gap    -0.1B
+2023-09-30  NA  201.6 ->  197.3B  QQQ   -3.0%  implied    +1.8B  reported    +1.4B  gap    -0.4B
+2023-12-31  NA  197.3 ->  230.1B  QQQ  +14.3%  implied    +4.6B  reported    +5.1B  gap    +0.6B
+2024-03-31  NA  230.1 ->  259.3B  QQQ   +8.4%  implied    +9.8B  reported    +9.0B  gap    -0.8B
+2024-06-30  NA  259.3 ->  288.0B  QQQ   +7.9%  implied    +8.3B  reported    +8.2B  gap    -0.1B
+2024-09-30  NA  288.0 ->  294.4B  QQQ   +1.9%  implied    +1.0B  reported    +1.1B  gap    +0.1B
+2024-12-31  NA  294.4 ->  318.8B  QQQ   +4.7%  implied   +10.4B  reported   +10.6B  gap    +0.2B
+2025-03-31  NA  318.8 ->  297.2B  QQQ   -8.3%  implied    +4.8B  reported    +5.2B  gap    +0.4B
+2025-06-30  NA  297.2 ->  352.7B  QQQ  +17.6%  implied    +3.0B  reported    +3.6B  gap    +0.6B
+2025-09-30  NA  352.7 ->  385.8B  QQQ   +8.8%  implied    +1.9B  reported    +1.3B  gap    -0.6B
+2025-12-31  NA  385.8 ->  407.7B  QQQ   +2.3%  implied   +13.0B  reported   +13.8B  gap    +0.8B
+2026-03-31  NA  407.7 ->  372.5B  QQQ   -6.0%  implied   -10.5B  reported   -12.7B  gap    -2.2B
+2026-06-30  NA  372.5 ->  490.1B  QQQ  +27.6%  implied   +14.8B  reported   +10.8B  gap    -4.0B
+2026-09-30  NA  490.1 ->  498.9B  QQQ   +0.5%  implied    +6.6B  reported  +112.5B  gap  +105.9B
+
+Raw fields, accession 0001067839-26-000035 (period 2026-09-30, filed 2026-11-30; no amendment, no explanatory notes):
+<mon1Flow redemption="87472775055.03000000" reinvestment="0.00000000" sales="186983565878.91"/>
+<mon2Flow redemption="92221372144.17000000" reinvestment="0.00000000" sales="109157939090.44000000"/>
+<mon3Flow redemption="76759260045.20000000" reinvestment="0.00000000" sales="72827851193.85000000"/>

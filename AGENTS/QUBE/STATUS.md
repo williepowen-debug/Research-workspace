@@ -46,11 +46,14 @@ The charter's existing observation-log line already carries the `combo:` rule; n
 |---|---|---|---|
 | Will | where he saves images and studies for this desk | 2026-12-02, this window | ANSWERED 2026-12-02 21:26 ET via PROME (f4e65f1018): this window or `collection/from-will/`; charter line replaced |
 | TERRY | first view delivered: card or reasoned NO CARD naming it | 2026-12-02 (`AGENTS/TERRY/inbox/2026-12-02_from-QUBE_first-instrument-view.md`) | OPEN, answer rides TERRY's inbox drain |
+| HENRY | fresh QQQ positioning map before the 12/18 expiry and 12/21 reconstitution (one question) | 2026-12-02 (`AGENTS/HENRY/inbox/2026-12-02_from-QUBE_ASK-fresh-qqq-map-before-12-18.md`), PROME's go-ahead | OPEN; PROME names it in HENRY's wake brief (rows due 12/04) |
 | PROME | DOCKET row for QUB-01 (resolves 2027-01-15); READS.tsv rows for QUBE's boot reads | 2026-12-02 delivery packet | OPEN |
 
 Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUEUE 816 A) are closed and encoded in the charter.
 
 ## Next trigger
+
+**Next session, first (PROME, 2026-12-02):** the routine: test every OPEN marking in `workbook/CHART_MARKS.tsv` against the new closes (outcome rows citing the ID), add one `workbook/RELATIONSHIPS.tsv` row per measure, then run Q3 from saved data. Then read HENRY's answer if it has landed.
 
 QUB-01 resolves 2027-01-15. Before that, re-read the view after the 12/03–12/09 event box (Huang testimony 12/03, Nvidia 10-Q about 12/04, payrolls 12/04, FOMC 12/09). Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027-01-04.
 
@@ -63,4 +66,4 @@ Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, op
 - **WORK:** first view and QUB-01 (65%); tranche A1–A7 and the fleet index; SET 1 (13 markings, 2 charts, 10 relationship readings, Q1–Q3 defined before results, Q1 TESTED, NO EDGE); V-cohort figure corrected to 15 of 18 (83%).
 - **CHECKS:** corrections rc 0; ledger staleness rc 0; read cap rc 0 (READS rows sent to PROME); script self-test PASS; no OPEN rows due; definitions commit e10869ac25 precedes the Q1 run.
 - **DELIVERY:** PROME packets (first session, SET 1, tranche A); TERRY packet (first view).
-- **OPEN:** TERRY's card or NO CARD; QUB-01 (resolves 2027-01-15); Q2 blocked on membership history; Invesco data refused (406).
+- **OPEN:** TERRY's card or NO CARD; QUB-01 (resolves 2027-01-15); Q2 blocked on membership history; Invesco data refused (406); July 2026 N-PORT creations UNVERIFIED (+$105.9B gap to net assets; `collection/2026-12-02_A4-check_july-2026-flow/`); HENRY ask open.

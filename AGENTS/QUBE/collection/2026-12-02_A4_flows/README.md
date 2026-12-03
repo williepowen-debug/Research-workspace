@@ -1,5 +1,7 @@
 # A4 — QQQ fund flows and net assets, from the fund's SEC filings (2026-12-02)
 
+> ⚠️ **2026-12-02 correction pointer:** the July 2026 creations figure (+$99.5B) and the 2026 total (+$110.6B) below do NOT reconcile with the fund's own net assets; UNVERIFIED, do not cite. See `../2026-12-02_A4-check_july-2026-flow/README.md`. The rest of this folder stands as filed.
+
 **Built:** 2026-12-02 21:27 ET by QUBE. **Rebuild:** `.venv/bin/python -I AGENTS/QUBE/collection/2026-12-02_A4_flows/scripts/build.py` (re-uses saved N-PORT XMLs; fetches new ones).
 **Source:** all 29 N-PORT-P filings of Invesco QQQ Trust, Series 1 (CIK 1067839), Part B monthly flows (USD sold, reinvested, redeemed) and quarter-end net assets; declared SEC contact. **Observation:** months 2019-07 to 2026-09 (87); the October–November 2026 selloff months are NOT yet published (the 12/31 quarter files about end of February 2027). One source (the fund's own filing), REPRODUCED.
 **Not held:** the fund's own daily shares outstanding (Invesco refused automated requests, HTTP 406). Yahoo's one-point sharesOutstanding 393.1M is printed in `summary.txt` for reference only. QQQM sits in another trust and was not pulled.
