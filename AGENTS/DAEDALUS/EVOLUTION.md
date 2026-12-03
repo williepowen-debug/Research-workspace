@@ -6,6 +6,10 @@
 
 ## Changelog
 
+### 2026-12-02 (b) — Instrument-desk variant note (market-agent § 6d) and its ledger words (STATE_VOCABULARY Class 15 pointer rows) (PAIRING RECORDED LATE d10512ee8f: the two blueprint edits committed without this entry)
+
+**What changed:** `BLUEPRINTS/market-agent.md` gains § 6d: a desk for one instrument holds no thesis, gate or book, and is built with the research-desk program in its charter from the first commit. `BLUEPRINTS/STATE_VOCABULARY.md` Class 15 gains two pointer rows (marking status; pattern labels), local canon at each desk's ledger header and charter. No existing token changed meaning. **Why:** KREW and QUBE received the program by packet eight hours after their build and ran one session with it in no boot read (PAT-195; `upgrades/2026-12-02_KREW_QUBE_ARCHITECTURE_READ.md`). **Heading:** a third instrument desk is built from § 6d; a full blueprint variant is written only if a third is asked for.
+
 ### 2026-12-02 (a) — The falsification scanner reads the freshness words desks already write; no desk re-labels
 
 - **What changed:** `scripts/falsification_scan.py` now reads nine more freshness words in a rail header (re-graded, graded, newest entry, restated, amended, reconciled, reviewed, re-checked, re-read), month-name dates with a year, and, on an in-STATUS rail's stamp line, a later claim written after the stamp (refreshed, re-checked, re-graded, reviewed). `BLUEPRINTS/market-agent.md` §4 gains one descriptive sentence saying how the sweep dates a surface. The requirement itself (a dated falsification surface, 8/7) is unchanged.

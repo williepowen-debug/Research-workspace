@@ -1,3 +1,16 @@
+# Current continuation — closed 2026-12-02 22:21 ET (fourth window 12/02; Will's ask 21:48 ET, "close out" 22:21 ET)
+
+Done tonight: an architecture and tooling read of **KREW and QUBE** after their first sessions (`upgrades/2026-12-02_KREW_QUBE_ARCHITECTURE_READ.md`). The research-desk program was in neither charter; it is now (owner-applied, verified at the files: KREW bd1a0a28dc, QUBE 0cc08d85e2), with a dated marking test in each ledger header. Both map rows are L2 / M. Start here next:
+
+1. **`routine.py` on each desk** (packets `AGENTS/KREW/inbox/…build-routine-script.md`, `AGENTS/QUBE/inbox/…build-routine-script.md`, or their `processed/` folders; own copies in `outbox/`). When a desk reports: read the script whole, run `--selftest` yourself, check the twelve ACTION items, and confirm no typed date and no write into a 12/02 folder. If a desk has not built it by its second session, say so to Will: the hand-run is the risk.
+2. Re-cut both `FLEET_MAP.tsv` rows after each desk's second session (rows added by the charter routine are the accrual evidence for L2 confidence and the L3 leg).
+3. Not reviewed: the WALTER INFO route both desks added to their charters on PROME's packet; the fixes each desk made are read against my packet text only.
+4. Everything in the third-window continuation below still stands (scorecard 12/04 first).
+
+My errors tonight: two time stamps written ahead of the clock (PAT-188 again), corrected; my first advice to wait three sessions for a refresh script was given before I had read the scripts, and reversed after.
+
+---
+
 # Current continuation — closed 2026-12-02 21:47 ET (third window 12/02; Will "yes go" 21:18 ET, "close out" 21:45 ET)
 
 Done tonight: **Fleet Staleness Sweep #8** (`runs/2026-12-02_STALENESS_SWEEP_08.md`; 3 real of 36 flags; packets to CARL, AEOLUS, RED; rollup to PROME) and **two L5 confirm-reads** (`upgrades/2026-12-02_L5_CONFIRM_READS.md`: HOMER to L5 / M, AEOLUS stays L4). Start here next:
