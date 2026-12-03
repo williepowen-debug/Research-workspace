@@ -1,0 +1,51 @@
+== Banks EW: 26338 days, 19260701 to 20260930
+== Banks VW: 26338 days, 19260701 to 20260930
+KRE daily-return correlation with Banks EW: 0.924 (n=5099, 20060623 to 20260930; KRE price-only, FF total return)
+KRE daily-return correlation with Banks VW: 0.891 (n=5099, 20060623 to 20260930; KRE price-only, FF total return)
+
+== Banks EW: 11 episodes of a 30%+ fall (peak -> first close 30% under -> low -> back at peak)
+peak 19290909 | trigger 19291028 | low 19320601 -84.1% | recovered 19340123 | in recession (began 1 mo before trigger)
+peak 19361118 | trigger 19371018 | low 19380331 -44.5% | recovered 19381110 | in recession (began 4 mo before trigger)
+peak 19400415 | trigger 19411213 | low 19411229 -36.0% | recovered 19421023 | no recession within 24 mo
+peak 19611124 | trigger 19620528 | low 19621023 -37.0% | recovered 19670130 | no recession within 24 mo
+peak 19681129 | trigger 19700130 | low 19700526 -45.0% | recovered 19710406 | in recession (began 0 mo before trigger)
+peak 19730109 | trigger 19731203 | low 19740913 -50.9% | recovered 19761203 | in recession (began 0 mo before trigger)
+peak 19891006 | trigger 19900924 | low 19901031 -33.5% | recovered 19910228 | in recession (began 1 mo before trigger)
+peak 19980422 | trigger 19981008 | low 19981008 -31.9% | recovered 20000914 | no recession within 24 mo
+peak 20061227 | trigger 20080609 | low 20090309 -60.6% | recovered 20120326 | in recession (began 5 mo before trigger)
+peak 20191220 | trigger 20200312 | low 20200323 -43.2% | recovered 20201217 | in recession (began 0 mo before trigger)
+peak 20220114 | trigger 20230502 | low 20230504 -35.8% | recovered 20240723 | no recession within 24 mo
+last day 20260930: -7.7% under its 252-session high
+
+== Banks VW: 12 episodes of a 30%+ fall (peak -> first close 30% under -> low -> back at peak)
+peak 19260820 | trigger 19270502 | low 19270503 -33.3% | recovered 19271213 | in recession (began 6 mo before trigger)
+peak 19290909 | trigger 19291028 | low 19320601 -84.3% | recovered 19340308 | in recession (began 1 mo before trigger)
+peak 19361118 | trigger 19370923 | low 19380331 -54.3% | recovered 19430519 | in recession (began 3 mo before trigger)
+peak 19611124 | trigger 19620528 | low 19661004 -40.4% | recovered 19680408 | no recession within 24 mo
+peak 19681202 | trigger 19700521 | low 19700526 -34.0% | recovered 19710331 | in recession (began 4 mo before trigger)
+peak 19721117 | trigger 19740529 | low 19741004 -53.5% | recovered 19790709 | in recession (began 5 mo before trigger)
+peak 19870817 | trigger 19871026 | low 19871207 -36.1% | recovered 19890517 | no recession within 24 mo
+peak 19891006 | trigger 19900802 | low 19901030 -49.6% | recovered 19910813 | in recession (began 0 mo before trigger)
+peak 19980714 | trigger 19980910 | low 19981008 -34.5% | recovered 20000912 | no recession within 24 mo
+peak 20020517 | trigger 20021007 | low 20021009 -30.2% | recovered 20030714 | no recession within 24 mo
+peak 20070220 | trigger 20080104 | low 20090306 -80.9% | recovered 20161207 | in recession (began 0 mo before trigger)
+peak 20200220 | trigger 20200312 | low 20200323 -45.2% | recovered 20210212 | in recession (began 0 mo before trigger)
+last day 20260930: -9.6% under its 252-session high
+
+== NBER recessions (start | end | 30% fall triggered from 12 mo before start to 6 mo after end)
+1926-11 | 1927-11 | EW:NONE | VW:1927-05
+1929-09 | 1933-03 | EW:1929-10 | VW:1929-10
+1937-06 | 1938-06 | EW:1937-10 | VW:1937-09
+1945-03 | 1945-10 | EW:NONE | VW:NONE
+1948-12 | 1949-10 | EW:NONE | VW:NONE
+1953-08 | 1954-05 | EW:NONE | VW:NONE
+1957-09 | 1958-04 | EW:NONE | VW:NONE
+1960-05 | 1961-02 | EW:NONE | VW:NONE
+1970-01 | 1970-11 | EW:1970-01 | VW:1970-05
+1973-12 | 1975-03 | EW:1973-12 | VW:1974-05
+1980-02 | 1980-07 | EW:NONE | VW:NONE
+1981-08 | 1982-11 | EW:NONE | VW:NONE
+1990-08 | 1991-03 | EW:1990-09 | VW:1990-08
+2001-04 | 2001-11 | EW:NONE | VW:NONE
+2008-01 | 2009-06 | EW:2008-06 | VW:2008-01
+2020-03 | 2020-04 | EW:2020-03 | VW:2020-03
