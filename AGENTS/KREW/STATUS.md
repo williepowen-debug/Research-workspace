@@ -1,6 +1,6 @@
 # KREW STATUS
 
-**Last Updated: 2026-12-02 22:42 ET (`date`) — Q2 run on Will's word in this window (TOO FEW TO SAY); SET 2 from PROME (Will 22:37 ET) next, run unattended (Will away from 22:40 ET, per PROME). Previous: 22:31 ET closeout.**
+**Last Updated: 2026-12-02 23:01 ET (`date`) — Q2 run (Will's word, this window); SET 2 (PROME, Will 22:37 ET) built and committed, run unattended (Will away from 22:40 ET): 2A literature, 2B options volume and open interest, 2C relationships. Previous: 22:31 ET closeout.**
 
 ## Current judgment (2026-12-02, KREW's own)
 
@@ -31,6 +31,9 @@
 
 **SET 2C, relationships to other names (`collection/studies/2026-12-02_SET2C/`, `..._Q7_kre-qqq-rerun/`; definitions a12af1b1f7 before results):** (Q4) the 167 holdings move with KRE (median beta 0.94, correlation 0.86); the 63-session fall is broad (156 of 167 down); no holding leads KRE's breaks of a prior low more often than chance (SEEN). (Q5) KRE moves the same day with JPM, BAC, WFC, C, USB, PNC, COF, FITB, KEY (basket correlation 0.90 to 0.95) and does not lag them: all TESTED, NO EDGE. (Q6) standing co-movers: the high-yield spread (−0.54, 12 of 12 years) and small-cap value (+0.87, 12 of 12); **the 2-year yield link has flipped: positive every year 2015–2021, negative in 2026 (−0.16)** (REGIME-BOUND), a second series for the rates-first read. (Q7) HENRY's KRE/QQQ study re-run to 12/02: episodes and warning table unchanged; **KRE–QQQ 20-day correlation +0.71 (−0.24 on 10/22), the lockstep the nine joint declines started from**, though KRE has already fallen; no warning read beats chance. Readings REL-KRW-023 to -026.
 
+**SET 2A, literature (`collection/literature/`; 42 sources, 7 read in full, the rest skimmed or abstract-only, all reported-only):** supports reading short interest above 100% as plumbing (OBS-KRW-008), but the *change* in short interest carried a forecast in industry ETFs (higher returns in calm periods, bearish in 2007–08), which KREW has not tested. Flows are expected to predict a reversal across many ETFs; P-01's single-fund null does not test that claim. A KRE split from large banks is the signature of a regional-only shock (Fed note on NYCB 2024), so re-coupling (P-02) means no such shock is showing, not that banks are healthy. Rate sensitivity is regime-bound (banks no more rate-sensitive than the market before 2008). Nine measures it says KREW lacks are in the file.
+**SET 2B, options (`collection/options/`; run 1 of 2 before routine.py; volume and open interest only, not flow):** 12/02 put/call volume 2.22 (73rd percentile of two years, OCC); last 20 sessions median 3.70 vs 1.41 two-year; total volume ordinary. The largest put lines sit at the support zone and expire 12/18, the rebalance day (Dec 69P 66,445; Dec 68P 33,609); the Jan 62P (82,309) sits at the 2026 low. OBS-KRW-017, -018.
+
 ## Patterns forming
 
 | ID | Pattern | First seen | Count | Rows | Forward view |
@@ -45,6 +48,7 @@
 | `wrapper-flows` | Is KRE's wrapper shrinking together with price (an exit) or swinging two ways? | Shares down more than 10% over 21 sessions with NAV down and KBWB also falling | 11/20 drop refilled by 11/24; shares +1.8% since 10/30 | next session |
 | `recoupling` | Is KRE trading as ordinary bank beta again, or does the summer decoupling return? | 21-session KRE–KBWB correlation back under 0.75 | 0.906 on 12/01 | 2026-12-31 |
 | `rates-sensitivity` | Does KRE keep lagging the market when the 10Y rises? | 10Y over about 5.10 with KRE closing under $68.32 | KRE fell less than SPY on yield-down days | after payrolls 12/04 |
+| `positioning` | Is KRE's hedging demand (short interest, put volume, put open interest) rising or easing? | Put/call volume 20-session median staying above 3 into 12/18 with price under 68.32 | 12/02 ratio 2.22, down from the 20-session median 3.70 | 2026-12-18 |
 | `fund-and-index-events` | Does anything change the fund or its index (rebalance, membership, distribution, creation unit)? | An announced constituent or methodology change; a distribution date | rebalance Fri 12/18 verified (prospectus rule); distribution expected Mon 12/21, not announced; names changing unknown | 2026-12-18 |
 
 ## Open asks
@@ -56,6 +60,8 @@
 | Will | FINRA daily short-volume history | 2026-12-02 | DONE: Will in this window 22:27 ET, "yes, use curl for the FINRA files"; one year pulled sequentially by plain curl, trading days only (the CDN answers 403 for a missing holiday file), KRE rows kept, `collection/2026-12-02_regsho-daily/` |
 | PROME | Pull 167 constituent price histories for a participation measure | 2026-12-02 | DONE: PROME approved it in the SET 1 packet (21:36 ET); pulled sequentially, once, 170 of 171 tickers (STEL returned nothing), saved in `collection/relationships/2026-12-02/constituents/` |
 | REGINALD | FYI, no answer owed: Yahoo `totalAssets` is the 10/30 figure, so `kre_float.py`'s share count mixes vintages; first brief written | 2026-12-02 (packet) | SENT |
+| TERRY | Tradeability read on SET 2 findings (view unchanged) | 2026-12-02 23:01 ET (packet) | SENT |
+| HENRY | FYI: KRE/QQQ transition signature re-run to 12/02 | 2026-12-02 22:48 ET (packet) | SENT, no answer owed |
 | PROME | Register KREW's boot reads in `PROME/registry/READS.tsv`; theme list | 2026-12-02 (delivery packet) | SENT |
 
 Seam asks to REGINALD, TERRY and HENRY: all answered 2026-12-02 and checked against the charter this session; no mismatch (detail in the delivery packet).
@@ -68,9 +74,9 @@ Seam asks to REGINALD, TERRY and HENRY: all answered 2026-12-02 and checked agai
 
 Payrolls Fri 12/04 (10Y reaction, KRE on a yield-up day); FOMC 12/09; index rebalance Fri 12/18 (verified from the prospectus rule; same day as quarterly options expiry) and secondary reweighting Tue 12/29; KRE's December distribution expected Mon 12/21 (pattern, not announced); FINRA 11/28 short interest (publishes about 12/09). Proof test: `PROME/DOCKET.tsv` line 1385, 2027-01-04.
 
-## BOTTOM LINE — 2026-12-02
+## BOTTOM LINE — 2026-12-02 (late)
 
-- **WORK:** first session, tranche A and SET 1: refresh, six datasets with fleet index (`collection/DATA_MAP.md`), 13 observations, 7 chart markings with a written marking test, 2 charts, 15 relationship readings, Q1 run (TOO FEW TO SAY); first view for TERRY and brief for REGINALD; charter now carries THE PROGRAM, the WALTER route, the file-arrival line and routine.py; routine.py (self-test 9/9) run once, REL-KRW-016 to -022 as of 12/02; FINRA daily short volume, one year; WALTER sweep indexed, Fifth Third not a KRE holding (OBS-KRW-014, WALTER correction 046).
-- **CHECKS:** corrections rc 0 after NO-OP receipt COR-20261202-05; ledger staleness rc 0; read cap rc 0 (heuristic perimeter: no READS.tsv rows yet); no OPEN prediction rows.
-- **DELIVERY:** packets to PROME (first session, tranche A, SET 1, charter changes), TERRY (first view), REGINALD (brief); REGINALD and TERRY handovers indexed.
-- **OPEN:** READS registration (PROME); REGINALD's boot read of the brief (after PROME's check, DOCKET 12/04); next session runs THE PROGRAM's routine with `collection/scripts/routine.py` (first test of the 7 markings against new closes); Q2 run 12/02 (TOO FEW TO SAY), Q3 open; SET 2 (PROME, Will 22:37 ET) in progress.
+- **WORK:** Q2 run (TOO FEW TO SAY). SET 2 all committed: 2A literature (42 sources, 7 full), 2B options volume and open interest with two years of OCC history (run 1 of 2), 2C Q4–Q7 relationships (2-year yield link flipped; KRE–QQQ in lockstep; no single name leads). Earlier this evening: first session, tranche A, SET 1, routine.py, FINRA short volume.
+- **CHECKS:** boot checks clean (corrections rc 0, staleness rc 0, read cap rc 0 on the heuristic perimeter); Q2 participation cross-checked against two recorded counts; 2B figures recomputed from the saved sources; 2A one citation verified at its source.
+- **DELIVERY:** SET 2 packet to PROME; TERRY (tradeability read), HENRY (FYI) packets; WALTER bookmarks filed.
+- **OPEN:** 2B second hand run (12/03) before routine.py; Fri 12/04 confirms or voids the 11/20 pivot for Q2; READS registration (PROME); REGINALD's boot read of the brief; Q3 and the literature's untested measures (short-interest change, rebalance window) as candidate next questions.
