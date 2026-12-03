@@ -1,0 +1,28 @@
+Q9 run. ^NDX 1985-10-01..2026-12-02 (Yahoo, A1); eligible 1987+ ex 1999-2003, trailing 252-session return required
+
+BASE: 722 days, 75 episodes
+  days    : 21s median  +2.1% up  65% | 63s median  +8.4% up  83% | further 10% fall  15%
+  episodes: 21s median  +2.8% up  65% | 63s median  +9.4% up  83% | further 10% fall  15%
+
+POS12: 642 days, 71 episodes
+  days    : 21s median  +1.8% up  64% | 63s median  +8.8% up  85% | further 10% fall  14%
+  episodes: 21s median  +2.2% up  63% | 63s median  +9.4% up  83% | further 10% fall  15%
+
+NEG12: 80 days, 10 episodes
+  days    : 21s median  +3.3% up  75% | 63s median  +6.3% up  64% | further 10% fall  18%
+  episodes: 21s median  +4.1% up  80% | 63s median  +8.7% up  70% | further 10% fall  20%
+
+DRIFT: 8737 days, 417 episodes
+  days    : 21s median  +1.7% up  64% | 63s median  +4.8% up  72% | further 10% fall  19%
+  episodes: 21s median  +1.8% up  64% | 63s median  +5.1% up  72% | further 10% fall  18%
+
+Finer bins of trailing 12-month return, BASE days (description):
+  <= -10%   : none
+  -10% to 0 :   80 days,  10 episodes | 63s median days  +6.3% (ep  +8.7%), up  64% | f10 days  18% ep  20% (ep f10 added after the first run, description) | episode years [1988, 1990, 1991, 1994, 2015, 2016, 2019]
+  0 to +10% :  241 days,  33 episodes | 63s median days  +9.5% (ep  +8.9%), up  85% | f10 days  25% ep  21% (ep f10 added after the first run, description) | episode years [1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1996, 2015, 2016, 2018, 2019, 2020, 2022, 2023, 2025]
+  > +10%    :  401 days,  54 episodes | 63s median days  +8.0% (ep  +9.9%), up  85% | f10 days   8% ep  17% (ep f10 added after the first run, description) | episode years [1987, 1989, 1990, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2014, 2015, 2018, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+
+Pre-stated reading: 63s median (days) POS12 +8.8% minus NEG12 +6.3% = +2.6 pts (need >= 5.0); episodes 71 vs 10 (need >= 8); today's arm (POS12) vs BASE +8.4%: +0.4 pts (need >= 2.5, same side: False) => TESTED, NO EDGE
+  episodes' medians (description): POS12 +9.4% vs NEG12 +8.7%
+
+Today (2026-12-02): ^NDX trailing 252-session return +7.99%, dd -12.4%
