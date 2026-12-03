@@ -185,6 +185,8 @@ flowchart LR
     WALTER -->|routed signals| BRENT
     WALTER -->|routed signals| LIQUID
     WALTER -->|routed signals| NEXUS
+    WALTER -->|INFO only: items about the KRE fund itself| KREW
+    WALTER -->|INFO only: items about QQQ or the Nasdaq-100 itself| QUBE
 
     LABOR --> NEXUS
     CARL --> NEXUS
