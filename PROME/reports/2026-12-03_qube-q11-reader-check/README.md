@@ -23,3 +23,7 @@
 
 ## Limits of this check
 One vendor (the same Yahoo files QUBE used); the beta strip in E is crude (0.3, not estimated); nothing here was pre-registered; checks B, C, E and F were chosen by PROME after reading QUBE's episode list, which is itself a form of looking.
+
+## Addendum: QUBE acted, and its holdout (Q12) replicates
+
+Added 2026-12-03 12:54 ET (`date`). QUBE added this check beside Q11, sent TERRY the correction (f3f41cd09e) and ran the holdout on ^NDX 1986 to 2007 with one label per rebound (definition c133f09e5e before the run; result c0109aa2ec). PROME replicated the counts with its own code (`q12_replication.py`): excluding 1999 to 2003, YOUNG 7 of 14 against OLDER 6 of 18, Fisher p 0.473; all years 24 of 35 against 13 of 32, p 0.028. VERIFIED. QUBE reads it as passing its bar by 1.7 points and as mostly absent at 10 to 15 percent under the high (3 of 7 against 4 of 11; that split was not pre-stated). PROME agrees with that reading: no reliable extra warning at the present depth, nothing enters the instrument view.
