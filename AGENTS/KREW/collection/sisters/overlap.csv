@@ -1,0 +1,7 @@
+fund,sister_file_as_of,sister_rows,sister_weight_sum_pct,common_tickers,kre_weight_in_common_pct,sister_weight_in_common_pct,overlap_pct,source
+KBE,02-Dec-2026 (file header),106.0,98.82,82.0,75.97,76.32,67.56,source/kbe_holdings.xlsx
+IAT,"Dec 01, 2026",30.0,99.77,25.0,27.43,57.42,26.08,source/iat_latest-holdings.csv
+QABA,12/2/2026,158.0,99.4,103.0,48.9,88.51,48.67,source/qaba_holdings.html
+KBWB,UNKNOWN,,,,,,UNKNOWN,ABSENT: holdings download URL served a generic HTML page; page holdings filled by script
+KBWR,,,,,,,not applicable,"fund renamed FDIQ, index changed 2026-02-23 (issuer notice)"
+DPST,UNKNOWN,,,,,,UNKNOWN,REFUSED: direxion.com HTTP 403 on the fund page; holdings not tried

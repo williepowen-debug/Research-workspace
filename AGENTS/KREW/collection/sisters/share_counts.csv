@@ -1,0 +1,8 @@
+fund,shares_2026_11_13,shares_2026_11_24,change_shares,change_pct,source
+KRE,64402585.0,59002585.0,-5400000.0,-8.38,State Street NAV history workbook
+KBE,23902118.0,21652118.0,-2250000.0,-9.41,State Street NAV history workbook
+IAT,,,,UNKNOWN,"iShares publishes current shares only (page 10,800,000 as of Dec 02, 2026; holdings file 10,750,000 as of Dec 01, 2026); no dated history found in the files read"
+KBWB,,,,UNKNOWN,not in the static Invesco page; no dated history read
+KBWR,,,,UNKNOWN,not applicable (renamed FDIQ)
+QABA,,,,UNKNOWN,not in the First Trust pages read
+DPST,,,,UNKNOWN,site REFUSED (HTTP 403)

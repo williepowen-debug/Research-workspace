@@ -1,0 +1,8 @@
+fund,issuer,index,weighting,holdings,holdings_basis,as_of,source,read_at
+KRE,State Street,S&P Regional Banks Select Industry Index,modified equal weighted,167,"fund page, Number of Holdings",Dec 02 2026,source/kre_page.html,2026-12-03 09:31:12 EST
+KBE,State Street,S&P Banks Select Industry Index,modified equal weighted,107,"fund page, Number of Holdings",Dec 02 2026,source/kbe_page.html,2026-12-03 09:31:13 EST
+IAT,iShares,Dow Jones U.S. Select Regional Banks Index,UNKNOWN (not stated in the static page),30,"fund page, Number of Holdings","Dec 02, 2026",source/iat_page.html,2026-12-03 09:31:18 EST
+KBWB,Invesco,KBW Nasdaq Bank Index,modified-market capitalization-weighted,"UNKNOWN (field label only; value filled by script, ABSENT from static page)",,,source/kbwb_page.html,2026-12-03 09:31:21 EST
+KBWR,Invesco,"NO LONGER A BANK FUND: Effective February 23, 2026, the Invesco KBW Regional Banking ETF was renamed to The Invesco Bloomberg Financial Data Providers ETF. As a result, the fund’s ticker changed to FDIQ . The Underlying index also changed from the KBW Nasdaq Regional Banking Index to the Bloomberg Financial Data Providers Index.",not applicable,not applicable,,2026-02-23 (issuer notice),source/kbwr_page.html,2026-12-03 09:31:27 EST
+QABA,First Trust,Nasdaq OMX® ABA Community Bank(TM) Index,market capitalization-weighted,158,"fund page, Number of Holdings (excluding cash)",12/2/2026,source/qaba_page.html,2026-12-03 09:31:32 EST
+DPST,Direxion,"UNKNOWN (site REFUSED, HTTP 403)",UNKNOWN,UNKNOWN,,,source/dpst_page.html (the 403 body),2026-12-03 09:31:37 EST

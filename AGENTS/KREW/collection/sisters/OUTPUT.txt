@@ -1,0 +1,97 @@
+== 1. Construction (issuer fund pages, read 2026-12-03)
+fund                                                                                                                                                                                                                                                                                                                                      index                               weighting                                                                    holdings                      as_of
+ KRE                                                                                                                                                                                                                                                                                                   S&P Regional Banks Select Industry Index                 modified equal weighted                                                                         167                Dec 02 2026
+ KBE                                                                                                                                                                                                                                                                                                            S&P Banks Select Industry Index                 modified equal weighted                                                                         107                Dec 02 2026
+ IAT                                                                                                                                                                                                                                                                                                 Dow Jones U.S. Select Regional Banks Index UNKNOWN (not stated in the static page)                                                                          30               Dec 02, 2026
+KBWB                                                                                                                                                                                                                                                                                                                      KBW Nasdaq Bank Index modified-market capitalization-weighted UNKNOWN (field label only; value filled by script, ABSENT from static page)                           
+KBWR NO LONGER A BANK FUND: Effective February 23, 2026, the Invesco KBW Regional Banking ETF was renamed to The Invesco Bloomberg Financial Data Providers ETF. As a result, the fund’s ticker changed to FDIQ . The Underlying index also changed from the KBW Nasdaq Regional Banking Index to the Bloomberg Financial Data Providers Index.                          not applicable                                                              not applicable 2026-02-23 (issuer notice)
+QABA                                                                                                                                                                                                                                                                                                   Nasdaq OMX® ABA Community Bank(TM) Index          market capitalization-weighted                                                                         158                  12/2/2026
+DPST                                                                                                                                                                                                                                                                                                           UNKNOWN (site REFUSED, HTTP 403)                                 UNKNOWN                                                                     UNKNOWN                           
+
+== 2. Overlap with KRE by weight (KRE file as of 02-Dec-2026; KRE rows 166 , weight sum 99.18 %)
+fund         sister_file_as_of  sister_rows  sister_weight_sum_pct  common_tickers  kre_weight_in_common_pct  sister_weight_in_common_pct    overlap_pct
+ KBE 02-Dec-2026 (file header)        106.0                  98.82            82.0                     75.97                        76.32          67.56
+ IAT              Dec 01, 2026         30.0                  99.77            25.0                     27.43                        57.42          26.08
+QABA                 12/2/2026        158.0                  99.40           103.0                     48.90                        88.51          48.67
+KBWB                   UNKNOWN          NaN                    NaN             NaN                       NaN                          NaN        UNKNOWN
+KBWR                                    NaN                    NaN             NaN                       NaN                          NaN not applicable
+DPST                   UNKNOWN          NaN                    NaN             NaN                       NaN                          NaN        UNKNOWN
+
+== 3. Total return (%, Yahoo daily closes plus dividends) over N sessions to the 2026-12-02 close; rel = fund minus KRE, points
+fund   tr_21  rel_21   tr_63  rel_63  tr_252 rel_252
+ KRE   -7.16     0.0   -7.27     0.0   10.03     0.0
+ KBE   -6.07    1.09   -7.08    0.19    8.66   -1.37
+ IAT   -5.98    1.18    -7.3   -0.03   12.56    2.53
+KBWB   -4.85    2.31   -10.9   -3.63    9.96   -0.07
+KBWR UNKNOWN UNKNOWN UNKNOWN UNKNOWN UNKNOWN UNKNOWN
+QABA   -6.67    0.49   -5.57     1.7   14.88    4.85
+DPST  -21.35  -14.19  -23.89  -16.62     7.8   -2.23
+   start closes: {'start_close_21': datetime.date(2026, 11, 2), 'start_close_63': datetime.date(2026, 9, 2), 'start_close_252': datetime.date(2025, 12, 1)} | KBWR: Yahoo returned no data (ticker changed to FDIQ 2026-02-23)
+
+== 4. Shares outstanding, 2026-11-13 to 2026-11-24 (issuer NAV-history workbooks)
+fund  shares_2026_11_13  shares_2026_11_24  change_shares change_pct                                                                                                                                                            source
+ KRE         64402585.0         59002585.0     -5400000.0      -8.38                                                                                                                                 State Street NAV history workbook
+ KBE         23902118.0         21652118.0     -2250000.0      -9.41                                                                                                                                 State Street NAV history workbook
+ IAT                NaN                NaN            NaN    UNKNOWN iShares publishes current shares only (page 10,800,000 as of Dec 02, 2026; holdings file 10,750,000 as of Dec 01, 2026); no dated history found in the files read
+KBWB                NaN                NaN            NaN    UNKNOWN                                                                                                             not in the static Invesco page; no dated history read
+KBWR                NaN                NaN            NaN    UNKNOWN                                                                                                                                     not applicable (renamed FDIQ)
+QABA                NaN                NaN            NaN    UNKNOWN                                                                                                                                 not in the First Trust pages read
+DPST                NaN                NaN            NaN    UNKNOWN                                                                                                                                           site REFUSED (HTTP 403)
+
+== 5. Graded test: KRE minus KBWB total return, High_Date to Trigger_Date; outcome = ledger Fwd63_Trig (KRE, unadjusted close)
+excluded: [('EP-KRW-28', 'no KBWB close on High_Date 2011-10-27 (first KBWB close 2011-11-01)'), ('EP-KRW-64', 'open episode')]
+       EP  High_Date Trigger_Date   Low_Date       Class  KRE_tr_high_to_trig  KBWB_tr_high_to_trig  gap_trig  gap_low_hindsight  Fwd63_Trig
+EP-KRW-29 2012-03-19   2012-05-18 2012-06-04       MIXED               -10.03                -13.57      3.54               3.21        6.38
+EP-KRW-30 2012-09-14   2012-11-13 2012-11-15       MIXED               -10.48                 -7.21     -3.27              -3.19       15.02
+EP-KRW-31 2014-01-22   2014-02-03 2014-02-03       MIXED               -10.52                 -8.35     -2.17              -2.17        3.80
+EP-KRW-32 2014-03-20   2014-05-06 2014-05-16    BANK-LED               -11.03                 -7.84     -3.19              -3.79        0.16
+EP-KRW-33 2014-07-03   2014-10-09 2014-10-15       MIXED               -10.10                 -2.55     -7.55              -4.27        3.37
+EP-KRW-34 2014-12-29   2015-01-14 2015-01-15    BANK-LED               -10.20                -10.12     -0.07               0.41       12.84
+EP-KRW-35 2015-06-23   2015-08-24 2015-08-25 MARKET-WIDE               -13.22                -13.18     -0.05              -0.37       14.53
+EP-KRW-36 2015-11-06   2016-01-04 2016-02-11 MARKET-WIDE               -10.47                 -6.59     -3.88              -2.03       -9.73
+EP-KRW-37 2016-06-02   2016-06-24 2016-06-27    BANK-LED                -9.90                -10.87      0.97               0.51       12.22
+EP-KRW-38 2017-03-01   2017-03-21 2017-09-07    BANK-LED               -10.88                 -8.77     -2.11              -6.98        3.05
+EP-KRW-39 2018-06-08   2018-10-01 2018-12-24 MARKET-WIDE                -9.76                 -3.93     -5.83              -6.03      -19.14
+EP-KRW-40 2019-02-20   2019-03-22 2019-03-22    BANK-LED               -13.24                 -8.82     -4.42              -4.42        5.40
+EP-KRW-41 2019-05-03   2019-05-31 2019-05-31       MIXED               -11.33                -10.37     -0.96              -0.96       -0.44
+EP-KRW-42 2019-07-30   2019-08-14 2019-08-27    BANK-LED               -11.53                -12.13      0.60              -0.73       15.48
+EP-KRW-43 2019-12-17   2020-02-25 2020-03-12 MARKET-WIDE               -11.90                -12.33      0.43               0.28      -26.96
+EP-KRW-44 2020-03-13   2020-03-16 2020-03-23 MARKET-WIDE               -13.66                -15.91      2.25              -0.24       22.98
+EP-KRW-45 2020-03-26   2020-04-01 2020-04-03    BANK-LED               -11.52                -12.69      1.17              -0.56       20.70
+EP-KRW-46 2020-04-09   2020-04-15 2020-04-16    BANK-LED               -13.43                -11.31     -2.12              -2.43       16.63
+EP-KRW-47 2020-04-29   2020-05-05 2020-05-13    BANK-LED               -11.20                -10.58     -0.62              -2.35        5.64
+EP-KRW-48 2020-06-08   2020-06-11 2020-07-09    BANK-LED               -17.41                -16.30     -1.11              -2.99       -1.92
+EP-KRW-49 2020-08-11   2020-09-21 2020-09-23    BANK-LED               -12.95                 -7.99     -4.96              -4.58       42.52
+EP-KRW-50 2021-06-01   2021-06-18 2021-07-19    BANK-LED               -10.75                -11.55      0.80              -2.45        0.28
+EP-KRW-51 2021-11-23   2021-12-20 2021-12-20    BANK-LED               -10.93                 -9.90     -1.03              -1.03        8.29
+EP-KRW-52 2022-01-14   2022-01-27 2022-07-14 MARKET-WIDE               -10.35                 -9.56     -0.79               5.20       -9.60
+EP-KRW-53 2022-08-16   2022-09-06 2022-09-30 MARKET-WIDE               -11.34                 -9.83     -1.50               3.14       -0.03
+EP-KRW-54 2022-11-10   2022-12-14 2022-12-19    BANK-LED               -10.67                 -7.61     -3.06              -2.54      -25.74
+EP-KRW-55 2023-02-07   2023-03-07 2023-05-04    BANK-LED               -10.48                 -8.83     -1.65              -6.95      -25.59
+EP-KRW-56 2023-06-07   2023-06-23 2023-06-23    BANK-LED               -10.39                 -6.34     -4.06              -4.06        3.99
+EP-KRW-57 2023-08-07   2023-08-22 2023-10-25       MIXED               -11.95                -10.36     -1.58              -2.71        4.59
+EP-KRW-58 2023-12-14   2024-02-01 2024-04-16    BANK-LED                -9.79                 -2.24     -7.56             -14.80        1.81
+EP-KRW-59 2024-07-26   2024-08-05 2024-08-07    BANK-LED               -11.62                -10.07     -1.55              -2.51       12.02
+EP-KRW-60 2024-11-25   2024-12-18 2025-01-10    BANK-LED               -12.54                 -9.97     -2.57              -5.82       -3.04
+EP-KRW-61 2025-02-06   2025-03-05 2025-04-08 MARKET-WIDE               -10.37                 -9.43     -0.94               0.44       -3.53
+EP-KRW-62 2025-09-18   2025-10-16 2025-10-16    BANK-LED               -11.59                 -6.80     -4.79              -4.79       16.70
+EP-KRW-63 2026-02-06   2026-03-06 2026-03-18    BANK-LED               -11.84                -12.70      0.86               0.53        8.10
+                                         0                                                         1
+split                             gap_trig                                         gap_low_hindsight
+n_pos                                    8                                                         8
+n_neg                                   27                                                        27
+n_zero                                   0                                                         0
+median_pos                           10.16                                                      3.18
+median_neg                            3.37                                                      3.99
+diff_pts                              6.79                                                     -0.82
+mean_pos                               7.4                                                     -0.07
+mean_neg                              2.65                                                      4.87
+share_up_pos                          87.5                                                      50.0
+share_up_neg                          63.0                                                      74.1
+grade                  TESTED, INFORMATIVE  HINDSIGHT, NOT GRADED (rule would read: TESTED, NO EDGE)
+drift_median_all_days                 2.32                                                      2.32
+drift_mean_all_days                   2.73                                                      2.73
+drift_n_days                          3736                                                      3736
+drop-one check (descriptive): difference ranges 4.73 to 8.85 points; dropping any of the 8 gap>0 episodes leaves 7, under the 8 minimum
+gap>0 episodes by year: {'2012': 1, '2016': 1, '2019': 2, '2020': 2, '2021': 1, '2026': 1} | |gap| under 1 point in 5 of them
+readings tested: 1 graded (trigger gap, split at 0); 1 hindsight companion, not graded.

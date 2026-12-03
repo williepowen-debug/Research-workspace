@@ -1,0 +1,16 @@
+read_at	site	fund	kind	url	http	content_type	bytes	verdict
+2026-12-03 09:31:12 EST	ssga	KRE	page	https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-regional-banking-etf-kre	200	text/html;charset=utf-8	233377	OK
+2026-12-03 09:31:13 EST	ssga	KBE	page	https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-bank-etf-kbe	200	text/html;charset=utf-8	235225	OK
+2026-12-03 09:31:15 EST	ssga	KBE	holdings	https://www.ssga.com/library-content/products/fund-data/etfs/us/holdings-daily-us-en-kbe.xlsx	200	application/vnd.openxmlformats-officedocument.spreadsheetml.sheet	25414	OK
+2026-12-03 09:31:16 EST	ssga	KBE	navhist	https://www.ssga.com/library-content/products/fund-data/etfs/us/navhist-us-en-kbe.xlsx	200	application/vnd.openxmlformats-officedocument.spreadsheetml.sheet	253056	OK
+2026-12-03 09:31:18 EST	ishares	IAT	page	https://www.ishares.com/us/products/239521/ishares-us-regional-banks-etf	200	text/html;charset=UTF-8	1825773	OK
+2026-12-03 09:31:19 EST	ishares	IAT	holdings	https://www.ishares.com/us/products/239521/ishares-us-regional-banks-etf/1467271812596.ajax?fileType=csv&fileName=IAT_holdings&dataType=fund	200	text/csv;charset=UTF-8	1527136	OK
+2026-12-03 09:31:21 EST	invesco	KBWB	page	https://www.invesco.com/us/financial-products/etfs/product-detail?audienceType=Investor&ticker=KBWB	200	text/html;charset=utf-8	624055	OK
+2026-12-03 09:31:25 EST	invesco	KBWB	holdings	https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=KBWB	200	text/html;charset=utf-8	441123	OK
+2026-12-03 09:31:27 EST	invesco	KBWR	page	https://www.invesco.com/us/financial-products/etfs/product-detail?audienceType=Investor&ticker=KBWR	200	text/html;charset=utf-8	627367	OK
+2026-12-03 09:31:30 EST	invesco	KBWR	holdings	https://www.invesco.com/us/financial-products/etfs/holdings/main/holdings/0?audienceType=Investor&action=download&ticker=KBWR	200	text/html;charset=utf-8	441123	OK
+2026-12-03 09:31:32 EST	ftportfolios	QABA	page	https://www.ftportfolios.com/Retail/Etf/EtfSummary.aspx?Ticker=QABA	200	text/html; charset=utf-8	1908261	OK
+2026-12-03 09:31:35 EST	ftportfolios	QABA	holdings	https://www.ftportfolios.com/Retail/Etf/EtfHoldings.aspx?Ticker=QABA	200	text/html; charset=utf-8	501307	OK
+2026-12-03 09:31:37 EST	direxion	DPST	page	https://www.direxion.com/product/daily-regional-banks-bull-3x-shares	403	text/html; charset=UTF-8	5525	REFUSED http 403
+2026-12-03 09:31:38 EST	direxion	DPST	holdings	https://www.direxion.com/holdings/DPST.csv				NOT TRIED (site refused earlier: REFUSED http 403)
+2026-12-03 09:32:51 EST	ishares	IAT	holdings-published-link	https://www.ishares.com/us/products/239521/ishares-u-s-regional-banks-etf/latest-holdings.csv	200	text/plain; charset=utf-8	9979	OK
