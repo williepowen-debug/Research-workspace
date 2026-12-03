@@ -1,0 +1,18 @@
+payroll rows in the date file 143; inside the window with a QQQ return 142; weekday counts {'Friday': 131, 'Thursday': 5, 'Monday': 4, 'Tuesday': 1, 'Wednesday': 1}
+
+1. Reproduction (QUBE's definitions)
+QQQ payroll days vs no-event days: class n 142, median abs 1.05% | comparison n 2456, median abs 0.66% | ratio 1.60 | perm p 0.0000
+   share up: payroll 57%, baseline 55%; mean abs: payroll 1.15%, baseline 0.94%
+
+2. Reader's counterexamples
+a. Friday placebo: payroll FRIDAYS vs no-event Fridays: class n 131, median abs 1.08% | comparison n 377, median abs 0.62% | ratio 1.73 | perm p 0.0000
+b. early-month placebo: payroll days vs no-event days dated 1st to 10th: class n 142, median abs 1.05% | comparison n 778, median abs 0.70% | ratio 1.50 | perm p 0.0000
+c. volatility-scaled (abs move over the prior 21-session median abs move): payroll median 1.32, baseline median 0.95, perm p 0.0008
+d. sub-period 2015 to 2019: class n 60, median abs 0.85% | comparison n 1032, median abs 0.48% | ratio 1.77 | perm p 0.0010
+d. sub-period 2020 to 2022: class n 36, median abs 1.18% | comparison n 615, median abs 0.95% | ratio 1.23 | perm p 0.1290
+d. sub-period 2023 to 2026: class n 46, median abs 1.18% | comparison n 809, median abs 0.68% | ratio 1.73 | perm p 0.0008
+e. payroll days without their three largest moves: class n 139, median abs 1.02% | comparison n 2456, median abs 0.66% | ratio 1.55 | perm p 0.0000
+f. SPY, same days: class n 142, median abs 0.66% | comparison n 2456, median abs 0.48% | ratio 1.39 | perm p 0.0018
+g. the session after payrolls (no-event ones only): class n 142, median abs 0.65% | comparison n 2456, median abs 0.66% | ratio 0.99 | perm p 0.5488
+h. payroll-day abs move quartiles: 25% 0.39, 50% 1.05, 75% 1.57; share of payroll days over 1%: 52% vs baseline 34%; over 2%: 12% vs 11%
+i. the last 12 payroll days: median abs 1.10%, up 9 of 12; dates and moves: 2025-12-16 +0.20, 2026-01-09 +1.00, 2026-02-11 +0.27, 2026-03-06 -1.50, 2026-04-06 +0.60, 2026-05-08 +2.34, 2026-06-05 -4.80, 2026-07-02 -1.73, 2026-08-07 +1.17, 2026-09-04 +0.18, 2026-10-02 +1.02, 2026-11-06 +1.40
