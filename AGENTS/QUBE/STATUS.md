@@ -1,6 +1,6 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-03 09:54 EST — 12/03 morning session (Will's window, from 09:11 ET): options hand run 2 and positioning run 2 pre-open; SET 4 (PROME packet, Will's order 09:13 ET) COMPLETE, 4A–4I delivered in three packets; `FACT_SHEET.md` written. WQ-820 ruled A (09:32 ET). Judgment unchanged; P4's inside-Nasdaq breadth leg flagged (OBS-QUB-037).**
+**Last Updated: 2026-12-03 09:57 EST — closeout on Will's word (relayed by PROME 09:56 ET; move to the desktop) of the 12/03 morning session (Will's window, from 09:11 ET): charter routine step (4) added (WQ-821, Will's "go" 09:55 ET); options hand run 2 and positioning run 2 pre-open; SET 4 (PROME packet, Will's order 09:13 ET) COMPLETE, 4A–4I delivered in three packets; `FACT_SHEET.md` written. WQ-820 ruled A (09:32 ET). Judgment unchanged; P4's inside-Nasdaq breadth leg flagged (OBS-QUB-037).**
 
 ## Current judgment
 
@@ -87,7 +87,7 @@ Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUE
 
 ## Next trigger
 
-**Today (12/03):** after the close: `routine.py` (first test of the 13 markings against a post-drawing close), OCC daily volume again (WQ-820 A), options snapshot after the close (pre-open snapshots are OI-only: the vendor volume field resets), positioning re-run. 4C and 4I to finish. From Mon 12/07: re-run `collection/intraday/` section 4 (daily open/close meaning) beside the daily-bar check. From Mon 12/07, check that the routine's daily bar is the 16:00 regular-session close, not an overnight-inclusive bar (3D). Payrolls Fri 12/04 is the event class that moves QQQ most (3B).
+**Next session carry (from the 12/03 closeout):** after the 12/03 close (or, if missed, log the gap and run after OCC's 12/04 pre-open post): `routine.py` (first test of the 13 markings against a post-drawing close) and routine step (4), the options snapshot (pre-open snapshots are OI-only: the vendor volume field resets); OCC daily volume (WQ-820 A); positioning re-run. Resolve the QQEW/QQQE disagreement (OBS-QUB-037) before P4's breadth leg is used again. Grades: 4A on Fri 12/11 (announcement) and Tue 12/22 (PROME DOCKET). ⚠️ 4C's raw 13F filings sit in a scratchpad a reboot clears (`collection/holders/pull.py` rebuilds them). From Mon 12/07: re-run `collection/intraday/` section 4 (daily open/close meaning) beside the daily-bar check. From Mon 12/07, check that the routine's daily bar is the 16:00 regular-session close, not an overnight-inclusive bar (3D). Payrolls Fri 12/04 is the event class that moves QQQ most (3B).
 
 **Next session:** the routine is now in the charter (§ THE PROGRAM). Run `collection/scripts/routine.py` first (DATA_MAP). Dated items: markings are tested only against closes AFTER their Date_Drawn (2026-12-02), so 12/02 counts for none (an earlier note here said CM-QUB-004 was MET on 12/02: wrong, corrected 2026-12-02 22:25 ET); Q3 is the question to advance (saved data). Read HENRY's answer if it has landed. Then as dated QUBE studies before quoting, two TERRY findings handed over 2026-12-02 (`inbox/processed/2026-12-02_from-TERRY_qqq-research-handover.md`): the panic-bounce base rate (11/20; no script saved, method in the note) and the QQQ −5%-day study (11/05). They point opposite ways at +10/+20 sessions, and both bear on this rebound. TERRY's record of Will's QQQ positions (`AGENTS/TERRY/history/QQQ_POSITION_HISTORY.md`, 42,457 B, over the boot read cap) is read on demand for pattern, never at boot.
 
@@ -97,9 +97,9 @@ QUB-01 resolves 2027-01-15. Before that, re-read the view after the 12/03–12/0
 
 Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, open interest, event box) plus the fleet index: `collection/DATA_MAP.md`. Next index event: Nasdaq-100 annual reconstitution announcement after the close Fri 12/11, effective Mon 12/21 (derived from Nasdaq's rules). Next top-10 results: Micron 12/17 (vendor date; VULCAN agrees).
 
-## BOTTOM LINE — 2026-12-03 09:54 EST (12/03 morning session; SET 4 complete)
+## BOTTOM LINE — 2026-12-03 09:57 EST (12/03 morning session, closed out; SET 4 complete)
 
-- **WORK:** options hand run 2 and positioning run 2 (pre-open); SET 4A (frozen list) through 4I (fact sheet), all nine; WQ-820 A recorded in the options README.
+- **WORK:** options hand run 2 and positioning run 2 (pre-open); charter routine step (4), daily options pull (WQ-821, faf5d57474); SET 4A (frozen list) through 4I (fact sheet), all nine; WQ-820 A recorded in the options README.
 - **CHECKS:** boot: corrections rc 0, staleness rc 0, read cap rc 0 (READS undeclared); pull refused on DAEDALUS/WALTER dirty files (not touched; origin had nothing new); rules committed before every SET 4 table; helper output (4A history list, 4C, 4D, 4E) verified at the artifact; two bugs fixed before use (4A step-3 overfill and ADR regex; 4B partial December).
 - **DELIVERY:** PROME (4A packet; 4B and 4D–4H packet; 4C and 4I packet); TERRY (4A info; SET 4 findings info). SET 4 inbox packet filed to `inbox/processed/`.
-- **OPEN:** optional 252-session-high ledger (not started); routine and positioning after today's close; TERRY's read on SET 2 (no reply at 09:50 EST); QQEW vs QQQE cause; QUB-01 resolves 2027-01-15.
+- **OPEN:** routine, options snapshot (step 4) and positioning after the 12/03 close; optional 252-session-high ledger (not started); 4A grades 12/11 and 12/22; daily-bar re-check from 12/07; 4C raw filings in scratchpad; TERRY's read on SET 2 (no reply at 09:50 EST); QQEW vs QQQE cause; QUB-01 resolves 2027-01-15.
