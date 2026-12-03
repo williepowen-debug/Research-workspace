@@ -1,0 +1,20 @@
+$^SKEW: possibly delisted; no price data found  (period=5d)
+$^SKEW: possibly delisted; no price data found  (period=5d)
+VIOLET THRESHOLDS  2026-12-03  UTC 16+00:00
+  Regime: LOW_VOL
+  ⚠️  BASIS: TICK — complete dated Cboe daily closes not confirmed; delayed/fallback quotes are not the daily record
+  ⚠️  UNVERIFIED data-date (value KEPT, not nulled): skew
+
+  🟡 VIX          18.37
+     VIX9D        17.92
+     VIX3M         20.3
+     VIX6M        21.91
+  🟡 VVIX          88.4
+  🔴 SKEW         152.8
+  🟡 VIX9D/VIX   0.9755
+  🟡 VIX3M/VIX   1.1051
+  🟢 M1:M2 adj    +4.47%  (VX/Z6/VX/F7)  [BELOW_AVG]  [settle 2026-12-03 — SAME DAY as row]
+
+  · skip (skip-exists): row for 2026-12-03 already present — pass --supersede to replace a TICK with the SETTLE
+     ↳ to repair a stale PRIOR-date row, use backfill.py (--supersede only ever targets today)
+  ⚠️  ALERT  skew=🔴

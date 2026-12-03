@@ -1,0 +1,50 @@
+=== (a) LIKE FOR LIKE, as of 2026-12-02 close (last complete session) ===
+  close-to-close 21d, demeaned (QUBE's method)                     47.1
+  close-to-close 21d, zero-mean RMS (variance-swap convention)     46.0
+  close-to-close 10d RMS                                           50.5
+  close-to-close 5d RMS                                            24.8
+  close-to-close 63d RMS                                           31.1
+  intraday range, Parkinson 21d (no overnight)                     27.8
+  Garman-Klass 21d (no overnight)                                  25.4
+  Garman-Klass + overnight gap 21d                                 42.1
+  session only, open-to-close 21d RMS                              33.2
+  overnight only, close-to-open 21d RMS                            33.6
+  overnight share of 21d variance: 53%
+  21d RMS without the single largest day: 40.6  (largest 2026-11-23 +6.76%)
+  21d RMS without the 3 largest days: 26.9
+  last 21 sessions, log return %: 11/03:+0.61 11/04:+0.97 11/05:-6.71 11/06:+1.39 11/09:+3.48 11/10:-0.68 11/11:+2.29 11/12:-0.32 11/13:-1.21 11/16:-2.70 11/17:-0.73 11/18:+0.39 11/19:-2.22 11/20:-5.84 11/23:+6.76 11/24:-2.01 11/25:-0.66 11/27:+2.66 11/30:+1.09 12/01:+1.79 12/02:-0.56
+  VXN close 12/02: 26.46; 12/01 27.26; 21 sessions earlier (2026-11-03 minus 1) 30.89
+  ex-post: VXN at start of the 21d window 30.89 vs realized RMS over it 46.0
+
+=== (b) BASE RATE since 2010: RV21 (RMS cc) vs VXN, same day ===
+  today: RV 46.0, VXN 26.46, gap +19.6 pts, ratio 1.74
+  share of days since 2010 with RV21 > VXN: 20.6%; gap >= +15 pts: 1.10% ; ratio >= 1.6: 0.71%
+  today's gap percentile: 99.2; ratio percentile: 99.5
+
+  gap >= +15 pts: 47 days, 4 episodes (new episode after >21 sessions quiet); first day of each:
+    2011-08-29 RV  48.2 VXN 32.11 | +21s: RV  23.7 VXN 40.76 | gap +16.1 -> -17.1 | RV chg  -24.5 VXN chg   +8.6 | fwd realized  23.7 vs VXN at signal 32.11
+    2020-03-13 RV  67.4 VXN 51.84 | +21s: RV  73.2 VXN 38.33 | gap +15.6 -> +34.9 | RV chg   +5.8 VXN chg  -13.5 | fwd realized  73.2 vs VXN at signal 51.84
+    2025-04-09 RV  53.2 VXN 34.80 | +21s: RV  28.1 VXN 25.50 | gap +18.4 ->  +2.6 | RV chg  -25.1 VXN chg   -9.3 | fwd realized  28.1 vs VXN at signal 34.80
+    2026-11-30 RV  47.4 VXN 30.46  (open: no 21-session outcome)
+    n=3: gap at least halved in 2; closed mostly by realized falling (|RV chg|>|VXN chg| and RV down) 2; by implied rising 0
+    forward realized above VXN-at-signal in 1 of 3 (median fwd RV 28.1 vs median VXN 34.8); VXN higher 21s later in 1 of 3
+
+  ratio >= 1.6: 30 days, 5 episodes (new episode after >21 sessions quiet); first day of each:
+    2018-02-26 RV  29.1 VXN 18.12 | +21s: RV  25.8 VXN 29.01 | gap +11.0 ->  -3.2 | RV chg   -3.3 VXN chg  +10.9 | fwd realized  25.8 vs VXN at signal 18.12
+    2018-11-07 RV  36.7 VXN 22.39 | +21s: RV  30.8 VXN 27.20 | gap +14.3 ->  +3.6 | RV chg   -5.9 VXN chg   +4.8 | fwd realized  30.8 vs VXN at signal 22.39
+    2020-03-30 RV  89.9 VXN 55.04 | +21s: RV  41.8 VXN 32.85 | gap +34.8 ->  +8.9 | RV chg  -48.1 VXN chg  -22.2 | fwd realized  41.8 vs VXN at signal 55.04
+    2025-04-15 RV  54.6 VXN 32.71 | +21s: RV  27.2 VXN 21.89 | gap +21.8 ->  +5.3 | RV chg  -27.4 VXN chg  -10.8 | fwd realized  27.2 vs VXN at signal 32.71
+    2026-12-01 RV  46.2 VXN 27.26  (open: no 21-session outcome)
+    n=4: gap at least halved in 4; closed mostly by realized falling (|RV chg|>|VXN chg| and RV down) 3; by implied rising 1
+    forward realized above VXN-at-signal in 2 of 4 (median fwd RV 29.0 vs median VXN 27.6); VXN higher 21s later in 2 of 4
+
+  all days since 2010: fwd 21s realized above VXN in 21.1% (median VXN - fwd RV +4.1 pts)
+
+=== (c) PAYROLL DAY, QQQ close-to-close |move| ===
+  payroll days n=142: median 1.05%, mean 1.15%, share >1% 51%, >1.25% 39%, >2% 12%
+  no-event days: median 0.66%, mean 0.94%
+  payroll |move| / prior-21-session mean |move|: median 1.06, mean 1.29
+  current 21-session mean |move| 2.15% -> scaled payroll expectation: median-ratio 2.26%, mean-ratio 2.76%
+  payroll 2023+: n=46 median 1.17% mean 1.36%
+  last 6 payroll days: 26-06-05:4.92 26-07-02:1.75 26-08-07:1.17 26-09-04:0.18 26-10-02:1.01 26-11-06:1.39
+  VXN 26.46 -> average day sd 1.67%, expected |move| 1.33% (no event weighting)

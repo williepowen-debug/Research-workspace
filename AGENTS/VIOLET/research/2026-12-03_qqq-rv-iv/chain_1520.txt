@@ -1,0 +1,15 @@
+pulled 2026-12-03 15:20:17 ET(local)
+
+QQQ last 672.03
+  2026-12-03 K 674: call bid/ask 0.1/0.11 last 0.11 | put bid/ask 3.04/3.1 last 3.04 | straddle mid 3.18 = 0.47% of spot | IV c/p 5.0/13.7 | last trade c 2026-12-03 20:05:03+00:00 p 2026-12-03 20:04:48+00:00
+  2026-12-04 K 672: call bid/ask 3.67/3.69 last 3.67 | put bid/ask 4.46/4.47 last 4.47 | straddle mid 8.14 = 1.21% of spot | IV c/p 18.6/22.5 | last trade c 2026-12-03 20:05:04+00:00 p 2026-12-03 20:05:13+00:00
+  2026-12-11 K 672: call bid/ask 9.84/9.9 last 9.67 | put bid/ask 10.12/10.18 last 10.32 | straddle mid 20.02 = 2.98% of spot | IV c/p 23.5/24.2 | last trade c 2026-12-03 20:01:50+00:00 p 2026-12-03 19:54:36+00:00
+
+NVDA last 149.59
+  2026-12-03 not listed
+  2026-12-04 K 150: call bid/ask 2.23/2.25 last 2.23 | put bid/ask 3.0/3.05 last 3.0 | straddle mid 5.27 = 3.52% of spot | IV c/p 54.4/64.5 | last trade c 2026-12-03 20:05:14+00:00 p 2026-12-03 20:05:11+00:00
+  2026-12-11 K 150: call bid/ask 5.3/5.4 last 5.2 | put bid/ask 5.95/6.05 last 6.09 | straddle mid 11.35 = 7.59% of spot | IV c/p 58.8/62.1 | last trade c 2026-12-03 20:04:03+00:00 p 2026-12-03 20:04:12+00:00
+^VXN ERR single positional indexer is out-of-bounds
+^VIX: last 18.95 at 2026-12-03 14:05:00-06:00; day hi 21.87
+^VIX9D: last 18.68 at 2026-12-03 15:05:00-05:00; day hi 20.70
+^VIX1D: last 14.76 at 2026-12-03 15:05:00-05:00; day hi 15.23
