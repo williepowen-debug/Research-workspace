@@ -1,0 +1,10 @@
+^VIX	last 18.66 (+1.52%) at 2026-12-03 10:50:00-06:00	prev close 18.38	session low 18.53 high 21.87
+^GSPC	last 7412.37 (+0.15%) at 2026-12-03 12:05:00-05:00	prev close 7401.26	session low 7345.47 high 7414.31
+KRE	last 66.96 (-2.18%) at 2026-12-03 12:05:00-05:00	prev close 68.45	session low 66.01 high 67.00
+WAL	last 66.75 (-2.88%) at 2026-12-03 12:05:00-05:00	prev close 68.73	session low 65.87 high 67.58
+ZION	last 60.23 (-2.22%) at 2026-12-03 12:05:00-05:00	prev close 61.60	session low 59.45 high 60.31
+HYG	last 76.34 (+0.01%) at 2026-12-03 12:05:00-05:00	prev close 76.33	session low 76.23 high 76.35
+BZG27.NYM	last 94.48 (-0.89%) at 2026-12-03 11:55:00-05:00	prev close 95.33	session low 92.81 high 95.12
+CLF27.NYM	last 86.03 (-1.10%) at 2026-12-03 11:55:00-05:00	prev close 86.99	session low 84.54 high 87.04
+CRWV	last 56.77 (+8.94%) at 2026-12-03 12:05:00-05:00	prev close 52.11	session low 51.53 high 56.93
+NVDA	last 152.07 (+0.23%) at 2026-12-03 12:05:00-05:00	prev close 151.72	session low 146.18 high 152.16
