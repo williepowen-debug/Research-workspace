@@ -56,3 +56,28 @@
 ## Q7 — KRE against QQQ: does HENRY's 10/23 transition signature still read the same?
 
 **Method:** HENRY's `reports/2026-10-23_kre-qqq-transition-signature/build.py`, copied unchanged into a new dated study folder except the repository-root lookup (the copy's folder depth differs) and `--asof 2026-12-02`, live pull at run time. **Pre-stated reading:** READS THE SAME if (1) the nine episodes reproduce with the same anchor dates, and (2) the early-warning table (Table S) ranks the same signal first, and (3) the current-regime read (Table C/V) still says the 10/22 state does not match the nine anchors; any change is named. The 10/23 report's conclusions are not re-litigated; only whether new data changes them.
+
+## SET 3 — episodes, event days, rate sensitivity (rules written BEFORE any table is built; PROME packet SET 3, Will 22:40 ET; commit time is the receipt)
+
+### 3A — Episode ledger rule (also in `collection/episodes/EPISODES.tsv` header)
+- **Prices:** KRE regular-session closes, unadjusted (Yahoo, `collection/prices/KRE.csv`), 2006-06-22 to 12/02. Price, not total return (a quarterly distribution of about 0.6% is not added back).
+- **Episode = a swing decline of 10% or more, the A1 rule unchanged** (`2026-12-02_price-history/build.py` `zigzag_declines`, thr 0.10): a swing HIGH is the highest close since the last episode ended; the fall becomes an episode when a close is 10% or more under that high; the LOW is the lowest close before a close 10% or more above it; that 10% rally ENDS the episode and the next high is tracked from the rally day. Overlapping falls are merged by construction: any fall that does not first produce a 10% rally belongs to the same episode. RECOVERY = first close at or above the swing high (may be years later, or NOT REGAINED). The current episode (high 2026-08-14) is OPEN: its low is provisional.
+- **TRIGGER day** = first close 10% or more under the high (knowable at the time). **Forward returns** at 21, 63, 126 sessions are given from BOTH the low (⚠️ hindsight: the low is known only afterwards, so these are biased upward) and the trigger day (no hindsight). Baseline: the same horizons from every day.
+- **Over the fall (high to low):** KRE, KBWB (from 2011-10) and SPY return (Yahoo adjusted closes); change in FRED DGS2, DGS10 and DGS10−DGS2 (bp, last observation on or before each date); share-count change (State Street, A2 record); breadth at the low = share of 12/01 members above their own 50-day average (from 2016-03; ⚠️ survivorship on every such row).
+- **Class (by SPY over high to low):** MARKET-WIDE if SPY fell 10% or more; BANK-LED if SPY fell less than 5% (or rose); MIXED otherwise. Classes are reported separately, never pooled without saying so.
+- **Event at the low:** sourced (a dated source with link) or UNKNOWN; never from memory.
+- **Similarity to the present (written before looking):** S1 depth at the low between 10% and 20%; S2 not MARKET-WIDE; S3 rates-led: correlation of KRE daily returns with daily DGS10 changes over high-to-low is negative; S4 breadth at the low 20% or under (applied only from 2016-03, stated). Heavy put positioning cannot be applied (options history only from 2024-12). SIMILAR = S1 and S2 and S3; reported with and without S4. The present episode is excluded from every count.
+
+### 3B — Event-day table rule
+- **Window** 2015-01-02 to 2026-12-02; KRE and SPY adjusted daily close-to-close returns (Yahoo, `studies/2026-12-02_SET2C/source/`).
+- **Classes:** PAYROLLS (Employment Situation release dates, FRED release calendar, release 50); CPI (release 10); FOMC (statement days, scheduled and unscheduled, federalreserve.gov); JPM_EARN (JPMorgan earnings 8-K, item 2.02, SEC EDGAR); REGIONAL_PEAK (per quarter, the trading session to which the most of KRE's 20 largest 12/01 holdings' earnings 8-Ks map). **Session rule** for filings: accepted before 16:00 ET → that session; at or after 16:00 → next session. 8:30 and 14:00 ET releases → that session.
+- **Per class:** count; median absolute KRE return; share of days up; three largest absolute moves with dates; median and mean KRE−SPY. **Baseline:** days in no class.
+- **Pre-stated reading:** a class DIFFERS if the Mann-Whitney test on absolute return vs baseline gives p < 0.01 (five classes, Bonferroni) AND its median absolute move is at least 1.25 times the baseline's; same test for KRE−SPY absolute. Otherwise NO DIFFERENCE THE SAMPLE SUPPORTS.
+- **Upcoming:** payrolls Fri 12/04 and FOMC Wed 12/09 confirmed at a primary page; January bank earnings dates if announced, else EXPECTED.
+
+### 3C — Rate sensitivity by period rule
+- **Data:** KRE and SPY Yahoo adjusted closes; FRED DGS2, DGS10 (observation dates); inner join on dates; 2006-06-23 to the last common date.
+- **Beta** = OLS slope of the daily return (percent) on the daily yield change (bp), univariate, for DGS2, DGS10 and the 2s10s change, separately; with day count, correlation and t-statistic.
+- **Cuts:** each calendar year; regimes BEFORE-2022 (to 2021-12-31), 2022-2023, 2024-ON; within each regime, yield-up days and yield-down days separately (by the sign of that yield's change; zero-change days dropped).
+- **Relative:** the same with KRE minus SPY as the return.
+- **Reading:** descriptive (co-movement, not a balance-sheet exposure; banks are REGINALD's). A regime's beta is called different from BEFORE-2022 only if the two 95% confidence intervals do not overlap.
