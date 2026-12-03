@@ -26,7 +26,7 @@ BOARD scan run: 4 new since SIG-W-20261203-018 (020, 021, 024, 025 name TERRY), 
 ## §3 KRE (MGMT-KRE-PUTS-DEC03 is Will's; facts added as card §12, nothing pushed)
 - **Close $67.02, −2.09%** (vendor bar 16:17 EST; WALTER's 16:10 pull read $66.99, −2.13%, so the bar was still settling). Range $66.01–$67.09. Under KREW's $68.32, above HENRY's $65 and REGINALD's $60.
 - The §7 lines against the close: the price give-back is not met and no harvest is met. Dec-31 65P vendor quote 1.24 / 1.48 is above the $1.00 bid line. Dec-18 60P quote 0.08 / 0.26 after the close (106% spread, NONMONO) is not an actionable bid; the broker bid in a live session decides.
-- **Payrolls (each desk's own):** KREW SET 6 found KRE beat SPY on 10-year-jump payroll days, median +1.13 points (16 days since 2022). REGINALD's recount found 10 of 16, but only 5 of the 9 days since 2024, median −0.32. TERRY reads no reliable sign; nothing on the card shifts.
+- **Payrolls (each desk's own):** KREW SET 6 found KRE beat SPY on 10-year-jump payroll days, median +1.13 points (16 days since 2022). REGINALD's recount found 10 of 16, but only 4 of the 9 days since 2024, median −0.32. TERRY reads no reliable sign; nothing on the card shifts.
 - SIG-W-20261203-021 (Coinbase "Code Red"; crypto equities −11% to −17% intraday): NO CARD. It is fear premium in both directions, CYPHER grades the event, and the card's hold-for-more trigger is a bank or funding fact, not more cyber news.
 - Still to come: REGINALD's H.4.1 discount-window read (16:30 ET) and KREW's settled-close packet.
 
