@@ -2572,3 +2572,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-03T15:37:12Z	SIG-W-20261203-003	WALTER walter-e6, 2026-12-03	ISM Services Nov 55.8; new orders 61.9; employment 48.9; prices 68.5	IMMEDIATE	ISHM,CARL	LABOR,HENRY,RED	0.85
 2026-12-03T15:37:12Z	SIG-W-20261203-004	WALTER walter-e6, 2026-12-03	Katayama-Bessent 12/3: coordinate on FX with urgency (Katayama); no intervention; USD/JPY 160.64	PRIORITY	SAM	LIQUID,RED	0.75
 2026-12-03T15:38:07Z	SIG-W-20261203-005	WALTER walter-e6, 2026-12-03, on QUBE's pointer	NYSE Arca 23x5 from Sun 12/6 (firm), Nasdaq expected; daily bars from Mon 12/7 may carry overnight trades	PRIORITY	HENRY	QUBE,KREW,VIOLET,LIQUID,RED,PROME	0.9
+2026-12-03T15:40:09Z	SIG-W-20261203-006	WALTER walter-e6, 2026-12-03	Small items 12/3 AM: 34B = SRF 12/01 not bank borrowing; Dezerland title; Iran tanker date trap; repeats	ROUTINE	CREED,VULCAN	CORAL,FALCON,ZHAO,REGINALD,LIQUID	0.7

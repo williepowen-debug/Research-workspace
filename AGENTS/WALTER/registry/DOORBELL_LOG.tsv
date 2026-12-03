@@ -1014,3 +1014,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-03	CARL	SIG-W-20261203-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T15:37:12Z (teammates: team-lead, liquid, terry, brock, ishm, labor, yuri; peer prome-58); handoff in inbox/WALTER; UNKNOWN, not DARK
 2026-12-03	SAM	SIG-W-20261203-004	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T15:37:12Z (teammates: team-lead, liquid, terry, brock, ishm, labor, yuri; peer prome-58); handoff in inbox/WALTER; UNKNOWN, not DARK
 2026-12-03	HENRY	SIG-W-20261203-005	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T15:38:27Z; handoff in inbox/WALTER; UNKNOWN, not DARK
+2026-12-03	CREED	SIG-W-20261203-006	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T15:40:16Z; handoff in inbox/WALTER; UNKNOWN, not DARK
+2026-12-03	VULCAN	SIG-W-20261203-006	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T15:40:16Z; handoff in inbox/WALTER; UNKNOWN, not DARK
