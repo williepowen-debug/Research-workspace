@@ -58,3 +58,19 @@ The text above stands as committed (027cc67f4d); this note narrows how it is rea
 - **Signature item 1 (supplier tier falls far more than payers) held on TWO of the three reference days, not three:** 11/20 (−7.12 pp) and 11/24 (−6.98 pp). At the 11/25 CLOSE the gap was only −0.48 pp; 11/25 met item 1 at the OPEN only (SMH −6.26% vs payers −2.3% to −5.5% at 09:32 ET [KB-479]) and recovered through the day. My memo to PROME of this evening said "11/20, 11/24 and 11/25" for item 1; that was wrong.
 - **Signature item 2 (equal weight beats cap weight) held on all three closes** (+1.66, +1.03, +1.12 pp); item 4 (HYG within ±0.3%) also held on all three.
 - **So the reference pattern is: items 1 to 4 together on 11/20 and 11/24; 11/25 is a faded case (items 2 to 4 at the close, item 1 only intraday).** Friday's sizing is graded against that, not against a three-day item 1.
+
+## Addendum 2026-12-03 21:00:23Z (2026-12-03 16:00:23 ET), still BEFORE the 10-Q and before any Form 12b-25: how a LATE filing is read (gap named by PROME 12/03)
+
+The text above stands; this adds a reading the pre-statement lacked (it gave the deadlines, 12/04 or 12/09 with a 12b-25, but said nothing on how lateness is read). **A reading, not a trigger: it moves no score, band or letter.**
+
+**Facts at the record, VERIFIED (EDGAR submissions, pulled at the time of this addendum):** no 10-Q and no NT 10-Q for the quarter ended 2026-10-25 on EDGAR; Nvidia's newest filings are the 8-Ks of 11/12, 11/17, 11/23 and Forms 3, 4 and 144. **No NT filing of any kind from 2020-09-18 to date** (the recent-filings window; older not checked). **Nvidia's past six 10-Qs were filed 24 to 31 days after quarter end, on or about earnings day** (e.g. 8/26/2026 for 7/26; 11/19/2025 for 10/26/2025). This quarter's earnings 8-K was 11/17, and its CFO commentary said "We plan to file our 10-Q in the coming weeks." So **the filing is already about 39 days out, the latest in the six-quarter record, before any 12b-25** (INFERRED as a departure from pattern; the cause is not stated).
+
+| Outcome by 12/09 | How I read it | Odds (unscored) |
+|---|---|---|
+| 10-Q filed by 12/04, clean | The lateness was process (new CEO transition, committee review). Graded at the 10-Q as planned | about 0.65 |
+| 10-Q filed by 12/04 with new legal, control or subsequent-event language beyond A5's generic expectation | Read under A5 (worse case): the delay was for disclosure, not process | about 0.15 |
+| **Form 12b-25 filed** | **Information in itself, read under S1's blind spot (a supplier-led break) and A5, not S4.** The reason in Part III matters: naming the independent committee's investigation, the audit, the auditor or internal control = **governance-led delay, the adverse reading**; an administrative reason only = mild. **Part IV(3) answered YES (a significant change in results from the prior-year period will be reported) = the most adverse form, because it would mean the 11/17 numbers may move.** | about 0.20 |
+| No 10-Q by 12/09 after a 12b-25 | A missed extended deadline: Nasdaq notice territory; the strongest supplier-led signal this file can see. Not a trigger; I report it to PROME and TERRY the same session | about 0.03 (inside the 0.20) |
+
+**What I would check on a 12b-25, in order:** Part III's stated reason (verbatim); Part IV(3); any auditor letter attached (Rule 12b-25(c)); same-day NVDA price vs SMH and SPY (supplier-led signature items 1 and 2 above); HYG.
+**What would change this reading:** a stated administrative cause with Part IV(3) NO and the 10-Q inside five days reads as process, not governance, whatever the market does that day.
