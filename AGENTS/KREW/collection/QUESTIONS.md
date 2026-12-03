@@ -36,7 +36,7 @@
 
 **Situation:** a five-session drop in State Street shares outstanding of 15% or more while KRE NAV is at least 10% below its 252-session high, from 2011-10-24. **Comparison:** the same depth with no share drop; DRIFT. **Outcome:** NAV 21 and 63 sessions later; further fall and recovery as in Q1 (5%).
 
-**Q3 reading and implementation, added 2026-12-03 09:44 ET BEFORE the run (no Q3 outcome read; the definition above is unchanged):**
+**Q3 reading and implementation, added 2026-12-03 09:43 ET (`date`; first typed 09:44, corrected) BEFORE the run (no Q3 outcome read; the definition above is unchanged):**
 - **Cases:** situation days are de-clustered into episodes (first qualifying day, then none for 20 sessions); episodes are the n quoted, with days printed beside.
 - **Arms:**
   - SITUATION: share drop and depth.

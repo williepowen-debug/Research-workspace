@@ -1,0 +1,8 @@
+Q3 run 2026-12-03 09:43 ET; State Street NAV and shares 2010-10-01 to 2026-12-01 (NAV, not total return)
+SITUATION episodes: 2014-10-07 (shares -32.4%, NAV -12.7% from high, fwd63 +3.9%), 2016-01-22 (shares -15.9%, NAV -22.1% from high, fwd63 +14.0%), 2016-03-31 (shares -23.4%, NAV -18.0% from high, fwd63 -0.3%), 2020-03-27 (shares -18.5%, NAV -43.7% from high, fwd63 +7.7%), 2020-06-15 (shares -20.7%, NAV -32.5% from high, fwd63 -3.9%), 2020-08-21 (shares -15.6%, NAV -36.2% from high, fwd63 +27.6%), 2020-10-15 (shares -17.2%, NAV -33.6% from high, fwd63 +48.6%), 2023-03-24 (shares -30.9%, NAV -39.9% from high, fwd63 -7.8%), 2025-03-18 (shares -16.6%, NAV -17.3% from high, fwd63 -2.0%), 2025-10-17 (shares -22.5%, NAV -14.2% from high, fwd63 +13.4%)
+      arm  episodes  days  fall5_63  rise5_63  med21  med63  up63
+SITUATION        10    27      70.0      70.0   -1.6    5.8  60.0
+    DEPTH        97  1557      52.6      76.3    3.3    3.9  71.1
+    DRIFT      3738  3738      56.7      65.7    1.2    2.3  60.2
+further-fall rate SITUATION 70.0% vs DEPTH 52.6% (difference +17.4 pts; SITUATION n=10) -> TESTED, INFORMATIVE
+2026-11 qualifying days (excluded, windows incomplete): 2026-11-19 shares -16.7% NAV -11.1%, 2026-11-20 shares -32.0% NAV -12.3%, 2026-11-23 shares -21.7% NAV -10.9%
