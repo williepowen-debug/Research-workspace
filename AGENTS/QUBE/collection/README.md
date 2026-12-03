@@ -31,3 +31,7 @@ The collection rules are in `AGENTS/QUBE/CLAUDE.md` § THE WORK. The first one c
 ## Additions
 
 New studies, script runs and Will's images go in dated folders here (`YYYY-MM-DD_<slug>/`), each with a manifest line: date, source, sha256.
+
+| Date | Folder | Source | sha256 |
+|---|---|---|---|
+| 2026-12-02 | `2026-12-02_first-session-rerun/` (QUBE's first session: script re-run at 5.07% and 6.78%, episode rows, any-day baseline, QQQ snapshot) | Yahoo Finance via `yfinance`, read 21:12–21:13 ET | per file in the folder's `README.md` (folder README itself: see git) |

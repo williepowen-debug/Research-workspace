@@ -1,34 +1,54 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-02 13:50 ET — scaffold by DAEDALUS at build. No QUBE session has run.**
-
-> ⚠️ **FIRST LIVE SESSION: UNSPENT.** Everything below is the builder's seed, not a desk judgment. The first session works `FIRST_SESSION.md` and replaces this page.
+**Last Updated: 2026-12-02 21:15 ET — first live session (Will's window; Claude Code, Opus 5.5, session ca65e95b). First-session list SPENT (item 8 asked of Will, not yet answered).**
 
 ## Current judgment
 
-**NONE YET.** QUBE has formed no view on QQQ. The inherited material, not QUBE's own: TERRY's measured findings of 2026-08-04 (`collection/RESEARCH.md`), about 120 days old at build and not re-run. Its first finding is about the data: the QQQ and `^NDX` series disagree in 1999–2003, so any base rate needs its era split. TERRY's playbook of the same date says no measured QQQ edge existed then (`AGENTS/TERRY/qqq/PLAYBOOK.md` § 4).
+**QQQ is in a rebound inside a range, not yet a repair.** 666.26 [12/02 close, vendor quote at 16:00 ET; the daily bar was blank at 21:13 ET] is +9.50% off the 608.45 low close of 11/20 and −12.29% under the 759.66 high close of 10/06; it has retraced 38.2% of the fall. It sits above its 20-day average (660.39) and under its 200-day (684.64) and 50-day (701.41) [12/02, tracked].
+
+- **What QUBE expects (to 2027-01-15):** a range, roughly 640 to 700, mildly tilted up. Registered: **QUB-01, a 1/15 close at or above 650.00, 65%.**
+- **Why:** history favours drift up from 10–15% under a high (^NDX ex-1999–2003, n=722 overlapping days: 3-month median +8.4%, 83% up). The V-rebound cohort looks better (n=17, 88% up) but adds little to that, and its recent members are the ones that failed: 2022-02 −10.6%, 2022-03 −21.9%, and this instrument's own August 2026 V −5.9% at 3 months.
+- **The meaningful alternative (Will's):** the rally cannot keep up. QUBE gives a 1/15 close under 650 35%. It gets likelier if the 10-year pushes past 5.10 (5.07 on 12/02) or chips keep lagging (SMH −2.51% on 12/02 while equal weight rose).
+- **What would change QUBE's mind:** closes over the 200-day with chips leading and the 10-year under 5% (repair); a close under 640 with rates or credit breaking before the 12/09 FOMC (range wrong to the downside).
+- **Not known:** whether the Nvidia China-diversion story becomes an enacted control (VULCAN's); whether QQQ options are cheap with realized vol at 48.3% (20-day, 91st percentile of 2y) and ^VXN at 27.26 [12/01] (VIOLET's, not asked); current dealer positioning (HENRY's map is 2026-11-19, 13 days old). One vendor.
+
+**Inherited, now re-run:** TERRY's 2026-08-04 findings (`collection/RESEARCH.md`). The data-integrity finding reproduces exactly (1999–2003 mean gap 0.492pp, max 6.72pp). TERRY's playbook said there was no measured QQQ edge (`AGENTS/TERRY/qqq/PLAYBOOK.md` § 4); QUBE's re-run agrees: the V signal is mostly ordinary post-drawdown drift.
+
+**What stays TERRY's (first-session item 2):** every structure, size, entry and exit; the QQQ construction gates G1–G5 and setups S1–S4 (`AGENTS/TERRY/qqq/PLAYBOOK.md`); the intraday rules, including the $500 cap and the no-hold-to-zero stop (`AGENTS/TERRY/daytrading/QQQ_DESK_CARD.md`); and the record of Will's QQQ trades with its diagnosis (`AGENTS/TERRY/qqq/README.md`). QUBE keeps no second record and writes no trading rule; it hands TERRY the instrument view, and a QQQ capture posted here goes to TERRY the same session.
 
 ## Patterns forming
 
 | Pattern | First seen | Observations (count) | Rows | Forward view |
 |---|---|---|---|---|
-| none yet | | 0 | | |
+| P1: sharp QQQ V-rebounds in 2026, and the recent ones fail more often than the long-run record says | 2026-12-02 | 2 episodes (Aug, Nov 2026) plus 2 in 2022 from the record | OBS-QUB-002, -003, -004, -009, -010 | the November V is not yet graded; QUB-01 is the first test |
+
+## Combination-watch themes (questions; rows tagged `combo:<theme>` in `workbook/OBSERVATIONS.tsv`)
+
+1. `rates-vs-duration`: does a 10-year at or above 5% keep QQQ lagging the equal-weight market on rate-up days? (BOND owns rates.)
+2. `chip-leadership`: are semiconductors carrying QQQ's up days or dragging it?
+3. `nvda-policy`: do Nvidia China-diversion and export-control items add up to an enacted control or a guidance change? (VULCAN owns the thesis; QUBE logs QQQ's reaction.)
+4. `qqq-participation`: do QQQ's volume and its creations and redemptions confirm the rebound or fade with it?
+5. `index-mechanics`: does top-holding concentration approach a Nasdaq-100 special rebalance or methodology change?
+
+The charter's existing observation-log line already carries the `combo:` rule; no charter line was added.
 
 ## Open asks
 
 | To | Ask | Sent | State |
 |---|---|---|---|
-| TERRY | accept, partly accept or decline the view-to-card seam and the copy of its QQQ findings | 2026-12-02, by DAEDALUS at build | ANSWERED 2026-12-02: ACCEPT on input, answer, the record; PARTLY on disagreement until Will's own word, which came as WILL_QUEUE 816 A (TERRY's packet c7621cc2ae, in `AGENTS/DAEDALUS/inbox/processed/`) |
-| Will | does QUBE's read take precedence over a research desk's on QQQ, as KREW's does on KRE? | 2026-12-02, by DAEDALUS through PROME | RULED A 2026-12-02 14:30 ET (WILL_QUEUE 816): TERRY builds from QUBE's read, the other desk's read shown beside it. Encoded in the charter |
-| HENRY | accept, partly accept or decline the levels seam | 2026-12-02, by DAEDALUS at build | ANSWERED 2026-12-02: PARTLY on levels, ACCEPT on disagreement (scoped); terms now in the charter. HENRY's latest QQQ map is dated 2026-11-19 and refreshed on request (HENRY's packet 3e5820b800, in `AGENTS/DAEDALUS/inbox/processed/`) |
+| Will | where he saves images and studies for this desk (charter § The collection) | 2026-12-02, this window | OPEN; the charter line stays "not yet given" |
+| TERRY | first view delivered: card or reasoned NO CARD naming it | 2026-12-02 (`AGENTS/TERRY/inbox/2026-12-02_from-QUBE_first-instrument-view.md`) | OPEN, answer rides TERRY's inbox drain |
+| PROME | DOCKET row for QUB-01 (resolves 2027-01-15); READS.tsv rows for QUBE's boot reads | 2026-12-02 delivery packet | OPEN |
+
+Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUEUE 816 A) are closed and encoded in the charter.
 
 ## Next trigger
 
-Will's first window, or a PROME spawn. Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027-01-04. Route map: QUBE is on `AGENTS/_NETWORK.md` (PROME, a03f2b80e2; DOCKET line 1388 RESOLVED). Precedence: WILL_QUEUE 816 RULED A.
+QUB-01 resolves 2027-01-15. Before that, re-read the view after the 12/03–12/09 event box (Huang testimony 12/03, Nvidia 10-Q about 12/04, payrolls 12/04, FOMC 12/09). Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027-01-04.
 
-## BOTTOM LINE — 2026-12-02 (build)
+## BOTTOM LINE — 2026-12-02 (first session)
 
-- **WORK:** scaffold only; TERRY's QQQ findings and script copied (2 files, hashes identical to TERRY's at 79dcc7df44). No analysis done.
-- **CHECKS:** run by DAEDALUS at build; results in `AGENTS/DAEDALUS/builds/QUBE_BUILD_2026-12-02.md`.
-- **DELIVERY:** none owed by QUBE yet.
-- **OPEN:** first live session; precedence RULED A (WILL_QUEUE 816); no call registered; no view. TERRY's note for QUBE's first session: Will told TERRY on 2026-12-02 that he doubts the QQQ rally can continue, and TERRY sketched an un-carded, un-ruled put-spread idea (TERRY's packet c7621cc2ae; TERRY's to own, read it there).
+- **WORK:** first view written; QUB-01 registered (65%); 15 observations logged; TERRY's script re-run at 5.07% and 6.78% and saved with hashes in `collection/2026-12-02_first-session-rerun/`.
+- **CHECKS:** corrections rc 0; ledger staleness rc 0; read cap rc 0 (no READS.tsv declaration yet: perimeter is the charter heuristic, declaration sent to PROME); script self-test PASS, integrity reproduced; no OPEN rows were due.
+- **DELIVERY:** TERRY packet (view); PROME packet (COMPLETION, themes, call, reads).
+- **OPEN:** Will's file location; TERRY's answer; QUB-01.

@@ -1,0 +1,19 @@
+Wed Dec  2 21:12:54 EST 2026
+QQQ V-RECOVERY EPISODES — ^NDX  1985-10-14 .. 2026-11-27
+threshold = 5.07% over 4 sessions   episodes=187 (prior, with forward data: 180)
+
+cohort                               n   1m med  1m win   3m med  3m win
+------------------------------------------------------------------------
+ALL prior episodes                 180     1.6%     59%     5.3%     68%
+  bubble 1999-2003 (DATA-SUSPECT)   60     0.4%     52%     1.0%     53%
+  EX-BUBBLE                        120     2.1%     62%     6.4%     75%
+NEAR-HIGHS (dd > -15%)              95     2.2%     63%     6.6%     78%
+  NEAR-HIGHS EX-BUBBLE  <- honest   73     2.2%     64%     6.7%     79%
+
+FIRST TEST OF THE PRIOR HIGH (250-session horizon)
+  carried back to the old high : 83/140 = 59%   <- the modal path is NOT reaching it
+  of those, broke through      : 64   rejected: 13
+  ex-bubble                    : 58/71 broke through
+  median sessions V -> old high: 33
+
+⚠️  The cohort matching a near-highs V has n=73 outside the bubble era. Quote the n, never the % alone.

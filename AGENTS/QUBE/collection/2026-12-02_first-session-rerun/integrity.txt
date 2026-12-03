@@ -1,0 +1,6 @@
+Wed Dec  2 21:12:52 EST 2026
+DATA INTEGRITY — ^NDX vs QQQ daily returns
+  overlap 1999-03-10 .. 2026-12-01  n=6976
+  1999-2003 : mean gap 0.492pp   max 6.72pp   days >1pp apart 137
+  2004-     : mean gap 0.064pp   max 3.70pp   days >1pp apart 8
+  => 🔴 bubble-era rows are NOT measurement-grade — exclude them from anything decision-bearing

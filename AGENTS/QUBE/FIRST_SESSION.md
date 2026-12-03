@@ -1,4 +1,4 @@
-# QUBE — first live session (UNSPENT)
+# QUBE — first live session (SPENT 2026-12-02; item 8 asked of Will, not yet answered)
 
 **Written 2026-12-02 13:50 ET by DAEDALUS at build.** When every item is done or dated in `STATUS.md`, change UNSPENT to SPENT with the date, and strike the banner in `STATUS.md`.
 
