@@ -1,8 +1,8 @@
 # HENRY STATUS
 
-**Last owner update:** 2026-12-03 13:58 ET, session henry-12-03a (Claude Code, Opus 5.5, desktop, launched from AGENTS/HENRY; boot on Will's prompt): **12/02 confirmed at the publishers (VIX settle 18.38, FRED S&P 7,401.26, RSP 219.62 unchanged, FRED HY 348); view 50 / 5 / 10 / 35 unchanged; WALTER lane 8 → 0; WALTER's overnight-trading ACTION answered; corrections 3 NO-OP receipts (§ THU 12/03)**. Before it: 2026-12-02 16:39 ET, henry-6c, 12/02 close graded cell A. Earlier updates: `git log -p -- AGENTS/HENRY/STATUS.md`.
+**Last owner update:** 2026-12-03 13:55 ET (`date`), session henry-12-03a (Claude Code, Opus 5.5, desktop, launched from AGENTS/HENRY; boot on Will's prompt): **12/02 confirmed at the publishers (VIX settle 18.38, FRED S&P 7,401.26, RSP 219.62 unchanged, FRED HY 348); view 50 / 5 / 10 / 35 unchanged; WALTER lane 8 → 0; WALTER's overnight-trading ACTION answered; corrections 3 NO-OP receipts (§ THU 12/03)**. Before it: 2026-12-02 16:39 ET, henry-6c, 12/02 close graded cell A. Earlier updates: `git log -p -- AGENTS/HENRY/STATUS.md`.
 
-## THU 12/03 BOOT — 12/02 CONFIRMED; FLAT INDEX, BANKS DOWN, CHIPS UP; VIEW UNCHANGED 50 / 5 / 10 / 35 (13:58 ET, henry-12-03a)
+## THU 12/03 BOOT — 12/02 CONFIRMED; FLAT INDEX, BANKS DOWN, CHIPS UP; VIEW UNCHANGED 50 / 5 / 10 / 35 (13:55 ET, henry-12-03a)
 
 | 12/02 cell | Publisher read (13:51 ET 12/03) | Effect |
 |---|---|---|
