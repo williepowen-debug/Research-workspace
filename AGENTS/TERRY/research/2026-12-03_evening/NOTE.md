@@ -64,3 +64,9 @@ BOARD scan run: 4 new since SIG-W-20261203-018 (020, 021, 024, 025 name TERRY), 
   - (1) January FOMC futures vs venues, a 4 bp gap: no instrument at this desk, NO CARD.
   - (2) Iran pause markets broke 12/02 (by-12/31 leg 98.45 → 80.25): the crowd gives about even odds that US strikes hit Iranian soil. This bears on LOOK-USO-ESCALATION-DEC03 (CAL-0012 locked at 0.35, not re-locked) as context only. No BRENT or FALCON implication, so no card.
   - (3) Payroll venues lean HOT (40–44% vs HENRY's 25%, thin rungs): the payroll NO CARD stands. A direction tilt from thin rungs is not a construction input, and the QQQ straddle shape is unchanged.
+
+## §9 Loan, 17:0x EST, and closeout
+- LIQUID (17:00 ET) and WALTER (17:02–17:04 ET, d10e1ad268) found no primary. Every relay traces to ONE Bloomberg story giving revised OFFERING terms (S+300, offered at 98.75), not a pricing.
+- PROME asked what the letter does if nothing confirms by 12/10. **The letter does not decide it** (card §8j).
+- Interim construction call: no order while the pricing is unconfirmed. This goes to Will via PROME as options (a) void now on the offering terms (TERRY rec), (b) require a primary but allow entry meanwhile, (c) require a primary with no entry.
+- Closeout: `ledger_sweep.py` run, STATUS current, commits local, no push (PROME holds the session). BOARD scan run, 0 new since SIG-W-20261203-025, 0 logged.
