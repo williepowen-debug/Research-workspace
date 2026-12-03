@@ -1,0 +1,23 @@
+[grade] corpus: 45 FRN row(s) EXCLUDED from the 2Y pool (floating-rate notes are not nominal 2Y)
+[grade] ⚠️ TA_WS returned 250 rows = AT CAP. Its date filter is inoperative; this feed is used for RECENT PRINTS ONLY, never for benchmarks.
+[grade] corpus: 360 rows through 2026-09-24 | +16 newer print(s) overlaid from TA_WS
+[grade] ⚠️ 91282CRX1 is a REOPENING with a PENDING auction (2026-12-08). The auctioned record dated 2026-11-10 is the ORIGINAL ISSUE, not the pending print — reporting PRE-PRINT bars instead of grading stale results.
+==============================================================================
+PRE-PRINT — no results published yet. Reporting the BARS.
+  9-Year 11-Month  91282CRX1  $39B  tips=No  reopening=Yes  auction 2026-12-08
+
+  ROLLING BENCHMARK AUDIT — 10-Year (displayed 2dp)
+    method : trailing-12 SAME-TENOR SAME-TIPS auctions, strictly prior,
+             % of COMPETITIVE ACCEPTED (PD+direct+indirect)
+    window : 2025-12-09 -> 2026-11-10   n=12
+    RAW ROLLING AUDIT: {'ind_min': 61.227335874571196, 'dlr_max': 13.375743757876688, 'btc_min': 2.39, 'p15': 64.33688678357025, 'p15_reopen': 66.32060848335537}
+    BTC        median    2.54 | mean    2.53 | min    2.39 | max    2.77
+    indirect%  median   72.34 | mean   72.11 | min   61.23 | max   81.49
+    dealer%    median    9.14 | mean    8.83 | min    2.54 | max   13.38
+
+    ⇒ COMPOSITION-FAILURE test : indirect < 61.23%  AND  dealer > 13.38%
+    ⇒ COVER-MARKER test        : BTC < 2.39 with composition intact
+    ⇒ I' (MATRIX_V2, 8/27)     : indirect < 64.34%  [P15 linear over the same window, STRICT]  (reopening-only alt 66.32, n=12; POOLED governs)
+
+  ⇒ Freeze these published 2dp bars NOW, before the print; retain source and identity.
+==============================================================================

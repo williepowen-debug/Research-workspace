@@ -1,0 +1,14 @@
+{
+  "cusip": "91282CRX1",
+  "auction_date": "2026-12-08",
+  "term": "10-Year",
+  "tips": false,
+  "frozen_on": "2026-12-03",
+  "source": "AGENTS/BOND/analysis/2026-12-03_wake/grade_91282CRX1_preprint.txt (pre-print run 2026-12-03 15:18 ET, .venv python; reopening announced 12/3; no same-tenor auction before 2026-12-08, so trailing-12 cannot change); docket/CATALYSTS.tsv; PROME D:L1285",
+  "n": 12,
+  "ind_min": 61.23,
+  "dlr_max": 13.38,
+  "btc_min": 2.39,
+  "p15": 64.34,
+  "p15_reopen": 66.32
+}

@@ -68,7 +68,7 @@ C-36 TWO-PART unchanged; THESIS v1.2.13. **Position FLAT since 10/30** (FORGE 10
 | 11/24 | 5Y `91282CRZ6` | 54.28 / 36.71 / 9.01 | 2.37 | REGISTERED; I′ FIRE (59.42, −5.14pp); OLD indirect −0.03pp, dealer not met (residual) |
 | 11/25 | 7Y `91282CSA0` | 58.20 / 33.19 / 8.61 | 2.43 | REGISTERED CLEAN; I′ 57.43 (+0.77pp); cover 2.42 (+0.01) |
 
-No tail is computed: Treasury publishes no when-issued yield. **December refunding bars:** **3Y `91282CSB8` 12/7 FROZEN 11/29** (I′ 56.92, OLD 55.48/19.50, cover 2.53; `registry/auction_bars/2026-12-07_91282CSB8.json`, grader-accepted). **10Y-R `91282CRX1` 12/8 and 30Y-R `912810UY2` 12/10 NOT frozen:** before the 12/3 announcement the TA_WS rows lack the original term and maturity, so the grader returns GAP. Freeze both after the announcement, before each auction, or they grade AUDIT ONLY. Preview, AUDIT ONLY: 10Y-R I′ 64.34, OLD 61.23/13.38, cover 2.39; 30Y-R I′ 63.89, OLD 59.95/14.74, cover 2.30 (KB-BND-605).
+No tail is computed: Treasury publishes no when-issued yield. **December refunding bars:** **3Y `91282CSB8` 12/7 FROZEN 11/29** (I′ 56.92, OLD 55.48/19.50, cover 2.53; `registry/auction_bars/2026-12-07_91282CSB8.json`, grader-accepted). **10Y-R `91282CRX1` 12/8 ($39B) FROZEN 12/3** (I′ 64.34, OLD 61.23/13.38, cover 2.39; `registry/auction_bars/2026-12-08_91282CRX1.json`, grader-accepted) · **30Y-R `912810UY2` 12/10 ($22B) FROZEN 12/3** (I′ 63.89, OLD 59.95/14.74, cover 2.30; `registry/auction_bars/2026-12-10_912810UY2.json`, grader-accepted). Frozen after the 12/3 announcement; same as the 11/29 preview (KB-BND-605). All three December refunding prints now grade REGISTERED.
 
 ## Gates and derived statistics
 

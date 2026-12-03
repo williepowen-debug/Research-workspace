@@ -1,0 +1,14 @@
+{
+  "cusip": "912810UY2",
+  "auction_date": "2026-12-10",
+  "term": "30-Year",
+  "tips": false,
+  "frozen_on": "2026-12-03",
+  "source": "AGENTS/BOND/analysis/2026-12-03_wake/grade_912810UY2_preprint.txt (pre-print run 2026-12-03 15:18 ET, .venv python; reopening announced 12/3; no same-tenor auction before 2026-12-10, so trailing-12 cannot change); docket/CATALYSTS.tsv; PROME D:L1285",
+  "n": 12,
+  "ind_min": 59.95,
+  "dlr_max": 14.74,
+  "btc_min": 2.3,
+  "p15": 63.89,
+  "p15_reopen": 61.3
+}
