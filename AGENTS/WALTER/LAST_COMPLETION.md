@@ -51,3 +51,38 @@ Read every standing bypass trigger against the session low at each resumption. Q
 ## OPEN DESIGN DECISIONS
 
 Unchanged; pointer carried through LC-ROTATED.md.
+
+## CLOSEOUT RECEIPT
+
+Tier 2 FULL closeout, walter-41, desktop, 2026-12-03T19:25:17Z, on Will's word. Publication: session commits listed under CHANGED plus 74b07485f1 (closeout), each on origin/master (safe-push CONFIRMED 74b07485f1). Delivery: reconcile_delivery_log --apply after that push, 70 pending to delivered, 0 orphans; signal date 20261203: 109 of 109 rows delivered. Delivered is not consumed.
+- Selected checks (closeout_run full, research/2026-12-03_walter-41/closeout/): read-cap, archives, orphans, weekdays, ledger-nudge, reads, local-memory-lines PASS; basis REVIEW (CLAUDE.md, PROME/COMPLETION_SPEC.md, USER.md changed since the last attested boot basis; this window booted by hand-over, re-attest at the next full boot); doctor MED: (1) card 017 cluster IRAN_WAR not in the taxonomy, FIXED to IRAN_HORMUZ in 74b07485f1; (2) newsweep feed degraded (Research-Intake lane, read-only to WALTER; carried); (3) 10 deliveries unconsumed over 2 days (CATO 1 ACTION 45 days, BARON 3, YEYOU 3, SHADE 3 INFO; carried, recipient desks). Receipt check re-run after this section.
+- Retirement review: no new file in AGENTS/WALTER over 60 days became unreferenced this window (not separately scanned; carried to the next Tier 2 with a scan).
+
+<!-- CLOSEOUT_RECEIPT_JSON
+{
+ "schema": 1,
+ "as_of": "2026-12-03T19:25:17Z",
+ "next_review": "2026-12-04",
+ "publication": [
+  {"commit": "271f9257b1", "state": "published", "note": "20261203-010 LATE FLASH"},
+  {"commit": "74b07485f1", "state": "published", "note": "Tier 2 closeout"}
+ ],
+ "delivery": {
+  "signal_date": "20261203",
+  "total": 109,
+  "delivered": 109,
+  "note": "reconcile_delivery_log --apply after 74b07485f1 (70 pending to delivered, 0 orphans). Delivered is not consumed"
+ },
+ "owner_review": {
+  "scope": "manual evidence review; no automatic completion",
+  "evidence": [
+   {"path": "AGENTS/WALTER/research/2026-12-03_walter-41/LC-ROTATED.md", "sha256": "8f4b8bb9062a5c16d0403aa3123ad5fb939dec6abc407df2e91b80c8ad193177"}
+  ]
+ },
+ "procedure": {
+  "tier": "full",
+  "boot": "walter-41, Will's own window, took over from walter-e6 at 10:52 ET 2026-12-03 (hand-over boot), desktop",
+  "session": "cards 20261203-010 to -019; Tier 2 closeout on Will's word"
+ }
+}
+END_CLOSEOUT_RECEIPT -->
