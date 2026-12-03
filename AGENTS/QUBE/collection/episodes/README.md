@@ -1,6 +1,6 @@
 # QUBE episode ledger (SET 3A) — every fall of 10% or more
 
-## Definitions (written 2026-12-02 23:04 EST, BEFORE `build.py` read any output; the commit is the timing receipt)
+## Definitions (written 2026-12-02 23:00 EST, BEFORE `build.py` read any output; the commit is the timing receipt)
 
 **Rows:** A1's drawdown tables are extended, not rebuilt (`collection/2026-12-02_A1_price-history/derived/`). QQQ episodes (`drawdowns_10pct_QQQ.csv`, 1999-03 onward) plus the Nasdaq-100 index (^NDX, `drawdowns_10pct_NDX.csv`) for episodes whose peak precedes QQQ's launch (1999-03-10). `series` says which. ⚠️ 1999–2003 rows carry A1's integrity caveat (QQQ and ^NDX disagree in that era; mean daily gap 0.49pp); they stay in the ledger and are excluded from the similarity rule.
 **Columns added (A1's columns kept as they are):**
