@@ -101,3 +101,6 @@ No dated falsifier: management card, no entry trigger. REGINALD's odds above are
 - [ ] REWORK with changes:
 
 **APPROVAL REQUIRED — Will must approve/reject before execution.**
+
+## 10. Addendum 2026-12-03 12:0x EST (WALTER SIG-W-20261203-014; no rule changed)
+Eight large tech firms (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) backed the 12/2 US post-quantum guidance on 12/2; Cloudflare moved its full post-quantum deadline from 2029 to 2027 (blog 12/3); its CEO says the firm was "briefed on something… a big deal" (his own post). No bank-specific fact. **What it changes:** the fear behind today's KRE move is wider than one government alert, so the fast-fade paths in §4 are less certain than they were at 11:35. **What it does not change:** REGINALD's read (no credit or funding content) and the rules in §7. The give-back lines fire only if KRE actually rebounds or the bids actually fall, and the hold-for-more trigger is still a bank or funding fact, not more cyber news. Recommendation unchanged.
