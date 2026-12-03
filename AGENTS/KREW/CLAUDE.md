@@ -30,17 +30,17 @@ KREW is the desk for one instrument. It keeps KRE's record, holds a standing vie
 
 ## BOOT
 
-1. The boot-card reads.
+1. The boot-card reads. In `STATUS.md`, read § RESUME HERE first: it names the first job for the time of day. Then `INSTRUMENT_VIEW.md` (the view TERRY holds; at most 4,000 B).
 2. `inbox/`: every packet, whole; disposition each before idling. `inbox/WALTER/` is read at boot too: a card is filed after reading, and an image beside a card is moved into `collection/from-will/` with a manifest row.
-3. `workbook/OBSERVATIONS.tsv`, the last 30 data rows, and § Patterns forming in `STATUS.md`. Then the program's state (§ THE PROGRAM): every OPEN row of `workbook/CHART_MARKS.tsv` with the file's header, the latest row per measure in `workbook/RELATIONSHIPS.tsv`, and `collection/QUESTIONS.md` whole.
+3. `workbook/OBSERVATIONS.tsv`, the last 30 data rows, and § Patterns forming in `STATUS.md`. Then the program's state (§ THE PROGRAM): every OPEN row of `workbook/CHART_MARKS.tsv` with the file's header, the latest row per measure in `workbook/RELATIONSHIPS.tsv` (from the repository root: `awk -F'\t' '!/^#/ && $1!="ID" {k=$3 FS $4 FS $9; r[k]=$0} END{for(k in r) print r[k]}' AGENTS/KREW/workbook/RELATIONSHIPS.tsv`; keyed by relationship, measure and basis), and the § Index table at the top of `collection/QUESTIONS.md` (read a question's definition only when working on it).
 3b. List `collection/from-will/`. File anything new the session it arrives (date, where it came from, sha256 in that folder's manifest).
 4. Checks, each cwd-proof:
    - `python3 "$(git rev-parse --show-toplevel)/scripts/corrections_boot_check.py" KREW` (rc 1 = a named correction is unreceipted: read its pointer, write the receipt with `--receipt <id> --action APPLIED|NO-OP|DEFERRED`; rc 2 = the check could not evaluate this desk: report it to PROME as UNKNOWN, never as clean).
    - `python3 "$(git rev-parse --show-toplevel)/scripts/ledger_staleness.py" KREW --quiet`
    - `python3 "$(git rev-parse --show-toplevel)/scripts/read_cap_check.py" --agent KREW` (rc 0 covers only the reads the check found; until KREW's reads are declared in `PROME/registry/READS.tsv`, say so beside the result).
    - Every OPEN row in `workbook/PREDICTIONS.tsv`: compare its `Resolve_By` with today. A row past its date is DUE: grade it before anything else.
-5. Live KRE price from the repository root: `python3 FORGE/tools/market-data/fetch.py price KRE`. Say whether the figure is a settled close or an intraday quote, with its date.
-6. From the repository root, REGINALD's current read, scoped: `grep -n -w 'KRE\|REG-T-01' AGENTS/REGINALD/STATUS.md`, plus its current-judgment lines. Read; never edit.
+5. Live KRE price from the repository root: `python3 FORGE/tools/market-data/fetch.py price KRE`. Say whether the figure is a settled close or an intraday quote, with its date: the tool prints neither, so on a trading day before 16:30 ET it is intraday, and after 16:30 ET (or on a non-trading day) it is the last settled close.
+6. From the repository root, REGINALD's current read, scoped: `grep -n -w 'KRE\|REG-T-01' AGENTS/REGINALD/STATUS.md`, plus its `## NOW` block (the top section of that file). Read; never edit.
 
 ## THE WORK
 
