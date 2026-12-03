@@ -1,15 +1,15 @@
 # KREW STATUS
 
-**Last Updated: 2026-12-03 12:5x ET (`date` 12:55) — session 12/03 B (Will's window) before the close: cause asks (REGINALD: nothing dated 04:00–05:30 ET, OBS-KRW-036, -040); day context (volume about 5x, puts 8.6 to 1, OBS-KRW-037 to -039); Q9 TOO FEW TO SAY; patterns program wave 1 (PROME brief, Will 12:46 ET): plan `collection/RESEARCH_PLAN_2026-12-03.md`, Q10–Q12 all NO EDGE (OBS-KRW-042 to -044); TERRY and PROME packets sent. Earlier 12/03: closed out 09:56 ET; SET 5; Q3, Q8.**
+**Last Updated: 2026-12-03 13:23 ET (`date`) — session 12/03 B (Will's window) CLOSED OUT on Will's word ("lets close out here"), before the 12/03 close: cause asks answered (no bank content); day context; patterns program plan and Q9–Q15 (0 of 8 graded readings passed); TERRY corrected on the $68.32 reclaim figure. Earlier 12/03: session A closed out 09:56 ET; SET 5; Q3, Q8.**
 
-## RESUME HERE (written at closeout 2026-12-03; read this first)
-- **12/03 B, after 12:55 ET:** next is the 16:30 grade (BOTTOM LINE § OPEN 1). Today's settled close also classifies 12/03 under Q9, Q10, Q11 and Q12 (each study's README § Today); write those rows at the grade. Wave 2 of the plan waits on Will.
-- **12/03 B, 11:01 ET:** KRE $66.61 (−2.69%, intraday) vs KBWB −1.87%, SPY −0.22%, 10Y 5.07 (down); volume 29.2M by 11:01 (OBS-KRW-032). Cause on the record: no bank, credit or regulator event (REGINALD 10:43 ET); fall began overnight with bitcoin after the 12/02 post-quantum alert, link INFERRED (WALTER 001). Shares outstanding ROSE 3.3% into 12/02 (OBS-KRW-029); 12/03's posts tomorrow.
-- **Price:** last settled close $68.45 (12/02, Yahoo). On 12/03 KRE traded $66.09 (−3.45%) at 09:44 ET, intraday, under the support zone, on a yield-DOWN day, broad across all holdings (OBS-KRW-025, -026). The 12/03 close is NOT yet graded.
-- **View (12/02, unchanged until graded):** about $65–72 through 12/31, rates first; 30% a close under $65, 5% under $60 (unscored). The published copy for TERRY is `INSTRUMENT_VIEW.md`. It changes if 12/03 closes under 68.32 with KRE lagging KBWB.
-- **First job:** if the 12/03 close is settled (after 16:30 ET 12/03), grade it, then work BOTTOM LINE § OPEN in order. If it is not yet settled, re-check the cause with PROME (WALTER and REGINALD own it), then do any open item that does not need the close.
-- **Zone note:** the 12/02 close of 68.45 was INSIDE CM-KRW-002 (68.32–68.54), not above it; see CM-KRW-008 for the outcome timing.
-- **Next dates:** Fri 12/04 payrolls and the Q2 pivot check; Wed 12/09 FOMC; Fri 12/18 rebalance and options expiry; 12/30 rebalance after-check.
+## RESUME HERE (written at the 12/03 B closeout, 13:23 ET (`date`); read this first)
+- **First job: grade the 12/03 settled close** (Yahoo regular session) against the view, then work BOTTOM LINE § OPEN in order. Session 12/03 B closed out at 13:23 ET on Will's word, before the close.
+- **Price:** last settled close $68.45 (12/02). 12/03 intraday: low $66.01 (−3.56%, 09:45 ET); $66.89 (−2.29%) at 13:18 ET; volume about 5x normal for the hour; puts 8.6 to 1 by midday (OBS-KRW-032, -037 to -039). Not graded.
+- **Cause on the record (REGINALD 10:43 and 11:45 ET; WALTER 001, 014):** no bank, credit, funding or regulator event; nothing dated 04:00–05:30 ET; the fall began about 05:25 ET after bitcoin's overnight crash, and the 12/02 post-quantum statements (Big Tech statement and Cloudflare's CEO post after the 12/02 close; Cloudflare's 2027 deadline at 07:13 ET 12/03). Selling was sector-wide, not by core vendor (OBS-KRW-048). Shares outstanding ROSE 3.3% into 12/02 (OBS-KRW-029).
+- **View (12/02, unchanged until graded):** about $65–72 through 12/31; 30% a close under $65, 5% under $60 (unscored). It changes in substance if 12/03 closes under 68.32 with KRE lagging KBWB: then rewrite `INSTRUMENT_VIEW.md`, packet TERRY. Expect the cause to be named as a non-rates fear shock and the $65 odds to rise.
+- **Patterns program (PROME brief, Will 12:46 ET):** plan `collection/RESEARCH_PLAN_2026-12-03.md`; Q9–Q15 run today, 0 of 8 graded readings passed. Useful descriptive figure: at a ~2.3% distance, $68.32 is reached within 5 sessions about 28% and within 20 about 57% (Q15; TERRY corrected 685bcad834).
+- **Zone note:** the 12/02 close of 68.45 was INSIDE CM-KRW-002 (68.32–68.54); see CM-KRW-008.
+- **Next dates:** Fri 12/04 payrolls and the Q2 pivot check; Wed 12/09 FOMC; ~12/09 FINRA 11/28 short interest; Fri 12/18 rebalance and options expiry; 12/30 rebalance after-check; ~1/14 JPMorgan and Citi.
 
 ## Current judgment (KREW's own: the 12/03 intraday paragraph first, then the 12/02 judgment it is graded against)
 
@@ -82,22 +82,20 @@ Seam asks to REGINALD, TERRY and HENRY: all answered 2026-12-02 and checked agai
 
 Payrolls Fri 12/04 (10Y reaction, KRE on a yield-up day); FOMC 12/09; index rebalance Fri 12/18 (verified from the prospectus rule; same day as quarterly options expiry) and secondary reweighting Tue 12/29; KRE's December distribution expected Mon 12/21 (pattern, not announced); FINRA 11/28 short interest (publishes about 12/09); **today after the close: grade OBS-KRW-025 at the settled close, the routine's first marking test (CM-KRW-002 meets price), options hand run 2**; S&P's December additions and deletions, when announced, go in as a dated note beside `PREVIEW_FROZEN.csv` (PROME 09:3x ET); the rebalance after-check on holdings dated on or after Wed 12/30; January bank earnings from 1/13. Proof test: `PROME/DOCKET.tsv` line 1385, 2027-01-04.
 
-## BOTTOM LINE — 2026-12-03 (09:40 ET)
+## BOTTOM LINE — 2026-12-03 B (closed out 13:23 ET (`date`), before the 12/03 close)
 
-- **WORK:** SET 5 built and committed: 5A rebalance preview, past test NO EDGE, preview frozen; 5B earnings calendar; 5C volatility profile; 5D sister funds; 5E intraday shape; 5F `FACT_SHEET.md`. Prior bottom line → `archive/STATUS_rotation_2026-12-03.md`.
-- **CHECKS:** boot checks clean (corrections rc 0, staleness rc 0, read cap rc 0, heuristic perimeter, READS undeclared). Each helper's rules commit was verified to come before its build; the 5E input hashes match; the 5B late amendment is labelled and its first-rule result kept; the present decline was placed in the 5D test by KREW. Two typed clocks caught and corrected to `date`.
-- **DELIVERY:** 5A packet to PROME (after-check row registered by PROME) and to TERRY; the 5B–5F packet to PROME and an INFO packet to TERRY; a time-critical message to PROME at 09:39 ET on the intraday break.
-- **AFTER CLOSEOUT 12/03 (10:0x–10:16 ET, Will's ask):** cold-boot review by a blank Opus reader (7/10 caught up, 5/10 efficient); fixes: CM-KRW-008 zone correction, the RESUME HERE block, study paragraphs to the archive, the QUESTIONS index; charter BOOT edits on Will's "yes" (10:07 ET, 40c6886671); the double-read flagged to PROME.
-- **ALSO 12/03 (after the bottom line was first written):** Q3 run (INFORMATIVE, fragile) and Q8 defined and run (NO EDGE), both rules committed first; intraday breadth snapshot.
-- **OPEN, CARRIED TO NEXT SESSION (closed out 2026-12-03 09:56 ET (`date`) for Will's machine switch, before the 12/03 close):**
-  1. **Grade the 12/03 settled close against the view.** The intraday break under 68.32 is OBS-KRW-025 and -026. If the close is under 68.32 with KRE lagging KBWB, rewrite `INSTRUMENT_VIEW.md` and send TERRY a packet.
-  2. Run `routine.py --append`: the first marking test (CM-KRW-002 met), with outcome rows written by hand.
-  3. Options hand run 2 (12/03).
-  4. The share-count check: whether the fund itself was sold on 12/03 (State Street shares outstanding, next workbook).
-  5. Update `REGINALD_BRIEF.md` if the record changed.
-  6. Classify 12/03 under Q8 once FRED posts 12/03.
-  7. The Q2 pivot check, Fri 12/04.
-  8. The S&P add/delete note beside `PREVIEW_FROZEN.csv` when announced.
-  9. The rebalance after-check on holdings dated on or after 12/30.
-  10. READS registration (PROME).
-  - Optional second breadth snapshot: skipped (closed out first).
+- **WORK:** cause of the 12/03 break asked and answered (REGINALD, WALTER; OBS-KRW-030, -031, -036, -040); 12/02 share count (creations, OBS-KRW-029); day context: size, volume (Yahoo intraday-bar artifact found), options flow (OBS-KRW-032 to -039); patterns program: plan plus Q9–Q15, 8 graded readings, 0 passed (Q9 TOO FEW; Q10 A, B NO EDGE; Q11 NO EDGE by 0.01; Q12 NO EDGE; Q13 TOO FEW; Q14 NO EDGE; Q15 NO EDGE); DEWEY's 10/22 core-vendor map applied to 12/03 (no sort, OBS-KRW-048). Prior bottom line → `archive/STATUS_rotation_2026-12-03.md`.
+- **CHECKS:** boot: corrections rc 1 → COR-20261203-02 receipted NO-OP → rc 0; staleness rc 0; read cap rc 0 (heuristic perimeter, READS undeclared). Every study's rules committed before its run (bb0c9af246, 4bd81f04c7, 5334301bf9, 6516c5c018). Typed clocks caught four times and corrected to `date`/commit time. Peer claims verified at artifacts (REGINALD 4035fb556a, WALTER card 014, PROME 03f102ce75). Start-of-session pull refused (other desks' dirty files); origin had nothing new.
+- **DELIVERY:** REGINALD ASK (answered 4035fb556a); TERRY: Q9–Q12 figures (b45aa01f76) and the Q15 CORRECTION (685bcad834), both doorbelled; PROME: wave 1 packet (c69c30a4c6) and this closeout packet; all doorbelled where live.
+- **OPEN, CARRIED TO NEXT SESSION:**
+  1. **Grade the 12/03 settled close against the view.** If under 68.32 with KRE lagging KBWB, rewrite `INSTRUMENT_VIEW.md` (the cause: a non-rates fear shock; no bank content per REGINALD) and send TERRY a packet. Recompute Q15's distance figures at the close.
+  2. Label 12/03 under Q9, Q10, Q11, Q12, Q13 and Q15 (each README § Today), once OCC's 12/03 volume posts for Q9.
+  3. Send REGINALD the settled-close CUBI line (his 10:43 ET ask).
+  4. Run `routine.py --append`: the first marking test (CM-KRW-002 met), outcome rows by hand.
+  5. Options hand run 2 (12/03 session) and the OCC open-interest change: which lines opened (the Mar-27 50P, 13,033 traded vs OI 83).
+  6. State Street 12/03 shares outstanding (was the fund sold on 12/03?).
+  7. Update `REGINALD_BRIEF.md` (the record changed: break, cause, flows).
+  8. Classify 12/03 under Q8 once FRED posts 12/03.
+  9. The Q2 pivot check, Fri 12/04 (plan W6).
+  10. The S&P add/delete note beside `PREVIEW_FROZEN.csv` when announced; the rebalance after-check on or after 12/30.
+  11. READS registration (PROME).

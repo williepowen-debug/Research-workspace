@@ -21,3 +21,28 @@
 **SET 4 (`collection/calendar/`, `holders/`, `liquidity/`; rules 00a192c0d6 before any table):** (4A) 36 calendar tests since 2006, none survives correction (all SEEN); the last ten sessions of the year rose 74% of the time, the opposite of tax-loss selling; 12/03 → 12/31 base rate median +2.39%, up 14 of 20 years (base rate only; the forward view stands). (4B) 558 13F filers at 9/30: Morgan Stanley 19.1M shares, Goldman 15.4M, Citigroup 8.8M, Ontario's HOOPP 8.4M, BofA 4.3M; reported longs sum to 2.06× the share count (lent shares counted twice: not ownership); 13F cannot show the 11/13–11/24 round trip; the 12/31 filings arrive about 2/15/2027 (OBS-KRW-022). (4C) about $1.1B a day trades, 27.5% of the shares daily (about 68× a year), close within ±0.26% of NAV on 95% of days, State Street median spread 0.01%; in March 2023 volume rose to $1.7B and the fund grew from 37.8M to 63.9M shares with the close within half a percent of NAV (OBS-KRW-020).
 **SET 5 (12/03; rules committed before each table):** (5A, `collection/rebalance/2026-12-18/`) Trading around the last 8 rebalances: TESTED, NO EDGE (PRE median +0.05 pp, POST −0.27 pp); the 12/18 flow is modelled at about $173M each way, with the largest name 1.2 days of its volume; additions and deletions UNKNOWN; the preview is frozen and graded on holdings dated on or after 12/30 (DOCKET row by PROME). The fund is far more equal-weighted than in 2024 (largest holding 4.84% → 1.15%). S&P methodology refused curl under WQ-820 A (403): the weighting is MODELLED. (5B, `earnings/`) JPM and C Thu 1/14 and USB Fri 1/15 CONFIRMED; the heaviest holding days are ESTIMATED Wed 1/20 (8 names, 8.97%), Fri 1/22 and Thu 1/21; 29 of the top 30 dates are estimates. (5C, `volatility/`) RV21 18.6% (percentile 29) against SPY 31.4%: the KRE/SPY ratio of 0.59 is the lowest since 2006; down days are no worse than up days; volatility after a decline's low does not fall: TESTED, NO EDGE; implied volatility UNUSABLE from the free chain. (5D, `sisters/`) KBE overlaps 67.6%, QABA 48.7%, IAT 26.1%; KBWR is now FDIQ; KRE fell less than KBWB by the trigger → better next 63 sessions: INFORMATIVE at the minimum 8 (fragile); the present decline is in that group and not tracking it (review note). (5E, `intraday/`) All of KRE's gain since 2006 came overnight (+933% against −77% in session); per day, KRE moves less overnight than SPY (0.34 against 0.43, DIFFERS, paired-sample caveat); the first half hour holds 62% of the range (58 sessions); JPMorgan-day lag happens in the session.
 **SET 2B, options (`collection/options/`; run 1 of 2 before routine.py; volume and open interest only, not flow):** 12/02 put/call volume 2.22 (73rd percentile of two years, OCC); last 20 sessions median 3.70 vs 1.41 two-year; total volume ordinary. The largest put lines sit at the support zone and expire 12/18, the rebalance day (Dec 69P 66,445; Dec 68P 33,609); the Jan 62P (82,309) sits at the 2026 low. OBS-KRW-017, -018.
+
+
+---
+
+# Rotated verbatim from STATUS.md at the 12/03 B closeout (13:2x ET)
+
+## BOTTOM LINE — 2026-12-03 (09:40 ET)
+
+- **WORK:** SET 5 built and committed: 5A rebalance preview, past test NO EDGE, preview frozen; 5B earnings calendar; 5C volatility profile; 5D sister funds; 5E intraday shape; 5F `FACT_SHEET.md`. Prior bottom line → `archive/STATUS_rotation_2026-12-03.md`.
+- **CHECKS:** boot checks clean (corrections rc 0, staleness rc 0, read cap rc 0, heuristic perimeter, READS undeclared). Each helper's rules commit was verified to come before its build; the 5E input hashes match; the 5B late amendment is labelled and its first-rule result kept; the present decline was placed in the 5D test by KREW. Two typed clocks caught and corrected to `date`.
+- **DELIVERY:** 5A packet to PROME (after-check row registered by PROME) and to TERRY; the 5B–5F packet to PROME and an INFO packet to TERRY; a time-critical message to PROME at 09:39 ET on the intraday break.
+- **AFTER CLOSEOUT 12/03 (10:0x–10:16 ET, Will's ask):** cold-boot review by a blank Opus reader (7/10 caught up, 5/10 efficient); fixes: CM-KRW-008 zone correction, the RESUME HERE block, study paragraphs to the archive, the QUESTIONS index; charter BOOT edits on Will's "yes" (10:07 ET, 40c6886671); the double-read flagged to PROME.
+- **ALSO 12/03 (after the bottom line was first written):** Q3 run (INFORMATIVE, fragile) and Q8 defined and run (NO EDGE), both rules committed first; intraday breadth snapshot.
+- **OPEN, CARRIED TO NEXT SESSION (closed out 2026-12-03 09:56 ET (`date`) for Will's machine switch, before the 12/03 close):**
+  1. **Grade the 12/03 settled close against the view.** The intraday break under 68.32 is OBS-KRW-025 and -026. If the close is under 68.32 with KRE lagging KBWB, rewrite `INSTRUMENT_VIEW.md` and send TERRY a packet.
+  2. Run `routine.py --append`: the first marking test (CM-KRW-002 met), with outcome rows written by hand.
+  3. Options hand run 2 (12/03).
+  4. The share-count check: whether the fund itself was sold on 12/03 (State Street shares outstanding, next workbook).
+  5. Update `REGINALD_BRIEF.md` if the record changed.
+  6. Classify 12/03 under Q8 once FRED posts 12/03.
+  7. The Q2 pivot check, Fri 12/04.
+  8. The S&P add/delete note beside `PREVIEW_FROZEN.csv` when announced.
+  9. The rebalance after-check on holdings dated on or after 12/30.
+  10. READS registration (PROME).
+  - Optional second breadth snapshot: skipped (closed out first).

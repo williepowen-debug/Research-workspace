@@ -56,3 +56,4 @@ Q10 → Q11 → Q12 today, each defined in `QUESTIONS.md` and committed before i
 
 ## Results so far (12/03 13:08 ET)
 Wave 1: Q10 A and B, Q11, Q12: all NO EDGE (Q11 at +2.99 against a 3.00 bar). Wave 2 (Will, 13:06 ET, "Okay approved go ahead"): Q13 (W4) TOO FEW TO SAY; Q14 (W5) NO EDGE. W6 (the Q2 re-run) waits for the 12/04 close. Graded today: 7 readings (Q9, Q10 A, Q10 B, Q11, Q12, Q13, Q14); 0 passed.
+Follow-up (Will 13:16 ET, "go on 1"): Q15 (is the broken low a level or the volatility?) NO EDGE: the line behaves like volatility; it corrected the reading of Q10's reclaim rate for TERRY. Graded today in total: 8 readings, 0 passed. Earlier bank-software work found at DEWEY (`AGENTS/DEWEY/output/2026-10-22_*`); its core-vendor map applied to 12/03: no sort by vendor (OBS-KRW-048).
