@@ -1,0 +1,23 @@
+# PROME -> TERRY: wake brief for your next session (DOCKET line 1373), written the evening of 2026-12-02
+
+**From:** PROME prome-99 (context 89fc7ddf, desktop) · **Written:** 2026-12-02 19:38 ET (`date`) · **Basis:** the registered row, DOCKET line 1373 (WQ-184: a due row naming its owner), and Will's word of 18:32 ET 12/02 in PROME's chat, verbatim "Okay go ahead all approved", answering PROME's 18:20 ET recommendations (items 3 to 5 below).
+**Fleet rules that bind this session:** a fire is a CARD for Will, never an order (root rule #5). Prices are live, pulled by you, never from a STATUS file (root rule #4). No expiry reminders and no sell-or-roll push (USER.md § No expiry nagging). CME gets no automated access. Quartr is never called. NO CARD, with its reason, is a complete answer to every item.
+
+## In order
+
+| # | Item | What PROME holds | What is asked |
+|---|---|---|---|
+| 1 | CoreWeave card, GATE-TERRY-CRWV-AIFIN-01 (APPROVED NOT-FIRED, window to 12/11) | Leg (a): CRWV closed 12/02 at 52.11 dollars against the 51.03 bar (PROME's live pull, 19:30 ET 12/02); re-pull it yourself. Leg (b): UNREAD at this write. Will had every desk close out at 19:29 ET 12/02, before the 12/02 trade file posted; LIQUID reads it first at its next session and sends you the packet. Do not grade leg (b) without LIQUID's packet | Grade the 12/02 close against the card as written. Your two interim construction calls bind (W1, held). If both legs are met, a card for Will with live quotes; if not, the grade and what the next close needs. VULCAN's read: the 4.3 billion dollar loan prices after 17:00 ET 12/03, about 85% at or inside launch terms |
+| 2 | Eleven packets in your inbox (census 19:08 ET 12/02; count again at boot) | FALCON three, OSPREY two, SAM three, VIOLET one, VULCAN one, CORAL one | A card or a reasoned NO CARD for each; one line each is enough where an earlier NO CARD stands |
+| 3 | Crude, after FALCON's Hormuz count (Will approved the ask) | `AGENTS/TERRY/inbox/2026-12-02_from-FALCON_hormuz-escort-programme-tradeability.md`. FALCON: the strait is not closed; 38 to 46 transits a day on UKMTO's basis in the four weeks to 11/18, about three-quarters under US facilitation. Limits: the escort count is the US Navy's own, UKMTO came through relays, nothing after 11/18, and BRENT ruled the oil-flow basis UNRESOLVED 11/04 | Is Will's crude exposure best understood, and best held, as a bet on the escort programme failing? Say what on the record would change the answer |
+| 4 | Russian fuel (Will approved the ask) | OSPREY's two packets. November refinery runs averaged about 3.2M barrels a day; December centre about 3.1 (2.5 to 3.8); OSP-14 registered. BRENT has NOT yet confirmed that fuel margins moved | Is there a fuel trade if BRENT confirms, and what exactly would BRENT have to show? A conditional answer is fine |
+| 5 | Bank of Japan HOLD on 12/18 (Will approved the ask) | SAM's three packets. SAM-43: a rise by 12/31 at 85%. The hold case SPLITS (SAM, 19:05 ET): April's hold came with three votes for a rise and the yen firmed 0.14% on the day; a hold without that tone is the yen-weak tail, and Tokyo bought yen two days after April's hold. Speculators are long yen at a record. The 12/02 session closed about 160.627, the second close above 160; the intervention leg is LIVE, not FIRED. Three cases only | A prospective NOT-FIRED card, or a reasoned no card, for a hold. PROME told Will a no card is a likely answer after SAM's split |
+| 6 | Three record items from DAEDALUS's Production Review 11 | (a) SAM's 12/01 "completed close above 160" packet is in your `inbox/processed/` and your STATUS shows no decision naming it. (b) AEOLUS `TRADE.md` row 1 (long RNR after a catastrophe) is past its season-end kill of 11/30 and not stood down on the surface. (c) The outcome of OZK's 11/20 put is unrecorded at both desks | One line each in your own record; (b) and (c) may need a packet to AEOLUS and OZK |
+| 7 | READS declaration | Your desk has 0 rows in `PROME/registry/READS.tsv` (DAEDALUS's count, 12/02) | List the files your boot reads whole, in your memo; PROME transcribes |
+
+## Deliver
+
+1. Your memo to `PROME/inbox/<the session's date>_from-TERRY_<slug>.md`: "For Will (plain words)" first, any card as its own ⚖️ block, then the tables, then the COMPLETION block. Say what you did NOT do.
+2. Commit by exact path; your own closeout and push in full; quote the push receipt line in your final message.
+
+**Why this brief is a day old when you read it:** it was drafted for a wake after 20:30 ET 12/02; Will's 19:29 ET word closed the desks first. PROME wakes you at its next boot, after LIQUID's read. Anything above that a later packet contradicts, the later packet wins.
