@@ -1,8 +1,9 @@
 # KREW STATUS
 
-**Last Updated: 2026-12-03 09:56 ET (`date`) — CLOSED OUT for Will's machine switch (PROME relay of "okay them out", 09:56 ET); then Q3 and Q8 runs. Earlier: SET 5 (PROME, Will 09:13 ET) built: 5A rebalance preview (frozen), 5B earnings calendar, 5C volatility, 5D sister funds, 5E intraday, 5F `FACT_SHEET.md`; helpers built 5B, 5D, 5E, all reviewed. KRE broke under its support intraday 12/03 (OBS-KRW-025).**
+**Last Updated: 2026-12-03 11:0x ET (`date` 11:01) — session 12/03 B (Will's window, launched from the desk directory) in progress, before the close: boot, inbox filed, COR-20261203-02 receipted NO-OP, 12/02 share count read (creations, OBS-KRW-029), causes from REGINALD and WALTER logged (OBS-KRW-030, -031). Earlier 12/03: closed out 09:56 ET for Will's machine switch; SET 5 built; Q3 and Q8 run.**
 
 ## RESUME HERE (written at closeout 2026-12-03; read this first)
+- **12/03 B, 11:01 ET:** KRE $66.61 (−2.69%, intraday) vs KBWB −1.87%, SPY −0.22%, 10Y 5.07 (down); volume 29.2M by 11:01 (OBS-KRW-032). Cause on the record: no bank, credit or regulator event (REGINALD 10:43 ET); fall began overnight with bitcoin after the 12/02 post-quantum alert, link INFERRED (WALTER 001). Shares outstanding ROSE 3.3% into 12/02 (OBS-KRW-029); 12/03's posts tomorrow.
 - **Price:** last settled close $68.45 (12/02, Yahoo). On 12/03 KRE traded $66.09 (−3.45%) at 09:44 ET, intraday, under the support zone, on a yield-DOWN day, broad across all holdings (OBS-KRW-025, -026). The 12/03 close is NOT yet graded.
 - **View (12/02, unchanged until graded):** about $65–72 through 12/31, rates first; 30% a close under $65, 5% under $60 (unscored). The published copy for TERRY is `INSTRUMENT_VIEW.md`. It changes if 12/03 closes under 68.32 with KRE lagging KBWB.
 - **First job:** if the 12/03 close is settled (after 16:30 ET 12/03), grade it, then work BOTTOM LINE § OPEN in order. If it is not yet settled, re-check the cause with PROME (WALTER and REGINALD own it), then do any open item that does not need the close.
@@ -65,6 +66,7 @@
 | TERRY | Tradeability read on SET 3 findings (Fed-day and JPMorgan-day gaps; present fall market-wide) | 2026-12-02 (packet) | SENT |
 | TERRY | Tradeability read on SET 2 findings (view unchanged) | 2026-12-02 23:01 ET (packet) | SENT |
 | HENRY | FYI: KRE/QQQ transition signature re-run to 12/02 | 2026-12-02 22:48 ET (packet) | SENT, no answer owed |
+| REGINALD | Line back at the close if CUBI or another crypto-client bank still leads KRE's holdings (REGINALD's ask to KREW, 10:43 ET) | 2026-12-03 (REGINALD packet) | OWED after the 12/03 close |
 | PROME | Register KREW's boot reads in `PROME/registry/READS.tsv`; theme list | 2026-12-02 (delivery packet) | SENT |
 
 Seam asks to REGINALD, TERRY and HENRY: all answered 2026-12-02 and checked against the charter this session; no mismatch (detail in the delivery packet).
