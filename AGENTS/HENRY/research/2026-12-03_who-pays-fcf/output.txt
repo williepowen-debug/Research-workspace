@@ -1,0 +1,6 @@
+AMZN end 2026-09-30 OCF 168.3B | capex(PaymentsToAcquireProductiveAssets) 215.2B | FCF -46.9B | accn 0001018724-26-000040 | annual
+MSFT end 2026-09-30 OCF 195.9B | capex(PaymentsToAcquirePropertyPlantAndEquipment) 135.9B | FCF 60.0B | accn 0001193125-26-436133 | FY2026-06-30+YTD('2026-07-01', '2026-09-30')-PY('2025-07-01', '2025-09-30')
+GOOGL end 2026-09-30 OCF 179.6B | capex(PaymentsToAcquirePropertyPlantAndEquipment) 159.8B | FCF 19.7B | accn 0001652044-26-000084 | FY2025-12-31+YTD('2026-01-01', '2026-09-30')-PY('2025-01-01', '2025-09-30')
+META end 2026-09-30 OCF 133.1B | capex(PaymentsToAcquirePropertyPlantAndEquipment) 104.4B | FCF 28.6B | accn 0001628280-26-066773 | FY2025-12-31+YTD('2026-01-01', '2026-09-30')-PY('2025-01-01', '2025-09-30')
+ORCL end 2026-08-31 OCF 46.9B | capex(PaymentsToAcquirePropertyPlantAndEquipment) 75.7B | FCF -28.7B | accn 0001193125-26-389274 | FY2026-05-31+YTD('2026-06-01', '2026-08-31')-PY('2025-06-01', '2025-08-31')
+TOTAL FCF TTM 32.7B
