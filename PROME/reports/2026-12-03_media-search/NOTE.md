@@ -38,3 +38,7 @@ PROME's own pull, `FORGE/tools/market-data/fetch.py price`, 18:05 ET, 12/03 clos
 | Crypto exchange | COIN −9.92% |
 
 Reading (INFERRED, descriptive): not a small-cap sell-off (IWM flat). The fall deepens with distance from JPMorgan and is deepest in crypto-linked banks and in the software suppliers that small banks depend on (the second-leg theme registered for 12/10, DOCKET line 1425, already visible on day one). Not established: whether the pattern holds across all of KRE's holdings (KREW's data), or is just higher-beta names falling more on any down day.
+
+## Correction, 2026-12-03 18:14 ET (`date`): the first cut above is not supported
+
+KREW's Q22 on all 167 holdings, rules committed before the run (packet `PROME/inbox/processed/2026-12-03_from-KREW_Q22-cross-section-sorts-by-beta-only.md`, 91eb76df30): the 12/03 fall sorts by each name's ordinary beta only (t −3.76). The crypto or fintech group did no worse than the rest (+0.07 points, t +0.17) and no core-supplier class met the bar. PROME's twenty tickers were higher-beta names it picked; the pattern in the table above is beta, plus one real outlier, CUBI (−4.79 points beyond its beta). The software suppliers' own share falls (FIS, FISV, JKHY) are a separate fact about those stocks and are not tested by Q22.
