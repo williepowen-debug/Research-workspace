@@ -41,3 +41,11 @@ A release accepted (or stated as issued) before 16:00 ET counts on that day's se
 - An estimate is a pattern, not an announcement; companies move dates.
 - Weights are as of 2026-12-02 and change at the 2026-12-18 rebalance (names may enter or leave the top 30).
 - This is a calendar of dates. It says nothing about what any release will contain, nor about KRE's move on those days.
+
+## Amendment 1 (2026-12-03 09:35 ET, written AFTER the first by-day table existed; it says so)
+
+**What happened.** The first build used the committed ESTIMATED mapping (the nth same weekday of the month). January 2026 began on a Thursday and January 2027 begins on a Friday, so that mapping moved every Thursday and Friday release one week later than the Monday-to-Wednesday releases of the same 2026 week: the 2026 week of January 19-23 was split across two 2027 weeks. That is an artifact of where January 1 falls, not a company pattern, and it also departs from the task's wording ("same weekday and week of January").
+
+**New rule (primary from now on).** ESTIMATED = the same weekday in the same calendar week of the month: weeks run Monday to Sunday and week 1 is the week holding the 1st of the month. For a 2026 to 2027 January mapping this equals the same weekday 364 days later (it keeps Martin Luther King Jr. Day weeks aligned: 2026-01-19 and 2027-01-18). If the target day falls outside the month, the same weekday 364 days later is used and the row says so. Clock time and the session rule are unchanged.
+
+**What is kept.** The rule-1 result is not deleted: `per_name.csv` carries its session in `q4_2026_session_rule1`, `by_day_rule1.csv` is its by-day table, and the README reports its three heaviest days beside the primary ones. The selection of the Q4 2025 release is also clarified after seeing the data: an item 2.02 8-K whose exhibit only announces the release date (WesBanco, 2026-01-05) is not the release and is skipped; the build names it.

@@ -1,0 +1,12 @@
+session,weekday,kre_names_reporting,kre_weight_sum_pct,kre_tickers,large_banks_same_session,kre_confirmed,kre_estimated
+2027-01-13,Wed,1,1.189,UCB,BAC WFC,0,1
+2027-01-14,Thu,1,1.134,HOMB,JPM C,0,1
+2027-01-15,Fri,1,1.079,RF,USB PNC,0,1
+2027-01-19,Tue,1,1.070,BOKF,,0,1
+2027-01-20,Wed,8,8.972,WTFC OZK NIC TFC FNB ONB BKU ZION,,1,7
+2027-01-21,Thu,5,5.700,UBSI PNFP TXCP FULT AUB,,0,5
+2027-01-22,Fri,6,6.881,EBC GBCI EWBC ASB COLB SSB,,0,6
+2027-01-26,Tue,1,1.129,WSFS,,0,1
+2027-01-27,Wed,2,2.244,PB WSBC,,0,2
+2027-01-28,Thu,2,2.324,VLY FIBK,,0,2
+2027-01-29,Fri,2,2.210,ABCB AX,,0,2

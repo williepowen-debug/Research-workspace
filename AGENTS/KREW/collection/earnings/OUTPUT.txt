@@ -1,0 +1,86 @@
+UTC check 0001193125-26-002643: JSON 2026-01-05T21:55:51.000Z -> ET 2026-01-05 16:55:51; index page 'Accepted' 2026-01-05 16:55:51: MATCH
+UTC check 0001193125-26-024588: JSON 2026-01-27T21:37:00.000Z -> ET 2026-01-27 16:37:00; index page 'Accepted' 2026-01-27 16:37:00: MATCH
+
+Holdings: AGENTS/KREW/collection/rebalance/2026-12-18/source/holdings-daily-us-en-kre.xlsx (As of 02-Dec-2026), top 30 weight sum 33.932%
+KRE: 30 names; CONFIRMED 1, ESTIMATED 29, UNDATED 0
+LARGE: 6 names; CONFIRMED 3, ESTIMATED 3, UNDATED 0
+
+Per name:
+  KRE   UCB   w= 1.189313  Q4 2025 2026-01-14 07:41 Wed -> session 2026-01-14 | Q4 2026 2027-01-13 Wed 07:41 ET (last year's time) -> session 2027-01-13 ESTIMATED
+  KRE   VLY   w= 1.184919  Q4 2025 2026-01-29 07:03 Thu -> session 2026-01-29 | Q4 2026 2027-01-28 Thu 07:03 ET (last year's time) -> session 2027-01-28 ESTIMATED | rule 1: no 5th such weekday in 2027-01: last one used
+  KRE   EBC   w= 1.173996  Q4 2025 2026-01-22 16:28 Thu -> session 2026-01-23 | Q4 2026 2027-01-21 Thu 16:28 ET (last year's time) -> session 2027-01-22 ESTIMATED (rule 1: 2027-01-29)
+  KRE   GBCI  w= 1.173574  Q4 2025 2026-01-22 16:46 Thu -> session 2026-01-23 | Q4 2026 2027-01-21 Thu 16:46 ET (last year's time) -> session 2027-01-22 ESTIMATED (rule 1: 2027-01-29)
+  KRE   WTFC  w= 1.167552  Q4 2025 2026-01-20 17:10 Tue -> session 2026-01-21 | Q4 2026 2027-01-19 Tue 17:10 ET (last year's time) -> session 2027-01-20 ESTIMATED
+  KRE   PB    w= 1.165227  Q4 2025 2026-01-28 06:45 Wed -> session 2026-01-28 | Q4 2026 2027-01-27 Wed 06:45 ET (last year's time) -> session 2027-01-27 ESTIMATED
+  KRE   UBSI  w= 1.162042  Q4 2025 2026-01-22 08:00 Thu -> session 2026-01-22 | Q4 2026 2027-01-21 Thu 08:00 ET (last year's time) -> session 2027-01-21 ESTIMATED (rule 1: 2027-01-28)
+  KRE   OZK   w= 1.159427  Q4 2025 2026-01-20 16:05 Tue -> session 2026-01-21 | Q4 2026 2027-01-19 Tue 16:05 ET (last year's time) -> session 2027-01-20 ESTIMATED
+  KRE   NIC   w= 1.157229  Q4 2025 2026-01-20 16:16 Tue -> session 2026-01-21 | Q4 2026 2027-01-19 Tue 16:16 ET (last year's time) -> session 2027-01-20 ESTIMATED
+  KRE   PNFP  w= 1.156167  Q4 2025 2026-01-21 16:38 Wed -> session 2026-01-22 | Q4 2026 2027-01-20 Wed 16:38 ET (last year's time) -> session 2027-01-21 ESTIMATED
+  KRE   EWBC  w= 1.150521  Q4 2025 2026-01-22 16:07 Thu -> session 2026-01-23 | Q4 2026 2027-01-21 Thu 16:07 ET (last year's time) -> session 2027-01-22 ESTIMATED (rule 1: 2027-01-29)
+  KRE   TXCP  w= 1.140665  Q4 2025 2026-01-22 06:00 Thu -> session 2026-01-22 | Q4 2026 2027-01-21 Thu 06:00 ET (last year's time) -> session 2027-01-21 ESTIMATED (rule 1: 2027-01-28)
+  KRE   FULT  w= 1.140122  Q4 2025 2026-01-21 16:33 Wed -> session 2026-01-22 | Q4 2026 2027-01-20 Wed 16:33 ET (last year's time) -> session 2027-01-21 ESTIMATED
+  KRE   FIBK  w= 1.139214  Q4 2025 2026-01-28 16:10 Wed -> session 2026-01-29 | Q4 2026 2027-01-27 Wed 16:10 ET (last year's time) -> session 2027-01-28 ESTIMATED
+  KRE   ASB   w= 1.134663  Q4 2025 2026-01-22 16:16 Thu -> session 2026-01-23 | Q4 2026 2027-01-21 Thu 16:16 ET (last year's time) -> session 2027-01-22 ESTIMATED (rule 1: 2027-01-29)
+  KRE   HOMB  w= 1.134484  Q4 2025 2026-01-14 17:18 Wed -> session 2026-01-15 | Q4 2026 2027-01-13 Wed 17:18 ET (last year's time) -> session 2027-01-14 ESTIMATED
+  KRE   COLB  w= 1.129908  Q4 2025 2026-01-22 17:24 Thu -> session 2026-01-23 | Q4 2026 2027-01-21 Thu 17:24 ET (last year's time) -> session 2027-01-22 ESTIMATED (rule 1: 2027-01-29)
+  KRE   WSFS  w= 1.128822  Q4 2025 2026-01-26 16:10 Mon -> session 2026-01-27 | Q4 2026 2027-01-25 Mon 16:10 ET (last year's time) -> session 2027-01-26 ESTIMATED
+  KRE   TFC   w= 1.122917  Q4 2025 2026-01-21 06:31 Wed -> session 2026-01-21 | Q4 2026 2027-01-20 Wed time not given; last year's 06:31 ET used -> session 2027-01-20 CONFIRMED
+  KRE   SSB   w= 1.118227  Q4 2025 2026-01-22 16:06 Thu -> session 2026-01-23 | Q4 2026 2027-01-21 Thu 16:06 ET (last year's time) -> session 2027-01-22 ESTIMATED (rule 1: 2027-01-29)
+  KRE   ABCB  w= 1.117487  Q4 2025 2026-01-29 16:16 Thu -> session 2026-01-30 | Q4 2026 2027-01-28 Thu 16:16 ET (last year's time) -> session 2027-01-29 ESTIMATED | rule 1: no 5th such weekday in 2027-01: last one used
+  KRE   FNB   w= 1.103976  Q4 2025 2026-01-21 07:31 Wed -> session 2026-01-21 | Q4 2026 2027-01-20 Wed 07:31 ET (last year's time) -> session 2027-01-20 ESTIMATED
+  KRE   ONB   w= 1.102073  Q4 2025 2026-01-21 07:18 Wed -> session 2026-01-21 | Q4 2026 2027-01-20 Wed 07:18 ET (last year's time) -> session 2027-01-20 ESTIMATED
+  KRE   AUB   w= 1.100829  Q4 2025 2026-01-22 07:01 Thu -> session 2026-01-22 | Q4 2026 2027-01-21 Thu 07:01 ET (last year's time) -> session 2027-01-21 ESTIMATED (rule 1: 2027-01-28)
+  KRE   AX    w= 1.092407  Q4 2025 2026-01-29 16:11 Thu -> session 2026-01-30 | Q4 2026 2027-01-28 Thu 16:11 ET (last year's time) -> session 2027-01-29 ESTIMATED | rule 1: no 5th such weekday in 2027-01: last one used
+  KRE   BKU   w= 1.081661  Q4 2025 2026-01-21 06:47 Wed -> session 2026-01-21 | Q4 2026 2027-01-20 Wed 06:47 ET (last year's time) -> session 2027-01-20 ESTIMATED
+  KRE   RF    w= 1.079435  Q4 2025 2026-01-16 06:01 Fri -> session 2026-01-16 | Q4 2026 2027-01-15 Fri 06:01 ET (last year's time) -> session 2027-01-15 ESTIMATED
+  KRE   WSBC  w= 1.078409  Q4 2025 2026-01-27 16:37 Tue -> session 2026-01-28 | Q4 2026 2027-01-26 Tue 16:37 ET (last year's time) -> session 2027-01-27 ESTIMATED | WSBC 2026-01-05 item 2.02 8-K is the announcement of the release date (exhibit 99.1 saved: 'Results ... expected to be released after the market close on Tuesday, January 27, 2026'), not the release
+  KRE   ZION  w= 1.077193  Q4 2025 2026-01-20 16:09 Tue -> session 2026-01-21 | Q4 2026 2027-01-19 Tue 16:09 ET (last year's time) -> session 2027-01-20 ESTIMATED
+  KRE   BOKF  w= 1.069823  Q4 2025 2026-01-16 16:03 Fri -> session 2026-01-20 | Q4 2026 2027-01-15 Fri 16:03 ET (last year's time) -> session 2027-01-19 ESTIMATED
+  LARGE JPM   w=        -  Q4 2025 2026-01-13 06:41 Tue -> session 2026-01-13 | Q4 2026 2027-01-14 Thu about 06:45 ET -> session 2027-01-14 CONFIRMED
+  LARGE BAC   w=        -  Q4 2025 2026-01-14 06:45 Wed -> session 2026-01-14 | Q4 2026 2027-01-13 Wed 06:45 ET (last year's time) -> session 2027-01-13 ESTIMATED
+  LARGE WFC   w=        -  Q4 2025 2026-01-14 06:28 Wed -> session 2026-01-14 | Q4 2026 2027-01-13 Wed 06:28 ET (last year's time) -> session 2027-01-13 ESTIMATED
+  LARGE C     w=        -  Q4 2025 2026-01-14 10:21 Wed -> session 2026-01-14 | Q4 2026 2027-01-14 Thu about 08:00 ET -> session 2027-01-14 CONFIRMED
+  LARGE USB   w=        -  Q4 2025 2026-01-20 06:49 Tue -> session 2026-01-20 | Q4 2026 2027-01-15 Fri before the open -> session 2027-01-15 CONFIRMED
+  LARGE PNC   w=        -  Q4 2025 2026-01-16 06:37 Fri -> session 2026-01-16 | Q4 2026 2027-01-15 Fri 06:37 ET (last year's time) -> session 2027-01-15 ESTIMATED
+
+Q4 2026 sessions, primary rule (Amendment 1) (by_day.csv):
+  2027-01-13 Wed  n= 1  w= 1.189%  UCB  | large: BAC WFC
+  2027-01-14 Thu  n= 1  w= 1.134%  HOMB  | large: JPM C
+  2027-01-15 Fri  n= 1  w= 1.079%  RF  | large: USB PNC
+  2027-01-19 Tue  n= 1  w= 1.070%  BOKF
+  2027-01-20 Wed  n= 8  w= 8.972%  WTFC OZK NIC TFC FNB ONB BKU ZION
+  2027-01-21 Thu  n= 5  w= 5.700%  UBSI PNFP TXCP FULT AUB
+  2027-01-22 Fri  n= 6  w= 6.881%  EBC GBCI EWBC ASB COLB SSB
+  2027-01-26 Tue  n= 1  w= 1.129%  WSFS
+  2027-01-27 Wed  n= 2  w= 2.244%  PB WSBC
+  2027-01-28 Thu  n= 2  w= 2.324%  VLY FIBK
+  2027-01-29 Fri  n= 2  w= 2.210%  ABCB AX
+  Three heaviest: 2027-01-20 (Wed, 8 names, 8.972%); 2027-01-22 (Fri, 6 names, 6.881%); 2027-01-21 (Thu, 5 names, 5.700%)
+
+Q4 2026 sessions, rule 1 as first committed (by_day_rule1.csv):
+  2027-01-13 Wed  n= 1  w= 1.189%  UCB  | large: BAC WFC
+  2027-01-14 Thu  n= 1  w= 1.134%  HOMB  | large: JPM C
+  2027-01-15 Fri  n= 1  w= 1.079%  RF  | large: USB PNC
+  2027-01-19 Tue  n= 1  w= 1.070%  BOKF
+  2027-01-20 Wed  n= 8  w= 8.972%  WTFC OZK NIC TFC FNB ONB BKU ZION
+  2027-01-21 Thu  n= 2  w= 2.296%  PNFP FULT
+  2027-01-26 Tue  n= 1  w= 1.129%  WSFS
+  2027-01-27 Wed  n= 2  w= 2.244%  PB WSBC
+  2027-01-28 Thu  n= 5  w= 5.728%  VLY UBSI TXCP FIBK AUB
+  2027-01-29 Fri  n= 8  w= 9.091%  EBC GBCI EWBC ASB COLB SSB ABCB AX
+  Three heaviest: 2027-01-29 (Fri, 8 names, 9.091%); 2027-01-20 (Wed, 8 names, 8.972%); 2027-01-28 (Thu, 5 names, 5.728%)
+
+Q4 2025 actual sessions (by_day_q4_2025.csv):
+  2026-01-13 Tue  n= 0  w= 0.000%    | large: JPM
+  2026-01-14 Wed  n= 1  w= 1.189%  UCB  | large: BAC WFC C
+  2026-01-15 Thu  n= 1  w= 1.134%  HOMB
+  2026-01-16 Fri  n= 1  w= 1.079%  RF  | large: PNC
+  2026-01-20 Tue  n= 1  w= 1.070%  BOKF  | large: USB
+  2026-01-21 Wed  n= 8  w= 8.972%  WTFC OZK NIC TFC FNB ONB BKU ZION
+  2026-01-22 Thu  n= 5  w= 5.700%  UBSI PNFP TXCP FULT AUB
+  2026-01-23 Fri  n= 6  w= 6.881%  EBC GBCI EWBC ASB COLB SSB
+  2026-01-27 Tue  n= 1  w= 1.129%  WSFS
+  2026-01-28 Wed  n= 2  w= 2.244%  PB WSBC
+  2026-01-29 Thu  n= 2  w= 2.324%  VLY FIBK
+  2026-01-30 Fri  n= 2  w= 2.210%  ABCB AX
+  Three heaviest: 2026-01-21 (Wed, 8 names, 8.972%); 2026-01-23 (Fri, 6 names, 6.881%); 2026-01-22 (Thu, 5 names, 5.700%)
