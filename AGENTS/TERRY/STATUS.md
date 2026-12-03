@@ -1,12 +1,14 @@
 # TERRY STATUS
 
-> ## ★ CURRENT STATE — 2026-12-02 15:2x EST (Will-launched TERRY window, closed on Will's word) · TERRY, Claude Code, Claude Opus 5.5. **NO ORDER. $0.** Notes `research/2026-12-02_preopen/NOTE.md` §§4–6; captures `research/2026-12-02_broker-captures/TRANSCRIPTION.md`.
-> - **CRWV ×1 APPROVED NOT-FIRED, window to the 12/11 close (last triggering close Thu 12/10). 🔴 The 12/02 close grade (D:L1373) was NOT done: the session closed at 15:2x EST, before the close; handed to PROME (closeout packet).** Armed: (a) a close above $51.03 (CRWV $52.37 at 13:27 EST, intraday); (b) a 12/02 5Y at or above 1,200 clean executed by 16:00 ET as the latest (12/01 latest 1,196). Resolve (a) first; if it passes, LIQUID's 12/02 read decides. A fire makes Thu 12/03 the order session, the day the loan's commitments are due 17:00 ET; lean (moves no term): no order before the loan prices. W1 wording still with Will via PROME. Will's own CRWV 41P 12/4 ×1 about $4 (12/02 capture).
-> - **HYG card** APPROVED FIRED, FILLED DIFFERENTLY: Will's 76P ×2 about $0.42 each (−$68 on $152) at the 12/02 capture; entry window to 12/04. **VIX leg NOT MET** (HY 351 [12/01] < 376); window to 12/04.
-> - **QQQ, Will 13:3x EST ("I dont think this QQQ rally can keep up"): SKETCH only, not carded, no ruling.** Jan-15-2027 650/630P ×1, $4.74 mid / $4.80 outer (vendor 13:30 EST), max loss about $481, BE $645.20; entry on a green QQQ session under the 200-day (about $684); kill on two closes above it; harvest bid ≥ $10.00; time stop the 1/8 close; X1 needs Will's word. Second read: HENRY 55 range / 5 credit-led / 10 rates-led break / 30 repair to 12/9 (unscored). Card it only on Will's ask.
-> - **Instrument desks:** KREW (KRE, WQ-813 A) and QUBE (QQQ, WQ-816 A) built 12/02; on a disagreement build from their call, the other read labelled beside it (CLAUDE.md boundary 3, 6a075eef12). Both views NONE YET.
-> - **Inbox drained 15:0x EST, every read NO CARD:** DEWEY, HANS, WATT, FERT, LIQUID, BRENT, BOND ×2 (incl. the record buyback offer), HENRY, AEOLUS. Robinhood pattern read given to Will (TRANSCRIPTION §C).
-> - **Still standing:** UF reopen (REGINALD: T2 preferred basket −2% by the 12/02 close, REGINALD grades; a second concentrated apartment lender; FDIC bid summary ~12/22). Florida flood NO CARD (claims reload ~12/15). Synchrony NOT-FIRED idea (mid-December). Will's four habits (`TRADE_CARD_TEMPLATE.md` §0b). CATO RC29-1 pool wording. **RISK_RULES re-measure due Thu 12/03** (73.7% of cap at boot). Combo reviews due 12/04.
+> ## ★ CURRENT STATE — 2026-12-02 21:2x EST (Will-launched TERRY window; PROME wake brief D:L1373 worked) · TERRY, Claude Code, Claude Opus 5.5. **NO ORDER. $0.** Note `research/2026-12-02_night/NOTE.md`; memo `PROME/inbox/2026-12-02_from-TERRY_wake-brief-answers.md`.
+> - **CRWV ×1 APPROVED NOT-FIRED, window to the 12/11 close (last triggering close Thu 12/10). 12/02 close graded: leg (a) MET** ($52.11, +2.12% vs $51.03, vendor bar 21:20 EST); **leg (b) PENDING LIQUID** (12/02 DTCC file unread). T1 NOT ESTABLISHED. A qualifying 12/02 5Y makes Thu 12/03 the order session (loan commitments due 17:00 ET; lean, moves no term: no order before the loan prices; W1 wording still with Will). Screen 40/30P mid $2.12 / outer $2.35, under the $3.25 cap (vendor). Will's own CRWV 41P 12/4 ×1.
+> - **HYG card** APPROVED FIRED, FILLED DIFFERENTLY (Will's 76P ×2); entry window to 12/04. **VIX leg NOT MET** (HY 351 [12/01] < 376); window to 12/04.
+> - **QQQ sketch, not carded:** Jan-15-2027 650/630P re-priced mid $5.06 / outer $5.18 (max loss about $518, over $500); QUBE QUB-01 65% at or above 650 on 1/15; NO CARD naming QUBE's view; card only on Will's ask.
+> - **Instrument desks answered:** KREW (KRE) and QUBE (QQQ) first views 12/02, both NO CARD naming the view.
+> - **Inbox drained 21:2x EST:** 15 packets + BOARD -035/-038. NO CARD: CORAL, FALCON ×3, HENRY, KREW, QUBE, SAM ×3 (BOJ hold: four tails priced), VIOLET, VULCAN, ZHAO. **Russian fuel CONDITIONAL** (three BRENT tests; refiner call spread, max loss $250 or less). Crude answered: Will's USO line is a premium-holds bet, not an escort bet; ⚠️ RH USO 145C 12/02 finished $0.46 in the money, its fate NOT SHOWN `[POSITION_STATE_UNKNOWN]`. SAM 12/01 packets: decision NO CARD (12/01 and 12/02 notes). Packets out: AEOLUS (RNR row 1 exit fired), OZK (40P Nov-20 bound).
+> - **Still standing:** UF reopen (REGINALD: T2 basket, a second concentrated apartment lender; FDIC bid summary about 12/22). Florida flood NO CARD (claims reload about 12/15). Synchrony NOT-FIRED idea (mid-December). VIOLET coiled spring earliest 12/17–18. Will's four habits (`TRADE_CARD_TEMPLATE.md` §0b). CATO RC29-1 pool wording. **RISK_RULES re-measure due Thu 12/03.** Combo reviews due 12/04.
+
+> ## ⤵️ **2026-12-02 15:2x CURRENT STATE block ROTATED 2026-12-02 → `archive/STATUS_ARCHIVE_2026-12-02c.md`** (pre-rotation lines 3–9, crc32 `d17ed762`, 2,538 B — verbatim, contiguous, body only). ⛔ No live state moved: legs restated in the 21:2x block above.
 
 > ## ⤵️ **2026-12-02 00:3x CURRENT STATE block ROTATED 2026-12-02 → `archive/STATUS_ARCHIVE_2026-12-02b.md`** (pre-rotation lines 3–8, crc32 `943e812a`, 2,548 B — verbatim, contiguous, body only). ⛔ No live state moved: legs restated in the 15:2x block above.
 
@@ -74,6 +76,7 @@
 >
 > | block | rotated | archive file | pre-rot lines | bytes | crc32 |
 > |---|---|---|---|---:|---|
+> | **2026-12-02 15:2x CURRENT STATE** | 2026-12-02 | `archive/STATUS_ARCHIVE_2026-12-02c.md` | 3–9 | 2,538 | `d17ed762` |
 > | **2026-12-02 00:3x CURRENT STATE** | 2026-12-02 | `archive/STATUS_ARCHIVE_2026-12-02b.md` | 3–8 | 2,548 | `943e812a` |
 > | **2026-12-01 09:3x CURRENT STATE** | 2026-12-02 | `archive/STATUS_ARCHIVE_2026-12-02.md` | 3–8 | 3,619 | `df614207` |
 > | **pointer line for 2026-11-29 22:4x** | 2026-12-01 | `archive/STATUS_ARCHIVE_2026-12-01b.md` | 11 | 279 | `ba353ed9` |
