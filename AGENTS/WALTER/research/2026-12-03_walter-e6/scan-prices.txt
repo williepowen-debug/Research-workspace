@@ -1,0 +1,13 @@
+vendor pull start: 2026-12-03T15:44:07Z (10:44 ET)
+
+ Ticker     Name                        Price     Change              As-of        Volume
+ ---------------------------------------------------------------------------------------
+ ^VIX       VIX                        $19.32     +5.11%         2026-12-03             0
+ KRE        Regional Banks ETF         $66.29     -3.16%         2026-12-03    26,331,328
+ WAL        Western Alliance           $66.05     -3.90%         2026-12-03       261,748
+ BZ=F       Brent Crude                $90.59     -4.97%         2026-12-03        13,036
+            └─ contract: UNKNOWN (name-cut-confirmed-by-longName-at-31:'Brent Crude Oil Last Day Financ')
+ CL=F       WTI Crude                  $84.90     -2.40%         2026-12-03        81,843
+            └─ contract: Jan 2027 (CLF27)
+ JPY=X      USD/JPY                   $160.63     +0.00%         2026-12-03             0
+ ⚠ vendor futures quotes run about 10 minutes behind (median, measured 2026-11-05, L925)
