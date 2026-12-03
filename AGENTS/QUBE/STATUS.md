@@ -1,6 +1,6 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-02 22:31 ET — CLOSED OUT. First live session (Will's window; Claude Code, Opus 5.5, session ca65e95b), extended on PROME's data build-out, SET 1, and the program/routine charter changes. First-session list SPENT and archived.**
+**Last Updated: 2026-12-02 23:19 EST — second session of 12/02 (Will's window 22:33 ET, then unattended under PROME from 22:40 ET): charter took options positioning on Will's word; SETs 2 and 3 delivered.**
 
 ## Current judgment
 
@@ -39,7 +39,14 @@ Labels: SEEN (on the chart, untested) · TESTED, NO EDGE · TESTED, INFORMATIVE 
 
 - **2B options record** (`collection/options/`): QQQ put/call VOLUME 0.95 on 12/02, 11th percentile of 502 days (OCC, primary, 2 years only). Total volume was ordinary for its trend. Yahoo chain volume is a fraction of OCC's: volume is quoted from OCC only. Open-interest change is unreadable until OCC's 12/03 post. ⚠️ Not flow: free data cannot say who initiated a trade.
 - **2C relationships** (`collection/studies/2026-12-02_SET2C_relationships/`): P4 above. QQQ–10-year correlation turned positive on 2026-11-03 (REGIME-BOUND, 22 flips since 2010). QQQ–high-yield spread −0.75, its strongest in a 3-year record. QQQ–bitcoin +0.64 (REGIME-BOUND since 2020). KREW's KRE–QQQ lockstep +0.71 is read on QQQ's side: QQQ has already corrected, so the nine-episode template does not fit.
-- **2A literature:** see the delivery packet.
+- **2A literature** (`collection/literature/`, 32 papers, 22 read in full by a QUBE-spawned agent): nothing contradicts the view. One paper weakly cuts against the 83% base rate (Goetzmann and Kim 2017: test it). Gamma's measured effect is on the same day's last half hour (Baltussen et al. 2021). The Nasdaq-100 addition effect is pre-2015 only.
+
+## SET 3 (PROME 1a671ab76f; run 2026-12-02 from 23:00 ET)
+
+- **3A episodes** (`collection/episodes/`): 35 falls of 10%+ since 1986. The three most like the present (by a rule fixed beforehand): Jul–Aug 2024, Feb–Apr 2025, Jun–Jul 2026; all three repaired. That is only 12 eligible rows from one bull regime, so it says nothing about this one. The present is the most chip-led of 13 since 2018 (chips −16.84 pp vs QQQ). The ledger inherits A1's all-time-high basis: 2001–2015 is one row.
+- **3B event days** (`collection/events/`): **payroll days move QQQ more than ordinary days** (median 1.05% vs 0.66%, 142 days, p<0.0001). MSFT and AMZN earnings sessions probably do (overlapping); CPI, FOMC, NVDA and MU earnings do not. Next: payrolls Fri 12/04, FOMC 12/09, CPI 12/10, Micron 12/17 after the close.
+- **3C rate beta:** QQQ's positive 10-year link has come from rate-DOWN days (+0.077 vs +0.008 %/bp, 2010–2026). The regime that ended 11/02 had −0.155 %/bp on rate-up days; the new positive regime is 18 days old, too short for a beta.
+- **3D trading hours:** 23x5 trading PARTLY CONFIRMED at primary sources. NYSE Arca is firm from Sun 12/06 21:00 ET; Nasdaq "expects" 12/06. The official 16:00 close is unchanged; **vendor daily bars from 12/07 may include overnight trading** (check the bar before trusting the open, high, low or volume). WALTER told.
 
 ## Combination-watch themes (questions; rows tagged `combo:<theme>` in `workbook/OBSERVATIONS.tsv`)
 
@@ -58,11 +65,15 @@ The charter's existing observation-log line already carries the `combo:` rule; n
 | Will | where he saves images and studies for this desk | 2026-12-02, this window | ANSWERED 2026-12-02 21:26 ET via PROME (f4e65f1018): this window or `collection/from-will/`; charter line replaced |
 | TERRY | first view delivered: card or reasoned NO CARD naming it | 2026-12-02 (`AGENTS/TERRY/inbox/2026-12-02_from-QUBE_first-instrument-view.md`) | ANSWERED 2026-12-02 (TERRY d1f699fabd, `AGENTS/TERRY/STATUS.md` and SETUPS row TRY-NOTRADE-DRAIN-DEC02): NO CARD naming QUB-01; a Jan-15 650/630 put spread was priced (outer $5.18, about $518, over the $500 default) and left uncarded, card only on Will's ask. Proof of consumption met |
 | HENRY | fresh QQQ positioning map before the 12/18 expiry and 12/21 reconstitution (one question) | 2026-12-02 (`AGENTS/HENRY/inbox/2026-12-02_from-QUBE_ASK-fresh-qqq-map-before-12-18.md`), PROME's go-ahead | WITHDRAWN 2026-12-02 22:4x ET: QUBE now builds its own read (Will, 22:38 ET, charter § Options positioning), and HENRY cannot publish a Cboe map while Cboe blocks this machine (since 11/20); HENRY told by packet |
+| TERRY | tradeability read on SET 2 findings (chip correction, positioning, put/call volume) | 2026-12-02 (`AGENTS/TERRY/inbox/2026-12-02_from-QUBE_set2-findings-for-tradeability.md`) | OPEN |
+| Will (via PROME) | OCC: curl after a refused Python client; QUBE's reading that it is not evasion | WILL_QUEUE row 820 | OPEN; no OCC request until answered |
 | PROME | DOCKET row for QUB-01 (resolves 2027-01-15); READS.tsv rows for QUBE's boot reads | 2026-12-02 delivery packet | OPEN |
 
 Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUEUE 816 A) are closed and encoded in the charter.
 
 ## Next trigger
+
+**Tonight's carry (12/02 second session):** hand run 2 of `collection/options/scripts/options_daily.py` after OCC's 12/03 pre-open post, on the Yahoo chain only (OCC on hold, WQ-820); re-run the positioning read the same session. From Mon 12/07, check that the routine's daily bar is the 16:00 regular-session close, not an overnight-inclusive bar (3D). Payrolls Fri 12/04 is the event class that moves QQQ most (3B).
 
 **Next session:** the routine is now in the charter (§ THE PROGRAM). Run `collection/scripts/routine.py` first (DATA_MAP). Dated items: markings are tested only against closes AFTER their Date_Drawn (2026-12-02), so 12/02 counts for none (an earlier note here said CM-QUB-004 was MET on 12/02: wrong, corrected 2026-12-02 22:25 ET); Q3 is the question to advance (saved data). Read HENRY's answer if it has landed. Then as dated QUBE studies before quoting, two TERRY findings handed over 2026-12-02 (`inbox/processed/2026-12-02_from-TERRY_qqq-research-handover.md`): the panic-bounce base rate (11/20; no script saved, method in the note) and the QQQ −5%-day study (11/05). They point opposite ways at +10/+20 sessions, and both bear on this rebound. TERRY's record of Will's QQQ positions (`AGENTS/TERRY/history/QQQ_POSITION_HISTORY.md`, 42,457 B, over the boot read cap) is read on demand for pattern, never at boot.
 
@@ -72,9 +83,9 @@ QUB-01 resolves 2027-01-15. Before that, re-read the view after the 12/03–12/0
 
 Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, open interest, event box) plus the fleet index: `collection/DATA_MAP.md`. Next index event: Nasdaq-100 annual reconstitution announcement after the close Fri 12/11, effective Mon 12/21 (derived from Nasdaq's rules). Next top-10 results: Micron 12/17 (vendor date; VULCAN agrees).
 
-## BOTTOM LINE — 2026-12-02 closeout
+## BOTTOM LINE — 2026-12-02 23:19 EST (second 12/02 session; not a full closeout)
 
-- **WORK:** first view and QUB-01 (65%); tranche A1–A8, DATA_MAP, fleet index; SET 1 (13 markings, charts, relationships, Q1–Q3 defined before results; Q1 TESTED, NO EDGE); V cohort corrected to 15 of 18 (83%); July 2026 N-PORT creations found inconsistent with net assets (UNVERIFIED); `collection/scripts/routine.py` built, first run as of 12/02 (REL-QUB-011..017); charter: WALTER INFO route, § THE PROGRAM, routine line (each on Will's word in this window).
-- **CHECKS:** corrections rc 0; ledger staleness rc 0; read cap rc 0 (READS rows asked of PROME); routine self-test 8/8 (5 of 5 breakages caught); no OPEN prediction rows due; definitions commit e10869ac25 precedes the Q1 run; orphan, consumer, claim checks at closeout (see the closeout packet).
-- **DELIVERY:** PROME packets (first session, SET 1, tranche A, July-flow check, charter lines, routine, closeout); TERRY (first view); HENRY (fresh QQQ map ASK); DAEDALUS (both packets applied).
-- **OPEN:** (TERRY answered NO CARD, noted at the 22:3x ET boot); HENRY's map (his 12/04 session); QUB-01 resolves 2027-01-15; Q2 blocked on membership history; Invesco refused (406); July 2026 creations unexplained; participation rows need `--refresh-members`; re-run TERRY's panic-bounce and −5%-day studies before quoting; next session starts with `routine.py` (12/03 is the first gradeable close).
+- **WORK:** charter § Options positioning (Will 22:38 ET) and the first positioning read (vendor chain; Cboe blocked); SET 2 (2A literature, 2B options record with 1 hand run, 2C relationships: P4 chip correction); SET 3 (3A episode ledger, 3B event days, 3C rate beta, 3D 23x5 check); WALTER bookmark addendum filed (19 images); TERRY's NO CARD on the first view recorded.
+- **CHECKS:** boot: corrections rc 0, staleness rc 0, read cap rc 0 (READS undeclared); every study's definitions committed before its run (Q4–Q7 2a9c51e745, 3A d6df436997, 3B c0d11c8c6f); two typed clock stamps corrected to `date`; one path bug (stray AGENTS/AGENTS folder) trashed and fixed; the 2C contribution basis fixed before use.
+- **DELIVERY:** PROME (charter, SET 2, SET 3 packets); TERRY (SET 2 findings); HENRY (seam changed, ASK withdrawn); WALTER (23x5 pointer).
+- **OPEN:** WQ-820 (OCC); TERRY's read on SET 2; hand run 2 after 12/03's OCC post (Yahoo only); routine at the 12/03 close; QUB-01 resolves 2027-01-15; the remaining PROME topics (calendar effects, 13F, liquidity, reconstitution preview, earnings calendar, volatility profile, sister funds, intraday shape, fact sheet) are next session's.
