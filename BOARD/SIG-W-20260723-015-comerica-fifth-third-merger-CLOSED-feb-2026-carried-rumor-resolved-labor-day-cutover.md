@@ -13,6 +13,8 @@ info: [LIQUID]
 confidence: 0.95
 verify_verdict: PRIMARY-CONFIRMED (acquirer's own release)
 ---
+> **⚠️ PARTIALLY-CORRECTED 2026-12-02 by `SIG-W-20261202-046` (WEAKEN, one clause):** Fifth Third (FITB) is NOT a KRE holding (State Street's 12/01/2026 holdings file lists neither FITB nor CMA), so 're-point to FITB' is wrong for KRE membership. What stands: the merger closed 2026-02-01, Comerica is no longer a KRE holding, the February denominator change.
+
 
 # RESOLVED: Comerica/Fifth Third is not a rumor — the merger CLOSED 2026-02-01. The forward item is the Labor Day systems conversion.
 
