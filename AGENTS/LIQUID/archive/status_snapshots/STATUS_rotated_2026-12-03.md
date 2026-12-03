@@ -13,3 +13,7 @@ Moved verbatim from `AGENTS/LIQUID/STATUS.md`; crc32 of each block as UTF-8.
 ## §3 row: freeze test week as of 12/02 (crc32 52d32b7f)
 
 | **week of 11/30 to 12/4 (DOCKET L1257)** | Freeze test: TeamHealth, Internet Brands, ADT bank debt price, widen or pull; any non-AI pull; IG concessions; servicer bonds. 12/01 search: all SEARCH-NOT-FOUND (detail rotated verbatim, crc32 08611d75). Octus weekly resumes 12/04; CoreWeave loan commitments 12/03 5 pm. | LIQUID |
+
+## §3 row: VULCAN and SAM asks, unprocessed as of 12/02 (DONE 12/03, 04c0e6d69b) (crc32 23481a3e)
+
+| **by Fri 12/04 (VULCAN) and by 12/11 (SAM); inbox, unprocessed** | **VULCAN's who-pays map** asks for my spread legs. "No read" is an acceptable answer. The legs are: CoreWeave CDS, notes and converts; Oracle CDS; payer paper; SpaceX lease notes; and the CoreWeave loan's pricing on 12/03 (`inbox/2026-12-02_from-VULCAN_who-pays-map-your-spread-legs.md`). **SAM's "day Tokyo buys yen" page** asks for my half: which H.4.1 lines would show Japan funding an operation, how many release days later each first shows it, and at what size (`inbox/2026-12-02_from-SAM_day-tokyo-acts-page-your-half.md`). PROME's buyback packet is addressed to TERRY; LIQUID is copied for information only. | LIQUID |
