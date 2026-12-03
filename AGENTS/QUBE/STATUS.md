@@ -53,7 +53,7 @@ Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUE
 
 ## Next trigger
 
-**Next session, first (PROME, 2026-12-02):** the routine: test every OPEN marking in `workbook/CHART_MARKS.tsv` against the new closes (outcome rows citing the ID), add one `workbook/RELATIONSHIPS.tsv` row per measure, then run Q3 from saved data. Then read HENRY's answer if it has landed.
+**Next session, first (PROME, 2026-12-02):** the routine: test every OPEN marking in `workbook/CHART_MARKS.tsv` against the new closes (outcome rows citing the ID), add one `workbook/RELATIONSHIPS.tsv` row per measure, then run Q3 from saved data. Then read HENRY's answer if it has landed. Then re-run, as dated QUBE studies before quoting, two TERRY findings handed over 2026-12-02 (`inbox/processed/2026-12-02_from-TERRY_qqq-research-handover.md`): the panic-bounce base rate (11/20; no script saved, method in the note) and the QQQ −5%-day study (11/05). They point opposite ways at +10/+20 sessions, and both bear on this rebound.
 
 QUB-01 resolves 2027-01-15. Before that, re-read the view after the 12/03–12/09 event box (Huang testimony 12/03, Nvidia 10-Q about 12/04, payrolls 12/04, FOMC 12/09). Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027-01-04.
 
