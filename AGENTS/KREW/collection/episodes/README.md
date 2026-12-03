@@ -28,3 +28,6 @@ The present fall (8/14 → 11/20) is, by the rule written in advance, **MARKET-W
 
 ## What this does not show
 Which way the present episode ends; anything about bank credit (REGINALD's); a forecast. No call is registered from it.
+
+## Events at the lows (merged 2026-12-02 23:18 ET)
+`events_at_low.tsv`, by a KREW research agent working deepest first with a budget of about 60 lookups: **25 SOURCED, 12 UNKNOWN, 27 NOT SEARCHED.** Every SOURCED row cites a page fetched in that run; KREW re-read one (EP-KRW-61, CBS 2025-04-08: afternoon reversal on the 104% China tariff from Wednesday 4/9, S&P 500 −1.6%) and it holds. Cautions from the agent: four rows (EP-KRW-01, -10, -16, -52) rest on the St. Louis Fed crisis timeline or a page that states no price move; EP-KRW-27 is tied to European banks (Dexia); EP-KRW-37 (Brexit) uses the sell-off day; most 2008–09 UNKNOWN rows were checked only against that timeline; the present episode (EP-KRW-64, 11/20 low) was NOT SEARCHED. Refused: Washington Times, Business Standard (403), CNN Money (503), Star Tribune (429), NPR (timeouts).

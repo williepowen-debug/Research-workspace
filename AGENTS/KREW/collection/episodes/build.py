@@ -52,7 +52,8 @@ for n, (h_, l_, end) in enumerate(rows, 1):
         "Fwd21_Low": fw(l_, 21), "Fwd63_Low": fw(l_, 63), "Fwd126_Low": fw(l_, 126), "Fwd21_Trig": fw(trig, 21), "Fwd63_Trig": fw(trig, 63), "Fwd126_Trig": fw(trig, 126)})
 T = pd.DataFrame(out)
 ev = D / "events_at_low.tsv"
-T["Event_At_Low"] = T.EP.map(pd.read_csv(ev, sep="\t", index_col=0).Event.to_dict() if ev.exists() else {}).fillna("UNKNOWN")
+EV = pd.read_csv(ev, sep="\t", index_col=0) if ev.exists() else pd.DataFrame(columns=["Event", "Event_Date", "Source", "Status"])
+T["Event_At_Low"] = T.EP.map({e: (f"{r.Event} ({r.Event_Date}; {r.Source})" if r.Status == "SOURCED" else r.Status) for e, r in EV.iterrows()}).fillna("NOT SEARCHED")
 T["Notes"] = np.where(T.Breadth_At_Low_pct != "", "breadth survivorship-biased (12/01 membership)", "")
 T.loc[T.Rally_End_Date == "OPEN", "Notes"] += "; OPEN: low provisional, forward returns incomplete"
 hdr = [l for l in (D / "EPISODES.tsv").read_text().splitlines() if l.startswith("#")]
