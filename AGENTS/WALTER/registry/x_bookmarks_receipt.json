@@ -1,21 +1,33 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-03T17:28:32Z",
-  "items": 2,
+  "checked_at": "2026-12-03T19:41:44Z",
+  "items": 6,
   "scan": {
-    "checked_at": "2026-12-03T17:27:16Z",
-    "head_checked_at": "2026-12-03T17:27:16Z",
+    "checked_at": "2026-12-03T19:37:23Z",
+    "head_checked_at": "2026-12-03T19:37:22Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 2
+    "attempts": 3
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 2
+    "fully_read": 4,
+    "partly_read": 2
   },
   "dispositions": {
-    "FOLD": 2
+    "DISPATCH": 2,
+    "DUP": 1,
+    "FOLD": 3
   },
-  "follow_ups": [],
+  "follow_ups": [
+    {
+      "id": "2128484762314838229",
+      "ref": "AGENTS/WALTER/research/2026-12-03_walter-41-boot2/BOOKMARK-FOLLOW-UP.md"
+    },
+    {
+      "id": "2128524490078564830",
+      "ref": "AGENTS/WALTER/research/2026-12-03_walter-41-boot2/BOOKMARK-FOLLOW-UP.md"
+    }
+  ],
   "requests": []
 }

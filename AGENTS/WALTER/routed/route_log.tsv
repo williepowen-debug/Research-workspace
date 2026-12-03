@@ -2586,3 +2586,6 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-03T17:59:33Z	SIG-W-20261203-017	Will Gmail (NYT The Morning)	NYT: Hormuz fight highest since summer, 15+ ships hit late Nov, Israel lobbying to hit Iran energy	PRIORITY	FALCON,BRENT,TERRY	HAWK,LIQUID,PROME	0.7
 2026-12-03T17:59:34Z	SIG-W-20261203-018	Will Gmail newsletters	Gmail 12/2-3: Fermi converts 69, bank apartment delinq 1.74% (small banks 2.69%), Lorenzo Orlando underwater	ROUTINE	VULCAN,CREED,REGINALD	CORAL,BROCK,HOMER,PROME	0.55
 2026-12-03T19:24:39Z	SIG-W-20261203-019	WALTER closeout	PMMS 30Y 7.21% flat; St. Johns re-read, no new line	ROUTINE	HOMER	CORAL,AEOLUS,PROME	0.8
+2026-12-03T19:41:13Z	SIG-W-20261203-020	WALTER walter-41 boot 2, X bookmarks	ZanKore $3.1B Nvidia-backed GPU loan stalls; backstop not final	PRIORITY	BROCK,VULCAN,TERRY	LIQUID	0.75
+2026-12-03T19:41:13Z	SIG-W-20261203-021	WALTER walter-41 boot 2, X bookmarks	Coinbase quantum Code Red; BTC -12.5%, COIN -11%, MSTR -17% intraday	PRIORITY	CYPHER,TERRY	REGINALD,PROME	0.7
+2026-12-03T19:41:13Z	SIG-W-20261203-022	WALTER walter-41 boot 2, X bookmarks	Iowa/Athene/NAIC Cayman excerpt; F&G post; Whalen; Trepp repeat	ROUTINE	SHADE	REGINALD,HOMER,CREED	0.6
