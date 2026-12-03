@@ -1,0 +1,44 @@
+history passes kept before 2026-12-01 01:00: 25462; new passes: 15
+
+=== Passes from 2026-11-30 12:00Z (UTH / GHW MW; area_px = detections in the whole fetch area)
+2026-11-30 16:34  TERRA MODIS N  area_px    4  UTH   126.6 (4 px)  GHW   126.6 (4 px)  ABQ   0.0  KHU   0.0
+2026-11-30 21:37  J2    VIIRS N  area_px   87  UTH   806.5 (51 px)  GHW  1307.7 (87 px)  ABQ   0.0  KHU   0.0
+2026-11-30 22:35  J1    VIIRS N  area_px   64  UTH   175.4 (31 px)  GHW   459.7 (63 px)  ABQ   0.0  KHU   0.0
+2026-11-30 23:18  J2    VIIRS N  area_px    3  UTH     0.0 (0 px)  GHW     1.0 (1 px)  ABQ   0.0  KHU   0.0
+2026-12-01 01:00  AQUA  MODIS N  area_px    6  UTH     0.0 (0 px)  GHW   224.3 (6 px)  ABQ   0.0  KHU   0.0
+2026-12-01 08:52  J2    VIIRS D  area_px    5  UTH     0.0 (0 px)  GHW   364.8 (5 px)  ABQ   0.0  KHU   0.0
+2026-12-01 09:49  J1    VIIRS D  area_px    7  UTH     0.0 (0 px)  GHW   259.6 (5 px)  ABQ   0.0  KHU   0.0
+2026-12-01 10:32  J2    VIIRS D  area_px   19  UTH     0.0 (0 px)  GHW   632.0 (17 px)  ABQ   0.0  KHU   0.0
+2026-12-01 11:53  AQUA  MODIS D  area_px    3  UTH    78.5 (3 px)  GHW    78.5 (3 px)  ABQ   0.0  KHU   0.0
+2026-12-01 22:16  J1    VIIRS N  area_px  116  UTH   356.0 (43 px)  GHW  1408.4 (113 px)  ABQ   1.0  KHU   0.0
+2026-12-01 23:01  J2    VIIRS N  area_px   68  UTH   171.1 (13 px)  GHW   785.6 (66 px)  ABQ   1.0  KHU   0.0
+2026-12-02 09:30  J1    VIIRS D  area_px   27  UTH   602.7 (11 px)  GHW  1190.8 (25 px)  ABQ   0.0  KHU   0.0
+2026-12-02 10:13  J2    VIIRS D  area_px   27  UTH   375.8 (9 px)  GHW  1017.5 (26 px)  ABQ   0.0  KHU   0.0
+2026-12-02 12:31  AQUA  MODIS D  area_px    6  UTH   210.4 (4 px)  GHW   236.3 (6 px)  ABQ   0.0  KHU   0.0
+2026-12-02 21:59  J1    VIIRS N  area_px   37  UTH    45.3 (6 px)  GHW   689.0 (37 px)  ABQ   0.0  KHU   0.0
+2026-12-02 22:39  J2    VIIRS N  area_px   74  UTH    97.2 (24 px)  GHW   659.9 (74 px)  ABQ   0.0  KHU   0.0
+2026-12-03 00:37  AQUA  MODIS N  area_px   15  UTH    21.1 (1 px)  GHW   532.6 (15 px)  ABQ   0.0  KHU   0.0
+2026-12-03 09:56  J2    VIIRS D  area_px    6  UTH   231.0 (5 px)  GHW   335.4 (6 px)  ABQ   0.0  KHU   0.0
+2026-12-03 10:51  J1    VIIRS D  area_px    4  UTH   112.2 (4 px)  GHW   112.2 (4 px)  ABQ   0.0  KHU   0.0
+
+=== UTH nightly VIIRS max, rule >=100 MW and >=10x prior-60-night median
+2026-11-25  max    24.2  base60   10.9  ratio     2.2  not elevated
+2026-11-26  max     9.4  base60   10.9  ratio     0.9  not elevated
+2026-11-27  max    13.4  base60   10.8  ratio     1.2  not elevated
+2026-11-28  max   592.9  base60   10.9  ratio    54.4  ELEVATED
+2026-11-29  max   338.9  base60   11.1  ratio    30.7  ELEVATED
+2026-11-30  max   806.5  base60   11.2  ratio    72.0  ELEVATED
+2026-12-01  max   356.0  base60   11.4  ratio    31.4  ELEVATED
+2026-12-02  max    97.2  base60   11.6  ratio     8.4  not elevated
+UTH onset baseline (60 nights before 11/28): 10.9 MW; RETURN level (<=3x): 32.7 MW
+
+=== GHW nightly VIIRS max, rule >=100 MW and >=10x prior-60-night median
+2026-11-25  max    57.1  base60   49.5  ratio     1.2  not elevated
+2026-11-26  max    53.4  base60   50.5  ratio     1.1  not elevated
+2026-11-27  max    57.4  base60   51.2  ratio     1.1  not elevated
+2026-11-28  max   797.8  base60   51.2  ratio    15.6  ELEVATED
+2026-11-29  max   565.5  base60   52.4  ratio    10.8  ELEVATED
+2026-11-30  max  1307.7  base60   53.3  ratio    24.5  ELEVATED
+2026-12-01  max  1408.4  base60   53.3  ratio    26.4  ELEVATED
+2026-12-02  max   689.0  base60   54.2  ratio    12.7  ELEVATED
+GHW onset baseline (60 nights before 11/28): 51.2 MW; RETURN level (<=3x): 153.5 MW

@@ -1,5 +1,12 @@
 # BRENT SCRATCH — December 2 close-out 19:3x EST on PROME's relay of Will's 19:29 ET word ("direct all agents not closed out yet to close out"); session cleared before the order, so this close-out is a records pass only. Prior: 17:3x EST closeout on Will's word (session brent-2026-12-02-e3db6429; Claude Code, Opus 5.5; boot 14:43 EST; times from `date`). The morning session (brent-2026-12-02-f3a3f5cb, PROME wake D:L1348) is recorded below the afternoon block.
 
+
+## 12/03 MORNING WAKE (10:40–10:5x EST, PROME prome-58, D:L1348) — interim, full rewrite at closeout
+- **Item 1 DONE:** night 5 Uthmaniyah NOT ELEVATED (97.2 MW, 8.4×), Ghawar ELEVATED (689.0, 12.7×); episode open; night 6 decides (countable ~21:30 ET 12/03; copy `research/2026-12-03_ghawar-night5/night4.py` to a new folder, `<RAW> 2026-12-01 4`). Note: `research/2026-12-03_ghawar-night5/NOTE.md`.
+- **Item 1b DONE:** OSPREY, FALCON packets and WALTER 041, 045, 009 consumed, logged, moved; replies sent to FALCON, OSPREY; TERRY packet (margins have NOT moved up; NO CARD).
+- Tape 10:42 ET: BZG27 93.16 (−2.28%), BZH27 90.51; fleet fetch.py shows BZ=F −5.06% (March vs February prior close): evidence for the 12/04 re-key (item 2), not done today.
+- **Still owed:** STATUS rotation (31.1 KB), NEXUS_BRIEF (28.1 KB, rotate-tier; Ghawar figures changed), item 2 on 12/04.
+
 ## EVENING CLOSE-OUT (19:29–19:3x EST, PROME prome-99 order)
 - After the 17:3x closeout: WALTER 040 items 1–2 logged on combo:paper-physical-gap (279b9e7700, pushed). Then OSPREY and FALCON packets arrived (17:52, 17:53); triaged at this close-out: **both DEFERRED** to the next session (left in `inbox/`, not consumed, no ledger row).
 - **Ghawar night 5 NOT counted tonight** (PROME: not owed tonight; DOCKET D:L1348). Recorded in STATUS NOW and as item 1 below. No data pulled, no level, gate, prediction or letter moved; no prediction came due since 17:3x.
