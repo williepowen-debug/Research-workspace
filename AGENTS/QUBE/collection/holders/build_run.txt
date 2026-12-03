@@ -1,0 +1,65 @@
+build.py run start: 2026-12-03T09:50:49-05:00
+== Shares outstanding (SUBSTITUTE: N-PORT-P net assets on the period date (the fund's own filing, collection/2026-12-02_A4_flows/net_assets_nport.csv) divided by QQQ's market close that day (collection/prices/QQQ.csv, vendor). Not Invesco's published share count: market close stands in for NAV per share.)
+2026-09-30: N-PORT net assets $498,945,995,904.00 (filed 2026-11-30) / close 739.77 = 674,460,958 shares
+2026-06-30: N-PORT net assets $490,103,179,941.66 (filed 2026-08-28) / close 736.40 = 665,539,331 shares
+data set 01jun2026-31aug2026_form13f.zip: 3,830,274 information-table rows; 2026-06-30 13F-HR and 13F-HR/A filings 9,000; with a QQQ line 4,177
+== Filings and filers (counted only where a QQQ line was found)
+2026-09-30: filings with a QQQ line or search hit 4,230 (by route {'SEARCH': 4230}); originals 4,172; amendments 58 {'RESTATEMENT': 53, 'NEW HOLDINGS': 5}; distinct CIKs 4,171
+   lines 6,395; not counted by reason {'NOT_SH(PRN)': 19, 'SUPERSEDED_BY_RESTATEMENT': 76, 'SUPERSEDED_BY_LATER_ORIGINAL': 3}; special cases {'ciks_with_2plus_originals': 4, 'sh_removed_by_later_original_rule': 92229.0}
+   filers with a counted line 4,167 | with common shares 4,046 | with PUT 246 | with CALL 137 | with PUT or CALL 281
+   sum of reported common shares 249,838,929; shares outstanding (substitute) 674,460,958; ratio 0.3704
+   VALUE_LOOKS_THOUSANDS filers 129
+2026-06-30: filings with a QQQ line or search hit 4,262 (by route {'DATASET': 4177, 'SEARCH': 85}); originals 4,163; amendments 99 {'RESTATEMENT': 88, 'NEW HOLDINGS': 11}; distinct CIKs 4,167
+   lines 6,793; not counted by reason {'SUPERSEDED_BY_RESTATEMENT': 216, 'NOT_SH(PRN)': 20}; special cases {}
+   filers with a counted line 4,162 | with common shares 4,045 | with PUT 260 | with CALL 114 | with PUT or CALL 278
+   sum of reported common shares 246,313,010; shares outstanding (substitute) 665,539,331; ratio 0.3701
+   VALUE_LOOKS_THOUSANDS filers 139
+== CUSIP check (issuer text on QQQ-CUSIP lines, both periods)
+   10,341 INVESCO QQQ TR / UNIT SER 1
+   529 INVESCO QQQ TRUST SERIES I / ETF
+   326 INVESCO QQQ TR / UIT EXCHANGE TRADED
+   239 NASDAQ 100 INDEX / OPTION
+   83 INVESCO QQQ TRUST / UNIT SER 1
+   77 INVESCO QQQ TR       ETF / EQUITY FUND
+   lines 13,188; lines whose issuer/title text names none of QQQ|NASDAQ|NASD|INVESCO|POWERSHARES|NDX|100: 9
+   2026-09-30: such lines 4, counted common shares on them 35,452 (CUSIP taken as decisive): VESTOR CAPITAL, LLC 'Philip Morris Int'l Inc Com' SH 3201; CAZ INVESTMENTS LP 'XLI PUT 125 12-18-26' PUT 232; Ratan Capital Management LP 'iShares China Large-Cap ETF' SH 15000; Spire Wealth Management 'SELECT SECTOR SPDR TR' SH 20452
+   2026-06-30: such lines 5, counted common shares on them 20,214 (CUSIP taken as decisive): VESTOR CAPITAL, LLC 'Philip Morris Int'l Inc Com' SH 3201; Ratan Capital Management LP 'iShares China Large-Cap ETF' SH 15000; Fi3 FINANCIAL ADVISORS, LLC 'Intuitive Surgical' SH 579; Great Waters Wealth Management 'RTX CORPORATION' SH 1088; Bank of the Bluegrass & Trust Co. 'INVESTCO QQ UNIT SER 1' SH 346
+== Search-route completeness, period 2026-06-30, filings to 2026-08-31
+   data set filings with a QQQ line 4,177; search hits 4,177; in both 4,177; data set only (search missed) 0; search only 0
+   counted common shares in filings the search missed: 0
+== TOP20 (period 2026-09-30)
+ 1 | MORGAN STANLEY | 0000895421 | 21,828,160 | 3.24% | 21,150,784 | +677,376 (+3.2%) | DEALER/MARKET MAKER (MORGAN STANLEY)
+ 2 | BANK OF AMERICA CORP /DE/ | 0000070858 | 16,716,397 | 2.48% | 16,936,698 | -220,301 (-1.3%) | DEALER/MARKET MAKER (BANK OF AMERICA)
+ 3 | LPL Financial LLC | 0001403438 | 10,626,150 | 1.58% | 10,606,761 | +19,389 (+0.2%) | ASSET MANAGER (LPL FINANCIAL)
+ 4 | GOLDMAN SACHS GROUP INC | 0000886982 | 9,702,241 | 1.44% | 6,412,861 | +3,289,380 (+51.3%) | DEALER/MARKET MAKER (GOLDMAN SACHS)
+ 5 | SUSQUEHANNA INTERNATIONAL GROUP, LLP | 0001446194 | 8,686,058 | 1.29% | 5,825,227 | +2,860,831 (+49.1%) | DEALER/MARKET MAKER (SUSQUEHANNA)
+ 6 | WELLS FARGO & COMPANY/MN | 0000072971 | 7,237,896 | 1.07% | 7,242,173 | -4,277 (-0.1%) | DEALER/MARKET MAKER (WELLS FARGO)
+ 7 | UBS Group AG | 0001610520 | 6,180,400 | 0.92% | 5,688,712 | +491,688 (+8.6%) | DEALER/MARKET MAKER (UBS GROUP)
+ 8 | ALKEON CAPITAL MANAGEMENT LLC | 0001230239 | 5,408,257 | 0.80% | 1,608,257 | +3,800,000 (+236.3%) | ASSET MANAGER (MANAGEMENT)
+ 9 | RAYMOND JAMES FINANCIAL INC | 0000720005 | 4,345,222 | 0.64% | 4,219,030 | +126,192 (+3.0%) | ASSET MANAGER (RAYMOND JAMES)
+10 | ROYAL BANK OF CANADA | 0001000275 | 4,096,452 | 0.61% | 4,259,282 | -162,830 (-3.8%) | DEALER/MARKET MAKER (ROYAL BANK OF CANADA)
+11 | AMERIPRISE FINANCIAL INC | 0000820027 | 3,709,999 | 0.55% | 3,865,407 | -155,408 (-4.0%) | ASSET MANAGER (AMERIPRISE)
+12 | CITIGROUP INC | 0000831001 | 3,585,000 | 0.53% | 3,023,282 | +561,718 (+18.6%) | DEALER/MARKET MAKER (CITIGROUP)
+13 | NORTHWESTERN MUTUAL WEALTH MANAGEMENT CO | 0001141802 | 3,144,117 | 0.47% | 3,173,768 | -29,651 (-0.9%) | ASSET MANAGER (MANAGEMENT)
+14 | ENVESTNET ASSET MANAGEMENT INC | 0001407543 | 2,963,383 | 0.44% | 3,038,610 | -75,227 (-2.5%) | ASSET MANAGER (MANAGEMENT)
+15 | Rokos Capital Management LLP | 0001666335 | 2,897,997 | 0.43% | 5,719,724 | -2,821,727 (-49.3%) | ASSET MANAGER (MANAGEMENT)
+16 | PNC FINANCIAL SERVICES GROUP, INC. | 0000713676 | 2,832,813 | 0.42% | 2,886,618 | -53,805 (-1.9%) | OTHER ((no keyword))
+17 | Cetera Investment Advisers | 0001666741 | 2,304,895 | 0.34% | 2,264,534 | +40,361 (+1.8%) | ASSET MANAGER (INVESTMENT)
+18 | JPMORGAN CHASE & CO | 0000019617 | 2,268,112 | 0.34% | 2,912,061 | -643,949 (-22.1%) | DEALER/MARKET MAKER (JPMORGAN)
+19 | OSAIC HOLDINGS, INC. | 0001677044 | 1,949,425 | 0.29% | 2,022,603 | -73,178 (-3.6%) | OTHER ((no keyword))
+20 | Analyst IMS Investment Management Services Ltd. | 0001634208 | 1,940,278 | 0.29% | 1,787,559 | +152,719 (+8.5%) | ASSET MANAGER (MANAGEMENT)
+top 20 total 122,423,252 = 18.15% of 674,460,958; same 20 CIKs at 2026-06-30: 114,643,951; change +7,779,301 (+6.8%)
+2026-06-30 own top 20 total 118,617,252 = 17.82% of 665,539,331
+   MORGAN STANLEY 21,150,784; BANK OF AMERICA CORP /DE/ 16,936,698; LPL Financial LLC 10,606,761; WELLS FARGO & COMPANY/MN 7,242,173; GOLDMAN SACHS GROUP INC 6,412,861
+top 20 by name-based type: {'DEALER/MARKET MAKER': '9 filers, 80,300,716 shares', 'ASSET MANAGER': '9 filers, 37,340,298 shares', 'OTHER': '2 filers, 4,782,238 shares'}
+== OPTIONS
+2026-09-30: filers with PUT or CALL 281 (246 put, 137 call); put underlying 415,934,601 (0.617x shares outstanding); call underlying 278,747,223 (0.413x)
+   largest PUT: SUSQUEHANNA INTERNATIONAL GROUP, LLP 61,485,000; JANE STREET GROUP, LLC 59,855,600; CITADEL ADVISORS LLC 39,135,400; BARCLAYS PLC 29,874,500; ALKEON CAPITAL MANAGEMENT LLC 27,137,000
+   largest CALL: SUSQUEHANNA INTERNATIONAL GROUP, LLP 62,934,400; JANE STREET GROUP, LLC 46,078,200; CITADEL ADVISORS LLC 26,537,900; GOLDMAN SACHS GROUP INC 23,877,600; BARCLAYS PLC 16,956,500
+2026-06-30: filers with PUT or CALL 278 (260 put, 114 call); put underlying 335,325,235 (0.504x shares outstanding); call underlying 231,614,568 (0.348x)
+   largest PUT: JANE STREET GROUP, LLC 49,238,200; SUSQUEHANNA INTERNATIONAL GROUP, LLP 49,115,100; CITADEL ADVISORS LLC 36,059,900; BARCLAYS PLC 23,478,500; ALKEON CAPITAL MANAGEMENT LLC 22,880,000
+   largest CALL: SUSQUEHANNA INTERNATIONAL GROUP, LLP 55,463,200; JANE STREET GROUP, LLC 38,838,400; CITADEL ADVISORS LLC 31,899,300; BARCLAYS PLC 14,271,100; UBS Group AG 9,693,688
+== Sources
+manifest rows 4,593; status counts {'200': 4562, '500': 31}; read 2026-12-03T09:32:00-05:00 to 2026-12-03T09:49:49-05:00
+refusals file present: False
+build.py run end: 2026-12-03T09:51:10-05:00
