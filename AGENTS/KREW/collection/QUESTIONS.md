@@ -301,3 +301,16 @@
 **Data:** the 12/01 holdings' daily closes in `relationships/2026-12-02/constituents/` (unadjusted; dividend days add small noise, stated), DGS10, SPY.
 **Measure:** per holding, 2024-01-02 to 2026-12-01, OLS of the holding's daily return on Δ10Y and SPY's return together; the Δ10Y coefficient (rate beta net of the market) and its t. Holdings with fewer than 500 returns are listed but not ranked.
 **Output:** the distribution (median, share negative, share with t below −2), the 15 most negative and 15 most positive, and the weight-weighted sum against KRE's own coefficient from the same model. Label SEEN; no reading graded. The 15 most negative go to REGINALD as a list to set against its balance-sheet reads (unrealized losses, CRE); whether they share a balance-sheet trait is REGINALD's to say, never KREW's.
+
+## Q21 — From about 14% under the one-year high, how often did bank stocks fall much further? 100 years instead of 20 (written 2026-12-03 17:5x ET, BEFORE any conditional outcome is read; DEWEY follow-up stub 427cd159fb, Will's word in DEWEY's window 17:51 ET "okay lets do it"; KREW takes the offered test)
+
+**What was already seen:** DEWEY's descriptive list of 11 equal-weighted 30%+ falls since 1926 and their recession overlap (`AGENTS/DEWEY/research/2026-12-03_bank-portfolio-long-history/RESULT.txt`). No conditional forward figure has been computed or read by KREW or DEWEY.
+**Why:** KREW's 12/03 odds (a further 3.0% to $65 about 50%, a further 10.5% to $60 about 8%, within 19 sessions) rest on KRE since 2012 only. KRE closed 12/03 14.0% under its 252-session high.
+**Data:** Ken French 49-industry daily file, "Banks", EQUAL-weighted total returns, 1926-07-01 to 2026-09-30 (DEWEY's folder, read only; parsed with DEWEY's `load_ff`), compounded into an index. KRE `collection/prices/KRE.csv` for the same measures, 2007-06 on, descriptive.
+**Drawdown:** index ÷ its trailing 252-session maximum (including that day) − 1.
+**Situation (DD14):** a day with drawdown between −12% and −16%. De-cluster: the first qualifying day, then none for 63 sessions.
+**Arms:** DD14 episodes; BASE = every day with complete forward windows.
+**Outcomes (from the episode day's level):** A = a further fall of 10.5% or more at some close within 19 sessions (the $60 equivalent); B = a further fall of 3.0% or more within 19 sessions ($65); C = drawdown reaching −30% within 63 sessions.
+**Periods:** TEST = episodes 1927-07-01 to 1989-12-31; HOLDOUT = 1990-01-01 to the last complete window.
+**Graded reading (one, A):** DD14's rate minus BASE's. INFORMATIVE if +5 points or more in TEST (8+ episodes) and HOLDOUT the same sign at half the size or more (8+). NO EDGE if under +5 points in TEST with 8+. Otherwise TOO FEW TO SAY. B and C are descriptive, as is a volatility note (the series' 21-session realized volatility at each episode against KRE's 19.4 on 12/03): a further 10.5% means more in a calm series than a wild one.
+**Limits stated before the run:** an equal-weighted portfolio of all listed US banks is not KRE (daily correlation 0.924 per DEWEY, 2006–2026); CRSP data end 2026-09-30, so 12/03 is in no count; the 1930s dominate any 1926-on tail.
