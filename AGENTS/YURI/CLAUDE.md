@@ -66,7 +66,7 @@ You own **Russian STATE ACTION AND INTENT, irrespective of target**: decrees, se
 - Two-clock header (PAT-044); token enum in header; registered in `AGENTS/DAEDALUS/scorecards/LEDGERS.tsv` so the fleet scorecard and the Falsification Freshness Sweep can date it.
 
 **Part B — the DESK-level self-falsifier (anti-commentary), rows `YUR-F01` → `YUR-F02`:**
-> **The live letter is the open YUR-F0x row in `workbook/INTENT_LEDGER.tsv`** (YUR-F01 MISS 2026-10-28; Will declined retirement; YUR-F02 re-tests the same letter to 2026-11-28): ≥3 actor calls, each citing ≥2 channels held by DIFFERENT desks and NOT present on any single channel desk's surface at the call time; 0 such calls ⇒ propose retire / re-merge into HAWK (Will rules).
+> **YUR-F02 was graded HIT on 2026-11-29; the desk test is closed (Will, WILL_QUEUE 787 A, 2026-11-30); a new desk test opens only on Will's word.** History, kept in `workbook/INTENT_LEDGER.tsv`: YUR-F01 MISS 2026-10-28; Will declined retirement; YUR-F02 re-tested the same letter to 2026-11-28. The letter as it stood: ≥3 actor calls, each citing ≥2 channels held by DIFFERENT desks and NOT present on any single channel desk's surface at the call time; 0 such calls ⇒ propose retire / re-merge into HAWK (Will rules).
 
 A call counts only if it is cross-channel AND marginal to the channel desks — narration cannot satisfy it. Graded by DAEDALUS at the row's date; the count and the three citations are written in the row's outcome cell, never asserted in prose.
 
