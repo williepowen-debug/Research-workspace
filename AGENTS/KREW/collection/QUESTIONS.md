@@ -315,3 +315,20 @@
 **Periods:** TEST = episodes 1927-07-01 to 1989-12-31; HOLDOUT = 1990-01-01 to the last complete window.
 **Graded reading (one, A):** DD14's rate minus BASE's. INFORMATIVE if +5 points or more in TEST (8+ episodes) and HOLDOUT the same sign at half the size or more (8+). NO EDGE if under +5 points in TEST with 8+. Otherwise TOO FEW TO SAY. B and C are descriptive, as is a volatility note (the series' 21-session realized volatility at each episode against KRE's 19.4 on 12/03): a further 10.5% means more in a calm series than a wild one.
 **Limits stated before the run:** an equal-weighted portfolio of all listed US banks is not KRE (daily correlation 0.924 per DEWEY, 2006–2026); CRSP data end 2026-09-30, so 12/03 is in no count; the 1930s dominate any 1926-on tail.
+
+## Q22 — Did the 12/03 fall sort by crypto or fintech exposure, by core-software supplier, by size, or only by beta? (written 2026-12-03 18:1x ET, BEFORE the data pull; PROME's ask on Will's word 18:08 ET, `inbox/2026-12-03_from-PROME_cross-section-of-the-break-ask.md`)
+
+**Already seen, stated so nobody mistakes it for a test:** KREW's 12/03 snapshots (`intraday_breadth/2026-12-03/`): the 16:12 ET list of the 12 largest decliners (CUBI −7.28%, BANC, MCB, WAL, NBHC, FBNC, CFR, LOB, FULT, EFSC, FSUN, FNB) and the 13:17 ET intraday vendor sort (no sort, OBS-KRW-048); PROME's 20-ticker look. The full cross-section, betas and flags below have not been computed.
+**Outcome:** each 12/02 holding's 12/03 return = 12/03 close (plus any 12/03 dividend) ÷ 12/02 close − 1, Yahoo daily bars, one batched pull for all holdings, 2024-11-01 to 2026-12-03.
+**Control (beta):** each holding's OLS beta of daily return on KRE's daily return over the 250 sessions ending 12/02. EXPECTED = beta × KRE's 12/03 return; RESIDUAL = actual − expected (points).
+**Sorts, fixed from sources dated before 12/03:**
+- (a) FINTECH/CRYPTO flag: the holding's CIK has a 10-K or 10-Q filed 2026-01-01 to 2026-12-02 containing any of these exact phrases, per SEC EDGAR full-text search (fleet client string from `scripts/sec_contact.py`): "banking-as-a-service", "banking as a service", "digital asset customers", "digital asset clients", "digital asset deposits", "stablecoin issuer", "cryptocurrency customers", "crypto customers", "fintech partners", "embedded finance". The flag list is written to a file before any return is read.
+- (b) CORE SUPPLIER: DEWEY's 10/22 map (`AGENTS/DEWEY/output/2026-10-22_bank-legacy-technology_kre-tech-map.tsv`, commit e09427e8b5): FIS, Fiserv, Jack Henry, other or in-house as named; blank or UNKNOWN = unclassified. The count classified is reported.
+- (c) SIZE: log of 12/02 close × Yahoo shares outstanding.
+**Graded readings (bar: |t| 3 or more, per the stricter standard DEWEY cites, applied here before Will rules on it):**
+- EXPOSURE: (a) flagged mean RESIDUAL minus unflagged −1.0 point or worse with Welch t −3 or below (5+ flagged); or any (b) supplier class against the rest −0.75 point or worse with t −3 or below (10+ in the class).
+- BETA: the slope of the 12/03 return on beta has t −3 or below (higher-beta names fell more).
+- SIZE: the slope of RESIDUAL on log size, |t| 3 or more (descriptive direction).
+- **Verdict:** "sorts by exposure" if EXPOSURE is met; "sorts by beta only" if BETA is met and EXPOSURE is not; "sorts by nothing" if neither (index and flow selling). Both can be met: say so.
+**Reference days (descriptive, same flags, beta from the 250 sessions before each):** 2023-05-01 (First Republic seized), 2024-01-31 (NYCB's fourth-quarter loss), 2025-10-16 (Zions and Western Alliance loan-fraud disclosures). Holdings as of 12/02 with data on the day (survivors; stated).
+**Limits:** one day; current holdings; the phrase flag reads filing text, not exposure size; boilerplate may flag names with no business line (the list is printed for checking); unadjusted closes except the dividend term.
