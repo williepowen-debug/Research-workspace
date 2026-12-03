@@ -36,11 +36,12 @@ sha = lambda p: hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
 
 # ---------------------------------------------------------------- marking test (pure functions; selftest covers them)
 def parse_marks(df):
-    """OPEN markings not yet resolved by a later outcome row (TESTED-* or RETIRED citing the ID)."""
+    """OPEN markings not yet resolved by a later outcome row (TESTED-*, RETIRED or FILLED citing the ID).
+    A 'MET <date> close <x>' row (Kind outcome, WILL_QUEUE 828 A form) does not resolve a marking."""
     df = df.fillna("")
     done = set()
     for _, r in df.iterrows():
-        if re.match(r"(TESTED|RETIRED)", r.Status): done |= set(re.findall(r"CM-QUB-\d+", r.Cites))
+        if re.match(r"(TESTED|RETIRED|FILLED)", r.Status): done |= set(re.findall(r"CM-QUB-\d+", r.Cites))
     out = []
     for _, r in df.iterrows():
         if not (r.ID.startswith("CM-") and r.Status.startswith("OPEN")) or r.ID in done: continue

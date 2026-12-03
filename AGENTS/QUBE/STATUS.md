@@ -1,6 +1,6 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-03 14:02 EST — short reopened session (boot 13:24 ET; PROME relayed Will's 13:56 ET objective): levels-page feedback sent (DOCKET 1428). Judgment unchanged. Prior header: `git log -p -- AGENTS/QUBE/STATUS.md`.**
+**Last Updated: 2026-12-03 14:22 EST — short reopened session (boot 13:24 ET; PROME relayed Will's 13:56 ET objective): levels-page feedback sent (DOCKET 1428); Will ruled 828 A (14:14 ET), desk files written (DOCKET 1429). Judgment unchanged. Prior header: `git log -p -- AGENTS/QUBE/STATUS.md`.**
 
 ## Current judgment
 
@@ -109,7 +109,7 @@ Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, op
 
 ## BOTTOM LINE — 2026-12-03 14:02 EST (short reopened session, closed out)
 
-- **WORK:** levels-page feedback (DOCKET 1428; `outbox/2026-12-03_from-QUBE_levels-page-feedback.md`): page matches the ledger and price file exactly; gap definition wrong (intraday, not close-to-open); top 3 = rebuild after the routine with a MET state, market dates with measured effect (new `workbook/CALENDAR.tsv` if Will adopts), group overlapping markings and relabel QUB-01 as a floor. From tonight, outcome rows use Kind `outcome`. Earlier 12/03 midday: patterns program, 15 tests, 1 survives (3B payrolls), synthesis `collection/studies/2026-12-03_SYNTHESIS_patterns-program.md`. QUB-01 65% unchanged.
+- **WORK:** levels-page feedback (DOCKET 1428; `outbox/2026-12-03_from-QUBE_levels-page-feedback.md`): page matches the ledger and price file exactly; gap definition wrong (intraday, not close-to-open); top 3 = rebuild after the routine with a MET state, market dates with measured effect (new `workbook/CALENDAR.tsv` if Will adopts), group overlapping markings and relabel QUB-01 as a floor. 828 A files: `workbook/CALENDAR.tsv` (16 dates to 2/05, measured effect from 3B); INSTRUMENT_VIEW page line (UNSCORED; one evidence bullet moved verbatim to `archive/` for the 4,000 B cap); routine.py treats FILLED as resolved. From tonight, outcome rows: Kind `outcome`, Status `MET <date> close <x>` / `FILLED <date>` / TESTED-* / RETIRED. Earlier 12/03 midday: patterns program, 15 tests, 1 survives (3B payrolls), synthesis `collection/studies/2026-12-03_SYNTHESIS_patterns-program.md`. QUB-01 65% unchanged.
 - **CHECKS:** boot checks rc 0 (read cap: READS undeclared); no new pull or test; QQQ 672.28 at 13:25 ET (intraday, not graded). Routine SKIPPED: no new close yet.
 - **DELIVERY:** PROME (feedback packet = this closeout); PROME ask filed to `inbox/processed/`.
 - **OPEN:** after the 12/03 close (DOCKET 1427): routine (first grade of 13 markings), options snapshot, positioning re-run; READS.tsv rows (PROME); 4A grades 12/11 and 12/22; QUB-01 resolves 2027-01-15; new questions only on Will's word.
