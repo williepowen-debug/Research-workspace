@@ -1,0 +1,81 @@
+Q14 run. ^NDX 1985-10-01..2026-12-02 (A1); first eligible day (1,000 prior RV values, 1987+): 1989-10-13; ex 1999-2003
+
+All episodes: 57
+  HIGH-VOL   : n=17 low broken  70.6% | 63s median  +8.6%, up  71% | RV21 at day median 42.5% -> +21 29.2%
+  NORMAL-VOL : n=40 low broken  37.5% | 63s median  +9.1%, up  78% | RV21 at day median 26.1% -> +21 22.3%
+  ALL        : n=57 low broken  47.4% | 63s median  +8.8%, up  75% | RV21 at day median 28.8% -> +21 24.7%
+Reading: HIGH minus NORMAL +33.1 pts (need |gap| >= 15); n 17 vs 40 (need >= 8); HIGH vs ALL +23.2 (need >= 7.5, same side: True) => TESTED, INFORMATIVE; Fisher p 0.041
+Second reading (returns): 63s median HIGH +8.6% minus NORMAL +9.1% = -0.6 pts (need >= 5) => TESTED, NO EDGE
+
+Pre-stated description (a): episodes 10-15% under the 252-session high
+  HIGH-VOL   : n= 8 low broken  75.0% | 63s median +16.1%, up  88% | RV21 at day median 36.1% -> +21 28.4%
+  NORMAL-VOL : n=16 low broken  31.2% | 63s median  +8.5%, up  88% | RV21 at day median 21.5% -> +21 17.7%
+Pre-stated description (b): placebo, same episodes split by rebound age
+  YOUNG      : n=31 low broken  58.1% | 63s median  +4.7%, up  65% | RV21 at day median 32.8% -> +21 28.7%
+  OLDER      : n=26 low broken  34.6% | 63s median +11.7%, up  88% | RV21 at day median 26.4% -> +21 21.0%
+  HIGH-VOL within OLDER only / within YOUNG only:
+  HIGH&OLDER : n= 5 low broken  60.0% | 63s median +23.7%, up 100% | RV21 at day median 44.9% -> +21 31.6%
+  NORM&OLDER : n=21 low broken  28.6% | 63s median +10.2%, up  86% | RV21 at day median 24.5% -> +21 20.3%
+  HIGH&YOUNG : n=12 low broken  75.0% | 63s median  +2.3%, up  58% | RV21 at day median 41.9% -> +21 28.4%
+  NORM&YOUNG : n=19 low broken  47.4% | 63s median  +5.9%, up  68% | RV21 at day median 28.9% -> +21 29.3%
+
+Episodes (date, arm, dd252, r20, RV21, p90, broken, r63):
+  1990-02-09 NORM  -11.9%  -0.14% RV  21.0 p90  21.9 False   +5.9%
+  1990-03-14 NORM  -10.4%  +2.45% RV  13.2 p90  21.9 False  +14.0%
+  1990-08-27 HIGH  -21.2% -13.37% RV  38.5 p90  21.9 True    -4.6%
+  1990-10-01 HIGH  -25.0%  -4.59% RV  27.2 p90  22.3 True    +8.6%
+  1990-11-02 HIGH  -28.2%  -0.84% RV  27.7 p90  26.5 False  +33.9%
+  1990-12-04 NORM  -20.5%  +8.39% RV  23.7 p90  26.8 False  +34.5%
+  1991-01-16 NORM  -17.6%  +4.05% RV  21.8 p90  26.4 False  +39.6%
+  1992-05-04 HIGH  -12.7%  -1.79% RV  30.8 p90  26.5 True    +0.7%
+  1992-07-01 NORM  -14.0%  -3.56% RV  20.7 p90  26.5 False   +2.3%
+  1992-08-03 NORM  -12.1%  +3.42% RV  17.5 p90  26.4 True    +5.2%
+  1992-09-02 NORM  -13.9%  -0.01% RV  13.9 p90  26.3 False  +14.7%
+  1994-04-25 HIGH  -10.4%  -6.27% RV  26.7 p90  25.0 True    -2.9%
+  1994-08-01 NORM  -10.7%  +3.76% RV  15.7 p90  24.9 False  +10.2%
+  1997-04-07 NORM  -10.1%  -1.04% RV  25.8 p90  27.2 False  +19.1%
+  1997-10-29 HIGH  -10.3%  -6.56% RV  41.4 p90  27.4 True    +4.0%
+  1997-12-10 HIGH  -10.0%  +2.20% RV  29.9 p90  28.0 True   +13.2%
+  1998-01-13 HIGH  -13.3%  +1.69% RV  28.8 p90  28.3 False  +23.7%
+  1998-09-01 HIGH  -17.1%  -7.76% RV  52.7 p90  28.5 True   +34.4%
+  1998-10-01 HIGH  -13.1%  +4.28% RV  44.9 p90  28.7 True   +44.1%
+  2004-08-23 NORM  -11.8%  +0.18% RV  21.9 p90  45.3 False  +13.2%
+  2006-08-15 NORM  -12.7%  +4.22% RV  18.6 p90  43.9 False  +15.2%
+  2008-03-18 NORM  -21.3%  -0.21% RV  28.9 p90  42.7 False  +12.0%
+  2008-04-17 NORM  -17.8%  +7.30% RV  29.3 p90  42.7 False   +0.7%
+  2008-05-20 NORM  -10.6%  +6.33% RV  19.1 p90  42.6 True    -4.6%
+  2008-08-06 NORM  -15.4%  +4.18% RV  26.8 p90  42.5 True   -27.3%
+  2008-09-19 NORM  -22.1%  -8.48% RV  35.1 p90  42.5 True   -31.0%
+  2008-10-20 HIGH  -39.6% -18.80% RV  83.0 p90  42.7 True   -12.3%
+  2008-11-24 HIGH  -46.0%  -1.32% RV  73.1 p90  43.2 False   -2.4%
+  2008-12-24 HIGH  -44.6%  +3.65% RV  52.1 p90  44.0 True    +5.7%
+  2009-01-27 NORM  -41.9%  +0.76% RV  37.1 p90  44.0 True   +14.0%
+  2009-03-10 NORM  -45.9% -13.20% RV  43.1 p90  43.9 False  +35.0%
+  2009-04-08 NORM  -36.7% +15.52% RV  39.0 p90  44.2 False   +8.8%
+  2009-05-08 NORM  -32.2%  +4.02% RV  24.7 p90  44.1 False  +16.2%
+  2009-06-09 NORM  -24.3%  +7.58% RV  24.5 p90  44.1 False  +10.2%
+  2009-07-15 NORM  -23.6%  +4.00% RV  24.1 p90  44.1 False  +15.3%
+  2009-08-13 NORM  -17.1%  +7.23% RV  14.3 p90  44.0 False   +9.5%
+  2010-07-09 NORM  -11.7%  -0.84% RV  25.2 p90  43.3 False  +10.8%
+  2011-08-11 NORM  -10.8%  -6.80% RV  42.3 p90  42.7 True    +6.8%
+  2016-02-17 NORM  -11.0%  +1.25% RV  26.5 p90  40.8 False   +2.9%
+  2018-11-29 NORM  -10.0%  -1.07% RV  28.9 p90  39.5 True    +3.8%
+  2019-01-02 NORM  -17.0%  -8.46% RV  35.9 p90  39.4 False  +18.6%
+  2019-02-01 NORM  -10.2% +11.85% RV  26.4 p90  39.4 False  +14.1%
+  2020-03-10 HIGH  -13.9% -12.03% RV  48.7 p90  38.9 True   +19.0%
+  2020-04-08 HIGH  -15.3%  +2.79% RV  89.9 p90  39.3 False  +30.7%
+  2022-02-08 NORM  -11.0%  -5.56% RV  31.2 p90  38.7 True   -16.3%
+  2022-03-16 NORM  -15.8%  -4.54% RV  36.9 p90  38.7 True   -16.9%
+  2022-05-04 NORM  -18.3%  -8.67% RV  35.9 p90  38.7 True    -1.7%
+  2022-06-03 HIGH  -24.3%  -2.35% RV  42.5 p90  38.9 True    -3.6%
+  2022-07-06 NORM  -28.5%  -5.93% RV  35.8 p90  39.0 True    -2.3%
+  2022-08-04 NORM  -19.7%  +9.93% RV  27.4 p90  38.9 True   -18.1%
+  2022-09-12 NORM  -23.1%  -6.09% RV  25.6 p90  38.9 True    -9.2%
+  2022-10-21 NORM  -31.8%  -0.01% RV  32.8 p90  38.9 True    +4.7%
+  2022-11-21 NORM  -30.3%  +1.08% RV  38.4 p90  38.9 True    +5.4%
+  2023-01-11 NORM  -28.3%  -2.60% RV  25.5 p90  38.9 False  +15.0%
+  2023-02-10 NORM  -19.3%  +7.38% RV  26.5 p90  38.8 False   +8.4%
+  2023-03-16 NORM  -17.4%  -0.84% RV  22.8 p90  38.8 False  +20.7%
+  2025-04-09 HIGH  -13.7%  -2.30% RV  55.8 p90  38.0 False  +19.0%
+
+Today (2026-12-02): ^NDX RV21 46.2% vs prior-90th 37.8% -> HIGH; dd252 -12.4%; r20 -2.88%

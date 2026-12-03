@@ -31,6 +31,8 @@
 | Q11 study | `studies/2026-12-03_Q11_credit-at-the-rebound/` | QQQ rebounds with HYG lagging vs confirming | A1 QQQ; Yahoo HYG adjusted (pulled 2026-12-03) | 2008 to 2026-09 | one (Yahoo) | `pull.py`, `run.py` there | REPRODUCED; TESTED, INFORMATIVE (weak, p 0.25) |
 | Q12 study | `studies/2026-12-03_Q12_holdout-rebound-age/` | holdout: rebound age vs the low being broken, one label per episode | A1 ^NDX read to 2007-07-31 | situation days 1986-11 to 2007-04 | one | `run.py` there | REPRODUCED; TESTED, INFORMATIVE (barely; p 0.47) |
 | Q13 (W5) | `studies/2026-12-03_Q13_W5-reconcile-terry-studies/` | TERRY's panic-bounce and −5%-day studies rebuilt and reconciled | A1 QQQ adjusted; Yahoo ^VIX, ^VIX3M (pulled 2026-12-03) | 2006-07-17 to 2026-12-01 | one | `pull.py`, `run.py` there | REPRODUCED (both TERRY results exactly); descriptive |
+| Q14 (W7) | `studies/2026-12-03_Q14_W7-realized-vol-at-rebound/` | rebounds split by realized-vol top decile (expanding) | A1 ^NDX | 1989-10 to 2026-09 ex 1999–2003 | one | `run.py` there | REPRODUCED; TESTED, INFORMATIVE (p 0.041) |
+| Q15 (W6) | `studies/2026-12-03_Q15_W6-qqq-vs-spy-lag/` | QQQ/SPY 63-session lag in its bottom 20% vs the next 63 sessions | A1 QQQ, SPY adjusted | 2006-03 to 2026-09 | one | `run.py` there | REPRODUCED; TESTED, NO EDGE |
 | Questions | `QUESTIONS.md` | Q1–Q3 definitions, written before outcomes | QUBE | 2026-12-02 (definitions commit e10869ac25) | — | — | definitions |
 | Marking ledger | `../workbook/CHART_MARKS.tsv` | 13 markings, append-only | QUBE from A1 | drawn 2026-12-02 | — | rule in its header | descriptive; hindsight until tested |
 | Relationship ledger | `../workbook/RELATIONSHIPS.tsv` | one dated row per reading | relationships script | 2026-12-01 | — | — | descriptive |
