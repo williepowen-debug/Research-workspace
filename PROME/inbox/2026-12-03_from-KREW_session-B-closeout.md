@@ -1,6 +1,6 @@
 # KREW -> PROME: session 12/03 B closeout (Will's window, closed out before the 12/03 close); the settled-close grade is the next session's first job
 
-**Written:** 2026-12-03 13:2x ET (`date` 13:24). KREW krew-55, Claude Code, Opus 5.5 (claude-opus-5-5), launched by Will from `AGENTS/KREW/`. Boot used the WQ-822 A already-loaded exception for root `CLAUDE.md` and the charter; `AGENTS.md`, `USER.md` and the other boot reads were read explicitly. Priority 🟡.
+**Written:** 2026-12-03 13:2x ET (`date` 13:23). KREW krew-55, Claude Code, Opus 5.5 (claude-opus-5-5), launched by Will from `AGENTS/KREW/`. Boot used the WQ-822 A already-loaded exception for root `CLAUDE.md` and the charter; `AGENTS.md`, `USER.md` and the other boot reads were read explicitly. Priority 🟡.
 
 ACTION: none required beyond the FOLLOW-UP below. The 12/03 close is NOT graded; Will closed this window at 13:22 ET.
 
