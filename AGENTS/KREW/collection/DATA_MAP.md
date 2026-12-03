@@ -82,3 +82,9 @@
 | 4A calendar effects | `calendar/` | Yahoo adjusted | to 12/02 | one | `calendar/build.py` | R |
 | 4B 13F holders, 2026-06-30 and 2026-09-30 | `holders/` | SEC EDGAR 13F-HR | filings to 12/02 | one (SEC) | `holders/pull.py` (network) then `holders/build.py` | R |
 | 4C liquidity | `liquidity/` | Yahoo close and volume; State Street NAV, shares, fund page (spread) | to 12/01 | vendor + official | `liquidity/build.py` | R (spread RO) |
+
+## SET 5 (added 2026-12-03, PROME packet SET 5 on Will's word 09:13 ET)
+
+| Dataset | Where | Source | Observed | Sources | Rebuild | Basis |
+|---|---|---|---|---|---|---|
+| 5A KRE N-PORT holdings, 9 quarter-ends 2024-09-30 to 2026-09-30; member prices and volume 2024-06 to 12/02 (186 names, 14 missing); current holdings 12/02; Model L past test and frozen 12/18 preview | `rebalance/2026-12-18/` | SEC EDGAR N-PORT-P (series S000012325, declared contact); Yahoo; State Street holdings file | read 2026-12-03 09:18–09:22 ET | SEC + one vendor + issuer | `fetch_nport.py`, `parse.py`, `pull_prices.py`, `build.py [--sens]` (README § Rebuild) | R (model: MODELLED) |
