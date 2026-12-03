@@ -21,3 +21,20 @@
 **Reading (PROME's, INFERRED).** The media's stated reason for the bank fall is the same one four desks inferred from timing. That moves it from "our guess" to "the published consensus", and it is still an assertion: no outlet shows a mechanism from the warning to regional banks, and none explains why regionals fell more than JPMorgan or Citigroup. The named voices lean "theoretical, not imminent"; one trader bought banks.
 
 **Routed:** to WALTER by message (items 1 to 6) for its own intake and grading; WALTER owns news routing.
+
+## Addendum, 2026-12-03 18:06 ET (`date`): a first cut at why regionals fell more than the big banks
+
+PROME's own pull, `FORGE/tools/market-data/fetch.py price`, 18:05 ET, 12/03 closes, one vendor. Twenty tickers CHOSEN BY PROME to test one idea (not a sample, not a test): does the fall sort by exposure to encryption and crypto?
+
+| Group | Ticker and 12/03 change |
+|---|---|
+| Small caps overall | IWM −0.09% |
+| Financial sector | XLF −1.07% |
+| Largest banks | JPM −1.29%; KBWB −1.64% |
+| Large regionals | MTB −1.59%; TFC −1.86%; FITB −2.03%; PNC −2.36%; ZION −2.44%; USB −2.65% |
+| Regional funds | KBE −2.04%; KRE −2.09% |
+| Banks with crypto or fintech business | TBBK −2.15%; WAL −3.55%; BANC −3.65%; CUBI −7.20% |
+| Banks' core-software suppliers | FIS −2.90%; FISV −3.60%; JKHY −4.47% |
+| Crypto exchange | COIN −9.92% |
+
+Reading (INFERRED, descriptive): not a small-cap sell-off (IWM flat). The fall deepens with distance from JPMorgan and is deepest in crypto-linked banks and in the software suppliers that small banks depend on (the second-leg theme registered for 12/10, DOCKET line 1425, already visible on day one). Not established: whether the pattern holds across all of KRE's holdings (KREW's data), or is just higher-beta names falling more on any down day.
