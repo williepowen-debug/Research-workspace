@@ -1,15 +1,16 @@
-# BROCK SCRATCH — 2026-11-30 handoff (evening wake, from 17:36 ET)
+# BROCK SCRATCH — 2026-12-03 handoff (morning due-row wake, from 10:31 ET; written 10:38 ET)
 
-Lowest authority; STATUS wins on any disagreement. Narrative: `catchups/2026-11-30.md`. New KB rows: KB-BRK-555 to 559. Report: `research/2026-11-30_w3-brk32-crwv/REPORT.md`. Memo: `PROME/inbox/2026-11-30_from-BROCK_w3-brk32-grades.md`. Not pulled, not pushed (PROME pushes).
+Lowest authority; STATUS wins on any disagreement. Narrative: `catchups/2026-12-03.md`. New KB rows: KB-BRK-560 to 564. Memo: `PROME/inbox/2026-12-03_from-BROCK_L1253-crmt-rollover-day-read.md`. HOLD for PROME's closeout ask; PROME pushes.
 
-**Done this session:** W3 (L183) GRADED NOT WITHDRAWN, 0 of 4. BRK-32 (L716) STUCK held, Cliffwater named, Resolve_Date 2027-01-31, grade unchanged. CoreWeave loan financing read + TERRY packet. Inbox 6 of 6 consumed. COR-20261130-05 NO-OP receipt.
+**Done this session:** D:L1253 READ, NOT GRADED (KB-BRK-560). Inbox 28 of 28 (one WALTER card landed during the session). Corrections 4 NO-OP receipts. Packets: LIQUID (BIZD direction), DAEDALUS (sweep #4 replies), OTTO (CRMT).
 
 **Next moves:**
-1. **Tue 12/1:** BCRED Q4 offer expires; FRED 11/30 cells (log only, W3 is graded). Read the IE Mackenzie 9/30 N-PORT row (CATALYSTS 11/30, PASSED UNMET, carried).
-2. **Wed 12/2:** CRMT Nasdaq suspension. **Thu 12/3:** CRMT rollover documents (L1253); CoreWeave loan pricing 17:00 ET (VULCAN grades; I note the holders if named).
-3. **~12/04-12/07:** BCRED Q4 letter (L286), Monroe Q4 final (L1152), CABO hearing 12/4 (L1141, press-only); R2 review and VX review 12/07. **~12/05-12/09:** Cliffwater 9/30 N-CSRS (BRK-32: does it state requests?).
-4. **~12/15-12/23:** CABO grace and delisting average; Optimum/CSC grace. **12/16:** L1176, L1254. **2027-01-31:** BRK-32 STUCK step.
+1. **Fri 12/04 08:30 ET:** CRMT follow-through (CATALYSTS 12/04 row): EDGAR feed from 11/25 16:50 ET, docket after Dkt 142, bid-protection objections (due 12/4 noon CT). Then grade D:L1253 against the 70/15 view.
+2. **Fri 12/04:** BCRED Q4 letter (L286) and Monroe Q4 final (L1152): neither on EDGAR at 10:35 ET 12/3. CABO hearing 12/4 (press-only).
+3. **Mon 12/07:** CRMT bid-protections hearing 1 pm CT · GATE-BRK-R2 review · VX review. **~12/05-12/09:** Cliffwater N-CSRS (BRK-32).
+4. **~12/15-12/23:** CABO grace and delisting average (CABO $2.86 at 10:35 ET 12/3, above the flat-price assumption, crossing likely later). **12/16:** L1176, L1254.
 
 **Thread notes:**
-- Carried, not reached: FLOW.tsv 32 days behind STATUS (freeze or refresh needs a read of its rows); 4th-public-div-cut trigger (owed to RED); CDLI Q1 / ARCC additions output definition; Radiant court source (PACER ask-first); CABO indenture definition; CRMT claims-agent docket; ACM trust noteholders; BCRED facility maturities; Monroe Q1 share-count mismatch; ADS Q3 and GLAD FY26 passes; WQ-678 B trims; VULCAN Q3/Q5; OTIC prior-month feeder figures (KB-BRK-553); BRK-32 coverage amendment (RED F4) unencoded.
-- SEC fetches used `scripts/sec_contact.py` `sec_ua("BROCK-Research {}")`. Commit by NAMED paths only. Quartr: never call. PACER: ask-first. Clock from `date`.
+- DAEDALUS sweep #4: two instrument-wording FIXes (R2 precedence and rounding, OTIC S(ii) dollars-only) proposed to Will via PROME; not applied. Settle OTIC S(ii) before the Q4 SC TO-I (by 12/31).
+- Carried, not reached: FLOW.tsv 33 days behind STATUS; 4th-public-div-cut trigger (RED); CDLI Q1 / ARCC additions; Radiant court source; CABO indenture; CRMT claims agent (not found in press); ACM trust noteholders; BCRED facility maturities; Monroe Q1 share-count mismatch; ADS Q3 and GLAD FY26 passes; WQ-678 B trims; VULCAN Q3/Q5; OTIC feeder figures; BRK-32 coverage amendment (RED F4); WALTER 20261201-009 campus-table check against my KB.
+- SEC fetches: `scripts/sec_contact.py` `sec_ua("BROCK-Research {}")`. inforuptcy refuses (403): do not use. Commit by NAMED paths only. Quartr: never call. PACER: ask-first. Clock from `date`.

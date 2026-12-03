@@ -57,3 +57,7 @@ receipt_date	correction_id	action	note
 2026-11-29T06:35Z	COR-20261127-04	NO-OP	scope=carrier count is outside BROCK's domain and no BROCK surface carried it; 
 2026-11-29T18:40Z	COR-20261129-02	NO-OP	scope=BROCK holds only card 020 failure facts (KB-BRK-546 and board_log row SIG-W-20261127-020: closure, First Citizens, DIF cost 1.83B), unchanged by the correction. No 90 percent share, HOMER-STATUS location or +21 percent 784M charge-off figure is in any BROCK file (grep 2026-11-29 ET); 
 2026-11-30T22:40Z	COR-20261130-05	NO-OP	scope=BROCK used no GATE-LIQ-069 leg-1 direction from card 026, only its FRED 11/27 cells (HY 368, BB 219, CCC 1,409) which 027 says stand, read again at FRED 17:37 ET; 
+2026-12-03T15:34Z	COR-20261201-01	NO-OP	scope=BROCK never carried card 20261127-012 row 4 swap levels in KB or STATUS (KB grep 12/03 ~10:34 ET empty). KB-BRK-544 SoftBank 516-535 is BROCK's own read, unaffected; 
+2026-12-03T15:34Z	COR-20261201-03	NO-OP	scope=card 027 supplements 026 cause-not-found. BROCK holds no CoreWeave move-cause claim. KB-BRK-557 loan read unaffected; 
+2026-12-03T15:34Z	COR-20261201-04	NO-OP	scope=TERRY WQ-745 cancel clause is TERRY's. BROCK never stated the voids-on-any-pricing line on any surface; 
+2026-12-03T15:34Z	COR-20261202-01	NO-OP	scope=board_log 11/12 row for 20261111-028 records NY Fed auto 90+ flow 3.02pct as a level only, no record framing. Level stands; 

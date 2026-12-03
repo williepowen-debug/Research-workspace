@@ -530,3 +530,31 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-30T17:41:12-05:00	SIG-W-20261130-028	noted	INBOX_WALTER	Item 1 Core Scientific $1.125B bridge read at the 8-K -> KB-BRK-558 combo:ai-financing-repricing. Items 2-6 not BROCK's (BRENT, CYPHER, ORACLE, VULCAN).
 2026-11-30T17:41:12-05:00	2026-11-29_from-RED_brk32-coverage-read	acted	INBOX_DIRECT	RED reviewer read adopted: BRK-32 STUCK held with Cliffwater named, no Cliffwater Q3 request figure through EDGAR 17:37 ET 11/30 -> KB-BRK-556. 32.0% vs 31.26 = same weight, two units.
 2026-11-30T17:41:12-05:00	2026-11-29_from-SHADE_W3-channel-3-not-reversed	acted	INBOX_DIRECT	Channel 3 Athene funding mix NOT REVERSED final consumed at the W3 write-up -> KB-BRK-555 (0 of 4 reversed).
+2026-12-03T10:36:12-05:00	SIG-W-20261201-001	noted	INBOX_WALTER	Blackwell rent fall, one unnamed source vs posted index up -> KB-BRK-563 combo:ai-financing-repricing. Ask (which GPU facilities reprice on rents): not answerable from my record today; bites only on merchant/renewal-sized facilities (KB-BRK-523 area), not contracted paper
+2026-12-03T10:36:12-05:00	SIG-W-20261201-006	noted	INBOX_WALTER	Item 5 Moody's: report not found, press coverage has no bank-exposure figures (BIS note is the bank link) -> KB-BRK-563. Item 6 S&P title logged. NAND rows VULCAN's
+2026-12-03T10:36:12-05:00	SIG-W-20261201-008	info-only	INBOX_WALTER	Small items; PHL Variable is SHADE's. Nothing of mine
+2026-12-03T10:36:12-05:00	SIG-W-20261201-009	noted	INBOX_WALTER	CORRECTION receipt COR-20261201-01 NO-OP (I never carried the swap levels). Campus-table ask deferred: no KB row of mine confirms a campus loan-to-cost today; not worked
+2026-12-03T10:36:12-05:00	SIG-W-20261201-013	noted	INBOX_WALTER	Item 1 SEA Alphabet-linked muni cut -> KB-BRK-563. Rest not mine
+2026-12-03T10:36:12-05:00	SIG-W-20261201-018	noted	INBOX_WALTER	Titles only: OpenAI doubts -> KB-BRK-563; Cinven/Gibson Dunn lender-fight title noted, not logged (title only, no fact); EquiTrust SHADE's
+2026-12-03T10:36:12-05:00	SIG-W-20261201-025	info-only	INBOX_WALTER	FRED 11/30 HY 360, CCC/BB 1371/213 = 6.437, all tighter; not my signal (needs a rise during a widening)
+2026-12-03T10:36:12-05:00	SIG-W-20261201-026	info-only	INBOX_WALTER	CRWV +18% two sessions; loan book oversubscribed -> KB-BRK-563
+2026-12-03T10:36:12-05:00	SIG-W-20261201-027	noted	INBOX_WALTER	COR-20261201-03 NO-OP receipt. Loan oversubscribed, 2031 notes 16.57%, CDS ETFs -> KB-BRK-563
+2026-12-03T10:36:12-05:00	SIG-W-20261201-029	info-only	INBOX_WALTER	Trepp Nov: CREED/REGINALD grade. Nothing of mine
+2026-12-03T10:36:12-05:00	SIG-W-20261201-030	info-only	INBOX_WALTER	COR-20261201-04 NO-OP receipt; TERRY's card clause
+2026-12-03T10:36:12-05:00	SIG-W-20261201-033	info-only	INBOX_WALTER	Exeter 10-Ds: OTTO grades
+2026-12-03T10:36:12-05:00	SIG-W-20261201-038	info-only	INBOX_WALTER	OTTO-36 FALSIFIED; no BROCK row
+2026-12-03T10:36:12-05:00	SIG-W-20261201-041	info-only	INBOX_WALTER	Will bookmarks; OpenAI fundraise title -> KB-BRK-563; rest not mine
+2026-12-03T10:36:12-05:00	SIG-W-20261201-044	acted	INBOX_WALTER	First Brands Ch 7 cash 177.3M, burn, McHenry 12/07 -> KB-BRK-562. Tricolor docket alternative: CourtListener RECAP named in KB-BRK-562 notes; never bypass Verita block
+2026-12-03T10:36:12-05:00	SIG-W-20261202-002	info-only	INBOX_WALTER	COR-20261202-01 NO-OP receipt; my 11/12 row carried the level only
+2026-12-03T10:36:12-05:00	SIG-W-20261202-003	noted	INBOX_WALTER	Row 4 First Brands admin-claim deadline 12/11 -> 3/11/2027 motion -> KB-BRK-562
+2026-12-03T10:36:12-05:00	SIG-W-20261202-004	noted	INBOX_WALTER	Weil wind-down -> KB-BRK-562
+2026-12-03T10:36:12-05:00	SIG-W-20261202-007	noted	INBOX_WALTER	Item 14 regulators to target AI and PC in 2027 (title) -> KB-BRK-563
+2026-12-03T10:36:12-05:00	SIG-W-20261202-014	acted	INBOX_WALTER	Item 7 CRMT repeat; folded into D:L1253 read KB-BRK-560 (suspended 12/2, $0.18 stale vendor)
+2026-12-03T10:36:12-05:00	SIG-W-20261202-020	info-only	INBOX_WALTER	Fermi Form 144 VULCAN's; Trepp maturities CREED's
+2026-12-03T10:36:12-05:00	SIG-W-20261202-024	noted	INBOX_WALTER	Amazon $13B convert -> KB-BRK-563
+2026-12-03T10:36:12-05:00	SIG-W-20261202-042	noted	INBOX_WALTER	CoreWeave loan books close noon 12/3, >$8B orders, ~7.6% -> KB-BRK-563; allocation/holders read in today's memo
+2026-12-03T10:36:12-05:00	SIG-W-20261202-045	acted	INBOX_WALTER	Item 2 Brightspeed missed junior coupon (unverified relay) -> KB-BRK-561 combo:cable-credit; my search found no confirmation
+2026-12-03T10:36:12-05:00	2026-12-01_from-DAEDALUS_gate-basis-sweep-4-two-gates	acted	INBOX_DIRECT	Replied by packet: R2 FIX proposed to Will via PROME (precedence + count-ratio rounding), not applied; OTIC R ALREADY-DEFINED, S(ii) dollars-only FIX proposed via PROME
+2026-12-03T10:36:12-05:00	2026-12-01_from-VULCAN_gpu-rent-fall-coverage-arithmetic	noted	INBOX_DIRECT	Arithmetic logged in KB-BRK-563 with VULCAN's assumption named; no reply needed
+2026-12-03T10:36:12-05:00	2026-12-02_from-LIQUID_bizd-1250-direction	acted	INBOX_DIRECT	Answered by packet: below 12.50 is the stress side; raw close; ex-dividend crossings carry a caveat
+2026-12-03T10:38:50-05:00	SIG-W-20261203-001	info-only	INBOX_WALTER	Arrived after my 10:31 census, swept by my git mv glob, then read in full 10:38 ET. KRE drop cause not bank-specific on the record (timing inference to the post-quantum alert, WALTER). BDC and alt-manager tape same morning is equity beta with HYG flat (KB-BRK-564). Nothing of mine moves
