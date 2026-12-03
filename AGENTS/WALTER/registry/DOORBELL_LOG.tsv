@@ -1025,3 +1025,7 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-03	VULCAN	SIG-W-20261203-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T16:04:08Z (peers prome-58, terry-2e only); handoff in inbox/WALTER; UNKNOWN, not DARK
 2026-12-03	BROCK	SIG-W-20261203-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T16:04:08Z (peers prome-58, terry-2e only); handoff in inbox/WALTER; UNKNOWN, not DARK
 2026-12-03	CORAL	SIG-W-20261203-013	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T16:06:00Z (peers prome-58, terry-2e only); DEWEY copy and WALTER handoff in inbox; UNKNOWN, not DARK
+2026-12-03	CYPHER	SIG-W-20261203-014	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T17:03:59Z (peers prome-58, terry-2e only); handoff in inbox/WALTER; UNKNOWN, not DARK
+2026-12-03	REGINALD	SIG-W-20261203-014	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T17:03:59Z (peers prome-58, terry-2e only); handoff in inbox/WALTER; UNKNOWN, not DARK
+2026-12-03	HOMER	SIG-W-20261203-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T17:03:59Z (peers prome-58, terry-2e only); handoff in inbox/WALTER; UNKNOWN, not DARK
+2026-12-03	CREED	SIG-W-20261203-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents 2026-12-03T17:03:59Z (peers prome-58, terry-2e only); handoff in inbox/WALTER; UNKNOWN, not DARK

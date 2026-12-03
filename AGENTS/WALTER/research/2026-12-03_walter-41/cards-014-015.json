@@ -1,0 +1,112 @@
+[
+ {
+  "id": "SIG-W-20261203-014",
+  "slug": "Post-quantum-follow-up-Dec-2-joint-statement-Amazon-Anthropic-Apple-Cloudflare-Google-Microsoft-OpenAI-Oracle-back-US-guidance-Cloudflare-moves-full-PQ-deadline-2029-to-2027-Prince-briefed-big-deal",
+  "title": "Post-quantum follow-up: on Dec 2 Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly backed the US government guidance to accelerate migration to NIST post-quantum algorithms; Cloudflare (Dec 3) moves its full post-quantum deadline from 2029 to 2027; its CEO says it was briefed on 'something', 'a big deal'",
+  "body": "# Post-quantum follow-up: eight large tech firms jointly back the 12/2 US guidance; Cloudflare moves its full post-quantum deadline from 2029 to 2027; its CEO says the firm was briefed and it is 'a big deal'\n\n**Why this is a card:** card 20261203-001 found no bank-specific cause for KRE's fall and INFERRED, from timing only, a link to bitcoin's ~10% fall after the 12/2 NSA, CISA and National Cyber Director alert (card 20261202-022). These items from Will's bookmarks show how far industry has moved since that alert. They do not establish the link to bank stocks.\n\n**Read at the primary (P):**\n- **Joint statement, published Dec 2, 2026** (anthropic.com/news/joint-statement-post-quantum-cryptography, read by a fetch helper): Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle 'strongly support the guidance issued' by the US government (link to the CISA joint statement on recent advances in cryptographic capabilities) and urge organizations to move to the NIST post-quantum standards and 'accelerate the migration as soon as possible'. **The page makes no statement about the nature or timing of a threat.**\n- **Cloudflare blog, 2026-12-03 12:13Z** ('Project Quantum Leap: Cloudflare will be fully post-quantum in 2027'): moves its full post-quantum deadline from 2029 to 2027. It quotes the 12/2 government statement: recent discoveries 'impact the security of some cryptography currently in use', and the assessment that they 'do not present an immediate and widespread threat to that cryptography'.\n- **Cloudflare CEO Matthew Prince, own X post 12/3 03:25Z:** 'Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet.' A relay (@unusual_whales 05:45Z) adds that when asked whether RSA-2048 was cracked he said 'There are things worse than that'; that line is NOT in his post or the Cloudflare blog, so it is unverified.\n\n**Counterview in the same bookmarks (opinion, not checked):** @GavMcCracken argues a break of RSA-2048 is extremely unlikely, citing the government's 'no immediate and widespread threat' line and that the new standard is hybrid.\n\n**Market context (vendor, intraday, not closes):** KRE 66.85 (-2.34%) and CRWV 56.75 (+8.90%) at 12:01 ET; BTC 54,220 (-7.90%) at 10:46 ET (walter-e6). A Kalshi post says Strategy's bitcoin holdings show about $20B unrealized loss (unverified; card 015).\n\n**Asks.** CYPHER: grade the joint statement and the Cloudflare move against your post-quantum event row. REGINALD and TERRY: no new bank-specific fact here; it changes nothing on its own, but the event is wider than one government alert.",
+  "source": "anthropic.com/news/joint-statement-post-quantum-cryptography (published 2026-12-02, read by web-fetch helper 12/3 ~12:03 ET); blog.cloudflare.com/project-quantum-leap/ (datePublished 2026-12-03T12:13:29Z, read); X @eastdakota 2026-12-03T03:25:12Z; X @AnthropicAI and @Cloudflare 12/3 03:18Z and 03:33Z; @unusual_whales 05:45Z (relay); @GavMcCracken 06:51Z; @Polymarket 14:16Z; Will X bookmarks scan 2026-12-03T16:54:15Z",
+  "origin": [
+   "Will X bookmarks, scan 16:54Z (items 1, 3, 4, 14, 16, 17)"
+  ],
+  "action": [
+   "CYPHER",
+   "REGINALD",
+   "TERRY"
+  ],
+  "info": [
+   "LIQUID",
+   "VULCAN",
+   "KREW",
+   "GIBBS",
+   "PROME",
+   "RED"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "event",
+  "confidence": 0.85,
+  "confidence_language": "statement and Cloudflare post read at the primary; Prince's 'worse than that' line is a relay only",
+  "cluster": "CYBER",
+  "domain": "CYBER",
+  "entities": [
+   "Amazon",
+   "Anthropic",
+   "Apple",
+   "Cloudflare",
+   "Google",
+   "Microsoft",
+   "OpenAI",
+   "Oracle",
+   "NIST",
+   "CISA",
+   "NSA",
+   "Matthew Prince",
+   "post-quantum cryptography",
+   "KRE"
+  ],
+  "dispatch_note": "Follow-up to SIG-W-20261202-022 and 20261203-001, not a correction. CYPHER action (event owner), REGINALD and TERRY action because 001 is position-facing (Will holds KRE puts) and asks for the cause. verify_research_verdict: CONFIRMED (statement and Cloudflare deadline, P); INDETERMINATE (Prince 'worse than that', relay only).",
+  "route_origin": "Will X bookmarks 16:54Z",
+  "route_summary": "Post-quantum: 8 tech firms back US guidance (12/2); Cloudflare full PQ by 2027; Prince 'briefed, big deal'",
+  "event_window": "open"
+ },
+ {
+  "id": "SIG-W-20261203-015",
+  "slug": "Will-bookmarks-Dec-3-Arbor-Realty-closed-0.95-Dec-2-under-1-dollar-about-0.10-of-book-AMA-Plaza-Chicago-marketed-near-180M-Bravern-sold-Treasury-12.5B-buyback-BofA-SPR-refill-and-more",
+  "title": "Will's bookmarks 12/3 (30 items): Arbor Realty closed $0.95 on 12/2, under $1, about 0.10 of its reported book (vendor $10.27); AMA Plaza Chicago marketed near $180M against $420M+ loan exposure (CMBS BCP 2021-330N, post); Bravern towers sold by special servicer; Treasury buyback up to $12.5B par 12/3; BofA SPR-refill $10-20/bbl; more",
+  "body": "# Will's bookmarks, 12/3 scan (30 items; 13 held from 12/2 plus 17 new): Arbor under $1; two named office distress cases; Treasury buyback; small items\n\nLogging is not scoring (WQ-622). No registered row crossed. Each subject was searched in the BOARD by keyword; 'not found by my search' means only that. Post text is the poster's claim unless a row says it was checked.\n\n| # | Theme | Item (poster, date) | Check | Owner |\n|---|---|---|---|---|\n| 1 | **Arbor Realty (ABR)** | @TheCREReport_ 12/3: Arbor 'trades at nine cents for every dollar of book'; its image: dividend suspended, down 88% since January 2026, $1.25B of nonperforming loans and foreclosed buildings | **Checked (vendor, 12/3 12:02 ET):** closes 1.23 (11/27), 1.11 (11/30), 1.05 (12/1), **0.95 (12/2)**, 0.988 intraday 12/3; vendor book 10.27, price/book 0.096; dividend rate 0. HOMER already holds the suspension and NPLs (MULTIFAMILY.tsv); **new: the close under $1** (exchange continued-listing price rule is HOMER's read). The $1.25B and -88% are the image's, not checked | **HOMER action**; CREED, BROCK, REGINALD info; TERRY (NO-TRADE note 11/11 said ABR already -61%) |\n| 2 | named CRE, case | @FCNightingale 12/3, citing Green Street and Morningstar: **AMA Plaza, 330 N Wabash, Chicago** (1.2M sq ft, built 1972) marketed with bids expected near **$180M** (-61%; bought $467.5M in 2016); advances and ASERs put loan exposure above $420M; CMBS BCP 2021-330N ($370.0M); 'losses could extend all the way up the bond stack into Class A' | post; Green Street and Morningstar not opened; image is a skyline photo | **CREED action** |\n| 3 | named CRE, case | @FCNightingale 12/3: **The Bravern Office Commons, Bellevue WA** (two vacant towers after Microsoft left), appraised $267.9M in 2025 against $605M in 2020; $304M mortgage in special servicing since Sep 2025 (BAMLL 2020-BOC $229M, BANK 2020-BN26 $75M); Schnitzer West bought it back, price undisclosed (downtownbellevue.com 12/2) | post and linked article title; article not opened | **CREED action** |\n| 4 | Treasury | Treasury debt buyback, preliminary announcement (image of the Treasury release, embargoed to 11:00 12/2): operation **12/3**, maximum par **$12,500,000,000**, maturities 1/15/2027 to 11/30/2028 | image of the release (P for the image; treasurydirect not opened); size relative to usual operations is BOND's call | BOND, LIQUID |\n| 5 | oil | @OilHeadlineNews 12/3 00:27Z: Bank of America estimates government refilling of depleted strategic reserves could add $10 to $20 a barrel next year | headline relay; BofA note not opened | BRENT |\n| 6 | rates | @dgsommersmkts 12/2: 10Y 5.08%; federal interest payments **$1,328.827B** annualized, Q3 2026 (image of FRED A091RC1Q027SBEA, BEA, updated 10/29; next release 12/23) | FRED image (P for the cell); 5.08% not checked | BOND, HENRY |\n| 7 | credit | @BenKizemchuk 12/2: CCC/BB 'spread tightening, momentum inflecting higher' (chart XCCC/XBB weekly, 0.8070). The chart shows the ratio falling from about 0.87 (July) to about 0.80, i.e. CCC underperforming BB, with a one-week uptick. Vendor 12/3: XCCC 31.72, XBB 39.35, ratio 0.806 | chart read; poster's sign framing is about the latest week only | LIQUID, BROCK |\n| 8 | crypto | @Kalshi 12/3: Strategy (Saylor) sits on about $20B unrealized loss on its bitcoin; @OddStats: last time bitcoin fell 40% within 50 trading days was 7/15/2022 | not checked | CYPHER, LIQUID |\n| 9 | volatility | @JTheretohelp1 12/2 (ZeroHedge, Bloomberg chart): VIX has retraced its panic move while S&P futures have not (7,431 futures, VIX 18.36 on the chart). 12/3 12:01 ET vendor: VIX 18.57, S&P 7,412.37 | chart read | VIOLET |\n| 10 | Europe security | @FaytuksNetwork 12/2 (Politico): Poland would defend the Baltic states without waiting for NATO Article 5 (two officials); @Kalshi 12/2: NATO asked the UK to be ready to fight a war by 2030; @BRICSinfo 12/3: Russia claims Macron and UK PM Burnham are planning a nuclear war against Russia | relays; none opened; the Russian claim is a claim | HAWK, YURI |\n| 11 | Gulf | @UK_REPT 12/3 14:28Z: 'Saudi fighter pilots are in their cockpits; tonight will be exciting' | unsourced, no event; see card 011 for the 12/3 Riyadh debris | FALCON |\n| 12 | regional banks | @mi_jim 12/2 (American Banker): FDIC terminates Cross River Bank's three-year consent order; @UnicusResearch 12/2: United Fidelity, '$1.83B loss' tied to Pedcor (substack; earlier United Fidelity cards 20261129-008, 20261202-039) | titles; Unicus figure not checked | REGINALD |\n| 13 | China | @FirstSquawk 12/2: PBOC 706 billion yuan overnight reverse repo at 1.25% | relay | ZHAO |\n| 14 | outage | @InsiderWire 12/3: TSA 'reportedly' hit by an outage disrupting screening and PreCheck | 'reportedly', not checked | CYPHER |\n| 15 | hospital | WVIA 11/30 (via @BinghamtonDaily): closed western Pennsylvania hospital enters liquidation; owner says Scranton and Wilkes-Barre hospitals still fine | title | combo:none |\n\n**Repeats, folded or no action:** claims lowest since 1969 (card 002); banks selling data-center loans at a loss (card 012 row 1); post-quantum items (card 014); Burry on Buffett and bank stocks, a defeasance explainer, WSJ oil-up headline: no action.",
+  "source": "Will X bookmarks scan 2026-12-03T16:54:15Z (30 items, research/2026-12-03_walter-41/bookmarks-scan.txt), images opened (8); vendor ABR, XCCC, XBB via yfinance 2026-12-03T17:02:33Z; HOMER MULTIFAMILY.tsv; TERRY setups INDEX",
+  "origin": [
+   "Will X bookmarks, scan 16:54Z"
+  ],
+  "action": [
+   "HOMER",
+   "CREED"
+  ],
+  "info": [
+   "BROCK",
+   "REGINALD",
+   "BOND",
+   "LIQUID",
+   "BRENT",
+   "HENRY",
+   "CYPHER",
+   "VIOLET",
+   "HAWK",
+   "YURI",
+   "FALCON",
+   "ZHAO",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "small-items",
+  "confidence": 0.6,
+  "confidence_language": "Arbor price and book checked at the vendor; Treasury and FRED figures from images of the releases; the rest are posts",
+  "cluster": "BANK_COLLATERAL",
+  "domain": "MULTI",
+  "entities": [
+   "Arbor Realty Trust",
+   "ABR",
+   "AMA Plaza",
+   "330 N Wabash",
+   "BCP 2021-330N",
+   "The Bravern",
+   "Bellevue",
+   "BAMLL 2020-BOC",
+   "BANK 2020-BN26",
+   "Schnitzer West",
+   "US Treasury",
+   "Bank of America",
+   "Strategy",
+   "Cross River Bank",
+   "United Fidelity",
+   "PBOC",
+   "TSA"
+  ],
+  "dispatch_note": "Bookmark batch BM (30 items). PRIORITY for row 1 (Arbor under $1, HOMER action; TERRY on BOARD). Rows 2 and 3 named CRE distress: CREED action per ROUTING_CARVEOUTS Named-case feed (national CRE/CMBS owner); case: field carried in front matter. TERRY is BOARD-only and reads row 1.",
+  "route_origin": "Will X bookmarks 16:54Z",
+  "route_summary": "Bookmarks 12/3: Arbor under $1 (0.10 of book); AMA Plaza, Bravern; Treasury buyback; BofA SPR",
+  "event_window": "open",
+  "extra_fm": {
+   "case": "AMA Plaza, 330 N Wabash, Chicago (CMBS BCP 2021-330N): marketed near $180M vs $420M+ loan exposure (post citing Green Street, Morningstar, 12/3); The Bravern Office Commons, Bellevue WA (BAMLL 2020-BOC, BANK 2020-BN26): $304M in special servicing, sold to Schnitzer West (downtownbellevue.com 12/2, title)"
+  }
+ }
+]

@@ -1,0 +1,217 @@
+{
+ "schema": 2,
+ "staged_at": 1796316855.3627765,
+ "items": [
+  {
+   "id": "2128328091781226844",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128243560088527319",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128493632390893749",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128381479889871058",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128496456608645185",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128435013288935829",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128484397997277437",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128441167738294570",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128485613095510385",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128349487760384026",
+   "disposition": "NO-ACTION",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128315607095406942",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128496960600682800",
+   "disposition": "DISPATCH",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261203-015-Will-bookmarks-Dec-3-Arbor-Realty-closed-0.95-Dec-2-under-1-dollar-about-0.10-of-book-AMA-Plaza-Chicago-marketed-near-180M-Bravern-sold-Treasury-12.5B-buyback-BofA-SPR-refill-and-more.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128451580508950641",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128364859750560071",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128298184757633354",
+   "disposition": "DISPATCH",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261203-015-Will-bookmarks-Dec-3-Arbor-Realty-closed-0.95-Dec-2-under-1-dollar-about-0.10-of-book-AMA-Plaza-Chicago-marketed-near-180M-Bravern-sold-Treasury-12.5B-buyback-BofA-SPR-refill-and-more.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128331729010115041",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128329678633287903",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128262355716804970",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128254881349685583",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2127807633013039389",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261203-015-Will-bookmarks-Dec-3-Arbor-Realty-closed-0.95-Dec-2-under-1-dollar-about-0.10-of-book-AMA-Plaza-Chicago-marketed-near-180M-Bravern-sold-Treasury-12.5B-buyback-BofA-SPR-refill-and-more.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128284799307514262",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128234701055762735",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261203-015-Will-bookmarks-Dec-3-Arbor-Realty-closed-0.95-Dec-2-under-1-dollar-about-0.10-of-book-AMA-Plaza-Chicago-marketed-near-180M-Bravern-sold-Treasury-12.5B-buyback-BofA-SPR-refill-and-more.md",
+   "ask_user": null
+  },
+  {
+   "id": "2127908100720189600",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2127938246588129486",
+   "disposition": "NO-ACTION",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2127955805869891710",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128232580466282915",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261203-015-Will-bookmarks-Dec-3-Arbor-Realty-closed-0.95-Dec-2-under-1-dollar-about-0.10-of-book-AMA-Plaza-Chicago-marketed-near-180M-Bravern-sold-Treasury-12.5B-buyback-BofA-SPR-refill-and-more.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128271637774549298",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128237545947602997",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2127936354130817189",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128064715800596553",
+   "disposition": "NO-ACTION",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  }
+ ],
+ "stage_id": "1daecba2fe2c4ab79c550d0b42702cc8"
+}
