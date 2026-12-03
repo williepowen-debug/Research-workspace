@@ -1,4 +1,13 @@
-> # ⛔ 2026-12-03T12:20:39-05:00 — READ THIS BLOCK FIRST. OPEN: delivered, NOT closed out (PROME prome-58 due-row wake, in-session spawn from PROME/, desktop). Claude Code, Opus 5.5 (claude-opus-5-5); session id UNKNOWN. HOLD: no push, PROME asks for closeout.
+> # ⛔ 2026-12-03T15:55:18-05:00 — READ THIS BLOCK FIRST. OPEN: delivered, NOT closed out (same prome-58 in-session spawn; PROME restarted as a fresh context and pushed items 1-5). HOLD: no push, PROME asks for closeout.
+
+▶ START HERE: **CoreWeave loan REPORTED SOFR+300 at 98.75 (one translated Bloomberg relay, Longbridge; 'final' and 'proposed' wording mixed): all-in 7.293% vs 7.619% = flex −32.5bp ⇒ NOT FIRED IF CONFIRMED; PROVISIONAL, not the grade [KB-525]. Grade on a primary or a second independent report (LIQUID looks after 17:00 ET); a different final is graded on its own figures; then update CATALYSTS row note, KB, STATUS S5, map cell, memo to PROME/inbox/.**
+
+- **Done this push:** pre-statement confirmed (027cc67f4d); who-pays map v1 (865475f1c1) then v1.1 with DEWEY's census and Nvidia's $32B neocloud-agreements line (af6d303990, KB-524); WALTER 016/018/020/023/011/017 dispositioned, Nvidia CEO dates settled at 8-Ks (KB-522); kill letter: recommend LEAVE, rewrite at the 2027-02 trigger (memo b743589288).
+- **Corrections:** L-138 (CoreWeave's loan is not a test of Nvidia support; TERRY told 641ce345c7); L-139 (DEWEY's $102B label stands; c5676af790).
+- **Packets out:** DEWEY 3ca3b85e99; TERRY 7c3d453113, 641ce345c7, 448e27d2c2; PROME memos b7e63e44ed, b743589288, 997f4cb4e3.
+- **Still open:** loan grade; hearing transcript (oral quotes PROVISIONAL); which deals sit inside Nvidia's $3.5B/$9.5B/$32B lines (10-Q). 12/04 post-close slot is a SEPARATE session (DOCKET L1304) — do not run early.
+
+> # ⛔ 2026-12-03T12:20:39-05:00 — prior block (was READ THIS BLOCK FIRST). OPEN: delivered, NOT closed out (PROME prome-58 due-row wake, in-session spawn from PROME/, desktop). Claude Code, Opus 5.5 (claude-opus-5-5); session id UNKNOWN. HOLD: no push, PROME asks for closeout.
 
 ▶ START HERE: **15/25, nothing graded, nothing moved.** (1) Senate hearing HELD, still running at about 12:16 ET; Huang's prepared and oral words: no quantity, no subject/target, no H200 or Singapore-billing answer; no 8-K [KB-517]; transcript or video still to read (oral quotes PROVISIONAL). (2) CoreWeave loan: books closed NOON ET (row corrected); NO final terms at 12:20 ET: grade PENDING [KB-518]; when terms print: all-in yield vs 7.619%, margin flex beside it, spread and issue price separately for TERRY. (3) Tomorrow 12/04 post-close slot is a SEPARATE session (DOCKET L1304) and the who-pays map full version (LIQUID legs in KB-519).
 
