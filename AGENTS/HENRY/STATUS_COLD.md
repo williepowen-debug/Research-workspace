@@ -1234,3 +1234,23 @@ LIQUID 11/4 owner adjudication and the 11/9 `credit_monitor.py` boot read: `STAT
 VOL REGIME row rotated in the same move:
 
 | 11/19 | 7,175.83 (−2.02%, FRED SP500 11/19) | 28.44 (FRED VIXCLS 11/19; Cboe settle proof unavailable 11/20, blocked) | 29.26 | 27.03 | inverted (0.950) |
+
+
+## §ROT-12/03 — moved VERBATIM out of STATUS 2026-12-03T13:54:27-05:00 (HENRY 12/03 boot, session henry-12-03a) for the read cap: from § WED 12/02 MIDDAY, the junk-fund CORRECTION paragraph (now LESSONS [Data] and KB ML-HEN-282), the 12/02 close-read pre-registration and its A–D table (graded cell A, § WED 12/02 CLOSE), and the SKEW measured-vs-inferred paragraph; plus the 11/20, 11/23, 11/24 VOL REGIME rows. Historical only; the grading order stays live in STATUS. Payload 3254 B, crc32 b715993d.
+
+**CORRECTION — junk-fund attribution (Will's catch, 12/02):** HYG went ex a $0.395001 distribution on 12/01 and LQD $0.439215 (iShares product pages, read 12:04 ET 12/02); my vendor recorded neither, so its 'adjusted' close equals the raw close. Total return 11/30 → 12/01: **HYG +0.02% market, −0.09% NAV (not −0.50%)**; **LQD −0.66% market, −0.76% NAV (not −1.08%)**; JNK not verified (SPDR page did not render its table). With HY spreads −9bp and 3Y–10Y Treasuries +11 to +13bp, junk funds were flat: tighter spreads offset higher yields. LQD, with IG spreads −1bp (FRED 95bp), carries the rates loss almost cleanly. So 'junk funds fell on rates' is withdrawn; the rates pressure is real but shows in Treasuries and investment-grade funds. It is mildly repair-positive: risky credit absorbed a 13bp rate rise without a net loss.
+
+**12/02 CLOSE READ, pre-registered 12:07 ET (Will: does broad strength persist despite rates pressure; chips need not lead).** Rates pressure PRESENT = 10Y par close 12/02 at or above 5.06 (Treasury CSV; vendor ^TNX labelled provisional if par is not out). Broad strength = RSP close over 218.59. SMH is reported, not graded. The cell is reported as an OBSERVATION of the close, not as proof of a cause. **The five-point odds moves in the cells are DISCRETIONARY (my judgment of size), not derived from any count** (labelled 12:2x ET 12/02, pre-close; thresholds unchanged).
+| | RSP over 218.59 | RSP at or under 218.59 |
+|---|---|---|
+| 10Y par ≥ 5.06 | **A — breadth held through rates:** repair 30 → 35, range 55 → 50 | **B — rates won:** repair 30 → 25, break without credit leading 10 → 15 |
+| 10Y par < 5.06 | **C — up without a rates test:** no change | **D — breadth faded on its own:** repair 30 → 25, range 55 → 60 |
+An RSP margin under $0.20 is graded PROVISIONAL until the next-morning re-pull. The S&P vs its 200-day is reported alongside, not graded.
+
+**SKEW, measured vs inferred:** SKEW is Cboe's price of tail risk, read from S&P option prices across strikes (30-day): higher means far-out-of-the-money puts are priced richer relative to the rest of the distribution. It records PRICES, not trades: it cannot say who bought, how much, or whether anyone bought. 12/01's rise to 152.58 with VIX −12% fits real put demand, and equally fits at-the-money volatility falling faster than the wings. Telling them apart needs strike-level volume and open interest; the canonical Cboe chain is disabled here and vendor open interest is next-morning and unpublishable. I have not tested SKEW as a predictor on this desk; it moves no view weight.
+
+VOL REGIME rows rotated in the same move:
+
+| **11/20 close** | **6,910.39 (−3.70%; FRED SP500 11/20)** | **35.89 (FRED VIXCLS 11/20, confirms the vendor bar)** | 40.72 | 30.94 | **inverted, steep (0.862)** |
+| **11/23 close** | **7,237.17 (+4.73%; FRED SP500 11/23)** | **26.62 (FRED VIXCLS 11/23)** | 27.76 | 25.50 | inverted (0.958) |
+| **11/24 close** | **7,201.09 (−0.50%; FRED SP500 11/24, read 11:39 ET 11/25, = vendor bar)** | **26.36 (FRED VIXCLS 11/24 = vendor bar;** pre-open vendor prints 30.00–30.40 at 08:13–08:20 ET, regular-session high 29.57, WALTER 20261124-001) | 26.68 | 25.47 | inverted (0.966) |
