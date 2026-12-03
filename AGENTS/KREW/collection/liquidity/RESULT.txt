@@ -1,0 +1,33 @@
+common sessions 2006-06-22 to 2026-12-01 (5143); Yahoo unadjusted close and volume, State Street NAV and shares
+by year:
+      dollar_vol_median_M  turnover_median_pct  prem_median_pct  prem_abs_p95_pct  prem_min_pct  prem_max_pct  days
+Date                                                                                                               
+2006                8.504               15.255           -0.070             0.298        -0.439         0.550   133
+2007               44.173               41.427           -0.060             0.452        -1.172         0.871   251
+2008              120.111               21.401            0.039             1.578        -5.864         4.996   253
+2009               81.802               18.378           -0.037             0.653        -2.948         1.221   252
+2010               69.239               10.371           -0.009             0.275        -0.544         0.415   252
+2011               53.405                9.626           -0.010             0.235        -0.371         0.375   252
+2012               57.576                5.167            0.001             0.159        -0.203         0.184   250
+2013               75.189                3.688           -0.004             0.122        -0.155         0.211   252
+2014              112.497                4.742            0.005             0.108        -0.207         0.191   252
+2015              169.226                7.697           -0.007             0.109        -0.293         0.289   252
+2016              232.664               12.040           -0.013             0.136        -0.241         0.181   252
+2017              338.711                9.152            0.017             0.085        -0.132         0.147   251
+2018              376.469                7.664            0.002             0.108        -0.217         0.192   251
+2019              340.618               15.268           -0.000             0.095        -0.420         0.180   252
+2020              367.221               28.709           -0.002             0.168        -0.318         0.714   253
+2021              542.696               11.644            0.010             0.115        -0.177         0.181   252
+2022              532.633               14.364            0.000             0.069        -0.198         0.127   251
+2023              658.186               23.140            0.005             0.114        -0.171         0.453   250
+2024              644.082               19.816            0.009             0.104        -0.172         0.134   252
+2025              786.442               21.890            0.005             0.079        -0.161         0.175   250
+2026             1060.168               25.613            0.005             0.092        -0.120         0.134   230
+
+premium/discount, all days: median -0.000%, |prem| 95th pct 0.262%, 99th 0.754%
+on episode TRIGGER days (n 64): median +0.011%, |prem| median 0.060% (all days 0.045%); worst -0.321%
+on episode LOW days (n 64): median +0.017%, |prem| median 0.072%; worst -0.611%
+annualised turnover, 2026 to date: 68x shares outstanding (mean daily 27.1%)
+MARCH 2023 (2023-03-01 to 2023-03-31, 23 sessions): dollar volume median $1,705M (max $4,931M); turnover median 54.9% of shares a day; premium median +0.004%, range -0.141% to +0.453%; shares 37.8M to 63.9M
+LAST 21 SESSIONS (2026-11-02 to 2026-12-01, 21 sessions): dollar volume median $1,145M (max $1,751M); turnover median 27.5% of shares a day; premium median +0.011%, range -0.080% to +0.129%; shares 53.5M to 56.6M
+dollar volume trend: 21-session median now $1,145M vs 252-session median $1,035M
