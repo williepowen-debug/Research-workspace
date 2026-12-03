@@ -16,6 +16,8 @@
 | Q10 | close under the prior 60-session low: follow-through, reclaim, tail | DEFINED 12/03 12:52 ET (4bd81f04c7) (before the 12/03 close) | `studies/2026-12-03_Q10/` |
 | Q11 | realized volatility after a down day in a calm regime | NO EDGE by the letter (+2.99 vs a 3.00 bar; holdout +5.24); next-21 RV median 21.3, above 34 in 4 of 44 (12/03) | `studies/2026-12-03_Q11/` |
 | Q12 | KRE trailing KBWB by 1 point in a day | NO EDGE (gap closes about half the time) (12/03) | `studies/2026-12-03_Q12/` |
+| Q13 | bank-technology chain days (KRE and core-software suppliers vs KBWB) | DEFINED 12/03 13:0x ET | `studies/2026-12-03_Q13/` |
+| Q14 | KRE around JPMorgan earnings, vs SPY | DEFINED 12/03 13:0x ET | `studies/2026-12-03_Q14/` |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
 
 **Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.
@@ -220,3 +222,24 @@
 **Outcomes:** cumulative relative return (KRE minus KBWB) over the next 5 and 20 sessions.
 **Graded reading (one):** GAP's median 20-session relative return against DRIFT's. INFORMATIVE if the difference is 1.0 point or more in TEST (8+), HOLDOUT the same sign at half the size or more (8+), and PLACEBO's difference against DRIFT smaller than GAP's. NO EDGE if under 1.0 point. Otherwise TOO FEW TO SAY.
 **Today:** 12/03 qualifies on its settled closes if KRE trails KBWB by 1.0 point or more.
+
+## Q13 — Bank-technology chain days: KRE and the core-software suppliers falling together while the big banks fall less. How often, and what followed? (written 2026-12-03 13:0x ET, BEFORE any supplier data is downloaded or any outcome read; Will's word in KREW's window 13:06 ET, "Okay approved go ahead"; plan wave 2, W4)
+
+**Why now:** on 12/03 Jack Henry, Fiserv and nCino fell as much as KRE or more while the trading banks fell less (REGINALD 10:44 ET addendum; KREW OBS-KRW-034). This is theme `bank-tech-dependence`.
+**Data:** Yahoo daily closes with dividends for JKHY, FISV and NCNO, downloaded once into `studies/2026-12-03_Q13/source/` with read time and sha256. KRE and KBWB as in Q12. SUPPLIERS = the equal-weight average daily return of whichever of JKHY, FISV and NCNO have a return that day (NCNO from its 2020 listing). If FISV's Yahoo history has a gap from the 2023–2026 ticker change, the run says so and uses what exists.
+**Situation (CHAIN):** KRE return −1.0% or worse, AND KRE minus KBWB −0.75 point or worse, AND SUPPLIERS minus KBWB −1.0 point or worse. De-cluster the situation first: the first day, then none for 20 sessions.
+**Comparison (GAP-ONLY):** KRE −1.0% or worse and KRE minus KBWB −0.75 point or worse, but SUPPLIERS minus KBWB better than 0 (the suppliers did not join), de-clustered the same way. DRIFT: every 20th session.
+**Periods:** TEST through 2018-12-31; HOLDOUT 2019-01-01 to 2026-12-02.
+**Outcomes:** KRE return and KRE minus KBWB over the next 5 and 20 sessions; SUPPLIERS minus KBWB over the next 20 sessions (does the suppliers' gap persist?).
+**Graded reading (one):** CHAIN's median 20-session KRE-minus-KBWB against GAP-ONLY's. INFORMATIVE if the difference is 1.0 point or more in TEST (8+ episodes), HOLDOUT the same sign at half the size or more (8+). NO EDGE if under 1.0 point with 8+ in each. Otherwise TOO FEW TO SAY. The expectation before the run is TOO FEW TO SAY; the frequency and the cases are the descriptive point.
+**Today:** 12/03 is labelled on its settled closes. It is in no count.
+
+## Q14 — KRE around JPMorgan's earnings: before and after, against the S&P 500 (written 2026-12-03 13:0x ET, BEFORE any outcome is read; plan wave 2, W5)
+
+**Why now:** JPMorgan and Citi report about Thu 1/14/2027 (EXPECTED window 1/12–1/15, `events/EVENT_DATES.tsv`). SET 3 found that on the day itself KRE trails SPY (median −0.658 pt over 48 days, p 0.0036). This asks about the days around it.
+**Data:** the 48 CONFIRMED JPM_EARN sessions 2015-01-14 to 2026-10-13 in `events/EVENT_DATES.tsv` (EDGAR 8-K item 2.02); KRE and SPY daily returns with dividends from `volatility/source/`.
+**Windows (sessions relative to the earnings session, day 0):** PRE = −5 to −1; DAY = 0; POST = +1 to +5; POST10 = +1 to +10. Each is a cumulative KRE minus SPY return (simple sum of daily differences, points) and KRE's own return.
+**Comparison (DRIFT):** every non-overlapping 5-session window (and 10-session for POST10) over 2015-01-02 to 2026-12-02 that contains no JPM_EARN session.
+**Periods:** TEST = 2015 to 2020 (24 events); HOLDOUT = 2021 to 2026 (24).
+**Graded reading (one):** POST's median KRE minus SPY against DRIFT's. INFORMATIVE if the difference is 1.0 point or more in TEST, HOLDOUT the same sign at half the size or more (24 each, above the 8 minimum). NO EDGE if under 1.0 point. PRE, DAY and POST10 are descriptive. No placebo is needed: the sort is a calendar date, not a trailing return.
+**Limits stated before the run:** 48 events, overlapping with CPI on 11; JPMorgan only (Citi and Wells Fargo report the same day or close by, so the event is "big-bank earnings day", not JPMorgan alone).
