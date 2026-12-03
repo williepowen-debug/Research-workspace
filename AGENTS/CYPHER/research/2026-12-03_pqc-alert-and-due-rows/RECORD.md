@@ -102,3 +102,7 @@ Market reading taken at 10:35-10:36 ET (FORGE `fetch.py`, one vendor, change vs 
 **Escalation watch, 7-day clock (due 12/03):** rows 1, 3-9 re-read; all NOT-FIRED, State_As_Of 2026-12-03; readings in each row's Notes. Row 9 note: HACK $141.29 +9.76%, PANW $472.97 +16.90% at 10:42 ET is the post-quantum rally (off-wave), not this wave.
 
 **Not done this session (carried, with reason):** the 12 leg-5 14-day incident re-checks (023, 024, 028, 029, 038, 042, 045, 049, 050, 054 and two more): deferred to 12/08 behind the position-facing work; the Arkéa supervisory and rail searches (above); NSA advisory text (403).
+
+## 4. Receipts
+
+- 2026-12-03 10:47 ET: TERRY answered the P1 packet by message: **NO CARD on KRE** (a Jan-15 66/70 call spread pays about 1:1 and needs better than even odds, against about 34-39% by its arithmetic; the regional lag stays REGINALD's and KREW's view stands until its close grade). TERRY would use CYPHER's practical-classical-break tail as the kill on any future rebound card: send it IMMEDIATE. Source: AGENTS/TERRY/research/2026-12-03_session/NOTE.md section 6 (commit 1a99ec697c), not re-read here.
