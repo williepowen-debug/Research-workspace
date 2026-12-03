@@ -1,0 +1,30 @@
+A4 build run 2026-12-02T21:27:24 ET box
+29 N-PORT-P filings; months with flow data: 2019-07 .. 2026-09 (87)
+
+Last 12 months, $B (sales = creations; net = sales + reinvestment - redemption):
+  2025-10  created    48.0  redeemed    41.2  net    +6.8
+  2025-11  created    44.5  redeemed    45.6  net    -1.1
+  2025-12  created    55.9  redeemed    47.9  net    +8.0
+  2026-01  created    36.8  redeemed    37.5  net    -0.7
+  2026-02  created    39.4  redeemed    46.9  net    -7.5
+  2026-03  created    47.3  redeemed    51.7  net    -4.5
+  2026-04  created    57.0  redeemed    46.5  net   +10.4
+  2026-05  created    66.7  redeemed    59.5  net    +7.2
+  2026-06  created    92.9  redeemed    99.7  net    -6.8
+  2026-07  created   187.0  redeemed    87.5  net   +99.5
+  2026-08  created   109.2  redeemed    92.2  net   +16.9
+  2026-09  created    72.8  redeemed    76.8  net    -3.9
+
+Net creations by calendar year, $B (partial years marked by month count):
+  2019: +3.9 (6 months)
+  2020: +16.7 (12 months)
+  2021: +22.6 (12 months)
+  2022: +0.2 (12 months)
+  2023: +7.3 (12 months)
+  2024: +28.9 (12 months)
+  2025: +23.9 (12 months)
+  2026: +110.6 (9 months)
+
+Net assets at quarter ends, $B: 2024-12-31 319; 2025-03-31 297; 2025-06-30 353; 2025-09-30 386; 2025-12-31 408; 2026-03-31 373; 2026-06-30 490; 2026-09-30 499
+
+Reference only (vendor, one point, basis unstated by vendor): Yahoo sharesOutstanding 393100000, totalAssets 463833595904

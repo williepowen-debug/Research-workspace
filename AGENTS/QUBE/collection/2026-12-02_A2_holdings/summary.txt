@@ -1,0 +1,28 @@
+A2 build run 2026-12-02T21:26:24 ET box; accession 0001067839-26-000035
+N-PORT report period end 2026-09-30; net assets $498.9B; 104 rows; pct sum 100.483
+Nasdaq list dated 'Dec 2, 2026', 101 securities (100 companies; GOOG/GOOGL both listed at Alphabet's whole cap), total full market cap $38.74T
+name match N-PORT -> Nasdaq ticker: 100 of 104 rows (unmatched listed in holdings_nport.csv with blank symbol)
+latest Yahoo close dates used: ['2026-11-19', '2026-12-01']
+  ⚠️ stale vendor price: SNDK last close 2026-11-19 (Sandisk Corp.); its drift weight uses that stale price
+N-PORT non-equity rows (cash collateral funds, futures) excluded from the drift estimate: Invesco Private Prime Fund, Invesco Private Government Fund, N/A
+
+Top 15 (N-PORT % of net assets at period end | drift estimate now | Nasdaq full-cap share):
+  AAPL     7.37% |   8.68% |  13.17%   Apple Inc.
+  NVDA     8.35% |   6.40% |   9.44%   NVIDIA Corp.
+  MSFT     5.78% |   5.98% |   9.14%   Microsoft Corp.
+  AMZN     4.08% |   4.80% |   7.33%   Amazon.com, Inc.
+  MU       5.04% |   3.86% |   2.10%   Micron Technology, Inc.
+  TSLA     2.83% |   3.78% |   4.33%   Tesla, Inc.
+  AMD      4.18% |   3.54% |   1.96%   Advanced Micro Devices, Inc.
+  META     3.27% |   3.26% |   4.26%   Meta Platforms, Inc.
+  GOOGL    3.06% |   2.98% |   9.26%   Alphabet Inc.
+  WMT      2.12% |   2.90% |   2.59%   Walmart Inc.
+  GOOG     2.86% |   2.78% |   9.16%   Alphabet Inc.
+  SPCX     2.71% |   2.76% |   4.90%   Space Exploration Technologies Corp.
+  AVGO     2.53% |   2.76% |   4.19%   Broadcom Inc.
+  COST     1.69% |   2.23% |   1.25%   Costco Wholesale Corp.
+  PLTR     1.80% |   1.94% |   1.14%   Palantir Technologies Inc.
+N-PORT 2026-09-30: top-10 share 46.80%; chips (19 named: NVDA,AVGO,AMD,QCOM,TXN,MU,AMAT,LRCX,KLAC,ADI,INTC,MRVL,NXPI,MCHP,ON,ASML,ARM,GFS,SNDK) 33.62%; names over 4.5%: 26.53% (4 names)
+drift estimate now: top-10 share 46.18%; chips (19 named: NVDA,AVGO,AMD,QCOM,TXN,MU,AMAT,LRCX,KLAC,ADI,INTC,MRVL,NXPI,MCHP,ON,ASML,ARM,GFS,SNDK) 26.58%; names over 4.5%: 25.85% (4 names)
+Nasdaq full-cap shares: top-10 68.61%; chips 24.60%
+membership: N-PORT equity rows with no match on today's Nasdaq list: Warner Bros. Discovery, Inc.; on Nasdaq list, not matched in N-PORT: ['MRNA']
