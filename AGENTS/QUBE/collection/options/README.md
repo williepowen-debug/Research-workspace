@@ -25,6 +25,12 @@ Run from the repository root with `.venv/bin/python -I <script>`. Every run writ
 **⚠️ This snapshot's VOLUME is not usable:** Yahoo shows 524,958 contracts for the 12/02 session at 09:13 ET against 2,183,333 for the same session at 22:43 ET the night before (put/call 1.53 against 1.18). The vendor's per-contract volume field appears to reset before the open. Pre-open snapshots are for open interest only; volume comes from OCC (on hold) or a snapshot taken after the close.
 **Reading:** descriptive. A rise in open interest says contracts were opened on 12/02, not by whom or in which direction.
 
+## Snapshot 3, 2026-12-03 16:16 ET (`2026-12-03_1616/`, Yahoo chain, after the close)
+
+**Volume (12/03 session, Yahoo chain, last trade 16:01 ET):** calls 4,231,972, puts 3,708,446, put/call 0.88. 5,626,652 of 7,940,418 (71%) were in the 12/03 expiry; the largest strike volumes (first 21 expiries) sat at 660–676. ⚠️ Yahoo's chain volume is not total volume (caveat 1): quote the shape, not the level. OCC's 12/03 figure was not pulled tonight (the weekly refresh ran 12/02; OCC's daily file for 12/03 is the next one).
+**Open interest:** unchanged from the 09:13 snapshot, 0 of 8,331 lines changed: the same OCC vintage (12/02 end of day). OCC's 12/03 figure posts before the 12/04 open.
+**Large lines within 1% of a marking:** CM-QUB-004 (661.73–670.01) put 670; CM-QUB-010 gap (651.34–653.39) put 650; CM-QUB-013 200-day (684.64 as drawn) calls 680 and 690; the rest in `2026-12-03_1616/summary.txt`. Descriptive only.
+
 ## ⚠️ Source caveats
 1. **Yahoo's chain volume is not total volume.** Yahoo summed 2,183,333 contracts for 12/02 against OCC's 16,705,158 side count (about 8.35M contracts if OCC counts both sides, UNVERIFIED). The two sources also disagree on the ratio: Yahoo put/call 1.18, OCC 0.95. Quote volume from OCC; use Yahoo only for strike and expiry SHAPE, and say so.
 2. **OCC's sum over account types likely counts each side of a trade** (customer, firm, market maker). Levels are labelled "OCC side count"; the ratio and the percentiles are unaffected by a constant factor.

@@ -54,7 +54,9 @@ def parse_marks(df):
     return out
 
 def eval_mark(m, px):
-    """State of one marking against bars after its Date_Drawn. Returns (state, detail)."""
+    """State of one marking against bars after its Date_Drawn. Returns (state, detail).
+    Prices are compared at the cent, as the ledger writes them: the vendor's 670.010009 is the close 670.01 (fix 2026-12-03)."""
+    px = px.assign(**{k: px[k].round(2) for k in ("High", "Low", "Close")})
     after = px[px.index > m["drawn"]]
     if after.empty: return "NOT MET", f"0 sessions after {m['drawn'].date()} to test"
     if m["kind"] == "gap":
@@ -138,6 +140,9 @@ def selftest():
     check("gap filled", eval_mark(dict(id="T4", kind="gap", drawn=d0, lo=105, hi=107), px), "FILLED")
     h[4] = 106.5; px = series(c, pd.Series(h, index=idx[:6]), pd.Series(l, index=idx[:6]))   # enters the gap, does not cover it
     check("gap partly entered, not filled", eval_mark(dict(id="T4b", kind="gap", drawn=d0, lo=105, hi=107), px), "NOT FILLED")
+    # 4c float edge: a pre-drawing close of 101.000009 is the zone's top edge (101.00), so the approach is from below
+    px = series([99, 100.5, 101.000009, 102.5])   # 102.5 is more than 1.0% above 101: BROKE; misread from above it was NOT MET
+    check("vendor float at a zone edge", eval_mark(dict(id="T4c", kind="zone", drawn=d0, lo=100, hi=101), px), "BROKE")
     # 5 duplicate-append refusal and a clean append, on a temporary ledger
     with tempfile.TemporaryDirectory() as td:
         p = pathlib.Path(td) / "R.tsv"
@@ -152,7 +157,7 @@ def selftest():
         g, msg = append_rows(p, [dict(row, As_Of="2026-01-02"), dict(row, Measure="M2", As_Of="2026-01-02")], "2026-01-04")
         t = p.read_text(); good = g and "REL-QUB-009\t2026-01-04\tr\tM2" in t and "REL-QUB-008 (2026-01-02" in msg and t.count("\tM1\t") == 2; ok &= good
         print(f"  {'PASS' if good else 'FAIL'} mixed append (one duplicate, one new): {msg}")
-    print(f"SELFTEST {'PASS' if ok else 'FAIL'} (8 checks)")
+    print(f"SELFTEST {'PASS' if ok else 'FAIL'} (9 checks)")
     return 0 if ok else 1
 
 # ---------------------------------------------------------------- prices
