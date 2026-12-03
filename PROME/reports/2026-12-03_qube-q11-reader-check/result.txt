@@ -1,0 +1,29 @@
+A. Replication of QUBE's arms (its own de-clustering, per arm):
+HYG20<=0 (LAGS)                    episodes  23  low broken  56.5%  (13/23)
+HYG20>0 (CONFIRMS)                 episodes  25  low broken  36.0%  (9/25)
+ALL                                episodes  35  low broken  48.6%  (17/35)
+   Fisher two-sided p = 0.246
+
+B. Placebo: same situation days split by QQQ's OWN 20-session return (no credit input):
+QQQ20<=0                           episodes  21  low broken  61.9%  (13/21)
+QQQ20>0                            episodes  26  low broken  34.6%  (9/26)
+   gap 27.3 pts; Fisher p = 0.082
+
+C. One classification per rebound: the 35 ALL-REBOUND episodes, each labelled by HYG20 on its FIRST day:
+   LAGS first-day: 10/17 broken = 59% | CONFIRMS first-day: 7/18 = 39% | Fisher p = 0.318
+   same 35 labelled by QQQ's own 20s return on first day:
+   QQQ20<=0: 11/18 = 61% | QQQ20>0: 6/17 = 35% | Fisher p = 0.181
+
+D. Overlap: arm-episodes within 10 sessions of an episode in the other arm:
+   10 of 23 LAGS episodes have a CONFIRMS episode within 10 sessions
+
+E. Does HYG add anything once QQQ's own state is fixed? situation days with QQQ20>0 only:
+QQQ20>0 & HYG20<=0                 episodes  14  low broken  42.9%  (6/14)
+QQQ20>0 & HYG20>0                  episodes  23  low broken  34.8%  (8/23)
+   and credit relative to stocks (HYG20 minus 0.3*QQQ20 <= 0, a crude beta strip):
+relative credit weak               episodes  22  low broken  54.5%  (12/22)
+relative credit firm               episodes  27  low broken  37.0%  (10/27)
+
+F. Days since the 20-session low, by arm (median): LAGS 4 | CONFIRMS 10
+
+Today row 2026-12-01: QQQ20 -1.63%  HYG20 -0.85%  rel -0.36  sit True
