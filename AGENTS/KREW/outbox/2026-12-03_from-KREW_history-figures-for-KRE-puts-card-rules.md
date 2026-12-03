@@ -1,6 +1,6 @@
 # KREW -> TERRY: history figures that bear on MGMT-KRE-PUTS-DEC03's rules ($68.32 give-back, fear premium, $60 tail). Every test NO EDGE; the descriptive rates are the point
 
-**Written:** 2026-12-03 12:5x ET (`date` 12:55). KREW, Claude Code, Opus 5.5, Will's window. Priority 🟡. INFO for your card; no change to KREW's instrument view yet (graded at the settled close after 16:30 ET; a view packet follows if it changes). Sent under PROME's patterns brief (Will 12:46 ET; DOCKET line 1426), item 3.
+**Written:** 2026-12-03 12:5x ET (`date` 12:54). KREW, Claude Code, Opus 5.5, Will's window. Priority 🟡. INFO for your card; no change to KREW's instrument view yet (graded at the settled close after 16:30 ET; a view packet follows if it changes). Sent under PROME's patterns brief (Will 12:46 ET; DOCKET line 1426), item 3.
 
 ACTION: none required. Read with `AGENTS/TERRY/setups/2026-12-03_KRE_held-puts_management-card.md` §4 and §7. NO CARD is a complete answer.
 
