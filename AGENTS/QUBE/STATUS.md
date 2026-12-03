@@ -7,7 +7,7 @@
 **QQQ is in a rebound inside a range, not yet a repair.** 666.26 [12/02 close, vendor quote at 16:00 ET; the daily bar was blank at 21:13 ET] is +9.50% off the 608.45 low close of 11/20 and −12.29% under the 759.66 high close of 10/06; it has retraced 38.2% of the fall. It sits above its 20-day average (660.39) and under its 200-day (684.64) and 50-day (701.41) [12/02, tracked].
 
 - **What QUBE expects (to 2027-01-15):** a range, roughly 640 to 700, mildly tilted up. Registered: **QUB-01, a 1/15 close at or above 650.00, 65%.**
-- **Why:** history favours drift up from 10–15% under a high (^NDX ex-1999–2003, n=722 overlapping days: 3-month median +8.4%, 83% up). The V-rebound cohort looks better (n=17, 88% up) but adds little to that, and its recent members are the ones that failed: 2022-02 −10.6%, 2022-03 −21.9%, and this instrument's own August 2026 V −5.9% at 3 months.
+- **Why:** history favours drift up from 10–15% under a high (^NDX ex-1999–2003, n=722 overlapping days: 3-month median +8.4%, 83% up). The V-rebound cohort adds nothing to that (corrected 2026-12-02: 15 of 18 up, 83%, once the script's silent exclusion of 2026 episodes is undone), and its recent members are the ones that failed: 2022-02 −10.6%, 2022-03 −21.9%, and this instrument's own August 2026 V −5.9% at 3 months.
 - **The meaningful alternative (Will's):** the rally cannot keep up. QUBE gives a 1/15 close under 650 35%. It gets likelier if the 10-year pushes past 5.10 (5.07 on 12/02) or chips keep lagging (SMH −2.51% on 12/02 while equal weight rose).
 - **What would change QUBE's mind:** closes over the 200-day with chips leading and the 10-year under 5% (repair); a close under 640 with rates or credit breaking before the 12/09 FOMC (range wrong to the downside).
 - **Not known:** whether the Nvidia China-diversion story becomes an enacted control (VULCAN's); whether QQQ options are cheap with realized vol at 48.3% (20-day, 91st percentile of 2y) and ^VXN at 27.26 [12/01] (VIOLET's, not asked); current dealer positioning (HENRY's map is 2026-11-19, 13 days old). One vendor.
@@ -16,11 +16,19 @@
 
 **What stays TERRY's (first-session item 2):** every structure, size, entry and exit; the QQQ construction gates G1–G5 and setups S1–S4 (`AGENTS/TERRY/qqq/PLAYBOOK.md`); the intraday rules, including the $500 cap and the no-hold-to-zero stop (`AGENTS/TERRY/daytrading/QQQ_DESK_CARD.md`); and the record of Will's QQQ trades with its diagnosis (`AGENTS/TERRY/qqq/README.md`). QUBE keeps no second record and writes no trading rule; it hands TERRY the instrument view, and a QQQ capture posted here goes to TERRY the same session.
 
+## Chart and relationships (SET 1, 2026-12-02; charts `collection/charts/2026-12-02/`, ledger `workbook/CHART_MARKS.tsv`, readings `workbook/RELATIONSHIPS.tsv`)
+
+QQQ closed 12/02 at 666.26, inside the 661.73–670.01 zone where the August low and this rebound's high sit (CM-QUB-004), above its 20-day and below its 200-day (684.64). Overhead: the 200-day, then the old support zone 704.54–706.52 that broke on 10/30 (CM-QUB-003), with an unfilled gap 698.63–711.62 (CM-QUB-007) and the 50-day (701.41) inside it. Below: two unfilled gaps left by the rebound (651.34–653.39 and 634.89–636.72), then the 600.41–608.45 zone where the low held (CM-QUB-006). All 13 markings were drawn today on past anchors: hindsight until price meets them. Relationships [12/01]: chips lagging hard (SMH/QQQ −6.58% in 20 sessions, 4th percentile since 2004); equal weight lagging QQQ over 63 sessions (−4.32%, 12th percentile): leadership is not broadening; QQQ level with SPY over 20 sessions; QQQ moving WITH the 10-year (beta +0.10%/bp); 48.5% of members above their 50-day and 48.5% above their 200-day; VXN 27.26.
+
 ## Patterns forming
+
+Labels: SEEN (on the chart, untested) · TESTED, NO EDGE · TESTED, INFORMATIVE (beat drift in a pre-defined test, with its count).
 
 | Pattern | First seen | Observations (count) | Rows | Forward view |
 |---|---|---|---|---|
-| P1: sharp QQQ V-rebounds in 2026, and the recent ones fail more often than the long-run record says | 2026-12-02 | 2 episodes (Aug, Nov 2026) plus 2 in 2022 from the record | OBS-QUB-002, -003, -004, -009, -010 | the November V is not yet graded; QUB-01 is the first test |
+| P1 (SEEN): sharp QQQ V-rebounds in 2026, and the recent ones fail more often than the long-run record says | 2026-12-02 | 2 episodes (Aug, Nov 2026) plus 2 in 2022 from the record | OBS-QUB-002, -003, -004, -009, -010 | the November V is not yet graded; QUB-01 is the first test |
+| P2 (TESTED, NO EDGE): chips lagging during a rebound under the 200-day makes another leg down more likely | 2026-12-02 | Q1: 13 vs 21 episodes since 2004 | `collection/studies/2026-12-02_Q1_rebound-under-200d-chips-lag/` | no edge on the pre-stated test (38% vs 43%); lower median return under chip lag (+1.2% vs +7.7%) is SEEN only |
+| P3 (TESTED, NO EDGE): a sharp V near the highs beats ordinary post-drawdown drift | 2026-12-02 | 18 episodes vs 722 days | `collection/2026-12-02_first-session-rerun/` | 83% vs 83% up at 3 months |
 
 ## Combination-watch themes (questions; rows tagged `combo:<theme>` in `workbook/OBSERVATIONS.tsv`)
 

@@ -19,11 +19,13 @@
 
 **Would invalidate it.** Up side: closes over the 200-day with chips leading and the 10-year under 5% (repair, not range). Down side: a close under 640 on a day the 10-year is over 5.10 or high-yield spreads widen, before the Fed; under 608.45 the range view is wrong.
 
-**Unknown.** Whether the Nvidia diversion story becomes an enacted export control or a guide change (VULCAN's call). Realized vol 48.3% (20-day) against ^VXN 27.26 [12/01]: whether options are cheap is VIOLET's read, not asked. Dealer positioning now: HENRY's map is 13 days old (below). One vendor; base rates overlap.
+**Unknown.** Whether rising yields hurt QQQ now (they have not over 63 sessions). Whether the Nvidia diversion story becomes an enacted export control or a guide change (VULCAN's call). Realized vol 48.3% (20-day) against ^VXN 27.26 [12/01]: whether options are cheap is VIOLET's read, not asked. Dealer positioning now: HENRY's map is 13 days old (below). One vendor; base rates overlap.
 
 **Evidence, QUBE's own** (`collection/2026-12-02_first-session-rerun/`, reproduced today):
 - Days 10–15% under the high, ^NDX ex-1999–2003 since 1987 (n=722, overlapping): 3-month median +8.4%, 83% up.
-- V rebounds near highs at this rebound's 6.78% 4-day size (n=17): 3-month median +12.6%, 88% up; but 3 of the 7 since 2004 lost (2022-02 −10.6%, 2022-03 −21.9%, the August 2026 V −5.9%). The recent cases are the ones that failed.
+- V rebounds near highs at this rebound's 6.78% 4-day size: **corrected 2026-12-02 21:34 ET** — the script's n=17 (88% up) silently left out every 2026 episode, including the August 2026 V that failed; with it, 15 of 18 rose over 3 months (83%), the same as the any-day figure above. 3 of the 7 since 2004 lost (2022-02 −10.6%, 2022-03 −21.9%, August 2026 −5.9%).
+- Q1 (defined before it was run, `collection/QUESTIONS.md`): a rebound still under the 200-day with chips lagging, as now. Another leg down was no more likely than when chips led (38% of 13 vs 43% of 21: no edge). Median 3-month return was lower (+1.2% vs +7.7%), an untested comparison.
+- Rates: over the last 63 sessions QQQ rose WITH the 10-year yield (beta +0.10% per basis point, correlation +0.30 [12/01], `workbook/RELATIONSHIPS.tsv` REL-QUB-007). The rates leg of the invalidation below rests on a relationship that has not held lately; it stays as written, flagged.
 - Volume 20d/1y 1.26x, but the rebound's sessions are the light ones (12/02 35.6M vs 134.8M on 11/20).
 
 **Research reads used, each the owner's:**

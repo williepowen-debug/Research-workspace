@@ -1,0 +1,61 @@
+Q1 run. Data 2000-06-05..2026-12-01 (QQQ, SMH unadjusted Yahoo); eligible situation days 2004-01-02..2026-09-01
+
+CHIPS-LAG: n=13 episodes (from 87 days)
+  21 sessions: return median +2.3%, up 69%; another decline (rebound low broken) 31%
+  63 sessions: return median +1.2%, up 54%; another decline (rebound low broken) 38%
+
+LEAD: n=21 episodes (from 159 days)
+  21 sessions: return median +4.5%, up 67%; another decline (rebound low broken) 33%
+  63 sessions: return median +7.7%, up 62%; another decline (rebound low broken) 43%
+
+ALL-REBOUND: n=30 episodes (from 336 days)
+  21 sessions: return median +2.7%, up 63%; another decline (rebound low broken) 43%
+  63 sessions: return median +5.0%, up 60%; another decline (rebound low broken) 57%
+
+DRIFT-DEPTH: n=1131 days (overlapping)
+  21 sessions: return median +3.1%, up 63%; another decline (rebound low broken) 50%
+  63 sessions: return median +8.5%, up 71%; another decline (rebound low broken) 58%
+
+DRIFT: n=5702 days (overlapping)
+  21 sessions: return median +1.7%, up 64%; another decline (rebound low broken) 36%
+  63 sessions: return median +4.4%, up 71%; another decline (rebound low broken) 52%
+
+CHIPS-LAG episodes:
+  2004-08-25 QQQ 34.55 (-10.5% from 252-high), SMH/QQQ 20s -4.2% -> 63s +12.9%, decline False
+  2008-04-08 QQQ 45.41 (-17.5% from 252-high), SMH/QQQ 20s -6.7% -> 63s +1.2%, decline False
+  2008-10-29 QQQ 31.78 (-42.2% from 252-high), SMH/QQQ 20s -3.6% -> 63s -8.6%, decline True
+  2008-11-28 QQQ 29.12 (-44.6% from 252-high), SMH/QQQ 20s -8.0% -> 63s -8.6%, decline False
+  2009-04-07 QQQ 31.42 (-37.8% from 252-high), SMH/QQQ 20s -4.2% -> 63s +10.5%, decline False
+  2011-08-26 QQQ 53.13 (-10.9% from 252-high), SMH/QQQ 20s -3.1% -> 63s -0.5%, decline False
+  2019-01-16 QQQ 162.35 (-13.1% from 252-high), SMH/QQQ 20s -3.3% -> 63s +15.3%, decline False
+  2020-03-13 QQQ 192.34 (-18.8% from 252-high), SMH/QQQ 20s -4.2% -> 63s +22.6%, decline True
+  2022-03-23 QQQ 351.83 (-12.9% from 252-high), SMH/QQQ 20s -4.3% -> 63s -19.0%, decline True
+  2022-06-24 QQQ 294.61 (-27.1% from 252-high), SMH/QQQ 20s -6.5% -> 63s -6.5%, decline False
+  2022-08-17 QQQ 328.49 (-18.7% from 252-high), SMH/QQQ 20s -3.6% -> 63s -11.9%, decline True
+  2022-10-21 QQQ 275.42 (-31.8% from 252-high), SMH/QQQ 20s -3.1% -> 63s +4.7%, decline True
+  2025-04-10 QQQ 446.18 (-17.3% from 252-high), SMH/QQQ 20s -6.2% -> 63s +24.7%, decline False
+LEAD episodes:
+  2006-08-16 QQQ 38.59, SMH/QQQ 20s +0.9% -> 63s +13.8%, decline False
+  2008-03-18 QQQ 43.33, SMH/QQQ 20s +6.1% -> 63s +12.0%, decline False
+  2008-04-25 QQQ 47.15, SMH/QQQ 20s +0.1% -> 63s -4.0%, decline False
+  2008-08-27 QQQ 46.73, SMH/QQQ 20s +0.7% -> 63s -39.7%, decline True
+  2008-10-13 QQQ 35.13, SMH/QQQ 20s +5.5% -> 63s -15.9%, decline True
+  2008-12-15 QQQ 29.16, SMH/QQQ 20s +1.9% -> 63s +1.9%, decline False
+  2009-01-28 QQQ 30.35, SMH/QQQ 20s +2.6% -> 63s +11.8%, decline True
+  2009-03-10 QQQ 27.33, SMH/QQQ 20s +4.8% -> 63s +35.2%, decline False
+  2010-07-09 QQQ 44.62, SMH/QQQ 20s +2.9% -> 63s +10.7%, decline False
+  2016-02-17 QQQ 102.50, SMH/QQQ 20s +3.3% -> 63s +2.9%, decline False
+  2018-12-28 QQQ 152.97, SMH/QQQ 20s +0.5% -> 63s +19.0%, decline False
+  2019-01-30 QQQ 165.68, SMH/QQQ 20s +3.1% -> 63s +14.0%, decline False
+  2020-03-24 QQQ 183.66, SMH/QQQ 20s +0.5% -> 63s +35.5%, decline False
+  2022-02-28 QQQ 346.80, SMH/QQQ 20s +3.9% -> 63s -10.9%, decline True
+  2022-05-04 QQQ 329.60, SMH/QQQ 20s +4.7% -> 63s -1.6%, decline True
+  2022-06-03 QQQ 306.20, SMH/QQQ 20s +5.1% -> 63s -3.6%, decline True
+  2022-07-20 QQQ 303.03, SMH/QQQ 20s +0.1% -> 63s -10.4%, decline True
+  2022-10-04 QQQ 282.13, SMH/QQQ 20s +1.1% -> 63s -5.8%, decline True
+  2022-11-10 QQQ 282.75, SMH/QQQ 20s +12.4% -> 63s +7.7%, decline True
+  2023-01-11 QQQ 277.55, SMH/QQQ 20s +1.8% -> 63s +15.0%, decline False
+  2025-05-06 QQQ 481.41, SMH/QQQ 20s +2.6% -> 63s +17.8%, decline False
+
+Pre-stated reading: 63-session decline rate CHIPS-LAG minus LEAD = -4 points; episodes 13 vs 21 (need >= 8 each, gap >= 15) => TESTED, NO EDGE
+Today (2026-12-01): a=True b=True c=True SMH/QQQ 20s -6.58% -> situation MET; rebound low to break = 608.45
