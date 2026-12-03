@@ -1680,6 +1680,24 @@
         "2026-12-03"
       ],
       "closed": "2026-12-03T15:40:10Z"
+    },
+    "gpu:13406d8b7d6d": {
+      "title": "Banks favor AI megadeals, leaving small GPU operators starved of credit - scanx.trade",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; folded SIG-W-20261203-012 row 1",
+      "days": [
+        "2026-12-03"
+      ],
+      "closed": "2026-12-03T16:04:28Z"
+    },
+    "gpu:e6e4c7ee0b13": {
+      "title": "CoreWeave Stock Forecast: Can Cheaper AI Financing Support a Recovery? - Coinpaper",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; CoreWeave opinion piece dated 12/1, loan carried on SIG-W-20261202-042",
+      "days": [
+        "2026-12-03"
+      ],
+      "closed": "2026-12-03T16:04:28Z"
     }
   }
 }

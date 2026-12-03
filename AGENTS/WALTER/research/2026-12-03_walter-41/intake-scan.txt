@@ -1,0 +1,52 @@
+RESEARCH-INTAKE scan — 2026-12-03 16:00Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-03T16:00:29Z (0 missed weekday runs, 0 calendar days)
+  OK   news search items saved: 159 (trailing median 98 over 10 batches)
+  OK   data/2026-12-03/news.json: 4 of 185 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-03/news.json was rewritten by the collector after --mark (fingerprint e3d79a85a7e2 -> 8ee5409001b8): re-scanning it whole; read its ordinary headlines too
+
+[news batches scanned — 1: 2026-12-03..2026-12-03]  (catch-up from last_marked_batch data/2026-12-03/news.json)
+
+[NEW breaches to ROUTE — 8]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [3 NEW_ALERT]
+      3 NEW_ALERT item(s) — read data/2026-12-03/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [4 NEW_WATCH]
+      4 NEW_WATCH item(s) — read data/2026-12-03/news.json
+  PRIORITY  ACTION -> FLG  [WATCH_HIT [FLG:'upholds rent freeze']]
+      Judge upholds NYC rent freeze, marking win for Mamdani and his affordability agenda - Gothamist
+  PRIORITY  ACTION -> FLG  [WATCH_HIT [FLG:'upholds rent freeze']]
+      Judge Upholds Mamdani Rent Freeze in New York City - Limapagi
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia CEO resigns'; HENRY:'Nvidia interim CEO'; HENRY:'Nvidia CFO resigns'] [STALE: pubDate 20 days before collection]]
+      Nvidia CEO resigns amid scandal; CFO named interim - Manufacturing Dive
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 21 days before collection]]
+      Colette Kress gets appointed as interim CEO of Nvidia - KOKI FOX 23
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Toll Brothers Reports']]
+      Toll Brothers (TOL) Reports Next Week: Wall Street Expects Earnings Growth - Yahoo Finance
+  PRIORITY  ACTION -> HANS  [WATCH_HIT [HANS:'EU gas storage']]
+      EU gas storage withdrawals start at fastest pace in a decade - EXPRO Consulting
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 2 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:13406d8b7d6d  1 row(s), 2026-12-03..2026-12-03
+      Banks favor AI megadeals, leaving small GPU operators starved of credit - scanx.trade
+      https://news.google.com/rss/articles/CBMixgFBVV95cUxNVkVuTnhNUllVSC1NZzFYUkxTem9Gall1SzVSY0sxLWtWY1BWSFVJYkY1QTNrV2dMMUZNYmhfQ19Vb080ejRkNlN4TVVIMFctQ3EwWEQxZHN5SHh1RkFwVkVCU2R6NGRiTzFETDNVSHJ2ajJuR21QRExSdlZZY3NqNDVrbmo3bEcwaUpUOTJLY0tHY1A2R2F5NTBXdlZyd1NMWVdXSDE2U2JTd0lBSkxFQ3pzRVY3anA2TnhXWFRhcGNadlVpWUE?oc=5
+  gpu:e6e4c7ee0b13  1 row(s), 2026-12-03..2026-12-03
+      CoreWeave Stock Forecast: Can Cheaper AI Financing Support a Recovery? - Coinpaper
+      https://news.google.com/rss/articles/CBMingFBVV95cUxPQTJIaW0yeW5KX3RhM3BRUmZBYzBZUnRMV3U5WjlXWnVfLXNiekMwR0VwYXNheUp0ejdzZU9YNE1RbnVrU0cxZDhuOW1aakRxMC1qYlRxVkp3RFJTaFR4LXdKZ3ZXYVc4aHNfOHhzdzF3aVVrTTliZmNaUnlUN0RTYldxeE5oaFVRemVKcEJ0SkJycUhQWFFHUk5ObzEzQQ?oc=5
+
+[suppressed — still-true, already seen — 5]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=348.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=348bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:CCL_2026_11_27_5_02_9_01_  (CCL 2026-11-27 ['5.02', '9.01'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-03/news.json  8ee5409001b8
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-03/news.json --receipt 0872180df809
