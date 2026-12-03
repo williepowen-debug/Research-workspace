@@ -118,3 +118,9 @@
 **Current preview (12/18/2026).** Weights from the freshest State Street holdings file (its own as-of date named); k and E fitted from the 2026-09-30 N-PORT; liquidity to the latest settled close. The ten largest expected buys and sells by days of volume, with dollars and shares. Announced additions and deletions: named with source and date if S&P or State Street has published them, otherwise UNKNOWN.
 
 **After-check (frozen before 12/18).** The preview table is saved as `collection/rebalance/2026-12-18/PREVIEW_FROZEN.csv`, committed before 12/18; it is never edited. Graded against State Street's daily holdings file dated on or after **Wed 2026-12-30** (after both the 12/18 rebalance and the 12/29 secondary reweighting), fetched on or after that date: the ACTUAL trade per name = change in shares held per fund share between the frozen file's holdings and that file. Graded by the same two measures as the past check (correlation, same-sign share), plus the 5-session PRE and POST spreads for this rebalance's BUY10 and SELL10.
+
+## SET 5 — 5B to 5E: rules live in each folder (each committed before its first table; the commit is the receipt)
+- 5B `earnings/RULES.md` (89b7b1c012, 09:28:42 ET). Amendment 1 was written AFTER the first by-day table and says so; the first rule's result is kept in `earnings/by_day_rule1.csv`.
+- 5C `volatility/RULES.md` (6fefc3f1c6, 09:27:51 ET).
+- 5D `sisters/RULES.md` (ceef5a10a8, 09:30:47 ET).
+- 5E `intraday/RULES.md` (90f1f7ceee, 09:31:17 ET).
