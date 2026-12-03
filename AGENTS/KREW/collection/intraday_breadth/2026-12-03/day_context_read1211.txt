@@ -1,0 +1,28 @@
+$KBWR: possibly delisted; no price data found  (period=5d)
+
+1 Failed download:
+['KBWR']: possibly delisted; no price data found  (period=5d)
+read 2026-12-03 12:11 ET; KRE last 67.00 (-2.12%), session low 66.01 (-3.56%), high 67.00; regular-session volume so far 66.0M (1-minute bars)
+history: 2006-06-23 to 2026-12-01, 5142 daily close-to-close changes (Yahoo unadjusted closes)
+  a close at -2.12% would be worse than 90.5% of all days; days at or below: all 487; since 2024 41 of 732; 2026 8 of 230
+  a close at -3.56% would be worse than 96.3% of all days; days at or below: all 190; since 2024 15 of 732; 2026 2 of 230
+  in standard moves: -1.6 x the last-21-day daily sd (1.31%), -1.7 x the 1-year sd (1.27%)
+  last five days with a close down 3% or more: 2025-10-16 -6.20%, 2025-11-17 -3.76%, 2026-01-23 -3.32%, 2026-02-23 -4.39%, 2026-02-27 -5.14%
+  daily volume: last 20-day median 16.3M, 1-year median 14.7M, 1-year max 44.6M on 2026-02-27
+same clock (09:30 to 12:11): today 66.0M; prior 59 sessions median 6.3M, max 12.8M on 2026-11-17; ratio 10.4x; by this time a median day has done 49% of its volume -> today's pace projects about 135M for the session (rough)
+sister funds and context (today's last vs prior close, Yahoo daily bar, intraday):
+  KRE       67.00  -2.12%  vol so far   33.79M  (prior day 10.01M)
+  KBE       61.87  -2.03%  vol so far    3.31M  (prior day 1.21M)
+  IAT       56.05  -2.13%  vol so far    0.83M  (prior day 0.80M)
+Traceback (most recent call last):
+  File "/home/willi/Research-workspace/AGENTS/KREW/collection/intraday_breadth/2026-12-03/day_context.py", line 38, in <module>
+    print(f"  {t:5s} {c.iloc[-1]:9.2f} {(c.iloc[-1]/c.iloc[-2]-1)*100:+6.2f}%  vol so far {vt.iloc[-1]/1e6:7.2f}M  (prior day {vt.iloc[-2]/1e6:.2f}M)")
+                      ~~~~~~^^^^
+  File "/home/willi/Research-workspace/.venv/lib/python3.12/site-packages/pandas/core/indexing.py", line 1207, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/willi/Research-workspace/.venv/lib/python3.12/site-packages/pandas/core/indexing.py", line 1773, in _getitem_axis
+    self._validate_integer(key, axis)
+  File "/home/willi/Research-workspace/.venv/lib/python3.12/site-packages/pandas/core/indexing.py", line 1706, in _validate_integer
+    raise IndexError("single positional indexer is out-of-bounds")
+IndexError: single positional indexer is out-of-bounds
