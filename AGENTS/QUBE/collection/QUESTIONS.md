@@ -62,3 +62,36 @@
 ## Q7 — QQQ's side of KREW's KRE/QQQ transition-signature re-run (SET 2C.4; written 2026-12-02 22:48 ET)
 
 Read KREW's 12/02 re-run of the 2026-10-23 transition-signature study (`PROME/reports/2026-10-23_kre-qqq-transition-signatur*`) when it lands; one paragraph on whether QQQ's side of each joint decline agrees, quoting KREW's figures with their date as KREW's.
+
+## Wave 1 (Will, this window, 2026-12-03 12:29 ET: "okay lets begin both approved. start with wave 1"; plan `RESEARCH_PLAN_2026-12-03.md`). Q8–Q11 written 2026-12-03 12:30 ET, BEFORE any of their outcomes is read.
+
+**Test count:** 6 pre-defined tests had run before wave 1 (P2/Q1, P3, Q3, 4B, 4G, 3B); 1 passed (3B). Each result below is reported with the running count.
+
+**Common frame for Q8 and Q9 (the base rate's own terms, `2026-12-02_first-session-rerun/scripts/ep_rows.py`):** ^NDX daily closes, Yahoo (A1 `sources/yahoo_NDX.csv`); drawdown `dd` = close vs the highest close to date (all-time); eligible situation days 1987-01-01 onward, excluding situation days 1999-01-01..2003-12-31; forward windows must be complete. **BASE** = eligible days with −15 < dd ≤ −10 (the 722-day base rate). **DRIFT** = all eligible days. Episodes, where counted, are de-clustered at 20 sessions (first qualifying day, then nothing for 20 sessions), each arm separately; overlapping days are printed beside them.
+
+## Q8 — The left tail from today's depth: how often did a further 10% fall or a new low follow? (W1)
+
+**Arms:** BASE; **REBOUND** = BASE days whose close is at least 8% above the lowest close of the prior 21 sessions; **NON-REBOUND** = BASE days that are not REBOUND; DRIFT.
+**Outcomes within 63 sessions:** (1) **further 10% fall:** any close at or below 0.90 × the situation day's close; (2) **new low:** any close below the lowest close of the 63 sessions up to and including the situation day; (3) the worst close relative to the situation day's close (median and 10th percentile); (4) 63-session return (median, share up).
+**Pre-stated reading:** REBOUND vs NON-REBOUND: INFORMATIVE only if the further-10%-fall rate differs by 10 points or more AND each arm has at least 8 episodes AND REBOUND's rate differs from BASE's by at least 5 points on the same side; fewer than 8 episodes: TOO FEW TO SAY; otherwise TESTED, NO EDGE.
+**Description only (no test):** QUB-01's line in base-rate terms: the share of BASE days (and of REBOUND days) whose close 30 sessions later (12/02 to 2027-01-15 is 30 sessions) is at least 97.56% of the situation day's close (650.00 / 666.26). Printed beside QUB-01's 65%, not a revision of it.
+
+## Q9 — Deep under the high inside a positive year: does the trailing 12-month return change the base rate? (W2, Goetzmann and Kim 2017, LIT-29)
+
+**Arms:** BASE days split by the trailing 252-session ^NDX return: **POS12** (> 0) and **NEG12** (≤ 0). DRIFT beside them.
+**Outcomes:** 21- and 63-session return (median, share up); Q8's further-10%-fall rate within 63 sessions.
+**Pre-stated reading:** INFORMATIVE only if the median 63-session return of POS12 and NEG12 differs by 5.0 points or more AND each arm has at least 8 episodes AND the arm on today's side differs from BASE's median by at least 2.5 points on the same side as the gap; fewer than 8 episodes: TOO FEW TO SAY; otherwise TESTED, NO EDGE.
+**Description only:** finer bins of trailing return (≤ −10%, −10% to 0, 0 to +10%, > +10%) with n and medians; today's trailing return.
+
+## Q10 — Real yield vs inflation expectations: does either part of QQQ's rate link sort what follows a correction? (W4, LIT-32)
+
+**Data:** QQQ unadjusted closes, Yahoo (A1); FRED DFII10 (10-year real yield) and T10YIE (10-year breakeven inflation), by observation date, from 2003. **Betas:** on each joined day (days missing any series dropped, from 2004-01-01), a 63-session OLS regression of QQQ's daily % return on BOTH daily changes (bp) at once; the two slopes are the real-yield beta and the breakeven beta.
+**Situation and cases:** Q3's: QQQ at least 10% under its highest close of the prior 252 sessions; arms by sign; Q3's de-clustering; forward windows complete; DRIFT-DEPTH = every depth day.
+**Two tests, each Q3's rule:** (A) RPOS vs RNEG (sign of the real-yield beta); (B) BPOS vs BNEG (sign of the breakeven beta). Each INFORMATIVE only if the median 63-session returns differ by 5.0 points or more AND each arm has at least 8 episodes AND the arm on today's side sits at least 2.5 points from DRIFT-DEPTH on the same side as the gap. The "another decline" gap (Q1's rule, 15 points) is reported beside each as a second reading. ⚠️ TIPS were illiquid in late 2008, so the real-yield series is noisy there.
+
+## Q11 — Stocks bounce, credit does not: does a QQQ rebound without credit confirmation fail more often? (W3)
+
+**Data:** QQQ unadjusted closes (A1); HYG (iShares high-yield bond ETF) dividend-adjusted closes, Yahoo, from its first day (2007); one vendor.
+**Situation:** Q1's (a) and (b): QQQ close at least 10% below its highest close of the prior 252 sessions AND at least 5% above its lowest close of the prior 20 sessions. **Arms:** **CREDIT-CONFIRMS** = HYG 20-session adjusted return > 0; **CREDIT-LAGS** = HYG 20-session adjusted return ≤ 0; **ALL-REBOUND** = the situation, any HYG state. Q1's de-clustering; forward windows complete.
+**Outcomes:** Q1's "another decline" (any close within 63 sessions below the lowest close of the 20 sessions up to and including the situation day); 63-session return.
+**Pre-stated reading:** INFORMATIVE only if the 63-session decline rate of CREDIT-LAGS and CREDIT-CONFIRMS differs by 15 points or more AND each arm has at least 8 episodes AND CREDIT-LAGS differs from ALL-REBOUND by at least 7.5 points on the same side; fewer than 8 episodes in either arm: TOO FEW TO SAY; otherwise TESTED, NO EDGE. The median return gap (5-point rule) is a second, separately labelled reading.
