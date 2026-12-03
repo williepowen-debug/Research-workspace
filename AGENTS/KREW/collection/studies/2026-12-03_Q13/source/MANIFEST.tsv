@@ -1,0 +1,4 @@
+file	sha256	read	source	note
+yahoo_JKHY_daily.csv	649f2c00b29d42b4b127790042d46a5aabc7e1c876eb9f8aedcd1a3a7b7fa625	2026-12-03 13:07:08 ET	Yahoo via yfinance, JKHY, auto_adjust=False, actions=True, cut at 2026-12-02	1985-11-20 to 2026-12-02, 10337 rows, largest calendar gap 7 days on 2001-09-17
+yahoo_FISV_daily.csv	0b149892824760fa7fa1df17a715fa1c831a2daacd06b4ab87ee3227ef7516b1	2026-12-03 13:07:10 ET	Yahoo via yfinance, FISV, auto_adjust=False, actions=True, cut at 2026-12-02	1986-09-25 to 2026-12-02, 10124 rows, largest calendar gap 7 days on 2001-09-17
+yahoo_NCNO_daily.csv	a41ca222c5ee0156eecf487a15d06d2d5a86f18572c185f8a36644ac68ee7eb1	2026-12-03 13:07:11 ET	Yahoo via yfinance, NCNO, auto_adjust=False, actions=True, cut at 2026-12-02	2020-07-14 to 2026-12-02, 1606 rows, largest calendar gap 4 days on 2020-09-08

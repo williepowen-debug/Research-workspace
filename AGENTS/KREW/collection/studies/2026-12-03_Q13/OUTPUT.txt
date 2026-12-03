@@ -1,0 +1,27 @@
+2011-11-02 to 2026-12-02, 3792 sessions; CHAIN days 16 -> 13 episodes; GAP-ONLY days 126 -> 66; base (KRE -1% and 0.75 pt behind KBWB) days 170
+                   n  kre5  kre20  rel5  rel20  sup_rel20
+arm      period                                          
+CHAIN    TEST      1  1.13  -4.35 -1.80  -1.93      -1.41
+         HOLDOUT  12  3.63   2.79  0.81  -0.94       0.19
+GAP-ONLY TEST     22  0.76   1.80  0.31   1.18       0.69
+         HOLDOUT  44  0.47   1.06 -0.14   0.26      -1.27
+DRIFT    TEST     91  0.32   1.92  0.08   0.04       0.84
+         HOLDOUT  98  0.10   0.82 -0.16  -0.50      -1.77
+
+GRADED: CHAIN minus GAP-ONLY, 20-session KRE-minus-KBWB median: TEST -3.11 (n 1), HOLDOUT -1.20 (n 12) -> TOO FEW TO SAY
+
+CHAIN episodes:
+  arm        day  period   kre  kre_vs_kbwb  sup_vs_kbwb  kre5  rel5  kre20  rel20  sup_rel20
+CHAIN 2014-01-02    TEST -1.53        -1.19        -1.27  1.13 -1.80  -4.35  -1.93      -1.41
+CHAIN 2020-03-20 HOLDOUT -6.61        -2.32        -2.10  9.44 -2.15  11.34  -2.90       4.59
+CHAIN 2021-05-12 HOLDOUT -2.49        -0.77        -1.36  3.10  1.44   1.03   1.09       7.32
+CHAIN 2021-10-27 HOLDOUT -3.48        -0.88        -3.10  7.31  4.15   7.65   5.23      -8.59
+CHAIN 2022-06-16 HOLDOUT -3.60        -0.87        -1.94  5.39 -0.02   4.56  -0.30       1.82
+CHAIN 2023-01-05 HOLDOUT -1.89        -0.97        -2.01  4.62  0.60  11.59  -0.11      -0.48
+CHAIN 2023-04-14 HOLDOUT -1.95        -3.04        -1.70  1.47  1.64 -14.04  -1.78      11.26
+CHAIN 2024-02-28 HOLDOUT -1.08        -0.96        -1.23  4.15  1.02   6.17  -2.19       0.85
+CHAIN 2024-04-01 HOLDOUT -1.97        -0.85        -1.58 -0.53 -0.16  -3.08  -2.16      -6.89
+CHAIN 2025-09-09 HOLDOUT -1.02        -1.91        -1.01 -1.79 -2.33  -1.27  -1.57     -11.12
+CHAIN 2025-10-15 HOLDOUT -2.26        -2.63        -1.89 -2.48 -0.31  -0.73  -3.86     -14.24
+CHAIN 2026-06-03 HOLDOUT -2.39        -1.00        -1.64  5.54  2.89  11.16   2.05      -2.45
+CHAIN 2026-09-09 HOLDOUT -1.16        -0.90        -2.09 -0.97  3.66  -5.67   4.31       1.15

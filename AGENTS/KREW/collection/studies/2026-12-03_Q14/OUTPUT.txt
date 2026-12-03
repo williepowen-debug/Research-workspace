@@ -1,0 +1,24 @@
+48 JPMorgan earnings sessions 2015-01-14 to 2026-10-13; drift windows: 551 five-session, 251 ten-session (none containing an earnings day)
+KRE minus SPY, medians in points:
+ period  n   PRE   DAY  POST  POST10 POST_pos  drift5  drift10  n_d5
+   TEST 24  0.03 -0.67  0.22    1.58    13/24   -0.13    -0.34   279
+HOLDOUT 24 -0.29 -0.61  1.75    0.52    14/24   -0.08    -0.19   272
+    ALL 48 -0.18 -0.66  0.64    1.00    27/48   -0.09    -0.31   551
+
+GRADED: POST (+1 to +5) KRE-minus-SPY median minus DRIFT: TEST +0.34 pts (n 24), HOLDOUT +1.83 (n 24) -> TESTED, NO EDGE
+KRE's own return, medians: PRE +0.24%, DAY -0.54%, POST +1.29%, POST10 +2.09%; drift 5-session +0.22%
+
+January events:
+       day  PRE_rel  DAY_rel  POST_rel  POST10_rel
+2015-01-14    -2.85    -0.78      1.03        0.39
+2016-01-14    -3.31    -0.80     -3.73       -2.73
+2017-01-13    -0.68     0.89     -2.18       -0.73
+2018-01-12     2.97    -0.03     -0.75       -2.09
+2019-01-15     0.85    -0.47      3.22        3.05
+2020-01-14    -1.42     0.33     -1.98       -4.29
+2021-01-15     3.36    -1.37     -3.82       -5.38
+2022-01-14     2.76     0.84     -2.58       -6.27
+2023-01-13     0.01    -0.50     -0.27       -0.92
+2024-01-12    -2.03    -1.38      2.10        2.12
+2025-01-15     3.17     0.70     -2.60        0.47
+2026-01-13    -0.86    -0.46      6.96        2.23

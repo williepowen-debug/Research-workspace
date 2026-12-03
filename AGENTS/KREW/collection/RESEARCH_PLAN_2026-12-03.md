@@ -53,3 +53,6 @@
 
 ## Order
 Q10 → Q11 → Q12 today, each defined in `QUESTIONS.md` and committed before its data is read; each result carries its n and the running count. Anything that passes, or that bears on the rules of TERRY's card, goes to TERRY the same session. One packet to PROME at the end (DOCKET line 1426).
+
+## Results so far (12/03 13:08 ET)
+Wave 1: Q10 A and B, Q11, Q12: all NO EDGE (Q11 at +2.99 against a 3.00 bar). Wave 2 (Will, 13:06 ET, "Okay approved go ahead"): Q13 (W4) TOO FEW TO SAY; Q14 (W5) NO EDGE. W6 (the Q2 re-run) waits for the 12/04 close. Graded today: 7 readings (Q9, Q10 A, Q10 B, Q11, Q12, Q13, Q14); 0 passed.
