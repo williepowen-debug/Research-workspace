@@ -1,0 +1,28 @@
+Q13 run. QQQ adjusted (A1) + ^VIX, ^VIX3M (Yahoo); common data 2006-07-17..2026-12-01
+
+(1) Reproduction as TERRY described
+  A panic bounce, no signal in prior 20, to 2026-11-19 (TERRY: 17 ep, +20 median +6.0%, 76% up): 17 episodes | +5: median +2.9%, up 76% (n=17) | +10: median +3.6%, up 59% (n=17) | +20: median +6.0%, up 76% (n=17)
+    A dates: 2007-08-15, 2007-11-12, 2008-01-22, 2008-03-14, 2008-09-15, 2009-02-17, 2009-10-30, 2010-05-06, 2011-08-04, 2015-08-24, 2018-02-05, 2018-12-21, 2020-02-27, 2020-10-28, 2024-08-05, 2025-04-03, 2026-03-27
+  B QQQ <= -5% days, 10-session gap, 2006-07-17..2026-11-04 (TERRY: 11 ep, +10 -4.2%, 18% up; +20 -2.2%, 45% up): 11 episodes | +5: median +0.9%, up 55% (n=11) | +10: median -4.2%, up 18% (n=11) | +20: median -2.2%, up 45% (n=11)
+    B dates: 2008-09-17, 2008-10-07, 2008-11-05, 2008-12-01, 2011-08-08, 2020-02-27, 2020-03-16, 2020-09-03, 2022-05-05, 2022-09-13, 2025-04-03
+
+(2) One frame: both de-clustered at 20 sessions (first day, then skip 20), full window, one label per episode
+  A: 21 episodes | +5: median +2.0%, up 67% (n=21) | +10: median +2.5%, up 62% (n=21) | +20: median +5.6%, up 76% (n=21)
+  B: 9 episodes | +5: median +1.2%, up 56% (n=9) | +10: median -4.2%, up 22% (n=9) | +20: median -4.6%, up 33% (n=9)
+  DRIFT (any day): 5106 episodes | +5: median +0.6%, up 60% (n=5106) | +10: median +1.1%, up 63% (n=5106) | +20: median +1.9%, up 66% (n=5106)
+
+(3) Overlap: B episodes (one-frame) with an A signal day within +/-5 sessions
+  6 of 9 B episodes: 2008-09-17, 2008-10-21, 2008-11-19, 2011-08-08, 2020-02-27, 2025-04-03
+
+(4) Explanatory split of B (one-frame) by the VIX curve that day
+  B with curve inverted (VIX3M/VIX < 0.95): 6 episodes | +5: median +2.3%, up 83% (n=6) | +10: median -1.1%, up 33% (n=6) | +20: median -0.6%, up 50% (n=6)
+  B with curve not inverted: 3 episodes | +5: median -5.9%, up 0% (n=3) | +10: median -7.1%, up 0% (n=3) | +20: median -4.6%, up 0% (n=3)
+    2008-09-17 ret -5.19% VIX 36.2 ratio 0.835 +10 -4.2% +20 -23.8%
+    2008-10-21 ret -5.18% VIX 53.1 ratio 0.825 +10 +7.2% +20 -10.0%
+    2008-11-19 ret -5.22% VIX 74.3 ratio 0.895 +10 +3.5% +20 +10.4%
+    2011-08-08 ret -6.02% VIX 48.0 ratio 0.794 +10 -0.8% +20 +5.3%
+    2020-02-27 ret -5.01% VIX 39.2 ratio 0.764 +10 -13.8% +20 -6.5%
+    2020-09-03 ret -5.07% VIX 33.6 ratio 1.120 +10 -7.1% +20 -4.6%
+    2022-05-05 ret -5.04% VIX 31.2 ratio 1.047 +10 -7.5% +20 -2.2%
+    2022-09-13 ret -5.48% VIX 27.3 ratio 1.025 +10 -6.4% +20 -10.4%
+    2025-04-03 ret -5.35% VIX 30.0 ratio 0.912 +10 -1.5% +20 +8.5%

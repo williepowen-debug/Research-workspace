@@ -110,7 +110,7 @@ Read KREW's 12/02 re-run of the 2026-10-23 transition-signature study (`PROME/re
 
 ## Wave 2 (Will, this window, 12:29 ET "both approved"; 13:06 ET "did you do wave 2?"; order per PROME packet 03f102ce75: W5, W7, W6; W8 dropped)
 
-## Q13 — W5: reconcile TERRY's two handover studies on one frame (written 2026-12-03 13:07 ET; a RECONCILIATION of two results already known, so every figure here is DESCRIPTIVE, not a test, and the test count does not move)
+## Q13 — W5: reconcile TERRY's two handover studies on one frame (written 2026-12-03 13:06 ET [clock 13:06:48; first typed 13:07, corrected]; a RECONCILIATION of two results already known, so every figure here is DESCRIPTIVE, not a test, and the test count does not move)
 
 **The two studies** (`inbox/processed/2026-12-02_from-TERRY_qqq-research-handover.md` §1–2): (A) panic bounce: first red QQQ close with VIX close > 30 and VIX3M/VIX < 0.95, no signal in the prior 20 sessions; 17 episodes 2007–2026, +20 sessions median +6.0%, 76% up. (B) QQQ ≤ −5% days: 11 episodes, +10 median −4.2%, +20 median −2.2%.
 **Data:** QQQ dividend-adjusted closes (A1 `Adj Close`), ^VIX and ^VIX3M closes (Yahoo, pulled for this study), from 2006-07-17 (VIX3M's start; TERRY's A window).
