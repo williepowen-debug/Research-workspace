@@ -1,0 +1,25 @@
+# QUBE options record: volume and open interest (SET 2B, started 2026-12-02)
+
+**Scope:** plain volume and open interest for QQQ listed options, free sources only. ⛔ **Not flow.** Free data does not say who started a trade, whether it opened or closed a position, or whether it was a sweep or a block; those are sold data. No buyer or seller is inferred from volume. Implied volatility is VIOLET's. QUBE's dealer-positioning read is separate: `collection/positioning/`.
+
+| Piece | Script | Output | Source | Basis |
+|---|---|---|---|---|
+| Daily chain snapshot: volume beside OI by expiry and strike; OI change vs the prior snapshot; large OI lines near chart markings | `scripts/options_daily.py` | `<date>_<HHMM>/` | Yahoo chain | REPORTED-ONLY, one vendor |
+| Daily volume and put/call VOLUME ratio history | `scripts/occ_volume_history.py` | `occ_history_<date>_<HHMM>/` | OCC public volume query (2 years only) | REPORTED-ONLY, primary |
+
+Run from the repository root with `.venv/bin/python -I <script>`. Every run writes a new dated folder; nothing is overwritten. Hand runs: snapshot 1 = `2026-12-02_2243`. `routine.py` takes the daily pull only after a second hand run (PROME SET 2 packet, item 5); its charter line is Will's.
+
+## First read, 2026-12-02 (runs 22:43 and 22:45 ET)
+
+**Volume, 12/02 session (OCC, primary):** 16,705,158 contracts in OCC's side count, calls 8,575,056 and puts 8,130,102. **Put/call volume 0.95**, 11th percentile of 502 days (Dec 2024 to Dec 2026); 55 days at or under 0.95 in the window, the last on 10/30. The 20-day average is 1.10, and the 2-year median is 1.13.
+**Volume level:** 88th percentile of the 2-year window, but that is mostly trend. QQQ option volume roughly doubled over the window (monthly average 8.2M in Dec 2024 to 18.7M in Nov 2026). Against its own trailing 63-day median, 12/02 was ordinary: 0.97 times, 30th percentile (n=440).
+**Open interest (Yahoo, likely 12/01 OCC end of day):** calls 6,685,355, puts 7,749,957, put/call 1.16. The largest lines are puts 650, 600, 550, 670 and calls 700, 715, 680, 800 (first 21 expiries). The heaviest single expiry is Dec 18, with 4.00M contracts.
+**OI change:** none yet. Tonight's chain carries the same OCC vintage as the 12/02 21:29 snapshot (A6), so 0 of 8,331 lines changed. The first real change is readable after OCC's 12/03 pre-open post.
+**Large lines near the chart markings (within 1%, descriptive):** 650 put by the 651–653 gap (CM-QUB-010); 670 put and call inside the 661.73–670.01 zone where price sits (CM-QUB-004); 680 call at the 200-day (684.64, CM-QUB-013); 700 call at the 50-day and in the 698.63–711.62 gap (CM-QUB-012, -007); 600 put at the November low zone (CM-QUB-006). None near the 608.45 low or the 759.66 high as single levels.
+
+## ⚠️ Source caveats
+1. **Yahoo's chain volume is not total volume.** Yahoo summed 2,183,333 contracts for 12/02 against OCC's 16,705,158 side count (about 8.35M contracts if OCC counts both sides, UNVERIFIED). The two sources also disagree on the ratio: Yahoo put/call 1.18, OCC 0.95. Quote volume from OCC; use Yahoo only for strike and expiry SHAPE, and say so.
+2. **OCC's sum over account types likely counts each side of a trade** (customer, firm, market maker). Levels are labelled "OCC side count"; the ratio and the percentiles are unaffected by a constant factor.
+3. **OCC serves two years only** ("Report date cannot be prior to 2 years"). Cboe's longer history is blocked: Cboe has refused this machine since 11/20.
+4. **OCC refused Python's default client** (HTTP 403, 2026-12-02 22:45 ET) and accepts curl. The script fetches with curl under curl's own client string, with no browser string faked. Whether that stays acceptable is flagged to Will through PROME.
+5. The account-type split (12/02: customer 46.3%, market maker 51.9%, firm 1.8%) is kept in the CSV for the record. It is not direction.
