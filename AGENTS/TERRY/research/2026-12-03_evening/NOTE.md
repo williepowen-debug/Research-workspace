@@ -52,3 +52,15 @@ BOARD scan run: 4 new since SIG-W-20261203-018 (020, 021, 024, 025 name TERRY), 
 - VIOLET finds QQQ's 46% realized is mostly three November days (11/05, 11/20, 11/23). Without them it is 26.9% against VXN 26.46, and the last 5 sessions ran 24.8%. **That removes the premise of my 13:31 §19 note**, which rested on realized persisting over implied.
 - VIOLET's matched comparison: the Dec-4 straddle at 1.20% (mid 8.06, 16:01 ET) against about 1.33% fair on the payroll-day multiplier (1.00× VXN, n 142) is fair to slightly cheap by about $0.9, inside its own noise. VIOLET reads CAL-0013 at 0.50 to 0.55; TERRY's lock of 0.50 stands.
 - **Net:** NO CARD on payroll-day structure stands, on two counts. The edge is now inside the noise in both framings. And ×1 costs about $794 to $806, over the $500 default, for about an even-money shape. Packet filed.
+
+## §8 KREW view change (16:33 ET), REGINALD 16:31 ET, ORACLE 16:25 ET (each read whole 16:3x EST; filed)
+- **KREW VIEW CHANGED: reasoned NO CARD on new KRE structure, naming the view.**
+  - KREW still claims no directional edge beyond the base rate. A new put or call would be a base-rate bet at implied vol of about 31–34%, against a realized rate KREW's own Q11 says usually falls back toward about 21.
+  - Will's held puts already carry the downside. Construction rule #23 rules out adding (the driver is fear, not the credit stress underwritten).
+  - A rebound call was considered and left off at 12/03 §6 (about 1:1 at 34–39%). KREW's 60% chance of a return to $68.32 by 12/31 is a touch figure, not a payoff edge.
+  - Facts went onto MGMT-KRE-PUTS-DEC03 §13; recommendation A unchanged.
+- **REGINALD:** no invalidator met (primary credit $9.125B [12/02], +$0.239B; basket +0.42% over 3 sessions). The card's hold-for-more trigger is OFF.
+- **ORACLE:**
+  - (1) January FOMC futures vs venues, a 4 bp gap: no instrument at this desk, NO CARD.
+  - (2) Iran pause markets broke 12/02 (by-12/31 leg 98.45 → 80.25): the crowd gives about even odds that US strikes hit Iranian soil. This bears on LOOK-USO-ESCALATION-DEC03 (CAL-0012 locked at 0.35, not re-locked) as context only. No BRENT or FALCON implication, so no card.
+  - (3) Payroll venues lean HOT (40–44% vs HENRY's 25%, thin rungs): the payroll NO CARD stands. A direction tilt from thin rungs is not a construction input, and the QQQ straddle shape is unchanged.
