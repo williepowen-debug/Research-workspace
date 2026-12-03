@@ -15,7 +15,7 @@
 
 | Layer | Amount (carrying / UPB) | Terms | Secured? | Who holds it |
 |---|---|---|---|---|
-| Bank credit and repurchase facilities, structured business | **$4.954B** drawn on **$6.986B** collateral (19 facilities, $35M–$1.66B; rate 6.41%) | Maturities Nov 2026 to Oct 2029; leverage 70%; **$2.24B subject to spread-based margin calls** | Secured by loans | **Banks, not named** |
+| Bank credit and repurchase facilities, structured business | **$4.954B** drawn on **$6.986B** collateral (17 lines, 16 with a balance at 9/30, $35M–$1.66B; rate 6.41%) [CORRECTED 2026-12-03 16:00 ET: was "19 facilities" and "Nov 2026"; see Addendum A] | Maturities Dec 2026 to Oct 2029 (the Nov 2026 line is the agency $500M repo, row below); leverage 70%; **$2.24B subject to spread-based margin calls** | Secured by loans | **Banks, not named** |
 | Bank facilities, agency business | **$0.223B** on $0.237B collateral | incl. Fannie Mae $750M ASAP (no expiry); $500M repo due Nov 2026 | Secured by loans held for sale | Banks (not named) + Fannie Mae ASAP |
 | Overadvance on the two largest repo facilities | up to $250.0M shared, SOFR+6.85%, amortizing through July 2027 | — | — | Same bank(s), not named |
 | CLO notes (5 deals: CLO 18, 20, 21, 22, BTR CLO 1) | **$3.654B** face on $4.314B of loans + $202.9M cash | Non-recourse to Arbor; all overcollateralization and interest-coverage tests **pass** (October 2026 determination) | Secured by the CLO's loans | CLO noteholders (see §5) |
@@ -127,3 +127,28 @@ The liability stack, collateral, maturities, liquidity, agency exposure and cred
 
 ## Process report
 **Searches run:** 14 web searches + ~13 fetches (one sub-agent); DEWEY's own EDGAR pulls (10-Q, 10-K, two 8-Ks, submissions list, full-text search) and the N-PORT holder scan (`scripts/nport_holders.py`; a first run was killed by DEWEY's own 900-second timeout at 1,400 of 2,505 filings and lost; re-run narrower, see `scripts/BACKLOG.md` 2026-12-03). **What worked:** the 10-Q carries almost everything except names. **Data gaps:** bank lender names; current senior-note prices (9/30 fund marks only); holders outside registered funds; November short interest; DOJ probe outcome; the 12/2 drop's cause. **Source frustrations:** fanniemae.com DUS list (Cloudflare 403, stopped); Freddie Mac lender pages (404); FINRA TRACE (login). **Confidence:** High on the stack, Medium on the market and news items. **If I had more time:** read the CLO indentures' trustee reports (where free) for loan-level CLO collateral; search UCC filings for repo counterparties. **Suggestions:** a free source of repo-lender names for mortgage REITs would close a recurring gap (backlog candidate).
+
+---
+
+## Addendum A (2026-12-03, 16:00–16:05 ET): preferred dividends, the November and December maturities, lender names
+*Asked by PROME prome-58 after its full read (`PROME/reports/2026-12-03_dewey-reports-reader-check/NOTE.md`, commit `964d8c9a54`); inside REQ-DEWEY-20261203-002, not a new commission.*
+
+**A1. Preferred dividends: not suspended in anything Arbor has filed; the next declaration is due around late December (inferred from the pattern).**
+- Measured (10-Q Note 16, P): Series D $0.3984375, Series E and F $0.390625 a share, declared **March 30, June 29 and September 28, 2026**, i.e. at the end of each quarter. The Q3 release and the 10-Q suspend **only the common** dividend; neither says anything about suspending the preferred. The preferred dividends are **cumulative**. Series F has floated since 10/30 at 3-month SOFR + 5.442% with a **6.125% floor**, which raises the preferred bill.
+- Snippets only (S): the September declaration covered dividends accrued 7/30–10/29, **payable 10/30/2026 to holders of record 10/15**. Payment itself is not confirmed at a primary. A December 29, 2025 declaration fits the same quarterly pattern. GlobeNewswire's release page refused automated access (403) and was not read; one search summary dated the last declaration "Oct. 5, 2026", which conflicts with the 10-Q and was disregarded.
+- **What to watch (inferred):** by the pattern, the next declaration would come around **December 28–30, 2026** (covering 10/30/2026–1/29/2027, payable around 1/30/2027). **A missed declaration in late December would be the first sign the preferred is being deferred.** Arbor files no 8-K for a routine preferred declaration; it announces by press release.
+
+**A2. The November and December maturities: which lines, which can extend, and whether any rolled: "not stated."**
+- Measured (10-Q Note 10 facility table, P): the **only November 2026 line is the agency business's $500M repurchase facility, $15.1M drawn, with no extension option** listed. The earliest **structured** line is the **$850M repurchase facility due December 2026, $304.3M drawn, with an extension to December 2027** in the table's "Extended Maturity" column. Lines due in Q1 2027: $650M repo (Jan 2027, $176.4M drawn, no extension listed); $400M repo (Jan 2027 → Jan 2028, $168.0M); $400M credit facility (Mar 2027, $36.8M, none); $350M repo (Mar 2027, $127.4M, none); $200M structured credit facility (Mar 2027 → Mar 2028, $100.8M); agency $200M credit facility (Mar 2027, $47.9M, none). Footnote 7: several lines "were extended in 2026."
+- **The 10-Q has no subsequent-events note on its facilities**, and **Arbor did not 8-K any of its 2026 facility extensions** (they appear only in the 10-Q). So **"no 8-K since 10/30" is NOT evidence that a November or December line failed to roll**: it is consistent with either outcome. **Whether anything rolled after 9/30: not stated.**
+- The filing does **not break Q4 2026's $889.4M of debt maturities down by instrument**. The bank lines with a stated current maturity in Q4 2026 total **$319.4M drawn** ($304.3M + $15.1M). The rest of the $889.4M is not attributed in the 10-Q. It may include CLO paydowns (the securitized-debt maturities are dated by the collateral's weighted average) or REO notes; that is inferred, not verified.
+
+**A3. Lender names from the lenders' side: one bounded pass found nothing; stopped.**
+- EDGAR full-text search, 2024-01-01 to 2026-12-03, for "Arbor Realty" with "repurchase", "warehouse" and "master repurchase agreement", and for "Arbor Realty Funding". **No bank filing names Arbor as a repo or warehouse borrower.** The hits were fund holdings reports (N-PORT/N-CSRS) and other mortgage REITs' filings (ACRES 10-K/A, BrightSpire, Seven Hills, FS Credit), where Arbor appears as a peer or a holding, not a borrower.
+- **UCC filings: not attempted.** Arbor's financing subsidiaries are Delaware entities, and Delaware's UCC search is a paid service, outside this commission's no-paid-data guardrail. A free New York search would cover only New York filings. Call reports do not name borrowers.
+- **Result: no lender name is available from public, free sources. Stopped there**, as asked; REGINALD has the same question from its side.
+
+**A4. Corrections to this report (made in place above, logged here)**
+1. The structured-business bank lines are **17 lines (16 with a balance at 9/30)**, not "19 facilities". The REGINALD stub carried "19"; this addendum supersedes it (checked: no other delivered packet carries it).
+2. Their maturities run **December 2026** to October 2029, not "Nov 2026". The November line is the agency $500M repo.
+3. Unchanged: totals drawn ($5.18B), collateral ($7.22B), margin-callable ($2.24B) and every other figure.
