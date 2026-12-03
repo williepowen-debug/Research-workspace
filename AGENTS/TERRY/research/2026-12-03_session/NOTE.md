@@ -97,3 +97,6 @@ Runtime: Claude Code, Claude Opus 5.5, launched at `AGENTS/TERRY/`. Boot reads e
 
 ## §10 CoreWeave intraday (fact only; the grade is at the close + DTCC)
 CRWV $54.08 +3.78% (`fetch.py` 10:53:37 EST, intraday, not a close). If it closes green and above $52.11, leg (a) is met for 12/03; leg (b) needs a 5Y at or above 1,200 clean executed by 16:00 ET, readable in tonight's DTCC file about 20:15 ET (LIQUID). The loan pricing (§8f) is graded separately from about 12:10 ET.
+
+## §11 WALTER LATE FLASH SIG-W-20261203-010 (walter-41, 10:55 ET): KRE >3% intraday drop crossed — NO CARD
+Read whole at BOARD. KRE low 66.01 at 09:45 ET (−3.56% vs 68.45), 32 one-minute bars under 66.40 from 09:32 to 10:53 ET (WALTER's yfinance pull). The crossing changes no input to §2 or §9: those reads already used KRE under the line ($66.20 at 10:40, $66.40 at 10:53). Same verdict: no new puts on a red day with implied 29–34% against realized 17–19% (root rule #6 break not legitimate); no calls without KREW's call (boundary 3). REG-T-01 (close under $60) 10.8% away. Will's KRE puts: the move runs in their favour; no harvest or give-back line is registered on any of the three (fact); a management card is available on his ask, no instruction given (USER.md). Logged `board_log.tsv` noted.
