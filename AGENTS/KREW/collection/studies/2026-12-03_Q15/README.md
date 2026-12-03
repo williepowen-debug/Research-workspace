@@ -1,0 +1,7 @@
+# Q15 — is a broken 60-session low reclaimed more often than any level the same distance away? (run 2026-12-03, `date` 13:1x)
+**Definition:** `QUESTIONS.md` § Q15, commit 6516c5c018 (13:16:39 ET), before any outcome. `run.py` → `OUTPUT.txt`, `cases.csv`. The episode list is Q10's (the run asserts it matches).
+
+**Graded: TESTED, NO EDGE. The line behaves like KRE's ordinary volatility.** Within 5 sessions, BREAK reclaimed 59.4% (TEST, 32) against 57.0% for days of the same volatility reaching the same distance: +2.4 points. HOLDOUT 55.0% against 57.5%: −2.5 points (20). Within 20 sessions: 82.4% against 76.9% for all episodes, descriptive.
+**⚠️ This corrects how Q10's 58% / 82% should be read.** Most past breaks were barely under the line: the median distance back up was **0.84%** (range 0.03% to 7.19%). A high reclaim rate at that distance is what volatility gives. At $66.80 (intraday 12/03, not the close), $68.32 is **2.28%** away. At KRE's present volatility (18.6%, 21 sessions to 12/02), days at a similar volatility reached that distance within **5 sessions 28%** of the time and within **20 sessions 57%** (n 1,731).
+**A look by distance, chosen after the results (not graded):** breaks 2% or more under the line (9 episodes): reclaimed within 5 sessions 5 of 9 against 31% expected from volatility; within 20, 6 of 9 against 57%. Breaks 1–2% under (14): 50% against 50%. Nine cases chosen after the fact do not support a claim.
+**For 12/03:** the distance is set by the settled close. The volatility figures above are recomputed then.

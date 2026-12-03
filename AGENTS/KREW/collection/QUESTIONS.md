@@ -18,6 +18,7 @@
 | Q12 | KRE trailing KBWB by 1 point in a day | NO EDGE (gap closes about half the time) (12/03) | `studies/2026-12-03_Q12/` |
 | Q13 | bank-technology chain days (KRE and core-software suppliers vs KBWB) | TOO FEW TO SAY (12/03): 13 episodes since 2011, 12 of them from 2020 on | `studies/2026-12-03_Q13/` |
 | Q14 | KRE around JPMorgan earnings, vs SPY | NO EDGE (12/03): the day's lag (−0.66) tends to be made back (+0.64 next 5 sessions) but not reliably | `studies/2026-12-03_Q14/` |
+| Q15 | broken-low reclaim vs a volatility-matched level | NO EDGE (12/03): the line behaves like volatility; past breaks were a median 0.84% under it, today's about 2.3% (5-session reach about 28% at today's volatility) | `studies/2026-12-03_Q15/` |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
 
 **Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.
