@@ -1,0 +1,412 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.lv-wrap{display:flex;flex-direction:column;gap:var(--cds-gap-xl);font-family:var(--font-anthropic-sans);color:var(--color-fg);--lv-c0:var(--color-fg);--lv-c1:var(--color-ok);--lv-c2:var(--color-warn);--lv-c3:var(--color-fg-muted);--lv-c4:var(--color-bad)}
+.lv-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.lv-lede{margin:var(--cds-gap-sm) 0 0;color:var(--color-fg-muted);max-width:75ch}
+.lv-caveat{border:1px solid var(--color-border-line);border-left:3px solid var(--color-warn);border-radius:var(--cds-radius);padding:var(--cds-pad-md);background:var(--color-panel);margin:0;max-width:90ch}
+.lv-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:flex;flex-direction:column;gap:var(--cds-gap-md);min-width:0}
+.lv-h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0}
+.lv-h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:0}
+.lv-sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-weight:400;margin-left:.5em}
+.lv-now{margin:0;line-height:1.7}
+.lv-big{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-heading);font-variant-numeric:tabular-nums}
+.lv-num{font-variant-numeric:tabular-nums;font-weight:var(--cds-font-weight-medium)}
+.lv-controls{display:flex;gap:var(--cds-gap-xs);flex-wrap:wrap}
+.lv-btn{font:inherit;font-size:var(--cds-font-size-caption);padding:4px 10px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:transparent;color:var(--color-fg-muted);cursor:pointer}
+.lv-btn[aria-pressed="true"]{background:var(--color-bg);color:var(--color-fg);border-color:var(--color-fg-muted)}
+.lv-legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0;padding:0;list-style:none}
+.lv-legend .lv-li{display:flex;align-items:center;gap:6px}
+.lv-sw{display:inline-block;width:18px;height:10px;box-sizing:border-box;flex:none}
+.lv-sw-price{height:0;border-top:2px solid var(--lv-c0)}
+.lv-sw-zone{background:var(--lv-c1);opacity:.4}
+.lv-sw-gap{border-top:1px dashed var(--lv-c2);border-bottom:1px dashed var(--lv-c2)}
+.lv-sw-hl{height:0;border-top:1px solid var(--color-fg-muted)}
+.lv-sw-avg{height:0;border-top:2px dotted var(--lv-c3)}
+.lv-sw-trend{height:0;border-top:2px dashed var(--lv-c4)}
+.lv-sw-call{width:9px;height:9px;transform:rotate(45deg);background:var(--color-fg)}
+.lv-sw-event{width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:9px solid var(--color-fg-muted)}
+.lv-chart{position:relative;min-height:300px}
+.lv-svg{display:block;max-width:100%}
+.lv-svg .lv-price{fill:none;stroke:var(--lv-c0);stroke-width:1.6;stroke-linejoin:round}
+.lv-svg .lv-dot{fill:var(--lv-c0)}
+.lv-svg .lv-zone{fill:var(--lv-c1);fill-opacity:.24}
+.lv-svg .lv-gap{fill:var(--lv-c2);fill-opacity:.1;stroke:var(--lv-c2);stroke-width:1;stroke-dasharray:4 3}
+.lv-svg .lv-hl{stroke:var(--color-fg-muted);stroke-width:1}
+.lv-svg .lv-avg{fill:none;stroke:var(--lv-c3);stroke-width:1.2}
+.lv-svg .lv-avg20{stroke-dasharray:1 3}
+.lv-svg .lv-avg50{stroke-dasharray:5 3}
+.lv-svg .lv-trend{stroke:var(--lv-c4);stroke-width:1.4;stroke-dasharray:7 4}
+.lv-svg .lv-broke{opacity:.45}
+.lv-svg .lv-grid{stroke:var(--cds-chart-grid);stroke-width:1}
+.lv-svg .lv-today{stroke:var(--cds-chart-reference);stroke-width:1;stroke-dasharray:2 3}
+.lv-svg .lv-cross{stroke:var(--cds-chart-axis);stroke-width:1}
+.lv-svg .lv-callline{stroke:var(--color-fg);stroke-width:1;stroke-dasharray:3 3}
+.lv-svg .lv-call{fill:var(--color-fg)}
+.lv-svg .lv-event{fill:var(--color-fg-muted)}
+.lv-svg .lv-lead{stroke:var(--cds-chart-axis);stroke-width:1;fill:none}
+.lv-svg .lv-lab{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption);font-family:var(--font-anthropic-sans);font-variant-numeric:tabular-nums}
+.lv-svg .lv-axis text{fill:var(--cds-text-secondary);font-size:var(--cds-font-size-caption);font-family:var(--font-anthropic-sans)}
+.lv-svg .lv-axis line,.lv-svg .lv-axis path{stroke:var(--cds-chart-axis)}
+.lv-svg .lv-ov{fill:transparent;cursor:crosshair}
+.lv-tip{position:absolute;pointer-events:none;max-width:min(330px,82%);background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:var(--cds-pad-sm);font-size:var(--cds-font-size-caption);z-index:2}
+.lv-tip[hidden]{display:none}
+.lv-tip-h{font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums}
+.lv-tip-l{color:var(--cds-text-secondary);margin-top:4px}
+.lv-note,.lv-msg{margin:var(--cds-gap-xs) 0 0;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.lv-tablewrap{overflow-x:auto}
+.lv-table{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption)}
+.lv-table .lv-th{text-align:left;font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);padding:6px 10px 6px 0;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.lv-table .lv-td{padding:7px 10px 7px 0;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.lv-table .lv-td-level,.lv-table .lv-td-dist_pct,.lv-table .lv-td-date,.lv-table .lv-td-resolve_by,.lv-table .lv-td-id{white-space:nowrap;font-variant-numeric:tabular-nums}
+.lv-table .lv-td-level{font-weight:var(--cds-font-weight-medium)}
+.lv-table .lv-td-why,.lv-table .lv-td-desk_note,.lv-table .lv-td-call,.lv-table .lv-td-what{min-width:24ch}
+.lv-table .lv-td-desk_note,.lv-table .lv-td-id{color:var(--color-fg-muted)}
+.lv-table .lv-row-inside .lv-td-level,.lv-table .lv-row-inside .lv-td-position{color:var(--color-warn)}
+.lv-details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);max-width:90ch}
+.lv-details .lv-p{margin:var(--cds-gap-sm) 0 0}
+.lv-foot{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0}
+</style>
+
+<div class="lv-wrap">
+  <header>
+    <h1 class="lv-title" id="lv-title">QQQ and KRE: the levels the desks track</h1>
+    <p class="lv-lede" id="lv-lede">Two charts of settled daily closes, each with the price levels its desk has written into its own ledger: QUBE for QQQ, KREW for KRE. The page draws the desks' records and adds no level of its own.</p>
+  </header>
+
+  <p class="lv-caveat" id="lv-caveat"><b>Not live.</b> Prices are settled daily closes from one vendor (Yahoo daily bars, unadjusted), through the date shown beside each chart. Check a live quote before acting on any level here.</p>
+
+  <section class="lv-card" id="sec-qqq">
+    <h2 class="lv-h2" id="h-qqq">QQQ<span class="lv-sub">Nasdaq-100 fund · levels kept by the QUBE desk</span></h2>
+    <p class="lv-now" id="now-qqq">Last settled close <b class="lv-big dash-skeleton" data-draw="close-qqq" data-source="summary" data-field="last_close" data-where="ticker=QQQ">—</b> on <span class="dash-skeleton" data-draw="date-qqq" data-source="summary" data-field="last_date" data-where="ticker=QQQ">—</span> (<span class="lv-num dash-skeleton" data-draw="chg-qqq" data-source="summary" data-field="chg_pct" data-where="ticker=QQQ">—</span>% on the day). Tracked zone or gap it sits inside: <span class="lv-num dash-skeleton" data-draw="in-qqq" data-source="summary" data-field="inside" data-where="ticker=QQQ">—</span>. Nearest level above: <span class="lv-num dash-skeleton" data-draw="up-qqq" data-source="summary" data-field="next_above" data-where="ticker=QQQ">—</span>. Nearest level below: <span class="lv-num dash-skeleton" data-draw="dn-qqq" data-source="summary" data-field="next_below" data-where="ticker=QQQ">—</span>.</p>
+    <div class="lv-controls" role="group" aria-label="Chart window for QQQ">
+      <button type="button" class="lv-btn" data-for="qqq" data-range="126" aria-pressed="false">6 months</button>
+      <button type="button" class="lv-btn" data-for="qqq" data-range="252" aria-pressed="true">1 year</button>
+      <button type="button" class="lv-btn" data-for="qqq" data-range="505" aria-pressed="false">2 years</button>
+    </div>
+    <ul class="lv-legend" id="legend-qqq">
+      <li class="lv-li"><span class="lv-sw lv-sw-price"></span>Daily close</li>
+      <li class="lv-li"><span class="lv-sw lv-sw-zone"></span>Zone</li>
+      <li class="lv-li"><span class="lv-sw lv-sw-gap"></span>Gap</li>
+      <li class="lv-li"><span class="lv-sw lv-sw-hl"></span>High or low</li>
+      <li class="lv-li"><span class="lv-sw lv-sw-avg"></span>20, 50 and 200-day averages</li>
+      <li class="lv-li"><span class="lv-sw lv-sw-call"></span>Scored call</li>
+      <li class="lv-li"><span class="lv-sw lv-sw-event"></span>Dated desk work</li>
+    </ul>
+    <div class="lv-chart dash-skeleton" id="chart-qqq" data-draw="chart-qqq" data-source="prices_qqq levels_qqq calls events"></div>
+    <h3 class="lv-h3" id="h-table-qqq">Every QQQ level, highest first</h3>
+    <div class="lv-tablewrap">
+      <table class="lv-table" id="table-qqq" data-source="levels_qqq" data-row-key="id">
+        <thead><tr>
+          <th class="lv-th" data-field="level">Level</th>
+          <th class="lv-th" data-field="kind">Kind</th>
+          <th class="lv-th" data-field="position">Against the last close</th>
+          <th class="lv-th" data-field="dist_pct">Distance</th>
+          <th class="lv-th" data-field="why">Why the desk tracks it</th>
+          <th class="lv-th" data-field="status">Status</th>
+          <th class="lv-th" data-field="desk_note">Desk note</th>
+          <th class="lv-th" data-field="id">Ledger row</th>
+        </tr></thead>
+        <tbody data-draw="rows-qqq"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="lv-card" id="sec-kre">
+    <h2 class="lv-h2" id="h-kre">KRE<span class="lv-sub">Regional-bank fund · levels kept by the KREW desk</span></h2>
+    <p class="lv-now" id="now-kre">Last settled close <b class="lv-big dash-skeleton" data-draw="close-kre" data-source="summary" data-field="last_close" data-where="ticker=KRE">—</b> on <span class="dash-skeleton" data-draw="date-kre" data-source="summary" data-field="last_date" data-where="ticker=KRE">—</span> (<span class="lv-num dash-skeleton" data-draw="chg-kre" data-source="summary" data-field="chg_pct" data-where="ticker=KRE">—</span>% on the day). Tracked zone or gap it sits inside: <span class="lv-num dash-skeleton" data-draw="in-kre" data-source="summary" data-field="inside" data-where="ticker=KRE">—</span>. Nearest level above: <span class="lv-num dash-skeleton" data-draw="up-kre" data-source="summary" data-field="next_above" data-where="ticker=KRE">—</span>. Nearest level below: <span class="lv-num dash-skeleton" data-draw="dn-kre" data-source="summary" data-field="next_below" data-where="ticker=KRE">—</span>.</p>
+    <div class="lv-controls" role="group" aria-label="Chart window for KRE">
+      <button type="button" class="lv-btn" data-for="kre" data-range="126" aria-pressed="false">6 months</button>
+      <button type="button" class="lv-btn" data-for="kre" data-range="252" aria-pressed="true">1 year</button>
+      <button type="button" class="lv-btn" data-for="kre" data-range="505" aria-pressed="false">2 years</button>
+    </div>
+    <ul class="lv-legend" id="legend-kre">
+      <li class="lv-li"><span class="lv-sw lv-sw-price"></span>Daily close</li>
+      <li class="lv-li"><span class="lv-sw lv-sw-zone"></span>Zone</li>
+      <li class="lv-li"><span class="lv-sw lv-sw-hl"></span>High or low</li>
+      <li class="lv-li"><span class="lv-sw lv-sw-trend"></span>Trend line</li>
+      <li class="lv-li"><span class="lv-sw lv-sw-call"></span>Scored call</li>
+      <li class="lv-li"><span class="lv-sw lv-sw-event"></span>Dated desk work</li>
+    </ul>
+    <div class="lv-chart dash-skeleton" id="chart-kre" data-draw="chart-kre" data-source="prices_kre levels_kre calls events"></div>
+    <h3 class="lv-h3" id="h-table-kre">Every KRE level, highest first</h3>
+    <div class="lv-tablewrap">
+      <table class="lv-table" id="table-kre" data-source="levels_kre" data-row-key="id">
+        <thead><tr>
+          <th class="lv-th" data-field="level">Level</th>
+          <th class="lv-th" data-field="kind">Kind</th>
+          <th class="lv-th" data-field="position">Against the last close</th>
+          <th class="lv-th" data-field="dist_pct">Distance</th>
+          <th class="lv-th" data-field="why">Why the desk tracks it</th>
+          <th class="lv-th" data-field="status">Status</th>
+          <th class="lv-th" data-field="desk_note">Desk note</th>
+          <th class="lv-th" data-field="id">Ledger row</th>
+        </tr></thead>
+        <tbody data-draw="rows-kre"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="lv-card" id="sec-ahead">
+    <h2 class="lv-h2" id="h-ahead">Scored calls and dates ahead</h2>
+    <h3 class="lv-h3" id="h-calls">Scored calls the desks have registered</h3>
+    <div class="lv-tablewrap">
+      <table class="lv-table" id="table-calls" data-source="calls" data-row-key="id">
+        <thead><tr>
+          <th class="lv-th" data-field="id">Call</th>
+          <th class="lv-th" data-field="ticker">Fund</th>
+          <th class="lv-th" data-field="call">What was called</th>
+          <th class="lv-th" data-field="confidence">Odds given</th>
+          <th class="lv-th" data-field="resolve_by">Graded on</th>
+          <th class="lv-th" data-field="status">Status</th>
+        </tr></thead>
+        <tbody data-draw="rows-calls"></tbody>
+      </table>
+    </div>
+    <h3 class="lv-h3" id="h-events">Dated work each desk has on the calendar</h3>
+    <div class="lv-tablewrap">
+      <table class="lv-table" id="table-events" data-source="events" data-row-key="key">
+        <thead><tr>
+          <th class="lv-th" data-field="date">Date</th>
+          <th class="lv-th" data-field="ticker">Fund</th>
+          <th class="lv-th" data-field="what">What is due</th>
+          <th class="lv-th" data-field="desk">Desk</th>
+        </tr></thead>
+        <tbody data-draw="rows-events"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details class="lv-details" id="lv-how">
+    <summary>How to read the levels, and where they come from</summary>
+    <p class="lv-p"><b>Zone:</b> a band between two or more past turning points that sit close together. <b>Gap:</b> a price range the fund jumped over between one close and the next open. <b>High or low:</b> a single past closing extreme. <b>Average:</b> the mean close over the last 20, 50 or 200 sessions, recomputed to the last close shown. <b>Trend line:</b> a straight line through two past highs, read at the last close.</p>
+    <p class="lv-p"><b>Open, untested (drawn on past prices):</b> the desk marked the level with hindsight and price has not met it since, so it has no track record yet. <b>Tested: held</b> or <b>Tested: broke</b> is the desk's own grade once price meets the level, by the rule in its ledger.</p>
+    <p class="lv-p">Levels come from each desk's chart ledger (workbook/CHART_MARKS.tsv), scored calls from its predictions ledger, and dated work from the coordinator's calendar. One script, PROME/tools/levels_page.py, rebuilds the files; the page changes only when that script is run and its files are uploaded again.</p>
+  </details>
+
+  <p class="lv-foot" id="lv-foot">Files last built <span data-draw="built" data-source="summary" data-field="built" data-row="0">—</span>.</p>
+</div>
+
+<script>
+(function () {
+  const parse = d3.utcParse('%Y-%m-%d');
+  const fDay = d3.utcFormat('%b %-d, %Y');
+  const fShort = d3.utcFormat('%b %-d');
+  const fMonth = d3.utcFormat('%b');
+  const fYear = d3.utcFormat('%Y');
+  const DAY = 864e5;
+  window.lvRange = window.lvRange || {qqq: 252, kre: 252};
+
+  document.querySelectorAll('.lv-wrap').forEach((w) => {
+    (dash.colors || []).slice(0, 5).forEach((c, i) => w.style.setProperty('--lv-c' + i, c));
+  });
+
+  const rowsOf = (id) => { const d = dash.data(id); return d.status === 'ok' && Array.isArray(d.data) ? d.data : []; };
+  const el$ = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+
+  function stat(name, ticker, field, fmt) {
+    dash.draw(name, (el) => {
+      const d = dash.data('summary');
+      if (d.status === 'loading') return;
+      el.classList.remove('dash-skeleton');
+      const r = d.status === 'ok' ? (ticker ? d.data.find((x) => x.ticker === ticker) : d.data[0]) : null;
+      const v = r ? r[field] : null;
+      el.textContent = v == null || v === '' ? '—' : (fmt ? fmt(v) : v);
+    });
+  }
+
+  function table(name, id, cols, key, keep, fmt) {
+    dash.draw(name, (tb) => {
+      const d = dash.data(id);
+      if (d.status === 'loading') return;
+      if (d.status !== 'ok') {
+        const tr = el$('tr'); const td = el$('td', 'lv-td', d.status === 'error' ? 'This list did not load.' : '—');
+        td.colSpan = cols.length; tr.appendChild(td); tb.replaceChildren(tr); return;
+      }
+      const rows = d.data.filter(keep || (() => true));
+      if (!rows.length) {
+        const tr = el$('tr'); const td = el$('td', 'lv-td', 'Nothing registered.');
+        td.colSpan = cols.length; tr.appendChild(td); tb.replaceChildren(tr); return;
+      }
+      tb.replaceChildren(...rows.map((r) => {
+        const tr = el$('tr', r.position === 'inside' ? 'lv-row-inside' : '');
+        tr.setAttribute('data-key', r[key]);
+        cols.forEach((c) => tr.appendChild(el$('td', 'lv-td lv-td-' + c, fmt && fmt[c] ? fmt[c](r[c], r) : (r[c] == null ? '' : r[c]))));
+        return tr;
+      }));
+    });
+  }
+
+  function chart(el, t) {
+    const T = t.toUpperCase();
+    const P = dash.data('prices_' + t), L = dash.data('levels_' + t);
+    if (P.status === 'loading' || L.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    if (P.status !== 'ok' || L.status !== 'ok' || !P.data.length) {
+      const failed = P.status === 'error' || L.status === 'error';
+      el.replaceChildren(el$('p', 'lv-msg', failed ? 'The price or level file for ' + T + ' did not load, so this chart is not drawn.' : '—'));
+      return;
+    }
+    const num = (v) => (v == null || v === '' ? NaN : +v);
+    const px = P.data.map((r) => ({d: parse(r.date), c: num(r.close), a20: num(r.sma20), a50: num(r.sma50), a200: num(r.sma200)}))
+      .filter((r) => r.d && isFinite(r.c));
+    const vis = px.slice(-(window.lvRange[t] || 252));
+    const last = vis[vis.length - 1];
+    const calls = rowsOf('calls').filter((r) => r.ticker === T && r.status === 'OPEN' && isFinite(num(r.level)))
+      .map((r) => ({id: r.id, d: parse(r.resolve_by), v: num(r.level), side: r.side, conf: r.confidence})).filter((c) => c.d);
+    const events = rowsOf('events').filter((r) => r.ticker === T).map((r) => ({d: parse(r.date), what: r.what})).filter((e) => e.d);
+    const fut = d3.max([...calls.map((c) => c.d), ...events.map((e) => e.d)].filter((d) => d > last.d));
+    const xEnd = new Date(Math.min(+last.d + 62 * DAY, Math.max(+last.d + 6 * DAY, fut ? +fut + 4 * DAY : 0)));
+
+    let [lo, hi] = d3.extent(vis, (r) => r.c);
+    const levels = L.data.map((r) => ({id: r.id, kind: r.kind || '', lo: num(r.lo), hi: num(r.hi), level: r.level || '', why: r.why || '',
+      status: r.status || '', x1: r.line_x1 ? parse(r.line_x1) : null, y1: num(r.line_y1)})).filter((l) => isFinite(l.lo) && isFinite(l.hi));
+    const shown = levels.filter((l) => l.hi >= lo * 0.94 && l.lo <= hi * 1.04);
+    const off = levels.length - shown.length;
+    shown.forEach((l) => { lo = Math.min(lo, l.lo); hi = Math.max(hi, l.hi); });
+    calls.forEach((c) => { lo = Math.min(lo, c.v); hi = Math.max(hi, c.v); });
+    const pad = (hi - lo) * 0.04 || 1;
+
+    const W = el.clientWidth || 640;
+    const H = Math.round(Math.max(300, Math.min(470, W * 0.58)));
+    const svg = d3.create('svg').attr('class', 'lv-svg').attr('width', W).attr('height', H).attr('viewBox', '0 0 ' + W + ' ' + H)
+      .attr('role', 'img').attr('aria-label', T + ' daily closes through ' + fDay(last.d) + ' with ' + shown.length + ' tracked levels drawn as lines and bands');
+    const tip = el$('div', 'lv-tip'); tip.hidden = true;
+    const kids = [svg.node(), tip];
+    if (off > 0) kids.push(el$('p', 'lv-note', off + (off === 1 ? ' level is' : ' levels are') + ' too far from this window to draw; ' + (off === 1 ? 'it is' : 'they are') + ' in the table below.'));
+    el.replaceChildren(...kids);
+
+    const measure = (txt, cls) => {
+      const n = svg.append('text').attr('class', cls).text(txt); let w = 0;
+      try { w = n.node().getComputedTextLength(); } catch (e) { w = 0; }
+      n.remove(); return w || txt.length * 6.6;
+    };
+    const isAvg = (l) => /average$/.test(l.kind);
+    const labText = (l) => {
+      const v = l.level.replace(' to ', '–');
+      if (isAvg(l)) return parseInt(l.kind, 10) + 'd avg ' + v;
+      if (l.kind === 'trend line') return 'trend ' + v;
+      if (W < 520) return v;
+      return l.kind === 'zone' ? v : l.kind + ' ' + v;
+    };
+    const labels = shown.map((l) => ({l: l, text: labText(l)}));
+    calls.forEach((c) => { if (c.d <= xEnd) labels.push({l: {lo: c.v, hi: c.v, kind: 'call'}, text: c.id + ' call ' + c.v}); });
+    const mr = Math.ceil(d3.max(labels, (d) => measure(d.text, 'lv-lab')) || 0) + 16;
+    const mt = 12, mb = 26;
+    const y = d3.scaleLinear().domain([lo - pad, hi + pad]).range([H - mb, mt]);
+    const yTicks = y.ticks(6);
+    const ml = Math.ceil(d3.max(yTicks, (v) => measure(d3.format(',')(v), 'lv-lab')) || 24) + 10;
+    const x = d3.scaleUtc().domain([vis[0].d, xEnd]).range([ml, W - mr]);
+    const pw = Math.max(40, W - mr - ml);
+
+    svg.append('g').selectAll('line').data(yTicks).join('line').attr('class', 'lv-grid')
+      .attr('x1', ml).attr('x2', W - mr).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
+    svg.append('g').attr('class', 'lv-axis').attr('transform', 'translate(0,' + (H - mb) + ')')
+      .call(d3.axisBottom(x).ticks(Math.max(2, Math.floor(pw / 85))).tickSizeOuter(0)
+        .tickFormat((d) => (d.getUTCDate() !== 1 ? fShort(d) : d.getUTCMonth() === 0 ? fYear(d) : fMonth(d))));
+    const gy = svg.append('g').attr('class', 'lv-axis').attr('transform', 'translate(' + ml + ',0)')
+      .call(d3.axisLeft(y).tickValues(yTicks).tickFormat(d3.format(',')).tickSize(0).tickPadding(6));
+    gy.select('.domain').remove();
+
+    const clipId = 'lv-clip-' + t;
+    svg.append('clipPath').attr('id', clipId).append('rect').attr('x', ml).attr('y', mt).attr('width', pw).attr('height', H - mb - mt);
+    const g = svg.append('g').attr('clip-path', 'url(#' + clipId + ')');
+
+    shown.forEach((l) => {
+      const broke = /broke/i.test(l.status) ? ' lv-broke' : '';
+      if (l.kind === 'zone' || l.kind === 'gap') {
+        const h = Math.max(2.5, y(l.lo) - y(l.hi));
+        g.append('rect').attr('class', 'lv-' + l.kind + broke).attr('x', ml).attr('width', pw).attr('y', (y(l.lo) + y(l.hi)) / 2 - h / 2).attr('height', h);
+      } else if (l.kind === 'high' || l.kind === 'low') {
+        g.append('line').attr('class', 'lv-hl' + broke).attr('x1', ml).attr('x2', W - mr).attr('y1', y(l.lo)).attr('y2', y(l.lo));
+      } else if (l.kind === 'trend line' && l.x1 && isFinite(l.y1)) {
+        g.append('line').attr('class', 'lv-trend' + broke).attr('x1', x(l.x1)).attr('y1', y(l.y1)).attr('x2', x(last.d)).attr('y2', y(l.lo));
+      } else if (isAvg(l)) {
+        const k = 'a' + parseInt(l.kind, 10);
+        g.append('path').attr('class', 'lv-avg lv-avg' + parseInt(l.kind, 10))
+          .attr('d', d3.line().defined((r) => isFinite(r[k])).x((r) => x(r.d)).y((r) => y(r[k]))(vis));
+      }
+    });
+
+    g.append('line').attr('class', 'lv-today').attr('x1', x(last.d)).attr('x2', x(last.d)).attr('y1', mt).attr('y2', H - mb);
+    g.append('path').attr('class', 'lv-price').attr('d', d3.line().x((r) => x(r.d)).y((r) => y(r.c))(vis));
+    svg.append('circle').attr('class', 'lv-dot').attr('r', 3.2).attr('cx', x(last.d)).attr('cy', y(last.c));
+
+    calls.forEach((c) => {
+      if (c.d > xEnd) return;
+      const cx = x(c.d), cy = y(c.v);
+      g.append('line').attr('class', 'lv-callline').attr('x1', x(last.d)).attr('x2', cx).attr('y1', cy).attr('y2', cy);
+      svg.append('path').attr('class', 'lv-call').attr('transform', 'translate(' + cx + ',' + cy + ')').attr('d', d3.symbol(d3.symbolDiamond, 64)());
+    });
+    events.forEach((e) => {
+      if (e.d > xEnd || e.d < vis[0].d) return;
+      svg.append('path').attr('class', 'lv-event').attr('transform', 'translate(' + x(e.d) + ',' + (H - mb - 6) + ')').attr('d', d3.symbol(d3.symbolTriangle, 40)());
+    });
+
+    const items = labels.map((d) => ({l: d.l, text: d.text, y0: y((d.l.lo + d.l.hi) / 2)})).sort((a, b) => a.y0 - b.y0);
+    const gapPx = 13; let prev = -Infinity;
+    items.forEach((it) => { it.y = Math.max(it.y0, prev + gapPx, mt + 4); prev = it.y; });
+    let next = H - mb + 2 + gapPx;
+    for (let i = items.length - 1; i >= 0; i--) { items[i].y = Math.min(items[i].y, next - gapPx); next = items[i].y; }
+    const gl = svg.append('g');
+    items.forEach((it) => {
+      gl.append('path').attr('class', 'lv-lead').attr('d', 'M' + (W - mr) + ',' + it.y0 + 'L' + (W - mr + 7) + ',' + it.y);
+      gl.append('text').attr('class', 'lv-lab').attr('x', W - mr + 10).attr('y', it.y).attr('dy', '0.32em').text(it.text);
+    });
+
+    const bis = d3.bisector((r) => r.d).center;
+    const cross = svg.append('line').attr('class', 'lv-cross').attr('y1', mt).attr('y2', H - mb).style('display', 'none');
+    const hide = () => { tip.hidden = true; cross.style('display', 'none'); };
+    const move = (ev) => {
+      const pt = d3.pointer(ev, svg.node()), mx = pt[0], my = pt[1];
+      const dt = x.invert(mx), lines = [];
+      if (+dt <= +last.d + DAY / 2) {
+        const r = vis[bis(vis, dt)];
+        lines.push(fDay(r.d) + ' · close ' + r.c.toFixed(2));
+        cross.attr('x1', x(r.d)).attr('x2', x(r.d)).style('display', null);
+      } else {
+        cross.style('display', 'none');
+        events.filter((e) => Math.abs(x(e.d) - mx) < 10).forEach((e) => lines.push(fDay(e.d) + ' · ' + e.what));
+        calls.filter((c) => Math.abs(x(c.d) - mx) < 10).forEach((c) => lines.push(fDay(c.d) + ' · ' + c.id + ' is graded: close ' + c.side + ' ' + c.v + ' (' + c.conf + ')'));
+        if (!lines.length) lines.push(fDay(dt) + ' · after the last close');
+      }
+      shown.filter((l) => !isAvg(l) && l.kind !== 'trend line' && my >= y(l.hi) - 4 && my <= y(l.lo) + 4).slice(0, 3)
+        .forEach((l) => lines.push(l.level + ' (' + l.kind + ', ' + l.id + '): ' + l.why));
+      tip.replaceChildren(...lines.map((s, i) => el$('div', i ? 'lv-tip-l' : 'lv-tip-h', s)));
+      tip.hidden = false;
+      const tw = tip.offsetWidth || 220, th = tip.offsetHeight || 40;
+      tip.style.left = Math.max(0, Math.min(W - tw - 2, mx + 14)) + 'px';
+      tip.style.top = Math.max(0, Math.min(H - th - 2, my + 14)) + 'px';
+    };
+    svg.append('rect').attr('class', 'lv-ov').attr('x', ml).attr('y', mt).attr('width', pw).attr('height', H - mb - mt)
+      .on('pointermove', move).on('pointerdown', move).on('pointerleave', hide);
+  }
+
+  const pct = (v) => v + '%';
+  const day = (v) => { const d = parse(v); return d ? fDay(d) : v; };
+  const levelCols = ['level', 'kind', 'position', 'dist_pct', 'why', 'status', 'desk_note', 'id'];
+  ['qqq', 'kre'].forEach((t) => {
+    const T = t.toUpperCase();
+    stat('close-' + t, T, 'last_close');
+    stat('date-' + t, T, 'last_date', day);
+    stat('chg-' + t, T, 'chg_pct');
+    stat('in-' + t, T, 'inside');
+    stat('up-' + t, T, 'next_above');
+    stat('dn-' + t, T, 'next_below');
+    dash.draw('chart-' + t, (el) => chart(el, t));
+    table('rows-' + t, 'levels_' + t, levelCols, 'id', null, {dist_pct: pct});
+  });
+  stat('built', null, 'built');
+  table('rows-calls', 'calls', ['id', 'ticker', 'call', 'confidence', 'resolve_by', 'status'], 'id', null, {resolve_by: day});
+  table('rows-events', 'events', ['date', 'ticker', 'what', 'desk'], 'key', null, {date: day});
+
+  document.querySelectorAll('.lv-btn').forEach((b) => {
+    b.addEventListener('click', () => {
+      const t = b.getAttribute('data-for');
+      window.lvRange[t] = +b.getAttribute('data-range') || 252;
+      document.querySelectorAll('.lv-btn[data-for="' + t + '"]').forEach((o) => o.setAttribute('aria-pressed', o === b ? 'true' : 'false'));
+      dash.draw('chart-' + t);
+    });
+  });
+})();
+</script>
