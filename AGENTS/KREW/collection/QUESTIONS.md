@@ -12,6 +12,7 @@
 | Q6 | 2-year, curve, high-yield, dollar, small-cap value | per series (HY and IWN STABLE; 2-year REGIME-BOUND) | `studies/2026-12-02_SET2C/` |
 | Q7 | HENRY's KRE/QQQ signature re-run | READS THE SAME on criteria 1 and 2; **CHANGED on 3**: KRE–QQQ is now in the lockstep state that preceded the nine joint declines | `studies/2026-12-02_Q7_kre-qqq-rerun/` |
 | Q8 | KRE −3% on a market-holds, yields-down day | TESTED, NO EDGE (12/03) | `studies/2026-12-03_Q8/` |
+| Q9 | KRE put-volume spike on a down day | DEFINED 12/03 12:26 ET; run after the commit | `studies/2026-12-03_Q9/` |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
 
 **Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.
@@ -166,3 +167,16 @@
 **Outcomes per case, from the situation-day close:** KRE return at 5, 21 and 63 sessions; KRE minus SPY at 21 and 63; any close 5% or more further below within 21 sessions.
 **Pre-stated reading:** SPLIT is TESTED, INFORMATIVE if its 21-session median KRE return differs from MARKET's by 3 points or more AND from DRIFT's by 3 points or more AND SPLIT has at least 8 episodes; TESTED, NO EDGE if both differences are under 3 points with at least 8 episodes; otherwise TOO FEW TO SAY, with counts. Readings graded: 1. Everything else is descriptive.
 **Today:** 12/03 qualifies only if its settled close meets all three conditions (FRED's 12/03 DGS10 posts the next day). It is in no count.
+
+## Q9 — A KRE put-volume spike on a down day: what followed? (written 2026-12-03 12:26 ET (`date`), BEFORE any outcome is read; Will's word in KREW's window 12:26 ET, "yes go ahead")
+
+**Why now:** by 12:12 ET on 12/03 KRE's put volume was 185,515 contracts against calls of 21,545 (put/call 8.61), with KRE −2.1% intraday (OBS-KRW-039). The two-year median full day is 41,398 puts, at a put/call of 1.70.
+**Data:** OCC daily KRE option volume `options/history/kre_options_volume_daily.csv` (2024-12-02 to 2026-12-02, 502 sessions, primary; cleared quantity halved); KRE daily closes with dividends from `volatility/source/KRE_ohlc.csv` (Yahoo, to 12/02). The free OCC query reaches back only two years, so this is the whole sample.
+**Price situation:** KRE close-to-close return (dividends added back) −2.0% or worse.
+**Positioning state (the "relationship" half):** that day's put volume is 3.0 times or more its own trailing 60-session median, taken over the 60 sessions BEFORE that day. The first 60 sessions are warm-up and are not eligible.
+**Arms:** SPIKE = both conditions. DOWN-ONLY = KRE −2.0% or worse without the put condition. DRIFT = every eligible day.
+**Cases:** de-clustered within each arm: the first qualifying day, then none for 10 sessions. Windows must be complete to 12/02; a case without its full window is listed and not counted for that horizon.
+**Outcomes per case, from that day's close:** KRE return (with dividends) at 5, 10 and 21 sessions; whether any close within 21 sessions is 5% or more below that day's close.
+**Pre-stated reading (one reading graded):** SPIKE is TESTED, INFORMATIVE if its 21-session median return differs from DOWN-ONLY's by 3 points or more AND from DRIFT's by 3 points or more, with SPIKE at least 8 episodes; TESTED, NO EDGE if both differences are under 3 points with at least 8 episodes; otherwise TOO FEW TO SAY, with counts. Descriptive only: the 5- and 10-session readings, the further-5% frequency, and a sensitivity check at 2.0 and 4.0 times instead of 3.0.
+**Limits stated before the run:** two years, one regime; volume does not show who bought or sold, or whether positions opened or closed; Yahoo and OCC are two sources, but the options and price legs measure different things, so they do not validate each other.
+**Today:** 12/03 qualifies only on its settled close and OCC's posted 12/03 volume (evening). It is in no count.
