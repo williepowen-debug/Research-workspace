@@ -46,7 +46,7 @@ Reference closes, Fri 11/27 half session: KRE $70.35, SPY $728.32, IWM $273.79, 
 
 *9,804 B, verbatim + contiguous, crc32 `213aa875` → `archive/CALENDAR_july_2026-09-02.md`.* CPI 7/14 · CFG 7/16 · ZION 7/20 · WAL 7/21-22 · OZK 7/21 · EGBN 7/22 · monoline · HBAN 7/23 · the 4-name FL small-tier watch-card · the ~Aug 10-Q legs. **Grades are canon in `reports/`, never here.**
 
-*Historical notes rotated 2026-10-22 → `archive/CALENDAR_rotation_2026-10-22.md` BLOCKS C11 `90b0d5d7` · C12 `b6c2ab65`. Permanent facts kept: CMA is no longer a standalone KRE constituent (re-point to FITB; merger closed 2026-02-01); the CRMT 9/7 and CMA cutover outcomes were never asserted. *
+*Historical notes rotated 2026-10-22 → `archive/CALENDAR_rotation_2026-10-22.md` BLOCKS C11 `90b0d5d7` · C12 `b6c2ab65`. Permanent facts kept: CMA is no longer a standalone KRE constituent (merger into Fifth Third closed 2026-02-01; **FITB is NOT a KRE holding either**: State Street's 12/01/2026 file lists neither, WALTER SIG-W-20261202-046, 12/03; a CMA cohort line may re-point to FITB as a company, never as a KRE member); the CRMT 9/7 and CMA cutover outcomes were never asserted. *
 
 ---
 
