@@ -99,6 +99,10 @@ An agent that runs named staff/sub-agent personas accumulates a second file laye
 2. **Staff files inherit the byte discipline**: each declares its own budget beside the parent's (owner sets it, §8 procedure), or carries an explicit exemption WITH a reason on the file. "It's just the staff's memory" is how a 333 KB file happens.
 3. **Staff INSTRUCTION files carry a vintage stamp and a named re-check moment.** Nested sub-agent layers decay from the durable end (PAT-043): the live surfaces keep working while the instruction files quietly fossilize — so the instruction file, not the state file, is the one that needs the dated trigger.
 
+### 6d. INSTRUMENT DESK — a variant note *(added 2026-12-02; reference builds KREW (KRE) and QUBE (QQQ); read `upgrades/2026-12-02_KREW_QUBE_ARCHITECTURE_READ.md`)*
+
+A desk for one instrument sits between the research desks and TERRY: it holds no thesis, no gate and no book, so §§ 1 to 4 above do not apply to it as written. Build it with the research-desk program **in the charter from the first commit** (§ THE PROGRAM in either reference charter): an append-only marking ledger whose selection rule and marking test are written in its header before use, a relationship tracker, questions defined before their outcomes are read, the four pattern labels, and the per-session routine as a numbered charter step. Both reference desks received the program by packet eight hours after the build and ran one session with it in no boot read; a procedure delivered by mail is filed with the mail. Twin instrument desks take the same charter text in one batch; a fix sent to one goes to both.
+
 ## 7. STANDING DISCIPLINES (MARCO / NEXUS)
 
 - **Mechanism-vs-thermometer split** (MARCO): separate high-confidence *mechanism* from its confounded *readout*; the thesis survives a bad thermometer.

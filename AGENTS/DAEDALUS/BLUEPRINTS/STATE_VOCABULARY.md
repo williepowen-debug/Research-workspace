@@ -277,6 +277,13 @@ Report-side twin of CHECK_STANDARD §14; forward-only on NEW surfaces.
 | `sweeps/REGISTRY.tsv` status | `active / paused` | `REGISTRY.tsv` column comment |
 | gate verdicts (`daedalus_gate.py`) | `CLEAN · DUE · ADVISORY · BLOCKING · UNKNOWN · NOT-APPLICABLE · ENUMERATED · DECLARED` (+ `WITH-DEBT` roll-up) | `design/2026-09-17_DAEDALUS_GATE_SPEC.md` |
 
+**Instrument-desk ledgers (pointer rows, added 2026-12-02; same rule, local canon at each header, this class mints no meaning; desks KREW and QUBE):**
+
+| Register / surface | Enum | Canon location |
+|---|---|---|
+| `AGENTS/<DESK>/workbook/CHART_MARKS.tsv` Status | `OPEN` (with its hindsight note) · `TESTED-HELD` · `TESTED-BROKE` · `RETIRED` | that file's header, with the desk's dated marking test |
+| `AGENTS/<DESK>/STATUS.md` § Patterns forming, label | `SEEN` · `TESTED, NO EDGE` · `TESTED, INFORMATIVE` · `TOO FEW TO SAY` | the desk charter § THE PROGRAM |
+
 Why a pointer class: the charter (`CLAUDE.md` § OUTPUT RULES) requires canonical tokens in these cells, and until 2026-10-28 no class covered them, so the rule could not be followed as written (guard floor check, leg 3). The `CHECKS.tsv` header has owed this registration since 2026-08-03.
 
 ## Enforcement map (who reads these tokens)
