@@ -1,0 +1,24 @@
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: SHPG"}}}
+Failed to get ticker 'LBTYA/LBTYK' reason: Expecting value: line 1 column 1 (char 0)
+Failed to get ticker 'FOXA/FOX' reason: Expecting value: line 1 column 1 (char 0)
+names 93; missing from Yahoo (no window A price): 18 -> WLTW, ESRX, HOLX, QRTEA, SHPG, ANSS, SGEN, SPLK, MYL, NLOK, CTXS, LBTYA/LBTYK, FOXA/FOX, CERN, WBD, SPLK, SPLK, SGEN
+ group window  n  median_ret  share_up  median_vs_qqq  share_beat_qqq  sign_p               label
+   ADD      A 40        0.80     57.50           1.30           67.50    0.04 TESTED, INFORMATIVE
+   ADD      B 40       -0.04     50.00          -0.95           40.00    0.27     TESTED, NO EDGE
+REMOVE      A 35        0.85     57.14           0.27           51.43    1.00     TESTED, NO EDGE
+REMOVE      B 35        2.76     77.14           2.76           62.86    0.18     TESTED, NO EDGE
+Per year, median name-minus-QQQ (pp), window A / window B:
+        A_ex          B_ex       
+action   ADD REMOVE    ADD REMOVE
+year                             
+2018    1.24   4.44   1.76  -3.63
+2019    1.92  -0.69   0.57  -0.82
+2020    4.53   1.77  -3.42   1.79
+2021    2.99   3.70  -3.45   0.38
+2022   -0.61   2.72   1.14   4.07
+2023   -0.55  -0.99  -0.80   2.58
+2024    0.19  -3.60 -10.52   9.34
+2025   -0.49  -0.13   3.34   4.40
+QQQ over announcement -> eve (5 sessions): per year {2018: -8.39, 2019: 2.18, 2020: 2.72, 2021: -3.29, 2022: -2.76, 2023: 3.36, 2024: -2.24, 2025: 0.56}
+  median -0.84%, up 4 of 8; all 5-session windows since 2018: median 0.62%, up 59% (n=2026 overlapping)
+QQQ eve -> 10th session: median 0.96%, up 5 of 8

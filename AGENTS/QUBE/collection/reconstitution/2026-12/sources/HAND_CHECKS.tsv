@@ -1,0 +1,16 @@
+ticker	decision	value_basis	reason	source	checked
+ANT	RANK_IN	full value (screener shares x 11/30 close); weight on 3x float	IPO 2026-11-19 (Yahoo first trade); 7th trading day = 2026-11-30 = reference date and 15th trading day 2026-12-10 falls in December: methodology IPO rule adds it as part of the reconstitution; full value ranks inside the top 40 (Fast Entry)	methodology_NDX.txt lines 156-193; TechRepublic and Fox Business 2026-11-19 (980M shares at $83, 13.24B outstanding per one site's arithmetic)	2026-12-03
+SKHY	RERANK_ADR_VALUE	177.9M ADS (planned offering, 10 ADS per share, 2.5% of shares) x 11/30 close	Non-Primary ADR (SK hynix's primary listing is Korea): ranked on listed ADS value only; final ADS count not found	Korea Times 2026-07-01; Seoul Economic Daily 2026-07-08	2026-12-03
+SNY	EXCLUDE_UNMEASURED	listed ADS value not measured	Non-Primary ADR (Paris primary); to rank in the top 75 the ADSs would need about half of Sanofi's equity: judged implausible, not measured	methodology ADR definitions	2026-12-03
+NTES	EXCLUDE_UNMEASURED	listed ADS value not measured	Hong Kong-listed shares: Nasdaq removed NetEase in Dec 2022 at a full value far above that year's line, consistent with ADS-only counting; inferred, not measured	ndx_recon_history.tsv (2022 REMOVE NTES)	2026-12-03
+JD	EXCLUDE_UNMEASURED	listed ADS value not measured	as NTES; Nasdaq removed JD in Dec 2023	ndx_recon_history.tsv (2023 REMOVE JD)	2026-12-03
+ONC	EXCLUDE_UNMEASURED	listed ADS value not measured	BeOne shares also listed in Hong Kong and Shanghai: as NTES	methodology ADR definitions	2026-12-03
+ARGX	ON_THE_LINE	listed ADS value not measured	Non-Primary ADR (Euronext Brussels primary); full value ranks 73; its ADS share of equity is unknown, so it cannot be placed	methodology ADR definitions	2026-12-03
+GMAB	EXCLUDE_UNMEASURED	listed ADS value not measured	Non-Primary ADR (Copenhagen primary); full value already outside the top 100	methodology ADR definitions	2026-12-03
+ERIC	EXCLUDE_UNMEASURED	listed ADS value not measured	Non-Primary ADR (Stockholm primary); full value outside the top 100	methodology ADR definitions	2026-12-03
+VOD	EXCLUDE_UNMEASURED	listed ADS value not measured	Non-Primary ADR (London primary); full value outside the top 100	methodology ADR definitions	2026-12-03
+RYAAY	EXCLUDE_UNMEASURED	listed ADS value not measured	Non-Primary ADR (Dublin primary); full value outside the top 100	methodology ADR definitions	2026-12-03
+GM	RANK_IN	full value	moved from NYSE to Nasdaq 2026-11-17 (before the reference date); NYSE counts toward seasoning; GM says the move makes it eligible	GM 8-K (sec.gov 000119312526432602); Fox Business	2026-12-03
+HLT	RANK_IN	full value	moved to Nasdaq 2026-11-05 per a secondary report (GMAuthority citing Fortune); Yahoo shows NasdaqGS 2026-12-03; NYSE counts toward seasoning	gmauthority.com 2026-11; Yahoo metadata	2026-12-03
+KMB	RANK_IN	full value	Nasdaq listing shown by Nasdaq's screener and Yahoo (NasdaqGS) on 2026-12-03; transfer date NOT found: if it moved after 11/30 it is ineligible this year	Yahoo metadata; screener	2026-12-03
+SNDK	RANK_IN_SCREENER_VALUE	screener value at the 12/02 price (Yahoo daily bars stop at 11/19)	member; value about $115B is far inside the top 75 either way	screener 2026-12-03 09:17	2026-12-03

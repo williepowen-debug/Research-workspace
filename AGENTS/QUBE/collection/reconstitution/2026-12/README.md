@@ -35,3 +35,67 @@
 - **Freeze:** the predicted list is committed before 2026-12-11 16:00 ET; the commit is the receipt.
 - **Grade 1, Fri 2026-12-11 after the close:** against Nasdaq's announcement. Count: additions predicted and announced, predicted and not announced, announced and not predicted; the same for removals. ON THE LINE names are graded separately and not counted as hits or misses.
 - **Grade 2, Tue 2026-12-22:** against the post-effective holdings (Invesco's QQQ holdings file dated 12/21 or 12/22) and Nasdaq's constituent list, to catch any change between announcement and effective date.
+
+---
+
+## RESULTS (built 2026-12-03 09:19–09:26 ET; rules above committed first in 430c342928)
+
+**Runs:** `scripts/pull.py` 09:17 ET (Nasdaq screener 4,279 securities; Nasdaq-100 list, 101 securities / 100 companies, dated Dec 2, 2026) · `scripts/build.py` 09:22 ET → `out/ranking_all.csv`, `out/build_run.txt` · `scripts/select.py` 09:23 ET → `out/ranking_selected.csv`, `out/predicted_additions.csv`, `out/predicted_removals.csv`, `out/select_run.txt` · `scripts/past.py` → `out/past_reconstitutions.csv`, `out/past_run.txt`. Hand decisions: `sources/HAND_CHECKS.tsv` (15 rows, each with its reason and source). Past lists: `sources/ndx_recon_history_2018-2025.tsv` (Nasdaq's own releases on nasdaq.com, collected by a QUBE-spawned helper; ir.nasdaq.com and globenewswire.com both returned 403 to it and were not retried).
+
+### 🧊 FROZEN PREDICTION (frozen at this commit, before the Fri 2026-12-11 announcement)
+
+| Prediction | Company | Rank at 11/30 | Full value 11/30 | Margin from its line | Why |
+|---|---|---|---|---|---|
+| **ADD** | Anthropic (ANT) | 10 | $1,407B | far inside the top 75 | IPO 11/19; 7th trading day = 11/30, the reference date: the IPO rule adds it at the reconstitution |
+| **ADD** | Hilton (HLT) | 59 | $82.1B | +47% over rank 75 | moved to Nasdaq 11/05 (secondary report) |
+| **ADD** | General Motors (GM) | 66 | $71.2B | +27% over rank 75 | moved to Nasdaq 11/17 (GM 8-K) |
+| **ADD** ⚠️ | Kimberly-Clark (KMB) | 69 | $66.2B | +18% over rank 75 | listed on Nasdaq now; transfer date NOT found: if after 11/30, not eligible this year |
+| **REMOVE** | Alnylam (ALNY) | 149 | $21.8B | −22% under rank 125 | outside the 125 retention band |
+| **REMOVE** | CoreWeave (CRWV) | 129 | $26.7B | −4.1% under rank 125 | outside the band, and two members rank ahead of it for any freed slot |
+| **REMOVE** | Nebius (NBIS) | 124 | $27.9B | inside rank 125 by 0.4%, but no slot left | the eight retained members 101–125 fill the index first |
+| **REMOVE**, ON THE LINE | Copart (CPRT) | 120 | $29.6B | 0.8% behind Axon for the last slot | rank order inside the 101–125 band |
+| STAY, ON THE LINE | Axon (AXON) | 119 | $29.8B | 0.8% ahead of Copart | the 100th company selected |
+| ON THE LINE (not graded) | argenx (ARGX) | 73 on full value | $61.9B full | listed-ADS value unknown | Non-Primary ADR: if Nasdaq's ADS count puts it in the top 75 it is added and Axon goes |
+| ON THE LINE (not graded) | Medline (MDLN) | 76 | $52.9B | 5.4% under rank 75 | enters if any company above it drops out (KMB ineligible, for one) |
+
+**What would move the list:** (1) KMB ineligible → MDLN in at rank 75; (2) argenx counted in the top 75 → AXON out; (3) any of the eight members retained in the 101–125 band (GEHC, TER, ODFL, RKLB, MCHP, MSTR, DXCM, AXON) failing the "top 100 last time or added since" leg, which QUBE could not check → CPRT, then NBIS, keep their seats first. Cross-check (secondary, not independent of the rules): IBD's 11/30 projection also had CoreWeave leaving (OBS-QUB-022).
+
+**Not added, by hand:** SK hynix ADS (SKHY) ranks on listed ADS only: 177.9M ADSs planned (2.5% of the company) at the 11/30 close is about $23B, well under the line (planned count; the final count was not found). Sanofi, NetEase, JD, BeOne: Non-Primary ADR value not measured, judged under the line (NetEase and JD were removed in 2022 and 2023 at full values far above those years' lines). Financials excluded on Nasdaq's screener sector (CME, Robinhood, Nasdaq Inc., Interactive Brokers and others; ICB not checked one by one); Equinix and other REITs excluded.
+
+### Weights and index-fund flow (⚠️ proxies)
+
+Weight per $1B of value: 0.0047 percentage points (median of 88 uncapped full-float members' drift-estimated weights over their value; quartiles 0.0045–0.0047). Index money counted: QQQ $463.8B + QQQM $106.0B = $569.9B (Yahoo `totalAssets`, read 2026-12-03 09:23 ET): a floor, other trackers exist.
+
+| Company | Value used for weight | Entry / exit weight | Index buying (+) / selling (−) | 20-session average dollar volume to 11/30 | Days of volume |
+|---|---|---|---|---|---|
+| Anthropic | $313B (3x the 980M IPO shares; greenshoe excluded) | about 1.46% | +$8.3B | $35.0B (9 sessions since the IPO) | 0.24 |
+| Hilton | $82.1B | about 0.38% | +$2.2B | $0.65B | 3.4 |
+| General Motors | $71.2B | about 0.33% | +$1.9B | $0.54B | 3.5 |
+| Kimberly-Clark | $66.2B | about 0.31% | +$1.8B | $0.85B | 2.1 |
+| Copart | — | 0.13% now | −$0.75B | $0.34B | 2.2 |
+| Alnylam | — | 0.10% now | −$0.59B | $0.46B | 1.3 |
+| Nebius | — | 0.12% now | −$0.66B | $3.85B | 0.17 |
+| CoreWeave | — | 0.11% now | −$0.62B | $3.60B | 0.17 |
+
+⚠️ Anthropic's index share count depends on the float Nasdaq uses: with the 147M greenshoe it is about 1.68%; a larger free float raises it. Its "days of volume" uses only nine post-IPO sessions of very heavy trading.
+
+**Does the capping rule bind this year? YES, on the proxy.** Apple, Nvidia, Microsoft and Amazon alone are 38.10% of the selected 100's full value ($39.99T), 39.17% with Anthropic at 3x float; any fifth security (an Alphabet class or SpaceX, each about 4–5%) takes the five largest past 40%, so the five largest are cut to 38.5% and every other security is capped at the lesser of 4.4% or the fifth-largest. The modified total is smaller than the full total (SpaceX and Anthropic low float, Alphabet's unlisted class B), which makes the cap bind harder, not less. The company-level 24% trigger is far away (Apple about 13% of full value).
+
+### Past December reconstitutions, 2018–2025 (Nasdaq's announced lists; Yahoo adjusted closes; one vendor)
+
+93 names announced (46 additions, 47 removals, including the 2023 Take-Two/Seagen update); **18 not on Yahoo** (mostly acquired since: Shire, Express Scripts, Seagen, Splunk x3, Cerner, Citrix, Ansys and others) and left out, so the sample leans toward survivors. Window A: announcement close to the close before the effective open (5 sessions). Window B: that close to the 10th session from the effective date.
+
+| Group | Window | n | Median return | Up | Median vs QQQ (pp) | Beat QQQ | Sign test p | Label (pre-stated rule) |
+|---|---|---|---|---|---|---|---|---|
+| Additions | A | 40 | +0.80% | 57.5% | +1.30 | 67.5% | 0.04 | TESTED, INFORMATIVE ⚠️ |
+| Additions | B | 40 | −0.04% | 50.0% | −0.95 | 40.0% | 0.27 | TESTED, NO EDGE |
+| Removals | A | 35 | +0.85% | 57.1% | +0.27 | 51.4% | 1.00 | TESTED, NO EDGE |
+| Removals | B | 35 | +2.76% | 77.1% | +2.76 | 62.9% | 0.18 | TESTED, NO EDGE |
+
+⚠️ **Four readings were tested; the one INFORMATIVE label does not survive a correction for four** (p 0.04 x 4 = 0.16). It is also old: the additions' median beat over window A was +1.24, +1.92, +4.53, +2.99 pp in 2018–2021 and −0.61, −0.55, +0.19, −0.49 pp in 2022–2025. The rules make most additions predictable weeks ahead, so any premium can be paid before the announcement. Removals bounced after the effective date in 2022–2025 (+4.07, +2.58, +9.34, +4.40 pp), n = 35 overall, NO EDGE by the rule.
+
+**QQQ itself:** from announcement to the eve of the effective date (5 sessions) QQQ's median was −0.84%, up in 4 of 8 years, against a median of +0.62% (59% up) for all 5-session windows since 2018. With 8 readings: **TOO FEW TO SAY.** Ten sessions after: median +0.96%, up 5 of 8.
+
+### Grading (registered in the delivery to PROME)
+- **Grade 1, Fri 2026-12-11 after the close:** the frozen table against Nasdaq's announcement (4 ADD, 4 REMOVE graded; ON THE LINE rows reported, not counted; Axon/Copart graded as a pair).
+- **Grade 2, Tue 2026-12-22:** against Nasdaq's constituent list and Invesco's QQQ holdings after the 12/21 open.

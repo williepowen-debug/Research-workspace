@@ -1,0 +1,84 @@
+run 2026-12-03 09:23 ET; eligible ranked 186; selected 100
+line values at 11/30: rank 100 $37.8B; rank 125 $27.8B; smallest selected $29.8B
+AUM {'QQQ': 463833595904, 'QQQM': 106027843584} -> $569.9B (QQQ+QQQM, Yahoo totalAssets, read now)
+weight per $1B of value (median of 88 uncapped members): 0.0047 pct (IQR 0.0045-0.0047)
+
+PREDICTED ADDITIONS
+ rank tickers  value  mod_value     step  margin_vs_smallest_selected_pct  w_entry_pct w_entry_range  index_buy_bn  dv20  days_of_dv20
+   10     ANT 1407.2      313.0 1 top 75                          4615.63         1.46     1.42-1.48          8.32 34.95          0.24
+   59     HLT   82.1       82.1 1 top 75                           175.02         0.38     0.37-0.39          2.18  0.65          3.38
+   66      GM   71.2       71.2 1 top 75                           138.66         0.33     0.32-0.34          1.89  0.54          3.48
+   69     KMB   66.2       66.2 1 top 75                           121.68         0.31     0.30-0.31          1.76  0.85          2.07
+
+PREDICTED REMOVALS
+ rank tickers  value decision  margin_vs_rank125_pct  w_exit_pct  index_sell_bn  dv20  days_of_dv20
+  120    CPRT   29.6                            6.43        0.13           0.75  0.34          2.23
+  124    NBIS   27.9                            0.41        0.12           0.66  3.85          0.17
+  129    CRWV   26.7                           -4.09        0.11           0.62  3.60          0.17
+  149    ALNY   21.8                          -21.67        0.10           0.59  0.46          1.28
+
+SELECTED AT THE BOTTOM / NEXT IN LINE
+ rank  tickers  value  member  selected                                         step  margin_vs_smallest_selected_pct  margin_vs_rank125_pct
+   70     NXPI   65.0    True      True                                     1 top 75                            117.7                  133.6
+   71     MPWR   64.2    True      True                                     1 top 75                            115.0                  130.8
+   72     DDOG   61.7    True      True                                     1 top 75                            106.7                  121.8
+   73     FAST   60.6    True      True                                     1 top 75                            103.2                  118.1
+   74     PCAR   56.6    True      True                                     1 top 75                             89.8                  103.6
+   75     IDXX   55.9    True      True                                     1 top 75                             87.2                  100.9
+   76     MDLN   52.9   False     False                                                                          77.4                   90.3
+   77     HONA   52.2    True      True                              2 member 76-100                             75.0                   87.8
+   78      XEL   51.9    True      True                              2 member 76-100                             73.8                   86.5
+   79     CCEP   51.1    True      True                              2 member 76-100                             71.2                   83.7
+   80     FANG   51.1    True      True                              2 member 76-100                             71.1                   83.6
+   81     ADSK   50.2    True      True                              2 member 76-100                             68.4                   80.7
+   82     LITE   50.0    True      True                              2 member 76-100                             67.4                   79.6
+   83     PYPL   49.1    True      True                              2 member 76-100                             64.7                   76.7
+   84      KDP   48.7    True      True                              2 member 76-100                             63.2                   75.1
+   85     EBAY   48.0   False     False                                                                          60.9                   72.7
+   86      ROP   47.7    True      True                              2 member 76-100                             60.0                   71.7
+   87      BKR   47.6    True      True                              2 member 76-100                             59.4                   71.0
+   88      EXC   47.5    True      True                              2 member 76-100                             59.3                   70.9
+   89      TRI   46.7    True      True                              2 member 76-100                             56.6                   68.0
+   90     NTRA   46.4   False     False                                                                          55.5                   66.9
+   91     TTWO   44.5    True      True                              2 member 76-100                             49.1                   60.0
+   92      FER   43.9    True      True                              2 member 76-100                             47.2                   58.0
+   93       ZS   42.7   False     False                                                                          43.3                   53.7
+   94     WDAY   42.3    True      True                              2 member 76-100                             41.6                   52.0
+   95     PAYX   41.0    True      True                              2 member 76-100                             37.5                   47.6
+   96     RPRX   39.9   False     False                                                                          33.6                   43.4
+   97     RVMD   38.8   False     False                                                                          30.0                   39.5
+   98     BIIB   38.6   False     False                                                                          29.2                   38.7
+   99     ALAB   38.3    True      True                              2 member 76-100                             28.4                   37.8
+  100     OKTA   37.8   False     False                                                                          26.7                   35.9
+  101     GEHC   37.6    True      True 3 member 101-125 (prior-top-100 leg ASSUMED)                             26.1                   35.3
+  102     INSM   37.4   False     False                                                                          25.4                   34.5
+  103      TER   36.9    True      True 3 member 101-125 (prior-top-100 leg ASSUMED)                             23.8                   32.8
+  104     TEAM   36.5   False     False                                                                          22.4                   31.3
+  105     ODFL   36.2    True      True 3 member 101-125 (prior-top-100 leg ASSUMED)                             21.4                   30.3
+  106 FOX FOXA   35.8   False     False                                                                          19.9                   28.7
+  107      UAL   34.7   False     False                                                                          16.3                   24.8
+  108     RKLB   34.3    True      True 3 member 101-125 (prior-top-100 leg ASSUMED)                             14.9                   23.3
+  109     MCHP   33.7    True      True 3 member 101-125 (prior-top-100 leg ASSUMED)                             13.0                   21.2
+  110     MSTR   33.6    True      True 3 member 101-125 (prior-top-100 leg ASSUMED)                             12.6                   20.8
+  111     NTAP   33.1   False     False                                                                          10.8                   18.9
+  112     ESLT   32.6   False     False                                                                           9.1                   17.1
+  113     ROIV   32.3   False     False                                                                           8.2                   16.1
+  114     ILMN   32.2   False     False                                                                           7.9                   15.8
+  115     STLD   31.2   False     False                                                                           4.6                   12.2
+  116     FISV   31.2   False     False                                                                           4.5                   12.1
+  117     DXCM   30.8    True      True 3 member 101-125 (prior-top-100 leg ASSUMED)                              3.1                   10.7
+  118      BSP   29.9   False     False                                                                           0.3                    7.7
+  119     AXON   29.8    True      True 3 member 101-125 (prior-top-100 leg ASSUMED)                              0.0                    7.3
+  120     CPRT   29.6    True     False                                                                          -0.8                    6.4
+  121     EXPE   29.5   False     False                                                                          -1.2                    6.0
+  122     VRSN   29.0   False     False                                                                          -2.8                    4.3
+  123     CTSH   28.3   False     False                                                                          -5.0                    1.9
+  124     NBIS   27.9    True     False                                                                          -6.4                    0.4
+  125     FLEX   27.8   False     False                                                                          -6.8                    0.0
+  126     ULTA   27.8   False     False                                                                          -6.9                   -0.1
+  127     DLTR   27.4   False     False                                                                          -8.2                   -1.5
+  128     ECHO   26.7   False     False                                                                         -10.4                   -3.8
+  129     CRWV   26.7    True     False                                                                         -10.6                   -4.1
+  130      SYM   26.6   False     False                                                                         -10.9                   -4.4
+
+CAP TEST: AAPL+NVDA+MSFT+AMZN = 38.10% of the selected full-value total ($39.99T); 39.17% with Anthropic at 3x float ($38.90T). Five largest >= 40% binds the 38.5% cut.
