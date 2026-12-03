@@ -8,6 +8,10 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-12-02 (19:05 ET) — TIMELINE addendum (v1.7 unchanged)
+
+Old view: whether a December rise lifts the yen was an open question (DEEPER_OPTIONS #2). New view: no, not beyond the day, on three priced rises followed by a weaker yen and a 2Y gap 52bp wider over the year. No threshold or prediction change.
+
 ## 2026-12-02 (17:53 ET) — TIMELINE addendum + PREDICTIONS (v1.7 unchanged)
 
 Old view: paths to 12/18 70 / 15 / 15, December unscored. New view: 75 / 10 / 15 on the 2026 intervention playbook (operations need a short-yen crowd and a reason beside the level; neither present); SAM-43 registered at 85% (BOJ hike above 1.25% by 12/31 JST). Fiscal line corrected: the food-tax bill passed the Lower House 11/6. No threshold or thesis change.
