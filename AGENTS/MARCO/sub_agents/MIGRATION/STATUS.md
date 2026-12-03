@@ -38,7 +38,7 @@ The COVID-era migration boom is **explicitly reversing**. Three domestic pattern
 
 **SDL-01 geographic concentration (Banxico reverse-map, 2024→2025):** MARCO's `tools/banxico_reverse.py` takes Banxico's Mexican-state-destination data and applies MPI/Wilson Center corridor ratios to estimate US state-of-origin flows. Top decliners: Arizona -6.1%, Texas -5.8% ($659M absolute), Michigan -5.6%. Next cluster: CO/MN/GA/WI/IN/FL -4.7 to -5.4%. California LEAST impacted (-3.5%) despite largest base ($797M absolute) — because CA's Mexican-state composition (Oaxaca/Guerrero/Yucatán indigenous flows) is flat-to-positive YoY, while Edomex/CDMX/Sinaloa/Sonora (which over-index TX/AZ/Midwest) are collapsing -14 to -20%. Full methodology: `domain/sources/SDL/BANXICO_STATE_REVERSE.md`.
 
-**EMG-01 watch status:** WSJ "1930s levels" headline PARTIALLY SUPPORTED (net-migration angle supported; citizen-exodus angle hyperbole). Upgrade triggers: 3+ quarters IRS Federal Register >1,500 AND Canada IRCC US-PR >500/mo sustained. Full validation: `domain/sources/EMG/EMG_WSJ_VALIDATION.md`, `EMG_DATA_STREAMS.md`.
+**EMG-01 watch status:** WSJ "1930s levels" headline PARTIALLY SUPPORTED (net-migration angle supported; citizen-exodus angle hyperbole). Upgrade trigger: 3+ quarters IRS Federal Register >1,500 (the Canada IRCC US-PR >500/mo leg was RETIRED 2026-12-03, Will WQ-800 A; context only). Full validation: `domain/sources/EMG/EMG_WSJ_VALIDATION.md`, `EMG_DATA_STREAMS.md`.
 
 ---
 

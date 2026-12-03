@@ -34,8 +34,7 @@
 - 12/30: AEWR IFR.
 - **~2027-01-04: Banxico November + MAR-28 revision watch.**
 - 2027-03-12: SFB/DAB read.
-- Will's answers on the four WILL_NEEDS items (STATUS UNRESOLVED): EMG ELEVATED re-base · Canada >500/mo leg · T-100 FJE Canada→FL adoption · owner-exit series adoption.
-- Charter lines are still HELD for Will's own word in a MARCO window (WQ-712/719, WQ-678 A14/A15; WILL_QUEUE 773).
+- ✅ 12/03 s47 (interim, before closeout): WQ-800 A encoded (EMG-01 now NORMAL on the >6,705 line; Canada leg retired; T-100 Canada→FL docketed 2027-02-11; owner-exit not adopted) · WQ-773 charter lines applied + step 12 routing fixed (Will's word in this window) · NEXUS_BRIEF still says "EMG-01 ELEVATED": REWRITE it at closeout (a threshold changed) · CORAL 12/02 reply still in top-level inbox (info; condo slice 441→540).
 - PREDICTIONS archive pass: move MAR-11, MAR-28 and MAR-30 to the resolved set.
 
 ## OPEN THREADS

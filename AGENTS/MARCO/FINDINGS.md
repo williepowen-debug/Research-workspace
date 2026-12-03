@@ -41,7 +41,7 @@ Historical model tool, retired as a spatial identification test: `tools/banxico_
 | `EMG_WSJ_VALIDATION.md` | WSJ "1930s levels" claim validation. Net-migration angle supported; citizen-exodus angle hyperbole. |
 | `EMG_DATA_STREAMS.md` | Data stream scoping: IRS Federal Register quarterly expatriation lists, Canada IRCC US-PR stats, Portugal AIMA. Recommended watch sources. |
 
-**Upgrade trigger:** 3+ quarters IRS Federal Register >1,500 AND Canada IRCC US PRs >500/mo sustained.
+**Upgrade trigger:** 3+ quarters IRS Federal Register >1,500. *(The Canada IRCC US-PR >500/mo leg was RETIRED 2026-12-03 on Will's WQ-800 A: it held every year 2015–2025, so it could not discriminate; context only. EMG-01 ELEVATED re-based the same day to >6,705/yr — `VX-MARCO-EMG-01`.)*
 
 ---
 

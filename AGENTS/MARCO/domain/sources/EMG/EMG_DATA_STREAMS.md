@@ -49,7 +49,7 @@
 | Cadence | Monthly (CSV/XLSX, updated monthly) |
 | Lag | ~6-8 weeks. Coverage through Jan 2026 as of April 2026 |
 | Reliability | HIGH — official government administrative data, values 0-5 suppressed for privacy |
-| Signal strength | Monthly count of US citizens granted Canadian PR status, by program stream. Quantifies the largest single receiving country for American emigrants. Threshold: >500 US-citizen PRs/month = sustained structural inflow |
+| Signal strength | Monthly count of US citizens granted Canadian PR status, by program stream. Quantifies the largest single receiving country for American emigrants. CONTEXT ONLY since 2026-12-03 (Will WQ-800 A): the former >500 US-citizen PRs/month threshold was retired from the EMG upgrade trigger because it held every year 2015–2025 |
 | URL | https://open.canada.ca/data/en/dataset/f7e5498e-0ad8-4417-85c9-9b8aff9b9eda (Permanent Residents by Country of Citizenship) |
 | Effort | LOW-MEDIUM — CSV download, filter by "United States" citizenship, aggregate monthly |
 | Key caveats | PR landings ≠ applications; typically 12-24 month lag between application and landing. Still measures realized inflow, which is what matters for population displacement. Applications received dataset also available separately: https://open.canada.ca/data/en/dataset/9b34e712-513f-44e9-babf-9df4f7256550 |
@@ -203,7 +203,7 @@ See Source 5 above (OPI is the correct level of aggregation for this data; consu
 | Metric | Watch | Escalate to PROME |
 |--------|-------|-------------------|
 | Federal Register quarterly count | >1,000 | >1,500 (two consecutive quarters) |
-| Canada US-citizen PRs | >300/month | >500/month sustained |
+| Canada US-citizen PRs | context only | RETIRED 2026-12-03 (Will WQ-800 A; was >500/month sustained, met every year 2015–2025) |
 | Portugal US residents YoY | >25% | >40% OR absolute >30,000 |
 | Google Trends composite | >50 (4-week avg) | >70 sustained or spike >90 |
 | Spain NLV to US citizens | >1,500/yr | >3,000/yr |
