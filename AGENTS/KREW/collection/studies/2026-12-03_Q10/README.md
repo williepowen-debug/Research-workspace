@@ -8,3 +8,5 @@
 **Reading:** a break under the 60-session low has not told direction for the next month. KRE usually gets back above the broken line within a month (about 4 in 5), and often within a week (about 3 in 5). A further 10% fall within 3 months is common anyway (32% of all days; 41% after deep breaks, 18 of 44, not a reliable difference).
 **For 12/03 if it closes under 68.32:** the broken level is $68.32 (11/20). A further 10% from about $66.8 is about $60.1, near `REG-T-01` (REGINALD's). The 11/20 break is a HOLDOUT episode (MARKET-WIDE): it closed above 68.54 within 5 sessions.
 **Running count:** Q9, Q10 A, Q10 B, Q11 and Q12 were graded today; none passed.
+
+**12/03 settled close (added 2026-12-03 16:3x ET, KREW close routine):** close 67.02 under the prior 60-session low 68.32: 12/03 is a BREAK day by the rule (distance back 1.94%). It is in no count.

@@ -1,35 +1,36 @@
 # KRE — instrument view for TERRY
 
-**View dated 2026-12-02 21:14 ET (`date`), KREW's first session; facts added 21:29 ET from tranche A, direction, horizon, levels and invalidation unchanged.** Evidence: `collection/refresh_2026-12-02/README.md`, `collection/DATA_MAP.md`; reasoning: `STATUS.md` § Current judgment.
+**View dated 2026-12-03 16:32 ET (`date`), rewritten after the 12/03 close: the change condition set 12/02 was met (a close under $68.32 with KRE lagging KBWB).** Prior view: `git log -p -- AGENTS/KREW/INSTRUMENT_VIEW.md`. Reasoning: `STATUS.md` § Current judgment.
 
-**Page line (UNSCORED, dated 2026-12-02):** KRE in about $65–72 through 12/31, trading rates first; 30% a close under $65, 5% under $60. Under review at the 12/03 close.
+**Page line (UNSCORED, dated 2026-12-03):** KRE broke its $68.32 support on a fear shock, not rates. Odds through 12/31: a close under $65 about 50%, under $60 about 8%, back at or above $68.32 about 60%.
 
-**What the evidence implies for KRE:** no directional edge beyond the base rate. KRE is trading as ordinary bank beta again (KRE–KBWB 21-session correlation 0.906 to 12/01, from 0.672 to 10/30), rates first: since 10/30 it lags SPY on days the 10Y rises. It sits at the bottom of its post-June range. A rates-led break is the main way down; the 11/13–11/24 share-count round trip is not, on its own, a directional signal.
+**What the evidence implies for KRE:** still no directional edge beyond the base rate, but the base rate moved down with the price. The 12/03 close was $67.02 (−2.09%; KBWB −1.64%, SPY +0.04%, 10Y about flat). No bank, credit or funding event (REGINALD); bitcoin −12% and the 12/02 post-quantum alert (WALTER). 165 of 167 holdings fell. Record volume (47.4M shares, Yahoo; one-year high was 44.6M) and puts (about 293k, provisional). The tests on days like this showed no edge: Q8 (a −3% day with yields down), Q10 (a broken 60-session low) and Q15 (the broken line acts like any level at that distance). One tilt down: Q3, a further 5% NAV fall 70% of the time against 53% after a big share drop inside a 10% decline (fragile; reference NAV about $64.90 by about 2/23/2027).
 
-**Horizon:** through Thu 2026-12-31.
+**Horizon:** through Thu 2026-12-31 (19 sessions).
 
-**Odds (unscored, KREW's, base-rate driven):** a close under $65 at least once by 12/31, about 30%; a close under $60 by 12/31, about 5%. Basis: 20-session realized vol 19% (Yahoo, to 12/01); since 2012 a 5% drop at some close within 20 sessions occurred 34% of the time.
+**Odds basis:** since 2012, at some close within 19 sessions: a 3.0% fall 50% (48% at today's volatility); a 10.5% fall 8%; back up 1.9% 67% (62%). On 12/02 the odds were 30% under $65 and 5% under $60.
+
+**Payrolls Fri 12/04 (SET 6, descriptive):** on payroll days since 2022 a 10Y rise of 8 bp or more went with KRE beating SPY by a median +1.13 pts (16 days); a fall of 8 bp or more with KRE trailing by −0.43 (9). The adverse case is yields up with the S&P down (a real-rate reading; HENRY's rates-led break over about 5.10).
 
 **Levels that matter (descriptive; none is a gate or a trigger):**
 
 | Level | What | Date and basis | Frozen or tracked |
 |---|---|---|---|
-| $68.45 | last close | 12/02 regular-session close, Yahoo only | tracked |
-| $68.32 | lowest close since 6/03 | 11/20 regular-session close, Yahoo | tracked |
-| $70.92 / $71.12 | 50-day / 200-day average | 12/01 close (vendor, read 12/02; CM-KRW-009) | tracked |
-| $72.01 | collection's last price | 10/30 regular-session close, Yahoo | frozen |
-| $65 / $62 / $60 | HENRY's KRE bands, NOT FIRED | HENRY `STATUS.md` 12/02 16:39 ET | HENRY's |
-| $60 | `REG-T-01`, UN-FIRED | REGINALD `STATUS.md` 12/02 16:25 ET | REGINALD's |
-| 56.60M shares | official shares outstanding (43.80M low on 11/20) | State Street, 12/01 | tracked |
+| $67.02 | last close | 12/03 regular-session close, Yahoo | tracked |
+| $68.32–68.54 | support zone CM-KRW-002, TESTED-BROKE 12/03 (CM-KRW-011), now overhead | closes 10/14, 11/20, Yahoo | frozen |
+| $66.01 | 12/03 low | intraday, Yahoo | frozen |
+| $62.62 | 2026 low close (CM-KRW-005) | 3/18 close, Yahoo | frozen |
+| $70.80 / $71.09 | 50-day / 200-day average (20-day $70.68) | 12/03 close, KREW's routine (unadjusted Yahoo closes) | tracked |
+| $65 / $62 / $60 | HENRY's bands, NOT FIRED | HENRY 12/02 16:39 ET | HENRY's |
+| $60 | `REG-T-01`, UN-FIRED | REGINALD 12/02 16:25 ET | REGINALD's |
+| 58.45M | shares outstanding | State Street, 12/02 | tracked |
 
-Dealer positioning: **none published** (HENRY publishes no options-derived KRE levels; KREW computes none). Implied volatility: not read; VIOLET's.
+Dealer positioning: none published (HENRY's). Implied volatility: not read (VIOLET's).
 
-**What would invalidate the view:** KRE rising on yield-up days more than once (it stops trading rates first); the share count falling again together with price and KBWB, without refilling (an exit, not mechanics); the 21-session correlation back under 0.75 (the decoupling returns, and KRE is no longer plain bank beta).
+**What would invalidate the view:** a close back above $68.54 within 5 sessions (the break was noise; odds return toward 12/02). KRE rising on yield-up days more than once. The share count falling with price and KBWB, without refilling (an exit). The KRE–KBWB correlation under 0.75. A bank-specific event (REGINALD): that makes this a credit story, and these odds do not cover it.
 
-**What remains unknown:** who drove the 11/13–11/24 round trip; which names change at the 12/18 rebalance; the 11/28 short interest (FINRA, not yet published).
+**What remains unknown:** whether the crypto and encryption fear has a channel into banks; who opened the puts (OCC open-interest change tonight shows which lines); 12/03 shares outstanding; the 12/18 rebalance names.
 
-**Context added (tranche A, `collection/DATA_MAP.md`):** large five-session share drops have not told direction over KRE's full history (NAV next 21 sessions median +0.6%, up 51%, against +0.9%, 55% for all windows). Short interest 72.6M shares against 64.4M outstanding (112.7%, FINRA 11/13; 159.1% on 10/15, highest since 2017). Open interest is mostly puts (1.71M put against 0.47M call contracts, Yahoo, plain open interest). Dates ahead and what each has done to KRE before: `workbook/CALENDAR.tsv`. Since 10/24/2011, 17 of 29 swing declines that reached −12% went to −15% or deeper (this leg: $66.24), no time limit.
+**Inputs, named:** REGINALD 12/03 11:45 ET: no bank cause; `REG-T-01` UN-FIRED, $7.02 above at this close. HENRY 12/02: bands NOT FIRED.
 
-**Inputs, named:** REGINALD 12/02 16:25 ET: contained, working read; `REG-T-01` UN-FIRED, $8.45 above; KRE lagged SPY 4.15 pts over leg 8, unattributed. HENRY 12/02 16:39 ET: bands NOT FIRED; next test payrolls Fri 12/04, a 10Y over about 5.10 with S&P and equal weight down is the rates-led break HENRY carries at 10.
-
-**Boundary (REGINALD, 2026-12-02):** REGINALD's United Fidelity transmission tests T1 and T3 (`AGENTS/REGINALD/reports/2026-11-29_preopen-UF-legs/REPORT.md` §4) and its trigger `REG-T-01` use KRE as an instrument but are bank-transmission tests. They stay REGINALD's. A view on this page moves none of them unless REGINALD takes it in as evidence and says so.
+**Boundary:** REGINALD's T1, T3 and `REG-T-01` use KRE but are bank-transmission tests and stay REGINALD's; this page moves none of them.

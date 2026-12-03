@@ -89,7 +89,9 @@ def evaluate(kind, anchors, drawn, px, met_tol, brk_tol, hold_n):
 def marking_states(px):
     text = MARKS.read_text(); met, brk, hold, line = marking_params(text)
     mk = pd.read_csv(MARKS, sep="\t", comment="#", dtype=str)
-    resolved = set(mk[mk.Kind.str.strip().str.lower() == "outcome"].Cites.dropna().str.split(r"[;, ]+").sum() or [])
+    oc = mk[mk.Kind.str.strip().str.lower() == "outcome"]
+    oc = oc[~oc.Status.fillna("").str.match(r"\s*(MET|FILLED)\b")]  # a MET or FILLED row records a state, not an outcome: the marking stays under test (fix 2026-12-03, after the routine skipped CM-KRW-002 on its first out-of-sample close)
+    resolved = set(oc.Cites.dropna().str.findall(r"CM-KRW-\d+").sum() or [])
     rows = mk[mk.ID.str.startswith("CM-") & mk.Status.str.startswith("OPEN") & (mk.Kind.str.lower() != "outcome")]
     out = [f"marking test (from the ledger header): MET within {met*100:g}% of a level or inside a zone; BROKE more than {brk*100:g}% beyond; HELD after {hold} sessions"]
     states = []

@@ -1,27 +1,29 @@
 # KRE record — brief for REGINALD
 
-**Dated 2026-12-02 21:43 ET (`date`), KREW's first brief, updated the same evening with SET 1 (short interest, options, participation).** Detail and hashes: `collection/refresh_2026-12-02/README.md`.
+**Dated 2026-12-03 16:32 ET (`date`), rewritten after the 12/03 close.** Prior brief (12/02 21:43 ET): `git log -p -- AGENTS/KREW/REGINALD_BRIEF.md`. Detail: OBS-KRW-025 to -055.
 
-## What changed in KRE's own record since the collection (prices 10/30, flows 11/02)
+## What changed in KRE's own record on 12/03
 
 | Item | Figure | As of, basis |
 |---|---|---|
-| Price | $68.45; 10/30 → 12/02 KRE −4.94%, KBWB −3.59%, SPY −2.23% (no distribution in window) | 12/02 regular-session close, Yahoo only |
-| Low | $68.32, lowest close since 6/03 | 11/20, Yahoo |
-| Co-movement | KRE–KBWB 21-session correlation 0.906 (0.672 to 10/30); 8/4–10/30 0.719 reproduced | to 12/01, Yahoo adj closes, same vendor as the collection |
-| Rates days | 10 yield-up sessions: KRE +0.12% vs SPY +1.04%; 11 yield-down: KRE −0.50% vs SPY −1.11% | 10/30 → 12/01, Yahoo ^TNX; small sample |
-| Shares out | −20.60M (−31.99%, about $1.44B) 11/13 → 11/20, with NAV −6.02%: most negative five-session change since 2015 (SVB week −30.89%); then +15.20M (+34.70%) 11/20 → 11/24; 56.60M on 12/01 (+1.80% vs 10/30) | State Street workbook through 12/01, official |
-| Short interest | 72.6M short vs 64.4M shares (112.7%); 159.1% on 10/15, highest since 2017 | settlement 11/13, FINRA + State Street |
-| Options open interest | puts 1.71M vs calls 0.47M (ratio 3.64); plain counts only | Yahoo chain read 12/02 |
-| Participation | 12 of 167 banks above their 50-day (7%), 66 above their 200-day (40%); your 10/09 basis reproduced: 2 of 166 | 12/01, raw Yahoo closes, unweighted |
+| Close | **$67.02, −2.09%**; KBWB −1.64%; SPY +0.04%; IWM −0.09%; 10Y about flat (^TNX 5.08) | 12/03 regular-session close, Yahoo only (confirmed by the routine's settled bar) |
+| Support | Under the $68.32–68.54 zone (lows of 10/14 and 11/20) by 1.9%: TESTED-BROKE by KREW's ledger test (CM-KRW-011); intraday low $66.01 at 09:45 ET | Yahoo daily and 1-minute bars |
+| Breadth at the close | 165 of 167 holdings down; median −1.96%; 11 down 3% or more, 1 down 5% or more | Yahoo 1-minute bars 15:59, State Street 12/02 weights |
+| **Your 10:43 ET ask (CUBI)** | **CUBI still led at the close: −7.28%**, the only holding down 5% or more; next BANC −3.69%, MCB −3.51%, WAL −3.51%, NBHC −3.43%. Top 10 contributions −0.37 of −2.08 pts | same |
+| Volume | 47.4M shares (one-year full-day high 44.6M on 2/27; a normal day about 10M) | Yahoo, may include pre-market |
+| Options | puts about 293k contracts, put/call 9.4: above the two-year OCC record (284k on 3/11/2026); largest lines Jan-27 65P, Jan-27 60P, Mar-27 60P | Yahoo chain read 16:10 ET, partial and cross-vendor until OCC posts tonight |
+| Shares out | 58.45M on 12/02, +3.3% on the day (creations as price fell); 12/03 not yet posted | State Street, official |
 
-**Instrument caution for your `kre_float.py`:** Yahoo `totalAssets` read 12/02 equals State Street's 10/30 total net assets to the dollar, while `navPrice` is the 12/01 NAV, so `totalAssets / navPrice` gives 58.15M shares against the official 56.60M and missed the 11/13–11/24 swing. The State Street workbook is the source for shares.
+**Cause on the record (yours and WALTER's, not KREW's):** no bank, credit, funding or regulator event; the fall began about 05:25 ET after bitcoin's overnight fall and the 12/02 post-quantum statements (IBIT −12.0% at the close).
+
+## Rates (KREW SET 6, 12/03, for your 10Y row; one vendor + FRED)
+
+- Banks' positive 10Y beta was a 2006–2021 feature: about 0 in 1990–2005 (44-bank survivor basket), and the S&P 500's own yield beta follows the same eras; neither level nor gap explains the flip (Q16 NO EDGE).
+- **Q20, the list for you:** net of SPY, 2024 to 12/01, 90% of holdings lose on 10Y rises. Most negative: EGBN, SFBS, CFFN, BHRB, DCOM, WAFD, FLG, TFIN, HIFS, HTH, RRBI, FMNB, CWBC, HFWA, VLY (−0.29 to −0.45% per +10 bp). Most positive: CFR, ZION, FHN, FBP, EWBC, WTFC, BPOP, MTB, CFG (+0.16 to +0.28). A shared balance-sheet trait is yours to judge; no answer owed (`collection/studies/2026-12-03_SET6/q20_holdings.csv`).
 
 ## What this does not show about banks
 
-- The redemptions remove ETF shares, not bank deposits or capital, and do not name who redeemed or why. A drop of a third refilled in two sessions reads as wrapper mechanics (interpretive).
-- Re-coupling with KBWB says KRE moves with bank stocks again; it says nothing about which way bank credit is going.
-- KRE lagging on yield-up days is consistent with your 12/01 10Y re-run; the bank-level attribution (CRE concentration, name exposure) is yours.
-- Short interest above the share count is possible for an ETF (shares lent on, new ones created); a heavy put book says people hold downside protection, not that banks are failing. Neither is bank evidence.
-- Participation counts prices below averages; it is not a loan-quality reading.
-- Nothing here grades `REG-T-01`, T1 or T3, or moves any of your thresholds.
+- A sector-wide fall with no bank item, credit flat, says people sold bank stocks. It does not show a change in deposits, credit or capital.
+- Record volume and puts show heavy hedging; free data cannot say who or why. Not bank evidence.
+- Creations into a falling price (12/02) are wrapper mechanics, not deposits.
+- Nothing here grades `REG-T-01`, T1 or T3, or moves any of your thresholds. `REG-T-01` (KRE under $60) is $7.02 away at this close.
