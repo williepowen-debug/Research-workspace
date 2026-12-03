@@ -24,6 +24,7 @@
 | Q18 | payroll days and big yield moves | descriptive (12/03): on payroll days a big yield rise went with KRE beating SPY (+1.13, 16 days since 2022) | `studies/2026-12-03_SET6/` |
 | Q19 | real yield vs inflation part of the 10Y | NO EDGE by the letter (12/03): KRE falls with real yields and rises with breakevens in both halves; one interval missed by 0.004 | `studies/2026-12-03_SET6/` |
 | Q20 | which holdings carry the rate sensitivity | SEEN (12/03): 90% negative net of SPY; largest holdings positive | `studies/2026-12-03_SET6/` |
+| Q21 | from 12–16% under the one-year high, a further 10.5% fall within 19 sessions (100 years of US bank stocks) | TESTED, INFORMATIVE (12/03): 9 of 54 vs 5.2% (1927–89), 3 of 30 vs 2.7% (1990–2026); holdout short of t 3; KRE alone not significant | `studies/2026-12-03_Q21/` |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
 
 **Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.
