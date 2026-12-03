@@ -13,9 +13,9 @@
 | Q7 | HENRY's KRE/QQQ signature re-run | READS THE SAME on criteria 1 and 2; **CHANGED on 3**: KRE–QQQ is now in the lockstep state that preceded the nine joint declines | `studies/2026-12-02_Q7_kre-qqq-rerun/` |
 | Q8 | KRE −3% on a market-holds, yields-down day | TESTED, NO EDGE (12/03) | `studies/2026-12-03_Q8/` |
 | Q9 | KRE put-volume spike on a down day | TOO FEW TO SAY (12/03): 4 episodes in two years; 21-session median +7.0% vs +3.1% down days, +1.0% all; the high put/call case (2/23/2026) kept falling | `studies/2026-12-03_Q9/` |
-| Q10 | close under the prior 60-session low: follow-through, reclaim, tail | DEFINED 12/03 12:53 ET (before the 12/03 close) | `studies/2026-12-03_Q10/` |
-| Q11 | realized volatility after a down day in a calm regime | DEFINED 12/03 12:53 ET | `studies/2026-12-03_Q11/` |
-| Q12 | KRE trailing KBWB by 1 point in a day | DEFINED 12/03 12:53 ET | `studies/2026-12-03_Q12/` |
+| Q10 | close under the prior 60-session low: follow-through, reclaim, tail | DEFINED 12/03 12:52 ET (4bd81f04c7) (before the 12/03 close) | `studies/2026-12-03_Q10/` |
+| Q11 | realized volatility after a down day in a calm regime | DEFINED 12/03 12:52 ET (4bd81f04c7) | `studies/2026-12-03_Q11/` |
+| Q12 | KRE trailing KBWB by 1 point in a day | DEFINED 12/03 12:52 ET (4bd81f04c7) | `studies/2026-12-03_Q12/` |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
 
 **Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.
@@ -184,7 +184,7 @@
 **Limits stated before the run:** two years, one regime; volume does not show who bought or sold, or whether positions opened or closed; Yahoo and OCC are two sources, but the options and price legs measure different things, so they do not validate each other.
 **Today:** 12/03 qualifies only on its settled close and OCC's posted 12/03 volume (evening). It is in no count.
 
-## Q10 — A close under the prior 60-session low: follow-through, reclaim and tail odds (written 2026-12-03 12:5x ET (`date` 12:53), BEFORE any outcome is read and BEFORE the 12/03 close; PROME's patterns brief, Will 12:46 ET; plan `RESEARCH_PLAN_2026-12-03.md`)
+## Q10 — A close under the prior 60-session low: follow-through, reclaim and tail odds (written 2026-12-03 12:5x ET (committed 4bd81f04c7 at 12:52:36 ET; a typed "12:53" corrected before any run), BEFORE any outcome is read and BEFORE the 12/03 close; PROME's patterns brief, Will 12:46 ET; plan `RESEARCH_PLAN_2026-12-03.md`)
 
 **Why now:** 12/03 is likely to close under $68.32, the lowest close of the prior 60 sessions (11/20). TERRY's card on Will's KRE puts gives back on a close at or above $68.32.
 **Data:** `volatility/source/KRE_ohlc.csv` (Yahoo, 2006-06-22 to 2026-12-02). LEVEL tests use unadjusted closes (the marking basis). RETURNS use closes with dividends added back (total-return index). SPY from `volatility/source/SPY_ohlc.csv`.
@@ -199,7 +199,7 @@
 **Descriptive only:** RECLAIM5 and RECLAIM20 rates by arm and label; MARKET-WIDE against KRE-ONLY.
 **Today:** 12/03 qualifies on its settled close (Yahoo regular session) if under 68.32; it is labelled then. It is in no count.
 
-## Q11 — Realized volatility after a down day in a calm regime (written 2026-12-03 12:5x ET (`date` 12:53), BEFORE any outcome is read)
+## Q11 — Realized volatility after a down day in a calm regime (written 2026-12-03 12:5x ET (committed 4bd81f04c7 at 12:52:36 ET; a typed "12:53" corrected before any run), BEFORE any outcome is read)
 
 **Why now:** TERRY's card prices the fear premium on Will's puts at 34–43% implied against about 19% realized. How fast that premium bleeds depends on realized volatility after days like 12/03. Implied volatility is VIOLET's; this reads realized only.
 **Data:** `volatility/source/KRE_ohlc.csv`; daily total returns as in Q10; RV = standard deviation of daily returns × sqrt(252), in volatility points.
@@ -210,7 +210,7 @@
 **Graded reading (one):** CALM-DOWN's median next-21 RV against CALM-DRIFT's. INFORMATIVE if 3 volatility points or more higher in TEST (8+ episodes) and HOLDOUT the same sign at half the size or more (8+). NO EDGE if under 3 points. Otherwise TOO FEW TO SAY. A placebo is not needed: the sorting variable (one day's return) is not a trailing-window measure. The calm-regime filter is one, and the CALM-DRIFT arm holds it fixed.
 **Today:** 12/03 qualifies on its settled close if −2.0% or worse (prior 21-session RV 18.6% to 12/02, `volatility/`; its tercile is computed by the run).
 
-## Q12 — KRE trailing the big banks by a point or more in one day: does the gap close? (written 2026-12-03 12:5x ET (`date` 12:53), BEFORE any outcome is read)
+## Q12 — KRE trailing the big banks by a point or more in one day: does the gap close? (written 2026-12-03 12:5x ET (committed 4bd81f04c7 at 12:52:36 ET; a typed "12:53" corrected before any run), BEFORE any outcome is read)
 
 **Why now:** on 12/03 deposit-and-lending banks and KRE fell more than the trading banks (REGINALD 10:43 ET); Q8 tested only the absolute form.
 **Data:** KRE and KBWB daily closes with dividends: `volatility/source/KRE_ohlc.csv`; `sisters/source/yahoo_KBWB_daily.csv` (from 2011-10). Relative return = KRE return minus KBWB return, in points.
