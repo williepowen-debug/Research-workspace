@@ -8,6 +8,36 @@
 
 ---
 
+## 🧊 STATUS row tails superseded by 12/2 — rotated out 2026-12-02 19:10 ET at closeout (verbatim, no edits)
+
+**BOJ December row, 'Earlier' tail:** Earlier: **SAM about 80% hike to 1.5%** (unscored; re-marked 12/1 17:00 ET from ~75% on **Bloomberg 12/1 'BOJ Officials Are Said to See High Chance of December Hike'** — sourcing story, title and lede only, body NOT read; officials' private odds, a different question from the governor's wording, so it does not contradict the transcript; reading the body could take it to ~85%. Band H2 stays the grade of the press conference; was ~85% on the text) vs Totan 87% (11:15 JST, before the press conference; **87% again at 15:15 JST, after it**): **SAM now ~7 points below pricing** (was ~12 at 75%), the gap flipped sign since 11/29. ✅ **Single-source caveat LIFTED 12/1: the BOJ transcript confirms the walk-back in substance** (not narrower, not a misreport), so the §9.5 reversal condition did not fire and no TERRY correction is owed. Prediction venues 95–96 (ORACLE 11/30 evening, thin). A newer Totan chart is posted and unreviewed (boot 12/1 fail-closed). → `research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md` §9.5, §10.
+
+**USD/JPY sessions row, 11/12–11/30 closes:**  · **11/30 159.621 (H 159.795 / L 159.366, range 0.429, 24 bars)** · 11/25 159.213 (H 159.496 / L 158.656, range 0.840) · 11/26 159.274 (range 0.392) · 11/27 159.515 (H 159.595, range 0.460, 23 bars, Friday)** · 11/18 159.399 · 11/19 159.738 (H 159.970) · 11/20 158.512 (range 1.433) · 11/23 158.999 · 11/24 159.290 · 11/12 159.858 (H 160.044) · 11/13 159.686 (H 160.188)
+
+**USD/JPY 160 row, pre-12/1 history:**  Before 12/1: no touch since 11/13 (H 160.188 / C 159.686). Completed sessions 11/16–11/27 closes 158.512–159.738, highest H 159.970 (11/19); **11/27 close 159.515, 0.485 yen under**. Last close above 160: 9/1. Grade record for 11/12 → `research/outputs/2026-11-12_usdjpy160/GRADE_160_20261112.md`.
+
+**SAM-33 bullet, December plan detail:**  🆕 **December dates PUBLISHED 11/30 17:00 JST** (`mpmdeci/mpr_2026/mpr261130a.pdf`, read 09:4x ET): per-auction sizes UNCHANGED from the 9/30 plan (≤1Y ¥100B · 1–3Y ¥330B · 3–5Y ¥290B · 5–10Y ¥305B · 10–25Y ¥85B · 25Y+ ¥75B · linkers ¥30B; total ¥2.3T/month); dates ≤1Y 12/2 · 1–3Y 12/9, 12/16 · 3–5Y 12/16, 12/23 · 5–10Y 12/9, 12/23 · 10–25Y 12/2, 12/9 · **25Y+ 12/2, 12/16** · linkers 12/23. Only the dates changed (underlined parts). No extra or fixed-rate operation announced. January–March plan 12/25 17:00 JST. Falsifier un-fired.
+
+**Waiting on row (12/1):** | **Waiting on** | ✅ **BOJ transcript READ 12/1 (`kk261201a.pdf`, PRIMARY): the walk-back is CONFIRMED** — asked whether 'including the next meeting' pre-announced December, Ueda: it was 'not used to mean anything special', a restatement that each meeting judges the data (SAM translation) → `UEDA_SPEECH_GRADE.md` §10. ✅ **USD/JPY 12/1 session GRADED 19:01 ET: TOUCH YES (H 160.896) · CLOSE YES (≈160.715)** → `research/outputs/2026-12-01_usdjpy160/GRADE_160_20261201.md`; signal routed to WALTER (HENRY, PROME 🔴). Next: MOF monthly total for 11/27–12/28 (~12/30); any MOF remark or rate check. ✅ CFTC 11/24 read 15:37 ET (public reporting API; row below). Next CFTC: as-of 12/1, the first vintage after the Ueda speech and press conference (release day not checked). Then MOF weekly + 10Y 12/3, 30Y 12/8, Tankan 12/14, **BOJ decision and National CPI 12/18**. |
+
+**INTERVENTION STATUS 11/29 block:** **11/29:** no rate check or intervention REPORTED 11/18–11/28 (WALTER lane 11/25–11/27, no item; own press search 11/29 found nothing dated after 11/13). USD/JPY closed the week 159.515. MOF's monthly total (10/29–11/26) is due Mon 11/30; SAM still expects **¥0, about 85–90%** (unscored). Not yet published (checked 20:55 ET 11/29: index newest `20261030e`; `20261130e` 404); expected ~19:00 JST 11/30 = 05:00 ET.
+
+**BOJ OIS row, older vintages:**  · 11/30 11:15 JST: Dec 87 / Jan 15 / Mar 44 / Apr 25 / Jun 24, cumulative Jun 1.95 · 11/27: Dec 76%, Jun 1.78 · 11/25: Dec 71% · 11/18: Dec 84%
+
+**CHANNELS Channel 1 paragraph, H2 insurer-plans detail:** **H2 FY2026 insurer plans (REPORTED interviews Oct 15–26, PLANS not executed flows):** in Reuters' 10-major roundup (10/27), yen-bond balances fall at 4 (Nippon, Dai-ichi), rise at 3 (Taiyo, Fukoku) and are flat at 3 (Meiji Yasuda, Japan Post Insurance). Super-long buying is mostly low-to-high-coupon **swaps**, not net new money; Meiji Yasuda calls 30Y at 4% attractive. Open foreign bonds are **cut** at Dai-ichi, Meiji Yasuda, Sumitomo, Fukoku and Taiju; flat at Asahi (reversing a planned cut); **flat to up at Nippon Life**. Hedged books are tilting to floating/private credit. **No insurer stated a UST-sale plan.** Year-end USD/JPY 155–162 (Nippon 160), so no repatriation-forcing yen view. Channel 1 reactivation test **not met**. These are the counter-signal's context, not its refutation: September's executed sector dispositions (−¥288.6B) stand.
+
+**CHANNELS BOJ paragraph, SAM-33 sentence:** **SAM-33:** outright purchases audited at the record through 11/27, all on plan dates and sizes, falsifier un-fired; October audit detail → `STATUS_REFERENCE.md`.
+
+**Long-end auctions row, older prints:** 20Y series: 10/20 FIRM · 11/18 SOFT. 10Y linker 11/16 BTC 2.696× (descriptive). 5Y 11/12 BTC 3.671×, tail 0.40bp
+
+**SoftBank 11/29 re-roll, wording provenance:** Wording corrected 11/30 per PROME `inbox/processed/2026-11-30_from-PROME_softbank-sp-read-at-source.md`.
+
+**Funding/credit row, HY OAS series:**, 11/17 343 · 11/19 352 · 11/20 376 · 11/23 363 · 11/25 377
+
+**US–JP differential row, older prints:** · 11/17 2.626 / 2.175 (peak 11/12 2.741 / 2.259)
+
+---
+
 ## 🧊 STATUS header, View paragraph, BOJ October block, NEXT-SESSION block and CHANNELS paragraph 2026-11-29 20:58 ET — rotated out 2026-11-30 00:4x ET in the cold-read restructure (verbatim, no edits)
 
 WHAT TO WATCH row removed 2026-11-30 (its heading said NOT read over items that were read): | Carried, NOT read | 🆕 11/29: Ueda 10/30 press conference READ (`kk261102a`); Outlook full text and September minutes dropped from carry (superseded for December by 11/30 Nagoya, Tamura 11/26 and 12/18); US CPI detail is HENRY's/LIQUID's. |

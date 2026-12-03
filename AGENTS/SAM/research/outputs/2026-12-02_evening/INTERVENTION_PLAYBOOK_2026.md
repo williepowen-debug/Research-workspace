@@ -48,7 +48,7 @@
 
 **What would change SAM's mind:** "approaching" / "last warning" wording, or a reported rate check → operation-before-12/18 to ~40%; a reported US Treasury statement on the yen → ~30%; a completed close back under 160 → ~5%; a Nikkei/Jiji pre-meeting hike leak → hold path to ~5%.
 
-**Scoring:** the operation-before-12/18 call stays **unscored**: MOF's monthly total runs 11/27–12/28 and daily dates appear only in the quarterly report (Feb 2027), so a pre-12/18 window cannot be graded cleanly unless the total is ¥0. The BOJ December call is registered separately if registered tonight (see the PROME memo).
+**Scoring:** the operation-before-12/18 call stays **unscored**: MOF's monthly window runs from 11/27 to about 12/25–12/28 (INFERRED; corrected 12/2 from "12/28") and daily dates appear only in the quarterly report (Feb 2027), so a pre-12/18 window cannot be graded cleanly unless the total is ¥0. The BOJ December call is registered separately if registered tonight (see the PROME memo).
 
 ## What was not reached
 

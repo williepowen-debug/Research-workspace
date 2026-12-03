@@ -27,7 +27,7 @@
 | 🟠 Wed Dec 9 2026 | FOMC decision (Dec 8-9, SEP meeting) | Rate, dots, dissents | Fed path for the yen differential and 12/18 *(OBSERVED, Fed calendar)* | SAM,HENRY,LIQUID |
 | 🟡 Thu Dec 10 2026 | JGB 5Y auction | BTC, tail | Descriptive *(OBSERVED)* | SAM |
 | 🟡 Thu Dec 10 2026 | US CPI, November, 08:30 ET | Headline / core | Descriptive; US leg of the differential *(date SECONDARY: BLS 403 to automation; re-verify)* | SAM,HENRY |
-| 🟠 Sat Dec 12 2026 | Diet session end: food consumption-tax cut bill in the Upper House | Upper House vote, a Lower House two-thirds override, or carry-over | Unfunded ~¥10T over two years; passed the Lower House 11/6 *(session end and Upper House arithmetic SECONDARY)* | SAM,BOND |
+| 🟠 Sat Dec 12 2026 | Diet session end: food consumption-tax cut bill in the Upper House | Upper House vote, a Lower House two-thirds override, or carry-over | Unfunded ~¥10T over two years; passed the Lower House 11/6 *(session end and enact-by target: Jiji via nippon.com; seat arithmetic SECONDARY)* | SAM,BOND |
 | 🟠 Mon Dec 14 2026 | BOJ Tankan (Dec.), 08:50 JST | Large-manufacturer DI, price and wage expectations | Input to the 12/18 decision *(OBSERVED, BOJ calendar)* | SAM |
 | 🟡 Wed Dec 16 2026 | Japan trade balance, November, 08:50 JST | Balance, crude volume, ME crude share | Volume not value; ME share 79.6% in October *(OBSERVED, Customs)* | SAM,BRENT |
 | 🟠 Thu Dec 17 2026 | JGB 20Y auction (MPM day 1) | BTC, tail vs frozen bars | 20Y 10/20 FIRM, 11/18 SOFT *(OBSERVED)* | SAM,BOND |
@@ -37,7 +37,7 @@
 | 🟡 Thu Dec 24 2026 | JGB 2Y auction | BTC, tail | Front end after the decision *(OBSERVED)* | SAM,LIQUID |
 | 🟡 Fri Dec 25 2026 | Tokyo CPI, December | 2025 base | *(OBSERVED)* | SAM |
 | 🟡 Mon Dec 28 2026 | BOJ Summary of Opinions, December MPM | Board views on pace | *(OBSERVED)* | SAM |
-| 🟠 ~Fri Dec 25 2026 | FY2027 draft budget and MOF JGB issuance plan (date NOT announced) | Total and super-long issuance vs FY2026 plan | Long-end supply path *(date INFERRED: late December; re-date when announced)* | SAM,BOND,LIQUID |
+| 🟠 ~Fri Dec 25 2026 | FY2027 draft budget and MOF JGB issuance plan (date NOT announced) | Total and super-long issuance vs FY2026 plan | Long-end supply path *(date INFERRED: FY2026 precedent 12/26 for both, previewed at the mid-Dec MOF primary-dealer meeting; re-date when announced)* | SAM,BOND,LIQUID |
 | 🔴 Wed Dec 30 2026 | MOF monthly intervention total (11/27 to about 12/25), date est. | Yen-buying amount | Zero = none in window; RED CH-012 grades on the Dec-30 close *(date and window INFERRED)* | SAM,PROME,BOND,LIQUID |
 | 🟠 Mon Jan 25 2027 | NBIM/GPFG bond-index restructure — expert-group report due (JGB weight 4.6% -> 7.4%) | Does the expert group endorse the JGB leg? Any mandate language on phasing | PROPOSAL, not executed flows: JGB benchmark 4.6% to 7.4%; no tenor-specific allocation or implementation date established. Earlier nothing-lands-in-2026 inference withdrawn. | SAM, BOND, LIQUID |
 
@@ -57,6 +57,7 @@
 | Nov 30 JGB 2Y auction (#491) | BTC 3.478x, lowest 1.831% / average 1.820%, tail 1.1bp, orderly (STATUS, MOF). |
 | Nov 30 Ueda Nagoya speech 10:05 JST | Text read 11/29 ET (BOJ ko261130a1): graded H1 low edge, PROVISIONAL; press conference still governs (STATUS, `research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md`). |
 | Nov 30 Ueda Nagoya press conference 13:30 JST | December date signal walked back ("aren't intended to signal anything on December", investingLive 14:26 JST, REPORTED, single English source); band H2, about 75% (SAM, unscored) → `../research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md` §9.5. |
+| Dec 1 / Dec 2 USD/JPY sessions vs 160 | Both CLOSED above 160 (≈160.715 / ≈160.627; H 160.896 / 161.478); first closes above 160 since 9/1; no operation reported (GRADE_160_20261201.md, GRADE_160_20261202.md). |
 
 *Pruned November 30 (KOYOMI Run 25, >7d): the October 20 and October 29 resolved tables (Oct 16/19/20 MOF-CFTC-OIS-20Y FIRM; Oct 21 trade -¥556.5B, BOJ purchases at schedule, Oct 23 CPI 2.1/2.1/2.4, Oct 24 OIS expiry, Oct 28 FOMC hold 10-2, Oct 29 2Y BTC 4.031x). Later resolutions (BOJ Oct 30 hold 1.25% 8-1; MOF monthly 9/29-10/28 zero; November auctions; Tokyo Nov CPI; 11/12-13 160 touches; SoftBank Q2) are recorded in the dated Updated notes above and in STATUS/TIMELINE; this file's prior text is in Git history.*
 
