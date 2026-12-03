@@ -102,3 +102,15 @@ Frozen R1 wording above is unchanged; this is a result, not a re-derived rail (s
 | ISM Manufacturing <47 (WQ-507 A) | **NOT-FIRED** | November FIRST-PUBLISHED 55.4, strict, published precision; ISM-authored release December 1 10:00 ET, ordinary GET HTTP 200 |
 
 Recovery: one issuer-source attempt registered for December 3 in `docket/CATALYSTS.tsv` (precedent: the October letter went CANNOT-FIRE on November 2 and was completed November 6 from the original release). GRADE-AT-PUBLICATION applies to the November release's content whenever it is read; no later revision is graded. After that attempt the letter has **no live print**: WQ-643 A does not roll to December without a new ruling, which is Will's. Source note for any successor: the S&P issuer has refused this box on November 25, November 29 and December 1, while ISM's original release is readable at the issuer and on PR Newswire. Detail: `research/2026-12-01_pmi-ism/REPORT.md` (desk-root relative).
+
+## December 3 result — S&P recovery not attempted; R1 November grade final; successor proposed to Will; J2 rail November NOT-MET
+
+Frozen R1 wording above is unchanged; this is a result, not a re-derived rail (session ishm-2026-12-03, PROME prome-58, DOCKET L1080).
+
+| Item | Result | Basis |
+|---|---|---|
+| S&P November final, recovery attempt registered December 1 | **Not attempted** | S&P Global's hosts refused this machine on three dates (November 25, November 29, December 1). A refusing site is a stop under root `CLAUDE.md` § Data Hygiene, Blocked sites, and PROME's December 3 brief said not to make a fourth request. Docket row retired unattempted |
+| R1 November grade | **Final: CANNOT-FIRE on source, both branches** | The relay text still points to NOT-MET on both; it is never upgraded to NOT-MET from a relay. No reading of S&P's text through another host |
+| R1 live print | **None** | WQ-643 A does not roll. Successor proposal for Will: `research/2026-12-03_r1-successor/PROPOSAL.md` (ISM composition, December 2026 print, January 5, 2027). Not encoded; no letter, level, operator or consequence moved |
+| J2 rail leg, November | **NOT-MET** | AAR four November-ending weeks (ended November 7, 14, 21, 28; issuer PDFs dated November 11, 18, 25 and December 2): carloads +1.3%, +3.3%, +0.5%, +2.6% y/y; intermodal +11.0%, +10.7%, +8.3%, +10.0%. Same reporting perimeter (excludes US operations of CPKC, CN, GMXT). No credit verdict |
+| J1 leg 1, October full M3 | **Unchanged** | Core orders 89,477 (+1.2%) and shipments 86,727 (+0.6%) confirm the advance (CB 26-186, December 3). One month of Q4; no quarter grade |
