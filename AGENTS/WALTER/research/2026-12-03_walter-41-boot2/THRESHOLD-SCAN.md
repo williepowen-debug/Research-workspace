@@ -25,3 +25,22 @@ Pulls: vendor 2026-12-03T19:35:56Z (14:35 ET; 5-minute bars, regular session in 
 | CREED rows | monthly/quarterly/qualitative; last owner grades 11/25 to 12/01 | no scheduled print elapsed today |
 
 **Fires: none new. Near-trigger watch: HANS-T-11 EURUSD 1.0823 vs <1.05 (intraday).** Context: S&P 7,392.25 (-0.12%), CRWV 54.86 (+5.28%), NVDA 149.21 (-1.65%), OZK 46.67 (-1.54%), ZION 60.17 (-2.32%).
+
+## Closing read, 2026-12-03 16:10 ET (21:10Z), on PROME prome-58's relay of Will's 16:09 ET word
+
+Basis: vendor (yfinance) daily bars for 12/03 pulled 16:10 ET, after the 16:00 ET cash close; vendor closes, not the exchanges' official prints. Raw: close-read.txt. Cboe's own VIX_History.csv still ends at 12/02 (18.38) at 16:10 ET. FRED HY OAS ends at 12/02 (3.48); the 12/03 value publishes next business morning.
+
+| Trigger (FILTER_SPEC Pre-Gate, ROUTING_OVERLAYS safety net) | Close and session extreme | State |
+|---|---|---|
+| KRE 1-day drop >3% intraday | close 66.99 (-2.13% vs 68.45); session low 66.01 (-3.56%, 09:45 ET) | CROSSED in the morning; LATE FLASH 010 sent; nothing new at the close |
+| VIX >30 or +5 intraday | close 18.52 (vendor; +0.14); high 21.87 (+3.49 vs 18.38) | not met; Cboe official 12/03 row not yet posted |
+| HY OAS +25 bp single session | 12/03 not published (12/02 3.48) | UNKNOWN until FRED posts 12/03 (12/04 morning) |
+| WAL or ZION premarket gap-down >5% on an earnings miss | no earnings event; closes WAL 66.32 (-3.51%), ZION 60.10 (-2.44%) | not applicable |
+| Iran kinetic interdiction of a US naval vessel | no new item in this window's intake (not a fresh sweep) | not found by my search |
+| Held-position liquidity drop (bid-ask) | not measured | UNKNOWN (no spread feed) |
+| Correlation break | not run | UNKNOWN |
+| Will explicit FLASH flag | none | not met |
+
+Registered close-basis rows: REG-T-01 KRE <60 close: 66.99, 11.6% above, not met. REG-T-02 WAL <78 close: 66.32, re-entry inside cycle 2, not a new fire (REGINALD grades; its own close read 16:30 ET). HANS-T-11 EURUSD <1.05: 1.0819 at 21:09Z (low 1.0811), 3.0% above, near-trigger watch carried, not a fire. Brent BZG27 92.78 is a bar read after the 14:30 ET evening open, not a settle; far from either line. S&P 500 7,405.98 (+0.06%).
+
+**Fires at the close: none. No card.**
