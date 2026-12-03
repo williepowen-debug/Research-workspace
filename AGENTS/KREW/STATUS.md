@@ -1,6 +1,6 @@
 # KREW STATUS
 
-**Last Updated: 2026-12-03 13:23 ET (`date`) — session 12/03 B (Will's window) CLOSED OUT on Will's word ("lets close out here"), before the 12/03 close: cause asks answered (no bank content); day context; patterns program plan and Q9–Q15 (0 of 8 graded readings passed); TERRY corrected on the $68.32 reclaim figure. Earlier 12/03: session A closed out 09:56 ET; SET 5; Q3, Q8.**
+**Last Updated: 2026-12-03 14:00 ET (`date`) — session 12/03 C (short, reopened on Will's word relayed by PROME, DOCKET line 1428) CLOSED: levels-page feedback packet to PROME (3 corrections, all from KREW's ledger; top change: draw HENRY's and REGINALD's KRE lines); CM-KRW-009 correction appended (CM-KRW-003 averages were 12/01-close values); Q10 index label fixed; nothing in the view, calls or levels moved. RESUME HERE and BOTTOM LINE below are unchanged and still current. Before that, 13:23 ET (`date`) — session 12/03 B (Will's window) CLOSED OUT on Will's word ("lets close out here"), before the 12/03 close: cause asks answered (no bank content); day context; patterns program plan and Q9–Q15 (0 of 8 graded readings passed); TERRY corrected on the $68.32 reclaim figure. Earlier 12/03: session A closed out 09:56 ET; SET 5; Q3, Q8.**
 
 ## RESUME HERE (written at the 12/03 B closeout, 13:23 ET (`date`); read this first)
 - **First job: grade the 12/03 settled close** (Yahoo regular session) against the view, then work BOTTOM LINE § OPEN in order. Session 12/03 B closed out at 13:23 ET on Will's word, before the close.
@@ -70,6 +70,7 @@
 | HENRY | FYI: KRE/QQQ transition signature re-run to 12/02 | 2026-12-02 22:48 ET (packet) | SENT, no answer owed |
 | REGINALD | ASK: a dated item 04:00–05:30 ET 12/03 that started the bank leg, or only bitcoin? (decides one-off sentiment vs a new standing factor in the view) | 2026-12-03 11:42 ET (packet, on Will's word; doorbell to reginald-42) | ANSWERED 11:45 ET (4035fb556a, verified at the artifact): nothing dated in the window; bitcoin and press on the 12/02 statements only (OBS-KRW-036) |
 | REGINALD | Line back at the close if CUBI or another crypto-client bank still leads KRE's holdings (REGINALD's ask to KREW, 10:43 ET) | 2026-12-03 (REGINALD packet) | OWED after the 12/03 close |
+| PROME | Levels page (WQ-827): corrections and ranked changes, KRE half (DOCKET line 1428) | 2026-12-03 13:59 ET (packet `PROME/inbox/2026-12-03_from-KREW_levels-page-feedback.md`) | SENT; Will decides adoption. `INSTRUMENT_VIEW.md` "read 12/02" averages are 12/01-close values: fix at tonight's rewrite |
 | PROME | Register KREW's boot reads in `PROME/registry/READS.tsv`; theme list | 2026-12-02 (delivery packet) | SENT |
 
 Seam asks to REGINALD, TERRY and HENRY: all answered 2026-12-02 and checked against the charter this session; no mismatch (detail in the delivery packet).

@@ -13,7 +13,7 @@
 | Q7 | HENRY's KRE/QQQ signature re-run | READS THE SAME on criteria 1 and 2; **CHANGED on 3**: KRE–QQQ is now in the lockstep state that preceded the nine joint declines | `studies/2026-12-02_Q7_kre-qqq-rerun/` |
 | Q8 | KRE −3% on a market-holds, yields-down day | TESTED, NO EDGE (12/03) | `studies/2026-12-03_Q8/` |
 | Q9 | KRE put-volume spike on a down day | TOO FEW TO SAY (12/03): 4 episodes in two years; 21-session median +7.0% vs +3.1% down days, +1.0% all; the high put/call case (2/23/2026) kept falling | `studies/2026-12-03_Q9/` |
-| Q10 | close under the prior 60-session low: follow-through, reclaim, tail | DEFINED 12/03 12:52 ET (4bd81f04c7) (before the 12/03 close) | `studies/2026-12-03_Q10/` |
+| Q10 | close under the prior 60-session low: follow-through, reclaim, tail | TESTED, NO EDGE on A (follow-through) and B (tail) (12/03; defined 12:52 ET, 4bd81f04c7, before any outcome); reclaim 30 of 52 within 5 sessions, 42 within 20 (descriptive) | `studies/2026-12-03_Q10/` |
 | Q11 | realized volatility after a down day in a calm regime | NO EDGE by the letter (+2.99 vs a 3.00 bar; holdout +5.24); next-21 RV median 21.3, above 34 in 4 of 44 (12/03) | `studies/2026-12-03_Q11/` |
 | Q12 | KRE trailing KBWB by 1 point in a day | NO EDGE (gap closes about half the time) (12/03) | `studies/2026-12-03_Q12/` |
 | Q13 | bank-technology chain days (KRE and core-software suppliers vs KBWB) | TOO FEW TO SAY (12/03): 13 episodes since 2011, 12 of them from 2020 on | `studies/2026-12-03_Q13/` |
