@@ -1,36 +1,33 @@
 # ORACLE — SCRATCH (canonical session handoff)
 
-**Last updated:** 2026-12-01 (Tue) 19:02 ET (closeout; earlier fold 14:2x ET) · **Box:** desktop `DESKTOP-BC6EF81`, Kalshi SIGNED (`status` rc=0) · Session 2be30797: Claude Code, Opus 5.5, launched at `AGENTS/ORACLE` with the COMPLETION_SPEC boot brief (boot 14:14 ET). Prior: 11/30 17:5x ET (desktop, PROME prome-62 brief).
+**Last updated:** 2026-12-03 (Thu) 16:2x ET (`date` 16:26) · **Box:** desktop `DESKTOP-BC6EF81`, Kalshi SIGNED (`status` rc=0) · In-session spawn from PROME prome-58 (Claude Code, Opus 5.5; launched from `PROME/`, so all four boot files read explicitly, bounded reader). C9 commission: pre-payroll read. Prior: 12/01 19:02 ET (desktop, session 2be30797).
 
-## CHANGES SINCE 11/30 17:5x ET
+## CHANGES SINCE 12/01 19:02 ET
 
-- **12/01 gate read (routine 15:15Z, OK, 56 PM rows, 13 Kalshi).** Live pull 19:15Z.
-- **Iran pause by 11/30 recovered** 58.0 → 91.5 (CLOB, 11/30 17:30Z → 12/01 10:30Z); 90.5 at 19:15Z. Cause of the drop still unknown.
-- **WTI $110 November resolved NO** (12/01 00:02Z); no December ladder. 10Y/30Y November ladders and Hormuz weekly resolved. Kalshi Brent 11/30 finalized.
-- **BoJ December** 97 on both venues, about $1.1K traded in 24h.
+- **Iran pause markets BROKE 12/02 15:30–16:30 ET:** by 11/30 96.65 → 54.2 (CLOB), 53.1 now; by 12/31 98.45 → 77.55, 80.25 now. Cause not established (INFERRED: NYT US launch-site strikes report). VX-ORC-07 CRITICAL. KB-ORC-186.
+- Fed 12/9 unmoved: PM +25 94.0, Kalshi 95, futures +26.4bp. January PM 59.5 (64.5 on 12/02), Kalshi 62. Shutdown by 12/12 down to 18 on both venues.
+- 12/03 10:15 ET routine read on BOTH boxes (laptop's kept, WQ-823 A).
 
-## WHAT I DID (12/01)
+## WHAT I DID (12/03)
 
-- **Band-scan repair DONE** (PROME packet 11/30 action + DAEDALUS residue): commit `327035ec7f` (routine_check.py, test_band_scan.py 13 fixtures ALL PASS). Same commit: spread tool ended-leg guard (it logged rows against the resolved NO leg; three 12/01 rows marked NOT A READING, one a duplicate from my own re-run).
-- Graded: VX-ORC-07 CRITICAL held (pause +33.5 CLOB; BoJ +16.6 Alert); VX-ORC-12 ALERT HELD (read 95.05); VX-ORC-04 UNKNOWN; VX-ORC-06 unchanged. KB-ORC-178 (Fed, WQ-671 form), 179 (pause terms; answers WALTER), 180 (oil leg ended), 181 (BoJ), 182 (combo:diplomacy-drift, blockade end 39.5). Records commit `1b41e56f24`; CLOB evidence 3 files under `domain/sources/2026-12-01_*`.
-- Retired with resolution records: 6 Polymarket pins, 2 Kalshi pins. WALTER SIG-W-20261130-031 consumed.
-- Packets: FALCON `4e736849b0` (terms + ask), HAWK `fcfa855f09`, BRENT `b8d1935b66`. PROME memo `PROME/inbox/2026-12-01_from-ORACLE_band-scan-repair-and-12-01-read.md` (repair diff for re-read; VX-ORC-04 substitute = Will's call, rec lapse).
-- **After 14:2x (PROME C3 ruling on VX-ORC-04):** applied option A (lapse) to VX.tsv, STATUS, SCRATCH, MAINTENANCE; spread tool `SERIES_ENDED` switch (prints SERIES ENDED, exits 0, no row); PROME's reply packet was staged but in no commit: committed as consumed at `inbox/processed/` (`4a5a136d4d`) and SendMessage'd PROME to check that batch. Tracking sweep 18:41 ET: STATUS roll-watch and band-scan flags brought current (`4bf1666320`); NEXUS_BRIEF re-folded after it (`48ea484f20`). Memory: n=22 instance on `finding_record_of_an_action_is_not_the_action`.
-- NOT done (bounded session): combination reviews owed since 11/30 (strike-vs-oil, diplomacy-drift, ai-unwind-read); shutdown and CoreWeave depth re-reads; December yield/Hormuz/Brent re-search (they list about the 3rd).
+- Inbox 4 of 4 consumed: DAEDALUS sweep 4 (3 FIX + 1 ALREADY-DEFINED, VX-ORC-12 letter clarified, reply packet) · FALCON 12/02 (UNKNOWN stands; folded into KB-ORC-186) · PROME collision (desktop rows NOT kept; SCHEDULED_RUNS limit recorded; fix needs the routine to push = Contract 1, Will's; proposed do-nothing unless it recurs) · WALTER 20261202-014 (item 4 = thin duplicate 5.3% leg, KB-ORC-188; item 1 "expected hike" = ORACLE's 94 to 95).
+- Pulls 21:16Z logged (PM 51, Kalshi 11; spread SERIES ENDED). KB-ORC-183 Fed · 184 jobs/U-3 vs HENRY classes · 185 shutdown · 186 Iran break · 187 Nvidia (no filing market) · 188 10Y duplicate. VX-ORC-12 (reads 12/02 94.1, 12/03 95.2: ALERT HELD), -07 (Critical), -06 (11.9).
+- Packets: HENRY, BOND, TERRY (tradeability, 3 findings), FALCON (event-grade ask), HAWK, BRENT, DAEDALUS. Memo `PROME/inbox/2026-12-03_from-ORACLE_pre-payroll-read.md`. Commits in the memo.
+- NOT done: coverage sweep (due, last 11/26); combination reviews owed since 11/30; Hormuz/10Y December re-search; no new prediction registered (reason in the memo).
 
 ## NEXT SESSION (dated, priority-flagged)
 
-- **🔴 Every boot:** band scan; an UNKNOWN span is not clean: grade it from CLOB prices-history. Grade touches on the VX row, route, bump Updated (UTC stamp from `date -u`).
-- **🔴 Through Fri 12/4 15:29 ET:** Iran pause by 11/30 resolution (earliest YES then, KB-ORC-179); read FALCON's reply on the 11/29 incident positions; retire the leg with a resolution record when Gamma closes it.
-- **🔴 Wed 12/2:** Hormuz normal by 11/30, avg daily end-Nov and any-day by 11/30 resolve (⏳0d on 12/01): retire with records. Re-search December 10Y/30Y ladders, Hormuz December legs, Kalshi Brent December (list about the 3rd). PROME's re-read of `327035ec7f` is registered (DOCKET L1332), NOT yet read (desktop short of memory): repair is IMPLEMENTED and TESTED by ORACLE only; fix at the diff when it returns.
-- **🟠 Thu 12/3:** coverage sweep due; BoJ thin-print re-check ends (KB-ORC-181). **By 12/8:** re-check a December/January $110 listing (KB-ORC-180); VX-ORC-04 lapsed (A, C3). **12/04:** November U3 (Kalshi >4.1 37 / >4.2 8 at 12/01). **12/09:** FOMC; VX-ORC-12 retires either way. **12/10:** November CPI (Kalshi >3.6 68 / >3.7 20). **12/11–12/12:** funding lapse (KB-ORC-175; re-read the week of 12/7).
-- **🟡 Combination reviews (overdue from 11/30):** strike-vs-oil, diplomacy-drift (KB-ORC-182 added), ai-unwind-read. Then 12/10 bank-book-depth, venue-legal-risk, polymarket-integrity · 12/11 print-miss-direction · 12/15 ai-unwind-read (CoreWeave, KB-ORC-176).
-- **🟡 12/15:** Kalshi gap-fill quarterly re-check (WQ-305). Bank-failure relist: F-1 row at resolution. **Before 2027-01-01:** add 2027 NYSE holidays to `NYSE_CLOSED` in `tools/routine_check.py`.
-- **🟡 Still unowned:** WQ-599 daily-grading owner (open by Will's C ruling, 11/06).
+- **🔴 Fri 12/4 (PROME re-spawns near 08:30 ET):** short pre-print re-read, then the 10:15 ET routine row is the first post-print gate read. Grade VX-ORC-12 on it; compare each venue to the forward view in the 12/03 memo (hot / in-line / cold, HENRY's classes). Read FALCON's answer on the launch-site strikes; by-11/30 pause leg earliest YES about 15:29 ET.
+- **🔴 Every boot:** band scan; an UNKNOWN span is not clean (grade from CLOB). Grade touches on the VX row, route, bump Updated (UTC from `date -u`).
+- **🟠 12/07–12/08:** gate reads; shutdown re-read (KB-ORC-185); $110 oil relist check by 12/8 (KB-ORC-180). **12/09:** FOMC; VX-ORC-12 retires either way; pin nothing new for December. **12/10:** November CPI (Kalshi >3.6 68 / >3.7 26 at 12/03). **12/11–12/12:** funding lapse.
+- **🟠 Maintenance:** coverage sweep (overdue from 12/03); re-pin the 10Y ladder to the 5.4% market (KB-ORC-188); retire Hormuz November legs when Gamma closes them; re-search December 10Y/30Y/Hormuz/Brent legs.
+- **🟡 Combination reviews (overdue from 11/30):** strike-vs-oil, diplomacy-drift (blockade end −14 in 7d), ai-unwind-read; then 12/10 bank-book-depth, venue-legal-risk, polymarket-integrity · 12/11 print-miss-direction (jobs 12/4 is a point) · 12/15 ai-unwind-read.
+- **🟡 12/15:** Kalshi gap-fill quarterly re-check (WQ-305). **Before 2027-01-01:** 2027 NYSE holidays into `NYSE_CLOSED` (`tools/routine_check.py`).
+- **🟡 Still unowned:** WQ-599 daily-grading owner. Band-scan repair 327035ec7f independent read = PROME's DOCKET L1332 (due 12/04); fixtures 13 ALL PASS on 12/03.
 
 ## CARRY-FORWARD
 
-- **Push state:** all 12/01 commits through `48ea484f20` pushed (receipt 18:4x ET: "Pushed. CONFIRMED: HEAD 48ea484f20 is on origin/master (fresh fetch)."). This closeout's SCRATCH + memory commit is pushed by the same script; its receipt is in the session report.
+- **Push state:** 12/01 commits pushed (receipt "Pushed. CONFIRMED: HEAD 48ea484f20 is on origin/master (fresh fetch)."). **12/03 commits are LOCAL ONLY: PROME holds the session and said do not push;** PROME's closeout push carries them. Hashes in `PROME/inbox/2026-12-03_from-ORACLE_pre-payroll-read.md`.
 - **Kalshi lane is per box:** desktop `DESKTOP-BC6EF81` SIGNED (rc=0, 11/30); laptop UNSIGNED.
 - **Combination themes (`combo:` in KB Notes):** strike-vs-oil · diplomacy-drift · polymarket-integrity · bank-book-depth · ai-unwind-read · print-miss-direction · venue-legal-risk.
 - **Fed futures method:**
