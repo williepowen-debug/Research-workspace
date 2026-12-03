@@ -1,0 +1,7 @@
+2026-12-03 09:43:43 EST	https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026	python	403	challenge_text=True
+2026-12-03 09:43:44 EST	https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026	curl(row820)	403	challenge_text=True
+2026-12-03 09:43:45 EST	https://www.globenewswire.com/news-release/2026/11/19/3407102/14450/en/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026.html	python	403	challenge_text=True
+2026-12-03 09:43:47 EST	https://www.globenewswire.com/news-release/2026/11/19/3407102/14450/en/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026.html	curl(row820)	403	challenge_text=True
+2026-12-03 09:44:16 EST	https://www.broadcom.com/company/news/financial-releases/64841	python	200	challenge_text=True
+2026-12-03 09:44:18 EST	https://www.broadcom.com/company/news/financial-releases/64841	curl(row820)	200	challenge_text=True
+2026-12-03 09:46 EST	CORRECTION	the two rows for https://www.broadcom.com/company/news/financial-releases/64841 (09:44) were NOT refusals: HTTP 200, real page (title and meta name the date); the old body-wide challenge regex matched a contact-form captcha string and the passive Cloudflare script. The curl request at 09:44:18 was therefore not needed under row 820.
