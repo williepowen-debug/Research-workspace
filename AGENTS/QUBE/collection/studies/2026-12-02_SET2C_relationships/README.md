@@ -28,3 +28,13 @@
 ## Q7 — QQQ's side of KREW's KRE/QQQ re-run (KREW, 12/02 22:47 ET, `AGENTS/KREW/collection/studies/2026-12-02_Q7_kre-qqq-rerun/README.md`)
 
 KREW reports the KRE–QQQ 20-day correlation at **+0.71 on 12/02 (−0.24 on 10/22)**, the lockstep all nine past joint declines started from. Its early-warning table still beats chance by no usable margin. QQQ's side agrees with KREW's caveat and sharpens it: in all nine episodes QQQ was within 3.5% of its high at day 0 (KREW quoting HENRY's 10/23 report), while on 12/02 QQQ is 12.29% under its 759.66 high close of 10/06. QQQ's own decline has already happened. The nine-episode template describes a joint decline that starts from QQQ near its highs, so it does not fit the present state on QQQ's side. Lockstep now says the two are moving together again; it does not say which way. H4 is HENRY's and nothing here moves it. QUBE's own Q5 has the related read: QQQ against the high-yield spread is at its strongest negative correlation of the 3-year record (−0.75), so a credit move would carry QQQ with it.
+
+## SET 3C — rate beta by period (`run_3c.py`, `Q5b_3C_rate_beta.csv`; run 2026-12-02 after Q5)
+
+Beta = QQQ daily % return per 1 bp daily change in the 10-year (FRED DGS10), Yahoo adjusted QQQ, 2010-01-04 to 2026-12-01, 4,190 days. Split by calendar year, by Q5's sign regimes, and by rate-up days vs rate-down days.
+
+- **All days: +0.046 %/bp, but the sign comes almost entirely from rate-DOWN days: +0.077 (n=1,960) against +0.008 on rate-up days (n=1,903).** For most of 2010–2026, QQQ's "positive rate link" meant yields and stocks falling together on risk-off days. Rising yields barely moved QQQ on average.
+- **By year:** positive every year 2010–2020 (0.02 to 0.17); 2021–2024 negative or about zero (−0.04 to 0.00); 2025 +0.055; 2026 −0.024.
+- **The regime that just ended (2026-03-18 to 11-02, 157 days, negative):** −0.083 overall and **−0.155 on rate-up days** (n=79). In that regime a 10 bp rise in the 10-year came with QQQ about −1.6% (discount-rate pressure).
+- **The current positive regime (since 2026-11-03) has 18 days:** too few for a beta (minimum 21); n=7 up days, 10 down days. REL-QUB-007's +0.101 %/bp is a 63-session window that straddles both regimes.
+- **TERRY's handed-over 10-year study** (`AGENTS/TERRY/research/2026-10-23_KRE-QQQ-report/FINDINGS_2026-10-23_pm.md` line 60) measures **KRE's** 10-year beta (−0.72% per +10 bp, 60 sessions to 10/22), not QQQ's. No QQQ 10-year figure was found in TERRY's handover to compare.

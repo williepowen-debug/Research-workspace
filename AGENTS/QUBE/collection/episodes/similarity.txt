@@ -1,0 +1,7 @@
+Episodes: 35 (15 ^NDX pre-1999, 20 QQQ); eligible for similarity: 12
+Present: depth_pct -19.9, sessions_peak_to_trough 33, d10y_bp -35.0, chips_rel_pp -16.84, breadth even (-0.19), rebound point 2026-11-30
+Three nearest (z-scored Euclidean over depth_pct, sessions_peak_to_trough, d10y_bp, chips_rel_pp):
+      peak     trough  distance  depth_pct  sessions_peak_to_trough  d10y_bp  chips_rel_pp breadth  recovered  fwd63_trough  fwd63_rb  fwd126_rb
+2024-07-10 2024-08-07      1.20     -13.56                       20    -32.0        -11.26  narrow 2024-11-06         13.21      7.97      13.69
+2025-02-19 2025-04-08      1.54     -22.88                       34    -27.0         -7.19    even 2025-06-24         33.50     18.93      31.05
+2026-06-02 2026-07-29      1.81     -11.32                       39     21.0         -8.93  narrow 2026-09-22          8.99       NaN        NaN
