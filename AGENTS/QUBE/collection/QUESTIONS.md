@@ -133,3 +133,12 @@ Read KREW's 12/02 re-run of the 2026-10-23 transition-signature study (`PROME/re
 **Outcome:** the NEXT 63-session QQQ/SPY % change (positive = QQQ catches up), and QQQ's own 63-session return beside it.
 **Comparison:** DRIFT = every eligible day's next 63-session QQQ/SPY change.
 **Pre-stated reading:** INFORMATIVE only if the episodes' median next-63 relative change differs from DRIFT's median by 2.0 points or more AND there are at least 8 episodes AND at least 65% of episodes share the sign of that difference; else TESTED, NO EDGE. Direction either way (reversal or persistence) counts.
+
+## Q16 — credit-only: inside an older rebound, does a widening high-yield spread mean more failures? (written 2026-12-03 13:11 EST from `date`, BEFORE any Q16 outcome is read; PROME packet 03f102ce75 item 2; method on LIQUID's answer b86f6c2597)
+
+**Data:** ^NDX daily closes (A1). High-yield option-adjusted spread FRED BAMLH0A0HYM2, percent: VIOLET's FROZEN copy `AGENTS/VIOLET/workbook/hy_oas_fred.csv` (1996-12-31 to 2026-04-09, cited as VIOLET's), spliced with the live FRED copy QUBE saved 12/02 (`studies/2026-12-02_SET2C_relationships/sources/fred_BAMLH0A0HYM2.csv`) for later dates; the two are compared on their overlap and the difference printed before any outcome. **Credit measure:** the 20-session change in the spread, in bp (no rate leg, so no duration matching).
+**Situation and episodes:** Q12's rebound on ^NDX (10%+ under the 252-session high close AND 5%+ over the prior 20-session low), situation days from 1997-12-01 (the first day with 252 sessions of index history and 20 sessions of spread), 1999–2003 excluded, to 2026-09-01; de-clustered first, labelled once on the first day.
+**Rebound age held fixed (the test):** among OLDER episodes (^NDX 20-session return > 0): **WIDENING** = spread 20-session change > 0 bp; **NARROWING** = ≤ 0 bp.
+**Outcome:** the 20-session low broken within 63 sessions.
+**Pre-stated reading:** INFORMATIVE only if WIDENING's rate exceeds NARROWING's by 15 points or more AND each arm has at least 8 episodes AND WIDENING exceeds all OLDER episodes by at least 7.5 points; fewer than 8 in either arm: TOO FEW TO SAY; else TESTED, NO EDGE. Fisher p printed beside it.
+**Description only:** the same split among YOUNG episodes, and among all episodes; today's spread change (11/03 to 12/01: 3.40 to 3.51, +11 bp on QUBE's saved copy).
