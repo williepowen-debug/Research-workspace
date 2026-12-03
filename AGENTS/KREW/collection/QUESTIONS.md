@@ -254,3 +254,45 @@
 **Periods:** TEST = episodes through 2018-12-31; HOLDOUT = 2019 on.
 **Graded reading (one):** BREAK's RECLAIM5 rate against MATCH's. A LEVEL if BREAK is 15 points or more higher in TEST (8+ episodes) and HOLDOUT the same sign at half the size or more (8+). NO EDGE (the line is the volatility) if under 15 points. Otherwise TOO FEW TO SAY. RECLAIM20 and the per-episode table are descriptive. A placebo is built in: MATCH holds the distance and the volatility fixed and drops only "it was a broken low".
 **Today:** 12/03's distance (to $68.32) is computed at its settled close; it is in no count.
+
+## SET 6 — KRE and the level of yields: Q16 to Q20 (written 2026-12-03 after 16:00 ET, BEFORE any new data is pulled or any new outcome read; Will's word in KREW's window 15:58 ET, "Lets research this deeper", after OBS-KRW-050; the commit is the timing receipt)
+
+**What was already seen before these were written (stated so no reader mistakes a seen pattern for a test):** SET 3C (`rates/README.md`: beta to the 10Y change by year and era; up and down days) and OBS-KRW-050 (`rates/level_cut_2026-12-03/`: the beta by prior-day 10Y level, and the 2006–07 vs 2023–26 split at 4.5%+). Every KRE day 2006-06 to 2026-12-01 has therefore been looked at for the beta. Q16 is built so its graded reading is scored on data NOT yet seen (regional banks before KRE existed, 1990–2005). Q17's forward returns, Q18's payroll and big-move days, Q19's real yield and breakeven split and Q20's holdings betas have not been read.
+
+**Shared data (pulled once into `studies/2026-12-03_SET6/source/` with read time and sha256):** FRED DGS10 (have, from 1962), DFII10 (10-year real yield, from 2003), T10YIE (10-year breakeven, from 2003), all on observation dates. Yahoo daily closes with dividends: KRE and SPY (have); ^GSPC from 1990 (price only, the market control before SPY's dividends file is used); and the PRE-KRE BASKET: every KRE holding at 12/01 (`2026-12-02_holdings/holdings_2026-12-01.csv`) whose Yahoo history starts on or before 1990-01-02, equal-weighted daily (a name joins on its first return). Survivorship bias stated before the run: these are the banks that survived to 2026. The basket's fidelity is checked against KRE on 2006-06-23 to 2026-12-01 (correlation of daily returns, and of yearly betas) and reported beside every result.
+**Beta:** as SET 3C, percent return per +1 bp of daily DGS10 change, OLS; "per +10 bp" = ×10 in prose.
+**GAP:** DGS10 minus its trailing 1,260-observation (about 5-year) mean, in percentage points. Chosen before the run as a proxy for how far today's rate sits above the rates at which banks' existing bonds and fixed-rate loans were booked. 3-year (756) and 7-year (1,764) versions are descriptive robustness only.
+
+## Q16 — Level, or distance above the recent past? What explains KRE's sign flip (written as SET 6 above)
+
+**Why:** OBS-KRW-050 showed the beta falls as the level rises, but 2006–07 at the same level kept a positive beta. Two explanations: LEVEL (high yields per se) and GAP (yields far above where they were 5 years earlier).
+**Fit (on seen data):** on KRE 2006-06-23 to 2026-12-01, daily KRE return = a + b·Δ10Y + c·Δ10Y·Z, once with Z = prior-day LEVEL and once with Z = prior-day GAP. Each model's implied beta = b + c·Z.
+**Score (on unseen data):** PRE-KRE BASKET, 1990-01-02 to 2005-12-30: the realized beta per calendar year (16 years), against each model's implied beta at that year's mean Z. Benchmark NAIVE = the constant BEFORE-2022 KRE beta (+0.152).
+**Graded reading (one):** mean absolute error over the 16 years. GAP FITS BETTER if GAP's error is 0.75 × LEVEL's or less; LEVEL FITS BETTER if LEVEL's is 0.75 × GAP's or less; otherwise NEITHER. Either model's error above NAIVE's is reported as "no better than a constant". Labels map to the charter: a model that wins and also beats NAIVE = TESTED, INFORMATIVE (as an explanation of the beta, not a return forecast); NEITHER = TESTED, NO EDGE.
+**Limits stated before the run:** 16 yearly points; a survivor basket, not KRE; 1990–2005 has its own events (1994, 1998, 2001); a beta is co-movement, not exposure (REGINALD's).
+
+## Q17 — Does a large GAP forecast KRE's next quarter against the market?
+
+**Data:** KRE minus SPY (from 2006-06-23), PRE-KRE BASKET minus ^GSPC before that, from 1990-01-02 (GAP needs 1,260 prior observations: DGS10 runs from 1962, so GAP exists from 1990).
+**Blocks:** non-overlapping 63-session blocks from the first session of 1990; the block's GAP is the prior-day GAP at its first session.
+**Arms:** HIGH = GAP +1.0 pp or more at the block start; REST = all other blocks.
+**Periods:** TEST = blocks starting 1990 to 2018; HOLDOUT = 2019 to the last complete block before 2026-12-01.
+**Graded reading (one):** HIGH's median 63-session relative return minus REST's. INFORMATIVE if −2.0 points or worse in TEST (8+ HIGH blocks) and HOLDOUT the same sign at half the size or more (8+); NO EDGE if better than −2.0 in TEST with 8+; otherwise TOO FEW TO SAY. The expectation before the run is TOO FEW TO SAY in HOLDOUT (GAP was above +1.0 only from 2022). Outright returns and the 2.0-pp cut are descriptive.
+
+## Q18 — Payroll days and big yield-move days in the high-yield era (descriptive, for Fri 12/04)
+
+**Data:** the CONFIRMED PAYROLLS sessions in `events/EVENT_DATES.tsv`; KRE, SPY, DGS10 as SET 3C.
+**Tables (descriptive, no graded reading):** (a) KRE minus SPY on payroll days, by the day's DGS10 change: −8 bp or more down, −8 to −3, −3 to +3, +3 to +8, +8 or more up; for BEFORE-2022 and 2022-ON separately, with counts. (b) The same buckets on all days, for 2022-ON, to show whether payroll days differ from any day with the same yield move. (c) Count of 2022-ON payroll days with KRE minus SPY −1.0 point or worse, by bucket. Medians and counts only; no bucket under 5 days is described in words.
+
+## Q19 — Which part of the 10Y hurts KRE now: the real yield or the inflation part?
+
+**Data:** DFII10 and T10YIE daily changes (bp); KRE and SPY.
+**Model:** KRE return = a + r·ΔREAL + i·ΔBREAKEVEN (both together), per period.
+**Periods:** EARLY = 2003-01-02 to 2021-12-31 (descriptive); TEST = 2022-01-03 to 2024-06-28; HOLDOUT = 2024-07-01 to 2026-12-01.
+**Graded reading (one):** D = r − i. REAL HURTS MORE if D is −0.03 %/bp or more negative in TEST with r's 95% interval below zero, and HOLDOUT the same sign at half the size or more. INFLATION PART HURTS MORE: the mirror (D +0.03 or more, i's interval below zero). Otherwise NO EDGE (neither part dominates). Same model on KRE minus SPY, descriptive.
+
+## Q20 — Which KRE holdings carry the rate sensitivity? (descriptive, SEEN at most)
+
+**Data:** the 12/01 holdings' daily closes in `relationships/2026-12-02/constituents/` (unadjusted; dividend days add small noise, stated), DGS10, SPY.
+**Measure:** per holding, 2024-01-02 to 2026-12-01, OLS of the holding's daily return on Δ10Y and SPY's return together; the Δ10Y coefficient (rate beta net of the market) and its t. Holdings with fewer than 500 returns are listed but not ranked.
+**Output:** the distribution (median, share negative, share with t below −2), the 15 most negative and 15 most positive, and the weight-weighted sum against KRE's own coefficient from the same model. Label SEEN; no reading graded. The 15 most negative go to REGINALD as a list to set against its balance-sheet reads (unrealized losses, CRE); whether they share a balance-sheet trait is REGINALD's to say, never KREW's.
