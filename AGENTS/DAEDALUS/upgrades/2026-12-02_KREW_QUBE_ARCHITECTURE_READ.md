@@ -56,9 +56,9 @@ C1 to C5 are one batch. C3 is the only item with a clock: it should be in place 
 
 `FLEET_MAP.tsv` rows for both desks re-cut this session (DOCKET line 1391 leg (b)): L0 to L2 on the scripted floor, confidence M.
 
-## Addendum, 2026-12-02 22:2x ET — tooling read (Will's question "is it all set up properly?")
+## Addendum, 2026-12-02 22:1x ET — tooling read (Will's question "is it all set up properly?")
 
-Read whole, not run: each desk's price build, relationships build and chart script (six files). Libraries checked by import in `.venv` (yfinance 1.4.1, pandas 3.0.3, matplotlib 3.11.2, numpy, openpyxl, scipy, requests): present. State: PROPOSED (T1 to T4), nothing sent.
+Read whole, not run: each desk's price build, relationships build and chart script (six files). Libraries checked by import in `.venv` (yfinance 1.4.1, pandas 3.0.3, matplotlib 3.11.2, numpy, openpyxl, scipy, requests): present. State: APPROVED by Will 22:18 ET ("yes send the packets, both windows are still open"); build packets sent to both live desks; builds pending.
 
 | # | Desk | Finding | Evidence |
 |---|---|---|---|
