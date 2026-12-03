@@ -77,7 +77,7 @@ These entries preserve the read/date stated, including then-pending items. Curre
 | 🟠 | ~Jan 4 (est.) | **Banxico November + `MAR-28` revision watch** | October posted 12/01 ⇒ `MAR-28` MISS (count −0.32%, record Sep→Oct +13.34%); re-read October in the Nov file | MARCO, LABOR, CARL |
 | 🟡 | ~Dec 4 (est.) | **Realtor.com November, `AZ-01` second scored print** | Oct +35.3pp CRITICAL | MARCO |
 | 🟡 | ~Jan 15 2027 (est.) | **FLHSMV H2 exchanges, pull-forward check** | Above H1's +3.0% fits a move ahead of 12/31/2026; direction only | MARCO, CORAL |
-| 🟡 | Dec 3 (re-dated 11/16) | **H-2A court status checkpoint** | 11/12 report NOT retrieved 11/16; read 11/12 + 12/3 reports; verify later rulings | MARCO, LABOR, CARL |
+| 🟡 | Dec 24 (re-dated 12/03) | **H-2A court status checkpoint** | 12/03: 10/22 report read (DOL on track for 12/30; UFW to seek back pay); 11/12 and 12/3 reports not in the public archive; no new rule in the Federal Register (`KB-MARCO-WFD-34`). Next: 12/24 report | MARCO, LABOR, CARL |
 | 🟠 | Dec 30 | **H-2A replacement-rule deadline / effective vacatur** | Court docket108; verify rates and transition; back pay contingent | MARCO, LABOR, CARL |
 | ✅ | read 11/16 | **StatCan OCTOBER — `ID-01` IDENTIFIED** (gap move −4.62pp, Sep −7.69pp; not common-mode) → TIMELINE | MARCO, PROME |
 | ✅ | read 11/29 | **NTTO October** overseas −19.31% vs 2019 (`VX-1.02` CRITICAL), YoY −7.24%, Florida −2.71% · **BTS August** all three FL airports negative raw, index −6.34% (ELEVATED, CONFOUNDED); July revised, MIA +0.08% · **StatCan Q3 BOP** US travel spending −13.32% 2-yr, Q2 revised to −5.53% YoY → TIMELINE | `VX-1.02` · `MAR-24` (observe only) · `KB-CAN-54` | MARCO, CORAL |

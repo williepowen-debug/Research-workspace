@@ -39,8 +39,9 @@ decline**. Ex-Spirit MCO GREW +11.13%. Without the carrier split the prediction
 would have been scored correct for the wrong reason.
 
 USAGE
-    python3 bts_airport_pull.py MCO FLL MIA          # all carriers
-    python3 bts_airport_pull.py --carrier NK MCO FLL # one carrier (mechanism test)
+    python3 bts_airport_pull.py MCO FLL MIA          # all carriers -> the baseline (only this form)
+    python3 bts_airport_pull.py --carrier NK MCO FLL --out <scratch>.tsv   # one carrier (mechanism test)
+    python3 bts_airport_pull.py SFB DAB MCO --out <scratch>.tsv            # any other airport set
 """
 import json
 import re
@@ -137,14 +138,16 @@ def main():
         i = args.index("--out")
         out = Path(args[i + 1])
         del args[i:i + 2]
-    elif carrier != "All":
+    airports = args or ["MCO", "FLL", "MIA"]
+    # 2026-12-03: the guard also covers an ALL-CARRIER pull of any other airport set
+    # (e.g. the SFB/DAB read) — the writer rebuilds the whole file from this run's airports,
+    # so `bts_airport_pull.py SFB DAB MCO` without --out replaced FLL and MIA too.
+    if out == OUT and (carrier != "All" or sorted(airports) != ["FLL", "MCO", "MIA"]):
         raise SystemExit(
-            "REFUSING to overwrite the all-carrier baseline with a carrier-filtered pull.\n"
-            f"  {OUT} holds carrier=All data for MCO/FLL/MIA and this run would replace it.\n"
+            "REFUSING to overwrite the baseline: it holds carrier=All data for exactly MCO/FLL/MIA,\n"
+            f"  {OUT}, and this run (carrier={carrier}, airports={' '.join(airports)}) would replace it.\n"
             "  Pass --out <path> to write the side query somewhere else, e.g.\n"
             f"    bts_airport_pull.py MCO FLL --carrier NK --out /tmp/nk.tsv")
-
-    airports = args or ["MCO", "FLL", "MIA"]
     s = requests.Session()
     pulled = {}
     for ap in airports:
