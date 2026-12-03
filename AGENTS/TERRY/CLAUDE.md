@@ -137,6 +137,7 @@ At closeout or after a trade review:
 1. Update `STATUS.md` with current focus and open trade-construction questions.
 2. Append/update `SETUPS.tsv` for each reviewed setup.
 3. If a full proposal was produced, add a summary row to `TRADE_BOOK.md`.
+3b. **Instrument position histories (Will 2026-12-02 21:43 ET, "A running history and observations would be helpful"):** when a capture, fill, booking or postmortem touches a KRE or QQQ line, add or update its row in `history/KRE_POSITION_HISTORY.md` or `history/QQQ_POSITION_HISTORY.md` (same rules as the file: source on every figure, an unseen disposition stays UNKNOWN), and send KREW or QUBE a one-line packet naming the row.
 4. If a trade was closed or died, append `POSTMORTEMS.md`.
 5. Commit only `AGENTS/TERRY/` files with scoped pathspecs. Push per root Git Protocol — **TERRY is the named live self-sweep exception** (self-pushes at closeout via `scripts/safe-push.sh`, ff-gated).
 
@@ -184,6 +185,7 @@ At closeout or after a trade review:
 | `options/` | External options research lane: `sources/` (raw, verbatim) → `RESEARCH.md` (graded claim) → an adopted rule. **Nothing is a TERRY rule until promoted.** Also holds `TENOR_DISCIPLINE_PARTB`. |
 | `grades/` · `research/` · `archive/` | Print-grade outputs · standing research (signal-combination etc.) · retired ≥60d material (`git mv` target per root Data Hygiene). |
 | `inbox/` · `outbox/` | Incoming packets — **`inbox/` and `inbox/<AGENT>/` are surfaced by `boot.py` since 7/30** (they were read by neither script nor protocol before; a WALTER IMMEDIATE sat unread a whole session — DAEDALUS S3). Consume then `git mv` to `processed/`. **Outbox: `git mv` to `outbox/delivered/` once the loop closes** — top level is OPEN loops only, so its depth is a real signal (was 14 packets deep, oldest 33d, all indistinguishable — DAEDALUS S2). |
+| `history/` | **Will's KRE and QQQ position histories** (Will 2026-12-02): every line held, its source, its outcome or UNKNOWN, and counted observations. Read by KREW and QUBE; TERRY maintains (WRITE-BACK 3b). Broker is truth; these are the record as captured. |
 | `board_log.tsv` | **BOARD consumption ledger — the §3.5 exemption's warrant.** One row per `action:`-line SIG-W id: `timestamp_read · signal_id · disposition · source · notes`, disposition ∈ `acted`/`noted`/`superseded`/`info-only`. Read by **BOOT step 5a** (ID-diff, exits nonzero on an unlogged id ≥2d) and by PROME's `exempt_gap.py` from outside. ⚠️ **Acted-and-unlogged is the failure shape neither can see:** to a third party a consumed signal and an unread one are identical until a row exists. ⛔ **A row you have not read is worse than no row.** |
 | `workbook/` | ⚠️ **Holds `LEDGER_GLOB`: do not delete it; that file is the enforcement wiring** for `python3 scripts/ledger_staleness.py TERRY`. The ledgers (`SETUPS.tsv`, `PAPER_BOOK.tsv`, `SIGNALS.tsv`, `daytrading/LEDGER.tsv`) live at top level by design; `*.tsv` is a resolution rule, so a new ledger auto-enrolls. |
 
