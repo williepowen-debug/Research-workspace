@@ -1,0 +1,51 @@
+69 month-named files; 13 with a later-dated heading
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:213	# ROTATION #2 — 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:217	### ROTATION #2 (2026-09-01) — Subprime Auto 60+ DQ — full row as it stood 2026-09-01 before rotation #2 (contains the s
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:223	### ROTATION #2 (2026-09-01) — Masthead as it stood at the 2026-08-27 session close
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:230	# ROTATION #3 — 2026-09-01 — PREDICTIONS mirror thinned
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:234	### CRL-05 — full STATUS 'Current' cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:238	### CRL-08 — full STATUS 'Current' cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:242	### CRL-10 — full STATUS 'Current' cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:246	### CRL-17 — full STATUS 'Current' cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:250	### CRL-21 — full STATUS 'Current' cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:254	### CRL-22 — full STATUS 'Current' cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:258	### CRL-23 — full STATUS 'Current' cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:262	### CRL-28 — full STATUS 'Current' cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:266	### CRL-29 — full STATUS 'Current' cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:270	### CRL-27 — full STATUS 'Current' cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:277	# ROTATION #4 — 2026-09-01 — dashboard cells thinned
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:281	### CC 90+ DQ — full STATUS cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:285	### Auto 90+ DQ — full STATUS cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:289	### Student Loan 90+ DQ — full STATUS cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:293	### Student Loan Defaults — full STATUS cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:297	### **FHA/VA — where housing distress is concentrating** *(DEWEY — full STATUS cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:301	### **ISM — JULY MANUFACTURING (rel ~8/1), captured 8/15 · ⚠️ th — full STATUS cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:305	### **Small business — COUNTER-SIGNAL** *(POP final refresh 7/24 — full STATUS cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:309	### **CPI JULY (rel Wed 8/12) — ⛔ THE PRE-REGISTERED DO-NOT-GRAD — full STATUS cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:313	### Retail Sales MoM — full STATUS cell as it stood 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:320	# ROTATION #5 — 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:403	# ROTATION #6 — 2026-09-01 (final pass to get STATUS UNDER THE CAP)
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:446	# ROTATION #7 — 2026-09-01
+AGENTS/CARL/status_archive/STATUS_ARCHIVE_2026-08.md:497	# ROTATION #8 — 2026-09-01 — EXIT RULES de-duplicated
+AGENTS/DAEDALUS/archive/EVOLUTION_ARCHIVE_2026-09.md:269	## block 8 — entries 2026-09-12 (u) and 2026-09-08 (a), rotated verbatim 2026-10-09; crc32 fe6cc6b0; 5035 B
+AGENTS/LIQUID/workbook/DEMAND_HOLE_AUCTION_PREREG_2026-07.md:11	## ⚠️ ANNOTATED 2026-08-24 — the VERDICT stands; TWO of its PREMISES have since been invalidated. Read this before citin
+AGENTS/MIDAS/analysis/LESSONS_ARCHIVE_2026-09.md:181	# L-53 — 2026-10-01 — A stale hand-maintained contract map does not fail quiet; it certifies the dying contract
+AGENTS/MIDAS/analysis/OPEN_ITEMS_ARCHIVE_2026-10.md:38	## Rotated 2026-11-29 from OPEN_ITEMS.md (read-cap rotation, charter closeout step 4b; verbatim, OFF the boot path)
+AGENTS/MIDAS/analysis/OPEN_ITEMS_ARCHIVE_2026-10.md:52	## Rotated 2026-11-29 from OPEN_ITEMS.md, second cut (October 25 to October 28 blocks; verbatim, OFF the boot path)
+AGENTS/MIDAS/analysis/STATUS_ARCHIVE_2026-08.md:302	## ROTATED OUT OF `STATUS.md` 2026-09-02 (read-cap rotation; MOVED, never deleted)
+AGENTS/MIDAS/analysis/STATUS_ARCHIVE_2026-08.md:318	### Rotated 2026-09-02 (second pass — read-cap): the SELF-CORRECTION section, verbatim
+AGENTS/MIDAS/analysis/STATUS_ARCHIVE_2026-08.md:320	## 🔴 SELF-CORRECTION — three published base rates were computed on the wrong window (**CLOSED; rotated 2026-09-02**)
+AGENTS/MIDAS/analysis/STATUS_ARCHIVE_2026-08.md:325	### Rotated 2026-09-02 (third pass — read-cap): the compressed MIDAS-06 STATUS block, verbatim
+AGENTS/MIDAS/analysis/STATUS_ARCHIVE_2026-08.md:327	### ⛔ MIDAS-06 — GRADED TERMINAL 8/31: **(a) DIVERGE PERSISTS. CLOSED.** *(compressed 2026-09-02; full record → `analysi
+AGENTS/MIDAS/analysis/STATUS_ARCHIVE_2026-10.md:162	## Moved verbatim from STATUS.md on 2026-11-06 (read-cap rotation; dated blocks October 23 to 26, and the October 28 and
+AGENTS/OTTO/archive/EDGAR_8K_MONITOR_bank-watchlist_2026-03_to_2026-08.md:1	# EDGAR 8-K Monitor — FROZEN bank-watchlist half (archived verbatim 2026-10-14, s029)
+AGENTS/VULCAN/archive/NEXUS_BRIEF_ARCHIVE_2026-07.md:1	# VULCAN — NEXUS_BRIEF ARCHIVE (2026-07-12 → 2026-08-03)
+AGENTS/VULCAN/archive/SCRATCH_ARCHIVE_2026-08.md:629	# ⛔ ROTATED FROM `SCRATCH.md` 2026-09-06 — VERBATIM, crc32 `0x1f658437`, 8,190 B
+AGENTS/VULCAN/archive/SCRATCH_ARCHIVE_2026-09.md:221	## 📦 Moved VERBATIM from `SCRATCH.md` on 2026-10-08 (READ-CAP rule 5: SCRATCH was 24,310 B = 75% of the 32,550 B budget
+AGENTS/VULCAN/archive/STATUS_ARCHIVE_2026-07.md:78	## Appended 2026-08-21 (pass 7) — records moved out of `STATUS.md` at its <250-line cap
+AGENTS/VULCAN/archive/STATUS_ARCHIVE_2026-07.md:98	## Appended 2026-08-21 (pass 8) — the 8/21 morning-boot record, moved at the <250-line cap
+AGENTS/VULCAN/archive/STATUS_ARCHIVE_2026-07.md:102	### (2026-08-21 morning-boot record — retained)
+AGENTS/VULCAN/archive/STATUS_ARCHIVE_2026-07.md:108	## Appended 2026-08-21 (pass 8) — PASS 6 session record, moved at the <250-line cap
+AGENTS/VULCAN/archive/STATUS_ARCHIVE_2026-07.md:187	## BOTTOM LINE — 2026-08-21 end-of-session (MOVED HERE 2026-08-27, not deleted)
+AGENTS/VULCAN/archive/STATUS_ARCHIVE_2026-07.md:209	## 2026-08-21 SESSION RECORDS (passes 7, 8, 9) — moved from `STATUS.md` at the 2026-08-27 PM closeout
+AGENTS/WATT/status_archive/STATUS_ARCHIVE_2026-08.md:142	## ⛔ CONTAINER CLOSED 2026-09-02

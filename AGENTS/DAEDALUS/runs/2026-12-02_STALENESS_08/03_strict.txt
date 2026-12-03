@@ -1,0 +1,69 @@
+⚠️  [AEOLUS] 6 stale ledger(s) behind STATUS: SERIES.tsv (+34d behind), STORMS.tsv (+34d behind), EVENTS.tsv (+34d behind), SERIES.tsv (+34d behind), FLOW.tsv (+34d behind), SCHEMA.tsv (+157d behind)
+  perimeter [AEOLUS]: 19 ledger(s) scanned; 1 TSV(s) NOT scanned by this pass: registry/corrections_receipts.tsv
+⚠️  [BOND] 1 stale ledger(s) behind STATUS: SCHEMA.tsv (+249d behind)
+  perimeter [BOND]: 4 ledger(s) scanned; 11 TSV(s) NOT scanned by this pass: analysis/2026-10-07_catchup/VX_pre-continuation.tsv, docket/CATALYSTS.tsv, monitors/FOMC_CALENDAR.tsv, monitors/RETIRED_TOKENS.tsv (+7 more)
+⚠️  [BRENT] 1 stale ledger(s) behind STATUS: SCHEMA.tsv (+85d behind)
+  perimeter [BRENT]: 13 ledger(s) scanned; 21 TSV(s) NOT scanned by this pass: audits/2026-10-12_desk-health/CATALYSTS-before.tsv, audits/2026-10-26_key-file-review/before/docket/CATALYSTS.tsv, audits/2026-10-26_key-file-review/before/workbook/COT_VINTAGES.tsv, demand_destruction/data/yanbu_berth_2026-09-25.tsv (+17 more)
+⚠️  [BROCK] 3 stale ledger(s) behind STATUS: FLOW.tsv (+33d behind), PREDICTIONS_ARCHIVE.tsv (+144d behind), SCHEMA.tsv (+263d behind)
+  perimeter [BROCK]: 13 ledger(s) scanned; 10 TSV(s) NOT scanned by this pass: registry/corrections_receipts.tsv, research/2026-10-14_wave/fsk_may8_commitments.tsv, research/2026-10-29_arcc-mfic-shared/PAIRS.tsv, research/2026-10-31_R2-review/NAV_DISCOUNT_39.tsv (+6 more)
+⚠️  [CARL] 27 stale ledger(s) behind STATUS: COVERAGE.tsv (+34d behind), ML.tsv (+34d behind), SCHEMA.tsv (+235d behind), DRIVER_ECONOMICS.tsv (+35d behind), ML.tsv (+35d behind), PLATFORM.tsv (+35d behind), PREDICTIONS.tsv (+35d behind), SCHEMA.tsv (+236d behind), PREDICTIONS.tsv (+35d behind), PROVIDER.tsv (+35d behind, UNATTENDED (attention 36d)), REGULATORY.tsv (+35d behind, UNATTENDED (attention 36d)), SCHEMA.tsv (+34d behind), CARRIER.tsv (+35d behind), ML.tsv (+35d behind), PREDICTIONS.tsv (+35d behind), SCHEMA.tsv (+235d behind), STATE_MARKET.tsv (+35d behind), VX.tsv (+35d behind), ML.tsv (+34d behind), SCHEMA.tsv (+235d behind), SECTOR.tsv (+34d behind), TARIFF.tsv (+34d behind), VX.tsv (+34d behind), CASCADE.tsv (+35d behind, UNATTENDED (attention 36d)), SCHEMA.tsv (+110d behind), TIMELINE.tsv (+35d behind, UNATTENDED (attention 115d)), SCHEMA.tsv (+130d behind)
+  perimeter [CARL]: 52 ledger(s) scanned; 14 TSV(s) NOT scanned by this pass: board/BOARD_LOG.tsv, board/BOARD_STAGING_2026-07-18.tsv, book/PAPER_SLEEVE.tsv, docket/CATALYSTS.tsv (+10 more)
+⚠️  [CORAL] 1 stale ledger(s) behind STATUS: FL_ENROLLMENT.tsv (+66d behind)
+  perimeter [CORAL]: 4 ledger(s) scanned; 3 TSV(s) NOT scanned by this pass: registry/READS_DECLARATION.tsv, registry/corrections_receipts.tsv, research/2026-11-17_WQ704_financed-series.tsv
+⚠️  [CREED] 1 stale ledger(s) behind STATUS: SCHEMA.tsv (+64d behind)
+  perimeter [CREED]: 11 ledger(s) scanned; 6 TSV(s) NOT scanned by this pass: evals/results.tsv, evals/results_v2.tsv, research/data/2026-10-22_fdic_restructured_nfnr_series.tsv, research/data/2026-10-28_case_residual_flags_patch.tsv (+2 more)
+⚠️  [CRUISE] 1 stale ledger(s) behind STATUS: SCHEMA.tsv (+255d behind)
+  perimeter [CRUISE]: 5 ledger(s) scanned; 5 TSV(s) NOT scanned by this pass: registry/corrections_receipts.tsv, research/2026-10-25_ports/observations.tsv, research/2026-10-25_stale_sweep_phase1/FINDINGS.tsv, research/2026-10-25_stale_sweep_phase1/INVENTORY.tsv (+1 more)
+  perimeter [CYPHER]: 7 ledger(s) scanned; 2 TSV(s) NOT scanned by this pass: docket/CATALYSTS.tsv, registry/corrections_receipts.tsv
+  perimeter [DAEDALUS]: 7 ledger(s) scanned; 61 TSV(s) NOT scanned by this pass: design/2026-10-20_L496_SEED_ROWS.tsv, profiles/_evidence/AEOLUS_2026-12-02.evidence.tsv, profiles/_evidence/BOND_2026-12-02.evidence.tsv, profiles/_evidence/BRENT_2026-12-02.evidence.tsv (+57 more)
+⚠️  [FALCON] 1 stale ledger(s) behind STATUS: SCHEMA.tsv (+143d behind)
+ℹ️  [FALCON] 2 declared-quiet ledger(s) not counted stale (Cadence: declaration, WQ-147): FLOW.tsv (EVENT-DRIVEN re-pull 2026-11-29), WARRISK.tsv (EVENT-DRIVEN re-pull 2026-11-29)
+  perimeter [FALCON]: 6 ledger(s) scanned; 5 TSV(s) NOT scanned by this pass: domain/casualties/CASUALTIES.tsv, domain/energy-strikes/STRIKES.tsv, domain/vessel-incidents/VESSELS.tsv, registry/corrections_receipts.tsv (+1 more)
+⚠️  [FERT] 2 stale ledger(s) behind STATUS: FARM_ECONOMICS.tsv (+37d behind), SCHEMA.tsv (+258d behind)
+  perimeter [FERT]: 14 ledger(s) scanned; 5 TSV(s) NOT scanned by this pass: registry/READS_DECLARATION.tsv, registry/corrections_receipts.tsv, research/2026-10-26_buildout/SOURCE_INDEX.tsv, research/2026-11-29_refresh/REVISIONS.tsv (+1 more)
+ℹ️  [FLG] 4 declared-quiet ledger(s) not counted stale (Cadence: declaration, WQ-147): MATURITY_WALL.tsv (SCHEDULED next_due 2027-03-01), MI3_FLG.tsv (SCHEDULED next_due 2027-02-14), NONACCRUAL_FLOW.tsv (SCHEDULED next_due 2027-03-01), RGB_GUIDELINES.tsv (SCHEDULED next_due 2027-05-03)
+  perimeter [FLG]: 7 ledger(s) scanned; 1 TSV(s) NOT scanned by this pass: registry/corrections_receipts.tsv
+  perimeter [GIBBS]: 4 ledger(s) scanned; 2 TSV(s) NOT scanned by this pass: docket/CATALYSTS.tsv, registry/corrections_receipts.tsv
+  perimeter [HANS]: 7 ledger(s) scanned; 3 TSV(s) NOT scanned by this pass: registry/HANS_T_FIRED_LOG.tsv, registry/THRESHOLDS.tsv, registry/corrections_receipts.tsv
+⚠️  [HAWK] 1 stale ledger(s) behind STATUS: SCHEMA.tsv (+84d behind)
+  perimeter [HAWK]: 6 ledger(s) scanned; 4 TSV(s) NOT scanned by this pass: domain/energy-strikes/STRIKES.tsv, domain/europe-rearm/INCURSIONS.tsv, registry/corrections_receipts.tsv, thesis/PREDICTIONS.tsv
+  perimeter [HENRY]: 8 ledger(s) scanned; 4 TSV(s) NOT scanned by this pass: evals/results.tsv, registry/corrections_receipts.tsv, research/2026-10-04_ISM-services-owner-adoption/forecast.tsv, research/2026-10-08_ISM-services-september-grade/provenance.tsv
+⚠️  [HOMER] 1 stale ledger(s) behind STATUS: SCHEMA.tsv (+34d behind)
+  perimeter [HOMER]: 10 ledger(s) scanned; 10 TSV(s) NOT scanned by this pass: data/series/FETCH_LOG.tsv, docket/CATALYSTS.tsv, registry/FILING_LABELS.tsv, registry/THRESHOLDS.tsv (+6 more)
+⚠️  [ISHM] 1 stale ledger(s) behind STATUS: PREDICTIONS.tsv (+39d behind, UNATTENDED (attention 41d))
+  perimeter [ISHM]: 5 ledger(s) scanned; 11 TSV(s) NOT scanned by this pass: PERIMETER.tsv, data/CALIBRATION.tsv, data/EQUIPMENT_QUARTERLY.tsv, data/HARD_DATA_MONTHLY.tsv (+7 more)
+  perimeter [KREW]: 2 ledger(s) scanned; 5 TSV(s) NOT scanned by this pass: collection/refresh_2026-12-02/MANIFEST.tsv, collection/reginald_2026-10-12/COPY_MANIFEST.tsv, collection/reginald_2026-10-12/market-technicals/RESEARCH_INDEX.tsv, collection/reginald_2026-10-12/market-technicals/SNAPSHOTS.tsv (+1 more)
+⚠️  [LABOR] 1 stale ledger(s) behind STATUS: SCHEMA.tsv (+268d behind)
+  perimeter [LABOR]: 7 ledger(s) scanned; 3 TSV(s) NOT scanned by this pass: docket/CATALYSTS.tsv, docket/WARN_COHORT.tsv, registry/corrections_receipts.tsv
+  perimeter [LIQUID]: 6 ledger(s) scanned; 5 TSV(s) NOT scanned by this pass: registry/corrections_receipts.tsv, research/2026-10-19_equity-financing/conditional/events.tsv, research/2026-10-19_equity-financing/conditional/funding-evidence.tsv, research/2026-10-19_equity-financing/maturities.tsv (+1 more)
+⚠️  [MARCO] 1 stale ledger(s) behind STATUS: VX.tsv (+38d behind)
+  perimeter [MARCO]: 5 ledger(s) scanned; 29 TSV(s) NOT scanned by this pass: baselines/banxico_destination_states.tsv, baselines/banxico_monthly.tsv, baselines/beef_belt_layoffs.tsv, baselines/bts_airport_pax.tsv (+25 more)
+⚠️  [MIDAS] 1 stale ledger(s) behind STATUS: SCHEMA.tsv (+142d behind)
+  perimeter [MIDAS]: 5 ledger(s) scanned; 11 TSV(s) NOT scanned by this pass: KB_METALS.tsv, METALS_CATALOG.tsv, analysis/BEFORE_MAINTENANCE_2026-10-12_FLOW.tsv, analysis/BEFORE_MAINTENANCE_2026-10-12_VX.tsv (+7 more)
+  perimeter [NEXUS]: 6 ledger(s) scanned; 27 TSV(s) NOT scanned by this pass: analysis/PRED-50_grading_log.tsv, analysis/WQ342_grading_log.tsv, brief_fallback_log.tsv, registry/corrections_receipts.tsv (+23 more)
+  perimeter [ORACLE]: 7 ledger(s) scanned; 8 TSV(s) NOT scanned by this pass: kalshi_watchlist.tsv, registry/corrections_receipts.tsv, watchlist.tsv, workbook/F1_BRIER.tsv (+4 more)
+⚠️  [OSPREY] 1 stale ledger(s) behind STATUS: SCHEMA.tsv (+143d behind)
+ℹ️  [OSPREY] 1 declared-quiet ledger(s) not counted stale (Cadence: declaration, WQ-147): WARRISK.tsv (EVENT-DRIVEN re-pull 2026-11-29)
+  perimeter [OSPREY]: 5 ledger(s) scanned; 45 TSV(s) NOT scanned by this pass: domain/energy-strikes/STRIKES.tsv, domain/energy-strikes/feed/FEED_CANDIDATES_2026-09-08.tsv, domain/energy-strikes/feed/FEED_CANDIDATES_2026-09-19.tsv, domain/energy-strikes/feed/FEED_CANDIDATES_2026-09-20.tsv (+41 more)
+  perimeter [OTTO]: 12 ledger(s) scanned; 21 TSV(s) NOT scanned by this pass: registry/corrections_receipts.tsv, research/2026-10-19_L708/events.tsv, research/2026-10-19_L708/issuer_coverage.tsv, research/2026-10-19_L708/sources_manifest.tsv (+17 more)
+  perimeter [OZK]: 4 ledger(s) scanned; 1 TSV(s) NOT scanned by this pass: registry/corrections_receipts.tsv
+  perimeter [QUBE]: 2 ledger(s) scanned; 1 TSV(s) NOT scanned by this pass: registry/corrections_receipts.tsv
+⚠️  [RED] 4 stale ledger(s) behind STATUS: WATCHLINES.tsv (+48d behind), OUTCOME_SPEC.tsv (+49d behind), SCHEMA.tsv (+48d behind), VX.tsv (+49d behind)
+  perimeter [RED]: 14 ledger(s) scanned; 3 TSV(s) NOT scanned by this pass: handoff_WALTER/bifurcation_classification_2026-05-06.tsv, registry/FALSIFICATION_TRIGGERS_SCAN.tsv, registry/corrections_receipts.tsv
+  perimeter [REGINALD]: 16 ledger(s) scanned; 36 TSV(s) NOT scanned by this pass: board/BOARD_LOG.tsv, domain/research/capital-rewrite-2026/KB_ADDITIONS.tsv, registry/PREDICTION_RESOLVE_BY.tsv, registry/REG_T02_EXIT_LOG.tsv (+32 more)
+⚠️  [SAM] 2 stale ledger(s) behind STATUS: FLOW_ARCHIVE.tsv (+188d behind), KB_ARCHIVE.tsv (+82d behind)
+  perimeter [SAM]: 19 ledger(s) scanned; 17 TSV(s) NOT scanned by this pass: docket/CATALYSTS.tsv, evals/results.tsv, registry/READS_DECLARATION.tsv, registry/corrections_receipts.tsv (+13 more)
+ℹ️  [TERRY] 1 declared-quiet ledger(s) not counted stale (Cadence: declaration, WQ-147): SIGNALS.tsv (EVENT-DRIVEN re-pull 2026-10-22)
+  perimeter [TERRY]: 7 ledger(s) scanned; 5 TSV(s) NOT scanned by this pass: registry/corrections_receipts.tsv, research/2026-10-19_broker-reconcile/ACTIVITY.tsv, research/2026-10-20_broker-receipt/ACTIVITY.tsv, research/2026-11-06_coupling-test/data/ncep_u60.tsv (+1 more)
+⚠️  [VIOLET] 2 stale ledger(s) behind STATUS: SCHEMA.tsv (+234d behind), VX_M1_HISTORY.tsv (+125d behind)
+  perimeter [VIOLET]: 18 ledger(s) scanned; 25 TSV(s) NOT scanned by this pass: reports/2026-09-14_inbox/consumption.tsv, research/2026-10-14_accuracy-sweep/expired-kb-review.tsv, research/2026-10-14_accuracy-sweep/inventory-before.tsv, research/2026-10-14_data-refresh/freshness.tsv (+21 more)
+⚠️  [VULCAN] 1 stale ledger(s) behind STATUS: SCHEMA.tsv (+40d behind)
+  perimeter [VULCAN]: 13 ledger(s) scanned; 8 TSV(s) NOT scanned by this pass: MEMORY_CYCLE/S2_FACTS.tsv, MEMORY_CYCLE/S2_PREDICTIONS.tsv, docket/CATALYSTS.tsv, registry/READS_DECLARATION.tsv (+4 more)
+⚠️  [WAL] 1 stale ledger(s) behind STATUS: PREDICTIONS.tsv (+42d behind, UNATTENDED (attention 66d), ⚠️ 3 data clocks (2026-10-19 / 2026-10-30 / 2026-11-16), oldest governs)
+  perimeter [WAL]: 5 ledger(s) scanned; 8 TSV(s) NOT scanned by this pass: registry/corrections_receipts.tsv, reports/2026-10-22_READS.proposed.tsv, research/2026-10-14_FFIEC-metrics.tsv, research/2026-10-14_FFIEC-selected-fields.tsv (+4 more)
+ℹ️  [WALTER] 1 declared-quiet ledger(s) not counted stale (Cadence: declaration, WQ-147): corrections_receipts.tsv (EVENT-DRIVEN re-pull 2026-10-23)
+  perimeter [WALTER]: 11 ledger(s) scanned; 137 TSV(s) NOT scanned by this pass: design/history/BOUNDARY_6_8_BEFORE_2026-10-09.adjudicated.tsv, design/history/cluster_assignment_v1.tsv, design/pilot_runs/fixture/AGENTS/REGINALD/registry/THRESHOLDS.tsv, handoff_BRENT/route_log_brent_slice.tsv (+133 more)
+⚠️  [WATT] 2 stale ledger(s) behind STATUS: PREDICTIONS_ARCHIVE.tsv (+51d behind), SCHEMA.tsv (+107d behind)
+  perimeter [WATT]: 6 ledger(s) scanned; 1 TSV(s) NOT scanned by this pass: registry/corrections_receipts.tsv
+  perimeter [YURI]: 1 ledger(s) scanned; 1 TSV(s) NOT scanned by this pass: registry/corrections_receipts.tsv
+  perimeter [ZHAO]: 6 ledger(s) scanned; 1 TSV(s) NOT scanned by this pass: registry/corrections_receipts.tsv

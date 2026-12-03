@@ -1,0 +1,91 @@
+
+[AEOLUS]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ok          +9d  AGENTS/AEOLUS/TRADE.md
+
+[BOND]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ok          -2d  AGENTS/BOND/TRADE.md
+
+[BRENT]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ok          +1d  AGENTS/BRENT/TRADE.md
+
+[BROCK]  (ledger age relative to STATUS.md; + = older than STATUS)
+  FROZEN     +31d  AGENTS/BROCK/trade/TRADE.md
+
+[CARL]  (ledger age relative to STATUS.md; + = older than STATUS)
+  FROZEN     +36d  AGENTS/CARL/TRADE.md
+
+[CORAL]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ⚠️ STALE   +65d  AGENTS/CORAL/TRADE.md
+  → 1 stale: freeze (add 'FROZEN <date> — ...' banner) or refresh at closeout.
+
+[CRUISE]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ok          +0d  AGENTS/CRUISE/TRADE.md
+
+[CYPHER]  (ledger age relative to STATUS.md; + = older than STATUS)
+  FROZEN     +40d  AGENTS/CYPHER/TRADE.md
+
+[FERT]  (ledger age relative to STATUS.md; + = older than STATUS)
+  FROZEN     +16d  AGENTS/FERT/TRADE.md
+
+[FLG]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ok          +0d  AGENTS/FLG/TRADE.md
+
+[GIBBS]  (ledger age relative to STATUS.md; + = older than STATUS)
+  FROZEN     +46d  AGENTS/GIBBS/TRADE.md
+
+[HAWK]  (ledger age relative to STATUS.md; + = older than STATUS)
+  FROZEN    +154d  AGENTS/HAWK/TRADE.md
+
+[ISHM]  (ledger age relative to STATUS.md; + = older than STATUS)
+  FROZEN     +39d  AGENTS/ISHM/TRADE.md
+
+[LABOR]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ok          +5d  AGENTS/LABOR/TRADE.md
+
+[MARCO]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ⚠️ STALE   +52d  AGENTS/MARCO/TRADE.md
+  → 1 stale: freeze (add 'FROZEN <date> — ...' banner) or refresh at closeout.
+
+[MIDAS]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ok          +1d  AGENTS/MIDAS/TRADE.md
+
+[ORACLE]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ok          +5d  AGENTS/ORACLE/TRADE.md
+
+[OTTO]  (ledger age relative to STATUS.md; + = older than STATUS)
+  FROZEN     +44d  AGENTS/OTTO/TRADE.md
+
+[OZK]  (ledger age relative to STATUS.md; + = older than STATUS)
+  FROZEN      +0d  AGENTS/OZK/POSITIONS.md
+  ok          +0d  AGENTS/OZK/TRADE.md
+
+[REGINALD]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ok          +3d  AGENTS/REGINALD/POSITIONS.md
+  FROZEN      +4d  AGENTS/REGINALD/TRADE.md
+
+[SAM]  (ledger age relative to STATUS.md; + = older than STATUS)
+  FROZEN      +3d  AGENTS/SAM/TRADE.md
+
+[SHADE]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ok          +0d  AGENTS/SHADE/TRADE.md
+
+[TERRY]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ok          +1d  AGENTS/TERRY/TRADE_BOOK.md
+
+[VIOLET]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ok         +27d  AGENTS/VIOLET/TRADE.md
+
+[VULCAN]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ok          +6d  AGENTS/VULCAN/TRADE.md
+
+[WAL]  (ledger age relative to STATUS.md; + = older than STATUS)
+  FROZEN      +0d  AGENTS/WAL/POSITIONS.md
+
+[WATT]  (ledger age relative to STATUS.md; + = older than STATUS)
+  ok          +2d  AGENTS/WATT/TRADE.md
+
+[ZHAO]  (ledger age relative to STATUS.md; + = older than STATUS)
+  FROZEN     +34d  AGENTS/ZHAO/TRADE.md
+trade perimeter: 28 agent(s) with a matching trade surface graded; 17 agent(s) matched NO trade surface and are NOT certified by this pass: ATHENA, CREED, DAEDALUS, FALCON, HANS, HENRY, HOMER, KREW, LIQUID, NEXUS, OSPREY, QUBE, RED, SENTRY, WALTER, YEYOU, YURI
+
+== 2 stale ledger(s) across 45 agents (threshold 30d behind STATUS) ==

@@ -34,13 +34,13 @@ WF source: `/home/willi/Research-Intake/scripts/newsweep_config.py` · SHA256 `e
 | CORAL | Market | L4 | M | 2026-12-02 | Florida (whole-state, 10 pillars) | Rotate STATUS and MEMORY below 70 percent of budget (22,785 B) and send… | 16 |
 | SHADE | Market | L4 | M | 2026-12-02 | Insurer-lender / PE-insurance-captive | Conf M to H requires, in SHADE's own tree, the inbox drained, STATUS se… | 10 |
 | ZHAO | Market | L4 | H | 2026-12-02 | China macro — UST demand / capital flows / Korea | L5 requires the GACC tables read or a declared substitute, the August r… | 11 |
-| AEOLUS | Market | L4 | M | 2026-12-02 | Climate → economy (macro; insurance/ag/energy-demand channels) | L5 needs a DAEDALUS confirm-read of clean, current closeouts: the Decem… | 12 |
+| AEOLUS | Market | L4 | M | 2026-12-02 | Climate → economy (macro; insurance/ag/energy-demand channels) | L5 needs AEOLUS to apply the season-end kill to TRADE.md row 1 and its… | 12 |
 | WATT | Market | L4 | H | 2026-12-02 | Power/grid — PJM stress → wholesale price → industrial/data-center cost | Owner fixes the KILL_MEMO header and the STATUS maturity line and answe… | 21 |
 | VULCAN | Market | L4 | H | 2026-12-02 | AI-capex / semiconductor / memory cycle → systemic risk (concentration, memory, power-demand, Taiwan chokepoint) | Owner rotates STATUS and NEXUS_BRIEF under 70 percent of the read cap | 11 |
 | MIDAS | Market | L4 | H | 2026-12-02 | Metals — monetary (gold/silver: debasement, real-rates) + industrial (copper/PGM: growth, China, supply) | L5 requires a DAEDALUS read of one clean, current owner closeout after… | 11 |
 | OSPREY | Market | L3 | H | 2026-12-02 | Russia/Ukraine war theater — energy-strike campaign, crude-vs-products channel, shadow-fleet kinetic strikes, Baltic/Black-Sea ports | L4 needs one desk-clearable edit: a charter no-book line (a consumer is… | 14 |
 | FALCON | Market | L4 | H | 2026-12-02 | US/Israel/Iran-Gulf war theater — 3-tier B/C/D scenario ladder (no Scenario A; THESIS/EXIT), Hormuz, Gulf targeting, Bab-al-Mandab/Houthi, Baghdad watch | DAEDALUS re-reads its own carried findings 7, 8 and 10 to 13 at the pro… | 10 |
-| HOMER | Market | L4 | H | 2026-12-02 | Housing — asset market + housing credit structure (pipeline, GSE+CMBS multifamily, builders, HPI, mortgage-rate surface) | L5 needs one DAEDALUS read of HOMER's closeouts: CLOSEOUT.md whole, the… | 14 |
+| HOMER | Market | L5 | M | 2026-12-02 | Housing — asset market + housing credit structure (pipeline, GSE+CMBS multifamily, builders, HPI, mortgage-rate surface) | L5 SUSTAIN and Conf H: DAEDALUS reads the next owner closeout and confi… | 14 |
 | YURI | Market | L3 | M | 2026-12-02 | **Russia — ACTOR-KEYED: what the Russian state DECIDES, across all channels, as one actor** (mobilisation, asset seizure, force posture, export instruments). ⛔ **NOT Russia macro** — the name follows the fleet's human-first-name convention for geography desks and reads narrower than the charter; the charter scope is the authority, not the name. | L4 requires a named consumer that reads YURI's Score or calls (the char… | 3 |
 | OZK | Market | L4 | H | 2026-12-02 | Bank OZK specialist (RESG construction / classified-migration watch) | PROME registers the OZK-09 resolver choice (close as ungradeable, or a… | 2 |
 | WAL | Market | L4 | M | 2026-12-02 | Western Alliance Bancorp specialist (Office/B1-migration/MI3 idiosyncratic bear; thesis-of-record v2.4 (since 8/20; cell corrected 2026-10-30 on DAEDALUS WAL refresh § 4)) | Conf M to H requires, in WAL's own tree: the EXIT RULES stamp re-derive… | 3 |
@@ -73,7 +73,7 @@ WF source: `/home/willi/Research-Intake/scripts/newsweep_config.py` · SHA256 `e
 
 | Agent | Class | Lvl | Cf | Scored | What it does | Missing / next | WF |
 |---|---|---|---|---|---|---|---|
-| DAEDALUS | Meta | L4 | M | 2026-12-02 | Fleet architect — design / structure / maturity / lifecycle | Run the Fleet Staleness Sweep | n/a |
+| DAEDALUS | Meta | L4 | M | 2026-12-02 | Fleet architect — design / structure / maturity / lifecycle | Profile the four unprofiled desks (YURI, GIBBS, CYPHER, ISHM) or record… | n/a |
 | RAV | Meta | L2 | M | 2026-12-02 | Deep factual/analytical reviewer + bounded repair (Codex, Will-driven) | L3 on first charter section 5 run report when Will commissions it | — |
 | CATO | — | — | — | — | Will's manual Codex/Astra adviser + independent reviewer | UNGRADED BY RULING (WQ-255, 2026-09-26): manual-only — no launch, no routing, no ladder row | — |
 

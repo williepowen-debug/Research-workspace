@@ -1,0 +1,3 @@
+⚠️  [CORAL] 1 stale ledger(s) behind STATUS: TRADE.md (+65d behind)
+⚠️  [MARCO] 1 stale ledger(s) behind STATUS: TRADE.md (+52d behind)
+trade perimeter: 28 agent(s) with a matching trade surface graded; 17 agent(s) matched NO trade surface and are NOT certified by this pass: ATHENA, CREED, DAEDALUS, FALCON, HANS, HENRY, HOMER, KREW, LIQUID, NEXUS, OSPREY, QUBE, RED, SENTRY, WALTER, YEYOU, YURI
