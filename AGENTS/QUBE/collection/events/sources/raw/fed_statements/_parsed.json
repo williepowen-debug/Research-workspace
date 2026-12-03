@@ -1,0 +1,512 @@
+{
+ "20150128a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For immediate release",
+  "date": "January 28, 2015"
+ },
+ "20150318a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For immediate release",
+  "date": "March 18, 2015"
+ },
+ "20150429a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For immediate release",
+  "date": "April 29, 2015"
+ },
+ "20150617a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For immediate release",
+  "date": "June 17, 2015"
+ },
+ "20150729a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For immediate release",
+  "date": "July 29, 2015"
+ },
+ "20150917a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For immediate release",
+  "date": "September 17, 2015"
+ },
+ "20151028a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For immediate release",
+  "date": "October 28, 2015"
+ },
+ "20151216a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For immediate release",
+  "date": "December 16, 2015"
+ },
+ "20160127a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "January 27, 2016"
+ },
+ "20160316a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "March 16, 2016"
+ },
+ "20160427a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "April 27, 2016"
+ },
+ "20160615a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "June 15, 2016"
+ },
+ "20160727a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "July 27, 2016"
+ },
+ "20160921a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "September 21, 2016"
+ },
+ "20161102a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "November 02, 2016"
+ },
+ "20161214a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "December 14, 2016"
+ },
+ "20170201a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "February 01, 2017"
+ },
+ "20170315a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "March 15, 2017"
+ },
+ "20170503a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "May 03, 2017"
+ },
+ "20170614a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "June 14, 2017"
+ },
+ "20170726a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "July 26, 2017"
+ },
+ "20170920a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "September 20, 2017"
+ },
+ "20171101a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "November 01, 2017"
+ },
+ "20171213a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "December 13, 2017"
+ },
+ "20180131a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "January 31, 2018"
+ },
+ "20180321a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "March 21, 2018"
+ },
+ "20180502a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "May 02, 2018"
+ },
+ "20180613a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "June 13, 2018"
+ },
+ "20180801a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "August 01, 2018"
+ },
+ "20180926a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "September 26, 2018"
+ },
+ "20181108a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "November 08, 2018"
+ },
+ "20181219a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "December 19, 2018"
+ },
+ "20190130a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "January 30, 2019"
+ },
+ "20190320a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "March 20, 2019"
+ },
+ "20190501a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "May 01, 2019"
+ },
+ "20190619a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "June 19, 2019"
+ },
+ "20190731a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "July 31, 2019"
+ },
+ "20190918a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "September 18, 2019"
+ },
+ "20191011a": {
+  "title": "Federal Reserve Board - Statement Regarding Monetary Policy Implementation",
+  "rel": "For release at 11:00 a.m. EDT",
+  "date": "October 11, 2019"
+ },
+ "20191030a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "October 30, 2019"
+ },
+ "20191211a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "December 11, 2019"
+ },
+ "20200129a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "January 29, 2020"
+ },
+ "20200303a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 10:00 a.m. EST",
+  "date": "March 03, 2020"
+ },
+ "20200315a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 5:00 p.m. EDT",
+  "date": "March 15, 2020"
+ },
+ "20200319a": {
+  "title": "Federal Reserve Board - Federal bank regulatory agencies issue interim final rule for Money Market Liquidity Facility",
+  "rel": "For release at 8:30 a.m. EDT",
+  "date": "March 19, 2020"
+ },
+ "20200323a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 8:00 a.m. EDT",
+  "date": "March 23, 2020"
+ },
+ "20200331a": {
+  "title": "Federal Reserve Board - Federal Reserve announces establishment of a temporary FIMA Repo Facility to help support the smooth functioning of financial markets",
+  "rel": "For release at 8:30 a.m. EDT",
+  "date": "March 31, 2020"
+ },
+ "20200429a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "April 29, 2020"
+ },
+ "20200610a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "June 10, 2020"
+ },
+ "20200729a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "July 29, 2020"
+ },
+ "20200827a": {
+  "title": "Federal Reserve Board - Federal Open Market Committee announces approval of updates to its Statement on Longer-Run Goals and Monetary Policy Strategy",
+  "rel": "For release at 9:10 a.m. EDT",
+  "date": "August 27, 2020"
+ },
+ "20200916a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "September 16, 2020"
+ },
+ "20201105a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "November 05, 2020"
+ },
+ "20201216a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "December 16, 2020"
+ },
+ "20210127a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "January 27, 2021"
+ },
+ "20210317a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "March 17, 2021"
+ },
+ "20210428a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "April 28, 2021"
+ },
+ "20210616a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "June 16, 2021"
+ },
+ "20210728a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "July 28, 2021"
+ },
+ "20210922a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "September 22, 2021"
+ },
+ "20211103a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "November 03, 2021"
+ },
+ "20211215a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "December 15, 2021"
+ },
+ "20220126a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "January 26, 2022"
+ },
+ "20220316a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "March 16, 2022"
+ },
+ "20220504a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "May 04, 2022"
+ },
+ "20220615a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "June 15, 2022"
+ },
+ "20220727a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "July 27, 2022"
+ },
+ "20220921a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "September 21, 2022"
+ },
+ "20221102a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "November 02, 2022"
+ },
+ "20221214a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "December 14, 2022"
+ },
+ "20230201a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "February 01, 2023"
+ },
+ "20230322a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "March 22, 2023"
+ },
+ "20230503a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "May 03, 2023"
+ },
+ "20230614a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "June 14, 2023"
+ },
+ "20230726a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "July 26, 2023"
+ },
+ "20230920a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "September 20, 2023"
+ },
+ "20231101a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "November 01, 2023"
+ },
+ "20231213a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "December 13, 2023"
+ },
+ "20240131a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "January 31, 2024"
+ },
+ "20240320a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "March 20, 2024"
+ },
+ "20240501a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "May 01, 2024"
+ },
+ "20240612a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "June 12, 2024"
+ },
+ "20240731a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "July 31, 2024"
+ },
+ "20240918a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "September 18, 2024"
+ },
+ "20241107a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "November 07, 2024"
+ },
+ "20241218a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "December 18, 2024"
+ },
+ "20250129a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "January 29, 2025"
+ },
+ "20250319a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "March 19, 2025"
+ },
+ "20250507a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "May 07, 2025"
+ },
+ "20250618a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "June 18, 2025"
+ },
+ "20250730a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "July 30, 2025"
+ },
+ "20250822a": {
+  "title": "Federal Reserve Board - Federal Open Market Committee announces approval of updates to its Statement on Longer-Run Goals and Monetary Policy Strategy",
+  "rel": "For release at 10:00 a.m. EDT",
+  "date": "August 22, 2025"
+ },
+ "20250917a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "September 17, 2025"
+ },
+ "20251029a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "October 29, 2025"
+ },
+ "20251210a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "December 10, 2025"
+ },
+ "20260128a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EST",
+  "date": "January 28, 2026"
+ },
+ "20260318a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "March 18, 2026"
+ },
+ "20260429a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "April 29, 2026"
+ },
+ "20260617a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "June 17, 2026"
+ },
+ "20260729a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "July 29, 2026"
+ },
+ "20260916a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "September 16, 2026"
+ },
+ "20261028a": {
+  "title": "Federal Reserve Board - Federal Reserve issues FOMC statement",
+  "rel": "For release at 2:00 p.m. EDT",
+  "date": "October 28, 2026"
+ }
+}

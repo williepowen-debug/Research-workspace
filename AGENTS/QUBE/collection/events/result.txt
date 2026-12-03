@@ -1,0 +1,22 @@
+QQQ reaction-session returns 2015-01-02..2026-12-02; baseline (no event) days 2456: median |move| 0.66%, up 55%
+        event_class    n  median_abs_pct  share_up_pct  perm_p_larger moves_more                                                largest_3
+           payrolls  142            1.05          57.0         0.0000        YES  2025-04-04 -6.21%, 2026-06-05 -4.80%, 2019-01-04 +4.28%
+                cpi  142            0.73          61.0         0.1738         no  2022-11-10 +7.38%, 2022-09-13 -5.48%, 2020-03-11 -4.36%
+               fomc   98            0.67          56.0         0.4286         no 2020-03-16 -11.98%, 2022-07-27 +4.23%, 2022-03-16 +3.71%
+          earn_AAPL   48            0.90          56.0         0.0444        YES  2022-04-29 -4.50%, 2022-01-28 +3.14%, 2022-10-28 +3.06%
+          earn_NVDA   48            0.55          65.0         0.7847         no  2021-02-25 -3.49%, 2022-02-17 -2.97%, 2024-02-22 +2.93%
+          earn_MSFT   48            1.05          50.0         0.0060        YES  2022-07-27 +4.23%, 2020-10-28 -3.90%, 2018-10-25 +3.46%
+          earn_AMZN   48            1.00          52.0         0.0095        YES  2022-04-29 -4.50%, 2026-10-30 -3.47%, 2022-10-28 +3.06%
+            earn_MU   48            0.71          65.0         0.3364         no  2020-03-26 +5.27%, 2018-03-23 -2.64%, 2018-12-19 -2.46%
+baseline (no event) 2456            0.66          55.0            NaN            2025-04-09 +12.00%, 2020-03-12 -9.17%, 2020-03-13 +8.47%
+Classes tested: 8; at p<0.05 about 0.4 false positives are expected.
+
+Upcoming (from the dates file):
+  payrolls: release 2026-12-04 08:30, reaction session 2026-12-04 [OFFICIAL-SECONDARY]
+  fomc: release 2026-12-09 14:00, reaction session 2026-12-09 [PRIMARY]
+  cpi: release 2026-12-10 08:30, reaction session 2026-12-10 [OFFICIAL-SECONDARY]
+  earn_MU: release 2026-12-17 after-close, reaction session 2026-12-18 [UNCONFIRMED]
+  earn_MSFT: release 2027-01-27 UNKNOWN, reaction session 2027-01-28 [UNCONFIRMED]
+  earn_AAPL: release 2027-01-28 UNKNOWN, reaction session 2027-01-29 [UNCONFIRMED]
+  earn_AMZN: release 2027-02-04 UNKNOWN, reaction session 2027-02-05 [UNCONFIRMED]
+  earn_NVDA: release 2027-02-24 UNKNOWN, reaction session 2027-02-25 [UNCONFIRMED]

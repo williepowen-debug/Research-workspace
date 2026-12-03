@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+    <title>
+        Release Calendar | ALFRED | St. Louis Fed
+    </title>
+            <meta name="description" content="ArchivaL Federal Reserve Economic Data (ALFRED). Over 350,000 real-time economic time series. Download data. Analyze policy decisions. Reproduce research.">
+                <meta name="keywords" content="Economic Data, ALFRED, Archival, Vintage, Real Time, Revisions, St. Louis Fed, Federal Reserve">
+        <script>
+        dataLayer = [];
+        fed__header_format = 'alfred';
+        fed__is_page_specific_css = '';
+        fed__page_style_path = 'css/pages/releases/calendar.css';
+    </script>
+    <!-- Google Tag Manager -->
+    <script>
+        if (!window.location.origin.includes('local')) {
+            (function (w, d, s, l, i) {
+                w[l] = w[l] || [];
+                w[l].push({
+                    'gtm.start':
+                        new Date().getTime(), event: 'gtm.js'
+                });
+                var f = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : '';
+                j.async = true;
+                j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+                f.parentNode.insertBefore(j, f);
+            })(window, document, 'script', 'dataLayer', 'GTM-PRNMX7Z');
+        }
+    </script>
+    <!-- End Google Tag Manager -->
+              <script type="application/ld+json">
+  {
+      "@content": "http://schema.org",
+      "@type": "DataCatalog",
+      "name": "ALFRED",
+      "alternateName": "Archival Federal Reserve Economic Data",
+      "url": "https://alfred.stlouisfed.org/releases/calendar",
+      "publisher": {
+          "@type": "Organization",
+          "name": "Federal Reserve Bank of St. Louis",
+          "url": "https://www.stlouisfed.org/"
+      }
+  }
+  </script>
+        <meta name="apple-itunes-app" content="app-id=451715489">
+    <meta name="google-play-app" content="app-id=org.stlouisfed.research.fred">
+                <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport">
+    <link rel="stylesheet" href="/assets/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/select2/dist/css/select2.min.css">
+    <link rel="stylesheet" href="/assets/fontawesome-free/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="/css/styles.css?date=20261202">
+    <link rel="stylesheet" type="text/css" href="/css/fed.css?date=20261202">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+        
+    <link rel="icon" type="image/vnd.microsoft.icon" href="https://alfred.stlouisfed.org/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+          rel="stylesheet">
+</head>
+<body id="alfred-site">
+<!-- pingdom_uptime_check=uXCPjTUzTxL7ULra -->
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PRNMX7Z"
+            height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!--googleoff: snippet-->
+<a href="#content-container" class="sr-only sr-only-focusable">Skip to main content</a>
+<!--googleon: snippet-->
+<a name="top" id="top"></a>
+<header fed="top" class="fed__top_bar">
+    <div class="fed__max_width">
+                    <nav fed="top_bar">
+                <a href="https://stlouisfed.org"
+                   target="_blank"
+                   title="stlouisfed.org"
+                >
+                    <img id="frb-logo"
+                         src="/svgs/STLFED__SmallText.svg"
+                         alt="St. Louis Fed"/>
+                </a>
+            </nav>
+                <nav fed="top"
+             id="header"
+             class="float-end col-12">
+            <div fed="header_top_container">
+                <div fed="hidden-user"
+                     id="hidden-user"
+                     class='hide'></div>
+                <div fed="action-modal"
+                     id="action-modal"></div>
+                <div fed="head__left"
+                     class="float-start col-10 col-sm-6">
+                    <a fed="logo"
+                       href="/"
+                       title="home">
+                        <img fed="logo"
+                             src="/svgs/ALFRED_Logo__mobile.svg"
+                             alt="ALFRED: Archival Federal Reserve Economic Data, Economic Data Time Travel from the St. Louis Fed"/>
+                    </a>
+                </div>
+                <div fed="head__right">
+                    <button fed="hamburger"
+                            class="btn hamburger"
+                            href="javascript:void(0);">
+                        <i fed="menu__closed" class="fa fa-bars" title="menu"></i>
+                    </button>
+                    <button fed="search" class="btn">
+                        <i fed="search" class="fa fa-search" title="search"></i>
+                    </button>
+                    <button fed="explore_our_apps"
+                            fed__status="0">
+                        <img fed="waffle"
+                             src="/svgs/menu__waffle__off.svg"
+                             alt="menu">
+                    </button>
+                                            <form fed="search"
+                              id="head-search-form"
+                              action="/search"
+                              class="">
+                            <div fed="search" id="head-search-container">
+                                <select fed="search"
+                                        id="head-search"
+                                        name="head-search">
+                                    <option></option>
+                                </select>
+                                <input fed="search"
+                                       type="hidden"
+                                       name="st"
+                                       class="search-text-input"
+                                       title="Search Series">
+                            </div>
+                        </form>
+                                    </div>
+            </div>
+            <div id="notifications-container"></div>
+        </nav>
+        <nav fed="explore_our_apps">
+            <h3>explore our apps</h3>
+            <hr>
+            <menu fed="explore_our_apps">
+                <li>
+                    <a href="https://fred.stlouisfed.org" target="_blank">
+                        <div>
+                            <img src="/svgs/waffle__fred.svg" alt="fred">
+                        </div>
+                        <div>
+                            <span>fred</span>
+                            <span>Tools and resources to find and use economic data worldwide</span>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://fraser.stlouisfed.org" target="_blank">
+                        <div>
+                            <img src="/svgs/waffle__fraser.svg" alt="fraser">
+                        </div>
+                        <div>
+                            <span>fraser</span>
+                            <span>U.S. financial, economic, and banking history</span>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="/" target="_blank">
+                        <div>
+                            <img src="/svgs/waffle__alfred.svg" alt="alfred">
+                        </div>
+                        <div>
+                            <span>alfred</span>
+                            <span>Vintages of economic data from specific dates in history</span>
+                        </div>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://cassidi.stlouisfed.org/" target="_blank">
+                        <div>
+                            <img src="/svgs/waffle__cassidi.svg" alt="cassidi">
+                        </div>
+                        <div>
+                            <span>cassidi</span>
+                            <span>View banking market concentrations and perform HHI analysis</span>
+                        </div>
+                    </a>
+                </li>
+            </menu>
+        </nav>
+    </div>
+</header>
+<nav fed="research"
+     id="research-nav"
+     class="col-xs-12 navbar"
+     role="navigation">
+    <div class="fed__max_width">
+        <div fed="nav__research__inner"
+             id="nav-inner"
+             class="navbar-collapse collapse">
+                        <ul fed="main_nav"
+                id="main-nav"
+                class="navbar-nav col-xs-12">
+                <li>
+                    <a fed="releases_calendar" href="/releases/calendar">Release Calendar</a>
+                </li>
+                <li>
+                    <a fed="api" href="https://fred.stlouisfed.org/docs/api/fred/" target="_blank">API</a>
+                </li>
+                <li>
+                    <a fed="categories" href="/categories">Categories</a>
+                </li>
+                <li>
+                    <a fed="sources" href="/sources">Sources</a>
+                </li>
+                <li fed="about">
+                    <a fed="about" href="javascript:void(0);">
+                        <span>About</span>
+                        <i class="fa fa-chevron-down"></i>
+                    </a>
+                </li>
+                <li fed="frb_stl_home" id="frb-stl-home-link" style="border:0">
+                    <a fed="frb_stl_home" href="http://www.stlouisfed.org">St. Louis Fed Home</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <nav fed="about">
+        <menu fed="about">
+            <li>
+                <a href="/help">What is ALFRED</a>
+            </li>
+            <li>
+                               <a href="https://fred.stlouisfed.org/digital-badges/">Digital Badges</a>
+            <li>
+                <a href="https://fred.stlouisfed.org/contactus/">Contact Us</a>
+            </li>
+        </menu>
+    </nav>
+</nav>
+<nav fed="mobile__search">
+
+</nav>
+<dialog fed="mobile">
+    <div fed="dialog__mobile__content">
+        <button fed="dialog__mobile__close" class="btn">
+            <i class="fa fa-times"></i>
+        </button>
+        <button fed="dialog__mobile__search" class="btn">
+            <i class="fa fa-search" title="search"></i>
+        </button>
+        <div fed="mobile__spacer"></div>
+        <nav fed="mobile">
+            <ul fed="mobile">
+                <!-- dynamically filled -->
+            </ul>
+        </nav>
+    </div>
+</dialog>
+
+<!-- End Google Tag Manager (noscript) -->
+<!--[if lt IE 7 ]>
+<div id="container" class="ie6 "><![endif]-->
+<!--[if IE 7 ]>
+<div id="container" class="ie7 "><![endif]-->
+<!--[if IE 8 ]>
+<div id="container" class="ie8 "><![endif]-->
+<!--[if IE 9 ]>
+<div id="container" class="ie9 "><![endif]-->
+<!--[if IE]>
+<div id="container" class="ie "><![endif]-->
+<!--[if !(IE)]><!-->
+<div fed="container" id="container" class=""><!--<![endif]-->
+            <div fed="container__breadcrumbs">
+            <div class="fed__max_width">
+                <p fed="breadcrumbs">
+                <span>
+                  <a href="/">Home</a>&nbsp;<i>&gt;</i>&nbsp;<a href="/releases">Releases</a>&nbsp;<i>&gt;</i>&nbsp;Release Calendar
+                </span>
+                </p>
+            </div>
+        </div>
+                <div fed="container__page_title">
+            <div class="fed__max_width">
+                <div fed="page_title" id="page-title">
+                    <h1>Release Calendar</h1>
+
+                </div>
+            </div>
+        </div>
+        <main fed="content_container"
+          id="content-container"
+          class="clear row gx-0">
+        <div class="fed__max_width">
+                                        <div fed="main_content_column"
+                    id="main-content-column"
+                    class="col-12">
+                      
+  <form fed="mainform"
+      method="GET"
+      name="mainform"
+      action="/releases/calendar"
+      style="display:inline;">
+
+    <input type="hidden" name="pageID" value="1">
+    <input type="hidden" name="ob" value="">
+    <input type="hidden" name="od" value="asc">
+
+    
+            <div class="row">
+            <div class="col-sm-11">
+                <select fed="rid"
+                        id="rc-rid"
+                        name="rid"
+                        class="form-control form-select">
+                    <option value="">All Releases</option>
+                                                                        <option value="194">ADP National Employment Report</option>
+                                                                                                <option value="435">Advance Economic Indicators</option>
+                                                                                                <option value="9">Advance Monthly Sales for Retail and Food Services</option>
+                                                                                                <option value="433">Age-Adjusted Premature Death Rate</option>
+                                                                                                <option value="353">Alternative Measures of Labor Underutilization for States</option>
+                                                                                                <option value="389">A Millennium of Macroeconomic Data for the UK</option>
+                                                                                                <option value="354">An Arbitrage-Free Three-Factor Term Structure Model and the Recent Behavior of Long-Term Yields and Distant-Horizon Forward Rates</option>
+                                                                                                <option value="119">Annual Estimates of the Population for Counties</option>
+                                                                                                <option value="118">Annual Estimates of the Population for the U.S. and States, and for Puerto Rico</option>
+                                                                                                <option value="111">Annual Estimates of the Population of Metropolitan and Micropolitan Statistical Areas</option>
+                                                                                                <option value="868">Annual Integrated Economic Survey (AIES)</option>
+                                                                                                <option value="143">Annual Survey of State Government Tax Collections</option>
+                                                                                                <option value="366">Asia and Pacific Regional Economic Outlook</option>
+                                                                                                <option value="165">Australian Foreign Exchange Transactions</option>
+                                                                                                <option value="454">Average Price Data</option>
+                                                                                                <option value="388">Banking and Monetary Statistics, 1914-1941</option>
+                                                                                                <option value="266">Bank of Japan Accounts</option>
+                                                                                                <option value="741">Bankrate Consumer Polls</option>
+                                                                                                <option value="742">Bankrate Monitor (BRM) National Index</option>
+                                                                                                <option value="270">Bankstats (Monetary &amp; Financial Statistics)</option>
+                                                                                                <option value="138">BEA Regions Employment and Unemployment</option>
+                                                                                                <option value="153">BEA Regions Health Insurance Coverage</option>
+                                                                                                <option value="173">BEA Regions Housing Units Authorized By Building Permits</option>
+                                                                                                <option value="319">BIS Effective Exchange Rate Indices</option>
+                                                                                                <option value="488">Brave-Butters-Kelley Indexes</option>
+                                                                                                <option value="99">Budget and Economic Outlook</option>
+                                                                                                <option value="413">Burdened Households</option>
+                                                                                                <option value="443">Business Formation Statistics</option>
+                                                                                                <option value="322">Business Leaders Survey</option>
+                                                                                                <option value="280">Cass Freight Index Report</option>
+                                                                                                <option value="200">CBOE Market Statistics</option>
+                                                                                                <option value="384">Characteristics of Minimum Wage Workers</option>
+                                                                                                <option value="231">Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks</option>
+                                                                                                <option value="494">Chicago Fed Advance Retail Trade Summary</option>
+                                                                                                <option value="333">Chicago Fed Midwest Economy Index</option>
+                                                                                                <option value="292">Chicago Fed Midwest Manufacturing Index</option>
+                                                                                                <option value="219">Chicago Fed National Activity Index</option>
+                                                                                                <option value="221">Chicago Fed National Financial Conditions Index</option>
+                                                                                                <option value="372">Chicago Fed Survey of Economic Conditions</option>
+                                                                                                <option value="302">Cleveland Financial Stress Index</option>
+                                                                                                <option value="441">Coinbase Cryptocurrencies</option>
+                                                                                                <option value="440">Coinbase Index</option>
+                                                                                                <option value="86">Commercial Paper</option>
+                                                                                                <option value="505">Community Bank Sentiment Index</option>
+                                                                                                <option value="229">Construction Spending</option>
+                                                                                                <option value="479">Consumer Expenditure Surveys</option>
+                                                                                                <option value="10" selected="selected">Consumer Price Index</option>
+                                                                                                <option value="28">Consumer Price Index Excluding Energy Commodities</option>
+                                                                                                <option value="402">Corporate Bond Yield Curve</option>
+                                                                                                <option value="458">Cotton Production in New England</option>
+                                                                                                <option value="430">County Median Age</option>
+                                                                                                <option value="429">County Population Estimates By Race And Ethnicity</option>
+                                                                                                <option value="416">County Poverty Status</option>
+                                                                                                <option value="260">CredAbility Consumer Distress Index</option>
+                                                                                                <option value="325">Credit to Non-Financial Sector</option>
+                                                                                                <option value="311">Currency and Coin Services</option>
+                                                                                                <option value="315">Current Median CPI</option>
+                                                                                                <option value="472">Daily Federal Funds Rate</option>
+                                                                                                <option value="72">Daily Treasury Inflation-Indexed Securities</option>
+                                                                                                <option value="1132">Dallas Fed Energy Survey</option>
+                                                                                                <option value="24">Database of Global Economic Indicators</option>
+                                                                                                <option value="263">Debt to Gross Domestic Product Ratios</option>
+                                                                                                <option value="428">DHI Hiring Indicators</option>
+                                                                                                <option value="408">Disconnected Youth</option>
+                                                                                                <option value="103">Discount Rate Meeting Minutes</option>
+                                                                                                <option value="453">Distributional Financial Accounts</option>
+                                                                                                <option value="216">E.2 Survey of Terms of Business Lending</option>
+                                                                                                <option value="279">Economic Policy Uncertainty</option>
+                                                                                                <option value="82">Economic Report of the President</option>
+                                                                                                <option value="330">Educational Attainment</option>
+                                                                                                <option value="329">Education Statistics</option>
+                                                                                                <option value="321">Empire State Manufacturing Survey</option>
+                                                                                                <option value="11">Employment Cost Index</option>
+                                                                                                <option value="50">Employment Situation</option>
+                                                                                                <option value="461">Energy-Related CO2 Emissions by State</option>
+                                                                                                <option value="499">EONIA: Euro Interbank Offered Rate</option>
+                                                                                                <option value="409">Equifax Credit Quality</option>
+                                                                                                <option value="502">Euro Short Term Rate</option>
+                                                                                                <option value="262">Failures and Assistance Transactions</option>
+                                                                                                <option value="395">Families and Living Arrangements</option>
+                                                                                                <option value="482">FDIC Quarterly Banking Profile</option>
+                                                                                                <option value="378">Federal Funds Data</option>
+                                                                                                <option value="286">Federal Recovery Programs and BEA Statistics</option>
+                                                                                                <option value="337">Federal Reserve Board of Governors Labor Market Conditions Index</option>
+                                                                                                <option value="104">Federal Reserve Bulletin</option>
+                                                                                                <option value="370">Financial Access Survey</option>
+                                                                                                <option value="705">Financial and Real Uncertainty Indexes</option>
+                                                                                                <option value="238">Financial Soundness Indicators</option>
+                                                                                                <option value="81">Fiscal Year Budget Data</option>
+                                                                                                <option value="356">Fixed Assets</option>
+                                                                                                <option value="101">FOMC Press Release</option>
+                                                                                                <option value="447">FR Y-14M Large Bank Credit Card and Mortgage Data</option>
+                                                                                                <option value="769">Fujita, Moscarini, and Postel-Vinay Employer-to-Employer Transition Probability</option>
+                                                                                                <option value="131">G.13 Selected Interest Rates</option>
+                                                                                                <option value="396">G.17.2 Retail Instalment Credit at Furniture and Household Appliance Stores</option>
+                                                                                                <option value="13">G.17 Industrial Production and Capacity Utilization</option>
+                                                                                                <option value="14">G.19 Consumer Credit</option>
+                                                                                                <option value="316">G.20 Finance Companies</option>
+                                                                                                <option value="186">G.5A Foreign Exchange Rates</option>
+                                                                                                <option value="15">G.5 Foreign Exchange Rates</option>
+                                                                                                <option value="183">Gasoline and Diesel Fuel Update</option>
+                                                                                                <option value="373">GDP-Based Recession Indicator Index</option>
+                                                                                                <option value="386">GDPNow</option>
+                                                                                                <option value="166">German Foreign Exchange Intervention</option>
+                                                                                                <option value="275">Global Financial Development</option>
+                                                                                                <option value="53">Gross Domestic Product</option>
+                                                                                                <option value="397">Gross Domestic Product by County</option>
+                                                                                                <option value="331">Gross Domestic Product by Industry</option>
+                                                                                                <option value="140">Gross Domestic Product by State</option>
+                                                                                                <option value="17">H.10 Foreign Exchange Rates</option>
+                                                                                                <option value="18">H.15 Selected Interest Rates</option>
+                                                                                                <option value="19">H.3 Aggregate Reserves of Depository Institutions and the Monetary Base</option>
+                                                                                                <option value="283">H.3 Aggregate Reserves of Depository Institutions and the Monetary Base  (data not included in press release)</option>
+                                                                                                <option value="20">H.4.1 Factors Affecting Reserve Balances</option>
+                                                                                                <option value="122">H.4.1 Factors Affecting Reserve Balances (data not included in press release)</option>
+                                                                                                <option value="121">H.6 Historical Data</option>
+                                                                                                <option value="21">H.6 Money Stock Measures</option>
+                                                                                                <option value="22">H.8 Assets and Liabilities of Commercial Banks in the United States</option>
+                                                                                                <option value="251">Harmonized Indices of Consumer Prices (HICP)</option>
+                                                                                                <option value="360">Health Care Satellite Account</option>
+                                                                                                <option value="152">Health Insurance Coverage</option>
+                                                                                                <option value="504">Historical Overnight AMERIBOR Unsecured Interest Rate</option>
+                                                                                                <option value="406">Homeownership Rate</option>
+                                                                                                <option value="371">Hornstein-Kudlyak-Lange Non-Employment Index</option>
+                                                                                                <option value="357">Hours of Wage and Salary Workers on Nonfarm Payrolls by Sector</option>
+                                                                                                <option value="89">Household Debt Service Ratios</option>
+                                                                                                <option value="171">House Price Index</option>
+                                                                                                <option value="462">Housing Inventory Core Metrics</option>
+                                                                                                <option value="148">Housing Units Authorized By Building Permits</option>
+                                                                                                <option value="296">Housing Vacancies and Homeownership</option>
+                                                                                                <option value="209">ICE BofA Indices</option>
+                                                                                                <option value="249">Income and Poverty in the United States</option>
+                                                                                                <option value="414">Income Inequality</option>
+                                                                                                <option value="487">Index of Global Real Economic Activity</option>
+                                                                                                <option value="490">Industry Productivity</option>
+                                                                                                <option value="500">Inflation Expectations</option>
+                                                                                                <option value="185">Interest Rate on Reserve Balances</option>
+                                                                                                <option value="304">Interest Rate Spreads</option>
+                                                                                                <option value="203">International Comparisons of Annual Labor Force Statistics</option>
+                                                                                                <option value="204">International Comparisons of GDP per Capita and per Hour</option>
+                                                                                                <option value="230">International Comparisons of Manufacturing Productivity and Unit Labor Cost Trends</option>
+                                                                                                <option value="327">International Debt Securities</option>
+                                                                                                <option value="239">International Financial Statistics</option>
+                                                                                                <option value="201">International Indexes of Consumer Prices</option>
+                                                                                                <option value="202">International Unemployment Rates and Employment Indexes</option>
+                                                                                                <option value="167">Italian Foreign Exchange Intervention</option>
+                                                                                                <option value="172">Japan Foreign Exchange Intervention</option>
+                                                                                                <option value="192">Job Openings and Labor Turnover Survey</option>
+                                                                                                <option value="476">Job Postings on Indeed</option>
+                                                                                                <option value="341">Kansas City Fed Labor Market Conditions Indicators</option>
+                                                                                                <option value="4">Kansas City Fed Policy Rate Skew</option>
+                                                                                                <option value="739">Kansas City Fed Policy Rate Uncertainty</option>
+                                                                                                <option value="198">Kansas City Financial Stress Index</option>
+                                                                                                <option value="484">Key ECB Interest Rates</option>
+                                                                                                <option value="446">Labor Force Participation by State</option>
+                                                                                                <option value="334">Labor Force Status Flows from the Current Population Survey</option>
+                                                                                                <option value="64">Long-Term U.S. Treasury Securities - Market Yield</option>
+                                                                                                <option value="106">M2 Own Rate</option>
+                                                                                                <option value="63">M2 Related Series</option>
+                                                                                                <option value="670">Macroeconomic Uncertainty Index for United States</option>
+                                                                                                <option value="205">Main Economic Indicators</option>
+                                                                                                <option value="471">Manufactured Housing Survey</option>
+                                                                                                <option value="95">Manufacturer&#039;s Shipments, Inventories, and Orders (M3) Survey</option>
+                                                                                                <option value="25">Manufacturing and Trade Inventories and Sales</option>
+                                                                                                <option value="351">Manufacturing Business Outlook Survey</option>
+                                                                                                <option value="463">Market Hotness Index</option>
+                                                                                                <option value="383">Market Value of U.S. Government Debt</option>
+                                                                                                <option value="415">Mean Commute Time</option>
+                                                                                                <option value="439">Mean Household Wages Adjusted by Cost of Living</option>
+                                                                                                <option value="26">Median PCE Inflation</option>
+                                                                                                <option value="343">Metro Area Economic Conditions Indexes</option>
+                                                                                                <option value="113">Metropolitan Area Employment and Unemployment</option>
+                                                                                                <option value="178">Mexican Foreign Exchange Intervention</option>
+                                                                                                <option value="368">Middle East and Central Asia Regional Economic Outlook</option>
+                                                                                                <option value="387">Minimum Wage Rate by State</option>
+                                                                                                <option value="355">Minimum Wage Rates</option>
+                                                                                                <option value="62">Monetary Services Index (MSI)</option>
+                                                                                                <option value="193">Money Velocity</option>
+                                                                                                <option value="61">Money Zero Maturity (MZM)</option>
+                                                                                                <option value="436">Monthly Retail Trade and Food Services</option>
+                                                                                                <option value="477">Monthly State Retail Sales</option>
+                                                                                                <option value="70">Monthly Treasury Inflation-Indexed Securities</option>
+                                                                                                <option value="363">Monthly Treasury Statement</option>
+                                                                                                <option value="290">Monthly Wholesale Trade: Sales and Inventories</option>
+                                                                                                <option value="427">Moody&#039;s Daily Corporate Bond Yield Averages</option>
+                                                                                                <option value="328">Nasdaq Daily Index Data</option>
+                                                                                                <option value="267">National Accounts - GDP (Eurostat)</option>
+                                                                                                <option value="269">National Accounts of Japan</option>
+                                                                                                <option value="737">National Housing Survey</option>
+                                                                                                <option value="59">National Population Estimates</option>
+                                                                                                <option value="317">National Rates and Rate Caps - Monthly Update</option>
+                                                                                                <option value="342">Natural Gas Spot and Futures Prices (NYMEX)</option>
+                                                                                                <option value="257">NBER Macrohistory Database</option>
+                                                                                                <option value="399">Net Migration Flows for Counties and County Equivalents in the United States</option>
+                                                                                                <option value="432">New Patent Assignments</option>
+                                                                                                <option value="27">New Residential Construction</option>
+                                                                                                <option value="97">New Residential Sales</option>
+                                                                                                <option value="287">Nikkei Indexes</option>
+                                                                                                <option value="352">Nonmanufacturing Business Outlook Survey</option>
+                                                                                                <option value="358">Number of Exporters and Known Value for All Countries on a State-by-State Basis</option>
+                                                                                                <option value="410">Offenses Known to Law Enforcement</option>
+                                                                                                <option value="473">Optimal Blue Mortgage Market Indices</option>
+                                                                                                <option value="375">Overnight Bank Funding Rate Data</option>
+                                                                                                <option value="478">Pandemic Claims Weekly Report</option>
+                                                                                                <option value="285">Penn World Table 11.0</option>
+                                                                                                <option value="258">Penn World Table 7.1</option>
+                                                                                                <option value="391">Personal Consumption Expenditures by State</option>
+                                                                                                <option value="29">Personal Consumption Expenditures Excluding Energy Goods</option>
+                                                                                                <option value="54">Personal Income and Outlays</option>
+                                                                                                <option value="175">Personal Income by County</option>
+                                                                                                <option value="110">Personal Income by State</option>
+                                                                                                <option value="431">Premature Death Rate</option>
+                                                                                                <option value="417">Preventable Hospital Admissions</option>
+                                                                                                <option value="365">Primary Commodity Prices</option>
+                                                                                                <option value="190">Primary Mortgage Market Survey</option>
+                                                                                                <option value="46">Producer Price Index</option>
+                                                                                                <option value="47">Productivity and Costs</option>
+                                                                                                <option value="362">Quarterly Census of Employment and Wages</option>
+                                                                                                <option value="434">Quarterly Financial Report</option>
+                                                                                                <option value="206">Quarterly National Accounts</option>
+                                                                                                <option value="179">Quarterly Retail E-Commerce Sales</option>
+                                                                                                <option value="288">Quarterly Services Survey</option>
+                                                                                                <option value="228">Quarterly Starts and Completions by Purpose and Design</option>
+                                                                                                <option value="455">Quarterly Summary of State &amp; Local Tax Revenue</option>
+                                                                                                <option value="450">Quarterly Survey of Public Pensions</option>
+                                                                                                <option value="738">Quits and Layoffs to Nonemployment Based on the Consumer Population Survey (CPS)</option>
+                                                                                                <option value="419">Racial Dissimilarity Index</option>
+                                                                                                <option value="23">Ramp AI Index</option>
+                                                                                                <option value="301">Real Money Stock Measures</option>
+                                                                                                <option value="403">Real Personal Income for States</option>
+                                                                                                <option value="6">Real-Time Population Survey: Generative Artificial Intelligence Adoption Tracker</option>
+                                                                                                <option value="382">Real Trade-Weighted Value of the Dollar by U.S. State</option>
+                                                                                                <option value="242">Recession Indicators Series</option>
+                                                                                                <option value="7">RecessionRisk.com</option>
+                                                                                                <option value="55">Reports of Condition and Income for All Insured U.S. Commercial Banks</option>
+                                                                                                <option value="345">Research Consumer Price Index</option>
+                                                                                                <option value="144">Residential Vacancies and Homeownership Annual Statistics</option>
+                                                                                                <option value="2">Risk-On Risk-Off Index</option>
+                                                                                                <option value="456">Sahm Rule Recession Indicator</option>
+                                                                                                <option value="100">Seasonal Credit Rate</option>
+                                                                                                <option value="460">Seasonal Factors for Domestic Auto and Truck Production</option>
+                                                                                                <option value="445">Secured Overnight Financing Rate Data</option>
+                                                                                                <option value="336">Selected Property Price Series</option>
+                                                                                                <option value="92">Selected Real Retail Sales Series</option>
+                                                                                                <option value="1033">Select time series based on the U.S. Survey of Working Arrangements and Attitudes (SWAA)</option>
+                                                                                                <option value="571">Senior Credit Officer Opinion Survey on Dealer Financing Terms</option>
+                                                                                                <option value="191">Senior Loan Officer Opinion Survey on Bank Lending Practices</option>
+                                                                                                <option value="289">Service Annual Survey</option>
+                                                                                                <option value="412">Single Parent Households with Children</option>
+                                                                                                <option value="346">Small Area Income and Poverty Estimates</option>
+                                                                                                <option value="1">Small Business Credit Survey</option>
+                                                                                                <option value="483">SOFR Averages and Index Data</option>
+                                                                                                <option value="401">SOI Tax Stats - Historical Data Tables</option>
+                                                                                                <option value="492">SONIA Interest Rate Benchmark</option>
+                                                                                                <option value="199">S&amp;P Cotality Case-Shiller Home Price Indices</option>
+                                                                                                <option value="394">Spliced Oil Price</option>
+                                                                                                <option value="212">Spot Prices</option>
+                                                                                                <option value="308">State and Metro Area Employment, Hours, and Earnings</option>
+                                                                                                <option value="109">State Coincident Indexes</option>
+                                                                                                <option value="112">State Employment and Unemployment</option>
+                                                                                                <option value="208">State Leading Indexes</option>
+                                                                                                <option value="469">State Unemployment Insurance Weekly Claims Report</option>
+                                                                                                <option value="313">Sticky Price CPI</option>
+                                                                                                <option value="295">Sticky Wages and Sectoral Labor Comovement</option>
+                                                                                                <option value="79">St. Louis Bi-Weekly Reserves and Monetary Base</option>
+                                                                                                <option value="400">St. Louis Fed Economic News Index</option>
+                                                                                                <option value="187">St. Louis Fed Financial Stress Index</option>
+                                                                                                <option value="364">St. Louis Fed Price Pressures Measures</option>
+                                                                                                <option value="78">St. Louis Monthly Reserves and Monetary Base</option>
+                                                                                                <option value="105">St. Louis Weekly Reserves and Monetary Base</option>
+                                                                                                <option value="369">Sub-Saharan Africa Regional Economic Outlook</option>
+                                                                                                <option value="245">Summary Measures of the Foreign Exchange Value of the Dollar</option>
+                                                                                                <option value="326">Summary of Economic Projections</option>
+                                                                                                <option value="93">Supplemental Estimates, Motor Vehicles</option>
+                                                                                                <option value="281">Supplemental Estimates, Underlying Detail Tables</option>
+                                                                                                <option value="282">Supplemental Estimates, Underlying Detail Tables, Spliced Series</option>
+                                                                                                <option value="459">Survey of Business Uncertainty</option>
+                                                                                                <option value="5">Survey of Household Economics and Decisionmaking (SHED)</option>
+                                                                                                <option value="740">Survey of Regional Conditions and Expectations (SORCE)</option>
+                                                                                                <option value="94">Survey of Secondary Market Prices and Yields, and Interest Rates for Home Loans</option>
+                                                                                                <option value="91">Surveys of Consumers</option>
+                                                                                                <option value="168">Swiss Foreign Exchange Intervention</option>
+                                                                                                <option value="306">Swiss National Bank Historical Time Series</option>
+                                                                                                <option value="305">Swiss National Bank Monthly Statistical Bulletin</option>
+                                                                                                <option value="320">Tech Pulse</option>
+                                                                                                <option value="379">Temporary Open Market Operations</option>
+                                                                                                <option value="298">Texas Employment Data</option>
+                                                                                                <option value="374">Texas Manufacturing Outlook Survey</option>
+                                                                                                <option value="377">Texas Retail Outlook Survey</option>
+                                                                                                <option value="376">Texas Service Sector Outlook Survey</option>
+                                                                                                <option value="491">The Effects of the 1930s HOLC &quot;Redlining&quot; Maps</option>
+                                                                                                <option value="481">The Federal Reserve System&#039;s Weekly Balance Sheet Since 1914</option>
+                                                                                                <option value="480">Total Energy</option>
+                                                                                                <option value="107">Total Factor Productivity for Major Industries</option>
+                                                                                                <option value="87">Transitional Euro Country Exchange Rates</option>
+                                                                                                <option value="349">Transportation Services Index and Seasonally-Adjusted Transportation Data</option>
+                                                                                                <option value="254">Travel Volume Trends</option>
+                                                                                                <option value="80">Treasury Bulletin</option>
+                                                                                                <option value="3">Treasury International Capital: Continuous Securities Long Term (CSLT)</option>
+                                                                                                <option value="323">Trimmed Mean PCE Inflation Rate</option>
+                                                                                                <option value="1105">Tri-Party General Collateral Rate Data</option>
+                                                                                                <option value="169">Turkish Foreign Exchange Intervention</option>
+                                                                                                <option value="605">Underlying Inflation Gauge (UIG)</option>
+                                                                                                <option value="116">Unemployment in States and Local Areas (all other areas)</option>
+                                                                                                <option value="180">Unemployment Insurance Weekly Claims Report</option>
+                                                                                                <option value="268">United Kingdom Main Aggregates of National Accounts</option>
+                                                                                                <option value="274">University of Louisville and Oklahoma State University: LoDI National Index</option>
+                                                                                                <option value="170">U.S. Foreign Exchange Intervention</option>
+                                                                                                <option value="486">U.S. Granted Patents by States, Territories, and Countries</option>
+                                                                                                <option value="485">U.S. Granted Utility Patents by Counties and CBSAs</option>
+                                                                                                <option value="188">U.S. Import and Export Price Indexes</option>
+                                                                                                <option value="359">U.S. International Investment Position</option>
+                                                                                                <option value="51">U.S. International Trade in Goods and Services</option>
+                                                                                                <option value="49">U.S. International Transactions</option>
+                                                                                                <option value="261">U.S. Recession Probabilities</option>
+                                                                                                <option value="449">U.S. Trade in Goods by State, by NAICS-Based Product</option>
+                                                                                                <option value="426">U.S. Treasury-Owned Gold</option>
+                                                                                                <option value="736">Visa Spending Momentum Index</option>
+                                                                                                <option value="637">Wage Growth Tracker</option>
+                                                                                                <option value="102">Wall Street Journal</option>
+                                                                                                <option value="332">Weekly and Hourly Earnings from the Current Population Survey</option>
+                                                                                                <option value="468">Weekly Business Formation Statistics</option>
+                                                                                                <option value="465">Weekly Economic Index (Lewis-Mertens-Stock)</option>
+                                                                                                <option value="271">Weekly Financial Statements of the Eurosystem</option>
+                                                                                                <option value="71">Weekly Treasury Inflation-Indexed Securities</option>
+                                                                                                <option value="264">Weekly U.S. and State Bond Prices, 1855-1865</option>
+                                                                                                <option value="367">Western Hemisphere Regional Economic Outlook</option>
+                                                                                                <option value="234">World Development Indicators</option>
+                                                                                                <option value="240">World Economic Outlook</option>
+                                                                                                <option value="470">World Uncertainty Index</option>
+                                                                                                <option value="52">Z.1 Financial Accounts of the United States</option>
+                                                                                                <option value="503">Zillow Home Value Index (ZHVI)</option>
+                                                            </select>
+            </div>
+        </div>
+    
+    <div class="row pt-3">
+        <div class="col-sm-11 row">
+            <div class="col-12 col-sm-3 col-md-2">
+                <select fed="year"
+                        class="form-control form-select"
+                        style="width: 100px" name="y">
+                    <option value="">Year</option>
+                                                                    <option value="2027" >2027</option>
+                                                                    <option value="2026" >2026</option>
+                                                                    <option value="2025" >2025</option>
+                                                                    <option value="2024" >2024</option>
+                                                                    <option value="2023" >2023</option>
+                                                                    <option value="2022" >2022</option>
+                                                                    <option value="2021" >2021</option>
+                                                                    <option value="2020" >2020</option>
+                                                                    <option value="2019" >2019</option>
+                                                                    <option value="2018" >2018</option>
+                                                                    <option value="2017" selected=&quot;selected&quot;>2017</option>
+                                                                    <option value="2016" >2016</option>
+                                                                    <option value="2015" >2015</option>
+                                                                    <option value="2014" >2014</option>
+                                                                    <option value="2013" >2013</option>
+                                                                    <option value="2012" >2012</option>
+                                                                    <option value="2011" >2011</option>
+                                                                    <option value="2010" >2010</option>
+                                                                    <option value="2009" >2009</option>
+                                                                    <option value="2008" >2008</option>
+                                                                    <option value="2007" >2007</option>
+                                                                    <option value="2006" >2006</option>
+                                                                    <option value="2005" >2005</option>
+                                                                    <option value="2004" >2004</option>
+                                                                    <option value="2003" >2003</option>
+                                                                    <option value="2002" >2002</option>
+                                                                    <option value="2001" >2001</option>
+                                                                    <option value="2000" >2000</option>
+                                                                    <option value="1999" >1999</option>
+                                                                    <option value="1998" >1998</option>
+                                                                    <option value="1997" >1997</option>
+                                                                    <option value="1996" >1996</option>
+                                                                    <option value="1995" >1995</option>
+                                                                    <option value="1994" >1994</option>
+                                                                    <option value="1993" >1993</option>
+                                                                    <option value="1992" >1992</option>
+                                                                    <option value="1991" >1991</option>
+                                                                    <option value="1990" >1990</option>
+                                                                    <option value="1989" >1989</option>
+                                                                    <option value="1988" >1988</option>
+                                                                    <option value="1987" >1987</option>
+                                                                    <option value="1986" >1986</option>
+                                                                    <option value="1985" >1985</option>
+                                                                    <option value="1984" >1984</option>
+                                                                    <option value="1983" >1983</option>
+                                                                    <option value="1982" >1982</option>
+                                                                    <option value="1981" >1981</option>
+                                                                    <option value="1980" >1980</option>
+                                                                    <option value="1979" >1979</option>
+                                                                    <option value="1978" >1978</option>
+                                                                    <option value="1977" >1977</option>
+                                                                    <option value="1976" >1976</option>
+                                                                    <option value="1975" >1975</option>
+                                                                    <option value="1974" >1974</option>
+                                                                    <option value="1973" >1973</option>
+                                                                    <option value="1972" >1972</option>
+                                                                    <option value="1971" >1971</option>
+                                                                    <option value="1970" >1970</option>
+                                                                    <option value="1969" >1969</option>
+                                                                    <option value="1968" >1968</option>
+                                                                    <option value="1967" >1967</option>
+                                                                    <option value="1966" >1966</option>
+                                                                    <option value="1965" >1965</option>
+                                                                    <option value="1964" >1964</option>
+                                                                    <option value="1963" >1963</option>
+                                                                    <option value="1962" >1962</option>
+                                                                    <option value="1961" >1961</option>
+                                                                    <option value="1960" >1960</option>
+                                                                    <option value="1959" >1959</option>
+                                                                    <option value="1958" >1958</option>
+                                                                    <option value="1957" >1957</option>
+                                                                    <option value="1956" >1956</option>
+                                                                    <option value="1955" >1955</option>
+                                                                    <option value="1954" >1954</option>
+                                                                    <option value="1953" >1953</option>
+                                                                    <option value="1952" >1952</option>
+                                                                    <option value="1951" >1951</option>
+                                                                    <option value="1950" >1950</option>
+                                                                    <option value="1949" >1949</option>
+                                                                    <option value="1948" >1948</option>
+                                                                    <option value="1947" >1947</option>
+                                                                    <option value="1946" >1946</option>
+                                                                    <option value="1945" >1945</option>
+                                                                    <option value="1944" >1944</option>
+                                                                    <option value="1943" >1943</option>
+                                                                    <option value="1942" >1942</option>
+                                                                    <option value="1941" >1941</option>
+                                                                    <option value="1940" >1940</option>
+                                                                    <option value="1939" >1939</option>
+                                                                    <option value="1938" >1938</option>
+                                                                    <option value="1937" >1937</option>
+                                                                    <option value="1936" >1936</option>
+                                                                    <option value="1935" >1935</option>
+                                                                    <option value="1934" >1934</option>
+                                                                    <option value="1933" >1933</option>
+                                                                    <option value="1932" >1932</option>
+                                                                    <option value="1931" >1931</option>
+                                                                    <option value="1930" >1930</option>
+                                                                    <option value="1929" >1929</option>
+                                                                    <option value="1928" >1928</option>
+                                                                    <option value="1927" >1927</option>
+                                    </select>
+                &nbsp;
+            </div>
+
+            <div class="col-12 col-sm-3 col-md-2">
+                <div class="float-start pb-3">
+                    <select fed="month"
+                            class="form-control form-select"
+                            style="width: 100px" name="m">
+                        <option value="0">Month</option>
+                                                                                <option value="1" >Jan</option>
+                                                                                <option value="2" >Feb</option>
+                                                                                <option value="3" >Mar</option>
+                                                                                <option value="4" >Apr</option>
+                                                                                <option value="5" >May</option>
+                                                                                <option value="6" >Jun</option>
+                                                                                <option value="7" >Jul</option>
+                                                                                <option value="8" >Aug</option>
+                                                                                <option value="9" >Sep</option>
+                                                                                <option value="10" >Oct</option>
+                                                                                <option value="11" >Nov</option>
+                                                                                <option value="12" >Dec</option>
+                                            </select>
+                </div>
+            </div>
+            <div class="col-12 col-sm-3 col-md-2 float-start">
+                <input fed="filtergo"
+                       type="submit"
+                       name="filtergo"
+                       class="form-control btn btn-primary"
+                       style="width:130px"
+                       value="Find Releases">
+            </div>
+        </div>
+    </div>
+</form>
+
+    <table class="table table-condensed table-standard-theme">
+        <thead>
+        <tr>
+     <th nowrap valign="bottom" align="center">
+     </th>
+     <th valign="bottom" style="text-align : right">
+         Sort By:
+                      <a href="/releases/calendar?ob=rd&amp;od=desc&amp;y=2017&amp;m=&amp;rid=10" class="asc fred-pager"><strong>Date</strong></a>
+                  |
+                    <a href="/releases/calendar?ob=n&amp;od=asc&amp;y=2017&amp;m=&amp;rid=10" class="fred-pager"><strong>Name</strong></a>
+            </th>
+ </tr>
+
+        </thead>
+        <tbody class="border-top border-2">
+                    
+            <tr class="odd">
+    <td text-align="left" colspan="2">
+        <span>Wednesday January 18, 2017</span> <span style="float: right; font-weight: bold;">Updated</span>    </td>
+</tr>
+    <tr>
+    <td nowrap style="width:5%; text-align:center">
+
+          7:30 am      </td>
+    <td text-align="left">
+        <a href="/release?rid=10&rd=2017-01-18">Consumer Price Index</a>
+                    <i class="fa fa-check fa-lg" style="float: right; color:#1d9d74"></i>
+                </td>
+    </tr>
+
+                    
+            <tr class="odd">
+    <td text-align="left" colspan="2">
+        <span>Monday February 13, 2017</span> <span style="float: right; font-weight: bold;">Updated</span>    </td>
+</tr>
+    <tr>
+    <td nowrap style="width:5%; text-align:center">
+
+          N/A      </td>
+    <td text-align="left">
+        <a href="/release?rid=10&rd=2017-02-13">Consumer Price Index</a>
+                    <i class="fa fa-check fa-lg" style="float: right; color:#1d9d74"></i>
+                </td>
+    </tr>
+
+                    
+            <tr class="odd">
+    <td text-align="left" colspan="2">
+        <span>Wednesday February 15, 2017</span> <span style="float: right; font-weight: bold;">Updated</span>    </td>
+</tr>
+    <tr>
+    <td nowrap style="width:5%; text-align:center">
+
+          7:30 am      </td>
+    <td text-align="left">
+        <a href="/release?rid=10&rd=2017-02-15">Consumer Price Index</a>
+                    <i class="fa fa-check fa-lg" style="float: right; color:#1d9d74"></i>
+                </td>
+    </tr>
+
+                    
+            <tr class="odd">
+    <td text-align="left" colspan="2">
+        <span>Wednesday March 15, 2017</span> <span style="float: right; font-weight: bold;">Updated</span>    </td>
+</tr>
+    <tr>
+    <td nowrap style="width:5%; text-align:center">
+
+          7:30 am      </td>
+    <td text-align="left">
+        <a href="/release?rid=10&rd=2017-03-15">Consumer Price Index</a>
+                    <i class="fa fa-check fa-lg" style="float: right; color:#1d9d74"></i>
+                </td>
+    </tr>
+
+                    
+            <tr class="odd">
+    <td text-align="left" colspan="2">
+        <span>Friday April 14, 2017</span> <span style="float: right; font-weight: bold;">Updated</span>    </td>
+</tr>
+    <tr>
+    <td nowrap style="width:5%; text-align:center">
+
+          7:30 am      </td>
+    <td text-align="left">
+        <a href="/release?rid=10&rd=2017-04-14">Consumer Price Index</a>
+                    <i class="fa fa-check fa-lg" style="float: right; color:#1d9d74"></i>
+                </td>
+    </tr>
+
+                    
+            <tr class="odd">
+    <td text-align="left" colspan="2">
+        <span>Friday May 12, 2017</span> <span style="float: right; font-weight: bold;">Updated</span>    </td>
+</tr>
+    <tr>
+    <td nowrap style="width:5%; text-align:center">
+
+          7:30 am      </td>
+    <td text-align="left">
+        <a href="/release?rid=10&rd=2017-05-12">Consumer Price Index</a>
+                    <i class="fa fa-check fa-lg" style="float: right; color:#1d9d74"></i>
+                </td>
+    </tr>
+
+                    
+            <tr class="odd">
+    <td text-align="left" colspan="2">
+        <span>Wednesday June 14, 2017</span> <span style="float: right; font-weight: bold;">Updated</span>    </td>
+</tr>
+    <tr>
+    <td nowrap style="width:5%; text-align:center">
+
+          7:30 am      </td>
+    <td text-align="left">
+        <a href="/release?rid=10&rd=2017-06-14">Consumer Price Index</a>
+                    <i class="fa fa-check fa-lg" style="float: right; color:#1d9d74"></i>
+                </td>
+    </tr>
+
+                    
+            <tr class="odd">
+    <td text-align="left" colspan="2">
+        <span>Friday July 14, 2017</span> <span style="float: right; font-weight: bold;">Updated</span>    </td>
+</tr>
+    <tr>
+    <td nowrap style="width:5%; text-align:center">
+
+          7:30 am      </td>
+    <td text-align="left">
+        <a href="/release?rid=10&rd=2017-07-14">Consumer Price Index</a>
+                    <i class="fa fa-check fa-lg" style="float: right; color:#1d9d74"></i>
+                </td>
+    </tr>
+
+                    
+            <tr class="odd">
+    <td text-align="left" colspan="2">
+        <span>Friday August 11, 2017</span> <span style="float: right; font-weight: bold;">Updated</span>    </td>
+</tr>
+    <tr>
+    <td nowrap style="width:5%; text-align:center">
+
+          7:30 am      </td>
+    <td text-align="left">
+        <a href="/release?rid=10&rd=2017-08-11">Consumer Price Index</a>
+                    <i class="fa fa-check fa-lg" style="float: right; color:#1d9d74"></i>
+                </td>
+    </tr>
+
+                    
+            <tr class="odd">
+    <td text-align="left" colspan="2">
+        <span>Thursday September 14, 2017</span> <span style="float: right; font-weight: bold;">Updated</span>    </td>
+</tr>
+    <tr>
+    <td nowrap style="width:5%; text-align:center">
+
+          7:30 am      </td>
+    <td text-align="left">
+        <a href="/release?rid=10&rd=2017-09-14">Consumer Price Index</a>
+                    <i class="fa fa-check fa-lg" style="float: right; color:#1d9d74"></i>
+                </td>
+    </tr>
+
+                    
+            <tr class="odd">
+    <td text-align="left" colspan="2">
+        <span>Friday October 13, 2017</span> <span style="float: right; font-weight: bold;">Updated</span>    </td>
+</tr>
+    <tr>
+    <td nowrap style="width:5%; text-align:center">
+
+          7:30 am      </td>
+    <td text-align="left">
+        <a href="/release?rid=10&rd=2017-10-13">Consumer Price Index</a>
+                    <i class="fa fa-check fa-lg" style="float: right; color:#1d9d74"></i>
+                </td>
+    </tr>
+
+                    
+            <tr class="odd">
+    <td text-align="left" colspan="2">
+        <span>Wednesday November 15, 2017</span> <span style="float: right; font-weight: bold;">Updated</span>    </td>
+</tr>
+    <tr>
+    <td nowrap style="width:5%; text-align:center">
+
+          7:30 am      </td>
+    <td text-align="left">
+        <a href="/release?rid=10&rd=2017-11-15">Consumer Price Index</a>
+                    <i class="fa fa-check fa-lg" style="float: right; color:#1d9d74"></i>
+                </td>
+    </tr>
+
+                    
+            <tr class="odd">
+    <td text-align="left" colspan="2">
+        <span>Wednesday December 13, 2017</span> <span style="float: right; font-weight: bold;">Updated</span>    </td>
+</tr>
+    <tr>
+    <td nowrap style="width:5%; text-align:center">
+
+          7:30 am      </td>
+    <td text-align="left">
+        <a href="/release?rid=10&rd=2017-12-13">Consumer Price Index</a>
+                    <i class="fa fa-check fa-lg" style="float: right; color:#1d9d74"></i>
+                </td>
+    </tr>
+
+                </tbody>
+    </table>
+    <table border="0" cellpadding="0" cellspacing="0" width="100%" bgcolor="#ffffff">
+        <tr>
+            <td align="right">
+                Releases 1 - 13
+                of 13&nbsp;&nbsp;&nbsp;
+            </td>
+        </tr>
+    </table>
+
+<style>
+    select {
+        height: 35px;
+        line-height: 25px;
+        color: #555 !important;
+    }
+</style>
+
+  <p>
+    Note that release dates are published by data sources and do not necessarily represent when data will be available on this website.
+  </p>
+
+  <style>
+    .content-container{
+        margin: 0 25px !important;
+    }
+  </style>
+                </div>
+                    
+        <br class="clear">
+        </div>
+    </main>
+        <footer fed="footer"
+            class="row">
+        <div class="fed__max_width">
+            <div fed="footer__col__left"
+                 class="col-sm-12 col-md-6">
+                <div fed="newsletter">
+                    <div class="col-sm-12">
+                        <h3>Subscribe to the FRED newsletter</h3>
+                        <form fed="newsletter"
+                              role="form"
+                              method="post"
+                              class="form-horizontal newsletter-form"
+                        >
+                            <div>
+                                <div class="col-sm-12">
+                                    <div class="input-group">
+                                        <input fed="email"
+                                               type="text"
+                                               name="email"
+                                               class="form-control email"
+                                               placeholder="Email">
+                                        <button type="submit" class="btn">
+                                            Subscribe
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div fed="social">
+                    <h3>Follow us</h3>
+                    <div fed="social_icons"
+                         class="col-12">
+                    <span fed="icon__linkedin"
+                          class="icon-container">
+                        <a href="http://bit.ly/d056zL"
+                           target="_blank">
+                            <img fed="icon__linkedin"
+                                 src="/svgs/social_icons/linkedin__off.svg"
+                                 alt="LinkedIn">
+                        </a>
+                    </span>
+                        <span fed="icon__facebook"
+                              class="icon-container">
+                        <a href="http://bit.ly/HeaderFB"
+                           target="_blank">
+                            <img fed="icon__facebook"
+                                 src="/svgs/social_icons/facebook__off.svg"
+                                 alt="Facebook">
+                        </a>
+                    </span>
+                        <span fed="icon__x"
+                              class="icon-container">
+                        <a href="http://bit.ly/9ngC3L"
+                           target="_blank">
+                            <img fed="icon__x"
+                                 src="/svgs/social_icons/x__off.svg"
+                                 alt="X">
+                        </a>
+                    </span>
+                        <span fed="icon__youtube"
+                              class="icon-container">
+                        <a href="http://bit.ly/aY9TVF"
+                           target="_blank">
+                            <img fed="icon__youtube"
+                                 src="/svgs/social_icons/youtube__off.svg"
+                                 alt="YouTube">
+                        </a>
+                    </span>
+                    </div>
+                </div>
+            </div>
+            <div fed="footer__col__right"
+                 class="col-sm-12 col-md-6">
+                <h3>Need Help?</h3>
+                <div>
+                    <a href="https://fred.stlouisfed.org/contactus/">Questions or Comments</a>
+                </div>
+                <div style="padding: 10px 0;">
+                    <a href="/help">ALFRED Help</a>
+                </div>
+                <hr fed="fcr">
+                <div class="mt-3">
+                    <a href="//fred.stlouisfed.org/legal/">Legal</a>
+                </div>
+                <div class="mt-3">
+                    <a href="//www.stlouisfed.org/research/privacy.html">Privacy Notice & Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+<a fed="back_to_top"
+   href="javascript:void(0);">
+    <i class="fa fa-chevron-up"></i>
+</a>
+<script src="/js/fed.js"></script>
+    <script src="/assets/bootstrap/dist/js/1795634099.bootstrap.bundle.min.js"></script>
+<script src="//www.google.com/jsapi?key=ABQIAAAAPelFyeCz0PpV85SR5rWaqRRhAb2Ap3qYoysH45CbGq2mti5UQBSkEmzrEopuvbJMUl_7-XoJ24PVBg"></script>
+<script src="/assets/jquery/dist/1795634099.jquery.min.js" type="text/javascript"></script>
+<script src="/assets/popperjs/dist/umd/1795634099.popper.min.js"></script>
+<script src="/assets/select2/dist/js/1795634099.select2.min.js"></script>
+<script src="/assets/jquery-hoverintent/1795634099.jquery.hoverIntent.min.js"></script>
+<script src="/js/common.js"></script>
+<script>
+    function getCookie(name) {
+        var cookies = document.cookie.split(';');
+        for (var i in cookies) {
+            var cookie = cookies[i].trim().split('=');
+            if (cookie[0] == name) {
+                return cookie[1];
+            }
+        }
+        return null;
+    }
+
+    var appConfig = {
+        research_host: 'https://www.stlouisfed.org/research',
+        fred_host: 'https://fred.stlouisfed.org',
+        alfred_host: 'https://alfred.stlouisfed.org',
+        gsi_client_id: '115290014367-vpb89b600koe9kn0njeeq38c1unfr3gk.apps.googleusercontent.com',
+        fred_account_host: 'https://fredaccount.stlouisfed.org',
+    };
+    var domain_suffix = (window.location.hostname.split(".")[0].split("-")[1] || '');
+    appConfig.logged_in = getCookie('research-lirua' + (domain_suffix ? '-' + domain_suffix : '')) !== null && getCookie('research-lirua' + (domain_suffix ? '-' + domain_suffix : '')) !== undefined;
+    var getAuth = function (callback) {
+        if (typeof callback === 'function') {
+            callback();
+        }
+        return;
+    };
+    window.getAuth = getAuth;
+</script>
+<script src="/assets/dompurify/dist/1795634099.purify.min.js"></script>
+<script defer src="/js/1795630901.banner.js"></script>
+<script src="//accounts.google.com/gsi/client" async defer></script>
+
+</div>
+<script>
+    $(window).on('load', function (e) {
+        if (typeof fredgraphUi !== "undefined") {
+            var graph,
+                container;
+            graph = {
+                'selector': '#resizable-graph-container',
+                'width': 0,
+                'original_width': 0
+            };
+            container = {
+                'selector': '#zoom-and-share',
+                'width': 0
+            };
+        }
+        setTimeout(function () {
+            $(document).data('redraw', false);
+        }, 1500);
+        $('#input-cosd, #input-coed').on('click', function () {
+            $('.datepicker-years').css('display', 'block');
+        });
+    });
+    $('.select-all-checkboxes').on('click', function () {
+        $('input:checkbox').prop('checked', $(this).prop('checked'));
+    });
+    $('.pager-item-checkbox').on('click', function () {
+        if ($(this).prop('checked')) {
+            return true;
+        }
+        $('.select-all-checkboxes').prop('checked', false);
+    });
+    $('.help-question span.link').on('click', function () {
+        $(this).parent('.help-question').next('.help-answer').toggle();
+    });
+    var getUserBrowserDetails = function () {
+        var nVer = navigator.appVersion;
+        var nAgt = navigator.userAgent;
+        var browserName = navigator.appName;
+        var fullVersion = '' + parseFloat(navigator.appVersion);
+        var nameOffset, verOffset, ix;
+        // In Opera, the true version is after "Opera" or after "Version"
+        if ((verOffset = nAgt.indexOf("Opera")) != -1) {
+            browserName = "Opera";
+            fullVersion = nAgt.substring(verOffset + 6);
+            if ((verOffset = nAgt.indexOf("Version")) != -1)
+                fullVersion = nAgt.substring(verOffset + 8);
+        }
+        // In MSIE, the true version is after "MSIE" in userAgent
+        else if ((verOffset = nAgt.indexOf("MSIE")) != -1) {
+            browserName = "Microsoft Internet Explorer";
+            fullVersion = nAgt.substring(verOffset + 5);
+        }
+        // Other versions of IE
+        else if ((nAgt.indexOf(".NET")) != -1 || (nAgt.indexOf("Media Center")) != -1) {
+            browserName = "Microsoft Internet Explorer";
+            var rvIndex = nAgt.indexOf("rv:");
+            fullVersion = nAgt.substring(rvIndex + 3);
+        }
+        // In Chrome, the true version is after "Chrome" 
+        else if ((verOffset = nAgt.indexOf("Chrome")) != -1) {
+            browserName = "Chrome";
+            fullVersion = nAgt.substring(verOffset + 7);
+        }
+        // In Safari, the true version is after "Safari" or after "Version" 
+        else if ((verOffset = nAgt.indexOf("Safari")) != -1) {
+            browserName = "Safari";
+            fullVersion = nAgt.substring(verOffset + 7);
+            if ((verOffset = nAgt.indexOf("Version")) != -1)
+                fullVersion = nAgt.substring(verOffset + 8);
+        }
+        // In Firefox, the true version is after "Firefox" 
+        else if ((verOffset = nAgt.indexOf("Firefox")) != -1) {
+            browserName = "Firefox";
+            fullVersion = nAgt.substring(verOffset + 8);
+        }
+        // In most other browsers, "name/version" is at the end of userAgent 
+        else if ((nameOffset = nAgt.lastIndexOf(' ') + 1) <
+            (verOffset = nAgt.lastIndexOf('/'))) {
+            browserName = nAgt.substring(nameOffset, verOffset);
+            fullVersion = nAgt.substring(verOffset + 1);
+            if (browserName.toLowerCase() == browserName.toUpperCase()) {
+                browserName = navigator.appName;
+            }
+        }
+        // trim the fullVersion string at semicolon/space/closing parenthesis if present
+        if ((ix = fullVersion.indexOf(";")) != -1)
+            fullVersion = fullVersion.substring(0, ix);
+        if ((ix = fullVersion.indexOf(" ")) != -1)
+            fullVersion = fullVersion.substring(0, ix);
+        if ((ix = fullVersion.indexOf(")")) != -1)
+            fullVersion = fullVersion.substring(0, ix);
+        // This script sets OSName variable as follows:
+        // "Windows"    for all versions of Windows
+        // "MacOS"      for all versions of Macintosh OS
+        // "Linux"      for all versions of Linux
+        // "UNIX"       for all other UNIX flavors 
+        // "Unknown OS" indicates failure to detect the OS
+        var OSName = "Unknown OS";
+        if (navigator.appVersion.indexOf("Win") != -1) OSName = "Windows";
+        if (navigator.appVersion.indexOf("Mac") != -1) OSName = "MacOS";
+        if (navigator.appVersion.indexOf("X11") != -1) OSName = "UNIX";
+        if (navigator.appVersion.indexOf("Linux") != -1) OSName = "Linux";
+        // Viewport size
+        var w = Math.max(document.documentElement.clientWidth, window.innerWidth || 0);
+        var h = Math.max(document.documentElement.clientHeight, window.innerHeight || 0);
+        return {
+            name: browserName,
+            version: fullVersion,
+            userAgent: navigator.userAgent,
+            os: OSName,
+            viewportSize: w + ' x ' + h,
+        };
+    };
+</script>
+
+<script type="text/javascript"  src="/4_tNHq1GJ/Aw5/cxI/x50ULQmGEQjc/h5c94fGwGNGDw09wSO/YDVcJCBIAw/Rx8/ZADxTFAQ"></script></body>
+</html>
