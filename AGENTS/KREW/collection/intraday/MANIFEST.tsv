@@ -1,0 +1,8 @@
+path	sha256	bytes	role
+source/KRE_1h.csv	5cf09045cdf5c48a15185ee5291e06375fce545abf01376deaadae331cfa1242	528194	source, saved here
+source/KRE_5m.csv	08fb583b770e7992e99d08d051dede8a0d6075e4d89a904d8c3bb1bad453a69e	465888	source, saved here
+source/SPY_1h.csv	dba2448b60d29c6574afdd0b11909f5e2ea8bc1bbf770ec7fe23747329fcc1a0	522607	source, saved here
+source/SPY_5m.csv	0c914853d951ff7fcf1f297aae38409da616b385d4f56d6ad4cba916c1ab03f6	464907	source, saved here
+../volatility/source/KRE_ohlc.csv	c95bbc211b483dcc5eca9d2e896b5dac90c2f76514bcbc10ca19629487762ab4	484327	input held elsewhere, read only
+../volatility/source/SPY_ohlc.csv	dc51230725a0938fde0f518172300f3d462719508f8fa339007376d83bfd38cb	492746	input held elsewhere, read only
+../events/EVENT_DATES.tsv	9810572da81d6c1a1803b5ccb6e1e5b4ecb4de1f1ce7fdf89ca91e1f6201f004	85762	input held elsewhere, read only

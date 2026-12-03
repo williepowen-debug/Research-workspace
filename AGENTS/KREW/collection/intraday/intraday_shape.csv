@@ -1,0 +1,5 @@
+ticker,bars,first_session,last_session,full_sessions,dropped_sessions,first_window,last_window,med_first_range_share,med_last_range_share,med_first_volume_share,med_last_volume_share,med_bar_volume_over_daily_volume,label
+KRE,5m,2026-09-10,2026-12-02,58,1,first 30 min,last 30 min,0.6190,0.2439,0.1729,0.1807,0.9616,SEEN
+SPY,5m,2026-09-10,2026-12-02,58,1,first 30 min,last 30 min,0.4210,0.2425,0.1270,0.1909,0.8603,SEEN
+KRE,1h,2024-01-08,2026-12-02,720,9,first hour,last 30 min,0.7243,0.2319,0.2524,0.1830,0.9613,SEEN
+SPY,1h,2024-01-08,2026-12-02,720,9,first hour,last 30 min,0.5344,0.2742,0.2251,0.1912,0.8602,SEEN

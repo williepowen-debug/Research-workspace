@@ -1,0 +1,3 @@
+ticker,days,med_abs_dailyopen_vs_0930bar_open_pct,max_abs_dailyopen_vs_0930bar_open_pct,days_sign_test,share_first30_same_sign_as_overnight,corr_overnight_first30,label
+KRE,58,0.00000,0.25417,56,0.46429,-0.12428,SEEN
+SPY,58,0.00000,0.14604,58,0.43103,-0.13743,SEEN

@@ -1,0 +1,2 @@
+sample,days_kre,days_spy,dropped_both_zero_kre,dropped_both_zero_spy,median_share_kre,median_share_spy,mean_share_kre,mean_share_spy,median_diff,mannwhitney_u,z_normal_approx,p_two_sided,readings_tested,reading
+2006-06-23 to 2026-12-02,5143,5143,0,0,0.343622,0.430528,0.387682,0.447162,-0.0869068,1.14035e+07,-12.098,1.08153e-33,1,DIFFERS
