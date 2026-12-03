@@ -1,6 +1,6 @@
 # KREW STATUS
 
-**Last Updated: 2026-12-03 09:40 ET (`date`) — SET 5 (PROME, Will 09:13 ET) built: 5A rebalance preview (frozen), 5B earnings calendar, 5C volatility, 5D sister funds, 5E intraday, 5F `FACT_SHEET.md`; helpers built 5B, 5D, 5E, all reviewed. KRE broke under its support intraday 12/03 (OBS-KRW-025).**
+**Last Updated: 2026-12-03 09:56 ET (`date`) — CLOSED OUT for Will's machine switch (PROME relay of "okay them out", 09:56 ET); then Q3 and Q8 runs. Earlier: SET 5 (PROME, Will 09:13 ET) built: 5A rebalance preview (frozen), 5B earnings calendar, 5C volatility, 5D sister funds, 5E intraday, 5F `FACT_SHEET.md`; helpers built 5B, 5D, 5E, all reviewed. KRE broke under its support intraday 12/03 (OBS-KRW-025).**
 
 ## Current judgment (2026-12-02, KREW's own)
 
@@ -86,4 +86,15 @@ Payrolls Fri 12/04 (10Y reaction, KRE on a yield-up day); FOMC 12/09; index reba
 - **CHECKS:** boot checks clean (corrections rc 0, staleness rc 0, read cap rc 0, heuristic perimeter, READS undeclared). Each helper's rules commit was verified to come before its build; the 5E input hashes match; the 5B late amendment is labelled and its first-rule result kept; the present decline was placed in the 5D test by KREW. Two typed clocks caught and corrected to `date`.
 - **DELIVERY:** 5A packet to PROME (after-check row registered by PROME) and to TERRY; the 5B–5F packet to PROME and an INFO packet to TERRY; a time-critical message to PROME at 09:39 ET on the intraday break.
 - **ALSO 12/03 (after the bottom line was first written):** Q3 run (INFORMATIVE, fragile) and Q8 defined and run (NO EDGE), both rules committed first; intraday breadth snapshot.
-- **OPEN:** grade the 12/03 close against the view; routine.py after the close; options hand run 2; the Q2 pivot check Fri 12/04 (the 11/20 anchor is in doubt: an intraday trade under 68.32 is not a close); S&P add/delete note; the 12/30 after-check; READS registration (PROME).
+- **OPEN, CARRIED TO NEXT SESSION (closed out 2026-12-03 09:56 ET (`date`) for Will's machine switch, before the 12/03 close):**
+  1. **Grade the 12/03 settled close against the view.** The intraday break under 68.32 is OBS-KRW-025 and -026. If the close is under 68.32 with KRE lagging KBWB, rewrite `INSTRUMENT_VIEW.md` and send TERRY a packet.
+  2. Run `routine.py --append`: the first marking test (CM-KRW-002 met), with outcome rows written by hand.
+  3. Options hand run 2 (12/03).
+  4. The share-count check: whether the fund itself was sold on 12/03 (State Street shares outstanding, next workbook).
+  5. Update `REGINALD_BRIEF.md` if the record changed.
+  6. Classify 12/03 under Q8 once FRED posts 12/03.
+  7. The Q2 pivot check, Fri 12/04.
+  8. The S&P add/delete note beside `PREVIEW_FROZEN.csv` when announced.
+  9. The rebalance after-check on holdings dated on or after 12/30.
+  10. READS registration (PROME).
+  - Optional second breadth snapshot: skipped (closed out first).
