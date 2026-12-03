@@ -12,7 +12,7 @@
 | Q6 | 2-year, curve, high-yield, dollar, small-cap value | per series (HY and IWN STABLE; 2-year REGIME-BOUND) | `studies/2026-12-02_SET2C/` |
 | Q7 | HENRY's KRE/QQQ signature re-run | READS THE SAME on criteria 1 and 2; **CHANGED on 3**: KRE–QQQ is now in the lockstep state that preceded the nine joint declines | `studies/2026-12-02_Q7_kre-qqq-rerun/` |
 | Q8 | KRE −3% on a market-holds, yields-down day | TESTED, NO EDGE (12/03) | `studies/2026-12-03_Q8/` |
-| Q9 | KRE put-volume spike on a down day | DEFINED 12/03 12:26 ET; run after the commit | `studies/2026-12-03_Q9/` |
+| Q9 | KRE put-volume spike on a down day | TOO FEW TO SAY (12/03): 4 episodes in two years; 21-session median +7.0% vs +3.1% down days, +1.0% all; the high put/call case (2/23/2026) kept falling | `studies/2026-12-03_Q9/` |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
 
 **Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.
