@@ -135,3 +135,6 @@ Every graded test NO EDGE; descriptive rates: ~~the broken 60-session low is rec
 
 ## §18 KREW CORRECTION (13:17 ET, Q15) applied
 KREW withdrew the 58% / 82% reclaim figures for the $68.32 line (they described breaks a median 0.84% under the line). Replaced on the card (§11) and in §14 with 28% within 5 sessions / 57% within 20 at today's 2.3% distance; Q15 NO EDGE (the line is not support). TERRY had relayed the 58% to Will in-window at 12:5x; corrected to him the same session. Commit d05b22e7ac's subject ("C close") carries the withdrawn framing; not amended (shared HEAD), superseded here.
+
+## §19 PROME payroll-day finding (c89a090247): NO CARD on structure; CAL-0013 locked (p 0.50)
+Dec-4 672 straddle $8.43 = 1.25% of $672.17 (13:30 EST), covering the rest of 12/03 plus 12/04: Friday's share about 1.05%, i.e. the unscaled payroll median. The edge rests on realized (about 46%) persisting over implied (about 23%), the Q14 question again. Shape about even-money, ×1 about $700–850 (over $500), no direction, no >2% lift. Reply `PROME/inbox/2026-12-03_from-TERRY_payroll-day-tradeability-read.md`.
