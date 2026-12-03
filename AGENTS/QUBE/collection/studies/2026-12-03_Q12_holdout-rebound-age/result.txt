@@ -1,0 +1,112 @@
+Q12 run. ^NDX 1985-10-01..2007-07-31 read (situation days to 2007-04-10)
+
+PRIMARY (ex 1999-2003): 32 episodes; first situation day 1986-11-04
+  YOUNG: n=14 low broken  50.0% | 63s median +5.0%
+  OLDER: n=18 low broken  33.3% | 63s median +13.6%
+  ALL  : n=32 low broken  40.6% | 63s median +11.7%
+    1986-11-04 OLDER r20  +5.58% dd252  -11.3% broken False r63  +18.9%
+    1986-12-08 OLDER r20  +2.03% dd252  -10.1% broken False r63  +24.8%
+    1987-10-21 YOUNG r20 -22.20% dd252  -25.7% broken True  r63   -3.7%
+    1987-11-19 YOUNG r20  -5.95% dd252  -34.0% broken False r63  +20.7%
+    1987-12-21 OLDER r20 +10.78% dd252  -27.0% broken False r63  +15.4%
+    1988-02-10 OLDER r20  +4.30% dd252  -24.1% broken False r63   +5.3%
+    1988-03-11 OLDER r20  +9.17% dd252  -16.8% broken False r63   +3.6%
+    1988-04-12 OLDER r20  +0.50% dd252  -15.8% broken True  r63   +4.0%
+    1988-06-01 YOUNG r20  -1.30% dd252  -17.4% broken False r63   -2.4%
+    1988-06-30 OLDER r20  +7.13% dd252  -11.6% broken True  r63   -5.4%
+    1988-09-14 OLDER r20  +2.51% dd252  -17.2% broken True  r63   -3.8%
+    1990-02-09 YOUNG r20  -0.14% dd252  -11.9% broken False r63   +5.9%
+    1990-03-14 OLDER r20  +2.45% dd252  -10.4% broken False r63  +14.0%
+    1990-08-27 YOUNG r20 -13.37% dd252  -21.2% broken True  r63   -4.6%
+    1990-10-01 YOUNG r20  -4.59% dd252  -25.0% broken True  r63   +8.6%
+    1990-11-02 YOUNG r20  -0.84% dd252  -28.2% broken False r63  +33.9%
+    1990-12-04 OLDER r20  +8.39% dd252  -20.5% broken False r63  +34.5%
+    1991-01-16 OLDER r20  +4.05% dd252  -17.6% broken False r63  +39.6%
+    1992-05-04 YOUNG r20  -1.79% dd252  -12.7% broken True  r63   +0.7%
+    1992-07-01 YOUNG r20  -3.56% dd252  -14.0% broken False r63   +2.3%
+    1992-08-03 OLDER r20  +3.42% dd252  -12.1% broken True  r63   +5.2%
+    1992-09-02 YOUNG r20  -0.01% dd252  -13.9% broken False r63  +14.7%
+    1994-04-25 YOUNG r20  -6.27% dd252  -10.4% broken True  r63   -2.9%
+    1994-08-01 OLDER r20  +3.76% dd252  -10.7% broken False r63  +10.2%
+    1997-04-07 YOUNG r20  -1.04% dd252  -10.1% broken False r63  +19.1%
+    1997-10-29 YOUNG r20  -6.56% dd252  -10.3% broken True  r63   +4.0%
+    1997-12-10 OLDER r20  +2.20% dd252  -10.0% broken True  r63  +13.2%
+    1998-01-13 OLDER r20  +1.69% dd252  -13.3% broken False r63  +23.7%
+    1998-09-01 YOUNG r20  -7.76% dd252  -17.1% broken True  r63  +34.4%
+    1998-10-01 OLDER r20  +4.28% dd252  -13.1% broken True  r63  +44.1%
+    2004-08-23 OLDER r20  +0.18% dd252  -11.8% broken False r63  +13.2%
+    2006-08-15 OLDER r20  +4.22% dd252  -12.7% broken False r63  +15.2%
+  Reading: YOUNG minus OLDER +16.7 pts (need >= +15); n 14 vs 18 (need >= 8); YOUNG minus ALL +9.4 (need >= +7.5) => TESTED, INFORMATIVE; Fisher p 0.473
+
+SECONDARY (incl 1999-2003): 67 episodes; first situation day 1986-11-04
+  YOUNG: n=35 low broken  68.6% | 63s median +1.2%
+  OLDER: n=32 low broken  40.6% | 63s median +5.3%
+  ALL  : n=67 low broken  55.2% | 63s median +4.0%
+    1986-11-04 OLDER r20  +5.58% dd252  -11.3% broken False r63  +18.9%
+    1986-12-08 OLDER r20  +2.03% dd252  -10.1% broken False r63  +24.8%
+    1987-10-21 YOUNG r20 -22.20% dd252  -25.7% broken True  r63   -3.7%
+    1987-11-19 YOUNG r20  -5.95% dd252  -34.0% broken False r63  +20.7%
+    1987-12-21 OLDER r20 +10.78% dd252  -27.0% broken False r63  +15.4%
+    1988-02-10 OLDER r20  +4.30% dd252  -24.1% broken False r63   +5.3%
+    1988-03-11 OLDER r20  +9.17% dd252  -16.8% broken False r63   +3.6%
+    1988-04-12 OLDER r20  +0.50% dd252  -15.8% broken True  r63   +4.0%
+    1988-06-01 YOUNG r20  -1.30% dd252  -17.4% broken False r63   -2.4%
+    1988-06-30 OLDER r20  +7.13% dd252  -11.6% broken True  r63   -5.4%
+    1988-09-14 OLDER r20  +2.51% dd252  -17.2% broken True  r63   -3.8%
+    1990-02-09 YOUNG r20  -0.14% dd252  -11.9% broken False r63   +5.9%
+    1990-03-14 OLDER r20  +2.45% dd252  -10.4% broken False r63  +14.0%
+    1990-08-27 YOUNG r20 -13.37% dd252  -21.2% broken True  r63   -4.6%
+    1990-10-01 YOUNG r20  -4.59% dd252  -25.0% broken True  r63   +8.6%
+    1990-11-02 YOUNG r20  -0.84% dd252  -28.2% broken False r63  +33.9%
+    1990-12-04 OLDER r20  +8.39% dd252  -20.5% broken False r63  +34.5%
+    1991-01-16 OLDER r20  +4.05% dd252  -17.6% broken False r63  +39.6%
+    1992-05-04 YOUNG r20  -1.79% dd252  -12.7% broken True  r63   +0.7%
+    1992-07-01 YOUNG r20  -3.56% dd252  -14.0% broken False r63   +2.3%
+    1992-08-03 OLDER r20  +3.42% dd252  -12.1% broken True  r63   +5.2%
+    1992-09-02 YOUNG r20  -0.01% dd252  -13.9% broken False r63  +14.7%
+    1994-04-25 YOUNG r20  -6.27% dd252  -10.4% broken True  r63   -2.9%
+    1994-08-01 OLDER r20  +3.76% dd252  -10.7% broken False r63  +10.2%
+    1997-04-07 YOUNG r20  -1.04% dd252  -10.1% broken False r63  +19.1%
+    1997-10-29 YOUNG r20  -6.56% dd252  -10.3% broken True  r63   +4.0%
+    1997-12-10 OLDER r20  +2.20% dd252  -10.0% broken True  r63  +13.2%
+    1998-01-13 OLDER r20  +1.69% dd252  -13.3% broken False r63  +23.7%
+    1998-09-01 YOUNG r20  -7.76% dd252  -17.1% broken True  r63  +34.4%
+    1998-10-01 OLDER r20  +4.28% dd252  -13.1% broken True  r63  +44.1%
+    2000-01-06 OLDER r20  +5.59% dd252  -11.9% broken False r63  +22.3%
+    2000-04-17 YOUNG r20 -17.17% dd252  -25.0% broken True  r63  +12.2%
+    2000-05-17 YOUNG r20  -4.45% dd252  -24.5% broken True  r63   +4.8%
+    2000-06-16 OLDER r20 +10.54% dd252  -19.5% broken False r63   -2.9%
+    2000-07-18 OLDER r20  +0.69% dd252  -15.8% broken True  r63  -18.0%
+    2000-08-16 YOUNG r20  -3.19% dd252  -20.9% broken True  r63  -18.3%
+    2000-09-20 YOUNG r20  -0.98% dd252  -19.4% broken True  r63  -36.7%
+    2000-10-19 YOUNG r20  -8.48% dd252  -27.7% broken True  r63  -22.3%
+    2000-11-24 YOUNG r20 -10.64% dd252  -39.8% broken True  r63  -30.6%
+    2000-12-26 YOUNG r20 -13.17% dd252  -48.9% broken True  r63  -33.4%
+    2001-01-26 OLDER r20  +6.97% dd252  -44.1% broken True  r63  -31.2%
+    2001-03-06 YOUNG r20 -19.90% dd252  -58.0% broken True  r63   -2.7%
+    2001-04-05 YOUNG r20 -21.62% dd252  -64.6% broken False r63   +9.8%
+    2001-05-07 OLDER r20 +30.88% dd252  -53.8% broken False r63  -10.2%
+    2001-06-06 YOUNG r20  -1.32% dd252  -53.6% broken True  r63  -25.7%
+    2001-07-12 YOUNG r20  -2.24% dd252  -57.3% broken True  r63  -19.7%
+    2001-08-24 YOUNG r20  -6.15% dd252  -61.5% broken True  r63   +1.2%
+    2001-10-03 YOUNG r20 -16.69% dd252  -66.5% broken False r63  +33.4%
+    2001-11-01 OLDER r20 +12.97% dd252  -57.1% broken False r63   +3.9%
+    2001-12-03 OLDER r20  +9.94% dd252  -47.3% broken True  r63   -3.0%
+    2002-01-03 OLDER r20  +1.98% dd252  -39.0% broken True  r63  -17.4%
+    2002-02-13 YOUNG r20  -7.80% dd252  -38.3% broken True  r63  -11.8%
+    2002-03-15 OLDER r20  +1.40% dd252  -27.1% broken True  r63  -25.8%
+    2002-04-16 YOUNG r20  -6.11% dd252  -31.1% broken True  r63  -28.5%
+    2002-05-15 YOUNG r20  -6.60% dd252  -36.1% broken True  r63  -26.1%
+    2002-07-05 YOUNG r20  -8.36% dd252  -42.0% broken True  r63  -21.5%
+    2002-08-06 YOUNG r20  -8.92% dd252  -48.5% broken True  r63  +16.1%
+    2002-09-09 YOUNG r20  -0.54% dd252  -45.8% broken True  r63  +14.3%
+    2002-10-10 YOUNG r20  -7.15% dd252  -50.6% broken False r63  +28.0%
+    2002-11-08 OLDER r20 +13.22% dd252  -41.4% broken False r63   -3.6%
+    2002-12-10 OLDER r20  +6.23% dd252  -38.3% broken True  r63   -0.3%
+    2003-01-10 OLDER r20  +4.92% dd252  -34.4% broken True  r63   -5.6%
+    2003-02-18 YOUNG r20  -0.26% dd252  -34.7% broken False r63   +9.6%
+    2003-03-19 OLDER r20  +6.87% dd252  -28.6% broken False r63  +16.1%
+    2003-04-17 OLDER r20  +0.31% dd252  -22.4% broken False r63  +16.3%
+    2004-08-23 OLDER r20  +0.18% dd252  -11.8% broken False r63  +13.2%
+    2006-08-15 OLDER r20  +4.22% dd252  -12.7% broken False r63  +15.2%
+  Reading: YOUNG minus OLDER +27.9 pts (need >= +15); n 35 vs 32 (need >= 8); YOUNG minus ALL +13.3 (need >= +7.5) => TESTED, INFORMATIVE; Fisher p 0.028

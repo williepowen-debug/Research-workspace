@@ -29,6 +29,7 @@
 | Q9 study | `studies/2026-12-03_Q9_trailing-12m-at-depth/` | depth base rate split by trailing 12-month return | A1 ^NDX | as Q8 | one | `run.py` there | REPRODUCED; TESTED, NO EDGE |
 | Q10 study | `studies/2026-12-03_Q10_real-yield-vs-breakeven/` | correction outcomes by sign of real-yield and breakeven betas | A1 QQQ; FRED DFII10, T10YIE (pulled 2026-12-03) | 2004-04 to 2026-09 | two (one each) | `pull.py`, `run.py` there | REPRODUCED; TESTED, NO EDGE (both) |
 | Q11 study | `studies/2026-12-03_Q11_credit-at-the-rebound/` | QQQ rebounds with HYG lagging vs confirming | A1 QQQ; Yahoo HYG adjusted (pulled 2026-12-03) | 2008 to 2026-09 | one (Yahoo) | `pull.py`, `run.py` there | REPRODUCED; TESTED, INFORMATIVE (weak, p 0.25) |
+| Q12 study | `studies/2026-12-03_Q12_holdout-rebound-age/` | holdout: rebound age vs the low being broken, one label per episode | A1 ^NDX read to 2007-07-31 | situation days 1986-11 to 2007-04 | one | `run.py` there | REPRODUCED; TESTED, INFORMATIVE (barely; p 0.47) |
 | Questions | `QUESTIONS.md` | Q1–Q3 definitions, written before outcomes | QUBE | 2026-12-02 (definitions commit e10869ac25) | — | — | definitions |
 | Marking ledger | `../workbook/CHART_MARKS.tsv` | 13 markings, append-only | QUBE from A1 | drawn 2026-12-02 | — | rule in its header | descriptive; hindsight until tested |
 | Relationship ledger | `../workbook/RELATIONSHIPS.tsv` | one dated row per reading | relationships script | 2026-12-01 | — | — | descriptive |

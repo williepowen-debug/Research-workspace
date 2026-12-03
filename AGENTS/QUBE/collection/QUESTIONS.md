@@ -98,7 +98,7 @@ Read KREW's 12/02 re-run of the 2026-10-23 transition-signature study (`PROME/re
 
 ## Wave 1b (PROME packet 03f102ce75, 2026-12-03 12:50 ET, sent on Will's 12:46 ET request in PROME's chat that PROME check and direct this work; Will's word in this window governs). From here every test de-clusters the SITUATION first and labels each episode ONCE, on its first day.
 
-## Q12 — Holdout: does a young rebound break its low more often? (written 2026-12-03 12:53 ET, BEFORE any Q12 outcome is read)
+## Q12 — Holdout: does a young rebound break its low more often? (written 2026-12-03 12:52 ET; the stamp first read 12:53, typed ahead of the clock, corrected after commit c133f09e5e; BEFORE any Q12 outcome is read)
 
 **Why:** PROME's reader check of Q11 (descriptive, after the result) found QQQ's own 20-session return sorts rebound failure as well as credit did, 2008–2026. That was found in-sample. This tests it on years Q11 and the check never touched.
 **Data:** ^NDX daily closes, Yahoo (A1 `sources/yahoo_NDX.csv`). **Test years:** situation days from the first day with a full 252-session history (1986-10) through 2007-04-10 (the day before HYG's first bar), **excluding 1999-01-01..2003-12-31** (charter default). **Secondary reading, separately labelled:** the same with 1999–2003 included. Nothing after 2007-04-10 is read.
