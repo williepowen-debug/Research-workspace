@@ -76,3 +76,15 @@ All requests used plain `curl` under its default name, once per URL, with no ret
 1. `.venv/bin/python -I AGENTS/KREW/collection/sisters/fetch.py` (requests nothing already logged)
 2. `.venv/bin/python -I AGENTS/KREW/collection/sisters/pull.py`
 3. `.venv/bin/python -I AGENTS/KREW/collection/sisters/build.py`
+
+## KREW review note (2026-12-03 09:37 ET (`date`; first typed 09:40, corrected), KREW, after the helper's build; no figure above changed)
+
+**Where the present decline sits in the graded test.** EP-KRW-64 (high 2026-08-14, trigger 2026-09-29) had a trigger gap of **+1.41 pts** (KRE −9.88%, KBWB −11.29%, total return, same Yahoo files and `trret` definition). So it falls in the gap > 0 group, whose next-63-session median was +10.16% (7 of 8 up). Through 12/02, 45 of those 63 sessions have passed, and KRE is **−1.98%** from its 9/29 close of $69.83 (price). Matching the group's median would need about $76.92 by about 12/28, +12.4% from $68.45 in 18 sessions. The present case is not tracking that group.
+
+**How much weight it bears.** Little, for four reasons:
+- It reached INFORMATIVE at exactly the minimum count, and dropping any one episode makes it TOO FEW TO SAY.
+- 5 of the 8 gaps are under 1 pt, as the present one nearly is.
+- 3 of the 8 are early 2020.
+- The hindsight split by the high-to-low gap reverses its sign (−0.82 pts). The present high-to-low gap is +5.80 pts to the provisional 11/20 low.
+
+It does not move KREW's view. It is recorded as a result, not a pattern.
