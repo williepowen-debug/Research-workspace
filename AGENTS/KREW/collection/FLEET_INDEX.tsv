@@ -27,3 +27,14 @@ AGENTS/CATO/runs/2026-11-04_1531_kre-check.json	2026-11-04	CATO	independent reco
 AGENTS/DEWEY/output/2026-10-22_bank-legacy-technology_kre-tech-map.tsv	2026-10-22	DEWEY	core and digital banking vendor for each KRE constituent, with SEC evidence, weights as of 10/21	historical reference
 FORGE/STATUS.md (§ KRE — regional banks)	2026-12-02	PROME	position mirror (not live, not position truth): KRE put lines expiring Dec-18 and Dec-31	mirror; read so a view knows what it lands on
 AGENTS/WALTER (signal archive)	n/a	WALTER	no KRE-the-fund signal indexed this session (flows, fund or index items); not swept	open: sweep in tranche B
+AGENTS/REGINALD/trade/market-microstructure/RP-REG-5.1_KRE_Volume_Analysis.md	2026-04-09	REGINALD	KRE relative volume (10/20/60/252-day) and KRE vs WAL, OZK, EGBN, ZION, CFG	historical (April)
+AGENTS/REGINALD/workbook/SHORT_VOL.tsv (KRE rows)	2026-01-02..10-12	REGINALD	FINRA Reg SHO daily short-sale VOLUME, 75 dates, not continuous	FROZEN 6/27; partial history for KREW's daily short-volume gap; re-check at FINRA before use
+AGENTS/REGINALD/workbook/DARKPOOL.tsv; SHORT_INTEREST.tsv; OPTIONS_OI.tsv (KRE rows)	2026-01..09	REGINALD	off-exchange %, yfinance short interest, one options snapshot	FROZEN; superseded for KRE by KREW's FINRA and options folders
+AGENTS/REGINALD/workbook/VX.tsv row VX-REG-1.01	2026-11-05	REGINALD	old KRE price ladder (-10/-15/-20% bands)	FROZEN 11/16; never cite as live levels
+AGENTS/REGINALD/reports/2026-10-23_boot/REPORT.md §4; kre_vs_hy_vs_10y.txt	2026-10-23	REGINALD	first 57-day KRE vs 10Y vs HY test; the 12/01 re-run is its successor	historical; cite with its own window
+AGENTS/REGINALD/scripts/settled_bars.py	live	REGINALD	tells a settled close from a vendor intraday quote	current tool (useful for grading KREW calls)
+AGENTS/REGINALD/workbook/PREDICTIONS.tsv rows REG-08, REG-14; AGENTS/REGINALD/LESSONS.md § Grade the Wording	2026-08..10	REGINALD	two badly worded KRE calls (checkpoint grading; no named comparator)	historical; read before KREW's first call
+AGENTS/REGINALD/workbook/KB.tsv (grep -w KRE)	2026-01..12-02	REGINALD	30 evidence rows naming KRE	each row keeps its own date
+FORGE/_archive/KRE/	2026-02	PROME	original KRE trade folder: TECHNICALS, KRE_XLF_FRAMEWORK, CATALYSTS, JOURNAL, debate v2	archive; history only
+AGENTS/TERRY/research/2026-10-23_KRE-QQQ-report/ (README, FINDINGS_2026-10-23_pm.md, episode_study/, deep_1985/, replay_2021/, financials/)	2026-10-23	TERRY	how KRE/QQQ see-saws end (both fell 5%+ within 40 sessions 0 of 13); proxies back to 1985 (BKX, French banks); KRE 20-session 10Y beta -0.130 %/bp at the 4th percentile then; KRE vs BKX; model-priced put timing	historical (data to 10/22); morning REPORT.md carries a same-day correction; re-run before quoting
+AGENTS/TERRY/options/IV_CRUSH_PARTB_2026-08-13.md	2026-08-13	TERRY	earnings-day moves of WAL/OZK/HBAN/ZION: median 2-3%, max 9.7%, 0 of 32 at 10%+	historical; TERRY construction rule #18

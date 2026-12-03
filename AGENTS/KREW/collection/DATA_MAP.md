@@ -10,7 +10,7 @@
 | A1 Drawdowns: peak-to-recovery (6 of 10%+ on price; 10 on total return) and swing declines of 10%+ (64 Yahoo, 65 NAV; 57 with identical dates) | same | as above | to 12/01 | two | same | R |
 | A1 Volatility regimes (21-session realized) | same, `kre_vol21.csv` | Yahoo adj close | to 12/01 | one | same | R |
 | A2 Shares outstanding, NAV, assets, full history; five-session moves past ±15% (125 clusters) with NAV next 5/21/63 sessions | `2026-12-02_flows-history/` | State Street `navhist-us-en-kre.xlsx` (saved in `refresh_2026-12-02/source/`) | through 12/01 | one (official) | `.venv/bin/python -I AGENTS/KREW/collection/2026-12-02_flows-history/build.py` | R |
-| A3 Holdings 12/01 (167 lines); change vs 10/09 and 6/30 | `2026-12-02_holdings/` | State Street daily holdings; REGINALD's 10/09 file and 6/30 N-PORT, read in place | as of 12/01, pulled 21:22 ET | one per date (issuer; SEC N-PORT for 6/30) | `.venv/bin/python -I AGENTS/KREW/collection/2026-12-02_holdings/build.py [--fetch]` | R |
+| A3 Holdings 12/01 (169 lines: 167 banks, 2 cash); change vs 10/09 and 6/30 | `2026-12-02_holdings/` | State Street daily holdings; REGINALD's 10/09 file and 6/30 N-PORT, read in place | as of 12/01, pulled 21:22 ET | one per date (issuer; SEC N-PORT for 6/30) | `.venv/bin/python -I AGENTS/KREW/collection/2026-12-02_holdings/build.py [--fetch]` | R |
 | A4 Fund and index mechanics (rebalance rule, expense, turnover, distributions, creation unit) | `2026-12-02_fund-index-mechanics/` | SEC prospectus 485BPOS 10/26/2026; State Street fund page and factsheet; Yahoo distributions | 2026-12-02 | mixed, per row in its README | `bash AGENTS/KREW/collection/2026-12-02_fund-index-mechanics/build.sh <new folder>` | RO, creation unit I |
 | A5 Short interest, twice monthly, 2017-12-29 → 11/13 (214 dates), against official shares | `2026-12-02_short-interest/` | FINRA consolidated short interest API; State Street shares | settlement 11/13 (11/28 not yet published) | one (FINRA) | `.venv/bin/python -I AGENTS/KREW/collection/2026-12-02_short-interest/build.py [--fetch]` | R |
 | A5 Daily short-sale VOLUME (not short interest), FINRA facilities only | same, `regsho_daily_short_volume_KRE.csv` | FINRA Reg SHO daily file | **12/01 only** (see gaps) | one | same | R |
@@ -41,3 +41,14 @@
 - **S&P methodology PDF: 403 to automated access** (2026-12-02 21:23 ET). Stopped; rule taken from the SEC prospectus instead.
 - **FINRA daily short-sale volume history:** the 10/01 → 12/02 files returned 403 to Python's default client while single curl requests to the same host succeeded (12/01 twice). KREW did not switch clients to get past it; only 12/01 is held. Whether a plain curl pull is acceptable is Will's or PROME's call.
 - Creation unit size is inferred (50,000), not read in a document. Distribution dates are one vendor. Index count (159 at 7/31) and fund line count (167 on 12/01) not reconciled.
+
+## SET 1 (added 2026-12-02, PROME packet 2d80aedde8)
+
+| Dataset | Where | Source | Observed | Sources | Rebuild | Basis |
+|---|---|---|---|---|---|---|
+| Chart markings (append-only) | `../workbook/CHART_MARKS.tsv` | A1 closes | drawn 2026-12-02 | one | by rule in its header | I (hindsight until tested) |
+| Charts, weekly 5y and daily 1y | `charts/2026-12-02/` | A1 + ledger | bars to 12/01, 12/02 quote | one | `.venv/bin/python -I AGENTS/KREW/collection/charts/2026-12-02/draw.py` | R |
+| Relationship readings | `../workbook/RELATIONSHIPS.tsv` | A1, A2, A5, A6, FRED DGS10/DGS2, constituents | as of 12/01 (short interest 11/13) | per row | `.venv/bin/python -I AGENTS/KREW/collection/relationships/2026-12-02/build.py [--append]` | R |
+| Constituent daily closes, 170 tickers since 2016 | `relationships/2026-12-02/constituents/` | Yahoo, one ticker at a time | read 2026-12-02 21:3x ET | one | `pull_constituents.py` (skips files present) | source |
+| FRED 10-year and 2-year | `relationships/2026-12-02/source/` | FRED fredgraph CSV | observations to 12/01 | one (official) | curl per `MANIFEST.tsv` | source |
+| Q1 study | `studies/2026-12-02_Q1/` | as defined in `QUESTIONS.md` (5ac027a5a5) | bars to 12/01 | one + FINRA | `.venv/bin/python -I AGENTS/KREW/collection/studies/2026-12-02_Q1/run.py` | R |

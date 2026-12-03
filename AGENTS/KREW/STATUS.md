@@ -1,6 +1,6 @@
 # KREW STATUS
 
-**Last Updated: 2026-12-02 21:29 ET (`date`) — tranche A data build-out (PROME packet, Will's word 21:18 ET): `collection/DATA_MAP.md`. Prior: 2026-12-02 21:14 ET first session (Will's window; Claude Code, Claude Opus 5.5). Prior: 2026-12-02 13:19 ET scaffold by DAEDALUS → `git log -p -- AGENTS/KREW/STATUS.md`.**
+**Last Updated: 2026-12-02 21:42 ET (`date`) — SET 1 built (markings, charts, relationships, Q1 run; PROME packet on Will's program 21:27 ET). Prior: 2026-12-02 21:29 ET (`date`) — tranche A data build-out (PROME packet, Will's word 21:18 ET): `collection/DATA_MAP.md`. Prior: 2026-12-02 21:14 ET first session (Will's window; Claude Code, Claude Opus 5.5). Prior: 2026-12-02 13:19 ET scaffold by DAEDALUS → `git log -p -- AGENTS/KREW/STATUS.md`.**
 
 ## Current judgment (2026-12-02, KREW's own)
 
@@ -19,12 +19,20 @@
 
 **Forward view (unscored; no call registered, see § Calls):** through Thu 12/31, I expect KRE to keep trading rates-first in roughly $65 to $72. About 30% it closes under $65 (HENRY's yellow band) at least once by 12/31 (basis: 19% realized vol gives about 5.4% for one standard move over 20 sessions; since 2012, a 5% drop at some close within 20 sessions happened 34% of the time, overlapping windows). About 5% it closes under $60 by 12/31; that odds is mine and moves nothing of REGINALD's. The meaningful alternative is a rates-led break: payrolls Fri 12/04 or the 12/09 FOMC take the 10Y over about 5.10 and KRE closes under $68.32, opening $65. **What would change my mind:** KRE rising on yield-up days more than once; the share count falling again together with price and KBWB; the 21-session correlation back under 0.75.
 
+## Chart and relationships (SET 1, 2026-12-02; detail `workbook/CHART_MARKS.tsv`, `workbook/RELATIONSHIPS.tsv`, charts `collection/charts/2026-12-02/`)
+
+**Where price sits (12/02 close 68.45, vendor quote):** just above the support zone CM-KRW-002 (68.32 to 68.54), where the decline stopped on 10/14 and 11/20. Overhead: the 11/27 bounce high and spring highs zone CM-KRW-003 (70.35 to 70.71), then all three moving averages bunched at 70.9 to 71.1, then the line of lower highs CM-KRW-004 (about 72.9). The 2026 top is the double top CM-KRW-001 (77.92 to 77.93); the 2026 low close is CM-KRW-005 (62.62). HENRY's bands (65, 62, 60) and REGINALD's `REG-T-01` (60) are drawn on the chart under their names. All markings were drawn tonight on past prices: hindsight until price meets them again.
+
+**Relationships (as of 12/01, one vendor unless named):** moving with bank stocks again (KRE–KBWB 21-session correlation 0.906, percentile 33); ahead of KBWB over 63 sessions (+5.61%, percentile 93), slightly behind over 21 (−0.59%); with small caps about as usual relative to IWM (63-session ratio +0.35%) but loosely tied to SPY (63-session correlation 0.463, percentile 16). Rates: 63-session beta to the 10-year −0.046% per bp (percentile 12: KRE falls when yields rise, unusually so; TERRY measured −0.130 at the 4th percentile on 10/22); curve +0.22 pp (FRED). **Participation is very weak: 12 of 167 banks above their 50-day average (7%), 66 above their 200-day (40%)** (unadjusted closes, 12/01 membership; the 10/09 cross-check gives 2 of 166, matching REGINALD's count). Shares +1.80% vs NAV −4.38% over 21 sessions (divergent); short interest 112.7% of shares (percentile 94 since 2017); put/call open interest 3.64.
+
+**Q1 run (`collection/studies/2026-12-02_Q1/`; definition committed 5ac027a5a5 before the run):** TOO FEW TO SAY. Five past cases matched tonight's full situation (2 fell hard in 2020, 3 rose in 2025–2026); eight were required. The wider arm (12% decline, pressing the lows, coupled; 56 cases since 2011) had a better 63-session median than an ordinary day (+4.26% vs +2.33%), labelled SEEN only.
+
 ## Patterns forming
 
 | ID | Pattern | First seen | Count | Rows | Forward view |
 |---|---|---|---|---|---|
-| P-01 | Share count swings hard both ways around price lows; the aligned drop refilled in two sessions | 2026-11-20 (data); logged 12/02 | 1 episode | OBS-KRW-005, -006 | Watch whether the next drop refills; if it stays down with price and KBWB, that is the bearish form |
-| P-02 | KRE re-coupled with bank stocks (21-session correlation back near the norm) | 2026-11-20 (crossed 0.85); logged 12/02 | 1 | OBS-KRW-003 | About 75% it stays above 0.80 through 12/31; unscored. Basis: since 2012, from a 0.88 to 0.93 start it stayed above 0.80 for the next 21 sessions 84.5% of the time (936 overlapping starts); shaded down because 2026 already ran a months-long decoupling |
+| P-01 | **TESTED, NO EDGE** (A2 full history, 46 cases; not a pre-registered test) — Share count swings hard both ways around price lows; the aligned drop refilled in two sessions | 2026-11-20 (data); logged 12/02 | 1 episode | OBS-KRW-005, -006 | Watch whether the next drop refills; if it stays down with price and KBWB, that is the bearish form |
+| P-02 | **SEEN** — KRE re-coupled with bank stocks (21-session correlation back near the norm) | 2026-11-20 (crossed 0.85); logged 12/02 | 1 | OBS-KRW-003 | About 75% it stays above 0.80 through 12/31; unscored. Basis: since 2012, from a 0.88 to 0.93 start it stayed above 0.80 for the next 21 sessions 84.5% of the time (936 overlapping starts); shaded down because 2026 already ran a months-long decoupling |
 
 ## Combination-watch themes (`combo:<theme>` in `workbook/OBSERVATIONS.tsv` Notes)
 
@@ -42,7 +50,7 @@
 | Will | Where do you save images and studies for KREW (charter "Where Will's files arrive")? | 2026-12-02, this window | ANSWERED 21:26 ET via PROME: "I will probably post into session windows or into folders"; PROME's default folder `collection/from-will/` created. Charter line edit held for Will's word in this window (he named no path) |
 | PROME | Tranche A delivered (`collection/DATA_MAP.md`); tranche B waits | 2026-12-02 (packet) | READ by PROME 21:30 ET, verified on origin 7b80eededb |
 | Will (via PROME) | FINRA daily short-volume history: the host refused Python's client; is a curl pull a plain read or evasion? | 2026-12-02 | **HOLD** (PROME 21:30 ET): stay stopped, keep 12/01 only until Will's word; PROME puts it to him |
-| PROME | Pull 165 constituent price histories for a participation measure | 2026-12-02 | **HOLD** (PROME 21:30 ET): not tonight; belongs to the second build (KRE's SET 1), sent after Will sees QUBE's set; then sequential, once, saved |
+| PROME | Pull 167 constituent price histories for a participation measure | 2026-12-02 | DONE: PROME approved it in the SET 1 packet (21:36 ET); pulled sequentially, once, 170 of 171 tickers (STEL returned nothing), saved in `collection/relationships/2026-12-02/constituents/` |
 | REGINALD | FYI, no answer owed: Yahoo `totalAssets` is the 10/30 figure, so `kre_float.py`'s share count mixes vintages; first brief written | 2026-12-02 (packet) | SENT |
 | PROME | Register KREW's boot reads in `PROME/registry/READS.tsv`; theme list | 2026-12-02 (delivery packet) | SENT |
 
@@ -62,4 +70,5 @@ Payrolls Fri 12/04 (10Y reaction, KRE on a yield-up day); FOMC 12/09; index reba
 - **CHECKS:** corrections rc 0 (0 unreceipted); ledger staleness rc 0; read cap rc 0 (heuristic perimeter: KREW has no READS.tsv rows yet); no OPEN prediction rows.
 - **DELIVERY:** packets to PROME (completion, themes, READS rows), TERRY (first view), REGINALD (brief and vendor-field caution).
 - **TRANCHE A (same evening):** six datasets plus a fleet index, each in a dated folder with script and hashes (`collection/DATA_MAP.md`); 4 more observations; view facts filled, view unchanged.
+- **SET 1 (same evening):** marking ledger (7 markings, selection rule first), weekly and daily charts by script, 15 relationship readings (REL-KRW-001 to -015), Q1 defined and committed before it ran: TOO FEW TO SAY; P-01 TESTED, NO EDGE, P-02 SEEN; handovers from REGINALD and TERRY indexed in `collection/FLEET_INDEX.tsv`.
 - **OPEN:** charter line for Will's files (his word here); READS registration (PROME); REGINALD's boot-read of the brief (REGINALD, after PROME's check); FINRA daily short-volume history (HOLD, Will's word); constituent histories (HOLD, second build); second build on PROME's word after Will sees QUBE's set.
