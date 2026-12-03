@@ -1,0 +1,29 @@
+KRE and KBWB daily, 2011-11-02 to 2026-12-02, 3792 sessions; GAP days 165, episodes 79; PLACEBO: KRE return <= -1.02% with relative > -0.25 pt
+(relative = simple sum of daily KRE-minus-KBWB differences, in points)
+                  n  day_rel  rel5_med  rel20_med rel20_pos
+arm     period                                             
+GAP     TEST     30    -1.10     -0.06       0.30     16/30
+        HOLDOUT  49    -1.25     -0.09      -0.10     24/49
+DRIFT   TEST     91    -0.06      0.08       0.04     47/91
+        HOLDOUT  98    -0.05     -0.16      -0.50     43/98
+PLACEBO TEST     49     0.08      0.11       0.07     25/49
+        HOLDOUT  64     0.06     -0.03      -0.35     30/64
+
+GRADED: GAP minus DRIFT, 20-session relative median: TEST +0.27 pts (n 30), HOLDOUT +0.40 (n 49); PLACEBO-DRIFT TEST +0.03 -> TESTED, NO EDGE
+
+GAP episodes since 2025:
+arm        day  period   kre  kbwb   rel  rel5  rel20
+GAP 2025-01-15 HOLDOUT  2.52  4.06 -1.54 -1.43  -0.43
+GAP 2025-04-09 HOLDOUT  7.83  8.86 -1.03  0.41  -0.60
+GAP 2025-06-25 HOLDOUT -0.48  0.78 -1.26  1.77   0.39
+GAP 2025-07-25 HOLDOUT -0.40  0.63 -1.03 -0.74   3.14
+GAP 2025-09-09 HOLDOUT -1.02  0.89 -1.91 -2.33  -1.57
+GAP 2025-10-15 HOLDOUT -2.26  0.38 -2.63 -0.31  -3.86
+GAP 2025-11-17 HOLDOUT -3.76 -2.65 -1.11  2.55   1.54
+GAP 2025-12-19 HOLDOUT -0.36  1.14 -1.49 -2.01   3.20
+GAP 2026-01-23 HOLDOUT -3.32 -2.18 -1.14 -0.33   2.98
+GAP 2026-03-31 HOLDOUT  2.42  3.56 -1.14 -1.10  -2.56
+GAP 2026-06-01 HOLDOUT -1.87 -0.30 -1.57  0.05   2.43
+GAP 2026-07-02 HOLDOUT -1.52 -0.29 -1.24 -1.71  -0.36
+GAP 2026-09-21 HOLDOUT -0.48  0.79 -1.27  2.05   3.44
+GAP 2026-10-21 HOLDOUT  0.00  1.15 -1.15  0.90   2.32
