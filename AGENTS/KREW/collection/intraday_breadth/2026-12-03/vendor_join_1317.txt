@@ -1,0 +1,42 @@
+snapshot snapshot_1317.csv; 167 holdings; KRE holdings median -2.06%
+
+by core vendor, any status:
+              n  median  mean
+vendor                       
+FIS          23   -2.34 -2.17
+FISERV       22   -2.19 -2.21
+JACK HENRY   11   -2.13 -2.04
+OTHER         3   -1.76 -1.89
+UNKNOWN     108   -2.01 -1.94
+
+by core vendor, CONFIRMED (2024-26 filing) only:
+            n  median  mean
+vendor                     
+FIS         7   -2.46 -2.24
+FISERV      9   -2.47 -2.41
+JACK HENRY  4   -2.00 -1.91
+OTHER       2   -1.98 -1.98
+
+digital vendor Q2 (any status): Ticker   chg
+  COLB -2.76
+   AUB -2.71
+  TCBK -2.65
+  PNFP -2.49
+  SBCF -2.42
+  LKFN -2.27
+   UCB -2.00
+  INDB -1.98
+  RRBI -1.53
+
+10 worst with vendor:
+Ticker   chg core_vendor core_status
+  CUBI -6.37     UNKNOWN     UNKNOWN
+  NBHC -3.55     UNKNOWN     UNKNOWN
+  FBNC -3.39     UNKNOWN     UNKNOWN
+  BANC -3.38     UNKNOWN     UNKNOWN
+   VLY -3.14     UNKNOWN     UNKNOWN
+   WAL -3.08     UNKNOWN     UNKNOWN
+   CFR -3.03     UNKNOWN     UNKNOWN
+  EFSC -2.96         FIS   CONFIRMED
+  CATY -2.90     UNKNOWN     UNKNOWN
+  FULT -2.86      Fiserv   CONFIRMED
