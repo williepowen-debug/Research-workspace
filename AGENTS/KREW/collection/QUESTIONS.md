@@ -81,3 +81,23 @@
 - **Cuts:** each calendar year; regimes BEFORE-2022 (to 2021-12-31), 2022-2023, 2024-ON; within each regime, yield-up days and yield-down days separately (by the sign of that yield's change; zero-change days dropped).
 - **Relative:** the same with KRE minus SPY as the return.
 - **Reading:** descriptive (co-movement, not a balance-sheet exposure; banks are REGINALD's). A regime's beta is called different from BEFORE-2022 only if the two 95% confidence intervals do not overlap.
+
+## SET 4 — calendar, holders, liquidity (rules written BEFORE any table; PROME packet SET 4, Will 22:40 ET; commit time is the receipt)
+
+### 4A — Calendar effects rule
+- **Data:** KRE and SPY Yahoo adjusted closes (A1 file plus the 12/02 bar), daily returns 2006-06-23 to 12/02; REL = KRE − SPY.
+- **Readings (18):** MONTH × 12 (each calendar month's compounded return, one per year); TOM (sessions in the last 3 of a month and the first 3 of the next, daily returns); OPEX (sessions in the Mon–Fri week holding a month's third Friday); QOPEX (same, March, June, September, December only); REBAL (sessions −2 to +2 around each quarterly rebalance = third Friday of March, June, September, December, the prospectus rule; ⚠️ identical in date to quarterly expiry, so REBAL and QOPEX cannot be separated by this rule); YE-DEC (last 10 sessions of each year, compounded, one per year); YE-JAN (first 10 sessions of each year, compounded).
+- **Baselines:** for daily readings, all other sessions; for MONTH, all months; for YE-DEC and YE-JAN, every 10-session compounded window (overlapping, all start days).
+- **Per reading:** count, median, share positive, mean, for KRE and for REL; two-sided Mann-Whitney against its baseline.
+- **Correction:** 36 tests (18 readings × KRE and REL). A reading SURVIVES if p < 0.05/36 = 0.00139 (Bonferroni); Benjamini-Hochberg at 10% reported beside. Survivors are TESTED, INFORMATIVE (descriptive calendar effect, not a forecast); all others SEEN.
+- **December 2026 base rates:** for each year since 2006, KRE's compounded return from the first session on or after 12/03 to the last session of December, and to the last session on or before 1/15; count, median, share positive, beside the unscored forward view.
+
+### 4B — Holders rule
+- **Source:** SEC EDGAR only, with the fleet's declared contact (`scripts/sec_contact.py`); 13F-HR filings for the latest quarter available (period 2026-09-30) and the one before (2026-06-30). KRE CUSIP from the prospectus or a 13F line (78464A698 expected; confirmed before use).
+- **Route:** first EDGAR full-text search for the CUSIP in 13F filings of each period; if that cannot enumerate filers, a bounded pull: named large holders (market makers, banks, asset managers) checked filing by filing, with the list and the misses stated.
+- **Readings:** twenty largest by shares (common shares only), their change between periods, their sum as a share of State Street shares outstanding on the period date; count of filers reporting PUT or CALL lines on KRE, with the largest. Limits on the face of the README (quarterly, up to 45 days late, threshold filers only, longs and listed options only, no shorts, market-maker lines are inventory).
+
+### 4C — Liquidity rule
+- **Data:** Yahoo unadjusted close and volume (`collection/prices/KRE.csv`); State Street NAV and shares (`refresh_2026-12-02/source/kre_navhist.xlsx`).
+- **Readings:** daily dollar volume = close × volume (21-session median; yearly medians); premium/discount = close ÷ NAV − 1 (%; Yahoo close vs State Street NAV, both dated the session), its yearly distribution and its value on the 3A episode trigger and low dates against all days; turnover = volume ÷ shares outstanding (daily; yearly median; annualised); State Street's published median bid-ask spread, if its page gives one to a plain request (else named as refused or absent). **Windows compared:** March 2023 (2023-03-01 to 2023-03-31) against the last 21 sessions to the last common date.
+- Descriptive only: no structure, size or rule.
