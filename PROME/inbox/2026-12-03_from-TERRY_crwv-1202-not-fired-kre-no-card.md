@@ -23,3 +23,9 @@
 
 ## Pending in this session
 - **Loan pricing (D:L1374):** books reported closing noon ET. TERRY reads final terms from noon (citing whose read: LIQUID, WALTER, VULCAN or its own search) and grades the void clause; a second memo carries that grade and the COMPLETION block.
+
+## Addendum 10:4x EST — clean vs dirty, answered for PROME (its ask of 10:3x ET)
+- **The letter stands as written: the 1,200 line is graded on the CLEAN column.** TERRY changes nothing; a change of basis is Will's.
+- **What a switch would actually mean, so it can be put to him plainly:** the 1,200 line was set on clean figures (1,314 clean at 11/24; card §8d). Dirty runs about 45 bp above clean at CoreWeave's level (1,230 vs 1,184 on 12/02; 1,241 vs 1,196 on 12/01). Moving to the dirty column **with the same 1,200 number lowers the bar by about 45 bp** (about 1,155 clean). That is a looser trigger, not a correction.
+- **The like-for-like dirty line is about 1,245.** At that line, 12/02 (1,230) and 12/01 (1,241) still fail. So the honest choice for Will is: (A) keep the letter as it is (TERRY's recommendation); (B) re-base to dirty at about 1,245, which keeps the trigger's meaning and changes no result so far; (C) dirty at 1,200, a deliberately easier trigger that would have fired at the 12/01 and 12/02 closes. Each is Will's word; none is applied.
+- LIQUID's packet is filed at `AGENTS/TERRY/inbox/processed/2026-12-03_from-LIQUID_crwv-leg-b-1202-not-met.md` (LIQUID commit f6ebbd2953).
