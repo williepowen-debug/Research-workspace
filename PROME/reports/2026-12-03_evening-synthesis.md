@@ -21,7 +21,8 @@ WILL_QUEUE 831: what counts as the CoreWeave loan's pricing if final terms are n
 | Fed discount window | $9.125B on Wed 12/02, up $0.239B on the week: ordinary | LIQUID, H.4.1 |
 | Bank preferred shares | down 0.98% on the day, up 0.42% over three sessions | REGINALD |
 
-- KREW's odds through 12/31: a close under $65 about 50% (was 30%), under $60 about 12% (raised from 8% at 17:56 ET on a 100-year bank-stock test, below; REGINALD says 4%), back at or above $68.32 about 60%.
+- KREW's odds through 12/31, as of 18:54 ET (its THESIS.md v2, set by a written rule): a close under $65 50% (was 30% on 12/02), under $60 10% (8%, then 12% at 17:56 ET, then 10% once the 100-year test below was given quarter weight as a proxy series; REGINALD says 4%), back at or above $68.32 65%.
+- Added 18:14 ET: KREW's sort of all 167 holdings (Q22) found the fall lined up with each name's ordinary jumpiness only, not with crypto, fintech or software-supplier exposure. Customers Bancorp is the one outlier.
 - The test behind the 12% (KREW's Q21, defined before any outcome): from 12 to 16% under the one-year high, a further 10.5% fall within 19 sessions came 9 of 54 times in 1927 to 1989 (against 5.2% ordinarily) and 3 of 30 times in 1990 to 2026 (against 2.7%). KREW calls it informative, not proven: the recent half falls short of its own bar, and the bank series is calmer than KRE.
 - So what: a scare with no bank behind it. If it fades, today's gain on the KRE puts likely goes back. If a real cause appears, the $65 line is the first one that matters. TERRY's management card is unchanged and nothing on it fired.
 - Second leg being watched for 12/10: banks' core-software suppliers.
