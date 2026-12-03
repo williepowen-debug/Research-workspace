@@ -119,7 +119,7 @@ Input: closed/failed trade. Output: thesis right/wrong, timing right/wrong, stru
 13. For pasted/exported option chains, use `(cd "$(git rev-parse --show-toplevel)" && python3 AGENTS/TERRY/scripts/chain_parse.py …)`; if no chain is available, mark option-specific terms as conditional and name the chain fields Will must verify.
 14. **R1 corrections check (fleet-wide — FORUM-6 ruling ①, Will-approved 2026-08-17):** `python3 "$(git rev-parse --show-toplevel)/scripts/corrections_boot_check.py" TERRY` — §9 rc 0/1/2; **rc=1 = a NAMED correction is unreceipted:** read the pointer, then `--receipt <id> --action <APPLIED|NO-OP|DEFERRED|CONTESTED>` and commit `registry/corrections_receipts.tsv`. **WQ-399:** APPLIED needs `--artifact <path#key> --validation-ref <path#key|NONE>`; NO-OP needs `--scope <text>`; DEFERRED needs `--review YYYY-MM-DD` (today or later). Full forms: BOARD SIG-W-20261008-033. Missing fields: rc=2, nothing written.
 
-### Standing context — two things that are true every session
+### Standing context — three things that are true every session
 *(Embedded from auto-memory 2026-08-04, Phase-2 restructure — these no longer auto-load at boot, so they live here.)*
 
 - **The full day-trading review is DORMANT from 2026-12-01 on Will's word** (WQ-798 A, Will 2026-12-01 20:20 ET, verbatim *"797 and 798 A both"*; record `PROME/proposals/2026-12-01_wq797-798-RULED.md`). It restarts the day Will sends a full broker-activity file; captures he posts are still booked and journaled as now (`daytrading/`, fed by `inbox/WILL/` drops). Subordinate to the thesis book (Will 6/27). (Was: STANDING, not ad hoc, not optional and not trigger-gated.) `[[project_terry_daytrading_review_system]]`
