@@ -1,0 +1,77 @@
+span,reading,name,series,n,median,share_pos,base_median,base_share_pos,p,label
+FULL,1,January,QQQ,27,1.673,62.963,1.424,59.337,0.885,"TESTED, NO EDGE"
+FULL,1,January,QQQ-SPY,27,0.881,62.963,0.33,56.024,0.358,"TESTED, NO EDGE"
+FULL,2,February,QQQ,27,-0.481,40.741,1.424,59.337,0.126,"TESTED, NO EDGE"
+FULL,2,February,QQQ-SPY,27,-0.25,48.148,0.33,56.024,0.322,"TESTED, NO EDGE"
+FULL,3,March,QQQ,27,1.717,62.963,1.424,59.337,0.837,"TESTED, NO EDGE"
+FULL,3,March,QQQ-SPY,27,0.1,55.556,0.33,56.024,0.663,"TESTED, NO EDGE"
+FULL,4,April,QQQ,28,2.082,64.286,1.424,59.337,0.63,"TESTED, NO EDGE"
+FULL,4,April,QQQ-SPY,28,0.12,50.0,0.33,56.024,0.676,"TESTED, NO EDGE"
+FULL,5,May,QQQ,28,3.393,60.714,1.424,59.337,0.118,"TESTED, NO EDGE"
+FULL,5,May,QQQ-SPY,28,1.028,57.143,0.33,56.024,0.226,"TESTED, NO EDGE"
+FULL,6,June,QQQ,28,0.841,57.143,1.424,59.337,0.681,"TESTED, NO EDGE"
+FULL,6,June,QQQ-SPY,28,0.197,50.0,0.33,56.024,0.79,"TESTED, NO EDGE"
+FULL,7,July,QQQ,28,2.379,67.857,1.424,59.337,0.477,"TESTED, NO EDGE"
+FULL,7,July,QQQ-SPY,28,0.9,67.857,0.33,56.024,0.314,"TESTED, NO EDGE"
+FULL,8,August,QQQ,28,1.278,60.714,1.424,59.337,0.928,"TESTED, NO EDGE"
+FULL,8,August,QQQ-SPY,28,0.679,57.143,0.33,56.024,0.508,"TESTED, NO EDGE"
+FULL,9,September,QQQ,28,0.278,50.0,1.424,59.337,0.385,"TESTED, NO EDGE"
+FULL,9,September,QQQ-SPY,28,0.387,53.571,0.33,56.024,0.913,"TESTED, NO EDGE"
+FULL,10,October,QQQ,28,4.493,60.714,1.424,59.337,0.022,NOMINAL
+FULL,10,October,QQQ-SPY,28,0.859,71.429,0.33,56.024,0.348,"TESTED, NO EDGE"
+FULL,11,November,QQQ,28,2.713,71.429,1.424,59.337,0.326,"TESTED, NO EDGE"
+FULL,11,November,QQQ-SPY,28,0.215,53.571,0.33,56.024,0.822,"TESTED, NO EDGE"
+FULL,12,December,QQQ,27,0.454,51.852,1.424,59.337,0.464,"TESTED, NO EDGE"
+FULL,12,December,QQQ-SPY,27,-0.75,44.444,0.33,56.024,0.072,"TESTED, NO EDGE"
+FULL,13,Turn of month (last 3 + first 3),QQQ,332,0.833,62.952,0.542,57.725,0.112,"TESTED, NO EDGE"
+FULL,13,Turn of month (last 3 + first 3),QQQ-SPY,332,0.072,52.711,0.118,53.708,0.598,"TESTED, NO EDGE"
+FULL,14,"Expiry week, non-quarterly",QQQ,222,0.137,52.252,0.496,57.358,0.087,"TESTED, NO EDGE"
+FULL,14,"Expiry week, non-quarterly",QQQ-SPY,222,-0.043,49.099,0.102,53.543,0.126,"TESTED, NO EDGE"
+FULL,15,"Expiry week, quarterly",QQQ,111,0.437,59.459,0.496,57.358,0.828,"TESTED, NO EDGE"
+FULL,15,"Expiry week, quarterly",QQQ-SPY,111,-0.032,49.55,0.102,53.543,0.329,"TESTED, NO EDGE"
+FULL,16,5 sessions around Dec reconstitution,QQQ,27,0.036,51.852,0.496,57.358,0.425,"TESTED, NO EDGE"
+FULL,16,5 sessions around Dec reconstitution,QQQ-SPY,27,-0.206,44.444,0.102,53.543,0.259,"TESTED, NO EDGE"
+FULL,17,5 sessions around Mar/Jun/Sep rebalance,QQQ,84,0.216,53.571,0.496,57.358,0.399,"TESTED, NO EDGE"
+FULL,17,5 sessions around Mar/Jun/Sep rebalance,QQQ-SPY,84,0.298,59.524,0.102,53.543,0.202,"TESTED, NO EDGE"
+FULL,18,Last 10 sessions of the year,QQQ,27,0.548,55.556,0.874,59.523,0.69,"TESTED, NO EDGE"
+FULL,18,Last 10 sessions of the year,QQQ-SPY,27,-0.438,37.037,0.179,54.284,0.122,"TESTED, NO EDGE"
+FULL,19,First 10 sessions of the year,QQQ,27,2.303,70.37,0.874,59.523,0.086,"TESTED, NO EDGE"
+FULL,19,First 10 sessions of the year,QQQ-SPY,27,1.515,62.963,0.179,54.284,0.001,"TESTED, INFORMATIVE"
+EX-BUBBLE,1,January,QQQ,22,1.964,63.636,1.691,60.584,,(shown beside)
+EX-BUBBLE,1,January,QQQ-SPY,22,0.743,63.636,0.424,58.029,,(shown beside)
+EX-BUBBLE,2,February,QQQ,23,-0.481,39.13,1.691,60.584,,(shown beside)
+EX-BUBBLE,2,February,QQQ-SPY,23,-0.25,47.826,0.424,58.029,,(shown beside)
+EX-BUBBLE,3,March,QQQ,23,1.717,60.87,1.691,60.584,,(shown beside)
+EX-BUBBLE,3,March,QQQ-SPY,23,0.1,56.522,0.424,58.029,,(shown beside)
+EX-BUBBLE,4,April,QQQ,23,1.922,65.217,1.691,60.584,,(shown beside)
+EX-BUBBLE,4,April,QQQ-SPY,23,0.616,52.174,0.424,58.029,,(shown beside)
+EX-BUBBLE,5,May,QQQ,23,3.897,69.565,1.691,60.584,,(shown beside)
+EX-BUBBLE,5,May,QQQ-SPY,23,1.216,65.217,0.424,58.029,,(shown beside)
+EX-BUBBLE,6,June,QQQ,23,0.479,52.174,1.691,60.584,,(shown beside)
+EX-BUBBLE,6,June,QQQ-SPY,23,-0.176,47.826,0.424,58.029,,(shown beside)
+EX-BUBBLE,7,July,QQQ,23,2.796,78.261,1.691,60.584,,(shown beside)
+EX-BUBBLE,7,July,QQQ-SPY,23,0.978,73.913,0.424,58.029,,(shown beside)
+EX-BUBBLE,8,August,QQQ,23,1.104,60.87,1.691,60.584,,(shown beside)
+EX-BUBBLE,8,August,QQQ-SPY,23,0.429,56.522,0.424,58.029,,(shown beside)
+EX-BUBBLE,9,September,QQQ,23,0.918,56.522,1.691,60.584,,(shown beside)
+EX-BUBBLE,9,September,QQQ-SPY,23,0.521,60.87,0.424,58.029,,(shown beside)
+EX-BUBBLE,10,October,QQQ,23,4.0,56.522,1.691,60.584,,(shown beside)
+EX-BUBBLE,10,October,QQQ-SPY,23,0.326,69.565,0.424,58.029,,(shown beside)
+EX-BUBBLE,11,November,QQQ,23,1.997,69.565,1.691,60.584,,(shown beside)
+EX-BUBBLE,11,November,QQQ-SPY,23,0.187,52.174,0.424,58.029,,(shown beside)
+EX-BUBBLE,12,December,QQQ,22,0.529,54.545,1.691,60.584,,(shown beside)
+EX-BUBBLE,12,December,QQQ-SPY,22,-0.3,50.0,0.424,58.029,,(shown beside)
+EX-BUBBLE,13,Turn of month (last 3 + first 3),QQQ,274,0.833,64.964,0.572,59.219,,(shown beside)
+EX-BUBBLE,13,Turn of month (last 3 + first 3),QQQ-SPY,274,0.059,52.92,0.111,53.854,,(shown beside)
+EX-BUBBLE,14,"Expiry week, non-quarterly",QQQ,184,0.07,51.63,0.52,58.775,,(shown beside)
+EX-BUBBLE,14,"Expiry week, non-quarterly",QQQ-SPY,184,-0.117,47.283,0.1,53.914,,(shown beside)
+EX-BUBBLE,15,"Expiry week, quarterly",QQQ,91,0.559,61.538,0.52,58.775,,(shown beside)
+EX-BUBBLE,15,"Expiry week, quarterly",QQQ-SPY,91,0.073,52.747,0.1,53.914,,(shown beside)
+EX-BUBBLE,16,5 sessions around Dec reconstitution,QQQ,22,0.27,54.545,0.52,58.775,,(shown beside)
+EX-BUBBLE,16,5 sessions around Dec reconstitution,QQQ-SPY,22,-0.121,45.455,0.1,53.914,,(shown beside)
+EX-BUBBLE,17,5 sessions around Mar/Jun/Sep rebalance,QQQ,69,0.385,57.971,0.52,58.775,,(shown beside)
+EX-BUBBLE,17,5 sessions around Mar/Jun/Sep rebalance,QQQ-SPY,69,0.317,60.87,0.1,53.914,,(shown beside)
+EX-BUBBLE,18,Last 10 sessions of the year,QQQ,22,0.572,59.091,0.933,61.449,,(shown beside)
+EX-BUBBLE,18,Last 10 sessions of the year,QQQ-SPY,22,-0.318,36.364,0.172,54.76,,(shown beside)
+EX-BUBBLE,19,First 10 sessions of the year,QQQ,22,0.841,63.636,0.933,61.449,,(shown beside)
+EX-BUBBLE,19,First 10 sessions of the year,QQQ-SPY,22,0.281,54.545,0.172,54.76,,(shown beside)

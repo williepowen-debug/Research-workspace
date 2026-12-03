@@ -1,0 +1,49 @@
+run 2026-12-03 09:27 ET; QQQ/SPY adjusted closes 1999-03-10 .. 2026-12-02 (6977 sessions); 10000 permutations; 38 tests
+ reading                                    name  series   n  median  share_pos  base_median  base_share_pos    p               label  n_2004  median_2004  share_pos_2004
+       1                                 January     QQQ  27    1.67      62.96         1.42           59.34 0.89     TESTED, NO EDGE      22         1.96           63.64
+       1                                 January QQQ-SPY  27    0.88      62.96         0.33           56.02 0.36     TESTED, NO EDGE      22         0.74           63.64
+       2                                February     QQQ  27   -0.48      40.74         1.42           59.34 0.13     TESTED, NO EDGE      23        -0.48           39.13
+       2                                February QQQ-SPY  27   -0.25      48.15         0.33           56.02 0.32     TESTED, NO EDGE      23        -0.25           47.83
+       3                                   March     QQQ  27    1.72      62.96         1.42           59.34 0.84     TESTED, NO EDGE      23         1.72           60.87
+       3                                   March QQQ-SPY  27    0.10      55.56         0.33           56.02 0.66     TESTED, NO EDGE      23         0.10           56.52
+       4                                   April     QQQ  28    2.08      64.29         1.42           59.34 0.63     TESTED, NO EDGE      23         1.92           65.22
+       4                                   April QQQ-SPY  28    0.12      50.00         0.33           56.02 0.68     TESTED, NO EDGE      23         0.62           52.17
+       5                                     May     QQQ  28    3.39      60.71         1.42           59.34 0.12     TESTED, NO EDGE      23         3.90           69.57
+       5                                     May QQQ-SPY  28    1.03      57.14         0.33           56.02 0.23     TESTED, NO EDGE      23         1.22           65.22
+       6                                    June     QQQ  28    0.84      57.14         1.42           59.34 0.68     TESTED, NO EDGE      23         0.48           52.17
+       6                                    June QQQ-SPY  28    0.20      50.00         0.33           56.02 0.79     TESTED, NO EDGE      23        -0.18           47.83
+       7                                    July     QQQ  28    2.38      67.86         1.42           59.34 0.48     TESTED, NO EDGE      23         2.80           78.26
+       7                                    July QQQ-SPY  28    0.90      67.86         0.33           56.02 0.31     TESTED, NO EDGE      23         0.98           73.91
+       8                                  August     QQQ  28    1.28      60.71         1.42           59.34 0.93     TESTED, NO EDGE      23         1.10           60.87
+       8                                  August QQQ-SPY  28    0.68      57.14         0.33           56.02 0.51     TESTED, NO EDGE      23         0.43           56.52
+       9                               September     QQQ  28    0.28      50.00         1.42           59.34 0.39     TESTED, NO EDGE      23         0.92           56.52
+       9                               September QQQ-SPY  28    0.39      53.57         0.33           56.02 0.91     TESTED, NO EDGE      23         0.52           60.87
+      10                                 October     QQQ  28    4.49      60.71         1.42           59.34 0.02             NOMINAL      23         4.00           56.52
+      10                                 October QQQ-SPY  28    0.86      71.43         0.33           56.02 0.35     TESTED, NO EDGE      23         0.33           69.57
+      11                                November     QQQ  28    2.71      71.43         1.42           59.34 0.33     TESTED, NO EDGE      23         2.00           69.57
+      11                                November QQQ-SPY  28    0.22      53.57         0.33           56.02 0.82     TESTED, NO EDGE      23         0.19           52.17
+      12                                December     QQQ  27    0.45      51.85         1.42           59.34 0.46     TESTED, NO EDGE      22         0.53           54.55
+      12                                December QQQ-SPY  27   -0.75      44.44         0.33           56.02 0.07     TESTED, NO EDGE      22        -0.30           50.00
+      13        Turn of month (last 3 + first 3)     QQQ 332    0.83      62.95         0.54           57.72 0.11     TESTED, NO EDGE     274         0.83           64.96
+      13        Turn of month (last 3 + first 3) QQQ-SPY 332    0.07      52.71         0.12           53.71 0.60     TESTED, NO EDGE     274         0.06           52.92
+      14              Expiry week, non-quarterly     QQQ 222    0.14      52.25         0.50           57.36 0.09     TESTED, NO EDGE     184         0.07           51.63
+      14              Expiry week, non-quarterly QQQ-SPY 222   -0.04      49.10         0.10           53.54 0.13     TESTED, NO EDGE     184        -0.12           47.28
+      15                  Expiry week, quarterly     QQQ 111    0.44      59.46         0.50           57.36 0.83     TESTED, NO EDGE      91         0.56           61.54
+      15                  Expiry week, quarterly QQQ-SPY 111   -0.03      49.55         0.10           53.54 0.33     TESTED, NO EDGE      91         0.07           52.75
+      16    5 sessions around Dec reconstitution     QQQ  27    0.04      51.85         0.50           57.36 0.43     TESTED, NO EDGE      22         0.27           54.55
+      16    5 sessions around Dec reconstitution QQQ-SPY  27   -0.21      44.44         0.10           53.54 0.26     TESTED, NO EDGE      22        -0.12           45.45
+      17 5 sessions around Mar/Jun/Sep rebalance     QQQ  84    0.22      53.57         0.50           57.36 0.40     TESTED, NO EDGE      69         0.38           57.97
+      17 5 sessions around Mar/Jun/Sep rebalance QQQ-SPY  84    0.30      59.52         0.10           53.54 0.20     TESTED, NO EDGE      69         0.32           60.87
+      18            Last 10 sessions of the year     QQQ  27    0.55      55.56         0.87           59.52 0.69     TESTED, NO EDGE      22         0.57           59.09
+      18            Last 10 sessions of the year QQQ-SPY  27   -0.44      37.04         0.18           54.28 0.12     TESTED, NO EDGE      22        -0.32           36.36
+      19           First 10 sessions of the year     QQQ  27    2.30      70.37         0.87           59.52 0.09     TESTED, NO EDGE      22         0.84           63.64
+      19           First 10 sessions of the year QQQ-SPY  27    1.51      62.96         0.18           54.28 0.00 TESTED, INFORMATIVE      22         0.28           54.55
+exact p:                          name  series      p
+                      October     QQQ 0.0218
+First 10 sessions of the year QQQ-SPY 0.0013
+
+Survive Bonferroni (p < 0.0013): 1 of 38; NOMINAL only: 1
+
+DECEMBER BASE RATES from the close of the 2nd session of December:
+  FULL: to year-end n=27 median 0.58% up 52% | to 1/15 n=27 median 2.31% up 63% | at or above -2.44% (QUB-01 line) 78% (21 of 27)
+  EX-BUBBLE: to year-end n=22 median 0.89% up 55% | to 1/15 n=22 median 2.40% up 68% | at or above -2.44% (QUB-01 line) 77% (17 of 22)
