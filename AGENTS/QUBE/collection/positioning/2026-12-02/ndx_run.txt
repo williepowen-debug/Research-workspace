@@ -1,0 +1,26 @@
+===== NDX GAMMA FLIP  (asof 2026-12-02, <= 14d, 1,574 contracts, src=yfinance) =====
+  ⛔ NOT THE CANONICAL CHAIN (cboe delayed-quote endpoint DISABLED (blocked since 2026-11-20; no request sent)): sign, flip and walls here are unreliable, publish nothing.
+  NDX spot        27,367.55   (--spot override; feed price 27,367.55)
+  Net GEX @ spot  +0.7 $B/1%   -> POSITIVE (dealers dampen)
+  Zero-gamma FLIP ~26,743
+                  spot is +624 pts ABOVE (pos-gamma) the flip
+  Call wall       27,100  (clean #1, +11% over #2)
+  Put wall       28,200  (clean #1, +22% over #2)  <- NDX BELOW put wall (intensified downside feedback)
+  (FREE-TIER proxy: absolute $B assumes long-call/short-put dealer gamma; the FLIP + sign are the robust reads)
+
+===== NDX GAMMA FLIP  (asof 2026-12-02, <= 35d, 2,809 contracts, src=yfinance) =====
+  ⛔ NOT THE CANONICAL CHAIN (cboe delayed-quote endpoint DISABLED (blocked since 2026-11-20; no request sent)): sign, flip and walls here are unreliable, publish nothing.
+  NDX spot        27,367.55   (--spot override; feed price 27,367.55)
+  Net GEX @ spot  +0.4 $B/1%   -> POSITIVE (dealers dampen)
+  Zero-gamma FLIP ~27,171
+                  spot is +197 pts ABOVE (pos-gamma) the flip
+  Call wall       25,850  (clean #1, +17% over #2)
+  Put wall       27,000  (clean #1, +16% over #2)
+  (FREE-TIER proxy: absolute $B assumes long-call/short-put dealer gamma; the FLIP + sign are the robust reads)
+
+===== CROSS-HORIZON CHECK (audit E2) =====
+  Flip band       26,743-27,171  (14d ~26,743 · 35d ~27,171)
+  Regime          14d POSITIVE · 35d POSITIVE
+  Call  wall      ⛔ WITHHOLD: 14d 27,100 vs 35d 25,850 — horizons disagree
+  Put   wall      ⛔ WITHHOLD: 14d 28,200 vs 35d 27,000 — horizons disagree
+  PUBLISHED.tsv NOT written (pass --publish to record this read)

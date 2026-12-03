@@ -20,6 +20,10 @@
 
 QQQ closed 12/02 at 666.26, inside the 661.73–670.01 zone where the August low and this rebound's high sit (CM-QUB-004), above its 20-day and below its 200-day (684.64). Overhead: the 200-day, then the old support zone 704.54–706.52 that broke on 10/30 (CM-QUB-003), with an unfilled gap 698.63–711.62 (CM-QUB-007) and the 50-day (701.41) inside it. Below: two unfilled gaps left by the rebound (651.34–653.39 and 634.89–636.72), then the 600.41–608.45 zone where the low held (CM-QUB-006). All 13 markings were drawn today on past anchors: hindsight until price meets them. Relationships [12/02, REL-QUB-011..017; 12/01 for the rest]: chips lagging harder (SMH/QQQ −9.66% in 20 sessions, 1st percentile since 2004; −6.58% a day earlier); equal weight lagging QQQ over 63 sessions (−3.87%, 15th percentile): leadership is not broadening; QQQ slightly behind SPY over 20 sessions (−0.74%); QQQ moving WITH the 10-year (beta +0.10%/bp); 48.5% of members above their 50-day and 48.5% above their 200-day; VXN 26.46 [12/02].
 
+## Options positioning (QUBE's own read, first run 2026-12-02 22:39 ET; `collection/positioning/2026-12-02/`)
+
+⚠️ Vendor chain only: Cboe has blocked this machine since 11/20 and the script calls a non-Cboe read unreliable. On that proxy, QQQ's 666.26 close [12/02] sits just above its zero-gamma flip (band 662–665), where dealer hedging damps moves; a close under about 662 would flip that to amplifying. Largest put concentration 650 at both horizons; call wall withheld (670 vs 680). HENRY's last published map [11/19, Cboe] had the flip at 668–669 and gamma negative. The NDX run was unusable (walls on impossible sides). Descriptive only.
+
 ## Patterns forming
 
 Labels: SEEN (on the chart, untested) · TESTED, NO EDGE · TESTED, INFORMATIVE (beat drift in a pre-defined test, with its count).
@@ -46,7 +50,7 @@ The charter's existing observation-log line already carries the `combo:` rule; n
 |---|---|---|---|
 | Will | where he saves images and studies for this desk | 2026-12-02, this window | ANSWERED 2026-12-02 21:26 ET via PROME (f4e65f1018): this window or `collection/from-will/`; charter line replaced |
 | TERRY | first view delivered: card or reasoned NO CARD naming it | 2026-12-02 (`AGENTS/TERRY/inbox/2026-12-02_from-QUBE_first-instrument-view.md`) | ANSWERED 2026-12-02 (TERRY d1f699fabd, `AGENTS/TERRY/STATUS.md` and SETUPS row TRY-NOTRADE-DRAIN-DEC02): NO CARD naming QUB-01; a Jan-15 650/630 put spread was priced (outer $5.18, about $518, over the $500 default) and left uncarded, card only on Will's ask. Proof of consumption met |
-| HENRY | fresh QQQ positioning map before the 12/18 expiry and 12/21 reconstitution (one question) | 2026-12-02 (`AGENTS/HENRY/inbox/2026-12-02_from-QUBE_ASK-fresh-qqq-map-before-12-18.md`), PROME's go-ahead | OPEN; PROME names it in HENRY's wake brief (rows due 12/04) |
+| HENRY | fresh QQQ positioning map before the 12/18 expiry and 12/21 reconstitution (one question) | 2026-12-02 (`AGENTS/HENRY/inbox/2026-12-02_from-QUBE_ASK-fresh-qqq-map-before-12-18.md`), PROME's go-ahead | WITHDRAWN 2026-12-02 22:4x ET: QUBE now builds its own read (Will, 22:38 ET, charter § Options positioning), and HENRY cannot publish a Cboe map while Cboe blocks this machine (since 11/20); HENRY told by packet |
 | PROME | DOCKET row for QUB-01 (resolves 2027-01-15); READS.tsv rows for QUBE's boot reads | 2026-12-02 delivery packet | OPEN |
 
 Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUEUE 816 A) are closed and encoded in the charter.
