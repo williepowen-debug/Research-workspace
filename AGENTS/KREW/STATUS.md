@@ -86,5 +86,5 @@ Mon 12/07 morning: Q30 (OCC file for the 12/04 close); FOMC 12/09; FINRA late-No
 
 - **WORK:** payrolls and midday reads; OCC open interest for the 12/03 puts; short interest explained, set against its own history, 14 SPDR peers and SEC fails; Q29 defined (df89312b0e) and run INCONCLUSIVE; the 11 high readings and their context; close routine (KRE 66.77, REL-KRW-039..049); Q30 defined before its file (e527caa129); Q28 run as committed, NO EDGE (eb29cd5314); OBS-KRW-075 to -085; READS declaration (ed48d97ef4).
 - **CHECKS:** corrected to Will at once: the share-count direction (ratio about 124%, not lower; OBS-KRW-079) and that the ~12/09 FINRA count cannot show 12/03. Boot checks clean; READS registered. QUBE's uncommitted price files are not KREW's: not touched.
-- **DELIVERY:** TERRY packet (puts, Q28, Q29, Q30; 5c7905777c); PROME: close-routine ring answered, closeout packet; close routine pushed 8b47afe670.
+- **DELIVERY:** TERRY packet (puts, Q28, Q29, Q30; 5c7905777c); PROME: close-routine ring answered, closeout packet; close routine pushed 8b47afe670; Will's KRE whiteboard built 18:2x ET (`collection/whiteboard/`, f6ef79c9b7), not yet seen rendered.
 - **OPEN:** Q30 Monday; `options/build.py` fixes; LIQUID's 12/03 funding figure; State Street 12/03 shares; Q8 label; S&P add/delete note.
