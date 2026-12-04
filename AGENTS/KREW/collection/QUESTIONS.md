@@ -32,6 +32,7 @@
 | Q26 | weak bank stocks plus Baa spread up 20 bp+: a further 3% fall vs weak with credit calm (1986–2005) | TOO FEW TO SAY (12/03): v2 credit timing 9 episodes, 44.4% vs 31.6%, z +0.66, both halves positive (v1 33.3%, z +0.09) | `studies/2026-12-03_Q26/` |
 | Q27 | is Q21's drawdown effect more than volatility? | INCONCLUSIVE (12/03): +7.6 pts per episode beyond volatility-matched days, z 2.91 (bar 3); 1990–2026 +5.7, z 1.59; Q21 leaves the under-$60 line | `studies/2026-12-03_Q27/` |
 | Q28 | weak banks with widening vs calm credit: banks 1926–85 (monthly Baa over Treasury) + KRE 2018–26, pooled and by source | DEFINED 12/03, NOT RUN: runs 12/04 by Will's word | (not yet) |
+| Q29 | ETF short interest unusually high against its own history: the next 19 sessions against the fund's own drift (KRE plus 14 SPDR ETFs, 2019–2026) | DEFINED 2026-12-04 14:0x ET, NOT RUN | (not yet) |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
 
 **Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.
@@ -397,3 +398,23 @@
 **Graded (Will's research standard, ruled 2026-12-03 20:41 ET):** pooled over S1 and S2, WEAK-WIDE's A rate minus WEAK-CALM's, two-proportion z. INFORMATIVE if z ≥ 3, 20+ pooled WEAK-WIDE episodes, and EACH source (the held-back check) the same direction at half the pooled difference or more with 5+ WEAK-WIDE episodes. NO EDGE if |z| < 2 with 20+ pooled. Otherwise INCONCLUSIVE (2 ≤ z < 3) or TOO FEW TO SAY (under 20 pooled). Reported by source and pooled.
 **Mapping:** credit is calm now (Baa +2 bp over 20 sessions at 12/02), so no odds line moves at the run. If INFORMATIVE, THESIS.md § 3 gets a conditional rung-2 rule (most cases are a proxy): should the Baa spread widen 20 bp+ over 20 sessions while KRE is 5%+ down over 20, line A is re-set using S2's WEAK-WIDE odds ratio against WEAK-CALM, with the fragility test. Credit judgment stays with LIQUID and REGINALD.
 **Limits:** no deposit insurance before 1934; the equal-weighted bank series is calmer than KRE; monthly timing is coarse; the splice; overlapping episodes across the 1930s.
+
+## Q29 — When an ETF's short interest is unusually high against its own history, does the fund then beat or lag its own normal 19-session return? (written 2026-12-04 14:00 ET (`date`), BEFORE any peer data is fetched or any outcome read; Will in this window 13:59 ET: "I would like to do more research on how unique or unusual this highness of short interest is")
+
+**Why now:** KRE's short interest was 112.7% of its shares at the 11/13 settlement (about 124% against the 12/02 share count), 2026 is its most-shorted year on file, and the October peak (159.1%) is the highest reading since 2017 (OBS-KRW-079). Whether a high reading has told anything about what came next has not been tested.
+
+**Seen already, so NOT blind:** KRE's own short-interest levels by year (OBS-KRW-079) and Q1 (pressing the lows with short interest over 100%: TOO FEW TO SAY). No forward return by short-interest level has been computed, for KRE or any other fund. Peer data is not yet fetched.
+
+**Data:** FINRA consolidated short interest (API `consolidatedShortInterest`), every settlement date from 2017-12-29; State Street daily shares outstanding (`navhist-us-en-<ticker>.xlsx`), the figure on the settlement date or the last one before it; Yahoo adjusted daily closes. Funds: KRE and 14 State Street SPDR ETFs fixed now: KBE, XLF, XRT, XBI, XHB, XOP, XME, SPY, XLE, XLK, XLV, XLY, XLP, XLI. A fund missing a source is dropped and named, never replaced.
+
+**Measure:** short-interest ratio = short position / shares outstanding on the settlement date.
+
+**Situation HIGH:** a reading at or above the 90th percentile of the same fund's own PRIOR readings (expanding; at least 24 prior readings, so from about 2019). Entry: the close of the 10th trading session after the settlement date (FINRA publishes about 7 to 8 business days after settlement, as Q1). De-clustered per fund: the first HIGH entry, then none within 19 sessions after the last one counted.
+
+**Outcome:** the fund's 19-session adjusted return from entry, minus that fund's own drift: its mean 19-session adjusted return over all trading days from its first eligible entry to its last complete window. Descriptive only: the 63-session excess on the same basis; for KRE, a further 3% fall at some close within 19 sessions (THESIS.md line A).
+
+**Graded (Will's research standard, ruled 2026-12-03 20:41 ET):** pooled across all funds, the mean excess per HIGH episode, t = mean / (sd / sqrt n). INFORMATIVE if |t| ≥ 3 with 30 or more episodes AND the held-back sample (entries from 2024-01-01 on) has the same sign at half the pooled mean or more. NO EDGE if |t| < 2 with 30 or more episodes. TOO FEW TO SAY under 30 episodes. Anything between is INCONCLUSIVE. KRE alone is shown beside the pooled result, descriptive.
+
+**Mapping, fixed now:** whatever the result, no odds line moves: the outcome is a return against drift, not a close beyond a threshold (THESIS.md § 2 Match), and positioning is rung 3 (weight 0). An INFORMATIVE result enters the view as a described regime fact and goes to TERRY for a tradeability read, net of costs.
+
+**Limits:** shares outstanding swing hard (KRE moved ±30% in a week in November), so the ratio is noisy; FINRA history starts 2017; one issuer family; the 2020 crash sits inside the sample; the funds' outcomes overlap in time (one market), so 30 episodes across funds are fewer independent cases than they look.
