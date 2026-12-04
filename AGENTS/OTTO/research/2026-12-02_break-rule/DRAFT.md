@@ -1,6 +1,6 @@
 # DRAFT: replacement for THESIS § "Thesis break condition" (C1 / CATO OA3 / DAEDALUS item 1)
 
-**Status: DRAFT. Nothing is live until Will rules.** The live rule in `thesis/THESIS.md` line 65 is untouched. Written 2026-12-02 00:49 ET, OTTO s055 (Claude Code, Opus 5.5), on Will's "ok go" (00:47 ET) to start the break-rule draft owed by 12/08 (`research/2026-12-01_inbox-drain/DISPOSITIONS.md` row C1). Author-tested only; no independent read yet.
+**Status: DRAFT. Nothing is live until Will rules.** The live rule in `thesis/THESIS.md` line 65 is untouched. Written 2026-12-02 00:49 ET, OTTO s055 (Claude Code, Opus 5.5), on Will's "ok go" (00:47 ET) to start the break-rule draft owed by 12/08 (`research/2026-12-01_inbox-drain/DISPOSITIONS.md` row C1). Author-tested only; no independent read yet. **⛔ Superseded status line (2026-12-04): read 1 and read 2 have run; the only text for Will's ruling and for read 3 is Addendum 3 at the end of this file. Every earlier section is history.**
 
 ## The defect (three readers, one finding)
 The live rule breaks the primary thesis only when **all three** hold: (a) no new case for 18+ months, (b) 2022-vintage deep-subprime cumulative loss **fails to cross** 25%, (c) recovery rebounds above 35%. The same paragraph records (b) as already crossed (EART 2022-3 at 28.66%, 10/29 10-D). A cumulative loss cannot un-cross, so (b) is false for good, and the AND can never fire whatever happens to (a) and (c). A rule that cannot fire reads the same as a thesis that is still true. Found by CATO (`AGENTS/CATO/runs/2026-12-01_2142_otto-architecture-review.md` § OA3), PROME (`PROME/reports/2026-12-01_otto-tuneup/ONE_LIST.md` C1) and DAEDALUS (packet 2026-12-01, item 1). OTTO agreed 12/01.
@@ -59,6 +59,9 @@ The live rule breaks the primary thesis only when **all three** hold: (a) no new
 `thesis/THESIS.md` § break condition replaced as above (v1.6 → v1.7) and § "What would falsify" reconciled (bullet 3 to history) · old text verbatim to `thesis/THESIS_HISTORY.md` · `thesis/CHANGELOG.md` Was → Is entry · STATUS V1 trigger cell: "~8/2027" → "2027-08-26" · `CLAUDE.md` untouched (its Invalidation table has no joint rule) · reply to DAEDALUS and a note for CATO's OA3 record. One commit, OTTO pathspec.
 
 ## Options for Will
+
+**⛔ SUPERSEDED (2026-12-04): Will ruled 'A' on the DESIGN (WQ-807); the open choices are Addendum 3 § Changes of meaning. Do not rule on this list.**
+
 - **A (recommended): adopt as drafted.**
 - **B:** adopt, but anchor F1's 18 months elsewhere: say which date.
 - **C:** keep the old rule and state that the primary thesis has no break condition until a dated rewrite (DAEDALUS shape iii). Not recommended: it leaves the forward call unretirable, which is the defect.
@@ -66,6 +69,8 @@ The live rule breaks the primary thesis only when **all three** hold: (a) no new
 ---
 
 ## Addendum 1 — 2026-12-02 01:05 ET: whole-thesis line repaired (PROME read, WILL_QUEUE 807)
+
+**⛔ SUPERSEDED IN WHOLE (2026-12-04), every paragraph of this addendum including the two after the quoted repair: history only. Live text: Addendum 3.**
 
 **Finding (PROME, cross-session about 01:05 ET; accepted):** the proposed line "When F1 and F2 have both failed, the primary thesis stops being a forecast" fails after 2026-12-31. F2 is one dated forecast (OTTO-33). If OTTO-33 CONFIRMS (70% on the ledger), F2 can never fail afterwards, so "both failed" can never happen: the unfireable-conjunction defect again, one level up. My author check ran "can each test fire" per test, not on the joint line past 12/31.
 
@@ -120,6 +125,8 @@ Will's "A" (01:08 ET) stands as his ruling on the **design**: separate retiremen
 
 ### Consolidated proposed text (replaces THESIS § "Thesis break condition"; the ONLY block to encode, on M1 to M3 as recommended)
 
+**⛔ SUPERSEDED (2026-12-04) by Addendum 3: read 2 found 7 blocking defects in this block (`PROME/reports/2026-12-02_otto-break-rule-read2.md`). Do not encode or rule on anything in Addendum 2; it is history.**
+
 > ### Thesis break condition
 > **Kill rail re-derived: <ruling date> (Will, WQ-807 and its follow-up).** Prior rule and why it was replaced: `THESIS_HISTORY.md` § <date> break rule.
 >
@@ -154,3 +161,125 @@ Will's "A" (01:08 ET) stands as his ruling on the **design**: separate retiremen
 
 ### Encoding plan (replaces the superseded plan; only after Will's word on M1 to M3 and a clean read 2)
 `thesis/THESIS.md`: § break condition replaced by the consolidated block (v1.6 → v1.7); falsify bullets 1–2 replaced by the pointer; T:69 edited as listed; the v1.6 parenthetical's pointer moved to § SECONDARY THESIS · old text verbatim to `thesis/THESIS_HISTORY.md` · `thesis/CHANGELOG.md` Was → Is · STATUS V1 trigger cell "↓ F1: 18 months after the latest case's record (now 2027-08-26)" · ONE-LINER unchanged at encode (no state change) · `CLAUDE.md` untouched · replies to DAEDALUS and a note for CATO's OA3 record. One commit, OTTO pathspec.
+
+---
+
+## Addendum 3 — 2026-12-04: repair after independent read 2 (the only text for read 3 and for Will's ruling)
+
+**Written 2026-12-04 from 10:35 ET, OTTO s056 (Claude Code, Opus 5.5), in one sitting, on PROME's due-row wake (DOCKET line 1365).** Basis: read 2, `PROME/reports/2026-12-02_otto-break-rule-read2.md` (7 ❌, 13 ⚠️, on 7308c1a023). Will's "A" (WQ-807, 2026-12-02 01:08 ET) stands as his ruling on the **design**: one separate test per forward claim. This addendum changes the **text** he ruled. Every change of meaning against that text is listed in § Changes of meaning, each with OTTO's recommendation and the alternative. **Nothing here is encoded in THESIS, STATUS or any ledger before Will's word (WQ-808) and a clean read 3.** If read 3 is not clean, the row goes to Will as option C (keep the old rule, state that the thesis has no working break condition until a dated rewrite).
+
+"**The ruled text**" below means § Proposed text plus Addendum 1's whole-thesis line, as committed at 33a0cd79bb.
+
+**One new primary read for this repair:** the MFS administration judgment, *Amber Bridging Ltd & Zircon Bridging Ltd v Market Financial Solutions Ltd* [2026] EWHC 631 (Ch), Chief ICC Judge Briggs, header "Date of hearing: 25 February 2026", ¶16: *"Mr Appell's evidence is that MFS had been double pledging assets in respect of the portfolio of mortgages it serviced."* Fetched 2026-12-04 ~10:32 ET from caselaw.nationalarchives.gov.uk (public, HTTP 200). This replaces the 2026-02-26 date, which was OTTO's own grading date (read 2 W1).
+
+### Disposition of read 2's findings
+| # | Disposition | Where |
+|---|---|---|
+| X1 ❌ MFS outside the written perimeter | FIX: the perimeter names MFS as outside and keeps it as the anchor; the choice is put to Will with two alternatives | Counting rule point 3; M4 |
+| X2 ❌ two clock rules | FIX: one clock (latest record date among counted cases), state recomputed on every count, VOID / REINSTATED / re-dated defined | F1 Test; M1 |
+| X3 ❌ "whatever its mechanism" plus any insolvency record | FIX: the record must itself state the fraud; creditor allegations inside an insolvency do not count; the kinds of fraud are listed | Counting rule points 1–2; M2, M3 |
+| X4 ❌ F3 dead state | FIX: Closed as soon as the 35¢ step can no longer be met, i.e. a final distribution below the line is filed in either case (read 2 proposed "both cases"; one is enough, because the step needs both) | F3; M8 |
+| X5 ❌ T:49 "nothing else" left live | FIX: in the encode list, replaced by a pointer | E5; M7 |
+| X6 ❌ T:59 Carvana "5 confirmed" left live | FIX: in the encode list | E7 |
+| X7 ❌ "on new cases" unflagged | FIX: flagged | M6 |
+| W1 MFS date basis | FIX: 2026-02-25 from the primary judgment; test date 2027-08-25 | F1 State; M1 |
+| W2 V2 rung dead pointer, F3 duplicate | FIX: the V2 rung is the one home of the steps and their definitions; F3 cites the step by name | F3; E8 |
+| W3 bare "line 7" | FIX: the block carries its own counting rule; T:7 points to it | Counting rule; E9 |
+| W4 dismissed filing | FIX: once counted, stays counted; the dismissal is logged | Counting rule, last paragraph; M2 |
+| W5 F4 after a VOID | FIX: F4 applies only while F1 is live, so it returns with no action | F4 |
+| W6 F3 ended on an estimate | FIX: reversed if finals land below the line | F3; M8 |
+| W7 who decides | FIX: OTTO grades by the written rule; a classification the record does not settle goes to Will | Block, paragraph 2; counting rule point 3 |
+| W8 month-end | FIX: that month's last day | F1 Test |
+| W9 F4 jurisdiction, "adopted" | FIX: jurisdiction limit dropped (any country), "adopted industry practice" dropped; enacted law, regulation or binding rule only | F4; M9 |
+| W10 interim step in F1's column | FIX: moved out, stated as a separate dated trigger | Block, "Separate dated trigger" |
+| W11 STATUS V1 cell drops a leg | FIX: both legs kept | E12 |
+| W12 "its follow-up" | FIX: WQ-808 named | Block header |
+| W13 superseded text could read live | FIX: banners added to the status line, Options for Will, the whole of Addendum 1 and Addendum 2's block (same commit as this addendum, before it) | Earlier sections |
+
+### Changes of meaning against the ruled text (for Will, through PROME; WQ-808)
+Will can rule all nine as recommended in one word, or name the ones he wants otherwise.
+
+| # | The ruled text says | This text says | OTTO recommends | Alternative |
+|---|---|---|---|---|
+| M1 Clock and reversal | "18 months after the last confirmed one. Last confirmed: MFS, 2026-02-26 → 2027-08-26"; the clock restarts at each new case; silent on cases found after a fire, so a fire reads as final | One clock from the latest record date; F1's state is recomputed whenever a case is counted, in any order found; a fire can be VOID, REINSTATED or re-dated. Anchor 2026-02-25 (the judgment), so the test date is **2027-08-25, one day earlier**. Exactly 18 months (the old rule said "18+"), month-end rule added | As written. Why: OTTO's own discovery lag (TFIN found ten months late) would otherwise decide the thesis | A fire is final; a later case starts a new thesis. Anchor stays 2026-02-26 |
+| M2 What record counts | "Confirmed" = line 7: "charges, guilty pleas or insolvency records" | The record must itself state the fraud: a criminal charge or plea, a regulator's filed fraud action, or a court's finding or a court officer's own statement or sworn evidence in an insolvency. A creditor's allegation, even inside an insolvency case, does not count. A counted case stays counted after a dismissal | As written. Why: an ordinary lender insolvency would otherwise restart the clock, and F1 might never fire while lenders keep failing for credit reasons (read 2 X3) | Any insolvency record counts, as line 7 can be read |
+| M3 What kind of fraud | "under any of the four archetypes" (never listed; the STRENGTHEN row says "any archetype"). Addendum 2 had "whatever its mechanism" | Four listed kinds: double-pledged or fictitious collateral; falsified performance data; fabricated invoices or double-factoring; concealed related-party value transfer | As written. The list is the case table's labels plus mechanism feature 3 | Any fraud on the company's lenders or investors |
+| M4 Perimeter | None stated | Auto lenders (any tier), entities financing auto loans, auto-parts suppliers, any country. **MFS is outside but stays a recorded case and the clock's anchor** until a later counted case replaces it | **P-A, as written.** Why: it keeps the forward call inside OTTO's domain without rewriting the record Will has seen. Cost: an exception by name, and a future MFS-like UK bridging fraud does not restart the clock | **P-B:** any non-bank lender funded by warehouse, securitization or forward-flow, any asset class, plus auto-parts suppliers; MFS inside; more events restart the clock and the thesis moves beyond auto. **P-C:** auto only and MFS not the anchor: PrimaLend's petition 2025-10-22 would give 2027-04-22, if its record meets M2 (not checked) |
+| M5 What old (c)'s 35% measures (Addendum 2's M3, unchanged) | Implicit: the old rule's "recovery rates rebound to >35%" | Creditor cents on the dollar at Tricolor and First Brands only (the V2 rung). The panel recovery ratio stays a Secondary-thesis row | As written. Why: the panel ratio is vehicle recovery on ordinary defaults, a different object | Either measure ends F3 |
+| M6 Whole-thesis line | "When F1 fails, the primary thesis stops being a forecast, whatever F2 and F3 did": "historical fraud record, no forward call" | When F1 is fired the thesis stops forecasting **new cases**; F3 stays live until Ended or Closed; token "historical fraud record, no forward call on new cases" | As written. Why: F3 has its own test about the known cases; ending it with F1 would drop a still-testable claim | The ruled text: a fired F1 ends every forward call, F3 included |
+| M7 F2 falsified | "the thesis is a fraud-magnitude call and nothing else" (and the same sentence at THESIS line 49) | The counterparty-expansion leg ends; F1 and F3 are unaffected; line 49's sentence becomes a pointer | As written. Why: the ruled sentence contradicts a still-live F1 (read 1 ❌5) | F2 falsified also ends F1 at 2026-12-31, on a Tricolor-only test |
+| M8 F3 states and terms | Test lists the 15¢ or 35¢ step; ends at 35¢; no closed state; "funded creditors" undefined | 15¢ moves the V2 score only; F3 ends at the 4 → 3 step in both cases; an ending on a trustee estimate is reversed if finals land below the line; Closed as soon as a final distribution below the line is filed in either case; "funded creditors" and "final distributions" defined in the V2 rung | As written | No Closed state (F3 can stay live after every final), and an ending on an estimate is final |
+| M9 F4 | "A confirmed structural change to one of the four mechanism features … Lowers the prior on undiscovered cases (feeds F1); carries no number" | Enacted law, regulation or binding rule, any country; advisory; changes no date, grade, score or state; applies only while F1 is live | As written. Why: "feeds F1" had no way to change anything gradeable (read 1 #12) | Proposed rules or industry practice also count |
+
+### Consolidated proposed text (replaces THESIS § "Thesis break condition"; the ONLY block to encode, on M1 to M9 as recommended)
+
+> ### Thesis break condition
+> **Kill rail re-derived: <ruling date> (Will, WQ-807 on the design, WQ-808 on this text).** Prior rule and why it was replaced: `THESIS_HISTORY.md` § <date> break rule.
+>
+> The four confirmed cases (Tricolor, First Brands, MFS, PrimaLend) are a record and stay confirmed; no test below re-tests them. What can end is the **forward** call. Each forward claim has its own test; one ending ends that claim only. OTTO grades each test by the rule written here. A change of state is written in the session it is found to this table's State column, the STATUS source cell, the ONE-LINER and CHANGELOG. A classification the record does not settle goes to Will.
+>
+> **Counting a new case** (the one rule for F1, the case table and the STRENGTHEN row's 5th case). A new case counts when all three hold:
+> 1. **Record.** A public record states that the company or its insiders committed fraud on its lenders or investors: a criminal charge (indictment, information or criminal complaint) or a guilty plea; a government regulator's filed fraud enforcement action; or, in an insolvency case, a court's finding, or a court officer's (trustee, administrator, examiner, receiver) own statement or sworn evidence, that the fraud occurred. A creditor's, plaintiff's or short seller's allegation does not count, including one made inside an insolvency case; nor does an officer's statement that fraud is possible or needs investigation; nor does an insolvency with no such statement.
+> 2. **Kind.** Double-pledged or fictitious collateral; falsified loan, receivables or collateral performance data; fabricated invoices or double-factored receivables; or value moved to related parties through concealed non-arm's-length terms.
+> 3. **Perimeter.** An auto lender of any credit tier, an entity financing auto loans (warehouse, securitization or forward-flow), or an auto-parts supplier, in any country, classified by the company's business as described in the qualifying record or its own filings at that date. MFS (a UK mortgage and bridging lender) is outside this perimeter; it stays one of the four recorded cases and remains the clock's anchor until a later counted case replaces it.
+>
+> A case's **record date** is the date the first record meeting point 1 became public: the filing date of a document on a public docket, the date of an open-court hearing for evidence given or a judgment handed down there, or the unsealing date of a sealed charge. A Carvana re-promotion counts as a case only on such a record. Once counted, a case stays counted: a later dismissal, acquittal or withdrawn charge is written to CHANGELOG and does not move the clock.
+>
+> | Forward claim | Test | When it is met | State (live) |
+> |---|---|---|---|
+> | **F1. More cases exist and will surface** (STATUS matrix V1) | **One clock.** It runs from the latest record date among counted cases (the four recorded cases and every new one). The test date is the same day of the month 18 months later, or that month's last day where the day does not exist. On and after the test date F1 is **fired**; before it, **live**. The state is recomputed whenever a case is counted, in whatever order cases are found: a case dated on or before the latest record date changes nothing; a later-dated case moves the clock. A recompute that takes F1 from fired back to live is written **VOID** when the new latest record is dated on or before the fire date, and **REINSTATED** when dated after it. A recompute that leaves F1 fired but moves its test date re-dates the fire. The fire date is the computed test date, whether or not an OTTO session runs that day | The thesis makes no forward call on new cases. The ONE-LINER and STATUS say "historical fraud record, no forward call on new cases", with F3's state while F3 is live. F2 and F3 are unaffected. A VOID or REINSTATED recompute rewrites the ONE-LINER and STATUS back in the same session | Live. Latest record: MFS, 2026-02-25 (administration hearing and judgment, [2026] EWHC 631 (Ch) ¶16, the administrators' evidence of double pledging). OTTO holds no record of the other three cases dated later. Test date **2027-08-25** |
+> | **F2. Tricolor discovery is widening to new corporate counterparties** (V3) | **OTTO-33**, graded on its own row terms (filings dated by 2026-12-31; the grade may land later) | FALSIFIED: the counterparty-expansion leg ends; F1 and F3 are unaffected. CONFIRMED: the counterparty joins the record, and F2 carries no forward claim unless a successor prediction is registered under the normal rules. NEEDS_VERIFY or STUCK: F2 unresolved, nothing ends | Live, OTTO-33 at 70%; candidates Frost and St. Bernard (named 8/21) turn on the plaintiff list of 1:26-cv-01622-JSR |
+> | **F3. Creditor recoveries at Tricolor and First Brands stay near zero** (V2) | The **4 → 3 step of § V2 recovery rung** is met (both cases; its terms are defined there). The rung's 5 → 4 step moves the V2 score only and does not end F3 | **Ended** when the step is met. If it was met on a trustee estimate and final distributions are later filed below the line in either case, the ending is reversed and F3 is Closed. **Closed** when the step can no longer be met: a final distribution below the line is filed in either case; whether the 5 → 4 step was met is recorded. Ended or Closed, the losses stay a record | Live; neither step met |
+> | **F4. The opacity that hides these frauds persists** (mechanism) | Advisory only: an enacted law, regulation or binding rule, in any country, that removes one of the four mechanism features (§ PRIMARY THESIS, Mechanism; e.g. a cross-pledge registry, mandated independent servicing) | Lowers OTTO's stated prior on undiscovered cases in the narrative; changes no date, grade, score or state. Applies only while F1 is live, so it lapses at a fire and applies again after a VOID or REINSTATED recompute | None seen |
+>
+> **The whole-thesis line:** when F1 is fired, the primary thesis stops making a forward call on new cases, whatever F2 and F4 did. F3 stays live until it is Ended or Closed, because it concerns recoveries on the known cases. Matrix scores still move only through their named source cells.
+>
+> **Separate dated trigger, not part of F1:** the risk table row "No additional lender failures in 6 months (through Dec 31 2026)" keeps its −25% step to surfacing conviction. A "lender failure" there is any failure; a "case" here must meet the counting rule above.
+>
+> **Already retired, no break test needed:** systemic transmission, both measured channels (funding 2026-07-04, bank contagion 2026-08-14), with their existing reopen conditions (§ v1.3 amendment below; risk table).
+
+### Edits elsewhere at encode (so each rule has one home; "T:n" = THESIS.md line at 133486d008)
+| # | Where | Edit |
+|---|---|---|
+| E1 | T:64–65 § Thesis break condition | Replaced by the block above; the old paragraph verbatim to `THESIS_HISTORY.md` |
+| E2 | T:65's v1.6 parenthetical | Its pointer ("tested by the SDT and the recovery risk row") becomes a line in § What would falsify the Secondary Thesis? |
+| E3 | T:132–135 § What would falsify the Primary Thesis? | Bullets 1–2 replaced by "Tests: § Thesis break condition (F1, F4)"; bullet 3 (recovery normalization to ~43%) verbatim to history: its instrument is the Fitch aggregate, paid access declined 10/14 (MEMORY) |
+| E4 | T:69 | "break condition above, with condition(b) already satisfied-against-break; the other conditions retain their own tests" → "break condition above: a separate test for each forward claim" |
+| E5 | T:49, Mitigation, last sentence | → "If this one also falsifies, F2 ends (§ Thesis break condition); F1 and F3 are unaffected." (M7) |
+| E6 | T:54 "5th fraud case discovered (any archetype)" | → "5th case counted under § Thesis break condition's counting rule" (M3) |
+| E7 | T:59 impact cell | → "Sub-thesis re-promotes to primary; it joins the case count and the F1 clock only on a record meeting § Thesis break condition's counting rule" |
+| E8 | T:62 § V2 recovery rung | "(OTTO-29's 15¢ …, break condition (c)'s 35%)" → "(OTTO-29's 15¢ …; 35¢ from the old break condition (c), now in THESIS_HISTORY.md)"; "(break condition (c)'s line)" deleted; added: "Both cases must reach the 4 → 3 line. Funded creditors are holders of claims for money lent or advanced to the company (warehouse lines, ABS notes, term loans, receivables or supply-chain finance), not post-petition DIP loans, measured as aggregate cents per dollar of their allowed claims. Final distributions are the trustee's final distribution in each Chapter 7 case. The 4 → 3 step also ends F3 (§ Thesis break condition)." (M8) |
+| E9 | T:7, after the ⚠️ sentence | Add: "A new case is added only under § Thesis break condition's counting rule." |
+| E10 | Header | v1.6 → v1.7, with a "What v1.7 does" line |
+| E11 | `thesis/CHANGELOG.md` | Was → Is + Trigger + Touches |
+| E12 | STATUS V1 trigger cell | "↓ F1: 18 months after the latest counted record (now 2027-08-25; THESIS § Thesis break condition) · no new lender failure through 12/31 (risk row, −25%)" — both legs kept |
+| E13 | STATUS V2 trigger cell, "Break condition (c) is joint, not a rung" | → "the 4 → 3 step also ends F3 (THESIS § Thesis break condition)" (own finding: read 2 did not list it) |
+| E14 | ONE-LINER | Unchanged at encode: no state changes. See residue R2 |
+
+### Reader futures walked on this text
+| Future | What the text does | Can two honest graders disagree? |
+|---|---|---|
+| Read 2: case Y (record 2027-09-05) found first, then X (record 2027-08-20) | Fire 2027-08-25. Y is after the fire date: REINSTATED, clock 2029-03-05. X is dated before the latest (9/05): no change | No |
+| Read 2: late-found case dated before MFS | Dated before the latest record: no change; the fire stands | No |
+| Read 2: insolvency filing later dismissed | Counts only if a court or court officer stated the fraud; once counted it stays, and the dismissal is logged. A plain insolvency never counts | No |
+| Read 2: fire voided after the ONE-LINER rewrite | ONE-LINER and STATUS rewritten back the same session; F4 applies again with no action; CHANGELOG records VOID | No |
+| Read 2: record dated on the fire day 2027-08-25 | New latest 2027-08-25, test 2029-02-25, F1 live, written VOID (dated on or before the fire date) | No |
+| Read 2: outside case later reclassified inside | Classified by the company's business in the qualifying record or its filings at that date; if that leaves doubt, Will decides; once inside it is counted like any late-found case | Only where the record leaves doubt, and that goes to Will by rule |
+| Read 2: finals with Tricolor noteholders at 20¢, Tricolor funded creditors at 20¢, First Brands at 8¢ | Closed at the first of those finals to be filed (below the line); the 5 → 4 step recorded as met | No |
+| Own: petition 2027-03 with no fraud stated, trustee's report stating double pledging 2027-09 | Record date 2027-09 (the first record meeting point 1) | No |
+| Own: sealed indictment filed 2027-07, unsealed 2027-10 | Record date 2027-10 (unsealing) | No |
+| Own: in 2030 a case dated 2027-12-01 is found, after a 2027-08-25 fire | New latest 2027-12-01, test 2029-06-01, already past: F1 stays fired, fire re-dated to 2029-06-01 | No |
+| Own: creditors file an involuntary petition alleging double pledging | A creditor's allegation inside an insolvency: does not count until a court or officer states it | No |
+| Own: SEC files a civil fraud action against Carvana | A regulator's filed fraud action, related-party kind, inside the perimeter: counts, and the re-promotion joins the count | No |
+| Own: trustee estimate 36¢ in both cases in 2028, finals 8¢ in 2030 | Ended in 2028; reversed and Closed in 2030 | No |
+| Own: F1's test date passes while OTTO is dark | The fire date is the computed date; written at the next session | No |
+| Own: a UK bridging lender double-pledging fraud in 2027 | Outside the perimeter under P-A; does not restart the clock (under P-B it would) | No: the perimeter names it, which is the M4 choice |
+
+### Declared residue (not fixed here, with reasons)
+- **R1.** PrimaLend's case-table label "BVY2 fraud" is unexplained in THESIS, and its qualifying record date was not checked. It matters only under M4's alternative P-C; under the recommended text MFS is the latest record. Next touch: THESIS restructure D2 (2027-01-08).
+- **R2.** The ONE-LINER places MFS inside "the subprime/non-prime auto-finance ecosystem" (pre-existing). The perimeter now says MFS is outside. A one-clause fix belongs with the THESIS headline-scope edit C2/C3/C8 due 12/11, not in this encode.
+- **R3.** The charter's quick-reference tables (`CLAUDE.md` § Invalidation Framework: "5th fraud case discovered", and "No additional lender failures in 6 months | Contagion −25%", which THESIS T:44 labels "surfacing-wave conviction") mirror THESIS loosely. THESIS governs; the charter wording is aligned at the next ordinary charter touch (class C4, PROME verifies). It is not in this encode.
+- **R4.** Read 2's verification of figures outside the block (OTTO-33 window, Frost dates, 27.58%, the −25% step, the M3 homes) is relied on, not repeated.
+
+### Encode plan (only after Will's word on M1 to M9, WQ-808, and a clean read 3)
+In one commit on the OTTO pathspec: E1 to E13 · old text verbatim to `thesis/THESIS_HISTORY.md` · `thesis/CHANGELOG.md` entry · STATUS V1 and V2 cells (E12, E13) · replies to DAEDALUS and a note for CATO's OA3 record. Any recommendation Will declines is replaced by its stated alternative before the commit, and that changed text gets PROME's check against this addendum.
