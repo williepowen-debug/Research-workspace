@@ -12,3 +12,4 @@ receipt_date	correction_id	action	note
 2026-11-27T23:05Z	COR-20261124-21	NO-OP	scope=CIA and ODNI breach item is CYPHER lane, never cited in any OTTO file, nothing to correct; 
 2026-11-27T23:05Z	COR-20261127-01	NO-OP	scope=SoftBank OpenAI junk-bond item is SAM and LIQUID lane, never cited in any OTTO file, nothing to correct; 
 2026-12-02T05:37Z	COR-20261202-01	APPLIED	artifact=AGENTS/OTTO/workbook/ML.tsv#ML-OTTO-415; validation_ref=NONE; 
+2026-12-04T15:37Z	COR-20261202-02	APPLIED	artifact=AGENTS/OTTO/workbook/ML.tsv#ML-OTTO-429; validation_ref=PROME/reports/2026-12-02_dewey-loan-level-independent-read.md#Bridgecrest; 
