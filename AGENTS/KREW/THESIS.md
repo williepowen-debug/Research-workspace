@@ -14,7 +14,7 @@
 
 **What KREW weighs most, and why:** KRE's own long record first (many cases, the right instrument); a question defined before its outcome next, at half its effect, because a desk that runs 22 questions in two days will find some by chance; a longer proxy history at a quarter; everything else (positioning, other desks' reads, published views) informs the regime and the unknowns but does not move a number until a test says it should.
 
-**Not supported (tested 12/03):** a repricing by crypto or fintech exposure inside KRE (Q22: flagged names +0.07 points beyond beta, t +0.2); the broken line as resistance (Q15); follow-through after the break (Q10, Q8).
+**Not supported (tested 12/03):** the record volume as a signal (Q23 NO EDGE); funding stress as an early warning (Q24, 6 episodes since 2018: TOO FEW TO SAY; LIQUID's measure was +9 to +13 bp in late November, under its +30 alarm); a repricing by crypto or fintech exposure inside KRE (Q22: flagged names +0.07 points beyond beta, t +0.2); the broken line as resistance (Q15); follow-through after the break (Q10, Q8).
 
 ## 2. The evidence ladder (written before its first application)
 
@@ -23,7 +23,7 @@
 | **0. Anchor** | KRE's own unconditional rate since 2012-01-01: from the latest settled close, how often a close reached the level within the horizon (sessions). Script `collection/odds/base_odds.py`; a volatility-matched rate (21-session realized volatility within ±25% of today's) printed beside it as a check | the starting number | the only figure that is KRE, recent, and many-sampled |
 | **1. KRE test** | a question in `collection/QUESTIONS.md`, defined before its outcome, on KRE's own data, labelled TESTED, INFORMATIVE | w = 0.5 | same instrument, but one study chosen among many: half its measured effect |
 | **2. Proxy test** | the same, on a longer or broader series that is not KRE (e.g. Q21's 100 years of bank stocks) | w = 0.25 | more history, wrong instrument |
-| **3. Positioning** | volume, puts, creations and redemptions, open interest | 0 | logged and named in "unknown"; no test has shown it moves odds (Q9 TOO FEW) |
+| **3. Positioning** | volume, puts, creations and redemptions, open interest | 0 | logged and named in "unknown"; tested: high-volume down days NO EDGE (Q23, 31 episodes); put spikes TOO FEW (Q9) |
 | **4. Desks' reads** | REGINALD's cause and `REG-T-01`; HENRY's bands; WALTER's cards | 0 on odds; sets the REGIME | a bank-specific event (REGINALD) suspends these odds: the view says they do not cover it |
 | **5. Published views and media** | named analysts, chart levels, explanations in the press | 0 | saved as REPORTED-ONLY; saving is not accepting |
 
