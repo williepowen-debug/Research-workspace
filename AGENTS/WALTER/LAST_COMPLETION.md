@@ -56,4 +56,36 @@ Unchanged; pointer carried through LC-ROTATED.md.
 
 ## CLOSEOUT RECEIPT
 
-Pending: written after the closeout commit, safe-push and reconcile_delivery_log --apply.
+Tier 2 FULL closeout, walter-41 boot 2, desktop, 2026-12-04T02:14:22Z, on Will's word. Publication: session commits listed under CHANGED plus 6be7267a7a (033) and 7dc42b6b46 (closeout), each on origin/master (safe-push CONFIRMED 7dc42b6b46; the earlier commits reached origin through other desks' pushes, checked by merge-base). Delivery: reconcile_delivery_log --apply after that push, 32 pending to delivered, 0 orphans; signal date 20261203: 141 of 141 rows delivered. Delivered is not consumed.
+- Selected checks (closeout_run full, research/2026-12-03_walter-41-boot2/closeout/): read-cap, archives, orphans and the other selected checks PASS; receipt UNKNOWN on the first run (receipt not yet written; re-run after this section); ledger-nudge REVIEW (kill_log 1 STATUS-write behind: no kill this window, nothing to add); doctor REVIEW MED carried: newsweep feed degraded (Research-Intake lane, read-only to WALTER).
+- Read-cap: STATUS 23,874 B (73%), MEMORY 23,935 B (74%), both under the 75% trigger after rotation; REGISTRY 77% rotate-tier, carried (RESUME item 2).
+- Retirement review: not scanned this window; carried to the next Tier 2.
+
+<!-- CLOSEOUT_RECEIPT_JSON
+{
+ "schema": 1,
+ "as_of": "2026-12-04T02:14:22Z",
+ "next_review": "2026-12-04",
+ "publication": [
+  {"commit": "6be7267a7a", "state": "published", "note": "20261203-033 small items, flood mark"},
+  {"commit": "7dc42b6b46", "state": "published", "note": "Tier 2 closeout walter-41 boot 2"}
+ ],
+ "delivery": {
+  "signal_date": "20261203",
+  "total": 141,
+  "delivered": 141,
+  "note": "reconcile_delivery_log --apply after 7dc42b6b46 (32 pending to delivered, 0 orphans). Delivered is not consumed"
+ },
+ "owner_review": {
+  "scope": "manual evidence review; no automatic completion",
+  "evidence": [
+   {"path": "AGENTS/WALTER/research/2026-12-03_walter-41-boot2/LC-ROTATED.md", "sha256": "49a5c2319c7d46f835e02f8fb41c0d3e3b06af5c2ab6cca6fbef2edf288f729c"}
+  ]
+ },
+ "procedure": {
+  "tier": "full",
+  "boot": "walter-41 boot 2, Will's own window after /clear, boot 2026-12-03T19:42:08Z, desktop",
+  "session": "cards 20261203-020 to -033; Tier 2 closeout on Will's word"
+ }
+}
+END_CLOSEOUT_RECEIPT -->
