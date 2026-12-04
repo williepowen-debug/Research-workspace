@@ -689,3 +689,18 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-02T13:39:00+00:00	SIG-W-20261201-024	acted	INBOX_WALTER	Read whole; correction COR-20261201-02 receipted NO-OP (HAWK never carried the ladder-item-2 line).
 2026-12-02T13:39:00+00:00	SIG-W-20261201-042	acted	INBOX_WALTER	Read whole; HAWK scenario read answered in KB-HAWK-580 and STATUS 12/02; decoupling view not re-scored (graded at Ghawar night 7).
 2026-12-02T13:39:00+00:00	2026-12-01_from-ORACLE_iran-pause-recovery	noted	INBOX_DIRECT	Read whole; pause-market recovery and blockade-end drift logged in KB-HAWK-580 (combo); no ask.
+2026-12-04T15:37:00+00:00	2026-12-03_from-ORACLE_iran-pause-markets-broke-1202	noted	INBOX_DIRECT	Read whole; one-hour pause-market break 12/02 (cause NOT ESTABLISHED) logged in KB-HAWK-583 combo:us-iran-strike-window; no ask.
+2026-12-04T15:37:00+00:00	SIG-W-20261202-013	noted	INBOX_WALTER	Read whole; IRGC four-tanker claim CLAIM ONLY, FALCON's census; KB-HAWK-583.
+2026-12-04T15:37:00+00:00	SIG-W-20261202-020	noted	INBOX_WALTER	Read whole; item 1 (UBL UAE FinCEN proposal) and item 7 (Rubio, Lithuania titles) logged by theme in KB-HAWK-584; rest not HAWK's.
+2026-12-04T15:37:00+00:00	SIG-W-20261202-027	noted	INBOX_WALTER	Read whole; Kuwait and Bahrain embassy alerts 12/2, no new departure order; KB-HAWK-583.
+2026-12-04T15:37:00+00:00	SIG-W-20261202-028	acted	INBOX_WALTER	Read whole; GLASGOW LNG-carrier hit entered in the war-risk aggregate 12/04 pass as a new hull class with no quote (KB-HAWK-585); hull grade FALCON's.
+2026-12-04T15:37:00+00:00	SIG-W-20261202-033	acted	INBOX_WALTER	Read whole; COR-20261202-03 and -04 receipted NO-OP (HAWK never logged 031 item 13 or the 028 NGF27 figure).
+2026-12-04T15:37:00+00:00	SIG-W-20261202-036	noted	INBOX_WALTER	Read whole; Kyiv German-embassy hit and Zakharova repeat logged in KB-HAWK-584 (NATO edge); theater grade OSPREY's.
+2026-12-04T15:37:00+00:00	SIG-W-20261202-041	acted	INBOX_WALTER	Read whole; HAWK STATUS 'Hormuz at a floor' wording rested on the AIS slice: restated on UKMTO's basis in STATUS 12/04 (KB-HAWK-583). LATE: should have moved HAWK's text at the 12/02-03 sessions.
+2026-12-04T15:37:00+00:00	SIG-W-20261202-045	acted	INBOX_WALTER	Read whole; item 1 (Atalanta boards flagless Soufia 1) logged as asked, KB-HAWK-584 combo:sanctions-to-ownership.
+2026-12-04T15:37:00+00:00	SIG-W-20261203-009	acted	INBOX_WALTER	Read whole; HAWK ask (EU and Nordic-Baltic reaction to decree 914): SEARCH-NOT-FOUND at 12/04 search, Paris conference 12/05 is the read point; KB-HAWK-584. LATE: ask open since 12/03.
+2026-12-04T15:37:00+00:00	SIG-W-20261203-011	noted	INBOX_WALTER	Read whole; Riyadh debris 12/3 and IRGC 12/3 mine claim logged, KB-HAWK-583; FALCON grades.
+2026-12-04T15:37:00+00:00	SIG-W-20261203-015	noted	INBOX_WALTER	Read whole; item 10 (Poland, NATO UK readiness, Russian nuclear claim) logged KB-HAWK-584; rest not HAWK's.
+2026-12-04T15:37:00+00:00	SIG-W-20261203-017	noted	INBOX_WALTER	Read whole; NYT 15 ships hit late November, Israeli lobbying incl. Iran energy infrastructure, KB-HAWK-583 and forward view; counts FALCON's.
+2026-12-04T15:37:00+00:00	SIG-W-20261204-005	noted	INBOX_WALTER	Read whole; item 5 Sarov fire logged KB-HAWK-584; rest not HAWK's.
+2026-12-04T15:37:00+00:00	SIG-W-20261204-006	noted	INBOX_WALTER	Read whole; items 9 (Kaliningrad rhetoric title) and 10 (Bulgaria war-risk cover title) logged KB-HAWK-584; no quote.
