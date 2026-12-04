@@ -40,3 +40,19 @@ Thresholds were fixed before the pull but not blind: PROME had already read the 
 1. The table said KRE was up on 2025-11-28 and 12-01: it was −0.28% and +1.10%. Fixed above.
 2. The February 2026 fall is 12.3% from the 2/18 close (the rule's entry) and 11.3% from the 2/17 close; PROME's chat line gave 12% beside the 2/17 date without the basis. Both are now stated.
 3. PROME told Will that KREW reached the same answer independently. Same data source, so it is agreement between two measures, not independent validation. Reworded above.
+
+## Addendum, 2026-12-03 19:30 ET (`date`): right now is tighter than this note said (KREW OBS-KRW-066, f4fdc49c32; each figure confirmed by PROME at FRED)
+
+| Date (2026) | SOFR over IORB | SOFR 99th percentile over IORB | Facility, Treasuries | Facility, mortgage | Facility, total |
+|---|---:|---:|---:|---:|---:|
+| 11/25 | +5 bp | +13 bp | 0 | 0 | 0 |
+| 11/27 | +8 | +18 | $22.75B | $0.40B | $23.15B |
+| 11/30 (month-end) | +13 | +20 | $8.22B | $33.45B | **$41.67B** |
+| 12/01 | +12 | +19 | $22.35B | $11.65B | **$34.01B** |
+| 12/02 (an ordinary day) | +9 | **+17** | $2.50B | $0.10B | $2.60B |
+| 12/03 | not yet posted | not yet posted | $0.003B | $1.005B | $1.01B |
+
+- This note's § 3 called late November 2026 the harmless form on the Treasury-only facility series. The total, with mortgage collateral, was $41.7B on 11/30 and $34.0B on 12/01: by KREW's count the third and fourth largest days since 2021. The facility use did drain by 12/02.
+- What did NOT fully drain is the rate: on 12/02, an ordinary day, the 99th percentile of repo trades was still 17 bp over the Fed's floor (KREW: 96th percentile of days since 2022). The median rate was +9.
+- Still under LIQUID's alarm (+30 bp on two consecutive non-calendar days). KREW's milder tier (+15) fires if the 12/03 figure, posted the morning of 12/04, is +15 or more; that tier has shown no edge historically.
+- § 2's facility signal was run on the Treasury-only series; on totals the episode list would differ. Not re-run tonight: the verdict there is TOO FEW either way, and the measure is LIQUID's to choose.
