@@ -1707,6 +1707,51 @@
         "2026-12-03"
       ],
       "closed": "2026-12-03T17:28:32Z"
+    },
+    "gpu:274f78cb813f": {
+      "title": "Nvidia DSX Grid Flexibility: GTC Washington 2026 - explainx.ai",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; not GPU finance (Nvidia grid-flexibility explainer / luxury EV demand)",
+      "days": [
+        "2026-12-04"
+      ],
+      "closed": "2026-12-04T15:07:01Z"
+    },
+    "gpu:615d97c20e02": {
+      "title": "Luxury EV buyers no longer need convincing as demand shifts to model choices, says Santosh Iyer - ET Auto",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; not GPU finance (Nvidia grid-flexibility explainer / luxury EV demand)",
+      "days": [
+        "2026-12-04"
+      ],
+      "closed": "2026-12-04T15:07:02Z"
+    },
+    "gpu:372404e35b81": {
+      "title": "CoreWeave stock climbs on $4.3B oversubscribed GPU-backed loan - StreetInsider",
+      "disposition": "DISPATCH",
+      "ref": "SIG-W-20261204-003 (CoreWeave loan sealed; terms not read)",
+      "days": [
+        "2026-12-04"
+      ],
+      "closed": "2026-12-04T15:07:02Z"
+    },
+    "gpu:18a7f10fe9b5": {
+      "title": "CoreWeave Secures $4.35B GPU-Backed Loan - Briefs Finance",
+      "disposition": "DISPATCH",
+      "ref": "SIG-W-20261204-003 (CoreWeave loan sealed; terms not read)",
+      "days": [
+        "2026-12-04"
+      ],
+      "closed": "2026-12-04T15:07:02Z"
+    },
+    "gpu:e419513160e3": {
+      "title": "CoreWeave Cuts Borrowing Cost on $4.3 Billion GPU-Backed Loan - www.tokenpost.com",
+      "disposition": "DISPATCH",
+      "ref": "SIG-W-20261204-003 (CoreWeave loan sealed; terms not read)",
+      "days": [
+        "2026-12-04"
+      ],
+      "closed": "2026-12-04T15:07:02Z"
     }
   }
 }

@@ -1,0 +1,168 @@
+{
+ "schema": 2,
+ "staged_at": 1796396569.909905,
+ "items": [
+  {
+   "id": "2128857503597473972",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128846029919248634",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128844686378827875",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128852615861879020",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128844598336188571",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128519895164097014",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "AGENTS/WALTER/research/2026-12-04_walter-c7/bookmarks-review.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128767059173474794",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "AGENTS/WALTER/research/2026-12-04_walter-c7/bookmarks-review.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128774505635942704",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128684991324598577",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128599908244664414",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128594898693832858",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128640290038669466",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "AGENTS/WALTER/research/2026-12-04_walter-c7/bookmarks-review.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128598756916650485",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128577669931336091",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "AGENTS/WALTER/research/2026-12-04_walter-c7/bookmarks-review.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128612388945510456",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128493459640066375",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "AGENTS/WALTER/research/2026-12-04_walter-c7/bookmarks-review.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128510027682164760",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128586046023803294",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128563669193617851",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "AGENTS/WALTER/research/2026-12-04_walter-c7/bookmarks-review.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128564026091143559",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "AGENTS/WALTER/research/2026-12-04_walter-c7/bookmarks-review.md",
+   "ask_user": null
+  },
+  {
+   "id": "2128573123482272101",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128578158639366378",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2128561399635071069",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  }
+ ],
+ "stage_id": "3d73400a67a84ebc9ef45ba76bf0527f"
+}
