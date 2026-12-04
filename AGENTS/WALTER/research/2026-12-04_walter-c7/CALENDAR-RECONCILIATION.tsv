@@ -1,0 +1,10 @@
+release	period	scheduled_et	source_calendar	outcome	evidence
+ICI money market fund assets weekly	week to 12/2	Thu 12/3 16:30	LAST_COMPLETION carry	UNKNOWN: not read; LIQUID live in PROME session owns	none by WALTER
+BLS Employment Situation	Nov 2026	Fri 12/4 08:30	HENRY ECON_CALENDAR; LABOR CATALYSTS	PUBLISHED, routed	SIG-W-20261204-001 (levels at BLS API and FRED; release text 403)
+UMich Surveys of Consumers preliminary	Dec 2026	Fri 12/4 10:00	HENRY ECON_CALENDAR	PUBLISHED, routed	SIG-W-20261204-007 (issuer page)
+NVIDIA 10-Q due date	Q3 FY27	Fri 12/4 (EDGAR 17:30)	LAST_COMPLETION; DOCKET 322	PENDING: not filed at 10:00 ET; delay reported	SIG-W-20261204-002, -004
+BCRED Q4 tender results letter	Q4 2026	about Fri 12/4	DOCKET 286	UNKNOWN: owner BROCK live in PROME session; not checked by WALTER	none
+Monroe Capital Income Plus Q4 tender final	Q4 2026	about 12/4 to 12/7	DOCKET 1152	UNKNOWN: owner BROCK; not checked	none
+OPEC+ ministerial	Dec 2026	Fri 12/4 (time not listed)	LAST_COMPLETION carry	UNKNOWN: not checked; BRENT window live (brent-52)	none
+FRED HY OAS observation 12/03	daily	publishes about T+1	THRESHOLD_SCAN 6c	NOT YET POSTED at 14:54:56Z (FRED ends 12/02 at 3.48)	scan in this folder
+WGC October central-bank purchases	Oct 2026	early Dec placeholder	DOCKET 822	UNKNOWN: MIDAS owns; intake title 'Central Banks Added 40 Tonnes of Gold in October' (GoldSilver 12/3) folded on 006	SIG-W-20261204-006 row 13

@@ -1070,3 +1070,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-04	VULCAN	SIG-W-20261204-003	NONE	IN-FLIGHT	NO	NA	NA	NA		VULCAN authored commits 869902d5a0 09:58 ET 12/4 (boot, EDGAR sweep); not in ListAgents; IN-FLIGHT, no doorbell
 2026-12-04	TERRY	SIG-W-20261204-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		TERRY BOARD-only; not in ListAgents 14:55Z; UNKNOWN, not DARK
 2026-12-04	CREED	SIG-W-20261204-006	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 12/03 CREED 1-SPAWN open; not in ListAgents; case line only; IN-FLIGHT, no doorbell
+2026-12-04	CARL	SIG-W-20261204-007	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 12/01 CARL spawn open; not in ListAgents; IN-FLIGHT, no doorbell
