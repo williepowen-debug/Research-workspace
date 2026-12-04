@@ -3,7 +3,7 @@
 **Status:** 🔴 B 1 / C 14 / D 85 HELD (weekly review 12/02, KB-605; nothing moved at the 12/2 closeout). **Basis correction 12/2: Hormuz is NOT closed.** About a third of pre-war traffic still crosses on UKMTO's basis (38-46/day, weeks to 10/28-11/18), about three-quarters US-escorted with AIS off; FALCON's PortWatch figure (newest 11/29, 3 of 88) is the **AIS-visible slice only** (KB-612). Hull hits continue on the Omani route (GLASGOW, LNG carrier, 12/2; none sunk, census 7); 15 positioned hits since 11/1, 0 on Iran's route (KB-615). Saudi strikes on Hodeidah reported 12/2, coalition unconfirmed (KB-607). Ghawar flaring 4 nights elevated to 12/1, cause and crude effect UNKNOWN; **night-5 grade owed next session**. QatarEnergy force majeure (Edison) to end-December (KB-613). GATE-FALCON-001 leg 2 NOT MET 78.2%; Reference bullet now WQ-819 A. Thesis-kill 0/7; kill #4 count 0; FAL-09 2 of 5.
 **Domain:** Iran/Gulf, Hormuz, Houthi/Red Sea and Iraq/PMF theater inputs.
 **Recent thesis pivot:** Crude-premium letter failed via route loss → composition still lacks demonstrated net barrel loss (September 28 / v3.0 October 1); v3.1 November 6 moves the live test to FAL-08, a STATED loss; no new pivot.
-**As of:** 2026-12-04 13:21 ET (`date`; FALCON due-row wake, PROME spawn prome-8d) | STATUS commit: `8dc5bb52c1` | Evidence cutoff about 18:15Z 12/4: own IMO (as at 3 Dec) and NAVAREA IX fetches 18:14Z; TankerMap 18:13Z. Prior As-of 12/2 19:32 ET in git.
+**As of:** 2026-12-04 13:21 ET (`date`; FALCON due-row wake, PROME spawn prome-8d) | STATUS commit: `cd78920d8a` | Evidence cutoff about 18:15Z 12/4: own IMO (as at 3 Dec) and NAVAREA IX fetches 18:14Z; TankerMap 18:13Z. Prior As-of 12/2 19:32 ET in git.
 
 ## CROSS-DOMAIN
 
@@ -43,14 +43,13 @@ FAL-07 CONFIRMED at 65%, on a limited strike, not the campaign my posture eviden
 
 ## NEXT DECISION POINT
 
-- **12/4 close:** final check on the IRGC 12/1 mine claim (D:L1357): as of 13:14 ET 12/4 no neutral record of a 12/1 hull; hull corroborated on 2 of 6 claim-days since 11/27, a mine on 0 (KB-616). Ghawar nights 5-6 consumed (BRENT; record field night 12/3, moves nothing, KB-619); night 7 about 21:30 ET 12/4. Israeli government deadline 12/06 (to 12/20): Netanyahu lobbying window for a strike incl. Iran energy; outlook about 10%, unscored (KB-621). December 9: weekly scenario + GATE-FALCON-001 review (Reference per WQ-819).
+- **D:L1357 FINAL 16:01 ET 12/4: NOT CORROBORATED** (no neutral record of a 12/1 hull; IMO as at 3 Dec, NAVAREA IX, relays; KB-624); hull corroborated on 2 of 6 claim-days since 11/27, a mine on 0 (KB-616). Ghawar nights 5-6 consumed (BRENT; record field night 12/3, moves nothing, KB-619); night 7 about 21:30 ET 12/4. Israeli government deadline 12/06 (to 12/20): Netanyahu lobbying window for a strike incl. Iran energy; outlook about 10%, unscored (KB-621). December 9: weekly scenario + GATE-FALCON-001 review (Reference per WQ-819).
 - December 31: FAL-08..12 resolve.
 
 ## FORWARD CATALYSTS
 
 | Date | Event | Evidence needed |
 |---|---|---|
-|2026-12-04| IRGC 12/1 mine claim final check (D:L1357; as of 13:14 ET no record) | A neutral record of a 12/1 hull |
 |2026-12-06| Israeli government deadline (extendable to 12/20) | US authorisation, reserve call-up, carrier return |
 |2026-12-05| Houthi retaliation window after the 12/2 Hodeidah report | A launch, claim or state-confirmed hit at a Saudi Red Sea site |
 |2026-12-09| Scenario + GATE-FALCON-001 review | TankerMap completed UTC days; enforcement event |
