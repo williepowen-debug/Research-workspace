@@ -21,6 +21,9 @@
 
 - [2026-12-02] **A test line set AT the prior close makes the cell a coin flip on the smallest move.** The 12/02 rates leg was 10Y par ≥ 5.06 (the 12/01 close); it printed 5.07, and A vs C (a five-point odds move vs none) turned on 1bp. RSP had a $0.20 provisional margin; the rates leg had none. Next pre-registration: give every leg a margin band or set the line away from the prior close, and say which.
 
+- [2026-12-03] **Three own catches in one evening, one shape: a quick sentence added an interpretive claim the evidence did not carry.** (1) The ORACLE note said the independence assumption 'overstates HOT' (withdrawn: direction not established for an OR-defined class). (2) A doorbell to WALTER said a close under $67 'would not break' Zaccardi's support, when the snippet named $67 as his trigger (withdrawn by a board_log correction row). (3) I relayed that snippet-only level to Will before DEWEY found it in no readable source. Before sending a peer message or a note, re-read each 'so/therefore' clause against the source text, and do not restate a snippet-only figure even as 'not adopted'.
+- [2026-12-03] **A vendor daily bar read at 16:10 ET is provisional.** KRE showed $66.99 at 16:10 and $67.02 at 17:40 (the closing-auction print settled); the 1.99 distance had already gone to PROME. Record close-graded lines from a re-pull after about 17:30 ET, or label the 16:10 figure provisional.
+
 ## Findings
 
 - [2026-04-17] When oil shocks reverse on unilateral headlines, regional-bank beta (KRE, APO) gives back most of the AM rally by close — conviction bid is small vs beta bid.
@@ -57,17 +60,17 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-02 Wednesday afternoon and close (session henry-6c; peer-message window opened by DAEDALUS 13:53 ET, no full boot; desktop, Claude Code, Opus 5.5)
+### CHANGES SINCE — 2026-12-03 Thursday (session henry-82 [6ed35f]; desktop, Claude Code, Opus 5.5, launched from AGENTS/HENRY; boot 13:50 ET on Will's prompt, closeout 00:1x ET 12/04 on Will's word)
 
-- **Earlier the same day** (Will's window 78a7dcde, 10:01–12:4x ET): boot, view re-cut 55/5/10/30, HYG/LQD ex-date correction, close test pre-registered (e12e94f7e0). Detail in `git log -p -- AGENTS/HENRY/MEMORY.md`.
-- **KREW (KRE) and QUBE (QQQ) instrument desks** built by DAEDALUS today. HENRY answered (3e5820b800): they quote HENRY's levels with date; gamma flip, net GEX and walls from either fund's options stay HENRY's; QUBE may get a fresh QQQ map only by asking. Will ruled WQ-816 A at 14:30 ET: TERRY builds QQQ cards from QUBE's call; HENRY's levels, walls and H4 stay HENRY's.
-- **12/02 close graded cell A** (RSP 219.62 vs 218.59; 10Y par 5.07 vs 5.06, by 1bp) ⇒ view **50 / 5 / 10 / 35** to the 12/9 close (ML-HEN-285). S&P 7,401.26, 38.80 over the 200-day; SMH −2.51%; KRE −0.64%.
-- WALTER 017–031, 033, 040 consumed: Reuters poll 93/93 Dec 9 hike (ML-HEN-283, HEN-63 not re-marked), MBA apps X-only (-284), Dragosch excess-liquidity chart (-286).
-- Treasury par: use `…/interest-rates/current-month/par-yield-curve/csv/current-month.csv`; the old `daily-treasury-rates.csv` forms 404. Cboe VIX history redirects to cdn-api.cboe.com (plain 307, not a block).
+- **Boot:** 12/02 confirmed at the publishers (VIX settle 18.38, FRED S&P 7,401.26, HY 348); WALTER lane 8 → 0; corrections 3 NO-OP; general inbox drained (ADP row added to ECON_CALENDAR, next date UNVERIFIED).
+- **PROME items (Will 14:14, 15:15, 16:09 ET):** `registry/KRE_BANDS.tsv` (levels only, STATUS stays canonical); VULCAN who-pays answered from SEC XBRL (`research/2026-12-03_who-pays-fcf/ttm.py`; AMZN capex tag is PaymentsToAcquireProductiveAssets); payroll cells frozen 15:20 ET (`research/2026-12-04_payrolls/PREREG.md`) with ORACLE's venue read as a dated note beside them, cells unchanged; 12/03 close read (no break, view 50 / 5 / 10 / 35 unchanged).
+- **WALTER 026–029, 031 (DEWEY KRE Tracks A–D):** no tested edge in any KRE habit; DPST close push sized (KB ML-HEN-290); Zaccardi $67 / $55 UNCONFIRMED, never adopted (COR-20261203-04 NO-OP). KRE 12/03 close corrected to $67.02.
+- **Git:** `git pull --rebase` was refused at 16:29 on KREW and REGINALD dirty files (left alone); by closeout origin already held my commits (another desk's push).
 
 ### NEXT SESSION
 
-1. **12/03 AM:** VIX 12/02 settle (no Cboe or FRED row at 19:30 ET; vendor 18.38); FRED SP500 and HY 12/02 (repair needs HY ≤ 350 on 12/9; last 351); RSP 12/02 re-pull.
-2. **Inbox, both opened, carried:** VULCAN who-pays legs 1–4 by **Fri 12/04** ('no read' is allowed; HEN-36 FCF owner); PROME: add ADP's monthly report to ECON_CALENDAR from ADP's own schedule.
-3. HEN-65 and payrolls **Fri 12/4** (a hot print taking the 10Y over about 5.10 with S&P and RSP down = the rates-led break); FOMC **12/9** grades HEN-63 and the 50/5/10/35 buckets; CPI 12/10.
-4. Fund-gauge repair PENDING (`credit_monitor.py` price-only; must reproduce HYG +0.02% and LQD −0.66% for 11/30 → 12/01). ECON_CALENDAR rebuild before 12/21. DAEDALUS K38–K52; broadening letter.
+1. **Fri 12/4 08:30 ET payrolls:** read BLS API (CES0000000001, CES0500000003, LNS14000000; `api.bls.gov/publicAPI/v1/...?latest=true` works when bls.gov 403s); grade the class by frozen PREREG §1 only; re-mark HEN-63 in Outcome_Notes (keep 0.70). ORACLE's dated note says venues lean HOT; it changes no cell.
+2. **12/4 close:** close cell (Treasury par 10Y ≥ 5.12 CLEAR / ≤ 5.11; RSP vs 219.94 at ±0.50%); HEN-65 resolves (NO unless the S&P falls 9.53% in a session). A close under 7,000 goes to the 12/02 grading order. Re-pull closes after about 17:30 ET before recording.
+3. **12/4 AM:** FRED HY and SP500 12/03; VIX 12/03 settle (vendor 18.59).
+4. **STATUS is 31.4 KB of the 32,550 B cap (rotation due):** rotate § THU 12/03 BOOT verbatim to STATUS_COLD before adding the payroll grade.
+5. Mon 12/7 vendor RSP/KRE closes vs official 16:00 (Arca 23x5); FOMC 12/9 (HEN-63, 50/5/10/35); CPI 12/10; PPI 12/15; `credit_monitor.py` repair PENDING; ECON_CALENDAR rebuild before 12/21.
