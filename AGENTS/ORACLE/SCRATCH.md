@@ -1,6 +1,6 @@
 # ORACLE — SCRATCH (canonical session handoff)
 
-**Last updated:** 2026-12-04 (Fri) 13:5x ET · **Box:** desktop `DESKTOP-BC6EF81`, Kalshi SIGNED (`status` rc=0) · In-session spawn from PROME prome-8d (Claude Code, Opus 5.5; launched from `PROME/`, four boot files read explicitly, bounded reader). Task: post-payroll gate grade (the follow-up asked for in the 12/03 memo). Prior: 12/03 16:2x ET.
+**Last updated:** 2026-12-04 (Fri) 13:4x ET (`date` 13:46) · **Box:** desktop `DESKTOP-BC6EF81`, Kalshi SIGNED (`status` rc=0) · In-session spawn from PROME prome-8d (Claude Code, Opus 5.5; launched from `PROME/`, four boot files read explicitly, bounded reader). Task: post-payroll gate grade (the follow-up asked for in the 12/03 memo). Prior: 12/03 16:2x ET.
 
 ## CHANGES SINCE 12/03 16:2x ET
 

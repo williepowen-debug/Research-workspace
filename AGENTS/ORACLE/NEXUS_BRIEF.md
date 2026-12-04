@@ -1,6 +1,6 @@
 # ORACLE — NEXUS Brief
 
-**As of:** **2026-12-04T18:39Z live pull** (desktop `DESKTOP-BC6EF81`, Kalshi SIGNED) on top of the **2026-12-04T15:15Z routine read** (desktop; graded this session, the first read after the 08:30 ET payroll print). Folded 2026-12-04 13:5x ET (in-session spawn from PROME prome-8d, post-payroll gate grade) | **STATUS commit:** c55a4d4992 (STATUS was last changed there; this brief folds after it)
+**As of:** **2026-12-04T18:39Z live pull** (desktop `DESKTOP-BC6EF81`, Kalshi SIGNED) on top of the **2026-12-04T15:15Z routine read** (desktop; graded this session, the first read after the 08:30 ET payroll print). Folded 2026-12-04 13:46 ET (`date`) (in-session spawn from PROME prome-8d, post-payroll gate grade) | **STATUS commit:** c55a4d4992 (STATUS was last changed there; this brief folds after it)
 **Status:** 🔴. Iran pause break of 12/02 still inside the 48h window (VX-ORC-07 Critical until it ages out today); by-11/30 leg recovered to 63. December FOMC: the cold jobs print drained the half-point tail into the quarter point (+25 96); total hike odds unchanged at about 98. AI-downturn market +13 in 48h (Alert).
 **Domain:** Prediction-market monitoring (Polymarket + Kalshi): crowd-implied probabilities and crowd-vs-thesis divergence. **Owner of the December FOMC priced path (WQ-671 A, 11/11).** Inbound routed by WALTER.
 **Constraint honored:** no trade implied, no P&L, no position language. No gate level, band or letter moved.
