@@ -2610,3 +2610,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-04T15:25:23Z	SIG-W-20261204-008	WALTER 7g inbox packet	GATE-BRK-R2 (a) fired: BCRED Q4 about 55% filled, third prorated quarter	PRIORITY	LIQUID,OTTO	BROCK,SHADE,REGINALD,RED,PROME	0.9
 2026-12-04T16:07:39Z	SIG-W-20261204-009	WALTER 7e re-collection	Fujairah tanker fire with injuries (UKMTO via titles), four hits in 96h, Patriot radar claim: unconfirmed	PRIORITY	FALCON	BRENT,HAWK,HENRY,PROME	0.45
 2026-12-04T16:07:39Z	SIG-W-20261204-010	WALTER 7e re-collection	Intake titles: Anthropic Nasdaq-100 Dec 21 reported, ECB hike talk, Europe power, diesel conflict	ROUTINE		QUBE,VULCAN,HENRY,HANS,WATT,BRENT,OSPREY,LABOR,BOND,LIQUID,BROCK,CYPHER,CRUISE,ZHAO,MIDAS,HOMER,PROME	0.5
+2026-12-04T18:08:44Z	SIG-W-20261204-011	Will question 13:07 ET	NVDA 10-Q miss reports harden; relay links it to Huang board probe; FT OpenAI $13.5B quarterly loss	PRIORITY	VULCAN,TERRY	BROCK,HENRY,VIOLET,LIQUID,PROME	0.55
