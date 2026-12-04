@@ -2,7 +2,10 @@
   python3 PROME/reports/2026-12-04_stale-kb-rescan.py
 Definition, as in the 11/16 packets: files AGENTS/<DESK>/**/KB*.tsv outside archive directories; a row counts when its
 Stale_By cell holds a date before the cutoff and its status cell starts ACTIVE or LIVE or is blank. Comment lines (#) are
-skipped before the header is read (the 11/16 scan did not skip them). One author, not independently read."""
+skipped before the header is read (the 11/16 scan did not skip them). One author, not independently read.
+CORRECTED 2026-12-04 (BRENT's catch): a file whose first line carries a FROZEN banner, or whose name says ARCHIVE, is a
+ledger its owner has stopped maintaining on purpose (root CLAUDE.md, Data Hygiene, ledger staleness state (a)); its rows
+are not stale work owed. The first version dropped '#' lines before reading and so never saw the banner."""
 import glob, os, re, sys, collections, datetime
 CUT_OLD = datetime.date(2026, 11, 16); CUT_NOW = datetime.date(2026, 12, 4)
 def col(hdr, *names):
@@ -15,7 +18,10 @@ for path in sorted(glob.glob('AGENTS/*/**/KB*.tsv', recursive=True)):
     parts = path.split('/')
     if any(p.lower() in ('archive', '_archive', 'archives', 'sources', 'before', 'sub_agents', 'sub-agents') for p in parts) or parts[1].startswith('_'):
         continue
-    lines = [l for l in open(path, encoding='utf-8', errors='replace').read().split('\n') if l.strip() and not l.lstrip().startswith('#')]
+    raw = open(path, encoding='utf-8', errors='replace').read().split('\n')
+    if re.match(r'\s*#?\s*FROZEN\b', raw[0] if raw else '') or 'ARCHIVE' in parts[-1].upper():
+        skipped.append((path, 'FROZEN banner or ARCHIVE name: not maintained by its owner on purpose')); continue
+    lines = [l for l in raw if l.strip() and not l.lstrip().startswith('#')]
     if not lines: continue
     hdr = lines[0].split('\t')
     isb = col(hdr, 'stale_by', 'stale by', 'staleby'); ist = col(hdr, 'status', 'state')
