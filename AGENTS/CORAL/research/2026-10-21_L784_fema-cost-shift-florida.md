@@ -140,3 +140,48 @@ Rows above stay as written (the record). Evidence → `STATUS_DETAIL.md` § AB3�
 **Exposure table:** unchanged except the two ballot rows above. No trade, threshold or grade change.
 
 **11/06 evening:** FEMA's routine notices set the statewide indicator at **$2.01** and the county at **$5.03** (FR 2026-22694, 2026-22691; CPI-U +3.4%), not the Council's $2.99. Row 2 stays posture, not rule, as of this notice; a later change is not ruled out. STATUS_DETAIL § AC2.
+
+## 10. Update 2026-12-04 (Fri, 10:22–10:31 ET) — due-row wake (CORAL session coral-2026-12-04, PROME prome-8d, DOCKET line 784 due 12/04)
+
+Rows above stay as written (the record). Raw files: `sources/fema/2026-12-04_l784/`. Evidence summary also in `STATUS_DETAIL.md` § AT.
+
+### 10.1 The four questions PROME asked, at primaries read this session
+
+| Q | Answer | Tier · basis (read time) |
+|---|---|---|
+| (a) FEMA Federal Register declaration notice naming DR-4955, -4956 or -4957; cost share stated | **No FEMA notice yet.** The FR term search returns 4 documents, **all SBA loan notices**: 2026-22474 and 2026-22470 (11/04, FEMA-4955-DR), **2026-24357 (12/01, FEMA-4956-DR, incident from 10/31 continuing)**, **2026-24515 (12/03, FEMA-4957-DR, incident from 11/16 continuing)**. SBA notices state loan rates and counties, never the FEMA cost share. FEMA's own batch notices in 2025–26: 8/19/2025 (×2), 5/06/2026, 9/29/2026, 11/03/2026; the last covers declarations and amendments dated to 9/24/2026. **But the cost share is now readable one level down:** OpenFEMA `PublicAssistanceFundedProjectsDetails` shows DR-4955's first four PA projects obligated 11/20/2026 at **exactly 75.00% federal** on every project: $146.0M project amount, **$109.5M federal, $36.5M state+local** (Cat A debris: Santa Rosa $39.0M, Walton $3.2M; Cat B emergency work, statewide: contractual services $93.5M, mutual aid $10.3M). DR-4956, DR-4957: 0 PA projects. | PRIMARY · FR API 15:22Z; OpenFEMA 15:23Z 12/04 |
+| (b) Hazard Mitigation designated | **No, on all three** (`hmProgramDeclared` false; no HM program type in `FemaWebDeclarationAreas`). DR-4955 areas now list PA categories A through G (permanent work included) in all 15 counties. | PRIMARY · OpenFEMA 15:23Z (declaration records refreshed 11/06, 11/25, 11/28; summaries 12/02 12:24Z) |
+| (c) Amendment 3 certified | **NOT CONFIRMED.** Florida DOS press-release list (read 10:2x ET 12/04, newest 12/02) carries no certification release; the state results site refuses this machine (11/17, not retried); press search found unofficial ~62% only. New and material: **the Governor will NOT call a special session; he expects the Legislature to act in the spring** (Sun Sentinel 12/02, WALTER card SIG-W-20261203-018 item 8, snippet, not read at source) ⇒ implementing law and any fee rule wait for the regular session opening 3/2/2027. | PRIMARY (absence at DOS) · PRESS-snippet (session) |
+| (d) Anything new on the posture itself | **No primary since 10/21.** FEMA FR documents 11/01–12/04 (29): flood-map notices, paperwork notices (one on the HMGP application report, 11/30, extension without change) and the 11/06 routine inflation notices (statewide indicator $2.01, county $5.03). No declaration-factor, cost-share or per-capita rule change; no new executive direction found (press search 12/04). **The story still rests on the one POLITICO relay of 10/20 plus the Council's May report.** | PRIMARY (FR API) · SEARCH-NOT-FOUND (press) |
+
+### 10.2 ⚠️ Inference audit on the 75% (CLAUDE.md step 13a) — does it show the posture?
+
+**Rival mechanism:** 75% flat is FEMA's ordinary share for a mid-size storm; enhancements (90% by regulation when a state's federal obligations pass a per-capita bar; 100% windows for debris and emergency work by presidential discretion) go to large events. Both the posture and ordinary practice produce 75% here, so **the 75% is not evidence of the posture.** Base rate, Florida hurricane DRs 2016–2024, debris and emergency work (Cat A+B), current federal share (`pa_share_history_FL_hurricanes_catAB.tsv`):
+
+| Stayed at 75% | Enhanced (90% or 100%) |
+|---|---|
+| Hermine 2016 ($40.9M) · Matthew 2016 ($341.4M) · Dorian 2019 ($85.6M) · Nicole 2022 ($55.7M) | Irma 2017 ($1,936.6M) · Michael 2018 ($1,525.2M) · Sally 2020 ($125.7M, 90%) · Ian 2022 ($2,610.7M) · Idalia 2023 ($465.6M) · Helene 2024 ($740.2M) · Milton 2024 ($1,404.2M) · DR-4844 2024 ($2.3M) |
+
+Isaias's $146.0M so far sits between the 75% group and the smallest enhanced events. ⚠️ Two confounds by sign: (1) the historical shares are FINAL (after amendments; Michael's 90% came months later), Isaias's is at first obligation (24 days) ⇒ an amendment can still come — this cuts AGAINST reading 75% as the posture; (2) Sally's 90% may come from the 2020 cumulative per-capita rule with COVID obligations counted (INFERRED, not read) — this cuts toward "Isaias would have been 75% anyway". **What would discriminate:** an Isaias cost-share amendment (refutes a binding posture for this event), or a large Florida event (Cat A+B above ~$400M) left at 75% in 2027 (supports it; every one since 2017 was enhanced).
+
+### 10.3 Florida exposure table, re-based 2026-12-04 (channel · $ at stake with basis and date · trigger)
+
+| # | Channel | $ at stake (basis, date) | Trigger |
+|---|---|---|---|
+| 1 | State first-dollar account (EPR Fund) | **$163.1M at 9/1/2026** (LRFO, not re-read). Isaias's state+local share so far: **$36.5M** of PA (25% of $146.0M, obligated 11/20; state pays half of each local match by s.252.37(5)(a) per FPI, statute not re-read) plus about **$21.9M** state share of household Other Needs Assistance (25% of $87.8M ONA awarded; household aid $137.2M in all, HA $49.4M + ONA $87.8M, on 50,537 registrations, 23,465 eligible; 25% ONA split INFERRED from Stafford §408, not re-read) | First FL event with Cat A+B above ~$400M left at 75% |
+| 2 | Enhancements not granted (administratively available shift) | On Isaias's first $146.0M, a 100% window would have moved **$36.5M** back to Washington; on a 2024-type season PA $2,590.3M the 100%→75% gap is **≤ $0.65B** (§ 3 row 2, unchanged) | Any cost-share amendment for DR-4955 (OpenFEMA project shares or a FEMA FR notice) |
+| 3 | Cost-share floor cut (needs Congress) | +$0.86B (2024-type season) / +$1.45B (Ian-type), unchanged from § 3 | A bill text; none found 12/04 |
+| 4 | Citizens | **$0 direct** (FEMA pays no insured loss; flood excluded from HO). Unchanged | Citizens loss above its ~$0.84B retention |
+| 5 | FHCF | **$0 direct.** $22.26B capacity vs $17B (10/22 report); season over with one hurricane (AEOLUS AEO-01, 12/02) and Isaias below the $11.93B industry retention ⇒ 2027-28 tracks the **$24.13B** no-event case (INFERRED) | FHCF May 2027 estimates |
+| 6 | Municipal credit | Amendment 3: **−$4.93B FY27-28 · −$8.71B FY28-29 · −$11.83B recurring** local revenue (REC 7/10), certification NOT CONFIRMED, special session NOT called (press). First county money on the November floods: **Palm Beach $4.5M approved 12/01** ($4M repairs, up to $25,000 per homestead; $0.5M relocation, up to $10,000; WPTV 12/01, PRESS). **Volusia: >1,700 homes and businesses damaged, $40.5M preliminary (county figures as of 11/30 via WFTV 12/01, PRESS)** with only PA-B and no household aid. No borrowing, reserve draw or fee action found (search 12/04) | A county borrowing or reserve-draw vote, or a rating action citing Amendment 3 or flood costs |
+| 7 | Flood declarations DR-4956/4957 | PA dollars obligated **$0**; household aid paid **$21,820 / $8,284** on **8,780 / 5,373** registrations (12/02: 7,096 / 4,535); HM none | First PA obligation (its share is the next cost-share read) |
+| 8 | NFIP | Authorized to **12/11/2026**; claims file still asOfDate 11/16 (1,157 FL) | 12/11 lapse or extension |
+
+### 10.4 The one dated next-evidence trigger (for PROME's re-base of the row; CORAL's 11/29 ask, worded exactly)
+
+> **Event:** a Federal Register document **whose agency is the Federal Emergency Management Agency** (not the Small Business Administration; SBA loan notices naming these numbers already exist and do not count), normally titled *"Notices of Emergency and Major Disaster Declarations and Related Amendments"*, whose text names **FEMA-4955-DR, FEMA-4956-DR or FEMA-4957-DR**. Read: the stated Public Assistance (and Other Needs Assistance) federal share, and any amendment raising it.
+> **Check-by: Fri 2027-01-15.** Basis: the two most recent batches each covered declarations up to about 40 days before publication (9/29 → to 8/20; 11/03 → to 9/24), which puts DR-4957 (11/26) in a batch by about 1/05; the 5/06/2026 batch shows lags of up to about a year also happen.
+> **Same date, second read (no extra row):** OpenFEMA PA project shares for DR-4955 (an amendment shows as 0.90 or 1.00) and first PA obligations for DR-4956/4957.
+> **If nothing is published by 1/15:** CORAL records "FEMA notice not published; the obligation-level 75% stands as the cost-share answer" and **recommends closing the row** then; the posture watch continues on CORAL's own CALENDAR weekly FR row to ~4/20/2027 (Hamilton's six months), not on PROME's docket.
+
+No trade, threshold, gate or grade change.
