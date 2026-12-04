@@ -878,3 +878,62 @@ READ	CORAL	AGENTS/WALTER/registry/CORRECTIONS.tsv	summary	CORAL:SPAWN-9b	CORAL	2
 READ	CORAL	AGENTS/CORAL/registry/corrections_receipts.tsv	summary	CORAL:SPAWN-9b	CORAL	2026-12-02	Via scripts/corrections_boot_check.py.
 READ	CORAL	AGENTS/CORAL/NEXUS_BRIEF.md	whole	CORAL:closeout 16 conditional	CORAL	2026-12-02	Read for rewrite only when a figure, threshold, or cross-desk send or wait in it changed (WQ-719 A); not a boot read.
 ATTESTATION	CORAL	AGENTS/CORAL/CLAUDE.md	manifest-complete	CORAL:SPAWN 0-9b and write-back 11-19	CORAL	2026-12-02	Owner enumeration of the charter SPAWN PROTOCOL boot reads (0-9b) and the closeout reads it requires, made 2026-12-02 (coral-2026-12-02-evening, PROME prome-99 brief) by walking AGENTS/CORAL/CLAUDE.md. Not claimed: ad hoc research reads, sources/ and research/ files, primary-source fetches. Known gap at this session: THESIS.md was read to its head only, not whole; a declaration says what boot requires, not what one session did. Registry ingestion pending PROME transcription.
+# QUBE first declaration: 28 reader-signed rows (27 READ, 1 ATTESTATION) transcribed verbatim by PROME 2026-12-04 10:20 ET from AGENTS/QUBE/registry/READS_DECLARATION.tsv (QUBE commit fde3d07115, local at transcription, not yet on origin; QUBE's message to PROME 10:20 ET 12/04; D:L1412 item 1). Enumerated by QUBE from its boot card and BOOT 1 to 6 at charter commit faf5d57474. QUBE declares; PROME transcribes and attests nothing about completeness.
+READ	QUBE	CLAUDE.md	whole	QUBE:boot card / BOOT 1	QUBE	2026-12-04	Root rules. Under WQ-822 A a Claude Code session launched from AGENTS/QUBE/ may take it as already loaded and says so in its boot line; every other launch reads it explicitly.
+READ	QUBE	AGENTS.md	whole	QUBE:boot card / BOOT 1	QUBE	2026-12-04	Root navigation and authority surface; read explicitly in every case.
+READ	QUBE	USER.md	whole	QUBE:boot card / BOOT 1	QUBE	2026-12-04	Operator model; read explicitly in every case.
+READ	QUBE	AGENTS/QUBE/CLAUDE.md	whole	QUBE:boot card / BOOT 1	QUBE	2026-12-04	Desk charter (50,000 B ceiling). Same WQ-822 A condition as root CLAUDE.md.
+READ	QUBE	PROME/COMPLETION_SPEC.md	scoped	QUBE:boot card (runtime selection, delivery)	QUBE	2026-12-04	Already-loaded exception (WQ-822 A), runtime selection at boot, and the COMPLETION block at delivery; not read whole.
+READ	QUBE	PROME/ORCHESTRATION_PLAYBOOK.md	scoped	QUBE:boot card conditional	QUBE	2026-12-04	Runtime mechanics section only, when a messaging or spawn method is needed.
+READ	QUBE	docs/GIT_WORKTREE_PROCEDURES.md	scoped	QUBE:boot card (root Git Protocol, before pulling)	QUBE	2026-12-04	Before pulling at start; before committing and at session end at closeout. Read by named section.
+READ	QUBE	AGENTS/QUBE/STATUS.md	whole	QUBE:BOOT 1 and BOOT 3	QUBE	2026-12-04	Hot state, incl. Patterns forming (BOOT 3). Charter cap 120 lines and the root budget.
+READ	QUBE	AGENTS/QUBE/inbox/*.md	whole	QUBE:BOOT 1 and BOOT 2	QUBE	2026-12-04	Every unread packet whole; PROTOCOL.md and processed/ excluded.
+READ	QUBE	AGENTS/QUBE/inbox/WALTER/*	whole	QUBE:BOOT 2	QUBE	2026-12-04	WALTER INFO cards, each read then filed; images moved to collection/from-will/ with a manifest row.
+READ	QUBE	AGENTS/QUBE/workbook/OBSERVATIONS.tsv	scoped	QUBE:BOOT 3	QUBE	2026-12-04	Header plus the last 30 data rows.
+READ	QUBE	AGENTS/QUBE/workbook/CHART_MARKS.tsv	scoped	QUBE:BOOT 3	QUBE	2026-12-04	The file's # header (selection rule, marking test) plus every OPEN row.
+READ	QUBE	AGENTS/QUBE/workbook/RELATIONSHIPS.tsv	scoped	QUBE:BOOT 3	QUBE	2026-12-04	Header plus the latest row per measure.
+READ	QUBE	AGENTS/QUBE/collection/QUESTIONS.md	whole	QUBE:BOOT 3	QUBE	2026-12-04	25,713 B on 2026-12-04, 79% of the read budget: rotation owed before it grows much further.
+READ	QUBE	AGENTS/QUBE/collection/from-will/	summary	QUBE:BOOT 3b	QUBE	2026-12-04	Directory listing only; each new file checked against the folder's README.md manifest.
+READ	QUBE	AGENTS/QUBE/collection/from-will/README.md	grep	QUBE:BOOT 3b	QUBE	2026-12-04	Manifest lookup for each listed file (filed or not); a row appended for anything new.
+READ	QUBE	AGENTS/WALTER/registry/CORRECTIONS.tsv	summary	QUBE:BOOT 4	QUBE	2026-12-04	Via scripts/corrections_boot_check.py QUBE; on rc 1 read the named pointer.
+READ	QUBE	AGENTS/QUBE/registry/corrections_receipts.tsv	summary	QUBE:BOOT 4	QUBE	2026-12-04	Via scripts/corrections_boot_check.py QUBE.
+READ	QUBE	AGENTS/QUBE/workbook/*.tsv	summary	QUBE:BOOT 4	QUBE	2026-12-04	Via scripts/ledger_staleness.py QUBE --quiet (vintage headers only).
+READ	QUBE	PROME/registry/READS.tsv	summary	QUBE:BOOT 4	QUBE	2026-12-04	Via scripts/read_cap_check.py --agent QUBE; bounded verdict output.
+READ	QUBE	AGENTS/QUBE/workbook/PREDICTIONS.tsv	scoped	QUBE:BOOT 4	QUBE	2026-12-04	Header plus every OPEN row, Resolve_By compared with today.
+READ	QUBE	FORGE/tools/market-data/fetch.py	summary	QUBE:BOOT 5	QUBE	2026-12-04	Run as price QQQ; one quote line (price, change, as-of, volume) enters context.
+READ	QUBE	AGENTS/HENRY/STATUS.md	grep	QUBE:BOOT 6	QUBE	2026-12-04	grep -n -w 'QQQ|NDX|Nasdaq'; never edited.
+READ	QUBE	AGENTS/VULCAN/STATUS.md	grep	QUBE:BOOT 6	QUBE	2026-12-04	Same grep; never edited.
+READ	QUBE	AGENTS/VIOLET/NEXUS_BRIEF.md	whole	QUBE:BOOT 6	QUBE	2026-12-04	Volatility regime; 2,810 B on 2026-12-04.
+READ	QUBE	AGENTS/HENRY/workbook/PUBLISHED.tsv	grep	QUBE:BOOT 6	QUBE	2026-12-04	grep -n -E '^(qqq|ndx)_' rows only.
+READ	QUBE	AGENTS/TERRY/SETUPS.tsv	grep	QUBE:BOOT 6	QUBE	2026-12-04	grep -w QQQ: TERRY's open QQQ cards.
+ATTESTATION	QUBE	AGENTS/QUBE/CLAUDE.md	manifest-complete	QUBE:boot card and BOOT 1-6	QUBE	2026-12-04	Owner enumeration made 2026-12-04 10:2x ET (Claude Code, Opus 5.5, Will's window, on PROME prome-8d's request, DOCKET line 1412) by walking the SPAWNED-MODE BOOT CARD and BOOT 1-6 of AGENTS/QUBE/CLAUDE.md at charter commit faf5d57474, checked against the reads this morning's boot actually made. No boot script defines QUBE's boot, so there are no BASIS rows. Not claimed: THE PROGRAM routine (collection/scripts/routine.py, options_daily.py, gamma_flip.py runs) and closeout reads, which follow boot; on-demand reads (INSTRUMENT_VIEW.md, FACT_SHEET.md, collection/ studies, AGENTS/TERRY/history/QQQ_POSITION_HISTORY.md, never at boot); scripts' internal file reads beyond what their output prints; completeness for any other runtime's launch path.
+# KREW first declaration: 29 reader-signed rows (23 READ, 5 BASIS, 1 ATTESTATION) transcribed verbatim by PROME 2026-12-04 10:20 ET from AGENTS/KREW/registry/READS_DECLARATION.tsv (KREW commit ed48d97ef4, local at transcription, not yet on origin; KREW's message to PROME 10:20 ET 12/04; D:L1412 item 1). Enumerated by KREW from its boot card and BOOT 1 to 6 at charter commit a8b6a4d2d7, including THESIS.md (added on Will's word 12/03). KREW declares; PROME transcribes and attests nothing about completeness.
+READ	KREW	CLAUDE.md	whole	KREW:boot card (startup load)	KREW	2026-12-04	Root rules. In Claude Code launched from AGENTS/KREW the session may take it as already loaded (WQ-822 A); it is in context whole either way.
+READ	KREW	AGENTS.md	whole	KREW:boot card (startup load)	KREW	2026-12-04	Root navigation and authority surface; read explicitly every session.
+READ	KREW	USER.md	whole	KREW:boot card (startup load)	KREW	2026-12-04	Operator model; read explicitly every session.
+READ	KREW	AGENTS/KREW/CLAUDE.md	whole	KREW:boot card (startup load)	KREW	2026-12-04	Desk charter (ceiling 50,000 B); WQ-822 A as for root CLAUDE.md. Its BOOT section 1-6 is the boot list below.
+READ	KREW	PROME/COMPLETION_SPEC.md	scoped	KREW:boot card (spawned mode) and CLOSEOUT 3	KREW	2026-12-04	Spawn-brief, already-loaded exception and COMPLETION block paragraphs only; read when spawned or briefed and at delivery.
+READ	KREW	docs/GIT_WORKTREE_PROCEDURES.md	whole	KREW:boot card (root Git Protocol, before pulling) and CLOSEOUT 2	KREW	2026-12-04	29 lines; before pulling at start, before committing and session end at closeout.
+READ	KREW	AGENTS/KREW/STATUS.md	whole	KREW:BOOT-1	KREW	2026-12-04	RESUME HERE first, then whole; includes Patterns forming (BOOT-3). Charter cap 120 lines.
+READ	KREW	AGENTS/KREW/THESIS.md	whole	KREW:BOOT-1	KREW	2026-12-04	Base case, evidence ladder, odds rule; added to boot on Will's word 2026-12-03 18:54 ET.
+READ	KREW	AGENTS/KREW/INSTRUMENT_VIEW.md	whole	KREW:BOOT-1	KREW	2026-12-04	The view TERRY holds; charter limit 4,000 B.
+READ	KREW	AGENTS/KREW/inbox/*.md	whole	KREW:BOOT-2	KREW	2026-12-04	Every unread packet whole, plus PROTOCOL.md (the folder's standing note, 5 lines); processed/ excluded.
+READ	KREW	AGENTS/KREW/inbox/WALTER/*.md	whole	KREW:BOOT-2	KREW	2026-12-04	Pending WALTER cards whole; filed to processed/WALTER/ after reading; processed/ excluded.
+READ	KREW	AGENTS/KREW/workbook/OBSERVATIONS.tsv	scoped	KREW:BOOT-3	KREW	2026-12-04	Last 30 data rows only (tail); never whole.
+READ	KREW	AGENTS/KREW/workbook/CHART_MARKS.tsv	grep	KREW:BOOT-3	KREW	2026-12-04	The file's header comment lines and every OPEN row.
+READ	KREW	AGENTS/KREW/workbook/RELATIONSHIPS.tsv	scoped	KREW:BOOT-3	KREW	2026-12-04	Latest row per relationship, measure and basis, by the charter's awk command; older rows never enter context.
+READ	KREW	AGENTS/KREW/collection/QUESTIONS.md	scoped	KREW:BOOT-3	KREW	2026-12-04	The Index table at the top only; a question's definition is read when working on it, not at boot.
+READ	KREW	AGENTS/KREW/collection/from-will/	summary	KREW:BOOT-3b	KREW	2026-12-04	Directory listing only; compared with MANIFEST.tsv when something new is present.
+READ	KREW	AGENTS/KREW/collection/from-will/MANIFEST.tsv	whole	KREW:BOOT-3b conditional	KREW	2026-12-04	Read when a listed file may be new (under 1 KB at 2026-12-04).
+READ	KREW	AGENTS/WALTER/registry/CORRECTIONS.tsv	summary	KREW:BOOT-4	KREW	2026-12-04	Via scripts/corrections_boot_check.py; on rc 1 the named pointer (a BOARD card) is read whole.
+READ	KREW	AGENTS/KREW/registry/corrections_receipts.tsv	summary	KREW:BOOT-4	KREW	2026-12-04	Via scripts/corrections_boot_check.py.
+READ	KREW	AGENTS/KREW/workbook/*.tsv	summary	KREW:BOOT-4	KREW	2026-12-04	Via scripts/ledger_staleness.py --quiet (vintage headers only).
+READ	KREW	AGENTS/KREW/workbook/PREDICTIONS.tsv	grep	KREW:BOOT-4	KREW	2026-12-04	Header and OPEN rows, Resolve_By compared with today.
+READ	KREW	AGENTS/REGINALD/STATUS.md	grep	KREW:BOOT-6	KREW	2026-12-04	grep -n -w 'KRE|REG-T-01'; never edited.
+READ	KREW	AGENTS/REGINALD/STATUS.md	scoped	KREW:BOOT-6	KREW	2026-12-04	The ## NOW block (top section) only.
+BASIS	KREW	AGENTS/KREW/CLAUDE.md	boot-defining	KREW:BOOT 1-6	KREW	2026-12-04	The charter's boot card and BOOT section define the boot (routine.py runs after BOOT, not in it).
+BASIS	KREW	CLAUDE.md	boot-defining	KREW:boot card	KREW	2026-12-04	Root rules: the boot card's first read and the Git Protocol it cites.
+BASIS	KREW	scripts/corrections_boot_check.py	boot-defining	KREW:BOOT-4	KREW	2026-12-04	Boot check tool; its output enters context, not its source.
+BASIS	KREW	scripts/ledger_staleness.py	boot-defining	KREW:BOOT-4	KREW	2026-12-04	Boot check tool; its output enters context, not its source.
+BASIS	KREW	scripts/read_cap_check.py	boot-defining	KREW:BOOT-4	KREW	2026-12-04	Boot check tool; its output enters context, not its source.
+ATTESTATION	KREW	AGENTS/KREW/CLAUDE.md	manifest-complete	KREW:boot card and BOOT 1-6	KREW	2026-12-04	Owner enumeration made 2026-12-04 10:2x ET by walking the boot card and BOOT steps 1-6 of AGENTS/KREW/CLAUDE.md at commit a8b6a4d2d7 (2026-12-03 19:47 ET), checked against what the 12/04 boot actually read. Not claimed: the routine after BOOT (routine.py and its data), study and collection files read while working, conditional reads named in THE WORK (FORGE/PREDICTION_DISCIPLINE.md, MESSAGING/CROSS_SESSION_MESSAGING.md, other desks' pages before an ASK), live price pulls (vendor, no repo file), and the sizes of glob rows, which vary by session.
