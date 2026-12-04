@@ -1,10 +1,12 @@
 # BROCK catch-ups — INDEX
 
-**CURRENT:** `catchups/2026-12-03.md` (PROME prome-58 due-row wake D:L1253: CRMT rollover day READ, NOT GRADED, bidding order entered 11/30 with a Silver Point backup credit bid, auction noticed 12/2, next look 12/04 08:30 ET, KB-BRK-560 · inbox 28/28 · KB-BRK-561 to 564; no score change)
+**CURRENT:** `catchups/2026-12-04.md` (PROME prome-8d due-row wake: GATE-BRK-R2 (a) FIRED #3 on BCRED, Q4 ~55% · Monroe Q4 100%, run reset · BRK-34 TRUE · CRMT 12/3 no termination on the record · CABO re-dated 12/07 · KB-BRK-565 to 574)
+
 
 **Rule (since the 2026-10-02 split):** ONE FILE PER DAY — a later session the same day appends its own `## <time> session` section to that day's file. Each session's narrative — stamps, superseded BOTTOM LINEs, closed calendar rows, pre-grade records — goes to `catchups/YYYY-MM-DD.md`, never into STATUS. Mark the new file CURRENT here and move the previous line to *Superseded*. STATUS keeps only current state.
 
 ## Superseded catch-ups
+- `catchups/2026-12-03.md` (PROME prome-58 due-row wake D:L1253: CRMT rollover day READ, NOT GRADED, bidding order entered 11/30 with a Silver Point backup credit bid, auction noticed 12/2, next look 12/04 08:30 ET, KB-BRK-560 · inbox 28/28 · KB-BRK-561 to 564; no score change)
 - `catchups/2026-11-30.md` (PROME prome-62 evening wake: W3 (L183) GRADED NOT WITHDRAWN, 0 of 4 · BRK-32 (L716) STUCK held, Cliffwater named, next 2027-01-31, grade unchanged · CoreWeave $4.3B Meta-contract loan financing read · KB-BRK-555 to 559; no score change)
 - `catchups/2026-11-29.md` (PROME prome-e3 dark-desk catch-up on Will's 11/29 01:07 ET word: inbox 11 of 11 · W3 cannot withdraw, 2 of 4 channels final NOT REVERSED · BRK-32 worksheet, PENDING 11/30 on Cliffwater · CABO delisting clock ~12/15-12/23, KB-BRK-543 · October vehicle 8-Ks, KB-BRK-542 · Optimum L825 not happened, KB-BRK-545; no score change) · **13:42 fix-now section:** 10Y 4.94 [11/27] under the rung, no rescore · 39-name 29.16% [11/27] · BXSL/OBDC Q3 software guide NOT MET · OTIC Q3 final read (KB-BRK-547 to 551). · **22:44 Sunday-night drain:** WALTER 2/2 · W3 and BRK-32 PENDING for Mon 11/30 (W3 NOT WITHDRAWN by arithmetic) · Cliffwater N-PORT paid repurchases, no demand figure (KB-BRK-552) · OTIC nil feeder sales (KB-BRK-553) · KB-BRK-554 small items.
 - `catchups/2026-11-26.md` (PROME-launched inbox drain on Will's 11/26 11:38 ET word: 22/22 dispositioned · CRMT 8-K/A 11/25 read late: Nasdaq suspension 12/2, APA deposit and 12/3 rollover terms, KB-BRK-538 · NEXUS apartment-holder answer, KB-BRK-539 · CoreWeave 1,363 correction, KB-BRK-537 · VX-BRK-017 ORANGE; no score change).
