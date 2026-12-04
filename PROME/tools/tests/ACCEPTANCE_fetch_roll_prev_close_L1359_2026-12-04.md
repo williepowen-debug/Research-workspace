@@ -111,3 +111,29 @@ A measurement, appended; it changes no claim or instruction above. Raw output: `
 - **The feared false withhold was NOT observed:** all five energy tickers agree and publish. ⚠️ The look ran about one minute after the nominal 14:30 ET energy settlement, so it does not show whether the vendor had posted the new settles; the limit "the 14:30 to 17:00 ET window is unmeasured" is only PARTLY measured. A second read-only look later in the window (planned beside the levels-page build, after 16:30 ET) would close it.
 - **New observation, not a defect of the check: the vendor's continuous Brent ticker changed month twice in one day.** At 11:17 ET `BZ=F` carried the March price (87.90, BZH27) against February's previous close; at 14:31 ET it carries the February price (91.69 = BZG27) and February's previous close, so the two figures agree and the change (−1.34%) is published and is right for February. The check behaved as designed at both times (withheld the cross-contract change, published the one-contract change). It confirms the standing limit above: the LEVEL of the continuous ticker is the vendor's choice of month and can move between contracts within a session, about $2.9 apart today. Desks that need Brent's level use a named contract (BRENT re-keyed its rows the same day, 3694751b50).
 - The five withheld rows are the same December rolls measured at 11:23 ET; corn, wheat, silver, copper and the ten-year note are still withheld, as designed.
+
+## Live look 2 of the afternoon window, run 2026-12-04 16:57:48 ET, recorded 2026-12-04 16:58 ET (`date`) by PROME prome-8d (second context 0279db6f, desktop)
+A measurement, appended; it changes no claim or instruction above. Raw output: `PROME/reports/2026-12-04_fetch-roll-live-look-1657.json` (the same sixteen tickers and command as look 1, vendor, read-only).
+
+| Ticker | Last | Chart previous close | Quote previous close | Session | roll_check | Change |
+|---|---|---|---|---|---|---|
+| BZ=F | 91.46 | 92.94 | 92.94 | day | agree | −1.59% |
+| BZG27.NYM | 91.46 | 92.94 | 92.94 | day | agree | −1.59% |
+| BZH27.NYM | 88.62 | 90.27 | 90.27 | day | agree | −1.83% |
+| CL=F | 83.05 | 84.36 | 84.36 | day | agree | −1.55% |
+| NG=F | 3.555 | 3.659 | 3.659 | day | agree | −2.84% |
+| HO=F | 3.4561 | 3.5901 | 3.5901 | day | agree | −3.73% |
+| RB=F | 2.4589 | 2.5128 | 2.5128 | day | agree | −2.15% |
+| ZS=F | 1258.0 | 1262.0 | 1262.0 | day | agree | −0.32% |
+| 6E=F | 1.0832 | 1.0821 | 1.08215 | day | agree | +0.09% |
+| GC=F | 3814.1 | 3770.9 | — | unverified | not-run | withheld |
+| ES=F | 7294.5 | 7415.5 | — | unverified | not-run | withheld |
+| ZN=F | 105.92 | 105.64 | — | unverified | not-run | withheld |
+| ZC=F | 460.0 | 450.0 | 465.0 | day | disagree | withheld |
+| ZW=F | 583.0 | 561.5 | 589.5 | day | disagree | withheld |
+| SI=F | 46.4 | 45.93 | 46.383 | day | disagree | withheld |
+| HG=F | 5.666 | 5.618 | 5.6955 | day | disagree | withheld |
+
+- **The feared false withhold was NOT observed at the end of the window either.** About 2 hours 27 minutes after the nominal 14:30 ET energy settlement and before the 17:00 ET break, all five energy tickers and both dated Brent contracts still agree and publish: the vendor's two previous-close figures both still name the 12/03 settlement (prior bar 2026-12-03), last trades about 10 to 12 minutes old. With look 1, the limit "the 14:30 to 17:00 ET window is unmeasured" is now measured at both ends on one day. One day is one observation, not a guarantee for other days.
+- **The four December-roll rows (corn, wheat, silver, copper) are still withheld by the roll check, as designed.**
+- **Three rows are withheld by the OLDER session check, not by the roll check (roll_check `not-run`, nothing published, nothing to protect):** GC=F, ES=F and ZN=F read `session unverified: quote/chart price mismatch`. For gold (3814.10 against 3814.7) and the S&P future (7294.5 against 7295.5) the two endpoints differ by real ticks in a moving market. ⚠️ For the ten-year note the two figures are 105.921875 and 105.922: the same price, one of them rounded to three decimals. That is a false withhold of the session check on a rounding difference. It fails in the safe direction (it withholds a change, it never publishes a wrong one). NOT repaired here (the two-correction stop tripped this session: narrow, reviewed edits only); registered as DOCKET line 1451 with acceptance conditions owed before any edit.
