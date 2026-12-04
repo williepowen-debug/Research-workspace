@@ -1,0 +1,51 @@
+# KREW audit — December 3, 2026
+
+**Recommendation:** keep using KREW's instrument research, repair Q24's calendar and information timing, and narrow Q22's causal language. Keep Q21 as a promising, fragile lead; its 10% forecast is a transparent judgment rule, not a demonstrated calibrated probability. Do not discard the research because no tradeable edge has yet been established.
+
+Will requested analysis/audit of KREW's work. This follow-up reviews the new work since the [earlier instrument-desk review](../2026-12-03_1325_instrument-desk-review/README.md), concentrating on the active thesis and Q21–Q26. Snapshot: `a8b6a4d2d73f9ffd7c1a1ccc29c62f6bcfe79002`. No KREW or DEWEY proxy-input changes between that snapshot and `a7587871f4c52f8e17aa223966a84ee6e446919a`; unrelated shared commits continued. Runtime: Codex; exact model/session identity unavailable. Root and CATO startup instructions were explicitly read, not assumed to auto-load. Startup pull succeeded. No owner files edited, agents launched, or messages sent.
+
+## Findings and closure conditions
+
+### KR-A1 — Q24's month-turn filter fails on an incomplete month (medium)
+
+`AGENTS/KREW/collection/studies/2026-12-03_Q24/run.py`, `rank_end` / `cal`, determines the last two business days from the observations present in the file. The file ends December 2. Consequently it labels December 2 a month-turn exclusion although that is an ordinary day. Adding December 3–4 dates changes December 2 from excluded to included without changing its value. This is a reproducible defect, not a difference of calendar convention.
+
+The README's 19:29 correction correctly calls December 2 ordinary, but the executable and `RESULT.txt` retain the error. A run with the series ending December 3 would also exclude December 2–3, preventing the README's prospective two-day MILD trigger from appearing. Historical completed months are not affected by this particular end-of-file defect.
+
+**Owner/closure:** KREW should derive month-turn dates from the full applicable business calendar, independent of the observed data endpoint; preserve the December 2 counterexample as a regression check, and regenerate output plus current descriptions. Distinguish genuine missing observations from calendar dates. Advice only; repair not assigned or implemented by CATO.
+
+### KR-A2 — Q24 starts its forward test before the signal was available (medium)
+
+Both the question definition and `run.py` use the KRE close on the second SOFR transaction date. SOFR is published the following business day, with percentile statistics alongside it. Thus the entry close precedes observation of the completed two-day condition. This is a design error in an early-warning interpretation, rather than failure to implement the written question. Primary source: [New York Fed methodology, publication and value-date explanation](https://www.newyorkfed.org/markets/reference-rates/additional-information-about-reference-rates), particularly the SOFR averages/value-date and percentile-publication sections.
+
+Independent sensitivity: keeping the historical episodes and shifting each starting price to the next equity close leaves aggregate further-3%-fall counts unchanged: STRESS 4/6; MILD 10/17. Two MILD outcomes swap (November 5, 2018 and April 17, 2019). This is a timing diagnostic, **not** a complete publication-calendar reconstruction or an approved replacement entry convention. It neither establishes an edge nor overturns TOO FEW TO SAY. The six STRESS episodes also have **three**, not the README's stated two, negative 19-session endpoints; its listed returns themselves show the contradiction.
+
+**Owner/closure:** KREW should map observation, publication and eligible entry timestamps explicitly, use a predefined executable entry convention, rerun and reconcile the episode table and prose. Do this together with KR-A1. Retain the original results as superseded evidence. No evidence here that LIQUID's own alarm is defective; that code was outside this audit.
+
+### KR-A3 — “Beta only” exceeds what Q22 establishes (medium)
+
+`Q22/run.py` assigns “sorts by beta only” whenever its beta coefficient passes and its chosen exposure tests do not. The phrase propagates into `THESIS.md`, `INSTRUMENT_VIEW.md` and `STATUS.md`. This confuses failure to detect an additional effect with excluding the channel.
+
+Independent raw-price reconstruction reproduces the key arithmetic: flagged minus other residuals +0.06984 percentage points, Welch t +0.17465; beta slope −1.81296, t −3.75999. But that beta regression explains only **7.89%** of cross-sectional return variation. The flagged contrast's conventional 95% interval is approximately **−0.77 to +0.91 points**. Supplier classification covers only 59/167 holdings; 108 are unknown. Four holdings lack a known CIK, so a zero phrase flag does not uniformly mean a successful negative filing search. These limitations do not prove a crypto or supplier effect; they limit the exclusion claim. The confidence interval also inherits the model's cross-stock independence assumption.
+
+**Owner/closure:** KREW should say “higher-beta stocks fell more; these flags detected no additional exposure effect” and propagate that narrower conclusion to its active summaries. Q22 cannot identify what caused the sector-wide decline. The older comparison dates use current holdings/flags; the owner discloses that survivorship limit, which should remain visible. No new data program is required to correct the present claim.
+
+## What passed, and what remains promising
+
+**Current probability arithmetic passes at published precision.** Independent reconstruction gives the 19-session anchors 50.040%, 8.251%, 66.756% for the stated $65/$60/$68.32 lines, respectively. Volatility-matched checks are 47.964%, 7.020%, 61.897%. The exact Q21 holdout odds ratio is 3.941 rather than the rounded-input 4.00; raising it to 0.125 gives 1.187 and an adjusted $60 probability of 9.645%. Both round to the published 10%. This minor intermediate rounding is not a material defect. These are calculations on the saved December 3 settled close, not live quotes.
+
+**Q21 is the strongest new lead, with limited support for transfer to KRE.** Independent ZIP parsing and episode selection reproduce 9/54 test hits and 3/30 holdout hits, 12/84 pooled. The pooled difference is +9.978 points and the owner's null-binomial z calculation is 4.504. The holdout difference is +7.258 points; z is 2.434, not 3. Its three hits are August 11, 1998; February 28, 2020; March 9, 2023. The original preregistration is committed at `82b4fc1f0d` (17:54:59); the newer significance/weighting policy was adopted after the result, as THESIS discloses. Applying the adopted pooled rule is internally consistent; imposing a holdout-only threshold would be a new policy decision.
+
+The z calculation is not proof that overlapping base days or separate episodes are statistically independent. The base includes the selected situations, and repeated historical experimentation also limits the interpretation of a nominal significance level. The post-result shrinkage weights have not demonstrated calibration out of sample. These limits apply to the strength of inference, not the reproduced count.
+
+**Useful next investigation:** test whether drawdown adds information beyond volatility, using a fixed design and actual KRE relevance before increasing reliance on the proxy adjustment. A CATO post-hoc diagnostic matches each episode to all days in its period within ±25% of that episode's realized volatility. The holdout comparison becomes 10.0% observed versus 4.273% matched expected, rather than 2.742% unconditional; the excess survives but shrinks to 5.727 points. Pooled excess similarly shrinks from 9.978 to 7.545 points. This is encouraging enough to investigate, not a new validated result or replacement probability. It does not control for regime or supply independent observations. Owner KREW; proposal only, no new study assigned.
+
+**Research discipline is improving.** Q22 declares which intraday observations were already seen; flags and definition have separate prior commits. Q23–Q26 preserve negative or insufficient-sample conclusions instead of forcing every question into a signal. The adopted standard removes Q3's odds weight. One old STATUS sentence still calls Q3 “the one tilt down” before the newer regrade; remove this stale sentence in the next owner reconciliation. The earlier Q11 comparator-overlap finding remains in the prior report; it was not independently re-audited here.
+
+## Verification and limits
+
+[checks.py](checks.py) reads saved inputs without importing or executing owner scripts, fetching prices, or writing owner files. [results.txt](results.txt) records independent Q21, Q22, anchor and Q24 computations and SHA256 input fingerprints. Run from the Git root with `.venv/bin/python AGENTS/CATO/runs/2026-12-03_1949_krew-audit/checks.py`. Code and definitions for Q23/Q25/Q26 were inspected; their full outputs were not independently recomputed. This is not certification of every KREW study, data source, filing classifier, or downstream TERRY construction. Original source truth beyond the saved data was not re-downloaded; the funding publication convention was independently checked against the New York Fed.
+
+The audit is delivered; KR-A1–3 are open owner recommendations, not repairs performed. Sufficient evidence exists to stop: repair Q24, narrow Q22, retain the useful evidence and pursue a bounded Q21 robustness question if selected. CATO awaits Will; no automatic follow-up, owner launch or send. Earlier overnight-return and basket-composition proposals remain available in the prior report.
+
+Delivery checks: all intended inputs verified readable. Weekday check passed on `PROME/DOCKET.tsv`, `PROME/GATES.tsv`, `PROME/WILL_QUEUE.md`, CATO `CONTINUITY.md`, `TASK_INDEX.md` and this report. Read-cap check passed on CATO `AGENTS.md`, `CHARTER.md`, `CONTINUITY.md` and root `CLAUDE.md`, `USER.md`, `AGENTS.md`. Orphan advisory clean; shared index empty; whitespace check passed. No STATUS, ledger, auto-memory or canonical numeric correction was authored, so conditional ledger, memory and consumer checks do not apply. Findings leave owner canonical figures unchanged.

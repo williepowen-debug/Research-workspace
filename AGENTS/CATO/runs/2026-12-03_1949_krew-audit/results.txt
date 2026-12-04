@@ -1,0 +1,41 @@
+ODDS: frozen 2026-12-03 close, 19 sessions
+65 n 3733 anchor 0.5004018215912135 volmatched 0.4796355841371919
+60 n 3733 anchor 0.08250736672917225 volmatched 0.07020364415862808
+68.32 n 3733 anchor 0.66755960353603 volmatched 0.6189710610932476
+
+Q21: independent ZIP parse and episode construction
+TEST episodes 54 hits 9 base n 16785 base 0.0516532618409294 gap 0.11501340482573726 null-binomial z 3.818676661516894 exact one-sided p 0.001677951755935858
+  POST-HOC diagnostic: per-episode RV-matched expected rate 0.0807971849515586 observed 0.16666666666666666 gap 0.08586948171510805
+HOLDOUT episodes 30 hits 3 base n 9191 base 0.027418126428027417 gap 0.07258187357197259 null-binomial z 2.434483463973675 exact one-sided p 0.048266765750799044
+  POST-HOC diagnostic: per-episode RV-matched expected rate 0.04272924421803184 observed 0.1 gap 0.05727075578196816
+  holdout hit dates ['1998-08-11', '2020-02-28', '2023-03-09']
+  odds ratio 3.941358024691359 multiplier 1.1870137121874627 adjusted probability 0.09644916419866435
+ALL episodes 84 hits 12 base n 25976 base 0.04307822605481983 gap 0.09977891680232301 null-binomial z 4.5041340173605855 exact one-sided p 0.00025595359219816714
+  POST-HOC diagnostic: per-episode RV-matched expected rate 0.0674055023923579 observed 0.14285714285714285 gap 0.07545164046478495
+
+Q22: independently reconstruct latest cross-section from raw saved prices
+flag n 18 149 difference pp 0.0698416454190162 Welch t 0.17464555218962835 95% CI (np.float64(-0.7717737660758601), np.float64(0.9114570569138924))
+beta slope -1.8129639771986863 t -3.7599910314034295 R-squared 0.07891999155339613
+unknown CIK 4
+supplier classes {'UNCLASSIFIED': 108, 'FIS': 24, 'Fiserv': 21, 'Jack Henry': 11, 'OTHER': 3}
+max absolute beta discrepancy vs rounded owner CSV 4.962785709827777e-05
+
+Q24: reproduce calendar problem and isolate publication-lag sensitivity
+latest spread {Timestamp('2026-11-30 00:00:00'): 19.99999999999997, Timestamp('2026-12-01 00:00:00'): 18.999999999999993, Timestamp('2026-12-02 00:00:00'): 17.000000000000036} calendar exclusions {Timestamp('2026-11-30 00:00:00'): True, Timestamp('2026-12-01 00:00:00'): True, Timestamp('2026-12-02 00:00:00'): True}
+December 2 excluded before/after appending dates: True False
+30 bp complete 6 original 3% hits 4 next equity-close sensitivity 4 of 6
+original negative 19-session endpoints 3
+15 bp complete 17 original 3% hits 10 next equity-close sensitivity 10 of 17
+original negative 19-session endpoints 7
+  changed hit 2018-11-05 original -0.0192973123502993 shifted -0.04810996207932938
+  changed hit 2019-04-17 original -0.03857348921397108 shifted -0.026529083623675898
+
+INPUT SHA256
+b9d36d571e968d71f7b03207e7fed6398554f953719b8c1bf3ee3ad8d00e7520 AGENTS/DEWEY/research/2026-12-03_bank-portfolio-long-history/ind49d.zip
+965b7253c3daf27483e0e1a07521e26efc245f5b812892283af9bfb81252715f AGENTS/KREW/collection/prices/KRE.csv
+de99388be352335ffd1bb61f449909adaaee1e2f9d3416d8dab3a8a855bab935 AGENTS/KREW/collection/studies/2026-12-03_Q22/cross_section_2026-12-03.csv
+05336306e5d4b86d512c1b8e9ea4d1222cad259633a88fe64b0a13718d37dab5 AGENTS/KREW/collection/studies/2026-12-03_Q22/flags.csv
+c80873230d8a0494e92cbd94bf5537105264bc1002cdcaf65478edc740f9a1a7 AGENTS/KREW/collection/studies/2026-12-03_Q22/source/yahoo_daily.csv
+7e00dee924a8e5cc956302ca5aaf802a40341251a248a95d4860960df22e3292 AGENTS/KREW/collection/studies/2026-12-03_Q24/source/fred_IOER.csv
+e83341893c03d949dda79ed4b50626ac501fa61a8a2bcbf3c3ce42d1254c0cb7 AGENTS/KREW/collection/studies/2026-12-03_Q24/source/fred_IORB.csv
+8f22b32a002014730985ad49ab1f68cf78874b0c1635b1a47723f065edf20bef AGENTS/KREW/collection/studies/2026-12-03_Q24/source/fred_SOFR99.csv

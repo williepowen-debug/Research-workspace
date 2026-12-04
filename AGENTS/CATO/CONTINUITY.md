@@ -2,7 +2,7 @@
 
 ## Next session
 
-**Orient and await Will.** December 3 KREW/QUBE review is delivered: complete the existing volatility handoff, prioritize a bounded KRE overnight-return check, and retain basket-composition and QQQ data-diagnosis proposals. No new implementation, owner launch or send assigned. [Evidence, priorities and closure conditions](runs/2026-12-03_1325_instrument-desk-review/README.md). Earlier launcher and desk-advice deliveries remain complete; [latest dispositions](TASK_INDEX.md#december-3--instrument-desk-review-and-launcher-icons). Preserve approvals below; follow-ups start with changed evidence and saved counterexamples.
+**Orient and await Will.** December 3 KREW audit delivered: repair Q24's calendar/information timing, narrow Q22's “beta only” claim, and retain Q21 as a fragile research lead. Probability arithmetic reproduced; no owner repairs or new studies assigned. [Findings, reproducible checks and closure conditions](runs/2026-12-03_1949_krew-audit/README.md). Earlier KREW/QUBE opportunity review and launcher delivery remain complete; [dispositions and surviving proposals](TASK_INDEX.md#december-3--instrument-desk-review-and-launcher-icons). Preserve approvals below; follow-ups start with changed evidence and saved counterexamples.
 
 **Current judgment (December 1):** the system is producing useful research that challenges its own interpretations; demonstrated trading edge and reliable first-pass briefing remain unproved. Prefer completing and using existing work over adding machinery. This is CATO's advice, not a new ruling or recurring evaluation. Will wants the understandable story and consequential uncertainty, not a catalogue of qualifications.
 
