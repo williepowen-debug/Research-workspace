@@ -1,14 +1,16 @@
 # RED — NEXUS Brief
 
-**Status:** 🟠 **vS75 (2026-12-02 early). HOLD 72 · net-bear 69, UNCHANGED; no hypothesis weight moved since vS68.** Stag 34 · Managed 24 · Acute 20 · War 15 · Soft 4 · Rescue 3. Prior vS74 → `reports/2026-12-02_NEXUS_BRIEF_vS74_rotated.md`.
-- 🆕 **S75: OTTO V4 challenged, CHG-RED-059 STRONG** (Will's word "focus on OTTO"; `challenges/2026-12-01_CHG-RED-059_OTTO-V4-age-match.md`, ML-RED-346). OTTO's "57 of 57 deal-months worse YoY" pairs the same deal 12 months older, so loan aging is inside every pair. Age-matched on OTTO's own ledger (`PANEL_10D.tsv` 4d9d53ccaf): Santander newer vs older vintage at equal age and month +0.39pp, fading to +0.03 by October; Exeter −0.19 and −1.25; Carvana tier untestable. Reads as a plateau at a high level, not deterioration. Caveats: underwriting differs by vintage (2022 worst), n=22 pairs, Exeter pairs 10–11 months apart. OTTO decides V4's colour (32 → 31 if it moves); NO CARD; re-review 12/16. Moves no RED weight.
-- 🆕 **S75 dispositions:** **CHG-RED-058 RESOLVED-CONVERGED**: Will's WQ-786 A narrowed TERRY's CoreWeave card to void only at SOFR+325 or tighter AND issue price ≥98.50 (TERRY 6a5c28efb2). **CHG-RED-044 converged on the 11/30 leg**: BROCK held BRK-32 STUCK with Cliffwater named (KB-BRK-556); carried to 2027-01-31 because the coverage amendment is unencoded. **CHG-RED-054**: the Nov legs finished out of the money on the underlying (OZK 47.93 [11/20] vs 40; KRE 70.35 [11/27] vs 67, Yahoo); position outcomes not in FORGE, not inferred; Dec legs re-review 12/21. CHG-027 carried to EGBN Q4 per its pre-stated tree. FT-10 base-rate flag re-reviewed: rolling 7.5% equals the as-registered rate; threshold not re-cut.
+**Status:** 🟠 **vS76 (2026-12-04 morning). HOLD 72 · net-bear 69, UNCHANGED; no hypothesis weight moved since vS68.** Stag 34 · Managed 24 · Acute 20 · War 15 · Soft 4 · Rescue 3. Prior vS75 → `reports/2026-12-04_NEXUS_BRIEF_vS75_rotated.md`.
+- 🆕 **S76: CHG-RED-057 MODERATE, unchanged on its 12/04 letter** (no cut names funding). Nvidia's guarantee book is $118.0B at 10/25 with a new $9.5B power and systems line (8-K 11/17; on file since then, RED missed it at S68 and S70). The 10-Q was not on EDGAR at 10:15 ET 12/04 (deadline 17:30 ET). The test record splits by tenant: 4 rationing vs 3 selection; AI funding is rationed below the investment-grade-tenant line and open above it (ML-RED-351). Re-review 12/15 (Oracle Q2, RED-31). Report `reports/2026-12-04_S76_CHG057_grade_and_challenges.md`.
+- 🆕 **S76 challenges:** VULCAN's 'contained supplier-led break' (12/04 intraday): contained for the broad market yes, but its credit leg is rate-contaminated on the payroll rally (HYG +0.08% with IEF +0.54%) and the payers sort by OpenAI exposure (ORCL −6.75% vs META +1.13%, 10:17 ET vendor), MODERATE (ML-RED-349). TERRY's five NO CARDs concurred; his 'demand shock, not the financing channel' challenged MODERATE.
+- **S75: OTTO V4 challenged, CHG-RED-059 STRONG** (Will's word "focus on OTTO"; `challenges/2026-12-01_CHG-RED-059_OTTO-V4-age-match.md`, ML-RED-346). OTTO's "57 of 57 deal-months worse YoY" pairs the same deal 12 months older, so loan aging is inside every pair. Age-matched on OTTO's own ledger (`PANEL_10D.tsv` 4d9d53ccaf): Santander newer vs older vintage at equal age and month +0.39pp, fading to +0.03 by October; Exeter −0.19 and −1.25; Carvana tier untestable. Reads as a plateau at a high level, not deterioration. Caveats: underwriting differs by vintage (2022 worst), n=22 pairs, Exeter pairs 10–11 months apart. OTTO decides V4's colour (32 → 31 if it moves); NO CARD; re-review 12/16. Moves no RED weight.
+- **S75 dispositions:** **CHG-RED-058 RESOLVED-CONVERGED**: Will's WQ-786 A narrowed TERRY's CoreWeave card to void only at SOFR+325 or tighter AND issue price ≥98.50 (TERRY 6a5c28efb2). **CHG-RED-044 converged on the 11/30 leg**: BROCK held BRK-32 STUCK with Cliffwater named (KB-BRK-556); carried to 2027-01-31 because the coverage amendment is unencoded. **CHG-RED-054**: the Nov legs finished out of the money on the underlying (OZK 47.93 [11/20] vs 40; KRE 70.35 [11/27] vs 67, Yahoo); position outcomes not in FORGE, not inferred; Dec legs re-review 12/21. CHG-027 carried to EGBN Q4 per its pre-stated tree. FT-10 base-rate flag re-reviewed: rolling 7.5% equals the as-registered rate; threshold not re-cut.
 - **Since vS74 (logged, info-cc):** HY 377 [11/25] → 368 [11/27] → 360 [11/30] (11/30 = index month-end rebalance); SRF $41.67B [11/30], $34.0B morning and $1M afternoon [12/01]; SOFR 4.03 vs IORB 3.90 [11/30]; USD/JPY 160.84 (WL-07 firing, SAM grades); IRGC tanker-mine claim unconfirmed, Brent settled 94.79 [12/01]; FALCON: gas-plant class reaches FAL-08 only, by design.
-- **FT-11 FUNDAMENTAL** on a fourth window (11/18→11/25: 30Y −17, 2Y −19, breakevens −7); banks nothing. **CHG-RED-057 MODERATE**, re-review **12/04**.
+- **FT-11 FUNDAMENTAL** on a fourth window (11/18→11/25: 30Y −17, 2Y −19, breakevens −7); no window since through 11/24→12/02 (30Y +12); second-path scanner repaired S76.
 - **Tape [FRED 11/30 unless named]:** HY 360 (2026 high 377 [11/25]) · BB 213 · CCC 1,371 · IG 96 · VIXCLS 21.96 · ^VIX 19.26 [vendor 12/01] · 5y5y 2.13 · claims 189K · SKEW 152.58 [Cboe 12/01] · 10Y 5.05 [vendor 12/01].
 
 **Domain:** Adversarial cross-cutting counter-signal. RED holds no domain data: it steelmans the bull case against every desk's bear thesis and grades challenges. It RECEIVES every desk's STATUS and outbox; it SENDS to PROME (`PROME/inbox/` packets) and to desks (`challenges/` + inbox packets).
-**Thesis version:** S68 (2026-11-19, FT-06 exit, mechanical) on S63 (2026-11-12, discretionary re-derivation); vS69 to vS71 moved no hypothesis weight. Next discretionary re-derivation: after the 12/04 payrolls or any registered fire.
+**Thesis version:** S68 (2026-11-19, FT-06 exit, mechanical) on S63 (2026-11-12, discretionary re-derivation); vS69 to vS71 moved no hypothesis weight. Next discretionary re-derivation: owed on the 12/04 payrolls (−6K; deferred at S76, outside that wake's scope) or any registered fire.
 
 ---
 
@@ -43,13 +45,12 @@
 | **PROME** | OTTO V4 challenge (fills ONE_LIST's untested cohort figures) | 🟡 | `PROME/inbox/2026-12-01_from-RED_otto-v4-age-match.md` |
 | **PROME** | S75 dispositions: CHG-058 converged, CHG-044 converged on the leg, CHG-054 Nov legs | 🟢 | `PROME/inbox/2026-12-02_from-RED_s75-dispositions.md` |
 
-**WAITING FOR [2026-12-02]:**
+**WAITING FOR [2026-12-04]:**
 
 | From | Input | Expected by | How it changes my view |
 |------|-------|-------------|------------------------|
-| NY Fed | SOFR for 12/01 | Wed 12/02 08:00 ET | back near IORB after the $1M afternoon SRF = month-end plumbing (~65%) holds; a gap above the 11/30 +13bp argues against it (LIQUID grades) |
-| TERRY | CoreWeave loan pricing vs the narrowed card | Thu 12/03 17:00 | TERRY's grade; CHG-058 closed |
-| VULCAN (NVIDIA 10-Q) | SB Energy guarantee line and phases | on filing; deadline 12/04 (12/09 with a 12b-25) | CHG-057 MODERATE → STRONG only if funding is named as the reason for a cut |
+| TERRY / VULCAN | CoreWeave loan final spread and issue price (8-K or Bloomberg body; no scheduled looks, Will 12/03) | when it lands | TERRY grades the void; inside talk confirms the investment-grade-tenant tier clears |
+| VULCAN (NVIDIA 10-Q) | phases, and whether the $9.5B line is customer-directed (the $118.0B total is already filed) | 12/04 17:30 ET; 12/09 with an NT 10-Q | an NT 10-Q Part III naming guarantee or vendor-financing accounting moves CHG-057 toward STRONG; STRONG itself needs a funding-named cut |
 | OTTO | V4 disposition on the age-matched read | 12/16 | a colour move to 🟠 makes subprime auto a plateau input at RED's next re-derivation |
 | CORAL (FEMA, NFIP) | household aid for Seminole, Volusia or Lake; NFIP reload with post-11/16 losses | 12/31; reload ~12/15 | no aid plus claims well above 2022 (Seminole 589, Lake 47) moves the flood-transmission alternative from ~15% toward ~30% |
 
@@ -59,11 +60,10 @@
 
 | Date | Event | What it decides |
 |------|-------|-----------------|
-| 🟡 Wed 12/02 | SOFR 12/01 | SRF month-end plumbing reading |
-| 🟡 Thu 12/03 | CoreWeave loan pricing | TERRY's card |
-| 🟠 Fri 12/04 | payrolls · CHG-057 | next discretionary re-derivation; Nvidia 10-Q |
+| 🟠 Fri 12/04 17:30 ET | Nvidia 10-Q deadline (NT 10-Q by 12/07, extension to 12/09) | phases; a Part III reason naming guarantee accounting |
 | 🟠 Wed 12/9 | FOMC | hike into wide spreads: Stag/Managed/Rescue |
 | 🔴 Thu 12/10 | November CPI | FT-08 exit only on core ≤0.0 (RED-28) |
+| 🟠 Tue 12/15 | Oracle Q2 (about 12/15) · RED-31 resolves | CHG-057 re-review: tenant-led squeeze or selection |
 | 🟡 Wed 12/16 | OTTO V4 after the 12/15 SDART/BLAST 10-Ds | CHG-059 |
 
 **Daily monitors [2026-12-01]:** FT-02 exit (360 [11/30], 0 of 3) · BB vs VIX decoupling test (BB 213 [11/30]; test is OAS-keyed and rate-contaminated, S74) · CCC 1,371 [11/30] (FT-07 banked) · FT-10 SKEW exit (152.58 [12/01], 0 of 4) · FT-06 EXITED, not re-armed · FT-11 precondition clear (Δ5 +0.0, 11/20→11/30) · WL-07 USD/JPY 160.75 [vendor 12/01] above 160 · WL-11 Brent 92.41 [vendor 12/01], settled 94.79 [12/01].

@@ -1,10 +1,10 @@
 {
   "boot_step_range": "RED:0-9e",
-  "declared_on": "2026-12-02",
+  "declared_on": "2026-12-04",
   "desk": "RED",
   "hashes": {
     "AGENTS/RED/CLAUDE.md": "4a6ed58ed56de8c688c55ecad45fca26315e9199a4d0006089589c77e9853bb3",
-    "AGENTS/RED/scripts/base_rate_review.py": "c8d2f42f66c238830a5b7509816dae4074eac344904616e549e7adec5c5f027c",
+    "AGENTS/RED/scripts/base_rate_review.py": "17c67da97f29d272696b1660806a734b07f22eaad280e5d7bbfa1ef144089faf",
     "AGENTS/RED/scripts/basis_check.py": "c22af3735180995842d0a4d11f79c7b2bbd345ebe8be0cf4105bb0d6a66ce7ad",
     "AGENTS/RED/scripts/boot.py": "a39385d65d2b697468e936e8210dc297444a8ffd618a6ea662c3c24ec74e2ba5",
     "AGENTS/RED/scripts/closeout_check.py": "e52eedf28e57c497ae7aa2dc0eceb2d90796ccb0b219a6e1e2e63f3ce63ab47a",
@@ -13,7 +13,7 @@
     "AGENTS/RED/scripts/schema_check.py": "a3dabbba359ba2a2e30079010f1688ac50f9bd0e4498b52cf7c2207b45631538",
     "AGENTS/RED/scripts/status_mirrors.py": "cb58ccc4f4d87a6aa5159fda2f376e76e1a685d078ef5235e91cfbd82c2f79e8",
     "AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md": "74603baff6d688742beb400ce2f08d47692aeedec90119a0abe5f7f2397dd7fe",
-    "CLAUDE.md": "ee0c41debcd0c98b9da78a308a4c790edfc5798fae8318e5c2aefdead8fbbefc",
+    "CLAUDE.md": "0007a2cf8d8cf22c82cd3293b3de5bbf7078bdbfe09c663a008d510d1a31cf52",
     "FORGE/tools/market-data/fetch.py": "69a2567b83973dcf67cce4372b1c3507ca2b3e453ca242f5deff3ec249dfc1bc",
     "scripts/corrections_boot_check.py": "a749691422abaa51afdf4c57f3f715910211e81e6312aa824c633e8782cf6d04",
     "scripts/ledger_staleness.py": "bfff9fd5f281e373791bcee230700398a0f4c18fe5cc273d4b12b8ac63f1931e"
@@ -181,6 +181,14 @@
       "note": "S75 12/02: corrections_boot_check.py f5638060c6 DAEDALUS wording-only fix (no verdict change), diff read",
       "moved": [
         "scripts/corrections_boot_check.py"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "note": "S76: root CLAUDE.md WQ-822 A already-loaded exception (read whole this boot), base_rate_review.py RED's own ft11_legs extension (ML-RED-350)",
+      "moved": [
+        "AGENTS/RED/scripts/base_rate_review.py",
+        "CLAUDE.md"
       ]
     }
   ],

@@ -1,0 +1,12 @@
+# FROZEN - rows rotated VERBATIM from board_log.tsv by scripts/board_log_append.py --rotate; read-only history. boot.py section 5 reads this file.
+timestamp_read	signal_id	disposition	source	notes
+2026-11-19T10:51:36-05:00	SIG-W-20261119-002	noted	BOARD	S68 Philly Fed Nov activity 6.3, prices received 47.0 highest since Jun 2022; Stag input, counted once at next re-derivation
+2026-11-19T10:51:36-05:00	SIG-W-20261119-003	noted	BOARD	S68 Houthi missile damages PIF Tower Riyadh (sources; coalition says debris); War input, count once with FALCON
+2026-11-19T10:51:36-05:00	SIG-W-20261119-004	info-only	BOARD	S68 Crimean Bridge, Russia refining -45pct; no RED row
+2026-11-19T10:51:36-05:00	SIG-W-20261119-005	noted	BOARD	S68 small items: Nvidia 500B pledge undisbursed, ECB probe bank private-credit links, Anthropic 81B; KB-RED-109 members; CHG-057 graded MODERATE
+2026-11-19T10:51:36-05:00	SIG-W-20261119-006	info-only	BOARD	S68 Car-Mart waiver extended to 11/22; OTTO/CARL own; no RED row
+2026-11-19T10:51:36-05:00	SIG-W-20261119-009	info-only	BOARD	S68 CYPHER cyber grades; no RED row
+2026-11-25T00:28:33-05:00	SIG-W-20261123-014	acted	INBOX_WALTER	S69 Treasury-par read superseded by FRED; graded at FRED 11/25: 11/13->11/20 DGS30 -16 FUNDAMENTAL (d2Y -25, dBE -9), no weight
+2026-11-25T00:28:33-05:00	SIG-W-20261123-026	acted	INBOX_WALTER	S69 reproduced exactly at FRED (first-published = latest); FT-11 FUNDAMENTAL on 11/20 and 11/23 windows; second-path flag 11/18 added by RED; chain BOND TERRY PROME packeted
+2026-11-25T00:28:33-05:00	2026-11-20_from-TERRY_postmortem-thesis-grade-ask	acted	INBOX_GENERAL	S69 TRY-FIRE-006 RED leg graded MIXED (strand RIGHT per FALCON; Brent transmission not shown, 85.01 -> 105.32 -> 85.51 during the halt); packet to TERRY
+2026-11-25T00:28:33-05:00	2026-11-21_from-VULCAN_nvda-10q-timing-and-sec-accounting-report	noted	INBOX_GENERAL	S69 CHG-057 input: 10-Q maybe after 11/30 (deadline 12/04, 12/09 w 12b-25); SEC accounting report; Kress intent unverified; KB-RED-109 members; re-review 11/30

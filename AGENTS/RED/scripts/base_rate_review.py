@@ -204,9 +204,10 @@ def ft11_delta5(vals_pct: list[float]) -> list[float]:
 
 
 FT11_LEGS = ("DGS30", "DGS5", "T10YIE", "DGS2")
+FT11_FLY = ("DGS20", "DGS10")  # leg (iv) 10s20s30s butterfly, v1.1 (S76)
 
 
-def ft11_legs(limit: int = 30) -> dict:
+def ft11_legs(limit: int = 30, end: str | None = None) -> dict:
     """The three FT-11 classification legs over the SAME 5-session window as the
     precondition, from FRED officials, in exact decimal bp (S53 2026-10-15).
 
@@ -228,15 +229,27 @@ def ft11_legs(limit: int = 30) -> dict:
     NO-VERDICT. Branches disjoint (verified 0 of 80 at registration). A FLOW verdict
     moves NO hypothesis weight (instrument finding). Letter governs; this prints it.
     Returns a dict; the printing is in main(). Fails loudly on a missing series.
+
+    v1.1 LEG (iv) AND THE SECOND PATH (S76 2026-12-04, ML-RED-336 repair): the letter
+    gained a route on 2026-09-10 and this instrument did not, so five qualifying windows
+    went unrecorded until a manual scan on 11/25. Leg (iv) = Delta5(2*DGS20 - DGS10 -
+    DGS30) <= -4bp, NON-STRICT (registry (A)). It is a FLOW-ALTERNATIVE route only when
+    legs (i)-(iii) return NO-VERDICT; with FUNDAMENTAL it is the descriptive flag
+    leg-iv-cofire (precedence, S58). The SECOND PRECONDITION PATH (registry (C)) wakes
+    the classifier on leg (iv) with NO 30Y rally (precondition not met). 'branch' keeps
+    its legs (i)-(iii) meaning unchanged; 'branch_v11' adds the leg-(iv) routing.
+    `end` (YYYY-MM-DD) selects a past window for checks; default = latest.
     """
     series = {}
-    for sid in FT11_LEGS:
+    for sid in FT11_LEGS + FT11_FLY:
         obs = fetch.fred_fetch(sid, limit=limit)
         series[sid] = {o["date"]: Decimal(str(o["value"])) for o in obs
                        if o.get("value") not in (None, "", ".")}
     common = sorted(set.intersection(*(set(v) for v in series.values())))
+    if end is not None:
+        common = [d for d in common if d <= end]
     if len(common) < 6:
-        raise RuntimeError(f"FT-11 legs: only {len(common)} common sessions across {FT11_LEGS}")
+        raise RuntimeError(f"FT-11 legs: only {len(common)} common sessions across {FT11_LEGS + FT11_FLY}")
     end, start = common[-1], common[-6]
     bp = lambda sid: (series[sid][end] - series[sid][start]) * 100
     d30, d5, dbe, d2 = bp("DGS30"), bp("DGS5"), bp("T10YIE"), bp("DGS2")
@@ -247,8 +260,18 @@ def ft11_legs(limit: int = 30) -> dict:
         branch = "FUNDAMENTAL"
     else:
         branch = "NO-VERDICT"
+    dfly = 2 * bp("DGS20") - bp("DGS10") - bp("DGS30")
+    precondition = d30 <= Decimal("-10.2")
+    leg_iv = dfly <= -4
+    if branch == "NO-VERDICT" and leg_iv:
+        branch_v11 = "FLOW (leg iv route)"
+    elif branch == "FUNDAMENTAL" and leg_iv:
+        branch_v11 = "FUNDAMENTAL, flag leg-iv-cofire"
+    else:
+        branch_v11 = branch
     return {"start": start, "end": end, "d30": d30, "dcurve": dcurve, "dbe": dbe, "d2": d2,
-            "branch": branch, "precondition": d30 <= Decimal("-10.2")}
+            "branch": branch, "precondition": precondition, "dfly": dfly, "leg_iv": leg_iv,
+            "second_path": leg_iv and not precondition, "branch_v11": branch_v11}
 
 
 def parse_recorded_rate(cell: str) -> float | None:
@@ -341,6 +364,10 @@ def main() -> int:
                       f"state both dates): d(30Y)={L['d30']:+.1f}bp  d(30Y-5Y)={L['dcurve']:+.1f}bp  "
                       f"dBE10={L['dbe']:+.1f}bp  d2Y={L['d2']:+.1f}bp  => branch if fired: {L['branch']}"
                       f"{'' if L['precondition'] else '  (precondition NOT met on this window; letter unchanged)'}")
+                print(f"{'':<10} leg (iv) fly 2*DGS20-DGS10-DGS30 d={L['dfly']:+.1f}bp "
+                      f"(<=-4 non-strict: {'MET' if L['leg_iv'] else 'no'})  => v1.1 branch if fired: "
+                      f"{L['branch_v11']}  | SECOND PATH (fly<=-4, no 30Y rally): "
+                      f"{'⚠️ MET - record it (no weight)' if L['second_path'] else 'no'}")
             except Exception as e:  # noqa: BLE001 — print, never hide: the legs are advisory here
                 print(f"{'':<10} legs: UNAVAILABLE ({e})")
             continue

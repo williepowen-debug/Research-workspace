@@ -1,15 +1,5 @@
 # ROTATED FOUR TIMES - boot-read surface (boot 1.5 / 5.5), kept in the two-state regime. ARCHIVES, all FROZEN, all the place to grep when asking 'has RED already seen this?': rows before 2026-09-06 -> archive/board_log_pre-2026-09-06.tsv; rows 2026-09-06..2026-09-09 -> archive/board_log_pre-2026-09-10.tsv; rows 2026-09-10..2026-09-14 -> archive/board_log_pre-2026-09-14.tsv (rotated 2026-09-18 S46). rows 2026-09-15..2026-09-24 -> archive/board_log_pre-2026-09-25.tsv (rotated 2026-10-01 S49 closeout, at 82pct of budget - rotate-tier, before a breach this time; the pre-append gate is still unbuilt). ⚠️ S46 BREACHED THIS FILE A THIRD TIME, at 33,522 B = 103.0pct of the 32,550 B BUDGET, on a 19-row L0-drain append - and it did so having READ THIS BANNER at boot. S44 predicted the breach in writing; S45 breached anyway and installed the two-state rule as the remedy; S46 read the rule and breached anyway. 🔑 THE REMEDY FAILED FOR A NAMEABLE REASON: the two-state rule tells you what to do AFTER you measure, and NOTHING FORCES A MEASUREMENT BEFORE THE APPEND. A rule that only binds at the moment you happen to look is not a control (ML-RED-246, ML-RED-257). THE FIX IS A PRE-APPEND SIZE GATE IN THE WRITE PATH, not a shorter-rows resolution and not a fourth banner. Root CLAUDE.md Data Hygiene; BLUEPRINTS/READ_CAP.md rule 5 (rotate at >=75pct of budget, stop at <70pct).
 timestamp_read	signal_id	disposition	source	notes
-2026-11-19T10:51:36-05:00	SIG-W-20261119-002	noted	BOARD	S68 Philly Fed Nov activity 6.3, prices received 47.0 highest since Jun 2022; Stag input, counted once at next re-derivation
-2026-11-19T10:51:36-05:00	SIG-W-20261119-003	noted	BOARD	S68 Houthi missile damages PIF Tower Riyadh (sources; coalition says debris); War input, count once with FALCON
-2026-11-19T10:51:36-05:00	SIG-W-20261119-004	info-only	BOARD	S68 Crimean Bridge, Russia refining -45pct; no RED row
-2026-11-19T10:51:36-05:00	SIG-W-20261119-005	noted	BOARD	S68 small items: Nvidia 500B pledge undisbursed, ECB probe bank private-credit links, Anthropic 81B; KB-RED-109 members; CHG-057 graded MODERATE
-2026-11-19T10:51:36-05:00	SIG-W-20261119-006	info-only	BOARD	S68 Car-Mart waiver extended to 11/22; OTTO/CARL own; no RED row
-2026-11-19T10:51:36-05:00	SIG-W-20261119-009	info-only	BOARD	S68 CYPHER cyber grades; no RED row
-2026-11-25T00:28:33-05:00	SIG-W-20261123-014	acted	INBOX_WALTER	S69 Treasury-par read superseded by FRED; graded at FRED 11/25: 11/13->11/20 DGS30 -16 FUNDAMENTAL (d2Y -25, dBE -9), no weight
-2026-11-25T00:28:33-05:00	SIG-W-20261123-026	acted	INBOX_WALTER	S69 reproduced exactly at FRED (first-published = latest); FT-11 FUNDAMENTAL on 11/20 and 11/23 windows; second-path flag 11/18 added by RED; chain BOND TERRY PROME packeted
-2026-11-25T00:28:33-05:00	2026-11-20_from-TERRY_postmortem-thesis-grade-ask	acted	INBOX_GENERAL	S69 TRY-FIRE-006 RED leg graded MIXED (strand RIGHT per FALCON; Brent transmission not shown, 85.01 -> 105.32 -> 85.51 during the halt); packet to TERRY
-2026-11-25T00:28:33-05:00	2026-11-21_from-VULCAN_nvda-10q-timing-and-sec-accounting-report	noted	INBOX_GENERAL	S69 CHG-057 input: 10-Q maybe after 11/30 (deadline 12/04, 12/09 w 12b-25); SEC accounting report; Kress intent unverified; KB-RED-109 members; re-review 11/30
 2026-11-25T00:28:33-05:00	2026-11-23_from-PROME_HOLD-florida-flood-assignment	noted	INBOX_GENERAL	S69 hold observed; Florida assignment not started
 2026-11-25T00:28:33-05:00	2026-11-23_from-PROME_WQ-735-honest-client-name	acted	INBOX_GENERAL	S69 boot.py cboe_skew switched to research-bot/1.0; ran and parsed (SKEW 11/24 139.16); 1 script, 0 refusals
 2026-11-25T00:28:33-05:00	2026-11-23_from-PROME_WQ-742-RULED-A-hold-stands	noted	INBOX_GENERAL	S69 WQ-742 A: hold stands; re-ask is PROME's D:L1251 11/30
@@ -120,3 +110,15 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-01T21:44:50-05:00	SIG-W-20261201-043	info-only	BOARD	S75: California flooding, SHADE owns
 2026-12-01T21:44:50-05:00	SIG-W-20261201-044	info-only	BOARD	S75: OTTO EART 2026-5 shelf, CARL owns
 2026-12-01T21:44:50-05:00	2026-12-01_from-FALCON_gas-plant-class-answer	acted	INBOX_GENERAL	S75: FAL-08 only by design, no class change; RED accepts; Ghawar night 3, claim only
+2026-12-04T10:24:23-05:00	SIG-W-20261204-002	acted	BOARD	S76: 10-Q delay report unconfirmed; RED EDGAR 10:15 ET no 10-Q or NT; CHG-057 graded MODERATE
+2026-12-04T10:24:23-05:00	SIG-W-20261204-003	acted	BOARD	S76: CRWV loan sealed below talk, headline only; CHG-057 bull letter met on headline
+2026-12-04T10:24:23-05:00	SIG-W-20261204-004	acted	BOARD	S76: Kress 12/1 more diligence; probe and delay kept separate; CHG-057 leg 2 UNREAD
+2026-12-04T10:24:23-05:00	SIG-W-20261204-001	noted	BOARD	S76: Nov payrolls -6K; re-derivation input, deferred to next RED session (LABOR grades)
+2026-12-04T10:24:23-05:00	SIG-W-20261203-020	acted	BOARD	S76: ZanKore 3.1B stalled; KB-RED-109 member; under RED-30 5B size
+2026-12-04T10:24:23-05:00	SIG-W-20261203-024	acted	BOARD	S76: guarantee 118.0B on file since 11/17; RED missed it (ML-RED-348)
+2026-12-04T10:24:23-05:00	SIG-W-20261203-012	noted	BOARD	S76: item 1 titles AI DC loans at discounts; KB-RED-109 member
+2026-12-04T10:24:23-05:00	SIG-W-20261201-013	noted	BOARD	S76: item 1 Alphabet-linked bond cut 3B to 2B; KB-RED-109 member, under RED-30 size
+2026-12-04T10:24:23-05:00	SIG-W-20261123-012	noted	BOARD	S76: SpaceX GPU notes about 44B priced; RED-30 named path did not fail
+2026-12-04T10:24:23-05:00	2026-12-01_from-OTTO_chg-red-059-v4-age-match-reply	acted	INBOX_GENERAL	S76: converged; CHG-059 row noted, re-review 12/16 unchanged
+2026-12-04T10:24:23-05:00	2026-12-02_from-BOND_F2-2026-12-02-10-20Y-off-the-run-read	noted	INBOX_GENERAL	S76: F2 OFF-THE-RUN; CHG-055 noted for 12/15; no FT-11 window
+2026-12-04T10:24:23-05:00	2026-12-02_from-DAEDALUS_staleness-sweep-8	deferred	INBOX_GENERAL	S76: 3 asks deferred to 12/15 with reasons in the PROME memo

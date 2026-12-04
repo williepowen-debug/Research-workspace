@@ -961,3 +961,11 @@ Before S16, structural and analytical changes were both logged in `thesis/CHANGE
 | Trigger | What changed | Files | Boot-impact |
 |---|---|---|---|
 | WQ-622 A, `PROME/COMBINATION_WATCH.md` | Combination watch set up: five themes as `combo:<theme>` rows, one charter line in boot 1.5. No new file, schema or checker | `workbook/KB.tsv` (KB-RED-109 to 113), `CLAUDE.md` | themes reviewed through `Stale_By` |
+
+## 2026-12-04 (S76) — structural changes
+
+| Trigger | What changed | Files | Boot-impact |
+|---|---|---|---|
+| ML-RED-336 (S69: a registered route with no scanner), owed on DOCKET L1206 | `ft11_legs()` extended in place, no new check: computes leg (iv) fly `2*DGS20-DGS10-DGS30` on the same 5-session window, the v1.1 branch with the S58 precedence (`branch_v11`), and the second-path flag (fly ≤ −4, non-strict, with no 30Y rally); optional `end` argument for past windows. `branch` keeps its legs (i)–(iii) meaning. Reproduces 10/14→10/21 and 11/10→11/18 second-path windows. All five `test_*.py` PASS. IMPLEMENTED and TESTED by the author; not independently verified | `scripts/base_rate_review.py` (BASIS re-attested) | `base_rate_review.py` now prints a second FT-11 line: leg (iv) and SECOND PATH |
+| STATUS at 79% of the read budget | S74 and S73 headers folded verbatim (crc in the fold file) | `STATUS.md`, `reports/2026-12-04_S76_status_headers_S73-S74_folded.md` | none |
+| board_log at 65% after 12 appends | `--rotate`: 10 oldest rows verbatim to the archive | `board_log.tsv`, `archive/board_log_pre-2026-11-25.tsv` | boot.py §⑤ still counts them |
