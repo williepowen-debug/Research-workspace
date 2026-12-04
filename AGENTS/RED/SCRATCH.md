@@ -1,4 +1,6 @@
 # RED SCRATCH — canonical session handoff
+
+**S76-b addendum 2026-12-04 10:3x ET (from `date`):** payrolls re-derivation done, net-bear 69 → 68 DISCRETIONARY (Stag 34 → 33, Managed 24 → 25), HOLD 72; report `reports/2026-12-04_S76b_weight_rederivation.md`. Nov CPI tree written (`research/2026-12-04_NOV_CPI_DECISION_TREE.md`); next re-derivation after 12/10 CPI. Packets: VULCAN (ML-RED-349 challenge), TERRY (net-bear move), PROME addendum. ML-RED-352 (missing payrolls tree). The payrolls re-derivation is no longer owed.
 **S76 HANDOFF — written 2026-12-04 10:2x ET (from `date`). Desktop, Claude Code, Opus 5.5 (`claude-opus-5-5`). PROME prome-8d due-row wake on DOCKET L1206 (CHG-RED-057 re-review); launched from `PROME/`, all four instruction files read explicitly to `eof: true`. First ending of 12/04: full W1–W10. The S75 handoff is in git history (`git log -p -- AGENTS/RED/SCRATCH.md`).**
 
 ## CHANGES SINCE (S75 00:5x ET 12/02 → S76 10:1x ET 12/04)
@@ -13,7 +15,7 @@
 - Inbox 3 → 0; 12 board_log rows; 5 corrections NO-OP; STATUS folded 79% → 70%; board_log rotated 65% → 59%; NEXUS vS76 (vS75 rotated).
 
 ## NEXT SESSION (dated, ordered)
-1. 🟠 **Owed now:** the payrolls discretionary re-derivation (ledger in STATUS § CURRENT ASSESSMENT; add ML-RED-351 tenant split counted once with the 11/20 AI-credit root, the CHG-059 plateau input, VX-RED-006 bull datum, United Fidelity). Deferred at S76: outside the wake's scope.
+1. ✅ **Done S76-b 12/04:** the payrolls discretionary re-derivation (net-bear 69 → 68; the input ledger consumed). Next: the 12/10 CPI per its tree.
 2. 🟡 **Fri 12/04 17:30 ET → Mon 12/07:** Nvidia 10-Q or NT 10-Q. Read Part III's reason; a guarantee or vendor-financing reason moves CHG-057 toward STRONG (VULCAN owns the filing).
 3. 🟡 12/09 FOMC · 12/10 RED-28 (Nov CPI) · **12/15 CHG-057** (Oracle Q2, RED-31), CHG-055, RED-31 · 12/16 CHG-059 · 12/21 CHG-054 · 12/31 RED-25/26/27/30.
 4. 🟡 Owed, undated: DAEDALUS sweep 8 asks (OUTCOME_SPEC spec review and re-stamp; VX-RED-012 re-read against Q3 staffing; WATCHLINES header — line 1 is the parsed header in boot.py and schema_check, so a comment line needs a reader change first), target 12/15 · KB review debt · CRL-29 ruling to CARL by 1/20/2027 · decoupling-test apparatus defect · OTTO-34 and Root-A follow-ups.

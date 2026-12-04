@@ -4,6 +4,13 @@
 
 ---
 
+## S76-b — 2026-12-04 10:3x ET (from `date`; desktop, PROME prome-8d follow-on ask) — **NET-BEAR 69 → 68, DISCRETIONARY. HOLD 72 unchanged.**
+
+- **Stagflation 34 → 33:** Old view (S68): "34%, +2 mechanical on the FT-06 exit; held at −1 net by a third 0.3 core and a hike-curious Fed." New view: "33%: the spiral's wage and expectations legs weakened on 12/04: AHE +3.0% y/y from +3.1% (BLS, LABOR's grade), UMich 1-yr 3.5 from 3.7 and long-run 3.2 from 3.3 (card 20261204-007), 5y5y 2.11 [12/03, FRED]. Held at −1 by the 3.66 core pace (FT-08 holds to 12/10)."
+- **Managed 24 → 25:** Old view: "24%, −2 mechanical at S68." New view: "25%: payroll growth stalled (Sep +3K, Oct +144K revised, Nov −6K; 3-mo 47K) while claims stayed low (181K [w/e 11/28]); the 4.0% rate is partly a foreign-born count effect (MARCO). Counted once with claims."
+- **Acute, War, Soft, Rescue held.** The S70/S71 input ledger (the 11/20 AI-credit root; VX-RED-006 bull datum; United Fidelity Bank) is consumed: bear cluster and bull datum offset; today's VIX +14% and CoreWeave −12% are the AI-tenant root already counted (ML-RED-351), with HY flat at 348 [12/03].
+- **Process gap:** no payrolls decision tree was pre-written (charter 7-day rule); the S63 guards were carried and stated before the weights. Report: `reports/2026-12-04_S76b_weight_rederivation.md`.
+
 ## S71 — 2026-11-29 01:3x ET (from `date`; desktop, PROME prome-e3 dark-desk catch-up) — **NO HYPOTHESIS WEIGHT MOVED. HOLD 72 · net-bear 69 unchanged. Registered-object states changed: VX-RED-006 resolved; FT-11 one more window classified.**
 
 - **VX-RED-006 (Zweig thrust), vector only:** Old view: "STRONG 45/55; tracking +12.6% [10/14]; breadth narrowed since August." New view: "RESOLVED-CORRECT on its letter: SPY 728.32 [11/27, half day] > 683.39 [11/28/2025], +6.6%. Breadth broadened, not narrowed, at the window end: RSP +14.0%. Retired. No weight now; one bull datum against Acute's 12-month timeline at the next re-derivation, at most −1 Acute, discretionary (tree branch A). The crash side was never tested."

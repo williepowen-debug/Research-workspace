@@ -1,6 +1,6 @@
 # RED — NEXUS Brief
 
-**Status:** 🟠 **vS76 (2026-12-04 morning). HOLD 72 · net-bear 69, UNCHANGED; no hypothesis weight moved since vS68.** Stag 34 · Managed 24 · Acute 20 · War 15 · Soft 4 · Rescue 3. Prior vS75 → `reports/2026-12-04_NEXUS_BRIEF_vS75_rotated.md`.
+**Status:** 🟠 **vS76-b (2026-12-04 10:3x ET). HOLD 72 · net-bear 68, −1 DISCRETIONARY payrolls re-derivation (Stag 34 → 33, Managed 24 → 25; `reports/2026-12-04_S76b_weight_rederivation.md`).** Stag 33 · Managed 25 · Acute 20 · War 15 · Soft 4 · Rescue 3. Prior vS75 → `reports/2026-12-04_NEXUS_BRIEF_vS75_rotated.md`.
 - 🆕 **S76: CHG-RED-057 MODERATE, unchanged on its 12/04 letter** (no cut names funding). Nvidia's guarantee book is $118.0B at 10/25 with a new $9.5B power and systems line (8-K 11/17; on file since then, RED missed it at S68 and S70). The 10-Q was not on EDGAR at 10:15 ET 12/04 (deadline 17:30 ET). The test record splits by tenant: 4 rationing vs 3 selection; AI funding is rationed below the investment-grade-tenant line and open above it (ML-RED-351). Re-review 12/15 (Oracle Q2, RED-31). Report `reports/2026-12-04_S76_CHG057_grade_and_challenges.md`.
 - 🆕 **S76 challenges:** VULCAN's 'contained supplier-led break' (12/04 intraday): contained for the broad market yes, but its credit leg is rate-contaminated on the payroll rally (HYG +0.08% with IEF +0.54%) and the payers sort by OpenAI exposure (ORCL −6.75% vs META +1.13%, 10:17 ET vendor), MODERATE (ML-RED-349). TERRY's five NO CARDs concurred; his 'demand shock, not the financing channel' challenged MODERATE.
 - **S75: OTTO V4 challenged, CHG-RED-059 STRONG** (Will's word "focus on OTTO"; `challenges/2026-12-01_CHG-RED-059_OTTO-V4-age-match.md`, ML-RED-346). OTTO's "57 of 57 deal-months worse YoY" pairs the same deal 12 months older, so loan aging is inside every pair. Age-matched on OTTO's own ledger (`PANEL_10D.tsv` 4d9d53ccaf): Santander newer vs older vintage at equal age and month +0.39pp, fading to +0.03 by October; Exeter −0.19 and −1.25; Carvana tier untestable. Reads as a plateau at a high level, not deterioration. Caveats: underwriting differs by vintage (2022 worst), n=22 pairs, Exeter pairs 10–11 months apart. OTTO decides V4's colour (32 → 31 if it moves); NO CARD; re-review 12/16. Moves no RED weight.
@@ -10,7 +10,7 @@
 - **Tape [FRED 11/30 unless named]:** HY 360 (2026 high 377 [11/25]) · BB 213 · CCC 1,371 · IG 96 · VIXCLS 21.96 · ^VIX 19.26 [vendor 12/01] · 5y5y 2.13 · claims 189K · SKEW 152.58 [Cboe 12/01] · 10Y 5.05 [vendor 12/01].
 
 **Domain:** Adversarial cross-cutting counter-signal. RED holds no domain data: it steelmans the bull case against every desk's bear thesis and grades challenges. It RECEIVES every desk's STATUS and outbox; it SENDS to PROME (`PROME/inbox/` packets) and to desks (`challenges/` + inbox packets).
-**Thesis version:** S68 (2026-11-19, FT-06 exit, mechanical) on S63 (2026-11-12, discretionary re-derivation); vS69 to vS71 moved no hypothesis weight. Next discretionary re-derivation: owed on the 12/04 payrolls (−6K; deferred at S76, outside that wake's scope) or any registered fire.
+**Thesis version:** S76-b (2026-12-04, discretionary payrolls re-derivation, Stag −1 to Managed) on S68 (2026-11-19, FT-06 exit, mechanical). Next re-derivation: after the 12/10 CPI (tree `research/2026-12-04_NOV_CPI_DECISION_TREE.md`) or any registered fire.
 
 ---
 
@@ -26,7 +26,7 @@
 
 ## CALIBRATION
 
-- **Conviction:** direction-M · timing-M− · level-M−. **HOLD 72** · **Net-bear 69** (S68 +2 mechanical, FT-06 exit; S63 −1 discretionary; S57 −1 discretionary; S56 +1 pre-stated; S55 +3, S52 +3, S52b +2 mechanical; 60 at S51).
+- **Conviction:** direction-M · timing-M− · level-M−. **HOLD 72** · **Net-bear 68** (S76-b −1 discretionary, payrolls; S68 +2 mechanical, FT-06 exit; S63 −1 discretionary; S57 −1 discretionary; S56 +1 pre-stated; S55 +3, S52 +3, S52b +2 mechanical; 60 at S51).
 - **Scorecard (canonical `workbook/PREDICTIONS.tsv`, generated count 2026-11-26, 31 rows): 14 CORRECT · 11 WRONG · 6 ACTIVE (RED-28 12/10 · RED-31 12/15 · RED-25, RED-26, RED-27, RED-30 12/31).** STATUS and CALENDAR carry this same line. Trigger outcomes are graded separately (`registry/TRIGGER_OUTCOMES.tsv`; FT-10 CORRECT 11/26).
 - **Scorecard caveat (2026-11-05 16:43 ET):** the CORRECT and WRONG tally mixes two conventions, stated at `workbook/PREDICTIONS.tsv` line 2. Do not compare it across desks. RED-26 and RED-27 share one root.
 - **Open challenges: 6** (057 AI funding 12/04 · 055 FT-11 classifier 12/15 · 059 OTTO V4 12/16 · 054 bank-put book 12/21 · 027 EGBN Q4 ~1/28 · 044 BRK-32 1/31/2027).
