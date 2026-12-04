@@ -1076,3 +1076,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-04	FALCON	SIG-W-20261204-009	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 11/27 FALCON subagent row open; no FALCON-authored commit 12/4; not in ListAgents; IN-FLIGHT, no doorbell
 2026-12-04	VULCAN	SIG-W-20261204-011	NONE	IN-FLIGHT	NO	NA	NA	NA		VULCAN authored commit 869902d5a0 09:58 ET 12/4; no later VULCAN commit; IN-FLIGHT, no doorbell
 2026-12-04	TERRY	SIG-W-20261204-011	NONE	L1-UNKNOWN	NO	NA	NA	NA		TERRY BOARD-only; TERRY-authored commit 749218eba6 11:52 ET, then PROME restart checkpoint 11:52 ET; UNKNOWN, not DARK
+2026-12-04	TERRY	SIG-W-20261204-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		TERRY BOARD-only; not in ListAgents 17:36 ET; last TERRY-authored commit 749218eba6 11:52 ET; UNKNOWN, not DARK
