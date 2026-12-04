@@ -1,3 +1,7 @@
+## 2026-12-04 — unscored 12/05 forward view resolved (give-back branch, 35%); v5.13 unchanged
+
+Old: 35% give back at least half the 12/01 gain (under about $92.60) by 12/05, 45% hold $93–98, 20% test $100. New: resolved on the give-back branch, BZG27 vendor daily close 91.44 on 12/04 [EST vendor, not a settle]. Quadratic score 0.665; the 12/02 morning version 45/35/20 would have scored 0.465, so the afternoon revision toward a holding premium cost accuracy. Unscored and unregistered: no ledger row moves. Reason recorded so the next forward view weighs 'drivers multiplied' against 'no lost barrels' more carefully: a premium on unconfirmed drivers gave back within two sessions.
+
 ## 2026-12-02 afternoon — current assessment refreshed; unscored forward view revised 45/35/20 → 35/45/20; v5.13 unchanged
 
 Old: 45% give back at least half the 12/01 gain by 12/05, 35% hold mid-$90s, 20% test $100. New: 35 / 45 / 20. Reason: the premium held a second session (BZG27 95.28 at 15:39 ET vs the 94.79 settle) while drivers added (Hormuz LNG-carrier strike, Gulf embassy alerts, Ghawar heat with no statement); the near spread is still flat, so it remains a premium, not scarcity. Added: the SPR delivery remainder (about 27M) and the 2027 return as a Phase-2 cushion. No gate, line, card or prediction moves.

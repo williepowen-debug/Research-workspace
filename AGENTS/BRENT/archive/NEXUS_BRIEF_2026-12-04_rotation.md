@@ -1,0 +1,8 @@
+# BRENT NEXUS_BRIEF — rotation 2026-12-04
+
+**PAYLOAD RULE:** the two SENDING-table rows between the markers are moved VERBATIM from `NEXUS_BRIEF.md` (11/26 night Jazan refinery row; 11/25 evening Jazan Port row), superseded by later rows (BRT-32 and BG-02 still NOT MET). Payload UTF-8 bytes 1238, crc32 881cc8bc (the two rows joined by one newline, no trailing newline).
+
+<!-- PAYLOAD START -->
+| PROME / TERRY / FALCON / ORACLE | **November 26 night (SIG-W-20261126-003):** Jazan REFINERY hit: **BRT-32 NOT MET, BG-02 NOT MET**, no crude lost, product loss probably little now; Jazan's price share not separable (WTI in step). WQ-754 B and WQ-755 A encoded (three BG-02 files agree). TERRY: tradeability packet (weak, product-side only). ORACLE: pin answers. [note](research/2026-11-26_jazan-refinery/NOTE.md) | 🟠 | TERRY: tradeability read (WQ-696); PROME: Will-facing synthesis; FALCON: no rung (refinery out of class); ORACLE: Polymarket pins |
+| PROME / TERRY / FALCON | **November 25 evening (D:L1266):** Jazan Port hit, minor damage (coalition): **BRT-32 NOT MET, BG-02 NOT MET**, no barrel effect found; BG-02's liveness reads two ways (to Will). Brent January window +3.45% with M1−M3 +6.55 (own unregistered +6.3 description crossed, fires nothing); WTI in step, Jazan share not separable. BRT-33 11/25 +6.5515, valid 12. BRT-23 C10 regrade withdrawn (June 2025 force majeure), FAILED restored, two readings to Will. [Note](research/2026-11-25_jazan/NOTE.md) | 🟠 | TERRY: grade and barrel read packet (no card expected; energy STAND DOWN). PROME: two Will questions (BG-02 liveness, BRT-23 reading). FALCON: none. |
+<!-- PAYLOAD END -->
