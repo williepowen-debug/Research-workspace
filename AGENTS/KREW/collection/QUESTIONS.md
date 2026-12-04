@@ -333,3 +333,20 @@
 - **Verdict:** "sorts by exposure" if EXPOSURE is met; "sorts by beta only" if BETA is met and EXPOSURE is not; "sorts by nothing" if neither (index and flow selling). Both can be met: say so.
 **Reference days (descriptive, same flags, beta from the 250 sessions before each):** 2023-05-01 (First Republic seized), 2024-01-31 (NYCB's fourth-quarter loss), 2025-10-16 (Zions and Western Alliance loan-fraud disclosures). Holdings as of 12/02 with data on the day (survivors; stated).
 **Limits:** one day; current holdings; the phrase flag reads filing text, not exposure size; boilerplate may flag names with no business line (the list is printed for checking); unadjusted closes except the dividend term.
+
+## Q23 — After a high-volume down day, did KRE fall further over the next 19 sessions? (written 2026-12-03 19:12 ET, BEFORE any outcome; DEWEY's C-T3, Will's "okay go" 19:11 ET)
+
+**Seen already, so it is not part of the test:** 12/03 volume 47.4M, a one-year record. Q9 (put spikes) TOO FEW. Published research on single stocks finds unusually high volume is followed by slightly higher returns over the next month; no KRE result has been read.
+**Data:** `collection/prices/KRE.csv` (Yahoo, unadjusted close and volume), 2006-06-22 on.
+**Situation (HV-DOWN):** close-to-close return −1.5% or worse AND volume at least 2.5 times the mean of the previous 50 sessions. **Comparison (DOWN-ORD):** return −1.5% or worse with volume under 1.5 times. **BASE:** every day with a complete window. Both situation arms de-clustered: the first qualifying day, then none for 19 sessions.
+**Outcomes, from the situation close, at some close within 19 sessions (the THESIS.md lines):** A = 3.0% or more lower (primary; the $65 line); B = 10.5% or more lower ($60 line); C = 1.9% or more higher ($68.32 line). Median 19-session return, descriptive.
+**Periods:** TEST 2006-08-01 to 2016-12-31; HOLDOUT 2017-01-01 to the last complete window.
+**Graded (the stricter standard, applied here whether or not Will adopts it):** for A, HV-DOWN rate minus DOWN-ORD rate, pooled over both periods: INFORMATIVE if |z| ≥ 3 (two-proportion), 10+ HV-DOWN episodes in each period, and each period the same sign at half the pooled difference or more. NO EDGE if |z| < 2 with 20+ HV-DOWN episodes. Otherwise TOO FEW TO SAY. B and C are graded by the same bar and labelled secondary (three looks). If A is INFORMATIVE, THESIS.md § 2 applies the odds ratio against BASE, rung 1.
+**Fragility:** remove one hit from HV-DOWN in the weaker period and re-grade; printed.
+
+## Q24 — Has funding stress led KRE lower? (written 2026-12-03 19:12 ET, BEFORE any data pull; Will's paste of 19:12 ET: "Also lets check this out too")
+
+**Measure (LIQUID's, not KREW's; `AGENTS/LIQUID/STATUS.md` GATE-LIQ-079):** SOFR99 minus the Fed's interest on reserves (IORB from 2021-07-29, IOER before), FRED, in basis points. **STRESS episode:** +30 bp or more on 2 consecutive business days, neither inside the calendar window (the last 2 or first 1 business days of a month); the episode day is the second. De-clustered: none for 19 sessions after. **MILD tier (descriptive):** the same at +15 bp.
+**Outcome:** from KRE's close on the episode day (or the next KRE session), A/B/C as in Q23, within 19 sessions; median 19-session return beside KRE's all-days median. **BASE:** every KRE day from 2018-04-02 with a complete window.
+**Graded (A):** INFORMATIVE if 8+ STRESS episodes, A's rate at least 15 points above BASE, and exact binomial p ≤ 0.0027 (the t≈3 equivalent). NO EDGE if 8+ episodes and under 15 points. Otherwise TOO FEW TO SAY. **Expected before the run:** SOFR99 starts April 2018, so episodes will be few and TOO FEW TO SAY is the likely answer; the episode list is the deliverable either way.
+**Limits:** funding stress is LIQUID's domain: KREW tests only what KRE did after LIQUID's measure fired, and judges no funding condition. Each 2019, 2020 and 2025 episode had its own cause.
