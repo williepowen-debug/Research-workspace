@@ -1752,6 +1752,51 @@
         "2026-12-04"
       ],
       "closed": "2026-12-04T15:07:02Z"
+    },
+    "gpu:c132ed615924": {
+      "title": "Stocks most exposed to an AI selloff: CoreWeave leads the decline - Investing.com",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; folded on SIG-W-20261204-010",
+      "days": [
+        "2026-12-04"
+      ],
+      "closed": "2026-12-04T16:07:46Z"
+    },
+    "gpu:24e5e27f30c6": {
+      "title": "Why is Nebius stock sliding today? - Investing.com",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; folded on SIG-W-20261204-010",
+      "days": [
+        "2026-12-04"
+      ],
+      "closed": "2026-12-04T16:07:47Z"
+    },
+    "gpu:e6f49d1eec22": {
+      "title": "The Ghost of Enron Haunts Data Center Financing - The Texas Lawbook",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; folded on SIG-W-20261204-010",
+      "days": [
+        "2026-12-04"
+      ],
+      "closed": "2026-12-04T16:07:47Z"
+    },
+    "gpu:4444a776b5eb": {
+      "title": "HSBC Research: MEITUAN-W CLC Profit Estimated to Improve; Buy Rating Maintained - AAstocks",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; not GPU finance (Meituan rating / VinFast EV forum)",
+      "days": [
+        "2026-12-04"
+      ],
+      "closed": "2026-12-04T16:07:47Z"
+    },
+    "gpu:9807202ac91d": {
+      "title": "EV incentives, charging infra take focus at VinFast forum - Newsbytes.PH",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; not GPU finance (Meituan rating / VinFast EV forum)",
+      "days": [
+        "2026-12-04"
+      ],
+      "closed": "2026-12-04T16:07:47Z"
     }
   }
 }

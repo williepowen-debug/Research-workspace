@@ -1073,3 +1073,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-04	CARL	SIG-W-20261204-007	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 12/01 CARL spawn open; not in ListAgents; IN-FLIGHT, no doorbell
 2026-12-04	LIQUID	SIG-W-20261204-008	NONE	L1-UNKNOWN	NO	NA	NA	NA		LIQUID closed out in PROME session (ORCH_LOG receipt bf51efa95e 10:18 ET); not in ListAgents; UNKNOWN, not DARK
 2026-12-04	OTTO	SIG-W-20261204-008	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents; no 12/4 OTTO commit seen; UNKNOWN, not DARK
+2026-12-04	FALCON	SIG-W-20261204-009	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 11/27 FALCON subagent row open; no FALCON-authored commit 12/4; not in ListAgents; IN-FLIGHT, no doorbell
