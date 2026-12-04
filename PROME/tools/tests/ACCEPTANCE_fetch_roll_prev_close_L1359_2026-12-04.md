@@ -2,7 +2,8 @@
 
 **Written BEFORE the edit**, 2026-12-04 11:19 ET (`date`), PROME prome-8d (context 1dd4e1d3, desktop). Purpose class: DOMAIN (a fleet price instrument). Consequential: a shared tool, and the defect has recurred (12/01, 12/03, 12/04).
 
-reads: 0
+reads: 1
+- 2026-12-04, read 1 (one Sonnet reader, read-only, its own fake vendor and counterexamples, one live command, on f366c2c985): ACCEPT WITH RESIDUE, 0 blocking, 5 minor. Ledger `PROME/reports/2026-12-04_fetch-roll-check-read1.md`.
 
 ## The defect, in its own terms
 `fetch.py price` computes a future's day-change as last price over `fast_info.regularMarketPreviousClose`. That previous close is the second-to-last bar of the vendor's CHART series. When a continuous ticker rolls, the quote moves to the new delivery month while the chart's prior bar still holds the old month's close, so the tool divides one contract's price by another contract's close and prints the result as a day-change.
@@ -67,3 +68,20 @@ Published unchanged because the two figures agree: CL=F, GC=F, NG=F, HO=F, RB=F,
 - **Five categories:** ordinary R1 · overlap R5 · wrong owner R4 · missing information R3 · concurrent activity R7 (N/A, with the cache neighbour bounded at 120 seconds).
 - **Not established:** the 14:30 to 17:00 ET window (limit above); behaviour on a quote-summary outage in the field (tested with a fake only); whether any desk tool parses the table's Change cell and breaks on `N/A` for a future (the `N/A` form already existed for evening bars).
 - **Owed:** one independent read before this is called fixed (a shared tool, a recurring defect).
+
+## State after read 1, 2026-12-04 11:33 ET (PROME prome-8d): IMPLEMENTED · TESTED · INDEPENDENTLY VERIFIED as committed at f366c2c985
+The reader found no blocking defect and no path that restores or leaks a withheld change. Nothing was edited after the read, so the verified text is the committed text.
+
+### Declared residue from read 1 (minor findings NOT fixed; dated 2026-12-04 11:33 ET)
+- M1: a gap between 0.010% and 0.015% prints in the reason as "0.01% apart", which reads as inside the tolerance. The two figures beside it are right.
+- M2: a quote figure that arrives as a Decimal, a numeric string or a numpy 32-bit number is treated as unusable and the change is withheld, with a reason that says the endpoint gave no usable figure. The vendor sends plain numbers today.
+- M3 (older than this repair): a future whose chart previous close is zero or missing shows N/A with no reason line.
+- M4: a product with a negative or zero previous close (a spread) is always withheld. Before the repair it printed a sign-inverted change. None is in the fleet's lists today.
+- M5: the dashboard's JSON still carries the chart previous close beside a null change and the roll flag, so a consumer that recomputes value minus previous gets the cross-contract move. Same shape as the older evening-bar withhold.
+
+### Limits added by read 1
+- **Agreement does not prove one contract.** If the quote endpoint's previous close lagged the roll exactly as the chart's does while the last price was already the new month, the two would agree and the false change would print. Not observed. The reader names a free third figure that would catch it: the quote endpoint's own last price against the chart's. Not built.
+- **The tolerance is not tied to tick size.** On a coarse-tick or low-priced contract one tick between a last trade and a settlement exceeds 0.01% (natural gas near 3.6: one tick is 0.028%; ten-year and bond futures: about 0.015%), so such a product can be withheld on an ordinary day. Loud and safe; to be watched, not assumed.
+- **Only the roll day is withheld.** The next day the chart's previous close has caught up and the change prints, correctly, with no note that the history behind it changed month.
+- **Desk scripts that read the vendor directly are not covered** (the reader names CARL's, BRENT's and REGINALD's threshold scripts). BRENT re-keyed its own Brent rows to a named contract the same day (3694751b50).
+- Seen live by the reader, older than this repair: ZT=F never publishes a change because its price fails the older quote/chart price match by a rounding of its 1/128 tick.
