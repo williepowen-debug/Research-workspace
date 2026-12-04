@@ -17,6 +17,7 @@ import argparse
 import csv
 import datetime
 import io
+import os
 import re
 import sys
 from decimal import Decimal
@@ -549,6 +550,14 @@ def run(a):
     return 0
 
 
+# WITHHELD 2026-12-04: three independent reads each found blocking defects (the last: five). The tool refuses
+# to run until Will rules on a further repair and read (WILL_QUEUE 838). The test suite sets the variable below;
+# nothing else may. Record: PROME/tools/tests/ACCEPTANCE_broker_file_reader_2026-12-04.md.
+WITHHELD_ENV = 'BROKER_FILE_READER_UNDER_TEST'
+WITHHELD = ('BROKER-FILE-READER ⛔ WITHHELD 2026-12-04: not cleared for use; nothing read, nothing written. '
+            'See PROME/tools/tests/ACCEPTANCE_broker_file_reader_2026-12-04.md.')
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
     ap.add_argument('--dir')
@@ -558,6 +567,9 @@ def main(argv=None):
     ap.add_argument('--out')
     ap.add_argument('--check', action='store_true', help='parse and verify; write nothing')
     a = ap.parse_args(argv)
+    if os.environ.get(WITHHELD_ENV) != '1':
+        print(WITHHELD, file=sys.stderr)
+        return 2
     try:
         return run(a)
     except Stop as e:

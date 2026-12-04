@@ -3,9 +3,10 @@
 **Written BEFORE the build** (PROME prome-8d, context 1dd4e1d3, desktop; `date` at write time in the commit body).
 Will's word: 2026-11-17 22:31 ET, "yes" (WQ-717). Purpose class: DOMAIN (the position record's input), not PROME process.
 
-reads: 2
+reads: 3
 - 2026-12-04, read 1 (one Sonnet reader, read-only, its own counterexamples, on a592dfbaa5): DEFECT FOUND, 4 blocking, 5 minor. Ledger `PROME/reports/2026-12-04_broker-file-reader-read1.md`.
 - 2026-12-04, read 2 (a second, fresh Sonnet reader, limited to the repair d3e55cbe88, its own neighbour counterexamples): DEFECT FOUND, 4 blocking, 7 minor. Ledger `PROME/reports/2026-12-04_broker-file-reader-read2.md`.
+- 2026-12-04, read 3 (a third, fresh Sonnet reader, on the second repair 3729264627, its own counterexamples): DEFECT FOUND, 5 blocking, 5 minor. Ledger `PROME/reports/2026-12-04_broker-file-reader-read3.md`. This was the third and last read of the episode.
 
 ## What it is, in its own terms
 Will posts broker screenshots; a session transcribes every cell by eye. The reader replaces the eye for Fidelity:
@@ -92,3 +93,24 @@ Read 2 found that the first repair's guess-and-cut rules could be walked around.
 - M-f: a quote glued to text (`"SPDR"GOLD`) is read by the CSV parser as `SPDRGOLD`.
 - M-g: a percentage cell is printed as the file writes it after a shape check; `1,00%` would print as written.
 - M-a and M-b of read 2 are closed as a side effect of R1 and R3 (a pipe stops; the output's source section now says what is cut).
+
+## State after read 3, 2026-12-04 11:39 ET (PROME prome-8d): WITHHELD from use · STILL UNRESOLVED
+Three reads are the ceiling for one episode (PROME/CLAUDE.md § Review budget) and each of the three found blocking defects. The tool is not cleared for first use and has been made to refuse: outside its own test suite `main` prints a WITHHELD line and exits 2 before it reads anything. That one change was made after the final read and is itself unreviewed; it only refuses. No repair of read 3's findings has been made: a repair after the final read would be unreviewed work, and a further read needs Will's named word (WILL_QUEUE 838).
+
+### What read 3 found (ledger `PROME/reports/2026-12-04_broker-file-reader-read3.md`)
+- B1: the file's own account number reaches the output when letters are written between its digits. This falsifies the bullet above that says the file's own numbers are caught in every separator form.
+- B2: a number the reader was not told about passes when written in the shape of a date that is not a date, and such shapes can be chained.
+- B3: the same in the Symbol cell, split by spaces, dots or slashes.
+- B4: the same inside an option strike.
+- B5, older than the repairs: every dollar cell is printed to the cent, so a price of $0.0049 prints as $0.00 and $12.3456 as $12.35. The arithmetic checks still use the full figure.
+- Five minor findings (a percent cell with unbounded decimals; columns never read or written, a bond's accrued interest among them; ordinary bond symbols, "AT&T" and an en dash stop the run; a digit rule that admits non-Latin digits when called directly; a number split across two cells).
+
+### What three reads did establish
+- A data row is never skipped and a re-laid-out column stops the run (read 2: closed for every multi-cell shape tried).
+- Malformed number cells stop the run instead of being read as different numbers (read 3: closed).
+- Control characters and look-alike characters stop the run (read 3: closed).
+- Per-row and per-account arithmetic ties to the cent on the May 2026 layout: 49 rows, 47 of 47 checks.
+- The defects that remain are of two kinds: account-shaped numbers in odd written forms reaching an output file that would live in a public repository, and prices finer than a cent shown rounded.
+
+### Why patching again is the wrong shape
+Each repair narrowed the free-text rules and each fresh reader found another written form that passes. The free-text cells (holding description, account name, the activity file's action text) are not needed by the reconcile; symbol, quantity, price and value are. A third repair would stop writing free text at all, bound the symbol and option-strike shapes, and print prices as the file gives them. That is a proposal for WILL_QUEUE 838, not something done here.

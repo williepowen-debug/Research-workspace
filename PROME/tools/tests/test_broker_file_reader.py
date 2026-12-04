@@ -5,6 +5,7 @@ Throwaway directories only; every account number here is synthetic. Run from the
 """
 import contextlib
 import io
+import os
 import sys
 import tempfile
 import unittest
@@ -12,6 +13,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import broker_file_reader as B  # noqa: E402
+
+os.environ[B.WITHHELD_ENV] = '1'   # the tool is WITHHELD from use; only this suite may run it
 
 HEADER = ','.join(B.POS_LAYOUTS[0])
 ACCT_A, ACCT_B = '777123456', 'Z55559999'
@@ -581,6 +584,22 @@ class ReadTwo(unittest.TestCase):
                            ('+12.00', '12.00'), ('-.5', '-.5'), ('1234567', '1234567')):
             with self.subTest(cell=cell):
                 self.assertEqual(B.money(cell, 'Amount', 'row 1'), D(want))
+
+
+class Withheld(unittest.TestCase):
+    def test_refuses_to_run_outside_the_suite(self):
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d) / 'o.md'
+            old = os.environ.pop(B.WITHHELD_ENV)
+            try:
+                err = io.StringIO()
+                with contextlib.redirect_stderr(err):
+                    rc = B.main(['--dir', d, '--out', str(out)])
+            finally:
+                os.environ[B.WITHHELD_ENV] = old
+            self.assertEqual(rc, 2)
+            self.assertIn('WITHHELD', err.getvalue())
+            self.assertFalse(out.exists())
 
 
 if __name__ == '__main__':
