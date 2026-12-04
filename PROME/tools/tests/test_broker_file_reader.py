@@ -183,14 +183,14 @@ class Privacy(unittest.TestCase):
         B.privacy_check('account •3456, value $7,201.80, expiry 2026-12-18', {ACCT_A})
 
     def test_scrub_free_text_keeps_option_codes(self):                  # A4 neighbour
-        s = B.scrub(f'TRANSFERRED FROM X12-345678 AND ({ACCT_A}) -KRE261218P60 12/18/2026 $1,234,567.00', set())
+        s = B.free_text(f'TRANSFERRED FROM X12-345678 AND ({ACCT_A}) -KRE261218P60 12/18/2026 $1,234,567.00', set(), 'Action', 'row 1')
         self.assertEqual(s, 'TRANSFERRED FROM …5678 AND (…3456) -KRE261218P60 12/18/2026 $1,234,567.00')
 
     def test_file_name_is_masked(self):                                 # A4
         self.assertEqual(B.mask_name(f'History_for_Account_{ACCT_B}.csv'), 'History_for_Account_…9999.csv')
 
     def test_known_token_inside_a_longer_word_is_cut(self):             # A4: the shape rule alone would miss it
-        s = B.scrub(f'TRANSFER REF:{ACCT_A}/CASH', {ACCT_A})
+        s = B.free_text(f'TRANSFER REF:{ACCT_A}/CASH', {ACCT_A}, 'Action', 'row 1')
         self.assertEqual(s, 'TRANSFER REF:…3456/CASH')
         self.assertEqual(B.scrub_known(f'{ACCT_B}-KRE261218P60', {ACCT_B}), '…9999-KRE261218P60')
 
@@ -354,8 +354,10 @@ class ReadOne(unittest.TestCase):
             with self.subTest(form=form), tempfile.TemporaryDirectory() as d:
                 rows = good_rows()
                 rows[1] = rows[1].replace('SPDR GOLD', '"ACCT ' + form + '"')
-                with self.assertRaisesRegex(B.Stop, 'privacy check'):
+                with self.assertRaisesRegex(B.Stop, 'privacy check|long number|plain ASCII'):
                     B.build(positions(d, rows=rows))
+                with self.assertRaisesRegex(B.Stop, 'privacy check'):       # the last check alone, same form
+                    B.privacy_check(f'| 2 | GLD | ACCT {form} | 18 |', {ACCT_A})
 
     def test_b2_own_number_split_by_tabs_stops_as_a_control_character(self):
         rows = good_rows()
@@ -365,7 +367,7 @@ class ReadOne(unittest.TestCase):
 
     def test_b2_own_number_in_activity_text_with_commas_stops(self):
         rows = [f' 12/03/2026,Traditional IRA,{ACCT_A},"FEE FOR 777,123,456",AAPL,APPLE INC,Cash,,,,,,3.00,,']
-        with self.assertRaisesRegex(B.Stop, 'privacy check'):
+        with self.assertRaisesRegex(B.Stop, 'long number'):
             B.build(positions(self.d), activity(self.d, rows))
 
     def test_b3_unknown_number_in_positions_text_cells_is_cut_or_stops(self):
@@ -407,7 +409,7 @@ class ReadOne(unittest.TestCase):
 
     def test_b3_activity_symbol_and_settlement_cells(self):
         base = f' 12/03/2026,Traditional IRA,{ACCT_A},DIVIDEND RECEIVED,SYM,APPLE INC,Cash,,,,,,3.00,,SETTLE'
-        for sym, settle, why in (('888777666', '', 'shaped like an account number'),
+        for sym, settle, why in (('888777666', '', 'symbol cell is not in the known shape'),
                                  ('AAPL', '888777666', 'cell "Settlement Date"'),
                                  ('AAPL', '12/04/2026 888777666', 'cell "Settlement Date"')):
             with self.subTest(sym=sym, settle=settle), tempfile.TemporaryDirectory() as d:
@@ -429,7 +431,9 @@ class ReadOne(unittest.TestCase):
         self.assertNotIn('888777666', msg)
 
     def test_b3_iso_date_in_free_text_is_not_mangled(self):
-        self.assertEqual(B.scrub('EXPIRED as of 2026-11-28 ref Z12-345678-1', set()), 'EXPIRED as of 2026-11-28 ref …6781')
+        self.assertEqual(B.free_text('EXPIRED as of 2026-11-28 ref Z12-345678-1', set(), 'Action', 'row 1'),
+                         'EXPIRED as of 2026-11-28 ref …6781')
+        self.assertEqual(B.free_text('AS OF 12-18-2026 AND 12/18/26', set(), 'Action', 'row 1'), 'AS OF 12-18-2026 AND 12/18/26')
 
     def test_b4_nan_infinity_and_exponent_stop_with_exit_2(self):
         for bad in ('NaN', 'Infinity', '-Infinity', 'sNaN', '1E1', '1e-3', '0x10', '1_000'):
@@ -477,6 +481,106 @@ class ReadOne(unittest.TestCase):
         rc, msg = run_main('--dir', str(self.d), '--no-activity', '--out', str(self.d / 'nope' / 'out.md'))
         self.assertEqual(rc, 2)
         self.assertIn('output folder does not exist', msg)
+
+
+class ReadTwo(unittest.TestCase):
+    """Counterexamples from independent read 2 (2026-12-04): R1 pipe, R2 look-alike characters, R3 odd forms, R4 numbers."""
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.d = Path(self.tmp.name)
+        self.addCleanup(self.tmp.cleanup)
+
+    def desc(self, text):
+        rows = good_rows()
+        rows[1] = rows[1].replace('SPDR GOLD', text)
+        return rows
+
+    def test_r1_pipe_in_a_text_cell_stops(self):
+        for text in ('NOTE 777|123|456 END', 'NOTE 777 | 123 | 456', 'A | B', 'TICK `X`'):
+            with self.subTest(text=text), tempfile.TemporaryDirectory() as d:
+                with self.assertRaisesRegex(B.Stop, 'outside the plain set'):
+                    B.build(positions(d, rows=self.desc(text)))
+        with tempfile.TemporaryDirectory() as d:
+            with self.assertRaisesRegex(B.Stop, 'outside the plain set'):
+                B.build(positions(d, rows=good_rows(ACCT_B, 'Roth Z5555|9999')))
+
+    def test_r1_the_last_check_alone_sees_through_a_pipe(self):
+        for leak in ('| 2 | GLD | NOTE 777|123|456 END | 18 |', '| 2 | NOTE 777 | 123 | 456 |', 'Z5555|9999'):
+            with self.subTest(leak=leak):
+                with self.assertRaisesRegex(B.Stop, 'privacy check'):
+                    B.privacy_check(leak, {ACCT_A, ACCT_B})
+
+    def test_r2_look_alike_characters_stop(self):
+        wide = ''.join(chr(ord(c) + 0xFEE0) for c in ACCT_B)                # full-width letter and digits
+        for text in (wide, '\uff17\uff17\uff17123456', 'caf\u00e9', '777\u200b123456', '\u0663 shares', 'X\u2212Y'):
+            with self.subTest(text=ascii(text)), tempfile.TemporaryDirectory() as d:
+                with self.assertRaisesRegex(B.Stop, 'outside plain ASCII'):
+                    B.build(positions(d, rows=self.desc(text)))
+        with tempfile.TemporaryDirectory() as d:
+            with self.assertRaisesRegex(B.Stop, 'outside plain ASCII'):
+                B.build(positions(d, rows=good_rows(ACCT_B, 'Roth ' + wide)))
+
+    def test_r3_unknown_number_in_odd_forms_never_reaches_the_output(self):
+        n = '888777666'
+        forms = ('REF888777666', '888777666REF', 'AB888777666', 'ref:888777666', 'ref=888777666', '[888777666]',
+                 '~888777666', '888777666x', '888777666/', '888/777/666', '888_777_666', '888 777 666', '888,777,666',
+                 '88877 7666', '$888777666', '888.777.666', '8-8-8-7-7-7-6-6-6', '(888)777-666 1')
+        for form in forms:
+            for where in ('pos', 'act_action', 'act_desc', 'name'):
+                with self.subTest(form=form, where=where), tempfile.TemporaryDirectory() as d:
+                    try:
+                        if where == 'pos':
+                            text, _, _ = B.build(positions(d, rows=self.desc(f'NOTE {form} END')))
+                        elif where == 'name':
+                            text, _, _ = B.build(positions(d, rows=good_rows(ACCT_A, f'IRA {form}')))
+                        else:
+                            cells = {'act_action': (f'FEE {form}', 'APPLE INC'), 'act_desc': ('DIVIDEND RECEIVED', f'REF {form}')}[where]
+                            row = f' 12/03/2026,Traditional IRA,{ACCT_A},{cells[0]},AAPL,{cells[1]},Cash,,,,,,3.00,,'
+                            if ',' in form:
+                                row = f' 12/03/2026,Traditional IRA,{ACCT_A},"{cells[0]}",AAPL,"{cells[1]}",Cash,,,,,,3.00,,'
+                            text, _, _ = B.build(positions(d), activity(d, [row]))
+                    except B.Stop:
+                        continue
+                    self.assertNotIn(n, B.alnum(text), form)
+
+    def test_r3_activity_symbol_must_be_a_symbol(self):
+        for sym in ('ref:888777666', 'X 888777666', 'AAPL|X', '888777', 'ABCDEFGHIJKLMNOPQ'):
+            with self.subTest(sym=sym), tempfile.TemporaryDirectory() as d:
+                row = f' 12/03/2026,Traditional IRA,{ACCT_A},DIVIDEND RECEIVED,{sym},APPLE INC,Cash,,,,,,3.00,,'
+                with self.assertRaisesRegex(B.Stop, 'symbol cell is not in the known shape'):
+                    B.build(positions(d), activity(d, [row]))
+
+    def test_r3_ordinary_text_is_left_alone(self):
+        for text in ('ISHARES 20+ YEAR TREASURY BOND ETF', 'AT&T INC COM', "MCDONALD'S CORP", 'PUT (KRE) DEC 18 26 $60 (100 SHS)',
+                     'TRANSFER OF $12,500.00 ON 12/18/2026', 'S&P 500 INDEX 3X', 'CLASS A: 1,000 SHARES', 'FUND 2045',
+                     'JAN 15 2027 $145 CALL', 'FEE $1,234,567.89 (Cash)'):
+            with self.subTest(text=text):
+                self.assertEqual(B.free_text(text, {ACCT_A}, 'Description', 'row 1'), text)
+
+    def test_r3_long_numbers_that_are_not_accounts_stop_and_are_not_cut(self):
+        self.assertEqual(B.free_text('CALL 1-800-555-0199', set(), 'Description', 'row 1'), 'CALL …0199')   # a lone word: cut, visibly
+        for text in ('CALL 1 800 555 0199', 'FUND 2025-2026 2027', 'CUSIP 03783 3100 12', 'TOTAL 1,234,567', '$12345678'):
+            with self.subTest(text=text):
+                with self.assertRaisesRegex(B.Stop, 'long number'):
+                    B.free_text(text, set(), 'Description', 'row 1')
+
+    def test_r4_malformed_numbers_stop(self):
+        for bad in ('(-5)', '(5', '5)', '+-5', '-+5', '1,00', '12,34', '1,,5', ',5', '5,', '$5%', '5%', '$-5', '1,2345',
+                    '0,001', '(', '$', '-', '5 5', '$ 5', '1.2.3', '(($5))'):
+            with self.subTest(bad=bad):
+                with self.assertRaisesRegex(B.Stop, 'is not a number'):
+                    B.money(bad, 'Amount', 'row 1')
+        with self.assertRaisesRegex(B.Stop, 'is not a number'):
+            B.build(positions(self.d), activity(self.d, [
+                f' 12/03/2026,Traditional IRA,{ACCT_A},DIVIDEND RECEIVED,AAPL,APPLE INC,Cash,,,,,,"1,00",,']))
+
+    def test_r4_well_formed_numbers_keep_their_value_and_sign(self):
+        D = B.Decimal
+        for cell, want in (('-$5.00', '-5.00'), ('($5.00)', '-5.00'), ('(5)', '-5'), ('+$1,234.56', '1234.56'), ('.5', '.5'),
+                           ('1,234,567.89', '1234567.89'), ('18', '18'), ('-2', '-2'), ('$0.00', '0.00'), (' $7,201.80 ', '7201.80'),
+                           ('+12.00', '12.00'), ('-.5', '-.5'), ('1234567', '1234567')):
+            with self.subTest(cell=cell):
+                self.assertEqual(B.money(cell, 'Amount', 'row 1'), D(want))
 
 
 if __name__ == '__main__':

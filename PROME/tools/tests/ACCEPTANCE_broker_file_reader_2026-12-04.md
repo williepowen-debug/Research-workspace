@@ -3,8 +3,9 @@
 **Written BEFORE the build** (PROME prome-8d, context 1dd4e1d3, desktop; `date` at write time in the commit body).
 Will's word: 2026-11-17 22:31 ET, "yes" (WQ-717). Purpose class: DOMAIN (the position record's input), not PROME process.
 
-reads: 1
+reads: 2
 - 2026-12-04, read 1 (one Sonnet reader, read-only, its own counterexamples, on a592dfbaa5): DEFECT FOUND, 4 blocking, 5 minor. Ledger `PROME/reports/2026-12-04_broker-file-reader-read1.md`.
+- 2026-12-04, read 2 (a second, fresh Sonnet reader, limited to the repair d3e55cbe88, its own neighbour counterexamples): DEFECT FOUND, 4 blocking, 7 minor. Ledger `PROME/reports/2026-12-04_broker-file-reader-read2.md`.
 
 ## What it is, in its own terms
 Will posts broker screenshots; a session transcribes every cell by eye. The reader replaces the eye for Fidelity:
@@ -67,3 +68,27 @@ Read 1 found four blocking defects. Each is fixed and each has a test built from
 - M3: "not given" covers a blank, `--` and `n/a` alike; the output now says so in its source section, and a holding with no basis is left out of the gain tie and counted in that line.
 - M4: a money-market line that carries a quantity and a price is classed as a holding, so the cash subtotal can read $0.00 while the account total is right; a duplicated row is summed twice with no flag; an activity file without an account-number column labels its accounts from text, so they read as absent from the positions file; a half-cent rounding difference at the broker would stop the run.
 - M5: `--positions` accepts any file name inside the folder; `--out` may point anywhere a session names.
+
+## Repair after read 2, 2026-12-04 11:28 ET (PROME prome-8d): IMPLEMENTED · TESTED by its author · this repair is NOT yet independently read
+Read 2 found that the first repair's guess-and-cut rules could be walked around. The second repair changes the direction of the rule: **what is not plainly ordinary stops the run; nothing odd is guessed at.**
+- **R1, the file's own number split by a table pipe reached the output.** A pipe or a backtick in any text cell now stops the run (text cells may hold letters, digits, spaces and `. , & ' ( ) $ % + * # : ; / -` only). The last check also tests each whole line, so a pipe cannot split a known number.
+- **R2, the number in full-width (look-alike) characters reached the output.** Any character outside plain ASCII in any data cell stops the run.
+- **R3, an unknown number glued to letters or odd punctuation reached the output.** A text cell that still holds seven or more digits with only spaces, commas, dots, dashes or slashes between them, after known numbers and lone account-shaped words are cut, stops the run. Calendar dates and dollar amounts with proper thousands commas are not counted. The activity file's symbol cell must be a plain symbol or an option code.
+- **R4, malformed numbers were read as different numbers** (`1,00` as 100, `(5` as 5, `(-5)` as plus 5). A number cell must match one whole shape: optional brackets, optional sign, optional dollar sign, digits with thousands commas in exact threes or none; anything else stops.
+- **Each has a test from the reader's own inputs** (class `ReadTwo`), and the suite was falsified again: 22 further deliberate breaks of these rules, all caught.
+- The real May 2026 layout still reads the same, byte for byte apart from the one new source line: 49 rows, 47 of 47, the same total, no cell cut.
+- **This is read 2 of a ceiling of three.** The next read is the last; a fix made after it is unreviewed, and a further read needs Will's named word.
+
+### Limits after read 2 (replace the first two bullets of "Limits added by read 1")
+- **An unknown account number can still pass** if it has six digits or fewer, or is broken up by characters other than space, comma, dot, dash and slash (for example brackets: `(888)777-666`), or is written as a dollar amount with thousands commas. The file's OWN numbers are caught in every separator form by the last check.
+- **A lone word of six or more digits is cut to its last four whatever it is** (an order number, a phone number, a date written 20261218), visibly (`…1218`). A long number that is not one lone word stops the run. So a file that carries such numbers in its text either shows cuts or stops; it never passes them silently.
+- **Text outside plain ASCII stops the run** (a registered-trademark sign or an accented letter in a description would stop it). The May 2026 file has none.
+- A pipe, backtick, underscore, equals sign, square bracket or tilde in a text cell stops the run.
+
+### Declared residue from read 2 (minor findings NOT fixed; dated 2026-12-04 11:28 ET)
+- M-c: a line after the first blank line with ONE populated cell is taken as a footer whatever it holds, so a data row quoted as a single cell would be skipped. Multi-cell rows stop.
+- M-d: a file NAME that carries an eight-digit date (`Portfolio_Positions_20261204.csv`) makes that date a "known number" and the run refuses every time. Fidelity's own names (`Portfolio_Positions_Dec-04-2026.csv`, `History_for_Account_X….csv`) run. Rename the file.
+- M-e: a footer clock with seconds, or a word after "ET", stops the run; an activity Settlement Date written `--` or `n/a` stops it. Unknown whether real files do this.
+- M-f: a quote glued to text (`"SPDR"GOLD`) is read by the CSV parser as `SPDRGOLD`.
+- M-g: a percentage cell is printed as the file writes it after a shape check; `1,00%` would print as written.
+- M-a and M-b of read 2 are closed as a side effect of R1 and R3 (a pipe stops; the output's source section now says what is cut).

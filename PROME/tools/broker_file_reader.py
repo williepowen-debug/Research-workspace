@@ -47,9 +47,17 @@ MONTHS = {m: i for i, m in enumerate(
 NOT_GIVEN = ('', '--', 'n/a', 'N/A')
 CENT = Decimal('0.01')
 ACCT_SHAPE = re.compile(r'^[A-Za-z]?\d{6,}$')
-ISO_DATE = re.compile(r'\d{4}-\d{2}-\d{2}')
 US_DATE = re.compile(r'\d{1,2}/\d{1,2}/\d{4}')
-NUMBER = re.compile(r'-?(\d+(\.\d+)?|\.\d+)')
+# A money or number cell, whole: optional brackets (a negative), optional sign, optional dollar sign, then digits
+# with thousands commas in threes or none at all. Anything else is not a number: no guessing at "1,00" or "(5".
+MONEY = re.compile(r'(?P<open>\()?(?P<sign>[+-])?\$?(?P<num>(?:[1-9]\d{0,2}(?:,\d{3})+|\d+)(?:\.\d+)?|\.\d+)(?P<close>\))?')
+# Free text may hold these characters only. No pipe or backtick (they would break the table and split a number).
+TEXT_OK = re.compile(r"[A-Za-z0-9 .,&'()$%+*#:;/\-]*")
+MONEY_IN_TEXT = re.compile(r'\$\d{1,3}(?:,\d{3})*(?:\.\d{1,2})?(?![\d,.])')
+DATE_IN_TEXT = re.compile(r'(?<![\d/-])(?:\d{4}-\d{1,2}-\d{1,2}|\d{1,2}[/-]\d{1,2}[/-]\d{2,4})(?![\d/-])')
+LONG_NUMBER = 7          # digits; a text cell holding this many between letters is not written
+OPTION_SYMBOL = re.compile(r'-[A-Z.]{1,6}\d{6}[PC][\d.]+')
+PLAIN_SYMBOL = re.compile(r'[A-Za-z0-9.*/ \-]{1,15}')
 CONTROL = re.compile(r'[\x00-\x1f\x7f\x85  ]')
 EDGE = '().,;:#"\'*'
 
@@ -76,7 +84,7 @@ def mask_name(name):
 
 def account_shaped(word):
     core = word.strip(EDGE)
-    return bool(core) and not ISO_DATE.fullmatch(core) and bool(ACCT_SHAPE.match(core.replace('-', '')))
+    return bool(core) and not DATE_IN_TEXT.fullmatch(core) and bool(ACCT_SHAPE.match(core.replace('-', '')))
 
 
 def scrub_known(text, tokens):
@@ -87,14 +95,27 @@ def scrub_known(text, tokens):
     return text
 
 
-def scrub(text, tokens):
-    """Free text with every known account token, and every account-shaped word, cut to its last four."""
-    parts = re.split(r'(\s+)', scrub_known(text, tokens))
+def free_text(cell, tokens, what, where):
+    """A text cell for the output. Two things are cut to their last four: a known account number, and a lone
+    word shaped like one (a letter or none, then six or more digits, dashes allowed). Nothing else is altered:
+    a character outside the plain set, or any other long number, stops the run instead of being guessed at.
+
+    "Long number" = LONG_NUMBER or more digits with only spaces, commas, dots, dashes or slashes between them
+    (so letters, brackets and currency signs end a number); a calendar date and a dollar amount with proper
+    thousands commas are not counted."""
+    s = cell.strip()
+    if not TEXT_OK.fullmatch(s):
+        raise Stop(f'{where}: cell "{what}" holds a character outside the plain set; not written')
+    parts = re.split(r'(\s+)', scrub_known(s, tokens))
     for i, word in enumerate(parts):
         if account_shaped(word):
             core = word.strip(EDGE)
             parts[i] = word.replace(core, '…' + core.replace('-', '')[-4:])
-    return ''.join(parts)
+    s = ''.join(parts)
+    for part in re.split(r'[^0-9 ,./\-]+', DATE_IN_TEXT.sub('x', MONEY_IN_TEXT.sub('x', s))):
+        if len(re.sub(r'\D', '', part)) >= LONG_NUMBER:
+            raise Stop(f'{where}: cell "{what}" holds a long number that is not a known account; not written')
+    return s
 
 
 def money(cell, what, where, required=True):
@@ -104,14 +125,11 @@ def money(cell, what, where, required=True):
         if required:
             raise Stop(f'{where}: required cell "{what}" is blank')
         return None
-    neg = s.startswith('(') and s.endswith(')')
-    t = s.strip('()').replace('$', '').replace(',', '').replace('%', '').strip()
-    if t.startswith('+'):
-        t = t[1:]
-    if not NUMBER.fullmatch(t):          # plain decimals only: no NaN, Infinity or exponent form
+    m = MONEY.fullmatch(s)               # plain decimals only: no NaN, Infinity, exponent, lone bracket or odd comma
+    if not m or bool(m.group('open')) != bool(m.group('close')) or (m.group('open') and m.group('sign')):
         raise Stop(f'{where}: cell "{what}" is not a number')
-    v = Decimal(t)
-    return -v if neg else v
+    v = Decimal(m.group('num').replace(',', ''))
+    return -v if (m.group('open') or m.group('sign') == '-') else v
 
 
 def percent(cell, what, where):
@@ -174,6 +192,9 @@ def table_block(text, first_header_cell, label):
             raise Stop(f'{label} row {n}: {len(r)} fields where the header has {len(header)}')
         if any(CONTROL.search(c) for c in r):
             raise Stop(f'{label} row {n}: a cell holds a line break or a control character')
+        if any(ord(ch) > 126 for c in r for ch in c):
+            raise Stop(f'{label} row {n}: a cell holds a character outside plain ASCII (a look-alike digit or '
+                       'letter cannot be told from a real one); not written')
         data.append(dict(zip(header, r)))
     footer = []
     for r in records[end:]:
@@ -230,7 +251,7 @@ def read_positions(path, tokens=()):
         acct = d['Account Number'].strip()
         if not acct:
             raise Stop(f'{where}: no account number')
-        name = scrub(d['Account Name'].strip(), tokens)
+        name = free_text(d['Account Name'], tokens, 'Account Name', where)
         if acct not in accounts:
             accounts[acct] = {'name': name, 'rows': []}
             order.append(acct)
@@ -241,12 +262,13 @@ def read_positions(path, tokens=()):
                'value': money(d['Current Value'], 'Current Value', where),
                'pct': percent(d['Percent Of Account'], 'Percent Of Account', where)}
         if raw_sym.lower() == 'pending activity':
-            row.update(kind='pending', symbol='Pending activity', desc=scrub(raw_desc, tokens))
+            row.update(kind='pending', symbol='Pending activity',
+                       desc=free_text(raw_desc, tokens, 'Description', where))
         elif d['Quantity'].strip() == '' and d['Last Price'].strip() == '':
             if not raw_desc.upper().startswith('HELD IN '):
                 raise Stop(f'{where}: no quantity and no price, and not a known cash line')
             row.update(kind='cash', symbol=typed(raw_sym, r'[A-Z]{1,8}\*{0,2}', 'Symbol', where),
-                       desc=scrub(raw_desc, tokens))
+                       desc=free_text(raw_desc, tokens, 'Description', where))
         else:
             row['kind'] = 'holding'
             row['qty'] = money(d['Quantity'], 'Quantity', where)
@@ -263,8 +285,8 @@ def read_positions(path, tokens=()):
             else:
                 if account_shaped(raw_sym) or re.search(r'\d{6,}', raw_sym):
                     raise Stop(f'{where}: the symbol cell holds a long run of digits; not written')
-                row['symbol'] = typed(raw_sym, r'[A-Za-z0-9.*/ \-]{1,15}', 'Symbol', where)
-                row['desc'] = scrub(raw_desc, tokens)
+                row['symbol'] = typed(raw_sym, PLAIN_SYMBOL.pattern, 'Symbol', where)
+                row['desc'] = free_text(raw_desc, tokens, 'Description', where)
         accounts[acct]['rows'].append(row)
     labels = {}
     for acct in order:
@@ -333,15 +355,15 @@ def read_activity(path, tokens):
         where = f'{label} row {n}'
         acct = d.get('Account Number', '').strip()
         sym = d['Symbol'].strip()
-        if account_shaped(sym):
-            raise Stop(f'{where}: the symbol cell is shaped like an account number; not written')
+        if sym and not OPTION_SYMBOL.fullmatch(sym) and not (PLAIN_SYMBOL.fullmatch(sym) and not re.search(r'\d{6,}', sym)):
+            raise Stop(f'{where}: the symbol cell is not in the known shape; not written')
         settle = d.get('Settlement Date', '').strip()
         rows.append({
             'n': n, 'date': typed(d['Run Date'], US_DATE.pattern, 'Run Date', where),
-            'acct': last4(acct) if acct else (scrub(d.get('Account', '').strip(), tokens) or 'not given'),
-            'action': scrub(d['Action'].strip(), tokens),
+            'acct': last4(acct) if acct else (free_text(d.get('Account', ''), tokens, 'Account', where) or 'not given'),
+            'action': free_text(d['Action'], tokens, 'Action', where),
             'symbol': scrub_known(sym, tokens),
-            'desc': scrub(d.get('Description', '').strip(), tokens),
+            'desc': free_text(d.get('Description', ''), tokens, 'Description', where),
             'qty': money(d['Quantity'], 'Quantity', where, required=False),
             'price': money(col(d, 'Price ($)', 'Price'), 'Price', where, required=False),
             'fees': money(col(d, 'Fees ($)', 'Fees'), 'Fees', where, required=False),
@@ -391,6 +413,9 @@ def render(pos, pos_checks, act, act_checks, act_breaks):
          + ' (last four only).',
          '- **Activity file:** ' + (f"`{mask_name(act['name'])}`, {len(act['rows'])} rows." if act else 'no activity file supplied.'),
          '- **"not given"** in a cell means the file leaves it blank or writes `--` or `n/a`; it is never a zero.',
+         '- **Text cells** are the file\'s own words. The one alteration: a known account number, or a lone word '
+         'shaped like one, is cut to its last four (shown as …1234). Any other long number in a text cell stops '
+         'the run; none is written.',
          '']
     for acct in pos['order']:
         a = pos['accounts'][acct]
@@ -428,10 +453,11 @@ def render(pos, pos_checks, act, act_checks, act_breaks):
 def privacy_check(text, tokens):
     """Refuse to release text that carries a known account number in ANY separator form, or any account-shaped word.
 
-    Each table cell and each line is stripped to letters and digits before the test, so commas, spaces of any
-    kind, dots, dashes and brackets inside a number cannot hide it. A false alarm stops the run; that is the
-    intended direction."""
-    cells = [alnum(c) for line in text.split('\n') for c in line.split('|')]
+    Each table cell AND each whole line is stripped to letters and digits before the test, so commas, spaces of
+    any kind, dots, dashes, brackets and table pipes inside a number cannot hide it. A false alarm stops the run;
+    that is the intended direction."""
+    lines = text.split('\n')
+    cells = [alnum(c) for line in lines for c in line.split('|')] + [alnum(line) for line in lines]
     for tok in tokens:
         for probe in {alnum(tok), re.sub(r'\D', '', tok)}:
             if len(probe) >= 6 and any(probe in c for c in cells):
