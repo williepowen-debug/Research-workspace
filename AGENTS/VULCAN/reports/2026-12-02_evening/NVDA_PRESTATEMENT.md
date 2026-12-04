@@ -74,3 +74,10 @@ The text above stands; this adds a reading the pre-statement lacked (it gave the
 
 **What I would check on a 12b-25, in order:** Part III's stated reason (verbatim); Part IV(3); any auditor letter attached (Rule 12b-25(c)); same-day NVDA price vs SMH and SPY (supplier-led signature items 1 and 2 above); HYG.
 **What would change this reading:** a stated administrative cause with Part IV(3) NO and the 10-Q inside five days reads as process, not governance, whatever the market does that day.
+
+## Addendum 2026-12-04T15:30:21Z (10:30 ET), BEFORE the 12/04 close and before any 10-Q or NT 10-Q: how today's grade reads items 3 and 4 (RED ML-RED-349)
+
+The text above stands as committed; this narrows how the close is graded, and the narrowing is binding on that grade (KB-529).
+- **Item 3 (payer capex silent)** cannot fail on a non-earnings day, so it is reported but carries no weight in a one-day grade.
+- **Item 4 and the "what would change this reading" HYG line:** on a rates-rally day a raw HYG price hides spread widening. The test is now **duration-adjusted HYG = HYG return minus (SHY + 0.21 × (IEF − SHY))** (HYG duration about 3, an ASSUMPTION). The line is crossed at **−0.5% or below** (about 17bp of HY widening), **or at LIQUID's HY OAS +15bp or more on the day**. The raw "HYG at or below −0.5%" line is withdrawn for rally days. RSP losing to SPY stays as written.
+- **Label:** today's fall sorts by OpenAI exposure in both the payer tier and the chip tier (KB-529). A break of that shape is tenant-weighted, not purely supplier-led. It sits closer to the S1 capex branch and the S5 financing letters than the reference days did, and the grade will say so.
