@@ -28,6 +28,7 @@
 | Q22 | did the 12/03 fall sort by crypto/fintech exposure, core supplier, size or beta (all 167 holdings) | ANSWERED 12/03: beta only (t −3.8); flagged +0.07 pts (t +0.2); no supplier class; CUBI alone | `studies/2026-12-03_Q22/` |
 | Q23 | high-volume down day (2.5x volume, −1.5%): further fall within 19 sessions | TESTED, NO EDGE (12/03): 51.6% vs 53.5% ordinary down days (31 vs 157 episodes), z −0.19; B and C NO EDGE | `studies/2026-12-03_Q23/` |
 | Q24 | funding stress (LIQUID's SOFR99−IORB +30 bp ×2) and KRE over 19 sessions | TOO FEW TO SAY (12/03): 6 episodes since 2018, 4 of 6 a further 3% lower vs 56% base; +15 bp tier 10 of 17 | `studies/2026-12-03_Q24/` |
+| Q25 | after a 5% KRE fall over 20 sessions with credit calm (Baa up under 20 bp), a 1.9% rise within 19 | TESTED, NO EDGE (12/03, 2006–17): 75.0% vs 67.0%, z +1.13; KRE moves more both ways after weak stretches | `studies/2026-12-03_Q25/` |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
 
 **Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.
