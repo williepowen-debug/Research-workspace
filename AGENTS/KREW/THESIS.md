@@ -52,7 +52,7 @@
 - **Regime now:** no bank, credit, funding or regulator event (REGINALD); the odds above cover a market-driven sector move. **A bank-specific event named by REGINALD suspends them:** the view then says the odds do not cover it, until a test or a rule says otherwise.
 - **The view is wrong if:** a close above $68.54 within 5 sessions (the break was noise); KRE rising on yield-up days more than once; shares outstanding falling with price and KBWB without refilling (an exit from the fund); the KRE–KBWB correlation under 0.75.
 - **Watch list (each would move the regime or test a line, never by itself the odds):** the Baa spread (FRED BAA10Y) up 20 bp or more over 20 sessions while KRE is 5% or more down over 20 (the credit candidate; +2 bp at 12/02); LIQUID's funding alarm arming (SOFR99 − IORB +30 bp on 2 ordinary days; +17 at 12/02); Fed repo facility use of $15B or more on an ordinary day (one past case, 2/2026, then −11.8%); a bank-specific event named by REGINALD.
-- **Unknown, and what would resolve it:** who opened the 12/03 puts (OCC open-interest change); 12/03 shares outstanding (State Street); whether the crypto and encryption fear has a channel into banks (REGINALD's; Q22 detected none inside KRE's cross-section, which does not exclude one).
+- **Unknown, and what would resolve it:** who opened the 12/03 puts (OCC open interest, posted the morning of 12/04; the 20:44 ET file was still the 12/02 close); 12/03 shares outstanding (State Street); whether the crypto and encryption fear has a channel into banks (REGINALD's; Q22 detected none inside KRE's cross-section, which does not exclude one).
 
 ## 4. Inputs, named (never restated as KREW's own)
 

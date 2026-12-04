@@ -11,7 +11,7 @@
 | Breadth at the close | 165 of 167 holdings down; median −1.96%; 11 down 3% or more, 1 down 5% or more | Yahoo 1-minute bars 15:59, State Street 12/02 weights |
 | **Your 10:43 ET ask (CUBI)** | **CUBI still led at the close: −7.28%**, the only holding down 5% or more; next BANC −3.69%, MCB −3.51%, WAL −3.51%, NBHC −3.43%. Top 10 contributions −0.37 of −2.08 pts | same |
 | Volume | 47.4M shares (one-year full-day high 44.6M on 2/27; a normal day about 10M) | Yahoo, may include pre-market |
-| Options | puts about 293k contracts, put/call 9.4: above the two-year OCC record (284k on 3/11/2026); largest lines Jan-27 65P, Jan-27 60P, Mar-27 60P | Yahoo chain read 16:10 ET, partial and cross-vendor until OCC posts tonight |
+| Options | puts **303,672** contracts, put/call 8.99: the two-year OCC high (prior 284k on 3/11/2026); largest lines Jan-27 65P, Jan-27 60P, Mar-27 60P; who opened them unknown until OCC open interest posts 12/04 | OCC volume query, posted 12/03 evening (primary) |
 | Shares out | 58.45M on 12/02, +3.3% on the day (creations as price fell); 12/03 not yet posted | State Street, official |
 
 **Cause on the record (yours and WALTER's, not KREW's):** no bank, credit, funding or regulator event; the fall began about 05:25 ET after bitcoin's overnight fall and the 12/02 post-quantum statements (IBIT −12.0% at the close).

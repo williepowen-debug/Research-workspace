@@ -4,7 +4,7 @@
 
 **Page line (UNSCORED, dated 2026-12-03):** KRE broke its $68.32 support on a fear shock, not rates. Odds through 12/31 (THESIS.md v3): a close under $65 50%, under $60 8%, back at or above $68.32 65%.
 
-**What the evidence implies for KRE:** still no directional edge beyond the base rate, but the base rate moved down with the price. The 12/03 close was $67.02 (−2.09%; KBWB −1.64%, SPY +0.04%, 10Y about flat). No bank event (REGINALD); bitcoin −12% and the post-quantum alert (WALTER); 165 of 167 holdings fell. Record volume (47.4M, Yahoo) and puts (about 293k, provisional). Q8, Q10 and Q15 (days like this) showed no edge. No tested tilt: Q21's 100-year drawdown effect (bank stocks 12–16% under their high fell a further 10.5% about 3 times as often) is partly volatility, and the rest falls just short of the bar (Q27, z 2.91).
+**What the evidence implies for KRE:** still no directional edge beyond the base rate, but the base rate moved down with the price. The 12/03 close was $67.02 (−2.09%; KBWB −1.64%, SPY +0.04%, 10Y about flat). No bank event (REGINALD); bitcoin −12% and the post-quantum alert (WALTER); 165 of 167 holdings fell. Record volume (47.4M, Yahoo) and puts (303,672, OCC: a two-year high; no signal by Q23). Q8, Q10 and Q15 (days like this) showed no edge. No tested tilt: Q21's 100-year drawdown effect (bank stocks 12–16% under their high fell a further 10.5% about 3 times as often) is partly volatility, and the rest falls just short of the bar (Q27, z 2.91).
 
 **Horizon:** through Thu 2026-12-31 (19 sessions).
 
