@@ -33,6 +33,7 @@
 | Q27 | is Q21's drawdown effect more than volatility? | INCONCLUSIVE (12/03): +7.6 pts per episode beyond volatility-matched days, z 2.91 (bar 3); 1990–2026 +5.7, z 1.59; Q21 leaves the under-$60 line | `studies/2026-12-03_Q27/` |
 | Q28 | weak banks with widening vs calm credit: banks 1926–85 (monthly Baa over Treasury) + KRE 2018–26, pooled and by source | DEFINED 12/03, NOT RUN: runs 12/04 by Will's word | (not yet) |
 | Q29 | ETF short interest unusually high against its own history: the next 19 sessions against the fund's own drift (KRE plus 14 SPDR ETFs, 2019–2026) | INCONCLUSIVE (12/04): 231 episodes, +1.38 pts over own drift, t 2.95 (bar 3); 2024 on +2.27 (t 3.68); month-clustered t 2.01 (post-hoc); high short interest was followed by slightly BETTER returns; KRE 11/13 is HIGH | `2026-12-04_short-interest-peers/` |
+| Q30 | calm day after the record put day: do puts keep building, and do short-dated $62–66 puts build (OCC file for the 12/04 close) | DEFINED 12/04, NOT READ: reads Monday 12/07 with the OCC file | (not yet) |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
 
 **Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.
@@ -418,3 +419,28 @@
 **Mapping, fixed now:** whatever the result, no odds line moves: the outcome is a return against drift, not a close beyond a threshold (THESIS.md § 2 Match), and positioning is rung 3 (weight 0). An INFORMATIVE result enters the view as a described regime fact and goes to TERRY for a tradeability read, net of costs.
 
 **Limits:** shares outstanding swing hard (KRE moved ±30% in a week in November), so the ratio is noisy; FINRA history starts 2017; one issuer family; the 2020 crash sits inside the sample; the funds' outcomes overlap in time (one market), so 30 episodes across funds are fewer independent cases than they look.
+
+## Q30 — On the first calm day after the record put day, do KRE put positions keep building, and do short-dated near-the-money puts build? (written 2026-12-04 17:36 EST (`date`), BEFORE the OCC file for the 12/04 close is fetched or any 12/04 options volume is read; Will in this window 17:36 ET: "ok go" to KREW's plan item 2)
+
+**Why now:** the 12/03 record put day left +129,427 put open interest, mostly January to March at $55–65 (OBS-KRW-078). KREW put "someone knows something about banks" at well under one in five and named a calm-day build of short-dated near-the-money puts as the sign that would raise it. This fixes what that sign is before the file that can show it is read.
+
+**Seen already, so NOT blind:** the 12/04 session itself: KRE settled 66.77 (-0.37%), range 66.42–67.93, above the 12/03 low 66.01 (OBS-KRW-084). By the definition below 12/04 is CALM (known now). Not seen: any 12/04 options volume or open interest.
+
+**Data:** OCC series search for KRE (one plain-curl request, as `options/2026-12-04/`), the file showing the 12/04 close, compared line by line with `options/2026-12-04/source/occ_series_search_KRE.txt` (12/03 close). **Vintage check first:** the file is the 12/04 close only if its open interest differs from the 12/03-close file on lines that traded 12/04; if it is unchanged, it is stale: re-pull later, never read it as a zero change. Lines that expired on 12/04 are left out of both sides.
+
+**Calm day:** KRE's settled close within 1% of the prior close and above the 12/03 low (66.01). 12/04 qualifies.
+
+**Measures (puts only, net change in open interest, 12/03 close to 12/04 close):**
+- M1, all KRE puts with expiry after 2026-12-04.
+- M2, short-dated near the money: expiries 2026-12-11 to 2027-01-15 inclusive, strikes $62 to $66 inclusive. Reference, seen: on 12/03 this bucket changed +30,259 to 341,821 open.
+
+**States, fixed now (thresholds are judgment, not calibrated: KREW holds no open-interest history to rank them):**
+- BUILD: M1 +50,000 or more. UNWIND: M1 -50,000 or less. Otherwise FLAT.
+- SHORT-DATED BUILD: M2 +15,000 or more (half of the 12/03 change, on a day without a fall).
+- The "informed bet" sign is BUILD and SHORT-DATED BUILD together. BUILD without it reads as more insurance; FLAT or UNWIND reads as the hedging pausing or coming off.
+
+**Grade:** one observation: SEEN, never INFORMATIVE. It cannot show buyer or seller, nor who traded.
+
+**Mapping, fixed now:** no odds line moves (positioning is rung 3, weight 0). If the informed-bet sign shows: tell Will that session, send REGINALD one ASK (is there a named bank event?), and raise the "someone knows something" estimate from "well under one in five" in words, with the file cited. If FLAT or UNWIND: record that the informed reading weakened. Every state goes to TERRY as context.
+
+**Limits:** one day; thresholds unranked against history; open interest nets both sides; a market maker's hedge and an investor's bet look the same here.
