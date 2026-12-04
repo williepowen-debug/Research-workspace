@@ -4,7 +4,29 @@ import contextlib, io, json, tempfile, unittest
 from pathlib import Path
 import dispatch_card as d
 
-DESKS = ["CYPHER", "GIBBS", "CARL", "RED", "TERRY", "HENRY", "VIOLET", "CATO"]
+DESKS = ["CYPHER", "GIBBS", "CARL", "RED", "TERRY", "HENRY", "VIOLET", "CATO", "YEYOU", "BARON", "ATHENA"]
+ROSTER = """# roster fixture
+## ACTIVE (2)
+### DOMAIN ACTIVE
+| Agent | Domain |
+|---|---|
+| CYPHER | cyber |
+| GIBBS | banks |
+## TIER-2 — spawned as needed (1)
+| HENRY | macro |
+## DORMANT — revive only on explicit need (1)
+| Agent | Domain | Why dormant |
+|---|---|---|
+| BARON | policy | dormant since 5/08 |
+*(GIBBS moved dormant to ACTIVE; a mention outside the table is not a row.)*
+## RETIRED — moved out of the live tree
+**YEYOU** — RETIRED 2026-09-05. **GIBBS** named in passing here stays routable (live table wins).
+## ARCHIVE SOURCES — do not launch (folder left in place)
+ATHENA (reading / knowledge). *(VIOLET removed to ACTIVE)*
+## SPECIAL
+**CATO** — SPECIAL, without automatic launch or signal-routing eligibility.
+**RAV** — reviewer.
+"""
 
 
 def card(n=1, **kw):
@@ -26,6 +48,7 @@ class Dispatch(unittest.TestCase):
         (self.root / "AGENTS" / "WALTER" / "routed").mkdir(parents=True)
         (self.root / "BOARD").mkdir()
         (self.root / "PROME" / "inbox").mkdir(parents=True)
+        (self.root / "PROME" / "ROSTER.md").write_text(ROSTER)
         for f in ("route_log.tsv", "delivery_log.tsv"):
             (self.root / "AGENTS" / "WALTER" / "routed" / f).write_text("header\n")
 
@@ -88,6 +111,29 @@ class Dispatch(unittest.TestCase):
             self.assertIn("CATO", out)
             self.assertIn("never routed", out)
             self.assertEqual(self.files(), before)
+
+    def test_D4b_roster_dormant_retired_archive_refused_live_names_pass(self):
+        before = self.files()
+        for desk in ("BARON", "YEYOU", "ATHENA"):
+            rc, out = self.run_cards([card(info=["GIBBS", desk])])
+            self.assertEqual(rc, 2, desk)
+            self.assertIn(f"{desk} on INFO: never routed", out)
+            self.assertEqual(self.files(), before)
+        rc, out = self.run_cards([card(action=["GIBBS"], info=["VIOLET"])], "--check")
+        self.assertEqual(rc, 0, out)
+
+    def test_D4c_missing_or_headless_roster_fails_closed(self):
+        before = self.files()
+        r = self.root / "PROME" / "ROSTER.md"
+        r.write_text(ROSTER.replace("## DORMANT", "## SLEEPING"))
+        rc, out = self.run_cards([card()])
+        self.assertEqual(rc, 2)
+        self.assertIn("failed closed", out)
+        r.unlink()
+        rc, out = self.run_cards([card()])
+        self.assertEqual(rc, 2)
+        self.assertIn("ROSTER.md not found", out)
+        self.assertEqual(self.files(), [f for f in before if f != "PROME/ROSTER.md"])
 
     def test_D5_missing_body_refused(self):
         before = self.files()

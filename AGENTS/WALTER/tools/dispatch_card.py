@@ -16,8 +16,12 @@ Refusals (nothing is written for ANY card in the batch if one card is refused):
   * empty body, or a body with no line other than headings (11/13: handoffs shipped header-only)
   * text that looks shell-damaged: a figure that lost its leading digits after `$` (".8B", " .5 billion")
     or an expanded shell path ("/bin/bash") (11/09: an unquoted heredoc turned "$8B" into "B")
-  * a recipient never eligible for signals: CATO (PROME/ROSTER.md, WQ-255, Will 2026-09-26: "without
-    automatic launch or signal-routing eligibility"; SIG-W-20261019-012 routed it anyway)
+  * a recipient PROME/ROSTER.md says does not run, read from the roster at every run, not from a hand list
+    (PROME prome-8d 2026-12-04 10:37 ET, DOCKET line 1333; seven copies went to YEYOU, BARON and CATO): every
+    name in § DORMANT's table and in § RETIRED; the § ARCHIVE SOURCES, § TOOL-CLASS and § OFF-FLEET names; and
+    a § SPECIAL entry whose text says it has no signal-routing eligibility (CATO, WQ-255, Will 2026-09-26).
+    A name in a live table (ACTIVE or TIER-2) is never refused. No roster, or no § DORMANT or § RETIRED
+    heading in it, refuses every card: the check fails closed. A revival is Will's word written into ROSTER.
   * TERRY on the INFO line (TERRY is BOARD-only; Rule 10)
   * a recipient with no AGENTS/<NAME>/ directory, a duplicate recipient, or an existing card/handoff path
   * a BOARD filename over 240 bytes (2026-11-18: a 300-byte slug raised ENAMETOOLONG at the first write;
@@ -49,11 +53,42 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 PULL_INFO_ONLY = {"CARL", "RED"}
 BOARD_ONLY = {"TERRY"}
-NEVER_ROUTE = {"CATO": "PROME/ROSTER.md CATO row (WQ-255, Will 2026-09-26): no signal-routing eligibility",
-               # 2026-11-27: outside check found 6 cards (20261124-014/-015/-018/-019, 20261125-017/-019) delivered
-               # to these two, all unread. ROSTER wins; a revival is Will's word and removes the entry.
-               "YEYOU": "PROME/ROSTER.md RETIRED (WQ-181, Will 2026-09-05)",
-               "BARON": "PROME/ROSTER.md DORMANT since 5/08; revive only on Will's word"}
+ROSTER_REL = "PROME/ROSTER.md"
+
+
+def roster_never_route(root):
+    """{NAME: reason} for every recipient PROME/ROSTER.md says does not run. Raises ValueError when the roster
+    is missing or lacks a § DORMANT or § RETIRED heading, so the caller refuses (fail closed)."""
+    path = root / ROSTER_REL
+    if not path.is_file():
+        raise ValueError(f"{ROSTER_REL} not found")
+    text = path.read_text(encoding="utf-8")
+    secs = {}
+    for m in re.finditer(r"^## ([^\n]*)\n(.*?)(?=^## |\Z)", text, re.M | re.S):
+        secs.setdefault(m.group(1).split()[0].strip("—-").upper(), m.group(2))
+    for need in ("DORMANT", "RETIRED"):
+        if need not in secs:
+            raise ValueError(f"{ROSTER_REL} has no '## {need}' heading")
+    live = set()
+    for key in ("ACTIVE", "TIER-2"):
+        live |= set(re.findall(r"^\| ([A-Z][A-Z0-9_-]+) \|", secs.get(key, ""), re.M))
+    out = {}
+    for n in re.findall(r"^\| ([A-Z][A-Z0-9_-]+) \|", secs["DORMANT"], re.M):
+        out[n] = f"{ROSTER_REL} § DORMANT"
+    for n in re.findall(r"\*\*([A-Z][A-Z0-9_-]+)\*\*", secs["RETIRED"]):
+        out[n] = f"{ROSTER_REL} § RETIRED"
+    arch = secs.get("ARCHIVE", "").split("*(")[0]
+    for n in re.findall(r"\b([A-Z][A-Z0-9_-]+) \(", arch):
+        out[n] = f"{ROSTER_REL} § ARCHIVE SOURCES (do not launch)"
+    for key, label in (("TOOL-CLASS", "TOOL-CLASS (not an agent)"), ("OFF-FLEET", "OFF-FLEET (never route)")):
+        for n in re.findall(r"^- \*\*([A-Z][A-Z0-9_-]+)\*\*", secs.get(key, ""), re.M):
+            out[n] = f"{ROSTER_REL} § {label}"
+    for m in re.finditer(r"^\*\*([A-Z][A-Z0-9_-]+)\*\*(.*?)(?=^\*\*[A-Z]|\Z)", secs.get("SPECIAL", ""), re.M | re.S):
+        if "signal-routing eligibility" in m.group(2):
+            out[m.group(1)] = f"{ROSTER_REL} § SPECIAL: no signal-routing eligibility"
+    return {n: why for n, why in out.items() if n not in live}
+
+
 REQUIRED = ["id", "slug", "title", "body", "source", "origin", "action", "info", "precedence", "signal_type",
             "confidence", "confidence_language", "cluster", "domain", "entities", "dispatch_note",
             "route_origin", "route_summary"]
@@ -147,9 +182,14 @@ def plan(card, root, runtime):
     names = [r for r, _ in recips]
     for r in sorted({n for n in names if names.count(n) > 1}):
         errs.append(f"{r} appears more than once on action/info")
+    try:
+        never = roster_never_route(root)
+    except ValueError as e:
+        errs.append(f"roster check failed closed, every recipient refused: {e}")
+        never = {}
     for r, role in recips:
-        if r in NEVER_ROUTE:
-            errs.append(f"{r} on {role}: never routed ({NEVER_ROUTE[r]})")
+        if r in never:
+            errs.append(f"{r} on {role}: never routed ({never[r]})")
         if r == "TERRY" and role == "INFO":
             errs.append("TERRY never on INFO (BOARD-only)")
         if r != "PROME" and not (root / "AGENTS" / r).is_dir():
