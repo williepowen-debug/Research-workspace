@@ -1,0 +1,23 @@
+MEANING CHANGED: the fixed order now also binds "substantive progress updates", which USER.md scopes to "morning and close"; and the critical-blocker slot is left ambiguous.
+2 blocking · 2 minor
+
+Q1 Fidelity (VERIFIED). USER.md l.29: "Every PROME brief, morning and close, in that order; a brief with no decision says so in one line and starts at what changed", order from the quote: "Decisions FIRST when my ruling is needed ... then what changed, what it means for positioning, and what you expect next." BOOT l.72: "decisions first when his ruling is needed, then what changed, what it means for positioning, and what is expected next; a brief with no decision says so in one line and starts at what changed." Order, parts and no-decision clause match. Dropped: "morning and close" (the scope words). The sentence's own scope is the paragraph's header: "boot, substantive progress updates and closeout".
+
+B1 Scope widened (VERIFIED text, INFERRED consequence). USER.md: "Every PROME brief, morning and close". BOOT l.72 header: "applies to boot, substantive progress updates and closeout" plus "The ORDER of a brief is ...". A session before the edit gave mid-session progress updates under the WQ-525 rule only (decisions/blocker, then findings). After, the four-part order (incl. positioning and expected next) reads as binding on progress updates too. Change: either state "boot and closeout briefs" in the sentence, or say progress updates keep the WQ-525 lead only.
+
+B2 Two orders, blocker unplaced (VERIFIED). l.72 sentence 1: "After required Will-decision blocks and any critical blocker, lead with the findings..." vs new: "decisions first ..., then what changed..., a brief with no decision ... starts at what changed". The new sentence has no blocker slot. A reader with no decision and a critical blocker could start at "what changed" (new sentence) or at the blocker (sentence 1). Also the "Required operational accounting" and the delta-brief ("what moved since, corrections, decisions due, the book's exposure", l.81, which puts decisions third and says "still applies") are other orders. Change: add "(a critical blocker stays ahead of what changed)" or "decisions, then any critical blocker, then what changed", and say the delta brief is the stated exception, or that it follows the same order.
+
+M1 (VERIFIED) "Within that order, use editorial judgment ... not mandatory categories, headings or a fixed number of findings": scope is clear (order fixed; contents/headings/count free). A stranger may still ask whether "what it means for positioning" and "what is expected next" are mandatory categories. Fine in practice: they come from USER.md, not new here.
+
+M2 (INFERRED) "what changed" (new) vs "the findings most worth Will's attention" (sentence 1) are not identified; "findings" includes discoveries with no trade implication, and "positioning" is a separate slot. A stranger may put findings under "what changed" and drop non-trade discoveries from "positioning". Low risk.
+
+Q4 Summary: before = USER.md for boot/close briefs plus WQ-525 for all updates; after = four-part order for all updates and blocker ambiguity (B1, B2). Otherwise nothing else differs.
+
+## Follow-up read of the fix
+NO RULE'S MEANING CHANGED
+0 blocking · 1 minor
+
+(1) VERIFIED. Appended: "The order of the morning and close briefs is set by `USER.md` § Brief shape, which is not restated here." USER.md l.29: "Every PROME brief, morning and close, in that order". Same scope words, no order restated, nothing added. It is a pointer only.
+(2) VERIFIED. Scope: "morning and close" matches USER.md exactly, and the header's "substantive progress updates" is untouched (B1 gone). Blocker: sentence 1 "After required Will-decision blocks and any critical blocker, lead with the findings..." is untouched and the new sentence names no order, so it places or displaces nothing (B2 gone). Delta brief (l.81) is unchanged; the pre-existing tension with USER.md's order is neither worsened nor fixed.
+(3) Counterexample attempted: a no-decision brief with a critical blocker. Before: the blocker slot from sentence 1 vs USER.md "starts at what changed" (already ambiguous). After: the same two sentences, same ambiguity. No difference. A second try: a boot run in the afternoon. "Morning brief" and "boot" are not the same word in either file; the same before and after. No behavioural difference found.
+M1 (INFERRED, pre-existing, not caused by the edit): the pointer says "morning and close briefs" while the paragraph header says "boot"; a stranger may wonder whether an evening boot is a "morning" brief. Proposed: none required for this edit.
