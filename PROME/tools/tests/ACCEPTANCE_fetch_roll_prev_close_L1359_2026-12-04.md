@@ -85,3 +85,29 @@ The reader found no blocking defect and no path that restores or leaks a withhel
 - **Only the roll day is withheld.** The next day the chart's previous close has caught up and the change prints, correctly, with no note that the history behind it changed month.
 - **Desk scripts that read the vendor directly are not covered** (the reader names CARL's, BRENT's and REGINALD's threshold scripts). BRENT re-keyed its own Brent rows to a named contract the same day (3694751b50).
 - Seen live by the reader, older than this repair: ZT=F never publishes a change because its price fails the older quote/chart price match by a rounding of its 1/128 tick.
+
+## Live look 1 of the afternoon window, run 2026-12-04 14:31:38 ET, recorded 2026-12-04 14:32 ET (`date`) by PROME prome-8d (second context 0279db6f, desktop)
+A measurement, appended; it changes no claim or instruction above. Raw output: `PROME/reports/2026-12-04_fetch-roll-live-look-1431.json` (`fetch.py price ... --json`, sixteen tickers, vendor, read-only).
+
+| Ticker | Last | Chart previous close | Quote previous close | roll_check | Change |
+|---|---|---|---|---|---|
+| BZ=F | 91.69 | 92.94 | 92.94 | agree | −1.34% |
+| BZG27.NYM (February) | 91.69 | 92.94 | 92.94 | agree | −1.34% |
+| BZH27.NYM (March) | 88.80 | 90.27 | 90.27 | agree | −1.63% |
+| CL=F | 83.21 | 84.36 | 84.36 | agree | −1.36% |
+| NG=F | 3.586 | 3.659 | 3.659 | agree | −2.00% |
+| HO=F | 3.4644 | 3.5901 | 3.5901 | agree | −3.50% |
+| RB=F | 2.4662 | 2.5128 | 2.5128 | agree | −1.85% |
+| GC=F | 3811.7 | 3770.9 | 3770.9 | agree | +1.08% |
+| ZS=F | 1258.0 | 1262.0 | 1262.0 | agree | −0.32% |
+| 6E=F | 1.0833 | 1.0821 | 1.08215 | agree | +0.11% |
+| ES=F | 7318.0 | 7415.5 | 7415.5 | agree | −1.31% |
+| ZC=F | 460.0 | 450.0 | 465.0 | disagree | withheld |
+| ZW=F | 583.0 | 561.5 | 589.5 | disagree | withheld |
+| SI=F | 46.53 | 45.926 | 46.383 | disagree | withheld |
+| HG=F | 5.6695 | 5.618 | 5.6955 | disagree | withheld |
+| ZN=F | 105.88 | 105.641 | 105.5 | disagree | withheld |
+
+- **The feared false withhold was NOT observed:** all five energy tickers agree and publish. ⚠️ The look ran about one minute after the nominal 14:30 ET energy settlement, so it does not show whether the vendor had posted the new settles; the limit "the 14:30 to 17:00 ET window is unmeasured" is only PARTLY measured. A second read-only look later in the window (planned beside the levels-page build, after 16:30 ET) would close it.
+- **New observation, not a defect of the check: the vendor's continuous Brent ticker changed month twice in one day.** At 11:17 ET `BZ=F` carried the March price (87.90, BZH27) against February's previous close; at 14:31 ET it carries the February price (91.69 = BZG27) and February's previous close, so the two figures agree and the change (−1.34%) is published and is right for February. The check behaved as designed at both times (withheld the cross-contract change, published the one-contract change). It confirms the standing limit above: the LEVEL of the continuous ticker is the vendor's choice of month and can move between contracts within a session, about $2.9 apart today. Desks that need Brent's level use a named contract (BRENT re-keyed its rows the same day, 3694751b50).
+- The five withheld rows are the same December rolls measured at 11:23 ET; corn, wheat, silver, copper and the ten-year note are still withheld, as designed.
