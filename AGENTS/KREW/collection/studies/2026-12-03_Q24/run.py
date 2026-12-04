@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Q24 by the rule in collection/QUESTIONS.md § Q24 (c84b642c00, before any data pull). FRED via curl (python urllib timed out on FRED, SET 6).
+"""v2 2026-12-03 (CATO KR-A1, KR-A2): month-turn days from the business calendar; entry at the first KRE close on or after the publication day. v1 output kept in RESULT_v1_superseded.txt.
+Q24 by the rule in collection/QUESTIONS.md § Q24 (c84b642c00, before any data pull). FRED via curl (python urllib timed out on FRED, SET 6).
 Run from repo root: .venv/bin/python -I AGENTS/KREW/collection/studies/2026-12-03_Q24/run.py"""
 import pathlib, subprocess, hashlib, io, math, datetime, numpy as np, pandas as pd
 D = pathlib.Path(__file__).resolve().parent; ROOT = next(p for p in D.parents if (p / ".git").exists()); SRC = D / "source"
@@ -12,9 +13,8 @@ def fred(s):
 s99, iorb, ioer = fred("SOFR99"), fred("IORB"), fred("IOER")
 floor = pd.concat([ioer[ioer.index < "2021-07-29"], iorb[iorb.index >= "2021-07-29"]]).sort_index()
 sp = ((s99 - floor.reindex(s99.index).ffill()) * 100).dropna()
-bd = sp.index; mo = pd.Series(bd.to_period("M"), index=bd)
-rank_end = mo.groupby(mo).cumcount(ascending=False); rank_start = mo.groupby(mo).cumcount()
-cal = (rank_end < 2) | (rank_start < 1)
+import sys; sys.path.insert(0, str(ROOT / "AGENTS/KREW/collection/scripts")); import fundcal
+cal = fundcal.month_turn(sp.index)  # v2: from the business calendar (CATO KR-A1)
 k = pd.read_csv(ROOT / "AGENTS/KREW/collection/prices/KRE.csv", index_col=0, parse_dates=True).Close
 c = k.loc["2018-04-02":]; cv = c.values; n = len(cv); H = 19
 fmin = np.array([cv[i+1:i+H+1].min() / cv[i] - 1 if i + H < n else np.nan for i in range(n)])
@@ -25,7 +25,7 @@ def episodes(th):
     ok = (sp >= th) & ~cal; trig = ok & ok.shift(1, fill_value=False)
     out, last = [], None
     for d in sp.index[trig]:
-        kd = c.index[c.index >= d]
+        kd = c.index[c.index >= fundcal.published(d)]  # v2: first KRE close on or after SOFR99's publication day (CATO KR-A2)
         if not len(kd): continue
         kd = kd[0]; i = c.index.get_loc(kd)
         if last is None or i - last > H: out.append((d, kd, sp.loc[d])); last = i

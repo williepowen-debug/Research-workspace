@@ -18,3 +18,6 @@
 | Off-calendar facility use is the dangerous form | one case (2/17/2026, then −11.3%) | ONE CASE |
 
 **Now:** KRE −6.1% over 20 sessions, Baa spread +2 bp over 20 days (calm), one ordinary day at +17 bp (12/02), facility use month-end only and drained. That is the "weak, credit calm" profile, which has no edge either way (Q25).
+
+## v2, 19:58 ET (CATO KR-A1 and KR-A2 applied: business-calendar month turns; KRE entry on the publication day; v1 kept as `*_v1_superseded`)
+Weak before: 9 of 17 (v1 8); after-weak up 6 of 9, median +5.1% (v1 6 of 8, +4.6%); weak + Baa up 20 bp+: 2 of 3 fell (−4.9%, −33.6%; +9.8%); month-end-only median −1.5%, 4 of 8 up (v1 −2.1%, 4 of 9); spillover median +0.2%, 9 of 17 up (v1 +1.4%, 10 of 17); 2/2026 case −11.8%. No row of the table above changes its reading.

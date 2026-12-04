@@ -9,3 +9,6 @@
 | All days | 2,875 | 67.0% | 50.1% | +0.64% |
 
 **Label: TESTED, NO EDGE** (+8.0 pts, z +1.13; halves +9.2 and +6.6). After a weak stretch KRE moves more in BOTH directions: the rise and the further fall are both more common, which is volatility, not a bounce. The 2018–2026 "bounce" (+3.06% median) was not there in 2006–2017 at a testable strength. Descriptive and untested: with credit widening, a further 3% fall came 82% of the time (17 episodes).
+
+## v2, 19:58 ET (Baa spread entered on its publication day, `fundcal.lag1`, the CATO KR-A2 class; v1 in `RESULT_v1_superseded.txt`)
+WEAK-CALM 45 episodes: 1.9% rise 77.8% vs 67.0%, z +1.53: **still NO EDGE**. Further 3% fall: WEAK-CALM 60.0%, **WEAK-WIDE 88.2% (15 of 17)**, all days 50.1% (descriptive).

@@ -1,5 +1,5 @@
 Banks EW 1986-02-03 to 2005-12-30; WEAK-WIDE 9 episodes, WEAK-CALM 19, BASE 5025 days
-A (further 3% fall within 19): WEAK-WIDE 33.3% vs WEAK-CALM 31.6% (BASE 13.5%): diff +1.8 pts, z +0.09 -> TOO FEW TO SAY
-halves: 1986-1995: WW n 3, 33.3% vs WC 41.7%, diff -8.3 | 1996-2005: WW n 6, 33.3% vs WC 14.3%, diff +19.0
-descriptive: B (10.5%) WW 22.2% WC 10.5% BASE 1.1%; median 19-session WW +2.15% WC +1.21% BASE +2.18%
-WEAK-WIDE episodes: 1987-10-20 -19.8% baa+41 A1 +2.2%; 1989-10-26 -5.2% baa+23 A0 -2.2%; 1990-09-28 -7.8% baa+22 A0 +0.2%; 1998-08-25 -8.7% baa+23 A1 -6.7%; 1998-09-23 -5.6% baa+48 A1 -3.2%; 2000-03-07 -5.7% baa+29 A0 +5.2%; 2001-09-19 -5.7% baa+66 A0 +2.2%; 2002-07-22 -6.2% baa+25 A0 +5.1%; 2002-10-04 -5.0% baa+36 A0 +4.7%
+A (further 3% fall within 19): WEAK-WIDE 44.4% vs WEAK-CALM 31.6% (BASE 13.5%): diff +12.9 pts, z +0.66 -> TOO FEW TO SAY
+halves: 1986-1995: WW n 3, 66.7% vs WC 41.7%, diff +25.0 | 1996-2005: WW n 6, 33.3% vs WC 14.3%, diff +19.0
+descriptive: B (10.5%) WW 0.0% WC 10.5% BASE 1.1%; median 19-session WW +2.15% WC +1.21% BASE +2.18%
+WEAK-WIDE episodes: 1987-10-21 -14.7% baa+41 A1 -4.7%; 1989-10-26 -5.2% baa+25 A0 -2.2%; 1990-10-01 -6.9% baa+22 A1 -2.2%; 1998-08-26 -10.4% baa+23 A1 -3.7%; 1998-10-06 -7.8% baa+62 A1 +11.7%; 2000-03-07 -5.7% baa+31 A0 +5.2%; 2001-09-19 -5.7% baa+59 A0 +2.2%; 2002-07-22 -6.2% baa+20 A0 +5.1%; 2002-10-04 -5.0% baa+29 A0 +4.7%

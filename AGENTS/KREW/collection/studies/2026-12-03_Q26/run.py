@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Q26 by the rule in collection/QUESTIONS.md § Q26 (1eaf1e4e1b, before any 1986-2005 outcome).
+"""v2 2026-12-03 (CATO KR-A2, applied to the class): the Baa spread enters on its publication day (fundcal.lag1); v1 output in RESULT_v1_superseded.txt.
+Q26 by the rule in collection/QUESTIONS.md § Q26 (1eaf1e4e1b, before any 1986-2005 outcome).
 Run from repo root: .venv/bin/python -I AGENTS/KREW/collection/studies/2026-12-03_Q26/run.py"""
 import pathlib, math, importlib.util, numpy as np, pandas as pd
 D = pathlib.Path(__file__).resolve().parent; ROOT = next(p for p in D.parents if (p / ".git").exists())
@@ -11,7 +12,8 @@ b = pd.read_csv(ROOT / "AGENTS/KREW/collection/studies/2026-12-03_funding-cases/
 H = 19; v = L.values; n = len(v)
 fmin = np.array([v[i+1:i+H+1].min() / v[i] - 1 if i + H < n else np.nan for i in range(n)])
 f19 = np.array([v[i+H] / v[i] - 1 if i + H < n else np.nan for i in range(n)])
-bb = b.reindex(L.index).ffill()
+import sys; sys.path.insert(0, str(ROOT / "AGENTS/KREW/collection/scripts")); import fundcal
+bb = fundcal.lag1(b).reindex(L.index).ffill()
 X = pd.DataFrame({"pre": L / L.shift(20) - 1, "bc": (bb - bb.shift(20)) * 100, "A": fmin <= -0.03, "B": fmin <= -0.105, "f19": f19}, index=L.index).loc["1986-02-03":"2005-12-30"].dropna()
 def eps(mk):
     out, last = [], -10**9; pos = {d: i for i, d in enumerate(L.index)}

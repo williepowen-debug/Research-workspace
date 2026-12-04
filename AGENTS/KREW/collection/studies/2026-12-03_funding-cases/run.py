@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Funding-squeeze cases, descriptive (README, 214a089bba). Run from repo root:
+"""v2 2026-12-03 (CATO KR-A1, KR-A2): business-calendar month turns; KRE entry on the publication day. v1 in *_v1_superseded.
+Funding-squeeze cases, descriptive (README, 214a089bba). Run from repo root:
 .venv/bin/python -I AGENTS/KREW/collection/studies/2026-12-03_funding-cases/run.py"""
 import pathlib, subprocess, hashlib, datetime, numpy as np, pandas as pd
 D = pathlib.Path(__file__).resolve().parent; ROOT = next(p for p in D.parents if (p / ".git").exists()); SRC = D / "source"
@@ -14,9 +15,8 @@ s99 = fred("SOFR99", Q24 / "fred_SOFR99.csv"); iorb = fred("IORB", Q24 / "fred_I
 fac = fred("RPONTTLD", Q24 / "fred_RPONTTLD_1928.csv"); baa = fred("BAA10Y"); res = fred("WRESBAL")
 floor = pd.concat([ioer[ioer.index < "2021-07-29"], iorb[iorb.index >= "2021-07-29"]]).sort_index()
 sp = ((s99 - floor.reindex(s99.index).ffill()) * 100).dropna()
-mo = pd.Series(sp.index.to_period("M"), index=sp.index)
-cal = (mo.groupby(mo).cumcount(ascending=False) < 2) | (mo.groupby(mo).cumcount() < 1)
-cal.loc[cal.index >= "2026-12-01"] = cal.index[cal.index >= "2026-12-01"] <= pd.Timestamp("2026-12-01")  # December 2026 incomplete: only 12/01 is month-turn
+import sys; sys.path.insert(0, str(ROOT / "AGENTS/KREW/collection/scripts")); import fundcal
+cal = fundcal.month_turn(sp.index)  # v2 (CATO KR-A1)
 px = {t: pd.read_csv(ROOT / f"AGENTS/KREW/collection/prices/{t}.csv", index_col=0, parse_dates=True).Close for t in ("KRE", "SPY")}
 K, S = px["KRE"], px["SPY"]
 def kday(d):
@@ -27,7 +27,7 @@ def cause(d):
     if cal.get(d, False): tags.append("year-end" if d.month in (12, 1) and (d.day > 20 or d.day < 4) else ("quarter-end" if d.month in (3, 4, 6, 7, 9, 10, 12, 1) and (d.day > 25 or d.day < 4) else "month-end"))
     return ", ".join(tags) or "none"
 def feats(d, kind):
-    kd = kday(d)
+    kd = kday(fundcal.published(d))  # v2: entry on the publication day (CATO KR-A2)
     if kd is None: return None
     i = K.index.get_loc(kd); j = S.index.get_loc(kd)
     pre20 = K.iloc[i] / K.iloc[i - 20] - 1; spre = S.iloc[j] / S.iloc[j - 20] - 1
