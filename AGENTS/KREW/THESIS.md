@@ -9,12 +9,14 @@
 | Line, through Thu 2026-12-31 (19 sessions) | Odds | Anchor (rung 0) | Moved by | Basis |
 |---|---:|---:|---|---|
 | a close at or under $65 (−3.0%) | **50%** | 50.0% (volatility-matched 48.0%) | nothing: Q21's 3% outcome was descriptive, no lift in KRE | `collection/odds/RESULT_2026-12-03.txt` |
-| a close at or under $60 (−10.5%) | **10%** | 8.3% (7.0%) | Q21, rung 2, fragile: holdout odds ratio 4.00 ^ 0.125 = ×1.19 → 9.7% | `collection/studies/2026-12-03_Q21/` |
+| a close at or under $60 (−10.5%) | **10%** | 8.3% (7.0%) | Q21, rung 2, fragile: holdout odds ratio 3.94 ^ 0.125 = ×1.19 → 9.6% (CATO reproduced) | `collection/studies/2026-12-03_Q21/` |
 | a close back at or above $68.32 (+1.9%) | **65%** | 66.8% (61.9%) | nothing: Q10's reclaim count is descriptive, Q15 NO EDGE | same |
 
-**What KREW weighs most, and why:** KRE's own long record first (many cases, the right instrument); a question defined before its outcome next, at half its effect, because a desk that runs 22 questions in two days will find some by chance; a longer proxy history at a quarter; everything else (positioning, other desks' reads, published views) informs the regime and the unknowns but does not move a number until a test says it should.
+**What KREW weighs most, and why:** KRE's own long record first (many cases, the right instrument); a question defined before its outcome next, at half its effect, because a desk that runs 26 questions in two days will find some by chance; a longer proxy history at a quarter; everything else (positioning, other desks' reads, published views) informs the regime and the unknowns but does not move a number until a test says it should.
 
-**Not supported (tested 12/03):** credit widening on top of a weak stretch (Q26, bank stocks 1986–2005, credit timing corrected: 9 episodes, 44% against 32% with credit calm, TOO FEW TO SAY; seen in KRE 2006–17 at 88% against 60%: the same direction twice, never enough cases); a bounce after weak stretches (Q25 NO EDGE: KRE moves more both ways); the record volume as a signal (Q23 NO EDGE); funding stress as an early warning (Q24, 6 episodes since 2018: TOO FEW TO SAY; LIQUID's measure ran +17 to +20 bp 11/27 to 12/02, 12/02 an ordinary day at the 96th percentile since 2022, under its +30 alarm; Fed repo facility $41.7B 11/30 and $34.0B 12/01, the 3rd and 4th largest days since 2021, about $1B by 12/03); a repricing by crypto or fintech exposure inside KRE (Q22: flagged names +0.07 points beyond beta, t +0.2); the broken line as resistance (Q15); follow-through after the break (Q10, Q8).
+**Tested, no edge (weight 0):** a bounce after weak stretches (Q25: KRE moves more both ways); the record volume as a signal (Q23); the broken line as resistance (Q15); follow-through after the break (Q10, Q8).
+
+**Too few to say, or not detected (weight 0, watched):** credit widening on top of a weak stretch, the one candidate (Q26, bank stocks 1986–2005: 9 episodes, 44% against 32% with credit calm; KRE 2006–17, seen before the question: 88% against 60%; the same direction twice, never enough cases); funding stress as an early warning (Q24: 6 episodes since 2018); a crypto or fintech repricing inside KRE (Q22: not detected, not excluded).
 
 ## 2. The evidence ladder (written before its first application)
 
@@ -49,6 +51,7 @@
 
 - **Regime now:** no bank, credit, funding or regulator event (REGINALD); the odds above cover a market-driven sector move. **A bank-specific event named by REGINALD suspends them:** the view then says the odds do not cover it, until a test or a rule says otherwise.
 - **The view is wrong if:** a close above $68.54 within 5 sessions (the break was noise); KRE rising on yield-up days more than once; shares outstanding falling with price and KBWB without refilling (an exit from the fund); the KRE–KBWB correlation under 0.75.
+- **Watch list (each would move the regime or test a line, never by itself the odds):** the Baa spread (FRED BAA10Y) up 20 bp or more over 20 sessions while KRE is 5% or more down over 20 (the credit candidate; +2 bp at 12/02); LIQUID's funding alarm arming (SOFR99 − IORB +30 bp on 2 ordinary days; +17 at 12/02); Fed repo facility use of $15B or more on an ordinary day (one past case, 2/2026, then −11.8%); a bank-specific event named by REGINALD.
 - **Unknown, and what would resolve it:** who opened the 12/03 puts (OCC open-interest change); 12/03 shares outstanding (State Street); whether the crypto and encryption fear has a channel into banks (REGINALD's; Q22 detected none inside KRE's cross-section, which does not exclude one).
 
 ## 4. Inputs, named (never restated as KREW's own)
@@ -63,9 +66,9 @@ REGINALD's read and `REG-T-01` (KRE under $60, UN-FIRED, $7.02 away at the 12/03
 | RC-02 | On payroll days with a big yield rise, KRE beat SPY by a median +1.13 points (16 days) | 2026-12-03 17:08 ET | the +1.13 is the 2022–23 half (6 of 7); since 2024 4 of 9, median −0.32 (REGINALD's recount, OBS-KRW-057) |
 | RC-03 | $68.32 is "now overhead" as resistance | 2026-12-03 | untested; Q15 found the line behaves like any level at that distance |
 | RC-04 | Under $60 by 12/31 about 12% | 2026-12-03, v2 | set by judgment; § 2's rule gives 10% |
+| RC-05 | Back at $68.32 by 12/31 about 60% | 2026-12-03, v2 | set by judgment below both anchors; § 2's rule gives 65% |
 | RC-06 | "The 12/03 fall sorted by beta only" | 19:58 ET 12/03 | overstated: beta explains about 8% of the cross-section; the flags detected no extra effect, which is not exclusion (CATO KR-A3) |
 | RC-07 | Q24: "two of six STRESS episodes lower after 19 sessions"; MILD median +1.37% | 19:58 ET 12/03 | three of six were lower; and entry preceded the signal's publication: corrected timing gives 3 of 6 lower, MILD median +0.25% (CATO KR-A2) |
-| RC-05 | Back at $68.32 by 12/31 about 60% | 2026-12-03, v2 | set by judgment below both anchors; § 2's rule gives 65% |
 
 ## 6. Version log (one line per version; the view and STATUS follow this)
 
@@ -75,3 +78,8 @@ REGINALD's read and `REG-T-01` (KRE under $60, UN-FIRED, $7.02 away at the 12/03
 | v1 | 2026-12-03 16:32 ET | 50% / 8% / 60% | support broke on the settled close; anchor re-read at the new price (60% by judgment) |
 | v1.1 | 2026-12-03 17:56 ET | 50% / 12% / 60% | Q21 INFORMATIVE; raised by judgment, no written rule |
 | **v2** | 2026-12-03 18:53 ET | **50% / 10% / 65%** | § 2's rule applied: Q21 is a fragile rung-2 result (×1.19); the 60% had no test behind it |
+| v2, rule events (odds unchanged) | 2026-12-03 19:46–20:36 ET | 50% / 10% / 65% | research standard adopted (Q3 out, Q21 holds); Q23–Q26 weight 0; CATO audit corrections (RC-06, RC-07); exact Q21 odds ratio 3.94 |
+
+## 7. Grading (how this file learns)
+
+Each odds line resolves at the Thu 2026-12-31 settled close (KRE regular-session closes, Yahoo, checked against State Street): YES if any close from 12/04 to 12/31 reached the level, else NO. At that close KREW writes each line's outcome and its Brier score ((odds − outcome)², lower is better) beside the anchor's own score, here and in `workbook/OBSERVATIONS.tsv`. Over many versions this is the only test of whether § 2's weights beat the plain anchor; if they do not, the ladder's weights are wrong and the fix is Will's. Registering these lines as rows in `workbook/PREDICTIONS.tsv` follows WQ-601 unit 4 and has not been done.
