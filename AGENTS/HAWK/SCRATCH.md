@@ -26,7 +26,7 @@
 4. **About 12/07:** Palaemon 30 Nov–6 Dec (Azov ships; C3 re-arm only on a Ukraine-struck tanker) and OSP-12 (OSPREY grades; HAWK's statement is in STATUS 12/04). **12/10:** Temryuk class (OSPREY). **12/16:** IRAQ / FININFRA / SULPHUR backstops. **12/17:** C1 leg A (OSPREY).
 5. **About 12/8–12/11 (dates unverified):** STEO, OPEC, IEA December prints (falsifier 5: Saudi November supply). **About 12/17:** Japan November trade (SAM).
 6. Dec 15–21 HAW-22 final search; Dec 22 resolve. Dec 31 late ET: HAW-23..26 dated searches. About end-December: QatarEnergy's next force-majeure notice.
-7. FLOW-21: Q4 owner prints Jan–Feb 2027 on the ruled terms.
+7. FLOW-21: Q4 owner prints Jan–Feb 2027 on the ruled terms. **WILL_QUEUE 837** (HAWK's 11/29 FLOW-21 disproof-test draft, needed by 12/31): encode only on Will's word, at a later session (PROME 12/04 closeout ask).
 8. 94+ KB rows past Stale_By not re-verified (none cited by STATUS); carried debt as in STATUS Deferred.
 
 ## OPEN THREADS / WATCHES
@@ -37,7 +37,7 @@
 
 ## PREDICTIONS DUE / DECISIONS PENDING
 
-- None due for HAWK before 12/22. No decision pending with Will from HAWK.
+- None due for HAWK before 12/22. With Will: WILL_QUEUE 837 (FLOW-21 disproof test, by 12/31). D:L1377 RESOLVED by PROME 12/04; successor row 12/05 carries Ghawar nights 7 and 8 (BRENT counts, HAWK consumes).
 
 ## MAIL STATE (one line per surface)
 
