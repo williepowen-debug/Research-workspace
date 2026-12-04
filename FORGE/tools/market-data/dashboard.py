@@ -212,7 +212,11 @@ def fetch_all(series_list):
                 elif sess == "day" and pd.get("change_pct") is None \
                         and str(pd.get("change_basis", "")).startswith("withheld"):
                     entry["change"] = None
-                    entry["flags"].append("⚠prior-bar gap, Δ withheld")
+                    # L1359 (2026-12-04): fetch.py's roll check withholds on a `day` bar
+                    # too; it is not a prior-bar gap and must not be labelled as one.
+                    entry["flags"].append({"disagree": "⚠roll suspected, Δ withheld",
+                                           "unavailable": "⚠roll check could not run, Δ withheld"}.get(
+                                               pd.get("roll_check"), "⚠prior-bar gap, Δ withheld"))
                 elif sess is None and pd.get("is_future"):
                     entry["flags"].append("⚠pre-L462 cache, re-pull --no-cache")
                 if sess is not None:

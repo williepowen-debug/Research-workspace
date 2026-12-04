@@ -71,6 +71,13 @@ class EveningBar(unittest.TestCase):
             def history_metadata(self):
                 return owner.vendor[self.symbol]["md"]
 
+            @property
+            def info(self):
+                # L1359 (2026-12-04): the quote endpoint. By default it agrees with the
+                # chart figure, so every test here keeps testing what it tested.
+                v = owner.vendor[self.symbol]
+                return v.get("info", {"regularMarketPreviousClose": v["fast_info"].get("regularMarketPreviousClose")})
+
             def history(self, **kwargs):
                 return History(owner.vendor[self.symbol]["bars"])
 

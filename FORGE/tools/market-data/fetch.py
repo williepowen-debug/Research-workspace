@@ -1085,6 +1085,23 @@ def price_fetch(tickers, delta_threshold=0.0):
                     results[t]["session_basis"] = f"unverified: history/metadata unavailable ({type(he).__name__})"
                     results[t]["change_basis"] = "withheld: session unverified (history/metadata unavailable)"
                     results[t]["change_pct"] = None
+            # L1359 (2026-12-04): ROLL CHECK, futures only. `prev` above is the
+            # CHART series' prior bar; at a roll the quote is already the new
+            # delivery month while that bar is still the old month's close
+            # (BZ=F 12/04: 87.90 March over 92.94 February printed -5.4% against a
+            # true -2.6%; ZC=F the same morning). The quote endpoint's own previous
+            # close is the second, independent figure: agreement publishes the
+            # change, anything else withholds it. This block can only withhold.
+            if results[t].get("is_future"):
+                if results[t].get("change_pct") is None:
+                    results[t]["roll_check"] = "not-run"      # nothing published, nothing to protect
+                else:
+                    rc = roll_prev_check(prev, *_quote_prev_close(tk))
+                    results[t]["roll_check"] = rc["state"]
+                    results[t]["prev_quote"] = rc["prev_quote"]
+                    if rc["withhold"]:
+                        results[t]["change_pct"] = None
+                        results[t]["change_basis"] = rc["basis"]
         except Exception as e:
             results[t] = {"error": str(e), "name": ALL_PRICES.get(t, t)}
 
@@ -1492,6 +1509,60 @@ def _prev_session_date(d):
     return n
 
 
+# L1359: the two previous closes must agree to within this share of the chart figure.
+# Tight on purpose: a false alarm withholds a true change (loud), a miss prints a
+# change across two delivery months (silent). Measured 2026-12-04 on ten tickers: the
+# figures are equal off a roll and 2.9% (Brent) and 3.3% (corn) apart on one.
+_ROLL_PREV_TOL = 0.0001
+_VENDOR_SYMBOL_RE = re.compile(r"[A-Z0-9][A-Z0-9.=\-]{0,19}")
+
+
+def _quote_prev_close(tk):
+    """(previous close, underlying symbol, reason) from the vendor's QUOTE endpoint
+    (`Ticker.info`), which is not the chart series `fast_info` reads. Never raises:
+    a failure returns (None, None, why)."""
+    try:
+        q = tk.info
+        value = q.get("regularMarketPreviousClose")
+        und = q.get("underlyingSymbol")
+    except Exception as e:
+        return None, None, f"quote endpoint failed ({type(e).__name__})"
+    und = und.upper() if isinstance(und, str) and _VENDOR_SYMBOL_RE.fullmatch(und.upper()) else None
+    return value, und, None
+
+
+def roll_prev_check(chart_prev, quote_prev, underlying=None, reason=None, tol=_ROLL_PREV_TOL):
+    """Decide whether a future's day-change may be published (L1359).
+
+    chart_prev is the figure the change was computed from; quote_prev is the quote
+    endpoint's. Returns state in {agree, disagree, unavailable}, withhold (bool),
+    prev_quote (float or None) and basis (the withheld reason, or None). Only
+    `agree` publishes. A figure that is missing or not a positive finite number is
+    `unavailable`, never agreement."""
+    def _num(v):
+        if isinstance(v, bool) or not isinstance(v, (int, float)):
+            return None
+        v = float(v)
+        return v if math.isfinite(v) and v > 0 else None
+
+    c, q = _num(chart_prev), _num(quote_prev)
+    if c is None or q is None:
+        why = reason or ("quote endpoint gave no usable previous close" if c is not None
+                         else "chart previous close unusable")
+        return {"state": "unavailable", "withhold": True, "prev_quote": q,
+                "basis": (f"withheld: roll check could not run ({why}); the previous close is not confirmed "
+                          "against the quote endpoint, so a change across two delivery months is not ruled out")}
+    apart = abs(q - c) / c
+    if abs(q - c) <= tol * c * (1 + 1e-9):      # the boundary itself agrees; the 1e-9 is float slack only
+        return {"state": "agree", "withhold": False, "prev_quote": q, "basis": None}
+    named = f"; the vendor names the underlying {underlying} (unverified)" if underlying else ""
+    return {"state": "disagree", "withhold": True, "prev_quote": q,
+            "basis": (f"withheld: previous closes disagree (chart series {c:g}, quote endpoint {q:g}, "
+                      f"{apart:.2%} apart). On a continuous ticker that is the mark of a contract roll: the price "
+                      f"is one delivery month and the chart's previous close another. On a dated contract it is "
+                      f"a thin last trade against a settlement. Quote the dated contract for a day-change{named}")}
+
+
 def futures_bar_session(md, asof, prev_asof, quote_price=None, now=None):
     """Classify a futures bar only when its quote and chart observations cohere.
 
@@ -1642,7 +1713,8 @@ def _session_stamp(d, asof, today, ticker=None):
         return f"{asof or 'date?'}⚠unverif"
     old = f"⚠{math.ceil(d.get('last_trade_age_min') or 0)}m old" if (sess == "day" and d.get("age_flag")) else ""
     if sess == "day" and d.get("change_pct") is None and str(d.get("change_basis", "")).startswith("withheld"):
-        return f"{asof}⚠gap" + (f" {old}" if old else "") + (" ⚠stale" if str(asof) != today else "")
+        mark = "⚠roll?" if d.get("roll_check") in ("disagree", "unavailable") else "⚠gap"
+        return f"{asof}{mark}" + (f" {old}" if old else "") + (" ⚠stale" if str(asof) != today else "")
     if old:
         return f"{asof} {old}" + ("" if str(asof) == today else " ⚠stale")
     return "date?" if asof is None else (asof if asof == today else f"{asof} ⚠stale")

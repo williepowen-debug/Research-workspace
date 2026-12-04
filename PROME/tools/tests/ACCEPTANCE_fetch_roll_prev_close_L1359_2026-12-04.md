@@ -1,0 +1,69 @@
+# ACCEPTANCE — fetch.py: a futures day-change that spans a contract roll is withheld (DOCKET line 1359) — 2026-12-04
+
+**Written BEFORE the edit**, 2026-12-04 11:19 ET (`date`), PROME prome-8d (context 1dd4e1d3, desktop). Purpose class: DOMAIN (a fleet price instrument). Consequential: a shared tool, and the defect has recurred (12/01, 12/03, 12/04).
+
+reads: 0
+
+## The defect, in its own terms
+`fetch.py price` computes a future's day-change as last price over `fast_info.regularMarketPreviousClose`. That previous close is the second-to-last bar of the vendor's CHART series. When a continuous ticker rolls, the quote moves to the new delivery month while the chart's prior bar still holds the old month's close, so the tool divides one contract's price by another contract's close and prints the result as a day-change.
+
+Measured live 2026-12-04 11:17 ET (vendor, read-only):
+
+| Ticker | Last | Chart previous close (what the tool used) | Quote-endpoint previous close (`info.regularMarketPreviousClose`) | Change printed | Change on one contract |
+|---|---|---|---|---|---|
+| BZ=F | 87.90 (the March price, BZH27) | 92.94 (February's 12/03 close, BZG27) | 90.27 (March's 12/03 close) | −5.4% | −2.6% |
+| ZC=F | 462.00 | 450.00 | 465.00 | +2.7% | −0.6% |
+| CL=F, GC=F, NG=F, HO=F, ES=F, BZG27.NYM, BZH27.NYM, BZJ27.NYM | | equal to the quote figure | equal to the chart figure | right | same |
+
+So the defect is not Brent's alone (corn shows it the same morning, with its contract month identified), and the two previous-close figures agree exactly on every ticker measured that is not mid-roll.
+
+## Acceptance conditions (properties)
+| # | Category | Condition |
+|---|---|---|
+| R1 | **Ordinary** | A future whose chart previous close and quote-endpoint previous close agree within the tolerance keeps its price, previous close and change exactly as before. The row also carries the quote figure (`prev_quote`) and `roll_check` = `agree`. |
+| R2 | **The defect** | A future whose two previous closes differ by more than the tolerance has NO change published (`change_pct` null) and a `change_basis` that starts `withheld:` and states both figures. The price is kept. The table prints no percentage for it and marks the row. The tool never chooses one of the two figures and publishes a change from it. |
+| R3 | **Missing information** | When the quote-endpoint figure cannot be had (the call raises, the key is absent, the value is null, not a number, a boolean, NaN, infinite, zero or negative) the future's change is withheld with a reason that says the check could not run. Price kept. No traceback. The check failing is never read as the check passing. |
+| R4 | **Wrong owner (scope)** | A non-future (equity, fund, index, currency pair) gets no extra vendor request and its row is unchanged, key for key. |
+| R5 | **Overlap** | A future whose change is ALREADY withheld (evening bar, non-session date, unverified session, prior-bar gap, history failure) keeps that reason word for word and costs no extra request. The roll check can only withhold; no path lets it restore a change that another rule withheld. |
+| R6 | **Boundary** | A difference equal to the tolerance agrees; one just over it withholds. Vendor float noise (94.19999694824219 against 94.2; 3770.8999 against 3770.9) agrees. |
+| R7 | **Concurrent activity** | N/A, justified: one process per call; the result cache is written once per call after every row is built. The neighbouring cache case IS in scope: a row cached before this change has no `roll_check` key; the price cache lives 120 seconds (`CACHE_TTL_STANDARD`), so such a row can be served for at most that long after the change lands, and the commit time bounds it. |
+| R8 | **Rendering** | The withheld state reaches the reader on the row itself: the table shows the row marked and the reason line under it; `--json` carries `change_pct` null, `change_basis`, `prev`, `prev_quote`, `roll_check`. A vendor string printed to the terminal (the underlying symbol the vendor names) is restricted to symbol characters. |
+
+## Design choice, stated so a reader can attack it
+- **Detector:** two previous-close figures from two vendor endpoints (chart series; quote summary). Agreement is the test. It needs no knowledge of which month the continuous ticker tracks, so it works for Brent, whose month the vendor's names do not give.
+- **Direction:** fail closed. A false alarm withholds a true change, loudly. A miss prints a wrong change, silently. The tolerance is therefore tight: 0.01% of the chart figure.
+- **Cost:** one extra vendor request per future whose change would otherwise be published (about 0.4 to 0.8 s each, measured on seven tickers).
+- **Not done here, on purpose:** naming Brent's contract from the vendor's `underlyingSymbol` field. On the measured morning that field said BZH27 while the same record's expiry date was still February's; one unverified vendor field is not an identity (the price-match with a negative control in `contract_probe()` is). The field is printed only inside the withheld reason, marked unverified.
+
+## Known limits, stated before use
+- **Both endpoints wrong the same way is not caught.** If the quote endpoint and the chart both carried the old month's close under a new month's price, the figures would agree and the change would print. Not observed; not excluded.
+- **The window between a contract's settlement (about 14:30 ET for energy) and the 17:00 ET session end is unmeasured.** If the quote endpoint moves its previous close to the new settle before the chart does, the check will withhold true changes in that window (loud, safe). To be measured on the first live afternoon and recorded here.
+- **A vendor quote-summary outage withholds every future's change** while it lasts (prices still print).
+- The level of a continuous ticker during a roll is still the vendor's choice of month; this change concerns the day-change only. Brent's level stays labelled `contract: UNKNOWN`.
+
+## Measured after the edit, 2026-12-04 11:23 ET: the defect is the whole December roll, not Brent
+Fourteen continuous tickers run live through the repaired tool. Six are withheld, and each was checked against its dated contracts on the same vendor (read-only): in every case the continuous ticker's last price equals the MARCH contract's, its chart previous close equals the DECEMBER (or February) contract's close, and the quote-endpoint figure equals March's own previous close.
+
+| Continuous | Last | Chart previous close = | Quote previous close = | Change the tool printed before | Change on the one contract |
+|---|---|---|---|---|---|
+| BZ=F | 87.98 | 92.94 = BZG27 | 90.27 = BZH27 | −5.3% | −2.5% |
+| ZC=F corn | 462.00 | 450.00 = ZCZ26 | 465.00 = ZCH27 | +2.7% | −0.6% |
+| ZW=F wheat | 585.50 | 561.50 = ZWZ26 settle | 589.50 = ZWH27 | +4.3% | −0.7% |
+| SI=F silver | 45.98 | 45.926 = SIZ26 | 46.383 = SIH27 | +0.1% | −0.9% |
+| HG=F copper | 5.656 | 5.618 = HGZ26 | 5.6955 = HGH27 | +0.7% | −0.7% |
+| ZN=F ten-year note | 105.984 | 105.641 = ZNZ26 | 105.500 = ZNH27 | +0.33% | +0.46% |
+
+Published unchanged because the two figures agree: CL=F, GC=F, NG=F, HO=F, RB=F, 6E=F, ZS=F. (ES=F was withheld by the older quote/chart price rule, a tick apart; not this check.)
+
+**A second thing the check trips on, found the same minute:** a thin DATED contract whose chart close is a last trade and whose quote figure is a settlement (ZWZ26.CBT, volume 2: 564.5 against 561.5). The change is withheld there too, which is the safe direction, and the reason text names both causes instead of calling every disagreement a roll. It has a test.
+
+## Test file
+`PROME/tools/tests/test_fetch_roll_prev_L1359.py`. No network. The existing fetch suites' fake vendor gains a quote endpoint so they keep testing what they tested.
+
+## State after the edit, 2026-12-04 11:24 ET (PROME prome-8d): IMPLEMENTED · TESTED by its author · NOT independently verified
+- **Files:** `FORGE/tools/market-data/fetch.py` (the check in `price_fetch`, `roll_prev_check`, `_quote_prev_close`, the as-of mark `⚠roll?`); `FORGE/tools/market-data/dashboard.py` (its own label for the withheld state, so it is not called a prior-bar gap); `PROME/tools/tests/test_fetch_evening_bar_L462.py` (the fake vendor gains a quote endpoint that agrees by default).
+- **Suite:** count with `grep -c 'def test_' PROME/tools/tests/test_fetch_roll_prev_L1359.py`; it and the four older fetch suites pass under the repo virtualenv.
+- **The suite was falsified:** 17 deliberate breaks (the withhold not applied, the tolerance loosened to 5%, a failed check read as a pass, a disagreement published, the quote figure used as the new base, non-futures checked, the dashboard showing the cross-contract move, and so on), run in a throwaway copy with a passing baseline; all 17 caught.
+- **Five categories:** ordinary R1 · overlap R5 · wrong owner R4 · missing information R3 · concurrent activity R7 (N/A, with the cache neighbour bounded at 120 seconds).
+- **Not established:** the 14:30 to 17:00 ET window (limit above); behaviour on a quote-summary outage in the field (tested with a fake only); whether any desk tool parses the table's Change cell and breaks on `N/A` for a future (the `N/A` form already existed for evening bars).
+- **Owed:** one independent read before this is called fixed (a shared tool, a recurring defect).
