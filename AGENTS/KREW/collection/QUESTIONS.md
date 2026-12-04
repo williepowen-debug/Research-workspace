@@ -362,3 +362,13 @@
 **Outcome (THESIS.md line C):** a close 1.9% or more above the situation close within 19 sessions. Descriptive: median 19-session return; a further 3% fall (line A).
 **Graded (stricter standard):** WEAK-CALM's C rate minus BASE's, 2006-08 to 2017: INFORMATIVE if z ≥ 3 (two-proportion against BASE), 20+ episodes, and each half (2006-08 to 2011, 2012 to 2017) positive at half the pooled difference or more. NO EDGE if |z| < 2 with 20+. Otherwise TOO FEW TO SAY. If INFORMATIVE, THESIS.md § 2 applies it to the $68.32 line as rung 1, its odds ratio from the 2012–2017 half (the later half stands in for a holdout).
 **Limits:** 2008 dominates the first half; Baa is a corporate credit spread, not bank credit (REGINALD's) or high-yield (LIQUID's).
+
+## Q26 — When bank stocks are weak AND corporate credit spreads widen, do further falls come more often than when credit is calm? (written 2026-12-03 19:46 ET, BEFORE any 1986–2005 outcome; Will's "now" 19:46 ET)
+
+**Seen already, so NOT the test:** in KRE 2006–2017 (Q25), after a 5% 20-session fall a further 3% fall came 82.4% of the time with Baa up 20 bp+ (17 episodes) against 63.6% with Baa calm (44); in the funding cases 2018–2026, 2 of 3. No bank-stock or Baa outcome before 2006 has been read for this.
+**Data:** Ken French "Banks" equal-weighted daily total returns (DEWEY's folder, read only, `load_ff`), compounded, 1986-01-02 to 2005-12-30; FRED BAA10Y (Moody's Baa yield minus the 10-year Treasury; KREW copy in `studies/2026-12-03_funding-cases/source/`).
+**Situations (both de-clustered: the first qualifying day, then none for 19 sessions):** WEAK-WIDE = 20-session bank return −5% or worse AND BAA10Y up 20 bp or more over the same 20 sessions. WEAK-CALM = −5% or worse with BAA10Y up under 20 bp. **BASE:** every day.
+**Outcome (THESIS.md line A):** a further fall of 3% or more at some close within 19 sessions. Descriptive: a further 10.5% fall (line B); median 19-session return.
+**Graded:** WEAK-WIDE's A rate minus WEAK-CALM's: INFORMATIVE if z ≥ 3 (two-proportion), 10+ WEAK-WIDE episodes, and each half (1986–1995, 1996–2005) the same sign at half the pooled difference or more. NO EDGE if |z| < 2 with 10+ WEAK-WIDE episodes. Otherwise TOO FEW TO SAY.
+**What it would change:** credit is calm now (Baa +2 bp over 20 sessions at 12/02), so no odds line moves tonight either way. If INFORMATIVE, THESIS.md gets a conditional: should Baa widen 20 bp+ while KRE is 5%+ down over 20 sessions, line A moves as a rung-2 result. Credit judgment stays with LIQUID and REGINALD.
+**Limits:** the equal-weighted bank series is calmer than KRE (a 5% fall is a bigger move for it); 1986–2005 includes the 1990–91 bank crisis and 1998; Baa is corporate credit, not bank credit.
