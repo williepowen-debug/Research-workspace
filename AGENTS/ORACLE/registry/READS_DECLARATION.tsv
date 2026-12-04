@@ -1,0 +1,22 @@
+# ORACLE READS declaration for PROME/registry/READS.tsv (D:L1196). PROME transcribes; this desk owns the claims.
+row_kind	reader	path	mode	source_boot_step	declared_by	declared_on	notes
+READ	ORACLE	CLAUDE.md	whole	ORACLE:startup explicit load (root)	ORACLE	2026-12-04	Root rules; bounded reader to eof when launched outside the desk dir.
+READ	ORACLE	AGENTS.md	whole	ORACLE:startup explicit load	ORACLE	2026-12-04	
+READ	ORACLE	USER.md	whole	ORACLE:startup explicit load	ORACLE	2026-12-04	
+READ	ORACLE	AGENTS/ORACLE/CLAUDE.md	whole	ORACLE:startup explicit load	ORACLE	2026-12-04	Desk charter; 50,000 B charter ceiling applies.
+READ	ORACLE	PROME/COMPLETION_SPEC.md	whole	ORACLE:spawn by coordinator	ORACLE	2026-12-04	Read when PROME spawns or briefs the session.
+READ	ORACLE	AGENTS/ORACLE/inbox/*.md	whole	ORACLE:BOOT 2	ORACLE	2026-12-04	Each file at the top of inbox/; processed/ excluded.
+READ	ORACLE	AGENTS/ORACLE/inbox/WALTER/*.md	whole	ORACLE:BOOT 2	ORACLE	2026-12-04	Each WALTER card; processed/ excluded.
+READ	ORACLE	AGENTS/ORACLE/SCRATCH.md	whole	ORACLE:BOOT 3	ORACLE	2026-12-04	Canonical handoff.
+READ	ORACLE	AGENTS/ORACLE/STATUS.md	whole	ORACLE:BOOT 4	ORACLE	2026-12-04	Live dashboard; kept under 32,550 B.
+READ	ORACLE	AGENTS/ORACLE/workbook/SCHEMA.tsv	whole	ORACLE:BOOT 5 conditional	ORACLE	2026-12-04	Before a KB.tsv write.
+READ	ORACLE	AGENTS/VOCABULARIES.tsv	scoped	ORACLE:BOOT 5 conditional	ORACLE	2026-12-04	NETWORK_GROUPS and entity blocks before a KB.tsv write.
+READ	ORACLE	AGENTS/ORACLE/PREDICTION_MARKET_METRICS.md	whole	ORACLE:BOOT 6 conditional	ORACLE	2026-12-04	Dislocation or anomaly work only.
+READ	ORACLE	AGENTS/ORACLE/workbook/VX.tsv	grep	ORACLE:EXECUTE and CLOSEOUT 9	ORACLE	2026-12-04	Rows by ID; never whole.
+READ	ORACLE	AGENTS/ORACLE/workbook/KB.tsv	grep	ORACLE:EXECUTE and CLOSEOUT 9	ORACLE	2026-12-04	Rows by ID; never whole.
+READ	ORACLE	AGENTS/ORACLE/SCHEDULED_RUNS.md	scoped	ORACLE:on demand	ORACLE	2026-12-04	
+READ	ORACLE	AGENTS/ORACLE/MAINTENANCE.md	scoped	ORACLE:CLOSEOUT 13 on demand	ORACLE	2026-12-04	
+READ	ORACLE	AGENTS/ORACLE/workbook/ROUTINE_RUNS.tsv + ODDS_LOG.tsv + VX.tsv	summary	ORACLE:BOOT 2b	ORACLE	2026-12-04	tools/routine_check.py prints the ran-check and the band scan.
+READ	ORACLE	AGENTS/WALTER/registry/CORRECTIONS.tsv	summary	ORACLE:BOOT 6a	ORACLE	2026-12-04	scripts/corrections_boot_check.py ORACLE; reads this desk's receipts file too.
+READ	ORACLE	AGENTS/ORACLE/watchlist.tsv + kalshi_watchlist.tsv	summary	ORACLE:EXECUTE 7	ORACLE	2026-12-04	polymarket.py pull --log and kalshi.py pull --log read them and append the odds logs.
+READ	ORACLE	docs/GIT_WORKTREE_PROCEDURES.md	scoped	ORACLE:BOOT 1 + CLOSEOUT 14	ORACLE	2026-12-04	Named section before its action: Before pulling, Before committing, At session end.
