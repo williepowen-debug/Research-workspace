@@ -2,7 +2,7 @@
 
 **Status:** S1 3 / S2 2 / S3 3 / S4 3 / S5 4 = **15/25**, unchanged. One fired channel, S5; two events (Firmus and Volta under Will's B choice). WQ-464 retains 4; S5 read together with S1 (WQ-689 B).
 **Domain:** AI-capex / semiconductor / memory systemic transmission; shared demand root counted once.
-**As of:** 2026-12-04T16:56:02-05:00 | **STATUS commit:** 11ad02a169
+**As of:** 2026-12-04T18:14:17-05:00 | **STATUS commit:** 11ad02a169
 **Variant:** FULL. 🆕 12/04 post-close (Will in-session): 🔴 **Nvidia filed an NT 10-Q at 16:45:13 ET** (accession 0001045810-26-000095, read): the board's independent investigation of Huang (Megaspeed relationship, export-control review), ICFR material weaknesses, FY2026 ICFR conclusion and PwC's ICFR opinion no longer relied upon, Taiwan controlled-product shipments re-evaluated; 10-Q promised by 12/09. Graded governance-led, the ADVERSE reading I pre-stated 12/03; a reading, not a trigger [KB-535]. The day's selloff closed CONTAINED and TENANT-WEIGHTED [KB-530]. CoreWeave loan: no scheduled looks, graded only on a primary (Will 12/03 17:05 ET). No score moved, 15/25. 12/03 and 12/02 variant text → `archive/STATUS_EXCERPTS_2026-12-04.md` (STATUS side) and git history of this file.
 
 ## CROSS-DOMAIN
@@ -44,6 +44,7 @@ Exact event set generated from `docket/CATALYSTS.tsv` at this write; the registe
 | 2026-12-09 | NVDA Q3 FY27 10-Q (RE-DATED 2026-12-04 to 12-09: NT 10-Q filed 12/04 16:45:13 ET, extension to the fifth calendar day; RE-DATED 2026-11-21 with PROME's D:L322: issuer said 'We plan to file our 10-Q in... | VULCAN · PROME (L322 consumer read), HENRY (earnings-quality thread is its own row), LIQUID, BROCK, VIOLET |
 | 2026-12-10 | Ohio Power Siting Board local public hearing, case 26-0746-EL-BGN (Portsmouth Gas DevCo, PORTS Energy Center, up to 2 GW), Piketon | VULCAN, WATT |
 | 2026-12-10 | ERCOT Batch Zero eligibility and community-impact reports: first fact on named Texas projects | VULCAN, WATT |
+| 2026-12-10 | TSMC November revenue 6-K (monthly) — S4 series reading | VULCAN, ZHAO, HAWK |
 | 2026-12-11 | GPU-rental panel reading 14 — cadence extension 2 (registered 2026-11-21, before reading 12, the prior extension's last slot) | VULCAN, PROME, WATT |
 | 2026-12-11 | mag7.py POST-CLOSE reading — pre-committed Friday cadence slot 14 of 16 (renewal 2, S1 band + thesis-kill leg 2 + the breadth leg) | VULCAN, VIOLET |
 | 2026-12-11 | Nasdaq-100 annual reconstitution announcement (expected about the second Friday of December; 2025: announced 12/12, effective before the open 12/22): CoreWeave (CRWV) and Nebius (NBIS), both added Jun... | VULCAN, TERRY, VIOLET |

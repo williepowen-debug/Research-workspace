@@ -15,6 +15,10 @@ RECONCILE 0b1189897134b88d965aaa6710c8c65ff202df59325b9ac5e557b57e443ad3ee EXIT 
 RECONCILE 23fb36afe00547e5e2d5479fd3e8b334d05c18ce0b24cdd5c99f60b6406fa59c STATUS UNCHANGED: the only covered change is a verbatim archive of old SCRATCH blocks; no assessment, caveat or obligation changed.
 RECONCILE 23fb36afe00547e5e2d5479fd3e8b334d05c18ce0b24cdd5c99f60b6406fa59c THESIS UNCHANGED: archive-only change; no score, verdict, resolver or stage moved.
 RECONCILE 23fb36afe00547e5e2d5479fd3e8b334d05c18ce0b24cdd5c99f60b6406fa59c EXIT UNCHANGED: archive-only change; no kill leg, rule, level or date touched.
+- **Will's read-through 18:13 ET:** gap found and fixed: no live TSMC monthly row since the 11/10 sweep; 12/10 November 6-K row registered (external), NEXUS clock regenerated (30 rows). Still owed, dated: mag7 and GPU cadence renewal 3 before 12/18; THESIS.md at 89% of read cap (rotate before it is next read whole); Monday NT reaction and 12/04 HY OAS.
+RECONCILE 523803e13989b5dcaf67d388912ce4c7a27f4bfff7921a956e93133579dc7dd9 STATUS UNCHANGED: a calendar row added for a recurring S4 reading; no assessment, caveat or obligation in STATUS changed (OPEN item 2 lists the register as owner of individual obligations).
+RECONCILE 523803e13989b5dcaf67d388912ce4c7a27f4bfff7921a956e93133579dc7dd9 THESIS UNCHANGED: no score, verdict, resolver or stage moved.
+RECONCILE 523803e13989b5dcaf67d388912ce4c7a27f4bfff7921a956e93133579dc7dd9 EXIT UNCHANGED: no kill leg, rule, level or date touched.
 
 > # 2026-12-04T09:58:00-05:00 — prior block (was the read-first block). OPEN: booted, NOT closed out. Direct launch by Will from AGENTS/VULCAN/, desktop, Claude Code, Opus 5.5 (claude-opus-5-5); session id UNKNOWN. Root CLAUDE.md and charter taken as read under WQ-822 A (in context, launched from desk dir); AGENTS.md, USER.md, COMPLETION_SPEC read explicitly.
 
