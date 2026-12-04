@@ -1,0 +1,15 @@
+PASS  A1 pin on 2026-11-26: got 'BZF27.NYM', want 'BZF27.NYM'
+PASS  A1 pin on 2026-11-27: got 'BZF27.NYM', want 'BZF27.NYM'
+PASS  A1 pin on 2026-11-30: got 'BZG27.NYM', want 'BZG27.NYM'
+PASS  A1 pin on 2026-12-04: got 'BZG27.NYM', want 'BZG27.NYM'
+PASS  A1 pin on 2026-12-29: got 'BZG27.NYM', want 'BZG27.NYM'
+PASS  A1 pin on 2026-12-30: got 'BZH27.NYM', want 'BZH27.NYM'
+PASS  A4 no roll window 12/04: got None, want None
+PASS  A4 roll window 12/28 (2 weekdays before G27 last trade 12/30): got True, want True
+PASS  A4 roll window 1/01 (2 weekdays after switch): got True, want True
+PASS  A4 roll window closed 1/04: got None, want None
+PASS  A2 fail closed on no expiries: got (None, True), want (None, True)
+PASS  A2 fail closed when all expired: got None, want None
+PASS  A2 fail closed on a GAP before the pin (G27 unknown, H27 known): no skip to H27: got None, want None
+PASS  A4 post-switch window via exchange-rule date when vendor drops F27 (12/01): got True, want True
+FAILS: 0

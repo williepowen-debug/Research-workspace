@@ -1,0 +1,377 @@
+[
+  {
+    "test_id": "MKT-BZ-F-ABOVE-140",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "pinned BZG27.NYM (last trade 2026-12-30): last daily bar 2026-12-04, close 90.58"
+      }
+    ]
+  },
+  {
+    "test_id": "MKT-BZ-F-ABOVE-120",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "pinned BZG27.NYM (last trade 2026-12-30): last daily bar 2026-12-04, close 90.58"
+      }
+    ]
+  },
+  {
+    "test_id": "MKT-BZ-F-ABOVE-100",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "pinned BZG27.NYM (last trade 2026-12-30): last daily bar 2026-12-04, close 90.58"
+      }
+    ]
+  },
+  {
+    "test_id": "MKT-BZ-F-BELOW-85",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "pinned BZG27.NYM (last trade 2026-12-30): last daily bar 2026-12-04, close 90.58"
+      }
+    ]
+  },
+  {
+    "test_id": "MKT-BZ-F-BELOW-75",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "pinned BZG27.NYM (last trade 2026-12-30): last daily bar 2026-12-04, close 90.58"
+      }
+    ]
+  },
+  {
+    "test_id": "MKT-BZ-F-BELOW-70",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "pinned BZG27.NYM (last trade 2026-12-30): last daily bar 2026-12-04, close 90.58"
+      }
+    ]
+  },
+  {
+    "test_id": "MKT-CL-F-ABOVE-100",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last daily bar 2026-12-04, close 82.22"
+      }
+    ]
+  },
+  {
+    "test_id": "MKT-CL-F-BELOW-70",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last daily bar 2026-12-04, close 82.22"
+      }
+    ]
+  },
+  {
+    "test_id": "MKT-LNG-ABOVE-285",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last daily bar 2026-12-04, close 321.49"
+      }
+    ]
+  },
+  {
+    "test_id": "MKT-VG-ABOVE-15",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last daily bar 2026-12-04, close 12.25"
+      }
+    ]
+  },
+  {
+    "test_id": "MKT-NG-F-ABOVE-4",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last daily bar 2026-12-04, close 3.58"
+      }
+    ]
+  },
+  {
+    "test_id": "MKT-NG-F-ABOVE-5",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last daily bar 2026-12-04, close 3.58"
+      }
+    ]
+  },
+  {
+    "test_id": "FRED-DCOILBRENTEU-ABOVE-140",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last observation 2026-12-01 = 98.28 [keyed API]"
+      }
+    ]
+  },
+  {
+    "test_id": "FRED-DCOILBRENTEU-ABOVE-120",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last observation 2026-12-01 = 98.28 [keyed API]"
+      }
+    ]
+  },
+  {
+    "test_id": "FRED-DCOILBRENTEU-ABOVE-100",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last observation 2026-12-01 = 98.28 [keyed API]"
+      }
+    ]
+  },
+  {
+    "test_id": "FRED-DCOILWTICO-ABOVE-100",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last observation 2026-12-01 = 86.72 [keyed API]"
+      }
+    ]
+  },
+  {
+    "test_id": "FRED-BAMLH0A0HYM2-ABOVE-4.5",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last observation 2026-12-03 = 3.48 [keyed API]"
+      }
+    ]
+  },
+  {
+    "test_id": "FRED-BAMLH0A0HYM2-ABOVE-3.5",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last observation 2026-12-03 = 3.48 [keyed API]"
+      }
+    ]
+  },
+  {
+    "test_id": "FRED-BAMLH0A0HYM2-ABOVE-3",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last observation 2026-12-03 = 3.48 [keyed API]"
+      }
+    ]
+  },
+  {
+    "test_id": "FRED-DHHNGSP-ABOVE-4",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last observation 2026-12-01 = 3.14 [keyed API]"
+      }
+    ]
+  },
+  {
+    "test_id": "FRED-GASREGW-ABOVE-4.5",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last observation 2026-11-30 = 3.505 [keyed API]"
+      }
+    ]
+  },
+  {
+    "test_id": "FRED-GASREGW-ABOVE-4",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last observation 2026-11-30 = 3.505 [keyed API]"
+      }
+    ]
+  },
+  {
+    "test_id": "KILL-LEG2-JWC-LISTING",
+    "kind": "falsifier",
+    "spec_home": "setups/2026-08-21_kill-leg2-transit-respec-PROPOSAL-jwc-listing.md",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "baseline JWLA-035 is still the newest circular on the IUA index (11 circulars listed) — Listed Areas UNCHANGED since it"
+      }
+    ]
+  },
+  {
+    "test_id": "THESIS-BRENT",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "pinned BZG27.NYM (last trade 2026-12-30): last daily bar 2026-12-04, close 90.58"
+      }
+    ]
+  },
+  {
+    "test_id": "THESIS-WTI-BRENT",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "🟠",
+        "code": "PARTIAL_COVERAGE",
+        "msg": "probe checks one component only; full paired/composite measurement remains unverified"
+      },
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last daily bar 2026-12-04, close 82.22"
+      }
+    ]
+  },
+  {
+    "test_id": "CUSHING-20M",
+    "kind": "threshold",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "newest period 2026-11-27 = 25023"
+      }
+    ]
+  },
+  {
+    "test_id": "COT-FUEL-35B",
+    "kind": "threshold",
+    "spec_home": "setups/2026-08-12_35b-COT-successor-band-N1-build.md",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "newest datapoint 2026-11-24 (report date read live from the raw file, not last_verified)"
+      }
+    ]
+  },
+  {
+    "test_id": "DIESEL-CRACK",
+    "kind": "falsifier",
+    "spec_home": "thesis/THESIS.md §KEY THRESHOLDS",
+    "findings": [
+      {
+        "level": "🟠",
+        "code": "PARTIAL_COVERAGE",
+        "msg": "probe checks one component only; full paired/composite measurement remains unverified"
+      },
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "last daily bar 2026-12-04, close 3.45"
+      }
+    ]
+  },
+  {
+    "test_id": "EU-STORAGE",
+    "kind": "threshold",
+    "spec_home": "STATUS.md",
+    "findings": [
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "newest gas day 2026-12-02, full=63.31% (queried live, total=1; honest client name + fleet AGSI key)"
+      }
+    ]
+  },
+  {
+    "test_id": "TANKER-LIVENESS",
+    "kind": "gate",
+    "spec_home": "setups/SPECS_OFFRAMP_ENTRY.md §BE-04",
+    "findings": [
+      {
+        "level": "🟠",
+        "code": "OWNER_GRADE_REQUIRED",
+        "msg": "complete T components only; grade once at/after 14:00 ET under BE-04 through BE-12; C and close veto remain separate"
+      },
+      {
+        "level": "✅",
+        "code": "REACHABLE",
+        "msg": "all STNG/FRO/DHT quotes and vendor previous closes present; max absolute move 2.026%; at/after-14:00 window NOT OPEN; DIAGNOSTIC ONLY, no day-0/gate grade or re-poll authority"
+      }
+    ]
+  }
+]

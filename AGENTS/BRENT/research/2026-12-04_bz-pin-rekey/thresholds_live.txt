@@ -1,0 +1,71 @@
+
+========================================================================
+  BRENT Threshold Monitor — 2026-12-04 11:21
+========================================================================
+
+  Fetching market data...
+  Fetching FRED data...
+
+  🟢 THESIS CONFIRMING BREACHES
+  ----------------------------------------------------------------
+  🟢 LNG                    321.33  (level 285.00, +12.7%) (2026-12-04T16:20:31+00:00)
+              Cheniere analyst PT range — LNG beat territory
+
+  🟠 STRUCTURAL STRESS BREACHES
+  ----------------------------------------------------------------
+  🟠 BAMLH0A0HYM2            3.480  (level 3.000, +16.0%) (2026-12-03)
+              HY OAS >300bps — elevated (currently)
+
+  ⚠️  NEAR THRESHOLDS (within 5%)
+  ----------------------------------------------------------------
+  🟡 DCOILBRENTEU            98.28  (level 100.00, -1.7%) (2026-12-01)
+              Dated Brent PHYSICAL SPOT (FRED DCOILBRENTEU) >$100 USD/bbl — KEY THRESHOLD #1 / Scenario-C confirmation (premium, not proof of barrels lost)
+  🟠 BAMLH0A0HYM2            3.480  (level 3.500, -0.6%) (2026-12-03)
+              HY OAS >350bps — stress threshold
+
+  CRUDE & FUTURES
+  ----------------------------------------------------------------
+  Brent pin BZG27             90.58  (-2.54%) as of 2026-12-04T16:11:26+00:00 [vendor quote]
+       graded contract (last trade 2026-12-30; then BZH27.NYM)
+  BZ=F continuous             87.87  (-2.66%) as of 2026-12-04T16:11:08+00:00 [vendor quote]
+       continuous ticker, rolls on volume: context only, grades nothing
+  WTI futures                 82.21  (-2.55%) as of 2026-12-04T16:11:31+00:00 [vendor quote]
+  Natgas futures               3.58  (-2.13%) as of 2026-12-04T16:11:27+00:00 [vendor quote]
+
+  TRACKED INSTRUMENTS — holdings are in TRADE.md
+  ----------------------------------------------------------------
+  USO (oil long)             137.37  (-2.00%) as of 2026-12-04T16:21:05+00:00 [vendor quote]
+  STNG (tanker)               77.58  (+0.72%) as of 2026-12-04T16:18:54+00:00 [vendor quote]
+  Cheniere                   321.33  (-0.67%) as of 2026-12-04T16:20:31+00:00 [vendor quote]
+  Venture Global              12.24  (-2.89%) as of 2026-12-04T16:21:19+00:00 [vendor quote]
+
+  ENERGY SECTOR
+  ----------------------------------------------------------------
+  Energy ETF                  62.62  (-0.33%) as of 2026-12-04T16:21:27+00:00 [vendor quote]
+  E&P ETF                    170.53  (-0.91%) as of 2026-12-04T16:21:22+00:00 [vendor quote]
+  Exxon                      162.16  (+0.49%) as of 2026-12-04T16:21:31+00:00 [vendor quote]
+  Chevron                    211.35  (-0.46%) as of 2026-12-04T16:21:28+00:00 [vendor quote]
+  Halliburton                 31.57  (-0.02%) as of 2026-12-04T16:21:31+00:00 [vendor quote]
+  Schlumberger                48.38  (-1.56%) as of 2026-12-04T16:21:31+00:00 [vendor quote]
+  Valero (refiner)           354.38  (-0.69%) as of 2026-12-04T16:21:27+00:00 [vendor quote]
+  Marathon (refiner)         372.36  (-0.91%) as of 2026-12-04T16:21:16+00:00 [vendor quote]
+
+  TANKER EQUITIES — not freight-rate measurements
+  ----------------------------------------------------------------
+  Frontline (VLCC)            47.85  (+2.03%) as of 2026-12-04T16:21:13+00:00 [vendor quote]
+  ⚪ Euronav (VLCC/Suezmax) UNGRADED — no regular-market quote; previous close is context only
+  DHT (VLCC pure)             21.78  (-0.77%) as of 2026-12-04T16:20:41+00:00 [vendor quote]
+  Scorpio (product)           77.58  (+0.72%) as of 2026-12-04T16:18:54+00:00 [vendor quote]
+
+  FRED LATEST VALUES
+  ----------------------------------------------------------------
+  Dated Brent                     98.28  as of 2026-12-01  (prior 99.13, -0.85)
+  WTI Spot                        86.72  as of 2026-12-01  (prior 82.77, +3.95)
+  HY Total OAS (%)                3.480  as of 2026-12-03  (prior 3.480, +0.00)
+  Henry Hub Gas                   3.140  as of 2026-12-01  (prior 3.100, +0.04)
+  US Retail Gas                   3.505  as of 2026-11-30  (prior 3.642, -0.14)
+
+  MACRO CONTEXT
+  ----------------------------------------------------------------
+  VIX                         21.07  (+14.14%) as of 2026-12-04T16:06:31+00:00 [vendor quote]
+

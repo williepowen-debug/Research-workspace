@@ -98,6 +98,12 @@ from pathlib import Path as _Path
 
 _REGISTRY = _Path(__file__).resolve().parent.parent / "workbook" / "REGISTRY.tsv"
 
+# D:L1359 (2026-12-04): Brent level rows key on the pinned named contract (REGISTRY symbol BZ.PIN),
+# resolved by the ONE shared schedule in brent_pin.py. Explicit path insert: `python3 -I` does not
+# put the script directory on sys.path.
+sys.path.insert(0, str(_Path(__file__).resolve().parent))
+import brent_pin  # noqa: E402
+
 
 def _load_registry():
     if not _REGISTRY.exists():
@@ -472,6 +478,8 @@ def check_market_thresholds(prices):
     for result in results:
         result["date"] = prices[result["ticker"]]["date"]
         result["basis"] = "recent vendor quote; not authenticated settlement"
+        # D:L1359: name the contract actually graded (BZ.PIN -> e.g. BZG27.NYM).
+        result["display"] = prices[result["ticker"]].get("graded_symbol") or result["ticker"]
     return results, ungraded
 
 
@@ -565,7 +573,7 @@ def print_alerts(alerts, header):
         val_str = fmt_value(a["price"])
         lev_str = fmt_value(a["level"])
         src = f" ({a['date']})" if a.get("date") else ""
-        print(f"  {e} {a['ticker']:<16} {val_str:>12}  (level {lev_str}, {a['dist']:+.1f}%){src}")
+        print(f"  {e} {a.get('display', a['ticker']):<16} {val_str:>12}  (level {lev_str}, {a['dist']:+.1f}%){src}")
         print(f"              {a['label']}")
 
 
@@ -577,9 +585,11 @@ def main():
     json_mode = "--json" in sys.argv
     now = datetime.now().strftime("%Y-%m-%d %H:%M")
 
-    # Collect all market symbols
-    threshold_syms = list(set(t[0] for t in MARKET_THRESHOLDS))
-    all_syms = list(set(threshold_syms + CONTEXT_TICKERS))
+    # Collect all market symbols. BZ.PIN is a registry token, not a vendor ticker: it is
+    # resolved to the pinned named contract (brent_pin.py) and fetched under that name.
+    pin, pin_why = brent_pin.resolve()
+    threshold_syms = list(set(t[0] for t in MARKET_THRESHOLDS) - {brent_pin.PIN_TOKEN})
+    all_syms = list(set(threshold_syms + CONTEXT_TICKERS + ([pin["symbol"]] if pin else [])))
 
     if not json_mode:
         print(f"\n{'='*72}")
@@ -590,6 +600,11 @@ def main():
     if not json_mode:
         print(f"\n  Fetching market data...", flush=True)
     prices = get_prices(all_syms)
+    # Fails closed (ACCEPTANCE A2): no pin => the Brent rows are UNGRADED, never graded on BZ=F.
+    if pin:
+        prices[brent_pin.PIN_TOKEN] = dict(prices[pin["symbol"]], graded_symbol=pin["symbol"])
+    else:
+        prices[brent_pin.PIN_TOKEN] = dict(quote_record({}), reason=pin_why)
 
     # FRED
     if not json_mode:
@@ -610,6 +625,7 @@ def main():
             "timestamp": now,
             "alerts": all_alerts,
             "ungraded": ungraded,
+            "brent_pin": ({k: str(v) for k, v in pin.items()} if pin else {"unresolved": pin_why}),
             "prices": {s: prices[s] for s in sorted(prices)},
             "fred": {s: fred_data[s] for s in sorted(fred_data)},
         }
@@ -633,13 +649,23 @@ def main():
     # Crude / futures snapshot
     print(f"\n  CRUDE & FUTURES")
     print(f"  {'-'*64}")
+    # D:L1359: the graded Brent line names its contract; BZ=F is continuous context only.
+    if pin:
+        print_quote(pin["symbol"], f"Brent pin {pin['symbol'][:5]}", prices)
+        print(f"       graded contract (last trade {pin['last_trade']}; then {pin['next_symbol']})")
+        if pin.get("roll_window"):
+            print(f"       ⚠️  {pin['roll_window']}")
+    else:
+        print(f"  ⚪ {'Brent pin':<22} UNGRADED — {pin_why}")
     crude_display = [
-        ("BZ=F", "Brent futures"),
+        ("BZ=F", "BZ=F continuous"),
         ("CL=F", "WTI futures"),
         ("NG=F", "Natgas futures"),
     ]
     for sym, label in crude_display:
         print_quote(sym, label, prices)
+        if sym == "BZ=F":
+            print("       continuous ticker, rolls on volume: context only, grades nothing")
 
     # Positions
     print(f"\n  TRACKED INSTRUMENTS — holdings are in TRADE.md")

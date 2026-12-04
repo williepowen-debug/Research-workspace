@@ -345,7 +345,9 @@ def main():
                 "Source:", "Week ending", "Released",
                 "Cushing:", "Gas demand YoY", "Refinery util",
                 "Commercial crude",
-                "CRUDE & FUTURES", "POSITIONS", "Brent futures", "WTI futures",
+                # "Brent pin" replaced "Brent futures" 2026-12-04 (D:L1359): the graded line now names
+                # the pinned contract; the old label would have dropped Brent from this view silently.
+                "CRUDE & FUTURES", "POSITIONS", "Brent pin", "WTI futures",
                 "THESIS CONFIRMING",
             )
             lines = output.splitlines()

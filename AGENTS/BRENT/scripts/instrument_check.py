@@ -137,18 +137,41 @@ except Exception:
     HAVE_FORGE_EIA = False
 
 
+_PIN_CACHE = {}
+
+
+def _yf_symbol(ticker):
+    """Map the REGISTRY token BZ.PIN to the pinned named Brent contract (D:L1359, 2026-12-04).
+
+    Returns (vendor_symbol, note) or (None, reason). Same schedule as thresholds.py
+    (brent_pin.py); fails closed, never falls back to BZ=F. Other tickers pass through."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import brent_pin
+    if ticker != brent_pin.PIN_TOKEN:
+        return ticker, ""
+    if "pin" not in _PIN_CACHE:
+        _PIN_CACHE["pin"] = brent_pin.resolve()
+    pin, why = _PIN_CACHE["pin"]
+    if not pin:
+        return None, why
+    return pin["symbol"], f"pinned {pin['symbol']} (last trade {pin['last_trade']}): "
+
+
 def probe_yf(ticker, want_intraday=False):
     try:
         import yfinance as yf
     except ImportError:
         return None, None, "yfinance not installed"
+    ticker, pin_note = _yf_symbol(ticker)
+    if ticker is None:
+        return False, None, f"pin UNRESOLVED: {pin_note}"
     try:
         t = yf.Ticker(ticker)
         d = t.history(period="10d")
         if d.empty:
             return False, None, "no daily bars returned"
         last = d.index[-1].to_pydatetime()
-        detail = f"last daily bar {last.date()}, close {float(d['Close'].iloc[-1]):.2f}"
+        detail = f"{pin_note}last daily bar {last.date()}, close {float(d['Close'].iloc[-1]):.2f}"
         if want_intraday:
             i = t.history(period="5d", interval="5m")
             if not i.empty:
@@ -180,6 +203,9 @@ def last_intraday_time_et(ticker):
     """
     try:
         import yfinance as yf
+        ticker, _ = _yf_symbol(ticker)
+        if ticker is None:
+            return None
         # prepost=False: the REGULAR session is the basis for "when can I still act".
         i = yf.Ticker(ticker).history(period="10d", interval="5m", prepost=False)
         if i.empty:
@@ -214,6 +240,9 @@ def first_intraday_time_et(ticker):
     """
     try:
         import yfinance as yf
+        ticker, _ = _yf_symbol(ticker)
+        if ticker is None:
+            return None
         i = yf.Ticker(ticker).history(period="10d", interval="5m", prepost=False)
         if i.empty:
             return None

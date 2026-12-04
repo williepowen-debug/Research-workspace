@@ -1,0 +1,40 @@
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: BZF27.NYM"}}}
+
+  INSTRUMENT CHECK — 1 registered tests
+  --------------------------------------------------------------------------
+
+  ✅ all registered tests have a reachable, fresh, feasible instrument.
+
+  🟠 INCIDENTS.tsv — 12 ACTIVE rows past the 60d re-verify budget (ACTIVE is a PRESENT-TENSE claim; re-verify or downgrade):
+     🟠 RF-013 Ufa                                    last verified 2026-04-02 (246d)
+     🟠 RF-014 Mina Al-Ahmadi                         last verified 2026-04-03 (245d)
+     🟠 RF-022 Tuapse                                 last verified 2026-04-28 (220d)
+     🟠 RF-033 VTTI Fujairah oil terminal             last verified 2026-05-31 (187d)
+     🟠 RF-044 Jazan Refinery & Terminal (Jizan, Red  last verified 2026-08-10 (116d)
+     🟠 RF-009 Kirishi (KINEF)                        last verified 2026-09-02 (93d)
+     🟠 RF-039 Jazan Refinery & Terminal (Jizan, Red  last verified 2026-09-08 (87d)
+     🟠 RF-030 Ras Laffan LNG / Shell GTL             last verified 2026-09-21 (74d)
+     … and 4 more (read the ledger; --json covers registry tests only)
+     ⚠️  Flags only — never auto-edits. Downgrading on a timer would fabricate a restart nobody observed.
+     ⛔ NO AGGREGATE OVER INCIDENTS.tsv IS QUOTABLE — event record, not a capacity measure (Will-ruled fleet-wide 2026-08-12).
+
+  🟠 INCIDENTS.tsv — 20 row(s) in PRESENT-TENSE statuses the 60d budget does NOT cover, also stale (DISCLOSURE, not a budget — no threshold, gates nothing):
+     🟠 RF-037 KOC offshore drilling platform ( MONITORING      last verified 2026-07-21 (136d)
+     🟠 RF-008 Port Arthur                      PARTIAL_RESTART last verified 2026-07-30 (127d)
+     🟠 RF-016 Habshan (gas processing)         PARTIAL_RESTART last verified 2026-08-10 (116d)
+     🟠 RF-045 Berri Gas Plant, Al Jubail (Pers MONITORING      last verified 2026-08-10 (116d)
+     🟠 RF-046 Ufaneftekhim (Ufa cluster, Bashk MONITORING      last verified 2026-08-10 (116d)
+     🟠 RF-047 Bashneft-UNPZ (Ufa cluster, Bash MONITORING      last verified 2026-08-10 (116d)
+     … and 14 more
+     ⚠️  Here because re-classifying a row OUT of ACTIVE silently removes it from the re-verify queue — accuracy must not buy invisibility.
+
+  ✅ INCIDENTS.tsv — 2 row(s) in PERMANENT_CLOSURE (TERMINAL: deliberately OUTSIDE the 60d re-verify budget, listed so the exclusion is never silent):
+     ✅ RF-028 Wilmington (LA)                        re-verified 2026-08-21
+     ✅ RF-029 Benicia (SF Bay)                       re-verified 2026-08-21
+     ⚠️  These are NOT restarts and NOT resolutions — the capacity is gone, permanently. They re-enter ACTIVE only on a REPORTED restart or sale-and-restart, never on a clock. Each row names that condition in its notes.
+
+  --------------------------------------------------------------------------
+  Probed 1 of 1 rows over the network; the rest are manual/none/unprobeable.
+  ⚠️  This checks the INSTRUMENT, never whether the THRESHOLD LEVEL is still meaningful.
+      A permanently-breached line (gasoline crack >$30) probes perfectly GREEN.
+  BRENT_INSTRUMENT_SUMMARY: WARNINGS; registry_warnings=0; stale_active=12; stale_other=20; impossible=0
