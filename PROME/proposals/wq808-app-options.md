@@ -6,39 +6,41 @@ Question, options, context and conditions are decision terms. Queue Notes are op
 {
   "schema_version": "decisions-options/3",
   "wq_id": "808",
-  "queue_terms_sha256": "1d54be0c5a166927c8721052ebbf83a388cd98b5bc6551aa5861651ca026a3c6",
+  "queue_terms_sha256": "4b0814bbd627cb2f20f0bb9f673f9eb9e263c410694b7e3461ca02ddd6fa5e34",
   "choices": [
     {
       "id": "A",
-      "label": "All three as OTTO recommends",
-      "meaning": "Retirement is reversible and dated by the public record. A new case means a confirmed case in OTTO's existing perimeter. The 35% recovery line measures cents paid to Tricolor and First Brands creditors only.",
-      "consequence": "OTTO encodes the consolidated text after a clean second independent read; PROME verifies at its files."
+      "label": "One last round, bounded",
+      "meaning": "You authorize one further independent read, limited to the three repairs. OTTO repairs at its 12/07 session; the start date becomes a constant set by your ruling (2026-02-25, test date 2027-08-25). On a clean read OTTO encodes with its nine recommended choices (M1 to M9).",
+      "consequence": "Clean read: the new rule goes into OTTO's thesis file and does not come back to you. Not clean: option C applies with no further round."
     },
     {
       "id": "B",
-      "label": "Answer the three separately",
-      "meaning": "Will rules M1, M2 and M3 one at a time in chat.",
-      "consequence": "PROME records each answer; OTTO redrafts only what changes."
+      "label": "One last round, then the nine one at a time",
+      "meaning": "The same bounded read, but nothing is encoded until you have answered M1 to M9 individually in chat.",
+      "consequence": "PROME brings the nine to you after a clean read; OTTO encodes only what you rule."
     },
     {
       "id": "C",
-      "label": "The old readings",
-      "meaning": "Retirement is final; a case that merely surfaces counts; either recovery measure can retire the recovery claim.",
-      "consequence": "An allegation alone restarts the clock, and OTTO's lag in finding a case can decide the thesis."
+      "label": "Stop here",
+      "meaning": "Nothing new is encoded. OTTO's thesis file states plainly that it has no working break condition, because the old rule cannot fire, and that a rewrite is owed by a date you name (PROME suggests 2027-03-31).",
+      "consequence": "Your 807 A on the design stays on the record, unencoded. The thesis cannot be retired by rule until the rewrite."
     },
     {
       "id": "D",
-      "label": "Hold until the wording is repaired and read once more",
-      "meaning": "No ruling on M1 to M3 yet. OTTO repairs the text once, unhurried, and a third and last independent read checks it.",
-      "consequence": "Nothing is encoded. The decision returns with repaired wording and the reader's verdict."
+      "label": "Encode without another read",
+      "meaning": "OTTO makes the three repairs and encodes the rule with M1 to M9 as it recommends.",
+      "consequence": "The rule is live but marked not independently verified. Each earlier repair on this text opened new holes."
     }
   ],
-  "recommended_choice_id": "D",
-  "context": "Follow-up to WQ-807 A. The independent read found the ruled text left these three meanings open. Nothing is met today and nothing is encoded.",
+  "recommended_choice_id": "A",
+  "context": "Follow-up to WQ-807 A. The third and last allowed read found read 2's defects fixed and three new blocking holes, all about the date the 18-month clock starts. Nothing is encoded; the old rule, which cannot fire, is still the live text.",
   "conditions": [
-    "The second independent read found 7 blocking defects in the consolidated text, two inside M2 as worded: the stated perimeter leaves out the mortgage-finance case that sets the 18-month date, and 'whatever its mechanism' would let an ordinary bankruptcy with no fraud restart the clock.",
-    "A fourth change of meaning is unflagged: 'stops being a forecast' was narrowed to 'on new cases'.",
-    "Two of three allowed reads are spent; the quick repair after the first read opened new holes."
+    "Three rounds have each found new blocking holes (5, then 7, then 3). PROME's unscored odds that a fourth read is clean are about 60%.",
+    "OTTO has not seen read 3. The start-date fix is the reader's and PROME's suggestion, not OTTO's.",
+    "The reader found changes inside the nine that OTTO did not flag: a doubtful case goes to Will to decide; the +20% conviction step for a fifth case gets harder to trigger; a regulator's filed fraud action now counts and a dismissed case stays counted. OTTO's recommended perimeter retires the thesis about four months later than the auto-only alternative.",
+    "Nothing can fire before 2027 under any version. No position or card turns on this.",
+    "PROME checked the first finding at the court judgment itself; the other two are the reader's and were not re-derived."
   ],
   "confirmation": {
     "mode": "chat",
