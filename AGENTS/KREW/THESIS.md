@@ -14,9 +14,9 @@
 
 **What KREW weighs most, and why:** KRE's own long record first (many cases, the right instrument); a question defined before its outcome next, at half its effect, because a desk that runs 26 questions in two days will find some by chance; a longer proxy history at a quarter; everything else (positioning, other desks' reads, published views) informs the regime and the unknowns but does not move a number until a test says it should.
 
-**Tested, no edge (weight 0):** a bounce after weak stretches (Q25: KRE moves more both ways); the record volume as a signal (Q23); the broken line as resistance (Q15); follow-through after the break (Q10, Q8).
+**Tested, no edge (weight 0):** credit widening on top of a weak stretch (Q28, 12/04, one definition over banks 1926–85 and KRE 2018–26: 63.6% against 56.7% with credit calm, z +0.84, 44 against 187 episodes; descriptive only: deeper 10.5% falls more often after widening, KRE 4 of 12 against 5 of 49); a bounce after weak stretches (Q25: KRE moves more both ways); the record volume as a signal (Q23); the broken line as resistance (Q15); follow-through after the break (Q10, Q8).
 
-**Too few to say, inconclusive, or not detected (weight 0, watched):** Q21's 100-year drawdown effect beyond volatility (Q27: +7.6 points pooled, z 2.91, just under the bar; it may still be real); credit widening on top of a weak stretch, the one candidate (Q26, bank stocks 1986–2005: 9 episodes, 44% against 32% with credit calm; KRE 2006–17, seen before the question: 88% against 60%; the same direction twice, never enough cases); funding stress as an early warning (Q24: 6 episodes since 2018); a crypto or fintech repricing inside KRE (Q22: not detected, not excluded).
+**Too few to say, inconclusive, or not detected (weight 0, watched):** Q21's 100-year drawdown effect beyond volatility (Q27: +7.6 points pooled, z 2.91, just under the bar; it may still be real); funding stress as an early warning (Q24: 6 episodes since 2018); a crypto or fintech repricing inside KRE (Q22: not detected, not excluded).
 
 ## 2. The evidence ladder (written before its first application)
 
@@ -51,7 +51,7 @@
 
 - **Regime now:** no bank, credit, funding or regulator event (REGINALD); the odds above cover a market-driven sector move. **A bank-specific event named by REGINALD suspends them:** the view then says the odds do not cover it, until a test or a rule says otherwise.
 - **The view is wrong if:** a close above $68.54 within 5 sessions (the break was noise); KRE rising on yield-up days more than once; shares outstanding falling with price and KBWB without refilling (an exit from the fund); the KRE–KBWB correlation under 0.75.
-- **Watch list (each would move the regime or test a line, never by itself the odds):** the Baa spread (FRED BAA10Y) up 20 bp or more over 20 sessions while KRE is 5% or more down over 20 (the credit candidate; +2 bp at 12/02); LIQUID's funding alarm arming (SOFR99 − IORB +30 bp on 2 ordinary days; +17 at 12/02); Fed repo facility use of $15B or more on an ordinary day (one past case, 2/2026, then −11.8%); a bank-specific event named by REGINALD.
+- **Watch list (each would move the regime or test a line, never by itself the odds):** the Baa spread (FRED BAA10Y) up 20 bp or more over 20 sessions while KRE is 5% or more down over 20 (a regime watch, no longer a candidate rule: Q28 NO EDGE; −2 bp at 12/03 with KRE −7.7% over 20 sessions: WEAK-CALM); LIQUID's funding alarm arming (SOFR99 − IORB +30 bp on 2 ordinary days; +17 at 12/02); Fed repo facility use of $15B or more on an ordinary day (one past case, 2/2026, then −11.8%); a bank-specific event named by REGINALD.
 - **Unknown, and what would resolve it:** who opened the 12/03 puts (OCC open interest, posted the morning of 12/04; the 20:44 ET file was still the 12/02 close); 12/03 shares outstanding (State Street); whether the crypto and encryption fear has a channel into banks (REGINALD's; Q22 detected none inside KRE's cross-section, which does not exclude one).
 
 ## 4. Inputs, named (never restated as KREW's own)
@@ -68,6 +68,7 @@ REGINALD's read and `REG-T-01` (KRE under $60, UN-FIRED, $7.02 away at the 12/03
 | RC-04 | Under $60 by 12/31 about 12% | 2026-12-03, v2 | set by judgment; § 2's rule gives 10% |
 | RC-05 | Back at $68.32 by 12/31 about 60% | 2026-12-03, v2 | set by judgment below both anchors; § 2's rule gives 65% |
 | RC-08 | Under $60 by 12/31 about 10% (Q21 as a drawdown effect) | 20:42 ET 12/03, v3 | Q27: against volatility-matched days Q21's excess is +7.6 points pooled, z 2.91, under the bar of 3: not shown to be more than volatility |
+| RC-09 | "Credit widening on top of a weak stretch is the live candidate" (Q25, Q26 direction) | 17:39 ET 12/04, v3 rule event | Q28 on one fixed definition (50d1b4aa42): z +0.84, NO EDGE; no conditional rung-2 rule enters § 3 |
 | RC-06 | "The 12/03 fall sorted by beta only" | 19:58 ET 12/03 | overstated: beta explains about 8% of the cross-section; the flags detected no extra effect, which is not exclusion (CATO KR-A3) |
 | RC-07 | Q24: "two of six STRESS episodes lower after 19 sessions"; MILD median +1.37% | 19:58 ET 12/03 | three of six were lower; and entry preceded the signal's publication: corrected timing gives 3 of 6 lower, MILD median +0.25% (CATO KR-A2) |
 
@@ -81,6 +82,7 @@ REGINALD's read and `REG-T-01` (KRE under $60, UN-FIRED, $7.02 away at the 12/03
 | **v2** | 2026-12-03 18:53 ET | **50% / 10% / 65%** | § 2's rule applied: Q21 is a fragile rung-2 result (×1.19); the 60% had no test behind it |
 | v2, rule events (odds unchanged) | 2026-12-03 19:46–20:36 ET | 50% / 10% / 65% | research standard adopted (Q3 out, Q21 holds); Q23–Q26 weight 0; CATO audit corrections (RC-06, RC-07); exact Q21 odds ratio 3.94 |
 | **v3** | 2026-12-03 20:42 ET | **50% / 8% / 65%** | Q27 INCONCLUSIVE (z 2.91): Q21 leaves the under-$60 line by the mapping committed before the run (ecdf2d1b0e) |
+| v3, rule event (odds unchanged) | 2026-12-04 17:39 ET | 50% / 8% / 65% | Q28 NO EDGE (RC-09): the credit candidate leaves the watched list; Q29 INCONCLUSIVE and positioning stay weight 0 |
 
 ## 7. Grading (how this file learns)
 
