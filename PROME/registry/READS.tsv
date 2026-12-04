@@ -944,3 +944,32 @@ BASIS	KREW	scripts/corrections_boot_check.py	boot-defining	KREW:BOOT-4	KREW	2026
 BASIS	KREW	scripts/ledger_staleness.py	boot-defining	KREW:BOOT-4	KREW	2026-12-04	Boot check tool; its output enters context, not its source.
 BASIS	KREW	scripts/read_cap_check.py	boot-defining	KREW:BOOT-4	KREW	2026-12-04	Boot check tool; its output enters context, not its source.
 ATTESTATION	KREW	AGENTS/KREW/CLAUDE.md	manifest-complete	KREW:boot card and BOOT 1-6	KREW	2026-12-04	Owner enumeration made 2026-12-04 10:2x ET by walking the boot card and BOOT steps 1-6 of AGENTS/KREW/CLAUDE.md at commit a8b6a4d2d7 (2026-12-03 19:47 ET), checked against what the 12/04 boot actually read. Not claimed: the routine after BOOT (routine.py and its data), study and collection files read while working, conditional reads named in THE WORK (FORGE/PREDICTION_DISCIPLINE.md, MESSAGING/CROSS_SESSION_MESSAGING.md, other desks' pages before an ASK), live price pulls (vendor, no repo file), and the sizes of glob rows, which vary by session.
+# TERRY first declaration: 28 reader-signed rows (22 READ, 5 BASIS, 1 ATTESTATION) transcribed verbatim by PROME 2026-12-04 13:09 ET from AGENTS/TERRY/registry/READS_DECLARATION.tsv (TERRY commit 749218eba6, on origin; written by terry-8d at PROME's ask this morning; D:L1412 item 1, D:L1196 item 10). TERRY declares and attests; PROME transcribes and never re-classifies. No mode was re-mapped: every declared mode (whole, summary, scoped, boot-defining, manifest-complete) is already in this registry's vocabulary.
+READ	TERRY	CLAUDE.md	whole	TERRY:BOOT-0	TERRY	2026-12-04	Root rules; read explicitly with PROME/tools/boot_read.py when spawned from PROME/ (12/04: 4 pages). WQ-822 A applies only to a launch from AGENTS/TERRY.
+READ	TERRY	AGENTS.md	whole	TERRY:BOOT-0	TERRY	2026-12-04	Read explicitly every session.
+READ	TERRY	USER.md	whole	TERRY:BOOT-0	TERRY	2026-12-04	Read explicitly every session.
+READ	TERRY	AGENTS/TERRY/CLAUDE.md	whole	TERRY:BOOT-0	TERRY	2026-12-04	Desk charter (ceiling 50,000 B); bounded reader when spawned (12/04: 5 pages).
+READ	TERRY	AGENTS/TERRY/STATUS.md	whole	TERRY:BOOT-2	TERRY	2026-12-04	Current state; the boot card also prints its head (BOOT-5).
+READ	TERRY	AGENTS/TERRY/RISK_RULES.md	whole	TERRY:BOOT-3	TERRY	2026-12-04	HOT half: Non-Negotiables, root rule #6 break test, findings 1-13, index to construction rules 14-23.
+READ	TERRY	AGENTS/TERRY/RISK_SCORING.md	whole	TERRY:BOOT-4 conditional	TERRY	2026-12-04	Before sizing, probability or edge claims, or any actionable card.
+READ	TERRY	AGENTS/TERRY/CHART_OPTIONS_WORKFLOW.md	whole	TERRY:BOOT-6	TERRY	2026-12-04	Chart and options process.
+READ	TERRY	AGENTS/TERRY/TRADE_CARD_TEMPLATE.md	whole	TERRY:BOOT-7 conditional	TERRY	2026-12-04	Before producing a full proposal.
+READ	TERRY	AGENTS/TERRY/RISK_RULES_CONSTRUCTION.md	whole	TERRY:BOOT-7 conditional	TERRY	2026-12-04	Construction rules 14-23 IN FULL before any actionable card, and when a binds-at trigger fires.
+READ	TERRY	AGENTS/TERRY/TRADE_BOOK.md	whole	TERRY:BOOT-8 conditional	TERRY	2026-12-04	When the task touches existing or queued trades.
+READ	TERRY	AGENTS/TERRY/SETUPS.tsv	whole	TERRY:BOOT-8 conditional	TERRY	2026-12-04	When the task touches existing or queued trades; the boot card also prints its open rows (BOOT-5).
+READ	TERRY	AGENTS/TERRY/POSITION_INTAKE.md	whole	TERRY:BOOT-9 conditional	TERRY	2026-12-04	Existing-position triage only.
+READ	TERRY	AGENTS/TERRY/SIGNALS.tsv	summary	TERRY:BOOT-5	TERRY	2026-12-04	Via scripts/boot.py: active rows printed in bounded one-line form; the file never enters context whole.
+READ	TERRY	BOARD/SIG-W-*.md	summary	TERRY:BOOT-5a	TERRY	2026-12-04	Via scripts/boot.py ID-diff against board_log.tsv; each unlogged action-line card naming TERRY is then read whole before it is logged.
+READ	TERRY	AGENTS/TERRY/board_log.tsv	summary	TERRY:BOOT-5a	TERRY	2026-12-04	Via scripts/boot.py ID-diff; rows appended, not read whole.
+READ	TERRY	AGENTS/TERRY/inbox/*.md	whole	TERRY:BOOT-5 (inbox surfaced)	TERRY	2026-12-04	Every unprocessed packet whole, then git mv to processed/; inbox/WALTER and inbox/WILL listed by boot.py; processed/ excluded.
+READ	TERRY	AGENTS/TERRY/PAPER_BOOK.tsv	summary	TERRY:BOOT-5b	TERRY	2026-12-04	Via scripts/paper_book_mark.py (marks and STALE flags only).
+READ	TERRY	AGENTS/WALTER/registry/CORRECTIONS.tsv	summary	TERRY:BOOT-14	TERRY	2026-12-04	Via scripts/corrections_boot_check.py; on rc 1 the named pointer is read whole.
+READ	TERRY	AGENTS/TERRY/registry/corrections_receipts.tsv	summary	TERRY:BOOT-14	TERRY	2026-12-04	Via scripts/corrections_boot_check.py.
+READ	TERRY	PROME/COMPLETION_SPEC.md	whole	TERRY:BOOT-0 (spawned mode)	TERRY	2026-12-04	Read whole when spawned by PROME (12/04); delivery block at closeout.
+READ	TERRY	docs/GIT_WORKTREE_PROCEDURES.md	scoped	TERRY:root Git Protocol (before pulling, before committing, session end)	TERRY	2026-12-04	The section the step names; not read whole at every boot.
+BASIS	TERRY	AGENTS/TERRY/CLAUDE.md	boot-defining	TERRY:BOOT 0-14	TERRY	2026-12-04	The charter's BOOT section defines the boot.
+BASIS	TERRY	CLAUDE.md	boot-defining	TERRY:BOOT-0	TERRY	2026-12-04	Root rules and the Git Protocol the boot cites.
+BASIS	TERRY	AGENTS/TERRY/scripts/boot.py	boot-defining	TERRY:BOOT-5 and 5a	TERRY	2026-12-04	Its output enters context, not its source.
+BASIS	TERRY	AGENTS/TERRY/scripts/paper_book_mark.py	boot-defining	TERRY:BOOT-5b	TERRY	2026-12-04	Its output enters context, not its source.
+BASIS	TERRY	scripts/corrections_boot_check.py	boot-defining	TERRY:BOOT-14	TERRY	2026-12-04	Its output enters context, not its source.
+ATTESTATION	TERRY	AGENTS/TERRY/CLAUDE.md	manifest-complete	TERRY:BOOT 0-14	TERRY	2026-12-04	Owner enumeration made 2026-12-04 10:3x ET by walking BOOT steps 0-14 of AGENTS/TERRY/CLAUDE.md at commit 5eb997d252 (2026-12-03 13:23 ET), checked against what the 12/04 boot actually read. The 12 whole-mode desk and root paths PROME asked for are rows 1-13 less POSITION_INTAKE (rarely triggered); conditional rows say so. Not claimed: on-demand reads of cards, research notes, thesis-owner files (BOOT-10) and live price or chain pulls (BOOT-11 to 13), which are task reads, not boot reads. Step 10 says read the thesis owner's files only as needed.
