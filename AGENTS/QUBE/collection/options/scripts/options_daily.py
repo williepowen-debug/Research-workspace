@@ -86,7 +86,7 @@ for side in ("put", "call"):
 
 # 2. OI change vs prior snapshot
 if args.prior:
-    pp = pathlib.Path(args.prior)
+    pp = pathlib.Path(args.prior).resolve()   # fix 2026-12-04: a relative --prior broke relative_to(ROOT)
     pf = pp / "sources" / ("qqq_chain_vendor.csv" if (pp / "sources" / "qqq_chain_vendor.csv").exists() else "qqq_chain_oi_vendor.csv")
 else:
     snaps = sorted(p for p in BASE.glob("20*_*") if p != OUT and (p / "sources" / "qqq_chain_vendor.csv").exists())

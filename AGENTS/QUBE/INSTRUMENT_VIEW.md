@@ -1,39 +1,34 @@
 # QQQ — instrument view for TERRY
 
-**State: FIRST VIEW, dated 2026-12-02 21:14 ET (QUBE's first session).** Every figure: Yahoo daily bars, unadjusted, regular session, unless named.
+**State: REVISED 2026-12-04 16:59 ET** (prior 2026-12-02 view verbatim in `archive/INSTRUMENT_VIEW_history.md`). Yahoo daily bars, unadjusted, regular session, unless named.
 
-**Page line (UNSCORED, dated 2026-12-03):** A range of about 640 to 700 to 1/15, tilted up (QUB-01: a 1/15 close at or above 650, 65%). Repair: closes over the 200-day with chips leading. Wrong: a close under 640 as rates or credit break.
+**Page line (UNSCORED, dated 2026-12-04):** A range of about 640 to 700 to 1/15, no longer tilted up near term while the Nvidia filing is open (QUB-01: a 1/15 close at or above 650, 65%, unchanged). Repair: closes over the 200-day with chips leading. Wrong: a close under 640 as rates or credit break.
 
-**Implies.** The rebound from the 11/20 low has done the easy part (volatility crush) and now needs things it does not yet have: rates that stop rising and chips that lead. QUBE expects a range, roughly 640 to 700, over the next 6 weeks rather than either a straight run back to the high or a full unwind. Tilt mildly up: QUB-01 puts a 1/15 close at or above 650.00 at **65%**. Will's view, that the rally cannot keep up, is the meaningful alternative; QUBE puts a close under 650 at 35%, not remote.
+**Implies.** QQQ is trading as a chip fund: on 12/04 it fell 2.64% to 654.41 while the equal-weight S&P barely moved, with SMH −5.8% and Nvidia −8% on its missed 10-Q (OBS-QUB-051). QUBE still expects a range, roughly 640 to 700, to 1/15, but the lower half is more likely until Nvidia files (promised by 12/09, the FOMC day). QUB-01 stays 65%; a close under 650 35%. Will's view, that the rally cannot keep up, is the meaningful alternative.
 
-**Horizon.** To 2027-01-15. Event box first: Huang testimony 12/03, Nvidia 10-Q about 12/04, payrolls 12/04, FOMC 12/09.
+**Horizon.** To 2027-01-15. Box: Nvidia 10-Q by 12/09, FOMC 12/09, CPI 12/10, Nasdaq-100 reconstitution 12/11 (effective 12/21).
 
 **Levels** (descriptive; none is a gate or trigger):
 
 | Level | What | Kind |
 |---|---|---|
 | 759.66 | all-time high close, 2026-10-06 | frozen |
-| 701.41 | 50-day average, 12/02 | tracked |
-| 684.64 | 200-day average, 12/02 | tracked |
-| 666.26 | 12/02 close (vendor quote at 16:00 ET; the daily bar was blank at 21:13 ET) | frozen |
-| 660.39 | 20-day average, 12/02 | tracked |
-| 608.45 | selloff low close, 2026-11-20 (−19.90% from the high) | frozen |
+| 698.30 | 50-day average, 12/04 | tracked |
+| 685.23 | 200-day average, 12/04 | tracked |
+| 667–668 | QUBE positioning flip band, 12/04 close run (vendor proxy) | tracked |
+| 659.77 | 20-day average, 12/04 | tracked |
+| 654.41 | 12/04 close (low 652.06) | frozen |
+| 651.34–653.39 | open gap, not filled 12/04 | frozen |
+| 608.45 | selloff low close, 2026-11-20 | frozen |
 
-**Would invalidate it.** Up side: closes over the 200-day with chips leading and the 10-year under 5% (repair, not range). Down side: a close under 640 on a day the 10-year is over 5.10 or high-yield spreads widen, before the Fed; under 608.45 the range view is wrong.
+**Would invalidate it.** Up: closes over the 200-day with chips leading and the 10-year under 5% (repair). Down: a close under 640 on a day the 10-year is over 5.10 or high-yield spreads widen, before the Fed; under 608.45 the range view is wrong. A chip-only break with rates and credit calm is the P4 branch, not invalidation, until 608.45.
 
-**Unknown.** Whether rising yields hurt QQQ now (they have not over 63 sessions). Whether the Nvidia diversion story becomes an enacted export control or a guide change (VULCAN's call). Realized vol 48.3% (20-day) against ^VXN 27.26 [12/01]: whether options are cheap is VIOLET's read, not asked. Dealer positioning now: HENRY's map is 13 days old (below). One vendor; base rates overlap.
+**Unknown.** What Nvidia's 10-Q says about the board's investigation of its CEO and its internal controls, and whether it arrives by 12/09 (VULCAN's). Whether options are cheap (VIOLET's, not asked). One vendor; base rates overlap.
 
-**Evidence, QUBE's own** (`collection/2026-12-02_first-session-rerun/`, reproduced today):
-- Days 10–15% under the high, ^NDX ex-1999–2003 since 1987 (n=722, overlapping): 3-month median +8.4%, 83% up.
-- V rebounds near highs add nothing to that: 15 of 18 up at 3 months (83%), P3 TESTED, NO EDGE. Detail and correction, verbatim: `archive/INSTRUMENT_VIEW_history.md`.
-- Q1 (defined before it was run, `collection/QUESTIONS.md`): a rebound still under the 200-day with chips lagging, as now. Another leg down was no more likely than when chips led (38% of 13 vs 43% of 21: no edge). Median 3-month return was lower (+1.2% vs +7.7%), an untested comparison.
-- Rates: over the last 63 sessions QQQ rose WITH the 10-year yield (beta +0.10% per basis point, correlation +0.30 [12/01], `workbook/RELATIONSHIPS.tsv` REL-QUB-007). The rates leg of the invalidation below rests on a relationship that has not held lately; it stays as written, flagged.
-- Volume 20d/1y 1.26x, but the rebound's sessions are the light ones (12/02 35.6M vs 134.8M on 11/20).
+**Evidence, QUBE's own:** days 10–15% under the high (^NDX ex-1999–2003, n=722, overlapping): 3-month median +8.4%, 83% up; V rebounds add nothing (P3, NO EDGE); chips lagging under the 200-day did not raise the odds of another leg down (Q1, NO EDGE). P4 (SEEN, one episode): semis carried more than all of QQQ's 63-session fall. Positioning 12/04 close run: NEGATIVE gamma at both horizons (dealers amplify), spot 12–14 points under the flip; call wall 680, put wall band 650–660 (`collection/positioning/2026-12-04_close/`). ⚠️ Free-chain proxy: flip and sign only.
 
 **Research reads used, each the owner's:**
-- **HENRY** 12/02 16:39 ET: S&P to the 12/09 FOMC close, unscored, range 50 / credit-led break 5 / break without credit 10 / repair 35. QQQ map **2026-11-19 12:17 ET, 13 days old**: 35-day flip 669.23, put wall band 640–650, call wall WITHHELD.
-- **VIOLET** 12/02 15:19 ET: RISING_VOL → LOW_VOL confirmed; VIX 19.26 [12/01]; SKEW 152.58, tails still bid.
-- **VULCAN** 12/02 18:34 ET: Nvidia diversion acknowledgments and a DOJ witness subpoena, no enacted control, no band moved; capex not cut in the Q3 cluster (10/30).
-- **Rates** 10-year 5.07 par [12/02], via HENRY's read of Treasury; BOND not consulted.
-
-No disagreement with a research desk to report: HENRY's range-heavy S&P odds and QUBE's range view agree.
+- **VULCAN** 12/04 16:53 ET (KB-VULCAN-535): Nvidia's NT 10-Q names a board investigation of its CEO and control weaknesses; graded governance-led, adverse.
+- **VIOLET** 12/03 19:57 ET: LOW_VOL holds; VIX 18.38 [12/02]; SKEW 152.80, tails bid.
+- **HENRY** QQQ map 2026-11-19 (Cboe): flip 668/669, NEGATIVE; today's QUBE read sits beside it, not merged. S&P odds 12/02 (range-heavy).
+- **Rates:** payrolls −6,000 on 12/04 (BLS via WALTER); 10-year 5.02 intraday; BOND not consulted.

@@ -1,2 +1,2 @@
 Obs	Reaction_Session	Release	Prior_Close	Close	Abs_Move_Pct	Lift_Day_ge_0.66	Ge_1.00	Ge_1.25	Source	Basis	Logged
-1	2026-12-04	November payrolls 08:30 ET									PENDING (rule written 2026-12-03 16:11 ET)
+1	2026-12-04	November payrolls 08:30 ET	672.16	654.41	2.64	YES	YES	YES	Yahoo daily closes (collection/prices/QQQ.csv, appended by routine.py 16:57 ET)	SETTLED	2026-12-04 16:58 EST. Confounded: the same session carried Nvidia's reported 10-Q delay (NVDA -8%, SMH -5.8%; OBS-QUB-051), so this observation cannot separate a payroll effect from the chip move. Counted under the rule as written; the confound travels with it
