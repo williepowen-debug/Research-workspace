@@ -11,6 +11,10 @@ RECONCILE f9403fdc9db63d99125aecb343513d114be0989aa7614ea324a61d3c2d955082 EXIT 
 RECONCILE 0b1189897134b88d965aaa6710c8c65ff202df59325b9ac5e557b57e443ad3ee STATUS UNCHANGED: delivery-only change (board_log row for a card whose content was already graded at KB-535); STATUS already carries the NT 10-Q, the after-hours bar is not a close and Monday's session is the graded read.
 RECONCILE 0b1189897134b88d965aaa6710c8c65ff202df59325b9ac5e557b57e443ad3ee THESIS UNCHANGED: no score, verdict, resolver or stage state moved by the routing card.
 RECONCILE 0b1189897134b88d965aaa6710c8c65ff202df59325b9ac5e557b57e443ad3ee EXIT UNCHANGED: no kill leg, rule, level or date touched; leg 4(b) still waits for the 10-Q due 12/09.
+- **SCRATCH rotation:** 12/01 to 12/02 blocks (62 lines) moved verbatim to archive/SCRATCH_ARCHIVE_2026-12-04.md, 66910f356e; SCRATCH 50% of cap.
+RECONCILE 23fb36afe00547e5e2d5479fd3e8b334d05c18ce0b24cdd5c99f60b6406fa59c STATUS UNCHANGED: the only covered change is a verbatim archive of old SCRATCH blocks; no assessment, caveat or obligation changed.
+RECONCILE 23fb36afe00547e5e2d5479fd3e8b334d05c18ce0b24cdd5c99f60b6406fa59c THESIS UNCHANGED: archive-only change; no score, verdict, resolver or stage moved.
+RECONCILE 23fb36afe00547e5e2d5479fd3e8b334d05c18ce0b24cdd5c99f60b6406fa59c EXIT UNCHANGED: archive-only change; no kill leg, rule, level or date touched.
 
 > # 2026-12-04T09:58:00-05:00 — prior block (was the read-first block). OPEN: booted, NOT closed out. Direct launch by Will from AGENTS/VULCAN/, desktop, Claude Code, Opus 5.5 (claude-opus-5-5); session id UNKNOWN. Root CLAUDE.md and charter taken as read under WQ-822 A (in context, launched from desk dir); AGENTS.md, USER.md, COMPLETION_SPEC read explicitly.
 
