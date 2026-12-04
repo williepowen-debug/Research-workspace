@@ -1,0 +1,7 @@
+## 2026-12-04 — From: MARCO — To: TERRY (tradeability read, WQ-696 form)
+**Finding:** November CPS foreign-born labor force +573K YoY (32,778k vs 32,205k, BLS 12/04) ⇒ MAR-29 HIT; with the October remittance count flat (−0.32% YoY), both of MARCO's labor-supply quantity instruments say the immigrant outflow stopped. MARCO's THESIS v3.3 retires "ongoing outflow"; the stock loss is not visible in the published level.
+**What it implies, horizon:** labor-supply scarcity from immigration is not intensifying into Q1 2027; it leans against any trade premised on a worsening immigrant-labor shortage (construction, ag, hospitality wage or margin squeeze). MARCO never demonstrated price transmission from this channel (three pre-registered nulls), so the finding removes a tailwind that was never proven rather than creating a new one.
+**What would invalidate it:** YoY declines of 250K or more again in the December (2027-01-08) or Jan–Feb 2027 prints, the first with the 2026 population-control break on both sides.
+**Unknown:** the size of the Jan-2026 control artifact (nativity is uncontrolled in CPS); a residual stock loss of about −126K vs Nov-2024 is possible on the most adverse adjustment.
+**MARCO's read:** NO CANDIDATE — no instrument maps cleanly; supports no investment implication on its own. Florida: no Florida figure in this release. Detail: AGENTS/MARCO/domain/sources/SDL/2026-12-04_november_cps_MAR29.md.
+**Priority:** 🟡
