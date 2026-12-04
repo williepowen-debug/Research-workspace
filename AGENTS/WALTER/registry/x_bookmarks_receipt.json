@@ -1,53 +1,13 @@
 {
-  "kind": "marked",
-  "checked_at": "2026-12-04T15:07:21Z",
-  "items": 23,
+  "kind": "fetched",
+  "checked_at": "2026-12-04T15:24:47Z",
+  "items": 0,
   "scan": {
-    "checked_at": "2026-12-04T15:02:49Z",
-    "head_checked_at": "2026-12-04T15:02:49Z",
+    "checked_at": "2026-12-04T15:24:47Z",
+    "head_checked_at": "2026-12-04T15:24:47Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 3
+    "attempts": 1
   },
-  "review_recorded": true,
-  "read_counts": {
-    "fully_read": 16,
-    "partly_read": 7
-  },
-  "dispositions": {
-    "DISPATCH": 1,
-    "FOLD": 20,
-    "DUP": 2
-  },
-  "follow_ups": [
-    {
-      "id": "2128519895164097014",
-      "ref": "AGENTS/WALTER/research/2026-12-04_walter-c7/bookmarks-review.md"
-    },
-    {
-      "id": "2128767059173474794",
-      "ref": "AGENTS/WALTER/research/2026-12-04_walter-c7/bookmarks-review.md"
-    },
-    {
-      "id": "2128640290038669466",
-      "ref": "AGENTS/WALTER/research/2026-12-04_walter-c7/bookmarks-review.md"
-    },
-    {
-      "id": "2128577669931336091",
-      "ref": "AGENTS/WALTER/research/2026-12-04_walter-c7/bookmarks-review.md"
-    },
-    {
-      "id": "2128493459640066375",
-      "ref": "AGENTS/WALTER/research/2026-12-04_walter-c7/bookmarks-review.md"
-    },
-    {
-      "id": "2128563669193617851",
-      "ref": "AGENTS/WALTER/research/2026-12-04_walter-c7/bookmarks-review.md"
-    },
-    {
-      "id": "2128564026091143559",
-      "ref": "AGENTS/WALTER/research/2026-12-04_walter-c7/bookmarks-review.md"
-    }
-  ],
-  "requests": []
+  "review_recorded": false
 }
