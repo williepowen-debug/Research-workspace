@@ -209,3 +209,12 @@ Palladium: **PAH27 Mar2027 $891.00/oz [Nov27 close, MIRROR]**, +5.76% vs Nov25. 
 **November 27 bottom line (11/25 closes):** moved verbatim 2026-11-29 to `analysis/STATUS_ARCHIVE_2026-11.md`.
 
 **November 23 bottom line:** moved verbatim 2026-11-29 to `analysis/STATUS_ARCHIVE_2026-11.md`.
+
+**November 30 bottom line (11/27 closes), moved verbatim from STATUS 2026-12-04:**
+
+**November 30, early (Monday; Friday 11/27 closes re-graded, MIRROR):** No score moved and the metals total stays 11 of 20. Silver, platinum and palladium are still deep in their red bands (34.7%, 26.8% and 33.2% under their 200-day averages). The gold/silver ratio fell to 84.3, out of its yellow band, and copper's three-month fall eased to 17.2%, out of red. Gold's weekly check (gold and real yields rising together) was met in only one of the last three weeks, so M1 stays 2 under Will's latch. Will also ruled that the $3,317 kill line moves to the same contract month as the $4,050 rule after December. Next: COT as-of 11/24, the 12/04 contract-map review and weekly endpoint, WGC about 12/04, the Fed 12/09.
+
+Gold: **GCG27 Feb2027 $3,668.50/oz [Nov27 half-day close, MIRROR]**, no completed session since 11/27 (the evening bar dated 11/29, GCG27 $3,691.70 [vendor, read 22:42 ET 11/29], belongs to the 11/30 session). Driver: none new.
+Silver: **SIH27 Mar2027 $43.702/oz [Nov27 close, MIRROR]**, no completed session since 11/27; not re-read tonight. Driver: none new.
+Platinum: **PLF27 Jan2027 $1,312.40/oz [Nov27 close, MIRROR]**, no completed session since 11/27; not re-read tonight. Driver: none new.
+Palladium: **PAH27 Mar2027 $891.00/oz [Nov27 close, MIRROR]**, no completed session since 11/27; not re-read tonight. Driver: none new.

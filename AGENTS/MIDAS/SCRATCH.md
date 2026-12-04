@@ -1,15 +1,12 @@
 # MIDAS — SCRATCH
 
-**Pick up here:** the action list is `OPEN_ITEMS.md` § Open now (the only list since 2026-11-30). The next MIDAS session is the **12/04** one (item 1: contract-map review and gold contract switch, weekly gold rail, MIDAS-21, WGC October); nothing is owed before it. Current scores and gold rules: `STATUS.md` § Current state.
+**Pick up here:** the action list is `OPEN_ITEMS.md` § Open now (the only list since 2026-11-30). Next session: grade the weekly rail and re-grade the bands on the 12/04 closes (item 1); the gold/silver ratio pair waits on its decision (item 2, DOCKET L1303, 12/11). Current scores and gold rules: `STATUS.md` § Current state.
 
-**Last session, November 29 21:14 ET → November 30 00:34 ET (Claude Code, Opus 5.5; launched by PROME prome-54 on Will's word, then Will directly in this window):**
-- WQ-763 B, 768 B, 769 A, 770 A and 771 A encoded (M1 4 → 2, latched). Composite 11/20.
-- 11/27 closes re-graded: no score moved (KB-305).
-- Key-file sweep and restructure on Will's word ("do a sweep of your key files", 00:11 ET; "yes go ahead", 00:29 ET):
-  - STATUS now opens with the current-state box, the gold rules stated once, and a glossary of codes.
-  - OPEN_ITEMS is the single action list.
-  - Stale history moved verbatim to the `analysis/*_ARCHIVE_*` files.
-- A blind cold read found three sweep misses, fixed in commit 2edf7a8a35.
-- Finding for PROME: FORGE `fetch.py` reaches Yahoo via yfinance, which imitates Chrome (OPEN_ITEMS item 8).
+**Last session, December 4 15:31 → ~15:55 ET (Claude Code, Opus 5.5; spawned by PROME prome-8d as a WQ-184 due-row wake):**
+- MIDAS-21 graded MISS (palladium net/OI −45.8630% as of 12/01; KB-308); successor MIDAS-23 registered at its base rate.
+- WQ-451 L3-WGC graded NEITHER (October central banks +40 t net; KB-309).
+- Contract-map review: gold rules now read GCG27 (KB-310). GSR pair recommendation: March pair GCH27/SIH27 (KB-311).
+- COT 11/24 (late) and 12/01 read for all four metals; inbox drained (6 items); Treasury new link form recorded (KB-313).
+- READS declaration written: `registry/READS_DECLARATION.tsv`.
 
-**Older session notes:** `analysis/SCRATCH_ARCHIVE_2026-11.md` (11/29 and earlier) and `_2026-10.md`, `_2026-08.md`.
+**Older session notes:** `analysis/SCRATCH_ARCHIVE_2026-11.md` (11/30 and earlier) and `_2026-10.md`, `_2026-08.md`.

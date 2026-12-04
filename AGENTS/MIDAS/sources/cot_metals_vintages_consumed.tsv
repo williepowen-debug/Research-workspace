@@ -21,3 +21,9 @@ report_date	metal	code	open_interest	nc_long	nc_short	net_nc_long	net_over_oi_pc
 2026-11-17	silver	084691	122945	35995	17704	18291	14.8774	2026-11-23	MIDAS	KB-MIDAS-287: -1.8659pp; 31.88th pct frozen ref. Context only.
 2026-11-17	platinum	076651	97391	30961	24013	6948	7.1341	2026-11-23	MIDAS	KB-MIDAS-287: -1.1894pp; 7.80th pct frozen ref. Context only.
 2026-11-17	palladium	075651	29395	9756	21750	-11994	-40.8029	2026-11-23	MIDAS	KB-MIDAS-287: +1.8491pp; 12.16th pct frozen ref. Context only.
+2026-11-24	silver	084691	116578	35059	19220	15839	13.5866	2026-12-04	MIDAS	KB-MIDAS-308: read late from deacot2026.zip 12/04; -1.2908pp; 28.10th pct frozen ref. Context only.
+2026-11-24	platinum	076651	103594	32177	26021	6156	5.9424	2026-12-04	MIDAS	KB-MIDAS-308: read late from deacot2026.zip 12/04; -1.1917pp; 7.57th pct frozen ref. Context only.
+2026-11-24	palladium	075651	30671	10807	23788	-12981	-42.3234	2026-12-04	MIDAS	KB-MIDAS-308: read late from deacot2026.zip 12/04; -1.5205pp; 11.24th pct frozen ref. Context only.
+2026-12-01	silver	084691	107794	35221	20694	14527	13.4766	2026-12-04	MIDAS	KB-MIDAS-308: -0.1100pp; 27.98th pct frozen ref. Context only.
+2026-12-01	platinum	076651	108726	30996	26603	4393	4.0404	2026-12-04	MIDAS	KB-MIDAS-308: -1.9020pp; 6.65th pct frozen ref. Context only.
+2026-12-01	palladium	075651	28620	10713	23839	-13126	-45.8630	2026-12-04	MIDAS	KB-MIDAS-308: -3.5396pp; 8.37th pct frozen ref (29.67th of 2022+); MIDAS-21 MISS. Context only.

@@ -1,0 +1,30 @@
+READ	MIDAS	CLAUDE.md	whole	MIDAS:BOOT-0	MIDAS	2026-12-04	Root rules; read explicitly with PROME/tools/boot_read.py when spawned from PROME/ (12/04: 4 pages to eof). WQ-822 A applies only to a launch from AGENTS/MIDAS.
+READ	MIDAS	AGENTS.md	whole	MIDAS:BOOT-0	MIDAS	2026-12-04	Read explicitly every session (12/04: 1 page).
+READ	MIDAS	USER.md	whole	MIDAS:BOOT-0	MIDAS	2026-12-04	Read explicitly every session (12/04: 3 pages).
+READ	MIDAS	AGENTS/MIDAS/CLAUDE.md	whole	MIDAS:BOOT-0	MIDAS	2026-12-04	Desk charter (ceiling 50,000 B); bounded reader when spawned (12/04: 5 pages).
+READ	MIDAS	PROME/COMPLETION_SPEC.md	scoped	MIDAS:BOOT-0 (spawned mode)	MIDAS	2026-12-04	Spawned mode only: the already-loaded exception and the COMPLETION block format; not read whole at every boot.
+READ	MIDAS	docs/GIT_WORKTREE_PROCEDURES.md	scoped	MIDAS:BOOT-1 and closeout Git	MIDAS	2026-12-04	Before pulling (BOOT-1) and before committing; the section the step names.
+READ	MIDAS	AGENTS/MIDAS/SCRATCH.md	whole	MIDAS:BOOT-2	MIDAS	2026-12-04	Pick-up pointer plus the most recent session note.
+READ	MIDAS	AGENTS/MIDAS/STATUS.md	whole	MIDAS:BOOT-3	MIDAS	2026-12-04	Current state, gold rules, matrix, triad, bottom line.
+READ	MIDAS	AGENTS/MIDAS/OPEN_ITEMS.md	whole	MIDAS:BOOT-3b	MIDAS	2026-12-04	The desk action list.
+READ	MIDAS	AGENTS/MIDAS/workbook/PREDICTIONS.tsv	scoped	MIDAS:BOOT-5	MIDAS	2026-12-04	Past-trigger rows only: boot.py leg 2 names the due IDs, then those rows are read whole by grep on the ID.
+READ	MIDAS	AGENTS/MIDAS/inbox/*.md	whole	MIDAS:BOOT-6	MIDAS	2026-12-04	Every unprocessed top-level packet whole, then git mv to inbox/processed/; processed/ excluded.
+READ	MIDAS	AGENTS/MIDAS/inbox/WALTER/*.md	whole	MIDAS:BOOT-6b	MIDAS	2026-12-04	Every WALTER card not yet in board_log.tsv, whole, then logged and git mv to inbox/WALTER/processed/.
+READ	MIDAS	AGENTS/MIDAS/board_log.tsv	grep	MIDAS:BOOT-6b	MIDAS	2026-12-04	ID check against inbox/WALTER filenames; rows appended, not read whole.
+READ	MIDAS	AGENTS/MIDAS/workbook/SCHEMA.tsv	whole	MIDAS:BOOT-6 conditional	MIDAS	2026-12-04	Before writing KB.tsv rows (charter FILES: read before writing).
+READ	MIDAS	AGENTS/MIDAS/workbook/KB.tsv	scoped	MIDAS:BOOT-6 and 6c	MIDAS	2026-12-04	Tail and theme rows by grep before appending; never read whole (permanent ledger).
+READ	MIDAS	PROME/COMBINATION_WATCH.md	whole	MIDAS:BOOT-6c conditional	MIDAS	2026-12-04	When a card, sweep or print arrives that carries a sub-threshold item.
+READ	MIDAS	AGENTS/MIDAS/sources/cot_vintages_consumed.tsv	summary	MIDAS:BOOT-4	MIDAS	2026-12-04	Via boot.py leg 3 (last consumed row printed); rows appended after a read.
+READ	MIDAS	AGENTS/MIDAS/sources/cot_metals_vintages_consumed.tsv	summary	MIDAS:BOOT-4	MIDAS	2026-12-04	Via boot.py leg 4 (last consumed row per metal printed); rows appended after a read.
+READ	MIDAS	AGENTS/WALTER/registry/CORRECTIONS.tsv	summary	MIDAS:BOOT-4b	MIDAS	2026-12-04	Via scripts/corrections_boot_check.py; on rc 1 the named pointer is read whole.
+READ	MIDAS	AGENTS/MIDAS/registry/corrections_receipts.tsv	summary	MIDAS:BOOT-4b	MIDAS	2026-12-04	Via scripts/corrections_boot_check.py.
+BASIS	MIDAS	AGENTS/MIDAS/CLAUDE.md	boot-defining	MIDAS:BOOT 1-8	MIDAS	2026-12-04	The charter BOOT SEQUENCE section defines the boot.
+BASIS	MIDAS	CLAUDE.md	boot-defining	MIDAS:BOOT-0 and BOOT-1	MIDAS	2026-12-04	Root rules and the Git Protocol the boot cites.
+BASIS	MIDAS	AGENTS/MIDAS/boot.py	boot-defining	MIDAS:BOOT-4	MIDAS	2026-12-04	Five legs; its output enters context, not its source.
+BASIS	MIDAS	AGENTS/MIDAS/metals_watch.py	boot-defining	MIDAS:BOOT-4 (leg 0)	MIDAS	2026-12-04	Run by boot.py; imports FORGE/tools/market-data/fetch.py; output only.
+BASIS	MIDAS	scripts/ledger_staleness.py	boot-defining	MIDAS:BOOT-4 (leg 1)	MIDAS	2026-12-04	Run by boot.py; output only.
+BASIS	MIDAS	AGENTS/MIDAS/refresh_metal_kbs.py	boot-defining	MIDAS:BOOT-4 (leg 1)	MIDAS	2026-12-04	Run by boot.py with --check; output only.
+BASIS	MIDAS	AGENTS/MIDAS/cot_gold.py	boot-defining	MIDAS:BOOT-4 (leg 3)	MIDAS	2026-12-04	Imported by boot.py; fetches CFTC deafut.txt; output only.
+BASIS	MIDAS	AGENTS/MIDAS/cot_metals.py	boot-defining	MIDAS:BOOT-4 (leg 4)	MIDAS	2026-12-04	Imported by boot.py; fetches CFTC deafut.txt; output only.
+BASIS	MIDAS	scripts/corrections_boot_check.py	boot-defining	MIDAS:BOOT-4b	MIDAS	2026-12-04	Output only.
+ATTESTATION	MIDAS	AGENTS/MIDAS/CLAUDE.md	manifest-complete	MIDAS:BOOT 0-8	MIDAS	2026-12-04	Owner enumeration made 2026-12-04 ~15:45 ET by walking BOOT steps 1-8 of AGENTS/MIDAS/CLAUDE.md at commit 9014590d97 (2026-11-30 00:34 ET) plus the spawned-mode reads, checked against what the 12/04 boot actually read. Conditional rows say so. Not claimed: THESIS.md, NEXUS_BRIEF.md, LESSONS.md and the analysis archives (read on demand or at closeout, not at boot), research notes and source bundles, and live price or CFTC pulls made for the task (BOOT-8). 12/04 boot did not read SCHEMA.tsv or COMBINATION_WATCH.md (KB rows followed the existing column order).

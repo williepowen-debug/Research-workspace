@@ -150,3 +150,7 @@ gold	gold	sources	gold/sources/2026-11-27_backstop	11/27 backstop bundle	One hon
 gold	gold	research	gold/research/2026-11-29_WQ763-M1-grade.md	WQ-763 B M1 grade and drafts for Will	M1 4 -> 2 on the vendor pair; latch, post-December contract and $3,317 source drafts (ruled WQ-768 B, 769 A, 770 A, 771 A).
 gold	gold	sources	gold/sources/2026-11-29_WQ763_M1_grade	WQ-763 B M1 grade bundle	yfinance vendor bars, Treasury real CSV (research-bot/1.0), Hammerstone/eOption extracts, grade.py, grade_table.tsv.
 shared	gold,silver,platinum,palladium,copper	sources	shared/sources/2026-11-30_sweep_1127_bands	11/27-close re-grade (key-file sweep)	SLV/PPLT/PALL d200 and dd252, GSR, HGH27 QoQ and 200-day, weekly gold rail 11/06 -> 11/27; grade.py, grade_output.txt, SHA256SUMS (KB-305).
+palladium	palladium,silver,platinum,gold	sources	palladium/sources/2026-12-04_MIDAS-21_COT	MIDAS-21 grade bundle (CFTC 12/01 and 11/24)	CFTC deafut.txt (research-bot/1.0), cot_metals report and rows, deacot2026 extract Oct-Dec, zip hash (KB-308).
+gold	gold	sources	gold/sources/2026-12-04_WGC_October_CB	WGC October central-bank purchases	WGC Gold Focus page HTML, 40 t net; WQ-451 L3-WGC NEITHER (KB-309).
+gold	gold	sources	gold/sources/2026-12-04_treasury_real	Treasury par real curve, new link form	current-month and 2026 archive CSVs, retrieved 12/04 15:35 ET (KB-313).
+shared	gold,silver,copper,platinum,palladium	sources	shared/sources/2026-12-04_map_review	12/04 contract-map review and GSR pair comparison	fetch.py 6- and 25-session histories, gsr_pairs.tsv (KB-310, KB-311).

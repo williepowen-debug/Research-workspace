@@ -1,6 +1,6 @@
 # MIDAS — STATUS
 
-**As of 2026-11-30 00:34 ET, on the Friday 11/27 closes (a half-day session; no completed session since).** The one action list is `OPEN_ITEMS.md` § Open now. Session history: `analysis/STATUS_ARCHIVE_2026-11.md` (and `_2026-10.md`). Mechanisms: `THESIS.md`.
+**As of 2026-12-04 ~15:50 ET (PROME's WQ-184 wake): MIDAS-21 graded MISS, WGC October graded, contract-map review run (gold rules now read GCG27), COT 11/24 and 12/01 read, inbox drained. Channel scores and band levels below are still those graded on the Friday 11/27 closes; they were not re-graded on 12/04 data, which is intraday.** The one action list is `OPEN_ITEMS.md` § Open now. Session history: `analysis/STATUS_ARCHIVE_2026-11.md` (and `_2026-10.md`). Mechanisms: `THESIS.md`.
 
 ## Current state
 
@@ -17,8 +17,8 @@
 1. **Flip to 2:** a December COMEX gold daily close below **$4,050** while the 10-year real yield (DFII10, Treasury real par curve) is at or above **2.40%** (FIRED; run since 11/10).
 2. **Which price counts:** the Yahoo daily bar read after the session, cross-checked against a Hammerstone/eOption "settle" figure where one exists, carried as MIRROR (a vendor copy, not an exchange record). A bar read after the evening reopen belongs to the next session (WQ-763 B, 11/29).
 3. **Way back up (the latch):** once 2, M1 stays 2 until gold rises while real yields rise over three weekly intervals, judged endpoint to endpoint (GLD close and PRIMARY real 10Y, Friday to the Friday three weeks later, both up). The three weekly signs are printed as a diagnostic, not the test. A price rebound above $4,050 alone does not restore 4 (WQ-768 B). This is the same shape as kill condition #3 below: it kills the "premium is gone" reading that M1 2 expresses, which is why the same event lifts the score. Latest: 11/06 → 11/27, real +16 bp, GLD −10.23%, not met; next endpoint Fri 12/04.
-4. **Contract:** December gold (GCZ26) grades until the 12/04 contract-map review. From that review the rule uses the gold month the review shows leading (February GCG27 has led volume since 11/25), and in any case from December's last trading day (about 12/29; not confirmed at CME, which blocks this machine). Same levels, no adjustment for the price gap between months (WQ-769 A; "at the 12/04 review" is MIDAS's reading of the ruling's "next review 12/04").
-5. **Kill line:** a gold close below **$3,317** with DFII10 **under 2.6%**, on the same vendor pair (rule 2) and the same contract month (rule 4) (WQ-758 A, 770 A, 771 A). A fall through it with real yields at or above 2.6% reads as rate-driven and does not fire. Gold is 9.7% above it (11/27) with real yields at 2.79%.
+4. **Contract:** **February gold (GCG27.CMX) grades from the 12/04 contract-map review** (datum: GCG27 144,623 lots against GCZ26 1,076 on 12/01, vendor volumes; KB-310). December gold graded through the 12/03 session. Same levels, no adjustment for the price gap between months (WQ-769 A; "at the 12/04 review" is MIDAS's reading of the ruling's "next review 12/04"). The next review moves it again when another month leads.
+5. **Kill line:** a gold close below **$3,317** with DFII10 **under 2.6%**, on the same vendor pair (rule 2) and the same contract month (rule 4, now GCG27) (WQ-758 A, 770 A, 771 A). A fall through it with real yields at or above 2.6% reads as rate-driven and does not fire. GCG27's 12/03 bar ($3,770.90) is 13.7% above it, with PRIMARY real 10Y 2.95% (12/03).
 6. **Not settled:** the gold/silver ratio pair after December (DOCKET L1303, 12/11); whether copper's price bands should move I1 (OPEN_ITEMS item 9).
 
 ### Codes used in these files
@@ -69,17 +69,17 @@ Standing weekly rail (KC#3, rule 3 above): 11/06 → 11/27 real 10Y +16 bp (PRIM
 
 ## Open on MIDAS — top 3 (summary; the list is `OPEN_ITEMS.md` § Open now)
 
-1. **12/04 session:** contract-map review and the gold contract switch (rule 4), the weekly-rail endpoint, MIDAS-21, WGC October (DOCKET L822) if published, and a gold/silver ratio pair recommendation for DOCKET L1303 (12/11). OPEN_ITEMS items 1–3.
-2. **Waiting on prints:** COT as-of 11/24 (expected 11/30, not confirmed); WQ-451 L2 at 6 of 10 equity-stress days; Fed 12/09; later predictions and theme reviews. OPEN_ITEMS items 4–7.
+1. **Next session:** grade the weekly rail on the 12/04 closes (11/13 → 12/04; armed, KB-310) and re-grade the bands on the 12/04 closes. Gold/silver ratio pair: MIDAS recommends the March pair GCH27/SIH27 (silver's lead month for both legs; KB-311); the decision is Will's or PROME's by class (DOCKET L1303, 12/11). OPEN_ITEMS items 1–3.
+2. **Waiting on prints:** COT as-of 12/08 (Fri 12/11); WQ-451 L2 at 6 of 10 equity-stress days; Fed 12/09; MIDAS-22 12/18, MIDAS-23 2027-01-08; theme reviews 12/07. OPEN_ITEMS items 4–7.
 3. **Design questions that are not MIDAS's to settle:** the GSR pair (L1303); copper's score against its price bands (item 9); FORGE's browser-imitating Yahoo client (PROME, item 8).
 
 ## Bottom line
 
-**November 30, early (Monday; Friday 11/27 closes re-graded, MIRROR):** No score moved and the metals total stays 11 of 20. Silver, platinum and palladium are still deep in their red bands (34.7%, 26.8% and 33.2% under their 200-day averages). The gold/silver ratio fell to 84.3, out of its yellow band, and copper's three-month fall eased to 17.2%, out of red. Gold's weekly check (gold and real yields rising together) was met in only one of the last three weeks, so M1 stays 2 under Will's latch. Will also ruled that the $3,317 kill line moves to the same contract month as the $4,050 rule after December. Next: COT as-of 11/24, the 12/04 contract-map review and weekly endpoint, WGC about 12/04, the Fed 12/09.
+**December 4, ~15:50 ET (Friday; intraday vendor prices, MIRROR; no band re-graded):** No score moved; the metals total stays 11 of 20. Palladium speculators added to their short position into the bounce: their net short reached 45.9% of open interest on 12/01, so MIDAS-21 (a call that shorts would cover to above −30%) is a MISS. Central banks bought a net 40 t of gold in October (WGC), between the letter's lines, so that test neither supports nor weakens. Gold's rules now read February gold (GCG27), which carries almost all the volume; it is below $4,050 with real yields at 2.95%, so M1 stays 2. Gold has rallied about 4% since 11/27 and silver 6%, after a weak November payrolls print (−6K, per PROME). Next: the weekly rail and band re-grade on the 12/04 closes, the gold/silver ratio pair decision (L1303, 12/11), the Fed 12/09, COT as-of 12/08 on 12/11.
 
-Gold: **GCG27 Feb2027 $3,668.50/oz [Nov27 half-day close, MIRROR]**, no completed session since 11/27 (the evening bar dated 11/29, GCG27 $3,691.70 [vendor, read 22:42 ET 11/29], belongs to the 11/30 session). Driver: none new.
-Silver: **SIH27 Mar2027 $43.702/oz [Nov27 close, MIRROR]**, no completed session since 11/27; not re-read tonight. Driver: none new.
-Platinum: **PLF27 Jan2027 $1,312.40/oz [Nov27 close, MIRROR]**, no completed session since 11/27; not re-read tonight. Driver: none new.
-Palladium: **PAH27 Mar2027 $891.00/oz [Nov27 close, MIRROR]**, no completed session since 11/27; not re-read tonight. Driver: none new.
+Gold: **GCG27 Feb2027 $3,808.70/oz [Dec4 15:34 ET intraday, MIRROR]**, +3.82% vs the Nov27 close ($3,668.50). Driver: payrolls miss and falling yields today (title-level; WALTER 12/04 card 010 row 7); October central-bank buying 40 t (WGC).
+Silver: **SIH27 Mar2027 $46.28/oz [Dec4 15:34 ET intraday, MIRROR]**, +5.90% vs Nov27 ($43.702). Driver: rebound with gold; specs' net long fell to 13.48% of OI (12/01, 28th pct). GSR on the December pair 81.51 (12/03 close).
+Platinum: **PLF27 Jan2027 $1,352.40/oz [Dec4 15:34 ET intraday, MIRROR]**, +3.05% vs Nov27 ($1,312.40). Driver: complex rebound; specs' net long down to 4.04% of OI (12/01, 6.65th pct). No supply news.
+Palladium: **PAH27 Mar2027 $969.00/oz [Dec4 15:34 ET intraday, MIRROR]**, +8.75% vs Nov27 ($891.00). Driver: rebound against a deeper speculative short (−45.86% of OI, 12/01); no supply news.
 
-**Earlier bottom lines (11/29 and back):** moved verbatim to `analysis/STATUS_ARCHIVE_2026-11.md`.
+**Earlier bottom lines (11/30 and back):** moved verbatim to `analysis/STATUS_ARCHIVE_2026-11.md`.

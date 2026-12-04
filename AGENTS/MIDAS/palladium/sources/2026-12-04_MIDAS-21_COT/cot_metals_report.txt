@@ -1,0 +1,39 @@
+========================================================================
+  CFTC COT — LEGACY FUTURES-ONLY — SILVER / PLATINUM / PALLADIUM (raw deafut.txt)
+========================================================================
+  --- SILVER ---
+  market       : SILVER - COMMODITY EXCHANGE INC.  (code 084691, FULL-SIZE)
+  report date  : 2026-12-01  (as-of Tuesday, in-row verified)
+  in-row age   : 3d before today
+  open interest: 107,794
+  NC long      : 35,221
+  NC short     : 20,694
+  NC spreading : 18,062
+  NET NC long  : 14,527
+  net / OI     : 13.48%
+  nonreportable: long 22,806 / short 11,132
+  [reconciled: OI == TotRept + NonRept on BOTH sides; reportable long+short identities OK]
+  --- PLATINUM ---
+  market       : PLATINUM - NEW YORK MERCANTILE EXCHANGE  (code 076651, FULL-SIZE)
+  report date  : 2026-12-01  (as-of Tuesday, in-row verified)
+  in-row age   : 3d before today
+  open interest: 108,726
+  NC long      : 30,996
+  NC short     : 26,603
+  NC spreading : 34,611
+  NET NC long  : 4,393
+  net / OI     : 4.04%
+  nonreportable: long 6,718 / short 4,176
+  [reconciled: OI == TotRept + NonRept on BOTH sides; reportable long+short identities OK]
+  --- PALLADIUM ---
+  market       : PALLADIUM - NEW YORK MERCANTILE EXCHANGE  (code 075651, FULL-SIZE)
+  report date  : 2026-12-01  (as-of Tuesday, in-row verified)
+  in-row age   : 3d before today
+  open interest: 28,620
+  NC long      : 10,713
+  NC short     : 23,839
+  NC spreading : 1,284
+  NET NC long  : -13,126
+  net / OI     : -45.86%
+  nonreportable: long 2,734 / short 1,602
+  [reconciled: OI == TotRept + NonRept on BOTH sides; reportable long+short identities OK]

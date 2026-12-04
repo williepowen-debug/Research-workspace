@@ -96,3 +96,13 @@ Moved verbatim from `SCRATCH.md` on 2026-11-29 (night, WQ-763 B session; read-ca
 4. **Later dated rows:** combination reviews 12/07, 12/18, 12/31 (KB-299); MIDAS-22 12/18 (retrieve 12/21); MIDAS-18/19 12/31 (retrieve 2027-01-04); MIDAS-12 2027-01-20; Fed 12/09.
 5. **Client rule:** no MIDAS script uses a browser-imitating client today, so never re-run a dated `capture.py` that imports `curl_cffi`. The FORGE yfinance question is PROME's (`sources/SOURCES.md` client rule). One honest-name request per session to the SPDR archive; CME never.
 6. **Position context:** GLD 18 sh, basis $6,730.67 (FORGE line 25, 11/10 and 11/18 captures); TERRY constructs any card, Will approves. Audit remainder: PROME holds the #7 rule-wording question; #21 is an owner design choice (`analysis/2026-10-23_desk-audit.md`).
+
+**Last session, November 29 21:14 ET → November 30 00:34 ET (Claude Code, Opus 5.5; launched by PROME prome-54 on Will's word, then Will directly in this window):**
+- WQ-763 B, 768 B, 769 A, 770 A and 771 A encoded (M1 4 → 2, latched). Composite 11/20.
+- 11/27 closes re-graded: no score moved (KB-305).
+- Key-file sweep and restructure on Will's word ("do a sweep of your key files", 00:11 ET; "yes go ahead", 00:29 ET):
+  - STATUS now opens with the current-state box, the gold rules stated once, and a glossary of codes.
+  - OPEN_ITEMS is the single action list.
+  - Stale history moved verbatim to the `analysis/*_ARCHIVE_*` files.
+- A blind cold read found three sweep misses, fixed in commit 2edf7a8a35.
+- Finding for PROME: FORGE `fetch.py` reaches Yahoo via yfinance, which imitates Chrome (OPEN_ITEMS item 8).

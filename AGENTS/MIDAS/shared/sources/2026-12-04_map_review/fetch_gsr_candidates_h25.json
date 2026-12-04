@@ -1,0 +1,490 @@
+{
+  "GCH27.CMX": {
+    "name": "GCH27.CMX",
+    "days": 21,
+    "history": [
+      {
+        "date": "2026-11-05",
+        "close": 4162.4,
+        "volume": 233
+      },
+      {
+        "date": "2026-11-06",
+        "close": 4122.8,
+        "volume": 116
+      },
+      {
+        "date": "2026-11-09",
+        "close": 4164.0,
+        "volume": 91
+      },
+      {
+        "date": "2026-11-10",
+        "close": 4079.3,
+        "volume": 58
+      },
+      {
+        "date": "2026-11-11",
+        "close": 4048.9,
+        "volume": 38
+      },
+      {
+        "date": "2026-11-12",
+        "close": 3932.7,
+        "volume": 139
+      },
+      {
+        "date": "2026-11-13",
+        "close": 3933.7,
+        "volume": 62
+      },
+      {
+        "date": "2026-11-16",
+        "close": 3899.7,
+        "volume": 126
+      },
+      {
+        "date": "2026-11-17",
+        "close": 3911.0,
+        "volume": 144
+      },
+      {
+        "date": "2026-11-18",
+        "close": 3786.4,
+        "volume": 112
+      },
+      {
+        "date": "2026-11-19",
+        "close": 3729.6,
+        "volume": 87
+      },
+      {
+        "date": "2026-11-20",
+        "close": 3557.6,
+        "volume": 225
+      },
+      {
+        "date": "2026-11-23",
+        "close": 3696.0,
+        "volume": 359
+      },
+      {
+        "date": "2026-11-24",
+        "close": 3605.9,
+        "volume": 849
+      },
+      {
+        "date": "2026-11-25",
+        "close": 3578.4,
+        "volume": 960
+      },
+      {
+        "date": "2026-11-27",
+        "close": 3682.6,
+        "volume": 506
+      },
+      {
+        "date": "2026-11-30",
+        "close": 3679.9,
+        "volume": 363
+      },
+      {
+        "date": "2026-12-01",
+        "close": 3641.6,
+        "volume": 103
+      },
+      {
+        "date": "2026-12-02",
+        "close": 3693.7,
+        "volume": 322
+      },
+      {
+        "date": "2026-12-03",
+        "close": 3785.5,
+        "volume": 322
+      },
+      {
+        "date": "2026-12-04",
+        "close": 3826.3,
+        "volume": 489
+      }
+    ],
+    "high": 4164.0,
+    "low": 3557.6,
+    "start": 4162.4,
+    "end": 3826.3,
+    "null_bars": [],
+    "missing_sessions": [],
+    "holiday_gaps": [
+      "2026-11-26"
+    ],
+    "complete": true,
+    "period_change_pct": -8.07
+  },
+  "SIG27.CMX": {
+    "name": "SIG27.CMX",
+    "days": 21,
+    "history": [
+      {
+        "date": "2026-11-05",
+        "close": 52.81,
+        "volume": 65
+      },
+      {
+        "date": "2026-11-06",
+        "close": 52.37,
+        "volume": 22
+      },
+      {
+        "date": "2026-11-09",
+        "close": 53.14,
+        "volume": 64
+      },
+      {
+        "date": "2026-11-10",
+        "close": 51.66,
+        "volume": 27
+      },
+      {
+        "date": "2026-11-11",
+        "close": 52.45,
+        "volume": 24
+      },
+      {
+        "date": "2026-11-12",
+        "close": 50.49,
+        "volume": 146
+      },
+      {
+        "date": "2026-11-13",
+        "close": 49.53,
+        "volume": 47
+      },
+      {
+        "date": "2026-11-16",
+        "close": 47.24,
+        "volume": 128
+      },
+      {
+        "date": "2026-11-17",
+        "close": 47.75,
+        "volume": 103
+      },
+      {
+        "date": "2026-11-18",
+        "close": 45.43,
+        "volume": 169
+      },
+      {
+        "date": "2026-11-19",
+        "close": 44.72,
+        "volume": 124
+      },
+      {
+        "date": "2026-11-20",
+        "close": 41.4,
+        "volume": 181
+      },
+      {
+        "date": "2026-11-23",
+        "close": 43.54,
+        "volume": 216
+      },
+      {
+        "date": "2026-11-24",
+        "close": 41.11,
+        "volume": 356
+      },
+      {
+        "date": "2026-11-25",
+        "close": 40.39,
+        "volume": 752
+      },
+      {
+        "date": "2026-11-27",
+        "close": 43.53,
+        "volume": 1151
+      },
+      {
+        "date": "2026-11-30",
+        "close": 43.26,
+        "volume": 474
+      },
+      {
+        "date": "2026-12-01",
+        "close": 43.11,
+        "volume": 413
+      },
+      {
+        "date": "2026-12-02",
+        "close": 44.56,
+        "volume": 629
+      },
+      {
+        "date": "2026-12-03",
+        "close": 46.22,
+        "volume": 629
+      },
+      {
+        "date": "2026-12-04",
+        "close": 46.37,
+        "volume": 1341
+      }
+    ],
+    "high": 53.14,
+    "low": 40.39,
+    "start": 52.81,
+    "end": 46.37,
+    "null_bars": [],
+    "missing_sessions": [],
+    "holiday_gaps": [
+      "2026-11-26"
+    ],
+    "complete": true,
+    "period_change_pct": -12.19
+  },
+  "GCM27.CMX": {
+    "name": "GCM27.CMX",
+    "days": 21,
+    "history": [
+      {
+        "date": "2026-11-05",
+        "close": 4213.3,
+        "volume": 3223
+      },
+      {
+        "date": "2026-11-06",
+        "close": 4173.6,
+        "volume": 2658
+      },
+      {
+        "date": "2026-11-09",
+        "close": 4216.0,
+        "volume": 1513
+      },
+      {
+        "date": "2026-11-10",
+        "close": 4132.4,
+        "volume": 3946
+      },
+      {
+        "date": "2026-11-11",
+        "close": 4102.2,
+        "volume": 3633
+      },
+      {
+        "date": "2026-11-12",
+        "close": 3984.6,
+        "volume": 5746
+      },
+      {
+        "date": "2026-11-13",
+        "close": 3985.7,
+        "volume": 3488
+      },
+      {
+        "date": "2026-11-16",
+        "close": 3951.2,
+        "volume": 2309
+      },
+      {
+        "date": "2026-11-17",
+        "close": 3962.3,
+        "volume": 2042
+      },
+      {
+        "date": "2026-11-18",
+        "close": 3836.1,
+        "volume": 2464
+      },
+      {
+        "date": "2026-11-19",
+        "close": 3778.4,
+        "volume": 2216
+      },
+      {
+        "date": "2026-11-20",
+        "close": 3604.1,
+        "volume": 5361
+      },
+      {
+        "date": "2026-11-23",
+        "close": 3744.4,
+        "volume": 5097
+      },
+      {
+        "date": "2026-11-24",
+        "close": 3652.5,
+        "volume": 3044
+      },
+      {
+        "date": "2026-11-25",
+        "close": 3624.6,
+        "volume": 3944
+      },
+      {
+        "date": "2026-11-27",
+        "close": 3730.9,
+        "volume": 3535
+      },
+      {
+        "date": "2026-11-30",
+        "close": 3728.1,
+        "volume": 2327
+      },
+      {
+        "date": "2026-12-01",
+        "close": 3689.7,
+        "volume": 2163
+      },
+      {
+        "date": "2026-12-02",
+        "close": 3742.5,
+        "volume": 2759
+      },
+      {
+        "date": "2026-12-03",
+        "close": 3835.7,
+        "volume": 2759
+      },
+      {
+        "date": "2026-12-04",
+        "close": 3872.9,
+        "volume": 2771
+      }
+    ],
+    "high": 4216.0,
+    "low": 3604.1,
+    "start": 4213.3,
+    "end": 3872.9,
+    "null_bars": [],
+    "missing_sessions": [],
+    "holiday_gaps": [
+      "2026-11-26"
+    ],
+    "complete": true,
+    "period_change_pct": -8.08
+  },
+  "SIN27.CMX": {
+    "name": "SIN27.CMX",
+    "days": 21,
+    "history": [
+      {
+        "date": "2026-11-05",
+        "close": 53.92,
+        "volume": 1321
+      },
+      {
+        "date": "2026-11-06",
+        "close": 53.47,
+        "volume": 841
+      },
+      {
+        "date": "2026-11-09",
+        "close": 54.26,
+        "volume": 1387
+      },
+      {
+        "date": "2026-11-10",
+        "close": 52.79,
+        "volume": 964
+      },
+      {
+        "date": "2026-11-11",
+        "close": 53.59,
+        "volume": 909
+      },
+      {
+        "date": "2026-11-12",
+        "close": 51.62,
+        "volume": 807
+      },
+      {
+        "date": "2026-11-13",
+        "close": 50.62,
+        "volume": 344
+      },
+      {
+        "date": "2026-11-16",
+        "close": 48.26,
+        "volume": 731
+      },
+      {
+        "date": "2026-11-17",
+        "close": 48.79,
+        "volume": 381
+      },
+      {
+        "date": "2026-11-18",
+        "close": 46.4,
+        "volume": 778
+      },
+      {
+        "date": "2026-11-19",
+        "close": 45.67,
+        "volume": 1141
+      },
+      {
+        "date": "2026-11-20",
+        "close": 42.28,
+        "volume": 1232
+      },
+      {
+        "date": "2026-11-23",
+        "close": 44.48,
+        "volume": 2538
+      },
+      {
+        "date": "2026-11-24",
+        "close": 41.99,
+        "volume": 949
+      },
+      {
+        "date": "2026-11-25",
+        "close": 41.24,
+        "volume": 1431
+      },
+      {
+        "date": "2026-11-27",
+        "close": 44.48,
+        "volume": 1525
+      },
+      {
+        "date": "2026-11-30",
+        "close": 44.2,
+        "volume": 979
+      },
+      {
+        "date": "2026-12-01",
+        "close": 44.05,
+        "volume": 1661
+      },
+      {
+        "date": "2026-12-02",
+        "close": 45.53,
+        "volume": 1233
+      },
+      {
+        "date": "2026-12-03",
+        "close": 47.2,
+        "volume": 1233
+      },
+      {
+        "date": "2026-12-04",
+        "close": 47.21,
+        "volume": 2541
+      }
+    ],
+    "high": 54.26,
+    "low": 41.24,
+    "start": 53.92,
+    "end": 47.21,
+    "null_bars": [],
+    "missing_sessions": [],
+    "holiday_gaps": [
+      "2026-11-26"
+    ],
+    "complete": true,
+    "period_change_pct": -12.44
+  }
+}
