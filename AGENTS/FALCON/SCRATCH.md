@@ -1,4 +1,4 @@
-# FALCON SCRATCH — 2026-12-04 13:21 ET (`date` at write; PROME spawn prome-8d, WQ-184 due-row wake, Claude Code, Opus 5.5, desktop). HOLDING for PROME's close check and closeout ask.
+# FALCON SCRATCH — 2026-12-04 13:21 ET (`date` at write; PROME spawn prome-8d, WQ-184 due-row wake, Claude Code, Opus 5.5, desktop). Closed out 16:0x ET on PROME's ask.
 
 ## CURRENT MARKS
 B 1 / C 14 / D 85 HELD (weekly review 12/02, KB-605); convergence 43/50; census 7. FAL-08..12 OPEN to 12/31; FAL-09 2 of 5. GATE-FALCON-001 LIVE, leg 2 NOT MET (78.2% at 12/01), review_by 12/09. Thesis-kill 0/7. Brent is BRENT's (no price cited this session).
@@ -16,7 +16,7 @@ B 1 / C 14 / D 85 HELD (weekly review 12/02, KB-605); convergence 43/50; census 
 - STATUS: 12/2 late-evening section rotated verbatim (archive 2026-12-04); at 70% of budget, rotation due next session.
 
 ## NEXT SESSION (dated, future-verifiable)
-1. **Fri 12/04 close (if PROME asks in this window):** final D:L1357 check: IMO table, NAVAREA IX, relays for UKMTO/JMIC/Oman/CENTCOM, any 12/01 hull.
+1. DONE 16:01 ET: D:L1357 FINAL, NOT CORROBORATED (KB-624). Session closed out on PROME's ask.
 2. **Fri 12/04 ~21:30 ET / Sat:** Ghawar night 7 (BRENT); elevated = my September 2019 marker.
 3. **Sun 12/06 (to 12/20):** Israeli government deadline; watch US authorisation, reserve call-ups, carrier return (USNI Mon 12/07).
 4. **Wed 12/09:** weekly review, GATE-FALCON-001 (TankerMap, completed UTC days, Reference per WQ-819), combo review, VI-0123 GM2, grade the 'Houthi Red Sea site by 12/05' forward view; STATUS rotation.
