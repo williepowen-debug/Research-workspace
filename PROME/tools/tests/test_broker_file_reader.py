@@ -1,0 +1,329 @@
+"""Tests for PROME/tools/broker_file_reader.py — acceptance: ACCEPTANCE_broker_file_reader_2026-12-04.md.
+
+Throwaway directories only; every account number here is synthetic. Run from the repo root:
+  .venv/bin/python -W error::ResourceWarning -m unittest PROME/tools/tests/test_broker_file_reader.py
+"""
+import contextlib
+import io
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import broker_file_reader as B  # noqa: E402
+
+HEADER = ','.join(B.POS_LAYOUTS[0])
+ACCT_A, ACCT_B = '777123456', 'Z55559999'
+FOOT = ['', '"Disclaimer text, not data."', '', '"Date downloaded Dec-04-2026 4:15 p.m ET"']
+
+
+def pos_row(acct, name, sym, desc, qty, last, value, total, basis, avg, today='+$1.00', pct='10.00%'):
+    return f'{acct},{name},,{sym},{desc},{qty},{last},+$0.01,{value},{today},+0.10%,{total},+1.00%,{pct},{basis},{avg},Cash,'
+
+
+def cash_row(acct, name, value):
+    return f'{acct},{name},,SPAXX,HELD IN MONEY MARKET,,,,{value},,,,,50.00%,,,Cash,'
+
+
+def good_rows(acct=ACCT_A, name='Traditional IRA'):
+    return [cash_row(acct, name, '$1000.00'),
+            pos_row(acct, name, 'GLD', 'SPDR GOLD', '18', '$400.10', '$7201.80', '+$201.80', '$7000.00', '$388.89'),
+            pos_row(acct, name, ' -KRE261218P60', 'KRE DEC 18 2026 $60 PUT', '3', '$1.25', '$375.00', '-$25.00', '$400.00', '$1.33'),
+            f'{acct},{name},,Pending activity,,,,,-$10.50,,,,,,,,,']
+
+
+def write(folder, name, lines):
+    p = Path(folder) / name
+    p.write_bytes(('﻿' + '\r\n'.join(lines) + '\r\n').encode('utf-8'))
+    return p
+
+
+def positions(folder, rows=None, header=HEADER, foot=FOOT, name='Portfolio_Positions_Dec-04-2026.csv'):
+    return write(folder, name, [header] + (good_rows() if rows is None else rows) + foot)
+
+
+ACT_HEADER = ('Run Date,Account,Account Number,Action,Symbol,Description,Type,Quantity,Price ($),Commission ($),'
+              'Fees ($),Accrued Interest ($),Amount ($),Cash Balance ($),Settlement Date')
+
+
+def activity(folder, rows, header=ACT_HEADER, name=f'History_for_Account_{ACCT_A}.csv'):
+    return write(folder, name, ['', '', header] + rows + ['', '"Disclaimer."'])
+
+
+def run_main(*argv):
+    out, err = io.StringIO(), io.StringIO()
+    with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+        rc = B.main(list(argv))
+    return rc, out.getvalue() + err.getvalue()
+
+
+class Positions(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.d = Path(self.tmp.name)
+        self.addCleanup(self.tmp.cleanup)
+
+    def test_ordinary_cells_totals_and_mask(self):                      # A1, A2, A4
+        text, bad, _ = B.build(positions(self.d))
+        self.assertEqual(bad, [])
+        self.assertIn('•3456 Traditional IRA', text)
+        self.assertIn('**Account total $8,566.30** = holdings $7,576.80 + cash $1,000.00 + pending −$10.50 (4 rows).', text)
+        self.assertIn('| 3 | -KRE261218P60 | KRE DEC 18 2026 $60 PUT | 2026-12-18 | 3 | $1.25 |', text)
+        self.assertIn('2 of 2 exact', text)
+        self.assertNotIn(ACCT_A, text)
+
+    def test_as_of_is_the_files_own_line(self):                         # A1
+        text, _, pos = B.build(positions(self.d))
+        self.assertEqual(pos['stamp'][0].isoformat(), '2026-12-04')
+        self.assertIn('"Date downloaded Dec-04-2026 4:15 p.m ET"', text)
+
+    def test_missing_date_downloaded_stops(self):                       # A3
+        with self.assertRaisesRegex(B.Stop, 'as-of is unknown'):
+            B.build(positions(self.d, foot=['', '"Disclaimer."']))
+
+    def test_renamed_column_stops_and_names_it(self):                   # A3
+        with self.assertRaisesRegex(B.Stop, r"missing \['Current Value'\].*new \['Market Value'\]"):
+            B.build(positions(self.d, header=HEADER.replace('Current Value', 'Market Value')))
+
+    def test_dropped_column_stops(self):                                # A3
+        hdr = HEADER.replace(',Sleeve Name', '')
+        rows = [r.replace(',,', ',', 1) for r in good_rows()]
+        with self.assertRaisesRegex(B.Stop, "missing \\['Sleeve Name'\\]"):
+            B.build(positions(self.d, rows=rows, header=hdr))
+
+    def test_reordered_known_columns_still_read_by_name(self):          # A3 neighbour: order is not relied on
+        cols = list(B.POS_LAYOUTS[0])
+        i, j = cols.index('Quantity'), cols.index('Last Price')
+        cols[i], cols[j] = cols[j], cols[i]
+        rows = []
+        for r in good_rows():
+            c = r.split(',')
+            c[i], c[j] = c[j], c[i]
+            rows.append(','.join(c))
+        text, bad, _ = B.build(positions(self.d, rows=rows, header=','.join(cols)))
+        self.assertEqual(bad, [])
+        self.assertIn('| 18 | $400.10 |', text)
+
+    def test_wrong_field_count_stops(self):                             # A3
+        rows = good_rows()
+        rows[1] = rows[1].replace('SPDR GOLD', 'SPDR, GOLD')
+        with self.assertRaisesRegex(B.Stop, 'fields where the header has'):
+            B.build(positions(self.d, rows=rows))
+
+    def test_blank_required_cell_stops_never_zero(self):                # A3
+        rows = good_rows()
+        rows[1] = rows[1].replace(',$400.10,', ',,')
+        with self.assertRaisesRegex(B.Stop, 'required cell "Last Price" is blank'):
+            B.build(positions(self.d, rows=rows))
+
+    def test_non_number_cell_stops(self):                               # A3
+        rows = good_rows()
+        rows[1] = rows[1].replace(',18,', ',eighteen,')
+        with self.assertRaisesRegex(B.Stop, 'cell "Quantity" is not a number'):
+            B.build(positions(self.d, rows=rows))
+
+    def test_unknown_blank_quantity_line_stops(self):                   # A3: not silently treated as cash
+        rows = good_rows() + [f'{ACCT_A},Traditional IRA,,XYZ,SOMETHING NEW,,,,$5.00,,,,,,,,Cash,']
+        with self.assertRaisesRegex(B.Stop, 'not a known cash line'):
+            B.build(positions(self.d, rows=rows))
+
+    def test_option_symbol_and_description_disagree_stops(self):        # A3
+        rows = good_rows()
+        rows[2] = rows[2].replace('KRE DEC 18 2026 $60 PUT', 'KRE DEC 31 2026 $60 PUT')
+        with self.assertRaisesRegex(B.Stop, 'disagree'):
+            B.build(positions(self.d, rows=rows))
+
+    def test_basis_not_given_is_written_as_not_given(self):             # A3 neighbour: a cell the broker leaves out
+        rows = good_rows()
+        rows[1] = pos_row(ACCT_A, 'Traditional IRA', 'GLD', 'SPDR GOLD', '18', '$400.10', '$7201.80', 'n/a', '--', '--')
+        text, bad, _ = B.build(positions(self.d, rows=rows))
+        self.assertEqual(bad, [])
+        self.assertIn('| not given | not given |', text)
+        self.assertIn('1 of 1 exact; 1 give no basis or no gain', text)
+
+    def test_value_that_does_not_tie_fails_and_writes_nothing(self):    # A2
+        rows = good_rows()
+        rows[1] = rows[1].replace('$7201.80', '$7201.81')
+        positions(self.d, rows=rows)
+        out = self.d / 'out.md'
+        rc, msg = run_main('--dir', str(self.d), '--no-activity', '--out', str(out))
+        self.assertEqual(rc, 1)
+        self.assertIn('value is not last', msg)
+        self.assertFalse(out.exists())
+
+    def test_gain_that_does_not_tie_fails(self):                        # A2
+        rows = good_rows()
+        rows[2] = rows[2].replace('-$25.00', '-$24.00')
+        _, bad, _ = B.build(positions(self.d, rows=rows))
+        self.assertEqual(len(bad), 1)
+        self.assertIn('total gain is not value', bad[0])
+
+    def test_two_accounts_two_sections(self):                           # A6
+        rows = good_rows() + good_rows(ACCT_B, 'Individual')
+        text, bad, _ = B.build(positions(self.d, rows=rows))
+        self.assertEqual(bad, [])
+        self.assertEqual(text.count('**Account total $8,566.30**'), 2)
+        self.assertIn('•9999 Individual', text)
+        self.assertNotIn(ACCT_B, text)
+        self.assertNotIn('55559999', text)
+
+    def test_two_accounts_same_last_four_and_name_stop(self):           # A6
+        rows = good_rows() + good_rows('888883456', 'Traditional IRA')
+        with self.assertRaisesRegex(B.Stop, 'share the last four'):
+            B.build(positions(self.d, rows=rows))
+
+
+class Privacy(unittest.TestCase):
+    def test_guard_fires_on_token_and_on_separated_digits(self):        # A4: falsify the guard itself
+        with self.assertRaises(B.Stop):
+            B.privacy_check(f'text {ACCT_B} text', {ACCT_B})
+        with self.assertRaises(B.Stop):
+            B.privacy_check('qty 5 777-123-456 more', {ACCT_A})
+        B.privacy_check('account •3456, value $7,201.80, expiry 2026-12-18', {ACCT_A})
+
+    def test_scrub_free_text_keeps_option_codes(self):                  # A4 neighbour
+        s = B.scrub(f'TRANSFERRED FROM X12-345678 AND ({ACCT_A}) -KRE261218P60 12/18/2026 $1,234,567.00', set())
+        self.assertEqual(s, 'TRANSFERRED FROM …5678 AND (…3456) -KRE261218P60 12/18/2026 $1,234,567.00')
+
+    def test_file_name_is_masked(self):                                 # A4
+        self.assertEqual(B.mask_name(f'History_for_Account_{ACCT_B}.csv'), 'History_for_Account_…9999.csv')
+
+    def test_known_token_inside_a_longer_word_is_cut(self):             # A4: the shape rule alone would miss it
+        s = B.scrub(f'TRANSFER REF:{ACCT_A}/CASH', {ACCT_A})
+        self.assertEqual(s, 'TRANSFER REF:…3456/CASH')
+        self.assertEqual(B.scrub_known(f'{ACCT_B}-KRE261218P60', {ACCT_B}), '…9999-KRE261218P60')
+
+    def test_positions_file_named_with_the_number_is_masked_in_output(self):   # A4
+        with tempfile.TemporaryDirectory() as d:
+            text, _, _ = B.build(positions(d, name=f'Portfolio_Positions_{ACCT_A}_Dec-04-2026.csv'))
+        self.assertIn('`Portfolio_Positions_…3456_Dec-04-2026.csv`', text)
+        self.assertNotIn(ACCT_A, text)
+
+    def test_last_line_of_defence_is_wired_into_build(self):            # A4: a masking bug must stop the run, not leak
+        real = B.mask_name
+        B.mask_name = lambda name: name
+        self.addCleanup(setattr, B, 'mask_name', real)
+        with tempfile.TemporaryDirectory() as d:
+            with self.assertRaisesRegex(B.Stop, 'privacy check'):
+                B.build(positions(d, name=f'Portfolio_Positions_{ACCT_A}_Dec-04-2026.csv'))
+
+
+class Activity(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.d = Path(self.tmp.name)
+        self.addCleanup(self.tmp.cleanup)
+        self.rows = [
+            f' 12/03/2026,Traditional IRA,{ACCT_A},YOU SOLD CLOSING TRANSACTION PUT (KRE) (Cash), -KRE261218P60,PUT (KRE) DEC 18 26 $60,Cash,-1,1.30,0.65,0.03,,129.32,1129.32,12/04/2026',
+            f' 12/02/2026,Traditional IRA,{ACCT_A},JOURNALED FROM {ACCT_B} (Cash),,NO DESCRIPTION,Cash,,,,,,500.00,1000.00,12/02/2026',
+            f' 12/01/2026,Traditional IRA,{ACCT_A},EXPIRED PUT (QQQ) as of 11/28/2026, -QQQ261128P600,PUT (QQQ) NOV 28 26 $600,Cash,1,,,,,,500.00,',
+        ]
+
+    def test_ordinary_activity_masked_and_walked(self):                 # A4, A8
+        text, bad, _ = B.build(positions(self.d), activity(self.d, self.rows))
+        self.assertEqual(bad, [])
+        self.assertIn('`History_for_Account_…3456.csv`, 3 rows.', text)
+        self.assertIn('JOURNALED FROM …9999 (Cash)', text)
+        self.assertIn('activity rows 3, of which 1 give no amount', text)
+        self.assertIn('sum of amounts +$629.32', text)
+        self.assertIn('2 of 2 pairs tie', text)
+        self.assertIn('| -KRE261218P60 |', text)
+        for secret in (ACCT_A, ACCT_B, '55559999'):
+            self.assertNotIn(secret, text)
+
+    def test_blank_amount_is_not_zero(self):                            # A8
+        text, _, _ = B.build(positions(self.d), activity(self.d, self.rows))
+        row3 = [l for l in text.splitlines() if l.startswith('| 3 | 12/01/2026')][0]
+        self.assertIn('| not given | $500.00 | not given |', row3)
+
+    def test_balance_break_is_listed(self):                             # A8
+        self.rows[0] = self.rows[0].replace('1129.32', '1130.00')
+        text, bad, _ = B.build(positions(self.d), activity(self.d, self.rows))
+        self.assertEqual(bad, [])
+        self.assertIn('1 of 2 pairs tie', text)
+        self.assertIn('row 1 (12/03/2026): balance does not follow from the row below', text)
+
+    def test_unknown_activity_header_stops(self):                       # A8
+        with self.assertRaisesRegex(B.Stop, r"new \['Memo'\]"):
+            B.build(positions(self.d), activity(self.d, [r + ',x' for r in self.rows], header=ACT_HEADER + ',Memo'))
+
+    def test_activity_missing_amount_column_stops(self):                # A8
+        hdr = ACT_HEADER.replace(',Amount ($)', '')
+        rows = [','.join(r.split(',')[:12] + r.split(',')[13:]) for r in self.rows]
+        with self.assertRaisesRegex(B.Stop, 'Amount'):
+            B.build(positions(self.d), activity(self.d, rows, header=hdr))
+
+    def test_activity_account_absent_from_positions_is_reported(self):  # A6
+        self.rows.append(f' 11/30/2026,Individual,{ACCT_B},DIVIDEND RECEIVED,AAPL,APPLE INC,Cash,,,,,,3.00,,')
+        text, _, _ = B.build(positions(self.d), activity(self.d, self.rows))
+        self.assertIn('| •9999 | account in the activity file and not in the positions file | reported, not dropped |', text)
+
+
+class Folder(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.d = Path(self.tmp.name)
+        self.addCleanup(self.tmp.cleanup)
+
+    def test_folder_inside_the_repository_stops(self):                  # A5
+        rc, msg = run_main('--dir', str(B.REPO / 'PROME' / 'data'), '--check')
+        self.assertEqual(rc, 2)
+        self.assertIn('inside the repository', msg)
+
+    def test_no_positions_file_stops(self):                             # A3
+        rc, msg = run_main('--dir', str(self.d), '--check')
+        self.assertEqual(rc, 2)
+        self.assertIn('no positions file', msg)
+
+    def test_two_candidates_stop_with_masked_names(self):               # A7
+        positions(self.d)
+        positions(self.d, name='Portfolio_Positions_Dec-03-2026.csv')
+        activity(self.d, [])
+        rc, msg = run_main('--dir', str(self.d), '--check')
+        self.assertEqual(rc, 2)
+        self.assertIn('2 candidates', msg)
+        rc, msg = run_main('--dir', str(self.d), '--positions', 'Portfolio_Positions_Dec-04-2026.csv', '--no-activity', '--check')
+        self.assertEqual(rc, 0)
+        self.assertNotIn(ACCT_A, msg)
+
+    def test_two_activity_candidates_never_print_the_number(self):      # A4 + A7 overlap
+        positions(self.d)
+        activity(self.d, [])
+        activity(self.d, [], name=f'History_for_Account_{ACCT_B}.csv')
+        rc, msg = run_main('--dir', str(self.d), '--check')
+        self.assertEqual(rc, 2)
+        self.assertIn('History_for_Account_…9999.csv', msg)
+        self.assertNotIn(ACCT_A, msg)
+        self.assertNotIn(ACCT_B, msg)
+
+    def test_named_file_cannot_leave_the_folder(self):                  # A5 neighbour
+        positions(self.d)
+        sub = self.d / 'sub'
+        sub.mkdir()
+        rc, msg = run_main('--dir', str(sub), '--positions', '../Portfolio_Positions_Dec-04-2026.csv', '--no-activity', '--check')
+        self.assertEqual(rc, 2)
+        self.assertIn('not in the folder', msg)
+
+    def test_existing_output_is_never_overwritten(self):                # A10
+        positions(self.d)
+        out = self.d / 'out.md'
+        out.write_text('keep me', encoding='utf-8')
+        rc, msg = run_main('--dir', str(self.d), '--no-activity', '--out', str(out))
+        self.assertEqual(rc, 2)
+        self.assertEqual(out.read_text(encoding='utf-8'), 'keep me')
+
+    def test_write_then_check_only_writes_nothing(self):                # A1, A10
+        positions(self.d)
+        out = self.d / 'out.md'
+        rc, msg = run_main('--dir', str(self.d), '--no-activity', '--check', '--out', str(out))
+        self.assertEqual(rc, 0)
+        self.assertFalse(out.exists())
+        rc, msg = run_main('--dir', str(self.d), '--no-activity', '--out', str(out))
+        self.assertEqual(rc, 0)
+        self.assertIn('•3456 total $8,566.30', msg)
+        self.assertNotIn(ACCT_A, out.read_text(encoding='utf-8'))
+
+
+if __name__ == '__main__':
+    unittest.main()
