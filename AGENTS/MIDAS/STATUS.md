@@ -69,7 +69,7 @@ Standing weekly rail (KC#3, rule 3 above): 11/06 → 11/27 real 10Y +16 bp (PRIM
 
 ## Open on MIDAS — top 3 (summary; the list is `OPEN_ITEMS.md` § Open now)
 
-1. **Next session:** grade the weekly rail on the 12/04 closes (11/13 → 12/04; armed, KB-310) and re-grade the bands on the 12/04 closes. Gold/silver ratio pair: MIDAS recommends the March pair GCH27/SIH27 (silver's lead month for both legs; KB-311); the decision is Will's or PROME's by class (DOCKET L1303, 12/11). OPEN_ITEMS items 1–3.
+1. **Next session:** grade the weekly rail on the 12/04 closes (11/13 → 12/04; armed, KB-310) and re-grade the bands on the 12/04 closes. Gold/silver ratio pair: MIDAS and PROME recommend the March pair GCH27/SIH27 (KB-311); the decision is Will's (WQ-839, DOCKET L1303); GC and SI stay on December until he rules. OPEN_ITEMS items 1–3.
 2. **Waiting on prints:** COT as-of 12/08 (Fri 12/11); WQ-451 L2 at 6 of 10 equity-stress days; Fed 12/09; MIDAS-22 12/18, MIDAS-23 2027-01-08; theme reviews 12/07. OPEN_ITEMS items 4–7.
 3. **Design questions that are not MIDAS's to settle:** the GSR pair (L1303); copper's score against its price bands (item 9); FORGE's browser-imitating Yahoo client (PROME, item 8).
 
