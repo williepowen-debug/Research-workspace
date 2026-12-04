@@ -34,4 +34,4 @@
 
 ## MAIL STATE
 
-`inbox/` top-level: empty · `inbox/WALTER/`: empty at 10:27 ET · outbound: AEOLUS (one figure), PROME memo.
+`inbox/` top-level: empty · `inbox/WALTER/`: empty at 10:27 ET · outbound: AEOLUS (one figure), PROME memo (consumed and filed by PROME), DEWEY (yes to the door check, sent directly on PROME's word). **PROME encoded 12/04:** D:L784 re-based to the FEMA-agency FR notice, check-by 2027-01-15; D:L1244 re-dated to 12/10 (rides the 12/10 wake, D:L1404). Closed out on PROME's ask.
