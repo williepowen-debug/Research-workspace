@@ -1,6 +1,6 @@
 # MIDAS — STATUS
 
-**As of 2026-12-04 ~15:50 ET (PROME's WQ-184 wake): MIDAS-21 graded MISS, WGC October graded, contract-map review run (gold rules now read GCG27), COT 11/24 and 12/01 read, inbox drained. Channel scores and band levels below are still those graded on the Friday 11/27 closes; they were not re-graded on 12/04 data, which is intraday.** The one action list is `OPEN_ITEMS.md` § Open now. Session history: `analysis/STATUS_ARCHIVE_2026-11.md` (and `_2026-10.md`). Mechanisms: `THESIS.md`.
+**As of 2026-12-04 15:40 ET (PROME's WQ-184 wake): MIDAS-21 graded MISS, WGC October graded, contract-map review run (gold rules now read GCG27), COT 11/24 and 12/01 read, inbox drained. Channel scores and band levels below are still those graded on the Friday 11/27 closes; they were not re-graded on 12/04 data, which is intraday.** The one action list is `OPEN_ITEMS.md` § Open now. Session history: `analysis/STATUS_ARCHIVE_2026-11.md` (and `_2026-10.md`). Mechanisms: `THESIS.md`.
 
 ## Current state
 
@@ -75,7 +75,7 @@ Standing weekly rail (KC#3, rule 3 above): 11/06 → 11/27 real 10Y +16 bp (PRIM
 
 ## Bottom line
 
-**December 4, ~15:50 ET (Friday; intraday vendor prices, MIRROR; no band re-graded):** No score moved; the metals total stays 11 of 20. Palladium speculators added to their short position into the bounce: their net short reached 45.9% of open interest on 12/01, so MIDAS-21 (a call that shorts would cover to above −30%) is a MISS. Central banks bought a net 40 t of gold in October (WGC), between the letter's lines, so that test neither supports nor weakens. Gold's rules now read February gold (GCG27), which carries almost all the volume; it is below $4,050 with real yields at 2.95%, so M1 stays 2. Gold has rallied about 4% since 11/27 and silver 6%, after a weak November payrolls print (−6K, per PROME). Next: the weekly rail and band re-grade on the 12/04 closes, the gold/silver ratio pair decision (L1303, 12/11), the Fed 12/09, COT as-of 12/08 on 12/11.
+**December 4, 15:40 ET (Friday; intraday vendor prices, MIRROR; no band re-graded):** No score moved; the metals total stays 11 of 20. Palladium speculators added to their short position into the bounce: their net short reached 45.9% of open interest on 12/01, so MIDAS-21 (a call that shorts would cover to above −30%) is a MISS. Central banks bought a net 40 t of gold in October (WGC), between the letter's lines, so that test neither supports nor weakens. Gold's rules now read February gold (GCG27), which carries almost all the volume; it is below $4,050 with real yields at 2.95%, so M1 stays 2. Gold has rallied about 4% since 11/27 and silver 6%, after a weak November payrolls print (−6K, per PROME). Next: the weekly rail and band re-grade on the 12/04 closes, the gold/silver ratio pair decision (L1303, 12/11), the Fed 12/09, COT as-of 12/08 on 12/11.
 
 Gold: **GCG27 Feb2027 $3,808.70/oz [Dec4 15:34 ET intraday, MIRROR]**, +3.82% vs the Nov27 close ($3,668.50). Driver: payrolls miss and falling yields today (title-level; WALTER 12/04 card 010 row 7); October central-bank buying 40 t (WGC).
 Silver: **SIH27 Mar2027 $46.28/oz [Dec4 15:34 ET intraday, MIRROR]**, +5.90% vs Nov27 ($43.702). Driver: rebound with gold; specs' net long fell to 13.48% of OI (12/01, 28th pct). GSR on the December pair 81.51 (12/03 close).

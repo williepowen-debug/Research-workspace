@@ -1,6 +1,6 @@
 # MIDAS — open items
 
-**This is the desk's one action list (since 2026-11-30). SCRATCH and the STATUS top 3 point here; they do not keep their own lists.** As of 2026-12-04 ~15:50 ET. Gold rule numbers ("rule 4") refer to `STATUS.md` § Current state. Codes: `STATUS.md` § Codes. Closed and dated history: `analysis/OPEN_ITEMS_ARCHIVE_2026-11.md` and `_2026-10.md`.
+**This is the desk's one action list (since 2026-11-30). SCRATCH and the STATUS top 3 point here; they do not keep their own lists.** As of 2026-12-04 15:40 ET. Gold rule numbers ("rule 4") refer to `STATUS.md` § Current state. Codes: `STATUS.md` § Codes. Closed and dated history: `analysis/OPEN_ITEMS_ARCHIVE_2026-11.md` and `_2026-10.md`.
 
 ## Open now
 
