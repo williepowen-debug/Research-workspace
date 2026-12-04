@@ -12,11 +12,21 @@ READ	ORACLE	AGENTS/ORACLE/STATUS.md	whole	ORACLE:BOOT 4	ORACLE	2026-12-04	Live d
 READ	ORACLE	AGENTS/ORACLE/workbook/SCHEMA.tsv	whole	ORACLE:BOOT 5 conditional	ORACLE	2026-12-04	Before a KB.tsv write.
 READ	ORACLE	AGENTS/VOCABULARIES.tsv	scoped	ORACLE:BOOT 5 conditional	ORACLE	2026-12-04	NETWORK_GROUPS and entity blocks before a KB.tsv write.
 READ	ORACLE	AGENTS/ORACLE/PREDICTION_MARKET_METRICS.md	whole	ORACLE:BOOT 6 conditional	ORACLE	2026-12-04	Dislocation or anomaly work only.
-READ	ORACLE	AGENTS/ORACLE/workbook/VX.tsv	grep	ORACLE:EXECUTE and CLOSEOUT 9	ORACLE	2026-12-04	Rows by ID; never whole.
+READ	ORACLE	AGENTS/ORACLE/workbook/VX.tsv	grep	ORACLE:EXECUTE and CLOSEOUT 9	ORACLE	2026-12-04	Rows by ID (grep), never whole. Also read in summary form by tools/routine_check.py at BOOT 2b (band scan); grep is the mode under which it enters context directly.
 READ	ORACLE	AGENTS/ORACLE/workbook/KB.tsv	grep	ORACLE:EXECUTE and CLOSEOUT 9	ORACLE	2026-12-04	Rows by ID; never whole.
 READ	ORACLE	AGENTS/ORACLE/SCHEDULED_RUNS.md	scoped	ORACLE:on demand	ORACLE	2026-12-04	
 READ	ORACLE	AGENTS/ORACLE/MAINTENANCE.md	scoped	ORACLE:CLOSEOUT 13 on demand	ORACLE	2026-12-04	
-READ	ORACLE	AGENTS/ORACLE/workbook/ROUTINE_RUNS.tsv + ODDS_LOG.tsv + VX.tsv	summary	ORACLE:BOOT 2b	ORACLE	2026-12-04	tools/routine_check.py prints the ran-check and the band scan.
+READ	ORACLE	AGENTS/ORACLE/workbook/ROUTINE_RUNS.tsv	summary	ORACLE:BOOT 2b	ORACLE	2026-12-04	tools/routine_check.py prints the ran-check; never read whole.
+READ	ORACLE	AGENTS/ORACLE/workbook/ODDS_LOG.tsv	summary	ORACLE:BOOT 2b and EXECUTE 7	ORACLE	2026-12-04	tools/routine_check.py band scan reads it; polymarket.py pull --log appends to it; never read whole.
 READ	ORACLE	AGENTS/WALTER/registry/CORRECTIONS.tsv	summary	ORACLE:BOOT 6a	ORACLE	2026-12-04	scripts/corrections_boot_check.py ORACLE; reads this desk's receipts file too.
-READ	ORACLE	AGENTS/ORACLE/watchlist.tsv + kalshi_watchlist.tsv	summary	ORACLE:EXECUTE 7	ORACLE	2026-12-04	polymarket.py pull --log and kalshi.py pull --log read them and append the odds logs.
+READ	ORACLE	AGENTS/ORACLE/watchlist.tsv	summary	ORACLE:EXECUTE 7	ORACLE	2026-12-04	polymarket.py pull --log reads it and prints the dashboard.
+READ	ORACLE	AGENTS/ORACLE/kalshi_watchlist.tsv	summary	ORACLE:EXECUTE 7	ORACLE	2026-12-04	kalshi.py pull --log reads it and prints the dashboard.
 READ	ORACLE	docs/GIT_WORKTREE_PROCEDURES.md	scoped	ORACLE:BOOT 1 + CLOSEOUT 14	ORACLE	2026-12-04	Named section before its action: Before pulling, Before committing, At session end.
+BASIS	ORACLE	AGENTS/ORACLE/CLAUDE.md	boot-defining	ORACLE:SPAWN PROTOCOL BOOT 1-6a, EXECUTE 7-7a, CLOSEOUT 8-14	ORACLE	2026-12-04	The charter's SPAWN PROTOCOL defines the boot.
+BASIS	ORACLE	CLAUDE.md	boot-defining	ORACLE:BOOT 1 and CLOSEOUT 14	ORACLE	2026-12-04	Root rules and the Git Protocol the boot cites.
+BASIS	ORACLE	AGENTS/ORACLE/tools/routine_check.py	boot-defining	ORACLE:BOOT 2b	ORACLE	2026-12-04	Its output enters context, not its source.
+BASIS	ORACLE	scripts/corrections_boot_check.py	boot-defining	ORACLE:BOOT 6a	ORACLE	2026-12-04	Its output enters context, not its source.
+BASIS	ORACLE	AGENTS/ORACLE/scripts/kalshi.py	boot-defining	ORACLE:EXECUTE 7 (status, pull)	ORACLE	2026-12-04	Its output enters context, not its source.
+BASIS	ORACLE	AGENTS/ORACLE/scripts/polymarket.py	boot-defining	ORACLE:EXECUTE 7 (pull)	ORACLE	2026-12-04	Its output enters context, not its source.
+BASIS	ORACLE	AGENTS/ORACLE/tools/disruption_supply_spread.py	boot-defining	ORACLE:EXECUTE 7 (derived series)	ORACLE	2026-12-04	Its output enters context, not its source.
+ATTESTATION	ORACLE	AGENTS/ORACLE/CLAUDE.md	manifest-complete	ORACLE:BOOT 1-6a, EXECUTE 7-7a, CLOSEOUT 8-14	ORACLE	2026-12-04	Owner enumeration made 2026-12-04 13:49 ET (`date`) by walking SPAWN PROTOCOL steps 1-14 of AGENTS/ORACLE/CLAUDE.md at commit ab06498512 (2026-11-12 10:06 ET), checked against what the 12/04 boot actually read (four boot files by the bounded reader, SCRATCH, STATUS, inbox whole, routine_check, corrections check, kalshi status, both pulls, SCHEMA and VOCABULARIES before the KB write). Conditional rows (SCHEMA, VOCABULARIES, PREDICTION_MARKET_METRICS, SCHEDULED_RUNS, MAINTENANCE) are read only when their step triggers.
