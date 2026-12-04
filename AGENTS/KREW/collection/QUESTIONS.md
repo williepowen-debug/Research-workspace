@@ -32,7 +32,7 @@
 | Q26 | weak bank stocks plus Baa spread up 20 bp+: a further 3% fall vs weak with credit calm (1986–2005) | TOO FEW TO SAY (12/03): v2 credit timing 9 episodes, 44.4% vs 31.6%, z +0.66, both halves positive (v1 33.3%, z +0.09) | `studies/2026-12-03_Q26/` |
 | Q27 | is Q21's drawdown effect more than volatility? | INCONCLUSIVE (12/03): +7.6 pts per episode beyond volatility-matched days, z 2.91 (bar 3); 1990–2026 +5.7, z 1.59; Q21 leaves the under-$60 line | `studies/2026-12-03_Q27/` |
 | Q28 | weak banks with widening vs calm credit: banks 1926–85 (monthly Baa over Treasury) + KRE 2018–26, pooled and by source | DEFINED 12/03, NOT RUN: runs 12/04 by Will's word | (not yet) |
-| Q29 | ETF short interest unusually high against its own history: the next 19 sessions against the fund's own drift (KRE plus 14 SPDR ETFs, 2019–2026) | DEFINED 2026-12-04 14:0x ET, NOT RUN | (not yet) |
+| Q29 | ETF short interest unusually high against its own history: the next 19 sessions against the fund's own drift (KRE plus 14 SPDR ETFs, 2019–2026) | INCONCLUSIVE (12/04): 231 episodes, +1.38 pts over own drift, t 2.95 (bar 3); 2024 on +2.27 (t 3.68); month-clustered t 2.01 (post-hoc); high short interest was followed by slightly BETTER returns; KRE 11/13 is HIGH | `2026-12-04_short-interest-peers/` |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
 
 **Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.
