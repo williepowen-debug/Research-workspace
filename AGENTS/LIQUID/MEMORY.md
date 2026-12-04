@@ -2,14 +2,21 @@
 
 ## Session Notes
 
-### CURRENT SESSION — 2026-12-03, PROME prome-58 wake about 10:27 ET (D:L1373, position-facing), closed on PROME's closeout ask about 17:07 ET (desktop, Claude Code / Opus 5.5)
+### CURRENT SESSION — 2026-12-04, PROME prome-8d wake 09:56 ET (D:L1372, L1434, L1437, L1257; position-facing), closed on PROME's closeout ask 10:12 ET (desktop, Claude Code / Opus 5.5)
+
+- **Context:** spawned from `PROME/`, so all four boot files read explicitly (root 4 pages, AGENTS 1, USER 3, charter 4). No pull (other desks dirty; branch ahead, not behind). Inbox 1 + 1 at start, 7 drained in all (five WALTER cards arrived mid-session).
+- **Delivered:** CoreWeave leg (b) 12/03 NOT MET (5Y high before 16:00 ET 1,140 clean, latest 1,080); the 11/30 09:59 ET print stands through the 12/03 file (WQ-784 A exit not triggered). 069 no new leg (12/01, 12/02); 076 1 of 3 (W2 as-of 11/25 NOT MET); 079 NOT ARMED (+12 bp [12/03]). No facility draw of $5B or more; discount window $9.125B. Baa +2 bp over 20 observations, not +20, beside KRE −9.6%. Freeze test GRADED NO FREEZE. The 2/17/2026 facility use answered ($30.5B, Treasury $18.5B, a settlement date; my record misdated it). Commits 0ec0842533, 32662c9408 (TERRY), 4ef2a87230 (PROME). → `research/2026-12-04_friday-wake/NOTE.md`.
+- **Lesson:** my own 12/03 STATUS carried foreign official reverse repo at $333.3B (+$13.6B); FRED WREPOFOR reads $333.96B (+$14.3B). A figure typed at a release read needs the series pull beside it, as the custody and deposit lines had.
+- **Open:** the 12/04 DTCC file and 12/03 and 12/04 ICE cells at the 12/07 wake.
+
+### PRIOR SESSION — 2026-12-03, PROME prome-58 wake about 10:27 ET (D:L1373, position-facing), closed on PROME's closeout ask about 17:07 ET (desktop, Claude Code / Opus 5.5)
 
 - **Context:** CoreWeave leg (b) for TERRY's card first; then the loan pricing, the inbox (8, then 12 more), the freeze test (L1257), H.4.1, the rated-CCC line (L1387), BOND's facility question and the payrolls view. Two PROME restart checkpoints survived.
 - **Delivered:** leg (b) NOT MET (latest 5Y 1,184 clean, f6ebbd2953). Loan REPORTED SOFR+300 at 98.75, NOT CONFIRMED (one translated relay; inside both void legs; 647e175cb0); the watch STOOD DOWN 17:05 ET on Will's word via WALTER and PROME. H.4.1 [12/02]: primary credit $9.125B. SAM got the Fed lines for a Tokyo operation (custody fell $68B and $70B over 3 weeks after the 2026 operations). VULCAN got its spread legs; QUBE its duration match. Rated-CCC line restored, NEVER-ROTATE (054783f08d). BIZD marker set to below = stress (BROCK). Closing memo db6bd100c9.
 - **Lesson:** search summaries gave the loan's 300 and 98.75 before any page did. The first two pages read had neither figure; one translated relay had both. Grade the page, not the summary, and say how many pages carry each leg.
 - **Open:** the DTCC 12/03 and 12/04 files at the 12/04 wake (12/03 close UNGRADED); the 069, 076 and 079 reviews; the freeze week close 12/04.
 
-### PRIOR SESSION — 2026-12-02, Will's own window from 10:01 ET, closed 2026-12-02T15:00 ET on Will's word (desktop, Claude Code / Opus 5.5); before it, liquid-2026-12-02-2f739602 00:2x ET (PROME prome-f5 wake, D:L1302; laptop)
+### EARLIER SESSION — 2026-12-02, Will's own window from 10:01 ET, closed 2026-12-02T15:00 ET on Will's word (desktop, Claude Code / Opus 5.5); before it, liquid-2026-12-02-2f739602 00:2x ET (PROME prome-f5 wake, D:L1302; laptop)
 
 - **Context:** 00:2x ET (overnight, PROME wake): CoreWeave 12/01 full file read (neither reopen path met; TERRY told); GATE-LIQ-069 and 076 reviewed; `gate069_legs.py --since` repaired (75b776bf56). Will's window: facility and SOFR reads, WALTER cards, a full file sweep of LIQUID at Will's request, then WILL_QUEUE 817 (Will 14:30 ET, verbatim "give me drafted responses to each agent with our decisions.  I agree with the recs"). Peer traffic (PROME prome-99, WALTER walter-b7) came by cross-session message.
 - **Delivered:** facility 12/02 08:15 ET Treasury leg $2.500B = calendar on my written line (KB-LIQ-169); 13:30 ET op $4M, day $2.604B. GATE-LIQ-076 W3 MET 12/01 (owner grade, STATUS §2). Test C CLOSED UNGRADED, OVERTAKEN (DOCKET L19), now in both calendar twins. gate069 `--since` read 3 ACCEPT WITH RESIDUE. Month-turn base rate (KB-LIQ-144): the 12/01 HY move is not a rebalance artifact (BOND told). Sweep: `audits/2026-12-02_file-sweep/REPORT.md` (about 88 findings, 3 HIGH). WQ-817 in order: (1) `boot.py` W3 reads completed sessions only (43edc4143d; read 0 blocking); (2) script batch, sweep items 9 and 11 to 20 (fada8e60c2; read 0 blocking, 12 of 13 rows same, 1 authorized); five post-read fixes UNREVIEWED (fcd13f69e2); (3) facility last two operations and EFFR99 reference rows (8d5e43e8e8). Decision 2: thesis numeric conviction retired. BIZD $12.50 marker direction asked of BROCK (ea641e7879). STATUS rotated 28,330 to 22,554 B (28 blocks, crc32 verified, `archive/status_snapshots/STATUS_rotated_2026-12-02.md`).
@@ -31,12 +38,6 @@
 - **Context:** brief `PROME/reports/2026-11-30_overnight/monday/BRIEFS.md` §1; D:L1257 note, D:L1302, D:L1282. No pull, no push (PROME pushes). Inbox 2 + 1 → 1 + 0 (the 12/02 gate069 packet left on purpose); 6 WALTER cards and 3 PROME packets filed in all.
 - **Delivered:** SOFR 3.98 / 99th 4.08 [11/27] = PLUMBING; SRF 11/30 $24.75B + $16.92B = $41.67B (80% MBS; 3rd-largest day since 2021; MBS-heavy draws normal in the facility's own series since 10/2025). ICE 11/27 first-published HY 368, CCC 1,409, BB 219 (posted 10:21 to 10:26 ET); decoupling NOT MET. CoreWeave 5Y **1,235 clean / 1,281 dirty 09:59 ET 11/30** (PROVISIONAL; −91 vs 11/24), the loan ($4.3B, SPV DDTL IV-V, commitments 12/3) launched. `crwv_cds_grade.py`: finality repair DEFECT at read 2 → FINAL label dropped (388533a6cd), read 3 ACCEPT WITH RESIDUE, episode closed. Seven TERRY packets. My 11/29 memo had GATE-LIQ-069 L1 backwards ("BB at or below 220"); letter is BB ABOVE 220 while CCC flat; corrected. Memo `PROME/inbox/2026-11-30_from-LIQUID_monday-sofr-srf-freeze-crwv.md`.
 - **Open:** 11/30 full DTCC file (~20:15 ET) and 12/01 file for a late 5Y or a cancel of the 09:59 trade; 12/02 reviews + gate069 `--since` repair (9 findings); loan pricing 12/3; SOFR 12/03 = 079's first countable date.
-
-### EARLIER SESSION — 2026-11-29T22:39 ET, closed 2026-11-29T22:51 ET on the brief's closeout ask (PROME prome-54 Sunday-night drain, Will's 22:37 ET word; laptop, Claude Code / Opus 5.5)
-
-- **Context:** brief `PROME/reports/2026-11-29_sunday-night-drain/BRIEF.md`: no pull, no push. Inbox 1 + 9 → 0.
-- **Delivered:** SRF 11/27 read at the NY Fed ($23.15B, Treasury 22.75 / MBS 0.40, rate 4.00, 3-day term to 11/30; afternoon $0; ON RRP $0.35B); verdict waits for the 11/27 SOFR Monday 08:00 ET. DTCC files 11/20 to 11/29 re-read: no CoreWeave trade 11/26 to 11/29, latest valid 5Y still 1,371 [1,326] 16:07 ET 11/24 (not eligible for WQ-745). `crwv_cds_grade.py` repaired (KB-LIQ-168): IMPLEMENTED · TESTED, independent read owed. TERRY packet. SIG-W-20261129-001/-002 moved (logged 13:39 ET).
-- **Open:** Monday 11/30 run in STATUS §3 order; `gate069_legs.py --since` repair (12/02); `dtcc_cds_probe.py` repair.
 
 ### EARLIER SESSION — 2026-11-29T13:31 ET, closed 2026-11-29T13:39 ET (PROME prome-9b fix-now wave, Will's 13:29 ET "go"; desktop, Claude Code / Opus 5.5)
 
@@ -91,15 +92,16 @@
 - **Open:** next ICE cell extends or resets the run; H.4.1, 076 W2, 069 review 11/19.
 - **Defects caught by me:** the STATUS header and PROME packet stamps were first typed from narrative (10:45, about 10:50), not from `date`; both were corrected before closeout (packet b24d928f89).
 
-*Session blocks 11/09 to 11/17 rotated verbatim to `archive/MEMORY_rotated_2026-12-03.md` (crc32 18ff517d).*
+*Session blocks 11/09 to 11/17 rotated verbatim to `archive/MEMORY_rotated_2026-12-03.md` (crc32 18ff517d).* *The 11/29 block rotated verbatim to `archive/MEMORY_rotated_2026-12-04.md` (crc32 1dc962ac).*
 
 ### NEXT SESSION
 
-**STATUS §3 is the list.** In order, at the 12/04 wake (DOCKET L1372):
-- The DTCC 12/03 and 12/04 files, read once: CoreWeave 5Y at or above 1,200 clean; cancels or corrections of the 12/02 prints and of the 11/30 09:59 ET print. The 12/03 close is UNGRADED until then.
-- SOFR for 12/03 and 12/04; any facility draw of $5B or more; BOND's non-month-end Treasury leg (>$10B).
-- GATE-LIQ-069, 076 and 079 reviews on the 12/01 to 12/03 cells; W2 as-of 11/25; W1 CFTC as-of 12/01 (Fri 15:30 ET).
-- The freeze test closes 12/04 (D:L1257; Octus weekly).
+**STATUS §3 is the list.** In order, at the next wake (Mon 12/07, PROME's successor row):
+- The DTCC 12/04 and 12/07 files, read once: CoreWeave leg (b) for the 12/04 close (UNGRADED until then; the cohort fell 9% to 13% intraday 12/04), any late 12/03 5Y, cancels of the 12/03 prints. Every date PROVISIONAL.
+- GATE-LIQ-069 on the 12/03 and 12/04 ICE cells (L4 watch: a cohort close at or below −15% with HY +5 bp on the 12/04 cell); RED decoupling test on each BB cell.
+- GATE-LIQ-076 W1 as-of 12/01 (CFTC Fri 12/04 15:30 ET); W2 as-of 12/02 Thu 12/10. A second leg by 12/14 owes ONE write-up.
+- SOFR for 12/04 onward against GATE-LIQ-079 (review 12/16, after the 12/15 settlement); facility draws.
 - The payrolls forward view of 12/03 is graded on the 12/04 ICE cell (publishes about 12/07).
+- NEXUS_BRIEF refold if the 12/07 reads change a figure it carries (not refolded 12/04).
 - CoreWeave loan: NO watch (Will 12/03). Grade a closing 8-K only if it arrives through normal intake.
-*Prior NEXT SESSION block rotated verbatim (crc32 6086040c).*
+*Prior NEXT SESSION block rotated verbatim (crc32 5ab441cf).*
