@@ -198,3 +198,31 @@ Partition: `M ≥ 100 / 50 ≤ M < 100 / M < 50` is a true complement on M at 1K
 | **v17 re-solve** (§5) | `S'' + O' = 147` ⇒ band 1 at `N ≥ 300 − 147 = +153K` · band 2 at `+3K ≤ N < +153K` · band 3 at `N < 150 − 147 = +3K` | edges written before §8.1 |
 | **§3i Sep third estimate** | third `+3K` (release; ALFRED `20261204` not read); first→third `3 − 29 = −26K` vs mean −30.4K, SD 52.9K ⇒ `(−26 + 30.4) / 52.9 = +0.08 SD` | inside the watch lines (−54.3K / +24.5K). Diagnostic only |
 | **LAB-24 travel** (§3f ⚠️) | the v2 fire's single-month leg was `+165 ≥ +150`; revised `+144 < +150`, and the 3-mo average on this vintage `(3 + 144 + N)/3` | caveat packet PROME + TERRY; **nothing un-fires** (no letter) |
+
+### 8.1 November, graded letter by letter (2026-12-04 10:1x ET; same saved PDF; CES and CPS are two witnesses)
+
+**CES (establishment):** `N = 159,209 − 159,215 = −6K` (Table B-1, matches the text "-6,000"). Health care **+17K** (text). Federal **−7K** (B-1, 2,677 → 2,670). Government −12K. Temp help +11.3K. Couriers −21.9K. AHE **$38.10, +0.2% m/m, +3.0% y/y** (Oct revised $38.00 → $38.02). Workweek 34.4.
+**CPS (household, Summary table A / Table A-1, SA):** U-3 **4.0** (Aug 4.1 as published in this release) · LFPR **61.8** (Oct 61.9) · EPOP **59.3** (Aug 59.1, May 59.2 as published) · LF 170,505K (**−178K**) · employed 163,637K (**+22K**) · unemployed 6,868K (**−200K**) · not in LF 105,294K (**+295K**) · LT unemployed 1,921K ⇒ share `1,921 / 6,868 = 27.97%` (text: 28.0%) · part-time for economic reasons **4,456K (−384K)**. No population-control break in this release (household annual revisions come with the December release, 2027-01-08).
+
+| Letter | Input | Band / cell | Result |
+|---|---|---|---|
+| §3a headline | `N = −6K` | **3a-4** (≤ −1,000) | T-06 payroll leg satisfied; moves v17 only through §5 |
+| §5 / v17 | `M = (3 + 144 − 6) / 3 = 141 / 3 = 47.0K`; §8.0 edge `N < +3K` | **5-3** (M < 50K) | **v17 1 → 3** (+2 on the total, 22 → 24/80) |
+| §3b U-3 × LFPR | 4.0 (≤4.1) × 61.8 (down) | **⚠️ NO-SIGNAL** | rate fell on a shrinking denominator; score nothing |
+| §3c EPOP | 59.3 (≥58.9) | no trigger | **LAB-18 ❌ FALSE** (last draw): `59.3 − 59.1 = +0.2`, bar ≤ −0.3 |
+| T-03 / T-04 | 59.3 vs Aug 59.1 / May 59.2 | not fired | — |
+| §3d T-06 | payroll yes · U-3 4.0 < 4.3 · EPOP 59.3 > 58.8 | yes / no / no | **NOT fired**; payroll leg met, recorded |
+| LAB-12 | U-3 4.0 < 5.0 | not resolved here | needs `5.0 − 4.0 = 1.0pp` on the December print |
+| Kill A | `S'' = 3`, `O' = 144`, `N = −6` | not met | 0 of 3 |
+| §3g health care | +17K | net-positive | T-08 not fired; v10 holds 1 |
+| §3g federal | −7K > −25K | not fired | T-13 MoM not fired; v12 holds 1 |
+| §3g AHE | +3.0% vs published +3.1% | **changed** | 1c packet CARL + HENRY |
+| §3g LT share (record) | 28.0% (>27%; Nov 2025 `1,910 / 7,781 = 24.5%`) | record only | v6 stood down; no re-arm letter |
+| §3g involuntary PT (record) | 4,456K, −384K from 4,840K | record only | reverses October's rise |
+
+### 8.2 §3h applied
+LAB-18: branch EPOP ≥58.9 ⇒ V = 0 ⇒ ❌ FALSE. As-made **15%** (earliest STATUS blob `ffc693c28`; `asmade_audit.py` MISMATCH vs TSV 10%, the blob governs) ⇒ Brier `0.15² = 0.0225`; latest-mark 5% [2026-11-06] ⇒ `0.05² = 0.0025`. LAB-24: branch `O' ≤ 149K` ⇒ V = 1 ⇒ ✅ TRUE, as-made 50% ⇒ `0.50² = 0.25` in both books. Monotone ✅.
+
+### 8.3 Mechanism, recorded beside the grade (not banded)
+The two surveys disagree and the card records, not resolves, that (§6 ④). **CES:** hiring stalled: three months `3 / 144 / −6`, no major industry moved, health care slowed to `17` vs a 12-month average of 30, and October's recovery is now `144` with September at `3`. **CPS:** no deterioration: EPOP flat at 59.3, U-6 7.9 → 7.5, involuntary part-time −384K, short-term unemployed −253K, discouraged −120K. **Why the rate fell:** unemployed −200K while the labor force fell −178K and employment rose only +22K, so `178 / 200 = 89%` of the unemployment drop is an exit from the labor force, not a hire. Low-fire (claims 181,000, w/e Nov 28) with low-hire (CES 47K a month) is the pre-October shape again.
+**v2 consequence (moves nothing):** the 11/6 fire's LEG A rested on Oct `+165 ≥ +150` and a 3-month average `137 ≥ 100`; on this vintage Oct is `+144` and the average over Aug–Oct is `(186 + 3 + 144) / 3 = 111.0K` (Aug per §8.0's implied unchanged level; Aug change not re-read), over Sep–Nov `47.0K`. No un-fire letter exists; reopening the freeze thesis needs Will (WQ-634 A). Routed as a caveat to PROME and TERRY (§6).

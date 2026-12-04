@@ -1,6 +1,6 @@
 # LABOR — forward view for November payrolls (Fri 2026-12-04, 08:30 ET) · UNSCORED
 
-**Written:** 2026-12-03 ~10:40 ET (`date` 10:39), BEFORE the print, PROME wake prome-58 (D:L943). **UNSCORED outlook:** no row in `workbook/PREDICTIONS.tsv`, nothing here grades, moves a score or re-marks a registered row. The frozen card `docket/GRADING_CARD_20261204_NFP.md` governs every letter; this file only says what I expect, per Will's forward-view rule (USER.md, 2026-11-19: what I expect, why, the meaningful alternative, the horizon, what would change my mind).
+**Written:** 2026-12-03 ~10:40 ET (`date` 10:39), BEFORE the print, PROME wake prome-58 (D:L943). **UNSCORED outlook:** no row in `workbook/PREDICTIONS.tsv`, nothing here grades, moves a score or re-marks a registered row. The frozen card `docket/graded/GRADING_CARD_20261204_NFP.md` governs every letter; this file only says what I expect, per Will's forward-view rule (USER.md, 2026-11-19: what I expect, why, the meaningful alternative, the horizon, what would change my mind).
 **Horizon:** one release, Fri 12/4 08:30 ET (CES first print for November, revised September and October, household survey).
 
 ## 1. What I expect
