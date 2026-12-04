@@ -31,6 +31,8 @@ fabricated day-move. The prices are real prices — of a different month than th
 It is loudest on a roll day and silent on every other day, so a clean-looking pull is not evidence
 the label is right.
 
+**Since 2026-12-04 the tool withholds the day-change when it can see the roll** (commit f366c2c985, independently read; acceptance and limits `PROME/tools/tests/ACCEPTANCE_fetch_roll_prev_close_L1359_2026-12-04.md`). For every future it compares the chart series' previous close with the quote endpoint's. When they differ by more than 0.01% the price still prints, the change reads N/A with the mark `⚠roll?`, and the reason line gives both figures; the dashboard says `⚠roll suspected, Δ withheld`. That is the tool working. It does not name the contract, it does not cover the days after the roll, and two endpoints that lag a roll the same way would agree and print: the instruction below still stands.
+
 **What to do instead:** pull the named month (`CLV26`, `CLX26`, `BZZ26`, `BZX26`) and cite it by name.
 Root rule #4 requires a live price; it does not excuse an unnamed contract. This is the same class
 as the kill-on-sight entries in `HEARTBEAT.md` (⛔ *"`BZ=F` is the continuous series, contract
