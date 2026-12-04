@@ -46,6 +46,14 @@ ET = dt.timezone(dt.timedelta(hours=-5))  # EST; the settled-bar cut below only 
 EVENING_FROM = dt.date(2026, 12, 7)  # NYSE Arca trades these funds nearly round the clock from Sun 2026-12-06 21:00 ET (QUBE OBS-QUB-034)
 
 
+def iso_head(cell):
+    """A ledger's Resolve_By cell may carry words after the date ("2026-12-31 (IMMOVABLE: ...)"); the page parses a bare date.
+    Return the leading YYYY-MM-DD when the cell starts with one, else the cell unchanged."""
+    cell = (cell or "").strip()
+    m = re.match(r"\d{4}-\d{2}-\d{2}", cell)
+    return m[0] if m else cell
+
+
 def settled_cut(now):
     """Last date whose daily bar is a settled close: today only after 16:30 ET, else yesterday."""
     return now.date() if (now.hour, now.minute) >= (16, 30) else now.date() - dt.timedelta(days=1)
@@ -299,7 +307,7 @@ def build_calls(today):
             text = (r.get("Prediction") or "").strip()
             m = re.search(r"(AT OR ABOVE|AT OR BELOW|ABOVE|BELOW)\s+\$?(\d+(?:\.\d+)?)", text)
             rows.append({"id": r["ID"], "ticker": t, "desk": c["desk"], "registered": r.get("Date", ""),
-                         "resolve_by": r.get("Resolve_By", ""), "confidence": r.get("Confidence", ""),
+                         "resolve_by": iso_head(r.get("Resolve_By", "")), "confidence": r.get("Confidence", ""),
                          "level": m[2] if m else "", "side": m[1].lower() if m else "",
                          "status": (r.get("Status") or "").strip(), "call": text.split(". Series:")[0][:240]})
     return rows
