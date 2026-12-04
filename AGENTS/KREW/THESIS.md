@@ -14,7 +14,7 @@
 
 **What KREW weighs most, and why:** KRE's own long record first (many cases, the right instrument); a question defined before its outcome next, at half its effect, because a desk that runs 22 questions in two days will find some by chance; a longer proxy history at a quarter; everything else (positioning, other desks' reads, published views) informs the regime and the unknowns but does not move a number until a test says it should.
 
-**Not supported (tested 12/03):** the record volume as a signal (Q23 NO EDGE); funding stress as an early warning (Q24, 6 episodes since 2018: TOO FEW TO SAY; LIQUID's measure was +9 to +13 bp in late November, under its +30 alarm); a repricing by crypto or fintech exposure inside KRE (Q22: flagged names +0.07 points beyond beta, t +0.2); the broken line as resistance (Q15); follow-through after the break (Q10, Q8).
+**Not supported (tested 12/03):** the record volume as a signal (Q23 NO EDGE); funding stress as an early warning (Q24, 6 episodes since 2018: TOO FEW TO SAY; LIQUID's measure ran +17 to +20 bp 11/27 to 12/02, 12/02 an ordinary day at the 96th percentile since 2022, under its +30 alarm; Fed repo facility $41.7B 11/30 and $34.0B 12/01, the 3rd and 4th largest days since 2021, about $1B by 12/03); a repricing by crypto or fintech exposure inside KRE (Q22: flagged names +0.07 points beyond beta, t +0.2); the broken line as resistance (Q15); follow-through after the break (Q10, Q8).
 
 ## 2. The evidence ladder (written before its first application)
 
