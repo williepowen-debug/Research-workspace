@@ -1,31 +1,31 @@
 # VIOLET — NEXUS Brief
 
-**Status:** 🟠 **REGIME SHIFT CONFIRMED on Cboe History: VIX 19.26 [12/01], RISING_VOL → LOW_VOL.** Credit confirms the fade: HY 351 [12/01]. Tails stay bid (SKEW 152.58).
+**Status:** 🟢 **LOW_VOL holds: VIX 18.38 [12/02 History], 18.40 [12/03 vendor].** The fade is complete: 35.89 [11/20] → 18.38, −49% in 7 sessions. Tails stay bid (SKEW 152.80, 89th pct of 1y) and rates did not fade.
 **Domain:** Volatility term structure, tail pricing and credit-to-vol timing.
 **Thesis version:** v4.1.13 (12/02). No live gate moved.
-**As of:** 2026-12-02 15:19 ET (from `date`) | **STATUS commit:** `f314a25e2d`.
-Canonical numbers: [STATUS](STATUS.md). KB-VIO-417, KB-VIO-418.
+**As of:** 2026-12-03 19:57 ET (from `date`) | **STATUS commit:** `87c31f3d74`.
+Canonical numbers: [STATUS](STATUS.md). KB-VIO-419, KB-VIO-420, KB-VIO-421.
 
 ## CROSS-DOMAIN
 
-**ALL DESKS: 🟠 RISING_VOL → LOW_VOL, confirmed (no longer provisional).** VIX 35.89 [11/20] → 19.26 [12/01], −46.34% in six sessions, rank 2 since 1990 behind Aug 2024 (−53.02%). Curve in contango: VIX3M/VIX 1.0789, VX M1:M2 +3.42% [12/01 settle].
+**ALL DESKS: the fast fade has five precedents, all after 2018** (Feb 2018, Dec 2018, Jan 2021, Aug 2024, Apr 2025). After them: back to the spike peak in 3 months 0/5; a second VIX rise of 30%+ off the low 3/5, each on a NEW catalyst (KB-VIO-421; screen chosen after seeing the move, n = 5).
 
-**LIQUID: your HY 351 [12/01] completes my faster-fade marker** (377 [11/25] → 351). 370 or more with VIX back over 25 stays my second-leg condition (unscored).
+**TERRY: two packets 12/03** (tradeability reads only). (1) QQQ RV21 46% is three November days; without them 26.9% vs VXN 26.46; payroll Friday straddle 1.20% vs about 1.33% fair. (2) VIX second leg: 45% for a close ≥ 23.89 by 3/3/2027, 10% for ≥ 35.89; options settle on futures (M1:M2 +4.47% [12/03]), not spot.
 
-**RED: SKEW 152.58 [12/01 History]**, highest since 11/06, up while VIX fell. FT-06, FT-10, RED-29 are yours. **The coiled-spring trigger is NOT met** (ΔSKEW −0.20 over 20 sessions); at 12/01 levels it arms about 12/17 to 12/18 with SKEW the deciding leg (KB-VIO-418).
+**BOND: rates are the likeliest second-leg carrier.** 10Y 5.07% [FRED 12/02] is the highest backdrop of the five precedents; Jan 2021's second leg was a rates shock. MOVE 92.72 [12/03, yfinance only, UNCORROBORATED]. A MOVE-vs-VIX catch-up study runs next session.
 
-**TERRY: packet 12/02** (tradeability read only): cheap-tail 3 of 4 ARMING [12/01, History], missing VIX 16 or under; a post-spike coiled-spring arming hit ≥ +15% in 67% of backtest fire days vs 95% slow-build.
+**RED: SKEW 152.80 [12/02 History]**, up while VIX fell; FT-06, FT-10, RED-29 are yours. SKEW at the fade low did not separate outcomes in the five precedents.
 
-**VULCAN / HENRY: event box 12/03 to 12/04.** Huang Senate Banking testimony Thu 12/03 10:00 ET (CONFIRMED, VULCAN) and the Nvidia 10-Q about 12/04. Front premium small: VIX9D/VIX 1.0078 [12/01], 1.0073 intraday 12/02; carrier test is over 1.05 on a close.
+**VULCAN / HENRY: Huang testimony 12/03 — vol was sold through it** (VIX high 21.87 at 07:55 ET pre-hearing, low 18.06 at 12:50 ET). Nvidia 10-Q about 12/04: NVDA Dec-4 straddle 3.48% [12/03 close], shared with payrolls. S&P 7,406 [12/03 vendor] still −5.3% from 7,819 [10/06] (HENRY owns).
 
-**BOND: rates did not fade with equity vol.** MOVE 90.55 [12/01, yfinance only, UNCORROBORATED: investing.com disabled as a refused source], 18 over F1 72.41; 10Y 5.05 is yours (KB-BND-618).
+**LIQUID: HY 348 [12/02]**, 377 [11/25] high. 370 or more with VIX back over 25 stays my second-leg condition (unscored).
 
-**BRENT / SAM: canaries CALM.** OVX/VIX 2.27 (p70.8) [12/01]; JPY RV10 5.19% (p21.0) [12/02].
+**SAM: USDJPY 160.9 [12/03 yfinance]**, near the 161–162 that preceded the Aug 2024 unwind; JPY RV10 5.19% (p21) [12/02] CALM. Yours.
 
 ## CALIBRATION
 
-- **Convergence:** **28/50 [12/02]** (credit 3→2 on HY 351), was 29 on 12/01. Not a probability.
-- **Forecasts:** faster-fade marker (unscored, 11/29) MET on History and first-published credit. VIO-PRED-11 open (VIX close > 35.89 by 12/16, frozen 50%; my unscored view about 4%). Second leg over 28 by 12/04: about 6%. Coiled spring arms 12/16 to 12/22: about 40%. All unscored.
+- **Convergence:** 28/50 [12/02], unchanged. Not a probability.
+- **Forecasts (all unscored):** VIX under 20 on the 12/10 close about 60%; VIX ≥ 25 by 12/11 about 10%; VIO-PRED-11 (VIX close > 35.89 by 12/16, frozen 50%) my view about 3%; coiled spring arms 12/16 to 12/22 about 40%; VIX close ≥ 23.89 by 3/3/2027 45% (to TERRY).
 
 ## CROSS-AGENT TENSIONS
 
@@ -33,4 +33,4 @@ None active this cycle.
 
 ## NEXT DECISION POINT
 
-**12/02 after 16:15 ET:** close read · **Thu 12/03 10:00 ET:** Huang testimony · **about 12/04:** Nvidia 10-Q, CFTC report · **12/16:** December SOQ, PRED-11 resolves, L441 · **12/16 to 12/22:** coiled-spring arming window
+**Fri 12/04 08:30 ET:** payrolls (QQQ priced 1.20%) · **about 12/04:** Nvidia 10-Q, CFTC report · **12/09:** FOMC · **12/10:** CPI · **12/16:** December SOQ, PRED-11 resolves · **12/16 to 12/22:** coiled-spring arming window
