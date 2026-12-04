@@ -123,3 +123,10 @@ Miami-Dade Sep 2026: −1.82% YoY (2-yr −5.85%) after Aug −5.69% ⇒ charter
 - **WQ-773 charter lines applied on Will's word:** NEXUS brief rewritten only on change; PROME requests → `PROME/inbox/`; TOURISM identity line; step 12 signal routing → WALTER.
 - **H-2A court checkpoint:** ECF 111 (10/22) — DOL on track for the 12/30 interim rule; UFW to seek back pay after it issues; no AEWR document in the Federal Register since 8/3 (`KB-WFD-34`). Next 12/24.
 - **October remittance jump:** calendar and September-rebound explanations ruled out on 2005–25 history; cause open (`KB-REM-14`).
+
+## 2026-12-04 — session 48 (PROME prome-8d due-row wake, D:L987 / D:L1288)
+- **BLS November CPS ⇒ `MAR-29` HIT (90%, Brier 0.0100):** foreign-born labor force 32,778k vs 32,205k = +573K YoY; `SDL-01` NORMAL for the second gradable month (`KB-WFD-35`).
+- **Pre-registered Channel-1 test MET ⇒ THESIS v3.2 → v3.3:** "ongoing outflow" retired; flow ended on both quantity instruments; stock loss not visible in the published CPS level (survives only on the unmeasured Jan-2026 control adjustment).
+- **Oct→Nov −343K (largest Oct→Nov fall 2007–2026)** is a foreign-born population-estimate move (−120K vs usual +379K), not participation exit; sent to LABOR.
+- **`AZ-01` not gradable:** Realtor.com November not posted at 10:20 ET; re-dated 12/08.
+- **DEWEY Collier figures adopted** with denominators (`KB-CAN-57`); inbox 1+1 → 0.

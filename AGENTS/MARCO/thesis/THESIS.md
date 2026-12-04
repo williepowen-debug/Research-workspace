@@ -1,7 +1,7 @@
-# MARCO THESIS — v3.2
+# MARCO THESIS — v3.3
 
-**Version:** 3.2
-**Last Updated:** 2026-11-05 (s39: Amendment 3 passage and September reads folded; no conviction, version or forecast-term change). Prior: 2026-10-25 (s37 authorized stale-file reconciliation).
+**Version:** 3.3
+**Last Updated:** 2026-12-04 (s48: November CPS met the pre-registered Channel-1 test; Channel 1 quantity re-read, see CHANGELOG v3.2 → v3.3). Prior: 2026-11-05 (s39: Amendment 3 passage and September reads folded; no conviction, version or forecast-term change).
 **Status:** NARROWED. Canadian travel is the highest-conviction transmitting channel. Labor supply remains an upstream quantity with aggregate price/cost transmission UNDEMONSTRATED. Border fiscal terminus is LOW, measured stable on the evidence examined, with Laredo tariff/credit watch. Current observations and individual source dates: `../STATUS.md`, `../workbook/VX.tsv`.
 
 ## CORE THESIS
@@ -10,9 +10,11 @@ Population movement disruptions can compound localized stress. The earlier ag-la
 
 Full pre-reconciliation text and correction trail: `../research/2026-10-25_stale-file-sweep-phase2/THESIS_before_reconciliation.md` (historical only). Version decisions remain in `CHANGELOG.md`; original predictions remain in `PREDICTIONS.tsv`. Historical v2.6 CBO-removal commentary cannot establish national net migration: VX2.04's purported CBO2025 range is now UNSCORED/unsupported after a primary attribution check; no replacement estimate adopted.
 
-## Channel 1 — labor supply: quantity HIGH; downstream transmission UNDEMONSTRATED
+## Channel 1 — labor supply: outflow ENDED on both quantity instruments; stock loss not visible in the CPS level; downstream transmission UNDEMONSTRATED
 
-September foreign-born labor force32,279k, +206K YoY, −502K versus2024 (BLS primary, October14; population-control analysis October21). This is the first YoY increase; prior July−550K is historical, not current ongoing-outflow evidence. January population controls do not control nativity; an unknown compositional effect travels with every2026 YoY comparison. Quantity conviction held pending the existing November test; no mechanical conviction change from one print.
+**v3.3 (2026-12-04), the pre-registered test run as written (VX SDL-01, registered 10/14 before November existed):** November foreign-born labor force 32,778k, **+573K YoY** (Nov-25 32,205k) and +506K versus November 2024 (BLS Employment Situation 12/04, first print, read at the API and Table A-7; `KB-MARCO-WFD-35`). A second gradable increase after September (+206K) ⇒ the review was owed, and its result is: **"ongoing outflow" is retired as the current reading.** Both quantity instruments now say the flow stopped: the CPS since September, and the Mexico remittance count in October (−0.32% YoY; the sub−5% two-year run ended at 6 months, `KB-REM-13`). The pre-registered alternative, "completed level shift (stock loss persists, flow ended)", is adopted only in its flow half. **The stock loss is not visible in the published level**, which sits above November 2024; it survives only on an adjustment whose size is unknown: January 2026 population controls do not control nativity, and if the whole +632K December→January rise were artifact, November would sit about −126K below November 2024 (`KB-WFD-19`, `KB-WFD-26`). Conviction: HIGH that a 2025 to mid-2026 decline occurred (July −550K, August −379K YoY); LOW that it persists as a stock. The ~1.0M realized decline (v2.6) is a historical peak-to-trough figure, not a current stock.
+
+Counter-reads kept visible: the remittance count is still −4.55% on two years (October); less-than-high-school participation (September 44.3% vs 47.6%) was not re-read 12/04. November's Oct→Nov −343K, the largest Oct→Nov fall 2007–2026, came from the survey's foreign-born population estimate (−120K against a usual +379K), not from participation exits (not in the labor force +224K against a usual +204K), so it is a composition move the survey does not control, not an identified departure. What would reopen "ongoing outflow": YoY declines of 250K or more again in the December (2027-01-08) or later prints, or a remittance count back under −5% on two years for two months.
 
 H-2A FY26 throughQ3 certified349,867, +10.36% versus matched FY25; Q3 alone−3.99%. BREACHED is the growth OR-leg, not a >400K FY25 certification claim. Processing ELEVATED uses the matched-period base2.78x; consular visa availability remains unknown. Q3 still latest verified October25, Q4 existing November observation. Earlier455–465K pace is falsified; MAR11 remains72% with its original >425K terms.
 

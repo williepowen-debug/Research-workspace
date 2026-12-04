@@ -4,6 +4,12 @@ Version-transition log. Newest first. Each entry: old view → new view, trigger
 
 ---
 
+## v3.2 → v3.3 (2026-12-04, session 48) — MINOR — **Channel 1 quantity: "ongoing outflow" retired; flow ended; stock loss not visible in the CPS level**
+
+**Trigger:** the rule pre-registered in VX SDL-01 on 2026-10-14, before November existed: "Nov YoY again a decline <250K or an increase ⇒ THESIS review of Channel-1 quantity from 'ongoing outflow' to 'completed level shift' (stock loss persists, flow ended)". November printed **+573K YoY** (32,778k vs 32,205k, BLS 12/04 first print; `MAR-29` HIT).
+
+**Old view:** quantity HIGH, conviction held pending November; ~1.0M realized decline carried as the magnitude. **New view:** the flow half of the pre-registered alternative is adopted (CPS since September, remittance count in October both say the outflow stopped). The stock half is NOT adopted: the published November level is +506K above November 2024; a residual loss (about −126K vs Nov-24) appears only if the whole inferred Jan-2026 control rise (+632K) is treated as artifact, and its size is unknown. **Conviction deltas:** decline occurred HIGH (unchanged); persists as a stock LOW (new); transmission UNDEMONSTRATED (unchanged). No threshold, band, forecast probability or route moved. Reopens on YoY declines ≥250K again or remittance 2-yr < −5% for two months. `KB-MARCO-WFD-35`.
+
 ## 2026-11-05 (session 39) — no version change
 
 **Amendment 3 passed** (62.01% unofficial): docket letter MET, Channel 3 mechanism untested, net migration sign not identified, conviction unchanged. Also read: Las Vegas Aug+Sep RevPAR −9.02% (decline survives Labor Day), remittance run reaches 6 months, AZ-01 first scored print CRITICAL. No channel moved. MAR-28 to MAR-31 registered.
