@@ -182,3 +182,19 @@ Partition: `M ≥ 100 / 50 ≤ M < 100 / M < 50` is a true complement on M at 1K
 ## 8. GRADE (write 2026-12-04 off this frozen card — never re-read a band)
 
 *Blank until print. Order: ① read the revised `S''`, `O'`; write §8.0 (LAB-24, Kill A, §3e, §5 re-solve, §3i) and commit it BEFORE reading November · ② grade §3a–§3g as separate letters, CES and CPS named as two witnesses · ③ apply §3h · ④ STATUS (KEY THRESHOLDS, matrix, EXIT RULES, PREDICTIONS, calendar), SCOREBOARD, KB; `grep combo: workbook/KB.tsv` read whole at this NFP grade (C3) · ⑤ `git mv` to `docket/graded/`.*
+
+### 8.0 Revised back-months (written 2026-12-04 10:01 ET, committed BEFORE §8.1)
+
+**Source:** BLS *The Employment Situation — November 2026* PDF, `bls.gov/news.release/pdf/empsit.pdf`, fetched 2026-12-04 ~09:59 ET by `scripts/fetch_primary.py` on client string `research-bot/1.0` (HTTP 200, 594,889 B, sha256 `85892784e40097d1`, text-extracted with pdfminer; embargo line "8:30 a.m. (ET) Friday, December 4, 2026"). Primary, not WALTER's API/FRED relay.
+**Revisions paragraph, verbatim:** *"The change in total nonfarm payroll employment for September was revised down by 57,000, from +60,000 to +3,000, and the change for October was revised down by 21,000, from +165,000 to +144,000. With these revisions, employment in September and October combined is 78,000 lower than previously reported."*
+**Table B-1 cross-check (SA levels, one vintage):** Sep 159,071 · Oct(p) 159,215 · Nov(p) 159,209 ⇒ `O' = 159,215 − 159,071 = +144` ✅ matches the paragraph. August is not in B-1; `S'' = +3` rests on the paragraph (implies Aug 159,068, unchanged from the 11/6 vintage).
+⚠️ **Order disclosure:** November's −6K was already in front of me before this section was written (WALTER card SIG-W-20261204-001 and the FRED boot sweep at 09:57 ET). §8.0 is still re-solved from the formulas only; no band was re-read.
+
+| Letter | Arithmetic | Result |
+|---|---|---|
+| **LAB-24** (§3f) | `O' = +144K ≤ +149K` | ✅ **TRUE** — Brier `(1 − 0.50)² = 0.25` |
+| **Kill A** (§2.2) | `S'' = 3 < 200` | Not met · **0 of 3** |
+| **v8 restore leg 2** (§3e) | `(3 − 60) + (144 − 165) = −57 − 21 = −78 < 0` | Counter **RESETS 1 → 0 of 2**. No downward band; none improvised |
+| **v17 re-solve** (§5) | `S'' + O' = 147` ⇒ band 1 at `N ≥ 300 − 147 = +153K` · band 2 at `+3K ≤ N < +153K` · band 3 at `N < 150 − 147 = +3K` | edges written before §8.1 |
+| **§3i Sep third estimate** | third `+3K` (release; ALFRED `20261204` not read); first→third `3 − 29 = −26K` vs mean −30.4K, SD 52.9K ⇒ `(−26 + 30.4) / 52.9 = +0.08 SD` | inside the watch lines (−54.3K / +24.5K). Diagnostic only |
+| **LAB-24 travel** (§3f ⚠️) | the v2 fire's single-month leg was `+165 ≥ +150`; revised `+144 < +150`, and the 3-mo average on this vintage `(3 + 144 + N)/3` | caveat packet PROME + TERRY; **nothing un-fires** (no letter) |
