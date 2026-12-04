@@ -6,7 +6,7 @@ Question, options, context and conditions are decision terms. Queue Notes are op
 {
   "schema_version": "decisions-options/3",
   "wq_id": "831",
-  "queue_terms_sha256": "e4fa7ed60e04be40a5281939d46b403767c7b9ca87a00d4c3a68eeaac9238ad8",
+  "queue_terms_sha256": "2c32510f5d028a45908e622bc443450d5b8318f05caef42925856d81f9101042",
   "choices": [
     {
       "id": "A",
@@ -24,7 +24,7 @@ Question, options, context and conditions are decision terms. Queue Notes are op
       "id": "C",
       "label": "Need a priced source; no entry until it exists",
       "meaning": "The void test needs a source that says priced, allocated or filed. No order while the pricing is unconfirmed.",
-      "consequence": "No order today, the same as A. The card stays alive if the loan prices wider than talk; it may sit unresolved to the 12/10 close and expire unused."
+      "consequence": "No order today, the same as A. The card stays alive if the loan prices wider than talk; it may sit unresolved to the 12/11 close and expire unused."
     }
   ],
   "recommended_choice_id": "C",
@@ -32,7 +32,7 @@ Question, options, context and conditions are decision terms. Queue Notes are op
   "conditions": [
     "TERRY, who owns the construction, recommends A; PROME recommends C.",
     "The only figures are from one paywalled Bloomberg story that nobody here has opened; every relay traces to it.",
-    "On CoreWeave's May deal the final terms appeared only in the closing filing, so confirmation may come after 12/10.",
+    "On CoreWeave's May deal the final terms appeared only in the closing filing, so confirmation may come after the card lapses at the 12/11 close.",
     "TERRY puts the chance the card ends void at about 90 to 95%, unscored."
   ],
   "confirmation": {
