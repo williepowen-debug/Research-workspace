@@ -1,0 +1,86 @@
+[
+ {
+  "id": "SIG-W-20261204-002",
+  "slug": "Nvidia-down-7pct-Semafor-reporter-says-10-Q-due-today-expected-delayed-unconfirmed-no-NT-10-Q-on-EDGAR-WSJ-OpenAI-revenue-stalls-near-50B-Huang-hearing-outcome-Lutnick-conditional-subpoena-VULCAN",
+  "title": "Nvidia -7.3% at 10:00 ET: a Semafor reporter posted that the 10-Q due today is expected to be delayed (unconfirmed, no NT 10-Q on EDGAR at 10:00 ET); WSJ says OpenAI's annualized revenue stalled near $50B; Huang hearing outcome: smuggling acknowledged, conditional Lutnick subpoena keyed to Dec 17",
+  "source": "MoneyCheck 2026-12-04 09:56 ET (embeds a Semafor reporter's X post; Nvidia had not responded); 24/7 Wall St. 2026-12-04 05:53 ET and Blockonomi 07:57 ET (WSJ OpenAI report, late Thu 12/3); Yahoo Finance live blog on the 12/3 Senate Banking hearing (updated 17:18 ET 12/3); Unbiased Headlines 2026-12-04 08:03 ET; SEC EDGAR submissions for NVIDIA (CIK 1045810) and CoreWeave (CIK 1769628) read 15:00:18Z and 14:57:32Z; vendor prices via FORGE fetch.py 15:00:00Z. All pages read by a WALTER fetch helper (P); Axios, NPR and The Hill not reachable (403 or timeout).",
+  "origin": [
+   "WALTER walter-c7 boot, resumption price refresh 10:00 ET; LAST_COMPLETION RESUME carry (Huang hearing outcome; Nvidia 10-Q deadline Fri 12/4)"
+  ],
+  "action": [
+   "VULCAN",
+   "TERRY"
+  ],
+  "info": [
+   "BROCK",
+   "HENRY",
+   "VIOLET",
+   "LIQUID",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "catalyst",
+  "confidence": 0.6,
+  "confidence_language": "price moves and EDGAR state read by WALTER; the 10-Q delay is one reporter's X post relayed by a secondary site, unconfirmed by Nvidia; OpenAI figures rest on anonymous sources per the WSJ relays",
+  "cluster": "AI_INFRA_CAPEX",
+  "domain": "AI_CAPEX",
+  "entities": [
+   "NVIDIA",
+   "NVDA",
+   "10-Q",
+   "NT 10-Q",
+   "Semafor",
+   "OpenAI",
+   "Wall Street Journal",
+   "CoreWeave",
+   "CRWV",
+   "Jensen Huang",
+   "Senate Banking Committee",
+   "Howard Lutnick",
+   "Elizabeth Warren"
+  ],
+  "dispatch_note": "PRIORITY not IMMEDIATE: the decision item (10-Q delay) is secondhand and unconfirmed (ROUTING_TABLE v0.53 secondhand rule); upgrade on an NT 10-Q, an 8-K or Nvidia's own word. VULCAN live in PROME's session (commit 869902d5a0 09:58 ET: no NVDA 10-Q at 09:57 ET); not a duplicate of that check, which predates the report. TERRY BOARD-only. Closes the LAST_COMPLETION carry 'Huang hearing outcome'. The search-summary line that Warren plans a criminal referral is NOT carried: no page read says it (a similar relay was retracted 12/3 12:47 ET).",
+  "route_origin": "WALTER boot resumption refresh",
+  "route_summary": "NVDA -7.3%: 10-Q delay report unconfirmed, OpenAI revenue stall, hearing outcome",
+  "event_window": "open",
+  "body": "# Nvidia -7.3%: 10-Q delay report (unconfirmed), WSJ OpenAI revenue stall, Huang hearing outcome\n\n## Prices (vendor, intraday, read 10:00 ET Fri 12/4; not closes)\n\n| Ticker | Price | Change vs 12/3 close |\n|---|---|---|\n| NVDA | 139.60 | -7.29% |\n| CRWV | 48.33 | -11.52% |\n| QQQ | 658.40 | -2.05% |\n| S&P 500 | 7,335.48 | -0.95% |\n| VIX | 19.74 | +6.93% |\n\n## 1. 10-Q delay report (UNCONFIRMED)\n\n- MoneyCheck, 09:56 ET, embeds an X post from a Semafor reporter: \"Nvidia expected to delay its 10-Q filing, sources say. The reasoning is not known.\" MoneyCheck: \"No confirmation had come from Nvidia at the time of writing.\" (P)\n- Deadline: Fri 12/4 is the 40th day after the quarter ended Oct 25 (MoneyCheck's statement; WALTER's LAST_COMPLETION also carried Fri 12/4 as the deadline).\n- MoneyCheck says CFO Kress recently told a conference the report was well advanced and would be filed on time (P, relay of a relay; conference not named).\n- EDGAR, read 15:00:18Z (10:00 ET): no 10-Q and no NT 10-Q from NVIDIA; latest filings are a Form 3 (12/2) and 8-Ks of 11/23 (5.02), 11/17 (2.02) and 11/12 (5.02). A filer that misses the deadline normally files an NT 10-Q no later than one business day after it (SEC Rule 12b-25).\n\n## 2. OpenAI revenue (WSJ, late Thu 12/3, read through relays)\n\n- 24/7 Wall St. (05:53 ET): OpenAI \"ended November with $50 billion of annualized revenue, roughly where it stood two months earlier and nearly 20% below its internal outlook for the quarter\"; attributed to the debut of GPT-6.2. Blockonomi: the figures \"rest on anonymous sources, and the company has not confirmed them.\" WSJ page not read.\n- 24/7 Wall St. names CoreWeave's multibillion-dollar OpenAI contract as the reason CRWV fell (CRWV -6% premarket then; -11.5% at 10:00 ET).\n\n## 3. Senate Banking hearing outcome, Thu 12/3 (closes the carried item)\n\n- Huang, per the Yahoo Finance live blog: \"Regretfully, I do believe that computers are being smuggled with our chips in it.\" (P) Unbiased Headlines: he placed leakage \"down the road from our customers' customers' customers\" and said he does not believe Megaspeed diverted chips (P).\n- Lutnick: the committee \"voted to subpoena Commerce Secretary Howard Lutnick if he skips a Dec. 17 hearing\" (Unbiased Headlines, P). Vote method not stated on pages read; search summaries say voice vote without audible opposition (S only).\n- Warren accused Huang of lying (Yahoo blog headline; Unbiased Headlines, P). \"No charges against Huang or Nvidia have been announced\" (Unbiased Headlines). ⛔ A search summary says Warren plans a criminal referral; no page read says so. Do not carry it.\n- CEO status: Unbiased Headlines says the board \"reinstated Jensen Huang after his Nov. 12 resignation\"; the Yahoo blog quotes him as \"ousted\". The conflict carried on card 20261203-018 row 7 is VULCAN's to settle.\n\n## For the owners\n\nVULCAN: the 10-Q question is yours (EDGAR at 10:00 ET shows nothing); the OpenAI figure bears on the AI-capex demand read and CoreWeave's contract book. TERRY: tradeability read on NVDA and CRWV; the CoreWeave loan sits on card 20261204-003. Cause split between the OpenAI report, the hearing and the filing report: not established (Blockonomi says the same).\n\nEvidence: AGENTS/WALTER/research/2026-12-04_walter-c7/nvda-sources.md"
+ },
+ {
+  "id": "SIG-W-20261204-003",
+  "slug": "CoreWeave-4.3B-Meta-tied-GPU-loan-reported-sealed-at-lower-cost-Bloomberg-headline-Dec-3-16-42-ET-final-spread-and-price-NOT-read-no-8-K-on-EDGAR-TERRY-VULCAN",
+  "title": "CoreWeave $4.3B Meta-tied GPU loan reported sealed 'at lower cost on strong demand' (Bloomberg headline, 12/3 16:42 ET); final spread and issue price NOT read (paywalled; relays read are pre-pricing); no 8-K on EDGAR at 09:57 ET",
+  "source": "RESEARCH-INTAKE data/2026-12-04/news.json (collected 05:20Z): Bloomberg 'CoreWeave Seals $4.3 Billion Loan at Lower Cost on Strong Demand' 2026-12-03 21:42Z; tokenpost 'CoreWeave Cuts Borrowing Cost on $4.3 Billion GPU-Backed Loan' 19:42Z; StreetInsider 'CoreWeave stock climbs on $4.3B oversubscribed GPU-backed loan' 19:19Z; Briefs Finance '$4.35B' 22:32Z (titles only). Pages read by a WALTER fetch helper: TIKR (updated 11/30) and Blockonomi (11/30), both pre-pricing. SEC EDGAR CoreWeave submissions read 14:57:32Z.",
+  "origin": [
+   "RESEARCH-INTAKE 7e GPU_FINANCE_REVIEW (gpu:372404e35b81, gpu:18a7f10fe9b5, gpu:e419513160e3)",
+   "LAST_COMPLETION RESUME: card the loan if priced terms arrive through normal intake (checks stopped on Will's word 12/3 17:05 ET)"
+  ],
+  "action": [
+   "TERRY",
+   "VULCAN"
+  ],
+  "info": [
+   "LIQUID",
+   "BROCK"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "catalyst",
+  "confidence": 0.55,
+  "confidence_language": "that the deal closed cheaper than talk rests on headlines only (Bloomberg, tokenpost); final numbers not read",
+  "cluster": "AI_INFRA_CAPEX",
+  "domain": "PRIVATE_CREDIT",
+  "entities": [
+   "CoreWeave",
+   "CRWV",
+   "Meta",
+   "Morgan Stanley",
+   "MUFG",
+   "GPU-backed loan",
+   "SOFR"
+  ],
+  "dispatch_note": "Arrived through normal intake; no WALTER check run on Will's stop (12/3 17:05 ET). Priced terms not read, so the card states TERRY's letter and the last relayed talk, and grades nothing. VULCAN live in PROME's session (no CRWV 8-K at 09:57 ET, commit 869902d5a0).",
+  "route_origin": "WALTER boot 7e",
+  "route_summary": "CoreWeave loan reported sealed at lower cost; terms not read",
+  "event_window": "open",
+  "body": "# CoreWeave $4.3B Meta-tied GPU loan reported sealed at lower cost; final terms not read\n\n- Headlines in the Research-Intake batch (titles only, collected 05:20Z 12/4): Bloomberg 12/3 21:42Z 'CoreWeave Seals $4.3 Billion Loan at Lower Cost on Strong Demand'; tokenpost 19:42Z 'CoreWeave Cuts Borrowing Cost on $4.3 Billion GPU-Backed Loan'; StreetInsider 19:19Z 'oversubscribed'; Briefs Finance 22:32Z gives $4.35B.\n- Final spread and issue price: NOT read. The two pages a helper could read (TIKR, Blockonomi) are 11/30 pre-pricing: talk SOFR+325 at 98.50 to 99.00, six years, Morgan Stanley and MUFG, commitments due Thu 12/3. The last relay WALTER logged (12/3 17:02 ET, one paywalled Bloomberg story via relays) said talk was cut to SOFR+300 at 98.75; that is talk, not final.\n- EDGAR, read 14:57:32Z: no CoreWeave 8-K; latest filings are a Form 4 (12/3) and a 144 (12/1). The May facility's terms appeared only in its closing 8-K, so the numbers may wait for that filing.\n- Stock: CRWV +5.90% on 12/3 (WALTER 14:15 ET read); -11.52% at 10:00 ET 12/4 on the OpenAI revenue report (card 20261204-002), not on the loan.\n\nTERRY's letter (WQ-786 A), for orientation only: the card voids at SOFR+325 or tighter AND a price of 98.50 or higher. 'Lower cost' suggests the spread leg, but neither number is read, so nothing is graded here. TERRY grades on final terms.\n\nVULCAN: financing-leg record. LIQUID, BROCK: information.\n\nEvidence: AGENTS/WALTER/research/2026-12-04_walter-c7/nvda-sources.md (CoreWeave section)"
+ }
+]

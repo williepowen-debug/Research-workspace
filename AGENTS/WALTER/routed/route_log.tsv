@@ -2601,3 +2601,5 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-03T23:00:43Z	SIG-W-20261203-032	PROME prome-58 media search relay, 18:00 ET	Media name NSA encryption scare as 12/03 bank-fall cause; KBE -2% lowest since May; no mechanism, no bank-specific cause, no sell-side note found	ROUTINE	REGINALD,TERRY	CYPHER,GIBBS,KREW,LIQUID,BROCK,RED,PROME	0.55
 2026-12-04T02:13:01Z	SIG-W-20261203-033	WALTER closeout	St. Johns records standing, no new line; new CA Inyo/San Bernardino warning	ROUTINE		CORAL,AEOLUS,PROME	0.85
 2026-12-04T14:56:01Z	SIG-W-20261204-001	WALTER boot 7i	November payrolls -6K, Sep+Oct revised -78K, U-3 4.0 on lower participation	IMMEDIATE	LABOR,CARL	HENRY,RED,BOND,ISHM,VIOLET,PROME	0.9
+2026-12-04T15:02:09Z	SIG-W-20261204-002	WALTER boot resumption refresh	NVDA -7.3%: 10-Q delay report unconfirmed, OpenAI revenue stall, hearing outcome	PRIORITY	VULCAN,TERRY	BROCK,HENRY,VIOLET,LIQUID,PROME	0.6
+2026-12-04T15:02:09Z	SIG-W-20261204-003	WALTER boot 7e	CoreWeave loan reported sealed at lower cost; terms not read	PRIORITY	TERRY,VULCAN	LIQUID,BROCK	0.55
