@@ -6,7 +6,7 @@
 |---|---|---|---|
 | Q1 | pressing the lows, short interest above 100%, re-coupled | TOO FEW TO SAY (12/02) | `studies/2026-12-02_Q1/` |
 | Q2 | retest of a twice-held zone with weak participation | TOO FEW TO SAY (12/02); re-check after the 12/04 pivot test | `studies/2026-12-02_Q2/` |
-| Q3 | big share drop inside a 10% decline | TESTED, INFORMATIVE, fragile (12/03) | `studies/2026-12-03_Q3/` |
+| Q3 | big share drop inside a 10% decline | TESTED, INFORMATIVE, fragile (12/03); does NOT meet the research standard adopted 12/03 19:46 ET (z +1.05): weight 0 | `studies/2026-12-03_Q3/` |
 | Q4 | holdings' beta and who leads a KRE break | SEEN | `studies/2026-12-02_SET2C/` |
 | Q5 | big banks one day ahead | TESTED, NO EDGE | `studies/2026-12-02_SET2C/` |
 | Q6 | 2-year, curve, high-yield, dollar, small-cap value | per series (HY and IWN STABLE; 2-year REGIME-BOUND) | `studies/2026-12-02_SET2C/` |
@@ -29,6 +29,7 @@
 | Q23 | high-volume down day (2.5x volume, −1.5%): further fall within 19 sessions | TESTED, NO EDGE (12/03): 51.6% vs 53.5% ordinary down days (31 vs 157 episodes), z −0.19; B and C NO EDGE | `studies/2026-12-03_Q23/` |
 | Q24 | funding stress (LIQUID's SOFR99−IORB +30 bp ×2) and KRE over 19 sessions | TOO FEW TO SAY (12/03): 6 episodes since 2018, 4 of 6 a further 3% lower vs 56% base; +15 bp tier 10 of 17 | `studies/2026-12-03_Q24/` |
 | Q25 | after a 5% KRE fall over 20 sessions with credit calm (Baa up under 20 bp), a 1.9% rise within 19 | TESTED, NO EDGE (12/03, 2006–17): 75.0% vs 67.0%, z +1.13; KRE moves more both ways after weak stretches | `studies/2026-12-03_Q25/` |
+| Q26 | weak bank stocks plus Baa spread up 20 bp+: a further 3% fall vs weak with credit calm (1986–2005) | TOO FEW TO SAY (12/03): 9 episodes, 33.3% vs 31.6%, z +0.09 | `studies/2026-12-03_Q26/` |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
 
 **Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.

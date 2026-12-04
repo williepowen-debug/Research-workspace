@@ -14,7 +14,7 @@
 
 **What KREW weighs most, and why:** KRE's own long record first (many cases, the right instrument); a question defined before its outcome next, at half its effect, because a desk that runs 22 questions in two days will find some by chance; a longer proxy history at a quarter; everything else (positioning, other desks' reads, published views) informs the regime and the unknowns but does not move a number until a test says it should.
 
-**Not supported (tested 12/03):** a bounce after weak stretches (Q25 NO EDGE: KRE moves more both ways); the record volume as a signal (Q23 NO EDGE); funding stress as an early warning (Q24, 6 episodes since 2018: TOO FEW TO SAY; LIQUID's measure ran +17 to +20 bp 11/27 to 12/02, 12/02 an ordinary day at the 96th percentile since 2022, under its +30 alarm; Fed repo facility $41.7B 11/30 and $34.0B 12/01, the 3rd and 4th largest days since 2021, about $1B by 12/03); a repricing by crypto or fintech exposure inside KRE (Q22: flagged names +0.07 points beyond beta, t +0.2); the broken line as resistance (Q15); follow-through after the break (Q10, Q8).
+**Not supported (tested 12/03):** credit widening on top of a weak stretch (Q26, bank stocks 1986–2005: 9 episodes, 33% against 32%, TOO FEW TO SAY; seen in KRE 2006–17 at 82% against 64% with credit calm); a bounce after weak stretches (Q25 NO EDGE: KRE moves more both ways); the record volume as a signal (Q23 NO EDGE); funding stress as an early warning (Q24, 6 episodes since 2018: TOO FEW TO SAY; LIQUID's measure ran +17 to +20 bp 11/27 to 12/02, 12/02 an ordinary day at the 96th percentile since 2022, under its +30 alarm; Fed repo facility $41.7B 11/30 and $34.0B 12/01, the 3rd and 4th largest days since 2021, about $1B by 12/03); a repricing by crypto or fintech exposure inside KRE (Q22: flagged names +0.07 points beyond beta, t +0.2); the broken line as resistance (Q15); follow-through after the break (Q10, Q8).
 
 ## 2. The evidence ladder (written before its first application)
 
@@ -33,9 +33,11 @@
 - **Adjustment:** new odds = anchor odds × (odds ratio)^w.
 - **Fragile halves w:** a result is fragile if removing ONE hit from its situation arm (in the period that sets the label) would change its label. Q3's label already says fragile.
 - **Several tests on one line:** apply only the largest single adjustment, unless they use different data AND different conditioning, then multiply.
-- **Cap:** the combined adjustment stays within ×0.5 to ×2 of the anchor odds unless a rung-1 test also passes the stricter standard (t ≥ 3 with a holdout, pending Will).
+- **Cap:** the combined adjustment stays within ×0.5 to ×2 of the anchor odds unless a rung-1 test passes the research standard below with a non-fragile result.
 - **NO EDGE, TOO FEW TO SAY, SEEN, descriptive:** weight 0.
 - **Rounding:** nearest 1 point under 20%, nearest 5 points at 20% and above.
+
+**The research standard (adopted by Will 2026-12-03 19:46 ET, "yes stricter research standard"; DEWEY's T1; recorded 19:47 ET):** TESTED, INFORMATIVE needs (1) the rule committed before the outcome; (2) the graded difference at |z| or |t| ≥ 3 over the test sample (pooled across its periods); (3) a holdout, a later or separate period or each half, with the same sign at half the pooled difference or more; (4) the question's minimum count; (5) anything offered to TERRY as tradeable shown net of costs. Applied as written in Q23–Q26. **Re-grades under it:** Q3 (7 of 10 against 52.6%, z +1.05) does NOT meet it: weight 0, its tilt leaves the view. Q21 does (pooled 12 of 84 against 4.3%, z about 4.5; 1927–89 +11.5, 1990–2026 +7.3 against a half-size bar of +5.0) and stays fragile, so the under-$60 line is unchanged. **Will's to settle:** a harsher reading, z ≥ 3 inside the holdout alone, would fail Q21 (holdout z 2.5) and take the under-$60 line back to 8%.
 
 **When the odds are recomputed:** at each settled close that the view is graded against; when a level in the view breaks; when a new rung-1 or rung-2 result lands. **A new version** is written when a line moves 2 points or more under 20% (5 points or more above), or the direction, horizon or an invalidator changes. Each version gets one line in § 6 with the evidence that caused it.
 
