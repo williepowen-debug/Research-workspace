@@ -11,14 +11,15 @@ The account number leaves this program as its last four only (the repository is 
   python3 PROME/tools/broker_file_reader.py                    # write PROME/data/<as-of>_broker-file-TRANSCRIPTION.md
   options: --dir DIR · --positions NAME · --activity NAME · --no-activity · --out PATH
 
-Exit: 0 read and tied · 1 an arithmetic check failed, nothing written · 2 stopped (layout, missing cell, privacy, folder).
+Exit: 0 read and tied · 1 an arithmetic check failed, nothing written · 2 stopped (layout, cell, privacy, folder, any error).
 """
 import argparse
 import csv
 import datetime
+import io
 import re
 import sys
-from decimal import Decimal, InvalidOperation
+from decimal import Decimal
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -46,43 +47,54 @@ MONTHS = {m: i for i, m in enumerate(
 NOT_GIVEN = ('', '--', 'n/a', 'N/A')
 CENT = Decimal('0.01')
 ACCT_SHAPE = re.compile(r'^[A-Za-z]?\d{6,}$')
-RUN = re.compile(r'\d(?:[ .\-/_–—]?\d)+')
+ISO_DATE = re.compile(r'\d{4}-\d{2}-\d{2}')
+US_DATE = re.compile(r'\d{1,2}/\d{1,2}/\d{4}')
+NUMBER = re.compile(r'-?(\d+(\.\d+)?|\.\d+)')
+CONTROL = re.compile(r'[\x00-\x1f\x7f\x85  ]')
+EDGE = '().,;:#"\'*'
 
 
 class Stop(Exception):
     """The run cannot continue without guessing. Exit 2."""
 
 
+def alnum(s):
+    return re.sub(r'[^A-Za-z0-9]', '', s)
+
+
 def last4(token):
-    t = re.sub(r'[^A-Za-z0-9]', '', token)
+    t = alnum(token)
     if len(t) < 4:
         raise Stop('an account identifier shorter than four characters')
     return '•' + t[-4:]
 
 
 def mask_name(name):
-    """A file name with any account-shaped run cut to its last four."""
+    """A file name or message with any account-shaped run cut to its last four."""
     return re.sub(r'[A-Za-z]?\d{6,}', lambda m: '…' + m.group()[-4:], name)
 
 
+def account_shaped(word):
+    core = word.strip(EDGE)
+    return bool(core) and not ISO_DATE.fullmatch(core) and bool(ACCT_SHAPE.match(core.replace('-', '')))
+
+
 def scrub_known(text, tokens):
-    """Text with every known account token cut to its last four (used alone where digit runs are legitimate)."""
+    """Text with every known account token cut to its last four."""
     for tok in sorted(tokens, key=len, reverse=True):
         if tok:
-            text = text.replace(tok, '…' + re.sub(r'[^A-Za-z0-9]', '', tok)[-4:])
+            text = text.replace(tok, '…' + alnum(tok)[-4:])
     return text
 
 
 def scrub(text, tokens):
     """Free text with every known account token, and every account-shaped word, cut to its last four."""
-    text = scrub_known(text, tokens)
-    out = []
-    for word in text.split(' '):
-        core = word.strip('().,;:#')
-        if core and ACCT_SHAPE.match(core.replace('-', '')):
-            word = word.replace(core, '…' + core.replace('-', '')[-4:])
-        out.append(word)
-    return ' '.join(out)
+    parts = re.split(r'(\s+)', scrub_known(text, tokens))
+    for i, word in enumerate(parts):
+        if account_shaped(word):
+            core = word.strip(EDGE)
+            parts[i] = word.replace(core, '…' + core.replace('-', '')[-4:])
+    return ''.join(parts)
 
 
 def money(cell, what, where, required=True):
@@ -96,11 +108,26 @@ def money(cell, what, where, required=True):
     t = s.strip('()').replace('$', '').replace(',', '').replace('%', '').strip()
     if t.startswith('+'):
         t = t[1:]
-    try:
-        v = Decimal(t)
-    except InvalidOperation:
+    if not NUMBER.fullmatch(t):          # plain decimals only: no NaN, Infinity or exponent form
         raise Stop(f'{where}: cell "{what}" is not a number')
+    v = Decimal(t)
     return -v if neg else v
+
+
+def percent(cell, what, where):
+    s = cell.strip()
+    if s in NOT_GIVEN:
+        return 'not given'
+    if not re.fullmatch(r'[+-]?\d{1,7}(\.\d+)?%', s.replace(',', '')):
+        raise Stop(f'{where}: cell "{what}" is not a percentage')
+    return s
+
+
+def typed(cell, pattern, what, where):
+    s = cell.strip()
+    if not re.fullmatch(pattern, s):
+        raise Stop(f'{where}: cell "{what}" is not in the known shape')
+    return s
 
 
 def fmt(v, dollars=True, sign=False):
@@ -120,28 +147,42 @@ def read_text(path):
 
 
 def table_block(text, first_header_cell, label):
-    """Header row, data rows and footer lines of a Fidelity CSV. Data ends at the first blank line."""
-    lines = text.splitlines()
-    start = next((i for i, l in enumerate(lines) if l.strip()), None)
+    """Header, data rows and footer cells of a Fidelity CSV, parsed as ONE csv text (a quoted cell may span lines).
+    Data ends at the first blank record. Every record after it must be a single-cell footer line: data that
+    follows a blank line stops the run, it is never skipped."""
+    try:
+        records = list(csv.reader(io.StringIO(text, newline='')))
+    except csv.Error:
+        raise Stop(f'{label}: not readable as CSV')
+    blank = [not any(c.strip() for c in r) for r in records]
+    start = next((i for i, b in enumerate(blank) if not b), None)
     if start is None:
         raise Stop(f'{label}: the file is empty')
-    end = next((i for i in range(start, len(lines)) if not lines[i].strip()), len(lines))
-    rows = list(csv.reader(lines[start:end]))
-    header = [h.strip() for h in rows[0]]
+    header = [h.strip() for h in records[start]]
     while header and header[-1] == '':
         header.pop()
     if not header or header[0] != first_header_cell:
         raise Stop(f'{label}: the first line is not the expected header (it should start with "{first_header_cell}")')
     if len(set(header)) != len(header):
         raise Stop(f'{label}: a column name appears twice')
+    end = next((i for i in range(start + 1, len(records)) if blank[i]), len(records))
     data = []
-    for n, r in enumerate(rows[1:], 2):
+    for n, r in enumerate(records[start + 1:end], 1):
         if len(r) == len(header) + 1 and r[-1].strip() == '':
             r = r[:-1]
         if len(r) != len(header):
-            raise Stop(f'{label} line {start + n}: {len(r)} fields where the header has {len(header)}')
+            raise Stop(f'{label} row {n}: {len(r)} fields where the header has {len(header)}')
+        if any(CONTROL.search(c) for c in r):
+            raise Stop(f'{label} row {n}: a cell holds a line break or a control character')
         data.append(dict(zip(header, r)))
-    return header, data, lines[end:]
+    footer = []
+    for r in records[end:]:
+        cells = [c for c in r if c.strip()]
+        if len(cells) > 1:
+            raise Stop(f'{label}: a line after the first blank line is not a footer line; data after a blank '
+                       'line is never skipped')
+        footer += cells
+    return header, data, footer
 
 
 def parse_option(symbol, desc, where):
@@ -152,16 +193,18 @@ def parse_option(symbol, desc, where):
     try:
         exp_s = datetime.date(2000 + int(ms.group(2)), int(ms.group(3)), int(ms.group(4)))
         exp_d = datetime.date(int(md.group(4)), MONTHS[md.group(2)], int(md.group(3)))
+        same = (ms.group(1) == md.group(1) and exp_s == exp_d and ms.group(5) == md.group(6)[0]
+                and Decimal(ms.group(6)) == Decimal(md.group(5)))
+    except ArithmeticError:
+        raise Stop(f'{where}: an option strike that is not a number')
     except ValueError:
         raise Stop(f'{where}: an option expiry that is not a date')
-    same = (ms.group(1) == md.group(1) and exp_s == exp_d and ms.group(5) == md.group(6)[0]
-            and Decimal(ms.group(6)) == Decimal(md.group(5)))
     if not same:
         raise Stop(f'{where}: the option symbol and its description disagree')
     return md.group(1), exp_d, Decimal(md.group(5)), md.group(6)
 
 
-def read_positions(path):
+def read_positions(path, tokens=()):
     label = 'positions file'
     header, data, footer = table_block(read_text(path), 'Account Number', label)
     if not any(set(header) == set(k) for k in POS_LAYOUTS):
@@ -170,44 +213,58 @@ def read_positions(path):
                    f'new {sorted(set(header) - known)}')
     stamp = None
     for l in footer:
-        m = re.search(r'Date downloaded\s+([A-Za-z]{3})-(\d{2})-(\d{4})\s+(.*?)"?\s*$', l)
+        m = re.search(r'Date downloaded\s+([A-Za-z]{3})-(\d{2})-(\d{4})\s+(.*?)\s*$', l)
         if m and m.group(1).upper() in MONTHS:
-            stamp = (datetime.date(int(m.group(3)), MONTHS[m.group(1).upper()], int(m.group(2))), m.group(4).strip())
+            clock = m.group(4).strip()
+            if len(re.sub(r'\D', '', clock)) > 4 or not re.fullmatch(r'[0-9A-Za-z:. ]{0,24}', clock):
+                raise Stop(f'{label}: the "Date downloaded" line is not in the known shape')
+            stamp = (datetime.date(int(m.group(3)), MONTHS[m.group(1).upper()], int(m.group(2))), clock)
     if stamp is None:
         raise Stop(f'{label}: no "Date downloaded" line, so the as-of is unknown')
     if not data:
         raise Stop(f'{label}: no data rows')
+    tokens = set(tokens) | {d['Account Number'].strip() for d in data}
     accounts, order = {}, []
     for n, d in enumerate(data, 1):
         where = f'{label} row {n}'
         acct = d['Account Number'].strip()
         if not acct:
             raise Stop(f'{where}: no account number')
+        name = scrub(d['Account Name'].strip(), tokens)
         if acct not in accounts:
-            accounts[acct] = {'name': d['Account Name'].strip(), 'rows': []}
+            accounts[acct] = {'name': name, 'rows': []}
             order.append(acct)
-        sym, desc = d['Symbol'].strip(), d['Description'].strip()
-        row = {'n': n, 'symbol': sym, 'desc': desc, 'type': d['Type'].strip(),
+        elif accounts[acct]['name'] != name:
+            raise Stop(f'{where}: one account number carries two account names')
+        raw_sym, raw_desc = d['Symbol'].strip(), d['Description'].strip()
+        row = {'n': n, 'type': typed(d['Type'], r'[A-Za-z ]{0,24}', 'Type', where),
                'value': money(d['Current Value'], 'Current Value', where),
-               'pct': d['Percent Of Account'].strip() or 'not given'}
-        if sym.lower() == 'pending activity':
-            row['kind'] = 'pending'
+               'pct': percent(d['Percent Of Account'], 'Percent Of Account', where)}
+        if raw_sym.lower() == 'pending activity':
+            row.update(kind='pending', symbol='Pending activity', desc=scrub(raw_desc, tokens))
         elif d['Quantity'].strip() == '' and d['Last Price'].strip() == '':
-            if not desc.upper().startswith('HELD IN '):
+            if not raw_desc.upper().startswith('HELD IN '):
                 raise Stop(f'{where}: no quantity and no price, and not a known cash line')
-            row['kind'] = 'cash'
+            row.update(kind='cash', symbol=typed(raw_sym, r'[A-Z]{1,8}\*{0,2}', 'Symbol', where),
+                       desc=scrub(raw_desc, tokens))
         else:
             row['kind'] = 'holding'
             row['qty'] = money(d['Quantity'], 'Quantity', where)
             row['last'] = money(d['Last Price'], 'Last Price', where)
             row['today'] = money(d["Today's Gain/Loss Dollar"], "Today's Gain/Loss Dollar", where, required=False)
             row['total'] = money(d['Total Gain/Loss Dollar'], 'Total Gain/Loss Dollar', where, required=False)
-            row['total_pct'] = d['Total Gain/Loss Percent'].strip() or 'not given'
+            row['total_pct'] = percent(d['Total Gain/Loss Percent'], 'Total Gain/Loss Percent', where)
             row['basis'] = money(d['Cost Basis Total'], 'Cost Basis Total', where, required=False)
             row['avg'] = money(d['Average Cost Basis'], 'Average Cost Basis', where, required=False)
-            row['option'] = sym.startswith('-')
+            row['option'] = raw_sym.startswith('-')
             if row['option']:
-                row['under'], row['expiry'], row['strike'], row['pc'] = parse_option(sym, desc, where)
+                row['under'], row['expiry'], row['strike'], row['pc'] = parse_option(raw_sym, raw_desc, where)
+                row['symbol'], row['desc'] = raw_sym, raw_desc     # both matched the strict option shape
+            else:
+                if account_shaped(raw_sym) or re.search(r'\d{6,}', raw_sym):
+                    raise Stop(f'{where}: the symbol cell holds a long run of digits; not written')
+                row['symbol'] = typed(raw_sym, r'[A-Za-z0-9.*/ \-]{1,15}', 'Symbol', where)
+                row['desc'] = scrub(raw_desc, tokens)
         accounts[acct]['rows'].append(row)
     labels = {}
     for acct in order:
@@ -218,7 +275,8 @@ def read_positions(path):
         accounts[acct]['mask'] = key[0]
     if sum(len(a['rows']) for a in accounts.values()) != len(data):
         raise Stop(f'{label}: rows read and rows kept differ')
-    return {'stamp': stamp, 'accounts': accounts, 'order': order, 'rows': len(data), 'name': path.name}
+    return {'stamp': stamp, 'accounts': accounts, 'order': order, 'rows': len(data), 'name': path.name,
+            'tokens': tokens}
 
 
 def check_positions(pos):
@@ -233,10 +291,10 @@ def check_positions(pos):
         for r in hold:
             if r not in v_ok:
                 times = ' × 100' if r['option'] else ''
-                bad.append(f"{a['mask']} row {r['n']} {r['symbol'].strip()}: value is not last × quantity{times}")
+                bad.append(f"{a['mask']} row {r['n']} {r['symbol']}: value is not last × quantity{times}")
         for r in g_set:
             if r not in g_ok:
-                bad.append(f"{a['mask']} row {r['n']} {r['symbol'].strip()}: total gain is not value − basis")
+                bad.append(f"{a['mask']} row {r['n']} {r['symbol']}: total gain is not value − basis")
         tot = {k: sum((r['value'] for r in a['rows'] if r['kind'] == k), Decimal(0))
                for k in ('holding', 'cash', 'pending')}
         a['totals'] = tot
@@ -263,28 +321,26 @@ def read_activity(path, tokens):
     if unknown or missing or amount_col is None:
         raise Stop(f'{label}: the header is not a known layout; missing '
                    f'{sorted(missing) + ([] if amount_col else ["Amount"])}, new {sorted(unknown)}')
+
     def col(d, *names):
         for nm in names:
             if nm in d:
                 return d[nm]
         return ''
-    tokens = set(tokens)
-    for d in data:
-        t = d.get('Account Number', '').strip()
-        if t:
-            tokens.add(t)
+    tokens = set(tokens) | {d.get('Account Number', '').strip() for d in data} - {''}
     rows = []
     for n, d in enumerate(data, 1):
         where = f'{label} row {n}'
-        date = d['Run Date'].strip()
-        if not re.match(r'^\d{1,2}/\d{1,2}/\d{4}$', date):
-            raise Stop(f'{where}: the first cell is not a date')
         acct = d.get('Account Number', '').strip()
+        sym = d['Symbol'].strip()
+        if account_shaped(sym):
+            raise Stop(f'{where}: the symbol cell is shaped like an account number; not written')
+        settle = d.get('Settlement Date', '').strip()
         rows.append({
-            'n': n, 'date': date,
+            'n': n, 'date': typed(d['Run Date'], US_DATE.pattern, 'Run Date', where),
             'acct': last4(acct) if acct else (scrub(d.get('Account', '').strip(), tokens) or 'not given'),
             'action': scrub(d['Action'].strip(), tokens),
-            'symbol': scrub_known(d['Symbol'].strip(), tokens),
+            'symbol': scrub_known(sym, tokens),
             'desc': scrub(d.get('Description', '').strip(), tokens),
             'qty': money(d['Quantity'], 'Quantity', where, required=False),
             'price': money(col(d, 'Price ($)', 'Price'), 'Price', where, required=False),
@@ -292,7 +348,7 @@ def read_activity(path, tokens):
             'comm': money(col(d, 'Commission ($)', 'Commission'), 'Commission', where, required=False),
             'amount': money(d[amount_col], 'Amount', where, required=False),
             'bal': money(col(d, 'Cash Balance ($)', 'Cash Balance'), 'Cash Balance', where, required=False),
-            'settle': d.get('Settlement Date', '').strip() or 'not given'})
+            'settle': typed(settle, US_DATE.pattern, 'Settlement Date', where) if settle else 'not given'})
     if len(rows) != len(data):
         raise Stop(f'{label}: rows read and rows kept differ')
     return {'rows': rows, 'tokens': tokens, 'name': path.name, 'has_bal': any(r['bal'] is not None for r in rows)}
@@ -334,6 +390,7 @@ def render(pos, pos_checks, act, act_checks, act_breaks):
          '- **Accounts:** ' + ' · '.join(f"{pos['accounts'][a]['mask']} {pos['accounts'][a]['name']}" for a in pos['order'])
          + ' (last four only).',
          '- **Activity file:** ' + (f"`{mask_name(act['name'])}`, {len(act['rows'])} rows." if act else 'no activity file supplied.'),
+         '- **"not given"** in a cell means the file leaves it blank or writes `--` or `n/a`; it is never a zero.',
          '']
     for acct in pos['order']:
         a = pos['accounts'][acct]
@@ -343,7 +400,7 @@ def render(pos, pos_checks, act, act_checks, act_breaks):
         for r in a['rows']:
             if r['kind'] == 'holding':
                 exp = r['expiry'].isoformat() if r['option'] else ''
-                L.append(f"| {r['n']} | {r['symbol'].strip()} | {r['desc']} | {exp} | {fmt(r['qty'], dollars=False)} | {fmt(r['last'])} "
+                L.append(f"| {r['n']} | {r['symbol']} | {r['desc']} | {exp} | {fmt(r['qty'], dollars=False)} | {fmt(r['last'])} "
                          f"| {fmt(r['today'], sign=True)} | {fmt(r['total'], sign=True)} | {r['total_pct']} | {fmt(r['value'])} "
                          f"| {fmt(r['avg'])} | {fmt(r['basis'])} | {r['pct']} | {r['type']} |")
             else:
@@ -369,24 +426,30 @@ def render(pos, pos_checks, act, act_checks, act_breaks):
 
 
 def privacy_check(text, tokens):
-    """Refuse to release text that carries any account token or its digits."""
-    runs = [re.sub(r'\D', '', m.group()) for m in RUN.finditer(text)]
+    """Refuse to release text that carries a known account number in ANY separator form, or any account-shaped word.
+
+    Each table cell and each line is stripped to letters and digits before the test, so commas, spaces of any
+    kind, dots, dashes and brackets inside a number cannot hide it. A false alarm stops the run; that is the
+    intended direction."""
+    cells = [alnum(c) for line in text.split('\n') for c in line.split('|')]
     for tok in tokens:
-        digits = re.sub(r'\D', '', tok)
-        if tok and tok in text:
-            raise Stop('privacy check: an account number is in the output; nothing written')
-        if len(digits) >= 6 and any(digits in r for r in runs):
-            raise Stop('privacy check: the digits of an account number are in the output; nothing written')
+        for probe in {alnum(tok), re.sub(r'\D', '', tok)}:
+            if len(probe) >= 6 and any(probe in c for c in cells):
+                raise Stop('privacy check: an account number is in the output; nothing written')
+    for word in re.split(r'[\s|`]+', text):
+        if account_shaped(word):
+            raise Stop('privacy check: an account-shaped word is in the output; nothing written')
 
 
 def build(pos_path, act_path=None):
-    """(text, failures). Raises Stop. The text carries no account number."""
-    pos = read_positions(pos_path)
-    pos_checks, bad = check_positions(pos)
-    tokens = set(pos['order'])
+    """(text, failures, positions). Raises Stop. Neither the text nor a failure line carries an account number."""
+    tokens = set()
     for p in (pos_path, act_path):
         if p:
             tokens |= set(re.findall(r'[A-Za-z]?\d{6,}', p.name))
+    pos = read_positions(pos_path, tokens)
+    tokens |= pos['tokens']
+    pos_checks, bad = check_positions(pos)
     act = act_checks = None
     act_breaks = []
     if act_path:
@@ -397,7 +460,7 @@ def build(pos_path, act_path=None):
         for m in sorted({r['acct'] for r in act['rows']} - seen):
             act_checks.append((m, 'account in the activity file and not in the positions file', 'reported, not dropped'))
     text = render(pos, pos_checks, act, act_checks, act_breaks)
-    privacy_check(text, tokens)
+    privacy_check(text + '\n' + '\n'.join(bad), tokens)
     return text, bad, pos
 
 
@@ -415,14 +478,49 @@ def folder_from_machine_local():
 def pick(folder, patterns, named, what):
     if named:
         p = folder / named
-        if p.name != named or not p.is_file():
-            raise Stop(f'{what}: the named file is not in the folder')
+        if p.name != named or p.is_symlink() or not p.is_file():
+            raise Stop(f'{what}: the named file is not a plain file in the folder')
         return p
-    found = sorted({p for pat in patterns for p in folder.glob(pat) if p.is_file()})
+    found = sorted({p for pat in patterns for p in folder.glob(pat) if p.is_file() or p.is_symlink()})
+    if any(p.is_symlink() for p in found):
+        raise Stop(f'{what}: a candidate in the folder is a link, not a file; links are never followed')
     if len(found) > 1:
         raise Stop(f'{what}: {len(found)} candidates in the folder; name one with its option: '
                    + ', '.join(mask_name(p.name) for p in found))
     return found[0] if found else None
+
+
+def run(a):
+    folder = (Path(a.dir).expanduser() if a.dir else folder_from_machine_local()).resolve()
+    if not folder.is_dir():
+        raise Stop('the broker downloads folder does not exist on this machine')
+    if folder == REPO or REPO in folder.parents:
+        raise Stop('the broker downloads folder is inside the repository; raw broker files never go there')
+    pos_path = pick(folder, POS_PATTERNS, a.positions, 'positions file')
+    if pos_path is None:
+        raise Stop('no positions file (Portfolio_Positions_*.csv) in the folder')
+    act_path = None if a.no_activity else pick(folder, ACT_PATTERNS, a.activity, 'activity file')
+    text, bad, pos = build(pos_path, act_path)
+    d = pos['stamp'][0]
+    summary = ' · '.join(f"{pos['accounts'][x]['mask']} total {fmt(pos['accounts'][x]['total'])}" for x in pos['order'])
+    tail = f'{pos["rows"]} position rows, as-of {d.isoformat()}, {summary}; activity {"read" if act_path else "not supplied"}'
+    if bad:
+        print('BROKER-FILE-READER ❌ arithmetic does not tie; nothing written:', file=sys.stderr)
+        for b in bad:
+            print('  ' + b, file=sys.stderr)
+        return 1
+    if a.check:
+        print(f'BROKER-FILE-READER ✓ check only: {tail}; nothing written')
+        return 0
+    out = Path(a.out) if a.out else REPO / 'PROME' / 'data' / f'{d.isoformat()}_broker-file-TRANSCRIPTION.md'
+    if out.exists() or out.is_symlink():
+        raise Stop(f'{mask_name(out.name)} exists; never overwritten')
+    if not out.parent.is_dir():
+        raise Stop('the output folder does not exist')
+    with open(out, 'x', encoding='utf-8', newline='') as f:
+        f.write(text)
+    print(f'BROKER-FILE-READER ✓ wrote {mask_name(out.name)}: {tail}')
+    return 0
 
 
 def main(argv=None):
@@ -435,39 +533,13 @@ def main(argv=None):
     ap.add_argument('--check', action='store_true', help='parse and verify; write nothing')
     a = ap.parse_args(argv)
     try:
-        folder = (Path(a.dir).expanduser() if a.dir else folder_from_machine_local()).resolve()
-        if not folder.is_dir():
-            raise Stop('the broker downloads folder does not exist on this machine')
-        if folder == REPO or REPO in folder.parents:
-            raise Stop('the broker downloads folder is inside the repository; raw broker files never go there')
-        pos_path = pick(folder, POS_PATTERNS, a.positions, 'positions file')
-        if pos_path is None:
-            raise Stop('no positions file (Portfolio_Positions_*.csv) in the folder')
-        act_path = None if a.no_activity else pick(folder, ACT_PATTERNS, a.activity, 'activity file')
-        text, bad, pos = build(pos_path, act_path)
+        return run(a)
     except Stop as e:
-        print(f'BROKER-FILE-READER ⛔ stopped: {e}', file=sys.stderr)
+        print(f'BROKER-FILE-READER ⛔ stopped: {mask_name(str(e))}', file=sys.stderr)
         return 2
-    d = pos['stamp'][0]
-    summary = ' · '.join(f"{pos['accounts'][x]['mask']} total {fmt(pos['accounts'][x]['total'])}" for x in pos['order'])
-    if bad:
-        print('BROKER-FILE-READER ❌ arithmetic does not tie; nothing written:', file=sys.stderr)
-        for b in bad:
-            print('  ' + b, file=sys.stderr)
-        return 1
-    if a.check:
-        print(f'BROKER-FILE-READER ✓ check only: {pos["rows"]} position rows, as-of {d.isoformat()}, {summary}; '
-              f'activity {"read" if act_path else "not supplied"}; nothing written')
-        return 0
-    out = Path(a.out) if a.out else REPO / 'PROME' / 'data' / f'{d.isoformat()}_broker-file-TRANSCRIPTION.md'
-    if out.exists():
-        print(f'BROKER-FILE-READER ⛔ stopped: {out.name} exists; never overwritten', file=sys.stderr)
+    except Exception as e:      # never a traceback: it could carry a cell, and exit 1 means "did not tie"
+        print(f'BROKER-FILE-READER ⛔ stopped: unexpected {type(e).__name__}; nothing written', file=sys.stderr)
         return 2
-    with open(out, 'x', encoding='utf-8', newline='') as f:
-        f.write(text)
-    print(f'BROKER-FILE-READER ✓ wrote {out.name}: {pos["rows"]} position rows, as-of {d.isoformat()}, {summary}; '
-          f'activity {"read" if act_path else "not supplied"}')
-    return 0
 
 
 if __name__ == '__main__':

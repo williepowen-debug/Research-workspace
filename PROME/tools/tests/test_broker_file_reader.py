@@ -303,7 +303,7 @@ class Folder(unittest.TestCase):
         sub.mkdir()
         rc, msg = run_main('--dir', str(sub), '--positions', '../Portfolio_Positions_Dec-04-2026.csv', '--no-activity', '--check')
         self.assertEqual(rc, 2)
-        self.assertIn('not in the folder', msg)
+        self.assertIn('not a plain file in the folder', msg)
 
     def test_existing_output_is_never_overwritten(self):                # A10
         positions(self.d)
@@ -323,6 +323,160 @@ class Folder(unittest.TestCase):
         self.assertEqual(rc, 0)
         self.assertIn('•3456 total $8,566.30', msg)
         self.assertNotIn(ACCT_A, out.read_text(encoding='utf-8'))
+
+
+class ReadOne(unittest.TestCase):
+    """Counterexamples from independent read 1 (2026-12-04): B1 to B4, M1, M2, M5."""
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.d = Path(self.tmp.name)
+        self.addCleanup(self.tmp.cleanup)
+
+    def test_b1_data_row_after_a_blank_line_stops(self):
+        big = pos_row(ACCT_A, 'Traditional IRA', 'BIG', 'BIG CO', '1000', '$100.00', '$100000.00', '+$0.00', '$100000.00', '$100.00')
+        lines = [HEADER, cash_row(ACCT_A, 'Traditional IRA', '$1000.00'), '', big] + FOOT
+        with self.assertRaisesRegex(B.Stop, 'never skipped'):
+            B.build(write(self.d, 'Portfolio_Positions_Dec-04-2026.csv', lines))
+
+    def test_b1_data_row_between_footer_lines_stops(self):
+        big = pos_row(ACCT_A, 'Traditional IRA', 'BIG', 'BIG CO', '1000', '$100.00', '$100000.00', '+$0.00', '$100000.00', '$100.00')
+        with self.assertRaisesRegex(B.Stop, 'never skipped'):
+            B.build(positions(self.d, foot=['', big] + FOOT))
+
+    def test_b1_activity_row_after_a_blank_line_stops(self):
+        rows = [f' 12/03/2026,Traditional IRA,{ACCT_A},DIVIDEND RECEIVED,AAPL,APPLE INC,Cash,,,,,,3.00,103.00,',
+                '', f' 12/02/2026,Traditional IRA,{ACCT_A},DIVIDEND RECEIVED,AAPL,APPLE INC,Cash,,,,,,5.00,100.00,']
+        with self.assertRaisesRegex(B.Stop, 'never skipped'):
+            B.build(positions(self.d), activity(self.d, rows))
+
+    def test_b2_own_number_in_any_separator_form_stops(self):
+        for form in ('777,123,456', '777  123  456', '777 123 456', '(777)123-456', '777.123.456', '77 71 23 45 6'):
+            with self.subTest(form=form), tempfile.TemporaryDirectory() as d:
+                rows = good_rows()
+                rows[1] = rows[1].replace('SPDR GOLD', '"ACCT ' + form + '"')
+                with self.assertRaisesRegex(B.Stop, 'privacy check'):
+                    B.build(positions(d, rows=rows))
+
+    def test_b2_own_number_split_by_tabs_stops_as_a_control_character(self):
+        rows = good_rows()
+        rows[1] = rows[1].replace('SPDR GOLD', 'ACCT 777\t123\t456')
+        with self.assertRaisesRegex(B.Stop, 'control character'):
+            B.build(positions(self.d, rows=rows))
+
+    def test_b2_own_number_in_activity_text_with_commas_stops(self):
+        rows = [f' 12/03/2026,Traditional IRA,{ACCT_A},"FEE FOR 777,123,456",AAPL,APPLE INC,Cash,,,,,,3.00,,']
+        with self.assertRaisesRegex(B.Stop, 'privacy check'):
+            B.build(positions(self.d), activity(self.d, rows))
+
+    def test_b3_unknown_number_in_positions_text_cells_is_cut_or_stops(self):
+        other = '888777666'
+        rows = good_rows()
+        rows[1] = rows[1].replace('SPDR GOLD', f'SPDR GOLD {other}')
+        text, _, _ = B.build(positions(self.d, rows=rows))
+        self.assertIn('SPDR GOLD …7666', text)
+        self.assertNotIn(other, text)
+        for column, value, why in (('Type', other, 'cell "Type" is not in the known shape'),
+                                   ('Percent Of Account', other, 'cell "Percent Of Account" is not a percentage'),
+                                   ('Total Gain/Loss Percent', other, 'cell "Total Gain/Loss Percent" is not a percentage')):
+            with self.subTest(column=column), tempfile.TemporaryDirectory() as d:
+                cols = list(B.POS_LAYOUTS[0])
+                c = good_rows()[1].split(',')
+                c[cols.index(column)] = value
+                rows = good_rows()
+                rows[1] = ','.join(c)
+                with self.assertRaisesRegex(B.Stop, why):
+                    B.build(positions(d, rows=rows))
+
+    def test_b3_unknown_number_in_account_name_is_cut(self):
+        text, _, _ = B.build(positions(self.d, rows=good_rows(ACCT_A, 'IRA 888777666')))
+        self.assertIn('•3456 IRA …7666', text)
+        self.assertNotIn('888777666', text)
+
+    def test_b3_number_in_the_as_of_line_stops(self):
+        with self.assertRaisesRegex(B.Stop, 'known shape'):
+            B.build(positions(self.d, foot=['', '"Date downloaded Dec-04-2026 4:15 p.m ET 888777666"']))
+
+    def test_b3_account_shaped_symbol_never_reaches_the_terminal(self):
+        rows = good_rows()
+        rows[1] = rows[1].replace(',GLD,', ',888777666,').replace('$7201.80', '$7201.81')
+        positions(self.d, rows=rows)
+        rc, msg = run_main('--dir', str(self.d), '--no-activity', '--check')
+        self.assertEqual(rc, 2)
+        self.assertIn('long run of digits', msg)
+        self.assertNotIn('888777666', msg)
+
+    def test_b3_activity_symbol_and_settlement_cells(self):
+        base = f' 12/03/2026,Traditional IRA,{ACCT_A},DIVIDEND RECEIVED,SYM,APPLE INC,Cash,,,,,,3.00,,SETTLE'
+        for sym, settle, why in (('888777666', '', 'shaped like an account number'),
+                                 ('AAPL', '888777666', 'cell "Settlement Date"'),
+                                 ('AAPL', '12/04/2026 888777666', 'cell "Settlement Date"')):
+            with self.subTest(sym=sym, settle=settle), tempfile.TemporaryDirectory() as d:
+                with self.assertRaisesRegex(B.Stop, why):
+                    B.build(positions(d), activity(d, [base.replace('SYM', sym).replace('SETTLE', settle)]))
+
+    def test_b3_the_last_check_alone_stops_an_unknown_account_shaped_word(self):
+        for leak in ('desc 888777666 x', '| X12345678 |', 'ref (Z12-345678-1).'):
+            with self.subTest(leak=leak):
+                with self.assertRaisesRegex(B.Stop, 'account-shaped word'):
+                    B.privacy_check(leak, set())
+        B.privacy_check('expiry 2026-12-18, code -KRE261218P60, $1,234,567.00, 12/18/2026, 1,000,000 shares', set())
+
+    def test_b3_a_stop_message_never_prints_a_number(self):
+        positions(self.d, header=HEADER.replace('Sleeve Name', '888777666'))
+        rc, msg = run_main('--dir', str(self.d), '--no-activity', '--check')
+        self.assertEqual(rc, 2)
+        self.assertIn('not a known layout', msg)
+        self.assertNotIn('888777666', msg)
+
+    def test_b3_iso_date_in_free_text_is_not_mangled(self):
+        self.assertEqual(B.scrub('EXPIRED as of 2026-11-28 ref Z12-345678-1', set()), 'EXPIRED as of 2026-11-28 ref …6781')
+
+    def test_b4_nan_infinity_and_exponent_stop_with_exit_2(self):
+        for bad in ('NaN', 'Infinity', '-Infinity', 'sNaN', '1E1', '1e-3', '0x10', '1_000'):
+            with self.subTest(bad=bad), tempfile.TemporaryDirectory() as d:
+                rows = good_rows()
+                rows[1] = rows[1].replace(',18,', f',{bad},')
+                positions(d, rows=rows)
+                rc, msg = run_main('--dir', d, '--no-activity', '--check')
+                self.assertEqual(rc, 2)
+                self.assertIn('is not a number', msg)
+
+    def test_b4_unexpected_error_is_exit_2_without_a_traceback(self):
+        positions(self.d)
+        real = B.render
+        B.render = lambda *a, **k: 1 / 0
+        self.addCleanup(setattr, B, 'render', real)
+        rc, msg = run_main('--dir', str(self.d), '--no-activity', '--check')
+        self.assertEqual(rc, 2)
+        self.assertIn('unexpected ZeroDivisionError', msg)
+        self.assertNotIn('Traceback', msg)
+
+    def test_m1_two_names_for_one_account_stop(self):
+        rows = good_rows()
+        rows[2] = rows[2].replace('Traditional IRA', 'Roth IRA')
+        with self.assertRaisesRegex(B.Stop, 'two account names'):
+            B.build(positions(self.d, rows=rows))
+
+    def test_m2_line_break_inside_a_quoted_cell_stops(self):
+        rows = good_rows()
+        rows[1] = rows[1].replace('SPDR GOLD', '"LINE1\r\nLINE2"')
+        with self.assertRaisesRegex(B.Stop, 'line break'):
+            B.build(positions(self.d, rows=rows))
+
+    def test_m5_linked_file_is_never_followed(self):
+        real = positions(self.d, name='elsewhere.csv')
+        (self.d / 'Portfolio_Positions_Dec-04-2026.csv').symlink_to(real)
+        rc, msg = run_main('--dir', str(self.d), '--no-activity', '--check')
+        self.assertEqual(rc, 2)
+        self.assertIn('links are never followed', msg)
+        rc, msg = run_main('--dir', str(self.d), '--positions', 'Portfolio_Positions_Dec-04-2026.csv', '--no-activity', '--check')
+        self.assertEqual(rc, 2)
+
+    def test_m5_missing_output_folder_stops_cleanly(self):
+        positions(self.d)
+        rc, msg = run_main('--dir', str(self.d), '--no-activity', '--out', str(self.d / 'nope' / 'out.md'))
+        self.assertEqual(rc, 2)
+        self.assertIn('output folder does not exist', msg)
 
 
 if __name__ == '__main__':

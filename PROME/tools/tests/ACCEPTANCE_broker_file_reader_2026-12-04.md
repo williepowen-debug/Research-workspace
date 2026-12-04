@@ -3,7 +3,8 @@
 **Written BEFORE the build** (PROME prome-8d, context 1dd4e1d3, desktop; `date` at write time in the commit body).
 Will's word: 2026-11-17 22:31 ET, "yes" (WQ-717). Purpose class: DOMAIN (the position record's input), not PROME process.
 
-reads: 0
+reads: 1
+- 2026-12-04, read 1 (one Sonnet reader, read-only, its own counterexamples, on a592dfbaa5): DEFECT FOUND, 4 blocking, 5 minor. Ledger `PROME/reports/2026-12-04_broker-file-reader-read1.md`.
 
 ## What it is, in its own terms
 Will posts broker screenshots; a session transcribes every cell by eye. The reader replaces the eye for Fidelity:
@@ -46,3 +47,23 @@ never copies a raw file anywhere, and never contacts a broker. No aggregator, no
 - **A5, the guard, tested in a throwaway repository:** the real May file staged: `account_guard.py` exit 1, refused. A synthetic raw file for an account NOT on the guard's list staged: exit 0, NOT refused. That is the limit recorded above; it is told to Will and not changed here.
 - **Five categories:** ordinary A1, A2 · overlap A6, A7 · wrong owner A4, A5 · missing information A3, A8 · concurrent activity A9 (N/A, one reader, no overwrite).
 - **Not established:** the activity half against a real Fidelity file (no sample exists); today's positions layout (the first real run decides); the laptop's folder path.
+
+## Repair after read 1, 2026-12-04 11:13 ET (PROME prome-8d): IMPLEMENTED · TESTED by its author · the repair is NOT yet independently read
+Read 1 found four blocking defects. Each is fixed and each has a test built from the reader's own input:
+- **B1, a data row after a blank line was dropped and the total was wrong.** The file is now parsed as one CSV text; every record after the first blank line must be a single-cell footer line, or the run stops. Same rule for the activity file.
+- **B2, the account's own number passed when written with commas, double spaces or non-breaking spaces.** The last check now strips every cell and line to letters and digits before testing, so no separator can hide a known number.
+- **B3, a number the reader was never told about could pass in seven cells and on the terminal.** Every text cell is now cut by shape (account name, description, activity account, action, description); every typed cell must match its shape or the run stops (type, both percentages, the as-of clock, symbols, run and settlement dates); the last check refuses any account-shaped word; a stop message is masked before it prints.
+- **B4, `NaN`, `Infinity` and exponent forms were accepted and crashed with exit 1.** Only plain decimals are numbers now; any unexpected error exits 2 with no traceback.
+- Also fixed, because the same lines were being rewritten: one account number with two names stops (M1); a line break or control character inside a cell stops (M2); a link in the folder is never followed and a missing output folder stops cleanly (M5).
+- **The suite was falsified again:** 29 further deliberate breaks of the repaired tool, 21 caught at once, 8 survived because a second layer caught what the first let through; each layer now has its own test and all 29 are caught. Count the tests with `grep -c 'def test_'`.
+- The May 2026 layout still reads the same: 49 rows, 47 of 47 on value and on gain, the same total.
+
+### Limits added by read 1 (they stand after the repair)
+- **The privacy check knows only the numbers it was told about**: the positions file's account column, the two file names, the activity file's account-number column. Any other account number is cut by shape only, and the shape is one word (a letter or none, then six or more digits, dashes allowed). **An unknown account number written with spaces or commas inside it, in free text, would pass.** Fidelity is not known to write one that way; this is unverified.
+- A footer line with two or more cells stops the run, so an unquoted disclaimer that contains commas would stop it (the May file quotes them).
+- A symbol with six or more digits in a row stops the run, so a bond or CD held under an all-digit identifier would stop it until the layout is extended.
+
+### Declared residue from read 1 (minor findings NOT fixed; dated 2026-12-04 11:13 ET)
+- M3: "not given" covers a blank, `--` and `n/a` alike; the output now says so in its source section, and a holding with no basis is left out of the gain tie and counted in that line.
+- M4: a money-market line that carries a quantity and a price is classed as a holding, so the cash subtotal can read $0.00 while the account total is right; a duplicated row is summed twice with no flag; an activity file without an account-number column labels its accounts from text, so they read as absent from the positions file; a half-cent rounding difference at the broker would stop the run.
+- M5: `--positions` accepts any file name inside the folder; `--out` may point anywhere a session names.
