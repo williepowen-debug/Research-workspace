@@ -2,21 +2,21 @@
 
 **Scope:** KRE as a traded instrument: direction, horizon, levels, odds. Bank fundamentals and every bank-stress trigger stay REGINALD's; construction stays TERRY's. Created 2026-12-03 18:52 ET (`date`) on Will's word in KREW's window ("Okay lets create this please", 18:51 ET 12/03). **This file owns the odds and the rules that move them; `INSTRUMENT_VIEW.md` and `STATUS.md` restate them and never set them.**
 
-## 1. Base case (v2, dated 2026-12-03 after the close; the first version set by § 2's rule)
+## 1. Base case (v3, dated 2026-12-03 20:42 ET; set by § 2's rule)
 
 **KRE broke its $68.32–68.54 support on 12/03 (close $67.02, −2.09%) in a sector-wide fear sell-off with no bank cause on the record (REGINALD 12/03 11:45 ET). Inside the fund, higher-beta holdings fell more (beta explains about 8% of the differences); the crypto/fintech flags and core-supplier classes detected no extra effect (flagged +0.07 points, 95% interval −0.77 to +0.91; suppliers unknown for 108 of 167), which does not rule those channels out (Q22, narrowed after CATO's audit). KREW has no directional edge beyond the base rate: the base case is a volatile range around the mid-60s through year-end, with the odds below.**
 
 | Line, through Thu 2026-12-31 (19 sessions) | Odds | Anchor (rung 0) | Moved by | Basis |
 |---|---:|---:|---|---|
 | a close at or under $65 (−3.0%) | **50%** | 50.0% (volatility-matched 48.0%) | nothing: Q21's 3% outcome was descriptive, no lift in KRE | `collection/odds/RESULT_2026-12-03.txt` |
-| a close at or under $60 (−10.5%) | **10%** | 8.3% (7.0%) | Q21, rung 2, fragile: holdout odds ratio 3.94 ^ 0.125 = ×1.19 → 9.6% (CATO reproduced) | `collection/studies/2026-12-03_Q21/` |
+| a close at or under $60 (−10.5%) | **8%** | 8.3% (7.0%) | nothing since v3: Q27 found Q21's excess partly volatility and the rest just short of the bar (z 2.91), so by the mapping fixed before the run Q21 leaves the line | `collection/studies/2026-12-03_Q27/` |
 | a close back at or above $68.32 (+1.9%) | **65%** | 66.8% (61.9%) | nothing: Q10's reclaim count is descriptive, Q15 NO EDGE | same |
 
 **What KREW weighs most, and why:** KRE's own long record first (many cases, the right instrument); a question defined before its outcome next, at half its effect, because a desk that runs 26 questions in two days will find some by chance; a longer proxy history at a quarter; everything else (positioning, other desks' reads, published views) informs the regime and the unknowns but does not move a number until a test says it should.
 
 **Tested, no edge (weight 0):** a bounce after weak stretches (Q25: KRE moves more both ways); the record volume as a signal (Q23); the broken line as resistance (Q15); follow-through after the break (Q10, Q8).
 
-**Too few to say, or not detected (weight 0, watched):** credit widening on top of a weak stretch, the one candidate (Q26, bank stocks 1986–2005: 9 episodes, 44% against 32% with credit calm; KRE 2006–17, seen before the question: 88% against 60%; the same direction twice, never enough cases); funding stress as an early warning (Q24: 6 episodes since 2018); a crypto or fintech repricing inside KRE (Q22: not detected, not excluded).
+**Too few to say, inconclusive, or not detected (weight 0, watched):** Q21's 100-year drawdown effect beyond volatility (Q27: +7.6 points pooled, z 2.91, just under the bar; it may still be real); credit widening on top of a weak stretch, the one candidate (Q26, bank stocks 1986–2005: 9 episodes, 44% against 32% with credit calm; KRE 2006–17, seen before the question: 88% against 60%; the same direction twice, never enough cases); funding stress as an early warning (Q24: 6 episodes since 2018); a crypto or fintech repricing inside KRE (Q22: not detected, not excluded).
 
 ## 2. The evidence ladder (written before its first application)
 
@@ -67,6 +67,7 @@ REGINALD's read and `REG-T-01` (KRE under $60, UN-FIRED, $7.02 away at the 12/03
 | RC-03 | $68.32 is "now overhead" as resistance | 2026-12-03 | untested; Q15 found the line behaves like any level at that distance |
 | RC-04 | Under $60 by 12/31 about 12% | 2026-12-03, v2 | set by judgment; § 2's rule gives 10% |
 | RC-05 | Back at $68.32 by 12/31 about 60% | 2026-12-03, v2 | set by judgment below both anchors; § 2's rule gives 65% |
+| RC-08 | Under $60 by 12/31 about 10% (Q21 as a drawdown effect) | 20:42 ET 12/03, v3 | Q27: against volatility-matched days Q21's excess is +7.6 points pooled, z 2.91, under the bar of 3: not shown to be more than volatility |
 | RC-06 | "The 12/03 fall sorted by beta only" | 19:58 ET 12/03 | overstated: beta explains about 8% of the cross-section; the flags detected no extra effect, which is not exclusion (CATO KR-A3) |
 | RC-07 | Q24: "two of six STRESS episodes lower after 19 sessions"; MILD median +1.37% | 19:58 ET 12/03 | three of six were lower; and entry preceded the signal's publication: corrected timing gives 3 of 6 lower, MILD median +0.25% (CATO KR-A2) |
 
@@ -79,6 +80,7 @@ REGINALD's read and `REG-T-01` (KRE under $60, UN-FIRED, $7.02 away at the 12/03
 | v1.1 | 2026-12-03 17:56 ET | 50% / 12% / 60% | Q21 INFORMATIVE; raised by judgment, no written rule |
 | **v2** | 2026-12-03 18:53 ET | **50% / 10% / 65%** | § 2's rule applied: Q21 is a fragile rung-2 result (×1.19); the 60% had no test behind it |
 | v2, rule events (odds unchanged) | 2026-12-03 19:46–20:36 ET | 50% / 10% / 65% | research standard adopted (Q3 out, Q21 holds); Q23–Q26 weight 0; CATO audit corrections (RC-06, RC-07); exact Q21 odds ratio 3.94 |
+| **v3** | 2026-12-03 20:42 ET | **50% / 8% / 65%** | Q27 INCONCLUSIVE (z 2.91): Q21 leaves the under-$60 line by the mapping committed before the run (ecdf2d1b0e) |
 
 ## 7. Grading (how this file learns)
 

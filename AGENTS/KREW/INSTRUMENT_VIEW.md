@@ -2,13 +2,13 @@
 
 **View dated 2026-12-03 16:32 ET (`date`), rewritten after the 12/03 close: the change condition set 12/02 was met (a close under $68.32 with KRE lagging KBWB).** Prior view: `git log -p -- AGENTS/KREW/INSTRUMENT_VIEW.md`. Reasoning: `STATUS.md` § Current judgment.
 
-**Page line (UNSCORED, dated 2026-12-03):** KRE broke its $68.32 support on a fear shock, not rates. Odds through 12/31 (THESIS.md v2): a close under $65 50%, under $60 10%, back at or above $68.32 65%.
+**Page line (UNSCORED, dated 2026-12-03):** KRE broke its $68.32 support on a fear shock, not rates. Odds through 12/31 (THESIS.md v3): a close under $65 50%, under $60 8%, back at or above $68.32 65%.
 
-**What the evidence implies for KRE:** still no directional edge beyond the base rate, but the base rate moved down with the price. The 12/03 close was $67.02 (−2.09%; KBWB −1.64%, SPY +0.04%, 10Y about flat). No bank event (REGINALD); bitcoin −12% and the post-quantum alert (WALTER); 165 of 167 holdings fell. Record volume (47.4M, Yahoo) and puts (about 293k, provisional). Q8, Q10 and Q15 (days like this) showed no edge. One tilt down (Q3 failed the research standard Will adopted 12/03): **Q21**: over 100 years of US bank stocks, from 12–16% under the one-year high a further 10.5% fall within 19 sessions came about 3 times as often as on an ordinary day (1927–89: 9 of 54 against 5.2%; 1990–2026: 3 of 30 against 2.7%; KRE since 2007: 6 of 36 against 12.4%, not significant).
+**What the evidence implies for KRE:** still no directional edge beyond the base rate, but the base rate moved down with the price. The 12/03 close was $67.02 (−2.09%; KBWB −1.64%, SPY +0.04%, 10Y about flat). No bank event (REGINALD); bitcoin −12% and the post-quantum alert (WALTER); 165 of 167 holdings fell. Record volume (47.4M, Yahoo) and puts (about 293k, provisional). Q8, Q10 and Q15 (days like this) showed no edge. No tested tilt: Q21's 100-year drawdown effect (bank stocks 12–16% under their high fell a further 10.5% about 3 times as often) is partly volatility, and the rest falls just short of the bar (Q27, z 2.91).
 
 **Horizon:** through Thu 2026-12-31 (19 sessions).
 
-**Odds basis:** set by `THESIS.md` § 2's rule, not here. Anchor since 2012 (`collection/odds/base_odds.py`): 50.0%, 8.3%, 66.8% (volatility-matched 48.0, 7.0, 61.9); only Q21 moves a line (under $60, fragile proxy, ×1.19). On 12/02 the odds were 30% under $65 and 5% under $60.
+**Odds basis:** set by `THESIS.md` § 2's rule, not here. Anchor since 2012 (`collection/odds/base_odds.py`): 50.0%, 8.3%, 66.8% (volatility-matched 48.0, 7.0, 61.9); no test moves a line since v3 (Q27: Q21's excess not shown beyond volatility, z 2.91). On 12/02 the odds were 30% under $65 and 5% under $60.
 
 **Payrolls 12/04 (SET 6; corrected 17:08 ET after REGINALD's recount):** no reliable sign. On payroll days with a 10Y rise of 8 bp or more, KRE beat SPY on 6 of 7 in 2022–23 (median +1.37 pts) but only 4 of 9 since 2024 (median −0.32). The adverse case remains yields up with the S&P down (HENRY's rates-led break over about 5.10).
 

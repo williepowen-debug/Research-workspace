@@ -1,0 +1,6 @@
+episodes 84 (as Q21: 54 + 30)
+POOLED: hits 12, volatility-matched expected 5.64, excess +7.57 pts per episode, z +2.91; unconditional expected 3.61
+1927-1989: n 54, hits 9, expected 4.36 (rate 8.08%), excess +8.59 pts, z +2.45; median matched days 3771
+1990-2026: n 30, hits 3, expected 1.28 (rate 4.27%), excess +5.73 pts, z +1.59; median matched days 2498
+Q27 GRADED: INCONCLUSIVE
+1990-2026 observed 10.00% vs matched expected 4.27%: odds ratio 2.49

@@ -30,6 +30,7 @@
 | Q24 | funding stress (LIQUID's SOFR99−IORB +30 bp ×2) and KRE over 19 sessions | TOO FEW TO SAY (12/03; v2 19:58 ET with business-calendar month turns and entry on the publication day, CATO KR-A1/A2): 6 episodes, 4 of 6 a further 3% lower vs 56% base; 3 of 6 lower after 19 | `studies/2026-12-03_Q24/` |
 | Q25 | after a 5% KRE fall over 20 sessions with credit calm (Baa up under 20 bp), a 1.9% rise within 19 | TESTED, NO EDGE (12/03, 2006–17): v2 credit timing 77.8% vs 67.0%, z +1.53 (v1 75.0%, z +1.13); KRE moves more both ways after weak stretches | `studies/2026-12-03_Q25/` |
 | Q26 | weak bank stocks plus Baa spread up 20 bp+: a further 3% fall vs weak with credit calm (1986–2005) | TOO FEW TO SAY (12/03): v2 credit timing 9 episodes, 44.4% vs 31.6%, z +0.66, both halves positive (v1 33.3%, z +0.09) | `studies/2026-12-03_Q26/` |
+| Q27 | is Q21's drawdown effect more than volatility? | INCONCLUSIVE (12/03): +7.6 pts per episode beyond volatility-matched days, z 2.91 (bar 3); 1990–2026 +5.7, z 1.59; Q21 leaves the under-$60 line | `studies/2026-12-03_Q27/` |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
 
 **Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.
