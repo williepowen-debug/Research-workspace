@@ -64,7 +64,7 @@ SERIES = [
         "notes": "Forced selling regime",
     },
     {
-        "name": "Brent (BZF27 Jan)",
+        "name": "Brent (BZG27 Feb)",
         "source": "price",
         # NAMED CONTRACT, not BZ=F (2026-08-31, PROME): the continuous ticker's
         # change_pct spans two contracts at every roll — on 8/31 it printed
@@ -78,7 +78,10 @@ SERIES = [
         # RE-PINNED 2026-11-04 to Jan per DOCKET row 920, BRENT's word (brent-0a memo 1e7e88478):
         # BZZ26 expired 11/2 and BZF27 has governed since 10/30. Next switch BZG27 from 11/30;
         # re-derive from the vendor expireDate.
-        "id": "BZF27.NYM",
+        # RE-PINNED 2026-12-04 to Feb per DOCKET line 1449: BZF27 no longer answers at the vendor;
+        # BRENT's resolver (AGENTS/BRENT/scripts/brent_pin.py, vendor expireDate) names BZG27,
+        # last trade 2026-12-30, then BZH27. The next re-pin is DOCKET-carried (12/30).
+        "id": "BZG27.NYM",
         "agent": "HENRY",
         "tier": 1,
         "direction": "higher_worse",
