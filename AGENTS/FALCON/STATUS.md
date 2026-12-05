@@ -1,6 +1,6 @@
 # FALCON STATUS
 
-**Updated:** 2026-12-05 11:42 ET (`date`; PROME spawn prome-ba, IMMEDIATE card SIG-W-20261205-001 under class C8, Claude Code, Opus 5.5, desktop): **F-16 lost near Hormuz 12/04, cause UNKNOWN (KB-625); IRGC drone-boat capture CLAIM ONLY (KB-626); CENTCOM 12/03 sea-drone strike = FAL-09 confirmed day 3, best span 2 of 5 (KB-627); four UKMTO anchorage reports Fujairah and Dibba, not merged, VI-0125..0128, census 7 (KB-628); FAL-12 NOT ENGAGED; Ghawar night 7 = September-2019 duration marker MET (KB-633).** No mark, letter, kill, gate or score moves. Prior header (12/04): [archive](domain/sources/STATUS_archive_2026-12-05_1204-section-and-header.md).
+**Updated:** 2026-12-05 11:41 ET (`date`; PROME spawn prome-ba, IMMEDIATE card SIG-W-20261205-001 under class C8, Claude Code, Opus 5.5, desktop): **F-16 lost near Hormuz 12/04, cause UNKNOWN (KB-625); IRGC drone-boat capture CLAIM ONLY (KB-626); CENTCOM 12/03 sea-drone strike = FAL-09 confirmed day 3, best span 2 of 5 (KB-627); four UKMTO anchorage reports Fujairah and Dibba, not merged, VI-0125..0128, census 7 (KB-628); FAL-12 NOT ENGAGED; Ghawar night 7 = September-2019 duration marker MET (KB-633).** No mark, letter, kill, gate or score moves. Prior header (12/04): [archive](domain/sources/STATUS_archive_2026-12-05_1204-section-and-header.md).
 
 ## Current marks and authority
 
