@@ -1,0 +1,358 @@
+test_all_state_uniqueness_is_scoped_to_exact_desk_and_date (test_orch_log_closed_rows.ClosedRows.test_all_state_uniqueness_is_scoped_to_exact_desk_and_date) ... ok
+test_bad_structured_links_never_fall_back (test_orch_log_closed_rows.ClosedRows.test_bad_structured_links_never_fall_back) ... ok
+test_ce1_late_receipt_keeps_higher_numbered_reping (test_orch_log_closed_rows.ClosedRows.test_ce1_late_receipt_keeps_higher_numbered_reping) ... ok
+test_ce2_ambiguous_legacy_session_prose_keeps_both (test_orch_log_closed_rows.ClosedRows.test_ce2_ambiguous_legacy_session_prose_keeps_both) ... ok
+test_ce2_explicit_receipt_closes_only_session_a (test_orch_log_closed_rows.ClosedRows.test_ce2_explicit_receipt_closes_only_session_a) ... ok
+test_ce3_time_corrections_never_close (test_orch_log_closed_rows.ClosedRows.test_ce3_time_corrections_never_close) ... ok
+test_ce5_new_closeout_audit_keeps_spawn_and_audit_visible (test_orch_log_closed_rows.ClosedRows.test_ce5_new_closeout_audit_keeps_spawn_and_audit_visible) ... ok
+test_closeout_asks_pings_plans_and_substrings_close_nothing (test_orch_log_closed_rows.ClosedRows.test_closeout_asks_pings_plans_and_substrings_close_nothing) ... ok
+test_different_desk_strings_do_not_close (test_orch_log_closed_rows.ClosedRows.test_different_desk_strings_do_not_close) ... ok
+test_duplicate_structured_keys_remain_visible (test_orch_log_closed_rows.ClosedRows.test_duplicate_structured_keys_remain_visible) ... ok
+test_earlier_receipt_cannot_close_later_spawn (test_orch_log_closed_rows.ClosedRows.test_earlier_receipt_cannot_close_later_spawn) ... ok
+test_explicit_link_still_allows_overnight_completion (test_orch_log_closed_rows.ClosedRows.test_explicit_link_still_allows_overnight_completion) ... ok
+test_explicit_multi_target_event_does_not_hide_multiple_originals (test_orch_log_closed_rows.ClosedRows.test_explicit_multi_target_event_does_not_hide_multiple_originals) ... ok
+test_f12_date_gap_without_restart_keeps_original_visible (test_orch_log_closed_rows.ClosedRows.test_f12_date_gap_without_restart_keeps_original_visible) ... ok
+test_f1_different_dates_and_restart_cannot_hide_session_a (test_orch_log_closed_rows.ClosedRows.test_f1_different_dates_and_restart_cannot_hide_session_a) ... ok
+test_f1_same_day_restart_is_a_boundary_independently_of_date_guard (test_orch_log_closed_rows.ClosedRows.test_f1_same_day_restart_is_a_boundary_independently_of_date_guard) ... ok
+test_f1b_old_terry_ask_survives_future_high_numbered_receipt (test_orch_log_closed_rows.ClosedRows.test_f1b_old_terry_ask_survives_future_high_numbered_receipt) ... ok
+test_g1_pending_other_session_touch_before_live_candidate_blocks_pair (test_orch_log_closed_rows.ClosedRows.test_g1_pending_other_session_touch_before_live_candidate_blocks_pair) ... ok
+test_g1b_delivered_other_session_touch_before_live_candidate_blocks_pair (test_orch_log_closed_rows.ClosedRows.test_g1b_delivered_other_session_touch_before_live_candidate_blocks_pair) ... ok
+test_later_receipt_variants_and_close_summary (test_orch_log_closed_rows.ClosedRows.test_later_receipt_variants_and_close_summary) ... ok
+test_legacy_date_mismatch_never_closes_even_in_later_file_position (test_orch_log_closed_rows.ClosedRows.test_legacy_date_mismatch_never_closes_even_in_later_file_position) ... ok
+test_non_closing_touch_and_other_columns_do_not_close (test_orch_log_closed_rows.ClosedRows.test_non_closing_touch_and_other_columns_do_not_close) ... ok
+test_omission_line_splits_disjoint_explicit_and_legacy_counts (test_orch_log_closed_rows.ClosedRows.test_omission_line_splits_disjoint_explicit_and_legacy_counts) ... ok
+test_one_legacy_receipt_closes_one_unique_highest_lower_touch (test_orch_log_closed_rows.ClosedRows.test_one_legacy_receipt_closes_one_unique_highest_lower_touch) ... ok
+test_open_spawn_and_zero_disclosure (test_orch_log_closed_rows.ClosedRows.test_open_spawn_and_zero_disclosure) ... ok
+test_other_desk_and_close_summary_do_not_mark_numbering_restart (test_orch_log_closed_rows.ClosedRows.test_other_desk_and_close_summary_do_not_mark_numbering_restart) ... ok
+test_other_sections_metadata_order_and_input_preserved (test_orch_log_closed_rows.ClosedRows.test_other_sections_metadata_order_and_input_preserved) ... ok
+test_pending_awaiting_and_no_receipt_prefixes_never_close (test_orch_log_closed_rows.ClosedRows.test_pending_awaiting_and_no_receipt_prefixes_never_close) ... ok
+test_regeneration_leaves_ledger_bytes_unchanged (test_orch_log_closed_rows.ClosedRows.test_regeneration_leaves_ledger_bytes_unchanged) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmph_7_u7c4/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_reopened_spawn_stays_and_repeated_receipts_do_not_double_count (test_orch_log_closed_rows.ClosedRows.test_reopened_spawn_stays_and_repeated_receipts_do_not_double_count) ... ok
+test_restart_boundary_uses_all_intermediate_file_positions_not_dates (test_orch_log_closed_rows.ClosedRows.test_restart_boundary_uses_all_intermediate_file_positions_not_dates) ... ok
+test_row_cannot_close_itself (test_orch_log_closed_rows.ClosedRows.test_row_cannot_close_itself) ... ok
+test_unnumbered_close_requires_explicit_valid_resolution (test_orch_log_closed_rows.ClosedRows.test_unnumbered_close_requires_explicit_valid_resolution) ... ok
+test_valid_working_correction_reopens_original (test_orch_log_closed_rows.ClosedRows.test_valid_working_correction_reopens_original) ... ok
+test_boundary_and_future_rows_remain_detailed (test_orch_log_grouped_inflight.GroupedInflight.test_boundary_and_future_rows_remain_detailed) ... ok
+test_closed_rows_are_not_reintroduced_in_summary (test_orch_log_grouped_inflight.GroupedInflight.test_closed_rows_are_not_reintroduced_in_summary) ... ok
+test_detail_horizon_does_not_change_cadence_or_absence (test_orch_log_grouped_inflight.GroupedInflight.test_detail_horizon_does_not_change_cadence_or_absence) ... ok
+test_grouping_counts_touches_and_exact_identities (test_orch_log_grouped_inflight.GroupedInflight.test_grouping_counts_touches_and_exact_identities) ... ok
+test_many_old_rows_grow_counts_not_detail (test_orch_log_grouped_inflight.GroupedInflight.test_many_old_rows_grow_counts_not_detail) ... ok
+test_absent_resolves_with_open_same_session_launch_refused_with_the_fix (test_orch_log_resolves_L1410.ResolvesContract.test_absent_resolves_with_open_same_session_launch_refused_with_the_fix) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpiircaxke/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpiircaxke/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpiircaxke/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_broken_json_block_refused_but_not_json_convention_untouched (test_orch_log_resolves_L1410.ResolvesContract.test_broken_json_block_refused_but_not_json_convention_untouched) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpibggpagq/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpibggpagq/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpibggpagq/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:380: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpibggpagq/ledger.tsv'>
+  prefix = "" if (fh.tell() == 0 or open(path, "rb").read()[-1:] == b"\n") else "\n"
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_duplicate_close_summary_without_time_correction_is_not_keyed (test_orch_log_resolves_L1410.ResolvesContract.test_duplicate_close_summary_without_time_correction_is_not_keyed) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmppdffe9cq/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmppdffe9cq/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmppdffe9cq/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:380: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmppdffe9cq/ledger.tsv'>
+  prefix = "" if (fh.tell() == 0 or open(path, "rb").read()[-1:] == b"\n") else "\n"
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_duplicate_first_five_cells_refused (test_orch_log_resolves_L1410.ResolvesContract.test_duplicate_first_five_cells_refused) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6yezroe_/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6yezroe_/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6yezroe_/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_key_of_a_resolution_row_refused (test_orch_log_resolves_L1410.ResolvesContract.test_key_of_a_resolution_row_refused) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpx9px52c4/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpx9px52c4/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpx9px52c4/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_key_of_no_row_refused (test_orch_log_resolves_L1410.ResolvesContract.test_key_of_no_row_refused) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpbgnb76ms/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpbgnb76ms/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpbgnb76ms/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_later_correction_of_a_resolved_launch_appends (test_orch_log_resolves_L1410.ResolvesContract.test_later_correction_of_a_resolved_launch_appends) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpbc9xfpk_/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpbc9xfpk_/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpbc9xfpk_/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:380: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpbc9xfpk_/ledger.tsv'>
+  prefix = "" if (fh.tell() == 0 or open(path, "rb").read()[-1:] == b"\n") else "\n"
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_legacy_bad_rows_stay_and_unrelated_rows_append (test_orch_log_resolves_L1410.ResolvesContract.test_legacy_bad_rows_stay_and_unrelated_rows_append) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8dj07b5q/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8dj07b5q/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8dj07b5q/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:380: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp8dj07b5q/ledger.tsv'>
+  prefix = "" if (fh.tell() == 0 or open(path, "rb").read()[-1:] == b"\n") else "\n"
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_malformed_resolves_forms_refused (test_orch_log_resolves_L1410.ResolvesContract.test_malformed_resolves_forms_refused) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8k23qkqm/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8k23qkqm/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8k23qkqm/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_older_open_launch_of_another_session_does_not_block_a_single_row_record (test_orch_log_resolves_L1410.ResolvesContract.test_older_open_launch_of_another_session_does_not_block_a_single_row_record) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9dv1cmc1/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9dv1cmc1/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9dv1cmc1/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:380: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmp9dv1cmc1/ledger.tsv'>
+  prefix = "" if (fh.tell() == 0 or open(path, "rb").read()[-1:] == b"\n") else "\n"
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_one_key_list_appends_and_reader_closes_launch (test_orch_log_resolves_L1410.ResolvesContract.test_one_key_list_appends_and_reader_closes_launch) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpp70r16vv/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpp70r16vv/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpp70r16vv/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:380: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpp70r16vv/ledger.tsv'>
+  prefix = "" if (fh.tell() == 0 or open(path, "rb").read()[-1:] == b"\n") else "\n"
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_other_desk_key_refused (test_orch_log_resolves_L1410.ResolvesContract.test_other_desk_key_refused) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp2vygrs_t/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp2vygrs_t/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp2vygrs_t/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_other_owner_key_refused (test_orch_log_resolves_L1410.ResolvesContract.test_other_owner_key_refused) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9eap44xw/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9eap44xw/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9eap44xw/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_other_session_key_refused (test_orch_log_resolves_L1410.ResolvesContract.test_other_session_key_refused) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpoga09067/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpoga09067/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpoga09067/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_override_refused_when_not_needed_or_contradictory (test_orch_log_resolves_L1410.ResolvesContract.test_override_refused_when_not_needed_or_contradictory) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmphziky98b/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmphziky98b/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmphziky98b/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_receipt_the_reader_reads_unknown_refused (test_orch_log_resolves_L1410.ResolvesContract.test_receipt_the_reader_reads_unknown_refused) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpr_6m3br_/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpr_6m3br_/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpr_6m3br_/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_resolves_on_a_close_row_refused (test_orch_log_resolves_L1410.ResolvesContract.test_resolves_on_a_close_row_refused) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpx65bot9b/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpx65bot9b/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpx65bot9b/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_row_the_reader_cannot_read_refused_unless_the_ledger_already_fails_it (test_orch_log_resolves_L1410.ResolvesContract.test_row_the_reader_cannot_read_refused_unless_the_ledger_already_fails_it) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz1h4u1x2/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz1h4u1x2/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpz1h4u1x2/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:380: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpz1h4u1x2/ledger.tsv'>
+  prefix = "" if (fh.tell() == 0 or open(path, "rb").read()[-1:] == b"\n") else "\n"
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_rows_without_a_closeout_block_are_untouched (test_orch_log_resolves_L1410.ResolvesContract.test_rows_without_a_closeout_block_are_untouched) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpi8xnftr0/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpi8xnftr0/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpi8xnftr0/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:380: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpi8xnftr0/ledger.tsv'>
+  prefix = "" if (fh.tell() == 0 or open(path, "rb").read()[-1:] == b"\n") else "\n"
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_same_day_other_session_launch_needs_its_session_or_the_override (test_orch_log_resolves_L1410.ResolvesContract.test_same_day_other_session_launch_needs_its_session_or_the_override) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjaw9x8ng/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjaw9x8ng/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjaw9x8ng/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:380: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpjaw9x8ng/ledger.tsv'>
+  prefix = "" if (fh.tell() == 0 or open(path, "rb").read()[-1:] == b"\n") else "\n"
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_single_row_record_with_no_open_launch_still_appends (test_orch_log_resolves_L1410.ResolvesContract.test_single_row_record_with_no_open_launch_still_appends) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpt1036t3x/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpt1036t3x/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpt1036t3x/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:380: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpt1036t3x/ledger.tsv'>
+  prefix = "" if (fh.tell() == 0 or open(path, "rb").read()[-1:] == b"\n") else "\n"
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_tied_second_receipt_for_a_resolved_launch_is_refused (test_orch_log_resolves_L1410.ResolvesContract.test_tied_second_receipt_for_a_resolved_launch_is_refused) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpv8_5jn8y/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpv8_5jn8y/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpv8_5jn8y/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_two_key_list_closes_launch_and_ping (test_orch_log_resolves_L1410.ResolvesContract.test_two_key_list_closes_launch_and_ping) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpvf542ipp/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpvf542ipp/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:227: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpvf542ipp/ledger.tsv' mode='r' encoding='utf-8'>
+  text = open(path, encoding="utf-8").read()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:380: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpvf542ipp/ledger.tsv'>
+  prefix = "" if (fh.tell() == 0 or open(path, "rb").read()[-1:] == b"\n") else "\n"
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_two_processes_racing_tied_receipts_land_exactly_one (test_orch_log_resolves_L1410.ResolvesContract.test_two_processes_racing_tied_receipts_land_exactly_one) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp0zo7a4w1/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_ack_not_silently_accepted (test_orch_log_view_L736.ViewContract.test_ack_not_silently_accepted) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpc4ipz30y/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_ahead (test_orch_log_view_L736.ViewContract.test_ahead) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_0yu1_rs/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_0yu1_rs/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_bad_header (test_orch_log_view_L736.ViewContract.test_bad_header) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpj7to8t8m/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpj7to8t8m/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_equal_count (test_orch_log_view_L736.ViewContract.test_equal_count) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp22l8qvwf/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp22l8qvwf/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_invalid_ledger (test_orch_log_view_L736.ViewContract.test_invalid_ledger) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmprrkeg6y_/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_missing_baseline (test_orch_log_view_L736.ViewContract.test_missing_baseline) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpzbyb7_xa/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_rise_and_legitimate_ack_append (test_orch_log_view_L736.ViewContract.test_rise_and_legitimate_ack_append) ... /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:117: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpnrxm_gz8/ledger.tsv' mode='r' encoding='utf-8'>
+  lines = open(path, encoding="utf-8").read().split("\n")
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:177: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpnrxm_gz8/view.md' mode='r' encoding='utf-8'>
+  head = open(view_path, encoding="utf-8").read(4096)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py:380: ResourceWarning: unclosed file <_io.BufferedReader name='/tmp/tmpnrxm_gz8/ledger.tsv'>
+  prefix = "" if (fh.tell() == 0 or open(path, "rb").read()[-1:] == b"\n") else "\n"
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 70 tests in 0.489s
+
+OK
+rc 0

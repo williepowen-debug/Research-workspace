@@ -1,0 +1,51 @@
+writer under test: /tmp/claude-1000/s/800584145949/scratchpad/l1410/tree/scripts/orch_log.py sha256 905248ed31615c5889431b868ba6f464591062249756cc2398019cbf521ffe6c
+reader: /home/willi/Research-workspace/PROME/tools/orch_closeout.py sha256 c005cdbee0ab693ae024ca87f241c6a83ff0ef1fa231d7188ade273c6e1f9cd0
+1. check on the copy: rc 0, 3796 rows — ORCH-LOG ✓ ../../../tmp/tmphmaf9yk0/ORCH_LOG.tsv: 3796 data rows × 13 columns, typed cells int-or-EMPTY
+2. replay of closeout rows dated >= 2026-12-01: ACCEPT 273 · REFUSE 36
+   REFUSE 2026-12-01 coldreader/scratch-rotation-plan touch 2-RECEIPT: the reader rejects this resolution: resolution 8ad48e357021b29ab4aaf5080b019b48230c98e55822bce8d21658485fafd839: out-of-order or ambiguous tied correction for 0821d93d106397d77a2be6dfd5ec17eb61513a950a6574d143138fec9818b597; UNKNO
+   REFUSE 2026-12-01 coldreader/scratch-rotation-result touch 2-RECEIPT: the reader rejects this resolution: resolution 59d88ae296175eb22833105d0365ff213a7ebf537e1cad55fe2102d2aef5130b: out-of-order or ambiguous tied correction for ec2a2013c5c65bba563aa4f88fc10db8348e311dad9ae4e833efea951d682aa4; UNKNO
+   REFUSE 2026-12-01 CARL touch 2-CLOSEOUT-RECEIPT-EVENING: ASKED_RECEIPT row without `resolves` while the reader holds 1 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-01 MARCO touch 2-CLOSEOUT-RECEIPT-EVENING: ASKED_RECEIPT row without `resolves` while the reader holds 1 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-01 OSPREY touch 2-CLOSEOUT-RECEIPT-EVENING: ASKED_RECEIPT row without `resolves` while the reader holds 1 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-01 reader/osprey-l1320-read3 touch 2-RECEIPT: ALREADY_CLOSED row without `resolves` while the reader holds 1 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-01 coldreader/agentsmd-creed-trim touch 2-RECEIPT: ALREADY_CLOSED row without `resolves` while the reader holds 1 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-01 reader/otto-code touch 2-RECEIPT: ALREADY_CLOSED row without `resolves` while the reader holds 1 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-01 reader/otto-moves touch 2-RECEIPT: ALREADY_CLOSED row without `resolves` while the reader holds 1 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-01 reader/otto-charter touch 2-RECEIPT: ALREADY_CLOSED row without `resolves` while the reader holds 1 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-01 BRENT touch 4-CLOSEOUT-RECEIPT-EVENING: ASKED_RECEIPT row without `resolves` while the reader holds 1 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-01 reader/otto-29-dispositions touch 2-RECEIPT: ALREADY_CLOSED row without `resolves` while the reader holds 1 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-01 reader/session-banner touch 2-RECEIPT: ALREADY_CLOSED row without `resolves` while the reader holds 1 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-01 reader/session-banner touch 3-RECHECK-RECEIPT: ALREADY_CLOSED row without `resolves` while the reader holds 1 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-01 reader/otto-charter-read3 touch 2-RECEIPT: ALREADY_CLOSED row without `resolves` while the reader holds 1 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-01 reader/otto-b2-boot-shelf touch 2-RECEIPT: ALREADY_CLOSED row without `resolves` while the reader holds 1 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-01 reader/otto-b2-boot-shelf touch 4-RECHECK-RECEIPT: ALREADY_CLOSED row without `resolves` while the reader holds 2 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-01 reader/otto-b2-boot-shelf touch 6-FINAL-RECEIPT: ALREADY_CLOSED row without `resolves` while the reader holds 3 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+   REFUSE 2026-12-02 LIQUID touch 2-RECEIPT: `resolves` must be a non-empty list of distinct 64-hex touch keys of earlier launch rows, never a session id or a string. Offending value: resolves="liquid-2026-12-02-2f739602"
+   REFUSE 2026-12-02 TERRY touch 2-RECEIPT: `resolves` must be a non-empty list of distinct 64-hex touch keys of earlier launch rows, never a session id or a string. Offending value: resolves="terry-2026-12-02-2f739602"
+   REFUSE 2026-12-02 WATT touch 2-RECEIPT: `resolves` must be a non-empty list of distinct 64-hex touch keys of earlier launch rows, never a session id or a string. Offending value: resolves="watt-2026-12-02-2f739602"
+   REFUSE 2026-12-02 HANS touch 2-RECEIPT: `resolves` must be a non-empty list of distinct 64-hex touch keys of earlier launch rows, never a session id or a string. Offending value: resolves="hans-2026-12-02-2f739602"
+   REFUSE 2026-12-02 WALTER touch 2-CLOSED-BY-WILL: `resolves` must be a non-empty list of distinct 64-hex touch keys of earlier launch rows, never a session id or a string. Offending value: resolves="walter-2026-12-02-2f739602"
+   REFUSE 2026-12-02 reader/otto-break-rule touch 2-RECEIPT: `resolves` must be a non-empty list of distinct 64-hex touch keys of earlier launch rows, never a session id or a string. Offending value: resolves="reader-otto-break-rule-2f739602"
+   REFUSE 2026-12-02 reader/otto-break-rule touch 4-RECEIPT-2: `resolves` must be a non-empty list of distinct 64-hex touch keys of earlier launch rows, never a session id or a string. Offending value: resolves="reader2-otto-break-rule-2f739602"
+   REFUSE 2026-12-02 HAWK touch 2-RECEIPT: `resolves` must be a non-empty list of distinct 64-hex touch keys of earlier launch rows, never a session id or a string. Offending value: resolves="hawk-2026-12-02-2f739602"
+   REFUSE 2026-12-02 DEWEY touch 2-RECEIPT: `resolves` must be a non-empty list of distinct 64-hex touch keys of earlier launch rows, never a session id or a string. Offending value: resolves="dewey-2026-12-02am-2f739602"
+   REFUSE 2026-12-02 reader/dewey-loan-level touch 2-RECEIPT: `resolves` must be a non-empty list of distinct 64-hex touch keys of earlier launch rows, never a session id or a string. Offending value: resolves="reader-dewey-loan-level-2f739602"
+   REFUSE 2026-12-02 WALTER touch 2-RECEIPT: `resolves` must be a non-empty list of distinct 64-hex touch keys of earlier launch rows, never a session id or a string. Offending value: resolves="walter-2026-12-02am-2f739602"
+   REFUSE 2026-12-03 ORACLE touch 2-RECEIPT: the reader reads this ASKED_RECEIPT row as UNKNOWN (ASKED_RECEIPT: missing required evidence ('ask', 'receipt')), so it can close nothing
+   REFUSE 2026-12-03 REGINALD touch 2-RECEIPT: the reader reads this ASKED_RECEIPT row as UNKNOWN (ASKED_RECEIPT: missing required evidence ('ask', 'receipt')), so it can close nothing
+   REFUSE 2026-12-03 CREED touch 2-RECEIPT: the reader reads this ASKED_RECEIPT row as UNKNOWN (ASKED_RECEIPT: missing required evidence ('ask', 'receipt')), so it can close nothing
+   REFUSE 2026-12-03 TERRY touch 2-RECEIPT: the reader reads this ASKED_RECEIPT row as UNKNOWN (ASKED_RECEIPT: missing required evidence ('ask', 'receipt')), so it can close nothing
+   REFUSE 2026-12-03 VULCAN touch 2-RECEIPT: the reader reads this ASKED_RECEIPT row as UNKNOWN (ASKED_RECEIPT: missing required evidence ('ask', 'receipt')), so it can close nothing
+   REFUSE 2026-12-03 LIQUID touch 2-RECEIPT: the reader reads this ASKED_RECEIPT row as UNKNOWN (ASKED_RECEIPT: missing required evidence ('ask', 'receipt')), so it can close nothing
+   REFUSE 2026-12-04 ARGUS touch 3-RECHECK: the reader rejects this resolution: resolution 4f829e64cf4f099f75a428e466a544d7caa4dcf6431ead52e5710be6b72a82cb: out-of-order or ambiguous tied correction for ccb353a6b4062a3ae899571ab9dec7747971bce56465c14567879edb56ce7011; UNKNO
+3. launch rc 0 · receipt without resolves rc 2 (refusal carried key: True) · receipt with that key rc 0 · reader state of the launch: ASKED_RECEIPT
+   refusal text:
+   ORCH-LOG ✗ rc 2 — new row refused (DOCKET L1410): ASKED_RECEIPT row without `resolves` while the reader holds 1 open launch(es) of the same session: they would read as still working. Offending value: resolves absent
+     open launch keys for desk 'L1410-CHECK', owner PROME, session_id 'l1410-production-check' (the reader's ASKED_WORKING rows):
+         2026-12-04 touch 1-SPAWN 632bcc34c2795588bc0b1441296bc9d00d2feb169945e6d359cbed3eb74dc4c5
+       pass instead, inside closeout_v1: "resolves": ["632bcc34c2795588bc0b1441296bc9d00d2feb169945e6d359cbed3eb74dc4c5"]
+       the reader lists the same keys: python3 PROME/tools/orch_closeout.py --date 2026-12-04
+     nothing written
+live ledger bytes unchanged: True
+L1410 PRODUCTION CHECK PASS
+rc 0
