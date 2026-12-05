@@ -49,3 +49,15 @@ QUB-01 resolves 2027-01-15. Before that, re-read the view after the 12/03–12/0
 - **CHECKS:** routine.py stopped at as-of 12/02 by design (Yahoo ^VXN 12/03 bar missing at 16:56 ET); markings graded with its own functions on the settled QQQ bar; selftest 9 of 9 PASS; the new check fails on the old code. Prices live (QQQ 672.16 settled). OCC 12/03 volume not pulled (weekly refresh ran 12/02). Closeout: orphan check (none of QUBE's), consumer check (flip 662-663 → 663-666: no consumer), claim check clean, corrections rc 0, read cap rc 0 (READS undeclared); ^VXN still missing at 17:08 ET.
 - **DELIVERY:** PROME packets `PROME/inbox/2026-12-03_from-QUBE_close-routine-1203.md` (levels-page inputs named; 9d0b67ac17) and `PROME/inbox/2026-12-03_from-QUBE_closeout-evening.md`.
 - **OPEN:** ^VXN 12/03 close UNCONFIRMED (equals 12/02 to six decimals; REL-QUB-030; check FRED VXNCLS); participation rows not refreshed 12/03; 12/04: payroll obs 1 after 16:15 ET, OCC OI post before the open (OI change); 12/07 bar check (23x5); READS.tsv rows (PROME); 4A grades 12/11 and 12/22; QUB-01 resolves 2027-01-15.
+
+## Moved 2026-12-04 22:08 EST (read-cap rotation to make room for the Q19 stack table; lines as they stood in STATUS.md § SET 4 at 9fbc24319e), verbatim
+
+- **4B calendar:** 1 of 38 survives correction, by one draw, 1999–2003 only. No usable effect. December base rate for QUB-01's line 77–78% (beside, not a revision).
+- **4D liquidity:** $40.25B a day; spread under 0.5 bp; premium/discount within ±5 bp on 90% of days.
+- **4E earnings:** only Broadcom 12/10, Costco 12/11, Micron 12/18 (8.85%) before 1/15; 1/28 heaviest (14.23%, vendor).
+- **4F volatility:** RV21 47.1% (98th pctile since 2004); overnight 51% of variance (34% normal); implied about 24–26%.
+- **4G sisters:** QQEW vs QQQE disagree (above); cap vs equal at troughs NO EDGE; TQQQ −2.6% in a year QQQ made +8.5%.
+- **4C holders:** 13F filers report 37.0% of QQQ's shares at 9/30 (KRE: 2.06x); top 20 18.15%, led by dealer and platform books; 281 filers with options lines.
+- **4I:** `FACT_SHEET.md`, QQQ in two minutes.
+- **4H intraday:** overnight-only $1 → $37 since 1999, session-only → $0.42; vendor daily open/close = official auction prints (inference), baseline saved for the 12/07 re-check.
+- **This morning, pre-open:** options OI +321,618 on 12/02 (Dec-31 715C +34,256; OBS-QUB-035); positioning run 2: flip 662–663, POSITIVE, call wall 670, put wall 650 (OBS-QUB-036). QQQ pre-market 663.93 at 09:14 ET.

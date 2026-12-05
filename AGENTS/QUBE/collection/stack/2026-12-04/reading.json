@@ -1,0 +1,56 @@
+{
+ "asof": "2026-12-04",
+ "qqq_close": 654.41,
+ "depth_vs_252_high": -0.1385,
+ "price": {
+  "family": "DOWN",
+  "trend": "DOWN",
+  "close": 654.41,
+  "sma200": 685.23,
+  "sma50": 698.3,
+  "sma50_10ago": 713.09,
+  "leadership": "DOWN",
+  "smh_qqq_vs_50d": -0.1003,
+  "smh_qqq_20d": -0.0266,
+  "flows": "NEUTRAL",
+  "vol_down_over_up_20d": 1.123
+ },
+ "positioning_vol": {
+  "family": "NEUTRAL",
+  "gamma": "NEGATIVE",
+  "gamma_src": "AGENTS/QUBE/collection/positioning/2026-12-04_close/README.md",
+  "vix_asof": "2026-12-04",
+  "vix": 21.67,
+  "vix3m": 22.54,
+  "vix3m_over_vix": 1.04
+ },
+ "credit": {
+  "family": "NEUTRAL",
+  "hy_oas_bp": 348.0,
+  "hy_asof": "2026-12-03",
+  "hy_10obs_change_bp": -4.0,
+  "hy_10obs_ago": "2026-11-19",
+  "ten_year": 5.08,
+  "ten_asof": "2026-12-03"
+ },
+ "events": {
+  "family": "DOWN",
+  "src": "VULCAN KB-VULCAN-535, 2026-12-04 16:53 ET: Nvidia NT 10-Q names a board investigation of its CEO and control weaknesses; graded governance-led, adverse (as cited in INSTRUMENT_VIEW.md 12/04)"
+ },
+ "votes": {
+  "PRICE": "DOWN",
+  "POSITIONING_VOL": "NEUTRAL",
+  "CREDIT": "NEUTRAL",
+  "EVENTS": "DOWN"
+ },
+ "stack": "2 of 4 DOWN",
+ "state": "NONE",
+ "fire": false,
+ "baseline": {
+  "bucket": "10-15",
+  "n_days": 896,
+  "share_down": 0.333,
+  "share_up": 0.667,
+  "median_21d": 0.0252
+ }
+}
