@@ -1,13 +1,13 @@
 {
   "SIG-W-20260619-008": {
     "status": "reviewed",
-    "reviewed_on": "2026-11-17",
+    "reviewed_on": "2026-12-05",
     "review_due": "2027-05-17",
     "source": "BOARD/SIG-W-20260619-008-south-florida-distress-deep-research-bank-transmission-assessment.md",
     "companion": "AGENTS/WALTER/reading/SIG-W-20260619-008.md",
-    "review": "AGENTS/WALTER/research/2026-11-17_laptop-reboot/companion-review-SIG-W-20260619-008.md",
-    "source_sha256": "17e64d21e944e628139719841335f18e059bb3d1c652a7d93b3998d90274ddd9",
+    "review": "AGENTS/WALTER/research/2026-12-05_walter-boot/companion-review-SIG-W-20260619-008.md",
+    "source_sha256": "ad00d90c004232d9d2e85bd202747afcab721131658ff7ffbff193c149e8554d",
     "companion_sha256": "5d0b19d81e41aaa5e99672cdc95c4e747e91732a394b09b5713dcf5e7ed30d2d",
-    "review_sha256": "46f2cb4bb6c4ec675b6b3c399e2c01d667498d1d47d2cc6d38816308e39a9886"
+    "review_sha256": "6070451db94ed2addcaad72e6b16bbdf4362ef5941e1211f8d44584647d2e9b0"
   }
 }
