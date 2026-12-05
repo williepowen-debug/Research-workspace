@@ -1,0 +1,112 @@
+--- a/scripts/read_cap_check.py
++++ b/scripts/read_cap_check.py
+@@ -59,6 +59,7 @@
+     python3 "$(git rev-parse --show-toplevel)/scripts/read_cap_check.py" --fleet
+     python3 "$(git rev-parse --show-toplevel)/scripts/read_cap_check.py" FILE [FILE ...]
+ """
++import datetime
+ import glob
+ import importlib.util
+ import os
+@@ -485,6 +486,71 @@
+         return members, [], problems
+ 
+ 
++EXCLUDED_MEMBER_RE = re.compile(r"MEMBER EXCLUDED (\d{4}-\d{2}-\d{2}) \[([^\]\s]+)\]")
++
++
++def excluded_members(row, members, base_root, all_members=None):
++    """WQ-850 A (Will 2026-12-05): a reader's explicit MEMBER EXCLUDED declaration on its own CLASS row.
++
++    A cap-bearing CLASS row is measured per member because the tool cannot know which members the
++    reader's rule selects. Where the reader attests that one named member can no longer be selected,
++    the row may carry `MEMBER EXCLUDED YYYY-MM-DD [repo-relative path]` and that member leaves THIS
++    row's measurement. It stays printed on every run, with its size. Fail closed: every occurrence
++    of the token must parse with a real date and a normalised repo-relative path; the path must be
++    a current member of this row; the member must grade over the budget (an exclusion is never a
++    way to silence a rotation notice) and under the physical cap (a file one read would truncate
++    needs a real remedy, not a declaration), by the same boundaries grade() uses; a desk charter is
++    graded at its own ceiling and cannot be excluded. Any failure retains every member this row
++    was measuring and is a manifest DEFECT. Another row that declares the same file still measures
++    it. Not covered: the owner-directed notice (rule 15) still lists a file its reader excluded.
++    """
++    notes = row.get("notes") or ""
++    if "MEMBER EXCLUDED" not in notes:
++        return members, [], []
++    try:
++        entries = EXCLUDED_MEMBER_RE.findall(notes)
++        if not entries or len(entries) != notes.count("MEMBER EXCLUDED"):
++            raise ValueError("every `MEMBER EXCLUDED` must read `MEMBER EXCLUDED YYYY-MM-DD "
++                             f"[repo-relative path]`; {notes.count('MEMBER EXCLUDED')} occurrence(s), "
++                             f"{len(entries)} well-formed")
++        accepted, visible = set(), []
++        for day, rel in entries:                    # every occurrence is checked BEFORE duplicates fold
++            try:
++                datetime.date.fromisoformat(day)
++            except ValueError:
++                raise ValueError(f"`{day}` is not a calendar date")
++            if os.path.isabs(rel) or rel != os.path.normpath(rel).replace(os.sep, "/"):
++                raise ValueError(f"`{rel}` is not a normalised repo-relative path")
++        for day, rel in dict((rel, (day, rel)) for day, rel in entries).values():
++            full = os.path.normpath(os.path.join(base_root, rel))
++            if full not in members:
++                if all_members is not None and full in all_members:
++                    raise ValueError(f"`{rel}` is already handled by a MEMBER EXCEPTION on this row; "
++                                     "keep one of the two declarations")
++                raise ValueError(f"`{rel}` is not a current member of this CLASS row")
++            if re.fullmatch(r"AGENTS/[^/]+/CLAUDE\.md", rel):
++                raise ValueError(f"`{rel}` is a desk charter, graded at its own ceiling; it cannot be excluded")
++            size = os.path.getsize(full)
++            if size < BUDGET_BYTES:
++                raise ValueError(f"`{rel}` is {size:,} B, under the {BUDGET_BYTES:,} B budget; "
++                                 "the exclusion is not needed and must be removed")
++            if size >= CAP_BYTES:
++                raise ValueError(f"`{rel}` is {size:,} B, at or over the {CAP_BYTES:,} B cap; a declaration "
++                                 "cannot cover a file that one read would truncate")
++            accepted.add(full)
++            visible.append((rel,
++                            f"EXCLUDED from the measurement of CLASS row `{row.get('path')}` by its reader's "
++                            f"declaration of {day} (that row's rule no longer selects it); "
++                            f"{size / BUDGET_BYTES:.0%} of budget, under the cap; any other row that "
++                            "declares this file still measures it",
++                            row.get("source_boot_step") or "READS.tsv"))
++        return [m for m in members if m not in accepted], visible, []
++    except (OSError, ValueError) as exc:
++        return members, [], [(P_DEFECT, f"CLASS row `{row.get('path')}` MEMBER EXCLUDED invalid: {exc}; "
++                              "every member this row was measuring is retained; the reader corrects or "
++                              "removes the entry")]
++
++
+ def declared_reads(name, path=None, root=None):
+     """(cap_bearing, visible, problems, attested, note) from the manifest.
+     THREE return states, and a caller MUST distinguish them (cold read F1, 2026-09-12 — this
+@@ -584,6 +650,10 @@
+                                                      if attested else (members, [], []))
+                 visible.extend(replacements)
+                 problems.extend(defects)
++                if attested:
++                    effective, excluded, defects = excluded_members(r, effective, base_root, members)
++                    visible.extend(excluded)
++                    problems.extend(defects)
+                 for f in effective:
+                     cap_bearing.setdefault(f, (mode, src, pth))   # a single-file row for the same
+                 class_rows.append((pth, mode, src, members, None))  # path wins (it overwrites below)
+@@ -1102,7 +1172,7 @@
+                   f"(rule 16 ruling 2026-09-24): {len(mrows)} member(s) measured, {nb_c} over budget, "
+                   f"{nc_c} over the CAP"
+                   + (f", largest {big[2]:,} B ({big[3]:.0%} of budget)" if big else "")
+-                  + (f"; {shadowed} member(s) graded through another row or validated reading copy; see declarations" if shadowed else "")
++                  + (f"; {shadowed} member(s) graded through another row or validated reading copy, or declared excluded; see declarations" if shadowed else "")
+                   + f"  ({csrc})")
+             hot = sorted((r for r in mrows if r[2] >= STOP_B), key=lambda r: -r[2])
+             for r in hot:
+@@ -1120,7 +1190,8 @@
+             # Printed so nobody later "discovers" one as a breach (manifest header, NOT CAP-BEARING).
+             sz = os.path.join(ROOT, pth)
+             bs = f"{os.path.getsize(sz):,} B" if os.path.isfile(sz) else "—"
+-            print(f"  ◦ {pth:<34}{bs:>9}  declared `{mode}` — not cap-bearing, not counted  ({src})")
++            tail = "" if mode.startswith("EXCLUDED from the measurement") else " — not cap-bearing, not counted"
++            print(f"  ◦ {pth:<34}{bs:>9}  declared `{mode}`{tail}  ({src})")
+         for sev, pr in problems or []:
+             print(f"  {'⛔' if sev == P_DEFECT else 'ℹ️ ADVISORY:'} {pr}")
+         if rc:

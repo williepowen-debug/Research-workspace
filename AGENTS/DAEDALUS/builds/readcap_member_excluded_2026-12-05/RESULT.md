@@ -1,0 +1,70 @@
+# Read-cap check: a reader's declared MEMBER EXCLUDED on its own class row
+
+**Written:** 2026-12-05 13:19 ET (`date`), DAEDALUS (session daedalus-0c). **State: PACKAGE, NOT INSTALLED.** The live `scripts/read_cap_check.py` is unchanged (sha256 ccb34f1da98b2992…). Install waits on Will's word (a behaviour change to a shared closeout check; asked in the DAEDALUS window 13:09 ET, no answer at the time of writing).
+
+## Why
+
+WALTER's packet `inbox/2026-12-05_from-WALTER_read-cap-member-exception-blocks-a-ruled-retirement.md` (0a0b71d934). Will ruled WILL_QUEUE row 850 option A at 13:01 ET in WALTER's window (verified at `PROME/WILL_QUEUE.md` line 75, PROME b1f1f3af2e): the warning goes on the June Florida card by WALTER's correction form, the summary copy is archived, the boot step and its checker retire. `scripts/read_cap_check.py` lines 455 to 457 import that checker, `AGENTS/WALTER/tools/signal_read_check.py`, to validate the MEMBER EXCEPTION on REGINALD's `BOARD/SIG-W-*.md` class row (`PROME/registry/READS.tsv` rows 498 and 499). Archive the checker and REGINALD's read-cap check fails for good, so WALTER holds the archive. A shared root script importing one desk's local tool is the hidden dependency. The same coupling fired once already today: WALTER's correction banner changed the card's bytes and REGINALD's check read rc 1 until the summary copy was re-reviewed and re-bound (WALTER 02cce37a99, PROME 89dd192559).
+
+## The facts the design rests on
+
+| Fact | Value | Basis |
+|---|---|---|
+| BOARD cards over the 32,550 B budget | 1 of 2,608: `BOARD/SIG-W-20260619-008-south-florida-distress-deep-research-bank-transmission-assessment.md`, 40,323 B with today's banner | `wc -c`, 12/05 13:18 ET; next largest 27,747 B |
+| Is it over the physical cap | No: 40,323 B against 54,250 B. One read returns it whole | script constants |
+| Does REGINALD's rule select it again | Step 9b selects "new `BOARD/SIG-W-*.md` since last BOARD_LOG row" (`AGENTS/REGINALD/CLAUDE.md:46`); REGINALD wrote on 11/17 that the card was dispositioned 6/19 and "never re-enters my step-9b selection" | REGINALD's packet in `AGENTS/WALTER/inbox/processed/2026-11-17_…review-lapsed.md` line 7 |
+| ⚠️ What could send a reader back to it | WALTER carded a CORRECTION to this card today (`BOARD/SIG-W-20261205-005-CORRECTION-…`). A reader handling that correction may open the original. If it does, the read is over budget and under the cap: whole, no truncation, with the warning banner on the card | BOARD listing 12/05; row 850 ruling text |
+
+## What the patch does (112-line diff, `read_cap_check.patch`; applies cleanly to the live script)
+
+One new function, `excluded_members`, four lines at its call site, one import (`datetime`), and two printed-line changes. A reader may write in the notes cell of its own cap-bearing class row:
+
+`MEMBER EXCLUDED YYYY-MM-DD [repo-relative path]`
+
+That member leaves that row's measurement and is printed on every run with its size. It fails closed. Any of these keeps every member the row was measuring and raises a manifest DEFECT (rc 1):
+
+| Refusal | Why |
+|---|---|
+| Any occurrence of the token is not well-formed, the date is not a calendar date, or the path is absolute or not normalised | one bad entry voids the row's declaration; a bad entry beside a good one is not ignored |
+| The path is not a current member of the row | a stale entry is loud |
+| The member is under the budget, by the same edge `grade()` uses (32,550 B is over, 32,549 B is under) | an exclusion cannot silence a rotation notice |
+| The member is at or over the cap (54,250 B is over, 54,249 B is under) | a file one read would truncate needs a real remedy |
+| The member is a desk charter `AGENTS/<NAME>/CLAUDE.md` | charters grade at their own 50,000 B ceiling |
+| The desk's manifest is not attested | the exclusion rests on the reader's own word |
+
+Another row that declares the same file still measures it. The older MEMBER EXCEPTION code is untouched and goes dormant once row 498 drops that token.
+
+## Checks run by the author (final copy: the live script at sha256 ccb34f1da98b2992… with `read_cap_check.patch` applied gives sha256 8b0b1228b8efe18f…; the 163 KB copy is not kept in the package)
+
+| Check | Result |
+|---|---|
+| New tests, `test_read_cap_excluded_members.py` | 19 of 19 pass; 14 of the first 17 fail on the unpatched live script (the 3 that pass there are negative cases) |
+| Guard falsified: 16 deliberate breaks of the new code | 16 of 16 caught (15 in one run, the sixteenth re-keyed and run alone) |
+| Existing companion tests against the patched script | 9 of 9 pass |
+| Script `--selftest`, patched | 143 of 143 legs, same as live |
+| Live manifest, patched against live | REGINALD rc 0 both, one line differs (the reworded phrase); WALTER rc 0 both, one line differs (the script's own byte size); DAEDALUS and PROME identical; fleet result line identical |
+| Clean case: current manifest with row 498 as in `row498_suggested_notes.txt`, row 499 removed | rc 0; 2,607 members measured, 0 over budget; the June card printed as EXCLUDED at 40,323 B; WALTER's checker never loaded |
+| Capable case: same, exclusion entry removed | rc 1; over_budget=1; the June card printed over budget |
+| Stale case: exclusion naming a 27,747 B member | rc 1; manifest_defects=1; "under the 32,550 B budget; the exclusion is not needed and must be removed" |
+
+## Independent read (Opus, fresh context, own counterexamples; two passes)
+
+| Pass | Result | Disposition |
+|---|---|---|
+| 1, whole patch, about 40 fixture cases | 1 BLOCKING: a member of exactly 54,250 B was accepted (`>` where `grade()` uses `>=`). 6 NON-BLOCKING: budget edge off by one; desk charters checked at the wrong limit; absolute path, unchecked date and a malformed second entry accepted; misleading printed tail; wrong message when a MEMBER EXCEPTION already took the file; owner notice still lists an excluded file. Also: 4 of my 11 tests passed on the unpatched script, and the boundary tests missed both exact edges | All fixed except the two limits below; tests rewritten to the exact edges and to an end-to-end run |
+| 2, the fix diff only | All five fixes CONFIRMED by the reader's own runs; nothing blocking. 2 NON-BLOCKING: a bad date hidden behind a later good duplicate; the printed tail "not cap-bearing, not counted" still appended | Both fixed, each with a test and a deliberate break that the test catches. ⚠️ These last two fixes were NOT sent back for a third read (bounded follow-up, Will 11/1) |
+
+## Install order (four owners; nothing here is done)
+
+1. **DAEDALUS**, on Will's word: apply the patch to `scripts/read_cap_check.py`; add the test file to `AGENTS/DAEDALUS/scripts/`; update the `CHECKS.tsv` row. REGINALD's check stays green through this step because the old exception still validates.
+2. **PROME** (registrar of `PROME/registry/READS.tsv`): replaces row 498's MEMBER EXCEPTION text with the MEMBER EXCLUDED entry and deletes row 499, on REGINALD's attestation. REGINALD's 11/17 statement is on file; whether that suffices or REGINALD restates first is the registrar's call. DAEDALUS recommends: register on the 11/17 statement, and REGINALD confirms or withdraws at the session that handles correction card 20261205-005. Must not precede step 1: the unpatched script ignores the new token and reads the card over budget (rc 1).
+3. **WALTER** archives the checker, bindings and companion. Must not precede step 2.
+4. **DAEDALUS** removes the dormant MEMBER EXCEPTION code and `test_read_cap_companions.py` (its tests load WALTER's production checker and fail once it is archived) in one follow-up commit, in the same hour as step 3.
+
+## Limits
+
+- The exclusion rests on a reader's attestation, like every other row in the manifest. The script cannot test whether a reader opens the file.
+- The `READ-CAP-RESULT` line gets no key for exclusions (twelve scripts parse it). The manifest row and the printed declaration line are the record.
+- The owner-directed notice still lists a file its reader excluded. Not in play for the June card (owner_notices=0 for REGINALD and for WALTER under the proposed manifest, run 13:20 ET); named in the function's docstring.
+- Not tested: Windows path separators; a file changing size between the glob and the size check.
+- No rule sentence is added to `BLUEPRINTS/READ_CAP.md`; the function's docstring is the home, as it was for the exception it replaces.
