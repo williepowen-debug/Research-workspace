@@ -24,6 +24,9 @@
 - [2026-12-03] **Three own catches in one evening, one shape: a quick sentence added an interpretive claim the evidence did not carry.** (1) The ORACLE note said the independence assumption 'overstates HOT' (withdrawn: direction not established for an OR-defined class). (2) A doorbell to WALTER said a close under $67 'would not break' Zaccardi's support, when the snippet named $67 as his trigger (withdrawn by a board_log correction row). (3) I relayed that snippet-only level to Will before DEWEY found it in no readable source. Before sending a peer message or a note, re-read each 'so/therefore' clause against the source text, and do not restate a snippet-only figure even as 'not adopted'.
 - [2026-12-03] **A vendor daily bar read at 16:10 ET is provisional.** KRE showed $66.99 at 16:10 and $67.02 at 17:40 (the closing-auction print settled); the 1.99 distance had already gone to PROME. Record close-graded lines from a re-pull after about 17:30 ET, or label the 16:10 figure provisional.
 
+- [2026-12-04] **A pathspec commit on the shared index can still carry another desk's staged files.** 2b43682c45 (`git add -- <packet> && git commit -F <msg> -- <packet>`) committed ten PROME files and not my packet; PROME had staged them seconds earlier and the next command hit an index.lock (mechanism INFERRED: concurrent index write). Check `git diff --cached --name-only` immediately before and `git show --stat HEAD` immediately after every commit when another session is live; never amend, report the commit to its owner.
+- [2026-12-04] **A close cell that grades only the legs I expected to move can miss the leg that did.** The 12/04 cells keyed 10Y and RSP; the S&P fell 1.47% on AI names with both legs quiet (cell C), so the 35 repair odds went stale with no rule to move them. Next pre-registration: include the index level's distance to each bucket line as a graded leg, or say why not.
+
 ## Findings
 
 - [2026-04-17] When oil shocks reverse on unilateral headlines, regional-bank beta (KRE, APO) gives back most of the AM rally by close — conviction bid is small vs beta bid.
@@ -60,17 +63,15 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-03 Thursday (session henry-82 [6ed35f]; desktop, Claude Code, Opus 5.5, launched from AGENTS/HENRY; boot 13:50 ET on Will's prompt, closeout 00:1x ET 12/04 on Will's word)
+### CHANGES SINCE — 2026-12-04 Friday evening (session henry-579b; laptop WilliePOwen, Claude Code, Opus 5.5; PROME wake on D:L1227, 19:14 ET; closeout on PROME's ask)
 
-- **Boot:** 12/02 confirmed at the publishers (VIX settle 18.38, FRED S&P 7,401.26, HY 348); WALTER lane 8 → 0; corrections 3 NO-OP; general inbox drained (ADP row added to ECON_CALENDAR, next date UNVERIFIED).
-- **PROME items (Will 14:14, 15:15, 16:09 ET):** `registry/KRE_BANDS.tsv` (levels only, STATUS stays canonical); VULCAN who-pays answered from SEC XBRL (`research/2026-12-03_who-pays-fcf/ttm.py`; AMZN capex tag is PaymentsToAcquireProductiveAssets); payroll cells frozen 15:20 ET (`research/2026-12-04_payrolls/PREREG.md`) with ORACLE's venue read as a dated note beside them, cells unchanged; 12/03 close read (no break, view 50 / 5 / 10 / 35 unchanged).
-- **WALTER 026–029, 031 (DEWEY KRE Tracks A–D):** no tested edge in any KRE habit; DPST close push sized (KB ML-HEN-290); Zaccardi $67 / $55 UNCONFIRMED, never adopted (COR-20261203-04 NO-OP). KRE 12/03 close corrected to $67.02.
-- **Git:** `git pull --rebase` was refused at 16:29 on KREW and REGINALD dirty files (left alone); by closeout origin already held my commits (another desk's push).
+- **Desktop did not launch HENRY on 12/04;** payrolls and the close graded after 19:15 ET from publisher reads. Payrolls −6K ⇒ COLD ⇒ HEN-63 re-marked 0.70 → 0.55 (0.70 scored; venues went to 96 on the hike, recorded). Close cell C (10Y par 5.01, RSP −0.07%) ⇒ graded view 50/5/10/35; DISCRETIONARY 70/5/10/15 (repair needs +2.10% by 12/9).
+- **HEN-65:** 8 of 9 FRED sessions above 6,700; FRED 12/04 cell pending; grading date moved to 12/07 (letter unchanged). Red line and broadening marker not fired 12/03; marker leg 1 met 12/04, leg 2 (FRED HY 12/04) pending.
+- **Nvidia NT 10-Q read at EDGAR:** no reported number changes; Taiwan shipments review and related-party controls are the accounting exposure; REQ-002 threads wait for the 10-Q by 12/9.
+- **STATUS rotated** verbatim (ROT-12/04 to -12/04d) to 70% of the read budget. Inbox 3 + WALTER 9 drained. Packets: PROME, TERRY. Git: see Feedback 12/04 (2b43682c45 holds PROME's files; packet in b3be86e4eb).
 
 ### NEXT SESSION
 
-1. **Fri 12/4 08:30 ET payrolls:** read BLS API (CES0000000001, CES0500000003, LNS14000000; `api.bls.gov/publicAPI/v1/...?latest=true` works when bls.gov 403s); grade the class by frozen PREREG §1 only; re-mark HEN-63 in Outcome_Notes (keep 0.70). ORACLE's dated note says venues lean HOT; it changes no cell.
-2. **12/4 close:** close cell (Treasury par 10Y ≥ 5.12 CLEAR / ≤ 5.11; RSP vs 219.94 at ±0.50%); HEN-65 resolves (NO unless the S&P falls 9.53% in a session). A close under 7,000 goes to the 12/02 grading order. Re-pull closes after about 17:30 ET before recording.
-3. **12/4 AM:** FRED HY and SP500 12/03; VIX 12/03 settle (vendor 18.59).
-4. **STATUS is 31.4 KB of the 32,550 B cap (rotation due):** rotate § THU 12/03 BOOT verbatim to STATUS_COLD before adding the payroll grade.
-5. Mon 12/7 vendor RSP/KRE closes vs official 16:00 (Arca 23x5); FOMC 12/9 (HEN-63, 50/5/10/35); CPI 12/10; PPI 12/15; `credit_monitor.py` repair PENDING; ECON_CALENDAR rebuild before 12/21.
+1. **Mon 12/7 (FRED posts about 08:00–12:40 ET):** FRED SP500 12/04 ⇒ settle HEN-65 (RESOLVED-MISS if above 6,700; Brier 0.16; vendor fallback from 12/08) and close D:L1227 with PROME; FRED HY 12/04 ⇒ marker leg 2 (over 376 fires); Cboe VIX 12/04 settle (vendor 21.67).
+2. **Mon 12/7 close:** S&P vs 200-day 7,367 and 7,200 (the discretionary change-my-mind tests); vendor RSP and KRE vs official 16:00 close (Arca 23x5 from 12/6 21:00 ET).
+3. **Wed 12/9:** FOMC (HEN-63) + 12/02 grading order + Nvidia 10-Q (VULCAN grades). CPI 12/10; PPI 12/15; `credit_monitor.py` repair PENDING; ECON_CALENDAR rebuild before 12/21.
