@@ -95,7 +95,7 @@ Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUE
 ## Next trigger
 
 **Next session (written 2026-12-04 18:29 EST at closeout):** run `routine.py` first. It owes the RELATIONSHIPS rows for as-of 12/04: Yahoo had not posted the ^VXN 12/04 bar by 18:28 ET (nor 12/03 until the evening). Then:
-- **Every session from 12/07 (Q19 stack):** after `routine.py` and the positioning run, `.venv/bin/python -I AGENTS/QUBE/collection/stack/build_stack.py --out AGENTS/QUBE/collection/stack/<date> --gamma <sign> --gamma-src <run README> --events <lean> --events-src "<owner, id, date, grade>" --prev-fire-state NONE`; write its five RELATIONSHIPS rows; refresh the § The stack table. A fire registers a call (charter § Calls).
+- **Every session from 12/07 (Q19 stack):** charter § THE PROGRAM, combination-watch line (added 12/04 under `PROME/COMBINATION_WATCH.md` step 3). Before the stack's first fire registers a call: PROME's idea, an independent read of build_stack.py and the Q17/Q18 scripts (not started).
 - **Mon 12/07:** first session with 23x5 trading. Check that the daily bar is the 16:00 regular-session close (3D) and re-run `collection/intraday/` section 4. QQQ sits under the dealer flip (667–668, run 4, NEGATIVE). Expect wider ranges either way (OBS-QUB-055).
 - **Nvidia 10-Q, promised by Wed 12/09, also FOMC day; CPI Thu 12/10.** Re-read `INSTRUMENT_VIEW.md` after the 10-Q. The near-term tilt was dropped on 12/04 until it lands.
 - **Fri 12/11:** Nasdaq-100 reconstitution announcement; 4A grades 12/11 and 12/22 (PROME DOCKET). WALTER's small item 12/04: Anthropic reported on track to join 12/21 (not confirmed by Nasdaq).
