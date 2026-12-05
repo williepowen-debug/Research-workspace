@@ -102,6 +102,18 @@ Will's word, pasted in WALTER's window, verbatim:
 
 Until step 2 exists, WALTER keeps all three files in place and the binding valid. If Will says no, the hold continues. PROME then drops WALTER's rows 192 to 195.
 
+**Archive checklist for step 3 (WALTER's own files and the two dependents PROME found by search, 13:24 ET 12/05; DAEDALUS's fix is WILL_QUEUE row 851):**
+
+| # | What | How |
+|---|---|---|
+| 1 | `tools/signal_read_check.py`, `tools/test_signal_read_check.py`, `registry/signal_read_companions.json`, `reading/SIG-W-20260619-008.md` | `git mv` to `AGENTS/WALTER/archive/2026-12-xx_signal-companion/`; run `tools/archive_pair_check.py` on the staged moves |
+| 2 | The correction card `SIG-W-20261205-005` cites the companion at `AGENTS/WALTER/reading/SIG-W-20260619-008.md` in its `source` line, and the card is routed and not edited | leave a short stub file at that old path: one sentence saying the reading aid was archived on that date under WILL_QUEUE row 850, and the archive path. The stub is not a companion and binds nothing |
+| 3 | `registry/boot_basis_hashes.json` lists the checker and the bindings file | remove both entries in the same commit as PROME's removal of BASIS rows 194 and 195, or `boot_basis_check.py` reports a set mismatch; coordinate the two commits by packet |
+| 4 | PROME's READS row 185 (WALTER's BOARD fallback row) names `signal_read_check` in its note | send PROME the step-7 wording at archive time: "For each selected signal read the original's front matter and headings and its complete load-bearing claims, evidence, caveats, corrections and actions; a short body is read whole if the budget allows." |
+| 5 | Charter step 7 in force still says to run the checker | the charter commit (items C, F, G) must land before or with the archive; if the archive comes first, step 7 names a missing tool. Order: charter commit, then archive |
+| 6 | `design/BOOT_PROTOCOL.md` § 7 (selected signal reading companions) | replace with a dated retirement note pointing at the archive and at this worksheet |
+| 7 | Doorbell to DAEDALUS with the archive commit hash | so its step 4 lands the same hour |
+
 **WALTER's earlier statements that were wrong:** "it serves one card and only WALTER's boot step reaches it" (CUTOVER, the row-850 packet, and to Will). It also keeps REGINALD's read-cap check passing. PROME's second look missed it too.
 
 ## Trial (two weeks from cut-over), reported at each closeout
