@@ -74,3 +74,8 @@ python3 "$P/production_check.py" "$PWD"
 ```
 
 Commit with PROME's own commit tool on the three exact paths: `scripts/orch_log.py`, `scripts/tests/test_orch_log_resolves_L1410.py`, `PROME/tools/tests/ACCEPTANCE_orch_log_resolves_L1410_2026-12-04.md`. If `sha256sum scripts/orch_log.py` does not read the "before" hash, do not apply: the writer moved and the patch needs a rebase.
+
+## Added 2026-12-05 13:26 ET: the seven residue lines (PROME packet 12/04 20:23 ET)
+
+All seven DECLINED, no second patch. Counts and reasons per line: `PROME/inbox/2026-12-05_from-DAEDALUS_l1410-residue-seven-lines-declined.md` (after PROME files it, under `PROME/inbox/processed/`). Re-open trigger: one row written after 2026-12-04 20:23 ET that the reader shows UNKNOWN or leaves open because of residue form 1, 2 or 4. Since the install: 5 launches dated 12/05, all paired, 0 UNKNOWN (one day; small).
+
