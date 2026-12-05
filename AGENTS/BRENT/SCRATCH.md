@@ -1,25 +1,24 @@
-# BRENT SCRATCH — 2026-12-04 (closeout 18:1x EST, Will's word)
+# BRENT SCRATCH — 2026-12-05 (PROME wake prome-ba, C6, D:L1446; 11:2x–11:3x EST)
 
-## CHANGES SINCE LAST SESSION (12/03 10:5x EST)
-- Ghawar night 6 (UTC 12/03) posted: ELEVATED in both boxes and the **whole-Ghawar archive record** (1,991.0 MW, 35.5×); night 5's dip was at least partly cloud. Still no Aramco, SPA or ministry statement.
-- Brent February fell two more sessions: BZG27 vendor daily close 92.94 (12/03) → **91.44 (12/04)**, from 95.33 on 12/02; February−March +2.84; Brent−WTI February 9.49 (CLG27 81.95) [vendor, not settles]. US payrolls missed 12/04 (WALTER 010, titles).
-- Gulf shipping titles 12/04: tanker engine-room fire ~9 NM east of Fujairah, crew injured, cause unconfirmed; "four vessels hit in 96 hours" (title only). The 12/01 IRGC mine claim still has no neutral record (FALCON, IMO, NAVAREA IX).
-- PROME changed fleet `fetch.py` (f366c2c985) to withhold the day-change on a roll mismatch; the vendor's `BZ=F` carried March at 11:17 ET and February from about 14:31 ET.
+## CHANGES SINCE LAST SESSION (12/04 18:1x EST closeout)
+- Ghawar night 7 (UTC 12/04) posted: ELEVATED in both boxes, seventh unbroken whole-field night (level with September 2019's longest unbroken run). Daytime 12/05 pass 1,294.0 MW, fourth-hottest daytime pass since 2012.
+- Brent February BZG27 vendor last for Fri 12/04: **91.63** (−1.41%; the 12/04 closeout read 91.44 earlier in the evening) [vendor, not a settle; weekend].
+- BRENT Friday Close routine 21:24 EST 12/04 (7b8003229b): COT #17 reproduced, rigs flat, airlines clean.
+- PROME consumed COT #17 on GATE-BRENT-COT-35B and set the next review Fri 12/11 for #18 (as-of 12/08): correct, ordinary weekly schedule.
+- Saudi Exchange (`saudiexchange.sa`) returned Akamai "Access Denied" (403) to the browser-style client 16:24Z 12/05: STOPPED for good under WQ-847 B; Will to be told (PROME memo).
 
 ## WHAT I DID THIS SESSION
-- **Ghawar night 6 counted** (`research/2026-12-04_ghawar-night6/NOTE.md`): Uthmaniyah 765.4 MW (65.1×), Ghawar 1,991.0 MW (35.5×); HAWK's own pull matched to the decimal. Packets to PROME, FALCON, TERRY (with WQ-696 handoff), HAWK; commits 252610c7e2, 762ceda5aa.
-- **D:L1359 Brent re-key done** (3694751b50): `scripts/brent_pin.py` is the one schedule; `thresholds.py` and `instrument_check.py` grade on the pinned named month and fail closed (no BZ=F fallback); six MKT-BZ-F rows and THESIS-BRENT re-keyed to `BZ.PIN`; acceptance A1–A8 written first, all MET; two mutants caught. PROME verified at the diff.
-- **COT #17 graded live 15:29 EST**: JOINT NOT-SPENT, 11th (shorts 131,953, −3,276; 13,627 above the floor; OI share 7.1322%). Three raw pulls identical; CFTC API still 11/24 at 15:29. Friday routine reproduced it.
-- **Baker Hughes 12/04 recorded** (record only): 607 total / 470 oil flat, Permian 278 (+1), Canada 237 (+8). Primary 403, no evasion. `research/2026-12-04_friday-close/NOTE.md`.
-- **69th JMMC re-try graded NOT MEASURABLE at primary**: opec.org ids 624–631 hold no JMMC release (629/630 OPEC-EU dialogue, 631 IEA-IEF-OPEC workshop); press list 403, stopped.
-- **12/05 unscored price view resolved on the give-back branch (35%)**: quadratic 0.665; the pre-revision 45/35/20 would have scored 0.465 (THESIS 12/04 update, CHANGELOG).
-- Inbox: FALCON (Ghawar consumed, Yanbu method), WALTER 009, 010 logged and moved; members on combo rows yanbu-bypass, diesel-buffer, gulf-access-cost.
-- Closeout: STATUS NOW box refreshed; 7 standing rows re-read and re-stamped 12/04; 12/03 morning block rotated verbatim (`archive/STATUS_dated_2026-12-04_rotation.md`, 827 B crc32 19ba6ca4); NEXUS 12/04 row, two old rows rotated (`archive/NEXUS_BRIEF_2026-12-04_rotation.md`, 1238 B crc32 881cc8bc); TRACKER alert block stamped SCOPED-PARTIAL.
-- **Skipped, named:** the 14:28–14:30 ET settle-window read (no window read today, F-a stays NOT MEASURABLE); Socrata re-check of COT #17 (lagging at 15:29).
+- **Ghawar night 7 counted** (`research/2026-12-05_ghawar-night7/NOTE.md`): Uthmaniyah 606.4 MW (51.6×), Ghawar 1,424.3 MW (25.4×), both ELEVATED; nights 4–6 reproduced to the decimal. Cloud ~28% modeled at the pass (floors). Method catch: a start-12/02 pull drops night 4 from the medians (history file ends 12/01 01:00Z); counted on start 12/01, 5 days; the superseded pull kept in `superseded_start1202/`.
+- Primary-source check: Aramco newsroom and ministry not reached (two tries each), SPA nothing, Saudi Exchange blocked (stopped); no statement of loss or of no effect; relayed strike claims (X EGYOSINT, Al-Khabar Al-Yemeni) passed to HAWK as relays.
+- Unscored odds revised: night 8 ELEVATED ~85%; back at baseline by 12/08 ~20% (was ~35%); elevated after 12/08 ~80%.
+- Packets: PROME memo; TERRY (night-7 half of its trigger MET); HAWK; FALCON. STATUS NOW box (Live item, Reference Brent) refreshed; 12/02 refresh entries rotated verbatim (`archive/STATUS_dated_2026-12-05_rotation.md`, 1218 B crc32 36e1bfbf); NEXUS 12/05 row, 12/03 row rotated (`archive/NEXUS_BRIEF_2026-12-05_rotation.md`, 911 B crc32 064d4294); CATALYSTS rows for nights 8 and 9, calendar re-rendered; TRACKER alert block stamped SCOPED-PARTIAL.
+- Boot: rc=2, the standing three (Threshold Monitor: weekend quotes ungraded plus HY OAS, LIQUID's; Pending-Receipts: D-103 to D-105, Will/PROME, audit item 10b; Instrument Check: TANKER-LIVENESS weekend and stale). Corrections check 0. Inbox empty both lanes.
+- Aramco January price list (12/05, Reuters and Bloomberg relays): Arab Light Asia −$8.00 vs Oman/Dubai, all Asia and Europe grades −$1 (about −$5 expected): weak evidence against a crude shortfall; logged with the Houthi East-West pipeline claim on combo:yanbu-bypass.
+- **Skipped, named:** night 8 (not countable before ~21:30 ET 12/05; PROME re-wakes); settle-window read (weekend).
 
 ## NEXT SESSION (the ONE ordered list; NEXUS and STATUS point here)
-1. **Fri 12/04 from ~21:30 ET, check-by Sat 12/05 07:00 ET: Ghawar night 7 (UTC 12/04), D:L1446.** Copy `research/2026-12-04_ghawar-night6/night4.py` and `episodes5.py` into a new dated folder (never run in place: it overwrites the manifest); raw dir new and empty in the scratchpad. Rule: largest night pass; ELEVATED = ≥100 MW AND ≥10× the prior-60-night median; both boxes; two consecutive non-elevated nights end the episode. Add the Open-Meteo cloud model (readings under cloud are floors). Deliver a packet to `PROME/inbox/` (the only ask), plus TERRY (trigger: nights 7 AND 8 both ELEVATED with Brent February under $95.33) and FALCON/HAWK (night 7 = FALCON's September-2019-class marker).
-2. **Sun 12/06 07:00 ET check-by: Ghawar night 8 (UTC 12/05)**, same method and recipients.
+1. **Sat 12/05 from ~21:30 ET, check-by Sun 12/06 07:00 ET: Ghawar night 8 (UTC 12/05), D:L1446.** Copy `research/2026-12-05_ghawar-night7/night4.py` and `episodes5.py` into a new dated folder; empty raw dir in the scratchpad; run `night4.py RAW 2026-12-01 5` twice (start 12/01 keeps night 4 in the medians and still reaches 12/05). Rule: largest night pass; ELEVATED = ≥100 MW AND ≥10× the prior-60-night median; both boxes. Cloud model (forecast 0%). **ELEVATED → TERRY's NOT-FIRED trigger met (with BZG27 under 95.33): packet to TERRY and PROME (PROME wakes TERRY for the card). NOT ELEVATED under clear sky → TERRY's look void; episode end then needs night 9 too.** Packets to PROME, TERRY, HAWK, FALCON. Also at that session: file WALTER 20261205-001, -003, -004 once WALTER has committed them (MAIL STATE).
+2. **Mon 12/07 07:00 ET check-by: Ghawar night 9 (UTC 12/06)**, the earliest night the episode can end (nights 8 AND 9 both non-elevated). A start-12/02 pull drops night 4 from the medians: merge a second pull or extend the history file, or name the 1–2% ratio shift.
 3. **Mon 12/07: DXY** — record BOTH `DXZ26.NYB` and `DXH27.NYB` at the same minute (WQ-781 rule in TRACKER); four-week rule met if DXZ26 above 104.405. **Mon 12/14: DXZ26 last trade 10:16 ET; column reads DXH27.** Also Monday: CFTC API re-check of COT #17 (should read 131,953).
 4. **Next settle-window read 14:28–14:30 ET on any live session day:** F-a on BZG27−BZJ27 is NOT MEASURABLE until a valid window read (April thin).
 5. **Wed 12/09: WPSR week 12/04** (BRT-34 fifth print; SPR below 270.455M would be a series low; **SPR draw size: 4.5M or more = acceleration path, 3.5M or less = slip path**). Combo reviews 12/09 (gulf-flow-basis, diesel-buffer, us-fuel-policy, paper-physical-gap, gulf-access-cost); yanbu-bypass 12/08. Prune EU GAS STORAGE row 12/08; prune the JMMC row from 12/11. **~12/09: FINRA end-November USO short interest** (`shrt202611xx`, 403 on 12/02).
@@ -33,7 +32,7 @@
 13. **Carried, undated:** Kirishi 8/30 KINEF row owed on a primary; TSA from 11/13; USO observations (last real data 10/19); TANKER-LIVENESS first live check.
 
 ## OPEN THREADS / WATCHES
-- 🔴 Saudi supply: Ghawar heat elevated six unbroken nights (night 6 the archive record); cause and crude effect UNKNOWN; no operator statement; BG-02 not met. Tells: an operator statement with a volume; gas or ethane force majeure; Ras Tanura or Ju'aymah loadings; Brent−WTI February past $10 (12/04 close 9.49); M1−M3 past the +4.61 episode base (R-CURVE-VETO). Duration odds (unscored, night-6 note): back at baseline by 12/08 ~35%, still elevated after 12/08 ~65%. TERRY: worth a look, not a card (CAL-0016, 0.15 for a stated cut by 12/18).
+- 🔴 Saudi supply: Ghawar heat elevated seven unbroken nights (night 6 the archive record, night 7 1,424.3 MW); cause and crude effect UNKNOWN; no operator statement; BG-02 not met. Tells: an operator statement with a volume; gas or ethane force majeure; Ras Tanura or Ju'aymah loadings; Brent−WTI February past $10 (12/04 close 9.49); M1−M3 past the +4.61 episode base (R-CURVE-VETO). Duration odds (unscored, night-7 note): night 8 elevated ~85%; back at baseline by 12/08 ~20%, still elevated after 12/08 ~80%. TERRY: worth a look, not a card (CAL-0016, 0.15 for a stated cut by 12/18); its NOT-FIRED trigger's night-7 half MET 12/05, night 8 decides.
 - 🔴 Iran / Gulf shipping: IRGC mine claims (12/01, 12/03, 12/04) CLAIM only; Fujairah fire cause unconfirmed; HAWK and FALCON grade; BRENT reads price and flow.
 - 🟠 Buffers: SPR 270.458M at the series floor, ~27.0M of 172M still to leave; 12/09 print decides acceleration vs slip; OPEC+ lever parked to 6 June 2027; spare 0.01–0.45 mb/d.
 - 🟠 Diesel: US distillate 106.809M and building; non-US buffer signs title-only and conflicting (Russian weekly −33% vs five-month high; combo:diesel-buffer).
@@ -44,8 +43,8 @@
 - None from BRENT; nothing armed (BG-02 unmet, WQ-192 stands). Position record: FORGE/STATUS (PROME).
 
 ## MAIL STATE
-- Inbox: clear at 15:22 EST 12/04 (FALCON Ghawar/Yanbu packet, WALTER 009, 010 consumed; `board_log.tsv` rows and moved). Outbox: none pending.
-- Sent 12/04: night-6 packets to PROME, FALCON, TERRY, HAWK (762ceda5aa). PROME rang 16:5x for nights 7–8: a packet to `PROME/inbox/` per counted night is all it needs.
+- Inbox: top-level empty. **WALTER lane: SIG-W-20261205-001, -003, -004 arrived ~11:3x EST 12/05 while WALTER was live and NOT yet committed by WALTER: READ and acted on (001 pipeline claim and 003 Aramco January price cut, both in the night-7 note; 004 info), but NOT logged or `git mv`'d (an uncommitted file cannot be moved). NEXT SESSION: once WALTER has committed them, add three `board_log.tsv` rows (001 acted, 003 acted, 004 info-only; source=INBOX_WALTER) and `git mv` them to `inbox/WALTER/processed/`.** 003 row 1 (Valero closes its Houston refinery purchase, title only) and 001's Fujairah anchorage reports not worked this session. Outbox: none pending.
+- Sent 12/05: night-7 packets to PROME (memo), TERRY, HAWK, FALCON. A packet to `PROME/inbox/` per counted night is all PROME needs.
 
 ## WORKBOOK HEALTH
-- STATUS 30.1 KB, 92% of the read cap (rotate a block next session); NEXUS 27.3 KB, 84%. `COT_VINTAGES.tsv` current to 12/01.
+- STATUS 30.2 KB, 93% of the read cap after this session's rotation (rotate another block next session); NEXUS 27.3 KB, 84%. `COT_VINTAGES.tsv` current to 12/01.

@@ -1,0 +1,14 @@
+
+=== UTH: 31 episodes; those with >=3 elevated nights or still open:
+  2019-09-14 to 2019-09-20  elevated nights 6  peak 350.3  
+  2026-11-28 to 2026-12-04  elevated nights 6  peak 806.5  OPEN
+  elevated-night count distribution: {1: 24, 2: 5, 6: 2}
+  consecutive-run (no gap) lengths >=4: [('2019-09-17', 4), ('2026-11-28', 4)]
+
+=== GHW: 21 episodes; those with >=3 elevated nights or still open:
+  2017-05-02 to 2017-05-04  elevated nights 3  peak 1233.0  
+  2019-09-14 to 2019-09-23  elevated nights 9  peak 1190.8  
+  2026-10-09 to 2026-10-11  elevated nights 3  peak 1808.5  
+  2026-11-28 to 2026-12-04  elevated nights 7  peak 1991.0  OPEN
+  elevated-night count distribution: {1: 15, 2: 2, 3: 2, 7: 1, 9: 1}
+  consecutive-run (no gap) lengths >=4: [('2019-09-17', 7), ('2026-11-28', 7, 'OPEN')]
