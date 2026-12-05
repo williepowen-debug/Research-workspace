@@ -8,21 +8,49 @@
 
 | Order | Item | Owning file, edited first | Dependents, edited after | Reader before it lands | State |
 |---|---|---|---|---|---|
-| 1 | A core boot | `AGENTS/WALTER/CLAUDE.md` steps 1, 4, 6, 6b, 8, 9b | `design/BOOT_PROTOCOL.md` same sections; `design/SPEC_OWNERSHIP.md` row for the routing files ("both read whole at boot"); STATUS gets one line with the Iran anchor's verified-as-of date; PROME re-attests `PROME/registry/READS.tsv` (at-use step keys; rows stay `whole`) | conservation reader (item G's) | DRAFT: CHARTER-DRAFT.md |
-| 2 | B byte total | none (a number reported at closeout) | LAST_COMPLETION closeout receipt carries it for the trial | none | starts at the first closeout after cut-over |
-| 3 | C verdict | `AGENTS/WALTER/CLAUDE.md` boot paragraph ("Boot COMPLETE requires...") | `design/BOOT_PROTOCOL.md`; boot receipts use the three labels | conservation reader | DRAFT: CHARTER-DRAFT.md |
+| 1 | A core boot | none | none | n/a | **WITHDRAWN by WALTER 12/05** (section "Item A withdrawn" below). Boot reads stay as they are; PROME's READS.tsv re-attestation for item A is not needed |
+| 2 | B byte total | none (a number reported at closeout) | LAST_COMPLETION closeout receipt carries the declared boot-read total for the trial | none | starts at the first closeout after cut-over |
+| 3 | C verdict | `AGENTS/WALTER/CLAUDE.md` § Runtime and boot receipt, steps 8 and 13 | `design/BOOT_PROTOCOL.md`; boot receipts use the three labels | conservation reader (done on v1; bounded re-read of the v2 diff) | DRAFT v2: CHARTER-DRAFT.md |
 | 4 | D precedence | `design/SIGNAL_FORMAT_SPEC.md` § Precedence Levels (owner per SPEC_OWNERSHIP) | `design/ROUTING_TABLE.md`, `design/SIGNAL_PROCESSING_CHECKLIST.md`; one BOARD notice at cut-over; version bumps so `version_drift_check.py` passes | DAEDALUS, diff only | DRAFT below |
 | 5 | E small-items slices | `design/BOARD_CONSUMPTION_SPEC.md` (handoff content) | `tools/dispatch_card.py` and `tools/test_dispatch_card.py`; charter Rule 10 pointer if its wording changes | DAEDALUS, diff only; tests listed below must pass | DRAFT below |
 | 6 | F tools | `tools/phone_scan.py` and its test, by `git mv` to `AGENTS/WALTER/archive/` | charter step 7e(f) line stays as its tombstone; doctor's tool inventory if it lists the file | none | not started |
 | 6b | F, the step-7 decision | charter step 7 (signal companions) and `tools/signal_read_check.py` | PROME's READS.tsv rows 192 to 195 (the companion, the checker's read row, its BASIS row, and `registry/signal_read_companions.json`); under a retire ruling all four go, and the bindings file is archived with the tool | Will rules WILL_QUEUE row 850 (registered by PROME 12/05; options A retire, B keep as a core step, C keep as a read-when-selected step) | OPEN, WQ-850 |
-| 7 | G charter rewrite | `AGENTS/WALTER/CLAUDE.md` | `design/BOOT_PROTOCOL.md` pointers; `registry/boot_basis_hashes.json` re-attested | a reader with no part in the design checks the draft against the charter in force, rule by rule; DAEDALUS reads intent | DRAFT: CHARTER-DRAFT.md |
+| 7 | G charter rewrite | `AGENTS/WALTER/CLAUDE.md` | `design/BOOT_PROTOCOL.md` pointers; `registry/boot_basis_hashes.json` re-attested | conservation reader: CONSERVATION-READ.md (20 defects on v1, all dispositioned below); bounded re-read of the v2 diff; DAEDALUS reads intent | DRAFT v2: CHARTER-DRAFT.md |
 | 8 | H WQ-840 | none | PROME's row 840 already carries the hold note | none | HELD until cut-over |
 
-Items A, C and G all edit the charter. They are drafted as ONE new charter text with ONE rule-by-rule table (old sentence beside new), and land as three commits in order A, C, G so each can be reverted alone.
+Items C and G both edit the charter. They are drafted as ONE new charter text (CHARTER-DRAFT.md) and land as two commits, C then G, so each can be reverted alone.
 
-## Implementation notes that differ from the proposal's wording
+## Item A withdrawn (WALTER, 12:56 ET Sat 12/05, after the conservation read)
 
-- **Item A, safety-net rows.** The proposal says the safety-net rows of ROUTING_OVERLAYS "move into THRESHOLD_SCAN". SPEC_OWNERSHIP makes ROUTING_OVERLAYS the owner of the safety-net thresholds. To keep one owner, the rows do not move: boot reads the one section `## Safety Net Auto-Upgrades` of ROUTING_OVERLAYS (14 lines today) and the rest of that file at use. Same effect, no second copy. To be told to Will.
+Will approved item A at 12:39 ET. WALTER is not landing it. Leaving the boot as it is changes no rule, so it needs no new approval; Will has been told in WALTER's window and can overrule.
+
+| # | Why | Basis |
+|---|---|---|
+| 1 | **The triggers fire every day, so nothing is saved; the reads only move later.** On all 12 days with cards from 11/22 to 12/05 there was at least one Iran-cluster card (41 in all) and at least one doorbell-log row, and every day with cards has recipient lines. Every "read at use" file would have been read on every one of those days | BOARD cards by date and cluster; `registry/DOORBELL_LOG.tsv`. Counted by day, not by session: a second boot on the same day might not have hit every trigger |
+| 2 | **Later is a worse moment.** Today the first Iran card was an IMMEDIATE (the Gulf card); item A would have put the 23 KB anchor read, the routing reads and the in-flight read in front of it | this session |
+| 3 | **Deferring the fired logs is unsafe.** A line that fired, whose price has since moved more than 5% back but whose registered exit is not met, would be reported un-fired; that is the 8/20 REG-T-02 error | CONSERVATION-READ.md defect 5; THRESHOLD_SCAN state rule |
+| 4 | **Deferring the in-flight view drops the boot readiness report** (fleet states, the oldest unread ACTION's age), which is WALTER's own domain | defect 9 |
+| 5 | **The routing table is a filter input, not only a routing input.** FILTER_SPEC's Boot Context reads it to know the watched domains before any kill decision | defect 2; FILTER_SPEC lines 13 to 24 |
+
+What was right in item A and survives elsewhere: the one phantom boot read (the companion, 21,889 B) is settled by WILL_QUEUE row 850; the honest boot total is 21 files, 373,208 B. The real way to make the boot lighter is the option the proposal already set aside as a later build: the scan tool reads the four threshold registries and their fired logs (about 115 KB) and prints only the rows it can test. That needs owner agreement on column names and is not proposed now.
+
+DAEDALUS's conditions A1 to A4 fall with the item. Its A3 ("state the expected saving as it is") was the warning; WALTER did not follow it to the end until the conservation read.
+
+## Conservation read of charter draft v1: disposition of the 20 defects
+
+| Defects | Disposition in draft v2 |
+|---|---|
+| 1, 2, 5, 8, 9, 10, 12, 14, 16, 17 | Gone with item A: every boot read and step is back where the charter in force has it; the "reads at the moment of use" section is deleted |
+| 3 | Fixed: the core is everything the section "Runtime and boot receipt" requires plus every boot step, except 7h and 8 |
+| 4 | Fixed and declared (change 2): if step 8 did not run at boot, step 13 runs the whole of step 8 |
+| 6 | Fixed: "transfer to special servicing", "a sale or discounted payoff below the loan balance" |
+| 7 | Fixed: PROME's ACTION handoff is fail-safe only, because PROME's own scanner rejects a card that puts PROME on the ACTION line (BOARD_CONSUMPTION_SPEC §3.5.8(a), read at line 568) |
+| 11 | Fixed: "other desk-relative file references resolve under AGENTS/WALTER" restored |
+| 13 | Fixed: the aggregate wording is the approved one, nothing added |
+| 15 | Gone with item A (Rule 4 and 12(a) restored) |
+| 18 | Fixed: "BOARD/today" kept as written |
+| 19 | Fixed: step 10 row says no date and no successor are named in the charter |
+| 20 | Fixed: the sentence no longer assigns one meaning to each tool |
 
 ## Draft wording, not in force
 
@@ -30,11 +58,7 @@ Items A, C and G all edit the charter. They are drafted as ONE new charter text 
 
 > A card is PRIORITY only if at least one of these is true, and the dispatch note says which: (1) it names a position held in the position mirror; (2) it bears on a line, gate or prediction an owner has registered, named by its ID; (3) it is a new kind of event for which no owner has a line, and the note names the owner state it could change. A card that meets none of the three is ROUTINE. FLASH and IMMEDIATE are unchanged. A Will-originated item is still never killed on Novelty; this test sets its precedence, not whether it is carded.
 
-**Item C, for the charter boot paragraph:**
-
-> The wording is in CHARTER-DRAFT.md § Boot verdict. Core: 0, 0.5, 1, 2, 3, 6 (safety-net section only), 6b, 6c, 7, 7d, 7g, 7i, 7e, 7f, 7j, 9, 9a. Outside the core: 7h (can need Will's browser), 8 (owed by closeout), 4 and 9b (owed at the moment of use under item A).
-
-(WALTER's first cut also put steps 7 and 9 outside the core. That went beyond the approved text, which names only 7h and step 8, so both are back in the core.)
+**Item C, for the charter boot paragraph:** the wording is in CHARTER-DRAFT.md § Boot verdict. Core: everything the section "Runtime and boot receipt" requires and every boot step, except 7h (can need Will's browser) and 8 (if deferred, it runs whole at closeout step 13).
 
 **Item E, tests the card tool must pass before the spec edit lands:**
 
@@ -52,4 +76,4 @@ Registered as WILL_QUEUE row 850. Retire the signal-companion read: charter step
 
 ## Trial (two weeks from cut-over), reported at each closeout
 
-Core boot bytes · bytes read before the first card · share of boots COMPLETE · cards a day by precedence, with the leg that admitted each PRIORITY card · hours from feed time to card for IMMEDIATE cards.
+Declared boot-read bytes · share of boots COMPLETE · cards a day by precedence, with the leg that admitted each PRIORITY card · hours from feed time to card for IMMEDIATE cards. (Four numbers; "bytes read before the first card" fell with item A.)
