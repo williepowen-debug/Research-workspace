@@ -10,3 +10,7 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-25T00:28:33-05:00	SIG-W-20261123-026	acted	INBOX_WALTER	S69 reproduced exactly at FRED (first-published = latest); FT-11 FUNDAMENTAL on 11/20 and 11/23 windows; second-path flag 11/18 added by RED; chain BOND TERRY PROME packeted
 2026-11-25T00:28:33-05:00	2026-11-20_from-TERRY_postmortem-thesis-grade-ask	acted	INBOX_GENERAL	S69 TRY-FIRE-006 RED leg graded MIXED (strand RIGHT per FALCON; Brent transmission not shown, 85.01 -> 105.32 -> 85.51 during the halt); packet to TERRY
 2026-11-25T00:28:33-05:00	2026-11-21_from-VULCAN_nvda-10q-timing-and-sec-accounting-report	noted	INBOX_GENERAL	S69 CHG-057 input: 10-Q maybe after 11/30 (deadline 12/04, 12/09 w 12b-25); SEC accounting report; Kress intent unverified; KB-RED-109 members; re-review 11/30
+2026-11-25T00:28:33-05:00	2026-11-23_from-PROME_HOLD-florida-flood-assignment	noted	INBOX_GENERAL	S69 hold observed; Florida assignment not started
+2026-11-25T00:28:33-05:00	2026-11-23_from-PROME_WQ-735-honest-client-name	acted	INBOX_GENERAL	S69 boot.py cboe_skew switched to research-bot/1.0; ran and parsed (SKEW 11/24 139.16); 1 script, 0 refusals
+2026-11-25T00:28:33-05:00	2026-11-23_from-PROME_WQ-742-RULED-A-hold-stands	noted	INBOX_GENERAL	S69 WQ-742 A: hold stands; re-ask is PROME's D:L1251 11/30
+2026-11-25T00:28:33-05:00	2026-11-23_from-PROME_florida-flood-argue-the-other-side	deferred	INBOX_GENERAL	S69 HELD by WQ-742 A; not started; packet kept in inbox until PROME writes again
