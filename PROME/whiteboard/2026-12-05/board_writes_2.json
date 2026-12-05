@@ -1,0 +1,101 @@
+[
+ {
+  "op": "set",
+  "path": "elements/e7",
+  "ifVersion": 1,
+  "data": {
+   "type": "text",
+   "x": 0,
+   "y": 84,
+   "wrap": 1300,
+   "text": "What is waiting on you, what is coming, and what the desks returned today. As of Sat 12/05 14:58 ET. One decision has a near deadline: the oil card (WQ-848), before Monday's open; tonight's satellite count of the Saudi Ghawar field decides whether its trigger completes. Everything here restates figures the desks own; this board sets nothing."
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e63",
+  "ifVersion": 1,
+  "data": {
+   "type": "table",
+   "x": 848,
+   "y": 874,
+   "size": "small",
+   "textAlign": "left",
+   "cols": {
+    "c1": {
+     "at": 1,
+     "w": 116
+    },
+    "c2": {
+     "at": 2,
+     "w": 456
+    },
+    "c3": {
+     "at": 3,
+     "w": 162
+    }
+   },
+   "rows": {
+    "r1": {
+     "at": 1,
+     "c1": "Desk",
+     "c2": "What it returned",
+     "c3": "State"
+    },
+    "r2": {
+     "at": 2,
+     "c1": "BRENT",
+     "c2": "Ghawar night 7 elevated, 1,424 MW, seventh night",
+     "c3": "closed out"
+    },
+    "r3": {
+     "at": 3,
+     "c1": "YURI",
+     "c2": "Forecast YUR-010 a miss (Brier 0.2025); score held at 3",
+     "c3": "closed out"
+    },
+    "r4": {
+     "at": 4,
+     "c1": "FALCON",
+     "c2": "Gulf card: 4 tanker reports, F-16 cause unknown; no letter moved",
+     "c3": "closed out"
+    },
+    "r5": {
+     "at": 5,
+     "c1": "TERRY",
+     "c2": "One not-fired USO card (848); no Gulf card",
+     "c3": "closed out"
+    },
+    "r6": {
+     "at": 6,
+     "c1": "KREW",
+     "c2": "Wording corrected after CATO's brief; no figure moved",
+     "c3": "closed out"
+    },
+    "r7": {
+     "at": 7,
+     "c1": "WALTER",
+     "c2": "June Florida card corrected; summary step retired (850)",
+     "c3": "closed out, pushed"
+    },
+    "r8": {
+     "at": 8,
+     "c1": "DAEDALUS",
+     "c2": "Read-size check fixed (851); weekly scorecard",
+     "c3": "live, your window"
+    },
+    "r9": {
+     "at": 9,
+     "c1": "CATO",
+     "c2": "4 findings: 3 repaired, 1 waits for SAM Tue 12/08",
+     "c3": "brief delivered"
+    }
+   },
+   "fills": {
+    "r5": {
+     "c2": "pink"
+    }
+   }
+  }
+ }
+]
