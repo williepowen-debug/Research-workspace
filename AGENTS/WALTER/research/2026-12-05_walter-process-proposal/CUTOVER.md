@@ -10,12 +10,12 @@
 |---|---|---|---|---|---|
 | 1 | A core boot | none | none | n/a | **WITHDRAWN by WALTER 12/05** (section "Item A withdrawn" below). Boot reads stay as they are; PROME's READS.tsv re-attestation for item A is not needed |
 | 2 | B byte total | none (a number reported at closeout) | LAST_COMPLETION closeout receipt carries the declared boot-read total for the trial | none | starts at the first closeout after cut-over |
-| 3 | C verdict | `AGENTS/WALTER/CLAUDE.md` § Runtime and boot receipt, steps 8 and 13 | `design/BOOT_PROTOCOL.md`; boot receipts use the three labels | conservation reader (done on v1; bounded re-read of the v2 diff) | DRAFT v2: CHARTER-DRAFT.md |
+| 3 | C verdict | `AGENTS/WALTER/CLAUDE.md` § Runtime and boot receipt, steps 8 and 13 | `design/BOOT_PROTOCOL.md`; boot receipts use the three labels | conservation reader (v1: 20 defects; v2 diff: 3; all fixed in v3) | DRAFT v3: CHARTER-DRAFT.md |
 | 4 | D precedence | `design/SIGNAL_FORMAT_SPEC.md` § Precedence Levels (owner per SPEC_OWNERSHIP) | `design/ROUTING_TABLE.md`, `design/SIGNAL_PROCESSING_CHECKLIST.md`; one BOARD notice at cut-over; version bumps so `version_drift_check.py` passes | DAEDALUS, diff only | DRAFT below |
 | 5 | E small-items slices | `design/BOARD_CONSUMPTION_SPEC.md` (handoff content) | `tools/dispatch_card.py` and `tools/test_dispatch_card.py`; charter Rule 10 pointer if its wording changes | DAEDALUS, diff only; tests listed below must pass | DRAFT below |
 | 6 | F tools | `tools/phone_scan.py` and its test, by `git mv` to `AGENTS/WALTER/archive/` | charter step 7e(f) line stays as its tombstone; doctor's tool inventory if it lists the file | none | not started |
 | 6b | F, the step-7 decision | charter step 7 (signal companions) and `tools/signal_read_check.py` | PROME's READS.tsv rows 192 to 195 (the companion, the checker's read row, its BASIS row, and `registry/signal_read_companions.json`); under a retire ruling all four go, and the bindings file is archived with the tool | Will rules WILL_QUEUE row 850 (registered by PROME 12/05; options A retire, B keep as a core step, C keep as a read-when-selected step) | OPEN, WQ-850 |
-| 7 | G charter rewrite | `AGENTS/WALTER/CLAUDE.md` | `design/BOOT_PROTOCOL.md` pointers; `registry/boot_basis_hashes.json` re-attested | conservation reader: CONSERVATION-READ.md (20 defects on v1, all dispositioned below); bounded re-read of the v2 diff; DAEDALUS reads intent | DRAFT v2: CHARTER-DRAFT.md |
+| 7 | G charter rewrite | `AGENTS/WALTER/CLAUDE.md` | `design/BOOT_PROTOCOL.md` pointers; `registry/boot_basis_hashes.json` re-attested | conservation reader: CONSERVATION-READ.md (v1: 20 defects; v2 diff: 3; all dispositioned below and fixed in v3; no further read by this reader, per the bounded-review rule); DAEDALUS reads intent | DRAFT v3: CHARTER-DRAFT.md |
 | 8 | H WQ-840 | none | PROME's row 840 already carries the hold note | none | HELD until cut-over |
 
 Items C and G both edit the charter. They are drafted as ONE new charter text (CHARTER-DRAFT.md) and land as two commits, C then G, so each can be reverted alone.
@@ -42,7 +42,7 @@ DAEDALUS's conditions A1 to A4 fall with the item. Its A3 ("state the expected s
 |---|---|
 | 1, 2, 5, 8, 9, 10, 12, 14, 16, 17 | Gone with item A: every boot read and step is back where the charter in force has it; the "reads at the moment of use" section is deleted |
 | 3 | Fixed: the core is everything the section "Runtime and boot receipt" requires plus every boot step, except 7h and 8 |
-| 4 | Fixed and declared (change 2): if step 8 did not run at boot, step 13 runs the whole of step 8 |
+| 4 | Second fix failed the re-read (a LIGHT closeout defers registry work, and Rule 4 says "at boot"). Third version: step 8 stays an ordinary boot step and step 13 reads as in force. The approved item C text put step 8 outside the core on the premise that "the charter defers [it] to closeout"; the charter does not, so that half of C1 is not implemented. A boot that skips step 8 is PARTIAL, DEFERRED BY CHOICE |
 | 6 | Fixed: "transfer to special servicing", "a sale or discounted payoff below the loan balance" |
 | 7 | Fixed: PROME's ACTION handoff is fail-safe only, because PROME's own scanner rejects a card that puts PROME on the ACTION line (BOARD_CONSUMPTION_SPEC §3.5.8(a), read at line 568) |
 | 11 | Fixed: "other desk-relative file references resolve under AGENTS/WALTER" restored |
@@ -51,6 +51,8 @@ DAEDALUS's conditions A1 to A4 fall with the item. Its A3 ("state the expected s
 | 18 | Fixed: "BOARD/today" kept as written |
 | 19 | Fixed: step 10 row says no date and no successor are named in the charter |
 | 20 | Fixed: the sentence no longer assigns one meaning to each tool |
+| v2-1, v2-2 | Fixed in v3 by dropping the step 8 deferral (see row 4) |
+| v2-3 | Fixed in v3: the verdict no longer uses "core"; it states the rule and the one 7h exception |
 
 ## Draft wording, not in force
 
@@ -58,7 +60,7 @@ DAEDALUS's conditions A1 to A4 fall with the item. Its A3 ("state the expected s
 
 > A card is PRIORITY only if at least one of these is true, and the dispatch note says which: (1) it names a position held in the position mirror; (2) it bears on a line, gate or prediction an owner has registered, named by its ID; (3) it is a new kind of event for which no owner has a line, and the note names the owner state it could change. A card that meets none of the three is ROUTINE. FLASH and IMMEDIATE are unchanged. A Will-originated item is still never killed on Novelty; this test sets its precedence, not whether it is carded.
 
-**Item C, for the charter boot paragraph:** the wording is in CHARTER-DRAFT.md § Boot verdict. Core: everything the section "Runtime and boot receipt" requires and every boot step, except 7h (can need Will's browser) and 8 (if deferred, it runs whole at closeout step 13).
+**Item C, for the charter boot paragraph:** the wording is in CHARTER-DRAFT.md § Boot verdict. Everything the section "Runtime and boot receipt" requires and every boot step must run for COMPLETE. One exception: step 7h when its token needs Will's browser (reported under WAITING ON WILL, not PARTIAL by itself).
 
 **Item E, tests the card tool must pass before the spec edit lands:**
 

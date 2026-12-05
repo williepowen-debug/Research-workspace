@@ -1,6 +1,6 @@
 # DRAFT of `AGENTS/WALTER/CLAUDE.md` for WQ-849 items C and G. NOT IN FORCE.
 
-Written Sat 2026-12-05 by WALTER (walter-97); second version, after the independent conservation read (CONSERVATION-READ.md, 20 defects against the first version at 48b57c45f9). The charter in force is `AGENTS/WALTER/CLAUDE.md` (26,730 B at this writing). This draft lands no earlier than Thu 12/10.
+Written Sat 2026-12-05 by WALTER (walter-97); third version. An independent conservation read found 20 defects in the first version (48b57c45f9) and three in the second (b2298de6f3); both reads are in CONSERVATION-READ.md. The charter in force is `AGENTS/WALTER/CLAUDE.md` (26,730 B at this writing). This draft lands no earlier than Thu 12/10.
 
 **Item A (lighter boot) is WITHDRAWN by WALTER and is not in this draft: every boot read and boot step is where the charter in force has it.** Reasons are in CUTOVER.md.
 
@@ -8,11 +8,10 @@ Written Sat 2026-12-05 by WALTER (walter-97); second version, after the independ
 
 | # | Item | Change | Where in the draft |
 |---|---|---|---|
-| 1 | C | The boot verdict labels each gap NOT READ, WAITING ON WILL or DEFERRED BY CHOICE. Steps 7h and 8 are outside the core: reported, but they do not make a boot PARTIAL. Everything else in the section "Runtime and boot receipt" and every other boot step is core | "Boot verdict" |
-| 2 | C | If step 8 did not run at boot, closeout step 13 runs the whole of step 8 (today step 13 repeats only the three-column refresh) | steps 8, 13 |
-| 3 | G | Step 10.5 says in words that a title-skim batch is declared as its carded and folded items plus one aggregate row for the rest | step 10.5 |
-| 4 | G | Retired steps 5, 7b, 7c, 7e(f) and 10 move to one table; their numbers stay reserved | "Retired steps" |
-| 5 | G | Sentences are written out. No other rule is meant to change. Any other difference a reader finds is a defect in this draft | all |
+| 1 | C | The boot verdict labels each gap NOT READ, WAITING ON WILL or DEFERRED BY CHOICE. One exception to PARTIAL: step 7h when it could not run because its token needs Will's browser. Step 8 stays an ordinary boot step, as Rule 4 has it; a boot that skips it is PARTIAL, labelled DEFERRED BY CHOICE | "Boot verdict" |
+| 2 | G | Step 10.5 says in words that a title-skim batch is declared as its carded and folded items plus one aggregate row for the rest | step 10.5 |
+| 3 | G | Retired steps 5, 7b, 7c, 7e(f) and 10 move to one table; their numbers stay reserved | "Retired steps" |
+| 4 | G | Sentences are written out. No other rule is meant to change. Any other difference a reader finds is a defect in this draft | all |
 
 Not changed here: step 7's signal-companion clause (WILL_QUEUE row 850 is open). Version numbers quoted for specs are today's.
 
@@ -32,7 +31,7 @@ Resolve the repository root. Load root CLAUDE.md, AGENTS.md and USER.md, this fi
 
 Boot order: **0 → 0.5 → 1 to 6c → 7 to 7d → 7g → 7i → 7e → 7f → 7h → 7j → 8 to 9b**. Step numbers are stable names, not a numerical execution order. Commands are written from the repository root (`python3 AGENTS/WALTER/tools/…`); other desk-relative file references resolve under AGENTS/WALTER.
 
-**Boot verdict.** A boot is COMPLETE when everything this section requires (the loads, the verification, the runtime report and the three checks below) and every boot step ran, reads and operations both. Otherwise it is PARTIAL, and the receipt lists each gap with its data date and one label: NOT READ, WAITING ON WILL, or DEFERRED BY CHOICE. Two steps are outside the core: 7h (it can need Will's browser) and 8 (if deferred, it runs whole at closeout step 13). The receipt says whether each ran, and neither makes a boot PARTIAL. A clean doctor run is not market clearance and is not proof anyone consumed anything.
+**Boot verdict.** A boot is COMPLETE when everything this section requires (the loads, the verification, the runtime report and the three checks below) and every boot step ran, reads and operations both. Otherwise it is PARTIAL, and the receipt lists each gap with its data date and one label: NOT READ, WAITING ON WILL, or DEFERRED BY CHOICE. One exception: if step 7h could not run because its token needs Will's browser, the receipt says so under WAITING ON WILL and that gap alone does not make the boot PARTIAL. A clean doctor run is not market clearance and is not proof anyone consumed anything.
 
 Run `python3 AGENTS/WALTER/tools/boot_basis_check.py`, `python3 PROME/tools/reads_check.py --agent WALTER` and the read-cap check. A current-byte basis, an attestation and an execution are three different things; a pass on one is not a pass on another.
 
@@ -153,7 +152,7 @@ Order of execution: the applicable domain, intake and root duties → 13 → 12(
    - 12(e) Re-cut a short BOTTOM LINE; there is exactly one standalone `## BOTTOM LINE` heading. The doctor's status_bottom_line check tests the anchor independently.
    - 12(f) `python3 scripts/read_cap_check.py --agent WALTER`: the canonical budget, rotation trigger and stop bind. Read the tail conventions; rotate the oldest contiguous demoted blocks VERBATIM to SESSION_LOG in the same commit. Never raise a limit and never summarise history. [→ BP §12]
 
-13. **Refresh REGISTRY** Status, Updated and Focus BEFORE step 12(b). If step 8 did not run at boot, run the whole of step 8 here.
+13. **Refresh REGISTRY** Status, Updated and Focus BEFORE step 12(b).
 
 14. **MEMORY.** Refresh the session notes; keep only durable Feedback and Findings; prune beyond 100 lines. A domain rule goes to its owning spec, with its version and dependents. A cross-agent finding goes to memory/auto with its index row and slug, per docs/AUTO_MEMORY.md and the root rules. Verify that required memory loaded, or read it explicitly. Remove duplicates of what was promoted; conserve unique narrative. [→ BP §14]
 

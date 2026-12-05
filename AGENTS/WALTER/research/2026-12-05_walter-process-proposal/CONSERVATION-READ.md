@@ -97,3 +97,35 @@ Not checked:
 - Whether `PROME/tools/reads_check.py` or `boot_basis_check.py` would pass against the draft. I did not run tools against a draft that is not in force.
 - Item F (step 7 companions), which the draft declares unchanged.
 - Whether "Route-as stub" is defined anywhere outside CHECKLIST 2.8b and BOOT_PROTOCOL §7d. I searched only design/*.md.
+
+## Re-read of the v2 diff
+
+Read: `git diff 48b57c45f9 b2298de6f3 -- CHARTER-DRAFT.md` only, each hunk checked against OLD `AGENTS/WALTER/CLAUDE.md` (blob e0afde4cacc27922260bffd268861947b1bff082). The draft is now 34,105 B, git blob 22c16272cc9cf7e006bc3d982d9aafb069c1ffef, taken from the same command as `date -u`: 2026-12-05T17:57:09Z. It matches the blob at b2298de6f3.
+
+**Traces of the withdrawn at-use scheme.** None found. I searched the body for "moment of use", "table above", "table below", "first recipient line", "once per session", "next-sweep", "safety-net section", "first doorbell" and "owed by closeout": no hits. These places now read as the charter in force:
+- the boot order line;
+- steps 1, 4, 6, 6b, 9b and 10.7;
+- step 12(a): the Iran line is gone, and "BOARD/today counts" is the old shorthand;
+- the Iran guard;
+- the header's "desk-relative" path sentence.
+
+**Fixes to earlier defects.**
+
+| Earlier defect | v2 status |
+|---|---|
+| 3 | Fixed. The verdict names "the loads, the verification, the runtime report and the three checks below". Fresh counterexample: none found. Every requirement of the OLD header is covered. |
+| 6 | Fixed. The text now reads "transfer to special servicing" and "a sale or discounted payoff below the loan balance", word for word as in SIGNAL_FORMAT_SPEC v0.23. Fresh counterexample: none. "Distressed modification" is the old wording, conserved. |
+| 7 | Fixed. "PROME's ACTION handoff is fail-safe only, because PROME's own scanner rejects a card that puts PROME on the ACTION line" agrees with BOARD_CONSUMPTION_SPEC §3.5.8(a): the scanner's exit 1 is the real remedy and the handoff is belt-and-braces. Fresh counterexample: none. |
+| 20 | Fixed. "A current-byte basis, an attestation and an execution are three different things; a pass on one is not a pass on another" keeps the old meaning. Like the old text, it does not name which tool measures what. |
+| 4 | Partly fixed. See v2 defects 2 and 3 below. |
+| 13, 11, 19 | Fixed. 10.5 matches declared row 3; the path sentence is the old one; step 10's row no longer asserts a successor. |
+
+**Defects in the v2 diff**
+
+| # | Where in OLD (step or rule) | Old wording | New wording | Class | Why it matters |
+|---|---|---|---|---|---|
+| v2-1 | Step 13 against Tier 1 LIGHT (counterexample to the defect 4 fix, declared row 2) | Step 8 is a boot step under "Boot COMPLETE requires all reads AND operations"; step 13: "Refresh REGISTRY Status/Updated/Focus BEFORE step 12(b)." | Verdict: "8 (if deferred, it runs whole at closeout step 13)"; step 13: "If step 8 did not run at boot, run the whole of step 8 here." | CONTRADICTION | The Tier 1 detail the draft points to (BOOT_PROTOCOL § Charter cut 2026-11-12) defers the full registry work at a LIGHT closeout ("warranted registry additions only ... Defer full lead/network/registry/MEMORY narratives"). A session that defers step 8 at boot and then closes LIGHT, the default for routing and midday sessions, therefore never runs step 8 whole, and the scan for new desks can slip until a Tier 2 (up to three breadcrumbs). The old text ran it at every boot. |
+| v2-2 | Rule 4 against the new verdict and step 13 | "Refresh registry at boot from owner headers under step 8; no fabricated freshness." | Rule 4 restored as "Refresh the registry at boot from owner headers under step 8"; verdict: "8 (if deferred, it runs whole at closeout step 13) ... neither makes a boot PARTIAL" | CONTRADICTION | Rule 4 still requires the refresh at boot while the verdict and step 13 allow deferring it to closeout, so two places in the new text disagree. Rule 4 needs to follow declared row 2, or the row needs narrowing. |
+| v2-3 | Runtime and boot receipt, boot verdict | "Boot COMPLETE requires all reads AND operations" | "A boot is COMPLETE when ... every boot step ran ... Two steps are outside the core: 7h ... and 8 ..." | CONTRADICTION | Minor. "Every boot step ran" literally includes 7h and 8, and "the core" is now used without being defined in the body (only the declared table defines it). The next sentence resolves this, but a reader has to reconcile the two. |
+
+Not checked in this re-read: anything outside the diff hunks, including the other files changed in b2298de6f3 (CUTOVER.md, PROPOSAL.md, PROME files). The cross-file dependents of the withdrawn item A (old defect 10) are moot now that the boot reads are restored, so I did not re-test them.
