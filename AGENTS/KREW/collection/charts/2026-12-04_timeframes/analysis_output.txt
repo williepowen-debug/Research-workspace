@@ -1,0 +1,69 @@
+last bar 2026-12-04 66.77
+
+== total return by window (dividends reinvested), % ==
+        1 week  1 month  3 months  6 months  1 year  3 years    YTD
+ticker                                                             
+KRE      -5.09    -9.93    -10.79     -3.75    5.72    60.74   4.81
+KBWB     -2.92    -9.06    -14.59     -6.40    4.41   106.86   0.08
+KBE      -4.44    -9.04    -10.51     -2.71    4.78    65.83   3.38
+XLF      -1.24    -4.65     -2.50      8.69    7.06    66.53   4.32
+IWM       0.73    -2.89     -6.58     -1.59   11.61    59.33  12.80
+SPY      -0.03    -5.05     -5.23     -0.79    7.61    66.06   7.60
+
+== KRE per window: range, position, drawdown, volatility, volume ==
+1 week    start 2026-11-27 70.35 | close range 66.77 (2026-12-04) to 70.35 (2026-11-27) | intraday 66.01-70.62 | position in close range 0.0% | off high -5.09% | RV ann 10.97% | median vol 18980100
+1 month   start 2026-11-04 74.13 | close range 66.77 (2026-12-04) to 74.13 (2026-11-04) | intraday 66.01-75.8 | position in close range 0.0% | off high -9.93% | RV ann 17.83% | median vol 16346000
+3 months  start 2026-09-04 75.27 | close range 66.77 (2026-12-04) to 75.27 (2026-09-04) | intraday 66.01-75.8 | position in close range 0.0% | off high -11.29% | RV ann 17.86% | median vol 16066000
+6 months  start 2026-06-05 70.17 | close range 66.77 (2026-12-04) to 77.93 (2026-08-14) | intraday 66.01-78.35 | position in close range 0.0% | off high -14.32% | RV ann 17.58% | median vol 13936200
+1 year    start 2025-12-03 64.65 | close range 62.62 (2026-03-18) to 77.93 (2026-08-14) | intraday 61.8-78.35 | position in close range 27.11% | off high -14.32% | RV ann 20.18% | median vol 14859200
+3 years   start 2023-11-29 45.03 | close range 45.03 (2023-11-29) to 77.93 (2026-08-14) | intraday 44.65-78.35 | position in close range 66.08% | off high -14.32% | RV ann 26.62% | median vol 13339250
+5 years   start 2021-11-26 71.49 | close range 36.08 (2023-05-04) to 78.78 (2022-01-14) | intraday 34.52-78.81 | position in close range 71.87% | off high -15.24% | RV ann 29.28% | median vol 12434000
+
+== where today's realized volatility sits ==
+RV21 now 17.83 percentile since 2012 28.06 ; RV5 now 10.97
+
+== volume profile (daily bars, volume spread evenly over each day's high-low range, $0.25 buckets) ==
+1 month: busiest price $69.25-69.50; 70% of volume traded $68.50-73.50; share of the window's volume traded BELOW today's close 13.63%
+3 months: busiest price $69.25-69.50; 70% of volume traded $68.50-73.00; share of the window's volume traded BELOW today's close 4.97%
+1 year: busiest price $69.25-69.50; 70% of volume traded $66.25-74.25; share of the window's volume traded BELOW today's close 20.0%
+
+== where the moves happened, last 21 sessions (30-min bars): overnight (prior close to open) vs regular session (open to close) ==
+KRE: 20 sessions 2026-11-06 to 2026-12-04: overnight sum 0.62% | session sum -8.86% | sessions closing below their open 13 of 20
+KBWB: 20 sessions 2026-11-06 to 2026-12-04: overnight sum 3.92% | session sum -10.1% | sessions closing below their open 13 of 20
+SPY: 20 sessions 2026-11-06 to 2026-12-04: overnight sum 3.04% | session sum -3.97% | sessions closing below their open 8 of 20
+
+== KRE by half-hour across the month (sum of % moves, prior bar close to bar close; first bar from the open; slots sum to the session total) ==
+       KRE_sum  SPY_sum   n
+slot                       
+09:30    -2.71     0.39  21
+10:00    -2.70    -5.56  21
+10:30    -3.89    -0.10  21
+11:00     0.61     0.58  21
+11:30    -1.35    -1.02  21
+12:00     1.32     1.70  21
+12:30     0.14    -1.05  21
+13:00    -0.20     0.32  20
+13:30    -0.53    -0.41  20
+14:00    -1.02    -0.78  20
+14:30    -0.53    -0.80  20
+15:00    -0.84    -1.02  20
+15:30    -0.75    -0.52  20
+first 90 min (09:30-10:59) KRE -9.3 SPY -5.27 ; rest of day KRE -3.16 SPY -3.01
+
+== the week (5-minute bars) ==
+week VWAP 67.52 week volume (5m bars) 131532084
+2026-11-30: open 70.54 high 70.62 at 09:30 low 69.31 at 10:30 close 69.4 | VWAP 69.77 close vs VWAP -0.54% | first hour -1.6% last hour -0.4% | open-to-close KRE -1.62% KBWB -0.99% SPY 0.03% | volume first hour share 34.44% last hour 31.94%
+2026-12-01: open 69.47 high 69.65 at 09:30 low 68.72 at 15:25 close 68.9 | VWAP 69.05 close vs VWAP -0.22% | first hour -0.59% last hour 0.02% | open-to-close KRE -0.82% KBWB -0.75% SPY 0.49% | volume first hour share 27.52% last hour 18.16%
+2026-12-02: open 68.96 high 69.38 at 10:00 low 68.41 at 15:55 close 68.45 | VWAP 68.83 close vs VWAP -0.55% | first hour 0.09% last hour -0.38% | open-to-close KRE -0.74% KBWB -0.25% SPY 0.12% | volume first hour share 29.44% last hour 32.89%
+2026-12-03: open 66.74 high 67.09 at 14:35 low 66.01 at 09:45 close 66.99 | VWAP 66.62 close vs VWAP 0.55% | first hour 0.02% last hour -0.03% | open-to-close KRE 0.37% KBWB 0.73% SPY 0.81% | volume first hour share 52.23% last hour 13.65%
+2026-12-04: open 67.67 high 67.93 at 09:30 low 66.4 at 15:00 close 66.76 | VWAP 66.76 close vs VWAP 0.0% | first hour -1.13% last hour -0.01% | open-to-close KRE -1.34% KBWB -1.45% SPY -0.81% | volume first hour share 14.2% last hour 22.81%
+daily bars this week: [(datetime.date(2026, 11, 30), 69.42, 70.62, 69.31, 15721500), (datetime.date(2026, 12, 1), 68.89, 69.65, 68.72, 18980100), (datetime.date(2026, 12, 2), 68.45, 69.38, 68.41, 10010400), (datetime.date(2026, 12, 3), 67.02, 67.09, 66.01, 47445496), (datetime.date(2026, 12, 4), 66.77, 67.93, 66.42, 27651867)]
+
+== longer views ==
+monthly close Nov-2026 69.42 10-month average 70.67 ; Dec so far 66.77
+months above the 10-month average in 2026: [('Jan', 68.81, 61.59), ('Feb', 66.77, 62.85), ('Mar', 65.15, 63.68), ('Apr', 69.85, 64.72), ('May', 69.61, 65.68), ('Jun', 74.85, 66.61), ('Jul', 76.06, 67.89), ('Aug', 73.56, 69.25), ('Sep', 69.44, 69.89), ('Oct', 72.01, 70.61), ('Nov', 69.42, 70.67), ('Dec', 66.77, 70.67)]
+weekly close 66.77 40-week avg 71.11 40-week slope over 10 weeks 0.43
+year-end closes {2019: 58.25, 2020: 51.95, 2021: 70.85, 2022: 58.74, 2023: 52.43, 2024: 60.35, 2025: 64.81, 2026: 66.77}
+all-time closing high 78.78 2022-01-14 ; 2023 low 36.08 2023-05-04 ; now vs ATH -15.24 %; now vs 2023 low 85.06 %
+KRE/SPY price ratio now vs its 5-year range: percentile 7.38 ; 1-year 9.52
+KRE/KBWB price ratio percentile 1-year 59.92 ; 3-month 49.21
