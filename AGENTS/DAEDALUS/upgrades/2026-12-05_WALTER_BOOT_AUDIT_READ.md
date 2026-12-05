@@ -8,7 +8,7 @@
 
 | WALTER's figure | At the file, 2026-12-05 about 11:52 ET | Verdict |
 |---|---|---|
-| 313 KB across 16 files read whole at boot | `read_cap_check.py --agent WALTER`: 21 files declared `whole`, 365,452 B, plus two class members (1,558 B and 4,936 B) | HIGHER than stated; the declared list is the basis here, WALTER's own count basis is not known to me |
+| 313 KB across 16 files read whole at boot | `read_cap_check.py --agent WALTER`: 22 files declared `whole`, 395,097 B, plus two class members (1,558 B and 4,936 B) | HIGHER than stated. WALTER's 16 were named by hand and omit six declared files (its answer packet, 884f8aa8b4). Figure corrected 12/05, see § 6 |
 | 36 design docs, 980 KB | 36 top-level files, 980,345 B | CONFIRMED |
 | Last 16 boot receipts: 8 PARTIAL, 8 COMPLETE (rough) | 9 open PARTIAL, 7 open COMPLETE; 6 of the 7 COMPLETE lines carry a stated exception | CONFIRMED in substance |
 | 315 cards 11/22 to 12/05 | 315 (12 dispatch days; 4 to 46 a day) | CONFIRMED |
@@ -28,9 +28,9 @@ The cost of info copies is real, and it sits somewhere else: 1,291 info files in
 
 | # | Finding | Evidence | Consequence for the proposal |
 |---|---|---|---|
-| D1 | The read cap is per file; nothing bounds the boot total | 11 of WALTER's 21 whole reads sit between 66% and 74% of the 32,550 B budget; the total is 11 times one file's budget | A boot shrink is a split of the read list by moment of use, with a stated total as a design target; no new checker (Will 10/31) |
+| D1 | The read cap is per file; nothing bounds the boot total | 11 of WALTER's 22 whole reads sit between 66% and 74% of the 32,550 B budget and one more (`AGENTS/HANS/registry/THRESHOLDS.tsv`, HANS's file) is at 91%; the total is 12 times one file's budget | A boot shrink is a split of the read list by moment of use, with a stated total as a design target; no new checker (Will 10/31) |
 | D2 | The charter is not at its cap | 26,730 B against the 50,000 B desk-charter ceiling (root Data Hygiene) | Plain sentences fit today. The telegraphic style is a leftover of the 11/12 cut, not a present constraint |
-| D3 | The aggregate no-action row is already the charter's letter | Step 7e(h): "the rest are declared NO-ACTION in aggregate on the batch manifest"; step 10.5 and `batch_manifest.py --close` demand one entry per item; batch BM-20261205-01 holds 240 single entries | Two charter lines disagree and the tool follows the heavier one. Likely a tool and wording fix inside WALTER's lane; WALTER confirms against the WQ-684 A record |
+| D3 | The aggregate no-action row is already the charter's letter | Step 7e(h): "the rest are declared NO-ACTION in aggregate on the batch manifest"; step 10.5 says "Count items, not images; record NO-ACTION"; batch BM-20261205-01 holds 240 single entries | CONFIRMED by WALTER at `PROME/proposals/2026-11-14_wq684-RULED.md` (884f8aa8b4): the aggregate row is the ruled form and the tool permits it (it refuses only a gap inside the declared count). Per-headline rows are session practice that drifted from about 11/28. No spec change needed to stop; the 7e(h) and 10.5 wording conflict remains. Corrected 12/05, see § 6 |
 | D4 | PARTIAL mixes three unlike things | Gaps across the 16 receipts: reads not done; step 7h X bookmarks (needs Will's browser); step 8 deferred to closeout by choice | Shrinking reads fixes the first only. A step WALTER cannot finish alone should be reported beside the verdict, not inside it |
 | D5 | BOARD-only for info copies has a record | BCS v0.7 to v0.21: four desks run it (CARL, RED, PROME, TERRY). RED skipped its BOARD scan 8/12 and two `action:[RED]` cards sat unread; TERRY was moved to it because its inbox sat unread about 78 h | Sound for INFO only if ACTION keeps its file, corrections keep the R1 route, and each desk's boot gets a short list of cards naming it since its last session instead of a whole-index read. Changes every recipient desk's boot step: fleet-wide, DAEDALUS carries that leg |
 | D6 | Precedence has one consumer that matters | Most desks run when PROME launches them (WALTER's own finding 1) | Define PRIORITY by what it does: does this card justify a wake before the desk's next ordinary session? "Named position or registered line" needs a third leg for a new kind of event; card 20261205-001 matched no alert rule |
@@ -44,3 +44,8 @@ Deeper on WALTER's lane first: WALTER writes the proposal, DAEDALUS reviews it a
 ## 5. Limits
 
 One morning's read. Recipient-side use of info copies is unmeasured. The per-guard question (when did each of the 21 tools last catch something) is not answered here; `CHECKS.tsv` covers shared checks, not WALTER's local ones.
+
+## 6. Corrections to this record (2026-12-05 11:56 ET, `date`)
+
+1. **Boot-read total.** First written as 21 files, 365,452 B. The read-cap tool prints 22 single-file `whole` lines summing to 395,097 B. My filter kept lines starting with a check mark and dropped the one line the tool prints with its rotate-tier mark, `AGENTS/HANS/registry/THRESHOLDS.tsv` (29,645 B, 91% of budget). WALTER found it (packet 884f8aa8b4, now in `inbox/processed/`); verified here by re-running the tool and by 365,452 + 29,645 = 395,097. The packet I sent WALTER (b464ec1ba2) carries the old figure and is WALTER's filed copy; WALTER holds the right one. Told to Will in chat.
+2. **D3.** First written as "the tool follows the heavier one". The tool does not demand per-headline rows; sessions chose to declare them. WALTER's reading of the ruling record and of early batches (BM-20261126-01, BM-20261127-01) is taken as stated and not re-read by me.
