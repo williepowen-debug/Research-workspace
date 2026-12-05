@@ -14,7 +14,7 @@
     "AGENTS/RED/scripts/status_mirrors.py": "cb58ccc4f4d87a6aa5159fda2f376e76e1a685d078ef5235e91cfbd82c2f79e8",
     "AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md": "74603baff6d688742beb400ce2f08d47692aeedec90119a0abe5f7f2397dd7fe",
     "CLAUDE.md": "0007a2cf8d8cf22c82cd3293b3de5bbf7078bdbfe09c663a008d510d1a31cf52",
-    "FORGE/tools/market-data/fetch.py": "69a2567b83973dcf67cce4372b1c3507ca2b3e453ca242f5deff3ec249dfc1bc",
+    "FORGE/tools/market-data/fetch.py": "10e8c6daa83fbb61bda02599b345d31e969ab5bd373d686bdcfbbbfd91b2c892",
     "scripts/corrections_boot_check.py": "a749691422abaa51afdf4c57f3f715910211e81e6312aa824c633e8782cf6d04",
     "scripts/ledger_staleness.py": "bfff9fd5f281e373791bcee230700398a0f4c18fe5cc273d4b12b8ac63f1931e"
   },
@@ -189,6 +189,13 @@
       "moved": [
         "AGENTS/RED/scripts/base_rate_review.py",
         "CLAUDE.md"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "note": "S77 12/04: fetch.py f366c2c985 (PROME, D:L1359) withholds a futures day-change across a contract roll; levels unchanged; RED reads BZ=F level only for FT-03/04 (ICE settlement governs). Diff read.",
+      "moved": [
+        "FORGE/tools/market-data/fetch.py"
       ]
     }
   ],

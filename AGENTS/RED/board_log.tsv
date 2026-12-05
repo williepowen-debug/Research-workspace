@@ -122,3 +122,8 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-04T10:24:23-05:00	2026-12-01_from-OTTO_chg-red-059-v4-age-match-reply	acted	INBOX_GENERAL	S76: converged; CHG-059 row noted, re-review 12/16 unchanged
 2026-12-04T10:24:23-05:00	2026-12-02_from-BOND_F2-2026-12-02-10-20Y-off-the-run-read	noted	INBOX_GENERAL	S76: F2 OFF-THE-RUN; CHG-055 noted for 12/15; no FT-11 window
 2026-12-04T10:24:23-05:00	2026-12-02_from-DAEDALUS_staleness-sweep-8	deferred	INBOX_GENERAL	S76: 3 asks deferred to 12/15 with reasons in the PROME memo
+2026-12-04T19:20:17-05:00	SIG-W-20261204-012	acted	BOARD	S77: NT 10-Q re-read at EDGAR by RED; CHG-057 MODERATE unchanged, route to STRONG not met; RED-32 registered
+2026-12-04T19:20:17-05:00	SIG-W-20261204-011	info-only	BOARD	S77: superseded by the filed NT 10-Q (-012)
+2026-12-04T19:20:17-05:00	SIG-W-20261204-007	acted	BOARD	S77 late log: UMich consumed at the S76-b re-derivation (expectations leg); logged now
+2026-12-04T19:20:17-05:00	SIG-W-20261204-008	noted	BOARD	S77: BCRED Q4 55pct third prorated quarter (BROCK fire); private-credit wrapper, no RED weight; issuer counter (requests down 13pct) travels
+2026-12-04T19:20:17-05:00	2026-12-04_from-PROME_nvidia-nt10q-early-wake-L1443	acted	INBOX_GENERAL	S77: wake D:L1450 worked; grade and tree research/2026-12-04_S77_NVDA_NT10Q_GRADE_AND_10Q_TREE.md
