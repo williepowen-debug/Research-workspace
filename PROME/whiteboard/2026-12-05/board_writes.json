@@ -1,0 +1,926 @@
+[
+ {
+  "op": "set",
+  "path": "board/meta",
+  "data": {
+   "v": 1,
+   "title": "PROME whiteboard",
+   "order": [
+    "e1",
+    "e2",
+    "e3",
+    "e4",
+    "e5",
+    "e6",
+    "e7",
+    "e8",
+    "e9",
+    "e10",
+    "e11",
+    "e12",
+    "e13",
+    "e14",
+    "e15",
+    "e16",
+    "e17",
+    "e18",
+    "e19",
+    "e20",
+    "e21",
+    "e22",
+    "e23",
+    "e24",
+    "e25",
+    "e26",
+    "e27",
+    "e28",
+    "e29",
+    "e30",
+    "e31",
+    "e32",
+    "e33",
+    "e34",
+    "e35",
+    "e36",
+    "e37",
+    "e38",
+    "e39",
+    "e40",
+    "e41",
+    "e42",
+    "e43",
+    "e44",
+    "e45",
+    "e46",
+    "e47",
+    "e48",
+    "e49",
+    "e50",
+    "e51",
+    "e52",
+    "e53",
+    "e54",
+    "e55",
+    "e56",
+    "e57",
+    "e58",
+    "e59",
+    "e60",
+    "e61",
+    "e62",
+    "e63"
+   ]
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e1",
+  "data": {
+   "type": "container",
+   "x": 0,
+   "y": 220,
+   "w": 1606,
+   "h": 574,
+   "text": "Next two weeks, one column per day: what happens, and which of your decisions fall due"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e2",
+  "data": {
+   "type": "container",
+   "x": 0,
+   "y": 846,
+   "w": 790,
+   "h": 490,
+   "text": "Ghawar flaring run: whole-field heat by night, to scale (BRENT)"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e3",
+  "data": {
+   "type": "container",
+   "x": 824,
+   "y": 846,
+   "w": 782,
+   "h": 490,
+   "text": "Desks today, Sat 12/05"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e4",
+  "data": {
+   "type": "shape",
+   "kind": "rect",
+   "x": 130,
+   "y": 244,
+   "w": 208,
+   "h": 526,
+   "color": "#f3f1ea",
+   "text": ""
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e5",
+  "data": {
+   "type": "shape",
+   "kind": "rect",
+   "x": 858,
+   "y": 244,
+   "w": 208,
+   "h": 526,
+   "color": "#f3f1ea",
+   "text": ""
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e6",
+  "data": {
+   "type": "text",
+   "x": 0,
+   "y": 0,
+   "text": "PROME whiteboard",
+   "size": "title"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e7",
+  "data": {
+   "type": "text",
+   "x": 0,
+   "y": 84,
+   "wrap": 1300,
+   "text": "What is waiting on you, what is coming, and what the desks returned today. As of Sat 12/05 14:45 ET. One decision has a near deadline: the oil card (WQ-848), before Monday's open; tonight's satellite count of the Saudi Ghawar field decides whether its trigger completes. Everything here restates figures the desks own; this board sets nothing."
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e8",
+  "data": {
+   "type": "text",
+   "x": 134,
+   "y": 250,
+   "text": "**Sat 12/5**",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e9",
+  "data": {
+   "type": "text",
+   "x": 238,
+   "y": 250,
+   "text": "**Sun 6**",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e10",
+  "data": {
+   "type": "text",
+   "x": 342,
+   "y": 250,
+   "text": "**Mon 7**",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e11",
+  "data": {
+   "type": "text",
+   "x": 446,
+   "y": 250,
+   "text": "**Tue 8**",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e12",
+  "data": {
+   "type": "text",
+   "x": 550,
+   "y": 250,
+   "text": "**Wed 9**",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e13",
+  "data": {
+   "type": "text",
+   "x": 654,
+   "y": 250,
+   "text": "**Thu 10**",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e14",
+  "data": {
+   "type": "text",
+   "x": 758,
+   "y": 250,
+   "text": "**Fri 11**",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e15",
+  "data": {
+   "type": "text",
+   "x": 862,
+   "y": 250,
+   "text": "**Sat 12**",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e16",
+  "data": {
+   "type": "text",
+   "x": 966,
+   "y": 250,
+   "text": "**Sun 13**",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e17",
+  "data": {
+   "type": "text",
+   "x": 1070,
+   "y": 250,
+   "text": "**Mon 14**",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e18",
+  "data": {
+   "type": "text",
+   "x": 1174,
+   "y": 250,
+   "text": "**Tue 15**",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e19",
+  "data": {
+   "type": "text",
+   "x": 1278,
+   "y": 250,
+   "text": "**Wed 16**",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e20",
+  "data": {
+   "type": "text",
+   "x": 1382,
+   "y": 250,
+   "text": "**Thu 17**",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e21",
+  "data": {
+   "type": "text",
+   "x": 1486,
+   "y": 250,
+   "text": "**Fri 18**",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e22",
+  "data": {
+   "type": "text",
+   "x": 24,
+   "y": 288,
+   "wrap": 100,
+   "text": "What happens",
+   "size": "small",
+   "color": "ink"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e23",
+  "data": {
+   "type": "text",
+   "x": 24,
+   "y": 534,
+   "wrap": 100,
+   "text": "Your decisions, on the day each is due",
+   "size": "small",
+   "color": "ink"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e24",
+  "data": {
+   "type": "text",
+   "x": 134,
+   "y": 288,
+   "wrap": 96,
+   "text": "**~21:30 ET** Ghawar night 8 count",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e25",
+  "data": {
+   "type": "text",
+   "x": 238,
+   "y": 288,
+   "wrap": 96,
+   "text": "**07:00 ET** night 8 check-by\n**18:00 ET** futures reopen",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e26",
+  "data": {
+   "type": "text",
+   "x": 342,
+   "y": 288,
+   "wrap": 96,
+   "text": "**Night 9** known: run can end at the earliest\n**Levels page** rebuilt after close\n**BOND, OTTO, KREW** follow-ups",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e27",
+  "data": {
+   "type": "text",
+   "x": 446,
+   "y": 288,
+   "wrap": 96,
+   "text": "**SAM** wake, then TERRY's yen-note fix",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e28",
+  "data": {
+   "type": "text",
+   "x": 550,
+   "y": 288,
+   "wrap": 96,
+   "text": "**Fed** decision",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e29",
+  "data": {
+   "type": "text",
+   "x": 654,
+   "y": 288,
+   "wrap": 96,
+   "text": "**WALTER's** process changes B to G start",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e30",
+  "data": {
+   "type": "stroke",
+   "x": 24,
+   "y": 520,
+   "points": [
+    0,
+    0,
+    1558,
+    0
+   ],
+   "color": "ink",
+   "width": 1
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e31",
+  "data": {
+   "type": "shape",
+   "kind": "rounded",
+   "x": 342,
+   "y": 534,
+   "w": 96,
+   "h": 84,
+   "color": "pink",
+   "size": "small",
+   "text": "848 Oil card (USO), before 09:30 ET"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e32",
+  "data": {
+   "type": "shape",
+   "kind": "rounded",
+   "x": 654,
+   "y": 534,
+   "w": 96,
+   "h": 84,
+   "color": "white",
+   "size": "small",
+   "text": "835 OSPREY step-down rule"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e33",
+  "data": {
+   "type": "shape",
+   "kind": "rounded",
+   "x": 758,
+   "y": 534,
+   "w": 96,
+   "h": 84,
+   "color": "white",
+   "size": "small",
+   "text": "838 Broker-file reader"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e34",
+  "data": {
+   "type": "shape",
+   "kind": "rounded",
+   "x": 758,
+   "y": 630,
+   "w": 96,
+   "h": 84,
+   "color": "white",
+   "size": "small",
+   "text": "839 MIDAS gold/silver contracts"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e35",
+  "data": {
+   "type": "shape",
+   "kind": "rounded",
+   "x": 1174,
+   "y": 534,
+   "w": 96,
+   "h": 84,
+   "color": "white",
+   "size": "small",
+   "text": "834 Gate wording batch (13)"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e36",
+  "data": {
+   "type": "shape",
+   "kind": "rounded",
+   "x": 1382,
+   "y": 534,
+   "w": 96,
+   "h": 84,
+   "color": "white",
+   "size": "small",
+   "text": "840 WALTER Gmail read (held)"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e37",
+  "data": {
+   "type": "shape",
+   "kind": "rounded",
+   "x": 1486,
+   "y": 534,
+   "w": 96,
+   "h": 84,
+   "color": "white",
+   "size": "small",
+   "text": "836 OSPREY and Bloomberg"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e38",
+  "data": {
+   "type": "text",
+   "x": 134,
+   "y": 734,
+   "wrap": 1420,
+   "size": "small",
+   "text": "Off this scale: 837 HAWK shipping test (12/31) · 825 ISHM factory test (1/4) · your hands, no date: 728 laptop memory cap, 695 PJM price-feed key. Pink = due next. Grey band = weekend."
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e39",
+  "data": {
+   "type": "shape",
+   "kind": "rect",
+   "x": 40,
+   "y": 1035,
+   "w": 56,
+   "h": 131,
+   "color": "blue",
+   "text": ""
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e40",
+  "data": {
+   "type": "text",
+   "x": 40,
+   "y": 1011,
+   "text": "1,308",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e41",
+  "data": {
+   "type": "text",
+   "x": 40,
+   "y": 1176,
+   "text": "N3\n11/30",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e42",
+  "data": {
+   "type": "shape",
+   "kind": "rect",
+   "x": 124,
+   "y": 1025,
+   "w": 56,
+   "h": 141,
+   "color": "blue",
+   "text": ""
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e43",
+  "data": {
+   "type": "text",
+   "x": 124,
+   "y": 1001,
+   "text": "1,408",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e44",
+  "data": {
+   "type": "text",
+   "x": 124,
+   "y": 1176,
+   "text": "N4\n12/01",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e45",
+  "data": {
+   "type": "shape",
+   "kind": "rect",
+   "x": 208,
+   "y": 1097,
+   "w": 56,
+   "h": 69,
+   "color": "blue",
+   "text": ""
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e46",
+  "data": {
+   "type": "text",
+   "x": 208,
+   "y": 1073,
+   "text": "689",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e47",
+  "data": {
+   "type": "text",
+   "x": 208,
+   "y": 1176,
+   "text": "N5\n12/02",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e48",
+  "data": {
+   "type": "shape",
+   "kind": "rect",
+   "x": 292,
+   "y": 967,
+   "w": 56,
+   "h": 199,
+   "color": "blue",
+   "text": ""
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e49",
+  "data": {
+   "type": "text",
+   "x": 292,
+   "y": 943,
+   "text": "1,991",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e50",
+  "data": {
+   "type": "text",
+   "x": 292,
+   "y": 1176,
+   "text": "N6\n12/03",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e51",
+  "data": {
+   "type": "shape",
+   "kind": "rect",
+   "x": 376,
+   "y": 1024,
+   "w": 56,
+   "h": 142,
+   "color": "blue",
+   "text": ""
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e52",
+  "data": {
+   "type": "text",
+   "x": 376,
+   "y": 1000,
+   "text": "1,424",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e53",
+  "data": {
+   "type": "text",
+   "x": 376,
+   "y": 1176,
+   "text": "N7\n12/04",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e54",
+  "data": {
+   "type": "shape",
+   "kind": "rect",
+   "x": 460,
+   "y": 1046,
+   "w": 56,
+   "h": 120,
+   "hollow": true,
+   "stroke": "ink",
+   "size": "small",
+   "text": "?"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e55",
+  "data": {
+   "type": "text",
+   "x": 460,
+   "y": 980,
+   "wrap": 110,
+   "text": "elevated about 85% (BRENT, unscored)",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e56",
+  "data": {
+   "type": "text",
+   "x": 460,
+   "y": 1176,
+   "text": "N8\ntonight",
+   "size": "small"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e57",
+  "data": {
+   "type": "stroke",
+   "x": 30,
+   "y": 1156,
+   "points": [
+    0,
+    0,
+    504,
+    0
+   ],
+   "color": "terracotta",
+   "width": 2
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e58",
+  "data": {
+   "type": "text",
+   "x": 40,
+   "y": 1228,
+   "wrap": 480,
+   "size": "small",
+   "text": "MW, largest night pass. Red line = 100 MW; a night is elevated at 100 MW and 10 times the 60-night median. Nights 1 and 2 (11/28, 11/29) were also elevated; their values are not drawn. N5 and N7 were read under cloud, so they are floors."
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e59",
+  "data": {
+   "type": "text",
+   "x": 40,
+   "y": 874,
+   "wrap": 480,
+   "text": "Seven elevated nights running, level with September 2019. Night 6 is the highest in the archive.",
+   "size": "body"
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e60",
+  "data": {
+   "type": "text",
+   "x": 584,
+   "y": 874,
+   "wrap": 182,
+   "text": "**What ends it:** nights 8 AND 9 both not elevated. Earliest: Mon 12/07."
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e61",
+  "data": {
+   "type": "text",
+   "x": 584,
+   "y": 982,
+   "wrap": 182,
+   "text": "**Not known:** no Aramco or ministry statement. Heat gives no barrels."
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e62",
+  "data": {
+   "type": "text",
+   "x": 584,
+   "y": 1090,
+   "wrap": 182,
+   "text": "**Oil card (848):** elevated tonight completes its Ghawar trigger; not elevated under a clear sky cancels it. Forecast sky: clear. The card still needs your approval."
+  }
+ },
+ {
+  "op": "set",
+  "path": "elements/e63",
+  "data": {
+   "type": "table",
+   "x": 848,
+   "y": 874,
+   "size": "small",
+   "textAlign": "left",
+   "cols": {
+    "c1": {
+     "at": 1,
+     "w": 116
+    },
+    "c2": {
+     "at": 2,
+     "w": 456
+    },
+    "c3": {
+     "at": 3,
+     "w": 162
+    }
+   },
+   "rows": {
+    "r1": {
+     "at": 1,
+     "c1": "Desk",
+     "c2": "What it returned",
+     "c3": "State"
+    },
+    "r2": {
+     "at": 2,
+     "c1": "BRENT",
+     "c2": "Ghawar night 7 elevated, 1,424 MW, seventh night",
+     "c3": "closed out"
+    },
+    "r3": {
+     "at": 3,
+     "c1": "YURI",
+     "c2": "Forecast YUR-010 a miss (Brier 0.2025); score held at 3",
+     "c3": "closed out"
+    },
+    "r4": {
+     "at": 4,
+     "c1": "FALCON",
+     "c2": "Gulf card: 4 tanker reports, F-16 cause unknown; no letter moved",
+     "c3": "closed out"
+    },
+    "r5": {
+     "at": 5,
+     "c1": "TERRY",
+     "c2": "One not-fired USO card (848); no Gulf card",
+     "c3": "closed out"
+    },
+    "r6": {
+     "at": 6,
+     "c1": "KREW",
+     "c2": "Wording corrected after CATO's brief; no figure moved",
+     "c3": "closed out"
+    },
+    "r7": {
+     "at": 7,
+     "c1": "WALTER",
+     "c2": "June Florida card corrected; summary step retired (850)",
+     "c3": "live, your window"
+    },
+    "r8": {
+     "at": 8,
+     "c1": "DAEDALUS",
+     "c2": "Read-size check fixed (851); weekly scorecard",
+     "c3": "live, your window"
+    },
+    "r9": {
+     "at": 9,
+     "c1": "CATO",
+     "c2": "4 findings: 3 repaired, 1 waits for SAM Tue 12/08",
+     "c3": "brief delivered"
+    }
+   },
+   "fills": {
+    "r5": {
+     "c2": "pink"
+    }
+   }
+  }
+ }
+]
