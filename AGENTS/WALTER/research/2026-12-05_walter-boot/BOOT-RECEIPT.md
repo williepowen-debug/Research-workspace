@@ -37,6 +37,6 @@ Written 2026-12-05T16:31:13Z. Runtime: Claude Code CLI, model Fable 5.2 (claude-
 - Fired logs read at their tails only. CARL and RED LIAISON latest turns not read.
 - HY OAS for 12/4 not posted: the single-session safety net is UNKNOWN until FRED posts Monday.
 - reads_check: READS-CAP UNKNOWN (WALTER's attestation date in PROME's READS.tsv predates boot-protocol changes; the manifest is PROME's file).
-- Push held: other desks' uncommitted files are in the tree and PROME is live with unpushed commits.
+- Push: CORRECTED 2026-12-05 11:3x ET. The first version of this line said the push was held because other desks had uncommitted files in the tree. That was WALTER's misreading of BOARD_CONSUMPTION_SPEC §7 ("Foreign uncommitted work holds no WALTER push", Will, November 6, 2026: such work does NOT hold a push). Pushed by scripts/safe-push.sh after PROME's reply: "Pushed. CONFIRMED: HEAD 70fc12c4de is on origin/master (fresh fetch)."; cards commit 3ac4105847 is an ancestor of origin/master. Delivery log reconciled: 37 rows pending to delivered, 0 orphans.
 - Connectors not connected: discord, definite, mtnewswire. Telegram retired. CME never contacted. Quartr not subscribed.
 - Carried, not done: dispatch_card commit-path list and test; Frisco named-CRE case entry; READS.tsv:940 note to PROME; retirement review; ICI money-fund weekly unread.
