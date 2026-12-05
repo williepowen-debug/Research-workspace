@@ -16,7 +16,7 @@
 | Class | Market — AI-capex / semiconductor / memory cycle as systemic-risk transmission, "not a semiconductor-earnings desk" | `CLAUDE.md:4-5`; ROSTER row `PROME/ROSTER.md:92` |
 | Channels | Five core, composite /25: S1 concentration · S2 memory · S3 power · S4 supply (Taiwan/export controls) · S5 financing (core since 2026-08-03) | `CLAUDE.md:77-85` |
 | Shared root | S1, S3 and S5 share one AI-demand root, counted once; S4 is the only cleanly independent root; S5 independence unsupported this quarter (WQ-689 B) | `CLAUDE.md:19`; `STATUS.md:31` |
-| State at cutoff | 15/25 (S1 3 · S2 2 · S3 3 · S4 3 · S5 4); fired channels 1 of 5 (S5, two events) | `STATUS.md:25`, `:65` |
+| State at cutoff | 15/25 (S1 3 · S2 2 · S3 3 · S4 3 · S5 4); fired channels 1 of 5 (S5, two events). **Since cutoff: 16/25 from 2026-12-04** (S2 2 → 3 on VULCAN's rule pre-stated 10/15, TrendForce 11/19 NAND contract forecast cut, KB-VULCAN-536; the S2 band is NOT FIRED; fired channels still 1 of 5; S2 shares the AI-demand root, counted once) | `STATUS.md:25`, `:65` at cutoff; `STATUS.md:27` on 12/05 |
 | Routing | Out to VIOLET, HENRY, WATT, CARL, ZHAO/HAWK, BROCK, LIQUID; in from ZHAO, HAWK | `CLAUDE.md:6`, `:152-159` |
 | Reports to / built | PROME; built by DAEDALUS 2026-07-10 | `CLAUDE.md:7` |
 
