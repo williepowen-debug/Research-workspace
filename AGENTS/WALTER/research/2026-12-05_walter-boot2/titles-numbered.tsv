@@ -1,0 +1,90 @@
+n	class	label	article_date	stale	agents	title
+1	NEW_ALERT	bank-stress	Sun, 29 Nov 2026 20:47:31 GMT	0	REGINALD,LIQUID	United Fidelity Bank shut in biggest US bank failure in 2 years, First Citizens buys assets - Kitco
+2	NEW_ALERT	bank-stress	Tue, 01 Dec 2026 17:39:12 GMT	0	REGINALD,LIQUID	Lawmakers grill regulators over Indiana bank failure - Punchbowl News
+3	NEW_WATCH	labor-layoffs	Sat, 05 Dec 2026 19:28:38 GMT	0	LABOR	Mayor-elect Crist plans St. Pete hiring freeze - Tampa Bay Times
+4	NEW_WATCH	labor-layoffs	Sat, 05 Dec 2026 13:27:00 GMT	0	LABOR	St. Petersburg Mayor-elect Charlie Crist announces hiring freeze following passage of Amendment 3 - wtsp.com
+5	NEW_WATCH	memory-cycle	Thu, 03 Dec 2026 09:28:45 GMT	0	VULCAN	[News] Tesla Reportedly Scraps AI4.5 Over Memory Bottlenecks, Eyes Intel Foundry Backup Amid Terafab Delays - TrendForce
+6	NEW_WATCH	memory-pricing	Thu, 03 Dec 2026 04:06:00 GMT	0	VULCAN	Sandisk Shares Plunge 35% as NAND Price Fears Mount, but Analysts See 180% Upside - BigGo Finance
+7	NEW_WATCH	memory-pricing	Thu, 03 Dec 2026 23:29:54 GMT	0	VULCAN	TrendForce AI Server Forecast Points to 2027 Growth - remio
+8	NEW_WATCH	memory-pricing	Mon, 30 Nov 2026 05:35:03 GMT	0	VULCAN	When Could DRAM Contract Prices Fall? TrendForce’s 2028 Forecast - NeoTeo
+9	NEW	BBC World	Sat, 05 Dec 2026 21:48:29 GMT	0		US military executes Fort Hood attacker by firing squad
+10	NEW	BBC World	Sat, 05 Dec 2026 22:02:07 GMT	0		Three foreigners among eight killed in militant attack on Pakistan mine
+11	NEW	BBC World	Sat, 05 Dec 2026 20:46:13 GMT	0		Luigi Mangione's lawyers ask for 25-year maximum sentence
+12	NEW	BBC World	Sat, 05 Dec 2026 18:55:01 GMT	0		Hezbollah says it is launching political movement to defend its existence
+13	NEW	BBC World	Sat, 05 Dec 2026 16:59:38 GMT	0		Trump renames California forest after film star John Wayne
+14	NEW	BBC World	Sat, 05 Dec 2026 20:16:36 GMT	0		Greece tax site temporarily taken offline over cyber-attack
+15	NEW	BBC World	Sat, 05 Dec 2026 15:55:50 GMT	0		Cuba condemns plane dropping leaflets over 'violation' of its airspace
+16	NEW	BBC World	Sat, 05 Dec 2026 06:56:25 GMT	0		Meet the face behind a viral AI chatbot
+17	NEW	BBC World	Fri, 04 Dec 2026 14:19:25 GMT	0		What we know about deadly accident at Russian nuclear centre
+18	NEW	BBC World	Fri, 04 Dec 2026 23:00:13 GMT	0		Why are Cubans scavenging for goods on a beach?
+19	NEW	FT	Sat, 05 Dec 2026 19:33:59 GMT	0		OpenAI and Anthropic accelerate plans to overhaul encryption systems
+20	NEW	FT	Sat, 05 Dec 2026 15:37:42 GMT	0		Eric Trump joins New York hedge fund targeting ‘special situations’
+21	NEW	FT	Sat, 05 Dec 2026 21:07:45 GMT	0		US military executes Fort Hood murderer by firing squad
+22	NEW	ai-capex	Thu, 03 Dec 2026 12:08:00 GMT	0	VULCAN,HENRY	Steve Eisman: AI Capex Is Half of US GDP Growth — and the 2027 Reckoning Is a Financing Problem - BigGo Finance
+23	NEW	ai-dc-force-majeure	Mon, 30 Nov 2026 09:01:10 GMT	0	VULCAN,LIQUID	The AI boom has a debt problem. Washington has a bailout problem. - Blaze Media
+24	NEW	ai-training-pause	Wed, 02 Dec 2026 17:22:57 GMT	0	VULCAN	Uncrustables face shortage risk as demand exceeds plant capacity - JournalArta
+25	NEW	ai-training-pause	Wed, 02 Dec 2026 23:15:19 GMT	0	VULCAN	Global Stock Markets Fall as Anthropic Shares Slide - JournalArta
+26	NEW	china-asia	Thu, 03 Dec 2026 02:46:17 GMT	0	ZHAO	PBoC’s Pan says we will assess AI impact, keep policy supportive – Reuters - FXStreet
+27	NEW	china-asia	Tue, 01 Dec 2026 01:15:34 GMT	0	ZHAO	PBOC sets USD/CNY reference rate at 6.7069 vs. 6.7080 previous - FXStreet
+28	NEW	china-asia-2	Fri, 04 Dec 2026 08:17:37 GMT	0	ZHAO	Morgan Stanley lowers Hong Kong's home price growth this year to 9pc - The Standard (HK)
+29	NEW	china-asia-2	Fri, 04 Dec 2026 02:22:11 GMT	0	ZHAO	Global Steel Demand to Rise 1.7% Next Year on India's Growth Amid China's Weakness - 파이낸셜뉴스
+30	NEW	china-asia-3	Thu, 03 Dec 2026 07:44:31 GMT	0	ZHAO	S. Korean won hits 26-month high against US dollar - The Korea Herald
+31	NEW	climate-macro	Sat, 05 Dec 2026 16:31:00 GMT	0	AEOLUS	El Nino could change South Florida estuaries this winter - WPBF
+32	NEW	climate-macro	Thu, 03 Dec 2026 08:00:00 GMT	0	AEOLUS	El Niño / La Niña Phenomena - World Meteorological Organization WMO
+33	NEW	cre-stress	Sat, 05 Dec 2026 14:02:38 GMT	0	REGINALD	Portsmouth Leads NH In Office Vacancy Drop, Dover Stronger Than It Looks - Patch
+34	NEW	eu-sovereign-spreads	Fri, 04 Dec 2026 08:29:41 GMT	0	HANS	French Bond Yields Fall as Right-Wing Cannes Mayor Lisnard Emerges as Presidential Contender - 매일경제
+35	NEW	florida	Fri, 04 Dec 2026 21:23:00 GMT	0	CORAL,HOMER	Citizens CEO Tim Cerio to step down - WFLX
+36	NEW	funding-stress	Wed, 02 Dec 2026 22:33:02 GMT	0	LIQUID	New Jersey Resources takes $100M term loan from PNC Bank - Dealroom
+37	NEW	gas-supply	Sat, 05 Dec 2026 10:53:00 GMT	0	HENRY,BRENT	Africa's richest man pitched a 'people's IPO.' He made $29 billion; debut-day buyers are underwater - Fortune
+38	NEW	gpu-obsolescence-2	Thu, 03 Dec 2026 11:22:12 GMT	0	VULCAN,BROCK	JPMorgan - Asia Technology: Key Takeaways from the Expert Call on Recent Trends in the AI Computing Power Leasing Market - 富途牛牛
+39	NEW	gpu-obsolescence-4	Mon, 30 Nov 2026 05:05:08 GMT	0	VULCAN,BROCK	“From AI Growth Hopes to Fears of Financial Distress”: Wall Street Hedging Surges as Falling Stocks and Data Center Construction Delays Fuel Bubble Warnings - https://economy.ac/
+40	NEW	gpu-obsolescence-4	Sat, 05 Dec 2026 18:07:55 GMT	0	VULCAN,BROCK	All-New VinFast VF 8 boasts 10-year warranty, among the best in the local D-SUV segment - Manila Standard
+41	NEW	gulf-theater-2	Thu, 03 Dec 2026 20:05:22 GMT	0	FALCON,BRENT	Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower - Al Jazeera
+42	NEW	gulf-theater-2	Wed, 02 Dec 2026 16:02:13 GMT	0	FALCON,BRENT	Yemen’s southern separatists see opening for resurgence after Houthi gains - Al Jazeera
+43	NEW	gulf-theater-3	Sat, 05 Dec 2026 13:34:38 GMT	0	FALCON,BRENT	Tanker attacked off UAE’s Fujairah coast, UK maritime agency says - US Muslims
+44	NEW	gulf-theater-3	Sat, 05 Dec 2026 12:52:00 GMT	0	FALCON,BRENT	UKMTO reports tanker 'incident' off UAE's Fujairah - Middle East Eye
+45	NEW	gulf-theater-4	Sat, 05 Dec 2026 10:25:51 GMT	0	FALCON,BRENT	Yemen’s Houthis Say They Targeted Two Saudi Tankers; Source Says Encelia Hit by Missile - EnergyNow.com
+46	NEW	gulf-theater-4	Sat, 05 Dec 2026 21:12:00 GMT	0	FALCON,BRENT	Oil tanker hit in UAE, all Indian sailors safe; 19 nationals killed since February - The Times of India
+47	NEW	gulf-theater-4	Sat, 05 Dec 2026 18:04:57 GMT	0	FALCON,BRENT	Tanker Struck By Unidentified Projectile Off UAE - gCaptain
+48	NEW	gulf-theater-4	Sat, 05 Dec 2026 15:39:05 GMT	0	FALCON,BRENT	UKMTO reports two incidents involving oil tankers off UAE coast - سانا
+49	NEW	gulf-theater-4	Sat, 05 Dec 2026 08:46:14 GMT	0	FALCON,BRENT	Report: Tanker hit by 'unidentified munition' near UAE, no casualties - Ynetnews
+50	NEW	gulf-theater-4	Sat, 05 Dec 2026 08:35:58 GMT	0	FALCON,BRENT	Projectile hits tanker off Fujairah in second incident in two days, UKMTO says - Iran International
+51	NEW	homebuilder-earnings	Thu, 03 Dec 2026 23:12:00 GMT	0	HOMER	LGI Homes, Inc. Reports November 2026 Home Closings - Yahoo Finance
+52	NEW	homebuilder-earnings	Sat, 05 Dec 2026 13:16:25 GMT	0	HOMER	Is PulteGroup (PHM) Undervalued As Earnings Near In January 2027? - Yahoo Finance Singapore
+53	NEW	housing	Thu, 03 Dec 2026 18:03:32 GMT	0	HOMER,CARL	Mortgage Rates Ease in November as Equity Markets Cool - Eye On Housing
+54	NEW	housing	Thu, 03 Dec 2026 08:01:00 GMT	0	HOMER,CARL	Mortgage rates Thursday, Dec. 3, 2026 - Fortune
+55	NEW	housing	Fri, 04 Dec 2026 17:27:52 GMT	0	HOMER,CARL	Weak Jobs Report and Tech Stock Selloff Send Mortgage Rates Lower - The Truth About Mortgage
+56	NEW	housing	Fri, 04 Dec 2026 19:22:24 GMT	0	HOMER,CARL	Mortgage Rates Moderately Lower After Jobs Data - Mortgage News Daily
+57	NEW	japan-boj	Fri, 04 Dec 2026 11:32:53 GMT	0	SAM	Yen Risks Further Slide After US-Japan Talks as Jobs Loom - Bloomberg.com
+58	NEW	labor-layoffs	Sat, 05 Dec 2026 14:00:00 GMT	0	LABOR	Archer Aviation Layoffs Decimate Wisk Aero - FLYING Magazine
+59	NEW	labor-layoffs	Sat, 05 Dec 2026 11:00:00 GMT	0	LABOR	He's been laid off 6 times, including twice by Microsoft. Now he's struggling to find work and running out of savings. - Business Insider
+60	NEW	labor-layoffs	Sat, 05 Dec 2026 19:20:00 GMT	0	LABOR	Flock Safety announces layoffs affecting 28% of its workforce - ABC10
+61	NEW	labor-nfp	Fri, 04 Dec 2026 13:30:59 GMT	0	LABOR	Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed - CNBC
+62	NEW	labor-nfp	Fri, 04 Dec 2026 14:33:18 GMT	0	LABOR	VIEW Soft November jobs report complicates Fed math - Reuters
+63	NEW	labor-nfp	Fri, 04 Dec 2026 10:44:54 GMT	0	LABOR	U.S. Hiring Stalls - The New York Times
+64	NEW	labor-nfp	Fri, 04 Dec 2026 14:14:12 GMT	0	LABOR	November jobs report: US unexpectedly lost 6,000 jobs - CNN
+65	NEW	labor-nfp	Sat, 05 Dec 2026 13:23:39 GMT	0	LABOR	Six Takeaways from the November Jobs Report - Center for Economic and Policy Research
+66	NEW	memory-cycle	Sat, 05 Dec 2026 18:15:00 GMT	0	VULCAN	Exclusive: Qualcomm's Firewheel AI coprocessor brings its own HBM-class memory to phones - Notebookcheck
+67	NEW	memory-pricing	Wed, 02 Dec 2026 18:27:27 GMT	0	VULCAN	DRAM Prices Could Ease in 2028: What IT Buyers Should Do Now - TechRepublic
+68	NEW	metals	Wed, 02 Dec 2026 08:00:00 GMT	0	MIDAS	Silver Futures - CME Group
+69	NEW	metals	Thu, 03 Dec 2026 23:52:35 GMT	0	MIDAS	Aluminum Futures - CME Group
+70	NEW	metals	Thu, 03 Dec 2026 15:32:13 GMT	0	MIDAS	Micro Gold Futures - CME Group
+71	NEW	pe-insurance	Sat, 05 Dec 2026 09:28:01 GMT	0	BROCK,SHADE	Why (ATHS) Price Action Is Critical for Tactical Trading - Stock Traders Daily
+72	NEW	pgm-producers	Sat, 05 Dec 2026 18:38:58 GMT	0	MIDAS	Platinum stocks from Implats and Valterra to Bravo Mining - Mugglehead Investment Magazine
+73	NEW	pgm-producers	Wed, 02 Dec 2026 10:46:56 GMT	0	MIDAS	Northam Platinum Holdings Ltd (7JR.HM) analyst ratings, estimates and forecasts - Yahoo Finance UK
+74	NEW	position-banks	Sat, 05 Dec 2026 16:13:00 GMT	0	REGINALD	Norway vs. Wales (5 Dec, 2026) Team Stats - ESPN India
+75	NEW	position-banks	Sat, 05 Dec 2026 16:35:00 GMT	0	REGINALD	Norway vs. Wales (6 Dec, 2026) Live Score - ESPN
+76	NEW	position-banks	Sat, 05 Dec 2026 16:08:55 GMT	0	REGINALD	Norway vs. Wales (5 Dec, 2026) Live Score - ESPN India
+77	NEW	power-grid	Sat, 05 Dec 2026 15:06:04 GMT	0	WATT,VULCAN	ERCOT Drops Data-Center GPS Locations From Planned Public Release, Extends Developer Deadline to Dec. 15 - The Texas Dispatch
+78	NEW	power-grid	Sat, 05 Dec 2026 14:01:05 GMT	0	WATT,VULCAN	Ohio manufacturers urge federal regulators to ‘retool’ energy markets - The Highland County Press
+79	NEW	private-credit	Sat, 05 Dec 2026 18:00:00 GMT	0	BROCK	RBA FOI documents reveal financial contagion fears - ABC News & Headlines – Australian Broadcasting Corporation
+80	NEW	private-credit	Sat, 21 Nov 2026 12:51:40 GMT	1	BROCK	SWIB's Long-term Approach on Private Credit Investments - Wisconsin Department of Employee Trust Funds | ETF (.gov)
+81	NEW	russia-ukraine-energy	Sat, 05 Dec 2026 10:17:00 GMT	0	OSPREY,BRENT	An empty sea. How Ukraine halted Russian shipping in the Black Sea and the Sea of Azov - Texty.org.ua
+82	NEW	shade-D4	Mon, 30 Nov 2026 15:53:00 GMT	0	SHADE	Toto Wolff criticises TWG Global's early Cadillac share sale as "all show, no substance" - 懂球帝
+83	NEW	shade-D4	Mon, 30 Nov 2026 19:50:00 GMT	0	SHADE	Toto Wolff criticises Cadillac share sale as "show without substance" - 懂球帝
+84	NEW	treasury-moves	Sat, 05 Dec 2026 19:20:15 GMT	0	BOND,HENRY	Treasury Yields Fall After November Jobs Decline - Oz Arab Media
+85	NEW	vol-regime	Fri, 04 Dec 2026 04:30:40 GMT	0	VIOLET	The Bank Models Say the Machines Are Done Selling. So Who's Still Hitting the Bid? - The Dark Side Of The Boom
+86	KNOWN	cruise-operators	Sat, 05 Dec 2026 16:29:09 GMT	0	CRUISE	Royal Caribbean passenger reveals daughter’s fears of ‘killer on ship’ after Georgia firefighter reported missing - New York Post
+87	KNOWN	cruise-operators	Sat, 05 Dec 2026 04:52:00 GMT	0	CRUISE	MSC Cruises vs Royal Caribbean vs Carnival: 2026 Comparison - Everything-PR
+88	KNOWN	cruise-operators	Sat, 05 Dec 2026 16:59:14 GMT	0	CRUISE	Norwegian Cruise Line’s Port Canaveral Credit Offer Ends Dec. 7 - deeparrival.com
+89	KNOWN	cruise-operators	Sat, 05 Dec 2026 20:10:06 GMT	0	CRUISE	Can Norwegian Cruise Line Holdings (NCLH) Turn Great Stirrup Cay Into A Revenue Driver? - Simply Wall St

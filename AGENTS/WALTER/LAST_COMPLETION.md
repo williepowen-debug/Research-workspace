@@ -4,6 +4,15 @@
 
 ## RESUME (do these first)
 
+**REOPENED: second boot Sat 2026-12-05 evening (Will, 17:44 ET, 'lets boot up WALTER'; same session walter-97). A closeout for this second sitting is OWED; until it runs, this block is current and overrides the lines below where they differ.** Receipt: research/2026-12-05_walter-boot2/BOOT-RECEIPT.md (PARTIAL).
+- Cards now run **20261205-001 to -007**: 006 PRIORITY (FALCON, BRENT, TERRY), Gulf follow-up that corrects 001 on two points (COR-20261205-06, date_cap 2026-12-19; banner on 001); 007 ROUTINE small items. Not pushed at this writing: mid-session pushes are Will-coordinated; delivery rows stay pending until a push.
+- Inbox empty: two PROME packets consumed (closeout asks answered; Baker Hughes email alert candidate). Item 6 below is CLOSED (request archived at archive/outbox/2026-12-05/). The Baker Hughes weekly rig count alert is a conditional step under WILL_QUEUE 840 (unruled; no mailbox read granted): research/2026-12-04_walter-c7/GMAIL-FEED-PLAN.md addendum.
+- Research-Intake marked through data/2026-12-05/news.json again (22:21Z collection, 89 titles, receipt 31abfe982926). Bookmarks marked (3). Flood marked 22:5xZ (nothing new). Dropzone empty.
+- Nvidia EDGAR check 2026-12-05T22:52:09Z: no 10-Q yet. Threshold scan 22:47Z: nothing fired, readings unchanged from the morning.
+- Card 006 open points for the next Gulf read: which UKMTO report (9 nm Friday or 10 nm Saturday) carries the injured crew; whether the IRGC's five tankers are UKMTO's four; any Iranian claim of responsibility (none found 12/5).
+- Own miss to fix at the next helper brief: the verify brief listed the day's refused sites but not the fleet stop list, and the helper made one request to ukmto.org (a recorded stop; HTTP 403, not retried). Put PROME's stop list (PROME/reports/2026-12-04_one-try-pass/) in every helper brief. New stops met today: futunn.com (block page), freemalaysiatoday.com (bot challenge); PROME told.
+- Title skim: per-item manifest rows were written again for BM-20261205-04 (89 rows), not the one aggregate row the line below asks for; no harm, the line still stands for the next batch.
+
 **Sweep state at close:** BOARD cards today run **20261205-001 to -005**. Inbox empty at close (three DAEDALUS packets and one VULCAN packet consumed today). Research-Intake marked through data/2026-12-05/news.json at the boot (receipt cb3083f847cd, 240 titles); not re-scanned after that. Bookmarks marked at boot (27). Flood alerts marked at closeout (nothing new). Dropzone empty at boot.
 
 **Time-bound:**
@@ -23,10 +32,10 @@
 3. **Carried from the prior record, unchanged:** cyber 029 Wells Fargo; ADP calendar gap to HENRY/PROME; Frisco named-CRE case entry (card 20261203-012 row 13) still owed. The 12/4 Fujairah tanker-fire carry is CLOSED: card 001 carried the four UKMTO anchorage reports and FALCON logged them (KB-628).
 4. **dispatch_card commit-path list: NOT DONE; carried a second day.** Make the card tool print the exact paths to commit; add a test in test_dispatch_card.py. Own tool, no approval needed; do it with item E, which edits the same tool.
 5. **Read budgets near their line:** REGISTRY.tsv 24,157 B (74%; it crossed 75% at this closeout's refresh and was brought back by writing shorter mirror rows; it will cross again); MEMORY.md 24,377 B (74.9%). Both need a structural fix at the next Tier 2 (a length cap on the REGISTRY Focus cell; rotating findings with an owning surface out of MEMORY). HANS THRESHOLDS.tsv 29,645 B (91%) is HANS's; PROME was told 12/4.
-6. **REQ-PROME-20261016-vulcan-intake-design:** a completed design left with PROME, not deployed, 50 days old (doctor LOW). Ask PROME to close or decline it.
+6. **REQ-PROME-20261016-vulcan-intake-design: CLOSED 2026-12-05** by PROME's answer (AI-financing query deployed 11/14, kept 11/30; Korean-locale and GPU-collateral queries declined for now; DOCKET lines 1138, 1148). Archived byte-for-byte at archive/outbox/2026-12-05/.
 7. **Retirement review:** 22 of 293 research folders are dated before 2026-10-06 (over 60 days); not reviewed for boot-read or live references this window; carried a second Tier 2.
 
-Calendar coverage cutoff: 2026-12-05T16:16:00Z (the walter-97 boot launch per its receipt, a conservative bound: the 7i run was a few minutes after it; not re-run at closeout; Saturday, no release scheduled since).
+Calendar coverage cutoff: 2026-12-05T22:54:26Z (the second boot's step 7i run, research/2026-12-05_walter-boot2/CALENDAR-RECONCILIATION.tsv; no scheduled release elapsed between 16:16Z and that clock; the four UNKNOWN rows in item 2 are carried unchanged).
 
 ## STATUS
 

@@ -1,0 +1,43 @@
+RESEARCH-INTAKE scan — 2026-12-05 22:49Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-05T22:21:08Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 76 (trailing median 80 over 10 batches)
+  OK   data/2026-12-05/news.json: 1 of 89 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-05/news.json was rewritten by the collector after --mark (fingerprint 30322f221af0 -> 830cb9ff94c5): re-scanning it whole; read its ordinary headlines too
+
+[news batches scanned — 1: 2026-12-05..2026-12-05]  (catch-up from last_marked_batch data/2026-12-05/news.json)
+
+[NEW breaches to ROUTE — 2]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [2 NEW_ALERT]
+      2 NEW_ALERT item(s) — read data/2026-12-05/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [6 NEW_WATCH]
+      6 NEW_WATCH item(s) — read data/2026-12-05/news.json
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 3 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:19a1714aad1b  1 row(s), 2026-12-05..2026-12-05
+      JPMorgan - Asia Technology: Key Takeaways from the Expert Call on Recent Trends in the AI Computing Power Leasing Market - 富途牛牛
+      https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa0lFSnMyX1A4cE82STNMbXZWN1BuS2tqLVJ0SnpRUDJZY2lQMzlJSDg3MldZZFlaZjF0R2NWcnIyRTF2VXRXM1l0SHJTblZRMTJnSk5VdnhxNGFuTFBzOV9tR0JGX1ZLQms2SzdvbVh4ZHRWZzQ2VTYyUERrM1BDdUEtWk5Sc3dHNGdTOWlHS3d4bmdxcmJYdEZySGNtWXY4Q21haFc1b2o?oc=5
+  gpu:22aae52e0d8f  1 row(s), 2026-12-05..2026-12-05
+      “From AI Growth Hopes to Fears of Financial Distress”: Wall Street Hedging Surges as Falling Stocks and Data Center Construction Delays Fuel Bubble Wa
+      https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jZlZOZVExM19VbEdqQ1B6cVpKZzhrYmNZZ2c5SUs1cEdDSEFjQVpxWlIwX0FSODhFZTR2Vy03cmZtbExQODJ0UU1CS0N1SHZZdDZIakpUZw?oc=5
+  gpu:4de298f48a5f  1 row(s), 2026-12-05..2026-12-05
+      All-New VinFast VF 8 boasts 10-year warranty, among the best in the local D-SUV segment - Manila Standard
+      https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGxTQlZwWXhVYm9FYWhBaHpOcXRTU2UxdHlQSGlTeGV1TXI0VFF1UHQ1aDByYnUzTjJLVUFDeDRWR2dXeDlZVzNmcUJHbEF0bW5oWl91di02bmhMMEIzRGtYRktZNFQ3ZGZNN1FYYmwxRTBrTVRJQXdqR3VITEJPbnBZR2ZsSEFKMWxnQi1ZYnRvSEJVczBuaThFSGRLSHotQ1Z0T3BPMDVtQzVRX0VxTzJvdmpfTWgtMHM3eHc4UHBodHlUcEVJS2g1ejRIenNqV3EzR1dCVQ?oc=5
+
+[suppressed — still-true, already seen — 4]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=348.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=348bps [red] >280 X1-trigger reading (strictly abo)
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-05/news.json  830cb9ff94c5
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-05/news.json --receipt 31abfe982926

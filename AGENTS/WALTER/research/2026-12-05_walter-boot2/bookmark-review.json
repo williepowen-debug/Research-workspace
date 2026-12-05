@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "staged_at": 1796511032.1959448,
+  "items": [
+    {
+      "id": "2128980639139656172",
+      "disposition": "DISPATCH",
+      "read_state": "fully_read",
+      "follow_up": "BOARD/SIG-W-20261205-006-Gulf-follow-up-Dec-5-evening-no-Iranian-claim-of-the-Fujairah-tanker-hits-found-IRGC-says-five-tankers-burned-in-ship-to-ship-transfers-Mehr-withdrew-its-F-16-claim-corrects-001-Encelia-is-July.md",
+      "ask_user": null
+    },
+    {
+      "id": "2129233716656722343",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": "BOARD/SIG-W-20261205-007-Small-items-Dec-5-evening-Principal-Financial-outage-cause-undisclosed-St-Pete-freeze-33M-and-54M-Amendment-3-roundup-Citizens-CEO-exit-B200-rents-plus-28-pct-unread-Tesla-AI4.5-flood-re-read.md",
+      "ask_user": null
+    },
+    {
+      "id": "2129248874258939989",
+      "disposition": "FOLD",
+      "read_state": "partly_read",
+      "follow_up": "BOARD/SIG-W-20261205-007-Small-items-Dec-5-evening-Principal-Financial-outage-cause-undisclosed-St-Pete-freeze-33M-and-54M-Amendment-3-roundup-Citizens-CEO-exit-B200-rents-plus-28-pct-unread-Tesla-AI4.5-flood-re-read.md",
+      "ask_user": null
+    }
+  ],
+  "stage_id": "4231e75dbdef40b69359d2c659fda1dc"
+}

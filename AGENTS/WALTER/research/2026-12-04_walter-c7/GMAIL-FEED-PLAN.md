@@ -37,3 +37,15 @@ At each closeout WALTER counts: emails read, cards or folds that came from the l
 ## Owners
 
 Will: Phase 1, the Phase 2 yes, the Phase 3 decision. WALTER: Phase 2 charter line, sweeps, counts. PROME: told at WALTER's closeout so the trial date sits with its other reviews.
+
+## Addendum, 2026-12-05 17:53 ET (`date`): Baker Hughes weekly rig count alert, a candidate, conditional on Will's ruling
+
+Source: PROME's packet `inbox/processed/2026-12-05_from-PROME_baker-hughes-email-alert-candidate-for-the-gmail-label.md` (written 2026-12-05 17:04 ET). Will subscribed himself on 2026-12-05 to Baker Hughes's free email alerts: the weekly North America rig count, the monthly international rig count, and an end-of-day quote for Baker Hughes's own shares.
+
+| Condition | What WALTER does |
+|---|---|
+| Will rules WILL_QUEUE 840 yes | Add the weekly North America rig count alert to the Phase 1 step 4 list of mail Will files under the label. Route each weekly count to BRENT on the normal route (BOARD card or small-items fold, BRENT action) |
+| Will rules WILL_QUEUE 840 no | Nothing |
+| Not ruled (the state at this stamp) | Nothing. No read of Will's mailbox is granted by this addendum or by PROME's packet |
+
+Unknown: nobody has seen one of these emails. If it carries only a link to the Baker Hughes site, it gives no figure: that site refuses this machine's automated requests and is a permanent stop (`PROME/reports/2026-12-04_one-try-pass/REPORT.md` line 11), so the email would not help. Check the first email before promising BRENT a feed. The monthly international count and the share-quote alert are not asked for. PROME's statement that no BRENT gate or forecast rests on the rig count (BRT-26 resolved 9/25) was not checked by WALTER.

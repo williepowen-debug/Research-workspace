@@ -1824,6 +1824,33 @@
         "2026-12-05"
       ],
       "closed": "2026-12-05T16:29:39Z"
+    },
+    "gpu:19a1714aad1b": {
+      "title": "JPMorgan - Asia Technology: Key Takeaways from the Expert Call on Recent Trends in the AI Computing Power Leasing Market - 富途牛牛",
+      "disposition": "FOLD",
+      "ref": "SIG-W-20261205-007 row 4; MATERIAL by title; source NOT opened: futunn.com returned a block page (stop), moomoo an empty page; search-summary only, every figure marked S; related rows 20261201-001 and 20261205-004 row 18",
+      "days": [
+        "2026-12-05"
+      ],
+      "closed": "2026-12-05T23:03:52Z"
+    },
+    "gpu:22aae52e0d8f": {
+      "title": "“From AI Growth Hopes to Fears of Financial Distress”: Wall Street Hedging Surges as Falling Stocks and Data Center Construction Delays Fuel Bubble Warnings - https://economy.ac/",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: a 11/30 round-up of Wall Street hedging and data center delay commentary, no deal, price, loan term or named default in the title",
+      "days": [
+        "2026-12-05"
+      ],
+      "closed": "2026-12-05T23:03:52Z"
+    },
+    "gpu:4de298f48a5f": {
+      "title": "All-New VinFast VF 8 boasts 10-year warranty, among the best in the local D-SUV segment - Manila Standard",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: VinFast car warranty, off-topic match on residual value",
+      "days": [
+        "2026-12-05"
+      ],
+      "closed": "2026-12-05T23:03:53Z"
     }
   }
 }

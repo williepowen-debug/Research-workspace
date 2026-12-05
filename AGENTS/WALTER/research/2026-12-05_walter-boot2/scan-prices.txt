@@ -1,0 +1,21 @@
+price pull 2026-12-05T22:47:16Z
+
+ Ticker     Name                        Price     Change              As-of        Volume
+ ---------------------------------------------------------------------------------------
+ ^VIX       VIX                        $21.67    +17.39%  2026-12-04 ⚠stale             0
+ ^GSPC      ^GSPC                    7,297.07     -1.47%  2026-12-04 ⚠stale 4,973,020,000
+ KRE        Regional Banks ETF         $66.77     -0.37%  2026-12-04 ⚠stale    27,704,400
+ WAL        Western Alliance           $66.10     -0.29%  2026-12-04 ⚠stale     1,078,900
+ ZION       ZION                       $60.02     -0.13%  2026-12-04 ⚠stale     1,988,800
+ QQQ        QQQ                       $654.41     -2.64%  2026-12-04 ⚠stale    53,018,200
+ HYG        HY Bond ETF                $76.35     +0.03%  2026-12-04 ⚠stale    27,984,000
+ NVDA       NVDA                      $138.81     -7.81%  2026-12-04 ⚠stale   341,870,600
+ CRWV       CRWV                       $47.94    -12.23%  2026-12-04 ⚠stale    53,440,200
+ EURUSD=X   EURUSD=X                    $1.08     -0.02%  2026-12-04 ⚠stale             0
+ BZG27.NYM  BZG27.NYM                  $91.63     -1.41%  2026-12-04 ⚠stale        17,064
+            └─ contract: UNKNOWN (name-cut-inferred-from-width-at-31:'Brent Crude Oil Last Day Financ')
+ CLF27.NYM  CLF27.NYM                  $83.15     -1.43%  2026-12-04 ⚠stale       185,252
+            └─ contract: Jan 2027 (CLF27)
+ TTFF27.NYM TTFF27.NYM                 $80.20     -1.53%  2026-12-04 ⚠stale            55
+            └─ contract: UNKNOWN (name-cut-inferred-from-width-at-31:'Dutch TTF Natural Gas Calendar ')
+ ⚠ vendor futures quotes run about 10 minutes behind (median, measured 2026-11-05, L925)
