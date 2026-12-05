@@ -76,3 +76,12 @@ Another row that declares the same file still measures it. The older MEMBER EXCE
 - Two dependents the install order above did not name, both outside DAEDALUS's files: (a) the note on READS row 185 (WALTER's fallback row names `signal_read_check`); PROME rewrites it at WALTER's archive, with rows 192 to 195. (b) Correction card `BOARD/SIG-W-20261205-005-…` cites the companion path `AGENTS/WALTER/reading/SIG-W-20260619-008.md` in its source line (line 6), so the archive must leave that path findable; WALTER's mechanics, PROME is telling WALTER.
 - PROME checked the live script's fingerprint and that the patch applies; it did not run the tests.
 
+## Added 2026-12-05 14:27 ET: INSTALLED on Will's word
+
+**Will, DAEDALUS window, 2026-12-05 14:26 ET (prompt clock), verbatim: "851 Yes".**
+
+- `scripts/read_cap_check.py`: before sha256 ccb34f1da98b2992578a85bb4d52b64f907a74512757a56900a7e6f2ccce1e31, after 8b0b1228b8efe18fa7e8fc37b7002abf857f15d4827ca0cf559fe9c652eaf147 (the fingerprint the package predicted). Test file installed at `AGENTS/DAEDALUS/scripts/test_read_cap_excluded_members.py`. `CHECKS.tsv` row updated.
+- In the live tree after install: 19 of 19 new tests; 9 of 9 companion tests; selftest 143 of 143; REGINALD, WALTER, DAEDALUS and PROME rc 0; fleet result line rc 0, 43 desks, 0 over budget, 0 manifest defects. Clean case rc 0 with the June card printed EXCLUDED; capable case rc 1 over_budget=1; stale entry rc 1 manifest_defects=1.
+- Step 1 of the install order is done. Steps 2 to 4 are open: PROME's row edit, WALTER's archive, DAEDALUS's removal of the old code.
+- ⚠️ Two files pin the old fingerprint. `AGENTS/WALTER/registry/boot_basis_hashes.json` line 29 is read by WALTER's `tools/boot_basis_check.py`: WALTER re-binds it (told by packet and message). `AGENTS/DAEDALUS/registry/basis-hashes.json` line 12 has no mechanical reader; it is a 12/02 attestation record and is left at its vintage, stale for this one path until the next re-attestation.
+
