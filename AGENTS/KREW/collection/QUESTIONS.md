@@ -34,6 +34,7 @@
 | Q28 | weak banks with widening vs calm credit: banks 1926–85 (monthly Baa over Treasury) + KRE 2018–26, pooled and by source | NO EDGE (12/04): further 3% fall 63.6% (44 WEAK-WIDE) vs 56.7% (187 WEAK-CALM), z +0.84; both sources positive; descriptive: deeper 10.5% falls more often after widening (KRE 4 of 12 vs 5 of 49) | `studies/2026-12-04_Q28/` |
 | Q29 | ETF short interest unusually high against its own history: the next 19 sessions against the fund's own drift (KRE plus 14 SPDR ETFs, 2019–2026) | INCONCLUSIVE (12/04): 231 episodes, +1.38 pts over own drift, t 2.95 (bar 3); 2024 on +2.27 (t 3.68); month-clustered t 2.01 (post-hoc); high short interest was followed by slightly BETTER returns; KRE 11/13 is HIGH | `2026-12-04_short-interest-peers/` |
 | Q30 | calm day after the record put day: do puts keep building, and do short-dated $62–66 puts build (OCC file for the 12/04 close) | DEFINED 12/04, NOT READ: reads Monday 12/07 with the OCC file | (not yet) |
+| Q31 | bank stocks' slow trend readings down (12-month trend, 10-month average, both): deep further falls within a month? | DEFINED 12/04 21:2x ET, NOT RUN | (not yet) |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
 
 **Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.
@@ -444,3 +445,30 @@
 **Mapping, fixed now:** no odds line moves (positioning is rung 3, weight 0). If the informed-bet sign shows: tell Will that session, send REGINALD one ASK (is there a named bank event?), and raise the "someone knows something" estimate from "well under one in five" in words, with the file cited. If FLAT or UNWIND: record that the informed reading weakened. Every state goes to TERRY as context.
 
 **Limits:** one day; thresholds unranked against history; open interest nets both sides; a market maker's hedge and an investor's bet look the same here.
+
+## Q31 — When bank stocks' slow trend readings turn down (12-month trend, month-end close against its 10-month average, or both), do deep further falls follow more often? (written 2026-12-04 21:2x EST (`date` 21:18 at start), BEFORE any forward outcome is read; Will in this window 21:18 ET: "yes go ahead" to KREW's plan of 21:10 ET)
+
+**Why now:** the board's "Which view to trust" section (OBS-KRW-088) names the 12/31 close as the date the two slow readings could both point down on KRE for the first time in three years. Whether that state has meant anything for bank stocks has not been tested. Rules as published, no tuning: Moskowitz, Ooi & Pedersen's 12-month trend; Faber's month-end close against its 10-month average.
+
+**Seen already, so NOT blind:** KRE's monthly readings 2023-12 to 2026-12 (`charts/2026-12-04_timeframes/long_views_output.txt`): both readings never down at the same month-end in that span; November 2026 is MA10 DOWN with the 12-month trend up. Q21, Q27, Q28 read drawdown and credit episodes in the same bank series, never split by these readings. No forward outcome after any month-end trend state has been computed, for banks or KRE.
+
+**Sources:**
+- **S1, US bank stocks 1926–2026:** Ken French "Banks" equal-weighted daily returns (dividends included; DEWEY's folder, read only, CRSP 202609, through 2026-09-30), compounded to a daily index.
+- **S2, KRE 2006–2026:** Yahoo unadjusted closes plus dividends, compounded to a daily total-return index (`collection/prices/KRE.csv`). Descriptive only: about 240 months, few DOWN states.
+
+**Readings at each month-end M (on the total-return index, data through M only):**
+- T12 DOWN: index at M below index at M−12 (no Treasury-bill subtraction: a simplification of the published rule, stated).
+- MA10 DOWN: index at M below the mean of the 10 month-end values M−9 to M.
+- BOTH DOWN: T12 DOWN and MA10 DOWN.
+First usable month-end: 12 months of history (S1 from 1927-06).
+
+**Outcome (primary, matched to THESIS.md line B, KRW-02):** from the month-end close, a close 10.5% or more below it at some session within the next 21 sessions. Each month-end is one case (windows do not overlap). Descriptive: a further 3% fall within 21 sessions (line A); a further 10% fall within 63 sessions; the mean 21-session and 63-session return minus the all-month mean (drift).
+
+**Graded, three tests, the same bar (Will's research standard, ruled 2026-12-03 20:41 ET):** for each reading, DOWN month-ends against all other month-ends, rate of the primary outcome, two-proportion z, on S1 pooled 1927–2026. INFORMATIVE if z ≥ 3, 30+ DOWN months pooled, and the held-back period (S1 month-ends 1990-01 to the last complete window) shows the same direction at half the pooled difference or more with 10+ DOWN months. NO EDGE if |z| < 2 with 30+ DOWN months. TOO FEW TO SAY under 30. Otherwise INCONCLUSIVE. Also shown: the count of separate DOWN runs (months in a row count as one run), because consecutive down months cluster in the same crises; S2 alone beside it, descriptive.
+
+**Mapping, fixed now:**
+- MA10 DOWN is the state now (November month-end). If MA10 DOWN is INFORMATIVE, the under-$60 line moves by THESIS.md § 2 as a rung-2 proxy (w 0.25, odds ratio from the held-back period, fragility test applied). If not, no line moves.
+- T12 DOWN and BOTH DOWN are not the state now: whatever the result, no line moves at this run. If BOTH DOWN is INFORMATIVE, THESIS.md § 3 adds a watch: a year-end close that puts both readings down sets the regime for January's view.
+- An INFORMATIVE result goes to TERRY for a tradeability read, net of costs.
+
+**Limits:** month-end timing is coarse (a signal is known only at month-end); the equal-weighted bank series is calmer than KRE; the 1930s crash contributes many consecutive DOWN months; the 10-month length was chosen by its author on past data; three tests at once (the z ≥ 3 bar is set for that).
