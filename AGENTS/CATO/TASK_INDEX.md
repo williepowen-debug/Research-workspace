@@ -4,7 +4,7 @@ Read only entries relevant to Will's current assignment. This is historical evid
 
 ## December 5 — PROME verification brief
 
-[Shareable report](runs/2026-12-05_prome-verification-brief/README.md), [read-only reproduction](runs/2026-12-05_prome-verification-brief/reproduce.py) and [saved observations](runs/2026-12-05_prome-verification-brief/evidence.json). Will authorized targeted history/current-state reading and drafting, not sending or owner repairs. Four current findings RC05-1–4, existing BOND/ORACLE work, OTTO's ruled extra read, broker hold and explicitly closed/limited items. Evidence snapshot `4dbaf9df87`. BOND quiet-tree deferral is legitimate; OSPREY third-read pending carry is stale; LIQUID history residue was already dispositioned. Delivered to Will, not sent to PROME. No new study, check cadence, trade or publish grant.
+[Report and December 5 follow-through](runs/2026-12-05_prome-verification-brief/README.md), [read-only reproduction](runs/2026-12-05_prome-verification-brief/reproduce.py), [original observations](runs/2026-12-05_prome-verification-brief/evidence.json). Original evidence `4dbaf9df87`; follow-through `f3b053a83c`: PROME records Will sharing the brief at 12:10 ET and has acted. RC05-1 and RC05-3 verified closed within the stated scope; RC05-4 parser repaired but publication pending December 7; RC05-2 assigned to SAM December 8 and then TERRY, not yet corrected. BOND remains open under quiet-tree condition; ORACLE/OTTO and broker boundaries survive. No CATO send, owner repair, new study, recurring check or trade grant.
 
 ## December 3 — instrument-desk review and launcher icons
 
