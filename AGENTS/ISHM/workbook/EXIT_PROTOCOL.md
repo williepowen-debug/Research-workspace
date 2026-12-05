@@ -114,3 +114,13 @@ Frozen R1 wording above is unchanged; this is a result, not a re-derived rail (s
 | R1 live print | **None** | WQ-643 A does not roll. Successor proposal for Will: `research/2026-12-03_r1-successor/PROPOSAL.md` (ISM composition, December 2026 print, January 5, 2027). Not encoded; no letter, level, operator or consequence moved |
 | J2 rail leg, November | **NOT-MET** | AAR four November-ending weeks (ended November 7, 14, 21, 28; issuer PDFs dated November 11, 18, 25 and December 2): carloads +1.3%, +3.3%, +0.5%, +2.6% y/y; intermodal +11.0%, +10.7%, +8.3%, +10.0%. Same reporting perimeter (excludes US operations of CPKC, CN, GMXT). No credit verdict |
 | J1 leg 1, October full M3 | **Unchanged** | Core orders 89,477 (+1.2%) and shipments 86,727 (+0.6%) confirm the advance (CB 26-186, December 3). One month of Q4; no quarter grade |
+
+## December 4 result — Class 8 November preliminary; J2 unchanged NOT-MET
+
+Frozen rails unchanged; this is a result, not a re-derived rail (session ishm-579b, PROME 579be1f8, due row `[CLASS8-ORDERS]`).
+
+| Item | Result | Basis |
+|---|---|---|
+| Class 8 November preliminary | **Published December 3** | ACT 57,100, all-time monthly record, +192% y/y (issuer blog dated 12/03/26, PRIMARY-VERIFIED). FTR 50,100, +147% y/y, +240% m/m (TheTrucker relay of FTR's release, SECONDARY-SOURCE). Not blended; finals mid-December |
+| J2 deterioration condition | **NOT-MET, unchanged** | Class 8 is a qualified input, not a leg of the test (two consecutive negative Cass releases plus negative four-week AAR). The input points away from deterioration; one month after two soft months (ACT's two-month average about 35,400) |
+| Deferred orders returning | **Yes, per both issuers; EPA 2027 terms not yet cleared** | Both name released deferred replacement demand. FTR ties it to EXPECTED imminent EPA 2027 NOx and pricing clarity, says the pre-buy was already complete and warns of near-term moderation; ACT's post does not name EPA 2027. Issuer judgment, unmeasured. No credit verdict; LIQUID and RED own it |
