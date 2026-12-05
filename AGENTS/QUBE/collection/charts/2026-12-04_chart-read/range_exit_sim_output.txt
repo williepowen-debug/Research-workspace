@@ -1,0 +1,7 @@
+start 654.41 sd 0.016: exit by 12/18 0.64 | shelf first 0.43 | wall first 0.21 | neither 0.36 | shelf-first given exit 0.67 | median sessions to exit 5
+start 654.41 sd 0.020: exit by 12/18 0.78 | shelf first 0.50 | wall first 0.28 | neither 0.22 | shelf-first given exit 0.64 | median sessions to exit 4
+start 654.41 sd 0.027: exit by 12/18 0.92 | shelf first 0.56 | wall first 0.35 | neither 0.08 | shelf-first given exit 0.61 | median sessions to exit 3
+start 675.47 sd 0.016: exit by 12/18 0.69 | shelf first 0.15 | wall first 0.53 | neither 0.31 | shelf-first given exit 0.22 | median sessions to exit 4
+start 675.47 sd 0.020: exit by 12/18 0.81 | shelf first 0.22 | wall first 0.59 | neither 0.19 | shelf-first given exit 0.27 | median sessions to exit 4
+start 675.47 sd 0.027: exit by 12/18 0.93 | shelf first 0.30 | wall first 0.63 | neither 0.07 | shelf-first given exit 0.32 | median sessions to exit 3
+continuous zero-drift first touch, lower line, from 654.41: 0.63
