@@ -10,6 +10,7 @@ The page is a DRAWING of records the desks already keep; this script adds no lev
   dates    <- AGENTS/{QUBE,KREW}/workbook/CALENDAR.tsv (market dates with the desk's measured effect) and
               PROME/DOCKET.tsv (PENDING rows dated today or later whose first owner is KREW or QUBE alone)
   view     <- the line beginning "**Page line (UNSCORED, dated YYYY-MM-DD):**" in each desk's INSTRUMENT_VIEW.md
+              (a note may follow the date inside the parentheses, such as a time; the page prints the date only)
   prices   <- Yahoo daily bars, unadjusted closes (the basis the ledgers name), settled sessions only
   relative <- KRE against KBWB and SMH against QQQ, on dividend-adjusted closes (a ratio of unadjusted closes
               jumps on ex-dividend dates); context only, no desk level depends on it
@@ -289,13 +290,23 @@ def track_line(levels):
     return "; ".join(parts) + "."
 
 
-def page_line(desk):
-    """The desk's one dated, unscored line for this page, from its INSTRUMENT_VIEW.md."""
-    p = ROOT / f"AGENTS/{desk}/INSTRUMENT_VIEW.md"
-    m = re.search(r"^\*\*Page line \(UNSCORED, dated (\d{4}-\d{2}-\d{2})\):\*\*\s*(.+)$", p.read_text(encoding="utf-8"), re.M) if p.exists() else None
-    if not m:
-        return f"{desk} has not written a one-line view for this page yet; its view is in its own file."
-    return f"{desk}'s own view, UNSCORED, dated {m[1]}: " + re.sub(r"[*`]", "", m[2]).strip()
+def page_line(desk, text=None):
+    """The desk's one dated, unscored line for this page, from its INSTRUMENT_VIEW.md.
+
+    The date in the label may be followed by a note before the closing parenthesis (a time: "dated 2026-12-04 21:2x ET");
+    the page prints the date only. A line that is there but whose label cannot be read is said to be unreadable, never absent.
+    `text` is for the self-test; left out, the desk's file is read.
+    """
+    if text is None:
+        p = ROOT / f"AGENTS/{desk}/INSTRUMENT_VIEW.md"
+        text = p.read_text(encoding="utf-8") if p.exists() else ""
+    m = re.search(r"^\*\*Page line \(UNSCORED, dated (\d{4}-\d{2}-\d{2})(?: [^)\n]*)?\):\*\*\s*(.+)$", text, re.M)
+    if m:
+        return f"{desk}'s own view, UNSCORED, dated {m[1]}: " + re.sub(r"[*`]", "", m[2]).strip()
+    if re.search(r"^\*\*Page line", text, re.M):
+        return (f"{desk} has a page line in its own file, but its label could not be read here "
+                f"(expected \"Page line (UNSCORED, dated YYYY-MM-DD)\"); its view is in its own file.")
+    return f"{desk} has not written a one-line view for this page yet; its view is in its own file."
 
 
 def build_calls(today):
@@ -384,9 +395,17 @@ def selftest():
              and rests_on("low", [("2026-11-03", 1.0)], idx) == "1 turn" and rests_on("trend line", [("2026-11-03", 1.0), ("2026-11-04", 1.0)], idx) == "2 points")
     own = lambda cell: bool(re.search(r"/\s*PROME\b", cell))
     ok_own = own("QUBE/PROME") and own("KREW and QUBE (owners) / PROME (wakes each)") and not own("KREW (owner) · REGINALD and TERRY informed · PROME reads the result") and not own("QUBE")
+    pl = lambda label: page_line("DESK", f"# title\n\n{label} A *view* of `it`.\n")
+    absent, unreadable = page_line("DESK", "# title\n\nno line here\n"), "has a page line in its own file, but its label could not be read"
+    ok_pl = (pl("**Page line (UNSCORED, dated 2026-12-04):**") == "DESK's own view, UNSCORED, dated 2026-12-04: A view of it."
+             and pl("**Page line (UNSCORED, dated 2026-12-04 21:2x ET):**") == "DESK's own view, UNSCORED, dated 2026-12-04: A view of it."
+             and "has not written" in absent and unreadable not in absent
+             and all(unreadable in pl(bad_label) and "has not written" not in pl(bad_label) for bad_label in (
+                 "**Page line (UNSCORED):**", "**Page line (UNSCORED, dated 12/04/2026):**", "**Page line (dated 2026-12-04):**",
+                 "**Page line (UNSCORED, dated 2026-12-0421:2x):**", "**Page line (UNSCORED, dated 2026-12-04 21:2x ET**")))
     print(f"selftest: evening guard {len(cases) - len(bad)}/{len(cases)}; track line {'ok' if ok_tl else 'FAIL: ' + tl}; owner rule {'ok' if ok_own else 'FAIL'}; "
-          f"states {'ok' if ok_st else 'FAIL'}; areas {'ok' if ok_ar else 'FAIL'}; rests-on {'ok' if ok_ro else 'FAIL'}")
-    sys.exit(0 if not bad and ok_tl and ok_own and ok_st and ok_ar and ok_ro else 1)
+          f"states {'ok' if ok_st else 'FAIL'}; areas {'ok' if ok_ar else 'FAIL'}; rests-on {'ok' if ok_ro else 'FAIL'}; page line {'ok' if ok_pl else 'FAIL'}")
+    sys.exit(0 if not bad and ok_tl and ok_own and ok_st and ok_ar and ok_ro and ok_pl else 1)
 
 
 def write(name, rows, cols):
