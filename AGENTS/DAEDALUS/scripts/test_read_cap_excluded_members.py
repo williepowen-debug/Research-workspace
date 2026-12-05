@@ -140,17 +140,10 @@ class ExcludedMemberTests(unittest.TestCase):
             self.assertIn(self.full(self.big), r[0], notes)
             self.assertTrue(any("calendar date" in m for m in self.defects(r)), notes)
 
-    def test_member_already_taken_by_an_exception_gets_its_own_message(self):
-        row = {"path": "BOARD/SIG-W-*.md", "source_boot_step": "selected",
-               "notes": f"MEMBER EXCLUDED 2026-12-05 [{self.big}]"}
-        everything = [self.full(m) for m in (self.big, self.small, self.other)]
-        measuring = [m for m in everything if m != self.full(self.big)]      # an exception took it
-        kept, vis, problems = cap.excluded_members(row, measuring, str(self.root), everything)
-        self.assertEqual(kept, measuring)
-        self.assertEqual(vis, [])
-        self.assertTrue(any("already handled by a MEMBER EXCEPTION" in m for sev, m in problems))
-        kept, vis, problems = cap.excluded_members(row, measuring, str(self.root), measuring)
-        self.assertTrue(any("not a current member" in m for sev, m in problems))
+    def test_a_leftover_member_exception_token_is_ignored_and_the_member_is_measured(self):
+        r = self.run_rows([ATT, self.row("MEMBER EXCEPTION 2026-10-22: BOARD/SIG-W-20260619-008.md read via a companion")])
+        self.assertIn(self.full(self.big), r[0])            # retired mechanism: no substitution, fails loud as over budget
+        self.assertEqual(r[1], [])
 
     def test_programmatic_class_row_is_covered(self):
         row = f"READ\tD\tBOARD/SIG-W-*.md\tprogrammatic\tselected\tD\t2026-12-05\tMEMBER EXCLUDED 2026-12-05 [{self.big}]"
