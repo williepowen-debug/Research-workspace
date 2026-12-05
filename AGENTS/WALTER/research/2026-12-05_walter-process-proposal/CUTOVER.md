@@ -14,7 +14,7 @@
 | 4 | D precedence | `design/SIGNAL_FORMAT_SPEC.md` § Precedence Levels (owner per SPEC_OWNERSHIP) | `design/ROUTING_TABLE.md`, `design/SIGNAL_PROCESSING_CHECKLIST.md`; one BOARD notice at cut-over; version bumps so `version_drift_check.py` passes | DAEDALUS, diff only | DRAFT below |
 | 5 | E small-items slices | `design/BOARD_CONSUMPTION_SPEC.md` (handoff content) | `tools/dispatch_card.py` and `tools/test_dispatch_card.py`; charter Rule 10 pointer if its wording changes | DAEDALUS, diff only; tests listed below must pass | DRAFT below |
 | 6 | F tools | `tools/phone_scan.py` and its test, by `git mv` to `AGENTS/WALTER/archive/` | charter step 7e(f) line stays as its tombstone; doctor's tool inventory if it lists the file | none | not started |
-| 6b | F, the step-7 decision | charter step 7 (signal companions) and `tools/signal_read_check.py` | PROME's READS.tsv rows 192 to 195 (the companion, the checker's read row, its BASIS row, and `registry/signal_read_companions.json`); under a retire ruling all four go, and the bindings file is archived with the tool | Will rules WILL_QUEUE row 850 (registered by PROME 12/05; options A retire, B keep as a core step, C keep as a read-when-selected step) | OPEN, WQ-850 |
+| 6b | F, the step-7 decision | charter step 7 (signal companions) and `tools/signal_read_check.py` | PROME's READS.tsv rows 192 to 195, and REGINALD's rows 498 and 499; `scripts/read_cap_check.py` (DAEDALUS) | RULED A by Will 12/05 13:01 ET (row 850) | correction DONE; boot clause in the charter draft; archive HELD on the read-cap dependency (section below) |
 | 7 | G charter rewrite | `AGENTS/WALTER/CLAUDE.md` | `design/BOOT_PROTOCOL.md` pointers; `registry/boot_basis_hashes.json` re-attested | conservation reader: CONSERVATION-READ.md (v1: 20 defects; v2 diff: 3; all dispositioned below and fixed in v3; no further read by this reader, per the bounded-review rule); DAEDALUS reads intent | DRAFT v3: CHARTER-DRAFT.md |
 | 8 | H WQ-840 | none | PROME's row 840 already carries the hold note | none | HELD until cut-over |
 
@@ -72,9 +72,28 @@ DAEDALUS's conditions A1 to A4 fall with the item. Its A3 ("state the expected s
 6. A card that is not small-items is written whole to every recipient, as today.
 7. A row whose owner cell names a desk that is not on the card's recipient lines refuses the whole batch.
 
-## F, the step-7 decision (WALTER's recommendation, for Will before it lands)
+## F, the step-7 decision: RULED A by Will, Sat 2026-12-05 13:01 ET (WILL_QUEUE row 850)
 
-Registered as WILL_QUEUE row 850. Retire the signal-companion read: charter step 7's companion clause, `tools/signal_read_check.py` with its test, its bindings file `registry/signal_read_companions.json`, and the one remaining companion file `reading/SIG-W-20260619-008.md` (all archived by `git mv`). Reason, corrected 12/05 after reading the receipts and the build record (the first version said "recorded not done on 11/23", which was wrong): the checker HAS been run, on other signals, in at least five boots (10/25, 10/26, 10/29, 10/31, 11/23) and answered "no companion" every time, because exactly one companion exists. It was built 9/15 for the one BOARD card too long to read whole: the June South Florida distress packet, 39,509 B against the 32,550 B cap; no other of the 2,607 cards is over the cap (the next is 27,747 B). The checker passes for that card today (reviewed 11/17, review due 2027-05-17). What retiring costs: that one card loses its cap remedy, and the companion's caveats (the packet's five-bank "9 to 11 bp" loss all-clear contradicts its own bank paragraphs; its source coverage is incomplete) stop being put in front of a reader. Mitigation inside option A: the companion is archived, not deleted, and one additive line on the BOARD card points to it. Step 7's BOARD scan and FILTER_SPEC boot context stay. This removes a step, so it is shown to Will as its own line and does not ride on the F approval.
+Will's word, pasted in WALTER's window, verbatim:
+
+> A, done this way.
+> 1. WALTER writes the warning onto the Florida card itself, in plain words: the five-bank all-clear contradicts the card's own paragraphs (two banks at 9 and 11 basis points, but BankUnited about 37 and Amerant 0.45%); source coverage is incomplete despite the "verified" label.
+> 2. It does that through its correction form, not a free-text pointer line, so the correction reaches the desks that received the card in June. The mechanics are WALTER's.
+> 3. The summary is archived, not deleted. The boot step and checker retire.
+
+| Step | State | Record |
+|---|---|---|
+| 1 and 2 | DONE 12/05, before the ruling arrived, as WALTER's own correction duty | `SIG-W-20261205-005` (correction-class, WEAKEN two claims; ACTION REGINALD, CORAL; INFO CARL, SHADE, MARCO, RED, PROME), banner on 008, INDEX back-marker, R1 row COR-20261205-05; commit da022adb69, local |
+| 3a, the boot step retires | DRAFT: removed from step 7 in CHARTER-DRAFT.md (declared change 4); lands with the charter commit, not before Thu 12/10 | |
+| 3b, the checker and summary are archived | **HELD by WALTER; Will told.** They have a second user nobody named when row 850 was written | below |
+
+**Why 3b is held.** `scripts/read_cap_check.py` (DAEDALUS's) imports `AGENTS/WALTER/tools/signal_read_check.py` to validate a MEMBER EXCEPTION on REGINALD's read-list row (`PROME/registry/READS.tsv` row 498, with the companion declared at row 499; PROME registrar 10/22, DOCKET L889). REGINALD's boot rule covers every BOARD card as a class, the June card is the one member over the 32,550 B budget, and the exception lets REGINALD's read-cap check pass by counting the 21,889 B companion in its place. REGINALD wrote on 11/17 that the card was dispositioned 6/19 and never re-enters its selection, so the exception serves the check, not a real read. Archive the checker or the companion and REGINALD's read-cap check fails for good (the import fails, the script keeps the original, 124% of budget, rc 1).
+
+**Side effect of the banner, found the same way.** The banner changed the card's bytes (39,509 B to 40,323 B), so the exception is invalid as of da022adb69 and REGINALD's read-cap check returns rc 1 today. Remedy in hand: a bounded independent re-review of the companion against the bannered card (Sonnet reader, `research/2026-12-05_walter-boot/companion-review-SIG-W-20260619-008.md`), then WALTER re-binds the hashes. This is the same renewal WALTER did on 11/17 at REGINALD's request; it keeps REGINALD green whatever happens to 3b.
+
+**What ends the hold.** DAEDALUS gives the read-cap script another way to carry one over-budget BOARD card that its reader never re-selects (packet in its inbox), PROME re-writes rows 498 and 499 and drops 192 to 195, and then the checker, its test, the bindings and the summary are archived by `git mv`.
+
+**WALTER's earlier statements that were wrong:** "it serves one card and only WALTER's boot step reaches it" (CUTOVER, the row-850 packet, and to Will). It also keeps REGINALD's read-cap check passing. PROME's second look missed it too.
 
 ## Trial (two weeks from cut-over), reported at each closeout
 
