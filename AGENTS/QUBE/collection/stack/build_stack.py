@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np, pandas as pd, yfinance as yf
 ap = argparse.ArgumentParser()
 for a in ("--out", "--gamma", "--gamma-src", "--events", "--events-src"): ap.add_argument(a, required=True)
-ap.add_argument("--prev-fire-state", default="NONE", help="FIRE_DOWN/FIRE_UP/NONE from the previous session's reading")
+ap.add_argument("--prev-fire-state", default="AUTO", help="AUTO (default): read the latest earlier reading.json in collection/stack/; or FIRE_DOWN/FIRE_UP/NONE to override")
 A = ap.parse_args()
 HERE = Path(__file__).resolve().parent; COL = HERE.parent
 out = Path(A.out); src = out / "sources"; src.mkdir(parents=True, exist_ok=True)
@@ -17,7 +17,11 @@ asof = q.index[-1]
 c = q.Close; sma200 = c.rolling(200).mean(); sma50 = c.rolling(50).mean()
 trend = ("DOWN" if c.iloc[-1] < sma200.iloc[-1] and sma50.iloc[-1] < sma50.iloc[-11] else
          "UP" if c.iloc[-1] > sma200.iloc[-1] and sma50.iloc[-1] > sma50.iloc[-11] else "NEUTRAL")
-r = (s.Close / c).dropna(); r50 = r.rolling(50).mean(); r20 = r.iloc[-1] / r.iloc[-21] - 1
+# leadership on ADJUSTED closes, as Q18 defines the chip state (fix 2026-12-04 after the independent read)
+adj = yf.download(["QQQ", "SMH"], period="2y", interval="1d", auto_adjust=False, progress=False)["Adj Close"].dropna()
+adj.to_csv(src / "yahoo_QQQ_SMH_adjclose.csv")
+if adj.index[-1] != asof: raise SystemExit(f"STOP: adjusted SMH/QQQ last date {adj.index[-1].date()} != QQQ running file {asof.date()}")
+r = adj["SMH"] / adj["QQQ"]; r50 = r.rolling(50).mean(); r20 = r.iloc[-1] / r.iloc[-21] - 1
 lead = "DOWN" if r.iloc[-1] < r50.iloc[-1] and r20 < 0 else "UP" if r.iloc[-1] > r50.iloc[-1] and r20 > 0 else "NEUTRAL"
 last = q.iloc[-20:]; chg = q.Close.diff().iloc[-20:]
 vr = last.Volume[chg < 0].mean() / last.Volume[chg > 0].mean()
@@ -40,11 +44,20 @@ fam = {"PRICE": price, "POSITIONING_VOL": posv, "CREDIT": credit, "EVENTS": A.ev
 votes = list(fam.values())
 stack = next((d for d in ("DOWN", "UP") if votes.count(d) >= 3), None)
 state = f"FIRE_{stack}" if stack else "NONE"
-fire = stack is not None and A.prev_fire_state != state
+prev_src = "override"
+if A.prev_fire_state == "AUTO":
+    prior = []
+    for f in HERE.glob("*/reading.json"):
+        if f.parent.resolve() == out.resolve(): continue
+        d = json.loads(f.read_text())
+        if d.get("asof", "9999") < str(asof.date()): prior.append((d["asof"], str(f.parent.name), d.get("state", "NONE")))
+    prev_state, prev_src = (sorted(prior)[-1][2], sorted(prior)[-1][1]) if prior else ("NONE", "no earlier reading (first stack session)")
+else: prev_state = A.prev_fire_state
+fire = stack is not None and prev_state != state
 # baseline: ^NDX A1 ex 1999-2003, 21-session forward sign by depth bucket
 nd = pd.read_csv(COL / "2026-12-02_A1_price-history/sources/yahoo_NDX.csv", index_col=0, parse_dates=True).Close.dropna()
 dd = nd / nd.rolling(252, min_periods=252).max() - 1; fwd = nd.shift(-21) / nd - 1
-ok = dd.notna() & fwd.notna() & ~((nd.index >= "1999-01-01") & (nd.index <= "2003-12-31"))
+ok = dd.notna() & fwd.notna() & (nd.index >= "1987-01-01") & ~((nd.index >= "1999-01-01") & (nd.index <= "2003-12-31"))  # 1987 start: fix 2026-12-04
 bins = [-1, -0.20, -0.15, -0.10, -0.05, 1e-9]; labels = ["20%+", "15-20", "10-15", "5-10", "0-5"]
 bk = pd.cut(dd[ok], bins, labels=labels)
 hi252 = c.iloc[-252:].max(); depth = c.iloc[-1] / hi252 - 1
@@ -62,7 +75,7 @@ res = dict(asof=str(asof.date()), qqq_close=round(float(c.iloc[-1]), 2), depth_v
            credit=dict(family=credit, hy_oas_bp=round(float(hy.iloc[-1]), 0), hy_asof=hy.index[-1], hy_10obs_change_bp=round(float(hych), 0),
                        hy_10obs_ago=hy.index[-11], ten_year=float(ten.iloc[-1]), ten_asof=ten.index[-1]),
            events=dict(family=A.events, src=A.events_src),
-           votes=fam, stack=f"{max(votes.count('DOWN'), votes.count('UP'))} of 4 " + ("DOWN" if votes.count("DOWN") >= votes.count("UP") else "UP"),
-           state=state, fire=fire, baseline=base)
+           votes=fam, stack=f"{votes.count('DOWN')} of 4 DOWN, {votes.count('UP')} of 4 UP",
+           state=state, prev_state_used=prev_state, prev_state_source=prev_src, fire=fire, baseline=base)
 (out / "reading.json").write_text(json.dumps(res, indent=1, default=str))
 print(json.dumps(res, indent=1, default=str))

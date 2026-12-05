@@ -68,7 +68,7 @@ The charter's existing observation-log line already carries the `combo:` rule; n
 
 ## The stack (Q19; rules committed 9fbc24319e before the first reading; one row per family per session in `workbook/RELATIONSHIPS.tsv`)
 
-Fires at 3 of 4 voting families the same way; a fire registers a 21-session call with the history baseline beside it. Price counts once. Latest: **2026-12-04 close, 2 of 4 DOWN, no fire** (`collection/stack/2026-12-04/`).
+Fires at 3 of 4 voting families the same way; a fire registers a 21-session call with the history baseline beside it. Price counts once. Latest: **2026-12-04 close, 2 of 4 DOWN, no fire** (`collection/stack/2026-12-04_corrected/`, after an independent code read; REL-QUB-036).
 
 | Family | Lean | Reading (12/04 unless dated) |
 |---|---|---|
@@ -76,7 +76,7 @@ Fires at 3 of 4 voting families the same way; a fire registers a 21-session call
 | Positioning and volatility | NEUTRAL | net gamma NEGATIVE (12/04 close run); VIX3M/VIX 1.04 (22.54/21.67, not inverted) |
 | Credit | NEUTRAL | HY OAS 348 bp [2026-12-03], -4 over 10 observations; BOND 12/03 and LIQUID 12/04 read credit as recovering, no fresh warning; 10-year 5.08 [2026-12-03] context |
 | Events and fundamentals (judgment) | DOWN | VULCAN 12/04 (KB-VULCAN-535): Nvidia late filing, adverse |
-| History (baseline, no vote) | — | ^NDX 10-15% under the high: 21 sessions later lower 33% / higher 67%, median +2.5% (n 896 overlapping days, ex 1999–2003) |
+| History (baseline, no vote) | — | ^NDX 10-15% under the high: 21 sessions later lower 34% / higher 66%, median +2.5% (n 844 overlapping days, 1987 on, ex 1999–2003) |
 
 ## Open asks
 
