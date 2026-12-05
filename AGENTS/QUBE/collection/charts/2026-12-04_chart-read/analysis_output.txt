@@ -1,0 +1,60 @@
+run 2026-12-04 19:51 EST, commit 0418370c50, input sha256 c5bd919ac99bdbe7
+last bar 2026-12-04 654.41
+SMA20 659.77 slope 10s -23.56
+SMA50 698.3 slope 10s -14.79
+SMA100 705.09 slope 10s -6.76
+SMA200 685.23 slope 10s 2.22
+50-200 gap 13.07 change/day last 10 -1.7 sessions to cross at that pace 7.68
+last 50/200 crosses [(datetime.date(2022, 3, 1), 'death'), (datetime.date(2023, 3, 13), 'golden'), (datetime.date(2025, 4, 14), 'death'), (datetime.date(2025, 6, 24), 'golden')]
+pivots (close, +/-10s) since 2025-06: [(datetime.date(2025, 8, 1), 'L', 553.88), (datetime.date(2025, 8, 13), 'H', 580.34), (datetime.date(2025, 8, 21), 'L', 563.28), (datetime.date(2025, 10, 10), 'L', 589.5), (datetime.date(2025, 10, 29), 'H', 635.77), (datetime.date(2025, 11, 20), 'L', 585.67), (datetime.date(2025, 12, 10), 'H', 627.61), (datetime.date(2025, 12, 17), 'L', 600.41), (datetime.date(2026, 1, 20), 'L', 608.06), (datetime.date(2026, 1, 28), 'H', 633.22), (datetime.date(2026, 2, 5), 'L', 597.03), (datetime.date(2026, 2, 25), 'H', 616.68), (datetime.date(2026, 3, 30), 'L', 558.28), (datetime.date(2026, 6, 2), 'H', 746.16), (datetime.date(2026, 6, 10), 'L', 693.69), (datetime.date(2026, 6, 26), 'L', 706.52), (datetime.date(2026, 7, 29), 'L', 661.73), (datetime.date(2026, 8, 13), 'H', 732.07), (datetime.date(2026, 8, 24), 'L', 706.32), (datetime.date(2026, 9, 15), 'L', 704.54), (datetime.date(2026, 10, 6), 'H', 759.66)]
+last 15 closes [(datetime.date(2026, 11, 13), 679.89), (datetime.date(2026, 11, 16), 661.75), (datetime.date(2026, 11, 17), 656.95), (datetime.date(2026, 11, 18), 659.51), (datetime.date(2026, 11, 19), 645.04), (datetime.date(2026, 11, 20), 608.45), (datetime.date(2026, 11, 23), 651.03), (datetime.date(2026, 11, 24), 638.1), (datetime.date(2026, 11, 25), 633.93), (datetime.date(2026, 11, 27), 650.99), (datetime.date(2026, 11, 30), 658.15), (datetime.date(2026, 12, 1), 670.01), (datetime.date(2026, 12, 2), 666.26), (datetime.date(2026, 12, 3), 672.16), (datetime.date(2026, 12, 4), 654.41)]
+fib close 759.66 608.45 {0.236: 644.14, 0.382: 666.21, 0.5: 684.06, 0.618: 701.9}
+fib intraday 762.86 606.23 {0.236: 643.19, 0.382: 666.06, 0.5: 684.55, 0.618: 703.03}
+rebound high close 672.16 retrace 42.13 %; intraday high 12/03 675.47
+RSI14 2026-10-06 69.93 close 759.66
+RSI14 2026-10-29 44.4 close 715.34
+RSI14 2026-11-05 26.86 close 647.05
+RSI14 2026-11-13 42.81 close 679.89
+RSI14 2026-11-20 26.63 close 608.45
+RSI14 2026-12-01 49.62 close 670.01
+RSI14 2026-12-03 50.36 close 672.16
+RSI14 2026-12-04 45.23 close 654.41
+RSI min since 10/06 26.63 2026-11-20
+MACD -10.07 signal -14.01 hist 3.94 macd min since 10/06 -20.28 2026-11-20
+last MACD crosses [(datetime.date(2026, 9, 18), 'up'), (datetime.date(2026, 10, 13), 'down'), (datetime.date(2026, 11, 30), 'up')]
+weekly last 12:
+              Open    High     Low   Close     Volume   SMA10   SMA40
+Date                                                                 
+2026-09-18  703.33  721.73  700.00  721.45  183287700  710.68  664.74
+2026-09-25  727.89  748.35  727.81  744.50  179335900  715.60  667.93
+2026-10-02  740.46  754.54  731.63  749.58  168875500  722.13  671.07
+2026-10-09  749.35  762.86  743.23  751.27  148441500  728.46  674.53
+2026-10-16  749.69  749.79  707.23  709.80  223025300  727.14  676.60
+2026-10-23  719.61  727.95  701.16  704.40  194969500  724.47  678.68
+2026-10-30  707.06  726.14  683.45  690.49  218054700  722.18  680.38
+2026-11-06  695.32  701.45  647.05  656.10  356002800  716.14  681.23
+2026-11-13  662.64  695.57  662.02  679.89  217940700  712.24  682.99
+2026-11-20  671.04  676.49  606.23  608.45  350635400  701.59  683.15
+2026-11-27  655.98  657.53  607.74  650.99  260513300  694.55  684.21
+2026-12-04  655.79  675.47  652.06  654.41  226006890  685.54  685.38
+decline: high 2026-10-06 759.66 low 2026-11-20 608.45 pct -19.9 sessions 33
+median volume decline 43577000
+median volume rebound 50205000
+median volume pre-high 35603200
+gaps since 2026-09: [(datetime.date(2026, 9, 1), 'down', 712.3, 713.16, 'filled'), (datetime.date(2026, 9, 10), 'down', 712.06, 714.02, 'filled'), (datetime.date(2026, 9, 11), 'up', 712.06, 713.63, 'filled'), (datetime.date(2026, 9, 14), 'down', 712.95, 713.63, 'filled'), (datetime.date(2026, 9, 17), 'up', 711.88, 713.32, 'filled'), (datetime.date(2026, 9, 21), 'up', 721.73, 727.81, 'filled'), (datetime.date(2026, 10, 2), 'up', 744.67, 747.53, 'filled'), (datetime.date(2026, 10, 6), 'up', 756.92, 759.1, 'filled'), (datetime.date(2026, 10, 7), 'down', 758.3, 759.1, 'OPEN'), (datetime.date(2026, 10, 13), 'down', 744.2, 744.85, 'OPEN'), (datetime.date(2026, 10, 22), 'down', 715.43, 719.71, 'filled'), (datetime.date(2026, 10, 29), 'down', 718.07, 720.3, 'OPEN'), (datetime.date(2026, 10, 30), 'down', 698.63, 711.62, 'OPEN'), (datetime.date(2026, 11, 5), 'down', 683.65, 687.87, 'filled'), (datetime.date(2026, 11, 11), 'up', 680.95, 683.56, 'filled'), (datetime.date(2026, 11, 20), 'down', 643.28, 644.34, 'filled'), (datetime.date(2026, 11, 27), 'up', 634.89, 636.72, 'OPEN'), (datetime.date(2026, 11, 30), 'up', 651.34, 653.39, 'OPEN')]
+rebound slope $/session 6.48 n 9
+RV21 ann % 47.86
+ATR14 18.7
+intraday highs: 10/06 762.86 10/29 718.07 11/10-11/12 max 695.57 2026-11-11 12/03 675.47
+lower-high close line (10/06->11/13) 2026-12-03 642.85 close 672.16
+lower-high close line (10/06->11/13) 2026-12-04 640.0 close 654.41
+line slope $/session -2.85 projected +5 sessions 625.76
+50-day falls under 200-day after 7 more sessions if QQQ closes flat at 654.41 (s50 685.78 s200 686.84 )
+... at 672.16 flat: after 8 sessions
+week body -1.38 range 23.41 upper wick share 84.07 % close position in range 10.04
+range Jun-Oct closes: top 759.66 floor 704.54 height 55.12 measured target 649.42 first close <= target 2026-11-05
+breakdown close under 704.54: 2026-10-22
+pole 11/13 679.89 -> 11/20 608.45 -10.51 % ; rebound retraced 89.18 % of the pole
+intraday decline -20.53 %
+rebound higher low 11/25 633.93 ; 12/04 close above it by 3.23 %
+vol {'2026-11-23': 85330800, '2026-12-01': 50007400, '2026-12-02': 37118600, '2026-12-03': 37661737, '2026-12-04': 50816553}
