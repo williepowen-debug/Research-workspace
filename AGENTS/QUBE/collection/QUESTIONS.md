@@ -63,6 +63,8 @@
 
 Read KREW's 12/02 re-run of the 2026-10-23 transition-signature study (`PROME/reports/2026-10-23_kre-qqq-transition-signatur*`) when it lands; one paragraph on whether QQQ's side of each joint decline agrees, quoting KREW's figures with their date as KREW's.
 
+**Answered 2026-12-04 19:13 ET (OBS-QUB-063; descriptive, no test).** KREW's re-run (`AGENTS/KREW/collection/studies/2026-12-02_Q7_kre-qqq-rerun/`, 894ccbefcd, to the 12/02 close) reproduces the nine episodes exactly. QQQ's side, anchor B (KREW's figures, 12/02): in the 10 sessions after day 0, QQQ's median was −1.62% against KRE's −9.02%; QQQ fell in 8 of 9 and less than KRE in 7 of 9. It is two groups, not one: QQQ moved between +1.50% and −1.62% in 5 episodes and fell 10% or more in 4 (2008-09 −15.66%, 2010-04 −10.11%, 2020-02 −12.22%, 2022-01 −11.94%); QQQ fell more than KRE only in 2008-09 and 2022-01. QQQ rose in the 10 sessions before 7 of 9 (median +3.42%); on 12/02 it had risen +1.4%, inside that range. **So QQQ's side agrees with the 10/23 picture (banks first and hardest), and a joint decline has meant either nothing much for QQQ or a 10%+ fall, with nothing in the nine to say which in advance.** Today sits outside the set on its defining depth: all nine started with QQQ near its high (worst −3.5%, HENRY 10/23), and QQQ is 10% under it. H4 is HENRY's; this moves nothing.
+
 ## Wave 1 (Will, this window, 2026-12-03 12:29 ET: "okay lets begin both approved. start with wave 1"; plan `RESEARCH_PLAN_2026-12-03.md`). Q8–Q11 written 2026-12-03 12:30 ET, BEFORE any of their outcomes is read.
 
 **Test count:** 6 pre-defined tests had run before wave 1 (P2/Q1, P3, Q3, 4B, 4G, 3B); 1 passed (3B). Each result below is reported with the running count.
