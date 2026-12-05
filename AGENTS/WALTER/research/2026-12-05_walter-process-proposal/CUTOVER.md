@@ -14,7 +14,7 @@
 | 4 | D precedence | `design/SIGNAL_FORMAT_SPEC.md` § Precedence Levels (owner per SPEC_OWNERSHIP) | `design/ROUTING_TABLE.md`, `design/SIGNAL_PROCESSING_CHECKLIST.md`; one BOARD notice at cut-over; version bumps so `version_drift_check.py` passes | DAEDALUS, diff only | DRAFT below |
 | 5 | E small-items slices | `design/BOARD_CONSUMPTION_SPEC.md` (handoff content) | `tools/dispatch_card.py` and `tools/test_dispatch_card.py`; charter Rule 10 pointer if its wording changes | DAEDALUS, diff only; tests listed below must pass | DRAFT below |
 | 6 | F tools | `tools/phone_scan.py` and its test, by `git mv` to `AGENTS/WALTER/archive/` | charter step 7e(f) line stays as its tombstone; doctor's tool inventory if it lists the file | none | not started |
-| 6b | F, the step-7 decision | charter step 7 (signal companions) and `tools/signal_read_check.py` | PROME's READS.tsv row 192 | Will sees WALTER's decision before it lands (it removes or keeps a step) | OPEN, see below |
+| 6b | F, the step-7 decision | charter step 7 (signal companions) and `tools/signal_read_check.py` | PROME's READS.tsv rows 192 to 195 (the companion, the checker's read row, its BASIS row, and `registry/signal_read_companions.json`); under a retire ruling all four go, and the bindings file is archived with the tool | Will rules WILL_QUEUE row 850 (registered by PROME 12/05; options A retire, B keep as a core step, C keep as a read-when-selected step) | OPEN, WQ-850 |
 | 7 | G charter rewrite | `AGENTS/WALTER/CLAUDE.md` | `design/BOOT_PROTOCOL.md` pointers; `registry/boot_basis_hashes.json` re-attested | a reader with no part in the design checks the draft against the charter in force, rule by rule; DAEDALUS reads intent | DRAFT: CHARTER-DRAFT.md |
 | 8 | H WQ-840 | none | PROME's row 840 already carries the hold note | none | HELD until cut-over |
 
@@ -48,7 +48,7 @@ Items A, C and G all edit the charter. They are drafted as ONE new charter text 
 
 ## F, the step-7 decision (WALTER's recommendation, for Will before it lands)
 
-Retire the signal-companion read: charter step 7's companion clause, `tools/signal_read_check.py` with its test, and the one remaining companion file `reading/SIG-W-20260619-008.md` (archived by `git mv`). Reason: the step was recorded not done on 11/23 and was not done today; one companion file exists, for a June signal; no catch by the tool was found. Step 7's BOARD scan and FILTER_SPEC boot context stay. This removes a step, so it is shown to Will as its own line and does not ride on the F approval.
+Registered as WILL_QUEUE row 850. Retire the signal-companion read: charter step 7's companion clause, `tools/signal_read_check.py` with its test, its bindings file `registry/signal_read_companions.json`, and the one remaining companion file `reading/SIG-W-20260619-008.md` (all archived by `git mv`). Reason: the step was recorded not done on 11/23 and was not done today; one companion file exists, for a June signal; no catch by the tool was found. Step 7's BOARD scan and FILTER_SPEC boot context stay. This removes a step, so it is shown to Will as its own line and does not ride on the F approval.
 
 ## Trial (two weeks from cut-over), reported at each closeout
 
