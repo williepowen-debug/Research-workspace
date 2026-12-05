@@ -91,7 +91,16 @@ Will's word, pasted in WALTER's window, verbatim:
 
 **Side effect of the banner, found the same way.** The banner changed the card's bytes (39,509 B to 40,323 B), so the exception is invalid as of da022adb69 and REGINALD's read-cap check returns rc 1 today. Remedy in hand: a bounded independent re-review of the companion against the bannered card (Sonnet reader, `research/2026-12-05_walter-boot/companion-review-SIG-W-20260619-008.md`), then WALTER re-binds the hashes. This is the same renewal WALTER did on 11/17 at REGINALD's request; it keeps REGINALD green whatever happens to 3b.
 
-**What ends the hold.** DAEDALUS gives the read-cap script another way to carry one over-budget BOARD card that its reader never re-selects (packet in its inbox), PROME re-writes rows 498 and 499 and drops 192 to 195, and then the checker, its test, the bindings and the summary are archived by `git mv`.
+**What ends the hold (DAEDALUS's answer, packet 94cc3b872d, 13:20 ET 12/05).** DAEDALUS has built and tested a declared exclusion on the reader's row (`MEMBER EXCLUDED`), package `AGENTS/DAEDALUS/builds/readcap_member_excluded_2026-12-05/RESULT.md`. It is NOT installed: it changes a shared check and waits on Will's word in DAEDALUS's window (asked 13:09 ET). Order once he says yes:
+
+| Step | Owner | Gate |
+|---|---|---|
+| 1 | DAEDALUS installs the patch in `scripts/read_cap_check.py` | Will's yes |
+| 2 | PROME rewrites READS row 498 and deletes row 499, on REGINALD's attestation | step 1 |
+| 3 | WALTER archives the checker, its test, the bindings and the summary by `git mv`, and sends DAEDALUS a doorbell with the commit hash | `grep -c "MEMBER EXCEPTION" PROME/registry/READS.tsv` prints 0 |
+| 4 | DAEDALUS removes the old exception code and its test the same hour (that test fails between steps 3 and 4; expected) | step 3 |
+
+Until step 2 exists, WALTER keeps all three files in place and the binding valid. If Will says no, the hold continues. PROME then drops WALTER's rows 192 to 195.
 
 **WALTER's earlier statements that were wrong:** "it serves one card and only WALTER's boot step reaches it" (CUTOVER, the row-850 packet, and to Will). It also keeps REGINALD's read-cap check passing. PROME's second look missed it too.
 
