@@ -8,14 +8,14 @@
 
 | Order | Item | Owning file, edited first | Dependents, edited after | Reader before it lands | State |
 |---|---|---|---|---|---|
-| 1 | A core boot | `AGENTS/WALTER/CLAUDE.md` steps 1, 4, 6, 6b, 9b | `design/BOOT_PROTOCOL.md` same sections; `design/SPEC_OWNERSHIP.md` row for the routing files ("both read whole at boot"); STATUS gets one line with the Iran anchor's verified-as-of date; PROME re-attests `PROME/registry/READS.tsv` (at-use step keys; rows stay `whole`) | conservation reader (item G's) | not started |
+| 1 | A core boot | `AGENTS/WALTER/CLAUDE.md` steps 1, 4, 6, 6b, 8, 9b | `design/BOOT_PROTOCOL.md` same sections; `design/SPEC_OWNERSHIP.md` row for the routing files ("both read whole at boot"); STATUS gets one line with the Iran anchor's verified-as-of date; PROME re-attests `PROME/registry/READS.tsv` (at-use step keys; rows stay `whole`) | conservation reader (item G's) | DRAFT: CHARTER-DRAFT.md |
 | 2 | B byte total | none (a number reported at closeout) | LAST_COMPLETION closeout receipt carries it for the trial | none | starts at the first closeout after cut-over |
-| 3 | C verdict | `AGENTS/WALTER/CLAUDE.md` boot paragraph ("Boot COMPLETE requires...") | `design/BOOT_PROTOCOL.md`; boot receipts use the three labels | conservation reader | not started |
+| 3 | C verdict | `AGENTS/WALTER/CLAUDE.md` boot paragraph ("Boot COMPLETE requires...") | `design/BOOT_PROTOCOL.md`; boot receipts use the three labels | conservation reader | DRAFT: CHARTER-DRAFT.md |
 | 4 | D precedence | `design/SIGNAL_FORMAT_SPEC.md` § Precedence Levels (owner per SPEC_OWNERSHIP) | `design/ROUTING_TABLE.md`, `design/SIGNAL_PROCESSING_CHECKLIST.md`; one BOARD notice at cut-over; version bumps so `version_drift_check.py` passes | DAEDALUS, diff only | DRAFT below |
 | 5 | E small-items slices | `design/BOARD_CONSUMPTION_SPEC.md` (handoff content) | `tools/dispatch_card.py` and `tools/test_dispatch_card.py`; charter Rule 10 pointer if its wording changes | DAEDALUS, diff only; tests listed below must pass | DRAFT below |
 | 6 | F tools | `tools/phone_scan.py` and its test, by `git mv` to `AGENTS/WALTER/archive/` | charter step 7e(f) line stays as its tombstone; doctor's tool inventory if it lists the file | none | not started |
 | 6b | F, the step-7 decision | charter step 7 (signal companions) and `tools/signal_read_check.py` | PROME's READS.tsv row 192 | Will sees WALTER's decision before it lands (it removes or keeps a step) | OPEN, see below |
-| 7 | G charter rewrite | `AGENTS/WALTER/CLAUDE.md` | `design/BOOT_PROTOCOL.md` pointers; `registry/boot_basis_hashes.json` re-attested | a reader with no part in the design checks the rule-by-rule table for conservation; DAEDALUS reads intent | not started |
+| 7 | G charter rewrite | `AGENTS/WALTER/CLAUDE.md` | `design/BOOT_PROTOCOL.md` pointers; `registry/boot_basis_hashes.json` re-attested | a reader with no part in the design checks the draft against the charter in force, rule by rule; DAEDALUS reads intent | DRAFT: CHARTER-DRAFT.md |
 | 8 | H WQ-840 | none | PROME's row 840 already carries the hold note | none | HELD until cut-over |
 
 Items A, C and G all edit the charter. They are drafted as ONE new charter text with ONE rule-by-rule table (old sentence beside new), and land as three commits in order A, C, G so each can be reverted alone.
@@ -32,9 +32,9 @@ Items A, C and G all edit the charter. They are drafted as ONE new charter text 
 
 **Item C, for the charter boot paragraph:**
 
-> Boot is COMPLETE when every core step ran: 0, 0.5, 1 to 3, 6b, 6c, 7d, 7g, 7i, 7e, 7f, 7j, 9a. Steps outside the core are reported but do not make a boot PARTIAL: 7h (needs Will's browser when the token has lapsed), 8 (registry refresh, owed by closeout), 9 and 9b (owed before the first doorbell). If a core step did not run, the boot is PARTIAL and each gap is labelled NOT READ, WAITING ON WILL or DEFERRED BY CHOICE.
+> The wording is in CHARTER-DRAFT.md § Boot verdict. Core: 0, 0.5, 1, 2, 3, 6 (safety-net section only), 6b, 6c, 7, 7d, 7g, 7i, 7e, 7f, 7j, 9, 9a. Outside the core: 7h (can need Will's browser), 8 (owed by closeout), 4 and 9b (owed at the moment of use under item A).
 
-(The core step list above is WALTER's first cut and is the part the conservation reader should attack: steps 4, 6, 7 and 9b leave the core under item A.)
+(WALTER's first cut also put steps 7 and 9 outside the core. That went beyond the approved text, which names only 7h and step 8, so both are back in the core.)
 
 **Item E, tests the card tool must pass before the spec edit lands:**
 
