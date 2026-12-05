@@ -35,6 +35,7 @@
 | Q29 | ETF short interest unusually high against its own history: the next 19 sessions against the fund's own drift (KRE plus 14 SPDR ETFs, 2019–2026) | INCONCLUSIVE (12/04): 231 episodes, +1.38 pts over own drift, t 2.95 (bar 3); 2024 on +2.27 (t 3.68); month-clustered t 2.01 (post-hoc); high short interest was followed by slightly BETTER returns; KRE 11/13 is HIGH | `2026-12-04_short-interest-peers/` |
 | Q30 | calm day after the record put day: do puts keep building, and do short-dated $62–66 puts build (OCC file for the 12/04 close) | DEFINED 12/04, NOT READ: reads Monday 12/07 with the OCC file | (not yet) |
 | Q31 | bank stocks' slow trend readings down (12-month trend, 10-month average, both): deep further falls within a month? | DEFINED 12/04 21:2x ET, NOT RUN | (not yet) |
+| Q32 | is Q31's effect more than volatility? (Q27's method) | DEFINED 12/04 21:3x ET, NOT RUN | (not yet) |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
 
 **Next question candidates (none committed):** short-interest change as a forecast (literature, untested); Q2 re-run after the pivot is settled.
@@ -472,3 +473,12 @@ First usable month-end: 12 months of history (S1 from 1927-06).
 - An INFORMATIVE result goes to TERRY for a tradeability read, net of costs.
 
 **Limits:** month-end timing is coarse (a signal is known only at month-end); the equal-weighted bank series is calmer than KRE; the 1930s crash contributes many consecutive DOWN months; the 10-month length was chosen by its author on past data; three tests at once (the z ≥ 3 bar is set for that).
+
+## Q32 — Is Q31's effect more than "down-trending markets are volatile markets"? (written 2026-12-04 21:3x EST, BEFORE the volatility-matched rates are computed; Q27's method applied to Q31, the precedent set by Will's paste of 2026-12-03 20:41 ET, item 2)
+
+**Seen already, NOT blind:** all of Q31's results (`studies/2026-12-04_Q31/RESULT.txt`): MA10 DOWN 37 of 283 month-ends against 17 of 907 (z +7.90; 1990 on 12 of 96 against 3 of 344, odds ratio 16.24); T12 and BOTH similar. KRE's rung-0 anchor at the 12/04 close for the under-$60 line: 8.8% unconditional, 6.2% volatility-matched (realized volatility 17.8, calm). Not computed: any volatility-matched expected rate for Q31's month-ends.
+**Data and cases:** exactly Q31's S1 (Ken French "Banks" equal-weighted, 1926-07 to 2026-09); cases are the MA10 DOWN month-ends with a complete 21-session window; outcome A105, a close 10.5% or more below the month-end close within 21 sessions. Periods 1927–1989 and 1990–2026.
+**Volatility match (as Q27):** for each case, its expected rate = A105's rate over all days IN ITS PERIOD with a complete 21-session window whose 21-session realized volatility is within ±25% of the case's.
+**Graded (Will's research standard, ruled 2026-12-03 20:41 ET):** pooled, z = (hits − Σ expected) / √Σ expected·(1 − expected). INFORMATIVE (the trend reading adds beyond volatility) if z ≥ 3 AND the 1990–2026 excess per case is positive and at least half the pooled excess per case. NO EDGE if z < 2. INCONCLUSIVE if 2 ≤ z < 3. T12 DOWN and BOTH DOWN are shown on the same method, descriptive only.
+**Mapping to the under-$60 line, fixed now:** INFORMATIVE: MA10 stays a rung-2 input; its odds ratio becomes the 1990–2026 observed rate against that period's volatility-matched expected rate, with the fragility test (one 1990–2026 hit removed), applied to the 12/04 anchor (8.8%) under § 2's cap. NO EDGE or INCONCLUSIVE: Q31's effect is read as volatility and leaves the line (weight 0); the line returns to the anchor, 8.8%, which rounds to 9%. The § 3 watch for a BOTH-DOWN year-end enters only if BOTH would pass the same test.
+**Limits:** month-end cases cluster in crises (62 runs of MA10 DOWN), so the z overstates independent evidence, as in Q27; matching uses the series' own volatility; the 1930s sit in the first period.
