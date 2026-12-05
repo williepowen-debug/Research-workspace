@@ -17,7 +17,8 @@ def check(repo=REPO):
     try:
         manifest = repo / 'PROME/registry/READS.tsv'
         paths = {f[2] for line in manifest.read_text().splitlines()
-                 if len(f := line.split('\t')) >= 3 and f[:2] == ['BASIS', 'WALTER']}
+                 if len(f := line.split('\t')) >= 4 and f[:2] == ['BASIS', 'WALTER']
+                 and not re.fullmatch(r'RETIRED-\d{4}-\d{2}-\d{2}', f[3])}
         hashes = json.loads((repo / 'AGENTS/WALTER/registry/boot_basis_hashes.json').read_text())
         if not isinstance(hashes, dict) or any(
                 not isinstance(path, str) or not isinstance(value, str)

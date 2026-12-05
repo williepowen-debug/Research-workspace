@@ -1,6 +1,6 @@
 # DRAFT of `AGENTS/WALTER/CLAUDE.md` for WQ-849 items C and G. NOT IN FORCE.
 
-Written Sat 2026-12-05 by WALTER (walter-97); third version. An independent conservation read found 20 defects in the first version (48b57c45f9) and three in the second (b2298de6f3); both reads are in CONSERVATION-READ.md. The charter in force is `AGENTS/WALTER/CLAUDE.md` (26,730 B at this writing). This draft lands no earlier than Thu 12/10.
+Written Sat 2026-12-05 by WALTER (walter-97); third version. An independent conservation read found 20 defects in the first version (48b57c45f9) and three in the second (b2298de6f3); both reads are in CONSERVATION-READ.md. The charter in force is `AGENTS/WALTER/CLAUDE.md` (26,433 B after the 12/05 step-7 edit). This draft lands no earlier than Thu 12/10.
 
 **Item A (lighter boot) is WITHDRAWN by WALTER and is not in this draft: every boot read and boot step is where the charter in force has it.** Reasons are in CUTOVER.md.
 
@@ -11,7 +11,7 @@ Written Sat 2026-12-05 by WALTER (walter-97); third version. An independent cons
 | 1 | C | The boot verdict labels each gap NOT READ, WAITING ON WILL or DEFERRED BY CHOICE. One exception to PARTIAL: step 7h when it could not run because its token needs Will's browser. Step 8 stays an ordinary boot step, as Rule 4 has it; a boot that skips it is PARTIAL, labelled DEFERRED BY CHOICE | "Boot verdict" |
 | 2 | G | Step 10.5 says in words that a title-skim batch is declared as its carded and folded items plus one aggregate row for the rest | step 10.5 |
 | 3 | G | Retired steps 5, 7b, 7c, 7e(f) and 10 move to one table; their numbers stay reserved | "Retired steps" |
-| 4 | F | Step 7 no longer runs the signal-companion checker or reads a companion (WILL_QUEUE row 850, Will 2026-12-05 13:01 ET, option A). The checker file, its bindings and the one summary stay on disk for now: the fleet read-cap script and REGINALD's read list depend on them (CUTOVER.md) | step 7 |
+| 4 | F | Step 7 no longer runs the signal-companion checker or reads a companion (WILL_QUEUE row 850, Will 2026-12-05 13:01 ET, option A). **Already in force:** this clause was removed from the charter on 2026-12-05 and the tool archived, so against the charter now in force it is no longer a change | step 7 |
 | 5 | G | Sentences are written out. No other rule is meant to change. Any other difference a reader finds is a defect in this draft | all |
 
 Version numbers quoted for specs are today's.
