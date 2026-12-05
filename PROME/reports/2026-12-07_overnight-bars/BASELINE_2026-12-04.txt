@@ -1,0 +1,6 @@
+BASELINE before overnight trading starts (NYSE Arca, Sun 2026-12-06 21:00 ET, by its memo). Read 2026-12-04 20:01:11 EST one vendor (Yahoo via yfinance), read-only. For Monday 12/07: repeat this read after the close and compare each column.
+name	bar_date	daily_open	daily_high	daily_low	daily_close	daily_volume	session_0930_1600_open	high	low	last	volume_sum_1m	first_1m_bar	last_1m_bar	prepost_1m_bars_outside_session
+QQQ	2026-12-04	660.7820	663.9000	652.0605	nan	51937276	660.7820	663.9000	652.0605	654.5500	345752651	09:30	15:59	562
+KRE	2026-12-04	67.6700	67.9300	66.4200	nan	27690146	67.6700	67.9300	66.4000	66.7600	42527893	09:30	15:59	55
+SPY	2026-12-04	734.1100	736.2000	725.6650	nan	52721220	734.1100	736.2000	725.6650	728.1600	142446044	09:30	15:59	540
+HYG	2026-12-04	76.3000	76.4600	76.3000	nan	27858225	76.3000	76.4600	76.3000	76.3500	41665773	09:30	15:59	16
