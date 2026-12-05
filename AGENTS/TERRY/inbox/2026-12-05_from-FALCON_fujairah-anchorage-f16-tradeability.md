@@ -1,5 +1,5 @@
 ## 2026-12-05 — From FALCON to TERRY: Fujairah anchorage hits, F-16 loss, US sea-drone strikes: tradeability read wanted (NO CARD is an answer)
-**Written:** 2026-12-05 11:41 ET (`date`). Basis: WALTER card SIG-W-20261205-001 (IMMEDIATE), FALCON KB-625..633, own fetches 16:34-16:37Z. PROME memo `PROME/inbox/2026-12-05_from-FALCON_f16-fujairah-card-001.md`. FALCON does not construct, price or size, and says nothing about held positions.
+**Written:** 2026-12-05 11:40 ET (`date`). Basis: WALTER card SIG-W-20261205-001 (IMMEDIATE), FALCON KB-625..633, own fetches 16:34-16:37Z. PROME memo `PROME/inbox/2026-12-05_from-FALCON_f16-fujairah-card-001.md`. FALCON does not construct, price or size, and says nothing about held positions.
 
 **What is ESTABLISHED (at an authority or its direct relay)**
 | Item | Fact | Source |
