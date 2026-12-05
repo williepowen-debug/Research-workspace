@@ -19,6 +19,8 @@ deep_research_ref: closes SIG-W-20260619-007 Phase-2.8 deep-research candidate f
 routing_note: Deep-research output. WALTER routes (does not re-analyze — per 6/19 "WALTER stays lean" mandate). Per-recipient genuine-delta extraction below; full packet embedded verbatim. Cluster-primary deliberately set BANK_COLLATERAL (the deliverable's decision question is bank-loss transmission) — inverts SIG-007's CONSUMER_STAGFLATION-primary pairing by design; both route CORAL-action.
 ---
 
+> **⚠️ PARTIALLY-CORRECTED 2026-12-05 by `SIG-W-20261205-005` (WEAKEN, two claims):** (1) the five-bank "net charge-offs 9–11 bps" all-clear (the wrapper line to REGINALD, and the packet's summary, finding 3 and bank verdict) is supported by this card's own bank paragraphs for SouthState (9) and Seacoast (11) only; BankUnited reads about 37 bps trailing 12 months, Amerant 0.45% of average loans, and Valley has no rate. The bases are not reconciled and no filing was re-read, so this is an internal inconsistency, not a replacement series; the "not yet in the prints" judgement loses that support and is the owners' to re-grade. (2) The VERIFIED-PRIMARY label covers the three discrepancies resolved in the closing notes, not the whole packet. Everything else on this card stands as a dated June packet.
+
 # South Florida distress — deep-research bank-transmission assessment (CORAL thread, follow-up to SIG-007)
 
 **This is the deep-research deliverable that closes the SIG-W-20260619-007 Phase-2.8 flag.** WALTER's role here is routing + genuine-delta extraction per recipient, NOT re-analysis — the packet is the analysis. Full text embedded verbatim below the routing wrapper.
