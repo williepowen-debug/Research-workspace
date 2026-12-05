@@ -2,6 +2,10 @@
 
 Read only entries relevant to Will's current assignment. This is historical evidence and retained authority, not an automatic task queue. Moved from CONTINUITY.md on October 1, 2026; pre-move record at `c8a8fb86a969688c4b8e9ee25b130770d40be0c2`. Current resume point: [CONTINUITY.md](CONTINUITY.md). Dates and owner states below are last-checked observations, not fresh verification. Moving a record neither closes a finding nor revokes its approval.
 
+## December 5 — PROME verification brief
+
+[Shareable report](runs/2026-12-05_prome-verification-brief/README.md), [read-only reproduction](runs/2026-12-05_prome-verification-brief/reproduce.py) and [saved observations](runs/2026-12-05_prome-verification-brief/evidence.json). Will authorized targeted history/current-state reading and drafting, not sending or owner repairs. Four current findings RC05-1–4, existing BOND/ORACLE work, OTTO's ruled extra read, broker hold and explicitly closed/limited items. Evidence snapshot `4dbaf9df87`. BOND quiet-tree deferral is legitimate; OSPREY third-read pending carry is stale; LIQUID history residue was already dispositioned. Delivered to Will, not sent to PROME. No new study, check cadence, trade or publish grant.
+
 ## December 3 — instrument-desk review and launcher icons
 
 **KREW audit delivered:** [Independent calculations and original findings](runs/2026-12-03_1949_krew-audit/README.md). [December 5 changed disposition](runs/2026-11-24_2244_recent-commit-accuracy.md#consequential-uncertainty-and-repair-residue): KR-A1 endpoint counterexample now passes; KR-A2 publication-day entry implemented/read with full calendar verification still limited; KR-A3 main conclusions narrowed, old producer label deliberately retained and qualified in README. Q27 volatility control completed and removed Q21's odds contribution; no longer a proposed-but-unrun study. RC05-1 names contradictory current handoff prose/horizon and Q32's missing clustered-evidence caveat at the odds surface. Owner KREW; no repair or send assigned. CATO awaits Will.

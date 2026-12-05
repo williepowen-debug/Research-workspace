@@ -1,0 +1,71 @@
+{
+  "head": "4dbaf9df8743887e6555e303018d516a281ac3d9",
+  "input_sha256": {
+    "AGENTS/BOND/monitors/closeout_run.py": "e1c8475ea5e9995b2b5ea3158c216bdce4608b4f0d37c50c610d6600d1fbd41a",
+    "PROME/tools/levels_page.py": "7c4161733dc165544062fb4ae8e2556d42ad9aece5646a9dbbd49de9a5e665fe",
+    "PROME/state/levels_page/summary.csv": "6d12d1bf2800919a6ef40a4637eab4762116f39058ae162dd22e10b46894aa2e",
+    "AGENTS/KREW/INSTRUMENT_VIEW.md": "3a616e4cdd549f0ce8d8365598b04200ef340cd4bee987812c0c48c26f763d39",
+    "AGENTS/KREW/THESIS.md": "ac01f0416c993255a0dad3dc47863802ef9e468de0babe45ce00de6dba5085be"
+  },
+  "bond_pure_function_cases": [
+    {
+      "case": "ordinary runner record",
+      "expected": "RAN",
+      "actual": "RAN",
+      "reason": "1 hit(s), all in the runner's own records (closeout_runs/, CLOSEOUT_LOG.tsv), exempted"
+    },
+    {
+      "case": "ordinary live hit",
+      "expected": "FINDINGS",
+      "actual": "FINDINGS",
+      "reason": "1 hit(s) on live BOND surfaces"
+    },
+    {
+      "case": "record-looking sibling",
+      "expected": "FINDINGS",
+      "actual": "RAN",
+      "reason": "1 hit(s), all in the runner's own records (closeout_runs/, CLOSEOUT_LOG.tsv), exempted"
+    },
+    {
+      "case": "embedded U+000C",
+      "expected": "FINDINGS",
+      "actual": "RAN",
+      "reason": "2 hit(s), all in the runner's own records (closeout_runs/, CLOSEOUT_LOG.tsv), exempted"
+    },
+    {
+      "case": "embedded U+0085",
+      "expected": "FINDINGS",
+      "actual": "RAN",
+      "reason": "2 hit(s), all in the runner's own records (closeout_runs/, CLOSEOUT_LOG.tsv), exempted"
+    },
+    {
+      "case": "embedded U+2028",
+      "expected": "FINDINGS",
+      "actual": "RAN",
+      "reason": "2 hit(s), all in the runner's own records (closeout_runs/, CLOSEOUT_LOG.tsv), exempted"
+    },
+    {
+      "case": "embedded U+001C",
+      "expected": "FINDINGS",
+      "actual": "RAN",
+      "reason": "2 hit(s), all in the runner's own records (closeout_runs/, CLOSEOUT_LOG.tsv), exempted"
+    }
+  ],
+  "current_page_line_results": {
+    "KREW": "KREW has not written a one-line view for this page yet; its view is in its own file.",
+    "QUBE": "QUBE's own view, UNSCORED, dated 2026-12-04: A range of about 640 to 700 to 1/15, no longer tilted up near term while the Nvidia filing is open (QUB-01: a 1/15 close at or above 650, 65%, unchanged). Repair: closes over the 200-day with chips leading. Wrong: a close under 640 as rates or credit break."
+  },
+  "saved_summary": [
+    {
+      "ticker": "QQQ",
+      "view": "QUBE's own view, UNSCORED, dated 2026-12-04: A range of about 640 to 700 to 1/15, no longer tilted up near term while the Nvidia filing is open (QUB-01: a 1/15 close at or above 650, 65%, unchanged). Repair: closes over the 200-day with chips leading. Wrong: a close under 640 as rates or credit break.",
+      "built": "2026-12-04 17:01 ET"
+    },
+    {
+      "ticker": "KRE",
+      "view": "KREW's own view, UNSCORED, dated 2026-12-03: KRE broke its $68.32 support on a fear shock, not rates. Odds through 12/31 (THESIS.md v3): a close under $65 50%, under $60 8%, back at or above $68.32 65%.",
+      "built": "2026-12-04 17:01 ET"
+    }
+  ],
+  "limits": "Pure-function probes and saved output only; no complete runner/build, live site, market source, or owner repair tested."
+}
