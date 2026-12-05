@@ -1,0 +1,17 @@
+release	period	scheduled_et	source_calendar	outcome	evidence
+U. Michigan sentiment, preliminary	Dec 2026	Fri 12/4 10:00	HENRY ECON_CALENDAR; CARL CATALYSTS	PUBLISHED, routed	SIG-W-20261204-007 (walter-c7); owner consumption not checked here
+BLS Employment Situation	Nov 2026	Fri 12/4 08:30	HENRY ECON_CALENDAR; LABOR; CARL; BOND	PUBLISHED, routed (before the prior cutoff; listed because owners graded after it)	SIG-W-20261204-001; LABOR graded 10:05 ET 12/4; ISHM drained the card 19:58 ET 12/4; DOCKET L987, L1021 RESOLVED 12/4
+Residential construction employment (BLS via NAHB)	Nov 2026	Fri 12/4 (pattern)	HOMER CATALYSTS row 57	UNKNOWN: no HOMER record of the November figure found (HOMER STATUS last commit predates 12/4); not carded by WALTER	grep of AGENTS/HOMER/STATUS.md shows October only
+BCRED Q4 tender results letter (SC TO-I/A)	Q4 2026	12/4 (DOCKET L286)	PROME DOCKET L286	OWNER-COMPLETED	DOCKET L286 RESOLVED 2026-12-04 10:10 ET: GATE-BRK-R2 (a) FIRED on BCRED, BROCK at accession 0001213900-26-126661
+Monroe Capital Income Plus Q4 tender final	Q4 2026	12/4 to 12/7 inferred (DOCKET L1152)	PROME DOCKET L1152	OWNER-COMPLETED	DOCKET L1152 RESOLVED 2026-12-04 10:10 ET: NOT FIRED, run reset 2 to 0 (BROCK)
+Car-Mart Chapter 11 rollover documents	12/3 deadline	12/3 to 12/4 (DOCKET L1253)	PROME DOCKET L1253	OWNER-COMPLETED	DOCKET L1253 RESOLVED 2026-12-04 10:10 ET: no termination on the record (BROCK)
+WGC central-bank gold purchases	Oct 2026	early Dec; 12/4 placeholder (DOCKET L822)	PROME DOCKET L822; MIDAS	OWNER-COMPLETED	MIDAS OPEN_ITEMS: WGC October graded NEITHER (KB-309), 12/04; title also on SIG-W-20261204-010 row 13
+CFTC Commitments of Traders	as of 12/1	Fri 12/4 15:30	LIQUID CATALYSTS (GATE-LIQ-076 W1); BRENT; MIDAS	OWNER-COMPLETED for BRENT (COT 17 graded 12/4 closeout) and MIDAS (12/01 read); LIQUID W1 read UNKNOWN (LIQUID's last STATUS commit 12/4 10:13 ET predates the release; review row dated 12/07)	BRENT STATUS head 12/4 18:1x EST; MIDAS STATUS head 12/4 15:40 ET
+Fed H.8 bank assets and liabilities	week to 11/25	Fri 12/4 16:15	REGINALD	OWNER-COMPLETED	REGINALD commit f4f202ef87 12/04 19:28 ET: after-close grades incl. H.8
+Baker Hughes rig count	week to 12/4	Fri 12/4 13:00	BRENT	OWNER-COMPLETED	BRENT STATUS head 12/4 18:1x EST: rigs recorded
+ICE BofA HY OAS on FRED	12/04 session	Mon 12/7 morning (FRED posts next business day)	WALTER 6c; LIQUID	NOT YET PUBLISHED at 2026-12-05T16:24:32Z: FRED last 12/03 = 3.48; the +25 bp single-session safety net for 12/04 is UNKNOWN	research/2026-12-05_walter-boot/scan-fred.txt
+ICI money market fund assets weekly	week to 12/2	Thu 12/3 16:30	LAST_COMPLETION carry	UNKNOWN: not read by WALTER; LIQUID owns	carried from the 12/4 file
+Nvidia Form 10-Q (late, NT 10-Q extension)	Q3 FY27	by Wed 12/9	LAST_COMPLETION; DOCKET L322	NOT YET FILED at EDGAR read 2026-12-05T16:21:46Z (newest: NT 10-Q 0001045810-26-000095 and a director Form 4, both 12/4)	EDGAR submissions JSON, this boot
+YUR-010 prediction resolution	20.11 to 03.12	Sat 12/5 (DOCKET L1207)	PROME DOCKET L1207	OWNER'S: PROME logged a YURI launch row for it this morning (commit 18dd03afa6); result not checked by WALTER	git log
+Las Vegas Realtors monthly stats	Nov 2026	about 12/6 (pattern)	HOMER CATALYSTS row 45	NOT YET DUE	none
+G.19 consumer credit	Oct 2026	Mon 12/7 15:00	CARL CATALYSTS	NOT YET DUE	none

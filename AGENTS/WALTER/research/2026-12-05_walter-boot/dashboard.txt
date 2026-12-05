@@ -1,0 +1,44 @@
+
+  ══════════════════════════════════════════════════════════
+   PROME Market Stress Dashboard
+   2026-12-05 16:18:30 UTC
+  ══════════════════════════════════════════════════════════
+
+  TIER 1 — DECISION DRIVERS
+  ┌──────────────────┬────────────────────┬────────────────────────┬────────────┬──────────┐
+  │ Series           │ Value              │ As-of                  │ Zone       │ Agent    │
+  ├──────────────────┼────────────────────┼────────────────────────┼────────────┼──────────┤
+  │ HY OAS           │ 348bps (+0.00)     │ [12/3]                 │ 🔴 red      │ REGINALD/LIQUID │
+  │ CCC OAS          │ 1350bps (+4.00)    │ [12/3]                 │ 🔴 red      │ LIQUID   │
+  │ Brent (BZG27 Feb) │ $91.63 (-1.31)     │ [12/4] ⚠stale          │ 🟡 yellow   │ HENRY    │
+  │ Gas (wkly)       │ 3.50 (-0.14)       │ [11/30]                │ 🟡 yellow   │ HENRY/CARL │
+  │ USD/JPY          │ 160.93 (+0.00)     │ [12/4] ⚠stale          │ 🔴 red      │ SAM      │
+  │ Init Claims      │ 181,000 (-10,000)  │ [11/28]                │ 🟢 green    │ LABOR    │
+  │ Cont Claims      │ 1,730,000 (+44,000) │ [11/21]                │ 🟢 green    │ LABOR    │
+  │ SOFR             │ 3.93 (-0.06)       │ [12/3]                 │ 🔴 red      │ LIQUID   │
+  │ 10Y Yield        │ 5.08 (+0.01)       │ [12/3]                 │ 🔴 red      │ LIQUID   │
+  │ CP-TBill Spread  │ -0.04 (-0.26)      │ [12/3]                 │ 🟢 green    │ LIQUID   │
+  │ SOFR-IORB        │ 0.03 (-0.06)       │ [12/3]                 │ 🟢 green    │ LIQUID   │
+  │ Cushing          │ 25.02 (-0.59)      │ [11/27]                │ 🟢 green    │ BRENT    │
+  └──────────────────┴────────────────────┴────────────────────────┴────────────┴──────────┘
+
+  TIER 2 — POSITION MONITORING
+  ┌──────────────────┬────────────────────┬────────────────────────┬────────────┬──────────┐
+  │ Series           │ Value              │ As-of                  │ Zone       │ Agent    │
+  ├──────────────────┼────────────────────┼────────────────────────┼────────────┼──────────┤
+  │ KRE              │ $66.77 (-0.25)     │ [12/4] ⚠stale          │ 🟡 yellow   │ LIQUID   │
+  │ APO              │ $120.51 (-3.77)    │ [12/4] ⚠stale          │ 🟡 yellow   │ BROCK    │
+  │ ARES             │ $137.75 (-2.39)    │ [12/4] ⚠stale          │ 🟡 yellow   │ BROCK    │
+  │ OZK              │ $46.38 (-0.38)     │ [12/4] ⚠stale          │ 🟡 yellow   │ REGINALD │
+  │ WAL              │ $66.10 (-0.19)     │ [12/4] ⚠stale          │ 🟡 yellow   │ REGINALD │
+  │ TLT              │ $80.51 (+0.64)     │ [12/4] ⚠stale          │ 🔴 red      │ LIQUID   │
+  │ BIZD             │ $12.27 (-0.05)     │ [12/4] ⚠stale          │ 🔴 red      │ BROCK    │
+  │ ARCC             │ $19.09 (-0.04)     │ [12/4] ⚠stale          │ 🟡 yellow   │ BROCK    │
+  │ FSK              │ $11.49 (-0.04)     │ [12/4] ⚠stale          │ 🔴 red      │ BROCK    │
+  │ OBDC             │ $10.88 (-0.03)     │ [12/4] ⚠stale          │ 🔴 red      │ BROCK    │
+  │ VIX              │ 21.67 (+3.21)      │ [12/4] ⚠stale          │ 🟢 green    │ REGINALD │
+  │ MOVE             │ 90.43 (-2.29)      │ [12/4] ⚠stale          │ 🟡 yellow   │ VIOLET/HENRY │
+  └──────────────────┴────────────────────┴────────────────────────┴────────────┴──────────┘
+
+  SUMMARY: 9🔴  9🟡  6🟢  │  🔴 CRITICAL (score 14)
+

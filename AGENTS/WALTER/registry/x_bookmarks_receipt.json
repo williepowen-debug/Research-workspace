@@ -1,13 +1,93 @@
 {
-  "kind": "fetched",
-  "checked_at": "2026-12-04T15:24:47Z",
-  "items": 0,
+  "kind": "marked",
+  "checked_at": "2026-12-05T16:30:03Z",
+  "items": 27,
   "scan": {
-    "checked_at": "2026-12-04T15:24:47Z",
-    "head_checked_at": "2026-12-04T15:24:47Z",
+    "checked_at": "2026-12-05T16:21:06Z",
+    "head_checked_at": "2026-12-05T16:21:05Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 1
+    "attempts": 3
   },
-  "review_recorded": false
+  "review_recorded": true,
+  "read_counts": {
+    "partly_read": 18,
+    "fully_read": 9
+  },
+  "dispositions": {
+    "FOLD": 20,
+    "DISPATCH": 5,
+    "DUP": 2
+  },
+  "follow_ups": [
+    {
+      "id": "2129211528033538407",
+      "ref": "BOARD/SIG-W-20261205-003-Position-facing-titles-Dec-4-5-Valero-closes-Houston-refinery-purchase-Bitcoin-below-50000-on-AI-security-fear-TrendForce-cuts-2027-AI-server-growth-Aramco-cuts-Asia-prices-Nvidia.md"
+    },
+    {
+      "id": "2128896106105118912",
+      "ref": "BOARD/SIG-W-20261205-004-Small-items-Dec-4-5-Research-Intake-and-bookmarks-Michigan-auto-WARN-notices-CCC-yields-18-pct-yen-below-161-liquidity-thread-PJM-auction-delay-asks-St-Johns-flood-updates.md"
+    },
+    {
+      "id": "2115826455443833030",
+      "ref": "BOARD/SIG-W-20261205-004-Small-items-Dec-4-5-Research-Intake-and-bookmarks-Michigan-auto-WARN-notices-CCC-yields-18-pct-yen-below-161-liquidity-thread-PJM-auction-delay-asks-St-Johns-flood-updates.md"
+    },
+    {
+      "id": "2128838411108892724",
+      "ref": "BOARD/SIG-W-20261205-001-Gulf-Dec-4-5-US-F-16-lost-near-Hormuz-cause-under-investigation-IRGC-claims-capture-of-US-drone-boat-four-UKMTO-tanker-reports-off-Fujairah-in-two-days-FALCON-BRENT-TERRY.md"
+    },
+    {
+      "id": "2128905028811346089",
+      "ref": "BOARD/SIG-W-20261205-004-Small-items-Dec-4-5-Research-Intake-and-bookmarks-Michigan-auto-WARN-notices-CCC-yields-18-pct-yen-below-161-liquidity-thread-PJM-auction-delay-asks-St-Johns-flood-updates.md"
+    },
+    {
+      "id": "2128905025514582109",
+      "ref": "BOARD/SIG-W-20261205-004-Small-items-Dec-4-5-Research-Intake-and-bookmarks-Michigan-auto-WARN-notices-CCC-yields-18-pct-yen-below-161-liquidity-thread-PJM-auction-delay-asks-St-Johns-flood-updates.md"
+    },
+    {
+      "id": "2128905022167773468",
+      "ref": "BOARD/SIG-W-20261205-004-Small-items-Dec-4-5-Research-Intake-and-bookmarks-Michigan-auto-WARN-notices-CCC-yields-18-pct-yen-below-161-liquidity-thread-PJM-auction-delay-asks-St-Johns-flood-updates.md"
+    },
+    {
+      "id": "2128905018518671515",
+      "ref": "BOARD/SIG-W-20261205-004-Small-items-Dec-4-5-Research-Intake-and-bookmarks-Michigan-auto-WARN-notices-CCC-yields-18-pct-yen-below-161-liquidity-thread-PJM-auction-delay-asks-St-Johns-flood-updates.md"
+    },
+    {
+      "id": "2128905015163060592",
+      "ref": "BOARD/SIG-W-20261205-004-Small-items-Dec-4-5-Research-Intake-and-bookmarks-Michigan-auto-WARN-notices-CCC-yields-18-pct-yen-below-161-liquidity-thread-PJM-auction-delay-asks-St-Johns-flood-updates.md"
+    },
+    {
+      "id": "2128905011946234252",
+      "ref": "BOARD/SIG-W-20261205-004-Small-items-Dec-4-5-Research-Intake-and-bookmarks-Michigan-auto-WARN-notices-CCC-yields-18-pct-yen-below-161-liquidity-thread-PJM-auction-delay-asks-St-Johns-flood-updates.md"
+    },
+    {
+      "id": "2128905008368243084",
+      "ref": "BOARD/SIG-W-20261205-004-Small-items-Dec-4-5-Research-Intake-and-bookmarks-Michigan-auto-WARN-notices-CCC-yields-18-pct-yen-below-161-liquidity-thread-PJM-auction-delay-asks-St-Johns-flood-updates.md"
+    },
+    {
+      "id": "2128905005507756268",
+      "ref": "BOARD/SIG-W-20261205-004-Small-items-Dec-4-5-Research-Intake-and-bookmarks-Michigan-auto-WARN-notices-CCC-yields-18-pct-yen-below-161-liquidity-thread-PJM-auction-delay-asks-St-Johns-flood-updates.md"
+    },
+    {
+      "id": "2128905002517217693",
+      "ref": "BOARD/SIG-W-20261205-004-Small-items-Dec-4-5-Research-Intake-and-bookmarks-Michigan-auto-WARN-notices-CCC-yields-18-pct-yen-below-161-liquidity-thread-PJM-auction-delay-asks-St-Johns-flood-updates.md"
+    },
+    {
+      "id": "2128897152701358578",
+      "ref": "BOARD/SIG-W-20261205-004-Small-items-Dec-4-5-Research-Intake-and-bookmarks-Michigan-auto-WARN-notices-CCC-yields-18-pct-yen-below-161-liquidity-thread-PJM-auction-delay-asks-St-Johns-flood-updates.md"
+    },
+    {
+      "id": "2128808703113523681",
+      "ref": "BOARD/SIG-W-20261205-004-Small-items-Dec-4-5-Research-Intake-and-bookmarks-Michigan-auto-WARN-notices-CCC-yields-18-pct-yen-below-161-liquidity-thread-PJM-auction-delay-asks-St-Johns-flood-updates.md"
+    },
+    {
+      "id": "2128861849571770644",
+      "ref": "BOARD/SIG-W-20261205-002-Credit-Cliffwater-Q3-repurchase-requests-reported-15-to-16-pct-5-pct-paid-fourth-capped-quarter-CRED-iQ-bank-apartment-delinquency-1.74-pct-at-Sept-30-BROCK-REGINALD-CREED.md"
+    },
+    {
+      "id": "2128880669116055559",
+      "ref": "BOARD/SIG-W-20261205-004-Small-items-Dec-4-5-Research-Intake-and-bookmarks-Michigan-auto-WARN-notices-CCC-yields-18-pct-yen-below-161-liquidity-thread-PJM-auction-delay-asks-St-Johns-flood-updates.md"
+    }
+  ],
+  "requests": []
 }

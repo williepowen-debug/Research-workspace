@@ -1,0 +1,60 @@
+RESEARCH-INTAKE scan — 2026-12-05 16:19Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-05T13:28:56Z (0 missed weekday runs, 0 calendar days)
+  OK   news search items saved: 110 (trailing median 80 over 10 batches)
+  OK   data/2026-12-04/news.json: 0 of 112 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  OK   data/2026-12-05/news.json: 2 of 128 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-04/news.json was rewritten by the collector after --mark (fingerprint c96509998c63 -> d0b1fd6720d4): re-scanning it whole; read its ordinary headlines too
+
+[news batches scanned — 2: 2026-12-04..2026-12-05]  (catch-up from last_marked_batch data/2026-12-04/news.json)
+
+[NEW breaches to ROUTE — 10]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  ROUTINE   INFO   -> (per-item agents field)  [5 NEW_WATCH]
+      5 NEW_WATCH item(s) — read data/2026-12-04/news.json
+  PRIORITY  ACTION -> LABOR  [WATCH_HIT [LABOR:'WARN notice layoffs']]
+      More than 1,200 automotive layoffs listed in upcoming Michigan WARN Act notices - CBS News
+  PRIORITY  ACTION -> (per-item agents field)  [2 NEW_ALERT]
+      2 NEW_ALERT item(s) — read data/2026-12-05/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [6 NEW_WATCH]
+      6 NEW_WATCH item(s) — read data/2026-12-05/news.json
+  PRIORITY  ACTION -> BRENT  [WATCH_HIT [BRENT:'Russia diesel export']]
+      Russia Boosts Diesel Exports by 42% in November Despite Refinery Attacks - Egypt Oil & Gas
+  PRIORITY  ACTION -> BRENT  [WATCH_HIT [BRENT:'Russia diesel export']]
+      Russia Diesel Exports Hit Five-Month High Despite Drone Attacks - Bloomberg
+  ROUTINE   INFO   -> HENRY,BRENT,SAM  [DEVELOPMENT [known entity Hormuz + escalation qualifier]]
+      Iran claims US F-16 that crashed near Strait of Hormuz likely downed by friendly fire - CNN
+  ROUTINE   INFO   -> SAM  [DEVELOPMENT [known entity BOJ + escalation qualifier]]
+      Yen Falls Below 161! Bank of Japan's "Explicit" Rate Hike Signal Falls Flat; Nomura Says U.S. Has Tacitly Allowed Solo Intervention Before 165 - BigGo Finance
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 18 days before collection]]
+      NVIDIA Interim CEO to Make Leadership Debut on Earnings Call - Business Chief
+  PRIORITY  ACTION -> CREED  [WATCH_HIT [CREED:'CMBS delinquency rate']]
+      CMBS Delinquency Rate Falls 14 bps to 7.73% in November - Yahoo Finance
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 3 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:859e3dc12fe9  1 row(s), 2026-12-04..2026-12-04
+      Kyber Galaxy Space AI: 72 Rubin GPUs, SpaceX 2027 - explainx.ai
+      https://news.google.com/rss/articles/CBMihwFBVV95cUxQQkpoOTFJbnktamhvUk1VZGdpOVNhRHJ6aGdOVGJ6Q0ZWZm95RDB6d3V1cGNCTjFsNEcyX011TTNOcWlWeWVUTjRkSEZ5NGhQYkkzTU90Vnh1am8yU2ZxWGR5bzktVG5iTmFNT1FXVXdmNjVReWNWZnRJSk9hMnlRbnZqR1BQOUE?oc=5
+  gpu:dd3a3967bb50  1 row(s), 2026-12-04..2026-12-04
+      CoreWeave’s GPU-backed loan draws over $10 billion in orders as stock slides - Crypto Briefing
+      https://news.google.com/rss/articles/CBMiggFBVV95cUxNbEZ1TXp0RUlqMFZrdmtoSDVOdTg2NDM3cDNLVUwydG5BYTd3aXFIWTc2ZVBJTUh6R2lJTHhxZDY3Sm9RcmRXWWVQSVZVY3VSMDJ0SHRzbFpyV0tUSEdhMDY5a1FNYmlyNkJsX2hQa01QclQ2M1h4R2FxWFdWTFU4VU13?oc=5
+  gpu:214290627f73  1 row(s), 2026-12-05..2026-12-05
+      Strong Demand Keeps Hyperscalers in Buildout Mode - Morningstar
+      https://news.google.com/rss/articles/CBMioAFBVV95cUxNYU9qWUc5R0c1TkFodXZaR3l3dDQ4b1pGcW00SDNucUNfUFl3ZVJwMWNrREg3VVBpRUxZZEFOS2xVNm5NcEt3b29OZ2dJc0RYWFVIeU1qTUpQbEJoX3RiMjNKUV9FWkZha095VUhyU3M1M3hpTkZXSFhKMnJLbU9tejkwWm4tMGlIeUdocWJaVmx5elZoMEpRX3NKRDZSem1S?oc=5
+
+[suppressed — still-true, already seen — 4]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=348.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=348bps [red] >280 X1-trigger reading (strictly abo)
+
+[batch fingerprints — 2]  (bound into the receipt below)
+  data/2026-12-04/news.json  d0b1fd6720d4
+  data/2026-12-05/news.json  30322f221af0
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-05/news.json --receipt cb3083f847cd

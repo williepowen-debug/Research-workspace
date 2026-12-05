@@ -1797,6 +1797,33 @@
         "2026-12-04"
       ],
       "closed": "2026-12-04T16:07:47Z"
+    },
+    "gpu:859e3dc12fe9": {
+      "title": "Kyber Galaxy Space AI: 72 Rubin GPUs, SpaceX 2027 - explainx.ai",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: 'Kyber Galaxy Space AI: 72 Rubin GPUs, SpaceX 2027' (explainx.ai), product explainer, no financing in the title",
+      "days": [
+        "2026-12-04"
+      ],
+      "closed": "2026-12-05T16:29:38Z"
+    },
+    "gpu:dd3a3967bb50": {
+      "title": "CoreWeave’s GPU-backed loan draws over $10 billion in orders as stock slides - Crypto Briefing",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: CoreWeave GPU-backed loan orders over 10 billion dollars (Crypto Briefing 12/04), repeat of the loan on SIG-W-20261204-003; checks stopped on Will's word 12/3",
+      "days": [
+        "2026-12-04"
+      ],
+      "closed": "2026-12-05T16:29:38Z"
+    },
+    "gpu:214290627f73": {
+      "title": "Strong Demand Keeps Hyperscalers in Buildout Mode - Morningstar",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: 'Strong Demand Keeps Hyperscalers in Buildout Mode' (Morningstar), commentary, no financing terms in the title",
+      "days": [
+        "2026-12-05"
+      ],
+      "closed": "2026-12-05T16:29:39Z"
     }
   }
 }

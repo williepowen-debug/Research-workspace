@@ -1,0 +1,273 @@
+read 2026-12-05T16:19:16.991807+00:00
+===== FL Flood Warning | Lake, FL; Volusia, FL | 2026-12-05T10:59:00-05:00 | Update
+Flood Warning issued December 5 at 10:59AM EST by NWS Melbourne FL
+...The Flood Warning continues for the following rivers in Florida...
+
+St Johns River Near Astor affecting Lake and Volusia Counties.
+
+.Prior heavy rainfall working its way through the basin will cause
+levels on the St Johns River at Astor to remain steady around 4.3
+feet early this weekend, declining very slowly through Major Flood
+Stage next week.
+
+For the St. Johns River...including Astor...Major flooding is
+forecast.
+
+* WHAT...Major flooding is occurring and is forecast.
+
+* WHERE...St Johns River near Astor.
+
+* WHEN...Until further notice.
+
+* IMPACTS...At 4.5 feet, Major widespread and long duration flooding
+occurs, with water rescues and evacuations necessary. Most
+low-lying homes become uninhabitable due to 2 to 3 feet water depth
+in many areas of the community on or near the river. Water reaches
+Front Street south of SR-40. Areas off of Riveredge Drive are
+inaccessible. Water surrounds and enters homes on Riverview Drive
+and Claire Street. Most areas near the Astor Landing Campground are
+inaccessible due to knee-deep water.
+
+* ADDITIONAL DETAILS...
+- At 10:30 AM EST Saturday the stage was 4.3 feet.
+- Bankfull stage is 2.0 feet.
+- Recent Activity...The maximum river stage in the 24 hours ending
+at 10:30 AM EST Saturday was 4.3 feet.
+- Forecast...The river will remain steady around 4.3 feet early
+this weekend. The river is forecast to fall to 4.1 feet toward
+the middle of next week.
+- Flood stage is 2.3 feet.
+- http://www.weather.gov/safety/flood
+===== FL Flood Warning | Lake, FL; Volusia, FL | 2026-12-05T10:54:00-05:00 | Update
+Flood Warning issued December 5 at 10:54AM EST by NWS Melbourne FL
+...The Flood Warning continues for the following rivers in Florida...
+
+St Johns River Near Deland affecting Lake and Volusia Counties.
+
+.Prior heavy rainfall working through the St Johns River basin has
+caused water levels at DeLand to exceed previous record flood stage.
+The river is forecast to decline very slowly, and it will be several
+weeks before levels drop below Major Flood Stage.
+
+For the St. Johns River...including Deland...Major flooding is
+forecast.
+
+* WHAT...Major flooding is occurring and forecast. The crest has
+exceeded the previous flood of record.
+
+* WHERE...St Johns River near Deland.
+
+* WHEN...Until further notice.
+
+* IMPACTS...At 5.3 feet, Major flooding occurs to many structures and
+marinas along the river and in the Hontoon Island area.
+
+* ADDITIONAL DETAILS...
+- At 10:30 AM EST Saturday the stage was 6.5 feet.
+- Bankfull stage is 3.5 feet.
+- Recent Activity...The maximum river stage in the 24 hours ending
+at 10:30 AM EST Saturday was 6.5 feet.
+- Forecast...The river is expected to decline very slowly while
+remaining in Major Flood Stage for the foreseeable future.
+- Flood stage is 4.0 feet.
+- http://www.weather.gov/safety/flood
+===== FL Flood Warning | Seminole, FL | 2026-12-05T10:47:00-05:00 | Update
+Flood Warning issued December 5 at 10:47AM EST by NWS Melbourne FL
+...The Flood Warning continues for the following rivers in Florida...
+
+St Johns River Near Sanford affecting Seminole County.
+
+.Prior heavy rainfall working through the St Johns River basin has
+caused water levels at Sanford to exceed the previous record flood
+stage. The river is forecast to decline very slowly, and it will be
+weeks to months before levels drop below Major Flood Stage.
+
+For the St. Johns River...including Sanford...Major flooding is
+forecast.
+
+* WHAT...Major flooding is occurring and is forecast. The river has
+exceeded Record Flood Stage.
+
+* WHERE...St Johns River near Sanford.
+
+* WHEN...Until further notice.
+
+* IMPACTS...At 9.0 feet, Flooding becomes more significant to the
+Sanford waterfront area. Water approaches low lying areas on the
+waterfront.
+
+* ADDITIONAL DETAILS...
+- At 9:30 AM EST Saturday the stage was 9.2 feet.
+- Bankfull stage is 4.2 feet.
+- Recent Activity...The maximum river stage in the 24 hours ending
+at 9:30 AM EST Saturday was 9.2 feet.
+- Forecast...The river is expected to decline very slowly while
+remaining in Major Flood Stage for the foreseeable future.
+- Flood stage is 5.5 feet.
+- http://www.weather.gov/safety/flood
+===== FL Flood Warning | Seminole, FL | 2026-12-05T10:41:00-05:00 | Update
+Flood Warning issued December 5 at 10:41AM EST by NWS Melbourne FL
+...The Flood Warning continues for the following rivers in Florida...
+
+St Johns River Near Above Lake Harney affecting Seminole County.
+
+.Heavy rainfall near and upstream of Lake Harney near Geneva has
+caused water levels on the St Johns River to crest above the previous
+record flood stage. The river is forecast to slowly decline, and it
+will be several weeks before levels drop below Major Flood Stage.
+
+For the St. Johns River...including Above Lake Harney...Major
+flooding is forecast.
+
+* WHAT...Major flooding is occurring and forecast. The crest has
+exceeded the previous flood of record.
+
+* WHERE...St Johns River near Above Lake Harney.
+
+* WHEN...Until further notice.
+
+* IMPACTS...At 10.8 feet, Water covers State Road 46 and it may
+become impassable near Jungle Road and Prevatt Road. Standing water
+on secondary roads near the river deepens to more than three feet
+in some areas. Flooding becomes more significant to structures and
+marinas from above Lake Harney to the Lake Jesup area.
+
+* ADDITIONAL DETAILS...
+- At 9:30 AM EST Saturday the stage was 12.5 feet.
+- Bankfull stage is 6.0 feet.
+- Recent Activity...The maximum river stage in the 24 hours ending
+at 9:30 AM EST Saturday was 12.6 feet.
+- Forecast...The river is expected to decline very slowly while
+remaining in Major Flood Stage for the foreseeable future.
+- Flood stage is 8.0 feet.
+- http://www.weather.gov/safety/flood
+===== FL Flood Warning | Brevard, FL | 2026-12-05T10:35:00-05:00 | Update
+Flood Warning issued December 5 at 10:35AM EST by NWS Melbourne FL
+...The Flood Warning continues for the following rivers in Florida...
+
+St Johns River Near Cocoa 9w affecting Brevard County.
+
+.Water levels on the St Johns River near Cocoa continue a slow
+decline through Major Flood Stage after heavy rainfall brought record
+exceeding flooding.
+
+For the St. Johns River...including Cocoa 9w...Major flooding is
+forecast.
+
+* WHAT...Major flooding is occurring and forecast. The crest has
+exceeded the previous flood of record.
+
+* WHERE...St Johns River near Cocoa 9w.
+
+* WHEN...Until further notice.
+
+* IMPACTS...At 17.2 feet, Water enters homes along the St Johns River
+in the Lake Poinsett area west of Cocoa, also low lying homes in
+the Silver Pines subdivision in Rockledge and the Shakespeare Park
+area of Cocoa. Providence Road area west of Cocoa becomes
+impassable, cutting off access to homes in the Mullet Lane and Bass
+Road area. Docks flooded and water in parking lot at Lone Cabbage
+Fish Camp.
+
+* ADDITIONAL DETAILS...
+- At 9:15 AM EST Saturday the stage was 17.6 feet.
+- Bankfull stage is 15.8 feet.
+- Recent Activity...The maximum river stage in the 24 hours ending
+at 9:15 AM EST Saturday was 17.7 feet.
+- Forecast...The river is forecast to slowly decline through Major
+Flood stage, approaching 17.1 feet late next week.
+- Flood stage is 16.0 feet.
+- http://www.weather.gov/safety/flood
+===== FL Coastal Flood Advisory | Eastern Putnam | 2026-12-05T03:56:00-05:00 | Update
+Coastal Flood Advisory issued December 5 at 3:56AM EST until December 6 at 5:00AM EST by NWS Jacksonville FL
+* WHAT...Minor coastal flooding.
+
+* WHERE...Eastern Putnam County.
+
+* WHEN...Until 5 AM EST Sunday.
+
+* IMPACTS...Flooding of lots, parks, and roads with only
+isolated road closures expected.
+===== CA Coastal Flood Advisory | San Luis Obispo County Beaches; Santa Barbara County Central Coast Beaches | 2026-12-04T18:36:00-08:00 | Update
+Coastal Flood Advisory issued December 4 at 6:36PM PST until December 5 at 3:00PM PST by NWS Los Angeles/Oxnard CA
+* WHAT...For the Coastal Flood Advisory, minor coastal flooding
+expected. For the High Surf Advisory, large breaking waves of
+8 to 12 feet with local sets to 14 feet with dangerous rip
+currents.
+
+* WHERE...San Luis Obispo County Beaches and Santa Barbara
+County Central Coast Beaches.
+
+* WHEN...Until 3 PM PST Saturday.
+
+* IMPACTS...Moderate flooding of sea water is likely over some
+vulnerable low-lying coastal areas, especially around the time
+of high tide, including over beach parking lots, bike paths,
+and harbor walkways. Moderate beach erosion is likely.
+Isolated damage is unlikely but possible. There is an
+increased risk for ocean drowning. Rip currents can pull
+swimmers and surfers out to sea. Large breaking waves can
+cause injury, wash people off beaches and rocks, and capsize
+small boats near shore.
+
+* ADDITIONAL DETAILS...Morning high tides will be between 6.9 and
+7.2 feet.
+===== CA Coastal Flood Advisory | San Francisco; Southern Monterey Bay and Big Sur Coast | 2026-12-04T10:01:00-08:00 | Update
+Coastal Flood Advisory issued December 4 at 10:01AM PST until December 10 at 2:00PM PST by NWS San Francisco CA
+* WHAT...For the Coastal Flood Advisory, Up to 1.3 ft of
+inundation above ground level is possible in low-lying areas
+near shorelines and tidal waterways. For the Beach Hazards
+Statement, An increased risk for sneaker waves and strong rip
+currents with breaking waves of 15 to 20 ft expected.
+
+* WHERE...San Francisco and Southern Monterey Bay and Big Sur
+Coast.
+
+* WHEN...For the Coastal Flood Advisory, until 2 PM PST
+Thursday. For the Beach Hazards Statement, through Sunday
+evening.
+
+* IMPACTS...High tides will result in flooding of low-lying
+infrastructure, isolated road closures, and coastal erosion.
+Rising tides will bring water and waves farther up the beach
+than normal, restricting escape from beaches and coastal
+areas. Waves can sweep across the shoreline without warning,
+pulling people into the sea from beaches, jetties, and rocks.
+
+* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide
+is expected to be 1.3 ft above normal (7.1 ft MLLW) at 8:25 AM
+Saturday, 1.3 ft above normal (7.1 ft MLLW) at 8:59 AM Sunday,
+1.3 ft above normal (7.1 ft MLLW) at 9:32 AM Monday, 1.2 ft
+above normal (7.0 ft MLLW) at 10:05 AM Tuesday, 1.1 ft above
+normal (6.9 ft MLLW) at 10:38 AM Wednesday, and 1.0 ft above
+normal (6.8 ft MLLW) at 11:14 AM Thursday. These predictions
+include up to 0.9 ft of surge that will enhance the astronomical
+tide and flooding threat. High tide varies up to 90 minutes
+earlier or later along the Pacific Coast and through the San
+Francisco Bay, respectively
+===== CA Coastal Flood Advisory | North Bay Interior Valleys; San Francisco Bay Shoreline | 2026-12-04T10:01:00-08:00 | Update
+Coastal Flood Advisory issued December 4 at 10:01AM PST until December 10 at 2:00PM PST by NWS San Francisco CA
+* WHAT...For the Coastal Flood Advisory, up to 1.3 ft of
+inundation above ground level is possible in low-lying areas
+near shorelines and tidal waterways.
+
+* WHERE...San Francisco Bay Shoreline.
+
+* WHEN...Until 2 PM PST Thursday.
+
+* IMPACTS...High tides will result in flooding of low-lying
+infrastructure, isolated road closures, and coastal erosion.
+Rising tides will bring water and waves farther up the beach
+than normal, restricting escape from beaches and coastal areas.
+
+* ADDITIONAL DETAILS...At the San Francisco tidal gauge, high tide
+is expected to be 1.3 ft above normal (7.1 ft MLLW) at 8:25 AM
+Saturday, 1.3 ft above normal (7.1 ft MLLW) at 8:59 AM Sunday,
+1.3 ft above normal (7.1 ft MLLW) at 9:32 AM Monday, 1.2 ft
+above normal (7.0 ft MLLW) at 10:05 AM Tuesday, 1.1 ft above
+normal (6.9 ft MLLW) at 10:38 AM Wednesday, and 1.0 ft above
+normal (6.8 ft MLLW) at 11:14 AM Thursday. These predictions
+include up to 0.9 ft of surge that will enhance the astronomical
+tide and flooding threat. High tide varies up to 90 minutes
+earlier or later along the Pacific Coast and through the San
+Francisco Bay, respectively.
