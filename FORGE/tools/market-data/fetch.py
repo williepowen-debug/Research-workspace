@@ -1563,6 +1563,26 @@ def roll_prev_check(chart_prev, quote_prev, underlying=None, reason=None, tol=_R
                       f"a thin last trade against a settlement. Quote the dated contract for a day-change{named}")}
 
 
+def _chart_rounding_join(quote, chart):
+    """True only when `chart` is `quote` rounded to the decimals `chart` itself prints.
+
+    Limits (acceptance: PROME/tools/tests/ACCEPTANCE_fetch_price_join_rounding_L1451_2026-12-04.md):
+    the chart price must print 3 to 12 decimals (so a price that merely lands on a round number,
+    7295 against 7294.75, is never read as a rounding); the gap may not exceed half a unit in its
+    last printed decimal, nor 1 part in 100,000 of the price (keeps out a low-priced, fine-tick
+    contract: 6E 1.08205 against 1.082). Only the chart side may be the coarse one. A real
+    difference smaller than those limits cannot be told from rounding and joins."""
+    text = repr(float(chart))
+    if "e" in text or "E" in text or "." not in text:
+        return False
+    decimals = len(text.split(".", 1)[1])
+    if decimals < 3 or decimals > 12:
+        return False
+    gap = abs(quote - chart)
+    half_unit = 0.5 * 10.0 ** (-decimals)
+    return gap <= half_unit * (1 + 1e-6) and gap <= 1e-5 * abs(chart)
+
+
 def futures_bar_session(md, asof, prev_asof, quote_price=None, now=None):
     """Classify a futures bar only when its quote and chart observations cohere.
 
@@ -1612,10 +1632,17 @@ def futures_bar_session(md, asof, prev_asof, quote_price=None, now=None):
         return _unverified("quote/chart price join unavailable (nonfinite price)")
     # 2e-7: the vendor serves fast_info through single precision (94.19999694824219 for 94.2),
     # half-ulp <= 6e-8; far below any tick. 1e-9 refused every named future (DOCKET row 920).
+    join_note = ""
     if not math.isclose(quote_price_f, chart_price_f, rel_tol=2e-7, abs_tol=1e-9):
-        return _unverified(
-            f"quote/chart price mismatch: fast_info {quote_price_f} vs history_metadata {chart_price_f}"
-        )
+        # DOCKET line 1451: the chart endpoint prints fewer decimals than some contracts trade in
+        # (ZN 105.921875 -> 105.922, SR3 95.7125 -> 95.713). Join when the chart price is the quote
+        # rounded to the chart price's own printed decimals; see _chart_rounding_join for the limits.
+        if not _chart_rounding_join(quote_price_f, chart_price_f):
+            return _unverified(
+                f"quote/chart price mismatch: fast_info {quote_price_f} vs history_metadata {chart_price_f}"
+            )
+        join_note = (f"; price join within the chart endpoint's rounding "
+                     f"(fast_info {quote_price_f} vs history_metadata {chart_price_f})")
     tzname = md.get("exchangeTimezoneName")
     tzinfo, tz_basis = None, None
     if tzname:
@@ -1651,7 +1678,7 @@ def futures_bar_session(md, asof, prev_asof, quote_price=None, now=None):
                                and age_min > _DAY_AGE_LIMIT_MIN)
         return res
     basis = (f"last trade {local.strftime('%Y-%m-%d %H:%M:%S')} [America/New_York; source {tz_basis}] vs bar {asof}; "
-             f"quote/chart price joined at {quote_price_f}; day-session close "
+             f"quote/chart price joined at {quote_price_f}{join_note}; day-session close "
              f"{_DAY_SESSION_CLOSE_ET[0]:02d}:{_DAY_SESSION_CLOSE_ET[1]:02d} ET assumed (CME Globex energy/metals)")
     withheld_eve = ("withheld: evening bar spans two sessions — regularMarketPreviousClose is the settle "
                     "BEFORE the overwritten session")
