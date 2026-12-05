@@ -68,3 +68,5 @@ Date	From	To	Signal_Type	Content	Status
 2026-11-27	VIOLET	TERRY	handoff	History confirms the 11/25 close (0.9293, 7th inverted close): prediction 2' ARMED on History; unscored fail view 78% (near-match base 0 of 4); fetch.py VIX change today is against the 11/26 holiday bar (KB-VIO-411)	SENT
 2026-12-03	VIOLET	TERRY	handoff	QQQ RV21 46% is three November days (26.9% without; VXN 26.46 [12/02]); payroll Friday straddle 1.20% vs about 1.33% fair; tradeability read only (KB-VIO-420)	SENT
 2026-12-03	VIOLET	TERRY	handoff	VIX second-leg odds for a WORTH_A_LOOK shape: 45% close >= 23.89 by 3/3/2027, 10% >= 35.89; options settle on futures (M1:M2 +4.47%); five fast-fade precedents (KB-VIO-421)	SENT
+2026-12-04	VIOLET	TERRY	handoff	Vol into 12/09 (Nvidia 10-Q + FOMC): VIX 21.67 vendor, Z6 settle 20.6876 under spot, VIO-PRED-12 40% / VIO-PRED-13 25%; tradeability read only (KB-VIO-422/423; commit a66f6329dc)	SENT
+2026-12-04	VIOLET	LIQUID	handoff	MOVE record for GATE-LIQ-076 W3: 12/02 89.43 (supports MET), 12/03 92.72 (was 91.90, MET either way), 12/04 90.43 NOT MET (VIX 21.67); yfinance only, UNCORROBORATED (KB-VIO-423)	SENT
