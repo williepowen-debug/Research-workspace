@@ -46,3 +46,7 @@
 | ✅ *Two RESOLVED rows (Exit-100% re-anchor, Will 6/19 · SSB $90P provenance, Will 6/19)* | → BLOCK R3, crc32 `5958e5ae` | Both in force: HY <260 = REVIEW trigger (STATUS §EXIT RULES); SSB $90P = real, sold, unrecorded-exit class (LESSONS). |
 | ✅ *(five low-priority questions, 4/5–5/1)* | CLOSED 2026-11-05 | KB 056/057 now 15 cols like every row · HERMES retired · BROCK is a peer in SUB_AGENTS · 'sector silence' never used, no heuristic built · MEMORY vs SCRATCH: both exist with stated jobs. Prior text → BLOCK R10, `79a78362` |
 <!-- BLOCK R28 end -->
+
+<!-- BLOCK R29 begin crc32 728a6c82 -->
+**12/03 (PROME prome-58 C9 commission 10:34 to 11:10 ET, then Will's window to 12:27 ET):** KRE broke KREW's $68.32 support intraday (low $66.01 at 09:45 ET); no bank cause, deposit banks and bank-tech vendors fell together, crypto tail CUBI, credit flat; cause INFERRED, the 12/02 encryption alert → `reports/2026-12-03_KRE-break-attribution/` (+ 10:44 and 11:45 ET addenda), KB ML-REG-369; TERRY and KREW packets; KREW 04:00 to 05:30 ET ask answered (nothing bank-dated). 14 WALTER cards; STATUS rotated to 69%; FRED cells refreshed. Open: the 16:30 ET reads (DOCKET L1424), not done at close. Last touched 2026-12-03.
+<!-- BLOCK R29 end -->
