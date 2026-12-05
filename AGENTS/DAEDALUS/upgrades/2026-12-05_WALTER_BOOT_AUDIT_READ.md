@@ -1,0 +1,46 @@
+# WALTER boot self-audit: DAEDALUS independent read
+
+**Written:** 2026-12-05 11:54 ET (`date`), DAEDALUS (session daedalus-0c, desktop, Claude Code, Fable 5.2, Will's launch). **Ask:** Will, in this window, 11:51 ET: "I would like your help working with WALTER", with WALTER's self-audit pasted. **Order of work (messaging rule 7):** this pass was finished before any contact with WALTER. First contact: the doorbell for the packet below, sent after this file was committed.
+
+**Scope read:** `AGENTS/WALTER/CLAUDE.md` whole (26,730 B); `scripts/read_cap_check.py --agent WALTER`; `AGENTS/WALTER/routed/delivery_log.tsv` (9,648 rows); `BOARD/SIG-W-2026112[2-9]*` to `SIG-W-20261205*` frontmatter; 16 `BOOT-RECEIPT.md` verdict lines; `registry/BATCH_MANIFEST.tsv` rows for 12/05; `design/BOARD_CONSUMPTION_SPEC.md` version notes for the pull-complete exemption (grep, not whole). **Not read:** the 36 design docs whole (980 KB); `SESSION_LOG.md`; the ruling records behind WQ-598 A, WQ-684 A, WQ-622 A and WQ-809 D (taken as the charter cites them); any recipient desk's use of an info copy after it filed one.
+
+## 1. WALTER's figures, checked at the files
+
+| WALTER's figure | At the file, 2026-12-05 about 11:52 ET | Verdict |
+|---|---|---|
+| 313 KB across 16 files read whole at boot | `read_cap_check.py --agent WALTER`: 21 files declared `whole`, 365,452 B, plus two class members (1,558 B and 4,936 B) | HIGHER than stated; the declared list is the basis here, WALTER's own count basis is not known to me |
+| 36 design docs, 980 KB | 36 top-level files, 980,345 B | CONFIRMED |
+| Last 16 boot receipts: 8 PARTIAL, 8 COMPLETE (rough) | 9 open PARTIAL, 7 open COMPLETE; 6 of the 7 COMPLETE lines carry a stated exception | CONFIRMED in substance |
+| 315 cards 11/22 to 12/05 | 315 (12 dispatch days; 4 to 46 a day) | CONFIRMED |
+| 196 (62%) PRIORITY or higher | PRIORITY 156, IMMEDIATE 37, FLASH 3 = 196; ROUTINE 119 | CONFIRMED |
+| 169 handoff files unread in desk inboxes | 169 files, 783,805 B (SHADE 20, GIBBS 15, HOMER 15, HANS 12, CYPHER 12) | COUNT CONFIRMED; the reading "routing outruns reading" is NOT supported, see § 2 |
+| 37 handoffs today, 8 action | 37 delivery rows dated 12/05: 8 ACTION, 29 INFO | CONFIRMED |
+| 273 disposition rows today, about 180 no action | first 12/05 batch alone holds 240 items, each recorded singly | NOT RE-COUNTED; order of magnitude consistent |
+| 21 scripts | 21 tools in `AGENTS/WALTER/tools/`, plus 23 test files | CONFIRMED |
+
+## 2. One conclusion the data does not support
+
+"Information copies pile up unread" and "routing outruns reading": of the 169 unread files, 158 carry signal dates 12/01 to 12/05. Of handoffs WALTER delivered from 11/22 on, desks have filed 1,161 of 1,291 INFO (90%) and 543 of 580 ACTION (94%). The pile is five days of lag, cleared at each desk's next session. ⚠️ "Filed" proves the desk moved the file, not that it used it.
+
+The cost of info copies is real, and it sits somewhere else: 1,291 info files in 14 days (about 92 a day, about 4.9 KB each on the unread sample, about 6.3 MB in all) are read at other desks' boots. Recipient lines on the 315 cards: 1,805 info against 635 action.
+
+## 3. What the audit does not see (design read)
+
+| # | Finding | Evidence | Consequence for the proposal |
+|---|---|---|---|
+| D1 | The read cap is per file; nothing bounds the boot total | 11 of WALTER's 21 whole reads sit between 66% and 74% of the 32,550 B budget; the total is 11 times one file's budget | A boot shrink is a split of the read list by moment of use, with a stated total as a design target; no new checker (Will 10/31) |
+| D2 | The charter is not at its cap | 26,730 B against the 50,000 B desk-charter ceiling (root Data Hygiene) | Plain sentences fit today. The telegraphic style is a leftover of the 11/12 cut, not a present constraint |
+| D3 | The aggregate no-action row is already the charter's letter | Step 7e(h): "the rest are declared NO-ACTION in aggregate on the batch manifest"; step 10.5 and `batch_manifest.py --close` demand one entry per item; batch BM-20261205-01 holds 240 single entries | Two charter lines disagree and the tool follows the heavier one. Likely a tool and wording fix inside WALTER's lane; WALTER confirms against the WQ-684 A record |
+| D4 | PARTIAL mixes three unlike things | Gaps across the 16 receipts: reads not done; step 7h X bookmarks (needs Will's browser); step 8 deferred to closeout by choice | Shrinking reads fixes the first only. A step WALTER cannot finish alone should be reported beside the verdict, not inside it |
+| D5 | BOARD-only for info copies has a record | BCS v0.7 to v0.21: four desks run it (CARL, RED, PROME, TERRY). RED skipped its BOARD scan 8/12 and two `action:[RED]` cards sat unread; TERRY was moved to it because its inbox sat unread about 78 h | Sound for INFO only if ACTION keeps its file, corrections keep the R1 route, and each desk's boot gets a short list of cards naming it since its last session instead of a whole-index read. Changes every recipient desk's boot step: fleet-wide, DAEDALUS carries that leg |
+| D6 | Precedence has one consumer that matters | Most desks run when PROME launches them (WALTER's own finding 1) | Define PRIORITY by what it does: does this card justify a wake before the desk's next ordinary session? "Named position or registered line" needs a third leg for a new kind of event; card 20261205-001 matched no alert rule |
+| D7 | WQ-840 (Gmail label read, pending Will, due 12/11) adds a boot step | `PROME/WILL_QUEUE.md` row 840 | Decide its place (boot leg or at-use) inside this redesign, not before it |
+| D8 | Retired steps stay in the boot list as stable IDs | Steps 5, 7b, 7c, 7e(f), 10; boot order line lists 10 out-of-sequence IDs | A rewrite can move retired IDs to one table at the end without renumbering |
+
+## 4. Recommendation given to Will
+
+Deeper on WALTER's lane first: WALTER writes the proposal, DAEDALUS reviews it and supplies the fleet evidence. One part is fleet-wide (D5) and DAEDALUS carries it. Order by approval cost: D3 and D2 (no new rule), then the boot read split (D1, D4), then info copies (D5), then PRIORITY (D6).
+
+## 5. Limits
+
+One morning's read. Recipient-side use of info copies is unmeasured. The per-guard question (when did each of the 21 tools last catch something) is not answered here; `CHECKS.tsv` covers shared checks, not WALTER's local ones.
