@@ -116,7 +116,7 @@ Read KREW's 12/02 re-run of the 2026-10-23 transition-signature study (`PROME/re
 
 ## Wave 3 (Will, this window, 2026-12-04 21:52 ET: "Yes lets do these tests", on the two historical tests raised by PROME's review of the 12/04 chart read, OBS-QUB-075). Q17–Q18 written 2026-12-04 21:53 ET (`date` 21:53:23), BEFORE any of their outcomes is read; the commit is the receipt.
 
-## Q17 — Do levels that line up across timeframes hold better than single levels? (confluence)
+## Q17 — Do levels that line up across timeframes hold better than single levels? (confluence) — run 2026-12-04: TESTED, NO EDGE (OBS-QUB-076)
 
 **Why:** the 12/04 board leaned on levels where several charts agree. PROME: confluence is untested and partly built in. **Scope limit:** hourly bars exist free for only about two years (Yahoo), too few for a test, so the timeframes are daily and weekly, plus the 200-day average.
 **Data:** ^NDX daily closes, Yahoo (A1 `sources/yahoo_NDX.csv`). **Primary:** test days 1987-01-01..2026-09-30 **excluding 1999-01-01..2003-12-31**. **Secondary, separately labelled:** 2004-01-01..2026-09-30 only.
@@ -127,7 +127,7 @@ Read KREW's 12/02 re-run of the 2026-10-23 transition-signature study (`PROME/re
 **Drift arm:** every day in the same years, the chance that a close falls 4% or more below (support) / rises 4% or more above (resistance) that day's close within 21 sessions (overlapping days).
 **Pre-stated reading (support and resistance pooled; each side printed beside it):** TESTED, INFORMATIVE only if ALL of: (1) CONFLUENT's break rate is at least 10 points below SINGLE's; (2) each arm has at least 20 episodes; (3) CONFLUENT's break rate is also below the drift arm's (pooled by side weights). Either arm under 20: TOO FEW TO SAY, with counts. Otherwise TESTED, NO EDGE. Fisher exact p printed, not part of the rule. **Consequence stated in advance:** NO EDGE or TOO FEW → the board's confluence cards say "tested, no edge" and confluence is not used to rank levels in `INSTRUMENT_VIEW.md`; INFORMATIVE → reported to TERRY the same session as a descriptive ranking of levels, never a trigger.
 
-## Q18 — Does chip leadership predict which side QQQ leaves a range, beyond what distance predicts?
+## Q18 — Does chip leadership predict which side QQQ leaves a range, beyond what distance predicts? — run 2026-12-04: TESTED, NO EDGE (OBS-QUB-077)
 
 **Why:** the 12/04 board's lean ("shelf before wall while chips lag") was no better than the 0.63 distance odds. This asks whether the chip state adds anything to distance, across history.
 **Data:** QQQ and SMH daily **adjusted** closes, Yahoo (A1 `sources/`), box days 2004-01-01..2026-09-30 (outside 1999–2003); secondary, separately labelled: 2004–2012 and 2013–2026.
