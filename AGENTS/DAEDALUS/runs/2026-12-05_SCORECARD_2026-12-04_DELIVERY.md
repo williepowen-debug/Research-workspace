@@ -23,3 +23,5 @@ Cross-check: `git log --since='2026-11-28 00:00' --until='2026-12-04 23:59:59'` 
 ⚠️ Activity on 12/05 before the pinned commit is inside the inputs and outside the window by date.
 
 REVIEW: not-required (scheduled run of an existing method; no code change). Next Friday obligation December 11.
+
+**Added 2026-12-05 13:24 ET:** PROME consumed the render and decided the `0` question (prome-ba message 13:24 ET; filed with PROME a10b350ce4): the writer uses `OK`; `0` is NOT added to the renderer's counted set. The 17 bare `0` cells are PROME's own launch rows of 11/28 and 11/29; they stay as written, so this week's 17-cell undercount stands and is named. Renderer unchanged.

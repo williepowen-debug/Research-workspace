@@ -68,3 +68,11 @@ Another row that declares the same file still measures it. The older MEMBER EXCE
 - The owner-directed notice still lists a file its reader excluded. Not in play for the June card (owner_notices=0 for REGINALD and for WALTER under the proposed manifest, run 13:20 ET); named in the function's docstring.
 - Not tested: Windows path separators; a file changing size between the glob and the size check.
 - No rule sentence is added to `BLUEPRINTS/READ_CAP.md`; the function's docstring is the home, as it was for the exception it replaces.
+
+## Added 2026-12-05 13:24 ET: PROME's reply (prome-ba, verified at the files)
+
+- The ask to Will is registered as WILL_QUEUE row 851 (`PROME/WILL_QUEUE.md` line 55, PROME a10b350ce4). `PROME/DOCKET.tsv` line 1467 (D:L1467) carries the order. PROME will not edit READS rows 498 or 499 before the install commit exists.
+- If Will rules in the DAEDALUS window: DAEDALUS sends PROME a packet with his verbatim word and the install commit; PROME records row 851 from it and then does step 2, on REGINALD's 11/17 statement, with REGINALD to confirm or withdraw at the session that handles the correction card.
+- Two dependents the install order above did not name, both outside DAEDALUS's files: (a) the note on READS row 185 (WALTER's fallback row names `signal_read_check`); PROME rewrites it at WALTER's archive, with rows 192 to 195. (b) Correction card `BOARD/SIG-W-20261205-005-…` cites the companion path `AGENTS/WALTER/reading/SIG-W-20260619-008.md` in its source line (line 6), so the archive must leave that path findable; WALTER's mechanics, PROME is telling WALTER.
+- PROME checked the live script's fingerprint and that the patch applies; it did not run the tests.
+
