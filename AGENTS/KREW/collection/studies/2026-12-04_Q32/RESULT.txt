@@ -1,0 +1,25 @@
+Q32 run 2026-12-04 21:21 EST | definition commit e429af2db0
+
+[MA10 DOWN (GRADED)] cases 283: hits 37, volatility-matched expected 22.44, unconditional expected 13.69; excess +5.15 pts per case; z +3.39
+  1927-1989: n 187, hits 25 (13.4%), matched expected 16.61 (8.9%), excess +4.49 pts, z +2.29; median case vol 13.1, median matched days 4139
+  1990-2026: n 96, hits 12 (12.5%), matched expected 5.83 (6.1%), excess +6.43 pts, z +2.75; median case vol 16.8, median matched days 2375
+  1990-2026 observed 12.50% vs matched expected 6.07%: odds ratio 2.21 (one hit removed 2.00)
+  fragility (one 1990-2026 hit removed): z +3.16, 1990-2026 excess +5.39 vs half pooled +2.40 -> not fragile
+  LABEL: TESTED, INFORMATIVE
+  descriptive, calmest third of cases (vol <= 11.5): n 95, hits 7, matched expected 1.84
+
+[T12 DOWN (descriptive)] cases 253: hits 31, volatility-matched expected 22.15, unconditional expected 12.13; excess +3.50 pts per case; z +2.09
+  1927-1989: n 163, hits 20 (12.3%), matched expected 16.42 (10.1%), excess +2.20 pts, z +0.99; median case vol 14.7, median matched days 3730
+  1990-2026: n 90, hits 11 (12.2%), matched expected 5.73 (6.4%), excess +5.86 pts, z +2.38; median case vol 17.3, median matched days 2215
+  1990-2026 observed 12.22% vs matched expected 6.37%: odds ratio 2.05 (one hit removed 1.84)
+  LABEL: INCONCLUSIVE
+  descriptive, calmest third of cases (vol <= 12.3): n 85, hits 4, matched expected 1.76
+
+[BOTH DOWN (descriptive)] cases 191: hits 28, volatility-matched expected 18.41, unconditional expected 9.16; excess +5.02 pts per case; z +2.49
+  1927-1989: n 123, hits 18 (14.6%), matched expected 13.80 (11.2%), excess +3.41 pts, z +1.27; median case vol 17.3, median matched days 3053
+  1990-2026: n 68, hits 10 (14.7%), matched expected 4.61 (6.8%), excess +7.92 pts, z +2.71; median case vol 18.0, median matched days 2185
+  1990-2026 observed 14.71% vs matched expected 6.78%: odds ratio 2.37 (one hit removed 2.10)
+  LABEL: INCONCLUSIVE
+  descriptive, calmest third of cases (vol <= 13.2): n 64, hits 6, matched expected 1.47
+
+LABELS: {'MA10': 'TESTED, INFORMATIVE', 'T12': 'INCONCLUSIVE', 'BOTH': 'INCONCLUSIVE'}

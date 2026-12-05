@@ -1,0 +1,75 @@
+Q31 run 2026-12-04 21:20 EST | definition commit 019b9f1405
+S1 Banks EW: 1926-07-01 to 2026-09-30; month-ends with a reading 1191; with a complete 21-session window 1190
+S2 KRE TR: 2006-06-22 to 2026-12-04; month-ends with a reading 235; complete windows 233
+Unconditional primary rate, S1: 4.5% | S2: 15.9%
+
+[S1 banks] MA10 DOWN vs other month-ends, primary = close 10.5%+ below within 21 sessions
+  pooled 1927-07-30 to 2026-08-31: DOWN 37/283 = 13.1% (runs 62) vs other 17/907 = 1.9%; diff +11.2 pts; z +7.90
+  held back 1990-01 on: DOWN 12/96 = 12.5% vs other 3/344 = 0.9%; diff +11.6 pts (half of pooled = +5.6)
+  held-back odds ratio 16.24
+  fragility: one DOWN hit removed -> z +7.72 (not fragile)
+  LABEL: TESTED, INFORMATIVE
+  descriptive 3% within 21: DOWN 45.2% (283) vs other 20.3% (907)
+  descriptive 10% within 63: DOWN 32.2% (283) vs other 9.2% (905)
+  descriptive R21 minus all-month mean: DOWN -0.96 pts (median DOWN +0.67%, all +1.63%)
+  descriptive R63 minus all-month mean: DOWN -0.92 pts (median DOWN +3.59%, all +4.68%)
+
+[S1 banks] T12 DOWN vs other month-ends, primary = close 10.5%+ below within 21 sessions
+  pooled 1927-07-30 to 2026-08-31: DOWN 31/253 = 12.3% (runs 38) vs other 23/937 = 2.5%; diff +9.8 pts; z +6.64
+  held back 1990-01 on: DOWN 11/90 = 12.2% vs other 4/350 = 1.1%; diff +11.1 pts (half of pooled = +4.9)
+  held-back odds ratio 12.04
+  fragility: one DOWN hit removed -> z +6.43 (not fragile)
+  LABEL: TESTED, INFORMATIVE
+  descriptive 3% within 21: DOWN 45.8% (253) vs other 20.9% (937)
+  descriptive 10% within 63: DOWN 34.8% (253) vs other 9.2% (935)
+  descriptive R21 minus all-month mean: DOWN -0.59 pts (median DOWN +1.08%, all +1.63%)
+  descriptive R63 minus all-month mean: DOWN -0.77 pts (median DOWN +2.60%, all +4.68%)
+
+[S1 banks] BOTH DOWN vs other month-ends, primary = close 10.5%+ below within 21 sessions
+  pooled 1927-07-30 to 2026-08-31: DOWN 28/191 = 14.7% (runs 45) vs other 26/999 = 2.6%; diff +12.1 pts; z +7.34
+  held back 1990-01 on: DOWN 10/68 = 14.7% vs other 5/372 = 1.3%; diff +13.4 pts (half of pooled = +6.0)
+  held-back odds ratio 12.66
+  fragility: one DOWN hit removed -> z +7.08 (not fragile)
+  LABEL: TESTED, INFORMATIVE
+  descriptive 3% within 21: DOWN 49.7% (191) vs other 21.7% (999)
+  descriptive 10% within 63: DOWN 39.3% (191) vs other 9.9% (997)
+  descriptive R21 minus all-month mean: DOWN -0.71 pts (median DOWN +1.14%, all +1.63%)
+  descriptive R63 minus all-month mean: DOWN -0.78 pts (median DOWN +1.86%, all +4.68%)
+
+--- S2 KRE, descriptive only ---
+
+[S2 KRE] MA10 DOWN vs other month-ends, primary = close 10.5%+ below within 21 sessions
+  pooled 2007-06-29 to 2026-10-30: DOWN 25/83 = 30.1% (runs 19) vs other 12/150 = 8.0%; diff +22.1 pts; z +4.42
+  held back 1990-01 on: DOWN 25/83 = 30.1% vs other 12/150 = 8.0%; diff +22.1 pts (half of pooled = +11.1)
+  held-back odds ratio 4.96
+  fragility: one DOWN hit removed -> z +4.23 (not fragile)
+  LABEL: TESTED, INFORMATIVE
+  descriptive 3% within 21: DOWN 62.7% (83) vs other 49.3% (150)
+  descriptive 10% within 63: DOWN 47.0% (83) vs other 25.0% (148)
+  descriptive R21 minus all-month mean: DOWN -0.27 pts (median DOWN +1.35%, all +1.83%)
+  descriptive R63 minus all-month mean: DOWN +0.33 pts (median DOWN +2.15%, all +2.11%)
+
+[S2 KRE] T12 DOWN vs other month-ends, primary = close 10.5%+ below within 21 sessions
+  pooled 2007-06-29 to 2026-10-30: DOWN 24/85 = 28.2% (runs 12) vs other 13/148 = 8.8%; diff +19.5 pts; z +3.91
+  held back 1990-01 on: DOWN 24/85 = 28.2% vs other 13/148 = 8.8%; diff +19.5 pts (half of pooled = +9.7)
+  held-back odds ratio 4.09
+  fragility: one DOWN hit removed -> z +3.72 (not fragile)
+  LABEL: TESTED, INFORMATIVE
+  descriptive 3% within 21: DOWN 62.4% (85) vs other 49.3% (148)
+  descriptive 10% within 63: DOWN 45.9% (85) vs other 25.3% (146)
+  descriptive R21 minus all-month mean: DOWN -0.21 pts (median DOWN +2.85%, all +1.83%)
+  descriptive R63 minus all-month mean: DOWN +0.00 pts (median DOWN +0.78%, all +2.11%)
+
+[S2 KRE] BOTH DOWN vs other month-ends, primary = close 10.5%+ below within 21 sessions
+  pooled 2007-06-29 to 2026-10-30: DOWN 20/62 = 32.3% (runs 14) vs other 17/171 = 9.9%; diff +22.3 pts; z +4.12
+  held back 1990-01 on: DOWN 20/62 = 32.3% vs other 17/171 = 9.9%; diff +22.3 pts (half of pooled = +11.2)
+  held-back odds ratio 4.31
+  fragility: one DOWN hit removed -> z +3.86 (not fragile)
+  LABEL: TESTED, INFORMATIVE
+  descriptive 3% within 21: DOWN 66.1% (62) vs other 49.7% (171)
+  descriptive 10% within 63: DOWN 53.2% (62) vs other 25.4% (169)
+  descriptive R21 minus all-month mean: DOWN -0.31 pts (median DOWN +2.28%, all +1.83%)
+  descriptive R63 minus all-month mean: DOWN -0.96 pts (median DOWN +0.32%, all +2.11%)
+
+Current state: S1 last month-end 2026-09-30 {'T12': np.False_, 'MA10': np.False_, 'BOTH': np.False_} | S2 last month-end 2026-12-04 {'T12': np.False_, 'MA10': np.True_, 'BOTH': np.False_}
+LABELS (S1 graded): {'MA10': 'TESTED, INFORMATIVE', 'T12': 'TESTED, INFORMATIVE', 'BOTH': 'TESTED, INFORMATIVE'}

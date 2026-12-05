@@ -2,21 +2,21 @@
 
 **Scope:** KRE as a traded instrument: direction, horizon, levels, odds. Bank fundamentals and every bank-stress trigger stay REGINALD's; construction stays TERRY's. Created 2026-12-03 18:52 ET (`date`) on Will's word in KREW's window ("Okay lets create this please", 18:51 ET 12/03). **This file owns the odds and the rules that move them; `INSTRUMENT_VIEW.md` and `STATUS.md` restate them and never set them.**
 
-## 1. Base case (v3, dated 2026-12-03 20:42 ET; set by § 2's rule)
+## 1. Base case (v4, dated 2026-12-04 21:2x ET; set by § 2's rule)
 
-**KRE broke its $68.32–68.54 support on 12/03 (close $67.02, −2.09%) in a sector-wide fear sell-off with no bank cause on the record (REGINALD 12/03 11:45 ET). Inside the fund, higher-beta holdings fell more (beta explains about 8% of the differences); the crypto/fintech flags and core-supplier classes detected no extra effect (flagged +0.07 points, 95% interval −0.77 to +0.91; suppliers unknown for 108 of 167), which does not rule those channels out (Q22, narrowed after CATO's audit). KREW has no directional edge beyond the base rate: the base case is a volatile range around the mid-60s through year-end, with the odds below.**
+**KRE broke its $68.32–68.54 support on 12/03 (close $67.02, −2.09%) in a sector-wide fear sell-off with no bank cause on the record (REGINALD 12/03 11:45 ET). Inside the fund, higher-beta holdings fell more (beta explains about 8% of the differences); the crypto/fintech flags and core-supplier classes detected no extra effect (flagged +0.07 points, 95% interval −0.77 to +0.91; suppliers unknown for 108 of 167), which does not rule those channels out (Q22, narrowed after CATO's audit). KREW has no directional edge beyond the base rate: the base case is a volatile range around the mid-60s through year-end, with the odds below. One tested tilt since v4: KRE's November month-end closed under its 10-month average, and in 100 years of bank stocks that state was followed by deep falls more often than volatility alone explains (Q31, Q32), so the under-$60 line sits above its anchor.**
 
-| Line, through Thu 2026-12-31 (19 sessions) | Odds | Anchor (rung 0) | Moved by | Basis |
+| Line, through Thu 2026-12-31 (18 sessions from the 12/04 close, $66.77) | Odds | Anchor (rung 0) | Moved by | Basis |
 |---|---:|---:|---|---|
-| a close at or under $65 (−3.0%) | **50%** | 50.0% (volatility-matched 48.0%) | nothing: Q21's 3% outcome was descriptive, no lift in KRE | `collection/odds/RESULT_2026-12-03.txt` |
-| a close at or under $60 (−10.5%) | **8%** | 8.3% (7.0%) | nothing since v3: Q27 found Q21's excess partly volatility and the rest just short of the bar (z 2.91), so by the mapping fixed before the run Q21 leaves the line | `collection/studies/2026-12-03_Q27/` |
-| a close back at or above $68.32 (+1.9%) | **65%** | 66.8% (61.9%) | nothing: Q10's reclaim count is descriptive, Q15 NO EDGE | same |
+| a close at or under $65 (−2.7%) | **50%** | 52.5% (volatility-matched 49.1%) | nothing: Q21's and Q31's 3% outcomes are descriptive | `collection/odds/RESULT_2026-12-04.txt` |
+| a close at or under $60 (−10.1%) | **11%** | 8.8% (6.2%) | Q31 + Q32, rung 2, not fragile: month-end under the 10-month average, deep falls beyond volatility-matched days, 1990–2026 odds ratio 2.21; 8.8% × 2.21^0.25 = 10.7% (Q21 stays out, v3) | `collection/studies/2026-12-04_Q32/` |
+| a close back at or above $68.32 (+2.3%) | **60%** | 61.8% (56.1%) | nothing: Q10's reclaim count is descriptive, Q15 NO EDGE | `collection/odds/RESULT_2026-12-04.txt` |
 
 **What KREW weighs most, and why:** KRE's own long record first (many cases, the right instrument); a question defined before its outcome next, at half its effect, because a desk that runs 26 questions in two days will find some by chance; a longer proxy history at a quarter; everything else (positioning, other desks' reads, published views) informs the regime and the unknowns but does not move a number until a test says it should.
 
 **Tested, no edge (weight 0):** credit widening on top of a weak stretch (Q28, 12/04, one definition over banks 1926–85 and KRE 2018–26: 63.6% against 56.7% with credit calm, z +0.84, 44 against 187 episodes; descriptive only: deeper 10.5% falls more often after widening, KRE 4 of 12 against 5 of 49); a bounce after weak stretches (Q25: KRE moves more both ways); the record volume as a signal (Q23); the broken line as resistance (Q15); follow-through after the break (Q10, Q8).
 
-**Too few to say, inconclusive, or not detected (weight 0, watched):** Q21's 100-year drawdown effect beyond volatility (Q27: +7.6 points pooled, z 2.91, just under the bar; it may still be real); funding stress as an early warning (Q24: 6 episodes since 2018); a crypto or fintech repricing inside KRE (Q22: not detected, not excluded).
+**Too few to say, inconclusive, or not detected (weight 0, watched):** the 12-month trend and both slow readings down together, beyond volatility (Q32, 12/04: z +2.09 and +2.49, under the bar; a year-end close under $64.81 would put both down, so no § 3 watch entered); Q21's 100-year drawdown effect beyond volatility (Q27: +7.6 points pooled, z 2.91, just under the bar; it may still be real); funding stress as an early warning (Q24: 6 episodes since 2018); a crypto or fintech repricing inside KRE (Q22: not detected, not excluded).
 
 ## 2. The evidence ladder (written before its first application)
 
@@ -83,6 +83,7 @@ REGINALD's read and `REG-T-01` (KRE under $60, UN-FIRED, $7.02 away at the 12/03
 | v2, rule events (odds unchanged) | 2026-12-03 19:46–20:36 ET | 50% / 10% / 65% | research standard adopted (Q3 out, Q21 holds); Q23–Q26 weight 0; CATO audit corrections (RC-06, RC-07); exact Q21 odds ratio 3.94 |
 | **v3** | 2026-12-03 20:42 ET | **50% / 8% / 65%** | Q27 INCONCLUSIVE (z 2.91): Q21 leaves the under-$60 line by the mapping committed before the run (ecdf2d1b0e) |
 | v3, rule event (odds unchanged) | 2026-12-04 17:39 ET | 50% / 8% / 65% | Q28 NO EDGE (RC-09): the credit candidate leaves the watched list; Q29 INCONCLUSIVE and positioning stay weight 0 |
+| **v4** | 2026-12-04 21:2x ET | **50% / 11% / 60%** | re-anchored at the 12/04 settled close (52.5 / 8.8 / 61.8, 18 sessions); Q31 MA10 DOWN INFORMATIVE (z +7.90; its own mapping gave ×2 cap, 18%, never published) then Q32, defined before its run, replaced that effect with the volatility-matched one (z +3.39, 1990–2026 OR 2.21, not fragile): ×1.22 → 11% |
 
 ## 7. Grading (how this file learns)
 
