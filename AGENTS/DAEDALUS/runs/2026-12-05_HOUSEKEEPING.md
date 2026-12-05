@@ -30,3 +30,8 @@ Accrual across sessions, the first half of the old L3 gap, is met at both desks.
 |---|---|
 | L5 confirm-reads | MIDAS (closeout c6552c9a60, 12/04) and BRENT (closeout cc1df4b0b6, 12/04) are eligible and are being read; result in § 4. OTTO, AEOLUS and HOMER have no owner closeout dated after 12/02 (`git log --since=2026-12-03 -- AGENTS/<desk>`), so their reads stay owed. |
 | HOMER's Gate Basis Sweep 4 reply | Still out; HOMER has had no owner session since the packet. 10 of 11 owners have replied. |
+
+## 4. Confirm-reads (added 16:0x ET)
+
+MIDAS and BRENT both stay L4. MIDAS: one closeout step failed (the brief for other desks not rewritten). BRENT: one of five conditions closed; three neither fixed nor dated; the closeout's brief contradicts its own graded rows. Record: `upgrades/2026-12-05_L5_CONFIRM_READS.md`. Owner packets in both inboxes. Map rows re-cut (Next_upgrade and Last_scored), before-images in `FLEET_MAP_HISTORY.tsv`, directory regenerated.
+
