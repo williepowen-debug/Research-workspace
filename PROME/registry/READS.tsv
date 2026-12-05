@@ -519,6 +519,7 @@ READ	REGINALD	PROME/registry/READS.tsv	summary	REGINALD:closeout-or-existing-fir
 READ	REGINALD	AGENTS/WAL/REGINALD_CHANNEL.md	scoped	REGINALD:CLAUDE.md-Boot-9a	REGINALD	2026-11-05	Entries above REGINALD's latest ACK only.
 READ	REGINALD	AGENTS/OZK/REGINALD_CHANNEL.md	scoped	REGINALD:CLAUDE.md-Boot-9a	REGINALD	2026-11-05	Entries above REGINALD's latest ACK only.
 READ	REGINALD	AGENTS/REGINALD/registry/PREDICTION_RESOLVE_BY.tsv	summary	REGINALD:CLAUDE.md-Boot-7b	REGINALD	2026-11-17	[PROME transcription 2026-11-17 11:56 ET from AGENTS/REGINALD/reports/2026-11-17_due-items/READS.attestation.tsv, REGINALD 35f9b956fd; new row] Programmatic read by AGENTS/REGINALD/scripts/boot.py (prediction resolve-by check); the session sees one status line per open prediction, never the file whole.
+READ	REGINALD	AGENTS/KREW/REGINALD_BRIEF.md	whole	REGINALD:CLAUDE.md-Boot-5b	KREW	2026-12-04	[PROME registration 2026-12-04 19:29 ET from REGINALD's charter step 5b, REGINALD f4f202ef87, a C4 own-charter edit checked by PROME: no authority, route or threshold moves; new row] KREW's record of KRE the ticker, capped at 3,000 B by KREW's charter; it grades none of REGINALD's triggers.
 READ	AEOLUS	CLAUDE.md	whole	AEOLUS:spawn-boot (COMPLETION_SPEC explicit read)	AEOLUS	2026-10-21	Root charter, explicit Read in PROME-spawned sessions; harness-injected when launched from AGENTS/AEOLUS.
 READ	AEOLUS	AGENTS.md	whole	AEOLUS:spawn-boot (COMPLETION_SPEC explicit read)	AEOLUS	2026-10-21	
 READ	AEOLUS	USER.md	whole	AEOLUS:spawn-boot (COMPLETION_SPEC explicit read)	AEOLUS	2026-10-21	
