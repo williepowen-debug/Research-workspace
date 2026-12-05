@@ -85,3 +85,11 @@ Another row that declares the same file still measures it. The older MEMBER EXCE
 - Step 1 of the install order is done. Steps 2 to 4 are open: PROME's row edit, WALTER's archive, DAEDALUS's removal of the old code.
 - ⚠️ Two files pin the old fingerprint. `AGENTS/WALTER/registry/boot_basis_hashes.json` line 29 is read by WALTER's `tools/boot_basis_check.py`: WALTER re-binds it (told by packet and message). `AGENTS/DAEDALUS/registry/basis-hashes.json` line 12 has no mechanical reader; it is a 12/02 attestation record and is left at its vintage, stale for this one path until the next re-attestation.
 
+## Added 2026-12-05 14:30 ET: step 4 PREPARED, not applied
+
+`step4_remove_member_exception.patch` (55 lines removed, 4 added; applies cleanly to the installed script at 8b0b1228b8efe18f…; result 5f47888cc854cdcc…) deletes `signal_companion_members`, its call, the now-unused `importlib.util` import and the "already handled by a MEMBER EXCEPTION" branch. `step4_test_read_cap_excluded_members.py` is the test file with that branch's test replaced by one that shows a leftover MEMBER EXCEPTION token is ignored and the member is measured. At apply time `AGENTS/DAEDALUS/scripts/test_read_cap_companions.py` is deleted (`trash`, then `git rm`).
+
+Run in a scratch copy: 19 of 19 tests; selftest 143 of 143; REGINALD rc 0 on the manifest as PROME will leave it, and **rc 1 on the manifest as it is now** (the exception token is no longer honoured, so the June card reads over budget). So step 4 is applied only after PROME's row edit, in the hour of WALTER's archive. Not sent for independent read: it removes code and adds none.
+
+Correction to an earlier check in this session: the first "proposed rows" run after install edited the wrong row of the scratch copy (line 497, the `summary` row for the same glob) and printed rc 0 with no EXCLUDED line. It was caught on the missing line, rerun on line 498, and the figures in the packet to PROME are from the rerun.
+
