@@ -1,4 +1,4 @@
-# LIVE — Last real data refresh: 2026-12-03 | Staleness sweep: 2026-12-03 | Next: next KREW session
+# LIVE — Last real data refresh: 2026-12-04 | Staleness sweep: 2026-12-04 | Next: next KREW session
 # One row per thing noticed, in the session it is noticed. Basis enum: SETTLED | INTRADAY | REPORTED-ONLY | REPRODUCED. IDs OBS-KRW-NNN. Notes starts with combo:<theme> when the row belongs to a combination-watch theme (PROME/COMBINATION_WATCH.md). Logging moves no score, trigger or call.
 ID	Date	Observation	Figure	As_Of	Source	Basis	Pattern	Notes
 OBS-KRW-001	2026-12-02	KRE close, near its lowest close since 2026-06-03 ($68.32 on 11/20)	$68.45 (−0.64%)	2026-12-02	fetch.py price KRE (Yahoo; regularMarketTime 16:00 ET)	SETTLED		single vendor; under vendor 50-day 70.92 and 200-day 71.12
