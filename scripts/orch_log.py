@@ -17,6 +17,10 @@ USAGE
       # rc 0 appended · 2 refused (nothing written). Omit a typed flag to record EMPTY (= UNKNOWN).
       # L733 (2026-10-20): REFUSES when the ledger holds rows the current view does not count (rows entered without this
       # writer) unless --acknowledge-unobserved K names exactly that delta (echoed into notes); refuses a view ahead of the ledger.
+      # L1410 (2026-12-04): REFUSES a closeout_v1 block the reader (PROME/tools/orch_closeout.py) cannot pair: a `resolves`
+      # that is not a list of earlier same-desk/owner/session launch keys, a receipt with no `resolves` while a same-session
+      # or same-day launch is open (--standalone-closeout for a separate same-day record), a receipt the reader reads UNKNOWN,
+      # a broken JSON block, a duplicate row key. The refusal prints the open keys and the exact `"resolves": [...]` to pass.
   python3 scripts/orch_log.py view [--window-days 30] [--inflight-days 7]  # cadence window and independent open-row detail horizon
   python3 scripts/orch_log.py rotate --through YYYY-MM  # L262 (c): move rows dated <= YYYY-MM (not IN-FLIGHT) to PROME/archive/ORCH_LOG_<run-month>.tsv
       # under the writer lock; REFUSES (rc 2, nothing written) on: any IN-FLIGHT candidate · a hot or archive file that
@@ -38,7 +42,7 @@ One writer, one lock ⇒ the view cannot drift from the ledger (PAT-113).
 (c) ROTATION writes the archive FIRST, then the hot file; if the second replace fails the archive holds an extra copy, which the
 scorecard consumer half de-duplicates on (date, desk, touch) and REPORTS — never a silent loss, never a silent double count.
 """
-import argparse, collections, datetime, fcntl, os, re, subprocess, sys, tempfile, zlib
+import argparse, collections, datetime, fcntl, json, os, re, subprocess, sys, tempfile, zlib
 import orch_time
 
 ROOT = subprocess.run(["git", "rev-parse", "--show-toplevel"], capture_output=True, text=True).stdout.strip() or "."
@@ -180,8 +184,150 @@ def _view_count(view_path, path):
     return "ok", int(m.group(2))
 
 
+# L1410 (2026-12-04, DAEDALUS; PROME packet 2026-12-04): the writer refuses a closeout block the reader cannot pair.
+# The reader (PROME/tools/orch_closeout.py, never edited here) is the authority: these checks call its own key, disposition
+# and reconcile functions on the existing ledger plus the NEW row, so the writer cannot drift from it. Legacy rows are never
+# re-validated (the 12/01 to 12/03 rows stay as written); only the row being appended is judged.
+RECEIPT_STATES = ("ASKED_RECEIPT", "ALREADY_CLOSED")
+RE_TOUCH_KEY = re.compile(r"^[0-9a-f]{64}$")
+
+
+def _reader_touches(rows):
+    """(key, row) for every row the reader keys (orch_closeout.read_touches): all rows except CLOSE rows without a time correction."""
+    return [(orch_closeout.touch_key(r), r) for r in rows if not (r[3] == "CLOSE" and orch_time.MARKER not in r[8])]
+
+
+def _open_launch_text(base, desk, owner, session_id, date):
+    """Open (ASKED_WORKING) originals of this desk and owner as the reader holds them: same session first, then same date."""
+    same = [r for r in base if r["state"] == "ASKED_WORKING" and r["desk"] == desk and r["owner"] == owner]
+    sess = [r for r in same if r["session_id"] == session_id]
+    day = [r for r in same if r["session_id"] != session_id and r["date"] == date]
+    lines = []
+    if sess:
+        lines.append(f"open launch keys for desk {desk!r}, owner {owner}, session_id {session_id!r} (the reader's ASKED_WORKING rows):")
+        lines += [f"    {r['date']} touch {r['touch']} {r['key']}" for r in sess[-10:]]
+        lines.append("  pass instead, inside closeout_v1: \"resolves\": " + json.dumps([r["key"] for r in sess[-10:]]))
+    else:
+        lines.append(f"no open launch for desk {desk!r}, owner {owner}, session_id {session_id!r}")
+    if day:
+        lines.append(f"open launches of the same desk on {date} under OTHER session ids (to close one, use ITS session_id and key):")
+        lines += [f"    {r['date']} touch {r['touch']} session_id {r['session_id']!r} {r['key']}" for r in day[-10:]]
+    lines.append(f"  the reader lists the same keys: python3 PROME/tools/orch_closeout.py --date {date}")
+    return "\n  ".join(lines)
+
+
+def reader_read_problem(path, fields):
+    """L1410 A6: None, or why the reader's own `read_touches` would refuse the WHOLE ledger once this row is added (duplicate
+    first-five-cell key, a date or touch token it cannot read). A ledger the reader already refuses is legacy: not judged here."""
+    day = datetime.date.max
+    try:
+        orch_closeout.read_touches(path, day)
+    except (OSError, ValueError, TypeError):
+        return None
+    text = open(path, encoding="utf-8").read()
+    with tempfile.TemporaryDirectory() as td:
+        tmp = os.path.join(td, "ledger_plus_new_row.tsv")
+        with open(tmp, "w", encoding="utf-8") as w:
+            w.write(text + ("" if text.endswith("\n") or not text else "\n") + "\t".join(fields) + "\n")
+        try:
+            orch_closeout.read_touches(tmp, day)
+        except (ValueError, TypeError) as exc:
+            return (f"the reader (orch_closeout.read_touches) would refuse the WHOLE ledger with this row added: {exc}. "
+                    f"Change the touch token, trigger or date so the row is new and readable")
+    return None
+
+
+def closeout_link_problem(fields, rows, now, standalone=False):
+    """None when the new row may be appended, else the refusal text (L1410). `rows` = the validated existing ledger."""
+    base_touches = _reader_touches(rows)
+    included = not (fields[3] == "CLOSE" and orch_time.MARKER not in fields[8])
+    new_key = orch_closeout.touch_key(fields)
+    notes = fields[8]
+    if standalone and orch_closeout.MARKER not in notes:
+        return "--standalone-closeout given but the row carries no closeout_v1 block"
+    if orch_time.MARKER in notes:                     # a time correction: validated by orch_time above, never a closeout
+        return "--standalone-closeout does not apply to a time correction" if standalone else None
+    if orch_closeout.MARKER not in notes:
+        return None
+    if notes.count(orch_closeout.MARKER) != 1:
+        return f"{notes.count(orch_closeout.MARKER)} closeout_v1= blocks in notes; the reader needs exactly one"
+    tail = notes.split(orch_closeout.MARKER, 1)[1]
+    if not tail.lstrip().startswith("{"):
+        if standalone:
+            return "--standalone-closeout given but the closeout_v1 block is not a JSON object"
+        return None                                   # legacy non-JSON convention, e.g. "not-applicable (Will's window)"
+    try:
+        data = json.loads(tail)
+    except ValueError as exc:
+        return (f"closeout_v1 block starts with '{{' but is not one JSON object running to the end of the notes cell ({exc}); "
+                f"the reader reads it UNKNOWN. Put any prose BEFORE closeout_v1=, never after the object")
+    if not isinstance(data, dict):
+        return "closeout_v1 block is not a JSON object; the reader reads it UNKNOWN"
+    state, has_res = data.get("state"), "resolves" in data
+    if not has_res and state not in RECEIPT_STATES:
+        return "--standalone-closeout applies only to an ASKED_RECEIPT or ALREADY_CLOSED row without resolves" if standalone else None
+    if standalone and has_res:
+        return "--standalone-closeout contradicts a `resolves` list: a row either closes named launches or stands alone"
+    try:
+        base, _ = orch_closeout.reconcile(base_touches, now)
+    except (ValueError, TypeError, KeyError, AttributeError) as exc:
+        return f"the reader cannot evaluate the existing ledger ({exc!r}), so this closeout row cannot be checked"
+    owner, session_id = data.get("owner"), data.get("session_id")
+    keys_text = _open_launch_text(base, fields[1], owner, session_id, fields[0])
+    if state in RECEIPT_STATES:
+        disp, detail = orch_closeout.disposition(fields, now)
+        if disp == "UNKNOWN":
+            return f"the reader reads this {state} row as UNKNOWN ({detail}), so it can close nothing\n  {keys_text}"
+    if has_res:
+        res = data["resolves"]
+        shown = json.dumps(res)[:200]
+        if not included:
+            return (f"`resolves` on a CLOSE row: the reader skips CLOSE rows without a time correction, so this link would never be "
+                    f"read. Offending value: resolves={shown}. Use a TOUCH token such as N-RECEIPT\n  {keys_text}")
+        if (not isinstance(res, list) or not res or len(set(map(str, res))) != len(res)
+                or not all(isinstance(k, str) and RE_TOUCH_KEY.fullmatch(k) for k in res)):
+            return (f"`resolves` must be a non-empty list of distinct 64-hex touch keys of earlier launch rows, never a session id "
+                    f"or a string. Offending value: resolves={shown}\n  {keys_text}")
+        by_key = {r["key"]: r for r in base}
+        all_keys = {k for k, _ in base_touches}
+        for k in res:
+            if k not in all_keys:
+                return f"resolves names {k}, which is the key of no earlier ledger row\n  {keys_text}"
+            r = by_key.get(k)
+            if r is None:
+                return f"resolves names {k}, which is a resolution row, not a launch; name the launch it resolved\n  {keys_text}"
+            if (r["desk"], r["owner"], r["session_id"]) != (fields[1], owner, session_id):
+                return (f"resolves names {k}, which belongs to desk {r['desk']!r}, owner {r['owner']}, session_id {r['session_id']!r}; "
+                        f"this row is desk {fields[1]!r}, owner {owner}, session_id {session_id!r}\n  {keys_text}")
+        try:
+            after, issues = orch_closeout.reconcile(base_touches + [(new_key, fields)], now)
+        except (ValueError, TypeError, KeyError, AttributeError) as exc:
+            return f"the reader cannot evaluate the ledger with this row ({exc!r})\n  {keys_text}"
+        mine = [i for i in issues if i.startswith(f"resolution {new_key}:")]
+        if mine:
+            return f"the reader rejects this resolution: {mine[0]}\n  {keys_text}"
+        done = {r["key"]: r for r in after}
+        if any(not done.get(k) or not done[k]["events"] or done[k]["events"][-1] != new_key for k in res):
+            return f"the reader does not record this row as the latest resolution of every named launch\n  {keys_text}"
+        return None
+    sess_open = [r for r in base if r["state"] == "ASKED_WORKING" and r["desk"] == fields[1] and r["owner"] == owner
+                 and r["session_id"] == session_id]
+    day_open = [r for r in base if r["state"] == "ASKED_WORKING" and r["desk"] == fields[1] and r["owner"] == owner
+                and r["session_id"] != session_id and r["date"] == fields[0]]
+    if sess_open:
+        return (f"{state} row without `resolves` while the reader holds {len(sess_open)} open launch(es) of the same session: they "
+                f"would read as still working. Offending value: resolves absent\n  {keys_text}")
+    if day_open and not standalone:
+        return (f"{state} row without `resolves` while {len(day_open)} launch(es) of {fields[1]!r} on {fields[0]} are open under other "
+                f"session ids. If this receipt closes one of them, use ITS session_id and key; if it is a separate session's "
+                f"single-row record, re-run with --standalone-closeout\n  {keys_text}")
+    if standalone and not day_open:
+        return "--standalone-closeout given but no same-day launch of this desk is open; omit the flag"
+    return None
+
+
 def append(args, path=LEDGER, view_path=VIEW, window_days=DEFAULT_WINDOW_DAYS, _after_open=None,
-           inflight_days=DEFAULT_INFLIGHT_DAYS):
+           inflight_days=DEFAULT_INFLIGHT_DAYS, _now=None):
     """Validate the new row and the existing ledger, then ONE O_APPEND write under an exclusive lock.
     (First cut used a fixed .tmp + os.replace: atomic in visibility, not safe against two concurrent
     appenders — Codex 9/3. A single small O_APPEND write is atomic per POSIX; the flock makes the
@@ -222,6 +368,14 @@ def append(args, path=LEDGER, view_path=VIEW, window_days=DEFAULT_WINDOW_DAYS, _
                     fields[8] = "; ".join(x for x in (f"ACK-UNOBSERVED {delta}", fields[8].strip()) if x)
                 elif ack:
                     print(f"ORCH-LOG ✗ rc 2 — append REFUSED: --acknowledge-unobserved {ack} given but the view and ledger agree (0 unobserved); nothing written"); return 2
+            # L1410: the closeout block must be one the reader can pair; judged on the NEW row only, under the lock, after
+            # the older refusals above (their precedence is unchanged).
+            standalone = bool(getattr(args, "standalone_closeout", False))
+            link = reader_read_problem(path, fields) or closeout_link_problem(fields, rows, _now or datetime.datetime.now(datetime.timezone.utc), standalone)
+            if link:
+                print(f"ORCH-LOG ✗ rc 2 — new row refused (DOCKET L1410): {link}\n  nothing written"); return 2
+            if standalone:
+                fields[8] = "STANDALONE-CLOSEOUT; " + fields[8]
             fh.seek(0, os.SEEK_END)
             prefix = "" if (fh.tell() == 0 or open(path, "rb").read()[-1:] == b"\n") else "\n"
             fh.write(prefix + "\t".join(fields) + "\n")
@@ -698,6 +852,9 @@ def main():
         ap.add_argument(f"--{c}", default="")
     ap.add_argument("--acknowledge-unobserved", type=int, default=None, dest="acknowledge_unobserved",
                     help="append: K rows were entered without this writer since the last view; K must equal the delta (echoed into notes)")
+    ap.add_argument("--standalone-closeout", action="store_true", dest="standalone_closeout",
+                    help="append (L1410): this ASKED_RECEIPT/ALREADY_CLOSED row is its own session's single-row record although "
+                         "another session's launch of the same desk is open that day (echoed into notes)")
     a = ap.parse_args()
     if a.inflight_days < 0 or a.window_days < 0:
         ap.error("--inflight-days and --window-days must be non-negative")
