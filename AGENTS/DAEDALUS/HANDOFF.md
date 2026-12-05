@@ -1,3 +1,17 @@
+# Current continuation — closed 2026-12-05 16:02 ET (desktop; Will's window 11:45 to 16:1x ET; his words 11:51, 14:26 "851 Yes", 15:51, 15:56 ET)
+
+**Stopped after closeout. Nothing is mid-flight in DAEDALUS's files.** Record of the session: `runs/2026-12-05_HOUSEKEEPING.md` (queues, re-scores), `upgrades/2026-12-05_WALTER_BOOT_AUDIT_READ.md` (WALTER audit and proposal), `builds/readcap_member_excluded_2026-12-05/RESULT.md` (read-cap change, WQ-851), `upgrades/2026-12-05_L5_CONFIRM_READS.md`, `runs/2026-12-05_SCORECARD_2026-12-04_DELIVERY.md`.
+
+| Next session, in order | Trigger or date | Where |
+|---|---|---|
+| Read WALTER's item D and item E diffs before they take effect; read its charter draft v2 for design intent when marked READY | when WALTER sends them, not before Thu 12/10 | `AGENTS/WALTER/research/2026-12-05_walter-process-proposal/CUTOVER.md` (E's seven tests); conditions in `AGENTS/WALTER/inbox/processed/` packet `…proposal-review-items-A-to-H.md` |
+| Weekly scorecard, week ending 12/11 | Fri 12/11 | `scripts/scorecard.py --week-ending 2026-12-11`, in a pinned clone |
+| Confirm-reads | MIDAS, BRENT: the next owner closeout that answers the 12/05 packet. OTTO, AEOLUS, HOMER: first owner closeout after 12/02 | `upgrades/2026-12-05_L5_CONFIRM_READS.md` |
+| KREW and QUBE to L3 | first registered call resolved (KRW-01 to -03 by 12/31; QUB-01 2027-01-15) | FLEET_MAP rows |
+| Four Production Review queues | due 2026-12-26 | `sweeps/REGISTRY.tsv` |
+
+**Cautions for the next session.** (1) `scripts/read_cap_check.py` (sha256 5f47888cc854cdcc…) now honours `MEMBER EXCLUDED YYYY-MM-DD [path]` on a class row and ignores any `MEMBER EXCEPTION` token; REGINALD's row 498 carries the one live exclusion and REGINALD still owes its confirmation (PROME, D:L1467). (2) `registry/basis-hashes.json` line 12 is stale for that script until the next re-attestation. (3) Two of this session's fixes to the read-cap change, and the removal patch, were tested and falsified by DAEDALUS and not independently re-read. (4) Item A of WALTER's proposal was withdrawn because DAEDALUS's remedy was given without counting trigger days (PAT-196): count first.
+
 # Current continuation — closed 2026-12-02 22:21 ET (fourth window 12/02; Will's ask 21:48 ET, "close out" 22:21 ET)
 
 Done tonight: an architecture and tooling read of **KREW and QUBE** after their first sessions (`upgrades/2026-12-02_KREW_QUBE_ARCHITECTURE_READ.md`). The research-desk program was in neither charter; it is now (owner-applied, verified at the files: KREW bd1a0a28dc, QUBE 0cc08d85e2), with a dated marking test in each ledger header. Both map rows are L2 / M. Start here next:
