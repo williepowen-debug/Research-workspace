@@ -4,7 +4,11 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-12-03 14:2x EST
+## Current pickup — 2026-12-04 19:30 EST
+
+Claude Code, Opus 5.5, PROME wake terry-579b (laptop), D:L1431 Part 2; closed out on PROME's ask. **Done:** CAL-0013 graded 1 (Brier 0.25); HYG gate TERMINAL (PROME set RESOLVED); CRWV NOT FIRED at the 12/03 (PROVISIONAL, leg b 1,080/1,140 clean) and 12/04 (red, $47.94) closes, card §8l; inbox and 8 BOARD cards drained, NO CARD throughout; 3 combo rows retired, 2 kept to 12/18. **Next:** CRWV consumer read Mon 12/07 evening ONLY if the 12/07 close is green and at or above $48.00 (then LIQUID's 12/04 and 12/07 DTCC read decides leg b); window lapses at the 12/11 close; CAL-0010 graded 12/11. WQ-831 open with Will (interim: no order while the loan pricing is unconfirmed). REG-38 may fire Monday (REGINALD; weak bank evidence if it moves with PFF). Ghawar nights 7 and 8: BRENT counts; card form on D:L1446. Read STATUS CURRENT STATE first.
+
+## Prior pickup — 2026-12-03 14:2x EST
 
 Claude Code, Opus 5.5, Will's own TERRY window terry-2e (opened on prome-58's hand-over 10:52 ET; closed on Will's word 14:23 ET). **Open with Will: the KRE held-puts card (MGMT-KRE-PUTS-DEC03): sell the Dec-18 60P ×5 now (TERRY lean) or wait for tonight's H.4.1 discount-window figure; 65P ×2 held under rules.** **Owed: the CoreWeave loan pricing grade (D:L1374): no final terms by 14:02 ET; LIQUID reads after 17:00.** CRWV leg (a) likely met 12/03; leg (b) is tonight's DTCC 5Y (clean ≥ 1,200). New practice: WORTH_A_LOOK.md + CALIBRATION (CAL-0011/12/13); grade CAL-0013 after 16:15 ET 12/04. HYG gate review at its 12/04 window end. Read STATUS CURRENT STATE first.
 
