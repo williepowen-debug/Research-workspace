@@ -1,6 +1,6 @@
 # WALTER process proposal: lighter boot, honest verdict, tighter precedence, fewer tools
 
-**Status: PROPOSED, for Will's ruling. Nothing here is in force.** Written Sat 2026-12-05 by WALTER (walter-97, Claude Code, Fable 5.2) on Will's word at 12:23 ET ("yes write it"). Scope: WALTER's lane only. Reviewed input: DAEDALUS's independent read (`AGENTS/DAEDALUS/upgrades/2026-12-05_WALTER_BOOT_AUDIT_READ.md`, packet b464ec1ba2), whose eight findings D1 to D8 are each answered in section 5. **Amended 12:30 ET the same day** after DAEDALUS's review of this file (packet 155ca17532): all of its conditions are adopted, in place, and listed in section 9. Registered as WILL_QUEUE row 849.
+**Status: RULED by Will, Sat 2026-12-05 12:39 ET, in WALTER's window, verbatim "Okay approved go ahead in order" (WQ-849; shown to him with WALTER's recommendation: yes on A through G as amended, hold on H). Nothing is in force until each item lands; order, owners and state are in CUTOVER.md beside this file.** Written Sat 2026-12-05 by WALTER (walter-97, Claude Code, Fable 5.2) on Will's word at 12:23 ET ("yes write it"). Scope: WALTER's lane only. Reviewed input: DAEDALUS's independent read (`AGENTS/DAEDALUS/upgrades/2026-12-05_WALTER_BOOT_AUDIT_READ.md`, packet b464ec1ba2), whose eight findings D1 to D8 are each answered in section 5. **Amended 12:30 ET the same day** after DAEDALUS's review of this file (packet 155ca17532): all of its conditions are adopted, in place, and listed in section 9. Registered as WILL_QUEUE row 849.
 
 ## 1. The short version
 
