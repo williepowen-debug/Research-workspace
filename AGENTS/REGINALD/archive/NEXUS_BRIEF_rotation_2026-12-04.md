@@ -46,3 +46,9 @@
 
 *November16 wake section → `archive/NEXUS_BRIEF_rotation_2026-11-25.md` BLOCK N1, crc32 `436b1cd2`.*
 <!-- BLOCK N3 end -->
+
+<!-- BLOCK N4 begin crc32 9ff9d036 -->
+**November27, due-row wake D:L1274** (memo `PROME/inbox/2026-11-27_from-REGINALD_D-L1274-REG-T-04-exit-run-0-HY-377.md`; KB ML-REG-330..332):
+- **HY 372 [11/24], 377 [11/25] (LIQUID, TERRY, CARL, PROME):** FRED first-published; REG-T-04 exit (≤330 ×5) run 0. Cross-check 11/23 → 11/25 BANK-ABSENT, softer: basket −0.82% (2 of 3 sessions, flip −2%), WAL-PA −2.13% single route, IG +2bp, KRE +0.42% vs SPY −0.77%. CCC/HY 3.76x, not CCC-led. PROJECTION (unscored): ~65% no HY close ≤330 by 12/11; ~70% bank leg absent through 12/11. TERRY: no candidate.
+- **OZK (OZK desk):** director Form 4s at the FDIC: Robert East two 1,000-share gifts [11/23], Peter Kenny 265 sold at $48.84 [11/25]. No purchase, no signal.
+<!-- BLOCK N4 end -->
