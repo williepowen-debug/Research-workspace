@@ -1,6 +1,6 @@
 # VIOLET CALENDAR
 
-Updated December 4, 2026 (evening: Nvidia 10-Q deadline and payrolls graded; the 10-Q re-dated to Dec 9 after the NT 10-Q); canonical dated rows [CATALYSTS](workbook/CATALYSTS.tsv). Closeout contract: at least one HIGH/MEDIUM row within 14 calendar days (`scripts/forward_calendar_check.py`, KB-VIO-353). Fired rows preserved in research/2026-10-19_official-followthrough/catalysts-fired.tsv, research/2026-10-21_catchup/catalysts-fired.tsv research/2026-10-29_catchup/catalysts-fired.tsv, research/2026-10-30_boj-carry-vol/catalysts-fired.tsv research/2026-11-05_catchup/catalysts-fired.tsv research/2026-11-10_cpi/catalysts-fired.tsv, research/2026-11-17_nvda-close/catalysts-fired.tsv research/2026-11-18_soq/catalysts-fired.tsv, research/2026-11-25_close-read/catalysts-fired.tsv research/2026-11-27_history-confirm/catalysts-fired.tsv research/2026-11-29_sunday-night/catalysts-fired.tsv, research/2026-12-03_qqq-rv-iv/catalysts-fired.tsv and research/2026-12-04_nvda-nt10q-payrolls/catalysts-fired.tsv.
+Updated December 5, 2026 (Saturday catch-up: 12/04 confirmed on Cboe History, RISING_VOL; MOVE source line; no row fired). Previous: December 4 (Nvidia 10-Q deadline and payrolls graded; the 10-Q re-dated to Dec 9); canonical dated rows [CATALYSTS](workbook/CATALYSTS.tsv). Closeout contract: at least one HIGH/MEDIUM row within 14 calendar days (`scripts/forward_calendar_check.py`, KB-VIO-353). Fired rows preserved in research/2026-10-19_official-followthrough/catalysts-fired.tsv, research/2026-10-21_catchup/catalysts-fired.tsv research/2026-10-29_catchup/catalysts-fired.tsv, research/2026-10-30_boj-carry-vol/catalysts-fired.tsv research/2026-11-05_catchup/catalysts-fired.tsv research/2026-11-10_cpi/catalysts-fired.tsv, research/2026-11-17_nvda-close/catalysts-fired.tsv research/2026-11-18_soq/catalysts-fired.tsv, research/2026-11-25_close-read/catalysts-fired.tsv research/2026-11-27_history-confirm/catalysts-fired.tsv research/2026-11-29_sunday-night/catalysts-fired.tsv, research/2026-12-03_qqq-rv-iv/catalysts-fired.tsv and research/2026-12-04_nvda-nt10q-payrolls/catalysts-fired.tsv.
 
 ## ACTIVE FORWARD CATALYSTS
 
@@ -56,7 +56,7 @@ Updated December 4, 2026 (evening: Nvidia 10-Q deadline and payrolls graded; the
 | Spot VIX complex | Cboe quote's own timestamp; archive-confirm dated closes; populate all six spot fields |
 | SKEW | Grade when dated archive bar exists; no guaranteed publication hour |
 | VX futures | Keep settlement date and both contract symbols; compare matched pairs across rolls |
-| MOVE | investing.com DISABLED (refused source, PROME 11/29 and 11/30); yfinance only, UNCORROBORATED, until Will's 12/07 source list; retain actual observation date |
+| MOVE | investing.com primary again from 12/05 (WQ-847 B; stop for good on any challenge or refusal, `workbook/MOVE_FETCH_LOG.tsv`), yfinance cross-check; retain actual observation date (KB-VIO-425) |
 | FRED credit/rates | Inspect each series' frontier; never carry an outage across a later successful pull |
 | CFTC positioning | Report date and actual release availability; no synthesized holiday schedule |
 | VIX OI / FXY IV | Regular-hours usable chain; zero OI and stale quotes do not support a conclusion |

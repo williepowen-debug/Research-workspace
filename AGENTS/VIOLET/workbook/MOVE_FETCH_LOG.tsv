@@ -1,0 +1,2 @@
+time_local	url	status	bytes	verdict
+2026-12-05T21:43:50-05:00	https://www.investing.com/indices/ice-bofaml-move-historical-data	200	851542	OK data store, 19 rows

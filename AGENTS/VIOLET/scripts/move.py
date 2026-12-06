@@ -56,15 +56,48 @@ Exit codes: 0 = primary served a fresh bar; 1 = primary failed AND we fell back
 to the labelled cross-check (with --strict); 2 = no source returned anything.
 """
 from __future__ import annotations
-import argparse, json, re, sys, urllib.request
+import argparse, json, re, sys, urllib.error, urllib.request
 from datetime import date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 LEDGER = ROOT / "workbook" / "MOVE.tsv"
 URL = "https://www.investing.com/indices/ice-bofaml-move-historical-data"
+# Headers are exactly those of PROME's one logged try (12/04 21:05:05 ET, HTTP 200;
+# PROME/reports/2026-12-04_one-try-pass/ELIGIBILITY.md request plan). Root CLAUDE.md
+# § Blocked sites (WQ-847 B): never vary this name again to get past a stop.
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
-                    "(KHTML, like Gecko) Chrome/125 Safari/537.36"}
+                    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      "Accept": "text/html,application/xhtml+xml,*/*;q=0.8"}
+# A stop is for good: once this file exists the primary is never contacted again.
+STOP_FILE = ROOT / "workbook" / "MOVE_SOURCE_STOP.txt"
+FETCH_LOG = ROOT / "workbook" / "MOVE_FETCH_LOG.tsv"
+# Words that mark a challenge or block page. A normal 200 page also carries a
+# background "challenge-platform" script and the word "captcha" (PROME 12/04), so
+# these words count ONLY when the data store is absent: fail closed, then stop.
+CHALLENGE_MARKS = ("just a moment", "_cf_chl_opt", "cf-chl", "attention required",
+                   "captcha", "challenge-platform", "access denied", "request blocked",
+                   "unusual traffic", "are you a robot")
+
+
+class SourceStop(RuntimeError):
+    """The site asked us to stop (challenge, block page or refusal): stop for good."""
+
+
+def _log_fetch(status: str, nbytes: int, verdict: str) -> None:
+    new = not FETCH_LOG.exists()
+    with FETCH_LOG.open("a") as f:
+        if new:
+            f.write("time_local\turl\tstatus\tbytes\tverdict\n")
+        f.write(f"{datetime.now().astimezone().isoformat(timespec='seconds')}\t{URL}\t{status}\t{nbytes}\t{verdict}\n")
+
+
+def _stop(reason: str) -> None:
+    STOP_FILE.write_text(
+        f"STOPPED {datetime.now().astimezone().isoformat(timespec='seconds')}: {reason}\n"
+        "Root CLAUDE.md § Blocked sites (WQ-847 B): the site is unusable by automation, for good.\n"
+        "Do not delete this file to retry; use another source and tell Will via PROME.\n")
+    raise SourceStop(f"investing.com STOPPED for good: {reason}")
 
 # ⛔ "GATE-VIO-116 re-open > 71.00" WAS REMOVED 2026-09-04 (KB-VIO-219).
 # GATE-VIO-116 RESOLVED 2026-07-16 (F3 fired) and holds no live legs — it is not
@@ -84,22 +117,43 @@ LINES = [("F1 (KB-VIO-116)", 72.41, "above"),
 
 def fetch_primary(timeout: int = 30) -> list[tuple[str, float]]:
     """investing.com historical table via __NEXT_DATA__. Returns [(iso_date, close)] newest-first."""
-    # ⛔ DISABLED 2026-12-01 (PROME packet 2026-11-30, binding): investing.com refused
-    # the honest client name on 11/20 and 11/23, and this function sent a browser
-    # name (UA above). Root CLAUDE.md § Blocked sites: never change an identity
-    # string to pass a block. No replacement until Will's 12/07 list (D:L1237).
-    raise RuntimeError("investing.com DISABLED (refused automated access 11/20, 11/23; "
-                       "awaiting Will's 12/07 source list)")
-    html = urllib.request.urlopen(
-        urllib.request.Request(URL, headers=UA), timeout=timeout).read().decode("utf-8", "replace")
-    m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', html, re.S)
-    if not m:
-        raise RuntimeError("__NEXT_DATA__ block absent — investing.com markup changed")
-    blob = json.loads(m.group(1))
+    # Disabled 2026-12-01 to 2026-12-05 (PROME packet 11/30). RE-ENABLED 2026-12-05 by
+    # VIOLET under WQ-847 B (Will 12/04 20:58 ET; record PROME/proposals/2026-12-04_wq847-RULED.md):
+    # the 11/23 refusal of the plain name was a bare 403 (3 bytes, no marker), and the
+    # one logged browser-name try answered 200 with data (PROME packet 12/04).
+    if STOP_FILE.exists():
+        raise SourceStop("investing.com STOPPED for good: " + STOP_FILE.read_text().splitlines()[0])
     try:
-        rows = blob["props"]["pageProps"]["state"]["historicalDataStore"]["historicalData"]["data"]
-    except (KeyError, TypeError) as e:
-        raise RuntimeError(f"historicalDataStore path moved: {e}")
+        resp = urllib.request.urlopen(urllib.request.Request(URL, headers=UA), timeout=timeout)
+        status = resp.status
+        html = resp.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        body = e.read()[:4000].decode("utf-8", "replace").lower() if e.fp else ""
+        if e.code in (401, 403, 429) or any(k in body for k in CHALLENGE_MARKS):
+            _log_fetch(str(e.code), len(body), "STOP refusal")
+            _stop(f"HTTP {e.code} to the browser-style name")
+        _log_fetch(str(e.code), len(body), "FAIL not a refusal")
+        raise RuntimeError(f"HTTP {e.code} (not a refusal class)")
+    if status != 200:
+        _log_fetch(str(status), len(html), "FAIL not 200")
+        raise RuntimeError(f"HTTP {status}")
+    m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', html, re.S)
+    rows = None
+    if m:
+        try:
+            blob = json.loads(m.group(1))
+            rows = blob["props"]["pageProps"]["state"]["historicalDataStore"]["historicalData"]["data"]
+        except (ValueError, KeyError, TypeError):
+            rows = None
+    if not rows:
+        low = html.lower()
+        hit = [k for k in CHALLENGE_MARKS if k in low]
+        if hit:
+            _log_fetch("200", len(html), f"STOP no data store, challenge words {hit}")
+            _stop(f"200 without the data store and with challenge words {hit}")
+        _log_fetch("200", len(html), "FAIL no data store, no challenge words (markup changed?)")
+        raise RuntimeError("historicalDataStore absent — investing.com markup changed")
+    _log_fetch("200", len(html), f"OK data store, {len(rows)} rows")
     out = []
     for r in rows:
         ts = r.get("rowDateTimestamp") or ""
@@ -140,6 +194,11 @@ def write_ledger(new: list[tuple[str, float, str, str]]) -> tuple[int, int]:
     added = updated = 0
     for d, c, src, xc in new:
         line = f"{d}\t{c:.2f}\t{src}\t{xc}"
+        old = existing.get(d, "").split("\t")
+        # Same value, same source family: keep the stored provenance note (the 11/20 to
+        # 11/27 rows record how they were fetched; a re-read must not erase that).
+        if len(old) >= 3 and old[1] == f"{c:.2f}" and old[2].startswith(src) and old[2] != src:
+            continue
         if d not in existing:
             existing[d] = line; added += 1
         elif existing[d] != line:

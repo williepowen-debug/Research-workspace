@@ -6,6 +6,12 @@ Trigger to log here: any closeout that updates `thesis/VIX_THESIS.md`.
 
 ---
 
+## December 5, 2026 — v4.1.14: RISING_VOL on History
+
+**Basis:** Cboe History 12/04 read 21:40 ET 12/05 (VIX 21.67, high 22.42, equal to the vendor close; VIX9D 22.55, VIX3M 22.54, VVIX 101.44, SKEW 152.23); `backfill.py` 2,874 cells agreed, 0 corrected, row SETTLE. KB-VIO-424. No ruling needed: a regime classification change; no line, gate, threshold or size moved.
+**Old view → new view (regime):** LOW_VOL on History 12/01 to 12/03 (19.26, 18.38, 18.46), RISING_VOL PROVISIONAL on the 12/04 vendor close → **RISING_VOL on History**. Carrier: Nvidia and the AI chain (NT 10-Q 12/04, NVDA −7.81%), single-name first (COR1M 15.00). Front event hump into 12/09 (VIX9D/VIX 1.0406), VIX3M/VIX 1.0401 flattening, not inverted. Convergence 28 → 29/50.
+**Unchanged:** the DIET/STRICT conditioning note of v4.1.13 and its live case (not met; earliest arming about 12/17 to 12/18).
+
 ## December 2, 2026 — v4.1.13: LOW_VOL on History; post-spike coiled-spring arming is the weaker kind
 
 **Basis:** Cboe History 12/01 pulled 10:02 ET 12/02 (VIX 19.26, SKEW 152.58, equal to the vendor close); FRED HY 351 [12/01]; `research/2026-12-02_boot/COILED_SPRING_CHECK.md`. KB-VIO-417, KB-VIO-418. No ruling needed: a regime classification change and a refinement; no line, gate, threshold or size moved.

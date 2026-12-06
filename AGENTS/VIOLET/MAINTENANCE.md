@@ -285,3 +285,11 @@ Log material structural changes only — not routine content edits. Template ado
 **Files touched:** that file, this file.
 **Boot-impact:** none.
 **Lessons:** the 11/25 re-key quoted "9 of 9 acceptance cases" with no committed test, and broke this check the same day unseen; a hand-run check goes stale silently when its subject changes.
+
+## 2026-12-05 — `move.py` investing.com primary re-enabled with a stop-for-good guard (WQ-847 B)
+
+**Trigger:** PROME packet `inbox/processed/2026-12-04_from-PROME_investing-move-usable-again.md` (Will's WQ-847 B, 12/04 20:58 ET, verified at `PROME/proposals/2026-12-04_wq847-RULED.md`; PROME's one logged try answered HTTP 200 at 21:05:05 ET 12/04).
+**What changed:** `fetch_primary()` no longer raises at the top. It sends exactly the one try's headers (Chrome/131 name plus Accept), refuses to run if `workbook/MOVE_SOURCE_STOP.txt` exists, writes that file and raises `SourceStop` on HTTP 401/403/429 or on a 200 page with no data store that carries challenge words (a normal page carries background "captcha"/"challenge-platform" words, so the words count only when data is absent: fail closed), and logs every fetch in `workbook/MOVE_FETCH_LOG.tsv`. `write_ledger()` keeps a stored provenance note when a re-read returns the same value (the 11/20 to 11/27 rows). `boot.py` label updated. Tested on six fake responses (scratch harness, not committed): data page OK, challenge page STOP, 403 STOP, 503 FAIL, no-data page FAIL, stop persists; one live fetch 21:43:50 ET 12/05 OK (KB-VIO-425).
+**Files touched:** `scripts/move.py`, `scripts/boot.py`, `workbook/MOVE.tsv`, `workbook/MOVE_FETCH_LOG.tsv` (new), `MEMORY.md`, `CALENDAR.md`, `CANARY_MAP.md`.
+**Boot-impact:** boot's MOVE stage reads the primary again; a stop prints and falls back to yfinance labelled UNCORROBORATED (no `--strict`, so boot does not fail).
+**Lessons:** a site's own background script can carry the very words a challenge detector looks for; key the stop on missing data plus the words, not on the words alone.

@@ -45,7 +45,9 @@ BOOT_SEQUENCE = [
     # 2026-12-01: investing.com primary DISABLED (refused; PROME packet 11/30). --strict
     # dropped: the outage is known and stated, so it would fail every boot. The yfinance
     # read it prints is UNCORROBORATED and writes no ledger row.
-    ("MOVE rates-vol (investing.com DISABLED 12/01; yfinance UNCORROBORATED only)", "move.py", ["--boot"], True),
+    # 2026-12-05: investing.com RE-ENABLED under WQ-847 B with a stop-for-good guard
+    # (workbook/MOVE_SOURCE_STOP.txt); --strict stays off so a stop prints, not fails boot.
+    ("MOVE rates-vol (investing.com primary, re-enabled 12/05 WQ-847 B; yfinance cross-check)", "move.py", ["--boot"], True),
     ("JPY carry-vol canary (scope 7/11; built 7/16)", "jpy_vol.py", ["--boot"], True),
     ("OVX oil-vol→equity-vol transmission canary (built 7/17)", "ovx.py", ["--boot"], True),
     ("Cheap-tail window alert (operator decision surface; built 7/23)", "cheap_tail.py", ["--boot"], True),
