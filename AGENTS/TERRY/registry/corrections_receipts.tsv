@@ -34,3 +34,4 @@ receipt_date	correction_id	action	note
 2026-12-02T20:20Z	COR-20261202-02	APPLIED	artifact=AGENTS/TERRY/research/2026-12-02_preopen/NOTE.md#Correction to §4 a; validation_ref=NONE; 
 2026-12-03T19:24Z	COR-20261203-02	NO-OP	scope=TERRY never carried card 001's no-safety-net-crossing clause. NOTE 2026-12-03 s2 s6 s11 record KRE under 66.40 from TERRY's own pulls and the 010 flash was read whole and logged NO CARD in s11; 
 2026-12-05T00:23Z	COR-20261203-04	NO-OP	scope=TERRY setups, STATUS, SIGNALS and 12/0x research searched 2026-12-04: the Zaccardi 67 breakdown and 55 target were never adopted as a level on any TERRY card or ledger (Part 1 memo 12/04 recorded it UNCONFIRMED and unused); 
+2026-12-06T03:19Z	COR-20261205-06	APPLIED	artifact=AGENTS/TERRY/setups/2026-12-05_USO_jan15-145-160C_ghawar-not-fired.md#10. Re-read after night 8; validation_ref=NONE; 
