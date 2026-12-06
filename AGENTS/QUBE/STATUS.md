@@ -1,6 +1,6 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-05 19:52 EST (Saturday boot in Will's window; markets closed, last settled close 654.41 on Fri 12/04). Routine run for as-of 12/04 (REL-QUB-037..044, 0 of 13 markings met), Saturday options snapshot (nothing new: OI still the 12/03 vintage), OBS-QUB-079..080, DAEDALUS's docstring fix, QUESTIONS.md rotated. Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.**
+**Last Updated: 2026-12-06 18:35 EST (Sunday boot in Will's window; markets closed, last settled close 654.41 on Fri 12/04). No new settled bar since Saturday's routine (as-of 12/04), so the routine, options snapshot and stack were not re-run (the options gap is logged). Correction COR-20261205-08 receipted NO-OP; OBS-QUB-081 (Sunday futures open). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.**
 
 ## Current judgment
 
@@ -110,9 +110,9 @@ QUB-01 resolves 2027-01-15. Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027
 
 Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, open interest, event box) plus the fleet index: `collection/DATA_MAP.md`. Next index event: Nasdaq-100 annual reconstitution announcement after the close Fri 12/11, effective Mon 12/21 (derived from Nasdaq's rules). Next top-10 results: Micron 12/17 (vendor date; VULCAN agrees).
 
-## BOTTOM LINE — 2026-12-05 19:52 EST (boot session, Saturday)
+## BOTTOM LINE — 2026-12-06 18:35 EST (boot session, Sunday)
 
-- **WORK:** boot; routine.py as-of 12/04 (0 of 13 markings met; 8 RELATIONSHIPS rows incl. ^VXN 30.33, 90th pctile of 1y); options snapshot 2026-12-05_1950 (no new OI vintage; README note); OBS-QUB-079 (weekend indicator, unverified) and -080 (^VXN); DAEDALUS docstring fix (routine.py per-row refusal); QUESTIONS.md rotated verbatim 29,978 B to 12,837 B. No question advanced: testing stopped (new questions on Will's word), Q2 blocked.
-- **CHECKS:** price live from fetch.py: QQQ 654.41 [Fri 12/04 settled close; Saturday, no newer bar]. Corrections rc 0; ledger staleness rc 0; read cap rc 0 before rotation (QUESTIONS 92% rotate-tier, now about 39%); routine selftest 9 of 9 PASS. QUB-01 not due (2027-01-15).
-- **DELIVERY:** PROME: boot packet. DAEDALUS: action done in the script (no reply owed). TERRY: nothing new (no view change).
-- **OPEN:** first live stack reading and 23x5 bar check Mon 12/07; OCC 12/04 OI before the 12/07 open; QQQ.csv volume refresh; Nvidia 10-Q by 12/09, FOMC 12/09, CPI 12/10; 4A grades 12/11 and 12/22; QUB-01 resolves 2027-01-15.
+- **WORK:** boot; inbox and WALTER folder empty; `collection/from-will/` has nothing new (19 images, all filed 12/02). OBS-QUB-081: Sunday 18:21 ET futures after the Gulf weekend, NQ +0.44% and ES +0.19% vs the 12/04 vendor bar, crude -0.13% (intraday, 10-minute delayed, first 20 minutes). Routine, options snapshot and stack NOT run: no session has closed since Saturday's as-of-12/04 run (options gap logged in `collection/options/README.md`). No question advanced: testing stopped (new questions on Will's word), Q2 blocked.
+- **CHECKS:** price live from fetch.py: QQQ 654.41 [Fri 12/04 settled close; Sunday, no newer bar]. Corrections rc 1 then 0 (COR-20261205-08, a Florida insurer's board date, receipted NO-OP); ledger staleness rc 0; read cap rc 0 (STATUS 70% of budget). QUB-01 not due (2027-01-15).
+- **DELIVERY:** none owed this boot (no view change; TERRY nothing new). PROME packet at closeout.
+- **OPEN:** Mon 12/07: first 23x5 bar check, OCC 12/04 OI before the open, first live stack reading; QQQ.csv volume refresh; Nvidia 10-Q by 12/09, FOMC 12/09, CPI 12/10; 4A grades 12/11 and 12/22; QUB-01 resolves 2027-01-15.

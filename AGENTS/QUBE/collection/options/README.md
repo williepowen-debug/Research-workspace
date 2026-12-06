@@ -35,6 +35,8 @@ Run from the repository root with `.venv/bin/python -I <script>`. Every run writ
 
 Snapshot 4 (`2026-12-04_1658/`) is read in `workbook/OBSERVATIONS.tsv` OBS-QUB-056 (12/03 OI vintage, the first OI change since 12/02). **Snapshot 5 (`2026-12-05_1950/`, the Saturday session's run) adds nothing new:** open interest is the same 12/03 vintage (8 of 6,996 live lines changed, net +28); its net −716,484 is the 12/04 expiry dropping out (−844,553) plus newly listed lines (+128,041), not positioning; its volume (2,854,049, put/call 1.29) is the 12/04 session WITHOUT the expired 12/04 contracts, so it is not comparable with snapshot 4's 9,467,070. OCC's 12/04 open interest posts before Monday 12/07's open.
 
+**Gap, Sunday 2026-12-06 session (QUBE boot 18:30 ET):** no snapshot taken. No regular session has closed since snapshot 5 and OCC's 12/04 open interest is not posted yet, so a run would repeat snapshot 5. Next run: after OCC's pre-open post on Mon 12/07, or after Monday's close.
+
 ## ⚠️ Source caveats
 1. **Yahoo's chain volume is not total volume.** Yahoo summed 2,183,333 contracts for 12/02 against OCC's 16,705,158 side count (about 8.35M contracts if OCC counts both sides, UNVERIFIED). The two sources also disagree on the ratio: Yahoo put/call 1.18, OCC 0.95. Quote volume from OCC; use Yahoo only for strike and expiry SHAPE, and say so.
 2. **OCC's sum over account types likely counts each side of a trade** (customer, firm, market maker). Levels are labelled "OCC side count"; the ratio and the percentiles are unaffected by a constant factor.
