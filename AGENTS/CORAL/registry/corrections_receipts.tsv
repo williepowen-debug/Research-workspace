@@ -16,3 +16,4 @@ receipt_date	correction_id	action	note
 2026-11-30T03:45Z	COR-20261129-02	NO-OP	scope=CORAL carries neither the 90 percent share nor the 784M charge-off line (grep of desk files 11/29); 
 2026-12-04T15:27Z	COR-20261203-03	NO-OP	scope=CORAL carries no Bank OZK short-interest figure, grep of AGENTS/CORAL for 16.66 and short interest found only SSB and SBCF Feb-2026 rows; 
 2026-12-06T03:02Z	COR-20261205-05	NO-OP	scope=No live CORAL surface carries the five-bank 9 to 11 bps range (grep 12/05 of STATUS, STATUS_DETAIL, NEXUS_BRIEF, THESIS, FL_BANK_WATCHLIST, CLUSTER, workbook, research, KB). CORAL's June read used per-bank release figures (KB ML-CORAL-011). One-basis figures logged ML-CORAL-229; artifact=AGENTS/CORAL/STATUS_DETAIL.md#AU4; 
+2026-12-06T04:44Z	COR-20261205-08	NO-OP	scope=CORAL STATUS, CALENDAR and NEXUS_BRIEF already carry Citizens board Wed 12/09 from citizensfla.com (found by CORAL 12/05), no CORAL surface carried 12/07 as current; 

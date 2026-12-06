@@ -5,7 +5,19 @@
 
 ---
 
-## 2026-11-16 (latest) — Decision-rule band amended: 2 up to but below 4 ⇒ hold 🟠 and name which (WQ-691 RULED A)
+## 2026-12-05 (latest) — MSI letter: two builds of one data date, the first governs (WQ-834 RULED A)
+
+**Authority:** Will, PROME's chat, 2026-12-05 23:29 ET, verbatim "I approve all those recs for those decisions" (`PROME/WILL_QUEUE.md` row 834, RECENTLY DONE; relay `inbox/processed/2026-12-05_from-PROME_RULING-wq834-A.md`). Reading proposed by CORAL 12/02 from DAEDALUS gate-basis sweep #4.
+
+| Item | Old | New |
+|---|---|---|
+| GATE-CORAL-MSI-01, two Parcl builds with one data date and different values | No rule (the letter named the data date as identity, WQ-475 (a), but not which build's value grades) | **The FIRST such build governs; later builds are revisions and never re-grade (WQ-475 (c)); if the first was not pulled, the earliest build pulled governs and is named.** Metro IDs and the daily series folded into the letter. Letter → `STATUS.md` OQ §A3 |
+
+**Unchanged:** every level (> 6.00, < 5.90, the 5.90–6.00 band), the persistence clock, the five metros, the series, readings #1–#17 as recorded. **Implication:** no colour or grade moves; the leg stays 🟠. ⚠️ Revisions so far were upward or nil (n=7), so the rule leans against a re-fire. Thesis version stays v1.1.
+
+---
+
+## 2026-11-16 — Decision-rule band amended: 2 up to but below 4 ⇒ hold 🟠 and name which (WQ-691 RULED A)
 
 **Authority:** Will, PROME's chat, 2026-11-16 12:29 ET, verbatim "WQ-691 A.  Hold orange" (`PROME/WILL_QUEUE.md` row 691; relay `inbox/processed/2026-11-16_from-PROME_WQ-691-RULED-A-full-4-for-a-downgrade-candidate.md`).
 
