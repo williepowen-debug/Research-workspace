@@ -5,3 +5,4 @@ receipt_date	correction_id	action	note
 2026-11-25T18:42Z	COR-20261124-21	NO-OP	scope=MARCO carried no figure from card 20261124-018 item 8 (CIA and ODNI breach, CYPHER lane), no MARCO row, vector or prediction touched; 
 2026-11-25T18:42Z	COR-20261125-15	NO-OP	scope=MARCO carried nothing from cards 20261125-006 and -014 (China Section 301 scope), no MARCO row touched, Mexico is not in the 14-partner proposal so no remittance leg; 
 2026-12-03T14:34Z	COR-20261202-02	NO-OP	scope=MARCO never carried card 009's repossession-flag caveat or its figures (grep of AGENTS/MARCO 2026-12-03 found no hits outside inbox). No MARCO vector, KB row or prediction keys on the DEWEY loan-level test; 
+2026-12-06T03:04Z	COR-20261205-05	NO-OP	scope=MARCO info recipient, kill-string grep 12/05 found no live MARCO surface carrying the five-bank 9-11 bps range, one archive line cites card 008 for the Spirit fuel-cost fact only; 
