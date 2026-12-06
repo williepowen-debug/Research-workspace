@@ -138,7 +138,9 @@ def grade_l4(hy, eq):
     """PURE. hy = {date: bp}; eq = {ticker: {date: raw close}}. L4 = ANY ONE cohort name <= -15% on
     the session AND HY OAS >= +5bp on the SAME session. The session is HY's latest published obs
     and its OWN previous obs; every stock must have bars on exactly those two dates as ITS latest
-    bar at-or-before the session and ITS previous bar. Any mismatch => INSTRUMENT-FAULT, never a grade."""
+    bar at-or-before the session and ITS previous bar. Any HY mismatch => INSTRUMENT-FAULT, never a grade.
+    A cohort name without both bars (WQ-834 A, Will 2026-12-05, prospective): a fire on an observed name
+    stands; a missing name can only turn NOT FIRED into UNGRADEABLE (token INSTRUMENT-FAULT)."""
     hd = sorted(hy)
     if not hd:
         return {"state": "INSTRUMENT-FAULT", "faults": ["no HY observations"], "rows": []}
@@ -176,10 +178,12 @@ def grade_l4(hy, eq):
     out = {"last": last, "hprev": hprev, "hy_chg": hy_chg, "rows": rows, "faults": faults,
            "worst": worst, "newer": newer, "cr": hy_chg >= CRED_UNDER_BP,
            "eq_hit": equity_hit}
-    if faults:
-        out["state"] = "INSTRUMENT-FAULT"
+    if equity_hit and out["cr"]:
+        out["state"] = "FIRED"          # WQ-834 A: a fire on an OBSERVED name stands, even if another name is missing
+    elif faults:
+        out["state"] = "INSTRUMENT-FAULT"   # a missing name turns NOT FIRED into UNGRADEABLE, never the reverse
     else:
-        out["state"] = "FIRED" if (equity_hit and out["cr"]) else "NOT FIRED"
+        out["state"] = "NOT FIRED"
     return out
 
 
@@ -460,6 +464,22 @@ def selftest():
     check("one name -16% with HY +5bp same session → FIRED", grade_l4(hy_fire, eq_fire)["state"], "FIRED")
     check("HY +4bp (under the ≥5 line) → NOT FIRED", grade_l4({**hy_fire, "2026-09-25": 277.0}, eq_fire)["state"], "NOT FIRED")
     check("exactly -15.00% is <= -15 → FIRED", grade_l4(hy_fire, {**eq_fire, "CRWV": {**px, "2026-09-25": 90.0 * 0.85}})["state"], "FIRED")
+    # WQ-834 A (Will 2026-12-05): a fire on an observed name stands; a missing name only turns NOT FIRED into UNGRADEABLE
+    halt = {d: v for d, v in px.items() if d != "2026-09-25"}          # IREN halted: no bar on the session
+    r = grade_l4(hy_fire, {**eq_fire, "IREN": halt})
+    check("WQ-834 A1: IREN missing, CRWV -16%, HY +5 → FIRED, the fault still listed",
+          (r["state"], any("IREN" in f for f in r["faults"])), ("FIRED", True))
+    r = grade_l4(hy_fire, {**{t: dict(px) for t in TICK}, "IREN": halt})
+    check("WQ-834 A2: IREN missing, observed -10%, HY +5 → INSTRUMENT-FAULT, never NOT FIRED", r["state"], "INSTRUMENT-FAULT")
+    r = grade_l4({**hy_fire, "2026-09-25": 277.0}, {**eq_fire, "IREN": halt})
+    check("WQ-834 A3: IREN missing, CRWV -16% but HY +4 → INSTRUMENT-FAULT (literal letter, not widened)",
+          r["state"], "INSTRUMENT-FAULT")
+    r = grade_l4({d: v for d, v in hy_fire.items() if d != "2026-09-24"}, eq_fire)
+    check("WQ-834 A4: HY prev-session obs missing, CRWV -16% → INSTRUMENT-FAULT (HY faults are outside the ruling)",
+          r["state"], "INSTRUMENT-FAULT")
+    r = grade_l4(hy_fire, {t: c for t, c in eq_fire.items() if t != "NBIS"})
+    check("WQ-834 A5: NBIS no series at all, CRWV -16%, HY +5 → FIRED", (r["state"], any("NBIS" in f for f in r["faults"])),
+          ("FIRED", True))
     # November4 bounded repair: exact equity and credit boundaries together.
     for close, expected in ((2.03, "FIRED"), (2.04, "FIRED"), (2.05, "NOT FIRED"),
                             (2.040000000001, "NOT FIRED")):
@@ -614,6 +634,8 @@ def since_block(since, eq, fetch_faults, today=None):
             l1 = f"{s1['state']}: {s1['why']}"
         if s4["state"] in ("FIRED", "NOT FIRED"):
             l4 = f"{s4['state']} (HY {s4['hy_chg']:+d} vs {s4['hprev']}; worst {s4['worst'][0]} {s4['worst'][1]:+.2f}%)"
+            if s4.get("faults"):   # WQ-834 A: a fire on an observed name stands; name what was not observed
+                l4 += f" [unobserved: {'; '.join(s4['faults'])}]"
         else:
             l4 = f"{s4['state']}: {'; '.join(s4['faults'])}"
         print(f"      {d}: L1 {l1} · L4 {l4}")
@@ -675,7 +697,14 @@ def main():
     if "hy_chg" in g4:
         print(f"      HY OAS session change {g4['hy_chg']:+.0f}bp [obs {g4['last']} vs {g4['hprev']}, prev NYSE session] "
               f"-> credit underperforming? {'YES' if g4['cr'] else 'NO'}")
-    if faults:
+    if g4["state"] == "FIRED" and not fetch_faults:
+        # WQ-834 A (Will 2026-12-05): a fire on an observed name stands; a missing name is named, not grading.
+        w = g4["worst"]
+        print(f"      worst name: {w[0]} {w[1]:+.2f}%  -> <=-15%? YES")
+        if g4["faults"]:
+            print(f"      unobserved: {'; '.join(g4['faults'])} (a fire on an observed name stands, WQ-834 A)")
+        print(f"      => L4 🔴 FIRED   (conjunctive)")
+    elif faults:
         # ⛔ NEVER report NOT FIRED off an unmeasured leg — that is the dead-quiet failure.
         print(f"      => L4 🔴 INSTRUMENT-FAULT — {'; '.join(faults)}")
         print(f"         NOT graded. An unmeasured leg is UNMEASURED, never NOT FIRED.")

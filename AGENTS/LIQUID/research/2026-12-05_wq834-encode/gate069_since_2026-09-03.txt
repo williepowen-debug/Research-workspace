@@ -1,0 +1,90 @@
+================================================================================================
+  GATE-LIQ-069 — L1 / L4 graded here · L2 → scripts/crwv_cds_grade.py · L3 NO_INSTRUMENT · L5 secondary-sourced
+  ADOPTED letter (WQ-114, 9/1): 'CCC flat' = |5-sess CCC delta| <= 15bp · 'credit underperforming' = HY OAS +5bp or more on the session
+================================================================================================
+
+  L1  BB>220 while CCC flat
+      BB 204bps [obs 2026-12-03] -> BB>220? NO   (+16bp to the line)
+      CCC 1350bps, 5-sess change -67bp (vs 2026-11-25, CCC's own obs) -> flat? NO
+      => L1 🟢 NOT FIRED   (conjunctive; BB is the binding half)
+
+  L4  cohort equity -15%/session with credit underperforming (ANY ONE name, WQ-170)
+      CRWV        54.62  +4.82%   [session 2026-12-03 vs 2026-12-02, raw close]
+      IREN        16.30  +0.25%   [session 2026-12-03 vs 2026-12-02, raw close]
+      APLD        16.17  +3.06%   [session 2026-12-03 vs 2026-12-02, raw close]
+      NBIS       114.85  +12.25%   [session 2026-12-03 vs 2026-12-02, raw close]
+      ⏳ equity sessions after the latest HY obs ['2026-12-04']: UNGRADEABLE-PENDING-PUBLICATION (not graded)
+      HY OAS session change +0bp [obs 2026-12-03 vs 2026-12-02, prev NYSE session] -> credit underperforming? NO
+      worst name: IREN +0.25%  -> <=-15%? NO
+      => L4 🟢 NOT FIRED   (conjunctive)
+
+  EVERY SESSION after 2026-09-03 through 2026-12-04 (KB-LIQ-164; NYSE and bond-market calendar; FIRST-PUBLISHED FRED cells, output_type=4, observations from 2026-07-20; each session graded on the series truncated at that date)
+      2026-09-04: L1 NOT FIRED (BB 155, CCC 5-sess +28 vs 2026-08-28) · L4 NOT FIRED (HY +3 vs 2026-09-03; worst APLD +1.78%)
+      2026-09-08: L1 NOT FIRED (BB 155, CCC 5-sess +14 vs 2026-08-31) · L4 NOT FIRED (HY -1 vs 2026-09-04; worst IREN +5.04%)
+      2026-09-09: L1 NOT FIRED (BB 158, CCC 5-sess +15 vs 2026-09-01) · L4 NOT FIRED (HY +4 vs 2026-09-08; worst CRWV -4.90%)
+      2026-09-10: L1 NOT FIRED (BB 155, CCC 5-sess +17 vs 2026-09-02) · L4 NOT FIRED (HY -1 vs 2026-09-09; worst CRWV -6.13%)
+      2026-09-11: L1 NOT FIRED (BB 150, CCC 5-sess +25 vs 2026-09-03) · L4 NOT FIRED (HY -5 vs 2026-09-10; worst NBIS -1.56%)
+      2026-09-14: L1 NOT FIRED (BB 156, CCC 5-sess +27 vs 2026-09-04) · L4 NOT FIRED (HY +6 vs 2026-09-11; worst APLD -6.96%)
+      2026-09-15: L1 NOT FIRED (BB 161, CCC 5-sess +29 vs 2026-09-08) · L4 NOT FIRED (HY +5 vs 2026-09-14; worst APLD -4.72%)
+      2026-09-16: L1 NOT FIRED (BB 155, CCC 5-sess +12 vs 2026-09-09) · L4 NOT FIRED (HY -6 vs 2026-09-15; worst NBIS +0.96%)
+      2026-09-17: L1 NOT FIRED (BB 156, CCC 5-sess +6 vs 2026-09-10) · L4 NOT FIRED (HY +0 vs 2026-09-16; worst CRWV -4.16%)
+      2026-09-18: L1 NOT FIRED (BB 155, CCC 5-sess +7 vs 2026-09-11) · L4 NOT FIRED (HY -2 vs 2026-09-17; worst CRWV +1.85%)
+      2026-09-21: L1 NOT FIRED (BB 153, CCC 5-sess -4 vs 2026-09-14) · L4 NOT FIRED (HY -2 vs 2026-09-18; worst APLD +0.25%)
+      2026-09-22: L1 NOT FIRED (BB 156, CCC 5-sess -10 vs 2026-09-15) · L4 NOT FIRED (HY +2 vs 2026-09-21; worst APLD +1.24%)
+      2026-09-23: L1 NOT FIRED (BB 159, CCC 5-sess +17 vs 2026-09-16) · L4 NOT FIRED (HY +5 vs 2026-09-22; worst APLD -4.59%)
+      2026-09-24: L1 NOT FIRED (BB 164, CCC 5-sess +36 vs 2026-09-17) · L4 NOT FIRED (HY +7 vs 2026-09-23; worst IREN -1.91%)
+      2026-09-25: L1 NOT FIRED (BB 176, CCC 5-sess +45 vs 2026-09-18) · L4 NOT FIRED (HY +13 vs 2026-09-24; worst IREN -4.39%)
+      2026-09-28: L1 NOT FIRED (BB 183, CCC 5-sess +69 vs 2026-09-21) · L4 NOT FIRED (HY +9 vs 2026-09-25; worst APLD -6.55%)
+      2026-09-29: L1 NOT FIRED (BB 189, CCC 5-sess +82 vs 2026-09-22) · L4 NOT FIRED (HY +6 vs 2026-09-28; worst IREN -0.81%)
+      2026-09-30: L1 NOT FIRED (BB 194, CCC 5-sess +86 vs 2026-09-23) · L4 NOT FIRED (HY +4 vs 2026-09-29; worst APLD -4.09%)
+      2026-10-01: L1 NOT FIRED (BB 204, CCC 5-sess +103 vs 2026-09-24) · L4 NOT FIRED (HY +12 vs 2026-09-30; worst NBIS -1.53%)
+      2026-10-02: L1 NOT FIRED (BB 191, CCC 5-sess +74 vs 2026-09-25) · L4 NOT FIRED (HY -14 vs 2026-10-01; worst CRWV +1.19%)
+      2026-10-05: L1 NOT FIRED (BB 193, CCC 5-sess +65 vs 2026-09-28) · L4 NOT FIRED (HY +2 vs 2026-10-02; worst NBIS -4.22%)
+      2026-10-06: L1 NOT FIRED (BB 185, CCC 5-sess +57 vs 2026-09-29) · L4 NOT FIRED (HY -9 vs 2026-10-05; worst IREN +1.98%)
+      2026-10-07: L1 NOT FIRED (BB 189, CCC 5-sess +50 vs 2026-09-30) · L4 NOT FIRED (HY +6 vs 2026-10-06; worst IREN -6.27%)
+      2026-10-08: L1 NOT FIRED (BB 194, CCC 5-sess +37 vs 2026-10-01) · L4 NOT FIRED (HY +6 vs 2026-10-07; worst CRWV -7.77%)
+      2026-10-09: L1 NOT FIRED (BB 188, CCC 5-sess +51 vs 2026-10-02) · L4 NOT FIRED (HY -4 vs 2026-10-08; worst IREN -1.46%)
+      2026-10-12: L1 UNGRADEABLE: 2026-10-12 is a bond-market closure: ICE does not price, no BB/CCC cell · L4 UNGRADEABLE: 2026-10-12 is a bond-market closure: ICE does not price, so no HY session change exists
+      2026-10-13: L1 NOT FIRED (BB 191, CCC 5-sess +56 vs 2026-10-05) · L4 INSTRUMENT-FAULT: bond market closed on 2026-10-12 (NYSE session): HY has no observation for it, so a 2026-10-13 HY change would span two equity sessions
+      2026-10-14: L1 NOT FIRED (BB 199, CCC 5-sess +68 vs 2026-10-06) · L4 FIRED (HY +9 vs 2026-10-13; worst CRWV -15.46%)
+      2026-10-15: L1 NOT FIRED (BB 197, CCC 5-sess +49 vs 2026-10-07) · L4 NOT FIRED (HY -2 vs 2026-10-14; worst IREN -0.56%)
+      2026-10-16: L1 NOT FIRED (BB 203, CCC 5-sess +45 vs 2026-10-08) · L4 NOT FIRED (HY +8 vs 2026-10-15; worst NBIS -12.18%)
+      2026-10-19: L1 NOT FIRED (BB 200, CCC 5-sess +57 vs 2026-10-09) · L4 NOT FIRED (HY -2 vs 2026-10-16; worst CRWV -0.44%)
+      2026-10-20: L1 NOT FIRED (BB 202, CCC 5-sess +60 vs 2026-10-13) · L4 NOT FIRED (HY +4 vs 2026-10-19; worst IREN -4.00%)
+      2026-10-21: L1 NOT FIRED (BB 198, CCC 5-sess +25 vs 2026-10-14) · L4 NOT FIRED (HY -6 vs 2026-10-20; worst CRWV -0.50%)
+      2026-10-22: L1 NOT FIRED (BB 210, CCC 5-sess +62 vs 2026-10-15) · L4 NOT FIRED (HY +13 vs 2026-10-21; worst CRWV -10.06%)
+      2026-10-23: L1 NOT FIRED (BB 206, CCC 5-sess +59 vs 2026-10-16) · L4 NOT FIRED (HY -2 vs 2026-10-22; worst APLD -4.40%)
+      2026-10-26: L1 NOT FIRED (BB 198, CCC 5-sess +35 vs 2026-10-19) · L4 NOT FIRED (HY -8 vs 2026-10-23; worst NBIS -3.45%)
+      2026-10-27: L1 NOT FIRED (BB 187, CCC 5-sess -6 vs 2026-10-20) · L4 NOT FIRED (HY -12 vs 2026-10-26; worst IREN +7.90%)
+      2026-10-28: L1 NOT FIRED (BB 184, CCC 5-sess +0 vs 2026-10-21) · L4 NOT FIRED (HY -4 vs 2026-10-27; worst APLD +4.51%)
+      2026-10-29: L1 NOT FIRED (BB 194, CCC 5-sess -15 vs 2026-10-22) · L4 NOT FIRED (HY +12 vs 2026-10-28; worst IREN -8.98%)
+      2026-10-30: L1 NOT FIRED (BB 209, CCC 5-sess -29 vs 2026-10-23) · L4 NOT FIRED (HY +18 vs 2026-10-29; worst NBIS -10.38%)
+      2026-11-02: L1 NOT FIRED (BB 206, CCC 5-sess -26 vs 2026-10-26) · L4 NOT FIRED (HY -1 vs 2026-10-30; worst APLD -8.95%)
+      2026-11-03: L1 NOT FIRED (BB 203, CCC 5-sess -5 vs 2026-10-27) · L4 NOT FIRED (HY -3 vs 2026-11-02; worst CRWV +7.16%)
+      2026-11-04: L1 NOT FIRED (BB 199, CCC 5-sess -10 vs 2026-10-28) · L4 NOT FIRED (HY -8 vs 2026-11-03; worst IREN -11.24%)
+      2026-11-05: L1 NOT FIRED (BB 213, CCC 5-sess -5 vs 2026-10-29) · L4 FIRED (HY +16 vs 2026-11-04; worst IREN -16.95%)
+      2026-11-06: L1 NOT FIRED (BB 208, CCC 5-sess -10 vs 2026-10-30) · L4 NOT FIRED (HY -6 vs 2026-11-05; worst CRWV +6.28%)
+      2026-11-09: L1 NOT FIRED (BB 200, CCC 5-sess -8 vs 2026-11-02) · L4 NOT FIRED (HY -8 vs 2026-11-06; worst IREN -1.06%)
+      2026-11-10: L1 NOT FIRED (BB 193, CCC 5-sess +15 vs 2026-11-03) · L4 NOT FIRED (HY -4 vs 2026-11-09; worst IREN -7.85%)
+      2026-11-11: L1 UNGRADEABLE: 2026-11-11 is a bond-market closure: ICE does not price, no BB/CCC cell · L4 UNGRADEABLE: 2026-11-11 is a bond-market closure: ICE does not price, so no HY session change exists
+      2026-11-12: L1 NOT FIRED (BB 183, CCC 5-sess +17 vs 2026-11-04) · L4 INSTRUMENT-FAULT: bond market closed on 2026-11-11 (NYSE session): HY has no observation for it, so a 2026-11-12 HY change would span two equity sessions
+      2026-11-13: L1 NOT FIRED (BB 186, CCC 5-sess -4 vs 2026-11-05) · L4 NOT FIRED (HY +3 vs 2026-11-12; worst NBIS -9.92%)
+      2026-11-16: L1 NOT FIRED (BB 196, CCC 5-sess -7 vs 2026-11-06) · L4 NOT FIRED (HY +11 vs 2026-11-13; worst IREN -9.80%)
+      2026-11-17: L1 NOT FIRED (BB 204, CCC 5-sess +18 vs 2026-11-09) · L4 NOT FIRED (HY +9 vs 2026-11-16; worst IREN -3.57%)
+      2026-11-18: L1 NOT FIRED (BB 205, CCC 5-sess +22 vs 2026-11-10) · L4 NOT FIRED (HY +4 vs 2026-11-17; worst CRWV -4.13%)
+      2026-11-19: L1 NOT FIRED (BB 210, CCC 5-sess +47 vs 2026-11-12) · L4 NOT FIRED (HY +5 vs 2026-11-18; worst NBIS -9.39%)
+      2026-11-20: L1 NOT FIRED (BB 229, CCC 5-sess +86 vs 2026-11-13) · L4 FIRED (HY +24 vs 2026-11-19; worst IREN -17.97%)
+      2026-11-23: L1 NOT FIRED (BB 219, CCC 5-sess +77 vs 2026-11-16) · L4 NOT FIRED (HY -13 vs 2026-11-20; worst APLD +20.28%)
+      2026-11-24: L1 NOT FIRED (BB 225, CCC 5-sess +76 vs 2026-11-17) · L4 NOT FIRED (HY +9 vs 2026-11-23; worst CRWV -11.85%)
+      2026-11-25: L1 NOT FIRED (BB 228, CCC 5-sess +64 vs 2026-11-18) · L4 NOT FIRED (HY +5 vs 2026-11-24; worst NBIS -2.66%)
+      2026-11-27: L1 NOT FIRED (BB 219, CCC 5-sess +48 vs 2026-11-19) · L4 NOT FIRED (HY -9 vs 2026-11-25; worst CRWV +3.71%)
+      2026-11-30: L1 NOT FIRED (BB 213, CCC 5-sess -31 vs 2026-11-20) · L4 NOT FIRED (HY -8 vs 2026-11-27; worst NBIS +6.56%)
+      2026-12-01: L1 NOT FIRED (BB 206, CCC 5-sess -34 vs 2026-11-23) · L4 NOT FIRED (HY -9 vs 2026-11-30; worst IREN +5.98%)
+      2026-12-02: L1 NOT FIRED (BB 204, CCC 5-sess -59 vs 2026-11-24) · L4 NOT FIRED (HY -3 vs 2026-12-01; worst NBIS -1.27%)
+      2026-12-03: L1 NOT FIRED (BB 204, CCC 5-sess -67 vs 2026-11-25) · L4 NOT FIRED (HY +0 vs 2026-12-02; worst IREN +0.25%)
+      2026-12-04: L1 UNGRADEABLE-PENDING-PUBLICATION: BB/CCC cell for 2026-12-04 not yet published · L4 UNGRADEABLE-PENDING-PUBLICATION: HY cell for 2026-12-04 not yet published
+
+  ↪ L2 CoreWeave 5Y CDS  — graded by scripts/crwv_cds_grade.py (DTCC PPD converted quotes; FIRED 9/26)
+  ⛔ L3 AI-infra new-issue concessions — NO_INSTRUMENT (dealer/terminal primary)
+  ⚠️  L5 ORCL fallen-angel ladder — SECONDARY-SOURCED (≥2 independent outlets); primary re-verification NO_INSTRUMENT (L345, 9/29)
+================================================================================================

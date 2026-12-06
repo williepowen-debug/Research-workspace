@@ -39,3 +39,11 @@ Moved verbatim from `AGENTS/LIQUID/STATUS.md`; crc32 of each block as UTF-8 (`PR
 - NEXUS_BRIEF refold if the 12/07 reads change a figure it carries (not refolded 12/04).
 - CoreWeave loan: NO watch (Will 12/03). Grade a closing 8-K only if it arrives through normal intake.
 *Prior NEXT SESSION block rotated verbatim (crc32 5ab441cf).*
+
+## Header line as of 12/05 21:47 ET (crc32 a9531d4d)
+
+**Last Updated:** 2026-12-05 21:47 ET (LIQUID, PROME prome-ba Saturday catch-up wake; D:L1441, L1434, L825; desktop, Claude Code / Opus 5.5). **CoreWeave 5Y re-widened on 12/04: latest executed by 16:00 ET 1,211 clean / 1,259 dirty (15:06 ET, $2M, unflagged), day high 1,251 clean (10:30 ET), from 1,080 [12/03]; PROVISIONAL. Card trigger NOT FIRED at the 12/04 close on leg (a) (red, $47.94; TERRY §8l). No loan pricing primary: EDGAR shows no CoreWeave 8-K since 11/25 (read 21:41 ET 12/05); WQ-831 C: no entry until one.** Gates: 069 no new leg (12/03 cell; 12/04 L4 cannot fire, worst close −12.23%), 076 1 of 3 (W1 as-of 12/01 NOT MET), 079 NOT ARMED (+12 bp [12/03]; 12/04 SOFR posts 12/07). Inbox 0 (9 drained 12/05). Last real data refresh: 2026-12-05 (DTCC 11/30 to 12/05 files 21:40 ET; FRED first-published 12/03 cells, CFTC, NY Fed API 21:41 to 21:42 ET). **Read: the credit index stayed flat through a 10% to 12% AI-equity fall (HYG +0.03% [12/04 close]) while CoreWeave's own swap widened 131 bp; funding calm (facility $0.001B 12/04); no freeze.** Detail → `research/2026-12-05_saturday-catch-up/NOTE.md`. Prior header rotated verbatim (crc32 ec27c740).
+
+## §3 'with PROME (12/02)' row as of 12/05 (crc32 b490b159)
+
+| **with PROME (12/02)** | DAEDALUS sweep 4: three wording fixes encoded; four items NOT edited sit with PROME. Reply `AGENTS/DAEDALUS/inbox/2026-12-02_from-LIQUID_gate-basis-sweep-4-replies.md`; detail rotated verbatim (crc32 2267011a). | PROME (Will where an operator moves) |

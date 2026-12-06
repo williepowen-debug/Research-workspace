@@ -2,14 +2,21 @@
 
 ## Session Notes
 
-### CURRENT SESSION — 2026-12-05 (Sat), PROME prome-ba Saturday catch-up wake 21:39 ET (D:L1441, L1434, L825; brief `PROME/reports/2026-12-05_saturday-catch-up/BRIEF.md`), desktop, Claude Code / Opus 5.5
+### CURRENT SESSION — 2026-12-05 (Sat) 23:39 ET, liquid-e705, PROME ruling-encode wave (session 6b63fab7; brief `PROME/reports/2026-12-05_rulings-encode/BRIEF.md`; D:L1485), laptop, Claude Code / Opus 5.5
+
+- **Context:** spawned from `PROME/`; four boot files read explicitly with the bounded reader (root 4 pages, AGENTS 1, USER 3, charter 4). No pull, no push (brief). Inbox 3 + 0 → 0 + 0.
+- **Delivered:** WQ-834 A encoded, four readings (REKILL holiday carry; 079 leg 3b ties inclusive; 076 W2 date, window, reset calendar; 069 L4 observed-name fire stands) → `research/2026-12-05_wq834-encode/NOTE.md`. `gate069_legs.py` aligned to L4 (IMPLEMENTED + TESTED, no independent read). History 9/04 to 12/04: no session had a missing name.
+- **Lesson:** I first wrote "no past grade changes" into STATUS before checking; the `--since` run then supported it. Check, then write.
+- **Open:** independent read of the `grade_l4` change (PROME to arrange); PROME mirrors GATES.tsv.
+
+### PRIOR SESSION — 2026-12-05 (Sat), PROME prome-ba Saturday catch-up wake 21:39 ET (D:L1441, L1434, L825; brief `PROME/reports/2026-12-05_saturday-catch-up/BRIEF.md`), desktop, Claude Code / Opus 5.5
 
 - **Context:** spawned from `PROME/`; four boot files read explicitly with the bounded reader (root 4 pages, AGENTS 1, USER 3, charter 4; brief 2). No pull, no push (brief). Inbox 3 + 6 → 0 + 0.
 - **Delivered:** DTCC 12/04 file: CoreWeave 5Y re-widened to 1,211 clean latest by 16:00 ET (high 1,251) from 1,080; card NOT FIRED (red close, TERRY); packet to TERRY. No CoreWeave 8-K at EDGAR (21:41 ET). 069 12/03 cell no leg; 076 W1 as-of 12/01 NOT MET (1 of 3); 079 NOT ARMED. WQ-757 A answer in the PROME memo.
 - **Lesson:** my unscored 25% view of a 12/04 print at or above 1,200 clean was wrong-way (five prints). I leaned on the tightening into the loan's commitment date and under-weighted the equity tape that morning (cohort −9% to −13% at 10:05 ET), which was already in hand.
 - **Open:** the 12/07 DTCC file; the 12/04 ICE cell (069 L1/L4, payrolls view); SOFR from 12/04 (posts 12/07).
 
-### PRIOR SESSION — 2026-12-04, PROME prome-8d wake 09:56 ET (D:L1372, L1434, L1437, L1257; position-facing), closed on PROME's closeout ask 10:12 ET (desktop, Claude Code / Opus 5.5)
+### EARLIER SESSION — 2026-12-04, PROME prome-8d wake 09:56 ET (D:L1372, L1434, L1437, L1257; position-facing), closed on PROME's closeout ask 10:12 ET (desktop, Claude Code / Opus 5.5)
 
 - **Context:** spawned from `PROME/`, so all four boot files read explicitly (root 4 pages, AGENTS 1, USER 3, charter 4). No pull (other desks dirty; branch ahead, not behind). Inbox 1 + 1 at start, 7 drained in all (five WALTER cards arrived mid-session).
 - **Delivered:** CoreWeave leg (b) 12/03 NOT MET (5Y high before 16:00 ET 1,140 clean, latest 1,080); the 11/30 09:59 ET print stands through the 12/03 file (WQ-784 A exit not triggered). 069 no new leg (12/01, 12/02); 076 1 of 3 (W2 as-of 11/25 NOT MET); 079 NOT ARMED (+12 bp [12/03]). No facility draw of $5B or more; discount window $9.125B. Baa +2 bp over 20 observations, not +20, beside KRE −9.6%. Freeze test GRADED NO FREEZE. The 2/17/2026 facility use answered ($30.5B, Treasury $18.5B, a settlement date; my record misdated it). Commits 0ec0842533, 32662c9408 (TERRY), 4ef2a87230 (PROME). → `research/2026-12-04_friday-wake/NOTE.md`.
@@ -105,7 +112,7 @@
 
 **STATUS §3 is the list.** In order, at the next wake (Mon 12/07 evening or Tue 12/08):
 - The DTCC 12/07 file, read once: CoreWeave 5Y latest by 16:00 ET for a 12/07 close (TERRY grades; a trigger needs a green close at or above $48.00 the same session); any late 12/04 print or cancel. Every date PROVISIONAL.
-- GATE-LIQ-069 on the 12/04 ICE cell (L4 cannot fire on the equity half; L1 BB >220 with CCC flat); RED decoupling test on each BB cell.
+- GATE-LIQ-069 on the 12/04 ICE cell (L4 cannot fire on the equity half; L1 BB >220 with CCC flat); RED decoupling test on each BB cell. Read the 12/04 HY cell against RED ML-RED-354: HY +10 bp or more with BB leading breaks the one-name reading.
 - GATE-LIQ-076 W2 as-of 12/02 (Thu 12/10), W1 as-of 12/08 (Fri 12/11). A second leg by 12/14 owes ONE write-up.
 - SOFR from 12/04 against GATE-LIQ-079 (review 12/16, after the 12/15 settlement); facility draws; H.4.1 Thu 12/10; FOMC 12/09.
 - The payrolls forward view of 12/03 is graded on the 12/04 ICE cell (publishes about 12/07).
