@@ -49,7 +49,7 @@ A first operation of April's size (~¥11.7T ≈ $73B at 160) can be paid from de
 
 ## Inbox, grades, armed rows
 
-- **Inbox census:** before (21:41 ET by PROME) top-level 4 · WALTER 8 = 12; after my drain 0 · 0 (4c0910e5e5). Then **one new packet arrived mid-session**: `AGENTS/SAM/inbox/2026-12-05_from-BOND_custody-baseline-for-the-day-tokyo-acts.md` (BOND 21:50 ET). Read and integrated (page above), but it is **untracked — BOND has not committed it**, so SAM cannot `git mv` it; it stays in the inbox for SAM's next session to file once BOND commits. SAM's `closeout_check.py` fails only on this file (G: untracked path under AGENTS/SAM/).
+- **Inbox census:** before (21:41 ET by PROME) top-level 4 · WALTER 8 = 12; after my drain 0 · 0 (4c0910e5e5). Then **one new packet arrived mid-session**: `AGENTS/SAM/inbox/2026-12-05_from-BOND_custody-baseline-for-the-day-tokyo-acts.md` (BOND 21:50 ET). Read and integrated (page above, 2783f0b716); BOND committed it at 5861b18aec, so SAM filed it to processed in the next commit. **Final census: 0 · 0.**
 - **WALTER cards:** 8 logged in `board_log.tsv` (2 acted: 043, 004; 5 noted; 1 info-only); yen combo members in KB-SAM-265, JGB supply in KB-SAM-266.
 - **Grades:** 12/3 and 12/4 sessions vs 160 (both CLOSE above). No prediction graded: none due; SAM-43 (12/18 statement) and SAM-33 (12/31) PENDING.
 - **Armed through ~12/14:** ~12/7 JST reserves · 12/8 30Y auction + GDP 2nd prelim (row 1400) · 12/9 FOMC, SAM-33 ops · 12/11 CFTC as-of 12/8 · 12/12 Diet end · 12/14 Tankan. Then 12/18 BOJ + SAM-43 + 160 row closeout (row 1378).
@@ -69,7 +69,7 @@ SAM-33 op audit at the BOJ record for 12/3–12/4 (no 25Y+ op was scheduled; fil
 STATUS: ✅ DONE
 CHANGED: AGENTS/SAM/{STATUS,STATUS_ARCHIVE,MEMORY,NEXUS_BRIEF,NEXUS_BRIEF_ARCHIVE,board_log}.md/tsv, docket/CALENDAR.md+CATALYSTS.tsv, thesis/timeline/TIMELINE.md, thesis/CHANGELOG.md, workbook/*.tsv (boot), workbook/boj_ois_reviews/2026-12-04T1515-JST.json, research/outputs/2026-12-05_catchup/READ.md, 2026-12-02_evening/{WHY_HIKES_DID_NOT_LIFT_YEN,DAY_TOKYO_ACTS}.md; TERRY inbox ×2; this memo
 RESULT: CATO RC05-2 corrected (two of three rises pre-priced; 12/18 view unchanged; TERRY told). USD/JPY closed above 160 four sessions running (12/4 160.706); US readout endorses nothing; CFTC net long cut to +90,615; Totan Dec 94; paths re-marked op-before-12/18 ~15% (unscored). Inbox 12 → 0; day-Tokyo-acts page complete.
-GAPS: BOND's 21:50 packet untracked (BOND's to commit) so not filed; SAM-33 12/3–12/4 not audited at the record; CFTC TFF and Katayama full text not read; oil-in-yen proxy not started.
+GAPS: SAM-33 12/3–12/4 not audited at the record; CFTC TFF and Katayama full text not read; oil-in-yen proxy not started.
 WILL_NEEDS: None.
 FOLLOW-UP: SAM wake 12/8 (row 1400): 30Y auction grade, reserves, sessions vs 160, Totan review, oil proxy; TERRY's RC05-2 half (row 1466); DOCKET pointer for the funding question is 1183, not 1302.
 ```
