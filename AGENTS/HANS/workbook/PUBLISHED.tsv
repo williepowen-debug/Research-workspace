@@ -1,4 +1,4 @@
-# Status: LIVE. Last real data refresh: 2026-12-01 (content-derived — newest asof cell in this file). Two-clock header per PAT-044; scripts/ledger_staleness.py reads THIS line first, never mtime.
+# Status: LIVE. Last real data refresh: 2026-12-04 (content-derived — newest asof cell in this file). Two-clock header per PAT-044; scripts/ledger_staleness.py reads THIS line first, never mtime.
 # HANS PUBLISHED.tsv — the numbers THIS desk publishes that other desks consume. Read by scripts/consumer_check.py --agent HANS --from-ledger.
 # CREATED 2026-09-05. Until today this desk had NO published-figure ledger, so every consumer_check run needed the superseded value passed by hand — which means a figure I retired and forgot was structurally un-checkable. Append-only; NEVER edit or delete a prior row (the superseded values ARE the instrument).
 # `vectors` (added 2026-09-05) declares which VX row is the METRIC SURFACE for each metric. It exists because doc_audit.py C2 matched on the BARE VALUE and flagged VX-HANS-4.08 (UK CPI 2.9%) against EA_FLASH_HICP_YOY_PCT 2.9% — two different series, same digits. An unqualified identifier is a defect waiting for a reader [[finding_unqualified_identifier_is_a_defect_waiting_for_a_reader]]. An EMPTY vectors cell means 'no VX surface declared' and C2 skips the row rather than guessing.
@@ -234,3 +234,18 @@ GERMAN_MFG_PMI	55.1	2026-12-01	CURRENT - Nov FINAL (flash 55.0), S&P via TE, pub
 EA_HICP_FLASH_PRINT_YOY_PCT	3.7	2026-12-01	CURRENT FLASH PRINT - Eurostat Nov flash 2-01122026-ap (PRIMARY, published Tue 12/01). A FLASH-PRINT series, started 12/02 on purpose and mapped to no vector: the FINAL-basis series continues under EA_FLASH_HICP_YOY_PCT (legacy misnomer) at the Nov FINAL 12/17; appending a flash there would retire the correct FINAL 4.0 in VX-HANS-4.10.	
 EA_CORE_HICP_FLASH_PRINT_YOY_PCT	2.4	2026-12-01	CURRENT FLASH PRINT - Eurostat Nov flash core 2.4e (2-01122026-ap, PRIMARY). Mapped to no vector on purpose: EA_CORE_HICP_YOY_PCT (FINAL basis, T-16, VX-HANS-4.11) stays 2.6 until the Nov FINAL 12/17. Predecessor flash: Oct 2.5e (2-04112026-ap).	
 GERMAN_10Y_BUND_PCT	3.3276	2026-12-01	CURRENT - TE GDBR10 quote dated 12/01, read ~00:45 ET 12/02 (registered T-05 basis), +7bp; published to TERRY 12/02. Supersedes 3.2575 [11/30].	VX-HANS-3.05
+GERMAN_10Y_BUND_PCT	3.2248	2026-12-04	CURRENT - TE GDBR10 last quote Fri 12/04, read 12/05 hans-1205 (registered T-05 basis). Supersedes 3.3276 [12/01].	VX-HANS-3.05
+UK_10Y_GILT_PCT	5.1774	2026-12-04	CURRENT - TE GUKG10 last quote Fri 12/04, read 12/05. Supersedes 5.1784 [11/27].	VX-HANS-3.06
+UK_30Y_GILT_PCT	5.6216	2026-12-04	CURRENT - TE GUKG30 last quote Fri 12/04, read 12/05. Supersedes 5.654 [11/27].	VX-HANS-3.08
+ITALY_10Y_BTP_PCT	4.2362	2026-12-04	CURRENT - TE GBTPGR10 last quote Fri 12/04, read 12/05. Supersedes 4.3227 [11/27].	VX-HANS-3.09
+ITALY_GERMANY_10Y_SPREAD_BP	101.1	2026-12-04	CURRENT - TE-derived 4.2362 - 3.2248 [12/04]. Supersedes 105.4 [11/27].	VX-HANS-3.01
+FRANCE_GERMANY_10Y_SPREAD_BP	132.8	2026-12-04	CURRENT - ideal-investisseur daily row 12/04 (governing T-10 basis). Supersedes 139.1 [11/30].	VX-HANS-3.02
+FRANCE_10Y_OAT_PCT	4.57	2026-12-04	CURRENT - ideal-investisseur OAT leg 12/04. Supersedes 4.65 [11/30].	VX-HANS-3.07
+EURUSD	1.0813	2026-12-04	CURRENT - Yahoo EURUSD=X daily bar Fri 12/04. Supersedes 1.0972 [11/27].	VX-HANS-2.01
+TTF_FRONT_MONTH_EUR_MWH	80.20	2026-12-04	CURRENT - TTFF27.NYM Yahoo daily bar Fri 12/04 (vendor last trade, not an ICE settle). Supersedes 85.31 [11/30 intraday].	VX-HANS-8.01
+EU_STORAGE_GAP_TO_5YR_NORM_PP	-19.47	2026-12-04	CURRENT - GIE AGSI+ gas day 12/04, mean norm 81.36. Supersedes -18.67 [gas day 11/27].	VX-HANS-8.07
+EU_STORAGE_FILL_PCT	61.89	2026-12-04	CURRENT - GIE AGSI+ gas day 12/04. Supersedes 72.00 [11/11] in this ledger (STATUS carried 64.49 [gas day 11/30]).	VX-HANS-8.02
+GERMAN_SERVICES_PMI	55.1	2026-12-03	CURRENT - Nov FINAL (flash 54.0), S&P via TE, read 12/05. Supersedes 52.5 [Oct final].	
+GERMAN_COMPOSITE_PMI	55.9	2026-12-03	CURRENT - Nov FINAL (flash 55.0), S&P via TE, read 12/05; T-03 basis. Supersedes 53.4 [Oct final].	
+SPAIN_GERMANY_10Y_SPREAD_BP	54.5	2026-12-04	CURRENT cross-check - TE Spain 3.7695 - Bund 3.2248 [12/04]; ECB monthly Oct 65.0 governs VX-HANS-3.03. Supersedes 53.7 [11/30].	VX-HANS-3.03
+EURO_HY_OAS_BP	351	2026-12-03	CURRENT - ICE BofA via FRED BAMLHE00EHYIOAS 12/03 (US HY 348 same day). Supersedes 359 [11/27].	HANS-T-14

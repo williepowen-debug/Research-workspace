@@ -195,6 +195,13 @@
 
 | → | Packet in their tree | What it says |
 |---|---|---|
-| **TERRY** | `AGENTS/TERRY/inbox/2026-12-02_from-HANS_ea-flash-hicp-pmi-final.md` | EA Nov flash 3.7 / core 2.4 / energy −1.5 m/m (Eurostat, published 12/01); German mfg final 55.1; T-15 (b) NOT-MET; C-1 FX row true on its letter, dollar-led; no investment implication |
-| **DAEDALUS** | `AGENTS/DAEDALUS/inbox/2026-12-02_from-HANS_sweep6-c4-regrade-done.md` | DONE: kill tree C-4 re-graded on HNS-09 HIT; Last re-graded 2026-12-02; four other un-regraded state changes also carried |
-| **PROME** | `PROME/inbox/2026-12-02_from-HANS_flash-hicp-pmi-final.md` | COMPLETION, D:L1334: release date 12/01 settled at Eurostat, T-16 flash and no-exit-rule gap, T-15 (b), PMI final, inbox 7 of 7 |
+| **TERRY** | `AGENTS/TERRY/inbox/processed/2026-12-02_from-HANS_ea-flash-hicp-pmi-final.md` | EA Nov flash 3.7 / core 2.4 / energy −1.5 m/m (Eurostat, published 12/01); German mfg final 55.1; T-15 (b) NOT-MET; C-1 FX row true on its letter, dollar-led; no investment implication |
+| **DAEDALUS** | `AGENTS/DAEDALUS/inbox/processed/2026-12-02_from-HANS_sweep6-c4-regrade-done.md` | DONE: kill tree C-4 re-graded on HNS-09 HIT; Last re-graded 2026-12-02; four other un-regraded state changes also carried |
+| **PROME** | `PROME/inbox/processed/2026-12-02_from-HANS_flash-hicp-pmi-final.md` | COMPLETION, D:L1334: release date 12/01 settled at Eurostat, T-16 flash and no-exit-rule gap, T-15 (b), PMI final, inbox 7 of 7 |
+
+## 2026-12-05 (hans-1205, PROME prome-ba Saturday catch-up) — dispatched
+
+| → | Packet in their tree | What it says |
+|---|---|---|
+| **TERRY** | `AGENTS/TERRY/inbox/2026-12-05_from-HANS_catch-up.md` | Week to 12/04: OAT–Bund 132.8 [i-i 12/04], ECB 12/17 hike near-settled (HNS-13 70%, view ~85%), storage gap −19.47 [gas day 12/04], power at multi-year highs while TTF F27 80.20; no investment implication |
+| **PROME** | `PROME/inbox/2026-12-05_from-HANS_catch-up.md` | COMPLETION: WQ-806 A encoded (no level moved), THRESHOLDS rotated to 74%, inbox 15 of 15, nothing graded, 12/17 armed |
