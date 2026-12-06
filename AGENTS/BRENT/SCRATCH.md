@@ -1,4 +1,8 @@
-# BRENT SCRATCH — 2026-12-05 night (PROME wake prome-ba, D:L1446; 21:3x–21:4x EST; closeout on PROME's ask)
+# BRENT SCRATCH — 2026-12-05 night (PROME wake prome-ba, D:L1446; 21:3x–21:4x EST; closeout on PROME's ask); amended 2026-12-05 23:42 EST by the WQ-834 A encode session brent-e705 (below)
+
+## ENCODE SESSION brent-e705 (2026-12-05 23:4x EST, PROME launch, D:L1487)
+- Will RULED WQ-834 A at 23:29 ET 12/05 (verified at `PROME/WILL_QUEUE.md` § RECENTLY DONE row 834). Encoded the COT-35B Leg B no-rounding letter at `workbook/REGISTRY.tsv` row `COT-FUEL-35B` (notes, block 'LEG B ROUNDING ENCODED'); RULINGS R-2026-12-05-WQ-834. Grader unchanged (re-checked against `cot_grade.py` leg_b); no past grade re-graded. PROME mirrors `PROME/GATES.tsv`. Ruling packet logged and filed; inbox 0 both lanes.
+- Skipped, named: `boot.py` (bounded encode-only session; its probes reach the network), LESSONS read; Ghawar night 9 NOT run (its own wake, item 1).
 
 ## CHANGES SINCE LAST SESSION (12/05 11:3x EST)
 - Ghawar night 8 (UTC 12/05) posted: ELEVATED in both boxes, eighth unbroken whole-field night (longest unbroken run since 2012), second-hottest night on record.
@@ -25,7 +29,7 @@
 8. **Before Mon 12/28: ICE BZG27 last-trade check** — vendor says Wed 12/30, ICE's rule may say Thu 12/31 (one session early switch otherwise; ROLL WINDOW 12/28–1/01 printed by the tools).
 9. **Daily:** Yanbu loadings (BRT-32); Ras Tanura loading state (unverified both ways); Jazan restart; El Segundo run-state.
 10. **Audit queue (12/01 key-file audit, `research/2026-12-01_key-file-audit/`):** (a) INCIDENTS status at primary: RF-009, RF-039, RF-014, RF-013, RF-008. (b) `pending_receipts.py` reads TRADE's frozen table: point it at live rows (boot FINDING until then). (c) Three broad HY OAS REGISTRY rows are LIQUID's: propose retirement. (d) TRADE line 43 sold-VLO context. (e) CHANGELOG 11/12 and 11/18 entries out of order. (f) USO short-interest row (10/26) ungraded. (g) REGISTRY `last_verified` stale on 29 of 30 live rows. (h) 'Last real data refresh' headers for INCIDENTS and REGISTRY. (i) REFERENCE_TABLES pointers.
-11. **When PROME encodes the COT-35B Leg B wording** (DAEDALUS sweep #4): mirror the same sentence into REGISTRY row `COT-FUEL-35B`.
+11. ✅ DONE 2026-12-05 (WQ-834 A, Will ruled; BRENT encoded the Leg B sentence in REGISTRY `COT-FUEL-35B` itself; PROME mirrors GATES). Nothing left on this item.
 12. **Optional drafts, Will's call (nothing registers without Will):** (1) Path-B successor to BRT-31; (2) F-a re-specified on M1−M2 with a base-rate build; (3) BRT-07's three definitions with the reopening instrument named; (4) a proposal to PROME that fleet `fetch.py` name the Brent month the way `brent_pin.py` does (nothing depends on it now).
 13. **Carried, undated:** Kirishi 8/30 KINEF row owed on a primary; TSA from 11/13; USO observations (last real data 10/19); TANKER-LIVENESS first live check.
 
