@@ -8,6 +8,14 @@ Tracks all changes to THESIS.md and PREDICTIONS.tsv. Reverse chronological. Each
 
 ---
 
+## 2026-12-05 (late) — V5 step-down instrument re-pointed to EIA weekly on Will's ruling WQ-852 A (v2.6.7 → v2.6.8; no score change)
+
+- **Ruling:** Will, PROME's chat, 2026-12-05 23:29 ET, verbatim "I approve all those recs for those decisions", approving option A of WILL_QUEUE 852 as the row words it (verified at `PROME/WILL_QUEUE.md` § RECENTLY DONE, row 852; packet `inbox/processed/2026-12-05_from-PROME_RULING-wq852-A.md`; DOCKET line 1491).
+- **Old view:** V5 3→2 needs "gas <$3.50 sustained 4+ weeks AND diesel normalizes", counted on AAA's daily page (gas_tracker). AAA became a stop at 21:43 ET 12/05 (403, then a Cloudflare challenge on the one WQ-847 B try; KB-671), so the rule had no instrument.
+- **New view:** both legs read EIA's weekly U.S. retail series through FRED: regular gasoline (GASREGW) under $3.50 on four weekly prints in a row (a print at or above $3.50 breaks the run); diesel (GASDESW) "normalizes", which still carries no number (the ruling adds none). Same $3.50 line; no level, operator, consequence or score changed. Past grades on AAA (incl. the 11/25 4→3) are not re-graded. AAA is never contacted again.
+- **Count at encode:** 0 of 4. GASREGW newest observation 2026-11-30 (Monday survey) $3.505, not under $3.50; 11/23 $3.642; 11/16 $3.805 (FRED via FORGE fetch.py, read 2026-12-05 23:41 ET). Diesel GASDESW 11/30 $5.474 (11/23 $5.695), not normalized on any reading. Next print: the 12/07 survey. Earliest completion if 12/07 prints under $3.50: the 12/28 print. KB-CARL-672.
+- **Not encoded (outside the ruling, returned to PROME):** the fast-table 4→3 row still names AAA (fired 11/25; dormant at score 3); the full-thesis kill leg "gas <$3.50 sustained 4+ weeks" names no source.
+
 ## 2026-12-05 — V16 print 2 graded (drop-back resets, escalate 1 of 2); DG Q3 first out-of-sample T2-a read (no version, score, rule or prediction change)
 
 **V16:** November NFP S = −6K, net Sep+Oct revision R = −78K [BLS USDL-26-1747, rel 2026-12-04, as first published; FRED PAYEMS vintages 11/07 vs 12/04]. Drop-back letter (S>0 AND R>0) not satisfied: **count 1→0 of 2**. Escalate-to-5 letter ("NFP <0 sustained 2+ months"): **count 0→1 of 2**, print 2 = December NFP (early January 2027). V16 holds 4; score 52/70 unchanged. KB-664.
