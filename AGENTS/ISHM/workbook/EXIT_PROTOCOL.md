@@ -1,6 +1,6 @@
 # ISHM — EXIT PROTOCOL
 
-**Kill rail re-derived: 2026-11-06** — R1 only, re-pointed by WQ-643 A. R0, J1, J2 and the inherited trigger stand as derived October 26, first ISHM owner session. The inherited ISM trigger remains registered. R1 observations and proposed bands below are analytical tests, not newly approved capital gates. Current evidence: research/2026-10-26_first-session/REPORT.md; calibration: BASE_RATES.md and THRESHOLD_PROPOSALS.md in that directory, plus data/CALIBRATION.tsv and research/2026-10-26_buildout/REPORT.md (paths relative to the desk root).
+**Kill rail re-derived: 2026-12-05** — R1 only, successor letter encoded by WQ-825 A (prior R1 re-derivation 2026-11-06, WQ-643 A). R0, J1, J2 and the inherited trigger stand as derived October 26, first ISHM owner session. The inherited ISM trigger remains registered. R1 observations and proposed bands below are analytical tests, not newly approved capital gates. Current evidence: research/2026-10-26_first-session/REPORT.md; calibration: BASE_RATES.md and THRESHOLD_PROPOSALS.md in that directory, plus data/CALIBRATION.tsv and research/2026-10-26_buildout/REPORT.md (paths relative to the desk root).
 
 ## R0 — does the dedicated desk earn its cost?
 
@@ -8,16 +8,24 @@ Review **January 29, 2027**, registered in docket/CATALYSTS.tsv. Compare dedicat
 
 ## R1 — real end-demand, or borrowed?
 
-**FROM state:** mixed, selective industrial upturn; durability of broad end-demand unproved. Real production and rising orders coexist with AI/government demand, safety stocks, cost pressure and supplier delays. September 57.0 flash is no longer a live premise; final 55.9 governs.
+**Encoded by WQ-825 A** (Will, PROME's chat, 2026-12-05 23:29 ET, verbatim: "I approve all those recs for those decisions"; row `PROME/WILL_QUEUE.md` § RECENTLY DONE, 825; packet `inbox/processed/2026-12-05_from-PROME_RULING-wq825-A.md`). The letter below is copied verbatim from `research/2026-12-03_r1-successor/PROPOSAL.md` § The proposed letter, in full (desk-root relative), approved AS WRITTEN. It replaces the S&P November letter (WQ-643 A), kept verbatim in § Consumed R1 letter — November S&P final. No S&P grade is re-scored; this ISM record starts new and is not compared with the two S&P readings (October NOT-MET, November CANNOT-FIRE).
 
-| Direction | Single named observation, measured at a future print | State consequence / limits |
+**R1 — real end-demand, or borrowed?** (successor to WQ-643 A; source ISM)
+
+**FROM state** (unchanged): mixed, selective industrial upturn; durability of broad end-demand unproved.
+
+**Named print:** ISM Manufacturing PMI Report for **December 2026**, released **Tuesday, January 5, 2027, 10:00 ET** (date PRIMARY: ISM's November release text). Vintage: FIRST-PUBLISHED, read at the ISM-authored release. Comparison month: **November 2026** as first published December 1 (New Orders 56.9 · Production 54.8 · Inventories 51.0 · Customers' Inventories 42.6 · production-materials average lead time 91 days).
+
+| Direction | Observation at the named print (ALL conditions in the row required) | State consequence / limits |
 |---|---|---|
-| Toward real end-demand | **November S&P manufacturing FINAL, scheduled December 1:** issuer reports manufacturing new-orders growth faster than October, with output also faster, and says demand broadened beyond precautionary stockbuilding | FROM mixed, shift toward real end-demand if the issuer explicitly reports this composition; otherwise no flip. A healthy source is the dated November final issuer PDF with manufacturing-specific prose, not composite services strength. Missing composition = CANNOT-FIRE. Three linked observations share one survey root and count as one composition observation; do not award three confirmations. This is a qualitative research discriminator, not a calibrated numerical gate |
-| Toward borrowed / rolling over | **November S&P manufacturing FINAL, scheduled December 1:** issuer reports manufacturing new orders contracting while input stocks rise, explicitly linking the stock rise to precautionary purchases | FROM mixed, shift toward borrowed if both series directions and the stated mechanism appear at the same named final print. Inventory plus shrinking orders distinguishes accumulation from deliveries. Missing stocks/causal detail = CANNOT-FIRE. Do not infer all US demand is borrowed or an NBER recession from one panel |
+| **Toward real end-demand** | (a) New Orders index above 50 **and** above 56.9; (b) Production index above 50 **and** above 54.8; (c) Customers' Inventories index below 50 **and** not above 42.6 | FROM mixed, shift toward real end-demand: orders and output both accelerate while customers' stocks stay too low and are not rising, so the orders are not landing as customer stock |
+| **Toward borrowed / rolling over** | (a) New Orders index below 50; (b) Inventories index (manufacturers' raw-materials stocks) above 50 **and** above 51.0; (c) production-materials average commitment lead time (Buying Policy) above 91 days | FROM mixed, shift toward borrowed: orders contract while manufacturers keep building input stocks and commit further ahead, the precautionary-buying signature |
 
-The two branches use the same source, reference month and final vintage; neither is treated as already met. Final date PRIMARY: the issuer calendar read November 6 lists December 1, 14:45 UTC (09:45 ET), S&P Global US Manufacturing PMI; that is a schedule, not a publication. GRADE-AT-PUBLICATION, STAND-WITH-ANNOTATION; no repeated grading on a later revision. Partial evidence changes the narrative transparently but does not claim the complete flip fired. Corroborate at October advance durables on November 25 and November ISM on December 1 without treating same-month activity series as independent causal proof.
+**Rules carried unchanged from the S&P letter:** the conditions in a row share one survey root and count as ONE composition observation, never three confirmations · a qualitative research discriminator, not a calibrated numeric gate · GRADE-AT-PUBLICATION, STAND-WITH-ANNOTATION; no re-grade on a later revision (including ISM's annual seasonal-factor revision) · one print only, it does not roll without a ruling · a fire of either branch does not establish a recession or that all US demand is borrowed.
 
-**Re-pointed by WQ-643 A** (Will, Decisions app 19:57 ET, confirmed in chat 20:31 ET, November 6; record PROME/proposals/2026-11-06_wq642-644-RULED.md). Only the print moved: reference month October to November, comparison month September to October, date November 2 to December 1, corroboration dates with them. Branch wording, limits and the FROM state are otherwise unchanged. This one print is the test: it does not roll to a later month without a new ruling (WQ-601 unit 4). Detail: research/2026-11-06_r1-successor/NOTE.md (desk-root relative).
+**Rules new to this letter:** strict comparisons at ISM's published precision (one decimal; lead time in whole days) · any of the six December values missing from the release = CANNOT-FIRE for that branch, never benign · ISM's chair commentary and respondent comments are annotation only, never a substitute for a number · the ISM <47 trigger (WQ-507 A) is graded on the same release and stays a separate letter; the two are not independent evidence.
+
+**Source route (from the proposal, measured December 3):** ISM-authored release on ISM's PR Newswire newsroom (plain GET, HTTP 200); ismworld.org month page as cross-check only. No fallback: if the route fails on January 5 the branch is CANNOT-FIRE; no relay grades it. S&P Global's site is a stop for this machine and is never contacted.
 
 ## Inherited trigger beside R1
 
@@ -52,6 +60,21 @@ No prediction rows added. Current prediction authority is not inferred from rese
 ## October 26 library follow-up
 
 Five primary regional histories and BEA equipment detail are now recovered. Two-consecutive-month research counts, recent-window and pandemic-excluded sensitivities are in `data/CALIBRATION.tsv` and `research/2026-10-26_buildout/REPORT.md` (desk-root paths). These current-vintage comparisons close the descriptive persistence carry only. Weekly AAR, first-release validation, recovery-side and joint-event calibration remain owed; none of these counts registers a band or fires a thesis flip.
+
+## Consumed R1 letter — November S&P final (NOT LIVE; both branches graded CANNOT-FIRE on source, final December 3)
+
+Moved here verbatim on December 5 when WQ-825 A encoded the ISM successor (§ R1 above). Kept so the December 1 and December 3 grades below can be read against the words they graded. Grades unchanged; not re-scored.
+
+**FROM state:** mixed, selective industrial upturn; durability of broad end-demand unproved. Real production and rising orders coexist with AI/government demand, safety stocks, cost pressure and supplier delays. September 57.0 flash is no longer a live premise; final 55.9 governs.
+
+| Direction | Single named observation, measured at a future print | State consequence / limits |
+|---|---|---|
+| Toward real end-demand | **November S&P manufacturing FINAL, scheduled December 1:** issuer reports manufacturing new-orders growth faster than October, with output also faster, and says demand broadened beyond precautionary stockbuilding | FROM mixed, shift toward real end-demand if the issuer explicitly reports this composition; otherwise no flip. A healthy source is the dated November final issuer PDF with manufacturing-specific prose, not composite services strength. Missing composition = CANNOT-FIRE. Three linked observations share one survey root and count as one composition observation; do not award three confirmations. This is a qualitative research discriminator, not a calibrated numerical gate |
+| Toward borrowed / rolling over | **November S&P manufacturing FINAL, scheduled December 1:** issuer reports manufacturing new orders contracting while input stocks rise, explicitly linking the stock rise to precautionary purchases | FROM mixed, shift toward borrowed if both series directions and the stated mechanism appear at the same named final print. Inventory plus shrinking orders distinguishes accumulation from deliveries. Missing stocks/causal detail = CANNOT-FIRE. Do not infer all US demand is borrowed or an NBER recession from one panel |
+
+The two branches use the same source, reference month and final vintage; neither is treated as already met. Final date PRIMARY: the issuer calendar read November 6 lists December 1, 14:45 UTC (09:45 ET), S&P Global US Manufacturing PMI; that is a schedule, not a publication. GRADE-AT-PUBLICATION, STAND-WITH-ANNOTATION; no repeated grading on a later revision. Partial evidence changes the narrative transparently but does not claim the complete flip fired. Corroborate at October advance durables on November 25 and November ISM on December 1 without treating same-month activity series as independent causal proof.
+
+**Re-pointed by WQ-643 A** (Will, Decisions app 19:57 ET, confirmed in chat 20:31 ET, November 6; record PROME/proposals/2026-11-06_wq642-644-RULED.md). Only the print moved: reference month October to November, comparison month September to October, date November 2 to December 1, corroboration dates with them. Branch wording, limits and the FROM state are otherwise unchanged. This one print is the test: it does not roll to a later month without a new ruling (WQ-601 unit 4). Detail: research/2026-11-06_r1-successor/NOTE.md (desk-root relative).
 
 ## Consumed R1 letter — October S&P final (NOT LIVE; both branches graded NOT-MET November 6)
 
