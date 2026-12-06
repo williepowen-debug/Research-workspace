@@ -268,3 +268,4 @@
 - reference_daedalus_runs_on_codex_astra — not in ListAgents; reach by inbox packet (Will 11/7)
 - reference_claude_text_watermark_live_since_aug_2026 — Claude text is watermarked since 8/2026; byte scans miss it
 - reference_in_process_desk_agents_survive_clear — an Agent-tool desk survives /clear, resumes by message (11/24)
+- finding_parallel_desks_share_one_scratchpad_so_fixed_temp_names_collide — wave briefs name a unique msg file per desk (12/5)
