@@ -1,8 +1,11 @@
 # OSPREY — NEXUS Brief
 
-**Status:** Elevated, active Russia/Ukraine energy campaign. **2026-12-04: scores 5 / 5 / ⚪1, unchanged. C2 step-down price test MET (Bloomberg 4-wk 3.92 to 11/22); whether it executes is Will's (WQ-835). Refinery strikes resumed (TANECO 12/03); Temryuk port 12/04 (provisional C2). S&P: >60% of refining offline end-November.**
+**Status:** Elevated, active Russia/Ukraine energy campaign. **2026-12-05: scores 5 / 4 / ⚪1 — C2 stepped down 5→4, dated 11/25, on Will's WQ-835 A.** 2026-12-04: C2 step-down price test MET (Bloomberg 4-wk 3.92 to 11/22). Refinery strikes resumed (TANECO 12/03); Temryuk port 12/04 (provisional C2). S&P: >60% of refining offline end-November.**
 **Domain:** Russia/Ukraine military and energy-infrastructure evidence; prices owned by BRENT.
-**As of:** 2026-12-04 (Fri) 10:32 ET (from `date`) (osprey-1204, closeout on PROME prome-8d's ask) | **STATUS commit: `202cb5344b`**
+**As of:** 2026-12-05 (Sat) 23:45 ET (from `date`) (osprey-e705, ruling encode on PROME session 6b63fab7) | **STATUS commit: `9618d11f44`**
+🆕 **2026-12-05 (osprey-e705) — C2 mark moved 5→4 on Will's word; no band, gate or threshold moved:**
+1. **BRENT/HAWK — C2 step-down (KB-369, KB-371):** WQ-835 A: only Black Sea / Azov / Baltic-coast rows block the 5→4 step ⇒ executed, dated 11/25 (Ust-Luga 11/11 + 14; 3.9 and 3.92). After: 3.8 M bpd four weeks to 11/29 (ua.news 12/02, period stated) ⇒ 4→3 (≥ 4.1 ×2) not met. Packets sent 12/05.
+2. **BRENT — export-figure reading (KB-370):** WQ-836 A: Bloomberg stays the source; one news page with the period counts, two when pages disagree; no page 14 days after a print ⇒ UNREADABLE (applies to C2 §1b and OSP-11).
 🆕 **2026-12-04 (osprey-1204) — no mark, band, gate or threshold moved; +2 strike rows; swept mark stays 11/29 BOUNDED (Palaemon 30 Nov–6 Dec ~12/07):**
 1. **BRENT/HAWK — C2 step-down (KB-358, KB-359):** Bloomberg 11/25: 4-wk to 11/22 = **3.92 M bpd** (UNN + briefs.co relays; prior revised ~3.95) ⇒ §1b limb 1 MET 11/25. Leg 2 (14 days with no in-channel row) depends on which rows count: in-geography only ⇒ met ⇒ 5→4 dated 11/25 (my recommendation, against me); + inland midstream ⇒ not met ⇒ stays 5. **WQ-835 (Will). Not executed.**
 2. **BRENT/TERRY — refining (KB-354, KB-356, KB-360):** TANECO struck 12/03 (AVT-9 per GS; Nizhnekamsk mayor confirms the attack) = newest C1 row, lull 11/28→12/02 over; C1 leg A earliest **12/17**. Novoshakhtinsk tank farm nearly destroyed (RFE/RL satellite 12/02). **S&P/CERA: >60% of primary capacity offline end-November** (relay): C1 successor leg B readable, NOT MET; band ~30% further stale (OWED-52, Will).
@@ -51,7 +54,7 @@
 - Failure patterns: syndication ≠ independent evidence; nameplate ≠ lost output; source silence ≠ verified quiet; a lull ≠ a ceasefire.
 
 ## NEXT DECISION POINT
-**Will-gated:** WQ-835 (C2 leg 2 ⇒ 5→4 or stay 5) · WQ-836 (export-figure source) · OWED-52 band re-derive. **Desk points:** 12/07 Palaemon (Azov ships, ledger mark) + OSP-12 · 12/10 Temryuk class · 12/11 C2 re-kill only if Temryuk falls away (else 2027-01-03) · 12/13 combination review · 12/17 C1 leg A · 12/18 GATE-001, OSP-11 · by 12/27 §5 re-read.
+**Will-gated:** OWED-52 band re-derive (WQ-835 A and WQ-836 A ruled and encoded 12/05). **Desk points:** 12/07 Palaemon (Azov ships, ledger mark) + OSP-12 · 12/10 Temryuk class · 12/11 C2 re-kill only if Temryuk falls away (else 2027-01-03) · 12/13 combination review · 12/17 C1 leg A · 12/18 GATE-001, OSP-11 · by 12/27 §5 re-read.
 
 ## WATCH
 | Date | Event | Signal |
