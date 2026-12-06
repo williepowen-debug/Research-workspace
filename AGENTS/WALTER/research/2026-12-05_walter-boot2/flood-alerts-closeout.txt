@@ -1,0 +1,14 @@
+5 watched alert(s) live, 5 new or updated since the last mark
+FL | UPDATE | Flood Warning | Lake, FL; Volusia, FL | 2026-12-05T20:12 | Update | None | RECORD
+FL | UPDATE | Flood Warning | Seminole, FL | 2026-12-05T20:09 | Update | None | RECORD
+FL | UPDATE | Flood Warning | Seminole, FL | 2026-12-05T20:05 | Update | None | RECORD
+FL | UPDATE | Flood Warning | Brevard, FL | 2026-12-05T20:01 | Update | None | RECORD
+FL | UPDATE | Flood Warning | Lake, FL; Volusia, FL | 2026-12-05T19:55 | Update | None | 
+5 registered line(s) live
+LINE |  | SNFF1 St. Johns River near Sanford | AEOLUS wake line: NWS impact table as read 2026-11-27 (water encroaches on Sanford Landing Apartments) | line 9.5 ft | obs 9.14 2026-12-06T02:30 | forecast max 9.1 2026-12-06T06:00 | not reached
+LINE |  | ASTF1 St. Johns River at Astor | AEOLUS homes flood: NWS impact table (water surrounds and enters homes on Riverview Drive and Claire Street) | line 4.5 ft | obs 4.22 2026-12-06T02:30 | forecast max 4.3 2026-12-06T06:00 | not reached
+LINE |  | COCF1 St. Johns River near Cocoa | AEOLUS homes flood: NWS impact table (water enters homes, Lake Poinsett, Silver Pines, Shakespeare Park) | line 17.2 ft | obs 17.56 2026-12-06T03:15 | forecast max 17.6 2026-12-06T06:00 | OBSERVED FORECAST
+LINE |  | SNFF1 St. Johns River near Sanford | CORAL wake line: Sanford Landing Apartments (water encroaches 9.5, enters 10.0; NWS impact table as read 2026-11-25 to 11-27; rows above 9.0 no longer published 2026-12-02 16:55 ET) | line 9.5 ft | obs 9.14 2026-12-06T02:30 | forecast max 9.1 2026-12-06T06:00 | not reached
+LINE |  | ASTF1 St. Johns River at Astor | CORAL wake line: homes flood (most low-lying homes uninhabitable; water enters homes on Riverview Drive and Claire Street; NWS impact table live 2026-12-02 16:55 ET) | line 4.5 ft | obs 4.22 2026-12-06T02:30 | forecast max 4.3 2026-12-06T06:00 | not reached
+
+--- closeout text read 2026-12-06T03:48:13Z: five Flood Warning updates, NWS Melbourne, sent 19:55 to 20:12 EST 12/5; re-issues of standing St. Johns warnings (DeLand, Sanford, Lake Harney, Cocoa, Astor); the record sentences refer to crests of 11/21 to 12/2 already carded; rivers forecast to decline slowly, all in Major Flood Stage; no new record, no new line reached (Cocoa still above 17.2 ft: obs 17.56 at 03:15Z; Sanford 9.14 vs 9.5; Astor 4.22 vs 4.5). Folded as an unchanged re-read; no card.

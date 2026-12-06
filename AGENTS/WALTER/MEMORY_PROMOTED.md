@@ -579,3 +579,25 @@ December 3 day (desktop, walter-41, Will's own window after walter-e6): (1) A sa
 ## Rotation 2026-12-05T19:53:24Z
 
 December 4 (walter-c7, Will's window): (1) A card that creates a recipient inbox directory leaves its handoff out of a status listing that shows only the new directory; commit the exact file list dispatch_card prints, not a rebuilt one (QUBE handoff missed, 2fa6ffc53c). (2) A commit hash quoted before safe-push can change when the push rebases (memory commit told to Will as f0692c2f60, published as 3dea81c58d): quote hashes from origin after the push. (3) A relay-only decision item is checked at the primary on its own clock and upgraded then (Nvidia 10-Q: PRIORITY relays 002, 004, 011; NT 10-Q read at EDGAR 17:34 ET, IMMEDIATE 012). (4) The claude.ai Gmail connector is read-only here (create_label refused, 'Insufficient scope'); recommend keeping it so while it reads newsletters. (5) Will 12/4: no new paid feeds at about $125+/month (memory/auto feedback_no_new_paid_data_subscriptions).
+
+---
+
+## Rotation 2026-12-06T03:51:09Z (MEMORY.md at 24,377 B, 74.9% of budget, before a Tier 2 addition; the size-trigger header's pointer chain and older size measurements; verbatim; each pointer's own section stays in this file)
+
+### Pointer chain, verbatim (it followed 'prior 2026-12-03T... ' in the header's rotation history, after the 12/4 walter-c7 entry)
+
+; prior 2026-12-04T02:14:22Z (the 12/3 day walter-41 note); prior 2026-12-03T19:25:17Z (the 12/2 night to 12/3 walter-e5 note); prior 2026-12-03T14:25:38Z (the 12/2 evening walter-e2 note); prior 2026-12-03T00:34:12Z (the 12/2 afternoon note); prior 2026-12-02T20:49:39Z (the 12/2 walter-b7 day note); prior 2026-12-01T23:41:22Z (the 11/30 night walter-f7 note and findings 63, 64, 65, 67); prior 2026-12-01T04:38:40Z (the 11/30 walter-64 note); prior 2026-12-01T00:04:40Z (the 11/30 early walter-7d note); prior 2026-11-30T05:36:20Z (the 11/29 evening walter-5b note); prior 2026-11-30T00:26:05Z (the 11/27 evening walter-dd note); prior 2026-11-28T00:10:39Z (the 11/27 day note); prior 2026-11-27T21:25:59Z (the 11/26 Thanksgiving night note); prior 2026-11-27T04:03:40Z (the 11/25 evening walter-4d note); prior 2026-11-26T03:51:33Z (the 11/25 walter-7f note); prior 2026-11-25T16:53:57Z (the 11/24 night note); prior 2026-11-25T04:26:00Z (the 11/23 afternoon note); prior 2026-11-23T20:46:58Z (the 11/20 session note); prior 2026-11-20T18:26:58Z, the 11/19 session note; prior 2026-11-19T19:03:51Z (second block), findings 50, 51, 59, 69; prior 2026-11-19T19:03:30Z, the 11/18 session note; prior 2026-11-19T00:46:50Z, the 11/17 session note; prior 2026-11-17T23:24:36Z, three blocks: findings 48, 55, 57, 58, 60, 61, 62, 66, 68 and the 11/16 note; prior 2026-11-17T00:30:02Z, the 11/14 session note; prior 2026-11-14T17:19:39Z, the 11/13 session note; prior 2026-11-12T21:57:41Z, findings 39, 40, 53, 54 and the 11/11 session note)
+
+### Size measurements, verbatim
+
+Next calendar check 2026-12-10 (12/3 walter-41 Tier 2: measured before this edit 23,490 B, 72% of budget, under the 75% trigger; 12/2 walter-e2 Tier 2: 23.2 KB before this edit, 71% of budget, under the 75% trigger; 11/26 check: 22,823 B, 70% of budget, under the 75% trigger, nothing owed; 11/19 check: measured 78% of budget after additions; four findings with owning surfaces rotated verbatim).
+
+### Session note, 12/5 afternoon (walter-97), verbatim (rules carried in LAST_COMPLETION.md § FOLLOW-UP)
+
+December 5 (walter-97, Will's window, Fable 5.2): (1) Before proposing to retire, defer or archive a tool or a read, search the WHOLE repo for importers and consumers (scripts/, other desks' read lists), and count its uses across receipts; I stated 'no boot used it' from one receipt and missed that DAEDALUS's read-cap script imported my checker for REGINALD. (2) A banner on a published BOARD card changes its bytes: check for hash bindings on that card (other desks' checks included) before the edit, and plan the re-review in the same hour. (3) A defect found in a published card goes on the card through the correction form in the same session; the June Florida card's inconsistency sat in a WALTER-only reading aid from 9/15 to 12/5. (4) Test a proposed 'defer until used' against 14 days of actual use before putting it to Will: item A's triggers fired on 12 of 12 days, so it saved nothing and was withdrawn after approval. (5) A rewrite of the charter gets an independent conservation read before it lands: v1 had 20 defects, v2 three.
+
+### Two pointer lines, verbatim (same rotation; each already points at its own section of this file or at charter step 1)
+
+- [2026-05-21] Read domain-agent STATUS at boot: now CLAUDE.md step 1 ('read relevant owner STATUS as input'); full line in MEMORY_PROMOTED.md § Rotation 2026-11-10T20:02:51Z.
+
+Retired 2026-09-01 placement record rotated verbatim to MEMORY_PROMOTED.md § Rotation 2026-11-10T20:02:51Z.
