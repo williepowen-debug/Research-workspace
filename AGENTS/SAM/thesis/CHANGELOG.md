@@ -8,6 +8,11 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-12-05 (21:50 ET) — TIMELINE block 12/3–12/4 and a dated correction (v1.7 unchanged)
+
+- New TIMELINE block: four closes above 160, the 12/3 Katayama–Bessent call (US readout: a mention, not support), CFTC 12/1, Totan 94. Old view → new view (unscored paths): operation before 12/18 ~10% → ~15%; hike with no operation ~75% → ~70%; hold ~15% unchanged.
+- Correction (CATO RC05-2): the 12/02 TIMELINE addendum said each of three rises was near-fully priced; now two of three with recorded pre-pricing, December 2025 not established (original wording kept in the line). Same correction in `research/outputs/2026-12-02_evening/WHY_HIKES_DID_NOT_LIFT_YEN.md` (a464ce0dc7).
+
 ## 2026-12-02 (19:05 ET) — TIMELINE addendum (v1.7 unchanged)
 
 Old view: whether a December rise lifts the yen was an open question (DEEPER_OPTIONS #2). New view: no, not beyond the day, on three priced rises followed by a weaker yen and a 2Y gap 52bp wider over the year. No threshold or prediction change.

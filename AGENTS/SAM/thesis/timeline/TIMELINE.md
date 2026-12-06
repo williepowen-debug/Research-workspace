@@ -1,5 +1,12 @@
 # SAM TIMELINE
 
+## 2026-12-03 to 12-04 (ET; block written 12/5 21:50 ET, catch-up) — four closes above 160 and a call that said little: the grind continues
+
+USD/JPY closed above 160 on 12/3 (160.930) and 12/4 (160.706), four completed sessions in a row on SAM's own hourly bars, never under 160 after the 12/1 break; the week to 12/4 moved +0.75%. Katayama and Bessent held an online call 12/3 (~09:00 ET): Katayama said they agreed to coordinate "with a high sense of urgency" and Japan would take bold action against rapid one-sided moves (her account, headlines); the US Treasury readout (PRIMARY, sb0703) says only that they "discussed Japan's yen outlook and developments in currency markets", "noting the importance of sound economic fundamentals". No rate check or operation reported. Speculators cut their net yen long by a third (CFTC 12/1 +90,615 from +139,718). Totan December 94% (12/4). JGB 30Y back above 4.0% (4.039, 12/3); 10Y auction orderly.
+
+**Why it matters:** the slow grind above 160 is the shape that preceded both 2026 operations, but the words are still on the first rung and the US readout endorses nothing; the record long that would cushion (and then fuel) a dovish-hold drop is a third smaller.
+**Forward (unscored):** hike with no operation first ~70%, operation before 12/18 ~15%, hold ~15%. Branch points: second-rung wording or a rate check (→ ~40%); a close back under 160 (→ ~5%); the 30Y auction 12/8; the BOJ 12/18. → `../../research/outputs/2026-12-05_catchup/READ.md`.
+
 ## 2026-12-02 (ET; block written 17:01 ET) — 161 and 'decisive action': Tokyo climbs one rung of its ladder, and December goes to 95%
 
 USD/JPY ran to **161.478** at 06:00 ET (own hourly bars, 12/2 London session in progress; 160.85 at 16:54 ET), the weakest yen since late July. Finance Minister Katayama (FXStreet 01:17 GMT): "Our stance remains unchanged. We will take decisive action if the situation demands it." No rate-check wording, no Mimura remark found, no operation reported. Totan's 15:15 JST chart moved December to **95%** (from 87% on 11/30); SAM moved to **about 85%** (unscored). The BOJ's 12/2 bond buying ran exactly at plan (SAM-33 un-fired).
