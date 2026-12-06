@@ -665,3 +665,75 @@ class RepairThree(unittest.TestCase):
                 text, bad, _ = B.build(positions(self.d), activity(self.d, rows, header=hdr))
                 self.assertIn('| 1 | 2026-12-02 | not given | DIVIDEND | GLD |', text)
                 self.assertNotIn('8887', self.digits_of(text))
+
+
+class RepairFour(unittest.TestCase):
+    """Repair 4 (WQ-855 A): conditions D1 to D5 of the acceptance file."""
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.d = Path(self.tmp.name)
+        self.addCleanup(self.tmp.cleanup)
+
+    def act_row(self, acct, amount='3.00'):
+        return f' 12/02/2026,x,{acct},DIVIDEND RECEIVED,GLD,x,Cash,,,,,,{amount},,'
+
+    def test_d1_type_is_blank_cash_or_margin(self):
+        for bad in ('QZXJ SOMEONE', 'Cash Margin', 'Qashx', 'Q', 'Shzres', 'Margin 1'):
+            with self.subTest(bad=bad):
+                rows = good_rows(); rows[1] = rows[1][:-len('Cash,')] + bad + ','
+                with self.assertRaises(B.Stop) as cm:
+                    B.build(positions(self.d, rows))
+                self.assertNotIn(bad, str(cm.exception))
+        rows = good_rows(); rows[1] = rows[1][:-len('Cash,')] + ' MARGIN ,'
+        text, bad, _ = B.build(positions(self.d, rows))
+        self.assertEqual(bad, [])
+        row = [l for l in text.splitlines() if l.startswith('| 2 | GLD')][0]
+        self.assertTrue(row.rstrip().endswith('| Margin |'), row)
+        self.assertNotIn('MARGIN', text)
+
+    def test_d2_account_cell_shape_in_both_files(self):
+        for bad in ('SOMEONE LASTNAME', 'ABCD1234', '777-123-456', '123', 'Z5555999x', '1234567890123', 'Z 55559999', '７７７１２３４５６'):
+            with self.subTest(pos=bad):
+                with self.assertRaises(B.Stop) as cm:
+                    B.build(positions(self.d, good_rows(bad)))
+                self.assertNotIn(bad[-4:], str(cm.exception))
+            with self.subTest(act=bad):
+                with self.assertRaises(B.Stop) as cm:
+                    B.build(positions(self.d), activity(self.d, [self.act_row(bad)]))
+                self.assertNotIn(bad[-4:], str(cm.exception))
+        for ok in ('1234', 'ABC123456789012', 'z55559999'):
+            with self.subTest(ok=ok):
+                text, _, _ = B.build(positions(self.d, good_rows(ok)))
+                self.assertIn('## ② Cells: account •' + ok[-4:], text)
+
+    def test_d3_shared_last_four_stops_wherever_it_sits(self):
+        twin = 'Z99993456'                                   # same last four as ACCT_A
+        with self.assertRaisesRegex(B.Stop, 'same last four'):                    # both in the activity file
+            B.build(positions(self.d, good_rows(ACCT_B)), activity(self.d, [self.act_row(ACCT_A), self.act_row(twin)]))
+        with self.assertRaisesRegex(B.Stop, 'same last four'):                    # one in each file
+            B.build(positions(self.d), activity(self.d, [self.act_row(twin)]))
+        with self.assertRaisesRegex(B.Stop, 'same last four'):                    # both in the positions file
+            B.build(positions(self.d, good_rows() + good_rows(twin)))
+        # overlap: the same number in both files is not a clash; a different last four is reported, not dropped
+        text, bad, _ = B.build(positions(self.d), activity(self.d, [self.act_row(ACCT_A), self.act_row(ACCT_B)]))
+        self.assertEqual(bad, [])
+        self.assertIn('•9999', text)
+        self.assertIn('account in the activity file and not in the positions file', text)
+        # missing information: a blank activity account cell still reads "not given"
+        text, _, _ = B.build(positions(self.d), activity(self.d, [self.act_row('')]))
+        self.assertIn('| 1 | 2026-12-02 | not given | DIVIDEND | GLD |', text)
+
+    def test_d4_two_download_lines_stop(self):
+        foot = FOOT + ['"Date downloaded Dec-05-2026 9:00 a.m ET"']
+        with self.assertRaisesRegex(B.Stop, 'more than one'):
+            B.build(positions(self.d, foot=foot))
+
+    def test_d5_clock_is_ascii_and_a_real_time(self):
+        for clock in ('4:１５ p.m ET', '4:١٥:٥٩ p.m. ET', '23:59 p.m. ET', '13:00 a.m ET', '0:15 a.m ET', '24:00', '４:15 ET'):
+            with self.subTest(clock=clock):
+                with self.assertRaises(B.Stop):
+                    B.build(positions(self.d, foot=FOOT[:3] + [f'"Date downloaded Dec-04-2026 {clock}"']))
+        for clock, shown in (('12:00 a.m ET', '12:00 a.m. ET'), ('23:59', '23:59 ET'), ('0:05:09 ET', '0:05:09 ET'), ('1:05 PM', '1:05 p.m. ET')):
+            with self.subTest(ok=clock):
+                text, _, _ = B.build(positions(self.d, foot=FOOT[:3] + [f'"Date downloaded Dec-04-2026 {clock}"']))
+                self.assertIn(f'Dec-04-2026 {shown}"', text)

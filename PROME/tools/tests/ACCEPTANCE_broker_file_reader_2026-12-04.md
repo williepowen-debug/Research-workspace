@@ -160,3 +160,9 @@ One fix for read 4's findings, then ONE read limited to this fix's diff and time
 - **D6** Nothing else changes: every repair-3 test still passes unedited except where it used an input D1 to D5 now refuse, and the real-file arithmetic is untouched.
 - **Neighbours considered:** ordinary (the suite's ordinary file still renders the same totals) · overlap (an activity account also in the positions file with the same number is not a clash) · wrong owner: N/A, one writer · missing information (a blank activity account cell still reads "not given") · concurrent activity: N/A, the tool is single-process and refuses to run.
 - **Left as declared limits, not fixed:** M7 false stops on percentages above 9999.99% and on option underlyings with a dot; M8 unused cells are not shape-checked (nothing from them is written); M9 28-digit rounding on absurd inputs; and a number the reader was never told about can be carried by any written number cell.
+
+### State after repair 4, 2026-12-06 00:08 ET (`date`): IMPLEMENTED · TESTED by its author · NOT independently verified · still WITHHELD
+- D1 to D5 implemented; class `RepairFour` added (five tests); suite 61 tests, all pass. No repair-3 test was edited.
+- Falsified with ten deliberate breaks in a throwaway copy: eight caught. Two survived and are explained, not patched with tests: (a) letting the account shape accept non-ASCII digits is still stopped by the file reader's existing non-ASCII stop; (b) a same-last-four check inside the activity reader was redundant with the check over both files together, so the redundant line was removed and the one remaining check is caught when broken.
+- Not re-run by the author: the real May 2026 file (its account cells must fit D2's shape for the tool to be usable).
+- The one read WQ-855 A allows is owed: this fix's diff only.

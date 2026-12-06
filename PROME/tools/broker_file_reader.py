@@ -59,7 +59,9 @@ CASH_SYMBOL = re.compile(r'[A-Z]{1,8}\*{0,2}')
 OPTION_SYMBOL = re.compile(r'-([A-Z]{1,6})(\d{2})(\d{2})(\d{2})([PC])(\d{1,5}(?:\.\d{1,3})?)')
 OPTION_DESC = re.compile(r'([A-Z]{1,6}) ([A-Z]{3}) (\d{1,2}) (\d{4}) \$(\d{1,5}(?:\.\d{1,3})?) (PUT|CALL)')
 PERCENT = re.compile(r'[+-]?\d{1,4}(?:\.\d{1,2})?%')
-CLOCK = re.compile(r'(\d{1,2}):(\d{2})(?::(\d{2}))?(?: ?([AaPp])\.?[Mm]\.?)?(?: ET)?')
+CLOCK = re.compile(r'([0-9]{1,2}):([0-9]{2})(?::([0-9]{2}))?(?: ?([AaPp])\.?[Mm]\.?)?(?: ET)?')
+ACCT_CELL = re.compile(r'[A-Za-z]{0,3}[0-9]{4,12}')      # an account-number cell: nothing else is accepted
+TYPES = {'': '', 'cash': 'Cash', 'margin': 'Margin'}     # the Type cell is one of these, written in this spelling
 # The Action cell is never written; its CLASS is, from this fixed list, by how the cell begins.
 ACTION_CLASSES = (('YOU BOUGHT', 'BOUGHT'), ('YOU SOLD', 'SOLD'), ('DIVIDEND', 'DIVIDEND'), ('REINVESTMENT', 'REINVESTMENT'),
                   ('INTEREST', 'INTEREST'), ('EXPIRED', 'EXPIRED'), ('ASSIGNED', 'ASSIGNED'), ('EXERCISED', 'EXERCISED'),
@@ -77,10 +79,16 @@ def alnum(s):
 
 
 def last4(token):
-    t = alnum(token)
-    if len(t) < 4:
-        raise Stop('an account identifier shorter than four characters')
-    return '•' + t[-4:]
+    if not ACCT_CELL.fullmatch(token):
+        raise Stop('an account-number cell is not in the known shape; not written')
+    return '•' + token[-4:]
+
+
+def no_shared_last_four(tokens, label):
+    seen = {}
+    for t in sorted(tokens):
+        if seen.setdefault(last4(t), t) != t:
+            raise Stop(f'{label}: two accounts share the same last four; the reader cannot tell them apart')
 
 
 def account_shaped(word):
@@ -227,10 +235,13 @@ def read_positions(path, tokens=()):
                    f'and {len(set(header) - known)} column(s) the reader does not know (their names are not printed)')
     stamp = None
     for l in footer:
-        m = re.search(r'Date downloaded\s+([A-Za-z]{3})-(\d{2})-(\d{4})\s+(.*?)\s*$', l)
+        m = re.search(r'Date downloaded\s+([A-Za-z]{3})-([0-9]{2})-([0-9]{4})\s+(.*?)\s*$', l)
         if m and m.group(1).upper() in MONTHS:
+            if stamp is not None:
+                raise Stop(f'{label}: more than one "Date downloaded" line')
             c = CLOCK.fullmatch(m.group(4).strip())
-            if not c or int(c.group(1)) > 23 or int(c.group(2)) > 59 or int(c.group(3) or 0) > 59:
+            if not c or int(c.group(2)) > 59 or int(c.group(3) or 0) > 59 or not (
+                    1 <= int(c.group(1)) <= 12 if c.group(4) else int(c.group(1)) <= 23):
                 raise Stop(f'{label}: the "Date downloaded" line is not in the known shape')
             clock = (f'{int(c.group(1))}:{c.group(2)}' + (f':{c.group(3)}' if c.group(3) else '')
                      + (f' {c.group(4).lower()}.m.' if c.group(4) else '') + ' ET')
@@ -253,7 +264,9 @@ def read_positions(path, tokens=()):
             accounts[acct] = {'rows': []}
             order.append(acct)
         raw_sym, raw_desc = d['Symbol'].strip(), d['Description'].strip()
-        row = {'n': n, 'type': typed(d['Type'], r'[A-Za-z ]{0,24}', 'Type', where),
+        if d['Type'].strip().lower() not in TYPES:
+            raise Stop(f'{where}: the Type cell is not blank, Cash or Margin; not written')
+        row = {'n': n, 'type': TYPES[d['Type'].strip().lower()],
                'value': money(d['Current Value'], 'Current Value', where),
                'pct': percent(d['Percent Of Account'], 'Percent Of Account', where)}
         if raw_sym.lower() == 'pending activity':
@@ -278,13 +291,9 @@ def read_positions(path, tokens=()):
             else:
                 row['symbol'] = typed(raw_sym, PLAIN_SYMBOL.pattern, 'Symbol', where)
         accounts[acct]['rows'].append(row)
-    labels = {}
+    no_shared_last_four(order, label)
     for acct in order:
-        key = last4(acct)
-        if key in labels:
-            raise Stop(f'{label}: two accounts share the same last four; the reader cannot tell them apart')
-        labels[key] = acct
-        accounts[acct]['mask'] = key
+        accounts[acct]['mask'] = last4(acct)
     if sum(len(a['rows']) for a in accounts.values()) != len(data):
         raise Stop(f'{label}: rows read and rows kept differ')
     return {'stamp': stamp, 'accounts': accounts, 'order': order, 'rows': len(data),
@@ -366,7 +375,7 @@ def read_activity(path, tokens):
             'settle': real_date(settle, 'Settlement Date', where) if settle else 'not given'})
     if len(rows) != len(data):
         raise Stop(f'{label}: rows read and rows kept differ')
-    return {'rows': rows, 'tokens': tokens, 'has_bal': any(r['bal'] is not None for r in rows)}
+    return {'rows': rows, 'tokens': tokens, 'accts': {d.get('Account Number', '').strip() for d in data} - {''}, 'has_bal': any(r['bal'] is not None for r in rows)}
 
 
 def check_activity(act):
@@ -479,6 +488,7 @@ def build(pos_path, act_path=None):
     act_breaks = []
     if act_path:
         act = read_activity(act_path, tokens)
+        no_shared_last_four(set(pos['order']) | act['accts'], 'the two files together')
         tokens |= act['tokens']
         act_checks, act_breaks = check_activity(act)
         seen = {pos['accounts'][a]['mask'] for a in pos['order']}
