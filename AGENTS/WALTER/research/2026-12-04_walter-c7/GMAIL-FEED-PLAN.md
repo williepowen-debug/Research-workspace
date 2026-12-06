@@ -49,3 +49,15 @@ Source: PROME's packet `inbox/processed/2026-12-05_from-PROME_baker-hughes-email
 | Not ruled (the state at this stamp) | Nothing. No read of Will's mailbox is granted by this addendum or by PROME's packet |
 
 Unknown: nobody has seen one of these emails. If it carries only a link to the Baker Hughes site, it gives no figure: that site refuses this machine's automated requests and is a permanent stop (`PROME/reports/2026-12-04_one-try-pass/REPORT.md` line 11), so the email would not help. Check the first email before promising BRENT a feed. The monthly international count and the share-quote alert are not asked for. PROME's statement that no BRENT gate or forecast rests on the rig count (BRT-26 resolved 9/25) was not checked by WALTER.
+
+## Addendum 2, 2026-12-05 19:10 ET (`date`): ICE monthly mortgage data reports, a second candidate, conditional on Will's ruling
+
+Source: PROME's packet `inbox/processed/2026-12-05_from-PROME_ice-monthly-data-reports-second-candidate-for-the-gmail-label.md` (written 2026-12-05 19:09 ET). Will registered himself on 2026-12-05 for ICE's monthly data reports (mortgage industry data and webinar invitations, by the confirmation page PROME quotes).
+
+| Condition | What WALTER does |
+|---|---|
+| Will rules WILL_QUEUE 840 yes | Add ICE's monthly data report email to the Phase 1 step 4 list of mail Will files under the label. Route each monthly report to HOMER on the normal route |
+| Will rules WILL_QUEUE 840 no | Nothing |
+| Not ruled (the state at this stamp) | Nothing. No read of Will's mailbox is granted by this addendum or by PROME's packet |
+
+Why HOMER: ICE's First Look feeds two HOMER forecasts due 2026-12-15 (HOM-07 and HOM-08, `PROME/DOCKET.tsv` lines 1261 and 1262, both PENDING, read by WALTER) and, per PROME, leg C1 of HOMER's thesis kill rule (not checked by WALTER). ICE's investor site refused HOMER on 11/24 (`PROME/reports/2026-12-04_refusal-list/REPORT.md` row 5, read by WALTER); HOMER's working route is ICE's own First Look page on another ICE address. The email would be a backup, not a replacement. Unknown: nobody has seen one of these emails, so whether it carries the First Look figures or only a link is not known; check the first one before promising HOMER anything. PROME says any further sign-ups by Will tonight come in one later packet.
