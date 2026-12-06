@@ -118,13 +118,108 @@ def yahoo_reads():
     return sorted(out)
 
 
+def occ_read_time(d):
+    """OCC read time of a dated folder: read_times.json (script runs) or the folder MANIFEST row (hand reads, e.g. 2026-12-04)."""
+    rt = d / "source" / "read_times.json"
+    if rt.exists():
+        return pd.Timestamp(json.loads(rt.read_text())["occ_series"]).tz_convert(ET)
+    mf = d / "MANIFEST.tsv"
+    if mf.exists():
+        for ln in mf.read_text().splitlines():
+            f = ln.split("\t")
+            if f[0] == "source/occ_series_search_KRE.txt" and len(f) > 2:
+                return pd.Timestamp(f[2].replace(" EST", "").replace(" EDT", "")).tz_localize(ET)
+    return None
+
+
 def occ_series_reads():
-    out = []
+    """(read time ET, path, vintage or None) for every held OCC series file, oldest first."""
+    vint = vintage_ledger(); out = []
     for d in dated_folders():
         p = d / "source" / "occ_series_search_KRE.txt"
-        if p.exists():
-            out.append((json.loads((d / "source" / "read_times.json").read_text())["occ_series"], p))
-    return sorted(out)
+        t = occ_read_time(d) if p.exists() else None
+        if t is not None:
+            out.append((t, p, vint.get(sha(p))))
+    return sorted(out, key=lambda x: x[0])
+
+
+# ---------------------------------------------------------------- open-interest vintage (fixed 2026-12-05)
+# OCC does not date its series file, and it posts a session's open interest at no fixed hour: the 12/02 close was up by
+# 22:50 ET on 12/02, the 12/03 close was NOT up at 20:44 ET on 12/03 and was up by 13:07 ET on 12/04. The old rule
+# "a read after 20:00 ET is that day's close" mislabelled the 12/03 20:44 read. The as-of date now comes from the data:
+# a file byte-identical to one of known vintage has that vintage; otherwise lines that traded in the session must have
+# changed against the prior close's file. Every determination is appended to history/oi_vintage.tsv with its evidence.
+VINT = HIST / "oi_vintage.tsv"
+VINT_COLS = ["occ_sha256", "vintage", "folder", "occ_read_et", "method", "evidence", "written"]
+MOVED, SAME = 0.5, 0.1      # share of traded lines that changed: at least MOVED = a new close; at most SAME = the same close
+MIN_TRADED = 20             # fewer traded lines than this: no determination
+
+
+def vintage_ledger():
+    """occ_sha256 -> vintage (YYYY-MM-DD), from the append-only ledger."""
+    if not VINT.exists():
+        return {}
+    v = pd.read_csv(VINT, sep="\t", dtype=str)
+    return dict(zip(v.occ_sha256, v.vintage))
+
+
+def vintage_append(row):
+    new = not VINT.exists()
+    with open(VINT, "a") as f:
+        if new:
+            f.write("\t".join(VINT_COLS) + "\n")
+        f.write("\t".join(str(row[c]).replace("\t", " ") for c in VINT_COLS) + "\n")
+
+
+def occ_vintage(folder, occ_path, o, traded, session):
+    """Return (vintage or 'UNDETERMINED', sentence). traded: DataFrame of expiry/strike/side for lines that traded in `session`."""
+    h = sha(occ_path); known = vintage_ledger()
+    if h in known:
+        return known[h], f"byte-identical to a file of known vintage in history/oi_vintage.tsv ({known[h]} close)"
+    prev = prev_session(session)
+    refs = [(t, p, v) for t, p, v in occ_series_reads() if v and p.resolve() != occ_path.resolve()]
+    def frac(v):
+        cand = [(t, p) for t, p, vv in refs if vv == v]
+        if not cand:
+            return None
+        r = read_occ_series(cand[-1][1]); r = r[r.occ_symbol == "KRE"]
+        m = o.merge(r, on=["expiry", "strike", "side"], suffixes=("", "_ref")).merge(traded, on=["expiry", "strike", "side"])
+        m = m[m.expiry > session]
+        return (int((m.occ_oi != m.occ_oi_ref).sum()), len(m), cand[-1][1].parent.parent.name)
+    fp = frac(prev); verdict = "UNDETERMINED"
+    if fp and fp[1] >= MIN_TRADED:
+        share = fp[0] / fp[1]
+        ev = f"{fp[0]} of {fp[1]} lines that traded {session} differ from the {prev}-close file ({fp[2]})"
+        if share >= MOVED:
+            verdict = session
+        elif share <= SAME:
+            verdict = prev
+        txt = ev
+    else:
+        fs = frac(session)
+        if fs and fs[1] >= MIN_TRADED and fs[0] / fs[1] <= SAME:
+            verdict = session
+            txt = f"{fs[0]} of {fs[1]} lines that traded {session} differ from the {session}-close file ({fs[2]})"
+        else:
+            txt = (f"no held file of known vintage {prev} or {session} with {MIN_TRADED}+ traded lines to compare "
+                   f"(prev test {fp}, same test {fs}); label by hand in history/oi_vintage.tsv")
+    if verdict != "UNDETERMINED":
+        vintage_append(dict(occ_sha256=h, vintage=verdict, folder=folder.name, occ_read_et=f"{occ_read_time(folder):%Y-%m-%d %H:%M:%S}",
+                            method="build.py data test (traded-line change vs known-vintage file)", evidence=txt, written=stamp()))
+    return verdict, txt
+
+
+def yahoo_vintage(y):
+    """Which held OCC close Yahoo's open interest equals (at most 5% of its nonzero lines differ), else 'unknown'."""
+    best = "unknown"
+    for t, p, v in occ_series_reads():
+        if not v:
+            continue
+        r = read_occ_series(p); r = r[r.occ_symbol == "KRE"]
+        m = y[y.openInterest > 0].merge(r, on=["expiry", "strike", "side"])
+        if len(m) >= 100 and (m.openInterest != m.occ_oi).mean() <= 0.05:
+            best = f"{v} close ({int((m.openInterest != m.occ_oi).sum())} of {len(m)} nonzero lines differ from {p.parent.parent.name})"
+    return best
 
 
 # ---------------------------------------------------------------- fetch
@@ -289,7 +384,8 @@ def markings(session):
         if r.Cites.strip() or r.Kind.strip() not in ("zone", "low", "high", "level", "trend line"):
             continue
         anchors = [(a.split("@")[0].strip(), float(a.split("@")[1])) for a in r.Anchors.split(";") if "@" in a]
-        later = L[L.Cites.str.contains(r.ID, regex=False)]
+        # status from OUTCOME rows only: a correction row changes no state (fixed 2026-12-05; CM-KRW-003 showed "CORRECTION")
+        later = L[L.Cites.str.contains(r.ID, regex=False) & (L.Kind.str.strip() == "outcome")]
         status = later.Status.iloc[-1] if len(later) else r.Status.split(" (")[0]
         if r.Kind.strip() == "trend line" and len(anchors) >= 2:
             (d1, p1), (d2, p2) = anchors[0], anchors[-1]
@@ -326,9 +422,12 @@ def build(folder):
     o_all = read_occ_series(occ_path) if occ_ok else pd.DataFrame(columns=["occ_symbol", "expiry", "strike", "side", "occ_oi"])
     o = o_all[o_all.occ_symbol == "KRE"].drop(columns="occ_symbol")
     adj = o_all[o_all.occ_symbol != "KRE"]
-    occ_et = pd.Timestamp(reads["occ_series"]).tz_convert(ET) if occ_ok else None
+    occ_asof = "n/a"; vint_txt = ""
     if occ_ok:
-        occ_asof = session if (str(occ_et.date()) > session or occ_et.hour >= 20) else prev
+        traded = y[(y.last_trade_session == session) & (y.volume.fillna(0) > 0)][["expiry", "strike", "side"]]
+        occ_asof, vint_txt = occ_vintage(folder, occ_path, o, traded, session)
+    stale = occ_ok and occ_asof != "UNDETERMINED" and occ_asof < session
+    y_vint = yahoo_vintage(y)
     out = []; W = out.append
     W(f"KRE LISTED OPTIONS: VOLUME AND OPEN INTEREST. Folder {folder.name}. Built {built} by options/build.py.")
     W("Volume and open interest only. Free data does not show who started a trade, whether it opened or closed, sweeps or blocks; "
@@ -338,11 +437,17 @@ def build(folder):
     W(f"Volume: Yahoo chain via yfinance (one vendor), read {reads['yahoo_start']}..{reads['yahoo_end']}; basis {vol_basis}. "
       f"Yahoo's per-line 'volume' is the volume of the line's LAST TRADING DAY, so only lines whose last trade fell on {session} "
       f"are counted (summing every line would add older days: {int(y.volume.fillna(0).sum()):,} vs {int(y.session_volume.sum()):,}).")
-    W(f"Yahoo open interest: OCC's figure as of the {prev} close, relayed by Yahoo the morning of {session} (inferred from the "
-      f"comparison with OCC below, not stamped by the vendor). Yahoo shows 0 on some lines where OCC shows thousands: a vendor gap.")
+    W(f"Yahoo open interest: equals the OCC figure of the {y_vint} (data test against held OCC files; the vendor stamps nothing). "
+      "Yahoo shows 0 on some lines where OCC shows thousands: a vendor gap.")
     if occ_ok:
-        W(f"OCC open interest: OCC series search (primary), read {reads['occ_series']}; taken as the {occ_asof} close "
-          f"(inferred: OCC does not stamp the file; a read after 20:00 ET is taken as that day's close).")
+        W(f"OCC open interest: OCC series search (primary), read {reads['occ_series']}; AS OF THE {occ_asof} CLOSE. "
+          f"Evidence: {vint_txt}. (OCC does not stamp the file and posts at no fixed hour; the date comes from the data, "
+          "recorded in history/oi_vintage.tsv.)")
+        if stale:
+            W(f"   STALE: OCC has not yet posted the {session} close. No change for {session} is readable from this file: re-pull later; "
+              "never read it as a zero change.")
+        if occ_asof == "UNDETERMINED":
+            W("   UNDETERMINED: the change section below is NOT computed. Label the file by hand in history/oi_vintage.tsv, then rebuild.")
     else:
         W(f"OCC open interest: NOT AVAILABLE this run ({reads.get('occ_series_http')}; {reads.get('occ_series_blocked')}).")
     if occ_ok:
@@ -356,7 +461,7 @@ def build(folder):
         W(f"   Of the {len(idle)} idle lines that differ: {int((idle.openInterest == 0).sum())} show 0 at Yahoo (vendor gap), "
           f"{int(((idle.openInterest > 0) & (idle.occ_oi < idle.openInterest)).sum())} are DROPS (exercise changes open interest without a trade, and "
           f"the largest drops are on deep in-the-money lines; a small one may be a trade Yahoo's last-trade stamp missed), {int(((idle.openInterest > 0) & (idle.occ_oi > idle.openInterest)).sum())} are rises. "
-          f"No rise on an idle line and most traded-{session} lines changed: read as OCC = {session} close, Yahoo = {prev} close.")
+          "Descriptive only: the as-of dates are set by the tests above, not by this table.")
         only = o.merge(y[["expiry", "strike", "side"]], on=["expiry", "strike", "side"], how="left", indicator=True)
         only = only[only._merge == "left_only"]
         W(f"OCC lists {len(only)} standard lines Yahoo's chain omits; they hold {only.occ_oi.sum():,} contracts of open interest.")
@@ -376,7 +481,7 @@ def build(folder):
         lines["occ_oi"] = pd.NA
     lines = lines.sort_values(["expiry", "strike", "side"])
     lines.to_csv(folder / "lines_volume_oi.csv", index=False)
-    oi_col = "occ_oi" if occ_ok else "yahoo_oi"; oi_lbl = f"OCC OI {occ_asof} close" if occ_ok else f"Yahoo OI {prev} close"
+    oi_col = "occ_oi" if occ_ok else "yahoo_oi"; oi_lbl = f"OCC OI {occ_asof} close" if occ_ok else f"Yahoo OI ({y_vint})"
 
     def wide(keys):
         vals = ["session_volume", oi_col] + (["yahoo_oi"] if oi_col != "yahoo_oi" else [])
@@ -398,7 +503,7 @@ def build(folder):
     W(""); W("== (1) TOTALS ==")
     W(f"VOLUME, {vol_basis} (Yahoo): calls {cv:,}, puts {pv:,}, total {cv + pv:,}; put/call VOLUME ratio {pv / max(cv, 1):.2f}")
     W(f"OPEN INTEREST, {oi_lbl}: calls {co:,}, puts {po:,}, total {co + po:,}; put/call OPEN-INTEREST ratio {po / max(co, 1):.2f}")
-    W(f"OPEN INTEREST, Yahoo ({prev} close): calls {cyo:,}, puts {pyo:,}; put/call OI ratio {pyo / max(cyo, 1):.2f}")
+    W(f"OPEN INTEREST, Yahoo ({y_vint}): calls {cyo:,}, puts {pyo:,}; put/call OI ratio {pyo / max(cyo, 1):.2f}")
     W("The volume ratio and the open-interest ratio measure different things (one day's trading vs contracts still open); they are not combined.")
     W(""); W(f"By expiry (volume {session}; OI = {oi_lbl}; Yahoo prior-close OI beside it). File by_expiry.csv:")
     W(be.to_string())
@@ -423,13 +528,23 @@ def build(folder):
         base_lbl, base = f"Yahoo read {pr} (OI as of the {prev_session(pr[:10])} close)", yprev
     else:
         W("(a) No earlier Yahoo chain held."); base = None
-    oprior = [(r, p) for r, p in occ_series_reads() if p.resolve() != occ_path.resolve() and r < reads["occ_series"]]
-    if occ_ok and oprior:
-        r0, p0 = oprior[-1]; o0 = read_occ_series(p0); o0 = o0[o0.occ_symbol == "KRE"]
+    # OCC vs OCC: only a ONE-SESSION change, the file of the close before this file's vintage; expiries on or before the
+    # vintage day are left out of both sides (fixed 2026-12-05; before, the newest earlier read was used whatever its date)
+    held = occ_series_reads()
+    dated = occ_ok and occ_asof not in ("UNDETERMINED", "n/a")
+    oprior = [(r, p, v) for r, p, v in held if dated and v == prev_session(occ_asof) and p.resolve() != occ_path.resolve()]
+    if dated and stale:
+        W(f"(b) OCC: not computed. This file is the {occ_asof} close, the session {session} is not yet posted (see AS-OF).")
+    elif dated and oprior:
+        r0, p0, v0 = oprior[-1]; o0 = read_occ_series(p0); o0 = o0[o0.occ_symbol == "KRE"]
         m = o.merge(o0, on=["expiry", "strike", "side"], how="outer", suffixes=("", "_prior")).fillna(0)
-        m["prior_oi"] = m.occ_oi_prior; m["basis"] = f"OCC vs OCC (primary both), prior read {r0}"
+        m = m[m.expiry > occ_asof]
+        m["prior_oi"] = m.occ_oi_prior
+        m["basis"] = f"OCC {occ_asof} close vs OCC {v0} close (primary both; prior file {p0.parent.parent.name}, read {r0:%Y-%m-%d %H:%M} ET; expiries after {occ_asof} only)"
         chg_frames.append(m)
-    elif occ_ok and base is not None:
+    elif dated and any(v for _, _, v in held if v and v < occ_asof):
+        W(f"(b) OCC: no held file of the {prev_session(occ_asof)} close, so no one-session change; a multi-session change is not computed.")
+    elif dated and base is not None and not any(v for _, _, v in held if v and v != occ_asof):
         m = o.merge(base[["expiry", "strike", "side", "openInterest"]], on=["expiry", "strike", "side"], how="outer").fillna(0)
         m["prior_oi"] = m.openInterest; m["basis"] = f"OCC {occ_asof} close vs {base_lbl}: two vendors named"
         chg_frames.append(m)
@@ -456,7 +571,7 @@ def build(folder):
         sd = m[m["class"].str.startswith("drop")].sort_values("change").head(5)[cols]
         if len(sd):
             W("    Largest drops beyond the day's volume (not ranked above):"); W(sd.to_string(index=False))
-    elif occ_ok:
+    elif occ_ok and not stale and dated:
         W("(b) No earlier snapshot to compare with.")
 
     # ---- (3) open interest near the chart markings
@@ -513,13 +628,13 @@ def build(folder):
     W("File: history/kre_options_volume_daily.csv.")
     W(""); W("== LIMITS ==")
     W("One vendor per figure unless two are named. Yahoo's chain can omit lines OCC lists and shows 0 open interest on some live lines. "
-      "OCC's open-interest file carries no date: its as-of day is inferred from the read time and from the comparison with Yahoo. "
+      "OCC's open-interest file carries no date: its as-of day is set by the data test recorded in history/oi_vintage.tsv. "
       "Run 1 of the two hand runs PROME asked for before this goes into routine.py.")
     (folder / "SUMMARY.txt").write_text("\n".join(out) + "\n")
     (folder / "README.md").write_text(
         f"# KRE options, volume and open interest: {folder.name}\n\n"
         f"Session the volume belongs to: **{session}** ({'end of day' if eod else 'PARTIAL, intraday'}). "
-        f"Yahoo open interest = {prev} close; OCC open interest = {occ_asof if occ_ok else 'n/a'} close (inferred). "
+        f"Yahoo open interest = {y_vint}; OCC open interest = {occ_asof} close (data test, `../history/oi_vintage.tsv`). "
         "Method, caveats and what free data cannot show: `../README.md`. Results: `SUMMARY.txt`.\n\n"
         "| File | What |\n|---|---|\n| source/ | raw Yahoo chain, raw OCC series search, read times from `date` |\n"
         "| lines_volume_oi.csv | every line: session volume (Yahoo), Yahoo OI, OCC OI |\n"
@@ -529,7 +644,7 @@ def build(folder):
     outs = ["lines_volume_oi.csv", "by_expiry.csv", "by_strike.csv", "by_expiry_strike.csv", "oi_change.csv", "oi_near_markings.csv", "SUMMARY.txt", "README.md"]
     manifest_set_outputs(folder / "MANIFEST.tsv", [(f, "built by options/build.py from source/", built, sha(folder / f), (folder / f).stat().st_size, "output")
                                            for f in outs if (folder / f).exists()])
-    hb = [f for f in ("kre_options_volume_daily.csv", "occ_adjusted_symbols_volume.csv") if (HIST / f).exists()]
+    hb = [f for f in ("kre_options_volume_daily.csv", "occ_adjusted_symbols_volume.csv", "oi_vintage.tsv") if (HIST / f).exists()]
     manifest_set_outputs(HIST / "MANIFEST.tsv", [(f, "built by options/build.py from history/source/ + dated Yahoo folders", built, sha(HIST / f),
                                           (HIST / f).stat().st_size, "output") for f in hb])
     print("\n".join(out))
@@ -543,7 +658,7 @@ if __name__ == "__main__":
     if "--fetch" in sys.argv:
         folder = fetch_snapshot()
     else:
-        fs = dated_folders()
+        fs = [d for d in dated_folders() if (d / "source" / "read_times.json").exists()]  # hand-read folders (2026-12-04) have no chain
         if not fs:
             sys.exit("no dated folder held: run with --fetch")
         folder = fs[-1]

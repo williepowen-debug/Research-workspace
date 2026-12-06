@@ -1,1 +1,51 @@
-[{"tool": "db_str_replace", "slug": "79d29858-befa-413c-927a-9749cc329418", "path": "elements/e72", "field": "text", "ifVersion": 2, "idempotencyKey": "krew-e72-rc05-1-limit-20261205", "old_str": "(back above $68.32 60% on the new close). Monday's", "new_str": "(back above $68.32 60% on the new close). ⚠️ Those historical cases cluster in a few crises, so the evidence is weaker than the count of months suggests; the odds stay a judgment. Monday's", "result_version": 3, "readback": "2026-12-05T17:18:00Z version 3, new sentence present", "why": "CATO RC05-1 via PROME packet 2026-12-05: Q32's dependence limit beside the v4 explanation; wording only, no figure changed"}]
+[
+ {
+  "tool": "db_str_replace",
+  "slug": "79d29858-befa-413c-927a-9749cc329418",
+  "path": "elements/e72",
+  "field": "text",
+  "ifVersion": 2,
+  "idempotencyKey": "krew-e72-rc05-1-limit-20261205",
+  "old_str": "(back above $68.32 60% on the new close). Monday's",
+  "new_str": "(back above $68.32 60% on the new close). ⚠️ Those historical cases cluster in a few crises, so the evidence is weaker than the count of months suggests; the odds stay a judgment. Monday's",
+  "result_version": 3,
+  "readback": "2026-12-05T17:18:00Z version 3, new sentence present",
+  "why": "CATO RC05-1 via PROME packet 2026-12-05: Q32's dependence limit beside the v4 explanation; wording only, no figure changed"
+ },
+ {
+  "written": "2026-12-05 22:1x EST, Q30 result and OBS-KRW-091 correction",
+  "ops": [
+   {
+    "op": "update",
+    "path": "elements/e57",
+    "ifVersion": 1,
+    "data": {
+     "text": "- **Credit widening on top of a fall:** no edge (Q28, 231 cases since 1926)\n- **High short interest:** inconclusive; if anything, better returns after (Q29)\n- **Record puts on 12/03:** new positions mostly Jan–Mar, $55–65: shaped like insurance (corrected 12/05: the Jan $66 puts did not close; only Jan $68 did)\n- **Friday's calm day (Q30, read 12/05):** puts still built, +44,364, but under the bar; short-dated $62–66 +17,619. The bet sign needs both: **does not show**. Still reads as insurance"
+    }
+   },
+   {
+    "op": "update",
+    "path": "elements/e60",
+    "ifVersion": 1,
+    "data": {
+     "text": "**Mon 12/7** close: routine + options file"
+    }
+   }
+  ],
+  "result": "versions 2, 2"
+ },
+ {
+  "written": "2026-12-05 22:1x EST, top summary: 'record put buying' -> 'record put volume' (open interest cannot show buyers); Monday's check -> Q30 result",
+  "ops": [
+   {
+    "op": "update",
+    "path": "elements/e72",
+    "ifVersion": 3,
+    "data": {
+     "text": "KRE closed Friday at $66.77, under the $68.32–68.54 support that broke on Wednesday and above Wednesday's $66.01 low. Short interest and Wednesday's record put volume say the market is heavily insured against regional banks; none of this week's tests found a signal in that, and the credit test found no edge. Friday night's trend test did move one line: KRE's November close sat under its 10-month average, which in 100 years of bank stocks came before deep falls more often than volatility explains, so under $60 by 12/31 goes from 8% to 11% (back above $68.32 60% on the new close). ⚠️ Those historical cases cluster in a few crises, so the evidence is weaker than the count of months suggests; the odds stay a judgment. Friday's options file (read Saturday): puts kept building on a calm day, but not in the shape of a bet. Next checks: the Fed on 12/9, inflation on 12/10."
+    }
+   }
+  ],
+  "result": "version 4"
+ }
+]

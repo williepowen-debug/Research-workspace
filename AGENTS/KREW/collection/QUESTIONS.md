@@ -33,7 +33,7 @@
 | Q27 | is Q21's drawdown effect more than volatility? | INCONCLUSIVE (12/03): +7.6 pts per episode beyond volatility-matched days, z 2.91 (bar 3); 1990–2026 +5.7, z 1.59; Q21 leaves the under-$60 line | `studies/2026-12-03_Q27/` |
 | Q28 | weak banks with widening vs calm credit: banks 1926–85 (monthly Baa over Treasury) + KRE 2018–26, pooled and by source | NO EDGE (12/04): further 3% fall 63.6% (44 WEAK-WIDE) vs 56.7% (187 WEAK-CALM), z +0.84; both sources positive; descriptive: deeper 10.5% falls more often after widening (KRE 4 of 12 vs 5 of 49) | `studies/2026-12-04_Q28/` |
 | Q29 | ETF short interest unusually high against its own history: the next 19 sessions against the fund's own drift (KRE plus 14 SPDR ETFs, 2019–2026) | INCONCLUSIVE (12/04): 231 episodes, +1.38 pts over own drift, t 2.95 (bar 3); 2024 on +2.27 (t 3.68); month-clustered t 2.01 (post-hoc); high short interest was followed by slightly BETTER returns; KRE 11/13 is HIGH | `2026-12-04_short-interest-peers/` |
-| Q30 | calm day after the record put day: do puts keep building, and do short-dated $62–66 puts build (OCC file for the 12/04 close) | DEFINED 12/04, NOT READ: reads Monday 12/07 with the OCC file | (not yet) |
+| Q30 | calm day after the record put day: do puts keep building, and do short-dated $62–66 puts build (OCC file for the 12/04 close) | SEEN (12/05): M1 +44,364 FLAT (bar +50,000); M2 +17,619 SHORT-DATED BUILD by the letter; informed-bet sign does NOT show. Its 12/03 reference corrected to +38,271 (a 2KRE line had been read as standard) | `studies/2026-12-05_Q30/` |
 | Q31 | bank stocks' slow trend readings down (12-month trend, 10-month average, both): deep further falls within a month? | INFORMATIVE ×3 (12/04): a further 10.5% fall within 21 sessions after MA10 DOWN 13.1% of 283 month-ends vs 1.9% (z +7.90; 1990 on 12.5% vs 0.9%); T12 z +6.64; BOTH z +7.34; KRE alike, descriptive; median return after still positive. Superseded on the odds by Q32 | `studies/2026-12-04_Q31/` |
 | Q32 | is Q31's effect more than volatility? (Q27's method) | MA10 INFORMATIVE (12/04): 37 hits vs 22.4 volatility-matched expected, z +3.39; 1990–2026 12.5% vs 6.1% (OR 2.21), not fragile; under-$60 line 8.8% → 11% (v4). T12 z +2.09, BOTH z +2.49: INCONCLUSIVE, no year-end watch | `studies/2026-12-04_Q32/` |
 | SET 3–5 | episodes, events, rates, calendar, holders, liquidity, rebalance, earnings, volatility, sisters, intraday | per folder README | `FACT_SHEET.md` |
@@ -190,6 +190,8 @@
 **Outcomes per case, from the situation-day close:** KRE return at 5, 21 and 63 sessions; KRE minus SPY at 21 and 63; any close 5% or more further below within 21 sessions.
 **Pre-stated reading:** SPLIT is TESTED, INFORMATIVE if its 21-session median KRE return differs from MARKET's by 3 points or more AND from DRIFT's by 3 points or more AND SPLIT has at least 8 episodes; TESTED, NO EDGE if both differences are under 3 points with at least 8 episodes; otherwise TOO FEW TO SAY, with counts. Readings graded: 1. Everything else is descriptive.
 **Today:** 12/03 qualifies only if its settled close meets all three conditions (FRED's 12/03 DGS10 posts the next day). It is in no count.
+
+**12/03 settled (added 2026-12-05):** it does NOT qualify: KRE −2.09% (needs −3.0%), DGS10 +1 bp (5.07 to 5.08; needs 0 or lower). OBS-KRW-095.
 
 ## Q9 — A KRE put-volume spike on a down day: what followed? (written 2026-12-03 12:26 ET (`date`), BEFORE any outcome is read; Will's word in KREW's window 12:26 ET, "yes go ahead")
 
@@ -446,6 +448,8 @@
 **Mapping, fixed now:** no odds line moves (positioning is rung 3, weight 0). If the informed-bet sign shows: tell Will that session, send REGINALD one ASK (is there a named bank event?), and raise the "someone knows something" estimate from "well under one in five" in words, with the file cited. If FLAT or UNWIND: record that the informed reading weakened. Every state goes to TERRY as context.
 
 **Limits:** one day; thresholds unranked against history; open interest nets both sides; a market maker's hedge and an investor's bet look the same here.
+
+**Run 2026-12-05 21:58 ET** (`studies/2026-12-05_Q30/`; definition above unchanged): vintage check passed (257 of 286 lines that traded 12/04 changed; file read 21:56 ET). **M1 +44,364 (1,843,184 to 1,887,548): FLAT. M2 +17,619 (326,821 to 344,440): SHORT-DATED BUILD by the letter. The informed-bet sign does NOT show**; by the mapping the informed reading is recorded as weakened, no ASK to REGINALD, no odds move, state to TERRY. **Correction to the reference above:** "+30,259 to 341,821 open" came from a hand read that took the non-standard 2KRE Jan-27 $66 put (15,000) for the standard line (23,041); the 12/03 bucket change is +38,271 to 326,821. Half of it is 19,136, so the +15,000 threshold is below the half-size reasoning written beside it; applied as written. The verdict does not depend on it (M1 FLAT).
 
 ## Q31 — When bank stocks' slow trend readings turn down (12-month trend, month-end close against its 10-month average, or both), do deep further falls follow more often? (written 2026-12-04 21:2x EST (`date` 21:18 at start), BEFORE any forward outcome is read; Will in this window 21:18 ET: "yes go ahead" to KREW's plan of 21:10 ET)
 

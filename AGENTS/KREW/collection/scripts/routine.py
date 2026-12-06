@@ -215,8 +215,26 @@ def readings(asof, run, refresh_members, notes):
             "FINRA consolidated short interest; State Street shares", "REPRODUCED (FINRA + official)", f"settlement date; read from {f.parent.name} (not refreshed by the routine)")
         notes.append(f"short interest: newest held {f.parent.name}, settlement {si.index[-1].date()} (refresh with that folder's build.py)")
     else: notes.append("SKIPPED short interest: no *_short-interest folder held")
-    f = newest("*_options-oi/oi_by_expiry.csv")
-    if f is not None:
+    # options open interest (fixed 2026-12-05): OCC's file of known vintage from options/history/oi_vintage.tsv, newest on or
+    # before asof; before, this read the 12/01-close Yahoo snapshot of tranche A6 every session
+    vl = C / "options" / "history" / "oi_vintage.tsv"; occ_done = False
+    if vl.exists():
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("kre_options_build", C / "options" / "build.py"); ob = importlib.util.module_from_spec(spec); spec.loader.exec_module(ob)
+        v = pd.read_csv(vl, sep="\t", dtype=str); v = v[v.vintage <= str(pd.Timestamp(asof).date())].sort_values("vintage")
+        for _, r in v[::-1].iterrows():
+            p = C / "options" / r.folder / "source" / "occ_series_search_KRE.txt"
+            if p.exists() and sha(p) == r.occ_sha256:
+                o = ob.read_occ_series(p); o = o[(o.occ_symbol == "KRE") & (o.expiry > r.vintage)]
+                put, call = o[o.side == "put"].occ_oi.sum(), o[o.side == "call"].occ_oi.sum()
+                add("Options open interest", "put/call open-interest ratio, all expiries (plain counts)", f"{put / call:.2f}", pd.Timestamp(r.vintage),
+                    f"puts {put:,}, calls {call:,}; expiries after {r.vintage}", "OCC series search, symbol KRE (2KRE kept apart)", "REPRODUCED (OCC, primary)",
+                    f"from options/{r.folder} (vintage by data test, oi_vintage.tsv); not refreshed by the routine: run options/build.py --fetch; dealer positioning HENRY's, implied vol VIOLET's")
+                notes.append(f"options open interest: OCC {r.vintage} close from options/{r.folder}" + ("" if r.vintage == str(pd.Timestamp(asof).date()) else f" (OLDER than {pd.Timestamp(asof).date()}: fetch the newer file)"))
+                occ_done = True; break
+    f = None if occ_done else newest("*_options-oi/oi_by_expiry.csv")
+    if occ_done: pass
+    elif f is not None:
         oi = pd.read_csv(f); read_day = pd.Timestamp(f.parent.name[:10]); oi_asof = read_day - pd.offsets.BDay(1)
         add("Options open interest", "put/call open-interest ratio, all expiries (plain counts)", f"{oi.put.sum() / oi.call.sum():.2f}", oi_asof, "", f"Yahoo option chain read {read_day.date()}",
             "REPORTED-ONLY (one vendor)", f"from {f.parent.name} (not refreshed by the routine); dealer positioning HENRY's, implied vol VIOLET's")

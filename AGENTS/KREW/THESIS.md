@@ -53,12 +53,12 @@
 
 - **Regime now:** no bank, credit, funding or regulator event (REGINALD); the odds above cover a market-driven sector move. **A bank-specific event named by REGINALD suspends them:** the view then says the odds do not cover it, until a test or a rule says otherwise.
 - **The view is wrong if:** a close above $68.54 within 5 sessions (the break was noise); KRE rising on yield-up days more than once; shares outstanding falling with price and KBWB without refilling (an exit from the fund); the KRE–KBWB correlation under 0.75.
-- **Watch list (each would move the regime or test a line, never by itself the odds):** the Baa spread (FRED BAA10Y) up 20 bp or more over 20 sessions while KRE is 5% or more down over 20 (a regime watch, no longer a candidate rule: Q28 NO EDGE; −2 bp at 12/03 with KRE −7.7% over 20 sessions: WEAK-CALM); LIQUID's funding alarm arming (SOFR99 − IORB +30 bp on 2 ordinary days; +17 at 12/02); Fed repo facility use of $15B or more on an ordinary day (one past case, 2/2026, then −11.8%); a bank-specific event named by REGINALD.
-- **Unknown, and what would resolve it:** who opened the 12/03 puts (OCC open interest, posted the morning of 12/04; the 20:44 ET file was still the 12/02 close); 12/03 shares outstanding (State Street); whether the crypto and encryption fear has a channel into banks (REGINALD's; Q22 detected none inside KRE's cross-section, which does not exclude one).
+- **Watch list (each would move the regime or test a line, never by itself the odds):** the Baa spread (FRED BAA10Y) up 20 bp or more over 20 sessions while KRE is 5% or more down over 20 (a regime watch, no longer a candidate rule: Q28 NO EDGE; −2 bp at 12/03 with KRE −7.7% over 20 sessions: WEAK-CALM); LIQUID's funding alarm arming (SOFR99 − IORB +30 bp on 2 ordinary days; +17 at 12/02, +12 at 12/03, NOT ARMED, LIQUID 12/04); Fed repo facility use of $15B or more on an ordinary day (one past case, 2/2026, then −11.8%); a bank-specific event named by REGINALD.
+- **Unknown, and what would resolve it:** whether the put openers bought or sold (open interest cannot say; Q30, 12/04: +44,364 on a calm day, FLAT, no informed-bet sign; OBS-KRW-090, -091 corrects the 12/03 line count); whether the crypto and encryption fear has a channel into banks (REGINALD's; Q22 detected none inside KRE's cross-section, which does not exclude one).
 
 ## 4. Inputs, named (never restated as KREW's own)
 
-REGINALD's read and `REG-T-01` (KRE under $60, UN-FIRED, $7.02 away at the 12/03 close); HENRY's KRE bands ($65, $62, $60, NOT FIRED 12/02). TERRY holds construction. Will holds KRE puts: these odds are an input, never a position recommendation.
+REGINALD's read and `REG-T-01` (KRE under $60, UN-FIRED, $6.77 away at the 12/04 close; REGINALD 12/04 19:24 ET); HENRY's KRE bands ($65, $62, $60, NOT FIRED 12/02). TERRY holds construction. Will holds KRE puts: these odds are an input, never a position recommendation.
 
 ## 5. Retired claims (never revive without a new test)
 

@@ -1,0 +1,132 @@
+KRE LISTED OPTIONS: VOLUME AND OPEN INTEREST. Folder 2026-12-04_2. Built 2026-12-05T21:56:02-0500 by options/build.py.
+Volume and open interest only. Free data does not show who started a trade, whether it opened or closed, sweeps or blocks; nothing here says buyers or sellers. No dealer positioning, gamma, max pain or implied volatility (HENRY's and VIOLET's).
+
+== AS-OF DATES AND BASIS ==
+Volume: Yahoo chain via yfinance (one vendor), read 2026-12-05T21:55:49-0500..2026-12-05T21:56:00-0500; basis 2026-12-04 regular session, read 2026-12-05 21:56 ET after the close. Yahoo's per-line 'volume' is the volume of the line's LAST TRADING DAY, so only lines whose last trade fell on 2026-12-04 are counted (summing every line would add older days: 200,600 vs 125,539).
+Yahoo open interest: equals the OCC figure of the 2026-12-03 close (17 of 973 nonzero lines differ from 2026-12-04) (data test against held OCC files; the vendor stamps nothing). Yahoo shows 0 on some lines where OCC shows thousands: a vendor gap.
+OCC open interest: OCC series search (primary), read 2026-12-05T21:56:01-0500; AS OF THE 2026-12-04 CLOSE. Evidence: 257 of 286 lines that traded 2026-12-04 differ from the 2026-12-03-close file (2026-12-04). (OCC does not stamp the file and posts at no fixed hour; the date comes from the data, recorded in history/oi_vintage.tsv.)
+Vintage evidence (OCC vs Yahoo open interest, lines by Yahoo's last-trade day): last trade 2026-12-03: 3 of 178 lines differ; last trade 2026-12-04: 263 of 292 lines differ; last trade before 2026-12-03: 104 of 636 lines differ.
+   Of the 104 idle lines that differ: 87 show 0 at Yahoo (vendor gap), 17 are DROPS (exercise changes open interest without a trade, and the largest drops are on deep in-the-money lines; a small one may be a trade Yahoo's last-trade stamp missed), 0 are rises. Descriptive only: the as-of dates are set by the tests above, not by this table.
+OCC lists 378 standard lines Yahoo's chain omits; they hold 19,577 contracts of open interest.
+Yahoo: 18 expiries 2026-12-11..2029-01-19, 1106 lines. OCC: 1484 standard KRE lines (19 expiries); adjusted/non-standard symbols ['2KRE'] hold 144,500 contracts, kept apart.
+
+== (1) TOTALS ==
+VOLUME, 2026-12-04 regular session, read 2026-12-05 21:56 ET after the close (Yahoo): calls 25,465, puts 100,074, total 125,539; put/call VOLUME ratio 3.93
+OPEN INTEREST, OCC OI 2026-12-04 close: calls 522,673, puts 1,897,660, total 2,420,333; put/call OPEN-INTEREST ratio 3.63
+OPEN INTEREST, Yahoo (2026-12-03 close (17 of 973 nonzero lines differ from 2026-12-04)): calls 492,750, puts 1,825,972; put/call OI ratio 3.71
+The volume ratio and the open-interest ratio measure different things (one day's trading vs contracts still open); they are not combined.
+
+By expiry (volume 2026-12-04; OI = OCC OI 2026-12-04 close; Yahoo prior-close OI beside it). File by_expiry.csv:
+            call_vol  put_vol  call_oi  put_oi  call_oi_yahoo_prev  put_oi_yahoo_prev  put_call_vol_ratio  put_call_oi_ratio
+expiry                                                                                                                      
+2026-12-04         0        0     9465   10112                   0                  0                 NaN               1.07
+2026-12-11       434    10011     5110   27424                4750              22559               23.07               5.37
+2026-12-18      7645    34436   111796  464392              107351             458898                4.50               4.15
+2026-12-24        29      542     2662    5365                2641               4841               18.69               2.02
+2026-12-31      2434     6324     3819   23396                1452              17525                2.60               6.13
+2027-01-08         2       24     1386    3103                1385               3083               12.00               2.24
+2027-01-15      4069    21736   164830  622490              161779             600976                5.34               3.78
+2027-01-22         6     4376      317    2195                 314                 11              729.33               6.92
+2027-03-19      5950     7229    83545  272719               80037             268743                1.21               3.26
+2027-03-31         0       92     2815   23673                2322              17925                 NaN               8.41
+2027-05-21       132      291     1082   29023                 953              28997                2.20              26.82
+2027-06-17      1968     1529    46010  140429               44090             140249                0.78               3.05
+2027-06-30         1       79      875    3848                 807               3701               79.00               4.40
+2027-09-17       278     7046    27072  101899               26841              96241               25.35               3.76
+2027-09-30        23        0      529     470                 485                470                0.00               0.89
+2027-12-17      1649     1662    49268   71757               47990              70482                1.01               1.46
+2028-01-21        53     3064     6989   57481                5738              55465               57.81               8.22
+2028-12-15       276      278     2953   32297                2303              31514                1.01              10.94
+2029-01-19       516     1355     2150    5587                1512               4292                2.63               2.60
+
+Ten largest VOLUME lines, 2026-12-04 (Yahoo volume; OCC OI 2026-12-04 close). Volume says contracts changed hands, not in which direction:
+    expiry side  strike  session_volume  occ_oi
+2026-12-18  put    67.0           11850   26376
+2026-12-18 call    72.0            6522   18233
+2026-12-18  put    64.0            5498    9103
+2027-01-15  put    56.0            5001   11958
+2027-03-19  put    60.0            4414   49072
+2026-12-18  put    66.0            3659   17382
+2027-01-15  put    65.0            3586   82923
+2026-12-18  put    70.0            3584   21198
+2026-12-31  put    70.0            3502    4466
+2026-12-18  put    65.0            3418   39822
+By strike, all expiries: by_strike.csv. By expiry and strike: by_expiry_strike.csv. Every line: lines_volume_oi.csv.
+
+== (2) CHANGE IN OPEN INTEREST ==
+(a) Yahoo now (read 2026-12-05T21:56-05:00) vs Yahoo prior (read 2026-12-03T20:44-05:00, options/2026-12-03_2/source/yahoo_kre_option_chain.csv): 407 of 1161 lines changed, net +127,297.
+(b) OCC 2026-12-04 close vs OCC 2026-12-03 close (primary both; prior file 2026-12-04, read 2026-12-04 13:07 ET; expiries after 2026-12-04 only): 266 lines changed. Net change on the lines that fit one day of trading: +63,744.
+    Excluded from the ranking: 0 increases larger than the day's volume (sum +0; Yahoo showed 0 or too little on the prior read) and 4 drops larger than the day's volume (sum -2,119; exercise of in-the-money lines can do this, or a vendor gap). Listed in oi_change.csv.
+    Ten that GREW most (one-day changes):
+    expiry side  strike  prior_oi  occ_oi  change  session_volume
+2027-03-19  put    60.0   44663.0   49072    4409            4414
+2026-12-18 call    72.0   14497.0   18233    3736            6522
+2027-01-15  put    56.0    8284.0   11958    3674            5001
+2026-12-31  put    70.0    1047.0    4466    3419            3502
+2027-09-17  put    50.0    2145.0    5430    3285            3288
+2027-01-15  put    66.0   23041.0   26096    3055            3375
+2027-01-15  put    65.0   80134.0   82923    2789            3586
+2027-03-19 call    68.0     777.0    2863    2086            2448
+2027-01-15  put    67.0    9831.0   11506    1675            2576
+2027-01-15  put    70.0    7497.0    9144    1647            1691
+    Ten that SHRANK most (one-day changes):
+    expiry side  strike  prior_oi  occ_oi  change  session_volume
+2026-12-18  put    67.0   32062.0   26376   -5686           11850
+2026-12-11  put    69.5    2875.0    2433    -442             500
+2027-03-19 call    74.0   17172.0   16969    -203             288
+2027-06-17  put    70.0   22877.0   22702    -175             306
+2027-03-19 call    73.0    5318.0    5193    -125             127
+2027-12-17  put    69.0    2262.0    2162    -100             200
+2027-03-19 call    75.0   20583.0   20506     -77             454
+2027-01-15  put    59.0    7618.0    7568     -50             178
+2027-05-21  put    45.0   15072.0   15027     -45              70
+2027-03-31  put    60.0    5124.0    5090     -34              61
+    A rise in open interest means more contracts are open than the day before; it does not say which side opened them.
+    Largest drops beyond the day's volume (not ranked above):
+    expiry side  strike  prior_oi  occ_oi  change  session_volume
+2027-03-19  put    65.0   57291.0   55229   -2062             505
+2027-06-17 call    75.0    2516.0    2484     -32               0
+2027-06-17 call    70.0   24051.0   24027     -24               0
+2026-12-11  put    72.5      97.0      96      -1               0
+
+== (3) OPEN INTEREST WITHIN 1% OF EACH CHART MARKING (OCC OI 2026-12-04 close; descriptive only, never a gate or trigger) ==
+A 'large' line is 10,000 contracts or more of open interest on one expiry, strike and side (fixed before reading).
+CM-KRW-001 zone 77.92-77.93 [OPEN]; band 77.14-78.71: calls 14,660 / puts 10,986 open across 2 strikes; large lines: 1
+    2027-01-15 put 78: 10,859
+CM-KRW-002 zone 68.32-68.54 [TESTED-BROKE 2026-12-03 close 67.02]; band 67.64-69.23: calls 25,786 / puts 179,106 open across 3 strikes; large lines: 4
+    2026-12-18 put 69: 66,363
+    2026-12-18 put 68: 33,628
+    2027-03-19 put 68: 25,041
+    2027-01-15 put 68: 23,856
+CM-KRW-003 zone 70.35-70.71 [OPEN]; band 69.65-71.42: calls 70,626 / puts 131,281 open across 3 strikes; large lines: 5
+    2026-12-18 put 71: 37,999
+    2027-06-17 call 70: 24,027
+    2027-06-17 put 70: 22,702
+    2026-12-18 put 70: 21,198
+    2027-01-15 call 71: 13,478
+CM-KRW-004 trend line value 72.73 on 2026-12-04 (-0.0667/session from 2026-11-04, sessions counted in prices/KRE.csv) [OPEN]; band 72.00-73.46: calls 21,434 / puts 38,401 open across 2 strikes; large lines: 1
+    2027-01-15 put 73: 24,297
+CM-KRW-005 low 62.62 [OPEN]; band 61.99-63.25: calls 2,549 / puts 162,565 open across 2 strikes; large lines: 4
+    2027-01-15 put 62: 82,417
+    2026-12-18 put 63: 29,022
+    2026-12-18 put 62: 17,520
+    2027-01-15 put 63: 10,433
+CM-KRW-006 high 78.78 [OPEN]; band 77.99-79.57: calls 21,311 / puts 11,345 open across 2 strikes; large lines: 1
+    2027-01-15 put 78: 10,859
+CM-KRW-007 low 36.08 [OPEN]; band 35.72-36.44: calls 0 / puts 218 open across 1 strikes; large lines: 0 (none)
+Every line inside each band: oi_near_markings.csv. Where open interest sits says nothing about who holds it or what price will do.
+
+== (4) HISTORY: TOTAL DAILY KRE OPTIONS VOLUME AND PUT/CALL VOLUME RATIO ==
+OCC volume query (primary), 2024-12-02..2026-12-04, 504 sessions (OCC's free query reaches back 2 years only). Counted from OCC's cleared quantity / 2, symbol KRE only (adjusted symbols in occ_adjusted_symbols_volume.csv).
+Latest OCC session 2026-12-04: calls 25,527, puts 103,581, total 129,108, put/call volume ratio 4.06.
+   percentile within the 504 OCC sessions held (share of days at or below): total 77th; ratio 90th. Median total 76,004; median ratio 1.42.
+   last 20 OCC sessions: median total 90,493, median ratio 4.85
+   last 63 OCC sessions: median total 72,962, median ratio 2.44
+   last 252 OCC sessions: median total 70,400, median ratio 1.78
+Cross-check, one session from both sources: 2026-12-02: OCC total 60,253 vs Yahoo 59,292 (Yahoo/OCC 0.984)
+Cross-check, one session from both sources: 2026-12-03: OCC total 337,440 vs Yahoo 334,424 (Yahoo/OCC 0.991)
+Cross-check, one session from both sources: 2026-12-04: OCC total 129,108 vs Yahoo 125,539 (Yahoo/OCC 0.972)
+File: history/kre_options_volume_daily.csv.
+
+== LIMITS ==
+One vendor per figure unless two are named. Yahoo's chain can omit lines OCC lists and shows 0 open interest on some live lines. OCC's open-interest file carries no date: its as-of day is set by the data test recorded in history/oi_vintage.tsv. Run 1 of the two hand runs PROME asked for before this goes into routine.py.
