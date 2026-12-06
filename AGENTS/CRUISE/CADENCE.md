@@ -7,7 +7,7 @@
 
 | # | Trigger | Owner | Why it wakes CRUISE |
 |---|---------|-------|---------------------|
-| 1 | ✅ ~~CCL Q3 print 2026-09-29~~ | — | **RESOLVED 9/29** (CRU-07/08/10 ✅, CRU-09 ❌ 10/3). Next CCL print = Q4 FY26, ~late Dec (date not announced). |
+| 1 | ✅ ~~CCL Q3 print 2026-09-29~~ | — | **RESOLVED 9/29** (CRU-07/08/10 ✅, CRU-09 ❌ 10/3). Next CCL print = Q4 FY26, ~late Dec (date not announced as of 2026-12-05 21:54 ET, KB-CRU-281; PROME DOCKET L1315 re-checks 12/10, then registers the print wake). |
 | 1a | ✅ ~~RCL Q3 FY26 — call 2026-10-27~~ | — | **GRADED 2026-10-28** (one day late; WALTER SIG-W-20261029-009 carrier): G1 ABOVE · G3 RAISED · G4 RAISED · G5 STRONGER · G7 BELOW · ladder 32.58%. Exit rule 1 limb 2 NOT FIRED. `WATCHLIST_RCL_Q3.md` § Additions; KB-CRU-203..205. Next RCL print = Q4 FY26, ~late Jan (date not announced). |
 | 1b | ✅ **RELEASE GRADED 2026-10-29 (L714): FY guide RAISED ⇒ exit rule 1 limb 1 FIRED; 10-Q (filed 10/29, acc 0001104659-26-120217) GRADED 2026-11-05, KB-CRU-225..232; D2 and B3 stay open to the Q4 print, 10-K or transcript** · **NCLH Q3 FY26 — Thu 2026-10-29 06:30 ET release / 08:30 ET call** (primary IR release October 15 #833, read October 19; KB-CRU-165) | CRUISE (EDGAR + IR) | Exit rule 1 limb 1 (a guide raise kills the K); `VX-CRU-05` re-test; CRU-11's NCLH leg. **Reading guide: `WATCHLIST_NCLH_Q3.md`** (A–E, every bar from a primary), plus `research/2026-10-25_ports/EARNINGS_READINESS.md`. |
 | 1c | **CRU-11 grade — 2026-11-14 close** | PROME DOCKET L606 | Will-approved ratio-form K-shape test; grade carries both endpoint readings + sources. |
