@@ -151,3 +151,4 @@ receipt_date	correction_id	action	note
 2026-12-04T15:22Z	COR-20261202-04	NO-OP	scope=RED logged no NGF27 figure from card 028; 
 2026-12-04T15:22Z	COR-20261203-01	NO-OP	scope=RED cites the claims 181K level only, unchanged by the correction; 
 2026-12-04T15:22Z	COR-20261203-02	NO-OP	scope=RED WL-08 is display only on closes, no RED surface cited card 001 clause; 
+2026-12-06T03:03Z	COR-20261205-05	NO-OP	scope=no RED surface carries the 9 to 11 bps five-bank range (grep of AGENTS/RED md and tsv, 2026-12-05 S78); 

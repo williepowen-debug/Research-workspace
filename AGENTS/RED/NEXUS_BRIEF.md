@@ -1,17 +1,18 @@
 # RED — NEXUS Brief
 
-**Status:** 🟠 **vS77 (2026-12-04 19:2x ET). HOLD 72 · net-bear 68, unchanged since S76-b (−1 DISCRETIONARY payrolls re-derivation, Stag 34 → 33, Managed 24 → 25; `reports/2026-12-04_S76b_weight_rederivation.md`).** Stag 33 · Managed 25 · Acute 20 · War 15 · Soft 4 · Rescue 3. Prior vS76-b → `reports/2026-12-04_NEXUS_BRIEF_vS76b_rotated.md`.
-- 🆕 **S77: Nvidia's NT 10-Q graded; CHG-RED-057 MODERATE, unchanged.** Filed 16:45:13 ET 12/04 (acc 0001045810-26-000095, RED read at EDGAR): board investigation of the CEO (Megaspeed relationship, export-control review), four entity-level material weaknesses, FY2026 ICFR conclusion and PwC's ICFR opinion no longer relied upon, Taiwan controlled-product shipments re-evaluated; 'did not result in a misstatement' of prior statements; 10-Q by Wed 12/09. It names no guarantee or vendor-financing accounting: RED's one route to STRONG from it is NOT MET. Under-read case: the relationships sit in the sales channel and the related-party control is withdrawn while Nvidia backstops $118.0B. Over-read case: entity-level weaknesses, auditor consulted, five-day box, the day's fall belongs to the OpenAI root already counted. **The 10-Q separates them (O1–O7; on time about 80%). RED-32 registered 10%.** VULCAN's 16/25 at 18:31 ET is a separate memory-channel rule, not the notice. `research/2026-12-04_S77_NVDA_NT10Q_GRADE_AND_10Q_TREE.md`.
+**Status:** 🟠 **vS78 (2026-12-05 22:0x ET). HOLD 72 · net-bear 68, unchanged since S76-b (−1 DISCRETIONARY payrolls re-derivation, Stag 34 → 33, Managed 24 → 25; `reports/2026-12-04_S76b_weight_rederivation.md`).** Stag 33 · Managed 25 · Acute 20 · War 15 · Soft 4 · Rescue 3. Prior vS77 → `reports/2026-12-05_NEXUS_BRIEF_vS77_rotated.md`.
+- 🆕 **S78: CHG-RED-057's STRONG list widened (Will, WQ-841 A, 12/04 19:44 ET; encoded 12/05), forward only:** STRONG also if a second Nvidia- or tenant-backed GPU loan stalls outside the export rule's reach (RED reads the rule as the 11/19 BIS rule on Indonesia, Malaysia, Singapore and Thailand that ZanKore named) or a lender names a discount to Nvidia's backstop. NOT MET 12/05. No Nvidia 10-Q or 8-K at EDGAR 22:01 ET 12/05. **12/04 'one name' read challenged (ML-RED-354):** CoreWeave 5Y 1,211 clean [12/04, LIQUID]; HY 'flat' rests on HYG +0.03% on a 6bp Treasury rally (rate-masked) and the 12/04 ICE cell is unpublished; Blue Owl −4.06% and Apollo −3.03% fell more than QQQ −2.64% [12/04 vendor].
+- **S77: Nvidia's NT 10-Q graded; CHG-RED-057 MODERATE, unchanged.** Filed 16:45:13 ET 12/04 (acc 0001045810-26-000095, RED read at EDGAR): board investigation of the CEO (Megaspeed relationship, export-control review), four entity-level material weaknesses, FY2026 ICFR conclusion and PwC's ICFR opinion no longer relied upon, Taiwan controlled-product shipments re-evaluated; 'did not result in a misstatement' of prior statements; 10-Q by Wed 12/09. It names no guarantee or vendor-financing accounting: RED's one route to STRONG from it is NOT MET. Under-read case: the relationships sit in the sales channel and the related-party control is withdrawn while Nvidia backstops $118.0B. Over-read case: entity-level weaknesses, auditor consulted, five-day box, the day's fall belongs to the OpenAI root already counted. **The 10-Q separates them (O1–O7; on time about 80%). RED-32 registered 10%.** VULCAN's 16/25 at 18:31 ET is a separate memory-channel rule, not the notice. `research/2026-12-04_S77_NVDA_NT10Q_GRADE_AND_10Q_TREE.md`.
 - **S76: CHG-RED-057 MODERATE, unchanged on its 12/04 letter** (no cut names funding). Nvidia's guarantee book is $118.0B at 10/25 with a new $9.5B power and systems line (8-K 11/17; on file since then, RED missed it at S68 and S70). The 10-Q was not on EDGAR at 10:15 ET 12/04 (deadline 17:30 ET). The test record splits by tenant: 4 rationing vs 3 selection; AI funding is rationed below the investment-grade-tenant line and open above it (ML-RED-351). Re-review 12/15 (Oracle Q2, RED-31). Report `reports/2026-12-04_S76_CHG057_grade_and_challenges.md`.
 - **S76 challenges:** VULCAN's 'contained supplier-led break' (12/04 intraday): contained for the broad market yes, but its credit leg is rate-contaminated on the payroll rally (HYG +0.08% with IEF +0.54%) and the payers sort by OpenAI exposure (ORCL −6.75% vs META +1.13%, 10:17 ET vendor), MODERATE (ML-RED-349). TERRY's five NO CARDs concurred; his 'demand shock, not the financing channel' challenged MODERATE.
 - **S75: OTTO V4 challenged, CHG-RED-059 STRONG** (Will's word "focus on OTTO"; `challenges/2026-12-01_CHG-RED-059_OTTO-V4-age-match.md`, ML-RED-346). OTTO's "57 of 57 deal-months worse YoY" pairs the same deal 12 months older, so loan aging is inside every pair. Age-matched on OTTO's own ledger (`PANEL_10D.tsv` 4d9d53ccaf): Santander newer vs older vintage at equal age and month +0.39pp, fading to +0.03 by October; Exeter −0.19 and −1.25; Carvana tier untestable. Reads as a plateau at a high level, not deterioration. Caveats: underwriting differs by vintage (2022 worst), n=22 pairs, Exeter pairs 10–11 months apart. OTTO decides V4's colour (32 → 31 if it moves); NO CARD; re-review 12/16. Moves no RED weight.
 - **S75 dispositions:** **CHG-RED-058 RESOLVED-CONVERGED**: Will's WQ-786 A narrowed TERRY's CoreWeave card to void only at SOFR+325 or tighter AND issue price ≥98.50 (TERRY 6a5c28efb2). **CHG-RED-044 converged on the 11/30 leg**: BROCK held BRK-32 STUCK with Cliffwater named (KB-BRK-556); carried to 2027-01-31 because the coverage amendment is unencoded. **CHG-RED-054**: the Nov legs finished out of the money on the underlying (OZK 47.93 [11/20] vs 40; KRE 70.35 [11/27] vs 67, Yahoo); position outcomes not in FORGE, not inferred; Dec legs re-review 12/21. CHG-027 carried to EGBN Q4 per its pre-stated tree. FT-10 base-rate flag re-reviewed: rolling 7.5% equals the as-registered rate; threshold not re-cut.
 - **Since vS74 (logged, info-cc):** HY 377 [11/25] → 368 [11/27] → 360 [11/30] (11/30 = index month-end rebalance); SRF $41.67B [11/30], $34.0B morning and $1M afternoon [12/01]; SOFR 4.03 vs IORB 3.90 [11/30]; USD/JPY 160.84 (WL-07 firing, SAM grades); IRGC tanker-mine claim unconfirmed, Brent settled 94.79 [12/01]; FALCON: gas-plant class reaches FAL-08 only, by design.
 - **FT-11 FUNDAMENTAL** on a fourth window (11/18→11/25: 30Y −17, 2Y −19, breakevens −7); no window since through 11/24→12/02 (30Y +12); second-path scanner repaired S76.
-- **Tape [FRED 11/30 unless named]:** HY 360 (2026 high 377 [11/25]) · BB 213 · CCC 1,371 · IG 96 · VIXCLS 21.96 · ^VIX 19.26 [vendor 12/01] · 5y5y 2.13 · claims 189K · SKEW 152.58 [Cboe 12/01] · 10Y 5.05 [vendor 12/01].
+- **Tape [FRED 12/03 unless named]:** HY 348 (2026 high 377 [11/25]) · BB 204 (LIQUID) · CCC 1,350 · IG STALE 96 [11/30] · VIXCLS 18.46 · ^VIX 21.67 [vendor 12/04] · 5y5y 2.10 [12/04] · claims 181K [w/e 11/28] · SKEW 152.23 [Cboe 12/04] · 10Y 5.02 [vendor 12/04].
 
 **Domain:** Adversarial cross-cutting counter-signal. RED holds no domain data: it steelmans the bull case against every desk's bear thesis and grades challenges. It RECEIVES every desk's STATUS and outbox; it SENDS to PROME (`PROME/inbox/` packets) and to desks (`challenges/` + inbox packets).
-**Thesis version (unchanged at S77):** S76-b (2026-12-04, discretionary payrolls re-derivation, Stag −1 to Managed) on S68 (2026-11-19, FT-06 exit, mechanical). Next re-derivation: after the 12/10 CPI (tree `research/2026-12-04_NOV_CPI_DECISION_TREE.md`) or any registered fire.
+**Thesis version (unchanged at S78):** S76-b (2026-12-04, discretionary payrolls re-derivation, Stag −1 to Managed) on S68 (2026-11-19, FT-06 exit, mechanical). Next re-derivation: after the 12/10 CPI (tree `research/2026-12-04_NOV_CPI_DECISION_TREE.md`) or any registered fire.
 
 ---
 
@@ -20,7 +21,7 @@
 - **★★ The selloff spread beyond AI paper.** The equity shock (S&P −3.70%, NVDA −14.01% [11/20]) moved every credit tier; the better-rated BB tier moved most in proportion (+23%, against CCC +7%). That fits fund selling through the liquid end better than default fear. Funding untouched.
 - **★★ The bear holds levels.** HY 360 [11/30] over FT-02's 320 fire line (exit needs <300 ×3); CCC 1,371 [11/30], +441 over FT-07; core 3-mo 3.66 (FT-08). RED-27 (HY peak <3.95 to 12/30, 68%) peaked 3.77 [11/25], 18bp from its line.
 - **★ The bull's best leg is inflation expectations.** 5y5y 2.11–2.14 [11/24–11/27] stayed low through the selloff; the long-end rally is front-end-led (FT-11 FUNDAMENTAL ×4). A hike on 12/9 into wider spreads is the route by which credit would price its own risk (refinancing cost for B and BB).
-- **★ AI funding: pickier, not failing.** Distress is priced (CoreWeave 5Y 1,314 clean [11/24]; 9.75% Oct 2031 at 17.91% [11/25]) while new loans clear. No lender or builder has named funding as the reason for a cut.
+- **★ AI funding: pickier, not failing.** Distress is priced (CoreWeave 5Y 1,314 clean [11/24]; 9.75% Oct 2031 at 17.91% [11/25]) while new loans clear. No lender or builder has named funding as the reason for a cut. **[S78]** Two STRONG routes now: a funding-named cut (the row letter), or, forward from 12/04, a second backstopped GPU loan stall outside the four-country export rule or a lender-named discount to Nvidia's backstop (WQ-841 A).
 - **Independence cautions, binding:** the 11/20 risk-off week and the tier-breadth print are ONE root, counted once at the 12/04 re-derivation; VX-RED-021's flip is not a new input.
 
 ---
@@ -38,10 +39,14 @@
 
 ## CROSS-DOMAIN
 
-**SENDING [2026-12-04]:**
+**SENDING [2026-12-05]:**
 
 | To | Signal | Priority | Mechanism in recipient's domain |
 |----|--------|----------|----------------------------------|
+| **LIQUID** | 12/04 'credit did not follow' rests on a rate-masked HYG print and the 12/03 cell; the 12/04 ICE cell decides (ML-RED-354) | 🟡 | `AGENTS/LIQUID/inbox/2026-12-05_from-RED_one-name-1204-hy-leg-rate-masked.md` |
+| **BROCK** | Blue Owl and Apollo fell more than QQQ on 12/04, not 'between S&P and Nasdaq-100'; one name in credit stands (ML-RED-354) | 🟡 | `AGENTS/BROCK/inbox/2026-12-05_from-RED_managers-1204-not-between-spy-and-qqq.md` |
+| **TERRY** | 'One name' less clean than stated; no change for the CoreWeave card (WQ-831 C); CHG-057 STRONG list widened | 🟡 | `AGENTS/TERRY/inbox/2026-12-05_from-RED_one-name-less-clean-no-card-change.md` |
+| **PROME** | S78 catch-up: WQ-841 A encoded with RED's observable reading and two ambiguities | 🟡 | `PROME/inbox/2026-12-05_from-RED_catch-up.md` |
 | **VULCAN** | NT 10-Q: 'governance-led' grade stands; add the 10-Q related-party note (O4) and a lender's backstop discount as observables; WEAK (ML-RED-353) | 🟡 | `AGENTS/VULCAN/inbox/2026-12-04_from-RED_nt10q-sales-channel-and-related-party-observable.md` |
 | **TERRY** | NT 10-Q: CHG-057 MODERATE, the 12/09 10-Q binary and O1–O7 with odds, for the NVDA/CRWV tradeability read | 🟡 | `AGENTS/TERRY/inbox/2026-12-04_from-RED_nt10q-grade-and-10q-observables.md` |
 | **PROME** | S77 delivery: grade, cases, observable, RED-32, wake recommendation Thu 12/10 | 🟠 | `PROME/inbox/2026-12-04_from-RED_nvidia-nt10q-chg057-grade.md` |
@@ -49,11 +54,12 @@
 | **PROME** | OTTO V4 challenge (fills ONE_LIST's untested cohort figures) | 🟡 | `PROME/inbox/2026-12-01_from-RED_otto-v4-age-match.md` |
 | **PROME** | S75 dispositions: CHG-058 converged, CHG-044 converged on the leg, CHG-054 Nov legs | 🟢 | `PROME/inbox/2026-12-02_from-RED_s75-dispositions.md` |
 
-**WAITING FOR [2026-12-04]:**
+**WAITING FOR [2026-12-05]:**
 
 | From | Input | Expected by | How it changes my view |
 |------|-------|-------------|------------------------|
 | TERRY / VULCAN | CoreWeave loan final spread and issue price (8-K or Bloomberg body; no scheduled looks, Will 12/03) | when it lands | TERRY grades the void; inside talk confirms the investment-grade-tenant tier clears |
+| LIQUID (ICE 12/04 cell) | HY, BB, CCC for 12/04 | Mon 12/07 | HY +10bp or more with BB leading breaks the 'one name' read (ML-RED-354) |
 | VULCAN (NVIDIA 10-Q) | O1–O7: on time; Q3 figures vs the 8-K; guarantee note in millions and whether the $9.5B line is customer-directed; related-party note; Taiwan amount; weakness list | Wed 12/09 17:30 ET (NT 10-Q filed 12/04; its Part III did NOT name guarantee or financing accounting) | a related or financed counterparty in the guarantee or related-party note, or a weakness over guarantees or customer financing = the notice's route reached late (RED-32 TRUE); STRONG's letter still needs a funding-named cut |
 | OTTO | V4 disposition on the age-matched read | 12/16 | a colour move to 🟠 makes subprime auto a plateau input at RED's next re-derivation |
 | CORAL (FEMA, NFIP) | household aid for Seminole, Volusia or Lake; NFIP reload with post-11/16 losses | 12/31; reload ~12/15 | no aid plus claims well above 2022 (Seminole 589, Lake 47) moves the flood-transmission alternative from ~15% toward ~30% |
@@ -64,13 +70,13 @@
 
 | Date | Event | What it decides |
 |------|-------|-----------------|
-| 🟠 Wed 12/09 17:30 ET | Nvidia 10-Q, NT 10-Q extension (NT filed 12/04, route to STRONG not met) | O1–O7; CHG-057 interim read; RED-32 |
+| 🟠 Wed 12/09 17:30 ET | Nvidia 10-Q, NT 10-Q extension (NT filed 12/04, route to STRONG not met; none on EDGAR 22:01 ET 12/05) | O1–O7; CHG-057 interim read; RED-32 |
 | 🟠 Wed 12/9 | FOMC | hike into wide spreads: Stag/Managed/Rescue |
 | 🔴 Thu 12/10 | November CPI | FT-08 exit only on core ≤0.0 (RED-28) |
 | 🟠 Tue 12/15 | Oracle Q2 (about 12/15) · RED-31 resolves | CHG-057 re-review: tenant-led squeeze or selection |
 | 🟡 Wed 12/16 | OTTO V4 after the 12/15 SDART/BLAST 10-Ds | CHG-059 |
 
-**Daily monitors [2026-12-01]:** FT-02 exit (360 [11/30], 0 of 3) · BB vs VIX decoupling test (BB 213 [11/30]; test is OAS-keyed and rate-contaminated, S74) · CCC 1,371 [11/30] (FT-07 banked) · FT-10 SKEW exit (152.58 [12/01], 0 of 4) · FT-06 EXITED, not re-armed · FT-11 precondition clear (Δ5 +0.0, 11/20→11/30) · WL-07 USD/JPY 160.75 [vendor 12/01] above 160 · WL-11 Brent 92.41 [vendor 12/01], settled 94.79 [12/01].
+**Daily monitors [2026-12-05]:** FT-02 exit (348 [12/03], 0 of 3, 48bp away) · BB vs VIX decoupling test (BB 204 [12/03, LIQUID]; test is OAS-keyed and rate-contaminated, S74) · CCC 1,350 [12/03] (FT-07 banked) · FT-10 SKEW exit (152.23 [Cboe 12/04], 0 of 4) · FT-06 EXITED, not re-armed · FT-11 precondition: STALE, last read 11/24→12/02 (30Y +12), not re-run S78 · WL-07 USD/JPY 160.93 [vendor 12/04] above 160 · WL-08 KRE 66.77 [vendor 12/04] under 67 · WL-11 Brent 91.63 [vendor 12/04].
 
 ---
 

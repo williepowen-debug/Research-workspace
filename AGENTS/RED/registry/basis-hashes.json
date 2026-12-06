@@ -1,6 +1,6 @@
 {
   "boot_step_range": "RED:0-9e",
-  "declared_on": "2026-12-04",
+  "declared_on": "2026-12-05",
   "desk": "RED",
   "hashes": {
     "AGENTS/RED/CLAUDE.md": "4a6ed58ed56de8c688c55ecad45fca26315e9199a4d0006089589c77e9853bb3",
@@ -13,8 +13,8 @@
     "AGENTS/RED/scripts/schema_check.py": "a3dabbba359ba2a2e30079010f1688ac50f9bd0e4498b52cf7c2207b45631538",
     "AGENTS/RED/scripts/status_mirrors.py": "cb58ccc4f4d87a6aa5159fda2f376e76e1a685d078ef5235e91cfbd82c2f79e8",
     "AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md": "74603baff6d688742beb400ce2f08d47692aeedec90119a0abe5f7f2397dd7fe",
-    "CLAUDE.md": "0007a2cf8d8cf22c82cd3293b3de5bbf7078bdbfe09c663a008d510d1a31cf52",
-    "FORGE/tools/market-data/fetch.py": "10e8c6daa83fbb61bda02599b345d31e969ab5bd373d686bdcfbbbfd91b2c892",
+    "CLAUDE.md": "4bc61e7f1356dc9e4eb32e39f6f744265a5477fcefeaf4a435cdff09c14020af",
+    "FORGE/tools/market-data/fetch.py": "fce4cd1215edfcd5cc5d035b61e20ff1d6bdf34365d066f5f6699e27e3baed4a",
     "scripts/corrections_boot_check.py": "a749691422abaa51afdf4c57f3f715910211e81e6312aa824c633e8782cf6d04",
     "scripts/ledger_staleness.py": "bfff9fd5f281e373791bcee230700398a0f4c18fe5cc273d4b12b8ac63f1931e"
   },
@@ -195,6 +195,14 @@
       "date": "2026-12-04",
       "note": "S77 12/04: fetch.py f366c2c985 (PROME, D:L1359) withholds a futures day-change across a contract roll; levels unchanged; RED reads BZ=F level only for FT-03/04 (ICE settlement governs). Diff read.",
       "moved": [
+        "FORGE/tools/market-data/fetch.py"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "note": "S78 2026-12-05: diffs read. Root CLAUDE.md b6100bcc62 WQ-847 B blocked-sites one-try rule (read whole at boot; RED sources FRED, Cboe, SEC with the declared contact, unaffected). fetch.py 2fd6799316 futures quote/chart rounding join (D:L1451); RED reads BZ=F level only, no RED series changed.",
+      "moved": [
+        "CLAUDE.md",
         "FORGE/tools/market-data/fetch.py"
       ]
     }
