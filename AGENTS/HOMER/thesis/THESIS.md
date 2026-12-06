@@ -168,6 +168,19 @@ Entries 2026-10-15 to 2026-11-16 (0 of 5 legs at every entry): `archive/THESIS_h
 
 **LITERAL FIRED-COUNT: 0 of 5 legs ⇒ 🔴 holds.**
 
+### 2026-12-05 — prints since the 11/25 entry (mechanical update only)
+
+| Leg | First print integrated | Fired count |
+|---|---|---|
+| **C1** | none: ICE October First Look NOT PUBLISHED (ICE data-reports list newest = September; October page 404 at 21:43 ET 12/05). Last First Look 10/27, so the instrument passes "> 45 days" (dead ⇒ UNGRADED, never NOT-FIRED) on **2026-12-12** (46 days after 10/27) if nothing prints by then | **0 / 3** |
+| **C2 · CMBS** | Trepp **8.25%** November (issuer PDF Table 2, read 12/01) | **0 / 3** |
+| **C2 · GSE** | none new (Freddie/Fannie November ~12/22–30) | **0 / 3** |
+| **A1** | no new MBA print | **UNGRADED stands** (§7 V6) |
+| **A2** | **7.21% [12/03]** (unchanged; Freddie CSV, issuer); 71bp above the line | **0 / 4** |
+| **A3** | none (December HMI ~12/15–17) | **0 / 3** |
+
+**LITERAL FIRED-COUNT: 0 of 5 legs ⇒ 🔴 holds.**
+
 ---
 
 ## 10. FORMAL GRADE — 2026-11-20: moved to `thesis/FORMAL_GRADES.md` (frozen, verbatim)
