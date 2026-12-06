@@ -164,10 +164,9 @@ def search_sanctions_news():
             results.append((query, output))
     
     # Also try direct RSS feeds
-    rss_feeds = [
-        ("Reuters Commodities", "http://feeds.reuters.com/reuters/commoditiesnews"),
-        ("Reuters Business", "http://feeds.reuters.com/reuters/businessnews"),
-    ]
+    # 2026-12-05: two feeds.reuters.com lines removed (host no longer answers;
+    # PROME packets 2026-12-04, refusal list row 28). Script stays FROZEN.
+    rss_feeds = []
     
     for name, url in rss_feeds:
         feed_results = fetch_rss_feed(url, limit=3)
