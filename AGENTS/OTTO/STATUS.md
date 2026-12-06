@@ -1,10 +1,10 @@
 # OTTO STATUS
 
-**Signal Status:** 🔴🔴 fraud-leg CRITICAL (charged lender conduct at Tricolor; First Brands in Ch.7, order entered 9/1, Dkt 3748) / systemic legs DISCONFIRMED (funding 🟢 7/4 · bank contagion 🟠 fired-then-closed 8/14) | **Convergence 32/50**, 21 of it one root | **Last Updated:** 2026-12-04 (s056, break-rule Addendum 3, inbox drain, CRMT and McHenry reads)
+**Signal Status:** 🔴🔴 fraud-leg CRITICAL (charged lender conduct at Tricolor; First Brands in Ch.7, order entered 9/1, Dkt 3748) / systemic legs DISCONFIRMED (funding 🟢 7/4 · bank contagion 🟠 fired-then-closed 8/14) | **Convergence 32/50**, 21 of it one root | **Last Updated:** 2026-12-05 (s057, catch-up: break-rule repairs for WQ-808 A, inbox drain, McHenry and Chu reads)
 
-> **s056 (12/04, PROME due-row wake):** break-rule repair written ONCE after read 2 (Addendum 3, 72afcf6346): 7 ❌ fixed, 13 ⚠️ fixed, nine changes of meaning (M1–M9) for Will (WQ-808); MFS anchor re-dated to the judgment, 2026-02-25 → test date 2027-08-25. **Nothing encoded:** read 3 is the last, else option C. Inbox drained (3 + 4, incl. BCRED Q4 ~55% fill, ML-430). DEWEY caveat reconciled (ML-429, R1 APPLIED). CRMT 12/3: no APA termination, BROCK not graded, V9 held (ML-431). FB McHenry: still no successful-bidder notice through Dkt 4193 (ML-432). No score moved. Older pointers cold §33.
+> **s057 (12/05, PROME catch-up wake):** Will ruled WQ-808 **A** (verified, WILL_QUEUE row 808). Read 3's three blocking findings repaired at **4c90cf2acb** (start date a ruled constant, 2026-02-25 → test 2027-08-25; a case counted in error is removed); held byte-stable for PROME's one read; **nothing encoded.** FB McHenry still no winner (Dkt 4200, ML-433); Chu dates hold (ML-434). Inbox 3 drained. No score moved; composite 32. Older pointers cold §34.
 
-> **Next:** break-rule read 3 (PROME) then Will's word on M1–M9 (WQ-808), by 12/08 · FB McHenry successful-bidder notice (still none through Dkt 4193; 12/04 hearing UNKNOWN, 12/09 more likely) · CRMT rollover agreement (BROCK grades; V9 after) · 12/07 Manheim and the US McHenry objection deadline · EART 2026-5 pricing ~12/08 · 12/09 FB sale hearing and Chu FPTC · 12/10 Tricolor mediation hearing and Holman application (source needed) · year-end grades 12/31. History → STATUS_COLD §20–29.
+> **Next:** PROME's one read of the repairs (WQ-808 A, D:L1447): clean ⇒ encode M1–M9 by Addendum 3's plan; not clean ⇒ option C · WINTERKORN before 12/09 (no Verita) · McHenry winner and amended deadline · 12/07 Manheim · ~12/08 EART 2026-5 · 12/09 Chu FPTC · 12/10 Tricolor mediation, Holman · 12/11 James, THESIS C2/C3/C8 · grades 12/31. History → cold §20–29.
 
 ---
 
@@ -77,22 +77,20 @@ Forward events plus unresolved past events. Canonical full definitions, provenan
 
 | Date | Event | Status / next read |
 |---|---|---|
-| ~2026-12-01 (Tue) | Hertz fleet-disposal watch: $199M notes and HVF III 2021-2 ($1,000M at 9/30) mature 12/2026 | 🟡 SWEPT 12/02: EDGAR 00:40 ET, nothing since the 11/09 Form 144, no 8-K since 11/05; not fired, not closed; next check 12/31 (notes retired, Class B funded). LIQUID owns credit. Full row cold §23 |
-| 2026-12-01 (Tue) | First Brands McHenry All Cash auction (only if two or more binding bids) + successful-bidder notice | 🟠 SWEPT 12/02: **no notice; deadline effectively missed.** Joint status update Dkt 4177 (12/01): All Cash Auction held 12/01 (so ≥2 binding cash bids; the no-cash uncontested branch is out), bids still being evaluated, notice 'as soon as practicable'. 12/03 noon CT objection deadline and the 12/04 vs 12/09 branch both hang on it (ML-427) |
-| 2026-12-03 (Thu) | CRMT rollover-debt documents in agreed form, or the APA can be terminated | 🔴 BROCK-owned. **12/04 read (ML-431):** 8-K 12/3 16:05 ET, no APA termination, no Item 1.02; DIP $35M of $60M funded; final DIP 12/21, combined hearing 12/29; debtors stay servicer (Dkt 83, B2); BROCK: rollover agreement unread, NOT GRADED. V9 held at 4 until BROCK grades. (Nasdaq suspension at the open Wed 12/2 is BROCK's equity date, in BROCK's calendar, not OTTO's CATALYSTS) |
-| 2026-12-04 (Fri) | FB McHenry sale hearing if uncontested 11:00 CT | 🟠 at risk, UNKNOWN: feed re-read 12/04 ~10:40 ET, still no successful-bidder notice through Dkt 4193 (12/03); trustee witness and exhibit list Dkt 4188 filed 12/03, hearing not named; feed shows RECAP'd entries only (ML-432). Sweep at next session |
-| 2026-12-07 (Mon) | Manheim November full-month release · FB: United States' McHenry objection deadline 12:00 CT (Dkt 4160) and trustee personnel-services motion 14:00 CT (Dkt 4176) | 🟠 confirmed |
+| 2026-12-01 → 12-04 | FB McHenry auctions and the 12/04 slot | 🟠 SWEPT 12/05: no winner, no sale order through Dkt 4200 (ML-427, 432, 433). Cold §34 |
+| 2026-12-03 (Thu) | CRMT rollover-debt documents, or APA termination | 🔴 BROCK-owned: no APA termination on the record (ML-431); BROCK NOT GRADED; V9 held at 4 until BROCK grades. Row cold §34 |
+| 2026-12-07 (Mon) | Manheim November full-month release · FB: United States' McHenry objection deadline 12:00 CT (Dkt 4160) and trustee personnel-services motion 14:00 CT (Dkt 4176) | 🟠 Manheim confirmed; the US objection deadline is likely to move with the amended deadline Dkt 4200 promises (ML-433) |
 | ~2026-12-08 (Tue) | EART 2026-5 pricing/closing (424H, 424B5) | 🟡 modeled on 2026-4's pace; terms against 2026-4 feed combo:funding-cost (ML-410) |
-| 2026-12-09 (Wed) | FB McHenry sale hearing if contested, 13:00 CT · Chu Final Pretrial Conference 14:00 ET | 🟠 confirmed. Chu checks: NPA witness name (ECF 208), ECF 199/200 movant (ML-420) |
+| 2026-12-09 (Wed) | FB McHenry sale hearing if contested, 13:00 CT · Chu Final Pretrial Conference 14:00 ET | 🟠 Chu FPTC holds (feeds through ECF 214, 12/01; ML-434); checks: NPA witness name (ECF 208), ECF 199/200 movant (ML-420). McHenry contested slot at risk: no winning bidder through Dkt 4200 (ML-433) |
 | 2026-12-10 (Thu) | Tricolor global-mediation motion hearing, 9:30 CT (Dkt 1510/1514) · CRMT 10-Q or NT 10-Q (modeled, BROCK) | 🟠 mediation parties incl. TBK, Fifth Third, JPM, Barclays, Origin, Manheim, ABS noteholders, Wilmington Trust, Vervent; OTTO-31/-33 read ML-402 |
 | 2026-12-11 (Fri) | James status conference (Caproni) | 🟠 confirmed (WINTERKORN 11/27) |
 | ~2026-12-15 (Tue) | OTTO-10 Equifax edition check · SDART + BLAST November 10-Ds · FB Excess D&O motion 15:00 CT · CRMT bidding-procedures order (21-day milestone, BROCK) | 🟠 BROAD turn-rule test on the 10-Ds; OTTO-10 needs September coverage |
 | 2026-12-16 (Wed) | Tricolor Ch.7: Chu's motion to use the Old Republic excess D&O policy (Dkt 1500/1501) | 🟠 confirmed; 11:00 CT, objections due 12/04 |
 | 2026-12-21 (Mon) | First Brands November MOR due (Dkt 4022 ¶5) | 🟠 confirmed. September and October reports filed 11/30 (Dkt 4168/4169), nine days after the 21-day date |
 | 2026-12-30 (Wed) | Ares Rule 2004 response, RE-DATED from 11/30 (Dkt 1512, fifth extension) · EART November-collection 10-Ds (OTTO-34 resolving filing) | 🟠 confirmed / modeled |
-| 2026-12-31 (Thu) | OTTO-07/-11/-12/-31/-33/-34 year-end resolve | 🟡 confirmed |
+| 2026-12-31 (Thu) | OTTO-07/-11/-12/-31/-33/-34 year-end resolve · Hertz watch next check (not fired; LIQUID owns credit; cold §34) | 🟡 confirmed |
 | 2027-01-15 (Fri) | SDART + BLAST December-collection 10-Ds | 🟠 modeled |
-| 2027-01-25 (Mon) | Chu criminal trial | 🟠 confirmed; Castel 10:00 ET; no date change through ECF 208 (11/24) |
+| 2027-01-25 (Mon) | Chu criminal trial | 🟠 confirmed; Castel 10:00 ET; no date change through ECF 214 (12/01; ML-434) |
 | 2027-02-01 / 02-09 | James pretrial / trial | 🟠 dates hold under an adjournment motion to 6/21/27 (ECF 160); no ruling |
 | 2027-03-17 (Wed) | Tricolor §341, continued again | 🟡 confirmed; 10:00 CT via Zoom (Dkt 1496) |
 | 2027-05-18 (Tue) | Goodgame sentencing (Castel, 14:00), adjourned from 12/04 | 🟡 confirmed (ECF 203) |
