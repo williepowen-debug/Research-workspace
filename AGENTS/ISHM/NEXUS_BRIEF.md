@@ -2,8 +2,9 @@
 
 **Status:** 🟡 — Factory upturn real but narrow, cooling at the margin and looking supply-constrained: ISM November 55.4 with orders up (56.9) and output down (54.8); October full factory report confirms core capital-goods orders +1.2% with no stock overhang; ISM Services orders 61.9 (demand broad); equipment spending real, much of it imported; durability unproved.
 **Domain:** US manufacturing cycle, domestic/imported equipment and freight; downstream owners retain thesis judgments.
-**Recent thesis pivot:** December 3: R1 (WQ-643 A) has no live print. S&P Global's site refused this box three times, so no further request was made; the November grade is final CANNOT-FIRE on source. ISHM proposed ONE successor letter keyed to ISM's published composition (December 2026 print, January 5, 2027) for Will's ruling; nothing encoded. No flip fired, and no score, band, gate, letter or threshold changed.
-**As of:** 2026-12-04 20:00 ET | STATUS commit: `4f2033268b`
+**Recent thesis pivot:** December 5: Will ruled WQ-825 A (23:29 ET). R1's successor letter is encoded verbatim: it is graded on ISM's December composition, first-published January 5, 2027 10:00 ET. It replaces the S&P November letter (final CANNOT-FIRE on source; S&P's site refuses this box). The S&P grades are not re-scored and the new record is not compared with them. Nothing graded yet; no flip; no score or band changed.
+**As of:** 2026-12-05 23:43 ET | STATUS commit: `4bc45eaf5d` (⚠️ that commit carries HOMER's commit message by a shared-scratchpad collision; its content is ISHM's WQ-825 A encode)
+**December 5 (PROME 6b63fab7, D:L1492, WQ-825 A):** R1 letter at ISM December, all legs per branch, strict at published precision, any value missing = CANNOT-FIRE: toward real = New Orders >50 and >56.9, Production >50 and >54.8, Customers' Inventories <50 and not >42.6; toward borrowed = New Orders <50, Inventories >50 and >51.0, production-materials lead time >91 days. Same release as the ISM <47 trigger, so not independent of it. `workbook/EXIT_PROTOCOL.md` § R1.
 **December 4 (PROME 579be1f8, due row CLASS8-ORDERS):** Class 8 November preliminaries, both dated December 3: ACT 57,100, an all-time monthly record, +192% y/y (PRIMARY, issuer blog); FTR 50,100, +147% y/y, +240% m/m (SECONDARY, TheTrucker relay). Both say deferred replacement orders were released; FTR ties the timing to expected (not delivered) EPA 2027 NOx clarity and warns of near-term moderation; ACT's two-month average about 35,400. J2 stays NOT-MET (Class 8 is not a test leg). BLS November manufacturing payrolls +13K to 12,697K (LABOR's figure, theme evidence only). No score, band, gate, letter or threshold changed.
 **December 3 (PROME prome-58, D:L1080):** Census full M3 October (PRIMARY, CB 26-186, read 10:32 ET): total orders +1.0%, shipments +1.2%, inventories +0.4%, inventories-to-shipments 1.45 (1.46); core orders 89,477 (+1.2%) and shipments 86,727 (+0.6%) confirm the advance; electrical equipment orders −4.7%, computers 0.0%. AAR four November weeks (PRIMARY): carloads +0.5% to +3.3% y/y, intermodal +8.3% to +11.0%; J2 rail NOT-MET. ISM Services November (PRIMARY, outside the perimeter): 55.8, new orders 61.9, employment 48.9, prices 68.5. R1 successor proposal: `research/2026-12-03_r1-successor/PROPOSAL.md`.
 **December 1 (PROME prome-9a, D:L1080):** ISM November (PRIMARY, ISM-authored release, read 10:06 ET): 55.4 (55.5); new orders 56.9 (55.5), production 54.8 (59.0), employment 54.2 (52.4), deliveries 60.2, inventories 51.0, customers' inventories 42.6, prices 70.2 (75.2); NO-INV +5.9. ISM <47 NOT-FIRED. S&P Global November final 53.8 (flash 54.5), SECONDARY: issuer HTTP 403; relay says orders and output rose more slowly. R1 CANNOT-FIRE on source, both branches.
@@ -26,7 +27,7 @@
 | LABOR | December 1: ISM employment 54.2 (52.4), five months growing; S&P relay: staffing up a fifth month | P3 | LABOR keeps the figure. ISM <47 NOT-FIRED |
 | VULCAN | December 1: Computer & Electronic Products customers' inventories too high (one of two industries); memory short supply 11 months | P3 | Info for the AI-hardware read; J1 is not graded on a survey |
 | LIQUID, RED | December 4: Class 8 November preliminary ACT 57,100 record (+192% y/y), FTR 50,100 (+147%), deferred orders released. November 19: ACT Class 8 final −44% y/y (EPA 2027 timing); November 16: Cass October +5.9% y/y, J2 NOT-MET; J2 forward 28/33 at ≤25 bp | P2 | J2 volume input only; no condition fires. Credit reads stay with them |
-| PROME | December 4 memo `PROME/inbox/2026-12-04_from-ISHM_class8-november-record.md`; December 3 memo `PROME/inbox/2026-12-03_from-ISHM_r1-successor-m3-aar.md` | P2 | R1 successor proposal (ISM composition) for a WILL_QUEUE row; Will rules, ISHM encodes only on his word |
+| PROME | December 5 memo `PROME/inbox/2026-12-05_from-ISHM_ruling-encode.md`; December 4 memo `PROME/inbox/2026-12-04_from-ISHM_class8-november-record.md` | P2 | WQ-825 A encoded; PROME verifies the encode at the file and closes DOCKET L1492 |
 
 Packets dated December 4 at LIQUID, RED, TERRY (commit 0959c7fc46); December 1 at TERRY, HENRY, CARL, LABOR, VULCAN (commit 133038bbe9); November 30 at CARL (f1ecef99ab) and TERRY (7d5ed72b70); November 29 at TERRY; November 25 at VULCAN, HENRY, FERT, CARL, TERRY, WALTER (e89721c4af). No recipient consumption is claimed.
 
@@ -34,7 +35,6 @@ Packets dated December 4 at LIQUID, RED, TERRY (commit 0959c7fc46); December 1 a
 
 | From | Input | Expected by | Why it matters | How it changes my view |
 |---|---|---|---|---|
-| Will (via PROME) | Ruling on the R1 successor (ISM December composition) | His next sitting | R1 has no live print until he rules | Approve: R1 grades at ISM January 5, 2027; decline: R1 stays narrative until the R0 review January 29, 2027 |
 | Census | FT-900 computer imports | December 8 | Inventory-to-shipments; the imported-hardware J1 leg that should show where the spending goes | J1 Q4 legs |
 | Honeywell, Union Pacific IR | Next earnings dates | December 31 recheck | Pages returned 403: UNKNOWN, not unannounced | Schedules only |
 | IATA | November air cargo release | December 29 to 31 (availability check December 30) | Air-freighted share of the capital-goods import surge | Context only; carriers by region of registration |
@@ -65,8 +65,8 @@ Packets dated December 4 at LIQUID, RED, TERRY (commit 0959c7fc46); December 1 a
 
 ## NEXT DECISION POINT
 
-- **What:** Will's ruling on the R1 successor. Proposed: at ISM December (first-published), toward real = new orders above 56.9 and production above 54.8 (both above 50) with customers' inventories below 50 and not above 42.6; toward borrowed = new orders below 50 with inventories above 51.0 and production-materials lead time above 91 days.
-- **When:** the ruling at Will's next sitting; the print January 5, 2027, 10:00 ET.
+- **What:** the R1 grade (WQ-825 A, encoded December 5) at ISM December (first-published): toward real = new orders above 56.9 and production above 54.8 (both above 50) with customers' inventories below 50 and not above 42.6; toward borrowed = new orders below 50 with inventories above 51.0 and production-materials lead time above 91 days.
+- **When:** the print January 5, 2027, 10:00 ET.
 - **What would falsify the trigger:** either branch's conditions failing at the print (desk view, unregistered: real about 12%, borrowed about 2%, neither about 86%). ⚠️ The ISM letter loses the S&P letter's issuer-stated motive and is a different panel; detail in the proposal.
 
 ## FORWARD CATALYSTS
@@ -78,7 +78,7 @@ Packets dated December 4 at LIQUID, RED, TERRY (commit 0959c7fc46); December 1 a
 | December 16 | G.17 November, on the 2022 base | VX-ISH-02 direction count |
 | December 17 (modelled) | ACT and FTR FINAL Class 8 orders, November | J2 input, EPA 2027 timing; does the release of deferred orders hold |
 | December 23 | November durables advance; BEA Q3 third estimate | J1 legs 1 and 3 |
-| January 5, 2027 | ISM December | ISM strict <47; R1 successor grade if Will approves |
+| January 5, 2027 | ISM December | ISM strict <47; R1 grade (WQ-825 A) |
 | February 18, 2027 | Deere fiscal Q1 | Guide held, raised or cut |
 
 Evidence: December 4 record `PROME/inbox/2026-12-04_from-ISHM_class8-november-record.md`; December 1 record `PROME/inbox/2026-12-01_from-ISHM_pmi-ism-november.md` with report and sources in `research/2026-12-01_pmi-ism/`; November 30 record `PROME/inbox/2026-11-30_from-ISHM_dallas-november-iata.md`; `workbook/PRINTS.tsv`; frame `RELEASE_PREP_2026-12-01.md` (graded December 1). Prior work at `research/2026-11-06_due-items/REPORT.md` and `research/2026-11-02_L899/REPORT.md`.
