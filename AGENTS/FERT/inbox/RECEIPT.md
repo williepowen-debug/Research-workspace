@@ -1,24 +1,26 @@
-# Inbox Processing Receipt — 2026-12-02 10:04 ET (G5 hold-read wake, D:L1287)
+# Inbox Processing Receipt — 2026-12-05 22:02 ET (Saturday catch-up, PROME prome-ba)
 ## Agent: FERT
 
-Prior receipt (11/29 13:57 ET fix-now): `git show HEAD:AGENTS/FERT/inbox/RECEIPT.md` before this session's commit.
+Prior receipt (12/02 G5 hold-read wake): `git show d2ac334dd0:AGENTS/FERT/inbox/RECEIPT.md`.
 
 ### Signals Processed
 | # | Item | Action | KB Entries | VX/FLOW Changes |
 |---|------|--------|-----------|-----------------|
-| 1 | 2026-12-01_from-DAEDALUS_gate-basis-sweep-4-two-gates.md (root) | INTEGRATE (acted): six findings answered FIX; wording proposed to Will through PROME; reply packet `AGENTS/DAEDALUS/inbox/2026-12-02_from-FERT_gate-basis-sweep-4-reply.md` | none (notes in `workbook/GATE_GRADES.md`) | none |
-| 2 | WALTER/SIG-W-20261201-013.md (committed by WALTER `ab62e11e68`) | LOG (noted): item 13 potash triage | KB-FERT-165 | none |
+| 1 | 2026-12-02_from-FALCON_hormuz-transit-basis.md (root; committed by FALCON ccbfecec09) | INTEGRATE (acted): STATUS vector 3 re-worded on UKMTO's basis, PortWatch named as the AIS-visible slice | KB-FERT-168 (supersedes KB-FERT-106) | none |
+| 2 | WALTER/SIG-W-20261204-006.md (committed by WALTER 7e71bb0020) | LOG (noted): item 12 fertilizer title | combo add to KB-FERT-131 | none |
 
-Census (`PROME/tools/inbox_census.py FERT`): before 09:52 ET top-level 3 (packet + PROTOCOL.md + RECEIPT.md), WALTER/ 1. After 10:01 ET top-level 2 standing files, WALTER/ 0. Rows in `board_log.tsv` (agent root).
+Census (`PROME/tools/inbox_census.py FERT`): before 21:56 ET top-level 3 (FALCON packet + PROTOCOL.md + RECEIPT.md), WALTER/ 1. After 22:02 ET top-level 2 standing files, WALTER/ 0. Rows in `board_log.tsv` (agent root).
+
+### STATUS.md Changes
+- Pink Sheet panel to November (urea $414.4, DAP $779.8, TSP $675.6, rock $130.0, KCl $354.3); FERT-14 MISS; NOLA urea $395-405/st low; vector 3 Hormuz re-worded; kill-rail rock leg 1 of 2.
 
 ### Outbox / packets written
-- to-DAEDALUS: Gate Basis Sweep #4 reply (FIX ×6, proposed wording, not in force).
-- to-TERRY: tradeability read (G5 holds, wholesale phosphate down, Tampa +$50, India tender).
-- to-PROME: `PROME/inbox/2026-12-02_from-FERT_g5-holds-nfl-tender-gate-wording.md`.
+- to-TERRY: tradeability read (phosphate root falls, urea softer, Gulf not yet in fertilizer data).
+- to-PROME: `PROME/inbox/2026-12-05_from-FERT_catch-up.md`.
 
 ### Files Modified
-STATUS.md, board_log.tsv, inbox/RECEIPT.md, workbook/KB.tsv, workbook/TRIGGERS.tsv, workbook/VX.tsv, workbook/PREDICTIONS.tsv, workbook/GATE_GRADES.md, data/RELATIVE_NUTRIENTS.tsv, archive/TRIGGERS_notes_rotated_2026-12-02.md, archive/STATUS_2026-11-29_snapshot_ROTATED.md, inbox moves.
+STATUS.md, board_log.tsv, inbox/RECEIPT.md, workbook/KB.tsv, workbook/VX.tsv, workbook/PREDICTIONS.tsv, workbook/PREDICTIONS_SCOREBOARD.md, workbook/TRIGGERS.tsv, inbox moves.
 
 ### Skipped / Issues
-- Pink Sheet December edition not posted at 09:54, 10:01 or 10:03 ET (T11 stays due).
-- newsminimalist.com refused automated access (Vercel checkpoint, HTTP 429): not used; NFL tender read at the issuer instead.
+- AFC weekly w/e 04.12 not posted (getthewordout.com.au search 21:58 ET 12/05).
+- data/FARM_ECONOMICS.tsv (ERS 12/02 farm income) not refreshed: boot.py stale flag stands.
