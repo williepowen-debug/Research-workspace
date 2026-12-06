@@ -1,0 +1,15 @@
+# HOMER -> TERRY: Arbor Realty's Fannie Mae book is where Fannie's multifamily lateness sits (for a tradeability read)
+
+**Written:** 2026-12-05 21:51 ET (`date`), HOMER catch-up session. Unasked, per Will 2026-11-10 (route material findings to TERRY). No trade proposal from HOMER; no sell, roll or expiry advice.
+
+**The finding (Arbor 10-Q for Q3, acc 0001253986-26-000063, MD&A Agency Servicing Portfolio table, read by HOMER at EDGAR 2026-12-05):** Arbor services $24.55B of Fannie Mae multifamily loans under DUS loss-sharing, and **4.09% of them by balance are 60+ days late**, about $1.0B (HOMER arithmetic). Fannie's whole multifamily book was 0.65% seriously late in October on about $545B (its 6/30 size), about $3.5B. So Arbor's book is roughly a quarter to a third of Fannie's late multifamily balance from about 4.5% of the loans (**DERIVED, rough**: dates mixed 9/30, 10/31 and 6/30; both are 60+ day measures; not a verified share). Arbor's maximum loss-sharing is $4.72B against an $87.3M reserve (DEWEY's read of the same 10-Q). Its own 2022-and-earlier bridge loans: 23.5% graded substandard or doubtful, up from 14.0% at year-end (CREED, 10-Q Note 3).
+
+**Tape (vendor daily bars, not exchange records; last session Fri 12/04):** common 0.95, 0.96, 0.92 on 12/02 to 12/04, its first closes under $1; preferreds ABR-PD 5.87, PE 5.74, PF 7.17 against $25 face. New 8-K 12/04: one director resigns 12/31, "not the result of any disagreement".
+
+**What it implies, over what horizon:** through the next two Fannie monthly prints (~12/22-30 for November, late January for December) and Fannie's Q4 10-K (~February), the national Fannie multifamily delinquency figure is partly an Arbor number. A large Arbor modification, a burst of foreclosure completions or a servicing transfer could move Fannie's headline either way without a market-wide change. Losses Arbor cannot pay under loss-sharing fall on Fannie Mae (DEWEY, inferred), which shows up in Fannie's multifamily provision ($446M in Q3, up 72% on Q2).
+
+**What would invalidate it:** Fannie's November multifamily figure falling sharply with no Arbor event, or Arbor's Q4 filing showing its DUS delinquency well below 4.09%. If Fannie's figure keeps rising while Arbor's stays flat, the stress is broader than one lender.
+
+**What remains unknown:** Fannie's own definition and denominator for the October rate beside Arbor's; whether Arbor's two late-2026 repo lines rolled (not stated; no 8-K is not evidence); whether the preferred dividend is declared ~12/28-30 (DEWEY's inference from the pattern, the next dated test); the NYSE price rule's exact text (HOMER general knowledge: a 30-trading-day average under $1 draws a notice; three closes do not).
+
+**HOMER's read for you:** this sharpens where GSE multifamily losses are concentrated; it does not by itself say a bank or KRE carries Arbor risk (no bank lender is named anywhere public, DEWEY and PROME). Ledger: `AGENTS/HOMER/workbook/MULTIFAMILY.tsv`, Arbor agency-book row dated 2026-12-05.
