@@ -25,3 +25,17 @@ Moved verbatim from `AGENTS/LIQUID/STATUS.md`; crc32 of each block as UTF-8 (`PR
 ## §3 gate-review row as of 12/04 (crc32 157aa281)
 
 | **DONE 12/04 (069, 076, 079 reviews; §2)** | Next: 069 on the 12/03 and 12/04 cells, decoupling test on each new BB cell; 076 W1 as-of 12/01 (CFTC tonight), W2 as-of 12/02 (Thu 12/10); 079 at the 12/15 settlement. PROME sets review_by. Prior row rotated verbatim (crc32 3ee86dad). | LIQUID (PROME re-spawns) |
+
+## MEMORY.md NEXT SESSION block as of 12/04 (crc32 903af75f)
+
+### NEXT SESSION
+
+**STATUS §3 is the list.** In order, at the next wake (Mon 12/07, PROME's successor row):
+- The DTCC 12/04 and 12/07 files, read once: CoreWeave leg (b) for the 12/04 close (UNGRADED until then; the cohort fell 9% to 13% intraday 12/04), any late 12/03 5Y, cancels of the 12/03 prints. Every date PROVISIONAL.
+- GATE-LIQ-069 on the 12/03 and 12/04 ICE cells (L4 watch: a cohort close at or below −15% with HY +5 bp on the 12/04 cell); RED decoupling test on each BB cell.
+- GATE-LIQ-076 W1 as-of 12/01 (CFTC Fri 12/04 15:30 ET); W2 as-of 12/02 Thu 12/10. A second leg by 12/14 owes ONE write-up.
+- SOFR for 12/04 onward against GATE-LIQ-079 (review 12/16, after the 12/15 settlement); facility draws.
+- The payrolls forward view of 12/03 is graded on the 12/04 ICE cell (publishes about 12/07).
+- NEXUS_BRIEF refold if the 12/07 reads change a figure it carries (not refolded 12/04).
+- CoreWeave loan: NO watch (Will 12/03). Grade a closing 8-K only if it arrives through normal intake.
+*Prior NEXT SESSION block rotated verbatim (crc32 5ab441cf).*

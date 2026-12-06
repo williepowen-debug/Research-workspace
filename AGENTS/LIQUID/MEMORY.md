@@ -2,14 +2,21 @@
 
 ## Session Notes
 
-### CURRENT SESSION — 2026-12-04, PROME prome-8d wake 09:56 ET (D:L1372, L1434, L1437, L1257; position-facing), closed on PROME's closeout ask 10:12 ET (desktop, Claude Code / Opus 5.5)
+### CURRENT SESSION — 2026-12-05 (Sat), PROME prome-ba Saturday catch-up wake 21:39 ET (D:L1441, L1434, L825; brief `PROME/reports/2026-12-05_saturday-catch-up/BRIEF.md`), desktop, Claude Code / Opus 5.5
+
+- **Context:** spawned from `PROME/`; four boot files read explicitly with the bounded reader (root 4 pages, AGENTS 1, USER 3, charter 4; brief 2). No pull, no push (brief). Inbox 3 + 6 → 0 + 0.
+- **Delivered:** DTCC 12/04 file: CoreWeave 5Y re-widened to 1,211 clean latest by 16:00 ET (high 1,251) from 1,080; card NOT FIRED (red close, TERRY); packet to TERRY. No CoreWeave 8-K at EDGAR (21:41 ET). 069 12/03 cell no leg; 076 W1 as-of 12/01 NOT MET (1 of 3); 079 NOT ARMED. WQ-757 A answer in the PROME memo.
+- **Lesson:** my unscored 25% view of a 12/04 print at or above 1,200 clean was wrong-way (five prints). I leaned on the tightening into the loan's commitment date and under-weighted the equity tape that morning (cohort −9% to −13% at 10:05 ET), which was already in hand.
+- **Open:** the 12/07 DTCC file; the 12/04 ICE cell (069 L1/L4, payrolls view); SOFR from 12/04 (posts 12/07).
+
+### PRIOR SESSION — 2026-12-04, PROME prome-8d wake 09:56 ET (D:L1372, L1434, L1437, L1257; position-facing), closed on PROME's closeout ask 10:12 ET (desktop, Claude Code / Opus 5.5)
 
 - **Context:** spawned from `PROME/`, so all four boot files read explicitly (root 4 pages, AGENTS 1, USER 3, charter 4). No pull (other desks dirty; branch ahead, not behind). Inbox 1 + 1 at start, 7 drained in all (five WALTER cards arrived mid-session).
 - **Delivered:** CoreWeave leg (b) 12/03 NOT MET (5Y high before 16:00 ET 1,140 clean, latest 1,080); the 11/30 09:59 ET print stands through the 12/03 file (WQ-784 A exit not triggered). 069 no new leg (12/01, 12/02); 076 1 of 3 (W2 as-of 11/25 NOT MET); 079 NOT ARMED (+12 bp [12/03]). No facility draw of $5B or more; discount window $9.125B. Baa +2 bp over 20 observations, not +20, beside KRE −9.6%. Freeze test GRADED NO FREEZE. The 2/17/2026 facility use answered ($30.5B, Treasury $18.5B, a settlement date; my record misdated it). Commits 0ec0842533, 32662c9408 (TERRY), 4ef2a87230 (PROME). → `research/2026-12-04_friday-wake/NOTE.md`.
 - **Lesson:** my own 12/03 STATUS carried foreign official reverse repo at $333.3B (+$13.6B); FRED WREPOFOR reads $333.96B (+$14.3B). A figure typed at a release read needs the series pull beside it, as the custody and deposit lines had.
 - **Open:** the 12/04 DTCC file and 12/03 and 12/04 ICE cells at the 12/07 wake.
 
-### PRIOR SESSION — 2026-12-03, PROME prome-58 wake about 10:27 ET (D:L1373, position-facing), closed on PROME's closeout ask about 17:07 ET (desktop, Claude Code / Opus 5.5)
+### EARLIER SESSION — 2026-12-03, PROME prome-58 wake about 10:27 ET (D:L1373, position-facing), closed on PROME's closeout ask about 17:07 ET (desktop, Claude Code / Opus 5.5)
 
 - **Context:** CoreWeave leg (b) for TERRY's card first; then the loan pricing, the inbox (8, then 12 more), the freeze test (L1257), H.4.1, the rated-CCC line (L1387), BOND's facility question and the payrolls view. Two PROME restart checkpoints survived.
 - **Delivered:** leg (b) NOT MET (latest 5Y 1,184 clean, f6ebbd2953). Loan REPORTED SOFR+300 at 98.75, NOT CONFIRMED (one translated relay; inside both void legs; 647e175cb0); the watch STOOD DOWN 17:05 ET on Will's word via WALTER and PROME. H.4.1 [12/02]: primary credit $9.125B. SAM got the Fed lines for a Tokyo operation (custody fell $68B and $70B over 3 weeks after the 2026 operations). VULCAN got its spread legs; QUBE its duration match. Rated-CCC line restored, NEVER-ROTATE (054783f08d). BIZD marker set to below = stress (BROCK). Closing memo db6bd100c9.
@@ -96,12 +103,11 @@
 
 ### NEXT SESSION
 
-**STATUS §3 is the list.** In order, at the next wake (Mon 12/07, PROME's successor row):
-- The DTCC 12/04 and 12/07 files, read once: CoreWeave leg (b) for the 12/04 close (UNGRADED until then; the cohort fell 9% to 13% intraday 12/04), any late 12/03 5Y, cancels of the 12/03 prints. Every date PROVISIONAL.
-- GATE-LIQ-069 on the 12/03 and 12/04 ICE cells (L4 watch: a cohort close at or below −15% with HY +5 bp on the 12/04 cell); RED decoupling test on each BB cell.
-- GATE-LIQ-076 W1 as-of 12/01 (CFTC Fri 12/04 15:30 ET); W2 as-of 12/02 Thu 12/10. A second leg by 12/14 owes ONE write-up.
-- SOFR for 12/04 onward against GATE-LIQ-079 (review 12/16, after the 12/15 settlement); facility draws.
+**STATUS §3 is the list.** In order, at the next wake (Mon 12/07 evening or Tue 12/08):
+- The DTCC 12/07 file, read once: CoreWeave 5Y latest by 16:00 ET for a 12/07 close (TERRY grades; a trigger needs a green close at or above $48.00 the same session); any late 12/04 print or cancel. Every date PROVISIONAL.
+- GATE-LIQ-069 on the 12/04 ICE cell (L4 cannot fire on the equity half; L1 BB >220 with CCC flat); RED decoupling test on each BB cell.
+- GATE-LIQ-076 W2 as-of 12/02 (Thu 12/10), W1 as-of 12/08 (Fri 12/11). A second leg by 12/14 owes ONE write-up.
+- SOFR from 12/04 against GATE-LIQ-079 (review 12/16, after the 12/15 settlement); facility draws; H.4.1 Thu 12/10; FOMC 12/09.
 - The payrolls forward view of 12/03 is graded on the 12/04 ICE cell (publishes about 12/07).
-- NEXUS_BRIEF refold if the 12/07 reads change a figure it carries (not refolded 12/04).
-- CoreWeave loan: NO watch (Will 12/03). Grade a closing 8-K only if it arrives through normal intake.
-*Prior NEXT SESSION block rotated verbatim (crc32 5ab441cf).*
+- CoreWeave loan: NO watch (Will 12/03); WQ-831 C: no entry until a source says priced, allocated or filed. Grade a closing 8-K only if it arrives through normal intake.
+*Prior NEXT SESSION block rotated verbatim to `archive/status_snapshots/STATUS_rotated_2026-12-05.md` (crc32 903af75f).*
