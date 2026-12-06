@@ -48,3 +48,16 @@ SUPERSEDED 2026-08-15 (prior text, unconditional, no attribution clause):
 - **OSP-01 (tanker→world-crude, by Aug 1):** resolves CONFIRMED/FAILED per its row. **No VOID path** — it is unconditional (MEMORY.md: unconditional predictions have no void path). If evidence is genuinely mixed at window close (e.g. a liftings drop Kpler attributes to non-tanker causes), grade PARTIALLY with a post-mortem — do not stretch the window.
 - **OSP-02 (diesel-ban extension, by Jul 31/graded Aug 3):** resolves on the RF government's own action — extended/renewed = CONFIRMED, lifted/lapsed = FAILED. **VOID path:** ban becomes moot before 7/31 (superseded by a broader products-export ban, or a ceasefire-linked policy reversal) → VOID with premise-failure noted; no credit either way.
 - **OSP-03 (independent >40% offline, by Aug 2):** CONFIRMED only on a named independent outlet's OWN figure (EnergyIntel/Kpler/Bloomberg/Reuters/Vortexa). GS-claim-only = FAILED **regardless of how many outlets relay the GS number** — relay ≠ independent verification; check the figure's ultimate source, not the masthead. **VOID path:** if no independent outlet publishes ANY refining-offline aggregate in the window, VOID (no-data ≠ sub-40%) and re-register with a longer window.
+
+## §11 — EXIT RULES §1b back-test bullet, and §4 retire paths of OSP-04, OSP-05 and OSP-06 (all RESOLVED), moved 2026-12-05
+
+*Moved by OSPREY osprey-e705 (PROME session 6b63fab7 launch, WQ-835 A / WQ-836 A encode) so the two new §1b ruling lines fit under the 50,000 B charter ceiling. No rule in force moved: the back-test describes the rule at its 9/8 ruling and its objection window closed 2026-09-15; OSP-04, OSP-05 and OSP-06 are RESOLVED. Exact text removed, two blocks.*
+
+**Block 1 (§1b), crc32 1812762662:**
+
+- **Back-test at ruling:** no 4-wk print ≥ 3.9 M bpd since the week to 8/2 ⇒ the rule would NOT have fired since the 8/20 upgrade — it is not trivially loose. **BRENT and HAWK have 7 days (to 2026-09-15) to object**, as consumers of the marks; an objection re-opens the text via PROME, it does not suspend the rule.
+
+**Block 2 (§4), crc32 1174463201:**
+
+- **OSP-04 / OSP-05 — RESOLVED** (CONFIRMED-discounted 9/2; FAILED recorded 9/1 per WQ-87). Retained above for the record; their retire paths are exhausted.
+- **OSP-06 (no sustained recovery to ≥3.9 M bpd on Bloomberg's 4-wk series by Oct 15):** CONFIRMED = no such print with an as-of date ≤ 10/15; FAILED = any such print in-window. **VOID path:** the named instrument goes dark (series discontinued/suspended, or no 4-wk figure at all 9/2→10/15) — it does NOT resolve CONFIRMED on the instrument's silence. **Unreadable ≠ dark** (KB-OSPREY-074): a paywalled print that exists does not arm VOID. Per WQ-172 the guard's "logged in KB.tsv" clause is a process requirement, not a grading limb; the world-state test governs; ceiling 10/8–10/15 stands.
