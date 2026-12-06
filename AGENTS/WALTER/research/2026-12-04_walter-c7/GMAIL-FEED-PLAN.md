@@ -61,3 +61,15 @@ Source: PROME's packet `inbox/processed/2026-12-05_from-PROME_ice-monthly-data-r
 | Not ruled (the state at this stamp) | Nothing. No read of Will's mailbox is granted by this addendum or by PROME's packet |
 
 Why HOMER: ICE's First Look feeds two HOMER forecasts due 2026-12-15 (HOM-07 and HOM-08, `PROME/DOCKET.tsv` lines 1261 and 1262, both PENDING, read by WALTER) and, per PROME, leg C1 of HOMER's thesis kill rule (not checked by WALTER). ICE's investor site refused HOMER on 11/24 (`PROME/reports/2026-12-04_refusal-list/REPORT.md` row 5, read by WALTER); HOMER's working route is ICE's own First Look page on another ICE address. The email would be a backup, not a replacement. Unknown: nobody has seen one of these emails, so whether it carries the First Look figures or only a link is not known; check the first one before promising HOMER anything. PROME says any further sign-ups by Will tonight come in one later packet.
+
+## Addendum 3, 2026-12-05 19:14 ET (`date`): Fannie Mae notifications, a third candidate, conditional on Will's ruling
+
+Source: PROME's packet `inbox/processed/2026-12-05_from-PROME_fannie-mae-notifications-third-candidate-for-the-gmail-label.md` (written 2026-12-05 19:14 ET). Will subscribed himself on 2026-12-05 to Fannie Mae's notifications. The confirmation page, as PROME quotes it, names two sender addresses: `credit_securities@fanniemae.com` and `fixedincome_marketing@fanniemae.com`.
+
+| Condition | What WALTER does |
+|---|---|
+| Will rules WILL_QUEUE 840 yes | Add mail from the two Fannie Mae sender addresses to the Phase 1 step 4 list of mail Will files under the label. Tell HOMER on the normal route when a Monthly Summary notice arrives |
+| Will rules WILL_QUEUE 840 no | Nothing |
+| Not ruled (the state at this stamp) | Nothing. No read of Will's mailbox is granted by this addendum or by PROME's packet |
+
+Why HOMER: fanniemae.com refuses this machine's programs (`PROME/reports/2026-12-04_refusal-list/REPORT.md` row 4, read by WALTER: 403 on 11/23, 11/24 and 12/03). That row names leg C2 of HOMER's thesis kill rule as resting on Fannie Mae's multifamily serious delinquency rate (0.65% for October), read from the Monthly Summary PDF that Will saves by hand once a month; WILL_QUEUE 845 was ruled A (PROME's defaults) on 2026-12-04 21:05 ET, and the default on that row is to keep the monthly routine (row 78 of `PROME/WILL_QUEUE.md`, read by WALTER; HOMER's own gate text not read). The email is expected to announce the Monthly Summary, not to carry it: Will's monthly PDF save stays the route for the figure. Unknown: which interest areas Will ticked, so whether the area that carries the Monthly Summary notice is among them; nobody has seen one of these emails. Check the first one before telling HOMER it has an alert.
