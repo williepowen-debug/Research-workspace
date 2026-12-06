@@ -24,3 +24,4 @@ receipt_date	correction_id	action	note
 2026-11-25T20:40Z	COR-20261125-22	NO-OP	scope=VIOLET STATUS, SCRATCH, NEXUS_BRIEF and TRADE carry no CoreWeave swap level and no 1,363 figure (grep 2026-11-25), and HY 372 on 11/24 is unchanged by the correction; 
 2026-12-01T19:16Z	COR-20261130-01	NO-OP	scope=VIOLET never used 26.80 as a close: VX_DAILY has no 11/26 row and STATUS dashboard marks the 11/26 bar 26.80 as no session (11/29 grade on Cboe History); 
 2026-12-01T19:17Z	COR-20261130-03	NO-OP	scope=Starlink claim is FALCON domain. VIOLET logged SIG-W-20261130-011 info-only 11/29 with no vol read and nothing to change; 
+2026-12-06T02:53Z	COR-20261205-06	APPLIED	artifact=AGENTS/VIOLET/workbook/KB.tsv#KB-VIO-426; validation_ref=NONE; 
