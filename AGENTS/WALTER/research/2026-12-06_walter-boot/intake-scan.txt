@@ -1,0 +1,79 @@
+RESEARCH-INTAKE scan — 2026-12-06 23:30Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-06T22:24:36Z (0 missed weekday runs, 0 calendar days)
+  OK   news search items saved: 62 (trailing median 76 over 10 batches)
+  OK   data/2026-12-06/news.json@0ed21f5b0bda: 6 of 106 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  OK   data/2026-12-06/news.json: 0 of 75 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  1 version(s) replaced by a later same-day run, read from lane history: data/2026-12-06/news.json@0ed21f5b0bda; read their ordinary headlines too
+
+[news batches scanned — 2: 2026-12-06..2026-12-06]  (catch-up from last_marked_batch data/2026-12-05/news.json)
+
+[NEW breaches to ROUTE — 11]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [1 NEW_ALERT]
+      1 NEW_ALERT item(s) — read data/2026-12-06/news.json@0ed21f5b0bda
+  ROUTINE   INFO   -> (per-item agents field)  [4 NEW_WATCH]
+      4 NEW_WATCH item(s) — read data/2026-12-06/news.json@0ed21f5b0bda
+  PRIORITY  ACTION -> BRENT  [WATCH_HIT [BRENT:'US diesel export'] [STALE: pubDate 74 days before collection]]
+      Explainer: US diesel exports ban would hurt global fuel markets, analysts say - Reuters
+  PRIORITY  ACTION -> BRENT  [WATCH_HIT [BRENT:'US diesel export'] [STALE: pubDate 74 days before collection]]
+      US Energy Secretary Wright says diesel export ban won't work - Reuters
+  ROUTINE   INFO   -> HENRY,BRENT,SAM  [DEVELOPMENT [known entity Hormuz + escalation qualifier]]
+      F-16 that crashed over Strait of Hormuz may have been downed by friendly fire, sources say - NBC News
+  ROUTINE   INFO   -> HENRY,BRENT,SAM  [DEVELOPMENT [known entity Hormuz + escalation qualifier]]
+      Downing of U.S. F-16 fighter jet near Strait of Hormuz under investigation as possible friendly fire incident, sources say - CBS News
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 16 days before collection]]
+      Nvidia’s Interim CEO Has an All-Too-Familiar Job Now - Bloomberg
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Toll Brothers Reports']]
+      Toll Brothers reports Q3: Everything you need to know ahead of earnings - StockStory
+  PRIORITY  ACTION -> (per-item agents field)  [4 NEW_ALERT]
+      4 NEW_ALERT item(s) — read data/2026-12-06/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [1 NEW_WATCH]
+      1 NEW_WATCH item(s) — read data/2026-12-06/news.json
+  ROUTINE   INFO   -> HENRY,BRENT,SAM  [DEVELOPMENT [known entity Hormuz + escalation qualifier]]
+      F-16 crashed near Strait of Hormuz due to 'incorrect targeting' by friendly aircraft, military says - Scripps News
+
+[CRUISE_CAPITAL_REVIEW — 1 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  cruise:c55653ca60f8  Royal Caribbean  1 row(s), 2026-12-06..2026-12-06
+      Royal Caribbean, Sandals name Rainer to lead joint venture - Jamaica Gleaner
+      https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcmlhVmlsQ2t3b1FocEdxSnpVSWIydTBBVHVLci1hQ1ozS3I2VjdvdW5OX3pyazNmUFpzbVpGWHh5UnZnb2FYczRyLVlUV3Q3aG5RUTlBTzdGZk5fUkNjeHdROV9WTktfMjJaNldaMER1S1lQdVFHZ1pscGRjQUtROFJGTU0zTklFblBWajltMV9xWGtDOFR6ZGJRUlQ3eUlkV05uSTAxQkphY0U?oc=5
+
+[GPU_FINANCE_REVIEW — 8 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:afe5c14dc951  1 row(s), 2026-12-06..2026-12-06
+      The Niggle Bothering Goldman’s Rich Privorotsky: Who Blinks First? - The Dark Side Of The Boom
+      https://news.google.com/rss/articles/CBMihAFBVV95cUxPRGg2ZkR3dUpSZE5vZm1rckp6VzUtdThfNDhzQkJ5WVRxZUpydGVydUZTRFRVQjhEcTNVVUd4VXFEVVZleHlJTHBNdjNlRXh4YVItTEoycWNBSUxQWURUMlJVenpYY0stX0dibzV6bnQ4TWk2SUFrYTNsWWhRTktRWFZkNjQ?oc=5
+  gpu:d9d323033378  1 row(s), 2026-12-06..2026-12-06
+      VinFast addresses EV barriers - Daily Tribune
+      https://news.google.com/rss/articles/CBMicEFVX3lxTE9JNW5Ha2tmd0lXUkJVSG1LamtuT1pfYV9QZHQwQXFLLXdOT0ZDaTVjQTBIdlduTkxvbDJ5TzI5VW1fODBZRlFVcEliRGUtZVdQMHRoUVJ5RC1wWmR1UjlaSVh2bFd3YnVLNVVwRlQwU1Y?oc=5
+  gpu:7bd4a7579a7d  1 row(s), 2026-12-06..2026-12-06
+      Decade of assurance - Daily Tribune
+      https://news.google.com/rss/articles/CBMiY0FVX3lxTE92UktiY3doNzNIZnBibEwzNG0ySnpXd3luWHg5MnZtbmpqUEJiNHFtc0RkVTI2TzRUZmJlNDY2NTZzbmRFbjBrT2lfaGZnZktrbmV2djAzb0lPU0R1SVUtd0dDOA?oc=5
+  gpu:0bc006b1ccef  1 row(s), 2026-12-06..2026-12-06
+      Zoltan Pozsar Says the AI Trade Is Getting Tapered - Bloomberg
+      https://news.google.com/rss/articles/CBMipwFBVV95cUxNWm1MYlEwSm5ib2tkb1NmSW1tMUp2VmZQQlRnMjR2VGhKN09xREVyclVJU3o0OTk5aGFzdzVaSC16b182MERodEx2UHpqWm5GZDdNUEViTW9HOUcyM2Q3TTI3TUdrTjRJSVpQSDY3Q1RhT3ZRUHYwTjZwYzV3UThmOF9iMDZTUktlMGJWcmNpY3hqY3dwd3pUTmN5bFVzZUFSN1VFVHpjZw?oc=5
+  gpu:a26e07dc9f87  1 row(s), 2026-12-06..2026-12-06
+      CoreWeave prices $4.3 billion GPU-backed loan to fund AI expansion - Investing.com
+      https://news.google.com/rss/articles/CBMitgFBVV95cUxQMTVXQ29wMWl3Z0pDZWZlOWQ5ODNUMkJXdWI1UlJZQ0NsNTZMaldsOEZmOUZtU3dJZ19qTHV6c0l3Mm93cmtSSUZ6YTBLX2pmQmNmTXRTeUJqeVdlTDRlbDFhdWVFMktlQ2VkMlBCOHNuZVFkLVFtdjRHN2pjWEdnQlRYaUlTRUVwV1FsTE11NVJnR202U0IxcGZMYUNOOVZ3QjBQc3FITGhONjZpb3RLYmxKMWRJQQ?oc=5
+  gpu:dc822ea05285  1 row(s), 2026-12-06..2026-12-06
+      CoreWeave Shows Markets Open for Chip Debt Deals, If Not Itself - Bloomberg
+      https://news.google.com/rss/articles/CBMiswFBVV95cUxPT0YxUlBTTkZBZTFMekJGT013d0s1amFtVW9MVFRqcFhRWTdjdnRFVTBqWWxIUk4xelFiY2RHYlJ1a2tPclNsRFNIYkdIWWpBOG5LcjJ2N2FPWXQxNjQwcnR1SHZCT3ZORUtpX1VrcFlmcTd4NDVaYnJfSFZLZ2dKV2dVWXhLV1pDVllod2V0TWJGVXM2X1JEQTZyZnNkVFFobl9mVDhoQWxSQ2VyMTVjdnVwOA?oc=5
+  gpu:05c990eff4ba  1 row(s), 2026-12-06..2026-12-06
+      How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble - The American Prospect
+      https://news.google.com/rss/articles/CBMingFBVV95cUxQaC1YdHE4UC02QWlvMUlXOGxzX0NuUG9EZF93UWFxYnlvWEJhWFBoUmJvSlFlT0ZYV1pBVjcyX3NVeE5vN2VvTWZ5NHVxeDh1VksyLWYzOWhGTkRTSEJ3T3RWWC1OWnRxR2t3RGg2ck5EMjE1Zk9zYVI5R0tHcTFxc0prLW1USU1ncVFHendMWUVHYnA0Yy1IRGd6dGFrUQ?oc=5
+  gpu:5a53b3fa0a86  1 row(s), 2026-12-06..2026-12-06
+      VinFast says EVs can save drivers up to ₱72,000 a year - Technobaboy
+      https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkwwWXptd0ltdGVxbWJaNmZVNmJPeGFvZ2tBdW1ueThWRFRjMFNkWXRvV21wVWw2MjBkM0RqT0toclV2M2RZT3ZpcDZ4bEFrektFX0FseVNtYjA2cEFfaHJ3dHZmbHhNRHNyeWE2SzJCUTlHeVJkeVdQd0tqMDRsTDVDX1dVdEtZRk00b1BZRlgxN1ZKR2VXOA?oc=5
+
+[suppressed — still-true, already seen — 4]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=348.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=348bps [red] >280 X1-trigger reading (strictly abo)
+
+[batch fingerprints — 2]  (bound into the receipt below)
+  data/2026-12-06/news.json@0ed21f5b0bda  0ed21f5b0bda
+  data/2026-12-06/news.json  bd60b3df9921
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-06/news.json --receipt 6783436473a8

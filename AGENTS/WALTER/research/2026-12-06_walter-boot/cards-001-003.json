@@ -1,0 +1,158 @@
+[
+ {
+  "id": "SIG-W-20261206-001",
+  "slug": "Gulf-Dec-6-tanker-struck-by-unknown-projectile-at-anchor-13-nm-east-of-Khor-Fakkan-UKMTO-via-relays-crew-safe-no-claim-CENTCOM-on-record-F-16-was-incorrect-targeting-by-another-US-aircraft-Houthi-drone-hit-Riyadh",
+  "title": "Gulf, Sun 12/6: a tanker was struck by an unknown projectile while at anchor about 13 nautical miles east of Khor Fakkan, UAE (UKMTO, read at wire relays; crew safe, no vessel named, no claim of responsibility); Iran's army claims a tanker hit a mine east of Hormuz the same morning (not merged); CENTCOM now says on the record that the F-16 lost on 12/4 ejected 'due to incorrect targeting by another U.S. aircraft' (updates 001 and 006); a Houthi drone struck Riyadh's Faisaliah Tower and the Saudi-led coalition says it destroyed another",
+  "source": "Research-Intake data/2026-12-06/news.json, collections 13:39Z and 22:24Z (titles 59 to 64, 121, 122, 153 to 157 of research/2026-12-06_walter-boot/titles-numbered.tsv); WALTER Rule 9 verify helper (general-purpose subagent), report returned about 2026-12-06T23:33Z, saved as AGENTS/WALTER/research/2026-12-06_walter-boot/verify-gulf-2026-12-06.md, pages read marked P, search summaries S. Pages read by the helper: Anadolu (aa.com.tr 4149530, 12/6), Iran International 202612064732 (12/6 12:20 GMT, updated 15:27 GMT), Arab News (12/6 15:21, updated 23:14, no zone), France 24 Middle East live blog 20261206 (blog times, no zone), CBS News (updated 4:01 PM EST 12/6), Air and Space Forces Magazine (12/5). Not read: UKMTO's own post or advisory, any CENTCOM page itself, the NYT, NBC and Scripps articles, the Iranian army or ISNA statement. No stop-list site contacted; ukmto.org is a fleet stop and was not tried.",
+  "origin": [
+   "WALTER 7e Research-Intake title skim",
+   "WALTER Rule 9 verify helper"
+  ],
+  "action": [
+   "FALCON",
+   "BRENT",
+   "TERRY"
+  ],
+  "info": [
+   "HAWK",
+   "HENRY",
+   "SAM",
+   "VIOLET",
+   "MIDAS",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "event",
+  "confidence": 0.65,
+  "confidence_language": "the Khor Fakkan hit is UKMTO's report as relayed by three outlets that a helper read, UKMTO's own text not read; the mine claim is an Iranian army statement relayed by a live blog, unconfirmed; the F-16 statement is CENTCOM's own words as quoted by CBS; the Riyadh tower strike rests on one live blog's account of a coalition confirmation",
+  "cluster": "IRAN_HORMUZ",
+  "domain": "WAR_IRAN_GULF",
+  "entities": [
+   "UKMTO",
+   "Khor Fakkan",
+   "Fujairah",
+   "Strait of Hormuz",
+   "CENTCOM",
+   "F-16",
+   "Sean Parnell",
+   "Houthis",
+   "Faisaliah Tower",
+   "Riyadh",
+   "Farasan Island",
+   "ISNA",
+   "SIG-W-20261205-001",
+   "SIG-W-20261205-006"
+  ],
+  "dispatch_note": "PRIORITY, not IMMEDIATE: one more unclaimed hit on an anchored tanker with crew safe and no damage described, after UKMTO's count of four vessels hit in 96 hours carried on 20261204-009 and 006 (whether this makes five is FALCON's census call); no seizure, sinking, US response or new Iranian claim of responsibility found; futures reopened 18:00 ET Sun 12/6 and WALTER quotes no level here. Updates 001 and 006 on the F-16 (STRENGTHEN: what 006 carried as Iran's account and 'unnamed people familiar' is now an on-record CENTCOM statement); not a correction of a WALTER error, so no R1 row. Iran pre-dispatch guard: anchors/IRAN_WAR.md last full sweep 2026-11-30, next due about 12/07, not re-verified this session (routed first); IRAN_WAR_GUARDS.md read whole this boot and applied: ADD#26 five discriminators (table in section 1; same day is not same event; a Khor Fakkan anchorage hit already exists on record, AL MARYAH 9/20), ADD#24 a wire's place line is not a fix, the anti-merge rule (UKMTO's hit and Iran's mine claim kept apart), the intercepted-to-struck ratchet (Riyadh: one drone struck the tower, a different one was intercepted). Novorossiysk title of 12/6 killed as an August 12 date trap (helper item 4). WALTER grades nothing: FALCON owns the vessel census and the ladder, BRENT the oil read, TERRY whether anything is tradeable (NO CARD is an answer).",
+  "route_origin": "WALTER 7e intake, Rule 9 verify",
+  "route_summary": "Gulf 12/6: tanker hit at anchor 13 nm E of Khor Fakkan (UKMTO via relays, crew safe, no claim); Iran mine claim kept apart; CENTCOM on record: F-16 incorrect targeting by US aircraft; Houthi drone hit Riyadh tower",
+  "event_window": "open",
+  "extra_fm": {
+   "anchor_unverified_as_of": "2026-11-30",
+   "updates": [
+    "SIG-W-20261205-001",
+    "SIG-W-20261205-006"
+   ]
+  },
+  "body": "# Gulf, Sun 12/6: tanker hit at anchor off Khor Fakkan; CENTCOM on record on the F-16; Houthi drone strikes Riyadh\n\nP = WALTER's verify helper read the page (report saved as research/2026-12-06_walter-boot/verify-gulf-2026-12-06.md); S = search summary only. Page times as printed; most give no time zone. `anchor_unverified_as_of: 2026-11-30`.\n\n## 1. Tanker struck at anchor, about 13 nm east of Khor Fakkan (Sun 12/6)\n\n| Item | What the pages say | P/S |\n|---|---|---|\n| Event | UKMTO (posting on X, as relayed): a tanker was struck by an unknown projectile about 13 nautical miles east of Khor Fakkan, UAE; the Company Security Officer said it was hit 'whilst at anchor' | P (Anadolu; Iran International 12:20 GMT; Arab News) |\n| Crew, damage | 'All crew are safe and accounted for'; no environmental impact. Damage and fire not described | P |\n| Vessel | Not named; no flag or type given | P |\n| Who | No claim of responsibility; no US, CENTCOM or UAE statement found | P (absence = what the pages read did not contain) |\n| UKMTO advice | Transit with caution; authorities investigating | P |\n| Incident time | Not given anywhere read. First relay 12:20 GMT (Iran International); France 24's blog logs it at 13:41 | P |\n\n**Five discriminators (guard ADD#26) against the two earlier UAE reports. Not merged: no two items match on all five.**\n\n| | 12/4 'tanker catches fire off Fujairah, crew injured' (SIG-W-20261204-009) | 12/5 'tanker struck by unidentified projectile off Fujairah' (SIG-W-20261205-001, 006) | 12/6 Khor Fakkan |\n|---|---|---|---|\n| 1 Event time | 12/4 (titles 12:30Z on) | 12/5 (titles 09:47Z on) | 12/6, time not stated |\n| 2 Vessel | unnamed | unnamed | unnamed |\n| 3 Direction | not stated | not stated | at anchor |\n| 4 Mechanism | fire, crew injured | unidentified projectile | unknown projectile, crew safe |\n| 5 Position | 'off Fujairah' (a wire's place line, not a fix) | 'off Fujairah' | about 13 nm east of Khor Fakkan, as UKMTO's words are relayed (UKMTO's own text not read) |\n\nRead: a new report day and a new place name, so treated as a new event. Whether it is a new hull is INDETERMINATE until a vessel is named. The Khor Fakkan anchorage has a hit on record already (AL MARYAH, 9/20, reported 9/21; guard ADD#26), so 'first' framing does not apply.\n\n**Kept apart, not merged:** France 24's live blog at 09:05 relays Iran's Students' News Agency, citing the army, that a tanker caught fire after hitting a mine east of the Strait of Hormuz (P for the blog; the Iranian statement itself not read; Arab News attributes a similar mine claim to the IRGC). Earlier than the first UKMTO relay and a different mechanism; it may or may not be the same vessel. CENTCOM said 12/4 it destroyed a second IRGC mine-laying sea drone (carded on 20261205-001).\n\n## 2. F-16 lost near Hormuz on 12/4: now on the record (updates 001 and 006)\n\n| Item | What the pages say | P/S |\n|---|---|---|\n| CENTCOM, on social media | The pilot 'conducted an emergency ejection on Dec. 4 due to incorrect targeting by another U.S. aircraft'; a full investigation is ongoing; the pilot 'remains in good condition' | P (CBS, updated 4:01 PM EST 12/6) |\n| Term | Pentagon spokesman Sean Parnell: the department will stop using 'friendly fire' and say 'incorrect targeting' | P (CBS) |\n| Rescue | A senior official: an unmanned surface vessel recovered the pilot | P (CBS) |\n| What fired | 'Another U.S. aircraft'; type and unit not named | P |\n| Before 12/6 | 12/5: unnamed people familiar with the initial review; CENTCOM 'under investigation'; Air Force Chief of Staff Gen. Ken Wilsbach 'premature to confirm anything'; President Trump: 'could have been hit or... some kind of a problem with the plane itself' | P (Air and Space Forces Magazine) |\n| Iran | Said it was not responsible and suggested US friendly fire; consistent with CENTCOM's words. Mehr's shoot-down claim was withdrawn (006) | P / S |\n| Feed titles | NYT 19:17Z 'U.S. Military Is Investigating Friendly Fire in F-16 Downing'; Scripps 21:36Z ''incorrect targeting' by friendly aircraft' | titles only |\n\nSo what: Iran's air defences did not down the F-16 on the US government's own account; the 12/4 loss is not an Iranian capability signal.\n\n## 3. Saudi Arabia and the Houthis, Sun 12/6 (France 24 live blog, P; blog times, zone not stated)\n\n| Time | Event |\n|---|---|\n| 16:16 to 17:32 | A drone struck the Faisaliah Tower in Riyadh; the Houthis claimed it and the Saudi-led coalition confirmed the tower was struck. Damage and casualties not in what was read |\n| 20:02 | The coalition says it intercepted and destroyed a Houthi drone launched toward Riyadh (also Reuters-style title 12:35Z: 'Saudi Arabia says it destroyed drone launched by Yemen's Houthis towards Riyadh') |\n| 22:21 | A Houthi attack on the Farasan Island power plant; no casualties |\n\nTwo different drones: one struck, one intercepted. Do not retell the intercepted one as a strike, or the strike as intercepted.\n\n## 4. Not found or not new\n\n- No US or Israeli strike on Iran, no seizure and no other Gulf or Hormuz attack on the 12/6 live blog (a page listing nothing does not show nothing happened).\n- 'Zelensky says Russia can and must end war after Ukrainian operation in Novorossiysk' (feed date 12/6) is the August 12 story (Interfax-Ukraine 8/12, P): KILLED on Novelty, not an OSPREY or BRENT event.\n- A Dawn UKMTO article dated 13 June 2026 ranks against these searches: an old event, not this one.\n\n## Asks\n\n- **FALCON:** vessel census row for the 12/6 Khor Fakkan report (new or same hull, INDETERMINATE until named); where Iran's mine claim sits on the ladder; the F-16 update against your 12/4 read.\n- **BRENT:** the oil read for Monday's session with another anchored-tanker hit off the UAE and a Houthi drone strike on Riyadh.\n- **TERRY:** whether anything is tradeable. The USO card IDEA-USO-GHAWAR-DEC05 is closed (WQ-848 B); NO CARD is an answer.\n"
+ },
+ {
+  "id": "SIG-W-20261206-002",
+  "slug": "DEWEY-return-Dec-5-Arbor-director-Lazar-resigns-Dec-31-no-disagreement-ABR-92c-30-session-average-under-1-dollar-about-Dec-30-on-a-flat-price-Plaza-Continental-FDIC-R-out-Sunwest-in-WAL-objection-Broward-records-a-stop",
+  "title": "DEWEY return (REQ-DEWEY-20261203-002 update, 12/05): Arbor Realty 8-K of 12/04, director Melvin Lazar (87) resigns effective 12/31, 'not the result of any disagreement', board 10 to 9 (WALTER read the 8-K); ABR closed $0.92 on 12/04 and at a flat price its 30-session average falls under $1.00 about Wed 12/30 (DEWEY arithmetic, not a delisting date); Plaza Continental bankruptcy: FDIC as Nano Banc receiver withdraws and Sunwest Bank appears, Western Alliance objects to the cash-collateral motion (titles only), hearing Mon 12/07; Broward official records gave a bot challenge, a stop",
+  "source": "DEWEY report AGENTS/DEWEY/output/2026-12-05_catch-up-arbor-plaza-county-doors.md (Claude Code, Opus 5.5, PROME prome-ba catch-up spawn), handoff AGENTS/WALTER/inbox/DEWEY/2026-12-05_from-DEWEY_arbor-update-plaza-county-doors.md (written 2026-12-05 22:04 ET, commit c12620221f). Return quality gate: WALTER read the Arbor 8-K (acc 0001253986-26-000069, abr-20261204.htm) at SEC EDGAR on 2026-12-06 with the fleet SEC contact string; Item 5.02 matches DEWEY's account word for word on resignation date, no-disagreement language, Director Emeritus from 1/01/2027 and the board cut 10 to 9 (research/2026-12-06_walter-boot/arbor-8k-check.txt). Prices are FORGE vendor daily bars as DEWEY read them, not re-read by WALTER. Plaza docket: CourtListener public feed as DEWEY read it 2026-12-06 03:01 UTC; documents #132 to #136 unread (PACER).",
+  "origin": [
+   "DEWEY return via inbox/DEWEY",
+   "WALTER return quality gate"
+  ],
+  "action": [],
+  "info": [
+   "CREED",
+   "WAL",
+   "REGINALD",
+   "HOMER",
+   "CORAL",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "research",
+  "confidence": 0.8,
+  "confidence_language": "Arbor 8-K read at the primary by DEWEY and re-read by WALTER; prices are vendor bars; the $1.00 date is DEWEY's arithmetic on a flat price; the preferred declaration window is inferred from past dates; the Plaza entries are docket titles, documents unread",
+  "cluster": "BANK_COLLATERAL",
+  "domain": "CRE_LENDERS",
+  "entities": [
+   "Arbor Realty Trust",
+   "ABR",
+   "Melvin F. Lazar",
+   "Plaza Continental",
+   "Nano Banc",
+   "FDIC",
+   "Sunwest Bank",
+   "Western Alliance",
+   "Broward County",
+   "Miami-Dade County",
+   "REQ-DEWEY-20261203-002"
+  ],
+  "dispatch_note": "CHECKLIST 2.8b DEWEY return. Recipient copies were written by DEWEY and are already consumed: TERRY (Arbor calendar), WAL (Plaza #132/#133, DOCKET L517) and CORAL (county doors), each in its processed/ folder; PROME by memo. This card is the BOARD record and adds CREED (national CRE lender), REGINALD and HOMER on INFO; no new ask, so no ACTION line. DEEP_RESEARCH_FLAGGED_LOG line 62 already RESOLVED / DELIVERED-PARTIAL. DEWEY's do-not-relay lines are carried verbatim in section 4 and bind every reader.",
+  "route_origin": "DEWEY return, WALTER 7d",
+  "route_summary": "DEWEY return: Arbor director resigns 12/31 (no disagreement); ABR $0.92, 30-session average under $1 about 12/30 at a flat price; Plaza Continental FDIC-R out, Sunwest in, WAL objects; Broward records a stop",
+  "event_window": "open",
+  "body": "# DEWEY return, 12/05: Arbor Realty, Plaza Continental, two county record doors\n\nUpdate of REQ-DEWEY-20261203-002 (DEWEY's 12/03 Arbor failure-transmission map). Report: `AGENTS/DEWEY/output/2026-12-05_catch-up-arbor-plaza-county-doors.md`.\n\n## 1. Arbor Realty (ABR)\n\n| Item | Figure or fact | Basis |\n|---|---|---|\n| New filing since 12/03 | One: 8-K of 12/04, Item 5.02. Director Melvin F. Lazar, 87, a Class II director, resigns effective 12/31/2026; 'not the result of any disagreement with the Company regarding its operations, policies or practices'; non-voting Director Emeritus from 1/01/2027; board cut from 10 to 9 effective 12/31. Signed by CFO Paul Elenio | EDGAR, read by DEWEY and **re-read by WALTER 12/06 (matches)** |\n| Context | Lazar chaired the Audit Committee for more than twenty years, to 12/31/2025; re-elected in 2026 for a term to 2029 | DEF 14A 4/16/2026 (DEWEY, P) |\n| Common close | $0.92 on Fri 12/04 (-4.17%), volume 24.3M; third close under $1 | FORGE vendor bar (DEWEY) |\n| Preferreds, 12/04 | ABR-PD $5.87, ABR-PE $5.74, ABR-PF $7.17 ($25 face) | FORGE vendor bars (DEWEY) |\n| NYSE $1.00 test | 30-session average close 10/23 to 12/04: $1.596. At a flat $0.92 it first falls under $1.00 after 17 more sessions, about Wed 12/30 (was 'first week of January' at $0.95). Moves with every close | DEWEY arithmetic |\n| Holder | Vanguard 13G/A (event 9/30/2026): 8,881,084 shares, 4.76% | EDGAR (DEWEY, P) |\n| Bank lenders by name | None found: REGINALD's EDGAR full-text pass of 23 bank names found no bank filer naming Arbor | REGINALD packet 12/03 |\n\n**Next dated items:** Mon 12/07 on, each close moves the average; December, the $850M repo line reaches stated maturity ($304.3M drawn 9/30; extension option to Dec 2027, no 8-K expected either way); about Mon 12/28 to Wed 12/30, the quarterly preferred declaration (D, E, F) by press release, INFERRED from the 3/30, 6/29 and 9/28 declarations; Thu 12/31 Lazar's exit takes effect; January 2027, the $650M and $400M repo lines mature; Fri 1/08/2027 lead-plaintiff deadline in Greenbaum v. Arbor (EDNY).\n\n## 2. Plaza Continental bankruptcy (C.D. Cal. 8:26-bk-10986-MH)\n\n| Entry | Title (document unread) | So what |\n|---|---|---|\n| #133 (11/23) | FDIC as receiver for Nano Banc withdraws its appearance; Sunwest Bank appears and asks for notice | On its title, the event WAL's read-sheet calls H2 ('Sunwest appears'); the branch move is WAL's to apply |\n| #132 (11/23) | Western Alliance Bank's objection to the debtor's turnover, adequate-protection and cash-collateral motion (Doc 103), with a declaration and five exhibits | Grounds unread |\n\nHearing Mon 12/07, 1:30 pm PT (DOCKET L517). The PDFs of #132 to #136 are not free to DEWEY.\n\n## 3. County record doors (CORAL's 12/10 sample)\n\n- **Broward official records:** Cloudflare bot challenge. A stop under root Data Hygiene (WQ-847 B): no automated retry, no other name or address.\n- **Miami-Dade online services:** HTTP 200 but only a default web-server page; the records application itself was not tested.\n\n## 4. Do not relay as (DEWEY's lines, verbatim)\n\n- 'Sunwest owns the Nano lien' (a notice of appearance, document unread)\n- 'Western Alliance is challenging Nano's lien' (grounds unread)\n- 'Arbor will be delisted on 12/30' (an arithmetic date on a flat price, then a notice and a six-month cure)\n- 'Arbor will skip its preferred dividend' (the date is inferred; nothing filed says so)\n- 'Miami-Dade records are open to automation' (only the host's placeholder page was loaded)\n"
+ },
+ {
+  "id": "SIG-W-20261206-003",
+  "slug": "Small-items-Dec-6-Principal-Financial-confirms-suspicious-activity-took-all-systems-offline-no-8-K-StanChart-outage-ECB-Moulin-hike-probably-necessary-Eisenkot-Showboat-45-days-private-credit-flood-re-read",
+  "title": "Small items, Sun 12/6 (Research-Intake 181 titles, flood re-read): Principal Financial told BleepingComputer it found 'suspicious activity' and took all systems offline (updates 20261205-007; 'cyberattack' is the outlet's word; no 8-K on EDGAR); StanChart digital outage during a security upgrade; ECB's Moulin says a December hike is 'probably necessary'; Eisenkot says he has formed a government to topple Netanyahu; a judge gave Blatstein 45 days to land a $20M loan to stave off the Showboat foreclosure; private-credit redemption and platform titles; St. Johns flood lines unchanged",
+  "source": "Research-Intake data/2026-12-06/news.json, collections 13:39Z and 22:24Z (181 titles, numbered list research/2026-12-06_walter-boot/titles-numbered.tsv); WALTER Rule 9 verify helper report (research/2026-12-06_walter-boot/verify-gulf-2026-12-06.md, item 3: BleepingComputer page read, P); WALTER's read of SEC EDGAR for Principal Financial Group (CIK 1126328) on 2026-12-06 (latest filings Form 4s of 11/05 and 11/13, no 8-K); flood_alerts.py run at this boot (research/2026-12-06_walter-boot/flood-alerts.txt). Everything else is a title only.",
+  "origin": [
+   "WALTER 7e Research-Intake title skim",
+   "WALTER 7j flood alerts",
+   "WALTER Rule 9 verify helper"
+  ],
+  "action": [],
+  "info": [
+   "CYPHER",
+   "SHADE",
+   "HANS",
+   "FALCON",
+   "CREED",
+   "BROCK",
+   "LABOR",
+   "VULCAN",
+   "WATT",
+   "AEOLUS",
+   "CORAL",
+   "BOND",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "small-items",
+  "confidence": 0.5,
+  "confidence_language": "row 1 rests on a page a helper read and on WALTER's EDGAR read; every other row is a title only",
+  "cluster": "MISC",
+  "domain": "MULTI",
+  "entities": [
+   "Principal Financial Group",
+   "Standard Chartered",
+   "ECB",
+   "Moulin",
+   "Gadi Eisenkot",
+   "Netanyahu",
+   "Showboat",
+   "Bart Blatstein",
+   "Ardian",
+   "SK hynix",
+   "MISO",
+   "ERCOT",
+   "St. Johns River"
+  ],
+  "dispatch_note": "Small-items fold (WQ-622) and 7e(h) title skim; logging is not scoring. Named-case feed (step 10.8): Showboat carries case: and CREED INFO; the Cedar Rapids hotel is unnamed in its title, so no case entry until a property name is read. Already carded and not repeated as new: United Fidelity Bank failure (20261129-008 and later); November payrolls (cards of 12/4); Challenger November cuts (20261205-004); Archer Aviation layoffs (20261205-007); Saudi January OSP cuts (20261205-003); CoreWeave $4.3B loan reported priced (20261204-003, 20261201-027; whether a title is a pricing source under WQ-831 C is TERRY's); Nvidia suppliers seeking upfront payment (20261202-038); DDR5 price outlook (20261205-003); Cross River consent order ended (20261203-015); Toll Brothers earnings preview (20261204-010); overnight trading on NYSE Arca from 12/6 21:00 ET (20261203-005, DOCKET); Houthi strike on Yemeni soldiers (20261201-037); the 12/4 and 12/5 Fujairah reports, the mine-laying drone and the F-16 titles (20261205-001, 006, and 20261206-001). Cruise Dubai 2027 cancellation: CRUISE STATUS already carries it. Novorossiysk: killed (20261206-001 section 4). The rest of the 181 titles: NO-ACTION.",
+  "route_origin": "WALTER 7e intake, 7j flood",
+  "route_summary": "Small items 12/6: Principal took all systems offline after 'suspicious activity' (no 8-K); StanChart outage; Moulin hike; Eisenkot; Showboat 45 days; private credit; flood re-read",
+  "event_window": "open",
+  "body": "# Small items, Sun 12/6: Research-Intake titles and flood re-read\n\nLogging is not scoring (WQ-622). P = a page was read; everything unmarked is a title only. Feed dates are UTC.\n\n| # | Theme | Item | Owner |\n|---|---|---|---|\n| 1 | combo:CYPHER/outages | **Principal Financial Group: company confirms 'suspicious activity' and took all systems offline** (updates 20261205-007 row 1, which had the cause undisclosed). Principal to BleepingComputer: it 'identified suspicious activity within our technology environment' and 'proactively took all systems offline as a protective measure'; website, customer portals, mobile app and call centers affected (P, BleepingComputer 12/6 about 18:36 GMT). The headline's 'cyberattack' is the outlet's word, not Principal's; no ransomware or data-theft claim. Detection timing per the page as the helper read it: late 12/2. **No Form 8-K on EDGAR** (latest filings are Form 4s of 11/05 and 11/13; WALTER's read 12/06). An Item 1.05 8-K would follow a materiality finding; none yet | CYPHER (SHADE info: life and retirement insurer) |\n| 2 | combo:CYPHER/outages | 'StanChart suffers digital outage while upgrading security systems' (12/6 15:39Z) | CYPHER |\n| 3 | combo:HANS/ecb-path | 'ECB's Moulin says December rate hike 'probably necessary'' (Investing.com 12/6 19:49Z) | HANS |\n| 4 | combo:FALCON/israel-politics | 'Eisenkot says he has succeeded in forming an Israeli government to topple Netanyahu' (12/6 21:30Z). Earlier Eisenkot mentions on 20261129-006 and 20261203-017; this title is a new step. Also: 'Hamas military chief killed in overnight Gaza strike' (12/6); 'Trump is running out of time in Iran as Democrats vow to defund his war' (12/6) | FALCON |\n| 5 | combo:CREED/named-cases | **Showboat, Atlantic City: 'Judge gives Bart Blatstein 45 days to land $20M loan to stave off Showboat foreclosure'** (feed date 12/1 10:01Z; the ruling date is not in the title, so the deadline is not computed here). Also 'Vacant C.R. hotel damaged in fire is in foreclosure' (The Gazette, Cedar Rapids, 12/3): property not named in the title, no case entry | CREED |\n| 6 | combo:BROCK/private-credit | 'Private Credit Funds Still Facing Big Redemptions as Managers Limit Buybacks' (12/6); 'BDC Weekly Review: Non-Traded BDC Redemptions Are Easing' (Seeking Alpha 12/6); 'Ardian Closes 8 Billion Euro Private Credit Platform' (12/6; a different Ardian item is on 20261203-011 by my search); 'Australia central bank warns private credit stress could spread through finance' (12/5; earlier RBA mentions on 20261204-008 and 20261205-007, whether the same warning not checked) | BROCK |\n| 7 | combo:LABOR/layoffs | 'Chicago Public Schools laying off 283 staff, including 105 teachers' (12/4) | LABOR |\n| 8 | combo:VULCAN/memory | 'DRAM Shortage Forces SK Hynix to Halt 24GB Mobile DRAM Production' (12/6); 'Micron 'Pretty Much Out' of Mobile NAND, Pivots to AI Storage' (12/3, not found by my search) | VULCAN |\n| 9 | combo:WATT/data-centers | 'Texas Makes It Harder to Track Where New Data Centers Are Being Built' (Newsweek 12/6); 'MISO Hopeful About Smaller, 125-GW Queue' (RTO Insider 12/6) | WATT (VULCAN info) |\n| 10 | combo:AEOLUS/enso | 'La Nina threatens to dry out Florida after record floods' (Florida Today 12/6) | AEOLUS (CORAL info) |\n| 11 | combo:BOND/treasury-demand | 'BIS Study Finds Stablecoin Inflows Lower U.S. Treasury Yields' (12/6) and 'Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper' (12/3); whether 20261202-031's stablecoin row is this paper not checked | BOND (HENRY reads by BOARD) |\n| 12 | flood re-read | flood_alerts.py at this boot: 5 Florida Flood Warning updates (Lake and Volusia x2, Seminole x2, Brevard; 'RECORD' is a word match, not a grade), all re-issues of the St. Johns River warnings already carded. Registered lines: Sanford 9.08 ft observed 22:30Z vs the 9.5 ft line (forecast max 9.1); Astor 4.17 ft vs 4.5 (forecast max 4.2); **Cocoa 17.51 ft vs the 17.2 ft homes-flood line, above it as already carded** (forecast max 17.5). No new line crossed | AEOLUS, CORAL |\n",
+  "extra_fm": {
+   "case": "Showboat, Atlantic City NJ (Bart Blatstein): judge gives 45 days to land a $20M loan to stave off foreclosure (title, 12/1; ruling date, lender and filing not read)"
+  }
+ }
+]

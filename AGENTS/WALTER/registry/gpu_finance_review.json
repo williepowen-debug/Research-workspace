@@ -1851,6 +1851,78 @@
         "2026-12-05"
       ],
       "closed": "2026-12-05T23:03:53Z"
+    },
+    "gpu:afe5c14dc951": {
+      "title": "The Niggle Bothering Goldman’s Rich Privorotsky: Who Blinks First? - The Dark Side Of The Boom",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; screened out by title under 7e(g2), not GPU collateral or loan news (BM-20261206-02 NO-ACTION)",
+      "days": [
+        "2026-12-06"
+      ],
+      "closed": "2026-12-06T23:40:32Z"
+    },
+    "gpu:d9d323033378": {
+      "title": "VinFast addresses EV barriers - Daily Tribune",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; screened out by title under 7e(g2), not GPU collateral or loan news (BM-20261206-02 NO-ACTION)",
+      "days": [
+        "2026-12-06"
+      ],
+      "closed": "2026-12-06T23:40:32Z"
+    },
+    "gpu:7bd4a7579a7d": {
+      "title": "Decade of assurance - Daily Tribune",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; screened out by title under 7e(g2), not GPU collateral or loan news (BM-20261206-02 NO-ACTION)",
+      "days": [
+        "2026-12-06"
+      ],
+      "closed": "2026-12-06T23:40:33Z"
+    },
+    "gpu:0bc006b1ccef": {
+      "title": "Zoltan Pozsar Says the AI Trade Is Getting Tapered - Bloomberg",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; screened out by title under 7e(g2), not GPU collateral or loan news (BM-20261206-02 NO-ACTION)",
+      "days": [
+        "2026-12-06"
+      ],
+      "closed": "2026-12-06T23:40:33Z"
+    },
+    "gpu:dc822ea05285": {
+      "title": "CoreWeave Shows Markets Open for Chip Debt Deals, If Not Itself - Bloomberg",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; screened out by title under 7e(g2), not GPU collateral or loan news (BM-20261206-02 NO-ACTION)",
+      "days": [
+        "2026-12-06"
+      ],
+      "closed": "2026-12-06T23:40:33Z"
+    },
+    "gpu:05c990eff4ba": {
+      "title": "How the Biggest Financial Crisis Bond Villain Masterminded the AI Bubble - The American Prospect",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; screened out by title under 7e(g2), not GPU collateral or loan news (BM-20261206-02 NO-ACTION)",
+      "days": [
+        "2026-12-06"
+      ],
+      "closed": "2026-12-06T23:40:34Z"
+    },
+    "gpu:5a53b3fa0a86": {
+      "title": "VinFast says EVs can save drivers up to ₱72,000 a year - Technobaboy",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; screened out by title under 7e(g2), not GPU collateral or loan news (BM-20261206-02 NO-ACTION)",
+      "days": [
+        "2026-12-06"
+      ],
+      "closed": "2026-12-06T23:40:34Z"
+    },
+    "gpu:a26e07dc9f87": {
+      "title": "CoreWeave prices $4.3 billion GPU-backed loan to fund AI expansion - Investing.com",
+      "disposition": "DUP",
+      "ref": "TITLE ONLY; source not reviewed; repeat of SIG-W-20261204-003 (CoreWeave 4.3B GPU loan reported sealed and priced); whether a pricing source under WQ-831 C is TERRY's; listed on SIG-W-20261206-003",
+      "days": [
+        "2026-12-06"
+      ],
+      "closed": "2026-12-06T23:40:34Z"
     }
   }
 }
