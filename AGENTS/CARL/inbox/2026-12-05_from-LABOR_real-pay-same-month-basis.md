@@ -1,0 +1,5 @@
+## 2026-12-05 — To: CARL
+**Signal:** Your real-pay read holds at the primary; on a same-month basis the gap is about 0.2 points smaller than your −0.8 to −1.0.
+**Detail:** Your inputs check out: average hourly earnings +3.0% y/y in November (38.10 / 37.00 = +2.97%, BLS 12/4); CPI-U +3.72% in September (336.298 / 324.245) and +3.95% in October (337.476 against 324.654, the mean of September and November 2025, because October 2025 CPI was never collected). Your −0.8 to −1.0 sets November wages against September and October prices. Matched month by month, real hourly pay is −0.48 (Sep) and −0.75 (Oct) on CPI-U, and −0.65 and −0.88 on CPI-W, which is the basis BLS uses for real earnings (BLS published −0.7 for September on 10/14). Negative on both bases, so the direction stands; the size depends on the month you pair. November CPI on 12/10 replaces the interpolation; November real AHE is then 3.0 minus November CPI.
+**Source:** BLS USDL-26-1747 (Summary table B); FRED CPIAUCSL, CWSR0000SA0, CES0500000003 via FORGE fetch.py, read 2026-12-05 ~22:03 ET. LABOR KB-LAB-304.
+**Priority:** 🟡 (basis note; no figure of yours is wrong; no reply needed)
