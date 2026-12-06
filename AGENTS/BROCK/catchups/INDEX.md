@@ -1,6 +1,6 @@
 # BROCK catch-ups — INDEX
 
-**CURRENT:** `catchups/2026-12-05.md` (PROME prome-ba Saturday catch-up: inbox 8/8 · CoreWeave re-widen a one-name day for my lenders · Cliffwater Q3 ~16% requested, press only, BRK-32 not graded · KB-BRK-575 to 580; no score change)
+**CURRENT:** `catchups/2026-12-05.md` (PROME prome-ba Saturday catch-up: inbox 8/8 · CoreWeave re-widen a one-name day for my lenders · Cliffwater Q3 ~16% requested, press only, BRK-32 not graded · KB-BRK-575 to 580; no score change · 23:43 ET section: WQ-834 A encoded (R2 satisfaction basis; OTIC S(ii) dollars-only UNMEASURED), RED correction to KB-BRK-575, inbox 2/2)
 
 
 **Rule (since the 2026-10-02 split):** ONE FILE PER DAY — a later session the same day appends its own `## <time> session` section to that day's file. Each session's narrative — stamps, superseded BOTTOM LINEs, closed calendar rows, pre-grade records — goes to `catchups/YYYY-MM-DD.md`, never into STATUS. Mark the new file CURRENT here and move the previous line to *Superseded*. STATUS keeps only current state.
