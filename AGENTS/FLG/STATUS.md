@@ -1,6 +1,6 @@
 # FLG STATUS
 
-**Last Updated:** 2026-11-29 Sunday late — **Sunday-night drain (PROME prome-54, Will 22:37 ET): T-12's next check put back to 12/31 on PROME's grade check; United Fidelity's signature (non-accrual jump with past dues near zero) tested at Flagstar on 9/30 Call Reports and NOT present; insider credit +58% in Q3, small. Nothing graded or moved; nothing due this week.** Prior: 11/29 fix-now (T-12 graded: rent freeze upheld 11/25) · 11/28 United Fidelity leg 6 (no Flagstar tie to the sponsors) · 11/25 aged-inbox drain ($8.5B geography corrected; 44 stale KB rows; OCC penalty and FDIC Q3 QBP placed) · 11/16 inbox drain (who is paying to extend; read cap) · 11/11 catch-up wake (Q3 Call Report re-pulled, no amendment; hiking-Fed read; WQ-477 dropped) · 11/07 Q3 10-Q read (FLG-02, FLG-03 HIT) · 11/02 freshness audit · 11/01 Q3 Call Report ingested · 10/28 owner catch-up (Q3 call, filings, FFIEC Q1/Q2 pull; block rotated 11/01, crc32 `922ec28a`) · 10/23 Q3 print graded · 10/22 fix pass + 8-K sweep · 10/01 T-08 fire · 08/28 first live session.
+**Last Updated:** 2026-12-05 Saturday night — **Saturday catch-up (PROME prome-ba, Will 21:36 ET): no Flagstar 8-K or 10-Q since 11/06, only insider buys near $10; the "highest since 2013" bank apartment delinquency is United Fidelity's RISE but Flagstar's LEVEL (22% of all US bank multifamily noncurrent); FDIC API replaces the FFIEC token for the SR 07-1 read; FLG-04 registered (45%). Nothing graded or moved.** Prior: 11/29 late Sunday-night drain (T-12 to 12/31; United Fidelity signature not present at Flagstar) · 11/29 fix-now (T-12 graded: rent freeze upheld 11/25) · 11/28 United Fidelity leg 6 (no Flagstar tie to the sponsors) · 11/25 aged-inbox drain ($8.5B geography corrected; 44 stale KB rows; OCC penalty and FDIC Q3 QBP placed) · 11/16 inbox drain (who is paying to extend; read cap) · 11/11 catch-up wake (Q3 Call Report re-pulled, no amendment; hiking-Fed read; WQ-477 dropped) · 11/07 Q3 10-Q read (FLG-02, FLG-03 HIT) · 11/02 freshness audit · 11/01 Q3 Call Report ingested · 10/28 owner catch-up (Q3 call, filings, FFIEC Q1/Q2 pull; block rotated 11/01, crc32 `922ec28a`) · 10/23 Q3 print graded · 10/22 fix pass + 8-K sweep · 10/01 T-08 fire · 08/28 first live session.
 
 ✅ **FIRST-LIVE-SESSION BANNER STRUCK.** The build banner said every figure here was MIRROR-grade — extracted from REGINALD, never pulled by FLG. **That is no longer true.** FLG pulled its own EDGAR primary this session (10-Q Q2-2026, Flagstar Bank N.A., acc `0000910073-26-000068`, filed 2026-08-06) and re-verified the load-bearing figures first-hand. `CLAUDE.md § FIRST LIVE SESSION` is **SPENT 2026-08-28**. ✅ **The one residual is CLOSED 2026-10-28:** FLG pulled the FFIEC CDR Call Report facsimiles itself; the 2026Q1 and 2026Q2 MI3 rows match to the dollar and SR 07-1 reproduces at **327.52%** (KB-FLG-098). The ten earlier MI3 rows stay MIRROR — `MI3_FLG.tsv` marks this per row.
 
@@ -8,19 +8,20 @@
 
 ---
 
-## 🟡 SESSION 2026-11-29 late — Sunday-night drain (PROME prome-54, Will's word 22:37 ET)
+## 🟡 SESSION 2026-12-05 — Saturday catch-up (PROME prome-ba, Will's word 21:36 ET)
 
-**No threshold, kill condition, prediction, grade or thesis direction moved. No trade, no card, no TERRY packet.** Boot: predictions, triggers and quarter-due clean; corrections check rc 0. Inbox 1 real file → 0 (PROTOCOL.md is scaffold). Not pulled or pushed (PROME pushes).
+**No threshold, kill condition, trigger date, grade or thesis direction moved. No trade, no card.** One new pre-print call registered (FLG-04). Boot: predictions, triggers and quarter-due clean; corrections check rc 0. Inbox 1 real file → 0 (PROTOCOL.md is scaffold). Not pulled or pushed (PROME pushes).
 
 | Item | Result | KB |
 |---|---|---|
-| **PROME grade check (DOCKET L1328, item 4)** | INTEGRATE: T-12 Next_Check **2027-01-08 → 2026-12-31**. The 1/08 date rested on an inferred notice-of-entry date; served 11/25-26, the appeal window closes about 12/26-28 (about 12/31 if mailed). A stay motion can come any day: watched between wakes only through WALTER intake (best-effort). Grade unchanged | — |
-| **United Fidelity's signature at Flagstar** (9/30 Call Reports, FDIC API, PRIMARY) | **NOT PRESENT.** United Fidelity: multifamily non-accrual $0.1M → **$2,143M in one quarter with multifamily past dues $0** at both dates; 89% of loans multifamily, 79% of that on non-accrual. Flagstar: multifamily non-accrual flat ($2,132M → $2,125M) behind a working delinquency pipeline, past dues **20.8%** of multifamily non-accrual (12.7% at 6/30); 42% of loans multifamily, 8.2% of that on non-accrual. **Shared form only:** Flagstar also carries current loans on non-accrual (42% of NALs performing, KB-087) on the collateral claim | 133 |
-| **Insider credit** (RC-M 1.a, PRIMARY) | $169M (6/30) → **$267M (9/30), +57.9%**; 2.73% of total capital; one insider over the threshold. Cause undisclosed, plausibly the Q3 director appointment (INFERRED). Not insider-heavy in United Fidelity's sense | 134 |
-| **What would show read-across** | At the 12/31 Call Report (~2/14/27) or Q4 release (~1/29/27): multifamily non-accrual jumping in one quarter while past dues fall toward zero; performing share of NALs well above 42%; insider credit rising again or an insider loan on non-accrual | 133–134 |
-| **Due 11/30 to 12/04** | **Nothing of FLG's.** Monday's KRE-vs-SPY test and FLG's price on REGINALD's ladder are REGINALD's and TERRY's reads, not FLG grades | — |
+| **EDGAR since 11/29** (CIK 0000910073, read 22:05 ET) | **No 8-K, no 10-Q.** Form 4s only: CEO Otting bought 47,324 sh at $10.49 on 11/10 (~$496K); CFO Smith bought 5,000 at $9.93 on 11/20 (~$50K); Smith 12/01 tax withholding on vesting (code F, not a sale). The 11/10 and 11/20 buys were missed by the 11/11 to 11/29 sessions | 136 |
+| **"Bank apartment delinquency highest since 2013"** (FDIC API, all banks, 9/30) | Agrees with REGINALD and CREED: United Fidelity is **88.3% of the rise** (noncurrent 1.09% → 1.44%). **FLG's addition: Flagstar is the LEVEL** — $2,175M noncurrent = **22.3% of all US bank multifamily noncurrent on 3.8% of the loans** (8.4% of its own book). The two banks are 44.3% of the national level; ex both the rate is 0.84% (+3bp in Q3). Flagstar's 30-89 rose $233M → $392M while the rest of the industry fell 10.9%, but $392M is inside its own 2024-26 range ($392M–$806M) | 135 |
+| **FFIEC token (DOCKET L1286)** | The FDIC API reproduces SR 07-1 **322.11% to the dollar with no token**. The token (expires 2027-01-31 02:28Z) is needed only for the facsimile-only recode items; renewal is no longer a blocker for T-01's core read. L1286's "pull due before 1/31" is wrong: the Q4 data is not public until about 2/14 | 138 |
+| **WALTER SIG-W-20261203-012 row 14** | 421-a expiry title: logged; little bearing on Flagstar's older stabilized book (INFERRED) | 137 |
+| **FLG-04 registered** | Flagstar multifamily nonaccrual at 12/31/2026 **above $2,124,743K** (FDIC NAREMULT), **45%**, Resolve_By 2027-03-15. Base rate 2 of 5 quarters up since the 2025 plateau | — |
+| **Due 12/05 to 12/14** | **Nothing of FLG's.** T-12 appeal watch is 12/31 | — |
 
-**Price:** $10.75 at Friday 11/27's half-day close, +1.3% (`fetch.py`, read 11/29 23:03 ET, flagged stale: no session since).
+**Price:** $10.11 at Friday 12/04's close, +1.10% on the day; −6.0% from $10.75 on 11/27 against KRE −5.1% ($70.35 → $66.77) (`fetch.py` vendor daily bars, read 12/05 22:05 ET; not exchange settles). −29.0% vs REGINALD's frozen $14.24 baseline; the ladder is REGINALD's.
 
 ## 🔴 START HERE — the thesis moved, and the headline number is still not the actionable one
 
@@ -97,10 +98,11 @@ The 87.5%-payoff / 1.6%-cure split was a single observation at v1.0. It is the e
 | **FLG-01** | H2-2026 gross nonaccrual formation **< $600M** | ⚠️ **75% → 50%** *(amended)* | 2027-03-15 |
 | **FLG-02** | Coverage at 2026-09-30 **< 31.04%** *(10-Q basis)* | 65% PROVISIONAL | ✅ **HIT 11/07, 30.85%** |
 | **FLG-03** | Multifamily HFI at 2026-09-30 **< $26,931M** (K-1 leg 1 does not satisfy) | 88% EMPIRICAL | ✅ **HIT 11/07, $25,948M** |
+| **FLG-04** | Multifamily nonaccrual at 2026-12-31 **> $2,124,743K** (Call Report, FDIC NAREMULT; registered 12/05 pre-print) | 45% PROVISIONAL | 2027-03-15 |
 
 ⚠️ **FLG-01's confidence is amended on the record, pre-print, threshold untouched.** I registered it on a Q2-seasonality rationale and then base-rated that rationale hours later — the wrong order, and my charter says so. The mechanism is real and issuer-disclosed but does not produce a dependable Q2 spike (KB-FLG-045). H2<H1 held 2 of 2 years, but at ratios 1.00× and 0.50×, and <$600M from an H1 of $780M needs <0.77× — so 1 of 2. **The $600M threshold is NOT moved and both confidences grade.** Voiding a live prediction because I improved my own prior is how a bad call gets laundered.
 
-**Price:** $10.75 at the 11/27 half-day close [`fetch.py`, read 11/29 23:03 ET]; never cite this cell for a decision, fetch live. `VX-REG-6.03` is dual-action; REGINALD owns the row and its detector (`vx_ladder_check.py`); FLG's T-07 is the backup.
+**Price:** $10.11 at the 12/04 close [`fetch.py` vendor daily bar, read 12/05 22:05 ET]; never cite this cell for a decision, fetch live. `VX-REG-6.03` is dual-action; REGINALD owns the row and its detector (`vx_ladder_check.py`); FLG's T-07 is the backup.
 
 ---
 
@@ -114,7 +116,7 @@ The 87.5%-payoff / 1.6%-cure split was a single observation at v1.0. It is the e
 | ~~2026-12-31~~ | ✅ **T-12 GRADED 11/29: freeze UPHELD 11/25, petition dismissed** (press; decision text unread, NYSCEF 403) | KB-130 |
 | **2026-12-31** [EST] | T-12 — appeal watch: notice of appeal or stay motion (30 days from notice of entry, date unknown; 12/31 covers service on 11/25-26, re-date if none by then; moved from 1/08 on PROME's grade check 11/29) | A stay or reversal re-opens the row's annulment branch; grade from press, party release, 8-K or 10-Q (WQ-477) |
 | **~2027-01-29** [EST] | T-03 Q4 release; T-07, T-08 ride it | Confirm the date at the issuer PR |
-| **~2027-02-14** | T-01 Q4 Call Report | ⚠️ FFIEC token expires 2027-01-31 — renew first or use the FDIC fallback. Reads Memo 10 + 1763 + J457 for the recode question |
+| **~2027-02-14** | T-01 Q4 Call Report; **grades FLG-04** (multifamily nonaccrual above $2,124,743K) | FDIC API carries the SR 07-1, nonaccrual and past-due legs with no token (322.11% reproduced 12/05, KB-138). The FFIEC token (expires 2027-01-31) is needed only for the facsimile: Memo 10 + 1763 + J457 for the recode question |
 | **~2027-03-01** | **FY2026 10-K: grades FLG-01; Q4 roll-forward; default full-year row; next dated test of the rail** | **The desk's single next read: do Q4 cures stay high?** |
 | 2027-08-06 | T-09 — Q2-2027 DSCR review *(early watch only)* | Near-zero freeze content expected; a quiet read is NOT disconfirmation |
 | **2028-08-04** | **T-11 — Q2-2028 DSCR review** | **Where the freeze's fuse actually burns** (first financials carrying most of a freeze year, KB-FLG-052) |
@@ -155,8 +157,10 @@ The 87.5%-payoff / 1.6%-cure split was a single observation at v1.0. It is the e
 
 ## SESSIONS 2026-11-29 (fix-now: T-12 graded) + 2026-11-27/28 (United Fidelity leg 6) → rotated verbatim to the same file, second rotation (crc32 `fcc19b2a`); T-12 Next_Check there reads 2027-01-08, now 2026-12-31
 
+## SESSION 2026-11-29 late (Sunday-night drain: T-12 to 12/31, United Fidelity signature tested) → rotated verbatim to `archive/STATUS_ARCHIVE_2026-12-05.md` (crc32 `e7d3de27`)
+
 ---
 
 ## BOTTOM LINE
 
-**Flagstar's read is unchanged: the bear case is a thin specific reserve ($155M, 5.5% of a $2.8B non-accrual book) leaning on a refinance market for NYC rent-regulated loans that the bank does not control; the court upheld the rent freeze on 11/25.** United Fidelity's failure signature, $2.1B of multifamily loans going to non-accrual in one quarter with no past-due stage, is not present at Flagstar on 9/30 Call Reports: Flagstar's non-accrual stock is flat and has a normal delinquency pipeline. The one shared feature is the collateral-covers-it claim on current loans carried as non-accrual, and that is a pressure on the reserve, not a credit tie. Next: the appeal window (T-12, 12/31), the Q4 release around 1/29/27 and the 12/31 Call Report around 2/14/27, where the read is whether past dues stay in front of non-accrual and whether Q4 cures stay high.
+**Flagstar's read is unchanged: the bear case is a thin specific reserve ($155M, 5.5% of a $2.8B non-accrual book) leaning on a refinance market for NYC rent-regulated loans that the bank does not control; the court upheld the rent freeze on 11/25.** Nothing was filed since 11/06 except insider buys near $10. The national "bank apartment delinquency highest since 2013" figure is one failed bank's rise (United Fidelity, 88%) sitting on Flagstar's level: Flagstar alone holds 22% of all US bank multifamily loans that are 90+ days late or on non-accrual, on under 4% of the loans, and outside those two banks the rate is 0.84% and barely moving, so this is a Flagstar-and-one-failure story, not a sector one. Next: the appeal window (T-12, 12/31), the Q4 release around 1/29/27 and the 12/31 Call Report around 2/14/27, which grades FLG-04 (45% that multifamily non-accrual rises in the first freeze quarter) and shows whether past dues stay in front of non-accrual.
