@@ -1,6 +1,6 @@
 # REGINALD STATUS
 
-**Last Updated:** 2026-12-05 21:48 ET: Saturday catch-up (PROME 6b63fab7, desktop): no market session since the 12/04 close; FRED 12/04 cells not yet posted; FDIC still 7 failures; Florida five-bank loss rates on one basis (KB ML-REG-373); inbox drained. No trigger, threshold, score or prediction moved. Prior stamp → `archive/STATUS_rotation_2026-12-05.md` BLOCK T103, crc32 `1025ac11`.
+**Last Updated:** 2026-12-05 23:43 ET: ruling-encode session (PROME 6b63fab7 launch, laptop; reginald-e705): WQ-834 A encoded, boundary readings for REG-27, REG-28 and REG-30 written into `workbook/PREDICTIONS.tsv` (Invalidation and Notes cells); nothing re-graded; inbox 3 → 0 (FLG multifamily read logged, KB ML-REG-374). No trigger, threshold, score or prediction grade moved. Prior stamp → `archive/STATUS_rotation_2026-12-05.md` BLOCK T104, crc32 `bb247ba9`.
 
 ## NOW: read this first (as of Sat 2026-12-05 21:48 ET; last market session Fri 12/04)
 
@@ -93,7 +93,7 @@ This desk instruments **2 channels**: CRE and Hidden CRE (MI3, `workbook/MI3_COH
 
 ## PREDICTIONS
 
-**Canonical state: `workbook/PREDICTIONS.tsv`; resolve-by dates `registry/PREDICTION_RESOLVE_BY.tsv`.** Open: REG-01, 03, 06, 27, 28, 29, 30, 33, 35, 38 (registered 12/03, resolve-by 12/14). Latest resolutions: REG-37 and REG-34 TRUE 11/24; REG-36 VOID 11/20 (WQ-722). Full line → BLOCK T96, crc32 `fc2a2c1f`.
+**Canonical state: `workbook/PREDICTIONS.tsv`; resolve-by dates `registry/PREDICTION_RESOLVE_BY.tsv`.** Open: REG-01, 03, 06, 27, 28, 29, 30, 33, 35, 38 (registered 12/03, resolve-by 12/14). Latest resolutions: REG-37 and REG-34 TRUE 11/24; REG-36 VOID 11/20 (WQ-722). Full line → BLOCK T96, crc32 `fc2a2c1f`. **Letters amended 12/05 (WQ-834 A, Will 23:29 ET):** boundary readings for REG-27 (release vs 10-Q split), REG-28 (loan match rule with a new 10% balance test) and REG-30 (a restated 9/30 comparative grades); nothing re-graded, no level moved; all three grade at the Q4 releases (~late Jan 2027).
 
 ---
 
