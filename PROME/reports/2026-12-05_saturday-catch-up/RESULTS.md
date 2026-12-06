@@ -40,7 +40,7 @@
 | CYPHER | PARTIAL | Post-quantum row stays DISCLOSED; new Principal Financial outage row, cause unstated; 17 overdue re-checks not reached (D:L1472) | none | none | yes |
 | OTTO | DONE | The three break-rule repairs made and held byte-stable (4c90cf2acb); PROME's read 4 CLEAN; OTTO encodes at its next session | none | none (WILL_QUEUE 808 A's ruled order) | no |
 | TERRY | DONE | The oil card (IDEA-USO-GHAWAR-DEC05) STANDS as written, its satellite trigger MET; expected value now about zero to slightly negative on HAWK's read; TERRY's lean now REJECT. CoreWeave card 12/04 NOT FIRED on the price leg. Yen note addendum done. 33 packets answered, no new candidate | CAL-0017 graded 1; CoreWeave 12/04 NOT FIRED | WILL_QUEUE 848 (rewritten, by Mon 12/07 09:30 ET) | n/a |
-| NEXUS | RUNNING | Launched 22:17 ET beside TERRY, told to read TERRY's brief last | | | |
+| NEXUS | PARTIAL | Five cross-desk clusters counted by root (section at the foot); whole-brief read skipped, to Tuesday | none due | none | yes, waits for its next session |
 
 Left out: WALTER, KREW and QUBE (open in Will's own windows; KREW's early Q30 read is filed, D:L1453), YURI (ran this morning, no mail), ISHM (closed out Fri 12/04, only a scaffold file in its inbox), CATO and DAEDALUS (never launched by PROME), the dormant desks.
 
@@ -87,3 +87,19 @@ spglobal.com (SHADE) · AAA's gas-price page (CARL) · euromaidanpress.com (OSPR
 - **Preflight** covered this machine only; the laptop's old PROME window is unverified (D:L1469).
 - **The whiteboard** was not rendered or read back after the refresh; three decision blocks in the Friday 12/11 column were shortened to fit and may crowd.
 - **Independent reads:** none of the desks' tonight repairs or encodes had one, except OTTO's rule (read 4).
+
+## NEXUS, added 2026-12-05 22:27 ET (`date`)
+
+NEXUS reported PARTIAL at 22:26 ET (memo `PROME/inbox/processed/2026-12-05_from-NEXUS_catch-up.md`; NEXUS c1b7af7b5f, de635b81c4): the task is done, but its charter's whole-brief read (BOOT 6) was skipped because it ran without reader sub-agents, and its briefs map was not refreshed; both go to Tuesday's weekly wake (D:L554). It read TERRY's state after TERRY's 22:19 ET commit, so the order bend named above cost nothing.
+
+| Cluster | Desks naming it | Independent facts (NEXUS) |
+|---|---|---|
+| Saudi Ghawar flaring, Gulf tanker hits, strike odds | BRENT, HAWK, FALCON, ORACLE | one war, three kinds of evidence, zero barrels; the only physical measurement is BRENT's heat count, HAWK's read is of the same pixels |
+| Nvidia's late-filing notice | VULCAN, ZHAO, VIOLET, RED, LIQUID, BROCK, ORACLE | one AI story, two events: Friday's falls came during the session on unconfirmed OpenAI reports, the notice was filed at 16:45 ET after the close; its first market test is Monday |
+| Regional-bank fall | GIBBS, WAL, OZK, FLG, REGINALD | one price move, cause not established; no desk has credit, deposit or filing evidence |
+| Apartment-loan delinquency headline | FLG, REGINALD, CREED | one dataset read three ways: reproduction, not confirmation |
+| Arbor Realty | HOMER, DEWEY, CREED | one company; the 12/28 to 12/30 test date is DEWEY's inference |
+
+The join no single desk states: the two national apartment-delinquency measures are each dominated by named lenders (banks: United Fidelity and Flagstar, 44% of the level; Fannie: Arbor, perhaps a quarter to a third, HOMER's unverified arithmetic). Effective count: 1 established driver (rates), 2 candidates (credit, AI); no alert. NEXUS sides with RED on the one-name framing; the 12/04 high-yield cell on Monday decides.
+
+Further defects in PROME's launch message, from NEXUS: TERRY keeps no NEXUS_BRIEF.md (NEXUS read its STATUS); 24 briefs, not 35, were committed tonight; the bank fall was 12/03 and earlier in the week, 12/04 itself was minus 0.37%.
