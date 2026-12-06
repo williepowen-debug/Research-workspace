@@ -3,3 +3,4 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-11-10	sa_corn_prod_kt	15000	kt	USDA-PSD-grains_pulses_csv	2026-11-23 15:48 ET	-8.65% vs 16421 kt; MY2026/27; re-read from the 11/10 file on 11/23
 2026-10-09	aus_wheat_prod_kt	31000	kt	USDA-PSD-grains_pulses_csv	2026-11-23 15:48 ET	-10.32% vs 34567 kt; MY2026/27; mean of MY2021-25; from the 10/10 source file, not re-pulled
 2026-11-10	aus_wheat_prod_kt	32500	kt	USDA-PSD-grains_pulses_csv	2026-11-23 15:48 ET	-5.98% vs 34567 kt; MY2026/27; re-read from the 11/10 file on 11/23
+2026-11	fao_cereals_index	113.6	index_2014-16	FAO-food_price_indices_data.csv	2026-12-05 21:49 ET	first print, released 12/04 (Last-Modified 08:55Z); Nov 2025 105.6 => +7.6% y/y; Oct revised 116.8; food 132.0 (Oct rev 133.7); WQ-737 leg needs about 126.7

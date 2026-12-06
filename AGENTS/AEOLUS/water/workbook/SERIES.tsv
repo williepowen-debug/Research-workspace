@@ -1334,3 +1334,12 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-11-29	sanford_stage	9.1	ft	NWPS-SNFF1	2026-11-29 13:37 ET	12:30 ET provisional; above 8.96 record since 06:15 ET 11/28; forecast crest 9.2 ~01:00 ET 11/30
 2026-11-29	deland_stage	6.41	ft	NWPS-DLAF1	2026-11-29 13:37 ET	12:30 ET provisional; above 6.33 record since 09:00 ET 11/28; forecast 6.6 from ~01:00 ET 12/01
 2026-11-29	astor_stage	4.33	ft	NWPS-ASTF1	2026-11-29 13:37 ET	12:30 ET provisional; record 4.81
+2026-12-06	sanford_stage	9.15	ft	NWPS-SNFF1	2026-12-05 21:49 ET	01:30Z 12/06 = 20:30 ET 12/05 provisional; run crest 9.24 (15:30Z 12/01 to 02:30Z 12/03); NWS fc (00:37Z 12/06) 9.1 to 12/07, 8.8 by 12/12-13; major 8.0
+2026-12-06	deland_stage	6.48	ft	NWPS-DLAF1	2026-12-05 21:49 ET	01:30Z 12/06 provisional; run crest 6.51 (06:30Z 12/02 to 12:00Z 12/04); fc 6.5 to 12/07, 6.2 by 12/12-13; record 6.33 (2022)
+2026-12-06	astor_stage	4.23	ft	NWPS-ASTF1	2026-12-05 21:49 ET	01:30Z 12/06 provisional; run crest 4.47 (09:30Z 11/27); fc 4.1 by 12/10-13; homes line 4.5
+2026-12-06	cocoa_stage	17.57	ft	NWPS-COCF1	2026-12-05 21:49 ET	02:15Z 12/06 provisional; run crest 18.77 (11/21); fc 17.2 (homes line) about 12/11, 17.1 by 12/12-13
+2026-12-06	memphis_stage	5.75	ft	NWPS-MEMT1	2026-12-05 21:49 ET	02:00Z 12/06; rising; fc (16:53Z 12/05) crest 11.8 on 12/13, then low -4.4 on 1/02/27; autumn low -5.79 [11/27]; LEVELS ONLY, NO GRADE
+2026-12-05	kaub_daily_mean	96.46	cm	PEGELONLINE-KAUB	2026-12-05 21:49 ET	n=96, unrounded mean; 12/01-12/04: 124.95/115.00/108.76/102.94; WSV forecast 82 at 07:00 CET 12/09
+2026-12-05	duisburg_daily_mean	260.90	cm	PEGELONLINE-DUISBURG-RUHRORT	2026-12-05 21:49 ET	n=96; 12/01-12/04: 312.79/293.29/277.57/267.62
+2026-12-04	mead_elev	1041.44	ft	USBR-921	2026-12-05 21:49 ET	6.44 ft above Hoover 1,035; 12/01-12/03: 1041.35/1041.46/1041.46
+2026-12-04	powell_elev	3541.65	ft	USBR-919	2026-12-05 21:49 ET	31.65 ft above 3,510

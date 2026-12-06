@@ -1,3 +1,4 @@
+# Cadence: EVENT-DRIVEN -- seismic/ is an event-triggered watch with no standing read obligation (AEOLUS charter, DOMAIN WORKSPACES); quiet is its expected state.
 date	type	identifier	magnitude_or_alert	location	trigger_fired	routed_to	notes
 2026-08-10	earthquake	M7.4	7.4	5 km S of San Jose del Palmar, Colombia	NO		Choco; low insured density
 2026-07-17	earthquake	M7.3	7.3	52 km W of Puerto Madero, Mexico	NO		offshore Chiapas

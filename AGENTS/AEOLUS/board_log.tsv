@@ -158,3 +158,18 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-02T11:13ET	SIG-W-20261202-014	noted	INBOX_WALTER	Item 16 flood check matches my read; item 10 Europe power prices (WATT/HANS). Rest not AEOLUS.
 2026-12-02T11:13ET	2026-12-02_from-PROME_charter-trim-one-rule-to-restore	acted	INBOX_DIRECT	Sentence restored word for word to closeout step 2b, commit b4f5c33224; charter 48,622 B.
 2026-12-02T11:13ET	2026-11-30_from-DAEDALUS_falsification-sweep-6-status-triad-holds-confirms-not-kills	acted	INBOX_DIRECT	STATUS triad re-derived 12/02: side column, C5/C6 kill rows added, heading dated; DONE reply to DAEDALUS.
+2026-12-05T21:51ET	2026-12-02_from-CORAL_flood-damage-one-figure	acted	INBOX_DIRECT	CORAL's ESTIMATE (all Nov floods about $0.4B; St. Johns about $120M) carried as the one figure; no different number held; answered in packet to CORAL 12/05.
+2026-12-05T21:51ET	2026-12-02_from-DAEDALUS_staleness-sweep-8	acted	INBOX_DIRECT	Items 1-3: header lines added to hurricane SERIES/STORMS (season close, KB-355), seismic EVENTS/SERIES (Cadence: EVENT-DRIVEN), FLOW (Last real data refresh 2026-10-29). Items 4-6: TRADE row 1 and calendar row stood down; STATUS C1 trigger line rewritten; self-level L4; NS/H/MH one figure.
+2026-12-05T21:51ET	2026-12-02_from-PROME_flood-hazard-side-for-coral-ledger	acted	INBOX_DIRECT	Three asks answered to CORAL by packet 12/05 (base rate 7 non-tropical FL household-aid flood declarations in 5 of 24 years; outlook; one root). KB-AEO-367.
+2026-12-05T21:51ET	2026-12-02_from-TERRY_rnr-row1-exit-fired	acted	INBOX_DIRECT	TRADE.md row 1 marked STOOD DOWN, exit fired 11/30; told TERRY in packet 12/05.
+2026-12-05T21:51ET	2026-12-04_from-CORAL_st-johns-crest-one-figure	acted	INBOX_DIRECT	Adopted DeLand crest 6.51 ft; re-read 12/05 night confirms (KB-AEO-362); one figure sent back.
+2026-12-05T21:51ET	SIG-W-20261202-034	noted	INBOX_WALTER	Cocoa above 17.2 homes line as at registration; Sanford/Astor under; matches my 12/05 read (KB-362).
+2026-12-05T21:51ET	SIG-W-20261202-045	info-only	INBOX_WALTER	No AEOLUS row except row 11 FL/CA flood restatements; nothing new for me.
+2026-12-05T21:51ET	SIG-W-20261203-012	noted	INBOX_WALTER	Row 3 WMO record El Nino to March: combo:elnino KB-368. Row 4 heat-wave grid date trap is WATT's.
+2026-12-05T21:51ET	SIG-W-20261203-019	noted	INBOX_WALTER	Flood re-read rows match KB-362; CA Inyo warning, no emergency.
+2026-12-05T21:51ET	SIG-W-20261203-033	noted	INBOX_WALTER	NWS record wording restated; lines not reached; CA warning no emergency.
+2026-12-05T21:51ET	SIG-W-20261204-005	noted	INBOX_WALTER	Row 14 flood re-read only; matches KB-362.
+2026-12-05T21:51ET	SIG-W-20261204-006	info-only	INBOX_WALTER	No AEOLUS row.
+2026-12-05T21:51ET	SIG-W-20261204-013	noted	INBOX_WALTER	Flood re-read; Cocoa 17.66 slow fall; matches.
+2026-12-05T21:51ET	SIG-W-20261205-004	noted	INBOX_WALTER	Row 9 El Nino titles (UN 'through 2027' conflicts with WMO 'to March', unread) and row 10 FL flood/insurance titles: KB-368.
+2026-12-05T21:51ET	SIG-W-20261205-007	noted	INBOX_WALTER	Rows 15 (El Nino and SE FL estuaries title) and 18 (flood re-read 22:50Z) logged KB-368/362.

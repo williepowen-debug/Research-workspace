@@ -1,3 +1,4 @@
+# Last real data refresh: 2026-12-02 (season closed 2026-11-30; final ACE 19.5325 = 15.93% of the 1991-2020 normal 122.58, re-read from the ATCF b-decks 12/02, KB-AEO-355). No further rows until the 2027 season opens.
 date	instrument	value	unit	source	pulled_at	notes
 2026-08-05	csu_named_storms	9	count	CSU-Klotzbach	2026-08-13	HELD from 7/8; 2nd-lowest Aug NS outlook ever
 2026-08-05	csu_hurricanes	4	count	CSU-Klotzbach	2026-08-13	

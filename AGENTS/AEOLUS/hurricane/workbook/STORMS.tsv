@@ -1,3 +1,4 @@
+# Last real data refresh: 2026-12-02 (season closed 2026-11-30; 10 named storms, 1 hurricane, 1 major per KB-AEO-355; no storm after Josephine). No further rows until the 2027 season opens.
 date	designation	name	classification	intensity_kt	lat	lon	gulf_fl	notes
 2026-08-13	AL93	Cristobal	TD	30	38.6	-38.2	no	~600 mi W of the Azores; fish storm
 2026-08-13	AL92		disturbance				no	80%/80%; forecast to weaken on shear+dry air

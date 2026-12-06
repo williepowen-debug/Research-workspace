@@ -1,3 +1,4 @@
+# Cadence: EVENT-DRIVEN -- seismic/ is an event-triggered watch with no standing read obligation (AEOLUS charter, DOMAIN WORKSPACES); quiet is its expected state.
 date	instrument	value	unit	source	pulled_at	notes
 2026-08-13	usgs_significant_30d	12	count	USGS-significant_month	2026-08-13	0 tsunamis; 2x M7+ fired NO trigger
 2026-08-13	usgs_max_mag_30d	7.4	Mw	USGS-significant_month	2026-08-13	Colombia 8/10
