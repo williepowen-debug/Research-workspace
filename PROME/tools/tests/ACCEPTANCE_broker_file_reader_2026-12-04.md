@@ -3,7 +3,7 @@
 **Written BEFORE the build** (PROME prome-8d, context 1dd4e1d3, desktop; `date` at write time in the commit body).
 Will's word: 2026-11-17 22:31 ET, "yes" (WQ-717). Purpose class: DOMAIN (the position record's input), not PROME process.
 
-reads: 4
+reads: 5
 - 2026-12-04, read 1 (one Sonnet reader, read-only, its own counterexamples, on a592dfbaa5): DEFECT FOUND, 4 blocking, 5 minor. Ledger `PROME/reports/2026-12-04_broker-file-reader-read1.md`.
 - 2026-12-04, read 2 (a second, fresh Sonnet reader, limited to the repair d3e55cbe88, its own neighbour counterexamples): DEFECT FOUND, 4 blocking, 7 minor. Ledger `PROME/reports/2026-12-04_broker-file-reader-read2.md`.
 - 2026-12-04, read 3 (a third, fresh Sonnet reader, on the second repair 3729264627, its own counterexamples): DEFECT FOUND, 5 blocking, 5 minor. Ledger `PROME/reports/2026-12-04_broker-file-reader-read3.md`. This was the third and last read of the episode.
@@ -166,3 +166,10 @@ One fix for read 4's findings, then ONE read limited to this fix's diff and time
 - Falsified with ten deliberate breaks in a throwaway copy: eight caught. Two survived and are explained, not patched with tests: (a) letting the account shape accept non-ASCII digits is still stopped by the file reader's existing non-ASCII stop; (b) a same-last-four check inside the activity reader was redundant with the check over both files together, so the redundant line was removed and the one remaining check is caught when broken.
 - Not re-run by the author: the real May 2026 file (its account cells must fit D2's shape for the tool to be usable).
 - The one read WQ-855 A allows is owed: this fix's diff only.
+
+## FINAL STATE, 2026-12-06 00:12 ET (`date`): RETIRED. The tool refuses to run and is not to be repaired further without a new ruling by Will.
+- Read 5 (the one read WQ-855 A allowed, limited to repair 4's diff; ledger `PROME/reports/2026-12-06_broker-file-reader-read5.md`): 1 blocking, 3 minor. Blocking: condition D4 fails. A footer cell that holds two "Date downloaded" lines inside one quoted cell runs to completion and takes the SECOND line's date as the as-of, because the more-than-one check counts one match per cell and footer cells are not checked for line breaks. It needs a hand-made file; it is still a write with a wrong date where the condition says stop.
+- WQ-855 A's term, as ruled: a blocking finding there retires the tool. PROME applies it as written and does not argue the finding down.
+- Five reads, four repairs. Each repair closed what the read before it named and each next read found another input class. What held throughout the last two reads: no account number, description, name or file name reached the output or the terminal in any form tried, and the real May 2026 positions file reproduced 49 rows in, 49 out, 47 of 47 exact, total $45,566.22.
+- The code is left exactly as committed at b7cc36477c: it refuses outside its own suite (the refusal text still says WITHHELD 2026-12-04; not edited, because an edit after the final read is unreviewed). Broker exports stay a by-hand transcription under `/reconcile`.
+- STILL UNRESOLVED and no longer worked: read 5's B1 and m1 to m3; read 4's M7 to M9.
