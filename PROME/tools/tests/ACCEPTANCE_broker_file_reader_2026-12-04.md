@@ -114,3 +114,24 @@ Three reads are the ceiling for one episode (PROME/CLAUDE.md § Review budget) a
 
 ### Why patching again is the wrong shape
 Each repair narrowed the free-text rules and each fresh reader found another written form that passes. The free-text cells (holding description, account name, the activity file's action text) are not needed by the reconcile; symbol, quantity, price and value are. A third repair would stop writing free text at all, bound the symbol and option-strike shapes, and print prices as the file gives them. That is a proposal for WILL_QUEUE 838, not something done here.
+
+## Repair 3 (the last), acceptance conditions written BEFORE the edit, 2026-12-05 23:42 ET (`date`), PROME session 6b63fab7, context e7058fbf (laptop)
+Will's word: WILL_QUEUE 838 RULED A, 2026-12-05 23:29 ET ("I approve all those recs for those decisions"): one more repair of a different kind (stop writing free text), ONE fresh reader limited to that change (the fourth read, named by this ruling), retire on a blocking finding with no further ask. Purpose class: DOMAIN.
+
+The defect, in its own terms: text the file gives freely (a description, an account name, an action, a file name) was written out after rules that guessed what in it was a number, and each fresh reader found a written form the rules let through. The repair removes the class instead of narrowing it.
+
+| # | Category | Condition |
+|---|---|---|
+| C1 | **Wrong owner (privacy)** | No free-text cell reaches the output or the terminal in any form: not Account Name, not Description (either file), not Action, not the activity file's Account cell, not a file name, not a column name read from the file. Every character of the output comes from the program's own fixed words, from a cell that matched a closed shape, or from a value computed from such cells. |
+| C2 | **Wrong owner (shape)** | A symbol is written only when it is letters only: one to six capitals, optionally one of `. / -` and one or two capitals (a cash line: one to eight capitals and up to two asterisks). An option is written as its parts: underlying (one to six capitals), a real calendar expiry, P or C, and a strike of at most five whole digits and three decimals; the raw option code is not written. Anything else stops the run. |
+| C3 | **Missing information (dates)** | Every date the output carries (activity run date, settlement date, the as-of) is a real calendar date and is written in ISO form; a cell shaped like a date that is not one stops the run. The as-of clock is hours and minutes (optionally seconds) with an optional a.m./p.m. and ET, each field in range. |
+| C4 | **Wrong owner (the file's own number)** | An account number the reader was told about stops the run if its digits appear in order in any output cell or line with anything at all between them removed (letters included). |
+| C5 | **Ordinary (prices)** | A dollar cell is printed with every decimal digit the file gives, never rounded (at least two decimals). The arithmetic checks are unchanged. |
+| C6 | **Wrong owner (percent)** | A percentage is written only with at most four whole digits and two decimals. |
+| C7 | **Ordinary** | A file in the known layout still yields one output row per file row, the same totals and the same arithmetic results as before the repair. |
+| C8 | **Overlap** | Two accounts that share the same last four stop the run (the account name no longer tells them apart, because it is not read). |
+| C9 | **Missing information (action)** | The activity table carries an action CLASS from a fixed list (BOUGHT, SOLD, DIVIDEND, REINVESTMENT, INTEREST, EXPIRED, ASSIGNED, EXERCISED, TRANSFER, FEE, OTHER) chosen by how the Action cell begins; the cell's own words are never written. A cell that fits none reads OTHER, counted in the source section. |
+| C10 | **Concurrent activity** | N/A: one reader, one session; the output path is still refused if it exists. |
+
+Kept from before, unchanged: rows written = rows read; a re-laid-out column stops; malformed numbers stop; control and non-ASCII characters in ANY cell stop (so a description with an accented letter still stops the run although it is no longer written: fail closed, declared).
+State at this writing: conditions only; nothing edited yet. The tool still refuses to run outside its suite and stays WITHHELD until the one read returns clean.
