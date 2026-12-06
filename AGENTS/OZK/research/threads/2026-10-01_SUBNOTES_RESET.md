@@ -74,3 +74,15 @@ Source of the Term SOFR prints: global-rates.com "3-month CME Term SOFR" page, r
 | Targeted press check — Bank OZK subordinated-notes redemption / call / refinancing | **Nothing on these notes**; results were OZK Q3 earnings materials, transcripts and unrelated issuers' note redemptions | two search queries, 2026-11-02 |
 
 **Record: SWEPT AND EMPTY as of 2026-11-02.** No redemption or refinancing notice was found at the opening of the 11/2–12/22 holder-notice window. This is a dated negative, not proof that no notice will arrive: notice goes through the agent/DTC and need not appear at FDIC FLNG. No threshold fired; no grade, weight or conviction moved. `flng_watch.py` remains in every boot; next scheduled press check is mid-December.
+
+### 6b. Window sweep 2026-12-05 (Saturday catch-up, PROME prome-ba, Will 21:36 ET)
+
+| Check | Result | Basis |
+|---|---|---|
+| FDIC FLNG cert 110 | **rc 0 QUIET**, 185 returned, none after id 12040 | `boot.py` → `flng_watch.py`, 2026-12-05 22:03 ET |
+| SEC EDGAR | CIK 1569650 (Bank OZK, the 13F arm): newest 13F-HR 11/16; CIK 1038205 (Bank of the Ozarks Inc): newest 2022. Nothing since 11/29. An empty EDGAR is expected: OZK files with the FDIC | data.sec.gov submissions JSON, 12/05 |
+| FDIC EFR insider forms | 473 filings, newest 11/25 (Kenny), none new since 11/29 | `instdiscl/cert/110`, 12/05 |
+| Press | **No OZK redemption notice, refinancing or new sub-debt issuance found** | three web searches 12/05 (two on the notes, one on OZK December news) |
+| Market context (search summaries, MIRROR) | Western New England Bancorp notice 12/3 to redeem $20M sub notes on 2/1/27; 2026 regional deals near 6.25% fixed (Renasant May, Atlantic Union July, Beacon Sept); a late-2026 Butterfield deal carries +370bp floating | search result summaries, filings not opened |
+
+**Record: SWEPT AND EMPTY as of 2026-12-05.** Window closes Tue 12/22 (a notice for a 1/1/27 call needs at least 10 days). The notes already passed their first call date (10/1/26) without a call. At +209bp they are cheaper than the 2026 new-issue market, management said in Q2 it had "no plans to replace them", and a call without replacement would cut total capital by about 0.6pp (KB-234: $280M of Tier 2 on RWA ~$44.92B). **Desk odds, unscored: about 8% that a call notice for 1/1/27 appears by 12/22; about 92% none.** No notice by 12/22 means no call on 1/1/27: the notes stay outstanding, the Q1-27 coupon resets off 3M Term SOFR near year-end (each 25bp in SOFR adds about $0.9M a year), and the next opportunity is the 4/1/27 date (notice window about 1/31 to 3/22). Absence is the base case, not a stress signal; a notice would read as capital confidence plus FDIC approval, and a replacement priced wide of +300bp as a funding-cost tell. KB-OZK-283.

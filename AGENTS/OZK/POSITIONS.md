@@ -7,7 +7,7 @@
 > **📌 ~~FREEZE ANNOTATION 2026-08-23~~ — ✅ DISCHARGED by the lift above. Kept as the record of the return that produced the ruling.** ① Its "positions below are April-vintage" clause is **DEAD**: the April table was replaced 2026-08-07 by the `FORGE/STATUS.md` mirror off the **2026-08-02 ANVIL broker-export reconcile**, which is the very *"broker/FORGE reconcile"* the freeze named as its own unfreeze condition — i.e. **the stated condition was met 21 days ago and nobody lifted the freeze.** ② It is also now moot in the direction that matters: **the book is EMPTY.** Both remaining legs expired worthless 2026-08-21; there is no live position for a stale table to mis-state. ③ **The freeze itself is NOT lifted here.** It was set by a DAEDALUS staleness sweep under Will approval (PAT-025), and OZK does not unilaterally lift another desk's Will-approved freeze on the strength of its own reading that the condition was met. **RETURNED to PROME as a disposition question** (lift / re-scope to "no positions — re-freeze on any new fill" / leave standing). Until ruled, treat this file as: **authoritative for the CLOSED book, and carrying no live-position claim at all.**
 
 # OZK — Thesis Positions
-**Updated:** 2026-10-22 — **Nov-20 $40P ×4 STILL HELD at 10/22 11:01 ET** per FORGE reconcile (mark $0.05, value $20.00, −$302.65 / −93.8% on $322.65 basis) although **Will approved SELL ×4 on 10/14 (WQ-428, window closed 10/20 15:30 ET)**; no sell order visible in the 10/22 capture (FORGE D-82); order status UNKNOWN. Conviction now 🟡 LOW (WQ-483). TERRY owns the card, Will the order. · Prior 2026-10-08 — **NEW LINE OBSERVED: Fidelity OZK Nov-20-2026 $40P ×4** in the 10/7 Fidelity holdings capture (PROME packet `inbox/processed/2026-10-07_from-PROME_Fidelity-holdings-capture.md`; FORGE D-74). **Live total: 4 contracts, 1 line** (observed, not broker-dated). Prior 2026-08-23 — BOOK CLOSED: both Aug-21 legs EXPIRED WORTHLESS at the 2026-08-21 OPEX under Will's standing **RIDE** ruling (8/4). Prior 2026-08-07 (table re-based to mirror `FORGE/STATUS.md`, ANVIL 8/2 broker export; marks were 7/31 close — that table is now the *closed* book, preserved below). 
+**Updated:** 2026-12-05 — **Nov-20 $40P ×4: finished $7.93 out of the money at the 11/20 close ($47.93); disposition UNKNOWN** (TERRY fact 12/02, recorded as stated; §EXPIRY FACT). TERRY reports the line gone from the 12/01 and 12/02 broker views; this desk read no capture itself. · Prior 2026-10-22 — **Nov-20 $40P ×4 STILL HELD at 10/22 11:01 ET** per FORGE reconcile (mark $0.05, value $20.00, −$302.65 / −93.8% on $322.65 basis) although **Will approved SELL ×4 on 10/14 (WQ-428, window closed 10/20 15:30 ET)**; no sell order visible in the 10/22 capture (FORGE D-82); order status UNKNOWN. Conviction now 🟡 LOW (WQ-483). TERRY owns the card, Will the order. · Prior 2026-10-08 — **NEW LINE OBSERVED: Fidelity OZK Nov-20-2026 $40P ×4** in the 10/7 Fidelity holdings capture (PROME packet `inbox/processed/2026-10-07_from-PROME_Fidelity-holdings-capture.md`; FORGE D-74). **Live total: 4 contracts, 1 line** (observed, not broker-dated). Prior 2026-08-23 — BOOK CLOSED: both Aug-21 legs EXPIRED WORTHLESS at the 2026-08-21 OPEX under Will's standing **RIDE** ruling (8/4). Prior 2026-08-07 (table re-based to mirror `FORGE/STATUS.md`, ANVIL 8/2 broker export; marks were 7/31 close — that table is now the *closed* book, preserved below). 
 
 Only OZK positions. **Position truth is off-repo (Will/broker direct); `FORGE/STATUS.md` is the fleet's mirror and this file mirrors it.** Never treat this file as the source.
 
@@ -24,6 +24,18 @@ Only OZK positions. **Position truth is off-repo (Will/broker direct); `FORGE/ST
 - **Source:** `PROME/data/2026-10-07_broker-capture-TRANSCRIPTION.md` via the PROME packet; screenshot time unknown, Will confirmed "yes today" (10/7). No Activity, Orders or Robinhood view. **Position truth is off-repo.**
 - **This desk's role:** the evidence the line sits on, never the management of it. Today's read: `research/threads/2026-10-08_BAND_FIRE_CAUSE_RADD_STOPGAP.md` §5 (the 10/6 drop has a found RaDD cause — a ~6-week stopgap to 10/9 per Citi; the RaDD outcome lands inside this tenor). Strike $40 = this desk's <$40 band (→ REGINALD, PROME, FORGE 🔴).
 - ⛔ **D1 / OZK-salvage stays RULED-CLOSED** — this line is a new identity, not a successor to the Aug-21 legs; nothing here re-opens D1.
+
+## EXPIRY FACT — Nov-20-2026 $40P ×4, as TERRY records it (packet 2026-12-02, filed 2026-12-05)
+
+| Fact | Value | Basis |
+|---|---|---|
+| OZK close on expiry day, Fri 11/20 | **$47.93** (low $47.80) | vendor daily bar (yfinance) per TERRY 12/02; close re-read by OZK via `fetch.py` 2026-12-05 22:05 ET: $47.93 (vendor bar, not an exchange settle) |
+| Distance to strike | $7.93, 19.8% above $40 | derived |
+| Intrinsic value at expiry | $0 | derived |
+| Line | ×4, Fidelity, basis $322.65 | `FORGE/STATUS.md` via TERRY |
+| Disposition | **UNKNOWN** — WQ-428 SELL ruled 10/14, no closing fill seen; the line is gone from the 12/01 and 12/02 views (FORGE D-109) | not inferred |
+
+**Outcome bound, TERRY's:** between the proceeds of an unseen sale and −$322.65 if held to expiry. TERRY's card `MGMT-OZK40P-NOV20` CLOSED 11/29 (disposition unknown). This desk records the fact only: no fill, no disposition and no realized figure is inferred; position truth is Will's broker. Packet: `inbox/processed/2026-12-02_from-TERRY_ozk40p-nov20-expiry-fact.md`.
 
 ## CLOSED — Aug-21 legs, EXPIRED $0 at the 2026-08-21 OPEX
 

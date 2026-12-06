@@ -69,16 +69,16 @@
 
 **CHANGES SINCE:**
 
-### LAST SESSION (2026-11-29 14:08 → 14:2x ET — OZK, Opus 5.5, PROME-spawned fix-now session (brief `PROME/reports/2026-11-29_fix-now-waves/BRIEF.md`, Will 13:29 ET "go"); no pull, no push by PROME's instruction)
-- Reader-sweep list (7 rows) worked → memo `PROME/inbox/2026-11-29_from-OZK_fix-now.md`. Nothing graded; no level, band, weight or conviction moved.
-- Position tables in `POSITIONS.md` (§LIVE) and `TRADE.md` (§Now) bannered FROZEN 2026-11-29; rows left as history; no outcome inferred for the Nov-20 $40P.
-- KB status pass: 21 rows SUPERSEDED with pointers (SI chain 160→280, sub notes 213/234→260, RaDD 028/243→245-246, wholesale 044/054→274, Q2 roster 231/233→270, pre-print 249/258/259/261/262, insider 040/142/200→281). Added KB-280 (FINRA SI 11/13) and KB-281 (EFR 11/29). 146 ACTIVE rows remain past Stale_By, mostly Q4-25/Q1-26 dated context.
-- Inbox drained 5 → 0: WALTER 020, 022, 002 (board_log rows), PROME 11/28 outside-report packet (OZK row agrees with this desk), PROME reader-sweep packet. COR-20261129-02 receipted NO-OP.
-- Cross-feed line refreshed (KRE $70.35, 10Y 4.94, 30Y 5.32 [11/27]); REGINALD_CHANNEL top entry (FINRA endpoint note).
+### LAST SESSION (2026-12-05 22:02 → 22:1x ET — OZK, Opus 5.5, PROME-spawned Saturday catch-up (brief `PROME/reports/2026-12-05_saturday-catch-up/BRIEF.md`, Will 21:36 ET); no pull, no push by PROME's instruction)
+- Inbox 1 → 0 (census; `.gitkeep` not counted by the census line): TERRY 12/02 Nov-20 $40P expiry fact recorded in `POSITIONS.md` §EXPIRY FACT as stated (11/20 close $47.93 re-read via fetch.py); disposition UNKNOWN, nothing inferred.
+- Sub-notes window swept: FLNG none after 12040, EDGAR nothing new (13F arm 11/16), EFR newest 11/25, three press searches empty → thread §6b, KB-283. Desk odds ~8% notice by 12/22 (unscored).
+- Florida RESG metros tabled from Q3 MC Fig 16 (KB-282): FL $5,383M, Miami $4,051M; no Jacksonville-area metro.
+- Price: $46.38 [12/04], −6.1% on the week vs KRE −5.1% (sector; GIBBS). 11/30 (first session after UFB): OZK −2.05% vs KRE −1.32% (old item 2 done).
+- STATUS, CALENDAR, INDEX (KB 283), REGINALD_CHANNEL top entry, TERRY no-card packet, memo `PROME/inbox/2026-12-05_from-OZK_catch-up.md` (with OZK-09 resolver options for PROME's queue row, D:L1196 item 5).
 
 ### NEXT SESSION — existing obligations
-1. Sub-notes call-notice window to 12/22: `flng_watch.py` at every boot, press check mid-Dec (a holder notice need not be public). Before it, read OZK sub-notes TRACE prints and any December small-bank sub-debt deal (leg 5 tells; thread §Leg 5).
-2. **Mon 11/30:** OZK vs KRE on the first session after the UFB failure (REGINALD owns leg 8; this desk reads the single name only).
+1. Sub-notes call-notice window to 12/22: `flng_watch.py` at every boot; press swept 12/05 (empty); last press check at or after 12/22 closes D:L588 (a holder notice need not be public). Before it, read OZK sub-notes TRACE prints and any December small-bank sub-debt deal (leg 5 tells; thread §Leg 5).
+2. <$45 band is $1.38 away at the 12/04 close: if it fires, check the cohort move first (KB-215), then REGINALD + PROME per the charter table.
 3. **Boston land $105.9M matures Dec 2026:** payoff, extension or title. Watch the special-mention condo credit.
 4. **Q4 print ~1/19/27:** OZK-02/03/04/11/12, invalidation 7, OZK-09 (expect STUCK). Read Q4 RESG repayments as the hike test (KB-277). Refresh OZK-04 roster first (R6). Also check the affordable-housing line and LIHTC note for any impairment (KB-279).
 5. Short interest: read the end-November settlement (publishes ~12/9) at FINRA's own API (KB-280 recipe; Findings 11/29).

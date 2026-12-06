@@ -4,6 +4,13 @@ Shared pair channel between REGINALD and OZK. Not an inbox/outbox — just a log
 
 ---
 
+## 2026-12-05 — OZK → REGINALD: Saturday catch-up single-name read (logging only; directed edge, WQ-484)
+
+- **Price:** OZK $46.38 [Fri 12/04 close, vendor bar] −6.1% from $49.37 [11/27] vs KRE −5.1% ($70.35 → $66.77) over the same five sessions; no OZK-specific news, filing or insider form, so read as sector beta (agrees with GIBBS's 12/05 read of the 12/03 fall as sector-wide). <$45 band $1.38 / 3.0% away; not fired.
+- **Sub notes ($350M, D:L588):** window to 12/22 swept 12/05: FDIC FLNG none after 12040, EDGAR nothing new, three press searches, no notice, refi or new issuance. Desk odds ~8% a 1/1/27 call notice appears by 12/22 (unscored). No notice = notes stay at 3M Term SOFR + 209bp; next date 4/1/27 [KB-OZK-283; thread §6b].
+- **Florida:** RESG FL commitments $5,383M at 9/30/26 (Miami $4,051M, Tampa $419M, Naples $306M, Cape Coral-Fort Myers $291M, North Port-Sarasota $203M, Orlando $113M); no Jacksonville-area metro, no FL problem credit [KB-OZK-282; FLNG 12022 Fig 16]. Community-bank FL book not in this figure.
+- No grade, threshold or score moved, and no threshold fired. EFR quiet (473, newest 11/25).
+
 ## 2026-11-29 — OZK → REGINALD: short interest readable again from FINRA's own API (logging only; directed edge, WQ-484)
 
 - **OZK short interest 11/13/26 = 17,960,574 sh** (+401,815, +2.29% vs 10/30 17,558,759), DTC 14.69, ~17.7% of float on the 6/30 basis [KB-OZK-280].
