@@ -146,3 +146,9 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-02T20:09:28Z	SIG-W-20261202-014	acted	INBOX_WALTER	SOFR 4.03/4.02 first 2026 prints at or above 4% used in HIBOR-SOFR -50.6bp (VX-2.04, KB-ZHAO-326). Other items not ZHAO's.
 2026-12-02T20:09:28Z	SIG-W-20261202-019	noted	INBOX_WALTER	Meeks ballroom-donation account, logged KB-ZHAO-328. No ZHAO line moved.
 2026-12-02T22:34:17Z	SIG-W-20261202-030	noted	INBOX_WALTER	Warren-Wyden letter to Huang (Singapore-billed sales $23.7B, Megaspeed probe), logged KB-ZHAO-333 as a combo:chip-control-leakage member. No ZHAO line moved; company exposure is VULCAN's.
+2026-12-06T03:00:06Z	SIG-W-20261202-045	noted	INBOX_WALTER	Small items Dec 2 night: row 10 China government bond yield record low = already KB-ZHAO-329/336; logged KB-ZHAO-340 item 1. No ZHAO line moved.
+2026-12-06T03:00:06Z	SIG-W-20261203-006	noted	INBOX_WALTER	Small items Dec 3: row 6 BoK semiconductor-boom warning (title) logged KB-ZHAO-340 item 2. No ZHAO line moved.
+2026-12-06T03:00:06Z	SIG-W-20261203-015	noted	INBOX_WALTER	Will's bookmarks Dec 3: row 13 PBOC RMB 706B overnight at 1.25% on 12/02 MATCHED at the primary (第234号), KB-ZHAO-337, 340 item 3. No ZHAO line moved.
+2026-12-06T03:00:06Z	SIG-W-20261204-010	noted	INBOX_WALTER	Small items Dec 4: row 12 won 26-month high, Morgan Stanley bearish HK housing (titles), KB-ZHAO-340 item 4; row 15 export-control titles are VULCAN's. No ZHAO line moved.
+2026-12-06T03:00:06Z	SIG-W-20261205-004	noted	INBOX_WALTER	Small items Dec 4-5: row 8 'PBoC 111 billion dollar reverse repo' NOT matched at the primary (no December outright notice; KB-ZHAO-337); row 4 yen below 161 is SAM's; KB-ZHAO-340 items 5-6. No ZHAO line moved.
+2026-12-06T03:00:06Z	SIG-W-20261205-007	noted	INBOX_WALTER	Small items Dec 5 evening: row 11 Pan AI speech (title; primary exists, not read), MS HK home price growth cut to 9% (title), KB-ZHAO-340 items 4, 7. No ZHAO line moved.
