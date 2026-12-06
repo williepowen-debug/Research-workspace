@@ -48,17 +48,22 @@ MONTHS = {m: i for i, m in enumerate(
 NOT_GIVEN = ('', '--', 'n/a', 'N/A')
 CENT = Decimal('0.01')
 ACCT_SHAPE = re.compile(r'^[A-Za-z]?\d{6,}$')
-US_DATE = re.compile(r'\d{1,2}/\d{1,2}/\d{4}')
+US_DATE = re.compile(r'(\d{1,2})/(\d{1,2})/(\d{4})')
 # A money or number cell, whole: optional brackets (a negative), optional sign, optional dollar sign, then digits
 # with thousands commas in threes or none at all. Anything else is not a number: no guessing at "1,00" or "(5".
 MONEY = re.compile(r'(?P<open>\()?(?P<sign>[+-])?\$?(?P<num>(?:[1-9]\d{0,2}(?:,\d{3})+|\d+)(?:\.\d+)?|\.\d+)(?P<close>\))?')
-# Free text may hold these characters only. No pipe or backtick (they would break the table and split a number).
-TEXT_OK = re.compile(r"[A-Za-z0-9 .,&'()$%+*#:;/\-]*")
-MONEY_IN_TEXT = re.compile(r'\$\d{1,3}(?:,\d{3})*(?:\.\d{1,2})?(?![\d,.])')
-DATE_IN_TEXT = re.compile(r'(?<![\d/-])(?:\d{4}-\d{1,2}-\d{1,2}|\d{1,2}[/-]\d{1,2}[/-]\d{2,4})(?![\d/-])')
-LONG_NUMBER = 7          # digits; a text cell holding this many between letters is not written
-OPTION_SYMBOL = re.compile(r'-[A-Z.]{1,6}\d{6}[PC][\d.]+')
-PLAIN_SYMBOL = re.compile(r'[A-Za-z0-9.*/ \-]{1,15}')
+# Repair 3 (WQ-838 A): NO free-text cell is ever written. What is written comes from closed shapes only.
+DATE_WORD = re.compile(r'(?:\d{4}-\d{1,2}-\d{1,2}|\d{1,2}[/-]\d{1,2}[/-]\d{2,4})')
+PLAIN_SYMBOL = re.compile(r'[A-Z]{1,6}(?:[./-][A-Z]{1,2})?')        # letters only: no digit can ride in a symbol
+CASH_SYMBOL = re.compile(r'[A-Z]{1,8}\*{0,2}')
+OPTION_SYMBOL = re.compile(r'-([A-Z]{1,6})(\d{2})(\d{2})(\d{2})([PC])(\d{1,5}(?:\.\d{1,3})?)')
+OPTION_DESC = re.compile(r'([A-Z]{1,6}) ([A-Z]{3}) (\d{1,2}) (\d{4}) \$(\d{1,5}(?:\.\d{1,3})?) (PUT|CALL)')
+PERCENT = re.compile(r'[+-]?\d{1,4}(?:\.\d{1,2})?%')
+CLOCK = re.compile(r'(\d{1,2}):(\d{2})(?::(\d{2}))?(?: ?([AaPp])\.?[Mm]\.?)?(?: ET)?')
+# The Action cell is never written; its CLASS is, from this fixed list, by how the cell begins.
+ACTION_CLASSES = (('YOU BOUGHT', 'BOUGHT'), ('YOU SOLD', 'SOLD'), ('DIVIDEND', 'DIVIDEND'), ('REINVESTMENT', 'REINVESTMENT'),
+                  ('INTEREST', 'INTEREST'), ('EXPIRED', 'EXPIRED'), ('ASSIGNED', 'ASSIGNED'), ('EXERCISED', 'EXERCISED'),
+                  ('TRANSFER', 'TRANSFER'), ('ELECTRONIC FUNDS TRANSFER', 'TRANSFER'), ('FEE', 'FEE'))
 CONTROL = re.compile(r'[\x00-\x1f\x7f\x85  ]')
 EDGE = '().,;:#"\'*'
 
@@ -78,45 +83,25 @@ def last4(token):
     return '•' + t[-4:]
 
 
-def mask_name(name):
-    """A file name or message with any account-shaped run cut to its last four."""
-    return re.sub(r'[A-Za-z]?\d{6,}', lambda m: '…' + m.group()[-4:], name)
-
-
 def account_shaped(word):
     core = word.strip(EDGE)
-    return bool(core) and not DATE_IN_TEXT.fullmatch(core) and bool(ACCT_SHAPE.match(core.replace('-', '')))
+    return bool(core) and not DATE_WORD.fullmatch(core) and bool(ACCT_SHAPE.match(core.replace('-', '')))
 
 
-def scrub_known(text, tokens):
-    """Text with every known account token cut to its last four."""
-    for tok in sorted(tokens, key=len, reverse=True):
-        if tok:
-            text = text.replace(tok, '…' + alnum(tok)[-4:])
-    return text
+def real_date(cell, what, where):
+    """ISO text of a US-style date cell that is a real calendar date; anything else stops."""
+    m = US_DATE.fullmatch(cell.strip())
+    try:
+        if not m:
+            raise ValueError
+        return datetime.date(int(m.group(3)), int(m.group(1)), int(m.group(2))).isoformat()
+    except ValueError:
+        raise Stop(f'{where}: cell "{what}" is not a calendar date')
 
 
-def free_text(cell, tokens, what, where):
-    """A text cell for the output. Two things are cut to their last four: a known account number, and a lone
-    word shaped like one (a letter or none, then six or more digits, dashes allowed). Nothing else is altered:
-    a character outside the plain set, or any other long number, stops the run instead of being guessed at.
-
-    "Long number" = LONG_NUMBER or more digits with only spaces, commas, dots, dashes or slashes between them
-    (so letters, brackets and currency signs end a number); a calendar date and a dollar amount with proper
-    thousands commas are not counted."""
-    s = cell.strip()
-    if not TEXT_OK.fullmatch(s):
-        raise Stop(f'{where}: cell "{what}" holds a character outside the plain set; not written')
-    parts = re.split(r'(\s+)', scrub_known(s, tokens))
-    for i, word in enumerate(parts):
-        if account_shaped(word):
-            core = word.strip(EDGE)
-            parts[i] = word.replace(core, '…' + core.replace('-', '')[-4:])
-    s = ''.join(parts)
-    for part in re.split(r'[^0-9 ,./\-]+', DATE_IN_TEXT.sub('x', MONEY_IN_TEXT.sub('x', s))):
-        if len(re.sub(r'\D', '', part)) >= LONG_NUMBER:
-            raise Stop(f'{where}: cell "{what}" holds a long number that is not a known account; not written')
-    return s
+def action_class(cell):
+    s = cell.strip().upper()
+    return next((cls for start, cls in ACTION_CLASSES if s.startswith(start)), 'OTHER')
 
 
 def money(cell, what, where, required=True):
@@ -137,8 +122,8 @@ def percent(cell, what, where):
     s = cell.strip()
     if s in NOT_GIVEN:
         return 'not given'
-    if not re.fullmatch(r'[+-]?\d{1,7}(\.\d+)?%', s.replace(',', '')):
-        raise Stop(f'{where}: cell "{what}" is not a percentage')
+    if not PERCENT.fullmatch(s):
+        raise Stop(f'{where}: cell "{what}" is not a percentage in the known shape')
     return s
 
 
@@ -152,8 +137,8 @@ def typed(cell, pattern, what, where):
 def fmt(v, dollars=True, sign=False):
     if v is None:
         return 'not given'
-    q = v.quantize(CENT) if dollars else v
-    s = f'{abs(q):,.2f}' if dollars else f'{abs(q):,}'
+    q = v.quantize(CENT) if dollars and v.as_tuple().exponent > -2 else v   # never rounded: every digit the file gives
+    s = f'{abs(q):,f}'
     pre = '−' if q < 0 else ('+' if sign and q > 0 else '')
     return f'{pre}${s}' if dollars else f'{pre}{s}'
 
@@ -162,7 +147,7 @@ def read_text(path):
     try:
         return path.read_bytes().decode('utf-8-sig')
     except UnicodeDecodeError:
-        raise Stop(f'{mask_name(path.name)}: not UTF-8 text')
+        raise Stop('a broker file is not UTF-8 text')
 
 
 def table_block(text, first_header_cell, label):
@@ -207,23 +192,30 @@ def table_block(text, first_header_cell, label):
     return header, data, footer
 
 
-def parse_option(symbol, desc, where):
-    ms = re.match(r'^-([A-Z.]{1,6})(\d{2})(\d{2})(\d{2})([PC])([\d.]+)$', symbol)
-    md = re.match(r'^(\S+) ([A-Z]{3}) (\d{1,2}) (\d{4}) \$([\d.]+) (PUT|CALL)$', desc)
-    if not ms or not md or md.group(2) not in MONTHS:
-        raise Stop(f'{where}: an option row whose symbol or description is not in the known shape')
+def option_parts(symbol, where):
+    """(underlying, expiry, P or C, strike text) from a strict option code; the expiry must be a real date."""
+    m = OPTION_SYMBOL.fullmatch(symbol)
+    if not m:
+        raise Stop(f'{where}: an option symbol that is not in the known shape')
     try:
-        exp_s = datetime.date(2000 + int(ms.group(2)), int(ms.group(3)), int(ms.group(4)))
-        exp_d = datetime.date(int(md.group(4)), MONTHS[md.group(2)], int(md.group(3)))
-        same = (ms.group(1) == md.group(1) and exp_s == exp_d and ms.group(5) == md.group(6)[0]
-                and Decimal(ms.group(6)) == Decimal(md.group(5)))
-    except ArithmeticError:
-        raise Stop(f'{where}: an option strike that is not a number')
+        exp = datetime.date(2000 + int(m.group(2)), int(m.group(3)), int(m.group(4)))
     except ValueError:
         raise Stop(f'{where}: an option expiry that is not a date')
-    if not same:
+    return m.group(1), exp, m.group(5), m.group(6)
+
+
+def parse_option(symbol, desc, where):
+    under, exp_s, pc, strike = option_parts(symbol, where)
+    md = OPTION_DESC.fullmatch(desc)
+    if not md or md.group(2) not in MONTHS:
+        raise Stop(f'{where}: an option row whose description is not in the known shape')
+    try:
+        exp_d = datetime.date(int(md.group(4)), MONTHS[md.group(2)], int(md.group(3)))
+    except ValueError:
+        raise Stop(f'{where}: an option expiry that is not a date')
+    if not (under == md.group(1) and exp_s == exp_d and pc == md.group(6)[0] and Decimal(strike) == Decimal(md.group(5))):
         raise Stop(f'{where}: the option symbol and its description disagree')
-    return md.group(1), exp_d, Decimal(md.group(5)), md.group(6)
+    return under, exp_d, strike, pc
 
 
 def read_positions(path, tokens=()):
@@ -232,15 +224,20 @@ def read_positions(path, tokens=()):
     if not any(set(header) == set(k) for k in POS_LAYOUTS):
         known = set(POS_LAYOUTS[0])
         raise Stop(f'{label}: the header is not a known layout; missing {sorted(known - set(header))}, '
-                   f'new {sorted(set(header) - known)}')
+                   f'and {len(set(header) - known)} column(s) the reader does not know (their names are not printed)')
     stamp = None
     for l in footer:
         m = re.search(r'Date downloaded\s+([A-Za-z]{3})-(\d{2})-(\d{4})\s+(.*?)\s*$', l)
         if m and m.group(1).upper() in MONTHS:
-            clock = m.group(4).strip()
-            if len(re.sub(r'\D', '', clock)) > 4 or not re.fullmatch(r'[0-9A-Za-z:. ]{0,24}', clock):
+            c = CLOCK.fullmatch(m.group(4).strip())
+            if not c or int(c.group(1)) > 23 or int(c.group(2)) > 59 or int(c.group(3) or 0) > 59:
                 raise Stop(f'{label}: the "Date downloaded" line is not in the known shape')
-            stamp = (datetime.date(int(m.group(3)), MONTHS[m.group(1).upper()], int(m.group(2))), clock)
+            clock = (f'{int(c.group(1))}:{c.group(2)}' + (f':{c.group(3)}' if c.group(3) else '')
+                     + (f' {c.group(4).lower()}.m.' if c.group(4) else '') + ' ET')
+            try:
+                stamp = (datetime.date(int(m.group(3)), MONTHS[m.group(1).upper()], int(m.group(2))), clock)
+            except ValueError:
+                raise Stop(f'{label}: the "Date downloaded" line does not hold a calendar date')
     if stamp is None:
         raise Stop(f'{label}: no "Date downloaded" line, so the as-of is unknown')
     if not data:
@@ -252,24 +249,19 @@ def read_positions(path, tokens=()):
         acct = d['Account Number'].strip()
         if not acct:
             raise Stop(f'{where}: no account number')
-        name = free_text(d['Account Name'], tokens, 'Account Name', where)
-        if acct not in accounts:
-            accounts[acct] = {'name': name, 'rows': []}
+        if acct not in accounts:                 # the Account Name cell is free text: never read into the output
+            accounts[acct] = {'rows': []}
             order.append(acct)
-        elif accounts[acct]['name'] != name:
-            raise Stop(f'{where}: one account number carries two account names')
         raw_sym, raw_desc = d['Symbol'].strip(), d['Description'].strip()
         row = {'n': n, 'type': typed(d['Type'], r'[A-Za-z ]{0,24}', 'Type', where),
                'value': money(d['Current Value'], 'Current Value', where),
                'pct': percent(d['Percent Of Account'], 'Percent Of Account', where)}
         if raw_sym.lower() == 'pending activity':
-            row.update(kind='pending', symbol='Pending activity',
-                       desc=free_text(raw_desc, tokens, 'Description', where))
+            row.update(kind='pending', symbol='Pending activity')
         elif d['Quantity'].strip() == '' and d['Last Price'].strip() == '':
             if not raw_desc.upper().startswith('HELD IN '):
                 raise Stop(f'{where}: no quantity and no price, and not a known cash line')
-            row.update(kind='cash', symbol=typed(raw_sym, r'[A-Z]{1,8}\*{0,2}', 'Symbol', where),
-                       desc=free_text(raw_desc, tokens, 'Description', where))
+            row.update(kind='cash', symbol=typed(raw_sym, CASH_SYMBOL.pattern, 'Symbol', where))
         else:
             row['kind'] = 'holding'
             row['qty'] = money(d['Quantity'], 'Quantity', where)
@@ -282,23 +274,20 @@ def read_positions(path, tokens=()):
             row['option'] = raw_sym.startswith('-')
             if row['option']:
                 row['under'], row['expiry'], row['strike'], row['pc'] = parse_option(raw_sym, raw_desc, where)
-                row['symbol'], row['desc'] = raw_sym, raw_desc     # both matched the strict option shape
+                row['symbol'] = row['under']         # the raw option code is not written; its parts are
             else:
-                if account_shaped(raw_sym) or re.search(r'\d{6,}', raw_sym):
-                    raise Stop(f'{where}: the symbol cell holds a long run of digits; not written')
                 row['symbol'] = typed(raw_sym, PLAIN_SYMBOL.pattern, 'Symbol', where)
-                row['desc'] = free_text(raw_desc, tokens, 'Description', where)
         accounts[acct]['rows'].append(row)
     labels = {}
     for acct in order:
-        key = (last4(acct), accounts[acct]['name'])
+        key = last4(acct)
         if key in labels:
-            raise Stop(f'{label}: two accounts share the last four {key[0]} and the same name')
+            raise Stop(f'{label}: two accounts share the same last four; the reader cannot tell them apart')
         labels[key] = acct
-        accounts[acct]['mask'] = key[0]
+        accounts[acct]['mask'] = key
     if sum(len(a['rows']) for a in accounts.values()) != len(data):
         raise Stop(f'{label}: rows read and rows kept differ')
-    return {'stamp': stamp, 'accounts': accounts, 'order': order, 'rows': len(data), 'name': path.name,
+    return {'stamp': stamp, 'accounts': accounts, 'order': order, 'rows': len(data),
             'tokens': tokens}
 
 
@@ -343,7 +332,8 @@ def read_activity(path, tokens):
     missing = ACT_REQUIRED - set(header)
     if unknown or missing or amount_col is None:
         raise Stop(f'{label}: the header is not a known layout; missing '
-                   f'{sorted(missing) + ([] if amount_col else ["Amount"])}, new {sorted(unknown)}')
+                   f'{sorted(missing) + ([] if amount_col else ["Amount"])}, and {len(unknown)} column(s) the reader '
+                   'does not know (their names are not printed)')
 
     def col(d, *names):
         for nm in names:
@@ -356,25 +346,27 @@ def read_activity(path, tokens):
         where = f'{label} row {n}'
         acct = d.get('Account Number', '').strip()
         sym = d['Symbol'].strip()
-        if sym and not OPTION_SYMBOL.fullmatch(sym) and not (PLAIN_SYMBOL.fullmatch(sym) and not re.search(r'\d{6,}', sym)):
+        if sym.startswith('-'):
+            under, exp, pc, strike = option_parts(sym, where)
+            sym = f'{under} {exp.isoformat()} {pc} {strike}'
+        elif sym and not PLAIN_SYMBOL.fullmatch(sym) and not CASH_SYMBOL.fullmatch(sym):
             raise Stop(f'{where}: the symbol cell is not in the known shape; not written')
         settle = d.get('Settlement Date', '').strip()
         rows.append({
-            'n': n, 'date': typed(d['Run Date'], US_DATE.pattern, 'Run Date', where),
-            'acct': last4(acct) if acct else (free_text(d.get('Account', ''), tokens, 'Account', where) or 'not given'),
-            'action': free_text(d['Action'], tokens, 'Action', where),
-            'symbol': scrub_known(sym, tokens),
-            'desc': free_text(d.get('Description', ''), tokens, 'Description', where),
+            'n': n, 'date': real_date(d['Run Date'], 'Run Date', where),
+            'acct': last4(acct) if acct else 'not given',      # the Account cell is free text: never written
+            'action': action_class(d['Action']),               # a class from a fixed list, never the cell's words
+            'symbol': sym,
             'qty': money(d['Quantity'], 'Quantity', where, required=False),
             'price': money(col(d, 'Price ($)', 'Price'), 'Price', where, required=False),
             'fees': money(col(d, 'Fees ($)', 'Fees'), 'Fees', where, required=False),
             'comm': money(col(d, 'Commission ($)', 'Commission'), 'Commission', where, required=False),
             'amount': money(d[amount_col], 'Amount', where, required=False),
             'bal': money(col(d, 'Cash Balance ($)', 'Cash Balance'), 'Cash Balance', where, required=False),
-            'settle': typed(settle, US_DATE.pattern, 'Settlement Date', where) if settle else 'not given'})
+            'settle': real_date(settle, 'Settlement Date', where) if settle else 'not given'})
     if len(rows) != len(data):
         raise Stop(f'{label}: rows read and rows kept differ')
-    return {'rows': rows, 'tokens': tokens, 'name': path.name, 'has_bal': any(r['bal'] is not None for r in rows)}
+    return {'rows': rows, 'tokens': tokens, 'has_bal': any(r['bal'] is not None for r in rows)}
 
 
 def check_activity(act):
@@ -406,32 +398,34 @@ def render(pos, pos_checks, act, act_checks, act_breaks):
          '**Written by the reader, unedited.** Stamp: the commit that adds this file. This is the transcription '
          '`/reconcile` step 1 asks for; it is not a reconcile, and deltas against the mirror are not in it.', '',
          '## ① Source', '',
-         f"- **Positions file:** `{mask_name(pos['name'])}`, {pos['rows']} data rows, read from the broker downloads "
+         f"- **Positions file:** one `Portfolio_Positions_*.csv` file, {pos['rows']} data rows, read from the broker downloads "
          'folder outside the repository (`PROME/MACHINE_LOCAL.md` § Inventory). The raw file is not copied anywhere.',
          f'- **As-of:** the file\'s own line, "Date downloaded {d.strftime("%b-%d-%Y")} {clock}". Marks are the '
          "broker's at that download; whether that is a close or intraday is read from the clock, not assumed.",
-         '- **Accounts:** ' + ' · '.join(f"{pos['accounts'][a]['mask']} {pos['accounts'][a]['name']}" for a in pos['order'])
-         + ' (last four only).',
-         '- **Activity file:** ' + (f"`{mask_name(act['name'])}`, {len(act['rows'])} rows." if act else 'no activity file supplied.'),
+         '- **Accounts:** ' + ' · '.join(pos['accounts'][a]['mask'] for a in pos['order'])
+         + ' (last four only; account names are not read).',
+         '- **Activity file:** ' + (f"one activity file, {len(act['rows'])} rows, of which "
+                                    f"{sum(1 for r in act['rows'] if r['action'] == 'OTHER')} have an action outside the "
+                                    'known classes (shown as OTHER).' if act else 'no activity file supplied.'),
          '- **"not given"** in a cell means the file leaves it blank or writes `--` or `n/a`; it is never a zero.',
-         '- **Text cells** are the file\'s own words. The one alteration: a known account number, or a lone word '
-         'shaped like one, is cut to its last four (shown as …1234). Any other long number in a text cell stops '
-         'the run; none is written.',
+         '- **No free text is written.** Descriptions, account names, action wording and file names are left in the '
+         'broker file. A symbol is letters only; an option is shown as underlying, expiry, P or C and strike; an '
+         'activity action is shown as a class from a fixed list. Dollar cells carry every decimal the file gives.',
          '']
     for acct in pos['order']:
         a = pos['accounts'][acct]
-        L += [f"## ② Cells: account {a['mask']} ({a['name']})", '',
-              '| Row | Symbol | Description | Expiry | Qty | Last | Today $ | Total G/L $ | Total G/L % | Value | Avg cost | Basis | % of account | Type |',
-              '|---|---|---|---|---|---|---|---|---|---|---|---|---|---|']
+        L += [f"## ② Cells: account {a['mask']}", '',
+              '| Row | Symbol | Expiry | P/C | Strike | Qty | Last | Today $ | Total G/L $ | Total G/L % | Value | Avg cost | Basis | % of account | Type |',
+              '|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|']
         for r in a['rows']:
             if r['kind'] == 'holding':
-                exp = r['expiry'].isoformat() if r['option'] else ''
-                L.append(f"| {r['n']} | {r['symbol']} | {r['desc']} | {exp} | {fmt(r['qty'], dollars=False)} | {fmt(r['last'])} "
+                exp, pc, strike = (r['expiry'].isoformat(), r['pc'][0], r['strike']) if r['option'] else ('', '', '')
+                L.append(f"| {r['n']} | {r['symbol']} | {exp} | {pc} | {strike} | {fmt(r['qty'], dollars=False)} | {fmt(r['last'])} "
                          f"| {fmt(r['today'], sign=True)} | {fmt(r['total'], sign=True)} | {r['total_pct']} | {fmt(r['value'])} "
                          f"| {fmt(r['avg'])} | {fmt(r['basis'])} | {r['pct']} | {r['type']} |")
             else:
                 name = 'CASH' if r['kind'] == 'cash' else 'PENDING ACTIVITY'
-                L.append(f"| {r['n']} | {name}: {r['symbol']} | {r['desc']} |  |  |  |  |  |  | {fmt(r['value'])} |  |  | {r['pct']} | {r['type']} |")
+                L.append(f"| {r['n']} | {name}: {r['symbol']} |  |  |  |  |  |  |  |  | {fmt(r['value'])} |  |  | {r['pct']} | {r['type']} |")
         L += ['', f"**Account total {fmt(a['total'])}** = holdings {fmt(a['totals']['holding'])} + cash "
               f"{fmt(a['totals']['cash'])} + pending {fmt(a['totals']['pending'])} ({len(a['rows'])} rows).", '']
     L += ['## ③ Arithmetic (by the reader, Decimal, to the cent)', '', '| Account | Check | Result |', '|---|---|---|']
@@ -439,10 +433,10 @@ def render(pos, pos_checks, act, act_checks, act_breaks):
     L.append('')
     if act:
         L += ['## ④ Activity, as the file gives it (file order)', '',
-              '| Row | Run date | Account | Action | Symbol | Description | Qty | Price | Commission | Fees | Amount | Cash balance | Settles |',
-              '|---|---|---|---|---|---|---|---|---|---|---|---|---|']
+              '| Row | Run date | Account | Action class | Symbol | Qty | Price | Commission | Fees | Amount | Cash balance | Settles |',
+              '|---|---|---|---|---|---|---|---|---|---|---|---|']
         for r in act['rows']:
-            L.append(f"| {r['n']} | {r['date']} | {r['acct']} | {r['action']} | {r['symbol']} | {r['desc']} "
+            L.append(f"| {r['n']} | {r['date']} | {r['acct']} | {r['action']} | {r['symbol']} "
                      f"| {fmt(r['qty'], dollars=False)} | {fmt(r['price'])} | {fmt(r['comm'])} | {fmt(r['fees'])} "
                      f"| {fmt(r['amount'], sign=True)} | {fmt(r['bal'])} | {r['settle']} |")
         L.append('')
@@ -459,10 +453,14 @@ def privacy_check(text, tokens):
     that is the intended direction."""
     lines = text.split('\n')
     cells = [alnum(c) for line in lines for c in line.split('|')] + [alnum(line) for line in lines]
+    digits = [re.sub(r'\D', '', c) for c in cells]      # letters between the digits cannot hide a known number
     for tok in tokens:
         for probe in {alnum(tok), re.sub(r'\D', '', tok)}:
             if len(probe) >= 6 and any(probe in c for c in cells):
                 raise Stop('privacy check: an account number is in the output; nothing written')
+        d = re.sub(r'\D', '', tok)
+        if len(d) >= 6 and any(d in c for c in digits):
+            raise Stop('privacy check: the digits of an account number are in the output; nothing written')
     for word in re.split(r'[\s|`]+', text):
         if account_shaped(word):
             raise Stop('privacy check: an account-shaped word is in the output; nothing written')
@@ -512,8 +510,8 @@ def pick(folder, patterns, named, what):
     if any(p.is_symlink() for p in found):
         raise Stop(f'{what}: a candidate in the folder is a link, not a file; links are never followed')
     if len(found) > 1:
-        raise Stop(f'{what}: {len(found)} candidates in the folder; name one with its option: '
-                   + ', '.join(mask_name(p.name) for p in found))
+        raise Stop(f'{what}: {len(found)} candidates in the folder; name one with its option '
+                   '(file names are not printed)')
     return found[0] if found else None
 
 
@@ -541,12 +539,12 @@ def run(a):
         return 0
     out = Path(a.out) if a.out else REPO / 'PROME' / 'data' / f'{d.isoformat()}_broker-file-TRANSCRIPTION.md'
     if out.exists() or out.is_symlink():
-        raise Stop(f'{mask_name(out.name)} exists; never overwritten')
+        raise Stop('the output file exists; never overwritten')
     if not out.parent.is_dir():
         raise Stop('the output folder does not exist')
     with open(out, 'x', encoding='utf-8', newline='') as f:
         f.write(text)
-    print(f'BROKER-FILE-READER ✓ wrote {mask_name(out.name)}: {tail}')
+    print(f'BROKER-FILE-READER ✓ wrote the transcription: {tail}')
     return 0
 
 
@@ -573,7 +571,7 @@ def main(argv=None):
     try:
         return run(a)
     except Stop as e:
-        print(f'BROKER-FILE-READER ⛔ stopped: {mask_name(str(e))}', file=sys.stderr)
+        print(f'BROKER-FILE-READER ⛔ stopped: {e}', file=sys.stderr)
         return 2
     except Exception as e:      # never a traceback: it could carry a cell, and exit 1 means "did not tie"
         print(f'BROKER-FILE-READER ⛔ stopped: unexpected {type(e).__name__}; nothing written', file=sys.stderr)
