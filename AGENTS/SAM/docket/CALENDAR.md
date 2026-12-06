@@ -1,5 +1,7 @@
 # SAM CALENDAR
 
+**Updated December 5, 2026 21:48 ET (SAM catch-up, PROME prome-ba): two Dec-3 rows resolved and removed, one added, in sync with `CATALYSTS.tsv`.** 10Y auction 12/3 (#385) BTC 3.303×, tail 1.8bp, orderly (MOF). MOF weekly 11/22–28 foreign LT debt −¥37.1B (inside the ¥1.5T bar). Added: ~12/7 JST end-November reserves (INFERRED date). USD/JPY 12/3 and 12/4 sessions both CLOSE above 160 (STATUS § KEY THRESHOLDS).
+
 **Updated November 30, 2026 09:4x ET (SAM, PROME spawn D:L1277): two Nov-30 rows resolved and removed, one added, in sync with `CATALYSTS.tsv`.** MOF monthly total 10/29–11/26 = **¥0** (MOF `feio/monthly/20261130e.html`). BOJ December purchase dates published (`mpr261130a.pdf`): per-auction sizes unchanged, 25Y+ on 12/2 and 12/16, SAM-33 falsifier un-fired. Added: Dec-1 BOJ press-conference transcript. CFTC 11/24 not published at 09:41 ET (boot-wired weekly; no row).
 
 **KOYOMI Run 25, November 30, 2026 00:1x ET (14:1x JST): synced to `CATALYSTS.tsv` (18 forward rows at sync; 21 after SAM accepted four KOYOMI rows 11/30 00:1x ET). 11/30 2Y auction (BTC 3.478x, per STATUS) resolved and removed; the Ueda Nagoya row now tracks the press conference (speech text already read), still pending. Pending today: press conference, BOJ December purchase dates 17:00 JST, MOF monthly total ~19:00 JST. December dates re-read at MOF, BOJ, ESRI, Stats Bureau and Customs (see RELEASES). Monthly audit fired: proposed additions are in KOYOMI_MEMORY PENDING, not applied. October resolved tables pruned (>7d).**
@@ -20,8 +22,7 @@
 
 | Date | Event | What to Check | Threshold / Signal | Who Cares |
 |---|---|---|---|---|
-| 🟡 Thu Dec 3 2026 | JGB 10Y auction | BTC, tail | Descriptive *(OBSERVED, MOF 2612e.htm)* | SAM,LIQUID |
-| 🟡 Thu Dec 3 2026 | MOF weekly portfolio flows, week 11/22-28 | Foreign LT debt net | One-week >¥1.5T selling bar *(Thursday pattern, INFERRED)* | SAM,BOND |
+| 🟡 ~Mon Dec 7 2026 (JST) | Japan foreign reserves, end-November (MOF) | Deposits vs securities lines | Funding question: deposits ($150.7B at 10/31) fund a first operation; a securities fall is where Treasury sales could show *(date INFERRED from the monthly pattern, not read)* | SAM,LIQUID,BOND |
 | 🟠 Tue Dec 8 2026 | JGB 30Y auction | BTC, tail vs frozen bars | Long-end demand floor test (30Y 11/10 and 20Y 11/18 SOFT) *(OBSERVED)* | SAM,BOND,LIQUID |
 | 🟡 Tue Dec 8 2026 | ESRI GDP Jul-Sep 2nd preliminary, 08:50 JST | Revision vs 1st preliminary | Descriptive *(OBSERVED)* | SAM |
 | 🟠 Wed Dec 9 2026 | FOMC decision (Dec 8-9, SEP meeting) | Rate, dots, dissents | Fed path for the yen differential and 12/18 *(OBSERVED, Fed calendar)* | SAM,HENRY,LIQUID |
