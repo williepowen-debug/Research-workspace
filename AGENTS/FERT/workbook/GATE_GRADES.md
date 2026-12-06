@@ -1,6 +1,6 @@
 # FERT — Registered gate grade history
 
-**LIVE — Last real data refresh: 2026-12-02** (G5 post-fire hold read on the DTN 12/02 print: MAP $1,004 holds above the line, gate stays **FIRED**; G3 8th re-read NOT FIRED). Prior: 2026-11-25 (G5 November 25 DTN grade: **FIRED**). Prior: 2026-11-11 (G5 November 11 grade). Prior: 2026-11-05 (G5 November 4 grade, G3 7th re-read). **Hygiene: 2026-11-18.**
+**LIVE — Last real data refresh: 2026-12-02** (G5 post-fire hold read on the DTN 12/02 print: MAP $1,004 holds above the line, gate stays **FIRED**; G3 8th re-read NOT FIRED). Prior: 2026-11-25 (G5 November 25 DTN grade: **FIRED**). Prior: 2026-11-11 (G5 November 11 grade). Prior: 2026-11-05 (G5 November 4 grade, G3 7th re-read). **Hygiene: 2026-12-05** (G5 fire-once clause mirrored, WQ-834 A; no grade moved). Prior hygiene: 2026-11-18.
 **Split out of `STATUS.md` 2026-09-15** (read-cap remedy, hot/cold split). STATUS carries the **current** grade and the rate; this file carries the **print-by-print history**. GATE letters are never restated here. **Letter homes:** `GATE-FERT-G5` → `workbook/TRIGGERS.tsv` row **T4** (`Why_It_Wakes_You` cell, encoded 2026-10-09 verbatim from the GATES cell — closes the circular pointer DAEDALUS Gate-Basis #2 ② found; PROME re-points the GATES cell); `GATE-FERT-G3` → `PROME/GATES.tsv` (unchanged).
 
 ## GATE-FERT-G5 — DTN retail DAP **or** MAP > $1,000/ton ($/ton, DTN Progressive Farmer weekly)
@@ -12,6 +12,7 @@
 - **Tie:** strictly **> $1,000/ton** at DTN's whole-dollar precision — **a $1,000 print does NOT fire.**
 - **Base rate:** the Pink Sheet DAP $781.3/mt = 93rd-percentile figure is registration **CONTEXT, not this gate's base rate** (different instrument, unit, cadence and operator).
 - ⚠️ **Caveat kept (PROME's wording):** "no free DTN base rate exists" is FERT's **inference from one article's subscriber note**, not tested against every archive path.
+- **Fire once — mirrored 2026-12-05 from the T4 letter (WQ-834 A, Will 2026-12-05 23:29 ET; FERT's proposed text verbatim):** "The gate fires once. After a fire each later DTN print is reported as the state; a print at or below $1,000 does not un-fire it; a later re-cross is not a new fire and does not re-send the consequence; the gate re-arms only on Will's word. Vintage: the figure as first published. Dating: the data week dates the observation; the publication date is the grade date." This writes down the practice used since the 11/25 fire; the 11/25 FIRED and 12/02 HELD grades stand unchanged.
 
 | Print (article) | Data week | DAP $/ton | MAP $/ton | Binding leg | Gap to $1,000 | Grade |
 |---|---|---|---|---|---|---|
