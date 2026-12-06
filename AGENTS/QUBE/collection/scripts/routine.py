@@ -12,7 +12,8 @@ Run from the repository root:
 What it writes, and nothing else:
   collection/prices/<T>.csv            running price files: appends only settled bars newer than the last row
   collection/routine/<asof>/           this run's outputs; a folder holding inputs.txt is a completed run and is not rewritten
-  workbook/RELATIONSHIPS.tsv           with --append only: new rows, refused whole if any (As_Of, Measure) pair is present;
+  workbook/RELATIONSHIPS.tsv           with --append only: new rows; a row whose (As_Of, Measure) pair is already present is refused
+                                       on its own and the rest are appended (per-row refusal; selftest leg "mixed append");
                                        the header's "Last real data refresh" date is set to the newest As_Of appended
 It never writes workbook/CHART_MARKS.tsv (outcome rows are written by hand from the printed states) and never writes
 into a dated snapshot folder.

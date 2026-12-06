@@ -77,3 +77,16 @@ QUB-01 resolves 2027-01-15. Before that, re-read the view after the 12/03–12/0
 - **CHECKS:** prices live (QQQ 654.41 settled 12/04). Routine selftest 9 of 9 PASS; routine.py held at as-of 12/03 (^VXN 12/04 missing). options_daily.py relative-path fix; the partial run was trashed. STATUS rotated under 70%. Session-end checks: see the PROME packet.
 - **DELIVERY:** TERRY: Will's chart capture (398d2ae734) and the view change (27fdf57c97). TERRY answered 19:22 ET (110379f5f0): history rows 77-78 booked; NO CARD on the range view; packet filed. PROME: reply to its chart-read review `PROME/inbox/2026-12-04_from-QUBE_reply-chart-read-review.md`. PROME: close-routine line by message; closeout packet `PROME/inbox/2026-12-04_from-QUBE_closeout.md`.
 - **OPEN:** RELATIONSHIPS rows for 12/04 (^VXN); Nvidia 10-Q by 12/09; 12/07 bar check (23x5); 4A grades 12/11 and 12/22; QUB-01 resolves 2027-01-15.
+
+## Moved 2026-12-05 19:52 EST (Last Updated header, the § Next trigger lead line and the 23:10 BOTTOM LINE, as they stood at 7575e4d162), verbatim
+
+**Last Updated: 2026-12-04 23:10 EST (closed out on Will's word 23:09 ET). Evening in Will's window: whiteboard chart work (daily, weekly, hourly, leadership, the views connected; OBS-QUB-065..075), PROME's review applied, Q17 and Q18 run (both TESTED, NO EDGE), the stack built (Q19, charter line), an independent code read applied (OBS-QUB-078). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.**
+
+**Next session (written 2026-12-04 18:29 EST at closeout):** run `routine.py` first. It owes the RELATIONSHIPS rows for as-of 12/04: Yahoo had not posted the ^VXN 12/04 bar by 18:28 ET (nor 12/03 until the evening). Then:
+
+## BOTTOM LINE — 2026-12-04 23:10 EST (closed out on Will's word 23:09 ET)
+
+- **WORK:** whiteboard chart analysis for Will (four views and their connection, OBS-QUB-065..075, one own correction OBS-QUB-073); PROME's review answered and applied; Q17 confluence and Q18 chip state vs exit side, defined before running, both TESTED, NO EDGE (P14, P15); the stack built (Q19; first reading 2 of 4 DOWN, no fire; charter line under COMBINATION_WATCH step 3); independent code read, three stack fixes (REL-QUB-036, OBS-QUB-078); memory extended (stacking, count drivers).
+- **CHECKS:** prices live (QQQ 654.41 settled 12/04); read cap rc 0 (rotation due: STATUS at 120 lines, QUESTIONS 30.0 KB); session-end checks in the closeout packet.
+- **DELIVERY:** PROME: review reply, Q17/Q18 results, stack built, independent read (four packets), closeout packet. TERRY: nothing new (its 19:22 ET NO CARD on the range view filed; no INFORMATIVE result).
+- **OPEN:** RELATIONSHIPS rows for 12/04 (^VXN); first live stack reading 12/07 with the 23x5 bar check; QQQ.csv volume refresh; Nvidia 10-Q by 12/09, FOMC 12/09, CPI 12/10; 4A grades 12/11 and 12/22; QUB-01 resolves 2027-01-15.

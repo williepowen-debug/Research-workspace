@@ -1,6 +1,6 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-04 23:10 EST (closed out on Will's word 23:09 ET). Evening in Will's window: whiteboard chart work (daily, weekly, hourly, leadership, the views connected; OBS-QUB-065..075), PROME's review applied, Q17 and Q18 run (both TESTED, NO EDGE), the stack built (Q19, charter line), an independent code read applied (OBS-QUB-078). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.**
+**Last Updated: 2026-12-05 19:52 EST (Saturday boot in Will's window; markets closed, last settled close 654.41 on Fri 12/04). Routine run for as-of 12/04 (REL-QUB-037..044, 0 of 13 markings met), Saturday options snapshot (nothing new: OI still the 12/03 vintage), OBS-QUB-079..080, DAEDALUS's docstring fix, QUESTIONS.md rotated. Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.**
 
 ## Current judgment
 
@@ -94,7 +94,7 @@ Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUE
 
 ## Next trigger
 
-**Next session (written 2026-12-04 18:29 EST at closeout):** run `routine.py` first. It owes the RELATIONSHIPS rows for as-of 12/04: Yahoo had not posted the ^VXN 12/04 bar by 18:28 ET (nor 12/03 until the evening). Then:
+**Next session (written 2026-12-05 19:52 EST):** the 12/04 RELATIONSHIPS rows are DONE (REL-QUB-037..044; ^VXN 30.33). Then:
 - **Every session from 12/07 (Q19 stack):** charter § THE PROGRAM, combination-watch line (added 12/04 under `PROME/COMBINATION_WATCH.md` step 3). Independent read of build_stack.py and the Q17/Q18 scripts DONE 12/04 (OBS-QUB-078): three stack fixes, verdicts unchanged.
 - **Mon 12/07:** first session with 23x5 trading. Check that the daily bar is the 16:00 regular-session close (3D) and re-run `collection/intraday/` section 4. QQQ sits under the dealer flip (667–668, run 4, NEGATIVE). Expect wider ranges either way (OBS-QUB-055).
 - **Nvidia 10-Q, promised by Wed 12/09, also FOMC day; CPI Thu 12/10.** Re-read `INSTRUMENT_VIEW.md` after the 10-Q. The near-term tilt was dropped on 12/04 until it lands.
@@ -110,9 +110,9 @@ QUB-01 resolves 2027-01-15. Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027
 
 Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, open interest, event box) plus the fleet index: `collection/DATA_MAP.md`. Next index event: Nasdaq-100 annual reconstitution announcement after the close Fri 12/11, effective Mon 12/21 (derived from Nasdaq's rules). Next top-10 results: Micron 12/17 (vendor date; VULCAN agrees).
 
-## BOTTOM LINE — 2026-12-04 23:10 EST (closed out on Will's word 23:09 ET)
+## BOTTOM LINE — 2026-12-05 19:52 EST (boot session, Saturday)
 
-- **WORK:** whiteboard chart analysis for Will (four views and their connection, OBS-QUB-065..075, one own correction OBS-QUB-073); PROME's review answered and applied; Q17 confluence and Q18 chip state vs exit side, defined before running, both TESTED, NO EDGE (P14, P15); the stack built (Q19; first reading 2 of 4 DOWN, no fire; charter line under COMBINATION_WATCH step 3); independent code read, three stack fixes (REL-QUB-036, OBS-QUB-078); memory extended (stacking, count drivers).
-- **CHECKS:** prices live (QQQ 654.41 settled 12/04); read cap rc 0 (rotation due: STATUS at 120 lines, QUESTIONS 30.0 KB); session-end checks in the closeout packet.
-- **DELIVERY:** PROME: review reply, Q17/Q18 results, stack built, independent read (four packets), closeout packet. TERRY: nothing new (its 19:22 ET NO CARD on the range view filed; no INFORMATIVE result).
-- **OPEN:** RELATIONSHIPS rows for 12/04 (^VXN); first live stack reading 12/07 with the 23x5 bar check; QQQ.csv volume refresh; Nvidia 10-Q by 12/09, FOMC 12/09, CPI 12/10; 4A grades 12/11 and 12/22; QUB-01 resolves 2027-01-15.
+- **WORK:** boot; routine.py as-of 12/04 (0 of 13 markings met; 8 RELATIONSHIPS rows incl. ^VXN 30.33, 90th pctile of 1y); options snapshot 2026-12-05_1950 (no new OI vintage; README note); OBS-QUB-079 (weekend indicator, unverified) and -080 (^VXN); DAEDALUS docstring fix (routine.py per-row refusal); QUESTIONS.md rotated verbatim 29,978 B to 12,837 B. No question advanced: testing stopped (new questions on Will's word), Q2 blocked.
+- **CHECKS:** price live from fetch.py: QQQ 654.41 [Fri 12/04 settled close; Saturday, no newer bar]. Corrections rc 0; ledger staleness rc 0; read cap rc 0 before rotation (QUESTIONS 92% rotate-tier, now about 39%); routine selftest 9 of 9 PASS. QUB-01 not due (2027-01-15).
+- **DELIVERY:** PROME: boot packet. DAEDALUS: action done in the script (no reply owed). TERRY: nothing new (no view change).
+- **OPEN:** first live stack reading and 23x5 bar check Mon 12/07; OCC 12/04 OI before the 12/07 open; QQQ.csv volume refresh; Nvidia 10-Q by 12/09, FOMC 12/09, CPI 12/10; 4A grades 12/11 and 12/22; QUB-01 resolves 2027-01-15.
