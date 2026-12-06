@@ -60,6 +60,20 @@ check("event-pin move tagged", any(l.startswith("VX-ORC-07") and "-25.0pp" in l 
 # Own: market-type slug gets no tag
 out = run([("2026-12-01T15:15Z","x",0.55),("2026-12-02T15:15Z","x",0.30)], dt.date(2026,12,1))
 check("market pin untagged", any(l.startswith("VX-ORC-07") and "confirm" not in l for l in out))
+# Repair 2026-12-05 (PROME packet 12/04): market pin, blank volume on either end or inside the pair -> tagged
+out = run([("2026-12-01T15:15Z","x",0.55,"2027-01-01",""),("2026-12-02T15:15Z","x",0.30,"2027-01-01",60000)], dt.date(2026,12,1))
+check("blank-volume market pair tagged (first row blank)", any(l.startswith("VX-ORC-07") and "-25.0pp" in l and "volume blank" in l for l in out))
+out = run([("2026-12-01T15:15Z","x",0.55,"2027-01-01",50000),("2026-12-02T15:15Z","x",0.30,"2027-01-01","")], dt.date(2026,12,1))
+check("blank-volume market pair tagged (last row blank)", any(l.startswith("VX-ORC-07") and "-25.0pp" in l and "volume blank" in l for l in out))
+out = run([("2026-12-01T15:15Z","x",0.55,"2027-01-01",50000),("2026-12-01T20:00Z","x",0.50,"2027-01-01",""),("2026-12-02T15:15Z","x",0.30,"2027-01-01",8000)], dt.date(2026,12,1))
+check("blank row hides a volume fall: pair across it tagged", any(l.startswith("VX-ORC-07") and "-25.0pp" in l and "volume blank" in l for l in out))
+# Neighbour (overlap): blank volume OUTSIDE the pair does not tag it
+out = run([("2026-11-28T15:15Z","x",0.90,"2027-01-01",""),("2026-12-01T15:15Z","x",0.55,"2027-01-01",50000),("2026-12-02T15:15Z","x",0.30,"2027-01-01",60000)], dt.date(2026,12,2))
+pair = [l for l in out if l.startswith("VX-ORC-07") and "12-01T15:15Z -> 12-02T15:15Z" in l]
+check("blank volume outside the pair: untagged", len(pair) == 1 and "volume blank" not in pair[0])
+# Neighbour: event pin with blank volume keeps one tag, not two
+out = run([("2026-12-01T15:15Z","ev",0.55,"2026-12-31",""),("2026-12-02T15:15Z","ev",0.30,"2026-12-31",60000)], dt.date(2026,12,1))
+check("event pin + blank volume: one tag", any(l.startswith("VX-ORC-07") and l.count("confirm same leg") == 1 for l in out))
 # Residue (DAEDALUS): CANNOT-EVALUATE is not counted as a touch in the summary
 run([("2027-01-04T15:15Z", s6, 0.10)], dt.date(2026,12,1))
 buf = io.StringIO()

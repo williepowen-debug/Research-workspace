@@ -226,6 +226,10 @@ def band_scan(since):
         for _, a, b, mv in kept:
             band = "Critical >20" if abs(mv) > 20 else "Alert >10"
             note = "  (event pin: confirm same leg)" if slug in ev else ""
+            if not note and any(x[5] is None for x in L if a[0] <= x[0] <= b[0]):
+                # Repair 2026-12-05 (PROME packet 12/04, reader ledger PROME/reports/2026-12-04_repairs-check/):
+                # a blank volume disables the falling-volume leg test, so a market-pin pair across it is tagged too.
+                note = "  (volume blank: leg change not testable, confirm same leg)"
             touches.append((b[0], "TOUCH", f"VX-ORC-07  {a[0]:%m-%dT%H:%MZ} -> {b[0]:%m-%dT%H:%MZ}  {mv:+.1f}pp  "
                                   f"{a[1]:.1f} -> {b[1]:.1f}  min liq ${min(a[2], b[2]):,.0f}  {a[3][:40]} — {band}{note}"))
     return sorted(touches)
