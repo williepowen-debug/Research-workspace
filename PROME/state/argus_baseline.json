@@ -1,9 +1,9 @@
 {
   "_doc": "L336 condition A1 \u2014 the RECORDED audit baseline. Written by PROME at each closeout commit; read by argus_scope.py. No regex decides what a closeout is, so a commit whose SUBJECT is about closeout can never become the baseline (BLOCKER F-1: 00afa8b99 did exactly that and silently truncated the audit by 11 commits / 29 paths).",
   "_written_by": "PROME/tools/argus_scope.py --record-baseline <sha>",
-  "sha": "e599a036abfb1c996ee0629cf00311dad7eaacb5",
-  "subject": "PROME: end-of-day closeout of the 12/04 session (Standard, audited); NOW page rotated",
-  "recorded_at": "2026-12-04T18:49:51-05:00",
+  "sha": "07d272c34b618dac1e3c347de1399cd4b94bea54",
+  "subject": "PROME: end-of-day closeout of the 12/05 session",
+  "recorded_at": "2026-12-06T11:12:41-05:00",
   "recorded_by": "PROME",
   "delivery_receipt": {
     "delivery_sha": "8ac7c902b39ffbf293c870889e2270c8e7cd95d5",
