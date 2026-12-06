@@ -66,4 +66,13 @@ The plan read (ledger `PROME/plans/2026-12-06_scratch-rotation-PLAN-read1.md`) r
 **For the closeout rotation, which stays owed:** lines 50 to 52 cannot be moved verbatim and replaced by a pointer. Each "does not reset" item in them needs its own disposition first: discharged with evidence, moved to a DOCKET row, or re-homed on a line that stays. Line 4's "below" must be re-pointed in the same edit as line 5. Line 51's broker-reader sentence is stale (read 4 and WQ-855 happened; current state is D:L1482). Line 23 names "§ Next, first bullet" by position.
 Until then the page has about 280 B of room: nothing is added to it by hand; the generated WILL_QUEUE block is the only writer.
 
-reads: 1
+## Revised plan, executed at the closeout, 2026-12-06 10:50 ET (`date`)
+The plan read's ❌ are met by NOT moving the lines it objected to. Moved verbatim to `PROME/archive/SCRATCH_ROTATED_2026-12-06.md`, four blocks with crc32: old line 3 (this session's header, replaced by its CLOSED OUT form), old line 6 (the closed-out 12/03 session record, a pure record by the read), old line 8 (the page-edit stamp, replaced), old line 13 (the 12/05 desktop restart checkpoint, replaced by the closeout's NEXT bullet in the same first position, so line 23's "§ Next, first bullet" still points at the day's due desks). Line 13's two live items are carried in the new bullet: the HEARTBEAT and READS.tsv read limit in full, and "owed at closeout: this page's rotation" as D:L1494. Its C9 count and "boot reported PARTIAL" are per-boot records and are in the daily note. Lines 4, 5, 7, 14 to 30 and 50 to 58 are untouched. Old lines 5, 7, 50, 51 and 52 stay for the full rotation (D:L1494).
+Declared residue (the read's ⚠️): W1's stale "owed" line is gone with line 13; W2 the new lines carry row numbers and no counts; W3 pointers inside the archived lines now sit two hops away.
+A result read follows the edit (the second and last read of this episode).
+
+## Result read (`PROME/plans/2026-12-06_scratch-rotation-PLAN-read2.md`): 3 ❌, 6 ⚠️; mechanics clean (four crc32 match, diff limited to the planned lines)
+Fixed, ❌ only, plus ⚠️4 because it would misdirect the next boot: (1) WALTER's wait now cites D:L1467 for the cut-over; (2) the new bullet says where the audit and "Done without asking" are; (3) the "Earlier contexts" line names the 12/03 session; (⚠️4) FALCON's D:L1470 dropped from the to-do, it was RESOLVED 12/05. ⚠️6 corrected on D:L1494 (a pointer). These fixes are after the final read: UNREVIEWED.
+Declared residue: ⚠️5 older lines still call the 12/04 laptop session OPEN (records; D:L1494's rotation) · ⚠️7 "23:2x" · ⚠️8 "encoded and verified" is qualified only by its pointer to D:L1493 · ⚠️9 the C9 count is in the daily note.
+
+reads: 2
