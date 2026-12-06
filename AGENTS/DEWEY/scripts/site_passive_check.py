@@ -27,7 +27,7 @@ core systems; a PHP-based site is POSSIBLE exposure to a PHP flaw, not a confirm
 vulnerability; CDN headers hide the origin server; ~1 in 4 bank sites return 403
 to scripted reads — report them as "not observed".
 """
-import argparse, datetime, json, re, socket, ssl, sys, urllib.parse, urllib.request
+import argparse, datetime, json, re, socket, ssl, sys, urllib.error, urllib.parse, urllib.request
 
 UA = "research-bot/1.0"  # WQ-735 (Will 2026-11-23): honest client name, no browser string
 HEADERS = ["Server", "X-Powered-By", "X-AspNet-Version", "X-Generator", "Via", "X-Cache"]
@@ -56,9 +56,26 @@ def check(domain):
             for k in HEADERS:
                 if resp.headers.get(k):
                     r[k] = resp.headers.get(k)
+    except urllib.error.HTTPError as e:  # keep the refusal page: a challenge and a bare refusal are different stops (WQ-847 B)
+        r["final_url"], r["status"] = e.geturl(), e.code
+        r["error"] = f"HTTPError {e.code}"
+        for k in HEADERS + ["cf-mitigated"]:
+            if e.headers.get(k):
+                r[k] = e.headers.get(k)
+        try:
+            body = e.read(300_000).decode("utf-8", "ignore")
+        except Exception:
+            body = ""
     except Exception as e:
         r["error"] = f"{type(e).__name__}: {str(e)[:80]}"
         body = ""
+    if body:
+        t = re.search(r"<title[^>]*>(.*?)</title>", body, re.I | re.S)
+        r["title"] = re.sub(r"\s+", " ", t.group(1)).strip()[:120] if t else ""
+        low = body.lower()
+        r["challenge_markers"] = [m for m in ("just a moment", "cf-challenge", "challenge-platform", "captcha", "recaptcha",
+                                              "hcaptcha", "turnstile", "access denied", "request blocked", "incapsula",
+                                              "are you a robot", "unusual traffic") if m in low]
     if body:
         r["generator"] = "; ".join(re.findall(r'<meta[^>]+name=["\']generator["\'][^>]+content=["\']([^"\']+)', body, re.I)[:2])
         wp = [m for m in ("wp-content", "wp-includes", "wp-json") if m in body]
@@ -98,7 +115,7 @@ def main():
     res = []
     for d in doms:
         r = check(d); res.append(r)
-        show = {k: v for k, v in r.items() if k not in ("domain", "checked_utc") and v not in ("", [], None)}
+        show = {k: v for k, v in r.items() if k not in ("domain",) and v not in ("", [], None)}
         print(f"{d:28s} {json.dumps(show)[:400]}")
     if a.out:
         json.dump(res, open(a.out, "w"), indent=1)

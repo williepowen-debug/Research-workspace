@@ -1,0 +1,36 @@
+[
+ {
+  "domain": "onlineservices.miamidadeclerk.gov",
+  "checked_utc": "2026-12-06T02:59Z",
+  "final_url": "https://onlineservices.miamidadeclerk.gov/",
+  "status": 200,
+  "title": "IIS Windows Server",
+  "challenge_markers": [],
+  "generator": "",
+  "cms": "",
+  "jquery": [],
+  "login_hosts": [],
+  "cert_issuer": "Sectigo Limited / Sectigo Public Server Authentication CA OV R36",
+  "flags": []
+ },
+ {
+  "domain": "officialrecords.broward.org",
+  "checked_utc": "2026-12-06T02:59Z",
+  "final_url": "https://officialrecords.broward.org/",
+  "status": 403,
+  "error": "HTTPError 403",
+  "Server": "cloudflare",
+  "cf-mitigated": "challenge",
+  "title": "Just a moment...",
+  "challenge_markers": [
+   "just a moment",
+   "challenge-platform"
+  ],
+  "generator": "",
+  "cms": "",
+  "jquery": [],
+  "login_hosts": [],
+  "cert_issuer": "Google Trust Services / WR1",
+  "flags": []
+ }
+]
