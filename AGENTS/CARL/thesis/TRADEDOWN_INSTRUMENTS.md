@@ -82,6 +82,12 @@
 - ⇒ trips +2.0% AND inflation-adjusted ticket −1.11pp ⇒ the signature's **shape** is present — **IN-SAMPLE, so this is the rule's DESCRIPTION of its own training case, not a fire.**
 - **Issuer's own words (10-Q MD&A, primary):** *"Our customers continue to feel constrained in the current macroeconomic environment and to experience elevated expenses that generally comprise a large portion of their household budgets, such as rent, healthcare, energy and fuel prices."* — **that is CARL's multi-vector cost-squeeze mechanism, stated by the counterparty**, and *"The majority of our customers are value-conscious, and many have low and/or fixed incomes."*
 
+**Reading 2026-12-05 — DG Q3 FY2026, quarter ended 2026-10-30 (rel 12/03). FIRST OUT-OF-SAMPLE OBSERVATION.**
+- **PRIMARY (SEC 8-K Exhibit 99, accession 0001104659-26-134075):** same-store sales **+3.1%** = average transaction **+1.6%** and customer traffic **+1.4%**; the split is in the release itself this quarter, so it is primary. Sixth consecutive quarter of traffic growth.
+- **DERIVED — inflation-adjusted ticket proxy (food-at-home CPI basis, `CUSR0000SAF11`, vintage 2026-11-10):** October y/y is not computable (October 2025 not collected); on an interpolated October-2025 (geometric mean of Sep-25 and Nov-25, labelled, not BLS) the y/y is 2.30% ⇒ **−0.70pp**; on September 1.77% ⇒ **−0.17pp**; on August 2.13% ⇒ **−0.53pp**. Negative on every basis.
+- ⇒ traffic up AND inflation-adjusted ticket down ⇒ **the signature shape is PRESENT, out of sample, by a thin margin.** Kill counters: real ticket positive **0 of 2**; traffic negative **0 of 2**. Tier 1 (October) is 2/3 against, so the tiers still disagree; the leg neither dies nor confirms on one quarter.
+- ⚠️ The margin depends on a food-only deflator against a whole-company ticket. DG also reports market-share gains, which can come from higher-income trade-in rather than bottom-cohort strain; this print cannot separate the two. Next resolver: DG Q4 FY2026, ~March 2027. KB-CARL-665.
+
 ---
 
 ## ⛔ The anti-escape-hatch rule (the most important line in this file)
@@ -93,15 +99,16 @@
 - **LEG DIES** if **T2-a real ticket turns POSITIVE for 2 consecutive quarters**, OR **DG traffic turns NEGATIVE for 2 consecutive quarters** — regardless of what Tier 1 says. *(Single-quarter discipline applies in both directions.)*
 - **LEG ALSO DIES** if Tier 1 stays against it **AND** Tier 2 stops showing the signature — i.e. both tiers agree against.
 - **Tier 1 turning FOR the leg is a strengthening, not a confirmation** — it is the masked instrument.
-- **⛔ CURRENT STATE, CORRECTED 2026-09-05 AFTER THE CODEX REVIEW — AND IT IS WEAKER THAN I FIRST WROTE.** I said *"the leg survives on Tier 2 alone,"* which implied Tier 2 was supporting evidence. **It is not. Tier 2 has ZERO out-of-sample observations.** ⇒ **Tier 1 is 3-of-3 AGAINST and Tier 2 is a retrospective in-sample construction, so THE LEG CURRENTLY HAS NO OUT-OF-SAMPLE SUPPORT ON EITHER TIER.** It is a **registered hypothesis awaiting its first real test**, not a supported claim. **V8 holds 4 on the vector's other evidence, NOT on this leg.**
-- **FIRST OUT-OF-SAMPLE TEST: DG Q3 FY2026, ~Dec 2026.** Until it prints, this leg contributes **nothing** to conviction and must not be cited as if it did.
+- **⛔ STATE AS OF 2026-09-05 (superseded in part by the 12/05 DG reading above), CORRECTED AFTER THE CODEX REVIEW — AND IT IS WEAKER THAN I FIRST WROTE.** I said *"the leg survives on Tier 2 alone,"* which implied Tier 2 was supporting evidence. **It is not. Tier 2 has ZERO out-of-sample observations.** ⇒ **Tier 1 is 3-of-3 AGAINST and Tier 2 is a retrospective in-sample construction, so THE LEG CURRENTLY HAS NO OUT-OF-SAMPLE SUPPORT ON EITHER TIER.** It is a **registered hypothesis awaiting its first real test**, not a supported claim. **V8 holds 4 on the vector's other evidence, NOT on this leg.**
+- **FIRST OUT-OF-SAMPLE TEST: DG Q3 FY2026 — READ 2026-12-05 (reading above): signature shape present by a thin margin; one quarter, so it counts toward nothing on its own.**
 - **Optional strengthening, and it must be DECLARED if run:** back-testing the signature across DG's prior 4-6 quarters would widen n — but it is a **BACKTEST, not out-of-sample**, and labelling it otherwise would repeat this exact error one level down.
 
 ## Resolvers
 | when | what |
 |---|---|
 | monthly, ~15th | Census advance retail sales ⇒ refresh T1-a/b/c (deflate, always) |
-| **~Dec 2026** | **DG Q3 FY2026 — the T2-a resolver. Real ticket + traffic sign.** |
+| ~~Dec 2026~~ | ~~DG Q3 FY2026~~ READ 2026-12-05: signature present, thin margin (above) |
+| **~Mar 2027** | **DG Q4 FY2026 — T2-a quarter 2 of any 2-quarter count. Real ticket + traffic sign.** |
 | quarterly | DLTR / WMT traffic-vs-ticket |
 
 **Vintage discipline (WQ-175):** retail sales and CPI are **revisable**. Every figure here carries its observation date; **recompute on the current vintage before grading — never grade off a stored delta.**

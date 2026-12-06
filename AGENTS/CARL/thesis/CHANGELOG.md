@@ -8,6 +8,12 @@ Tracks all changes to THESIS.md and PREDICTIONS.tsv. Reverse chronological. Each
 
 ---
 
+## 2026-12-05 — V16 print 2 graded (drop-back resets, escalate 1 of 2); DG Q3 first out-of-sample T2-a read (no version, score, rule or prediction change)
+
+**V16:** November NFP S = −6K, net Sep+Oct revision R = −78K [BLS USDL-26-1747, rel 2026-12-04, as first published; FRED PAYEMS vintages 11/07 vs 12/04]. Drop-back letter (S>0 AND R>0) not satisfied: **count 1→0 of 2**. Escalate-to-5 letter ("NFP <0 sustained 2+ months"): **count 0→1 of 2**, print 2 = December NFP (early January 2027). V16 holds 4; score 52/70 unchanged. KB-664.
+**V8 trade-down leg:** DG Q3 FY2026 (8-K Ex.99, rel 12/03): traffic +1.4%, ticket +1.6%, inflation-adjusted ticket (food-at-home CPI) −0.17 to −0.70pp on every basis ⇒ signature shape present out of sample, thin margin; kill counters 0 of 2 each. V8 holds 4. KB-665. Recorded in `thesis/TRADEDOWN_INSTRUMENTS.md`.
+**Unscored view not borne out:** Michigan December preliminary text has no stockholder split (11/21 view, about 70%, unscored). KB-668.
+
 ## 2026-11-29 — THESIS matrix evidence text refreshed for V1, V2, V4, V8 (no version, score, rule or prediction change)
 
 - PROME reader sweep (packet 11/29, row 2 and row 6) found the V1 and V4 cells still quoting Q2 HHDC and the V8 cell quoting August trade-down, though Q3 printed 11/10 and October trade-down on 11/17. Cell text now quotes Q3 (V1 stock 12.90%, flow 6.87% vs 7.05%; V4 90+ 10.92% vs 10.60%), V2's October broad-tier grade of 11/29 (SDART 0/3, not a qualifying month) and V8's October T1 2/3 against. Old text kept in each cell, labelled. Scores 4/4/4/4 and every downgrade trigger unchanged; 52/70 v2.6.7.

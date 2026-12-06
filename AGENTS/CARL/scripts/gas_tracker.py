@@ -82,6 +82,12 @@ def fred_fetch(series_id, limit=2):
 
 def _scrape_page(url):
     """Fetch a page and return BeautifulSoup."""
+    # ⛔ STOP (root CLAUDE.md § Data Hygiene, WQ-847 B): gasprices.aaa.com refused the
+    # plain client name (HTTP 403) on 2026-12-05 21:42 ET and the one logged browser-style
+    # try at 21:43 ET got a Cloudflare challenge. AAA is unusable by automation for good:
+    # never contact it again, never vary the client name. Callers fall back to FRED/EIA.
+    if "aaa.com" in url:
+        raise RuntimeError("AAA is a STOP site (WQ-847 B, 2026-12-05); not contacted")
     req = urllib.request.Request(url, headers={
         # WQ-735 APPROVED (Will 2026-11-23): honest client name; gasprices.aaa.com passed 11/23.
         "User-Agent": "research-bot/1.0",
