@@ -275,3 +275,9 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-04T10:27:23-05:00	SIG-W-20261203-033	noted	INBOX_WALTER	NWS record wording unchanged; gauges superseded by CORAL's 15:25Z 12/04 read
 2026-12-04T10:27:23-05:00	SIG-W-20261204-005	noted	INBOX_WALTER	Flood item 14 unchanged re-read; payroll consensus context only (LABOR graded -6K)
 2026-12-04T10:27:23-05:00	SIG-W-20261204-006	noted	INBOX_WALTER	Land O' Lakes (Pasco) apartments $75M loan default, title only (CREED case); KB ML-CORAL-228 combo
+2026-12-05T22:02:10-05:00	SIG-W-20261204-013	noted	INBOX_WALTER	Cocoa 17.66 / Sanford 9.19 / Astor 4.26 (12/04) superseded by AEOLUS 12/05 one figure (STATUS_DETAIL AU2); CA warning AEOLUS's
+2026-12-05T22:02:10-05:00	SIG-W-20261205-004	noted	INBOX_WALTER	Row 10: St. Johns continuations, no new line; WINK title 'FL insurance rates drop' -> KB ML-CORAL-230; other rows other desks
+2026-12-05T22:02:10-05:00	SIG-W-20261205-005	acted	INBOX_WALTER	CORRECTION check NO-OP: no CORAL surface carries the five-bank 9 to 11 bps range; receipt COR-20261205-05; one-basis rates ML-CORAL-229; STATUS_DETAIL AU4
+2026-12-05T22:02:10-05:00	SIG-W-20261205-007	acted	INBOX_WALTER	Row 2 A3 local freezes -> STATUS fiscal + KB ML-CORAL-230; row 3 Citizens: primary says board Wed 12/09 not 12/7 (packet to WALTER); rows 15, 18 noted
+2026-12-05T22:02:10-05:00	2026-12-05_from-REGINALD_florida-five-bank-loss-rates-one-basis	acted	INBOX	Q3 bank-level NCO SSB 9.5 SBCF 16.1 VLY 28.1 AMTB 11.7 BKU 10.6 bp -> STATUS FL banks row, KB ML-CORAL-229; nothing of CORAL rested on the June range
+2026-12-05T22:02:10-05:00	2026-12-05_from-AEOLUS_st-johns-crests-and-hazard-side	acted	INBOX	Crests one figure (Sanford 9.24, DeLand 6.51, Astor 4.47, Cocoa 18.77; Cocoa 17.2 ~12/11); damage ~0.4B one figure; base rate ~1 yr in 5; one chain -> ledger row, STATUS, KB ML-CORAL-231
