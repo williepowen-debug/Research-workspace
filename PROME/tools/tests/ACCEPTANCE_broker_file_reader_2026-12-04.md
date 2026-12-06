@@ -3,7 +3,7 @@
 **Written BEFORE the build** (PROME prome-8d, context 1dd4e1d3, desktop; `date` at write time in the commit body).
 Will's word: 2026-11-17 22:31 ET, "yes" (WQ-717). Purpose class: DOMAIN (the position record's input), not PROME process.
 
-reads: 3
+reads: 4
 - 2026-12-04, read 1 (one Sonnet reader, read-only, its own counterexamples, on a592dfbaa5): DEFECT FOUND, 4 blocking, 5 minor. Ledger `PROME/reports/2026-12-04_broker-file-reader-read1.md`.
 - 2026-12-04, read 2 (a second, fresh Sonnet reader, limited to the repair d3e55cbe88, its own neighbour counterexamples): DEFECT FOUND, 4 blocking, 7 minor. Ledger `PROME/reports/2026-12-04_broker-file-reader-read2.md`.
 - 2026-12-04, read 3 (a third, fresh Sonnet reader, on the second repair 3729264627, its own counterexamples): DEFECT FOUND, 5 blocking, 5 minor. Ledger `PROME/reports/2026-12-04_broker-file-reader-read3.md`. This was the third and last read of the episode.
@@ -143,3 +143,9 @@ State at this writing: conditions only; nothing edited yet. The tool still refus
 - **Changed behaviour a user will see:** no Description column; an option row shows underlying, expiry, P or C and strike; activity shows an action CLASS; dates are ISO; account sections carry the last four only; a symbol holding a digit (a bond or CD identifier) stops the run; two accounts with the same last four stop the run; stop messages no longer name files or unknown columns.
 - **Not established:** the real May 2026 layout was not re-run after this repair (the file is in git history only and was not fetched tonight); the activity half against a real file; whether real Fidelity symbols all fit the letters-only shape.
 - **The one read (the fourth, named by WQ-838 A) is owed before any use.** A blocking finding retires the tool with no further ask.
+
+### State after read 4, 2026-12-05 23:56 ET (`date`): IMPLEMENTED · TESTED · INDEPENDENTLY READ, 0 blocking and 9 minor · still WITHHELD pending Will (WQ-855)
+- The one read WQ-838 A named: a fresh Opus reader, 139 inputs of its own including the real May 2026 positions file (49 rows in, 49 out, 47 of 47 exact, total $45,566.22, which closes the "not re-run" gap above). Ledger: `PROME/reports/2026-12-05_broker-file-reader-read4.md`.
+- Nothing blocking by the reader's classification. PROME does not lift the hold on that alone: three minors touch what is written to a public repository. M1 the Type cell's words are written as given (letters only, up to 24); M2 the Account Number cell's shape is unchecked, so its last four characters are written whatever they are; M3 condition C8 (two accounts, same last four, stop) is enforced in the positions file only, so the activity file can merge two accounts.
+- STILL UNRESOLVED: M1 to M9. No fix has been made: a fix after the final read would be unreviewed, and no further read is authorized. The tool still refuses to run outside its suite.
+- Declared limit, confirmed by the reader: a number the reader was never told about can be carried by any written number cell; no check stops it.
