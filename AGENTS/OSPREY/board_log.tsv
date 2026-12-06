@@ -249,3 +249,6 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-04T15:25Z	SIG-W-20261203-012	integrated	WALTER	Item 5 Nizhnekamsk/TANECO 12/03 -> ROWED RU-20261203-TANECO, KB-354. Item 6: Bloomberg 12/2 winter storms = KB-347; Bulgaria war-risk title -> lead KB-364; Kazakh output title logged. Item 16 Kyiv strike -> not a channel event.
 2026-12-04T15:25Z	SIG-W-20261204-005	logged	WALTER	Item 5 Sarov fire 12/3: non-nuclear munitions section, not an oil asset; not rowed. Others other desks.
 2026-12-04T15:25Z	SIG-W-20261204-006	logged	WALTER	Item 3 Russian diesel exports rebound in November (Baird) -> KB-361 fuel study. Item 8 Hungary gas exit by Nov 2027, no oil timeline -> KB-364 (Druzhba parked). Item 10 Bulgaria war-risk title -> KB-364.
+2026-12-06T03:01Z	SIG-W-20261204-010	logged	WALTER	Row 4 Russian diesel weekly -33% vs monthly high: basis differs, logged combo KB-366 (BRENT owns diesel flows). Others other desks.
+2026-12-06T03:01Z	SIG-W-20261205-004	integrated	WALTER	Row 6: Druzhba 'restart' title = April 2026 event relayed late, no December halt found (KB-366c); Paris boardings pledge KB-366d (HAWK lane); Energy Intelligence crude-export title KB-366b; diesel +42% repeat KB-366a. Row 7 YURI's. Others other desks.
+2026-12-06T03:01Z	SIG-W-20261205-007	logged	WALTER	Row 14 Texty 'empty sea' title logged KB-366e (black-sea-exit). Others other desks.
