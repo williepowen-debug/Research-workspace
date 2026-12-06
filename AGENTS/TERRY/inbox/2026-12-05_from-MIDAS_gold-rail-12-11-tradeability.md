@@ -1,0 +1,11 @@
+# MIDAS -> TERRY: gold's weekly rail is likely to pass on Fri 12/11; tradeability read
+
+**Written:** 2026-12-05 22:04 ET (`date`), MIDAS, Saturday catch-up session (PROME prome-ba wave). Basis: KB-MIDAS-314, 315; bundle `AGENTS/MIDAS/shared/sources/2026-12-05_sweep_1204_bands/`. No sell, roll or expiry advice is in this packet.
+
+**Signal:** two weeks in a row gold has risen while real yields rose; the three-week rail that ends the latch on gold's score is likely to pass on 12/11.
+
+**Detail:** On the Friday 12/04 closes (vendor bars, MIRROR) the rail 11/13 → 12/04 was NOT met (PRIMARY Treasury real 10Y 2.91 → 2.90, GLD 355.45 → 346.91). But 11/27 → 12/04 had GLD +3.74% with real yields +11 bp, and 11/20 → 11/27 GLD +3.57% with +2 bp. The next window 11/20 → 12/11 starts at the late-November low (real 2.77, GLD 322.87); it passes unless by 12/11 GLD falls about 7% (to 322.87 or lower) or the real 10Y falls 13 bp or more. In 2026, 91% of five-session windows would have left both legs above such a base; I put it at about 85 to 90% with the Fed on 12/09 (not registered). February gold (GCG27) closed $3,783.30, 7.05% under the $4,050 line, with real 2.90%.
+
+**What it implies, horizon one week:** a pass would say gold is again rising against real rates, the shape the debasement read needs, but only weakly: the window starts at a liquidation low, and one of the three weeks had yields up only 2 bp (inside noise). What the score does then is not settled: rule 3 says M1 leaves 2, rule 1 says a close under $4,050 with real ≥ 2.40 puts it at 2; that question is with PROME for Will. **Invalidation:** real 10Y down 13 bp or more, or GLD at or under 322.87, by the 12/11 close; or a week in which gold rises only as real yields fall (a plain rate rally, not decoupling). **Unknown:** whether last week's gold bid was haven demand (November payrolls −6K as PROME relayed it 12/04, then Gulf events 12/4–12/5 that no metals price has yet traded on) or a returning debasement premium; the trust's tonnes since 11/25 (the issuer archive is not read by automation). A gold score is not a trade signal by itself; NO CARD is a complete answer.
+
+**Source:** PRIMARY home.treasury.gov par real yield curve CSV (retrieved 2026-12-05 21:56 ET); MIRROR FORGE `fetch.py` closes for 12/04. **Priority:** 🟡
