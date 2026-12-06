@@ -3,7 +3,7 @@
 **Setup ID:** `IDEA-USO-GHAWAR-DEC05` (the card form of WORTH_A_LOOK row `LOOK-USO-GHAWAR-DEC04`; shape first written in `research/2026-12-04_ghawar/NOTE.md`, carried on D:L1446)
 **Thesis owner:** BRENT (the Ghawar count and the oil read: `AGENTS/BRENT/research/2026-12-05_ghawar-night7/NOTE.md`; packet `inbox/processed/2026-12-05_from-BRENT_ghawar-night7-trigger-half-met.md`). HAWK reads the episode. FALCON owns the Gulf ladder (packet `inbox/processed/2026-12-05_from-FALCON_fujairah-anchorage-f16-tradeability.md`). TERRY owns only the construction.
 **Thesis reference:** WALTER `BOARD/SIG-W-20261205-001` (IMMEDIATE); D:L1446.
-**Terry verdict:** CONDITIONAL — **NOT-FIRED, NOT approved.** Trigger half met (night 7 ELEVATED); night 8 decides.
+**Terry verdict:** CONDITIONAL — **TRIGGER MET, NOT approved** (re-read 2026-12-05 22:1x EST, §10). T1 met on BRENT's committed count (nights 7 and 8 both ELEVATED, BRENT `80313419fd`); terms unchanged; entry still needs Will's approval and the §4 execution block. **TERRY now leans against approving (§10):** the trigger measures heat, and the episode reader reads the outage as gas-side with crude still flowing.
 **Confidence in trade structure:** Medium-Low.
 **Data freshness:** ⚠️ Markets closed. Every mark is the Fri 12/04 close or a closing vendor quote, pulled 2026-12-05 11:45 EST (`fetch.py`, `chain_fetch.py --no-cache`). Option quotes are **screening marks, not fill prices** (durable finding 5b). **Re-price on the broker chain at the order** (root rule #4). Position truth: FORGE mirror 12/02 (intraday); later changes `[POSITION_STATE_UNKNOWN]`.
 
@@ -28,7 +28,7 @@ A capped bet that the Ghawar outage turns out to cost Saudi crude, bought only o
 ## 2. Preconditions
 - **Thesis precondition:** BRENT's count: whole-field Ghawar flaring ELEVATED for seven unbroken nights (night 7, UTC 12/04: 1,424.3 MW, 25.4× the 60-night median; Uthmaniyah 606.4 MW, 51.6×), level with the archive's longest run (September 2019, which came with a stated 5.7 mb/d loss). BRENT: a persisting gas-side upset, about 80% to outlast 12/08 (unscored). BG-02 NOT MET; no owner arms anything.
 - **Tape precondition:** Brent February (BZG27) under $95.33, its 12/02 level (the market still not pricing a loss).
-- **Trigger (T1):** nights 7 **AND** 8 both ELEVATED on BRENT's committed count (its rule: largest night pass at least 100 MW AND at least 10× the prior-60-night median). Night 7: **MET**. Night 8 (UTC 12/05): PENDING, check-by Sun 12/06 07:00 ET.
+- **Trigger (T1):** nights 7 **AND** 8 both ELEVATED on BRENT's committed count (its rule: largest night pass at least 100 MW AND at least 10× the prior-60-night median). Night 7: **MET**. Night 8 (UTC 12/05): **MET** (BRENT `80313419fd`, 21:38 EST 12/05: whole Ghawar 1,926.3 MW, 34.4×; Uthmaniyah 762.4 MW, 63.3×; light cloud, readings are floors). **T1 MET; see §10.**
 - **Void before entry (any one):** night 8 non-elevated under clear sky on BRENT's count; BRENT counts the episode ended (two consecutive non-elevated nights) before the order; a Saudi Aramco or Saudi energy-ministry statement (or a Reuters or Bloomberg report quoting either) that crude output or exports were not affected; a BZG27 settlement at or above $95.33 on BRENT's dated read, or a BZG27 quote at or above $95.33 at the order time. A night 8 that is non-elevated under cloud is not a trigger; it waits for BRENT's verdict, and there is no entry meanwhile.
 - **What Aramco's January price list does:** Arab Light to Asia cut $1 to $8.00 under Oman/Dubai, every Asia and Europe grade cut (12/05, Reuters and Bloomberg relays, not read at Aramco). Weak evidence against a crude shortfall; it is not a statement of no effect, so it voids nothing.
 
@@ -94,6 +94,33 @@ A capped bet that the Ghawar outage turns out to cost Saudi crude, bought only o
 - **Sunday 18:00 ET:** BZG27's first quotes against $91.63 and the $95.33 void line (an electronic quote, not a settlement; fleet rule N5). Night 8 from BRENT. Any Aramco or ministry statement. Any on-record US attribution of the F-16 (FALCON: 20% to Iranian fire by 12/08), a US strike on Iran's coast (FALCON 15%, about 40% if the US blames Iran first), a Fujairah loading-halt statement (FALCON 25%), or a first sinking (FALCON 5%). Each of the Gulf ones lifts oil and most likely pushes the card out of its entry (no chase), not into it.
 - **Monday 09:30 ET:** USO against $138.58 at the order time; the broker debit against $3.00; USO implied vol against about 40%.
 - **Up:** an Aramco or ministry crude figure, or a gas force majeure (SABIC) with nights still elevated. **Down:** two clear-sky normal nights; an Aramco statement of no crude effect.
+
+## 10. Re-read after night 8 (TERRY 2026-12-05 22:1x EST from `date`; PROME catch-up 6b63fab7; no term changed)
+**Verdict: the card STANDS AS WRITTEN — no strike, cap, window, void or exit moved. Trigger state: T1 MET. TERRY's recommendation changes: lean REJECT** (weak lean; approving is a reasonable choice if Will wants the ticket).
+
+| Condition (§2, §4) | State | Basis and date |
+|---|---|---|
+| Night 7 ELEVATED | MET | BRENT night-7 note, 12/05 11:28 ET (1,424.3 MW, 25.4×) |
+| Night 8 ELEVATED | **MET** | BRENT `80313419fd`, 21:38 EST 12/05: 1,926.3 MW whole field (34.4×), Uthmaniyah 762.4 MW (63.3×); eighth unbroken night, the longest run in the 2012–2026 archive |
+| Tape: BZG27 under $95.33 | MET on the last print | $91.63, Fri 12/04 vendor last (`fetch.py` 22:15 EST 12/05, stale flag; **not a settlement**; the tool cannot name the contract, BRENT names it BZG27). No session since; futures reopen Sun 12/06 18:00 ET |
+| Void: clear-sky non-elevated night 8 | NOT MET (night 8 elevated) | BRENT |
+| Void: episode ended | NOT MET; **cannot happen before the night-10 count, check-by Tue 12/08 07:00 ET** (nights 9 and 10 both non-elevated needed; night 9 forecast 49–100% cloud, so a low night 9 is likely "no reading") | BRENT |
+| Void: Aramco or ministry no-crude-effect statement | NOT MET (none found; Aramco newsroom and ministry not reached 12/06 02:35Z, one try each) | BRENT |
+| Execution block (red or unchanged USO at the order; broker debit ≤ $3.00; Will's approval and X1 choice) | **OPEN, first possible session Mon 12/07 09:30 ET.** USO $138.58 [12/04 close, vendor]; Friday's closing screen $3.04 mid / $3.29 outer, already over the cap | §3; `fetch.py` 22:15 EST 12/05 |
+
+**What arrived since 11:5x EST and what it does:**
+- **HAWK** (`3ec70ff8d4`, 22:12 EST): eight nights of flaring at the gas-processing end of the field, with Abqaiq and Khurais (the crude hubs hit in 2019) cold, fits wells still producing and gas plants unable to take the gas (INFERRED). First effect: Saudi gas and gas liquids, not crude exports. HAWK's unscored odds: decay with no stated crude volume about 65%; a gas-side disclosure only about 25%; **a stated crude cut about 10%**. My locked CAL-0016 stays 0.15 (locked, not re-graded); my unscored view now sits about 0.10 to 0.12. **This is the card's own mechanism read down by the desk that reads the episode.**
+- **BRENT night 8:** the heat rose again, which strengthens the gas-side outage. It adds little about crude: heat is not barrels, BG-02 still NOT MET, no statement of a loss.
+- **ORACLE** (22:07 ET): no market lists Saudi production or Ghawar on either venue; no priced check on this card's event exists. The venues price a US strike on Iranian land at about 58% by 12/15 (thin books, weekend). That is the Gulf route: it lifts oil, which pushes this card out of its entry (no chase) or voids it at $95.33.
+- **FALCON card 006** (21:44 EST): nothing changes. Mehr withdrew its shoot-down report (Iran's account: friendly fire); four UKMTO hull reports, none sunk; the IRGC's five-burned-tankers statement is a third list, not a claim of responsibility. Access cost, not a measured barrel loss. WALTER `SIG-W-20261205-006`: no new hit, no supply loss.
+
+**Expected-value caveat, re-read: it reads WORSE, not the same.** At 11:5x it read "about zero expected value at the market's price; the case is the shape". The market's own odds are unchanged (no session since): USO at or above $148 on 1/15 about 0.29, at or above $160 about 0.14. The card's edge was the claim that the crude-cut tail is under-priced. With the episode reader at about 10% and my view at 0.10 to 0.12, that tail now looks priced about right or slightly rich: **expected value about zero to slightly negative.** The shape is unchanged (risk $301.30 to make up to $1,198.70, about 4 to 1), and it adds to a crude-upside view Will's 30 USO shares already carry (mirror 12/02).
+
+**Why the trigger firing is weak evidence:** the trigger counts nights of heat. Eight nights make the gas outage more certain; they make a crude loss only slightly more likely, because the heat sits where the gas is processed, not where crude is.
+
+**What would move the lean back to approve (any one, before the order):** heat at Abqaiq or Khurais (BRENT); an Aramco or ministry volume figure; lower Ras Tanura or Ju'aymah December loadings in relays; Brent February front spreads past BRENT's markers (M1 minus M3 past +4.61; Brent minus WTI February past $10, 9.49 at the 12/04 close) with Brent still under $95.33.
+
+**Most likely path even if approved:** Monday is likely green for oil after the weekend Gulf news, so no entry Monday; any entry waits for a red or unchanged session at a debit at or under $3.00 through the 12/18 close. CAL-0016 grades the idea at 12/18 whatever Will decides, so declining costs the calibration record nothing.
 
 ## 9. Decision
 - [ ] APPROVE NOT-FIRED: ×1, debit ≤ $3.00, max loss $301.30, on T1 and the execution block by the 12/18 close, with Will's X1 choice on this card

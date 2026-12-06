@@ -111,3 +111,16 @@ Script-read (not session-read): `boot.py` prints the STATUS head, SETUPS open ro
 - QQQ not carded (Will's ask needed; over $500 now).
 - RISK_RULES re-measure is due Thu 12/03, not done tonight.
 - Combo reviews due 12/04, not done tonight.
+
+## Addendum 2026-12-05 22:2x EST (TERRY, PROME catch-up 6b63fab7; CATO RC05-2, DOCKET L1466): two labels on §5; the NO CARD stands
+
+The 12/02 text above stays as written. Two corrections to what it relied on, from SAM's correction packet (`inbox/processed/2026-12-05_from-SAM_yen-note-pre-pricing-correction.md`, 21:43 EST) and PROME's packet on CATO RC05-2 (`inbox/processed/2026-12-05_from-PROME_cato-rc05-2-yen-note-65pct-label.md`):
+
+1. **The 65% on the "Dovish hold" row is SAM's unscored conditional estimate, one precedent, not a measured frequency.** §5 wrote "an MOF operation follows a hold about 65% of the time within two weeks". Read it as: SAM's prospective judgement that Japan's Ministry of Finance operates within two weeks IF the Bank of Japan holds on 12/18, conditioned on a hold (itself about 15%), with April 2026 (hold 4/28, operation 4/30) as the single precedent (SAM `INTERVENTION_PLAYBOOK_2026.md` line 45). Figure, horizon and falsifiers unchanged.
+2. **Pre-pricing evidence covers two of the three rate rises, not three.** SAM's 12/02 packet said each of the three Bank of Japan rises was about 98–99% priced as recorded then. June 2026 (about 99%) and September 2026 (98%) are recorded; December 2025's pricing is not established in SAM's work. The measured path is unchanged: all three rises were followed by a weaker yen at 5, 10 and 20 sessions (+0.6% to +1.7%). Pre-pricing plus the wider US–Japan two-year gap is SAM's explanation of three cases, not an established cause.
+
+**Does either change the NO CARD? No, on every row.**
+- **Dovish hold:** the NO CARD rests first on a 15% branch paying at most about 1.7× before an exit cost of about 60% on a put with no two-sided market (12/18 57P 0.25 / 0.60, 82% wide; 56P no bid). The 65% was a second reason (an operation reversing the move). Lower it to any figure and the branch still loses money at those quotes. SAM's 12/05 packet (`2026-12-05_from-SAM_yen-through-1204-close.md`) adds that speculators cut their yen long by about a third in the week to 12/01 (CFTC net +90,615 from +139,718), so a dovish-hold liquidation leg is weaker than written: that cuts further against this row.
+- **Post-hike drift:** the NO CARD rests on the payoff zone (USD/JPY about 162–163) being the intervention zone, not on pre-pricing. The narrowed pre-pricing claim weakens only SAM's "why", not the observed drift. Specs are still net long yen (+90,615), so the "all three saw specs short" contrast still holds.
+- **MOF operation:** SAM re-marks an operation before 12/18 at about 15% (was 10%); the 12/18 58C and 59C had no bid at the 12/02 check. About 15% × at most about $0.5 against an ask with nothing to sell into is still no card. Not re-priced tonight (markets closed); a re-price would come only if a two-sided market appears.
+- Will's standing yen trigger ("a completed close above 160 WITH an MOF operation"): first half met (USD/JPY closed above 160 on 12/01 to 12/04, 160.706 on 12/04, SAM's hourly bars), second half NOT met (no operation or rate check reported; the US Treasury readout of the 12/03 call endorses nothing).
