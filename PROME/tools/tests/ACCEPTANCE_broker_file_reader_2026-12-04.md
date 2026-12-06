@@ -149,3 +149,14 @@ State at this writing: conditions only; nothing edited yet. The tool still refus
 - Nothing blocking by the reader's classification. PROME does not lift the hold on that alone: three minors touch what is written to a public repository. M1 the Type cell's words are written as given (letters only, up to 24); M2 the Account Number cell's shape is unchecked, so its last four characters are written whatever they are; M3 condition C8 (two accounts, same last four, stop) is enforced in the positions file only, so the activity file can merge two accounts.
 - STILL UNRESOLVED: M1 to M9. No fix has been made: a fix after the final read would be unreviewed, and no further read is authorized. The tool still refuses to run outside its suite.
 - Declared limit, confirmed by the reader: a number the reader was never told about can be carried by any written number cell; no check stops it.
+
+## Repair 4 (WQ-855 A, Will 2026-12-06 00:06 ET, verbatim "ok go.  855 A"): conditions, written 2026-12-06 00:07 ET (`date`) BEFORE the edit
+One fix for read 4's findings, then ONE read limited to this fix's diff and time-boxed. The tool stays WITHHELD until that read returns clean; a blocking finding there retires it.
+- **D1 (M1)** The Type cell is blank, Cash or Margin (any letter case), written in that fixed spelling; anything else stops the run and its words are not printed.
+- **D2 (M2)** An account-number cell, in either file, is up to three ASCII letters followed by 4 to 12 ASCII digits and nothing else; anything else stops the run and the cell is not printed. So a written last four is always four digits.
+- **D3 (M3)** Two different account numbers that share a last four stop the run wherever they sit: both in the positions file, both in the activity file, or one in each.
+- **D4 (M4)** More than one "Date downloaded" line stops the run.
+- **D5 (M5, M6)** The clock is ASCII digits only; with a.m. or p.m. the hour is 1 to 12; without, 0 to 23.
+- **D6** Nothing else changes: every repair-3 test still passes unedited except where it used an input D1 to D5 now refuse, and the real-file arithmetic is untouched.
+- **Neighbours considered:** ordinary (the suite's ordinary file still renders the same totals) · overlap (an activity account also in the positions file with the same number is not a clash) · wrong owner: N/A, one writer · missing information (a blank activity account cell still reads "not given") · concurrent activity: N/A, the tool is single-process and refuses to run.
+- **Left as declared limits, not fixed:** M7 false stops on percentages above 9999.99% and on option underlyings with a dot; M8 unused cells are not shape-checked (nothing from them is written); M9 28-digit rounding on absurd inputs; and a number the reader was never told about can be carried by any written number cell.
