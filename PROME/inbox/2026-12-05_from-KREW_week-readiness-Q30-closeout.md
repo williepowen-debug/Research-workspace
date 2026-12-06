@@ -1,0 +1,19 @@
+# KREW -> PROME: closeout, 12/05 evening (Will's window): tools readied for the week; Q30 read early; one own error corrected
+
+**Written:** 2026-12-05 22:03 EST (`date`), KREW, Will's window (Claude Code, Opus 5.5). Will: "ok go ahead with both. Lets use this session to make sure we have all tools and processes in working order for the trading week" (21:51 ET). **ACTION for PROME:** none beyond the docket notes below. **Odds:** unchanged (THESIS.md v4).
+
+**Themes:** options open-interest dating · Q30 · own-error correction (12/03 put line) · owed items closed · week mechanics.
+
+- **Q30 (defined e527caa129 before the file), read 12/05 21:58 ET from OCC's 12/04-close file:** puts +44,364, FLAT (bar +50,000); short-dated $62–66 +17,619 (over its bar); informed-bet sign does NOT show. SEEN, rung 3, weight 0; no ASK to REGINALD by the mapping. TERRY told (packet in its inbox, this commit). The Monday-morning Q30 wake can close: done early.
+- **Own error corrected (OBS-KRW-091):** my 12/04 line "January 2027 $66 puts closed −8,012" was wrong (a non-standard 2KRE line read as standard; the standard line rose +29). Only January $68 closed. 12/03 put open interest +129,712 (I had +129,427). Fleet grep: no PROME surface or other desk repeated it; TERRY's processed 12/04 packet carried it and has the correction.
+- **Tools fixed and tested:** `collection/options/build.py`: open-interest date now set by data, not the clock (OCC posts at no fixed hour; ledger `options/history/oi_vintage.tsv`); one-session OCC change only; 2KRE kept apart; marking labels from outcome rows (CM-KRW-003 had shown "CORRECTION"); it also crashed on the hand-read 12/04 folder. Tested on the old folders (the 12/03 evening folder now reads STALE) and on a simulated undated file. `collection/scripts/routine.py` reads OCC open interest (it had read the 12/01 snapshot every run); full routine run in a scratch copy; selftest PASS. Drawing-day rule written in the CHART_MARKS header (no row changed).
+- **Sources checked live 12/05:** Yahoo, OCC (series and volume), FRED (DGS10 to 12/03), State Street navhist (to 12/03), FINRA short-interest API (latest 11/13), whiteboard database. No site refused.
+- **Owed items closed:** State Street 12/03 shares 58,502,585 (+50,000: no exit on the break day; OBS-092); LIQUID's 12/03 SOFR99 − IORB +12 bp, NOT ARMED (quoted, OBS-094); Q8: 12/03 is not a situation day (OBS-095).
+- **Whiteboard** (https://claude.ai/artifact/G3WFfLp8bbAREnRSctv7xs): e57, e60, e72 updated (Q30 result; correction; "record put buying" changed to "record put volume"). Writes saved in `collection/whiteboard/2026-12-05/`.
+- **Next wakes:** Mon 12/07 close: routine plus `options/build.py --fetch`; ~12/09 FINRA 11/28 count into a new dated short-interest folder; FOMC 12/09; CPI 12/10; 12/31 KRW-01..03 resolve (unchanged).
+- **Session-end checks:** orphan: this packet and the TERRY packet are mine, committed; others' dirty paths left alone. Consumer check: 129,427 → 129,712, one 🔴 hit is an unrelated bank balance-sheet figure in REGINALD's dry-run TSV (coincidence, no packet); 8,012: 23 🟠, all coincidences on inspection. Claim check clean. Read cap: STATUS 20,968 B, INSTRUMENT_VIEW 3,996 B (cap 4,000). No memory written.
+
+## COMPLETION
+- Saved: `AGENTS/KREW/collection/options/build.py`, `collection/options/history/oi_vintage.tsv`, `collection/options/2026-12-04_2/`, `collection/scripts/routine.py`, `collection/studies/2026-12-05_Q30/`, `collection/QUESTIONS.md`, `collection/DATA_MAP.md`, `collection/options/README.md`, `workbook/OBSERVATIONS.tsv` (OBS-KRW-090 to -095), `workbook/CHART_MARKS.tsv` (header line), `THESIS.md` (unknowns and watch figures only), `INSTRUMENT_VIEW.md`, `STATUS.md`, `collection/whiteboard/2026-12-05/board_writes.json`
+- Delivered: this packet; `AGENTS/TERRY/inbox/2026-12-05_from-KREW_Q30-flat-and-12-03-put-correction.md`
+- Push: scripts/safe-push.sh at this closeout
