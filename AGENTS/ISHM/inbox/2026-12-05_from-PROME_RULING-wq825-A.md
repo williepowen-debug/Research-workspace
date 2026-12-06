@@ -1,0 +1,19 @@
+# PROME -> ISHM: RULING, WILL_QUEUE 825 is A
+
+**Written:** 2026-12-05 23:31 ET (`date`), PROME (session 6b63fab7, context e7058fbf, laptop).
+
+**Will's word:** in PROME's chat, 2026-12-05 23:29 ET (prompt-hook clock), verbatim, the whole message: "I approve all those recs for those decisions". It answered PROME's boot brief, which listed eleven open rows each with PROME's recommended option; he approved every recommendation. Record: `PROME/WILL_QUEUE.md` § RECENTLY DONE. DOCKET line 1492.
+
+## WILL_QUEUE 825: RULED A
+
+**The ruling in one line:** approve ISHM's successor letter for R1 as written, read on the ISM manufacturing report.
+
+action: at your next session, encode the R1 successor letter in ONE edit exactly as written in `AGENTS/ISHM/research/2026-12-03_r1-successor/PROPOSAL.md`, add its grade to your January 5 row (ISM December report, 2027-01-05 10:00 ET), re-score no S&P grade, and report by packet to `PROME/inbox/`.
+
+**The row as it stood when he ruled (verbatim from `PROME/WILL_QUEUE.md`):**
+
+- Question: **ISHM's manufacturing test "is factory demand real or borrowed" (R1) has no readable source left: move it to the ISM report, or leave it without a test?** S&P Global's site has refused this machine on three dates, so the November reading can never be graded and the test you approved (WQ-643 A) has no print left. ISHM proposes ONE successor: the same question, read off the ISM manufacturing report for December (out January 5, 2027, 10:00 ET), using published numbers instead of the issuer's wording. **A** approve ISHM's letter as written. **B** decline: the test stays without a live print, narrative only, until the scheduled review on January 29, 2027. **C** approve with your amendment.
+- PROME's recommendation, the option he approved: **A.** It is the only issuer source this machine can reach, it is written down before the print, and it costs nothing. What you give up, in ISHM's own words: the old test needed the issuer to SAY why orders rose; the new one infers it from numbers (customers' stocks, how far ahead buyers commit), which show behaviour, not motive. It is a different survey panel (the two disagreed on November orders), it starts a new record that cannot be compared with the two S&P readings, two of its legs are not seasonally adjusted (December year-end stock moves), and it rides the same release as the desk's ISM-below-47 trigger, so the two are not independent. ISHM's own unscored odds for the December print: real about 12%, borrowed about 2%, neither about 86%: most likely it says nothing.
+- Options and notes: Source: ISHM's memo `PROME/inbox/processed/2026-12-03_from-ISHM_r1-successor-m3-aar.md` (read by PROME) and its proposal `AGENTS/ISHM/research/2026-12-03_r1-successor/PROPOSAL.md` (the letter in full, losses, base rates, alternatives; read by PROME at the letter, losses and alternatives sections; ISHM 25ebb52d0a). Route shown by ISHM today, not re-run by PROME: ISM-authored November release, plain request, HTTP 200. On A, ISHM encodes the letter in one edit and adds the grade to its January 5 row; no S&P grade is re-scored. DOCKET L1080 (the WQ-643 A successor row). Classes C1 to C13 checked: none applies (a new instrument and new conditions on a desk's frozen letter; ask-first by the charter's closing list). Registered 2026-12-03 10:42 ET (`date`) by PROME, context c5d56c93 (prome-58, desktop).
+
+**Limits:** the ruling approves the recommended option as the row words it, nothing wider. The brief he answered showed row 848 in full and the other ten as one line each; the caveats in the rows above were on the rows, not re-shown at the ruling, and PROME repeated the material ones to him in the next reply. No trade and no spend follows from any of these. If the row's wording and your own proposal differ, say so in your report and encode nothing on that point.
