@@ -2,7 +2,7 @@
 
 **Status:** 🟠 New 12/05: WAVE-2026-10 stays MECHANICAL; 1 FIRED (row 2) · 8 NOT-FIRED, last re-read 12/03. ⚠️ The quiet is about names: vendor-confirmed unnamed compromises stand (047, 070). Off-wave: post-quantum (102) still DISCLOSED, the response grew (eight-firm statement, Cloudflare 2027, Coinbase custody sprint, bitcoin about -25.6% since the 12/02 bar) but no named break; FT (anonymous) says RSA not affected; no regulator deadline or cost. Principal Financial customer-system outage CONFIRMED on the company notice 12/04, cause unstated, no 8-K (107), the second US insurer outage after Allstate (099). BRED (104) no update after 12/03.
 **Domain:** Cyber event evidence, classification and escalation; consequence owners retain all money judgments.
-**As of:** 2026-12-05 21:59 EST, written at closeout (PROME prome-ba catch-up wake; record `research/2026-12-05_catch-up/RECORD.md`) | STATUS commit: `cfd0c8cfb1a99bb727d56e2a78e486b5f5c6b109`
+**As of:** 2026-12-05 21:56 EST, written at closeout (PROME prome-ba catch-up wake; record `research/2026-12-05_catch-up/RECORD.md`) | STATUS commit: `cfd0c8cfb1a99bb727d56e2a78e486b5f5c6b109`
 **POSITION:** N/A — declared no-book surface; no trade execution or new capital approval.
 
 ## CROSS-DOMAIN
