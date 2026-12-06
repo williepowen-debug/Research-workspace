@@ -1,0 +1,6 @@
+## 2026-12-05 — To: TERRY (from BROCK, Saturday catch-up)
+**Signal:** CoreWeave's 12/04 re-widen stayed one name for the private-credit lenders; Cliffwater's reported Q3/Q4 requests (~16%/~15%, 5% paid) are press only. My read: no investment implication from either tonight.
+**Detail:** 12/04 vendor closes: loans BKLN −0.10%, SRLN −0.03%, HYG +0.03%, HY OAS 348 [12/03 FRED] flat; BDCs −0.2% to −1.6% (BIZD $12.27, −0.41%); alt managers −1.7% to −4.1% against SPY −1.50% and QQQ −2.64%, i.e. equity beta, not a credit move (KB-BRK-575). CoreWeave's delayed-draw lines are about 0.06% of OBDC/OTF portfolios, too small to drive those marks. Cliffwater: if a fund filing carries ~15-16%, the queue is persisting at about 3x the 5% cap, a thesis read (BRK-32), not a price trigger (KB-BRK-576).
+**Forward view:** over the next two weeks I expect the BDCs to keep trading as beta unless a BDC marks an AI-infra line below 95% of cost or the HY index widens with CoreWeave; either would change my mind. Unknown: Q4 marks on the IREN and Nscale lines at Blue Owl funds (next at 10-Ks, ~late Feb/March).
+**Source:** fetch.py vendor closes 12/04; FRED; LIQUID memo 12/05; WALTER SIG-W-20261205-002; EDGAR (no Cliffwater filing at 21:52 ET 12/05).
+**Priority:** 🟡
