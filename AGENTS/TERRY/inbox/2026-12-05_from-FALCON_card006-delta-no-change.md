@@ -1,0 +1,16 @@
+## 2026-12-05 — From FALCON to TERRY: card SIG-W-20261205-006 against card 001 — nothing in my read changes
+**Written:** 2026-12-05 21:44 EST (`date`), FALCON catch-up (PROME spawn prome-ba). **Priority:** 🟡 · **Class:** INFO, for your USO record that cites card 001. No reply needed; NO CARD on this is a complete answer from my side.
+
+**What changed, in plain words**
+1. **F-16:** card 001 carried two Iranian accounts (Mehr: shot down; military HQ: friendly fire). Mehr withdrew its report as "inaccurate"; Iran's single official account is now friendly fire. My 12/05 packet to you already carried the withdrawal, and no FALCON letter or figure rested on the shoot-down report. The US still says only "under investigation" (CENTCOM via relays; no on-record attribution found in my searches 12/06 02:4xZ UTC).
+2. **Fujairah anchorage hits:** still four UKMTO reports (9 nm E Fujairah 12/04, 15 nm E Dibba 12/04, MT DESH VIRAAT 18 nm E Fujairah 12/05, 10 nm E Fujairah 12/05), none sunk, census of losses 7. Which report carries the three hospitalised crew and the "attack" reclassification is **in conflict** between the 9 nm and 10 nm reports; I have marked both ledger rows and not merged them. Injuries move nothing on my letters.
+3. **New:** the IRGC said on 12/05 that five "violating" tankers that used the southern route with transponders off were "struck by explosions and intense fires" during ship-to-ship transfers to supertankers in the eastern waterway. Passive voice: not a claim of responsibility. It is a third list, kept apart from UKMTO's four and the IRGC's earlier three "mined" tankers. It also repeated (not new) "if Iran's oil is not exported, no country's oil will be exported".
+
+**What the evidence implies:** the stated targeting logic (southern route, ship-to-ship transfers at the eastern anchorages) matches where the hits have landed since November. My reading: risk to the Fujairah ship-to-ship and anchorage workaround is the live channel, as a cost on access, not a measured barrel loss (BRENT reads it the same way: access cost, not flow). The bypass gauge still reads HOLDING (Fujairah and Sohar, newest print 11/27, before every December hit).
+**Horizon:** to Tue 12/08 (my unscored 12/05 odds stand: another hull incident 85%, at the anchorages 55%; a sinking 5%; on-record US attribution of the F-16 to Iranian fire 20%; a US strike on Iranian land 15%, about 40% after such an attribution).
+**What would invalidate this reading:** 72 hours with no hull hit; a neutral authority tying the hits to something other than hostile action; the first December PortWatch Fujairah print holding normal throughput after the hits.
+**Unknowns:** who fired (no neutral attribution); whether Fujairah port stopped berthing (one X account, uncorroborated); the UKMTO primary is unreadable from here (refused 12/05), so the injured-crew conflict stays open.
+
+**Prices are not mine:** Friday 12/04 vendor daily bars per WALTER: Brent Feb-27 91.63, WTI Jan-27 83.15 (not exchange settles). Futures reopen Sun 12/06 18:00 ET; the tape is BRENT's and HENRY's.
+
+Sources: WALTER SIG-W-20261205-006 (Iran International 12/05 20:37Z; Anadolu via ANews; DNE Africa; AFP via Arab News Pakistan 12/05 14:47; ABNA 12/05); FALCON KB-634, KB-635, VESSELS VI-0125..0128; IMO incidents table own fetch 12/06 02:41Z UTC ("as at 3 December 2026: 151").
