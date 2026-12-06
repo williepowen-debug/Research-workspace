@@ -2,6 +2,8 @@
 
 **Written:** 2026-12-02 19:05 EST (`date`), SAM, on PROME's 19:03 ET message (Will approved a TERRY BOJ-hold card ask at 18:32 ET). Research only, $0. n = 3 rate rises (12/19/2025, 6/16/2026, 9/18/2026) plus the 4/28 hold.
 
+**⚠️ CORRECTION 2026-12-05 (`date` 21:42 EST), SAM, on CATO's finding RC05-2 relayed by PROME (`inbox/processed/2026-12-05_from-PROME_cato-rc05-2-yen-note-pre-pricing-coverage.md`).** The note claimed pre-pricing for all three rises; its own table records it for two. Corrected in place at § Why item 1 and § The yes/no; original wording, verbatim, for the record: item 1 read *"Each rise was fully priced, so the decision itself carried no news (June ~99%, September 98% as recorded then; …)"* and the yes/no read *"… with the rise near-fully priced beforehand (98–99% as recorded) …"*. **What stands, unchanged:** all three sampled rises were followed by a weaker yen at 5, 10 and 20 sessions (the measured table); the 12/18 view, its falsifiers (a 50bp move or guidance that pulls the next rise forward; US two-year yields falling, FOMC 12/9) and its horizon. **What is narrowed:** two of the three have recorded near-full pre-pricing; the December 2025 case's pricing is not established in this work (no dated source in SAM's files; none fetched, per the ask). **What it is:** pre-pricing and the wider US–Japan rate gap are SAM's explanation of three cases, ranked by evidence below, not an established single cause.
+
 **Bases.** USD/JPY = SAM's WQ-162 completed London-labelled sessions (`workbook/USDJPY.tsv`; decisions land late Tokyo morning, inside the same-labelled session). JGB yields = MOF `jgbcme.csv` Tokyo close (`workbook/JGB_YIELDS.tsv`). US yields, fed funds, 10Y TIPS = FRED DGS2, DGS10, DFF, DFII10 (pulled 12/2 by 19:05 ET; US close, so the hike-day US print comes after the decision). Japan CPI = `workbook/CPI.tsv` (national core). Day-before = last session before the decision.
 
 ## The three rate rises
@@ -38,7 +40,7 @@
 
 ## Why (SAM's reading, ranked by evidence)
 
-1. **Each rise was fully priced, so the decision itself carried no news** (June ~99%, September 98% as recorded then; Totan's December figure is 95, an incremental 25bp equivalent, not a probability, and venues are 95–96 per ORACLE 11/30). Measured: decision-day moves of +0.05% to +0.59%, none yen-positive.
+1. **Pre-pricing (corrected 2026-12-05, CATO RC05-2):** two of the three rises had recorded near-full pricing beforehand (June ~99%, September 98% as recorded then); the December 2025 case's pricing is not established in this work. Where it was priced, the decision itself carried little news. Totan's December 2026 figure is 95, an incremental 25bp equivalent, not a probability, and venues are 95–96 per ORACLE 11/30. Measured: decision-day moves of +0.05% to +0.59%, none yen-positive (all three cases).
 2. **US rates rose faster.** Japan's 2Y rose 73bp; the US 2Y rose 125bp. The gap the carry trade earns widened by 52bp over a year in which Japan raised rates twice. Measured.
 3. **Japan's policy rate stays below inflation.** −0.95 now, after two rises. Holding yen still loses to Japanese prices. Measured (crude: core CPI, not expectations).
 4. **The rises came with dovish signals.** Both 2026 rises drew dissents for a hold, and June's guidance was "not imminent" (ING via TIMELINE). The market reads a slow path, not a tightening cycle. Reported.
@@ -48,7 +50,7 @@ Notably, **speculators are record LONG the yen (+139,718, CFTC 11/24) and it fel
 
 ## The yes/no (PROME's sentence)
 
-**No: a 12/18 rise should not be expected to strengthen the yen beyond the day, because all three rises since December 2025 were followed by a weaker yen at 5, 10 and 20 sessions (+0.6% to +1.7%) with the rise near-fully priced beforehand (98–99% as recorded), as December is now (Totan 95 incremental equivalent; venues 95–96 per ORACLE 11/30); that would be wrong if the BOJ adds news beyond the 25bp (a 50bp move, or guidance that pulls the next rise forward: Totan's March figure is 57 and January's 8, incremental equivalents), or if US two-year yields fall at the same time (FOMC 12/9).**
+**No: a 12/18 rise should not be expected to strengthen the yen beyond the day, because all three rises since December 2025 were followed by a weaker yen at 5, 10 and 20 sessions (+0.6% to +1.7%) with two of the three near-fully priced beforehand as recorded (June ~99%, September 98%; December 2025 not established in this work), as December is now (Totan 95 incremental equivalent; venues 95–96 per ORACLE 11/30); that would be wrong if the BOJ adds news beyond the 25bp (a 50bp move, or guidance that pulls the next rise forward: Totan's March figure is 57 and January's 8, incremental equivalents), or if US two-year yields fall at the same time (FOMC 12/9).**
 
 ## For the hold case (TERRY's card)
 
