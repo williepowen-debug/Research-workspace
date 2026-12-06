@@ -9,3 +9,4 @@ receipt_date	correction_id	action	note
 2026-11-27T18:08Z	COR-20261127-01	NO-OP	scope=20261116-005 item 1 (SoftBank junk bonds) is on no MIDAS surface. MIDAS cited item 4 only (KB-282); 
 2026-11-29T18:34Z	COR-20261127-03	NO-OP	scope=MIDAS used only item 5 (gold and silver title) of SIG-W-20261127-002 and nothing from 20261126-006 item 2. The corrected Russia jet-fuel and Estonia items carry no MIDAS figure, score or row; 
 2026-11-30T03:43Z	COR-20261130-03	NO-OP	scope=Starlink item 6 of SIG-W-20261130-010 is FALCON and HAWK domain, MIDAS cited no Starlink claim, card 010 gold item 1 unaffected; 
+2026-12-06T03:04Z	COR-20261205-06	NO-OP	scope=MIDAS carried neither corrected point (the Mehr shoot-down account, or which UKMTO report has the injured crew) into any surface. KB-317 summarizes card 001 neutrally (cause under investigation) and is unaffected; 

@@ -1,0 +1,1 @@
+2026 five-session windows: 226 share that would fail: 0.088 -> met share 0.912
