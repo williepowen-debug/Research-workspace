@@ -1,5 +1,5 @@
 # CARL SCRATCH
-**Last session:** 2026-12-05 23:40–23:5x ET (`date`); Claude Code, Opus 5.5 (claude-opus-5-5), label carl-e705, spawned by PROME (session 6b63fab7, context e7058fbf, laptop) for the ruling encode (brief `PROME/reports/2026-12-05_rulings-encode/BRIEF.md`). Git: commit by exact path; no pull, no push (PROME pushes).
+**Last session:** 2026-12-05 23:40–23:46 ET (`date`); Claude Code, Opus 5.5 (claude-opus-5-5), label carl-e705, spawned by PROME (session 6b63fab7, context e7058fbf, laptop) for the ruling encode (brief `PROME/reports/2026-12-05_rulings-encode/BRIEF.md`). Git: commit by exact path; no pull, no push (PROME pushes).
 **Type:** bounded ruling encode: four instruction files to eof, WQ-852 A encoded (THESIS v2.6.8), V5 count read on FRED, inbox 2 → 0, closeout. Prior session 21:42–21:53 ET (Saturday catch-up), items 1–8 below.
 
 **PRIORITY-1:** **Tue 12/08 wake (D:L1275): G.19 October (Mon 12/07 15:00), the Section 122 Federal Circuit residual, and the PHAN bounded read owed by 12/10 (COCKROACH.tsv and REGULATORY.tsv sweep plus the REGINALD fintech note).**
@@ -75,5 +75,8 @@
 - CRL-29 next grade waits for RED's window ruling (docket 2027-01-27).
 - Never contact gasprices.aaa.com again (stop for good, WQ-847 B).
 
-## CLOSEOUT RECEIPT (2026-12-05)
+## CLOSEOUT RECEIPT (2026-12-05 23:46 ET, ruling-encode session)
+consistency_check 0 hard 6 soft; read_cap STATUS 23,441 B 72% (70–75% band, under the 75% trigger; last rotation was the 21:4x session); claim_check clean (5 files); roadmap_index --check clean (not edited); board_gap --closeout: "BOARD scan run, 14 new since SIG-W-20261204-007, 1092 logged" (none action:[CARL]); corrections 0 unreceipted; brief_pin_check OK-PINNED 83e26d6b5b; consumer_check v2.6.7 -> v2.6.8: 8 dated citations elsewhere, score unchanged, no packet. Retirement sweep, TEAM, ROADMAP, MEMORY: no change this session. Push: not run (PROME pushes).
+
+**Prior receipt (21:53 ET session):**
 board_gap --closeout: "BOARD scan run, 13 new since SIG-W-20261204-007, 1092 logged"; consistency_check 0 hard 6 soft; read_cap STATUS 70% (22,782 B, under the 22,785 B stop); claim_check clean; roadmap_index --check clean; brief_pin_check OK; corrections check 0 unreceipted. Push: not run (PROME pushes, brief).
