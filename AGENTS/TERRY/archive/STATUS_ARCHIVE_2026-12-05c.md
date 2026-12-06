@@ -1,0 +1,10 @@
+# TERRY STATUS ARCHIVE — 2026-12-05c (FROZEN — not maintained; STATUS.md is canonical, do not cite rows as current)
+
+Rotated 2026-12-05 23:4x EST (PROME ruling-encode, TERRY terry-e705) from `STATUS.md` pre-rotation lines 3–8: the 2026-12-05 22:2x EST CURRENT STATE block. Verbatim, contiguous, body only; crc32 `fe3d42ac`, 1,601 B (first line through last, no trailing newline). Legs restated in the 23:4x block: the USO card (now CLOSED, DECLINED by Will, WQ-848 B), CRWV, the yen addendum, the drain, the carried CAL rows and unknowns.
+
+> ## ★ CURRENT STATE — 2026-12-05 22:2x EST (PROME Saturday catch-up 6b63fab7, desktop; D:L1446, L1282, L1458, L1466) · Claude Code, Claude Opus 5.5. **NO ORDER. $0.** Memo `PROME/inbox/2026-12-05_from-TERRY_catch-up.md`.
+> - **USO card IDEA-USO-GHAWAR-DEC05: TRIGGER MET, NOT approved; terms unchanged; TERRY lean REJECT (card §10).** Night 8 ELEVATED (1,926.3 MW, BRENT `80313419fd`); BZG27 $91.63 [12/04 vendor last, not a settlement] under $95.33. HAWK: gas-side outage, crude likely flowing, stated cut about 10%; EV about zero to slightly negative. CAL-0017 graded 1. First order session Mon 12/07, only red or unchanged USO and debit ≤ $3.00; void at BZG27 ≥ $95.33; episode cannot end before Tue 12/08 07:00 ET.
+> - **CRWV ×1 APPROVED NOT-FIRED (card §8n):** 12/04 NOT FIRED on leg (a) ($47.94, red); leg (b) 1,211 clean MET, PROVISIONAL. A green close ≥ $48.00 Mon 12/07 completes T1 on the 12/04 print, but WQ-831 C blocks any order without a loan pricing source (none at EDGAR 12/05). Lapse 12/11 close.
+> - **Yen note addendum done (D:L1466):** 65% labelled SAM's estimate, n=1; pre-pricing two of three; NO CARD unchanged.
+> - **Drain 12/05 night:** 33 packets + SIG-W-20261205-006, all logged; no new candidate. Combos CREDIT-FOLLOWING, BEAR-PREMISE-EROSION (to 12/18) and AI-FINANCING (12/11) updated.
+> - **Carried:** CAL-0010 (12/11), CAL-0011/0012 (2/19), CAL-0014 (12/31), CAL-0015 (2/17), CAL-0016 (12/18). KRE puts card MGMT-KRE-PUTS-DEC03 is Will's. USO 145C/139C dispositions `[POSITION_STATE_UNKNOWN]`. `ledger_sweep.py` check E substring defect STILL UNRESOLVED.

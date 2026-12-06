@@ -3,7 +3,8 @@
 **Setup ID:** `IDEA-USO-GHAWAR-DEC05` (the card form of WORTH_A_LOOK row `LOOK-USO-GHAWAR-DEC04`; shape first written in `research/2026-12-04_ghawar/NOTE.md`, carried on D:L1446)
 **Thesis owner:** BRENT (the Ghawar count and the oil read: `AGENTS/BRENT/research/2026-12-05_ghawar-night7/NOTE.md`; packet `inbox/processed/2026-12-05_from-BRENT_ghawar-night7-trigger-half-met.md`). HAWK reads the episode. FALCON owns the Gulf ladder (packet `inbox/processed/2026-12-05_from-FALCON_fujairah-anchorage-f16-tradeability.md`). TERRY owns only the construction.
 **Thesis reference:** WALTER `BOARD/SIG-W-20261205-001` (IMMEDIATE); D:L1446.
-**Terry verdict:** CONDITIONAL — **TRIGGER MET, NOT approved** (re-read 2026-12-05 22:1x EST, §10). T1 met on BRENT's committed count (nights 7 and 8 both ELEVATED, BRENT `80313419fd`); terms unchanged; entry still needs Will's approval and the §4 execution block. **TERRY now leans against approving (§10):** the trigger measures heat, and the episode reader reads the outage as gas-side with crude still flowing.
+> **RULING 2026-12-05, recorded 23:4x EST (TERRY terry-e705, PROME packet `inbox/processed/2026-12-05_from-PROME_RULING-wq848-B.md`; D:L1479): DECLINED by Will (WQ-848 B, 2026-12-05 23:29 ET), verbatim, the whole message: "I approve all those recs for those decisions"; the recommendation he approved on row 848 was B, decline (verified at `PROME/WILL_QUEUE.md` § RECENTLY DONE, row 848). Never filled, $0, no order.** There is no order line on this card: the entry (§2, §4), the execution block and the management terms (§7) below are history and nothing in them is live. The idea stays on `WORTH_A_LOOK.md` as `LOOK-USO-GHAWAR-DEC04` with its odds locked (0.15 for a stated Saudi crude cut by 12/18, CAL-0016), graded on 2026-12-18 whatever happens. A revival of this card is Will's word, re-priced from scratch.
+**Terry verdict:** CLOSED — WQ-848 RULED B, DECLINED (Will 2026-12-05 23:29 ET); never filled, $0, no order (was: CONDITIONAL — **TRIGGER MET, NOT approved** (re-read 2026-12-05 22:1x EST, §10). T1 met on BRENT's committed count (nights 7 and 8 both ELEVATED, BRENT `80313419fd`); terms unchanged; entry still needs Will's approval and the §4 execution block. **TERRY now leans against approving (§10):** the trigger measures heat, and the episode reader reads the outage as gas-side with crude still flowing.)
 **Confidence in trade structure:** Medium-Low.
 **Data freshness:** ⚠️ Markets closed. Every mark is the Fri 12/04 close or a closing vendor quote, pulled 2026-12-05 11:45 EST (`fetch.py`, `chain_fetch.py --no-cache`). Option quotes are **screening marks, not fill prices** (durable finding 5b). **Re-price on the broker chain at the order** (root rule #4). Position truth: FORGE mirror 12/02 (intraday); later changes `[POSITION_STATE_UNKNOWN]`.
 
@@ -124,7 +125,7 @@ A capped bet that the Ghawar outage turns out to cost Saudi crude, bought only o
 
 ## 9. Decision
 - [ ] APPROVE NOT-FIRED: ×1, debit ≤ $3.00, max loss $301.30, on T1 and the execution block by the 12/18 close, with Will's X1 choice on this card
-- [ ] REJECT
+- [x] REJECT — DECLINED by Will, WQ-848 B, 2026-12-05 23:29 ET; no order (recorded 23:4x EST, header block above)
 - [ ] REWORK with changes: [what]
 
 **APPROVAL REQUIRED — Will must approve/reject before execution. Terry never executes.**

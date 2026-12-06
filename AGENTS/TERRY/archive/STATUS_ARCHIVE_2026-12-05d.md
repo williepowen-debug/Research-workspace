@@ -1,0 +1,17 @@
+# TERRY STATUS ARCHIVE — 2026-12-05d (FROZEN — not maintained; STATUS.md is canonical, do not cite rows as current)
+
+Rotated 2026-12-05 23:4x EST (PROME ruling-encode, TERRY terry-e705) from `STATUS.md` pre-rotation lines 57–69: nine pointer lines for rotations of 2026-09-19 to 2026-10-15 (the 2026-10-09/10-08 evening, 10-08 AM/10-07, 10-02, 10-01 ×4, 09-30 ×2, 09-25/26/28, 09-25 02:58/09-24 and 09-18 blocks). Verbatim, contiguous, body only; crc32 `343568c7`, 2,740 B (first line through last, no trailing newline). Forced by the read-cap rotate trigger (STATUS 24,416 B = 75.0% after this session's write; `read_cap_check.py --agent TERRY`). ⛔ No live state moved: every one of these rotations keeps its own row (archive file, lines, bytes, crc32) in the index table in `STATUS.md`; the pointers carried no gate, level, count or open obligation.
+
+> ## ⤵️ **2026-10-09 Fri + 2026-10-08 Thu evening blocks ROTATED 2026-10-15 → `archive/STATUS_ARCHIVE_2026-10-15.md`** (pre-rotation lines 23–48, crc32 `ab5f1433`, 8,446 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header; unverified carried owed items restated in the 2026-10-15 block.
+> ## ⤵️ **2026-10-08 Thu AM + 2026-10-07 Wed blocks ROTATED 2026-10-08 → `archive/STATUS_ARCHIVE_2026-10-08b.md`** (pre-rotation lines 32–68, crc32 `a82ed377`, 9,400 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
+> ## ⤵️ **2026-10-02 Fri block ROTATED 2026-10-08 → `archive/STATUS_ARCHIVE_2026-10-08.md`** (pre-rotation lines 32–42, crc32 `45c55dda`, 3,638 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
+
+> ## ⤵️ **2026-10-01 blocks (×4: 20:57 · 16:18 · 12:50 · 10:20 ET) ROTATED 2026-10-07 → `archive/STATUS_ARCHIVE_2026-10-07.md`** (pre-rotation lines 23–52, crc32 `c381f265`, 10,884 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
+
+> ## ⤵️ **2026-09-30 blocks (17:33 superseded grade + 08:04 session) ROTATED 2026-10-01 → `archive/STATUS_ARCHIVE_2026-10-01b.md`** (pre-rotation lines 29–51, crc32 `f75ddaf6`, 5,297 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
+
+> ## ⤵️ **2026-09-25 (Fri), 2026-09-26 (Sat) and the two 2026-09-28 (Mon) blocks ROTATED 2026-10-01 → `archive/STATUS_ARCHIVE_2026-10-01.md`** (pre-rotation lines 45–74, crc32 `af0c3dfe`, 5,892 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
+
+> ## ⤵️ **2026-09-25 02:58 (L477) + 2026-09-24 catch-up blocks ROTATED 2026-09-30 → `archive/STATUS_ARCHIVE_2026-09-30.md`** (pre-rotation lines 43–83, crc32 `3c2ebc8b`, 7,674 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
+
+> ## ⤵️ **2026-09-18 Fri session block ROTATED 2026-09-19 → `archive/STATUS_ARCHIVE_2026-09-19.md`** (pre-rotation lines 27–44, crc32 `6962e3ad`, 9824 B — verbatim, contiguous, body only). **Forced by THIS session's own §0 correction block breaching the 32,550 B READ-CAP; rotated FIRST, written SECOND.** ⛔ **No live state moved** — all six load-bearing legs (VLO `$412.00` fill · `GATE-TERRY-007` · `ROLL70-EXIT` · `TLT85P +$140.67` · `WQ-258` · the 9/24 DAEDALUS asks) were verified on **≥3 other live surfaces each** before the cut, listed leg-by-leg in the archive header. **Every open obligation from it is restated in the 2026-09-19 block above.**
