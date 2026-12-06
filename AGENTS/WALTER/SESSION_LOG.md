@@ -1,6 +1,6 @@
 ## 2026-12-06T03:50:32Z TIER 2 FULL CLOSEOUT — WALTER walter-97 (second boot of 12/05), desktop, Fable 5.2, Will's own window, Will's word ('okay lets close out here')
 
-Second boot 22:45Z on Will's word ('lets boot up WALTER', 17:44 ET), PARTIAL (research/2026-12-05_walter-boot2/BOOT-RECEIPT.md).
+Second boot on Will's word ('lets boot up WALTER', 17:44 ET by the prompt clock), PARTIAL (research/2026-12-05_walter-boot2/BOOT-RECEIPT.md).
 - **Cards 20261205-006 to -008 (1 PRIORITY, 2 ROUTINE; 8 today):** 006 Gulf follow-up (no Iranian claim of the Fujairah hits found; IRGC five-tanker statement; corrects 001 on two points, COR-20261205-06); 007 small items (89 intake titles, 3 bookmarks, flood re-read); 008 correction of 007 row 3 (Citizens board meets Wed 12/09, not Mon 12/7; COR-20261205-08; found by CORAL).
 - **Inbox, six packets:** PROME closeout asks answered (REQ-PROME-20261016 archived); PROME's three notes on Will's email sign-ups (Baker Hughes weekly rig count, ICE monthly mortgage reports, Fannie Mae notifications), each recorded as a conditional step under WQ-840 in research/2026-12-04_walter-c7/GMAIL-FEED-PLAN.md (840 unruled; no mailbox read); CORAL's correction; REGINALD's answer to card 005.
 - **Will's words:** 'lets boot up WALTER'; 'yes go ahead' (taken as the push only, not a ruling on 840); 'okay lets close out here'.
