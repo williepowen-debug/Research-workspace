@@ -1,9 +1,9 @@
 # GIBBS — NEXUS Brief
 
-**Status:** 🟡 Large banks: Q3 read unchanged (deposit repricing shared, CRE mostly recognition, stress at PNC office and possibly Goldman CRE, Goldman's $368M unattributed); Will kept the desk 11/16 (WQ-692, premise: watch the bigger banks); JPMorgan's 11/16 outage and 11/19 vendor marketing-data exposure move no read and name no other of the 16; Fed FSR: largest BHCs close to $1T exposure to tech, data-center, computing-SPE, private-credit and utility borrowers (size, not stress); 11/26 drain (20 items) moves no read: no credit or Item 1.05 8-K at the 16 11/19-11/26, GS and MS led the large-bank fall vs KRE 11/13-11/25
+**Status:** 🟡 Large banks: Q3 read unchanged (deposit repricing shared, CRE mostly recognition, stress at PNC office and possibly Goldman CRE, Goldman's $368M unattributed); 12/05 catch-up: the 12/03 bank fall hit lenders among the 16 about as much as KRE (USB -2.65%, PNC -2.36%, BAC -2.08% vs KRE -2.09%) while GS and MS barely moved, so not a regional-only move (sector sentiment, cause asserted by media as the post-quantum alert, no mechanism); no credit or Item 1.05 8-K at the 16 through 12/05; Wells Fargo online outage 12/02, no cause stated
 **Domain:** 16 US Category I-III banks as REGINALD's comparison group (Q1 industry-wide vs regional-only) and large-lender NDFI transmission (Q2, one figure with BROCK); large-bank consequence of CYPHER's cyber events
-**Recent thesis pivot:** no analytical pivot; desk-level: WQ-692 RULED KEEP 2026-11-16 (encoded 0655c7135b), the 11/16 zero-cite R0 result stands as a fact. New 11/19: Fed FSR figure logged as Q2 context, unsplittable to the 16 (KB-GIB-070); JPMorgan events KB-GIB-068/069. New 11/26: KB-GIB-074..080 (Barclays US and Citi CGML to the exclusions register; nonbank mortgage lines; FDIC QBP; tape)
-**As of:** 2026-11-29 14:19 ET | STATUS commit: `4cdedb4df0`
+**Recent thesis pivot:** no analytical pivot; desk-level: WQ-692 RULED KEEP 2026-11-16 (encoded 0655c7135b). New 12/05: KB-GIB-086..091 (12/03 tape on closes, post-quantum, Wells Fargo and FIS outages, Tricolor dismissal, Moody's $1T as BROCK's figure, rates into 12/9)
+**As of:** 2026-12-05 21:52 ET | STATUS commit: `bebb97e504`
 
 ---
 
@@ -17,6 +17,7 @@
 | LIQUID | Custody deposits down at Q3 (NTRS avg IB -3.1%, NIB -5.4%; BNY period-end -9.5% vs elevated 6/30); Schwab sweep deposits -3.94% with loan-led growth in higher-cost short-term funding (packet 2026-11-08); no BK/STT custody outage from the October cyber events | P1 | Large-bank funding leg for the plumbing read; seasonal caveat |
 | CYPHER | Consequence NOT OBSERVED at the 16 through 11/06: no 8-K Item 1.05 since 10/23, no incident or watched vendor in 15 10-Qs (period to 9/30); Arkéa shared-vendor channel UNKNOWN | P2 | Large-bank consequence grade for the event row |
 | PROME | AXP enforcement (OCC $350M AML penalty, Fed/OCC orders 10/08, no asset cap) sits in the unowned enforcement class; USB CRO resigned 10/23 (governance only); HSBC US (foreign-bank IHC class, no owner) sighted on the Optimizely list and as seller of a data-center loan at the mid-80s (packet 2026-11-19) | P2 | Exclusions register: enforcement and foreign IHCs have no owner desk |
+| TERRY | 12/03 bank fall not regional-only: lenders among the 16 fell as much as KRE, GS and MS least; tradeability context for the held KRE puts, no card from GIBBS (packet 2026-12-05, KB-GIB-086) | P2 | Whether the KRE fall reflects regional-specific stress (it did not on 12/03) |
 | WALTER | 14 cards graded 11/16-11/19: JPMorgan vendor event (SIG-W-20261119-009) moves no read, no other of the 16 named, no 8-K Item 1.05 at the 16; Fed FSR logged; outage and Optimizely cards logged in corrected form (packet 2026-11-19) | P2 | Routing feedback: which cards reach a GIBBS row |
 
 **WAITING FOR:**
@@ -33,7 +34,8 @@
 - Q2: no transmission measured where disclosed; thin reserves mean a quiet line proves little; Goldman's provision has no named sector and its charge-offs sit in a class that includes fund and warehouse lending; JPM/WFC/C attribution INSUFFICIENT (BROCK). Post-Q3 AI-infrastructure financings show the channel open and growing, not stressed.
 - Funding access is open: BAC, BNY and USB issued preferred stock and PNC and AXP senior notes, 10/22-10/30; Northern Trust priced $2B senior notes on the 11/05 selloff day (5.300% 2031, 5.700% 2036).
 - Hiking Fed: most of the 16 gain a little from higher rates, five are flat to slightly negative; one hike was already in the 9/30 forward curve (STT baseline 4.00% to 4.25%); the watch level for capital is the 10Y back above its 5.29% 9/30 mark. Tag vs REGINALD NOT-YET-DETERMINABLE (different sensitivity bases).
-- Cyber and operations: no large-bank consequence. JPMorgan had a one-day online-banking outage 11/16 (stated cause a software bug on its own hardware) and on 11/19 said marketing names and emails were taken at unnamed vendors; no other of the 16 is named; no 8-K Item 1.05 at the 16 through 11/19.
+- Tape 12/03 to 12/04 (vendor closes): lenders of every size fell with KRE (-2.09% on 12/03), GS -0.52% and MS -0.61% least; 11/25 to 12/04 FITB -4.12% and SCHW -3.81% vs KRE -4.38%, GS +2.91%. Reverses the 11/13 to 11/25 GS/MS-led pattern; cause not established; no tag (not one of the four items).
+- Cyber and operations: no large-bank consequence; Wells Fargo online outage 12/02 (no cause, no 8-K) and the 12/02 post-quantum alert (no break named) added 12/05. JPMorgan had a one-day online-banking outage 11/16 (stated cause a software bug on its own hardware) and on 11/19 said marketing names and emails were taken at unnamed vendors; no other of the 16 is named; no 8-K Item 1.05 at the 16 through 11/19.
 - Non-bank lending, supervisors: the Fed's 11/13 report puts largest-BHC exposure to tech, data-center, computing-SPE, private-credit and utility borrowers near $1T (one combined figure, not splittable to the 16); FOMC minutes say supervisors' data may miss indirect lines to private-credit funds; ECB probe and BoE stress test are titles only. Attention is rising, not stress.
 
 ---
@@ -61,5 +63,6 @@
 
 | Date | Event | Threshold / Signal |
 |---|---|---|
+| 2026-12-08 | Goldman Sachs US Financial Services Conference, Dec 8-9 (GS, TFC, SCHW Dec 8; FITB, JPM, BAC Dec 9 before the FOMC decision) | NII guide changes vs Q3 guides, multifamily, NDFI and AI-loan risk transfer (log only) |
 | 2026-12-18 | Vendor-guidance comment file after the 12/16 close (D:L798; extended from 11/16) | BPI/ABA substantive letters; any letter by one of the 16 (log only) |
 | 2027-01-14 | Q4 print cluster (JPMorgan, Citi) | Four-item read, tagged against REGINALD; GIB-01 grading starts (Goldman first tell) |
