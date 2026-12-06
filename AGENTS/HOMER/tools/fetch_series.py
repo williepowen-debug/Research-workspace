@@ -230,8 +230,8 @@ TSY_BASE = "https://home.treasury.gov/resource-center/data-chart-center/interest
 
 
 def tsy_url(year, current_month=True):
-    """Treasury retired the old daily-treasury-rates.csv/<year>/all links on 2026-12-01 (HTTP 404;
-    PROME packet from BOND's find). New form: a per-year archive file, plus the current-month file,
+    """The old daily-treasury-rates.csv/<year>/all links are UNRELIABLE: HTTP 404 on 2026-12-01,
+    then HTTP 200 but a day behind on 2026-12-05 (PROME correction 12/05, BOND KB-BND-647). New form: a per-year archive file, plus the current-month file,
     which can hold days the archive does not yet carry. Returns a tuple of URLs; run_feed merges."""
     urls = (f"{TSY_BASE}/daily-treasury-rate-archives/par-yield-curve-rates-{year}.csv",)
     if current_month:
