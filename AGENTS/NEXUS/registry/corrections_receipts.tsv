@@ -31,3 +31,5 @@ receipt_date	correction_id	action	note
 2026-11-25T21:09Z	COR-20261125-35	NO-OP	scope=no live NEXUS surface carries the 031 CoreWeave loan or bond wording, 031 sits only as a deferred board_log row, correction logged there; 
 2026-11-25T21:09Z	COR-20261125-36	NO-OP	scope=no live NEXUS surface carries the 031 CoreWeave loan or bond wording, 031 sits only as a deferred board_log row, correction logged there; 
 2026-11-30T04:33Z	COR-20261129-02	APPLIED	artifact=AGENTS/NEXUS/STATUS.md#R10; validation_ref=AGENTS/NEXUS/research/2026-11-29_sunday-night/RECORD.md#4; scope=R10 UF share about 89 not about 90, 784M labelled nine months, Q3 ex UF 258M added; 
+2026-12-06T03:24Z	COR-20261202-01	APPLIED	artifact=AGENTS/NEXUS/STATUS.md#R3; validation_ref=AGENTS/NEXUS/research/2026-12-01_otto_review/RECORD.md#C3; 
+2026-12-06T03:24Z	COR-20261202-02	NO-OP	scope=NEXUS carries no DEWEY border-state figure or repossession-flag claim, cards 009 and 016 logged noted; 
