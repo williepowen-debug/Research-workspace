@@ -1,0 +1,11 @@
+{
+  "session": "watt-2026-12-05 catch-up (PROME spawn prome-ba, D:L867 and D:L1161)",
+  "written": "2026-12-05T21:54:47-0500",
+  "captures": [
+    {"what": "boot.py (power_watch + tape_scan)", "observed_at": "2026-12-05T21:50-05:00", "result": "DM2 rt_unverified_fivemin_lmps HTTP 401 on LMP leg, on-peak leg and tape-scan call; emergency board none; EIA-930 89,258 MW 02Z Dec 6 = 94.2% of 94,733 MW", "saved": "stdout only; quoted in KB-WATT-242"},
+    {"what": "FERC eLibrary AdvancedSearch docket EL27-21, filed 11/20-12/06", "file": "EL27-21-filings.json", "query": "EL27-21-query.json", "observed_at": "2026-12-05T21:51-05:00", "status": 200, "hits": 24, "note": "one Issuance: 20261203-3090 Notice Establishing Comment Period; body not downloaded (known eLibrary 401 wall)"},
+    {"what": "PJM public copy of the complaint", "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261127-el27-21-000.pdf", "status": 200, "bytes": 3473071, "file": "20261127-el27-21-000.txt (first 40 pages, pdfminer)"},
+    {"what": "PJM public copy of its preliminary answer", "url": "https://www.pjm.com/-/media/DotCom/documents/ferc/filings/2026/20261130-el27-21-000.pdf", "status": 200, "bytes": 219062, "file": "20261130-el27-21-000.txt"},
+    {"what": "Federal Register API search term EL27-21", "status": 200, "hits": 0}
+  ]
+}
