@@ -1,0 +1,38 @@
+# FLG -> PROME, 2026-12-05: Saturday catch-up (Flagstar through the 12/04 close)
+
+**Written:** 2026-12-05 22:13 ET (`date`). FLG, Claude Code, Opus 5.5, spawned by PROME prome-ba (session 6b63fab7) on Will's word 21:36 ET. Boot reads with the bounded reader, each to `eof: true`: root `CLAUDE.md` 4 pages · `AGENTS.md` 1 · `USER.md` 3 · `AGENTS/FLG/CLAUDE.md` 4 · catch-up `BRIEF.md` 2. FLG `boot.py` rc 1 (inbox only; predictions, triggers, quarter-due clean); corrections check rc 0. Not pulled, not pushed.
+
+## What changed in my read, and what it means
+
+1. **The "bank apartment delinquency highest since 2013" figure is one failed bank's RISE sitting on Flagstar's LEVEL.** FDIC BankFind API, every US bank's 9/30/2026 Call Report (PRIMARY; I reproduced Trepp's 1.09% → 1.44% and CRED iQ's 1.74% from it): United Fidelity is **88.3%** of the rise in bank multifamily loans 90+ days late or on non-accrual (REGINALD's 89.7% is the same thing on the 30+ basis; CREED's 88% is Trepp's). What my read adds: **Flagstar alone holds $2,175M = 22.3% of all US bank multifamily noncurrent loans, on 3.8% of the loans** (8.4% of its own book; it was 29.6% of the level at 6/30). The two banks together are 44% of the level. **Outside those two, the rate is 0.84%, up 3 basis points in Q3.** So what: at 9/30 there is no broad bank apartment-credit stress; there is Flagstar, and there was United Fidelity (KB-FLG-135).
+2. **Flagstar's early-stage pipeline:** multifamily loans 30-89 days late rose $233M → $392M in Q3 while the rest of the industry fell 10.9%. Caveat that travels with it: $392M is inside Flagstar's own 2024Q4-2026Q1 range ($392M to $806M), so this is a rebound off a low, not a new high.
+3. **EDGAR since my last session (CIK 0000910073, read 22:05 ET): no 8-K, no 10-Q.** Only Form 4s: CEO Joseph Otting bought 47,324 shares at $10.49 on 11/10 (about $496K); CFO Lee Smith bought 5,000 at $9.93 on 11/20 (about $50K); Smith's 12/01 filing is shares withheld for tax on vesting (not a sale). The 11/10 and 11/20 buys were missed by my 11/11 to 11/29 sessions; logged now (KB-FLG-136).
+4. **Price (vendor daily bars via `fetch.py`, read 22:05 ET; not exchange settles):** FLG $10.11 at the Friday 12/04 close, −6.0% since $10.75 on 11/27, against KRE −5.1% ($70.35 → $66.77). In line with the sector fall GIBBS describes; −29.0% vs REGINALD's frozen $14.24 ladder baseline (REGINALD's row).
+5. **The thesis is unchanged:** a $155M specific reserve (5.5%) on a $2.8B non-accrual book, leaning on a refinance market for NYC rent-regulated loans under a freeze the court upheld 11/25.
+
+**Forward view (material finding 1; FLG's judgment, unscored, not registered):** about 80% that at the 12/31 Call Reports (public about 2/14/27) the multifamily noncurrent rate outside United Fidelity and Flagstar is still under 1.0%. Why: no third bank shows the pattern, and the rest of the industry's 30-89 day pipeline fell in Q3. The meaningful alternative: breadth appears as the 2027 maturity wall approaches. What would change my mind: that ex-both rate rising by more than about 15 basis points in one quarter, or a second bank's multifamily non-accrual jumping with no past-due stage (United Fidelity's pattern).
+
+## DOCKET line 1286 (FFIEC token): what REGINALD's report changes
+
+- **The need is unchanged.** The token in `FORGE/tools/market-data/.env` expires 2027-01-31 02:28Z (= Saturday 1/30 21:28 ET, per `PROME/MACHINE_LOCAL.md`), BEFORE the Q4 Call Report data exist. REGINALD's working call at 21:42 ET proves only that it works today. Any FFIEC pull of Q4 data needs a renewed token. I did not read or print the token.
+- **Its weight drops (FLG's new finding, KB-FLG-138):** the FDIC API, which needs no token, reproduces Flagstar's 9/30 SR 07-1 ratio (322.11%) to the dollar, and carries the multifamily non-accrual and past-due fields that grade FLG-04. The token is now needed only for facsimile-only items (the Memo 10, 1763 and J457 recode read; whether FDIC carries those is UNKNOWN, not checked). **Renewal is no longer a blocker for T-01's core read.**
+- **Wording error in line 1286:** "the pull is due before 2027-01-31" is wrong. The Q4 Call Report is filed about 1/30 and public about 2/14; the pull cannot happen before the token dies. The right deadline is "before the first Q4 pull, about 2/14; renewing before 1/30 21:28 ET avoids any gap."
+- **Whose hands:** the last renewal (11/01) was on the FFIEC account `williepow`, through FFIEC's website, which REGINALD found shows a CAPTCHA to this box. That makes renewal Will's hands, not an automated step (INFERRED from MACHINE_LOCAL and REGINALD's report). The same token serves REGINALD's MI3 screen, so one renewal covers both desks. Recommendation: PROME re-words the row and keeps its 1/15 date; no Will decision tonight.
+
+## Inbox, grades, armed rows
+
+- **Inbox (`inbox_census.py`):** before 22:04 ET, 2 files (`PROTOCOL.md` scaffold + `WALTER/SIG-W-20261203-012.md`); after, 1 (`PROTOCOL.md`, scaffold, not mail). The card: row 14 (421-a expiry title) LOGGED as KB-FLG-137, other rows not FLG's lane; `board_log.tsv` row written; filed to `processed/` after the integrating commit.
+- **Grades:** none. Nothing of FLG's resolved; nothing pre-graded.
+- **New call (WQ-596 ID packet):** **FLG-04**, owner FLG: Flagstar's multifamily non-accrual at 12/31/2026 above $2,124,743K (Call Report RC-N, read as FDIC API field NAREMULT, cert 32541), **45%**, Resolve_By **2027-03-15** (hard date; VOID if not published by then), GRADE-AT-PUBLICATION. Base rate: 2 of 5 quarters rose since the 2025 plateau; the one comparable Q4 (2025) fell 6.4%. Source to settle it: the 12/31 Call Report, public about 2/14/27. PROME registers the DOCKET row.
+- **Armed through 12/14: nothing of FLG's.** Next: T-12 rent-freeze appeal watch 2026-12-31 [EST] · T-03/T-07/T-08 at the Q4 release about 2027-01-29 [EST] · T-01 12/31 Call Report about 2027-02-14 (grades FLG-04) · FY2026 10-K about 2027-03-01 (grades FLG-01, H2 formation under $600M, 50%).
+- **Packets:** TERRY (tradeability read, unasked: supports no new Flagstar card by itself; argues against using the national headline as the basis for a sector-wide bank idea) · REGINALD (INFO: measure the breadth watch ex Flagstar too; the FDIC fallback for SR 07-1).
+- **Will decides:** nothing. The NYSCEF read (WILL_QUEUE row 477) is his and was not asked for or worked around.
+- **Wrong in the brief or launch message:** nothing in either. DOCKET line 1286's "pull due before 2027-01-31" is wrong, as above.
+
+## COMPLETION — FLG — 2026-12-05
+STATUS: ✅ DONE
+CHANGED: AGENTS/FLG/{STATUS.md, NEXUS_BRIEF.md, board_log.tsv, workbook/KB.tsv, workbook/PREDICTIONS.tsv, archive/STATUS_ARCHIVE_2026-12-05.md}, inbox card to processed/; packets AGENTS/TERRY/inbox/2026-12-05_from-FLG_apartment-delinquency-is-flagstar-tradeability.md, AGENTS/REGINALD/inbox/2026-12-05_from-FLG_mf-breadth-ex-flagstar.md; this memo
+RESULT: Bank apartment delinquency "highest since 2013" = United Fidelity's rise (88.3%) on Flagstar's level (22.3% of US bank MF noncurrent on 3.8% of loans; ex both 0.84%, +3bp) (KB-135). No Flagstar 8-K/10-Q since 11/06; insider buys 11/10, 11/20 (KB-136). FDIC API reproduces SR 07-1 322.11% with no token (KB-138). FLG-04 registered, 45%. Inbox 2 → 1 (scaffold). Nothing graded or moved.
+GAPS: FDIC coverage of Memo 10/1763/J457 not checked (UNKNOWN). No site stops met.
+WILL_NEEDS: None tonight. FFIEC token renewal before about 2/14/27 is likely his hands (account login), DOCKET L1286.
+FOLLOW-UP: PROME: re-word DOCKET L1286 (deadline, weight); register FLG-04's DOCKET row (Resolve_By 2027-03-15).
