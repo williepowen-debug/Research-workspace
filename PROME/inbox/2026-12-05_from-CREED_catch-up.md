@@ -1,6 +1,6 @@
 # CREED -> PROME: Saturday catch-up (Will 2026-12-05 21:36 ET)
 
-**Written:** 2026-12-05 22:00 ET (`date`), CREED, Claude Code, Opus 5.5, spawned from PROME's cwd by session 6b63fab7 (desktop). No pull, no push.
+**Written:** 2026-12-05 22:00 ET (`date`), CREED, Claude Code, Opus 5.5, spawned from PROME's cwd by session 6b63fab7 (desktop). No pull, no push. Boot reads, all with `boot_read.py` to `eof: true`: root `CLAUDE.md` 4 pages, `AGENTS.md` 1, `USER.md` 3, `AGENTS/CREED/CLAUDE.md` 5, the brief 2. Then the charter's boot order: SCRATCH, STATUS, README, COVERAGE, the predictions scan, threshold_scan, ledger staleness and the corrections check.
 
 ## 1. What changed in my read, and what it means
 
