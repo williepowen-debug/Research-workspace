@@ -3,9 +3,19 @@
 **Status:** 🟠 ELEVATED — thesis split holds: **household/condo stress confirmed; bank-loss transmission NOT confirmed.** Bank rail **NOT met, NOT armed** (Q3 frame FINAL 11/06, REGINALD: NO TRANSMISSION; SBCF, SSB, AMTB HOLDS; BKU MIXED). Supply-side MSI leg **🟠 since 9/13**; reading #17 (12/01) **2-of-5**, Cape Coral 5.67, re-fire fails (narrowest of 17 readings). Falsify grade 11/15 run 11/16: 1.5 of 6, 🟠 holds. **GSE financing leg: "not yet" — CORAL-02 FALSE (11/17).** Next: MSI #18 by 12/10; FL Realtors Nov 12/16.
 **Domain:** Whole-Florida stress surface — condo/SF/CRE real estate, insurance, FL banks, migration/tourism, state fiscal/property-tax, labor/construction, coastal/climate
 **Thesis version:** Coral Bleaching v1.1 — rails `thesis/THESIS.md`; changelog `thesis/CHANGELOG.md` (9/28 entry)
-**As of:** 2026-12-04 (Fri, coral-2026-12-04, PROME due-row wake D:L784; CHANGED: 12/04 block added (Isaias 75% federal share at obligation, DeLand crest, county money, no special session); WATCH rows re-dated) | STATUS commit: see `git log -1 -- AGENTS/CORAL/STATUS.md` (prior: 1733e792e1)
+**As of:** 2026-12-05 (Sat night, coral-2026-12-05, PROME Saturday catch-up; CHANGED: 12/05 block added (crests all in, first FEMA inspections, Citizens board 12/09, one-basis bank loss rates); WATCH rows re-dated; 11/17–11/19 blocks rotated) | STATUS commit: see `git log -1 -- AGENTS/CORAL/STATUS.md` (prior: 1733e792e1)
 
 ⚠️ Prior dated blocks (9/13, 8/23) are superseded by the one below; verbatim in git history at `cd8da96a9`. **One 9/13 instruction is RETRACTED: "Parcl listings render a literal 0 with no backing field" — the counts ARE in `__NEXT_DATA__ seo.totalCount/nCutting`; the visible `0` is still a placeholder, but do not repeat "no field exists".**
+
+## 2026-12-05 — CRESTS ALL IN, NO BUILDING LINE · FIRST INSPECTIONS · CITIZENS BOARD 12/09 · BANK LOSSES ON ONE BASIS (no colour moves; evidence `STATUS_DETAIL.md` § AU)
+
+| # | Fact (dated, sourced) | So what |
+|---|---|---|
+| 1 | **St. Johns crests all in, one figure with AEOLUS (12/05):** Sanford 9.24, DeLand 6.51, Astor 4.47, Cocoa 18.77; none reached the Sanford 9.5 apartment line or Astor's 4.5 homes line; Cocoa back to 17.2 ≈12/11 (NWPS 20:30 ET 12/05) | The flood is a slow fall, not a rising risk; AEOLUS ~50% Sanford still at major stage 12/31, ~25% a new crest before 5/31/2027 |
+| 2 | **OpenFEMA 02:56Z 12/06:** 14,721 registrations, **$391,971** household aid paid (12/04 $30,104), first inspections 335 back, 107 flood-damaged (32%); PA $0; no IH for Seminole, Volusia, Lake; NFIP file still 11/16 | Money starting to move; 32% is the low end of the 30–60% the ~$0.4B ESTIMATE assumed, too early to re-size (re-size 1 12/09–12/16) |
+| 3 | **Citizens board Wed 12/09** (citizensfla.com, PRIMARY; WALTER's relay said 12/07); CEO successor not named | 2027 rate recommendation expected there; CORAL unscored ~65% a statewide average decrease by 12/31 |
+| 4 | **One-basis bank loss rates (REGINALD 12/05, Call Report):** Q3 SSB 9.5 · SBCF 16.1 · VLY 28.1 · AMTB 11.7 · BKU 10.6 bp; the June five-bank '9 to 11 bps' was never CORAL's figure | Rail unchanged, NOT met; VLY the one rising (REGINALD's to read) |
+| 5 | **Amendment 3: local governments act first** — St. Petersburg freeze from 1/07/2027 ($33M/$54M cited), a dozen-plus freezes or cuts statewide (press to 12/05); certification still NOT CONFIRMED | Restraint before revenue loss; feeds the ~35% rating-action call (6/30/2027) |
 
 ## 2026-12-04 — ISAIAS AT 75% FLAT · NO HAZARD MITIGATION · RIVER TURNING · COUNTIES SPEND FIRST (no colour moves; evidence `STATUS_DETAIL.md` § AT; research L784 § 10)
 | # | What | So what / who |
@@ -55,37 +65,7 @@
 | 5 | County home values flat (Zillow Oct); 2017 record flood left no county mark in Brevard | HOMER owns ZIP-level read |
 | 6 | TERRY: **no supported implication** (WQ-696); FL banks track KRE since 10/30 | TERRY |
 
-## 2026-11-19 midday — SOUTH FLORIDA FLASH FLOOD · STATE EMERGENCY NOW 21 COUNTIES · STILL NO FEDERAL DECLARATION (no colour moves; evidence `STATUS_DETAIL.md` § AK; research `research/2026-11-19_south-florida-storms-11-18.md`)
-| # | What | So what / who |
-|---|---|---|
-| 1 | **Rain 11/17–19, station readings (NWS Miami PNS 641 AM 11/19, P1, preliminary):** Broward 48 h top **16.65 in** (1 N Dania Beach), 16.38 Plantation; Palm Beach **10.63** (The Acreage); Miami-Dade **9.22** (Princeton). FLL **4.18 in 11/18, daily record**; MTD 14.98 vs 2.44 normal. Not a storm total. | AEOLUS (owns any one figure; readings, not a fork) |
-| 2 | **State emergency now 21 counties: EO 26-232 signed 11/18 (P1)** adds Broward, Miami-Dade, Monroe, Duval, Flagler, Putnam, St. Johns to EO 26-227. ⛔ Supersedes "14 counties, not Broward" below. **Federal: none** (OpenFEMA 16:53Z 11/19). Authority, not money. | PROME (L784), SHADE, WALTER (overtakes its "no state declaration") |
-| 3 | **Core condo metros hit, nothing observed:** common-element flood damage falls on associations (master policies usually exclude flood) — mechanism only; no damage, assessment, claim count or spending action found. REGINALD's Seacoast trigger (damage in Martin / Palm Beach / St. Lucie) **not met** (no damage count). | REGINALD, CARL, TERRY (no-implication packet sent) |
-
-## 2026-11-19 — FLOOD OF RECORD ON THE ST. JOHNS · NO FEDERAL DECLARATION · NO LOSS FIGURE (no colour moves; evidence `STATUS_DETAIL.md` § AJ; research `research/2026-11-19_florida-flood-record-crest.md`)
-| # | What | So what / who |
-|---|---|---|
-| 1 | **St. Johns near Cocoa 18.19 ft at 14:15Z 11/19 = flood of record passed** (17.55 ft 1953, old datum; 17.43 ft 2017) (NWS NWPS, P1). Forecast **18.4 ft 00Z 11/20, held through 11/24**; homes flood at 17.2 ft. Downstream: Lake Harney → 12.3 ft major 11/22; DeLand → 5.5 ft major 11/24. ⛔ Supersedes row 3 below (17.11 ft, 17.2 ft forecast). | AEOLUS (owns weather; your NEXUS line "17.11 ft [11/18]" is stale), REGINALD |
-| 2 | **Second rain event 11/18–19:** Melbourne 2.61 in 11/18 (daily record), 17.25 in month to date vs 1.56 normal (NWS CLIMLB, P1); NWS 11/19: 6–10 in central Brevard (EM-reported). Event-1 one figure stays 24.69 in. **Event-2 total: none yet; AEOLUS asked to own it.** | AEOLUS |
-| 3 | **No federal flood declaration** (OpenFEMA 15:35Z 11/19, P1). State request 11/09 covers 11/01–03 only (9 counties; IA, PA, DFA, HM; press). White House 11/18: FEMA "reviewing" (press). **A declaration is permission, not money.** DR-4955 FEMA FR notice still unpublished. | PROME (L784), SHADE |
-| 4 | **No insured figure:** flood excluded from HO/Citizens; no OIR data call; NFIP event claims unpublished. ⚠️ NFIP authorization ends **12/11**, three weeks before Citizens' 1/1/2027 flood-cover mandate. | SHADE, CARL (uninsured household loss) |
-| 5 | **Seacoast, integrated (REGINALD 11/18):** no county loan split; HMDA 2025 originations 31.3% in the five counties; **Brevard smallest (2.8% / 2.3% of deposits)**; Q3 clean. SBCF −1.01% vs KRE −0.77% intraday 11/19 not attributed to the flood (HY 343 bp, rates). **FL muni spreads not reachable free (BOND 11/18).** No local spending, fee or borrowing action found. | REGINALD, TERRY (no-implication packet sent) |
-
-## 2026-11-17 evening — AMENDMENT 3 RE-BASED · FLOODS ONGOING · THE DRAINAGE LINK (no colour moves; evidence `STATUS_DETAIL.md` § AI; research `research/2026-11-17_amendment3-and-floods-impact.md`)
-| # | What | So what / who |
-|---|---|---|
-| 1 | **Amendment 3 certification (scheduled 8 a.m. 11/17) NOT CONFIRMED**: state results site = Cloudflare bot check (blocked, stopped); no press report found. 61.98% unofficial stands. ⛔ **Local revenue re-based to REC 7/10 (P1): −$4.93B FY27-28 · −$8.71B FY28-29 · −$11.83B recurring** (CORAL carried the 6/12 vintage −$4.95B/−$8.78B/−$11.86B). Counties 65% · cities 26% · special districts 9% · schools 0. | MARCO, CARL, REGINALD: replace the old triple. One estimate; TaxWatch's $45.8B is its five-year sum |
-| 2 | **Water management districts (REC 7/10, P1):** SFWMD −$42.7M → −$109.2M · SWFWMD −$23.1M → −$55.4M · SJRWMD −$21.4M → −$49.2M; all five −$89.5M → −$218.0M. Palm Bay −$22.1M → −$44.5M (≈40–45% of its base; corrected 21:4x from ≈66%). Scenarios: fee ban ⇒ Palm Bay property tax $7.8M/yr short at the 10-mill cap from FY28-29 (cuts or other revenue); county refills under cap. **No rating or outlook action found in the sources searched (agency sites not read directly); FL muni spreads not reached.** | AEOLUS (flood-control funding), CARL |
-| 3 | **Floods ongoing:** St. Johns near Cocoa **17.11 ft major** (NWS 00:15Z 11/18), forecast 17.2 ft 11/20 (homes flood at ≈17.2 ft, press); flood watches to 11/19–11/20. **No federal flood declaration** (OpenFEMA 01:10Z 11/18; request ≈11/09, press). DR-4955 FEMA FR notice still unpublished ⇒ cost share unknown. Rain figure unchanged: 24.69 in (AEOLUS). | AEOLUS (owns weather and rain), SHADE |
-| 4 | **Link: PARTLY ESTABLISHED.** The loss lands on the governments that answered the flood, but epicentre drainage is fee-funded (Brevard $64/yr assessment; Palm Bay stormwater fee), so the channel is general-fund response, WMD flood control, and the proposed fee ban. Drainage cut NOT ESTABLISHED (final FY27-28 spending choices not established; proposals could show direction earlier). | RED (falsifier: FY27-28 budgets holding drainage flat) |
-| 5 | **Seacoast (SBCF) holds 35.68% of deposits in the five flood counties** (FDIC SOD 6/30/26, P1); SouthState 4.28%, BankUnited 3.48%, Amerant 3.45%, Valley 2.88%. Footprint, not loans. Bank rail unchanged. | REGINALD |
-
-## 2026-11-17 — GSE FINANCING CHANNEL: NOT YET (no colour moves; evidence `STATUS_DETAIL.md` § AH; research `research/2026-11-17_WQ704_fl-condo-financing-channel.md`)
-| # | What | So what / who |
-|---|---|---|
-| 1 | **CORAL-02 FALSE** at the first Florida Realtors October print: financed (closed − cash) condo **3,266, −8.34%** vs single-family **13,502, −12.43%**. ⚠️ Oct-2025 SF base strong (+12.2%), likely post-Milton rebound (inference). | HOMER (one figure for the FL condo-SF read), REGINALD (no rail change), RED (a CORAL leg tested and not confirmed) |
-| 2 | **WQ-704:** condo financed per 100 SF financed, Aug–Oct: **25.5 (2024) · 23.3 (2025) · 23.3 (2026)**. 12 months to Oct-2026: condo financed **+2.1% = SF +2.1%**; condo cash +9.7%. No additional statewide relative deterioration in financed condo closings detected through October; the 2024–25 step hit cash and financed together, cause not isolated (CATO CR17-1). Blind spot: non-agency loans count as financed. No investment implication. | TERRY (no card: stated in the research doc), HOMER, NEXUS |
-| 3 | October condo: median $290K −3.3% (under-$200K closings +5.1%; mix shift a hypothesis), orig-list 93.3% vs 92.3%, 64 vs 76 days, **8.0 months (9.3)**; SF $420K +2.2%, **4.6 months (5.1)**, pendings −15.7%, short sales 95 vs 48. | MARCO copies months supply from CORAL |
+*Blocks 11/17 to 11/19 midday rotated verbatim → `archive/NEXUS_BRIEF_ROTATED_20261205.md`.*
 
 ## VIEW
 
@@ -123,20 +103,20 @@
 
 ## NEXT DECISION POINT
 
-- **What:** whether federal household aid reaches Seminole, Volusia or Lake; IHP dollars once inspections post (11,631 registered, $10,500 paid at 12/02); the first insured-loss load (NFIP reload after 11/16); then the FL Realtors November financing ratio (12/16) and BKU at the 12/31 Call Report.
-- **When:** 12/07 (declaration watch) → 12/16 → late Jan (Q4 bank prints).
+- **What:** whether federal household aid reaches Seminole, Volusia or Lake; IHP dollars as inspections return (14,721 registered, $391,971 paid, 335 inspected at 12/06Z); Citizens' 2027 rate recommendation (12/09); the first insured-loss load (NFIP reload after 11/16); then the FL Realtors November financing ratio (12/16) and BKU at the 12/31 Call Report.
+- **When:** 12/09 (Citizens) → 12/09–12/16 (re-size 1) → 12/16 → 12/22 (declaration watch) → late Jan (Q4 bank prints).
 - **What would change my view:** a named flood-hit association with an assessment or a past-due in USCB's or Avidia's association books ⇒ the condo-to-bank wire is observable; ≥2 FL-exposed banks with synchronized deterioration ⇒ bank rail MET.
 
 ## WATCH (next 2-4 weeks)
 
 | Date | Event | Threshold / Signal |
 |------|-------|---------------------|
-| to 12/09 | Sanford fc 9.2 → 9.1 | ≥9.5 (obs or fc) = first apartment building (row no longer in NWS table; WALTER FLOOD_LINES catches it); Astor ≥4.5 = homes |
-| ≈12/10 | St. Johns: DeLand crested ≈6.51 (12/02–12/04); Cocoa back to 17.2 fc ≈12/10 | Sanford crest read once falling |
+| to 12/13 | Sanford 9.15 (12/05), fc 8.8 by 12/13; crest 9.24 in | ≥9.5 (obs or fc) = first apartment building (row no longer in NWS table; WALTER FLOOD_LINES catches it); Astor ≥4.5 = homes |
+| ≈12/11 | Cocoa back to the 17.2 homes line (17.57 at 12/05) | Re-size 1 reads the gauges |
 | by 12/09 | REGINALD + DEWEY answers for the lender session | 25%+ of sampled association loans at listed lenders refutes "bank link not there" (session reading guide) |
 | by 12/10 | MSI-01 reading #18 | All five > 6.00 starts a re-fire clock; 2-of-5 at #17 (Cape Coral 5.67) |
 | to 12/22 | DR-4956/4957 amendment watch | Household aid for Seminole, Volusia or Lake |
-| ~12/10 | Citizens December board (date unconfirmed) | 2027 rate recommendation above zero |
+| Wed 12/09 | Citizens board (PRIMARY date) | 2027 rate recommendation above zero |
 | Dec 11 | NFIP authorization | Lapse = FEMA stops writing |
 | Wed 12/16 | FL Realtors November | Condo financed per 100 SF financed ≤22.2 (reading guide, rate-confounded) |
 | Dec 31 | SIRS deadline · BKU Call Report | $21.3M CRE 60-89 rolling to 90+ or non-accrual |

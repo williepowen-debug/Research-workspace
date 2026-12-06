@@ -1,37 +1,37 @@
 # CORAL — SCRATCH (ephemeral session handoff)
 
-**Session:** 2026-12-04 (Fri) 10:21 → ~10:35 ET — **coral-2026-12-04**, PROME prome-8d due-row wake on DOCKET line 784 (FEMA cost shift) plus line 1244's readable items; launched from `PROME/` by SendMessage spawn. Opus 5.5 in Claude Code. Boot: root CLAUDE.md (4 pages), AGENTS.md (1), USER.md (3), CORAL CLAUDE.md (6), COMPLETION_SPEC (4) via `boot_read.py` to eof; STATUS, THESIS, SCRATCH, LESSONS, CALENDAR, MEMORY whole; boot.py `--quick`; corrections rc 1 → COR-20261203-03 NO-OP; GIT_WORKTREE_PROCEDURES whole. No pull (0 behind origin; other desks' dirty files in tree). Fetches `research-bot/1.0`. **HOLD for PROME's closeout ask after delivery.**
-**Previous:** 2026-12-02 evening, coral-2026-12-02-evening.
+**Session:** 2026-12-05 (Sat) 21:54 → ~22:01+ ET — **coral-2026-12-05**, PROME prome-ba (session 6b63fab7) Saturday catch-up on Will's 21:36 ET word; launched from `PROME/` by SendMessage spawn. Opus 5.5 in Claude Code. Boot: root CLAUDE.md (4 pages), AGENTS.md (1), USER.md (3), CORAL CLAUDE.md (6), BRIEF (2) via `boot_read.py` to eof; STATUS, SCRATCH whole; CALENDAR, NEXUS_BRIEF, FLOOD_EVENTS sectionally; THESIS, LESSONS, MEMORY not re-read (no thesis-level or lesson change tonight). boot.py not run (prices pulled directly). corrections rc 1 → COR-20261205-05 NO-OP. No pull, no push (brief). Fetches `research-bot/1.0` (OpenFEMA), browser-style name (citizensfla.com, 200).
+**Previous:** 2026-12-04, coral-2026-12-04.
 
-## CHANGES SINCE 12/02 (what the world did)
+## CHANGES SINCE 12/04 (what the world did)
 
-- FEMA obligated Isaias's first public aid (11/20) at exactly 75% federal; SBA published loan notices for DR-4956 (12/01) and DR-4957 (12/03); no FEMA batch notice.
-- DeLand crested ≈6.51 ft (12/02–12/04); Cocoa falling, fc 17.2 ≈12/10.
-- Palm Beach approved $4.5M county flood aid (12/01); Volusia counts ~$40.5M damage (11/30).
-- Governor: no Amendment 3 special session (press 12/02).
+- St. Johns crests all in; none reached a building line; Cocoa back to 17.2 ≈12/11.
+- FEMA's first inspections back (335; 107 flood-damaged); household aid paid $391,971; NFIP file still 11/16.
+- Citizens board dated Wed 12/09 (primary). St. Petersburg and a dozen-plus FL governments froze or cut citing Amendment 3.
+- REGINALD put the five FL banks' loss rates on one basis; WALTER corrected the June card's five-bank "9 to 11 bps".
 
 ## WHAT I DID
 
-1. Inbox 14 of 14 → board_log, processed (184c85f4b0); COR-20261203-03 NO-OP.
-2. L784: FR + OpenFEMA reads; inference audit with 12-storm base rate; exposure table re-based; trigger worded (FEMA-agency FR notice, check-by 2027-01-15) → research L784 § 10, STATUS_DETAIL § AT, `sources/fema/2026-12-04_l784/`.
-3. L1244 items read where published (gauges, declarations, NFIP, county action, Citizens board) → STATUS flood row, CALENDAR.
-4. Caught before commit: DR-4955 household aid first summed over 10,000 of 50,537 rows ($28.05M); paged total $137.2M used everywhere.
-5. FL_BANK_WATCHLIST: USCB $137M (Q3), Popular "$6B+" unverified (cap $2.62B). KB ML-CORAL-225 to -228. NEXUS_BRIEF 12/04 block.
-6. Packet AEOLUS (one figure: DeLand crest, Cocoa fall). TERRY: none, no candidate (memo § 4). Memo `PROME/inbox/2026-12-04_from-CORAL_L784-fema-cost-share-and-L1244.md`.
+1. Inbox 6 of 6 (2 top-level + 4 WALTER) → board_log, processed; COR-20261205-05 NO-OP (no CORAL surface carried the range).
+2. Flood: one figure with AEOLUS (crests, ~$0.4B estimate); OpenFEMA refresh; ledger row refreshed, NOT re-sized (STATUS_DETAIL § AU1–AU3).
+3. Citizens board date found (citizensfla.com); A3 certification still SEARCH-NOT-FOUND.
+4. STATUS (rotated to 74% of budget), CALENDAR, NEXUS_BRIEF (12/05 block; 11/17–11/19 blocks → archive), KB ML-CORAL-229 to -231.
+5. Packet WALTER (Citizens date 12/09, not 12/07). TERRY: no packet (no material finding; re-size 1 goes to TERRY).
 
-## NEXT SESSION / OWED
+## NEXT SESSION / OWED (12/10 wake: D:L1404, D:L1244, D:L1243)
 
-- **12/09–12/16:** FLOOD RE-SIZE 1 (IHP inspections, NFIP past 11/16, PA projects; Volusia ~$40.5M county figure as a cross-check) → ledger row, note to TERRY, one figure with AEOLUS.
-- **~12/10:** Cocoa back to 17.2; Sanford crest read once falling.
-- **12/10:** association-lender session (USCB now $137M; DEWEY door check asked via PROME) + seller-gauge split + MSI #18.
-- **2027-01-15:** FEMA FR notice check (D:L784, if PROME re-bases as proposed); OpenFEMA DR-4955 shares; close L784 if unpublished.
-- Carried: IA for Seminole/Volusia/Lake (to 12/22); Citizens December board date; A3 certification by another route; OIR 2026-109 (needs OCR); FDIC P&A (United Fidelity); Pembroke Lakes; ATTOM refresh; STATUS 77% (rotate-tier advisory).
+- **12/09:** Citizens board — read the posted materials for the 2027 rate recommendation (statewide, Brevard/Broward, flood-mandate count).
+- **12/09–12/16:** FLOOD RE-SIZE 1 → ledger row, TERRY note, one figure with AEOLUS.
+- **12/10:** MSI #18; seller-gauge split (listing count, price-cut share, MSI per metro, #17 → #18); association-lender session (Miami-Dade + Broward pledges; REGINALD and DEWEY answers due 12/09).
+- **After those (D:L1404 piece 3):** A3 certification by a non-state source; Brevard/Seminole/Volusia budget squeeze; condo building insurance if a source turns up.
+- STATUS still 74% of budget: rotate ~1,300 B more to reach < 70%.
+- Carried: IH for Seminole/Volusia/Lake (to 12/22); OIR 2026-109 (OCR); FDIC P&A United Fidelity; Pembroke Lakes; ATTOM refresh.
 
 ## OPEN THREADS
 
-- Sally 2020's 90%: cumulative per-capita rule with COVID obligations? INFERRED, not read (matters for the base rate).
-- Why NWS dropped Sanford's apartment rows: UNKNOWN. MSI #17 fall driver not decomposed.
+- Valley NCO rising three quarters (28.1 bp Q3, bank level): REGINALD's to read; CORAL watches at Q4.
+- Why NWS dropped Sanford's apartment rows: UNKNOWN.
 
 ## MAIL STATE
 
-`inbox/` top-level: empty · `inbox/WALTER/`: empty at 10:27 ET · outbound: AEOLUS (one figure), PROME memo (consumed and filed by PROME), DEWEY (yes to the door check, sent directly on PROME's word). **PROME encoded 12/04:** D:L784 re-based to the FEMA-agency FR notice, check-by 2027-01-15; D:L1244 re-dated to 12/10 (rides the 12/10 wake, D:L1404). Closed out on PROME's ask.
+`inbox/` top-level: empty after this session · `inbox/WALTER/`: empty · outbound: WALTER (Citizens date), PROME memo.
