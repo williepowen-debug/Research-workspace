@@ -1,0 +1,15 @@
+2026-12-05T19:00 total 17 low 0 mid 0 high 17
+2026-12-05T20:00 total 14 low 0 mid 7 high 7
+2026-12-05T21:00 total 16 low 0 mid 17 high 0
+2026-12-05T22:00 total 12 low 0 mid 12 high 0
+2026-12-05T23:00 total 12 low 0 mid 12 high 0
+2026-12-06T00:00 total 15 low 0 mid 15 high 0
+2026-12-06T01:00 total 19 low 0 mid 19 high 0
+2026-12-06T19:00 total 35 low 0 mid 35 high 0
+2026-12-06T20:00 total 54 low 0 mid 45 high 18
+2026-12-06T21:00 total 49 low 0 mid 41 high 11
+2026-12-06T22:00 total 85 low 0 mid 37 high 69
+2026-12-06T23:00 total 100 low 0 mid 52 high 100
+2026-12-07T00:00 total 100 low 0 mid 58 high 100
+2026-12-07T01:00 total 100 low 0 mid 55 high 100
+model meta: 0.0782012939453125 25.197512 49.247658
