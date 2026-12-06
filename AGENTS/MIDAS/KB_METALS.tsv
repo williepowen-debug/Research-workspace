@@ -317,3 +317,6 @@ KB-MIDAS-316	gold,silver	Gold/silver ratio pair check, 21 closes.
 KB-MIDAS-317	gold	Gold titles and Gulf cards, combination watch.
 KB-MIDAS-318	gold,silver,platinum,palladium	Record corrections from the DAEDALUS confirm-read.
 KB-MIDAS-319	gold	WQ-847 B disposition of the Yahoo client item.
+KB-MIDAS-320	gold	WQ-854 B encode: the $4,050 rule governs while its condition holds.
+KB-MIDAS-321	gold,silver	WQ-839 A encode: March pair for the gold/silver ratio.
+KB-MIDAS-322	gold	Treasury old CSV link correction, NO-OP check.

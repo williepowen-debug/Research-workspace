@@ -28,6 +28,8 @@ class InputTests(unittest.TestCase):
     def setUp(self):
         prices = {"GC=F": 4200., "SI=F": 60., "HG=F": 6., "PL=F": 1700., "PA=F": 1150.}
         self.data = {front: history(prices[ptr]) for ptr, front in watch.FRONT_MONTHS.items()}
+        # WQ-839 A: the ratio reads its own pair (March gold and silver), not FRONT_MONTHS.
+        self.data.update({front: history(prices[ptr]) for ptr, front in watch.GSR_PAIR.items()})
         self.data.update({ptr: history(prices[ptr], 10) for ptr in prices})
         self.data["GC=F"] = history(9000., 10)  # would manufacture GSR=150
         self.data["GLD"] = history(380.)
@@ -71,17 +73,41 @@ class InputTests(unittest.TestCase):
         self.assertEqual(err, "")
 
     def test_genuine_named_contract_crossing_is_still_reported(self):
-        self.data["SIZ26.CMX"] = history(40.)
+        self.data[watch.GSR_PAIR["SI=F"]] = history(40.)
         _, out, _ = self.run_watch()
         self.assertIn("GOLD/SILVER RATIO: 105.00", out)
         self.assertIn("current RED", out)
 
     def test_named_contract_failure_never_falls_back_to_pointer(self):
-        self.data["SIZ26.CMX"] = {"error": "offline"}
+        self.data[watch.GSR_PAIR["SI=F"]] = {"error": "offline"}
         rc, out, err = self.run_watch()
         self.assertEqual(rc, 2)
         self.assertNotIn("GOLD/SILVER RATIO:", out)
         self.assertIn("GSR not graded", err)
+
+    def test_ratio_reads_the_ruled_march_pair_not_the_front_map(self):
+        # WQ-839 A: a move in December silver must not move the ratio; March silver must.
+        self.assertEqual(watch.GSR_PAIR, {"GC=F": "GCH27.CMX", "SI=F": "SIH27.CMX"})
+        self.data["SIZ26.CMX"] = history(40.)
+        _, out, _ = self.run_watch()
+        self.assertIn("GOLD/SILVER RATIO: 70.00", out)
+        self.assertIn("GCH27.CMX/SIH27.CMX", out)
+        self.data["SIH27.CMX"] = history(40.)
+        _, out, _ = self.run_watch()
+        self.assertIn("GOLD/SILVER RATIO: 105.00", out)
+
+    def test_ratio_pair_months_must_agree(self):
+        primary = watch.read_gsr_snapshot(history=self.data, today=date(2026, 10, 12))
+        self.assertEqual(watch.primary_gsr(primary), 70.)
+        primary["GC=F"]["contract"] = "GCG27.CMX"
+        with self.assertRaisesRegex(ValueError, "delivery months"):
+            watch.primary_gsr(primary)
+
+    def test_ratio_uses_the_prior_settled_row_not_the_newest(self):
+        # March gold is thin intraday: the newest (mutable) row must never bind the ratio.
+        primary = watch.read_gsr_snapshot(history=self.data, today=date(2026, 10, 12))
+        self.assertEqual(primary["GC=F"]["date"], "2026-10-12")
+        self.assertEqual(primary["GC=F"]["price"], 4200.)
 
     def test_pointer_failure_keeps_named_price_but_requires_review(self):
         self.data["GC=F"] = {"error": "pointer absent"}

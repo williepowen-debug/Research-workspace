@@ -125,8 +125,17 @@ ETF_PROXIES = {"GLD": "Gold ETF", "SLV": "Silver ETF", "CPER": "Copper ETF",
 #      design question (OPEN_ITEMS 11/27): which same-month pair grades the GSR after December.
 #      Dec GC/SI still trade (last trade late December); quote Feb/Mar beside them in reports.
 #      Review was overdue since 11/20; the old review script (curl_cffi) was not run.
+#      SETTLED 2026-12-05 by WQ-839 A (below): the GSR reads its own pair, GSR_PAIR, so the
+#      GC/SI rows here no longer bind the ratio. Rolling them is the next weekly map review.
 FRONT_MONTHS = {"GC=F": "GCZ26.CMX", "SI=F": "SIZ26.CMX", "HG=F": "HGH27.CMX",
                 "PL=F": "PLF27.NYM", "PA=F": "PAH27.NYM"}
+# --- Gold/silver ratio pair (WQ-839 A, Will 2026-12-05 23:29 ET, PROME/WILL_QUEUE.md
+# § RECENTLY DONE): both legs on the March contracts, rolled whenever silver's busiest
+# month rolls (both legs move to silver's new lead month together, at the weekly
+# hand-maintained map review); read after the close only (March gold is thin intraday:
+# the prior settled vendor row, never the newest row); the 85/90/95 lines unchanged.
+# February gold stays the $4,050 rule's contract (WQ-769 A); that is not this pair.
+GSR_PAIR = {"GC=F": "GCH27.CMX", "SI=F": "SIH27.CMX"}
 FRONT_MONTHS_REVIEW_ON = "2026-12-04"  # chosen weekly maintenance date, not an expiry
 MAX_PRIOR_BAR_AGE_DAYS = 7  # source freshness bound, not a market alarm level
 # A pointer carrying under this share of the explicit month's volume is DYING.
@@ -252,6 +261,18 @@ def primary_gsr(primary):
     if contract_month(g["contract"]) != contract_month(s["contract"]):
         raise ValueError("gold/silver delivery months disagree; no GSR band grade")
     return g["price"] / s["price"]
+
+
+def read_gsr_snapshot(history=None, today=None):
+    """Named-contract bars for the ruled GSR pair only (WQ-839 A).
+
+    Same guards as the front-month snapshot (prior settled row, freshness,
+    nonzero volume, unexpired month, metal identity); pointer rows are discarded.
+    """
+    if history is None:
+        history = read_contract_history(list(GSR_PAIR.values()), days=12)
+    primary, _, _ = read_contract_snapshot(front_months=GSR_PAIR, history=history, today=today)
+    return primary
 
 
 def copper_conjunction_context(inventory_pct):
@@ -546,15 +567,16 @@ def main():
         failures.append(f"contract-identity: {e}")
         print(f"\n  ERROR contract-identity guard FAILED: {e}", file=sys.stderr)
 
-    # --- 4. Binding gold/silver ratio: same-date, same-month named futures ---
+    # --- 4. Binding gold/silver ratio: same-date, same-month named futures (WQ-839 A pair) ---
     gsr = None
     gsr_band = None
     try:
-        gsr = primary_gsr(fut or {})
+        gsr_fut = read_gsr_snapshot()
+        gsr = primary_gsr(gsr_fut)
         gsr_band = ("RED" if gsr >= GSR_RED else
                     "ORANGE" if gsr >= GSR_ORANGE else
                     "YELLOW" if gsr >= GSR_YELLOW else "benign")
-        g, s = fut["GC=F"], fut["SI=F"]
+        g, s = gsr_fut["GC=F"], gsr_fut["SI=F"]
         print(f"\n  GOLD/SILVER RATIO: {gsr:.2f} [{g['date']}]  "
               f"{g['contract']}/{s['contract']} (MIRROR vendor Close)")
         print(f"    Bands unchanged: Y{GSR_YELLOW}/O{GSR_ORANGE}/R{GSR_RED}; current {gsr_band}.")
