@@ -77,7 +77,7 @@ CORAL's facts (memo `PROME/inbox/processed/2026-11-29_from-CORAL_sunday-night.md
 
 ## 6. Athene AI-credit read (11/26) — anything since?
 
-**Nothing published since changes it.** EDGAR (data.sec.gov, 23:05 ET 11/29): Athene Holding's last filing is the 11/12 8-K (FI deck); Apollo's last are Form 4s 11/18–11/20 and an 8-K 11/13. SoftBank: no new S&P or Moody's action found (web search 23:0x ET; S&P outlook negative since March 2026, BB+; SECONDARY, SEARCH-NOT-FOUND for anything newer). The ~$2.41B par of Q3 AI-linked buys at AAIA, SoftBank-linked SVF II $1,955.3M, stands as read; the next primary look is the FY2026 annual ~2027-03-01.
+**Nothing published since changes it.** EDGAR (data.sec.gov, 23:05 ET 11/29): Athene Holding's last filing is the 11/12 8-K (FI deck); Apollo's last are Form 4s 11/18–11/20 and an 8-K 11/13. SoftBank: no new S&P or Moody's action found (web search 23:0x ET; SECONDARY, SEARCH-NOT-FOUND for anything newer. ❌→✅ corrected 2026-12-05 on PROME's 11/30 packet: this line first said "S&P outlook negative since March 2026, BB+"; SoftBank's own 11/10 deck shows S&P BB+ with the outlook moved Negative→STABLE on 2026-07-16, Fitch BB+ Stable). The ~$2.41B par of Q3 AI-linked buys at AAIA, SoftBank-linked SVF II $1,955.3M, stands as read; the next primary look is the FY2026 annual ~2027-03-01.
 
 ## 7. Cliffwater (BROCK KB-BRK-552)
 

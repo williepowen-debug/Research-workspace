@@ -42,7 +42,7 @@ Before 01:13 ET (PROME's count) and at boot: top-level 1, WALTER 13. After: 0 an
 | WQ-756 packet | acted | §1–§2 |
 | 20261127-002 item 1 | acted | HY 377 [11/25] = level-leg input |
 | 20261127-002 item 8 | acted | Delaware "intentionally misled": matches the class action's allegation that Walter and Guggenheim sought to mislead regulators (search summary 11/29 of InvestmentNews and Claims Journal 11/19; tracker page not read); search 11/29 found **no Delaware DOI release** ⇒ ladder rung (3) NOT MET |
-| 008 / 010 / 012 | noted, combo:ai-credit-in-wrapper | SoftBank USD 5Y CDS 516–535 bp (11/26, highest since Oct 2022; 542 is the JPY contract); S&P LTV above 30% vs a 35% downgrade trigger, BB+ (REPORTED, Bloomberg relay). AAIA bought $1,955.3M par of SVF II paper in Q3, both "Z" (§0aa 11/26). CoreWeave DDTL 4.0 non-recourse |
+| 008 / 010 / 012 | noted, combo:ai-credit-in-wrapper | SoftBank USD 5Y CDS 516–535 bp (11/26, highest since Oct 2022; 542 is the JPY contract); S&P's loan-to-value, on S&P's own measure, above 30% against the 35% at which S&P considers a downgrade (not an automatic cut), BB+ (REPORTED, Bloomberg relay; reworded 2026-12-05 on PROME's 11/30 packet, first written as "a 35% downgrade trigger"; SoftBank's own-basis LTV is a different measure, 15.9% at 9/30). AAIA bought $1,955.3M par of SVF II paper in Q3, both "Z" (§0aa 11/26). CoreWeave DDTL 4.0 non-recourse |
 | 019 | noted, new combo:pension-risk-transfer | AT&T/Athene PRT case appeal request (title 11/23); appeal not confirmed by search |
 | floods, cyber, Russia, carriers, SoftBank Sept correction | skipped / info-only | not SHADE lane |
 

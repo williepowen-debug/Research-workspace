@@ -313,3 +313,8 @@ Structural-change log for SHADE architecture: docs/scripts/protocol/schema chang
 - New `TRADE.md`: DECLARED FLAT in ZHAO's form, closing DAEDALUS PR6 ask 2 (packet 2026-09-17; reading A, WQ-358 A). Cites existing letters only; no threshold, consequence or position added.
 - STATUS §10 items 0, 1 ②, 2, 3b, 3c, 3e and §3 #3, §6 NAIC row corrected; REFERENCE §2 FABN row and §3D funding / regulatory rows refreshed to the Q3 deck and the Fall-meeting secondary. NEXUS brief row on DLIC ratio #2 replaced with the 10/29 grade.
 - New research record `research/FIX_NOW_READER_SWEEP_2026-11-29.md`. Retirement scan not rerun (session bounded; last run 11/6).
+
+## 2026-12-05 — Saturday catch-up: STATUS rotation, new record, new combo themes
+
+- Rotated STATUS §0ad (11/29 night) and four closed §6 rows (NAIC Fall NM, DLIC Q3, Athene Q3 deck + AAIA Q3, C2 test) → `archive/STATUS_ROTATED_SECTIONS_2026-12-05.md` (crc32 `1797c136`, `tail -n +5`, recomputed after a first banner that counted the separator line was rebuilt); STATUS 69% of budget after.
+- New research record `research/CATCHUP_SHD03_TSHADE01_INBOX_2026-12-05.md` and snapshot `research/L673_CLOSES_END_2026-12-04_read2026-12-05.json`. `thesis/PREDICTIONS.tsv` SHD-03 → HIT. Two 11/29 research lines corrected in place (SoftBank S&P outlook and 35% wording). New combo themes in `board_log.tsv`: insurer-failures, annuities, california-insurance. spglobal.com recorded as a WQ-847 B stop. Retirement scan not rerun (session bounded; last run 11/6).

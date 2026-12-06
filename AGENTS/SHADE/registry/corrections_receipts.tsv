@@ -22,3 +22,5 @@ receipt_date	correction_id	action	note
 2026-11-29T06:27Z	COR-20261127-02	NO-OP	scope=SHADE carried none of the corrected lines, grep of STATUS, NEXUS_BRIEF, 11/26 research record and board_log on 2026-11-29; 
 2026-11-29T06:27Z	COR-20261127-03	NO-OP	scope=SHADE carried none of the corrected lines, grep of STATUS, NEXUS_BRIEF, 11/26 research record and board_log on 2026-11-29; 
 2026-11-29T06:27Z	COR-20261127-04	NO-OP	scope=SHADE carried none of the corrected lines, grep of STATUS, NEXUS_BRIEF, 11/26 research record and board_log on 2026-11-29; 
+2026-12-06T02:45Z	COR-20261201-01	NO-OP	scope=SHADE carried no Mark-to-Swap CDS level (Meta 120, Nvidia 128 or any other) on a live surface, grep of AGENTS/SHADE outside inbox finds none; read card 20261201-009 whole 2026-12-05
+2026-12-06T02:45Z	COR-20261205-05	NO-OP	scope=Nothing of SHADE rested on the five-bank 9 to 11 bps range, its only use of SIG-W-20260619-008 is board_log row 2026-06-22 citing insurance-rate and condo-visibility facts only, kill_strings grep of AGENTS/SHADE zero hits; read card 20261205-005 whole 2026-12-05
