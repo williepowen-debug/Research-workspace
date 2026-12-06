@@ -17,3 +17,7 @@ receipt_date	correction_id	action	note
 2026-11-29T19:18Z	COR-20261127-02	NO-OP	scope=GIBBS carried neither SoftBank 542 nor the CoreWeave DDTL claim. KB-GIB-079 SoftBank 466 date flagged UNVERIFIED in KB-GIB-083; 
 2026-11-29T19:18Z	COR-20261127-04	NO-OP	scope=carrier count is not a GIBBS figure and no GIBBS file carries it; 
 2026-11-29T19:18Z	COR-20261129-02	NO-OP	scope=GIBBS never carried HOMER 90 pct or the 784M figure. KB-GIB-081 cites only HOMER PDNA 1.545 to 1.496; 
+2026-12-06T02:49Z	COR-20261201-01	NO-OP	scope=figures never carried by GIBBS - KB-GIB-083 holds only the HSBC Jupiter and 56B claims, which the correction leaves standing, and no CDS level of the essay; 
+2026-12-06T02:49Z	COR-20261202-03	NO-OP	scope=BRENT SPR claim never carried by GIBBS (oil is outside the desk), no GIBBS file holds it; 
+2026-12-06T02:49Z	COR-20261202-04	NO-OP	scope=NGF27 move never carried by GIBBS, no GIBBS file holds it; 
+2026-12-06T02:49Z	COR-20261203-02	NO-OP	scope=card 001 safety-net clause never carried, GIBBS uses vendor closes for 12/03 (KB-GIB-086); 

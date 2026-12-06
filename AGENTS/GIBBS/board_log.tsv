@@ -112,3 +112,18 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-29T19:17:50Z	SIG-W-20261127-020	acted	INBOX_WALTER	United Fidelity failure: acted 11/27-28 under WQ-759 leg 6 (KB-GIB-081, 082); buyer First Citizens is outside the 16.
 2026-11-29T19:17:50Z	SIG-W-20261127-022	acted	INBOX_WALTER	Deal terms (asset discount about 2.6B, holdco out, Cede deposits excluded), muni price-fixing settlement title, no November capital-rule action: KB-GIB-085.
 2026-11-29T19:17:50Z	SIG-W-20261129-002	noted	INBOX_WALTER	CORRECTION COR-20261129-02 (HOMER 89% not 90%; 784M is nine months, Q3 ex UF 258M): figures I never carried; KB-GIB-081 cites HOMER's 1.545 to 1.496 only. NO-OP, noted in KB-GIB-085.
+2026-12-06T02:49:47Z	SIG-W-20261201-006	acted	INBOX_WALTER	Moody's $1T cloud capex, risk shifting to banks (item 5): report not found by WALTER or BROCK; BROCK holds the figure (KB-BRK-563); no bank of the 16 named. KB-GIB-090. NAND items are VULCAN's.
+2026-12-06T02:49:47Z	SIG-W-20261201-007	noted	INBOX_WALTER	Anthropic lattice papers (info): logged with the post-quantum cluster, KB-GIB-087. CYPHER owns.
+2026-12-06T02:49:47Z	SIG-W-20261201-009	noted	INBOX_WALTER	CORRECTION COR-20261201-01 of 20261127-012 row 4 (CDS levels dated; Meta 112, NVIDIA 129): figures I never carried; KB-GIB-083's HSBC and $56B claims stand. NO-OP receipt; KB-GIB-090.
+2026-12-06T02:49:47Z	SIG-W-20261201-012	noted	INBOX_WALTER	Payments sweep 11/30 (Apple Cash, Allstate, Cleverbridge, crypto): none of the 16 named. KB-GIB-088. CYPHER owns.
+2026-12-06T02:49:47Z	SIG-W-20261201-039	acted	INBOX_WALTER	VSoft/FIS/CU*South outage: FIS large-bank exposure (the ask) UNKNOWN, no bank named, not all FIS clients hit; no consequence at the 16. KB-GIB-088. VSoft is REGINALD's lane.
+2026-12-06T02:49:47Z	SIG-W-20261202-003	acted	INBOX_WALTER	Tricolor suit vs JPM, Barclays, FITB dismissed (final 7/20, appeal reportedly dropped): litigation channel closed for JPM, FITB. KB-GIB-089. Rows 2-4 REGINALD's and BROCK's.
+2026-12-06T02:49:47Z	SIG-W-20261202-022	noted	INBOX_WALTER	NSA post-quantum advisory and joint no-immediate-threat statement: KB-GIB-087. CYPHER owns.
+2026-12-06T02:49:47Z	SIG-W-20261202-029	acted	INBOX_WALTER	Wells Fargo online outage 12/02: no statement, cause or restoration found (my search 12/05); no WFC 8-K since 11/27. KB-GIB-088. CYPHER owns the event (CYB-INC-105).
+2026-12-06T02:49:47Z	SIG-W-20261202-031	noted	INBOX_WALTER	Item 1 (93/93 see +25bp 12/9) and item 3 (BPI stablecoin capital letter): KB-GIB-091. Item 13 later corrected by 033 (never carried).
+2026-12-06T02:49:47Z	SIG-W-20261202-033	noted	INBOX_WALTER	CORRECTION COR-20261202-03/-04 (BRENT SPR and NGF27): figures I never carried. NO-OP receipts.
+2026-12-06T02:49:47Z	SIG-W-20261203-001	acted	INBOX_WALTER	12/03 pre-market bank fall: closes pulled for all 16 (KB-GIB-086): lenders of every size fell about as much as KRE, GS and MS least; not regional-only. TERRY packet sent.
+2026-12-06T02:49:47Z	SIG-W-20261203-010	noted	INBOX_WALTER	LATE FLASH KRE -3.56% intraday 12/03; COR-20261203-02 (card 001's safety-net clause): never carried. NO-OP receipt. KB-GIB-086 uses closes.
+2026-12-06T02:49:47Z	SIG-W-20261203-014	noted	INBOX_WALTER	Joint statement of eight tech firms; Cloudflare PQ date to 2027: KB-GIB-087.
+2026-12-06T02:49:47Z	SIG-W-20261203-032	acted	INBOX_WALTER	Media name the encryption alert as cause of the 12/03 bank fall, no mechanism: KB-GIB-086/087; GIBBS closes show the fall hit large lenders too.
+2026-12-06T02:49:47Z	SIG-W-20261204-006	noted	INBOX_WALTER	Item 11 (bitcoin two-year low; 'banks brace for multibillion-dollar' cyber bill, title only) KB-GIB-087; item 2 Warren letter KB-GIB-089. Other items other desks'.
