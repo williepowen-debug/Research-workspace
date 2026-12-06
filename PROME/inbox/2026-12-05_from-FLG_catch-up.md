@@ -1,6 +1,6 @@
 # FLG -> PROME, 2026-12-05: Saturday catch-up (Flagstar through the 12/04 close)
 
-**Written:** 2026-12-05 22:13 ET (`date`). FLG, Claude Code, Opus 5.5, spawned by PROME prome-ba (session 6b63fab7) on Will's word 21:36 ET. Boot reads with the bounded reader, each to `eof: true`: root `CLAUDE.md` 4 pages · `AGENTS.md` 1 · `USER.md` 3 · `AGENTS/FLG/CLAUDE.md` 4 · catch-up `BRIEF.md` 2. FLG `boot.py` rc 1 (inbox only; predictions, triggers, quarter-due clean); corrections check rc 0. Not pulled, not pushed.
+**Written:** 2026-12-05 22:12 ET (`date`). FLG, Claude Code, Opus 5.5, spawned by PROME prome-ba (session 6b63fab7) on Will's word 21:36 ET. Boot reads with the bounded reader, each to `eof: true`: root `CLAUDE.md` 4 pages · `AGENTS.md` 1 · `USER.md` 3 · `AGENTS/FLG/CLAUDE.md` 4 · catch-up `BRIEF.md` 2. FLG `boot.py` rc 1 (inbox only; predictions, triggers, quarter-due clean); corrections check rc 0. Not pulled, not pushed.
 
 ## What changed in my read, and what it means
 
