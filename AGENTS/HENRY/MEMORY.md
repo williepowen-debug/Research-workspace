@@ -63,15 +63,15 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-04 Friday evening (session henry-579b; laptop WilliePOwen, Claude Code, Opus 5.5; PROME wake on D:L1227, 19:14 ET; closeout on PROME's ask)
+### CHANGES SINCE — 2026-12-05 Saturday night (session henry-sat1205; desktop, Claude Code, Opus 5.5; PROME catch-up spawn from prome-ba, 21:37 ET)
 
-- **Desktop did not launch HENRY on 12/04;** payrolls and the close graded after 19:15 ET from publisher reads. Payrolls −6K ⇒ COLD ⇒ HEN-63 re-marked 0.70 → 0.55 (0.70 scored; venues went to 96 on the hike, recorded). Close cell C (10Y par 5.01, RSP −0.07%) ⇒ graded view 50/5/10/35; DISCRETIONARY 70/5/10/15 (repair needs +2.10% by 12/9).
-- **HEN-65:** 8 of 9 FRED sessions above 6,700; FRED 12/04 cell pending; grading date moved to 12/07 (letter unchanged). Red line and broadening marker not fired 12/03; marker leg 1 met 12/04, leg 2 (FRED HY 12/04) pending.
-- **Nvidia NT 10-Q read at EDGAR:** no reported number changes; Taiwan shipments review and related-party controls are the accounting exposure; REQ-002 threads wait for the 10-Q by 12/9.
-- **STATUS rotated** verbatim (ROT-12/04 to -12/04d) to 70% of the read budget. Inbox 3 + WALTER 9 drained. Packets: PROME, TERRY. Git: see Feedback 12/04 (2b43682c45 holds PROME's files; packet in b3be86e4eb).
+- **Nothing of mine printed since henry-579b:** markets shut; FRED SP500, HY, VIXCLS and DGS10 all end at 12/03 (read 21:40 ET). HEN-65 stays PENDING (FRED 12/04 cell); marker leg 2 and the VIX 12/04 settle pending too. Nvidia: no 10-Q at EDGAR 21:41 ET.
+- **Cboe `VIX_History.csv` returned a Cloudflare HTML page** on one request 21:40 ET (worked on the laptop 12/04). Treated as a possible stop under WQ-847 B, not re-contacted; FRED VIXCLS is the settle source. Lesson: tail of a CSV pull hides an HTML block page; check the first line or the content type before trusting a pull.
+- **WALTER lane 5 drained** (001, 003, 004, 006, 007): weekend Gulf escalation logged (KB ML-HEN-294), plus reserves thread, tape-analog posts and AI supply items (ML-HEN-295 to -297); COR-20261205-06 receipted NO-OP. Odds unchanged 70 / 5 / 10 / 15 (DISCRETIONARY); forward view written in STATUS § SAT 12/05.
 
 ### NEXT SESSION
 
-1. **Mon 12/7 (FRED posts about 08:00–12:40 ET):** FRED SP500 12/04 ⇒ settle HEN-65 (RESOLVED-MISS if above 6,700; Brier 0.16; vendor fallback from 12/08) and close D:L1227 with PROME; FRED HY 12/04 ⇒ marker leg 2 (over 376 fires); Cboe VIX 12/04 settle (vendor 21.67).
-2. **Mon 12/7 close:** S&P vs 200-day 7,367 and 7,200 (the discretionary change-my-mind tests); vendor RSP and KRE vs official 16:00 close (Arca 23x5 from 12/6 21:00 ET).
-3. **Wed 12/9:** FOMC (HEN-63) + 12/02 grading order + Nvidia 10-Q (VULCAN grades). CPI 12/10; PPI 12/15; `credit_monitor.py` repair PENDING; ECON_CALENDAR rebuild before 12/21.
+1. **Sun 12/6 18:00 ET:** Brent at the futures open against the weekend Gulf news (BRENT reads it; my test is the Monday close).
+2. **Mon 12/7 (FRED posts about 08:00–12:40 ET):** FRED SP500 12/04 ⇒ settle HEN-65 (RESOLVED-MISS if above 6,700; Brier 0.16; vendor fallback from 12/08) and close D:L1227 with PROME; FRED HY 12/04 ⇒ marker leg 2 (over 376 fires); VIX 12/04 settle from FRED VIXCLS.
+3. **Mon 12/7 close:** S&P vs 200-day 7,367 and 7,200 (the change-my-mind tests); vendor RSP and KRE vs official 16:00 close (Arca 23x5 from 12/6 21:00 ET).
+4. **Wed 12/9:** FOMC (HEN-63) + 12/02 grading order + Nvidia 10-Q (VULCAN grades; my earnings-quality threads). CPI 12/10; PPI 12/15; `credit_monitor.py` repair PENDING; ECON_CALENDAR rebuild before 12/21.
