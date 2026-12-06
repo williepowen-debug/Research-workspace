@@ -24,7 +24,7 @@ Canonical numbers: [STATUS](STATUS.md). KB-VIO-424, KB-VIO-425.
 
 ## CALIBRATION
 
-- **Convergence:** 29/50 [12/05 on History 12/04], from 28/50 [12/02]. Not a probability.
+- **Convergence:** 29/50 [12/05 on History 12/04], up one point (positioning down; VVIX and front curve up). Not a probability.
 - **Registered:** VIO-PRED-12 VIX close under 20.00 on 12/10, 40% (base 53%); VIO-PRED-13 any close at 25.00 or higher 12/07 to 12/11, 25% (base 25%); VIO-PRED-11 (close over 35.89 by 12/16, frozen 50%) my view about 5%.
 - **Unscored:** current view on -12 about 35%, -13 about 30% (Gulf weekend); coiled spring arms 12/16 to 12/22 about 40%; VIX close ≥ 23.89 by 3/3/2027 45% (to TERRY 12/03).
 
