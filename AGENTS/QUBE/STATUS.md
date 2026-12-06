@@ -1,6 +1,6 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-06 18:35 EST (Sunday boot in Will's window; markets closed, last settled close 654.41 on Fri 12/04). No new settled bar since Saturday's routine (as-of 12/04), so the routine, options snapshot and stack were not re-run (the options gap is logged). Correction COR-20261205-08 receipted NO-OP; OBS-QUB-081 (Sunday futures open). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.**
+**Last Updated: 2026-12-06 18:32 EST (Sunday boot in Will's window; markets closed, last settled close 654.41 on Fri 12/04). No new settled bar since Saturday's routine (as-of 12/04), so the routine, options snapshot and stack were not re-run (the options gap is logged). Correction COR-20261205-08 receipted NO-OP; OBS-QUB-081 (Sunday futures open). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.**
 
 ## Current judgment
 
@@ -110,7 +110,7 @@ QUB-01 resolves 2027-01-15. Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027
 
 Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, open interest, event box) plus the fleet index: `collection/DATA_MAP.md`. Next index event: Nasdaq-100 annual reconstitution announcement after the close Fri 12/11, effective Mon 12/21 (derived from Nasdaq's rules). Next top-10 results: Micron 12/17 (vendor date; VULCAN agrees).
 
-## BOTTOM LINE — 2026-12-06 18:35 EST (boot session, Sunday)
+## BOTTOM LINE — 2026-12-06 18:32 EST (boot session, Sunday)
 
 - **WORK:** boot; inbox and WALTER folder empty; `collection/from-will/` has nothing new (19 images, all filed 12/02). OBS-QUB-081: Sunday 18:21 ET futures after the Gulf weekend, NQ +0.44% and ES +0.19% vs the 12/04 vendor bar, crude -0.13% (intraday, 10-minute delayed, first 20 minutes). Routine, options snapshot and stack NOT run: no session has closed since Saturday's as-of-12/04 run (options gap logged in `collection/options/README.md`). No question advanced: testing stopped (new questions on Will's word), Q2 blocked.
 - **CHECKS:** price live from fetch.py: QQQ 654.41 [Fri 12/04 settled close; Sunday, no newer bar]. Corrections rc 1 then 0 (COR-20261205-08, a Florida insurer's board date, receipted NO-OP); ledger staleness rc 0; read cap rc 0 (STATUS 70% of budget). QUB-01 not due (2027-01-15).
