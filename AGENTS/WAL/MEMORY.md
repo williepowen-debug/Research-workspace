@@ -1,4 +1,24 @@
-## Session Notes — current handoff, November 29 2026 night (PROME Sunday-night drain)
+## Session Notes — current handoff, December 5 2026 night (PROME Saturday catch-up)
+
+**⚠️ Open question:** the $99M secured-office credit is still NO-VERDICT, carried to the Q4 call. New tonight: in Plaza Continental, Sunwest Bank replaced the FDIC receiver on Nano's Ontario lien (#133, H2 on its title, Ontario B1 → B2) and #132 is Western Alliance Bank's own objection; grounds unread.
+
+**LAST SESSION (12/05 from 22:02 ET, Claude Code, Opus 5.5, in-process desk session launched by PROME prome-ba, desktop; no pull, no push, PROME pushes):**
+- Boot: 4 instruction files read to eof (root 4 pages, AGENTS 1, USER 3, charter 4), plus the shim and BRIEF. Checks: ledger staleness rc 1 (PREDICTIONS oldest clock 10/19, expected); KB expiry 12 past at boot → 0 (each extended with a reason); drift: 3 known identities + history-review date passed (not reviewed tonight); predictions due rc 0; corrections rc 0; boot.py rc 1 (the graded 10-Q attention line); no WAL filing 11/28–12/05.
+- Inbox 1 at the 22:02 census, 2 after DEWEY's 22:05 packet → 0 (PROME 12/02 NYSCEF answer; DEWEY Plaza #132/#133). WALTER lane 0.
+- Price WAL $66.10 [12/04], 13.71% under EV; residual to KRE −0.75pp over 11/30–12/04; WAL-PA +3.99% (KB-304). TERRY packet sent (NOT-FIRED tradeability read).
+- Evidence file for the 12/08 review: `research/2026-12-05_vector-review-evidence-file.md`. STATUS rotated to 69% of budget.
+- Unchanged: v2.5 weights, EV, PT, scores, grades, gates.
+
+**NEXT SESSION:**
+1. **Evidence-based vector and composite review**, first session on or after Tue 12/08 (DOCKET lines 1327 and 1382, one review registered twice): start from the evidence file; scores by evidence (C10), weights to Will.
+2. **Plaza Continental 12/07 hearings** (DEWEY reads from 12/08, feed lag to 12/10): ruling on WAL's #132, terms (H7, H11), sale/price (H8), avoidance (H9).
+3. **Stupin §523 hearing Wed 12/9 11:00 AM PT** (KB-255). **FOMC Wed 12/9** against KB-289.
+4. **FINRA** 11/28 settlement into MARKET_TRACKER; **re-pin WAL-03/06** when the Q4 date is announced.
+5. **Carried:** the 3 drift identities (history-review date passed; review, never edit frozen content); hotel franchise finance read (WAL-04); Makhijani dates (KB-203, not verifiable without a token).
+
+**Will-only dependencies → STATUS § OPERATOR DEPENDENCIES** (NYSCEF closed 12/02 by PROME; none re-asked).
+
+## Prior session notes — November 29 2026 night (PROME Sunday-night drain)
 
 **⚠️ Open question:** the $99M secured-office credit is still NO-VERDICT, carried to the Q4 call. Unchanged tonight.
 
@@ -28,48 +48,4 @@
 
 **Will-only dependencies → STATUS § OPERATOR DEPENDENCIES** (unchanged; none re-asked).
 
-## Prior session notes — November 27 2026 (United Fidelity read-across, WQ-759 legs 5 and 6)
-
-**⚠️ Open question:** the $99M secured-office credit is still NO-VERDICT, carried to the Q4 call. New tonight: the United Fidelity failure has no disclosed path to WAL (sponsor names NOT FOUND in WAL filings; multifamily 0.94% of loans; brokered 6.9% of deposits, well-capitalized). The first market evidence is Mon 11/30.
-
-**LAST SESSION (11/27 22:54–~23:59 ET, closeout 11/28 20:4x ET on Will's word, Claude Code, Opus 5.5, Will's own WAL window):**
-- Closeout 11/28: inboxes re-listed, 0 both lanes; REGINALD_CHANNEL pointer on the RCON2365/G803 basis trap; PROME messaged (prome-80); all commits on origin.
-- Boot: 5 instruction files read. Checks: ledger staleness rc 1 (PREDICTIONS oldest clock 10/19, POSITIONS 35d, both expected); KB expiry rc 0; drift rc 0 (3 known identities); predictions due rc 0; corrections rc 0; boot.py rc 1 (the 10-Q attention line, already graded). Inbox empty both lanes. HEAD = origin/master at boot; foreign dirt (CORAL, HOMER, REGINALD, TERRY) untouched.
-- Price: 11/27 half-session close $71.38, 6.81% under EV; KRE $70.35. The close came before the failure was announced.
-- Task: PROME prome-80 relayed WQ-759 RULED A (verified at WILL_QUEUE row 759). Leg 6 NOT FOUND; leg 5 no evidence tonight. KB-302 (combo:bank-credit-breadth), `research/2026-11-27_united-fidelity-legs-5-6.md`, packet `PROME/inbox/2026-11-27_from-WAL_united-fidelity-legs-5-6.md`. No TERRY packet (not material; TERRY's NO CARD b521f8025b stands).
-- Basis trap found: Call Report RCON2365 $15.4B → $5.6B is reciprocal reclassification ($10.2B RCONG803 at Q2), not an outflow.
-- Unchanged: v2.5 weights, EV, PT, scores, frozen grades, positions.
-
-**NEXT SESSION:**
-1. **Mon 11/30 tape** (plan leg 8, REGINALD/HENRY own it): read WAL against KRE and SPY for the United Fidelity leg 5 tell; review KB-302 again 12/11 (H.8).
-2. **Plaza Continental 12/1 status report and 12/7 hearings** (DEWEY reads, DOCKET L517): apply H1–H11 (KB-297).
-3. **Stupin §523 hearing Wed 12/9 11:00 AM** (KB-255).
-4. **Re-pin WAL-03 and WAL-06** when the Q4 print date is announced.
-5. **Carried:** the evidence-based vector/composite review, the hotel franchise finance read (WAL-04), the mid-December FOMC against KB-289, the Makhijani 11/30 date (not re-verified; CourtListener needs Will's token), the 3 drift identities (review, never edit frozen content).
-
-**Will-only dependencies → STATUS § OPERATOR DEPENDENCIES** (unchanged; none re-asked).
-
-## Prior session notes — November 26 2026 (PROME inbox drain, WQ-206 aged asks)
-
-**⚠️ Open question:** the $99M secured-office credit is still NO-VERDICT, carried to the Q4 call; nothing on it has been disclosed since the Q2 call. New this session: WAL's $7,029M mortgage finance book is first among REGINALD's 14 banks against Tier 1 and clean on every reported metric. Its warehouse-versus-MSR split and its borrowers are not disclosed.
-
-**LAST SESSION (11/26 22:24–~23:00 ET, Claude Code, Opus 5.5, in-process desk session launched by PROME):**
-- Authority: aged-ask drain (WQ-206, drain only) plus Will's 11:38 ET "catching up on any missed signals". No pull and no push (PROME pushes); the WALTER window was live; the shared index was briefly locked twice (transient, retried).
-- Boot: 4 instruction files read to eof (root 4 pages, AGENTS 1, USER 3, charter 4). Checks: ledger staleness rc 0; KB expiry 100/197 past at boot; corrections rc 0; boot.py rc 1 (holiday price vintage plus a tracker refresh due).
-- Price: 11/25 close $70.76, 7.62% under EV; KRE $69.83. WAL −7.26% vs KRE −4.46% since 11/10. No WAL fact behind the move (EDGAR 10/28–11/26: KB-299).
-- Inbox 8 → 0: KB-297 (Plaza 11/17–11/26, NO-VERDICT) and KB-298 (mortgage finance, verified at the 10-Q). TERRY got grades (ROLL70 WRONG, Sep-18 pair WRONG). PROME got the KB answer. REGINALD got an ACK plus 3 stale $7.155B cites. Atlas SP figure withdrawn in THESIS (CHANGELOG 11/26), FRAUD riders and RETIRED_CLAIMS.
-- KB hygiene: 100 expired rows judged one by one: 78 SUPERSEDED, 22 extended with reasons, 6 refreshed at the Q3 10-Q. New KB-300 (CRE-NOO types and maturities) and KB-301 (pledged loans, uninsured deposits).
-- Combination watch: charter line added (step 7c, C4). New theme nonbank-mortgage-lenders; KB-291 updated.
-- STATUS: the stale Robinhood-guard row was corrected (GATE-TERRY-ROLL70-EXIT RETIRED 11/5, WQ-610 A); 11/16 and 11/11 sections rotated to `archive/STATUS_rotation_2026-11-26.md`.
-- Unchanged: v2.5 weights, EV, PT, scores, frozen grades, positions.
-
-**NEXT SESSION:**
-1. **Plaza Continental 12/1 status report and 12/7 hearings** (DEWEY reads, DOCKET L517): apply H1–H11 (KB-297).
-2. **Stupin §523 hearing Wed 12/9 11:00 AM** (KB-255).
-3. **Re-pin WAL-03 and WAL-06** when the Q4 print date is announced.
-4. **Carried:** the evidence-based vector/composite review, the hotel franchise finance read (WAL-04), the mid-December FOMC against KB-289, the Makhijani 11/30 date (not re-verified; CourtListener needs Will's token).
-5. **Drift check:** 3 new claim identities remain (the frozen SYNTHESIS_V2 Atlas line, KB-288 '+2.6%' and the rate-read '+2.6%', the last two false positives). Review them; do not edit frozen content.
-
-**Will-only dependencies → STATUS § OPERATOR DEPENDENCIES** (unchanged; none re-asked).
-
-**Older handoffs:** `archive/MEMORY_rotation_2026-11-27.md` (11/16); `archive/MEMORY_rotation_2026-11-26.md` (11/11) and `archive/MEMORY_rotation_2026-11-16.md` (11/04 and earlier).
+**Older handoffs:** `archive/MEMORY_rotation_2026-12-05.md` (11/27 and 11/26); `archive/MEMORY_rotation_2026-11-27.md` (11/16); `archive/MEMORY_rotation_2026-11-26.md` (11/11) and `archive/MEMORY_rotation_2026-11-16.md` (11/04 and earlier).
