@@ -11,3 +11,7 @@ Moved VERBATIM from `thesis/PREDICTIONS.tsv` line 3 on 2026-12-02 (osprey-1202, 
 Second move, 2026-12-02 17:54 ET (osprey-1202, at OSP-14 registration): the 2026-11-20 scoreboard line (with its 11/19 and 11/18 prior stamps), superseded by the 2026-12-02 stamp. crc32 of the line below (bytes, without newline): 330441164
 
 # As of 2026-11-20: 4 CONFIRMED / 4 FAILED / 0 PARTIALLY / 0 VOIDED / 5 OPEN (OSP-08 resolved FAILED 11/20 on RU-20261111-UST-LUGA-PORT under WQ-669 A, KB-OSPREY-309; OSP-12 re-marked 50->60 and OSP-10 re-marked 60->90 under WQ-112, first calls retained; OSP-13 registered 11/20; open OSP-09, -10, -11, -12, -13). || PRIOR STAMP As of 2026-11-19: 4 CONFIRMED / 3 FAILED / 0 PARTIALLY / 0 VOIDED / 5 OPEN (OSP-12 registered 11/19, KB-OSPREY-305; OSP-08 grades on or after 11/20; OSP-09, -10, -11 open). || PRIOR STAMP As of 2026-11-18: 4 CONFIRMED / 3 FAILED / 0 PARTIALLY / 0 VOIDED / 4 OPEN (OSP-07 resolved CONFIRMED 11/18 on RU-20261103-YANOS-YAROSLAVL, KB-OSPREY-296; OSP-08 grades on or after 11/20; OSP-09, -10, -11 open).
+
+## Appended 2026-12-07 (osprey-36de): the 2026-12-02 header stamp, moved verbatim
+
+# As of 2026-12-02: 4 CONFIRMED / 4 FAILED / 0 PARTIALLY / 0 VOIDED / 6 OPEN (OSP-14 registered 12/02, KB-OSPREY-353; open OSP-09 to -14). Prior stamps (2026-11-20 and older) -> archive/PREDICTIONS_HEADER_ROTATED_2026-12-02.md.

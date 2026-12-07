@@ -13,3 +13,4 @@ receipt_date	correction_id	action	note
 2026-11-29T18:56Z	COR-20261127-03	APPLIED	artifact=AGENTS/OSPREY/workbook/KB.tsv#KB-OSPREY-324; validation_ref=NONE; 
 2026-12-02T22:00Z	COR-20261202-03	NO-OP	scope=OSPREY logged neither SIG-W-20261202-031 item 13 (US SPR claim, BRENT owns) nor the card 028 NGF27 figure (Hormuz LNG carrier, FALCON owns). Nothing to replace. Checked KB.tsv and STATUS 2026-12-02.; 
 2026-12-02T22:00Z	COR-20261202-04	NO-OP	scope=OSPREY logged neither SIG-W-20261202-031 item 13 (US SPR claim, BRENT owns) nor the card 028 NGF27 figure (Hormuz LNG carrier, FALCON owns). Nothing to replace. Checked KB.tsv and STATUS 2026-12-02.; 
+2026-12-07T14:32Z	COR-20261205-08	NO-OP	scope=OSPREY used only row 14 of card 007 (KB-366e, black-sea-exit). Row 3 (Citizens board date) never entered an OSPREY record; 
