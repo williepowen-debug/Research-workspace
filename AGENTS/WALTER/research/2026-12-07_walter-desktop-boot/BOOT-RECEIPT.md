@@ -32,7 +32,7 @@ Stamped 2026-12-07T14:41:11Z (from date). Runtime: Claude Code, Opus 5.5 (claude
 
 | ID | Precedence | What |
 |---|---|---|
-| SIG-W-20261207-001 | PRIORITY | Nvidia down about 7% at the open; FARA report; hearings 12/8 and 12/10; 10-Q due 12/9 |
+| SIG-W-20261207-001 | PRIORITY | Nvidia down about 7% at the open; FARA report; 10-Q due 12/9 (hearing dates corrected by -005: one classified House hearing Thu 12/10) |
 | SIG-W-20261207-002 | ROUTINE | Small items, morning intake (17 rows) |
 | SIG-W-20261207-003 | PRIORITY | Gulf weekend: Nave Andromeda death (owner, unconfirmed by JMIC), Desh Viraat, Fogas disabled by CENTCOM; anchor_unverified_as_of 2026-11-30 |
 | SIG-W-20261207-004 | ROUTINE | Will's X bookmarks (7 rows) |

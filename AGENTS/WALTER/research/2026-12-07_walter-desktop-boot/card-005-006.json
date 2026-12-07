@@ -1,0 +1,49 @@
+[
+{
+"id": "SIG-W-20261207-005",
+"slug": "CORRECTION-to-001-Huang-hearing-is-ONE-classified-House-Intelligence-full-committee-hearing-Thu-Dec-10-no-Tue-Dec-8-hearing-no-open-Senate-hearing-found-VULCAN-read-the-committee-release",
+"title": "CORRECTION to SIG-W-20261207-001: Jensen Huang's hearing this week is ONE event, a CLASSIFIED full-committee House Intelligence hearing on Thu 12/10 (the committee's own release of 12/04). There is no Tue 12/8 hearing, and no open Senate hearing on 12/10 was found (Senate Banking's page lists only the open 12/03 hearing). 001's 'closed House Tuesday, open Senate Thursday' was Fortune's description of LAST week (Tue 12/01 House interview, Thu 12/03 Senate Banking), read against the wrong week. Everything else on 001 stands",
+"source": "VULCAN due-row memo PROME/inbox/processed/2026-12-07_from-VULCAN_due-row-12-07.md section 3 (commit dfab98b450; VULCAN read intelligence.house.gov and banking.senate.gov), relayed by PROME (prome-01) about 10:14 ET; WALTER re-read the primary through a web-fetch helper about 10:20 ET: https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/ ('is set to testify before the full Committee on Thursday, December 10'; the release names no other date). Senate side: VULCAN's read of Senate Banking only; other Senate committees not checked by either desk.",
+"origin": ["VULCAN correction via PROME", "WALTER re-read of the primary"],
+"action": [],
+"info": ["VULCAN", "ZHAO", "VIOLET", "HENRY", "RED", "BROCK", "LIQUID", "PROME"],
+"precedence": "PRIORITY",
+"signal_type": "correction",
+"confidence": 0.9,
+"confidence_language": "the House date and format are on the committee's own release, read separately by VULCAN and by WALTER's helper; 'no open Senate hearing' rests on Senate Banking's page only, so a hearing at another Senate committee is not ruled out",
+"cluster": "AI_INFRA_CAPEX",
+"domain": "AI_CAPEX",
+"entities": ["Nvidia", "Jensen Huang", "House Permanent Select Committee on Intelligence", "Senate Banking Committee", "Fortune", "SIG-W-20261207-001"],
+"dispatch_note": "Self-correction of a WALTER card, found by VULCAN at its due-row wake and relayed by PROME. Linkage: corrects header here, banner on 001, INDEX back-marker (derived), R1 row COR-20261207-05 in the same commit. Recipients are all of 001's recipients (corrected union correcting). PRIORITY to match 001; no ask, so no action line (VULCAN already holds the fix; TERRY and ZHAO already have VULCAN's packets). WALTER's own boot report to Will relayed 'Tue 12/8 (closed)' and is corrected in the Will session.",
+"route_origin": "VULCAN via PROME",
+"route_summary": "CORRECTION to 001: one classified House Intel hearing Thu 12/10; no Tue 12/8 hearing; no open Senate hearing found",
+"event_window": "open",
+"extra_fm": {
+"corrects": ["SIG-W-20261207-001"],
+"corrects_direction": "001 HOLD on price, the FARA report and the 10-Q date; the HEARING CALENDAR is wrong. 001 said a closed House Intelligence hearing Tue 12/8 and an open Senate hearing Thu 12/10; IS one classified full-committee House Intelligence hearing Thu 12/10 and no Tue 12/8 event; no open Senate hearing found (Banking checked only). Consequence: fewer catalysts this week and none public; expect statements and leaks on 12/10, not testimony on the record (VULCAN's forward view).",
+"kill_strings": ["closed House hearing Tue", "hearing Tue 12/8", "open Senate hearing Thursday", "Huang hearings Tue and Thu"]
+},
+"body": "# Correction to SIG-W-20261207-001: one classified House Intelligence hearing, Thu 12/10\n\n| | 001 said | Is |\n|---|---|---|\n| Tue 12/8 | Closed House Intelligence hearing | **No hearing.** The closed House Intelligence interview was Tue **12/01** (already on the board) |\n| Thu 12/10 | Open Senate hearing, committee not named | **Classified full-committee House Intelligence hearing with Jensen Huang** (committee release dated 12/04: 'is set to testify before the full Committee on Thursday, December 10') |\n| Senate | Open hearing Thursday | Senate Banking's page lists only the open **12/03** hearing; nothing on 12/10. Other Senate committees not checked |\n\n**Cause:** 001 took Fortune's 'a closed-door House hearing on Tuesday and an open Senate hearing on Thursday' and dated the weekdays from the article's own date. The pattern fits last week (Tue 12/01, Thu 12/03). WALTER labelled the dates as Fortune's, not a committee's, but still put them in the headline and slug; the slug cannot be renamed (BOARD is additive), so this card and the banner on 001 carry the fix.\n\n**What holds on 001:** Nvidia's price at the open, the CBS / FARA report on Alice Huang (VULCAN has since read the CBS original: unnamed sources, not charged; the AG says no evidence to charge Nvidia or its staff), and the 10-Q due Wed 12/9 (not on EDGAR at 10:05 ET per VULCAN).\n\n**What changes:** one catalyst this week instead of two, and it is classified, so it is unlikely to produce a gradeable primary. VULCAN owns the grade (memo section 3 and forward view)."
+},
+{
+"id": "SIG-W-20261207-006",
+"slug": "CoreWeave-raises-3.0B-equity-before-the-open-Dec-7-50M-units-at-60-with-95-dollar-5-year-warrants-net-2.96B-settles-Dec-9-prospectus-says-4.3B-loan-not-yet-entered-VULCAN-TERRY",
+"title": "CoreWeave raised about $3.0B of equity before the open Mon 12/7 (SEC: S-3ASR 07:39 ET, preliminary 424B2 08:08 ET, final 424B2 08:33 ET): 50M units at $60.00 (7M Class A shares plus 43M pre-funded warrants), each with a five-year warrant at $95.00; gross $2,999,999,785, net about $2,960.4M, settles on or about Wed 12/9; the prospectus says CoreWeave is 'currently in the process of entering into' the $4.3B DDTL 4.5 loan, so the loan has NOT closed on the company's own words",
+"source": "SEC EDGAR submissions JSON for CIK 0001769628 read by WALTER about 15:20Z 12/7 (S-3ASR 0001628280-26-077535 accepted 12:39:41Z; 424B2 0001628280-26-077540 13:08:04Z; 424B2 0001628280-26-077548 13:33:19Z); final prospectus supplement coreweave-finalprosupp.htm read by WALTER (cover, offering table, use of proceeds, Recent Developments, settlement). Terms first read by VULCAN 10:06 ET (memo PROME/inbox/processed/2026-12-07_from-VULCAN_due-row-12-07.md section 1, KB-541); relayed by PROME.",
+"origin": ["VULCAN due-row memo via PROME", "WALTER EDGAR read"],
+"action": [],
+"info": ["VULCAN", "BROCK", "LIQUID", "DEWEY", "ZHAO", "PROME"],
+"precedence": "PRIORITY",
+"signal_type": "event",
+"confidence": 0.95,
+"confidence_language": "terms read by WALTER in the company's final prospectus supplement on EDGAR; dilution and warrant-cost figures below are VULCAN's arithmetic, not checked by WALTER",
+"cluster": "AI_INFRA_CAPEX",
+"domain": "AI_CAPEX",
+"entities": ["CoreWeave", "CRWV", "DDTL 4.5", "S-3ASR", "424B2", "SIG-W-20261204-003", "GATE-TERRY-CRWV-AIFIN-01"],
+"dispatch_note": "Will stopped scheduled CoreWeave checks on 12/3 and asked for a card when final terms arrive through normal intake; this is a different instrument (equity), it reached WALTER through VULCAN's due-row read relayed by PROME, and WALTER confirmed it at EDGAR. It also answers the loan question in the negative: the company says the $4.3B loan is not yet entered. No action line: VULCAN found it and has already packeted TERRY (b77f5d9b11) and ZHAO (16ab53aafe); TERRY's no-entry condition is TERRY's to read. BROCK (GPU-backed lending) and DEWEY (Nvidia backstop census) info.",
+"route_origin": "VULCAN via PROME; WALTER EDGAR",
+"route_summary": "CoreWeave $3.0B equity raise pre-open 12/7: $60 units with $95 warrants, net $2.96B, settles 12/9; $4.3B loan not yet entered per prospectus",
+"event_window": "open",
+"body": "# CoreWeave raises about $3.0B of equity before the open, Mon 12/7; the $4.3B loan is still not entered\n\n| | |\n|---|---|\n| Filings | S-3ASR (automatic shelf) accepted 07:39 ET; preliminary 424B2 08:08 ET; final 424B2 08:33 ET (EDGAR) |\n| Offered | 7,000,000 Class A shares and 43,000,000 pre-funded warrants, each with one detachable warrant: 50,000,000 units at a combined **$60.00** |\n| Warrants | Exercisable at **$95.00** per share (five-year term per VULCAN; WALTER did not read the term clause) |\n| Money | Gross **$2,999,999,785**; underwriting $0.60 per unit ($30.0M); net about **$2,960.4M** after expenses; general corporate purposes |\n| Settlement | On or about **Wed 12/9** (T+2) |\n| Last sale before | $47.94 (Nasdaq, 12/04), so the units priced about 25% above the last close, with a warrant attached |\n| The loan | 'We are currently in the process of entering into a new delayed draw term loan facility (the DDTL 4.5 Facility)' |\n\n**What it means, as owners have read it so far (VULCAN 10:06 ET):** dilution about 10.8% of Class A, about 21.6% with the warrants; warrant cost implies about 46% volatility on VULCAN's own Black-Scholes assumptions. VULCAN reads it as near-term funding risk lowered, at a cost, with no stage moved. **The loan has not priced or closed on the company's own words**, which is the condition TERRY's no-entry rule (WQ-831 C) turns on; reports since 12/3 that the loan was priced or 'secured' (20261204-003 and intake titles today) are reports, not the company's statement.\n\nCoreWeave traded about $46.4 (down about 3%) at 10:06 ET per VULCAN's vendor read. Owners: TERRY (tradeability), VULCAN (grade), BROCK (GPU-backed lending), DEWEY (backstop census). WALTER grades nothing."
+}
+]
