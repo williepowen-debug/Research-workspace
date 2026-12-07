@@ -1,0 +1,10 @@
+# TERRY STATUS ARCHIVE — 2026-12-07 (FROZEN — not maintained; STATUS.md is canonical, do not cite rows as current)
+
+Rotated 2026-12-07 10:3x EST (PROME due-row wake prome-01 36de6670, TERRY terry-36de) from `STATUS.md` pre-rotation lines 3–8: the 2026-12-05 23:4x EST CURRENT STATE block. Verbatim, contiguous, body only; crc32 `006b523c`, 1,649 B (first line through last, no trailing newline). Legs restated in the 2026-12-07 block: the CRWV card state, the drain, the carried CAL rows and the KRE/USO position notes.
+
+> ## ★ CURRENT STATE — 2026-12-05 23:4x EST (PROME ruling-encode terry-e705, laptop; D:L1479) · Claude Code, Claude Opus 5.5. **NO ORDER. $0.** Memo `PROME/inbox/2026-12-05_from-TERRY_ruling-encode.md`.
+> - **USO card IDEA-USO-GHAWAR-DEC05: CLOSED — DECLINED by Will (WQ-848 B, 2026-12-05 23:29 ET); never filled, $0, no order.** Card header, `SETUPS.tsv`, `INDEX.md`, `TRADE_BOOK.md` and `CARD_LEDGER.tsv` carry it. The idea stays on `setups/WORTH_A_LOOK.md` as LOOK-USO-GHAWAR-DEC04, odds locked 0.15 for a primary-sourced Saudi crude cut by 12/18 (CAL-0016), graded 12/18 either way. CAL-0017 (the trigger) graded 1 on 12/05. A revival is Will's word, re-priced from scratch.
+> - **CRWV ×1 APPROVED NOT-FIRED (card §8n):** 12/04 NOT FIRED on leg (a) ($47.94, red); leg (b) 1,211 clean MET, PROVISIONAL, set before the Nvidia NT 10-Q (NEXUS 12/05). A green close ≥ $48.00 Mon 12/07 completes T1 on the 12/04 print, but WQ-831 C blocks any order without a loan pricing source (none at EDGAR 12/05). Lapse 12/11 close.
+> - **Yen note addendum done 12/05 (D:L1466):** 65% labelled SAM's estimate, n=1; NO CARD unchanged.
+> - **Drain 12/05 23:4x:** 2 packets (PROME ruling WQ-848 B, acted; NEXUS effective count, noted, NO CARD), census 2 to 0; small items to combos BEAR-PREMISE-EROSION and AI-FINANCING-EPICENTRE. Earlier 12/05 night: 33 packets + SIG-W-20261205-006.
+> - **Carried:** CAL-0010 (12/11), CAL-0011/0012 (2/19), CAL-0014 (12/31), CAL-0015 (2/17), CAL-0016 (12/18). KRE puts card MGMT-KRE-PUTS-DEC03 is Will's. USO 145C/139C dispositions `[POSITION_STATE_UNKNOWN]`. `ledger_sweep.py` check E substring defect STILL UNRESOLVED.

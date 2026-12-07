@@ -18,6 +18,7 @@
 | RH1105, RH1127 | `AGENTS/TERRY/research/2026-11-05_robinhood-capture/TRANSCRIPTION.md`, `.../2026-11-27_robinhood-capture/TRANSCRIPTION.md` |
 | C1201, C1202 | `AGENTS/TERRY/research/2026-12-01_broker-captures/TRANSCRIPTION.md`, `.../2026-12-02_broker-captures/TRANSCRIPTION.md` |
 | Q1204 | `AGENTS/TERRY/inbox/processed/2026-12-04_from-QUBE_will-qqq-chart-capture-two-puts.md` and its `.png` (Will's chart capture posted in QUBE's window 12/04 15:03 ET; QUBE's transcription, checked against the image by TERRY 12/04) |
+| Q1207 | `AGENTS/TERRY/inbox/processed/2026-12-07_from-QUBE_will-qqq-chart-capture-1030-put.md` and its `.png` (Will's chart capture posted in QUBE's window 12/07 10:30 ET; QUBE's transcription, checked against the image by TERRY 12/07) |
 | FS | `FORGE/STATUS.md` (HEAD, 12/02 reconcile) |
 | FR0910 ... FR1127 | `FORGE/_archive/STATUS_ROTATION_2026-MM-DD.md` |
 | REC0829 | `FORGE/_archive/RECONCILE_2026-08-29_RECORD.md` |
@@ -120,7 +121,7 @@
 | 75 | not shown (after 12/01 capture) | RH | QQQ Dec-02 657P | 1 | ≈$54 (DERIVED) | own (no card, D-108) | held at the 12/02 capture | — | OPEN at 12/02 | B, D | C1202:11; FS:90, 123 |
 | 76 | not shown (after 12/01 capture) | RH | QQQ Dec-03 655P | 1 | ≈$125 (DERIVED) | own (no card, D-108) | held at the 12/02 capture | — | OPEN at 12/02 | B, D | C1202:13; FS:92, 123 |
 | 77 | not shown | UNKNOWN (chart platform; broker not named on the capture) | QQQ Dec-04 put, strike UNKNOWN | 1 ("+1") | not shown | own (no card) | tag "+1 12/4 Put", "▲ $252.00" on Will's 12/04 15:03 ET chart capture; what the ▲ figure measures is UNKNOWN; tag drawn at about 659, which is NOT read as a strike | — | OPEN at the 12/04 15:03 ET capture; disposition not shown | B | Q1204 |
-| 78 | not shown | UNKNOWN (same capture) | QQQ Dec-07 put, strike UNKNOWN | 1 ("+1") | not shown | own (no card) | tag "+1 12/7 Put", "▲ $64.00" on the same capture; ▲ field UNKNOWN; tag drawn at about 656, NOT read as a strike | — | OPEN at the 12/04 15:03 ET capture | B | Q1204 |
+| 78 | not shown | UNKNOWN (same capture) | QQQ Dec-07 put, strike UNKNOWN | 1 ("+1") | not shown | own (no card) | tag "+1 12/7 Put", "▲ $64.00" on the same capture; ▲ field UNKNOWN; tag drawn at about 656, NOT read as a strike · 12/07 10:30 ET capture (Q1207): a "+1 12/7 Put" tag, "▼ $99.00", drawn at 645.00; whether it is THIS contract is NOT shown (see the 12/07 note under §2) | — | OPEN at the 12/04 15:03 ET capture; a 12/7 put ×1 open at the 12/07 10:30 ET capture | B | Q1204; Q1207 |
 
 ### §1b QQQ cards that never filled ($0 at risk; not positions, listed so the card record is complete)
 
@@ -145,6 +146,8 @@
 Related index line open at the same capture: RH DIA Dec-11 509P ×1 (§4). Vendor QQQ at 13:26:56 EST 12/02: $668.24 (C1202:47).
 
 **Added 2026-12-04 (TERRY, WRITE-BACK 3b):** Will's 12/04 15:03 ET chart capture (Q1204; his words: "I am currently monitoring the chart:") shows two open QQQ puts, rows 77 and 78: a 12/4 put ×1 (tag "▲ $252.00") and a 12/7 put ×1 (tag "▲ $64.00"). Strikes, fills, broker and the meaning of the ▲ figures are not shown; nothing is booked. Chart last $655.04 (−2.55%); Will's drawn lines 664.00, 653.58, 651.82. QQQ closed $654.41 (−2.64%) on 12/04 (vendor daily bar, 19:13:59 EST). This is a chart, not a positions view, so it says nothing about rows 75 and 76 (Dec-02 657P, Dec-03 655P); their disposition stays not shown. The Count line at the top is the 12/02 compilation; rows 77 and 78 are running additions.
+
+**Added 2026-12-07 (TERRY, WRITE-BACK 3b):** Will's 12/07 10:30 ET chart capture (Q1207; his words: "Here is how we are looking as of 10:30 AM eastern standard time") shows one open QQQ put: tag "+1 12/7 Put", "▼ $99.00", drawn at 645.00. Recorded on row 78 as a sighting; that it is the same contract as the 12/04 "+1 12/7 Put" (tag at about 656, "▲ $64.00") is NOT shown, and the tag height is not read as a strike. Strike, fill, broker and the meaning of the ▼ figure are UNKNOWN; nothing booked. Chart last $646.26 (−1.25%, ▼ $8.15), day high 653.92 (a single pre-market spike about 08:10), low 642.15 (about 09:32). Row 77 (the Dec-04 put) does not appear on this capture; its disposition stays not shown. The put expires today; no expiry or sell-or-roll content (USER.md).
 
 ---
 
