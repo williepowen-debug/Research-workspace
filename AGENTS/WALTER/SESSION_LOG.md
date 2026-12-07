@@ -1,3 +1,7 @@
+## 2026-12-07T13:35:12Z light-closeout — full deferred — WALTER walter-df (Sunday 12/06 boot), laptop, Opus 5.5, Will's word ('walter we are going to switch to desktop. Can you make sure we are committed and pushed to github?')
+
+Boot PARTIAL (research/2026-12-06_walter-boot/BOOT-RECEIPT.md: 6c table not filed, Cushing UNKNOWN, bookmarks token failed). Cards 20261206-001 (PRIORITY Gulf: Khor Fakkan tanker, CENTCOM F-16 'incorrect targeting', Riyadh drone), -002 (DEWEY Arbor return), -003 (small items). 466954c279 reached origin by PROME's push; 24 delivery rows flipped. Deferred to the next full: STATUS narrative, REGISTRY, MEMORY, retirement review, session-end threshold scan. Flood re-read at 13:33Z not marked (desktop boot folds it). Full-deferred breadcrumbs open: 1.
+
 ## 2026-12-06T03:50:32Z TIER 2 FULL CLOSEOUT — WALTER walter-97 (second boot of 12/05), desktop, Fable 5.2, Will's own window, Will's word ('okay lets close out here')
 
 Second boot on Will's word ('lets boot up WALTER', 17:44 ET by the prompt clock), PARTIAL (research/2026-12-05_walter-boot2/BOOT-RECEIPT.md).
