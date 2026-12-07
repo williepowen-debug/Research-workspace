@@ -1,0 +1,11 @@
+file	source	read_time	sha256	bytes	note
+source/yahoo_kre_option_chain.csv	Yahoo option chain via yfinance 1.2.0	2026-12-07T16:31:21-0500	cc8c33c64f35778256a18eff872aecf2365999492b10d73e69bebcfea00399fb	106555	18 expiries, 1106 lines; per-expiry pulls 2026-12-07T16:31:11-0500..2026-12-07T16:31:21-0500; errors 0
+source/occ_series_search_KRE.txt	https://marketdata.theocc.com/series-search?symbolType=U&symbol=KRE	2026-12-07T16:31:22-0500	a23197f17d982448a8e0ae41341caef55bedfdac8a4d5ae53810fb6f05103910	35876	HTTP 200
+source/read_times.json	this script	2026-12-07T16:31:22-0500	80fb0cc8e95f26658965e236b328b72de912492b69f50cd82ffa7fb97edde079	233	read times from `date`
+lines_volume_oi.csv	built by options/build.py from source/	2026-12-07T16:31:22-0500	6425fbd0f07b72a3476e49d2c9cb4481e9f8592159e1a03c41ff5ae875ffc813	78961	output
+by_expiry.csv	built by options/build.py from source/	2026-12-07T16:31:22-0500	8f44a07c11b3c7edd450dc8af16488fe00ffa86f2ca6b0f1f5a71a233a4d115b	1058	output
+by_strike.csv	built by options/build.py from source/	2026-12-07T16:31:22-0500	1d54aa2579f01f187583b24f910fcd83958cbc0f5b0a5a70b667f043432e5477	3122	output
+by_expiry_strike.csv	built by options/build.py from source/	2026-12-07T16:31:22-0500	e00250630654010c9d4e1f9009e039f5bfb36fa63cab124f8c0a40de175dcf51	26860	output
+oi_near_markings.csv	built by options/build.py from source/	2026-12-07T16:31:22-0500	2ce1717444086098e2753de56dfdf5f25006347cdc560bc0d074958ea226ea48	34619	output
+SUMMARY.txt	built by options/build.py from source/	2026-12-07T16:31:22-0500	57892dca4755c91d4918f3da2b3e1e7926ff4dbccc76f1ad5641de162df5c398	10303	output
+README.md	built by options/build.py from source/	2026-12-07T16:31:22-0500	0e0bce90e2c28a9161790e7760a503356e61bedb1cfd863a7892626562d61dc8	924	output
