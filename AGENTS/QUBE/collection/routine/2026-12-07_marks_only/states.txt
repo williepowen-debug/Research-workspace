@@ -1,0 +1,17 @@
+Mon Dec  7 18:33:36 EST 2026
+Marking states only, computed with routine.py's own eval_mark/parse_marks (selftest PASS 9 checks) on collection/prices/QQQ.csv to 2026-12-07 (close 644.16, appended by routine.py 16:31 ET).
+routine.py itself stopped at as-of 2026-12-04: the 12/07 ^VXN bar was unposted (Yahoo, checked 18:32 ET). The marking test reads QQQ closes only, so QUBE wrote the outcome rows from these states; readings, charts and the full routine folder follow when ^VXN posts.
+CM-QUB-001 high NOT MET | 3 sessions tested; last close 644.16, 15.2% from 759.66, approached from below
+CM-QUB-002 low NOT MET | 3 sessions tested; last close 644.16, 5.9% from 608.45, approached from above
+CM-QUB-003 zone NOT MET | 3 sessions tested; last close 644.16, 8.8% from 706.52, approached from below
+CM-QUB-004 zone NOT MET | 3 sessions tested; last close 644.16, 3.9% from 670.01, approached from below
+CM-QUB-005 zone NOT MET | 3 sessions tested; last close 644.16, 2.6% from 627.61, approached from above
+CM-QUB-006 zone NOT MET | 3 sessions tested; last close 644.16, 7.3% from 600.41, approached from above
+CM-QUB-007 gap NOT FILLED | 3 sessions tested; highest high 675.47, lowest low 641.28 vs gap 698.63-711.62
+CM-QUB-008 gap NOT FILLED | 3 sessions tested; highest high 675.47, lowest low 641.28 vs gap 718.07-720.3
+CM-QUB-009 gap NOT FILLED | 3 sessions tested; highest high 675.47, lowest low 641.28 vs gap 634.89-636.72
+CM-QUB-010 gap NOT FILLED | 3 sessions tested; highest high 675.47, lowest low 641.28 vs gap 651.34-653.39
+CM-QUB-011 average BROKE | 2026-12-07 close 644.16 (below 659.17 by more than 1.0%); never MET first (gapped through)
+CM-QUB-012 average NOT MET | 3 sessions tested; last close 644.16, 7.5% from 696.29, approached from below
+CM-QUB-013 average NOT MET | 3 sessions tested; last close 644.16, 6.0% from 685.40, approached from below
+routine.py blob 576fbfe3e7
