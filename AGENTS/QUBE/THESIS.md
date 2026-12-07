@@ -26,7 +26,7 @@
 
 | Rung | What | Weight on an odds line | Why |
 |---|---|---|---|
-| **0. Anchor** | QQQ's own unconditional rate since 2004-01-01 from the latest settled close (`collection/odds/base_odds.py`); a volatility-matched rate (21-session realized volatility within ±25% of today's) and ^NDX 1987+ ex 1999–2003 printed beside it as checks | the starting number | the only figure that is QQQ, the right era, and many-sampled |
+| **0. Anchor (rule v1)** | **the simple average of three views**, each from the latest settled close (`collection/odds/base_odds.py`): (a) QQQ's own unconditional rate since 2004-01-01; (b) the volatility-matched rate (21-session realized volatility within ±25% of today's); (c) a model rate: driftless lognormal at the base date's ^VXN close, touch lines with the Broadie-Glasserman-Kou daily-close correction (script checked against a 400,000-path simulation within 0.4 points, 2026-12-07). ^NDX 1987+ ex 1999–2003 printed as a check only. All three views are printed at every registration and each is Brier-scored on its own at resolution | the starting number | **Will, 2026-12-07 15:11 ET in this window, verbatim: "ok ay go with 1"**, choosing option 1 as worded 15:05 ET: "The average of the three (my recommendation)... I'd still print all three every time, and on 12/31 score each separately." Written before the 12/07 anchor was computed. Rule v0 (unconditional only, KREW's) was never applied to a registered line |
 | **1. QQQ test** | a question in `collection/QUESTIONS.md`, defined before its outcome, on QQQ or ^NDX data, labelled TESTED, INFORMATIVE | w = 0.5 | right instrument, but one study chosen among many |
 | **2. Proxy test** | the same on a series that is not QQQ or ^NDX (SMH, the S&P, a sector) | w = 0.25 | more or other history, wrong instrument |
 | **3. Positioning** | dealer gamma, straddles and expected-move bands, volume, open interest, flows | 0 | logged and named in "unknown" |
@@ -37,7 +37,7 @@
 
 **The research standard (KREW's, adopted by Will for KREW 2026-12-03 19:46 ET; QUBE applies the same text under his 13:15 ET word):** TESTED, INFORMATIVE needs (1) the rule committed before the outcome; (2) the graded difference at |z| or |t| ≥ 3 over the test sample; (3) a holdout with the same sign at half the pooled difference or more; (4) the question's minimum count; (5) anything offered to TERRY as tradeable shown net of costs. QUBE's earlier results were labelled under the older standard; none was INFORMATIVE, so nothing re-grades upward.
 
-**What these odds are:** a transparent judgment rule, not a calibrated forecast: the weights were chosen, not fitted. ⚠️ **Disclosure:** the anchor rule (unconditional, with the volatility-matched rate as a check) was adopted from KREW after the 12/04 dry run had printed both; at today's 21-session volatility (47.7%; 2.0% of days since 2004 were at or above it) the matched rates are 13–20 points further from the base on every touch line. The matched sample is 236 overlapping windows from a few episodes (2008–09, 2011, 2020, 2022, 2025 and 2026 hold 216 of them), so it stays a check, as at KREW; grading decides whether that was wrong.
+**What these odds are:** a transparent judgment rule (the three-view average is a judgment too: equal weights, chosen not fitted), not a calibrated forecast: the weights were chosen, not fitted. ⚠️ **Disclosure:** the anchor rule (unconditional, with the volatility-matched rate as a check) was adopted from KREW after the 12/04 dry run had printed both; at today's 21-session volatility (47.7%; 2.0% of days since 2004 were at or above it) the matched rates are 13–20 points further from the base on every touch line. The matched sample is 236 overlapping windows from a few episodes (2008–09, 2011, 2020, 2022, 2025 and 2026 hold 216 of them), so it stays a check, as at KREW; grading decides whether that was wrong.
 
 **When the odds are recomputed:** at each settled close the view is graded against; when a level in the view breaks; when a new rung-1 or rung-2 result lands. **A new version** is written when a line moves 2 points or more under 20% (5 points or more above), or the direction, horizon or an invalidator changes; one line in § 6 each.
 
@@ -62,6 +62,7 @@ VULCAN (Nvidia 10-Q, KB-VULCAN-535, 12/04); HENRY's QQQ and NDX map (11/19); VIO
 | Version | When | A / B / C / QUB-01 | What caused it |
 |---|---|---|---|
 | draft | 2026-12-07 13:2x ET | — / — / — / 65% | file created; lines chosen (734b53323c); dry run on 12/04 base |
+| rule v1 | 2026-12-07 15:1x ET | — / — / — / 65% | anchor rule changed to the three-view average on Will's word (15:11 ET), before the 12/07 anchor; dry run of the rule on the 12/04 base: A 49.3%, B 22.7%, C 64.6%, QUB-01 61.8% (model column 60.9 / 31.3 / 62.8 / 50.7; the research report's model column, 59.6 / 30.0 / 64.0, differs by about 1.3 points and is superseded by the script) |
 
 ## 7. Grading (how this file learns)
 
