@@ -1,0 +1,20 @@
+OVERNIGHT-BARS CHECK, Mon 2026-12-07 (D:L1419). Written 2026-12-07 16:17 ET (date) by PROME context 36de6670. One vendor (Yahoo via yfinance), read-only. Compare with BASELINE_2026-12-04.txt in this directory.
+RESULT: NOT FOLDED. For QQQ, KRE, SPY, HYG and CRWV the daily high and low sit inside the 09:30 to 16:00 ET session; the pre-market extremes (QQQ 655.25, SPY 729.86, CRWV 48.71 high and 42.73 low) are in no daily bar. The vendor served no one-minute bar before 04:00 ET on 12/07, so it carries no night session at all; a later change by the vendor is not ruled out by this read.
+UNSTABLE BETWEEN READS (session-internal, not the overnight question): KRE daily high 67.21 on PROME's 16:01 and 16:17 reads, 67.37 on QUBE's 16:15 read (one-minute session high 67.37 on all three); SPY first one-minute open 723.27 on PROME's reads, 724.86 on QUBE's (daily open 724.86 on all); QQQ first one-minute open 646.80 on PROME's, 644.50 on QUBE's (daily open 646.80 on all). Cause not established; the request form differs between the two scripts. KRE daily close moved 65.66 (16:01) to 65.72 (16:17) while the last session one-minute bar stayed 65.66: read as the closing-cross print, not checked at the exchange.
+QUBE's independent read: AGENTS/QUBE/collection/intraday/out/2026-12-07_1615_bar_check.txt (16:15:11 ET).
+
+--- PROME read 16:01:22 ET (not settled)
+name	bar_date	d_open	d_high	d_low	d_close	d_vol	s_open	s_high	s_low	s_last	s_vol_1m	first_1m	last_1m	n_outside	outside_first	outside_last	out_high	out_low	n_before_0400
+QQQ	2026-12-07	646.8000	648.6600	641.2800	644.1600	36815682	646.8000	648.6600	641.2800	644.0800	468270305	09:30	15:59	328	04:00	16:01	655.2500	643.4200	0
+KRE	2026-12-07	66.9700	67.2100	65.5550	65.6600	17113836	66.9700	67.3700	65.5550	65.6600	17014746	09:30	15:59	15	04:09	09:03	67.1800	66.7000	0
+SPY	2026-12-07	724.8600	725.6400	718.9200	721.1900	34551149	723.2700	725.6400	718.9200	721.0800	60398144	09:30	15:59	289	04:00	16:01	729.8600	720.3800	0
+HYG	2026-12-07	76.3200	76.3650	76.1400	76.1550	30628896	76.3200	76.3650	76.1400	76.1550	54537862	09:30	15:59	1	06:41	06:41	76.4600	76.4600	0
+CRWV	2026-12-07	46.0600	47.0450	44.8000	45.2300	57909228	46.0600	47.0450	44.8000	45.2300	55844947	09:30	15:59	283	04:00	16:01	48.7100	42.7300	0
+
+--- PROME read 16:17:10 ET (after the 16:15 settle)
+name	bar_date	d_open	d_high	d_low	d_close	d_vol	s_open	s_high	s_low	s_last	s_vol_1m	first_1m	last_1m	n_outside	outside_first	outside_last	out_high	out_low	n_before_0400
+QQQ	2026-12-07	646.8000	648.6600	641.2800	644.1600	38596507	646.8000	648.6600	641.2800	644.0800	468270305	09:30	15:59	343	04:00	16:16	655.2500	643.3700	0
+KRE	2026-12-07	66.9700	67.2100	65.5550	65.7200	17537184	66.9700	67.3700	65.5550	65.6600	16728634	09:30	15:59	17	04:09	16:13	67.1800	65.6510	0
+SPY	2026-12-07	724.8600	725.6400	718.9200	721.1900	36870321	723.2700	725.6400	718.9200	721.1100	60493576	09:30	15:59	304	04:00	16:16	729.8600	720.1147	0
+HYG	2026-12-07	76.3200	76.3650	76.1400	76.1600	30724065	76.3200	76.3650	76.1400	76.1550	53688347	09:30	15:59	7	06:41	16:16	76.4600	76.1300	0
+CRWV	2026-12-07	46.0600	47.0450	44.8000	45.2300	58126582	46.0600	47.0450	44.8000	45.2300	55844947	09:30	15:59	296	04:00	16:16	48.7100	42.7300	0
