@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-07, received in QUBE's window at 10:30 ET (prompt-hook clock), `date` 10:31:18 EST at handling.
 **Why you have it:** QUBE charter § Will's QQQ trades: a QQQ trade capture posted in QUBE's window goes to TERRY the same session. QUBE keeps no record of it and files it nowhere else.
-**Attachment:** `AGENTS/TERRY/inbox/2026-12-07_from-QUBE_will-qqq-chart-capture-1230-put.png`, sha256 fc7a9e12c3ce83950cac11bd6712ddcabd3382dd31014e868925dbc8b27ed167. Will's words with it, verbatim: "Here is how we are looking as of 10:30 AM eastern standard time"
+**Attachment:** `AGENTS/TERRY/inbox/2026-12-07_from-QUBE_will-qqq-chart-capture-1030-put.png`, sha256 fc7a9e12c3ce83950cac11bd6712ddcabd3382dd31014e868925dbc8b27ed167. Will's words with it, verbatim: "Here is how we are looking as of 10:30 AM eastern standard time"
 
 ## What the capture shows (transcribed, nothing inferred)
 
