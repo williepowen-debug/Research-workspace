@@ -1,10 +1,10 @@
 # OTTO STATUS
 
-**Signal Status:** 🔴🔴 fraud-leg CRITICAL (charged lender conduct at Tricolor; First Brands in Ch.7, order entered 9/1, Dkt 3748) / systemic legs DISCONFIRMED (funding 🟢 7/4 · bank contagion 🟠 fired-then-closed 8/14) | **Convergence 32/50**, 21 of it one root | **Last Updated:** 2026-12-05 (s057, catch-up: break-rule repairs for WQ-808 A, inbox drain, McHenry and Chu reads)
+**Signal Status:** 🔴🔴 fraud-leg CRITICAL (charged lender conduct at Tricolor; First Brands in Ch.7, order entered 9/1, Dkt 3748) / systemic legs DISCONFIRMED (funding 🟢 7/4 · bank contagion 🟠 fired-then-closed 8/14) | **Convergence 32/50**, 21 of it one root | **Last Updated:** 2026-12-07 (s058, due-row wake D:L1365: WINTERKORN T-3 run, THESIS v1.7 break rule encoded, inbox drain)
 
-> **s057 (12/05, PROME catch-up wake):** Will ruled WQ-808 **A** (verified, WILL_QUEUE row 808). Read 3's three blocking findings repaired at **4c90cf2acb** (start date a ruled constant, 2026-02-25 → test 2027-08-25; a case counted in error is removed); held byte-stable for PROME's one read; **nothing encoded.** FB McHenry still no winner (Dkt 4200, ML-433); Chu dates hold (ML-434). Inbox 3 drained. No score moved; composite 32. Older pointers cold §34.
+> **s058 (12/07, PROME due-row wake D:L1365):** WINTERKORN ran (T-3, no Verita, no EDGAR; run log `research/2026-12-07_winterkorn/`): **the James status conference moved 12/11 → Tue 12/08 10:30 ET** (ECF 180, read by OTTO); Chu FPTC 12/09 holds; ECF 208 names no NPA witness; McHenry still no winner through Dkt 4201. **THESIS v1.7: the break rule is encoded** (WQ-808 A, read 4 CLEAN; F1 test date 2027-08-25). Inbox 2 drained. No score moved; composite 32. s057 pointer cold §35.
 
-> **Next:** PROME's one read of the repairs (WQ-808 A, D:L1447): clean ⇒ encode M1–M9 by Addendum 3's plan; not clean ⇒ option C · WINTERKORN before 12/09 (no Verita) · McHenry winner and amended deadline · 12/07 Manheim · ~12/08 EART 2026-5 · 12/09 Chu FPTC · 12/10 Tricolor mediation, Holman · 12/11 James, THESIS C2/C3/C8 · grades 12/31. History → cold §20–29.
+> **Next:** Tue 12/08 James conference (moved) · ~12/08 EART 2026-5 · 12/09 Chu FPTC and FB contested slot · 12/10 Tricolor mediation, Holman (Will's hand export from Dkt 1516) · 12/11 THESIS C2/C3/C8 and FB admin-claim deadline · ~12/15 10-Ds, OTTO-10 · grades 12/31. History → cold §20–29.
 
 ---
 
@@ -80,10 +80,10 @@ Forward events plus unresolved past events. Canonical full definitions, provenan
 | 2026-12-01 → 12-04 | FB McHenry auctions and the 12/04 slot | 🟠 SWEPT 12/05: no winner, no sale order through Dkt 4200 (ML-427, 432, 433). Cold §34 |
 | 2026-12-03 (Thu) | CRMT rollover-debt documents, or APA termination | 🔴 BROCK-owned: no APA termination on the record (ML-431); BROCK NOT GRADED; V9 held at 4 until BROCK grades. Row cold §34 |
 | 2026-12-07 (Mon) | Manheim November full-month release · FB: United States' McHenry objection deadline 12:00 CT (Dkt 4160) and trustee personnel-services motion 14:00 CT (Dkt 4176) | 🟠 Manheim confirmed; the US objection deadline is likely to move with the amended deadline Dkt 4200 promises (ML-433) |
-| ~2026-12-08 (Tue) | EART 2026-5 pricing/closing (424H, 424B5) | 🟡 modeled on 2026-4's pace; terms against 2026-4 feed combo:funding-cost (ML-410) |
+| **2026-12-08 (Tue)** | **James status conference (Caproni), 10:30 ET, Courtroom 20C, MOVED from 12/11** (ECF 180, so-ordered 12/01; OTTO read the endorsement 12/07) · ~EART 2026-5 pricing (modeled) | 🟠 confirmed; joint letter ECF 177 (12/01) lists 14 pending motions and a First Brands privilege screen of more than 1.2M documents with no privilege log; Edward James to attend in person (ECF 183). ML-435 |
 | 2026-12-09 (Wed) | FB McHenry sale hearing if contested, 13:00 CT · Chu Final Pretrial Conference 14:00 ET | 🟠 Chu FPTC holds (feeds through ECF 214, 12/01; ML-434); checks: NPA witness name (ECF 208), ECF 199/200 movant (ML-420). McHenry contested slot at risk: no winning bidder through Dkt 4200 (ML-433) |
 | 2026-12-10 (Thu) | Tricolor global-mediation motion hearing, 9:30 CT (Dkt 1510/1514) · CRMT 10-Q or NT 10-Q (modeled, BROCK) | 🟠 mediation parties incl. TBK, Fifth Third, JPM, Barclays, Origin, Manheim, ABS noteholders, Wilmington Trust, Vervent; OTTO-31/-33 read ML-402 |
-| 2026-12-11 (Fri) | James status conference (Caproni) | 🟠 confirmed (WINTERKORN 11/27) |
+| 2026-12-11 (Fri) | First Brands: deadline to object to Chapter 11 administrative-expense claims (Dkt 4009) | 🟡 the trustee asks to move it to 3/11/27 (Dkt 4162, relief by 12/10 17:00); no order through Dkt 4201 (WINTERKORN 12/07; ML-422) |
 | ~2026-12-15 (Tue) | OTTO-10 Equifax edition check · SDART + BLAST November 10-Ds · FB Excess D&O motion 15:00 CT · CRMT bidding-procedures order (21-day milestone, BROCK) | 🟠 BROAD turn-rule test on the 10-Ds; OTTO-10 needs September coverage |
 | 2026-12-16 (Wed) | Tricolor Ch.7: Chu's motion to use the Old Republic excess D&O policy (Dkt 1500/1501) | 🟠 confirmed; 11:00 CT, objections due 12/04 |
 | 2026-12-21 (Mon) | First Brands November MOR due (Dkt 4022 ¶5) | 🟠 confirmed. September and October reports filed 11/30 (Dkt 4168/4169), nine days after the 21-day date |

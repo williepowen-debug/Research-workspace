@@ -1,3 +1,11 @@
+## COMPLETION — OTTO — 2026-12-07 09:30–09:49 ET (s058, Claude Code, Opus 5.5) — due row D:L1365: WINTERKORN T-3 run, THESIS v1.7 break rule encoded, inbox drain
+STATUS: DONE for D:L1365 item (2) and the drain; not pushed (PROME pushes).
+CHANGED: docket/ (CATALYSTS, CATALYSTS_ARCHIVE, WINTERKORN_MEMORY + ARCHIVE, by WINTERKORN and OTTO); research/2026-12-07_winterkorn/ (SPAWN_BRIEF, RUN_LOG); THESIS v1.7, THESIS_HISTORY, CHANGELOG (e9b8f60206); STATUS (s058 pointer, Next, timeline, V1/V2 cells; s057 pointer to cold §35); ML-435; board_log 2 rows; MEMORY notes; memo PROME/inbox/2026-12-07_from-OTTO_due-row-12-07.md.
+RESULT: James conference 12/11 → Tue 12/08 10:30 ET (ECF 180, read by OTTO); Chu FPTC 12/09 holds; break rule live as four tests (F1 test date 2027-08-25). No score, colour, probability or threshold moved; composite 32.
+GAPS (skipped controls): NEXUS_BRIEF items 3–6 (owed 12/08) not done; CATALYSTS rotation method (ii) not started; EDGAR rows unchecked (contact-string question to PROME); Tricolor Ch.7 past Dkt 1515 uncheckable; no fleet memory written; push skipped on PROME's instruction.
+WILL_NEEDS: a Tricolor docket hand export from Dkt 1516 (filed 12/02) onward; still the plaintiff list of 1:26-cv-01622-JSR.
+FOLLOW-UP: inbox 0. WINTERKORN PENDING proposals and the 11/30 PASSED row; NEXUS brief by 12/08; C2/C3/C8 by 12/11; WINTERKORN.md's Verita lines at the next charter touch.
+
 ## COMPLETION — OTTO — 2026-12-05 21:57–22:04 ET (s057, Claude Code, Opus 5.5) — Saturday catch-up: WQ-808 A repairs, inbox drain, McHenry and Chu reads
 STATUS: PARTIAL by design: the three break-rule repairs, the drain and the 12/04 sweep done; WINTERKORN not run (no sub-agents tonight); not pushed (PROME pushes after the wave).
 CHANGED: research/2026-12-02_break-rule/DRAFT.md (repairs in place + Addendum 4, 4c90cf2acb); ML-433, 434; CATALYSTS 12/04 rows swept, 12/07 and 12/09 annotated; STATUS (s057 pointer, Next, timeline, rotation to cold §34); board_log 3 rows, 3 packets to processed/; MEMORY session notes; NEXUS_BRIEF forward lines and pin; memo PROME/inbox/2026-12-05_from-OTTO_catch-up.md.
@@ -5,11 +13,3 @@ RESULT: break-rule start date now a ruled constant (2026-02-25 → test 2027-08-
 GAPS (skipped controls): WINTERKORN (owed since 12/04); CHANGELOG and MAINTENANCE (no view or structure moved); PREDICTIONS none due (OTTO-36 graded 12/01); no fleet memory written; push skipped on PROME's instruction.
 WILL_NEEDS: none new. Still owed by Will: plaintiff list of 1:26-cv-01622-JSR (OTTO-33), Holman's November application ~12/07–12/10.
 FOLLOW-UP: inbox 0 after the drain. PROME's one read of 4c90cf2acb, then encode or option C. WINTERKORN before 12/09 in a fresh context. McHenry successful-bidder notice and amended deadline. NEXUS brief items 3–6 by 12/08.
-
-## COMPLETION — OTTO — 2026-12-04 10:29–10:45 ET (s056, Claude Code, Opus 5.5) — break-rule repair, inbox drain, row items (3) and (4)
-STATUS: PARTIAL by design: items 1–3 of PROME's brief done; item 4, the WINTERKORN run, not reached (PROME: machine memory near its limit, no sub-agents). Pushed at closeout (see FOLLOW-UP if not).
-CHANGED: research/2026-12-02_break-rule/DRAFT.md (Addendum 3 and SUPERSEDED banners, 72afcf6346); research/2026-12-04_row-items/DECISIONS.md; ML-429 to 432; board_log 7 rows, 7 packets to processed/; registry/corrections_receipts.tsv (COR-20261202-02 APPLIED); docket/CATALYSTS.tsv 12/03 CRMT row swept; STATUS (s056 pointer, Next, timeline 12/03 and 12/04; s055 pointer to cold §33); MAINTENANCE 2026-12-04; MEMORY session notes; memo PROME/inbox/2026-12-04_from-OTTO_break-rule-repair-and-drain.md.
-RESULT: break-rule: 7 ❌ and 13 ⚠️ of read 2 fixed, nine changes of meaning flagged for Will (M1–M9), F1 test date 2027-08-25 on MFS's judgment (2026-02-25); nothing encoded. No score, colour, probability or threshold moved; composite 32.
-GAPS (skipped controls): WINTERKORN run (owed since 12/04, last 11/27); CHANGELOG (no view moved); NEXUS_BRIEF not owed (no figure, threshold or send in it changed); PREDICTIONS none due; no fleet memory written, so the memory-index step checked nothing.
-WILL_NEEDS: WQ-808, his word on M1–M9 of Addendum 3 after PROME's read 3 (option C if read 3 is not clean). Still owed by Will: plaintiff list of 1:26-cv-01622-JSR (OTTO-33), Holman's November application ~12/07–12/10.
-FOLLOW-UP: inbox 0 at 10:39 ET. WINTERKORN on or before Mon 12/07 in a fresh context (brief terms in MEMORY NEXT SESSION 1). Sweep the 12/04 McHenry hearing row next session. Break-rule encode only after read 3 and Will's word. CATALYSTS under the read cap by 12/31.
