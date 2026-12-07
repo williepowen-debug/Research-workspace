@@ -1,0 +1,41 @@
+[
+ {
+  "written": "2026-12-07 16:36 EST, 12/07 close routine: THESIS v5 odds 70/15/45, close $65.72, 12/04 share drop",
+  "tool": "db_write",
+  "slug": "79d29858-befa-413c-927a-9749cc329418",
+  "idempotencyKey": "krew-board-close-20261207-v5",
+  "elements_changed": {
+   "e72": "top summary rewritten (12/07 close, v5 odds, share drop, next dates)",
+   "e2": "odds header v5",
+   "e30": "w 198 (45%)",
+   "e31": "45% x 1186",
+   "e33": "w 308 (70%)",
+   "e34": "70% x 1296",
+   "e36": "w 66 (15%)",
+   "e37": "15% x 1054",
+   "e21": "odds line 45%",
+   "e27": "odds line 15%",
+   "e22": "$65.72 Monday close, y 448.4 (ladder 30.88 px per $ from $68.32 at 368.1); the 60-session path not redrawn (drawn to 12/04)",
+   "e60": "Tue 12/8 share count + options file",
+   "e135": "adds 15% after 12/07",
+   "e308": "adds 15% after 12/07"
+  },
+  "result_versions": [
+   5,
+   3,
+   3,
+   3,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   2,
+   3,
+   3,
+   3
+  ],
+  "bar_scale": "width = 440 x odds; label x = 980 + width + 8"
+ }
+]
