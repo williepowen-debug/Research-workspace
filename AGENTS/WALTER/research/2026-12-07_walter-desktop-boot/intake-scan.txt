@@ -1,0 +1,69 @@
+RESEARCH-INTAKE scan — 2026-12-07 14:30Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-07T14:29:49Z (0 missed weekday runs, 0 calendar days)
+  OK   news search items saved: 159 (trailing median 74 over 10 batches)
+  OK   data/2026-12-07/news.json: 0 of 187 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+
+[news batches scanned — 1: 2026-12-07..2026-12-07]  (catch-up from last_marked_batch data/2026-12-06/news.json)
+
+[NEW breaches to ROUTE — 7]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [4 NEW_ALERT]
+      4 NEW_ALERT item(s) — read data/2026-12-07/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [9 NEW_WATCH]
+      9 NEW_WATCH item(s) — read data/2026-12-07/news.json
+  PRIORITY  ACTION -> BRENT  [WATCH_HIT [BRENT:'Trump diesel export']]
+      Trump Says He is Still Considering Diesel Export Ban - EnergyNow.com
+  ROUTINE   INFO   -> BROCK  [DEVELOPMENT [known entity ARES + escalation qualifier]]
+      Ares Management Insider Sold Shares Worth $5,519,273, According to a Recent SEC Filing - www.marketscreener.com
+  ROUTINE   INFO   -> FALCON,BRENT,HENRY,SAM  [DEVELOPMENT [known entity Hormuz + escalation qualifier]]
+      F-16 crashed near Strait of Hormuz after 'incorrect targeting' by another U.S. aircraft, military says - PBS
+  PRIORITY  ACTION -> MIDAS  [WATCH_HIT [MIDAS:'PBOC gold reserves']]
+      China’s PBOC Adds Gold to Reserves in November as Prices Slump - Bloomberg.com
+  PRIORITY  ACTION -> HANS  [WATCH_HIT [HANS:'Dutch gas price']]
+      Dutch TTF Gas Seasonals Dec '26 Futures Price History - Barchart.com
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 9 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:fb7bf8b9e039  1 row(s), 2026-12-07..2026-12-07
+      Major Brokerage Research: Meituan (03690.HK) Core Local Commerce Profitability Expected to Improve; “Buy” Rating Maintained - 富途牛牛
+      https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFhKd19fQzFKNmlaTklUZVRmRGVOZ2ZQTkxZTlBFLXpDeWQxWExXb00yRmlaTUFrM1pmZ2dUS0U3VnNWdEs1QWRSdUNDd0V0THo1VDlQVkpISHZMUFJ2RmdTODV1MmpTc3FoN1pzczZzdTFqb3VuNkFDZC1BRmgxbUFEV3VLVWV6RmxFc3hldU9pX1NILUVhRTNjdy1GWmR3dTAxdFdGYk9UUWJNZnJSTTF2UEUydTVsX2c?oc=5
+  gpu:ce47b0a50d7a  1 row(s), 2026-12-07..2026-12-07
+      Bloomberg Intelligence cuts its neocloud spending forecast by about 40% through 2030 - Startup Fortune
+      https://news.google.com/rss/articles/CBMisAFBVV95cUxQbTRFRHpsV3lOUm43eEJlUVRpMElJMVhMNkd0VExwU042VWFFWF9YT2tVNklEYXdGN2FlQ2Rrb0xVYTdjVkJHek9nd1EyVFRRWmttYnR2ZTdRNVhwRUEwai1qVHVPRGJvaVltSEZ6UlVXX1hhQThZVlZjMVhBZnktbklJdEVja05VYldVQnQ1dVRHemUyQUlRb1FZNE9CN09rZld6SnVleFNGN1JOR0NYXw?oc=5
+  gpu:8bb2c77d9b0e  1 row(s), 2026-12-07..2026-12-07
+      CoreWeave secures $4.3 billion GPU-backed loan to fund AI infrastructure expansion - 富途牛牛
+      https://news.google.com/rss/articles/CBMinAFBVV95cUxQZkZkZVNvZ2hkV0xXaHVlMTdXQkJ5N1VmTDJrLU5GbDJQR2ktZklWSGh3NXc2VXdZM2NzcFNJWXRET243ZXVzdFNQSUVjTmFVOEZERzdOUHRyYWJlOFJaN0tJQUpSYVJabV9CTGVFQjRUS1BlQ2ZWMHYyS1VuQ2wxUnY4V2lNWEhianRpV0ZmdWFIYXhrZzFTdVJzdUk?oc=5
+  gpu:dc1fd606fa05  1 row(s), 2026-12-07..2026-12-07
+      CoreWeave Shows Markets Open for Chip Debt Deals, If Not Itself - Bloomberg.com
+      https://news.google.com/rss/articles/CBMizwFBVV95cUxPaE9CUHZTd1lXanA2VTd6YlRoWmRiOGJJOURBUjdSUU5YR2p2Yno4UWlqUEZINHhZNGYxV0xkcWk0bUtuREZaV2RQZ0xRVlNaTXNYdFItMHZPV3U5Qy1KMHFYZHpEQXp6Qmx0ZDJramJ2SnlqeG9SMXRwd2dBR2hsM0FJcjhYR3UtT2VFZ3VYMm4wdjJkTGQxSFdVc1BIZmFIUVQtNU5waGJmTjNrc2lUdWNnQlAyUlIxN0pYVnpJT3ZpQ1I3U3c4MkhWb3JMQXM?oc=5
+  gpu:758a102b0afa  1 row(s), 2026-12-07..2026-12-07
+      South Korea's KOSPI Breaks 5,300 Intraday as Record Semiconductor Exports and Stabilization Fund Hopes Fuel Rally - BigGo Finance
+      https://news.google.com/rss/articles/CBMidkFVX3lxTE81UXhtMDMyTnlDZzJkajYwWjVGckY3N0x5b3JRbFJTaFE4emRoajF1bm9wVWZtLV9rNDdvUFVMazFLUjFYaTdWd3B2dktOX0RfbVZiN0F6N2F4emdlRzE3aXcyQ1FTS2otc2pIclhCLW05YzVReHc?oc=5
+  gpu:441defdef345  1 row(s), 2026-12-07..2026-12-07
+      Nvidia, AMD lead Nasdaq slide as AI profitability doubts resurface - Crypto Briefing
+      https://news.google.com/rss/articles/CBMibkFVX3lxTE1QQThuMG5UVEtiQ0FuclV5WEVtdXdaZ2N3aHlxYy1nbWFHVmk3V09nUDA5SDROdWRzR0FZaFBnc0hLOUR4TDhheVlpdVlfTGI5V2JLenJybnpPck94SnZuSWJvclZmUEhVcWthQkp3?oc=5
+  gpu:cae57b0dba61  1 row(s), 2026-12-07..2026-12-07
+      CoreWeave’s $4.3B Loan Offering Is Getting Enough Takers, Helping Reduce Its Financing Cost - Yahoo Finance
+      https://news.google.com/rss/articles/CBMimAFBVV95cUxPR21kMG5FYWJVd09WajFoNVllN2tXdFFwMV9aZlFkWHkwZmlGT2lFdGFLd1lZWGJDNmYxUDRhZjM5Sm5vUFFuS2JqZVBoUXVYZi1GMi0tMDJKYmtKLVhVbldIWmhjdXVndldyTkJ0bzVLS1AyeUx3WHRLS2lNNW8tZkVWTzIxTnZyNENySS1JUWk3SGZkUkl2Zg?oc=5
+  gpu:2adf4a31a04e  1 row(s), 2026-12-07..2026-12-07
+      PH-spec VinFast VF 8 gets 10-year warranty - Zigwheels
+      https://news.google.com/rss/articles/CBMiigFBVV95cUxQUHE3SzZkaTZPNDNHbVV3VE1PbnNSRVB3elhiandDNGszUHE4anZidlB1YlNub3gwdF9RekkwbUhMZUk3ZGlIRkJSV1hGSGVMemkwTDFrWllyMjR1TE9WVjRXVUxYQlA5WGptVl84alhVbGlVWndpbnEyZXZtLTFiZzJsSlB0VTFxUFHSAYoBQVVfeXFMUFBxN0s2ZGk2TzQzR21Vd1RNT25zUkVQd3pYYmp3QzRrM1BxOGp2YnZQdWJTbm94MHRfUXpJMG1ITGVJN2RpSEZCUldYRkhlTHppMEwxa1pZcjI0dUxPVlY0V1VMWEJQOVhqbVZfOGpYVWxpVVp3aW5xMmV2bS0xYmcybEpQdFUxcVBR?oc=5
+  gpu:49b4e4eef62f  1 row(s), 2026-12-07..2026-12-07
+      VinFast sets up 41st shop in PH - Zigwheels
+      https://news.google.com/rss/articles/CBMic0FVX3lxTE15UUdrMEFBTnBDcGg3R21RMkdSX2x4eTJaUTRlbUtzLWNQeTVTQjl3OXlid3RjMXpvUDB1b0dsNVRwdWJBQndCczJpVE5iTTUxVV9DSnBfeXppVmRKa3dNS1BwRElycnBocUFXdXRMd21xdEnSAXtBVV95cUxQYmFmNi0wZmJJOVhxWkZLZ3Zma0JyZm1vMVdTNEhOQzJxd0VEa2RaS0d4YkNTNV9iZVRGaXVaVXhXMzRELVRCUzVGQlMxQnJwYVhuNUdMa20yYW5MaEhNNHp1SlRINVpjdko0VU4yYVczREI0SDFteDBBcnM?oc=5
+
+[suppressed — still-true, already seen — 4]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=348.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=348bps [red] >280 X1-trigger reading (strictly abo)
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-07/news.json  803bdad65c72
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-07/news.json --receipt e19c3767dbe9

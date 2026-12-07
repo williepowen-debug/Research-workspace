@@ -1095,3 +1095,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-06	FALCON	SIG-W-20261206-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents at 23:3xZ 12/6 (live peers PROME, KREW, QUBE only); last STATUS commit 870c39257d 12/05 21:44 ET; no dirty FALCON work; UNKNOWN, not DARK; PRIORITY card, no doorbell gate run; named to Will in the boot report
 2026-12-06	BRENT	SIG-W-20261206-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents at 23:3xZ 12/6; last STATUS commit 80313419fd 12/05 21:39 ET (PROME wake, Ghawar night 8); no dirty BRENT work; UNKNOWN, not DARK; PRIORITY card, no doorbell gate run
 2026-12-06	TERRY	SIG-W-20261206-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		TERRY BOARD-only; not in ListAgents at 23:3xZ 12/6; last STATUS commit 2c02b45a69 12/05 23:43 ET (WQ-848 B encode); UNKNOWN, not DARK
+2026-12-07	VULCAN	SIG-W-20261207-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in PROME prome-01 09:31 ET live list; no VULCAN commit since 12/05 22:00 ET; UNKNOWN not DARK
+2026-12-07	TERRY	SIG-W-20261207-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		BOARD-only; not in PROME live list 09:31 ET; UNKNOWN not DARK
