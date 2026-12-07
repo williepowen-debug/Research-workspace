@@ -1,0 +1,39 @@
+# QUBE expected moves: daily and weekly bands, written before, graded after
+
+**Authority:** Will, 2026-12-07 in QUBE's window. His ask, 10:35 ET, verbatim: *"I think we should do things like have daily or weekly expected moves.  Is that possible?"* His choice, 10:36 ET, verbatim: *"A"*, on QUBE's option A as worded 10:35 ET: *"I compute the QQQ straddle myself from the options data I already pull each day, labelled as the market's price. VIOLET keeps the interpretation: whether options are cheap or expensive, and what that means."* Charter § Expected moves.
+
+**Rules written 2026-12-07 10:37 ET (`date` 10:37:27), BEFORE the first band is computed or any outcome read; the commit of this file is the timing receipt.** A rule changed later is a new version, labelled, from its date; past rows are never re-graded under it.
+
+## What a band is
+
+A band is a range around a settled QQQ close inside which QQQ is expected to close at a stated later session, about two times in three if the band is honest. Every band is **one standard deviation** wide on each side, so every source has the same honest target: **68.3% of grades INSIDE**. A band is descriptive: never a gate, a trigger or a rule, and never a trade instruction.
+
+## When
+
+- **DAY band:** after each settled regular-session close (the base), for the next session's close (the target). Written every session.
+- **WEEK band:** after the last session of a calendar week closes (usually Friday), for the last session of the next calendar week.
+- Written only after the base close is settled (after 16:00 ET, the vendor's daily bar for the base date present) and not after 20:00 ET. A band not written in that window is a GAP, logged as such; it is never written late from stale quotes.
+- **Sessions and targets come from the QQQ option chain itself:** QQQ lists an expiry every trading day, so the DAY target is the first listed expiry after the base date, and the WEEK target is the last listed expiry in the next Monday-to-Friday week. N = the number of listed expiries in (base date, target date] = the sessions covered. This handles holidays without a calendar file.
+
+## Three sources, each its own row
+
+| Source | Band (1 sd, as a % of the base close) | Label |
+|---|---|---|
+| **STRADDLE** | at-the-money straddle for the target expiry ÷ base close × 1.2533 (= ÷ √(2/π): a fair straddle is worth about 0.80 sd) | the market's price, read by QUBE; what it says about cheap or rich is VIOLET's |
+| **VXN** | ^VXN close on the base date ÷ 100 × √(N/252) | the Nasdaq-100 volatility index (an index, 30-day, NDX not QQQ), scaled; plain arithmetic |
+| **RV20** | standard deviation of the last 20 daily log returns of QQQ's close × √N | QQQ's own recent movement |
+| **RV252** | the same over 252 returns | QQQ's own movement over a year |
+
+**Straddle details.** Strike = the listed strike nearest the base close (a tie takes the lower strike). Each leg's price = the mid of bid and ask when both are above zero and the leg's spread is at most 25% of its mid (basis MID). If either leg fails that, each leg's last trade is used only if both last trades are on the base date at or after 15:45 ET (basis LAST, labelled). Otherwise the STRADDLE row is UNAVAILABLE for that band, with the reason; no other substitute. The raw straddle (dollars), strike, expiry, each leg's price and the quote basis are kept in the row. ⚠️ Option quotes read after 16:00 ET are the vendor's last quotes, which may not match the 16:00 underlying close exactly; a strike off the close by up to $0.50 adds a little intrinsic value. Both are stated, not corrected.
+
+**The base close** is the Yahoo daily bar Close for the base date, unadjusted, read from `collection/prices/QQQ.csv` after `routine.py` has appended it (the 16:00 regular-session close; D:L1435 item 4 checks it is not folded with the 23x5 night session).
+
+## Grading
+
+At the target date's settled close (same vendor and bar): move = target close ÷ base close − 1. **INSIDE** if |move| ≤ the band's %, else **OUTSIDE-UP** or **OUTSIDE-DOWN**. Also kept: the move in sd units (move ÷ band %). A band whose target bar never posts, or whose base was wrong, is **VOID** with the reason.
+
+**Reading the record (pre-stated):** per source and horizon, the share INSIDE with its count. No source is called overpriced (well over 68%) or underpriced (well under) before **20 graded DAY bands** or **12 graded WEEK bands** for it. Under that, it is TOO FEW TO SAY, with the counts. Daily bands overlap nothing; weekly bands overlap nothing; DAY and WEEK records are never pooled. One vendor throughout.
+
+## Ledger
+
+`workbook/EXPECTED_MOVES.tsv`, append-only. A BAND row is written once and never edited; its grade is a NEW GRADE row citing the band's ID. Script: `collection/expected_move/expected_move.py` (`--write` after a close, `--grade` for open bands whose target close has posted; run with no flag to print without writing). Each run's full output is saved in `collection/expected_move/runs/<date>_<HHMM>.txt`.
