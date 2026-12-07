@@ -1,0 +1,53 @@
+RESEARCH-INTAKE scan — 2026-12-07 18:29Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-07T18:29:10Z (0 missed weekday runs, 0 calendar days)
+  OK   news search items saved: 72 (trailing median 74 over 10 batches)
+  OK   data/2026-12-07/news.json@b8c295758677: 1 of 29 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  OK   data/2026-12-07/news.json: 3 of 81 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-07/news.json was rewritten by the collector after --mark (fingerprint 803bdad65c72 -> 70d0dda54edd): re-scanning it whole; read its ordinary headlines too
+  MED  1 version(s) replaced by a later same-day run, read from lane history: data/2026-12-07/news.json@b8c295758677; read their ordinary headlines too
+
+[news batches scanned — 2: 2026-12-07..2026-12-07]  (catch-up from last_marked_batch data/2026-12-07/news.json)
+
+[NEW breaches to ROUTE — 9]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [1 NEW_ALERT]
+      1 NEW_ALERT item(s) — read data/2026-12-07/news.json@b8c295758677
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 18 days before collection]]
+      Nvidia's interim CEO pledges early raises to keep staff after Huang exit - Dealroom
+  PRIORITY  ACTION -> (per-item agents field)  [1 NEW_ALERT]
+      1 NEW_ALERT item(s) — read data/2026-12-07/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [5 NEW_WATCH]
+      5 NEW_WATCH item(s) — read data/2026-12-07/news.json
+  ROUTINE   INFO   -> HENRY,BRENT,SAM  [DEVELOPMENT [known entity Hormuz + escalation qualifier]]
+      Why oil prices have plunged 20% while the Strait of Hormuz is still blocked - Business Insider
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 25 days before collection]]
+      Who is Colette Kress, Nvidia’s new interim CEO? - NBC News
+  PRIORITY  ACTION -> MIDAS  [WATCH_HIT [MIDAS:'PBOC gold reserves']]
+      China’s PBOC Adds Gold to Reserves in November as Prices Slump - Bloomberg
+  PRIORITY  ACTION -> VULCAN  [WATCH_HIT [VULCAN:'added to Entity List']]
+      Which Chinese AI companies added to the Entity List before 2028? - Decrypt
+  PRIORITY  ACTION -> BRENT,FALCON  [WATCH_HIT [FALCON:'East-West pipeline'; BRENT:'East-West pipeline resume'] [STALE: pubDate 76 days before collection]]
+      Saudi East-West oil pipeline to resume exports from Yanbu - The Arab Weekly
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 1 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:181fe60356ac  1 row(s), 2026-12-07..2026-12-07
+      Core Scientific pulls $925 million first tranche of $1.125 billion AI loan - Coinspeaker
+      https://news.google.com/rss/articles/CBMigwFBVV95cUxOeXNuNjdyNnZHU19nTmlPWk1CVWxJVzJqbU50V0pNTWNZNWxNNzNMWDZXcHRVMXJRcXN2eGZiaU1ocXRIODl6RHFoWWo2eTM1ZmxZT2x2MzN6QnNLcXpQWGl0MlBSSUtldHQwam1vYm15VHdORDBobndtN2dPWTNkTl9Kc9IBiAFBVV95cUxQaHV0TGhJbm1wR1dqNFd4aHFmU1BfMTczbUl0Y0I3dkNVcEQxUm9ndnFCdkp0NnktWkZjdzZSc1JrLXlqZld5d09VVDJ4cGNPclVyNHRGSzNVYmxCWVd6eDktaDdiWVdKemxRY1RPRTQwODNkaHhxYmdBdEV3elJvbnFod3Y5VF91?oc=5
+
+[suppressed — still-true, already seen — 4]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=355.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=355bps [red] >280 X1-trigger reading (strictly abo)
+
+[batch fingerprints — 2]  (bound into the receipt below)
+  data/2026-12-07/news.json@b8c295758677  b8c295758677
+  data/2026-12-07/news.json  70d0dda54edd
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-07/news.json --receipt 9174e5c50613
