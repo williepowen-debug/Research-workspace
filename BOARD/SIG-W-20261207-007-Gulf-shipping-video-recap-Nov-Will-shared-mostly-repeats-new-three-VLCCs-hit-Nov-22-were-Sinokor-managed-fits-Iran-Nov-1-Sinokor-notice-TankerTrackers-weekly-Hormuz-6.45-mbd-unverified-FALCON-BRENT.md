@@ -20,6 +20,8 @@ word_count: 1034
 dispatch_note: "PRIORITY not IMMEDIATE: November events, secondhand, nothing crosses a line. It is a full dispatch because row 1 answers an open FALCON/BRENT ACTION from card 20261029-003 and row 3 could move BRENT's flow read. Card 20261207-003 is newer on Fujairah and the blockade counts."
 event_window: "open"
 ---
+
+> **⚠️ CORRECTED 2026-12-07 by `SIG-W-20261207-010` (HOLD, firmer):** row 1 says the three 11/22 hull names are NOT confirmed and calls them Sinokor-managed. IMO's incident list names them (ROMANIA, BAHRAIN and CAMEROON PROSPERITY, dated 23 Nov; WALTER's own 11/30 sweep file already had them), and the trade source (Vanguard via MarEx 11/24) says 'belonging to Sinokor', not managed. Row 1's conclusion holds. Row 3's 'AP 13 mb/d' is Rystad's figure. Row 6's 26 seafarer deaths matches IMO's 26 as at 7 Dec.
 # Gulf shipping video recap of November (Will-shared transcript, about 12/4), read whole: mostly repeats; new to the board: the three VLCCs hit 11/22 were Sinokor-managed (ShipUniverse; names unconfirmed), fitting Iran's 11/1 Sinokor notice; TankerTrackers weekly Hormuz exports 6.45 mb/d (unverified); Reuters Musandam counts; UANI 11 LPG/fuel-oil leakers
 
 # Gulf shipping video recap (What's Going On With Shipping, about 12/4), read whole: mostly repeats; three items new to the board, one of them the Sinokor link
