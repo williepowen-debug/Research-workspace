@@ -15,7 +15,7 @@ A band is a range around a settled QQQ close inside which QQQ is expected to clo
 - Written only after the base close is settled (after 16:00 ET, the vendor's daily bar for the base date present) and not after 20:00 ET. A band not written in that window is a GAP, logged as such; it is never written late from stale quotes.
 - **Sessions and targets come from the QQQ option chain itself:** QQQ lists an expiry every trading day, so the DAY target is the first listed expiry after the base date, and the WEEK target is the last listed expiry in the next Monday-to-Friday week. N = the number of listed expiries in (base date, target date] = the sessions covered. This handles holidays without a calendar file.
 
-## Three sources, each its own row
+## Four sources, each its own row
 
 | Source | Band (1 sd, as a % of the base close) | Label |
 |---|---|---|
@@ -37,3 +37,10 @@ At the target date's settled close (same vendor and bar): move = target close ÷
 ## Ledger
 
 `workbook/EXPECTED_MOVES.tsv`, append-only. A BAND row is written once and never edited; its grade is a NEW GRADE row citing the band's ID. Script: `collection/expected_move/expected_move.py` (`--write` after a close, `--grade` for open bands whose target close has posted; run with no flag to print without writing). Each run's full output is saved in `collection/expected_move/runs/<date>_<HHMM>.txt`.
+
+## Reading rule v2 (written 2026-12-07 16:2x ET, before the first band was written or graded; forward-only)
+
+**Why:** QUBE's research report of 2026-12-07 (`collection/literature/reports/QQQ expected moves and tracking.md`, ranks 1 and 2) showed that "well over / well under 68%" at 20 or 12 grades cannot support a verdict (at n=20, about 9 to 18 INSIDE fit an honest 68.3% band: 9–17 on the report's equal-tailed reading, 10–18 on scipy's exact two-sided test this script uses), that an honest band can land above 68.3% (fat tails: about 69–72% for history bands, higher for ^VXN), and that coverage alone cannot rank sources. Rule v1 above was written 10:37 ET today; no band existed under it, so nothing is re-read.
+
+**At every reading, per source and horizon, the script prints:** INSIDE count and n; the exact two-sided binomial p-value against 68.3%; the Clopper-Pearson 95% interval; the chance this n would detect a true 55% or a true 80% band (the same exact two-sided 5% test; at n=20 about 25% and 7%, at n=60 about 45% against 80%); the mean and median |Move_sd| (an honest normal band: 0.798 and 0.674); the share beyond 2 sd (honest normal 4.6%); and the interval score at the 68.3% level (width + penalty for misses, lower is better; Gneiting and Raftery 2007).
+**A source is called too wide or too narrow only when its INSIDE share is outside the exact 95% region against 68.3%.** Inside that region it is NOT DISTINGUISHABLE at its n, with the detection chances printed beside it. The 20-DAY and 12-WEEK minimums stay as the floor before any reading. A share in the low 70s is not read as overpricing by itself. Sources are ranked by mean interval score, never by coverage alone.

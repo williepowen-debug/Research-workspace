@@ -12,6 +12,7 @@ Descriptive only: a band is never a gate, trigger or rule.
 import argparse, csv, datetime as dt, math, pathlib, sys
 from zoneinfo import ZoneInfo
 import numpy as np, pandas as pd, yfinance as yf
+from scipy.stats import binom, binomtest
 
 ROOT = pathlib.Path(__file__).resolve().parents[4]
 QUBE = ROOT / "AGENTS" / "QUBE"
@@ -74,16 +75,27 @@ for g in new: say(f"  GRADE {g['Ref']} {g['Horizon']} {g['Source']:7s} base {g['
 if not new: say("  nothing to grade")
 if args.grade and new: append(new); rows += new; say(f"  appended {len(new)} GRADE rows")
 
-# running record
+def power(n, p1, p0=0.683):
+    """Chance an exact two-sided 5% binomial test at n rejects p0 when the true share is p1."""
+    rej = [k for k in range(n + 1) if binomtest(k, n, p0).pvalue < 0.05]
+    return float(sum(binom.pmf(k, n, p1) for k in rej))
+
+# running record (reading rule v2, README 2026-12-07)
 gr = [r for r in rows + ([] if args.grade else new) if r["Kind"] == "GRADE"]
 if gr:
-    say("\nRecord (share INSIDE; honest target 68.3%; DAY needs 20 grades, WEEK 12, before any reading):")
+    say("\nRecord (reading rule v2: exact binomial vs 68.3%; DAY floor 20 grades, WEEK 12; continuous grades beside):")
     for h in ("DAY", "WEEK"):
         for s in ("STRADDLE", "VXN", "RV20", "RV252"):
             g = [r for r in gr if r["Horizon"] == h and r["Source"] == s]
             if g:
-                k = sum(r["Outcome"] == "INSIDE" for r in g); need = 20 if h == "DAY" else 12
-                say(f"  {h:4s} {s:8s} {k}/{len(g)} inside ({k/len(g)*100:.0f}%)" + ("" if len(g) >= need else f"  TOO FEW TO SAY ({len(g)} of {need})"))
+                k = sum(r["Outcome"] == "INSIDE" for r in g); need = 20 if h == "DAY" else 12; n = len(g)
+                bt = binomtest(k, n, 0.683); ci = bt.proportion_ci(method="exact")
+                ms = np.array([abs(float(r["Move_sd"])) for r in g]); bp = np.array([float(r["Band_pct"]) for r in g]); mp = np.array([float(r["Move_pct"]) for r in g])
+                isc = np.mean(2 * bp + (2 / 0.317) * np.maximum(np.abs(mp) - bp, 0))   # interval score, central 68.3% interval
+                verdict = "TOO FEW TO SAY" if n < need else ("OUTSIDE the exact 95% region" if bt.pvalue < 0.05 else "NOT DISTINGUISHABLE from 68.3%")
+                say(f"  {h:4s} {s:8s} {k}/{n} inside ({k/n*100:.0f}%), exact p {bt.pvalue:.2f}, 95% CI {ci.low*100:.0f}-{ci.high*100:.0f}%, "
+                    f"detect 55%: {power(n, 0.55):.0%}, 80%: {power(n, 0.80):.0%} | mean |sd| {ms.mean():.2f} (0.80), median {np.median(ms):.2f} (0.67), "
+                    f"beyond 2 sd {np.mean(ms > 2)*100:.0f}% (4.6%), interval score {isc:.2f} pts | {verdict}" + ("" if n >= need else f" ({n} of {need})"))
 
 # ---------------- bands ----------------
 base = q.index[-1]; bc = float(q.iloc[-1])
