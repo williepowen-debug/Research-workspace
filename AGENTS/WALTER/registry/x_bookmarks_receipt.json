@@ -1,35 +1,31 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-05T23:04:04Z",
-  "items": 3,
+  "checked_at": "2026-12-07T14:39:44Z",
+  "items": 9,
   "scan": {
-    "checked_at": "2026-12-05T22:50:32Z",
-    "head_checked_at": "2026-12-05T22:50:31Z",
+    "checked_at": "2026-12-07T14:35:14Z",
+    "head_checked_at": "2026-12-07T14:35:13Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 3
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 2,
+    "fully_read": 8,
     "partly_read": 1
   },
   "dispositions": {
-    "DISPATCH": 1,
-    "FOLD": 2
+    "FOLD": 8,
+    "DUP": 1
   },
   "follow_ups": [
     {
-      "id": "2128980639139656172",
-      "ref": "BOARD/SIG-W-20261205-006-Gulf-follow-up-Dec-5-evening-no-Iranian-claim-of-the-Fujairah-tanker-hits-found-IRGC-says-five-tankers-burned-in-ship-to-ship-transfers-Mehr-withdrew-its-F-16-claim-corrects-001-Encelia-is-July.md"
+      "id": "2129668557151621346",
+      "ref": "AGENTS/WALTER/research/2026-12-07_walter-desktop-boot/verify-gulf-2026-12-07.md"
     },
     {
-      "id": "2129233716656722343",
-      "ref": "BOARD/SIG-W-20261205-007-Small-items-Dec-5-evening-Principal-Financial-outage-cause-undisclosed-St-Pete-freeze-33M-and-54M-Amendment-3-roundup-Citizens-CEO-exit-B200-rents-plus-28-pct-unread-Tesla-AI4.5-flood-re-read.md"
-    },
-    {
-      "id": "2129248874258939989",
-      "ref": "BOARD/SIG-W-20261205-007-Small-items-Dec-5-evening-Principal-Financial-outage-cause-undisclosed-St-Pete-freeze-33M-and-54M-Amendment-3-roundup-Citizens-CEO-exit-B200-rents-plus-28-pct-unread-Tesla-AI4.5-flood-re-read.md"
+      "id": "2129237897253384554",
+      "ref": "AGENTS/WALTER/research/2026-12-07_walter-desktop-boot/dispatched-004.json"
     }
   ],
   "requests": []

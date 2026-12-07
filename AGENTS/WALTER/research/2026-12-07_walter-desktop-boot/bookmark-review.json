@@ -1,0 +1,70 @@
+{
+  "schema": 2,
+  "staged_at": 1796654114.3329911,
+  "items": [
+    {
+      "id": "2129668557151621346",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": "AGENTS/WALTER/research/2026-12-07_walter-desktop-boot/verify-gulf-2026-12-07.md",
+      "ask_user": null
+    },
+    {
+      "id": "2129581626938310705",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": null,
+      "ask_user": null
+    },
+    {
+      "id": "2129607018923069869",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": null,
+      "ask_user": null
+    },
+    {
+      "id": "2129607158237204876",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": null,
+      "ask_user": null
+    },
+    {
+      "id": "2129607045317857292",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": null,
+      "ask_user": null
+    },
+    {
+      "id": "2129481466900058422",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": null,
+      "ask_user": null
+    },
+    {
+      "id": "2129595770177528143",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": null,
+      "ask_user": null
+    },
+    {
+      "id": "2129237897253384554",
+      "disposition": "FOLD",
+      "read_state": "partly_read",
+      "follow_up": "AGENTS/WALTER/research/2026-12-07_walter-desktop-boot/dispatched-004.json",
+      "ask_user": null
+    },
+    {
+      "id": "2129222007849968081",
+      "disposition": "DUP",
+      "read_state": "fully_read",
+      "follow_up": null,
+      "ask_user": null
+    }
+  ],
+  "stage_id": "6de43a4d84504f038282c91e35991354"
+}

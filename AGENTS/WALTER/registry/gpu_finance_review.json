@@ -1923,6 +1923,87 @@
         "2026-12-06"
       ],
       "closed": "2026-12-06T23:40:34Z"
+    },
+    "gpu:fb7bf8b9e039": {
+      "title": "Major Brokerage Research: Meituan (03690.HK) Core Local Commerce Profitability Expected to Improve; “Buy” Rating Maintained - 富途牛牛",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: Meituan brokerage note (futunn.com, a recorded stop), no GPU finance content in title",
+      "days": [
+        "2026-12-07"
+      ],
+      "closed": "2026-12-07T14:34:59Z"
+    },
+    "gpu:ce47b0a50d7a": {
+      "title": "Bloomberg Intelligence cuts its neocloud spending forecast by about 40% through 2030 - Startup Fortune",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: Bloomberg Intelligence neocloud capex forecast cut ~40%, folded on SIG-W-20261207-002 row 4",
+      "days": [
+        "2026-12-07"
+      ],
+      "closed": "2026-12-07T14:35:00Z"
+    },
+    "gpu:8bb2c77d9b0e": {
+      "title": "CoreWeave secures $4.3 billion GPU-backed loan to fund AI infrastructure expansion - 富途牛牛",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: repeat of CoreWeave 4.3B loan, SIG-W-20261202-042 / SIG-W-20261204-003 (futunn.com is a recorded stop)",
+      "days": [
+        "2026-12-07"
+      ],
+      "closed": "2026-12-07T14:35:00Z"
+    },
+    "gpu:dc1fd606fa05": {
+      "title": "CoreWeave Shows Markets Open for Chip Debt Deals, If Not Itself - Bloomberg.com",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: Bloomberg 12/4 CoreWeave chip debt deals, repeat of SIG-W-20261204-003",
+      "days": [
+        "2026-12-07"
+      ],
+      "closed": "2026-12-07T14:35:00Z"
+    },
+    "gpu:758a102b0afa": {
+      "title": "South Korea's KOSPI Breaks 5,300 Intraday as Record Semiconductor Exports and Stabilization Fund Hopes Fuel Rally - BigGo Finance",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: KOSPI 5,300 on 12/1, no GPU finance content",
+      "days": [
+        "2026-12-07"
+      ],
+      "closed": "2026-12-07T14:35:00Z"
+    },
+    "gpu:441defdef345": {
+      "title": "Nvidia, AMD lead Nasdaq slide as AI profitability doubts resurface - Crypto Briefing",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: 12/4 Nasdaq slide, repeat of SIG-W-20261204-002",
+      "days": [
+        "2026-12-07"
+      ],
+      "closed": "2026-12-07T14:35:01Z"
+    },
+    "gpu:cae57b0dba61": {
+      "title": "CoreWeave’s $4.3B Loan Offering Is Getting Enough Takers, Helping Reduce Its Financing Cost - Yahoo Finance",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: 12/3 CoreWeave loan takers, repeat of SIG-W-20261204-003",
+      "days": [
+        "2026-12-07"
+      ],
+      "closed": "2026-12-07T14:35:01Z"
+    },
+    "gpu:2adf4a31a04e": {
+      "title": "PH-spec VinFast VF 8 gets 10-year warranty - Zigwheels",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: VinFast Philippines warranty, keyword false match",
+      "days": [
+        "2026-12-07"
+      ],
+      "closed": "2026-12-07T14:35:01Z"
+    },
+    "gpu:49b4e4eef62f": {
+      "title": "VinFast sets up 41st shop in PH - Zigwheels",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: VinFast Philippines shop, keyword false match",
+      "days": [
+        "2026-12-07"
+      ],
+      "closed": "2026-12-07T14:35:02Z"
     }
   }
 }

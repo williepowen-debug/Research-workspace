@@ -1,0 +1,41 @@
+X-BOOKMARK scan — Will's new bookmarks
+================================================================
+
+Fetched 9 new bookmark ID(s) in this scan segment; see the review/coverage receipt below.
+
+[NEW bookmarks to ROUTE — 9]  source: x-bookmark  (Will-originated — do not kill on Novelty without reading the body)
+
+  1. 2129668557151621346  @UK_REPT  2026-12-06T20:05:26.000Z
+     │ NEW — 🇺🇸🇮🇷 CENTCOM announced that a U.S. military aircraft disabled the Angola-flagged tanker M/T Fogas in the Gulf of Oman after it attempted to breach the naval blockade against Iran.  No crew injuries were reported.
+
+  2. 2129581626938310705  @PolymarketMoney  2026-12-06T14:20:00.000Z
+     │ BREAKING: Bank of Japan reportedly set to hike rates three times in one year for the first time in 37 years.
+
+  3. 2129607018923069869  @zerohedge  2026-12-06T16:00:54.000Z
+     │ *TRUMP: WE NEED GIANT RATE CUT TO PAY DOWN DEBT  sigh
+
+  4. 2129607158237204876  @zerohedge  2026-12-06T16:01:27.000Z
+     │ *TRUMP: HOUSING MARKET IS 'DEAD' BECAUSE OF FED  *TRUMP: US INTEREST RATES ARE FAR TOO HIGH! https://t.co/mM48KHBt0g
+
+  5. 2129607045317857292  @unusual_whales  2026-12-06T16:01:00.000Z
+     │ The stock market almost never closes starting Sunday.  Nasdaq and NYSE Arca go to 23-hour trading at 9 p.m. ET, running Sunday night to Friday at 8 p.m. ET. The only break is one hour each evening.  Weekends are still off.
+
+  6. 2129481466900058422  @Polymarket  2026-12-06T07:42:00.000Z
+     │ BREAKING: Greece takes its national tax portal offline following major cyberattack.
+
+  7. 2129595770177528143  @WarMonitor3  2026-12-06T15:16:12.000Z
+     │ Russia is beginning to turn ships around in the Mediterranean sea many heading to North Africa out of fears of Ukrainian drone strikes, Russian airforce has also begun to deploy assets to Libya to start to hunt Ukrainian motherships.
+
+  8. 2129237897253384554  @KobeissiLetter  2026-12-05T15:34:08.000Z  [DIG: media]
+     │ BREAKING: US jobs numbers have now been revised lower in 17 out of the last 22 months by a total of -816,000 jobs.  This brings the average monthly downward jobs revision up to -37,091 over this period.  On Friday, September's job report was revised down by -57,000 jobs, while October's was revised down by -21,000 jobs.  As a result, the combined 2-month revision for September and October was -78,000, the 2nd-largest 2-month downward revision since July 2025.  If the current monthly average were applied to November's -6,000 job loss, it would bring the figure down to -43,091, the largest monthly decline since February.  What is happening here?
+     🖼  photo: https://pbs.twimg.com/media/HYyEtSyWkAA8UpW.png
+
+  9. 2129222007849968081  @unusual_whales  2026-12-05T14:31:00.000Z
+     │ Nvidia is investigating ex-sales chief Jay Puri over his relationship with a Super Micro sales leader, per a filing.  He married ex-Super Micro exec Cenly Chen in March.  Nvidia says senior management "failed to report their relationships."
+
+
+Bookmark receipt — 2026-12-07T14:35:14Z
+Fetched 9 item(s); review is not yet recorded.
+Returned traversal complete through its recorded head check; this is not owner consumption or a remote snapshot guarantee.
+Latest head check: 2026-12-07T14:35:13Z
+After routing: create --review-template <new-file.json>, fill read states/dispositions, then --mark --review <file.json>.
