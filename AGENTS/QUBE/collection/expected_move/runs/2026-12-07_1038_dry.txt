@@ -1,0 +1,13 @@
+QUBE expected moves, run 2026-12-07T10:38:57-05:00; QQQ.csv last bar 2026-12-04 close 654.41; ledger 0 rows
+  nothing to grade
+
+Bands from base 2026-12-04 close 654.41; targets: DAY 2026-12-07, WEEK 2026-12-11
+  ⚠️ PRINT-ONLY CHECK: option quotes are LIVE now, not at the base close, so the STRADDLE rows below are not a band for this base
+  DAY  STRADDLE -> 2026-12-07 (N=1): ±1.44%  644.96 .. 663.86  [MID]  | straddle $7.54 (raw ±1.15%) strike 654 exp 2026-12-07; call 0.39/0.4 put 7.1/7.19
+  DAY  VXN      -> 2026-12-07 (N=1): ±1.91%  641.91 .. 666.91  [INDEX]  | ^VXN 30.33 on 2026-12-04 x sqrt(1/252)
+  DAY  RV20     -> 2026-12-07 (N=1): ±2.70%  636.76 .. 672.06  [REALIZED]  | daily sd 2.697% over 20 log returns to 2026-12-04 x sqrt(1)
+  DAY  RV252    -> 2026-12-07 (N=1): ±1.49%  644.65 .. 664.17  [REALIZED]  | daily sd 1.492% over 252 log returns to 2026-12-04 x sqrt(1)
+  WEEK STRADDLE -> 2026-12-11 (N=5): ±4.01%  628.13 .. 680.69  [MID]  | straddle $20.96 (raw ±3.20%) strike 654 exp 2026-12-11; call 6.82/6.92 put 14.04/14.15
+  WEEK VXN      -> 2026-12-11 (N=5): ±4.27%  626.45 .. 682.37  [INDEX]  | ^VXN 30.33 on 2026-12-04 x sqrt(5/252)
+  WEEK RV20     -> 2026-12-11 (N=5): ±6.03%  614.95 .. 693.87  [REALIZED]  | daily sd 2.697% over 20 log returns to 2026-12-04 x sqrt(5)
+  WEEK RV252    -> 2026-12-11 (N=5): ±3.34%  632.58 .. 676.24  [REALIZED]  | daily sd 1.492% over 252 log returns to 2026-12-04 x sqrt(5)

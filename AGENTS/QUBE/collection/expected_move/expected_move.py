@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+"""QUBE expected moves: write DAY/WEEK 1-sd bands after a settled close, grade them at their target close.
+
+Rules: AGENTS/QUBE/collection/expected_move/README.md (written 2026-12-07 10:37 ET, before any band).
+Run from the repo root, AFTER routine.py has appended the day's settled bar:
+  .venv/bin/python -I AGENTS/QUBE/collection/expected_move/expected_move.py            # print only, writes nothing
+  .venv/bin/python -I AGENTS/QUBE/collection/expected_move/expected_move.py --grade    # append GRADE rows
+  .venv/bin/python -I AGENTS/QUBE/collection/expected_move/expected_move.py --write    # append BAND rows (16:00-20:00 ET, base = today)
+Every run's output is saved to collection/expected_move/runs/<date>_<HHMM>.txt.
+Descriptive only: a band is never a gate, trigger or rule.
+"""
+import argparse, csv, datetime as dt, math, pathlib, sys
+from zoneinfo import ZoneInfo
+import numpy as np, pandas as pd, yfinance as yf
+
+ROOT = pathlib.Path(__file__).resolve().parents[4]
+QUBE = ROOT / "AGENTS" / "QUBE"
+PRICES = QUBE / "collection" / "prices"
+LEDGER = QUBE / "workbook" / "EXPECTED_MOVES.tsv"
+RUNS = QUBE / "collection" / "expected_move" / "runs"
+ET = ZoneInfo("America/New_York")
+K_STRADDLE = 1 / math.sqrt(2 / math.pi)   # 1.2533: a fair ATM straddle ~ 0.7979 sd
+COLS = ["ID", "Kind", "Ref", "Written_ET", "Horizon", "Source", "Base_Date", "Base_Close", "Target_Date", "Sessions",
+        "Band_pct", "Band_Low", "Band_High", "Raw", "Basis", "Outcome", "Target_Close", "Move_pct", "Move_sd", "Notes"]
+
+ap = argparse.ArgumentParser()
+ap.add_argument("--write", action="store_true"); ap.add_argument("--grade", action="store_true")
+args = ap.parse_args()
+now = dt.datetime.now(ET)
+out = []
+def say(s=""):
+    print(s); out.append(str(s))
+
+def read_ledger():
+    if not LEDGER.exists(): sys.exit(f"STOP: {LEDGER} missing")
+    raw = LEDGER.read_bytes()
+    if b"\r\n" in raw: sys.exit("STOP: ledger has CRLF line endings; refusing to append")
+    lines = [l for l in raw.decode().split("\n") if l and not l.startswith("#")]
+    hdr = lines[0].split("\t")
+    if hdr != COLS: sys.exit(f"STOP: ledger header differs from the script's columns: {hdr}")
+    return [dict(zip(hdr, l.split("\t"))) for l in lines[1:]]
+
+def append(rows):
+    with LEDGER.open("a", newline="") as f:
+        for r in rows: f.write("\t".join(str(r.get(c, "")) for c in COLS) + "\n")
+
+def next_id(rows, extra=0):
+    n = max([int(r["ID"].split("-")[-1]) for r in rows] + [0]) + 1 + extra
+    return f"EM-QUB-{n:04d}"
+
+def closes(name):
+    d = pd.read_csv(PRICES / f"{name}.csv", index_col=0, parse_dates=True)
+    return d["Close"].dropna()
+
+q = closes("QQQ"); vxn = closes("VXN")
+rows = read_ledger()
+say(f"QUBE expected moves, run {now.isoformat(timespec='seconds')}; QQQ.csv last bar {q.index[-1].date()} close {q.iloc[-1]:.2f}; ledger {len(rows)} rows")
+
+# ---------------- grade ----------------
+graded = {r["Ref"] for r in rows if r["Kind"] == "GRADE"}
+new = []
+for r in rows:
+    if r["Kind"] != "BAND" or r["ID"] in graded or r["Basis"] == "UNAVAILABLE": continue
+    td = pd.Timestamp(r["Target_Date"])
+    if td not in q.index: continue
+    tc, bc, band = float(q[td]), float(r["Base_Close"]), float(r["Band_pct"])
+    mv = (tc / bc - 1) * 100
+    oc = "INSIDE" if abs(mv) <= band else ("OUTSIDE-UP" if mv > 0 else "OUTSIDE-DOWN")
+    new.append({"ID": next_id(rows, len(new)), "Kind": "GRADE", "Ref": r["ID"], "Written_ET": now.strftime("%Y-%m-%d %H:%M"),
+                "Horizon": r["Horizon"], "Source": r["Source"], "Base_Date": r["Base_Date"], "Base_Close": r["Base_Close"],
+                "Target_Date": r["Target_Date"], "Band_pct": r["Band_pct"], "Outcome": oc, "Target_Close": f"{tc:.2f}",
+                "Move_pct": f"{mv:+.2f}", "Move_sd": f"{mv/band:+.2f}", "Notes": "Yahoo daily bar Close, unadjusted (collection/prices/QQQ.csv)"})
+for g in new: say(f"  GRADE {g['Ref']} {g['Horizon']} {g['Source']:7s} base {g['Base_Date']} -> {g['Target_Date']}: move {g['Move_pct']}% vs band ±{float(g['Band_pct']):.2f}% = {g['Outcome']} ({g['Move_sd']} sd)")
+if not new: say("  nothing to grade")
+if args.grade and new: append(new); rows += new; say(f"  appended {len(new)} GRADE rows")
+
+# running record
+gr = [r for r in rows + ([] if args.grade else new) if r["Kind"] == "GRADE"]
+if gr:
+    say("\nRecord (share INSIDE; honest target 68.3%; DAY needs 20 grades, WEEK 12, before any reading):")
+    for h in ("DAY", "WEEK"):
+        for s in ("STRADDLE", "VXN", "RV20", "RV252"):
+            g = [r for r in gr if r["Horizon"] == h and r["Source"] == s]
+            if g:
+                k = sum(r["Outcome"] == "INSIDE" for r in g); need = 20 if h == "DAY" else 12
+                say(f"  {h:4s} {s:8s} {k}/{len(g)} inside ({k/len(g)*100:.0f}%)" + ("" if len(g) >= need else f"  TOO FEW TO SAY ({len(g)} of {need})"))
+
+# ---------------- bands ----------------
+base = q.index[-1]; bc = float(q.iloc[-1])
+t = yf.Ticker("QQQ"); exps = sorted(pd.Timestamp(e) for e in t.options)
+after = [e for e in exps if e > base]
+targets = [("DAY", after[0])] if after else []
+wk_end = base + pd.Timedelta(days=4 - base.weekday())           # Friday of the base's week
+if not [e for e in exps if base < e <= wk_end]:                 # base is the week's last session
+    nxt_mon = wk_end + pd.Timedelta(days=3)
+    wk = [e for e in exps if nxt_mon <= e <= nxt_mon + pd.Timedelta(days=4)]
+    if wk: targets.append(("WEEK", wk[-1]))
+say(f"\nBands from base {base.date()} close {bc:.2f}; targets: " + ", ".join(f"{h} {d.date()}" for h, d in targets))
+if base.date() != now.date() or now.time() < dt.time(16, 0):
+    say("  ⚠️ PRINT-ONLY CHECK: option quotes are LIVE now, not at the base close, so the STRADDLE rows below are not a band for this base")
+
+r_all = np.log(q[:base]).diff().dropna()
+vx_ok = base in vxn.index
+bands = []
+for h, td in targets:
+    n = sum(1 for e in exps if base < e <= td)
+    def add(src, pct, raw, basis, note=""):
+        if pct is None:
+            bands.append(dict(Horizon=h, Source=src, Target_Date=td.date(), Sessions=n, Band_pct="", Band_Low="", Band_High="", Raw=raw, Basis="UNAVAILABLE", Outcome="UNAVAILABLE", Notes=note)); return
+        bands.append(dict(Horizon=h, Source=src, Target_Date=td.date(), Sessions=n, Band_pct=f"{pct:.3f}", Band_Low=f"{bc*(1-pct/100):.2f}",
+                          Band_High=f"{bc*(1+pct/100):.2f}", Raw=raw, Basis=basis, Outcome="OPEN", Notes=note))
+    # straddle
+    ch = t.option_chain(td.strftime("%Y-%m-%d"))
+    strikes = sorted(set(ch.calls.strike) & set(ch.puts.strike))
+    k = min(strikes, key=lambda s: (abs(s - bc), s))
+    c = ch.calls[ch.calls.strike == k].iloc[0]; p = ch.puts[ch.puts.strike == k].iloc[0]
+    def mid(x):
+        b, a = float(x.bid or 0), float(x.ask or 0)
+        if b > 0 and a > 0 and (a - b) / ((a + b) / 2) <= 0.25: return (a + b) / 2
+        return None
+    cm, pm = mid(c), mid(p)
+    if cm is not None and pm is not None:
+        st, basis = cm + pm, "MID"
+        legs = f"call {c.bid}/{c.ask} put {p.bid}/{p.ask}"
+    else:
+        lt = [pd.Timestamp(x.lastTradeDate).tz_convert(ET) for x in (c, p)]
+        cut = pd.Timestamp(dt.datetime.combine(base.date(), dt.time(15, 45)), tz=ET)
+        if all(x >= cut and x.date() == base.date() for x in lt):
+            st, basis = float(c.lastPrice) + float(p.lastPrice), "LAST"
+            legs = f"call last {c.lastPrice} at {lt[0]:%H:%M}, put last {p.lastPrice} at {lt[1]:%H:%M}"
+        else:
+            st = None; legs = f"call {c.bid}/{c.ask} last {lt[0]:%m-%d %H:%M}; put {p.bid}/{p.ask} last {lt[1]:%m-%d %H:%M}"
+    if st is None: add("STRADDLE", None, f"strike {k:g} exp {td.date()}: {legs}", "", "no valid quote under the rules (mid spread over 25% or a zero side; last trades not both at or after 15:45 ET)")
+    else: add("STRADDLE", st / bc * 100 * K_STRADDLE, f"straddle ${st:.2f} (raw ±{st/bc*100:.2f}%) strike {k:g} exp {td.date()}; {legs}", basis,
+              "the market's price, read by QUBE; cheap or rich is VIOLET's. Quotes read after the close; strike off the close by " + f"{abs(k-bc):.2f}")
+    # VXN
+    if vx_ok: add("VXN", float(vxn[base]) * math.sqrt(n / 252), f"^VXN {float(vxn[base]):.2f} on {base.date()} x sqrt({n}/252)", "INDEX", "30-day NDX index applied to QQQ")
+    else: add("VXN", None, f"no ^VXN bar for {base.date()} (last {vxn.index[-1].date()})", "", "VXN bar not posted")
+    for src, w in (("RV20", 20), ("RV252", 252)):
+        sd = float(r_all[-w:].std()) * 100
+        add(src, sd * math.sqrt(n), f"daily sd {sd:.3f}% over {w} log returns to {base.date()} x sqrt({n})", "REALIZED")
+
+for b in bands:
+    say(f"  {b['Horizon']:4s} {b['Source']:8s} -> {b['Target_Date']} (N={b['Sessions']}): " +
+        (f"±{float(b['Band_pct']):.2f}%  {b['Band_Low']} .. {b['Band_High']}  [{b['Basis']}]" if b["Band_pct"] else "UNAVAILABLE") + f"  | {b['Raw']}")
+
+if args.write:
+    if base.date() != now.date(): sys.exit(f"STOP: base {base.date()} is not today ({now.date()}); run routine.py first or log a GAP")
+    if not (dt.time(16, 0) <= now.time() < dt.time(20, 0)): sys.exit("STOP: bands are written 16:00-20:00 ET only")
+    done = {(r["Horizon"], r["Source"], r["Base_Date"]) for r in rows if r["Kind"] == "BAND"}
+    fresh = [b for b in bands if (b["Horizon"], b["Source"], str(base.date())) not in done]
+    rws = []
+    for i, b in enumerate(fresh):
+        rws.append({**b, "ID": next_id(rows, i), "Kind": "BAND", "Ref": "", "Written_ET": now.strftime("%Y-%m-%d %H:%M"),
+                    "Base_Date": base.date(), "Base_Close": f"{bc:.2f}"})
+    append(rws); say(f"\nappended {len(rws)} BAND rows ({len(bands)-len(fresh)} already present)")
+
+RUNS.mkdir(parents=True, exist_ok=True)
+f = RUNS / f"{now:%Y-%m-%d_%H%M}{'' if (args.write or args.grade) else '_dry'}.txt"
+f.write_text("\n".join(out) + "\n"); print(f"saved {f.relative_to(ROOT)}")
