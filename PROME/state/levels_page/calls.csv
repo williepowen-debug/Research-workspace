@@ -1,5 +1,5 @@
 id,ticker,desk,registered,resolve_by,confidence,level,side,status,call
 QUB-01,QQQ,QUBE,2026-12-02,2027-01-15,65%,650.00,at or above,OPEN,"QQQ (the fund, not ^NDX) regular-session close on Fri 2027-01-15 is AT OR ABOVE 650.00"
-KRW-01,KRE,KREW,2026-12-03,2026-12-31,50%,65.00,at or below,OPEN,KRE closes AT OR BELOW $65.00 (inclusive) on at least one regular-session close from 2026-12-04 through 2026-12-31
-KRW-02,KRE,KREW,2026-12-03,2026-12-31,8%,60.00,at or below,OPEN,KRE closes AT OR BELOW $60.00 (inclusive) on at least one regular-session close from 2026-12-04 through 2026-12-31
-KRW-03,KRE,KREW,2026-12-03,2026-12-31,65%,68.32,at or above,OPEN,KRE closes AT OR ABOVE $68.32 (inclusive) on at least one regular-session close from 2026-12-04 through 2026-12-31
+KRW-01,KRE,KREW,2026-12-03,2026-12-31,"70% [2026-12-07 16:33 ET re-mark, THESIS v5]",65.00,at or below,OPEN,KRE closes AT OR BELOW $65.00 (inclusive) on at least one regular-session close from 2026-12-04 through 2026-12-31
+KRW-02,KRE,KREW,2026-12-03,2026-12-31,"15% [2026-12-07 16:33 ET re-mark, THESIS v5]",60.00,at or below,OPEN,KRE closes AT OR BELOW $60.00 (inclusive) on at least one regular-session close from 2026-12-04 through 2026-12-31
+KRW-03,KRE,KREW,2026-12-03,2026-12-31,"45% [2026-12-07 16:33 ET re-mark, THESIS v5]",68.32,at or above,OPEN,KRE closes AT OR ABOVE $68.32 (inclusive) on at least one regular-session close from 2026-12-04 through 2026-12-31
