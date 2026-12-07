@@ -94,3 +94,5 @@ receipt_date	correction_id	action	note
 2026-12-03T15:31Z	COR-20261202-04	NO-OP	scope=LIQUID carries no NGF27 figure from 028, grep of AGENTS/LIQUID found none; 
 2026-12-03T15:31Z	COR-20261202-05	NO-OP	scope=LIQUID carries no FITB or CMA KRE-constituent line, 015 logged info-only 7/24, grep of live LIQUID files found none; 
 2026-12-04T15:04Z	COR-20261203-02	NO-OP	scope=LIQUID never carried card 001's no-safety-net-crossing clause, card 010 logged noted in board_log.tsv 2026-12-03T15:18 with no LIQUID leg, no LIQUID figure or state depends on it; 
+2026-12-07T18:38Z	COR-20261207-05	NO-OP	scope=LIQUID surfaces carry no Huang hearing date (grep of AGENTS/LIQUID outside inbox 12/07 found none); 
+2026-12-07T18:38Z	COR-20261207-10	NO-OP	scope=corrects WALTER card 007 row 1 hull names and Sinokor ownership - FALCON and BRENT lane - no LIQUID surface carries it (grep 12/07); 
