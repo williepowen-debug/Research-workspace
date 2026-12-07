@@ -601,3 +601,7 @@ December 5 (walter-97, Will's window, Fable 5.2): (1) Before proposing to retire
 - [2026-05-21] Read domain-agent STATUS at boot: now CLAUDE.md step 1 ('read relevant owner STATUS as input'); full line in MEMORY_PROMOTED.md § Rotation 2026-11-10T20:02:51Z.
 
 Retired 2026-09-01 placement record rotated verbatim to MEMORY_PROMOTED.md § Rotation 2026-11-10T20:02:51Z.
+
+## Rotation 2026-12-07T18:38:13Z (the December 5 evening walter-97 session note, replaced by the 12/7 note; verbatim)
+
+December 5 evening (walter-97 second boot; the afternoon note's five rules are in LAST_COMPLETION FOLLOW-UP and MEMORY_PROMOTED.md): (6) 'yes go ahead' after an offered push is the push only; it is never a ruling on an open WILL_QUEUE item named in the same brief (WQ-840 stayed unruled; no mailbox read). (7) Check origin before pushing: another session's closeout may already have published your commits; the delivery reconcile still has to run. (8) After a fleet catch-up, step 13 needs every touched row; write each mirror row in under 300 characters and the REGISTRY stays under its read budget (74% to 69% at this closeout).
