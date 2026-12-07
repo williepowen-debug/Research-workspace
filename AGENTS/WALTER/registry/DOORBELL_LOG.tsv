@@ -1099,3 +1099,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-07	TERRY	SIG-W-20261207-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		BOARD-only; not in PROME live list 09:31 ET; UNKNOWN not DARK
 2026-12-07	FALCON	SIG-W-20261207-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in PROME prome-01 09:31 ET live list; last own commit 12/05 evening; UNKNOWN not DARK
 2026-12-07	TERRY	SIG-W-20261207-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		BOARD-only; not in PROME live list 09:31 ET; UNKNOWN not DARK
+2026-12-07	FALCON	SIG-W-20261207-007	NONE	L1-UNKNOWN	NO	NA	NA	NA		last authored commit 8fc7e782a8 10:12 ET today (orch fold of -003); current liveness not shown; UNKNOWN not DARK
+2026-12-07	BRENT	SIG-W-20261207-007	NONE	L1-UNKNOWN	NO	NA	NA	NA		in PROME live list 09:31 ET; not re-confirmed at 12:3x ET; UNKNOWN not DARK
