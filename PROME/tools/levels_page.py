@@ -119,7 +119,7 @@ def base_state(status, drawn):
     s = (status or "").strip()
     if "tracked level" in s:
         return "Recomputed each session"
-    if "hindsight" in s:
+    if "hindsight" in s and "not hindsight" not in s:  # a desk that writes "not hindsight" drew the marking the day it formed
         return f"Not yet tested (drawn {drawn} on past prices)"
     return "Open" if s.startswith("OPEN") else s[:40]
 
@@ -214,6 +214,21 @@ def other_lines(ticker, last_close):
     return rows, "Other desks' lines drawn here under their owner's name: " + "; ".join(said) + ". They are not KREW markings, and whether one has fired is graded only by its owner."
 
 
+NUM = r"\d+(?:\.\d+)?"  # a price in a desk's prose: punctuation after it (a sentence's full stop) is not part of it
+
+
+def anchor_points(anchors):
+    """(date, price) pairs from a ledger row's Anchors cell, written 'YYYY-MM-DD@price'."""
+    return [(d, float(p)) for d, p in re.findall(rf"(\d{{4}}-\d{{2}}-\d{{2}})@({NUM})", anchors or "")]
+
+
+def note_range(kind, note, pts):
+    """A gap's or zone's (lo, hi): from 'gap a-b' in the Notes cell, else the lowest and highest anchor price."""
+    m = re.search(rf"{kind}\s+({NUM})\s*-\s*({NUM})", note or "")
+    a, b = (float(m[1]), float(m[2])) if m else (min(p for _, p in pts), max(p for _, p in pts))
+    return min(a, b), max(a, b)
+
+
 def build_levels(ticker, px):
     desk = DESKS[ticker]["desk"]
     rows = read_tsv(ROOT / f"AGENTS/{desk}/workbook/CHART_MARKS.tsv")
@@ -226,12 +241,10 @@ def build_levels(ticker, px):
         cites = (re.search(r"CM-[A-Z]+-\d+", cites or "") or [""])[0]
         if kind not in DRAWABLE:
             notes.append((cites, kind, r)); continue
-        pts = [(d, float(p)) for d, p in re.findall(r"(\d{4}-\d{2}-\d{2})@([\d.]+)", anchors)]
+        pts = anchor_points(anchors)
         lo = hi = None; label = kind; x1 = y1 = ""
         if kind in ("zone", "gap"):
-            m = re.search(rf"{kind}\s+([\d.]+)\s*-\s*([\d.]+)", note)
-            a, b = (float(m[1]), float(m[2])) if m else (min(p for _, p in pts), max(p for _, p in pts))
-            lo, hi = min(a, b), max(a, b)
+            lo, hi = note_range(kind, note, pts)
         elif kind in ("high", "low"):
             lo = hi = pts[0][1]
         elif kind == "average":
@@ -403,9 +416,23 @@ def selftest():
              and all(unreadable in pl(bad_label) and "has not written" not in pl(bad_label) for bad_label in (
                  "**Page line (UNSCORED):**", "**Page line (UNSCORED, dated 12/04/2026):**", "**Page line (dated 2026-12-04):**",
                  "**Page line (UNSCORED, dated 2026-12-0421:2x):**", "**Page line (UNSCORED, dated 2026-12-04 21:2x ET**")))
+    two = [("2026-12-04", 652.06), ("2026-12-07", 648.66)]  # a price followed by sentence punctuation (ACCEPTANCE_levels_page_number_parse_2026-12-07.md)
+    ok_np = (note_range("gap", "gap 648.66-652.06. Selection rule of 2026-12-02", []) == (648.66, 652.06)
+             and note_range("gap", "gap 718.07-720.30", []) == (718.07, 720.30) and note_range("zone", "zone 70.71 - 70.35, weekly", []) == (70.35, 70.71)
+             and note_range("gap", "(gap 648-652); filled when covered", []) == (648.0, 652.0) and note_range("gap", "gap 648.66-652.06)", []) == (648.66, 652.06)
+             and note_range("gap", "no range written here.", two) == (648.66, 652.06) and note_range("zone", "", two) == (648.66, 652.06)
+             and anchor_points("2026-12-04@652.06 (low); 2026-12-07@648.66.") == two and anchor_points("2026-10-06@759, then nothing") == [("2026-10-06", 759.0)]
+             and anchor_points("") == [] and anchor_points(None) == [])
+    fwd = base_state("OPEN (drawn the day it formed; not hindsight)", "2026-12-07")
+    ok_bs = (fwd == "Open" and base_state("OPEN (hindsight: drawn 2026-12-02 on past anchors; untested until price meets it again)", "2026-12-02") == "Not yet tested (drawn 2026-12-02 on past prices)"
+             and base_state("OPEN (tracked level)", "") == base_state("OPEN (tracked level, recomputed each session; not a fixed line)", "") == "Recomputed each session"
+             and base_state("", "2026-12-07") == "" and base_state(None, "") == ""
+             and track_line([lv(fwd), lv(base_state("OPEN (hindsight: drawn 2026-12-02)", "2026-12-02"))])
+             == "Track record: 0 of 2 markings graded by the desk; 1 drawn on past prices and not yet tested; 1 open.")
     print(f"selftest: evening guard {len(cases) - len(bad)}/{len(cases)}; track line {'ok' if ok_tl else 'FAIL: ' + tl}; owner rule {'ok' if ok_own else 'FAIL'}; "
-          f"states {'ok' if ok_st else 'FAIL'}; areas {'ok' if ok_ar else 'FAIL'}; rests-on {'ok' if ok_ro else 'FAIL'}; page line {'ok' if ok_pl else 'FAIL'}")
-    sys.exit(0 if not bad and ok_tl and ok_own and ok_st and ok_ar and ok_ro and ok_pl else 1)
+          f"states {'ok' if ok_st else 'FAIL'}; areas {'ok' if ok_ar else 'FAIL'}; rests-on {'ok' if ok_ro else 'FAIL'}; page line {'ok' if ok_pl else 'FAIL'}; "
+          f"number parse {'ok' if ok_np else 'FAIL'}; open state {'ok' if ok_bs else 'FAIL'}")
+    sys.exit(0 if not bad and ok_tl and ok_own and ok_st and ok_ar and ok_ro and ok_pl and ok_np and ok_bs else 1)
 
 
 def write(name, rows, cols):
