@@ -1,0 +1,12 @@
+QUBE bar check (D:L1435 item 4), run 2026-12-07 16:15:11 ET; Yahoo via yfinance; read-only
+ticker	d_open	d_high	d_low	d_close	d_vol	s_open	s_high	s_low	s_last	x_high	x_low	x_first	x_last	n_pre	n_post
+QQQ	646.8000	648.6600	641.2800	644.1600	38596507	644.5000	648.6600	641.2800	644.0800	655.2500	641.2800	04:00	16:15	326	16
+  QQQ: daily high = SESSION; daily low = SESSION; daily open differs from first 1m bar by +2.3000; extended-hours range 641.28-655.25 vs session 641.28-648.66; earliest 1m bar 04:00
+SPY	724.8600	725.6400	718.9200	721.1400	36870321	724.8600	725.6400	718.9200	721.1100	729.8600	718.9200	04:00	16:15	287	16
+  SPY: daily high = SESSION; daily low = SESSION; daily open first 1m bar; extended-hours range 718.92-729.86 vs session 718.92-725.64; earliest 1m bar 04:00
+KRE	66.9700	67.3700	65.5550	65.7200	17111636	66.9700	67.3700	65.5550	65.6600	67.3700	65.5550	04:09	16:13	15	2
+  KRE: daily high = SESSION; daily low = SESSION; daily open first 1m bar; extended-hours range 65.56-67.37 vs session 65.56-67.37; earliest 1m bar 04:09
+HYG	76.3200	76.3650	76.1400	76.1600	30624287	76.3200	76.3650	76.1400	76.1550	76.4600	76.1385	06:41	16:11	1	5
+  HYG: daily high = SESSION; daily low = SESSION; daily open first 1m bar; extended-hours range 76.14-76.46 vs session 76.14-76.36; earliest 1m bar 06:41
+CRWV	46.0600	47.0450	44.8000	45.2300	58126582	46.0600	47.0450	44.8000	45.2300	48.7100	42.7300	04:00	16:14	281	13
+  CRWV: daily high = SESSION; daily low = SESSION; daily open first 1m bar; extended-hours range 42.73-48.71 vs session 44.80-47.04; earliest 1m bar 04:00
