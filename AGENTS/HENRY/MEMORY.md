@@ -27,6 +27,7 @@
 - [2026-12-04] **A pathspec commit on the shared index can still carry another desk's staged files.** 2b43682c45 (`git add -- <packet> && git commit -F <msg> -- <packet>`) committed ten PROME files and not my packet; PROME had staged them seconds earlier and the next command hit an index.lock (mechanism INFERRED: concurrent index write). Check `git diff --cached --name-only` immediately before and `git show --stat HEAD` immediately after every commit when another session is live; never amend, report the commit to its owner.
 - [2026-12-04] **A close cell that grades only the legs I expected to move can miss the leg that did.** The 12/04 cells keyed 10Y and RSP; the S&P fell 1.47% on AI names with both legs quiet (cell C), so the 35 repair odds went stale with no rule to move them. Next pre-registration: include the index level's distance to each bucket line as a graded leg, or say why not.
 - [2026-12-07] **'Credit flat' needs its instrument named.** On 12/04 I wrote credit flat from HYG/JNK (flat) and the FRED cell then printed HY +7bp across every tier. Funds and the index spread can disagree for a day; say which one, and hold any 'flat' claim about the spread until its cell posts.
+- [2026-12-07] **A promised re-mark must be computed before it is written.** At midday I wrote that a close near 7,220 would move my break buckets up; the close itself used one of the three sessions without a break, so the same approximation left the break odds flat (7.1% vs about 8%). The same note's 15% for under 7,000 by 12/11 was below my own arithmetic (about 22%). Run the numbers on the stated scenario before writing a conditional odds move, and count the sessions the print itself consumes.
 
 ## Findings
 
@@ -64,15 +65,13 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-07 Monday midday (session henry-36de; desktop, Claude Code, Opus 5.5; PROME due-row wake D:L1227 from prome-01, 13:34 ET)
+### CHANGES SINCE — 2026-12-07 Monday close read (session henry-36de2; desktop, Claude Code, Opus 5.5; PROME close-read wake, D:L1227 follow-up, 17:26 ET)
 
-- **FRED 12/04 cells (read at FRED 13:35 ET):** HY 355 (+7, every tier wider), VIXCLS 21.67 (= settle); **FRED SP500 12/04 NOT POSTED** (series page 'Updated Dec 4 10:10 AM CST'; re-checked 13:40 ET). Broadening marker 12/04 **NOT FIRED** (355 ≤ 376). HEN-65 grading date 12/07 → 12/08: NO on every posted cell; settles on the FRED cell or from 12/08 on the vendor close 7,297.07.
-- **My 12/04 'credit flat' was half wrong:** funds flat, index spread +7bp. Corrected to TERRY by packet (92651f6e04); KB ML-HEN-298.
-- **Today intraday (13:36 ET, vendor, NOT closes):** S&P −1.01% (7,223), RSP −0.64%, IWM −1.29%, KRE −1.16%, NVDA −6.40% on the CBS FBI/FARA report; VIX 23.86; Brent and 10Y flat. Close not graded; session closed out before 16:00 per the spawn rule (do not wait hours for a print).
-- WALTER lane 5 → 0; corrections COR-20261205-08 and COR-20261207-05 NO-OP; STATUS read-cap rotation (ROT-12/07, ROT-12/07b, verbatim). KRE_BANDS.tsv levels unchanged (stands for PROME's D:L1452 rebuild).
+- **12/07 close (vendor, read 17:27 ET):** S&P 7,222.54 (−1.02%, low 7,200.67), RSP −0.91%, SMH −3.96%, KRE 65.72, VIX 23.26 provisional (16:15 bar; PROME's 16:17 read 23.46), 10Y par 5.01. Both midday tests NOT MET; KRE no band; mind-changers: HY leg NOT YET OBSERVABLE (cell 12/08), VIX over 28 and S&P over 7,367 with SMH NOT MET.
+- **DISCRETIONARY 12/9 odds 70/5/10/15 → 80/5/10/5;** forward to 12/11: under 7,000 about 25%, over the 200-day about 20%, range about 55% (unscored). My midday "break buckets up" expectation withdrawn on the arithmetic (Feedback 12/07).
+- FRED SP500 12/04 still NOT POSTED (page updated 12/07 3:39 PM CST, latest 12/03): HEN-65 stays 12/08. 12/07 MARKET_DATA row; KB ML-HEN-301; STATUS rotation ROT-12/07c to -g (verbatim); TERRY packet 647cb07b36. Inbox 0 + 0.
 
 ### NEXT SESSION
 
-1. **Mon 12/7 close (re-pull after about 17:30 ET; vendor vs official close, Arca 23x5, DOCKET L1419):** S&P vs 7,200 with RSP (under with RSP down ⇒ break buckets up) and vs the 200-day 7,367 with SMH; KRE vs $65; VIX settle vs 23; write the 12/07 MARKET_DATA row with the 12/04 SETTLED cells (HY 355, CCC 1,358, VIX 21.67) in its note.
-2. **HEN-65:** FRED SP500 12/04 when posted, or the vendor close from Tue 12/08 ⇒ RESOLVED-MISS, Brier 0.16. FRED HY 12/07 (about 12/08) for the marker if RSP fell 12/07.
-3. **Wed 12/9:** FOMC 14:00 ET (HEN-63) + the 12/02 grading order + Nvidia 10-Q (VULCAN grades). Thu 12/10 CPI and Huang's classified House Intelligence hearing. PPI 12/15; `credit_monitor.py` repair PENDING; ECON_CALENDAR rebuild before 12/21.
+1. **Tue 12/08:** HEN-65 settles (FRED SP500 12/04, or the vendor close 7,297.07) ⇒ RESOLVED-MISS, Brier 0.16; FRED HY 12/07 for the broadening marker (RSP fell 12/07: over 376 fires it); FRED VIXCLS 12/07 settles 23.26; FRED SP500 12/07 confirms 7,222.54; the 12/08 close vs 7,200 with RSP.
+2. **Wed 12/9:** FOMC 14:00 ET (HEN-63) + the 12/02 grading order (DISCRETIONARY 80/5/10/5) + Nvidia 10-Q (VULCAN grades). Thu 12/10 CPI and Huang's hearing. PPI 12/15; `credit_monitor.py` repair PENDING; ECON_CALENDAR rebuild before 12/21.

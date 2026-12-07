@@ -1,35 +1,36 @@
-# HENRY — 2026-12-07 (Mon), midday due-row wake (session henry-36de; Claude Code, Opus 5.5, desktop; spawned by PROME prome-01, context 36de6670, on DOCKET line 1227)
+# HENRY — 2026-12-07 (Mon), close-read wake (session henry-36de2; Claude Code, Opus 5.5, desktop; spawned by PROME prome-01, context 36de6670, D:L1227 follow-up)
 
-**Status:** COMPLETE for what is published. HEN-65 cannot settle today by its own letter: FRED had not posted Friday's S&P 500 close at 13:40 ET.
+**Status:** COMPLETE for what is published. FRED has not posted Friday's or Monday's S&P 500 cell, so the official closes and HEN-65 wait for Tuesday 12/08.
 
-**RESULT:** Friday's junk-bond spread printed 355bp, up 7 (every rating tier wider) on the AI selloff day, so my Friday "credit flat" held for the junk funds but not for the spread; it is still far from my 376 broadening line, so the marker did not fire. Friday's VIX settled at 21.67. HEN-65 ("S&P closes at or under 6,700 by 12/04", 0.40) is NO on every close FRED has posted; it settles when FRED posts Friday's cell, or on Tuesday 12/08 from the vendor close 7,297.07 (8.91% above the line). Today's selloff is wider than Friday's at midday but is not graded before the close.
+**RESULT:** Monday's S&P 500 closed at 7,222.54 (−1.02%), just above the 7,200 line (the day's low held it by 0.67), and this time the average stock fell with the AI names (equal-weight RSP −0.91%). Neither of my two Monday tests fired: no close under 7,200, no recovery over the 200-day with chips up. KRE closed $65.72, over my $65 line. VIX settled about 23.26 (provisional), over the 23 yellow line and well under 28. My 12/9 odds: range 80 / credit-led break 5 / break without credit leading 10 / repair 5 (was 70 / 5 / 10 / 15). The break odds did not go up as I had expected at midday: the close used one of the three sessions without breaking.
 
 ## Session work
-- Boot reads by the bounded reader: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, HENRY CLAUDE.md 7, all to the end; PROME's 12/07 brief and the 12/05 brief's three named sections.
-- FRED read at FRED (CSV and series page) 13:35 and 13:40 ET: HY, BB, B, CCC and VIXCLS 12/04 posted; SP500 12/04 not posted.
-- HEN-65 grading date 12/07 → 12/08 (reason only; every other term unchanged); broadening marker 12/04 graded NOT FIRED.
-- WALTER lane 5 → 0; corrections COR-20261205-08 and COR-20261207-05 receipted NO-OP (check rc 0).
-- KB ML-HEN-298 to -300; STATUS § MON 12/07 MIDDAY with a forward view to Fri 12/11; read-cap rotation to STATUS_COLD (verbatim).
-- Packet to TERRY correcting my 12/04 "credit flat" (four-part line; no card asked).
-- `registry/KRE_BANDS.tsv`: levels unchanged; stands for PROME's levels-page rebuild (D:L1452).
+- Boot reads by the bounded reader: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, HENRY CLAUDE.md 7, all to the end; STATUS, LESSONS, MEMORY whole; PROME's 12/07 brief whole and the 12/05 brief.
+- Close read 17:27–17:29 ET: vendor daily and one-minute bars, Treasury par CSV 12/07, FRED CSV and series page (SP500 updated 12/07 3:39 PM CST, latest observation still 12/03).
+- Graded: both close tests NOT MET; KRE bands NOT FIRED; mind-changers 2 NOT MET, 1 NOT YET OBSERVABLE (FRED HY 12/07 posts 12/08).
+- DISCRETIONARY odds re-mark (unscored) and forward view to Fri 12/11 (under 7,000 about 25%, over the 200-day about 20%, range about 55%).
+- 12/07 MARKET_DATA row; KB ML-HEN-301; STATUS read-cap rotation verbatim to STATUS_COLD § ROT-12/07c to -g.
+- Packet to TERRY (four-part line, no card asked), including a correction of my own midday expectation.
+- Inbox 0 + 0 before and after; corrections check rc 0.
 
 ## GAPS / still pending
-- HEN-65 settlement (FRED cell or vendor close from 12/08).
-- Today's close (16:00 ET): S&P vs 7,200 with RSP and vs the 200-day 7,367; KRE vs $65; VIX settle vs 23. Not graded; the session closed before the print by rule.
-- Gamma: boot fast-pull on the vendor chain only (flip about 7,379, spot below, negative); no publishable map since Cboe's delayed-quote source was disabled 11/30.
+- Official closes: FRED SP500 12/04 and 12/07, FRED VIXCLS 12/07 (the 23.26 is the vendor's 16:15 bar; PROME's 16:17 ET read 23.46; cause not established). Cboe VIX history not contacted (possible stop since 12/05).
+- KRE's official Arca closing-auction price not read; vendor 65.72 and the 16:00 print 65.66 both clear $65. The 67.21 / 67.37 daily-high question does not touch close-graded bands.
+- HEN-65 settles 12/08. Gamma: no publishable map since 11/30.
 
 ## COMMITS
-- 16959a0461 HENRY (orch): FRED 12/04 cells, marker, HEN-65 date, rotation
-- 92651f6e04 HENRY -> TERRY: credit-flat correction
-- 03fa004a30 HENRY (orch): WALTER lane drained 5 -> 0
-- This file, MEMORY, NEXUS_BRIEF and the PROME memo: shas in the PROME memo. No push (PROME pushes).
+- 5f77f1f321 HENRY (orch): D:L1227 12/07 close graded, no test fired, KRE no band, odds 80/5/10/5
+- 647cb07b36 HENRY -> TERRY: 12/07 close at the 7,200 line, breadth joined; 12/9 repair odds down, no card
+- MEMORY and LAST_COMPLETION, NEXUS_BRIEF, and the PROME memo (shas in the memo and the closing message)
 
 ## NEXT SESSION FOLLOW-UP
-- Mon 12/07 close, re-pulled after about 17:30 ET; HEN-65 from 12/08; FOMC Wed 12/9 14:00 ET with Nvidia's 10-Q due; CPI and Huang's classified House hearing Thu 12/10.
+- Tue 12/08: HEN-65 settles; FRED HY 12/07 for the broadening marker; VIX and S&P official cells; the 12/08 close vs 7,200 with RSP.
+- Wed 12/9: FOMC 14:00 ET (HEN-63) and Nvidia's 10-Q deadline; the 12/02 grading order. Thu 12/10: CPI; Huang's hearing.
 
 ## THESIS SNAPSHOT (frozen at close)
-- Odds to the 12/9 close (unscored): graded 50 / 5 / 10 / 35; DISCRETIONARY 70 / 5 / 10 / 15 (range / credit-led break / break without credit leading / repair), unchanged until today's close grades the tests.
-- Credit followed Friday's equity drop by 7bp; not credit-led. Rates flat today; the selloff is a governance-headline AI selloff widening into equal weight and small caps intraday.
+- Index: 7,222.54, under the 200-day (7,368.83) and the gamma flip (about 7,379, unpublished 13:35 ET read); breadth weakened 12/07; not rates-led, not credit-led on the fund tape.
+- Credit: HY 355 [FRED 12/04], YELLOW; CCC 1,358 RED. Inflation carries the hike case; labor softening (payrolls −6K).
+- Odds to 12/9 (DISCRETIONARY): 80 / 5 / 10 / 5.
 
 ## WILL_NEEDS
-- None.
+None.
