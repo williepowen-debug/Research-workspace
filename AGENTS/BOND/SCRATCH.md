@@ -1,33 +1,35 @@
-# BOND SCRATCH — 2026-12-05 21:50 ET CATCH-UP SESSION, HEAVY CLOSEOUT (PROME wave; Will 21:36 ET "Okay lets get the system caught up as of Saturday night")
+# BOND SCRATCH — 2026-12-07 13:41 ET MONDAY DUE-ROW SESSION, STANDARD CLOSEOUT (PROME wave, D:L1321)
 
-> STATE AT WRITING (2026-12-05 21:50 ET): Composite **17/35** (18 → 17: VX-BND-02 4 → 3 under WQ-832 B). Clean-nominal counter 1; auction health 3; HY function VX-BND-02 **3**; credit-equity VX-BND-07 2; dealers VX-BND-04 2. OPEN predictions 3 (BND-35 to 37, earliest 12/17). Position **FLAT**. Treasury par 12/04 2Y/10Y/30Y 4.79/5.01/5.37, real 10Y 2.90. ICE 12/03 HY 348 / CCC 1350 / IG 93; VIX 18.46 [12/03]. FR2004 long end $153.8B [as-of 11/25]. Custody $2,528.067B [12/02]. PMMS 7.21 [12/03]. THESIS v1.2.13, token unchanged.
+> STATE AT WRITING (2026-12-07 13:41 ET): Composite **18/35** (17 → 18: VX-BND-02 3 → 4 on HY 355 [12/04]). Clean-nominal counter **2** (3Y 12/7 clean); auction health 3; HY function VX-BND-02 **4**; credit-equity VX-BND-07 2; dealers VX-BND-04 2; VX-BND-13 3. OPEN predictions 3 (BND-35 to 37, earliest 12/17). Position **FLAT**. Treasury par 12/04 2Y/10Y/30Y 4.79/5.01/5.37, real 10Y 2.90. ICE 12/04 HY 355 / CCC 1358 / IG 94; VIX 21.67 [12/04]. FR2004 long end $153.8B [as-of 11/25]. Custody $2,528.067B [12/02]. THESIS v1.2.13, token unchanged.
 
-Prior SCRATCH (12/03 standard closeout) is in git: `git log -p -- AGENTS/BOND/SCRATCH.md`.
+Prior SCRATCH (12/05 heavy closeout) is in git: `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
-## WHAT I DID (12/05)
+## WHAT I DID (12/07)
 
-- **Boot:** root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, BOND CLAUDE.md 6, each to eof with `PROME/tools/boot_read.py`; PROME's BRIEF 2 pages. No pull (brief). docket rc0 (verified through 12/15), corrections rc0, boot_recompute rc1 (FR2004 vintage drift in THESIS, DEALER_CAPACITY, CATALYSTS; T5YIFR distance 37 → 40): fixed by pattern.
-- **WQ-832 B (DOCKET line 1459):** Will's words verified at WILL_QUEUE row 832 (RECENTLY DONE) and the option card `PROME/proposals/wq832-app-options.md` choice B. Encoded in VX-BND-02 Threshold_Red (step-down only). FRED first-published HY 348 [12/02], 348 [12/03] → **4 → 3**, composite 17/35 (KB-BND-645). The return to 4 stays one close above 350 (WQ-761 A as written, not widened).
-- **Curve 12/02 to 12/04 (KB-BND-646):** payroll day −7/−7/−7/−5/−5bp, real 10Y −5; 30Y on the path; unscored cold-print view: closest to soft-jobs steepening in direction, small.
-- **Old Treasury link (KB-BND-647):** 200 on nominal and real, newest row 12/03 vs 12/04 on the new endpoints: "retired" → "unreliable".
-- **Custody (KB-BND-648):** $2,528.067B [12/02], −$15.474B; yen-day baseline; packets to SAM and LIQUID.
-- **Inbox 11 → 0** (KB-BND-649 to 651; board_log 6 rows). VX-BND-07 updated (NOT MET). Seven KB rows past Stale_By flipped STALE.
-- **Charter (C4, PROME packet 12/03):** MAIL now lists the general inbox at every boot and opens RULING/RULED packets.
-- **Closeout runner (DOCKET line 1321):** NOT repaired: several desks committing in this checkout tonight; repair row re-dated 12/07; STATUS's stale "independent reader owed" line corrected (the read happened 11/30; two defects open; CATO reproduced them 12/05).
+- **Boot:** root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, BOND CLAUDE.md 6, each to eof with `PROME/tools/boot_read.py`; PROME's 12/07 BRIEF whole and the 12/05 BRIEF's Limits, Git, Delivery sections; DOCKET line 1321 whole. No pull (brief). docket_check rc0 (coupons verified through 12/15; blind span hand-checked 12/2); corrections rc0; boot_recompute rc1: six FR2004 "as-of 11/18" hits in THESIS and DEALER_CAPACITY are history clauses beside the as-of 11/25 figure (checked by reading the lines), not stale carries; not edited.
+- **3Y `91282CSB8` 12/07:** REGISTERED CLEAN on bars frozen 11/29 (KB-BND-652). Indirect 70.21 / direct 21.89 / dealer 7.90, BTC 2.74, high yield 4.819. Cross-checked the raw TA_WS record (competitive awarded $57.389B; shares recomputed). Counter 1 → 2; auction health held 3.
+- **ICE 12/04 cell:** HY 355 first published (+7), CCC 1358, IG 94; VIX 21.67. VX-BND-02 3 → 4 under WQ-761 A's red as written (WQ-832 B is step-down only; option card read). Composite 18/35 (KB-BND-653). VX-BND-07 NOT MET. HENRY and LIQUID read the same 355 (one source).
+- **Inbox 1 → 0:** WALTER SIG-W-20261206-003 row 11 (BIS stablecoin paper, titles) → KB-BND-654, combo:treasury-demand.
+- **Closeout runner (DOCKET line 1321):** NOT repaired: WALTER, QUBE and PROME committed within minutes of launch and HENRY, LIQUID, BROCK were launched the same minute. Carried with that reason.
 
 ## NOT MOVED
 
-No threshold, gate, token, position or prediction changed. One score moved, by Will's ruling (VX-BND-02). No trade proposal.
+No threshold, gate, token, position or prediction changed. One score moved, by a rule already written (VX-BND-02). No trade proposal.
 
-## CLOSEOUT (heavy: charter changed)
+## CLOSEOUT (standard)
 
-C1 STATUS rewritten (old paragraphs → `archive/2026-12-05_STATUS_rotation.md`). C2 KB-BND-645 to 651; 7 rows STALE; VX-BND-02, 07. FLOW no-op. C3 no-op: nothing DUE (earliest 12/17). C4 no thesis-level change; THESIS FR2004 evidence lines brought to as-of 11/25, version and token unchanged. C5 docket updated. C6 TRADE no-op: no gate or position change. C7 this file. C8 RECEIPT overwritten; board_log 6 rows. C9 no promotion: the old-link finding is an instance of `finding_negative_reachability_is_a_claim_about_your_request` (a one-time 404 read as "retired"); recorded in KB-BND-647. C10 charter § MAIL edit; CLOSEOUT.md unchanged (it does not restate MAIL). C11 NEXUS_BRIEF rewritten (figures changed). C12 runner (defects in mind), verify, commit; no push (PROME pushes).
+C1 STATUS updated (12/05 header and credit paragraph → `archive/2026-12-07_STATUS_rotation.md`). C2 KB-BND-652 to 654; KB-BND-534, 535, 541 flipped STALE; VX-BND-01, 02, 07. FLOW no-op. C3 no-op: nothing DUE (earliest 12/17). C4 no thesis-level change; token unchanged. C5 docket 12/04 and 12/07 rows marked. C6 TRADE no-op: no gate or position change. C7 this file. C8 RECEIPT overwritten; board_log 1 row. C9 no promotion: the 4 → 3 → 4 flip is the noise WQ-832 option A named, recorded in KB-BND-653, not a new lesson. C10 not run (standard). C11 NEXUS_BRIEF rewritten (figures changed). C12: run 1 FAILED (freeze moved while WALTER's 13:42 commit landed; that commit also swept my staged inbox rename); run 2 FAILED only on the self consumer scan, nine dated October records that truly said 17 of 35 (classifier defect, sibling of D:L1321); committed with C12 FAILED as on 11/29 and 12/05; no push (PROME pushes).
 
 ## NEXT (dated)
 
-1. **Mon 12/07:** 3Y `91282CSB8` 1:00 PM ET, grade with `--frozen-bars` under `.venv` python. ICE 12/04 cell: VX-BND-02 stays 3 unless HY closes above 350 (then 4 under WQ-761 A). Closeout-runner repair (D:L1321) only if the tree is quiet.
-2. **12/08** 10Y-R (I′ 64.34) and 20–30Y buyback (F2 read to RED) · **12/09** FOMC: curve vs the path · **12/10** 30Y-R (I′ 63.89), H.4.1 custody vs $2,528.067B, FR2004 as-of 12/2 (second build fires VX-BND-04's upgrade leg).
-3. 12/17 freezes (20Y-R 12/22, 5Y TIPS-R 12/23), BND-36, ECB; 12/18 BOJ; 12/27 FOMC calendar re-record.
+1. **Tue 12/08:** 10Y-R `91282CRX1` 1:00 PM ET, grade with `--frozen-bars AGENTS/BOND/registry/auction_bars/2026-12-08_91282CRX1.json` under `.venv` python (I′ 64.34). 20–30Y buyback op (F2 read to RED). ICE 12/07 cell: VX-BND-02 steps 4 → 3 only after two consecutive closes at or below 350 (WQ-832 B).
+2. **Wed 12/09** FOMC + SEP 2:00 PM ET: curve vs the path. **Thu 12/10** 30Y-R `912810UY2` (I′ 63.89, bars `registry/auction_bars/2026-12-10_912810UY2.json`), H.4.1 custody vs $2,528.067B, FR2004 as-of 12/2 (a second build fires VX-BND-04's upgrade leg).
+3. Closeout-runner repair (DOCKET line 1321) at the first quiet session; acceptance check = CATO's `AGENTS/CATO/runs/2026-12-05_prome-verification-brief/` reproduce script (five cases must change).
+4. 12/17 freezes (20Y-R 12/22, 5Y TIPS-R 12/23), BND-36, ECB; 12/18 BOJ; 12/27 FOMC calendar re-record.
+
+## FORWARD VIEW (unscored; not registered)
+
+10Y-R 12/08: clean about 65%, I′ fire about 35% (recent registered nominal fire rate 4 of 8 since 11/9 vs a September base rate of about 16–28% per tenor; the November 10Y fired at 61.23). 30Y-R 12/10: clean about 70%. A fire with directs taking the gap is substitution, not a hole. FOMC 12/09: hike about 97% priced (ORACLE); curve flatter on the decision session slightly more likely than steeper if the projections ratify the strip (peak +81bp over EFFR). VX-BND-02: a return to 3 before 12/09 needs two closes at or below 350 (about 25% with equities selling off 12/07).
 
 ## OPEN THREADS
 
@@ -41,4 +43,4 @@ FLAT on this thesis. BOND executes nothing; no expiry reminders.
 
 ## MAIL
 
-Inbox 11 → 0 (5 top-level, 6 WALTER). Packets out: TERRY (score step-down, no card implied), SAM and LIQUID (custody baseline), PROME memo `PROME/inbox/2026-12-05_from-BOND_catch-up.md`.
+Inbox 1 → 0 (WALTER 1). Packets out: TERRY (3Y clean, HY score back to 4, no investment implication), REGINALD (one HY figure for 12/04), PROME memo `PROME/inbox/2026-12-07_from-BOND_due-row-12-07.md`.

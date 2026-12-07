@@ -1,0 +1,41 @@
+[grade] corpus: 45 FRN row(s) EXCLUDED from the 2Y pool (floating-rate notes are not nominal 2Y)
+[grade] ⚠️ TA_WS returned 250 rows = AT CAP. Its date filter is inoperative; this feed is used for RECENT PRINTS ONLY, never for benchmarks.
+[grade] corpus: 360 rows through 2026-09-24 | +17 newer print(s) overlaid from TA_WS
+==============================================================================
+GRADE — 2026-12-07  3-Year  91282CSB8  $58B  tips=False  reopening=False
+  BTC 2.74 | indirect 70.21% | direct 21.89% | dealer 7.90% | high yield 4.819
+  (percentages are of COMPETITIVE ACCEPTED = $57.389B)
+
+  ROLLING BENCHMARK AUDIT — 3-Year (displayed 2dp)
+    method : trailing-12 SAME-TENOR SAME-TIPS auctions, strictly prior,
+             % of COMPETITIVE ACCEPTED (PD+direct+indirect)
+    window : 2025-12-08 -> 2026-11-09   n=12
+    RAW ROLLING AUDIT: {'ind_min': 55.48396052988596, 'dlr_max': 19.50061939411113, 'btc_min': 2.53, 'p15': 56.92067719703082, 'p15_reopen': None}
+    BTC        median    2.63 | mean    2.62 | min    2.53 | max    2.72
+    indirect%  median   62.55 | mean   62.82 | min   55.48 | max   74.81
+    dealer%    median   11.34 | mean   12.46 | min    7.74 | max   19.50
+
+    ⇒ COMPOSITION-FAILURE test : indirect < 55.48%  AND  dealer > 19.50%
+    ⇒ COVER-MARKER test        : BTC < 2.53 with composition intact
+    ⇒ I' (MATRIX_V2, 8/27)     : indirect < 56.92%  [P15 linear over the same window, STRICT]
+
+  LEG MARGINS vs ROLLING AUDIT (v1.1.4(e)):
+    BTC           2.74   vs median   +0.11   vs mean   +0.12
+    indirect%    70.21   vs median   +7.66   vs mean   +7.38
+    dealer%       7.90   vs median   -3.44   vs mean   -4.56
+  FROZEN BARS — /home/willi/Research-workspace/AGENTS/BOND/registry/auction_bars/2026-12-07_91282CSB8.json; frozen 2026-11-29; source: AGENTS/BOND/analysis/2026-11-29_catchup/grade_91282CSB8_preprint.txt (pre-print run 2026-11-29 01:2x ET, .venv python; CUSIP in TA_WS upcoming, announcement 12/3; no 3Y auction before 12/7, so trailing-12 cannot change); docket/CATALYSTS.tsv
+  Governing published 2dp bars: {'ind_min': 55.48, 'dlr_max': 19.5, 'btc_min': 2.53, 'p15': 56.92, 'p15_reopen': None, 'n': 12}
+
+  VERDICT
+    indirect below trailing-12 MIN ? NO  (70.21 vs 55.48, margin +14.73pp)
+    dealer  above trailing-12 MAX ? NO  (7.90 vs 19.50, margin -11.60pp)
+    BTC     below trailing-12 MIN ? NO  (2.74 vs 2.53, margin +0.21)
+    I' indirect below P15 (MATRIX_V2) ? NO  (70.21 vs 56.92, margin +13.29pp)
+       ⚠️ I' is the 🟠 MARKER; a bare I' fire is NOT a thesis kill (WQ-157 leg ①: standalone through
+          2026-09-10, PAIRED with a non-auction mechanism confirmation thereafter).
+
+  🟢 CLEAN — no cover marker, no composition failure, both legs inside their bars.
+
+  ⛔ NO TAIL IS COMPUTED OR REPORTED. TreasuryDirect publishes no when-issued yield;
+     a tail is unscoreable from primaries and may never fire a gate (retired 2026-07-28).
+==============================================================================

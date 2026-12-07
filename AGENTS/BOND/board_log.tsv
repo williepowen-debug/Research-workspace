@@ -184,3 +184,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-05T21:50:33-05:00	SIG-W-20261204-007	noted	INBOX_WALTER	UMich Dec prelim 55.7, 1y infl 3.5, long-run 3.2; 60pct expect higher rates. KB-BND-649
 2026-12-05T21:50:33-05:00	SIG-W-20261204-010	noted	INBOX_WALTER	Row 7 payroll-reaction titles, vendor 10Y 5.02 at 15:08Z vs official 5.01. KB-BND-649
 2026-12-05T21:50:33-05:00	SIG-W-20261205-004	noted	INBOX_WALTER	Row 2 CCC yields 18pct (ICE CCC 1350 [12/03]); row 3 reserves thread, LIQUID lane, issuance figure unverified; row 16 yield titles. KB-BND-650, 649
+2026-12-07T13:38:31-05:00	SIG-W-20261206-003	noted	INBOX_WALTER	Row 11 BIS stablecoin-yields paper (titles), combo:treasury-demand; other rows other desks' lanes (row 3 ECB Moulin is HANS's; BOND's rates leg notes it only). KB-BND-654

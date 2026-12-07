@@ -1,0 +1,13 @@
+# BOND STATUS rotation, 2026-12-07
+
+Rotated out of `STATUS.md` at the 2026-12-07 due-row session (2026-12-07 13:40 ET). Dated record; the live state is in `STATUS.md`.
+
+## Header as of 2026-12-05
+
+**Agent:** BOND · **Domain:** US bond-market structure. **Last session update:** 2026-12-05 21:48 ET, bounded catch-up session on PROME's wave (Will 21:36 ET "Okay lets get the system caught up as of Saturday night"), Claude Code `claude-opus-5-5`, spawned by PROME: **WQ-832 B ENCODED and graded: HY 348 [12/02] and 348 [12/03] (FRED, first published) are two consecutive closes at or below 350, so VX-BND-02 steps 4 → 3; composite 18/35 → 17/35 (KB-BND-645). Payroll day 12/04: official curve rallied near-parallel, 2Y/10Y/30Y −7/−7/−5bp, real 10Y −5; the 30Y did not break off the path (KB-BND-646). Old Treasury curve link answers 200 on both types tonight, a day behind the new endpoints: "retired" corrected to "unreliable" (KB-BND-647). Custody Treasuries $2,528.067B [12/02], −$15.5B w/w, the yen-day baseline (KB-BND-648). Inbox 11 → 0. No prediction, gate, token or position moved.** Prior header (12/03) → `archive/2026-12-05_STATUS_rotation.md`; earlier → `archive/2026-12-03_STATUS_rotation.md`. **Last real data refresh: 2026-12-05.**
+
+Frontiers: Treasury par/real CSV **12/04** (read 21:44 ET 12/05, new endpoints, KB-BND-646) · H.15 via FRED **12/03** · ICE credit via FRED **12/03** (first published; 12/04 cell not out at 21:43 ET 12/05) · VIX FRED **12/03** 18.46 · ACM **12/03** · KW **11/27** · fed funds strip **12/04 vendor bars** (captured 21:43 ET 12/05, not settlement) · 5Y5Y and 10Y breakeven FRED **12/04** · PMMS **12/03** 7.21 · FR2004 as-of **11/25** · custody WMTSECL1 **12/02** · TreasuryDirect auctions through **11/25** (7Y) · buyback ops through **12/02** · SRF **12/02** · SOFR **11/24** (not re-read) · FHLB CFR **9/30/2026** · ECB AAA 10Y **11/24** · Bund 10Y **11/27**. Evidence: `analysis/2026-12-05_catchup/`; `analysis/2026-12-03_wake/`.
+
+## Credit paragraph as of 2026-12-05
+
+**Credit stepped down a notch on Will's ruling; it is still not giving a fresh warning (KB-BND-645).** HY 377 [11/25] → 351 [12/01] → 348 [12/02] → 348 [12/03]; CCC 1417 → 1350; IG 99 → 93. Under WQ-832 B (two consecutive closes at or below 350) VX-BND-02 is now **3**. The return to 4 stays as WQ-761 A wrote it, one close above 350. VX-BND-07 holds 2: HY in the 335–360 band with VIX under 20 on 12/01 to 12/03, but the run was entered from above (368 [11/27]), so the WQ-814 A upgrade is NOT MET. Credit lags the recovery; it does not lead it. A fresh warning would be HY back above 360 while VIX stays under 20.
