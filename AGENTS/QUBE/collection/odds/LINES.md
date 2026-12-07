@@ -1,0 +1,18 @@
+# QUBE odds lines: chosen BEFORE any anchor is computed
+
+**Authority:** Will, 2026-12-07 13:15 ET in QUBE's window, verbatim: *"I think QUBE should have predictions and track QQQ's price action.  Take a look at how KREW handles KRE?"* QUBE follows KREW's pattern (`AGENTS/KREW/THESIS.md`, `AGENTS/KREW/collection/odds/base_odds.py`).
+
+**Written 2026-12-07 13:2x ET, before `base_odds.py` exists or has printed any rate. This file's commit is the timing receipt.** The levels below come from the chart read and the instrument view (12/04), not from any odds.
+
+**Horizon:** to Thu 2026-12-31, the last regular session of 2026. Base: the settled 12/07 close, read after 16:00 ET tonight. Series: QQQ regular-session closes, Yahoo daily bar Close, unadjusted (`collection/prices/QQQ.csv`). "Reaches" = at least one regular-session close from 2026-12-08 through 2026-12-31 at or beyond the level (inclusive, two decimals).
+
+| Line | Level | Why this level (from the record before 12/07) |
+|---|---|---|
+| A | close at or under **$633.93** | the 11/25 higher-low close; under it the higher low is erased (chart board 12/04, `STATUS.md`) |
+| B | close at or under **$608.45** | the 11/20 selloff-low close; under it the range view is wrong (`INSTRUMENT_VIEW.md` 12/04, "Would invalidate it") |
+| C | close at or above **$672.16** | the 12/03 close, the bounce's best close; over it the bounce has recovered all of 12/04–12/07 |
+| QUB-01 (existing) | close at or above **$650.00** on 2027-01-15 | already registered 2026-12-02 at 65%; its anchor is computed by the same script as a point-in-time close (not a touch) |
+
+If the 12/07 close is itself at or beyond a level, that line is registered anyway with the base noted (a line already met at the base is not registered: it would grade itself).
+
+Anchor (rung 0) = QQQ's own rate since 2004-01-01 (the charter's default excludes 1999–2003, `collection/RESEARCH.md` § 1), with a volatility-matched rate beside it (21-session realized volatility within ±25% of today's), as KREW's. ^NDX since 1987 ex 1999–2003 printed as a longer check only.
