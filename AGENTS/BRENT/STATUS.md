@@ -1,13 +1,13 @@
 # BRENT STATUS
 
-## ▶ NOW — read this first · updated 2026-12-05 21:4x EST (PROME wake prome-ba, D:L1446: night 8 counted; Live item row refreshed, Reference Brent re-read unchanged, other rows as of 12/04 or 12/02); prior 2026-12-05 11:3x EST (night 7 counted)
+## ▶ NOW — read this first · updated 2026-12-07 09:3x EST (PROME wake brent-36de, D:L1446: night 9 counted; Live item row refreshed, other rows as of 12/05 or earlier); prior 2026-12-05 21:4x EST (night 8 counted)
 
 | | |
 |---|---|
 | **Stance** | **WAIT** ([THESIS](thesis/THESIS.md) v5.13). Nothing armed. Nothing awaiting Will's approval. |
 | **What could change that** | All three together: BG-02 met, WQ-192 lifted in Will's own words, and Will's [Approve] at the fill ([TRADE](TRADE.md) § gates). |
 | **Reference Brent** | February **BZG27** from 11/30 (rule: nearest unexpired named month, [REGISTRY](workbook/REGISTRY.tsv) header ①; tools grade on it via `scripts/brent_pin.py` since the 12/04 re-key, last trade 12/30 then BZH27). **91.63** vendor last for Fri 12/04, read 11:21 ET Sat 12/05 with markets closed (−1.41% on 92.94; the 12/04 closeout read 91.44 at 18:1x ET; 95.33 on 12/02, 94.79 settle 12/01) [EST vendor, not a settle]; cushion to the $85 line 6.63; 8.37 below $100. At the 12/04 closeout read: February−March +2.84 (BZH27 88.60); Brent−WTI February 9.49 (CLG27 81.95). Vendor `BZ=F` carried March at 11:17 ET and February from about 14:31 ET 12/04: context only, grades nothing. COT #17 (as-of 12/01): JOINT NOT-SPENT, 11th ([note](research/2026-12-04_friday-close/NOTE.md)). |
-| **Live item** | Ghawar-wide flaring in NASA FIRMS from 23:13Z 11/28. **Night 8 (UTC 12/05), counted 12/05 21:3x EST: ELEVATED in both boxes.** Uthmaniyah 762.4 MW (63.3× its 60-night median); **whole Ghawar 1,926.3 MW (34.4×)**, the **eighth unbroken elevated night, the longest unbroken run in the 2012–2026 archive (September 2019: 7 unbroken)**, and the second-hottest night on record (night 6 1,991.0 first). Up 35% from night 7. About 12–16% modeled mid cloud: readings are floors, the verdict is not in doubt. Abqaiq and Khurais: no heat. **Episode cannot end before nights 9 AND 10 (UTC 12/06, 12/07) are both non-elevated; earliest settle Tue 12/08 07:00 ET.** Night 9 sky forecast 49–100% cloud: a non-elevated night 9 under it is no reading. Odds (unscored): night 9 ELEVATED ~80%; episode over by the night-10 count ~7%; still elevated after 12/08 ~90%. **Cause and crude effect UNKNOWN; heat gives no barrels; no Aramco, ministry or SPA statement and no Reuters or Bloomberg report of one (Aramco and ministry sites not reached again 12/06 02:3xZ); BG-02 not met.** Aramco's January price list (12/05, relayed): all Asia and Europe grades cut $1, weak evidence against a crude shortfall. TERRY's NOT-FIRED trigger (nights 7 AND 8 elevated, Brent February under $95.33): **case ELEVATED holds** (BZG27 vendor last 91.63 for 12/04); the card is TERRY's and Will's. [Night-8 note](research/2026-12-05_ghawar-night8/NOTE.md) · [night-7 note](research/2026-12-05_ghawar-night7/NOTE.md) |
+| **Live item** | Ghawar-wide flaring in NASA FIRMS from 23:13Z 11/28. **Night 9 (UTC 12/06), counted 12/07 09:3x EST: ELEVATED in both boxes, read through 100% modeled high cloud (floors).** Uthmaniyah 180.3 MW (14.5× its 60-night median, line about 124 MW); **whole Ghawar 1,258.7 MW (22.0×)**, the **ninth unbroken elevated night, the longest unbroken run in the 2012–2026 archive; 9 elevated nights ties September 2019** (its unbroken run was 7). Down 35% (GHW) and 76% (UTH) from night 8 under full cloud, the night-5 pattern; not read as decay. Abqaiq and Khurais: no heat. **Episode cannot end before nights 10 AND 11 (UTC 12/07, 12/08) are both non-elevated; earliest settle Wed 12/09 07:00 ET.** Night 10 sky forecast 81–100% with low cloud 41–52%: a non-elevated reading under it is no reading. Odds (unscored): night 10 GHW ELEVATED ~75% (UTH ~60%); episode over by the night-11 count ~6%. **Cause and crude effect UNKNOWN; heat gives no barrels; no Aramco, ministry or SPA statement (Aramco newsroom READ 12/07 14:31Z, newest item 11/25; ministry timed out); no Reuters or Bloomberg report found; BG-02 not met.** Tape 12/07 09:32 ET (vendor intraday): BZG27 92.22, Brent−WTI February about 9.82, no crude-loss pricing. TERRY's card IDEA-USO-GHAWAR-DEC05 was DECLINED by Will (WQ-848 B, 12/05 23:29 ET); no card is open. [Night-9 note](research/2026-12-07_ghawar-night9/NOTE.md) · [night-8 note](research/2026-12-05_ghawar-night8/NOTE.md) |
 | **OPEC+** | No quota decision before 6 June 2027 (or an earlier call); deliverable spare capacity tiny (EIA 0.01 mb/d, IEA 0.45). |
 | **Next steps** | The one ordered list, with times: [SCRATCH](SCRATCH.md) § NEXT SESSION. |
 | **Positions** | [FORGE/STATUS](../../FORGE/STATUS.md) (PROME owns; Will's broker is truth). TRADE's POSITIONS table is FROZEN history. BRENT carries no legs. |
@@ -71,15 +71,16 @@
 | **Wed Dec 2** | ✅ EIA WPSR — week ending 11/27 GRADED 2026-12-02: BRT-31 RESOLVED NO-VERDICT at window end (week eight +0.9189%, price counter 2 of 3, no contamination); BRT-34 fourth print 106,809 not b… | 🟠 |
 | **~Fri Dec 4** ⌁*modeled* | ✅ OPEC+ 69th JMMC and full ministerial (ONOMM) releases — read the Q1 2027 rollover at primary — MINISTERIAL READ 2026-11-29 AT PRIMARY: no Q1 rollover stated, decision deferred to 6 June… | 🟠 |
 | **Sun Dec 6** | ✅ GHAWAR NIGHT 8 (UTC 12/05) — GRADED 2026-12-05 21:3x EST: ELEVATED both boxes (GHW 1,926.3 MW 34.4x; UTH 762.4 MW 63.3x), eighth unbroken night, longest unbroken run in the archive (D:L… | 🔴 |
-| **Mon Dec 7** | GHAWAR NIGHT 9 (UTC 12/06) — countable from about 21:30 ET Sun 12/06, check-by Mon 12/07 07:00 ET; night 8 was ELEVATED, so the episode cannot end before nights 9 AND 10 are both non-elev… | 🟠 |
+| **Mon Dec 7** | ✅ GHAWAR NIGHT 9 (UTC 12/06) — GRADED 2026-12-07 09:3x EST: ELEVATED both boxes (GHW 1,258.7 MW 22.0x; UTH 180.3 MW 14.5x) under 100% modeled high cloud (floors); ninth unbroken night (D:… | 🟠 |
 | **Tue Dec 8** | COMBO WATCH yanbu-bypass — is the Red Sea bypass at risk of a real loading loss? | 🟡 |
-| **Tue Dec 8** | GHAWAR NIGHT 10 (UTC 12/07) — countable from about 21:30 ET Mon 12/07, check-by Tue 12/08 07:00 ET; the earliest night the episode can end (needs nights 9 AND 10 both non-elevated) | 🟠 |
+| **Tue Dec 8** | GHAWAR NIGHT 10 (UTC 12/07) — countable from about 21:30 ET Mon 12/07, check-by Tue 12/08 07:00 ET; night 9 was ELEVATED, so the episode cannot end before nights 10 AND 11 are both non-el… | 🟠 |
 | **Wed Dec 9** | COMBO WATCH gulf-flow-basis — do the tracker reads converge on one Gulf export figure? | 🟡 |
 | **Wed Dec 9** | COMBO WATCH diesel-buffer — is the world diesel buffer thinner than the US stock print shows? | 🟡 |
 | **Wed Dec 9** | COMBO WATCH us-fuel-policy — will Washington tax or restrict fuel? | 🟡 |
 | **Wed Dec 9** | COMBO WATCH paper-physical-gap — is the paper curve pricing a surplus the physical market does not show? | 🟡 |
 | **Wed Dec 9** | COMBO WATCH gulf-access-cost — is the attack pace turning into route exits or cost? | 🟡 |
 | **~Wed Dec 9** ⌁*modeled* | EIA WPSR — week ending 12/04 (standard Wednesday 10:30 ET release, verify at the EIA schedule) | 🟠 |
+| **Wed Dec 9** | GHAWAR NIGHT 11 (UTC 12/08) — countable from about 21:30 ET Tue 12/08, check-by Wed 12/09 07:00 ET; the earliest night the episode can end (needs nights 10 AND 11 both non-elevated) | 🟠 |
 | **Mon Dec 14** | OPEC MOMR DECEMBER — Tables 5-7 (secondary sources) and 5-8 (direct communication incl. Saudi production/supply footnote) for November | 🟠 |
 | **Mon Dec 21** | BRT-35 — last GASREGW print in the window | 🟠 |
 | **Wed Dec 23** | BRT-34 — WPSR for data week 12/18, last window print | 🟠 |
@@ -90,9 +91,9 @@
 | **Wed Apr 7 2027** | OFAC GENERAL LICENSE 135 EXPIRES — Russian-origin diesel (sale, delivery, offloading, importation incl. into the US) authorized through 12:01 a.m. EDT 4/7/2027 | 🟡 |
 | **Sun Jun 6 2027** | OPEC+ 43rd OPEC and non-OPEC Ministerial Meeting (ONOMM) — decision on required production levels using the MSC results | 🟠 |
 
-*`~` + ⌁*modeled* = `date_class=modeled` in the record: a PROJECTED date, not a published one — do not grade a row against a modeled date as though it were confirmed. 3 of 25 rows are modeled.*
+*`~` + ⌁*modeled* = `date_class=modeled` in the record: a PROJECTED date, not a published one — do not grade a row against a modeled date as though it were confirmed. 3 of 26 rows are modeled.*
 
-*25 event(s), generated from `docket/CATALYSTS.tsv` — the canonical forward-state record. Full graded text lives there and is deliberately not restated. Regenerate with `scripts/render_calendar.py --write`; verify with `--check` at closeout.*
+*26 event(s), generated from `docket/CATALYSTS.tsv` — the canonical forward-state record. Full graded text lives there and is deliberately not restated. Regenerate with `scripts/render_calendar.py --write`; verify with `--check` at closeout.*
 
 <!-- CALENDAR:END -->
 **✅ FIRED & GRADED history:** canonical text remains in `docket/CATALYSTS.tsv`; it is not duplicated here.

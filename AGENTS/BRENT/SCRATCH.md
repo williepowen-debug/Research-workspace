@@ -1,4 +1,10 @@
-# BRENT SCRATCH — 2026-12-05 night (PROME wake prome-ba, D:L1446; 21:3x–21:4x EST; closeout on PROME's ask); amended 2026-12-05 23:42 EST by the WQ-834 A encode session brent-e705 (below)
+# BRENT SCRATCH — 2026-12-07 morning (PROME wake brent-36de, D:L1446; night 9 counted); body below from 12/05 night, items 1 and 2 updated
+
+
+## WAKE SESSION brent-36de (2026-12-07 09:3x EST, PROME launch, D:L1446)
+- Night 9 (UTC 12/06) ELEVATED both boxes under 100% modeled high cloud: GHW 1,258.7 MW (22.0x), UTH 180.3 MW (14.5x); ninth unbroken night. Note `research/2026-12-07_ghawar-night9/NOTE.md`. Aramco newsroom READ (newest item 11/25, nothing on Ghawar); ministry timed out; SPA nothing; six searches, no Reuters or Bloomberg page opened.
+- Drained 2 (OSPREY C2 noted; WALTER SIG-W-20261206-001 acted). CATALYSTS: night 9 graded, night 10 rewritten, night 11 added, two combo members. Packet to HAWK. No TERRY packet (no change to the oil read; card declined WQ-848 B).
+- Skipped, named: `boot.py`, LESSONS, newest routine output (bounded due-row wake); DAEDALUS D rotation (STATUS 30.6 KB, due today) NOT done; DXY Monday read and CFTC re-check NOT done.
 
 ## ENCODE SESSION brent-e705 (2026-12-05 23:4x EST, PROME launch, D:L1487)
 - Will RULED WQ-834 A at 23:29 ET 12/05 (verified at `PROME/WILL_QUEUE.md` § RECENTLY DONE row 834). Encoded the COT-35B Leg B no-rounding letter at `workbook/REGISTRY.tsv` row `COT-FUEL-35B` (notes, block 'LEG B ROUNDING ENCODED'); RULINGS R-2026-12-05-WQ-834. Grader unchanged (re-checked against `cot_grade.py` leg_b); no past grade re-graded. PROME mirrors `PROME/GATES.tsv`. Ruling packet logged and filed; inbox 0 both lanes.
@@ -19,7 +25,7 @@
 - **Skipped, named:** desk `boot.py` and LESSONS (bounded night touch); settle-window read (weekend).
 
 ## NEXT SESSION (the ONE ordered list; NEXUS and STATUS point here)
-1. **Sun 12/06 from ~21:30 ET, check-by Mon 12/07 07:00 ET: Ghawar night 9 (UTC 12/06).** Two NON-overlapping FIRMS calls into ONE raw dir: `night4.py`-style start 2026-12-01 5 days plus start 2026-12-06 1 day (overlap would double-count passes; the script writes one call per run, so add the second call by hand or extend the script with a second start). Twice. Cloud forecast 49–100% at pass hours: a non-elevated reading under it is NO READING. Episode cannot end before nights 9 AND 10 both non-elevated; **night 10 (UTC 12/07) check-by Tue 12/08 07:00 ET** (CATALYSTS row).
+1. **Mon 12/07 from ~21:30 ET, check-by Tue 12/08 07:00 ET: Ghawar night 10 (UTC 12/07)**; then **night 11 (UTC 12/08) from ~21:30 ET Tue 12/08, check-by Wed 12/09 07:00 ET** (the earliest the episode can end). Two non-overlapping FIRMS calls into one raw dir (start 12/01 5 days plus start 12/06 2 or 3 days; check acquisition dates per file); twice; both boxes; cloud model (night 10 forecast low cloud 41–52%: a non-elevated reading under it is no reading). Night 9 done 12/07 (ELEVATED).
 2. **Dated drain obligations:** (a) PROME 12/05: no automated opec.org request (in force; CATALYSTS rows 21–22); READS declaration rows to PROME by packet by **Wed 12/09** (full daytime session). (b) DAEDALUS 12/05 L5: **D** STATUS (30.5 KB) and brief (26.1 KB) under 22,785 B, one stamp per standing row, rotate, by **Mon 12/07**; **C** REGISTRY `last_verified` (29 of 30 rows past budget) by **Wed 12/09**; B and item 2 DONE 12/05 night.
 3. **Mon 12/07: DXY** — record BOTH `DXZ26.NYB` and `DXH27.NYB` at the same minute (WQ-781 rule in TRACKER); four-week rule met if DXZ26 above 104.405. **Mon 12/14: DXZ26 last trade 10:16 ET; column reads DXH27.** Also Monday: CFTC API re-check of COT #17 (should read 131,953).
 4. **Next settle-window read 14:28–14:30 ET on any live session day:** F-a on BZG27−BZJ27 is NOT MEASURABLE until a valid window read (April thin).
