@@ -11,7 +11,7 @@
 
 ## WHAT I DID (12/07)
 
-- Inbox 0 before, 0 after (`inbox_census.py`; both lanes).
+- Inbox 0 before (boot); 2 arrived mid-session (FALCON reply, SIG-W-20261207-004), both integrated (KB-ORC-207) and filed (07e20f5c39); 0 after (`inbox_census.py`; both lanes). RED packet 7b900cec63 (21pp strike divergence: crowd 41, FALCON 20 by 12/15).
 - Gate read live 15:25Z (routine skipped 10:15 ET slot: behind origin by 2, dirty shared tree). Graded VX-ORC-12 (ALERT HELD), VX-ORC-06 (Watch touched), VX-ORC-07 (current window Critical on three reversals; the three 12/05-recorded pairs graded LATE, all Critical, CLOB evidence saved under `domain/sources/2026-12-07_clob-*`).
 - Repaired my own 12/05 defect: prose in VX `Updated` crashed the boot band scan; restored stamps; scan runs (11 touches, 7 UNKNOWN spans, none material).
 - Pinned no-strike ladder 12/15, 12/31, 1/31/27; 10Y re-pinned to the 5.4% rung (watchlist.tsv). Coverage sweep (next 12/14). Combination reviews: strike-vs-oil, diplomacy-drift, ai-unwind-read (KB-ORC-203 to 205).
