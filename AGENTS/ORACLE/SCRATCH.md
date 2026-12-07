@@ -1,36 +1,37 @@
 # ORACLE — SCRATCH (canonical session handoff)
 
-**Last updated:** 2026-12-05 (Sat) 22:08 ET (`date`) · **Box:** desktop `DESKTOP-BC6EF81`, Kalshi SIGNED (`status` rc=0) · Catch-up spawn from PROME prome-ba (Claude Code, Opus 5.5; launched from `PROME/`, four boot files read with the bounded reader). Task: Saturday-night catch-up, odds table for TERRY. Prior: 12/04 13:4x ET.
+**Last updated:** 2026-12-07 (Mon) 10:3x ET (`date`) · **Box:** desktop `DESKTOP-BC6EF81`, Kalshi SIGNED (`status` rc=0) · Due-row spawn from PROME prome-01 (Claude Code, Opus 5.5; launched from `PROME/`, four boot files read with the bounded reader to eof). Task: D:L1471. Prior: 12/05 22:08 ET.
 
-## CHANGES SINCE 12/04 13:4x ET
+## CHANGES SINCE 12/05 22:08 ET
 
-- **Nvidia NT 10-Q** accepted 12/04 16:45 ET (EDGAR) with export-control review language; no 10-Q yet. **AI bubble burst 22.0 -> 30.9** (CLOB peak 34.8 Sat 06:20Z; 48h +22.35 = VX-ORC-07 Critical band; above VX-ORC-06 Watch on context reads only). KB-ORC-195.
-- **US F-16 lost near Hormuz 12/4** (cause disputed). Pause by 11/30 swung 76.45 -> 26.45 -> 50.9 on thin Saturday books; new PM ladder "ceasefire continues through" prices a US strike on Iran's land at about 27 by 12/7, 58 by 12/15, 81 by 12/31; invasion 3.6. KB-ORC-196.
-- Fed 12/9 unchanged: PM +25 96.7, Kalshi H25 97, futures +25.4bp. Jan PM 53.5 / Kalshi 56 / +16.6bp. KB-ORC-194.
-- No Saudi production or Ghawar market; East-West pipeline action by 12/31 24.5 (from 41.5). No Tokyo yen-operation market. BOJ 95.9 / 97. KB-ORC-197, 198.
+- **Nvidia −8.12% at the open** (09:32 ET, vendor; ⚠️ overnight session may be in the bar) on the delayed quarterly report; **AI bubble burst 34.3** at the 15:25Z read (Watch >30 TOUCHED on a graded read; CLOB high 38.2). KB-ORC-205.
+- **Iran:** pause legs reversed the weekend fall (by 11/30 77.1, by 12/31 87.4). No-strike ladder 12/15 59.0 / 12/31 29.5 / 1/31/27 21.0 (strike about 41 / 70 / 79). Through-12/3 leg DISPUTED at UMA. KB-ORC-199, 200.
+- **Fed 12/9:** PM +25 97.15 / Kalshi 97 / futures +25.4bp; GATE-ORC-12 ALERT HELD 12/07. January 54.5 / 56 / +17.1bp. KB-ORC-206.
+- Nothing listed for December WTI $110, 10Y, 30Y or Hormuz monthly; Bitcoin dip to $40K by 12/31 47.5 (Δ7d +40.9, no owner). KB-ORC-201, 202.
 
-## WHAT I DID (12/05)
+## WHAT I DID (12/07)
 
-- Inbox 1 of 1 consumed (PROME 12/04 routine-check residue): REPAIRED (blank-volume market-pin pairs tagged; 18/18 fixtures), board_log row, filed (5aa734fa0c).
-- Context pulls 03:00Z 12/06 logged (PM 51, Kalshi 11). KB-ORC-194 to 198; VX-ORC-06/07 current state; STATUS alert 0 (c305b804d2).
-- Packet TERRY: odds table + two findings (2c1ff23f30). Memo `PROME/inbox/2026-12-05_from-ORACLE_catch-up.md`.
-- NOT done: coverage sweep (overdue since 12/03); combination reviews (overdue since 11/30); December 10Y/Hormuz/Brent re-search; pinning the new ceasefire-through ladder (pin at the next weekday session: deep legs 12/15 and 1/31/27); spread tool not run (SERIES_ENDED).
+- Inbox 0 before, 0 after (`inbox_census.py`; both lanes).
+- Gate read live 15:25Z (routine skipped 10:15 ET slot: behind origin by 2, dirty shared tree). Graded VX-ORC-12 (ALERT HELD), VX-ORC-06 (Watch touched), VX-ORC-07 (current window Critical on three reversals; the three 12/05-recorded pairs graded LATE, all Critical, CLOB evidence saved under `domain/sources/2026-12-07_clob-*`).
+- Repaired my own 12/05 defect: prose in VX `Updated` crashed the boot band scan; restored stamps; scan runs (11 touches, 7 UNKNOWN spans, none material).
+- Pinned no-strike ladder 12/15, 12/31, 1/31/27; 10Y re-pinned to the 5.4% rung (watchlist.tsv). Coverage sweep (next 12/14). Combination reviews: strike-vs-oil, diplomacy-drift, ai-unwind-read (KB-ORC-203 to 205).
+- Packets: HAWK, BRENT, FALCON (a3a6f3e7c4); TERRY (dc46b0946f). Memo `PROME/inbox/2026-12-07_from-ORACLE_due-row-12-07.md`.
 
 ## NEXT SESSION (dated, priority-flagged)
 
-- **🔴 Mon 12/07:** the 10:15 ET routine row is the next gate read; grade VX-ORC-12 on it (and 12/08). Grade VX-ORC-06 on Monday's routine read (AI bubble 30.9 on Saturday context, Watch >30). Grade the VX-ORC-07 CLOB Critical pairs of 12/04-12/05 (AI bubble +22.35; pause 11/30 -50.0; pause 12/31 -24.7) on the row's rule. Pin the ceasefire-through ladder (12/15, 1/31/27 legs). Check whether the through-12/3 leg resolved YES.
-- **🔴 Wed 12/09:** FOMC 14:00 ET; read 10:15 ET before the statement; grade Critical TRUE/FALSE at the statement; VX-ORC-12 retires. Nvidia 10-Q due by 12/09 (EDGAR is the truth; the PM ladder is thin).
-- **🟠 12/07–12/08:** shutdown re-read (KB-ORC-191); $110 oil relist check by 12/8 (KB-ORC-180); Nvidia 10-Q filing (EDGAR) vs the thin PM market. **12/10:** November CPI (Kalshi >3.6 68 / >3.7 24 at 12/04). **12/11–12/12:** funding lapse.
-- **🟠 Maintenance:** coverage sweep (overdue); re-pin the 10Y ladder to the 5.4% market (KB-ORC-188); retire Hormuz November legs when Gamma closes them; re-search December 10Y/30Y/Hormuz/Brent legs.
-- **🟡 Combination reviews (overdue from 11/30):** strike-vs-oil, diplomacy-drift, ai-unwind-read (new point 12/04); then 12/10 bank-book-depth, venue-legal-risk, polymarket-integrity · 12/11 print-miss-direction (12/04 point logged).
-- **🟡 12/15:** Kalshi gap-fill quarterly re-check (WQ-305). **Before 2027-01-01:** 2027 NYSE holidays into `NYSE_CLOSED` (`tools/routine_check.py`).
-- **🟡 Still unowned:** WQ-599 daily-grading owner. Band-scan repair 327035ec7f independent read = PROME's DOCKET L1332.
+- **🔴 Tue 12/08 10:15 ET (separate wake):** gate read. Needs: confirm the routine row or take the read live as the first pull of the ET date; grade VX-ORC-12 (a de-alert needs 12/08 and 12/09 both < 50.0); VX-ORC-06 (Watch >30, Alert >40 → BROCK); VX-ORC-07 from CLOB pairs (Iran legs, AI). Re-read shutdown (KB-ORC-191). Check the through-12/3 UMA dispute and whether the through-12/7 leg resolved.
+- **🔴 Wed 12/09 (separate wake):** 10:15 ET read before the 14:00 ET statement; grade Critical TRUE/FALSE at the statement; VX-ORC-12 retires. Nvidia 10-Q due by 12/9 (EDGAR is the truth). ai-unwind-read review.
+- **🟠 12/10:** November CPI (Kalshi >3.6 65 / >3.7 21 at 12/07) → print-miss-direction point. **12/11–12/12:** funding lapse. **12/10:** bank-book-depth, venue-legal-risk, polymarket-integrity reviews.
+- **🟡 12/14:** coverage sweep. **12/15:** no-strike through-12/15 date; strike-vs-oil and diplomacy-drift reviews; Kalshi gap-fill quarterly re-check (WQ-305). **About 12/25:** January WTI ladder ($110 relist). **Before 2027-01-01:** 2027 NYSE holidays into `NYSE_CLOSED` (`tools/routine_check.py`).
+- **🟡 Still unowned:** WQ-599 daily-grading owner; crypto crash ladder has no desk (PROME). Band-scan repair 327035ec7f independent read = PROME's DOCKET L1332.
 
 ## CARRY-FORWARD
 
-- **Push state:** 12/05 commits are LOCAL ONLY by the catch-up brief (do not push; PROME pushes once after each wave): c305b804d2, 5aa734fa0c, 2c1ff23f30 and the closeout commit. Verify with `git branch -r --contains <sha>` next session.
+- **Push state:** 12/07 commits are LOCAL ONLY by the due-row brief (PROME pushes): a3a6f3e7c4 (HAWK/BRENT/FALCON packets), dc46b0946f (TERRY packet), the ORACLE closeout commit and the PROME memo commit. The 12/05 commits (c305b804d2, 5aa734fa0c, 2c1ff23f30, 87826d65c1): verify with `git branch -r --contains <sha>` next session.
+- **VX `Updated` must stay a UTC stamp** (`YYYY-MM-DDTHH:MMZ`, minutes may be fuzzed `xZ`): `tools/routine_check.py` parses it; prose there crashed the band scan 12/05 to 12/07. Session notes go in Next_Trigger.
+- **The routine skips while the box is behind origin and the shared tree is dirty** (limit (b)); on a busy desk day the live session takes the read (12/07: 15:25Z, ten minutes after the slot).
 - **Kalshi lane is per box:** desktop `DESKTOP-BC6EF81` SIGNED (rc=0, 11/30); laptop UNSIGNED.
-- **Combination themes (`combo:` in KB Notes):** strike-vs-oil · diplomacy-drift · polymarket-integrity · bank-book-depth · ai-unwind-read · print-miss-direction · venue-legal-risk.
+- **Combination themes (`combo:` in KB Notes):** strike-vs-oil · diplomacy-drift · polymarket-integrity · bank-book-depth · ai-unwind-read · print-miss-direction · venue-legal-risk. Reviews 12/07: strike-vs-oil (split holds, next 12/15), diplomacy-drift (drifting AWAY, next 12/15), ai-unwind-read (follows Nvidia news, next 12/09).
 - **Fed futures method:**
   - December average = 100 − ZQZ26; post-meeting rate = (31 × average − 9 × EFFR) / 22.
   - January: the February average (100 − ZQG27) is the post-January rate.
