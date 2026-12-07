@@ -1,0 +1,11 @@
+bars pull 2026-12-07T18:35:43Z
+^VIX       last 23.84 hi 24.71 lo 21.33 prev 21.67 chg +10.01% low -1.57% bar 12:20 CST
+^GSPC      last 7224 hi 7266 lo 7201 prev 7297 chg -1.00% low -1.31% bar 13:35 EST
+KRE        last 65.99 hi 67.37 lo 65.87 prev 66.77 chg -1.17% low -1.35% bar 13:35 EST
+WAL        last 64.83 hi 66.54 lo 64.67 prev 66.1 chg -1.92% low -2.16% bar 13:35 EST
+ZION       last 59.53 hi 60.46 lo 59.46 prev 60.02 chg -0.82% low -0.93% bar 13:35 EST
+EURUSD=X   last 1.088 hi 1.088 lo 1.082 prev 1.081 chg +0.61% low +0.05% bar 18:35 GMT
+JPY=X      last 160.3 hi 161 lo 160.2 prev 160.9 chg -0.40% low -0.45% bar 18:35 GMT
+BZG27.NYM  last 90.8 hi 93.48 lo 90.38 prev 91.63 chg -0.91% low -1.36% bar 13:25 EST
+CL=F       last 82.31 hi 84.86 lo 81.91 prev 83.15 chg -1.01% low -1.49% bar 13:25 EST
+TTF=F      last 75.57 hi 77.71 lo 74.51 prev 80.2 chg -5.78% low -7.09% bar 11:50 EST
