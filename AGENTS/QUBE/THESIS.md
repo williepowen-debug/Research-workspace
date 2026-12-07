@@ -1,0 +1,68 @@
+# QUBE — base case on QQQ the instrument, the evidence ladder, and how the odds move
+
+**Scope:** QQQ as a traded instrument: direction, horizon, levels, odds. The AI-cycle, market-structure, volatility, rates and funding theses stay with their research desks; construction stays TERRY's. **Created 2026-12-07 13:2x ET on Will's word in QUBE's window, 13:15 ET, verbatim: *"I think QUBE should have predictions and track QQQ's price action.  Take a look at how KREW handles KRE?"*** It follows KREW's `THESIS.md` (v4, 2026-12-04) section by section. **This file owns the odds and the rules that move them; `INSTRUMENT_VIEW.md` and `STATUS.md` restate them and never set them.**
+
+## 1. Base case (v0 PENDING: set at the settled 12/07 close tonight by § 2's rule)
+
+**The call in words (from `INSTRUMENT_VIEW.md` 12/04, unchanged):** a range of about $640 to $700 to 2027-01-15, the lower half more likely while Nvidia's overdue 10-Q is open; QQQ trading as a chip fund (P4, SEEN). Will's view, that the rally cannot keep up, is the meaningful alternative.
+
+**Odds lines** (chosen before any anchor was computed: `collection/odds/LINES.md`, commit 734b53323c). Through Thu 2026-12-31 (17 sessions from the 12/07 close); "reaches" = at least one regular-session close at or beyond the level.
+
+| Line | Odds (v0) | Anchor (rung 0) | Moved by | Basis |
+|---|---:|---:|---|---|
+| A: a close at or under $633.93 (the 11/25 higher low) | tonight | tonight | — | `collection/odds/RESULT_2026-12-07.txt` |
+| B: a close at or under $608.45 (the 11/20 low close) | tonight | tonight | — | same |
+| C: a close at or above $672.16 (the 12/03 close) | tonight | tonight | — | same |
+| QUB-01: the 2027-01-15 close at or above $650.00 | 65% (registered 12/02 by judgment) | tonight | re-marked by § 2 if it moves 5 points | same |
+
+**Dry run on the 12/04 base, for scale only (not the registration base; `collection/odds/DRY_2026-12-04-base_run-2026-12-07-1320.txt`):** QQQ since 2004, 18 sessions from $654.41: A 35.2% (volatility-matched 51.7%), B 11.8% (25.0%), C 55.5% (75.4%); QUB-01 68.7% (66.1%). ^NDX 1987+ ex 1999–2003 agrees within 3 points.
+
+**What QUBE weighs most, and why:** QQQ's own record since 2004 first (many cases, the right instrument); a question defined before its outcome next, at half its effect; a longer or broader proxy at a quarter; everything else (positioning, other desks' reads, published views) informs the regime and the unknowns but does not move a line.
+
+**Tested, no edge (weight 0):** V-shaped rebounds (P3); chips lagging under the 200-day and the odds of another leg down (Q1); confluence of levels (Q17); chips lagging and the side a range breaks (Q18).
+**Seen or too few to say (weight 0, watched):** QQQ trading as a chip fund (P4, one episode); depth 10–15% under the high (^NDX, n=722 overlapping, 3-month 83% up: descriptive, not tested against volatility-matched days); the stack (Q19, no fire).
+
+## 2. The evidence ladder (KREW's, adapted; written before its first application on QQQ)
+
+| Rung | What | Weight on an odds line | Why |
+|---|---|---|---|
+| **0. Anchor** | QQQ's own unconditional rate since 2004-01-01 from the latest settled close (`collection/odds/base_odds.py`); a volatility-matched rate (21-session realized volatility within ±25% of today's) and ^NDX 1987+ ex 1999–2003 printed beside it as checks | the starting number | the only figure that is QQQ, the right era, and many-sampled |
+| **1. QQQ test** | a question in `collection/QUESTIONS.md`, defined before its outcome, on QQQ or ^NDX data, labelled TESTED, INFORMATIVE | w = 0.5 | right instrument, but one study chosen among many |
+| **2. Proxy test** | the same on a series that is not QQQ or ^NDX (SMH, the S&P, a sector) | w = 0.25 | more or other history, wrong instrument |
+| **3. Positioning** | dealer gamma, straddles and expected-move bands, volume, open interest, flows | 0 | logged and named in "unknown" |
+| **4. Desks' reads** | VULCAN (Nvidia, chips), HENRY, VIOLET, BOND, LIQUID; WALTER's cards | 0 on odds; sets the REGIME | an event outside these histories is named, never priced by hand |
+| **5. Published views and media** | analysts, chart levels, the press | 0 | REPORTED-ONLY; saving is not accepting |
+
+**Applying a test (rungs 1–2), as KREW's:** a test moves a line only if its outcome is the same kind of move (a close beyond a threshold within ±2 points of the line's distance) over a horizon within ±50% of the line's; effect = its odds ratio against its own all-days base, from its holdout when it has one; new odds = anchor × (odds ratio)^w; a result that one removed hit would relabel is fragile and halves w; several tests on one line: the largest single adjustment unless they use different data AND conditioning; cap ×0.5 to ×2 of the anchor unless a rung-1 test passes the research standard non-fragile; NO EDGE, TOO FEW, SEEN, descriptive: weight 0. **Rounding:** nearest 1 point under 20%, nearest 5 points at 20% and above.
+
+**The research standard (KREW's, adopted by Will for KREW 2026-12-03 19:46 ET; QUBE applies the same text under his 13:15 ET word):** TESTED, INFORMATIVE needs (1) the rule committed before the outcome; (2) the graded difference at |z| or |t| ≥ 3 over the test sample; (3) a holdout with the same sign at half the pooled difference or more; (4) the question's minimum count; (5) anything offered to TERRY as tradeable shown net of costs. QUBE's earlier results were labelled under the older standard; none was INFORMATIVE, so nothing re-grades upward.
+
+**What these odds are:** a transparent judgment rule, not a calibrated forecast: the weights were chosen, not fitted. ⚠️ **Disclosure:** the anchor rule (unconditional, with the volatility-matched rate as a check) was adopted from KREW after the 12/04 dry run had printed both; at today's 21-session volatility (47.7%; 2.0% of days since 2004 were at or above it) the matched rates are 13–20 points further from the base on every touch line. The matched sample is 236 overlapping windows from a few episodes (2008–09, 2011, 2020, 2022, 2025 and 2026 hold 216 of them), so it stays a check, as at KREW; grading decides whether that was wrong.
+
+**When the odds are recomputed:** at each settled close the view is graded against; when a level in the view breaks; when a new rung-1 or rung-2 result lands. **A new version** is written when a line moves 2 points or more under 20% (5 points or more above), or the direction, horizon or an invalidator changes; one line in § 6 each.
+
+## 3. Regime and invalidators
+
+- **Regime now:** an event-led chip sell-off (Nvidia's late 10-Q and the governance questions, VULCAN's; the FBI report 12/07) with rates and credit calm; dealers short gamma (QUBE's free-chain read). The anchor's history contains such episodes but does not price this one: **the outcome of Nvidia's filing is the known unknown, and the odds do not cover it.**
+- **The view is wrong if:** a close under $640 on a day the 10-year is over 5.10% or high-yield spreads widen (before the Fed); any close under $608.45 (line B).
+- **Suspends the odds** (the view then says they do not cover it): a market-wide halt (HENRY); a change to the fund or a Nasdaq-100 special rebalance (QUBE); a funding or credit break named by LIQUID or BOND.
+
+## 4. Inputs, named (never restated as QUBE's own)
+
+VULCAN (Nvidia 10-Q, KB-VULCAN-535, 12/04); HENRY's QQQ and NDX map (11/19); VIOLET's regime (12/03) and its straddle reads; BOND and LIQUID not consulted. TERRY holds construction; Will holds QQQ options: these odds are an input, never a position recommendation.
+
+## 5. Retired claims (never revive without a new test)
+
+| ID | Claim | Retired | Why |
+|---|---|---|---|
+| — | none yet | | |
+
+## 6. Version log
+
+| Version | When | A / B / C / QUB-01 | What caused it |
+|---|---|---|---|
+| draft | 2026-12-07 13:2x ET | — / — / — / 65% | file created; lines chosen (734b53323c); dry run on 12/04 base |
+
+## 7. Grading (how this file learns)
+
+Lines A, B and C resolve at the Thu 2026-12-31 settled close (Yahoo daily bar Close, unadjusted); QUB-01 at the 2027-01-15 close by its own row. At each, QUBE writes the outcome and its Brier score ((odds − outcome)², lower is better) beside the anchor's own score and the volatility-matched rate's, here and in `workbook/OBSERVATIONS.tsv`. Over many versions this is the only test of whether § 2's weights, and the choice of anchor, beat the plain numbers; if they do not, the fix is Will's. The v0 lines are registered tonight in `workbook/PREDICTIONS.tsv` under WQ-601 unit 4; a later version re-marks those rows by the ledger's rule, never silently.

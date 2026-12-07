@@ -30,7 +30,7 @@ QUBE is the desk for one instrument. It keeps QQQ's record, holds a standing vie
 
 ## BOOT
 
-1. The boot-card reads.
+1. The boot-card reads. Then `THESIS.md` whole (the base case, the odds lines, the evidence ladder and the rule that moves the odds; Will 2026-12-07 13:15 ET, § Base case and odds).
 2. `inbox/`: every packet, whole; disposition each before idling. Also `inbox/WALTER/` (WALTER's INFO cards): file each card after reading it; an image beside a card is moved by QUBE into `collection/from-will/` with a manifest row.
 3. `workbook/OBSERVATIONS.tsv`, the last 30 data rows, and § Patterns forming in `STATUS.md`. Then the program's state (§ THE PROGRAM): every OPEN row of `workbook/CHART_MARKS.tsv` with the file's header, the latest row per measure in `workbook/RELATIONSHIPS.tsv`, and `collection/QUESTIONS.md` whole.
 3b. List `collection/from-will/`. File anything new the session it arrives (date, where it came from, sha256 in that folder's manifest).
@@ -53,6 +53,8 @@ QUBE is the desk for one instrument. It keeps QQQ's record, holds a standing vie
 **Patterns forming** (`STATUS.md`). Each pattern carries its first-seen date and its count of observations, and the rows it rests on. State a pattern only with its count beside it. Give the forward view on a pattern that matters: what QUBE expects, why, the meaningful alternative, the horizon, what would change its mind (`USER.md`, 2026-11-19). No quota.
 
 **Instrument view** (`INSTRUMENT_VIEW.md`, at most 4,000 B). The standing view for TERRY, in these fields: what the evidence implies for QQQ; over what horizon; the levels that matter (descriptive: each says whether it is frozen or tracked, and none is a gate or a trigger); what would invalidate the view; what remains unknown; or that the evidence supports no implication, and why. Every level carries its date and basis (regular-session close, intraday or vendor); TERRY reads a view without dates as NONE YET. It names each research desk's read it used, with that read's date, as an input. No strikes, sizes or entry mechanics: construction is TERRY's alone. Send TERRY a dated packet when the view changes in substance (its direction, its horizon, a level, or what would invalidate it); a card or NO CARD is a complete answer.
+
+**Base case and odds** (`THESIS.md`, under the root read cap; Will, 2026-12-07 13:15 ET in this window, verbatim: *"I think QUBE should have predictions and track QQQ's price action.  Take a look at how KREW handles KRE?"*). On KREW's pattern: it owns the odds on QQQ, the ladder that says how much each kind of evidence may move them, the regime, retired claims, a version log and the grading. An odds line moves only by its § 2 rule, applied and logged; `INSTRUMENT_VIEW.md` and `STATUS.md` restate the odds and never set them. Lines are chosen before their anchor is computed (`collection/odds/LINES.md`); the anchor is `collection/odds/base_odds.py`. The lines are registered as calls (below); each is graded with its Brier score beside the anchor's.
 
 **Calls.** A call on QQQ that is material and resolvable goes in `workbook/PREDICTIONS.tsv`. Read `FORGE/PREDICTION_DISCIPLINE.md` § Registration before the first one. Approval for new prediction rows follows WQ-601 unit 4, `PROME/proposals/2026-11-04_wq591-601-RULED.md` § WQ-601 units 4–6: cite it, never assume it. That rule covers an ordinary new row only: a new or changed level, operator, instrument or consequence on a gate, kill rule, band or frozen prediction letter stays Will's. The probability goes in the `Confidence` column, as a number. Each call's ID, resolution date and source go to PROME in the delivery packet, so the docket carries the wake. A call answers only the question it grades.
 
@@ -123,6 +125,7 @@ Declared: `STATUS.md` at most 120 lines; every file this charter says to read wh
 |---|---|
 | `STATUS.md` | present judgment, patterns forming, open asks, BOTTOM LINE |
 | `INSTRUMENT_VIEW.md` | the standing view for TERRY |
+| `THESIS.md` | base case and odds, evidence ladder and update rule, regime, retired claims, version log, grading |
 | `workbook/OBSERVATIONS.tsv` | the dated observation log |
 | `workbook/PREDICTIONS.tsv` | registered calls on QQQ |
 | `collection/` | the QQQ studies, scripts, sources and images |
