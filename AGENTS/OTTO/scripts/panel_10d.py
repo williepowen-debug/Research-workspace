@@ -60,7 +60,10 @@ from pathlib import Path
 OTTO_DIR = Path(__file__).resolve().parent.parent
 LEDGER = OTTO_DIR / "workbook" / "PANEL_10D.tsv"
 FTS = "https://efts.sec.gov/LATEST/search-index?"
-UA = {"User-Agent": "OTTO Research willi.research@gmail.com"}
+# WQ-600: the SEC contact lives in the gitignored local .env, read by scripts/sec_contact.py (repo root)
+sys.path.append(str(next(p for p in Path(__file__).resolve().parents if (p / "scripts" / "sec_contact.py").is_file()) / "scripts"))
+from sec_contact import sec_ua
+UA = {"User-Agent": sec_ua("Research OTTO {}")}
 DELAY, RETRIES = 0.15, 3
 
 # ── Panel ────────────────────────────────────────────────────────────────────

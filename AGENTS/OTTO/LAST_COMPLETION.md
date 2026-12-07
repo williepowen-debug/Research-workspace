@@ -2,8 +2,8 @@
 STATUS: DONE for D:L1365 item (2) and the drain; not pushed (PROME pushes).
 CHANGED: docket/ (CATALYSTS, CATALYSTS_ARCHIVE, WINTERKORN_MEMORY + ARCHIVE, by WINTERKORN and OTTO); research/2026-12-07_winterkorn/ (SPAWN_BRIEF, RUN_LOG); THESIS v1.7, THESIS_HISTORY, CHANGELOG (e9b8f60206); STATUS (s058 pointer, Next, timeline, V1/V2 cells; s057 pointer to cold §35); ML-435; board_log 2 rows; MEMORY notes; memo PROME/inbox/2026-12-07_from-OTTO_due-row-12-07.md.
 RESULT: James conference 12/11 → Tue 12/08 10:30 ET (ECF 180, read by OTTO); Chu FPTC 12/09 holds; break rule live as four tests (F1 test date 2027-08-25). No score, colour, probability or threshold moved; composite 32.
-GAPS (skipped controls): NEXUS_BRIEF items 3–6 (owed 12/08) not done; CATALYSTS rotation method (ii) not started; EDGAR rows unchecked (contact-string question to PROME); Tricolor Ch.7 past Dkt 1515 uncheckable; no fleet memory written; push skipped on PROME's instruction.
-WILL_NEEDS: a Tricolor docket hand export from Dkt 1516 (filed 12/02) onward; still the plaintiff list of 1:26-cv-01622-JSR.
+GAPS (skipped controls): NEXUS_BRIEF items 3–6 (owed 12/08) not done; CATALYSTS rotation method (ii) not started; EDGAR rows unchecked by WINTERKORN (hold lifted after the WQ-600 move; EART 2026-5 launched 12/02, 424H and FWP, no 424B5 yet); Tricolor Ch.7 past Dkt 1515 uncheckable; no fleet memory written; push skipped on PROME's instruction.
+WILL_NEEDS: a Tricolor docket hand export from Dkt 1516 (filed 12/02) onward; still the plaintiff list of 1:26-cv-01622-JSR. SEC contact moved to the shared setting under WQ-600 A (PROME packet, 12/07).
 FOLLOW-UP: inbox 0. WINTERKORN PENDING proposals and the 11/30 PASSED row; NEXUS brief by 12/08; C2/C3/C8 by 12/11; WINTERKORN.md's Verita lines at the next charter touch.
 
 ## COMPLETION — OTTO — 2026-12-05 21:57–22:04 ET (s057, Claude Code, Opus 5.5) — Saturday catch-up: WQ-808 A repairs, inbox drain, McHenry and Chu reads
