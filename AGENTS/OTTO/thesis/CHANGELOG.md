@@ -9,9 +9,20 @@ prediction-confidence moves of note, new transmission rows, case-status escalati
 NOT routine dashboard refreshes (those live in STATUS) and NOT structural doc/folder
 changes (those live in `MAINTENANCE.md`).
 
-**Versioning:** THESIS v1.6 (2026-11-05, s041), six days after its October 30 target. Independent cold read and one bounded diff read completed. CATO OT1 closure is CATO's to record.
+**Versioning:** THESIS v1.7 (2026-12-07, s058: break condition re-derived under WQ-807 A and WQ-808 A). v1.6 was 2026-11-05 (s041), six days after its October 30 target; for v1.6 an independent cold read and one bounded diff read completed (v1.7: four independent reads of the rule text, the fourth CLEAN). CATO OT1 closure is CATO's to record.
 
 **Format:** reverse-chronological. Each entry: `### YYYY-MM-DD — headline`, then **Was → Is**, **Trigger**, **Touches**, and any calibration note. *(Un-fused from the first entry heading 2026-08-14 — the sentence had been concatenated onto an entry title since the v1.2 pass, so the newest entry always inherited the words "Format: reverse-chronological. Each entry:" as part of its heading.)*
+
+### 2026-12-07 — s058 THESIS v1.7: the break condition re-derived, one test per forward claim (WQ-807 A, WQ-808 A)
+
+**Was → Is:**
+- **Break condition:** "breaks when (a) no new case for 18+ months AND (b) 2022-vintage deep-subprime CNL fails to cross 25% AND (c) recovery rates rebound to >35%", with (b) already satisfied-against-break, so the rule could never fire → **four separate tests**: F1 more cases (one clock from the ruled start date 2026-02-25, test date **2027-08-25**, restarted only by a new case meeting the counting rule), F2 counterparty discovery (OTTO-33), F3 creditor recoveries (the V2 rung's 4 → 3 step, with Ended and Closed states), F4 opacity (advisory). One ending ends that claim only; when F1 fires, the thesis makes no forward call on new cases and F3 stays live until Ended or Closed.
+- **What counts as a new case:** "charges, guilty pleas or insolvency records" under "any archetype" → a record that itself states the fraud (charge, plea, regulator's fraud action, or a court's or court officer's own statement in an insolvency), of four listed kinds, inside an auto perimeter (MFS stays a recorded case outside it). A case counted in error is removed and F1 recomputed.
+- **No score, colour, probability or state moved.** All four tests are live; composite 32.
+
+**Trigger:** Will's rulings WQ-807 A (design, 2026-12-02 01:08 ET) and WQ-808 A (text, 2026-12-04 19:50 ET, verified at WILL_QUEUE row 808); read 4 CLEAN, 0 blocking (`PROME/reports/2026-12-05_otto-break-rule-read4.md`; packet `inbox/processed/2026-12-05_from-PROME_read4-CLEAN-encode-at-next-session.md`). Text encoded unchanged from `research/2026-12-02_break-rule/DRAFT.md` at 4c90cf2acb (Addendum 3 block), the two placeholders filled (ruling date 2026-12-04; history section name). Choices of meaning M1 to M9 as OTTO recommended.
+
+**Touches:** THESIS v1.7 (E1 to E10), THESIS_HISTORY § 2026-12-07 break rule (old lines verbatim), STATUS V1 and V2 trigger cells (E12, E13) and the THESIS mirror version, this entry (E11). ONE-LINER unchanged (E14; residue R2 goes with the 12/11 headline-scope edit). Declared residue from read 4 (two minors, not repaired): "a later record about the same case" is loose when the missed qualifying record is earlier-dated (the general counting rule still gives one answer); the text is silent on whether a case counts while Will's doubt ruling is pending (the retroactive fire date gives the same end result). No trade proposal from OTTO: nothing can fire before 2027 and no position turns on it.
 
 ### 2026-12-01 — s051 Exeter recovery weak a second month: OTTO-36 FALSIFIED, recovery row 🟠 → 🔴
 
