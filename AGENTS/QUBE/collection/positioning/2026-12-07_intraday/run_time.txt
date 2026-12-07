@@ -1,0 +1,4 @@
+Mon Dec  7 10:00:06 EST 2026
+spot 644.68 (yfinance 1-minute bar, intraday)
+45d005aa8a
+277503f0f99aa30f70feedee4a144acd0f6047fbb87673c10a05dae14ced39c7  AGENTS/HENRY/scripts/gamma_flip.py
