@@ -2,7 +2,10 @@
 
 **Status:** Elevated, active Russia/Ukraine energy campaign. **2026-12-05: scores 5 / 4 / ⚪1 — C2 stepped down 5→4, dated 11/25, on Will's WQ-835 A.** 2026-12-04: C2 step-down price test MET (Bloomberg 4-wk 3.92 to 11/22). Refinery strikes resumed (TANECO 12/03); Temryuk port 12/04 (provisional C2). S&P: >60% of refining offline end-November.**
 **Domain:** Russia/Ukraine military and energy-infrastructure evidence; prices owned by BRENT.
-**As of:** 2026-12-05 (Sat) 23:45 ET (from `date`) (osprey-e705, ruling encode on PROME session 6b63fab7) | **STATUS commit: `9618d11f44`**
+**As of:** 2026-12-07 (Mon) 09:37 EST (from `date`) (osprey-36de, due-row wake D:L1208 on PROME prome-01) | **STATUS commit: `b84de625a8`**
+🆕 **2026-12-07 (osprey-36de) — no mark, band, gate or threshold moved; +0 strike rows; swept mark stays 11/29 BOUNDED (Palaemon 30 Nov–6 Dec unpublished):**
+1. **HAWK — OSP-12 RESOLVED CONFIRMED (KB-372):** on HAWK's 11/27 limb-2 grade ((c), eaad1fcb4d) and the C3 kill written that day; scored 60% (first call 50%). Letter defect: "HAWK writes" names the wrong scribe; strict reading = unscored, never FAILED. Packet sent 12/07.
+2. **BRENT/HAWK — claims, scoring nothing (KB-374, KB-375):** Ukraine's C-in-C 12/06: 57% of refining offline (belligerent, not an aggregate) and oil production named as the next target set; Navy spokesman 12/07: Azov ports virtually cut off. No new Russian oil-asset strike found 12/05–12/07.
 🆕 **2026-12-05 (osprey-e705) — C2 mark moved 5→4 on Will's word; no band, gate or threshold moved:**
 1. **BRENT/HAWK — C2 step-down (KB-369, KB-371):** WQ-835 A: only Black Sea / Azov / Baltic-coast rows block the 5→4 step ⇒ executed, dated 11/25 (Ust-Luga 11/11 + 14; 3.9 and 3.92). After: 3.8 M bpd four weeks to 11/29 (ua.news 12/02, period stated) ⇒ 4→3 (≥ 4.1 ×2) not met. Packets sent 12/05.
 2. **BRENT — export-figure reading (KB-370):** WQ-836 A: Bloomberg stays the source; one news page with the period counts, two when pages disagree; no page 14 days after a print ⇒ UNREADABLE (applies to C2 §1b and OSP-11).
@@ -50,11 +53,11 @@
 - Conviction: products impairment direction high; incremental lost-volume level low; duration of the October lull low.
 - Diverge from market by: no independent consensus measurement made. Do not infer price mispricing from strike tempo.
 - Counter-signal: a lull plus recovering runs weakens C1. Russian diesel exports to the US (KB-229) are a demand-side sign of product recovery.
-- Book: OSP-01..06 resolved (3 CONFIRMED / 3 FAILED). **OSP-07 OPEN (10/29, 60%): a Ukrainian strike on a Russian crude refinery dated 10/30–11/15**, graded on or after 11/18 (KB-232). **BRENT:** this is the products-half swing factor (`FLOW-OSPREY-06`). OSP-07 CONFIRMED 11/18; **OSP-08 FAILED 11/20** (KB-309). **Open:** OSP-09 (30%), OSP-10 (**90%**, re-marked 11/20; first call 60%), OSP-11 (25%), OSP-12 (**60%**, re-marked 11/20; first call 50%; the kill it names was written 11/27, grades ≥12/07), OSP-13 (55%, registered 11/20). Scoreboard 4 CONFIRMED / 4 FAILED / 5 OPEN.
+- Book: OSP-01..06 resolved (3 CONFIRMED / 3 FAILED). **OSP-07 OPEN (10/29, 60%): a Ukrainian strike on a Russian crude refinery dated 10/30–11/15**, graded on or after 11/18 (KB-232). **BRENT:** this is the products-half swing factor (`FLOW-OSPREY-06`). OSP-07 CONFIRMED 11/18; **OSP-08 FAILED 11/20** (KB-309). **Open:** OSP-09 (30%), OSP-10 (**90%**, re-marked 11/20; first call 60%), OSP-11 (25%), OSP-13 (55%, registered 11/20). **OSP-12 CONFIRMED 12/07** (60%; first call 50%; letter defect, KB-372). Scoreboard 5 CONFIRMED / 4 FAILED / 5 OPEN (incl. OSP-14).
 - Failure patterns: syndication ≠ independent evidence; nameplate ≠ lost output; source silence ≠ verified quiet; a lull ≠ a ceasefire.
 
 ## NEXT DECISION POINT
-**Will-gated:** OWED-52 band re-derive (WQ-835 A and WQ-836 A ruled and encoded 12/05). **Desk points:** 12/07 Palaemon (Azov ships, ledger mark) + OSP-12 · 12/10 Temryuk class · 12/11 C2 re-kill only if Temryuk falls away (else 2027-01-03) · 12/13 combination review · 12/17 C1 leg A · 12/18 GATE-001, OSP-11 · by 12/27 §5 re-read.
+**Will-gated:** OWED-52 band re-derive (WQ-835 A and WQ-836 A ruled and encoded 12/05). **Desk points:** 12/07+ Palaemon (Azov ships, ledger mark, OSP-12 residual) · 12/10 Temryuk class · 12/11 C2 re-kill only if Temryuk falls away (else 2027-01-03) · 12/13 combination review · 12/17 C1 leg A · 12/18 GATE-001, OSP-11 · by 12/27 §5 re-read.
 
 ## WATCH
 | Date | Event | Signal |
