@@ -161,6 +161,10 @@ if args.write:
     if not (dt.time(16, 0) <= now.time() < dt.time(20, 0)): sys.exit("STOP: bands are written 16:00-20:00 ET only")
     done = {(r["Horizon"], r["Source"], r["Base_Date"]) for r in rows if r["Kind"] == "BAND"}
     fresh = [b for b in bands if (b["Horizon"], b["Source"], str(base.date())) not in done]
+    if now.time() < dt.time(19, 45):   # README v2 addendum: a source whose input has not posted yet is held, not written UNAVAILABLE, until 19:45
+        held = [b for b in fresh if b["Basis"] == "UNAVAILABLE" and b["Source"] == "VXN"]
+        for b in held: say(f"  HELD (not written): {b['Horizon']} VXN, its base bar has not posted; re-run --write before 20:00, or after 19:45 it is written UNAVAILABLE")
+        fresh = [b for b in fresh if b not in held]
     rws = []
     for i, b in enumerate(fresh):
         rws.append({**b, "ID": next_id(rows, i), "Kind": "BAND", "Ref": "", "Written_ET": now.strftime("%Y-%m-%d %H:%M"),

@@ -1,3 +1,7 @@
 # LIVE — Last real data refresh: 2026-12-07 (ledger created; no band yet) | Next: the 12/07 close
 # APPEND-ONLY. Rules: collection/expected_move/README.md (written 2026-12-07 10:37 ET before any band). Kind BAND = written once, never edited; Kind GRADE = a new row citing the BAND ID in Ref. Honest target for every source: 68.3% INSIDE. Descriptive only: never a gate, trigger or rule.
 ID	Kind	Ref	Written_ET	Horizon	Source	Base_Date	Base_Close	Target_Date	Sessions	Band_pct	Band_Low	Band_High	Raw	Basis	Outcome	Target_Close	Move_pct	Move_sd	Notes
+EM-QUB-0001	BAND		2026-12-07 16:31	DAY	STRADDLE	2026-12-07	644.16	2026-12-08	1	1.792	632.62	655.70	straddle $9.21 (raw ±1.43%) strike 644 exp 2026-12-08; call 4.67/4.73 put 4.49/4.53	MID	OPEN				the market's price, read by QUBE; cheap or rich is VIOLET's. Quotes read after the close; strike off the close by 0.16
+EM-QUB-0002	BAND		2026-12-07 16:31	DAY	VXN	2026-12-07	644.16	2026-12-08	1				no ^VXN bar for 2026-12-07 (last 2026-12-04)	UNAVAILABLE	UNAVAILABLE				VXN bar not posted
+EM-QUB-0003	BAND		2026-12-07 16:31	DAY	RV20	2026-12-07	644.16	2026-12-08	1	2.701	626.76	661.56	daily sd 2.701% over 20 log returns to 2026-12-07 x sqrt(1)	REALIZED	OPEN				
+EM-QUB-0004	BAND		2026-12-07 16:31	DAY	RV252	2026-12-07	644.16	2026-12-08	1	1.495	634.53	653.79	daily sd 1.495% over 252 log returns to 2026-12-07 x sqrt(1)	REALIZED	OPEN				

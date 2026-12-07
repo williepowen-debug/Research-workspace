@@ -1,0 +1,10 @@
+QUBE expected moves, run 2026-12-07T16:31:32-05:00; QQQ.csv last bar 2026-12-07 close 644.16; ledger 0 rows
+  nothing to grade
+
+Bands from base 2026-12-07 close 644.16; targets: DAY 2026-12-08
+  DAY  STRADDLE -> 2026-12-08 (N=1): ±1.79%  632.62 .. 655.70  [MID]  | straddle $9.21 (raw ±1.43%) strike 644 exp 2026-12-08; call 4.67/4.73 put 4.49/4.53
+  DAY  VXN      -> 2026-12-08 (N=1): UNAVAILABLE  | no ^VXN bar for 2026-12-07 (last 2026-12-04)
+  DAY  RV20     -> 2026-12-08 (N=1): ±2.70%  626.76 .. 661.56  [REALIZED]  | daily sd 2.701% over 20 log returns to 2026-12-07 x sqrt(1)
+  DAY  RV252    -> 2026-12-08 (N=1): ±1.50%  634.53 .. 653.79  [REALIZED]  | daily sd 1.495% over 252 log returns to 2026-12-07 x sqrt(1)
+
+appended 4 BAND rows (0 already present)
