@@ -62,6 +62,10 @@ Tier 2 full closeout, Mon 12/7 13:38 ET. Cards 20261207-001 to -011 (11: 7 PRIOR
 - The STATUS, SESSION_LOG, MEMORY and anchor rotations were verbatim moves by script, not checked by an independent reader.
 - Connectors failed: discord, mtnewswire, definite.
 
+- **After the push:** safe-push aborted non-ff (two BRENT commits on origin); overlap check clean; `git pull --rebase --autostash`; re-push CONFIRMED HEAD 6369e9c38d on origin/master. The commit hashes under CHANGED are pre-rebase; match by subject. Delivery reconcile: 81 rows for 20261207 delivered, 0 orphans.
+- **Own error at closeout:** the closeout commit (subject 'WALTER: Tier 2 full closeout 12/07') swept in BOND's own staged move `AGENTS/BOND/inbox/WALTER/SIG-W-20261206-003.md` to processed/ (shared index; the cached-name list showed it and was not acted on). The move is the one BOND staged, so it was not reverted; BOND and PROME to be told. Fix: commit with an explicit pathspec (`git commit -- <paths>`).
+- **PROME packet WQ-757 A item 3 consumed after the closeout commit** (four desks find the cards useful; asks: the recipient's row first on multi-desk cards; the source's own words and observation date beside a relayed figure; FALCON: event date and UKMTO number per hull row). Input to the WQ-849 card-tool work, no rule set.
+
 ## WILL_NEEDS
 
 - None. (The X bookmarks re-authorization asked for on 12/5 is no longer needed: the reader worked at today's boot.)
@@ -87,11 +91,13 @@ Tier 2 FULL closeout, desktop, 2026-12-07T18:38Z, on Will's word ('okay go'). Pu
  "as_of": "2026-12-07T18:38:40Z",
  "next_review": "2026-12-08",
  "publication": [
-  {"commit": "41ea0a2023", "state": "pending", "note": "last card commit (011) before the closeout commit; cards 20261207-001 to -011 go to origin by safe-push at this closeout"}
+  {"commit": "6369e9c38d", "state": "published", "note": "safe-push after a pull --rebase --autostash (no dirty-path overlap with the two incoming BRENT commits); 102 local commits rebased, so the hashes under CHANGED are pre-rebase: match by subject"}
  ],
  "delivery": {
   "signal_date": "20261207",
-  "note": "reconcile_delivery_log --apply after the push. Delivered is not consumed"
+  "total": 81,
+  "delivered": 81,
+  "note": "reconcile_delivery_log --apply after the push (HEAD 6369e9c38d on origin, fresh fetch): 81 rows flipped, 0 orphans. Delivered is not consumed"
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
