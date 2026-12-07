@@ -1,12 +1,20 @@
 # VIOLET STATUS
 
-**As of:** December 5, 2026 (Saturday), 21:46 ET (from `date`). PROME Saturday catch-up wake (desktop, Claude Code, Opus 5.5), Will's word 12/05 21:36 ET. No pull, no push (PROME pushes).
+**As of:** December 7, 2026 (Monday), 10:22 ET (from `date`). PROME due-row wake D:L1462 part b (desktop, Claude Code, Opus 5.5, context 36de6670). No pull, no push (PROME pushes). Monday figures are vendor TICK reads (option trades 10:00-10:05 ET), **not Cboe closes**; tonight's History decides them.
 - **Close basis:** Cboe History **12/04 complete** (row SETTLE: VIX **21.67**, SKEW **152.23**; read 21:40 ET 12/05, 0 corrections to the 12/04 TICK row). US cash markets closed Sat 12/05 and Sun 12/06; futures reopen Sun 18:00 ET.
 - **Credit:** HY first-published **348 [12/03]** (FRED frontier still 12/03 at 21:41 ET 12/05), 377 [11/25] high [LIQUID owns].
 - **Sources:** MOVE back on **investing.com primary** from 12/05 (WQ-847 B; stop-for-good guard; KB-VIO-425), yfinance cross-check. Cboe delayed-quote service stays a stop for good (PROME one-try pass 12/04). ^VXN not live-readable on yfinance; use Cboe History.
-- **Last real data refresh:** 2026-12-04. Thesis **v4.1.14** (12/05). Last KB-VIO-426.
+- **Last real data refresh:** 2026-12-07 (intraday TICK; last Cboe History close 12/04). Thesis **v4.1.14** (12/05). Last KB-VIO-428.
 
 ## BOTTOM LINE
+
+**Mon 12/07 open read (D:L1462 b, KB-VIO-427, [report](research/2026-12-07_nvda-gulf-open/REPORT.md)), TICK:**
+- **Nvidia:** spot 130.16 (−6.23% vs 138.81). 12/09 straddle **±6.42%** (130 strike, bid 8.30 / ask 8.40; OI 162 call / 6,598 put, OCC 12/04 vintage) vs **±7.33%** Friday: the implied move into the 10-Q deadline and FOMC **fell** after the gap; 12/11 ±8.60% flat (Friday 8.57%). QQQ 12/09 ±2.41%, SPY ±1.54%. FBI/FARA report on Alice Huang (CBS, not charged); 10-Q not on EDGAR at about 10:05 ET; Huang's classified House Intelligence hearing Thu 12/10 (WALTER -005).
+- **VIX complex 10:05 ET:** VIX 22.84 (RISING_VOL unchanged); **VIX9D/VIX 1.106, over the 1.05 line intraday since the open (not a close)**; 3M/VIX 1.017; VVIX 104.92; COR1M 17.33 (up from 15.00, still low); Z6 21.45 under spot.
+- **Gulf open:** WTI −0.37%, Brent −0.03%; USO 32-day ATM IV about 38.4 vs OVX 41.45 [12/04]; proxy OVX/VIX 1.69 CALM. Six tanker attacks in 48 hours (Marisks) and a first reported seafarer death added no oil-vol. F-16: CENTCOM says incorrect targeting by another U.S. aircraft.
+- **Unscored views now:** VIO-PRED-12 about 30% (was 35%), VIO-PRED-13 about 30%. If Nvidia files after 16:00 on 12/09, the 12/10 close carries the 10-Q reaction and CPI together.
+
+**Carried from 12/05 (closes):**
 
 **🟠 RISING_VOL, CONFIRMED on Cboe History: VIX 21.67 [12/04], +17.4% on the day; LOW_VOL on History 12/01 to 12/03 (19.26, 18.38, 18.46).** KB-VIO-424, thesis v4.1.14.
 - **Carrier: Nvidia and the AI chain, single-name first.** NT 10-Q 12/04 (10-Q due by **Wed 12/09**, the FOMC day); NVDA −7.81%; COR1M 15.00, low.
@@ -91,13 +99,15 @@ Position truth is off-repo (Will and the broker), with the separately dated FORG
 ## RESEARCH QUEUE AND OPERATING LIMITS
 
 0. **Will's research (carried from 12/03, not run 12/04 or 12/05; both were bounded wakes):** (a) MOVE vs VIX catch-up (MOVE now two-source again); (b) VIX round trip with the S&P 5%+ under its high; (c) index vs single-name implied vol (live case 12/04: QQQ −2.64% vs 1.20% priced, NVDA −7.81% vs 3.48%, COR1M 15.00). Basis `research/2026-12-03_vix-fast-fade/REPORT.md`. Pre-state odds before each outcome is read.
-1. **Mon 12/07 (DOCKET L1462 part b):** NVDA 12/09 straddle vs ±7.33% [12/04 close]; VIX9D/VIX; QQQ RV21 roll-off (11/05); the Gulf weekend in the open (OVX/VIX).
+1. **Done 12/07 (D:L1462 b, KB-VIO-427).** Still owed tonight on History (next session): the 12/07 close of VIX9D/VIX vs 1.05, COR1M, OVX; QQQ RV21 roll-off (11/05) not read.
 2. **Wed 12/09: Nvidia 10-Q deadline and FOMC 14:00 ET** (separate by EDGAR acceptance time); **Thu 12/10 CPI**, VIO-PRED-12 resolves (D:L1463); **Fri 12/11** VIO-PRED-13 window ends (D:L1464). VIX9D/VIX into each.
 3. **12/16:** December expiry (Z6 SOQ) and VIO-PRED-11 resolves (D:L1228); L441 M1:M2 recheck. **12/16 to 12/22:** coiled-spring arming window (KB-VIO-418).
-4. **OPEN tool defect (found 11/29, recurred 12/05):** `implied_corr.py` and `vix_options.py` stamp the wall-clock date on weekend boots: 12/05 boot wrote a Saturday 12/05 row copying 12/04 into both ledgers; reverted by hand. Needs the `thresholds.py` session guard (KB-VIO-395 class). With DAEDALUS 8/17 script ACTIONs (B1).
+4. **OPEN tool defect (found 11/29, recurred 12/05, and 12/07 at a 09:32 Monday boot: implied_corr.py copied 12/04 COR values into a 12/07 TICK row, superseded by a live read at 10:21):** `implied_corr.py` and `vix_options.py` stamp the wall-clock date on weekend and pre-open boots: 12/05 boot wrote a Saturday 12/05 row copying 12/04 into both ledgers; reverted by hand. Needs the `thresholds.py` session guard (KB-VIO-395 class). With DAEDALUS 8/17 script ACTIONs (B1).
 5. **Sources:** MOVE investing.com re-enabled 12/05 (KB-VIO-425); a challenge or refusal writes `workbook/MOVE_SOURCE_STOP.txt` and ends it for good. Will's 12/07 replacement list (D:L1237) still covers the Cboe quote service.
 6. **C2:** validator cannot check ledgers other than KB (SCHEMA has no ledger column): known limitation, workbook README; a schema migration.
 
-**Done this session (12/05 catch-up):** boot (bounded reads, no pull); 12/04 History SETTLE and RISING_VOL confirmed (KB-VIO-424, thesis v4.1.14); convergence 28 → 29/50; NVDA Friday-close option baseline; MOVE primary re-enabled with a stop guard and one live fetch (KB-VIO-425); inbox drained (4 WALTER cards, 1 PROME packet; KB-VIO-426); packets to PROME and TERRY. Prior session record (12/04 closeout): STATUS as committed at `aa8a185131`.
+**Done 12/07 (due-row wake):** boot (bounded reads, no pull); D:L1462 b NVDA and Gulf open read (KB-VIO-427); inbox 4 WALTER cards drained (KB-VIO-428); correction COR-20261205-08 receipted NO-OP; 12/10 Huang hearing catalyst added; packets to TERRY and PROME.
+
+**Done 12/05 catch-up:** boot (bounded reads, no pull); 12/04 History SETTLE and RISING_VOL confirmed (KB-VIO-424, thesis v4.1.14); convergence 28 → 29/50; NVDA Friday-close option baseline; MOVE primary re-enabled with a stop guard and one live fetch (KB-VIO-425); inbox drained (4 WALTER cards, 1 PROME packet; KB-VIO-426); packets to PROME and TERRY. Prior session record (12/04 closeout): STATUS as committed at `aa8a185131`.
 
 **Persistence / coordination (12/05):** commit by exact path; PROME pushes tonight.
