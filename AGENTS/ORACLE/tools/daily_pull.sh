@@ -4,7 +4,11 @@
 #
 # What it does, once per US weekday (ET date): polymarket.py pull --log, kalshi.py pull --log,
 # tools/disruption_supply_spread.py; appends one receipt row to workbook/ROUTINE_RUNS.tsv;
-# commits ONLY those four files, path-scoped, locally (never pushes — the next closeout does).
+# commits ONLY those four files, path-scoped. Push (WQ-859 A, Will 2026-12-07 23:23 ET, "A";
+# PROME/proposals/2026-12-07_wq859-RULED.md): after its commit it pushes ONLY when that commit is
+# the single commit ahead of origin/master and HEAD is not behind; never forces; any other case
+# (another desk's unpushed commit, behind, fetch fails, push refused) logs one line and leaves the
+# commit local for the next closeout's safe-push.
 # What it NEVER does: grade a read, touch STATUS/VX/KB/V5_* ledgers, pin or roll a market.
 # The next live ORACLE session grades the logged rows (letter O3: the first pull of the ET date
 # is the read, whoever triggered it).
@@ -94,12 +98,35 @@ NOTE="spread ${SPREAD:-none}"
 printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$(date -u +%FT%H:%MZ)" "$ET_DATE" "$(hostname)" \
   "$STATUS" "$PM_RC" "${PM_ROWS:-0}" "$KA_RC" "${KA_ROWS:-0}" "$SP_RC" "$NOTE" >> "$RUNS"
 
-# Commit only this routine's own files, path-scoped (root Git Protocol; no push).
+# Push this routine's own commit only when it is alone (WQ-859 A). Exit stays 0 either way: the
+# read is committed; an unpushed commit is today's normal state, carried by the next closeout.
+note() { echo "$(date -u +%FT%H:%MZ) $(hostname) oracle daily_pull: $1"; }
+push_if_alone() {
+  local own="$1" branch ahead behind out
+  in_progress && { note "NO PUSH: a rebase or merge is in progress in this checkout; commit $own left local"; return; }
+  branch="$(git symbolic-ref -q --short HEAD)"
+  [ "$branch" = "master" ] || { note "NO PUSH: checkout is on '${branch:-detached HEAD}', not master; commit $own left local"; return; }
+  timeout 120 git fetch -q origin 2>/dev/null || { note "NO PUSH: git fetch origin failed before the push; commit $own left local"; return; }
+  ahead="$(git rev-list --count origin/master..HEAD 2>/dev/null)" || ahead=x
+  behind="$(git rev-list --count HEAD..origin/master 2>/dev/null)" || behind=x
+  if [ "$ahead" != 1 ] || [ "$behind" != 0 ] || [ "$(git rev-parse HEAD)" != "$own" ]; then
+    note "NO PUSH: ahead $ahead, behind $behind of origin/master (pushes only when its own commit is the single one ahead); commit $own left local"; return
+  fi
+  if out="$(timeout 120 git push -q origin "$own:refs/heads/master" 2>&1)"; then
+    note "PUSHED $own to origin/master (its own single commit)"
+  else
+    note "PUSH REFUSED (rc=$?), left local, not retried, never forced: $(printf '%s' "$out" | tr '\n' ' ' | cut -c1-200)"
+  fi
+}
+
+# Commit only this routine's own files, path-scoped (root Git Protocol), then push_if_alone.
 cd "$REPO" || exit 1
 FILES="AGENTS/ORACLE/workbook/ODDS_LOG.tsv AGENTS/ORACLE/workbook/KALSHI_ODDS_LOG.tsv AGENTS/ORACLE/workbook/DISRUPTION_SUPPLY_SPREAD.tsv AGENTS/ORACLE/workbook/ROUTINE_RUNS.tsv"
 MSG="ORACLE routine: daily pulls $ET_DATE ($STATUS, PM ${PM_ROWS:-0} rows, Kalshi ${KA_ROWS:-0}, ${SPREAD:-no spread})"
 for i in 1 2 3; do
-  git add -- $FILES 2>/dev/null && git commit -q -m "$MSG" -- $FILES && exit 0
+  if git add -- $FILES 2>/dev/null && git commit -q -m "$MSG" -- $FILES; then
+    push_if_alone "$(git rev-parse HEAD)"; exit 0
+  fi
   sleep 20
 done
 echo "oracle daily_pull: commit failed after 3 tries; rows are on disk uncommitted" >&2
