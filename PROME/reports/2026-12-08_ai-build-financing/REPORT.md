@@ -164,6 +164,21 @@ DEWEY searched the holdings reports that US mutual funds and ETFs file with the 
 
 High-yield spreads in general also widened over the same quarter (2.75 to 3.12 points), so part of what is left is the whole market, not these names.
 
+**Rates are one of the ways stress reaches this debt, not a reason to set the falls aside** (Will's point, 17:51 ET 12/08). Treasury yields, FRED, read by PROME 12/08:
+
+| Treasury | 6/30/2026 | 9/30/2026 | 12/07/2026 | 2026 high since June |
+|---|---|---|---|---|
+| 2-year | 4.14% | 4.88% | 4.79% | 4.92% (9/28) |
+| 10-year | 4.44% | 5.29% | 5.01% | 5.31% (10/05) |
+| 30-year | 4.91% | 5.64% | 5.37% | 5.67% (10/07) |
+
+Three channels, the first two PROME's own reasoning and arithmetic, not a desk's finding:
+- **Holders.** A fund that is down 8 points on a campus bond has lost the money whatever the cause. Whether that makes funds less willing to buy the next campus bond is not established by anything read.
+- **The cost of new borrowing.** Oracle's November coupons were about 2.1 to 2.5 points above February's (VULCAN). Treasury yields rose about 0.4 to 1.2 points between February and 11/2, depending on maturity (5-year 3.51% to 3.83% in February against 4.70%; 30-year 4.64% to 4.91% against 5.28%). That leaves roughly 1 to 2 points that is Oracle's own, while the BBB corporate index spread widened only about 0.2 over the same months. ⚠️ Rough: the February pricing day is not pinned and the maturities are not matched one for one. BOND and VULCAN are asked for the exact split (DOCKET lines 1500 and 1075).
+- **Floating-rate loans.** Construction and chip loans mostly charge a margin over the overnight rate SOFR (Fermi's is SOFR plus 4.0 points; Red Oak's floats). SOFR was 3.64% to 3.69% in early February and 3.91% on 12/07. A Fed hike on 12/09, priced at 98, raises the interest bill on every such loan at once.
+
+BOND's read on 12/08: the 10-year auction cleared cleanly at 4.977% with strong foreign and fund demand, so the Treasury market itself is not the problem this week. The 30-year auction is Thursday 12/10.
+
 **Three limits that matter:**
 - **A fund's value is not a trade.** For traded bonds it is a pricing service's estimate, close to the market. For a private loan that never trades (Abilene, Red Oak) it is the fund's own judgment. Abilene at 99.97 says nothing about what a buyer would pay.
 - **These filings see a small part of the debt.** Banks, insurers, private funds and loan-pooling vehicles do not file them. PIMCO reportedly bought about $10 billion of the Saline bonds (press relay); its registered funds show $210.8 million.
