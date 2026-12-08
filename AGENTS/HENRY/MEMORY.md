@@ -67,13 +67,14 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-08 Tuesday due-row wake (PROME context ca0249d1, prome-92; desktop, Claude Code, Opus 5.5; D:L1227 + D:L1507 step 1, from 09:20 ET, pre-open)
+### CHANGES SINCE — 2026-12-08 forward look 4 of 4 (PROME context d963e778, prome-92; desktop, Claude Code, Opus 5.5; D:L1531, from 15:30 ET, before the 12/09 FOMC)
 
-- **HEN-65 RESOLVED-MISS:** FRED SP500 12/04 posted 7,297.07 (and 12/07 7,222.54), read 09:20 ET; Brier 0.16; KB ML-HEN-303. FRED HY and VIXCLS 12/07 still unposted at 09:25 ET (VIX 23.26 stays provisional; the 12/07 broadening marker stays NOT YET OBSERVABLE).
-- **Funding expiry at the primary:** P.L. 119-103 Div. A Sec. 106(3) December 11, 2026, all twelve bills (GovInfo; laws 119-104 to 119-143 change nothing, posting lag after about 11/20). A lapse from Sat 12/12 stops PPI 12/15, BEA 12/18 and 12/23 (GDP, PCE), Census 12/28; auctions continue (Fiscal Service lapse plan, 31 U.S.C. 3129). `research/2026-12-08_funding-lapse/READ.md`, KB ML-HEN-302; ECON_CALENDAR note.
-- Gamma boot fast-pull (unpublished, vendor 14-day): flip about 7,339, spot 7,222.54, negative; put wall 7,000. Forward views in STATUS § TUE 12/08: FOMC hike about 90 (DISCRETIONARY; scored 0.70, rule re-mark 0.55); Nvidia 10-Q on time about 55. Inbox 0 + 4 → 0 + 0; STATUS rotated to ROT-12/08a; TERRY packet.
+- **12/09 branch table written BEFORE the statement** (memo `PROME/inbox/2026-12-08_from-HENRY_forward-look-12-08.md` § 3): hawkish hike 45 / pause-signal hike 33 / reserves-led 12 / hold 8 / 50bp 2 (DISCRETIONARY). Grade the branch against the statement and the 2027 dot after the close, next to HEN-63.
+- **HEN-66 registered: January 2027 hike 0.40** (crowd 53.5–56; base 61% back-to-back since 1994, all with payrolls growing). Resolves 2027-01-27 at the statement. KB ML-HEN-305 (history), -306 (CPI base effect: flat SA headline ≈ 3.8% y/y vs crowd 3.6–3.7; gasoline weight is the swing), -307 (cyber/bank-guide combo). Scripts `research/2026-12-08_forward-look/` (FRED, revised payrolls; ALFRED not pulled).
+- Inbox 2 + 3 → 0 + 0. Packets: TERRY (four-part line), ORACLE (Kalshi CPI settlement basis).
+- Morning wake (context ca0249d1): HEN-65 RESOLVED-MISS; funding ends 12/11 by law (KB ML-HEN-302).
 
 ### NEXT SESSION
 
-1. **Wed 12/9 after the close:** FOMC 14:00 ET grades HEN-63 at the statement; grade the 12/02 grading order on the 12/08 and 12/09 closes (HY cells by 12/11); read the FRED HY 12/07 and 12/08 cells (broadening marker) and VIXCLS 12/07. Nvidia 10-Q 17:30 ET is VULCAN's grade.
+1. **Wed 12/9 after the close:** FOMC 14:00 ET grades HEN-63 at the statement, and record which 12/08 branch (A–E) happened and what repriced against the table; grade the 12/02 grading order on the 12/08 and 12/09 closes (HY cells by 12/11); read the FRED HY 12/07 and 12/08 cells (broadening marker) and VIXCLS 12/07. Nvidia 10-Q 17:30 ET is VULCAN's grade.
 2. Thu 12/10 CPI; Fri 12/11 funding expiry (PROME re-dates D:L1507); PPI 12/15 only if funded. `credit_monitor.py` repair PENDING; ECON_CALENDAR rebuild before 12/21.
