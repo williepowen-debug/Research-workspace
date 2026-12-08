@@ -1,0 +1,5 @@
+# base_odds.py 16 65 60 68.32, run 2026-12-08 16:32 ET at the 12/08 settled close (THESIS v6 anchor)
+KRE settled close 65.63 on 2026-12-08; 21-session realized volatility 16.8; horizon 16 sessions; windows since 2012: 3739 (volatility-matched 1499)
+  65.00 (-0.96%): unconditional 71.2% | volatility-matched 70.3%
+  60.00 (-8.58%): unconditional 11.6% | volatility-matched 8.3%
+  68.32 (+4.10%): unconditional 39.7% | volatility-matched 27.9%
