@@ -42,7 +42,7 @@ Swap-line tool/letter WITHHELD; ETF issuer histories recoveredOctober14. Prior f
 | 2026-12-07 | GATE-LIQ-069 review (PROME-set 12/04 on the owner's recommendation) — reviewed 12/04 (12/01 and 12/02 cells NOT FIRED; L2 1,080 clean [12/03]); next the 12/03 and 12/04 ICE cells and sessions (L4 watch on the 12/04 cohort fall); L2 CoreWeave 5Y from the 12/04 and 12/07 DTCC files | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
 | 2026-12-31 | Warsh Balance-Sheet Policy review outcome | modeled: exact criteria/outcome/source limits in machine row |
 | 2026-12-31 | NAIC CLO RBC charges BITE (insurer capital treatment) | EST: exact criteria/outcome/source limits in machine row |
-| 2026-12-31 | Updated tentative Treasury buyback SCHEDULE release (UNDATED — placeholder date) | ESTIMATED: exact criteria/outcome/source limits in machine row |
+| 2026-12-31 | CONDITIONAL on federal funding (lapse from Sat 12/12 possible, PROME 12/08 notice; Treasury's lapse plan not read) — Updated tentative Treasury buyback SCHEDULE release (UNDATED — placeholder date) | ESTIMATED: exact criteria/outcome/source limits in machine row |
 | 2026-10-16 | ✅ READ 2026-10-16 ($11.044B [10/14], highest since 4/2023) — Discount-window primary credit — October14 Wednesday point (existing NEXUS T-30 follow-up) | DATA_RELEASE: exact criteria/outcome/source limits in machine row |
 | 2026-10-15 | ✅ GRADED 2026-10-15 — GATE-LIQ-069 existing review (PROME-set successor date) | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
 | 2026-10-16 | ✅ FIRED (graded 2026-10-15 12:1x ET) — GATE-LIQ-069 L4 — 10/14 session HY half (equity half MET: CRWV raw close -15.46%) | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
@@ -78,5 +78,5 @@ Swap-line tool/letter WITHHELD; ETF issuer histories recoveredOctober14. Prior f
 | 2026-12-16 | GATE-LIQ-079 review_by (PROME-set 12/04 on the owner's recommendation) — reviewed 12/04: NOT ARMED (+12 bp [12/03], first non-calendar day); next the 12/15 tax date and coupon settlement (SOFR for 12/15 publishes 12/16 08:00 ET) | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
 | 2026-11-18 | ✅ RELEASED 11/18, read 11/19 via ZHAO/WALTER (Belgium $507.9B, first above $500B, bare level) — TIC release, 16:00 ET (September data) | DATA_RELEASE: exact criteria/outcome/source limits in machine row |
 | 2026-12-09 | December FOMC decision (December 8-9) | CONFIRMED: exact criteria/outcome/source limits in machine row |
-| 2026-12-15 | TIC release, 16:00 ET (October data) | DATA_RELEASE: exact criteria/outcome/source limits in machine row |
+| 2026-12-15 | CONDITIONAL on federal funding (lapse from Sat 12/12 possible, PROME 12/08 notice; Treasury's lapse plan not read) — TIC release, 16:00 ET (October data) | DATA_RELEASE: exact criteria/outcome/source limits in machine row |
 | 2026-12-31 | Year-end funding turn | CONFIRMED: exact criteria/outcome/source limits in machine row |
