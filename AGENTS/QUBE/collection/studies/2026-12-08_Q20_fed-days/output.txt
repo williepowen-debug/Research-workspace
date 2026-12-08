@@ -1,0 +1,25 @@
+meetings in sample: 182 (2004-01-28 to 2026-10-28)
+
+Q20.1 SIZE [all, n=182]
+   close-to-close: median ratio 1.21, beats neighbours 100/182 (55%, p 0.208), median |move| 0.67% vs neighbours 0.66% -> ORDINARY
+   open-to-close: median ratio 1.15, beats neighbours 104/182 (57%, p 0.064), median |move| 0.57% vs neighbours 0.55% -> ORDINARY
+Q20.1 SIZE [2004-2012, n=72]
+   close-to-close: median ratio 1.21, beats neighbours 41/72 (57%, p 0.289), median |move| 0.72% vs neighbours 0.65% -> ORDINARY
+   open-to-close: median ratio 1.12, beats neighbours 43/72 (60%, p 0.125), median |move| 0.68% vs neighbours 0.58% -> ORDINARY
+Q20.1 SIZE [2013-2019, n=56]
+   close-to-close: median ratio 1.03, beats neighbours 28/56 (50%, p 1.000), median |move| 0.48% vs neighbours 0.51% -> ORDINARY
+   open-to-close: median ratio 1.10, beats neighbours 29/56 (52%, p 0.894), median |move| 0.36% vs neighbours 0.37% -> ORDINARY
+Q20.1 SIZE [2020-2026, n=54]
+   close-to-close: median ratio 1.28, beats neighbours 31/54 (57%, p 0.341), median |move| 1.11% vs neighbours 0.88% -> ORDINARY
+   open-to-close: median ratio 1.24, beats neighbours 32/54 (59%, p 0.220), median |move| 0.75% vs neighbours 0.67% -> ORDINARY
+Q20.1 SIZE [last 16, n=16]
+   close-to-close: median ratio 0.51, beats neighbours 4/16 (25%, p 0.077), median |move| 0.43% vs neighbours 0.91% -> SMALLER
+   open-to-close: median ratio 0.65, beats neighbours 7/16 (44%, p 0.804), median |move| 0.40% vs neighbours 0.61% -> ORDINARY
+
+Q20.2 NEXT DAY: reversal 90/182 (49%) vs all consecutive days 50% (gap -0.7 pts, binomial p 0.88) -> NO DIFFERENCE
+   descriptive: decision days moving 1%+ (n=66): reversal 50%; up days 44 reversed 52%, down days 22 reversed 45%
+   descriptive: next-day median move after decision days -0.01%, up 49% (all days up 55%)
+
+Q20.3 LATE MOVE (hourly, 2024-01-11 to 2026-12-07, meetings n=23): decision-day 13:30-16:00 median |move| 0.43% vs other days 0.22% (ratio 1.96); bigger than other-day median 16/23
+   next morning (open to 11:30) moved against the late move 9/23 -> TOO FEW TO SAY (fixed in advance)
+   per meeting: 2024-01-31 -0.81%, 2024-03-20 +1.22%, 2024-05-01 -0.10%, 2024-06-12 -0.16%, 2024-07-31 +0.32%, 2024-09-18 -0.59%, 2024-11-07 +0.24%, 2024-12-18 -3.53%, 2025-01-29 +0.16%, 2025-03-19 +0.74%, 2025-05-07 +0.27%, 2025-06-18 -0.13%, 2025-07-30 -0.17%, 2025-09-17 +0.27%, 2025-10-29 +0.20%, 2025-12-10 +0.75%, 2026-01-28 -0.04%, 2026-03-18 -0.74%, 2026-04-29 +0.43%, 2026-06-17 -1.41%, 2026-07-29 -1.06%, 2026-09-16 -0.70%, 2026-10-28 +0.55%
