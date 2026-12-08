@@ -17,3 +17,4 @@ receipt_date	correction_id	action	note
 2026-12-03T15:44Z	COR-20261202-03	NO-OP	scope=CYPHER logged neither corrected line (031 item 13 BRENT SPR claim, 028 NGF27 figure), board_log 2026-12-03 row for SIG-W-20261202-033; 
 2026-12-03T15:44Z	COR-20261202-04	NO-OP	scope=CYPHER logged neither corrected line (031 item 13 BRENT SPR claim, 028 NGF27 figure), board_log 2026-12-03 row for SIG-W-20261202-033; 
 2026-12-06T02:54Z	COR-20261203-02	NO-OP	scope=CYPHER holds no KRE level or safety-net clause, the corrected crossing (low 66.01, -3.56 pct) is logged as context only in board_log; 
+2026-12-08T14:21Z	COR-20261205-08	NO-OP	scope=CYPHER cited no Citizens Property Insurance board date (grep of AGENTS/CYPHER 2026-12-08 finds none) and the correction is CORAL and SHADE scope; receipted at the 12/08 due-row wake
