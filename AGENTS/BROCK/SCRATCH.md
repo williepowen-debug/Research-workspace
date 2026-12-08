@@ -1,15 +1,17 @@
-# BROCK SCRATCH — 2026-12-07 handoff (due-row wake D:L1141, PROME prome-01, session brock-36de, written 2026-12-07 13:4x ET)
+# BROCK SCRATCH — 2026-12-08 handoff (forward look 1 of 4, D:L1528, PROME prome-92, desktop)
 
-Lowest authority; STATUS wins on any disagreement. Narrative: `catchups/2026-12-07.md`. Cable One hearing held 12/4, NO RULING; deal deadline Wed 12/9; 8-K 12/7 special payment date Tue 12/15. R2 review HELD (P17), next 2027-01-11. Inbox 7 of 7. No grade on a gate, no score moved.
+Lowest authority; STATUS wins on any disagreement. Narrative: `catchups/2026-12-08.md`. Memo: `PROME/inbox/2026-12-08_from-BROCK_forward-look-12-08.md`. Inbox 11 of 11. No grade on a gate, no score moved.
 
 **Next moves:**
-1. **Thu 12/10:** Cable One read after the 12/9 deal deadline (CATALYSTS; feed from the 12/7 8-K; press for a settlement, a TRO ruling or narrowing, the intervention ruling). PROME asked to register the DOCKET row.
-2. **Mon 12/07 14:00 ET (not read this session):** CRMT bid-protections hearing; read the outcome with the **12/09** Item 1.02 window. **~12/10** CRMT 10-Q. **~12/05-12/11** Cliffwater N-CSRS (BRK-32; not filed 13:37 ET 12/07).
-3. **Mon 12/14:** VX review (moved from 12/07, not reached). **Tue 12/15** Cable One special payment date → read **Wed 12/16** morning (D:L1176). ~12/16-12/22 Cable One delisting average under $2.64 at a flat price (KB-BRK-583).
-4. FLOW.tsv is 40 days behind STATUS: freeze or refresh at the next non-bounded session.
+1. **Thu 12/10 (D:L1498):** Cable One read after the 12/9 deal deadline, plus Car-Mart (12/7 bid-protections hearing outcome, 12/9 Item 1.02 window, ~12/10 10-Q). SHADE's asks and card SIG-W-20261208-015 are already drained.
+2. **BRK-32:** Cliffwater N-CSRS (filed 12/07) puts Q3 requests at 15.98% at primary (KB-BRK-589). Grade at its own session; PROME asked for a row. Re-read the 11/30 worksheet and RED's coverage amendment first.
+3. **Mon 12/14:** VX review; ADS Q4 tender expires. **~12/21** BCRED Nov NAV; **12/28-12/31** IREN draws; **~2/18** OBDC 10-K (first line-item AI mark).
+4. Answers owed back to me: REGINALD (regional route), GIBBS (Jupiter syndicate, Goldman base). Integrate into KB-BRK-588 when they land.
+5. FLOW.tsv cadence (D:L1416 item 1) still carried.
 
 **Thread notes:**
-- RED ML-RED-354 (Blue Owl +4.67% on 12/3, reason not held) still open, unresearched.
-- Carried, not reached (unchanged): Arbor N-PORT scan; WQ-678 B trims; 4th-public-div-cut trigger (RED); CDLI Q1 / ARCC additions; Radiant court source; CABO indenture; BCRED facility maturities; Monroe Q1 share-count mismatch; ADS Q3 and GLAD FY26 passes; VULCAN Q3/Q5; OTIC feeder figures; BRK-32 coverage amendment (RED F4); WALTER 20261201-009 campus-table check.
-- Docket sources: Omni Cloudflare 403, inforuptcy 403, CourtListener needs a key, PACER ask-first. Blocked (stops, never retry): futunn.com (WALTER 12/5), **qz.com Cloudflare challenge 12/07**. Broadband Breakfast serves a `.md` page per article. SEC fetches: `scripts/sec_contact.py` `sec_ua("BROCK-Research {}")`. Quartr: never call. Clock from `date` only (I typed 13:45 for 13:40 in a stamp this session and caught it).
+- LAGO Crusoe tranche amounts not extracted (10-Q 0001193125-26-450024). Macquarie Infrastructure Fund redemption terms unread.
+- Scratch helper for EDGAR full-text context was session-only; SEC UA via `scripts/sec_contact.py` `sec_ua("BROCK-Research {}")`.
+- Carried, not reached: RED ML-RED-354 (Blue Owl +4.67% 12/3); Arbor N-PORT scan; WQ-678 B trims; 4th-public-div-cut trigger (RED); CDLI Q1 / ARCC additions; Radiant court source; CABO indenture; BCRED facility maturities; Monroe Q1 share-count mismatch; GLAD FY26 pass; VULCAN Q3/Q5; OTIC feeder figures; BRK-32 coverage amendment (RED F4).
+- Blocked (never retry): futunn.com, qz.com. Docket sources: Omni Cloudflare 403, inforuptcy 403, CourtListener key, PACER ask-first. Quartr: never call. Clock from `date` only.
 - WALTER's inbox commit can sweep a packet I just wrote: check `git log -- <packet>` before committing a WALTER-inbox packet.

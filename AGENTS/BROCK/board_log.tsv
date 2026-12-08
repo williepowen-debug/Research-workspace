@@ -590,3 +590,11 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-07T13:42:28-05:00	SIG-W-20261207-006	acted	INBOX_WALTER	CoreWeave 3.0B equity, DDTL 4.5 not entered: KB-BRK-584 private-credit read (equity cushion under existing DDTL holders OBDC OTF OCIC PSBD GECC); no mark before Q4 10-Ks
 2026-12-07T13:42:28-05:00	SIG-W-20261207-008	acted	INBOX_WALTER	ACTION checked: no BROCK CATALYSTS row held 12/11 for the James conference, nothing to move; OTTO owns First Brands; no Tuesday 12/8 session warranted; logged KB-BRK-585
 2026-12-07T13:42:28-05:00	SIG-W-20261207-009	noted	INBOX_WALTER	Rows 1-3 (OpenAI placement carve-out, Core Scientific 925M draw, AI junk bonds) -> KB-BRK-584; row 9 Fidelity PCF full fill, MSDL low, KBRA, FINRA -> KB-BRK-585
+2026-12-08T15:37:20-05:00	SIG-W-20261207-013	acted	INBOX_WALTER	Definitive SpaceX GPU lease to an Apollo-managed lessor (up to $51.3B, ~8.28%): into the forward-look map; KB-BRK-586 (with the primary finding that BDC-held xAI debt was repaid in March)
+2026-12-08T15:37:20-05:00	SIG-W-20261207-016	noted	INBOX_WALTER	Cyber items; Principal outage already logged KB-BRK-579; no BROCK vector moves
+2026-12-08T15:37:20-05:00	SIG-W-20261207-018	acted	INBOX_WALTER	#2 Oracle Jupiter loan slices shopped -> searched, KB-BRK-588 (HSBC ~$300M mid-80s, Bloomberg 11/16 via relays; Stack/Blue Owl developer); #3 CoreWeave loan S+300 at 98.75 claim noted; #12 PE maturity wall -> KB-BRK-592
+2026-12-08T15:37:20-05:00	SIG-W-20261208-002	noted	INBOX_WALTER	Brighthouse-Aquarian termination: SHADE owns; fund-side read none -> KB-BRK-592
+2026-12-08T15:37:20-05:00	SIG-W-20261208-009	noted	INBOX_WALTER	#2 retirement funds into PE (title), #3 LSEG-Octus -> KB-BRK-592
+2026-12-08T15:37:20-05:00	SIG-W-20261208-010	noted	INBOX_WALTER	Brighthouse follow-up: financing not regulator refusal; no fund-side second case -> KB-BRK-592
+2026-12-08T15:37:20-05:00	SIG-W-20261208-014	acted	INBOX_WALTER	#1 Cliffwater cap claim -> read the N-CSRS filed 12/7 at primary: Q3 15.98% requested, 5% paid, KB-BRK-589; #7 WAL agent on Chicago Atlantic BDC revolver -> KB-BRK-592
+2026-12-08T15:37:20-05:00	SIG-W-20261208-015	acted	INBOX_WALTER	#3 FT 'Investment-grade inflation' (summary only) -> KB-BRK-592 and the forward-look memo (rated lease notes, SpaceX KBRA A- prelim); rows 1-2 VULCAN's
