@@ -1,33 +1,54 @@
 # CORAL — SCRATCH (ephemeral session handoff)
 
-**Session:** 2026-12-05 (Sat) 23:40 → ~23:5x ET (start and stamp from `date`) — **coral-e705**, PROME session 6b63fab7 (context e7058fbf, laptop) ruling-encode wave, brief `PROME/reports/2026-12-05_rulings-encode/BRIEF.md`. Opus 5.5 in Claude Code, launched from `PROME/`. Boot: root CLAUDE.md (4 pages), AGENTS.md (1), USER.md (3), CORAL CLAUDE.md (6) via `boot_read.py` to eof; COMPLETION_SPEC and BRIEF read; STATUS, SCRATCH whole; CALENDAR, LESSONS (headings), CHANGELOG, NEXUS_BRIEF, STATUS_DETAIL sectionally; THESIS (state line only), MEMORY, COVERAGE not re-read (no thesis-level change beyond the ruled letter); boot.py not run (no prices needed). corrections rc 1 → COR-20261205-08 NO-OP. No pull, no push (brief).
-**Previous:** 2026-12-05 21:54, coral-2026-12-05 (Saturday catch-up).
+**Session:** 2026-12-08 (Tue), boot 12:2x ET, sweep 15:04 → ~15:1x ET (stamps from `date`). **coral-1208**, Opus 5.5 in Claude Code, launched from `AGENTS/CORAL/`. Boot: root CLAUDE.md and charter (WQ-822 A already-loaded), AGENTS.md, USER.md, STATUS, SCRATCH, THESIS, LESSONS, CALENDAR, MEMORY read; corrections rc 1 → COR-20261208-11 NO-OP. Will 15:04 ET: "make sure CORAL is caught up to speed on the latest data and news ... do a sweep".
+**Previous:** 2026-12-05 23:40, coral-e705 (ruling encode).
 
-## CHANGES SINCE 22:01 ET (what the world did)
+## CHANGES SINCE 12/05 23:5x ET (what the world did)
 
-- Will RULED WQ-834 A at 23:29 ET: CORAL's MSI-01 same-data-date build rule approved as proposed.
-- DEWEY: Broward official-records search challenged this machine (a stop); Miami-Dade Clerk host answered, its search untested.
+- Citizens posted its 12/09 board papers: no 2027 rate item, next board 3/31/2027.
+- FEMA added household aid (IH) for Seminole and Volusia under DR-4957 (OpenFEMA refresh 12/07). Lake still none.
+- Amendment 3 certified 11/17 as reported (MARCO 12/08, B3). The Governor dropped the special session (12/03).
+- OIR 12/07: ten private rate decreases covering ~177,100 policyholders (Safe Harbor, Manatee, Kin lead).
+- PROME prome-92: SEC calls open (WQ-860 B); eight new stop sites, two of them insurance trade press.
 
 ## WHAT I DID
 
-1. Encoded WQ-834 A at STATUS OQ §A3 (d) build rule verbatim from the 12/02 proposal, (e) metro IDs + daily series from STATUS_DETAIL § V1. Nothing re-graded. CHANGELOG entry 2026-12-05.
-2. Inbox 3 of 3 (PROME ruling, DEWEY door check, WALTER 008) → board_log, processed. KB ML-CORAL-232. DATA_SOURCES: Broward stop line.
-3. STATUS: six rows shortened, originals verbatim → STATUS_DETAIL § AV0 (74% → 78% → 74.8% of budget). NEXUS_BRIEF: VIEW and NEXUS row corrected from four of five to two of five MSI metros (stale since #17 on 12/02).
+1. Boot: drained 11 WALTER cards (board_log, KB ML-CORAL-233), COR-20261208-11 NO-OP, DATA_SOURCES stop row. Commits 591ec8ebd1 and 6b4c2c0546.
+2. Sweep (Will's word): ran 15 web searches; read primary sources (Citizens papers, OpenFEMA, NWPS); pulled live bank prices via boot.py. Wrote KB ML-CORAL-234 and STATUS_DETAIL § AW (evidence, AW0 rotation).
+3. STATUS: header; rows for Citizens, flooding, state fiscal, reinsurance, NFIP, FL banks, owed rows D and AC; bottom line. Read cap 75% → **72%** of budget (rotation tier cleared; < 70% not yet).
+4. Updated NEXUS_BRIEF (12/08 block), CALENDAR (12/09 row re-read, 3/31/2027 board added, 11/17 ✅), COVERAGE (Amendment 3 lines), FLOOD_EVENTS (IH cell).
+5. Legacy inbox 3 of 3 → `inbox/processed/` (HOMER Toll, MARCO cert date, MARCO certified). No reply owed: MARCO asked only if I hold a different certified figure, and I don't.
+6. Forecasts:
+   - Citizens decrease by 12/31: unscored, 65% → ~20%.
+   - Seminole/Volusia household aid by 12/31: ~45%, resolved YES 12/07.
+7. TERRY: NO CARD. Nothing tradeable; no re-size point reached.
+8. DOCKET L1244 (flood follow-up): its household-aid item was worked today (IH Seminole, Volusia ✅; Lake none). Re-size 1 not run. L1404 was not worked.
 
-## NEXT SESSION / OWED (12/10 wake: D:L1404, D:L1244, D:L1243; Will's 11/17 hold stands)
+## NEXT SESSION / OWED
 
-- **12/09:** Citizens board — posted materials for the 2027 rate recommendation.
+- **12/09:** read the Citizens President's report and any press for a rate word; find out what consent item C was.
 - **12/09–12/16:** FLOOD RE-SIZE 1 → ledger row, TERRY note, one figure with AEOLUS.
-- **12/10:** MSI #18 graded under the letter incl. §A3 (record which build; first build of the data date governs); seller-gauge split; association-lender session (Broward half needs a source other than the clerk's search; Miami-Dade first search-page load is the test).
-- STATUS 74.8% of budget: rotate ~1,600 B more to reach < 70% (rule 5).
-- Carried: IH for Seminole/Volusia/Lake (to 12/22); OIR 2026-109 (OCR); FDIC P&A United Fidelity; Pembroke Lakes; ATTOM refresh.
+- **12/10:**
+  - MSI #18 (§A3 build rule);
+  - seller-gauge split;
+  - association-lender session (Broward is a stop; Miami-Dade search page untested).
+- **12/11:** NFIP/funding lapse check.
+- **Carried:**
+  - Lake IH (to 12/22);
+  - OIR 2026-109;
+  - FDIC P&A for United Fidelity;
+  - Pembroke Lakes;
+  - ATTOM refresh;
+  - Census V2026 state totals (scheduled Dec);
+  - Governor's FY27-28 budget (not out 12/08).
+- **STATUS rotation:** at 72% of budget; rotate ~800 B more to reach < 70%.
 
 ## OPEN THREADS
 
-- §A3 does not say which stamp names a build when the tile and bundle stamps differ (#17: tile 101141Z, bundles 101505Z); practice records the bundle stamp. Returned to PROME, nothing encoded.
-- Valley NCO rising three quarters (28.1 bp Q3): REGINALD's to read.
-- Why NWS dropped Sanford's apartment rows: UNKNOWN.
+- §A3 stamp question (tile vs bundle stamp) returned to PROME, unencoded.
+- What was Citizens consent item C (absent from the agenda and the documents)? UNKNOWN.
+- Valley's net charge-offs (REGINALD's to read); why NWS dropped Sanford's apartment rows: UNKNOWN.
 
 ## MAIL STATE
 
-`inbox/` top-level: empty · `inbox/WALTER/`: empty (census 0 · 0 at 23:44 ET) · outbound: PROME memo only.
+`inbox/` top-level: empty after this session's moves · `inbox/WALTER/`: empty at 15:04 ET · outbound: none.

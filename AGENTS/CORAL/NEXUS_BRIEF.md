@@ -3,9 +3,19 @@
 **Status:** 🟠 ELEVATED — thesis split holds: **household/condo stress confirmed; bank-loss transmission NOT confirmed.** Bank rail **NOT met, NOT armed** (Q3 frame FINAL 11/06, REGINALD: NO TRANSMISSION; SBCF, SSB, AMTB HOLDS; BKU MIXED). Supply-side MSI leg **🟠 since 9/13**; reading #17 (12/01) **2-of-5**, Cape Coral 5.67, re-fire fails (narrowest of 17 readings). Falsify grade 11/15 run 11/16: 1.5 of 6, 🟠 holds. **GSE financing leg: "not yet" — CORAL-02 FALSE (11/17).** Next: MSI #18 by 12/10; FL Realtors Nov 12/16.
 **Domain:** Whole-Florida stress surface — condo/SF/CRE real estate, insurance, FL banks, migration/tourism, state fiscal/property-tax, labor/construction, coastal/climate
 **Thesis version:** Coral Bleaching v1.1 — rails `thesis/THESIS.md`; changelog `thesis/CHANGELOG.md` (9/28 entry)
-**As of:** 2026-12-05 late (coral-e705 ruling encode; CHANGED: VIEW and CROSS-DOMAIN NEXUS row corrected from four of five to two of five MSI metros above 6.00 at #17; MSI letter gained the WQ-834 A build rule, no level moved) · prior 2026-12-05 (Sat night, coral-2026-12-05, PROME Saturday catch-up; CHANGED: 12/05 block added (crests all in, first FEMA inspections, Citizens board 12/09, one-basis bank loss rates); WATCH rows re-dated; 11/17–11/19 blocks rotated) | STATUS commit: see `git log -1 -- AGENTS/CORAL/STATUS.md` (prior: 1733e792e1)
+**As of:** 2026-12-08 15:1x ET (coral-1208 sweep; CHANGED: 12/08 block added — Citizens papers carry no rate item, Seminole and Volusia household aid, Amendment 3 certified as reported; forward watch rows updated) · prior 2026-12-05 late (coral-e705 ruling encode; CHANGED: VIEW and CROSS-DOMAIN NEXUS row corrected from four of five to two of five MSI metros above 6.00 at #17; MSI letter gained the WQ-834 A build rule, no level moved) · prior 2026-12-05 (Sat night, coral-2026-12-05, PROME Saturday catch-up; CHANGED: 12/05 block added (crests all in, first FEMA inspections, Citizens board 12/09, one-basis bank loss rates); WATCH rows re-dated; 11/17–11/19 blocks rotated) | STATUS commit: see `git log -1 -- AGENTS/CORAL/STATUS.md` (prior: 1733e792e1)
 
 ⚠️ Prior dated blocks (9/13, 8/23) are superseded by the one below; verbatim in git history at `cd8da96a9`. **One 9/13 instruction is RETRACTED: "Parcl listings render a literal 0 with no backing field" — the counts ARE in `__NEXT_DATA__ seo.totalCount/nCutting`; the visible `0` is still a placeholder, but do not repeat "no field exists".**
+
+## 2026-12-08 — CITIZENS PAPERS: NO RATE ITEM · HOUSEHOLD AID FOR SEMINOLE AND VOLUSIA · AMENDMENT 3 CERTIFIED AS REPORTED (no colour moves; evidence `STATUS_DETAIL.md` § AW; supersedes rows 2, 3 and 5 of the 12/05 block)
+
+| # | Fact (dated, sourced) | So what |
+|---|---|---|
+| 1 | **Citizens 12/09 board papers (citizensfla.com/-/20261209-bog, PRIMARY, read 12/08): no 2027 rate item, no actuarial committee; consent item C absent, President's report a placeholder; interim CEO approval on agenda; next board 3/31/2027.** 9/30 PIF 254,836 vs 769,315 a year earlier (9M2026 commentary) | CORAL's unscored decrease-by-12/31 forecast cut 65% → ~20%. CARL: the 2027 Citizens premium answer moves to spring at the earliest |
+| 2 | **Household aid (IH) declared for Seminole and Volusia, DR-4957 (OpenFEMA refresh 12:08Z 12/07)**; Lake none; apply by 1/25/2027 (WFTV). Resolves CORAL's ~45% forecast YES | CARL, HOMER: household cash can now reach the river-reach counties |
+| 3 | **Amendment 3 certified 11/17, ~62.0%, as reported (MARCO 12/08, B3)**; Governor dropped the special session (12/03, press); county cut figures in press (Broward ~$195M, Miami-Dade ~$386M, Orange to $275M) | CARL, REGINALD (municipal): law waits for 3/2/2027 |
+| 4 | **OIR 12/07: ten private rate decreases, ~177,100 policyholders** (Safe Harbor −11.6%, Manatee −10.1%, Kin −10%; ~82% of them under −5%); 1/1 reinsurance forecast −10% to −20% (trade press) | Personal-lines easing continues; not Citizens |
+| 5 | **NFIP and federal funding end 12/11; no extension found 12/08** | REGINALD, HOMER: closings needing NFIP stall on a lapse |
 
 ## 2026-12-05 — CRESTS ALL IN, NO BUILDING LINE · FIRST INSPECTIONS · CITIZENS BOARD 12/09 · BANK LOSSES ON ONE BASIS (no colour moves; evidence `STATUS_DETAIL.md` § AU)
 
@@ -103,7 +113,7 @@
 
 ## NEXT DECISION POINT
 
-- **What:** whether federal household aid reaches Seminole, Volusia or Lake; IHP dollars as inspections return (14,721 registered, $391,971 paid, 335 inspected at 12/06Z); Citizens' 2027 rate recommendation (12/09); the first insured-loss load (NFIP reload after 11/16); then the FL Realtors November financing ratio (12/16) and BKU at the 12/31 Call Report.
+- **What:** whether federal household aid reaches Lake (Seminole, Volusia added 12/07); IHP dollars as inspections return (14,721 registered, $391,971 paid, 335 inspected at 12/06Z); Citizens' 2027 rate recommendation (not on the 12/09 papers; next board 3/31/2027); the first insured-loss load (NFIP reload after 11/16); then the FL Realtors November financing ratio (12/16) and BKU at the 12/31 Call Report.
 - **When:** 12/09 (Citizens) → 12/09–12/16 (re-size 1) → 12/16 → 12/22 (declaration watch) → late Jan (Q4 bank prints).
 - **What would change my view:** a named flood-hit association with an assessment or a past-due in USCB's or Avidia's association books ⇒ the condo-to-bank wire is observable; ≥2 FL-exposed banks with synchronized deterioration ⇒ bank rail MET.
 
@@ -115,8 +125,8 @@
 | ≈12/11 | Cocoa back to the 17.2 homes line (17.57 at 12/05) | Re-size 1 reads the gauges |
 | by 12/09 | REGINALD + DEWEY answers for the lender session | 25%+ of sampled association loans at listed lenders refutes "bank link not there" (session reading guide) |
 | by 12/10 | MSI-01 reading #18 | All five > 6.00 starts a re-fire clock; 2-of-5 at #17 (Cape Coral 5.67) |
-| to 12/22 | DR-4956/4957 amendment watch | Household aid for Seminole, Volusia or Lake |
-| Wed 12/09 | Citizens board (PRIMARY date) | 2027 rate recommendation above zero |
+| to 12/22 | DR-4956/4957 amendment watch | Household aid for Lake (Seminole, Volusia ✅ 12/07) |
+| Wed 12/09 → Wed 3/31/2027 | Citizens board (12/09 papers: no rate item) | 2027 rate recommendation above zero |
 | Dec 11 | NFIP authorization | Lapse = FEMA stops writing |
 | Wed 12/16 | FL Realtors November | Condo financed per 100 SF financed ≤22.2 (reading guide, rate-confounded) |
 | Dec 31 | SIRS deadline · BKU Call Report | $21.3M CRE 60-89 rolling to 90+ or non-accrual |
