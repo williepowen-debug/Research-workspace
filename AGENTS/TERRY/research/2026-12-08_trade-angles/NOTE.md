@@ -36,3 +36,13 @@
 ## Most important
 
 **A**, because it is the only angle where an owner's number differs from the price by more than the noise, and because it expires with the 12/09 decision. Its gates are venue access and resolution wording (ORACLE), not construction. B, C, D, E and F: the option prices already carry the owners' odds or more. B, D and F each has a named test this week that could change that.
+
+## Addendum 16:02 ET: Will's word, a correction, and the A card
+
+- **Will, 12/08 15:58 ET in PROME's chat, verbatim:** "ok approved go ahead". PROME reads it as card-building for A, B and D (`inbox/processed/2026-12-08_from-PROME_will-ruling-row-868-build-A-B-D.md`). It approves no order. He said it before seeing these verdicts.
+- **Correction to angle A above (my error; the figures came from HENRY's relay, not ORACLE's own row):**
+  - Kalshi's January Hike 25 was 54 at ORACLE's 10:15 ET read (KB-ORC-208) and 0.55/0.56 at 15:58 ET (ORACLE handoff), not 56. NO costs 45¢ on Kalshi and 46.4¢ as a Polymarket basket (48¢ as a plain NO), not "44¢ to 46.5¢".
+  - HENRY's own kill names a 2027 dot above **4.125**, not 4.375 (4.375 came from PROME's table; the owner packet governs).
+  - Neither change moves the verdict.
+- **A: card built.** `setups/FED_jan27-no-hike_prediction-NO_2026-12-08.md`, IDEA-FED-NOJANHIKE-DEC08, CONDITIONAL, NOT-FIRED, NOT approved; CAL-0019 0.60. New on the card: fed funds futures (ZQG27, Yahoo last trade) imply about 68% for one more 25 bp step, MORE hawkish than the venues, a third read against HENRY.
+- **B and D: no card yet.** Each is revisited at its test: B after VULCAN's final memo and Broadcom (12/09 after the close); D after the 12/08 credit cell (published 12/09). Each gets a card only if the price then sits below the owner's odds; otherwise "NO CARD, and why".
