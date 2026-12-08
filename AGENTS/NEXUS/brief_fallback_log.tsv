@@ -34,3 +34,4 @@ date	agent	cause	note
 2026-12-08T10:25-05:00	FLEET	digest	L554 12/08: all 31 briefs via three Opus readers (10/12/9); pin rc 1 (PIN-UNRESOLVED 4, STALE-PIN 5, UNPINNED 2). Briefs behind own STATUS: LIQUID, RED (raw read, rows below), VULCAN, OTTO, FALCON, HAWK, BRENT waiting rows (not read raw).
 2026-12-08T10:25-05:00	LIQUID	stale	trigger (a): brief (12/05) lacks the 12/04 ICE cell (HY 355, BB 210) and 069/079 grades that STATUS carries (12/07 13:39); STATUS section 1 read.
 2026-12-08T10:25-05:00	RED	stale	trigger (a): brief vS78 (12/05) lacks S79's 12/08 result that the +10 bp BB-led broadening test was NOT MET; STATUS lines 2-3 read.
+2026-12-08T11:45-05:00	FLEET	digest	Brief-less desk read 12/08 (Will): CREED, OZK, HANS, KREW, QUBE, TERRY, FERT, CRUISE raw STATUS via three Opus readers (3/3/2); not fallbacks (no brief exists); record research/2026-12-08_unfamiliar-desks/RECORD.md
