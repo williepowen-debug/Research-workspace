@@ -284,3 +284,14 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-05T23:44:23-05:00	SIG-W-20261205-008	info-only	INBOX_WALTER	Citizens board Wed 12/09 correction of 007 row 3; CORAL found it and already carries 12/09 (STATUS, CALENDAR, NEXUS_BRIEF); COR-20261205-08 NO-OP
 2026-12-05T23:44:23-05:00	2026-12-05_from-PROME_RULING-wq834-A	acted	INBOX	WQ-834 A verified at WILL_QUEUE row 834; MSI-01 same-data-date build rule encoded STATUS OQ A3 (d)(e); CHANGELOG; nothing re-graded
 2026-12-05T23:44:23-05:00	2026-12-05_from-DEWEY_county-door-check-result	acted	INBOX	Broward officialrecords challenge = stop; Miami-Dade host 200, search untested -> CALENDAR 12/10 row, DATA_SOURCES, KB ML-CORAL-232
+2026-12-08T12:23:52-05:00	SIG-W-20261206-002	noted	INBOX_WALTER	DEWEY Arbor, Plaza, county doors; Broward stop already encoded ML-CORAL-232 and CALENDAR 12/10; Miami-Dade records app untested
+2026-12-08T12:23:52-05:00	SIG-W-20261206-003	info-only	INBOX_WALTER	row 10 La Nina dry-out title and row 12 flood re-read (Cocoa 17.51 above 17.2) -> KB ML-CORAL-233
+2026-12-08T12:23:52-05:00	SIG-W-20261207-002	info-only	INBOX_WALTER	row 16 El Nino winter storms title, row 17 Cocoa 17.45 above line -> KB ML-CORAL-233
+2026-12-08T12:23:52-05:00	SIG-W-20261207-009	noted	INBOX_WALTER	row 10: 177,000 FL insurance customers cuts up to 11.6% (title), carrier not found by search 12/08, not known Citizens -> KB ML-CORAL-233
+2026-12-08T12:23:52-05:00	SIG-W-20261207-011	info-only	INBOX_WALTER	flood re-read Cocoa 17.44 falling, Sanford 9.02, Astor 4.15 under lines; no fire
+2026-12-08T12:23:52-05:00	SIG-W-20261207-014	info-only	INBOX_WALTER	rows 6-7 Cocoa 17.41, no new FL flood order found; KRE close for REGINALD
+2026-12-08T12:23:52-05:00	SIG-W-20261207-018	noted	INBOX_WALTER	row 1 FL SBA pension sold about 3.4B stocks (AI concentration), row 15 top-3 wettest forecast opinion -> KB ML-CORAL-233
+2026-12-08T12:23:52-05:00	SIG-W-20261208-004	noted	INBOX_WALTER	row 8 Osceola layoffs after Amendment 3 (title); WINK rate title already ML-CORAL-230 -> KB ML-CORAL-233
+2026-12-08T12:23:52-05:00	SIG-W-20261208-009	info-only	INBOX_WALTER	row 11 Cocoa 17.35 above line at 15:15Z 12/8
+2026-12-08T12:23:52-05:00	SIG-W-20261208-011	noted	INBOX_WALTER	Toll names Florida stronger (call summary); HOMER packet 12/08 frames it as weak evidence on FL whole, fair on top tier -> KB ML-CORAL-233
+2026-12-08T12:23:52-05:00	SIG-W-20261208-014	noted	INBOX_WALTER	row 6 Governor's office circulating Amendment 3 implementing drafts (snippet) -> KB ML-CORAL-233; feeds 3/2/2027 session row
