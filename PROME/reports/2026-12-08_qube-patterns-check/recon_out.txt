@@ -1,0 +1,12 @@
+sessions 43 2026-10-07 2026-12-07
+daily bars, ALL sessions, log sums: overnight -2.9%  session -13.6%  total -16.5%  (simple total -15.2%)
+simple sums: overnight -2.3%  session -13.0%
+2026-11-25 overnight -3.29% session 2.73%
+2026-11-27 overnight 1.86% session 0.82%
+2026-11-30 overnight 0.74% session 0.36%
+dividends in window: {}
+first 30 min variance share 18%, chance that the day high (or low) falls there 28%
+to 11:30 variance share 67%, chance that the day high (or low) falls there 61%
+simulated: high in first 30 min 28%, low 28%, either 56%; high before 11:30 58%
+chance of 30+ of 41 days with either extreme early: 0.020; of 18+ of 41 lows early: 0.024
+gap fills: 4 or fewer of 16 at 51%: 0.032; at 37%: 0.235 | 6 or fewer of 22 at 54%: 0.010; at 39%: 0.183
