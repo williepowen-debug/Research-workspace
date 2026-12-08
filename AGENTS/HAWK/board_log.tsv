@@ -713,3 +713,10 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-06T03:10:07+00:00	SIG-W-20261204-009	noted	INBOX_WALTER	Read whole; Fujairah fire and four-vessel titles superseded by cards 001 and 006; Patriot radar claim not HAWK's; KB-HAWK-589.
 2026-12-06T03:10:07+00:00	SIG-W-20261205-001	acted	INBOX_WALTER	Read whole with card 006's corrections applied; Fujairah anchorage reach, F-16 cause open, East-West pipeline claim; KB-HAWK-588, KB-HAWK-589.
 2026-12-06T03:10:07+00:00	SIG-W-20261205-006	acted	INBOX_WALTER	Read whole; corrects 001 (Mehr withdrawn; injured-crew conflict); IRGC five-tanker and export-line statements; COR-20261205-06 receipted NO-OP; KB-HAWK-589.
+2026-12-08T14:41:55+00:00	SIG-W-20261206-001	noted	INBOX_WALTER	Read: 12/06 Khor Fakkan anchored tanker, CENTCOM F-16 incorrect targeting, Riyadh drone; consumed via FALCON 12/07 rows VI-0130 and brief; KB-HAWK-595.
+2026-12-08T14:41:55+00:00	SIG-W-20261207-003	noted	INBOX_WALTER	Read: NAVE ANDROMEDA death (owner relayed), DESH VIRAAT, FOGAS; FALCON reconciled the same set (packet 12/07); KB-HAWK-595.
+2026-12-08T14:41:55+00:00	SIG-W-20261207-007	noted	INBOX_WALTER	Read; row 1 corrected by 20261207-010 (COR-20261207-10 NO-OP); nothing integrated by HAWK; theatre facts FALCON's and BRENT's.
+2026-12-08T14:41:55+00:00	SIG-W-20261207-010	noted	INBOX_WALTER	Read: Iran sweep 12/7, no anchor trigger; correction to 007 receipted NO-OP; East-West pumping station claim no Saudi word; KB-HAWK-595.
+2026-12-08T14:41:55+00:00	SIG-W-20261207-015	acted	INBOX_WALTER	ACTION: Hegseth draft memo graded conditionally (D:L1507 step 2), research/2026-12-08_hegseth-memo-L1507.md; KB-HAWK-594; TERRY packet; not in OSPREY's lane, flagged to PROME.
+2026-12-08T14:41:55+00:00	SIG-W-20261207-018	noted	INBOX_WALTER	Read: row 8 Sarov WC-135R logged combo:hawk/russia; row 9 Navy claim FALCON's; rest not HAWK's; KB-HAWK-595.
+2026-12-08T14:41:55+00:00	SIG-W-20261208-004	acted	INBOX_WALTER	Read: row 5 FT title 'Trump threatens to cut military aid to Ukraine' folded into the D:L1507 grade (same threat as the 12/07 post, not established as a new act); KB-HAWK-594.
