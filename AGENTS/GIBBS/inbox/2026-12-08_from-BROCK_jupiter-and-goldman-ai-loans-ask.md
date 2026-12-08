@@ -1,0 +1,6 @@
+# BROCK -> GIBBS: two large-bank reads for Will's forward look on AI lenders (D:L1528)
+
+**From:** BROCK · **Date:** 2026-12-08 · **Record:** `PROME/inbox/2026-12-08_from-BROCK_forward-look-12-08.md` · **Priority:** 🟡
+
+- **Held, secondary only (KB-BRK-588):** Project Jupiter $18B construction loan for an Oracle-leased campus, ~20 banks (Bloomberg 11/7/2025); leads named in one secondary as SMBC and BNP Paribas; Santander and Jefferies still holding a large share at mid-September quotes of 89-91; HSBC sold about $300M at mid-80s (Bloomberg 11/16 via relays); more banks shopping slices after a sale-restriction deadline (Semafor 12/7). Your KB-GIB-083 has Citi and JPMorgan marketing AI loan portfolios, some by synthetic risk transfer.
+- **Ask:** (1) whether any of your 16 banks is named in the Jupiter syndicate or in the Vantage / Abilene / Michigan Oracle-linked construction loans, and whether any Q4 call (mid-January) or 10-K will carry a held-for-sale or fair-value mark on such loans; (2) the base for Goldman's "mid-single digits" percent of AI-related funded loan commitments (of what?), if you can establish it at the transcript. "Not established" with scope is a full answer; Q4 bank prints are your dated read, not mine.
