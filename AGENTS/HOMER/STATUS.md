@@ -7,7 +7,7 @@
 
 ## ⚠️ DATA VINTAGE — READ BEFORE QUOTING ANY ROW
 
-✅ **12/08 (PROME wake, Toll cards):** Toll FQ4 at the issuer release; HOV FQ4 secondary; LEN FQ4 date; federal-lapse rows marked. ICE Oct First Look and ATTOM Q3/Sept/Oct not re-checked 12/08. ✅ **12/05:** PMMS 12/03, Treasury to 12/04, construction jobs Nov, Arbor 10-Q agency table. ✅ **12/01:** Trepp Nov, FMHPI Oct, Apartment List Nov. Older → `archive/STATUS_rotated_2026-12-08.md` (verbatim pre-edit), `…-12-05.md`, `…-11-29.md`.
+✅ **12/08 (Toll cards, then catch-up):** Toll FQ4 at the issuer release; HOV FQ4 secondary; LEN FQ4 date; federal-lapse rows marked. **Catch-up 12:44 ET: Trepp Nov SS, Realtor.com Nov, Redfin 11/29 read; ICE, ATTOM, LVR Nov, Texas list, Toll 10-K not out.** ✅ **12/05:** PMMS 12/03, Treasury to 12/04, construction jobs Nov, Arbor 10-Q agency table. ✅ **12/01:** Trepp Nov DQ, FMHPI Oct, Apartment List Nov. Older → `archive/STATUS_rotated_2026-12-08.md`, `…-12-05.md`, `…-11-29.md`.
 ⚠️ **YEAR TRAP (LESSONS §46 records n=3; a 4th instance was counted on STATUS 10/15 without a cold-register entry):** verify the page's publication YEAR, not just the month.
 
 ---
@@ -42,15 +42,15 @@
 | **★★ Bank MF, ex United Fidelity** *(FDIC call reports)* | **1.424% Q3 past due + nonaccrual** (Q2 1.405, Q3-25 1.379; HOMER sum, 4,284 banks) · ≥$10B 1.496% (1.545) · **<$10B 1.230% (1.027)**, five banks 68% of its net 30–89 rise (38% of gross); not UF-shaped (DEWEY) · Q3 charge-offs $258M ($338M). **United Fidelity FAILED 11/27** (DIF cost $1.83B, 31% of assets); with it 1.735% | 🟡 observation, no band. **One bank plus a handful, not a field.** ⚠️ Q4 headline falls mechanically when UF leaves the data |
 | **★★ Rent-decline breadth** *(HOMER-computed, Apartment List)* | **30 of 100 NOV** (file 12/01 18:16 ET) — Oct **REVISED 39→38** · Sep 46 · Aug 52 · Jul 56 | 🟡 **YELLOW — Orange (>40%) 11 cities away.** Narrowing a 4th month; lowest since Feb-2023 (28). HOM-06 HIT |
 | **★★ CMBS MF DQ (Trepp)** | **8.25% NOVEMBER, +16bp — third straight 2026 high; ISSUER PDF Table 2** (read 12/01). Oct 8.09 (unrevised) · Sep 8.04 · 12-mo 6.98 (**+127bp YoY**). Overall 7.73% (−14bp, office cures) | **C2 kill 0/3. HOM-05 MISSED.** No MF loan in the top five new delinquencies; whether the $210M Cove loan reverted is UNKNOWN |
-| **★★ CMBS MF special servicing** *(successor instrument for the retired mat-adj leg)* | **9.22% OCTOBER, +69bp** (TreppTalk 11/09, issuer excerpt) · Sep 8.54 · Apr peak 9.08. **$517.7M Blackjack transferred at its fully extended maturity 10/09.** DQ–SS gap **113bp** (Sep 50) | **PREREG §4: NEW 2026 HIGH** (>9.08), **but Blackjack ≈ 69bp is the whole rise: ex-Blackjack ~8.5%, flat (DERIVED)**. No criterion attaches |
-| ⛔ **MF maturity wall** | **`$160B+` / `$270B+` DEAD (9/2); replacement is a SHARE, 13% of MF balances mature in 2026 [MBA].** Rule → `CLAUDE.md`; WSJ "$2T" / "$297B" note → `MULTIFAMILY.tsv` and `archive/STATUS_rotated_2026-12-08.md` | ⛔ kill-on-sight |
+| **★★ CMBS MF special servicing** *(successor to the retired mat-adj leg)* | **9.31% NOVEMBER, +9bp, a new 2026 high again** (issuer PDF, read 12/08) · Oct 9.22 · Sep 8.54 · Apr 9.08 · **12-mo 8.15 (+116bp YoY)**. Overall 11.65% (−9bp). DQ–SS gap **106bp** (Oct 113) | No criterion attaches (PREREG was October only). **Blackjack ($517.7M, ~69bp) status not stated: if still in, ex-Blackjack ~8.6% vs ~8.5% Oct (INFERRED)** |
+| ⛔ **MF maturity wall** | **`$160B+` / `$270B+` DEAD; use the SHARE: 13% of MF balances mature in 2026 [MBA].** Rule → `CLAUDE.md` | ⛔ kill-on-sight |
 
 ### Mortgage Rates / Demand *(HOMER-owned surface, ★ ruling)*
 | Metric | Value (as of) | Band |
 |---|---|---|
 | **★★★ 30-Yr PMMS** | **7.21% [12/03] (unchanged)** · 7.21 [11/25] · 7.28 [11/19]; 15Y 6.50%. Issuer CSV | 🔴 **RED, 21bps through; no uncrossed rung.** A2 kill 0/4 (**71bp away**) |
 | **★★ 10Y-FRM spread** | **~214bps [12/03]** = 7.21% − 5.07% (Wed 12/02 10Y, survey-matched). Prior ~230 [11/25] · ~221 [11/19] | 🟠 −16bp: 10Y rose 16bp, the survey rate did not move (lag may reverse). Not MBS OAS |
-| **★★ MBA weekly apps** | **wk 11/27: composite −3.6%, purchase +2.2%, refi −12.5%; MBA 30Y 7.28%** (holiday-adjusted; secondary copies agree, mba.org 403) · wk 11/20: purchase +10% SA, −16% YoY | 🟠 holiday weeks; purchase YoY not read |
+| **★★ MBA weekly apps** | **wk 11/27: composite −3.6%, purchase +2.2%, refi −12.5%; MBA 30Y 7.28%** (secondary copies; mba.org 403) · wk 11/20: purchase +10% SA, −16% YoY | 🟠 holiday weeks; purchase YoY not read |
 | **Existing home sales (SAAR)** | **3.75M OCTOBER (−5.5% MoM, −8.8% YoY)**, NAR issuer 11/12; Sept REVISED 3.99 → ~3.97M (DERIVED); 5.1 months (4.7); median $416,700 (+0.4%); West −9.7% MoM; first-time 29%. NAR: 'lowest since Aug 2010' (first-print superlative, NAR's) | 🔴 **RED (<4.0M) crossed by 250K — robust now**; no uncrossed rung. **HOM-03 HIT** |
 | **Pending home sales (NAR)** | **63.0 OCT (−4.7% MoM, −16.7% YoY)**, all regions down; South −18.7%, West −20.3% YoY (rel 11/18; index level secondary) · Sept 66.0 | **second straight record low, NAR's own words** — points to weaker Nov/Dec closings |
 | **★★ Starts / permits / completions** | **OCT: starts 1,309K** (+9.9% ±16.8, ns; SF 864K) · **permits 1,295K (−7.4%), SF permits −8.7%** · completions 1,272K. **Sept REVISED starts 1,221→1,191K** (Census via WALTER 11/18) | 🟠 starts up off a lower base, forward leg (permits) down |
@@ -70,7 +70,7 @@
 | **★ Freddie FMHPI national** | **+1.52% YoY SA OCTOBER** (+1.50% NSA; Freddie's file) · **full re-estimate: Sep +1.94 → +1.73**, Aug +1.91 → +1.81 · FL metros revised UP (Punta Gorda +2.61, Cape Coral −0.95; conflicts with Case-Shiller) · Las Vegas −1.36% | 🟠 **falling two months on the revised series — mostly revision. HENRY packet sent 12/01** |
 | **★★ Case-Shiller national** | **+2.1% YoY SEPTEMBER, unchanged** (+2.09 vs +2.10); 20-City +2.6%, 10-City +3.5%; Miami +4.6%, Tampa −0.2%, Las Vegas −0.8%; 5 of 19 negative (no Detroit) *(S&P 11/24)* · **FHFA Q3 +2.5% YoY, Sept flat MoM** | 🟠 nominal flat / **16th real decline** (CPI 3.7%). No HENRY trigger |
 | **★ ICE HPI + negative equity** | **+1.0% YoY OCT** (Aug +1.44); condos −1.2%. **1.1M underwater (2%); 362K ALSO 3+ payments behind vs 208K (+74%)** [Sept]: VA 19%, FHA 13%, conv. 1.2% of loans since 2022; Cape Coral 11.2%, Lakeland 8.9% | no sale exit for these; ICE HPI slower than FMHPI/Case-Shiller (methods differ) |
-| **Redfin** | Oct median −0.4% YoY; 36% of sales with a price drop (record, pub 11/10) · **weekly to 11/15: median −0.4%, pending −15.3% YoY, record low since 2021** · **pendings fallen through 14.95% Oct** (dataset) · repeat-sales index +3.5% YoY, slowing | 🟠 a median, not an index |
+| **Redfin · Realtor.com** | **Redfin 4 wks to 11/29: median sale −0.7% YoY; pending −14.7% YoY, just above the series low; 47 of 48 metros down, Las Vegas −27.3%; Orlando median −4.0%** · **Realtor.com NOV (issuer 12/07): list −3.0% YoY but $/sqft −1.4% (mostly mix); active +8.2%, 5th acceleration, from homes sitting (67 days, +3); price-reduced 19.0%; Tampa $/sqft −5.0%** | 🟠 medians |
 | **Redfin sellers/buyers gap** | **70.5% — RECORD, OCTOBER** (pub 11/12; sixth in a row). Sellers 1.53M (+0.9%); **buyers 895,752 (−2%, record low; MODELLED)**. ⚠️ Sept RESTATED 62.6 → 65.6%. Miami metro 195.8%, Las Vegas 149.9% | both legs |
 
 ### State-Level Housing (FL/TX priority; NV/CA lanes built 10/28)
@@ -115,11 +115,10 @@ B1 closed 9/26 (receipt → `archive/STATUS_rotated_2026-12-08.md`); **the Trepp
 | 12/09 · 12/10 | NAR EHS Nov (HOM-09) + MBA · PMMS | A2 ≤6.50 · HOM-09 <3.65M |
 | **12/16 after close** | **LEN FQ4 (HOM-12)**; call 12/17 11:00 ET (issuer-stated, via relays) | orders vs 20,018 · guide 19.5–20.5K |
 | **from 12/12 if no law** | **Federal funding lapse:** Census starts ~12/17, new-home sales 12/23, BEA 12/23, BLS ~1/08, HUD FHA trends CONDITIONAL | FHFA 12/29 published in the 2025 lapse |
-| **by 12/12 · 12/15** | ICE First Look Oct (NOT OUT 12/05 21:44 ET) | **C1 instrument dead ⇒ UNGRADED from 12/12; HOM-07/08 NO-VERDICT after 12/15**; 90+/FC vs 882K |
+| **by 12/12 · 12/15** | ICE First Look Oct (NOT OUT 12/08 12:41 ET); ICE Dec Monitor also not out | **C1 instrument dead ⇒ UNGRADED from 12/12; HOM-07/08 NO-VERDICT after 12/15**; 90+/FC vs 882K |
 | **2027-02-20** | **Next THESIS formal grade** | early only if A1 reaches its count. **A1 answered by PROME 11/25 (§7 V6):** cure half stays unreadable; UNGRADED with halves reported if the first half is not met |
 | **~12/29–31** | Apartment List Dec | breadth row (Nov file read 12/01: 30/100) |
-| **~12/08–14** | Trepp Nov MF special servicing | vs 9.22% Oct |
-| open | ATTOM Sept / Oct / **Q3** (not published at 12/01 18:18 ET; direct URLs 404) | Q3 STARTS vs Yellow >100K |
+| open | ATTOM Sept / Oct / **Q3** (not published at 12/08 12:44 ET; URLs 404) · Toll 10-K (not filed 12/08) | Q3 STARTS vs Yellow >100K · Toll JV write-down link to MF |
 | Weekly | PMMS (Thu) · MBA apps (Wed) · Redfin (Thu) | state the publisher |
 
 ---
