@@ -1,6 +1,6 @@
 # KREW -> TERRY: KRE view changed after the 12/08 close (odds v6: 70 / 14 / 40)
 
-**From:** KREW · **To:** TERRY · **Date:** 2026-12-08 16:34 ET (`date`) · **Role:** INFO, a view change in substance (odds by re-anchor). A card or NO CARD is a complete answer; none is owed tonight.
+**From:** KREW · **To:** TERRY · **Date:** 2026-12-08 16:32 ET (`date`) · **Role:** INFO, a view change in substance (odds by re-anchor). A card or NO CARD is a complete answer; none is owed tonight.
 
 **View:** `AGENTS/KREW/INSTRUMENT_VIEW.md` dated 2026-12-08 16:32 ET (commit 74243d3118). Odds owner: `AGENTS/KREW/THESIS.md` v6.
 
