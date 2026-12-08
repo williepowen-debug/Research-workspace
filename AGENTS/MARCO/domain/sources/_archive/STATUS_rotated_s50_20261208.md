@@ -1,0 +1,3 @@
+# STATUS header line rotated verbatim at s50 (2026-12-08)
+
+**This session in one line (s49, 12/05 night):** **MIA's own October count −2.67% YoY (third straight negative month); domestic −6.12% on domestic seats +1.62% (load factor 85.0→78.5%), the second month that domestic passengers fell while seats did not (`KB-APT-54`). CONFOUNDED (fares, Spirit), no national comparator yet; pre-flood and outside the basin.** `AZ-01` still not gradable (Realtor.com files end 2026-10, last-modified 11/04; re-check 12/08). Flood (D:L1243): nothing measured yet on migration or tourism; one figure with CORAL/AEOLUS (`KB-FLI-14`). Census V2026 states: "December", no date announced. Inbox WALTER 1 → 0 (correction card, NO-OP). No grade; no score, band or threshold moved.
