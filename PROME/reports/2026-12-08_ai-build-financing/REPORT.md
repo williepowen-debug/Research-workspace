@@ -239,7 +239,7 @@ Unscored = the desk's judgment, not entered in a ledger for grading. Registered 
 | GIBBS | A lead bank ties a mark or held-for-sale build to AI | about 15% | unscored | Q4 results to 3/1/2027 |
 | GIBBS | Morgan Stanley or Goldman corporate held-for-sale rises again | about 50% | unscored | 12/31 |
 | GIBBS | One of 16 large firms states an AI lending total | about 30% | unscored | 10-K deadline |
-| GIBBS | GIB-01: no attributed non-bank loss (stands) | 70% | GIBBS's standing prediction; terms not in these sources | not stated here |
+| GIBBS | GIB-01: through the Q4 2026 earnings exhibits and 2026 annual reports, none of the 16 large firms discloses a reserve build or charge-off it attributes to lending to non-bank finance or private credit, and none names a private-credit fund or manager in a charge-off or nonaccrual (stands) | 70% | registered 11/19/2026 | resolve by 3/15/2027 |
 | BROCK | A Jupiter slice reported under 80 | about 25% | unscored | 1/31/2027 |
 | BROCK | BCRED or ADS monthly value down 1.0% or more | about 20% | unscored | Nov or Dec values |
 | BROCK | A new named AI senior loan at a lending fund marked under 95 | about 30% | unscored | 12/31 marks |
