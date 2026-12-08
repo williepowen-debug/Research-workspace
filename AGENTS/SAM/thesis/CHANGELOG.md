@@ -8,6 +8,10 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-12-08 (12:5x EST) — THESIS § OIL-IN-YEN: proxy repaired (v1.7 unchanged)
+
+- Old view: the oil-in-yen proxy priced Brent futures against a slate that is ~37% US crude; the +22% implied premium was flagged, unattributed, and the repair NOT STARTED. New view: proxy and landed cost kept side by side (`workbook/OIL_IN_YEN.tsv`); about a third of the low-ME excess is the futures-vs-physical gap; the WTI-benchmark explanation is excluded on sign; the remaining excess (freight, war risk, timing) is still confounded and the +22% stays uncitable. Forward: the oil bill peaks in the 12/16 November print (UNSCORED ~$120–128/bbl landed) and fades from January; not a yen driver at 160. No gate, band, probability or prediction moved; VECTOR-5's ¥18,000 basis question returned to PROME. Record: `research/outputs/2026-12-08_oil-in-yen/PROXY.md`.
+
 ## 2026-12-08 (09:27 EST) — TIMELINE block 12/7–12/8 (v1.7 unchanged)
 
 - New TIMELINE block: 30Y auction 12/8 graded AMBIGUOUS (BTC 4.432×, tail 1.3bp); 12/7 fifth close above 160 (160.339, easing); Takaichi 12/7 first rung; end-November reserves (deposits $151.6B); Totan 96. Old view → new view: long end 'thinner demand at these yields' (two SOFT prints in November) → counterevidence from one strong-cover auction, not FIRM; unscored 20Y 12/17 no-SOFT ~65% added. Paths to 12/18 unchanged (70 / 15 / 15).

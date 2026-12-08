@@ -49,6 +49,10 @@ Usage:
   .venv/bin/python3 AGENTS/SAM/scripts/trade_balance_japan.py --selftest
   .venv/bin/python3 AGENTS/SAM/scripts/trade_balance_japan.py --consensus -350
                     (consensus balance, ¥B, hand-fed from wire on print day)
+  .venv/bin/python3 AGENTS/SAM/scripts/trade_balance_japan.py --oil-in-yen [--write]
+                    (oil-in-yen proxy vs landed cost, futures and EIA spot bases;
+                     --write rebuilds workbook/OIL_IN_YEN.tsv. Added 2026-12-08,
+                     lib/oil_in_yen.py; method research/outputs/2026-12-08_oil-in-yen/)
 """
 
 import re
@@ -385,6 +389,21 @@ def print_report(month, stage, data, crude_cost, brent_lag, brent_spot,
                 if abs(dev) > 20:
                     band += "  ⚠️ OUTSIDE ±20% gross-error band — check FX/lag/parse"
             print(f"    Implied unit cost: ${crude_cost:.0f}/bbl{band}")
+            if brent_lag:
+                # Phase 1 of the 2026-09-18 re-benchmark plan: print the excess
+                # over the measured baseline beside the gross figure (additive;
+                # the ±20% gross band above is unchanged).
+                try:
+                    sys.path.insert(0, str(Path(__file__).resolve().parent / "lib"))
+                    import oil_in_yen
+                    line = oil_in_yen.excess_line(
+                        crude_cost / brent_lag - 1,
+                        oil_in_yen.ledger_deviations(oil_in_yen.load_trade_balance(TSV)),
+                        exclude_month=month)
+                    if line:
+                        print(f"      {line}")
+                except Exception as e:
+                    print(f"      excess over baseline UNAVAILABLE ({type(e).__name__})")
     lng = data.get("lng")
     if lng:
         print(f"  LNG: {lng['vol']:,.0f} kt ({lng['vol_yoy']:+.1f}% YoY), "
@@ -546,6 +565,13 @@ def main():
 
     if "--selftest" in args:
         return selftest()
+
+    if "--oil-in-yen" in args:
+        sys.path.insert(0, str(Path(__file__).resolve().parent / "lib"))
+        import oil_in_yen
+        oil_in_yen.report(write="--write" in args,
+                          refreshed=datetime.now().strftime("%Y-%m-%d"))
+        return 0
 
     consensus_B = None
     if "--consensus" in args:
