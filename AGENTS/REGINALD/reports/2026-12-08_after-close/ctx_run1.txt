@@ -1,0 +1,23 @@
+## https://www.sec.gov/Archives/edgar/data/1212545/000162828026068599/wal-20260930.htm chars 394636
+  'data center': 2 hits
+   ...f CRE-Non OO Percent of Total HFI Loans Weighted Average LTV (1) (dollars in millions) Hotel $ 5,295 49.5 % 8.6 % 57.6 % Office 2,254 21.1 3.7 56.3 Retail 681 6.4 1.1 61.9 Multifamily 581 5.4 0.9 52.7 Industrial 432 4.0 0.7 44.8 Life sciences 407 3.8 0.7 53.4 Data center 308 2.9 0.5 51.6 Time share 268 2.5 0.4 45.0 Other 471 4.4 0.8 52.9 Total CRE - non-owner occupied $ 10,697 100.0 % 17.4 % 55.8 % (1) If current appraisals are not available, weighted average LTV is based on the most recent available information . ...
+   ...l HFI Loans Weighted Average LTV (1) (dollars in millions) Hotel $ 4,546 44.0 % 7.7 % 52.0 % Office 2,142 20.7 3.6 60.1 Retail 758 7.3 1.3 51.8 Multifamily 748 7.2 1.3 55.9 Life sciences 478 4.6 0.8 52.5 Industrial 451 4.4 0.8 46.3 Time share 390 3.8 0.7 48.1 Data center 253 2.4 0.4 35.8 Other 574 5.6 1.0 50.5 Total CRE - non-owner occupied $ 10,340 100.0 % 17.6 % 53.0 % (1) If current appraisals are not available, weighted average LTV is based on the most recent available information . The following table presents...
+  'Blue Owl': 0 hits
+  'hyperscale': 0 hits
+## https://www.sec.gov/Archives/edgar/data/759944/000075994426000213/cfg-20260930.htm chars 380158
+  'data center': 1 hits
+   ...s Balance % of Total Loans and Leases Property type Multifamily $8,466 6 % $9,196 6 % Office Credit tenant lease and life sciences (1) 1,701 1 2,043 1 Other general office 1,947 1 2,416 2 Industrial 1,988 2 2,369 2 Retail 2,611 2 2,714 2 Co-op 1,671 1 1,771 1 Data center 1,544 1 736 1 Hospitality 306 — 331 — Other 3,100 2 3,004 2 Total commercial real estate $23,334 16 % $24,580 17 % State New York $6,033 4 % $6,238 4 % New Jersey 2,758 2 2,899 2 Pennsylvania 1,904 1 2,166 2 California 3,120 2 2,775 2 Massachusetts...
+  'Blue Owl': 0 hits
+  'hyperscale': 0 hits
+## https://www.sec.gov/Archives/edgar/data/91576/000009157626000023/key-20260930.htm chars 452875
+  'data center': 2 hits
+   ...r Bank and Commercial Bank. Figure 10. Commercial Real Estate Loans Geographic Region Total Percent of Total Construction Commercial Mortgage Dollars in millions West Southwest Central Midwest Southeast Northeast National September 30, 2026 Nonowner-occupied: Data Center $ — $ — $ 261 $ — $ 90 $ — $ 567 $ 918 5.5 % $ 439 $ 479 Diversified 1 — — 29 — 6 209 245 1.5 — 245 Industrial 32 1 79 132 152 168 270 834 5.0 74 760 Land & Residential 9 5 3 3 3 6 — 29 0.2 25 4 Lodging 2 — — 4 27 86 66 185 1.1 — 185 Medical Office...
+   ...Accruing loans past due 30 through 89 days 4 — 1 — 5 6 — 16 N/M 1 15 Geographic Region Total Percent of Total Construction Commercial Mortgage Dollars in millions West Southwest Central Midwest Southeast Northeast National December 31, 2025 Nonowner-occupied: Data Center $ — $ — $ — $ — $ 24 $ — $ 671 $ 695 4.2 % $ 272 $ 423 Diversified 1 — — 29 — 10 176 216 1.3 — 216 Industrial 37 1 77 154 262 166 211 908 5.5 72 836 Land & Residential 9 6 13 3 6 19 — 56 0.3 38 18 Lodging 1 — 8 4 33 40 60 146 0.9 — 146 Medical Offi...
+  'Blue Owl': 0 hits
+  'hyperscale': 0 hits
+## https://www.sec.gov/Archives/edgar/data/1281761/000128176126000073/rf-20260930.htm chars 369125
+  'data center': 2 hits
+   ...1,093 8.9 % Land 126 14 140 1.1 % 114 13 127 1.0 % Multi-family 4,589 1,209 5,798 44.0 % 4,103 1,435 5,538 45.3 % Office 776 17 793 6.0 % 1,008 29 1,037 8.5 % Retail 427 54 481 3.7 % 289 66 355 2.9 % Single-family/condo 606 459 1,065 8.1 % 617 506 1,123 9.2 % Data center 637 297 934 7.1 % 421 312 733 6.0 % Self storage 3 — 3 — % 41 3 44 0.4 % Medical office building 855 169 1,024 7.8 % 183 142 325 2.7 % Other (2) 1,104 506 1,610 12.2 % 1,269 413 1,682 13.8 % Total investor real estate $ 10,211 $ 2,956 $ 13,167 100....
+   ...tate Exposure September 30, 2026 December 31, 2025 Loan Balance Percent of Total (1) Loan Balance Percent of Total (1) (In millions) Residential homebuilders $ 1,278 7.3 % $ 1,066 6.8 % Apartments 5,299 30.2 % 4,682 29.7 % Industrial 2,394 13.6 % 2,347 14.9 % Data center 830 4.7 % 502 3.2 % Diversified 1,645 9.4 % 1,831 11.6 % Business offices 773 4.4 % 1,020 6.4 % Residential land 103 0.6 % 70 0.4 % Retail 1,362 7.7 % 1,188 7.5 % Healthcare 1,206 6.9 % 1,086 6.9 % Hotel 772 4.4 % 737 4.7 % Commercial land 23 0.1 %...
+  'Blue Owl': 0 hits
+  'hyperscale': 0 hits

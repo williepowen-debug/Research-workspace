@@ -1,0 +1,35 @@
+
+## "data center" 10-Q 2026-10-01..2026-12-08: HTTP 200, total 655, fetched 655, bank-SIC filers 8
+  Richmond Mutual Bancorporation, Inc.  (RMBI)  (CIK 0001767837) | 2026-11-16 | 0001628280-26-074274:rmbi-20260930.htm
+  FIRST CITIZENS BANCSHARES INC /DE/  (FCNCA, FCNCB, FCNCN, FCNCO, FCNCP)  (CIK 0000798941) | 2026-11-06 | 0000798941-26-000044:fcnca-20260930.htm
+  WESTERN ALLIANCE BANCORPORATION  (WAL, WAL-PA)  (CIK 0001212545) | 2026-10-30 | 0001628280-26-068599:wal-20260930.htm
+  REGIONS FINANCIAL CORP  (RF, RF-PC, RF-PE, RF-PF)  (CIK 0001281761) | 2026-11-09 | 0001281761-26-000073:rf-20260930.htm
+  Triumph Financial, Inc.  (TFIN, TFIN-P)  (CIK 0001539638) | 2026-10-21 | 0001539638-26-000037:tbk-20260930.htm
+  TRUSTMARK CORP  (TRMK)  (CIK 0000036146) | 2026-11-05 | 0001193125-26-449986:trmk-20260930.htm
+  KEYCORP /NEW/  (KEY, KEY-PI, KEY-PJ, KEY-PK, KEY-PL)  (CIK 0000091576) | 2026-11-03 | 0000091576-26-000023:key-20260930.htm
+  CITIZENS FINANCIAL GROUP INC/RI  (CFG, CFG-PE, CFG-PH, CFG-PI)  (CIK 0000759944) | 2026-10-28 | 0000759944-26-000213:cfg-20260930.htm
+Traceback (most recent call last):
+  File "/home/willi/Research-workspace/AGENTS/REGINALD/reports/2026-12-08_after-close/efts_search.py", line 16, in <module>
+    st, d = q(phrase, page_from=frm)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/willi/Research-workspace/AGENTS/REGINALD/reports/2026-12-08_after-close/efts_search.py", line 10, in q
+    with urllib.request.urlopen(r, timeout=30) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 500: Internal Server Error

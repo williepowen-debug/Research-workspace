@@ -1,0 +1,13 @@
+Truist in 10-Q, entity Blue Owl, Q3 window: total 16
+  ['Blue Owl Capital Corp II  (CIK 0001655887)'] 2026-11-06 0001655887-26-000025:blueowlcreditslfllc-093020.htm
+  ['Blue Owl Technology Income Corp.  (CIK 0001869453)'] 2026-11-05 0001869453-26-000066:ortic-20260930.htm
+  ['Blue Owl Credit Income Corp.  (CIK 0001812554)'] 2026-11-05 0001812554-26-000060:ocicslf-09302026.htm
+  ['Blue Owl Capital Corp II  (CIK 0001655887)'] 2026-11-06 0001655887-26-000025:blueowlleasingllc-09302026.htm
+  ['Blue Owl Capital Corp  (OBDC)  (CIK 0001655888)'] 2026-11-04 0001655888-26-000069:blueowlleasingllc-09302026.htm
+  ['Blue Owl Technology Income Corp.  (CIK 0001869453)'] 2026-11-05 0001869453-26-000066:blueowlleasingllc-09302026.htm
+  ['Blue Owl Credit Income Corp.  (CIK 0001812554)'] 2026-11-05 0001812554-26-000060:blueowlcreditslfllc-093020.htm
+  ['Blue Owl Technology Income Corp.  (CIK 0001869453)'] 2026-11-05 0001869453-26-000066:blueowlcreditslfllc-093020.htm
+  ['Blue Owl Credit Income Corp.  (CIK 0001812554)'] 2026-11-05 0001812554-26-000060:orcic-20260930.htm
+  ['Blue Owl Capital Corp  (OBDC)  (CIK 0001655888)'] 2026-11-04 0001655888-26-000069:blueowlcreditslfllc-093020.htm
+  ['Blue Owl Capital Corp  (OBDC)  (CIK 0001655888)'] 2026-11-04 0001655888-26-000069:obdc-20260930.htm
+  ['Blue Owl Credit Income Corp.  (CIK 0001812554)'] 2026-11-05 0001812554-26-000060:blueowlleasingllc-09302026.htm

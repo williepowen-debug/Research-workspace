@@ -1,0 +1,60 @@
+pulled 2026-12-08 16:15:33 local clock
+
+=== window 2026-12-01 -> 2026-12-04
+ZIONP   16.425 -> 16.217 div 0.0000 -1.268% vol_end 4978
+WAL-PA  24.380 -> 24.470 div 0.0000 +0.369% vol_end 40180
+OZKAP   14.390 -> 14.560 div 0.0000 +1.181% vol_end 26100
+VLYPO   23.450 -> 23.300 div 0.0000 -0.640% vol_end 22700
+VLYPP   24.400 -> 24.120 div 0.0000 -1.148% vol_end 12900
+CFG-PE  17.340 -> 16.650 div 0.0000 -3.979% vol_end 116809
+HBANL   24.860 -> 24.690 div 0.0000 -0.684% vol_end 24100
+HBANM   18.690 -> 18.410 div 0.0000 -1.498% vol_end 27700
+KEY-PI  24.970 -> 24.965 div 0.0000 -0.020% vol_end 70963
+TFC-PR  16.520 -> 16.260 div 0.0000 -1.574% vol_end 208631
+n=10 counted=True mean -0.9259% rounded -0.93% TRUE=False
+PFF  27.87 -> 27.53 -1.22%
+HYG  76.24 -> 76.35 +0.14%
+KRE  68.89 -> 66.77 -3.08%
+SPY  739.05 -> 728.08 -1.48%
+
+=== window 2026-12-02 -> 2026-12-07
+ZIONP   16.460 -> 16.030 div 0.0000 -2.612% vol_end 4927
+WAL-PA  24.430 -> 24.480 div 0.0000 +0.205% vol_end 40873
+OZKAP   14.560 -> 14.530 div 0.0000 -0.206% vol_end 63000
+VLYPO   23.350 -> 23.110 div 0.0000 -1.028% vol_end 14900
+VLYPP   24.370 -> 24.120 div 0.0000 -1.026% vol_end 8000
+CFG-PE  17.490 -> 16.650 div 0.0000 -4.803% vol_end 90685
+HBANL   24.900 -> 24.900 div 0.0000 +0.000% vol_end 35200
+HBANM   18.910 -> 18.200 div 0.0000 -3.755% vol_end 42500
+KEY-PI  24.970 -> 24.970 div 0.0000 +0.000% vol_end 68186
+TFC-PR  16.650 -> 16.020 div 0.0000 -3.784% vol_end 219354
+n=10 counted=True mean -1.7009% rounded -1.70% TRUE=False
+PFF  27.93 -> 27.39 -1.93%
+HYG  76.33 -> 76.16 -0.22%
+KRE  68.45 -> 65.72 -3.99%
+SPY  738.86 -> 721.14 -2.40%
+
+=== window 2026-12-03 -> 2026-12-08
+ZIONP   16.310 -> 16.029 div 0.0000 -1.722% vol_end 5068
+WAL-PA  24.510 -> 24.400 div 0.0000 -0.449% vol_end 30361
+OZKAP   14.400 -> 14.250 div 0.0000 -1.042% vol_end 53722
+VLYPO   23.310 -> 23.150 div 0.0000 -0.686% vol_end 13188
+VLYPP   24.210 -> 24.080 div 0.0000 -0.537% vol_end 9108
+CFG-PE  17.070 -> 16.530 div 0.0000 -3.163% vol_end 135317
+HBANL   24.750 -> 24.650 div 0.0000 -0.404% vol_end 46553
+HBANM   18.450 -> 18.070 div 0.0000 -2.059% vol_end 45997
+KEY-PI  24.960 -> 24.970 div 0.0000 +0.040% vol_end 122697
+TFC-PR  16.360 -> 15.720 div 0.0000 -3.912% vol_end 327087
+n=10 counted=True mean -1.3934% rounded -1.39% TRUE=False
+PFF  27.73 -> 27.26 -1.69%
+HYG  76.33 -> 76.21 -0.16%
+KRE  67.02 -> 65.63 -2.07%
+SPY  739.18 -> 724.36 -2.00%
+
+KRE   last 2026-12-08 close 65.63 prev 65.72 day -0.14% vol 34457890
+WAL   last 2026-12-08 close 64.62 prev 64.52 day +0.16% vol 1154277
+SPY   last 2026-12-08 close 724.36 prev 721.14 day +0.45% vol 30006925
+PFF   last 2026-12-08 close 27.26 prev 27.39 day -0.47% vol 6481196
+HYG   last 2026-12-08 close 76.21 prev 76.16 day +0.07% vol 28143369
+^VIX  last 2026-12-08 close 21.70 prev 23.26 day -6.71% vol 0
+^TNX  last 2026-12-08 close 5.00 prev 5.00 day +0.00% vol 0
