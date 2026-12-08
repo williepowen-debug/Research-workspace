@@ -1,6 +1,6 @@
 # SHADE STATUS
 
-**Last Updated:** 2026-12-08T13:01-05:00 — second PROME prome-92 one-touch session (D:L1520): 🔴 **`T-SHADE-01` MET at the 12/07 close** (first MET under the 10/12 letter; dig owed); Brighthouse filings read at EDGAR: Aquarian's $225.5M fee not payable on this termination, Brighthouse's $143.5M contingent (§0ag). Prior header 12/8 12:06 (Brighthouse/Aquarian ended on the outside date, SHD-04, §0af).
+**Last Updated:** 2026-12-08T13:00-05:00 — second PROME prome-92 one-touch session (D:L1520): 🔴 **`T-SHADE-01` MET at the 12/07 close** (first MET under the 10/12 letter; dig owed); Brighthouse filings read at EDGAR: Aquarian's $225.5M fee not payable on this termination, Brighthouse's $143.5M contingent (§0ag). Prior header 12/8 12:06 (Brighthouse/Aquarian ended on the outside date, SHD-04, §0af).
 **Prior sessions:** 10/21 L726/L727 proposals; 10/15 L673 first grade; 10/10 L0 drain; 10/1 W1/ARI; 8/28 Delaware Life pause. Historical chain → `archive/STATUS_PRE-ROTATION_2026-10-01.md` (32,462 B, crc32 `8f171d07`, `tail -n +5`) / `archive/STATUS_PRE-ROTATION_2026-08-28.md`.
 
 **Signal Status:** 🟠 **STRUCTURAL / LATENT INSURER-WRAPPER STRESS, ONE vector FIRING (single-name Delaware Life).** 🆕 **12/2: S&P cut Delaware Life A- → BBB+, CreditWatch Negative (governance); Fitch A- watch negative and AM Best A- negative unchanged (issuer table, 12/5). SHD-03 HIT; basis change, score at max.** 🔴 **`T-SHADE-01` MET at the 12/07 close (read 12/8, §0ag):** level MET (HY 355 [12/04], 348 [12/03], LIQUID); sign 9/24→12/07 RAW wrappers −2.64% vs managers +3.81% ⇒ WQ-756 A branch, ADJ wrappers −0.63% ⇒ MET. Thin (BIZD carries it). **Dig owed (§10 #8), not started.** No score moves; X1 unchanged. 12/04 close was NOT MET. 10/10 owner fire stays PROVISIONAL. HY environment band RED 11/19 to 12/01 (377 peak [11/25]); **348 [12/02] YELLOW**. 11/26: Athene bought ~$2.4B of AI-linked paper in Q3 at AAIA. SHADE tests how insurers absorb, hide, finance or amplify fund stress; no cohort cascade proven.
@@ -22,7 +22,7 @@
 
 ---
 
-## 0ag. 2026-12-08 13:01 — `T-SHADE-01` MET AT THE 12/07 CLOSE; BRIGHTHOUSE FILINGS READ, FEE ANSWERED
+## 0ag. 2026-12-08 13:00 — `T-SHADE-01` MET AT THE 12/07 CLOSE; BRIGHTHOUSE FILINGS READ, FEE ANSWERED
 
 **Record:** `research/BRIGHTHOUSE_FILINGS_AND_TSHADE01_2026-12-08.md` (D:L1520). Inbox 0+0 → 0+0. Morning record regraded in place (its §9). No score, band, X1 state or threshold moved.
 
@@ -132,6 +132,6 @@
 
 ## BOTTOM LINE
 
-**[2026-12-08 13:01] My credit-decoupling trigger fired, thinly, and Brighthouse's filings settle the fee.** On the 12/07 close the BDC wrappers were down since 9/24 on every basis while the managers were up, with the high-yield spread far above 280: by my letter that arms the statutory dig into which insurers hold the exposure. The fire rests largely on one ETF and the last week ran the other way, so it is an instruction to look, not a finding of loss; no score moves. Brighthouse ended the Aquarian deal itself on the outside date; by the agreement's text Aquarian owes no fee, and Brighthouse would owe Aquarian $143.5 million only if an earlier rival proposal existed and it signs a sale within a year. The federal security review had already cleared the Abu Dhabi money; the three state insurance regulators simply never approved. Fitch has Brighthouse at A- on watch; I still expect AM Best to keep A.
+**[2026-12-08 13:00] My credit-decoupling trigger fired, thinly, and Brighthouse's filings settle the fee.** On the 12/07 close the BDC wrappers were down since 9/24 on every basis while the managers were up, with the high-yield spread far above 280: by my letter that arms the statutory dig into which insurers hold the exposure. The fire rests largely on one ETF and the last week ran the other way, so it is an instruction to look, not a finding of loss; no score moves. Brighthouse ended the Aquarian deal itself on the outside date; by the agreement's text Aquarian owes no fee, and Brighthouse would owe Aquarian $143.5 million only if an earlier rival proposal existed and it signs a sale within a year. The federal security review had already cleared the Abu Dhabi money; the three state insurance regulators simply never approved. Fitch has Brighthouse at A- on watch; I still expect AM Best to keep A.
 
 Prior bottom lines: 12/08 12:06 → `git show 15ce342197:AGENTS/SHADE/STATUS.md`; 12/05 → `git show 9f69316fba:AGENTS/SHADE/STATUS.md`; 11/29 night → `git show 2835f9834d:AGENTS/SHADE/STATUS.md`; 11/29 01:30 → `git show 6402c24133:AGENTS/SHADE/STATUS.md`; 11/26 → `git show 00c40dfcff:AGENTS/SHADE/STATUS.md`; 11/18 → `archive/STATUS_ROTATED_SECTIONS_2026-11-26.md`; 11/16 → `archive/STATUS_ROTATED_SECTIONS_2026-11-20.md`; 11/11 and 11/6 → `archive/STATUS_ROTATED_SECTIONS_2026-11-18.md`; 10/29 → `git show cf97c133c:AGENTS/SHADE/STATUS.md`.
