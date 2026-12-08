@@ -1,0 +1,89 @@
+# Brighthouse / Aquarian termination: what it says about private-capital ownership of life and annuity writers
+
+**Session:** SHADE, PROME-launched one-touch session (prome-92), Tue 2026-12-08 from 11:58 ET (`date`). Claude Code, Opus 5.5. Authority: Tier 1 follow-up inside SHADE's charter (WALTER cards SIG-W-20261208-002 and -010, the second dug at Will's request 11:53 ET). No trade, no spend, no threshold move.
+**Limits honoured:** no SEC or EDGAR call of any kind (WILL_QUEUE row 860 open); the 8-K content below is **WALTER's read (card 002), not verified by SHADE**. FT and Bloomberg pages not opened (paywalled); the Bloomberg story was read in Insurance Journal's licensed copy. Quartr not called.
+
+## 1. Conclusion, plainly
+
+**The deal died because two clocks ran out together, not because a regulator said no.** Brighthouse's board says Aquarian could not deliver binding financing commitments that ran past the 12/6 outside date; Aquarian says its financing was "committed, binding and in place throughout the term" and blames "continued uncertainty surrounding the timing and conditions of the required approvals". The two statements are consistent with each other: the money was committed up to 12/6, and the approvals in Delaware, New York and Massachusetts were still not given after 13 months, so the commitments could not be stretched into an open-ended regulatory timetable. ⛔ No regulator denied the application on the record; Delaware never noticed the public hearing its own process requires before approval (SEARCH-NOT-FOUND, not VERIFIED).
+
+**My read: mostly one buyer's problem, with one real new fact about the approval bar.** Aquarian is small next to what it was buying (about $28.7B of book-value assets under management at 9/30 by its own release, against a target IJ/Bloomberg put at more than $200B of assets), its equity rested on a roughly $3B sovereign-linked backstop from Mubadala Capital that it was still trying to syndicate, and its founder is a former Guggenheim executive applying to the same Delaware office that is under fire for missing Delaware Life. That combination is specific. What is newly learned is that **Delaware, after Delaware Life, will let a Form A for a large annuity book run past a contractual outside date rather than approve a thinly capitalised private buyer**, and that it publicly says it has outside "investigators" and is coordinating with "international regulators" (its 8/17 statement). That raises the cost and time of **new, less-established** private-capital entry into US annuity writing. It does **not** show that established platforms (Apollo/Athene, KKR/Global Atlantic, Brookfield, Blackstone's partners) face funding trouble, and it changes nothing on any existing PE-owned insurer's balance sheet, funding or ratings: it sits upstream of my transmission map (who gets to own the wrapper), not inside it.
+
+## 2. Facts, with source, date and grade
+
+| # | Fact | Source, date | Grade |
+|---|---|---|---|
+| 1 | Termination under §8.1(b)(ii) (outside date passed, 12/6); approvals in DE, NY, MA "had not been obtained" | Brighthouse 8-K 12/7 | **WALTER's read (card 002); not verified by SHADE (no SEC calls today)** |
+| 2 | Board saw "not a clear path to closing because, among other factors, Aquarian was unable to deliver binding commitment letters to support a fully funded transaction beyond" 12/6 | Brighthouse release 12/7, quoted in Insurance Journal (Bloomberg) 12/8 and FinancialMarkets.com 12/8 | Secondary, read; matches WALTER's primary read |
+| 3 | Aquarian: financing "committed, binding and in place throughout the term of the merger agreement ... prepared to complete the acquisition by December 6"; "continued uncertainty surrounding the timing and conditions of the required approvals, together with other factors, ultimately made it untenable"; calls it "the decision by each of" the two parties to terminate | Aquarian release, Business Wire 12/7 17:45 ET (Yahoo copy, read 12/8) | **Primary (buyer's own words), read** |
+| 4 | Delaware DOI publicly described its Form A review: outside experts that "may include actuaries, valuation experts, financial advisors, auditors, accountants, attorneys and investigators"; coordination "with other state, national and international regulators"; a public hearing only once the application is found complete; no comment on timing | news.delaware.gov, 2026-08-17 (read 12/8) | **Primary, read**. No mention of Mubadala or source of funds on that page |
+| 5 | Delaware's regulator questioned founder Rudy Sahay "about the firm's sources of capital for the acquisition and how it plans to use those funds" | Bloomberg via Insurance Journal 12/8 (read); FT via Insurance Business 12/7 (read) | Secondhand, two wires; regulator itself silent |
+| 6 | Mubadala Capital "had agreed to backstop roughly $3 billion"; Aquarian approached other institutions to take part, which "could have reduced Mubadala's ultimate exposure"; "several Wall Street heavy hitters passed on the deal" | Bloomberg via Insurance Journal 12/8 | Secondary, read |
+| 7 | Financing plan pre-termination: $3B Mubadala backstop, $1.5B bank loan, $406M of Brighthouse cash, repay a $750M Mubadala loan, buy back $250M of Mubadala-tied securities | AdvisorHub/Bloomberg 9/10, per WALTER card 010 | WALTER's read; not re-read |
+| 8 | Fees: Aquarian-side ~$225.5M applies when the buyer fails to close within five business days of being required to (all conditions met); Brighthouse-side $143,524,000 applies after an outside-date termination only if a rival proposal existed before termination and a sale is agreed and completed within 12 months. Neither party has said any fee is owed | FinancialMarkets.com 12/7 and 12/8, read (quoting the merger agreement) | Secondary reading of the agreement; agreement not read by SHADE |
+| 9 | ⇒ SHADE inference: with approvals not obtained, the "required to close" condition was likely never met, so the $225.5M buyer fee looks unlikely to apply | from #1 and #8 | **INFERRED**; agreement text not read |
+| 10 | AM Best: Brighthouse Life Insurance Co. FSR **A (Excellent)**, ICR **a+**, under review with negative implications since 2025-11-10; maintained 2026-07-29; stated reasons: transaction and execution risk, "scalability risk due to the size of Brighthouse Financial" relative to Aquarian; balance sheet assessed strong, operating performance strong | Business Wire releases 2025-11-10 and 2026-07-29 per search summary; Insurance Business 12/7 (read) quotes the scalability line | Secondary/search summary. **No AM Best action after 12/7 found** (SEARCH-NOT-FOUND). ⛔ AM Best's own site is now a stop (§6) |
+| 11 | Fitch placed Brighthouse insurers on Rating Watch Negative 2026-11-05, at A- | crowdfundedwealth.com analysis, search summary | **Low grade, unverified**; Fitch not read |
+| 12 | Q3 2026 (to 9/30): annuity sales $2.4B, of which Shield Level (structured/RILA) $2.1B; life sales $36M; RBC 415%–435% (target 400%–450%); holdco liquid assets $1.0B; book value ex-AOCI $161.36/share | Brighthouse Q3 release, Business Wire 11/5 (finviz copy, read 12/8) | Company figures, read |
+| 13 | Search summary of the Q3 release: annuity sales flat q/q, down 12% y/y, lower fixed sales; Shield $2,110M vs $2,052M a year earlier | search summary of the release and supplement | Search summary; supplement not read (EDGAR) |
+| 14 | BHF 12/7 close $35.76 (−18.32% vs $43.78 on 12/4); $35.43 at 12:00 ET 12/8 (intraday) = 22.2% of book value ex-AOCI per share | `fetch.py`, vendor bars, read 12:00 ET | Vendor, not official |
+| 15 | 12/7 read-across (close 12/4 → close 12/7): FG −5.36%, LNC −4.18%, CRBG −2.22%, JXN −2.16%, EQH −2.13%, APO −2.12%, KKR −2.04%, PRU −1.11%, MET −0.55%; KIE −0.71%, SPY −0.95% | `fetch.py` vendor bars, computed by SHADE 12/8 | Vendor. ⚠️ Annuity names were already falling 12/2→12/4 (JXN −5.0%, FG −5.2%), so the 12/7 gap is partly trend; one session, not a regime |
+| 16 | NAIC Financial Condition (E) Committee, 2026-11-17 (Dallas), adopted a Request for Model Law Development on the Holding Company Act (#440) and Regulation (#450): a presumption of control keyed to board representation, voting interest or economic interest thresholds, and filing requirements for affiliated investments above an XX% of admitted assets threshold | Willkie alert 2026-11-13 (PDF, read 12/8) for the request text; adoption per search summary of the NAIC Fall meeting summary and Debevoise | Request text read (secondary); adoption = search summary. Model law development, not law: years before states enact |
+| 17 | Same Willkie alert: (E) Committee prioritised a Life RBC reinsurance recapture factor and a reinsurer-rating credit-risk change for **year-end 2027** implementation | Willkie 2026-11-13, read | Secondary, read |
+| 18 | Other pending acquisitions of US life/annuity writers by private capital needing Form A approval | searches 12/8 | **SEARCH-NOT-FOUND**. Seen: Pacific Guardian / The Standard individual annuities (intra-group, early 2027); "Equitable–Corebridge" closing expected by year end (**title only, unread, a strategic buyer**); Prosperity/National Western (2023, old) |
+| 19 | Talcott Financial (Sixth Street) reportedly still wants Brighthouse; earlier Sixth Street price ~$52–55/share reported | search summaries (Bloomberg September letter, JPMorgan note) | Single-source, unread |
+
+## 3. WALTER's ask 1: does this change my read of private-capital ownership of life and annuity writers?
+
+**Newly learned (moves my understanding, not a score):**
+1. The Delaware office's posture after Delaware Life is now observable in one case: it let the clock run rather than approve, publicly signalled investigators and international coordination, and (per two wires) pressed on source and use of funds. Sovereign-linked money as the equity backstop for a US annuity book is a question regulators now ask out loud.
+2. A private buyer's committed financing has a shelf life; a regulator who neither approves nor denies can kill a deal by outlasting it. That is a new failure mode for the "private capital buys the annuity writer" channel: **approval delay converts into financing failure.**
+3. The NAIC is moving the same way on paper: control presumption below 10% and affiliated-investment filing thresholds (11/17), recapture RBC for YE2027. Both raise the cost of the structures that make PE ownership of annuity writers pay.
+
+**Merely continued:** scrutiny of PE-owned insurers (NAIC Form A handbook guidance 2025, Delaware Life probes since July, Senate attention); Brighthouse's own long-running sale overhang; privately owned carriers at roughly a fifth of US life assets (ALIRT via Insurance Business, title-grade).
+
+**Not established:** what exactly Delaware, New York or Massachusetts objected to, if anything; whether any of them would have denied; whether Mubadala's role (a foreign sovereign) was itself the issue or only its documentation; whether the fee is owed; whether Aquarian disputes the termination.
+
+**Answer:** it changes the **entry** half of my picture (harder, slower, more expensive for new and thinly capitalised buyers, especially in Delaware) and leaves the **balance-sheet** half unchanged (no new stress inside any PE-owned insurer). n=1, with buyer-specific features doing much of the work.
+
+## 4. WALTER's ask 2: what would an AM Best action mean for Brighthouse's annuity flows?
+
+- **The review's stated reason is gone.** AM Best put Brighthouse under review for the risk of Aquarian owning it (execution, "scalability"), while calling the balance sheet and operating performance strong. With the deal dead, the mechanical outcome is removal from review. **My expectation: affirmed at A with the review lifted (~70%), a one-notch cut to A- (~20%), still under review because a new deal is signed fast (~10%), resolved by 2027-03-31.** Registered as SHD-04 (cut below A by 3/31/2027 at 20%).
+- **Flow effect of each:** affirmation at A changes little: Brighthouse sells on product terms (its Shield RILA caps), through broker-dealers and banks, and A is comfortably above the A- floor many distributors are understood to use (INFERRED, industry practice, not sourced). A cut to A- puts it at that floor, not below it: a perception cost with advisers rather than a shelf removal. **The flow risk that matters is not AM Best alone but a cut below A- at any agency** (Fitch is reported at A- on watch negative, unverified) or a distributor pause. Delaware Life's lesson (August) was that the pause came from bank distributors under a federal probe; Brighthouse has no probe, so that rung has no analog here.
+- **The measurable test:** Shield sales against the ~$2.1B/quarter run-rate in the Q4 2026 results (about February 2027). A fall of more than about 15% with no rating cut would say the sale overhang, not the rating, is driving flows.
+
+## 5. Forward view (Will 2026-11-19), horizon to 2027-06-30
+
+| Expect | Why | Meaningful alternative | What would change my mind |
+|---|---|---|---|
+| Brighthouse stays standalone into mid-2027; a renewed sale process; a signed new deal by 2027-06-30 about 35%, more likely an established platform or a split sale (VA block reinsured separately) at well below $70 | Same three approvals still needed; buyers now know Delaware's bar; the price has halved | A fast bid from Talcott/Sixth Street, which already owns a reinsurer and has scale | An announced bid inside 60 days; a statement from Delaware on what it needs |
+| AM Best lifts the review and affirms A (above) | Stated reason gone; strengths assessed strong | Cut to A- on standalone strategy and the sale overhang | A hedge-program loss or RBC under 400% in Q4 |
+| No visible effect on existing PE-owned insurers' funding or ratings | Nothing here touches their liabilities, assets or capital | A second private-capital insurer deal stalls or is withdrawn on approvals within six months (that would make it a pattern, n=2) | Delaware or New York publishing a source-of-funds or foreign-sovereign standard for Form A |
+
+**Unscored outlooks:** the sale-process and no-spillover rows are named here and not registered (not cleanly resolvable on one dated print). Odds above are SHADE's judgment, not priced (no ORACLE read sought).
+
+## 6. Stops and limits hit
+
+- ⛔ **news.ambest.com** showed a Radware CAPTCHA ("bot-like activity") on the first try, 2026-12-08 16:59:59Z, browser-style client name. **Stop for good under WQ-847 B; AM Best's sites (news. and ratings.) not contacted again by automation.** AM Best releases are also carried by Business Wire.
+- ⛔ **insurancenewsnet.com** returned HTTP 403 "Forbidden" to the browser-style client name on the first try, 2026-12-08 17:01:04Z. **Stop for good under WQ-847 B.**
+- Not contacted (known stops): spglobal.com (a 2023 S&P title surfaced in search, not opened), content.naic.org PDFs (403 this box per my 11/29 record).
+- No SEC/EDGAR call: the 8-K, merger agreement and Q3 supplement were not read by SHADE; facts from them are WALTER's read or secondary.
+
+## 7. Scores, bands, gates, predictions: what moves by my own written rule
+
+- **Nothing moves.** Composite 20/30; vectors #1–#9 unchanged; no threshold band touched (FABN, HY OAS, Egan-Jones, AG55, SVO); Delaware Life ladder unchanged (this is not a Delaware DOI action against Delaware Life, rung 3); `T-SHADE-01` not reassessed this session (no due row; next read on LIQUID's newest HY cell).
+- **Rule that holds it:** MEMORY "Surveillance ≠ a rating action": rising regulatory attention stays on the surveillance side until a rating-agency action or enforcement escalation fires **on a watched PE-owned insurer**. Brighthouse is not PE-owned (it would have become one); a failed acquisition is neither. Vector #4 (regulatory capital) moves only on a rule that forces capital at existing insurers, e.g. the recapture RBC factor adopted for YE2027.
+- **What would move something:** a regulator disapproval or published Form A standard aimed at PE/sovereign-backed buyers (vector #4 basis note, then judgment); a second stalled deal (pattern); the recapture RBC factor adopted (vector #4); a rating action on a watched PE-owned insurer (vector #5).
+- **New prediction:** SHD-04 (AM Best cuts Brighthouse Life's FSR below A by 2027-03-31, 20%), `thesis/PREDICTIONS.tsv`.
+
+## 8. Older inbox items (drained 12/8)
+
+| Item | Disposition | Note |
+|---|---|---|
+| CYPHER 12/05 + 12/08 (Principal Financial) | noted | combo:cyber-life-insurer. Company states "suspicious activity" found late 12/2, all systems taken offline, mitigated, "has not found any impact to customer data or customer accounts" (BleepingComputer, per CYPHER). Principal is not PE-owned; insured cyber loss is P&C, outside my perimeter. Would matter to SHADE: stated data theft, an Item 1.05 8-K, a regulator action, or disruption to annuity/retirement flows or surrenders |
+| SIG-W-20261205-008 | noted | Correction: Citizens board meets Wed 12/9, not Mon 12/7. COR-20261205-08 APPLIED to my 12/5 record's calendar row; CORAL's lane |
+| SIG-W-20261206-003 | noted | Principal (row 1) as above; private-credit redemption titles BROCK's |
+| SIG-W-20261207-002 | noted | Row 9 "Insurers' private credit shift draws asset managers deeper into P&C" (title) to combo:pe-insurer-governance as context; Principal row as above |
+| SIG-W-20261207-003 | info-only | Gulf tanker attacks; marine war-risk is P&C, outside SHADE |
+| SIG-W-20261207-013 | noted | SpaceX signed the definitive Apollo-managed GPU Master Equipment Lease 12/1 (up to ~$51.3B, ~8.28% weighted rate). Removes one of my 11/26 change-my-mind items ("Saturn's lease failing to close by year end") as far as signing goes; funding not shown. Athene holding Saturn notes still NOT SHOWN. combo:ai-credit-in-wrapper |
+| SIG-W-20261208-002, -010 | acted | This record |

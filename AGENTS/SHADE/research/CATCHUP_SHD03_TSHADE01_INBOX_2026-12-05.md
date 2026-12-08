@@ -85,5 +85,5 @@ Census (`PROME/tools/inbox_census.py SHADE`, files only, processed/ excluded): *
 | any session | `T-SHADE-01` next read on the next completed close with LIQUID's newest HY cell (12/03, 12/04 cells due ~Mon 12/7) | yes | armed; NOT MET at 12/04 |
 | open | Delaware Life: Fitch watch, AM Best outlook; Q4 settlement of the remaining ~$1.1B of approved exchanges; APA approval; Delaware DOI (rung 3) | yes (ladder) | watch |
 | 12/31 | DOCKET L1069 SHD-03 | yes | **resolved HIT 12/2**; PROME closes the row |
-| Mon 12/7 | Citizens Property Insurance board (CEO successor) | CORAL's | info |
+| Wed 12/9 | Citizens Property Insurance board (CEO successor) — date corrected 2026-12-08 from "Mon 12/7" (COR-20261205-08; Citizens' own meeting page per WALTER SIG-W-20261205-008) | CORAL's | info |
 | no DOCKET row names SHADE through 12/14 (checked: L1069, L1070 later dates) | | | |
