@@ -1,0 +1,58 @@
+{
+ "asof": "2026-12-08",
+ "qqq_close": 649.73,
+ "depth_vs_252_high": -0.1447,
+ "price": {
+  "family": "DOWN",
+  "trend": "DOWN",
+  "close": 649.73,
+  "sma200": 685.65,
+  "sma50": 694.55,
+  "sma50_10ago": 709.79,
+  "leadership": "DOWN",
+  "smh_qqq_vs_50d": -0.123,
+  "smh_qqq_20d": -0.0928,
+  "flows": "DOWN",
+  "vol_down_over_up_20d": 1.21
+ },
+ "positioning_vol": {
+  "family": "NEUTRAL",
+  "gamma": "NEGATIVE",
+  "gamma_src": "AGENTS/QUBE/collection/positioning/2026-12-08_close/README.md",
+  "vix_asof": "2026-12-08",
+  "vix": 21.83,
+  "vix3m": 22.82,
+  "vix3m_over_vix": 1.045
+ },
+ "credit": {
+  "family": "NEUTRAL",
+  "hy_oas_bp": 363.0,
+  "hy_asof": "2026-12-07",
+  "hy_10obs_change_bp": 0.0,
+  "hy_10obs_ago": "2026-11-23",
+  "ten_year": 5.01,
+  "ten_asof": "2026-12-07"
+ },
+ "events": {
+  "family": "DOWN",
+  "src": "VULCAN KB-VULCAN-535 2026-12-04 (Nvidia NT 10-Q, board investigation of its CEO: adverse) stands; VULCAN STATUS 2026-12-08 16:04 ET (KB-544..555: DOJ Megaspeed indictment, no Nvidia person charged; no grade change); no 10-Q filing named in VULCAN STATUS as of 16:04 ET"
+ },
+ "votes": {
+  "PRICE": "DOWN",
+  "POSITIONING_VOL": "NEUTRAL",
+  "CREDIT": "NEUTRAL",
+  "EVENTS": "DOWN"
+ },
+ "stack": "2 of 4 DOWN, 0 of 4 UP",
+ "state": "NONE",
+ "prev_state_used": "NONE",
+ "prev_state_source": "2026-12-07",
+ "fire": false,
+ "baseline": {
+  "bucket": "10-15",
+  "n_days": 844,
+  "share_down": 0.342,
+  "share_up": 0.658,
+  "median_21d": 0.0252
+ }
+}

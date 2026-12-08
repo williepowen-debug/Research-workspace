@@ -68,15 +68,15 @@ The charter's existing observation-log line already carries the `combo:` rule; n
 
 ## The stack (Q19; rules committed 9fbc24319e before the first reading; one row per family per session in `workbook/RELATIONSHIPS.tsv`)
 
-Fires at 3 of 4 voting families the same way; a fire registers a 21-session call with the history baseline beside it. Price counts once. Latest: **2026-12-07 close, 2 of 4 DOWN, 1 UP, no fire** (`collection/stack/2026-12-07/`; REL-QUB-045..049).
+Fires at 3 of 4 voting families the same way; a fire registers a 21-session call with the history baseline beside it. Price counts once. Latest: **2026-12-08 close, 2 of 4 DOWN, 0 UP, no fire** (`collection/stack/2026-12-08/`; REL-QUB-058..062). Prior: 12/07, 2 DOWN, 1 UP (REL-QUB-045..049).
 
-| Family | Lean | Reading (12/07 unless dated) |
+| Family | Lean | Reading (12/08 unless dated) |
 |---|---|---|
-| Price (trend, leadership, flows; counts once) | DOWN | close 644.16 under 200-day 685.40, 50-day 696.29 falling; SMH/QQQ −11.85% vs its 50-day, 20-session −7.07%; down/up volume 1.139 (NEUTRAL) |
-| Positioning and volatility | NEUTRAL | net gamma NEGATIVE (run 6); VIX3M/VIX 1.023 (23.80/23.26), nearer 1.00 |
-| Credit | UP (mechanical) | HY OAS 355 bp [12/04], −21 over 10 observations because the base date is the 11/20 peak; the latest day widened 348 → 355. Not fresh tightening; BOND and LIQUID not re-read |
-| Events and fundamentals (judgment) | DOWN | VULCAN KB-VULCAN-535 (12/04) stands; KB-542 (12/07, FBI report) no move; 10-Q due by 12/09 |
-| History (baseline, no vote) | — | ^NDX 15–20% under the high: 21 sessions later lower 34% / higher 66%, median +2.8% (n 413 overlapping days, 1987 on, ex 1999–2003) |
+| Price (trend, leadership, flows; counts once) | DOWN | close 649.73 under 200-day 685.65, 50-day 694.55 falling; SMH/QQQ −12.30% vs its 50-day, 20-session −9.28%; down/up volume 1.21 (now DOWN, just over 1.20) |
+| Positioning and volatility | NEUTRAL | net gamma NEGATIVE, flip ~660 (12/08 close run); VIX3M/VIX 1.045 (22.82/21.83), further from 1.00 |
+| Credit | NEUTRAL | HY OAS 363 bp [12/07], 0 over 10 observations (base 11/23); was UP only from the 11/20 base date. Latest day widened 355 → 363; BOND and LIQUID not re-read |
+| Events and fundamentals (judgment) | DOWN | VULCAN KB-VULCAN-535 (12/04) stands; VULCAN 12/08 16:04 ET (KB-544..555) no grade change; 10-Q due by 12/09 |
+| History (baseline, no vote) | — | ^NDX 10–15% under the high: 21 sessions later lower 34% / higher 66%, median +2.5% (n 844 overlapping days, 1987 on, ex 1999–2003) |
 
 ## Open asks
 
