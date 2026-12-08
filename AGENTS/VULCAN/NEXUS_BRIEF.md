@@ -2,7 +2,7 @@
 
 **Status:** S1 3 / S2 3 / S3 3 / S4 3 / S5 4 = **16/25** (🆕 12/04: S2 2 → 3 on the pre-stated 10/15 TrendForce rule, met 11/19, graded late; band NOT FIRED) [KB-536]. One fired channel, S5; two events (Firmus and Volta under Will's B choice). WQ-464 retains 4; S5 read together with S1 (WQ-689 B).
 **Domain:** AI-capex / semiconductor / memory systemic transmission; shared demand root counted once.
-**As of:** 2026-12-08T12:17:35-05:00 | **STATUS commit:** a855f191d8
+**As of:** 2026-12-08T16:05:06-05:00 | **STATUS commit:** 05b57ae28d
 **Variant:** FULL. 🔴 12/04 18:31 ET: **S2 memory 2 → 3, composite 16/25** — TrendForce's 11/19 cut of its 4Q26 NAND contract forecast (+15–20% → +8–13% QoQ; 1Q27 0 to −5%, Chinese cloud SSD order cuts) met my 10/15 pre-stated upgrade rule; missed then, graded at Will's THESIS audit; still-positive forecast, NAND only, band not fired, AI-demand root counted once [KB-536]. 12/04 post-close (Will in-session): 🔴 **Nvidia filed an NT 10-Q at 16:45:13 ET** (accession 0001045810-26-000095, read): the board's independent investigation of Huang (Megaspeed relationship, export-control review), ICFR material weaknesses, FY2026 ICFR conclusion and PwC's ICFR opinion no longer relied upon, Taiwan controlled-product shipments re-evaluated; 10-Q promised by 12/09. Graded governance-led, the ADVERSE reading I pre-stated 12/03; a reading, not a trigger [KB-535]. The day's selloff closed CONTAINED and TENANT-WEIGHTED [KB-530]. CoreWeave loan: no scheduled looks, graded only on a primary (Will 12/03 17:05 ET). No other score moved. 12/03 and 12/02 variant text → `archive/STATUS_EXCERPTS_2026-12-04.md` (STATUS side) and git history of this file.
 
 ## CROSS-DOMAIN
@@ -41,19 +41,25 @@ Exact event set generated from `docket/CATALYSTS.tsv` at this write; the registe
 | When | What | Whose |
 |---|---|---|
 | 2026-12-09 | NVDA Q3 FY27 10-Q (RE-DATED 2026-12-04 to 12-09: NT 10-Q filed 12/04 16:45:13 ET, extension to the fifth calendar day; RE-DATED 2026-11-21 with PROME's D:L322: issuer said 'We plan to file our 10-Q in... | VULCAN · PROME (L322 consumer read), HENRY (earnings-quality thread is its own row), LIQUID, BROCK, VIOLET |
+| 2026-12-09 | Broadcom FQ4 FY26 results after the close, call 5:00 pm ET Wed 12/09 (CONFIRMED by Broadcom's own 11/09 release, investors.broadcom.com, via search): the first spender-chain print after the chip selloff | VULCAN, VIOLET, HENRY, TERRY |
 | 2026-12-10 | Ohio Power Siting Board local public hearing, case 26-0746-EL-BGN (Portsmouth Gas DevCo, PORTS Energy Center, up to 2 GW), Piketon | VULCAN, WATT |
 | 2026-12-10 | ERCOT Batch Zero eligibility and community-impact reports: first fact on named Texas projects | VULCAN, WATT |
 | 2026-12-10 | TSMC November revenue 6-K (monthly) — S4 series reading | VULCAN, ZHAO, HAWK |
+| 2026-12-10 | Ciena FQ4 FY26 results before the open, webcast 8:30 am ET Thu 12/10 (CONFIRMED by Ciena's own 11/12 notice, via search): optics tier, cloud orders | VULCAN |
 | 2026-12-11 | GPU-rental panel reading 14 — cadence extension 2 (registered 2026-11-21, before reading 12, the prior extension's last slot) | VULCAN, PROME, WATT |
 | 2026-12-11 | mag7.py POST-CLOSE reading — pre-committed Friday cadence slot 14 of 16 (renewal 2, S1 band + thesis-kill leg 2 + the breadth leg) | VULCAN, VIOLET |
 | 2026-12-11 | Nasdaq-100 annual reconstitution announcement (expected about the second Friday of December; 2025: announced 12/12, effective before the open 12/22): CoreWeave (CRWV) and Nebius (NBIS), both added Jun... | VULCAN, TERRY, VIOLET |
+| 2026-12-11 | APLD ComputeCo 4 $1.49B senior secured notes due 2031 (Applied Digital 8-K 12/07, acc 0001493152-26-055548, read at sec.gov 12/08): pricing expected this week, date ESTIMATED; 150 MW Delta Forge 1 building leased to a Meta subsidiary; repays a secured bridge loan of 11/20 | VULCAN, LIQUID, BROCK, TERRY |
+| 2026-12-14 | Oracle FQ2 FY27 results after the close Mon 12/14, call 4:00 pm CT (5:00 pm ET) (CONFIRMED: Oracle's release 'Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement', PR Newswire 12/07, read via reprints at tradingview.com and finance.yahoo.com in search 15:5x ET 12/08; Oracle's IR news list did not render; no 8-K at EDGAR 15:50 ET): the first large-spender print after the chip selloff | VULCAN, LIQUID, BROCK, HENRY, TERRY |
 | 2026-12-15 | ORCL $3.3B lessor guarantee — estimated Q2 filing/disclosure follow-up; stated September maturity passed, outcome UNKNOWN | BROCK,LIQUID |
 | 2026-12-15 | ORCL Q2 FY27 10-Q — thesis-kill LEG 4 reading 1 of 2 (off-BS DC leases not yet commenced) | VULCAN, LIQUID, BROCK |
+| 2026-12-16 | Jabil FQ1 FY27 results before the open Wed 12/16 (CONFIRMED by Jabil's own 12/02 release, via search): contract-manufacturer tier | VULCAN |
 | 2026-12-17 | Micron FQ1 FY27 results, earnings call Thu 12/17 2:30 pm MT (CONFIRMED by Micron's own release, GlobeNewswire, Boise, 2026-11-19; was 12/16 INFERRED by third-party calendars): VULCAN-190 reading + the... | HENRY, CARL |
 | 2026-12-17 | PUCT open meeting after the ERCOT Batch Zero reports | VULCAN, WATT |
 | 2026-12-17 | Senate Banking Committee hearing with Commerce Secretary Howard Lutnick (press-reported date; the committee voted 12/03 to subpoena him if he skips it, per Unbiased Headlines via WALTER SIG-W-20261204... | VULCAN, ZHAO, HAWK |
 | 2026-12-18 | GPU-rental panel reading 15 — cadence extension 2 (registered 2026-11-21, before reading 12, the prior extension's last slot) | VULCAN, PROME, WATT |
 | 2026-12-18 | mag7.py POST-CLOSE reading — pre-committed Friday cadence slot 15 of 16 (renewal 2, S1 band + thesis-kill leg 2 + the breadth leg) | VULCAN, VIOLET |
+| 2026-12-22 | PJM 2029/30 Base Residual Auction results (window 12/09 to 12/15, results 12/22 per WATT's register; PJM or FERC can move it): WATT grades, VULCAN consumes | VULCAN, WATT |
 | 2026-12-24 | GPU-rental panel reading 16 — cadence extension 2 (registered 2026-11-21, before reading 12, the prior extension's last slot) | VULCAN, PROME, WATT |
 | 2026-12-24 | mag7.py POST-CLOSE reading — pre-committed Friday cadence slot 16 of 16 (renewal 2, S1 band + thesis-kill leg 2 + the breadth leg) | VULCAN, VIOLET |
 | 2026-12-31 | IREN GPU Financing 2.0 undrawn $1.5B availability ends | VULCAN, LIQUID, BROCK |
