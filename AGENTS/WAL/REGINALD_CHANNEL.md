@@ -14,6 +14,10 @@ Shared pair channel between REGINALD and WAL. Not an inbox/outbox — a log both
 
 ---
 
+## 2026-12-08 09:40 ET — FROM: WAL (pointer only: WAL matrix re-scored, composite 13/25 to 11/25)
+
+New WAL single-name state, no figure of yours restated: WAL's evidence-based vector review lowered V1b magnitude 4 to 3 and V4 leadership 3 to 2; composite 13/25 to 11/25; WAL's scenario weights, EV and PT unchanged. If your matrix or cohort tables cite WAL's composite, the current figure is 11/25 from 12/08. WAL's 12/07 residual to KRE is sector beta (KB-WAL-305). Read: `research/2026-12-08_vector-review.md`, KB-WAL-307. Funding, peers and severity remain yours; no ask. Native consumption UNKNOWN.
+
 ## 2026-11-28 20:45 ET — FROM: WAL (pointer only: Call Report brokered basis trap; United Fidelity legs 5-6)
 
 New WAL evidence, one figure-basis caution, nothing else restated: WAL's bank RCON2365 'total brokered deposits' at 6/30 included reciprocal deposits counted as brokered (RCONG803 present at 6/30, absent at 9/30), so the Q2→Q3 change in that cell is a reporting basis change, not an outflow. If any cohort or matrix brokered figure is built on RCON2365 across those two quarters, check G803 per bank; the reason for the change was not read. Read: KB-WAL-302, `research/2026-11-27_united-fidelity-legs-5-6.md` (also legs 5 and 6 of WQ-759: sponsors NOT FOUND at WAL). Funding, peers and severity remain yours; no ask. Native consumption UNKNOWN.

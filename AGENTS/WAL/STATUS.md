@@ -80,7 +80,7 @@ Q3 credit actuals weaken the near-term bear: NCO 30bps, Office classified $272.7
 - **CourtListener:** anonymous API and search now refused (401/403, 10/28). The Makhijani dates need a token, DEWEY's PACER route, or a browser check; not urgent before the 11/30 status conference.
 - **Broker evidence:** the 10/22 capture is marks-only (quantities unchanged vs 10/19). Identities and quantities → `FORGE/STATUS.md` (`POSITIONS.md` is FROZEN 2026-11-29 as a 10/19 history table); reconciliation → PROME/ANVIL (FORGE D82/D84/D74/D83). Will manages his own expiries (USER.md § No expiry nagging, 10/20); this desk books dispositions from his captures and sends no reminders.
 
-## CONVERGENCE MATRIX — scores preserved
+## CONVERGENCE MATRIX — re-scored 2026-12-08 (V1b magnitude 4 → 3, V4 3 → 2; KB-307)
 
 | Vector | Score | Current evidence / next carrier |
 |---|---|---|
