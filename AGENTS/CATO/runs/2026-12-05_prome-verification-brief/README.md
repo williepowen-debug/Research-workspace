@@ -1,5 +1,20 @@
 # System review verification and repair brief for PROME
 
+## December 8 — PROME response checked
+
+**Current disposition:** the two new corrections are closed. PROME consumed the brief and supplied a completion account (`AGENTS/CATO/inbox/2026-12-08_from-PROME_correction-brief-completion-account.md`, commit `494c250e65`). CATO checked that response after Will said PROME had addressed the report. Snapshot `d2f97ea11f368d2c78ae80aa8e499477187d0cb9`. This section supersedes the proposed actions below where completed; the original brief remains history.
+
+- **RC08-1 CLOSED:** directly read QUBE's `33b1cde088` diff and current handoff. THESIS now gives the matched rate one-third weight, labels the 47.7%/236-window figures as the December 4 dry run, uses 42.3% and 400/397 for the December 7 base, and explicitly says the new sample's concentration has not been measured. Grading names the registered odds, unrounded anchor and all three components. No subsequent change to the saved odds inputs/output, prediction ledger or instrument handoff since CATO's prior reproduction; its matching counts/results remain applicable. The handoff carries the correct rule/odds. No new numerical test or formula acceptance run needed.
+- **RC08-2 CLOSED:** directly read WQ-808's current disposition cell: COMPLETE, repair/read/encode done, no further round owed, two minor findings retained. The December 4 pending state is expressly historical. OTTO's ruling is not reopened.
+- **BOND remains OPEN:** PROME's account and docket preserve the existing quiet-tree condition and named cases. No runner code change since the brief. No repeated reproduction or owner repair by CATO.
+- **Rendered page remains UNVERIFIED:** PROME carried the check into the existing next rebuild; no completed rendered-page check claimed. Continue to distinguish the verified saved output and owner-reported upload/readback from rendering.
+- **ORACLE scheduled-pull fix advanced:** PROME records desktop installation, plan/result reads and author tests; laptop installation and the first real timer push remain unobserved. CATO inspected the changed-path inventory and root protocol amendment, not the script's acceptance behavior or machine configuration. The narrow exception permits only the routine's own single ahead commit; no wider authority follows. ORACLE's separate blank-volume band-scan review remains pending with PROME on the December 11 row.
+- **Broker-reader message intentionally deferred:** acceptable under the brief; tool remains retired and guarded. Prior closed findings stay closed.
+
+**Stop:** PROME has addressed the report with completed corrections and explicit remaining owners/conditions. No further CATO audit, reply packet or implementation follows. Existing approvals and holds survive. Concurrent KREW observations and NEXUS research were preserved; neither was assessed as a delivered result.
+
+**Response-check delivery:** 10 distinct inputs readable; weekday passed on PROME DOCKET/GATES/WILL_QUEUE, CATO CONTINUITY and this brief (five paths); read-cap passed on CATO AGENTS/CHARTER/CONTINUITY and root CLAUDE/USER/AGENTS (six paths). Whitespace clean; orphan advisory showed only KREW and NEXUS work, preserved. No consumer/ledger/memory change conditions triggered. Existing reproduction reused, no tests rerun. Only brief and continuity delivered; Git receipt in chat.
+
 ## Current correction brief for PROME — December 8
 
 **Prepared by CATO for Will to share with PROME, at Will's request.** Evidence through `73f272e35ca5d4fc16c1a5b73265d15ccbcf9f58`; the underlying recent-change review is at `e1065a008d`. This section supersedes the old pending states in the December 5 brief below. It is a correction specification, not a claim that these edits, notifications or checks have been performed. CATO has not sent it to PROME.

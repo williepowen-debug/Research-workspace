@@ -2,13 +2,13 @@
 
 ## Next session
 
-**Orient and await Will.** [PROME correction brief, December 8](runs/2026-12-05_prome-verification-brief/README.md#current-correction-brief-for-prome--december-8) authored for Will to share; not sent by CATO. Specifies RC08-1 QUBE disclosure/grading edits, RC08-2 PROME's stale WQ-808 completion cell, existing BOND/ORACLE follow-through, page verification limits and optional retired-tool label cleanup. Owner repairs and sends were not performed. [Recent-change review](runs/2026-11-24_2244_recent-commit-accuracy.md#december-8--recent-commits-and-changes) retains the wider assessment; settled findings remain closed. No unrelated work activated.
+**Orient and await Will.** [December 8 PROME response checked](runs/2026-12-05_prome-verification-brief/README.md#december-8--prome-response-checked): RC08-1 QUBE disclosure/grading and RC08-2 WQ-808 completion text verified closed. BOND repair, rendered-page check and ORACLE band-scan review retain their existing owners/conditions. ORACLE scheduled-pull fix is reported installed on the desktop; laptop setup and first real timer push unobserved. Broker label cleanup deliberately deferred, tool remains retired. No reply or new CATO work owed.
 
 **Current judgment (December 8):** more testable instrument forecasts, better willingness to reduce unsupported bearish conviction, and actual finish/stop decisions on repair efforts. Forecast advantage and first-pass reliability remain unproved. Continue approved work and its existing grading; reconcile current explanations rather than add machinery. Advice, not a new ruling or recurring evaluation.
 
 ## Latest assessed system state
 
-[December 8 review](runs/2026-11-24_2244_recent-commit-accuracy.md#december-8--recent-commits-and-changes), snapshot `e1065a008d`: selected records/code and saved QUBE-output reproduction, not fresh external-source or whole-fleet verification. OTTO's final authorized read passed with residue and its rule is encoded; broker reader RETIRED under WQ-855. ORACLE's separate two-machine fix is authorized under WQ-859, not demonstrated delivered in this review. Earlier KREW research limitations, owner obligations and unreassessed findings remain in the report. Check relevant subsequent changes on a new assignment; this snapshot is not live certification.
+[December 8 review](runs/2026-11-24_2244_recent-commit-accuracy.md#december-8--recent-commits-and-changes), snapshot `e1065a008d`: selected records/code and saved QUBE-output reproduction, not fresh external-source or whole-fleet verification. OTTO's final authorized read passed with residue and its rule is encoded; broker reader RETIRED under WQ-855. ORACLE's WQ-859 fix subsequently advanced to reported desktop installation; exact verification limits are in the response check above. Earlier KREW research limitations, owner obligations and unreassessed findings remain in the report. Check relevant subsequent changes on a new assignment; this snapshot is not live certification.
 
 ## Surviving work and approval boundaries
 
