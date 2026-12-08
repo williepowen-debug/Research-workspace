@@ -33,3 +33,4 @@ receipt_date	correction_id	action	note
 2026-11-30T04:33Z	COR-20261129-02	APPLIED	artifact=AGENTS/NEXUS/STATUS.md#R10; validation_ref=AGENTS/NEXUS/research/2026-11-29_sunday-night/RECORD.md#4; scope=R10 UF share about 89 not about 90, 784M labelled nine months, Q3 ex UF 258M added; 
 2026-12-06T03:24Z	COR-20261202-01	APPLIED	artifact=AGENTS/NEXUS/STATUS.md#R3; validation_ref=AGENTS/NEXUS/research/2026-12-01_otto_review/RECORD.md#C3; 
 2026-12-06T03:24Z	COR-20261202-02	NO-OP	scope=NEXUS carries no DEWEY border-state figure or repossession-flag claim, cards 009 and 016 logged noted; 
+2026-12-08T14:15Z	COR-20261207-10	NO-OP	scope=WALTER card 007 row 1 hull names and belonging-to wording. No NEXUS surface carries the hull names or Sinokor-managed: STATUS T-10/T-29 says only Sinokor action. grep 2026-12-08; 
