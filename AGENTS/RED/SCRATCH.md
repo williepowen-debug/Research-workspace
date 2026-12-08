@@ -1,30 +1,32 @@
 # RED SCRATCH — canonical session handoff
 
-**S78 HANDOFF — written 2026-12-05 22:08 ET (from `date`). Desktop, Claude Code, Opus 5.5 (`claude-opus-5-5`). PROME prome-ba Saturday catch-up (Will's 21:36 ET word; brief `PROME/reports/2026-12-05_saturday-catch-up/BRIEF.md`); launched from `PROME/`, all four instruction files read explicitly to `eof: true` (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, RED CLAUDE.md 5) plus the brief (2). First ending of 12/05: full W1–W10, push skipped per the brief (PROME pushes). The S77 handoff is in git history (`git log -p -- AGENTS/RED/SCRATCH.md`).**
+**S79 HANDOFF — written 2026-12-08 09:1x ET (from `date`). Desktop DESKTOP-BC6EF81, Claude Code, Opus 5.5 (`claude-opus-5-5`). Will's direct boot from `AGENTS/RED` ("resolve the Git root, read root CLAUDE.md, AGENTS.md, USER.md, local CLAUDE.md, follow startup, recover work and approvals, report missing dependencies"). No local AGENTS.md exists. First ending of 12/08: full W1–W10. The S78 handoff is in git history (`git log -p -- AGENTS/RED/SCRATCH.md`).**
 
-## CHANGES SINCE (S77 19:2x ET 12/04 → S78 21:59 ET 12/05)
-- Will ruled WQ-841 A at 19:44 ET 12/04 (CHG-057 STRONG list widened, forward only). Verified at `PROME/WILL_QUEUE.md` row 841.
-- Nvidia: no 10-Q or 8-K at EDGAR 22:01 ET 12/05 (RED read); FT 12/05 'filing delay raises new questions' and House testimony titles (card 20261205-003, unread).
-- CoreWeave 5Y 1,211 bp clean [12/04, LIQUID DTCC, PROVISIONAL], CRWV 47.94 −12.23%; HY 348 [12/03], 12/04 cell Mon 12/07. Blue Owl −4.06%, Apollo −3.03% vs QQQ −2.64% [12/04 vendor].
-- ISHM: November Class 8 orders a record (ACT 57,100 prelim), issuers call it deferred replacement plus EPA 2027 pre-buy.
+## CHANGES SINCE (S78 22:0x ET 12/05 → S79 09:1x ET 12/08)
+- SpaceX 8-K (12/04 16:13 ET): definitive Apollo GPU master lease signed 12/01, up to about $51.3B, about 8.28%, 15% initial rent (card 20261207-013).
+- CoreWeave: $3.0B equity 12/07 at $60 with $95 warrants, settles 12/09; the $4.3B DDTL 4.5 loan NOT entered per the prospectus (card 006); S+300 at 98.75 is a newsletter claim (card 018).
+- Oracle Jupiter $18B: banks shopping slices after a sale-restriction deadline (Semafor via relays, CLAIM, card 018).
+- Nvidia: −7% at the 12/07 open on a CBS FARA report (not charged); CBS Mellanox 2020 China-agreement report; one classified House Intelligence hearing Thu 12/10 (correction 005); 10-Q unfiled at the 12/07 close.
+- HY 355 [12/04] +7, BB 210 +6, CCC 1,358 +8 (FRED). VIX 23.26 [12/07 close, WALTER]. US funding lapses after midnight Fri 12/11 (reported, card 015).
+- ORACLE packet 12/07: US land strike on Iran by 12/15, crowd about 41 vs FALCON about 20.
 
-## WHAT I DID (S78)
-- **WQ-841 A encoded** in `workbook/CHALLENGES.tsv` CHG-RED-057, in the wording Will was shown, with RED's observable reading of 'GPU loan, backed', 'a second', 'stalls', 'the export rule' and 'names a discount'; two ambiguities flagged to PROME (ML-RED-355). New letter NOT MET tonight. No grade made.
-- Challenged LIQUID's and BROCK's 12/04 'one name' reads, MODERATE on framing, WEAK on conclusion (ML-RED-354; packets to LIQUID, BROCK, TERRY). HOMER (Arbor share) and CARL (payrolls, Dollar General): concur, no packet; both state their own limits.
-- Inbox 2 → 0 (PROME ruling packet acted; ISHM noted → KB-RED-121 combo:real-economy-demand). 6 board_log rows; board_log rotated 63.4% → 59.9%. COR-20261205-05 NO-OP. STATUS folded 87% → 70% (S75–S77 headers). NEXUS vS78 (vS77 rotated). Basis re-hashed (root CLAUDE.md WQ-847 B; fetch.py rounding join, no RED series affected).
+## WHAT I DID (S79)
+- Boot in full: pull refused on DAEDALUS's dirty `runs/GATE_LOG.tsv` (not RED's): stopped per procedure, fetched; local == origin/master, nothing missed. boot.py, 9a, 9c, 9e, 9f run; 9d base rates run (FT-11 🔴 drift, carried to the 12/15 CHG-055 re-review; others 1.0–1.2x).
+- CHG-RED-057 read against the WQ-841 A letter: NOT MET (KB-RED-109 S79 members). RED-30's SpaceX leg closed. ML-RED-354 test NOT MET, converged with LIQUID (ML-RED-356).
+- Corrections COR-20261207-05 and -10 receipted NO-OP. 10 board_log rows; board_log rotated 65.4% → 59.8%. ORACLE packet → `inbox/processed/`.
 
 ## NEXT SESSION (dated, ordered)
-1. 🟠 **Thu 12/10 morning wake (D:L1455):** (a) the Nvidia 10-Q (due Wed 12/09 17:30 ET) or its absence against O1–O7 (`research/2026-12-04_S77_NVDA_NT10Q_GRADE_AND_10Q_TREE.md`), CHG-057 interim read on the letter now in force (funding-named cut, or the WQ-841 A routes as encoded); (b) November CPI 08:30 ET against RED-28 (`research/2026-12-04_NOV_CPI_DECISION_TREE.md`), then the discretionary re-derivation with the input ledger in STATUS.
-2. 🟡 Mon 12/07: the 12/04 ICE cell (LIQUID) tests ML-RED-354: HY +10bp or more with BB leading breaks 'one name'.
-3. 🟡 12/09 FOMC · **12/15 CHG-057** (Oracle Q2, RED-31), CHG-055 · 12/16 CHG-059 · 12/17 Class 8 finals (KB-RED-121) · 12/21 CHG-054 · 12/31 RED-25/26/27/30/32.
-4. 🟡 Owed, undated: DAEDALUS sweep 8 asks (OUTCOME_SPEC, VX-RED-012, WATCHLINES header), target 12/15 · KB review debt (16 past Stale_By) · ledger staleness WATCHLINES, OUTCOME_SPEC, VX · CRL-29 ruling to CARL by 1/20/2027 · decoupling-test apparatus defect.
+1. 🟠 **Thu 12/10 morning wake (D:L1455):** (a) the Nvidia 10-Q (due Wed 12/09 17:30 ET) or its absence against O1–O7 (`research/2026-12-04_S77_NVDA_NT10Q_GRADE_AND_10Q_TREE.md`) and RED-32's letter; CHG-057 interim read on the letter now in force; (b) November CPI 08:30 ET against RED-28 (`research/2026-12-04_NOV_CPI_DECISION_TREE.md`), then the discretionary re-derivation with the STATUS input ledger. ⚠️ FOMC Wed 12/09 lands the day before; a mechanical fire on 12/09 would bar a discretionary re-derivation on 12/10 (charter).
+2. 🟡 Before 12/10: PROME to confirm RED's two WQ-841 readings (memo `PROME/inbox/2026-12-05_from-RED_catch-up.md`, unfiled at 09:1x ET 12/08).
+3. 🟡 12/15 CHG-057 (Oracle Q2, RED-31), CHG-055 (carry with it: FT-11's 🔴 base-rate drift at S79 9d, last-120 10.8% vs recorded 4.2, 2.6x: re-review the row's selectivity credential, never auto-re-cut) · 12/16 CHG-059 · 12/17 Class 8 finals (KB-RED-121) · 12/21 CHG-054 · 12/31 RED-25/26/27/30/32.
+4. 🟡 Owed, undated: DAEDALUS sweep 8 asks (OUTCOME_SPEC, VX-RED-012, WATCHLINES header), target 12/15 · KB review debt (17 past Stale_By) · ledger staleness WATCHLINES, OUTCOME_SPEC, VX (52–53d) · VX 5 of 13 live vectors >45d · CRL-29 ruling to CARL by 1/20/2027 · decoupling-test apparatus defect.
 
 ## OPEN THREADS
-- PROME to confirm RED's two readings of WQ-841 A ('a second' = one further loan after ZanKore; 'the export rule' = the 11/19 four-country BIS rule). If either is read the other way it goes to Will before 12/10.
-- Why Blue Owl rose 4.67% on 12/03 (decides reversal vs reaction on 12/04).
+- WQ-841 readings ('a second'; 'the export rule'), and the S79 reading that a closed loan trading below par (Jupiter) is not a stall under (c). PROME verifies; anything read as moving the trigger goes to Will.
+- Blue Owl +4.67% on 12/03: BROCK's, unresearched; RED does not chase it.
 
 ## PENDING WILL-DECISIONS
-- None of RED's. (The WQ-841 readings go to PROME first; a change to what triggers STRONG would go to Will.)
+- None of RED's.
 
 ## GIT STATE
-S78 commits path-scoped under `AGENTS/RED/` plus carve-out ① packets (LIQUID, BROCK, TERRY inboxes; PROME memo). Not pulled, not pushed (brief: PROME pushes). Other desks' dirty paths present, not RED's.
+S79 commits path-scoped under `AGENTS/RED/`. Other desks' dirty paths present (DAEDALUS `runs/GATE_LOG.tsv`), not RED's. Push via `scripts/safe-push.sh` at closeout.

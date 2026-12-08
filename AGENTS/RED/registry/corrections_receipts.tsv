@@ -152,3 +152,5 @@ receipt_date	correction_id	action	note
 2026-12-04T15:22Z	COR-20261203-01	NO-OP	scope=RED cites the claims 181K level only, unchanged by the correction; 
 2026-12-04T15:22Z	COR-20261203-02	NO-OP	scope=RED WL-08 is display only on closes, no RED surface cited card 001 clause; 
 2026-12-06T03:03Z	COR-20261205-05	NO-OP	scope=no RED surface carries the 9 to 11 bps five-bank range (grep of AGENTS/RED md and tsv, 2026-12-05 S78); 
+2026-12-08T14:15Z	COR-20261207-05	NO-OP	scope=no RED surface carries the Huang hearing calendar, noted in the S79 board_log only; 
+2026-12-08T14:15Z	COR-20261207-10	NO-OP	scope=no RED surface carries the 11/22 hull names, the STATUS War row cites Iran's 11/1 Sinokor notice and is unaffected; 
