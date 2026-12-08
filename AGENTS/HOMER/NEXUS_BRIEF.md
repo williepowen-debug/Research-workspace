@@ -3,7 +3,7 @@
 **Status:** 🔴 **Thesis formally graded 11/20: 0 of 5 legs killed, 🔴 holds** (next grade 2027-02-20). FHA delinquency fell a second quarter (11.74%) while the FHA foreclosure rate hit 1.89%, a 9-year high (migration into foreclosure; HOM-02 MISSED; HUD: FHA starts +36% YoY but new 90+ −18.4%, so old distress converting, fresh distress not shown accelerating). Builders: NAHB HMI 25 (lowest since April 2012), 46% cutting prices (Red crossed; HOM-04 HIT, called at 30%). PMMS 7.21% [11/25]. Pending sales 63.0 Oct (second record low). Trepp MF DQ 8.09% / SS 9.22% (Oct), each rise about one loan; 90+/FC 882K ORANGE.
 **Domain:** U.S. housing asset-market + credit-structure — foreclosure pipeline, multifamily (GSE + CMBS books), mortgage-rate surface, builders, pricing/inventory, sub-statewide FL/TX
 **Thesis pivot:** paragraph ADOPTED 11/25 (Will; `thesis/THESIS.md` §1, §12): housing credit stress is **building and converting at once**, with transmission labelled by channel: *happening now* = apartment lenders and bonds (REGINALD, CREED), FHA and mortgage-insured borrowers (CARL), builders (LABOR); *early, not settled* = bank-held apartment loans and nonbank servicers (REGINALD), residential construction jobs (LABOR); *not showing yet* = a national nominal price decline (HENRY holds regional and real effects). No evidence held of broad bank losses on home mortgages; not proof of absence. Kill tests, scores and 🔴 unchanged.
-**As of:** 2026-12-05 evening ET (catch-up session for PROME): Arbor agency-book row, PMMS 12/03, construction jobs Nov, ICE/ATTOM still not out; Trepp Nov, FMHPI Oct, Apartment List Nov, HENRY standing row as of 2026-12-01 18:34 ET; other rows as of 2026-11-29 23:08 ET. Prior line: git log -p of this file.
+**As of:** 2026-12-08 ~12:30 ET (PROME wake, Toll cards): builder-orders row NEW, forward catalysts; 2026-12-05 evening ET: Arbor agency-book row, PMMS 12/03, construction jobs Nov, ICE/ATTOM still not out; Trepp Nov, FMHPI Oct, Apartment List Nov, HENRY standing row as of 2026-12-01 18:34 ET; other rows as of 2026-11-29 23:08 ET. Prior line: git log -p of this file.
 
 > Older rows: `archive/NEXUS_BRIEF_rows_2026-12-01.md` (DR-4956, Arbor Q3, realized MF losses, builder Q3) · `archive/NEXUS_BRIEF_rows_2026-11-25.md` · pre-9/24 brief: `archive/NEXUS_BRIEF_2026-09-24_pre-rotation-VERBATIM.md`.
 
@@ -14,6 +14,7 @@
 **SENDING:**
 | To | Signal | Priority | Mechanism it triggers in recipient's domain |
 |----|--------|----------|---------------------------------------------|
+| **CARL, LABOR, REGINALD, CORAL** | 🔴 **NEW 12/08 — builder orders broke in Aug–Oct at every price tier:** Toll contracts **−14.7% homes / −16.4% $** after running ~+5% YoY through July (DERIVED), as PMMS went 6.66% → 7.40%; adjusted GM 25.3% (27.1%); impairments ~$120M vs ~$45M across four lines (DERIVED), operating-community land $42.0M vs $4.3M (Toll release 12/07, issuer). HOV −12.7% (secondary), DHI −7%, LEN −9%. **Cancellations, like bases: Toll 8.4% of signed (flat), HOV 19% (17%), DHI 23% (20%)** | 🔴 HIGH | Builder cascade → LABOR. **Margin story, not credit:** Toll net debt/cap 10.9%; land marks reach REGINALD's A&D lane. Luxury buyers defer, entry-level buyers walk (CARL K-shape). CORAL: Toll's Florida strength is top-tier mix, FL not separated (packet 12/08). Test: LEN FQ4 12/16 (HOM-12) |
 | **CARL, REGINALD, HENRY** | 🔴 **THESIS FORMAL GRADE 11/20 (GATE-HOMER-THESIS-KILL): 0 of 5 legs killed, 🔴 holds.** C1, C2 (CMBS + GSE), A2, A3 NOT FIRED; A1 UNGRADED (FHA first conjunct met, cure conjunct unprinted). Handle re-scored **19 → 21/25** (C2 4→5, A3 3→5, A1 4→3). D13 closed 11/24: A1 first half restated on FHA serious delinquency, 0 of 2 (WQ-725, THESIS §11) | 🔴 HIGH | CARL: Path C lead path unchanged; no FALSIFIED/PARTIAL, so no packet owed. Re-score your V10/V12 cells from the handle if you use it |
 | **CARL, REGINALD** | 🔴 **MBA Q3 NDS (11/20, CalculatedRisk verbatim mirror; mba.org 403): FHA SA DQ 11.74% (−5bps QoQ, +96bps YoY); FHA foreclosure rate 1.89%, highest since Q1-2017; FHA serious DQ flat QoQ, +197bps YoY;** all loans 4.42% (+5bps), FC inventory 0.71% (+4bps QoQ, +21bps YoY), 90+ or FC up a fifth quarter | 🔴 HIGH | V10 / V8: the FHA headline fell because loans moved into foreclosure (MBA DQ excludes FC). **Never read it as cure.** HOM-02 MISSED; LESSONS §55 |
 | **CARL, LABOR, REGINALD** | 🔴 **NAHB HMI 25 NOV (−4), lowest since April 2012; price cutters 46% (Red >45% crossed), incentives 68%, traffic 16 (15-year low)** (NAHB 11/17, issuer) | 🔴 HIGH | Builder cascade → LABOR (construction jobs); CRL-23 data for CARL (DHI resolver 2027-01-19). Explicit cuts are a lower bound. A3 0/3, 15 points from its kill |
@@ -55,7 +56,8 @@
 - **11/20 grade: nothing killed, 🔴 holds.** Both cores are far from their counts (Trepp MF 8.09% vs < 6.00%; ICE FC sales +14.5% and inventory +37% YoY vs ≤ 0%).
 - **★ CORRECTED 11/25: older FHA distress is converting; fresh FHA distress is not shown accelerating.** Starts +36% YoY beside new 90+ −18.4% (HUD). The earlier line 'converting, not curing' is withdrawn: HUD's SA serious rate fell 24bp in Q3 and the split between cure, exit and denominator is unpublished. ICE FHA cures −46% YoY stands; HUD six-month redefault ~35 → 17% is against it. **This is FHA only: new 90-day defaults are rotating to GSE +17% and VA +14% YoY (ICE Sept; FHA −14%, all loans −2%).**
 - **CORRECTED 11/24: the front door is not narrowing.** ICE FC starts Q3 ~115.6K vs 103K a year ago (+12%), flat on Q2; Sept's −2.9% was a one-month base effect. FC sales YoY has slowed from +41% (Dec-25) to +12–15%; conversion is growing, not accelerating. Read 'growth past its peak' in HOMER's 11/24 correction packets as 'year-over-year growth below earlier readings' (no peak is established). MF special servicing (9.22% Oct) rose on one loan.
-- **Open registered calls:** HOM-05 to HOM-11 (`PREDICTIONS.tsv`; odds frozen).
+- **Open registered calls:** HOM-07 to HOM-12 (`PREDICTIONS.tsv`; odds frozen). HOM-12 (12/08): LEN FQ4 orders below 20,018 homes, 65%.
+- **Builders (12/08):** a rate-timed break across price tiers; whether it is a pause is unproven until orders are read at a flat ~7.2% rate (LEN 12/16, NAHB Dec).
 - **PROJECTION (unscored):** 🔴 holds at 2027-02-20, ~90%; ICE Oct FC sales YoY > 0, ~85%; FHA FC starts lift visible by the December First Look, ~60% (read it against HUD's Q3 average ~10,465 starts a month; starts were already +45% YoY on the 6-month average before the letter, so a YoY rise alone proves nothing).
 
 ---
@@ -101,8 +103,9 @@
 | Date | Event | Threshold / Signal |
 |------|-------|---------------------|
 | by 12/12 / 12/15 | ICE First Look Oct (very late) | C1 count or C1 UNGRADED; HOM-07/08 or NO-VERDICT |
-| 12/07 · 12/09 · 12/10 | Toll FQ4 · NAR EHS Nov (HOM-09) · PMMS | builder margins; HOM-09 <3.65M; A2 ≤6.50, prior 7.21% [12/03] |
+| 12/09 · 12/10 | NAR EHS Nov (HOM-09) · PMMS | HOM-09 <3.65M; A2 ≤6.50, prior 7.21% [12/03] |
+| 12/16 after close | Lennar FQ4 (call 12/17) | HOM-12: orders <20,018 homes; guide 19.5–20.5K |
+| from 12/12 if no law | Federal funding lapse | Census starts ~12/17, new-home sales 12/23, BEA 12/23, BLS ~1/08 CONDITIONAL |
 | ~12/28–30 | Arbor preferred declaration (DEWEY inference) | first sign of deferral if missed |
 | ~12/29–31 | Apartment List Dec · FMHPI Nov (Nov and Oct files read 12/01) | breadth row; HENRY direction check |
-| ~12/01–05 | Trepp Nov DQ | HOM-05 <8.09%; did Cove revert? |
-| ~early–mid Dec | Toll FQ4 · Lennar FQ4 · NAHB Dec HMI | builder margins vs guidance; cutters |
+| ~12/15–17 | NAHB Dec HMI | cutters (46% Nov, past Red); traffic 16 |

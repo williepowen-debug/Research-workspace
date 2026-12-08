@@ -1,33 +1,41 @@
-# HOMER SCRATCH — 2026-12-05 (ruling-encode session for PROME, Saturday night; written 2026-12-05 23:42 ET)
+# HOMER SCRATCH — 2026-12-08 (PROME wake on the Toll cards; written 2026-12-08 12:07 ET)
 
-**Runtime/session:** Claude Code, Opus 5.5 (`claude-opus-5-5`), session label homer-e705, spawned by PROME (session 6b63fab7, context e7058fbf, laptop) on Will's word 23:37 ET; brief `PROME/reports/2026-12-05_rulings-encode/BRIEF.md`. No pull, no push (PROME pushes). Prior handoff (12/05 catch-up, 21:54 ET): `git show a77befe454:AGENTS/HOMER/SCRATCH.md`.
+**Runtime/session:** Claude Code, Opus 5.5 (`claude-opus-5-5`), spawned by PROME (prome-92, desktop) ~11:59 ET, Tier 1 follow-up on WALTER cards SIG-W-20261208-003 and -011. Brief `PROME/reports/2026-12-08_tuesday-due-rows/BRIEF.md`. No pull, no push (PROME pushes). No SEC calls today (WILL_QUEUE 860). Prior handoff: `git show 974f306933:AGENTS/HOMER/SCRATCH.md`.
 
 ## Done
 
 | Item | Result |
 |---|---|
-| WQ-853 B (Will 23:29 ET, verified at `PROME/WILL_QUEUE.md` § RECENTLY DONE row 853) | **ENCODED:** `thesis/THESIS.md` §3 C2 Fannie line (every GSE channel kill paired with the provision, no 0.50% precondition) and §7 V7 to V10. No past grade re-graded; C2 GSE 0 / 3. Formal-grade docket row 32 notes V7 to V10 |
-| Inbox | 3 → 0: ruling packet; PROME Treasury-link correction (no old-form use since 12/01; `fetch_series.py` docstring corrected, selftest 15/15); SIG-W-20261205-008 Citizens date (CORAL's), COR-20261205-08 NO-OP receipt |
+| Toll FQ4 | Read at the issuer release (investors.tollbrothers.com, 200). BUILDER rows 2026-12-08 (TOL ×3, HOV secondary). Docket row 29 rolled to FQ1-2027 (~2/17-24) |
+| Cancellation basis | WALTER compared Toll's 3.8% of BACKLOG with HOV/DHI gross rates. Like basis: Toll 8.4% of signed (8.3%) · HOV 19% · DHI 23% |
+| Lennar | FQ4 12/16 after close, call 12/17 11:00 ET (relays of Lennar 12/02 release). Row 30 re-keyed. **HOM-12** registered: orders <20,018, 65% |
+| Funding lapse (PROME packet) | Docket rows 11, 12, 35, 57, 64 CONDITIONAL; FHFA 12/29 not (published in 2025 lapse, INFERRED) |
+| Packets | CORAL (Toll Florida, info) · TERRY (four-part line) |
+| Inbox | 6 → 0 (1 PROME + 5 WALTER) |
 
-No band level, kill level or count changed.
+## Stops and gaps
+
+- **investing.com: HTTP 403 (3 bytes) to the browser-style client, 12/08 12:00:38 ET.** A stop for good. Toll's call text is unread by HOMER; call figures (incentives ~9%, Florida/Texas regions, "very challenging" into December) are WALTER's read of a site summary.
+- No one-try made on MBA or any DOCKET line 1465 source.
 
 ## Due next (in order)
 
-1. **ICE October First Look**: check each session; **12/12** C1 dead if none; **12/15** HOM-07/08 NO-VERDICT if none. If it prints, grade both from the release table (rules in the rows).
-2. **12/07** Toll FQ4 (row 29) · **12/09** NAR EHS (**HOM-09**) and MBA wk 12/04 · **12/10** PMMS · **~12/07-14** ICE Monitor Dec (cure band) and Trepp Nov MF special servicing (vs 9.22%).
-3. **Not read tonight (bounded session):** Realtor.com Nov (row 10), Texas trustee list (row 34), Redfin weekly (row 38), Las Vegas Realtors Nov (~12/06, row 45), LGI Nov closings, nonbank servicer rating-action search (row 3). ATTOM Q3/Sept/Oct: still 404 (checked 12/05).
-4. **DAEDALUS sweep #4 items: DONE** (WQ-853 B encoded 12/05; THESIS §7 V7 to V10). Apply them at every GSE count (§9) and at the 2027-02-20 grade.
-5. Flood: first credit read is ICE November data (late Dec at earliest); flood basin ZIP read (row 56) ~12/10-17; county ZHVI Nov ~mid-Dec.
-6. Arbor dated tests: preferred declaration ~12/28-30 (DEWEY inference); Fannie/Freddie MF Nov ~12/22-30 (HOM-11) read with the DUS concentration in mind.
+1. **12/09** NAR EHS Nov (**HOM-09**) and MBA wk 12/04 · **12/10** PMMS · ICE October First Look: **12/12** C1 dead if none; **12/15** HOM-07/08 NO-VERDICT if none.
+2. **~12/08-14** ICE Monitor Dec (cure band), Trepp Nov MF special servicing (vs 9.22%).
+3. **~12/15-17** NAHB Dec · **12/16** Lennar FQ4 → grade **HOM-12** from the release; read orders, cancels, incentives, Q1 guide.
+4. **From 12/12, if no law:** check Census/BEA/BLS release status before each conditional row's date.
+5. Not read 12/05 or 12/08 (bounded): Realtor.com Nov (row 10), Texas trustee list (row 34), Redfin weekly (row 38), Las Vegas Realtors Nov (row 45), LGI Nov closings, nonbank servicer rating-action search (row 3). ATTOM Q3/Sept/Oct not re-checked 12/08.
+6. Flood: first credit read is ICE Nov data (late Dec); flood-basin ZIP read (row 56) ~12/10-17. Arbor: preferred declaration ~12/28-30; Fannie/Freddie MF Nov ~12/22-30 (HOM-11).
 
 ## PLAN OF RECORD (Will 2026-11-25 17:19 ET; carry until done)
 
-Script 1 `tools/fetch_series.py`: keep or delete by the end of the December refreshes (ran PMMS and Treasury 12/05, selftest 15/15). Script 2 `tools/filing_reader.py`: use at the Q4/10-K servicer filings (~Feb 2027). Step 6 CLOSED, NOT DONE.
+Script 1 `tools/fetch_series.py`: keep or delete by the end of the December refreshes. Script 2 `tools/filing_reader.py`: use at the Q4/10-K servicer filings (~Feb 2027).
 
 ## Carry by name until closed
 
 - If REGINALD's reconcile reply names a different bank figure, carry theirs.
-- TERRY's answers: corrected FHA packet; 12/01 Trepp/FMHPI packet; 12/05 Arbor DUS packet · Freedom 10% note use of proceeds unread ($540M due January 2027) · OBLIGATIONS_OTHERS B11, B13, B14.
+- TERRY's answers: corrected FHA packet; 12/01 Trepp/FMHPI; 12/05 Arbor DUS; **12/08 builder-orders packet** · Freedom 10% note use of proceeds unread ($540M due January 2027) · OBLIGATIONS_OTHERS B11, B13, B14.
+- Toll's FY JV impairments $113.9M: multifamily link UNVERIFIED; read the 10-K when SEC calls resume.
 - A1: re-ask PROME if ICE skips its Dec, Jan AND Feb editions.
-- Lesson candidates (not yet in LESSONS): HOM-05 single-loan cure story priced over the base rate; HOM-06 discounting a fast run rate for revision noise; 12/05: a first-print superlative (Oct construction jobs) carried to NEXUS and erased by revision a month later (LESSONS §22 class, n+1).
+- Lesson candidates (not yet in LESSONS): HOM-05 single-loan cure story priced over the base rate; HOM-06 discounting a fast run rate for revision noise; 12/05 first-print superlative carried and erased (§22, n+1); **12/08 a peer's cross-company ratio compared two different denominators (cancellations of backlog vs of gross contracts): check the basis of each leg before carrying a comparison (§49 class).**
 - No new kill tests, bands or rules (Will 11/24 23:33 ET).
