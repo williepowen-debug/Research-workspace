@@ -1,0 +1,23 @@
+fixtures added in v5: 19 + producer-format 9
+FAIL sep U+000B
+FAIL sep U+000C
+FAIL sep U+001C
+FAIL sep U+001D
+FAIL sep U+001E
+FAIL sep U+0085
+FAIL sep U+2028
+FAIL sep U+2029
+FAIL not-a-record AGENTS/BOND/registry/CLOSEOUT_LOG.tsv_notes.md
+FAIL not-a-record AGENTS/BOND/registry/CLOSEOUT_LOG.tsv.bak
+FAIL not-a-record AGENTS/BOND/registry/closeout_runs/../../STATUS.md
+FAIL header 1, two pairs
+FAIL REAL producer report() output, U+000B inside a text line, live hit after → FINDINGS
+FAIL REAL producer report() output, U+000C inside a text line, live hit after → FINDINGS
+FAIL REAL producer report() output, U+001C inside a text line, live hit after → FINDINGS
+FAIL REAL producer report() output, U+001D inside a text line, live hit after → FINDINGS
+FAIL REAL producer report() output, U+001E inside a text line, live hit after → FINDINGS
+FAIL REAL producer report() output, U+0085 inside a text line, live hit after → FINDINGS
+FAIL REAL producer report() output, U+2028 inside a text line, live hit after → FINDINGS
+FAIL REAL producer report() output, U+2029 inside a text line, live hit after → FINDINGS
+PASS REAL producer report() output, runner records only (FF inside) → RAN
+OLD code fails 20 of 21 v5 checks

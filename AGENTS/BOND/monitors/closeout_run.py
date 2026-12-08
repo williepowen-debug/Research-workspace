@@ -43,6 +43,16 @@ v4 2026-11-29 night (DOCKET L1321; both causes of the 11/29 fix-now C12 FAILED):
      tracked files IN SCOPE instead; a commit outside the scope leaves it unchanged, a change to
      an in-scope file (committed or not) still moves it.
 
+v5 2026-12-08 (DOCKET L1321; CATO AGENTS/CATO/runs/2026-12-05_prome-verification-brief/ section 3,
+  acceptance conditions AGENTS/BOND/analysis/2026-12-08_due-row/RUNNER_REPAIR.md):
+ 11. the self-scan parser used str.splitlines(), which also breaks on FF, VT, FS/GS/RS, NEL, LS and PS
+     inside a quoted source line; the pair positions shifted and a live hit could be lost (RAN where
+     FINDINGS was due). Now: split on "\n" only (the producer's print() delimiter), and a hit-shaped
+     line right after a block's declared pairs marks the parse incomplete (fail closed);
+ 12. prefix matching exempted any path that merely STARTS WITH CLOSEOUT_LOG.tsv (e.g.
+     CLOSEOUT_LOG.tsv_notes.md). Now: the log is matched exactly, closeout_runs/ by directory
+     prefix, and a path with a ".." segment is never exempted.
+
   THIS SCRIPT DOES NOT CERTIFY THE CLOSEOUT. It certifies that the mechanical
   steps EXECUTED, what they returned, and that nothing moved between the run and
   the commit. Whether STATUS says something true is judgement, listed as such.
@@ -133,7 +143,9 @@ def classify_claim(rc, out, acked: bool) -> str:
     return "RAN"
 
 
-# the runner's OWN records: they quote the --superseded args by design and are never a live surface
+# the runner's OWN records: they quote the --superseded args by design and are never a live surface.
+# v5 (2026-12-08, L1321, CATO 12/05 defect 2): an entry ending in "/" is a DIRECTORY prefix; any other
+# entry is an EXACT path. A sibling such as CLOSEOUT_LOG.tsv_notes.md is no longer exempted.
 RUNNER_RECORDS = ("AGENTS/BOND/registry/closeout_runs/", "AGENTS/BOND/registry/CLOSEOUT_LOG.tsv")
 _STALE_HDR = re.compile(r"🔴 STALE ON A LIVE SURFACE.*\((\d+)\)")
 _HIT_LINE = re.compile(r"^ {8}(\S+?):(\d+)  \[")     # consumer_check report(): 8 spaces, path:line, 2 spaces, [
@@ -144,8 +156,12 @@ def self_hits_split(out: str):
        report() prints, after a header stating N, exactly N pairs: a hit line (8 spaces, path:line)
        then its text line. The pairs are read BY POSITION, so a text line that itself quotes a
        hit line (a transcript does) is never read as a hit. complete is False when no header is
-       found or any expected hit line does not parse: the caller must then fail closed."""
-    lines = (out or "").splitlines()
+       found or any expected hit line does not parse: the caller must then fail closed.
+       v5 (2026-12-08, L1321, CATO 12/05 defect 1): records are split on "\\n" ONLY, the producer's
+       print() delimiter. str.splitlines() also broke on FF, VT, FS/GS/RS, NEL, LS and PS inside a
+       quoted source line, which shifted the positions and could lose a live hit. And a hit-shaped
+       line right after a block's N pairs means count and positions disagree: incomplete, fail closed."""
+    lines = (out or "").split("\n")
     stated, paths, ok, i = 0, [], True, 0
     while i < len(lines):
         m = _STALE_HDR.search(lines[i])
@@ -161,8 +177,15 @@ def self_hits_split(out: str):
                 break
             paths.append(h.group(1))
         i += 1 + 2 * n
-    runner = [p for p in paths if p.startswith(RUNNER_RECORDS)]
-    other = [p for p in paths if not p.startswith(RUNNER_RECORDS)]
+        if ok and i < len(lines) and _HIT_LINE.match(lines[i]):
+            ok = False                                # more hit lines than the header stated
+
+    def is_record(p):
+        if ".." in p.split("/"):
+            return False
+        return any(p.startswith(r) if r.endswith("/") else p == r for r in RUNNER_RECORDS)
+    runner = [p for p in paths if is_record(p)]
+    other = [p for p in paths if not is_record(p)]
     complete = ok and stated > 0 and stated == len(paths)
     return runner, other, complete
 
@@ -184,7 +207,7 @@ def classify_self_consumer(rc, out) -> tuple[str, str]:
 def context_lines(out: str, marker: str = "🔴", after: int = 3) -> list:
     """the marker line plus the next `after` lines — consumer_check prints the path and source text
        on the lines FOLLOWING the 🔴 line (CATO BC2: 'the path is absent from stdout and the log')."""
-    lines = (out or "").splitlines(); keep = []
+    lines = (out or "").split("\n"); keep = []     # same delimiter as self_hits_split (v5)
     for i, l in enumerate(lines):
         if marker in l:
             keep += lines[i:i + 1 + after]
@@ -512,6 +535,45 @@ _CC_MIXED = """
   🔴 2 stale reference(s) on YOUR OWN surfaces.
 """
 
+# v5 (L1321): CATO 12/05 reproduce.py shapes. A block of N (hit line, text line) pairs, producer layout.
+_REC = "AGENTS/BOND/registry/closeout_runs/example.md"
+_LIVE = "AGENTS/BOND/workbook/VX.tsv"
+
+
+def _cc_block(pairs, stated=None):
+    body = "".join(f"        {p}:13  [old]\n           {t}\n" for p, t in pairs)
+    return f"     🔴 STALE ON A LIVE SURFACE — send the owner a packet ({len(pairs) if stated is None else stated})\n" + body
+
+
+def _sep_case(sep):
+    """CATO's case: a runner-record text line carries a separator then a hit-shaped fragment; a live hit follows."""
+    return _cc_block([(_REC, "quoted text" + sep + f"        {_REC}:13  [old]"), (_LIVE, "live source text")])
+
+
+_SEPARATORS = ["\x0b", "\x0c", "\x1c", "\x1d", "\x1e", "\x85", " ", " "]
+
+
+def _producer_format_test() -> list:
+    """A5: the REAL producer, scripts/consumer_check.py report(), run in a subprocess and captured as sh()
+       captures it (text=True), with each separator inside a stale text line; a live hit follows."""
+    out = []
+    code = ("import sys, importlib.util\n"
+            "sys.path.insert(0, 'scripts')\n"
+            "spec = importlib.util.spec_from_file_location('cc', 'scripts/consumer_check.py')\n"
+            "cc = importlib.util.module_from_spec(spec); spec.loader.exec_module(cc)\n"
+            "sep = chr(int(sys.argv[1]))\n"
+            f"rec, live = {_REC!r}, {_LIVE!r}\n"
+            "cc.report('value', '18/35', ['17/35'], [(rec, 3, ['17/35'], 'quoted' + sep + '        ' + rec + ':13  [17/35]'),"
+            " (live, 13, ['17/35'], 'live text 17/35')], [], [], [])\n")
+    for sep in _SEPARATORS:
+        rc, txt = sh([sys.executable, "-c", code, str(ord(sep))])
+        ok = rc == 0 and classify_self_consumer(1, txt)[0] == "FINDINGS"
+        out.append((f"REAL producer report() output, U+{ord(sep):04X} inside a text line, live hit after → FINDINGS", ok))
+    rc, txt = sh([sys.executable, "-c", code.replace("'live text 17/35')], [], [], [])", "'record text')], [], [], [])").replace("(live, 13,", "(rec, 13,"), "12"])
+    out.append(("REAL producer report() output, runner records only (FF inside) → RAN", rc == 0 and classify_self_consumer(1, txt)[0] == "RAN"))
+    return out
+
+
 FIXTURES = [
     ("classify: advisory tool crashed (rc None) → FAILED", classify(None, "", "advisory") == "FAILED"),
     ("classify: advisory tool traceback with rc 0 → FAILED (orphan_check exits 0 unconditionally)", classify(0, "Traceback (most recent call last)...", "advisory") == "FAILED"),
@@ -549,6 +611,29 @@ FIXTURES = [
     ("REAL 11/29 night counterexample: a transcript TEXT line quoting another desk's hit line is not a hit → RAN",
      classify_self_consumer(1, _CC_RUNS_ONLY.replace("           args: superseded=[['MIN at 2+ auctions inside 30 days', 'MIN at one or more']]",
                                                      "        AGENTS/DAEDALUS/runs/2026-08-28_WIRING_SWEEP/leg17.md:50  [MIN at 2+ auctions inside 30 days]"))[0] == "RAN"),
+    # v5 (L1321): CATO 12/05 defects, their neighbours, and the kept behaviour
+    *[(f"REAL CATO 12/05 defect 1: U+{ord(s):04X} inside a runner-record text line, live hit after → FINDINGS",
+       classify_self_consumer(1, _sep_case(s))[0] == "FINDINGS") for s in _SEPARATORS],
+    ("REAL CATO 12/05 defect 2: CLOSEOUT_LOG.tsv_notes.md is NOT the runner log → FINDINGS",
+     classify_self_consumer(1, _cc_block([("AGENTS/BOND/registry/CLOSEOUT_LOG.tsv_notes.md", "t")]))[0] == "FINDINGS"),
+    ("self: CLOSEOUT_LOG.tsv.bak is not exempted → FINDINGS",
+     classify_self_consumer(1, _cc_block([("AGENTS/BOND/registry/CLOSEOUT_LOG.tsv.bak", "t")]))[0] == "FINDINGS"),
+    ("self: a directory merely starting with closeout_runs (closeout_runs_old/) is not exempted → FINDINGS",
+     classify_self_consumer(1, _cc_block([("AGENTS/BOND/registry/closeout_runs_old/x.md", "t")]))[0] == "FINDINGS"),
+    ("self: another desk's closeout_runs/ and CLOSEOUT_LOG.tsv are not BOND's records → FINDINGS",
+     classify_self_consumer(1, _cc_block([("AGENTS/VIOLET/registry/closeout_runs/x.md", "t"), ("AGENTS/VIOLET/registry/CLOSEOUT_LOG.tsv", "t")]))[0] == "FINDINGS"),
+    ("self: a '..' path that starts with closeout_runs/ is not exempted → FINDINGS",
+     classify_self_consumer(1, _cc_block([("AGENTS/BOND/registry/closeout_runs/../../STATUS.md", "t")]))[0] == "FINDINGS"),
+    ("self: the exact CLOSEOUT_LOG.tsv and a nested closeout_runs/archive/ file stay exempted → RAN",
+     classify_self_consumer(1, _cc_block([("AGENTS/BOND/registry/CLOSEOUT_LOG.tsv", "t"), ("AGENTS/BOND/registry/closeout_runs/archive/x.md", "t")]))[0] == "RAN"),
+    ("self: ordinary runner-record block → RAN (CATO control)", classify_self_consumer(1, _cc_block([(_REC, "source text")]))[0] == "RAN"),
+    ("self: ordinary live hit → FINDINGS (CATO control)", classify_self_consumer(1, _cc_block([(_LIVE, "source text")]))[0] == "FINDINGS"),
+    ("self: FF inside a runner-record text line with NO live hit → RAN (the separator alone is not a finding)",
+     classify_self_consumer(1, _cc_block([(_REC, "a\x0cb"), (_REC, "c d")]))[0] == "RAN"),
+    ("self: header states 1, two record pairs follow → hit line after the block, incomplete, FINDINGS",
+     classify_self_consumer(1, _cc_block([(_REC, "t"), (_REC, "t")], stated=1))[0] == "FINDINGS"),
+    ("self: output cut before a stated hit (header 2, one pair) → FINDINGS",
+     classify_self_consumer(1, _cc_block([(_REC, "t")], stated=2))[0] == "FINDINGS"),
     ("self: rc 0 → RAN", classify_self_consumer(0, "✓ clean")[0] == "RAN"),
     ("self: crash → FAILED", classify_self_consumer(None, "")[0] == "FAILED"),
     ("ordering: older surface lags", lags(100.0, 50.0) is True),
@@ -558,8 +643,8 @@ FIXTURES = [
 
 def selftest() -> int:
     bad = 0
-    fx = list(FIXTURES) + _tmp_repo_digest_test()
-    print(f"  closeout_run SELFTEST — {len(fx)} fixtures (pure classifiers + isolated-repo digest)")
+    fx = list(FIXTURES) + _producer_format_test() + _tmp_repo_digest_test()
+    print(f"  closeout_run SELFTEST — {len(fx)} fixtures (pure classifiers + real producer format + isolated-repo digest)")
     for name, ok in fx:
         print(f"  {'✅' if ok else '❌'} {name}")
         bad += 0 if ok else 1

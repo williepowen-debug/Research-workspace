@@ -1,0 +1,71 @@
+{
+  "head": "4eae6c7eb7097507affd7229939d1c54c444ef27",
+  "input_sha256": {
+    "AGENTS/BOND/monitors/closeout_run.py": "610d024020817cf5fd8503a709b36bc6a68d661bfa58e3970b7d0059fdb12df2",
+    "PROME/tools/levels_page.py": "b3deb2f9bbb889f09bd6f645d93e53a1b169d8f8b461f78d30fa4412b52bcf49",
+    "PROME/state/levels_page/summary.csv": "86c2b606948f144250287fa4470042a4e1b43be5a590deabee5fec949a2cd6d4",
+    "AGENTS/KREW/INSTRUMENT_VIEW.md": "61dd6e50f8f8f5d977e196e7ac3add5889dcc5a82699899cad68bc8b02b53c35",
+    "AGENTS/KREW/THESIS.md": "99b8a9753f28590a3ad13171e52a1f6bda08d9ff1f361ef23404b4f73f40b05b"
+  },
+  "bond_pure_function_cases": [
+    {
+      "case": "ordinary runner record",
+      "expected": "RAN",
+      "actual": "RAN",
+      "reason": "1 hit(s), all in the runner's own records (closeout_runs/, CLOSEOUT_LOG.tsv), exempted"
+    },
+    {
+      "case": "ordinary live hit",
+      "expected": "FINDINGS",
+      "actual": "FINDINGS",
+      "reason": "1 hit(s) on live BOND surfaces"
+    },
+    {
+      "case": "record-looking sibling",
+      "expected": "FINDINGS",
+      "actual": "FINDINGS",
+      "reason": "1 hit(s) on live BOND surfaces"
+    },
+    {
+      "case": "embedded U+000C",
+      "expected": "FINDINGS",
+      "actual": "FINDINGS",
+      "reason": "1 hit(s) on live BOND surfaces; 1 runner-record hit(s) exempted"
+    },
+    {
+      "case": "embedded U+0085",
+      "expected": "FINDINGS",
+      "actual": "FINDINGS",
+      "reason": "1 hit(s) on live BOND surfaces; 1 runner-record hit(s) exempted"
+    },
+    {
+      "case": "embedded U+2028",
+      "expected": "FINDINGS",
+      "actual": "FINDINGS",
+      "reason": "1 hit(s) on live BOND surfaces; 1 runner-record hit(s) exempted"
+    },
+    {
+      "case": "embedded U+001C",
+      "expected": "FINDINGS",
+      "actual": "FINDINGS",
+      "reason": "1 hit(s) on live BOND surfaces; 1 runner-record hit(s) exempted"
+    }
+  ],
+  "current_page_line_results": {
+    "KREW": "KREW's own view, UNSCORED, dated 2026-12-07: KRE closed $65.72, 72 cents above $65, on a broad down day; 13.0M shares left the fund on 12/04. Odds through 12/31 (THESIS.md v5): a close under $65 70%, under $60 15%, back at or above $68.32 45%.",
+    "QUBE": "QUBE's own view, UNSCORED, dated 2026-12-07: Still a range of about 640 to 700 to 1/15, now sitting near its floor: QQQ closed 644.16, under its 20-day average, after a two-day 4.2% drop led by chips and Tesla. A bounce toward 650 to 663 is common in this back-and-forth tape, but the trend is lower highs. Wrong: a close under 640 as rates or credit break."
+  },
+  "saved_summary": [
+    {
+      "ticker": "QQQ",
+      "view": "QUBE's own view, UNSCORED, dated 2026-12-07: Still a range of about 640 to 700 to 1/15, now sitting near its floor: QQQ closed 644.16, under its 20-day average, after a two-day 4.2% drop led by chips and Tesla. A bounce toward 650 to 663 is common in this back-and-forth tape, but the trend is lower highs. Wrong: a close under 640 as rates or credit break.",
+      "built": "2026-12-07 18:36 ET"
+    },
+    {
+      "ticker": "KRE",
+      "view": "KREW's own view, UNSCORED, dated 2026-12-07: KRE closed $65.72, 72 cents above $65, on a broad down day; 13.0M shares left the fund on 12/04. Odds through 12/31 (THESIS.md v5): a close under $65 70%, under $60 15%, back at or above $68.32 45%.",
+      "built": "2026-12-07 18:36 ET"
+    }
+  ],
+  "limits": "Pure-function probes and saved output only; no complete runner/build, live site, market source, or owner repair tested."
+}
