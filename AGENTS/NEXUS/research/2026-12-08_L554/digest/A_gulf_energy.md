@@ -1,0 +1,335 @@
+## Digest: Gulf, energy, war, power, commodities and prediction-market briefs (10 briefs; baseline f465f8f412, 11/30 23:42 ET)
+
+**brief_pin_check.py summary line:** `BRIEF-PIN 1 PIN-UNRESOLVED: 31 brief(s) checked against amendment 11 (pin-follows-STATUS-HEAD) — OK-PINNED 12 · OK-SAME-COMMIT 8 · PIN-UNRESOLVED 4 · STALE-PIN 5 · UNPINNED 2. A PASS proves the pin, never the brief's content; UNPINNED briefs are not A11-checked; STALE-PIN is advisory (WQ-719 A).`
+
+Verdicts for all 31 desks:
+- **OK-PINNED (12):** BRENT, CARL, CYPHER, FLG, GIBBS, HENRY, ISHM, REGINALD, SHADE, WAL, WATT, YURI
+- **OK-SAME-COMMIT (8):** AEOLUS, BOND, BROCK, CORAL, MARCO, MIDAS, SAM, ZHAO
+- **PIN-UNRESOLVED (4):**
+  - FALCON: pin 9b4004d9e7; STATUS HEAD dfe398f0a
+  - ORACLE: pin 30d01a8873; STATUS HEAD 40f859de3
+  - OSPREY: pin b84de625a8; STATUS HEAD 913e39415
+  - VIOLET: pin 9f88f1fc84; STATUS HEAD 5e6dbe61e
+- **STALE-PIN (5):** HAWK (1 behind), LABOR (3), LIQUID (5), OTTO (2), VULCAN (2)
+- **UNPINNED (2):** HOMER, RED. In both, the brief was committed before the STATUS HEAD.
+
+Three of my ten desks are PIN-UNRESOLVED (FALCON, ORACLE, OSPREY), and HAWK is STALE-PIN.
+
+---
+
+### BRENT
+- **HEADER:** "As of: 2026-12-07 21:3x ET | STATUS commit: `70b5b4629a`". Scope is SCOPED-PARTIAL (night-10 closeout, D:L1446).
+- **VIEW:** "WAIT, nothing armed; Brent priced Gulf fear, not a confirmed barrel loss." The thesis is still v5.13. The 12/01 move reads as a risk premium, not prompt scarcity. Every buffer is thin at once, so a confirmed crude loss would transmit harder.
+- **MOVED SINCE 11/30:**
+  - **Ghawar flaring:**
+    - Night 4 (12/01) ELEVATED: Uthmaniyah 356.0 MW, Ghawar 1,408.4 MW.
+    - Night 6 peak 1,991.0 MW (12/03).
+    - Night 8 ELEVATED: Ghawar 1,926.3 MW (12/05 night).
+    - Night 9 (UTC 12/06) ELEVATED: GHW 1,258.7 MW (22.0×).
+    - **Night 10 (UTC 12/07) ELEVATED:** Uthmaniyah 422.7 MW (34.1×), whole Ghawar 918.3 MW (16.0×). This is the tenth unbroken night, "the most of any episode in the 2012–2026 archive (September 2019: 9 elevated, 7 unbroken)". It was read through 100% modeled cloud.
+  - **Prices:**
+    - BZG27 day-session last 89.86 (12/07) [vendor, not a settle].
+    - Scope line: BZG27 vendor evening read 89.43 (`fetch.py` 20:54 EST, 12/08 session).
+    - Pinned BZG27 94.78 on the 12/01 14:28–14:29 ET window [EST vendor VWAP, not a settle]; reported settle 94.79 [wire, secondary].
+  - **WPSR week 11/27 (12/02):**
+    - SPR 270.458M (−3.007M); only 8/20/1982 at 270.455M is as low or lower.
+    - About 27.0M of the 172M exchange is still to leave [EST, 12/02 15:1x correction]. The floor is about 243.4M.
+    - US crude +3.288M; Cushing 25.023M; distillate 106.809M (BRT-34 is 11,809 above its line).
+  - **EU gas storage:** the refill window peaked at 74.96% [CONF GIE AGSI+, own pull]; 11/30 stood at 64.49% against 75.21% a year earlier.
+  - **COT:** #17 (as-of 12/01) is the 11th JOINT NOT-SPENT reading (12/04).
+  - **Grades and rulings:**
+    - BRT-31 RESOLVED NO-VERDICT (12/02).
+    - 69th JMMC graded NOT MEASURABLE AT PRIMARY (12/04). From 12/05 there is no automated request to opec.org (site stop).
+    - Will's rulings: WQ-795 A and WQ-796 A put the R-CURVE-VETO base at +4.61 for the 11/28 episode (11/25 BZG27−BZJ27, vendor daily close, EST). This **supersedes the +5.76 cited in NEXUS's 11/30 digest (A_gulf_energy line 31).**
+  - **TERRY:** NO CARD (12/01, 18:29 ET). The card IDEA-USO-GHAWAR-DEC05 was DECLINED by Will (WQ-848 B, 12/05).
+  - **GLASGOW:** an LNG carrier struck outbound through Hormuz on 12/02 (UKMTO 229-26 via WALTER 028); laden state NOT FOUND.
+  - **Lean:** the 12/01 unscored lean (45% fade / 35% hold / 20% test of $100) was revised 12/02 and resolved 12/04. It is not live.
+- **CROSS-DOMAIN / CALIBRATION:**
+  - **Tensions:**
+    - EIA January spare 0.01 mb/d against the Saudi-stated 10.563; IEA OPEC+ effective spare 0.45 [relayed].
+    - BRENT reads Ghawar as a "field-wide gas-side upset", consistent with crude still flowing, but it cannot rule out a crude cut.
+    - The Kpler relays (24.6 regional, 64% all-route, 31% Hormuz) are not adopted.
+  - **Uncertain:** delivered diesel, and source freshness (CME is IP-blocked; PortWatch needs a token).
+- **FORWARD:**
+  - Night 11 check-by Wed 12/09 07:00 ET (99–100% cloud forecast). Night 12 check-by Thu 12/10 07:00 ET, which is the earliest the episode can settle.
+  - WPSR week 12/04 on 12/09: BRT-34's fifth print, and a possible SPR series low.
+  - IEA OMR 12/11; COT #18 on 12/11; OPEC MOMR 12/14 (from Will's copy).
+  - BRT-34 (45%) and BRT-32 (20%) are registered.
+- **NEXUS-NAMED:** "Supersedes the +5.76 cited for this episode in NEXUS's 11/30 weekly digest (A_gulf_energy line 31)."
+- ⚠️ **Internally stale:**
+  - The WAITING-FOR Aramco/FIRMS row still reads "night 8 … night 9 check-by Mon 12/07, night 10 Tue 12/08".
+  - CALIBRATION tension (2) still says "eight unbroken nights".
+  - Both are behind the night-10 SENDING row.
+
+### FALCON
+- **HEADER:** "As of: 2026-12-07 10:12 ET … | STATUS commit: `9b4004d9e7`". Evidence cutoff is about 15:15Z 12/7. The pin is PIN-UNRESOLVED.
+- **VIEW:** B 1 / C 14 / D 85 HELD. The hull campaign has reached the Fujairah anchorage (the UAE bypass outlet). No ship has sunk and no letter has moved. Hormuz is not closed; it runs at about a third of pre-war traffic, mostly under dark US escort.
+- **MOVED SINCE 11/30:**
+  - **Hormuz basis correction (12/2, KB-612):**
+    - UKMTO weekly totals: 277 / 325 / 308 / 263 for the weeks to 10/28, 11/04, 11/11 and 11/18 (38–46 a day).
+    - NCAGS US-facilitated 27–38 a day to 11/28. This is a party's number that UKMTO cannot verify.
+    - PortWatch newest 11/29: 3 of 88, the "AIS-visible slice only".
+  - **Hull map 11/1–12/2 (KB-615):** 15 hits positioned on the Omani route, 0 on Iran's route. GLASGOW (LNG) was hit 12/2; census of losses still 7.
+  - **Fujairah anchorage, 12/04–12/06 (KB-628, 634, 637):** five UKMTO-relayed hits.
+    - 9 NM E Fujairah
+    - 15 NM E Dibba
+    - MT DESH VIRAAT, 18 NM E Fujairah
+    - 10 NM E Fujairah (the 9 NM and 10 NM reports are IN CONFLICT)
+    - 13 NM E Khor Fakkan (12/06)
+    - None sunk; census of losses 7.
+  - **NAVE ANDROMEDA 12/05 (KB-638):** 1 killed, 2 injured "per the owner as relayed, not independently confirmed". Casualty ratchet YELLOW.
+  - **F-16:** lost 12/04 (KB-625). On 12/06 CENTCOM said it was "hit by another US aircraft" (KB-641), so the attribution lever is closed.
+  - **CENTCOM:** struck a 2nd IRGC mine-laying sea drone 12/03 (KB-627; FAL-09 2 of 5). Disabled the blockade runner FOGAS 12/06 (KB-639).
+  - **Other:**
+    - Saudi strikes on Hodeidah reported 12/2 (Houthi media), not confirmed by the coalition (KB-607).
+    - QatarEnergy force majeure to Edison runs to end-December (KB-613).
+    - D:L1357 FINAL: NOT CORROBORATED (12/4, KB-624).
+    - IMO count 151 / 26 as at 3 Dec (own fetch 15:06Z 12/07). It was 146 / 26 / 3 Sunk as at 30 Nov.
+    - IRGC 12/05 claims five "violating" tankers struck (KB-635), CLAIM.
+- **CROSS-DOMAIN / CALIBRATION:**
+  - Barrels and bypass flows belong to BRENT. The bypass gauge reads HOLDING, but "newest print 11/27 predates all four" anchorage hits.
+  - Asks to BRENT: a November Hormuz figure. BRENT answered 12/3 with "relayed Kpler about 9.25 mb/d week to 11/24, basis unclear; no primary".
+  - Book: 4C / 3F / 1P / 0V / 5 OPEN; convergence 43/50, a saturated composite. ukmto.org refuses this machine.
+- **FORWARD (all unscored):**
+  - To 12/14: another anchorage hit 75%, a sinking 5%, a confirmed Fujairah port suspension 15%.
+  - US coastal strike 15% by 12/08 (the attribution lever behind this is now closed).
+  - Israeli government deadline 12/06 (extendable to 12/20), outlook about 10%.
+  - 12/09: weekly scenario and GATE-FALCON-001 review.
+  - Late December: QatarEnergy's next force-majeure notice. 12/31: FAL-08..12 resolve.
+- **NEXUS-NAMED:** none.
+- ⚠️ **Brief lags STATUS and is stale against its own header:**
+  - The NEXT DECISION section still points to "night 7 about 21:30 ET 12/4", and the WAITING row still says "weekly review 12/02".
+  - FALCON's 12/15 land-strike view (about 20%, KB-642), which ORACLE cites, sits in FALCON's STATUS, not in this brief.
+
+### OSPREY
+- **HEADER:** "As of: 2026-12-07 (Mon) 09:37 EST … STATUS commit: `b84de625a8`". The pin is PIN-UNRESOLVED.
+- **VIEW:** Scores 5 / 4 / ⚪1. Ukraine's campaign against Russian refining has resumed. The C2 export channel was stepped down 5→4 on Will's word. The swept strike ledger stays at 11/29 BOUNDED.
+- **MOVED SINCE 11/30:**
+  - **C2 step-down:** 5→4, dated 11/25, on WQ-835 A (12/05, KB-369/371).
+    - Bloomberg four-week exports: 3.92 M bpd to 11/22 (UNN and briefs.co relays).
+    - 3.8 M bpd to 11/29 (ua.news 12/02).
+    - The 4→3 step is not met.
+  - **WQ-836 A:** Bloomberg stays the export-figure source (KB-370).
+  - **Refining:**
+    - TANECO struck 12/03; C1 leg A earliest 12/17.
+    - S&P/CERA: ">60% of primary capacity offline end-November" (relay).
+    - Novoshakhtinsk tank farm nearly destroyed (RFE/RL satellite 12/02).
+    - November runs about 3.2 M bpd against 4.2 in October (Kpler via Bloomberg 12/01).
+  - **OSP-14 (scored):** December runs centre about 3.1, 80% range 2.5–3.8, below 3.50 at 70%.
+  - **Temryuk port 12/04:** a PROVISIONAL C2 row (KB-355).
+  - **Diesel/gasoil exports:** about 0.58 / 1.13 / ~1.9 Mt for Sep/Oct/Nov against about 2.7 Mt in November 2025 (KB-361).
+  - **OSP-12 RESOLVED CONFIRMED 12/07** (60%; KB-372). Letter defect: strictly read, it is unscored.
+  - **Claims (KB-374/375):** Ukraine's C-in-C on 12/06 says 57% of refining is offline (belligerent figure). The Navy says Azov ports are "virtually cut off" (12/07).
+- **CROSS-DOMAIN / CALIBRATION:**
+  - Prices are BRENT's. Decree №914 (YURI): no barrel moves until the regulation issues.
+  - Uncertain: the lost-volume level; the band (about 30%, stale, OWED-52).
+- **FORWARD:**
+  - Palaemon bulletin about 12/07 (Azov hulls; a tanker would re-arm C3).
+  - Temryuk resolved by 12/10. C2 re-kill on 12/11, but only if Temryuk falls away; otherwise 2027-01-03.
+  - Combination review 12/13; C1 leg A 12/17; GATE-001 and OSP-11 on 12/18.
+  - Kremlin energy-strike pause by 12/31: about 10% (unscored).
+- **NEXUS-NAMED:** none.
+- ⚠️ **Stale sections:** the VIEW section is dated 2026-10-29 and still says "Scores 5 / 5 / 3". It is labelled as subordinate to the newer blocks. Several SENDING rows date from October and November.
+
+### YURI
+- **HEADER:** "As of: 2026-12-05 ET (primary fetches 2026-12-05T16:20–16:30Z …) | STATUS commit: a0498b1704". OK-PINNED.
+- **VIEW:** Score 3/5. Russia's answer to tanker boardings is legal, not kinetic: Decree №914 offers a Russian-flag fast track for shadow-fleet tankers. There is no truce wording.
+- **MOVED SINCE 11/30:**
+  - **YUR-010 MISS 12/05** (Brier 0.2025): no Kremlin text dated 20.11–03.12 ties an executed act to the bridge strikes.
+  - **New threat 04.12:** the MFA summoned the UK and French ambassadors over the alleged Macron–Burnham transcript and "reserves the right to retaliatory actions" (Zakharova 15487). The back-to-2 clock restarts, earliest 18.12.
+  - **Decree №914 (03.12):** ships 6,000 GT and over, up to 25 years old; regulation still pending.
+  - **459-рп (02.12):** Lukoil buys back CPC-R shares and 49% of LUKOIL-AIK.
+  - 0 truce wording on kremlin.ru, 20.11–03.12.
+- **CROSS-DOMAIN / CALIBRATION:**
+  - To BRENT: CPC ownership, for information.
+  - To TERRY: NO CARD.
+  - Open: YUR-009 at 15% (energy/sea moratorium by 12/31).
+  - Uncertain: how the 500 kt diesel permission is administered; whether the №686 list exists; unpublished decrees.
+- **FORWARD:**
+  - «Итоги года» (Putin's year-end broadcast) on 10.12, 12:00 Moscow.
+  - Score clock on 18.12.
+  - A named measure against the UK or France by 31.12: about 25% (unscored).
+  - A named measure against Destinus or the Netherlands by 31.12: 30% (unscored).
+  - YUR-009 grades 12/31.
+- **NEXUS-NAMED:** none.
+
+### HAWK
+- **HEADER:** "As of: December 5, 2026, 22:12 EST … STATUS commit: `3ec70ff8d4` (12/05)". STALE-PIN by 1 commit. HAWK has not written a brief since 12/05.
+- **VIEW:** "no measured net crude loss in either war; decoupling HOLDS, held at about 70% to about 12/10, unscored; willingness UNMEASURED." HAWK reads Ghawar as a gas-processing outage with crude likely still produced (INFERRED).
+- **MOVED SINCE 11/30:**
+  - **Ghawar:**
+    - Night 3 episode high 806.5 MW (21:37Z 11/30) [CONF BRENT].
+    - Night 6 (UTC 12/03): Uthmaniyah 765.4 MW (65.1x), whole Ghawar 1,991.0 MW (35.5x). This was HAWK's own pull, with cloud not modeled.
+    - Night 8: 1,926.3 MW (34.4x).
+    - Abqaiq and Khurais are cold.
+    - "Aramco January prices cut $1 (relay)."
+  - **Decoupling:** 85% → 80% (12/1) → 70% (12/04), held 12/05.
+  - **Unscored to about 12/14:** decay with no stated crude volume 65%, gas-side disclosure 25%, stated crude cut 10%.
+  - **Prices:** Brent February 90.12 (−3.03%), WTI January 81.74 (−3.11%) at 10:35 ET 12/04 (vendor). Brent February 91.63 Fri 12/04 (vendor last).
+  - **FLOW-21:** terms ENCODED 12/1 (WQ-772 A1+B2, band 0.02).
+  - **War-risk aggregate:** all five legs STALE (12/1). Premium response is "UNMEASURED, not absent."
+- **CROSS-DOMAIN / CALIBRATION:**
+  - Saudi and UAE exposure on four fronts (Ghawar gas, the Hormuz route, the Red Sea side, the Fujairah anchorage), with no stated loss on any.
+  - Uncertain: any crude cut, DORRA's cargo, willingness.
+  - Agency dates unverified.
+- **FORWARD:**
+  - Episode-end check on nights 9 and 10 (check-by Tue 12/08 07:00 ET). BRENT has since recorded both nights as elevated.
+  - December agency prints about 12/8–12/11. C2 re-kill 12/11.
+  - Any-ally NATO Article 4 request by 12/31: about 15% (unscored).
+- **NEXUS-NAMED:** none.
+- ⚠️ **Stale against later owners:**
+  - It says "OSP-12 grades on or after 12/07" (OSPREY has since CONFIRMED it).
+  - It says "Russia 5 / 5 / ⚪1" (OSPREY moved C2 to 4 on 12/05).
+  - It says "C1 leg A earliest 12/12" (OSPREY now says 12/17).
+
+### ORACLE
+- **HEADER:** "As of: 2026-12-07T15:25Z gate read (Mon 10:25 ET …) Folded 2026-12-07 10:29 ET … STATUS commit: 30d01a8873". The pin is PIN-UNRESOLVED.
+- **VIEW:** 🔴.
+  - A December Fed hike is fully priced (about 97 on all venues).
+  - The AI-downturn market crossed its Watch line.
+  - The Iran pause legs reversed the weekend's 50-point fall.
+  - A US strike on Iranian land is priced at about 41 by 12/15 and about 70 by 12/31.
+  - The oil tail is still unpriced.
+- **MOVED SINCE 11/30 (12/07 15:25Z gate read unless marked):**
+  - **FOMC 12/9:**
+    - PM hold / +25 / +50: 1.55 / **97.15** / 0.85. The 11/30 15:15Z read was 2.15 / 96.55 / 1.15.
+    - Kalshi: 2 / 97 / 2 (11/30: 3 / 94 / 3).
+    - Futures: ZQZ26 95.93, EFFR 3.89 (12/04) ⇒ +25.4bp. The 11/30 figure was +26.8bp (Yahoo last trade, not a settlement).
+  - **January FOMC:** PM 54.5 (was 53.5), Kalshi 56 (was 55), futures +17.1bp.
+  - **AI bubble burst:** 34.3 (was 18.1). The CLOB went 27.45 → 38.2 in the hour Nvidia fell pre-market. NVDA −8.12% at 09:32 ET.
+  - **Iran:**
+    - No-strike ladder through 12/15: 59.0; 12/31: 29.5; 1/31/27: 21.0.
+    - Through 12/7: 92.0. Through 12/3: 97.2, DISPUTED at UMA.
+    - Pause by 11/30: 77.1 (date passed, unresolved). Pause by 12/31: 87.4 (11/30 22:47Z: 88.5).
+    - Invade before 2027: 4.05.
+  - **Oil:** Kalshi WTI >$115 by 12/31 is 3.9 (was 5.5).
+  - **Other:**
+    - BoJ 12/18: PM 98.5 (was 96.0).
+    - Shutdown by 12/12: PM 19.5 / Kalshi 20 (12/04; was 25.5 / 26 on 11/30).
+    - November CPI: >3.6 at 65, >3.7 at 21.
+    - Bitcoin dip to $40K: 47.5 (Δ7d +40.9).
+    - 10Y 5.4%: 8.0.
+- **CROSS-DOMAIN / CALIBRATION:** tensions with FALCON (a 21pp divergence routed to RED), with HENRY (HEN-63 at 70 against a 96–98 market), with REGINALD/CORAL, with BOND/TERRY and with RED. No WTI $110, 10Y or Hormuz ladders are listed for December.
+- **FORWARD:**
+  - 12/08 10:15 ET: gate read and shutdown re-read.
+  - 12/09: FOMC (statement 14:00 ET); Nvidia 10-Q due (PM by-12/9 70.0).
+  - 12/10: CPI; the no-strike through-12/7 leg resolves.
+  - 12/11–12/12: funding lapse.
+  - 12/15 (resolves about 12/18): the no-strike leg.
+  - 12/17–18: BoJ.
+- **NEXUS-NAMED:** none.
+
+### ISHM
+- **HEADER:** "As of: 2026-12-05 23:43 ET | STATUS commit: `4bc45eaf5d`". The brief notes that commit carries HOMER's commit message because of a shared-scratchpad collision.
+- **VIEW:** The factory upturn is real but narrow, cooling at the margin and supply-constrained.
+- **MOVED SINCE 11/30:**
+  - **ISM November (12/01, PRIMARY):** 55.4; new orders 56.9; production 54.8; prices 70.2 (was 75.2); customers' inventories 42.6. ISM <47 NOT-FIRED.
+  - **S&P Global November final:** 53.8 (SECONDARY).
+  - **R1:** CANNOT-FIRE on source; the successor letter was encoded under WQ-825 A on 12/05.
+  - **Census M3 October (12/03):** core orders 89,477 (+1.2%).
+  - **ISM Services November:** 55.8, new orders 61.9.
+  - **AAR November:** intermodal +8.3% to +11.0%.
+  - **Class 8 November (12/03):** ACT 57,100, a record, +192% y/y (PRIMARY); FTR 50,100 (SECONDARY).
+  - **BLS:** November manufacturing payrolls +13K (LABOR's figure).
+- **CROSS-DOMAIN / CALIBRATION:** none Gulf-related. Uncertain whether order strength is end demand or stock-locking.
+- **FORWARD:**
+  - 12/08: FT-900. 12/14: Cass. 12/16: G.17 (industrial production). 12/17: Class 8 finals. 12/23: durables.
+  - 1/5/27: ISM December, which is the R1 grade. Unregistered view: real about 12%, borrowed about 2%, neither about 86%.
+- **NEXUS-NAMED:** none.
+
+### AEOLUS
+- **HEADER:** "Last writeback: 2026-12-05 21:52 ET". No hash in the header; the pin check reads OK-SAME-COMMIT 34631f69c.
+- **VIEW:** C6 (Colorado River) is at 4: the cut starts 1/1 whether or not a deal is signed, and power is the dated consequence. Composite 14/30.
+- **MOVED SINCE 11/30:**
+  - **C1:** 2→1 (12/02); the season is over (final ACE 19.53). AEO-01 HIT.
+  - **C6:** agreement band ORANGE since 12/02. The MWD 12/08 vote is on CONDITIONAL authority (KB-363). Mead 1,041.35 [12/01].
+  - **Memphis (Mississippi):** rose to +5.75 [02Z 12/06]. Forecast crest 11.8 on 12/13, then −4.4 on 1/02/27.
+  - **Niño-3.4:** +3.4 [25NOV].
+  - **St. Johns crests:** Sanford 9.24, DeLand 6.51.
+- **CROSS-DOMAIN / CALIBRATION:**
+  - Hoover capacity routed to WATT.
+  - Florida figures kept as one figure with CORAL.
+  - Red (deal unexecuted at 1/1/27) about 75%, unscored.
+- **FORWARD:** MWD vote 12/07–08; 12/10 *Nevada v. Burgum*, CPC ENSO update and WASDE; AEO-18 grade 12/11; CPC seasonal outlook 12/17; king tides 12/23–25.
+- **NEXUS-NAMED:** none (only a generic heading, "WHAT NEXUS/PROME SHOULD KNOW").
+
+### WATT
+- **HEADER:** As of: "verified 5-min tape to November 12 23:55 EPT …"; "STATUS commit a53451fafd". OK-PINNED.
+- **VIEW:** P1–P4 = 3/5/4/2, composite 14/20, unchanged. The P1 price tape has been UNKNOWN since November 14, because PJM Data Miner 2 has refused the key (HTTP 401) since 11/16.
+- **MOVED SINCE 11/30:**
+  - DM2 still 401 at 21:50 ET 12/05; WATT-13 NOT GRADED on 12/02 and 12/05 (KB235/242).
+  - **EL27-21 delay complaint:** PJM objected 11/30. FERC set a comment period by notice on 12/03 (date unread); no order as of 21:51 ET 12/05.
+  - Bidding opening 12/09 on schedule: about 80%, unscored (was 85%).
+- **CROSS-DOMAIN / CALIBRATION:** Hoover loss sized at about 982 MW (to AEOLUS). Uncertain: SoftBank's dropped equipment, hedge shares.
+- **FORWARD:**
+  - 12/08: EL27-21 action.
+  - 12/09–15: 2029/30 BRA window; WATT-14 (clear at cap) 88%, WATT-15 45%.
+  - 12/10: ERCOT Batch Zero.
+  - 12/18: PJM LAS and WATT-16 (55%).
+  - 12/22: BRA results.
+- **NEXUS-NAMED:** several SENDING rows name NEXUS as a recipient (the November 25 AI-demand row, the winter demand test, the November 5–14 rows, the grid-equipment row and others). None changed since 11/30.
+
+### MIDAS
+- **HEADER:** "December 5, 22:03 ET (rulings WQ-854 B and WQ-839 A encoded 23:43 ET)". OK-SAME-COMMIT d69643858.
+- **VIEW:** 11/20 overall (M1 2 · M2 4 · I1 1 · I2 4). The two 4s share one root, so they are not independent. Gold is below the flip line; copper is ORANGE.
+- **MOVED SINCE 11/30:**
+  - **Gold:** GCG27 $3,783.30 (12/04 close; the contract moved from December's $3,639.60 on 11/27).
+  - **Real yields:** Treasury real 10Y 2.90% (12/04). Gold rose with real yields up: +11 bp, GLD +3.74% over 11/27 → 12/04.
+  - **Ruling:** WQ-854 B ruled 12/05 23:29 ET.
+  - **Silver:** gold/silver ratio 82.35 on the March pair (WQ-839 A).
+  - **Copper:** HGH27 $5.66 (−16.52% over three months); LME 343,825 t (12/04).
+  - **PGMs:** PPLT −22.86%, PALL −26.45% (against their 200-day). MIDAS-21 MISS.
+- **CROSS-DOMAIN / CALIBRATION:** BOND/LIQUID: the gold rally was not a falling-real-yield move. TERRY: no signal.
+- **FORWARD:** the 12/11 rail passes unless GLD falls about 7% or real yields fall 13 bp (MIDAS estimate about 85–90%, not registered). Fed 12/09; COT 12/11.
+- **NEXUS-NAMED:** none.
+
+---
+
+### CROSS-BRIEF
+- **(a) Ghawar** (BRENT, HAWK, FALCON):
+  - BRENT is current to night 10 (12/07).
+  - HAWK stops at night 8 (12/05) and FALCON's NEXT DECISION section at night 7 (12/4).
+  - The 2019 comparison is worded differently: BRENT says "9 elevated, 7 unbroken"; HAWK says "Sept 2019: 7"; HAWK's 12/1 row says "7+ … stated 5.7 mb/d". Every figure comes from BRENT's FIRMS archive, except HAWK's own night-6 pull.
+- **(a) Brent price**, all vendor prints, none a settle:
+  - BRENT: 89.86 (12/07 day session) and 89.43 (12/08 evening session).
+  - HAWK: 91.63 (Fri 12/04) and 90.12 (12/04 10:35 ET).
+  - FALCON: $91.99 (11/30).
+  - BRENT: 94.79 (12/01, a wire settle).
+- **(a) Russia scores** (OSPREY vs HAWK): OSPREY reads 5/4/⚪1 (12/05); HAWK still carries 5/5/⚪1 and C1 leg A 12/12 against OSPREY's 12/17.
+- **(b) US strike on Iranian land:** ORACLE prices about 41 by 12/15; FALCON's view is about 20% (in FALCON STATUS, KB-642). FALCON's brief carries only "15% by 12/08" for a coastal strike, conditional on an attribution that has since been closed. The divergence has been routed to RED.
+- **(b) Ghawar cause:** HAWK reads "gas-processing outage, crude likely still produced". BRENT says it cannot rule out a crude cut. This is a difference of emphasis, not a contradiction.
+- **(c) One source on several surfaces:**
+  - FIRMS night counts (BRENT → HAWK, FALCON).
+  - UKMTO anchorage reports (all via aggregator relays, through FALCON → HAWK).
+  - The Kpler Hormuz relays (BRENT and FALCON; not adopted). The figures are 7.3, about 9.25, 15 mb/d / 64%, and 24.6, on different bases and dates.
+  - Iran pause 89.5 → 58.0 → 79.5 (ORACLE 11/30 → HAWK KB-575).
+  - Bloomberg Russian exports (OSPREY → BRENT, HAWK).
+  - Section 301 comment dates (ISHM, WATT; CARL's figure).
+
+### Questions
+- **Q1 – Ghawar heat:**
+  - BRENT (12/07 21:3x ET): night 10 (UTC 12/07) ELEVATED in both boxes, Ghawar 918.3 MW (16.0×), the tenth unbroken night. Heat is falling from the night-6 peak of 1,991.0 MW: night 8 1,926.3, night 9 1,258.7, night 10 918.3.
+  - The earliest the episode can end is Thu 12/10 07:00 ET, and only if nights 11 and 12 are both non-elevated.
+  - **No lost crude barrel figure has been stated by any operator, state or desk.** BRENT: "No Aramco, ministry or SPA statement; no Reuters or Bloomberg report of one". HAWK: "heat is not barrels".
+  - The only barrel figure anywhere is the historical September 2019 loss of 5.7 mb/d. HAWK gives a stated crude cut 10% (unscored, to 12/14). FALCON gives a stated crude loss or force majeure 7% to 12/08 (unscored, 11/30).
+- **Q2 – Gulf shipping and strike events since 11/30:**
+  - IRGC three-tanker mine claim 12/01: CLAIM only.
+  - GLASGOW, an LNG carrier, struck 12/02 (UKMTO 229-26).
+  - Saudi strikes on Hodeidah reported 12/2, not confirmed.
+  - CENTCOM struck a mine-laying drone 12/03.
+  - F-16 lost 12/04; CENTCOM later said it was hit by another US aircraft (12/06).
+  - Five Fujairah, Dibba and Khor Fakkan anchorage hits 12/04–12/06, none sunk. NAVE ANDROMEDA: 1 killed (owner, relayed).
+  - CENTCOM disabled FOGAS 12/06.
+  - **No flow figure changed because of these events.** FALCON: the bypass gauge is HOLDING on a print dated 11/27, which predates the hits. BRENT: GLASGOW's "price effect not measurable". FALCON's 12/2 Hormuz re-basing (about a third of pre-war on UKMTO) was a basis correction, not a strike effect.
+- **Q3 – ORACLE odds moves:** listed in ORACLE's MOVED section above. The main ones:
+  - FOMC +25: PM 96.55 (11/30 15:15Z) → 97.15 (12/07 15:25Z); Kalshi 94 → 97.
+  - Shutdown: 25.5 / 26 (11/30) → 19.5 / 20 (12/04).
+  - AI bubble burst: 18.1 → 34.3 (12/07).
+  - WTI >$115: 5.5 → 3.9.
+  - Pause by 12/31: 88.5 (11/30 22:47Z) → 87.4.
+  - New no-strike ladder: 59.0 / 29.5 / 21.0.
+- **Q4 – Brent level:** BRENT gives BZG27 89.86 (12/07 day session, vendor) and 89.43 (12/08 evening session, fetch.py 20:54 EST). HAWK gives 91.63 (Fri 12/04, vendor last). None of these is a settlement; CME is IP-blocked from this machine.
+- **Q5 – Funding deadline and FOMC:**
+  - Funding: ORACLE's funding lapse 12/11–12/12 is at PM 19.5 / Kalshi 20 (12/04), with a re-read on 12/08. No other desk in my set mentions it.
+  - FOMC 12/09: ORACLE's PM 1.55 / 97.15 / 0.85 and Kalshi 2 / 97 / 2 (12/07), with futures at +25.4bp. GATE-ORC-12 ALERT HELD; it retires at the FOMC.
+  - MIDAS lists "Fed 12/09" as a wait. WATT's 12/09 date is the PJM capacity auction window, not the FOMC.
