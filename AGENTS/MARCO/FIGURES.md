@@ -16,6 +16,12 @@
 
 ---
 
+## December 8, session 50 — AZ-01 November grade
+
+- **VERIFIED-PRIMARY:** Realtor.com newest 202611 (S3 Last-Modified 2026-12-07 19:11Z, pulled 12/08 09:31 ET): AZ 32,974 / US 1,161,659 ⇒ excess **+34.6pp** CRITICAL. Sep +31.7 reproduces; Oct revised +35.3 → **+35.4** (AZ 32,340 → 32,353).
+- **VERIFIED-PRIMARY (schedule):** FL DOS 2026 results timeline: state certification by 8 am Tue 11/17 (s. 102.111). Whether it happened: SEARCH-NOT-FOUND.
+- **ADOPTED FROM OWNER:** federal funding ends 12/11, P.L. 119-103 Sec. 106(3) (HENRY, read at the law 12/08); not re-read by MARCO.
+
 ## December 4, session 48 — November CPS grade
 - **VERIFIED-PRIMARY (BLS API v2 10:19 ET + Table A-7 HTML, sha256 ab1b56c7161049b6):** `LNU01073395` Nov-26 **32,778k** vs Nov-25 32,205k = +573K YoY; identity 32,778 + 137,662 = 170,440 exact; participation 66.0 (66.3). Oct-26 33,121k reproduces. `KB-WFD-35`.
 - **VERIFIED-PRIMARY (BLS API v2):** Oct→Nov components foreign-born population −120K, employed −357K, unemployed +14K, not in LF +224K; native unemployed −291K. `KB-WFD-35`.

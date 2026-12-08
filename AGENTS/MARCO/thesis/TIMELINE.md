@@ -130,3 +130,9 @@ Miami-Dade Sep 2026: −1.82% YoY (2-yr −5.85%) after Aug −5.69% ⇒ charter
 - **Oct→Nov −343K (largest Oct→Nov fall 2007–2026)** is a foreign-born population-estimate move (−120K vs usual +379K), not participation exit; sent to LABOR.
 - **`AZ-01` not gradable:** Realtor.com November not posted at 10:20 ET; re-dated 12/08.
 - **DEWEY Collier figures adopted** with denominators (`KB-CAN-57`); inbox 1+1 → 0.
+
+## 2026-12-08 — session 50 (PROME prome-92 due-row wake, D:L1288)
+- **`AZ-01` November GRADED: excess +34.6pp ⇒ CRITICAL, unchanged** (AZ index 130.3, US 95.6; 5.4pp under BREACHED). October revised +35.3 → +35.4. First dip after four monthly rises, inside one band (`KB-AZ-05`). Next print ~2027-01-06.
+- **Amendment 3 certification date corrected:** statutory 11/17 (FL DOS 2026 timeline, s. 102.111), not ~12/21; certification itself not seen at an artifact; check re-dated 12/16 (`KB-FLI-15`).
+- **Federal funding ends 12/11 (HENRY at P.L. 119-103 Sec. 106(3)):** BLS state 12/18, NTTO/BTS, Census V2026, the H-2A court dates and the 1/8 CPS marked CONDITIONAL; nothing pre-graded.
+- Inbox WALTER 2 → 0 (trade deficit info-only; small-items row 8 Florida Amendment 3 / insurance titles → `KB-FLI-16` combo).
