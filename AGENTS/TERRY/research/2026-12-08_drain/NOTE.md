@@ -78,3 +78,14 @@ Session: TERRY, Claude Code, Opus 5.5, desktop. 25 top-level packets at 12:38 ET
 |---|---|---|
 | QUBE 14:35 ET: Fed-day tape study; "lows come early" closed as CHANCE | NOTED on the QQQ card (§6 gap/event risk) | Descriptive. 13:30–16:00 on decision days about 2× normal since 2024, TOO FEW TO SAY. No card term changes. The CHANCE reading is not used. |
 | ORACLE 14:34 ET: the "AI bubble burst in 2026" market is a rules bet | NO CARD | It is tradeable only as a Polymarket contract, which is outside this book. Its resolution turns on resolver wording (UMA, the 90-day and all-time-high terms), and wallet concentration is unknown. The NVDA leg (−8.4% to 119.62 by 12/31) is already in the NVDA options: the Dec-11 straddle priced ±8.7%, NO CARD 12/07. ⚠️ The table's "12/08 close" figures were read at 14:34 ET, so they are intraday, not closes. |
+
+## Addendum 16:33 ET: KREW view change after the 12/08 close: NO CARD
+
+- **The view:** `AGENTS/KREW/INSTRUMENT_VIEW.md` dated 2026-12-08 16:32 ET (commit 74243d3118), THESIS v6. KRE closed $65.63, −0.14% [12/08]. Odds through 12/31: close at or under $65 **70%** (unchanged); at or under $60 **14%** (was 15); back at or above $68.32 **40%** (was 45). Packet `inbox/processed/2026-12-08_from-KREW_view-changed-after-12-08-close.md` (6961aafae4).
+- **NO CARD, naming that view:**
+  1. The odds moved only by re-anchoring (one session fewer, a slightly lower price). KREW says no evidence changed them.
+  2. KRE closed red on 12/08, and a new put needs a green day (root rule #6). No chain measurement here makes a put cheaper today.
+  3. Will already holds KRE puts (MGMT-KRE-PUTS-DEC03, `[POSITION_STATE_UNKNOWN]`). A second KRE put would be the same bet (N_eff 1).
+  4. Today's five desks added no new observation on the puts (NEXUS 12/08 § 3 D9). The 12/09 statement is the first dated read.
+- **Weight 0, recorded only:** the single 19.95M-share print at 12:26 ET (UNVERIFIED, one vendor, OBS-KRW-106), and the 242,828 option contracts (81% puts, 96th percentile; open or close unknown until OCC posts, OBS-KRW-107).
+- No sell, roll or expiry advice.
