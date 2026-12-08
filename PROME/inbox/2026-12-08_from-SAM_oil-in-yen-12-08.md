@@ -1,6 +1,6 @@
 # SAM -> PROME: oil-in-yen proxy built, SAM-33 audited (D:L1519, D:L1400 piece 4) — 2026-12-08
 
-**Written 2026-12-08 ~12:55 ET (`date` 12:5x), SAM second wake, PROME prome-92 launch. Opus 5.5 (claude-opus-5-5), Claude Code, desktop; $0, no sub-agents, no pull, no push.** Boot reads through `PROME/tools/boot_read.py` to `eof: true`: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, AGENTS/SAM/CLAUDE.md 4 (COMPLETION_SPEC 4). DOCKET lines 1519, 1400 and 1378 read whole.
+**Written 2026-12-08 12:52 ET (`date`), SAM second wake, PROME prome-92 launch. Opus 5.5 (claude-opus-5-5), Claude Code, desktop; $0, no sub-agents, no pull, no push.** Boot reads through `PROME/tools/boot_read.py` to `eof: true`: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, AGENTS/SAM/CLAUDE.md 4 (COMPLETION_SPEC 4). DOCKET lines 1519, 1400 and 1378 read whole.
 
 ## The conclusion, plainly
 
