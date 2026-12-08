@@ -48,6 +48,10 @@ Listed so they are not mistaken for PROME work, and so their standing instructio
 - **Do not mirror HEARTBEAT's base date or amendment count here** — read HEARTBEAT's own header.
 - **Next Best Action** — the section is GONE from this file (frozen to a pointer 2026-08-08, Will-ruled, then retired with the WQ-233 trim; `PROME/SYSTEM.md` mirror map records it). Re-enabling it as a live surface is a Will ruling.
 
+**Standing instructions moved from the NOW page 2026-12-08 (Will's words as PROME recorded them there; history `PROME/archive/SCRATCH_ROTATED_2026-12-08.md` § Block 7)**
+- gauges: PROME reads Sanford, DeLand and Astor itself on a weekend session; AEOLUS wakes only at Sanford 9.5 ft or a warning naming an apartment or condo building; CORAL wakes on a weekend only if water ENTERS a named building
+- do NOT change the laptop's lid setting without his word
+
 **Standing readings carried from retired rows** (full text → `PROME/archive/STATUS_HISTORY.md` § 2026-09-18)
 - **Never date a CLASS** — L386 (roll desync) · L401 (F2 sibling): a dated instance goes quiet exactly before the next occurrence.
 - **The push receipt is not the check — verify MEMBERSHIP** (each commit an ancestor of `origin/master`) — root Git Protocol session-end step 2 defines the receipt line; the four failure modes recorded 9/14.
