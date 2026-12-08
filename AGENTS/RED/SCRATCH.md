@@ -30,3 +30,17 @@
 
 ## GIT STATE
 S79 commits path-scoped under `AGENTS/RED/`. Other desks' dirty paths present (DAEDALUS `runs/GATE_LOG.tsv`), not RED's. Push via `scripts/safe-push.sh` at closeout.
+
+## S79-b ADDENDUM — 2026-12-08 15:3x ET (from `date`): owed-work sweep on Will's ask
+Inbox 3 → 0 (BOND F2 off-the-run → 12/15 CHG-055; ORACLE Iran gap 12.5pp, under the line; VULCAN 10-Q read items adopted for 12/10). Sweep result, ranked (nothing below started unless marked):
+1. 🟠 **No FOMC 12/09 decision tree, no catalyst row**, though STATUS names "FOMC 12/9" as what moves Stag next (charter: trees before data). Due before 14:00 ET 12/09.
+2. 🟠 **No Oracle Q2 / 12/15 CHG-057 tree**; 12/15 is now inside the 7-day rule (only the generic 11/10 AI_FUNDING_TEST_TREE exists).
+3. 🟡 **RED-25 test never requested**: DEWEY was never asked to run the permutation test; unrun at 12/31 = NO-VERDICT. One packet to DEWEY.
+4. 🟡 **KB-RED-092 recession number** past Stale_By (12/04; "Next: 12/04 jobs") and not re-derived at S76-b; plus 16 other KB rows past Stale_By and 5 VX vectors 54–55d unreviewed (VX-012, 015, 017, 005, 008); KB-RED-081 terminal row cited live.
+5. 🟡 **DAEDALUS sweep 8, 3 asks** (deferred 12/04 to 12/15): OUTCOME_SPEC re-stamp trigger passed; VX-RED-012 late-October read; WATCHLINES header (needs a reader change in boot.py and schema_check first). Ledger staleness WATCHLINES / OUTCOME_SPEC / VX 52–57 writes behind.
+6. 🟡 **CARL 11/06 invitation unstarted**: three press questions on CRL-21's MISSED grade (substitute basis; 'unavailable' claim; one nine-month reading). Successor CRL-36 resolves ~3/1/2027. Deferred 11/06, never re-dispositioned.
+7. 🟡 **STATUS / CALENDAR display staleness**: falsification table [11/29], watch lines [11/29], Top Priorities [11/26] (lists done items, e.g. the FT-11 scanner repaired at ML-RED-350), CALENDAR daily row [11/06]. Restamp only after re-reading.
+8. 🟢 **Dropped silently at S78** (optional, offered 12/01 "if Will wants more OTTO work"): OTTO-34 literal-reading resolver at 95%; V2/V3 Root-A triple count; NY Fed level-vs-flow. Will's call; restored here.
+9. 🟢 Undated/not started: FT-06 re-arm re-spec (none drafted since 11/19); decoupling-test apparatus defect (OAS-keyed, rate-contaminated; amendment needs PROME/Will); CRL-29 ruling to CARL by 1/20/2027 (deferred twice; lean (a)); FT-11 drift → 12/15.
+10. ⚪ Bookkeeping: old `deferred` board_log rows never re-dispositioned (SIG-W-20261105-055 superseded by RED-29's 11/12 grade; 8/27 increment-2 review seat; BOND FT-11 8/27 packet; two 7/05 headline items): likely moot, not verified one by one.
+Waiting on others (not RED's to do): PROME to confirm the WQ-841 readings (12/05 memo unfiled); BROCK's Blue Owl question; BROCK's CHG-044 coverage amendment (1/31).
