@@ -17,3 +17,9 @@ T110 the '12/07 evening forward view to 12/11' paragraph.
 <!-- BLOCK T110 begin crc32 345eea90 -->
 **12/07 evening forward view to 12/11 (unscored except REG-38; memo 2026-12-07 after-close §3):** bank credit stays absent through 12/11, about 70% (unchanged). A REG-38 window at −2.00% or lower by 12/11, **about 15%** by my unscored read (was 30%; the registered 10% stands, never re-scored): the 12/07 window missed at −1.70%, window 3 needs about −1.3% more on Tue 12/08, and windows 4 to 6 straddle the Wed 12/09 FOMC (judgment, no new base-rate count). A fire on the letter would be weak evidence of bank transmission while PFF falls as much. KRE ≥ $68.32 on a settled close by 12/11, **about 25%** (was 35%): needs +3.96%. `REG-T-01` by 12/31 about 4%; `REG-T-08` by 12/31 about 25%; no HY close at or under 330 by 12/11 about 65%; United Fidelity stays a one-bank event through 12/28 about 80%; 2026 ends at 7 failures about 75% (all unchanged). Change my mind: H.4.1 primary credit well above $9.1B on 12/10; a bank naming deposit outflows; HY above 360 with bank preferreds falling faster than PFF. Prior paragraph → `archive/STATUS_rotation_2026-12-07.md` BLOCK T107, crc32 `de862572`.
 <!-- BLOCK T110 end -->
+
+T111 the 'Last Updated' stamp of 12/08 16:23 ET.
+
+<!-- BLOCK T111 begin crc32 2e50a4e8 -->
+**Last Updated:** 2026-12-08 16:23 ET: D:L1501 after-close grades (PROME prome-92 wake, desktop): REG-38 window ending 12/08 **−1.39%**, not TRUE (PFF −1.69%); HY 363 [12/07] `REG-T-04` exit run 0; SOFR−IORB +1 [12/07] `REG-T-08` run 0; WAL $64.62, `REG-T-02` run 0; KRE $65.63; BROCK's AI-lending ask answered at the Q3 10-Qs (KB ML-REG-377). No trigger, threshold, score or prediction grade moved (KB ML-REG-376). Prior stamp → `archive/STATUS_rotation_2026-12-08.md` BLOCK T108, crc32 `4b0771a1`.
+<!-- BLOCK T111 end -->
