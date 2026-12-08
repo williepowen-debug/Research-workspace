@@ -209,8 +209,11 @@ def cross_agent_summary(verbose: bool) -> list[str]:
 
 _MONTHS = {m: i for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
-_DAY_RE = re.compile(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:,\s*(\d{4}))?\b")
-_MONTH_RE = re.compile(r"\b(early|mid|late)?-?\s*(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?(?:\s+(\d{4}))?\b", re.IGNORECASE)
+# Month names only, capitalised, as whole words: "market", "decision", "may slip" are not dates (audit 2026-12-08).
+_MON = (r"(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|"
+        r"Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b")
+_DAY_RE = re.compile(r"\b" + _MON + r"\.?\s+(\d{1,2})(?:,\s*(\d{4}))?\b")
+_MONTH_RE = re.compile(r"\b((?i:early|mid|late))?-?\s*" + _MON + r"\.?(?:\s+(\d{4}))?\b")
 _OPEN_MARK = re.compile(r"\b(owed|watch|OPEN|pending|unresolved|NOT READ|NOT RETRIEVED)\b|⏳")
 
 

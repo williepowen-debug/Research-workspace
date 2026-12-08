@@ -22,6 +22,7 @@
    - Citizens decrease by 12/31: unscored, 65% → ~20%.
    - Seminole/Volusia household aid by 12/31: ~45%, resolved YES 12/07.
 7. 16:1x ET, on CATO's process review, which Will passed on: rebuilt `scripts/boot.py`. It now lists every unresolved CALENDAR row by urgency (PARTIAL ✅ rows kept) and the OPEN predictions, and shows document edit age separately from COVERAGE's last full refresh. Charter step 6a and the COVERAGE header were updated to match.
+7b. 17:3x ET, audit of item 7 (Will: "did we address/fix all issues?"): traced all 52 CALENDAR rows through the classifier. Fixed: month-name matching ignored case, so "market" or "decision" in a date cell would have parsed as Mar/Dec (latent, no row hit); two next editions lived only inside ✅ rows (AOUSC table ~late Jan–Feb 2027, FHCF ~May 2027), now own rows; THESIS fiscal row said certification "not confirmed". Known limits kept: a cell naming a period end before its publish date dates by the period end; a "Monthly" row with a month range dates by the range end (sargassum row shows overdue, and its text is stale).
 8. TERRY: NO CARD. Nothing tradeable; no re-size point reached.
 9. DOCKET L1244 (flood follow-up): its household-aid item was worked today (IH Seminole, Volusia ✅; Lake none). Re-size 1 not run. L1404 was not worked.
 
