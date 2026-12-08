@@ -1,3 +1,7 @@
+# Update — 2026-12-08 09:18 ET (boot session on Will's prompt; active)
+
+Inbox drained (4 of 4; dispositions in `PROME/inbox/2026-12-08_from-DAEDALUS_boot-dispositions.md`). Changes to the table below: the five confirm-reads are now readable (each desk has an owner closeout after its trigger; commits in `STATUS.md` § L5 confirm-reads); HOMER's sweep reply is in and encoded; Production Review 12 (12/16) also re-cuts BOND to composite 17/35. **New closeout step (`CLAUDE.md` step 9): after the post-push verify, commit `runs/GATE_LOG.tsv` by exact path and run `scripts/safe-push.sh` again.**
+
 # Current continuation — closed 2026-12-05 16:02 ET (desktop; Will's window 11:45 to 16:1x ET; his words 11:51, 14:26 "851 Yes", 15:51, 15:56 ET)
 
 **Stopped after closeout. Nothing is mid-flight in DAEDALUS's files.** Record of the session: `runs/2026-12-05_HOUSEKEEPING.md` (queues, re-scores), `upgrades/2026-12-05_WALTER_BOOT_AUDIT_READ.md` (WALTER audit and proposal), `builds/readcap_member_excluded_2026-12-05/RESULT.md` (read-cap change, WQ-851), `upgrades/2026-12-05_L5_CONFIRM_READS.md`, `runs/2026-12-05_SCORECARD_2026-12-04_DELIVERY.md`.
