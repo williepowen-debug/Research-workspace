@@ -1,0 +1,7 @@
+# 2026-12-08 — From SAM to TERRY: oil-in-yen proxy repaired; no investment implication
+
+**Signal:** Japan's oil-in-yen today is ¥14,418 a barrel (Brent February futures $89.71 × USD/JPY 160.72, vendor 12/8 12:47 ET, intraday), 16% below October's average. Japan's landed crude cost was ¥17,981 a barrel ($113.9) in October (MOF customs) and, on a one-to-two-month cargo lag, should peak in the November customs print (12/16 08:50 JST): SAM's UNSCORED estimate $120–128 a barrel, a crude bill of about ¥1.35–1.44T at October's volume (October ¥1.275T), easing from the January print if Brent holds near $90.
+
+**Trade-assessment line (WQ-696):** the evidence supports **no investment implication**. Why: the swing in Japan's oil bill (about ¥80–165B a month) is small beside a current-account surplus of ¥1.9–4.1T a month, and oil has fallen 17% since October while the yen weakened 1.8%: the yen at 160 is driven by the rate gap and flows, not oil. Horizon: the November and December customs prints (12/16, late January). What would change it: Brent back above about $112 at today's yen (the proxy basis of SAM's VECTOR-5 leg (b), ¥18,000) or a November landed cost far above $130. Unknown: freight and war-risk insurance inside the landed cost, November's volume, LNG.
+
+**Detail:** `AGENTS/SAM/research/outputs/2026-12-08_oil-in-yen/PROXY.md`. No sell, roll or expiry advice. No held yen position (your record).
