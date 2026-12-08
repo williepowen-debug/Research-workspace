@@ -71,3 +71,10 @@ Session: TERRY, Claude Code, Opus 5.5, desktop. 25 top-level packets at 12:38 ET
 | FALCON 12:48 ET: weekly review | NO CARD | Nothing fired by FALCON's rules; B 1 / C 14 / D 85. Covered by combo GULF-ESCALATION. |
 | SAM 12/08: oil-in-yen proxy | NO CARD | SAM: the oil-bill swing is small beside the current-account surplus; the yen is a rate-gap story. |
 | SHADE 12:59 ET: Brighthouse filings correction; T-SHADE-01 MET | NO CARD (unchanged) | ⚠️ Corrects row 22 above: Brighthouse book value is **$57.59 per share including AOCI** [9/30], so the $161.36 ex-AOCI figure overstated the gap; $35.76 is about 0.62× book including AOCI. Fitch A- on watch negative (verified). The no-owner reason stands. T-SHADE-01 arms SHADE's dig only; SHADE says no implication by itself. |
+
+## Addendum 14:3x ET: two more packets
+
+| Packet | Answer | Reason |
+|---|---|---|
+| QUBE 14:35 ET: Fed-day tape study; "lows come early" closed as CHANCE | NOTED on the QQQ card (§6 gap/event risk) | Descriptive. 13:30–16:00 on decision days about 2× normal since 2024, TOO FEW TO SAY. No card term changes. The CHANCE reading is not used. |
+| ORACLE 14:34 ET: the "AI bubble burst in 2026" market is a rules bet | NO CARD | It is tradeable only as a Polymarket contract, which is outside this book. Its resolution turns on resolver wording (UMA, the 90-day and all-time-high terms), and wallet concentration is unknown. The NVDA leg (−8.4% to 119.62 by 12/31) is already in the NVDA options: the Dec-11 straddle priced ±8.7%, NO CARD 12/07. ⚠️ The table's "12/08 close" figures were read at 14:34 ET, so they are intraday, not closes. |
