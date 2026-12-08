@@ -1,0 +1,6 @@
+# CROSS_THEATER_WAR_RISK.md rotated verbatim 2026-12-08 12:46 EST (read-cap headroom); source domain/war-risk/CROSS_THEATER_WAR_RISK.md lines 27-30 at that time
+
+**Owner pass: 2026-11-11 09:30 ET (from `date`): FALCON brief `94fc74e34c` and weekly review read; no WARRISK change in either owner (derived check flagged only the brief); FALCON states all five of its WARRISK rows EXPIRED (registered falsifier +36 days), Bab CANNOT-FIRE (WQ-298), and searched no new quote. HAWK web search 11/11 found no November hull quote (newest: brokers 6–10% mid-October, the Hormuz row). Ages at 11/11: Hormuz about 36 days, Southern Red Sea and Yanbu 48, Bab 111, Black Sea 33 / 36. All five STALE; matched ratio UNKNOWN. ⚠️ The 11/10 ADNOC L&S hit inside UAE territorial waters is the deepest-Gulf hull event yet and the kind that should reprice willingness; no quote has followed, so no K1 step-change exists to test (KB-HAWK-527). A rising incident count is not a premium.**
+
+**Owner pass: 2026-11-09 13:01 ET (from `date`): OSPREY closeout brief `1489e2eddd` (12:11 ET) read; maritime news-only, Palaemon 2–9 Nov unpublished; no WARRISK change in either owner (OSPREY `d2cbb2d4d5`, FALCON `35bd7d149c`); no quote date changed; all five legs STALE; matched ratio UNKNOWN.**
+

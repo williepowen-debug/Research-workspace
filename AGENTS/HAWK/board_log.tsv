@@ -720,3 +720,7 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-08T14:41:55+00:00	SIG-W-20261207-015	acted	INBOX_WALTER	ACTION: Hegseth draft memo graded conditionally (D:L1507 step 2), research/2026-12-08_hegseth-memo-L1507.md; KB-HAWK-594; TERRY packet; not in OSPREY's lane, flagged to PROME.
 2026-12-08T14:41:55+00:00	SIG-W-20261207-018	noted	INBOX_WALTER	Read: row 8 Sarov WC-135R logged combo:hawk/russia; row 9 Navy claim FALCON's; rest not HAWK's; KB-HAWK-595.
 2026-12-08T14:41:55+00:00	SIG-W-20261208-004	acted	INBOX_WALTER	Read: row 5 FT title 'Trump threatens to cut military aid to Ukraine' folded into the D:L1507 grade (same threat as the 12/07 post, not established as a new act); KB-HAWK-594.
+2026-12-08T17:48:16+00:00	SIG-W-20261208-005	noted	INBOX_WALTER	Read: WALTER routing fix, card 015 now in OSPREY lane (HAWK-found gap closed, 0e02cb028b); no HAWK action; KB-HAWK-600.
+2026-12-08T17:48:16+00:00	SIG-W-20261208-006	noted	INBOX_WALTER	Read: Riyadh flight hold; FALCON graded NOT ESTABLISHED; Khamis Mushait fuel station logged combo:saudi-supply-exposure; KB-HAWK-602.
+2026-12-08T17:48:16+00:00	SIG-W-20261208-008	noted	INBOX_WALTER	Read: UMM SLAL hit, Qatar names Iran; FALCON VI-0132; logged combo:qatar-lng-exposure; KB-HAWK-601; TWN-01 GREEN leg context.
+2026-12-08T17:48:16+00:00	SIG-W-20261208-013	noted	INBOX_WALTER	Read: UKMTO 236-238 primary via Will email; corrects 008 location to NE of Khasab; COR-20261208-13 receipted NO-OP; KB-HAWK-601.

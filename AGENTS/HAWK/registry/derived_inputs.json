@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "recorded_at": "2026-12-08T14:39:05.946099+00:00",
+  "recorded_at": "2026-12-08T17:49:45.767603+00:00",
   "products": {
     "AGENTS/HAWK/domain/energy-strikes/CROSS_WAR_SUMMARY.md": {
-      "sha256": "433a26e594cf5295d4039942524831eebb49a49b752f6d9f93ab75f3a2ba85a8",
+      "sha256": "99d7e5f59782866d4b245a80e1d574c623b0bff334bb8ebe0823a580f371dca4",
       "inputs": {
         "AGENTS/OSPREY/domain/energy-strikes/STRIKES.tsv": "3a8a59fea0604a91b8943e245fe5dcbe106a558faae54e44a40dfb7c135de8b1",
-        "AGENTS/FALCON/domain/energy-strikes/STRIKES.tsv": "39d95472c70e2821a59d7a9328111e180fdb779857b077c9d3e77a950b775171",
+        "AGENTS/FALCON/domain/energy-strikes/STRIKES.tsv": "5755ca4d3cd30e848658ce4ef55ebe0072d48a76afabf91e3fe441fc97be8644",
         "AGENTS/OSPREY/research/2026-09-16_cross-war-oil/REPORT.md": "8a64ef06d1983df3b2a8562ec25d5b34216cf53bbb59d775324723547eaa1fd9",
         "AGENTS/FALCON/reports/2026-09-16_cross-war-oil-review.md": "2c461cbb97aaef8bf2a5b98ea859f111ecfed0a49cf222566dd53b250a377480",
-        "AGENTS/FALCON/domain/vessel-incidents/VESSELS.tsv": "f1f373165154cd8537fe91864bc3746d0ed58d9633931b68c310452797f83b4d",
+        "AGENTS/FALCON/domain/vessel-incidents/VESSELS.tsv": "935d655a51239a89c0d4c9ba96e70e36cd59f686cfba9a7023f54155f9d582c4",
         "AGENTS/OSPREY/NEXUS_BRIEF.md": "b93c08d784779103f796e79cae23f96713872bc7c666eed0577e7b604804c51d",
-        "AGENTS/FALCON/NEXUS_BRIEF.md": "08656613012e73901daab66475ed898c4a25beb1466fea9b46655061b2644f98"
+        "AGENTS/FALCON/NEXUS_BRIEF.md": "fbd3b14f7f689a5f7e8fb717b9c900287d51bb2227ec231653415fc4b8c4c671"
       }
     },
     "AGENTS/HAWK/domain/war-risk/CROSS_THEATER_WAR_RISK.md": {
-      "sha256": "58dad104495f2e6cbcc685c31ebb25c41e1ae65ccb9c58db0429b2430e64e6e1",
+      "sha256": "8d3cc5cb1b09f1ffbb4fd7c18715b96039b56c287523f7de92abb6144479b7e2",
       "inputs": {
         "AGENTS/OSPREY/workbook/WARRISK.tsv": "50817297e6b7262a491b9b8c53c144629771a9e06f7356f19d7a89340c8e4fa3",
         "AGENTS/FALCON/workbook/WARRISK.tsv": "244a91435c7d7e15a995a9f8423d8cf8088440804ce5c19108ba9456aaf90932",
         "AGENTS/OSPREY/NEXUS_BRIEF.md": "b93c08d784779103f796e79cae23f96713872bc7c666eed0577e7b604804c51d",
-        "AGENTS/FALCON/NEXUS_BRIEF.md": "08656613012e73901daab66475ed898c4a25beb1466fea9b46655061b2644f98"
+        "AGENTS/FALCON/NEXUS_BRIEF.md": "fbd3b14f7f689a5f7e8fb717b9c900287d51bb2227ec231653415fc4b8c4c671"
       }
     }
   }

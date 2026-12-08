@@ -1,6 +1,20 @@
 # HAWK STATUS
 
-**Updated:** December 8, 2026 (Tue; block written from 09:42 EST, from `date`; session start 09:34 EST). HAWK on PROME context ca0249d1's due-row wake (prome-92, desktop), DOCKET line 1507 step 2 (also line 1208). Claude Code, Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. **No mark, band, score, gate or letter moved.** Prior: December 5 (PROME catch-up D:L1446).
+**Updated:** December 8, 2026 (Tue; PM block written from 12:48 EST, from `date`; second session of the day, start 12:41 EST). HAWK on PROME context d963e778's wake (prome-92, desktop), DOCKET line 1518 (also lines 1507 and 1465). Claude Code, Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. **No mark, band, score, gate or letter moved.** Prior: December 8 AM (D:L1507 step 2).
+
+## December 8 PM (12:41 EST on, PROME wake D:L1518) — dormant re-sweeps done, all marks held; Venezuela gate conflict returned (KB-597..604)
+
+| Item | Read 12/8 PM | Letter touched |
+|---|---|---|
+| **VEN-01 re-sweep** | GREEN HELD on the band text: OFAC primary shows no revocation or narrowing (newest GL 5AA 11/04, a CITGO-pledge deferral to 12/18); Hegseth signed a bilateral military partnership in Caracas 11/18. **⚠️ The FALSIFICATION volume limb is MET ON ITS LETTER:** November crude and fuel exports 969,000 b/d (Reuters 12/01, read), so crude-only is below 1.0M, but the stated cause is commercial (margins, freight, flat output) and the ORANGE band measures sanctions or military escalation. Gate-vs-band conflict returned to PROME for Will; HAWK recommends hold GREEN and require a stated sanctions or enforcement cause in the limb | None (KB-597) |
+| **TWN-01 re-sweep** | YELLOW HELD: Taipower reserve 10/22-12/07 minimum 10.33% (11/01), latest 21.27% (12/07), no alert; LNG and coal days UNMEASURED; Qatar not restored (force majeure to end-December; UMM SLAL hit 12/07) | None (KB-598) |
+| **CODIF-01 re-sweep** | ORANGE HELD: polysilicon S232 HTS implementation (FR 12/07, effective 12/04) without collection evidence; Canada widened surtax remission (SOR/2026-235, 11/09), repealed nothing; USTR S301 excess-capacity actions PROPOSED 12/03 (China all products, as proposed; hearing requests by 1/05/2027); Iranian toll bill finalised in committee, awaiting the Majlis floor (11/30); HAW-24 not met | None (KB-599) |
+| **Hegseth memo (D:L1507)** | **No change since the morning**: no signed text, no on-record DoD, EUCOM or Ukrainian statement. The 'fifth option' and the 'September 18, 2026 option' are one EUCOM option (summary text, INFERRED). Senate cloture vote on H.R. 2913 postponed 12/07, no new time, no final text | None (KB-600) |
+| **One-try question (D:L1465)** | The three 12/08 refusals (media.defense.gov, cbc.ca, wtnh.com) came through Claude Code's WebFetch tool; its client string is in no log, so **no try made**. New stop: **thehill.com** (PerimeterX CAPTCHA page to the browser-style name, 403, 17:43:43Z) | None |
+| **Gulf inbox (FALCON, ORACLE, WALTER)** | UMM SLAL (Qatari LNG carrier) hit 9 NM NE of Khasab 12/07, Qatar names Iran, mediation continues (combo:qatar-lng-exposure); Khamis Mushait fuel station hit, Riyadh hold not established (combo:saudi-supply-exposure); ORACLE strike odds 32.5 / 65 / 79 by 12/15, 12/31, 1/31 on thin money (combo:us-iran-strike-window) | None (KB-601..603) |
+| **Housekeeping** | Inbox 4 (one arrived mid-session) + WALTER 4 → 0; FALCON weekly review 12/08: ladder held, UKMTO 238 piracy-class, no war-risk leg moved (KB-605); COR-20261208-13 NO-OP; derived freshness 4 then 2 edges reviewed, both aggregates reconciled, recorded, PASS; war-risk aggregate: two old passes rotated verbatim to `archive/CROSS_THEATER_WAR_RISK_ROTATED_2026-12-08.md`. Record `research/2026-12-08_dormant-resweeps-L1518.md` | None (KB-604) |
+
+**FORWARD VIEW (proportionate):** nothing material changed since the morning; the morning's lapse and memo odds stand (judgement, unscored). The dormant book is quiet in the direction that matters: Venezuela is normalising (its export fall is commercial), Taiwan's power margin is comfortable, and codification keeps adding drafted instruments without collection. What would change my mind: a Venezuela export fall WITH an OFAC narrowing, a Taipower reserve day under 10% or a CPC shortage notice, or a Majlis floor vote on the toll bill (HAW-24).
 
 ## December 8 (09:34 EST on, PROME wake, D:L1507 step 2 and L1208) — Hegseth draft memo graded conditionally (KB-594..596)
 
@@ -81,11 +95,11 @@ The evidence implies a **skew, not a direction**: no war premium is visible in D
 
 ## Dormant book
 
-Marks unchanged: VEN GREEN; TWN/TWNMIL/IRAQ/FININFRA YELLOW; TRADE01/TRADE02/CODIF/EURMIL ORANGE; SULPHUR RED (historical carry); CEASEFIRE SUPERSEDED.
+Marks unchanged (re-swept 12/08: VEN, TWN, CODIF): VEN GREEN; TWN/TWNMIL/IRAQ/FININFRA YELLOW; TRADE01/TRADE02/CODIF/EURMIL ORANGE; SULPHUR RED (historical carry); CEASEFIRE SUPERSEDED.
 - **Swept 11/18 (overdue from 11/12 and 11/8), search level, KB-538:** IRAQ YELLOW (October exports 3.35–3.4 mb/d; no force-majeure lift found); FININFRA YELLOW (no financial-infrastructure hit); SULPHUR RED carry, delivered leg UNMEASURED (only a ~$900/t mine-gate contract); EURMIL ORANGE (no Article 4, no mobilisation; Article 5 UNMEASURED; equipment stocks owed).
 - **TWNMIL:** YELLOW held; unannounced three-command activity continues, no naming, no closure zone found (KB-536).
 - **TRADE01:** ORANGE held; **46号 clause 2 suspension extended to 2027-01-27 by MOFCOM No. 59 (11/24), no uncovered day (KB-554)**; the earlier "ends 11/27" is superseded; January 9–11, 2027 cluster separate (KB-523, KB-535).
-- **Backstops:** VEN/TWN/TWNMIL/CODIF were due 12/5: search level only 12/05 (TWNMIL YELLOW held; VEN not re-verified; TWN and CODIF not swept), **full re-sweeps owed by 12/09** (KB-592); IRAQ/FININFRA/SULPHUR 12/16; EURMIL native 14-day check next by 12/16 (last 12/02).
+- **Backstops:** **VEN, TWN, CODIF fully re-swept 12/08 (KB-597..599), all held; next 45-day backstop 2027-01-22.** TWNMIL search-level 12/05 (YELLOW held). IRAQ/FININFRA/SULPHUR 12/16; EURMIL native 14-day check next by 12/16 (last 12/02).
 
 
 ## Deferred, with why
@@ -95,6 +109,8 @@ Marks unchanged: VEN GREEN; TWN/TWNMIL/IRAQ/FININFRA YELLOW; TRADE01/TRADE02/COD
 - **Other carried debt:** VEN posture; CPC durability; GL135; a working CIT opinions route; FALSIFICATION and CROSS_WAR_SUMMARY rotations DONE 12/01 (verbatim to `archive/`, KB-577); INCURSIONS Finnish rows (known gap) and its 2026-09-18 coverage mark.
 
 ## BOTTOM LINE
+
+**December 8 PM:** nothing material changed since the morning: no signed Hegseth memo and no stopgap yet. The three overdue dormant re-sweeps are done and every mark held; the only finding is a flaw in my own Venezuela gate (its export-volume limb fires on a commercial fall), returned to PROME for Will. The single most important watch is unchanged: a stopgap by Fri 12/11, or an on-record signature.
 
 **December 8:** still no measured net loss of crude in either war; Ghawar has flared ten nights, the archive record, with the crude hubs cold. New and conditional: if the US government shuts down from Sat 12/12 and Hegseth signs his draft memo, US support to Ukraine, intelligence included, would stop; that would blunt Ukraine's refinery strikes and let Russian refining recover, which is bearish for diesel, not for crude. Neither condition is met today. The single most important watch: whether Congress passes a stopgap by Fri 12/11, and any on-record word that the memo was signed.
 
