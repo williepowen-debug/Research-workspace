@@ -125,6 +125,7 @@ Book independence:
 - The Fed has hiked into this tape already: a 12/09 hike is priced near 97. A committee willing to hike on 12/09 after a −6K print may simply go again.
 - Fed funds futures (ZQG27, Yahoo last trade) imply about 68% for one more 25 bp step by February, more than the venues' 54. If the futures are right, NO at 46¢ is already too dear, and HENRY's 0.40 sits further from the consensus than the venues alone show.
 - The shrunk edge (+5 at the cap) is close to the friction.
+- **One of HENRY's legs is weaker than presented (NEXUS 12/08, `PROME/inbox/processed/2026-12-08_from-NEXUS_whole-picture-12-08.md` § 4 J2, commit 5154b933bb; relayed by PROME 16:18 ET; not a grade).** HENRY cites the 11/30 standing-repo draw ($41.67B) as stress. LIQUID, which owns that figure, grades it a calendar jam (about 80%). The other legs stand: payrolls −6K, chips about −40%, financial conditions (NFCI) tighter for four weeks. HENRY weighs it at his 12/09 session (DOCKET line 1063). If he lowers HEN-66's no-hike side, the shrunk edge at the 48¢ cap could reach zero. The cap and the terms are unchanged until he does. A restart of Fed reserve purchases (the 12/11 schedule) would side with HENRY's reading.
 - **NO TRADE** if the January book is thin, or the spread is 3¢ or more.
 
 ## 8b. Trigger forecast (WQ-493 A)
