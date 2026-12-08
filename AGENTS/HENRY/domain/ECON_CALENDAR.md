@@ -6,6 +6,8 @@
 
 **Window verified:** 2026-11-19 → 2026-12-23, rebuilt 2026-11-19 ~12:3x ET (prome-36 second touch, during the hold). **Read today at the agency:** BEA news schedule (page last modified 11/19/26) and the Federal Reserve FOMC calendar (last update 11/18/26). **Not readable today:** bls.gov returned HTTP 403 to this box on its November and December schedule lists (a block; not evaded, per root Data Hygiene), so the BLS dates below are the 10/21 reads at the BLS page, labelled; the Census list view showed only January 2027 onward, so Census rows for this window are the 10/21 read or marked UNVERIFIED. ISM dates are its business-day pattern only. **Rebuild before 2026-12-21**, or it is stale again. Prior window (2026-10-22 → 11-25, rebuilt 10/21) and its rows: `git log -p -- AGENTS/HENRY/domain/ECON_CALENDAR.md`.
 
+**Funding lapse exposure (added 2026-12-08, KB ML-HEN-302):** federal funding runs through Fri Dec 11, 2026 (P.L. 119-103 Div. A Sec. 106(3), read at GovInfo). Without a new law, every BLS, BEA and Census row below dated Sat Dec 12 or later (PPI 12/15, BEA 12/18, GDP and PCE 12/23, Census 12/28) does not publish while the lapse lasts and is re-dated by the agency afterwards. The Fed, UMich and Treasury auctions are unaffected (Fiscal Service lapse plan, 31 U.S.C. 3129). Record `research/2026-12-08_funding-lapse/READ.md`.
+
 **Standing context lives in `STATUS.md`, not here.** This file is the schedule only, so it cannot carry a stale regime read.
 
 ---

@@ -29,6 +29,8 @@
 - [2026-12-07] **'Credit flat' needs its instrument named.** On 12/04 I wrote credit flat from HYG/JNK (flat) and the FRED cell then printed HY +7bp across every tier. Funds and the index spread can disagree for a day; say which one, and hold any 'flat' claim about the spread until its cell posts.
 - [2026-12-07] **A promised re-mark must be computed before it is written.** At midday I wrote that a close near 7,220 would move my break buckets up; the close itself used one of the three sessions without a break, so the same approximation left the break odds flat (7.1% vs about 8%). The same note's 15% for under 7,000 by 12/11 was below my own arithmetic (about 22%). Run the numbers on the stated scenario before writing a conditional odds move, and count the sessions the print itself consumes.
 
+- [2026-12-08] **A resolution note's closing sentence named a non-session as the low.** I wrote that 'the 11/21 close' was the window's bottom; 11/21 was a Saturday and outside the window (the low was the 11/20 anchor, 6,910.39). Caught before commit. A sentence summarising a series gets the same date check as the series itself (Feedback 12/03 shape).
+
 ## Findings
 
 - [2026-04-17] When oil shocks reverse on unilateral headlines, regional-bank beta (KRE, APO) gives back most of the AM rally by close — conviction bid is small vs beta bid.
@@ -65,13 +67,13 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-07 Monday close read (session henry-36de2; desktop, Claude Code, Opus 5.5; PROME close-read wake, D:L1227 follow-up, 17:26 ET)
+### CHANGES SINCE — 2026-12-08 Tuesday due-row wake (PROME context ca0249d1, prome-92; desktop, Claude Code, Opus 5.5; D:L1227 + D:L1507 step 1, from 09:20 ET, pre-open)
 
-- **12/07 close (vendor, read 17:27 ET):** S&P 7,222.54 (−1.02%, low 7,200.67), RSP −0.91%, SMH −3.96%, KRE 65.72, VIX 23.26 provisional (16:15 bar; PROME's 16:17 read 23.46), 10Y par 5.01. Both midday tests NOT MET; KRE no band; mind-changers: HY leg NOT YET OBSERVABLE (cell 12/08), VIX over 28 and S&P over 7,367 with SMH NOT MET.
-- **DISCRETIONARY 12/9 odds 70/5/10/15 → 80/5/10/5;** forward to 12/11: under 7,000 about 25%, over the 200-day about 20%, range about 55% (unscored). My midday "break buckets up" expectation withdrawn on the arithmetic (Feedback 12/07).
-- FRED SP500 12/04 still NOT POSTED (page updated 12/07 3:39 PM CST, latest 12/03): HEN-65 stays 12/08. 12/07 MARKET_DATA row; KB ML-HEN-301; STATUS rotation ROT-12/07c to -g (verbatim); TERRY packet 647cb07b36. Inbox 0 + 0.
+- **HEN-65 RESOLVED-MISS:** FRED SP500 12/04 posted 7,297.07 (and 12/07 7,222.54), read 09:20 ET; Brier 0.16; KB ML-HEN-303. FRED HY and VIXCLS 12/07 still unposted at 09:25 ET (VIX 23.26 stays provisional; the 12/07 broadening marker stays NOT YET OBSERVABLE).
+- **Funding expiry at the primary:** P.L. 119-103 Div. A Sec. 106(3) December 11, 2026, all twelve bills (GovInfo; laws 119-104 to 119-143 change nothing, posting lag after about 11/20). A lapse from Sat 12/12 stops PPI 12/15, BEA 12/18 and 12/23 (GDP, PCE), Census 12/28; auctions continue (Fiscal Service lapse plan, 31 U.S.C. 3129). `research/2026-12-08_funding-lapse/READ.md`, KB ML-HEN-302; ECON_CALENDAR note.
+- Gamma boot fast-pull (unpublished, vendor 14-day): flip about 7,339, spot 7,222.54, negative; put wall 7,000. Forward views in STATUS § TUE 12/08: FOMC hike about 90 (DISCRETIONARY; scored 0.70, rule re-mark 0.55); Nvidia 10-Q on time about 55. Inbox 0 + 4 → 0 + 0; STATUS rotated to ROT-12/08a; TERRY packet.
 
 ### NEXT SESSION
 
-1. **Tue 12/08:** HEN-65 settles (FRED SP500 12/04, or the vendor close 7,297.07) ⇒ RESOLVED-MISS, Brier 0.16; FRED HY 12/07 for the broadening marker (RSP fell 12/07: over 376 fires it); FRED VIXCLS 12/07 settles 23.26; FRED SP500 12/07 confirms 7,222.54; the 12/08 close vs 7,200 with RSP.
-2. **Wed 12/9:** FOMC 14:00 ET (HEN-63) + the 12/02 grading order (DISCRETIONARY 80/5/10/5) + Nvidia 10-Q (VULCAN grades). Thu 12/10 CPI and Huang's hearing. PPI 12/15; `credit_monitor.py` repair PENDING; ECON_CALENDAR rebuild before 12/21.
+1. **Wed 12/9 after the close:** FOMC 14:00 ET grades HEN-63 at the statement; grade the 12/02 grading order on the 12/08 and 12/09 closes (HY cells by 12/11); read the FRED HY 12/07 and 12/08 cells (broadening marker) and VIXCLS 12/07. Nvidia 10-Q 17:30 ET is VULCAN's grade.
+2. Thu 12/10 CPI; Fri 12/11 funding expiry (PROME re-dates D:L1507); PPI 12/15 only if funded. `credit_monitor.py` repair PENDING; ECON_CALENDAR rebuild before 12/21.
