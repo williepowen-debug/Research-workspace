@@ -1,5 +1,5 @@
 # WAL market tracker — dated positioning and market readings, one row per reading (long format). LIVE ledger: `scripts/market_tracker.py --write` appends only new readings; `scripts/boot.py` flags a newer FINRA settlement or a snapshot older than 7 days. Built 2026-10-30 (Will: "we should track metrics like this").
-# Last real data refresh: 2026-11-26 (scripts/market_tracker.py --write) | Staleness sweep (no data): not advanced
+# Last real data refresh: 2026-12-08 (scripts/market_tracker.py --write) | Staleness sweep (no data): not advanced
 # Metrics: short_interest_shares · avg_daily_volume · days_to_cover (FINRA consolidated short interest, semi-monthly) · shares_outstanding (SEC XBRL dei cover-page counts) · short_pct_shares_out (short ÷ the latest cover count dated on or before the settlement) · weekly snapshot: close_WAL, close_KRE, close_WAL-PA, realized_vol_20d/60d (annualized, backward-looking), beta_KRE_60d, spot_vs_ev_pct (EV from THESIS.md at run time).
 # Owner: WAL (single-name only). Cohort and KRE judgments → REGINALD; implied volatility → TERRY (card-time pulls). Rule of thumb for short_pct_shares_out (not peer data): <5% low · 5–10% moderate · >10% heavy. Never hand-edit a row; a correction is a new dated row with Basis saying what it corrects.
 Date	Metric	Value	Unit	Basis	Source	Recorded
@@ -266,3 +266,10 @@ Date	Metric	Value	Unit	Basis	Source	Recorded
 2026-11-25	realized_vol_20d	34.3	% annualized	stdev of 20 daily log returns x sqrt(252)	yfinance daily bars (vendor, not exchange-certified)	2026-11-26 22:30
 2026-11-25	realized_vol_60d	26.7	% annualized	stdev of 60 daily log returns x sqrt(252)	yfinance daily bars (vendor, not exchange-certified)	2026-11-26 22:30
 2026-11-25	spot_vs_ev_pct	-7.62	%	close vs EV $76.60 (THESIS.md at run time)	yfinance daily bars (vendor, not exchange-certified) + THESIS.md	2026-11-26 22:30
+2026-12-07	beta_KRE_60d	1.37	x	60 daily log returns, WAL on KRE	yfinance daily bars (vendor, not exchange-certified)	2026-12-08 09:39
+2026-12-07	close_KRE	65.72	$	session close	yfinance daily bars (vendor, not exchange-certified)	2026-12-08 09:39
+2026-12-07	close_WAL	64.52	$	session close	yfinance daily bars (vendor, not exchange-certified)	2026-12-08 09:39
+2026-12-07	close_WAL-PA	24.48	$	session close; $25 liquidation preference	yfinance daily bars (vendor, not exchange-certified)	2026-12-08 09:39
+2026-12-07	realized_vol_20d	25.8	% annualized	stdev of 20 daily log returns x sqrt(252)	yfinance daily bars (vendor, not exchange-certified)	2026-12-08 09:39
+2026-12-07	realized_vol_60d	27.2	% annualized	stdev of 60 daily log returns x sqrt(252)	yfinance daily bars (vendor, not exchange-certified)	2026-12-08 09:39
+2026-12-07	spot_vs_ev_pct	-15.77	%	close vs EV $76.60 (THESIS.md at run time)	yfinance daily bars (vendor, not exchange-certified) + THESIS.md	2026-12-08 09:39

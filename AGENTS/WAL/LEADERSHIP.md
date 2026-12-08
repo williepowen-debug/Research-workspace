@@ -78,9 +78,11 @@ Committee assignments after 6/10 (Kuras's Audit seat, the new Technology & Cyber
 
 Re-ratified for FY2026 (above); auditor since 1994 (FY25 10-K). Re-verified 10/28 (KB-071–077 review): the March "100% ACL deficiency" figure misread the PCAOB table (ACL 2 reviewed / 0 deficient in 2024, KB-072); "Issuer B = WAL" is unsupported because First Interstate was also an RSM bank client through FY2023 (KB-071). RSM's 2025 inspection: 3 of 17 audits deficient, ACL 3 / 0 (KB-268). Against that, RSM's 2020 quality-control Part II, made public 3/2026, records 38% of audited directors and managers missing required financial-relationship reports (2019, firm-wide; KB-269). FY25 10-K: unqualified opinions, two CAMs (ACL qualitative adjustments, MSR valuation). The March analysis lives in `FRAUD/AUDITOR_NEXUS.md` and `FRAUD/AUDIT_COMMITTEE.md` (bannered records, rider 10/28).
 
+**V4 re-scored 12/08: 3/5 → 2/5** (leaning disconfirmed), WAL's own grade under the matrix scale; reasoning and what would move it back → `research/2026-12-08_vector-review.md` §1, KB-307.
+
 ## Open questions (10/28)
 
-1. Q3 10-Q Item 5(c): any 10b5-1 plan adoptions or terminations in Q3? (Q2: none, KB-162.)
+1. ~~Q3 10-Q Item 5(c): any 10b5-1 plan adoptions or terminations in Q3? (Q2: none, KB-162.)~~ **Answered 12/08: none** (Q3 10-Q Item 5, KB-306). Insider open-market purchases still zero 3/1 → 12/08 morning.
 2. Post-6/10 committee rosters: who took Kuras's Audit seat; who sits on Technology & Cybersecurity.
 3. The FHLB San Francisco director election: was Nachlas elected?
 4. The six 13G / 13G-A filings since May vs the April table: has any 5% holder moved materially?

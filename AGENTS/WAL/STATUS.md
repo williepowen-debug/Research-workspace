@@ -1,37 +1,33 @@
 # WAL STATUS
 
-**Last Updated: 2026-12-05 22:08 ET (Saturday catch-up, PROME brief `PROME/reports/2026-12-05_saturday-catch-up/BRIEF.md`): inbox 2 → 0; Plaza Continental #133 graded H2 on its title (Ontario B1 → B2, title-evidenced only) and #132 identified as Western Alliance Bank's own objection (KB-303); WAL $66.10 at the 12/04 close, a sector move (KB-304); evidence file for the 12/08 vector review written. No weight, score, EV, gate or grade change.** Memo `../../PROME/inbox/2026-12-05_from-WAL_catch-up.md`. *Prior header and the 11/30-watch and 11/27 United Fidelity sections → `archive/STATUS_rotation_2026-12-05.md`.*
+**Last Updated: 2026-12-08 09:39 ET (PROME due-row session D:L1327, brief `PROME/reports/2026-12-08_tuesday-due-rows/BRIEF.md`): evidence-based vector review done — V1b magnitude 4 → 3, V4 3 → 2, composite 13/25 → 11/25 (WAL's own grade, C10); weights, EV $76.60, PT, gates and grades unchanged; no weight proposal. Inbox 2 → 0. WAL $64.52 at the 12/07 close, a sector move (KB-305).** Memo `../../PROME/inbox/2026-12-08_from-WAL_due-row-12-08.md`. Review `research/2026-12-08_vector-review.md`. *Prior header (12/05 22:08 ET): Saturday catch-up, Plaza #133 H2 / #132 WAL's objection (KB-303), $66.10 sector move (KB-304), evidence file written; the 12/05 section is rotated to `archive/STATUS_rotation_2026-12-08.md`.*
 
 *The 10/22 version of this file is preserved verbatim at `archive/STATUS_before-10-28_2026-10-28.md` (sha256 59f568d3…daca9); earlier history at `archive/STATUS_before-cleanup_2026-10-22.md` and `archive/STATUS_before-Q3-stage1_2026-10-19.md`.*
 
-## CURRENT — Saturday catch-up, December 5 (through the Friday 12/04 close)
+## CURRENT — vector review, Tuesday December 8 (through the Mon 12/07 close)
 
-**Price:** WAL **$66.10** at the Fri 12/04 close (−0.29%; vendor daily bar, FORGE `fetch.py` read 12/05 22:03 ET; REGINALD's second witness Nasdaq $66.08), **13.71% under EV $76.60**; KRE $66.77; SPY $728.08; Series A preferred (WAL-PA) $24.47. Markets closed Sat 12/05 and Sun 12/06. **No WAL issuer filing 11/28 → 12/05** (`boot.py --since 2026-11-28`, EDGAR submissions).
+**Price:** WAL **$64.52** at the Mon 12/07 close (−2.39%; vendor daily bar, FORGE `fetch.py` read 12/08 09:35 ET; REGINALD's exit log matches), **15.77% under EV $76.60**, about 1.04× 9/30 tangible book $62.22; KRE $65.72 (−1.57%); WAL-PA $24.48. 12/08 09:35 ET intraday (not a close): WAL $64.94. Residual to KRE on 12/07 **−0.31pp**; 11/27 → 12/07 cumulative **−1.06pp**, inside one six-day sd (~1.86pp); the preferred +4.04% over the same window. **Read: sector beta, not WAL evidence** (KB-305). No WAL issuer filing 12/05 → 12/08 morning.
 
-**What happened to the price, 11/27 → 12/04:** WAL −7.40%, KRE −5.09%, SPY −0.03%, WAL-PA **+3.99%**. Against KRE at beta 1.32 the WAL-specific residual was +0.13 / −0.25 / −0.05 / −0.79 (12/03) / +0.21 points a day, **−0.75 points cumulative**, inside one five-day standard deviation (~1.70). Neither tell set on 11/29 fired: no day's shortfall passed ~1.5% and the preferred rose while the common fell, which points away from a WAL credit or funding problem. The 12/03 bank fall hit large deposit lenders as much as regionals (GIBBS 12/05) and REGINALD found no bank credit or deposit content behind it through 12/04. **Read: sector beta, not WAL evidence; no weight moves** (§ JUDGMENT 11/26). Record KB-304 (`combo:bank-credit-breadth`).
+**The review (D:L1327), WAL's own grade under the matrix scale (1 disconfirmed · 3 mixed · 5 confirmed):**
 
-**Plaza Continental (Ontario, Nano DOT2), titled 12/05 by DEWEY's free-feed read:**
-
-| Entry | What it is | WAL grade (§10 sheet, `research/2026-09-27_nano-banc-receivership-stupin-recovery.md`) |
+| Vector | Old → new | Basis in one line |
 |---|---|---|
-| #133 (11/23) | The FDIC receiver withdraws; **Sunwest Bank appears** on the Nano side, in the receiver's own notice | **H2 on its title: Ontario B1 → B2, title-evidenced only.** Capacity (holder, assignee or servicer) and date unread. The 'buyable forced seller' reading is retired for Ontario. $0 consequence either way: Nano's ~$5.13M still ranks ahead of WAL's junior Cantor V lien. The #133 PDF is not needed for this grade; WAL does not ask for the PACER spend |
-| #132 (11/23) | **Western Alliance Bank's own objection** to the debtor's turnover / adequate-protection / cash-collateral motion (Thuma declaration, 5 exhibits) | Identified: WAL is an active objecting secured creditor on the property (KB-297's 'what would make it matter' item). Grounds unread. Not H3; H9 not shown |
-| #134–#138 | Reply (11/30), status report (12/01), 'Turnover of Property' order by label (12/02), notice items | Unread; no sheet row fires |
+| V1a MI3 | 1 → **1** | 19.81% at Q3, three quarters falling; floor |
+| V1b broadening | 2 → **2** | 2 of 3 data points disconfirm; the third is the Q4 print, not pre-graded |
+| V1b magnitude | 4 → **3** | Q3 reversed charge-offs ($32.0M → $25.7M), NPL ($781M → $672M) and accruing restructured ($164M → $129M); OREO 22 → 27, reserve build and the $99M NO-VERDICT keep it at 3 |
+| V3 NDFI | 3 → **3** | exposure confirmed, stress flat |
+| V4 leadership | 3 → **2** | March legs disconfirmed or benign; Q3 10-Q Item 5: no insider trading arrangements (KB-306); residue static since June |
+| **Composite** | **13 → 11 /25** | V2 excluded |
 
-**Inbox 2 → 0:** PROME 12/02 (vector-review row registered; no Will-side NYSCEF row) → NYSCEF line below updated; DEWEY 12/05 (Plaza #132/#133) → graded above, KB-303. WALTER lane 0.
+**Weights: no proposal.** Bear-medium's kill leg (b), the $99M appraisal, is open; the Q3 evidence already entered the weights through the 10/30 rule (16 → 12). **Conditional:** V2 (excluded) on Plaza Continental — DEWEY 12/08: only a 12/07 "Hearing Rescheduled/Continued" entry, re-check Thu 12/10 (D:L517) — and on the Stupin §523 hearing Wed 12/09. **Federal funding lapse (from Sat 12/12 if no law):** no vector depends on a federal release in the window; EDGAR keeps accepting filings (SEC guidance, October 2025 lapse); the Q4 Call Report is INFERRED unaffected (banking agencies are funded outside appropriations) — re-check CDR before the ~1/30 pull if a lapse runs that long.
 
-**12 expired KB rows judged one by one:** 10 MI3 / NDFI history rows extended to the Q4 Call Report, KB-203 (Makhijani) to the 1/12/2027 trial date, KB-292 (Tricolor / First Brands) to 12/31; each with its reason.
+**Inbox 2 → 0:** DEWEY 12/08 (Plaza 12/07: no verdict yet) → KB-297 Stale_By extended to 12/10; WALTER SIG-W-20261206-002 (DEWEY 12/05 relay: Plaza already graded as KB-303; Arbor not WAL's book) → `noted` in board_log.
 
-**The week ahead (nothing of WAL's grades before 12/08):**
+**This week:** Stupin §523 hearing Wed 12/09 11:00 AM PT (KB-255); FOMC Wed 12/09 against KB-289; FINRA 11/28 settlement ~12/09 → MARKET_TRACKER; Plaza re-check Thu 12/10. Goldman Sachs US Financial Services Conference 12/08–12/09: WAL participation SEARCH-NOT-FOUND (web searches 12/05 and 12/08).
 
-| When | Item | What it would mean |
-|---|---|---|
-| Mon 12/07 1:30 pm PT | Plaza: continued final cash-collateral hearing with WAL's #132 and the #134 reply before the court; status conference | A ruling on WAL's objection, terms (H7, H11), a sale with a price (H8) or avoidance terms (H9) move the V2 recovery path only; V2 is excluded from the composite. DEWEY reads from 12/08; re-check through 12/10 |
-| Tue 12/08 or WAL's first session after | **Evidence-based vector and composite review** (DOCKET lines 1327 and 1382, one review registered twice) | Input file `research/2026-12-05_vector-review-evidence-file.md`. A score move is WAL's (C10); a weight move goes to Will |
-| Tue 12/08 – Wed 12/09 | Goldman Sachs US Financial Services Conference | WAL participation SEARCH-NOT-FOUND (one web search 12/05); if WAL appears, the $99M and hotel book are the questions |
-| Wed 12/09 11:00 AM PT | WAL v. Stupin §523 motion-to-dismiss hearing and status conference (KB-255) | Whether WAL's ~$173.0M guaranty claim can survive the Stupin discharge; V2 only |
-| Wed 12/09 | FOMC decision; +25bp priced about 96% (ORACLE 12/04 via GIBBS, not verified here) | A 25bp hike is inside management's Q4 guide (KB-250); only a larger move goes past it (KB-289) |
-| ~12/09 | FINRA short interest for the 11/28 settlement | Log in MARKET_TRACKER |
+## CURRENT — Saturday catch-up, December 5 — rotated
+
+Moved verbatim on 2026-12-08 to `archive/STATUS_rotation_2026-12-08.md` (sha256 fb4f618d6687…): the 12/04 price read and residual (KB-304), the Plaza #132/#133 grading table (KB-303), the 12/05 inbox and KB-expiry notes, and the week-ahead table (its live rows are carried in § CURRENT above and § NEXT CARRIERS).
 
 ## CURRENT — PROME inbox drain, November 26 — rotated
 
@@ -57,11 +53,11 @@ The 10/28–10/30 item table (10-Q grade, WQ-553 amendment, frame dry run, $99M 
 
 ## PRICE
 
-**Price (12/04 close, vendor daily bar; `boot.py` 12/05 22:03 ET): $66.10 (−0.29%)**; SPOT vs EV **−13.71% vs v2.5 EV $76.60**; buffer to 81.90 **+23.90%** (delta/spot). KRE $66.77 (−0.37%). REGINALD's REG-T-02 exit log last row 12/04 (close 66.10, two witnesses, Nasdaq $66.08): NO, run 0 of 3, FIRED (`../REGINALD/registry/REG_T02_EXIT_LOG.tsv` via `boot.py`). Markets closed Sat 12/05 and Sun 12/06; no later session.
+**Price (12/07 close, vendor daily bar; `boot.py` 12/08 09:35 ET): $64.52 (−2.39%)**; SPOT vs EV **−15.77% vs v2.5 EV $76.60**; buffer to 81.90 **+26.94%** (delta/spot). KRE $65.72 (−1.57%). 12/08 09:35 ET intraday $64.94 (not a close). REGINALD's REG-T-02 exit log last row 12/07 (close 64.52): NO, run 0 of 3, FIRED (`../REGINALD/registry/REG_T02_EXIT_LOG.tsv` via `boot.py`).
 
 ## JUDGMENT
 
-**12/05:** spot $66.10 (12/04 close) is 13.71% under EV after a further sector-wide fall with only a small WAL residual and a rising preferred; still no WAL credit evidence. Weights unchanged; the evidence-based review is dated 12/08. **11/26:** no new credit evidence; spot $70.76 (11/25 close) is 7.62% under EV after a sector-wide fall, so the 10/30 'no margin of safety either way' line below is out of date on price only. Weights unchanged; see § CURRENT. **10/30 eve:** the 10-Q left the $99M unaddressed, so the rule trimmed Bear-medium by the print/call evidence alone (16 → 12) and the kill stays unfired. Spot ($76.29 10/30 close) now sits ~0.4% below EV: still no margin of safety either way. The next real carriers are the Q4 call (the $99M asked directly), the Q3 Call Report (MI3, Bear-fast) and the hotel franchise finance book, whose criticized balance 2.5×'d in the quarter. *The paragraph below is the 10/22 judgment, kept as dated context.*
+**12/08:** the evidence-based review lowered V1b magnitude (4 → 3) and V4 (3 → 2); composite 11/25. The credit bear now rests on the $99M (NO-VERDICT), office title-taking (OREO 27) and the hotel franchise finance criticized book ($185M). Spot $64.52 (12/07 close) is 15.77% under EV on sector beta. Weights unchanged; next weight question at the Q4 print/call. **12/05:** spot $66.10 (12/04 close) is 13.71% under EV after a further sector-wide fall with only a small WAL residual and a rising preferred; still no WAL credit evidence. Weights unchanged; the evidence-based review is dated 12/08. **11/26:** no new credit evidence; spot $70.76 (11/25 close) is 7.62% under EV after a sector-wide fall, so the 10/30 'no margin of safety either way' line below is out of date on price only. Weights unchanged; see § CURRENT. **10/30 eve:** the 10-Q left the $99M unaddressed, so the rule trimmed Bear-medium by the print/call evidence alone (16 → 12) and the kill stays unfired. Spot ($76.29 10/30 close) now sits ~0.4% below EV: still no margin of safety either way. The next real carriers are the Q4 call (the $99M asked directly), the Q3 Call Report (MI3, Bear-fast) and the hotel franchise finance book, whose criticized balance 2.5×'d in the quarter. *The paragraph below is the 10/22 judgment, kept as dated context.*
 
 Q3 credit actuals weaken the near-term bear: NCO 30bps, Office classified $272.75M (provisional), coverage 118%. Earnings and capital are mixed: NIM improved, but costs, mortgage, guidance and tangible book need qualification. The $99M appraisal was not identified in the release, deck or call: unknown, not benign. No demonstrated expectations gap. A ledger invalidation is not a silent score change; the post-Q3 re-score waits for the 10-Q.
 
@@ -90,12 +86,12 @@ Q3 credit actuals weaken the near-term bear: NCO 30bps, Office classified $272.7
 |---|---|---|
 | V1a MI3 | 1/5 | Q3 retest **19.8072%** vs Q2 21.2042%, existing item4 basis, below 25%; prior 8/7 disconfirmation/kill remains. CRE not secured by RE, not the Office/$99M book. Source verified/extracted 11/04; no score change |
 | V1b broadening | 2/5 | Q2 DISCONFIRMED; Q3 DP2 DISCONFIRM final 10/21 (counter 2 of 3). A data point does not by itself trigger a re-score |
-| V1b magnitude | 4/5 | Held as prior judgment, not a fresh confirmation. Q3 NCO guide held; $99M appraisal unresolved; favorable coverage vs OREO/SM rise |
-| V2 fraud | 5/5 historical | EXCLUDED from composite. Auditor-nexus support weakened 10/28 (KB-071/072/076 superseded; RSM 2025 inspection clean on ACL, KB-268). Cantor Q3 disclosure NARROWED in the completed 10/30 grade; residual/allowance unresolved, no implied recovery. Court path 10/22: remand + stay relief granted 8/24, §523 hearing 12/9. **12/05:** Plaza #133 → Ontario B2 (title only); #132 is WAL's own objection (KB-303); no composite effect |
+| V1b magnitude | **3/5** (4 → 3, 12/08) | Re-judged 12/08 (`research/2026-12-08_vector-review.md`): Q3 reversed charge-offs ($32.0M → $25.7M), NPL ($781M → $672M) and accruing restructured ($164M → $129M); OREO 22 → 27, reserve build and the $99M NO-VERDICT keep it at mixed. Next: Q4 call/10-K ($99M, WAL-07; OREO WAL-05; NCO WAL-03) |
+| V2 fraud | 5/5 historical | EXCLUDED from composite. Auditor-nexus support weakened 10/28 (KB-071/072/076 superseded; RSM 2025 inspection clean on ACL, KB-268). Cantor Q3 disclosure NARROWED in the completed 10/30 grade; residual/allowance unresolved, no implied recovery. Court path 10/22: remand + stay relief granted 8/24, §523 hearing 12/9. **12/05:** Plaza #133 → Ontario B2 (title only); #132 is WAL's own objection (KB-303); no composite effect **12/08:** not re-judged; conditional on Plaza (12/10 re-check) and Stupin §523 (12/09) |
 | V3 NDFI | 3/5 | Q3 bank nonaccrual **$122.497M** vs $122.456M (rate ~0.774%); unused commitments **$5.900B**, +20.8%, not funded draws. Share 25.723% HFI vs 25.943% Q2, dollars slightly up, consistent with completed 10-Q MIXED. Borrower/loss attribution remains unknown; no score change. KB283–284. **11/26:** mortgage finance $7,029M (warehouse + MSR loans), all current, none criticized; REGINALD ranks WAL first of 14 banks against Tier 1 (KB-298). That is a concentration, not stress; no score change |
-| V4 leadership | 3/5 | Held. 10/19 Form 4s routine (KB-252); Form 144 / 13D/G / open-market sweep clean 9/24 → 10/28 (KB-259). LEADERSHIP.md refreshed 10/28 (KB-261–264): Curley's stated reason is a CEO role elsewhere, RSM re-ratified, board 15 → 13; the March "repositioning" reading has weakened, residual is the June Gibbons/Mucha sales. Score re-judged at the re-score |
+| V4 leadership | **2/5** (3 → 2, 12/08) | Re-judged 12/08: Curley reason benign, RSM re-ratified, MI3 motive gone, Q2/Q3 credit benign; Q3 10-Q Item 5 no trading arrangements (KB-306); Form 4s routine through 11/17; no filing 11/28 → 12/08. Residue: zero open-market buying 3/1 → 12/08 with the stock near book, June Gibbons/Mucha sales, CEO/chair combined. Next: any Form 4 P or S, a Form 144, a credit/accounting departure, the 2027 proxy |
 
-Composite 13/25; current scenario weights → THESIS. No Call Report-driven change; no independent funding/peer/severity baseline built.
+**Composite 11/25** (13/25 until 12/08; KB-307); current scenario weights → THESIS (unchanged by the review). No Call Report-driven change; no independent funding/peer/severity baseline built.
 
 ## EXIT RULES
 
@@ -119,7 +115,7 @@ Composite 13/25; current scenario weights → THESIS. No Call Report-driven chan
 | Next FINRA settlement (~mid-December; calendar not verified) | Log in MARKET_TRACKER (`scripts/market_tracker.py --write`). **DONE 11/26:** 11/13 settlement 5,228,513 shares, 4.86% of cover shares |
 | FOMC decision Wed 12/9 (date per GIBBS / ORACLE relay; +25bp ~96% priced 12/04) | 0 / 25 / 50bp decides how far the hike goes past the guide's assumed +25bp (KB-289). Its earnings effect falls mostly in Q1 2027; read it against the Q4 total deposit cost and the ECR line |
 | Q4 print date announcement | Re-pin WAL-03/06 Resolve_By (EXPECTED-EVENT anchors) |
-| **Mon 12/7 1:30 pm PT** | Plaza Continental: continued final cash-collateral hearing, now with **WAL's own objection #132** and the #134 reply before the court, plus the status conference on the 12/1 report (#135, unread). DEWEY reads from 12/08 (feed lag; re-check through 12/10). Apply the H1–H11 sheet (KB-297, KB-303): an order with terms (H7, H11), a sale with a price (H8) or avoidance terms (H9). Ontario is B2 on #133's title |
+| **Thu 12/10 (DEWEY re-check, D:L517)** | Plaza Continental 12/07 outcome: DEWEY 12/08 saw only a 'Hearing Rescheduled/Continued (Other)' minute entry. Apply the H1–H11 sheet (KB-297, KB-303) to any order with terms (H7, H11), a sale with a price (H8) or avoidance terms (H9). Ontario is B2 on #133's title. V2 only |
 | **Wed 12/9/2026 11:00 AM** | WAL v. Stupin §523 (8:26-ap-01096): motion-to-dismiss hearing + status conference |
 | Mon 11/30/2026 · Tue 1/12/2027 | Makhijani status conference / trial (KB-203) — **not re-verified** (10/22: RECAP Docs 93–98 had no text; 10/28: CourtListener refuses anonymous access) |
 

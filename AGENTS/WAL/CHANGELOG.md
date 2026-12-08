@@ -1,5 +1,9 @@
 # WAL THESIS — CHANGELOG
 
+## 2026-12-08 — evidence-based vector review: composite 13/25 → 11/25; v2.5 weights, EV, PT unchanged (no version bump)
+
+PROME due-row session (D:L1327; D:L1382 the same review), prome-92, brief `../../PROME/reports/2026-12-08_tuesday-due-rows/BRIEF.md`. **Trigger:** the review owed since 11/04 ("unchanged weights and scores … not a fresh full-thesis reaffirmation"), dated by WAL to its first session on or after 12/08. **Rule:** the matrix's own scale (1 disconfirmed · 3 mixed/untested · 5 confirmed; a bear vector is confirmed by losses, not growth), re-judged by evidence (rescore rule §5). **Old → new:** V1a 1 → 1 · V1b broadening 2 → 2 · **V1b magnitude 4 → 3** · V3 3 → 3 · **V4 3 → 2** · **composite 13 → 11**. **Why:** Q3 reversed three of the six Q2 legs behind the magnitude 4 (CRE-NOO gross charge-offs $32.0M → $25.7M, total NPL $781M → $672M, accruing restructured $164M → $129M) while OREO title-taking, the reserve build and the $99M NO-VERDICT keep it at 3; V4's March reading is disconfirmed or benign on most legs, and the Q3 10-Q Item 5 shows no insider trading arrangements (KB-306). **Unchanged and why:** weights 2/12/49/30/7, EV $76.60, PT $52–77, ranges, frozen grades, gates, predictions. No weight proposal: Bear-medium's kill leg (b) is open and the Q3 evidence already entered the weights through the 10/30 rule. V2 (excluded) not re-judged: conditional on Plaza (12/10) and Stupin (12/09). Record: `research/2026-12-08_vector-review.md`, KB-305 to KB-307.
+
 ## 2026-11-29 — pointer only; v2.5 unchanged (no re-mark)
 
 PROME fix-now session (brief `../../PROME/reports/2026-11-29_fix-now-waves/BRIEF.md`, Will 11/29 13:29 ET "go"). **What changed:** THESIS § positions pointer now names `FORGE/STATUS.md` as the position record, because `POSITIONS.md` was FROZEN today as the 10/19 history table under the brief's position-table rule. No version, weight, score, EV, PT or grade moved.

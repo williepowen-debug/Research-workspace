@@ -1,6 +1,23 @@
 # WAL — Compounder with Concentrated CRE Tail Risk
 
-**Last Updated:** **2026-11-29** (positions pointer only, CHANGELOG 11/29; 2026-11-26 withdrawn-peer-figure note in § V3 only; before that 2026-11-04, Q3 Call Report evidence-only fold; v2.5 re-score remains dated 10/30) | **Version:** **v2.5** (dated 2026-10-30) | **EV $76.60 · PT $52-77** · spot vs EV → `STATUS.md` only | **Prior:** v2.4 (Aug 20; EV $75.96, PT $52-76) | v2.3 (Jul 25) | v2.2.1 (Jun 8) | v2.2 (May 21) | v2.1 (May 11) | v2.0 (May 1) | v1.0 (Mar 25)
+**Last Updated:** **2026-12-08** (evidence-based vector review: two scores down, composite 13/25 → 11/25; weights, EV, PT unchanged; CHANGELOG 12/08) · before that **2026-11-29** (positions pointer only, CHANGELOG 11/29; 2026-11-26 withdrawn-peer-figure note in § V3 only; before that 2026-11-04, Q3 Call Report evidence-only fold; v2.5 re-score remains dated 10/30) | **Version:** **v2.5** (dated 2026-10-30) | **EV $76.60 · PT $52-77** · spot vs EV → `STATUS.md` only | **Prior:** v2.4 (Aug 20; EV $75.96, PT $52-76) | v2.3 (Jul 25) | v2.2.1 (Jun 8) | v2.2 (May 21) | v2.1 (May 11) | v2.0 (May 1) | v1.0 (Mar 25)
+
+---
+
+## Vector review — December 8 2026 (scores only; v2.5 weights, EV and PT unchanged) ★ READ FIRST
+
+The evidence-based review owed since 11/04 (DOCKET line 1327) → `research/2026-12-08_vector-review.md`, KB-307. Matrix scale: 1 disconfirmed · 3 mixed/untested · 5 confirmed.
+
+| Vector | Before | After | One-line reason |
+|---|---|---|---|
+| V1a MI3 | 1 | **1** | 19.81% at Q3, falling three quarters running; floor |
+| V1b broadening | 2 | **2** | Two of three registered data points disconfirm; the third is the Q4 print, not pre-graded |
+| V1b magnitude | 4 | **3** | Q3 reversed three of the six Q2 legs (charge-offs, NPL, accruing restructured); OREO title-taking and reserve build continue; the $99M is NO-VERDICT |
+| V3 NDFI | 3 | **3** | Exposure confirmed, stress flat ($122.5M nonaccrual, mortgage finance all pass) |
+| V4 leadership | 3 | **2** | Most March "repositioning" legs disconfirmed or benign; Q3 10-Q Item 5 no trading arrangements (KB-306); residue (no buying near book, June sales, CEO/chair) static since June |
+| **Composite (V2 excluded)** | **13/25** | **11/25** | |
+
+**Weights 2/12/49/30/7, EV $76.60, PT $52–77 unchanged; no weight proposal.** Bear-medium's kill leg (b), the $99M appraisal, is still open, and the Q3 evidence behind the two score cuts already entered Bear-medium through the 10/30 rule (16 → 12); re-using it would count it twice. Hotel franchise finance criticized $75M → $185M stays the new adverse item. The next weight question belongs to the Q4 print/call session. V2 (excluded) not re-judged: conditional on Plaza Continental (DEWEY re-check 12/10) and the Stupin §523 hearing (12/09).
 
 ---
 
