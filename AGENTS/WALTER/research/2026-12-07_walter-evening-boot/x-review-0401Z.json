@@ -1,0 +1,364 @@
+{
+ "schema": 2,
+ "staged_at": 1796702493.6585212,
+ "items": [
+  {
+   "id": "2130130056811049212",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130129809783308739",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130029708003750032",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130115688639656067",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130115142268674112",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130071429466968394",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130037220455125453",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2130075521367040469",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2129981511910735957",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2129924810016702569",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2130030064985071824",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2129754198270996914",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2130010452696744299",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2130015578303643797",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2129926693359952103",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130087459971318086",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2129717631238463523",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130107593251078192",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130057513026387993",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2130097401713086920",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130019505652760751",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130097684279120353",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2129985825760817660",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2129720140723880172",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2130061523347267729",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2129939193161752743",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2129933800587284703",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130078376366878807",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2129983363704615194",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2129765472878874664",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2130001732331589656",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2129970329472643495",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2129832781924770281",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2129714010966659512",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2129946532099330086",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130046943170896075",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2129674052147036554",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-018-Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135.md",
+   "ask_user": null
+  },
+  {
+   "id": "2129929059194798417",
+   "disposition": "DUP",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261207-006-CoreWeave-raises-3.0B-equity-before-the-open-Dec-7-50M-units-at-60-with-95-dollar-5-year-warrants-net-2.96B-settles-Dec-9-prospectus-says-4.3B-loan-not-yet-entered-VULCAN-TERRY.md",
+   "ask_user": null
+  },
+  {
+   "id": "2130018882966667404",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130056003135611354",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130069013577310575",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130065368261734520",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2129969433837781246",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2129970654430851126",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2129983207210885130",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2129994458968346916",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2129997009020944494",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2129773657933111664",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2129986776077152640",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2129988558366888060",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2129937819577762181",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  }
+ ],
+ "stage_id": "4469af913b5c492191500b8e173aae8d"
+}

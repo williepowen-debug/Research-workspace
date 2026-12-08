@@ -1,8 +1,9 @@
 release	period	scheduled_ET	source	owner	WALTER_disposition	evidence	outcome
 3-year note auction	Dec 2026	2026-12-07 13:00	Treasury	BOND	owner-completed	BOND cc8feba405 13:44 ET (3Y clean)	OWNER-COMPLETED
 Consumer credit G.19	Oct 2026	2026-12-07 15:00 (assumed, not checked)	Fed via FRED TOTALSL	CARL	carded 20261207-014 row 4	FRED 5,224,398 vs 5,218,245	CARDED
-Japan GDP Q3 second estimate	Q3 2026	2026-12-07 18:50 (08:50 JST 12/8)	Cabinet Office	SAM	not found by search 01:5xZ	none	UNKNOWN
-China trade	Nov 2026	~2026-12-07 (date unconfirmed per ZHAO)	GACC	ZHAO	not found by search 01:5xZ	none	UNKNOWN
+Japan GDP Q3 second estimate	Q3 2026	2026-12-07 18:50 (08:50 JST 12/8)	Cabinet Office	SAM	bookmark relay -0.8% annualized (direction of revision unresolved); carded SIG-W-20261207-018 row 4	relay only; Cabinet Office not read	PUBLISHED-UNREVIEWED (relay), SAM reads source
+China trade	Nov 2026	~2026-12-07 (date unconfirmed per ZHAO)	GACC	ZHAO	bookmark relays: gas imports 10.98 Mt, product shipments; carded SIG-W-20261207-018 row 5	relay only; crude imports not seen	PUBLISHED-UNREVIEWED (relay), ZHAO reads source
 HOMER residential construction employment (carried)	Nov 2026	2026-12-04	BLS	HOMER	carried from 12/07 desktop boot	not re-checked	UNKNOWN
 LIQUID CFTC positioning (carried)	as of 12/01	2026-12-04	CFTC	LIQUID	carried	not re-checked	UNKNOWN
 ICI money-fund weekly (carried)	week to 12/02	2026-12-03	ICI	LIQUID	carried	not re-checked	UNKNOWN
+NY Fed Survey of Consumer Expectations (added 04:1xZ 12/8; missed by the first 7i pass)	November 2026	2026-12-07 11:00 (assumed, not checked)	NY Fed (via @zerohedge relay)	HENRY	carded SIG-W-20261207-018 row 6	relay 1y 3.49 3y 3.19 5y 3.00; release not read	PUBLISHED-UNREVIEWED, routed as small item

@@ -1106,3 +1106,7 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-07	BRENT	SIG-W-20261207-010	NONE	L1-UNKNOWN	NO	NA	NA	NA		in PROME live list 09:31 ET; not re-confirmed 13:3x ET; UNKNOWN not DARK
 2026-12-07	BROCK	SIG-W-20261207-013	NONE	L1-UNKNOWN	NO	NA	NA	NA		BROCK last authored commit d232229d4f 13:43 ET 12/07 (PROME due-row spawn, closed out); next PROME wake Thu 12/10 (D:L1498); UNKNOWN not DARK
 2026-12-07	VULCAN	SIG-W-20261207-013	NONE	L1-UNKNOWN	NO	NA	NA	NA		VULCAN consumed morning cards at PROME due-row wake 12/07; no live session listed 01:55Z 12/08; UNKNOWN not DARK
+2026-12-07	HAWK	SIG-W-20261207-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		HAWK STATUS last commit 3ec70ff8d4 12/05 22:12 ET; not on PROME's Tue 12/08 due list; no live session known 04:06Z 12/08; UNKNOWN not DARK
+2026-12-07	HENRY	SIG-W-20261207-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		HENRY STATUS last commit 5f77f1f321 12/07 17:32 ET; on PROME's Tue 12/08 due list (prome-71 packet); UNKNOWN not DARK
+2026-12-07	CYPHER	SIG-W-20261207-016	NONE	L1-UNKNOWN	NO	NA	NA	NA		CYPHER STATUS last commit 577da4fe3d 12/05 21:56 ET; on PROME's Tue 12/08 due list (prome-71 packet); UNKNOWN not DARK
+2026-12-07	VULCAN	SIG-W-20261207-017	NONE	L1-UNKNOWN	NO	NA	NA	NA		VULCAN STATUS last commit 9ffd0bca5c 12/07 13:42 ET; no live session known 04:06Z 12/08; 10-Q due Wed 12/09; UNKNOWN not DARK

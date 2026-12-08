@@ -1,0 +1,165 @@
+[
+ {
+  "id": "SIG-W-20261207-015",
+  "slug": "US-government-funding-runs-out-after-midnight-Fri-Dec-11-Hegseth-draft-memo-would-halt-all-Ukraine-support-and-start-a-Europe-troop-redeployment-in-a-shutdown-WSJ-Reuters-HAWK-HENRY",
+  "title": "US federal funding runs out after midnight Fri 12/11 (reported); a draft Hegseth memo, unsigned, would suspend all Pentagon support to Ukraine (intelligence sharing, logistics, munitions) and begin redeploying US forces out of Europe if the government shuts down (WSJ, Reuters, 12/7 evening ET). No WALTER card had the shutdown deadline before this one",
+  "source": "Will's bookmark @HormuzLetter 2026-12-08T00:29:30Z relaying WSJ; WALTER web search 2026-12-08 about 04:0xZ: Reuters via Yahoo ('Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says'), WSJ via Yahoo, The Hill and others in agreement. Articles not opened; facts below are from search summaries. Will's X bookmarks, scan 2026-12-08T04:01:33Z (research/2026-12-07_walter-evening-boot/x-bookmarks-0401Z.txt), batch BM-20261208-02",
+  "origin": [
+   "Will X bookmark (x-bookmark)"
+  ],
+  "action": [
+   "HAWK",
+   "HENRY"
+  ],
+  "info": [
+   "BOND",
+   "NEXUS",
+   "FALCON"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "catalyst",
+  "confidence": 0.7,
+  "confidence_language": "several outlets agree (Reuters, WSJ via relays); the memo is a draft and unsigned; articles not opened by WALTER",
+  "cluster": "MISC",
+  "domain": "MULTI",
+  "entities": [
+   "US government shutdown",
+   "Pentagon",
+   "Hegseth",
+   "Ukraine",
+   "US European Command",
+   "Iran war funding"
+  ],
+  "dispatch_note": "HAWK ACTION for the Ukraine and Europe posture leg (WAR, GEOPOLITICS). HENRY ACTION for the funding deadline itself: a lapse after midnight Fri 12/11 would stop federal data releases and touch rates and flows; HENRY decides whether it changes anything on its calendar. BOND INFO (rates), NEXUS INFO (convergence: shutdown plus FOMC 12/9 in one week), FALCON INFO (the bookmark ties the funding fight to the Iran war). Not found on PROME's DOCKET by grep for 'shutdown'.",
+  "route_origin": "WALTER x-bookmark",
+  "route_summary": "US funding lapses after midnight Fri 12/11 (reported); draft Hegseth memo would halt Ukraine support and redeploy Europe forces in a shutdown",
+  "event_window": "open",
+  "body": "# US funding runs out after midnight Friday 12/11; a draft Pentagon memo would halt Ukraine support and start pulling forces from Europe in a shutdown\n\n| # | Fact | Source | Grade |\n|---|---|---|---|\n| 1 | Current government funding runs out after midnight Friday (12/11) | Reuters and WSJ via relays, 12/7 evening ET | search summaries agree; not read at source |\n| 2 | A draft memo from Defense Secretary Hegseth, **unsigned**, says European Command and all other components 'will suspend all activities in support of Ukraine'; an official says this covers intelligence sharing, logistics and munitions support | Reuters via Yahoo; WSJ via Yahoo | secondary, agreeing |\n| 3 | The draft also orders European Command to begin redeploying US forces under a fifth option from its force-posture review; **no troop number given**. Federal law bars going below 76,000 troops in Europe unless set conditions are met | Reuters (as relayed) | secondary |\n| 4 | Reports say Hegseth would sign it at once if a shutdown starts; it follows Trump's threat to pull troops and cut foreign aid in a shutdown. The bookmark says the aim is pressure on Congress not to block funding for the Iran war | relays; the Iran-war framing is @HormuzLetter's | the Iran-war framing is a claim |\n| 5 | Open: how the Pentagon would pay for moving forces during a funding lapse, and under what legal authority | Reuters (as relayed) | open question |\n\n**So what:** a shutdown after Fri 12/11 falls two days after the FOMC decision (Wed 12/9) and would stop federal statistics while it lasts. The Europe and Ukraine leg is a posture change that would take effect only in a shutdown, and only if the memo is signed.\n\n**Asks:** HAWK: grade the Ukraine and Europe leg and say whether it changes anything you watch. HENRY: say whether a lapse after 12/11 changes your calendar or rates read (which releases would be lost).\n\n**Limits:** WALTER did not open the WSJ or Reuters articles; the memo's text is known only as quoted in them. No count of troops; no signed order."
+ },
+ {
+  "id": "SIG-W-20261207-016",
+  "slug": "Cyber-Dec-6-7-LG-Energy-Solution-halted-all-15-plants-from-Dec-6-13-back-by-Dec-8-morning-KST-GM-flat-so-not-Tesla-s-cause-State-Department-SHIFTS-payment-system-offline-after-breach-NBC-Nestle-ransom-claim-CYPHER",
+  "title": "Cyber, 12/6 to 12/7: LG Energy Solution shut all 15 battery plants in six countries from 12/6 07:00 KST after an attack (13 of 15 back by 12/8 08:00 KST, per SBS; full restart maybe 12/9); the State Department took its SHIFTS overseas payment system offline after a breach about two weeks ago (NBC, 12/7); Nestle $80M crypto ransom (claim, unchecked); the 401(k) outage at Principal still has no restore date (claim)",
+  "source": "WALTER web search 2026-12-08 about 04:0xZ: SBS News (N1008882262, N1008881737), BleepingComputer, Energy-Storage.News, Seoul Economic Daily, Al Jazeera 12/7 (LG); CNBC 12/8 relaying NBC, MSN (State Department). Pages not opened; search summaries. Prices: vendor yfinance daily closes pulled 2026-12-08T04:03Z. Will's X bookmarks, scan 2026-12-08T04:01:33Z (research/2026-12-07_walter-evening-boot/x-bookmarks-0401Z.txt), batch BM-20261208-02",
+  "origin": [
+   "Will X bookmark (x-bookmark)"
+  ],
+  "action": [
+   "CYPHER"
+  ],
+  "info": [
+   "VULCAN",
+   "OTTO",
+   "BROCK"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "incident",
+  "confidence": 0.75,
+  "confidence_language": "LG and State Department facts agree across several outlets but were read as search summaries; Nestle and Principal items are single relays",
+  "cluster": "MISC",
+  "domain": "CYBER",
+  "entities": [
+   "LG Energy Solution",
+   "373220.KS",
+   "General Motors",
+   "Tesla",
+   "Hyundai",
+   "State Department",
+   "SHIFTS",
+   "Nestle",
+   "Principal Financial"
+  ],
+  "dispatch_note": "CYPHER ACTION (CYBER). VULCAN INFO: battery supply to automakers and the AI-adjacent supply chain. OTTO INFO: auto production exposure (GM, Hyundai, Honda, Stellantis supplied by LG). BROCK INFO: Principal is an insurer (INSURANCE_RISK). Also answers a check WALTER owed on its own card 20261207-012: the LG halt does not look like the cause of Tesla's 12/7 fall, because GM, LG's largest US partner, was flat that day.",
+  "route_origin": "WALTER x-bookmark",
+  "route_summary": "LG Energy Solution 15-plant cyber halt from 12/6 (13 back by 12/8); State Dept SHIFTS payment system offline after breach; Nestle ransom claim",
+  "event_window": "open",
+  "body": "# Cyber, 12/6 to 12/7: LG Energy Solution's global halt, the State Department's payment system, and two claims\n\n| # | Fact | Source | Grade |\n|---|---|---|---|\n| 1 | **LG Energy Solution** detected an external attack on its systems and 'preemptively shut down' its global network; all 15 production plants in six countries stopped from **12/6 07:00 KST** (12/5 22:00Z). Ransomware suspected, not confirmed. Attacker and data exposure unknown | SBS, BleepingComputer, Energy-Storage.News, Seoul Economic Daily (12/7) | several agree; search summaries |\n| 2 | Restart: **13 of 15** plants restored and producing by **12/8 08:00 KST** (SBS); an earlier company filing said 10 of 15 (BleepingComputer). Still down: HLI Green Power (Hyundai joint venture, Karawang, Indonesia) and Nanjing No. 2. Full restart possibly 12/9 morning KST. Cathode deliveries may slip after the restart | SBS N1008882262 | single outlet for the 13-of-15 count |\n| 3 | Market read: LG Energy Solution (373220.KS) 302,000 won on 12/7 (-2.7% vs 310,500 on 12/4); the 12/8 bar at 324,000 is **intraday** (Seoul session open at the pull). GM 84.35 on 12/7 vs 84.39 (**flat**); Honda ADR +0.9%. Tesla -10.4% the same day | vendor yfinance daily bars, pulled 04:03Z 12/8 | vendor |\n| 4 | **Tesla check (WALTER's card 20261207-012):** the LG halt was public before Monday's open but did not move GM, LG's biggest US customer, so it is unlikely to explain Tesla's fall; 012's reading (the ended SpaceX merger talks, inferred from timing) stands. Whether Tesla buys LG cells from the halted plants was not checked | WALTER inference from item 3 | inference |\n| 5 | **State Department:** the department shut down **SHIFTS** (Secure HTTP Internet File Transfer System), which embassies use for routine payments abroad, after a breach about two weeks before NBC's 12/7 report; still offline 12/7 while patched; an official says a workaround keeps payments moving. No attribution; data theft unconfirmed. The bookmark's 'CIA, FBI and DoD personnel abroad' is @HormuzLetter's wording | NBC via CNBC (12/8) and MSN | several relays agree |\n| 6 | **Nestle:** 'reportedly targeted by hackers demanding an $80 million cryptocurrency ransom' | @Polymarket 12/7 17:40Z | **claim**, source not named, not searched |\n| 7 | **Principal Financial** 401(k) access offline for 5 days with 'no firm timeline' to restore (first carded 20261206-003; no 8-K at EDGAR on the 12/7 morning read, 20261207-002) | @PolymarketMoney 12/8 01:10Z | claim; update of a carded item |\n\n**So what:** LG's halt is close to over and did not move the US auto names; the delivery gap is the remaining question for automakers. The State Department breach is a government payment channel, not a market one, and follows breaches at USDA's farm payment system and Treasury's FinCEN (as relayed). Principal's outage, if the 5-day count is right, is now long for a retirement record-keeper.\n\n**Ask (CYPHER):** grade items 1, 5 and 7; say whether Principal's outage length changes anything you watch."
+ },
+ {
+  "id": "SIG-W-20261207-017",
+  "slug": "Nvidia-CBS-reports-2020-secret-agreement-with-China-s-regulator-to-win-Mellanox-approval-keep-supplying-Chinese-firms-and-keep-Mellanox-technology-out-of-the-US-not-disclosed-to-investors-for-over-three-years-VULCAN",
+  "title": "Nvidia: CBS reports (12/7) that to win China's approval of the $6.9B Mellanox purchase in 2020, Nvidia agreed with China's antitrust regulator to keep supplying GPU accelerators to Chinese firms and never to move Mellanox technology to the US; two of seven conditions were kept confidential; CBS says it helped state-linked Chinese firms buy thousands of chips. A different CBS story from the FBI and FARA report on card 001. Nvidia's 10-Q is due Wed 12/9",
+  "source": "CBS News 'Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week' (12/7; not opened); relays: Yahoo Finance, Seeking Alpha 4680075, mlq.ai, CASRAI; WALTER web search 2026-12-08 about 04:0xZ, search summaries. Will's X bookmarks, scan 2026-12-08T04:01:33Z (research/2026-12-07_walter-evening-boot/x-bookmarks-0401Z.txt), batch BM-20261208-02 (items 47, 50 @WatcherGuru, @unusual_whales; item 49 @disclosetv)",
+  "origin": [
+   "Will X bookmark (x-bookmark)"
+  ],
+  "action": [
+   "VULCAN"
+  ],
+  "info": [
+   "ZHAO"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "catalyst",
+  "confidence": 0.7,
+  "confidence_language": "CBS story confirmed to exist across several relays; its reading of Chinese filings was not checked; the CBS page was not opened",
+  "cluster": "MISC",
+  "domain": "AI_CAPEX",
+  "entities": [
+   "Nvidia",
+   "NVDA",
+   "Mellanox",
+   "SAMR",
+   "Tim Teter",
+   "John Moolenaar",
+   "House Select Committee on China"
+  ],
+  "dispatch_note": "VULCAN ACTION (SEMIS): new disclosure-risk fact two days before the 10-Q; read whether the 10-Q addresses it. ZHAO INFO (China side). TERRY reads the BOARD. Card 001 (12/7) carried the CBS FARA report on Alice Huang; this is a separate CBS investigation, not a repeat. The board-lawsuit bookmark (Bloomberg) is November news: five derivative and class suits already filed (Bloomberg Law, Nov), so it is a repeat-class item, folded here.",
+  "route_origin": "WALTER x-bookmark",
+  "route_summary": "CBS: Nvidia's 2020 Mellanox approval deal with China's regulator kept supplying Chinese firms; two conditions secret; not disclosed for 3+ years",
+  "event_window": "open",
+  "body": "# Nvidia: CBS reports a 2020 'secret agreement' with China's regulator to win the Mellanox approval\n\n| # | Fact | Source | Grade |\n|---|---|---|---|\n| 1 | To win approval of its $6.9B Mellanox purchase (2020), Nvidia agreed with China's antitrust regulator to keep supplying GPU accelerators to Chinese companies and not to bring Mellanox technology to the US | CBS News, 12/7, reading Chinese corporate and government filings | relayed by several outlets; CBS page not opened |\n| 2 | Two of the seven conditions were kept confidential by the regulator; Nvidia's chief legal officer Tim Teter disclosed one (never moving Mellanox technology to the US) to Congress 'last week' | CBS headline and relays | secondary |\n| 3 | CBS says the arrangement helped Chinese state-controlled companies buy thousands of Nvidia chips. One relay says it did **not** get them the banned top chips; it let them pair H800s with Mellanox networking | relays differ on the mechanism | mechanism unresolved |\n| 4 | Not disclosed to investors for more than three years (relay); Nvidia's latest 10-Q reportedly says China's regulator found in September 2025 that complying with US export controls broke the approval terms | relays | unchecked against the 10-Q |\n| 5 | House China committee chair Moolenaar: Teter 'was unable to give straight answers about NVIDIA's export control compliance' | relays | quoted statement |\n| 6 | Nvidia board lawsuit bookmark (@disclosetv, 'Bloomberg'): derivative and class suits over the Huang affair and his 11/23 reinstatement were filed in **November** (Bloomberg Law); no new December suit found by my search | Bloomberg Law (Nov), web search | repeat-class |\n\n**So what:** a disclosure question on top of the FARA and hearing story (cards 001 and 005: the classified House Intelligence hearing is Thu 12/10), landing before the 10-Q due Wed 12/9. The investor-disclosure angle (item 4) is the one that could reach the 10-Q.\n\n**Ask (VULCAN):** grade it; when the 10-Q lands, check whether it addresses the Mellanox conditions."
+ },
+ {
+  "id": "SIG-W-20261207-018",
+  "slug": "Small-items-Will-bookmarks-Dec-6-8-Florida-pension-sold-3.4B-stocks-on-AI-concentration-Oracle-Jupiter-loan-shopped-CoreWeave-loan-S-plus-300-claim-Japan-GDP-direction-unresolved-SOFR-chart-is-month-end-Sarov-WC-135",
+  "title": "Small items from Will's bookmarks (12/6 to 12/8): Florida's state pension sold about $3.4B of stocks in late October over AI concentration (disclosed 12/7); banks shop Oracle's $18B Jupiter loan; CoreWeave's $4.3B loan priced S+300 at 98.75 (claim); Japan's Q3 GDP revision direction unresolved; China November gas imports up; NY Fed 1-year expectations 3.49%; the '13 bp SOFR' chart is month-end, not current; Sarov WC-135R flight; office appraisals -58%",
+  "source": "Will's X bookmarks, scan 2026-12-08T04:01:33Z (research/2026-12-07_walter-evening-boot/x-bookmarks-0401Z.txt), batch BM-20261208-02; WALTER web search 2026-12-08 about 04:0xZ (search summaries); NY Fed markets API read about 04:0xZ",
+  "origin": [
+   "Will X bookmark (x-bookmark)"
+  ],
+  "action": [],
+  "info": [
+   "VULCAN",
+   "CORAL",
+   "LIQUID",
+   "BROCK",
+   "SAM",
+   "ZHAO",
+   "BRENT",
+   "HENRY",
+   "REGINALD",
+   "HAWK",
+   "FALCON",
+   "CREED",
+   "AEOLUS"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "context",
+  "confidence": 0.6,
+  "confidence_language": "mixed: the Florida, Oracle and Sarov items agree across several relays; most others are single posts or charts not opened",
+  "cluster": "MISC",
+  "domain": "MULTI",
+  "entities": [
+   "Florida State Board of Administration",
+   "Oracle",
+   "Project Jupiter",
+   "CoreWeave",
+   "Japan GDP",
+   "JGB",
+   "China customs",
+   "NY Fed SCE",
+   "SOFR",
+   "Sarov",
+   "WC-135R",
+   "United Fidelity Bank",
+   "SPR",
+   "OpenAI"
+  ],
+  "dispatch_note": "Small-items fold (WQ-622 A) for the 51-bookmark batch BM-20261208-02. Nothing here crosses a registered line (item 7 checked against REG-T-08 with a primary read). Each owner reads its row.",
+  "route_origin": "WALTER x-bookmark",
+  "route_summary": "Bookmark small items 12/6-12/8: Florida SBA $3.4B AI-concentration sale; Oracle Jupiter loan shopped; CoreWeave loan S+300 claim; Japan GDP direction unresolved; SOFR chart is month-end",
+  "event_window": "closed",
+  "body": "# Small items from Will's bookmarks, 12/6 to 12/8 (51 scanned)\n\n| # | Item | Theme | Source and grade |\n|---|---|---|---|\n| 1 | **Florida's state pension (SBA, $233B) sold about $3.4B of stocks at the end of October**, moving it into fixed income, citing 'the growing concentration risk in a handful of AI- and tech-focused companies' (executive director Chris Spencer at the 12/7 Investment Advisory Council meeting; global equities about -2%). Which stocks: not disclosed | combo:VULCAN/ai-concentration | Bloomberg via relays (TheNextWeb and others), search summaries; bookmarks 36, 39. CORAL and LIQUID INFO: Florida, and flows |\n| 2 | **Oracle's $18B Project Jupiter loan (New Mexico):** some of the ~20 banks are shopping their slices after a sale-restriction deadline passed; the site has permit delays; HSBC sold about $300M at mid-80s earlier (carded 20261203-024). Exploratory; no buyer reported | combo:VULCAN/ai-funding | Semafor via relays, search summaries; bookmark 43. BROCK INFO |\n| 3 | **CoreWeave's $4.3B Meta-tied loan** priced at SOFR+300 at 98.75 with $10bn+ of orders (newsletter claim). Card 20261204-003 had the final spread and price as NOT read; this is the first figure seen, unchecked. CoreWeave's $3.0B Jane Street equity deal (bookmarks 9, 15, 25 to 27, 38) is carded on 20261207-006; @dampedspring's comparison with five similar deals (ONDS, IONQ, BMNR) is commentary | combo:VULCAN/coreweave | @junkbondinvest 12/7 01:45Z linking junkbondinvestor.com (not opened); claim |\n| 4 | **Japan Q3 GDP revision:** a bookmark says -0.8% annualized, 'far worse than first reported'; one search title reads 'revised up to 0.8% annualised contraction' (date not shown). The direction of the revision is **unresolved**. **30-year JGB 3.920%, -6.0 bp** (relay, 12/8 01:42Z) | combo:SAM/japan | @PolymarketMoney, @RedboxWire; Cabinet Office release not read; SAM reads it |\n| 5 | **China November customs (relays):** natural gas imports 10.98 Mt vs 10.01 Mt in October; oil product shipments 52.35 Mt January to November, slightly down year on year. Crude imports not seen | combo:ZHAO/china-trade | @RedboxWire, @FirstSquawk 12/8 02:38Z; customs release not read. BRENT INFO |\n| 6 | **NY Fed consumer expectations (November, released 12/7):** 1-year 3.49% (prior 3.91%), 3-year 3.19% (3.29%), 5-year 3.00% (3.00%). Missed at this session's calendar catch-up; row added | combo:HENRY/inflation-expectations | @zerohedge 12/7 16:04Z; NY Fed release not read |\n| 7 | **Funding markets:** a bookmark says SOFR 13 bp over IORB and $42B at the standing repo. WALTER's NY Fed read (04:0xZ): SOFR 3.91% on 12/4 (+1 bp over IORB 3.90%); 13 bp matches **11/30** (4.03%); standing repo take-up on 12/7 was $0 (08:15) and $8M (13:30). The chart is month-end, not current. REG-T-08 (>15 bp) did not fire | combo:LIQUID/funding | NY Fed markets API (SOFR, repo results), read by WALTER; @AndreasSteno 12/7 19:04Z. REGINALD INFO |\n| 8 | **Sarov (Russia):** a US WC-135R radiation-sampling aircraft flew to RAF Mildenhall after the 12/5 'abnormal situation' at the Sarov nuclear center (five killed; Russia says no nuclear materials affected); no radiation release reported. Sarov first carded 20261204-005. Same bookmark: a P-8 and an RC-135U over the Black Sea | combo:HAWK/russia | Meduza, UNITED24, EADaily (12/7), search summaries; @WarMonitor3 (claim for the Black Sea flights) |\n| 9 | **US Navy:** 14 sailors dead by suicide and 124 attempts across nine carrier groups since the Iran war began, 'per internal Navy records obtained by MeidasTouch' | combo:FALCON/iran-war | @HormuzLetter 12/7 22:46Z; **claim**, not searched. HAWK INFO |\n| 10 | **Office appraisals:** 51 office buildings re-appraised in three weeks, $4.9B at origination to $2.1B now (-58%); ten were $100M+; the worst -82%. No property named, so no case entry | combo:CREED/office | @cred_iq 12/7 21:45Z; vendor claim |\n| 11 | **United Fidelity Bank** failure ($5.9B, 89% apartment loans): a repeat (20261129-008, 20261204-006). The bookmark lists Trepp's other banks with high apartment-loan distress (Flagstar, American Momentum Bank, EagleBank); whether that list is new to the BOARD was not checked | combo:REGINALD/multifamily | @DeItaone 12/7 16:05Z. CREED INFO |\n| 12 | **Private equity loans:** about $142B of speculative-grade loans to PE-backed US companies mature in 2028 ($48B software), $159B in 2029; the 2023 to 2025 two-year average was about $60B | combo:BROCK/pe-maturity | @KobeissiLetter 12/7 06:58Z; underlying source not named |\n| 13 | **SPR:** withdrawals averaged about 490,000 b/d last week (-3.4M bbl); 25.8M awarded barrels left; about 445,000 b/d needed to finish by end-January | combo:BRENT/spr | @jmichaelparty 12/7 16:56Z (chart); DOE data not read. @Nostre_damus SPR post: commentary |\n| 14 | **Banks:** hedge funds shorting US financials at the fastest pace in 8 years (@Kalshi_Finance; source not named). CFPB 'functionally bailed out Evolve' (@mikulaja; image not read). C&I loans +11% year on year; banks created $1.2tn of credit this year vs the Fed's $178bn (@AndreasSteno charts, not read) | combo:REGINALD/banks | claims and charts; not checked |\n| 15 | **Florida rain:** a forecaster says the Euro extended ensemble shows a top-3 wettest stretch on record for Florida from 12/7 to 1/22 (Orlando's record for the window is 12.50 in., 1997 to 98). Fits the record El Nino carded 20261203-012 | combo:CORAL/fl-flood | @NbergWX 12/7 21:51Z; forecast opinion. AEOLUS INFO |\n| 16 | **OpenAI:** 80% off ChatGPT Pro (@PolymarketMoney, unchecked); a post saying the CFO derived a $3B ad run rate from Cyber Monday times 365 (@rawsalerts; **likely satire**, unchecked) | combo:VULCAN/openai | claims |\n| 17 | **Market commentary, no new fact:** semiconductor 'death cross' (@Barchart; also @zerohedge 12/6 on hyperscaler CDS at fresh wides, BTIG 'sell the strength'); Goldman sees $95B of systematic buying and record VIX covering (@zerohedge 12/7); VIX1D falling while VIX rose (@MichaelPBento); S&P short gamma below 7452 through 12/18 (@GammaGirlLab); record long-dated option buying (@kurtsaltrichter); 'credit markets screaming risk-off' chart (@sam_gatlin); Fed net liquidity 'below the pain level' (@AndreasSteno); S&P down five days after past Fed hikes, 6 of 6 (@Bluekurtic); Fed hikes with the 10-year above 5% in 2000 and 2006 (@OddStats) | combo:HENRY/vol | titles read; charts not read; the 12/7 close itself is on 20261207-014 |\n\n**Repeats, not new:** consumer credit (bookmark 3; 20261207-014); CoreWeave's equity raise (20261207-006). Cards of their own from this batch: 015 (shutdown and the Hegseth memo), 016 (cyber), 017 (Nvidia and Mellanox).\n\n**Gap:** this batch was read on titles and search summaries; no chart image was opened. Anything above marked claim goes to its owner as a claim, never as fact."
+ }
+]
