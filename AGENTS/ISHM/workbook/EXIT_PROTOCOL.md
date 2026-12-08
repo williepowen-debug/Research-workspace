@@ -147,3 +147,13 @@ Frozen rails unchanged; this is a result, not a re-derived rail (session ishm-57
 | Class 8 November preliminary | **Published December 3** | ACT 57,100, all-time monthly record, +192% y/y (issuer blog dated 12/03/26, PRIMARY-VERIFIED). FTR 50,100, +147% y/y, +240% m/m (TheTrucker relay of FTR's release, SECONDARY-SOURCE). Not blended; finals mid-December |
 | J2 deterioration condition | **NOT-MET, unchanged** | Class 8 is a qualified input, not a leg of the test (two consecutive negative Cass releases plus negative four-week AAR). The input points away from deterioration; one month after two soft months (ACT's two-month average about 35,400) |
 | Deferred orders returning | **Yes, per both issuers; EPA 2027 terms not yet cleared** | Both name released deferred replacement demand. FTR ties it to EXPECTED imminent EPA 2027 NOx and pricing clarity, says the pre-buy was already complete and warns of near-term moderation; ACT's post does not name EPA 2027. Issuer judgment, unmeasured. No credit verdict; LIQUID and RED own it |
+
+## December 8 result — FT-900 October; J1 contraction warning unchanged NOT-MET
+
+Frozen rails unchanged; this is a result, not a re-derived rail (ISHM session, PROME prome-92, due row `ISHM CATALYSTS.tsv line 3`). Detail: research/2026-12-08_ft900/REPORT.md (desk-root relative).
+
+| Item | Result | Basis |
+|---|---|---|
+| Imported-equipment leg, October | **80,720 USD millions, +11.08% m/m; 25.2% above the Q3 monthly average 64,474** | FT-900 Exhibit 8 computers 43,014 plus accessories 37,706, nominal SA Census basis, first-published December 8 (PRIMARY-VERIFIED). September revised 72,668 (+36). Q4 one month of three |
+| Q4-over-Q3 on the import leg | **Rising; Q4 exceeds Q3 unless November-December average below 56,351** | Q3 193,423 (July and August at November 4 vintages; Jan-Aug net revision zero). Quarter not complete: not a graded quarter result |
+| J1 contraction warning (all three legs contracting) | **NOT-MET, unchanged** | Domestic core October orders +1.2%, shipments +0.6% (December 3); imports rising; BEA Q4 PENDING. The import-confound reading (imports and BEA rising while domestic production lags) gains a second month. No AI allocation; VULCAN owns the verdict |
