@@ -1,6 +1,6 @@
 # SHADE STATUS
 
-**Last Updated:** 2026-12-08T12:08-05:00 — PROME prome-92 one-touch session (WALTER cards 20261208-002/-010): ★ Brighthouse ended its Aquarian sale 12/7 on the outside date (approvals not obtained, financing not extendable past 12/6; no regulator refusal on record); no score moves; SHD-04 registered (§0af). Prior header 12/5 21:48 (S&P cut Delaware Life to BBB+, SHD-03 HIT, §0ae).
+**Last Updated:** 2026-12-08T12:06-05:00 — PROME prome-92 one-touch session (WALTER cards 20261208-002/-010): ★ Brighthouse ended its Aquarian sale 12/7 on the outside date (approvals not obtained, financing not extendable past 12/6; no regulator refusal on record); no score moves; SHD-04 registered (§0af). Prior header 12/5 21:48 (S&P cut Delaware Life to BBB+, SHD-03 HIT, §0ae).
 **Prior sessions:** 10/21 L726/L727 proposals; 10/15 L673 first grade; 10/10 L0 drain; 10/1 W1/ARI; 8/28 Delaware Life pause. Historical chain → `archive/STATUS_PRE-ROTATION_2026-10-01.md` (32,462 B, crc32 `8f171d07`, `tail -n +5`) / `archive/STATUS_PRE-ROTATION_2026-08-28.md`.
 
 **Signal Status:** 🟠 **STRUCTURAL / LATENT INSURER-WRAPPER STRESS, ONE vector FIRING (single-name Delaware Life).** 🆕 **12/2: S&P cut Delaware Life A- → BBB+, CreditWatch Negative (governance); Fitch A- watch negative and AM Best A- negative unchanged (issuer table, 12/5). SHD-03 HIT; basis change, score at max.** **`T-SHADE-01` NOT MET at the 12/04 close (read 12/5):** level MET (HY 348 [12/02], 351 [12/01], LIQUID); sign 9/24→12/04 RAW wrappers −0.37% vs managers +7.27% ⇒ WQ-756 A branch, ADJ wrappers +1.68% ⇒ NOT MET. No dig. 10/10 owner fire stays PROVISIONAL. HY environment band RED 11/19 to 12/01 (377 peak [11/25]); **348 [12/02] YELLOW**. 11/26: Athene bought ~$2.4B of AI-linked paper in Q3 at AAIA. SHADE tests how insurers absorb, hide, finance or amplify fund stress; no cohort cascade proven.
@@ -22,7 +22,7 @@
 
 ---
 
-## 0af. 2026-12-08 12:08 — BRIGHTHOUSE/AQUARIAN ENDED ON THE OUTSIDE DATE: ENTRY GOT HARDER, NO WRAPPER STRESS
+## 0af. 2026-12-08 12:06 — BRIGHTHOUSE/AQUARIAN ENDED ON THE OUTSIDE DATE: ENTRY GOT HARDER, NO WRAPPER STRESS
 
 **Record:** `research/BRIGHTHOUSE_AQUARIAN_TERMINATION_2026-12-08.md`. Inbox 2+7 → 0+0. No threshold, band, score, gate letter or ladder rung moved. TERRY packet (no PE-insurer implication), BROCK information packet.
 
