@@ -1,0 +1,122 @@
+[
+ {
+  "id": "SIG-W-20261208-012",
+  "slug": "Nvidia-NYT-says-multiple-Megaspeed-people-in-contact-with-China-MSS-Teter-transcript-contradicts-Huang-on-Megaspeed-block-Huang-back-on-Hill-Thursday-10-Q-due-Wednesday",
+  "title": "Nvidia: NYT (12/8 10:29 ET) says US intelligence shows several Megaspeed people, not only Alice Huang, had contact with China's Ministry of State Security; GC Teter's released transcript says he told Huang 'right away' of the Oct 2025 Megaspeed sales block, against Huang's 'quite a bit later'; Huang back before Congress Thu 12/10; 10-Q due Wed 12/9",
+  "source": "Will's email (his subscriptions), read by WALTER at Will's request 2026-12-08 from 12:05 ET; message bodies read, nothing else fetched: NYT breaking news 12/8 10:29 ET; NYT DealBook 'Dueling testimonies' 12/8; EDGAR check 16:11Z",
+  "origin": [
+   "Will email (at Will's request)"
+  ],
+  "action": [
+   "VULCAN"
+  ],
+  "info": [
+   "HENRY",
+   "CYPHER"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "catalyst",
+  "confidence": 0.65,
+  "confidence_language": "two NYT emails read; the MSS finding rests on unnamed US intelligence; article bodies not read",
+  "cluster": "AI_CAPEX",
+  "domain": "AI_CAPEX",
+  "entities": [
+   "Nvidia",
+   "NVDA",
+   "Jensen Huang",
+   "Tim Teter",
+   "Megaspeed",
+   "Alice Huang",
+   "Ministry of State Security",
+   "Mellanox",
+   "SIG-W-20261208-004",
+   "SIG-W-20261207-017"
+  ],
+  "dispatch_note": "Email intake at Will's request 12/8 12:05 ET; BOARD-dedup: Teter 'non-public' Mellanox terms are on 004 and 20261207-017; MSS contacts and the Teter-Huang contradiction not found by my search.",
+  "route_origin": "Will email",
+  "route_summary": "NYT: several Megaspeed staff had MSS contact; Teter contradicts Huang; Huang Hill Thu; 10-Q Wed",
+  "event_window": "open",
+  "body": "# Nvidia: NYT says several Megaspeed people had contact with China's Ministry of State Security; general counsel's transcript contradicts Huang\n\n| # | Fact | Source | Grade |\n|---|---|---|---|\n| 1 | 'U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China's Ministry of State Security, suggesting a deeper relationship than previously known' | NYT breaking-news email 12/8 10:29 ET (summary lines; article not read) | one outlet, intelligence sourcing unnamed |\n| 2 | Transcript of general counsel Tim Teter's closed-door House testimony (Wed 12/2): Nvidia blocked sales to Megaspeed in **October 2025**; Teter says he told Huang **'right away'** and 'He didn't resist it at all'. Huang told senators he learned of the block 'quite a bit later' | NYT DealBook email 12/8 08:12 ET, read | secondary on a released transcript |\n| 3 | Teter: 'I would say that Jensen is the ultimate policymaker' (government affairs); 'I don't know what Jensen was thinking' on Huang taking personal devices to China; Mellanox approval in China came with a promise not to move resources to the US (the 'non-public' terms, repeat of 004) | DealBook, read | as above |\n| 4 | Top House Republicans: Teter's testimony 'left us with more questions'; **Huang returns to Capitol Hill Thursday 12/10** for another closed-door hearing; Vance: 'Jensen Huang is not under an investigation, and he hasn't been' | DealBook, read | Thursday date per DealBook |\n| 5 | Calendar: 10-Q extended deadline **Wed 12/9** (NT 10-Q 12/4); not filed as of 16:11Z | EDGAR (WALTER) | primary |\n\n**Ask (VULCAN):** does row 1 (more than one Megaspeed person in contact with the MSS) raise export-control or customer-concentration risk beyond what your cards through 004 carry, and does the Teter-Huang contradiction change the 10-Q risk for Wednesday. Not a fact that Nvidia did anything unlawful: allegations and testimony only.\n"
+ },
+ {
+  "id": "SIG-W-20261208-013",
+  "slug": "UKMTO-warnings-236-238-primary-via-Will-email-237-UMM-SLAL-9NM-NE-Khasab-16-32Z-Dec-7-236-second-tanker-no-damage-238-small-craft-fired-on-cargo-ship-off-Nishtun-Yemen",
+  "title": "UKMTO's own warnings via Will's email: 237 (LNG tanker = UMM SLAL, 9 NM NE of Khasab, 16:32Z 12/7, fire not contained, crew safe), 236 (second tanker hit in Hormuz 09:15Z 12/7, no damage), and new 238 (small craft fired on a cargo ship 103 NM SE of Nishtun, Yemen, 05:40Z 12/8, guards returned fire, no damage)",
+  "source": "Will's email (his subscriptions), read by WALTER at Will's request 2026-12-08 from 12:05 ET; message bodies read, nothing else fetched: UKMTO warnings 236 (issued 12/7), 237 (issued 12/7 20:00Z), 238 (issued 12/8), email bodies; PDF attachments not opened",
+  "origin": [
+   "Will email (at Will's request)"
+  ],
+  "action": [
+   "FALCON"
+  ],
+  "info": [
+   "HAWK",
+   "BRENT"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "catalyst",
+  "confidence": 0.9,
+  "confidence_language": "UKMTO's own warning text; attribution not stated by UKMTO",
+  "cluster": "IRAN_HORMUZ",
+  "domain": "GEOPOL_ENERGY",
+  "entities": [
+   "UKMTO 236-26",
+   "UKMTO 237-26",
+   "UKMTO 238-26",
+   "UMM SLAL",
+   "Khasab",
+   "Nishtun",
+   "Gulf of Aden",
+   "SIG-W-20261208-008"
+  ],
+  "anchor_unverified_as_of": "2026-12-07",
+  "dispatch_note": "Iran pre-dispatch guard: same state as 008 (sweep 12/7 18:33Z predates 236-238). Corrects 008 location 'north' to 'north-east' of Khasab (008 cited summaries; this is primary). Not a FLASH: no safety-net row.",
+  "route_origin": "Will email",
+  "route_summary": "UKMTO 236-238 primary: Umm Slal 9NM NE Khasab; second tanker; small craft fired on cargo ship off Yemen 12/8",
+  "event_window": "open",
+  "body": "# UKMTO's own warnings 236 to 238, received in Will's email: primary text for the 12/7 Hormuz hits and a new small-craft attack off Yemen\n\n| UKMTO | Incident time | Where | What | Source line | Crew / damage |\n|---|---|---|---|---|---|\n| **236** | 07 Dec **09:15Z** | 'within the Strait of Hormuz' | a tanker 'struck by an unknown projectile' | Company Security Officer | crew safe; no damage, no environmental impact |\n| **237** | 07 Dec **16:32Z** (issued 20:00Z) | **9 NM northeast of Khasab**, Oman | an LNG tanker (= UMM SLAL per Nakilat/Qatar) 'struck by an unknown projectile while transiting the Strait of Hormuz outbound'; fire 'not yet been fully contained' | **Local Authorities** | crew safe; no environmental impact |\n| **238** | **08 Dec 05:40Z** | **103 NM southeast of Nishtun, Yemen**, 14\u00b047'N 053\u00b037'E | one red small craft, 6 aboard, **opened fire** on a cargo vessel while approaching; left northward after the onboard armed security team returned fire | Master | crew safe; no damage |\n\n**What this adds:** 237 is the primary text behind card 008 and corrects its location to **north-east** of Khasab (008 said 'north', from summaries). 236 is the second Monday tanker FALCON logged as VI-0133 via relay: primary now, ship still unnamed. **238 is new to the BOARD** in primary form (008 row 6 had titles only): a Gulf of Aden / Arabian Sea small-craft attack, piracy-style, repelled. None says who fired.\n\n**New channel:** Will receives UKMTO warnings by email. WALTER does not fetch ukmto.org (stop); reading Will's own inbox is not contacting the site. Whether to make this a standing intake is Will's call (flagged to PROME).\n\n**Ask (FALCON):** does 238 enter your Red Sea / Bab ladder or the Somali-piracy count; confirm 236 matches VI-0133. **HAWK, BRENT:** information.\n"
+ },
+ {
+  "id": "SIG-W-20261208-014",
+  "slug": "Small-items-Will-email-Dec-8-Cliffwater-CCLFX-5pct-cap-4th-quarter-15pct-asked-CRE-fear-greed-40-Granite-Point-delisting-Japan-homecoming-trade-shutdown-Iran-funding-Amendment-3-bills",
+  "title": "Small items, Will's email 12/8: Cliffwater's $30B lending fund caps withdrawals at 5% a fourth straight quarter against about 15% asked (newsletter claim); CRE Fear and Greed index 40 from 46, capital harder for 43%; Granite Point delisting; Japan 'homecoming trade unravels'; shutdown fight over Iran war funding; DeSantis drafts Amendment 3 bills",
+  "source": "Will's email (his subscriptions), read by WALTER at Will's request 2026-12-08 from 12:05 ET; message bodies read, nothing else fetched",
+  "origin": [
+   "Will email (at Will's request)"
+  ],
+  "action": [],
+  "info": [
+   "BROCK",
+   "LIQUID",
+   "REGINALD",
+   "CREED",
+   "HOMER",
+   "SAM",
+   "OSPREY",
+   "FALCON",
+   "CORAL",
+   "WAL"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "context",
+  "confidence": 0.5,
+  "confidence_language": "newsletter and alert claims, mostly not checked at source",
+  "cluster": "MISC",
+  "domain": "MULTI",
+  "entities": [
+   "Cliffwater Corporate Lending Fund",
+   "CCLFX",
+   "Burns + CRE Daily Fear and Greed Index",
+   "Granite Point Mortgage Trust",
+   "Western Alliance",
+   "Chicago Atlantic BDC",
+   "Amendment 3",
+   "SIG-W-20261205-002"
+  ],
+  "dispatch_note": "Small-items fold (WQ-622 A) for email batch BM-20261208-06.",
+  "route_origin": "Will email",
+  "route_summary": "Small items Will email 12/8: Cliffwater cap, CRE fear, Japan, shutdown Iran funding, Amendment 3",
+  "event_window": "closed",
+  "body": "# Small items from Will's email, 12/7 to 12/8 (read at his request)\n\n| # | Item | Theme | Source and grade |\n|---|---|---|---|\n| 1 | **Cliffwater Corporate Lending Fund (CCLFX)** capped withdrawals at 5% again (fourth straight quarter) against about 15% requested; net assets $31.26B (Mar) to $30.40B (Jun) to $30.03B (Sep); loans to other lending vehicles 45.3% of net assets (Sep) vs 42.8% (Jun); cash $337M at 9/30 against about $1.5B a quarter of buybacks and $1.01B of notes due by 3/28/27; 63% of investments model-valued. Follows 20261205-002 | combo:BROCK/private-credit | Unicus Investor (Substack) 12/8, read; figures attributed to the fund's own reports, **not checked** by WALTER; LIQUID INFO |\n| 2 | **CRE sentiment: Burns + CRE Daily Fear and Greed index 40 in Q4 from 46**, first contraction reading since mid-2024; 43% of investors say capital got harder to get (32% in Q3); multifamily values -11% y/y, multifamily sentiment a survey low; nearly 1 in 4 with 2027 maturities plan to sell; a graphic puts US CRE distress near $145B in Q3, highest since 2012 (source not named) | combo:REGINALD/cre-stress | CRE Daily email 12/8, read; survey, not checked; CREED and HOMER INFO |\n| 3 | **Granite Point Mortgage Trust:** NYSE moved to delist after 30 days under its $15M market-cap minimum | combo:CREED/cre-lenders | CRE Daily brief title; not read |\n| 4 | **Japan:** 'Japan's trillion-dollar homecoming trade unravels in six weeks' (Bloomberg 12/7 title); 30-year JGB yield fell sharply before the 12/8 auction; Q3 GDP revised to -0.8% annualised; 10-year JGB 2.73% (TMGM) | combo:SAM/japan-boj | Google Alert email 12/8, titles and snippets only |\n| 5 | **Shutdown:** Democrats want the stopgap barred from funding offensive operations in the Iran war; Thune wants farm and military bills attached; Trump threatens to halt Ukraine aid and relocate troops (repeat of 015/005) | combo:OSPREY/ukraine-support | NYT DealBook 12/8, read; FALCON INFO for the Iran-funding leg |\n| 6 | **Florida Amendment 3:** DeSantis's office is circulating draft bills to implement the property-tax cut | combo:CORAL/florida | Sun-Sentinel alert 12/8 10:45 ET, snippet only; HOMER INFO |\n| 7 | **Western Alliance** is administrative agent and lender on Chicago Atlantic BDC's $100M revolver, extended to 2029 (8-K 12/4) | combo:WAL/western-alliance | Google Alert email, snippets only |\n| 8 | **Repeats:** neocloud capex plans cut about 40% through 2030 (Bloomberg 12/7; on 20261207-002); 23-hour trading, overnight volume $9.4B about double the five-day average (Goldman via DealBook; 23-hour trading on 20261207-001); Tesla-SpaceX merger talks ended (20261207-012/013/016) | combo:none | emails read |\n\nNvidia is card 012, UKMTO card 013. Personal and account emails were not opened. Batch BM-20261208-06.\n"
+ }
+]

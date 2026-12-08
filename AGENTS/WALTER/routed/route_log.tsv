@@ -2653,3 +2653,6 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-08T16:13:28Z	SIG-W-20261208-009	Research-Intake	Small items intake 12/8 midday + DEWEY L517 + flood re-read	ROUTINE		OSPREY,HANS,BROCK,VULCAN,BRENT,CYPHER,WAL,CREED,CORAL,AEOLUS	0.5
 2026-12-08T16:56:37Z	SIG-W-20261208-010	Will request + verify	BHF deal failed on Aquarian financing, not regulators; Delaware questioned Mubadala funds; fee unclear; AM Best review open	PRIORITY	SHADE	BROCK,LIQUID	0.75
 2026-12-08T16:56:37Z	SIG-W-20261208-011	Will request + verify	Toll call detail + broad builder slowdown (NAHB 25, 46% cutting prices); HOMER grade asked	PRIORITY	HOMER	CORAL,CARL,REGINALD	0.7
+2026-12-08T17:08:13Z	SIG-W-20261208-012	Will email	NYT: several Megaspeed staff had MSS contact; Teter contradicts Huang; Huang Hill Thu; 10-Q Wed	PRIORITY	VULCAN	HENRY,CYPHER	0.65
+2026-12-08T17:08:13Z	SIG-W-20261208-013	Will email	UKMTO 236-238 primary: Umm Slal 9NM NE Khasab; second tanker; small craft fired on cargo ship off Yemen 12/8	PRIORITY	FALCON	HAWK,BRENT	0.9
+2026-12-08T17:08:13Z	SIG-W-20261208-014	Will email	Small items Will email 12/8: Cliffwater cap, CRE fear, Japan, shutdown Iran funding, Amendment 3	ROUTINE		BROCK,LIQUID,REGINALD,CREED,HOMER,SAM,OSPREY,FALCON,CORAL,WAL	0.5
