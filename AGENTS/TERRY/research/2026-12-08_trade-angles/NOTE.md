@@ -46,3 +46,9 @@
   - Neither change moves the verdict.
 - **A: card built.** `setups/FED_jan27-no-hike_prediction-NO_2026-12-08.md`, IDEA-FED-NOJANHIKE-DEC08, CONDITIONAL, NOT-FIRED, NOT approved; CAL-0019 0.60. New on the card: fed funds futures (ZQG27, Yahoo last trade) imply about 68% for one more 25 bp step, MORE hawkish than the venues, a third read against HENRY.
 - **B and D: no card yet.** Each is revisited at its test: B after VULCAN's final memo and Broadcom (12/09 after the close); D after the 12/08 credit cell (published 12/09). Each gets a card only if the price then sits below the owner's odds; otherwise "NO CARD, and why".
+
+## Addendum 16:06 ET: angle B after VULCAN's final memo (commit 392ab66f76; packet ee7bc639af, same text as the interim one I read)
+- **Verified at the memo:** `PROME/inbox/processed/2026-12-08_from-VULCAN_forward-look-12-08.md`, line 151: VULCAN puts about **0.75** on Broadcom guiding AI revenue up on 12/09, which is VULCAN's own invalidator for B. Its other odds are unchanged: about 0.25 for the unmoved tiers lagging the S&P by 10 points by 1/31, and 0.40 for an Oracle cut. Over the last month those tiers were bought: Arista +13.2%, Cisco +24.7%, Quanta +14.8%, while Nvidia fell 30.3%. Their own reports all fall in February.
+- **Verdict B: still WAIT, now leaning NO CARD.** The owner gives its own kill a 75% chance of firing tomorrow, and its odds of success (0.25) sit under what Arista's options already price (about 36% for ANET under $165 by 3/19).
+  - If Broadcom guides AI revenue up: **NO CARD, closed.**
+  - If Broadcom guides flat or down: re-price an Arista put spread on a green day, and ask VULCAN for odds on that instrument (not the basket) before any card.
