@@ -1,6 +1,6 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-07 19:3x EST (Monday, live all day in Will's window; closeout before the switch to the laptop). Settled close 644.16 (−1.57%). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.**
+**Last Updated: 2026-12-08 09:1x EST (Tuesday boot, Will's window: odds set before the open).** Prior: 2026-12-07 19:3x EST (Monday, live all day in Will's window; closeout before the switch to the laptop). Settled close 644.16 (−1.57%). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.**
 
 ## Current judgment
 
@@ -12,7 +12,7 @@
 - **What would change QUBE's mind:** up, closes over the 200-day (685.40) with chips leading and the 10-year under 5%; down, a close under 640 as rates or credit break, and under 608.45 the range view is wrong.
 - **Not known:** Nvidia's 10-Q (VULCAN's); why Tesla fell (owner to be named by PROME); whether options are cheap (VIOLET's). One vendor.
 
-**Base case and odds (`THESIS.md`, new today on Will's word 13:15 ET; anchor rule v1, the three-view average, Will 15:11 ET "ok ay go with 1"):** lines A (a close ≤ 633.93), B (≤ 608.45), C (≥ 672.16) through 12/31 and QUB-01 are NOT yet set: rule v1 needs the 12/07 ^VXN close, unposted at Yahoo through 19:24 ET. Rule-v1 dry run on the 12/04 base: A 49.3%, B 22.7%, C 64.6%, QUB-01 61.8%.
+**Base case and odds (`THESIS.md` v0, set 2026-12-08 09:16 ET before the open, rule v1 on the settled 12/07 close at ^VXN 32.44; Will 2026-12-07 15:11 ET):** by 12/31 a close at or under 633.93 **65%** (QUB-02), at or under 608.45 **30%** (QUB-03), at or above 672.16 **45%** (QUB-04); QUB-01 (1/15 at or above 650) re-marked **65% → 55%**. Commit 38f7ef9892; per-view figures `collection/odds/RESULT_2026-12-07.txt`. ⚠️ A judgment rule, not a calibrated forecast; the drop in QUB-01 is mostly the volatility input.
 
 **Expected moves (Will 10:35/10:36 ET, option A):** first bands written 16:31 ET for the 12/08 close from 644.16: straddle ±1.79% (632.62–655.70), RV20 ±2.70%, RV252 ±1.50%; VXN UNAVAILABLE (bar unposted). Reading rule v2 (exact binomial, detection power, interval score) committed before the first band. Research report: `collection/literature/reports/QQQ expected moves and tracking.md`.
 
@@ -95,10 +95,10 @@ Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUE
 ## Next trigger
 
 **Next session (written 2026-12-07 19:3x EST, before the switch to the laptop):**
-- **FIRST, before the 12/08 09:30 open if ^VXN has posted (FRED VXNCLS or Yahoo):** run `collection/odds/base_odds.py 17 633.93 608.45 672.16 --at 27 650` on the 12/07 base (append the 12/07 VXN bar to `collection/prices/VXN.csv` via routine.py or by hand from the vendor); set THESIS v0 odds by rule v1; save `collection/odds/RESULT_2026-12-07.txt`; register QUB-02/03/04 (Resolve_By 2026-12-31, all three views, anchor type) under WQ-601 unit 4; re-mark QUB-01 if it moves 5 points or more; record QQQ's overnight/pre-market price at registration (night session since 12/06 21:00 ET), disclosed. If ^VXN is still missing at the open: register with the disclosure, never with the 12/04 value; ask Will if in doubt. Then a short TERRY packet and a PROME line (DOCKET L1502); the Page line changes only if QUB-01 moves.
+- DONE 12/08 09:16 ET: THESIS v0 odds, QUB-02..04 registered, QUB-01 re-marked; TERRY and PROME packets (2fde4afce4) and doorbells.
 - **12/08 after the close:** routine.py (it will catch up 12/07 when ^VXN posts), options_daily.py, positioning, stack, `expected_move.py --grade` (first grades: EM-QUB-0001, 0003, 0004) then `--write`. WEEK bands after Friday 12/11's close.
 - **Nvidia 10-Q by Wed 12/09 (FOMC day); CPI Thu 12/10; Nasdaq-100 reconstitution Fri 12/11 (4A grades 12/11 and 12/22).** Re-read the view after the 10-Q.
-- Still open: Tesla's 12/07 cause (owner to be named by PROME); QQEW/QQQE disagreement (OBS-QUB-037); Q2 blocked; the bar-read differences between QUBE's and PROME's request forms (unstable between reads, cause not established; `PROME/reports/2026-12-07_overnight-bars/`).
+- Still open: Tesla's 12/07 cause LIKELY the ended SpaceX merger talks (8-Ks pre-open, OBS-QUB-088; owner of Tesla PROME's to name); QQEW/QQQE disagreement (OBS-QUB-037); Q2 blocked; the bar-read differences between QUBE's and PROME's request forms (unstable between reads, cause not established; `PROME/reports/2026-12-07_overnight-bars/`).
 - Offers to Will unanswered: a plain-English base-case page; the research report as a browser page; testing the Zarattini VWAP paper on QQQ with costs (new test, his word needed); registering his bounce view as his own scored call.
 - **Whiteboard for Will:** https://claude.ai/artifact/XJbBfxUmFe6UA46T9vET9n (ladder redesigned 12/07; not yet moved to the 12/07 close).
 
