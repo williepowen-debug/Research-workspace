@@ -23,4 +23,4 @@ Started by PROME (prome-71) under Will's 11/17 weekday rule; window opened 20:48
 | 9b readiness | ORCH_INFLIGHT read; ListAgents: prome-71 live only | other desks UNKNOWN, not DARK |
 
 Cards: 20261207-012 (Tesla and SpaceX end merger talks; PROME ACTION), -013 (SpaceX $51.3B Apollo GPU lease, 8-K of 12/4; BROCK, VULCAN ACTION), -014 (evening small items). Batch BM-20261208-01 closed 10/10.
-Housekeeping: research/2026-12-06_walter-boot/news-1339Z.json and news-2224Z.json trashed (not committed): byte-for-byte class counts match Research-Intake commits 5612e7d and d14b310, which keep them; no record cited them.
+Housekeeping: research/2026-12-06_walter-boot/news-1339Z.json and news-2224Z.json trashed (not committed): their class counts and item counts (106 and 75) match Research-Intake commits 5612e7d and d14b310, which keep them; no record cited them.
