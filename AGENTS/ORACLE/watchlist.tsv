@@ -117,6 +117,9 @@ BOJ Dec: hike 25bp	market	bank-of-japan-increases-interest-rates-by-25-bps-after
 # Crypto / cross-asset risk appetite
 # RETIRED 2026-07-22 (sweep) — "will-bitcoin-dip-to-40000-by-december-31" went "not found" (delisted). Only live BTC markets are July UPSIDE-touch ladders (wrong signal — this was a DOWNSIDE crash tail). COVERAGE GAP: crypto downside-stress tail unpinned (RED/LIQUID/BROCK); re-pin if a Dec-31 downside-dip/crash market relists.
 Best asset 2026 (SP/Gold/BTC)	event	bitcoin-vs-gold-vs-sp-500-in-2026	T3	RED,HENRY
+# ★ RE-PINNED 2026-12-08 (2026-12-08T17:25Z, sweep KB-ORC-212) — the Dec-31 DOWNSIDE dip ladder relisted inside 'what-price-will-bitcoin-hit-before-2027'. $40K read 44.8 (Δ7d +39.1, vol $6.4M, liq $125.5K); $30K 10.0. $75K to $45K legs already resolved YES (BTC 45-day closing low 43,018 on 12/05). Not comparable with the 7/22-retired slug (different contract instance). No desk owns crypto price stress (flagged to PROME).
+BTC dip to $40K by 12/31	market	will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959	T2	TERRY,LIQUID,RED
+BTC dip to $30K by 12/31	market	will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237	T3	TERRY,LIQUID,RED
 # ADDED 2026-07-22 PM (Will-flagged — crypto market-structure legislation, a previously-untracked theme). "Clarity Act signed into law in 2026?" — deep ($2.3M vol / $85.9K liq). 37.0% on 7/22 after Δ1d −10.5 (crowd marking down odds it clears the Senate before the Aug 10 recess deadline; 3 disputes open = ethics rules / DeFi dev shields / stablecoin yield). Prices the FULL path (Banking+Ag reconcile → 60-vote floor → House reconcile → signature). Base case = NOT signed 2026 (63% no). Aug 10 = near-term catalyst. Polymarket-only (no Kalshi equivalent). → BROCK (crypto), RED (crowd-vs-thesis).
 Clarity Act signed into law 2026	market	clarity-act-signed-into-law-in-2026	T2	BROCK,RED
 
