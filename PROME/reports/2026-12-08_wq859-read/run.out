@@ -1,0 +1,19 @@
+== PROME CE-A: up to date; ANOTHER desk has STAGED, uncommitted work in the shared index (a modified tracked file and a new file)
+    [rc=0] 2026-12-08T15:29Z DESKTOP-BC6EF81 oracle daily_pull: PUSHED 8ac82d25d035bf2723e48a9457137c687c1a0da5 to origin/master (its own single commit)
+  PASS: exit 0
+  PASS: the routine's commit was pushed and is origin's tip
+  PASS: the pushed commit holds exactly the four logs (AGENTS/ORACLE/workbook/DISRUPTION_SUPPLY_SPREAD.tsv AGENTS/ORACLE/workbook/KALSHI_ODDS_LOG.tsv AGENTS/ORACLE/workbook/ODDS_LOG.tsv AGENTS/ORACLE/workbook/ROUTINE_RUNS.tsv )
+  PASS: origin advanced by exactly one commit
+  PASS: the foreign staged work did NOT reach origin
+  PASS: the foreign work is still staged, untouched, in the shared index
+== PROME CE-B: same, with the live repository's hooks active (pre-commit, commit-msg, pre-push from scripts/githooks)
+    [rc=0] 2026-12-08T15:29Z DESKTOP-BC6EF81 oracle daily_pull: PUSHED 2a5a1a2e423ddde1182a2fae1dd20f0d567d9c55 to origin/master (its own single commit)
+  PASS: exit 0 (committed) or 2 (a hook refused the commit; rows on disk)
+    origin advanced: yes · boxA ahead of its origin/master by 0 · last line: 2026-12-08T15:29Z DESKTOP-BC6EF81 oracle daily_pull: PUSHED 2a5a1a2e423ddde1182a2fae1dd20f0d567d9c55 to origin/master (its own single commit)
+== PROME CE-C: own commit alone ahead, but the checkout sits on a branch NAMED master whose upstream is a different remote branch
+    [rc=0] 2026-12-08T15:29Z DESKTOP-BC6EF81 oracle daily_pull: PUSHED 2a5a1a2e423ddde1182a2fae1dd20f0d567d9c55 to origin/master (its own single commit)
+  PASS: exit 0
+  PASS: origin's side branch untouched
+    origin master advanced: yes · last line: 2026-12-08T15:29Z DESKTOP-BC6EF81 oracle daily_pull: PUSHED 2a5a1a2e423ddde1182a2fae1dd20f0d567d9c55 to origin/master (its own single commit)
+
+RESULT: 9 passed, 0 failed

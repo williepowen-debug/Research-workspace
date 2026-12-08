@@ -1,0 +1,8 @@
+# Root attributes. WQ-859 A (Will 2026-12-07 23:23 ET; PROME/proposals/2026-12-07_wq859-RULED.md), change 1:
+# ORACLE's scheduled pull appends to these four logs on two machines. merge=union keeps both sides' rows
+# when a pull meets rows appended on both, instead of stopping. Known behaviour: a row EDITED differently
+# on two sides is kept twice, silently. Append-only logs only; add a path here only on Will's ruling.
+AGENTS/ORACLE/workbook/ODDS_LOG.tsv merge=union
+AGENTS/ORACLE/workbook/KALSHI_ODDS_LOG.tsv merge=union
+AGENTS/ORACLE/workbook/DISRUPTION_SUPPLY_SPREAD.tsv merge=union
+AGENTS/ORACLE/workbook/ROUTINE_RUNS.tsv merge=union
