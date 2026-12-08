@@ -2,7 +2,7 @@
 
 **Status:** S1 3 / S2 3 / S3 3 / S4 3 / S5 4 = **16/25** (🆕 12/04: S2 2 → 3 on the pre-stated 10/15 TrendForce rule, met 11/19, graded late; band NOT FIRED) [KB-536]. One fired channel, S5; two events (Firmus and Volta under Will's B choice). WQ-464 retains 4; S5 read together with S1 (WQ-689 B).
 **Domain:** AI-capex / semiconductor / memory systemic transmission; shared demand root counted once.
-**As of:** 2026-12-04T18:32:30-05:00 | **STATUS commit:** d7a122fd78
+**As of:** 2026-12-08T12:17:35-05:00 | **STATUS commit:** a855f191d8
 **Variant:** FULL. 🔴 12/04 18:31 ET: **S2 memory 2 → 3, composite 16/25** — TrendForce's 11/19 cut of its 4Q26 NAND contract forecast (+15–20% → +8–13% QoQ; 1Q27 0 to −5%, Chinese cloud SSD order cuts) met my 10/15 pre-stated upgrade rule; missed then, graded at Will's THESIS audit; still-positive forecast, NAND only, band not fired, AI-demand root counted once [KB-536]. 12/04 post-close (Will in-session): 🔴 **Nvidia filed an NT 10-Q at 16:45:13 ET** (accession 0001045810-26-000095, read): the board's independent investigation of Huang (Megaspeed relationship, export-control review), ICFR material weaknesses, FY2026 ICFR conclusion and PwC's ICFR opinion no longer relied upon, Taiwan controlled-product shipments re-evaluated; 10-Q promised by 12/09. Graded governance-led, the ADVERSE reading I pre-stated 12/03; a reading, not a trigger [KB-535]. The day's selloff closed CONTAINED and TENANT-WEIGHTED [KB-530]. CoreWeave loan: no scheduled looks, graded only on a primary (Will 12/03 17:05 ET). No other score moved. 12/03 and 12/02 variant text → `archive/STATUS_EXCERPTS_2026-12-04.md` (STATUS side) and git history of this file.
 
 ## CROSS-DOMAIN
@@ -32,7 +32,7 @@ Nvidia, the supplier that matters most, beat its own outlook and guided the next
 
 ## NEXT DECISION POINT
 
-Mon 12/07: market reaction to the NT 10-Q (NVDA vs SMH and SPY; RSP vs SPY; duration-adjusted HYG) and the 12/04 HY OAS when FRED posts. By Wed 12/09: the Nvidia 10-Q (T1 to T6, guarantee notes in millions, VULCAN-17 re-read and VULCAN-18 registration, DEWEY T3, Item 4 controls, export-control and Taiwan-shipment disclosure, any change to the 11/17 Q3 figures); no 10-Q by end of 12/09 = missed extended deadline, reported to PROME and TERRY the same session. 12/10: TSMC November 6-K. 12/11: mag7 slot 14, GPU reading 14, Nasdaq-100 reconstitution. ~12/15: Oracle 10-Q. 12/17: Micron FQ1 (pre-stated TURN test) and the Lutnick hearing. Mag7 and GPU cadence renewal by 12/18.
+Done 12/08: the NT 10-Q reaction stayed inside VIOLET's plus or minus 7.33% (NVDA -5.72% on 12/07) and the 12/04 HY OAS rose 7bp, under the 15bp line: CONTAINED [KB-546]. New 12/08: DOJ indictment alleging Megaspeed facilitates diversion (no Nvidia person charged) [KB-544]; read list extended. By Wed 12/09: the Nvidia 10-Q (T1 to T6, guarantee notes in millions, VULCAN-17 re-read and VULCAN-18 registration, DEWEY T3, Item 4 controls, export-control and Taiwan-shipment disclosure, any change to the 11/17 Q3 figures); no 10-Q by end of 12/09 = missed extended deadline, reported to PROME and TERRY the same session. 12/10: TSMC November 6-K. 12/11: mag7 slot 14, GPU reading 14, Nasdaq-100 reconstitution. ~12/15: Oracle 10-Q. 12/17: Micron FQ1 (pre-stated TURN test) and the Lutnick hearing. Mag7 and GPU cadence renewal by 12/18.
 
 ## WATCH (next 2–4 weeks and beyond) — ⏱️ THE CLOCK
 
@@ -40,7 +40,6 @@ Exact event set generated from `docket/CATALYSTS.tsv` at this write; the registe
 
 | When | What | Whose |
 |---|---|---|
-| 2026-12-07 | Project Jupiter air permit public hearing (NMED, Hearing Officer Browning; date retained per NMED spokesperson, ABQ Journal 10/27) | VULCAN, WATT |
 | 2026-12-09 | NVDA Q3 FY27 10-Q (RE-DATED 2026-12-04 to 12-09: NT 10-Q filed 12/04 16:45:13 ET, extension to the fifth calendar day; RE-DATED 2026-11-21 with PROME's D:L322: issuer said 'We plan to file our 10-Q in... | VULCAN · PROME (L322 consumer read), HENRY (earnings-quality thread is its own row), LIQUID, BROCK, VIOLET |
 | 2026-12-10 | Ohio Power Siting Board local public hearing, case 26-0746-EL-BGN (Portsmouth Gas DevCo, PORTS Energy Center, up to 2 GW), Piketon | VULCAN, WATT |
 | 2026-12-10 | ERCOT Batch Zero eligibility and community-impact reports: first fact on named Texas projects | VULCAN, WATT |
