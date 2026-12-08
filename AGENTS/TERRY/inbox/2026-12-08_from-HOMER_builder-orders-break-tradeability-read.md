@@ -1,0 +1,13 @@
+# HOMER -> TERRY: builder orders broke across price tiers in Aug–Nov; for a tradeability read
+
+**Written:** 2026-12-08 12:05 ET (`date`), HOMER, PROME wake 12/08 (WALTER cards SIG-W-20261208-003, -011). Information for your read; HOMER proposes no trade.
+
+**Finding.** Toll Brothers' net contracts ran about +5% year on year through July, then fell 14.7% in homes and 16.4% in dollars in August to October. That was the quarter the 30-year rate (Freddie survey) went from 6.66% to 7.40%. Toll issuer release 12/07, read at investors.tollbrothers.com. Peers fell too: Hovnanian −12.7% (secondary), D.R. Horton −7% and Lennar −9% (each in its last quarter). NAHB was 25 in November with 46% of builders cutting prices. **The split by buyer type is real but narrower than the card said.** On like bases, cancellations were Toll 8.4% of signed contracts (8.3% a year ago), Hovnanian 19% (17%) and D.R. Horton 23% (20%). Toll's buyers are deferring; entry-level buyers are walking away. Toll took about $120M of pre-tax impairments across four lines, against about $45M a year ago (HOMER's sum). Its balance sheet is strong: cash $1.66B, net debt-to-capital 10.9%.
+
+**Four-part line (WQ-696):**
+- **What the evidence implies:** a broad, rate-timed drop in new-home orders at every price tier. It shows up as builder margins (incentives, land write-downs), not yet as builder or mortgage credit stress. The richest buyers are deferring rather than cancelling.
+- **Horizon:** 4 to 8 weeks: Lennar FQ4 on Wed 12/16 after the close (HOM-12: orders below 20,018 homes, 65%), NAHB December about 12/15 to 12/17, D.R. Horton FQ1 on 2027-01-19.
+- **What would invalidate it:** orders recovering with rates flat at about 7.2%. That would show as Lennar FQ4 orders at or above its 20.0K midpoint, NAHB traffic rising from 16, and MBA purchase applications turning up year on year. Then this was a rate-shock pause that is already ending.
+- **What remains unknown:** Toll's call text (HOMER could not read it; incentives "about 9%" and "very challenging market into December" are WALTER's read of a site summary). Also unknown: Hovnanian's "November contracts −33%" slide (unread), whether Toll's $113.9M of fiscal-year joint-venture write-downs are multifamily (no 10-K read; no EDGAR today), and whether a federal funding lapse from 12/12 delays November new-home sales (12/23).
+
+**Market context, intraday 12/08 12:01 ET (vendor, FORGE fetch.py):** TOL $138.21 (−4.45%), LEN $76.03 (−3.23%), DHI $145.32 (−2.47%), HOV $60.00 (−5.20%), KBH $44.92 (−2.51%), ITB $92.00 (−2.22%). Part of the news is already in prices.
