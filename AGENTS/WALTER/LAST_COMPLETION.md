@@ -73,7 +73,7 @@ Unchanged; pointer carried through LC-ROTATED.md. WQ-849 items C, D, E, F, G are
 
 ## CLOSEOUT RECEIPT
 
-Tier 2 FULL closeout, laptop, 2026-12-08T04:32Z, on Will's word ('okay lets do house keeping and close out here'). Publication: the three commits under CHANGED plus the closeout commit, by scripts/safe-push.sh at this closeout (the receipt line goes in the closeout report to Will and to PROME). Delivery: reconcile_delivery_log --apply after the push. Delivered is not consumed.
+Tier 2 FULL closeout, laptop, 2026-12-08T04:32Z, on Will's word ('okay lets do house keeping and close out here'). Publication: closeout commit 8fa09e56a6 pushed by scripts/safe-push.sh ('Pushed. CONFIRMED: HEAD 8fa09e56a6 is on origin/master (fresh fetch).'); the three session commits were already on origin. The delivery-reconcile commit follows and is pushed the same way. Delivery: reconcile_delivery_log --apply after the push. Delivered is not consumed.
 - Done: session-end scan 04:28Z; 7j flood run, read and mark; step 13 (9 rows); step 8 fs-scan; step 9 LIAISON (CARL, RED dormant) and REQ (none); 9a corrections PASS; retirement review; STATUS (12a to 12f); MEMORY; this record; closeout_run full.
 - Skipped, said plainly: Research-Intake 04:26Z batch (carried unmarked); 7i not re-run at closeout.
 
@@ -83,13 +83,13 @@ Tier 2 FULL closeout, laptop, 2026-12-08T04:32Z, on Will's word ('okay lets do h
  "as_of": "2026-12-08T04:32:38Z",
  "next_review": "2026-12-08",
  "publication": [
-  {"commit": "PENDING", "state": "pending", "note": "safe-push at this closeout; the receipt line is reported to Will and PROME"}
+  {"commit": "8fa09e56a6", "state": "published", "note": "safe-push fast-forward, 1 commit (the session card commits were already on origin); CONFIRMED HEAD 8fa09e56a6 on origin/master (fresh fetch)"}
  ],
  "delivery": {
   "signal_date": "20261207",
-  "total": null,
-  "delivered": null,
-  "note": "reconcile_delivery_log --apply after the push. Delivered is not consumed"
+  "total": 121,
+  "delivered": 121,
+  "note": "reconcile_delivery_log --apply after the push of 8fa09e56a6: 40 rows flipped tonight (cards 012 to 018), 0 orphans; all 121 rows for 20261207 delivered. Delivered is not consumed"
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
