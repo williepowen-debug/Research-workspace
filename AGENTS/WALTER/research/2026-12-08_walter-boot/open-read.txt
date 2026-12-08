@@ -1,0 +1,9 @@
+pull 2026-12-08T14:18:09Z
+^VIX   last 22.65 @ 09:03 ET hi 22.74 lo 21.87 prev 23.26 chg -2.62% low -5.98%
+^GSPC  last 7222.54 @ 16:00 ET hi 7265.63 lo 7200.67 prev 7222.54 chg +0.00% low -0.30%
+KRE    last 65.83 @ 08:17 ET hi 65.96 lo 65.83 prev 65.72 chg +0.17% low +0.17%
+WAL    last 63.55 @ 08:48 ET hi 63.55 lo 63.55 prev 64.52 chg -1.50% low -1.50%
+ZION   last 59.23 @ 04:55 ET hi 59.23 lo 59.23 prev 59.21 chg +0.03% low +0.03%
+BHF    last 35.80 @ 08:56 ET hi 35.99 lo 35.51 prev 43.78 chg -18.23% low -18.89%
+TOL    last 135.80 @ 09:18 ET hi 136.00 lo 129.90 prev 145.56 chg -6.71% low -10.76%
+NVDA   last 132.10 @ 09:18 ET hi 134.45 lo 131.50 prev 130.90 chg +0.91% low +0.46%

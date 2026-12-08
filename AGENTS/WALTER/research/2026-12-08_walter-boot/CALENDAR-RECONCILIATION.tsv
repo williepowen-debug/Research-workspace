@@ -1,0 +1,11 @@
+release	period	scheduled_ET	source	owner	WALTER_disposition	evidence	outcome
+Trade balance (goods and services)	Oct 2026	2026-12-08 08:30	BEA/Census	CARL	carded SIG-W-20261208-001	bea.gov read 14:16Z	CARDED
+Toll Brothers FY Q4	Q ended 2026-10-31	2026-12-07 after close	EDGAR 8-K	HOMER	carded SIG-W-20261208-003	EDGAR exhibit read	CARDED
+Japan current account	Oct 2026	2026-12-07 18:50	MOF	SAM	title on SIG-W-20261208-004 row 7	Kyodo title only	PUBLISHED-UNREVIEWED (owner SAM woken 09:20 ET)
+China trade	Nov 2026	~2026-12-07	GACC	ZHAO	FT title on SIG-W-20261208-004 row 4; relays on 20261207-018 row 5	title only	PUBLISHED-UNREVIEWED (owner ZHAO woken 09:20 ET)
+Vanke holder vote 22 Vanke MTN004	n/a	2026-12-08	issuer/exchange	ZHAO	not found yet	none	UNKNOWN
+NFIB small business optimism	Nov 2026	2026-12-08 06:00 (assumed, not checked)	NFIB	CARL	not read	none	UNKNOWN
+Japan 30-year JGB auction	Dec 2026	2026-12-07 22:35 (assumed)	MOF	SAM	not read	none	UNKNOWN (SAM woken on D:L1400)
+HOMER residential construction employment (carried)	Nov 2026	2026-12-04	BLS	HOMER	carried	not re-checked	UNKNOWN
+LIQUID CFTC positioning (carried)	as of 12/01	2026-12-04	CFTC	LIQUID	carried	not re-checked	UNKNOWN
+ICI money-fund weekly (carried)	week to 12/02	2026-12-03	ICI	LIQUID	carried	not re-checked	UNKNOWN

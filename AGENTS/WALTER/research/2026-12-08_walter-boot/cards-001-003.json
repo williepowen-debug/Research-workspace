@@ -1,0 +1,118 @@
+[
+ {
+  "id": "SIG-W-20261208-001",
+  "slug": "US-trade-deficit-October-120.3B-from-104.5B-imports-plus-24.8B-capital-goods-plus-14.5B-computer-accessories-plus-6.8B-semis-plus-2.2B-BEA-Dec-8",
+  "title": "US trade deficit widened to $120.3B in October from $104.5B in September (revised), +15.0% (BEA/Census, 08:30 ET Tue 12/8, read at the primary). Imports +$24.8B to $451.6B, led by capital goods +$14.5B (computer accessories +$6.8B, semiconductors +$2.2B, computers +$1.3B); exports +$9.1B to $331.4B",
+  "source": "BEA/Census release 'U.S. International Trade in Goods and Services, October 2026' (BEA 26-53, CB 26-196), embargoed to 08:30 ET Tue 2026-12-08, read by WALTER at bea.gov 2026-12-08T14:16Z",
+  "origin": [
+   "WALTER calendar catch-up (step 7i); PROME standing ask to card 08:30 ET releases"
+  ],
+  "action": [
+   "CARL"
+  ],
+  "info": [
+   "HENRY",
+   "ISHM",
+   "VULCAN",
+   "ZHAO",
+   "REGINALD",
+   "MARCO",
+   "RED"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "catalyst",
+  "confidence": 0.95,
+  "confidence_language": "issuer release read at bea.gov; figures copied from the release text",
+  "cluster": "INFLATION_TRANSMISSION",
+  "domain": "TARIFF_TRADE",
+  "entities": [
+   "BEA",
+   "Census Bureau",
+   "US trade balance",
+   "October 2026",
+   "capital goods imports",
+   "semiconductors",
+   "China",
+   "Taiwan",
+   "Vietnam",
+   "Mexico"
+  ],
+  "dispatch_note": "TARIFF_TRADE row: CARL action; info HENRY, REGINALD, RED, MARCO, ISHM (the effect on manufacturers). VULCAN info: the import jump is AI-type hardware (computer accessories, semiconductors, computers), substance not financing. ZHAO info: country deficits (China $18.5B, Taiwan $25.3B, Vietnam $33.7B). PRIORITY, not IMMEDIATE: no registered line keys on the trade balance; the row's IMMEDIATE is for tariff announcements. No forecast consensus read by WALTER, so no 'beat or miss' is stated.",
+  "route_origin": "WALTER calendar",
+  "route_summary": "US trade deficit Oct $120.3B (from $104.5B); imports +$24.8B, capital goods +$14.5B led by computer accessories and semis",
+  "event_window": "closed",
+  "body": "# US trade deficit $120.3B in October, up from $104.5B; the jump is imports of computer gear and chips\n\n| # | Figure | Value | Change |\n|---|---|---|---|\n| 1 | Goods and services deficit, October | **$120.3B** | +$15.7B from $104.5B (September, revised), +15.0% |\n| 2 | Exports | $331.4B | +$9.1B (+2.8%) |\n| 3 | Imports | $451.6B | +$24.8B (+5.8%) |\n| 4 | Goods deficit | $150.3B | +$14.6B |\n| 5 | Services surplus | $30.0B | -$1.2B |\n| 6 | Imports of capital goods (Census basis) | \u2014 | **+$14.5B**: computer accessories +$6.8B, semiconductors +$2.2B, telecom equipment +$1.5B, electric apparatus +$1.3B, computers +$1.3B |\n| 7 | Other import moves | \u2014 | industrial supplies +$4.6B (crude oil +$1.8B, copper +$1.2B) |\n| 8 | Exports of goods | $219.3B | +$8.5B: industrial supplies +$5.0B (crude +$2.0B), capital goods +$2.5B, pharmaceuticals +$1.3B |\n| 9 | Real goods deficit (2017 dollars) | $128.0B | +$8.1B (+6.7%), vs +10.7% nominal |\n| 10 | Three-month average deficit | $110.0B | +$10.5B; +$57.9B year on year |\n| 11 | Year to date deficit | \u2014 | -$10.3B (-1.3%) vs 2025 |\n| 12 | Largest country deficits, October (goods, Census basis) | Vietnam $33.7B, Mexico $27.7B, Taiwan $25.3B, China $18.5B, South Korea $15.0B, EU $10.8B | \u2014 |\n\nSource for every row: BEA/Census release of Tue 12/8 08:30 ET, read at bea.gov. Revisions: April to September revised; September imports of goods -$0.4B, of services +$0.6B. Next release Thu 2027-01-07.\n\n**What it means, by owner.** CARL: a wider deficit subtracts from Q4 GDP; the real goods deficit rose 6.7%. VULCAN: computer accessories, semiconductors and computers together +$10.3B in one month is the AI build-out showing up in imports (Taiwan, Vietnam and Mexico deficits). ISHM: capital-goods imports, not domestic orders. ZHAO: China's goods deficit $18.5B. **Not stated:** how this compares with forecasts (no consensus read by WALTER).\n"
+ },
+ {
+  "id": "SIG-W-20261208-002",
+  "slug": "Brighthouse-terminated-Aquarian-merger-Dec-7-buyer-could-not-deliver-binding-financing-commitments-DE-NY-MA-approvals-not-obtained-BHF-minus-18pct-carded-a-day-late",
+  "title": "Brighthouse Financial terminated its merger with Aquarian on Mon 12/7 (8-K Item 1.02): the deal missed its 12/6 outside date without insurance approvals in Delaware, New York and Massachusetts, and Aquarian 'was unable to deliver binding commitment letters to support a fully funded transaction'. Brighthouse will keep pursuing a sale. BHF closed -18.3% on 12/7 (43.78 to 35.76, vendor). Carded a day late",
+  "source": "EDGAR: Brighthouse Financial 8-K 0001628280-26-077530 (Items 1.02, 7.01, 9.01; filed 2026-12-07, acceptance stamp 11:05) and Exhibit 99.1 press release, both read by WALTER 2026-12-08 about 14:20Z. Price: vendor yfinance daily and 30-minute bars pulled 2026-12-08T14:2xZ",
+  "origin": [
+   "RESEARCH-INTAKE (title 19, Insurance Business) then WALTER EDGAR read"
+  ],
+  "action": [
+   "SHADE"
+  ],
+  "info": [
+   "BROCK",
+   "LIQUID",
+   "RED"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "catalyst",
+  "confidence": 0.9,
+  "confidence_language": "8-K and press release read whole at EDGAR; deal size and the earlier reporting of the financing gap not checked",
+  "cluster": "PC_STRESS",
+  "domain": "INSURANCE_SHADOW",
+  "entities": [
+   "Brighthouse Financial",
+   "BHF",
+   "Aquarian Capital",
+   "Aquarian Holdings",
+   "Delaware Department of Insurance",
+   "New York DFS",
+   "Massachusetts Division of Insurance"
+  ],
+  "dispatch_note": "INSURANCE_SHADOW row: SHADE action (PE-insurer nexus is SHADE's core), BROCK info (a PE-backed insurance buyer could not fund), LIQUID info (financing conditions), RED info. Title 19 said '$4.1bn'; the 8-K does not state a deal value and WALTER did not check it. Not found by my BOARD grep: no earlier card on Brighthouse or Aquarian. The event is 12/7 pre-open; no WALTER session read EDGAR for insurers on 12/7, so this is a day late.",
+  "route_origin": "RESEARCH-INTAKE",
+  "route_summary": "Brighthouse ends Aquarian merger (8-K 12/7): approvals not obtained and buyer could not show binding financing; BHF -18% on 12/7",
+  "event_window": "closed",
+  "body": "# Brighthouse ended its sale to Aquarian: no regulatory approvals and no binding financing by the outside date\n\n| # | Fact | Source | Grade |\n|---|---|---|---|\n| 1 | Merger agreement of 2025-11-06 with Aquarian Holdings VI; the outside date auto-extended on 2026-09-06 to **2026-12-06** | 8-K Item 1.02 | READ at EDGAR |\n| 2 | At the outside date the merger was not done 'because the requisite insurance regulatory approvals in Delaware, New York and Massachusetts had not been obtained' | 8-K Item 1.02 | READ |\n| 3 | On 12/7 Brighthouse gave notice terminating under Section 8.1(b)(ii) | 8-K Item 1.02 | READ |\n| 4 | The board saw 'not a clear path to closing' because, among other factors, **Aquarian was unable to deliver binding commitment letters to support a fully funded transaction** beyond 12/6 | Exhibit 99.1 press release, 12/7 | READ |\n| 5 | Brighthouse will 'continue to pursue the potential sale of the company' | Exhibit 99.1 | READ |\n| 6 | Capital at 9/30: estimated combined RBC ratio 415% to 435% (target 400% to 450%); statutory total adjusted capital $4.8B; holding-company liquid assets about $1.0B | Exhibit 99.1 | READ (company figures) |\n| 7 | BHF closed **35.76 on 12/7, -18.3%** from 43.78 (12/4); 35.80 pre-market 12/8 at 08:30 ET | vendor yfinance bars | vendor, not official |\n| 8 | Deal size '$4.1bn' | Insurance Business title, 12/7 | title only; not in the 8-K; not checked |\n\n**Why it matters (for SHADE to judge).** A private-capital buyer of a large US annuity writer could not show committed financing, and three state regulators had not approved it after more than a year. Whether this is buyer-specific or a sign that PE-insurer deal financing has tightened is SHADE's call; BROCK has the PE-funding side. No Aquarian-side statement read.\n"
+ },
+ {
+  "id": "SIG-W-20261208-003",
+  "slug": "Toll-Brothers-FY-Q4-Dec-7-net-signed-contracts-minus-17pct-to-2.11B-units-minus-15pct-meaningful-slowdown-as-mortgage-rates-rose-FY27-deliveries-8500-9500-vs-10484-TOL-premarket-minus-6pct",
+  "title": "Toll Brothers FY Q4 (quarter to 10/31, released Mon 12/7 after the close, 8-K read): net signed contracts $2.11B vs $2.53B a year earlier (-16.6%; units 2,217 vs 2,598, -14.7%); backlog $4.81B vs $5.49B; impairments $48.0M vs $16.4M; CEO: 'a meaningful slowdown in buyer demand as mortgage rates rapidly increased'. FY2027 deliveries guided 8,500 to 9,500 vs 10,484 in FY2026. TOL pre-market about -6% (vendor)",
+  "source": "EDGAR: Toll Brothers 8-K 0000794170-26-000118 (Item 2.02; filed 2026-12-07, acceptance stamp 21:39) and Exhibit 99.1 (tol-10312026x8kexh991.htm), read by WALTER 2026-12-08 about 14:21Z. Price: vendor yfinance one-minute bars 2026-12-08T14:18Z",
+  "origin": [
+   "RESEARCH-INTAKE watch hit (HOMER: 'Toll Brothers Reports', 7 titles) then WALTER EDGAR read"
+  ],
+  "action": [
+   "HOMER"
+  ],
+  "info": [
+   "CARL",
+   "REGINALD",
+   "RED"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "catalyst",
+  "confidence": 0.95,
+  "confidence_language": "press release exhibit read at EDGAR; the revenue-vs-estimate comparison is a MarketScreener title, not checked",
+  "cluster": "BANK_COLLATERAL",
+  "domain": "HOUSING",
+  "entities": [
+   "Toll Brothers",
+   "TOL",
+   "homebuilders",
+   "net signed contracts",
+   "mortgage rates"
+  ],
+  "dispatch_note": "Housing carve-out (ROUTING_CARVEOUTS, HOMER 2026-07-12): HOMER action, CARL info (consumer read), REGINALD info (bank collateral). HOMER's STATUS lists the Toll FQ4 on its 12/07 calendar row; HOMER has not committed since 12/07 13:42 ET (git log). Carried from last night's unprocessed Research-Intake batch.",
+  "route_origin": "RESEARCH-INTAKE",
+  "route_summary": "Toll Brothers FQ4: orders -17% by value, 'meaningful slowdown' as mortgage rates rose; FY27 deliveries guided down 9 to 19%; TOL -6% pre-market",
+  "event_window": "closed",
+  "body": "# Toll Brothers: orders down 17% by value in the quarter to 10/31; CEO cites a meaningful slowdown as mortgage rates rose\n\n| # | Figure, quarter to 10/31/2026 | 2026 | 2025 | Change |\n|---|---|---|---|---|\n| 1 | Net signed contract value | **$2.11B** | $2.53B | -16.6% |\n| 2 | Contracted homes | 2,217 | 2,598 | -14.7% |\n| 3 | Net signed contracts per community | 4.6 | 6.0 | -23% |\n| 4 | Backlog value at quarter end | $4.81B | $5.49B | -12.4% |\n| 5 | Home sales revenues | $3.55B (3,432 homes) | $3.41B (3,443) | +4.1% |\n| 6 | Adjusted home sales gross margin | 25.3% | 27.1% | -1.8 pts |\n| 7 | Pre-tax inventory impairments | $48.0M | $16.4M | about 3x |\n| 8 | Diluted EPS | $4.11 | $4.58 | -10.3% |\n| 9 | FY2027 guide: deliveries | 8,500 to 9,500 | FY2026 actual 10,484 | -9% to -19% |\n| 10 | FY2027 guide: adjusted gross margin | 25.0% | FY2026 25.8% | \u2014 |\n\n**CEO Karl Mistry (release):** 'During the fourth quarter, we experienced a meaningful slowdown in buyer demand as mortgage rates rapidly increased and economic uncertainty, stock market volatility, geopolitical tensions, and weakening consumer sentiment further weighed on an already soft housing market.' Buybacks: 2.0M shares at $138.95 in the quarter.\n\n**Market:** TOL 135.80 at 09:18 ET pre-market vs 144.64 (12/7 close), about -6.1%; pre-market low 129.90 (vendor bars, not official). **Not checked:** the MarketScreener title's '$3.63B revenue vs FactSet $3.51B' (the release's home sales revenue is $3.55B; total revenue not read).\n\nSource: Toll Brothers 8-K and Exhibit 99.1 at EDGAR, read by WALTER.\n"
+ }
+]

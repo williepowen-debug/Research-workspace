@@ -1,0 +1,137 @@
+136 ['title', 'source', 'link', 'date', 'age_days', 'stale', 'classification', 'level', 'keyword', 'entity', 'watch_hits', 'agents', 'label']
+1	normal	['CRUISE']	Tue, 08 Dec 2026	Photo Gallery: Royal Caribbean unveils new headquarters, Skyline - Miami Herald
+2	normal	['CRUISE']	Mon, 07 Dec 2026	Carnival Cruise Line Faces Hallway Rule Violations On Weather-Disrupted U.S. Sailing Despite Guest Warning - TheTravel
+3	normal	['CRUISE']	Mon, 07 Dec 2026	First steel cut for Royal Caribbean's sixth cruise ship in series - Baird Maritime
+4	normal	['CRUISE']	Mon, 07 Dec 2026	Royal Caribbean Starts Construction of Sixth Icon Class Cruise Ship - TravelPulse Canada
+5	normal	['CRUISE']	Mon, 07 Dec 2026	Can RCL's 35% Multiyear Yield Gain Narrow the Land-Based Pricing Gap? - Nasdaq
+6	normal	['CRUISE']	Mon, 07 Dec 2026	Royal Caribbean begins building its sixth mega-ship in the world's largest cruise ship class - Royal Caribbean Blog
+7	normal	['BRENT']	Sun, 06 Dec 2026	Crude Oil Rebounds 1.3% After Fujairah Tanker Attacks - Markets.com
+8	normal	['BOND', 'HENRY']	Mon, 07 Dec 2026	U.S. Treasury Yields Steady - WSJ
+9	normal	['BOND', 'HENRY']	Mon, 07 Dec 2026	Treasury Yields vs Fed Guidance and Why Warsh Wants Markets to Judge - StoneX
+10	normal	['BOND', 'HENRY']	Mon, 07 Dec 2026	TREASURIES-US yields subdued as Fed, inflation data awaited - marketscreener.com
+11	normal	['BOND', 'HENRY']	Tue, 08 Dec 2026	BTC Stagnates Amid Rising Treasury Yields - StreetInsider
+12	normal	['MIDAS']	Fri, 04 Dec 2026	Serbia Handed Out Passports to Executives Tied to Nornickel, Lukoil, and Gazprom - Важные истории
+13	normal	['BROCK']	Mon, 07 Dec 2026	FINRA Flags Growing Scrutiny of Private Credit, Investor Protection - plansponsor
+14	normal	['BROCK']	Mon, 07 Dec 2026	FINRA oversight report puts AI agents, private credit under scrutiny - InvestmentNews
+15	normal	['BROCK']	Thu, 26 Nov 2026	Private credit’s ‘alpha’ problem - Financial Times
+16	normal	['BROCK']	Tue, 08 Dec 2026	Private credit’s reckoning - Mortgage Professional America
+17	normal	['BROCK']	Mon, 07 Dec 2026	Private Credit and AI are Giving FINRA Two New Reasons To Watch Wall Street - Benzinga
+18	normal	['BROCK', 'SHADE']	Mon, 07 Dec 2026	Tenica Global Solutions Names John Coleman CEO - Wisevoter
+19	normal	['SHADE']	Mon, 07 Dec 2026	Brighthouse scraps $4.1bn Aquarian sale as buyer’s financing falls short - Insurance Business
+20	normal	['SHADE']	Thu, 03 Dec 2026	Mark Walter was Magic Johnson’s ‘secret sauce.’ Now he poses a risk to his brand. - The New York Times
+21	normal	['SHADE']	Wed, 02 Dec 2026	GOF: SEC Form 40-33 filed by Guggenheim Strategic Opportunities Fund - Quantisnow
+22	normal	['SHADE']	Mon, 07 Dec 2026	Brown takes aim at Cadillac owner TWG and invokes Netflix’s ‘Dirty Money’ amid F1 sale rumours - Grande Prêmio
+23	normal	['SHADE']	Sun, 06 Dec 2026	Zak Brown: Possible quick sale of Cadillac ‘doesn’t feel right’ and would leave no winners in F1 - The New York Times
+24	normal	['HENRY', 'BRENT']	Mon, 07 Dec 2026	The Oil Lesson Warren Buffett Wrote in 1979 - Crude Oil Prices Today | OilPrice.com
+25	normal	['HENRY', 'BRENT']	Mon, 07 Dec 2026	Gasoline prices drop 30 cents a gallon - CSP Daily News
+26	normal	['HENRY', 'BRENT']	Tue, 08 Dec 2026	Average gasoline prices in Virginia have fallen in the last week: GasBuddy - WJLA
+27	normal	['HENRY', 'BRENT']	Tue, 08 Dec 2026	Equinor (OB:EQNR) Said To Eye Up To 40% In India Refinery Project - Yahoo Finance
+28	normal	['HENRY', 'BRENT']	Mon, 07 Dec 2026	Dangote Ships More Fuel Across Africa as Refinery Runs Flat Out - Bloomberg.com
+29	normal	['HENRY', 'BRENT']	Mon, 07 Dec 2026	Nigeria jet fuel export earnings more than double in Q3, stats office says - Reuters
+30	normal	['SAM']	Mon, 07 Dec 2026	Toyota Stock and Other Japanese Exporters in Focus as a Weak Yen Lifts Earnings - Yahoo Finance
+31	normal	['SAM']	Tue, 08 Dec 2026	Japan logs current account surplus of 1.90 trillion yen in Oct. - Japan Wire by Kyodo News
+32	normal	['SAM']	Mon, 07 Dec 2026	Japanese Yen finds support ahead of Japan’s wage and GDP data - FXStreet
+33	normal	['SAM']	Tue, 08 Dec 2026	Stronger Yen Seen Favoring Japan's Domestic Earners -- Market Talk - Moomoo
+34	normal	['SAM']	Mon, 07 Dec 2026	Dollar-yen stuck in lower 160s as traders stay edgy before FOMC; BOJ December rate-hike bets and intervention jitters collide - BigGo Finance
+35	normal	['SAM']	Tue, 08 Dec 2026	Won Gains as Chip Exports and Yen-Rebound Bets Put 1,200-Won Range in Sight - Businesskorea
+36	normal	['LABOR']	Tue, 08 Dec 2026	CPS Board Members Discuss Budget Gap, Impact of Layoffs at 155 Schools - WTTW News
+37	normal	['LABOR']	Mon, 07 Dec 2026	'Pulled the rug': Osceola County faces layoffs, school cuts and lost funding after Amendment 3 - WESH
+38	watch	['LABOR']	Tue, 08 Dec 2026	Spokane County Commission passes 2027 budget, avoiding mass layoffs with new sales tax - The Spokesman-Review
+39	normal	['LABOR']	Mon, 07 Dec 2026	More US companies are blaming AI for layoffs, though economic conditions remain the top driver - The Decoder
+40	normal	['LABOR']	Tue, 08 Dec 2026	Behind a Record Fundraising Year, Harvard Alumni Affairs Staff Say Office Plagued by Layoffs, Turnover, and Tight-Lipped Leadership - The Harvard Crim
+41	normal	['LABOR']	Mon, 07 Dec 2026	New York DOL reviews denied unemployment claims after new system misses some work-search waivers - WHEC.com
+42	normal	['LABOR']	Tue, 01 Dec 2026	NFP is a rough draft and traders treat it like the final copy - FXStreet
+43	normal	['LABOR']	Mon, 07 Dec 2026	What’s going on with the jobs report? - 1A | Speak Freely
+44	watch	['LIQUID']	Mon, 07 Dec 2026	TeraWulf and Applied Digital bring $6.7 billion of AI data center junk bonds to market - Startup Fortune
+45	watch	['LIQUID']	Mon, 07 Dec 2026	Billions of AI Junk Bonds on Deck From Applied Digital, TeraWulf - Bloomberg.com
+46	normal	['LIQUID']	Mon, 07 Dec 2026	Weekly Recap: Credit stress rises and fintech plans tech-services shift - TradingView
+47	normal	['LIQUID']	Fri, 04 Dec 2026	U.S. Treasury Bond Futures - CME Group
+48	normal	['REGINALD']	Tue, 08 Dec 2026	Boston Real Estate Times Announces 2027 Outstanding Women in Commercial Real Estate: Celebrating 10 Years of Honoring Women Who Lead, Build and Inspir
+49	normal	['REGINALD']	Mon, 07 Dec 2026	Why downtown Denver office buildings slated for conversion still count toward the area's vacancy rate - The Business Journals
+50	normal	['REGINALD']	Mon, 07 Dec 2026	Friend Commercial Real Estate Arranges Lease of 4.5 Acres and 27,000 SF of Warehouse Space in Anne Arundel County - citybiz
+51	normal	['REGINALD']	Mon, 07 Dec 2026	Commercial real estate panel covers everything from data centers to taxes - Daily Memphian
+52	normal	['REGINALD']	Tue, 24 Nov 2026	Commercial real estate activity falls 14% in October, as interest rates rise - CNBC
+53	alert	['REGINALD', 'LIQUID']	Fri, 04 Dec 2026	United Fidelity Is the Biggest U.S. Bank Failure Since April 2024. JPMorgan, PNC and U.S. Bancorp Raised Dividends This Year - TIKR.com
+54	alert	['REGINALD', 'LIQUID']	Tue, 01 Dec 2026	bank failure - Economist Writing Every Day
+55	alert	['REGINALD', 'LIQUID']	Fri, 04 Dec 2026	Multifamily Loan Concentration Preceded United Fidelity Collapse, 7th Bank Failure in 2026 - Law.com
+56	alert	['REGINALD', 'LIQUID']	Thu, 03 Dec 2026	Senator Elizabeth Warren probes $1.83 bn United Fidelity Bank failure - Beinsure
+57	alert	['REGINALD', 'LIQUID']	Tue, 01 Dec 2026	Senator Jim Banks seeks answers from FDIC on United Fidelity Bank Failure - WBIW
+58	normal	['CARL']	Mon, 07 Dec 2026	What Credit Score Do You Need To Buy A Car? - Bankrate
+59	normal	['REGINALD']	Thu, 28 May 2026	Across the Pond: Rowing’s Marg Van der Wal - University of Texas Athletics
+60	normal	['VULCAN']	Tue, 08 Dec 2026	Key facts: 2027 HBM Sold Out; DDR5 Costs Rise; Nomura Cuts Target - TradingView
+61	normal	['VULCAN']	Tue, 08 Dec 2026	SK hynix explores in-memory computing for next-gen HBM - Tech in Asia
+62	normal	['VULCAN']	Mon, 07 Dec 2026	SK Hynix Weighs Adding Compute Functions to HBM Base Die, Targeting Commercialization by 2030 - BigGo Finance
+63	normal	['VULCAN']	Mon, 07 Dec 2026	Sandisk Stocks Fall 11.87% as Goldman Cuts Target on NAND Pricing Worries - TradingView
+64	normal	['VULCAN', 'HENRY']	Tue, 08 Dec 2026	Have we already seen peak AI capex? Stonepeak CEO says not yet - CNBC
+65	normal	['VULCAN', 'HENRY']	Mon, 07 Dec 2026	Watch AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley’s Caron - Bloomberg.com
+66	normal	['VULCAN', 'HENRY']	Tue, 08 Dec 2026	Bloomberg Slashes AI Capex Forecasts: The $1.27 Trillion Reality Check - The Dark Side Of The Boom
+67	normal	['VULCAN', 'HENRY']	Mon, 07 Dec 2026	GE Vernova cut at J.P. Morgan as AI capex seen peaking (GEV:NYSE) - Seeking Alpha
+68	normal	['VULCAN', 'HENRY']	Tue, 08 Dec 2026	AI Capex 'Chicken Game' Shows Cracks: Anthropic's Rise, Price Collapse, Algorithmic Efficiency Emerge as Key Variables - BigGo Finance
+69	normal	['VULCAN', 'HENRY']	Mon, 07 Dec 2026	Hyperscaler capex growth to slow from 40% in 2027 to single digits in 2028 - Crypto Briefing
+70	normal	['VULCAN', 'HENRY']	Mon, 07 Dec 2026	JPMorgan Downgrades GE Vernova, Citing Expected Peak in AI Capex - TradingView
+71	normal	['VULCAN', 'HENRY']	Mon, 07 Dec 2026	AI Capex Slowdown Could Drag on US GDP, Says Morgan Stanley’s Caron - Bloomberg.com
+72	normal	['VULCAN', 'HENRY']	Mon, 07 Dec 2026	Watch Data Center Capex Growth Heads for Big Slowdown - Bloomberg.com
+73	normal	['HENRY', 'VULCAN']	Thu, 12 Nov 2026	Colette Kress gets appointed as interim CEO of Nvidia - wtvcfox
+74	normal	['HENRY', 'VULCAN']	Thu, 12 Nov 2026	Nvidia names Colette Kress interim CEO after Jensen Huang exit - Bizwomen - The Business Journals
+75	normal	['HENRY', 'VULCAN']	Thu, 19 Nov 2026	Nvidia interim CEO says 'we've got this' amid leadership transition - Yahoo Finance
+76	alert	['VULCAN', 'BROCK']	Thu, 03 Dec 2026	Navigating Cross-border Disputes In The AI Industrial Revolution - Legal 500
+77	normal	['VULCAN', 'BROCK']	Sun, 06 Dec 2026	BofA Warns: For the Fed to Resume Rate Cuts, Markets May First Endure a Round of Pain - Longbridge
+78	normal	['VULCAN', 'BROCK']	Tue, 01 Dec 2026	Nvidia space AI system set to launch with SpaceX next year - Traders Union
+79	normal	['VULCAN', 'BROCK']	Tue, 01 Dec 2026	Nvidia unveils space-based AI data center, new open-weight models - Bol News
+80	normal	['VULCAN', 'BROCK']	Wed, 02 Dec 2026	AI financing risk is concentrated, not systemic: spending continues and leverage is not at a breaking point, says Lighthouse Canton - Newspatrolling.c
+81	normal	['VULCAN', 'BROCK']	Thu, 03 Dec 2026	Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis’ Dylan Patel Says It “Struck Gold” - TIKR.com
+82	normal	['VULCAN', 'BROCK']	Mon, 07 Dec 2026	CoreWeave Addresses Wall Street's Biggest Financial Fear - Yahoo Finance
+83	normal	['LIQUID', 'BROCK', 'VULCAN']	Mon, 07 Dec 2026	CoreWeave raises $3 billion from Jane Street, opens $4.3B loan - Blockspace Media
+84	normal	['LIQUID', 'BROCK', 'VULCAN']	Mon, 07 Dec 2026	CRWV Slips 4% Even as Orders for Its $4.3B Loan Top $10 Billion - Benzinga
+85	normal	['LIQUID', 'BROCK', 'VULCAN']	Thu, 03 Dec 2026	CoreWeave Gets Creative But At What Cost? - Real Investment Advice
+86	normal	['LIQUID', 'BROCK', 'VULCAN']	Thu, 03 Dec 2026	CoreWeave's Latest Loan Raises Bigger Question for AI Stocks - TradingView
+87	normal	['LIQUID', 'BROCK', 'VULCAN']	Wed, 02 Dec 2026	CoreWeave speeds $4.3B loan sale as orders surpass $8B - Crypto Briefing
+88	normal	['LIQUID', 'BROCK', 'VULCAN']	Mon, 07 Dec 2026	CoreWeave Announces the Pricing of a $3.0 Billion Equity Offering - Yahoo Finance
+89	normal	['VIOLET']	Mon, 07 Dec 2026	Liquidity Mapping Around (XDTE) Price Events - Stock Traders Daily
+90	normal	['VIOLET']	Mon, 07 Dec 2026	A Monthly Paycheck Is Good. QDTE Pays Weekly. Here's What a $200,000 Position Collected in November - 24/7 Wall St.
+91	normal	['WATT', 'VULCAN']	Mon, 07 Dec 2026	ERCOT Ready to Energize Batch Zero Loads - RTO Insider
+92	normal	['WATT', 'VULCAN']	Mon, 07 Dec 2026	ERCOT to release audit of AI data center impact on state’s power grid - FOX 4 News Dallas-Fort Worth
+93	normal	['WATT', 'VULCAN']	Mon, 07 Dec 2026	Former NuStar CEO Brad Barron joins ERCOT board - crossroadstoday.com
+94	normal	['MIDAS']	Mon, 07 Dec 2026	The missing tonnes: how the World Gold Council estimates central-bank gold nobody reported - Kitco
+95	normal	['MIDAS']	Mon, 07 Dec 2026	CME opens tungsten futures with a first block trade on COMEX - MLQ.ai
+96	normal	['AEOLUS']	Mon, 07 Dec 2026	Super El Nino tilts odds toward more severe weather - FOX 5 Atlanta
+97	normal	['AEOLUS']	Mon, 07 Dec 2026	El Nino hikes chances for a brown Christmas - The Iron Mountain Daily News
+98	normal	['AEOLUS']	Mon, 07 Dec 2026	A dozen Ecuadorans missing in deadly El Nino floods - France 24
+99	normal	['AEOLUS']	Tue, 08 Dec 2026	Feeling the impacts of Super El Nino moving into December - Yahoo
+100	normal	['AEOLUS']	Mon, 07 Dec 2026	California Christmas forecast: What El Niño could mean for rain, snow - The Desert Sun
+101	normal	['HOMER', 'CARL']	Mon, 07 Dec 2026	Will mortgage rates drop in 2027? What Sioux Falls buyers and sellers need to know - SiouxFalls.Business
+102	normal	['HOMER', 'CARL']	Fri, 04 Dec 2026	Mortgage rates wiped out buyers' income gains this year: Report - Inman Real Estate News
+103	normal	['HOMER', 'CARL']	Mon, 07 Dec 2026	Victory for California homebuilder as city suspends six-figure park fee - Pacific Legal Foundation
+104	normal	['HOMER', 'CARL']	Tue, 08 Dec 2026	$2,500 monthly HOA fee has North Carolina homeowners fearing foreclosure - KATV
+105	normal	['HOMER', 'CARL']	Tue, 01 Dec 2026	Copy-paste blunder sinks borrower's foreclosure stay in Hawaiʻi court - Mortgage Professional America
+106	normal	['HOMER', 'CARL']	Mon, 07 Dec 2026	$2,500 monthly HOA fee has North Carolina homeowners fearing foreclosure - WJLA
+107	normal	['FALCON', 'BRENT']	Mon, 07 Dec 2026	Saudi skyscraper struck by Houthi drones - CNN
+108	normal	['CORAL', 'HOMER']	Mon, 07 Dec 2026	Florida’s Property Tax Cuts Could Spur Other Tax Increases - Governing
+109	normal	['CORAL', 'HOMER']	Sat, 05 Dec 2026	Florida insurance rates drop as fewer hurricanes cut risk - WINK News - Southwest Florida
+110	normal	['ZHAO']	Mon, 07 Dec 2026	China set to become third-largest country holder of official gold reserves - Reuters
+111	normal	['ZHAO']	Mon, 07 Dec 2026	PBOC extends gold-buying streak to 25 months, holdings rise - China Labour Bulletin
+112	normal	['ZHAO']	Mon, 07 Dec 2026	PBOC sets USD/CNY reference rate at 6.7073 vs. 6.7050 previous - FXStreet
+113	normal	['ZHAO']	Mon, 07 Dec 2026	South Korean won outperforms Asian currencies - TradingView
+114	normal	['VULCAN']	Mon, 07 Dec 2026	Samsung Pushes for Another 20% DRAM Price Hike in Q4 - TechPowerUp
+115	normal	['HOMER']	Tue, 08 Dec 2026	Toll Brothers Reports FY 2026 Fourth Quarter Results - Nasdaq
+116	normal	['HOMER']	Mon, 07 Dec 2026	Toll Brothers (TOL) Reports Q4 Earnings: What Key Metrics Have to Say - Yahoo! Finance Canada
+117	normal	['HOMER']	Mon, 07 Dec 2026	Toll Brothers, Inc. reports results for the quarter ended October 31 - Earnings Summary - TradingView
+118	normal	['HOMER']	Mon, 07 Dec 2026	Toll Brothers, Inc. Reports Earnings Results for the Fourth Quarter and Full Year Ended October 31, 2026 - www.marketscreener.com
+119	normal	['HOMER']	Mon, 07 Dec 2026	Toll Brothers Reports FY 2026 Fourth Quarter Results - Eagle-Tribune
+120	normal	['HOMER']	Mon, 07 Dec 2026	Toll Brothers Reports FY 2026 Fourth Quarter Results - GlobeNewswire
+121	normal	['HOMER']	Mon, 07 Dec 2026	Earnings Flash (TOL) Toll Brothers, Inc. Reports Q4 Revenue $3.63B, vs. FactSet Est of $3.51B - marketscreener.com
+122	normal	['FERT']	Mon, 07 Dec 2026	Fertilizer Stocks 2027 Outlook: CF vs Nutrien vs Mosaic - Intellectia AI
+123	normal	['HANS']	Tue, 08 Dec 2026	Rates Spark: France Shines As Broader Sentiment Remains Jittery - TalkMarkets - Howl.Link
+124	normal	['HANS']	Sun, 06 Dec 2026	ECB’s Moulin Says December Rate Hike ‘Probably Necessary’ as Inflation Persists - Bloomberg.com
+125	normal	['CYPHER']	Mon, 07 Dec 2026	Bank Joins With CUs Alleging Security Deficiencies in Fiserv’s Call Center Solution - Credit Union Daily
+126	normal	['CYPHER']	Mon, 07 Dec 2026	CYFIRMA: Manufacturing Ransomware Leak-Site Listings Rose 32% in Q3 2026 · cyber.hendryadrian.com - Howl.Link
+127	normal	['CYPHER']	Mon, 07 Dec 2026	Chinese hackers used AI tool Artex to breach US services - SecNews.gr
+128	normal	['LIQUID', 'BROCK', 'REGINALD', 'HANS', 'HENRY']	Sat, 05 Dec 2026	RBI sees no systemic risk in gold loans despite price fall - The New Indian Express
+129	normal	['LIQUID', 'BROCK', 'REGINALD', 'HANS', 'HENRY']	Wed, 02 Dec 2026	Climate risks | Bank of Russia - Центральный Банк России
+130	normal		Tue, 08 Dec 2026	China’s exports jump by a third despite pushback from EU and US
+131	normal		Tue, 08 Dec 2026	Trump threatens to cut military aid to Ukraine
+132	normal		Tue, 08 Dec 2026	Nvidia legal chief distances himself from customer vetting over chip smuggling links
+133	normal		Tue, 08 Dec 2026	'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy
+134	normal		Mon, 07 Dec 2026	UK social media ban for under-16s to start on 26 May
+135	normal		Tue, 08 Dec 2026	Moment French billionaire is slapped in the face as he arrives at court
+136	normal		Mon, 07 Dec 2026	White House uses $300m in settlement funds for Trump's DC projects
