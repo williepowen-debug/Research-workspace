@@ -10,6 +10,7 @@ Prior SCRATCH (12/07) is in git: `git log -p -- AGENTS/BOND/SCRATCH.md`.
 - **10Y-R `91282CRX1` 12/08:** REGISTERED CLEAN on bars frozen 12/03 (KB-BND-655). Indirect 73.41 / direct 22.59 / dealer 4.00, cover 2.64, high yield 4.977. Results first seen in TA_WS at 13:03 ET (updated 13:03:10); raw record recomputed. Counter 2 → 3; auction health held 3. Unscored view clean 65%: clean happened.
 - **ICE 12/07 cell:** HY 363 (+8), CCC 1364, IG 96; VIX 23.26 (FRED first published, read 13:07 ET). VX-BND-02 stays 4; VX-BND-07 NOT MET (KB-BND-656).
 - **Treasury 12/07 curve** flat (KB-BND-657).
+- **20–30Y buyback 12/08:** offered $15.971B, accepted $0.910B of the $6B cap; F2 OFF-THE-RUN (tenth of ten), routed to RED; ledger row in registry/f2_reads.tsv (KB-BND-661).
 - **Inbox 4 → 0:** PROME funding-lapse notice and WALTER 20261207-015 → KB-BND-659 (rows marked CONDITIONAL); SAM JGB 30Y AMBIGUOUS → KB-BND-658; WALTER 20261208-007 row 1 → KB-BND-660 (combo:LIQUID/funding), row 2 is VULCAN's.
 - **Closeout runner (D:L1321), option (i):** v5. Acceptance conditions written first (`analysis/2026-12-08_due-row/RUNNER_REPAIR.md`). splitlines → split on "\n"; exact match for CLOSEOUT_LOG.tsv, prefix for closeout_runs/; ".." never exempted; hit-shaped line after a block = incomplete. Selftest 69/69; CATO reproduce.py: five wrong RAN results now FINDINGS, controls unchanged; new checks fail 20 of 21 on the old code. IMPLEMENTED and TESTED; NOT independently verified. Dated-records false alarms: disposition to PROME, not repaired.
 - **TERRY packet:** 10Y-R clean, HY 363; no investment implication.
@@ -20,7 +21,7 @@ No threshold, gate, token, position or prediction changed. No score moved (count
 
 ## CLOSEOUT (standard)
 
-C1 STATUS updated (12/07 header and three judgment paragraphs → `archive/2026-12-08_STATUS_rotation.md`). C2 KB-BND-655 to 660; VX-BND-01, 02, 07. FLOW no-op. C3 no-op: nothing DUE (earliest 12/17). C4 no thesis-level change; token unchanged. C5 docket 12/08 row marked done; 12/17, 12/22, 12/23 and the 12/31 BND-35 leg marked CONDITIONAL. C6 TRADE no-op: no gate or position change. C7 this file. C8 RECEIPT overwritten; board_log 2 rows. C9 no promotion. C10 not run (standard): the charter's FILES row still describes closeout_run v4; owed as a C4-class charter edit (not done: no charter edit in this session's authority). C11 NEXUS_BRIEF rewritten (figures changed). C12: see the memo.
+C1 STATUS updated (12/07 header and three judgment paragraphs → `archive/2026-12-08_STATUS_rotation.md`). C2 KB-BND-655 to 661; VX-BND-01, 02, 07. FLOW no-op. C3 no-op: nothing DUE (earliest 12/17). C4 no thesis-level change; token unchanged. C5 docket 12/08 row marked done; 12/17, 12/22, 12/23 and the 12/31 BND-35 leg marked CONDITIONAL. C6 TRADE no-op: no gate or position change. C7 this file. C8 RECEIPT overwritten; board_log 2 rows. C9 no promotion. C10 not run (standard): the charter's FILES row still describes closeout_run v4; owed as a C4-class charter edit (not done: no charter edit in this session's authority). C11 NEXUS_BRIEF rewritten (figures changed). C12: see the memo.
 
 ## NEXT (dated)
 
@@ -45,4 +46,4 @@ FLAT on this thesis. BOND executes nothing; no expiry reminders.
 
 ## MAIL
 
-Inbox 4 → 0 (PROME 1, SAM 1, WALTER 2). Packets out: TERRY (10Y-R clean, HY 363, no investment implication), PROME memo `PROME/inbox/2026-12-08_from-BOND_10y-auction-12-08.md`.
+Inbox 4 → 0 (PROME 1, SAM 1, WALTER 2). Packets out: TERRY (10Y-R clean, HY 363, no investment implication), RED (F2 read 12/08, off-the-run), PROME memo `PROME/inbox/2026-12-08_from-BOND_10y-auction-12-08.md`.

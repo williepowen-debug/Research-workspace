@@ -8,9 +8,10 @@ Claude Code, model `claude-opus-5-5`, Linux/WSL, spawned by PROME (prome-92, con
 | ICE HY 12/07 cell (FRED first published) | GRADED: VX-BND-02 stays 4 | second close above 350; WQ-832 B step-down not met | KB-BND-656; VX-BND-02, 07 | credit paragraph, dashboard, gates | TERRY packet |
 | Treasury par/real 12/07 | read | dashboard refresh | KB-BND-657 | dashboard | — |
 | DOCKET line 1321 runner repair | option (i): v5 fixed and tested, not independently verified | pure classifiers testable without a quiet tree | — | header, catalysts | PROME memo |
+| 20–30Y buyback 12/08 (FiscalData) | F2 read OFF-THE-RUN, routed to RED | DOCKET L401 carrier | KB-BND-661; registry/f2_reads.tsv | dashboard, gates, catalysts | RED packet |
 | PROME 2026-12-08 funding-lapse notice | integrated | mark CONDITIONAL rows | KB-BND-659 | catalysts 12/17, 12/22+, 12/31 | — |
 | SAM 2026-12-08 JGB 30Y grade | integrated | term-premium leg only | KB-BND-658 | NEXUS Japan line | — |
 | WALTER SIG-W-20261207-015 | integrated | funding deadline | KB-BND-659 | — | — |
 | WALTER SIG-W-20261208-007 | noted (row 1) | combo:LIQUID/funding | KB-BND-660 | — | — |
 
-Inbox: 4 → 0 (top-level 2 → 0, WALTER 2 → 0). The 20-30Y buyback row is added in the memo after its ~14:15 ET results.
+Inbox: 4 → 0 (top-level 2 → 0, WALTER 2 → 0).
