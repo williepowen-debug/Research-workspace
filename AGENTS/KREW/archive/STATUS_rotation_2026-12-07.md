@@ -1,0 +1,20 @@
+# STATUS rotation, 2026-12-07 closeout (moved verbatim from STATUS.md)
+
+## BOTTOM LINE — 2026-12-05 evening (superseded above; kept until rotation)
+
+- **WORK:** Q30 read from OCC's 12/04-close file (FLAT, +44,364 puts; short-dated +17,619; no informed-bet sign; OBS-KRW-090); `options/build.py` fixed (data-dated open interest in `options/history/oi_vintage.tsv`, one-session change, 2KRE apart, marking labels, hand-folder crash); `routine.py` reads OCC open interest; CHART_MARKS drawing-day rule; owed items closed (OBS-KRW-092, -094, -095); INSTRUMENT_VIEW levels, unknowns and inputs refreshed; no odds moved.
+- **CHECKS:** boot checks clean. build.py tested on the old folders (the 12/03 evening folder now reads STALE, 12/02 close) and on a simulated undated file (data test found the 12/03 close; puts +129,712 against the hand +129,427); routine run end to end in a scratch copy (FRED skipped there only); selftest PASS. Live: Yahoo, OCC (volume and series), FRED, State Street, FINRA (my first request malformed, 400; the script's own form 200), whiteboard. My own error found and corrected: OBS-KRW-091.
+- **DELIVERY:** TERRY (Q30 state and the correction); PROME (closeout packet).
+- **OPEN:** S&P add/delete note; State Street 12/04 shares; ~12/09 FINRA count into a new dated folder; Q8 and Q30 closed.
+
+## Moved 2026-12-07 19:2x EST (verbatim; read-cap rotation)
+
+**2026-12-05 evening, 19:49–22:xx EST (Will's window: "make sure we have all tools and processes in working order for the trading week"):** Q30 read early (OCC posted the 12/04 close by Saturday 21:56 ET): FLAT, no informed-bet sign (OBS-KRW-090). `options/build.py` fixed (open-interest date from the data, `options/history/oi_vintage.tsv`; one-session OCC change; 2KRE kept apart; marking labels; it had also been crashing on the hand-read 12/04 folder); `routine.py` now reads OCC open interest; drawing-day rule written in the CHART_MARKS header. My own error corrected: Jan-27 $66 puts did not close on 12/03 (OBS-KRW-091). Owed items closed: State Street 12/03 shares (OBS-092), LIQUID's 12/03 figure (-094), Q8 (-095). Sources checked live: Yahoo, OCC, FRED, State Street, FINRA, whiteboard. No odds moved.
+
+**2026-12-05 12:1x EST (PROME-spawned, wording only, CATO RC05-1 via PROME's packet, now in `inbox/processed/`):** the view's old "No tested tilt" sentence replaced (Q21 out, Q32 the one tail tilt), its horizon corrected to 18 sessions from the 12/04 close, and Q32's dependence limit (283 month-ends in 62 crisis-clustered runs) carried beside the odds in `THESIS.md`, `INSTRUMENT_VIEW.md`, RESUME below and the whiteboard's top summary (e72; write saved in `collection/whiteboard/2026-12-05/`). No odds, rule or figure changed; nothing else below changed.
+
+**Last Updated: 2026-12-05 22:xx EST (evening top line); before that 2026-12-04 21:2x EST (evening: whiteboard chart sections, Q31/Q32, THESIS v4); before that 17:39 EST (`date`) — session 12/04 (Will's window): payrolls and midday reads, who opened the 12/03 puts (OCC), short interest (meaning, history, 15-fund peers, Q29 INCONCLUSIVE, the 11 high readings and their context), close routine (pushed for PROME's levels page), Q30 defined, Q28 NO EDGE. The 12/03 E header, RESUME and judgment: `archive/STATUS_rotation_2026-12-04.md`.**
+
+- **Price (12/04 block):** last settled close **$66.77 (12/04, −0.37%)**, range 66.42–67.93: above the 12/03 low 66.01, under the broken zone $68.32–68.54. Volume 27.65M (12/03 47.45M). 0 of 6 open markings met (routine 12/04). Averages 20/50/200-day 70.41 / 70.71 / 71.06.
+
+- **Odds through 12/31 (v4, superseded by v5 above):** under $65 50%, under $60 11%, back at or above $68.32 60%. Why: re-anchored at the 12/04 close; and Q31/Q32 (Will's "yes go ahead" 21:18 ET): KRE's November month-end sits under its 10-month average, a state followed in bank stocks 1927–2026 by deep falls more often than volatility explains (z +3.39, OR 2.21, not fragile; the 283 month-ends fall in 62 crisis-clustered runs, so the z overstates the evidence). The 12-month trend and both-down readings did not clear the bar.
