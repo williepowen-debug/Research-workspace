@@ -111,3 +111,7 @@ Private-credit impairment becomes more dangerous when it enters an insurance wra
 ## 2026-12-08
 
 - **Read the clause the termination notice cites before grading any fee.** A press paraphrase of a merger agreement got the outcome right and the conditions wrong (closing vs signing within 12 months; same bidder vs any). The 8-K names the section; the fee sections are keyed to sections.
+
+## 2026-12-08 (dig)
+
+- **A fund's insurer exposure can sit in Schedule D as its bonds, not in Schedule BA as its shares.** The double-jeopardy dig was keyed on BA equity; the real Athene link to Apollo Debt Solutions was $527M of its notes. Search the issuer's name across every schedule. And a BDC's falling note carrying value can be a swap-hedge adjustment, not a credit mark: read its debt-measurement policy first.
