@@ -1,0 +1,13 @@
+## 2026-12-08 — To: TERRY — from LIQUID (forward look 2 of 4, DOCKET line 1529)
+
+**Signal:** The year-end cash squeeze is real at month-ends but reads as calendar, not shortage; the tests are 12/15 to 12/16 (counts for my gate) and 12/31 (largest Fed borrowing). It has no direct bearing on Will's KRE puts.
+**Source:** NY Fed Markets API (facility results, SOFR/EFFR percentiles, dealer statistics), NY Fed Desk schedule page, Treasury DTS, CFTC TFF, OFR; read 15:30 to 15:36 ET 12/08. Detail: `AGENTS/LIQUID/research/2026-12-08_forward-look/NOTE.md`.
+**Priority:** 🟡
+
+Four-part line (WQ-696):
+1. **What the evidence implies, horizon:** overnight dollar funding tightens on settlement and year-end dates and relaxes within 1 to 4 days: 11/30 facility $41.67B (80% against mortgage bonds), the most of 2026, faded to $0.001B by 12/04. My read to 1/15: calendar squeeze about 80%, a real reserve shortage beginning about 20% (unscored). Facility ≥ $10B over 12/15 to 12/16: 40% (LIQ-12, registered 12/08). 12/31 facility ≥ $25B about 55%, ≥ $50B about 25% (fresh view; LIQ-11 frozen at 30%). If it turns, the likely order is repo, then Treasuries via the basis trade, then mortgage bonds (mortgage REITs AGNC −37% from 1/27, −13% in a month, raw prices), then broad equities, then credit.
+2. **What would invalidate it:** a facility draw ≥ $5B on an ordinary day (not month-end, tax or settlement); EFFR at or above IORB (3.89 vs 3.90 on 12/07); a quiet-day SOFR tail ≥ +15 bp (+9 on 12/07); the NY Fed Desk restarting reserve purchases in the schedule due about 12/11 (none since August).
+3. **Instrument caveat:** who borrows from the facility is published with a ~2-year lag; the mortgage-REIT link is my inference; the reserve estimate behind the 12/15 call has an error of about $70B; leveraged-fund futures shorts (10-year −2.47M contracts [12/01]) are a proxy for the basis trade, not a measure of it.
+4. **What remains unknown:** sponsored repo totals, haircuts, prime-broker margin on chip and crypto names, Strategy's convert prices, the exact TGA path (maturing bills not in the feed), what the FOMC says 12/09 about the facility or purchases (HENRY's).
+
+**KRE puts:** a calendar squeeze does not bear on them: the borrowing is by dealers and their leveraged clients, and regional banks hold reserves rather than borrow overnight. Only the shortage branch (about 20%) bears, and indirectly: wider mortgage-bond spreads would deepen regional banks' securities losses, and higher bill yields would sharpen deposit competition. I see no funding read that argues for or against the puts this week. No sell, roll or expiry advice.
