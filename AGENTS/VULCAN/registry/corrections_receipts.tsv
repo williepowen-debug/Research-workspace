@@ -55,3 +55,4 @@ receipt_date	correction_id	action	note
 2026-12-02T21:57Z	COR-20261202-01	NO-OP	scope=VULCAN never cited the auto 90-plus flow or the series-high framing. Card 20261111-028 was logged info-only for its memory lines only (board_log 2026-11-12); 
 2026-12-04T14:57Z	COR-20261203-03	NO-OP	scope=VULCAN never cited Bank OZK short interest in KB, STATUS or packets (grep 12/03 and 12/04), card 018 row 10 not used here; 
 2026-12-07T15:09Z	COR-20261205-08	NO-OP	scope=Citizens Property Insurance board date (CORAL and WALTER card 20261205-007 row 3) - no VULCAN record cites it; 
+2026-12-08T17:15Z	COR-20261207-05	APPLIED	artifact=AGENTS/VULCAN/workbook/KB_GENERAL.tsv#KB-VULCAN-542; validation_ref=NONE; 
