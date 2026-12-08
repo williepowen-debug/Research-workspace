@@ -1,0 +1,22 @@
+window 2026-10-07 to 2026-12-07, n=42 (sessions with a prior session in the window)
+
+1. OVERNIGHT vs REGULAR SESSION (daily bars, every session 2026-10-07 to 2026-12-07, n=43): overnight compounded -2.9% (simple sum -2.3%, up 47%), regular session compounded -12.7% (sum -13.0%, up 49%); close-to-close -15.2%
+2. GAP FILL (|gap| >= 0.25%): gap-ups 17 filled same day 24%; gap-downs 22 filled 27%; day closed in the gap's direction (close vs open): ups 59%, downs 55%
+3. FIRST 30 MINUTES vs REST OF DAY: same sign 52%; correlation +0.16
+   close above the first-30-minute high 29%, below its low 33%, inside 38%
+4. WHEN THE DAY'S HIGH AND LOW ARE SET (share of days):
+   09:30-10:00: high  29%  low  43%
+   10:00-11:30: high  38%  low  21%
+   11:30-14:30: high  14%  low  10%
+   14:30-15:30: high   7%  low  14%
+   15:30-16:00: high  12%  low  12%
+   either extreme in the first 30 minutes: 71%
+   CHANCE baseline (driftless walk, this window's volatility shape): high first 30m 28%, low 28%, either 56%, high before 11:30 58%
+5. MORNING (open-11:30) vs AFTERNOON (11:30-close): same sign 50%; correlation +0.20; big mornings (|morn| >= 1%) n=11, afternoon reversed 55%
+
+LONG-HISTORY CHECKS, QQQ daily bars 2004-01-01 to 2026-12-07 (vendor; dividends make the overnight leg slightly negative on ex-dates):
+   2004-2012: overnight total +113%, regular-session total -16% (n=2264)
+   2013-2019: overnight total +134%, regular-session total +40% (n=1762)
+   2020-2026: overnight total +112%, regular-session total +43% (n=1742)
+   gap fill same day (|gap| >= 0.25%): ups 51% of 2018, downs 54% of 1548
+   (same measure on daily bars since 2025-10-01: ups 37% of 121, downs 39% of 98)
