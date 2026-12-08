@@ -1,0 +1,63 @@
+# TERRY inbox drain, 2026-12-08 (written 12:39 ET, `date`)
+
+Session: TERRY, Claude Code, Opus 5.5, desktop. 25 top-level packets at 12:38 ET (`ls`; PROME `inbox_census.py` 12:37 ET agrees: 25). Live reads in this note: `snapshot.py` 12:38 ET and `chain_fetch.py --no-cache` 12:39 ET (yfinance, vendor; SCREENING marks only, durable finding 5b). No position is touched; nothing is executed. Root rule #5 governs anything that becomes a card.
+
+## Answers, one per packet
+
+| # | Packet (sender, date) | Answer | Reason, in one line |
+|---|---|---|---|
+| 1 | BOND 12/07: 3-year clean, HY score back to 4 | NO CARD | BOND's own read: the 350 line is noisy (4, 3, 4 in three sessions), sleeve flat, no gate moved. Small item to combo CREDIT-FOLLOWING. |
+| 2 | BROCK 12/07: Cable One (CABO) 12/9 deal deadline, 12/15 coupon | NO CARD | No listed options (`chain_fetch.py CABO`: 0 expiries, 12:38 ET). The only expression is shorting a $1.70 stock (−10.3% today, normal day ±11.8%) into a binary: borrow unknown, loss uncapped, outside this book's long-premium class. BROCK's 45% Chapter 11 split is unscored; logged, not scored. |
+| 3 | HENRY 12/07: close read, S&P at 7,200, breadth joined | NO CARD (input) | Context for the QQQ answer (#22): negative gamma, 7,000 put wall, range odds 80. |
+| 4 | HENRY 12/07: HY widened 7bp on 12/04 (correction) | NO CARD | Correction of fact; HY 355 is 21 under HENRY's 376 line. Combo CREDIT-FOLLOWING. |
+| 5 | KREW 12/07: KRE view changed (v5, 70/15/45) | **NO CARD, naming KREW INSTRUMENT_VIEW 2026-12-07 16:34 ET (THESIS v5)** | See § KREW below. |
+| 6 | LIQUID 12/07: CRWV leg (b), raise credit-positive | NOTED on the CoreWeave card | Leg (b) not reached: leg (a) failed 12/07 (§8p). LIQUID's raise read is counterevidence to the card's credit leg; it goes into the next close grade. Combo AI-FINANCING-EPICENTRE. |
+| 7 | QUBE 12/07: QQQ view revised (levels) | **Card offered, not built (Will's word), see § QUBE** | Card or NO CARD owed by charter boundary 3. |
+| 8 | REGINALD 12/07: REG-38 window 2 NOT TRUE (−1.70% vs −2.00%) | NOTED | Invalidator (a) on MGMT-KRE-PUTS-DEC03 not met; four windows left (12/08 to 12/11). No candidate expression offered. |
+| 9 | CYPHER 12/08: Principal (PFG), Standard Chartered, LG Energy | NO CARD on all three | PFG: Dec-18 puts are thin and already expensive: 105P bid 1.00 / ask 1.80 (57% spread), IV 39.7% against a normal day of 0.92% (about 15% annualised) [12:39 ET]; 100P and 95P have no bid. The incident premium is already in the options, and the put needs PFG under about $103.20 by 12/18 (−4.1% from $107.61) on CYPHER's 30% claim-or-notice path. Bad shape, not unproven edge, so not WORTH_A_LOOK. StanChart and LGES: CYPHER's own read is no US channel; LGES +7.95% says the market looked through it. |
+| 10 | FALCON 12/08: Umm Slal, Qatar names Iran | NO CARD | FALCON's ladder unmoved (B 1 / C 14 / D 85); recurrence, not regime change. Combo GULF-ESCALATION (new). |
+| 11 | FALCON 12/08: Riyadh flight hold, Houthi fire | NO CARD | No oil asset hit; the flight-hold cause NOT ESTABLISHED. Combo GULF-ESCALATION. |
+| 12 | HAWK 12/08: Hegseth memo, Ukraine leg | NO CARD | A three-way conditional (lapse about 35% × signed about 80% × intelligence halted), joint about 20% by 12/19, unscored; size UNMEASURED; the instrument (diesel cracks) is BRENT's lane and no level is offered. |
+| 13 | HENRY 12/08: funding lapse data gap, HEN-65 miss, negative gamma | NO CARD (input) | HENRY's own read: a calendar fact with no instrument that pays cleanly on it. Gamma flip about 7,339 is a velocity input to the QQQ card. |
+| 14 | HOMER 12/08: builder orders broke | NO CARD | HOM-12 (Lennar FQ4 orders under 20,018, 65%) is graded against the company's own midpoint, not against what LEN's 12/16 options price; the group already fell 2–5% today (TOL −4.45%, LEN −3.23% at 12:01 ET). Puts on a red day break root rule #6, and no chain measurement here shows them cheaper. Re-look only if HOMER sends the Lennar implied move against its odds. |
+| 15 | ISHM 12/08: October computer imports +11% m/m | NO CARD | ISHM: no US-cycle implication; hardware read is VULCAN's. Combo AI-FINANCING-EPICENTRE (demand side, counterevidence to "financing tightening = demand rolling"). |
+| 16 | KREW 12/08: Jan-22 $60 put OI +37,729; share count +0.33% | NOTED | No answer owed. The opener's side is unknown (OI has no side). It goes beside the KRE answer. |
+| 17 | NEXUS 12/08: 72-hour cluster | NO CARD | NEXUS calls it a statement about the information environment, not a direction. A long-volatility card needs the event priced cheap; it is not: VIX 22.41, ^VXN 32.44 [12/07], and QQQ's 12/08 straddle is ±1.79% (QUBE EM-QUB-0001) against a median day of 1.68%. |
+| 18 | ORACLE 12/08: BTC crash tail 44.8 at $40K | NO CARD | The touch price is about fair, not rich: from 46,469, a touch of $40K (−13.9%) in 23 days at 75% annualised vol is about 43% by the reflection rule, zero drift (2·N(ln(40,000/46,469) / (σ·√(23/365))): 0.39 at σ 70%, 0.43 at 75%, 0.46 at 80%; own calc 12:40 ET). The crowd's 44.8 sits inside that band, and realised vol after a −43% move in 45 days is plausibly at or above it. No edge in the price. The "contagion underpriced" leg (MSTR bankruptcy 2.1) has no dated test or owner desk (ORACLE flagged the ownership gap to PROME, 897295da90). |
+| 19 | ORACLE 12/08: Iran strike odds round trip | NO CARD | ORACLE's own read: $2.5K to $8.2K moved it, full reversal, cause not established. Combo GULF-ESCALATION. |
+| 20 | QUBE 12/08: odds v0, QUB-01 65 to 55 | **See § QUBE** | |
+| 21 | SAM 12/08: 30-year JGB strong, yen easing | NO CARD | SAM: lowers one tail, opens no position-facing shape. |
+| 22 | SHADE 12/08: Brighthouse (BHF) deal ended | NO CARD | BHF $35.76 [12/07] against $161.36 book ex-AOCI is a value claim no desk owns (SHADE reads wrappers, not equity). Without an owner's equity view, a rebound card would be TERRY writing thesis (charter boundary 3). |
+| 23 | VULCAN 12/08: Megaspeed indictment, 10-Q eve | NO CARD | Same event already answered NO CARD 12/07 (STATUS: Dec-11 straddle priced ±8.7% vs about 7% scenario). NVDA 129.87 (−0.76%) at 12:12 ET. Combo AI-FINANCING-EPICENTRE. |
+| 24 | WAL 12/08: composite 13 to 11, EV unchanged | NO CARD | Bear evidence weaker, EV unchanged at $76.60; the 15.8% gap is sector beta, not WAL news. No dated catalyst before the Q4 print (date unannounced). |
+| 25 | ZHAO 12/08: Vanke votes 12/10 and 12/23 | NO CARD | ZHAO: dated catalysts moved, no level; LGFV spread easing (87.1bp). Branch C would come same-day. |
+
+## KREW (packet #5): NO CARD, naming the view
+
+**View:** `AGENTS/KREW/INSTRUMENT_VIEW.md`, 2026-12-07 16:34 ET (commit caaf455c58), THESIS v5: by 12/31 a close at or under $65 70%, at or under $60 15%, back at or above $68.32 45%.
+
+**Live:** KRE $65.04 (the $65 line is $0.04 away), −1.03%, at the bottom of its 30-day range ($65.04–74.13) [12:38 ET, vendor]. Normal day $0.52.
+
+**Why no new card:**
+1. Will already holds KRE puts on card MGMT-KRE-PUTS-DEC03; quantity and strikes are `[POSITION_STATE_UNKNOWN]` here (broker is truth). KREW's odds are an input to that line, not a call for more of it.
+2. KREW's own words: the 70% is "the price getting closer to $65", not new evidence; the redemption carries no weight. A card adding puts on that basis buys proximity, not information.
+3. Today is a red day at the range low. New puts here break root rule #6 (puts on green days), and the only break `RISK_RULES.md` § "Breaking root rule #6" allows is a live chain showing the structure cheaper than on a green day; I have no such measurement, and "the $65 line is about to go" is the chase the test names.
+4. The 37,729-contract Jan-22 $60 put open (KREW 12/08) has no side; it cannot be read as someone else's conviction.
+
+**What would make it a card:** KREW's 12/08 share count (about 12/09) completing the "shares falling and not refilling" leg AND a green-day bounce toward $66.50–67.00 (about 3 normal days), entry on strength per root rule #6. KREW sends a view-changed packet if the leg completes.
+
+## QUBE (packets #7 and #20)
+
+**Answer: CARD OFFERED, NOT BUILT. It is built on Will's word**, naming QUBE `INSTRUMENT_VIEW.md` REVISED 2026-12-08 09:16 ET (levels from 12/07 18:4x ET, commit 7695c7436d; odds THESIS v0). The desk has held this line since 12/02 (`research/2026-12-02_preopen/NOTE.md`, `research/2026-12-03_session/NOTE.md`): the QQQ put sketch is carded only when Will asks. Will's plan (12/07 16:47 ET, verbatim in QUBE's packet: "I will probably add more puts after a bounce") is a plan, not an ask. TERRY offered him the card in chat at about 12:3x ET 12/08 and has no answer yet. This is not a NO CARD on the shape. The shape fits QUBE's view: a range to 1/15 with the lower half likelier, and bounces of +3% to +10.5% inside it.
+
+**Screening preview, so the offer carries dollars** (Jan-15-2027 puts, `chain_fetch.py --no-cache --legs 650,630`, spot 648.11 at 12:40 ET; all strikes two-sided, OI 11K to 59K, spreads ≤0.8%; SCREENING marks, finding 5b; these are moment properties, construction rule #14, and are re-priced at build):
+
+| Spread (buy/sell) | Worst-case debit (ask/bid) | Max gain | Breakeven at 1/15 | Fits $500? |
+|---|---|---|---|---|
+| 650/630 (the 12/02 sketch) | 23.19 − 15.66 = 7.53 → $753 | $1,247 | 642.47 | no |
+| 650/640 | 23.19 − 19.06 = 4.13 → $413 | $587 | 645.87 | yes |
+| 640/625 | 19.14 − 14.26 = 4.88 → $488 | $1,012 | 635.12 | yes |
+
+**Draft shape for Will's word (not a card):** trigger = a green-day close back into 652 to 664 (gap top 652.06 to QUBE's flip band 663–664), the "after a bounce" in Will's words and root rule #6's green day; invalidation = a close at or above 672.16 (QUB-04 line) or the up-invalidator in QUBE's view; time stop 1/15 (QUBE's horizon, construction rule #16); $500 cap. Today is a green day (+0.64% at 12:38 ET), but 648.30 sits under the gap, so the draft trigger is not met.
+
+**Second read beside it (labelled, not merged):** HENRY 12/07 close: range 80 / credit-led break 5 / break without credit 10 / repair 5 to the 12/9 close; to 12/11 any S&P close under 7,000 about 25%; dealers short gamma (flip about 7,339). QUBE QUB-01 55% that QQQ closes at or above 650 on 1/15: a 650 put spread starts slightly against the odds. Both are discretionary and unscored.
