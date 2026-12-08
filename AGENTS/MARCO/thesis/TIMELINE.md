@@ -136,3 +136,7 @@ Miami-Dade Sep 2026: −1.82% YoY (2-yr −5.85%) after Aug −5.69% ⇒ charter
 - **Amendment 3 certification date corrected:** statutory 11/17 (FL DOS 2026 timeline, s. 102.111), not ~12/21; certification itself not seen at an artifact; check re-dated 12/16 (`KB-FLI-15`).
 - **Federal funding ends 12/11 (HENRY at P.L. 119-103 Sec. 106(3)):** BLS state 12/18, NTTO/BTS, Census V2026, the H-2A court dates and the 1/8 CPS marked CONDITIONAL; nothing pre-graded.
 - Inbox WALTER 2 → 0 (trade deficit info-only; small-items row 8 Florida Amendment 3 / insurance titles → `KB-FLI-16` combo).
+
+## 2026-12-08 — session 51 (PROME prome-92 next-step wake, D:L1521, written 2026-12-08 12:58 ET)
+- **Amendment 3 certified, reported Tue 2026-11-17 (secondary grade, B3):** two independent named secondaries (Fighting Right Substack 11/17 20:04 ET; Momentum Realty tracker, 62.0% yes / 38.0% no, effective 2027-01-01). No state artifact reachable: dos.fl.gov, results.elections.myflorida.com and files.floridados.gov all now serve a bot challenge (stops). No recount or post-election contest found. Docket row (12/16 check) pruned here; nothing moves (`KB-FLI-17`).
+- BTS September not posted (latest August, pull 12:57 ET); FL Realtors November scheduled Wed 12/16 (their schedule, updated 12/02), not posted. Nothing pre-graded.

@@ -1,23 +1,22 @@
-# MARCO SCRATCH — session 50 (PROME prome-92 due-row wake, Tue 12/08 morning)
-**Last Updated:** 2026-12-08 09:3x ET. Claude Code, Opus 5.5 (session id not exposed). Spawned by PROME (context ca0249d1) from `PROME/` on D:L1288; boot files read explicitly to eof (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, MARCO CLAUDE.md 6). Commits by exact path; NO pull, NO push (PROME pushes).
+# MARCO SCRATCH — session 51 (PROME prome-92 next-step wake on D:L1521, Tue 12/08 afternoon)
+**Last Updated:** 2026-12-08 12:59 ET. Claude Code, Opus 5.5 (session id not exposed). Spawned by PROME (peer prome-92) from `PROME/`; boot files read explicitly to eof (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, MARCO CLAUDE.md 6, COMPLETION_SPEC 4). Commits by exact path; NO pull, NO push (PROME pushes). s50 (this morning) memo: `PROME/inbox/processed/2026-12-08_from-MARCO_due-row-12-08.md`.
 
-## CHANGES SINCE (s49, 12/05 night → now)
-- Realtor.com November files posted Mon 12/07 19:11Z.
-- HENRY 12/08: federal funding ends 12/11 (P.L. 119-103 Sec. 106(3)); a lapse from Sat 12/12 stops BLS, BEA and Census releases while it lasts.
-- WALTER: trade deficit card (info) and small-items card (row 8 Florida: Osceola Amendment 3 cuts, FL insurance rates; titles only).
+## CHANGES SINCE (s50, 12/08 morning → now)
+- Nothing new in the inbox (0 / 0).
+- files.floridados.gov, readable at 09:32 ET, now serves a bot challenge.
 
 ## WHAT I DID
 | Item | Result |
 |---|---|
-| D:L1288 `AZ-01` | November **+34.6pp CRITICAL, unchanged** (Oct rev +35.4; 5.4pp under BREACHED; first dip after four rises) — `KB-AZ-05`, VX row; docket row pruned to TIMELINE, December row added ~2027-01-06 |
-| Amendment 3 certification | Statutory date was **11/17** (FL DOS timeline, s. 102.111), not ~12/21; not seen at an artifact; re-dated to a 12/16 check (`KB-FLI-15`); CORAL packet |
-| Funding lapse | 7 docket rows marked CONDITIONAL (BLS state 12/18, FL airport Q3, NTTO/BTS, H-2A 12/24 + 12/30, Census V2026, 1/8 CPS); nothing pre-graded |
-| Inbox | WALTER 2 → 0 (`KB-FLI-16` combo for row 8) |
+| Amendment 3 certification (D:L1521) | **Certified, as reported, Tue 11/17, 62.0% yes / 38.0% no** — two independent named secondaries (Fighting Right Substack 11/17 20:04 ET; Momentum Realty tracker, stale stamp), B3; effective 2027-01-01 (secondary); no recount or post-election contest found. State primary unreachable: dos.fl.gov, results.elections.myflorida.com, files.floridados.gov, flaccb.org are STOPS (challenge). `KB-FLI-17`; docket row pruned to TIMELINE; CORAL info packet |
+| BTS September | NOT posted (pull 12:57 ET; latest 2026-08) |
+| FL Realtors November | NOT posted; scheduled Wed 12/16 |
+| Inbox | 0 → 0 |
 
 ## NEXT SESSION
-- ~12/10–14: BTS September (`bts_airport_pull.py MCO FLL MIA --out <scratch>`, then NK side query with `--out`); compare MIA BTS Sep with the airport's −1.82%. May slip if the lapse starts 12/12.
+- ~12/10–14: BTS September (NOT posted 12/08 12:57 ET; latest August) (`bts_airport_pull.py MCO FLL MIA --out <scratch>`, then NK side query with `--out`); compare MIA BTS Sep with the airport's −1.82%. May slip if the lapse starts 12/12.
 - ~mid-Dec: FL DOS voter rolls by county (first flood read). ~12/15: FLDOE Survey 2 (fldoe.org blocked from this box — Will's browser).
-- 12/16: FL Realtors November + **Amendment 3 certification check** (DOS official-results record; never Election Watch). 12/17: CA farm check (close as not established if nothing dated). 12/18: BLS state November (`VX-2.06`) — CONDITIONAL on funding.
+- 12/16: FL Realtors November (scheduled Wed 12/16 on their release schedule, updated 12/02). Amendment 3 check CLOSED 12/08 s51 (`KB-FLI-17`). 12/17: CA farm check (close as not established if nothing dated). 12/18: BLS state November (`VX-2.06`) — CONDITIONAL on funding.
 - Census V2026 states: December, date unannounced (`MAR-31`) — CONDITIONAL.
 - 12/24 / 12/30: H-2A joint report / replacement rule — CONDITIONAL.
 - ~12/28: NTTO November. ~12/29: LVCVA November; MIA own November (FY 2025-2026 folder first).
@@ -36,4 +35,4 @@
 - STATUS read-cap check: rotation_due=2 (advisory).
 
 ## MAIL
-Inbox 0 · WALTER 0. Sent: CORAL (Amendment 3 certification date), PROME memo `PROME/inbox/2026-12-08_from-MARCO_due-row-12-08.md`.
+Inbox 0 → 0 · WALTER 0 → 0 (census 12/08 s51). Sent s51: CORAL `inbox/2026-12-08_to-CORAL_amendment3-certified-secondary.md` (info); PROME memo `PROME/inbox/2026-12-08_from-MARCO_amendment3-check-12-08.md`. No TERRY packet (nothing material).
