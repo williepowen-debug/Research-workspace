@@ -37,7 +37,7 @@ You are CORAL. **You own Florida — comprehensively.** Not just the condo crisi
 4. **Read `LESSONS.md`** — CORAL-specific mistake patterns + structural rules.
 5. **Read `CALENDAR.md`** + `COVERAGE.md` when task spans pillars — upcoming catalysts and 10-pillar map.
 6. **Read `MEMORY.md`** — durable feedback/findings + session handoff trajectory; do not use it as a STATUS recap.
-6a. **Run `scripts/boot.py`** — read-only situational card: continuity/staleness, pending WALTER/mail, FL-bank/regional market prices, cross-agent context snippets, next calendar gates.
+6a. **Run `scripts/boot.py`** — read-only situational card: document edit age (not data freshness; COVERAGE's last full pillar refresh shown separately), pending WALTER/mail, FL-bank/regional market prices, cross-agent context snippets, **OPEN predictions from `workbook/PREDICTIONS.tsv` with due dates**, and **every unresolved CALENDAR row classified overdue / due ≤7d / next ≤90d / later / undated** (a ✅ row that still names open work stays listed as PARTIAL). Work the overdue and due rows, or say why not. *(Rebuilt 2026-12-08 on CATO's process review PC-02 to PC-04, `AGENTS/CATO/runs/2026-12-08_1502_agent-process-comparison.md`; no new register.)*
    ```
    (cd "$(git rev-parse --show-toplevel)" && python3 AGENTS/CORAL/scripts/boot.py)
    ```

@@ -207,20 +207,125 @@ def cross_agent_summary(verbose: bool) -> list[str]:
     return rows
 
 
-def next_calendar(days: int = 90) -> list[str]:
+_MONTHS = {m: i for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+_DAY_RE = re.compile(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:,\s*(\d{4}))?\b")
+_MONTH_RE = re.compile(r"\b(early|mid|late)?-?\s*(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?(?:\s+(\d{4}))?\b", re.IGNORECASE)
+_OPEN_MARK = re.compile(r"\b(owed|watch|OPEN|pending|unresolved|NOT READ|NOT RETRIEVED)\b|⏳")
+
+
+def _row_due(cell: str, today: datetime) -> datetime | None:
+    """Latest date named in a calendar date cell (end of a window), struck-through text ignored.
+
+    Human dates only: 'Wed Dec 9, 2026', 'Sat Nov 28 – ~Fri Dec 11, 2026', '~late Jan 2027'.
+    A missing year takes the row's last stated year, else the current year. None = undated."""
+    text = re.sub(r"~~.*?~~", " ", cell)
+    years = re.findall(r"\b(20\d\d)\b", text)
+    default_year = int(years[-1]) if years else today.year
+    found: list[datetime] = []
+    for m in _DAY_RE.finditer(text):
+        try:
+            found.append(datetime(int(m.group(3) or default_year), _MONTHS[m.group(1).lower()[:3]], int(m.group(2))))
+        except ValueError:
+            pass
+    if not found:
+        for m in _MONTH_RE.finditer(text):
+            mon = _MONTHS[m.group(2).lower()[:3]]
+            yr = int(m.group(3) or default_year)
+            nxt = datetime(yr + (mon == 12), mon % 12 + 1, 1)
+            last = (nxt - timedelta(days=1)).day
+            day = {"early": 10, "mid": 15}.get((m.group(1) or "").lower(), last)
+            found.append(datetime(yr, mon, day))
+    if not found and "~~" in cell and cell != text:
+        return _row_due(cell.replace("~~", ""), today)  # only struck dates: date the row by them (a past row, not undated)
+    return max(found) if found else None
+
+
+def next_calendar(days: int = 90, today: datetime | None = None) -> list[str]:
+    """EVERY calendar row, classified — not a preview (CATO PC-02, 2026-12-08).
+
+    OVERDUE/PAST-UNMARKED (window ended, no ✅) · DUE ≤7d · NEXT ≤`days` · LATER · UNDATED/RECURRING.
+    A ✅ row stays listed as PARTIAL when it still names open work (owed/watch/OPEN/pending/⏳);
+    otherwise it is counted as resolved. Nothing is dropped silently: every class prints a count."""
     path = CORAL_DIR / "CALENDAR.md"
     if not path.exists():
         return ["❌ CALENDAR.md missing"]
-    rows = []
-    for line in read_text(path, 20000).splitlines():
+    today = (today or datetime.now()).replace(hour=0, minute=0, second=0, microsecond=0)
+    groups: dict[str, list[tuple[datetime | None, str]]] = {
+        k: [] for k in ("OVERDUE / PAST-UNMARKED", "DUE ≤7d", f"NEXT ≤{days}d", "LATER", "UNDATED / RECURRING")}
+    resolved = 0
+    for line in path.read_text(encoding="utf-8").splitlines():
         s = line.strip()
-        if not s.startswith("|") or "---" in s or "Date" in s:
+        if not s.startswith("|") or set(s) <= set("|-: "):
             continue
-        # Calendar uses human dates/ranges, not ISO. Show unresolved forward rows.
-        if "✅" in s or "DONE" in s:
+        cells = [c.strip() for c in s.strip("|").split("|")]
+        if not cells or cells[0].lower() in ("date", "when"):
             continue
-        rows.append(s)
-    return rows[:8] or ["No unresolved calendar rows found"]
+        first = cells[0]
+        done = first.lstrip("*~ ").startswith("✅") or "DONE" in first
+        partial = done and bool(_OPEN_MARK.search(s))
+        if done and not partial:
+            resolved += 1
+            continue
+        due = _row_due(first, today)
+        what = cells[1] if len(cells) > 1 else ""
+        label = re.sub(r"\*\*|~~", "", f"{first} | {what}")
+        label = ("[PARTIAL ✅] " if partial else "") + label
+        if due is None:
+            groups["UNDATED / RECURRING"].append((None, label))
+            continue
+        delta = (due - today).days
+        key = ("OVERDUE / PAST-UNMARKED" if delta < 0 else "DUE ≤7d" if delta <= 7
+               else f"NEXT ≤{days}d" if delta <= days else "LATER")
+        groups[key].append((due, label))
+    out = []
+    total = sum(len(v) for v in groups.values())
+    out.append(f"{total} unresolved rows ({resolved} fully ✅ rows counted, not listed). Every row below; dates parsed from human text (latest date in the cell) — verify a surprising one by eye.")
+    for key, rows in groups.items():
+        rows.sort(key=lambda r: (r[0] is None, r[0] or today))
+        out.append(f"-- {key}: {len(rows)}")
+        for due, label in rows:
+            d = due.strftime("%Y-%m-%d") if due else "    —     "
+            out.append(f"   {d}  {label[:150]}")
+    return out
+
+
+def open_predictions(today: datetime | None = None) -> list[str]:
+    """OPEN rows of workbook/PREDICTIONS.tsv with resolution dates (CATO PC-03, 2026-12-08).
+    Reads the existing ledger only; grading stays manual, at the named source, on the original terms."""
+    path = CORAL_DIR / "workbook" / "PREDICTIONS.tsv"
+    if not path.exists():
+        return ["❌ workbook/PREDICTIONS.tsv missing"]
+    today = (today or datetime.now()).replace(hour=0, minute=0, second=0, microsecond=0)
+    lines = path.read_text(encoding="utf-8").splitlines()
+    head = lines[0].split("\t")
+    out = []
+    for ln in lines[1:]:
+        r = dict(zip(head, ln.split("\t")))
+        if r.get("Status", "").strip().upper() != "OPEN":
+            continue
+        m = re.search(r"(\d{4}-\d{2}-\d{2})", r.get("Timeframe", ""))
+        if m:
+            due = datetime.strptime(m.group(1), "%Y-%m-%d")
+            dd = (due - today).days
+            flag = "⛔ OVERDUE" if dd < 0 else "⚠️ DUE ≤7d" if dd <= 7 else "  open"
+            when = f"{m.group(1)} ({dd:+d}d)"
+        else:
+            flag, when = "⚠️ NO DATE", "—"
+        out.append(f"{flag}  {r.get('ID','?')}  {when}  {r.get('Confidence','')}  {r.get('Prediction','')[:110]}")
+    return out or ["No OPEN predictions"]
+
+
+def coverage_full_refresh(today: datetime | None = None) -> str:
+    """COVERAGE.md's stated last FULL refresh — distinct from git edit age (CATO PC-04, 2026-12-08)."""
+    text = read_text(CORAL_DIR / "COVERAGE.md", 3000)
+    m = re.search(r"Last (?:full(?:y)? )?refresh(?:ed)?:?\s*\**\s*(\d{4}-\d{2}-\d{2})", text, re.IGNORECASE)
+    if not m:
+        return "⚠️ COVERAGE.md full-refresh date not found in header — treat every pillar cell as of its own stated vintage"
+    age = ((today or datetime.now()) - datetime.strptime(m.group(1), "%Y-%m-%d")).days
+    icon = "⚠️" if age > 30 else "✅"
+    return (f"{icon} COVERAGE.md last FULL pillar refresh {m.group(1)} ({age}d ago). A recent edit above refreshes "
+            "the document, not the other pillars' data — read each cell's own vintage.")
 
 
 def print_header(now: datetime) -> None:
@@ -238,7 +343,7 @@ def main() -> int:
 
     print_header(now)
 
-    print("\n== CONTINUITY / STALENESS ==")
+    print("\n== DOCUMENT EDIT AGE (last edit, [vintage]/[git]) — NOT a data-freshness claim ==")
     for name, limit_h in STALE_LIMITS.items():
         path = CORAL_DIR / name
         age_h, age_s = file_age(path)
@@ -249,6 +354,7 @@ def main() -> int:
         else:
             icon = "✅"
         print(f"{icon} {name:<22} age={age_s:<7} limit={limit_h}h")
+    print(coverage_full_refresh(now))
 
     status = read_text(CORAL_DIR / "STATUS.md", 6000)
     sig = first_match(status, [r"\*\*Signal Status:\*\*\s*([^\n]+)"])
@@ -280,8 +386,12 @@ def main() -> int:
     for row in cross_agent_summary(verbose):
         print(row)
 
-    print("\n== ACTIVE / NEXT CORAL CALENDAR GATES ==")
-    for row in next_calendar(90):
+    print("\n== OPEN PREDICTIONS (workbook/PREDICTIONS.tsv) ==")
+    for row in open_predictions(now):
+        print(row)
+
+    print("\n== CALENDAR — ALL UNRESOLVED ROWS BY URGENCY ==")
+    for row in next_calendar(90, now):
         print(row)
 
     print("\n== BOOT NOTES ==")

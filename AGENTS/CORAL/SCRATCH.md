@@ -21,8 +21,9 @@
 6. Forecasts:
    - Citizens decrease by 12/31: unscored, 65% → ~20%.
    - Seminole/Volusia household aid by 12/31: ~45%, resolved YES 12/07.
-7. TERRY: NO CARD. Nothing tradeable; no re-size point reached.
-8. DOCKET L1244 (flood follow-up): its household-aid item was worked today (IH Seminole, Volusia ✅; Lake none). Re-size 1 not run. L1404 was not worked.
+7. 16:1x ET, on CATO's process review, which Will passed on: rebuilt `scripts/boot.py`. It now lists every unresolved CALENDAR row by urgency (PARTIAL ✅ rows kept) and the OPEN predictions, and shows document edit age separately from COVERAGE's last full refresh. Charter step 6a and the COVERAGE header were updated to match.
+8. TERRY: NO CARD. Nothing tradeable; no re-size point reached.
+9. DOCKET L1244 (flood follow-up): its household-aid item was worked today (IH Seminole, Volusia ✅; Lake none). Re-size 1 not run. L1404 was not worked.
 
 ## NEXT SESSION / OWED
 
@@ -42,6 +43,8 @@
   - Census V2026 state totals (scheduled Dec);
   - Governor's FY27-28 budget (not out 12/08).
 - **STATUS rotation:** at 72% of budget; rotate ~800 B more to reach < 70%.
+- **CALENDAR prune (owed, charter step 12):** boot.py now lists 15 OVERDUE / PAST-UNMARKED rows (Jul–Nov). Mark each ✅ with its outcome or record it as NOT READ, then prune into `archive/`.
+- **COVERAGE:** last full pillar refresh 10/29 (40 days ago). Refresh it on the next whole-Florida session, or replace the live figures with pointers to STATUS.
 
 ## OPEN THREADS
 

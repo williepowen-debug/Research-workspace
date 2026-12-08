@@ -2,7 +2,7 @@
 
 **The master index of the 10 Florida pillars CORAL owns.** Per-pillar: what it covers, the key metrics/owner docs, current live read, and data freshness. This is the structural skeleton — STATUS.md is the live dashboard, this is the map of the territory. Update the "Live read" + "As of" each time a pillar moves.
 
-*Last refreshed: **2026-10-29 19:52 ET** (coral-1029h housekeeping) — every pillar's Live read rewritten to the 10/29 state from `STATUS.md`; prior cells (9/28 leads and older accretions) rotated verbatim → `archive/COVERAGE_ROTATED_20261029.md`. Touch date = data vintage date only where the cell says so.*
+*⚠️ **Partial edits since the last full refresh are NOT a refresh of the other pillars:** 12/08 pillar 9 (Amendment 3) only. Read each cell's own vintage; STATUS governs current levels.* *Last refreshed: **2026-10-29 19:52 ET** (coral-1029h housekeeping) — every pillar's Live read rewritten to the 10/29 state from `STATUS.md`; prior cells (9/28 leads and older accretions) rotated verbatim → `archive/COVERAGE_ROTATED_20261029.md`. Touch date = data vintage date only where the cell says so.*
 
 > ⚠️ **Status-marker discipline (adopted 8/3 from CREED's flag):** a pillar's status colour must reflect **data vintage**, not intent or importance. A lane that is deprioritised *and* stale *and* sourced to a non-sending agent is 🟡 even if nothing bad is happening in it — because 🟢 on a stale lane is indistinguishable from 🟢 on a fresh one, which is the exact failure this maturity legend exists to prevent. **Touch date ≠ data vintage; state both where they differ.**
 
