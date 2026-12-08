@@ -130,3 +130,7 @@ No disagreement with a research desk to report: HENRY's range-heavy S&P odds and
 - **VIOLET** 12/07 10:25 ET: RISING_VOL confirmed on Cboe 12/04 (VIX 21.67); event hump into 12/09.
 - **HENRY** QQQ map 2026-11-19 (Cboe): flip 668/669, NEGATIVE; QUBE's read beside it, not merged.
 - **Rates:** 10-year 5.01 (Treasury 12/07, via HENRY STATUS); BOND not consulted.
+
+## Page line superseded 2026-12-08 16:31 ET (verbatim)
+
+**Page line (UNSCORED, dated 2026-12-07):** Still a range of about 640 to 700 to 1/15, now sitting near its floor: QQQ closed 644.16, under its 20-day average, after a two-day 4.2% drop led by chips and Tesla. A bounce toward 650 to 663 is common in this back-and-forth tape, but the trend is lower highs. Wrong: a close under 640 as rates or credit break.

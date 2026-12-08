@@ -1,0 +1,8 @@
+# Console output of the --grade run 2026-12-08 16:31:07 ET, copied verbatim from the session console.
+# Why this file: the --write run one minute-stamp later (16:31:43) saved to the same name 2026-12-08_1631.txt
+# and replaced the --grade run's saved output. The ledger rows EM-QUB-0005..0007 are the record; this is the run text.
+QUBE expected moves, run 2026-12-08T16:31:07-05:00; QQQ.csv last bar 2026-12-08 close 649.73; ledger 4 rows
+  GRADE EM-QUB-0001 DAY STRADDLE base 2026-12-07 -> 2026-12-08: move +0.86% vs band ±1.79% = INSIDE (+0.48 sd)
+  GRADE EM-QUB-0003 DAY RV20    base 2026-12-07 -> 2026-12-08: move +0.86% vs band ±2.70% = INSIDE (+0.32 sd)
+  GRADE EM-QUB-0004 DAY RV252   base 2026-12-07 -> 2026-12-08: move +0.86% vs band ±1.50% = INSIDE (+0.58 sd)
+  appended 3 GRADE rows
