@@ -53,3 +53,53 @@ The visible processes reflect mandates, source availability, approved routines a
 **Stop:** comparison complete. Preserve the distinct roles; consider PC-01 when choosing a process repair. No additional work is activated. Earlier review recommendations remain at their existing homes and are not reopened or closed by this comparison.
 
 **Delivery checks:** all 10 intended inputs existed/readable. Weekday passed on PROME DOCKET/GATES/WILL_QUEUE, CATO CONTINUITY and this report (five files). Read-cap passed on CATO AGENTS/CHARTER/CONTINUITY and root CLAUDE/USER/AGENTS (six files). Exact-file whitespace checked. Orphan advisory found CREED/KREW work, preserved; GIBBS committed its concurrent work during review. No CATO-authored outside paths, canonical figures, STATUS, ledgers or auto-memory changed; conditional consumer/ledger/memory checks do not apply. No behavior tests needed for this documentary comparison. Commit/publication receipt is delivered in chat.
+
+
+## CORAL follow-up — December 8
+
+**Answer:** CORAL has a strong research/continuity process, but its daily-use work-discovery and freshness aids are materially weaker than the best peer examples. Repair the existing calendar presentation, distinguish document age from evidence freshness, and add a direct prediction-ledger due read to the existing boot sequence. No new daily whole-Florida research program is needed.
+
+**Scope:** Will asked how CORAL compares and whether it lacks anything significant for daily operations. Snapshot `3973a78db93f83c94e31a2c6519810282b434a93`. Read local CLAUDE boot/execute/closeout/mail and stale-data sections, SCRATCH, relevant STATUS/THESIS/CALENDAR/COVERAGE sections, full prediction ledger and boot implementation. Checked prediction registration in PROME's docket and cadence in ROSTER. No owner edits, external news/source audit, launches, sends or trading assessment. CORAL files supporting the findings were unchanged against the snapshot at final check. Concurrent CREED/KREW/LIQUID work preserved.
+
+### What CORAL already does well
+
+- Compared with QUBE/KREW, CORAL is a geographic transmission desk rather than an instrument-study desk. It appropriately integrates housing, insurance, banks, migration and other Florida channels rather than running a new price-pattern study every session.
+- Its **inference audit** (CLAUDE step 13a) is unusually explicit: name the rival mechanism, ask whether it moves the same statistic, identify refutation, inspect confounds in both directions and reject false independence from peers using the same source. This is directly relevant to the interpretive overreach examined in QUBE's earlier study.
+- Like HOMER, it keeps durable evidence apart from the rewritten dashboard. STATUS is state; STATUS_DETAIL is provenance; ledgers retain observations. Cross-reading MARCO prevents two inconsistent versions of a shared Florida fact.
+- It has a real falsification process, not just a standing bearish thesis: THESIS records the November grade, amended half-point boundaries and next formal February 16 grade. CORAL-02 is recorded FALSE with evidence and a stated consequence for the financing interpretation.
+- The December 8 SCRATCH reports 11 WALTER cards processed, three owner packets integrated during Will's sweep, revised Citizens expectations, an aid outcome resolved, and NO CARD to TERRY. It names unworked obligations and the remaining STATUS rotation. These are owner-reported execution facts, not an independent check of every source or delivery.
+- ROSTER gives CORAL **WEEKLY** cadence with dated work separately visible. "Daily operations" should mean reliable operation whenever launched, not an assumed requirement to refresh all ten pillars each day. SCRATCH already supplies continuity; separate BOOT.md/CLOSEOUT.md/LAST_COMPLETION.md files are not inherently missing capabilities.
+
+### PC-02 — calendar helper is an incomplete preview, not a due-work sweep
+
+**Moderate; first repair priority. Owner: CORAL.** `scripts/boot.py:210–223` reads at most 20,000 characters, excludes a whole row if it contains a checkmark or DONE, then returns the first eight remaining rows. It does not parse dates, sort by urgency, use its `days` argument or announce the omitted count. The header calls this “ACTIVE / NEXT CORAL CALENDAR GATES.”
+
+**Independent original-code check:** loaded the module with `runpy.run_path(..., run_name='coral_review')` and called `next_calendar(90)` directly. No main execution, network calls or writes. It returned eight rows; the full file contained 39 rows eligible under its own text filter. `next_calendar(0)` returned exactly the same list. The list included October bank dates, an unread November hearing and a March 2027 item, while excluding the Citizens board, FLOOD RE-SIZE 1 and NFIP authorization rows. A separate calendar row combines completed declarations with an unresolved December 22 aid watch; the checkmark suppresses the whole row.
+
+**Mitigation:** the charter requires reading the calendar, and current STATUS/SCRATCH explicitly name December 9 Citizens, December 9–16 flood work, December 10 tasks and December 11 NFIP. This is not evidence those deadlines were missed. It establishes that the helper cannot support a claim that due work was enumerated.
+
+**Bounded remedy/closure:** use the existing calendar and boot sequence to enumerate all unresolved obligations, explicitly distinguish overdue/due/forward/unknown-date work, and retain unresolved sub-obligations beside completed ones. If semantic date handling is deferred, print a complete bounded enumeration or clear continuation/omission notice, and explicitly require manual classification as HOMER does. Do not silently pretend a preview is a scheduler. Acceptance includes the current near-term items beyond row eight and the mixed completed/open aid row. No new dashboard or autonomous wake is needed.
+
+### PC-03 — prediction resolution depends on indirect reminders
+
+**Moderate resilience gap; no missed resolution demonstrated. Owner: CORAL.** Neither local CLAUDE nor boot.py names `workbook/PREDICTIONS.tsv`. The ledger currently has three OPEN predictions: CORAL-01 resolves December 16, CORAL-03 and CORAL-04 December 31. Unlike QUBE's explicit open-prediction boot check or HOMER's due-row enumeration, CORAL's local sequence does not directly enumerate these contracts.
+
+**Existing coverage verified:** PROME DOCKET rows 1047, 1049 and 1050 register all three with the correct ledger pointer. STATUS names CORAL-01 in its December 16 next-actions line. The predictions are not lost, overdue or absent from coordination. The gap is a missing direct owner read, not a missing fleet prediction system.
+
+**Bounded remedy/closure:** add a short read/enumeration of OPEN prediction rows and their resolution dates to CORAL's existing boot work-discovery step. Grade when due at the named source, preserving original terms. A complete pass must identify all three open contracts without depending on remembering the latest SCRATCH or receiving a PROME launch. Reuse the existing ledger; no second prediction register or new forecast quota.
+
+### PC-04 — a fresh file can conceal old coverage
+
+**Moderate freshness-signalling gap. Owner: CORAL.** The boot card's `file_age()` recognizes only `Last real data refresh: YYYY-MM-DD`; otherwise it falls back to Git commit time. That fallback is disclosed as `[git]` and is permitted as a document-age fallback. It does not establish underlying data freshness.
+
+**Independent check:** calling the original `file_age(COVERAGE.md)` returned approximately 23 minutes `[git]`, comfortably within the 168-hour limit; `_vintage_epoch()` returned None. Yet COVERAGE's header says last fully refreshed October 29, several “Live read” cells still carry September housing releases, and the sargassum leg explicitly remains July vintage. The current STATUS already carries the later October financing result. Recent fiscal-cell edits therefore make the document look fresh without renewing the other channels. Some slow series may legitimately have old observation dates; age alone does not prove a newer release exists or that a thesis is wrong.
+
+**Bounded remedy/closure:** label this output document-change age, not coverage assurance. On a whole-Florida sweep, use the existing pillar map to distinguish each pillar's last actual review, source vintage and known unresolved gap, or remove duplicated live figures in favor of current owner pointers. A fiscal-cell edit must not imply all pillars were refreshed. No requirement to fetch all ten pillars every day, and no new freshness service. Recheck the current older housing cells against the existing current ledger before claiming the map is current.
+
+### Lower-priority residue and stopping point
+
+The charter's step 14 still says the next falsify grade is November 15, while THESIS/CALENDAR correctly carry February 16. Point the procedural instruction to the canonical current date at the next owner cleanup; do not rerun a completed grade. The broad “Do NOT process inbox on normal spawns” line should distinguish legacy mail from the explicitly required WALTER intake. December 8 work shows WALTER intake occurred; no current missed-mail finding. SCRATCH acknowledges the remaining read-cap rotation instead of claiming it complete; no separate repair project proposed here.
+
+**Recommended next step:** one bounded CORAL maintenance pass covering PC-02/03/04, using its existing boot/calendar/ledger surfaces. The priority is reliable work enumeration and truthful freshness, not more research instructions. This review does not authorize owner implementation or change its cadence. Earlier PC-01 remains separate. Stop at these demonstrated mechanisms; no broad Florida source audit or claim that CORAL's forecasts are worse than its peers.
+
+**CORAL follow-up delivery checks:** 10 intended inputs existed/readable. Weekday passed on PROME DOCKET/GATES/WILL_QUEUE, CATO CONTINUITY and this report; read-cap passed on CATO AGENTS/CHARTER/CONTINUITY and root CLAUDE/USER/AGENTS. Exact-path whitespace clean. Original calendar and file-age functions executed read-only, with results above. Orphan advisory identified CREED/KREW/LIQUID/RED work and RED inbox moves, preserved. No CATO-authored outside paths, owner metrics, STATUS, ledgers or auto-memory changed; conditional consumer/ledger/memory checks do not apply. Only this report and continuity delivered; publication receipt in chat.

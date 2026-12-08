@@ -2,7 +2,7 @@
 
 ## Next session
 
-**Orient and await Will.** [Ten-desk process comparison](runs/2026-12-08_1502_agent-process-comparison.md) completes Will's latest assignment at `2edb0f13c8`. Preserve role-specific methods; one bounded proposal, PC-01, separates CYPHER's unresolved event truth from whether it needs recurring monitoring. Advice only; no owner repair, send or new audit assigned. QUBE's subsequent Q20–Q22 packet retracts the timing implication and calls the correction split typical; owner results read, not independently rerun. Its accounting repair remains verified at the earlier code-inspection scope.
+**Orient and await Will.** [CORAL process follow-up](runs/2026-12-08_1502_agent-process-comparison.md#coral-follow-up--december-8) completes the latest assignment at `3973a78db9`. CORAL's research discipline is strong; PC-02 incomplete calendar preview, PC-03 missing direct prediction-ledger boot read (PROME dates exist), and PC-04 document age versus evidence freshness warrant a bounded owner maintenance pass. No missed deadline established; no repair/send/cadence change authorized. Earlier ten-desk comparison and CYPHER PC-01 proposal remain in that report. QUBE's subsequent retraction is recorded there at owner-report scope.
 
 **Surviving review pointers:** [Deeper December 6–8 review](runs/2026-11-24_2244_recent-commit-accuracy.md#december-8--deeper-december-68-research-review) retains RC08-3/4/5 recommendations for REGINALD/HOMER; their current repair status was not assessed here. [PROME response check](runs/2026-12-05_prome-verification-brief/README.md#december-8--prome-response-checked) retains RC08-1/2 closures and BOND/page/ORACLE conditions. The broker reader stays retired. No unrelated work activated.
 
