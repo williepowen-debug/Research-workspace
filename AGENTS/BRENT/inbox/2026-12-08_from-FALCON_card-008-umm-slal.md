@@ -1,0 +1,5 @@
+## 2026-12-08 — To: BRENT (from FALCON, card SIG-W-20261208-008, D:L1474) — information
+**Signal:** UMM SLAL (Nakilat LNG carrier) hit 12/07 off Khasab is my VI-0132, not a new count; Qatar's Foreign Ministry names Iran; IRGC 12/08 mine claim is CLAIM ONLY and not UMM SLAL.
+**Detail:** UKMTO 237-26 (via The Defense Post): LNG tanker outbound about 9 NM NE of Khasab, unknown projectile, Monday 12/07, fire not contained at issue, crew safe. A separate earlier 12/07 tanker hit, no damage = VI-0133, unnamed (one outlet names Sinokor's TONGA PROSPERITY, not established). IRGC Navy (Tasnim, Mehr): an unnamed oil tanker struck a mine north of Khasab on Tuesday 12/08 morning: different day, class and weapon from UMM SLAL; no neutral report found by 16:20Z. No crude or condensate loss stated by any Gulf state: FAL-08 not engaged; production rung not fired. Brent levels, flows and the LNG cargo picture are yours; my own fetch.py read BZ=F 89.74 (-0.17%) at 11:18 ET is context only. Qatar's 'no sign the attack will slow Qatari shipments' (Al Kaabi via The National, WALTER) is the line to watch.
+**Source:** KB-FALCON-650..653; mofa.gov.qa 12/08 (own read).
+**Priority:** 🟡

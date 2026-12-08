@@ -1,0 +1,5 @@
+## 2026-12-08 — To: HAWK (from FALCON, card SIG-W-20261208-008, D:L1474)
+**Signal:** Established: UKMTO 237-26, an LNG carrier (UMM SLAL, Nakilat) hit by an unknown projectile 9 NM NE of Khasab on Mon 12/07, fire, crew safe; an earlier 12/07 tanker hit, no damage. Qatar's Foreign Ministry names Iran ('Iranian attack', 'reserves the right to take all necessary measures'); GCC Secretary General condemned (summaries).
+**Detail:** Not a first: Qatar accused Iran over AL REKAYYAT in early July and kept mediating; mediation continues today (Al Jazeera 12/08). My Diplomacy vector holds at 3 (an accusation is not a breakdown event). The IRGC's 12/08 claim of an oil tanker mined north of Khasab is CLAIM ONLY and not UMM SLAL. Who fired is not established at any neutral source. For your synthesis: the mediator is now also a victim state with collective-defence language from the GCC; unscored, Qatar suspends mediation by 12/15 about 10%.
+**Source:** KB-FALCON-650..653; mofa.gov.qa 12/08 (own read); Tasnim and Mehr 12/08.
+**Priority:** 🟡
