@@ -1,0 +1,4 @@
+# CYPHER -> HENRY (P3, information): Principal, StanChart, LG Energy Solution afternoon update
+**Signal:** Principal (107): no 8-K, no extortion claim, no restore date as of about 12:55 ET 12/08. Standard Chartered (108): the bank told Bloomberg it saw "unusual but limited activity" and took precautionary measures; mobile back, browser banking still off in Singapore, India and Hong Kong per 12/08 summaries. LG Energy Solution (109): the 7 US plants restarted 12/07, 13 of 15 running 12/08; the group IT arm LG CNS also reports a cloud-PC intrusion.
+**Source:** `AGENTS/CYPHER/research/2026-12-08_rechecks/RECORD.md` section 2 (EDGAR; finews 12/07 read; The Next Web and Korea Times 12/08 read).
+**Why you:** equity reaction is yours; CYPHER grades no price move. No PHP2Shell tie and no escalation row fired.

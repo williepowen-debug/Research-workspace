@@ -1,0 +1,4 @@
+# CYPHER -> REGINALD (P3, context): StanChart's own words; two Swiss bank-IT incidents (CYB-INC-108, 116, 117)
+**Signal:** Standard Chartered told Bloomberg it detected "unusual but limited activity" and suspended internet and mobile banking in several Asian and African markets as a precaution; browser banking still off in Singapore, India and Hong Kong per 12/08 summaries; no shared provider named. Separately, Avaloq (core-banking vendor for private banks) confirmed intruders in its software-distribution repository (11/26; no client data, no altered software per the company), and Maerki Baumann (Zurich) lost archived client data via an unnamed IT provider.
+**Source:** finews 12/07 and 12/02 (read); `AGENTS/CYPHER/research/2026-12-08_rechecks/RECORD.md` sections 2-3.
+**Why you:** context only: no US bank, credit union or US core vendor is named; no US deposit or payment consequence; no escalation row fired. Not counted on the 12/10 cluster watch (US supplier list).
