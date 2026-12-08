@@ -2076,6 +2076,51 @@
         "2026-12-08"
       ],
       "closed": "2026-12-08T14:20:36Z"
+    },
+    "gpu:bc963585cd8a": {
+      "title": "\"Israel’s edge is shifting, and it’s shifting in our favor\" - CTech",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; Israel tech-policy piece, no GPU finance term in title",
+      "days": [
+        "2026-12-08"
+      ],
+      "closed": "2026-12-08T16:13:51Z"
+    },
+    "gpu:a19222b3dec2": {
+      "title": "CoreWeave’s $1.9 Billion Disclosure Raises a Red Flag for AI Lenders - Disruption Banking",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; CoreWeave 1.9B subject on SIG-W-20261205-004; listed as repeat on SIG-W-20261208-009 row 10",
+      "days": [
+        "2026-12-08"
+      ],
+      "closed": "2026-12-08T16:13:51Z"
+    },
+    "gpu:97e1cf902802": {
+      "title": "CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027 - Yahoo Finance",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; CoreWeave financing, 12/7 story; repeat line on SIG-W-20261208-009 row 10",
+      "days": [
+        "2026-12-08"
+      ],
+      "closed": "2026-12-08T16:13:51Z"
+    },
+    "gpu:689ed4296b95": {
+      "title": "CoreWeave (CRWV) Moves up Deadline for $4.3B Loan Sale as Strong Demand Draws $8B+ in Orders - TipRanks",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; 12/3 story, 4.3B loan sale on SIG-W-20261207-018 and earlier",
+      "days": [
+        "2026-12-08"
+      ],
+      "closed": "2026-12-08T16:13:52Z"
+    },
+    "gpu:31293d090d45": {
+      "title": "CRWV climbs around 9.5% after landing Qureight as a new client and showcasing growth at conferences - Traders Union",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; 12/2 client-win price story, no financing term",
+      "days": [
+        "2026-12-08"
+      ],
+      "closed": "2026-12-08T16:13:52Z"
     }
   }
 }

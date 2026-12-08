@@ -2649,3 +2649,5 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-08T14:46:35Z	SIG-W-20261208-005	PROME relay	Routing fix: 015 (Hegseth draft, Ukraine support halt in a shutdown after 12/11) to OSPREY; WALTER's miss, found by HAWK	PRIORITY	OSPREY	HAWK,YURI	0.7
 2026-12-08T15:16:58Z	SIG-W-20261208-006	X bookmark	Riyadh-bound flights held ~14:09Z 12/8; OSINT says drones from Yemen; TASS source: brief suspension lifted; cause and any damage unknown	PRIORITY	FALCON	BRENT,HAWK	0.5
 2026-12-08T15:16:58Z	SIG-W-20261208-007	X bookmark	Small items 12/8 bookmarks: debt limit binds Feb, TGA ~$1T to banks (claim); Nvidia Puri repeat	ROUTINE		LIQUID,BOND,VULCAN	0.5
+2026-12-08T16:13:28Z	SIG-W-20261208-008	Research-Intake + verify	Umm Slal (Qatar LNG) hit N of Khasab late 12/7; Qatar MFA accuses Iran, reserves right to act; IRGC mine claim 12/8 claim-only; Brent flat 89.49	PRIORITY	FALCON	BRENT,HANS,HAWK	0.75
+2026-12-08T16:13:28Z	SIG-W-20261208-009	Research-Intake	Small items intake 12/8 midday + DEWEY L517 + flood re-read	ROUTINE		OSPREY,HANS,BROCK,VULCAN,BRENT,CYPHER,WAL,CREED,CORAL,AEOLUS	0.5

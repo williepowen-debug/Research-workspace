@@ -1,0 +1,53 @@
+RESEARCH-INTAKE scan — 2026-12-08 16:09Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-08T15:38:45Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 139 (trailing median 72 over 10 batches)
+  OK   data/2026-12-08/news.json: 3 of 170 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-08/news.json was rewritten by the collector after --mark (fingerprint b78f0b1ca8b7 -> deb27899c906): re-scanning it whole; read its ordinary headlines too
+
+[news batches scanned — 1: 2026-12-08..2026-12-08]  (catch-up from last_marked_batch data/2026-12-08/news.json)
+
+[NEW breaches to ROUTE — 4]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [3 NEW_ALERT]
+      3 NEW_ALERT item(s) — read data/2026-12-08/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [8 NEW_WATCH]
+      8 NEW_WATCH item(s) — read data/2026-12-08/news.json
+  ROUTINE   INFO   -> CRUISE  [DEVELOPMENT [known entity Royal Caribbean + escalation qualifier]]
+      Royal Caribbean Guests Rejoice Over Return To Suspended Destination After More Than A Decade - TheTravel
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 14 days before collection]]
+      Nvidia's longtime CFO and now former interim CEO Colette Kress was left in the dark about Jensen Huang's return: Report - Yahoo Finance
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 5 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:bc963585cd8a  1 row(s), 2026-12-08..2026-12-08
+      "Israel’s edge is shifting, and it’s shifting in our favor" - CTech
+      https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5haFFKV2NrZFFEWWtFTExGNTVTZXhiRy1BYXhWQ05vU0NpZGpCS3Q0a2JPU1VMRHNicVp0RHB6Z0N1ZU01LTVITmdHMXhFMm8wQTE2LU1oOG5xaXBfLXc3WGR0bjl2Q00?oc=5
+  gpu:a19222b3dec2  1 row(s), 2026-12-08..2026-12-08
+      CoreWeave’s $1.9 Billion Disclosure Raises a Red Flag for AI Lenders - Disruption Banking
+      https://news.google.com/rss/articles/CBMie0FVX3lxTE11dng3aElZSFVnUF9Qb1phNzZOTEpJaGhZbURVTWJFWHpwT0xKaEdIM1g0WWlUZzJTTl9Xa1NhQ0dEVzNTbGhnMWQ2UV9kbEljd1hTZXpMNVI0WW9Ta2t2UG9DMC1oRzg0X08ydHRfVFhPY3QtazBLVnFVOA?oc=5
+  gpu:97e1cf902802  1 row(s), 2026-12-08..2026-12-08
+      CoreWeave Advances Financing Strategy to Fund Existing Backlog Through 2027 - Yahoo Finance
+      https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHhTcXdrTk04ZXZlbTRud052Q3BNVHhrdnNGNEYzdWNtVE52VWxfNDV0VG5RVFdfdkNweWJaeXhOYVpmTXhiV2trdGc1RlhNNnVpYjZHamJLQ3JWZ2o4TW92SkV2a1lwOVF2UC1aT3lRaExOT01Ka2REZVJCcURvTGplRTE4cFUwQ2IzVU80OVFSUUJLUDBqOVR2TnAwSlg2UTRMUlFKYWZsZw?oc=5
+  gpu:689ed4296b95  1 row(s), 2026-12-08..2026-12-08
+      CoreWeave (CRWV) Moves up Deadline for $4.3B Loan Sale as Strong Demand Draws $8B+ in Orders - TipRanks
+      https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1o3VDJPZEx6SHI4SktNdTRfaDlzUm82MFhNa0xtUHJaa1k4eUpPVmhEc3YyLXdhU1IxMlBZVm1tQTJtT3R4TUlQbU9HQzJ2enB0dnVKUDQ3V2NEYjJiS01VSkZ2SGhhTS1CUi1xeEFOM3d2cmRfZXZKS25GS09fcHRMUlBBRkpGT18tSnA5V0pjNkktcDdhbEk1RXU5ZzFUUEx4WGFMaEI5Sm9sOHI3OHRXOGsxZGxv?oc=5
+  gpu:31293d090d45  1 row(s), 2026-12-08..2026-12-08
+      CRWV climbs around 9.5% after landing Qureight as a new client and showcasing growth at conferences - Traders Union
+      https://news.google.com/rss/articles/CBMikgFBVV95cUxPaVZEYjJZRkFBc0FGY2xQOTdnaUNqYWRVM0RDRmJPQTNtakkzczRlT25KdzlQTjRYbW0tejZWaDJ4LV9wWl8yM2dPZnBwaUJXcDR3WEI1T2FwV2N4RXM3SnVuU3d3cGttUm1nOGQwQ05DOHRDTWNCSGhkbGtXdDFpWHFBT2FubHYxazJRZGRmOTE4Zw?oc=5
+
+[suppressed — still-true, already seen — 4]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=355.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=355bps [red] >280 X1-trigger reading (strictly abo)
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-08/news.json  deb27899c906
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-08/news.json --receipt 6725f957d2bc

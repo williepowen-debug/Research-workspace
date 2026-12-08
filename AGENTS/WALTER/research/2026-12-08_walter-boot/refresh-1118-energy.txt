@@ -1,0 +1,8 @@
+pull 2026-12-08T16:11:12Z
+BZG27.NYM  89.49 @ 12-08 11:00 ET day hi nan lo nan | daily closes [91.63, 89.89, 89.49]
+BZ=F       89.49 @ 12-08 11:00 ET day hi nan lo nan | daily closes [91.63, 89.89, 89.49]
+CL=F       81.33 @ 12-08 11:00 ET day hi nan lo nan | daily closes [83.15, 81.59, 81.34]
+TTF=F      75.57 @ 12-07 11:50 ET day hi nan lo nan | daily closes [81.45, 80.2, 74.51]
+NG=F       3.60 @ 12-08 11:00 ET day hi nan lo nan | daily closes [3.58, 3.48, 3.6]
+^VIX       23.18 @ 12-08 10:55 ET day hi nan lo nan | daily closes [21.67, 23.26, 23.18]
+^GSPC      7213.52 @ 12-08 11:10 ET day hi nan lo nan | daily closes [7297.07, 7222.54, 7213.47]

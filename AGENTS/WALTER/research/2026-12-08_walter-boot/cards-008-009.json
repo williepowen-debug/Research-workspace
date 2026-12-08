@@ -1,0 +1,101 @@
+[
+ {
+  "id": "SIG-W-20261208-008",
+  "slug": "Qatar-accuses-Iran-of-hitting-LNG-carrier-Umm-Slal-north-of-Khasab-late-Dec-7-fire-crew-safe-reserves-right-to-act-IRGC-claims-unnamed-tanker-hit-mine-claim-only-Brent-flat-89-49",
+  "title": "Hormuz: Qatari LNG carrier Umm Slal (Nakilat) hit by an unknown projectile north of Khasab late Mon 12/7, fire, crew safe; Qatar's Foreign Ministry accuses Iran and 'reserves the right to take all necessary measures'. IRGC claims an unnamed oil tanker hit a mine there Tue 12/8 (claim only). Brent 89.49 at 11:00 ET, flat",
+  "source": "The National, 'Qatar accuses Iran of hitting LNG tanker in Gulf', 2026-12-08 (page read by WALTER Rule 9 web-fetch helper ~16:12Z; Seatrade page refused 403, not retried); WALTER web searches 16:10Z (Tasnim, Trend, Middle East Eye, Arab News, Kurdistan24 summaries); Research-Intake batch data/2026-12-08/news.json collected 15:38Z (WSJ, NewsCord, Mehr, WANA, Anadolu, Iran International, Bloomberg titles); vendor quotes 16:11Z",
+  "origin": [
+   "RESEARCH-INTAKE",
+   "WALTER Rule 9 verify"
+  ],
+  "action": [
+   "FALCON"
+  ],
+  "info": [
+   "BRENT",
+   "HANS",
+   "HAWK"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "catalyst",
+  "confidence": 0.75,
+  "confidence_language": "the Umm Slal hit and Qatar's accusation are read on one secondary page quoting UKMTO, Nakilat and the ministry; the location and GCC reaction are search summaries; the IRGC mine claim is claim-only",
+  "cluster": "IRAN_HORMUZ",
+  "domain": "GEOPOL_ENERGY",
+  "entities": [
+   "Umm Slal",
+   "Nakilat",
+   "Qatar Ministry of Foreign Affairs",
+   "QatarEnergy",
+   "Ras Laffan",
+   "IRGC Navy",
+   "Khasab",
+   "Strait of Hormuz",
+   "GCC",
+   "UKMTO",
+   "Glasgow",
+   "SIG-W-20261202-028",
+   "SIG-W-20261207-010"
+  ],
+  "anchor_unverified_as_of": "2026-12-07",
+  "dispatch_note": "Iran pre-dispatch guard run: anchor full sweep 2026-12-07T18:33Z, next ~12/14; both events postdate the sweep window (re-verify triggers 'any mine detonation' and 'any Iran-cluster dispatch'); routed first under anchor_unverified_as_of 2026-12-07 with WALTER follow-up = anchor addendum this session or at closeout. Guards: Tasnim/IRGC mine claim never fires GATE 2 on relay; July-7 and March Ras Laffan recirculation traps named. Not a FLASH: no safety-net row crossed (Brent 89.49, VIX 23.18).",
+  "route_origin": "Research-Intake + verify",
+  "route_summary": "Umm Slal (Qatar LNG) hit N of Khasab late 12/7; Qatar MFA accuses Iran, reserves right to act; IRGC mine claim 12/8 claim-only; Brent flat 89.49",
+  "event_window": "open",
+  "body": "# Qatar accuses Iran of hitting its LNG carrier Umm Slal north of Khasab; IRGC claims an unnamed tanker hit a mine there; Brent flat\n\n| # | Fact | Source | Grade |\n|---|---|---|---|\n| 1 | Qatari LNG carrier **Umm Slal** (owner Nakilat) was 'struck by an unknown projectile' while transiting; fire on board 'remained out of control' (UKMTO, late Mon 12/7); crew unharmed, vessel damaged | The National 12/8 (updated 10:45, no time zone), **page read** by a WALTER Rule 9 helper | secondary quoting UKMTO and Nakilat; UKMTO not fetched by rule |\n| 2 | Location **about 9 nm north of Khasab, outbound** through Hormuz | search summaries quoting UKMTO | not on the page read; The National gives no location |\n| 3 | **Qatar's Foreign Ministry accuses Iran**: 'a serious escalation ... reckless approach'; calls on Iran 'to immediately cease all hostile acts'; Qatar 'reserves the right to take all necessary measures to protect its security, interests and assets' under international law (paraphrase) | The National, page read | the page quotes no sentence that names Iran as the attacker; 'accused Iran' is the paper's wording |\n| 4 | GCC Secretary General condemned it; an attack on one member is an attack on all | search summary | page not read |\n| 5 | **IRGC Navy (Tue 12/8):** an oil tanker on an 'unauthorized' route north of Khasab **struck a naval mine**, exploded and caught fire; no name, crew or damage given; IRGC warns ships on unauthorized routes | Tasnim 12/8 (title and summary), The National, 7 outlets | **CLAIM ONLY**; The National does not link it to Umm Slal. Earlier IRGC Khasab mine claims (11/28; three tankers 12/4) were not confirmed by Reuters |\n| 6 | Small craft fired on a cargo ship off Yemen (UKMTO, 12/8) | Anadolu, Iran International titles only | not read |\n| 7 | 'Oil supertankers bound for Fujairah U-turn after recent attacks' (Bloomberg title, feed date 12/8) | title only | the only matching story found is from **Oct 12**; probably recirculated, **not counted as new** |\n| 8 | Market: Brent Feb-27 **89.49 at 11:00 ET** vs 89.89 on 12/7 (-0.4%); WTI 81.33; Henry Hub 3.60 | vendor quotes pulled 16:11Z | no reaction visible; TTF quote stale (12/7) |\n| 9 | Exports: 'no sign the latest attack will slow Qatari shipments'; Ras Laffan's two trains damaged in March (about 17% of export capacity) back by mid-2029 at the earliest (Al Kaabi, Doha Forum) | The National, page read | as reported |\n\n**Guards applied (IRAN_WAR_GUARDS):** the IRGC mine claim does **not** fire GATE 2 or a FALCON flip-up on relay; Umm Slal is hit, not sunk, and the weapon is 'unknown projectile', not a mine. Not to be confused with the **July 7** Qatar-blames-Iran LNG case (The National links it) or the March Ras Laffan strike. Prior LNG carrier hit: Glasgow, 12/2 (20261202-028). **Anchor:** full sweep 12/7 18:33Z predates both events; anchor_unverified_as_of: 2026-12-07; WALTER owes an anchor addendum.\n\n**Asks (FALCON):** (1) is Umm Slal a new count in your Hormuz attack ledger, and does Qatar's accusation change Qatar's mediator role; (2) is the IRGC mine claim the same incident as Umm Slal or a second vessel. **BRENT, HANS (LNG and TTF):** information. Not carded: First Brands hearing outcome (10:30 ET) not found by my search, carried.\n"
+ },
+ {
+  "id": "SIG-W-20261208-009",
+  "slug": "Small-items-intake-Dec-8-midday-PE-in-retirement-funds-final-rules-LSEG-Octus-Stifel-capex-Russia-western-ports-Germany-far-right-Woolworths-cyber-Plaza-L517-repeats-flood",
+  "title": "Small items, intake 12/8 midday: US final rules let retirement funds into private equity (FT title); LSEG buys Octus $3.5bn; Stifel sees $1.1T hyperscaler capex in 2027; Russia western-port crude exports up about 500k bpd in December; Germany's first far-right state premier; Woolworths and Australia Post cyber-attacks; Plaza Continental 12/7 hearing early read (DEWEY L517); repeats; Cocoa gauge still above its line",
+  "source": "Research-Intake data/2026-12-08/news.json collected 2026-12-08T15:38Z (170 titles, research/2026-12-08_walter-boot/titles-2.tsv); DEWEY handoff inbox/DEWEY/2026-12-08_from-DEWEY_L517-plaza-12-07-recheck.md (commit 2e51873b3e); flood_alerts.py 16:09Z",
+  "origin": [
+   "RESEARCH-INTAKE",
+   "DEWEY return via inbox/DEWEY"
+  ],
+  "action": [],
+  "info": [
+   "OSPREY",
+   "HANS",
+   "BROCK",
+   "VULCAN",
+   "BRENT",
+   "CYPHER",
+   "WAL",
+   "CREED",
+   "CORAL",
+   "AEOLUS"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "context",
+  "confidence": 0.5,
+  "confidence_language": "titles only except the DEWEY row (docket titles) and the gauge reading",
+  "cluster": "MISC",
+  "domain": "MULTI",
+  "entities": [
+   "Pentagon",
+   "LSEG",
+   "Octus",
+   "FINRA",
+   "Stifel",
+   "Stonepeak",
+   "Novorossiysk",
+   "Iskander",
+   "Woolworths",
+   "Australia Post",
+   "Albemarle",
+   "Kemerton",
+   "Plaza Continental",
+   "Nano Banc",
+   "Sunwest Bank",
+   "St. Johns River",
+   "SIG-W-20261207-015",
+   "SIG-W-20261208-004"
+  ],
+  "dispatch_note": "Small-items fold (WQ-622 A) for BM-20261208-05; 7e(h) title skim of all 170 titles. CHECKLIST 2.8b backstop for DEWEY L517: DEWEY wrote WAL and PROME stubs (both consumed); CREED added as named CRE case (10.8).",
+  "route_origin": "Research-Intake",
+  "route_summary": "Small items intake 12/8 midday + DEWEY L517 + flood re-read",
+  "event_window": "closed",
+  "body": "# Small items, Research-Intake collection of 10:38 ET 12/8 (170 titles read) and DEWEY L517\n\n| # | Item | Theme | Source and grade |\n|---|---|---|---|\n| 1 | **Pentagon shutdown plan** now also reported as pulling troops from Europe (BBC World 12:18Z title). **Repeat** of 20261207-015 and 20261208-005 (Hegseth draft, deadline after Fri 12/11) | combo:OSPREY/ukraine-support | BBC title only; HANS INFO for the Europe leg |\n| 2 | **US final rules opening retirement funds to private equity** (FT 14:01Z title). Not found by my search on the BOARD | combo:BROCK/private-credit | FT title only; not read |\n| 3 | **LSEG to buy Octus for $3.5bn** (credit data) (Financier Worldwide); FINRA's 2027 oversight report adds private credit (repeat of 004) | combo:BROCK/private-credit | titles only |\n| 4 | **Stifel: hyperscaler capex $1.1T in 2027**; Stonepeak CEO 'not at peak AI capex' (continues 004's peak-capex row) | combo:VULCAN/ai-capex | titles only |\n| 5 | **Russia:** seaborne crude from western ports set to rise about 500,000 bpd in December (Business Upturn); Novorossiysk loadings down on storms (Quantum); Russia pulls Iskander launchers out of Crimea after Ukraine hits 13 (Kyiv Post). Not found by my search | combo:OSPREY/russia-energy | titles only; BRENT INFO |\n| 6 | **Germany:** far right takes a state premiership for the first time since WWII (FT, BBC) | combo:HANS/europe-politics | titles only |\n| 7 | **Cyber:** Woolworths and Australia Post hit by suspected cyber-attacks (BBC 11:35Z) | combo:CYPHER/cyber | title only |\n| 8 | **Albemarle drops the Kemerton (Australia) lithium refinery restart**, 275 jobs (ChemAnalyst, Mining.com) | combo:none | titles only; lithium has no clear owner |\n| 9 | **Plaza Continental (DEWEY D:L517, 12/8 09:21 ET):** one 12/7 minute entry 'Hearing Rescheduled/Continued (Other)', probably the status conference; no cash-collateral result, no Nano-lien fact; DEWEY re-checks by Thu 12/10. Do not relay as 'the Plaza hearing was continued' or 'Sunwest owns the Nano lien'. WAL and PROME copies already consumed | combo:WAL/nano-banc | DEWEY report AGENTS/DEWEY/output/2026-12-08_plaza-continental-12-07-hearing-recheck.md (docket titles only); CREED INFO as named CRE case |\n| 10 | **Repeats:** Aramco Asia OSP lowest since 2003 (20261207-003); China crude imports nine-month high (20261207-018); Samsung Q4 DRAM about +20% (004); Nvidia 'non-public' China terms (004); chips smuggled via Europe (004); BoJ December hike calls (004); NCLH deposit and cancellation rules (20261207-002); United Fidelity Bank failure items (12/1 to 12/7, many cards); CoreWeave financing and $4.3B loan sale items (20261207-018 and earlier); ERCOT (004); Florida property-tax cut (004); Kress, 11/24 story (stale) | combo:none | titles only |\n| 11 | **Flood:** St. Johns River near Cocoa 17.35 ft at 15:15Z, still above the 17.2 ft homes line (unchanged since boot); Sanford 8.94, Astor 4.11, under their lines | combo:CORAL/florida-flood | flood_alerts.py 16:09Z; AEOLUS INFO |\n\nThe Gulf shipping items from this batch are card 20261208-008. Nothing here crosses a registered line. Batch BM-20261208-05.\n"
+ }
+]
