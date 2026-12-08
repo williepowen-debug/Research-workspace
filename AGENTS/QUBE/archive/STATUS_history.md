@@ -90,3 +90,86 @@ QUB-01 resolves 2027-01-15. Before that, re-read the view after the 12/03–12/0
 - **CHECKS:** prices live (QQQ 654.41 settled 12/04); read cap rc 0 (rotation due: STATUS at 120 lines, QUESTIONS 30.0 KB); session-end checks in the closeout packet.
 - **DELIVERY:** PROME: review reply, Q17/Q18 results, stack built, independent read (four packets), closeout packet. TERRY: nothing new (its 19:22 ET NO CARD on the range view filed; no INFORMATIVE result).
 - **OPEN:** RELATIONSHIPS rows for 12/04 (^VXN); first live stack reading 12/07 with the 23x5 bar check; QQQ.csv volume refresh; Nvidia 10-Q by 12/09, FOMC 12/09, CPI 12/10; 4A grades 12/11 and 12/22; QUB-01 resolves 2027-01-15.
+
+
+---
+
+## Rotated 2026-12-07 19:3x EST from STATUS.md (closeout; verbatim)
+
+### Header
+
+**Last Updated: 2026-12-06 18:32 EST (Sunday boot in Will's window; markets closed, last settled close 654.41 on Fri 12/04). No new settled bar since Saturday's routine (as-of 12/04), so the routine, options snapshot and stack were not re-run (the options gap is logged). Correction COR-20261205-08 receipted NO-OP; OBS-QUB-081 (Sunday futures open). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.**
+
+### Current judgment (12/04 and 12/03 text)
+
+## Current judgment
+
+**12/04 (Nvidia day):** QQQ closed 654.41 (−2.64%) [settled] on Nvidia's missed 10-Q (NVDA −8%, SMH −5.8%) while RSP was about flat: P4's branch, chips break and QQQ falls with the broad tape firm (OBS-QUB-051). Nvidia filed its NT 10-Q at 16:45 ET (board investigation of its CEO, control weaknesses; 10-Q by 12/09, VULCAN KB-VULCAN-535). **Range 640–700 kept; the near-term upward tilt is dropped until the 10-Q lands; QUB-01 65% unchanged.** Positioning run 4: NEGATIVE both horizons, flip 667–668, put wall band 650–660, call wall 680. `INSTRUMENT_VIEW.md` revised 16:59 ET; TERRY told. The text below is the 12/03 judgment.
+
+**QQQ is in a rebound inside a range, not yet a repair.** 672.16 [12/03 regular-session close, Yahoo daily bar, settled] is +10.47% off the 608.45 low close of 11/20 (8 sessions) and −11.52% under the 759.66 high close of 10/06. It sits above its 20-day average (659.40) and under its 200-day (684.97) and 50-day (700.03) [12/03, tracked]. **Pace (Will's question 16:24 ET, OBS-QUB-049, SEEN, after the fact):** 15 ^NDX rebounds this sharp since 1990 (ex 1999–2003): next month median +0.8% (drift +1.7%), 4 of 15 added another 5%, median dip −3.7%; next 3 months median +13.1% (drift +4.9%), range −21.9% to +31.8%.
+
+- **What QUBE expects (to 2027-01-15):** a range, roughly 640 to 700, mildly tilted up. Registered: **QUB-01, a 1/15 close at or above 650.00, 65%.**
+- **Why:** history favours drift up from 10–15% under a high (^NDX ex-1999–2003, n=722 overlapping days: 3-month median +8.4%, 83% up). The V-rebound cohort adds nothing to that (corrected 2026-12-02: 15 of 18 up, 83%, once the script's silent exclusion of 2026 episodes is undone), and its recent members are the ones that failed: 2022-02 −10.6%, 2022-03 −21.9%, and this instrument's own August 2026 V −5.9% at 3 months.
+- **Patterns program, 12/03 (synthesis `collection/studies/2026-12-03_SYNTHESIS_patterns-program.md`):** 15 pre-defined tests, 4 passed their bar, 1 survives scrutiny (payroll days, 3B). Nothing QUBE could condition on changed outcomes beyond drift at today's depth. History gives QUB-01's line 83% (Q8); a random walk gives 56–61% (46% vs 26% volatility). QUBE's unscored outlook today is about 70%; the registered 65% stands. Testing stops; new questions only on Will's word.
+- **The meaningful alternative (Will's):** the rally cannot keep up. QUBE gives a 1/15 close under 650 35%. It gets likelier if the 10-year pushes past 5.10 (5.07 on 12/02) or chips keep lagging (SMH −2.51% on 12/02 while equal weight rose).
+- **What would change QUBE's mind:** closes over the 200-day with chips leading and the 10-year under 5% (repair); a close under 640 with rates or credit breaking before the 12/09 FOMC (range wrong to the downside).
+- **Not known:** whether the Nvidia China-diversion story becomes an enacted control (VULCAN's); whether QQQ options are cheap with realized vol at 48.3% (20-day, 91st percentile of 2y) and ^VXN at 27.26 [12/01] (VIOLET's, not asked); current dealer positioning (HENRY's map is 2026-11-19, 13 days old). One vendor.
+
+
+### Chart and relationships (12/03 grade)
+
+## Chart and relationships (SET 1, 2026-12-02; charts `collection/charts/2026-12-02/`, ledger `workbook/CHART_MARKS.tsv`, readings `workbook/RELATIONSHIPS.tsv`)
+
+**12/03, first grade (routine.py's marking test on the settled QQQ bar; RELATIONSHIPS rows wait for ^VXN, which Yahoo had not posted at 16:56 ET):** all 13 NOT MET or NOT FILLED, so no outcome row is owed. Closest: CM-QUB-004's top 670.01, 0.3% under the 672.16 close (approached from below; a close over 676.71 would be TESTED-BROKE without a MET first); the 20-day 659.40 and the 200-day 684.97 both 1.9% away. A float bug read CM-QUB-004's edge close (670.010009) as above the zone and flipped its approach side; fixed (prices compared at the cent) with a self-test check, 9 of 9 PASS.
+
+
+### Options positioning (runs 1-4)
+
+## Options positioning (QUBE's own read, first run 2026-12-02 22:39 ET; `collection/positioning/2026-12-02/`)
+
+**Run 4, 12/04 16:58 ET on the 654.41 close (`collection/positioning/2026-12-04_close/`), new OI vintage (12/03):** NEGATIVE at both horizons, flip band 667–668, spot 12–14 points under; call wall 680, put wall band 650–660. **Run 3, 12/03 16:56 ET on the 672.16 close (`collection/positioning/2026-12-03_close/`), same OI vintage as run 2:** flip band 663–666, POSITIVE at both horizons, spot 7–9 points above; walls WITHHELD (calls 670 vs 680, puts 665 vs 660). The move is spot, not new contracts. Run 1 below.
+
+*Moved verbatim to `archive/STATUS_history.md` 2026-12-04 17:00 EST (read-cap rotation): the 12/02 chart paragraph, run 1's vendor-chain paragraph, the inherited-findings and TERRY-boundary paragraphs (the boundary is in the charter).*
+
+
+### The stack (12/04)
+
+## The stack (Q19; rules committed 9fbc24319e before the first reading; one row per family per session in `workbook/RELATIONSHIPS.tsv`)
+
+Fires at 3 of 4 voting families the same way; a fire registers a 21-session call with the history baseline beside it. Price counts once. Latest: **2026-12-04 close, 2 of 4 DOWN, no fire** (`collection/stack/2026-12-04_corrected/`, after an independent code read; REL-QUB-036).
+
+| Family | Lean | Reading (12/04 unless dated) |
+|---|---|---|
+| Price (trend, leadership, flows; counts once) | DOWN | close 654.41 under 200-day 685.23, 50-day 698.3 falling (trend DOWN); SMH/QQQ -10.0% vs its 50-day, 20-session -2.7% (DOWN); down-day/up-day volume 1.123 (NEUTRAL) |
+| Positioning and volatility | NEUTRAL | net gamma NEGATIVE (12/04 close run); VIX3M/VIX 1.04 (22.54/21.67, not inverted) |
+| Credit | NEUTRAL | HY OAS 348 bp [2026-12-03], -4 over 10 observations; BOND 12/03 and LIQUID 12/04 read credit as recovering, no fresh warning; 10-year 5.08 [2026-12-03] context |
+| Events and fundamentals (judgment) | DOWN | VULCAN 12/04 (KB-VULCAN-535): Nvidia late filing, adverse |
+| History (baseline, no vote) | — | ^NDX 10-15% under the high: 21 sessions later lower 34% / higher 66%, median +2.5% (n 844 overlapping days, 1987 on, ex 1999–2003) |
+
+
+### Next trigger (written 12/05)
+
+## Next trigger
+
+**Next session (written 2026-12-05 19:52 EST):** the 12/04 RELATIONSHIPS rows are DONE (REL-QUB-037..044; ^VXN 30.33). Then:
+- **Every session from 12/07 (Q19 stack):** charter § THE PROGRAM, combination-watch line (added 12/04 under `PROME/COMBINATION_WATCH.md` step 3). Independent read of build_stack.py and the Q17/Q18 scripts DONE 12/04 (OBS-QUB-078): three stack fixes, verdicts unchanged.
+- **Mon 12/07:** first session with 23x5 trading. Check that the daily bar is the 16:00 regular-session close (3D) and re-run `collection/intraday/` section 4. QQQ sits under the dealer flip (667–668, run 4, NEGATIVE). Expect wider ranges either way (OBS-QUB-055).
+- **Nvidia 10-Q, promised by Wed 12/09, also FOMC day; CPI Thu 12/10.** Re-read `INSTRUMENT_VIEW.md` after the 10-Q. The near-term tilt was dropped on 12/04 until it lands.
+- **Fri 12/11:** Nasdaq-100 reconstitution announcement; 4A grades 12/11 and 12/22 (PROME DOCKET). WALTER's small item 12/04: Anthropic reported on track to join 12/21 (not confirmed by Nasdaq).
+- The week-of-11/30 patterns (OBS-QUB-058..061) are one week each: re-count them at the next weekly look.
+- Still open: the QQEW/QQQE disagreement (OBS-QUB-037) before P4's breadth leg is used again; Q2 (blocked on point-in-time membership). Q7 ANSWERED 12/04 evening (OBS-QUB-063): in the nine KRE/QQQ joint declines QQQ either barely moved (5) or fell 10%+ (4), median −1.62% vs KRE −9.02% over 10 sessions; descriptive, H4 is HENRY's. TERRY has two 12/04 packets (the chart capture, the view change): read its answer.
+- **Whiteboard for Will** (scratch; the record is here and in the logs): https://claude.ai/artifact/XJbBfxUmFe6UA46T9vET9n. Evening chart work, all SEEN: lower highs 759.66 → 672.16; higher low 633.93 on closes (intraday a double bottom 606.23/607.74, OBS-QUB-073); wall $681–690 and floor $601–608, about three independent inputs each; the hourly breakout slipped back under its 657.53 neckline; a close-exit of 633.93–690.38 by 12/18 is what volatility predicts (0.78 at 2.0% daily sd), so no call. Detail verbatim in `archive/STATUS_history.md` (moved 23:10 EST).
+- **Routine data fix to look at:** `collection/prices/QQQ.csv` keeps first-print volumes (12/02–12/04 low by 0.5–2.2M; NDX.csv volumes from 12/02 partial); the stack's flows ratio uses them (OBS-QUB-078). PROME's open idea: a historical back-run of the stack's three mechanical families (not started).
+
+QUB-01 resolves 2027-01-15. Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027-01-04. Older carry moved verbatim to `archive/STATUS_history.md`.
+
+
+### BOTTOM LINE 12/06
+
+## BOTTOM LINE — 2026-12-06 18:32 EST (boot session, Sunday)
+
+- **WORK:** boot; inbox and WALTER folder empty; `collection/from-will/` has nothing new (19 images, all filed 12/02). OBS-QUB-081: Sunday 18:21 ET futures after the Gulf weekend, NQ +0.44% and ES +0.19% vs the 12/04 vendor bar, crude -0.13% (intraday, 10-minute delayed, first 20 minutes). Routine, options snapshot and stack NOT run: no session has closed since Saturday's as-of-12/04 run (options gap logged in `collection/options/README.md`). No question advanced: testing stopped (new questions on Will's word), Q2 blocked.
+- **CHECKS:** price live from fetch.py: QQQ 654.41 [Fri 12/04 settled close; Sunday, no newer bar]. Corrections rc 1 then 0 (COR-20261205-08, a Florida insurer's board date, receipted NO-OP); ledger staleness rc 0; read cap rc 0 (STATUS 70% of budget). QUB-01 not due (2027-01-15).
+- **DELIVERY:** none owed this boot (no view change; TERRY nothing new). PROME packet at closeout.
+- **OPEN:** Mon 12/07: first 23x5 bar check, OCC 12/04 OI before the open, first live stack reading; QQQ.csv volume refresh; Nvidia 10-Q by 12/09, FOMC 12/09, CPI 12/10; 4A grades 12/11 and 12/22; QUB-01 resolves 2027-01-15.
+
