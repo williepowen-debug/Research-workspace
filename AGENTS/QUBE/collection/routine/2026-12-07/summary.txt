@@ -1,0 +1,30 @@
+routine run 2026-12-08T16:21:08 ET box; as-of 2026-12-07
+
+MARKINGS (13 OPEN in workbook/CHART_MARKS.tsv; test = header line 3; tested against closes after each Date_Drawn, to 2026-12-07):
+  CM-QUB-001 high    NOT MET: 3 sessions tested; last close 644.16, 15.2% from 759.66, approached from below
+  CM-QUB-002 low     NOT MET: 3 sessions tested; last close 644.16, 5.9% from 608.45, approached from above
+  CM-QUB-003 zone    NOT MET: 3 sessions tested; last close 644.16, 8.8% from 706.52, approached from below
+  CM-QUB-004 zone    NOT MET: 3 sessions tested; last close 644.16, 3.9% from 670.01, approached from below
+  CM-QUB-005 zone    NOT MET: 3 sessions tested; last close 644.16, 2.6% from 627.61, approached from above
+  CM-QUB-006 zone    NOT MET: 3 sessions tested; last close 644.16, 7.3% from 600.41, approached from above
+  CM-QUB-007 gap     NOT FILLED: 3 sessions tested; highest high 675.47, lowest low 641.28 vs gap 698.63-711.62
+  CM-QUB-008 gap     NOT FILLED: 3 sessions tested; highest high 675.47, lowest low 641.28 vs gap 718.07-720.3
+  CM-QUB-009 gap     NOT FILLED: 3 sessions tested; highest high 675.47, lowest low 641.28 vs gap 634.89-636.72
+  CM-QUB-010 gap     NOT FILLED: 3 sessions tested; highest high 675.47, lowest low 641.28 vs gap 651.34-653.39
+  CM-QUB-012 average NOT MET: 3 sessions tested; last close 644.16, 7.5% from 696.29, approached from below
+  CM-QUB-013 average NOT MET: 3 sessions tested; last close 644.16, 6.0% from 685.40, approached from below
+  CM-QUB-017 gap     NOT MET: 0 sessions after 2026-12-07 to test
+  => 0 of 13 OPEN markings MET, HELD, BROKE or FILLED: 13 markings tested against 3 close(s) after 2026-12-02.
+
+RELATIONSHIPS:
+  QQQ/SPY 20-session +0.11% (43rd pctile) as of 2026-12-07
+  QQQ/SPY 63-session -4.76% (6th pctile) as of 2026-12-07
+  QQEW/QQQ 20-session +2.03% (91st pctile) as of 2026-12-07
+  QQEW/QQQ 63-session +0.02% (65th pctile) as of 2026-12-07
+  SMH/QQQ 20-session -7.07% (3rd pctile) as of 2026-12-07
+  SMH/QQQ 63-session -17.72% (1st pctile) as of 2026-12-07
+  rate beta +0.111%/bp (corr +0.33) as of 2026-12-07; 10Y 5.01 on 2026-12-07
+  participation rows SKIPPED: --refresh-members not given; the newest saved member closes are a dated snapshot (last row 2026-12-02) that does not reach 2026-12-07. Pass --refresh-members to pull 101 members sequentially.
+  VXN 32.44 (2026-12-07); FRED VXNCLS 32.44 (2026-12-07)
+
+CHARTS: qqq_daily_1y.png, qqq_weekly_5y.png in AGENTS/QUBE/collection/routine/2026-12-07
