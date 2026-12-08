@@ -58,7 +58,7 @@ Marked CONDITIONAL on HOMER's docket: row 11 Census starts (~12/17), row 12 new-
 
 ## Inbox, Arbor, stops
 
-- **Inbox census:** before **6** (top-level 1 · WALTER/ 5), after **0 · 0**. Every item logged in `board_log.tsv` and filed after integration.
+- **Inbox census:** before **6** (top-level 1 · WALTER/ 5), after **0 · 0**. Every item logged in `board_log.tsv` and filed after integration. A seventh item arrived mid-session (WALTER SIG-W-20261208-014, committed ff9a8d708e, seen at 12:08 ET). It was drained the same way: the CRE sentiment survey went to KB-HOMER-044, and Amendment 3 is CORAL's. The final census is again **0 · 0**.
 - **Arbor:** no Arbor packet is unread. The only Arbor item outstanding was WALTER card SIG-W-20261206-002 (director Lazar resigns 12/31, no disagreement), read and logged today. The 12/03 DEWEY, CREED and PROME Arbor packets were filed in earlier sessions.
 - **STOP:** **investing.com answered HTTP 403 (3 bytes) to the browser-style client name, 12/08 12:00:38 ET**, on the Toll transcript page WALTER had read earlier. A stop for good under WQ-847 B; not retried. New for the fleet list.
 - **One-try rule (DOCKET line 1465):** HOMER tried none of the five; MBA was not needed today.
@@ -68,7 +68,7 @@ Marked CONDITIONAL on HOMER's docket: row 11 Census starts (~12/17), row 12 new-
 ## COMPLETION — HOMER — 2026-12-08
 STATUS: ✅ DONE
 CHANGED: AGENTS/HOMER/{workbook/BUILDER.tsv, workbook/KB_LIVE.tsv, docket/CATALYSTS.tsv, thesis/PREDICTIONS.tsv, board_log.tsv, STATUS.md, SCRATCH.md, NEXUS_BRIEF.md, archive/STATUS_rotated_2026-12-08.md, inbox→processed ×6}; packets AGENTS/CORAL/inbox, AGENTS/TERRY/inbox; this memo
-RESULT: Toll FQ4 read at issuer: contracts −14.7% homes after ~+5% through July (rate-timed), cancellations 8.4% of signed vs HOV 19%, DHI 23% (card's 3.8% was a backlog basis). Still a margin story, not credit; impairments ~$120M vs ~$45M. Lennar FQ4 12/16; Nov new-home sales 12/23 CONDITIONAL on funding. HOM-12 registered (65%). Inbox 6 → 0; nothing on bands, gates or scores moved.
+RESULT: Toll FQ4 read at issuer: contracts −14.7% homes after ~+5% through July (rate-timed), cancellations 8.4% of signed vs HOV 19%, DHI 23% (card's 3.8% was a backlog basis). Still a margin story, not credit; impairments ~$120M vs ~$45M. Lennar FQ4 12/16; Nov new-home sales 12/23 CONDITIONAL on funding. HOM-12 registered (65%). Inbox 6 → 0 (+1 card mid-session, also drained); nothing on bands, gates or scores moved.
 GAPS: Toll call text unread (investing.com 403 to browser-style client 12:00 ET = stop); HOV from secondaries; Toll 10-K (JV write-downs) needs EDGAR, not called today (WQ 860).
 WILL_NEEDS: None (the investing.com stop is for PROME's fleet stop list and Will's notice).
 FOLLOW-UP: HOMER grades HOM-12 at Lennar 12/16; HOM-09 12/09; ICE Oct First Look by 12/12 / 12/15.
