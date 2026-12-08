@@ -69,6 +69,8 @@
 
 *** 2026-09-26 PRIMARY-READ: 16.90%, UP 32bp from Jul 16.58 (July reconciles exactly). Table 1: Aug 16.90 | Jul 16.58 | Jun 17.11 | 3MO(May) 16.75 | 6MO(Feb) 16.29 | 12MO(Aug-25) 16.90. Trepp: 'Large central business district loans contributed to office's 32 basis-point increase'; transfers $3.16B / 32 loans, 'nearly double July's', 'concentrated in office'; most carried 'imminent balloon or maturity default as the transfer reason rather than payment distress' -- named: 111 Livingston St + 60 Madison Ave (NY), $377.6M Project James (8 DC-area offices, failed to pay off at its Aug maturity). *** CREED-T-01b band is >18, SUSTAIN 2 (Will-ruled 8/27 -- the '1 print' wording below is STALE and superseded; WALTER 9/15 caught it): 110bp AWAY, NOT FIRED, and this month it moved TOWARD the band. *** STATE CORRECTED ORANGE->YELLOW BY BAND ARITHMETIC (16.90 is >15, <17). The ORANGE label was already wrong on 16.58. A LABEL FIX, NOT A DE-ESCALATION -- the value ROSE. *** || PRIOR: *** 2026-08-20 PRIMARY-READ: 16.58%, DOWN 53bps from Jun 17.11%. *** SERIES AS TREPP PRINTS IT (Table 1 headers: Jul-26 | Jun-26 | May-26 | 3 MO. | 6 MO. | 12 MO.): 16.58 / 17.11 / 16.75 / 17.66 / 17.11 / 16.21. *** CORRECTED 2026-08-20 (self-audit): an earlier version of this note labelled those six columns 'Jul->Feb' as CONSECUTIVE MONTHS. THEY ARE NOT. Only the first three are consecutive; the last three are 3/6/12-MONTH LOOKBACKS (Apr-26 / Jan-26 / Jul-25). The old label manufactured a six-month monthly series CREED does not have, and the 'peaked in April' read built on it is NOT CLAIMABLE -- Apr-26 is merely the highest OBSERVABLE point. *** CREED-T-01b band is >18, 1 print: 142bps AWAY AND MOVING AWAY. NOT FIRED. Trepp attributes the decline to 'resolutions, paydowns, and workout activity across the office book that outweighed the month's new office transfers.' *** DO NOT READ THIS AS OFFICE HEALING. *** It runs opposite to office DQ (+34bps) in the same month because they are different doors: workouts CLEAR the back book while NEW maturity defaults enter the DQ bucket. July risers were retail (+33bps to 13.28), multifamily (+16 to 8.39) and mixed-use (+2 to 11.93) -- NOT retail alone. 16.58% is the SS series and CANNOT grade REGINALD REG-T-07 (>15 on OFFICE-CMBS-DQ, a different series).
 
+*** 2026-12-08: Trepp November SS Table 1 office 16.47 (Oct 16.60, Sep 16.85; 3MO 16.90, 6MO 16.75, 12MO 17.16); CMBS 2.0+ office 16.42. T-01b NOT fired, 153bp away. PRED-CREED-002: November is the last print published inside its 12/31 window and is below 18.00; the row stays OPEN only on the recorded open question about the December print (KB-160). CREED's 12/05 unscored 60/40 lean toward a rise was wrong.
+
 ## VX-CREED-2.02 — Overall Special Servicing
 *moved verbatim 2026-09-26, crc32 `774ca492`, 1085 B*
 
@@ -78,6 +80,8 @@
 
 *** 2026-09-26 PRIMARY-READ: 11.42%, +33bp from Jul 11.09, 'reversing July's decline. The overall rate is the highest since February 2013' (Trepp, verbatim). Mixed-use +154bp to 13.47 on ONE $1.10B Hollywood studio-and-office loan (BXHPP 2021-FILM); retail +32 to 13.60; lodging +11 to 8.74; MF -2 to 8.37 (the TreppTalk excerpt says -3bp -- that is the CMBS 2.0+ table; the all-vintage PDF table and prose say -2); industrial -7 to 1.27. CMBS 2.0+ subset overall 11.35 -- DIFFERENT series, do not mix. 158bp from the >13 RED band. || PRIOR: -11bps MoM (Jun 11.20% -> Jul 11.09%), "partially reversing the increases of recent months" (Trepp). Decline LED BY OFFICE (-53bps) and lodging (-26); industrial -3. RISERS: retail +33 to 13.28%, multifamily +16 to 8.39%, mixed-use +2 to 11.93%. New transfers ~$1.69B across 41 loans, unusually concentrated in retail. *** NOT A HEALTH SIGNAL: the decline is workout/resolution activity on the SEASONED book while new MATURITY distress enters elsewhere. *** REFRESHED 2026-08-20 in a self-audit that caught this vector still at the June print.
 
+*** 2026-12-08: Trepp November SS overall 11.65 (-9bp from 11.74; 12MO 10.86, +79bp YoY). Transfers $1.5B/35 (Oct $3.01B/46), office 60%; exits $1.1B/31 (Oct restated $1.40B/38): 6 to master $559.6M, 25 paid off or liquidated $540.4M. CMBS 2.0+ 11.59; CMBS 1.0 59.96 on $452.3M (KB-160).
+
 ## VX-CREED-2.03 — Office SS minus Office DQ spread
 *moved verbatim 2026-09-26, crc32 `cc178ab9`, 1473 B*
 
@@ -86,6 +90,8 @@
 *** 2026-10-21 (CREED, WQ-472 catch-up) GRADED on registry/PREREG_2026-10_TREPP_PRINT.md §6: Spread 16.85 - 12.16 = 4.69pp (-21bp). Moved because the DQ numerator rose on maturity-failed loans while office SS eased -- both directions read as stress (KB-CREED-034); not graded as a signal. ***
 
 *** 2026-09-26: WIDENED +23bp (Jul 4.67 -> Aug 4.90): SS +32bp outran DQ +9bp. *** 🔴 SELF-CRITIQUE, RECORDED BEFORE ANYONE ELSE CATCHES IT: the note below reads a NARROWING spread as recognition-not-repair; this month's WIDENING reads as the pre-delinquency buffer REFILLING with maturity transfers (Trepp: several 'still current at transfer'). IF BOTH SIGNS READ AS STRESS, THE SPREAD'S SIGN CARRIES NO INFORMATION. The datum is the GROSS FLOW beside it: transfers-in $3.16B vs transfers-out ~$0.50B in August. Report the flows; never grade on the spread's direction alone. (KB-CREED-034.) || PRIOR: *** THE SPREAD NARROWED: 5.54pp (Jun) -> 4.67pp (Jul), -87bps, with BOTH LEGS CONVERGING -- SS down 53bps, DQ up 34bps. *** This vector measures the extend-and-pretend signature (SS fires PRE-delinquency on maturity/covenant events, so a wide spread = loans parked in special servicing while still paying). A NARROWING spread is therefore RECOGNITION, NOT REPAIR: the pre-delinquency buffer is draining into the headline, the same performing->non-performing matured-balloon conversion Trepp names on the maturity-adjusted series. *** DO NOT READ A NARROWER SPREAD AS CRE STABILISING -- the sign is the opposite. *** CAUGHT 2026-08-20 BY SELF-AUDIT: this vector sat at the June value while 1.01 and 2.01 (its own inputs) had both been refreshed to July -- a DERIVED vector does not update itself, and the narrowing it measures was a headline finding of the same session.
+
+*** 2026-12-08: Nov 16.47 - 11.87 = 4.60pp (Oct 4.27). The widening is office DQ falling faster (cures, KB-149) than office SS; both fell. Not an instrument (KB-034).
 
 ## VX-CREED-3.01 — CMBS Maturity-Adjusted DQ
 
@@ -180,6 +186,8 @@ Q3 reversed the Q2 tell: no fresh SM build, ACL +$3.3M. YELLOW not GREEN: the -$
 
 *** 2026-11-25 HOT CELL moved verbatim from `workbook/VX.tsv` Notes (read-cap rotation), crc32 `11d0bbfd`: *** T-08a FIRED 9/24 STANDS: no exit registered, GREEN is band arithmetic only. ⚠️ Positive because SPY fell: 11/04 -> 11/06 = +1.75 end move + +1.50 window roll, VNQ -2.35%, SPY -4.11% (KB-115). 2-sigma yardstick ~12.6pp. S8a=4 is Will's ruling. [FULL NOTE: notes/VX_NOTES.md#VX-CREED-7.01]
 
+*** 2026-12-08: s8a_relative.py at the 12/08 close: TR +6.67pp, price-only +6.03, basis spread 0.64, 10-session stdev 1.68pp; series 12/04 +6.75, 12/07 +6.82, 12/08 +6.67 (inside noise); full-sample n=255 stdev 5.40pp; below -10 on 22/255 sessions (8.6%), last 10/28. T-08a fire stands (no exit). 10y 5.01 DGS10 [12/07]; FOMC meets 12/08-12/09 with a hike widely expected (secondary).
+
 ## VX-CREED-7.02 — Office-Demand / AI Structural
 *moved verbatim 2026-09-26, crc32 `6b6eb89b`, 293 B*
 
@@ -249,6 +257,8 @@ Unchanged count 10/22; GPMT cut now PRIMARY (was secondary). Q4 declarations due
 **2026-10-30 superseded row (verbatim, before the BXMT update):** VX-CREED-10.01	CRE mREIT Dividend Actions (cohort)	10-CRE_Lender	4 of 11 cut/liquidating [ARI wind-down, KREF -60%, RC -92%, GPMT $0.05->$0.01 per pre-split share]; 7 paid Q3 as declared [re-checked 10/22]	2 of 11	4 of 11	6 of 11	ORANGE	90%	2026-10-22	yfinance dividend + split record, 11-name cohort, pulled 2026-10-22; GPMT 8-K 2026-10-06 (acc 0001104659-26-114056: $0.01 per pre-split share, record 10/1) PRIMARY-READ	LIQUID	S8b	Unchanged 4/11 [10/22]; GPMT cut now PRIMARY. Price is not this vector. ⚠️ GPMT 1:10 split 10/5. [FULL NOTE: notes/VX_NOTES.md#VX-CREED-10.01]
 
 **2026-10-30 hot cell (column 14) moved verbatim for read-cap:** 5/11 [10/30]: BXMT is the first in-window Q3/Q4 cut. Cut count is one leg of T-08b only; price is not this vector. ⚠️ GPMT 1:10 split 10/5. [FULL NOTE: notes/VX_NOTES.md#VX-CREED-10.01]
+
+*** 2026-12-08 CENSUS: BRSP declared $0.10 for Q4 2026 on 12/02 vs $0.16 (-37.5%) (Cottonwood DFAN14A 12/03, PRIMARY-READ; KB-164). Count 5 -> 6 of 11 = the RED band by arithmetic. EDGAR 12/01-12/08 for all 11: no 8-K from STWD, LADR, TRTX, ACRE, NREF, KREF, BXMT; GPMT 8-K 3.01 (delisting, KB-158); RC 8-K 5.03/8.01 (1:10 reverse split effective 12/07 17:00 ET; split-adjusted trading from 12/08); ABR 8-K 5.02 (director). Q4 declarations of the five non-cutters expected ~mid-Dec.
 
 ## VX-CREED-10.02 — CRE Credit vs CRE Equity divergence
 *moved verbatim 2026-09-26, crc32 `8ed2f001`, 426 B*

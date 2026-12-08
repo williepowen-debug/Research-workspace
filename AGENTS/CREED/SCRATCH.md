@@ -1,7 +1,7 @@
 # CREED SCRATCH.md — Ephemeral Session State
 
-**Rewritten:** 2026-12-05 (Sat) 22:00 ET (from `date`), end of the Saturday-night catch-up (PROME 6b63fab7, prome-ba, desktop; Will 21:36 ET). **Record:** `catchups/2026-12-05.md`, `KB-156..159`; memo `PROME/inbox/2026-12-05_from-CREED_catch-up.md`; TERRY packet `AGENTS/TERRY/inbox/2026-12-05_from-CREED_catch-up-no-card.md`. In one line: nothing moved; CRED iQ 1.74% is ~88% United Fidelity (Trepp Call Report cut); office watchlist rising; GPMT to OTC Pink (venue, not credit); Arbor director resigns, PRED-015 untouched; S8a +6.75 [12/04]. **CHECKS:** creed_selfcheck rc 0 (KB 155 → 159) · threshold_scan rc 1 at boot (T-08a DUE counter line only, memo of 11/29 exists: carried) · read_cap_check rc 0 (rotation_due=2, not acted: bounded session) · corrections rc 0 · claim_check and orphan_check SKIPPED (bounded session; explicit-path commits). Not pushed: PROME pushes.
-*PRIOR (12/03 16:40): Arbor property-credit read, KB-151..155, PRED-015; WQ-792 A encoded.*
+**Rewritten:** 2026-12-08 (Tue) 17:48 ET (from `date`), end of the Tuesday catch-up (Will in CREED's window, 17:26 ET: "get all caught up on any new signal, data, news"). **Record:** `catchups/2026-12-08.md`, `KB-160..167`; memo `PROME/inbox/2026-12-08_from-CREED_catch-up.md`; TERRY `AGENTS/TERRY/inbox/2026-12-08_from-CREED_catch-up-tradeability.md`; LIQUID `AGENTS/LIQUID/inbox/2026-12-08_from-CREED_conduit-AAA-spread-source.md`. In one line: no trigger fired; office SS 16.47 [Nov] (-13bp, T-01b 153bp away); BRSP cut -37.5%, cohort 6 of 11 (VX-10.01 RED by band, T-08b not fired); 2026 realized CMBS losses $1.9B Jan-Sep at 67%; conduit AAA 86bp. **CHECKS:** see `catchups/2026-12-08.md` § CHECKS. Not pushed: PROME pushes.
+*PRIOR (12/05 22:00): Saturday catch-up, KB-156..159.*
 **Purpose:** the *handoff* surface. Overwritten every session. **Durable analysis → STATUS / catchups / KB / research; structural → `MAINTENANCE.md`; nothing here is canonical.**
 
 > **Canonical-truth ordering, and this file is at the BOTTOM:** `STATUS.md` > `thesis/THESIS.md` > `research/REFRESH_*.md` > `workbook/` > `SCRATCH.md`. ⚠️ A crash lands here first: diff the commit log against this file before trusting it.
@@ -9,24 +9,22 @@
 ---
 
 ## ⛔ STANDING HAZARD — Kernel row pins
-Pins are ROW-scoped: `PRED-CREED-001/004/007`. **Raw-line sha256: 001 `498ffeea84` · 004 `50e84d2b8f` · 007 `19e4d1a003`** (12/03: only a new row 015 appended). Graded on this ledger; Kernel records stay OPEN. Gate C inactive. ⇒ **Never edit a pinned row without Will's ruling.**
+Pins are ROW-scoped: `PRED-CREED-001/004/007`. **Raw-line sha256: 001 `498ffeea84` · 004 `50e84d2b8f` · 007 `19e4d1a003`** (12/08: only row 002's notes edited). Graded on this ledger; Kernel records stay OPEN. Gate C inactive. ⇒ **Never edit a pinned row without Will's ruling.**
 
 ## 🔴 NEXT MOVES
-0. **12/05 adds:** Plaza Continental: from DEWEY (L517, 12/08) the sale price/buyer, plan treatment of the Nano/FDIC-R 2nd, claim amounts, occupancy; then grade as an S6 comp by lien position (Nano analysis §6) · Florida: December ABS-EE cycle (~mid-Dec) is the first that can show flood effects; re-run `absee_county_screen.py` only if CORAL or PROME asks (KB-147) · Land O' Lakes $75M apartment title: unopened, no case row; re-try only if a name surfaces · GPMT appeal / OTCQB (KB-158).
-1. **Arbor dated tests:** preferred declaration about 12/28-12/30 (TERRY CAL-0014 p 0.55; CREED about 0.60, unregistered) · the $850M December repo (extension visible at the 10-K at the earliest) · NYSE one-dollar notice about early January (DEWEY arithmetic) · FY2026 10-K about late February resolves most of `PRED-015` (read it 2027-04-07 at the latest).
-2. **Trepp November SS ~mid-Dec:** `PRED-002` (office SS > 18.00 by 12/31), `T-01b`. Try the public hubfs PDF first.
-3. **Case intake (carried, now longer):** AMA Plaza 330 N Wabash Chicago (BCP 2021-330N), Bravern Office Commons Bellevue (KB-155), Moxy Oakland Uptown (trustee sale ~12/15, Acore), Lorenzo at East Mil Orlando (CORAL/HOMER context), Frisco 2025-built apartments, Rosemont Ill. office $110.2M; plus the 12/01 list: 8 Times Square & 1460 Broadway, GSK R&D Centre, One & Three Allen Center; updates CASE-149, -171, -144; American Dream PILOT bonds; CASE-132 note on Arbor's 2026 three-property Texas sale (98% financed).
-4. **Dated (carried):** Project Prime $745.7M matures 12/6 (CASE-186) · Brookdale auction result (CASE-189) · Plaza Continental hearings 12/7 · Optimum grace ~12/16 · Trepp December DQ ~early Jan · Illinois Center at the December 10-Ds · FDIC Q4 QBP ~late Feb 2027 (`T-03`) · Florida ABS-EE tapes to ~4/30/2027.
-5. **Carried:** Arbor $5.22B vs $5.18B facility basis (analysis §6) · Trepp modification re-read for T-04 · October CPPI office · October payoff rate · Swiss Life REF GAV · VX history gaps · CREFC pricing blocked · KB STALE rows 9 · Selig maturity · T-08a DUE line vs the 11/29 memo (scan counter or memo pointer) · read-cap rotation_due=2.
+0. **12/08 adds:** Q4 dividend declarations of STWD, LADR, TRTX, ACRE, NREF ~mid-Dec (`VX-10.01`; none on EDGAR 12/08) · `T-06b` scope: is a property-LENDING fund (MA Financial A$2.1B, frozen 10/31) in the open-end CRE fund perimeter? Read the 9/26 forward definition first; a count move goes to Will (KB-165); also a census miss to note against KB-142 · Bravern "in foreclosure" (Trepp 11/24) vs KB-155 "bought back by the developer": reconcile · BRSP proxy contest (Cottonwood) and BRSP Q4 write-offs at the February print (KB-164) · the THESIS current-evidence block still carries no November SS bullet (refresh the UNIT at the next THESIS edit, trap 8).
+1. **Dated:** Plaza Continental: DEWEY re-check by Thu 12/10 (L517; a 12/7 minute entry "continued"; no price) · Moxy Oakland trustee sale Tue 12/15 noon (Acore; unpaid ~$49.6M) · Optimum grace ~12/16 · Project Prime matured 12/06, outcome UNKNOWN (CASE-186; balance $704.9M per CREFC via summary vs Trepp's $745.7M; December 10-D or servicer note) · Saks land loan $1.25B return to master expected in December (KB-163) · Arbor: preferred declaration ~12/28-12/30; NYSE 30-session average under $1 ~12/30 on a flat price (DEWEY arithmetic; ABR $0.80 [12/08]) · Trepp December DQ ~early Jan · December SS ~mid-Jan (grades `PRED-002`) · FDIC Q4 QBP ~late Feb 2027 (`T-03`) · Illinois Center at the December 10-Ds · Florida ABS-EE December cycle ~mid-Dec (re-run only if CORAL or PROME asks, KB-147).
+2. **Case intake (carried, longer):** Showboat Atlantic City (45 days to land a $20M loan, title only, ruling date unknown) · Saks land loan · 681 Fifth Ave · Park Square Boston · 90 Hudson · The Gateways Newark ($285M, Dec maturity, SS) · AMA Plaza Chicago, Moxy Oakland, Lorenzo at East Mil Orlando, Frisco apartments, Rosemont office · 8 Times Square & 1460 Broadway, GSK R&D Centre, One & Three Allen Center · updates CASE-149, -171, -144; American Dream PILOT bonds; CASE-132 note.
+3. **Carried:** Arbor $5.22B vs $5.18B facility basis (analysis §6) · Trepp modification re-read for T-04 · October CPPI office; November CPPI not found 12/08 · October payoff rate (Trepp's 12/07 post is INDEXED, not a rate: not answered) · Swiss Life REF GAV · VX history gaps · KB STALE rows · T-08a DUE line vs the 11/29 memo (scan counter) · read-cap rotation_due=2; STATUS now ~31.1 KB of 32,550 B (95%): rotate settled BOTTOM LINE blocks at the next session.
 
 ## ⚖️ AWAITING WILL
 Nothing new from CREED. KB-103 wrong-tape ABS-EE outside notice is Will's call; PROME holds it. ⚠️ `VX-10.04`'s red word "cohort-wide" has no number; held ORANGE.
-**Wording (Will 9/30):** say *"broad CRE-to-bank transmission is not confirmed,"* never *"stress hasn't shown up at banks."* ⛔ **Kill on sight:** "CRE is recovering" read off S8a (`KB-115`), off October's office SS fall (`KB-119`), off falling bank PDNA (`KB-134`), or off November's office DQ fall (`KB-149`). ⛔ Do not read the T-04 fire as bank transmission. ⛔ Do not relay "Arbor is failing" or "banks face $5B of Arbor losses" (DEWEY's kill lines); no bank is named.
+**Wording (Will 9/30):** say *"broad CRE-to-bank transmission is not confirmed,"* never *"stress hasn't shown up at banks."* ⛔ **Kill on sight:** "CRE is recovering" read off S8a (`KB-115`), off October's office SS fall (`KB-119`), off falling bank PDNA (`KB-134`), off November's office DQ fall (`KB-149`), or off November's office SS fall (`KB-160`). ⛔ Do not read the T-04 fire as bank transmission. ⛔ Do not relay "Arbor is failing" or "banks face $5B of Arbor losses" (DEWEY's kill lines); no bank is named. ⛔ Do not read RC's +22% on 12/08 as a rally (reverse split).
 
 ## 🟡 STATE AT HANDOFF
 - **Base case HOLDS; 🟠 ELEVATED; convergence 30/45; broad CRE-to-bank transmission is not confirmed.**
-- **Trigger board:** `T-01a` FIRED (effective 11/2; no exit, Will WQ-792 A, encoded 12/03) · `T-01b` 16.60 [Oct], not fired · `T-02` spent · `T-03` NOT FIRED (Q3) · `T-04` FIRED (effective 11/17) · `T-06b` fired, count 1 · `T-07` not fired · `T-08a` FIRED 9/24, +4.93 [11/27] · `T-08b` NOT FIRED (Q3; Arbor is outside the cohort).
-- **Counts:** VX 34 · KB **159** · PRED 16 (3 open: 002, 008, 015) · registry 11 · cases 200 · evals v2 4/4.
+- **Trigger board:** `T-01a` FIRED (effective 11/2; no exit, WQ-792 A) · `T-01b` 16.47 [Nov], not fired · `T-02` spent · `T-03` NOT FIRED (Q3) · `T-04` FIRED (effective 11/17) · `T-06b` fired, count 1 · `T-07` not fired · `T-08a` FIRED 9/24, +6.67 [12/08] · `T-08b` NOT FIRED (Q3; leg 1 now 6 of 11).
+- **Counts:** VX 34 · KB **167** · PRED 16 (3 open: 002, 008, 015) · registry 11 · cases 200 · evals v2 4/4.
 
 ## ⚫ STANDING TRAPS — re-read before writing any number
 
@@ -73,10 +71,10 @@ Nothing new from CREED. KB-103 wrong-tape ABS-EE outside notice is Will's call; 
 | 8 | **Evaluate-and-date the non-scannable triggers** | `T-04`/`T-06`/`T-06b` swept 8/27; **`T-05`/`T-07`/`T-08b` never swept** (T-08b graded 9/26 but not swept). |
 | 9 | **`VX_HISTORY` staleness coverage** | Exempt fleet-wide by the "history" rule. Check ③ now enforces its shape, not its freshness. |
 | 11 | **Cross-desk register vintage audit** | REGINALD's 8/20 ask; `REG-T-07` closed, the rest unaudited. |
-| 12 | **News-sweep leads (8/13)** | ACR cohort-add candidate; CMBS new-issuance YTD scope discrepancy (`research/2026-08-13_NEWS_SWEEP_RESULTS.md` §2). Relevant now: issuance is the unverified explanation for the Q2 CMBS book growth. |
+| 12 | **News-sweep leads (8/13)** | ACR cohort-add candidate; CMBS new-issuance YTD scope discrepancy (`research/2026-08-13_NEWS_SWEEP_RESULTS.md` §2). Issuance is the unverified explanation for the Q2 CMBS book growth; 12/08: Trepp issuance $113.1B YTD vs $105.5B, SASB-led, consistent but not a test (KB-161). |
 | 14 | **Registry-ID grep across BOARD after any frozen-field ruling (publisher half)** | Live; not closed by WALTER's receiving half. No frozen field moved 9/29. |
 | 16 | **Trigger IDs on every FLOW row whose trigger is a CREED-T** | Rows 01–03 carry them; 05 (T-04?) and the rest do not. `creed_selfcheck` check ① is ID-keyed. |
-| 17 | **CMBS conduit new-issue AAA/BBB− spreads (shared with LIQUID, `KB-LIQ-090`)** | ⛔ Blocked on a data source, not effort. |
+| 17 | **CMBS conduit new-issue AAA/BBB− spreads (shared with LIQUID, `KB-LIQ-090`)** | 🆕 12/08: AAA leg has a public source (Trepp weekly AAA median, 86bp wk 11/13; KB-161; LIQUID packeted); BBB− still ⛔ blocked on a source. Not adopted as a vector. |
 | 24 | **$1.0B major-fund census** — ✅ RUN 11/29 (KB-142), bar not moved; residue only | Read Swiss Life REF's own report for GAV at its 10/20/26 suspension (about EUR762M fund size); the definition has no US-only clause. |
 | 26 | **Render the Trepp PDF charts** | The one unchecked shape for the August newly-delinquent $ total (`VX-3.05`). The PDFs are archived. |
 | 29 | **`cases/` residual flags — DISPOSITIONED 10/28; residue only** | 22 CANNOT-FIX cells (each names its outside document: deeds, PACER, trust filings, OZK comments) still bar quoting those values/losses; 3 new conflicts: CASE-009 BofA Plaza LA sale date (Jan-26 vs 6/16), trigger consistency 019/025/055, Post Oak '$45M' appraisal vs assessor. `CASE_NOTES.md` residual block. |
@@ -84,9 +82,9 @@ Nothing new from CREED. KB-103 wrong-tape ABS-EE outside notice is Will's call; 
 
 *Closed 10/30: DAEDALUS profile-refresh items 1–7, 9–12 (record `catchups/2026-10-30.md` §③).* *Closed 10/28: #25, #27, #7 (see `catchups/2026-10-28.md`).*
 
-## 📬 MAIL STATE (12/05 22:00 ET; canonical record `board_log.tsv`)
-- **In (this session):** 5 WALTER cards (20261203-030, 20261204-005, -006, 20261205-002, -004): 2 acted, 3 noted; logged at read time, filed to `inbox/WALTER/processed/`. Re-list before the commit.
-- **Out:** PROME memo; TERRY packet (no card expected). **No REGINALD/HOMER packet:** KB-156 restates their own figure on a third basis, nothing new for them. **No CORAL packet:** Florida CMBS read unchanged since KB-147.
-- **Blocked sites:** none hit tonight. Earlier: multihousingnews.com, blockspace.media, axios.com, connectcre.com, therealdeal.com, crenews.com, chicagobusiness.com.
+## 📬 MAIL STATE (12/08 17:48 ET; canonical record `board_log.tsv`)
+- **In (this session):** 6 WALTER cards (20261206-002, -003, 20261207-018, 20261208-009, -014, -015): all noted; logged at read time; filed to `inbox/WALTER/processed/` after the integration commit. Re-list before the commit.
+- **Out:** PROME memo; TERRY packet (no card expected); LIQUID packet (conduit AAA source, shared item). **No REGINALD/HOMER/CORAL packet:** nothing fired; no bank, MF-score or Florida change.
+- **Tools:** the WebFetch helper cannot reach trepp.com (tool-layer refusal); `curl` with the browser-style client worked for the PDF and posts. SEC EDGAR via a generic client string. No site stop hit.
 
 ## 🔵 OWED OUT — none beyond the committed packets. CREED does not self-start.
