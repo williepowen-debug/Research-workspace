@@ -1,42 +1,35 @@
-# FALCON SCRATCH — 2026-12-08 11:23 EST (`date` at write; second PROME wake today on D:L1474 sooner clause, card SIG-W-20261208-008 UMM SLAL, peer prome-92, Claude Code, Opus 5.5, desktop). Morning session (card 006) lines kept below.
+# FALCON SCRATCH — 2026-12-08 12:49 EST (`date` at write; third PROME wake today, the weekly review on D:L1474 pulled forward from 12/09 by Will, peer prome-92, Claude Code, Opus 5.5, desktop)
 
 ## CURRENT MARKS
-B 1 / C 14 / D 85 HELD (re-read 12/08, not the weekly review; last weekly review 12/02, KB-605); convergence 43/50; census of losses 7. FAL-08..12 OPEN to 12/31; FAL-09 ENGAGED 2 of 5 (11/17, 11/29, 12/03); FAL-12 NOT ENGAGED. FAL-09 on-record route, FAL-10 limb (i), FAL-12 CENTCOM route CONDITIONAL for US federal statements dated 12/12 or later (funding ends 12/11). GATE-FALCON-001 LIVE, leg 2 NOT MET at 12/02, review_by 12/09; override out of scope 12/08. Casualty ratchet YELLOW. Thesis-kill 0/7. Brent is BRENT's.
+B 1 / C 14 / D 85 HELD at the weekly review 12/08 (KB-658); convergence 43/50; census of losses 7. FAL-08..12 OPEN to 12/31; FAL-09 2 of 5 (11/17, 11/29, 12/03); FAL-12 NOT ENGAGED. GATE-FALCON-001 LIVE, leg 2 NOT MET to 12/07 (lowest 82.1%, KB-657); 12/08 print-day owed 12/09. Thesis-kill 0/7. Casualty ratchet YELLOW. Brent is BRENT's.
 
-## CHANGES SINCE LAST SESSION (12/8 10:26 -> 12/8 11:23, card 008)
-- UMM SLAL = VI-0132 (UKMTO 237-26, 9 NM NE Khasab, Mon 12/07, fire, crew safe), NOT a new count; earlier 12/07 tanker hit, no damage = VI-0133 unnamed (KB-650).
-- Qatar MOFA own title 'Iranian Attack on LNG Carrier Umm Slal', 'all necessary measures'; July AL REKAYYAT precedent; mediation continues; Diplomacy 3 held (KB-651).
-- IRGC 12/08 mine claim: oil tanker, Tuesday morning: not UMM SLAL; second vessel NOT ESTABLISHED (KB-652). Nothing moves (KB-653).
-
-## CHANGES (12/7 morning -> 12/8 morning)
-- Riyadh 12/08 14:09Z flight hold + OSINT 'drones from Yemen': NOT ESTABLISHED, no statement by 15:22Z (KB-644). BM over Riyadh 21:31Z 12/07 intercepted (SPA) = card row 4.
-- Khamis Mushait private fuel station hit 12/08, 4 injured (SPA 12:12Z): CAS-044; not an energy-production site (KB-645).
-- Farasan reconciled: 12/05 attempt thwarted + pier hit; 12/06 21:58Z plant attacked (KB-646).
-- IMO own fetch: 155 / 26 as at 8 Dec; UMM SLAL 12/07 Khasab = VI-0132; VISTA III = VI-0125, GAS ELIOT = VI-0126 (KB-647). Sinokor November record (KB-648). Small items, ORACLE (KB-649).
+## CHANGES SINCE LAST SESSION (12/8 11:23 -> 12/8 weekly)
+- UKMTO 236/237/238 primary texts (card 013): VI-0133 = 236 (09:15Z); VI-0132 = 237 (16:32Z, NE confirmed); new VI-0134 = 238, piracy-class, Arabian Sea, no gate or vector effect (KB-654). COR-20261208-13 and COR-20261207-10 APPLIED, receipts written.
+- Facility sweep to 12/07; BACKFILL GI-20261201-KHAMIS (gas plant 12/01, missed 12/02); 12/08 target is an LPG station per the Energy Ministry (KB-655). ANALYSIS_2026-12-08 regenerated.
+- Riyadh hold: still NOT ESTABLISHED (KB-656). Gate weekly grade (KB-657). Forward views graded, WARRISK search empty (KB-658). Small items (KB-659). Combo review, theme heads to 12/16 (KB-660).
+- STATUS rotated 31,918 -> about 13 KB; full verbatim archive domain/sources/STATUS_archive_2026-12-08_weekly-review_full-pre-rotation.md.
 
 ## WHAT I DID THIS SESSION
-- Boot: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, charter 9, all to eof; Tuesday brief + Saturday brief sections; DOCKET L1474 read whole. Reduced boot: LESSONS and VOCABULARIES not re-read; MEMORY carried-open read; PortWatch scripts, staleness and corrections checks NOT run (card-scoped session). git pull NOT run (brief).
-- Searches and reads 15:18-15:22Z. Stops: tass.com 403 block page, newsminimalist.com 429; neither retried.
-- Inbox 7 of 7 logged and moved. Packets: TERRY (no new implication), BRENT and HAWK (fuel station, hold). STATUS 12/08 section, rotation verbatim to domain/sources/STATUS_archive_2026-12-08_*. NEXUS_BRIEF fold. PROME memo.
+- Boot: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, charter 9, COMPLETION_SPEC 4, all to eof; Tuesday brief + Saturday brief sections; DOCKET L1474 whole. FULL desk boot: STATUS, SCRATCH, LESSONS, MEMORY, VOCABULARIES, SCHEMA; 5a, 5a-2, 5a-3, 5b-2, 5b-3, 5c, 7b run (kharg 5b-4 optional, not run; baghdad_watch withdrawn). No pull (brief).
+- Reads 17:41-17:47Z. Stop: thehawk.in refused the browser-style name (403), not retried.
+- Inbox 2 -> 0. Packets TERRY, BRENT, HAWK. NEXUS_BRIEF fold. PROME memo weekly-review-12-08.
 
 ## NEXT SESSION (dated, future-verifiable)
-0. **12/09 also (card 008):** Qatar envoy summons or mediation pause; Iran's reply; Nakilat or QatarEnergy transit statement; a neutral report of a 12/08 hull north of Khasab; name VI-0133; grade the 12/08 forward view to 12/15 (STATUS card 008 section, unscored).
-1. **Wed 12/09 weekly review (D:L1474 leg 2, PENDING):** marks; GATE-FALCON-001 weekly grade (TankerMap, UTC days to 12/08); combo review incl. fujairah-anchorage-reach (KB-629); grade the 12/05 view to 12/08 (F-16 attribution: points NO) and the 12/02 'state-confirmed damaging hit at a Saudi Red Sea port or energy site by 12/09' 35% view (weigh Farasan pier 12/05, plant 12/06, Khamis Mushait 12/08: KB-645, KB-646); facility sweep from 12/06; regenerate ANALYSIS; STATUS rotation (rotation_due 2; STATUS near the cap).
-2. **12/09 first:** re-check for a coalition or Houthi statement on the 14:09Z 12/08 Riyadh hold (KB-644).
-3. **On event:** NAVE ANDROMEDA confirming source (CAS-043); further anchorage hits; first December PortWatch Fujairah print; UMA outcome (log only).
-4. **12/12:** last day the 11/29 FAL-09 span can reach 5; federal statements dated 12/12 or later conditional. **12/14:** grade the 12/07 forward view (unscored). **12/20:** Israeli government window ends. **12/31:** FAL-08..12, EXIT rewrite + charter pass.
+1. **Wed 12/09 (the part of D:L1474 that waits):** grade the 12/08 TankerMap print-day (after 00:00Z 12/09); end-of-day reads: 12/05 view (US strike on Iranian land to 12/08) and 12/02 view (damaging hit at a Saudi Red Sea port or energy site to 12/09; open the SPA Farasan pier text); a last look at the Riyadh 14:09Z hold, then close it.
+2. **Rotation owed:** thesis/PREDICTIONS.tsv at 94% of budget (read_cap_check rotate-tier; remove about 7.8 KB verbatim to PREDICTIONS_ARCHIVE.md, FAL-06/07/13 rows are the candidates) before the 12/31 resolutions append. LESSONS (75%) and MEMORY (73%) near the trigger.
+3. **On event:** Qatar summons or mediation pause; Nakilat/QatarEnergy transit statement; Iran's reply to Qatar; VI-0133 name; anchorage hits; NAVE ANDROMEDA source (CAS-043); GASCO or ministry statement on the Khamis Mushait sites.
+4. **12/12** FAL-09 11/29 span last day; US statements dated 12/12+ conditional. **12/14, 12/15** grade unscored views. **12/15** next weekly review. **12/16** combo review. **12/20** Israeli window. **12/31** FAL-08..12, EXIT rewrite + charter pass.
 
 ## OPEN THREADS / WATCHES
-- 🔴 Anchorage campaign at the UAE east coast; UMM SLAL 12/07 is Musandam, not the anchorage.
-- 🟠 Riyadh 12/08 hold cause unknown. NAVE ANDROMEDA death still not on IMO.
-- 🟡 UKMTO, CENTCOM, TASS reachable only via relays (stops).
+- 🔴 Hull campaign on the Omani side and the UAE east-coast anchorages; Qatar now publicly blames Iran.
+- 🟠 Houthi fire on south-west Saudi energy sites (Jazan, Farasan, Khamis Mushait): none crude production.
+- 🟡 UKMTO, CENTCOM, TASS, thehawk.in reachable only via relays (stops).
 
 ## PREDICTIONS / DECISIONS
-FAL-08 75%, FAL-09 40% (2 of 5), FAL-10 12%, FAL-11 20%, FAL-12 10%, all 12/31. Forward view to 12/14 UNSCORED (STATUS 12/07 section). No Will decision pending on this desk.
+FAL-08 75%, FAL-09 40% (2 of 5), FAL-10 12%, FAL-11 20%, FAL-12 10%, all 12/31. Unscored views to 12/14 and 12/15 in STATUS weekly section. No Will decision pending on this desk.
 
 ## MAIL STATE
-Card 008 session: inbox 1 -> 0 (WALTER lane, SIG-W-20261208-008). Packets out: TERRY, BRENT, HANS, HAWK; PROME memo card-008. Stops this session: oilandgasmiddleeast.com (403 JS gate, browser-style name), not retried.
-Inbox 0/0 after drain (inbox_census; was 1 top-level + 6 WALTER at drain time, 0 + 6 at launch). Packets out: TERRY, BRENT, HAWK; PROME memo.
+Weekly session: inbox 0 top-level + 2 WALTER -> 0 (inbox_census). Cards 013 acted, 014 info-only. BOARD scan: no other unlogged FALCON rows 12/05-12/08. Packets out: TERRY, BRENT, HAWK; PROME memo.
 
 ## PENDING PUSH / GIT
 Commits by exact path; NO push (PROME pushes).

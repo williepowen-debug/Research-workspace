@@ -43,3 +43,5 @@ receipt_date	correction_id	action	note
 2026-12-02T20:55Z	COR-20261202-03	NO-OP	scope=SPR item of card 031: FALCON logged nothing from 031 and holds no SPR figure, the SPR leg is BRENT's; 
 2026-12-02T20:55Z	COR-20261202-04	NO-OP	scope=NGF27 figure of card 028: FALCON logged nothing from 028 before the correction, and KB-598 and KB-605 carry the corrected +3.4 pct on one-minute closes 13:40 to 13:46 ET, cause unknown, not tied to the GLASGOW strike; 
 2026-12-06T02:43Z	COR-20261205-06	APPLIED	artifact=AGENTS/FALCON/domain/vessel-incidents/VESSELS.tsv#VI-2026-0125; validation_ref=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-634; Mehr withdrawal already carried 12/05 (KB-625); injured-crew conflict marked on VI-0125 and VI-0128, not merged; commit 3a33005673
+2026-12-08T17:47Z	COR-20261208-13	APPLIED	artifact=AGENTS/FALCON/domain/vessel-incidents/VESSELS.tsv#VI-2026-0132; validation_ref=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-654; 
+2026-12-08T17:47Z	COR-20261207-10	APPLIED	artifact=AGENTS/FALCON/domain/vessel-incidents/VESSELS.tsv#VI-2026-0118; validation_ref=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-654; 
