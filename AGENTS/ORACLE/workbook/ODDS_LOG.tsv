@@ -4491,6 +4491,7 @@ ts	slug	label	tier	yes_prob	volume	liquidity	d1	d7	end	thin
 2026-12-08T15:15Z	0-ships-transit-hormuz-on-any-date-byptpt-20260626172559966	Hormuz 0-ships closure (by-date)	T2	1.0	529115.2748769999	None	0.955	0.9295	2026-08-01	False
 2026-12-08T15:15Z	will-the-us-officially-declare-war-on-iran-by-december-31-2026-746	US declares war on Iran by Dec 31	T2	0.011	1015091.322946	102889.90299	-0.0025	-0.0015	2027-01-01	False
 2026-12-08T15:15Z	bab-el-mandeb-strait-effectively-closed-by	Bab el-Mandeb closed (by-date)	T2	0.023	2393560.1978069996	72946.29482	-0.003	-0.0115	2027-01-01	False
+2026-12-08T15:15Z	bab-el-mandeb-strait-effectively-closed-by	Bab el-Mandeb closed (by-date)	T2	0.023	2393560.1978069996	72967.09282	-0.003	-0.0115	2027-01-01	False
 2026-12-08T15:15Z	us-x-iran-diplomatic-meeting-by-december-31-2026-20260922	US-Iran senior diplomatic meeting by 12/31	T2	0.065	1065012.734532	35574.0881	-0.01	-0.04	2026-12-31	False
 2026-12-08T15:15Z	us-x-iran-effective-ceasefire-by-november-30-20261108	US-Iran 2-week pause begins by 11/30	T2	0.846	936195.061987	14192.10123	0.0665	-0.049	2026-11-30	False
 2026-12-08T15:15Z	us-x-iran-effective-ceasefire-by-december-31-20261108	US-Iran 2-week pause begins by 12/31	T2	0.9085	742395.742964	55712.55734	0.0345	-0.0265	2026-12-31	False
