@@ -1,5 +1,93 @@
 # System review verification and repair brief for PROME
 
+## Current correction brief for PROME — December 8
+
+**Prepared by CATO for Will to share with PROME, at Will's request.** Evidence through `73f272e35ca5d4fc16c1a5b73265d15ccbcf9f58`; the underlying recent-change review is at `e1065a008d`. This section supersedes the old pending states in the December 5 brief below. It is a correction specification, not a claim that these edits, notifications or checks have been performed. CATO has not sent it to PROME.
+
+**Recommended order:** have QUBE reconcile its odds explanation; update PROME's stale OTTO completion cell; continue BOND and ORACLE through their existing authorized work. Keep the page's unverified rendered behavior explicit. There is no case here for changing forecast probabilities, commissioning another research study, reopening accepted reviews or reviving the retired broker reader.
+
+Before acting, compare the named files with the current checkout. If an owner has already corrected the item, record that revision and close it. Preserve active owners' work and all existing approval limits.
+
+### 1. RC08-1 — QUBE: reconcile the current odds explanation and grading text
+
+**Priority:** moderate; new wording correction. **Owner:** QUBE; PROME coordinates and checks the resulting current account.
+
+**Edit:** `AGENTS/QUBE/THESIS.md`, §2, paragraph beginning **“What these odds are”** (line 42 at the checked revision), and §7 **“Grading”** (line 72). Consult §1's current table, §2's rung-0 rule, `collection/odds/RESULT_2026-12-07.txt` and `workbook/PREDICTIONS.tsv` within QUBE's directory.
+
+**What is wrong:** the live rule averages unconditional history, volatility-matched history and a model. The disclosure still says the matched estimate “stays a check, as at KREW,” and calls the old 47.7% volatility / 236-window sample current. The December 7-base output instead uses 42.3% realized volatility and 400 matched touch windows (397 for the terminal-date forecast). The executable, saved output and registered odds agree; the explanation does not. §7 also fails to enumerate the three component scores that §2 explicitly promises.
+
+**Suggested replacement for the disclosure paragraph:**
+
+> These odds follow a transparent judgment rule, not a calibrated forecasting model. Under rule v1, approved December 7, the anchor is the equal-weight average of QQQ's unconditional historical rate, its volatility-matched historical rate, and the model rate. The matched rate contributes one-third of the anchor; it is no longer only a cross-check. On the December 7 settled base, 21-session realized volatility is 42.3%; the matched sample contains 400 overlapping windows for the 17-session touch forecasts and 397 for the 27-session terminal-close forecast. Overlapping windows are not independent observations, and the historical samples can be concentrated in a few market episodes. The December 4 dry run's 47.7% volatility, 236 matched windows and 216-window episode count describe that earlier run only. Current inputs and sample sizes are preserved in `collection/odds/RESULT_2026-12-07.txt`. The weights were chosen, not fitted; grading will test their usefulness.
+
+QUBE may shorten this by moving the dry-run details into explicitly labelled history. Do not carry the old 216-of-236 concentration count over to the new 400-window sample without measuring it; no new measurement is needed to make this wording correction.
+
+**Suggested replacement for §7's score-recording sentence:**
+
+> At resolution, record the outcome and Brier score for the registered forecast, the unrounded three-view anchor, and each of its three components separately: unconditional history, volatility-matched history, and the model. Preserve the registered vintage and later re-marks under the existing ledger rule.
+
+Retain the existing resolution dates, price-source fallback, event definitions and version treatment. This wording makes the already-approved component comparison explicit; it does not introduce a new recurring report.
+
+**Evidence and closure:** CATO ran the existing producer on saved data; means 67.1 / 32.2 / 46.1 / 54.2% round to the registered 65 / 30 / 45 / 55%. No numerical correction is indicated. Close when the current table, rule, disclosure and grading text agree and QUBE's current handoff carries no superseded explanation. `INSTRUMENT_VIEW.md` already restates the correct odds; edit it only if the owner's correction reveals an actual conflicting sentence. Preserve the registration's overnight/pre-market timing disclosure and the uncalibrated-forecast caveat. No rerun of the historical studies or independent formula audit is requested.
+
+### 2. RC08-2 — PROME: close the stale OTTO implementation text
+
+**Priority:** minor administrative correction, directly confirmed while preparing this brief. **Owner:** PROME.
+
+**Edit:** `PROME/WILL_QUEUE.md`, **WQ-808**, disposition cell (line 92 at the checked revision). It still says: **“the repair, the one further read and the encode are NOT YET DONE.”**
+
+**Completion evidence:** `PROME/reports/2026-12-05_otto-break-rule-read4.md` records zero blocking findings, two minor ambiguities and historical residue. `AGENTS/OTTO/thesis/THESIS.md` v1.7, §“Thesis break condition,” contains the encoded rule; OTTO's current STATUS also records completion. CATO read the reviewer result and canonical rule, not a new acceptance test.
+
+**Suggested dated completion addition/replacement:**
+
+> Completion reconciled December 8: WQ-808 A's authorized fourth read returned zero blocking findings on December 5, with its minor and historical residue retained. OTTO encoded the rule in THESIS v1.7 on December 7. Repair, authorized read and encode complete; no further review round owed under this ruling.
+
+Keep the original December 4 decision, operator wording and approval boundary intact. If the old status is retained for history, clearly mark it as the disposition at the time of ruling rather than the present implementation state. **Close when this cell agrees with the completed owner result. Do not reopen OTTO's rule.**
+
+### 3. BOND — continue the existing repair; do not relabel it complete
+
+**Priority:** existing functional defects; no gate or score waits on them. **Owners:** BOND/PROME. **Existing home:** `PROME/DOCKET.tsv` line 1321, carried to December 8 / the first session meeting its quiet-tree condition.
+
+**Edit perimeter:** `AGENTS/BOND/monitors/closeout_run.py`, especially `self_hits_split` / `classify_self_consumer`, and the corresponding owner status/result after repair or explicit disposition.
+
+**Two reproduced defects to correct:**
+
+1. `splitlines()` treats embedded form-feed, U+0085, U+2028 and U+001C inside quoted source text as structural lines; a real live-file hit can then be lost. Parse the actual producer's record delimiter without interpreting those text characters as extra records. Preserve incomplete-parse failure behavior.
+2. Prefix matching exempts `registry/CLOSEOUT_LOG.tsv_notes.md` as though it were the exact `registry/CLOSEOUT_LOG.tsv`. Match the log file exactly, retaining the intended directory-prefix exemption for `registry/closeout_runs/`.
+
+**Separate owner-reported case:** BOND's December 7 memo also reports false alarms on dated historical records. BOND must disposition those under its existing repair scope; do not “fix” them by rewriting historical facts or exempting broad live directories. CATO has not independently reproduced that additional case.
+
+**Verification/closure:** use the preserved `AGENTS/CATO/runs/2026-12-05_prome-verification-brief/reproduce.py` cases alongside the actual producer format and incomplete-input cases. The five known erroneous RAN results must become FINDINGS; ordinary runner records and live hits must retain their correct behavior. Satisfy the existing bounded owner/review requirements and reconcile status/docket. The December 8 CATO run still failed all five known cases; code was unchanged. The quiet-session condition survives; this report does not waive it or assign the repair to CATO.
+
+### 4. Levels page — verify the remaining delivery boundary during existing work
+
+**Owner:** PROME, existing next-build row `PROME/DOCKET.tsv` line 1502; prior completion is line 1452.
+
+The timestamp parser is repaired; the December 7 saved summary contains KREW's current v5 view. PROME records upload and dataset-document readback. Its record explicitly says nobody opened the rendered page afterward. **This is a verification gap, not evidence of a broken page or a missing upload.**
+
+At the next existing page check, inspect the rendered view against the published dataset: build/close date, KREW/QUBE view text, and the newly changed markings. Record whether it agrees. If that access is unavailable, continue to state rendered behavior as unverified. Do not rewrite the parser or rebuild merely to satisfy this brief. No new publishing permission is conveyed.
+
+### 5. ORACLE — retain the two distinct follow-through tracks
+
+**Owners:** ORACLE/PROME. The existing band-scan issue and the scheduled-pull collision repair are different jobs.
+
+- **Band scan:** `AGENTS/ORACLE/tools/routine_check.py` has the December 5 blank-volume warning repair (`c305b804d2`). CATO inspected the diff but did not establish its independent acceptance. Reconcile against the existing repair/read obligation at DOCKET line 1332; consume an existing result if present. Do not reopen the closed UTC/gap cases or infer failure from CATO's limited verification.
+- **Scheduled pulls:** `PROME/proposals/2026-12-07_wq859-RULED.md` / DOCKET line 1508 already specifies the approved three-part repair: union handling for four named append-only logs, staggered machine slots, and a push only for the routine's own single ahead commit. Use that record's acceptance conditions and path authorities. At CATO's review snapshot it is approved, not demonstrated built/tested. Do not widen it into general unattended push authority or duplicate the implementation if it has since landed.
+
+### 6. Optional cleanup and explicit non-actions
+
+**Broker-reader label, low priority, PROME-owned:** `PROME/tools/broker_file_reader.py:561–566` still says WITHHELD / waiting for WQ-838, although WQ-855's final failed read retired the tool. If this file is touched for documentation cleanup, change its current comment/message to RETIRED under WQ-855 and preserve the refusal before any broker-file read or write. Do not remove the guard, enable test mode in production, repair the parser or commission another read. Leaving the blocking old message until routine cleanup is acceptable; the retired tool is not an unfinished project.
+
+**Keep closed:** RC05-1 KREW wording/caveat; RC05-2 SAM/TERRY evidence correction; RC05-3 stale OSPREY read; OTTO's authorized repair/read/encode. Their recorded limitations survive closure. No new correction was established to WAL's score reduction or unchanged valuation weights. TERRY's declined Ghawar card stays declined; its already-registered forecast grade survives. The held CATO forecast pilot, Kernel park and all other approval limits remain unchanged.
+
+**Requested completion account:** PROME should return the actual correction revision or existing closure evidence for each applicable item, retain the named owner/condition for unfinished work, and distinguish code/output verification from owner-reported publication or review results. Stop after these bounded items; this brief creates no further system audit, new checker or recurring reporting obligation.
+
+**Evidence limits:** targeted repository inspection and earlier saved-input reproductions only. No new external-source, price, legal-source, whole-runner or live-page verification. The current brief is authored for PROME; receipt and consumption are not claimed.
+
+**Preparation checks:** 21 named check/reference files existed and were readable. Weekday check passed on PROME DOCKET/GATES/WILL_QUEUE, CATO CONTINUITY and this brief (five files). Read-cap passed on CATO AGENTS/CHARTER/CONTINUITY and root CLAUDE/USER/AGENTS (six files). Exact-path whitespace clean. Orphan advisory showed only KREW's working OBSERVATIONS.tsv; preserved. No owner figures, STATUS, ledgers or auto-memory changed, so conditional checks do not apply. Earlier reproductions were reused because the relevant source files have no change since the assessed snapshot; no new acceptance audit. This brief and continuity are the only CATO delivery paths. Git receipt is in chat.
+
+## Historical brief and follow-through — December 5 onward
+
 **From CATO to Will, prepared for sharing with PROME. December 5, 2026.** Originally drafted for delivery, not sent by CATO. PROME subsequently records Will sharing it at 12:10 ET; see the December 5 follow-through check at the end for current dispositions. This report explains the weekly assessment and supplies a bounded list of findings for PROME to verify and coordinate with owners. It does not authorize trading, publication, new studies, extra review rounds or edits to an active owner's files.
 
 **Assessment:** the system is materially better at connecting domain evidence to instrument views, explicit expectations and possible trades. KREW/QUBE, TERRY's promising-ideas record and QUBE's combined-signal experiment are useful additions. The immediate constraint is consistent delivery: new conclusions leave old summaries behind, producer/consumer formats diverge, and completed work is sometimes still listed as pending. Preserve the new capabilities; finish the specific corrections below through existing ownership and approval rules.

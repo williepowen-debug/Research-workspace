@@ -2,7 +2,7 @@
 
 ## Next session
 
-**Orient and await Will.** [December 8 recent-change review](runs/2026-11-24_2244_recent-commit-accuracy.md#december-8--recent-commits-and-changes) completes the latest assignment. New RC08-1: QUBE's current disclosure retains the old odds rule/sample; owner wording correction recommended, no send or repair performed. [Earlier December 8 follow-through](runs/2026-12-05_prome-verification-brief/README.md#december-8-bounded-follow-through): SAM/TERRY closed; page saved output verified, publication/readback owner-reported, rendered page unverified; BOND remains with BOND/PROME for the first quiet-session repair/disposition and existing review. No unrelated work activated.
+**Orient and await Will.** [PROME correction brief, December 8](runs/2026-12-05_prome-verification-brief/README.md#current-correction-brief-for-prome--december-8) authored for Will to share; not sent by CATO. Specifies RC08-1 QUBE disclosure/grading edits, RC08-2 PROME's stale WQ-808 completion cell, existing BOND/ORACLE follow-through, page verification limits and optional retired-tool label cleanup. Owner repairs and sends were not performed. [Recent-change review](runs/2026-11-24_2244_recent-commit-accuracy.md#december-8--recent-commits-and-changes) retains the wider assessment; settled findings remain closed. No unrelated work activated.
 
 **Current judgment (December 8):** more testable instrument forecasts, better willingness to reduce unsupported bearish conviction, and actual finish/stop decisions on repair efforts. Forecast advantage and first-pass reliability remain unproved. Continue approved work and its existing grading; reconcile current explanations rather than add machinery. Advice, not a new ruling or recurring evaluation.
 
