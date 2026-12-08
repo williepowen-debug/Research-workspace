@@ -136,7 +136,7 @@ High on names and roles (filed exhibits). The per-bank holding question is unans
 
 ## Process report
 
-- **Searches:** about 30 EDGAR full-text queries (efts.sec.gov, via `scripts/sec_contact.py`), about 60 documents fetched; 4 web searches (standard ×2, extended ×2).
+- **Searches:** about 30 EDGAR full-text queries (efts.sec.gov, via `scripts/sec_contact.py`), 46 documents fetched; 4 web searches (standard ×2, extended ×2).
 - **Method:** text-stripped each exhibit, counted ~110 bank-name patterns, read title pages, signature pages and Schedule 2.01 where filed. Recipe: fetch the exhibit by accession, strip HTML, grep "as a Lender" and "Schedule 2.01".
 - **Data gaps:** per-lender commitments (omitted); syndicate holders after sell-down; SpaceX S-1 not read.
 - **Frustrations:** redlined amendments print struck and new numbers side by side (e.g. "$ 1 2 ,500,000,000"); amounts were read as old → new and are flagged where they rest on a redline.
