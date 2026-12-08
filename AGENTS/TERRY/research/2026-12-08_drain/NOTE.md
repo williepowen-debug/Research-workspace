@@ -89,3 +89,9 @@ Session: TERRY, Claude Code, Opus 5.5, desktop. 25 top-level packets at 12:38 ET
   4. Today's five desks added no new observation on the puts (NEXUS 12/08 § 3 D9). The 12/09 statement is the first dated read.
 - **Weight 0, recorded only:** the single 19.95M-share print at 12:26 ET (UNVERIFIED, one vendor, OBS-KRW-106), and the 242,828 option contracts (81% puts, 96th percentile; open or close unknown until OCC posts, OBS-KRW-107).
 - No sell, roll or expiry advice.
+
+## Addendum 16:37 ET: QUBE equal-weight correction: noted, no card change
+
+- **Packet:** `inbox/processed/2026-12-08_from-QUBE_equal-weight-reading-corrected.md` (818181bedd). QQEW changed its index on 2025-12-22 to a 50-name basket. On the indexes (^NDXE vs ^NDX, Yahoo, one vendor), equal weight beat cap weight by +4.95% over 63 sessions (96th percentile) as of 12/08. This supports QUBE's P4 ("a chip correction, not a market one"), which is still SEEN and untested.
+- **QUBE's view is unchanged** in direction, horizon, levels and odds (QUB-01 55, -02 65, -03 30, -04 45). So no view-change answer is owed and the QQQ card (IDEA-QQQ-BOUNCEPUT-DEC08) is unchanged. Its §6a already names P4 as the shared antecedent. No TERRY file cited the QQEW figures (grep, 12/08).
+- **For the 12/09 trigger check:** QUBE's 12/09 straddle band is 637.24–662.22. Its top sits inside the card's 652–664 trigger band, so a one-straddle up day on FOMC day reaches the band.
