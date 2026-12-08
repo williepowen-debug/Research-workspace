@@ -1,0 +1,23 @@
+['adjustedCurrentlyOutstanding', 'currentlyOutstanding', 'daysIssueToMaturity', 'maturingDate', 'maturingSecuritiesType', 'maturityDate', 'totalMarketableAmountOutstanding', 'unadjustedCurrentlyOutstanding']
+2026-12-01 2026-11-25 Bill 17-Week  offer 75 acc 0.0 matByType - 2026-12-01
+2026-12-01 2026-11-25 Bill 4-Week  offer 105 acc 0.0 matByType - 2026-12-01
+2026-12-01 2026-11-25 Bill 8-Week  offer 100 acc 0.0 matByType - 2026-12-01
+2026-12-03 2026-11-30 Bill 13-Week  offer 95 acc 0.0 matByType - 2026-12-03
+2026-12-03 2026-11-30 Bill 26-Week  offer 82 acc 0.0 matByType - 2026-12-03
+2026-12-03 2026-12-01 Bill 6-Week  offer 90 acc 0.0 matByType - 2026-12-03
+2026-12-08 2026-12-02 Bill 17-Week  offer 75 acc 0.0 matByType - 2026-12-08
+2026-12-08 2026-12-03 Bill 4-Week  offer 100 acc 0.0 matByType - 2026-12-08
+2026-12-08 2026-12-03 Bill 8-Week  offer 95 acc 0.0 matByType - 2026-12-08
+2026-12-10 2026-12-07 Bill 13-Week  offer 95 acc 0.0 matByType - 2026-12-10
+2026-12-10 2026-12-07 Bill 26-Week  offer 82 acc 0.0 matByType - 2026-12-10
+2026-12-10 2026-12-08 Bill 6-Week  offer 90 acc 0.0 matByType - 2026-12-10
+2026-12-15 2026-12-09 Bill 17-Week  offer 75 acc 0.0 matByType - 2026-12-15
+2026-12-15 2026-12-10 Bond 29-Year 11-Month  offer 22 acc 0.0 matByType - 2026-12-15
+2026-12-15 2026-12-07 Note 3-Year  offer 58 acc 0.0 matByType - 2026-12-15
+2026-12-15 2026-12-10 Bill 4-Week  offer 100 acc 0.0 matByType - 2026-12-15
+2026-12-15 2026-12-10 Bill 8-Week  offer 95 acc 0.0 matByType - 2026-12-15
+2026-12-15 2026-12-08 Note 9-Year 11-Month  offer 39 acc 0.0 matByType - 2026-12-15
+2026-12-17 2026-12-14 Bill 13-Week  offer 0 acc 0.0 matByType - 
+2026-12-17 2026-12-14 Bill 26-Week  offer 0 acc 0.0 matByType - 
+2026-12-17 2026-12-15 Bill 6-Week  offer 0 acc 0.0 matByType - 
+{'2026-12-01': 280, '2026-12-03': 267, '2026-12-08': 270, '2026-12-10': 267, '2026-12-15': 389, '2026-12-17': 0}

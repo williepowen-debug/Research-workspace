@@ -49,3 +49,14 @@
 - CoreWeave loan: NO watch (Will 12/03); WQ-831 C: no entry until a source says priced, allocated or filed. Grade a closing 8-K only if it arrives through normal intake.
 *Prior NEXT SESSION block rotated verbatim to `archive/status_snapshots/STATUS_rotated_2026-12-05.md` (crc32 903af75f).*
 
+
+
+## Rotated 2026-12-08 15:39 ET (forward-look session, DOCKET line 1529)
+
+### Header (crc32 ad0e181e)
+
+**Last Updated:** 2026-12-08 15:13 ET (LIQUID, PROME prome-92 launch on Will's word 15:03 ET, D:L1525 'is credit right to be calm'; desktop, Claude Code / Opus 5.5). **12/07 credit cell graded (FRED first-published): HY 363 (+8), BB 217 (+7), B 399 (+11), CCC 1,364 (+6), IG 96 (+2), BBB 121 (+3): widening led by B and BB, CCC flat. GATE-LIQ-069 L1 NOT FIRED but 3 bp away (BB 217 vs 220; the CCC-flat half met for the first time this episode); L4 NOT FIRED (worst APLD −9.04%). RED decoupling test NOT MET (S&P fell on 12/07). Funding calm: SOFR99 − IORB +9 bp [12/07], facility $0.106B 12/08; 079 NOT ARMED. History: HY has moved as much as an S&P fall of about 7% usually brings (103 bp over its 12-month low; median 100) and far less than a chip crash (17th percentile of chip-crash days) → `research/2026-12-08_is-credit-calm/NOTE.md`, KB-LIQ-172. DTCC 12/07 file still owed Thu 12/10 (D:L1497), not read.** Inbox 0 (9 drained 12/08: 8 WALTER, 1 PROME). Last real data refresh: 2026-12-08 (FRED first-published 12/07 cells 15:06 ET; NY Fed API SOFR 12/07 and repo operations 12/08, 15:09 ET; vendor intraday 15:07 ET). Prior header rotated verbatim (crc32 e89765af).
+
+### §1 Funding paragraph (crc32 b2dc2a47)
+
+**Funding:** **SOFR (NY Fed API, read 15:09 ET 12/08):** 3.91 [12/04] (99th 3.98), **3.91 [12/07] (1st 3.86, 99th 3.99, $3,204B)**; IORB 3.90. SOFR99 − IORB +8 [12/04], **+9 bp [12/07]**. **Facility:** 12/07 $0 (08:15) and $0.008B (13:30); **12/08 $0 (08:15) and $0.106B (13:30)**; overnight reverse repo 12/08 $0.481B. 4-week bill 4.10 [12/04] (+20 over IORB, the hike priced; 4.10 to 4.13 for two weeks, no bill dislocation). **H.4.1 as-of Wed 12/02 (next Thu 12/10):** primary credit $9.125B (+$0.239B); secondary $0; reserves week average $2,905.4B (WRESBAL, −$58.2B, $105B above $2.8T); Treasury General Account $962.7B (+$60.7B). **Read: funding calm on every measure I hold (unscored).** Forward view (not a gate, unscored): SOFR99 − IORB under +30 on every non-calendar day through 12/11 about 90% (a +25 bp hike on 12/09 priced at 98 on ORACLE's read; the gate is date-matched to IORB, so the reset alone is not a spread move); a facility draw of $5B or more on 12/15 or 12/16 about 40%. I change on SOFR99 at or above IORB + 20 bp on an ordinary day before 12/15, or a draw of $10B or more off a settlement date. Prior paragraph rotated verbatim (crc32 0ab61820).

@@ -80,3 +80,5 @@ Swap-line tool/letter WITHHELD; ETF issuer histories recoveredOctober14. Prior f
 | 2026-12-09 | December FOMC decision (December 8-9) | CONFIRMED: exact criteria/outcome/source limits in machine row |
 | 2026-12-15 | CONDITIONAL on federal funding (lapse from Sat 12/12 possible, PROME 12/08 notice; Treasury's lapse plan not read) — TIC release, 16:00 ET (October data) | DATA_RELEASE: exact criteria/outcome/source limits in machine row |
 | 2026-12-31 | Year-end funding turn | CONFIRMED: exact criteria/outcome/source limits in machine row |
+| 2026-12-11 | NY Fed Desk Treasury schedule for 12/12/2026 to 1/13/2027 (about the ninth business day): do reserve-management purchases restart? | ESTIMATED: exact criteria/outcome/source limits in machine row |
+| 2026-12-16 | LIQ-12 resolves: Standing Repo total accepted on 12/15 + 12/16 (tax date and coupon settlement) | CONFIRMED: exact criteria/outcome/source limits in machine row |
