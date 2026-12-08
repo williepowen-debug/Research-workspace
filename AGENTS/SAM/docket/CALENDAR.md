@@ -1,5 +1,7 @@
 # SAM CALENDAR
 
+**Updated December 8, 2026 09:27 EST (SAM due-row wake, PROME prome-92, DOCKET line 1400): three rows resolved and removed, in sync with `CATALYSTS.tsv`.** End-November reserves (MOF 12/7, PRIMARY): $1,168,458M (−$10,661M); deposits $151,645M (+$972M), securities $831,063M (−$3,492M). 30Y auction 12/8 (#92): BTC 4.432×, tail 1.3bp ⇒ AMBIGUOUS on the 9/11 bars (MOF). Q3 GDP 2nd prelim −0.8% annualized (prelim −0.1%; Nikkei, Xinhua, Reuters relays). Record: `../research/outputs/2026-12-08_due-row/READ.md`.
+
 **Updated December 5, 2026 21:48 ET (SAM catch-up, PROME prome-ba): two Dec-3 rows resolved and removed, one added, in sync with `CATALYSTS.tsv`.** 10Y auction 12/3 (#385) BTC 3.303×, tail 1.8bp, orderly (MOF). MOF weekly 11/22–28 foreign LT debt −¥37.1B (inside the ¥1.5T bar). Added: ~12/7 JST end-November reserves (INFERRED date). USD/JPY 12/3 and 12/4 sessions both CLOSE above 160 (STATUS § KEY THRESHOLDS).
 
 **Updated November 30, 2026 09:4x ET (SAM, PROME spawn D:L1277): two Nov-30 rows resolved and removed, one added, in sync with `CATALYSTS.tsv`.** MOF monthly total 10/29–11/26 = **¥0** (MOF `feio/monthly/20261130e.html`). BOJ December purchase dates published (`mpr261130a.pdf`): per-auction sizes unchanged, 25Y+ on 12/2 and 12/16, SAM-33 falsifier un-fired. Added: Dec-1 BOJ press-conference transcript. CFTC 11/24 not published at 09:41 ET (boot-wired weekly; no row).
@@ -22,9 +24,6 @@
 
 | Date | Event | What to Check | Threshold / Signal | Who Cares |
 |---|---|---|---|---|
-| 🟡 ~Mon Dec 7 2026 (JST) | Japan foreign reserves, end-November (MOF) | Deposits vs securities lines | Funding question: deposits ($150.7B at 10/31) fund a first operation; a securities fall is where Treasury sales could show *(date INFERRED from the monthly pattern, not read)* | SAM,LIQUID,BOND |
-| 🟠 Tue Dec 8 2026 | JGB 30Y auction | BTC, tail vs frozen bars | Long-end demand floor test (30Y 11/10 and 20Y 11/18 SOFT) *(OBSERVED)* | SAM,BOND,LIQUID |
-| 🟡 Tue Dec 8 2026 | ESRI GDP Jul-Sep 2nd preliminary, 08:50 JST | Revision vs 1st preliminary | Descriptive *(OBSERVED)* | SAM |
 | 🟠 Wed Dec 9 2026 | FOMC decision (Dec 8-9, SEP meeting) | Rate, dots, dissents | Fed path for the yen differential and 12/18 *(OBSERVED, Fed calendar)* | SAM,HENRY,LIQUID |
 | 🟡 Thu Dec 10 2026 | JGB 5Y auction | BTC, tail | Descriptive *(OBSERVED)* | SAM |
 | 🟡 Thu Dec 10 2026 | US CPI, November, 08:30 ET | Headline / core | Descriptive; US leg of the differential *(date SECONDARY: BLS 403 to automation; re-verify)* | SAM,HENRY |

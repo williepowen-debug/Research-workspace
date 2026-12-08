@@ -8,6 +8,50 @@
 
 ---
 
+## 🧊 STATUS header, View/Waiting/Change/BOJ rows, LIVE MARKET DATA (USD/JPY, crosses, OIS, JGB, auctions, differential, Brent, FXY), INTERVENTION STATUS, KEY THRESHOLDS (160, JGB) and WHAT TO WATCH rows as of 2026-12-05 21:48 ET — rotated out 2026-12-08 at the due-row wake (verbatim, no edits; superseded, not current)
+
+**Last written: 2026-12-05 21:48 ET (`date`), CATCH-UP** — desktop, PROME prome-ba catch-up launch (Will 12/5 21:36 ET), Opus 5.5, $0, no sub-agents: CATO RC05-2 correction (yen note narrowed, TERRY told); inbox 12 drained; boot refresh; 12/3 and 12/4 sessions graded (both CLOSE above 160); US Treasury 12/3 readout read; CFTC 12/1; Totan 12/4 reviewed (Dec 94); LIQUID's half merged into the day-Tokyo-acts page. Detail → `research/outputs/2026-12-05_catchup/READ.md`. Prior write 2026-12-02 19:12 ET (→ `STATUS_ARCHIVE.md`, 12/5 rotation). Each table row keeps its own source clock. Reference detail (SoftBank Q2 record, older intervention evidence, SAM-33 October audit) → `STATUS_REFERENCE.md`.
+
+| **View** | **No Japan-led carry unwind** (re-tested 11/6, 11/10, 11/18, 11/25, 11/29, 12/5: unchanged). The live risk sits at **USD/JPY 160 and a Japan-funded MOF operation**, not an unwind. 🔴 **Four completed closes above 160 in a row (12/1 160.715 · 12/2 160.627 · 12/3 160.930 · 12/4 160.706), never under 160 since the 12/1 break; week +0.75% (a slow grind): the intervention leg is LIVE, not FIRED.** Words still at the 4/24 rung: Katayama after the 12/3 Bessent call, 'coordinate with a high sense of urgency', 'bold action' against rapid one-sided moves (her account, headlines); the **US Treasury readout (PRIMARY) says only 'discussed Japan's yen outlook and developments in currency markets', noting 'sound economic fundamentals'**. No rate check or operation reported. Speculators still net LONG yen but cut a third of it (CFTC **12/1 +90,615**, Δ −49,103, from the record +139,718), so the short-yen fuel of August 2024 is still absent. Thesis v1.7: no successor frame; **book FLAT** (last Will confirmation June 29; not a broker reconciliation). |
+
+| **Waiting on** | Each completed USD/JPY session vs 160 (12/1–12/4 graded: all closed above). Second-rung wording ('approaching' / Mimura 'last warning'), a reported rate check or operation. Japan November reserves (about Mon 12/7 JST, INFERRED). 30Y auction and Q3 GDP 2nd prelim 12/8; FOMC 12/9; SAM-33 ops 12/9, 12/16; CFTC as-of 12/8 (Fri 12/11); Diet end 12/12; Tankan 12/14; **BOJ decision and National CPI 12/18**; MOF monthly total ~12/30 (window 11/27 to about 12/25–12/28, INFERRED). TERRY's reads of the 12/2 packets and the 12/5 correction. Prior row (12/2) → `STATUS_ARCHIVE.md` (12/5 rotation). |
+
+| **What would change the view** | **FIRED 12/1: a completed close above 160 (leg live).** Open: a non-zero MOF total or an operation (the leg firing, not just live); a completed close back under 160 (leg dormant again); a 2%+ yen gap in a session (unwind check); a press-conference or Tankan signal against December; the 30Y back above 4.0% with a SOFT 12/8 auction. |
+
+| **BOJ December** | **SAM ~85% (unscored; SAM-43 registered 12/2 at 85%, frozen) vs Totan 94% (12/4 15:15 JST; 95% on 12/2)**. A hold is the surprise. **Paths to 12/18 re-marked 12/5 (unscored): hike with no operation first ~70% (was ~75) · operation before 12/18 ~15% (was ~10) · hold ~15%; after a hold, an operation within two weeks ~65% (SAM's conditional estimate, one precedent, April).** Why: four closes above 160 in a slow grind (both 2026 operations followed slow weeks), a US–Japan call on the yen, speculators leaving the long side; held down by first-rung words, a readout that endorses nothing, and specs still net long → `research/outputs/2026-12-05_catchup/READ.md` §5. **A priced December rise should not be expected to lift the yen beyond the day:** all three rises since Dec 2025 were followed by a weaker yen at 5/10/20 sessions (+0.6% to +1.7%); two of the three had recorded near-full pre-pricing (Dec 2025 not established; corrected 12/5, CATO RC05-2); US 2Y +125bp vs JGB 2Y +73bp since Dec 2025 → `research/outputs/2026-12-02_evening/WHY_HIKES_DID_NOT_LIFT_YEN.md`. 12/2 marks → `STATUS_ARCHIVE.md` (12/5 rotation). |
+
+| USD/JPY, completed London-label sessions | 🔴 **12/4 160.706 CLOSE (H 161.166 / L 160.367; 22 bars to the Friday close)** · 🔴 **12/3 160.930 CLOSE (H 161.045 / L 160.180; 24 bars)** · 12/2 160.627 (H 161.478 / L 160.415) · 12/1 160.715 (H 160.896 / L 159.502) · 11/27 159.515 | Own 1h bars pulled 12/05 by SAM, identical to `workbook/USDJPY.tsv` (`usdjpy.py`, 60-session hourly cross-check). Grades: 12/1, 12/2 records in `research/outputs/2026-12-0{1,2}_usdjpy160/`; 12/3–12/4 in `research/outputs/2026-12-05_catchup/READ.md` §2. ⚠️ `fetch.py` daily is unreliable for sessions. |
+
+| Crosses (vendor `regularMarketPrice`, not sessions) | AUDJPY 105.80 · GBPJPY 208.71 (12/4 ~22:28Z) · EURJPY 173.25 (12/5 14:06Z, weekend quote) | Boot 12/5; not a synchronized attribution study. |
+
+| BOJ meeting OIS **12/4 15:15 JST** (Totan, SAM visual review 12/5, SHA `e9464ee0…`) | **Dec 94% / OIS 1.4638% (diff 0.2361); Jan 11%; Mar 56%; Apr 21%; Jun 28%; cumulative Jan 1.06, Apr 1.82, Jun 2.10 hikes** · 12/2 15:15 JST: Dec 95 / OIS 1.4663 / Jan 8 / Mar 57 / Apr 25 / Jun 29 | Base 1.2277 unchanged; each difference = OIS step within rounding; `--no-write` validated, 5 rows ingested. Incremental 25bp equivalents ≠ probabilities; counts ≠ probabilities. Indicative OTC medians, JST assumed. Valid to the 12/18 decision; four-day age limit (next review by ~12/8). |
+
+| JGB curve, **MOF 12/3** | **10Y 2.810 / 30Y 4.039 / 40Y 4.112%** (2Y 1.862 / 5Y 2.193 / 20Y 3.726) · 12/2 2.783 / 3.996 / 4.084 · 12/1 2.724 / 3.937 / 4.035 · 11/26 30Y 3.956 | MOF basis. 30Y back above 4.0 (first since 11/20; peak 4.082 on 11/18). Gradual, not disorderly. Vendor on-the-run prints are a separate basis. |
+
+| Auctions | **10Y 12/3 (#385): BTC 3.303×, lowest 2.797 / average 2.779%, tail 1.8bp, orderly** · 2Y 11/30: BTC 3.478×, tail 1.1bp · 40Y 11/25: BTC 2.625× (lowest of four 2026 40Y prints) · 20Y 11/18: tail 2.6bp → SOFT (tail leg) · 30Y 11/10: SOFT both legs | MOF. Next long-end tests: **30Y 12/8**, 20Y 12/17. Script label 'Orderly' ≠ the registered grade. |
+
+| US–JP differential, **12/3** (`rate_differential.py`) | **5Y 2.727pp / 10Y 2.270pp** (US 4.92 / 5.08; JP 2.193 / 2.81) · 11/24 2.549 / 2.129 | Wider this week. HENRY/BOND own the US leg. |
+
+| Brent (vendor) | BZ=F **$91.63** (12/4 21:59Z, vendor, not a settle) | ⚠️ `oil_roll_check.py` FAIL CLOSED at boot 12/5 (contract symbols unresolved): no percentage across the window. Oil-benchmark repair owed. BRENT owns marks. |
+
+| FXY / options | FXY **57.06** (12/4 21:00Z, vendor). FXY options snapshot **12/5**: 12/18 ATM IV **13.97%** (11/29 13.16%; RR flagged implausible) | Read sign, not level (KB-183). VIX not pulled this session (HENRY owns US vol). |
+
+🆕 **12/5 (through the 12/4 close): leg LIVE, not FIRED; words still on the first rung.** 12/3 Katayama–Bessent online call (~09:00 ET). **US Treasury readout (PRIMARY, `home.treasury.gov/news/press-releases/sb0703`, read 12/5):** "Noting the importance of sound economic fundamentals, Secretary Bessent and Minister Katayama also discussed Japan's yen outlook and developments in currency markets." No coordination, urgency or intervention wording. **Katayama's account (headlines, SECONDARY):** agreed to coordinate on FX "with a high sense of urgency"; bold action against rapid one-sided moves. No rate check or operation reported 12/3–12/4. On 2026's ladder: 4/24 rung ('decisive'), not the 4/30 rung ('the time is approaching' + Mimura's 'last warning'). The readout is a US mention of the yen, not a statement of support: the playbook's US-statement trigger (→ ~30%) is not met. → `research/outputs/2026-12-05_catchup/READ.md` §3.
+
+| USD/JPY 160 / <155 / <147 | 🔴 **12/3 CLOSE ≈160.930 and 12/4 CLOSE ≈160.706: TOUCH YES, CLOSE YES; four closes above 160 in a row (12/1–12/4), never under 160 since the 12/1 session; no new signal (continuation of the 12/1 break, signalled via WALTER)**. Records: 12/1 `research/outputs/2026-12-01_usdjpy160/GRADE_160_20261201.md`; 12/2 `research/outputs/2026-12-02_usdjpy160/GRADE_160_20261202.md`; 12/3–12/4 `research/outputs/2026-12-05_catchup/READ.md` §2. Investigation levels; no automatic entry. DOCKET line 1378 closes this row out at 12/18. |
+
+| JGB 10Y 2.40 / 30Y 4.0% | 10Y **2.810** above; **30Y 4.039, back above 4.0** (MOF 12/3; 3.937 on 12/1). Next long-end tests: 30Y auction 12/8, 20Y 12/17. SAM-33's activation (August) is historical and stays lifted. |
+
+| JGB 30Y 4.5% | **46.1bp away** (MOF 12/3); disorderly-impairment mechanism contested. |
+
+| Dec-1 to Dec-4 | ✅ Sessions 12/1–12/4 graded: all CLOSE above 160. ✅ Totan 12/2 (95) and 12/4 (94) reviewed. ✅ Katayama 12/2 graded (4/24 rung); ✅ 12/3 Bessent call: US readout read (mention, not support). ✅ 10Y auction 12/3 orderly. ✅ MOF weekly 11/22–28 −¥37.1B. ✅ CFTC 12/1 +90,615 (Δ −49,103). ✅ LIQUID's half merged (day-Tokyo-acts page complete). |
+
+| ~Dec-7 (JST, INFERRED) | Japan November-end foreign reserves (deposits vs securities; the funding question) |
+
+| Dec-8 / Dec-9 | **30Y auction** and Q3 GDP 2nd prelim (12/8) · FOMC decision; SAM-33 ops (12/9) |
+
+---
+
 ## 🧊 STATUS header, View/Waiting/BOJ rows, LIVE MARKET DATA, INTERVENTION STATUS, KEY THRESHOLDS and WHAT TO WATCH as of 2026-12-02 19:12 ET — rotated out 2026-12-05 at the catch-up (verbatim, no edits)
 
 **Last written: 2026-12-02 19:12 ET (clock, `date` 19:12), CLOSEOUT** — desktop, Will-launched SAM window (PROME prome-99), Opus 5.5, $0, closed out on PROME's word: Totan 12/2, Katayama graded, intervention playbook, SAM-43, 12/2 graded (CLOSE ≈160.627), rises-and-the-yen (item 3), CFTC API-first, day-Tokyo-acts page, supply dates; detail → MEMORY LAST SESSION. Prior write 2026-12-01 19:02 ET. Each table row keeps its own source clock. Superseded header and view blocks → `STATUS_ARCHIVE.md`; reference detail (SoftBank Q2 record, older intervention evidence, SAM-33 October audit) → `STATUS_REFERENCE.md`.

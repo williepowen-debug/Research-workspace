@@ -1,7 +1,4 @@
 date	event	what_to_check	threshold_signal	priority	who_cares	notes	type
-2026-12-07	Japan foreign reserves, end-November (MOF)	Deposits vs securities lines	Funding question: deposits fund a first operation; a securities fall is where Treasury sales could show.	🟡	SAM,LIQUID,BOND	Date INFERRED from the monthly pattern (JST), not read; added 12/5 catch-up.	external
-2026-12-08	JGB 30Y auction	BTC, tail vs frozen 9/11 bars	Long-end demand floor test; 30Y 11/10 SOFT, 20Y 11/18 SOFT.	🟠	SAM,BOND,LIQUID	MOF Dec calendar OBSERVED 11/29.	external
-2026-12-08	ESRI GDP Jul-Sep 2nd preliminary, 08:50 JST	Revision vs 1st preliminary	Descriptive.	🟡	SAM	ESRI OBSERVED (KOYOMI Run 23).	external
 2026-12-09	FOMC decision (Dec 8-9, SEP meeting)	Rate decision, dots, dissents	Fed path context for the yen differential and the 12/18 BOJ decision	🟠	SAM,HENRY,LIQUID	OBSERVED Fed calendar 2026-11-30 (KOYOMI Run 25; SAM accepted 11/30)	external
 2026-12-10	JGB 5Y auction	BTC, tail	Descriptive.	🟡	SAM	MOF Dec calendar OBSERVED 11/29.	external
 2026-12-10	US CPI, November, 08:30 ET	Headline/core vs consensus	Descriptive; US-leg input to the differential	🟡	SAM,HENRY	Date SECONDARY: BLS 403 to automation 2026-11-30, via a search result quoting BLS; re-verify at primary (KOYOMI Run 25; SAM accepted 11/30)	external

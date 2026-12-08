@@ -8,6 +8,10 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-12-08 (09:27 EST) — TIMELINE block 12/7–12/8 (v1.7 unchanged)
+
+- New TIMELINE block: 30Y auction 12/8 graded AMBIGUOUS (BTC 4.432×, tail 1.3bp); 12/7 fifth close above 160 (160.339, easing); Takaichi 12/7 first rung; end-November reserves (deposits $151.6B); Totan 96. Old view → new view: long end 'thinner demand at these yields' (two SOFT prints in November) → counterevidence from one strong-cover auction, not FIRM; unscored 20Y 12/17 no-SOFT ~65% added. Paths to 12/18 unchanged (70 / 15 / 15).
+
 ## 2026-12-05 (21:50 ET) — TIMELINE block 12/3–12/4 and a dated correction (v1.7 unchanged)
 
 - New TIMELINE block: four closes above 160, the 12/3 Katayama–Bessent call (US readout: a mention, not support), CFTC 12/1, Totan 94. Old view → new view (unscored paths): operation before 12/18 ~10% → ~15%; hike with no operation ~75% → ~70%; hold ~15% unchanged.
