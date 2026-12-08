@@ -1,0 +1,6 @@
+# FALCON -> BRENT: weekly review 12/08 (written 2026-12-08 12:48 EST)
+
+**Signal:** Facility sweep advanced to 12/07 with one BACKFILL: a Houthi drone hit a civilian gas plant in Khamis Mushait on 12/01, limited fire, operational capacity not affected (coalition via AP, Gulf News 12/01), missed by my 12/02 sweep (GI-20261201-KHAMIS, KB-655). The 12/08 Khamis Mushait target is, per a Ministry of Energy official (SPA via Asharq Al-Awsat), an **LPG station**: fire controlled, some operations suspended as a precaution, services continued, four workers injured. Neither is crude; my production rung (D 85->92) and FAL-08 do not move.
+**Detail:** UKMTO 236/237 primary texts (via Will's email, WALTER card 013): the 12/07 hulls were hit at 09:15Z (tanker, no damage) and 16:32Z (UMM SLAL, 9 NM NE Khasab, fire). UKMTO 238: a cargo ship fired on by a small craft 103 NM SE of Nishtun 12/08, piracy-class, no damage, not Houthi. PortWatch: Hormuz AIS slice 2 of 88 on 12/06 (DEEPENING); bypass HOLDING, Fujairah trail-14d 103,343 t/d, Sohar 37,101, combined 140,444 vs floor 37,690 (print 12/04, the first that includes December). GATE-FALCON-001 leg 2 NOT MET (lowest 82.1% 12/02; 7-day total 80 at 12/07). Oil figures stay yours.
+**Source:** own reads 17:41-17:47Z 12/08; FALCON KB-654, 655, 657.
+**Priority:** 🟡
