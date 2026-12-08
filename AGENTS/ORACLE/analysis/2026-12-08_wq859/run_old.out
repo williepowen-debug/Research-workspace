@@ -1,0 +1,106 @@
+== Case 1: ordinary (up to date, no read today) -> reads and commits exactly as before
+    [rc=0] <no output>
+    [rc=0] <no output>
+  PASS: both versions exit 0
+  PASS: same four files committed as the old script (AGENTS/ORACLE/workbook/DISRUPTION_SUPPLY_SPREAD.tsv AGENTS/ORACLE/workbook/KALSHI_ODDS_LOG.tsv AGENTS/ORACLE/workbook/ODDS_LOG.tsv AGENTS/ORACLE/workbook/ROUTINE_RUNS.tsv )
+  PASS: same commit subject shape (ORACLE routine: daily pulls  (OK, PM 3 rows, Kalshi 2, +77.0pp))
+  PASS: one OK receipt row, tree clean
+    [rc=0] <no output>
+  PASS: second slot same day: silent exit, nothing changed
+== Case 2a: behind + clean, origin holds the other box's read for today -> pull, silent exit
+    [rc=0] <no output>
+    [rc=0] <no output>
+  PASS: silent exit 0
+  PASS: boxA now at origin/master, no second commit
+  PASS: exactly one receipt row (boxB's), tree clean
+== Case 2b: behind + clean, origin newer but no read today -> pull, read, commit on top of origin
+    [rc=0] <no output>
+  PASS: exit 0
+  FAIL: read commit sits directly on the pre-run origin tip, and (WQ-859 change 3) is now origin's tip  [REVISED check; the 11/09 form fails by design]  [cond: [ "$(git -C "$T/boxA" rev-parse HEAD~1)" = "$O4" ] && [ "$(origin_tip)" = "$(git -C "$T/boxA" rev-parse HEAD)" ]]
+  PASS: push dry-run is a fast-forward
+  PASS: one receipt row
+== Case 3: behind + dirty (tracked file elsewhere modified) -> skip, nothing touched
+    [rc=3] 2026-12-08T14:25Z DESKTOP-BC6EF81 oracle daily_pull: SKIP et_date=2026-12-08: behind origin/master by 1 and tracked files are modified or staged ( M AGENTS/OTHER/x.md ); not pulling over another desk's work
+  PASS: exit 3 with a named SKIP reason
+  PASS: git status / HEAD / diffs identical before and after
+  PASS: no tracked file touched (mtimes identical, ROUTINE_RUNS included)
+   (3b: staged instead of modified)
+    [rc=3] 2026-12-08T14:25Z DESKTOP-BC6EF81 oracle daily_pull: SKIP et_date=2026-12-08: behind origin/master by 1 and tracked files are modified or staged (M  AGENTS/OTHER/x.md ); not pulling over another desk's work
+  PASS: staged file: skip, state identical
+== Case 4: pull conflict (unpushed local commit conflicts with origin) -> abort, skip, as found
+    [rc=3] 2026-12-08T14:25Z DESKTOP-BC6EF81 oracle daily_pull: SKIP et_date=2026-12-08: behind by 1; git pull --rebase failed or stopped, rebase aborted: Auto-merging AGENTS/OTHER/x.md CONFLICT (content): Merge conflict in AGENTS/OTHER/x.md error: could not apply 6853b14... A local unpushed hint: Resolve all conflicts manually, mark them as resolved wi
+  PASS: exit 3 with a named SKIP reason
+  PASS: HEAD, status, diffs identical; no rebase in progress
+  PASS: no read taken, no receipt row
+  NOTE: mtimes changed on: AGENTS/OTHER/x.md (content identical; the rebase checkout + abort rewrote them)
+== Case 5: fetch fails (unreachable remote URL) -> skip, nothing touched
+    [rc=3] fatal: '/tmp/claude-1000/s/137260808175/scratchpad/wq859/oracle_sync_test.yCQD3E/synctest/does-not-exist.git' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+2026-12-08T14:25Z DESKTOP-BC6EF81 oracle daily_pull: SKIP et_date=2026-12-08: git fetch origin failed (rc=128)
+  PASS: exit 3 with a named SKIP reason
+  PASS: state and mtimes identical
+== Case 6: concurrent slot -> the existing flock still blocks it
+    [rc=0] <no output>
+  PASS: blocked slot exits 0 silently, no fetch/read/commit
+    [rc=0] <no output>
+  PASS: after the lock frees, the next slot reads
+== Case 7 (extra): another session's rebase already stopped in this checkout -> skip, NOT aborted
+    [rc=3] 2026-12-08T14:25Z DESKTOP-BC6EF81 oracle daily_pull: SKIP et_date=2026-12-08: a rebase or merge is already in progress in this checkout (not ours; left alone)
+  PASS: skip; the foreign rebase is left in place untouched
+== Case 8 (extra): behind with only an UNTRACKED file -> pulls and reads; untracked file kept
+    [rc=0] <no output>
+  FAIL: read committed on top of the pre-run origin tip and pushed, untracked file intact  [REVISED check; the 11/09 form fails by design]  [cond: [ $RUN_RC -eq 0 ] && [ "$(git -C "$T/boxA" rev-parse HEAD~1)" = "$O4" ] && [ "$(origin_tip)" = "$(git -C "$T/boxA" rev-parse HEAD)" ] && [ -f "$T/boxA/AGENTS/OTHER/untracked.txt" ]]
+== Case 9 (extra): this checkout already holds today's read, origin newer -> silent exit, NO fetch/pull
+    [rc=0] <no output>
+    [rc=0] <no output>
+  PASS: silent exit; HEAD and origin/master ref unchanged (no fetch, no rebase of unpushed commits)
+== Case 10 (AC3): up to date, its own commit is the single one ahead -> pushes it; origin == HEAD
+    [rc=0] <no output>
+  FAIL: exit 0 with a PUSHED line naming its commit  [cond: [ $RUN_RC -eq 0 ] && printf "%s" "$RUN_OUT" | grep -q "PUSHED $(git -C "$T/boxA" rev-parse HEAD)"]
+  FAIL: origin/master equals HEAD; exactly one commit went up  [cond: [ "$(origin_tip)" = "$(git -C "$T/boxA" rev-parse HEAD)" ] && [ "$(git -C "$T/origin.git" rev-list --count "$O4"..master)" -eq 1 ]]
+  FAIL: the pushed commit is the routine's; tree clean  [cond: [ "$(git -C "$T/boxA" log -1 --format=%s origin/master | cut -c1-30)" = "ORACLE routine: daily pulls 20" ] && [ -z "$(git -C "$T/boxA" status --porcelain)" ]]
+== Case 11 (AC3): another desk's unpushed commit also ahead (2 ahead) -> no push, exits as today
+    [rc=0] <no output>
+  FAIL: exit 0 with NO PUSH: ahead 2  [cond: [ $RUN_RC -eq 0 ] && printf "%s" "$RUN_OUT" | grep -q "NO PUSH: ahead 2, behind 0"]
+  PASS: origin unchanged; both commits still local; read taken
+== Case 12 (AC3): origin moves during the read (behind at push time) -> no push
+    [rc=0] <no output>
+  FAIL: exit 0 with NO PUSH: ahead 1, behind 1  [cond: [ $RUN_RC -eq 0 ] && printf "%s" "$RUN_OUT" | grep -q "NO PUSH: ahead 1, behind 1"]
+  PASS: origin holds only B's commit; A's read stays local
+== Case 13 (neighbour): push refused as non-fast-forward after a clean fetch -> logged, left, never forced
+    [rc=0] <no output>
+  FAIL: exit 0 with a PUSH REFUSED line  [cond: [ $RUN_RC -eq 0 ] && printf "%s" "$RUN_OUT" | grep -q "PUSH REFUSED"]
+  PASS: push-side ref unchanged (not forced); read commit local; tree clean
+== Case 14 (neighbour): another session's rebase appears in the checkout during the read -> no push
+    [rc=0] <no output>
+  FAIL: no push; origin unchanged; the rebase marker left in place  [cond: [ $RUN_RC -eq 0 ] && printf "%s" "$RUN_OUT" | grep -q "NO PUSH: a rebase or merge is in progress" && [ "$(origin_tip)" = "$O4" ] && [ -d "$GD/rebase-merge" ]]
+== Case 15 (AC4): first box reads and pushes; the box whose slot is 30 min later exits without reading
+    [rc=0] <no output>
+  FAIL: box B (slot :15) pushed its read  [cond: printf "%s" "$RUN_OUT" | grep -q "PUSHED"]
+    [rc=0] <no output>
+  FAIL: box A (slot :45): silent exit 0, now at origin, no commit of its own  [cond: [ $RUN_RC -eq 0 ] && [ -z "$RUN_OUT" ] && [ "$(git -C "$T/boxA" rev-parse HEAD)" = "$(origin_tip)" ]]
+  PASS: one receipt row and one read's rows only (B's)
+== Case 16 (AC1, AC2): two clones append different rows to all four logs; second pull --rebase completes
+  PASS: pull --rebase rc 0, no rebase left in progress  
+  PASS: both row sets present in all four logs
+  PASS: each header line appears once; no conflict markers
+  PASS: CRLF seed rows of the mixed-ending log survive unchanged
+   (16c control: same appends WITHOUT the attribute -> the rebase stops, so the test can tell the two apart)
+  PASS: control: rebase stops on conflict without merge=union
+== Case 17 (AC1 end-to-end, 12/03 replay): both boxes take the read at one slot with the real routine
+    [rc=0] <no output>
+  FAIL: box B read, its push failed, commit stays local  [cond: printf "%s" "$RUN_OUT" | grep -q "PUSH REFUSED"]
+    [rc=0] <no output>
+  FAIL: box A read and pushed  [cond: printf "%s" "$RUN_OUT" | grep -q "PUSHED"]
+  FAIL: B's next pull --rebase completes: both reads kept (6 stub rows, 3 per box; receipts here are byte-identical, see 17b), headers once    [cond: [ $PRC -eq 0 ] && hdr_once "$T/boxB" && no_markers "$T/boxB" && [ "$(grep -c "stub-polymarket.*boxA" "$T/boxB/AGENTS/ORACLE/workbook/ODDS_LOG.tsv")" -eq 3 ] && [ "$(grep -c "stub-polymarket.*boxB" "$T/boxB/AGENTS/ORACLE/workbook/ODDS_LOG.tsv")" -eq 3 ]]
+   (17b BEHAVIOUR: a row both sides added byte-identically is kept ONCE; in this scratch both receipts share host and minute)
+  PASS: identical receipt rows collapsed to one copy (live receipts differ by host, so both are kept there)
+== Case 18 (neighbour, BEHAVIOUR): same row EDITED differently on both sides of a union file
+  PASS: completes SILENTLY and keeps BOTH versions (a duplicated row; union cannot tell an edit from an append)
+== Case 19 (neighbour, BEHAVIOUR): last line lacks a newline, both sides append after it
+  PASS: completes; each side's first row is GLUED to the unterminated line and that line is duplicated (writer-side defect; live logs end in a newline, checked 12/08)
+
+RESULT: 36 passed, 14 failed

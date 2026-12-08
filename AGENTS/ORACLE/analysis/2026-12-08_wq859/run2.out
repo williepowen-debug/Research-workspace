@@ -1,0 +1,114 @@
+== Case 1: ordinary (up to date, no read today) -> reads and commits exactly as before
+    [rc=0] <no output>
+    [rc=0] 2026-12-08T14:24Z DESKTOP-BC6EF81 oracle daily_pull: PUSHED 359c85ebbd2a6e32fc3af3431cd298aa8619b9d5 to origin/master (its own single commit)
+  PASS: both versions exit 0
+  PASS: same four files committed as the old script (AGENTS/ORACLE/workbook/DISRUPTION_SUPPLY_SPREAD.tsv AGENTS/ORACLE/workbook/KALSHI_ODDS_LOG.tsv AGENTS/ORACLE/workbook/ODDS_LOG.tsv AGENTS/ORACLE/workbook/ROUTINE_RUNS.tsv )
+  PASS: same commit subject shape (ORACLE routine: daily pulls  (OK, PM 3 rows, Kalshi 2, +77.0pp))
+  PASS: one OK receipt row, tree clean
+    [rc=0] <no output>
+  PASS: second slot same day: silent exit, nothing changed
+== Case 2a: behind + clean, origin holds the other box's read for today -> pull, silent exit
+    [rc=0] 2026-12-08T14:24Z DESKTOP-BC6EF81 oracle daily_pull: PUSHED dd7b6362ad74c4898d5a9fd0c7c8ded3ae2dd7ff to origin/master (its own single commit)
+    [rc=0] <no output>
+  PASS: silent exit 0
+  PASS: boxA now at origin/master, no second commit
+  PASS: exactly one receipt row (boxB's), tree clean
+== Case 2b: behind + clean, origin newer but no read today -> pull, read, commit on top of origin
+    [rc=0] 2026-12-08T14:24Z DESKTOP-BC6EF81 oracle daily_pull: PUSHED a8c7f8efb3eec1a4b45afd5939a9fb7d28246298 to origin/master (its own single commit)
+  PASS: exit 0
+  PASS: read commit sits directly on the pre-run origin tip, and (WQ-859 change 3) is now origin's tip  [REVISED check; the 11/09 form fails by design]
+  PASS: push dry-run is a fast-forward
+  PASS: one receipt row
+== Case 3: behind + dirty (tracked file elsewhere modified) -> skip, nothing touched
+    [rc=3] 2026-12-08T14:24Z DESKTOP-BC6EF81 oracle daily_pull: SKIP et_date=2026-12-08: behind origin/master by 1 and tracked files are modified or staged ( M AGENTS/OTHER/x.md ); not pulling over another desk's work
+  PASS: exit 3 with a named SKIP reason
+  PASS: git status / HEAD / diffs identical before and after
+  PASS: no tracked file touched (mtimes identical, ROUTINE_RUNS included)
+   (3b: staged instead of modified)
+    [rc=3] 2026-12-08T14:24Z DESKTOP-BC6EF81 oracle daily_pull: SKIP et_date=2026-12-08: behind origin/master by 1 and tracked files are modified or staged (M  AGENTS/OTHER/x.md ); not pulling over another desk's work
+  PASS: staged file: skip, state identical
+== Case 4: pull conflict (unpushed local commit conflicts with origin) -> abort, skip, as found
+    [rc=3] 2026-12-08T14:24Z DESKTOP-BC6EF81 oracle daily_pull: SKIP et_date=2026-12-08: behind by 1; git pull --rebase failed or stopped, rebase aborted: Auto-merging AGENTS/OTHER/x.md CONFLICT (content): Merge conflict in AGENTS/OTHER/x.md error: could not apply 0aa35f5... A local unpushed hint: Resolve all conflicts manually, mark them as resolved wi
+  PASS: exit 3 with a named SKIP reason
+  PASS: HEAD, status, diffs identical; no rebase in progress
+  PASS: no read taken, no receipt row
+  NOTE: mtimes changed on: AGENTS/OTHER/x.md (content identical; the rebase checkout + abort rewrote them)
+== Case 5: fetch fails (unreachable remote URL) -> skip, nothing touched
+    [rc=3] fatal: '/tmp/claude-1000/s/137260808175/scratchpad/wq859/oracle_sync_test.Oatdck/synctest/does-not-exist.git' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+2026-12-08T14:24Z DESKTOP-BC6EF81 oracle daily_pull: SKIP et_date=2026-12-08: git fetch origin failed (rc=128)
+  PASS: exit 3 with a named SKIP reason
+  PASS: state and mtimes identical
+== Case 6: concurrent slot -> the existing flock still blocks it
+    [rc=0] <no output>
+  PASS: blocked slot exits 0 silently, no fetch/read/commit
+    [rc=0] 2026-12-08T14:24Z DESKTOP-BC6EF81 oracle daily_pull: PUSHED c1c2d2a6f49804e24d2bf444d6207730cd3f0738 to origin/master (its own single commit)
+  PASS: after the lock frees, the next slot reads
+== Case 7 (extra): another session's rebase already stopped in this checkout -> skip, NOT aborted
+    [rc=3] 2026-12-08T14:24Z DESKTOP-BC6EF81 oracle daily_pull: SKIP et_date=2026-12-08: a rebase or merge is already in progress in this checkout (not ours; left alone)
+  PASS: skip; the foreign rebase is left in place untouched
+== Case 8 (extra): behind with only an UNTRACKED file -> pulls and reads; untracked file kept
+    [rc=0] 2026-12-08T14:24Z DESKTOP-BC6EF81 oracle daily_pull: PUSHED 11680fbdd8a4755e38b5a5ab4fad8578f3b391ed to origin/master (its own single commit)
+  PASS: read committed on top of the pre-run origin tip and pushed, untracked file intact  [REVISED check; the 11/09 form fails by design]
+== Case 9 (extra): this checkout already holds today's read, origin newer -> silent exit, NO fetch/pull
+    [rc=0] 2026-12-08T14:24Z DESKTOP-BC6EF81 oracle daily_pull: PUSHED 1371d66ee8a2f03886ac47e1453ea2aad661a764 to origin/master (its own single commit)
+To /tmp/claude-1000/s/137260808175/scratchpad/wq859/oracle_sync_test.Oatdck/synctest/origin.git
+ ! [rejected]        master -> master (fetch first)
+error: failed to push some refs to '/tmp/claude-1000/s/137260808175/scratchpad/wq859/oracle_sync_test.Oatdck/synctest/origin.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+    [rc=0] <no output>
+  PASS: silent exit; HEAD and origin/master ref unchanged (no fetch, no rebase of unpushed commits)
+== Case 10 (AC3): up to date, its own commit is the single one ahead -> pushes it; origin == HEAD
+    [rc=0] 2026-12-08T14:24Z DESKTOP-BC6EF81 oracle daily_pull: PUSHED 1371d66ee8a2f03886ac47e1453ea2aad661a764 to origin/master (its own single commit)
+  PASS: exit 0 with a PUSHED line naming its commit
+  PASS: origin/master equals HEAD; exactly one commit went up
+  PASS: the pushed commit is the routine's; tree clean
+== Case 11 (AC3): another desk's unpushed commit also ahead (2 ahead) -> no push, exits as today
+    [rc=0] 2026-12-08T14:25Z DESKTOP-BC6EF81 oracle daily_pull: NO PUSH: ahead 2, behind 0 of origin/master (pushes only when its own commit is the single one ahead); commit a5120e7786d9dc5e69424a4bc0a57dca0af5828d left local
+  PASS: exit 0 with NO PUSH: ahead 2
+  PASS: origin unchanged; both commits still local; read taken
+== Case 12 (AC3): origin moves during the read (behind at push time) -> no push
+    [rc=0] 2026-12-08T14:25Z DESKTOP-BC6EF81 oracle daily_pull: NO PUSH: ahead 1, behind 1 of origin/master (pushes only when its own commit is the single one ahead); commit cc8d314395a0603f209f825f2b271fbbf3e223c5 left local
+  PASS: exit 0 with NO PUSH: ahead 1, behind 1
+  PASS: origin holds only B's commit; A's read stays local
+== Case 13 (neighbour): push refused as non-fast-forward after a clean fetch -> logged, left, never forced
+    [rc=0] 2026-12-08T14:25Z DESKTOP-BC6EF81 oracle daily_pull: PUSH REFUSED (rc=1), left local, not retried, never forced: To /tmp/claude-1000/s/137260808175/scratchpad/wq859/oracle_sync_test.Oatdck/synctest/origin2.git  ! [rejected]        cc8d314395a0603f209f825f2b271fbbf3e223c5 -> master (fetch first) error: failed to 
+  PASS: exit 0 with a PUSH REFUSED line
+  PASS: push-side ref unchanged (not forced); read commit local; tree clean
+== Case 14 (neighbour): another session's rebase appears in the checkout during the read -> no push
+    [rc=0] 2026-12-08T14:25Z DESKTOP-BC6EF81 oracle daily_pull: NO PUSH: a rebase or merge is in progress in this checkout; commit cc8d314395a0603f209f825f2b271fbbf3e223c5 left local
+  PASS: no push; origin unchanged; the rebase marker left in place
+== Case 15 (AC4): first box reads and pushes; the box whose slot is 30 min later exits without reading
+    [rc=0] 2026-12-08T14:25Z DESKTOP-BC6EF81 oracle daily_pull: PUSHED 890dfef2e4193553e3815d56c245580032fccd07 to origin/master (its own single commit)
+  PASS: box B (slot :15) pushed its read
+    [rc=0] <no output>
+  PASS: box A (slot :45): silent exit 0, now at origin, no commit of its own
+  PASS: one receipt row and one read's rows only (B's)
+== Case 16 (AC1, AC2): two clones append different rows to all four logs; second pull --rebase completes
+  PASS: pull --rebase rc 0, no rebase left in progress  
+  PASS: both row sets present in all four logs
+  PASS: each header line appears once; no conflict markers
+  PASS: CRLF seed rows of the mixed-ending log survive unchanged
+   (16c control: same appends WITHOUT the attribute -> the rebase stops, so the test can tell the two apart)
+  PASS: control: rebase stops on conflict without merge=union
+== Case 17 (AC1 end-to-end, 12/03 replay): both boxes take the read at one slot with the real routine
+    [rc=0] 2026-12-08T14:25Z DESKTOP-BC6EF81 oracle daily_pull: PUSH REFUSED (rc=128), left local, not retried, never forced: fatal: '/tmp/claude-1000/s/137260808175/scratchpad/wq859/oracle_sync_test.Oatdck/synctest/nowhere.git' does not appear to be a git repository fatal: Could not read from remote repository.  Please make
+  PASS: box B read, its push failed, commit stays local
+    [rc=0] 2026-12-08T14:25Z DESKTOP-BC6EF81 oracle daily_pull: PUSHED 7d6680f6220255e59772e211b3c2ef73d10b1f90 to origin/master (its own single commit)
+  PASS: box A read and pushed
+  PASS: B's next pull --rebase completes: both reads kept (6 stub rows, 3 per box; receipts here are byte-identical, see 17b), headers once  
+   (17b BEHAVIOUR: a row both sides added byte-identically is kept ONCE; in this scratch both receipts share host and minute)
+  PASS: identical receipt rows collapsed to one copy (live receipts differ by host, so both are kept there)
+== Case 18 (neighbour, BEHAVIOUR): same row EDITED differently on both sides of a union file
+  PASS: completes SILENTLY and keeps BOTH versions (a duplicated row; union cannot tell an edit from an append)
+== Case 19 (neighbour, BEHAVIOUR): last line lacks a newline, both sides append after it
+  PASS: completes; each side's first row is GLUED to the unterminated line and that line is duplicated (writer-side defect; live logs end in a newline, checked 12/08)
+
+RESULT: 50 passed, 0 failed
