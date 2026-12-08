@@ -4,6 +4,10 @@
 
 ---
 
+## S79-d — 2026-12-08 15:4x ET (from `date`; desktop, Will's "go" after the owed-work sweep) — **RECESSION NUMBER 4–12% → 2–8%. No hypothesis weight moved; HOLD 72 · net-bear 68 unchanged.**
+
+- **P(NBER recession beginning in calendar 2026):** Old view (S60 11/06): "4–12%, two forces straddle it; re-derive at the 12/04 jobs report." New view: "2–8%, no point estimate. With 23 days left the number is a dating question: payrolls peaked in October on this vintage (Nov −6K, 3-mo 47K; BLS 12/04 via LABOR) and HY 363, CCC 1,364 [12/07] still meet the 9/6 table's credit clause, against claims 181K [w/e 11/28], U-3 4.0 and T10Y3M +0.67 [12/04]." The re-derivation was owed since 12/04 and missed at S76-b; found at the S79-b sweep. Crowd (PM 2.8, Kalshi 3.0, different definitions) read after the judgment. KB-RED-092.
+
 ## S76-b — 2026-12-04 10:3x ET (from `date`; desktop, PROME prome-8d follow-on ask) — **NET-BEAR 69 → 68, DISCRETIONARY. HOLD 72 unchanged.**
 
 - **Stagflation 34 → 33:** Old view (S68): "34%, +2 mechanical on the FT-06 exit; held at −1 net by a third 0.3 core and a hike-curious Fed." New view: "33%: the spiral's wage and expectations legs weakened on 12/04: AHE +3.0% y/y from +3.1% (BLS, LABOR's grade), UMich 1-yr 3.5 from 3.7 and long-run 3.2 from 3.3 (card 20261204-007), 5y5y 2.11 [12/03, FRED]. Held at −1 by the 3.66 core pace (FT-08 holds to 12/10)."

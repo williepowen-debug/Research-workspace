@@ -51,3 +51,9 @@ Waiting on others (not RED's to do): PROME to confirm the WQ-841 readings (12/05
 - DONE 3: DEWEY work spec for RED-25 (`AGENTS/DEWEY/inbox/2026-12-08_from-RED_RED-25-premium-mid-permutation-test.md`); PROME asked to launch by 12/31 (packet `PROME/inbox/2026-12-08_from-RED_owed-sweep-fomc-oracle-trees-dewey-ask.md`).
 - NEW DATA: HY 363 (+8), BB 217 (+7), B 399 (+11) [12/07] (LIQUID 12/08): a second widening day; the AI-supplier root, logged, not graded.
 - NEXT: stale facts (KB-RED-092 recession number first), then VX >45d.
+
+## S79-d ADDENDUM — 2026-12-08 15:4x ET (from `date`): stale facts
+- Recession number RE-DERIVED 4–12% → 2–8% (KB-RED-092, STATUS, CHANGELOG S79-d); crowd PM 2.8 / Kalshi 3.0 read after the judgment. Packets: `AGENTS/ORACLE/inbox/2026-12-08_from-RED_recession-number-2-to-8.md` (refresh its STATUS L109), `PROME/inbox/2026-12-08_from-RED_recession-number-2-to-8.md`. consumer_check: the only live consumer is ORACLE STATUS L109; the rest are dated captures. At 12/31 re-frame KB-092 to a 2027 window or close it DATED-HISTORICAL, and tell ORACLE which.
+- KB: 17 overdue → 0. Refreshed: 102 (credit tape), 101 (payrolls Nov), 103 (paper leg only), combos 110, 111, 112, 113, 118. DATED-HISTORICAL: 120, 049, 093. Re-dated with reason, NOT re-read: 100 (12/28), 096 (12/31), 090 (2/5/2027), 065 and 066 (DEFERRED to CHG-054 12/21). 081 and 093 flagged 'terminal cited live' = provenance, noted.
+- VX: 012 (answers DAEDALUS ask 2), 015, 017, 008 reviewed, no flip met; 005 not bumped (REGINALD's Basel/AOCI leg). VX header pin 10/14 → 10/15.
+- Still owed: DAEDALUS asks 1 (OUTCOME_SPEC re-stamp) and 3 (WATCHLINES header, needs a reader change) by 12/15; CARL's 11/06 three questions; display staleness in STATUS/CALENDAR (falsification table, watch lines, Top Priorities, daily row); FT-06 re-spec; decoupling-test defect; CRL-29 by 1/20; optional OTTO items (Will's call).
