@@ -106,7 +106,7 @@
 | Oil: premium vs shortage | WTI $110 Nov 0.7; Hormuz disruption ~97 | premium ≠ shortage | spread +96.6: disruption priced, supply loss not | 🟡 |
 | AI unwind | AI bubble burst 16.0 after 39.6 / 55–70 / 35.4 swings | BROCK, VULCAN | thin, news-following; not a crowd view | 🟠 KB-ORC-144 |
 | Bank failure | 12/31 market RESOLVED YES (United Fidelity 11/27); relist 30.0 (⚠️ $1.3K) | REGINALD | crowd priced 49 before the failure; F-1 n=6, still one-way under-pricing | 🟠 KB-ORC-162 |
-| Recession 2026 | PM 2.8 / Kalshi 3.0 | RED 4–12% (NBER-dated) | structural definitions | 🟡 |
+| Recession 2026 | PM 1.9 / Kalshi 1.0 (12/08 context pull) | RED 2–8% (NBER-dated, re-derived 12/08, KB-RED-092) | structural definitions; crowd inside RED's span | 🟢 |
 | Rates (10Y) | Nov rungs thin | BOND/TERRY own | par==DGS10 unconfirmed | 🟡 |
 | Tail sentiment | NEH 92.5; S&P best asset 94.5 | — | — | 🟡 |
 

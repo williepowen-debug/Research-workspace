@@ -1,0 +1,220 @@
+# January 2027 FOMC decision markets: rules, quotes, books, fee fields. Polymarket gamma+CLOB 20:58Z, Kalshi trade-api v2 20:59Z (UA research-bot/1.0).
+
+## Polymarket
+pulled 2026-12-08T20:58Z
+EVENT fed-decision-in-january-20260729233815502 | Fed Decision in January? | negRisk True | vol 7272592.009596
+EVENT DESCRIPTION: The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made by the Federal Open Market Committee (FOMC) meetings.  This market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's January 2027 meeting.  If the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)  The resolution source for this market is the FOMC’s statement after its meeting scheduled for January 26-27, 2027 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.  The level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.  This market may resolve as soon as the FOMC’s statement for their January meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the "No change" bracket.
+
+## Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting? | slug will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503
+  outcomePrices ["0.0105", "0.9895"] | bestBid 0.01 bestAsk 0.011 spread 0.001 | last 0.015
+  liq 149549.74933 vol 1362353.8734470003 vol24h 40469.664377 | closed False | end 2027-01-28T04:59:00Z | negRisk True
+  fee fields: {'makerBaseFee': 1000, 'takerBaseFee': 1000, 'feesEnabled': True, 'feeType': 'economics_fees', 'feeSchedule': {'exponent': 1, 'rate': 0.01, 'takerOnly': True, 'rebateRate': 0.25}} | orderMinSize 5 tick 0.001
+  MARKET DESCRIPTION: The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made by the Federal Open Market Committee (FOMC) meetings.  This market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's January 2027 meeting.  If the target federal funds rate is changed to a level not expressed in the displayed options, the change will be rounded up to the nearest 25 and will resolve to the relevant bracket. (e.g. if there's a cut/increase of 12.5 bps it will be considered to be 25 bps)  The resolution source for this market is the FOMC’s statement after its meeting scheduled for January 26-27, 2027 according to the official calendar: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm.  The level and change of the target federal funds rate is also published at the official website of the Federal Reserve at https://www.federalreserve.gov/monetarypolicy/openmarket.htm.  This market may resolve as soon as the FOMC’s statement for their January meeting with relevant data is issued. If no statement is released by the end date of the next scheduled meeting, this market will resolve to the "No change" bracket.
+  YES book bids (px,shares): [(0.01, 2558.4), (0.009, 5989.89), (0.008, 52566.19), (0.007, 63603.88), (0.006, 113579.02)]
+  YES book asks (px,shares): [(0.011, 120.0), (0.012, 315.65), (0.013, 353.74), (0.014, 100.0), (0.015, 2341.89)]
+  $ within 2c of mid 0.010: bids $11,494  asks $147
+
+## Will the Fed decrease interest rates by 25 bps after the January 2027 meeting? | slug will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504
+  outcomePrices ["0.02", "0.98"] | bestBid 0.019 bestAsk 0.021 spread 0.002 | last 0.02
+  liq 144665.14813 vol 1429269.8623870001 vol24h 59849.68891499999 | closed False | end 2027-01-28T04:59:00Z | negRisk True
+  fee fields: {'makerBaseFee': 1000, 'takerBaseFee': 1000, 'feesEnabled': True, 'feeType': 'economics_fees', 'feeSchedule': {'exponent': 1, 'rate': 0.01, 'takerOnly': True, 'rebateRate': 0.25}} | orderMinSize 5 tick 0.001
+  YES book bids (px,shares): [(0.019, 516.42), (0.018, 1610.0), (0.017, 191.0), (0.016, 172.0), (0.015, 1620.6)]
+  YES book asks (px,shares): [(0.021, 200.0), (0.022, 200.0), (0.023, 348.0), (0.024, 100.0), (0.025, 100.0)]
+  $ within 2c of mid 0.020: bids $12,586  asks $93
+
+## Will there be no change in Fed interest rates after the January 2027 meeting? | slug will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505
+  outcomePrices ["0.415", "0.585"] | bestBid 0.41 bestAsk 0.42 spread 0.01 | last 0.41
+  liq 210933.3161 vol 1461551.3606979998 vol24h 60160.40081800001 | closed False | end 2027-01-28T04:59:00Z | negRisk True
+  fee fields: {'makerBaseFee': 1000, 'takerBaseFee': 1000, 'feesEnabled': True, 'feeType': 'economics_fees', 'feeSchedule': {'exponent': 1, 'rate': 0.01, 'takerOnly': True, 'rebateRate': 0.25}} | orderMinSize 5 tick 0.01
+  YES book bids (px,shares): [(0.41, 23031.62), (0.4, 18060.63), (0.39, 12398.93), (0.38, 18352.27), (0.37, 10588.16)]
+  YES book asks (px,shares): [(0.42, 5546.02), (0.43, 7223.01), (0.44, 25955.34), (0.45, 14504.79), (0.46, 23187.33)]
+  $ within 2c of mid 0.415: bids $16,667  asks $5,435
+
+## Will the Fed increase interest rates by 25 bps after the January 2027 meeting? | slug will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506
+  outcomePrices ["0.525", "0.475"] | bestBid 0.52 bestAsk 0.53 spread 0.01 | last 0.54
+  liq 174180.9027 vol 2027277.024388 vol24h 41902.413528000005 | closed False | end 2027-01-28T04:59:00Z | negRisk True
+  fee fields: {'makerBaseFee': 1000, 'takerBaseFee': 1000, 'feesEnabled': True, 'feeType': 'economics_fees', 'feeSchedule': {'exponent': 1, 'rate': 0.01, 'takerOnly': True, 'rebateRate': 0.25}} | orderMinSize 5 tick 0.01
+  YES book bids (px,shares): [(0.52, 1788.33), (0.51, 17376.13), (0.5, 23542.9), (0.49, 17723.56), (0.48, 7089.63)]
+  YES book asks (px,shares): [(0.53, 658.08), (0.54, 9136.74), (0.55, 21550.58), (0.56, 21904.55), (0.57, 31986.7)]
+  $ within 2c of mid 0.525: bids $9,792  asks $5,283
+
+## Will the Fed increase interest rates by 50+ bps after the January 2027 meeting? | slug will-the-fed-increase-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815507
+  outcomePrices ["0.0115", "0.9885"] | bestBid 0.011 bestAsk 0.012 spread 0.001 | last 0.011
+  liq 150836.76786 vol 992139.8886759998 vol24h 29564.485175 | closed False | end 2027-01-28T04:59:00Z | negRisk True
+  fee fields: {'makerBaseFee': 1000, 'takerBaseFee': 1000, 'feesEnabled': True, 'feeType': 'economics_fees', 'feeSchedule': {'exponent': 1, 'rate': 0.01, 'takerOnly': True, 'rebateRate': 0.25}} | orderMinSize 5 tick 0.001
+  YES book bids (px,shares): [(0.011, 21392.25), (0.01, 101248.52), (0.009, 5008.07), (0.008, 19341.04), (0.007, 16930.24)]
+  YES book asks (px,shares): [(0.012, 332.45), (0.013, 755.47), (0.014, 900.01), (0.015, 6552.8), (0.016, 100.0)]
+  $ within 2c of mid 0.011: bids $11,992  asks $244
+
+## Kalshi
+pulled 2026-12-08T20:59Z
+SERIES KXFEDDECISION | title Fed meeting | fee_type quadratic_with_maker_fees | fee_multiplier 1 | settlement sources [{'name': 'Federal Reserve', 'url': 'https://www.federalreserve.gov'}] | contract_url https://assets.kalshi.com/regulatory/product-certifications/FEDDECISION.pdf
+SERIES KXFED | title Fed funds rate | fee_type quadratic_with_maker_fees | fee_multiplier 1 | settlement sources [{'name': 'Federal Reserve Board of Governors', 'url': 'https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm'}] | contract_url https://assets.kalshi.com/regulatory/product-certifications/FED.pdf
+EVENT KXFEDDECISION-27JAN Fed decision in Jan 2027? | mutually_exclusive True
+
+## KXFEDDECISION-27JAN-C26 | Will the Federal Reserve Cut rates by >25bps at their January 2027 meeting? | Cut >25bps
+  yes bid/ask 0.0000 0.0100 | last 0.0100 | vol 83553.11 | OI 77184.52 | close 2027-01-27T18:59:00Z | status active
+  RULES_PRIMARY: If the Federal Reserve does a Cut of   25bps on January 27, 2027, then the market resolves to Yes.
+  RULES_SECONDARY: The outcomes are mutually exclusive: at most one can resolve to Yes. For example, a 50-basis-point hike resolves “Hike more than 25 bps” to Yes and “Hike 25 bps” to No.  If the scheduled FOMC meeting is canceled and does not occur on its scheduled date, “Fed maintains rate” resolves to Yes and all other outcomes resolve to No.
+  orderbook: 'orderbook'
+
+## KXFEDDECISION-27JAN-C25 | Will the Federal Reserve Cut rates by 25bps at their January 2027 meeting? | Cut 25bps
+  yes bid/ask 0.0100 0.0200 | last 0.0200 | vol 165154.62 | OI 131291.86 | close 2027-01-27T18:59:00Z | status active
+  orderbook: 'orderbook'
+
+## KXFEDDECISION-27JAN-H0 | Will the Federal Reserve Hike rates by 0bps at their January 2027 meeting? | Fed maintains rate
+  yes bid/ask 0.4200 0.4400 | last 0.4400 | vol 287041.92 | OI 162173.74 | close 2027-01-27T18:59:00Z | status active
+  orderbook: 'orderbook'
+
+## KXFEDDECISION-27JAN-H25 | Will the Federal Reserve Hike rates by 25bps at their January 2027 meeting? | Hike 25bps
+  yes bid/ask 0.5500 0.5600 | last 0.5500 | vol 488862.47 | OI 228288.24 | close 2027-01-27T18:59:00Z | status active
+  RULES_PRIMARY: If the Federal Reserve does a Hike of 25bps on January 27, 2027, then the market resolves to Yes.
+  RULES_SECONDARY: The outcomes are mutually exclusive: at most one can resolve to Yes. For example, a 50-basis-point hike resolves “Hike more than 25 bps” to Yes and “Hike 25 bps” to No.  If the scheduled FOMC meeting is canceled and does not occur on its scheduled date, “Fed maintains rate” resolves to Yes and all other outcomes resolve to No.
+  orderbook: 'orderbook'
+
+## KXFEDDECISION-27JAN-H26 | Will the Federal Reserve Hike rates by >25bps at their January 2027 meeting? | Hike >25bps
+  yes bid/ask 0.0200 0.0300 | last 0.0300 | vol 109901.67 | OI 84020.37 | close 2027-01-27T18:59:00Z | status active
+  orderbook: 'orderbook'
+
+## Kalshi orderbook_fp (yes_dollars = YES bids, no_dollars = NO bids; [price, contracts], best last)
+H25 no [0.39 86.95][0.40 116.86][0.41 42.49][0.42 2848.35][0.43 1929.02][0.44 5165.00] yes [0.48 1.07][0.51 44.00][0.52 111.28][0.53 6353.96][0.54 7620.92][0.55 6075.05]
+H0 no [..0.53 2275.33][0.54 42.90][0.55 7099.01][0.56 8370.53] yes [..0.40 1032.97][0.41 2555.55][0.42 2694.02]
+C25 no [..0.95 11652.01][0.96 132.02][0.97 2320.70][0.98 955.43] yes [0.01 8271.81]
+C26 no [..0.97 530.02][0.98 16708.90][0.99 16643.52] yes []
+H26 no [..0.95 499.26][0.96 10592.96][0.97 3317.28] yes [0.01 176854.98][0.02 190931.04]
+
+## Kalshi FEDDECISION contract terms (assets.kalshi.com/regulatory/product-certifications/FEDDECISION.pdf, pdftotext)
+
+                                             FEDDECISION
+
+Scope: These rules shall apply to this contract.
+
+Underlying: The Underlying for this Contract is Federal Open Market Committee (“FOMC”)
+decisions to change (or not change) the target federal funds rate range. Revisions to the Underlying
+made after Expiration will not be accounted for in determining the Expiration Value.
+
+Instructions: FOMC decisions can be found here.1 These instructions on how to access the
+Underlying are provided for convenience only and are not part of the binding Terms and
+Conditions of the Contract. They may be clarified at any time.
+
+Source Agency: The Source Agency is the Federal Reserve System.
+
+Type: The type of Contract is an Event Contract.
+
+Issuance: The Contract is based on the outcome of a recurrent data release, which is issued on a
+six-week basis. Thus, Contract iterations will be issued on a recurring basis, and future Contract
+iterations will generally correspond to the next FOMC meeting.
+
+<action>: <action> refers to an action chosen by the Federal Open Market Committee. This
+includes a raise in the target federal funds rate range (a “hike” of a certain amount, for example),
+a fall in the range (a “cut”), or no change to the range.
+
+<meeting>: <meeting> refers to a Federal Open Market Committee meeting specified by Kalshi.
+Kalshi may list iterations of the Contract corresponding to different FOMC meetings.
+
+Payout Criterion: The Payout Criterion for the Contract encompasses the Expiration Values that
+<action> has been taken at <meeting>.
+
+Minimum Tick: The Minimum Tick size for the referred Contract shall be $0.01.
+
+Position Limit: The Position Limit for the $1 referred Contract shall be $25,000 per Member.
+
+Last Trading Date: The Last Trading Date of the Contract will be <date>. The Last Trading Time
+will be 1:55 PM ET.
+
+Settlement Date: The Settlement Date of the Contract shall be no later than the day after the
+Expiration Date, unless the Market Outcome is under review pursuant to Rule 7.1.
+
+1
+    https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+
+
+KalshiEX LLC
+                                                                                     KalshiEX LLC
+
+
+
+
+Expiration Date: The Expiration Date of the Contract shall be the sooner of the date of the first
+2:05 PM ET following the release of a decision for <meeting> or one week after <date>.
+
+Expiration time: The Expiration time of the Contract shall be 2:05 PM ET.
+
+Settlement Value: The Settlement Value for this Contract is $1.00.
+
+Expiration Value: The Expiration Value is the value of the Underlying as documented by the
+Source Agency on the Expiration Date at the Expiration time.
+
+Contingencies: Before Settlement, Kalshi may, at its sole discretion, initiate the Market Outcome
+Review Process pursuant to Rule 6.3(c) of the Rulebook. Additionally, as outlined in Rule 7.2 of
+the Rulebook, if any event or any circumstance which may have a material impact on the reliability
+or transparency of a Contract’s Source Agency or the Underlying related to the Contract arises,
+Kalshi retains the authority to designate a new Source Agency and Underlying for that Contract
+and to change any associated Contract specifications after the first day of trading.
+
+
+
+## Kalshi YOYCPI contract terms (assets.kalshi.com/regulatory/product-certifications/YOYCPI.pdf)
+                                            YOYCPI
+
+Scope: These rules shall apply to this contract.
+
+Underlying: The Underlying for this Contract is the single decimal value from the Consumer Price
+Index Summary representing the percent increase in the all items index of the Consumer Price
+Index for All Urban Consumers before seasonal adjustment for the twelve months ending in
+<month>. Revisions to the Underlying made after Expiration will not be accounted for in
+determining the Expiration Value.
+
+Instructions: Go to https://www.bls.gov/news.release/cpi.nr0.htm. The Underlying will be in the
+sentence “Over the last 12 months, the all items index increased…” These instructions on how to
+access the Underlying are provided for convenience only and are not part of the binding Terms
+and Conditions of the Contract. They may be clarified at any time.
+
+Source Agency: The Source Agency is the Bureau of Labor Statistics (“BLS”).
+
+Type: The type of Contract is an Event Contract.
+
+Issuance: The Contract is based on the outcome of a recurrent data release, which is issued on a
+monthly basis. Thus, Contract iterations will be issued on a recurring basis, and future Contract
+iterations will generally correspond to the next month.
+
+<percent>: Kalshi may list iterations of the Contract with <percent> levels that fall within an
+inclusive range between -100.0 and 100000.0 at consecutive increments of 0.1. Due to the potential
+for variability in the Underlying, the Exchange may modify <percent> levels in response to
+suggestions by Members.
+
+<month>: <month> refers to a month specified by Kalshi. Kalshi may list iterations of the Contract
+corresponding to different statistical periods of <month>.
+
+Payout Criterion: The Payout Criterion for the Contract encompasses the Expiration Values that
+are <above/below/between> <percent>. If the value of <above/below/between> is “between”, then
+<percent> shall be a pair of values, and the Payout Criterion encompasses the Expiration Values
+that are greater than or equal to the lesser of the pair, and less than or equal to the greater of the
+pair.
+
+Minimum Tick: The Minimum Tick size for the referred Contract shall be $0.01.
+
+Position Limit: The Position Limit for the $1 referred Contract shall be $25,000 per Member.
+
+
+KalshiEX LLC
+                                                                                     KalshiEX LLC
+
+
+
+
+Last Trading Date: The Last Trading Date of the Contract will be the day of the expected release
+of the data for <month>. The Last Trading Time will be 8:25 AM ET.
+
+Settlement Date: The Settlement Date of the Contract shall be no later than the day after the
+Expiration Date, unless the Market Outcome is under review pursuant to Rule 7.1.
+
+Expiration Date: The Expiration Date of the Contract shall be the sooner of the first 10:00 AM
+ET following data being released for <month>, or one week following the date the data is
+scheduled to be released for <month>.
+
+Expiration time: The Expiration time of the Contract shall be 10:00 AM ET.
+
+Settlement Value: The Settlement Value for this Contract is $1.00.
+
+Expiration Value: The Expiration Value is the value of the Underlying as documented by the
