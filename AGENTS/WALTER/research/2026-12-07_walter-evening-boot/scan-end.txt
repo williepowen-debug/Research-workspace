@@ -1,0 +1,12 @@
+session-end pull 2026-12-08T04:28:50Z
+ES=F       last 7243 bar 2026-12-07 23:15:00-05:00
+^VIX       last 23.26 bar 2026-12-07 15:10:00-06:00
+BZG27.NYM  last 89.59 bar 2026-12-07 23:15:00-05:00
+CL=F       last 81.22 bar 2026-12-07 23:15:00-05:00
+EURUSD=X   last 1.087 bar 2026-12-08 04:25:00+00:00
+JPY=X      last 160.5 bar 2026-12-08 04:25:00+00:00
+TTF=F      last 75.57 bar 2026-12-07 11:50:00-05:00
+BAMLH0A0HYM2  HY OAS                            3.55 (2026-12-04)
+BAMLH0A3HYC  BAMLH0A3HYC                      13.58 (2026-12-04)
+SOFR  SOFR                              3.91 (2026-12-04)
+T5YIFR  T5YIFR                            2.13 (2026-12-07)

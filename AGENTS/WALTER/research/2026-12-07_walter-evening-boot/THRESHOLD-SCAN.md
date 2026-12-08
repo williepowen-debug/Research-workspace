@@ -23,3 +23,7 @@ Readings: vendor yfinance daily and five-minute bars pulled 2026-12-08T01:49:40Z
 | Cushing | 25.02M bbl [w/e 11/27] | prior read | <20M | not re-read; next EIA Wed 12/9 |
 
 Registries: no commit to RED, REGINALD, CREED or HANS registries or to WALTER's fired logs since 09:00 ET 12/7 (git log); they were read at the 12/7 desktop boot (THRESHOLD-SCAN.md there). RED scan banner sha256 f0d31f15... still matches FALSIFICATION_TRIGGERS.tsv. Not re-read whole this session.
+
+## Session-end scan (closeout), 2026-12-08T04:28:50Z
+
+Raw: scan-end.txt. No registered line or safety net fired. Brent Feb-27 89.59 and WTI front 81.22 (evening session, counts toward Tue 12/8; RED-FT-03 >130, FT-04 <75 not near); EURUSD 1.087 (HANS-T-11 <1.05, about 3.5% above, watch carried); T5YIFR 2.13 [12/07] (RED-FT-09 >2.55 not fired); HY OAS 3.55 and CCC 13.58 still [12/04] on FRED (12/07 not posted: the +25 bp one-session net for 12/07 stays UNKNOWN); SOFR 3.91 [12/04] vs IORB 3.90 (REG-T-08 >15 bp not fired; NY Fed read on card 20261207-018 row 7). VIX last 23.26 is the 12/7 regular-session close (no session since). ES 7243 at 23:15 ET, read only.

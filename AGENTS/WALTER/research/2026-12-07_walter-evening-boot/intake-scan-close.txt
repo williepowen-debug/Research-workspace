@@ -1,0 +1,77 @@
+RESEARCH-INTAKE scan — 2026-12-08 04:29Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-08T04:26:09Z (0 missed weekday runs, 0 calendar days)
+  OK   news search items saved: 129 (trailing median 72 over 10 batches)
+  OK   data/2026-12-08/news.json: 6 of 136 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+
+[news batches scanned — 1: 2026-12-08..2026-12-08]  (catch-up from last_marked_batch data/2026-12-07/news.json)
+
+[NEW breaches to ROUTE — 14]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [6 NEW_ALERT]
+      6 NEW_ALERT item(s) — read data/2026-12-08/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [3 NEW_WATCH]
+      3 NEW_WATCH item(s) — read data/2026-12-08/news.json
+  ROUTINE   INFO   -> SAM  [DEVELOPMENT [known entity BOJ + escalation qualifier]]
+      Dollar-yen stuck in lower 160s as traders stay edgy before FOMC; BOJ December rate-hike bets and intervention jitters collide - BigGo Finance
+  PRIORITY  ACTION -> VULCAN  [WATCH_HIT [VULCAN:'slashes AI capex']]
+      Bloomberg Slashes AI Capex Forecasts: The $1.27 Trillion Reality Check - The Dark Side Of The Boom
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 25 days before collection]]
+      Colette Kress gets appointed as interim CEO of Nvidia - wtvcfox
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 25 days before collection]]
+      Nvidia names Colette Kress interim CEO after Jensen Huang exit - Bizwomen - The Business Journals
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 18 days before collection]]
+      Nvidia interim CEO says 'we've got this' amid leadership transition - Yahoo Finance
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Toll Brothers Reports']]
+      Toll Brothers Reports FY 2026 Fourth Quarter Results - Nasdaq
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Toll Brothers Reports']]
+      Toll Brothers (TOL) Reports Q4 Earnings: What Key Metrics Have to Say - Yahoo! Finance Canada
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Toll Brothers Reports']]
+      Toll Brothers, Inc. reports results for the quarter ended October 31 - Earnings Summary - TradingView
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Toll Brothers Reports']]
+      Toll Brothers, Inc. Reports Earnings Results for the Fourth Quarter and Full Year Ended October 31, 2026 - www.marketscreener.com
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Toll Brothers Reports']]
+      Toll Brothers Reports FY 2026 Fourth Quarter Results - Eagle-Tribune
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Toll Brothers Reports']]
+      Toll Brothers Reports FY 2026 Fourth Quarter Results - GlobeNewswire
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Toll Brothers Reports']]
+      Earnings Flash (TOL) Toll Brothers, Inc. Reports Q4 Revenue $3.63B, vs. FactSet Est of $3.51B - marketscreener.com
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 7 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:cb218844b90a  1 row(s), 2026-12-08..2026-12-08
+      Navigating Cross-border Disputes In The AI Industrial Revolution - Legal 500
+      https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX096RDFzbGdtMVk5ZzBaRnBSYnlMLTlsYmJIaUJ6ZWE1SlhiNGR2SlUwTEQxLThEeUtUa3ZqbFY5bWVNN2oxU3IyeG0zSTJZZGxwaE9DNERuTlQ2a3Jmb1NwNXV2a0U1M2tqUEJtQjZEZ2ZqZHd2WENMV1RNOGpJdk5PQXJqWDYwUWktOUVtdm1fWTF2dk5KbXNXM3NReV85OWFzeUhFV0hwSFAyM2YxOE9ZbmZkY0tleWIwaGx6SDhzZnNnWE1remtrd1JIN0ctRjhoLVFKNTExcXJqVnVSM1dpNDA?oc=5
+  gpu:c00fa5f35454  1 row(s), 2026-12-08..2026-12-08
+      BofA Warns: For the Fed to Resume Rate Cuts, Markets May First Endure a Round of Pain - Longbridge
+      https://news.google.com/rss/articles/CBMiUkFVX3lxTE83andXMzRLenlHaWw2ajB3MUw0QkFtSENiX3JaaDlqMElWSkV4M3FNU3RBSnBWd1NramlZM1VzTjlOUVJ6OUlCS09ITFpsWmd1cVE?oc=5
+  gpu:39d3cb897c88  1 row(s), 2026-12-08..2026-12-08
+      Nvidia space AI system set to launch with SpaceX next year - Traders Union
+      https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTGVCZG9fWXJBVHRIUlI2bjF6MzI4R3Rfb05Way1VUVlwTkFJcGJLaURLd182X2p3ekNNb3FQU2llWVJlNURlMTMyYTR5NnFpRnhCYk9WM1JFdVR3T1lSX1VJVmM0N21neHU1MjVZZk9kQ0Z2RGhhYzBVbVRfV20zZVVIOWZWNkFSeDJv?oc=5
+  gpu:928b1c4a14c8  1 row(s), 2026-12-08..2026-12-08
+      Nvidia unveils space-based AI data center, new open-weight models - Bol News
+      https://news.google.com/rss/articles/CBMioAFBVV95cUxNV0x1MWFGZ3ZNMnpIVjV1RmFaUmxJNXM3c3hQaks4S1k2TGdXZ2dLREl3b01iYmxlNVRsbGpLckNSY0haN3J0MVlINzJjQlNRZVBtQV9mV2hQdm9aN3RDYXhJalFzbnVKSzZaWEYzNTlFYnVPdTlkQ1NDTUNvTlBXMDZrYkZ3N2JrQkpnWVFGb2JYSG1TNks3X1ZxYTFESGo0?oc=5
+  gpu:2b24d79c03e2  1 row(s), 2026-12-08..2026-12-08
+      AI financing risk is concentrated, not systemic: spending continues and leverage is not at a breaking point, says Lighthouse Canton - Newspatrolling.c
+      https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcDdGcGROT0dZUmNIbW1QX0taTnk3Z3h6a0pacTBuWjJMUEtfMkEwMkNfelRpVFJhWHZSMWRzbjM2R3lVaVhSQVpmWTFIcF9VYzZIVHE5NFR1cEJTMjA0MGw0TDdDSXkxOVJOT3pVQmVSbHVQcHd6T1J6VTZvR1gzNDNQTUdlT0NTRkItdjduamtvSXVIaHVySEpNdU9SZThYZ1BUNDNYSFF0SFZJLXN5dWV0cnF4dFFaSHVfbE9GY0hNRXJseU5YNWhzckpRajlYM3dGTnhwRGNZSWhmTDczb0ZfZWhqS204bGh0aA?oc=5
+  gpu:4b3414c6b53a  1 row(s), 2026-12-08..2026-12-08
+      Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis’ Dylan Patel Says It “Struck Gold” - TIKR.com
+      https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU0ltOFdKS0hWOVdFZTBITWdaVTBIV2pUaVFxa1ByMlBFc2Q3RDZCZklJTUo1LXJyQVg4NDZTSFNLZDNPX05qQkE5NHBhLVVmSEhTWWR5UUtkaVdaSGdfOEY3RlJCRjRmdVRNUFNvNHRSODhsS0l6TXRuNkRZOVF2X1RjcHNNZ2VXWGFoN0tiOTh0SDNUMFEzWHZ3dmNkSmplLXAwd05TbVFkUTEwa1BfamxPTnRDeFE4aTEySWp4V3ctdEJxdjFqOUJlcHJiZGFrb29OOXh2aw?oc=5
+  gpu:2f3bb3ea998d  1 row(s), 2026-12-08..2026-12-08
+      CoreWeave Addresses Wall Street's Biggest Financial Fear - Yahoo Finance
+      https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV3pfLUhja3JaWUFROUdvSVpMMENfV0tPUktBWFBxVjJjcDlFZE1tZmJ4emdoSDBDejIydGo2NnRnSEZoMkVWZWc2alVhM1lRLVNpdGJZdlNPQ2dNaDZkQUZiNUVCcWFxVFc2TU1YNDROSnBPR1JvN2ZDMVg1MUpNX2NYSWpidEpQS0d3QmdSazF3VE80T19DVkR6ZUFpQUl5QnNORjRQd1Q?oc=5
+
+[suppressed — still-true, already seen — 4]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=355.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=355bps [red] >280 X1-trigger reading (strictly abo)
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-08/news.json  b78f0b1ca8b7
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-08/news.json --receipt 2a5132355479
