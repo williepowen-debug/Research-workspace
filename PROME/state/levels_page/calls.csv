@@ -1,5 +1,8 @@
 id,ticker,desk,registered,resolve_by,confidence,level,side,status,call
-QUB-01,QQQ,QUBE,2026-12-02,2027-01-15,65%,650.00,at or above,OPEN,"QQQ (the fund, not ^NDX) regular-session close on Fri 2027-01-15 is AT OR ABOVE 650.00"
+QUB-01,QQQ,QUBE,2026-12-02,2027-01-15,"55% [2026-12-08 09:16 ET re-mark, THESIS v0, rule v1 anchor 54.2%] (was 65% [2026-12-02])",650.00,at or above,OPEN,"QQQ (the fund, not ^NDX) regular-session close on Fri 2027-01-15 is AT OR ABOVE 650.00"
+QUB-02,QQQ,QUBE,2026-12-08,2026-12-31,65%,633.93,at or below,OPEN,"QQQ (the fund, not ^NDX) has at least one regular-session close AT OR BELOW 633.93 (the 11/25 higher low) from Tue 2026-12-08 through Thu 2026-12-31. Operator <= 633.93 at two decimals (633.93 = HIT, 633.94 = no)"
+QUB-03,QQQ,QUBE,2026-12-08,2026-12-31,30%,608.45,at or below,OPEN,"QQQ (the fund, not ^NDX) has at least one regular-session close AT OR BELOW 608.45 (the 11/20 low close) from Tue 2026-12-08 through Thu 2026-12-31. Operator <= 608.45 at two decimals"
+QUB-04,QQQ,QUBE,2026-12-08,2026-12-31,45%,672.16,at or above,OPEN,"QQQ (the fund, not ^NDX) has at least one regular-session close AT OR ABOVE 672.16 (the 12/03 close) from Tue 2026-12-08 through Thu 2026-12-31. Operator >= 672.16 at two decimals"
 KRW-01,KRE,KREW,2026-12-03,2026-12-31,"70% [2026-12-07 16:33 ET re-mark, THESIS v5]",65.00,at or below,OPEN,KRE closes AT OR BELOW $65.00 (inclusive) on at least one regular-session close from 2026-12-04 through 2026-12-31
-KRW-02,KRE,KREW,2026-12-03,2026-12-31,"15% [2026-12-07 16:33 ET re-mark, THESIS v5]",60.00,at or below,OPEN,KRE closes AT OR BELOW $60.00 (inclusive) on at least one regular-session close from 2026-12-04 through 2026-12-31
-KRW-03,KRE,KREW,2026-12-03,2026-12-31,"45% [2026-12-07 16:33 ET re-mark, THESIS v5]",68.32,at or above,OPEN,KRE closes AT OR ABOVE $68.32 (inclusive) on at least one regular-session close from 2026-12-04 through 2026-12-31
+KRW-02,KRE,KREW,2026-12-03,2026-12-31,"14% [2026-12-08 16:32 ET re-mark, THESIS v6]",60.00,at or below,OPEN,KRE closes AT OR BELOW $60.00 (inclusive) on at least one regular-session close from 2026-12-04 through 2026-12-31
+KRW-03,KRE,KREW,2026-12-03,2026-12-31,"40% [2026-12-08 16:32 ET re-mark, THESIS v6]",68.32,at or above,OPEN,KRE closes AT OR ABOVE $68.32 (inclusive) on at least one regular-session close from 2026-12-04 through 2026-12-31
