@@ -27,7 +27,10 @@ QUBE = ROOT / "AGENTS/QUBE"; COLL = QUBE / "collection"; PRICES = COLL / "prices
 MARKS = QUBE / "workbook/CHART_MARKS.tsv"; RELS = QUBE / "workbook/RELATIONSHIPS.tsv"
 SEED = COLL / "2026-12-02_A1_price-history/sources"; SEED_VXN = COLL / "relationships/2026-12-02/sources/yahoo_VXN.csv"
 MEMBERS = COLL / "2026-12-02_A2_holdings/constituents_nasdaq.csv"
-TICKERS = {"QQQ": "QQQ", "NDX": "^NDX", "SPY": "SPY", "RSP": "RSP", "SMH": "SMH", "IWM": "IWM", "QQEW": "QQEW", "VXN": "^VXN"}
+TICKERS = {"QQQ": "QQQ", "NDX": "^NDX", "SPY": "SPY", "RSP": "RSP", "SMH": "SMH", "IWM": "IWM", "QQEW": "QQEW", "VXN": "^VXN", "NDXE": "^NDXE"}
+# NDXE added 2026-12-08: QQEW changed its index on 2025-12-22 to the Nasdaq-100 Select Equal Weight Index (50 names,
+# First Trust page read 2026-12-08); the equal-weight reading now uses the indexes ^NDXE/^NDX. QQEW stays as a price file only.
+# NDXE.csv was seeded by hand on 2026-12-08 (collection/studies/2026-12-08_qqew-vs-qqqe/README.md), so the seed branch never runs for it.
 COLS = ["Open", "High", "Low", "Close", "Volume"]
 MET_TOL, BREAK_TOL, HOLD_SESSIONS = 0.005, 0.010, 5   # mirror the marking test in CHART_MARKS.tsv header line 3 (2026-12-02)
 LEDGER_COLS = ["ID", "Date_Read", "Relationship", "Measure", "Value", "As_Of", "Context", "Source", "Basis", "Notes"]
@@ -209,9 +212,9 @@ def readings(px, asof, folder, refresh_members):
     def row(rel, measure, value, obs, context, source, basis, notes=""):
         rows.append(dict(Relationship=rel, Measure=measure, Value=value, As_Of=str(obs.date()), Context=context, Source=source, Basis=basis, Notes=notes))
     cl = lambda n: px[n].Close.dropna()[:asof]
-    Q, S, E, M = cl("QQQ"), cl("SPY"), cl("QQEW"), cl("SMH")
+    Q, S, E, N, M = cl("QQQ"), cl("SPY"), cl("NDXE"), cl("NDX"), cl("SMH")
     for num, den, name, lbl in ((Q, S, "QQQ vs SPY (leading or lagging the broad market)", "QQQ/SPY"),
-                                (E, Q, "Equal-weight Nasdaq-100 vs QQQ (is leadership broadening)", "QQEW/QQQ"),
+                                (E, N, "Equal-weight Nasdaq-100 vs cap-weight, indexes (is leadership broadening)", "NDXE/NDX"),
                                 (M, Q, "SMH vs QQQ (are chips confirming)", "SMH/QQQ")):
         r = (num / den).dropna(); r = r[r.index >= "2004-01-01"]
         for n in (20, 63):
