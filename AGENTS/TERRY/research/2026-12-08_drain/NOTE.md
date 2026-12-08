@@ -61,3 +61,13 @@ Session: TERRY, Claude Code, Opus 5.5, desktop. 25 top-level packets at 12:38 ET
 **Draft shape for Will's word (not a card):** trigger = a green-day close back into 652 to 664 (gap top 652.06 to QUBE's flip band 663–664), the "after a bounce" in Will's words and root rule #6's green day; invalidation = a close at or above 672.16 (QUB-04 line) or the up-invalidator in QUBE's view; time stop 1/15 (QUBE's horizon, construction rule #16); $500 cap. Today is a green day (+0.64% at 12:38 ET), but 648.30 sits under the gap, so the draft trigger is not met.
 
 **Second read beside it (labelled, not merged):** HENRY 12/07 close: range 80 / credit-led break 5 / break without credit 10 / repair 5 to the 12/9 close; to 12/11 any S&P close under 7,000 about 25%; dealers short gamma (flip about 7,339). QUBE QUB-01 55% that QQQ closes at or above 650 on 1/15: a 650 put spread starts slightly against the odds. Both are discretionary and unscored.
+
+## Addendum 13:3x ET: five late packets and one image
+
+| Packet | Answer | Reason |
+|---|---|---|
+| QUBE 13:29 ET: Will's 13:28 ET capture (image sha256 7dc69d41…8552, checked by TERRY against the image) | ACTED, booked | QQQ history row 83 extended (tag "+1 12/8 Put" now "▼ $132.00" at 645.00; QQQ $648.41); source key Q1208b; packet to QUBE. Disposition not shown; no P&L booked. |
+| BOND 13:12 ET: 10-year reopening clean; HY 363 [12/07] | NO CARD | No registered fire (dealers 4.00%); HY is a level above a line already scored. Combo CREDIT-FOLLOWING. |
+| FALCON 12:48 ET: weekly review | NO CARD | Nothing fired by FALCON's rules; B 1 / C 14 / D 85. Covered by combo GULF-ESCALATION. |
+| SAM 12/08: oil-in-yen proxy | NO CARD | SAM: the oil-bill swing is small beside the current-account surplus; the yen is a rate-gap story. |
+| SHADE 12:59 ET: Brighthouse filings correction; T-SHADE-01 MET | NO CARD (unchanged) | ⚠️ Corrects row 22 above: Brighthouse book value is **$57.59 per share including AOCI** [9/30], so the $161.36 ex-AOCI figure overstated the gap; $35.76 is about 0.62× book including AOCI. Fitch A- on watch negative (verified). The no-owner reason stands. T-SHADE-01 arms SHADE's dig only; SHADE says no implication by itself. |
