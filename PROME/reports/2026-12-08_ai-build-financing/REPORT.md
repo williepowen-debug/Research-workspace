@@ -2,6 +2,7 @@
 
 Prepared by PROME for Will, Tuesday 2026-12-08, 17:31 EST (time from `date`).
 Every figure not marked as checked by PROME is the named desk's own read, from the source that desk names.
+Section 6 completed by PROME at 17:42 ET (`date`) from DEWEY's holders-and-marks report, with matching updates in sections 1, 7, 8, 9, 10 and 11. No independent reader has gone over this report.
 
 ---
 
@@ -13,7 +14,7 @@ Today's sessions traced that chain from both ends. The strain so far sits at the
 
 **What matters most**
 1. **Oracle is the hinge.** It owes about $135 billion of debt and $288 billion of leases signed but not started. On 10/28 it pledged to raise at most $20 billion more from markets through fiscal 2030, and it raised the whole amount by 11/4. From here, customer prepayments ($11.4 billion in one quarter) are carrying the build. Its results, expected Monday 12/14 after the close (a date taken from reprints of Oracle's release; RED calls it unconfirmed), show whether that holds.
-2. **The construction loans have moved off the arranging banks, at least in part.** Fund filings show PIMCO funds holding about $1.90 billion of the Abilene campus loans (3/31/2026). The one stressed price seen sits, in press relays, with foreign banks and Jefferies.
+2. **The construction loans have moved off the arranging banks, at least in part.** Fund filings show PIMCO funds holding about $1.90 billion of the Abilene campus loans at 9/30/2026, valued at 99.97 cents on the dollar. Funds value the traded bonds behind other campuses at 85 to 96 cents, though most of that fall is the summer rise in interest rates, not doubt about repayment (section 6). The one stressed trade price seen sits, in press relays, with foreign banks and Jefferies.
 3. **The one sized regional-bank exposure is small but tied to a weak borrower.** Texas Capital lent Applied Digital $58.5 million on condition that Applied Digital's stock-market value stays above $2.0 billion. It was about $3.9 billion at the 12/08 close (PROME, one vendor's share count).
 4. **Unsold loan paper has grown at Morgan Stanley:** $50.8 billion at 12/31/2025 to $74.5 billion at 9/30/2026 (PROME checked). No filing ties any of it to AI.
 
@@ -130,17 +131,50 @@ On the Oracle campuses themselves, DEWEY found no US regional named as a lender.
 
 ## 6. Who holds the loans now, and at what price
 
-*This section will be completed by PROME when DEWEY's fund-holdings session lands.*
+DEWEY searched the holdings reports that US mutual funds and ETFs file with the SEC each quarter (form N-PORT), through 9/30/2026, the latest quarter on file. Each fund states what it holds and the value it puts on it. These are the first public prices on this debt. All figures in this section are DEWEY's reads of those filings on 12/08 unless marked.
 
-What session 2 already found (DEWEY site map, SEC fund filings):
+**The finding: funds value the traded bonds well below face value, and the private loans still at face value.** Prices are per 100 of face value.
 
-| Holder | Loan | Amount | As of |
-|---|---|---|---|
-| PIMCO funds | Abilene campus term loans ("Project Flash", four tranches) | about $1.90B ($1,903.3M) | 3/31/2026 |
-| Bridge Builder Trust (Edward Jones-sponsored) | three Abilene tranches | $92.6M | 9/30/2026 |
-| TCW funds | DataBank Red Oak debt | $39.4M | 7/31 to 9/30/2026 |
+| Debt (campus or borrower) | Face amount in registered funds | Value 9/30/2026 | Value 6/30/2026 | Largest holders found |
+|---|---|---|---|---|
+| Abilene campus loans, "Project Flash" (Oracle tenant) | $1,904.3M at PIMCO; $92.6M at Bridge Builder | 99.97; 100.00 | 99.96; 100.00 | PIMCO Income Fund alone $1,656.6M |
+| Saline, Michigan campus bonds, 7.5% due 2045 (Oracle tenant) | $1,417.2M | 91.99 | 99.74 | Capital Group funds about $511M; PIMCO $210.8M |
+| CyrusOne Allen, Texas campus bonds (Oracle the registered occupant) | $121.4M | 94.6 to 96.3 | 99.6 to 100.8 | Capital Group funds $71.9M |
+| DataBank Red Oak loan, floating rate (Oracle tenant) | $37.8M | 94 to 95 | 100 (at 7/31) | TCW funds |
+| Meta Hyperion bonds, due 2049 (sample of funds) | $40.7M | 92.26 | 102.06 | PIMCO, Brighthouse |
+| CoreWeave unsecured notes, four issues (sample) | $91.9M | 85.3 to 93.5 | 98.5 to 100.6 | not totalled |
+| CoreWeave secured GPU loans (sample) | $199.5M | 99.6 to 100.8 | 99.5 to 102.0 | not totalled |
+| Applied Digital campus notes, three issues | $279.2M; $273.0M; $248.6M | 104.12; 95.85; 93.81 | 107.91; 100.39; 99.86 | SPDR, Lord Abbett, BlackRock |
+| TeraWulf campus notes due 2030 | $337.1M | 102.31 | 105.06 | SPDR, American High-Income |
+| Cipher campus notes due 2030 | $234.6M | 100.67 | 104.04 | Lord Abbett, SPDR |
+| Edged campus notes due 2031 | $114.3M | 91.40 | 97.49 | Franklin, SPDR |
 
-These cover only funds that file holdings; banks, insurers and private funds do not appear. PIMCO's figure is the latest DEWEY found and may have changed. **The marked-price work is in progress as of this report's time.**
+"Sample" means DEWEY read only the first 8 to 30 filings, so the face amount is a floor.
+
+⚠️ **Most of the bond fall is interest rates, not doubt about repayment.** Between 6/30 and 9/30/2026 the 30-year Treasury yield rose from 4.91% to 5.64% and the 5-year from 4.19% to 5.09% (**PROME checked** both at FRED). A fixed-rate bond loses value when yields rise, whoever the borrower is. DEWEY's rough estimate (assumed bond lives, not a full calculation) is that rates alone took about 8 points off the long bonds and about 3.6 off the 2030 to 2031 notes. What is left after that:
+
+| Debt | Fall 6/30 to 9/30 | Left after the rate effect, rough |
+|---|---|---|
+| CoreWeave unsecured notes | 7.2 to 13.2 points | about 3.6 to 9.6 |
+| DataBank Red Oak loan (floating, so rates explain none of it) | 5 to 6 | about 5 to 6 ⚠️ compares different TCW funds at the two dates; a purchase below face value would look the same |
+| Edged notes; Applied Digital's third issue | 6.1 each | about 2.5 each |
+| Meta Hyperion bonds | 9.8 | about 1.4 |
+| CyrusOne Allen bonds | 4.4 | about 0.8 if fixed-rate; about 4.4 if they float (fund rows and the rating agency disagree on which) |
+| Saline, Michigan bonds | 7.8 | about 0 |
+
+High-yield spreads in general also widened over the same quarter (2.75 to 3.12 points), so part of what is left is the whole market, not these names.
+
+**Three limits that matter:**
+- **A fund's value is not a trade.** For traded bonds it is a pricing service's estimate, close to the market. For a private loan that never trades (Abilene, Red Oak) it is the fund's own judgment. Abilene at 99.97 says nothing about what a buyer would pay.
+- **These filings see a small part of the debt.** Banks, insurers, private funds and loan-pooling vehicles do not file them. PIMCO reportedly bought about $10 billion of the Saline bonds (press relay); its registered funds show $210.8 million.
+- **Not found in any fund filing searched:** a holder of the Project Jupiter loan, either Vantage loan, or Fermi's turbine loan. That is bounded by the search terms DEWEY used and by who files.
+
+**What the year-end values will tell us.** Yields have fallen back since 9/30 (5-year 5.09% to 4.85%, 30-year 5.64% to 5.37% by 12/04), while high-yield spreads widened further (3.12 to 3.55 points). So a Saline or Hyperion bond still near 92 in the 12/31 filings, public about late February 2027, would point to credit. DEWEY's order of early signs if a campus loan were in trouble: a bank selling a slice below 90 (as at Jupiter); then a waiver at a listed borrower (Fermi); then a fund value coming off face value on an untraded loan (Red Oak is the first seen); the Abilene values would probably move last.
+
+**Three loose ends DEWEY ran down:**
+- **The two extra Oracle-occupied Texas sites.** The Allen site is CyrusOne's, refinanced in 5/2026 with $1.05 billion of bonds arranged by Wells Fargo, Barclays, Citi, Goldman Sachs and Morgan Stanley (rating-agency release via a summary; no regional). The rating agency KBRA's own valuation puts the loan at 96.1% of the property's value. That Oracle is the largest tenant there is inferred, not stated. The Fort Worth site is Edged's; no financing for it was found.
+- **Fermi's turbine loan.** MUFG assigned all of it to "a syndicate of new lenders", not named in anything read (**PROME checked** the sentence in Fermi's 10-Q, accession 0002071778-26-000058). $444.9 million was outstanding at 9/30. The same filing sets three dated tests: 12/18/2026 to sign financing documents with Hillcore (already extended once); 12/31/2026 on a separate equipment facility; and 2/10/2027, when the loan defaults unless a committed financing for at least 400 MW has closed (**PROME checked**).
+- **The SpaceX and xAI bridge loan no longer exists.** It was $20 billion from Goldman Sachs, Bank of America, Citi, JPMorgan and Morgan Stanley (signature pages in SpaceX's S-1), repaid in 6/2026 from $25 billion of SpaceX notes. xAI's chip debt now sits in $12.9 billion of equipment leases from Valor Equity Partners at 9/30/2026 (SpaceX 10-Q), whose founder is a SpaceX director. Who funds Valor is not disclosed.
 
 ---
 
@@ -153,7 +187,8 @@ Observed facts only. Grade: **filing** (read at the document), **press** (articl
 | mid-Sept 2026 | Jupiter loan quoted 89 to 91 | BROCK, DEWEY | relay |
 | 9/24 | Oracle force-majeure notice on Jupiter (delay, not exit) | VULCAN | relay |
 | 9/30 marks | Applied Digital notes at 93.8 in one fund; other named AI loans at big lending funds 99 to 100 | BROCK | filing |
-| 10/9 | MUFG passed its Fermi turbine loan (up to $500M) to unnamed new lenders after Fermi missed a 400 MW lease condition; going-concern doubt in the same 10-Q | DEWEY | filing |
+| 10/9 | MUFG passed its Fermi turbine loan (up to $500M) to unnamed new lenders after Fermi missed a 400 MW lease condition; the same 10-Q says conditions raise substantial doubt about Fermi continuing as a going concern, which management then judges its plans alleviate (management's statement, not an auditor's opinion) | DEWEY | filing |
+| 9/30 values | Funds value CoreWeave's unsecured notes at 85 to 93 (about 99 to 101 at 6/30) and DataBank's Red Oak loan at 94 to 95 (100 at 7/31); most other bond falls that quarter are the rate rise (section 6) | DEWEY | filing (funds' own valuations, not trades) |
 | 11/2 to 11/4 | Oracle's bonds at 7.000% to 8.650%, about 2.1 to 2.5 points over February's same maturities | VULCAN; PROME checked coupons | filing |
 | 11/10 | A small tenant's lease at Fermi terminated | VULCAN | secondary |
 | 11/16 | HSBC sold about $300M of Jupiter near 85 | BROCK | relay (one reported sale) |
@@ -185,7 +220,7 @@ Two relays sit at three desks without confirmation: Applied Digital's $3.5 billi
 | January Fed hike | HENRY 0.40 (registered) | Prediction markets 53.5 to 56 (ORACLE); futures about 68 (TERRY) |
 | How many agent banks on Jupiter | BROCK: leads SMBC and BNP Paribas (one secondary) | DEWEY: four administrative agents, adding Goldman and MUFG (relays) |
 
-**Not established by anyone:** per-bank holdings of any campus or GPU loan; the Jupiter syndicate list and any price after HSBC's; the fate of Oracle's $3.3 billion guarantee and the purpose of its $2.6 billion restricted cash; Oracle's customers by name; whether the November Jupiter price reached any US bank's books; the cause of JPMorgan's slide; bank fund-finance books by manager; private funds' marks (Blue Owl's infrastructure funds, Stack equity).
+**Not established by anyone:** per-bank holdings of any campus or GPU loan; the Jupiter syndicate list and any price after HSBC's; the fate of Oracle's $3.3 billion guarantee and the purpose of its $2.6 billion restricted cash; Oracle's customers by name; whether the November Jupiter price reached any US bank's books; the cause of JPMorgan's slide; bank fund-finance books by manager; private funds' marks (Blue Owl's infrastructure funds, Stack equity); who took Fermi's loan from MUFG; who funds Valor's chip leases to xAI; what a buyer would pay for the Abilene loans.
 
 ---
 
@@ -200,6 +235,7 @@ Two relays sit at three desks without confirmation: Applied Digital's $3.5 billi
 | about 12/11 | Applied Digital $1.49B notes price or not; NY Fed schedule; federal funding deadline | Money still there for strong tenants; year-end cash |
 | Mon 12/14 (date disputed) | Oracle results | Prepayments, net cash outlay, spending plan, any new raise |
 | about 12/15 to 12/18 | Oracle 10-Q (estimated) | The $288B, the guarantee, restricted cash |
+| Fri 12/18 | Fermi's deadline to sign financing documents with Hillcore (already extended once) | Whether the weakest listed campus builder can still raise money (DEWEY) |
 | 12/21 to 12/30 | Monthly values of private-credit funds BCRED and ADS | First post-selloff fund totals (BROCK) |
 | 12/22 | PJM power auction results | Whether contracted AI power demand is doubted |
 | 12/31 | Year-end marks struck; IREN's GPU line availability ends | Published later |
@@ -209,9 +245,10 @@ Two relays sit at three desks without confirmation: Applied Digital's $3.5 billi
 | late January | Microsoft and Meta 2027 budgets; 12/31 Call Reports | Spenders' first word on 2027; fund-line growth |
 | 1/26 to 1/27 | Fed meeting | HEN-66 resolves |
 | about 2/5 | Alphabet, Amazon; IREN 10-Q | Budgets; how much of IREN's line was drawn |
+| 2/10/2027 | Fermi's turbine loan defaults unless a committed financing for 400 MW has closed | First dated default test on a listed AI-power borrower (DEWEY; PROME checked) |
 | about 2/18 | Blue Owl Capital Corp 10-K | First line-by-line year-end mark on named GPU loans (BROCK, inferred date) |
 | about 2/25 | Trinity Capital 10-K; CoreWeave 10-K about late February | Most concentrated listed AI lender |
-| late Feb to 3/1 | Fund holdings for 12/31; bank 10-Ks | Has PIMCO kept its Abilene loans; held-for-sale tables |
+| late Feb to 3/1 | Fund holdings for 12/31; bank 10-Ks | Has PIMCO kept its Abilene loans; do the Saline and Hyperion bonds stay near 92 after yields fell (credit, not rates); held-for-sale tables |
 
 ---
 
@@ -223,6 +260,8 @@ Unscored = the desk's judgment, not entered in a ledger for grading. Registered 
 |---|---|---|---|---|
 | DEWEY | A regional-bank loss naming an AI borrower in Q4 results | about 10% | unscored | mid to late Jan 2027 |
 | DEWEY | A US regional discloses a named Oracle-campus construction exposure | about 10% | unscored | 3/31/2027 |
+| DEWEY | DataBank's Red Oak loan valued at or below 95 in the 12/31 fund filings | about 65% | unscored | filings public about late Feb 2027 |
+| DEWEY | PIMCO's Abilene loans still valued at or above 99.5 at 12/31 | about 75% | unscored | filings public about late Feb 2027 |
 | REGINALD | Data-center property lines at First Citizens, Regions, KeyCorp, Western Alliance rise again | about 75% | unscored | Q4 releases |
 | REGINALD | Any of the five names an AI tenant, hyperscaler or syndicate | about 10% | unscored | Q4 releases |
 | REGINALD | Any of the five shows a data-center line nonaccrual or criticized | about 5% | unscored | Q4 releases |
@@ -263,17 +302,18 @@ Prices, not forecasts (the prediction-market desk, ORACLE, 12/08): December hike
 
 ## 11. How this was put together
 
-**Sessions, all on 12/08:** NEXUS (whole picture, 16:15 ET); four forward looks by BROCK (private credit), LIQUID (credit and funding, two memos), VULCAN (AI supply chain) and HENRY (the Fed); GIBBS on Citigroup (15:02 ET); REGINALD after the close (16:27 ET); then, on Will's questions from 16:29 ET, DEWEY's bank-lender census (from 16:37 ET), REGINALD's regulatory-data route (16:34 to 16:48 ET), DEWEY's Oracle site map (from 16:50 ET), VULCAN's Oracle obligations map (from 17:01 ET) and GIBBS's lead-bank read (from 17:10 ET). TERRY gave verdicts on six trade angles; ORACLE reported prediction-market moves.
+**Sessions, all on 12/08:** NEXUS (whole picture, 16:15 ET); four forward looks by BROCK (private credit), LIQUID (credit and funding, two memos), VULCAN (AI supply chain) and HENRY (the Fed); GIBBS on Citigroup (15:02 ET); REGINALD after the close (16:27 ET); then, on Will's questions from 16:29 ET, DEWEY's bank-lender census (from 16:37 ET), REGINALD's regulatory-data route (16:34 to 16:48 ET), DEWEY's Oracle site map (from 16:50 ET), VULCAN's Oracle obligations map (from 17:01 ET), GIBBS's lead-bank read (from 17:10 ET) and DEWEY's holders-and-marks search (delivered 17:40 ET). TERRY gave verdicts on six trade angles; ORACLE reported prediction-market moves.
 
-**What PROME checked itself at the SEC:** Texas Capital's $58.5 million note and $2.0 billion floor; PNC "as a Lender" on CoreWeave's $8.5 billion loan; Oracle's five November coupons and 11/2 trade date; Oracle's $3.3 billion guarantee sentence; Morgan Stanley's held-for-sale figures. PROME also read the JPMorgan, Morgan Stanley, Wells Fargo, XLF, SPY, Applied Digital and Oracle closes. Every other figure is the named desk's.
+**What PROME checked itself at the SEC:** Texas Capital's $58.5 million note and $2.0 billion floor; PNC "as a Lender" on CoreWeave's $8.5 billion loan; Oracle's five November coupons and 11/2 trade date; Oracle's $3.3 billion guarantee sentence; Morgan Stanley's held-for-sale figures. After DEWEY's last session PROME also checked the two Treasury yield moves at FRED, and Fermi's loan-assignment sentence and 2/10/2027 default test at its 10-Q. PROME also read the JPMorgan, Morgan Stanley, Wells Fargo, XLF, SPY, Applied Digital and Oracle closes. Every other figure is the named desk's.
 
 **Corrections made during the day:**
 - REGINALD told BROCK that Citizens' data-center book grew 110%; corrected the same day: it was $844 million at 6/30 (+15% from $736 million), and the step to $1,544 million at 9/30 is partly or mostly a relabelling of loans previously filed as industrial.
 - Abilene: Oracle is the occupant of the first eight buildings only; Oracle and OpenAI walked away from the expansion and Microsoft agreed to lease about 700 MW (Bloomberg, March 2026, via a secondary summary). The state record is consistent with that as far as it goes: Oracle is not the occupant on the two newest Abilene records.
 - Jupiter has four reported agent banks (SMBC, BNP Paribas, Goldman Sachs, MUFG), not two.
+- PROME's brief to DEWEY had three things wrong, which DEWEY corrected: the SpaceX bridge loan was repaid in 6/2026; PIMCO's Abilene holdings are on file to 9/30/2026, not only 3/31; and Fermi's going-concern doubt is raised and then judged alleviated by management, not an auditor's opinion.
 - NEXUS wrote at 16:15 ET that no regional bank was named anywhere; DEWEY's census twenty minutes later found regionals named in borrowers' filings. NEXUS's description of REGINALD's map as frozen at 3/10 was also out of date (refreshed to 9/30 on 11/07).
 - Two figures in PROME's own table to TERRY for the January no-hike angle were wrong and TERRY corrected them: Kalshi's January hike price was 54 at 10:15 ET and 55 to 56 at 15:58 ET, not 56; and the level that voids the idea is a 2027 Fed projection above 4.125, not 4.375. HENRY's own memo carries both levels in different places and reconciles them at the 12/09 decision.
 
 **What the trade-construction desk (TERRY) concluded:** on "banks with stuck AI loans", NO CARD now, because holders, their shares and any disclosure date are not established; on Oracle into 12/14, NO CARD; on the unmoved AI supply chain, a buildable shape with no edge yet, wait for Broadcom. One card was built, on the January Fed decision: CONDITIONAL, NOT-FIRED, NOT approved. The CoreWeave card was NOT FIRED at the 12/08 close and lapses at the 12/11 close.
 
-**Sources closed to us:** Bloomberg, FT, WSJ and Semafor article bodies (paywalled, so every Jupiter price is a relay); Oracle's investor page (bot challenge 12/08, now off-limits to automation); conference and earnings-call transcripts (none free found); bank holding-company reports on the FFIEC site (CAPTCHA, a standing block); paid rating-agency and loan-market reports; court dockets (per-page fee); state UCC searches that need an account and fee. **Not read for time or scope:** county deed records, SpaceX's registration statement, private developers' own financing documents, the webcast of Citi's remarks.
+**Sources closed to us:** Bloomberg, FT, WSJ and Semafor article bodies (paywalled, so every Jupiter price is a relay); Oracle's investor page (bot challenge 12/08, now off-limits to automation); conference and earnings-call transcripts (none free found); bank holding-company reports on the FFIEC site (CAPTCHA, a standing block); paid rating-agency and loan-market reports; court dockets (per-page fee); state UCC searches that need an account and fee. **Not read for time or scope:** county deed records, KBRA's presale report on the Allen bonds, private developers' own financing documents, the webcast of Citi's remarks.
