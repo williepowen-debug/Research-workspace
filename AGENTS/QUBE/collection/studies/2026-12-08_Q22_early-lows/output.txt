@@ -1,0 +1,14 @@
+days 720, 2024-01-11 to 2026-12-07
+median |return| per hourly slot (the 15:30 slot is 30 minutes): 09:30 0.35%, 10:30 0.20%, 11:30 0.17%, 12:30 0.15%, 13:30 0.14%, 14:30 0.13%, 15:30 0.12%
+chance (driftless walk, this sample's slot volatility): high in first hour 45%, low 45%
+   ALL LOWS in the first hour: 335/720 (47%) vs chance 45% (gap +2.0 pts, one-sided p 0.1453)
+   ALL HIGHS in the first hour: 271/720 (38%) vs chance 45% (gap -7.0 pts, one-sided p 0.9999)
+   OLDER (before the last 365 days) LOWS in the first hour: 209/473 (44%) vs chance 45% (gap -0.3 pts, one-sided p 0.5724)
+   OLDER (before the last 365 days) HIGHS in the first hour: 171/473 (36%) vs chance 45% (gap -8.4 pts, one-sided p 0.9999)
+   NEWER (last 365 days) LOWS in the first hour: 126/247 (51%) vs chance 45% (gap +6.5 pts, one-sided p 0.0233)
+   NEWER (last 365 days) HIGHS in the first hour: 100/247 (40%) vs chance 45% (gap -4.1 pts, one-sided p 0.9143)
+READING LOWS: CHANCE
+READING HIGHS: CHANCE
+descriptive: down days (close < open) low in first hour 15% of 344; up days 76% of 376
+distribution of the low's slot: 09:30 47%, 10:30 12%, 11:30 8%, 12:30 7%, 13:30 7%, 14:30 8%, 15:30 12%
+distribution of the high's slot: 09:30 38%, 10:30 12%, 11:30 8%, 12:30 6%, 13:30 8%, 14:30 12%, 15:30 17%
