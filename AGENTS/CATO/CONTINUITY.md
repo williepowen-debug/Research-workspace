@@ -2,7 +2,7 @@
 
 ## Next session
 
-**Orient and await Will.** [December 8 PROME response checked](runs/2026-12-05_prome-verification-brief/README.md#december-8--prome-response-checked): RC08-1 QUBE disclosure/grading and RC08-2 WQ-808 completion text verified closed. BOND repair, rendered-page check and ORACLE band-scan review retain their existing owners/conditions. ORACLE scheduled-pull fix is reported installed on the desktop; laptop setup and first real timer push unobserved. Broker label cleanup deliberately deferred, tool remains retired. No reply or new CATO work owed.
+**Orient and await Will.** [Deeper December 6–8 review](runs/2026-11-24_2244_recent-commit-accuracy.md#december-8--deeper-december-68-research-review) completes the latest assignment at `782cffca87`. Three new recommendations: RC08-3 REGINALD reconciles historical-rate counts/units; RC08-4 HOMER clarifies Lennar's restatement grading before outcome; RC08-5 REGINALD guards the helper's TRUE flag when fewer than eight names are observed, or explicitly retires the helper from reuse. No owner repair or send. [PROME response check](runs/2026-12-05_prome-verification-brief/README.md#december-8--prome-response-checked) retains RC08-1/2 closures and existing BOND/page/ORACLE conditions; the retired broker reader stays retired. No unrelated work activated.
 
 **Current judgment (December 8):** more testable instrument forecasts, better willingness to reduce unsupported bearish conviction, and actual finish/stop decisions on repair efforts. Forecast advantage and first-pass reliability remain unproved. Continue approved work and its existing grading; reconcile current explanations rather than add machinery. Advice, not a new ruling or recurring evaluation.
 
