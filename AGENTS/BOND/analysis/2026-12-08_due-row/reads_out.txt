@@ -1,0 +1,12 @@
+run 2026-12-08_1304 local
+par current-month HTTP 200
+real current-month HTTP 200
+date        2Y    5Y   10Y   20Y   30Y | R5   R10  R30 | BE10  2s10s 5s30s
+12/04/2026  4.79  4.85  5.01  5.42  5.37 | 2.73 2.90 3.26 | 2.11    22    52
+12/07/2026  4.79  4.84  5.01  5.41  5.37 | 2.73 2.89 3.24 | 2.12    22    53
+   chg bp     +0    -1    +0    -1    +0    +0    -1    -2
+12/08/2026 NOT POSTED par False real False
+FRED BAMLH0A0HYM2  HTTP None 
+FRED BAMLH0A3HYC   HTTP None 
+FRED BAMLC0A0CM    HTTP None 
+FRED VIXCLS        HTTP None 
