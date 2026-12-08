@@ -1,0 +1,6 @@
+pull 2026-12-08T14:46:15Z
+^VIX   22.66 @ 09:31 ET hi 22.66 lo 22.66 chg -2.58% low -2.58% open -2.58%
+^GSPC  7261.67 @ 09:46 ET hi 7261.67 lo 7232.18 chg +0.54% low +0.13% open +0.18%
+KRE    65.30 @ 09:46 ET hi 66.04 lo 65.19 chg -0.64% low -0.81% open +0.30%
+WAL    64.72 @ 09:46 ET hi 65.00 lo 64.24 chg +0.31% low -0.43% open +0.51%
+ZION   59.07 @ 09:46 ET hi 59.54 lo 58.88 chg -0.24% low -0.56% open +0.15%

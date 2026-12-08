@@ -1113,3 +1113,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-08	CARL	SIG-W-20261208-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		CARL STATUS last commit a6920dc757 12/05 23:45 ET; not in ListAgents 14:19Z (9 peers live: PROME, DAEDALUS, NEXUS, KREW, TERRY, ORACLE, DEWEY, QUBE, RED); one IN-FLIGHT 12/01 touch; UNKNOWN not DARK
 2026-12-08	SHADE	SIG-W-20261208-002	NONE	L1-UNKNOWN	NO	NA	NA	NA		SHADE last authored work 12/05 catch-up (REGISTRY); not in ListAgents 14:19Z; UNKNOWN not DARK
 2026-12-08	HOMER	SIG-W-20261208-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		HOMER not in ListAgents 14:19Z; last drained touch 11/29; Toll FQ4 is on its own 12/07 calendar row; UNKNOWN not DARK
+2026-12-08	OSPREY	SIG-W-20261208-005	NONE	L1-UNKNOWN	NO	NA	NA	NA		OSPREY not in ListAgents 14:19Z; last head 12/07 09:36 ET due-row wake; next registered wake 12/10 (DOCKET line 1208), before the 12/11 deadline; UNKNOWN not DARK
