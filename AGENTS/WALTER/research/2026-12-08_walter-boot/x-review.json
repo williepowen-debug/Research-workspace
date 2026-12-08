@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "staged_at": 1796742936.1926966,
+  "items": [
+    {
+      "id": "2130306132891570591",
+      "disposition": "DISPATCH",
+      "read_state": "fully_read",
+      "follow_up": null,
+      "ask_user": null
+    },
+    {
+      "id": "2130135639853015495",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": null,
+      "ask_user": null
+    },
+    {
+      "id": "2129994297369899414",
+      "disposition": "DUP",
+      "read_state": "fully_read",
+      "follow_up": null,
+      "ask_user": null
+    }
+  ],
+  "stage_id": "c76b803156af43b5b61804e3aac589da"
+}
