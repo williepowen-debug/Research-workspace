@@ -17,7 +17,7 @@
 
 ## NEXT SESSION (dated, ordered)
 1. 🟠 **Thu 12/10 morning wake (D:L1455):** (a) the Nvidia 10-Q (due Wed 12/09 17:30 ET) or its absence against O1–O7 (`research/2026-12-04_S77_NVDA_NT10Q_GRADE_AND_10Q_TREE.md`) and RED-32's letter; CHG-057 interim read on the letter now in force; (b) November CPI 08:30 ET against RED-28 (`research/2026-12-04_NOV_CPI_DECISION_TREE.md`), then the discretionary re-derivation with the STATUS input ledger. ⚠️ FOMC Wed 12/09 lands the day before; a mechanical fire on 12/09 would bar a discretionary re-derivation on 12/10 (charter).
-2. 🟡 Before 12/10: PROME to confirm RED's two WQ-841 readings (memo `PROME/inbox/2026-12-05_from-RED_catch-up.md`, unfiled at 09:1x ET 12/08).
+2. ✅ DONE (S79-e): PROME confirmed RED's two WQ-841 readings on 12/05 (DOCKET line 1460); the 12/05 memo is filed at `PROME/inbox/processed/2026-12-05_from-RED_catch-up.md`. RED's 09:1x ET "unfiled" read was wrong. A THIRD reading (a construction or campus loan counts as the second GPU loan) is HELD: WILL_QUEUE row 871.
 3. 🟡 12/15 CHG-057 (Oracle Q2, RED-31), CHG-055 (carry with it: FT-11's 🔴 base-rate drift at S79 9d, last-120 10.8% vs recorded 4.2, 2.6x: re-review the row's selectivity credential, never auto-re-cut) · 12/16 CHG-059 · 12/17 Class 8 finals (KB-RED-121) · 12/21 CHG-054 · 12/31 RED-25/26/27/30/32.
 4. 🟡 Owed, undated: DAEDALUS sweep 8 asks (OUTCOME_SPEC, VX-RED-012, WATCHLINES header), target 12/15 · KB review debt (17 past Stale_By) · ledger staleness WATCHLINES, OUTCOME_SPEC, VX (52–53d) · VX 5 of 13 live vectors >45d · CRL-29 ruling to CARL by 1/20/2027 · decoupling-test apparatus defect.
 
@@ -43,7 +43,7 @@ Inbox 3 → 0 (BOND F2 off-the-run → 12/15 CHG-055; ORACLE Iran gap 12.5pp, un
 8. 🟢 **Dropped silently at S78** (optional, offered 12/01 "if Will wants more OTTO work"): OTTO-34 literal-reading resolver at 95%; V2/V3 Root-A triple count; NY Fed level-vs-flow. Will's call; restored here.
 9. 🟢 Undated/not started: FT-06 re-arm re-spec (none drafted since 11/19); decoupling-test apparatus defect (OAS-keyed, rate-contaminated; amendment needs PROME/Will); CRL-29 ruling to CARL by 1/20/2027 (deferred twice; lean (a)); FT-11 drift → 12/15.
 10. ⚪ Bookkeeping: old `deferred` board_log rows never re-dispositioned (SIG-W-20261105-055 superseded by RED-29's 11/12 grade; 8/27 increment-2 review seat; BOND FT-11 8/27 packet; two 7/05 headline items): likely moot, not verified one by one.
-Waiting on others (not RED's to do): PROME to confirm the WQ-841 readings (12/05 memo unfiled); BROCK's Blue Owl question; BROCK's CHG-044 coverage amendment (1/31).
+Waiting on others (not RED's to do): Will to rule WILL_QUEUE row 871 (does a campus construction loan count; O7 held till then); BROCK's Blue Owl question; BROCK's CHG-044 coverage amendment (1/31).
 
 ## S79-c ADDENDUM — 2026-12-08 15:3x ET (from `date`): Will's "go" on items 1–3, then stale facts
 - DONE 1: FOMC 12/09 tree + canon row (CATALYSTS) + CALENDAR mirror. Branches keyed on the documents; A/B split on the 2027 dot alone (disjointness checked at writing).
@@ -57,3 +57,10 @@ Waiting on others (not RED's to do): PROME to confirm the WQ-841 readings (12/05
 - KB: 17 overdue → 0. Refreshed: 102 (credit tape), 101 (payrolls Nov), 103 (paper leg only), combos 110, 111, 112, 113, 118. DATED-HISTORICAL: 120, 049, 093. Re-dated with reason, NOT re-read: 100 (12/28), 096 (12/31), 090 (2/5/2027), 065 and 066 (DEFERRED to CHG-054 12/21). 081 and 093 flagged 'terminal cited live' = provenance, noted.
 - VX: 012 (answers DAEDALUS ask 2), 015, 017, 008 reviewed, no flip met; 005 not bumped (REGINALD's Basel/AOCI leg). VX header pin 10/14 → 10/15.
 - Still owed: DAEDALUS asks 1 (OUTCOME_SPEC re-stamp) and 3 (WATCHLINES header, needs a reader change) by 12/15; CARL's 11/06 three questions; display staleness in STATUS/CALENDAR (falsification table, watch lines, Top Priorities, daily row); FT-06 re-spec; decoupling-test defect; CRL-29 by 1/20; optional OTTO items (Will's call).
+
+## S79-e addendum 2026-12-08 16:4x ET (PROME cross-session reply, addendum closeout)
+
+- **PROME's three answers (prome-92, 16:3x ET):** (1) HOLD on Oracle tree O7: a stalled tenant-backed construction or campus loan (Jupiter) is NOT confirmed as WQ-841 A's "second GPU loan"; WILL_QUEUE row 871 (A counts / B GPU-collateral only). Logged, never graded STRONG, until Will rules. The other two 12/05 readings were confirmed 12/05 (DOCKET L1460); my morning "memo unfiled" claim was wrong. (2) Oracle Q2 results **Mon 12/14 after the close**, verified at VULCAN's KB-VULCAN-555 (Oracle's 12/07 release via PR Newswire reprints; not read at Oracle's own page; no 8-K; 10-Q date ESTIMATED). (3) DEWEY RED-25 test registered DOCKET L1539 (12/18, deadline 12/31).
+- **Done:** Oracle tree re-dated and O7 held (title, date note, O7 cell, STRONG rule, odds note); CATALYSTS 12/15 row notes and CALENDAR 12/15 row updated; CHG-RED-057 Resolution prefixed with the hold. No weight, grade, trigger or prediction moved: HOLD 72, net-bear 68.
+- **Next:** unchanged. Thu 12/10 wake (Nvidia 10-Q, CPI, FOMC grade, re-derivation). 12/15 wake reads the 12/14 Oracle print on the tree, O7 held unless row 871 is ruled.
+
