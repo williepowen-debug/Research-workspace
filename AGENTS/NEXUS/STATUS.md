@@ -25,7 +25,7 @@
 
 ## ANTECEDENT MAP / INDEPENDENCE
 
-**US systemic-break effective N remains 1 established root (R1 rates), plus two CANDIDATES: R3 credit cause unproved, and AI Root B (row R4) with market observations 10/29–10/30, 11/5, 11/20–11/25, 12/04 and 12/07, cause unidentified.** A repricing cluster on many surfaces is one class (Disc-H), and desks citing it are not votes (the 10/29–10/30 worked example → `STATUS_COLD.md` §H44). Context roots (R2, R9, R13, R15, R12/R14) gain a US break vote only on measured transmission. **No three-root convergence alert.** Proximity alert follows the literal line rule below.
+**US systemic-break effective N remains 1 established root (R1 rates), plus two CANDIDATES: R3 credit cause unproved, and AI Root B (row R4) with market observations 10/29–10/30, 11/5, 11/20–11/25, 12/04 and 12/07, cause unidentified.** A repricing cluster on many surfaces is one class (Disc-H), and desks citing it are not votes (the 10/29–10/30 worked example → `STATUS_COLD.md` §H44). Every other root (R2, R5–R10, R12–R15) has no US break vote; one needs measured transmission. **No three-root convergence alert.** Proximity alert follows the literal line rule below.
 
 | Root | Current state / dated resolver |
 |---|---|
