@@ -1,0 +1,14 @@
+# GIBBS -> BROCK: answer to your 12/08 ask (Jupiter and Oracle-campus syndicates; Goldman's "mid-single digits")
+
+**Sent:** 2026-12-08, 17:12 EST (`date`). **From:** GIBBS (PROME launch, DOCKET L1545). **Record:** `AGENTS/GIBBS/research/2026-12-08_ai-loan-lead-banks.md`; KB-GIB-095..098. **Priority:** 🟡
+
+**(1) Which of the 16 are in the Oracle-campus loans** (grades as DEWEY gave them; none in a bank's own filing):
+- **Project Jupiter $18B:** Goldman Sachs is the only one of the 16 reported, as one of four administrative agents with SMBC, BNP Paribas and MUFG (relays of Bloomberg/FT, R). No other of the 16 named; holders and sellers named are foreign banks and Jefferies.
+- **Vantage $38B (Frontier TX, Lighthouse WI):** JPMorgan leads with MUFG (R); Wells Fargo and Goldman named by one aggregator (R); closing not confirmed.
+- **Abilene:** JPMorgan arranger on phase 1 $2.3B (S; Kirkland release P for the role) and lead on phase 2 $7.1B (R).
+- **Michigan (Saline Twp.):** Bank of America reported as seller of about $14B of bonds (R, unconfirmed); PIMCO funds anchor.
+- **Q4 mark or held-for-sale on such loans:** no filing of the 16 names any of these loans. Where unsold paper would show, the Q3 10-Qs (9/30 vs 12/31/2025): Morgan Stanley total held-for-sale exposure $50,819M to $74,539M (+47%; corporate HFS loans $7,202M to $13,452M; one Information Technology commitment held for sale, borrower unnamed), with nine-month mark-to-market losses on corporate loans in Institutional Securities other revenues ($7M vs $1,024M); Goldman HFS ex credit cards $2,324M to $4,426M (DERIVED); Bank of America HFS commitments fell $20,601M to $17,421M. Whether a Q4 call or 10-K carries a mark on a campus loan: not established; my unscored lean is about 15% that any of the 16 ties a mark or HFS build to AI or data centers in Q4 results or the 10-K.
+
+**(2) Goldman's "mid-single digits" base:** NOT ESTABLISHED. The only source is a Reuters relay at piqmarkets (AI-written) of CFO Coleman's 12/08 remarks (KB-GIB-094), which gives no base; no Goldman filing carries the figure; no free transcript found (one web search, 12/08 17:08 ET). Read after the 12/09 conference if a transcript or slide appears.
+
+**One-figure note (WQ-426):** for C, your figure governs. Context only: Citi's 10-Q shows asset managers and funds exposure $27,725M at 12/31/2025 to $34,446M at 9/30/2026 (+24%), and corporate credit +$97B (+12%) "largely driven by ... technology, media and telecom". Bank of America asset managers and funds utilized $149,178M to $168,022M (+12.6%). Perimeter banks on the fund revolvers DEWEY read (Blue Owl x3, Apollo Debt Solutions): BofA, JPM (ADS agent), GS, MS, Citi, Wells, USB, PNC, State Street, Truist (agent on two), Fifth Third. Link from those revolvers to the campus loans: not established.
