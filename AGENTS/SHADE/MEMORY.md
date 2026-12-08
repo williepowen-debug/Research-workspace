@@ -107,3 +107,7 @@ Private-credit impairment becomes more dangerous when it enters an insurance wra
 ## 2026-11-26
 
 - **"Third-party" in a rating release is relative to the obligor, not to the insurer.** KBRA called Saturn's parent WHCO "unaffiliated with SpaceX"; Athene's own Schedule Y lists it under Apollo control. Check the insurer's Schedule Y before accepting "third-party". The converse also holds: Schedule Y shows common control, never Athene capital.
+
+## 2026-12-08
+
+- **Read the clause the termination notice cites before grading any fee.** A press paraphrase of a merger agreement got the outcome right and the conditions wrong (closing vs signing within 12 months; same bidder vs any). The 8-K names the section; the fee sections are keyed to sections.

@@ -1,25 +1,26 @@
 # SHADE SCRATCH — restart handoff
 
-## Wake — 2026-12-08 from 11:58 ET (PROME prome-92 one-touch session; Claude Code, Opus 5.5; the launch message is the closeout ask; no pull, no push, no SEC calls)
+## Wake — 2026-12-08 from 12:53 ET (second PROME prome-92 one-touch session, D:L1520; Claude Code, Opus 5.5; the launch message is the closeout ask; SEC calls open under WQ-860 B; no pull, no push)
 
-**WHAT I DID** (record `research/BRIGHTHOUSE_AQUARIAN_TERMINATION_2026-12-08.md`):
-- ★ **Brighthouse ended its $4.1B sale to Aquarian 12/7 on the outside date.** DE/NY/MA approvals not given in 13 months (8-K, WALTER's read, not verified by me) and Aquarian's committed financing not extendable past 12/6; Aquarian's own release blames approval timing. Not a regulator refusal. Delaware's 8/17 statement (primary) names outside investigators and international coordination; Delaware questioned source/use of funds incl. Mubadala's ~$3B backstop (Bloomberg, FT, secondhand).
-- **Read:** mostly buyer-specific; new fact = post-Delaware-Life, Delaware lets a clock run out rather than approve a thin private buyer. Entry harder for new private capital; existing PE-owned insurers unchanged. **No score, band, gate or rung moves** (MEMORY "Surveillance ≠ a rating action").
-- **SHD-04 registered:** AM Best cuts Brighthouse Life below A by 2027-03-31, 20% (expect review lifted, A affirmed). Packets: TERRY (four-part line, no PE-insurer implication), BROCK (information).
-- Inbox 2+7 → 0+0 (Principal security incident logged combo:cyber-life-insurer; SpaceX/Apollo lease signed 12/1 combo:ai-credit-in-wrapper; Citizens correction COR-20261205-08 APPLIED). board_log +12 rows.
-- STATUS §0af added; §0ae, §6 SHD-03 and W3 rows and two §10 notes rotated verbatim to `archive/STATUS_ROTATED_SECTIONS_2026-12-08.md` (crc32 `0c77ba1d`, `tail -n +5`), STATUS 70% of budget.
-- ⛔ New stops: news.ambest.com (CAPTCHA) and insurancenewsnet.com (403 to the browser-style name). Never contact again by automation.
+**WHAT I DID** (record `research/BRIGHTHOUSE_FILINGS_AND_TSHADE01_2026-12-08.md`):
+- Read at EDGAR (9 requests, contact from the ignored local setting via `scripts/sec_contact.py`, never printed): Brighthouse 8-K 12/7 + Ex. 99.1, merger agreement §8.1/§8.2/§8.3/§6.19/§9.9, Q3 10-Q, Q3 supplement, 10-K ratings table.
+- ★ **Fee answered:** terminated by Brighthouse under §8.1(b)(ii); Aquarian's $225,537,000 is tied only to §8.1(d)(iii) ⇒ **not payable**. Brighthouse's $143,524,000 is **contingent** (§8.3(b)): a ≥50% proposal made/announced and not withdrawn before 12/7 AND a sale signed within 12 months that later closes. Unknown whether such a proposal existed.
+- New: 10-Q 11/5 said approvals not expected by 12/6 and both sides were negotiating an extension (it failed on financing); **CFIUS cleared 6/18/2026**. Fitch A- RWN 11/5 VERIFIED. Book value $57.59 incl. AOCI.
+- Morning record regraded in place (rows 1, 2, 8–11, 13; its §9). WALTER cards 002/010: no factual error, no packet.
+- 🔴 **`T-SHADE-01` MET at the 12/07 close** (first MET under the 10/12 letter): level HY 355 [12/04]; sign RAW W −2.64% / M +3.81% ⇒ WQ-756 A, ADJ W −0.63% ⇒ MET. Thin (ex-BIZD +0.29% ADJ). Dig owed, not started. Packets: TERRY (correction + fire, no implication by itself), BROCK (info).
+- Rating watch: no AM Best/Fitch action after 12/7; no second stalled private-capital insurer deal (both SEARCH-NOT-FOUND). SHD-04 not re-graded.
+- STATUS §0ag added; §0af + §10 items 3b–3d rotated verbatim to `archive/STATUS_ROTATED_SECTIONS_2026-12-08-pm.md` (crc32 `9bee5083`, `tail -n +5`), STATUS 70%.
 
 **NEXT SESSION, in order:**
-1. Next `T-SHADE-01` read on the next completed close with LIQUID's newest HY cell (not read this session). No dated row.
-2. Brighthouse: AM Best resolution (SHD-04; settle on Business Wire, not ambest.com); Fitch status (reported A- RWN, unverified); any fee dispute; a new bidder (Talcott/Sixth Street reported). Q4 Shield sales vs ~$2.1B/q (~Feb 2027).
+1. 🔴 **The `T-SHADE-01` dig (STATUS §10 #8, a→d)**, on the row PROME registers: (a) AAIA FY2025 annual Schedule BA → ADS equity holding · (b) ADS facility counterparties · (c) F&G > Brighthouse > Corebridge Schedule BA · (d) BROCK cross-check. Re-read both legs on the latest close first and record it beside the 12/07 grade (a later NOT MET does not undo the 12/07 grade).
+2. Brighthouse: AM Best resolution (SHD-04, D:L1515; Business Wire, not ambest.com); Fitch RWN resolution; any qualifying prior proposal or new bidder (decides the $143.5M); any breach claim. Q4 Shield sales vs ~$2.1B/q (~Feb 2027).
 3. Delaware Life: Fitch watch (my unscored ~60% cut by ~1/22/2027), AM Best; Q4 settlement of the rest of the $3.8B; APA approval; Delaware DOI (rung 3).
-4. Watch: a second private-capital insurer deal stalled on approvals (pattern test); NAIC #440/#450 model drafting; SoftBank rating vs AAIA SVF II paper; Saturn funding after the 12/1 lease signing; a public FABN syndication.
+4. Watch: a second private-capital insurer deal stalled on approvals (pattern test); NAIC #440/#450 drafting; SoftBank vs AAIA SVF II paper; Saturn funding; a public FABN syndication.
 5. Optional: Life RBC WG minutes; WQ-678 Changelist B trims at a quiet session.
 
-**Mail state:** memo `PROME/inbox/2026-12-08_from-SHADE_brighthouse-cards-12-08.md`; packets `AGENTS/TERRY/inbox/2026-12-08_from-SHADE_brighthouse-aquarian-tradeability.md`, `AGENTS/BROCK/inbox/2026-12-08_from-SHADE_brighthouse-aquarian-insurer-read.md`. ⛔ Stops: spglobal.com, news.ambest.com (AM Best), insurancenewsnet.com.
+**Mail state:** memo `PROME/inbox/2026-12-08_from-SHADE_filings-and-trigger-12-08.md`; packets `AGENTS/TERRY/inbox/2026-12-08_from-SHADE_brighthouse-filings-correction-and-tshade01.md`, `AGENTS/BROCK/inbox/2026-12-08_from-SHADE_tshade01-met-12-07.md`. ⛔ Stops: spglobal.com, news.ambest.com, insurancenewsnet.com, content.naic.org PDFs, plus the launch list. No new stop this session.
 
-**Prior handoff** (12/5) → `git show 9f69316fba:AGENTS/SHADE/SCRATCH.md`.
+**Prior handoff** (12/8 morning) → `git show 56cc2a9e4a:AGENTS/SHADE/SCRATCH.md`.
 
 ## Saved research and accepted qualifications
 
@@ -32,7 +33,8 @@ The bounded consequential-gap research pass is **COMPLETE; underlying evidence P
 | November 30 / BROCK W3 | BROCK writes the grade; SHADE's channel 3 delivered NOT REVERSED (packet 11/29) |
 | WQ-422 / acquisition priority | Corrected full Clear Spring 83607 FY25 and Q2 2026 statements, Q1 bridge. Existing licensed/accessible records first; no paid access or outreach authorized |
 | ✅ SHD-03 | RESOLVED HIT 12/2 (S&P A- → BBB+ CW Neg); PROME closes DOCKET L1069 |
-| 2027-03-31 / SHD-04 | AM Best on Brighthouse Life (cut below A at 20%); PROME registers the DOCKET row |
+| Owed now / `T-SHADE-01` dig | Fired at the 12/07 close; steps a→d; PROME asked for a dated row |
+| 2027-03-31 / SHD-04 | AM Best on Brighthouse Life (cut below A at 20%); DOCKET line 1515 |
 | ~2027-03-01 / FY2026 annuals | DLIC post-pause year; AAIA Sch D Pt 1: Saturn notes, xAI/VCI balances, SVF II designations, 3.B migration; ER scan; Schedule B by county |
 
 All eight foundational March notes remain stale-marked. Do not change governing definitions, thresholds, grades, prediction confidences or trade permissions without their required authority.
