@@ -200,6 +200,7 @@ BKU 10-Q Florida
 | County official records (recorded mortgages, assignments) | ⛔ **Broward `officialrecords.broward.org`: STOP** — Cloudflare bot challenge (HTTP 403, `cf-mitigated: challenge`) at one homepage load, DEWEY 2026-12-05 21:59 ET; never contacted by automation again (root WQ-847 B). Miami-Dade Clerk `onlineservices.miamidadeclerk.gov`: host HTTP 200, records search NOT tested (first search-page load is the test, same stop rule) | Association lender identity (12/10 sample) |
 | Bankruptcy dockets (M.D./S.D. Fla., D.N.J.) | Free routes **all blocked from this box at 10/29**: court sites 403 / script-loaded; **CourtListener API refuses anonymous access (v4 HTTP 401, v3 HTTP 403, 19:5x ET 10/29) — needs an account token**; PACER = paid, Will-approved only (Grande Isle ≤$9 request saved, conditional) | Association Ch.11 hearing outcomes, schedules, DIP lenders |
 | Avison Young (Heron Pond) | Press contact | Auction results |
+| Insurance trade press | ⛔ **`news.ambest.com` and `insurancenewsnet.com`: STOP** (fleet stop list, PROME prome-92 message 12/08 12:37 ET; root WQ-847 B); never contacted by automation. Use OIR (floir.gov), citizensfla.com and carrier releases instead | Carrier ratings, rate-filing news |
 
 ---
 
