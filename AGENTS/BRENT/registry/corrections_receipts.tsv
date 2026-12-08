@@ -59,3 +59,5 @@ receipt_date	correction_id	action	note
 2026-12-01T19:20Z	COR-20261201-02	NO-OP	scope=BRENT holds no FALCON ladder or rung claim from card 020. combo:gulf-access-cost carries the IRGC mine claim as CLAIM ONLY and is unchanged; 
 2026-12-02T20:24Z	COR-20261202-03	APPLIED	artifact=AGENTS/BRENT/research/2026-12-02_spr-lng-pm/NOTE.md#3-walter-cards-027-028-031; validation_ref=AGENTS/BRENT/board_log.tsv#SIG-W-20261202-031; 
 2026-12-02T20:24Z	COR-20261202-04	APPLIED	artifact=AGENTS/BRENT/research/2026-12-02_spr-lng-pm/NOTE.md#2-middle-east-alert; validation_ref=AGENTS/BRENT/board_log.tsv#SIG-W-20261202-028; 
+2026-12-08T01:55Z	COR-20261207-10	APPLIED	artifact=AGENTS/BRENT/docket/CATALYSTS.tsv#combo:gulf-access-cost; validation_ref=AGENTS/BRENT/docket/CATALYSTS.tsv#combo:gulf-flow-basis; 
+2026-12-08T01:55Z	COR-20261205-06	NO-OP	scope=card 001 facts corrected by 006 (Mehr F-16 claim withdrawn, Encelia dated July) were never carried in BRENT surfaces. BRENT used 006 only for the IRGC ship-to-ship line on combo gulf-access-cost; 
