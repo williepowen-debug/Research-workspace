@@ -1,0 +1,8 @@
+release	period	scheduled_ET	source	owner	WALTER_disposition	evidence	outcome
+3-year note auction	Dec 2026	2026-12-07 13:00	Treasury	BOND	owner-completed	BOND cc8feba405 13:44 ET (3Y clean)	OWNER-COMPLETED
+Consumer credit G.19	Oct 2026	2026-12-07 15:00 (assumed, not checked)	Fed via FRED TOTALSL	CARL	carded 20261207-014 row 4	FRED 5,224,398 vs 5,218,245	CARDED
+Japan GDP Q3 second estimate	Q3 2026	2026-12-07 18:50 (08:50 JST 12/8)	Cabinet Office	SAM	not found by search 01:5xZ	none	UNKNOWN
+China trade	Nov 2026	~2026-12-07 (date unconfirmed per ZHAO)	GACC	ZHAO	not found by search 01:5xZ	none	UNKNOWN
+HOMER residential construction employment (carried)	Nov 2026	2026-12-04	BLS	HOMER	carried from 12/07 desktop boot	not re-checked	UNKNOWN
+LIQUID CFTC positioning (carried)	as of 12/01	2026-12-04	CFTC	LIQUID	carried	not re-checked	UNKNOWN
+ICI money-fund weekly (carried)	week to 12/02	2026-12-03	ICI	LIQUID	carried	not re-checked	UNKNOWN

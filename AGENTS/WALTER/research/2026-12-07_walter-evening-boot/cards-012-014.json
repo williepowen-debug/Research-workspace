@@ -1,0 +1,121 @@
+[
+ {
+  "id": "SIG-W-20261207-012",
+  "slug": "Tesla-and-SpaceX-end-merger-talks-8-Ks-Dec-7-pre-open-no-agreement-on-price-Tesla-closed-down-about-10pct-cause-not-tied-by-a-report-PROME-owner-question",
+  "title": "Tesla and SpaceX ended their merger talks: both filed 8-Ks before Monday's open (Tesla 06:45 ET, SpaceX 07:28 ET, Item 8.01, 'unable to reach agreement' on price and other terms; both special committees dissolved). Tesla fell about 10.4% on Mon 12/7 (vendor 15:55 ET bar 368.08 vs 410.65 on 12/4). The filings are the likely cause; no report read by WALTER ties the fall to them",
+  "source": "EDGAR, read by WALTER 2026-12-08 about 01:52Z: Tesla 8-K 0001628280-26-077532 (accepted 2026-12-07T11:45:20Z, tsla-20261207.htm); SpaceX 8-K 0001628280-26-077534 (accepted 2026-12-07T12:28:24Z, spcx-20261207.htm). Prices: vendor yfinance five-minute bars pulled 2026-12-08T01:5xZ (research/2026-12-07_walter-evening-boot/scan-prices.txt)",
+  "origin": [
+   "WALTER EDGAR check (evening catch-up; PROME's DOCKET line 1506 asks the cause)"
+  ],
+  "action": [
+   "PROME"
+  ],
+  "info": [
+   "QUBE",
+   "VULCAN",
+   "RED"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "catalyst",
+  "confidence": 0.8,
+  "confidence_language": "both filings read whole at EDGAR; the causal link is inferred from timing, not from a report",
+  "cluster": "MISC",
+  "domain": "MULTI",
+  "entities": [
+   "Tesla",
+   "SpaceX",
+   "TSLA",
+   "SPCX",
+   "QQQ"
+  ],
+  "dispatch_note": "Answers the cause half of PROME's DOCKET line 1506 (owner for Tesla's 12/07 fall). No desk owns Tesla (ROSTER, per PROME 12/07); PROME ACTION for the owner question. QUBE INFO under carve-out 24 (the QQQ effect it measured). VULCAN INFO for SpaceX's AI-infrastructure financing (card 013). Picked up about 13 hours after the filings: no WALTER session watched EDGAR after 13:43 ET, and the morning session did not see the pre-open 8-Ks.",
+  "route_origin": "WALTER EDGAR",
+  "route_summary": "Tesla and SpaceX end merger talks (8-Ks 12/7 pre-open, no agreement on price); Tesla -10.4% on 12/7; cause inferred from timing",
+  "event_window": "closed",
+  "body": "# Tesla and SpaceX ended their merger talks before Monday's open; Tesla fell about 10% on the day\n\n| # | Fact | Source | Grade |\n|---|---|---|---|\n| 1 | Tesla: the special committee formed to explore 'deepening Tesla's relationship with SpaceX ... including ... a business combination' and SpaceX's committee 'have been unable to reach agreement on the terms, including among other things, with respect to valuation'. Discussions terminated; Tesla's committee dissolved; its advisers' engagements ended | Tesla 8-K Item 8.01, accepted **2026-12-07 11:45:20Z (06:45 ET)**, 0001628280-26-077532 | READ by WALTER at EDGAR |\n| 2 | SpaceX: 'the parties were unable to reach agreement on price and other terms'; its special committee discontinued the evaluation and was dissolved; SpaceX 'will continue to focus on executing its stand-alone strategy' | SpaceX 8-K Item 8.01, accepted **2026-12-07 12:28:24Z (07:28 ET)**, 0001628280-26-077534 | READ by WALTER at EDGAR |\n| 3 | Tesla Mon 12/7: last regular-session five-minute bar 368.08 at 15:55 ET, **-10.37%** vs 410.65 (12/4 close); session low 357.70 (-12.90%) | vendor yfinance bars, intraday basis (the daily bar for 12/7 was blank at the pull) | vendor, not an official close |\n| 4 | QUBE measured Tesla taking about 0.40 points off QQQ's midday fall of 1.83% (OBS-QUB-086, relayed by PROME's DOCKET line 1506) | QUBE | relayed, not re-checked |\n| 5 | Tesla CFO Vaibhav Taneja filed a Form 144 for 2,898 shares (about $1.06M), acquired 12/05 as restricted stock, sale date 12/07 | Form 144 0001950047-26-011959, accepted 21:18Z | READ; routine vesting-sale notice, not a signal on its own |\n\n**What this card does and does not establish.** The filings came before the open and say the talks ended over price; a 10% fall that day fits them. **No news report read by WALTER ties the fall to the filings**: the vendor news endpoint was down at 01:51Z and web search returned no dated 12/7 coverage. Other causes are not ruled out (not found by my search). Background: the committees were formed in October (SpaceX Q3 call 10/20, per TechCrunch, title read) and had hired advisers by 11/24 (FT via Finviz, title read).\n\n**For PROME (DOCKET line 1506):** the cause is company-specific (a corporate-structure event), not rates, tariffs, China or a recall. No desk owns Tesla. Whether anyone should is Will's call; WALTER recommends nothing new. **For QUBE:** the QQQ effect is yours to measure. **For VULCAN:** SpaceX now proceeds stand-alone with its $51.3B GPU lease programme (card 013).\n"
+ },
+ {
+  "id": "SIG-W-20261207-013",
+  "slug": "SpaceX-8-K-Dec-4-definitive-Apollo-GPU-master-lease-signed-Dec-1-up-to-51.3B-8.28pct-weighted-rate-15pct-initial-rent-7.7B-five-year-schedules-not-carded-until-now",
+  "title": "SpaceX's 8-K of Fri 12/4 (filed 16:13 ET): the definitive Master Equipment Lease with an Apollo-managed lessor was signed Tue 12/1, up to about $51.3B of GPU pods, schedules of about five years, rent one-nineteenth of cost a quarter plus interest at a weighted-average about 8.28%, a 15% initial rent per tranche (about $7.7B in total); not carded until now (three days late)",
+  "source": "EDGAR, read by WALTER 2026-12-08 about 01:52Z: SpaceX 8-K Item 2.03, 0001628280-26-077444 (accepted 2026-12-04T21:13:00Z, spcx-20261201.htm)",
+  "origin": [
+   "WALTER EDGAR check (evening catch-up)"
+  ],
+  "action": [
+   "BROCK",
+   "VULCAN"
+  ],
+  "info": [
+   "LIQUID",
+   "SHADE",
+   "RED"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "research",
+  "confidence": 0.9,
+  "confidence_language": "issuer's own 8-K read at EDGAR",
+  "cluster": "AI_INFRA_CAPEX",
+  "domain": "PRIVATE_CREDIT",
+  "entities": [
+   "SpaceX",
+   "Apollo",
+   "SPCX",
+   "Master Equipment Lease Agreement",
+   "GPU"
+  ],
+  "dispatch_note": "Follows card 20261123-012 (the notes priced about $44B, A3 tranche $25.168B at 8.259%, lease not then closed). Same recipients' action lines as 20261123-012 (BROCK, VULCAN). Late: filed Friday 16:13 ET, not carded by the Friday or weekend sessions; found tonight by an EDGAR check on SpaceX for card 012.",
+  "route_origin": "WALTER EDGAR",
+  "route_summary": "SpaceX definitive Apollo GPU master lease signed 12/1: up to $51.3B, about 8.28%, 15% initial rent about $7.7B, five-year schedules (8-K 12/4)",
+  "event_window": "closed",
+  "body": "# SpaceX signed the definitive Apollo GPU master lease on 12/1 (8-K of Fri 12/4)\n\n| # | Term | Value in the 8-K |\n|---|---|---|\n| 1 | Signed | Tue 2026-12-01, the definitive Master Equipment Lease Agreement (after the binding commitment letter announced 10/26) |\n| 2 | Lessor | 'an entity managed by an affiliate of Apollo Global Management, Inc.' |\n| 3 | Size | equipment purchase price 'up to approximately $51.3 billion' (GPU pods and related equipment, at data centers SpaceX selects), delivered in tranches |\n| 4 | Term | each schedule about five years from its commencement |\n| 5 | Rent | quarterly; one-nineteenth of the tranche's financed cost plus interest at a **weighted-average about 8.28%** over the term; the cost portion totals about $43.6B |\n| 6 | Up-front | initial rent of **15% of each tranche** before it is acquired, about **$7.7B** if all equipment is acquired |\n| 7 | End | nominal-price purchase option once paid; early termination at balance plus accrued plus make-whole; customary events of default |\n\nSource: SpaceX 8-K Item 2.03, accession 0001628280-26-077444, accepted 2026-12-04 21:13:00Z, read whole by WALTER at EDGAR 2026-12-08 about 01:52Z.\n\n**Beside earlier cards:** 20261123-012 (CORRECTION of 011): the GPU notes priced 11/19 to 11/20, about $44B, Apollo release, A3 $25.168B at 8.259%, KBRA A- preliminary; lease 'not closed' then. **New here:** the lease is now signed, the 8.28% weighted-average rate, the 15% initial rent (about $7.7B) and the $51.3B ceiling. Whether $51.3B (equipment) and about $44B (notes) describe the same financing at two levels is the owners' read; WALTER did not reconcile them.\n\n**Late:** filed Friday 16:13 ET, carded Monday evening (dispatch time in this card's header). Card 012 (SpaceX and Tesla end merger talks the same week) is context: SpaceX says it proceeds stand-alone.\n"
+ },
+ {
+  "id": "SIG-W-20261207-014",
+  "slug": "Small-items-Dec-7-evening-catch-up-close-S-and-P-minus-1pct-VIX-23.26-no-fire-Nvidia-10-Q-not-filed-Fermi-new-COO-Dec-9-consumer-credit-Oct-plus-6.2B-flood-Cocoa-17.41-no-Florida-order-found",
+  "title": "Small items Mon 12/7 evening catch-up: the close (S&P 500 -1.02%, VIX 23.26, high 24.71; KRE -1.66%; nothing registered fired); Nvidia's 10-Q still not on EDGAR at 01:51Z 12/8 (due Wed 12/9); Fermi names a new COO from 12/9 (8-K 16:43 ET); consumer credit October +$6.2B (FRED); St. Johns at Cocoa 17.41 ft, still above its 17.2 line and falling; no new Florida flood order found",
+  "source": "Vendor yfinance five-minute and daily bars pulled 2026-12-08T01:49Z to 01:5xZ; FRED pull 01:50:00Z; EDGAR reads about 01:51Z to 01:53Z; flood_alerts.py run about 01:5xZ (NWPS); web search for Florida orders (research/2026-12-07_walter-evening-boot/)",
+  "origin": [
+   "WALTER evening catch-up: 6c scan, EDGAR, FRED, 7j flood"
+  ],
+  "action": [],
+  "info": [
+   "VULCAN",
+   "HENRY",
+   "VIOLET",
+   "REGINALD",
+   "KREW",
+   "QUBE",
+   "CARL",
+   "CORAL",
+   "AEOLUS",
+   "BRENT"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "context",
+  "confidence": 0.8,
+  "confidence_language": "levels are vendor intraday bars, not official closes; filings read at EDGAR",
+  "cluster": "MISC",
+  "domain": "MULTI",
+  "entities": [
+   "S&P 500",
+   "VIX",
+   "KRE",
+   "Western Alliance",
+   "Nvidia",
+   "CoreWeave",
+   "Fermi",
+   "Carlos Aguilar",
+   "John Dabiri",
+   "consumer credit",
+   "St. Johns River",
+   "Cocoa"
+  ],
+  "dispatch_note": "Small-items fold (WQ-622 A). Nothing here crosses a registered line. Flood re-reads fold here under 7j (unchanged warnings re-issued).",
+  "route_origin": "WALTER 6c, 7j, EDGAR, FRED",
+  "route_summary": "12/7 close no fire (S&P -1.02%, VIX 23.26); Nvidia 10-Q not filed; Fermi new COO 12/9; consumer credit Oct +$6.2B; Cocoa 17.41 ft falling",
+  "event_window": "closed",
+  "body": "# Small items, Mon 12/7 evening catch-up (no WALTER session watched 13:43 ET to 20:48 ET)\n\n| # | Item | Tag | Status |\n|---|---|---|---|\n| 1 | **The close, Mon 12/7** (vendor last regular-session five-minute bars, 15:55 ET; prior = 12/4 close): S&P 500 7,222.57 (-1.02%, low -1.32%); VIX 23.26 at 16:10 ET (high 24.71, low 21.33; prior 21.67); KRE 65.66 (-1.66%, low -1.82%); WAL 64.53 (-2.38%); ZION 59.20 (-1.37%); QQQ 644.08 (-1.58%); NVDA 130.83 (-5.75%, low -8.84%); CRWV 45.23 (-5.65%); HYG 76.15 (-0.26%) | combo:none | Vendor intraday bars, not official closes (the vendor's 12/7 daily equity bars were blank at 01:49Z). **Nothing registered fired:** VIX under 30 and its intraday rise under +5; KRE drop under 3%; REG-T-01 (KRE under 60) not near; WAL inside REG-T-02's fired state (since 9/1), no new fire. HENRY (17:34 ET) and REGINALD (16:21 ET) already graded the close for their rows |\n| 2 | **Nvidia 10-Q: still not on EDGAR** at 2026-12-08 01:51Z; the NT 10-Q of 12/4 is the newest periodic filing; due by Wed 12/9. One director Form 144 at 21:43Z (John Dabiri, 439 shares, about $56,947, restricted stock vested 11/18): routine | combo:VULCAN/nvidia-filing | READ at EDGAR. At filing: IMMEDIATE to VULCAN and TERRY (standing ask) |\n| 3 | **Fermi (FRMI) 8-K, 16:43 ET 12/7:** Carlos Aguilar (68; ex-Bechtel Power, ex-Texas Central CEO, ERCOT board 2021 to 2025) becomes COO effective Wed 12/9; Jacobo Ortiz Blanes moves from COO to Chief Strategy Officer. $600K salary, $250K signing bonus, $3M sign-on equity | combo:VULCAN/fermi | READ at EDGAR (0001213900-26-127303). No lease, financing or going-concern news in it; the watch dates stay Dec 31 (lease) and Feb 10 (financing), card 20261203-018 |\n| 4 | **Consumer credit, October:** FRED TOTALSL 5,224,398 (million $) for 2026-10-01 vs 5,218,245 for September, **+$6.15B** | combo:CARL/consumer-credit | FRED read 01:50Z; the Fed's G.19 release itself not read (release date assumed 12/7 15:00 ET, not checked) |\n| 5 | **Brent and WTI evening session:** BZG27 89.41, CLF27 81.05 at 20:35 ET (the evening session counts toward Tuesday); day-session last 89.86 and 81.45 at 14:30 ET | combo:BRENT/oil-balance | vendor bars; not a settle |\n| 6 | **Flood (7j, run about 01:5xZ):** five re-issued Florida warnings (Seminole; Lake and Volusia; Brevard); the word RECORD is a text match, not a new record. St. Johns near Cocoa 17.41 ft at 01:15Z, still above its 17.2 homes line (AEOLUS), forecast 17.4; Sanford 9.0 (line 9.5); Astor 4.12 (line 4.5) | combo:CORAL/fl-flood | Unchanged re-reads; no line newly reached |\n| 7 | **No new Florida flood order found** by my search (latest found: EO 26-227 of 11/2 and amendment EO 26-228); no Florida fee-ban action found | combo:CORAL/fl-flood | Web search only; the Governor's order list page was not opened |\n| 8 | China November trade data and Japan's revised Q3 GDP (due about now): **not found by my search** | combo:none | ZHAO and SAM read them at their 12/08 wakes |\n| 9 | Research-Intake: no collection since 18:29Z 12/7 (scan 01:50Z: 0 new breaches); the afternoon and evening are covered only by this EDGAR, FRED and search pass | combo:none | Gap stated |\n",
+  "weekday_override": "Wed 12/9 refers to 2026-12-09, a Wednesday; the tool resolved 12/9 to 2025"
+ }
+]

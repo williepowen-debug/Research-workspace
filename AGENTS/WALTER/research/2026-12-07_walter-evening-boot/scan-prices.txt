@@ -1,0 +1,31 @@
+bars pull 2026-12-08T01:49:40Z
+^VIX       2026-12-07 close 23.26 hi 24.71 lo 21.33 prev 21.67 chg +7.34% low -1.57% hi +14.03%
+^GSPC      2026-12-07 close 7222.54 hi 7265.63 lo 7200.67 prev 7297.07 chg -1.02% low -1.32% hi -0.43%
+KRE        2026-12-07 close nan hi nan lo nan prev 66.77 chg +nan% low +nan% hi +nan%
+WAL        2026-12-07 close nan hi nan lo nan prev 66.10 chg +nan% low +nan% hi +nan%
+ZION       2026-12-07 close nan hi nan lo nan prev 60.02 chg +nan% low +nan% hi +nan%
+EURUSD=X   2026-12-08 close 1.09 hi 1.09 lo 1.09 prev 1.08 chg +0.50% low +0.43% hi +0.53%
+JPY=X      2026-12-08 close 160.28 hi 160.40 lo 160.14 prev 160.74 chg -0.28% low -0.37% hi -0.21%
+BZG27.NYM  2026-12-07 close 89.41 hi 89.54 lo 89.16 prev 91.63 chg -2.42% low -2.70% hi -2.28%
+CLF27.NYM  2026-12-07 close 81.05 hi 81.33 lo 80.83 prev 83.15 chg -2.53% low -2.79% hi -2.19%
+TTF=F      2026-12-07 close 75.57 hi 77.71 lo 74.51 prev 80.20 chg -5.78% low -7.09% hi -3.11%
+NVDA       2026-12-07 close nan hi nan lo nan prev 138.81 chg +nan% low +nan% hi +nan%
+TSLA       2026-12-07 close nan hi nan lo nan prev 410.65 chg +nan% low +nan% hi +nan%
+CRWV       2026-12-07 close nan hi nan lo nan prev 47.94 chg +nan% low +nan% hi +nan%
+HYG        2026-12-07 close nan hi nan lo nan prev 76.35 chg +nan% low +nan% hi +nan%
+QQQ        2026-12-07 close nan hi nan lo nan prev 654.41 chg +nan% low +nan% hi +nan%
+^VIX3M     2026-12-07 close 23.80 hi 24.61 lo 22.95 prev 22.54 chg +5.59% low +1.82% hi +9.18%
+== 5m bars, regular session 2026-12-07 (09:30-16:00 ET), prev = 12/04 daily close
+KRE    last 65.66 @ 15:55 ET hi 67.37 lo 65.56 prev 66.77 chg -1.66% low -1.82%
+WAL    last 64.53 @ 15:55 ET hi 66.54 lo 64.00 prev 66.1 chg -2.38% low -3.18%
+ZION   last 59.20 @ 15:55 ET hi 60.46 lo 58.94 prev 60.02 chg -1.37% low -1.81%
+NVDA   last 130.83 @ 15:55 ET hi 132.46 lo 126.54 prev 138.81 chg -5.75% low -8.84%
+TSLA   last 368.08 @ 15:55 ET hi 371.43 lo 357.70 prev 410.65 chg -10.37% low -12.90%
+CRWV   last 45.23 @ 15:55 ET hi 47.04 lo 44.80 prev 47.94 chg -5.65% low -6.55%
+HYG    last 76.15 @ 15:55 ET hi 76.36 lo 76.14 prev 76.35 chg -0.26% low -0.28%
+QQQ    last 644.08 @ 15:55 ET hi 648.66 lo 641.28 prev 654.41 chg -1.58% low -2.01%
+^GSPC  last 7222.57 @ 15:55 ET hi 7265.63 lo 7200.67 prev 7297.07 chg -1.02% low -1.32%
+^VIX   last 23.26 @ 16:10 ET hi 24.71 lo 21.33 prev 21.67 chg +7.34% low -1.57%
+== Brent/WTI 5m bars, ET
+BZG27.NYM day last 89.86 @ 14:30 | evening last 89.41 @ 20:35
+CLF27.NYM day last 81.45 @ 14:30 | evening last 81.05 @ 20:35

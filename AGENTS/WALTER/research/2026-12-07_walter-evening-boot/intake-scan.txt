@@ -1,0 +1,37 @@
+RESEARCH-INTAKE scan — 2026-12-08 01:50Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-07T18:29:10Z (1 missed weekday runs, 0 calendar days)
+  OK   news search items saved: 72 (trailing median 74 over 10 batches)
+  OK   data/2026-12-07/news.json: 3 of 81 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+
+[news batches scanned — 1: 2026-12-07..2026-12-07]  (catch-up from last_marked_batch data/2026-12-07/news.json)
+
+[NEW breaches to ROUTE — 0]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  (none — gate quiet)
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 0 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  (none open)
+
+[suppressed — still-true, already seen — 11]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=355.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=355bps [red] >280 X1-trigger reading (strictly abo)
+  news:NEW_ALERT:data/2026-12-07/news.json  (1 NEW_ALERT item(s) — read data/2026-12-07/news.json)
+  news:NEW_WATCH:data/2026-12-07/news.json  (5 NEW_WATCH item(s) — read data/2026-12-07/news.json)
+  news:DEVELOPMENT:36fab30726b1  (Why oil prices have plunged 20% while the Strait of Hormuz is still bl)
+  news:WATCH_HIT:88affad34646  (Who is Colette Kress, Nvidia’s new interim CEO? - NBC News)
+  news:WATCH_HIT:ccd2d9c20320  (China’s PBOC Adds Gold to Reserves in November as Prices Slump - Bloom)
+  news:WATCH_HIT:51df0a482ea0  (Which Chinese AI companies added to the Entity List before 2028? - Dec)
+  news:WATCH_HIT:567417228887  (Saudi East-West oil pipeline to resume exports from Yanbu - The Arab W)
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-07/news.json  70d0dda54edd
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-07/news.json --receipt 37eaf426339d

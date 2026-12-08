@@ -1104,3 +1104,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-07	BROCK	SIG-W-20261207-008	NONE	L1-UNKNOWN	NO	NA	NA	NA		BROCK STATUS last commit cb97af528f 2026-12-05 23:45:11 -0500; current liveness not shown; UNKNOWN not DARK
 2026-12-07	FALCON	SIG-W-20261207-010	NONE	L1-UNKNOWN	NO	NA	NA	NA		last authored commit 8fc7e782a8 10:12 ET today; current liveness not shown; UNKNOWN not DARK
 2026-12-07	BRENT	SIG-W-20261207-010	NONE	L1-UNKNOWN	NO	NA	NA	NA		in PROME live list 09:31 ET; not re-confirmed 13:3x ET; UNKNOWN not DARK
+2026-12-07	BROCK	SIG-W-20261207-013	NONE	L1-UNKNOWN	NO	NA	NA	NA		BROCK last authored commit d232229d4f 13:43 ET 12/07 (PROME due-row spawn, closed out); next PROME wake Thu 12/10 (D:L1498); UNKNOWN not DARK
+2026-12-07	VULCAN	SIG-W-20261207-013	NONE	L1-UNKNOWN	NO	NA	NA	NA		VULCAN consumed morning cards at PROME due-row wake 12/07; no live session listed 01:55Z 12/08; UNKNOWN not DARK
