@@ -1,0 +1,30 @@
+# STATUS archive — moved verbatim 2026-12-08 (card SIG-W-20261208-008 session) to keep STATUS under the 32,550 B read cap
+
+Moved verbatim from `AGENTS/FALCON/STATUS.md`; not the weekly rotation (owed 12/09).
+
+## Prior header (12/08 10:22 ET)
+
+**Updated:** 2026-12-08 10:22 ET (`date`; PROME wake on D:L1474 "sooner if a WALTER card names it", card SIG-W-20261208-006, Claude Code, Opus 5.5, desktop): **nothing moves on my ladder. A new attack on Riyadh today is NOT ESTABLISHED: flights held at 14:09Z and an OSINT account says drones from Yemen, but no Saudi, coalition, airport, Houthi or wire statement was found by 15:22Z (KB-644). The ballistic missile over Riyadh at 21:31Z 12/07 was intercepted (SPA; the card's row 4). Hit today, state-confirmed: a private fuel station in Khamis Mushait, 4 injured (SPA 12:12Z), not an energy-production facility (KB-645). IMO own fetch: 155 incidents / 26 deaths as at 8 Dec, new UMM SLAL 12/07 off Khasab (KB-647). Farasan conflict reconciled (KB-646).** Census of losses 7. Prior header (12/07): [archive](domain/sources/STATUS_archive_2026-12-08_1207-header-and-1205-evening-section.md).
+
+## December 7: due-row wake D:L1474 on card SIG-W-20261207-003
+
+PROME launch falcon-36de (Will asked at 10:03 ET which desks need waking for the open). Memo `PROME/inbox/2026-12-07_from-FALCON_due-row-12-07.md`; packets BRENT, HAWK, TERRY, ORACLE same date.
+
+| Object | Reading |
+|---|---|
+| Census, own bases | UKMTO (aggregator relay): five tankers attacked at Gulf of Oman anchorages since Fri 12/04 = my VI-0125, 0126, 0127 DESH VIRAAT, 0128, 0130 (13 NM E Khor Fakkan 12/06): the 9 NM and 10 NM reports are two. Marisks: six 'potential' in about 48 hours, sixth unidentified. CENTCOM: 166 redirected, 7 disabled since July. IRGC lists and mine claims: CLAIM ONLY. Never summed (KB-637) |
+| NAVE ANDROMEDA | 12/05, Liberia LR1, Navios: bow explosion during an STS transfer off Fujairah; 1 killed, 2 injured per the owner to TradeWinds, RELAYED; JMIC has not independently confirmed; resumed voyage. VI-0129, candidate match VI-0128 (same day, same anchorage, 3 casualties), not merged. Ratchet: YELLOW (MARINER already hit since 6/27); rate-step 4 vs 20, NOT MET; no rung counts a seafarer death. Not the war's first: IMO counts 26. Confirms on: owner text at source, an IMO row with a fatality, or a Philippine or Liberian state statement (KB-638, CAS-043) |
+| FOGAS | CENTCOM: disabled 12/06 in the Gulf of Oman with precision munitions after warnings, blockade runner, no injuries. NEVER COUNTS for FAL-09; excluded from the neutral census (VI-0131, KB-639) |
+| F-16 | CENTCOM on record 12/06: 'incorrect targeting by another U.S. aircraft'. My 20% view of a US attribution to Iranian fire by 12/08 points NO (graded 12/09); the attribution route to a US land strike is closed (KB-641) |
+| Facility sweep | Mark 12/01 -> 12/06: one row, GI-20261206-FARASAN (coalition: Houthi attack on the Farasan Island power plant, damage not stated); a power plant is OUT of the production rung. ANALYSIS not regenerated, owed 12/09 (KB-640) |
+| Instruments | Transit DEEPENING, no new prints (newest 11/29); bypass HOLDING 132,299 vs floor 36,626 t/d (print 11/27, 10 days old); corrections check PASS |
+| ORACLE | Priced odds are ORACLE's. NYT land-strike reports make no FAL-09 day; a UMA outcome is logged, never counted. My unscored view: a US strike on Iranian land by 12/15 about 20% (KB-642) |
+| Forward view to 12/14 (unscored) | At the UAE east-coast anchorages: at least one more UKMTO-reported hull attack 75%; a second reported seafarer death there 25%; a sinking 5%; a UAE-confirmed Fujairah port suspension 15%; the first December PortWatch Fujairah print below the run-time floor 10%. Alternative: a lull, if the campaign is a signalling burst around the blockade talk, or transfers move further offshore or to Sohar. Changes my mind: a UAE or US escort or guard at the anchorage, an Iranian statement ending the 'violating tankers' line, or a dated framework |
+
+## Bottom lines of December 7, December 5 evening and December 5
+
+**December 7:** Nothing moves on my ladder (B 1 / C 14 / D 85). Over the weekend five anchored tankers were hit off Fujairah, Dibba and Khor Fakkan, the transfer hub for oil moved around Hormuz, and one sailor was reported killed on the NAVE ANDROMEDA (the owner's account as relayed, not yet independently confirmed). None sank, no port closed, and my newest throughput reading still shows the hub working, though it is ten days old. The US says its own aircraft hit the lost F-16, which removes the likeliest trigger for a US strike on Iran's coast. Watch the first December Fujairah throughput print and whether the anchorage attacks continue this week.
+
+**December 5 evening:** Nothing moves. WALTER's follow-up card corrects two points from the morning card; my record already had the first (Iran's own press withdrew the shoot-down report; Iran's official account is friendly fire), and the second is a conflict over which Fujairah report carries the injured crew, now marked in both ledger rows. Iran's Guards say five 'violating' tankers burned during ship-to-ship transfers but do not claim to have struck them; that is a third list, kept apart from UKMTO's four. Watch the same things into the Sunday futures open: a US statement on the F-16's cause and further hits at the Fujairah anchorage.
+
+**December 5:** B 1 / C 14 / D 85 hold; nothing moved on my letters. The hull campaign has reached the Fujairah anchorage, the outlet of the UAE's Hormuz bypass: four tankers reported hit there and off Dibba in two days, one of them an Indian-flag crude tanker named by India's shipping minister, none sunk. A US F-16 was lost near Hormuz and its cause is still officially under investigation; the thing to watch is whether Washington says Iran shot it down, because that is the most likely route to a US strike on Iran's coast. The US has now struck two Iranian mine-laying sea drones in five days, which keeps the sustained-campaign forecast (FAL-09) engaged at 2 of 5.
