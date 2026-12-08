@@ -44,3 +44,10 @@ Inbox 3 → 0 (BOND F2 off-the-run → 12/15 CHG-055; ORACLE Iran gap 12.5pp, un
 9. 🟢 Undated/not started: FT-06 re-arm re-spec (none drafted since 11/19); decoupling-test apparatus defect (OAS-keyed, rate-contaminated; amendment needs PROME/Will); CRL-29 ruling to CARL by 1/20/2027 (deferred twice; lean (a)); FT-11 drift → 12/15.
 10. ⚪ Bookkeeping: old `deferred` board_log rows never re-dispositioned (SIG-W-20261105-055 superseded by RED-29's 11/12 grade; 8/27 increment-2 review seat; BOND FT-11 8/27 packet; two 7/05 headline items): likely moot, not verified one by one.
 Waiting on others (not RED's to do): PROME to confirm the WQ-841 readings (12/05 memo unfiled); BROCK's Blue Owl question; BROCK's CHG-044 coverage amendment (1/31).
+
+## S79-c ADDENDUM — 2026-12-08 15:3x ET (from `date`): Will's "go" on items 1–3, then stale facts
+- DONE 1: FOMC 12/09 tree + canon row (CATALYSTS) + CALENDAR mirror. Branches keyed on the documents; A/B split on the 2027 dot alone (disjointness checked at writing).
+- DONE 2: Oracle Q2 tree; date UNCONFIRMED (12/09, 12/10 or 12/14 by calendars; no Oracle release found 15:3x ET). If it lands 12/09–12/10, read in the 12/10 wake.
+- DONE 3: DEWEY work spec for RED-25 (`AGENTS/DEWEY/inbox/2026-12-08_from-RED_RED-25-premium-mid-permutation-test.md`); PROME asked to launch by 12/31 (packet `PROME/inbox/2026-12-08_from-RED_owed-sweep-fomc-oracle-trees-dewey-ask.md`).
+- NEW DATA: HY 363 (+8), BB 217 (+7), B 399 (+11) [12/07] (LIQUID 12/08): a second widening day; the AI-supplier root, logged, not graded.
+- NEXT: stale facts (KB-RED-092 recession number first), then VX >45d.
