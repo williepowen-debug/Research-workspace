@@ -1,0 +1,48 @@
+
+=== LAST 42 SESSIONS (about two months): n=42 (2026-10-07 to 2026-12-07)
+  median absolute move by period, % (and per 30 minutes, to compare unequal lengths):
+    09:30-10:30: 0.41%  | per 30 min 0.29% | median range 0.87% | up 43%
+    10:30-11:30: 0.39%  | per 30 min 0.27% | median range 0.78% | up 55%
+    11:30-12:30: 0.23%  | per 30 min 0.16% | median range 0.48% | up 52%
+    12:30-13:30: 0.18%  | per 30 min 0.13% | median range 0.46% | up 38%
+    13:30-14:30: 0.15%  | per 30 min 0.11% | median range 0.44% | up 38%
+    14:30-15:00: 0.12%  | per 30 min 0.12% | median range 0.27% | up 36%
+    15:00-15:30: 0.14%  | per 30 min 0.14% | median range 0.34% | up 55%
+    15:30-16:00: 0.12%  | per 30 min 0.12% | median range 0.43% | up 48%
+  last hour (15:00-16:00): median |move| 0.17%, up 60%, median range 0.50%
+  last hour's range as a share of the whole day's range: median 29% (6.5 hours, 1 hour = 15% if even)
+  day's high or low set in the last hour: 36% of days
+  last hours moving 0.5% or more: 5 of 42: 2026-10-30 +0.72%, 2026-11-02 -0.65%, 2026-11-05 -1.33%, 2026-11-17 +0.76%, 2026-11-20 -0.81%
+  last hour continued the day-to-15:00 direction: 45%
+
+=== EARLIER SESSIONS IN THE WINDOW: n=16 (2026-09-15 to 2026-10-06)
+  median absolute move by period, % (and per 30 minutes, to compare unequal lengths):
+    09:30-10:30: 0.38%  | per 30 min 0.27% | median range 0.66% | up 44%
+    10:30-11:30: 0.18%  | per 30 min 0.13% | median range 0.41% | up 50%
+    11:30-12:30: 0.13%  | per 30 min 0.09% | median range 0.26% | up 50%
+    12:30-13:30: 0.12%  | per 30 min 0.09% | median range 0.22% | up 38%
+    13:30-14:30: 0.10%  | per 30 min 0.07% | median range 0.23% | up 81%
+    14:30-15:00: 0.07%  | per 30 min 0.07% | median range 0.17% | up 62%
+    15:00-15:30: 0.06%  | per 30 min 0.06% | median range 0.14% | up 38%
+    15:30-16:00: 0.06%  | per 30 min 0.06% | median range 0.22% | up 56%
+  last hour (15:00-16:00): median |move| 0.08%, up 56%, median range 0.27%
+  last hour's range as a share of the whole day's range: median 30% (6.5 hours, 1 hour = 15% if even)
+  day's high or low set in the last hour: 50% of days
+  last hours moving 0.5% or more: 0 of 16: 
+  last hour continued the day-to-15:00 direction: 56%
+
+=== LAST 21 SESSIONS (for comparison with the first run): n=21 (2026-11-05 to 2026-12-07)
+  median absolute move by period, % (and per 30 minutes, to compare unequal lengths):
+    09:30-10:30: 0.75%  | per 30 min 0.53% | median range 1.43% | up 29%
+    10:30-11:30: 0.48%  | per 30 min 0.34% | median range 1.00% | up 62%
+    11:30-12:30: 0.36%  | per 30 min 0.26% | median range 0.68% | up 48%
+    12:30-13:30: 0.14%  | per 30 min 0.10% | median range 0.60% | up 52%
+    13:30-14:30: 0.21%  | per 30 min 0.15% | median range 0.49% | up 48%
+    14:30-15:00: 0.13%  | per 30 min 0.13% | median range 0.36% | up 43%
+    15:00-15:30: 0.19%  | per 30 min 0.19% | median range 0.40% | up 38%
+    15:30-16:00: 0.17%  | per 30 min 0.17% | median range 0.51% | up 52%
+  last hour (15:00-16:00): median |move| 0.31%, up 52%, median range 0.58%
+  last hour's range as a share of the whole day's range: median 30% (6.5 hours, 1 hour = 15% if even)
+  day's high or low set in the last hour: 38% of days
+  last hours moving 0.5% or more: 3 of 21: 2026-11-05 -1.33%, 2026-11-17 +0.76%, 2026-11-20 -0.81%
+  last hour continued the day-to-15:00 direction: 48%
