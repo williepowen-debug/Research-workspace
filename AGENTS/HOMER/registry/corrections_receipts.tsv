@@ -15,3 +15,4 @@ receipt_date	correction_id	action	note
 2026-12-06T02:51Z	COR-20261202-04	NO-OP	scope=HOMER never received or logged card 20261202-028 (NGF27 move, BRENT lane), no HOMER surface carries the figure; 
 2026-12-06T02:51Z	COR-20261203-03	NO-OP	scope=HOMER logged nothing from card 20261203-018 row 10 (Bank OZK short interest, REGINALD lane), card 018 drained 2026-12-05 with the correction applied; 
 2026-12-06T04:42Z	COR-20261205-08	NO-OP	scope=HOMER carries no Citizens board date on any surface (grep of STATUS, KB_LIVE, CATALYSTS, NEXUS_BRIEF, STATE_HSG 2026-12-05). FL statewide insurance is CORAL's; 
+2026-12-08T17:22Z	COR-20261208-11	APPLIED	artifact=AGENTS/HOMER/workbook/BUILDER.tsv#TOL FQ4-2026 CANCELS 8.4% OF SIGNED (FLAT); validation_ref=PROME/inbox/processed/2026-12-08_from-HOMER_housing-cards-12-08.md#Facts row 3; HOMER authored the IS: carried on BUILDER TOL row 126 and STATUS Builder earnings since 12/08 12:07 ET; no further change
