@@ -1,0 +1,9 @@
+# Q-B line D anchor: base_odds.py 53 608.45 (12/08 settled base; 53 sessions 2026-12-09..2027-02-25); run 2026-12-09 00:48 EST; HEAD 2e360ff98d
+QQQ settled close 649.73 on 2026-12-08; 21-session realized volatility 42.2% (annualized)
+ANCHOR QQQ since 2004: windows 5717 (volatility-matched 404), horizon 53 sessions
+  touch 608.45 (-6.35%): unconditional 31.8% | volatility-matched 51.0%
+CHECK ^NDX since 1987 ex 1999-2003 (distances from QQQ's close; NDX's own 21-session vol 41.5%): windows 8751 (volatility-matched 594), horizon 53 sessions
+  touch 608.45 (-6.35%): unconditional 31.4% | volatility-matched 42.8%
+
+ANCHOR v1 = mean(unconditional, volatility-matched, model at ^VXN 30.50 on 2026-12-08); model = driftless lognormal, Broadie-Glasserman-Kou daily-close correction
+  touch 608.45: unconditional 31.8% | matched 51.0% | model 60.5% -> anchor 47.8% (rounded 50%)
