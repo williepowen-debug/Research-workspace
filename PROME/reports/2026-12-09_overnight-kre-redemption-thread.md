@@ -15,7 +15,8 @@
 | QUBE | Q-A | QQQ positioning beside KRE's | DONE 00:53 ET: QQQ far less protected than KRE |
 | QUBE | Q-B | A scored call from pattern P12 | DONE 00:49 ET |
 | QUBE | Q-C | Read KREW's K2 result | DONE 00:53 ET: no net QQQ redemption across the 12/03 orders; range view unchanged |
-| QUBE | Q-D | QQQ after KRE's largest redemptions | ASSIGNED 00:48 ET |
+| QUBE | Q-D | QQQ after KRE's largest redemptions | DONE 00:54 ET: higher at 21 and 63 sessions in 4 of 4 |
+| QUBE | Q-E | Round 2: did past QQQ correction lows come with capitulation signs absent now | ASSIGNED 00:54 ET |
 
 ## Results
 
@@ -96,3 +97,20 @@ Correction measured from the 10/06 high close 759.66 to the 12/08 close 649.73 (
 - The 12/03 break produced a bank-specific exit: both State Street bank funds redeemed at record or near-record size, broad financials ordinary, QQQ not redeemed. Small companies untested.
 - The two books are positioned oppositely. KRE: record outflow, 94th-percentile short interest, 96th-percentile put/call. QQQ: net inflows through a 14.5% fall, ordinary shorts, short selling at the year's low.
 - OWED: one INFO packet to TERRY with the night's findings (tradeability is TERRY's call; Will's 11/10 rule), written when round 1 is complete.
+
+### Q-D (QUBE, 00:54 ET 12/09): after KRE's four past record-class redemptions, QQQ was higher every time
+
+Day 0 is the order day (count date minus one session, per K1). Ordinary QQQ since 2004, medians: 5 sessions +0.50%, 21 +1.72%, 63 +4.40%, worst point inside 63 −3.85%.
+
+| KRE count date | QQQ +5 | +21 | +63 | Worst close inside 63 |
+|---|---|---|---|---|
+| 2020-03-17 | +0.69% | +23.70% | +41.02% | never below day 0 |
+| 2021-06-21 | +1.99% | +4.72% | +9.11% | never below |
+| 2023-03-20 | +1.81% | +4.42% | +20.49% | never below |
+| 2025-10-17 | +1.77% | +1.48% | +3.55% | −2.39% |
+| 2026-12-04 | open | open | open | −4.17% after 3 sessions |
+
+- QUBE: four cases, two of them near the bottom of a panic already under way; descriptive; no odds line moves. Against its Q7 answer: both say banks go first and hardest; Q7's price-decline dates (taken at the start of a selloff) had a bad branch for QQQ and the redemption dates (late in a selloff) did not.
+- **PROME checked (2026-12-09 00:54 ET):** all sixteen figures re-derived from QUBE's saved QQQ price file by PROME's own script; exact match.
+- **PROME's note:** this episode has already departed from all four. QQQ is 4.17% under its order-day close after three sessions, worse than the worst point of any of the four inside 63 sessions. The four precedents are weak comfort for QQQ this time.
+- Source: `AGENTS/QUBE/collection/studies/2026-12-09_R1_positioning-census/RESULT.md` § Q-D; QUBE db81db2634 (definition), 0d4ad2eb8e (result).
