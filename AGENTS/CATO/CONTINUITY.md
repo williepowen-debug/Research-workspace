@@ -6,7 +6,7 @@
 
 **Surviving review pointers:** [Deeper December 6–8 review](runs/2026-11-24_2244_recent-commit-accuracy.md#december-8--deeper-december-68-research-review) retains RC08-3/4/5 recommendations for REGINALD/HOMER; their current repair status was not assessed here. [PROME response check](runs/2026-12-05_prome-verification-brief/README.md#december-8--prome-response-checked) retains RC08-1/2 closures and BOND/page/ORACLE conditions. The broker reader stays retired. No unrelated work activated.
 
-**Current judgment (December 8):** more testable instrument forecasts, better willingness to reduce unsupported bearish conviction, and actual finish/stop decisions on repair efforts. Forecast advantage and first-pass reliability remain unproved. Continue approved work and its existing grading; reconcile current explanations rather than add machinery. Advice, not a new ruling or recurring evaluation.
+**Current judgment (December 8):** [QUBE/KREW work review](runs/2026-11-24_2244_recent-commit-accuracy.md#december-8--qube-and-krew-work-handling-over-december-68) finds useful testing, correction follow-through and demonstrated TERRY consumption; forecast advantage and first-pass reliability remain unproved. KREW owns RC08-6 (net put openings do not establish that most trading opened), its pending share-count read and prospective common-date score comparisons. QUBE's interpretation correction reached TERRY; exact study-input preservation remains limited. Continue existing work and grading; no owner repair/send or further CATO audit assigned. Advice, not a new ruling or recurring evaluation.
 
 ## Latest assessed system state
 
