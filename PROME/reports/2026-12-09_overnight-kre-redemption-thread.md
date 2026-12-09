@@ -12,8 +12,8 @@
 | KREW | K7 | Round 2: how much the underlying banks traded on 12/03 against comparable down days and non-KRE banks | DONE 01:02 ET: SOLD IN SIZE (descriptive, one event) |
 | KREW | K8 | Round 2: is December different for KRE's share count | DONE 01:02 ET: NOT DIFFERENT |
 | KREW | K4 | Who sold on the break: FINRA daily short-sale share | DONE 00:50 ET: leans shorts, thin |
-| KREW | K5 | Pre-Fed read for KRE, before 14:00 ET 12/09 | OWED by KREW in the morning, after the count |
-| KREW | K9 | Round 3 (the last): did the 12/07 creation leave a buying footprint in the bank stocks, as the 12/03 redemption left a selling one | ASSIGNED 01:21 ET |
+| KREW | K5 | Pre-Fed read for KRE, before 14:00 ET 12/09 | DONE 01:21 ET, about 12.5 hours before the statement; graded at the 12/09 close and on 12/10 (D:L1555) |
+| KREW | K9 | Round 3 (the last): did the 12/07 creation leave a buying footprint in the bank stocks, as the 12/03 redemption left a selling one | DONE 01:23 ET: INCONCLUSIVE by the letter; no KRE-specific buying; PROME's asymmetry refuted in part |
 | KREW | K6 | The 12/08 block (19.95M shares) against the counts | DONE 00:58 ET: NOT ON THE TAPE, a vendor data error |
 | QUBE | Q-A | QQQ positioning beside KRE's | DONE 00:53 ET: QQQ far less protected than KRE |
 | QUBE | Q-B | A scored call from pattern P12 | DONE 00:49 ET |
@@ -206,3 +206,34 @@ Day 0 is the order day (count date minus one session, per K1). Ordinary QQQ sinc
 - **This corrects "Where the night leaves the question":** the "still unknown" item on whether the money stayed out is answered for the count: most of it came back within two sessions. Finding 3 (bank stocks sold in size on 12/03) stands.
 - **An asymmetry PROME sees in KREW's own tables, not yet a KREW finding:** the 12/03 redemption came with the holdings trading 1.48 times normal against 0.95 for banks outside KRE (ratio 1.556). On 12/07, the day the 7.9M shares were ordered, Q38's row shows 1.025 against 0.967 (ratio 1.060), and 12/08 is 1.10 on PROME's level check: ordinary. About $519M of basket is roughly 0.9 days of the typical holding's trading. So the exit left a footprint in the bank stocks and the refill did not. If that holds, the shares came back without anyone buying the bank stocks in the market those days, which fits a dealer creating shares from stock it already held (for example to lend, with short selling at 79.8% of off-exchange volume on 12/08) better than a buyer returning. Sent to KREW as K9 to test or refute.
 - Source: `PROME/inbox/processed/2026-12-09_from-KREW_D-L1504-12-08-count-REFILL.md` (read whole); `AGENTS/KREW/collection/flows/2026-12-09_count-1208/`; KREW 20650409b1; OBS-KRW-119.
+
+### K9 (KREW Q40, 01:23 ET 12/09): no KRE-specific buying behind the refills; PROME's asymmetry is refuted in part
+
+| Day | Role | Holdings against base (percentile) | Banks outside KRE | Ratio (percentile) |
+|---|---|---|---|---|
+| 12/07 | creation ordered | 1.025 (51) | 0.967 | 1.060 (59) |
+| 12/08 | session after | 1.094 (78) | 1.370 | 0.799 (7) |
+| 11/20 | creation ordered | 1.253 (92) | 1.471 | 0.852 (15) |
+| 11/23, 11/24 | creation, session after | 0.906 (10), 0.795 (10) | | 0.940 (12), 0.837 (11) |
+| Redemption days 12/03, 11/19, 11/17 | calibration | 95, 74, 43 | | 100, 89, 54 |
+
+- KREW's labels: INCONCLUSIVE for both December and November by the letter. In substance, where trading was heavy it was bank-wide, not in KRE's holdings.
+- **Agreed with PROME:** REFILL describes the wrapper; there is no sign the bank stocks were bought for it; KBE not refilling fits an event specific to KRE, the fund shorted far beyond its share count. KREW's frame now reads a refill as "not an exit from the fund", never as "buyers back in banks".
+- **Refuted:** PROME's "the exit showed in the bank stocks and the refill did not" as evidence. Only one of three redemption-order days (12/03) shows a selling footprint; the November redemptions of 5.6M and 7.4M shares show little or none. The test sees only the largest, most concentrated day, so a missing footprint cannot carry the inference.
+- **Best fit, KREW's reasoning only:** a dealer creating shares from stock already held, or to lend: the short-sale share was 68.9% on 12/07 and 79.8% on 12/08 (96th percentile of down days). Not ruled out: a buyer into weakness assembling the basket over days. Least fitted: the same party reversing.
+- Source: `AGENTS/KREW/collection/studies/2026-12-09_Q40/` (KREW cd9b7fb8c8 definition, ada064cbd3); OBS-KRW-120. Packet read whole; not re-derived by PROME.
+
+### K5 (KREW, 01:21 ET 12/09): the pre-Fed read for KRE, on file before the decision
+
+- Priced: a quarter-point hike at about 97% (ORACLE, 12/07). KRE on Fed days 2015 to 2026 moves 1.28 times an ordinary day and lags SPY by a median 0.30 point (97 meetings).
+- Mechanical re-anchor at the 12/09 close: unchanged at $65.63 gives 70% under $65, 13% under $60, 38% at or above $68.32 by 12/31; a close at the low of KREW's band ($64.79 to $65.00) resolves the first line YES; at the high ($66.26 to $66.47) it gives 54 to 57%, 10%, 49 to 52%.
+- By outcome: as priced, little net direction with a bigger swing; hawkish through real yields, down; yields up through inflation expectations, flat to up; a dovish surprise, relief.
+- Source: `AGENTS/KREW/collection/pre-event/2026-12-09_fed.md` (KREW 0ef1d6c9e6).
+
+## Final position at 2026-12-09 01:23 ET (PROME's synthesis; replaces "Where the night leaves the question")
+
+1. **12/03:** a record redemption from KRE (13.0M shares, about $869M), ordered on the break day, with the bank stocks KRE holds sold in unusual size and the other State Street bank fund redeemed too. Broad financials and QQQ were untouched. Real selling of small and regional banks happened that day, and it was absorbed without disorder.
+2. **12/07:** 7.9M shares (about $519M) were created on a down day. Nothing shows the bank stocks were bought for it. The best-fitting explanation is a dealer creating shares, possibly to lend into heavy short selling. So the share count has mostly recovered; that is not evidence that the 12/03 sellers came back.
+3. **What the share count is worth as a signal:** little, in either direction. KREW gives it weight 0, and tonight shows why: the same number moved 22% down and 17% up in three sessions for different reasons.
+4. **Odds:** no desk line moved. KREW 70% under $65, 14% under $60, 40% back at $68.32 by 12/31. QUBE's new QUB-05: QQQ at or under $608.45 by 2027-02-25, 50%.
+5. **Unknown:** who sold on 12/03 and why; who created on 12/07; what short sellers did (FINRA about 12/23); whether small companies were cut too.
