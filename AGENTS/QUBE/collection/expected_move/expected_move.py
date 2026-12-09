@@ -6,7 +6,8 @@ Run from the repo root, AFTER routine.py has appended the day's settled bar:
   .venv/bin/python -I AGENTS/QUBE/collection/expected_move/expected_move.py            # print only, writes nothing
   .venv/bin/python -I AGENTS/QUBE/collection/expected_move/expected_move.py --grade    # append GRADE rows
   .venv/bin/python -I AGENTS/QUBE/collection/expected_move/expected_move.py --write    # append BAND rows (16:00-20:00 ET, base = today)
-Every run's output is saved to collection/expected_move/runs/<date>_<HHMM>.txt.
+Every run's output is saved to collection/expected_move/runs/<date>_<HHMMSS>_<mode>.txt (seconds and mode since 2026-12-08).
+  ... --scorecard   # rebuild collection/expected_move/SCORECARD.md from the ledger only (also rebuilt by every --grade/--write run)
 Descriptive only: a band is never a gate, trigger or rule.
 """
 import argparse, csv, datetime as dt, math, pathlib, sys
@@ -26,6 +27,7 @@ COLS = ["ID", "Kind", "Ref", "Written_ET", "Horizon", "Source", "Base_Date", "Ba
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--write", action="store_true"); ap.add_argument("--grade", action="store_true")
+ap.add_argument("--scorecard", action="store_true", help="rebuild SCORECARD.md from the ledger; writes no row")
 args = ap.parse_args()
 now = dt.datetime.now(ET)
 out = []
@@ -81,21 +83,65 @@ def power(n, p1, p0=0.683):
     return float(sum(binom.pmf(k, n, p1) for k in rej))
 
 # running record (reading rule v2, README 2026-12-07)
-gr = [r for r in rows + ([] if args.grade else new) if r["Kind"] == "GRADE"]
-if gr:
-    say("\nRecord (reading rule v2: exact binomial vs 68.3%; DAY floor 20 grades, WEEK 12; continuous grades beside):")
+SRC_WORDS = {"STRADDLE": "options market (at-the-money straddle)", "VXN": "Nasdaq-100 volatility index (^VXN)",
+             "RV20": "QQQ's last 20 days of moves", "RV252": "QQQ's last year of moves"}
+def record(gr):
+    """Per horizon and source: the reading-rule v2 figures. One function feeds the printout and SCORECARD.md."""
+    res = []
     for h in ("DAY", "WEEK"):
         for s in ("STRADDLE", "VXN", "RV20", "RV252"):
             g = [r for r in gr if r["Horizon"] == h and r["Source"] == s]
-            if g:
-                k = sum(r["Outcome"] == "INSIDE" for r in g); need = 20 if h == "DAY" else 12; n = len(g)
-                bt = binomtest(k, n, 0.683); ci = bt.proportion_ci(method="exact")
-                ms = np.array([abs(float(r["Move_sd"])) for r in g]); bp = np.array([float(r["Band_pct"]) for r in g]); mp = np.array([float(r["Move_pct"]) for r in g])
-                isc = np.mean(2 * bp + (2 / 0.317) * np.maximum(np.abs(mp) - bp, 0))   # interval score, central 68.3% interval
-                verdict = "TOO FEW TO SAY" if n < need else ("OUTSIDE the exact 95% region" if bt.pvalue < 0.05 else "NOT DISTINGUISHABLE from 68.3%")
-                say(f"  {h:4s} {s:8s} {k}/{n} inside ({k/n*100:.0f}%), exact p {bt.pvalue:.2f}, 95% CI {ci.low*100:.0f}-{ci.high*100:.0f}%, "
-                    f"detect 55%: {power(n, 0.55):.0%}, 80%: {power(n, 0.80):.0%} | mean |sd| {ms.mean():.2f} (0.80), median {np.median(ms):.2f} (0.67), "
-                    f"beyond 2 sd {np.mean(ms > 2)*100:.0f}% (4.6%), interval score {isc:.2f} pts | {verdict}" + ("" if n >= need else f" ({n} of {need})"))
+            if not g: continue
+            k = sum(r["Outcome"] == "INSIDE" for r in g); need = 20 if h == "DAY" else 12; n = len(g)
+            bt = binomtest(k, n, 0.683); ci = bt.proportion_ci(method="exact")
+            ms = np.array([abs(float(r["Move_sd"])) for r in g]); bp = np.array([float(r["Band_pct"]) for r in g]); mp = np.array([float(r["Move_pct"]) for r in g])
+            isc = np.mean(2 * bp + (2 / 0.317) * np.maximum(np.abs(mp) - bp, 0))   # interval score, central 68.3% interval
+            verdict = "TOO FEW TO SAY" if n < need else ("OUTSIDE the exact 95% region" if bt.pvalue < 0.05 else "NOT DISTINGUISHABLE from 68.3%")
+            res.append(dict(h=h, s=s, k=k, n=n, need=need, p=bt.pvalue, lo=ci.low, hi=ci.high, d55=power(n, 0.55), d80=power(n, 0.80),
+                            msd=ms.mean(), med=float(np.median(ms)), b2=np.mean(ms > 2) * 100, isc=isc, verdict=verdict))
+    return res
+
+gr = [r for r in rows + ([] if args.grade else new) if r["Kind"] == "GRADE"]
+if gr:
+    say("\nRecord (reading rule v2: exact binomial vs 68.3%; DAY floor 20 grades, WEEK 12; continuous grades beside):")
+    for x in record(gr):
+        say(f"  {x['h']:4s} {x['s']:8s} {x['k']}/{x['n']} inside ({x['k']/x['n']*100:.0f}%), exact p {x['p']:.2f}, 95% CI {x['lo']*100:.0f}-{x['hi']*100:.0f}%, "
+            f"detect 55%: {x['d55']:.0%}, 80%: {x['d80']:.0%} | mean |sd| {x['msd']:.2f} (0.80), median {x['med']:.2f} (0.67), "
+            f"beyond 2 sd {x['b2']:.0f}% (4.6%), interval score {x['isc']:.2f} pts | {x['verdict']}" + ("" if x['n'] >= x['need'] else f" ({x['n']} of {x['need']})"))
+
+def scorecard(rows):
+    """SCORECARD.md: a readable view rebuilt from the ledger after every writing run. The ledger is the record; this file is never edited by hand."""
+    gr = [r for r in rows if r["Kind"] == "GRADE"]
+    band = {r["ID"]: r for r in rows if r["Kind"] == "BAND"}
+    L = ["# QQQ expected moves: the scorecard", "",
+         f"**Rebuilt {now:%Y-%m-%d %H:%M} ET from `workbook/EXPECTED_MOVES.tsv` by `expected_move.py`; never edited by hand. The ledger is the record; if the two differ, the ledger wins.** Rules: `collection/expected_move/README.md`.", "",
+         "**How to read it.** Each evening, after the close, QUBE writes a range for the next close from each source. Every range is one standard deviation wide, so an honest range holds the next close about **2 days in 3 (68.3%)**. A source that holds far more often is drawing its ranges too wide; far less often, too narrow. **No source is judged before 20 graded days (12 weeks for weekly ranges)**, and even then only when its share is outside what chance allows. Under that, it reads TOO FEW TO SAY. **Expect TOO FEW TO SAY, or NOT DISTINGUISHABLE, for a long time, and do not read it as the ranges being fine:** at 20 days the test catches a range that is really too narrow (holds 55%) about 1 time in 4, and one really too wide (holds 80%) about 1 time in 14; at 60 days, under half. **The Score column is the earlier signal**: it ranks the sources against each other on the same days, rewarding narrow ranges and penalising misses, though no rule yet says when a gap in it is large enough to read. **Sources graded on the same day share one move:** three sources holding on one day is one day of evidence, not three. Descriptive only: a range is never a gate, a trigger or a trade instruction.", ""]
+    L += ["## The record", ""]
+    if gr:
+        L += ["| Horizon | Source | Held / graded | Share | Typical move, in range widths (honest 0.80) | Score (lower is better) | Reading |", "|---|---|---|---|---|---|---|"]
+        for x in record(gr):
+            L.append(f"| {x['h']} | {SRC_WORDS[x['s']]} | {x['k']} of {x['n']} | {x['k']/x['n']*100:.0f}% | {x['msd']:.2f} | {x['isc']:.2f} | {x['verdict']}" + ("" if x['n'] >= x['need'] else f", {x['n']} of {x['need']}") + " |")
+        L += ["", "Typical move: the average size of the actual move, measured in the range's own half-widths (an honest range averages 0.80; well under means the range was wide, well over means narrow). Score: the range's width plus a penalty for each miss (interval score; ranks sources, coverage alone cannot)."]
+    else:
+        L.append("No range graded yet.")
+    L += ["", "## Day by day", "", "| Target close | Base close → close | Move | Source | Range | Result |", "|---|---|---|---|---|---|"]
+    for g in sorted(gr, key=lambda r: (r["Target_Date"], r["Horizon"], r["Source"]), reverse=True):
+        b = band.get(g["Ref"], {})
+        rng = f"{b.get('Band_Low','')}–{b.get('Band_High','')} (±{float(g['Band_pct']):.2f}%)"
+        L.append(f"| {g['Target_Date']} {g['Horizon']} | {g['Base_Close']} → {g['Target_Close']} | {g['Move_pct']}% ({g['Move_sd']} sd) | {SRC_WORDS[g['Source']]} | {rng} | {g['Outcome']} |")
+    op = [r for r in rows if r["Kind"] == "BAND" and r["ID"] not in {g["Ref"] for g in gr} and r["Basis"] != "UNAVAILABLE"]
+    L += ["", "## Ranges waiting for their close", ""]
+    if op:
+        L += ["| Target close | Horizon | Source | Range | Written |", "|---|---|---|---|---|"]
+        for b in op:
+            L.append(f"| {b['Target_Date']} | {b['Horizon']} | {SRC_WORDS[b['Source']]} | {b['Band_Low']}–{b['Band_High']} (±{float(b['Band_pct']):.2f}%) from {b['Base_Close']} | {b['Written_ET']} ET |")
+    else:
+        L.append("None.")
+    un = [r for r in rows if r["Kind"] == "BAND" and r["Basis"] == "UNAVAILABLE"]
+    if un:
+        L += ["", "Ranges not written because an input had not posted: " + "; ".join(f"{b['ID']} {b['Horizon']} {b['Source']} base {b['Base_Date']}" for b in un) + "."]
+    (QUBE / "collection" / "expected_move" / "SCORECARD.md").write_text("\n".join(L) + "\n")
+    say("  scorecard rebuilt: collection/expected_move/SCORECARD.md")
 
 # ---------------- bands ----------------
 base = q.index[-1]; bc = float(q.iloc[-1])
@@ -171,6 +217,15 @@ if args.write:
                     "Base_Date": base.date(), "Base_Close": f"{bc:.2f}"})
     append(rws); say(f"\nappended {len(rws)} BAND rows ({len(bands)-len(fresh)} already present)")
 
+if args.write or args.grade or args.scorecard: scorecard(read_ledger())
 RUNS.mkdir(parents=True, exist_ok=True)
-f = RUNS / f"{now:%Y-%m-%d_%H%M}{'' if (args.write or args.grade) else '_dry'}.txt"
-f.write_text("\n".join(out) + "\n"); print(f"saved {f.relative_to(ROOT)}")
+tag = "".join(t for t, on in (("_grade", args.grade), ("_write", args.write), ("_scorecard", args.scorecard)) if on) or "_dry"
+f = RUNS / f"{now:%Y-%m-%d_%H%M%S}{tag}.txt"   # seconds + mode (12/08 16:31 overwrite)
+i = 1
+while True:   # never overwrite a saved run: exclusive create, numbered suffix if the name is taken
+    try:
+        with f.open("x") as fh: fh.write("\n".join(out) + "\n")
+        break
+    except FileExistsError:
+        i += 1; f = RUNS / f"{now:%Y-%m-%d_%H%M%S}{tag}_{i}.txt"
+print(f"saved {f.relative_to(ROOT)}")

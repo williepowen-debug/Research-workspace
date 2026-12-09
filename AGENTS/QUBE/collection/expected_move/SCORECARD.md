@@ -1,0 +1,33 @@
+# QQQ expected moves: the scorecard
+
+**Rebuilt 2026-12-08 19:45 ET from `workbook/EXPECTED_MOVES.tsv` by `expected_move.py`; never edited by hand. The ledger is the record; if the two differ, the ledger wins.** Rules: `collection/expected_move/README.md`.
+
+**How to read it.** Each evening, after the close, QUBE writes a range for the next close from each source. Every range is one standard deviation wide, so an honest range holds the next close about **2 days in 3 (68.3%)**. A source that holds far more often is drawing its ranges too wide; far less often, too narrow. **No source is judged before 20 graded days (12 weeks for weekly ranges)**, and even then only when its share is outside what chance allows. Under that, it reads TOO FEW TO SAY. **Expect TOO FEW TO SAY, or NOT DISTINGUISHABLE, for a long time, and do not read it as the ranges being fine:** at 20 days the test catches a range that is really too narrow (holds 55%) about 1 time in 4, and one really too wide (holds 80%) about 1 time in 14; at 60 days, under half. **The Score column is the earlier signal**: it ranks the sources against each other on the same days, rewarding narrow ranges and penalising misses, though no rule yet says when a gap in it is large enough to read. **Sources graded on the same day share one move:** three sources holding on one day is one day of evidence, not three. Descriptive only: a range is never a gate, a trigger or a trade instruction.
+
+## The record
+
+| Horizon | Source | Held / graded | Share | Typical move, in range widths (honest 0.80) | Score (lower is better) | Reading |
+|---|---|---|---|---|---|---|
+| DAY | options market (at-the-money straddle) | 1 of 1 | 100% | 0.48 | 3.58 | TOO FEW TO SAY, 1 of 20 |
+| DAY | QQQ's last 20 days of moves | 1 of 1 | 100% | 0.32 | 5.40 | TOO FEW TO SAY, 1 of 20 |
+| DAY | QQQ's last year of moves | 1 of 1 | 100% | 0.58 | 2.99 | TOO FEW TO SAY, 1 of 20 |
+
+Typical move: the average size of the actual move, measured in the range's own half-widths (an honest range averages 0.80; well under means the range was wide, well over means narrow). Score: the range's width plus a penalty for each miss (interval score; ranks sources, coverage alone cannot).
+
+## Day by day
+
+| Target close | Base close → close | Move | Source | Range | Result |
+|---|---|---|---|---|---|
+| 2026-12-08 DAY | 644.16 → 649.73 | +0.86% (+0.48 sd) | options market (at-the-money straddle) | 632.62–655.70 (±1.79%) | INSIDE |
+| 2026-12-08 DAY | 644.16 → 649.73 | +0.86% (+0.58 sd) | QQQ's last year of moves | 634.53–653.79 (±1.50%) | INSIDE |
+| 2026-12-08 DAY | 644.16 → 649.73 | +0.86% (+0.32 sd) | QQQ's last 20 days of moves | 626.76–661.56 (±2.70%) | INSIDE |
+
+## Ranges waiting for their close
+
+| Target close | Horizon | Source | Range | Written |
+|---|---|---|---|---|
+| 2026-12-09 | DAY | options market (at-the-money straddle) | 637.24–662.22 (±1.92%) from 649.73 | 2026-12-08 16:31 ET |
+| 2026-12-09 | DAY | QQQ's last 20 days of moves | 632.97–666.49 (±2.58%) from 649.73 | 2026-12-08 16:31 ET |
+| 2026-12-09 | DAY | QQQ's last year of moves | 640.01–659.45 (±1.50%) from 649.73 | 2026-12-08 16:31 ET |
+
+Ranges not written because an input had not posted: EM-QUB-0002 DAY VXN base 2026-12-07; EM-QUB-0011 DAY VXN base 2026-12-08.

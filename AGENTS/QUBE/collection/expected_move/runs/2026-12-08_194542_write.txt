@@ -1,0 +1,16 @@
+QUBE expected moves, run 2026-12-08T19:45:42-05:00; QQQ.csv last bar 2026-12-08 close 649.73; ledger 10 rows
+  nothing to grade
+
+Record (reading rule v2: exact binomial vs 68.3%; DAY floor 20 grades, WEEK 12; continuous grades beside):
+  DAY  STRADDLE 1/1 inside (100%), exact p 1.00, 95% CI 3-100%, detect 55%: 0%, 80%: 0% | mean |sd| 0.48 (0.80), median 0.48 (0.67), beyond 2 sd 0% (4.6%), interval score 3.58 pts | TOO FEW TO SAY (1 of 20)
+  DAY  RV20     1/1 inside (100%), exact p 1.00, 95% CI 3-100%, detect 55%: 0%, 80%: 0% | mean |sd| 0.32 (0.80), median 0.32 (0.67), beyond 2 sd 0% (4.6%), interval score 5.40 pts | TOO FEW TO SAY (1 of 20)
+  DAY  RV252    1/1 inside (100%), exact p 1.00, 95% CI 3-100%, detect 55%: 0%, 80%: 0% | mean |sd| 0.58 (0.80), median 0.58 (0.67), beyond 2 sd 0% (4.6%), interval score 2.99 pts | TOO FEW TO SAY (1 of 20)
+
+Bands from base 2026-12-08 close 649.73; targets: DAY 2026-12-09
+  DAY  STRADDLE -> 2026-12-09 (N=1): ±1.92%  637.24 .. 662.22  [MID]  | straddle $9.96 (raw ±1.53%) strike 650 exp 2026-12-09; call 4.53/4.6 put 5.37/5.43
+  DAY  VXN      -> 2026-12-09 (N=1): UNAVAILABLE  | no ^VXN bar for 2026-12-08 (last 2026-12-07)
+  DAY  RV20     -> 2026-12-09 (N=1): ±2.58%  632.97 .. 666.49  [REALIZED]  | daily sd 2.580% over 20 log returns to 2026-12-08 x sqrt(1)
+  DAY  RV252    -> 2026-12-09 (N=1): ±1.50%  640.01 .. 659.45  [REALIZED]  | daily sd 1.496% over 252 log returns to 2026-12-08 x sqrt(1)
+
+appended 1 BAND rows (3 already present)
+  scorecard rebuilt: collection/expected_move/SCORECARD.md
