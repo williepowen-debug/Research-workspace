@@ -1,24 +1,23 @@
-# Inbox Processing Receipt — 2026-12-05 23:42 ET (2026-12-06 04:42 UTC; ruling-encode session fert-e705, PROME session 6b63fab7)
+# Inbox Processing Receipt — 2026-12-09 10:03 ET (due-row wake D:L1379, PROME session prome-e4)
 ## Agent: FERT
 
-Prior receipt (12/05 Saturday catch-up): `git show 1c2be84930:AGENTS/FERT/inbox/RECEIPT.md`.
+Prior receipt (12/05 ruling encode): `git show HEAD:AGENTS/FERT/inbox/RECEIPT.md` at the commit before this one.
 
 ### Signals Processed
 | # | Item | Action | KB Entries | VX/FLOW Changes |
 |---|------|--------|-----------|-----------------|
-| 1 | 2026-12-05_from-PROME_RULING-wq834-A.md (root; committed by PROME e7fcc087e6) | INTEGRATE (acted): Will's WQ-834 A verified at `PROME/WILL_QUEUE.md` RECENTLY DONE row 834; G5 fire-once clause encoded at `workbook/TRIGGERS.tsv` T4 letter and mirrored in `workbook/GATE_GRADES.md`; G3 leg 2 HELD, floor-date check UNRESOLVED | KB-FERT-170 | none |
+| 1 | 2026-12-08_from-PROME_funding-lapse-date-confirmed.md (root; PROME fleet notice, DOCKET line 1507) | INTEGRATE (acted): FERT rows depending on a federal release dated 12/12 or later marked CONDITIONAL, none pre-graded: T2 ERS Food Price Outlook 12/23; BLS CPI 1/13/27 and 2/11/27 reads (transmission window, FERT-05) | KB-FERT-177 | none |
 
-Census (`PROME/tools/inbox_census.py FERT`): before 23:40 ET top-level 3 (ruling packet + PROTOCOL.md + RECEIPT.md), WALTER/ 0. After 23:42 ET top-level 2 standing files, WALTER/ 0. Row in `board_log.tsv` (agent root).
+Census (`PROME/tools/inbox_census.py FERT`): before (PROME's count 09:54 ET; FERT's 09:55 ET) top-level 3 (packet + PROTOCOL.md + RECEIPT.md), WALTER/ 0. After (10:03 ET) top-level 2 standing files, WALTER/ 0. Row in `board_log.tsv` (agent root).
 
 ### STATUS.md Changes
-- G5 line: fire-once clause RULED and encoded (was: wording with Will). G3 line: WQ-834 A outcome, leg 2 held, `KB-FERT-170`. Session line and BOTTOM LINE updated. No grade, score or vector moved.
+- G5: state ABOVE at the 12/09 read (MAP $1,003). G3: 9th re-read NOT FIRED; floor date INFERRED June. NFL tender closing moved to 12/10. T2 and January CPI reads CONDITIONAL. No score, vector, threshold or gate letter moved.
 
 ### Outbox / packets written
-- to-PROME: `PROME/inbox/2026-12-05_from-FERT_ruling-encode.md`.
+- to-PROME: `PROME/inbox/2026-12-09_from-FERT_due-row-12-09.md`. to-TERRY: `AGENTS/TERRY/inbox/2026-12-09_from-FERT_tradeability-phosphate-urea.md`. CARL: none (food-cost read did not move).
 
 ### Files Modified
-STATUS.md, board_log.tsv, inbox/RECEIPT.md, workbook/TRIGGERS.tsv, workbook/GATE_GRADES.md, workbook/KB.tsv, inbox move.
+STATUS.md, board_log.tsv, inbox/RECEIPT.md, workbook/KB.tsv, workbook/TRIGGERS.tsv, workbook/GATE_GRADES.md, workbook/PREDICTIONS.tsv, inbox move.
 
 ### Skipped / Issues
-- G3 definition pointer and leg 1: approved by row 834 A but outside the launch message's "fire-once only" scope; not encoded, returned to PROME.
-- data/FARM_ECONOMICS.tsv still +41d stale per boot.py (outside this session's scope).
+- data/FARM_ECONOMICS.tsv still +41d stale per boot.py (outside this session's scope; ERS 12/02 update not read).
