@@ -1,0 +1,63 @@
+RESEARCH-INTAKE scan — 2026-12-09 01:36Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-09T01:20:56Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 146 (trailing median 72 over 10 batches)
+  OK   data/2026-12-09/news.json: 3 of 158 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+
+[news batches scanned — 1: 2026-12-09..2026-12-09]  (catch-up from last_marked_batch data/2026-12-08/news.json)
+
+[NEW breaches to ROUTE — 8]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> VULCAN,HENRY  [critical 8-K [hyperscaler_ai]]
+      META 2026-12-08 ['5.02']
+  PRIORITY  ACTION -> (per-item agents field)  [1 NEW_ALERT]
+      1 NEW_ALERT item(s) — read data/2026-12-09/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [7 NEW_WATCH]
+      7 NEW_WATCH item(s) — read data/2026-12-09/news.json
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 26 days before collection]]
+      Colette Kress gets appointed as interim CEO of Nvidia - KEYE
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 25 days before collection]]
+      Nvidia CFO Colette Kress takes over as interim CEO—but the succession question remains - Fortune
+  PRIORITY  ACTION -> HANS  [WATCH_HIT [HANS:'EU gas storage']]
+      EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices - Crude Oil Prices Today | OilPrice.com
+  PRIORITY  ACTION -> HANS  [WATCH_HIT [HANS:'EU gas storage']]
+      EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices - Yahoo Finance
+  PRIORITY  ACTION -> HANS  [WATCH_HIT [HANS:'Dutch gas price']]
+      Dutch TTF Natural Gas Early Expiry Financial Calendar Month Futures Jan '27 Futures Price History - Barchart.com
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 6 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:8403f12082ee  1 row(s), 2026-12-09..2026-12-09
+      Anthropic investor wants an AI training timeout, not a shutdown - Digg
+      https://news.google.com/rss/articles/CBMiQkFVX3lxTE9UOHFqekRhLVRTU0x0U2JRNTRyendkU1JlZTZTN1ZEZXNONlJxdzRMWTE5a1hEeWE5eFdWMDRDc2hhQQ?oc=5
+  gpu:d806577bfa0a  1 row(s), 2026-12-09..2026-12-09
+      USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance
+      https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pd2V0RnJLM3E0QzVFd0VXMHhkTGFOaWpXblQxZHlJQmZDTHM0OWh2Z2VXUDJYaXduTjE3LWdjZ1RBME0yNjFQRG5USzZCcnZl?oc=5
+  gpu:19fa6ea37fe6  1 row(s), 2026-12-09..2026-12-09
+      Core Scientific pulls $925 million first tranche of $1.125 billion AI loan - Yahoo Finance
+      https://news.google.com/rss/articles/CBMingFBVV95cUxNZTFlQ2NfclV3Yk1iOHFid2FZbXhMeEtVRXd0Z1lGUzJpYWdKRHowbkZwdGdxV1VkdWd5cTRtWnM4NVdURXltZ052dGp6S25OMC11UjRkdGZGTWR2TXJ1dzRGUjdVQ3FUcnhiSmRFYU1JdXVvMkRtYWVhc2hnMjYyWC1aNHdjRV9Db3pfdzZSU2NCUHJCb3lrSGxBNXpsUQ?oc=5
+  gpu:47e164691c47  1 row(s), 2026-12-09..2026-12-09
+      CoreWeave (NASDAQ:CRWV) Stock Falls 12.2% Following Insider Selling - MarketBeat
+      https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZjJrUTdURlo5Tk9MeVpsZ2dJUkFJbWtGYVR2TERyeEVUellsU3JIY18td1BLZzg0dnVuUDN5NG4weFJsTkFJeE9pRlVHeXB2OVh3VE43Z21NY19PNDZkWHY0dzkwYVA4dEtyaUQzRGFjdl93TFA0WHd6SXRnMlJIUUxkVU1DaExHSTE3Q2UtSzdqenI1d1dnbnZBTXpyemRLZ1JMY2xPdkJhMVhjTnZJOHFsX2xIeGlSemFBTTdQWWc?oc=5
+  gpu:ce758d69c5b5  1 row(s), 2026-12-09..2026-12-09
+      CoreWeave Prices $4.3 Billion GPU-Backed Loan as Shares Fall - www.tokenpost.com
+      https://news.google.com/rss/articles/CBMiWEFVX3lxTE82c1BlaXQ3RHFIZXhyQXNpNjBsaDBOTGY5dldzR2NhSkdydk5RZUUyMnZaNXF3TTFYNWxNdHd5Znk5U082VzFEbjNhMU05Nk5tU0luWWttbnA?oc=5
+  gpu:bdf27d747da6  1 row(s), 2026-12-09..2026-12-09
+      VinFast VF 8 Boasts One Of The Longest Warranties In Its Segment - CarGuide.PH
+      https://news.google.com/rss/articles/CBMie0FVX3lxTE9JeEM3NW81aC1DOW8wbHVUeU5wdjVMT2s3LVg3MTZhQ2Jpa2pQLXlmYWFPakg4YWRLSGlPcWRzdmhieTBvR2tjQzJIeWhkSEhXdXJrdWMzRHRlSm1Rb1pTT2xMYXdpVGZkZmxrbEp0SFFwOHM2LThsQmpNVQ?oc=5
+
+[suppressed — still-true, already seen — 4]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=363.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=363bps [red] >280 X1-trigger reading (strictly abo)
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-09/news.json  b6cd64ea2680
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-09/news.json --receipt b1edefbe7e96

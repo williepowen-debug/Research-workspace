@@ -1,0 +1,5 @@
+series	period	release_utc	source	state	evidence
+10-year Treasury auction reopening	Dec 2026	2026-12-08T18:00Z	BOND docket	OWNER-COMPLETED	BOND graded it clean (LAST_COMPLETION 12/8 GAPS); no WALTER card owed
+API weekly crude inventories	w/e 2026-12-04	2026-12-08T21:30Z	industry release	UNKNOWN	not read by WALTER; EIA weekly Wed 12/9 is the registered read (Cushing line 20M)
+Nvidia Q3 FY27 10-Q	Q3 FY27	due by 2026-12-09	RED/VULCAN catalysts, DOCKET L322	NOT YET FILED	EDGAR read 2026-12-09T01:38:53Z: no 10-Q, no 8-K 4.01 (card 20261208-018)
+Meta 8-K Item 5.02	2026-12-03 event	2026-12-08T21:38:52Z	EDGAR	PUBLISHED-REVIEWED	read whole; immaterial, card 20261208-022 row 21

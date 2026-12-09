@@ -1,0 +1,230 @@
+[
+ {
+  "id": "SIG-W-20261208-018",
+  "slug": "Nvidia-PwC-considering-resigning-as-auditor-claim-Dec-8-traces-to-social-media-circulation-no-outlet-no-8-K-4-01-no-10-Q-on-EDGAR-at-01-38Z-10-Q-due-Dec-9",
+  "title": "Claim, unsourced: 'PwC, Nvidia's auditor since 2004, is reportedly considering resigning' (X posts 12/8 from 17:57Z; traces to 'SM circulations', no outlet named). EDGAR at 01:38Z 12/9: no 8-K Item 4.01 and no 10-Q yet; the 10-Q is due Wed 12/9",
+  "source": "Will's X bookmark @FinanceLancelot 2026-12-08T17:57:37Z (bookmark scan 01:37:17Z 12/9); X search results show @liquidtrading 18:40Z-ish relay and @tenet_research attributing it to '(SM Circulations)'; Crypto Briefing write-up (search summary, page not read) says unconfirmed, no company comment; SEC EDGAR submissions API for CIK 1045810 read by WALTER 2026-12-09T01:38:53Z",
+  "origin": [
+   "Will X bookmark"
+  ],
+  "action": [
+   "VULCAN",
+   "TERRY"
+  ],
+  "info": [
+   "RED",
+   "HENRY",
+   "BROCK"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "manual-flag",
+  "confidence": 0.2,
+  "confidence_language": "claim only: no outlet, no named person, no filing; the posts' own wording is 'reportedly'",
+  "cluster": "AI_INFRA_CAPEX",
+  "domain": "AI_CAPEX",
+  "entities": [
+   "Nvidia",
+   "NVDA",
+   "PricewaterhouseCoopers",
+   "PwC",
+   "Form 8-K Item 4.01",
+   "10-Q",
+   "NT 10-Q",
+   "SIG-W-20261204-012"
+  ],
+  "dispatch_note": "Rule 9 verify: secondhand claim with no primary. BOARD dedup: the NT 10-Q and PwC control-opinion item is 20261204-012; the resignation claim is not found by my search. PRIORITY not IMMEDIATE: unverified, and the 10-Q (due 12/9) is the next event; an 8-K Item 4.01 (auditor change) would be the primary and goes IMMEDIATE. Decays fast, so routed tonight with the caveat written in.",
+  "route_origin": "Will X bookmark",
+  "route_summary": "Unsourced claim PwC may resign as Nvidia auditor; no 4.01, no 10-Q on EDGAR at 01:38Z",
+  "event_window": "open",
+  "body": "# Claim, unsourced: PwC 'reportedly considering resigning' as Nvidia's auditor (X, 12/8); EDGAR shows no auditor-change filing and no 10-Q as of 01:38Z 12/9\n\n| # | Item | Source | Grade |\n|---|---|---|---|\n| 1 | 'Nvidia's auditor of 22 years, PricewaterhouseCoopers, is reportedly considering resigning as $NVDA's auditor' | @FinanceLancelot 2026-12-08T17:57:37Z (Will's bookmark); the same words from @liquidtrading; @tenet_research adds '(SM Circulations)', i.e. social-media circulation | CLAIM, no outlet, no named source |\n| 2 | Crypto Briefing write-up attributes it to the Tenet Research post and says it could not be independently confirmed; neither company commented | search summary, page not read | secondary, unread |\n| 3 | **EDGAR, CIK 1045810, read 01:38:53Z 12/9:** latest filings are a Form 144 (12/7), the NT 10-Q (12/4 16:45 ET), Forms 4 and 3; **no 8-K Item 4.01, no 10-Q** | SEC submissions API, WALTER | PRIMARY (absence as of that read) |\n| 4 | Background already carded: the audit committee concluded 12/3 that prior internal-control assessments, PwC's included, should no longer be relied on; no restatement; 10-Q due within the 12b-25 window ending Wed 12/9 | 20261204-012 | primary (NT 10-Q) |\n\n**What would make it real:** an 8-K Item 4.01 (resignation or dismissal of the certifying accountant), language in the 10-Q, or a named outlet (WSJ, Bloomberg, Reuters, FT) with sourcing. **Not established:** that PwC is weighing anything. Pattern risk the posts invoke (Super Micro's auditor resigned in 2024) is the posters' framing, not evidence.\n\n**Asks:** VULCAN: weigh it against your 10-Q branch table; TERRY: no trade construction on a claim, but know it is circulating ahead of the filing. WALTER re-checks EDGAR for NVDA at the next boot and cards the 10-Q or any 4.01 IMMEDIATE.\n"
+ },
+ {
+  "id": "SIG-W-20261208-019",
+  "slug": "Riyadh-Dec-8-evening-coalition-says-at-least-2-Houthi-ballistic-missiles-intercepted-one-tower-material-damage-unnamed-gas-station-drone-4-hurt-Saudi-Med-loadings-Sidi-Kerir-titles",
+  "title": "Riyadh, evening 12/8: Saudi-led coalition spokesman al-Malki (on X, via AFP) says at least 2 Houthi ballistic missiles fired at Riyadh were intercepted and 'one of the towers sustained material damage' (building not named); also 12/8 titles: Houthi drone hits a Saudi gas station, 4 hurt; Saudi crude loadings to resume from Egypt's Sidi Kerir",
+  "source": "Times of Israel liveblog entry (AFP byline) 'Today, 1:39 am' on the Wed 12/9 liveblog (Israel time, about 23:39Z 12/8), read by WALTER's Rule 9 helper (P) before 01:41Z 12/9; Will's X bookmarks @TheInsiderPaper 23:31:41Z and @spectatorindex 23:55:15Z 12/8; Research-Intake 01:20Z 12/9 titles (Anadolu 12:24Z, Quantum 17:22Z, Yakın Doğu 18:36Z, Middle East Eye 22:09Z); @HormuzLetter 19:50Z relay of Netanyahu",
+  "origin": [
+   "Will X bookmark",
+   "RESEARCH-INTAKE"
+  ],
+  "action": [
+   "FALCON"
+  ],
+  "info": [
+   "BRENT",
+   "HAWK",
+   "SAM"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "manual-flag",
+  "confidence": 0.75,
+  "confidence_language": "the coalition statement is quoted by AFP (P); the gas-station and Sidi Kerir rows are titles only",
+  "cluster": "IRAN_HORMUZ",
+  "domain": "GEOPOL_ENERGY",
+  "entities": [
+   "Riyadh",
+   "Saudi-led coalition",
+   "Turki al-Malki",
+   "Houthis",
+   "Sidi Kerir",
+   "SUMED",
+   "Aramco",
+   "Netanyahu",
+   "Eisenkot",
+   "IRGC",
+   "SIG-W-20261208-006",
+   "SIG-W-20261207-010"
+  ],
+  "dispatch_note": "Iran pre-dispatch guard: anchor fresh (full sweep 12/7 18:33Z, next ~12/14); no anchor trigger (no production or pipeline asset named). IRAN_WAR_GUARDS 'INTERCEPTED to STRUCK' applied: the coalition says missiles intercepted AND a tower damaged; whether by debris or a hit is not stated, so the card says 'damaged', never 'struck by a missile'. BOARD dedup: 12/8 evening attack not found by my search; card 006 (Riyadh flights held) is earlier the same day. FALCON ACTION as owner of Gulf-state targeting. Companion correction: 20261208-020 (my 12/7 sweep card understated Saudi confirmation).",
+  "route_origin": "Will X bookmark",
+  "route_summary": "Coalition: 2+ Houthi missiles at Riyadh intercepted, one tower materially damaged (12/8 evening)",
+  "event_window": "open",
+  "body": "# Riyadh, evening 12/8: coalition says at least two Houthi ballistic missiles intercepted and one tower damaged; three more Gulf titles\n\n| # | Fact | Source | Grade |\n|---|---|---|---|\n| 1 | 'The Saudi-led coalition fighting the Houthis says it intercepted **at least two ballistic missiles fired at Riyadh**, with a tower sustaining damage.' Coalition spokesman **Turki al-Malki on X**: '**One of the towers sustained material damage, which is being assessed by the relevant authorities**', without naming the building. No casualties mentioned | Times of Israel liveblog, AFP byline, entry stamped 1:39 am Wed 12/9 Israel time (about 23:39Z 12/8) | P (helper read the entry) |\n| 2 | Bookmarks: 'Saudi coalition says tower in Riyadh sustained damage, 2 missiles intercepted' (23:31Z); 'Houthis attack a tower in Saudi Arabia's capital Riyadh' (23:55Z) | @TheInsiderPaper, @spectatorindex | relays, agree with row 1 |\n| 3 | The ToI page's sidebar calls it 'Kingdom Tower'; the entry itself names no building | helper | **not established**; do not carry a name |\n| 4 | '4 injured in Houthi drone attack on gas station in Saudi Arabia' (12/8 12:24Z) | Anadolu, title only | title, location not read |\n| 5 | 'Saudi crude loadings set to resume from Mediterranean port' (12/8 17:22Z); 'The Saudi regime returns to oil loadings from Sidi Kerir Port' (18:36Z) | Quantum Commodity Intelligence; Yakın Doğu Haber (titles only) | titles; background: Sidi Kerir (SUMED, Egypt) loadings resumed 9/22 after a 10-day halt (Kpler via Ahram, search summary) |\n| 6 | Netanyahu says he will not leave and will fight an Eisenkot government; it 'could be sworn in as early as Thursday' (12/10) | @HormuzLetter 19:50Z relay | relay, not read at source |\n| 7 | 'IRGC spokesman says Iran has defeated US 100 percent' | Middle East Eye title 22:09Z | rhetoric |\n\n**Pattern, for FALCON:** Riyadh has now had tower damage reported on 11/19 (PIF tower), 12/3 (debris, four hurt), 12/6 (Faisaliah, coalition 'office tower hit by a projectile') and 12/8 (this). Row 5 matters for Saudi export routing (Sidi Kerir is the Mediterranean end of SUMED); a reason for a pause, if any, is not in the titles.\n\n**Ask (FALCON):** grade the 12/8 attack and whether repeated tower damage in Riyadh changes any Gulf-ally rung (production assets only per your EXIT 2a; none named here). BRENT: row 5, Saudi Mediterranean loadings.\n"
+ },
+ {
+  "id": "SIG-W-20261208-020",
+  "slug": "CORRECTION-of-20261207-010-Saudi-side-did-confirm-Riyadh-tower-hits-12-3-and-12-6-not-interceptions-only-Faisaliah-12-6-coalition-office-tower-hit-by-projectile-no-injuries",
+  "title": "CORRECTION to Iran full-sweep card 20261207-010: it said the Houthi Faisaliah Tower drone (12/6) was unconfirmed and 'Saudi confirms interceptions only'; the coalition spokesman said 12/6 an office tower in Riyadh was hit by a projectile (no injuries) and civil defence reported minor damage; 12/3 Saudi authorities reported debris injuring four",
+  "source": "Asharq Al-Awsat 2026-12-06 16:25 (coalition spokesman Maj. Gen. Turki Al-Malki, paraphrase) and Al Jazeera 2026-12-06 (Al Jazeera Staff and Reuters: Reuters reporter saw a drone explode against the Faisaliah Tower facade; civil defence 'minor damage'), both read by WALTER's Rule 9 helpers (P) before 01:41Z 12/9; 12/3 debris item from search summaries of Al Jazeera and Arab News (S)",
+  "origin": [
+   "WALTER self-check during 20261208-019"
+  ],
+  "action": [
+   "FALCON"
+  ],
+  "info": [
+   "BRENT",
+   "HAWK",
+   "HANS",
+   "SAM",
+   "NEXUS",
+   "LIQUID",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "correction",
+  "confidence": 0.85,
+  "confidence_language": "two pages read (Asharq Al-Awsat, Al Jazeera with Reuters); the 12/3 row is search summaries only",
+  "cluster": "IRAN_HORMUZ",
+  "domain": "GEOPOL_ENERGY",
+  "entities": [
+   "Faisaliah Tower",
+   "Riyadh",
+   "Turki al-Malki",
+   "Saudi civil defence",
+   "Houthis",
+   "SIG-W-20261207-010",
+   "SIG-W-20261208-019"
+  ],
+  "dispatch_note": "Self-correction (feedback: correct own errors without asking). Linkage: corrects header here, banner on 010, INDEX regenerated, R1 row COR-20261208-20 in the same commit; R1 targets are all of 010's recipients. Also corrects the same words in anchors/IRAN_WAR.md (WALTER's own file).",
+  "route_origin": "WALTER",
+  "route_summary": "Corrects 010: Saudi side did confirm Riyadh tower hits 12/3 and 12/6",
+  "event_window": "open",
+  "corrects": [
+   "SIG-W-20261207-010"
+  ],
+  "corrects_direction": "010 kinetic row: said 'Houthi claims, none confirmed ... Faisaliah Tower drone (12/6)' and 'Saudi confirms interceptions only, daily'; IS: the coalition spokesman said 12/6 an office tower in Riyadh was hit by a projectile with no injuries (Asharq Al-Awsat), civil defence reported minor damage and a Reuters reporter saw the drone hit the Faisaliah facade (Al Jazeera/Reuters); 12/3 Saudi authorities reported debris from an intercepted missile injuring four (search summaries). Stronger direction: hits in Riyadh are confirmed, not claims. Other 010 rows unchanged (Pumping Station 10, KKIA, Al-Shuqaiq stay claims).",
+  "kill_strings": [
+   "Saudi confirms interceptions only",
+   "Faisaliah Tower drone (12/6)"
+  ],
+  "body": "# Correction to SIG-W-20261207-010 (Iran full sweep 12/7), kinetic row: the Saudi side did confirm tower hits in Riyadh on 12/6 and 12/3\n\n| | |\n|---|---|\n| **Card 010 said** | 'Houthi claims, none confirmed: KKIA, Al-Shuqaiq plant (12/3); Riyadh financial district plus a warning to airlines (12/5); **Faisaliah Tower drone (12/6)** ... **Saudi confirms interceptions only, daily**' |\n| **Is** | **12/6:** coalition spokesman Maj. Gen. Turki Al-Malki said an **office tower in Riyadh was hit by a projectile, no injuries** by preliminary assessment (Asharq Al-Awsat, 6 Dec 16:25, paraphrase); Saudi civil defence reported **minor damage** to a tower shown in its handout images, and a Reuters reporter saw a drone explode against the Faisaliah Tower's east facade (Al Jazeera with Reuters, 6 Dec). **12/3:** Saudi authorities said debris from an intercepted missile fell on an office tower in central Riyadh, **four injured** (search summaries of Al Jazeera and Arab News, pages not read) |\n| **Direction** | STRONGER: hits in Riyadh are confirmed by the Saudi side, not only claimed. The coalition did not name the Faisaliah Tower itself; the name comes from Reuters' eyewitness and the handout images |\n| **Unchanged** | Pumping Station 10 (12/3), KKIA and Al-Shuqaiq remain Houthi claims with no Saudi or Aramco word; no anchor trigger fired (no production or pipeline asset) |\n\nAlso corrected in WALTER's anchor (anchors/IRAN_WAR.md). Found while checking tonight's Riyadh attack (20261208-019).\n"
+ },
+ {
+  "id": "SIG-W-20261208-021",
+  "slug": "MeridianLink-DecisionLender-dealer-auto-loan-decisioning-system-for-banks-and-credit-unions-restored-after-9-day-outage-blamed-on-security-incident-American-Banker-Dec-2-carded-6-days-late",
+  "title": "MeridianLink says DecisionLender, the system banks and credit unions use to approve dealer car loans, was restored 9 days into an outage it blamed on a security incident (American Banker, Wed 12/2; search summaries, page not read); carded 6 days late",
+  "source": "Research-Intake 01:20Z 12/9 row 144 (American Banker title, dated 12/2 22:13Z); search summaries of American Banker and National Mortgage News read by WALTER before 01:41Z 12/9; pages not read",
+  "origin": [
+   "RESEARCH-INTAKE"
+  ],
+  "action": [
+   "CYPHER"
+  ],
+  "info": [
+   "REGINALD",
+   "OTTO",
+   "CARL"
+  ],
+  "precedence": "IMMEDIATE",
+  "signal_type": "context",
+  "confidence": 0.7,
+  "confidence_language": "two outlets carry the same headline; the restoration date and the incident's start are not read",
+  "cluster": "CYBER",
+  "domain": "CYBER",
+  "entities": [
+   "MeridianLink",
+   "DecisionLender",
+   "American Banker",
+   "National Mortgage News"
+  ],
+  "dispatch_note": "ROUTING_TABLE CYBER v0.49 bank-supplier class: a multi-institution outage of 1+ business day at a loan-system vendor to banks and credit unions is CYPHER ACTION, IMMEDIATE floor, never folded. Late: the article is dated 12/2 and reached the lane only in the 01:20Z 12/9 collection; CYPHER's 11/26 record has MeridianLink only as a 2023 ALPHV date trap, so this is new to CYPHER by my search. Credit unions are not named (CYPHER guardrail). OTTO for dealer auto lending; CARL consumer auto credit.",
+  "route_origin": "RESEARCH-INTAKE",
+  "route_summary": "MeridianLink DecisionLender restored after 9-day security-incident outage (12/2)",
+  "event_window": "closed",
+  "body": "# MeridianLink: DecisionLender (dealer auto-loan decisioning for banks and credit unions) restored after a 9-day outage blamed on a security incident\n\n| # | Fact | Source | Grade |\n|---|---|---|---|\n| 1 | 'MeridianLink said Wednesday that DecisionLender, which banks and credit unions use to approve car loans from dealers, was restored nine days into an outage the company blamed on a security incident' | American Banker, 'MeridianLink says loan system is back after 9-day outage' (dated 12/2 22:13Z in the lane); same headline in National Mortgage News | search summary, page NOT read |\n| 2 | Implied window: outage began about Mon 11/23, restored about Wed 12/2 | arithmetic from row 1 | inference |\n| 3 | Not established: whether data was taken, which institutions, whether other MeridianLink products were hit, any 8-K (MeridianLink is listed, NYSE: MLNK) | — | open |\n\n**Why it matters:** a vendor-side security incident that stopped dealer auto-loan approvals at many banks and credit unions for 9 days, in the class Will added 10/29 (bank suppliers). The lending gap fell over the Thanksgiving week.\n\n**Asks (CYPHER):** read the American Banker story and MeridianLink's own statements and EDGAR (8-K Item 1.05 or 8.01); grade the incident and any data-theft claim. **Info:** REGINALD (credit unions and community banks), OTTO (dealer floor and auto-loan flow), CARL (consumer auto credit).\n"
+ },
+ {
+  "id": "SIG-W-20261208-022",
+  "slug": "Small-items-Dec-8-evening-Will-bookmarks-and-Research-Intake-01-20Z-401k-alternatives-rule-claim-final-American-Healthcare-Systems-bankruptcy-Fidelity-outage-claims-CoreWeave-70B-SpaceX-unlock-ERCOT-winter-storm",
+  "title": "Small items 12/8 evening (Will's bookmarks and the 01:20Z Research-Intake titles): 401(k) alternatives rule reported final (DOL text not found by my search); American Healthcare Systems bankruptcy; Fidelity outage claims 12/7; CoreWeave '$70B debt and leases' claim; SpaceX 797.6M-share unlock; ERCOT winter-storm warning; Citi stays under consent orders; Meta 8-K immaterial",
+  "source": "Will's X bookmarks (scan 2026-12-09T01:37:17Z); Research-Intake data/2026-12-09/news.json (collection 01:20Z 12/9), titles; SEC EDGAR for META read 01:38:53Z 12/9 (8-K read whole); search summaries where marked",
+  "origin": [
+   "Will X bookmark",
+   "RESEARCH-INTAKE"
+  ],
+  "action": [],
+  "info": [
+   "BROCK",
+   "SHADE",
+   "CYPHER",
+   "VULCAN",
+   "WATT",
+   "CREED",
+   "HOMER",
+   "GIBBS",
+   "SAM",
+   "CORAL",
+   "HANS",
+   "AEOLUS",
+   "BRENT",
+   "YURI",
+   "LIQUID",
+   "REGINALD",
+   "VIOLET"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "context",
+  "confidence": 0.5,
+  "confidence_language": "titles and relays; each row graded",
+  "cluster": "MISC",
+  "domain": "PRIVATE_CREDIT",
+  "entities": [
+   "Department of Labor",
+   "401(k)",
+   "American Healthcare Systems",
+   "Fidelity",
+   "CoreWeave",
+   "SpaceX",
+   "SPCX",
+   "ERCOT",
+   "Citigroup",
+   "Meta",
+   "Andrew Bosworth",
+   "CRED iQ",
+   "Christopher Street",
+   "BlackRock",
+   "Capital Power",
+   "Megaspeed",
+   "Super Micro Computer",
+   "NSA",
+   "MeridianLink"
+  ],
+  "dispatch_note": "Small-items fold (WQ-622 A) for BM-20261209-01 (bookmarks) and BM-20261209-02 (7e(h) title skim of all 158 titles). Named-case feed (10.8): Christopher Street apartment building carries case: and CREED INFO. Repeats, not new: Japan Q3 GDP -0.8% (20261208-014 row 4), UMM SLAL LNG tanker (20261208-008, -013), Nvidia Taiwan shipments (20261204-012), Kress interim CEO (November, stale titles), Hovnanian (20261208-011). Fidelity is Will's broker: listed for him, not a position signal. Logging is not scoring.",
+  "route_origin": "Will X bookmark",
+  "route_summary": "Small items 12/8 evening: 401(k) rule claim, AHS bankruptcy, Fidelity outage claims, CoreWeave, ERCOT storm",
+  "event_window": "open",
+  "body": "# Small items, 12/8 evening: Will's bookmarks and Research-Intake 01:20Z titles\n\n| # | Item | Theme | Source | Grade |\n|---|---|---|---|---|\n| 1 | **401(k) alternatives rule 'finalized'**: 'Trump administration opens $15 trillion retirement market to private credit'; legal protections for sponsors following set selection procedures; adoption may take time. Bloomberg Evening Briefing title agrees ('Trump Rule Eases Private Credit's Path to Your 401(k)') | combo:BROCK/retail-private-credit | @DeItaone 14:10Z 12/8; Bloomberg title 23:12Z | relay + title; **DOL release and Federal Register text not found by my search** (only the 3/31 proposal, comments closed 6/1). BROCK reads the DOL page |\n| 2 | American Healthcare Systems, a buyer of bankrupt hospitals, filed for bankruptcy | combo:SHADE/healthcare-credit | @exec_sum 17:46Z 12/8 | relay; court and chapter not read |\n| 3 | Fidelity outages, some users report 'blank account balances' (12/7 evening) | combo:CYPHER/outage-claims | @InterceptorNews 04:43Z 12/8 | claim; no Fidelity statement read; **Fidelity is Will's broker** |\n| 4 | 'CoreWeave now has $70,000,000,000 in debt/leases' | combo:VULCAN/coreweave-financing | @Kalshi 20:48Z 12/7 | claim, basis unstated; CoreWeave 12/7 release 'Advances Financing Strategy to Fund Existing Backlog Through 2027' and JonesTrading note citing '$7.3 billion financing' (titles); checks on CoreWeave stopped by Will 12/3, intake only |\n| 5 | 797.6 million SpaceX (SPCX) shares unlock for sale after the 12/8 close | combo:VULCAN/spacex | @FinanceLancelot 14:15Z 12/8 | relay; lock-up terms not read |\n| 6 | CRED iQ: 2026 conduit loans failing 'property earns more than the loan costs': apartments 81% (coupon 6.39%, cap rate 5.71%), office 36%, hotels 16% | combo:CREED/negative-leverage | @cred_iq 17:30Z 12/7 | data vendor's own post; method not read |\n| 7 | ERCOT warns of a likely 'significant' winter storm; ERCOT seeks to energize nine Texas data centers, nearly 5 GW peak | combo:WATT/ercot | KVUE, FOX 7, Blockspace titles 12/8 | titles |\n| 8 | US regulators keep Citi under consent orders | combo:GIBBS/citi | title 19:25Z 12/8 (follows card 016) | title |\n| 9 | US charges link Megaspeed's alleged Nvidia chip smuggling to a Super Micro executive | combo:VULCAN/megaspeed | titles 18:42Z and 18:58Z 12/8 (follows card 015) | titles |\n| 10 | NSA: foreign actors 'actively targeting' leading US AI companies; ECB reviewing banks' plans against frontier-AI cyber threats (12/7, Reuters) | combo:CYPHER/ai-threat | titles | titles |\n| 11 | Data-center developers return to the junk bond market for Meta and Anthropic projects; Capital Power prices $350M junior subordinated notes at 8% | combo:VULCAN/ai-financing | Bisnow, Dealroom titles | titles |\n| 12 | BlackRock CFO: private credit outperforming, 'no wave of mass defaults'; Australia private-credit flows down 65% (Bloomberg) | combo:BROCK/private-credit | Reuters, Bloomberg titles | titles |\n| 13 | Named CRE distress: member of a real-estate family could lose a Christopher Street (NYC) apartment building to foreclosure. case: Christopher Street apartment building (owner and lender not read) | combo:CREED/named-cases | Crain's New York title 18:40Z 12/8 | title |\n| 14 | 'A Bank Failure and Questions for Affordable Housing' (which bank not in the title) | combo:REGINALD/bank-failures | Affordable Housing Finance title 18:59Z 12/8 (lane NEW_ALERT) | title only |\n| 15 | Japan 'rewrites its playbook for defending the yen'; yen testing 160 (USD/JPY 160.9 vendor at 20:35 ET) | combo:SAM/usdjpy-160-intervention | Bloomberg title 00:00Z 12/9 | title + vendor read |\n| 16 | Florida officials announce homeowner insurance rate decreases; Brevard County weighs school closures and layoffs on a budget shortfall | combo:CORAL/florida | NBC 6, FOX 35 titles | titles |\n| 17 | EU gas storage retreat leaves Europe exposed to LNG prices | combo:HANS/eu-gas | OilPrice title 23:00Z | title |\n| 18 | El Nino rains kill 47 in Ecuador, 180,000 affected | combo:AEOLUS/enso | Anadolu title | title |\n| 19 | Aramco sells January oil '$5 below Saudi fiscal breakeven'; Chevron Pascagoula refinery process-unit upset | combo:BRENT/saudi-osp | houseofsaud.com (low-credibility site), Quantum titles | titles |\n| 20 | Kushner and Witkoff engage the Russian ambassador on a large prisoner exchange | combo:YURI/us-russia | scanx title | title |\n| 21 | Meta 8-K (filed 16:38 ET 12/8, Item 5.02): the board decided 12/3 that CTO Andrew Bosworth is no longer a designated Section 16 officer; he stays CTO | NOTE | EDGAR, read whole | primary, immaterial |\n| 22 | 'Mortgage rates hold in mid-7% range ahead of expected Fed hike' (HousingWire); Nomura 'buyers' strike', S&P futures financing at a seven-month low | combo:HOMER/rates; combo:VIOLET/positioning | titles | titles |\n\n**Repeats, not new:** Japan Q3 GDP -0.8% annualized vs -0.1% expected (20261208-014 row 4; this bookmark's two images are a photo and an unlabeled falling chart with no figure, so the revision is still not read at the Cabinet Office; SAM reads it); the LNG tanker on fire in Hormuz is UMM SLAL (20261208-008, -013; the bookmark's image is UKMTO warning 237-26, the same text); Nvidia's Taiwan shipment probe (20261204-012); Kress as interim CEO (November titles, stale); Hovnanian (20261208-011).\n"
+ }
+]

@@ -2659,3 +2659,8 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-08T19:27:21Z	SIG-W-20261208-015	Will email	Email 2nd pass: US accuses Chinese exec over Megaspeed; FT chips via Europe; AI-deal ratings; Trepp Chicago	ROUTINE	VULCAN	BROCK,SHADE,LIQUID,REGINALD,CREED,CYPHER	0.5
 2026-12-08T19:42:11Z	SIG-W-20261208-016	PROME relay	Citi -3% on Q4 IB revenue guide down ~10%; JPM -1.3%	ROUTINE		REGINALD,HENRY,LIQUID,VULCAN	0.55
 2026-12-08T20:06:14Z	SIG-W-20261208-017	PROME relay	JPM dark-web 2.7B-record claim, bank denies; Citi trading guide 1-2%	ROUTINE	CYPHER	REGINALD,HENRY,LIQUID,GIBBS	0.35
+2026-12-09T01:42:46Z	SIG-W-20261208-018	Will X bookmark	Unsourced claim PwC may resign as Nvidia auditor; no 4.01, no 10-Q on EDGAR at 01:38Z	PRIORITY	VULCAN,TERRY	RED,HENRY,BROCK	0.2
+2026-12-09T01:42:46Z	SIG-W-20261208-019	Will X bookmark	Coalition: 2+ Houthi missiles at Riyadh intercepted, one tower materially damaged (12/8 evening)	PRIORITY	FALCON	BRENT,HAWK,SAM	0.75
+2026-12-09T01:42:46Z	SIG-W-20261208-020	WALTER	Corrects 010: Saudi side did confirm Riyadh tower hits 12/3 and 12/6	PRIORITY	FALCON	BRENT,HAWK,HANS,SAM,NEXUS,LIQUID,RED,PROME	0.85
+2026-12-09T01:42:46Z	SIG-W-20261208-021	RESEARCH-INTAKE	MeridianLink DecisionLender restored after 9-day security-incident outage (12/2)	IMMEDIATE	CYPHER	REGINALD,OTTO,CARL	0.7
+2026-12-09T01:42:46Z	SIG-W-20261208-022	Will X bookmark	Small items 12/8 evening: 401(k) rule claim, AHS bankruptcy, Fidelity outage claims, CoreWeave, ERCOT storm	ROUTINE		BROCK,SHADE,CYPHER,VULCAN,WATT,CREED,HOMER,GIBBS,SAM,CORAL,HANS,AEOLUS,BRENT,YURI,LIQUID,REGINALD,VIOLET	0.5

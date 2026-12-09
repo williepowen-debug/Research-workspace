@@ -24,6 +24,8 @@ corrects_direction: "007 row 1 HOLDS and is firmer: 007 said the 11/22 hull name
 ---
 # Iran/Gulf full sweep 12/7 (window 11/30 to 12/7): no anchor trigger fired; IMO 154 confirmed incidents and 26 seafarer deaths as at 7 Dec (WALTER read); Houthis claim East-West pipeline Pumping Station 10 hit 12/3, no Saudi word; Araghchi at Doha: next step 'up to Washington'; PortWatch Hormuz 12 calls 23 to 29 Nov; corrects 007 row 1 (hull names are on IMO's list)
 
+> **⚠️ CORRECTED 2026-12-09 by `SIG-W-20261208-020` (STRONGER):** the kinetic row's 'Faisaliah Tower drone (12/6)' listed as an unconfirmed claim and 'Saudi confirms interceptions only, daily' are wrong. The coalition spokesman said 12/6 an office tower in Riyadh was hit by a projectile, no injuries (civil defence: minor damage; Reuters saw the drone hit the Faisaliah facade), and Saudi authorities said 12/3 debris from an intercepted missile hurt four. Pumping Station 10, KKIA and Al-Shuqaiq remain claims. R1 row COR-20261208-20.
+
 # Iran/Gulf full sweep 12/7 (window 11/30 to 12/7): no anchor trigger fired; IMO now 154 incidents and 26 seafarer deaths; Houthis claim a hit on an East-West pipeline pumping station (no Saudi word); diplomacy stalled at 'up to Washington'
 
 Full sweep due 12/7; three Rule 9 helpers plus WALTER's own IMO read. Evidence: `AGENTS/WALTER/research/2026-12-07_iran-full-sweep/` (SWEEP.md and HELPER-A/B/C). P = page read, S = search summary only, OWN = WALTER read. FALCON owns the ladder and census; BRENT owns oil; nothing here is a grade.

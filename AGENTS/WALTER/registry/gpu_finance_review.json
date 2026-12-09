@@ -2121,6 +2121,60 @@
         "2026-12-08"
       ],
       "closed": "2026-12-08T16:13:52Z"
+    },
+    "gpu:8403f12082ee": {
+      "title": "Anthropic investor wants an AI training timeout, not a shutdown - Digg",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: Anthropic investor AI training timeout (Digg 12/6), no GPU-finance term",
+      "days": [
+        "2026-12-09"
+      ],
+      "closed": "2026-12-09T01:44:09Z"
+    },
+    "gpu:d806577bfa0a": {
+      "title": "USD.AI Price (CHIP/USD) Today | Live Price, Market Cap & Chart - Binance",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: USD.AI token price page, not news",
+      "days": [
+        "2026-12-09"
+      ],
+      "closed": "2026-12-09T01:44:09Z"
+    },
+    "gpu:19fa6ea37fe6": {
+      "title": "Core Scientific pulls $925 million first tranche of $1.125 billion AI loan - Yahoo Finance",
+      "disposition": "DUP",
+      "ref": "SIG-W-20261207-009 Core Scientific 925M first tranche",
+      "days": [
+        "2026-12-09"
+      ],
+      "closed": "2026-12-09T01:44:10Z"
+    },
+    "gpu:47e164691c47": {
+      "title": "CoreWeave (NASDAQ:CRWV) Stock Falls 12.2% Following Insider Selling - MarketBeat",
+      "disposition": "FOLD",
+      "ref": "SIG-W-20261208-022 row 4; TITLE ONLY; source not reviewed: CoreWeave -12.2% on insider selling 12/4",
+      "days": [
+        "2026-12-09"
+      ],
+      "closed": "2026-12-09T01:44:10Z"
+    },
+    "gpu:ce758d69c5b5": {
+      "title": "CoreWeave Prices $4.3 Billion GPU-Backed Loan as Shares Fall - www.tokenpost.com",
+      "disposition": "FOLD",
+      "ref": "SIG-W-20261208-022 row 4; TITLE ONLY; source not reviewed: CoreWeave 4.3B GPU-backed loan priced (carded 20261207-018 claim S+300)",
+      "days": [
+        "2026-12-09"
+      ],
+      "closed": "2026-12-09T01:44:10Z"
+    },
+    "gpu:bdf27d747da6": {
+      "title": "VinFast VF 8 Boasts One Of The Longest Warranties In Its Segment - CarGuide.PH",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: VinFast car warranty, keyword false match",
+      "days": [
+        "2026-12-09"
+      ],
+      "closed": "2026-12-09T01:44:10Z"
     }
   }
 }
