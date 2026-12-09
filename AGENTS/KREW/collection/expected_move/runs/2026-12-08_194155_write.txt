@@ -1,0 +1,10 @@
+KREW expected moves, run 2026-12-08T19:41:55-05:00; KRE.csv last bar 2026-12-08 close 65.63; ledger 0 rows
+  nothing to grade
+
+Bands from base 2026-12-08 close 65.63; targets: DAY 2026-12-09; listed expiries 2026-12-11, 2026-12-18, 2026-12-24, 2026-12-31, 2027-01-08 ...
+  DAY  STRADDLE -> 2026-12-09 (N=1): UNAVAILABLE  | strike 65.5 exp 2026-12-11: call 0.61/1.19 last 12-08 15:53; put 0.42/0.94 last 12-08 15:43
+  DAY  RV20     -> 2026-12-09 (N=1): ±0.96%  65.00 .. 66.26  [REALIZED]  | daily sd 0.960% over 20 log returns to 2026-12-08 x sqrt(1)
+  DAY  RV252    -> 2026-12-09 (N=1): ±1.27%  64.79 .. 66.47  [REALIZED]  | daily sd 1.275% over 252 log returns to 2026-12-08 x sqrt(1)
+
+appended 3 BAND rows (0 already present)
+  scorecard rebuilt: collection/expected_move/SCORECARD.md
