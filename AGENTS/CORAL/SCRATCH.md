@@ -43,8 +43,8 @@
   - ATTOM refresh;
   - Census V2026 state totals (scheduled Dec);
   - Governor's FY27-28 budget (not out 12/08).
-- **STATUS rotation:** at 72% of budget; rotate ~800 B more to reach < 70%.
-- **CALENDAR prune (owed, charter step 12):** boot.py now lists 15 OVERDUE / PAST-UNMARKED rows (Jul–Nov). Mark each ✅ with its outcome or record it as NOT READ, then prune into `archive/`.
+- **STATUS rotation:** at 73% of budget after the 12/08 election clause; rotate ~1,100 B more to reach < 70%.
+- ✅ **CALENDAR prune DONE 19:3x ET (Will "ok go ahead yes"):** 14 past rows → `archive/CALENDAR_RESOLVED_ROTATED_20261208.md` with outcomes (5 NOT READ, 9 resolved); sargassum monthly row rewritten; special-session row ✅. Boot now: 0 overdue. Found two 11/03 results never recorded fleet-wide → KB ML-CORAL-235 (Donalds governor; reserve-fund Amendment 1 FAILED ~59.3%, both press). Still open from it: the Senate half of the insurance-regime read; NOT READ rows (Gulf regionals, Forest Lakes, SE FL flood-watch outcome, contest deadline, sargassum Aug–Nov).
 - **COVERAGE:** last full pillar refresh 10/29 (40 days ago). Refresh it on the next whole-Florida session, or replace the live figures with pointers to STATUS.
 
 ## OPEN THREADS
