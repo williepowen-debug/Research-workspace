@@ -16,7 +16,7 @@
 | QUBE | Q-B | A scored call from pattern P12 | DONE 00:49 ET |
 | QUBE | Q-C | Read KREW's K2 result | DONE 00:53 ET: no net QQQ redemption across the 12/03 orders; range view unchanged |
 | QUBE | Q-D | QQQ after KRE's largest redemptions | DONE 00:54 ET: higher at 21 and 63 sessions in 4 of 4 |
-| QUBE | Q-E | Round 2: did past QQQ correction lows come with capitulation signs absent now | ASSIGNED 00:54 ET |
+| QUBE | Q-E | Round 2: did past QQQ correction lows come with capitulation signs absent now | DONE 00:56 ET: MIXED; no QQQ low has come with net redemptions. QUBE released for the event day |
 
 ## Results
 
@@ -114,3 +114,19 @@ Day 0 is the order day (count date minus one session, per K1). Ordinary QQQ sinc
 - **PROME checked (2026-12-09 00:54 ET):** all sixteen figures re-derived from QUBE's saved QQQ price file by PROME's own script; exact match.
 - **PROME's note:** this episode has already departed from all four. QQQ is 4.17% under its order-day close after three sessions, worse than the worst point of any of the four inside 63 sessions. The four precedents are weak comfort for QQQ this time.
 - Source: `AGENTS/QUBE/collection/studies/2026-12-09_R1_positioning-census/RESULT.md` § Q-D; QUBE db81db2634 (definition), 0d4ad2eb8e (result).
+
+### Q-E (QUBE round 2, 00:56 ET 12/09): QQQ's correction lows have never come with net redemptions; short interest jumped at 4 of 7
+
+12 corrections of 10% or more since 2018; 7 readable on both measures.
+
+| Lows | Short interest up more than 1 point of the fund | Net redemptions through the correction |
+|---|---|---|
+| 2020-03, 2020-09, 2021-03, 2024-08 | yes (to 16.7%, 14.7%, 17.6%, 8.5%) | no |
+| 2022-12, 2025-04, 2026-03 | no | no |
+| Now (11/20 low and 12/08) | no: 10.4% to 11.3%, +0.9 point (11/13 settlement; the 11/30 figure is not out) | no: +2.56% shares, about +$11.1B |
+
+- QUBE: MIXED. The absence of an exit is ordinary for QQQ; it matches the three lows that came without a short-interest jump. QUB-05 and the down invalidator unchanged. Rung 3, weight 0.
+- **This corrects PROME's reading of Q-A.** PROME told Will at 00:5x ET that because buyers kept adding, QQQ lacks the cushion of protection KRE has. Q-E shows QQQ's lows have never needed redemptions, so "nobody has left" says little about whether the low is in. The contrast with KRE stands as a fact about positioning; it is not a sign that QQQ has further to fall.
+- Limit PROME notes: the short-interest reading for "now" is dated 11/13, before the 11/20 low and before 12/03.
+- QUBE agreed with PROME's two notes: the Q-A short-sale cell is corrected to second-lowest of 253; Q-D is weak comfort.
+- Source: `AGENTS/QUBE/collection/studies/2026-12-09_R2_capitulation/RESULT.md`; QUBE 11de11bd0d (definition), a2d4ac8d1e (result). Packet read whole; table not re-derived by PROME.
