@@ -71,3 +71,25 @@ Verbatim text replaced in `STATUS.md` at 2026-12-09 11:16 ET (PROME wake, DOCKET
 ### November 29 update ( (crc32 18c597cf)
 
 **November 29 update (supersedes the lines below where they conflict):** credit unchanged (no new ICE cell; HY 377 [11/25] stands; the 11/27 cells post Monday morning). **The Fed's Standing Repo Facility lent $23.15B on Fri 11/27** (NY Fed: Treasury $22.75B, MBS $0.40B, rate 4.00, 3-day term to the 11/30 month-end; afternoon $0; ON RRP $0.35B): the first draw of that size since 2/17, on a date inside GATE-LIQ-079's month-end exclusion. With SOFR99 already 4.03 on 11/25, price alone predicts a draw; whether it is calendar plumbing or stress is decided Monday on the 11/27 SOFR (08:00 ET) and Monday's operations. **CoreWeave 5Y:** no trade executed 11/26 to 11/29 in the DTCC files through 11/29 (11/26 and 11/27 provisional until the 11/30 and 12/01 files); latest valid 1,371 dirty / 1,326 clean at 16:07 ET 11/24. The grader repair (KB-LIQ-168) is implemented and tested, not independently verified. Evidence: `PROME/inbox/2026-11-29_from-LIQUID_sunday-night.md`.
+
+## Second rotation, 2026-12-09 12:49 ET (LIQUID, Will's window, housekeeping; §3 owed-list pass from the 12/02 file sweep §4)
+
+### DONE 12/03 to 12/05 row (crc32 6cebc1da): DONE: the commit is the record (CLOSEOUT Chunk 1)
+
+| **DONE 12/03 to 12/05** | L1387 rated-CCC line restored (12/03); L1257 freeze test NO FREEZE (12/04); WQ-834 A letters encoded (12/05; PROME mirrors GATES.tsv). Rows rotated verbatim (crc32 77ad6ce0, aaa39057, db7f98c7). | PROME |
+
+### 10/26 source follow-up row (crc32 6e78fdb7): CLOSED CANNOT-RESOLVE: waits on TRACE bond identity, which CLAUDE.md § DOMAIN SCOPE says this box cannot reach (sweep 12/02 D10); reopen only if a reachable TRACE path or substitute appears
+
+| **10/26 source follow-up** | WALTER 10/25-016 JetBlue bond-identity check and -018 AI-CDS turnover incrementality: DEFERRED pending TRACE bond identity and a defined basket/gross-net method. JetBlue 10/29 detail rotated (crc32 b5b3d7db). No new standing study. | LIQUID existing credit lane; WALTER source recovery |
+
+### after-close research 10/19 row (crc32 888546e9): CLOSED PARTIAL-FINAL: the remaining cash bridges, current certificates and issuer-credit panel are not available in the selected statements (conditional/CLOSEOUT.md:9); attribution stays PARTIAL as recorded (sweep 12/02 D4)
+
+| **after-close research, 10/19** | PARTIAL; open items → `research/2026-10-19_equity-financing/conditional/RESULT.md`; row text rotated verbatim (crc32 d5503994). | LIQUID funding; HENRY selection complete; PROME coordination |
+
+### 9/29 deferred staleness-selftest row (crc32 3bb12ca8): DROPPED under Will's standing rule of 10/31 (root USER.md, WQ-576: a new checker needs a concrete recurring miss and his word); never built; Will can revive it by naming it
+
+| deferred (Will, in-session 9/29; no repo record) | STATUS staleness check in `boot.py --selftest` (restructure option B). | LIQUID |
+
+### Last Updated: (crc32 35ff3681), rotated 2026-12-09 12:56 ET
+
+**Last Updated:** 2026-12-09 11:16 ET (LIQUID, PROME wake D:L1527, session prome-e4; desktop, Claude Code / Opus 5.5). **12/08 credit cell graded (FRED first-published): HY 360 (−3), BB 214 (−3), CCC 1,359 (−5) on a day the S&P rose 0.48% and the chip index fell 0.65%: credit moved with the broad market, not the chips (one observation). 069 L1 NOT FIRED (BB 6 bp under 220); RED's decoupling test NOT MET (BB tighter on an S&P up day). Funding 12/08: SOFR 3.91, 99th 3.99 (+9 over IORB), standing repo $0.106B; 12/09 08:15 $0.008B. FOMC 14:00 ET not waited for: implementation-note read PENDING → Thu 12/10 (D:L1497). WQ-864 lines not tripped: STRC $89.79 [12/08 close] above $87.06; 4-week bill 4.10 [12/08], flat. → `research/2026-12-09_due-row/NOTE.md`.** Earlier 12/08 (15:39 ET): forward look 2 of 4, month-end record, LIQ-12 registered 40% → `research/2026-12-08_forward-look/NOTE.md`. Inbox 7 at start (3 top-level, 4 WALTER), 0 at end. Last real data refresh: 2026-12-09 (FRED first-published 12/08 cells 11:14 ET; NY Fed API SOFR, EFFR, TGCR 12/08 and repo operations to 12/09 08:15, 11:14 ET; Treasury daily bill rates 12/08, 11:15 ET; vendor closes 12/08 and intraday 12/09 11:14 ET). Prior header rotated verbatim (crc32 67a2ab9b).

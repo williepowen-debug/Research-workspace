@@ -1,0 +1,26 @@
+[
+ {
+  "name": "PDFTD-USTET",
+  "url": "https://markets.newyorkfed.org/api/pd/get/SBN2024/timeseries/PDFTD-USTET.json",
+  "status": 200,
+  "bytes": 9264,
+  "sha256": "b135edd533e17a9532982b22bf1a9b97067e50a313ed5ca2e5681396db44a0c4",
+  "retrieved_at": "2026-12-09T17:55:50.050995+00:00",
+  "last": [
+   "2026-11-25",
+   73545
+  ]
+ },
+ {
+  "name": "PDFTR-USTET",
+  "url": "https://markets.newyorkfed.org/api/pd/get/SBN2024/timeseries/PDFTR-USTET.json",
+  "status": 200,
+  "bytes": 9286,
+  "sha256": "0bc2771cfbab5b731fce0f9fead8dfe05cd701276bb552dc3ed34700bc55a699",
+  "retrieved_at": "2026-12-09T17:55:51.103226+00:00",
+  "last": [
+   "2026-11-25",
+   90203
+  ]
+ }
+]
