@@ -1,0 +1,20 @@
+# base_odds.py RESULT on the 2026-12-08 settled base (THESIS v1, rule v1)
+# Run: 2026-12-08 22:31 EST (date), command: .venv/bin/python -I AGENTS/QUBE/collection/odds/base_odds.py 16 633.93 608.45 672.16 --at 26 650 ; repo HEAD at run b08d21c731
+# Inputs: collection/prices/QQQ.csv 12/08 Close 649.73 and VXN.csv 12/08 Close 30.50, both appended by routine.py (run 20:36 ET 12/08). Late: the re-anchor at the 12/08 close was missed at the 20:4x closeout and run here (THESIS § 2 recompute rule)
+QQQ settled close 649.73 on 2026-12-08; 21-session realized volatility 42.2% (annualized)
+ANCHOR QQQ since 2004: windows 5754 (volatility-matched 409), horizon 16 sessions
+  touch 633.93 (-2.43%): unconditional 40.7% | volatility-matched 62.3%
+  touch 608.45 (-6.35%): unconditional 12.9% | volatility-matched 29.1%
+  touch 672.16 (+3.45%): unconditional 41.4% | volatility-matched 62.6%
+  close at session 26 >= 650.00 (+0.04%): unconditional 64.6% | volatility-matched 60.6% (windows 5744, matched 404)
+CHECK ^NDX since 1987 ex 1999-2003 (distances from QQQ's close; NDX's own 21-session vol 41.5%): windows 8788 (volatility-matched 599), horizon 16 sessions
+  touch 633.93 (-2.43%): unconditional 42.0% | volatility-matched 54.8%
+  touch 608.45 (-6.35%): unconditional 12.8% | volatility-matched 25.0%
+  touch 672.16 (+3.45%): unconditional 44.6% | volatility-matched 65.9%
+  close at session 26 >= 650.00 (+0.04%): unconditional 64.5% | volatility-matched 66.8% (windows 8778, matched 594)
+
+ANCHOR v1 = mean(unconditional, volatility-matched, model at ^VXN 30.50 on 2026-12-08); model = driftless lognormal, Broadie-Glasserman-Kou daily-close correction
+  touch 633.93: unconditional 40.7% | matched 62.3% | model 65.3% -> anchor 56.1% (rounded 55%)
+  touch 608.45: unconditional 12.9% | matched 29.1% | model 33.0% -> anchor 25.0% (rounded 25%)
+  touch 672.16: unconditional 41.4% | matched 62.6% | model 54.4% -> anchor 52.8% (rounded 55%)
+  close at session 26 >= 650.00: unconditional 64.6% | matched 60.6% | model 47.9% -> anchor 57.7% (rounded 60%)

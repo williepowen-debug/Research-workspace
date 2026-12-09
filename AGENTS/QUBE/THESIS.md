@@ -2,20 +2,20 @@
 
 **Scope:** QQQ as a traded instrument: direction, horizon, levels, odds. The AI-cycle, market-structure, volatility, rates and funding theses stay with their research desks; construction stays TERRY's. **Created 2026-12-07 13:2x ET on Will's word in QUBE's window, 13:15 ET, verbatim: *"I think QUBE should have predictions and track QQQ's price action.  Take a look at how KREW handles KRE?"*** It follows KREW's `THESIS.md` (v4, 2026-12-04) section by section. **This file owns the odds and the rules that move them; `INSTRUMENT_VIEW.md` and `STATUS.md` restate them and never set them.**
 
-## 1. Base case (v0, set 2026-12-08 09:16 ET on the settled 12/07 close by § 2's rule v1)
+## 1. Base case (v1, re-anchored 2026-12-08 22:3x ET on the settled 12/08 close by § 2's rule v1; v0 was 12/08 09:16 ET on the 12/07 close)
 
 **The call in words (from `INSTRUMENT_VIEW.md` 12/04, unchanged):** a range of about $640 to $700 to 2027-01-15, the lower half more likely while Nvidia's overdue 10-Q is open; QQQ trading as a chip fund (P4, SEEN). Will's view, that the rally cannot keep up, is the meaningful alternative.
 
-**Odds lines** (chosen before any anchor was computed: `collection/odds/LINES.md`, commit 734b53323c). Through Thu 2026-12-31 (17 sessions from the 12/07 close); "reaches" = at least one regular-session close at or beyond the level.
+**Odds lines** (chosen before any anchor was computed: `collection/odds/LINES.md`, commit 734b53323c). Through Thu 2026-12-31 (16 sessions from the 12/08 close); "reaches" = at least one regular-session close at or beyond the level.
 
-| Line | Odds (v0) | Anchor (rung 0) | Moved by | Basis |
+| Line | Odds (v1) | Anchor (rung 0) | Moved by | Basis |
 |---|---:|---:|---|---|
-| A: a close at or under $633.93 (the 11/25 higher low) | **65%** (QUB-02) | 67.1% (53.9 / 72.5 / 75.1) | — | `collection/odds/RESULT_2026-12-07.txt` |
-| B: a close at or under $608.45 (the 11/20 low close) | **30%** (QUB-03) | 32.2% (17.5 / 36.2 / 42.8) | — | same |
-| C: a close at or above $672.16 (the 12/03 close) | **45%** (QUB-04) | 46.1% (32.4 / 55.5 / 50.4) | — | same |
-| QUB-01: the 2027-01-15 close at or above $650.00 | **55%** (re-marked 12/08 from 65%, registered 12/02 by judgment) | 54.2% (59.6 / 58.4 / 44.5) | re-marked by § 2: moved 10 points | same |
+| A: a close at or under $633.93 (the 11/25 higher low) | **55%** (QUB-02; v0 65%) | 56.1% (40.7 / 62.3 / 65.3) | re-anchor at the 12/08 close: −10 | `collection/odds/RESULT_2026-12-08.txt` (v0: `RESULT_2026-12-07.txt`) |
+| B: a close at or under $608.45 (the 11/20 low close) | **25%** (QUB-03; v0 30%) | 25.0% (12.9 / 29.1 / 33.0) | re-anchor: −5 | same |
+| C: a close at or above $672.16 (the 12/03 close) | **55%** (QUB-04; v0 45%) | 52.8% (41.4 / 62.6 / 54.4) | re-anchor: +10 | same |
+| QUB-01: the 2027-01-15 close at or above $650.00 | **60%** (v0 55%; registered 12/02 at 65% by judgment) | 57.7% (64.6 / 60.6 / 47.9) | re-anchor: +5 | same |
 
-Anchor columns: the rule-v1 mean, then (unconditional / volatility-matched / model at ^VXN 32.44). Base: QQQ 644.16 [12/07 Yahoo daily bar, settled]; 21-session realized volatility 42.3%. QQQ was 646.64 pre-market at registration (vendor 5-minute bar 09:15 ET 12/08, disclosed, not used). ⚠️ The model and matched views sit 13 to 21 points over the unconditional on the touch lines; the blend is a chosen judgment, and § 7's grading says which view was right.
+Anchor columns: the rule-v1 mean, then (unconditional / volatility-matched / model at ^VXN 30.50). Base: QQQ 649.73 [12/08 Yahoo daily bar, settled]; 21-session realized volatility 42.2%; matched windows 409 (touch) and 404 (QUB-01). Why the lines moved: QQQ rose 0.86% toward line C and away from A and B, and ^VXN fell from 32.44 to 30.50. v0 base: 644.16 [12/07] at ^VXN 32.44; QQQ was 646.64 pre-market at v0 registration (vendor 5-minute bar 09:15 ET 12/08, disclosed, not used). ⚠️ The model and matched views sit 13 to 21 points over the unconditional on the touch lines; the blend is a chosen judgment, and § 7's grading says which view was right.
 
 **Dry run on the 12/04 base, for scale only (not the registration base; `collection/odds/DRY_2026-12-04-base_run-2026-12-07-1320.txt`):** QQQ since 2004, 18 sessions from $654.41: A 35.2% (volatility-matched 51.7%), B 11.8% (25.0%), C 55.5% (75.4%); QUB-01 68.7% (66.1%). ^NDX 1987+ ex 1999–2003 agrees within 3 points.
 
@@ -67,6 +67,7 @@ VULCAN (Nvidia 10-Q, KB-VULCAN-535, 12/04); HENRY's QQQ and NDX map (11/19); VIO
 | rule v1 | 2026-12-07 15:1x ET | — / — / — / 65% | anchor rule changed to the three-view average on Will's word (15:11 ET), before the 12/07 anchor; dry run of the rule on the 12/04 base: A 49.3%, B 22.7%, C 64.6%, QUB-01 61.8% (model column 60.9 / 31.3 / 62.8 / 50.7; the research report's model column, 59.6 / 30.0 / 64.0, differs by about 1.3 points and is superseded by the script) |
 | **v0** | 2026-12-08 09:16 ET | 65% / 30% / 45% / 55% | first set, on the settled 12/07 close (644.16) at ^VXN 32.44 by rule v1; no rung-1 or rung-2 test applies; QUB-02/03/04 registered, QUB-01 re-marked 65% → 55% (WQ-112 field form). Late by one night: the 12/07 ^VXN close was unposted until 12/08 |
 | v0 (text) | 2026-12-08 10:16 ET | 65% / 30% / 45% / 55% (unchanged) | wording only: § 2 disclosure and § 7 grading brought in line with rule v1 (CATO RC08-1, relayed by PROME; `AGENTS/CATO/runs/2026-12-05_prome-verification-brief/README.md` § 1) |
+| **v1** | 2026-12-08 22:3x ET | **55% / 25% / 55% / 60%** | re-anchored at the 12/08 settled close 649.73, ^VXN 30.50, 16 and 26 sessions (anchor 56.1 / 25.0 / 52.8 / 57.7); no new test. Every line moved 5 points or more (new version by the rule). **Late:** the re-anchor was due at the 12/08 close and was missed at the 20:4x closeout; found and run at 22:31 ET while writing the 12/09 pre-event read. QUB-01..04 re-marked (WQ-112 field form) |
 
 ## 7. Grading (how this file learns)
 
