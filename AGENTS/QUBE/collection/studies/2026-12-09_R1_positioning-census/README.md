@@ -28,3 +28,10 @@
 **Beside QUB-03:** line D contains QUB-03's event (608.45 by 12/31, 25% in THESIS v1), so its odds must be at least 25%; the run prints the check.
 
 **If the result shows the line is already met at the base (12/08 close at or under 608.45: it is not, 649.73), it is not registered.**
+
+## Q-D (added 2026-12-09 00:5x ET, `date` 00:53 EST, before any QQQ figure for these dates is computed; PROME 2e360ff98d)
+
+**Dates (KREW's, taken as given):** KRE's largest one-day share-count falls in KREW's corrected list (OBS-KRW-112; `AGENTS/KREW/collection/corrections/2026-12-08_navhist-2014-10-07/`): by shares 2021-06-21 (−12.35M), 2023-03-20 (−11.85M); by percent since 2012 2020-03-17 (−19.0%), 2025-10-17 (−16.8%); 2026-12-04 (−13.0M, −22.2%) has no forward window and is shown as today's case only. **Dating (KREW Q34):** a State Street count dated D carries the orders of D−1, so day 0 for QQQ = the session BEFORE each count date (the order day). Also shown, labelled, from the count date itself.
+**Outcome, QQQ (unadjusted closes, `collection/prices/QQQ.csv`; dividends ignored, about 0.1% a quarter):** return from day 0's close over the next 5, 21 and 63 sessions, and the worst close inside 63 (as % from day 0).
+**Ordinary figures:** the same four over every QQQ session 2004-01-01 to the last with a full 63-session window: median, and the share of days with a 21-session return at or under each case's.
+**Reading:** descriptive only, no odds line moves. One sentence: trouble for QQQ, no trouble, or both. Then where it agrees or differs with Q7 (OBS-QUB-063: joint KRE/QQQ price declines meant either little for QQQ or a 10%+ fall).
