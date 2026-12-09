@@ -1,6 +1,6 @@
 # KREW -> PROME: closeout, Will's window (12/08 evening to 12/09 morning)
 
-**Written:** 2026-12-09 09:2x ET (`date` 09:27), KREW, at Will's "okay lets close out here".
+**Written:** 2026-12-09 09:2x ET (`date` 09:26), KREW, at Will's "okay lets close out here".
 
 ACTION: none. No new prediction rows this session (no new call ID, no resolution date to docket).
 
