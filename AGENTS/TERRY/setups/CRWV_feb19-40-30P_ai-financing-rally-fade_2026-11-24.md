@@ -257,6 +257,12 @@ Own a capped bet that the financing squeeze on AI-infrastructure borrowers gets 
 - **WQ-831 C:** no pricing source; not re-checked (leg (a) alone rules out an entry).
 - **State: APPROVED NOT-FIRED**, unchanged. No order, $0. Triggering close left: **12/10 only**; lapse at the 12/11 close; CAL-0010 (0.40) graded 12/11.
 
+## 8s. 12/09 after the close: Nvidia's 10-Q and CoreWeave's 8-K read; no term met or changed (TERRY 2026-12-09 17:2x EST from `date`; PROME prome-e4 second launch, WALTER SIG-W-20261209-008; no term changed)
+- **CoreWeave 8-K, accepted 16:05:42 ET 12/09 (acc 0001769628-26-000490, Items 8.01 and 9.01; read at EDGAR by TERRY 17:20 ET with the SEC contact string):** the $3.0B equity offering **closed 12/09** (net about $2,960.4M, warrant agreements dated 12/09). It says **nothing about the DDTL 4.5 loan**: no Item 1.01 or 2.03, no spread, no issue price. **WQ-831 C (§8m): still no source that the loan priced, was allocated or was filed; no entry.**
+- **Nvidia 10-Q (acc 0001045810-26-000101, 16:41:29 ET; VULCAN's grade):** a new risk sentence that neoclouds "have experienced ... delays or changes in planned capital raising"; neocloud cloud commitments $32B; no restatement. This is evidence in the thesis's direction, but no term reads it: leg (b), the CDS, stays the only thesis leg (construction rule #15). §6's gap-risk line ("clean ⇒ AI rally; NT 10-Q or Item 4.02 ⇒ gap down") describes risk, not a term.
+- **What the last triggering close (Thu 12/10) needs before a Fri 12/11 order, all of it:** (a) a green CRWV close at or above $48.00 (+2.26% from $46.94 [12/09 close, vendor, `fetch.py` 17:19 ET]); (b) a LIQUID CoreWeave 5Y read at or above 1,200 bp clean dated no more than 2 sessions before the order session, i.e. 12/09 or later (the latest graded read is 1,211 [12/04], too old; LIQUID reads the 12/07 file Thursday); (c) a loan pricing source (none); (d) the earnings date read from IR or an 8-K (still unread); (e) a broker debit at or under $3.25. The 08:30 ET CPI on 12/10 is named in no term.
+- **State: APPROVED NOT-FIRED**, unchanged. No order, $0. Lapse at the 12/11 close; CAL-0010 (0.40) graded 12/11. TERRY's odds of an order stay about 0.01 (unscored).
+
 ## 9. Decision
 - [x] APPROVE NOT-FIRED: ×1, limit ≤ $3.25, max loss $326.30, on T1 and a green CRWV session by 12/11, **with Will's X1 choice on this card** — **Will 2026-11-25 13:15 ET, WQ-745 A; X1 passed for this card only by Will**
 - [ ] REJECT
