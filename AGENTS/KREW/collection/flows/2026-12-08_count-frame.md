@@ -26,3 +26,18 @@ The +3% band is set from the 11/20 episode: its first refill count was +11.9%; a
 - **Who redeemed and why:** a single holder, a hedge unwind, or dealer and share-lending activity look the same in a share count.
 - **The 12:26 ET 12/08 print (19.95M shares, about $1.3B, OBS-KRW-106; one vendor, its own totals inconsistent):** a trade on the exchange is not itself a creation or redemption. Test, fixed now: a 12/08 count change of 15M shares or more either way is consistent with the print being tied to a creation or redemption that day; a change under 5M means it did not move the share count that day (an ordinary secondary trade, a print that settles into a later count, or a vendor error), and it stays unverified; 5M to 15M is UNDECIDED. Even a match would not show the print's purpose.
 - **Bank credit:** not shown by any outcome (REGINALD's domain).
+
+## Addendum, 2026-12-08 22:5x ET, still BEFORE the count (PROME's review, `inbox/processed/2026-12-08_from-PROME_count-frame-short-covering-reading.md`; accepted)
+
+**A second reading of a low count, carried beside the first in every class that names an exit.** Shares short were 72.58M at FINRA's 11/13 count (OBS-KRW-082) against 45.65M shares outstanding on 12/07: if the short position were unchanged, about 159%, level with the 10/15 record. When a fund is shorted beyond its share count, many of its shares exist because dealers created them to lend. If shorts covered after the 12/03 break and returned the borrowed shares, a dealer no longer needing that lending inventory can redeem it: the share count falls with no holder leaving.
+
+| Reading | What it is | What would show it |
+|---|---|---|
+| **A. Holders leaving** (the frame's first reading, P-01's bearish form) | money exiting the fund | FINRA shares short flat or higher at the first settlement after 12/04 (published about 12/23–24): the short ratio then sits near its record on a smaller fund |
+| **B. Lending inventory unwound** (short covering) | hedges taken off; shares returned and redeemed | FINRA shares short down by roughly the redemption's size (about 13M) at that settlement |
+
+The mechanism in B is reasoning from how ETF shares are lent and redeemed (PROME's, checked by KREW against the mechanics: covering buys shares in the market and returns them to the lender; it is the lender's or dealer's later redemption that shrinks the count). It is not a sourced fact about 12/04. The ~12/09 FINRA count (11/28 settlement) is the before-break baseline only; it cannot separate A from B.
+
+**What changes in the NO REFILL class:** THESIS § 3's invalidator ("shares falling with price and KBWB without refilling") is met **by its letter**. What it means is reported as **A or B, not yet separable**, never as "an exit" alone. TERRY gets both readings, labelled, until FINRA's late-December count speaks. Odds: unchanged by this addendum (rung 3, weight 0).
+
+**Candidate question (not committed, not run; PROME's suggestion to Will):** over the 214 FINRA readings since 2017, how closely does the change in shares outstanding track the change in shares short over the same window? If closely, the daily share count is mostly a read on the short position, and "exit" is the wrong word for a fall.
