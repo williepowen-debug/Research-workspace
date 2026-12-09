@@ -38,7 +38,7 @@
 | oilandgasmiddleeast.com | 403 with a script gate | 12/08 | FALCON | same |
 | news.ambest.com | CAPTCHA page | 12/08 | SHADE | same |
 | insurancenewsnet.com | 403 to the browser-style name | 12/08 | SHADE | same |
-| investing.com | 403 to the browser-style name (HOMER, 12:00 ET 12/08). ⚠️ Contacted again by GIBBS at 11:15 ET 12/09 (403), which had not been told. One MOVE page answered on 12/04 before the stop. | 12/08 | HOMER | same; PROME/inbox/processed/2026-12-09_from-GIBBS_due-row-12-09.md |
+| investing.com | 403 to the browser-style name (HOMER, 12:00 ET 12/08). ⚠️ Contacted again by GIBBS at 11:15 ET 12/09 (403), which had not been told. One MOVE page answered on 12/04 before the stop. ⚠️ Contacted twice more by VIOLET's MOVE script at 12:38 and 12:41 ET 12/09 (normal data, no challenge; the script had been re-enabled 12/05 with its own stop guard, which did not know of HOMER's stop); VIOLET wrote a permanent stop file (`AGENTS/VIOLET/workbook/MOVE_SOURCE_STOP.txt`, VIOLET 2ed5179ee1) and MOVE is Yahoo only, UNCORROBORATED. The stop is for the whole site, whatever one page returns. | 12/08 | HOMER | same; PROME/inbox/processed/2026-12-09_from-GIBBS_due-row-12-09.md |
 | thehawk.in | 403 to the browser-style name | 12/08 | FALCON | D:L1465 note cell, 12/08 |
 | thehill.com | CAPTCHA block page (403) | 12/08 | HAWK | same |
 | dos.fl.gov · results.elections.myflorida.com · files.floridados.gov · flaccb.org | bot-challenge page each; a Florida state-artifact read needs Will's browser | 12/08 | MARCO | same |
