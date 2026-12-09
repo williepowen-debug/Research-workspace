@@ -1,5 +1,8 @@
 # RP-LIQUID-CHINA_BELGIUM: China/Belgium UST Exposure Vector
 
+> ## ⛔ FALSIFIED — archival, not current (banner added 2026-12-09)
+> The "stealth exit" inference below (China selling routed through Belgium/Euroclear) was **falsified by ZHAO on 8/21/2026, Will-ruled**: rho(China net sales, Belgium net sales) ≈ +0.05 on every window (n=41); Belgium bought in only 15 of the 27 months China sold. Do not cite the "CRITICAL" status, the exposure estimates or the combined thresholds below. Current rule: `workbook/TIC_FRAMEWORK.md` §2 (Belgium >$500B is a bare level alert only; crossed at $507.9B in the September TIC, released 11/18/2026).
+
 **Research Prompt:** China/Belgium UST Exposure as Second FOI Shock Vector  
 **Analyst:** LIQUID  
 **Date:** 2026-02-12  

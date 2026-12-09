@@ -24,7 +24,7 @@ LIQUID monitors its own active channels (repo plumbing, credit spreads). Other c
 | Repo plumbing | SOFR, SOFR-IORB, SRF usage, RRP, reserves (WRESBAL), Fed BS (WALCL/TREAST), CP-TBill | Currently dormant after April resolved-mechanical |
 | Credit spreads | HY OAS, IG OAS, CCC OAS, CDX-cash basis | Bilateral framework: 320 confirm / 260 kill |
 | Public-BDC mark catch-down | BIZD level, BDC NAV deltas (FSK -9.9% Q1) | The Stage 3→4 transmission proxy |
-| PC public-equity sentiment | APO, ARES (level, day-count >$130 / >$120) | APO co-trigger per HEARTBEAT line 80; **day-counts on daily UNADJUSTED closes only** (adjusted series mutate at ex-dates) |
+| PC public-equity sentiment | APO, ARES (level, day-count >$130 / >$120) | APO co-trigger (its June home, HEARTBEAT line 80, no longer exists; STRATEGY.md § When to Escalate); **day-counts on daily UNADJUSTED closes only** (adjusted series mutate at ex-dates) |
 | Basis-trade exposure | $1.85T leverage estimate, tenor concentration | Structural tracking, not real-time |
 
 **LIQUID does NOT actively own** (received from interfaces): individual bank fundamentals (REGINALD), BDC fundamentals (BROCK), Japan macro / BOJ (SAM), equity market structure / gamma (HENRY), oil and geopolitical (HAWK / BRENT), yield curve dynamics (BOND, when active).

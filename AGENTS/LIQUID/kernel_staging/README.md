@@ -1,5 +1,7 @@
 # LIQUID — Gate C Increment 2 STAGED SUBMISSIONS (NOT live commands)
 
+> **⚠️ SUPERSEDED STATE (banner added 2026-12-09; body below kept as the 8/27 planning record).** The "NOT submitted" line below was true when written and is no longer the state. The pair staged here (`CMD-01a044fc-…`) was submitted 8/27 (f1362f6969) and failed the Kernel's verifier. A corrected pair, `CMD-01a04562-3bfe-7741-…` (RegisterQuestion) and `CMD-01a04562-3bfe-752f-…` (SubmitForecast), was submitted the same day (c3b89dc9db) and recorded as Kernel events `QuestionRegistered` and `ForecastSubmitted` at 2026-09-02T14:03:02Z (`KERNEL/shadow/events/2026/09/EVT-01a04562-*.json`). All four command files at `outbox/kernel/submissions/` are immutable (carve-out ④). LIQ-04 is still pending (Kernel closes_at 2027-02-15); this directory stays in place until it resolves.
+
 ⛔ **These are NOT submitted and are NOT live commands.** A LIQUID command exists only at
 `AGENTS/LIQUID/outbox/kernel/submissions/` under carve-out ④, and that path is **inactive
 until Will's window ruling**. This directory is a planning staging area so the activation

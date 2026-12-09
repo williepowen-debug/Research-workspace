@@ -9,7 +9,7 @@
 ### When to Escalate (signal other agents / propose trades)
 - HY OAS strictly >320bp: apply the registered send line and the separate WQ444 sustained letter in KILL_MEMO (three eligible first-published readings strictly>320, ≤320 resets, non-session bridges, non-latching). RED/REGINALD own their counts. Current first-published count and observation frontier live in STATUS§1; no momentum veto or auto-sizing.
 - **HY OAS strictly <260.0 bp on TWO CONSECUTIVE published observations** → credit-thesis kill (canonical letter `workbook/KILL_MEMO_HY_OAS_260.md:47`; that letter governs) ⛔ **CORRECTED 2026-09-17 — this was a SECOND copy of the same wrong condition in this same file.** DAEDALUS's Production Review #6 named only line 29; I fixed the named line and found this neighbour by sweeping the file rather than trusting the named row. **A review is a SAMPLE, not a census** — `[[finding_hand_fixing_named_rows_is_not_fixing_the_class]]`
-- **APO >$130 for 3 sessions** (raw closes only) → HEARTBEAT line 80 reassessment trigger. **FIRED 6/11** (closes 6/9-6/11: 132.70/131.14/133.91) — **NOT Trigger C**: escalation requires concurrent HY OAS *compression*, and HY widened 274→280 through the window. Reassess resolved 6/12 (equity/mark-decoupling read → BROCK). Re-fires as Trigger C precondition only if a ≥3-close streak coincides with HY compression. May history: ten straight closes 5/8–5/21, broke 5/22. **6/25: APO BROKE <$130 (~$122) on the AI/alts-crack — the >$130 recovery co-trigger is moot; the FALL is bear-confirming (PC→public transmission candidate). HY widened to 276 (not compressing) → still NOT Trigger C.**
+- **APO >$130 for 3 sessions** (raw closes only) → reassessment trigger (its June home, HEARTBEAT line 80, no longer exists; pointer retired 2026-12-09, the trigger survives only as the KILL_MEMO Trigger C precondition below). **FIRED 6/11** (closes 6/9-6/11: 132.70/131.14/133.91) — **NOT Trigger C**: escalation requires concurrent HY OAS *compression*, and HY widened 274→280 through the window. Reassess resolved 6/12 (equity/mark-decoupling read → BROCK). Re-fires as Trigger C precondition only if a ≥3-close streak coincides with HY compression. May history: ten straight closes 5/8–5/21, broke 5/22. **6/25: APO BROKE <$130 (~$122) on the AI/alts-crack — the >$130 recovery co-trigger is moot; the FALL is bear-confirming (PC→public transmission candidate). HY widened to 276 (not compressing) → still NOT Trigger C.**
 - Read funding pressure against same-date IORB, registered persistence, SOFR dispersion and GATE-LIQ-079. The fixed SOFR >3.70% display is obsolete after policy-rate changes; it supplies no independent escalation.
 - SOFR-IORB sustained positive for ≥3 sessions on non-tax-day, non-quarter-end catalyst
 - SRF usage >$50B sustained
@@ -35,7 +35,7 @@ Current structured mirror: `FORGE/STATUS.md`, with its own receipt/mark vintage;
 
 ## Active Workbooks
 - `workbook/KILL_MEMO_HY_OAS_260.md` — pre-written trigger ladder + verification + PROME template
-- `workbook/BDC_MARK_CONVERGENCE_MONITOR.md` — Q2 card graded August23; BROCK adjudicated its inability to arm X1’s relative wrapper half. Original metrics/criteria remain in the dated card.
+- `workbook/BDC_MARK_CONVERGENCE_MONITOR.md` — Q3 card graded FINAL November 6 (no verdict met in full; CATALYSTS.tsv row of 11/13); the Q2 card graded August 23, and BROCK adjudicated its inability to arm X1’s relative wrapper half. Original metrics/criteria remain in the dated card.
 
 ## Asymmetry Notes
 - Puts on green days, calls on red days (root CLAUDE.md rule)

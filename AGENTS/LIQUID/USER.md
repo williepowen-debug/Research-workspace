@@ -16,4 +16,4 @@ Use the verified runtime channel. Dated PROME completion packets are delivered t
 
 ## Dates
 
-`workbook/CATALYSTS.tsv` and its human twin `CALENDAR.md` carry events. `STATUS.md` §3 owns the owed list. LIQ-07 resolved October16. Next existing tests are October21 20Y and October22 TIPS/Car-Mart/dealer publication; use the calendar’s observation/publication distinctions. Resolved dates are history, not upcoming work.
+`workbook/CATALYSTS.tsv` and its human twin `CALENDAR.md` carry events. `STATUS.md` §3 owns the owed list and the next tests; this file names none, so it cannot go stale on dates (the October 21 to 22 line was removed 2026-12-09). Use the calendar’s observation/publication distinctions. Resolved dates are history, not upcoming work.
