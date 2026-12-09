@@ -173,3 +173,54 @@ QUB-01 resolves 2027-01-15. Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027
 - **DELIVERY:** none owed this boot (no view change; TERRY nothing new). PROME packet at closeout.
 - **OPEN:** Mon 12/07: first 23x5 bar check, OCC 12/04 OI before the open, first live stack reading; QQQ.csv volume refresh; Nvidia 10-Q by 12/09, FOMC 12/09, CPI 12/10; 4A grades 12/11 and 12/22; QUB-01 resolves 2027-01-15.
 
+
+
+## Superseded 2026-12-08 20:4x EST at the 12/08 closeout (verbatim)
+
+### header
+
+**Last Updated: 2026-12-08 09:1x EST (Tuesday boot, Will's window: odds set before the open).** Prior: 2026-12-07 19:3x EST (Monday, live all day in Will's window; closeout before the switch to the laptop). Settled close 644.16 (−1.57%). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.**
+
+### judgment
+
+**12/07: QQQ closed 644.16 (−1.57%) [Yahoo daily bar, regular session, checked 16:15 ET], −4.2% in two sessions, −15.2% under the 10/06 high close, 0.6% over the 640 floor of QUBE's range.** The drop was narrow: at midday chips gave −1.30 points and Tesla (−10%) −0.40 of QQQ's −1.83%, the other 82 names about flat (OBS-QUB-086; corrects 085). NVDA −5.72% [vendor, HENRY STATUS 17:27 ET]. The last 40 minutes lifted QQQ from about 642.3 to close on the day's VWAP.
+
+- **What QUBE expects (to 2027-01-15):** still a range, roughly 640 to 700, the lower half likelier until Nvidia files (by 12/09). QUB-01 (a 1/15 close at or above 650) 65%, pending the rule-v1 recompute. `INSTRUMENT_VIEW.md` revised 18:4x ET; TERRY told (packet 19:2x ET).
+- **Why:** history from this depth leans up (^NDX 15–20% under the high: 21 sessions later higher 66%, median +2.8%, n 413 overlapping); the selling is chips plus one name; the stack does not fire.
+- **The meaningful alternative (Will's, 16:47 ET):** the trend continues lower; he expects a bounce first because the tape has reversed so often, and plans to add puts into it (construction TERRY's; relayed verbatim).
+- **What would change QUBE's mind:** up, closes over the 200-day (685.40) with chips leading and the 10-year under 5%; down, a close under 640 as rates or credit break, and under 608.45 the range view is wrong.
+- **Not known:** Nvidia's 10-Q (VULCAN's); why Tesla fell (owner to be named by PROME); whether options are cheap (VIOLET's). One vendor.
+
+
+### expected moves
+
+**Expected moves (Will 10:35/10:36 ET, option A):** first bands written 16:31 ET for the 12/08 close from 644.16: straddle ±1.79% (632.62–655.70), RV20 ±2.70%, RV252 ±1.50%; VXN UNAVAILABLE (bar unposted). Reading rule v2 (exact binomial, detection power, interval score) committed before the first band. Research report: `collection/literature/reports/QQQ expected moves and tracking.md`.
+
+### chart
+
+**12/07 grade (routine.py's eval_mark on the settled bar; the full routine stopped at as-of 12/04 because the 12/07 ^VXN bar was unposted; states `collection/routine/2026-12-07_marks_only/states.txt`):** CM-QUB-011, the 20-day average (659.17), TESTED-BROKE (CM-QUB-015). Gap CM-QUB-010 (651.34–653.39) is now overhead, NOT FILLED by the test as written: price jumped it across the session break (note CM-QUB-016). New gap CM-QUB-017 (648.66–652.06) drawn from the 12/07 open. All others NOT MET or NOT FILLED. **In words:** QQQ sits just over 640, under every average, with unfilled price at 648.66–653.39 directly above; the 11/25 higher low (633.93) and the 11/20 low (608.45) are below. The 12/07 RELATIONSHIPS readings and charts wait on ^VXN.
+
+### positioning
+
+**Run 6, 12/07 16:16 ET on the 644.16 close (`collection/positioning/2026-12-07_close/`), new OI vintage (12/04 likely):** NEGATIVE at both horizons (dealers amplify), flip band 663–664, spot 19–20 under; call wall 680, put wall 650 clean, spot under it. Run 5 (12/07 10:00 ET intraday): flip 665–666. Run 4 (12/04 close): flip 667–668. ⚠️ Vendor-chain proxy (Cboe blocked since 11/20): flip and sign only. Runs 1–4 text in `archive/STATUS_history.md`.
+
+### next trigger
+
+**Next session (written 2026-12-07 19:3x EST, before the switch to the laptop):**
+- DONE 12/08 09:16 ET: THESIS v0 odds, QUB-02..04 registered, QUB-01 re-marked; TERRY and PROME packets (2fde4afce4) and doorbells.
+- **12/08 after the close:** routine.py (it will catch up 12/07 when ^VXN posts), options_daily.py, positioning, stack, `expected_move.py --grade` (first grades: EM-QUB-0001, 0003, 0004) then `--write`. WEEK bands after Friday 12/11's close.
+- **Nvidia 10-Q by Wed 12/09 (FOMC day); CPI Thu 12/10; Nasdaq-100 reconstitution Fri 12/11 (4A grades 12/11 and 12/22).** Re-read the view after the 10-Q.
+- Still open: Tesla's 12/07 cause LIKELY the ended SpaceX merger talks (8-Ks pre-open, OBS-QUB-088; owner of Tesla PROME's to name); Q2 blocked; the bar-read differences between QUBE's and PROME's request forms (unstable between reads, cause not established; `PROME/reports/2026-12-07_overnight-bars/`).
+- Offers to Will unanswered: a plain-English base-case page; the research report as a browser page; testing the Zarattini VWAP paper on QQQ with costs (new test, his word needed); registering his bounce view as his own scored call.
+- **Whiteboard for Will:** https://claude.ai/artifact/XJbBfxUmFe6UA46T9vET9n (ladder redesigned 12/07; not yet moved to the 12/07 close).
+
+
+### bottom line
+
+## BOTTOM LINE — 2026-12-07 19:3x EST (live session, Will's window)
+
+- **WORK:** intraday reads of six Will captures (all to TERRY the same session), day_read.py (who moved QQQ), whiteboard ladder fix; THESIS.md built on KREW's pattern (lines, anchor rule v1 on Will's word, base_odds.py checked by simulation); deep research on expected moves and tracking (report + 4 notes; LIT-33/34 VWAP papers, reported-only); expected-move system live (first bands 12/08; reading rule v2); after-close: bar check NOT FOLDED, options snapshot, positioning run 6, stack (no fire), marking outcomes CM-QUB-015..017, INSTRUMENT_VIEW revised; OBS-QUB-085..087.
+- **CHECKS:** QQQ 644.16 [12/07 settled, Yahoo daily bar, regular session confirmed 16:15 ET]. routine.py selftest PASS 9. Boot checks were run at this session's boot (earlier context). ⚠️ SKIPPED: the 12/07 RELATIONSHIPS readings and charts (routine waits on ^VXN); THESIS v0 odds and QUB-02..04 (rule v1 needs the 12/07 ^VXN close).
+- **DELIVERY:** PROME after-close memo (D:L1435, committed, rung); PROME levels page rebuilt on QUBE's rows (PROME c86cbe4648); TERRY: view revised + Will's plan verbatim + six captures; closeout packet to PROME.
+- **OPEN:** odds and QUB-02..04 before the 12/08 open; first band grades 12/08; Nvidia 10-Q by 12/09; FOMC 12/09; CPI 12/10; reconstitution 12/11; QUB-01 2027-01-15.
+

@@ -1,6 +1,6 @@
 # QQQ — instrument view for TERRY
 
-**State: REVISED 2026-12-08 09:16 ET (odds restated from THESIS v0; the call in words unchanged from 12/07 18:4x ET)** (prior views verbatim in `archive/INSTRUMENT_VIEW_history.md`). Yahoo daily bars, unadjusted, regular session, unless named. Odds are set in `THESIS.md`, restated here.
+**State: LEVELS REFRESHED 2026-12-08 20:4x ET to the 12/08 close (call, odds and invalidation unchanged since 09:16 ET)** (prior views verbatim in `archive/INSTRUMENT_VIEW_history.md`). Yahoo daily bars, unadjusted, regular session, unless named. Odds are set in `THESIS.md`, restated here.
 
 **Page line (UNSCORED, dated 2026-12-08 16:31 ET):** Still a range of about 640 to 700 to 1/15, near its floor: QQQ closed 649.73 (+0.86%), filling Monday's gap but stalling under the 651 to 653 gap and its 20-day average (657.69). Trend still lower highs; Fed decision Wed 2 p.m. Wrong: a close under 640 as rates or credit break.
 
@@ -12,12 +12,12 @@
 
 | Level | What | Kind |
 |---|---|---|
-| 696.29 | 50-day average, 12/07 | tracked |
-| 685.40 | 200-day average, 12/07 | tracked |
-| 663–664 | QUBE positioning flip band, 12/07 close run 6 (vendor proxy) | tracked |
-| 659.17 | 20-day average, 12/07; broken 12/07 (CM-QUB-015) | tracked |
-| 648.66–653.39 | unfilled gaps above: CM-QUB-017 (648.66–652.06, new) and CM-QUB-010 | frozen |
-| 644.16 | 12/07 close (low 641.28) | frozen |
+| 694.55 | 50-day average, 12/08 | tracked |
+| 685.65 | 200-day average, 12/08 | tracked |
+| ~660 | QUBE positioning flip, 12/08 close run (vendor proxy) | tracked |
+| 657.69 | 20-day average, 12/08; under it since 12/07 | tracked |
+| 651.34–653.39 | unfilled gap CM-QUB-010 (12/08 high 652.18); CM-QUB-017 FILLED 12/08 | frozen |
+| 649.73 | 12/08 close (low 643.97) | frozen |
 | 640 | floor of QUBE's range | frozen |
 | 633.93 | 11/25 higher-low close (line A) | frozen |
 | 608.45 | selloff low close, 2026-11-20 (line B) | frozen |
@@ -26,7 +26,7 @@
 
 **Unknown.** Nvidia's 10-Q (VULCAN's). Why Tesla fell 10% on 12/07 (non-AI single-name shock in a top holding: PROME names the owner; raised in QUBE's 12/07 closeout packet). Whether options are cheap (VIOLET's). One vendor; base rates overlap.
 
-**Evidence, QUBE's own:** positioning run 6, 12/07 16:16 ET: NEGATIVE gamma at both horizons, spot 19–20 under the flip, call wall 680, put wall 650 clean (`collection/positioning/2026-12-07_close/`; ⚠️ free-chain proxy, flip and sign only). Stack 12/07: 2 of 4 DOWN, 1 UP (credit, mechanical), no fire (REL-QUB-049). First expected-move band, 12/08 straddle ±1.79% (632.62–655.70), the market's price.
+**Evidence, QUBE's own:** positioning 12/08 16:32 ET: NEGATIVE gamma at both horizons, flip ~660, call wall 680, put wall 650 (`collection/positioning/2026-12-08_close/`; ⚠️ free-chain proxy, flip and sign only). Stack 12/08: 2 of 4 DOWN, 0 UP, no fire. Equal weight beat cap weight +4.95% over 63 sessions (^NDXE/^NDX, OBS-QUB-101). 12/09 straddle band ±1.92% (637.24–662.22), the market's price.
 
 **Research reads used, each the owner's:**
 - **VULCAN** 12/07 10:10 ET (KB-542): CBS/FBI report on Nvidia graded, no move; KB-VULCAN-535 (12/04, NT 10-Q, adverse) stands.
