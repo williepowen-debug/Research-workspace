@@ -1141,3 +1141,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-09	SHADE	SIG-W-20261209-012	NONE	IN-FLIGHT	NO	NOT DOORBELLED: SHADE running under PROME (WQ-875 B, PROME message 17:24 ET)	NA	NA		
 2026-12-09	BRENT	SIG-W-20261209-012	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: title-only watch hit; BRENT routines run on schedule	NA	NA		
 2026-12-09	FLG	SIG-W-20261209-012	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: title-only watch hit, no deadline	NA	NA		
+2026-12-09	HAWK	SIG-W-20261209-013	NONE	IN-FLIGHT	NO	NOT DOORBELLED: hawk-e4 running under PROME; PROME relays 011	NA	NA		

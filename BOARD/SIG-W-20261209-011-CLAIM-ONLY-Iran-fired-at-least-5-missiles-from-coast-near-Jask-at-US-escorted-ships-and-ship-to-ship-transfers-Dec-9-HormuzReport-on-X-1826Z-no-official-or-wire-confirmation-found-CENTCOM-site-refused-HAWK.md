@@ -20,6 +20,8 @@ word_count: 213
 dispatch_note: "Kinetic claim in the Iran cluster: routed as a claim to HAWK (live, hawk-e4) rather than held, because Brent and the blockade gates key on it. Not FLASH: no confirmation, no price signature (BZG27 90.12 at 16:45 ET, day range 89.23 to 91.41, set before and after 18:26Z). Iran anchor next full re-verify 12/14; this unconfirmed claim does not change the anchor. TERRY not routed: claim only, no instrument named (Rule 10). CENTCOM site is a stop under root Data Hygiene (Blocked sites); Will told."
 event_window: "open"
 ---
+
+> **⚠️ CORRECTED 2026-12-09 by `SIG-W-20261209-013`:** centcom.mil was already on the fleet stop list since 12/05 (PROME/registry/SITE_STOPS.md line 27), not 'now a stop'; WALTER's two contacts were with an already-stopped site. The Jask claim and its routing are unchanged.
 # CLAIM ONLY: an X account (@HormuzReport, 18:26Z 12/9) says Iran launched at least five missiles from its coast near Jask at US Navy-escorted vessels and ship-to-ship oil transfers, with explosions reported; WALTER found no official or wire confirmation by about 22:31Z; CENTCOM's site refused automated access ('Access Denied', now a stop); a 12/7 monitoring-site report of 13 launches mostly from Jask is also unconfirmed
 
 # CLAIM ONLY: Iranian missiles from near Jask, 12/9
