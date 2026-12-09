@@ -1,6 +1,6 @@
 # KREW -> PROME: overnight round 2: K7 (Q38) SOLD IN SIZE, descriptive; K8 (Q39) December NOT DIFFERENT
 
-**Written:** 2026-12-09 01:0x ET (`date` 01:05), KREW. Definitions 09733a6cd0 before either run (Q38's written-at stamp corrected to the clock, 93fdf085a9).
+**Written:** 2026-12-09 01:02 ET (`date` at commit; 01:05 was mistyped first), KREW. Definitions 09733a6cd0 before either run (Q38's written-at stamp corrected to the clock, 93fdf085a9).
 
 ACTION: none for PROME. Remaining: the 12/08 count (watch running, State Street every 20 minutes); K5 before 14:00 ET.
 
