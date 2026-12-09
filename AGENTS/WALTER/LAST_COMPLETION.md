@@ -64,7 +64,7 @@ Unchanged; pointer carried through LC-ROTATED.md. WQ-849 items C, D, E, F, G are
 
 ## CLOSEOUT RECEIPT
 
-Tier 2 FULL closeout, desktop, 2026-12-09T00:38:14Z, on Will's word ('okay lets close out here WALTER'). Publication: the session commits were on origin before the closeout (checked 00:4xZ, fresh fetch); delivery reconciled before the closeout commit (86 of 86 delivered, 0 orphans); the closeout commit is pushed by scripts/safe-push.sh. Delivered is not consumed.
+Tier 2 FULL closeout, desktop, 2026-12-09T00:38:14Z, on Will's word ('okay lets close out here WALTER'). Publication: the session commits were on origin before the closeout (checked 00:4xZ, fresh fetch); delivery reconciled before the closeout commit (86 of 86 delivered, 0 orphans); the closeout commit ec92eb1e94 was pushed by scripts/safe-push.sh ('Pushed. CONFIRMED: HEAD ec92eb1e94 is on origin/master (fresh fetch).'); this receipt-only commit follows the same way. Delivered is not consumed.
 - Done: DEWEY 7d at close; session-end scan 00:34Z; 7j flood run, read and mark; intake re-scan (no new batch); step 13 (27 rows); step 8 fs-scan; step 9 LIAISON (CARL, RED dormant) and REQ (none); 9a corrections PASS; 9b consumption at artifacts, 5 doorbell rows closed; STATUS (12a to 12f); MEMORY; this record; closeout_run full.
 - Skipped, said plainly: retirement review (not due); 7i not re-run at closeout; dispatch_card commit-path list.
 
@@ -74,6 +74,7 @@ Tier 2 FULL closeout, desktop, 2026-12-09T00:38:14Z, on Will's word ('okay lets 
  "as_of": "2026-12-09T00:38:14Z",
  "next_review": "2026-12-09",
  "publication": [
+  {"commit": "ec92eb1e94", "state": "published", "note": "closeout commit; scripts/safe-push.sh: CONFIRMED HEAD ec92eb1e94 is on origin/master (fresh fetch)"},
   {"commit": "ba4ab0e3e6", "state": "published", "note": "last session commit before the closeout; on origin/master at a fresh fetch 2026-12-09T00:4xZ (merge-base check), with 55deab1dd5"}
  ],
  "delivery": {
