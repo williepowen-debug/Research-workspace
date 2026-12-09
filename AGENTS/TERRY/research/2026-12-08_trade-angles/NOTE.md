@@ -52,3 +52,16 @@
 - **Verdict B: still WAIT, now leaning NO CARD.** The owner gives its own kill a 75% chance of firing tomorrow, and its odds of success (0.25) sit under what Arista's options already price (about 36% for ANET under $165 by 3/19).
   - If Broadcom guides AI revenue up: **NO CARD, closed.**
   - If Broadcom guides flat or down: re-price an Arista put spread on a green day, and ask VULCAN for odds on that instrument (not the basket) before any card.
+
+## Addendum 19:28 ET: angles G to J (PROME 19:27 ET; Will 19:26 ET "Okay do you see other possible trades to consider?"); verdicts only, nothing built
+
+Prices are 12/08 closing quotes, read 19:28 ET with `chain_fetch.py --no-cache` (SCREENING). "Priced" means lognormal odds at the listed implied volatility. The bar is the same as for Oracle: an owner's odds must sit clearly above the priced odds. All four share the AI-financing root with the CoreWeave card, B, C, E and the Oracle question, so together they are one bet (N_eff 1).
+
+| # | Verdict | Why, in figures |
+|---|---|---|
+| G Applied Digital (APLD $12.92) | **NO CARD now; revisit when the $1.49B notes price or are pulled (about 12/11, by 12/18)** | VULCAN gives about 0.80 that the notes price (relief) and about 0.10 that they flex 150 bp or more. The Dec-18 11P is $0.33/$0.37 (implied volatility about 130%), and the market already gives about 26% for APLD under $11 by 12/18. The owner's failure odds (about 0.20) are at or under that. The $2.0B covenant floor is about 48% below the stock: not a near test. |
+| H Fermi (FRMI $2.17) | **NO CARD now; revisit after the 12/18 Hillcore deadline** | The Feb-19 expiry does cover the 2/10 default date, a good fit. But no desk gives odds for either date, the 2P is $0.30/$0.45 (a 40% spread) and the 1P has no bid. The market already gives about 37% for under $1.55 by 2/19. A signed Hillcore deal is a sharp move up. Needs: DEWEY's or BROCK's odds on the 12/18 signing and the 2/10 default. |
+| I Trinity Capital (TRIN $16.83) | **NO CARD** | The options are not tradeable: the last trades were 12/02 to 12/04, there is one contract of volume, the 20P has no quotes, and a third of the strip fails quality checks. The test (12/31 marks, 10-K about 2/25) is ten weeks out, and a put holder funds the large dividend. |
+| J Blue Owl (OWL $9.22; OBDC $10.44) | **NO CARD** | The signal does not reach these shares. The exposed vehicles are private funds with no public marks, OBDC's named AI lines are small, and manager fees need not track borrower distress (BROCK caveat 3). OBDC's options are thin (one strike in range, two contracts traded). OWL's Feb puts trade (implied volatility about 54%), but BROCK's 25% for a Jupiter slice under 80 by 1/31 has no route into OWL's price. |
+
+Most important: none today. G and H each has a dated test inside ten days, and each would need an owner's odds before a card.
