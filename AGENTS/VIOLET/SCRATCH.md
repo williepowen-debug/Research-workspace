@@ -37,4 +37,4 @@
 
 ## OPEN HYPOTHESES (unscored unless registered)
 
-Registered: VIO-PRED-12 40%, VIO-PRED-13 25%, VIO-PRED-11 frozen 50% (my view about 5%). Unscored: -12 about 30%, -13 about 20%. 12/10 branches: 10-Q read flat and CPI at the centre, VIX 19.5-21 (about 55%); weak 10-Q read or core CPI 0.4, VIX 23-25 (about 25%); between (about 20%).
+Registered: VIO-PRED-12 40%, VIO-PRED-13 25%, VIO-PRED-11 frozen 50% (my view about 5%). Unscored: -12 about 35% (was 30% at the close; NVDA +1.35% after hours at 17:31 on a no-restatement 10-Q, KB-VIO-433), -13 about 20%. 12/10 branches: 10-Q read flat and CPI at the centre, VIX 19.5-21 (about 55%); weak 10-Q read or core CPI 0.4, VIX 23-25 (about 25%); between (about 20%).
