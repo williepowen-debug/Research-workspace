@@ -115,7 +115,7 @@ Read→write pairings: STATUS (read 1 → write 7), SCRATCH (read 2 → write 11
 | Credit spreads widen >50bps, VIX unmoved | HENRY, RED | 🟠 |
 | Regime shift detected (e.g., low vol → rising vol) | All agents | 🟠 |
 
-**Delivery mechanism:** per write-back step 12 — NEXUS_BRIEF CROSS-DOMAIN (primary, every session); `outbox/` signal file only for 🔴-acute, time-sensitive items.
+**Delivery mechanism:** per write-back step 12 — NEXUS_BRIEF CROSS-DOMAIN (primary; rewritten only when a figure, threshold, or cross-desk send or wait in it changed, WQ-719 A); `outbox/` signal file only for 🔴-acute, time-sensitive items.
 
 **Inbound:** owned by `SIGNAL_INTAKE.md` (WALTER subscription spec) — signal categories by priority, cross-agent rows, exclusions, durable threshold lines. Don't duplicate the routing rules here.
 
