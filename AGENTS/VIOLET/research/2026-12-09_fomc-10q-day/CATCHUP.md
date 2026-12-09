@@ -20,3 +20,23 @@ Inputs: my chain pull `chain_pre_fomc.txt` (12:40 ET; option trades to 12:25 ET)
 | Cboe revision | 4 VIX closes revised down 0.05-0.18 (KB-VIO-429) | No grade flips |
 
 Forward view (unscored, Will 11/19 rule): VIO-PRED-12 (VIX under 20.00 on the 12/10 close) about 30%; VIO-PRED-13 (any close 25.00 or higher 12/07-12/11) about 20% (was about 30%: 12/07 closed 23.26, 12/08 21.83, three closes left). Prior hike day 9/16: VIX +2.97% on the day, then -14.29% over a week (CALENDAR resolved). What changes my mind: a 10-Q missed or with revenue effects; COR1M over 25; VVIX over 120; HY 370 or more first-published.
+
+## Post-decision read (FOMC 14:00 ET: +25bp, 2027 median dot 4.625, forward guidance dropped; HENRY's read of the statement)
+
+Vendor quotes are about 15 minutes behind: the "13:58" column is the last pre-decision snapshot (pulled 14:13 ET, `chain_post_fomc.txt`, `skew_post_fomc.txt`), the "14:10" column the first post-decision one (pulled 14:25 ET, `chain_1427.txt`, `skew_1427.txt`). VX from Cboe CFE quotes 14:26 ET (`vx_1427.json`, no trade time). TICK, not closes.
+
+| Measure | 13:58 (pre) | 14:10 (post) | Change |
+|---|---|---|---|
+| VIX | 21.38 | **22.42** | +4.9% |
+| VIX9D | 23.27 | **24.65** (day high) | +5.9%; 9D/VIX 1.088 -> 1.099 |
+| VIX3M | 22.41 | 23.22 (day high) | 3M/VIX 1.048 -> 1.036 |
+| VVIX | 101.98 | **107.02** | +4.9% |
+| VX Z6 | 21.15 prev close | 21.50 (high 21.83) | settle 12/08 20.9049 |
+| SPY / QQQ spot | 719.16 / 647.83 | 718.00 / 646.69 (14:25) | -0.16% / -0.18% |
+| QQQ 12/11 straddle | +/-2.61% | +/-2.56-2.59% | flat |
+| NVDA 12/11 straddle | +/-7.17% | +/-7.22% | flat; 10-Q still ahead |
+| QQQ 12/11 25d RR | +7.8 (0.19 of ATM) | **+4.9** (0.11) | calls bid (call IV 36.9 -> 39.1); ATM 42.0 -> 43.1 |
+| SPY 12/11 25d RR | +5.5 | +3.6 | same direction |
+| NVDA 12/11 25d RR | +8.1 | +8.7 | flat |
+
+**Read.** No event premium came out on the decision: the front end was bid (VIX +4.9%, VIX9D to its day high, VVIX +5) while stocks barely moved (SPY -0.16%). Hawkish dots added volatility rather than resolving it; the 10-Q and CPI premium stays in. Near-dated QQQ and SPY skew flattened as call vol rose: the market priced a bigger move in both directions, not a one-way fall. The press conference (14:30 ET) is not in this read. Compare 9/16 hike: VIX +2.97% on the day, then -14.29% over a week.
