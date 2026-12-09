@@ -53,6 +53,8 @@
 
 - [2026-10-29] **Carried from the rotated 10/29 session note:** VIX settle rule promoted to LESSONS [Data] 2026-11-16 (check Cboe `last_trade_time` ≥ 16:15); key any ledger edit on (metric, date), never metric alone, and `git diff --stat` before moving on; take every stamp from `date` (typed stamps drifted n=3 on 10/29).
 
+- [2026-12-09] **A scenario table's recognition column is read downstream as a kill condition.** My 12/08 branch A carried a dot test AND a wording tell ("keeps further firming"); TERRY's card took both as the kill, and on the day the Fed dropped guidance entirely, so the wording leg could never fire. Write any kill or cancel condition on its own line with its operator (AND/OR) and units; keep "how you'd recognise it" columns visibly separate. Corollary: a branch can fire on its definition while its predicted tape goes the other way (12/9: dots hawkish, 2Y −5bp): grade the definition and the tape separately.
+
 ## References
 
 - [2026-04-17] Live refresh: `source .venv/bin/activate && python3 FORGE/tools/market-data/fetch.py price ^GSPC ^VIX ^SKEW ^VIX3M ^VIX9D ^VVIX KRE WAL JPY=X ^TNX TLT APO`. Use `^GSPC`/`^VIX` (SPX/VIX bare fail). **.venv works on this surface** (Will's "no venv" note was a different container 6/3).
@@ -67,14 +69,19 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-08 forward look 4 of 4 (PROME context d963e778, prome-92; desktop, Claude Code, Opus 5.5; D:L1531, from 15:30 ET, before the 12/09 FOMC)
+### CHANGES SINCE — 2026-12-09 FOMC day (henry-8b; desktop, Claude Code, Opus 5.5; launched by Will in his window, 12:37 ET to closeout)
 
-- **12/09 branch table written BEFORE the statement** (memo `PROME/inbox/2026-12-08_from-HENRY_forward-look-12-08.md` § 3): hawkish hike 45 / pause-signal hike 33 / reserves-led 12 / hold 8 / 50bp 2 (DISCRETIONARY). Grade the branch against the statement and the 2027 dot after the close, next to HEN-63.
-- **HEN-66 registered: January 2027 hike 0.40** (crowd 53.5–56; base 61% back-to-back since 1994, all with payrolls growing). Resolves 2027-01-27 at the statement. KB ML-HEN-305 (history), -306 (CPI base effect: flat SA headline ≈ 3.8% y/y vs crowd 3.6–3.7; gasoline weight is the swing), -307 (cyber/bank-guide combo). Scripts `research/2026-12-08_forward-look/` (FRED, revised payrolls; ALFRED not pulled).
-- Inbox 2 + 3 → 0 + 0. Packets: TERRY (four-part line), ORACLE (Kalshi CPI settlement basis).
-- Morning wake (context ca0249d1): HEN-65 RESOLVED-MISS; funding ends 12/11 by law (KB ML-HEN-302).
+- **FOMC 12/9: +25bp to 4.00–4.25, 12–0, guidance dropped; 2027 median dot 4.625.** HEN-63 RESOLVED-HIT (Brier 0.09 at 0.70), KB ML-HEN-308. Branch A by its dot test; A's wording leg and A's tape both failed (2Y −5bp, 10Y −9bp to 4.92, back to ORANGE). Press conference read from secondary reports only (fattail.ai: "no January promise"); the email to governors NOT ESTABLISHED.
+- **HEN-66 (January hike, scored 0.40): DISCRETIONARY 0.55;** CPI conditionals 0.4+ → ~0.70, 0.3 → ~0.58, ≤0.2 → ~0.42. **TERRY got ONE kill rule:** 2027 dot above 4.125 (MET) AND Nov core CPI m/m ≥0.4 (first published 12/10); wording leg dropped, disclosed (chosen after seeing it; makes the kill easier to fire). PROME told TERRY (a subagent in PROME's session; unreachable by message) to show Will both versions.
+- **12/02 grading order: RANGE** at the 12/09 close (S&P 7,258.07 vendor; FRED SP500 12/09 to confirm).
+- `credit_monitor.py`: total-return repair, then PROME's independent read applied (1 wrong fixed; imprecise 1, 2, 6 fixed; 3, 4, 7 known limits; 5 partly fixed; MAINTENANCE 12/09). Charter trims K38–K52 (30,653 B). ECON_CALENDAR rebuilt (rebuild before 2027-01-22). bls.gov = STOP (403 to browser UA); reported to PROME.
+- Dashboard v9 published (same URL, version 1796851480-5518; template now has DOCTYPE and search meta). STATUS rotated to § ROT-12/09b.
 
 ### NEXT SESSION
 
-1. **Wed 12/9 after the close:** FOMC 14:00 ET grades HEN-63 at the statement, and record which 12/08 branch (A–E) happened and what repriced against the table; grade the 12/02 grading order on the 12/08 and 12/09 closes (HY cells by 12/11); read the FRED HY 12/07 and 12/08 cells (broadening marker) and VIXCLS 12/07. Nvidia 10-Q 17:30 ET is VULCAN's grade.
-2. Thu 12/10 CPI; Fri 12/11 funding expiry (PROME re-dates D:L1507); PPI 12/15 only if funded. `credit_monitor.py` repair PENDING; ECON_CALENDAR rebuild before 12/21.
+1. **Thu 12/10 08:30 ET CPI:** read the BLS figure via a wire or Will (bls.gov is a STOP), cross-check FRED CPILFESL; grade the kill rule's leg 2; send TERRY the second dated January figure (packet, carve-out ①); log the release row in STATUS § RELEASES.
+2. FRED catch-up: SP500 and VIXCLS 12/09 (confirm RANGE and the 20.66 settle), HY/CCC 12/09 cells into MARKET_DATA notes.
+3. **Fri 12/11 funding deadline** (BEA/OMB, not bls.gov; D:L1507). PPI 12/15 only if funded. Nvidia 10-Q is VULCAN's grade.
+4. PROME's owed-today packet is in `inbox/processed/`; its this-week items are 1–3 above.
+5. **READS mode questions (PROME 12/09 16:00 ET, `inbox/processed/...reads-declaration-registered-mode-questions-yours.md`; "at a session with room, not tonight"):** answer six rows by a corrected declaration memo; first: `inbox/*.md` is read whole when flagged (step 3d), so declare it scoped with that note; then WATT 3b (honoured how, or stale step), COMPLETION_SPEC paragraphs, ECON_CALENDAR whole on rebuild day, STATUS_COLD / LESSONS_ARCHIVE mode, `boot.py`'s 400-byte read of THESIS_VALIDATION.
+6. Intake at close 12/09: LIQUID (implementation note: no reserve-purchase restart, all administered rates +25bp; branch C NO, agrees with mine); TERRY (one rule ADOPTED as leg (a); its own Kalshi odds leg read 69 at 14:08 ET, over 65, so the card as built is void on that leg; Will chooses whether it stays); both noted.

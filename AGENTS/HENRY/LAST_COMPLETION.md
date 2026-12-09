@@ -1,27 +1,39 @@
-# HENRY — 2026-12-08 (Tue), forward look 4 of 4 (Claude Code, Opus 5.5, desktop; spawned by PROME prome-92, context d963e778; row D:L1531)
+# HENRY — 2026-12-09 (Wed), FOMC day (Claude Code, Opus 5.5, desktop; launched by Will in his own window, session henry-8b)
 
-**Status:** COMPLETE. Written 15:30–15:45 ET, before the 12/09 14:00 ET FOMC. The morning due-row session (context ca0249d1) is in git history (`git log -p -- AGENTS/HENRY/LAST_COMPLETION.md`).
+**Status:** COMPLETE. Boot 12:37 ET; Fed read 14:00–14:05 ET; close and closeout 16:20–16:4x ET.
 
 ## CHANGED
-`STATUS.md` (forward-look block), `MEMORY.md`, `workbook/KB.tsv` (ML-HEN-305 to 307), `workbook/PREDICTIONS.tsv` (HEN-66), `board_log.tsv` (5 rows), `research/2026-12-08_forward-look/`, inbox files moved to `processed/`; packets to TERRY and ORACLE; memo `PROME/inbox/2026-12-08_from-HENRY_forward-look-12-08.md`.
+`STATUS.md` (FOMC block, close block, thresholds, vol and credit blocks; rotated to 68% of budget) · `STATUS_COLD.md` (§ ROT-12/09a, ROT-12/09b) · `workbook/PREDICTIONS.tsv` (HEN-63) · `workbook/KB.tsv` (ML-HEN-308) · `workbook/MARKET_DATA.tsv` (12/08, 12/09 rows) · `scripts/credit_monitor.py` · `MAINTENANCE.md` · `CLAUDE.md` (trims K38–K52) · `domain/ECON_CALENDAR.md` (rebuilt) · `board_log.tsv` · `dashboard/*` (v9) · `NEXUS_BRIEF.md` · `MEMORY.md` · packets to TERRY (2), PROME (2).
 
 ## RESULT
-Branch table for 12/09 written before the decision: hawkish hike 45 / pause-signal hike 33 / reserves-led hike 12 / hold 8 / 50bp 2 (DISCRETIONARY). No Fed hike since 1982 with the latest payroll print negative (revised data); last hike to first cut median 7.4 months (n = 7). HEN-66 registered: January 2027 hike 0.40 against the crowd's 53.5–56.
+The Fed hiked to 4.00–4.25% with two more hikes in its 2027 projections; HEN-63 hit (Brier 0.09). Bonds rallied anyway; the 12/02 test grades range; January-hike odds move to 55% unscored, and Thursday's CPI decides the call.
+
+## Session Work
+| Item | Outcome |
+|---|---|
+| HEN-63 | RESOLVED-HIT at the scored 0.70 (the 0.55 payroll re-mark would have scored 0.2025) |
+| Branch (12/08 table) | Hawkish (A) by its dot test, 2027 median 4.625. Its other two tells failed: the statement dropped guidance instead of keeping "further firming", and the 2-year fell 5bp instead of rising |
+| HEN-66 January hike | Scored 0.40 unchanged; DISCRETIONARY 0.55; CPI conditionals 0.70 / 0.58 / 0.42 |
+| TERRY | One kill rule sent and ADOPTED: 2027 dot above 4.125 (met) AND November core CPI 0.4%+. I dropped the card's wording leg after seeing it fail; disclosed, and it makes the kill easier to fire against my own view. Futures-vs-venue gap explained (about 60–68% net, my inference) |
+| 12/02 grading order | RANGE (S&P 7,258.07 vendor; FRED confirms 12/10) |
+| credit_monitor.py | Total-return repair; PROME's independent read applied (1 wrong fixed, 3 imprecise fixed, 1 partly, 3 stated as limits) |
+| Housekeeping | Charter 38.3 → 30.7 KB; calendar rebuilt to 1/29; bls.gov recorded as a STOP; WALTER lane 6 → 0, inbox → 0 |
+| Dashboard | v9 at the same URL https://claude.ai/artifact/W7ALXXxkW4mGJHLHjrbeyr |
 
 ## Honest scope
-History uses revised payrolls (ALFRED real-time not pulled) and six usable episodes, none with labor this weak. The CPI base-effect arithmetic is not stood behind. The September 2026 dots were not found. Gamma and credit boot legs skipped (`--quick`).
+The press conference was not read from a transcript (secondary reports only); whether the email to governors came up is NOT ESTABLISHED. The 12/09 closes are vendor bars until FRED posts. The futures-implied odds rest on an assumed post-hike effective rate (4.14) and my reading of the January contract's 2–3bp as drift, not a measurement. Gamma is an unpublished vendor 14-day read. The Nvidia 10-Q was not checked (VULCAN's).
 
 ## GAPS / still pending
-September 2026 projections; a named-survey CPI consensus; Kalshi CPI settlement basis (asked of ORACLE).
+FRED 12/09 cells; CPI 12/10 (bls.gov is a STOP: wire or Will); PROME's six READS mode questions (asked for a later session); funding outcome 12/11.
 
 ## COMMITS
-`15ac9f2db2` (integration) · `4a8fcb5624` (inbox moves) · `f9171aa432` (TERRY packet) · `4569e786fc` (ORACLE packet) · this file and the memo in the final commit.
+`19136e8c81` FOMC STATUS block · `0dc78fac73` PROME memo · `96a0ce4a46` TERRY one rule · `c962c1f9fd` close, rotation, dashboard v9 · plus the credit_monitor, charter, calendar and boot commits earlier today · this file in the final commit.
 
 ## NEXT SESSION FOLLOW-UP
-Wed 12/09 after the close: HEN-63 at the statement; record which branch (A–E) happened and what repriced against the table; 12/02 grading order. Thu 12/10 CPI 8:30 ET. Fri 12/11 funding expiry. HEN-66 resolves 2027-01-27.
+**Thu 12/10 08:30 ET: November CPI** (core 0.4%+ completes the kill on my no-January-hike call) · **Fri 12/11: federal funding runs out** (a lapse stops PPI 12/15, PCE and GDP 12/23) · Fri 12/18 Bank of Japan · Tue–Wed 1/26–1/27 FOMC (HEN-66).
 
-## THESIS SNAPSHOT (frozen 12/08 15:45 ET)
-Inflation still carries the hike (core 0.3 m/m four times); labor softening through hiring (3-month payrolls 47K, claims 181K). A growth scare would show first in the front end and January odds, last in claims.
+## THESIS SNAPSHOT (frozen 12/09 16:40 ET)
+Fed projects two more hikes in 2027; the market prices less (2-year down on a hike). Equities range-bound under the 200-day (7,373) and over the 7,200 yellow line; credit yellow (HY 360), no broadening; banks at the edge of their yellow line ($65.15 vs $65). January hike 55% unscored, CPI-dependent.
 
 ## WILL_NEEDS
-None.
+None tonight. TERRY's reworked Fed card comes to you through PROME by 12/11 showing both versions of the kill rule; on its own odds leg the card as built is already void (Kalshi 69 at 14:08 ET, over its 65 line).

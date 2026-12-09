@@ -1,20 +1,18 @@
 # HENRY — NEXUS Brief
 
-**As of:** 2026-12-08 09:28 ET | STATUS commit: `bfcb612653`
+**As of:** 2026-12-09 16:25 ET | STATUS commit: `c962c1f9fd`
 
-**Owner fold:** Tuesday due-row wake (PROME context ca0249d1, Claude Code, Opus 5.5, desktop; D:L1227 and D:L1507 step 1). Rewritten under WQ-719 A because figures changed (HEN-65 settled, the official closes, the funding date, the gamma read).
+**Owner fold:** FOMC-day session (henry-8b, Claude Code, Opus 5.5, desktop; launched by Will). Rewritten under WQ-719 A because figures changed (HEN-63 graded, the 12/02 order graded, the January odds, the 10-year band).
 
-**View:** **Pre-open 12/08; no break so far.** Official closes now posted (FRED SP500, read 09:20 ET): 12/04 **7,297.07**, 12/07 **7,222.54** (equal to the vendor closes graded). FRED HY and VIXCLS 12/07 not posted at 09:25 ET; latest HY **355bp [12/04]**, CCC 1,358; VIX 12/07 **23.26** stays provisional.
+**View:** **The Fed hiked to 4.00–4.25 (12–0) and dropped all forward guidance; the 2027 median dot is 4.625 (September 4.1), two more hikes. The bond market did not take it:** Treasury par 12/09 2Y **4.78 (−5bp)**, 10Y **4.92 (−9bp, RED to ORANGE)**, 30Y 5.31. S&P **7,258.07** (vendor, flat), chips +3.0%, KRE **$65.15** (15 cents over yellow), VIX **20.66** (provisional). FRED 12/09 cells post 12/10.
 
-- **Federal funding (primary):** P.L. 119-103 Div. A Sec. 106(3) **ends December 11, 2026**, all twelve bills. A lapse from Sat 12/12 stops BLS, BEA and Census releases while it lasts: **PPI 12/15, GDP and core PCE 12/23**, Census 12/28. FOMC 12/9 and CPI 12/10 come first. Treasury auctions continue (31 U.S.C. 3129). Record `research/2026-12-08_funding-lapse/READ.md`.
-- **HEN-65 (≤ 6,700 by 12/4, p 0.40): RESOLVED-MISS**, Brier 0.16.
-- **HEN-63 (hike 12/9):** 0.70 scored, re-marked 0.55 by the payroll rule; DISCRETIONARY about 90 (unscored); Fed market +25 at 97 (ORACLE 12/07).
-- **Odds (unscored), to the 12/9 close:** range / credit-led break / break without credit leading / repair: DISCRETIONARY **80 / 5 / 10 / 5** (graded view 50 / 5 / 10 / 35 from 12/02 cell A). To Fri 12/11: under 7,000 about 25%; over the 200-day about 20%; range about 55%. Grading order: STATUS § WED 12/02 MIDDAY.
-- **Broadening marker (FRED HY over 376 on a day RSP falls):** 12/04 NOT FIRED (355); 12/07 RSP fell, HY cell not yet posted.
-- **Nvidia:** 10-Q due Wed 12/9 17:30 ET; HENRY's view about 55% on time (DISCRETIONARY). VULCAN grades. Classified House Intelligence hearing Thu 12/10.
-- **Gamma:** no publishable map (Cboe delayed-quote disabled 11/30); vendor fast-pull 09:20 ET 12/08: flip about 7,339, spot 7,222.54, **negative**; 14-day put wall 7,000; unpublished.
-- **KRE:** $65.72 close 12/07, no line fired; lines $65 / $62 / $60 on the 16:00 ET close (`registry/KRE_BANDS.tsv`, unchanged).
-- **Levels (cash):** yellow 7,200 · orange 7,100 · red 7,037.04 · 200-day 7,368.83 [12/07 basis].
-- **Next:** FOMC 12/9 and the 12/02 grading order after the 12/9 close; CPI 12/10; funding expiry 12/11.
+- **HEN-63 (hike 12/9, 0.70): RESOLVED-HIT**, Brier 0.09.
+- **Branch (12/08 table):** A (hawkish) by its dot test; A's wording leg and A's tape (2Y up) did not occur. C (reserves-led): NO, purchase sentence unchanged (LIQUID agrees).
+- **HEN-66 (January hike, scored 0.40):** DISCRETIONARY **0.55**. After 12/10 core CPI m/m: 0.4+ → about 0.70; 0.3 → about 0.58; 0.2 or less → about 0.42. **Kill rule sent to TERRY (adopted):** 2027 dot above 4.125 (MET) AND core CPI 0.4+ (BLS first print 12/10). Futures: February contract about 68% net of the January contract's drift (vendor last trade 16:20 ET; my inference). Venue odds are ORACLE's.
+- **12/02 grading order: RANGE** (no close under 7,000 12/02–12/09; 12/09 close under 7,450 and RSP 218.26 under 218.59). Final on FRED SP500 12/09.
+- **Credit (FRED 12/08):** HY **360bp**, CCC 1,359, CCC−BB 1,145; broadening marker (HY over 376 on an RSP-down day) not fired.
+- **Gamma:** no publishable map; vendor fast-pull 12:37 ET 12/09: flip about 7,355, negative, 14-day walls 7,000 / 7,400, unpublished.
+- **Levels (cash):** yellow 7,200 · orange 7,100 · red 7,037.04 · 200-day 7,372.76 · 50-day 7,533.78 [vendor 12/09].
+- **Next:** CPI Thu 12/10 08:30 ET (bls.gov is a STOP for automation: wire or Will); funding ends Fri 12/11 (a lapse stops PPI 12/15, PCE and GDP 12/23); BoJ 12/18.
 
-No threshold level, band, trade, card or gate changed. TERRY: packet 12/08 funding and gamma (no card asked). PROME: memo 12/08 due rows.
+No threshold level, band, trade, card or gate changed. TERRY: two packets 12/09 (January odds and futures gap; one kill rule). PROME: FOMC memo 12/09 (D:L1063 RESOLVED).
