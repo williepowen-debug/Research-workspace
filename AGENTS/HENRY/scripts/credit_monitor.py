@@ -10,7 +10,7 @@ Tracks the two signals that lead the HY OAS headline (which gaps, not grinds):
 
   2. HY FUND-FLOW PROXY — HY ETF (HYG/JNK) price + volume + relative-to-IG (LQD).
      True flow data (ICI/Lipper/EPFR) isn't free/API-able; the robust public
-     proxies are: ETF total-return turning negative, down-moves on volume surges
+     proxies are: ETF total return (price plus distributions, issuer table first) turning negative, down-moves on volume surges
      (redemption pressure), and HY underperforming IG (HYG/LQD falling = the
      income bid stepping back). Source: yfinance.
 
@@ -157,49 +157,125 @@ def build_dispersion(days):
     }
 
 
+# --- Distributions (repair 2026-12-09, Will's 12/02 catch, LESSONS [Data] ex-date rule) ---
+# A bond fund's price move across its ex-date is not a return. The vendor's dividend
+# history lagged the 12/01 ex-date by 8+ days, so the issuer's table is read first and
+# the vendor's is the fallback. All three funds pay monthly, ex on the first trading day
+# of the month: a window that crosses such a day with no known distribution is reported
+# CANNOT-EVALUATE, never as a price-only return.
+ISHARES_PAGES = {
+    "HYG": "https://www.ishares.com/us/products/239565/ishares-iboxx-high-yield-corporate-bond-etf",
+    "LQD": "https://www.ishares.com/us/products/239566/ishares-iboxx-investment-grade-corporate-bond-etf",
+}
+BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
+
+
+def issuer_distributions(ticker):
+    """{date: amount} from the issuer page's Ex-Date and Total Distribution arrays.
+    Returns ({}, reason) when unavailable; never raises."""
+    import html as _html
+    import re as _re
+    from datetime import date as _date
+    url = ISHARES_PAGES.get(ticker)
+    if not url:
+        return {}, "no issuer reader for this fund"
+    try:
+        r = subprocess.run(["curl", "-s", "-L", "--max-time", "20", "-A", BROWSER_UA, url],
+                           capture_output=True, timeout=30)
+        t = _html.unescape(r.stdout.decode("utf-8", "replace"))
+    except Exception as e:  # noqa: BLE001
+        return {}, f"issuer fetch failed: {e}"
+    def arr(label):
+        m = _re.search(r'"(?:label|name|title)"\s*:\s*"' + label + r'"[^{}]*?"value"\s*:\s*(\[[^\]]*\])', t)
+        return json.loads(m.group(1)) if m else None
+    ex, amt = arr("Ex-Date"), arr("Total Distribution")
+    if not ex or not amt or len(ex) != len(amt):
+        return {}, "issuer page carried no readable distribution arrays"
+    out = {}
+    for d, a in zip(ex, amt):
+        d = str(d)
+        out[_date(int(d[:4]), int(d[4:6]), int(d[6:8]))] = float(a)
+    return out, None
+
+
+def total_return_stats(dates, closes, divs):
+    """Pure: dates (list of date), closes (list of float, raw price), divs {date: amount}.
+    Returns (tr_index list, unknown_ex set): tr_index[i] is the total-return index;
+    unknown_ex holds first-trading-days-of-month with no known distribution."""
+    tr = [1.0]
+    for i in range(1, len(closes)):
+        tr.append(tr[-1] * (closes[i] + divs.get(dates[i], 0.0)) / closes[i - 1])
+    unknown = set()
+    for i in range(1, len(dates)):
+        if dates[i].month != dates[i - 1].month and dates[i] not in divs:
+            unknown.add(dates[i])
+    return tr, unknown
+
+
+def window_pct(dates, tr, unknown, n):
+    """% total return over the last n sessions, or (None, reason) if the window
+    crosses an ex-date whose distribution is unknown."""
+    if len(tr) <= n:
+        return None, "short history"
+    lo, hi = len(tr) - 1 - n, len(tr) - 1
+    bad = [d for d in dates[lo + 1:hi + 1] if d in unknown]
+    if bad:
+        return None, f"ex-date {bad[0].isoformat()} in window, distribution unknown"
+    return round((tr[hi] / tr[lo] - 1) * 100, 2), None
+
+
 def build_flows():
-    """Compute the HY fund-flow proxy from ETF price/volume/relative action."""
+    """Compute the HY fund-flow proxy from ETF total return, volume and relative action."""
     import yfinance as yf
 
     def etf_stats(ticker):
-        hist = yf.Ticker(ticker).history(period="30d")
+        hist = yf.Ticker(ticker).history(period="30d", auto_adjust=False)
         if hist.empty:
             return {"error": "no data"}
         # after the bell the vendor's in-progress daily row can carry a NaN close
         hist = hist[hist["Close"].notna()]
         if hist.empty:
             return {"error": "no non-NaN closes"}
-        closes = hist["Close"]
+        dates = [ts.date() for ts in hist.index]
+        closes = [float(c) for c in hist["Close"]]
+        divs = {d: float(v) for d, v in zip(dates, hist["Dividends"]) if v and v == v}
+        issuer, why = issuer_distributions(ticker)
+        divs.update({d: v for d, v in issuer.items() if d in set(dates)})  # issuer wins
+        tr, unknown = total_return_stats(dates, closes, divs)
+        d1, r1 = window_pct(dates, tr, unknown, 1)
+        d5, r5 = window_pct(dates, tr, unknown, 5)
         vols = hist["Volume"]
-        last = float(closes.iloc[-1])
-        d1 = round((last / float(closes.iloc[-2]) - 1) * 100, 2) if len(closes) > 1 else None
-        d5 = round((last / float(closes.iloc[-6]) - 1) * 100, 2) if len(closes) > 5 else None
-        vol_last = float(vols.iloc[-1])
         vol_avg20 = float(vols.tail(20).mean())
-        vol_x = round(vol_last / vol_avg20, 2) if vol_avg20 else None
-        return {"price": round(last, 2), "d1_pct": d1, "d5_pct": d5,
-                "vol_x_20d": vol_x, "closes": closes}
+        vol_x = round(float(vols.iloc[-1]) / vol_avg20, 2) if vol_avg20 else None
+        notes = [r for r in (r1, r5) if r and r != "short history"]
+        return {"price": round(closes[-1], 2), "d1_pct": d1, "d5_pct": d5,
+                "vol_x_20d": vol_x, "basis": "total return (issuer distributions first)",
+                "dist_source": "issuer" if issuer else f"vendor only ({why})",
+                "window_notes": sorted(set(notes)), "_tr": tr, "_dates": dates,
+                "_unknown": unknown}
 
     out = {}
     for t in HY_ETFS:
         out[t] = etf_stats(t)
     out[IG_ETF] = etf_stats(IG_ETF)
 
-    # HY-vs-IG relative: HYG/LQD ratio 5d change (HY underperforming = credit risk-off)
-    rel_5d = None
+    # HY-vs-IG relative: HYG/LQD total-return ratio, 5d (HY underperforming = credit risk-off)
+    rel_5d, rel_note = None, None
     hyg, lqd = out.get("HYG"), out.get(IG_ETF)
-    if hyg and lqd and "closes" in hyg and "closes" in lqd:
-        hc, lc = hyg["closes"], lqd["closes"]
-        if len(hc) > 5 and len(lc) > 5:
-            r_now = float(hc.iloc[-1]) / float(lc.iloc[-1])
-            r_5d = float(hc.iloc[-6]) / float(lc.iloc[-6])
-            rel_5d = round((r_now / r_5d - 1) * 100, 2)
+    if hyg and lqd and "_tr" in hyg and "_tr" in lqd:
+        if hyg["d5_pct"] is None or lqd["d5_pct"] is None:
+            rel_note = "HYG/LQD 5d CANNOT-EVALUATE: " + "; ".join(hyg["window_notes"] + lqd["window_notes"])
+        elif hyg["_dates"][-6:] != lqd["_dates"][-6:]:
+            rel_note = "HYG/LQD 5d CANNOT-EVALUATE: session dates differ"
+        else:
+            rel_5d = round(((1 + hyg["d5_pct"] / 100) / (1 + lqd["d5_pct"] / 100) - 1) * 100, 2)
 
     flags = []
     for t in HY_ETFS:
         s = out[t]
         if s.get("d5_pct") is not None and s["d5_pct"] <= HYG_5D_DROP:
-            flags.append(f"{t} 5d {s['d5_pct']}% <= {HYG_5D_DROP}% — price stress")
+            flags.append(f"{t} 5d {s['d5_pct']}% total return <= {HYG_5D_DROP}% — price stress")
         if (s.get("vol_x_20d") is not None and s["vol_x_20d"] >= VOL_SURGE
                 and s.get("d1_pct") is not None and s["d1_pct"] < 0):
             flags.append(f"{t} volume {s['vol_x_20d']}x 20d avg on a down day — redemption-pressure proxy")
@@ -208,8 +284,9 @@ def build_flows():
 
     # strip the raw series before returning
     for t in out:
-        out[t].pop("closes", None)
-    return {"etfs": out, "hyg_lqd_5d_pct": rel_5d, "flags": flags}
+        for k in ("_tr", "_dates", "_unknown"):
+            out[t].pop(k, None)
+    return {"etfs": out, "hyg_lqd_5d_pct": rel_5d, "hyg_lqd_note": rel_note, "flags": flags}
 
 
 def run(days=140):  # ≈95 trading obs — enough for the 63-obs (~3mo) bifurcation lookback
@@ -227,6 +304,10 @@ def run(days=140):  # ≈95 trading obs — enough for the 63-obs (~3mo) bifurca
             failures.append(f"{t}: {s['error']}")
         elif p is None or p != p:  # NaN check
             failures.append(f"{t}: price missing/NaN")
+        for n in s.get("window_notes", []):
+            failures.append(f"{t}: {n}")
+    if flows.get("hyg_lqd_note"):
+        failures.append(flows["hyg_lqd_note"])
     return {
         "as_of": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "dispersion": disp,
@@ -266,9 +347,11 @@ def fmt(report):
         if "error" in s:
             L.append(f"    {t:4} ERROR — {s['error']}")
         else:
-            L.append(f"    {t:4} ${s['price']}   1d {s['d1_pct']:+}%   5d {s['d5_pct']:+}%   vol {s['vol_x_20d']}x20d")
+            pct = lambda v: "n/a" if v is None else f"{v:+}%"
+            L.append(f"    {t:4} ${s['price']}   1d {pct(s['d1_pct'])}   5d {pct(s['d5_pct'])}   vol {s['vol_x_20d']}x20d   [distributions: {s.get('dist_source')}]")
+    L.append("    (returns are TOTAL return: price plus any distribution with its ex-date in the window)")
     if f["hyg_lqd_5d_pct"] is not None:
-        L.append(f"    HYG/LQD (HY vs IG) 5d: {f['hyg_lqd_5d_pct']:+}%")
+        L.append(f"    HYG/LQD (HY vs IG, total return) 5d: {f['hyg_lqd_5d_pct']:+}%")
     L.append("")
     if report["flags"]:
         L.append("  ⚠ FLAGS:")
