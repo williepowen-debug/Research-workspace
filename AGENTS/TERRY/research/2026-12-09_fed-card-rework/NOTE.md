@@ -53,7 +53,7 @@ The economics changed shape. NO now costs about 31¢ instead of 45¢, so a win p
 
 - Names one venue (Kalshi, the one the card prices and whose fee is confirmed) and one read time (ORACLE's routine 10:15 ET pull).
 - Leg (b) as drafted is ALREADY above 65 (69 at 14:08 ET 12/09). If it is still above 65 at 12/10 10:15 ET, the card as reconciled is void on Thursday morning whatever the CPI does.
-- HENRY to confirm leg (a)'s wording; Will chooses whether leg (b) stays.
+- **HENRY CONFIRMED leg (a)** by packet 12/09 16:0x ET (`inbox/processed/2026-12-09_from-HENRY_one-cancellation-rule.md`): the same two legs, with the source rule: BLS's figure as first published, read from a wire or Will (www.bls.gov is closed to automation), FRED `CPILFESL` as cross-check, BLS governs where they differ. HENRY dropped the wording leg after seeing it did not occur and says so; the change makes the kill easier to fire, against his own case. TERRY adopts it for the rework. Will chooses whether leg (b) stays.
 
 ## 5. Exact payoff (TERRY arithmetic; the base fee 0.07 × P × (1 − P) is verified, the rounding rule is not: rounded up to the cent on the order total here)
 

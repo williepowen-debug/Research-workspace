@@ -1,6 +1,6 @@
 # TERRY inbox drain, 2026-12-09 (started 15:57 ET, `date`)
 
-Session: TERRY, Claude Code, Opus 5.5, desktop; PROME Tier 1 wake (prome-e4) launched 15:55 ET 12/09 on DOCKET lines 1549, 1282 and 1560 and Will's ruling packets. Inbox before: **20 top-level files** (`PROME/tools/inbox_census.py TERRY`, 15:55 ET; 19 packets plus one .png). No position is touched; nothing is executed; root rule #5 governs anything that becomes a card. No sell, roll or expiry advice (USER.md).
+Session: TERRY, Claude Code, Opus 5.5, desktop; PROME Tier 1 wake (prome-e4) launched 15:55 ET 12/09 on DOCKET lines 1549, 1282 and 1560 and Will's ruling packets. Inbox before: **20 top-level files**; a 21st (HENRY's one-rule packet) landed during the session (`PROME/tools/inbox_census.py TERRY`, 15:55 ET; 19 packets plus one .png). No position is touched; nothing is executed; root rule #5 governs anything that becomes a card. No sell, roll or expiry advice (USER.md).
 
 Will's words verified at `PROME/WILL_QUEUE.md` before use: row 869 (line 75, his 10:49 ET words and PROME's 11:25 ET correction) and row 870 (line 69, his 11:09 ET words). Both match the packets verbatim.
 
@@ -27,6 +27,7 @@ Will's words verified at `PROME/WILL_QUEUE.md` before use: row 869 (line 75, his
 | 17 | FERT 12/09: phosphate and urea | NO CARD | Refines timing, not direction; India tender offers 12/10 to 12/11 are the next print. |
 | 18 | GIBBS 12/09: JPMorgan guided Q4 deal fees up | NO CARD; small item to combo AI-FINANCING-EPICENTRE (counterevidence) | Press relay only; it removes one path by which AI-financing stress would show in large-bank revenue. Counterevidence to the CoreWeave card's theme, logged. |
 | 19 | HOMER 12/09: existing-home sales 3.49M, lowest since July 2010 | NO CARD | A volume shock with no priced expression HOMER has studied (RKT, UWMC, Z, FNF, ITB listed for reference only). Next test: pending sales 12/17. Nothing gives a defined-risk shape with a dated catalyst inside a month that this desk can grade. |
+| 20 | HENRY 12/09 16:0x: the ONE cancellation rule (dot plus core CPI; wording leg dropped) | ADOPTED for the rework (leg (a) of the one rule in `research/2026-12-09_fed-card-rework/NOTE.md` § 4, identical to TERRY's draft); card § 2 not edited until part 2 goes to Will; reply packet to HENRY | ⚠️ **Filing slip, disclosed:** this packet landed after the 15:55 ET census and TERRY's glob filed it to `processed/` in commit faa744759b before it was read. TERRY read it whole at 16:04 ET, immediately after, and this row is its disposition. HENRY's own disclosure stands: dropping the wording leg makes the kill easier to fire, i.e. against HENRY's own case. |
 
 ## After the drain
 
