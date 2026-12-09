@@ -43,7 +43,7 @@
   - ATTOM refresh;
   - Census V2026 state totals (scheduled Dec);
   - Governor's FY27-28 budget (not out 12/08).
-- **STATUS rotation:** at 73% of budget after the 12/08 election clause; rotate ~1,100 B more to reach < 70%.
+- ✅ **STATUS rotation DONE 20:1x ET (Will "do 2 and 3 now"):** header, OQ §A State paragraph, owed rows O and AC, Next line and the 12/08 bottom line rotated verbatim to STATUS_DETAIL § AW3; STATUS 22,756 B = 69.9% (thin margin: the next append crosses 70%). ✅ NEXUS_BRIEF 12/08 block row 6 (governor, Amendment 1), As-of updated; brief at 71% of budget.
 - ✅ **CALENDAR prune DONE 19:3x ET (Will "ok go ahead yes"):** 14 past rows → `archive/CALENDAR_RESOLVED_ROTATED_20261208.md` with outcomes (5 NOT READ, 9 resolved); sargassum monthly row rewritten; special-session row ✅. Boot now: 0 overdue. Governor result never recorded fleet-wide → KB ML-CORAL-235 (Donalds, press). ⚠️ Corrected 19:4x on a review Will relayed: the reserve-fund Amendment 1 result WAS recorded 11/06 (40.9% yes, state page, PRIMARY); my "recorded nowhere" and "~59.3%" were wrong (the search was keyed on "HJR 5019"/"Budget Stabilization", not "Amendment 1"). Press splits 59.3% vs ~40%; 40.9 is carried. The unread SE FL flood-watch evidence is now named in the FLOOD RE-SIZE 1 row. Still open from it: the Senate half of the insurance-regime read; NOT READ rows (Gulf regionals, Forest Lakes, SE FL flood-watch outcome, contest deadline, sargassum Aug–Nov).
 - **COVERAGE:** last full pillar refresh 10/29 (40 days ago). Refresh it on the next whole-Florida session, or replace the live figures with pointers to STATUS.
 

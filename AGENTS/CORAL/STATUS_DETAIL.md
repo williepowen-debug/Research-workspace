@@ -2835,3 +2835,29 @@ PROME RULING packet (WQ-834 A) → acted (§ AV1). DEWEY door check (22:04 ET 12
 | **FL banks (6)** | Rail **NOT met, NOT armed**. Q3 FINAL (REGINALD 11/06): **NO TRANSMISSION**; ⚠️ BKU MIXED (CRE 60-89 $21.3M, re-read at the 12/31 Call Report). Association lending: zero disclosure in all seven 10-Qs; USCB association loans $137M (Q3 deck). **Q3 2026 loss rates, one basis (bank-level Call Report; REGINALD ML-REG-373, 12/05): SSB 9.5 · SBCF 16.1 · VLY 28.1 (rising three quarters, cause not read) · AMTB 11.7 · BKU 10.6 bp.** Full row → § AV0 | 🟡 |
 
 | D | **Warrantability spread = DOCKET L227 leg (a)** — condo vs SF **FINANCED closed sales, units, never share.** ✅ Oct: condo 3,266 (−8.34%) vs SF 13,502 (−12.43%) ⇒ **CORAL-02 FALSE**; ratio 23.3 per 100 = 2025. ⚠️ From November a rate shock confounds the gap. Owed: count of associations with >$50K/unit master deductible. Full row → § AU0 | **FL Realtors Nov: Wed 12/16** | CORAL-02 ✅ FALSE; no rule registered; L227 CLOSE proposed (PROME's to record) |
+
+### AW3. Rotated from STATUS 2026-12-08 20:1x ET, verbatim (header · OQ §A State paragraph · owed row O · owed row AC · Next line; read-cap trim to < 70%, Will's word 20:08 ET)
+
+**header:**
+
+**Last Updated:** 2026-12-08 15:08 ET (Tue, **coral-1208**, Will's word "do a sweep"; legacy inbox 3 of 3). ⭐ **Citizens' 12/09 board papers (PRIMARY, posted) carry NO 2027 rate recommendation; next board 3/31/2027** ⇒ unscored 65% cut to ~20%. **Household aid (IH) declared for Seminole and Volusia** (OpenFEMA DR-4957, refresh 12/07); Lake none. Amendment 3 certified 11/17 as reported (MARCO, B3). No colour, gate level, grade or card moved. Prior header → STATUS_DETAIL § AW0.
+
+**OQ §A State paragraph:**
+
+**State:** leg **🟠 since 2026-09-13** (stood down on a COUNT, not because Florida improved). **Reading #17 (data date 12/01, build 20261202T101505Z, current series): 2-of-5 > 6.00, Cape Coral 5.67 ⇒ re-fire fails, clock at zero; stand-down N/A.** #10–#16 stand as recorded despite later revisions (WQ-475 (c)). Two builds of one data date: rule RULED 12/05 (WQ-834 A) → §A3; no past reading re-graded. **Next reading #18 by 2026-12-10.** Prior paragraph → § AS0; pull evidence § AS2.
+
+**owed row O:**
+
+| O | Stale rows: ~~SE-FL vintage $/sf (7/13)~~ **refreshed 12/02: vintage pending $310/sf, asking $322 (Zalewski tracker 11/17, secondary; `research/2026-12-02_condo-window-test.md`)** · **blacklist count (Apr-2025)** · **NOAA SIR sargassum (since 7/21)** · **ATTOM foreclosure (7/17)** · **VLY CRE/RBC 329% is Q1** | rolling | STALE-marked in place |
+
+**owed row AC:**
+
+| AC | **Amendment 3 + floods:** ✅ certified 11/17 as reported (B3) · ✅ DR-4956, DR-4957 · ✅ crests in · ✅ IH Seminole + Volusia (12/07) · ✅ Citizens 12/09 papers: no rate item · **owed: IH for Lake; first PA dollars; Citizens 2027 rate recommendation (next board 3/31/2027); NFIP load after 11/16; county borrowing or fee; OIR order 2026-109 (scanned, unread); Citizens PR-M flood count; MIAMI REALTORS Nov; Space Coast MLS Nov.** Full row → § AW0 | Cocoa ≈12/11 · **12/11** NFIP · Lake watch to **12/22** · **12/31** SIRS · **3/2/2027** session · **3/31/2027** Citizens board | OPEN |
+
+**Next line:**
+
+**Next (dates → `CALENDAR.md`):** **12/09** Citizens board (no rate item) · **12/09–12/16** FLOOD RE-SIZE 1 · **12/10** MSI #18 + association-lender session + seller-gauge split · Cocoa to 17.2 (fc ≈12/11) · **12/11** NFIP + federal funding · **12/16** FL Realtors Nov + CORAL-01 · Lake IA watch to **12/22** · **12/31** SIRS + BKU Call Report · **1/1/2027** Citizens flood mandate · **1/4** Fannie 15% reserve test · **1/15** FEMA FR notice check (D:L784) · **3/2** session · **3/31** Citizens board. Earlier bottom lines → § AW0 and the § list in § AW0's rotated copy.
+
+**12/08 bottom line (15:08 ET version):**
+
+**12/08 (Tuesday sweep, Will's word):** Citizens' posted papers for Wednesday's board carry no 2027 rate recommendation and its next board is 3/31/2027: my ~65% for a decrease by 12/31 is now ~20% (above zero: consent item C missing, President's report a placeholder; resolves on the 12/09 papers and press). Federal household aid reached Seminole and Volusia 12/07 (OpenFEMA), resolving my ~45% YES; Lake none. Amendment 3 certified as reported (B3); no special session, so law waits for 3/2/2027 while counties publish cuts. St. Johns still major at all four gauges, falling slowly. Private insurers keep cutting (OIR 12/07: ~177,100 policyholders, not Citizens); 1/1 reinsurance forecast 10–20% cheaper. NFIP ends 12/11, no extension found. Forward (unscored): Citizens decrease by 12/31 ~20%; new St. Johns crest above this run's before 5/31/2027 ~25% (AEOLUS). ⛔ No loss, insurer, bank or price conclusion; no colour, gate or grade moves. Prior bottom line (12/05) → § AW0.
