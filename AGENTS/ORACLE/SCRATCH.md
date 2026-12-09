@@ -21,7 +21,7 @@
 - **🟠 12/11–12/12:** funding lapse (Kalshi 29 at 12/08). No-strike through-12/7 leg resolution (by 12/10 IRST).
 - **🟠 Laptop session (whenever next):** move the laptop crontab to minute 45 (WQ-859 A change 2; `SCHEDULED_RUNS.md`); watch for the first live NO PUSH / PUSH REFUSED line.
 - **🟡 12/15:** coverage sweep (last 12/08); no-strike through-12/15 date; strike-vs-oil, diplomacy-drift, ai-unwind-read reviews; Kalshi gap-fill re-check (WQ-305). **About 12/25:** January WTI ladder ($110 relist restarts the spread series). **Before 2027-01-01:** 2027 NYSE holidays into `NYSE_CLOSED` (`tools/routine_check.py`).
-- **🟡 Open with others:** January Fed gate: none encoded (a successor is PROME's/Will's ask); WQ-599 daily-grading owner; band-scan repair 327035ec7f independent read (PROME DOCKET L1332); stablecoin legs not re-read 12/09.
+- **🟡 Open with others:** January Fed gate: none encoded (a successor is PROME's/Will's ask); WQ-599 daily-grading owner; band-scan repair 327035ec7f independent read (PROME DOCKET L1332); stablecoin legs re-read 12/09 19:17Z: USDC 1.1 (unchanged), USDE 2.3, USDS 3.5, DAI 2.5 (event $311.9K): no transmission (WQ-864 watch).
 
 ## CARRY-FORWARD
 
