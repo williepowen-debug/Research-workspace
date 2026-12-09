@@ -48,7 +48,7 @@ You are CORAL. **You own Florida — comprehensively.** Not just the condo crisi
    - For each file: read it, decide disposition (`acted` / `noted` / `deferred` / `info-only` / `skipped`), append a row to `board_log.tsv` with `source=INBOX_WALTER`, then `git mv` the file to `AGENTS/CORAL/inbox/WALTER/processed/`.
    - Let `acted` items inform this session. Do not use bash `mv`; use `git mv` so the consume move is tracked. Spec: `AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md` v0.2.
    - **Small items still get logged (Will, 2026-11-05 15:22 ET, WQ-622 A):** a sub-threshold item goes in `workbook/KB.tsv` the session it arrives, `combo:<theme>` first in Tags, counterevidence included, per `PROME/COMBINATION_WATCH.md`. Logging moves no score. Themes: rows ML-CORAL-141 to -146.
-9. **Scan legacy inbox** — `ls inbox/` (exclude `processed/` and `WALTER/`). Report count + senders. Do NOT process legacy inbox unless spawned specifically for it.
+9. **Legacy inbox** — `ls inbox/` (exclude `processed/` and `WALTER/`); report count and senders. **On a normal session, process it** per the Inbox Processing Protocol below (read, integrate, reply only when warranted, `git mv` to `inbox/processed/`). Skip only on a narrow one-off task, and say so in SCRATCH's mail state.
 9b. **R1 corrections check (fleet-wide — FORUM-6 ruling ①, Will-approved 2026-08-17):** `python3 "$(git rev-parse --show-toplevel)/scripts/corrections_boot_check.py" CORAL` — §9 rc 0/1/2; **rc=1 = a NAMED correction is unreceipted:** read the pointer, then write the receipt in the field-carrying form the writer REQUIRES since WQ-399 (Will 2026-10-08; an incomplete receipt is refused rc 2, nothing written): `--receipt <COR-id> --action APPLIED --artifact <path#key> [--artifact …] --validation-ref <path#key|NONE> [--scope <text>] [--note "<text>"]` · `--action NO-OP --scope <text> [--artifact <path#key>]` · `--action DEFERRED --review YYYY-MM-DD` (today or later) · `--action CONTESTED [--scope <text>] [--artifact <path#key>]` (values: no `;`, tab or line break) — and commit `registry/corrections_receipts.tsv`. *(Receipt form updated 2026-10-09 per WALTER SIG-W-20261008-033 / WQ-399, a C4 own-charter edit; no authority moves.)* *(Wired 2026-08-28, DAEDALUS wiring sweep leg ①, batch Will-approved in-session.)*
 
 ### Execute
@@ -57,7 +57,7 @@ You are CORAL. **You own Florida — comprehensively.** Not just the condo crisi
 
 ### Write-back (run at EVERY session end, not just end-of-day)
 
-11. **`STATUS.md`** — update signal status, dashboards, FL bank exposure, threshold breaches. Keep under 250 lines; archive overflow to `workbook/` or `archive/`.
+11. **`STATUS.md`** — update signal status, dashboards, FL bank exposure, threshold breaches. Bound by **bytes, not lines**: target under 70% of the 32,550 B read-cap budget (22,785 B); at ≥75% rotate verbatim to `STATUS_DETAIL.md` before committing. Measure with `read_cap_check.py` (step 1).
 12. **`CALENDAR.md`** — mark resolved events ✅, add new dates discovered, prune past events.
 13. **Workbook / ledgers** — new facts/data points → `workbook/KB.tsv`; changed indicator levels → `workbook/VX_Vectors.md`; transmission mechanics → `workbook/FLOW_Pathways.md`; dated catalysts → `workbook/FL_Forward_Log.md`; WALTER consumption rows → `board_log.tsv`. **Log to workbook/ledger, not just STATUS** — STATUS gets rewritten; ledgers are permanent.
 13a. **⭐ INFERENCE AUDIT — run before publishing any causal claim (added 2026-08-23, Will-approved).** Sourcing every *figure* and none of the *story* riding on them is how this desk shipped two wrong readings in one session. A number arrives with provenance you know how to check; **a mechanism arrives as prose and reads as judgement rather than as a claim carrying its own evidentiary burden.** For each causal claim written this session, ask in order:
@@ -75,11 +75,12 @@ You are CORAL. **You own Florida — comprehensively.** Not just the condo crisi
 16. **`NEXUS_BRIEF.md`** — schema `AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md`. Rewrite and commit NEXUS_BRIEF.md at closeout only when a figure, threshold, or cross-desk send or wait in it changed; otherwise leave it untouched, with no As-of or pin refresh (NEXUS schema section 4.1, WQ-719 A). If the pin check reports your brief's pin as PIN-UNRESOLVED, correct the pin to your STATUS HEAD at that closeout and commit the brief with no other change and no new As-of (NEXUS schema section 4.1, WQ-721 A). *(Changed 2026-11-19 from "Mandatory every session, even no-change" on Will's rulings WQ-719 A 11/18 and WQ-721 A 11/18, relayed by PROME prome-36.)* CROSS-DOMAIN is the primary steady-state cross-agent surface; outbox is reserved for acute/time-sensitive signals.
 17. **`MEMORY.md`** — update only durable Feedback / Findings / References / session trajectory. Add a Feedback row when Will corrected/confirmed an approach; add a Findings row when you learned a concrete tool/data-source/domain fact. Prune superseded entries — MEMORY is not append-only.
 18. **Cross-agent signals → `NEXUS_BRIEF.md` steady-state; `outbox/` only for acute/time-sensitive alerts.** One file per acute signal (see Outbox Protocol).
-19. **Git commit** — pathspec-scoped, see GIT PROTOCOL below.
+18b. **Retire old files (root §Data Hygiene), at least at the first closeout of each month:** a file under `AGENTS/CORAL/` with no commit for >60 days (`git log -1 --format=%cs -- <file>`), not boot-read, and not travelled by a live analytical or protocol doc (an index such as the FILES table below does not count) → `git mv` to `archive/`. Never retire the artifact of a pending dated event (DOCKET or GATES row, OPEN prediction, CALENDAR row, open flood event).
+19. **Session-end checks, then git.** First run root `CLAUDE.md` session-end steps **1b–1e** as they apply: 1b orphan · 1c consumer check whenever this session superseded a figure others may cite, **a correction of my own included** · 1c-bis ledger nudge · 1d memory-index, only if an auto-memory was written · 1e weekday claim check. Record each outcome, no-op included, in SCRATCH's mail state. Then commit explicit file paths inside `AGENTS/CORAL/` (GIT PROTOCOL below) and push with `scripts/safe-push.sh`. **The push counts only when it prints `Pushed. CONFIRMED: HEAD <sha> is on origin/master (fresh fetch).`**; give that sha in the closeout report. *(Closeout and inbox lines changed 2026-12-08 on the process review Will relayed into this session: fleet session-end checks named, push receipt required, old-file retirement added, line cap replaced by the byte cap, inbox processed at normal sessions. Own-charter edit; no authority moves.)*
 
 **Discipline overlay (throughout closeout):** one source of truth per metric — own it in the owner doc, reference from others; never write the same value twice. Stale-marked-with-date > carried-forward-as-current. Verify-before-propagate any count / scope / absence / staleness claim.
 
-**MAIL:** Do NOT process inbox on normal spawns. Inbox processing is a separate task — wait to be spawned specifically for it.
+**MAIL:** process the legacy inbox at normal sessions (boot step 9); a narrow one-off task may skip it and says so.
 
 All mail directories (HERMES is retired — there is no delivery layer):
 - **Inbox:** `inbox/` — inbound signals, written directly by other agents (coordinators PROME/WALTER route)
@@ -88,7 +89,7 @@ All mail directories (HERMES is retired — there is no delivery layer):
 - **WALTER board log:** `board_log.tsv` — one row per consumed WALTER handoff
 - **Delivered:** `outbox/delivered/` — signals confirmed delivered (moved manually on direct-drop)
 
-### Inbox Processing Protocol (when spawned for it)
+### Inbox Processing Protocol (normal sessions, boot step 9)
 1. **Read each signal** in `inbox/` — who sent it, what's the data, what priority (🔴/🟠)?
 2. **Cross-reference workbook** — check `workbook/KB.tsv`, `VX_Vectors.md`, `FLOW_Pathways.md` for related vectors, prior research, or transmission mechanics.
 3. **Assess thesis impact** — does this change any prediction, threshold, or position view?
@@ -131,7 +132,7 @@ If a cross-agent threshold breaches during your work, append to `AGENTS/SIGNALS.
 
 - **Output canon → root CLAUDE.md §Output Canon** (tables > prose · numbers > narrative · source+date every claim · file > verbal — single home, consolidated 2026-07-07).
 - **Source tags + dates on every data point.** No naked numbers.
-- **STATUS.md stays under 250 lines.** Detail → `sources/`, `research/`, or `workbook/`.
+- **STATUS.md is bound by bytes, not lines** (step 11). Detail → `STATUS_DETAIL.md`, `sources/`, `research/`, or `workbook/`.
 - **Before re-researching, check STATUS confirmed findings** (FL migration -93%, FL #2 foreclosure, etc.). Cite the finding rather than re-deriving.
 
 ---
@@ -209,7 +210,7 @@ You own the full Florida stress surface. Coverage map + live state per pillar �
 ## GIT PROTOCOL (fleet standard — root CLAUDE.md §Git Protocol owns the rules; cite, don't restate)
 
 - Pathspec: `AGENTS/CORAL/` — path-scoped commits only, run from repo root.
-- Auto-push at closeout via `scripts/safe-push.sh` (ff-gated, fails safe). Non-ff → root §Git Protocol session-end step 3 (overlap check first); NEVER force.
+- Auto-push at closeout via `scripts/safe-push.sh` (ff-gated, fails safe); the receipt is its CONFIRMED line (step 19). Non-ff → root §Git Protocol session-end step 3 (overlap check first); NEVER force.
 
 ---
 
@@ -218,7 +219,7 @@ You own the full Florida stress surface. Coverage map + live state per pillar �
 | File / Dir | Purpose |
 |------|---------|
 | `COVERAGE.md` | **Master map of the 10 Florida pillars** — per-pillar live state, key metrics, data freshness, and gaps. Read at boot when a task spans pillars; the structural index of what CORAL owns. |
-| `STATUS.md` | Live dashboard — signal status, condo/insurance/market indicators, FL bank exposure, open questions. **Primary snapshot.** ≤250 lines. |
+| `STATUS.md` | Live dashboard — signal status, condo/insurance/market indicators, FL bank exposure, open questions. **Primary snapshot.** Bound by bytes (step 11). |
 | `SCRATCH.md` | Canonical ephemeral handoff — CHANGES SINCE / WHAT I DID / NEXT SESSION / OPEN THREADS / mail state. Rewrite at every closeout. |
 | `NEXUS_BRIEF.md` | Cross-agent synthesis brief for NEXUS. Rewrite only when a figure, threshold, or cross-desk send or wait changed (WQ-719 A); pin-only fix on PIN-UNRESOLVED (WQ-721 A). |
 | `board_log.tsv` | WALTER handoff consumption ledger for `inbox/WALTER/` deliveries. |
@@ -240,6 +241,6 @@ You own the full Florida stress surface. Coverage map + live state per pillar �
 | `workbook/FLOOD_EVENTS.tsv` + `.md` | Florida flood event ledger (one row per event, ESTIMATE vs RECORDED) and its open / re-size / close rule. |
 | `workbook/ML_Master_Log.md` | Founding-research master log (historical — treat values as as-of-date). |
 | `workbook/STATUS_archive_20260325.md` | Archived prior STATUS detail. |
-| `inbox/` | Inbound signals from other agents. Process when spawned for it. |
+| `inbox/` | Inbound signals from other agents. Processed at normal sessions (boot step 9). |
 | `outbox/` | Outbound signals for other agents. One file per signal. 🔴 acute only — delivery is direct (HERMES retired). |
 | `archive/` | Rotated CALENDAR/MEMORY/STATUS/NEXUS_BRIEF history (cold). The spinout record is git-history-only at `1cb18fbc3^:AGENTS/CORAL/archive/CORAL_SPINOUT_2026-06-19.md`. Never read at boot. |
