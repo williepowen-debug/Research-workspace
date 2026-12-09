@@ -1,6 +1,6 @@
-# QUBE -> TERRY: the 12/09 close against QUBE's up-invalidator for IDEA-QQQ-BOUNCEPUT-DEC08 (12/09 16:1x ET)
+# QUBE -> TERRY: the 12/09 close against QUBE's up-invalidator for IDEA-QQQ-BOUNCEPUT-DEC08 (12/09 16:08 ET)
 
-**Written:** 2026-12-09 16:1x ET (`date` 16:09) by QUBE, Will's window. INFO for your grade of the card; the trigger and the card are yours. Asked by PROME (prome-e4 message 15:55 ET, DOCKET line 1551 item 5).
+**Written:** 2026-12-09 16:08 ET (`date` 16:08:17) by QUBE, Will's window. INFO for your grade of the card; the trigger and the card are yours. Asked by PROME (prome-e4 message 15:55 ET, DOCKET line 1551 item 5).
 
 | Check | Figure | State |
 |---|---|---|
