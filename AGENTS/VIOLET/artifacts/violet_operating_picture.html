@@ -198,47 +198,46 @@
         <span class="id-domain">Volatility, term structure, and credit-to-vol transmission timing. The fleet's early-warning system for vol-regime shifts.</span>
       </div>
       <div class="state-block">
-        <span class="regime">LOW_VOL from the 1 Dec close (19.26, confirmed on Cboe&rsquo;s archive): back under 20 six sessions after the 35.89 peak; credit has followed vol down, crash cover has not</span>
-        <span class="stamp">1 Dec close (Cboe archive, every gauge) · credit 1 Dec (first published) · COT report 24 Nov · framework v4.1.13</span>
+        <span class="regime">RISING_VOL from the 4 Dec close (21.67) and on 7 and 8 Dec (23.26, 21.83) on Cboe&rsquo;s archive: back over 20 on Nvidia and chips; the front still holds this week&rsquo;s events, credit has not followed</span>
+        <span class="stamp">8 Dec close (Cboe archive) · 9 Dec delayed quotes after the Fed and Nvidia&rsquo;s filing · credit 8 Dec (first published) · COT report 1 Dec (no newer source) · framework v4.1.14</span>
       </div>
     </header>
 
     <!-- ===== BAND 1: LIVE STATE ===== -->
     <div class="band">
-      <div class="band-head"><span class="band-key">Live state</span><span class="band-sub">Tuesday 1 December 2026 close on Cboe&rsquo;s archive, refreshed Wednesday 2 December before the close; each lagged input is labelled</span></div>
+      <div class="band-head"><span class="band-key">Live state</span><span class="band-sub">Tuesday 8 December 2026 close on Cboe&rsquo;s archive; Wednesday 9 December (Fed day) from delayed quotes, refreshed 17:35 ET; each lagged input is labelled</span></div>
       <div class="tiles">
-        <div class="tile sv-calm"><span class="t-name">VIX</span><span class="t-val">19.26</span><span class="t-note">Down from 21.96 on 30 Nov and 35.89 on 20 Nov. Under 20: low vol again, <b>confirmed on Cboe&rsquo;s archive</b>. Down 46% in six sessions, second only to August 2024 since 1990.</span><span class="t-trip">Cboe archive · 1 Dec</span></div>
-        <div class="tile sv-calm"><span class="t-name">VVIX</span><span class="t-val">89.93</span><span class="t-note">100.91 on 30 Nov, 138.03 on 20 Nov. Just under the 90 line the cheap-tail alert uses.</span><span class="t-trip">Cboe archive · 1 Dec · stress &gt;120</span></div>
-        <div class="tile sv-stress"><span class="t-name">SKEW</span><span class="t-val">152.58</span><span class="t-note">Highest since 6 Nov and up from 148.46 while VIX fell 12%: crash cover is still being bought as everyday vol is sold. RED owns the grade.</span><span class="t-trip">Cboe archive · 1 Dec</span></div>
-        <div class="tile sv-watch"><span class="t-name">Term</span><span class="t-val">1.0789</span><span class="t-note">VIX3M/VIX back in normal order since 27 Nov. Nine-day premium VIX9D/VIX 1.0078, small into Thursday&rsquo;s testimony (second-leg line 1.05). VX futures +3.42% contango.</span><span class="t-trip">Cboe archive · 1 Dec · inversion &lt;1</span></div>
+        <div class="tile sv-watch"><span class="t-name">VIX</span><span class="t-val">21.83</span><span class="t-note">23.26 on 7 Dec, 21.67 on 4 Dec, 18.21 on 2 Dec (revised by Cboe from 18.38). 9 Dec: 21.38 before the Fed, 22.80 high, about 21.08 at the close (delayed quote).</span><span class="t-trip">Cboe archive · 8 Dec</span></div>
+        <div class="tile sv-watch"><span class="t-name">VVIX</span><span class="t-val">100.78</span><span class="t-note">105.57 on 7 Dec; 108.58 intraday 9 Dec after the decision, 100.59 at the close (delayed quote). Over the 90 cheap line, under 120.</span><span class="t-trip">Cboe archive · 8 Dec · stress &gt;120</span></div>
+        <div class="tile sv-stress"><span class="t-name">SKEW</span><span class="t-val">145.27</span><span class="t-note">Down from 155.07 on 3 Dec: crash cover got cheaper as everyday vol rose. Still over 140. RED owns the grade.</span><span class="t-trip">Cboe archive · 8 Dec</span></div>
+        <div class="tile sv-watch"><span class="t-name">Term</span><span class="t-val">1.0454</span><span class="t-note">VIX3M/VIX flattening, not inverted. Nine-day premium VIX9D/VIX <b>1.07</b> (1.09 on 7 Dec), over the 1.05 line: Nvidia&rsquo;s filing and Thursday&rsquo;s inflation report, not a second leg.</span><span class="t-trip">Cboe archive · 8 Dec · inversion &lt;1</span></div>
       </div>
       <div class="row-label">Other channels — evidence and limits</div>
       <div class="chans">
-        <div class="chan sv-calm"><span class="cn">Credit</span><span class="cv">351bp</span><span class="cd">High-yield spread, FRED first published for 1 Dec: down from 360 on 30 Nov and 377 on 25 Nov. <b>Credit followed vol down</b>, four sessions running. LIQUID owns the read.</span></div>
-        <div class="chan sv-watch"><span class="cn">Bond vol</span><span class="cv">90.55</span><span class="cd">MOVE on 1 Dec, <b>one source only</b> (the other refuses automated access and was switched off 1 Dec; Will&rsquo;s 7 Dec source list decides the replacement). 10-year 5.05%. BOND owns yields.</span></div>
-        <div class="chan sv-watch"><span class="cn">Positioning</span><span class="cv">Short</span><span class="cd">CFTC leveraged money net short 54,477 VIX futures, percentile 17.3 (report 24 Nov), less short than 72,916 the week before.</span></div>
-        <div class="chan sv-calm"><span class="cn">Oil vol</span><span class="cv">43.73</span><span class="cd">OVX/VIX 2.27, CALM on 1 Dec. Context for BRENT and HAWK.</span></div>
-        <div class="chan sv-calm"><span class="cn">Yen carry</span><span class="cv">CALM</span><span class="cd">RV10 5.19% on 2 Dec, well below WATCH 13.97%. USD/JPY 160.95. SAM owns policy.</span></div>
+        <div class="chan sv-calm"><span class="cn">Credit</span><span class="cv">360bp</span><span class="cd">High-yield spread, FRED first published for 8 Dec (363 on 7 Dec); 10 under VIOLET&rsquo;s 370 line. Credit has not followed vol up. LIQUID owns the read.</span></div>
+        <div class="chan sv-watch"><span class="cn">Bond vol</span><span class="cv">88.88</span><span class="cd">MOVE on 9 Dec from <b>one source only</b> (Yahoo); 93.51 on 8 Dec from two agreeing sources. The other source is stopped for good. Fell on the Fed decision. BOND owns yields.</span></div>
+        <div class="chan sv-watch"><span class="cn">Positioning</span><span class="cv">Stale</span><span class="cd">CFTC leveraged money net short 35,622 VIX futures, percentile 35.9, NORMAL (report 1 Dec). The CFTC site is stopped for automation; no newer report until a replacement source is found.</span></div>
+        <div class="chan sv-calm"><span class="cn">Oil vol</span><span class="cv">38.65</span><span class="cd">OVX/VIX 1.77, CALM on 8 Dec (warning 2.95): the Gulf attacks are not reaching stock vol. Context for BRENT and HAWK.</span></div>
+        <div class="chan sv-calm"><span class="cn">Yen carry</span><span class="cv">CALM</span><span class="cd">RV10 4.65% on 9 Dec. Yen options price an event (implied over realized 2.8 times) with USD/JPY 161. SAM owns policy.</span></div>
       </div>
       <div class="row-label">Instruments</div>
       <div class="instr">
-        <div class="ins"><span class="kind">Alert</span><div class="ins-body"><div class="in">Cheap-tail window</div><div class="id2">Three of four legs on the 1 Dec archive close: VVIX 89.93 (under 90 by 0.07), SKEW high, an event within 21 days. Missing: VIX at 16 or under. Opens only at four of four, and then it is your decision.</div></div><span class="status st-watch">ARMING · 3 OF 4</span></div>
-        <div class="ins"><span class="kind">Pre-reg</span><div class="ins-body"><div class="in">RED&rsquo;s SKEW test (RED-FT-10)</div><div class="id2">Firing since 14 Oct. Exit needs four closes under 140; SKEW has closed over 140 every session since 25 Nov (152.58 on 1 Dec). RED owns the grade.</div></div><span class="status st-watch">RED GRADED · FIRING</span></div>
-        <div class="ins"><span class="kind">Test</span><div class="ins-body"><div class="in">Credit-to-volatility</div><div class="id2">The 13 Oct to 17 Nov window closed without credit reaching its 368bp size line. Three sessions later, on 20 Nov, it printed 376bp: vol led, credit followed. Recorded, not regraded: Will ruled it a watch with no gate.</div></div><span class="status st-idle">CLOSED 17 NOV</span></div>
-        <div class="ins"><span class="kind">Rule</span><div class="ins-body"><div class="in">Regime-shift broadcast</div><div class="id2">Rising vol to high vol fired on the 20 Nov close (35.89); rising vol 23 to 30 Nov. <b>Rising vol to low vol on the 1 Dec close (19.26)</b>, sent to every desk and confirmed on Cboe&rsquo;s archive 2 Dec.</div></div><span class="status st-calm">LOW VOL · 1 DEC</span></div>
-        <div class="ins"><span class="kind">Rule</span><div class="ins-body"><div class="in">VVIX 120 and curve inversion</div><div class="id2">VVIX closed over 120 on 19 and 20 Nov only. The curve closed inverted 17 to 25 Nov, which armed VIOLET&rsquo;s test that VIX stays above 25 for 10 closes. It failed on the first, 27 Nov (23.81), as VIOLET expected (about 78%). The curve has been in normal order since.</div></div><span class="status st-idle">TEST FAILED 27 NOV</span></div>
-        <div class="ins"><span class="kind">Rule</span><div class="ins-body"><div class="in">VIX up 30% in 5 days, credit flat</div><div class="id2">Met 17 Nov and sent (vol moved alone). Not met on the 19 or 20 Nov windows: VIX +52% and +86%, but credit +32bp and +53bp, over the +25bp line. Credit is no longer flat.</div></div><span class="status st-idle">NOT MET · 20 NOV</span></div>
-        <div class="ins"><span class="kind">Pre-reg</span><div class="ins-body"><div class="in">Registered forecasts</div><div class="id2">All four from 6 Nov came true: VVIX under 100 (9 Nov), inversion over by 13 Nov (9 Nov), a VIX close of 30 or more by 20 Nov (25%, 20 Nov) and SKEW under 140 by 31 Dec (45%, 20 Nov). Open: a VIX close above 35.89 by 16 Dec (50%, frozen at registration; VIOLET&rsquo;s current view about 4%).</div></div><span class="status st-calm">4 TRUE · 1 OPEN</span></div>
+        <div class="ins"><span class="kind">Alert</span><div class="ins-body"><div class="in">Cheap-tail window</div><div class="id2">Two of four legs on the 8 Dec archive close: SKEW high and an event within 21 days. Missing: VVIX under 90 (100.78) and VIX at 16 or under (21.83). Opens only at four of four, and then it is your decision.</div></div><span class="status st-idle">DORMANT · 2 OF 4</span></div>
+        <div class="ins"><span class="kind">Pre-reg</span><div class="ins-body"><div class="in">RED&rsquo;s SKEW test (RED-FT-10)</div><div class="id2">Exit needs four closes under 140; SKEW closed 145.27 on 8 Dec, still over. RED owns the grade; this tile shows VIOLET&rsquo;s figure only.</div></div><span class="status st-watch">RED OWNS · OVER 140</span></div>
+        <div class="ins"><span class="kind">Test</span><div class="ins-body"><div class="in">Credit-to-volatility</div><div class="id2">The 13 Oct to 17 Nov window closed without credit reaching its 368bp size line; not reopened (360bp on 8 Dec). Will ruled it a watch with no gate.</div></div><span class="status st-idle">CLOSED 17 NOV</span></div>
+        <div class="ins"><span class="kind">Rule</span><div class="ins-body"><div class="in">Regime-shift broadcast</div><div class="id2">Low vol 1 to 3 Dec; <b>low vol to rising vol on the 4 Dec close (21.67)</b>, sent to every desk and confirmed on Cboe&rsquo;s archive; held on 7 and 8 Dec.</div></div><span class="status st-watch">RISING VOL · 4 DEC</span></div>
+        <div class="ins"><span class="kind">Rule</span><div class="ins-body"><div class="in">VVIX 120 and curve inversion</div><div class="id2">Neither met since 20 and 25 Nov. VVIX peaked 108.58 intraday on 9 Dec; the curve flattened to 1.0454 on 8 Dec, not inverted.</div></div><span class="status st-idle">NOT MET</span></div>
+        <div class="ins"><span class="kind">Rule</span><div class="ins-body"><div class="in">VIX up 30% in 5 days, credit flat</div><div class="id2">Not met: 23.26 on 7 Dec is +27.7% over the 2 Dec 18.21, and credit widened 12bp over the window.</div></div><span class="status st-idle">NOT MET · 7 DEC</span></div>
+        <div class="ins"><span class="kind">Pre-reg</span><div class="ins-body"><div class="in">Registered forecasts</div><div class="id2">Three open. VIX close under 20 on 10 Dec (40%; VIOLET now about 35% after Nvidia&rsquo;s filing). Any VIX close at 25 or more 7 to 11 Dec (25%; now about 20%). A close above 35.89 by 16 Dec (50% frozen; now about 5%).</div></div><span class="status st-watch">3 OPEN</span></div>
       </div>
       <div class="row-label">Posture and next decisions</div>
       <div class="split">
-        <div class="box flag"><h4>Position posture</h4><div class="posture-line">No trade proposed; $0 moved</div><p><b>The spike has faded and credit followed.</b> VIX 19.26, high-yield 351bp, correlation 14.42. In the three past fades this fast, VIX did not get back to 25 within a month. What has not faded: crash cover (SKEW 152.58) and rates (10-year 5.05%). VIOLET puts a second spike over 28 by 4 Dec at about 6%. TERRY graded its VIX leg not met; no structure. The backtested coiled-spring pattern is not met; it could arm about 17&ndash;18 Dec if SKEW holds near 151, the weaker post-spike kind (sent to TERRY 2 Dec). Convergence 28 of 50 (29 on 1 Dec, 33 on 27 Nov), a desk score, not a crash probability.</p></div>
+        <div class="box flag"><h4>Position posture</h4><div class="posture-line">No trade proposed; $0 moved</div><p><b>Event vol, not a second leg.</b> The Fed&rsquo;s hike was priced; its projections of two more hikes in 2027 were not. VIX rose to 22.80, then fell to about 21.08 as stocks rallied into the close. Nvidia filed its 10-Q at 16:41 ET: control weaknesses, no restatement; the stock was +1.35% after hours, so the &plusmn;7.2% its options priced to Friday should fall at Thursday&rsquo;s open. Credit (360bp) and correlation (17) have not joined. TERRY was told: options are priced at the size of the move, not cheap; no card asked. Convergence 28 of 50 (29 on 5 Dec), a desk score, not a crash probability.</p></div>
         <div class="box"><h4>Next decision points</h4><div class="sched">
-          <div class="ev"><span class="when">2 Dec</span><span class="what"><b>Today&rsquo;s close</b> (read next session): does VIX stay under 20, and does the nine-day premium move toward 1.05 before the testimony?</span></div>
-          <div class="ev"><span class="when">3 Dec</span><span class="what"><b>Huang Senate Banking testimony</b>, 10:00 ET (confirmed by VULCAN). Watch whether the nine-day premium rises over 1.05.</span></div>
-          <div class="ev"><span class="when">~4 Dec</span><span class="what"><b>Nvidia 10-Q deadline</b>, with the reported SEC accounting question open. VULCAN owns it.</span></div>
-          <div class="ev"><span class="when">16 Dec</span><span class="what">December VIX expiry; the open forecast resolves.</span></div>
-          <div class="ev"><span class="when">17&ndash;22 Dec</span><span class="what"><b>Coiled-spring window</b>: arms if SKEW holds near 151 while VIX stays under about 22.</span></div>
+          <div class="ev"><span class="when">10 Dec</span><span class="what"><b>Inflation report</b>, 08:30 ET, and Nvidia&rsquo;s options at the open; the &ldquo;VIX under 20&rdquo; forecast grades on that close. Huang&rsquo;s classified House Intelligence hearing the same day.</span></div>
+          <div class="ev"><span class="when">11 Dec</span><span class="what">The &ldquo;close at 25 or more&rdquo; forecast window ends. Federal funding lapses at midnight unless a stopgap passes.</span></div>
+          <div class="ev"><span class="when">16 Dec</span><span class="what">December VIX expiry; the 35.89 forecast resolves.</span></div>
+          <div class="ev"><span class="when">16&ndash;22 Dec</span><span class="what"><b>Coiled-spring window</b>: arms only if SKEW rises 10 points over five sessions while VIX and credit stay quiet; not met now.</span></div>
         </div></div>
       </div>
     </div>
@@ -314,13 +313,13 @@
     </div>
 
     <footer>
-      <span><b>Source dates matter.</b> Every gauge is the 1 Dec close on Cboe&rsquo;s daily archive, the publisher of record (VIX and SKEW posted by 2 Dec and matched the vendor close). Credit is 1 Dec, bond vol 1 Dec from one source, CFTC positioning the 24 Nov report.</span>
+      <span><b>Source dates matter.</b> Every gauge is the 8 Dec close on Cboe&rsquo;s daily archive, the publisher of record; 9 Dec figures are delayed quotes until Cboe posts. Credit is 8 Dec, bond vol 9 Dec from one source, CFTC positioning the 1 Dec report.</span>
       <span><b>Four gauges, one signal.</b> VIX, VVIX, SKEW and term structure all come from the same options market — when they move together that's one opinion, not four confirmations. The independent channels are what make a signal real.</span>
       <span>Internal desk reference. Orientation, not trade instruction.</span>
       <div class="sig">
         <span>VIOLET — Volatility &amp; Term Structure</span>
-        <span>Framework v4.1.13</span>
-        <span>Refreshed 2026-12-02</span>
+        <span>Framework v4.1.14</span>
+        <span>Refreshed 2026-12-09</span>
       </div>
     </footer>
 

@@ -14,11 +14,11 @@
 - **FOMC premium out; 10-Q and CPI premium still in:** VIX9D/VIX about 1.066 at the close (12/08 History 1.0705); NVDA 12/11 straddle **±7.20%** unchanged all day; QQQ 12/11 ±2.42%.
 - **MOVE 93.51 [12/08] → 88.88 [12/09, yfinance only]:** rates vol sold on the decision.
 
-**Nvidia 10-Q filed 16:41:29 ET** (EDGAR 0001045810-26-000101; 8-K Item 5.02 at 16:39:34 ET, event date 12/07; content VULCAN's). After hours: low 123.00 (−7.5%), high 135.67 (+2.0%) within minutes; **134.00 (+0.8%) at 16:43** vs 132.96. Options re-price at the 12/10 open; CPI 08:30 ET shares the session.
+**Nvidia 10-Q filed 16:41:29 ET** (EDGAR 0001045810-26-000101; 8-K Item 5.02 at 16:39:34 ET, event date 12/07; content VULCAN's). After hours: low 123.00 (−7.5%), high 135.67 (+2.0%) within minutes; **134.00 (+0.8%) at 16:43** vs 132.96. **Content (WALTER SIG-W-20261209-008, KB-VIO-433; VULCAN owns):** material weaknesses in internal control, FY2026 ICFR conclusion and PwC's ICFR opinion withdrawn from reliance, **no restatement**; revenue $115.8B. **NVDA 134.76 (+1.35%) at 17:31 ET** on 13M shares after hours: the restatement tail did not come. Options re-price at the 12/10 open; CPI 08:30 ET shares the session.
 
 **Skew (25-delta put minus call IV, 12/11):** NVDA 8.3 (12:58) → **10.8** (close); QQQ 8.1 → 7.3 (dip to 4.9 at 14:10). Downside for the 10-Q window got dearer late; QQQ's did not build. First reads; no stored history (QUBE packets).
 
-**Forward view (unscored):** VIO-PRED-12 (close under 20.00 on 12/10) **about 30%**; VIO-PRED-13 (any close 25.00 or higher 12/07 to 12/11) **about 20%** (was 30%). If the after-hours move holds near flat and CPI prints at the centre, the front premium comes out and VIX 19.5 to 21 by the 12/10 close is the likeliest branch (about 55%); a weak 10-Q read overnight or core CPI 0.4 points to 23 to 25 (about 25%).
+**Forward view (unscored):** VIO-PRED-12 (close under 20.00 on 12/10) **about 35%** (30% at the close; raised 17:3x ET on the no-restatement 10-Q and +1.35% after hours); VIO-PRED-13 (any close 25.00 or higher 12/07 to 12/11) **about 20%** (was 30%). If the after-hours move holds near flat and CPI prints at the centre, the front premium comes out and VIX 19.5 to 21 by the 12/10 close is the likeliest branch (about 55%); a weak 10-Q read overnight or core CPI 0.4 points to 23 to 25 (about 25%).
 
 **What would change my mind:** COR1M over 25 (17.07 [12/08 History]); VVIX over 120; first-published HY at 370 or more; NVDA's 12/11 move not falling at the open; OVX/VIX toward 2.95 (1.77 [12/08]).
 
