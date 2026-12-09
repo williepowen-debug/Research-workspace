@@ -18,6 +18,7 @@
 |---|---|---|---|---|
 | Fannie Mae · CFTC flat file · Cboe quote service · UKMTO · Federal Register site · Stooq · FFIEC website · FEMA · S&P Global · Baker Hughes | challenge, CAPTCHA, block page or a browser-style refusal on record, each cited in the pass's `ELIGIBILITY.md` | 12/04 | per the report | `PROME/reports/2026-12-04_one-try-pass/REPORT.md` |
 | Bloomberg | paywall, and a direct 403 | 12/02 | OSPREY, LIQUID | `PROME/reports/2026-12-04_refusal-list/REPORT.md` row 10 |
+| www.bls.gov (the BLS website; schedule pages) | HTTP 403 with a BLS "Access Denied" page ("bot activity that doesn't conform to BLS usage policy is prohibited") to the browser-style name, one request each to two schedule pages, 12:45 ET | 12/09 | HENRY | `PROME/inbox/processed/2026-12-09_from-HENRY_bls-stop-and-housekeeping.md` § 1. Use OMB's release-date schedule (whitehouse.gov PDF) or WALTER's reads for dates. WALTER read the December list on 12/08 by a client not established |
 | opec.org | Cloudflare 403 on the root page and the press-release list since 11/01; single release pages are inside the stop (PROME's reading, 12/05) | 12/05 | BRENT | D:L1465 state cell, 12/05 16:11 ET |
 | saudiexchange.sa | Akamai Access Denied page | 12/05 | BRENT | PROME/inbox/processed/2026-12-05_from-BRENT_ghawar-night7-count.md |
 | ukmto.org | Cloudflare block page | 12/05 | FALCON | PROME/inbox/processed/2026-12-05_from-FALCON_f16-fujairah-card-001.md |
@@ -76,4 +77,4 @@ Claude Code's WebFetch tool sends a plain client name (`Claude-User (claude-code
 | FERC file download | refuses this box (WATT, a known wall). |
 | Miami-Dade records application | untested; the host answered 200 with a placeholder page (DEWEY 12/05). |
 | EIA legacy weekly petroleum files | 403 "outside of a release window", EIA's own page, while the modernized files answered 200 (BRENT's routine 12/09). BRENT classes it (D:L1565). |
-| NOAA tide service · api.nasdaq.com · BLS website | a rate limit after a burst, a timeout, a site that wants a contact string: not refusals (12/04 one-try pass). |
+| NOAA tide service · api.nasdaq.com · api.bls.gov | a rate limit after a burst, a timeout, a site that wants a contact string: not refusals (12/04 one-try pass). The BLS website itself (www.bls.gov) is STOPPED since 12/09 (above); api.bls.gov is a separate host, not contacted 12/09. |
