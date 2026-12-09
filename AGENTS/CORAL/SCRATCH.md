@@ -56,4 +56,4 @@
 
 ## MAIL STATE
 
-`inbox/` top-level: empty · `inbox/WALTER/`: empty at 20:34 ET · outbound: none. Closeout checks 20:34 ET: orphan clean; corrections rc 0; consumer check on 59.3% → 48 hits, none about the amendment (SEC filing text), no packet; ledger nudge = KB only changed (others untouched, nothing to refresh); weekday claim check clean.
+`inbox/` top-level: empty · `inbox/WALTER/`: SIG-W-20261208-022 arrived after 20:34, drained 21:2x ET (noted; row 16 Brevard → KB ML-CORAL-236), empty after · outbound: none. **Final closeout 21:2x ET (Will "lets close out here CORAL"), step 19 as rewritten tonight:** 1b orphan clean · 1c consumer: no figure superseded since 20:34, no-op · 1c-bis ledger nudge: KB changed and committed; FL_ENROLLMENT, PREDICTIONS and FLOOD_EVENTS unchanged, no refresh owed · 1d no auto-memory written, no-op · 1e weekday check clean · read cap rc 0 · corrections rc 0. Earlier closeout (20:34): Closeout checks 20:34 ET: orphan clean; corrections rc 0; consumer check on 59.3% → 48 hits, none about the amendment (SEC filing text), no packet; ledger nudge = KB only changed (others untouched, nothing to refresh); weekday claim check clean.

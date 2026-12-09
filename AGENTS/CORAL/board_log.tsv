@@ -295,3 +295,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-08T12:23:52-05:00	SIG-W-20261208-009	info-only	INBOX_WALTER	row 11 Cocoa 17.35 above line at 15:15Z 12/8
 2026-12-08T12:23:52-05:00	SIG-W-20261208-011	noted	INBOX_WALTER	Toll names Florida stronger (call summary); HOMER packet 12/08 frames it as weak evidence on FL whole, fair on top tier -> KB ML-CORAL-233
 2026-12-08T12:23:52-05:00	SIG-W-20261208-014	noted	INBOX_WALTER	row 6 Governor's office circulating Amendment 3 implementing drafts (snippet) -> KB ML-CORAL-233; feeds 3/2/2027 session row
+2026-12-08T21:20:50-05:00	SIG-W-20261208-022	noted	INBOX_WALTER	row 16 Brevard school closures/layoffs on budget shortfall (titles) -> KB ML-CORAL-236, rival: enrollment not Amendment 3 (schools excluded); rate decreases already ML-CORAL-234; other 21 rows other desks'
