@@ -294,3 +294,32 @@ Will asked for the easy fixes from `reports/2026-10-21_desk-sweep.md`.
 - **Change:** `CBOE_DELAYED_QUOTES_DISABLED = True`; `_fetch_cboe` returns an error before any request is built. `auto` now falls straight to the vendor chain and says why; `cboe` fails. The one-off script exits at import. Tested 16:04 ET 11/30: the function returns "DISABLED … no request sent"; the script exits with its message.
 - **Reads that lose their input:** (1) the PUBLISHED gamma map (`--publish` accepts only a Cboe chain): UNAVAILABLE until a permitted source exists; the vendor chain read continues as an unpublished display. (2) The `_VIX` `last_trade_time` settle-stamp proof (LESSONS [Data] VIX rule): replaced by the Cboe `VIX_History.csv` close (history CSVs still answer a plain request, HENRY 11/29). (3) Chain open-interest vintage checks: UNAVAILABLE.
 - Re-enable only on Will's word that the site permits automated access; never with a different client name or address.
+
+## 2026-12-09 — charter trims K38–K52 applied (DAEDALUS WQ-678 Changelist B, optional)
+
+Source: `inbox/processed/2026-11-12_from-DAEDALUS_WQ678-harness-lines.md` (WQ-678 A, Will 2026-11-12). Carried in STATUS since 11/13; done at the 12/09 boot (Will: "work through housekeeping"). Every change removes or replaces text; no rule, check or step added. `CLAUDE.md` 38,341 → 30,653 B. Removed history is recoverable with `git show <this commit>^:AGENTS/HENRY/CLAUDE.md`.
+
+| id | disposition |
+|---|---|
+| K38 | APPLIED: struck "acute theater signals go direct to BRENT with HAWK cc'd" (contradicted the WALTER rule) |
+| K39 | NO-OP: step 10 already carries the amendment-11 hash-equality pin (rewritten under WQ-719 A / WQ-721 A) |
+| K40 | APPLIED: "explicit file paths under `AGENTS/HENRY/` (never `git add` the directory)" |
+| K41 | APPLIED: "actionable trade signals" → "positioning reads (trade construction → TERRY)"; "active positions" dropped from boot step 1 |
+| K42 | APPLIED: self-ruling record moved verbatim below; digest row stays in `AGENTS/SELF_RULINGS.tsv` |
+| K43 | APPLIED: 7/29 example and eval-wiring history struck from step 3c |
+| K44 | APPLIED: step 3b reduced to the WATT power-cost input line |
+| K45 | APPLIED: step 3e first-run and wiring history struck; command, receipt fields and the echoed-name check kept |
+| K46 | APPLIED: dead board_log bootstrap clause struck |
+| K47 | APPLIED: post-mortems struck at MAIL why-paragraph, VX freeze, 0DTE, USD/JPY re-key, cascade demotion, the A1 VX-pointer line, retired-levels history; each live rule kept |
+| K48 | APPLIED: FILES rows cut to status + successor (Beige Book, KB, VX, FLOW, THESIS_VALIDATION, scripts, ML.tsv, TRADE.md) |
+| K49 | APPLIED: signal-vs-packet line aligned with § Write-back 7; SIGNALS.md row is a log beside the WALTER packet (carve-out ②) |
+| K50 | APPLIED: "web_search" → "fetch.py, FRED, or the runtime's available fetch tool" |
+| K51 | APPLIED: names the republish route and "record NOT RUN" if the runtime cannot republish |
+| K52 | APPLIED: duplicate 250-line rule struck; FILES row points at the root byte budget |
+
+### K42 record, moved verbatim from charter step 3d
+
+> **SELF-RULED 2026-08-23 (DELEGATION_TIER):** should the mechanical general-inbox-at-boot step be a numbered, obligatory boot step, as the WALTER-lane half already is at 3a?
+> → **Yes — the triage rule existed and was not binding, so it listed and nobody acted.** Tests 1-5 PASS (1 SCOPE: this file only · 2 REVERSIBILITY: one file to undo · 3 NO-CAPITAL: gates, sizes, prices and exits nothing · 4 ANTI-SELF-SERVING: reading my own inbox more makes my falsifiers **easier** to trigger and moves no threshold — see the evidence below · 5 DATA-VS-INSTRUMENT: the subject is HENRY's own boot process, not a property of the world). Riders: **R1** dated · **R2** n/a — this ADDS a step and supersedes no text; the §MAIL triage block is unchanged and stays canonical · **R3** no confidence, probability or weight moved in this edit. Authority: `PROME/WILL_QUEUE.md` row 12, dispatched 2026-08-16; tier adopted by Will in-session 2026-08-07 (forum slate S8). Digest row: `AGENTS/SELF_RULINGS.tsv`.
+> **The evidence, and it is against me:** on 2026-08-23 boot step (f) flagged **21 of 28** packets, oldest **20 days** unread. I opened **none** of them at boot — the rule said triage, not act. Draining them produced **four corrections to my own live surfaces**: a July NFP recorded on a Will-facing file as *"benign = nothing"* when it printed **−23,000** with **−103K** in revisions; a VIX kill leg described as satisfied once when it was satisfied on **five** sessions; a Brent settle wrong by **$0.50** on three surfaces; and **three silent-failure defects in my own `boot.py`**. Every one of those sat in the flagged list. **The detector was never the gap — the obligation was.**
+
