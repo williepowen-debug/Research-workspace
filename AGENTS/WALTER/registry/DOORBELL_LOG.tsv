@@ -1126,3 +1126,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-08	FALCON	SIG-W-20261208-019	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: FALCON not in ListAgents; worked 12/8 (consumed 006, 008, 013 at its weekly review), so leg 3b dark 0d; no decaying named referent (no production asset)	NA	NA		
 2026-12-08	FALCON	SIG-W-20261208-020	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: self-correction, same basis as 019	NA	NA		
 2026-12-08	CYPHER	SIG-W-20261208-021	NONE	DARK	NO	NOT DOORBELLED: CYPHER dark until its Thu 12/10 rows (ORCH_LOG receipt 12/8); IMMEDIATE by the v0.49 class letter but the outage ended about 12/2, nothing decays before 12/10; PROME told by message, its call	NA	NA		same disposition as 017
+2026-12-08	VULCAN	SIG-W-20261208-027	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: worked 12/8; wake already registered at the 10-Q filing (DOCKET line 322); 027 weakens 018 rather than adding urgency	NA	NA		same disposition as 018
+2026-12-08	BROCK	SIG-W-20261208-028	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: worked 12/8; ROUTINE structural rule, effective 65 days after Federal Register publication, nothing decays before its next session	NA	NA		

@@ -2668,3 +2668,6 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-09T03:06:26Z	SIG-W-20261208-024	WALTER evening sweep	Kingdom Tower Riyadh hit, 13 wounded (Civil Defense); supersedes 019	PRIORITY	FALCON	BRENT,HAWK,SAM,HANS,NEXUS,LIQUID,RED,PROME	0.85
 2026-12-09T03:06:26Z	SIG-W-20261208-025	WALTER evening sweep	House CR to March 19 unveiled 12/8; Senate broader deal pending; lapse 12/12 00:00	PRIORITY	HAWK	HENRY,OSPREY,FALCON,LABOR,PROME	0.8
 2026-12-09T03:06:26Z	SIG-W-20261208-026	WALTER evening sweep	Asia open lower ~1%; Iran mine claims; Nvidia no 10-Q yet	ROUTINE		SAM,ZHAO,FALCON,VULCAN,AEOLUS,CORAL	0.6
+2026-12-09T03:33:30Z	SIG-W-20261208-027	WALTER dig	PwC rumor = X posts only; no 10-Q at 03:32Z; Huang Form 4 corrected 12/2	PRIORITY	VULCAN,TERRY	RED,HENRY,BROCK	0.75
+2026-12-09T03:33:30Z	SIG-W-20261208-028	WALTER dig	DOL 401(k) DIA selection rule final 12/8; optional safe harbor; effective FR+65d	ROUTINE	BROCK	SHADE,OSPREY,PROME	0.85
+2026-12-09T03:33:30Z	SIG-W-20261208-029	WALTER dig	Fidelity outage unconfirmed; BLS calendar matches HENRY lapse map	ROUTINE		CYPHER,HENRY,HAWK	0.6
