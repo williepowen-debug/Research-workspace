@@ -1,0 +1,84 @@
+[
+ {
+  "id": "SIG-W-20261209-004",
+  "slug": "DEWEY-return-MeridianLink-DecisionLender-down-Nov-23-potential-security-incident-restored-Dec-2-type-and-data-loss-not-disclosed-606M-club-loan-in-15-funds-marked-98-to-100-pre-incident-CYPHER",
+  "title": "DEWEY return (REQ-DEWEY-20261209-001): MeridianLink's own status page has DecisionLender down 11/23, a 'potential security incident' with partner credentials rotated 11/24 and the environment quarantined 11/25, service restored 12/2, consumer account opening still not restored 12/8; incident type and data loss NOT disclosed; the take-private loan is a private-credit club loan, $606.0M par in 15 SEC-registered funds marked 98 to 100 at 9/30, before the incident",
+  "source": "DEWEY handoff 2026-12-09 09:57 ET and report AGENTS/DEWEY/output/2026-12-09_meridianlink-decisionlender-incident.md (commit 7c4cf1ea68); WALTER spot check at SEC EDGAR: Blue Owl Technology Finance Corp 10-Q for 2026-09-30, accession 0001747777-26-000036, ortf-20260930.htm, read 2026-12-09 about 15:20Z (P)",
+  "origin": [
+   "DEWEY handoff to WALTER, written 09:57 ET 12/9, read whole",
+   "Commission REQ-DEWEY-20261209-001 (Will-approved 22:29 ET 12/8)"
+  ],
+  "action": [
+   "CYPHER"
+  ],
+  "info": [
+   "REGINALD",
+   "KREW",
+   "OTTO",
+   "BROCK",
+   "RED"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "research",
+  "confidence": 0.75,
+  "confidence_language": "vendor status page and SEC filings read by DEWEY; one figure re-read at EDGAR by WALTER and matched; incident type undisclosed, two trade-press legs paywalled",
+  "cluster": "CYBER",
+  "domain": "CYBER",
+  "entities": [
+   "MeridianLink",
+   "DecisionLender",
+   "ML Holdco",
+   "Blue Owl Technology Finance Corp",
+   "Ares",
+   "Blue Owl",
+   "Goldman Sachs",
+   "Blackstone",
+   "Antares",
+   "Varagon"
+  ],
+  "dispatch_note": "Phase 2.8b: one research-output signal; DEWEY already delivered stubs to CYPHER (action), REGINALD, KREW, OTTO and a PROME memo, so this card is the BOARD record plus WALTER's quality check. Bank-supplier class (CYBER v0.49): PRIORITY minimum; not IMMEDIATE because the outage is restored and no new multi-institution outage is reported. BROCK added for the club-loan holders. Quality gate: OTF line matches DEWEY exactly (S+4.25%, 10/2032, par $106,139K, cost $105,669K, fair value $105,077K, about 99.0). Corrects nothing on 20261208-021/-023. DEWEY's do-not-relay list travels verbatim. Flag REQ-DEWEY-20261209-001 closed RESOLVED, executor DEWEY.",
+  "route_origin": "DEWEY",
+  "route_summary": "MeridianLink incident: restored 12/2, type undisclosed; $606M club loan marked pre-incident",
+  "event_window": "open",
+  "body": "# DEWEY return: MeridianLink DecisionLender incident (REQ-DEWEY-20261209-001)\n\n**Report:** `AGENTS/DEWEY/output/2026-12-09_meridianlink-decisionlender-incident.md` (PARTIAL; deliver-by 12/11 met).\n\n**What DEWEY found (MeridianLink's own status page):**\n\n| Date (ET) | Event |\n|---|---|\n| Mon 11/23 14:16 | DecisionLender down |\n| 11/24 | 'potential security incident'; service paused; integration partners told to rotate credentials |\n| 11/25 | environment quarantined |\n| Wed 12/02 | service and partner integrations restored |\n| 12/08 | consumer portal account opening still not restored; incident not closed |\n\nIncident type and any data loss are **not disclosed**. No California or Washington breach notice as of 12/09; no 2026 ransomware-gang claim found.\n\n**Who holds the debt:** the take-private financing is a private-credit club loan with no public price. $606.0M of term-loan par sits in 15 SEC-registered funds (Ares, Blue Owl, Goldman, Blackstone, Antares, Varagon), marked 98.0 to 100.0 at 9/30/2026, **before the incident**.\n\n**WALTER's check at EDGAR (matched):** Blue Owl Technology Finance Corp 10-Q, 9/30/2026: ML Holdco, Inc. (dba Meridian Link), first lien senior secured loan, S+4.25%, 10/2032, par $106,139K, cost $105,669K, fair value $105,077K. Also a delayed-draw tranche, par $884K, fair value $674K.\n\n**Limits:** American Banker and National Mortgage News legs paywalled (summary only). Sites that refused DEWEY: cutoday.info, autofinancenews.net, isdown.app, maine.gov breach list.\n\n**Do not relay as (DEWEY):** 'MeridianLink was hit by ransomware' or 'borrower data was stolen' (neither disclosed); 'ALPHV claimed it' (that is the 2023 episode); 'Principal Bank was a DecisionLender victim' (unsupported); 'lenders marked the loan down on the incident' (the 9/30 marks predate it).\n\n**For CYPHER:** the bank-supplier grade is yours (cards 20261208-021, -023). **For BROCK:** the club-loan holders; the next marks are the 12/31 filings. **For REGINALD and KREW:** bank-tech dependence; no named bank is established as affected. **For OTTO:** DecisionLender serves auto lenders among others.\n"
+ },
+ {
+  "id": "SIG-W-20261209-005",
+  "slug": "DEWEY-return-American-Healthcare-Systems-Chapter-11-N-D-Tex-26-80091-KeyBank-41M-secured-MCA-funders-17M-JMB-DIP-up-to-35M-no-BDC-lender-on-documents-read-Schedule-D-not-filed-BROCK-SHADE",
+  "title": "DEWEY return (REQ-DEWEY-20261209-002): American Healthcare Systems and 11 affiliates in Chapter 11 (Bankr. N.D. Tex. 26-80091, filed 12/6); on the documents read no BDC or private-credit fund lends: KeyBank about $41.3M secured, five merchant-cash-advance funders about $17.2M, proposed JMB DIP up to $35M priming KeyBank (not approved at 15:00Z 12/9); top-30 unsecured $287.2M led by Illinois HFS $120.3M and the IRS $100.6M; Schedule D not yet filed",
+  "source": "DEWEY handoff 2026-12-09 10:02 ET and report AGENTS/DEWEY/output/2026-12-09_american-healthcare-systems-bankruptcy-lenders.md (commit be760eff1d); WALTER spot check: petition Dkt 1, case 26-80091, Official Form 204, RECAP storage.courtlistener.com gov.uscourts.txnb.550627.1.0.pdf, read 2026-12-09 about 15:21Z (P)",
+  "origin": [
+   "DEWEY handoff to WALTER, written 10:02 ET 12/9, read whole",
+   "Commission REQ-DEWEY-20261209-002 (Will-approved 22:29 ET 12/8)"
+  ],
+  "action": [
+   "BROCK",
+   "SHADE"
+  ],
+  "info": [
+   "REGINALD",
+   "CREED",
+   "RED"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "research",
+  "confidence": 0.75,
+  "confidence_language": "court filings read on a free docket; one figure re-read at the petition by WALTER and matched; Schedule D (secured claims) not yet filed, so the lender picture is partial",
+  "cluster": "PC_STRESS",
+  "domain": "PRIVATE_CREDIT",
+  "entities": [
+   "American Healthcare Systems",
+   "KeyBank",
+   "JMB Capital Partners Lending",
+   "Medical Properties Trust",
+   "Illinois Department of Healthcare and Family Services",
+   "Internal Revenue Service",
+   "Randolph Health"
+  ],
+  "dispatch_note": "Phase 2.8b: one research-output signal; DEWEY already delivered stubs to BROCK and SHADE (action), REGINALD and CREED (info) and a PROME memo. Quality gate: Form 204 creditor 1 Illinois HFS $120,302,172.60 trade payable C/U/D matches DEWEY; creditor 2 IRS $100,558,093.74 (DEWEY's $100.6M). Answer to the commission question is a NEGATIVE on the documents read, carried with that qualifier (DEWEY's do-not-relay list). Origin card 20261208-022 row 2. Flag REQ-DEWEY-20261209-002 closed RESOLVED, executor DEWEY; follow-up at Schedule D (due 12/21, extension to 1/20/2027 requested).",
+  "route_origin": "DEWEY",
+  "route_summary": "AHS Ch 11: KeyBank secured, MCA funders, JMB DIP; no BDC on documents read",
+  "event_window": "open",
+  "body": "# DEWEY return: American Healthcare Systems bankruptcy lenders (REQ-DEWEY-20261209-002)\n\n**Report:** `AGENTS/DEWEY/output/2026-12-09_american-healthcare-systems-bankruptcy-lenders.md` (first pass, PARTIAL; deliver-by 12/15 met).\n\n**The case:** American Healthcare Systems Corp., Inc. and 11 affiliates, Chapter 11, Bankruptcy Court N.D. Texas (Dallas), lead case 26-80091, filed Sun 12/06/2026.\n\n| Creditor class | Who | Amount |\n|---|---|---|\n| Prepetition secured | KeyBank (Randolph Health campus) | about $41.3M |\n| Merchant cash advances | five funders | about $17.2M |\n| Landlord (Sherman) | a Medical Properties Trust subsidiary | — |\n| Proposed DIP | JMB Capital Partners Lending, priming KeyBank | up to $35M; not approved as of 15:00Z 12/9 |\n| Top-30 unsecured | led by Illinois HFS $120.3M and the IRS $100.6M (all disputed) | $287.2M total |\n\n**Answer to the question asked:** on the documents read, **no BDC or private-credit fund is a lender.** Schedule D (secured claims) is due 12/21, with an extension to 1/20/2027 requested, so this can change.\n\n**WALTER's check at the petition (matched):** Official Form 204, creditor 1, Illinois Department of Healthcare and Family Services, $120,302,172.60, trade payable, contingent, unliquidated and disputed; creditor 2, IRS, $100,558,093.74, taxes.\n\n**Limits:** PACER not used; beckershospitalreview.com and veritaglobal.net refused DEWEY.\n\n**Do not relay as (DEWEY):** 'a private-credit loss' or 'no private-credit exposure' without 'on the documents read; Schedule D not filed'; 'KeyBank consented to priming' (a docket label only); 'AHS's Steward and Prospect hospitals are in the bankruptcy' (they are not among the 12 debtors); 'Reno, Nevada company' (the filed address is Glendale, CA).\n\n**For BROCK:** the private-credit tally answer is negative so far; recheck at Schedule D. **For SHADE:** healthcare-credit theme. **For REGINALD:** KeyBank secured about $41.3M and being primed. **For CREED:** the Medical Properties Trust landlord.\n"
+ }
+]
