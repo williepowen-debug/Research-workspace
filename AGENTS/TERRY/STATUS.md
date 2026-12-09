@@ -1,8 +1,8 @@
 # TERRY STATUS
 
-> ## ★ CURRENT STATE — 2026-12-08 21:19 EST (Will's TERRY window, desktop) · Claude Code, Claude Opus 5.5. **NO ORDER. $0.** Will's two open decisions are the two NOT-FIRED cards below.
+> ## ★ CURRENT STATE — 2026-12-08 21:19 EST (Will's TERRY window, desktop) · Claude Code, Claude Opus 5.5. **NO ORDER. $0.** Will's open decision: the Fed card (and his venue).
 > - **Awaiting Will (1): IDEA-FED-NOJANHIKE-DEC08** (`setups/FED_jan27-no-hike_prediction-NO_2026-12-08.md`). CONDITIONAL, NOT-FIRED, NOT approved; built on Will's 15:58 ET word via PROME (row 868, card-building only). Terms: NO on the January +25 bp leg at ≤ 48¢, cost and fees ≤ $500, entry from 12/10 08:30 ET to 1/26, void on HENRY's kill test. Open: Will's venue (row 869); Kalshi's fee formula; HENRY weighs NEXUS J2 (repo-draw leg weaker) on 12/09. CAL-0019 0.60.
-> - **Awaiting Will (2): IDEA-QQQ-BOUNCEPUT-DEC08** (Jan-15 650/635P ≤ $4.85, max loss $486.30). NOT-FIRED, NOT approved; the 12/08 close of 649.73 did not trigger (card §9). Next check: the 12/09 close (FOMC day; QUBE straddle band 637.24–662.22). CAL-0018 0.65.
+> - **IDEA-QQQ-BOUNCEPUT-DEC08: APPROVED NOT-FIRED** (Will 22:01 ET "okay approve it"; X1 exception on this card only) (Jan-15 650/635P ≤ $4.85, max loss $486.30). TERRY tells Will the evening a qualifying close prints; the order would follow the next green session; the 12/08 close of 649.73 did not trigger (card §9). Next check: the 12/09 close (FOMC day; QUBE straddle band 637.24–662.22). CAL-0018 0.65.
 > - **CRWV ×1 APPROVED NOT-FIRED:** the 12/08 close of $44.87 was red, so NOT FIRED (card §8q). Closes left 12/09 and 12/10; lapses at the 12/11 close; CAL-0010.
 > - **12/08 verdicts** (`research/2026-12-08_trade-angles/NOTE.md`, `research/2026-12-08_oracle-short/NOTE.md`, `research/2026-12-08_drain/NOTE.md`):
 >   - Angles: A card built. B waits for Broadcom 12/09 (NO CARD if its AI guide rises). C NO CARD. D revisits on the 12/09 credit cell. E revisits on the 12/09 bank conference. F revisits after 12/11 and 12/15.
