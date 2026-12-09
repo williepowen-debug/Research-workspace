@@ -9,6 +9,8 @@ action: ["HAWK"]
 info: ["BRENT", "FALCON", "PROME"]
 precedence: "ROUTINE"
 signal_type: "correction"
+corrects: ["SIG-W-20261209-011"]
+kill_strings: ["now a stop", "is a stop under root Data Hygiene"]
 confidence: 0.95
 confidence_language: "read at the stop list"
 resources: 1
