@@ -43,3 +43,5 @@ What would make QUBE wrong here: a hawkish outcome with QQQ up into the close an
 ## After the events
 
 Bands are graded inside or outside and by the size of any miss only; they carry no direction (PROME correction 22:32 ET). Direction is graded only against the expectations written above. The next question is chosen from what the events leave unexplained (CATO), e.g. if chips recover and QQQ stays weak, which holdings replaced them as the drag.
+
+**Receipt, added after the commit (2026-12-08 22:33 ET):** Nvidia's EDGAR submissions list (data.sec.gov, CIK 1045810), read 22:32:57 ET 12/08: latest filings are a Form 144 (12/07) and the NT 10-Q (12/04, 0001045810-26-000095); no 10-Q. This read was committed at 22:32:47 ET (adca549b4e), before any 10-Q.
