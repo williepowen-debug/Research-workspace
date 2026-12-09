@@ -598,3 +598,13 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-08T15:37:20-05:00	SIG-W-20261208-010	noted	INBOX_WALTER	Brighthouse follow-up: financing not regulator refusal; no fund-side second case -> KB-BRK-592
 2026-12-08T15:37:20-05:00	SIG-W-20261208-014	acted	INBOX_WALTER	#1 Cliffwater cap claim -> read the N-CSRS filed 12/7 at primary: Q3 15.98% requested, 5% paid, KB-BRK-589; #7 WAL agent on Chicago Atlantic BDC revolver -> KB-BRK-592
 2026-12-08T15:37:20-05:00	SIG-W-20261208-015	acted	INBOX_WALTER	#3 FT 'Investment-grade inflation' (summary only) -> KB-BRK-592 and the forward-look memo (rated lease notes, SpaceX KBRA A- prelim); rows 1-2 VULCAN's
+2026-12-09T17:11:35-05:00	SIG-W-20261208-018	info-only	INBOX_WALTER	Nvidia PwC resignation claim, unsourced; VULCAN's. Superseded by -008 (10-Q filed, no Item 4.01)
+2026-12-09T17:11:35-05:00	SIG-W-20261208-022	noted	INBOX_WALTER	row 1 superseded by -028 -> KB-BRK-598; rows 11, 12 (data-center junk issuance; BlackRock CFO, Australia flows) -> KB-BRK-599; row 4 CoreWeave claim intake only; other rows other desks'
+2026-12-09T17:11:35-05:00	SIG-W-20261208-027	info-only	INBOX_WALTER	Nvidia PwC rumor trace and Form 4 correction; VULCAN's
+2026-12-09T17:11:35-05:00	SIG-W-20261208-028	acted	INBOX_WALTER	DOL 401(k) selection rule: answered in KB-BRK-598 (no change to the retail-inflow leg before mid-2027 or to the redemption-pressure read; watch the Federal Register date)
+2026-12-09T17:11:35-05:00	SIG-W-20261209-003	noted	INBOX_WALTER	row 23 Applied Digital $1.49B senior secured notes -> KB-BRK-599 (combo:ai-financing-repricing); rest other desks'
+2026-12-09T17:11:35-05:00	SIG-W-20261209-004	acted	INBOX_WALTER	MeridianLink club loan $606.0M in 15 funds, OTF $106.1M par at 9/30 pre-incident -> KB-BRK-599; next marks 12/31
+2026-12-09T17:11:35-05:00	SIG-W-20261209-005	acted	INBOX_WALTER	American Healthcare Systems Ch 11: no BDC/PC lender on documents read -> KB-BRK-599; recheck Schedule D 12/21
+2026-12-09T17:11:35-05:00	SIG-W-20261209-007	noted	INBOX_WALTER	FOMC +25bp 4.00-4.25: OTF NII +~$0.008/qtr on KB-BRK-477, gap not closed -> KB-BRK-599
+2026-12-09T17:11:35-05:00	SIG-W-20261209-008	acted	INBOX_WALTER	Nvidia 10-Q read at EDGAR: new neocloud capital-raising language, $118.0B guarantees -> KB-BRK-595, FLOW-BRK-012, memo and TERRY packet
+2026-12-09T17:11:35-05:00	SIG-W-20261209-009	info-only	INBOX_WALTER	Broadcom VULCAN's; HY 3.60 vs LIQUID 3.76 marker LIQUID's; close scan read, nothing fired
