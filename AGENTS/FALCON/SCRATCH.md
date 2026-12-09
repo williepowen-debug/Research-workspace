@@ -18,7 +18,8 @@ B 1 / C 14 / D 85 HELD (KB-666); convergence 43/50; census of losses 7. FAL-08..
 1. **12/12** last day the 11/29 FAL-09 span can reach 5; US statements dated 12/12+ conditional (funding lapse 00:00 12/12 unless a CR passes).
 2. **12/14, 12/15, 12/16** grade the unscored views (12/07 view to 12/14; 12/08 Qatar views to 12/15; 12/09 Riyadh views to 12/16).
 3. **12/15** weekly review + GATE-FALCON-001 grade (data through 12/14). **12/16** combo review. **12/20** Israeli window. **12/31** FAL-08..12, EXIT rewrite + charter pass.
-4. LESSONS (75%) and MEMORY (73%) sit near the rotate trigger: rotate before the next append to either.
+4. File card SIG-W-20261209-003 to inbox/WALTER/processed/ (git mv) once WALTER has committed it; it is already integrated (KB-667).
+5. LESSONS (75%) and MEMORY (73%) sit near the rotate trigger: rotate before the next append to either.
 
 ## OPEN THREADS / WATCHES
 - 🔴 Hull campaign off Musandam and the UAE east-coast anchorages; Qatar blames Iran, wrote to the UN 12/08, still mediating.
@@ -29,7 +30,7 @@ B 1 / C 14 / D 85 HELD (KB-666); convergence 43/50; census of losses 7. FAL-08..
 FAL-08 75%, FAL-09 40% (2 of 5), FAL-10 12%, FAL-11 20%, FAL-12 10%, all 12/31. No Will decision pending on this desk.
 
 ## MAIL STATE
-Inbox 0 top-level + 5 WALTER -> 0 (inbox_census). Cards 019, 020, 024 acted; 025, 026 info-only. BOARD scan: no other unlogged FALCON rows 12/08-12/09. Packets out: TERRY; PROME memo.
+Inbox 0 top-level + 5 WALTER -> 0 top-level + 1 WALTER (inbox_census). Cards 019, 020, 024 acted; 025, 026 info-only (all filed). Card SIG-W-20261209-003 arrived mid-session: integrated (KB-667, board_log) but NOT filed: WALTER had not committed it (untracked). BOARD scan: no other unlogged FALCON rows 12/08-12/09. Packets out: TERRY; PROME memo.
 
 ## PENDING PUSH / GIT
 Commits by exact path; NO push (PROME pushes).
