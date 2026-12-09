@@ -1,0 +1,39 @@
+# Source: https://www.cftc.gov/filings/orgrules/rules10142633445.pdf (KalshiEX LLC, Event Contracts Taker Rebate Program, self-certified 2026-10-14), fetched 2026-12-09T19:09Z, research-bot/1.0, HTTP 200. Excerpt around the base taker fee.
+atically  equivalent  to  the  Eligible Participant's aggregate exchange 
+fees  generated  divided  by  the Exchange's general taker fee factor. Reaching a given Rebate 
+Tier  therefore requires generating fee-bearing trading activity rather than merely a specified 
+raw contract count. 
+
+(b)  An  Eligible Participant may only receive a Taker Rebate in a given Eligible Series if (i) 
+its  maker  volume  in  that  Eligible  Series  during  the  Rebate  Month  exceeds  0.5%  of  total 
+maker volume transacted in that Eligible Series during the Rebate Month, and (ii) its maker 
+volume  in  that  Eligible  Series  during  the  Rebate  Month  exceeds  its  taker  volume  in  that 
+Eligible Series during the Rebate Month (the “Series Rebate Conditions”), described further 
+in  Section  5(B)  of  Appendix  A.  The  objective  Series  Rebate  Conditions  ensure  that  an 
+Eligible  Participant  does  not  receive  a  Taker  Rebate  in  a  series  based  on  one-sided  taker 
+activity  alone,  and  that  the  Program's  taker  rebate  is paid only to Eligible Participants who 
+are, on net, liquidity providers in that series, in furtherance of the Program’s purpose. 
+
+(c)  The  Taker  Rebate  Percentage,  including  any  enhancement  under  Section  5(D)  of 
+Appendix A,   is designed so that the resulting Net Taker Fee per contract is never reduced to 
+a negative amount. Because the Taker Rebate Percentage, including any enhancement under 
+Section 5(D), is always less than 100% of the Base Taker Fee, the Net Taker Fee is positive 
+on  every  fill.  The  Taker  Rebate Percentages are fixed in advance in Appendix A and range 
+from  15%  to  50%  of  Eligible  Taker  Fees,  subject  to  the  Enhanced  Taker  Rebate  under 
+
+Section 5(D), which on any fill is capped at the Base Taker Fee less $0.005 and is therefore 
+always  less  than  the Base Taker Fee. This design is intended to reduce net trading costs for 
+net liquidity providers without rewarding disruptive or non-bona fide activity. 
+
+(d) Kalshi Rule 5.17's prohibitions on wash trading, pre-arranged trading, spoofing, and other 
+disruptive  or  abusive  practices apply to all transactions regardless of Program participation, 
+and  any  transaction  resulting  from,  or  subject  to  inquiry  or  investigation  for,  potential 
+violation of Rule 5.17, or any transaction cancelled or price-adjusted under Kalshi Rule 5.11, 
+is  excluded  from  Effective  Volume,  from  the  Series  Rebate  Conditions,  and  from  Eligible 
+Taker Fees under the Program. 
+
+Specifically  with respect to contracts that resolve based on the statements or actions of a single 
+individual  (“mention” markets), the Program does not change the contract’s terms or settlement 
+source,  which  would  have  separately  been  determined  not  readily  susceptible  to  manipulation 
+pursuant to the Part 40 filing for that product’s listing and in accordance with Commission staff 
+guidance  on  mention  markets.  Additionally,  any  pers
