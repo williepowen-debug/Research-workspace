@@ -26,3 +26,4 @@ receipt_date	correction_id	action	note
 2026-12-01T19:17Z	COR-20261130-03	NO-OP	scope=Starlink claim is FALCON domain. VIOLET logged SIG-W-20261130-011 info-only 11/29 with no vol read and nothing to change; 
 2026-12-06T02:53Z	COR-20261205-06	APPLIED	artifact=AGENTS/VIOLET/workbook/KB.tsv#KB-VIO-426; validation_ref=NONE; 
 2026-12-07T14:32Z	COR-20261205-08	NO-OP	scope=VIOLET used only card 007 row 16 (KB-VIO-426), row 3 Citizens board date never entered a VIOLET surface (grep KB and desk md: 0 hits); 
+2026-12-09T17:39Z	COR-20261207-05	APPLIED	artifact=AGENTS/VIOLET/workbook/CATALYSTS.tsv#2026-12-10 Huang classified House Intelligence hearing (added 12/07 session, KB-VIO-428); validation_ref=NONE; 
