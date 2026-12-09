@@ -1176,3 +1176,9 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-08T15:38:49-05:00	SIG-W-20261208-012	noted	INBOX_WALTER	Nvidia Megaspeed/Teter: VULCAN ask; my 12/08 10-Q view (on time about 55%) unchanged; chip-discount leg in the forward look.
 2026-12-08T15:38:49-05:00	SIG-W-20261208-016	noted	INBOX_WALTER	Citi Q4 IB guide about -10%: Citi-specific per GIBBS; KRE flat; KB ML-HEN-307 combo:bank-earnings-guides; flip observation order 5 in the 12/08 forward look.
 2026-12-08T15:38:49-05:00	SIG-W-20261208-017	noted	INBOX_WALTER	JPMorgan dark-web claim (unverified, CYPHER ask) and Citi trading guide; KB ML-HEN-307.
+2026-12-09T12:38:31-05:00	SIG-W-20261208-018	noted	INBOX_WALTER	Nvidia PwC-resignation claim: X posts only, no outlet, no 8-K 4.01; VULCAN grades the 10-Q; my 12/08 view (on time about 55%) unchanged.
+2026-12-09T12:38:31-05:00	SIG-W-20261208-025	noted	INBOX_WALTER	House CR to 3/19 unveiled 12/8; lapse 12 a.m. 12/12 still possible; HAWK grades lapse odds; my lapse-exposure list (KB ML-HEN-302) unchanged.
+2026-12-09T12:38:31-05:00	SIG-W-20261208-027	noted	INBOX_WALTER	Nvidia PwC rumor circular relay; Huang Form 4 correction is ownership disclosure, not the books; VULCAN's call; no change here.
+2026-12-09T12:38:31-05:00	SIG-W-20261208-029	info-only	INBOX_WALTER	BLS December calendar read by WALTER matches ML-HEN-302 (CPI 12/10 before lapse; PPI 12/15 onward exposed). Fidelity outage claim: CYPHER theme, not mine.
+2026-12-09T12:38:31-05:00	SIG-W-20261209-002	acted	INBOX_WALTER	Harp email to Fed governors in blackout (CNBC two unnamed sources, unread pages): Fed-independence data point; read against the 12/08 branch table at the 14:00 statement; no branch odds moved before the decision.
+2026-12-09T12:38:31-05:00	SIG-W-20261209-006	info-only	INBOX_WALTER	NAR Nov existing sales 3.49M (HOMER HIT), EIA week 12/4 (BRENT); WALTER rescan 11:20 ET nothing fired; owner-graded, no HENRY line.

@@ -1491,3 +1491,35 @@ Still live from it: **FRED 12/04 HY 355 (+7, every tier wider), VIX 12/04 settle
 
 
 - **Monday close read 12/07 (henry-36de2, PROME close-read wake from prome-01, context 36de6670, desktop; Claude Code, Opus 5.5):** close graded 17:27–17:29 ET (§ MON 12/07 CLOSE): neither test fired, KRE no band, VIX 23.26 provisional; FRED SP500 12/04 still not posted (HEN-65 stays 12/08); 12/07 MARKET_DATA row written; DISCRETIONARY odds 80 / 5 / 10 / 5; inbox 0 + 0 before and after; corrections check rc 0; KB ML-HEN-301; packet to TERRY.
+
+---
+
+## ROT-12/09a — rotated verbatim from STATUS.md at the 12/09 boot (Will's window, desk-launched), read-cap rotation (rule 5), kept as record: the whole § TUE 12/08 AFTERNOON — FORWARD LOOK block and the whole § TUE 12/08 PRE-OPEN block. Payload 6116 B, crc32 `1c7a2ee7`.
+
+## TUE 12/08 AFTERNOON — FORWARD LOOK: THE FED HIKING INTO A WEAKENING ECONOMY (written 15:30–15:45 ET, before the 12/09 statement; memo `PROME/inbox/2026-12-08_from-HENRY_forward-look-12-08.md`, detail `research/2026-12-08_forward-look/`)
+
+| Item | Read [source] |
+|---|---|
+| History | No Fed hike since 1982 with the latest payroll print negative, bar a 1983 fine-tuning step (FRED target series + PAYEMS, revised data; KB ML-HEN-305). Last hike → first cut median **7.4 months** (n = 7, 1984–2023). Back-to-back hikes within 63 days: 31 of 51 since 1994 (61%), all with payrolls growing. After a last hike into stress the front end moves first (2000: 2Y −44bp in a month); the curve bull-steepens only near cuts (1984 +57bp) and flattens if hikes continue (2022, 2023) |
+| 12/09 branches (DISCRETIONARY, unscored; HEN-63 grades the hike alone) | **A hawkish hike 45** (2Y up, flatter, dollar up, stocks and KRE down) · **B hike + pause signal 33** ("extent and timing" / "patient" wording: 2Y down, bull steepener, KRE up) · **C reserves-led hike 12** (funding spreads compress) · **D hold 8** (2Y −15 to −25bp, yen up hard) · **E 50bp 2**. Full table in the memo § 3 |
+| CPI Thu 12/10 (DISCRETIONARY) | above / at / below the priced centre 30 / 45 / 25. Low Nov 2025 base: a flat SA headline lands near 3.8% y/y on my arithmetic vs the crowd's 3.6–3.7 (gasoline about −10% Oct → Nov is the swing; KB ML-HEN-306). Not stood behind |
+| Flip order (inflation fear → growth fear) | January odds (hike under 35, cut over 10) → 2Y under 4.40 with 2s10s over +40 (4.79 / +22 [par 12/07]) → BB over 220 on an up day, HY over 400 (217 / 363 [12/07]) → S&P under 7,037 → earnings guides → December payrolls 1/08 (lapse-exposed) → claims 4-week average over 230K (194K) last |
+| Crowd vs me | January cut about 2.5: about right. 2026 recession 1.9: about right (clock). 2027 recession 24–32.5: about right. **January hike 53.5–56: too high, mine 0.40 → HEN-66 registered** (resolves 2027-01-27, statement) |
+
+## TUE 12/08 PRE-OPEN — HEN-65 SETTLED A MISS; FUNDING ENDS 12/11 BY LAW; FOMC AND THE NVIDIA 10-Q TOMORROW (read 09:20–09:25 ET, PROME due-row wake, context ca0249d1)
+
+| Item | Value [source, read time] | Result |
+|---|---|---|
+| HEN-65 (S&P close at or under 6,700 on any session 11/23–12/04, 0.40) | FRED SP500 12/04 **7,297.07** first published (fredgraph.csv, 09:20 ET 12/08); all nine window closes over the line, lowest 7,182.78 (11/25) | **RESOLVED-MISS**, Brier 0.16 (`workbook/PREDICTIONS.tsv`; KB ML-HEN-303) |
+| Official 12/07 close | FRED SP500 12/07 **7,222.54** (09:20 ET) | Equals the vendor close: both 12/07 tests stay NOT MET as graded |
+| FRED VIXCLS 12/07; FRED HY 12/07 | **Not posted** at 09:20 and 09:25 ET (both series end 12/04) | VIX 23.26 stays PROVISIONAL; the broadening marker for 12/07 (HY over 376 with RSP down) stays NOT YET OBSERVABLE |
+| Federal funding | **P.L. 119-103 Div. A Sec. 106(3): available until December 11, 2026**; Sec. 101 covers all twelve bills; GovInfo laws 119-104 to 119-143 (to 11/20) change nothing (GovInfo, 09:21–09:23 ET) | A lapse starts 12:00 a.m. Sat 12/12 without a new law. Lost while it lasts: **PPI 12/15**, BEA 12/18, **GDP and PCE 12/23**, Census 12/28. Auctions continue (Fiscal Service lapse plan, 31 U.S.C. 3129). Record `research/2026-12-08_funding-lapse/READ.md`, KB ML-HEN-302 |
+| Boot tape 09:20 ET (pre-open, vendor; the S&P figure is the 12/07 close) | VIX 22.63 (−2.7%), VIX9D 25.38, VIX3M 23.80; 10Y 4.99 (^TNX); Brent 90.38 (futures bar, not a settle); USD/JPY 160.67 | Context only; today's session not graded here |
+| Gamma, boot fast-pull (vendor chain, 14-day, NOT PUBLISHED, non-primary) | spot 7,222.54 vs flip about **7,339**: 117 under, net about −33B per 1%; put wall 7,000, call wall 7,400 (14-day only; `--both` not run) | **Negative gamma, no longer at the crossing** (12/04: spot 7,297 at a flip of about 7,294). Dealers amplify moves in both directions; the 14-day put wall sits on my 7,000 break line |
+
+**FOMC Wed 12/9 (HEN-63, letter: upper bound over 4.00%; not graded before the statement).** Expect a quarter-point hike to 4.00–4.25%: **about 90%, DISCRETIONARY and unscored** (the scored figure stays 0.70; the frozen payroll rule re-marked it 0.55 on 12/04, and that re-mark stands as written). Why: the minutes had "almost all" seeing further hikes, core inflation runs 0.3% a month on CPI, PPI and PCE, and venues price it at 97 (ORACLE 12/07, PM 97.15, Kalshi 97; ORACLE owns the figure); the Fed in blackout has not leaned against that pricing. Why not higher: cold November payrolls (−6K), two days of equity selling and a funding deadline two days later give a hold a real, small chance. **Alternative: a hold with hawkish guidance, about 8%**; a half point about 2%. What would change my mind: ORACLE's 10:15 ET 12/9 read moving well off 97, or a credible pre-meeting report that the Committee will wait. The market question is January (PM about 55): the projections and the statement on further hikes, not the hike itself.
+
+**Nvidia 10-Q, extended deadline Wed 12/9 17:30 ET (VULCAN grades; not graded here).** About even: **files on time about 55%, misses about 45%, DISCRETIONARY, no base rate computed.** For filing: the NT 10-Q of 12/04 says no restatement is expected and the company named the extension date. Against: the board investigation into possible export-control violations is still open and prior control conclusions were withdrawn; filers with an open investigation often miss the 12b-25 window. A miss most likely brings a Nasdaq deficiency notice within days and extends the governance discount on chips; a clean filing removes one overhang the night before CPI. What would change my mind: an 8-K before 12/9, or the filing itself.
+
+**Still live from 12/07:** DISCRETIONARY odds to the 12/02 grading order 80 / 5 / 10 / 5 and the 12/11 forward view (about 25 / 20 / 55): unchanged at this read; today's close (12/08) and the 12/9 close grade them; the 12/9 HY cell, or the latest posted by 12/11, settles the repair leg.
+
