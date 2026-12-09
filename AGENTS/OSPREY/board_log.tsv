@@ -252,3 +252,13 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-06T03:01Z	SIG-W-20261204-010	logged	WALTER	Row 4 Russian diesel weekly -33% vs monthly high: basis differs, logged combo KB-366 (BRENT owns diesel flows). Others other desks.
 2026-12-06T03:01Z	SIG-W-20261205-004	integrated	WALTER	Row 6: Druzhba 'restart' title = April 2026 event relayed late, no December halt found (KB-366c); Paris boardings pledge KB-366d (HAWK lane); Energy Intelligence crude-export title KB-366b; diesel +42% repeat KB-366a. Row 7 YURI's. Others other desks.
 2026-12-06T03:01Z	SIG-W-20261205-007	logged	WALTER	Row 14 Texty 'empty sea' title logged KB-366e (black-sea-exit). Others other desks.
+2026-12-09T22:29Z	2026-12-07_from-PROME_wq857-RULED-A	integrated	PROME	WQ-857 RULED A verified at WILL_QUEUE row 857; encoded on OSP-12 (KB-377); Palaemon residual closed, grade stands.
+2026-12-09T22:29Z	SIG-W-20261207-004	logged	WALTER	Row 4 (@WarMonitor3 Russian ships turning around in the Med, single aggregator claim) logged KB-382c. Others other desks.
+2026-12-09T22:29Z	SIG-W-20261207-009	logged	WALTER	Row 8 (Bloomberg title: another Russian fuel retailer imposes nationwide gasoline curbs) logged KB-382b (domestic-fuel-policy). Others other desks.
+2026-12-09T22:29Z	SIG-W-20261208-004	logged	WALTER	Row 5 (FT title, Trump threatens to cut Ukraine military aid) logged KB-382f; same threat as the Hegseth draft, answered under 20261208-005 (KB-379). Others other desks.
+2026-12-09T22:29Z	SIG-W-20261208-005	integrated	WALTER	ACTION answered: theatre read of a US support halt (KB-379): refinery strikes would thin, not stop; C2/C3 less dependent; no letter, score or kill date moves; first-week watch list; HAWK's funding-path grade cited (2026-12-08 memo), not redone. Packets HAWK, TERRY.
+2026-12-09T22:29Z	SIG-W-20261208-009	logged	WALTER	Row 1 (Pentagon plan also pulls troops from Europe) = repeat, KB-379 context; row 5 (western-port crude +500 kb/d December; Novorossiysk storms; Iskanders out of Crimea) logged KB-380, KB-382d/e. Others other desks.
+2026-12-09T22:29Z	SIG-W-20261208-014	logged	WALTER	Row 5 (DealBook: shutdown fight, Trump Ukraine aid threat) logged KB-382f. Others other desks.
+2026-12-09T22:29Z	SIG-W-20261208-025	logged	WALTER	House CR to March 19 unveiled 12/8, Senate on a broader package, lapse 12 a.m. Sat 12/12: context for KB-379; lapse odds are HAWK's, not graded here.
+2026-12-09T22:29Z	SIG-W-20261208-028	no-action	WALTER	DOL 401(k) rule: not this theatre (BROCK).
+2026-12-09T22:29Z	SIG-W-20261209-003	logged	WALTER	Row 18 (Russia considers converting fuel export terminals into import facilities) read at Moscow Times/Kommersant, KB-382a. Others other desks.
