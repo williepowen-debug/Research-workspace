@@ -31,3 +31,21 @@ Inputs: `inputs/QQQ.csv`, `inputs/VXN.csv`, `inputs/NDX.csv` (copies of `collect
 **Answer:** **QQQ's crowd is far less protected than KRE's, on every measure that can be read:** money has come INTO QQQ through the correction (+2.6% shares), its short interest is ordinary for itself (about 11% of shares, mid-history), puts are a normal share of its options volume, and short selling is the smallest share of its trading in a year. KRE shows the opposite on all four. **UNKNOWN:** QQQ's put open interest against its own history (no data before 12/02), and QQQ's 11/30 short interest (not yet published).
 
 **What it means (interpretive, weight 0 on the odds by THESIS § 2 rung 3):** KRE's holders have hedged or left; QQQ's have mostly stayed and added. So a further QQQ fall would land on holders who are not hedged, with little short interest to cover on a rebound. That fits a market treating this as a chip correction to buy, not an exit (P4). It does not say which way QQQ goes next. ⚠️ Short-sale volume includes market-maker hedging; the low share may reflect calmer two-way flow rather than fewer bearish bets. One vendor per measure; Yahoo's share count (393.1M on 12/02) disagrees with the issuer's own figures by about 43% and was not used.
+
+## Q-D. QQQ after KRE's largest redemptions (run 2026-12-09 00:53 ET; definition db81db2634 before the run; transcript `QD_result.txt`)
+
+Day 0 = the order day (the session before State Street's count date, KREW Q34). QQQ unadjusted closes. Ordinary QQQ, every session 2004–2026-09 (n 5,707): median 5 sessions +0.50%, 21 +1.72%, 63 +4.40%, worst close inside 63 −3.85%.
+
+| KRE count date (KREW) | KRE fall | QQQ 5s | 21s | 63s | Worst close inside 63 | 21s vs ordinary |
+|---|---|---:|---:|---:|---:|---|
+| 2020-03-17 | −19.0% | +0.69% | +23.70% | +41.02% | never below day 0 | 100th |
+| 2021-06-21 | −12.35M shares | +1.99% | +4.72% | +9.11% | never below day 0 | 75th |
+| 2023-03-20 | −11.85M shares | +1.81% | +4.42% | +20.49% | never below day 0 | 73rd |
+| 2025-10-17 | −16.8% | +1.77% | +1.48% | +3.55% | −2.39% | 48th |
+| 2026-12-04 (today) | −22.2%, record | (order day 12/03; 3 sessions so far) | | | −4.17% so far | — |
+
+Dated from the count date itself instead, the same picture: 21s +17.08%, +4.99%, +4.16%, −0.04%; worst inside 63 −6.41% (2020), the others within −3.02%.
+
+**Sentence:** in all four past cases a record-class exit from KRE came with **no trouble for QQQ**: QQQ was higher 21 and 63 sessions later every time, three of four above its ordinary 21-session median, and it never fell more than about 2.4% under the order-day close (6.4% from the 2020 count date). ⚠️ Four cases, overlapping no episode but two (2020-03, 2023-03) dated at the bottom of a panic that had already hit; descriptive only, no odds line moves.
+
+**Against Q7 (OBS-QUB-063):** they **agree** that banks go first and hardest and QQQ less. They **differ** on the bad branch: Q7's joint KRE/QQQ price declines split into "little" or "a 10%+ QQQ fall" (2008-09, 2010-04, 2020-02, 2022-01), while no redemption case had a QQQ fall at all. A likely reason, interpretive: Q7's episodes are dated at the start of a decline with QQQ near its high, while big KRE redemptions came late, after the selling (2020-03-16 and 2023-03-17 were near the lows). Today fits the redemption pattern's timing more than Q7's: QQQ is already 14.5% under its high. That supports, weakly, the range view's lean that the worst may be in for QQQ, while the four cases are too few to move anything.

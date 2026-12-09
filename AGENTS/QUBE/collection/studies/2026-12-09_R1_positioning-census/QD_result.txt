@@ -1,0 +1,17 @@
+ORDINARY QQQ (every session 2004-01-02..2026-09-09, n=5707): median 5s +0.50%, 21s +1.72%, 63s +4.40%, worst-in-63 -3.85%
+
+ORDER DAY (count date minus one session, KREW Q34)
+  count date day 0      KRE fall                          5s     21s     63s  worst63  21s pctile
+  2020-03-17 2020-03-16 -19.0% (by percent)           +0.69% +23.70% +41.02%   +0.69%  100th
+  2021-06-21 2021-06-18 -12.35M (by shares)           +1.99%  +4.72%  +9.11%   +0.50%  75th
+  2023-03-20 2023-03-17 -11.85M (by shares)           +1.81%  +4.42% +20.49%   +0.20%  73th
+  2025-10-17 2025-10-16 -16.8% (by percent)           +1.77%  +1.48%  +3.55%   -2.39%  48th
+  2026-12-04 2026-12-03 -13.0M, -22.2% (today's case)    n/a     n/a     n/a    -4.17%  n/a
+
+COUNT DATE itself
+  count date day 0      KRE fall                          5s     21s     63s  worst63  21s pctile
+  2020-03-17 2020-03-17 -19.0% (by percent)           +0.83% +17.08% +33.33%   -6.41%  100th
+  2021-06-21 2021-06-21 -12.35M (by shares)           +2.72%  +4.99%  +6.20%   +0.93%  77th
+  2023-03-20 2023-03-20 -11.85M (by shares)           +0.91%  +4.16% +19.91%   +0.05%  70th
+  2025-10-17 2025-10-17 -16.8% (by percent)           +2.18%  -0.04%  +0.68%   -3.02%  35th
+  2026-12-04 2026-12-04 -13.0M, -22.2% (today's case)    n/a     n/a     n/a    -1.57%  n/a
