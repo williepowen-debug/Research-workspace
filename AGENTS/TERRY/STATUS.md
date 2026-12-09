@@ -1,11 +1,24 @@
 # TERRY STATUS
 
-> ## ★ CURRENT STATE — 2026-12-07 10:3x EST (PROME due-row wake prome-01 36de6670, desktop; D:L1282) · Claude Code, Claude Opus 5.5. **NO ORDER. $0.** Memo `PROME/inbox/2026-12-07_from-TERRY_due-row-12-07.md`.
-> - **CRWV ×1 APPROVED NOT-FIRED (card §8o):** CoreWeave's $3.0B equity raise (final 424B2, read at EDGAR by TERRY) meets and changes no term; its prospectus says the $4.3B loan is not yet entered, so WQ-831 C's no-entry stands. The 12/07 close is NOT graded (intraday red, $45.82 at 10:30 EST). PROME checks the close after 16:15 ET: under $48.00 = NOT FIRED, nothing owed tonight; at $48.00 or higher = LIQUID's 12/07 DTCC read, then a TERRY grade that night or before the 12/08 open. Thesis weakened near term; TERRY rec: let it lapse at the 12/11 close, no ruling asked; odds ordered about 0.01 (unscored). Last triggering close 12/10.
-> - **Nvidia: NO CARD** (memo §4). Dec-11 130 straddle $11.33 mid = ±8.7% at IV about 91–95% (10-day realized 177%, 20-day 127%); TERRY's scenario move is about 7% (VULCAN 10-Q by 12/09 about 0.75), under the price. 10-Q due Wed 12/09; one classified House Intelligence hearing Thu 12/10 (corrected, SIG-W-20261207-005).
-> - **Drain 12/07 10:3x:** 5 packets and 1 image (VULCAN acted; QUBE's 10:30 QQQ capture acted, booked on QQQ history row 78, packet to QUBE; VIOLET, FALCON, ORACLE noted, NO CARD), census 6 files to 0; BOARD SIG-W-20261207-001 and -006 acted; -005, -003 and SIG-W-20261206-001 noted (Gulf cards NO CARD); R1 COR-20261207-05 receipted NO-OP. Small items to combo AI-FINANCING-EPICENTRE. Setup row TRY-NOTRADE-DRAIN-DEC07.
-> - **Carried:** CAL-0010 (12/11), CAL-0011/0012 (2/19), CAL-0014 (12/31), CAL-0015 (2/17), CAL-0016 (12/18). KRE puts card MGMT-KRE-PUTS-DEC03 is Will's. USO 145C/139C dispositions `[POSITION_STATE_UNKNOWN]`. `ledger_sweep.py` check E substring defect STILL UNRESOLVED. USO card IDEA-USO-GHAWAR-DEC05 CLOSED, DECLINED (WQ-848 B); LOOK-USO-GHAWAR-DEC04 graded 12/18.
+> ## ★ CURRENT STATE — 2026-12-08 21:19 EST (Will's TERRY window, desktop) · Claude Code, Claude Opus 5.5. **NO ORDER. $0.** Will's two open decisions are the two NOT-FIRED cards below.
+> - **Awaiting Will (1): IDEA-FED-NOJANHIKE-DEC08** (`setups/FED_jan27-no-hike_prediction-NO_2026-12-08.md`). CONDITIONAL, NOT-FIRED, NOT approved; built on Will's 15:58 ET word via PROME (row 868, card-building only). Terms: NO on the January +25 bp leg at ≤ 48¢, cost and fees ≤ $500, entry from 12/10 08:30 ET to 1/26, void on HENRY's kill test. Open: Will's venue (row 869); Kalshi's fee formula; HENRY weighs NEXUS J2 (repo-draw leg weaker) on 12/09. CAL-0019 0.60.
+> - **Awaiting Will (2): IDEA-QQQ-BOUNCEPUT-DEC08** (Jan-15 650/635P ≤ $4.85, max loss $486.30). NOT-FIRED, NOT approved; the 12/08 close of 649.73 did not trigger (card §9). Next check: the 12/09 close (FOMC day; QUBE straddle band 637.24–662.22). CAL-0018 0.65.
+> - **CRWV ×1 APPROVED NOT-FIRED:** the 12/08 close of $44.87 was red, so NOT FIRED (card §8q). Closes left 12/09 and 12/10; lapses at the 12/11 close; CAL-0010.
+> - **12/08 verdicts** (`research/2026-12-08_trade-angles/NOTE.md`, `research/2026-12-08_oracle-short/NOTE.md`, `research/2026-12-08_drain/NOTE.md`):
+>   - Angles: A card built. B waits for Broadcom 12/09 (NO CARD if its AI guide rises). C NO CARD. D revisits on the 12/09 credit cell. E revisits on the 12/09 bank conference. F revisits after 12/11 and 12/15.
+>   - Oracle short: investigate; NO CARD before 12/14; card tests fixed pre-print; answer due 12/15 after VULCAN's wake.
+>   - G (Applied Digital) revisits about 12/11–12/18; H (Fermi) after 12/18; I and J NO CARD.
+>   - KREW v5 and v6: NO CARD.
+>   - QQQ history rows 83 and 84 booked.
+>   - SIG-W-20261208-018 (unsourced Nvidia auditor claim) noted.
+> - **Due 12/09:** FOMC 14:00 ET; the QQQ and CRWV close grades; Broadcom after the close (angle B); the credit cell (D); JPMorgan and Bank of America at the conference (E); the Nvidia 10-Q (WALTER IMMEDIATE).
+> - **Carried:**
+>   - Calibration rows: CAL-0010 (12/11), CAL-0011/0012 (2/19), CAL-0014 (12/31), CAL-0015 (2/17), CAL-0016 (12/18), CAL-0018 (12/31), CAL-0019 (1/26).
+>   - KRE puts card MGMT-KRE-PUTS-DEC03 is Will's.
+>   - USO 145C/139C dispositions `[POSITION_STATE_UNKNOWN]`.
+>   - `ledger_sweep.py` check E substring defect STILL UNRESOLVED.
 
+> ## ⤵️ **2026-12-07 10:3x CURRENT STATE block ROTATED 2026-12-08 → `archive/STATUS_ARCHIVE_2026-12-08.md`** (pre-rotation lines 3–7, crc32 `c782ff82`, 1,970 B — verbatim, contiguous, body only). ⛔ No live state moved: legs restated in the 2026-12-08 block above.
 > ## ⤵️ **2026-12-05 23:4x CURRENT STATE block ROTATED 2026-12-07 → `archive/STATUS_ARCHIVE_2026-12-07.md`** (pre-rotation lines 3–8, crc32 `006b523c`, 1,649 B — verbatim, contiguous, body only). ⛔ No live state moved: legs restated in the 2026-12-07 block above.
 > ## ⤵️ **2026-12-05 22:2x CURRENT STATE block ROTATED 2026-12-05 → `archive/STATUS_ARCHIVE_2026-12-05c.md`** (pre-rotation lines 3–8, crc32 `fe3d42ac`, 1,601 B — verbatim, contiguous, body only). ⛔ No live state moved: legs restated in the 23:4x block above.
 > ## ⤵️ **2026-12-05 11:5x CURRENT STATE block ROTATED 2026-12-05 → `archive/STATUS_ARCHIVE_2026-12-05b.md`** (pre-rotation lines 3–9, crc32 `da12b7fe`, 2,188 B — verbatim, contiguous, body only). ⛔ No live state moved: legs restated in the 22:2x block above.
