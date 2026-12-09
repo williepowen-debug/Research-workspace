@@ -13,7 +13,7 @@ Descriptive only: a band is never a gate, trigger or rule.
 import argparse, csv, datetime as dt, math, pathlib, sys
 from zoneinfo import ZoneInfo
 import numpy as np, pandas as pd, yfinance as yf
-from scipy.stats import binom, binomtest
+from scipy.stats import binom, binomtest, ttest_1samp, wilcoxon
 
 ROOT = pathlib.Path(__file__).resolve().parents[4]
 QUBE = ROOT / "AGENTS" / "QUBE"
@@ -101,7 +101,44 @@ def record(gr):
                             msd=ms.mean(), med=float(np.median(ms)), b2=np.mean(ms > 2) * 100, isc=isc, verdict=verdict))
     return res
 
+def head_to_head(gr):
+    """Score reading rule v1 (README, 2026-12-08 20:0x ET): pairwise interval-score gaps on common target dates."""
+    res = []
+    for h, floor in (("DAY", 40), ("WEEK", 20)):
+        sc = {}
+        for r in gr:
+            if r["Horizon"] != h: continue
+            bp, mp = float(r["Band_pct"]), abs(float(r["Move_pct"]))
+            sc.setdefault(r["Source"], {})[r["Target_Date"]] = 2 * bp + (2 / 0.317) * max(mp - bp, 0)
+        srcs = [s for s in ("STRADDLE", "VXN", "RV20", "RV252") if s in sc]
+        rows_h = []
+        for i, a in enumerate(srcs):
+            for b in srcs[i + 1:]:
+                days = sorted(set(sc[a]) & set(sc[b]))
+                if not days: continue
+                d = np.array([sc[a][x] - sc[b][x] for x in days])
+                x = dict(h=h, a=a, b=b, n=len(d), floor=floor, mean=float(d.mean()), pt=None, pw=None, verdict=f"TOO FEW TO SAY ({len(d)} of {floor}); gap NOT READ")
+                if len(d) >= floor:
+                    x["pt"] = float(ttest_1samp(d, 0).pvalue) if d.std() > 0 else 1.0
+                    x["pw"] = float(wilcoxon(d).pvalue) if np.any(d != 0) else 1.0
+                rows_h.append(x)
+        tested = sorted([x for x in rows_h if x["pt"] is not None], key=lambda x: x["pt"])
+        m = len(tested); holm_ok = True
+        for j, x in enumerate(tested):   # Holm step-down at 5%
+            holm_ok = holm_ok and x["pt"] < 0.05 / (m - j)
+            t_pass, w_pass = holm_ok, x["pw"] < 0.05
+            better = x["a"] if x["mean"] < 0 else x["b"]
+            x["verdict"] = (f"{better} SCORED BETTER over these {x['n']} dates" if t_pass and w_pass else
+                            "NOT YET (the tests disagree)" if t_pass != w_pass else "NOT DISTINGUISHABLE")
+        res += rows_h
+    return res
+
 gr = [r for r in rows + ([] if args.grade else new) if r["Kind"] == "GRADE"]
+if gr:
+    say("\nHead to head (Score reading rule v1: interval-score gap A minus B on common dates; floor DAY 40, WEEK 20; paired t with Holm + Wilcoxon):")
+    for x in head_to_head(gr):
+        say(f"  {x['h']:4s} {x['a']} vs {x['b']}: {x['n']} common dates, mean gap {x['mean']:+.2f} pts" +
+            (f", t p {x['pt']:.3f}, Wilcoxon p {x['pw']:.3f}" if x["pt"] is not None else "") + f" | {x['verdict']}")
 if gr:
     say("\nRecord (reading rule v2: exact binomial vs 68.3%; DAY floor 20 grades, WEEK 12; continuous grades beside):")
     for x in record(gr):
@@ -115,12 +152,16 @@ def scorecard(rows):
     band = {r["ID"]: r for r in rows if r["Kind"] == "BAND"}
     L = ["# QQQ expected moves: the scorecard", "",
          f"**Rebuilt {now:%Y-%m-%d %H:%M} ET from `workbook/EXPECTED_MOVES.tsv` by `expected_move.py`; never edited by hand. The ledger is the record; if the two differ, the ledger wins.** Rules: `collection/expected_move/README.md`.", "",
-         "**How to read it.** Each evening, after the close, QUBE writes a range for the next close from each source. Every range is one standard deviation wide, so an honest range holds the next close about **2 days in 3 (68.3%)**. A source that holds far more often is drawing its ranges too wide; far less often, too narrow. **No source is judged before 20 graded days (12 weeks for weekly ranges)**, and even then only when its share is outside what chance allows. Under that, it reads TOO FEW TO SAY. **Expect TOO FEW TO SAY, or NOT DISTINGUISHABLE, for a long time, and do not read it as the ranges being fine:** at 20 days the test catches a range that is really too narrow (holds 55%) about 1 time in 4, and one really too wide (holds 80%) about 1 time in 14; at 60 days, under half. **The Score column is the earlier signal**: it ranks the sources against each other on the same days, rewarding narrow ranges and penalising misses, though no rule yet says when a gap in it is large enough to read. **Sources graded on the same day share one move:** three sources holding on one day is one day of evidence, not three. Descriptive only: a range is never a gate, a trigger or a trade instruction.", ""]
+         "**How to read it.** Each evening, after the close, QUBE writes a range for the next close from each source. Every range is one standard deviation wide, so an honest range holds the next close about **2 days in 3 (68.3%)**. A source that holds far more often is drawing its ranges too wide; far less often, too narrow. **No source is judged before 20 graded days (12 weeks for weekly ranges)**, and even then only when its share is outside what chance allows. Under that, it reads TOO FEW TO SAY. **Expect TOO FEW TO SAY, or NOT DISTINGUISHABLE, for a long time, and do not read it as the ranges being fine:** at 20 days the test catches a range that is really too narrow (holds 55%) about 1 time in 4, and one really too wide (holds 80%) about 1 time in 14; at 60 days, under half. **The Score column compares the sources against each other** (narrow ranges rewarded, misses penalised), **but it is slow too**: on QQQ's own history it needs about 40 days before a gap points reliably one way (Score reading rule v1, head to head below). **Sources graded on the same day share one move:** three sources holding on one day is one day of evidence, not three. Descriptive only: a range is never a gate, a trigger or a trade instruction.", ""]
     L += ["## The record", ""]
     if gr:
         L += ["| Horizon | Source | Held / graded | Share | Typical move, in range widths (honest 0.80) | Score (lower is better) | Reading |", "|---|---|---|---|---|---|---|"]
         for x in record(gr):
             L.append(f"| {x['h']} | {SRC_WORDS[x['s']]} | {x['k']} of {x['n']} | {x['k']/x['n']*100:.0f}% | {x['msd']:.2f} | {x['isc']:.2f} | {x['verdict']}" + ("" if x['n'] >= x['need'] else f", {x['n']} of {x['need']}") + " |")
+        L += ["", "### Head to head (Score reading rule v1)", "", "Which source draws the better ranges, compared on the same days. Gap = first source's score minus the second's: below zero, the first did better. **Not read before 40 common days (20 weeks)**: on QQQ's own history, shorter stretches point the wrong way about a quarter of the time, and the better source changes with the market.", "",
+              "| Horizon | Pair | Common days | Mean gap (pts) | Reading |", "|---|---|---|---|---|"]
+        for x in head_to_head(gr):
+            L.append(f"| {x['h']} | {SRC_WORDS[x['a']]} vs {SRC_WORDS[x['b']]} | {x['n']} | {x['mean']:+.2f} | {x['verdict']} |")
         L += ["", "Typical move: the average size of the actual move, measured in the range's own half-widths (an honest range averages 0.80; well under means the range was wide, well over means narrow). Score: the range's width plus a penalty for each miss (interval score; ranks sources, coverage alone cannot)."]
     else:
         L.append("No range graded yet.")

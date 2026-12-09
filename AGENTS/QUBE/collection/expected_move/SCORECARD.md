@@ -1,8 +1,8 @@
 # QQQ expected moves: the scorecard
 
-**Rebuilt 2026-12-08 19:45 ET from `workbook/EXPECTED_MOVES.tsv` by `expected_move.py`; never edited by hand. The ledger is the record; if the two differ, the ledger wins.** Rules: `collection/expected_move/README.md`.
+**Rebuilt 2026-12-08 20:06 ET from `workbook/EXPECTED_MOVES.tsv` by `expected_move.py`; never edited by hand. The ledger is the record; if the two differ, the ledger wins.** Rules: `collection/expected_move/README.md`.
 
-**How to read it.** Each evening, after the close, QUBE writes a range for the next close from each source. Every range is one standard deviation wide, so an honest range holds the next close about **2 days in 3 (68.3%)**. A source that holds far more often is drawing its ranges too wide; far less often, too narrow. **No source is judged before 20 graded days (12 weeks for weekly ranges)**, and even then only when its share is outside what chance allows. Under that, it reads TOO FEW TO SAY. **Expect TOO FEW TO SAY, or NOT DISTINGUISHABLE, for a long time, and do not read it as the ranges being fine:** at 20 days the test catches a range that is really too narrow (holds 55%) about 1 time in 4, and one really too wide (holds 80%) about 1 time in 14; at 60 days, under half. **The Score column is the earlier signal**: it ranks the sources against each other on the same days, rewarding narrow ranges and penalising misses, though no rule yet says when a gap in it is large enough to read. **Sources graded on the same day share one move:** three sources holding on one day is one day of evidence, not three. Descriptive only: a range is never a gate, a trigger or a trade instruction.
+**How to read it.** Each evening, after the close, QUBE writes a range for the next close from each source. Every range is one standard deviation wide, so an honest range holds the next close about **2 days in 3 (68.3%)**. A source that holds far more often is drawing its ranges too wide; far less often, too narrow. **No source is judged before 20 graded days (12 weeks for weekly ranges)**, and even then only when its share is outside what chance allows. Under that, it reads TOO FEW TO SAY. **Expect TOO FEW TO SAY, or NOT DISTINGUISHABLE, for a long time, and do not read it as the ranges being fine:** at 20 days the test catches a range that is really too narrow (holds 55%) about 1 time in 4, and one really too wide (holds 80%) about 1 time in 14; at 60 days, under half. **The Score column compares the sources against each other** (narrow ranges rewarded, misses penalised), **but it is slow too**: on QQQ's own history it needs about 40 days before a gap points reliably one way (Score reading rule v1, head to head below). **Sources graded on the same day share one move:** three sources holding on one day is one day of evidence, not three. Descriptive only: a range is never a gate, a trigger or a trade instruction.
 
 ## The record
 
@@ -11,6 +11,16 @@
 | DAY | options market (at-the-money straddle) | 1 of 1 | 100% | 0.48 | 3.58 | TOO FEW TO SAY, 1 of 20 |
 | DAY | QQQ's last 20 days of moves | 1 of 1 | 100% | 0.32 | 5.40 | TOO FEW TO SAY, 1 of 20 |
 | DAY | QQQ's last year of moves | 1 of 1 | 100% | 0.58 | 2.99 | TOO FEW TO SAY, 1 of 20 |
+
+### Head to head (Score reading rule v1)
+
+Which source draws the better ranges, compared on the same days. Gap = first source's score minus the second's: below zero, the first did better. **Not read before 40 common days (20 weeks)**: on QQQ's own history, shorter stretches point the wrong way about a quarter of the time, and the better source changes with the market.
+
+| Horizon | Pair | Common days | Mean gap (pts) | Reading |
+|---|---|---|---|---|
+| DAY | options market (at-the-money straddle) vs QQQ's last 20 days of moves | 1 | -1.82 | TOO FEW TO SAY (1 of 40); gap NOT READ |
+| DAY | options market (at-the-money straddle) vs QQQ's last year of moves | 1 | +0.59 | TOO FEW TO SAY (1 of 40); gap NOT READ |
+| DAY | QQQ's last 20 days of moves vs QQQ's last year of moves | 1 | +2.41 | TOO FEW TO SAY (1 of 40); gap NOT READ |
 
 Typical move: the average size of the actual move, measured in the range's own half-widths (an honest range averages 0.80; well under means the range was wide, well over means narrow). Score: the range's width plus a penalty for each miss (interval score; ranks sources, coverage alone cannot).
 

@@ -1,0 +1,18 @@
+Tue Dec  8 20:05:19 EST 2026
+n days 5769 full-sample mean diff RV20-RV252 -0.182 share of days RV20 worse 0.418
+n=10: blocks 576, both tests <0.05 in 10%, of those same sign as full sample 72%
+n=15: blocks 384, both tests <0.05 in 12%, of those same sign as full sample 69%
+n=20: blocks 288, both tests <0.05 in 15%, of those same sign as full sample 72%
+n=40: blocks 144, both tests <0.05 in 17%, of those same sign as full sample 88%
+n=60: blocks 96, both tests <0.05 in 23%, of those same sign as full sample 82%
+mean diff by year (+ = RV20 worse): {2004: np.float64(-0.01), 2005: np.float64(0.01), 2006: np.float64(-0.01), 2007: np.float64(-0.04), 2008: np.float64(-0.34), 2009: np.float64(-0.8), 2010: np.float64(-0.14), 2011: np.float64(-0.18), 2012: np.float64(-0.25), 2013: np.float64(0.06), 2014: np.float64(0.03), 2015: np.float64(0.04), 2016: np.float64(-0.22), 2017: np.float64(-0.12), 2018: np.float64(-0.22), 2019: np.float64(-0.23), 2020: np.float64(-0.67), 2021: np.float64(-0.24), 2022: np.float64(-0.26), 2023: np.float64(-0.21), 2024: np.float64(0.04), 2025: np.float64(-0.3), 2026: np.float64(-0.11)}
+--- VXN vs RV252 and VXN vs RV20, 2021-12 on (saved VXN file)
+VXN-RV252: n 1257, mean diff -0.213, VXN worse on 46% of days, inside VXN 74%
+  n=10: blocks 125, both <0.05 in 13%, same sign 69%
+  n=20: blocks 62, both <0.05 in 19%, same sign 75%
+  n=40: blocks 31, both <0.05 in 32%, same sign 100%
+  n=60: blocks 20, both <0.05 in 30%, same sign 100%
+VXN-RV20: n 1257, mean diff -0.047, VXN worse on 57% of days, inside VXN 74%
+  n=10: blocks 125, both <0.05 in 7%, same sign 44%
+  n=20: blocks 62, both <0.05 in 6%, same sign 75%
+  n=40: blocks 31, both <0.05 in 6%, same sign 50%
