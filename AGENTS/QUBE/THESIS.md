@@ -14,6 +14,7 @@
 | B: a close at or under $608.45 (the 11/20 low close) | **25%** (QUB-03; v0 30%) | 25.0% (12.9 / 29.1 / 33.0) | re-anchor: −5 | same |
 | C: a close at or above $672.16 (the 12/03 close) | **55%** (QUB-04; v0 45%) | 52.8% (41.4 / 62.6 / 54.4) | re-anchor: +10 | same |
 | QUB-01: the 2027-01-15 close at or above $650.00 | **60%** (v0 55%; registered 12/02 at 65% by judgment) | 57.7% (64.6 / 60.6 / 47.9) | re-anchor: +5 | same |
+| D (P12's window): a close at or under $608.45 from 12/09 through 2027-02-25 | **50%** (QUB-05, registered 2026-12-09 00:5x ET) | 47.8% (31.8 / 51.0 / 60.5), 53 sessions | — (P12's 70.6% scored beside at weight 0) | `collection/studies/2026-12-09_R1_positioning-census/QB_anchor.txt` |
 
 Anchor columns: the rule-v1 mean, then (unconditional / volatility-matched / model at ^VXN 30.50). Base: QQQ 649.73 [12/08 Yahoo daily bar, settled]; 21-session realized volatility 42.2%; matched windows 409 (touch) and 404 (QUB-01). Why the lines moved: QQQ rose 0.86% toward line C and away from A and B, and ^VXN fell from 32.44 to 30.50. v0 base: 644.16 [12/07] at ^VXN 32.44; QQQ was 646.64 pre-market at v0 registration (vendor 5-minute bar 09:15 ET 12/08, disclosed, not used). ⚠️ The model and matched views sit 13 to 21 points over the unconditional on the touch lines; the blend is a chosen judgment, and § 7's grading says which view was right.
 
