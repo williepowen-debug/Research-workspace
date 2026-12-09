@@ -1,22 +1,25 @@
 # SHADE SCRATCH — restart handoff
 
-## Wake — 2026-12-08 from 13:04 ET (third PROME prome-92 one-touch session, D:L1523; Claude Code, Opus 5.5; the launch message is the closeout ask; SEC calls open under WQ-860 B; no pull, no push)
+## Wake — 2026-12-09 from 17:17 ET (PROME prome-e4 one-touch session, D:L1570, WQ-875 B; Claude Code, Opus 5.5; the launch message is the closeout ask; SEC calls through `scripts/sec_contact.py`; no pull, no push)
 
-**WHAT I DID** (record `research/TSHADE01_DIG_2026-12-08.md`; grading letter §0 written before any source):
-- 🔴→✅ **`T-SHADE-01` dig executed (STATUS §10 #8, §0ah).** (a) AAIA FY2025 annual (issuer site, 9,612 pp): **no ADS shares by name** (BA Pt 1, D-2-2, D-6); **ADS senior notes $526.6M par / $528.9M BACV / $552.9M FV = 12.83% of surplus** (Sch D Pt 1 Sec 1 p. 5905), incl. $74M of ADS private placements; ≈ $560.0M par at 9/30/2026 (INFERRED from Q1–Q3 Sch D Pt 3/4). AAA look-through ($11.33B) UNKNOWN. (b) ADS 10-Q 9/30/2026 + revolver agreements: secured lenders all banks; note buyers unnamed. ADS NAV/sh $24.40 → $23.78, coverage 255.2% → 201.8%. Carrying-value fall on ADS notes = swap hedge, not a credit mark. (c) AGL (Corebridge) notes $110.2M = 0.88% of surplus, no shares; F&G posted file has no investment schedules; Brighthouse investor site = STOP (Access Denied). (d) BROCK asks sent.
-- **Double jeopardy NOT established**; no score, band, X1 or threshold moved. TERRY line unchanged (no packet). `T-SHADE-01` not re-read (no new completed close).
-- STATUS §0ah added; §0ag + closed §10 items 0, 2, 7 rotated verbatim to `archive/STATUS_ROTATED_SECTIONS_2026-12-08-late.md` (crc32 `541084d3`, `tail -n +5`), STATUS 70%.
+**WHAT I DID** (record `research/INSURERS_AI_CAMPUS_DEBT_2026-12-09.md`; STATUS §0ai):
+- Read Nvidia's 10-Q guarantee note at the SEC: $118.0B = $105.0B SB Energy PORTS (live only as leases start, after SB Energy finances; FY2029) + $9.5B two unnamed GPU/power SPEs (entered Nvidia Q3) + $3.5B neocloud lessors; nothing paid; Nvidia's recovery rights may be subordinated.
+- Holder side, PRIMARY: **AGL (Corebridge) FY2025: 41 data-center lines, BACV $2,075.0M = 16.6% of surplus** (DC ABS $1,785.3M; Beignet/Meta Hyperion $175.0M; Vantage OH11 TL $83.3M; CoreWeave Compute Acquisition TL $31.8M par, 3.A). **AAIA: xAI/Valor VCI 1–3 loans ≈ $2,074.5M par at 9/30/2026 (roll-forward of Q1–Q3, INFERRED) ≈ 45% of surplus**; DC ABS $206.8M (YE, 5.0%); EdgeConneX and GTR data-center loans seen only through Sch DB hedges.
+- Apollo release 1/7/2026: Nvidia is VCI's anchor equity LP, not a guarantor. **No insurer holding shown as Nvidia-wrapped.** AP Compute, Big Sky, Saturn: UNKNOWN whether they are Nvidia's two SPEs.
+- ADS leg (d) closed with BROCK's figures; AAIA designates ADS public notes 2.C FE; rating question re-dated to the FY2026 annual / ADS 10-K.
+- Inbox 2+5 → 0+0 (board_log rows 17:23 ET). TERRY packet a7c1114899 (no card). STATUS §0ah rotated (crc32 `c330cc85`).
 
 **NEXT SESSION, in order:**
-1. BROCK's answer to the dig asks (ADS NAV path, Q4 tender and payment form, non-accruals, any ADS rating action) → translate to AAIA capital.
-2. If Will fetches them: FGLIC (Iowa) and Brighthouse Life FY2025 full NAIC annual statements → Sch BA Pt 1 + Sch D for ADS (record §6).
-3. Next `T-SHADE-01` read on the next completed close with LIQUID's newest HY cell (a later NOT MET does not undo the 12/07 grade or the dig).
-4. Brighthouse: AM Best (SHD-04, D:L1515; Business Wire), Fitch RWN, any prior proposal (decides the $143.5M). Delaware Life: Fitch, AM Best, TWG settlement, APA, DOI.
-5. AAIA FY2026 annual (~2027-03-01): ADS notes impairment/designation; Saturn, xAI/VCI, SVF II.
+1. FY2026 statutory annuals (2027-03-01): AAIA VCI carrying values and designations, Saturn notes, ADS notes still 2.C; AGL CoreWeave TL, Beignet, DC ABS; any SB Energy PORTS paper anywhere.
+2. Nvidia FY27 10-K (~2027-02-26, VULCAN's): are the two $9.5B SPEs named?
+3. Not read this session and reachable: AANY and ALRe statements (Athene site); USL and VALIC (Corebridge site). Unreachable: F&G schedules, Brighthouse (stop).
+4. Next `T-SHADE-01` read on the next completed close with LIQUID's newest HY cell.
+5. Brighthouse AM Best (SHD-04, D:L1515); Delaware Life Fitch, TWG settlement, APA, DOI.
+6. Retirement-scan candidate: `research/FABN_PEER_CANARY_INDEPENDENT_2026-07-27.md`.
 
-**Mail state:** memo `PROME/inbox/2026-12-08_from-SHADE_tshade01-dig-12-08.md`; packet `AGENTS/BROCK/inbox/2026-12-08_from-SHADE_tshade01-dig-asks.md`. ⛔ Stops: spglobal.com, news.ambest.com, insurancenewsnet.com, content.naic.org PDFs, **investor.brighthousefinancial.com (new 12/8)**, plus the launch list.
+**Mail state:** memo `PROME/inbox/2026-12-09_from-SHADE_insurers-ai-campus-debt.md`; packet `AGENTS/TERRY/inbox/2026-12-09_from-SHADE_insurers-ai-campus-debt-facts.md`. ⛔ Stops: spglobal.com, news.ambest.com, insurancenewsnet.com, content.naic.org PDFs, investor.brighthousefinancial.com, **forbes.com (CAPTCHA, new 12/9), reinsurancene.ws (403, new 12/9)**, plus the fleet list `PROME/registry/SITE_STOPS.md`.
 
-**Prior handoff** (12/8 13:00) → `git show 5d6344f550:AGENTS/SHADE/SCRATCH.md`.
+**Prior handoff** (12/8 13:20) → `git show cb348b6c3c:AGENTS/SHADE/SCRATCH.md`.
 
 ## Saved research and accepted qualifications
 
@@ -26,11 +29,10 @@ The bounded consequential-gap research pass is **COMPLETE; underlying evidence P
 
 | When/home | Remaining work |
 |---|---|
-| November 30 / BROCK W3 | BROCK writes the grade; SHADE's channel 3 delivered NOT REVERSED (packet 11/29) |
 | WQ-422 / acquisition priority | Corrected full Clear Spring 83607 FY25 and Q2 2026 statements, Q1 bridge. Existing licensed/accessible records first; no paid access or outreach authorized |
-| ✅ SHD-03 | RESOLVED HIT 12/2 (S&P A- → BBB+ CW Neg); PROME closes DOCKET L1069 |
-| ✅ `T-SHADE-01` dig (D:L1523) | Executed 12/8: AAIA lends to ADS ($526.6M notes), owns none by name; BROCK asks and Will's F&G/Brighthouse fetch open |
+| ✅ `T-SHADE-01` dig (D:L1523) | Executed 12/8; leg (d) closed 12/9; Will's F&G/Brighthouse fetch still open |
+| ✅ D:L1570 (WQ-875 B) | Delivered 12/9; follow-ups are the 2027-02-26 and 2027-03-01 rows in STATUS §6 |
 | 2027-03-31 / SHD-04 | AM Best on Brighthouse Life (cut below A at 20%); DOCKET line 1515 |
-| ~2027-03-01 / FY2026 annuals | DLIC post-pause year; AAIA Sch D Pt 1: Saturn notes, xAI/VCI balances, SVF II designations, 3.B migration; ER scan; Schedule B by county |
+| ~2027-03-01 / FY2026 annuals | DLIC post-pause year; AAIA Sch D Pt 1: Saturn notes, VCI balances, SVF II designations, 3.B migration; AGL AI and data-center lines; ER scan; Schedule B by county |
 
 All eight foundational March notes remain stale-marked. Do not change governing definitions, thresholds, grades, prediction confidences or trade permissions without their required authority.

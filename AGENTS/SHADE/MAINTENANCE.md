@@ -318,3 +318,8 @@ Structural-change log for SHADE architecture: docs/scripts/protocol/schema chang
 
 - Rotated STATUS §0ad (11/29 night) and four closed §6 rows (NAIC Fall NM, DLIC Q3, Athene Q3 deck + AAIA Q3, C2 test) → `archive/STATUS_ROTATED_SECTIONS_2026-12-05.md` (crc32 `1797c136`, `tail -n +5`, recomputed after a first banner that counted the separator line was rebuilt); STATUS 69% of budget after.
 - New research record `research/CATCHUP_SHD03_TSHADE01_INBOX_2026-12-05.md` and snapshot `research/L673_CLOSES_END_2026-12-04_read2026-12-05.json`. `thesis/PREDICTIONS.tsv` SHD-03 → HIT. Two 11/29 research lines corrected in place (SoftBank S&P outlook and 35% wording). New combo themes in `board_log.tsv`: insurer-failures, annuities, california-insurance. spglobal.com recorded as a WQ-847 B stop. Retirement scan not rerun (session bounded; last run 11/6).
+
+## 2026-12-09 — insurers' AI-campus debt session (D:L1570): STATUS rotation, new record
+
+- Rotated STATUS §0ah (12/8 dig) and the 12/08, 12/05 and 11/29-night pointer bullets → `archive/STATUS_ROTATED_SECTIONS_2026-12-09.md` (crc32 `c330cc85`, `tail -n +5`, recomputed from the archived copy); STATUS 69% of budget after (`scripts/read_cap_check.py --agent SHADE` rc 0).
+- New research record `research/INSURERS_AI_CAMPUS_DEBT_2026-12-09.md`. Retirement scan (10a): no file moved; `research/FABN_PEER_CANARY_INDEPENDENT_2026-07-27.md` is referenced only from this log and the 8/4 grade card, a candidate for the next session's scan (not moved in a one-touch session).

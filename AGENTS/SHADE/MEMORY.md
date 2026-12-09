@@ -115,3 +115,7 @@ Private-credit impairment becomes more dangerous when it enters an insurance wra
 ## 2026-12-08 (dig)
 
 - **A fund's insurer exposure can sit in Schedule D as its bonds, not in Schedule BA as its shares.** The double-jeopardy dig was keyed on BA equity; the real Athene link to Apollo Debt Solutions was $527M of its notes. Search the issuer's name across every schedule. And a BDC's falling note carrying value can be a swap-hedge adjustment, not a credit mark: read its debt-measurement policy first.
+
+## 2026-12-09
+
+- **An equity stake by the chip maker is not a guarantee, and Schedule DB names loans Schedule B cannot.** Nvidia sits in xAI's GPU vehicle as anchor LP (first loss), not guarantor; check the sponsor's release before calling paper "Nvidia-backed". Mortgage-loan schedules show no borrower; the hedge schedule's descriptions (e.g. "CML EdgeConnex TL") do.
