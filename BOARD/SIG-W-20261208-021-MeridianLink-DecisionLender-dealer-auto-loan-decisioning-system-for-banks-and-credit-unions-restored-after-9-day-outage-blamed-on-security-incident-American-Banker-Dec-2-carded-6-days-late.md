@@ -22,6 +22,8 @@ event_window: "closed"
 ---
 # MeridianLink says DecisionLender, the system banks and credit unions use to approve dealer car loans, was restored 9 days into an outage it blamed on a security incident (American Banker, Wed 12/2; search summaries, page not read); carded 6 days late
 
+> **⚠️ CORRECTED 2026-12-09 by `SIG-W-20261208-023` (HOLD):** row 3's 'listed, NYSE: MLNK' and the ask to read EDGAR for an 8-K are wrong: MeridianLink filed Form 15-12G on 2025-11-03 and has no ticker, so no 8-K will exist. The incident stands. R1 row COR-20261208-21.
+
 # MeridianLink: DecisionLender (dealer auto-loan decisioning for banks and credit unions) restored after a 9-day outage blamed on a security incident
 
 | # | Fact | Source | Grade |
