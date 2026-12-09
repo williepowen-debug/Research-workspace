@@ -1,9 +1,9 @@
 # Dealer-Positioning Nexus Watch — registered 2026-07-11 (Sat ~18:00 ET)
-**Owner:** LIQUID. **Available-observation follow-through November 4, 2026.** Current authoritative grade/readings/reset: STATUS§2. November 5 review graded on the published set; W1 as-of November 3 due November 6. Registered operators/count/reset unchanged.
+**Owner:** LIQUID. **The current grade, window, readings and re-arm state live ONLY in STATUS §2 (GATE-LIQ-076); this file keeps dated history.** (Header replaced 2026-12-09, 12/02 file sweep B7: the November 4 header and the 11/13 "no write-up is owed" line below were overtaken by the re-arm completed 11/30 and W3 MET 12/01, which opened a window in which a second met leg owes one write-up.) Registered operators/count/reset unchanged.
 
 ## Latest evidence — observation dates retained
 
-**November 13 review (PROME-set review_by), 10:2x ET:** NOT MET, 1 of 3 (W3), window October 31→November 13. W2 as-of November 4 NOT MET: G10 −7,845, G5L10 +477, first read 10:19 ET 11/13 (predates November 5). W1 as-of November 10 not published at read time. No re-arm since October 22, so no write-up is owed whatever W1 prints. Current grade: STATUS§2; evidence `research/2026-11-13_076-review/REPORT.md` §1.
+**November 13 review (PROME-set review_by), 10:2x ET:** NOT MET, 1 of 3 (W3), window October 31→November 13. W2 as-of November 4 NOT MET: G10 −7,845, G5L10 +477, first read 10:19 ET 11/13 (predates November 5). W1 as-of November 10 not published at read time. No re-arm since October 22, so no write-up is owed whatever W1 prints *(true on 11/13; superseded by the 11/30 re-arm, see the header)*. Current grade: STATUS§2; evidence `research/2026-11-13_076-review/REPORT.md` §1.
 
 **November 5, 16:19 ET:** W2 as-of October 28 NOT MET: G10 −9,739, G5L10 −379 (prior −1,861), as first published. The print predates the November 5 selloff and says nothing about it. W3 does not meet on November 5, VIX about 28.17 vendor 16:22 ET (card 057, Cboe history not yet posted) is not under 20. Window October 23→November 5: 1 of 3 (W3 witnesses October 26–29, November 4). Current grade: STATUS§2.
 

@@ -50,7 +50,7 @@ End-of-day always runs at least Standard so the audit trail catches up.
 
 **Each fact lives in ONE section; never add a second copy.**
 - **Header:** `Last Updated:` stamp taken from `date` in the same command, plus a one-line session summary.
-- **§1 NOW:** replace readings with newer ones, each keeping its OWN observation date. Keep the Credit / Funding / Duration / Foreign reads in their own paragraphs (do not mix categories).
+- **§1 NOW:** replace readings with newer ones, each keeping its OWN observation date. Keep the charter's three categories (Credit Spreads · Domestic Plumbing · Foreign Official, `CLAUDE.md` § DASHBOARD STRUCTURE) in their own paragraphs (do not mix categories).
 - **§2 GATES:** the current-state home. Update the touched gate cells (reading, count, next test, pointer); history goes to the analysis file or archive, not the cell. Verify `grep -c '^| \*\*GATE' STATUS.md` = 5.
 - **§3 OWED:** the ONLY owed list. Remove done items (the commit is the record); add new ones with a date and an owner.
 - **§4 CARRIED / §5 CAVEATS & COVERAGE:** edit only if a state closed or a coverage limit changed. Never drop a coverage limit in a re-cut.
@@ -68,7 +68,7 @@ Complete the remaining MEMORY/calendar/workbook/report writes below and commit t
 - Promote previous CURRENT SESSION → PRIOR SESSION (rename heading)
 - Write new CURRENT SESSION block: **Context** (1 line), **Delivered** (bullets), **Open follow-ups**
 - Update NEXT SESSION list — remove completed items, add deferred items
-- **Durable Findings:** append ONLY if new structural insight survives the current episode (most sessions: no append)
+- Durable findings go to `workbook/KB.tsv` (Chunk 2), not MEMORY; MEMORY has only the session blocks and NEXT SESSION.
 
 ### `CALENDAR.md` — event-gated
 

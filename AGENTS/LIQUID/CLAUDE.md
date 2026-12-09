@@ -167,7 +167,7 @@ Don't mix categories. A CLO spread doesn't belong in the domestic plumbing parag
 | File | Purpose |
 |------|---------|
 | `STATUS.md` | Live state in six sections (Now · Gates · Owed · Carried · Caveats & coverage · Pointers); credit / domestic / foreign kept separate inside Now. **Primary memory.** |
-| `MEMORY.md` | Cross-session memory: current/next/prior session notes, durable findings, operating notes. |
+| `MEMORY.md` | Cross-session memory: current, next and prior session notes (durable findings live in `workbook/KB.tsv`). |
 | `CLOSEOUT.md` | Session-end procedure: 4-tier model (Bounce/Light/Standard/Heavy), chunked steps, file-ownership reference. Run before `/clear` or session handoff. |
 | `CALENDAR.md` | Upcoming data releases, events, danger windows. **Human twin of `workbook/CATALYSTS.tsv` — must not diverge in event set.** |
 | `scripts/sofr_dispersion.py` | **Drift-robust SOFR-dispersion instrument (2026-08-27, KB-LIQ-106)** — successor to the dead `SOFR75−IORB ≥0` band. Reports **deviation** (base-rated robust z vs trailing regime) and **drift** (slope + percentile, deliberately unbanded) as separate reads, because a z-score alone hides a slow migration and a slope alone misses an acute dislocation. `--selftest` (10 checks) · `--baserate` (reprints realised fire rates — re-run after ANY band edit). Wired into `boot.py`. |
