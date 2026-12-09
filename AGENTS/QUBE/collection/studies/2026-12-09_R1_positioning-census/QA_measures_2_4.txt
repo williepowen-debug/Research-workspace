@@ -1,0 +1,20 @@
+2. SHORT INTEREST: 214 settlements 2017-12-29..2026-11-13
+   2026-08-31: 65.7M short, days to cover 2.05
+   2026-09-15: 65.7M short, days to cover 2.24
+   2026-09-30: 70.5M short, days to cover 1.95
+   2026-10-15: 82.0M short, days to cover 2.41
+   2026-10-30: 82.8M short, days to cover 1.91
+   2026-11-13: 75.9M short, days to cover 1.33
+   latest 75.9M = 11.0% of shares (denominator: 12/07 issuer shares 691.9M; settlement 2026-11-13)
+   percentile of shares short: 89th; of days to cover 1.33: 41th; max 90.1M on 2022-09-30
+   over the correction: 2026-09-30 70.5M -> 2026-11-13 75.9M (+7.8%)
+4. SHORT-SALE SHARE OF FINRA-REPORTED VOLUME (a flow, not a position): 273 days 2025-11-06..2026-12-08; percentiles against the last 253 sessions (KREW's form)
+   2026-12-01: 48.2% (11th)
+   2026-12-02: 52.8% (17th)
+   2026-12-03: 47.0% (9th)
+   2026-12-04: 46.3% (8th)
+   2026-12-07: 51.4% (15th)
+   2026-12-08: 45.2% (5th)
+   20-day mean 49.6% (0th of 253); one-year median 61.1%
+   over the correction: mean 56.2% vs one-year mean 60.0%
+2b. short interest % of shares at 29 quarter-ends 2019-09-30..2026-09-30: median 11.8%, max 16.3% (2022-09-30); latest 11.0% sits at the 45th percentile (COARSE: quarter-end points only)

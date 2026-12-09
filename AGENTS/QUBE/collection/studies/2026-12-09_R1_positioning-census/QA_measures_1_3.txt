@@ -1,0 +1,20 @@
+CORRECTION: 252-session high close 759.66 on 2026-10-06; 12/08 close 649.73 (-14.47%); low close since 608.45 on 2026-11-20
+  shares 2026-12-02: TNA $460.69B / NAV 666.1276 = 691.60M  (20261203T1432Z_invesco_QQQ_funddetails.json)
+  shares 2026-12-07: TNA $445.62B / NAV 644.0579 = 691.90M  (20261209T0549Z_invesco_QQQ_funddetails.json)
+1. SHARE COUNT 2026-12-02 -> 2026-12-07: +0.04% (+0.30M shares; about $+0.19B at NAV)
+   level vs 29 N-PORT quarter-ends 2019-09-30..2026-09-30 (net assets / NAV): 100th percentile; quarter-end max 674.6M (2026-09-30), 2026-09-30 674.6M. COARSE: 29 points, quarter-ends only
+   since the last quarter-end before the correction (2026-09-30, 674.6M) to 2026-12-07: +2.56% (+17.3M shares, about $+11.1B at the 12/07 NAV): net CREATIONS through the correction
+   cross-check: Yahoo sharesOutstanding read 2026-12-02 was 393.1M (A4 summary.txt); it disagrees with the issuer's own assets/NAV by ~43% and is not used
+   newest monthly N-PORT: 2026-09 net creation $-3.93B (before the correction; Oct-Nov file about end of Feb 2027)
+3. PUT OPEN INTEREST (QUBE snapshots; OI is the prior session's OCC figure; weekly expiries roll off, so totals are not a pure flow)
+   2026-12-02_2243: calls 6,685,355 puts 7,749,957 put/call 1.16
+   2026-12-03_0913: calls 6,825,536 puts 7,931,394 put/call 1.16
+   2026-12-03_1616: calls 6,825,536 puts 7,931,394 put/call 1.16
+   2026-12-04_1658: calls 6,846,207 puts 8,049,541 put/call 1.18
+   2026-12-05_1950: calls 6,621,092 puts 7,558,172 put/call 1.14
+   2026-12-07_1616: calls 6,886,849 puts 7,889,402 put/call 1.15
+   2026-12-08_1632: calls 6,982,061 puts 7,871,752 put/call 1.13
+   first -> last: puts +121,795 (+1.6%); put/call 1.16 -> 1.13. Percentile: UNKNOWN (no OI history before 2026-12-02)
+3b. PUT VOLUME (OCC side-count, a flow; history 2025-01-02..2026-12-08, n=485)
+   12/08 put/call volume 1.11: 47th pctile; 20-day put/call 1.08: 31th (n 466); 20-day mean put volume 9.43M: 97th
+   over the correction (2026-10-06..): mean put/call 1.08 vs whole history 1.12; max daily put volume 14.19M on 2026-11-05 = 100th pctile of all days
