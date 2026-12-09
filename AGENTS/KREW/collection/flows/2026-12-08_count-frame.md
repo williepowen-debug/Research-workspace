@@ -45,3 +45,10 @@ The mechanism in B is reasoning from how ETF shares are lent and redeemed (PROME
 ## Note after Q33, 2026-12-08 23:0x ET, still BEFORE the count (State Street file unchanged at 23:05 ET, sha256 3dea1df4…)
 
 Q33 (`studies/2026-12-08_Q33/`, defined b5893028bb before its run): **NO LINK** between KRE's share-count changes and its short-position changes since 2017 (R² 0.003; SPY placebo 0.073). In the 22 largest share falls between two FINRA reports, shorts fell by a similar size in 2 of 22 (2020-03, 2023-09); in 15 they rose. By Q33's mapping, fixed before its run: in the NO REFILL class **reading A (holders leaving) is said first, as the usual case; reading B (lending unwind) is named as possible, uncommon on the record (2 of 22)**, and FINRA's late-December count still settles 12/04. Odds: unchanged.
+
+## Correction after Q34, 2026-12-09 00:5x ET, still BEFORE the count (State Street file unchanged at 00:49 ET, sha256 3dea1df4…)
+
+Q34 (`studies/2026-12-09_Q34/`, defined aacf1f0452 before its run): **a count dated D carries the orders of the prior trading session** (size of the change links to volume on D−1 at ρ +0.314 against +0.105 on D; difference +0.209, 95% interval +0.180 to +0.241; both halves; 14 of the 20 largest changes). So:
+- The 12/04 count's −13.0M is the orders of **12/03**, the break day (relative volume 2.93).
+- The 12/07 count (+0.15M) is the orders of 12/04; the **12/08 count is the orders of 12/07**. The refill test still reads "two counts after the redemption", unchanged.
+- **The 12:26 ET 12/08 print test above is misdated:** a creation or redemption tied to a 12/08 trade would appear in the count dated **12/09** (posted about 12/10), not 12/08. The print test moves to that count with the same cuts (a change of 15M or more either way consistent; under 5M not; between UNDECIDED). The 12/08 count says nothing about the print.

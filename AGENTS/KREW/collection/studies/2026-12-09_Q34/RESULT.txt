@@ -1,0 +1,27 @@
+Q34 run. 3753 days 2012-01-03 to 2026-12-04 (State Street count dated D; Yahoo volume)
+rho(size of change D, relvol D) +0.105; with relvol D-1 +0.314; D-2 +0.135; D+1 +0.048
+Delta = rho(D-1) - rho(D) = +0.209, 95% block-bootstrap interval +0.180 to +0.241; 2012-2019 +0.241 (n 2012); 2020-2026 +0.185 (n 1741)
+ANSWER: D-1: a count dated D carries the orders of the prior session
+Signed (descriptive): Spearman(share change % D, KRE return D) -0.036; with return D-1 +0.390
+20 largest changes: relvol higher on D-1 than on D in 14 of 20
+   2013-01-22  change  -14.3%  relvol D-1 1.42  D 1.43
+   2016-03-31  change  -15.6%  relvol D-1 0.89  D 0.72
+   2016-04-05  change  +18.1%  relvol D-1 0.75  D 0.95
+   2020-03-13  change  +23.1%  relvol D-1 1.93  D 1.18
+   2020-03-17  change  -19.0%  relvol D-1 0.76  D 0.81
+   2020-04-16  change  -15.2%  relvol D-1 1.11  D 1.40
+   2020-11-10  change  +15.2%  relvol D-1 2.56  D 1.25
+   2021-03-18  change  +14.1%  relvol D-1 0.83  D 1.73
+   2021-06-17  change  +17.6%  relvol D-1 2.07  D 3.33
+   2021-06-21  change  -14.2%  relvol D-1 2.84  D 1.73
+   2023-03-15  change  +51.3%  relvol D-1 9.56  D 8.90
+   2023-03-17  change  +22.8%  relvol D-1 10.92  D 7.14
+   2024-11-07  change  +32.8%  relvol D-1 4.52  D 1.74
+   2025-09-19  change  +17.4%  relvol D-1 1.42  D 1.33
+   2025-10-17  change  -16.8%  relvol D-1 4.38  D 2.76
+   2025-10-21  change  +20.6%  relvol D-1 1.72  D 0.96
+   2026-10-16  change  +16.5%  relvol D-1 1.24  D 0.94
+   2026-11-20  change  -14.5%  relvol D-1 1.85  D 1.55
+   2026-11-24  change  +20.4%  relvol D-1 1.55  D 1.20
+   2026-12-04  change  -22.2%  relvol D-1 2.93  D 1.69
+Around 12/04: 2026-12-01 shares 56.60M chg -2.1% relvol 1.16 ret -0.76%; 2026-12-02 shares 58.45M chg +3.3% relvol 0.61 ret -0.64%; 2026-12-03 shares 58.50M chg +0.1% relvol 2.93 ret -2.09%; 2026-12-04 shares 45.50M chg -22.2% relvol 1.69 ret -0.37%; 2026-12-07 shares 45.65M chg +0.3% relvol 1.07 ret -1.57%
