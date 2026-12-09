@@ -14,7 +14,7 @@ Descriptive only: a band is never a gate, trigger or rule.
 import argparse, datetime as dt, math, pathlib, sys
 from zoneinfo import ZoneInfo
 import numpy as np, pandas as pd, yfinance as yf
-from scipy.stats import binom, binomtest
+from scipy.stats import binom, binomtest, ttest_1samp, ttest_ind, wilcoxon
 
 ROOT = pathlib.Path(__file__).resolve().parents[4]
 KREW = ROOT / "AGENTS" / "KREW"
@@ -122,13 +122,55 @@ def record(gr):
             res.append(dict(h=h, s=s, k=k, n=n, need=need, p=bt.pvalue, lo=ci.low, hi=ci.high, d55=power(n, 0.55), d80=power(n, 0.80),
                             msd=ms.mean(), med=float(np.median(ms)), b2=np.mean(ms > 2) * 100, isc=iscore(g), verdict=verdict))
     return res
+def day_scores(gr, h):
+    """Interval score per source per target date, one horizon."""
+    sc = {}
+    for r in gr:
+        if r["Horizon"] != h: continue
+        bp, mp = float(r["Band_pct"]), abs(float(r["Move_pct"]))
+        sc.setdefault(r["Source"], {})[r["Target_Date"]] = 2 * bp + (2 / 0.317) * max(mp - bp, 0)
+    return sc
+def head_to_head(gr):
+    """Question (2), README § Comparing sources on the same days (v2, 2026-12-08 22:2x ET; QUBE's Score reading rule v1): gaps on common target dates."""
+    res = []
+    for h, floor in (("DAY", 40), ("WEEK", 20)):
+        sc = day_scores(gr, h)
+        srcs = [s for s in ("STRADDLE", "RV20", "RV252") if s in sc]
+        rows_h = []
+        for i, a in enumerate(srcs):
+            for b in srcs[i + 1:]:
+                days = sorted(set(sc[a]) & set(sc[b]))
+                if not days: continue
+                d = np.array([sc[a][x] - sc[b][x] for x in days])
+                x = dict(h=h, a=a, b=b, n=len(d), floor=floor, mean=float(d.mean()), pt=None, pw=None, verdict=f"TOO FEW TO SAY ({len(d)} of {floor}); gap NOT READ")
+                if len(d) >= floor:
+                    x["pt"] = float(ttest_1samp(d, 0).pvalue) if d.std() > 0 else 1.0
+                    x["pw"] = float(wilcoxon(d).pvalue) if np.any(d != 0) else 1.0
+                rows_h.append(x)
+        tested = sorted([x for x in rows_h if x["pt"] is not None], key=lambda x: x["pt"])
+        m = len(tested); holm_ok = True
+        for j, x in enumerate(tested):   # Holm step-down at 5%
+            holm_ok = holm_ok and x["pt"] < 0.05 / (m - j)
+            t_pass, w_pass = holm_ok, x["pw"] < 0.05
+            better = x["a"] if x["mean"] < 0 else x["b"]
+            x["verdict"] = (f"{better} SCORED BETTER over these {x['n']} dates" if t_pass and w_pass else
+                            "NOT YET (the tests disagree)" if t_pass != w_pass else "NOT DISTINGUISHABLE")
+        res += rows_h
+    return res
 def scaled_split(gr):
-    """Question 3: scaled straddle rows (N_expiry > N_target) against unscaled ones, per horizon."""
+    """Question (3), README v2: straddle minus RV252 score on common dates, scaled dates against unscaled ones, per horizon."""
     res = []
     for h in ("DAY", "WEEK"):
-        g = [r for r in gr if r["Horizon"] == h and r["Source"] == "STRADDLE"]
-        sc = [r for r in g if int(r["N_Expiry"] or 0) > int(r["Sessions"] or 0)]; un = [r for r in g if r not in sc]
-        if g: res.append((h, len(sc), iscore(sc) if sc else None, len(un), iscore(un) if un else None))
+        sc = day_scores(gr, h)
+        if "STRADDLE" not in sc or "RV252" not in sc: continue
+        nexp = {r["Target_Date"]: int(r["N_Expiry"] or 0) > int(r["Sessions"] or 0) for r in gr if r["Horizon"] == h and r["Source"] == "STRADDLE"}
+        days = sorted(set(sc["STRADDLE"]) & set(sc["RV252"]))
+        gs = [sc["STRADDLE"][d] - sc["RV252"][d] for d in days if nexp.get(d)]
+        gu = [sc["STRADDLE"][d] - sc["RV252"][d] for d in days if not nexp.get(d)]
+        verdict = "TOO FEW TO SAY (20 each)"
+        if min(len(gs), len(gu)) >= 20:
+            verdict = "DIFFERENT" if ttest_ind(gs, gu, equal_var=False).pvalue < 0.05 else "NOT DISTINGUISHABLE"
+        res.append((h, len(gs), float(np.mean(gs)) if gs else None, len(gu), float(np.mean(gu)) if gu else None, verdict))
     return res
 
 gr = [r for r in rows + ([] if args.grade else new) if r["Kind"] == "GRADE"]
@@ -138,8 +180,12 @@ if gr:
         say(f"  {x['h']:4s} {x['s']:8s} {x['k']}/{x['n']} inside ({x['k']/x['n']*100:.0f}%), exact p {x['p']:.2f}, 95% CI {x['lo']*100:.0f}-{x['hi']*100:.0f}%, "
             f"detect 55%: {x['d55']:.0%}, 80%: {x['d80']:.0%} | mean |sd| {x['msd']:.2f} (0.80), median {x['med']:.2f} (0.67), "
             f"beyond 2 sd {x['b2']:.0f}% (4.6%), interval score {x['isc']:.2f} pts | {x['verdict']}" + ("" if x['n'] >= x['need'] else f" ({x['n']} of {x['need']})"))
-    for h, ns, s1, nu, s2 in scaled_split(gr):
-        say(f"  {h} straddle scaled vs unscaled: {ns} scaled (score {s1 if s1 is None else round(s1,2)}), {nu} unscaled (score {s2 if s2 is None else round(s2,2)})" + ("" if min(ns, nu) >= 20 else "; TOO FEW TO SAY (20 each)"))
+    say("\nHead to head (README v2: interval-score gap A minus B on common dates; floor DAY 40, WEEK 20; paired t with Holm + Wilcoxon):")
+    for x in head_to_head(gr):
+        say(f"  {x['h']:4s} {x['a']} vs {x['b']}: {x['n']} common dates, mean gap {x['mean']:+.2f} pts" +
+            (f", t p {x['pt']:.3f}, Wilcoxon p {x['pw']:.3f}" if x["pt"] is not None else "") + f" | {x['verdict']}")
+    for h, ns, s1, nu, s2, v in scaled_split(gr):
+        say(f"  {h} straddle minus RV252 on common dates: {ns} scaled (mean gap {s1 if s1 is None else round(s1,2)}), {nu} unscaled (mean gap {s2 if s2 is None else round(s2,2)}) | {v}")
 
 def scorecard(rows):
     gr = [r for r in rows if r["Kind"] == "GRADE"]
@@ -152,9 +198,14 @@ def scorecard(rows):
         L += ["| Horizon | Source | Held / graded | Share | Typical move, in range widths (honest 0.80) | Score (lower is better) | Reading |", "|---|---|---|---|---|---|---|"]
         for x in record(gr):
             L.append(f"| {x['h']} | {SRC_WORDS[x['s']]} | {x['k']} of {x['n']} | {x['k']/x['n']*100:.0f}% | {x['msd']:.2f} | {x['isc']:.2f} | {x['verdict']}" + ("" if x['n'] >= x['need'] else f", {x['n']} of {x['need']}") + " |")
-        L += ["", "Typical move: the average size of the actual move in the range's own half-widths (an honest range averages 0.80; well under means the range was wide, well over means narrow). Score: the range's width plus a penalty for each miss (interval score; ranks sources, coverage alone cannot).", ""]
-        for h, ns, s1, nu, s2 in scaled_split(gr):
-            L.append(f"Options range, {h}: {ns} scaled from a later expiry (score {'none' if s1 is None else f'{s1:.2f}'}), {nu} from an expiry on the target date (score {'none' if s2 is None else f'{s2:.2f}'})" + ("." if min(ns, nu) >= 20 else "; too few to compare (20 each)."))
+        L += ["", "Typical move: the average size of the actual move in the range's own half-widths (an honest range averages 0.80; well under means the range was wide, well over means narrow). Score: the range's width plus a penalty for each miss (interval score). **The Score column covers each source's own days, which differ (no options range on a day without a usable quote), so it ranks nothing; the ranking is the head-to-head below, on the same days.**", "",
+              "### Head to head (same days only)", "", "Which source draws the better ranges, compared on the days both were graded. Gap = first source's score minus the second's: below zero, the first did better. **Not read before 40 common days (20 weeks)** (QUBE's floors, from QQQ's history: shorter stretches pointed the wrong way about a quarter of the time). Sources graded on the same day share one move.", "",
+              "| Horizon | Pair | Common days | Mean gap (pts) | Reading |", "|---|---|---|---|---|"]
+        for x in head_to_head(gr):
+            L.append(f"| {x['h']} | {SRC_WORDS[x['a']]} vs {SRC_WORDS[x['b']]} | {x['n']} | {x['mean']:+.2f} | {x['verdict']} |")
+        L.append("")
+        for h, ns, s1, nu, s2, v in scaled_split(gr):
+            L.append(f"Options range, {h}, against KRE's last year of moves on the same days: {ns} days scaled from a later expiry (mean gap {'none' if s1 is None else f'{s1:+.2f}'}), {nu} from an expiry on the target date (mean gap {'none' if s2 is None else f'{s2:+.2f}'}); {v}.")
     else:
         L.append("No range graded yet.")
     L += ["", "## Day by day", "", "| Target close | Base close → close | Move | Source | Range | Result |", "|---|---|---|---|---|---|"]
