@@ -1,17 +1,15 @@
-# BROCK SCRATCH — 2026-12-08 handoff (forward look 1 of 4, D:L1528, PROME prome-92, desktop)
+# BROCK SCRATCH — 2026-12-09 handoff (after-close session, D:L1498 pulled forward, PROME prome-e4, desktop)
 
-Lowest authority; STATUS wins on any disagreement. Narrative: `catchups/2026-12-08.md`. Memo: `PROME/inbox/2026-12-08_from-BROCK_forward-look-12-08.md`. Inbox 11 of 11. No grade on a gate, no score moved.
+Lowest authority; STATUS wins on any disagreement. Narrative: `catchups/2026-12-09.md`. Memo: `PROME/inbox/2026-12-09_from-BROCK_after-close-12-09.md`. Inbox 17 of 17. No grade on a gate, no score moved.
 
 **Next moves:**
-1. **Thu 12/10 (D:L1498):** Cable One read after the 12/9 deal deadline, plus Car-Mart (12/7 bid-protections hearing outcome, 12/9 Item 1.02 window, ~12/10 10-Q). SHADE's asks and card SIG-W-20261208-015 are already drained.
-2. **BRK-32:** Cliffwater N-CSRS (filed 12/07) puts Q3 requests at 15.98% at primary (KB-BRK-589). Grade at its own session; PROME asked for a row. Re-read the 11/30 worksheet and RED's coverage amendment first.
-3. **Mon 12/14:** VX review; ADS Q4 tender expires. **~12/21** BCRED Nov NAV; **12/28-12/31** IREN draws; **~2/18** OBDC 10-K (first line-item AI mark).
-4. Answers owed back to me: REGINALD (regional route), GIBBS (Jupiter syndicate, Goldman base). Integrate into KB-BRK-588 when they land.
-5. FLOW.tsv cadence (D:L1416 item 1) still carried.
+1. **Thu 12/10:** Cable One court order or press after the 12/9 deadline (nothing public at 17:07 ET 12/09); Car-Mart 10-Q or NT 10-Q (CATALYSTS 12/10); Car-Mart 12/7 bid-protections outcome still not public.
+2. **BRK-32 grade slot:** Cliffwater 15.98% exceeds both 11/30 flip lines (L1 12.94, L2 12.18); read the WQ-161/288 audit and RED F4 coverage amendment, then grade by the letter. Ask PROME for the slot.
+3. **Mon 12/14:** VX review; ADS Q4 tender expires. **Tue 12/15** Cable One coupon (read 12/16). **12/18** Fermi-Hillcore deadline. **12/21** BCRED Nov NAV; AHS Schedule D. **12/28-12/31** IREN draws; **~2/18** OBDC 10-K.
+4. (Done 12/09: ex-dividends do not move the 31.93% median, KB-BRK-594.) Next: ADS Q4 tender result after 12/14.
 
 **Thread notes:**
-- LAGO Crusoe tranche amounts not extracted (10-Q 0001193125-26-450024). Macquarie Infrastructure Fund redemption terms unread.
-- Scratch helper for EDGAR full-text context was session-only; SEC UA via `scripts/sec_contact.py` `sec_ua("BROCK-Research {}")`.
-- Carried, not reached: RED ML-RED-354 (Blue Owl +4.67% 12/3); Arbor N-PORT scan; WQ-678 B trims; 4th-public-div-cut trigger (RED); CDLI Q1 / ARCC additions; Radiant court source; CABO indenture; BCRED facility maturities; Monroe Q1 share-count mismatch; GLAD FY26 pass; VULCAN Q3/Q5; OTIC feeder figures; BRK-32 coverage amendment (RED F4).
+- Nvidia 10-Q text cached only in the session scratchpad; acc 0001045810-26-000101, guarantee note and risk factors (KB-BRK-595).
+- Carried, not reached: RED ML-RED-354; Arbor N-PORT scan; WQ-678 B trims; 4th-public-div-cut trigger (RED); CDLI Q1 / ARCC additions; Radiant court source; CABO indenture; BCRED facility maturities; Monroe Q1 share-count mismatch; GLAD FY26 pass; VULCAN Q3/Q5; OTIC feeder figures; LAGO Crusoe tranche amounts.
 - Blocked (never retry): futunn.com, qz.com. Docket sources: Omni Cloudflare 403, inforuptcy 403, CourtListener key, PACER ask-first. Quartr: never call. Clock from `date` only.
-- WALTER's inbox commit can sweep a packet I just wrote: check `git log -- <packet>` before committing a WALTER-inbox packet.
+- SEC UA via `scripts/sec_contact.py` `sec_ua("BROCK-Research {}")`; never print the value.
