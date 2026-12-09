@@ -41,3 +41,7 @@ The mechanism in B is reasoning from how ETF shares are lent and redeemed (PROME
 **What changes in the NO REFILL class:** THESIS § 3's invalidator ("shares falling with price and KBWB without refilling") is met **by its letter**. What it means is reported as **A or B, not yet separable**, never as "an exit" alone. TERRY gets both readings, labelled, until FINRA's late-December count speaks. Odds: unchanged by this addendum (rung 3, weight 0).
 
 **Candidate question (not committed, not run; PROME's suggestion to Will):** over the 214 FINRA readings since 2017, how closely does the change in shares outstanding track the change in shares short over the same window? If closely, the daily share count is mostly a read on the short position, and "exit" is the wrong word for a fall.
+
+## Note after Q33, 2026-12-08 23:0x ET, still BEFORE the count (State Street file unchanged at 23:05 ET, sha256 3dea1df4…)
+
+Q33 (`studies/2026-12-08_Q33/`, defined b5893028bb before its run): **NO LINK** between KRE's share-count changes and its short-position changes since 2017 (R² 0.003; SPY placebo 0.073). In the 22 largest share falls between two FINRA reports, shorts fell by a similar size in 2 of 22 (2020-03, 2023-09); in 15 they rose. By Q33's mapping, fixed before its run: in the NO REFILL class **reading A (holders leaving) is said first, as the usual case; reading B (lending unwind) is named as possible, uncommon on the record (2 of 22)**, and FINRA's late-December count still settles 12/04. Odds: unchanged.

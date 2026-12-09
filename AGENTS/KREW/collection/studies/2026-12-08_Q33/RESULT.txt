@@ -1,0 +1,78 @@
+Q33 run. KRE: 214 of 214 settlement dates have a State Street row on the exact date; 213 changes (2017-12-29 to 2026-11-13).
+Levels (description only, both trend): correlation of shares short with shares outstanding +0.035
+Measure A, KRE, all: n 213, slope +0.064 shares out per share short, t +0.80 (Newey-West +0.34), R2 0.003, Pearson +0.055, Spearman -0.176
+  first half (to 2022-06-15): n 106, slope +0.040 shares out per share short, t +0.29 (Newey-West +0.21), R2 0.001, Pearson +0.028, Spearman -0.099
+  second half (from 2022-06-15): n 107, slope +0.072 shares out per share short, t +0.68 (Newey-West +0.29), R2 0.004, Pearson +0.067, Spearman -0.229
+Placebo SPY: 214 of 214 dates. n 213, slope -0.398 shares out per share short, t -4.06 (Newey-West -2.75), R2 0.073, Pearson -0.269, Spearman -0.259
+LABEL: NO LINK  [(1) slope>0 & NW t>=3: False; (2) R2>=0.50: False; (3) halves positive: True, R2 0.001 / 0.004; (4) SPY R2 0.073, NW t -2.75]
+Measure B, largest falls in shares outstanding (lowest/highest 10%, n 22, median size 7.33M): shares short fell by 50%+ of the share move in 2 of 22 (9%); other intervals, same test at the median size: 15%
+    2018-03-29  dSO   -7.30M  dSI   -0.11M  ratio +0.01  
+    2018-04-13  dSO   -6.00M  dSI   +5.76M  ratio -0.96  
+    2019-01-15  dSO   -7.60M  dSI   -2.08M  ratio +0.27  
+    2019-08-15  dSO   -7.85M  dSI   +5.63M  ratio -0.72  
+    2020-03-31  dSO  -11.55M  dSI  -13.11M  ratio +1.13  HIT
+    2021-07-15  dSO   -5.50M  dSI   +1.08M  ratio -0.20  
+    2021-07-30  dSO   -5.65M  dSI   +0.81M  ratio -0.14  
+    2022-03-31  dSO   -9.60M  dSI   -4.55M  ratio +0.47  
+    2022-05-13  dSO   -6.00M  dSI   -0.78M  ratio +0.13  
+    2022-06-15  dSO   -7.85M  dSI   +1.44M  ratio -0.18  
+    2022-11-30  dSO   -6.40M  dSI   +2.26M  ratio -0.35  
+    2023-03-31  dSO   -8.55M  dSI   -3.95M  ratio +0.46  
+    2023-08-15  dSO   -7.40M  dSI   -0.12M  ratio +0.02  
+    2023-09-29  dSO   -6.45M  dSI   -6.98M  ratio +1.08  HIT
+    2024-01-31  dSO   -7.35M  dSI   +3.23M  ratio -0.44  
+    2024-02-15  dSO   -5.75M  dSI   +8.61M  ratio -1.50  
+    2025-02-28  dSO  -11.25M  dSI   +2.33M  ratio -0.21  
+    2025-03-14  dSO   -5.70M  dSI  +10.35M  ratio -1.82  
+    2025-09-15  dSO   -5.75M  dSI   +4.23M  ratio -0.74  
+    2025-10-31  dSO   -7.45M  dSI   +1.76M  ratio -0.24  
+    2026-05-15  dSO   -8.50M  dSI   +2.70M  ratio -0.32  
+    2026-08-31  dSO   -6.85M  dSI   +3.92M  ratio -0.57  
+Measure B, largest rises in shares outstanding (lowest/highest 10%, n 22, median size 8.05M): shares short rose by 50%+ of the share move in 3 of 22 (14%); other intervals, same test at the median size: 12%
+    2018-03-15  dSO  +14.85M  dSI   +0.65M  ratio +0.04  
+    2018-06-29  dSO   +9.30M  dSI   -2.76M  ratio -0.30  
+    2018-09-28  dSO   +6.20M  dSI   +7.10M  ratio +1.15  HIT
+    2020-03-13  dSO  +13.25M  dSI   +2.70M  ratio +0.20  
+    2021-02-12  dSO   +7.10M  dSI   -0.56M  ratio -0.08  
+    2021-03-31  dSO   +7.25M  dSI   -1.37M  ratio -0.19  
+    2021-04-30  dSO   +6.80M  dSI   -0.59M  ratio -0.09  
+    2022-01-14  dSO  +10.40M  dSI   -1.03M  ratio -0.10  
+    2023-03-15  dSO  +33.40M  dSI  +21.27M  ratio +0.64  HIT
+    2023-04-14  dSO   +8.10M  dSI   +4.02M  ratio +0.50  
+    2023-11-15  dSO   +9.25M  dSI   -1.50M  ratio -0.16  
+    2023-12-15  dSO   +7.80M  dSI   -5.94M  ratio -0.76  
+    2024-07-31  dSO  +10.60M  dSI   +5.68M  ratio +0.54  HIT
+    2024-09-30  dSO   +6.75M  dSI   -6.47M  ratio -0.96  
+    2024-11-15  dSO  +13.80M  dSI   +5.77M  ratio +0.42  
+    2024-11-29  dSO   +6.45M  dSI   -1.13M  ratio -0.17  
+    2024-12-13  dSO   +8.00M  dSI   -4.96M  ratio -0.62  
+    2025-08-29  dSO   +8.50M  dSI   -1.61M  ratio -0.19  
+    2025-12-15  dSO   +6.30M  dSI   -1.84M  ratio -0.29  
+    2026-06-15  dSO   +6.15M  dSI   +1.76M  ratio +0.29  
+    2026-10-30  dSO   +6.60M  dSI   -5.84M  ratio -0.89  
+    2026-11-13  dSO   +8.80M  dSI   +0.44M  ratio +0.05  
+Descriptive: KRE R2 with shares outstanding shifted k navhist rows (negative = earlier count):
+    shift -3: n 213, slope -0.179, NW t -2.31, R2 0.028
+    shift -2: n 213, slope -0.136, NW t -1.55, R2 0.017
+    shift -1: n 213, slope -0.179, NW t -2.39, R2 0.033
+    shift +0: n 213, slope +0.064, NW t +0.34, R2 0.003
+    shift +1: n 213, slope +0.166, NW t +0.90, R2 0.018
+    shift +2: n 213, slope +0.221, NW t +0.82, R2 0.025
+    shift +3: n 213, slope +0.173, NW t +0.83, R2 0.018
+Descriptive: Measure A across the 15 funds held, beside median short interest as % of shares:
+    XRT  median SI  315.6%  n 213  slope -0.261  NW t -3.07  R2 0.090
+    XBI  median SI   75.9%  n 213  slope -0.198  NW t -3.52  R2 0.050
+    XOP  median SI   69.5%  n 213  slope +1.324  NW t +2.57  R2 0.523
+    KRE  median SI   69.4%  n 213  slope +0.064  NW t +0.34  R2 0.003
+    XHB  median SI   43.5%  n 213  slope -0.150  NW t -1.46  R2 0.015
+    XME  median SI   19.1%  n 213  slope -0.364  NW t -2.34  R2 0.025
+    XLI  median SI   18.4%  n 213  slope -0.359  NW t -3.00  R2 0.041
+    SPY  median SI   15.0%  n 213  slope -0.398  NW t -2.75  R2 0.073
+    XLP  median SI   12.6%  n 213  slope -0.154  NW t -1.21  R2 0.008
+    XLF  median SI   11.0%  n 213  slope -0.700  NW t -4.02  R2 0.118
+    KBE  median SI   10.1%  n 213  slope -0.356  NW t -2.46  R2 0.038
+    XLE  median SI    9.4%  n 213  slope +2.087  NW t +1.33  R2 0.203
+    XLV  median SI    6.6%  n 213  slope -0.497  NW t -3.62  R2 0.036
+    XLY  median SI    5.8%  n 213  slope +1.699  NW t +0.96  R2 0.048
+    XLK  median SI    3.0%  n 213  slope +1.409  NW t +0.67  R2 0.016
+    Spearman across funds, median SI% vs R2: +0.12 (15 funds, descriptive)
