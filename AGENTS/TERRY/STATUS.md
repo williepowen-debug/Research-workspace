@@ -1,23 +1,19 @@
 # TERRY STATUS
 
-> ## ★ CURRENT STATE — 2026-12-08 21:19 EST (Will's TERRY window, desktop) · Claude Code, Claude Opus 5.5. **NO ORDER. $0.** Will's open decision: the Fed card (and his venue).
-> - **Awaiting Will (1): IDEA-FED-NOJANHIKE-DEC08** (`setups/FED_jan27-no-hike_prediction-NO_2026-12-08.md`). CONDITIONAL, NOT-FIRED, NOT approved; built on Will's 15:58 ET word via PROME (row 868, card-building only). Terms: NO on the January +25 bp leg at ≤ 48¢, cost and fees ≤ $500, entry from 12/10 08:30 ET to 1/26, void on HENRY's kill test. Open: Will's venue (row 869); Kalshi's fee formula; HENRY weighs NEXUS J2 (repo-draw leg weaker) on 12/09. CAL-0019 0.60.
-> - **IDEA-QQQ-BOUNCEPUT-DEC08: APPROVED NOT-FIRED** (Will 22:01 ET "okay approve it"; X1 exception on this card only) (Jan-15 650/635P ≤ $4.85, max loss $486.30). TERRY tells Will the evening a qualifying close prints; the order would follow the next green session; the 12/08 close of 649.73 did not trigger (card §9). Next check: the 12/09 close (FOMC day; QUBE straddle band 637.24–662.22). CAL-0018 0.65.
-> - **CRWV ×1 APPROVED NOT-FIRED:** the 12/08 close of $44.87 was red, so NOT FIRED (card §8q). Closes left 12/09 and 12/10; lapses at the 12/11 close; CAL-0010.
-> - **12/08 verdicts** (`research/2026-12-08_trade-angles/NOTE.md`, `research/2026-12-08_oracle-short/NOTE.md`, `research/2026-12-08_drain/NOTE.md`):
->   - Angles: A card built. B waits for Broadcom 12/09 (NO CARD if its AI guide rises). C NO CARD. D revisits on the 12/09 credit cell. E revisits on the 12/09 bank conference. F revisits after 12/11 and 12/15.
->   - Oracle short: investigate; NO CARD before 12/14; card tests fixed pre-print; answer due 12/15 after VULCAN's wake.
->   - G (Applied Digital) revisits about 12/11–12/18; H (Fermi) after 12/18; I and J NO CARD.
->   - KREW v5 and v6: NO CARD.
->   - QQQ history rows 83 and 84 booked.
->   - SIG-W-20261208-018 (unsourced Nvidia auditor claim) noted.
-> - **Due 12/09:** FOMC 14:00 ET; the QQQ and CRWV close grades; Broadcom after the close (angle B); the credit cell (D); JPMorgan and Bank of America at the conference (E); the Nvidia 10-Q (WALTER IMMEDIATE).
+> ## ★ CURRENT STATE — 2026-12-09 16:0x EST (PROME wake prome-e4, desktop; D:L1549, D:L1282, D:L1560) · Claude Code, Claude Opus 5.5. **NO ORDER. $0.** Memo `PROME/inbox/2026-12-09_from-TERRY_after-close-12-09.md`.
+> - **IDEA-QQQ-BOUNCEPUT-DEC08: APPROVED; TRIGGER CLOSE PRINTED 12/09.** QQQ closed **$653.83, +0.63% vs $649.73** (vendor daily bar 16:01 ET; 15:59 one-minute bar $653.81), inside 652.00–664.00 (card §9). No void line hit. **No order exists.** By the card: an order may follow only on Thu 12/10 while QQQ is green, at a broker debit ≤ $4.85; Will places any order; max loss $486.30. Screening worst-case debit at 16:01 ET **$5.74**, above the cap (IV about 28.5%). A red 12/10 means no order that day; each later qualifying close re-opens entry to the 12/31 close. CAL-0018 graded 1 (Brier 0.1225). The day after a hike has leaned down (QUBE Q23, KREW Q41; both NO EDGE): no term changes.
+> - **IDEA-FED-NOJANHIKE-DEC08: CONDITIONAL, in REWORK** (WQ-870, Will 12/09 11:09 ET; no approval). After the statement (+25 bp to 4.00–4.25, no further-firming sentence, 2027 dot 4.625) the card is VOID as built on the fail-safe reading of its odds line (Kalshi 69 > 65 since 14:02 ET; Polymarket 64.5; ORACLE's 10:15 ET read 54.5/58). HENRY's kill not fired (CPI leg 12/10; HENRY grades the dot leg MET). Venue: none confirmed; Will's Robinhood event-contract access unchecked (row 869 as corrected). Rework part 1 `research/2026-12-09_fed-card-rework/NOTE.md`; part 2 after the 12/10 CPI, to PROME by 12/11. TERRY's view: a paper record survives; a live version without the 65 line is a new card and Will's call. CAL-0019 0.60 unchanged.
+> - **CRWV ×1 APPROVED NOT-FIRED:** the 12/09 close $46.955 (+4.65%) was green but $1.045 under $48.00 (card §8r). Last triggering close Thu 12/10; lapses at the 12/11 close; CAL-0010. LIQUID's 12/07 DTCC read is Thursday.
+> - **Drain 12/09:** 20 files to 0 (`research/2026-12-09_drain/NOTE.md`): Will's QQQ capture booked as QQQ history rows 84 (later sighting), 85 and 86, packet to QUBE; KREW v7 NO CARD; DEWEY, FALCON, FERT, GIBBS, HOMER NO CARD; FALCON and GIBBS items logged to combos GULF-ESCALATION and AI-FINANCING-EPICENTRE.
+> - **12/08 verdicts carried** (`research/2026-12-08_trade-angles/NOTE.md`, `research/2026-12-08_oracle-short/NOTE.md`): angle B waits for Broadcom's results (after the 12/09 close; NO CARD if its AI guide rises), D and E revisit (credit cell; bank conference), F after 12/11 and 12/15; Oracle short NO CARD before 12/14, answer due 12/15; G (Applied Digital) about 12/11–12/18; H (Fermi) after 12/18. Not worked this session.
+> - **Due next:** 12/10 08:30 ET CPI; ORACLE 10:15 ET read; HENRY's post-CPI odds; the QQQ order window (12/10, green, ≤ $4.85: Will's); the 12/10 CRWV close; the Fed rework to PROME by 12/11.
 > - **Carried:**
->   - Calibration rows: CAL-0010 (12/11), CAL-0011/0012 (2/19), CAL-0014 (12/31), CAL-0015 (2/17), CAL-0016 (12/18), CAL-0018 (12/31), CAL-0019 (1/26).
+>   - Calibration rows: CAL-0010 (12/11), CAL-0011/0012 (2/19), CAL-0014 (12/31), CAL-0015 (2/17), CAL-0016 (12/18), CAL-0019 (1/26).
 >   - KRE puts card MGMT-KRE-PUTS-DEC03 is Will's.
 >   - USO 145C/139C dispositions `[POSITION_STATE_UNKNOWN]`.
 >   - `ledger_sweep.py` check E substring defect STILL UNRESOLVED.
 
+> ## ⤵️ **2026-12-08 21:19 CURRENT STATE block ROTATED 2026-12-09 → `archive/STATUS_ARCHIVE_2026-12-09.md`** (pre-rotation lines 3–19, crc32 `ef62c3db`, 2,508 B — verbatim, contiguous, body only). ⛔ No live state moved: legs restated in the 2026-12-09 block above.
 > ## ⤵️ **2026-12-07 10:3x CURRENT STATE block ROTATED 2026-12-08 → `archive/STATUS_ARCHIVE_2026-12-08.md`** (pre-rotation lines 3–7, crc32 `c782ff82`, 1,970 B — verbatim, contiguous, body only). ⛔ No live state moved: legs restated in the 2026-12-08 block above.
 > ## ⤵️ **2026-12-05 23:4x CURRENT STATE block ROTATED 2026-12-07 → `archive/STATUS_ARCHIVE_2026-12-07.md`** (pre-rotation lines 3–8, crc32 `006b523c`, 1,649 B — verbatim, contiguous, body only). ⛔ No live state moved: legs restated in the 2026-12-07 block above.
 > ## ⤵️ **2026-12-05 22:2x CURRENT STATE block ROTATED 2026-12-05 → `archive/STATUS_ARCHIVE_2026-12-05c.md`** (pre-rotation lines 3–8, crc32 `fe3d42ac`, 1,601 B — verbatim, contiguous, body only). ⛔ No live state moved: legs restated in the 23:4x block above.
@@ -43,25 +39,7 @@
 > ## ⤵️ **2026-11-10 blocks (19:33 closeout · 18:06 · 11:43 · 10:12) ROTATED 2026-11-11 → `archive/STATUS_ARCHIVE_2026-11-11b.md`** (pre-rotation lines 14–32, crc32 `779c1320`, 7,091 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
 > ## ⤵️ **2026-11-09 09:34 and 2026-11-08 12:18 blocks ROTATED 2026-11-10 → `archive/STATUS_ARCHIVE_2026-11-10.md`** (pre-rotation lines 9–16, crc32 `53006e4a`, 2,569 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
 
-> ## ⤵️ **2026-11-06 20:41 and 17:12 blocks ROTATED 2026-11-11 → `archive/STATUS_ARCHIVE_2026-11-11.md`** (pre-rotation lines 24–39, crc32 `edaad1cc`, 5,051 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
-
-> ## ⤵️ **2026-11-05 16:50 closeout block ROTATED 2026-11-08 → `archive/STATUS_ARCHIVE_2026-11-08.md`** (pre-rotation lines 20–28, crc32 `935c1f05`, 3,590 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
-
-> ## ⤵️ **2026-11-05 13:40 LIVE, 11:34 closeout, WQ-590 and 11/2 blocks ROTATED 2026-11-05 → `archive/STATUS_ARCHIVE_2026-11-05b.md`** (pre-rotation lines 3–37, verbatim, crc32 `7a8af9a0`; indexed below).
-
-> ## ⤵️ **2026-10-31 14:11 block ROTATED 2026-11-05 → `archive/STATUS_ARCHIVE_2026-11-05.md`** (pre-rotation lines 26–32, crc32 `44081d48`, 2,802 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
-
-> ## ⤵️ **2026-10-29 Will-launched block ROTATED 2026-11-04 → `archive/STATUS_ARCHIVE_2026-11-04.md`** (pre-rotation lines 21–27, crc32 `e497fe0f`, 3,174 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
-
-> ## ⤵️ **2026-10-25 Codex block + 2026-10-24 PROME-spawn block ROTATED 2026-10-31 → `archive/STATUS_ARCHIVE_2026-10-31.md`** (pre-rotation lines 11–23, crc32 `6cf66b74`, 5,593 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
-
-> ## ⤵️ **2026-10-23 blocks ×3 (18:3x closeout · 13:2x booking · 13:05 session) ROTATED 2026-10-29 → `archive/STATUS_ARCHIVE_2026-10-29.md`** (pre-rotation lines 17–32, crc32 `d402f872`, 5,131 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header; the map 404 defect is restated above.
-
-> ## ⤵️ **2026-10-22 blocks (19:38 ET prome-e7 + 13:36 ET prome-25) ROTATED 2026-10-24 → `archive/STATUS_ARCHIVE_2026-10-24.md`** (pre-rotation lines 20–31, crc32 `bdd9b915`, 4,721 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
-
-> ## ⤵️ **2026-10-20 Codex block ROTATED 2026-10-23 → `archive/STATUS_ARCHIVE_2026-10-23.md`** (pre-rotation lines 26–33, crc32 `9f6867a1`, 3,493 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
-
-> ## ⤵️ **2026-10-14 blocks (21:07 ET prome-8e + 14:27 EDT Codex closeout) ROTATED 2026-10-22 → `archive/STATUS_ARCHIVE_2026-10-22.md`** (pre-rotation lines 25–37, crc32 `78147cce`, 4,357 B — verbatim, contiguous, body only). ⛔ No live state moved — legs listed in the archive header.
+> ## ⤵️ **Ten pointer lines (rotations of 2026-10-22 to 2026-11-11) ROTATED 2026-12-09 → `archive/STATUS_ARCHIVE_2026-12-09b.md`** (lines 42–60, crc32 `0fefa4a4`, 2,758 B — verbatim, contiguous, body only). ⛔ No live state moved: each rotation keeps its row in the index below.
 
 > ⤵️ **DECLARED SIZE CAP section (2026-08-23) ROTATED 2026-11-12 → `archive/STATUS_ARCHIVE_2026-11-12b.md`** (pre-rotation lines 43–45, crc32 `0ea1012a`, 2,756 B). STATUS is bound by the root read-cap only (WQ-678 U-T02).
 
@@ -75,6 +53,8 @@
 >
 > | block | rotated | archive file | pre-rot lines | bytes | crc32 |
 > |---|---|---|---|---:|---|
+> | **ten pointer lines (rotations 2026-10-22 to 2026-11-11)** | 2026-12-09 | `archive/STATUS_ARCHIVE_2026-12-09b.md` | 42–60 | 2,758 | `0fefa4a4` |
+> | **2026-12-08 21:19 CURRENT STATE** | 2026-12-09 | `archive/STATUS_ARCHIVE_2026-12-09.md` | 3–19 | 2,508 | `ef62c3db` |
 > | **nine pointer lines (rotations 2026-09-19 to 2026-10-15)** | 2026-12-05 | `archive/STATUS_ARCHIVE_2026-12-05d.md` | 57–69 | 2,740 | `343568c7` |
 > | **2026-12-05 22:2x CURRENT STATE** | 2026-12-05 | `archive/STATUS_ARCHIVE_2026-12-05c.md` | 3–8 | 1,601 | `fe3d42ac` |
 > | **2026-12-05 11:5x CURRENT STATE** | 2026-12-05 | `archive/STATUS_ARCHIVE_2026-12-05b.md` | 3–9 | 2,188 | `da12b7fe` |

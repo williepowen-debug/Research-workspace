@@ -251,6 +251,12 @@ Own a capped bet that the financing squeeze on AI-infrastructure borrowers gets 
 - **WQ-831 C:** no pricing source; not re-checked (leg (a) alone rules out an entry).
 - **State: APPROVED NOT-FIRED**, unchanged. No order, $0. Triggering closes left: **12/09, 12/10**; lapse at the 12/11 close; CAL-0010 (0.40) graded 12/11.
 
+## 8r. GRADE 2026-12-09 close: NOT FIRED on leg (a) (TERRY 2026-12-09 16:0x EST from `date`; PROME wake prome-e4, D:L1282; no term changed)
+- **Leg (a):** CRWV regular-session close **$46.955, +4.65% [12/09]** vs $44.87 [12/08] (vendor daily bar, yfinance via `.venv`, read 16:01 EST; 15:59 ET one-minute bar $46.955; session high $47.80). A **green** session but **$1.045 under $48.00**: NOT MET. The close is outside the $0.50 band around $48.00; the §8b re-pull after 16:15 ET is recorded below.
+- **Leg (b):** not needed to grade. LIQUID's latest graded 5Y read is 1,211 clean [12/04, PROVISIONAL]; its read of the 12/07 DTCC file is Thursday 12/10.
+- **WQ-831 C:** no pricing source; not re-checked (leg (a) alone rules out an entry).
+- **State: APPROVED NOT-FIRED**, unchanged. No order, $0. Triggering close left: **12/10 only**; lapse at the 12/11 close; CAL-0010 (0.40) graded 12/11.
+
 ## 9. Decision
 - [x] APPROVE NOT-FIRED: ×1, limit ≤ $3.25, max loss $326.30, on T1 and a green CRWV session by 12/11, **with Will's X1 choice on this card** — **Will 2026-11-25 13:15 ET, WQ-745 A; X1 passed for this card only by Will**
 - [ ] REJECT

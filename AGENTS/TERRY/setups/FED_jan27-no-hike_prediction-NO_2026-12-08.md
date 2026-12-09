@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-08 (written 16:01 EST, `date`)
 **Setup ID:** IDEA-FED-NOJANHIKE-DEC08
-**State:** NOT-FIRED, NOT approved, CONDITIONAL on three inputs not yet in (§0). Built on Will's word "ok approved go ahead", 12/08 15:58 ET in PROME's chat, which PROME reads as card-building for angles A, B and D of WILL_QUEUE row 868 (`inbox/processed/2026-12-08_from-PROME_will-ruling-row-868-build-A-B-D.md`). That word asks for the card; it approves no order, venue, size or entry.
+**State:** **CONDITIONAL, in REWORK (WQ-870 RULED REWORK, Will 2026-12-09 11:09 ET, verbatim "870: Rework; no trade approval yet. After the Fed and CPI, bring back the updated probability, exact payoff, verified costs and one reconciled cancellation rule. Explain the futures-versus-prediction-market discrepancy."; verified at WILL_QUEUE row 870). NOT approved, no order.** After the 12/09 statement the card as built is VOID on the fail-safe reading of its odds line (Kalshi Hike 25 at 69, above 65, since 14:02 ET), or one read from void on the narrow reading (§8c). Venue: none confirmed; Will's Robinhood event-contract access unchecked (row 869 as corrected by PROME 11:25 ET). The contract is NO on exactly +25 bp: it wins on a hold, a cut or a +50 move, so "no hike" in the file name is inaccurate. Rework part 1: `research/2026-12-09_fed-card-rework/NOTE.md`; part 2 after the 12/10 CPI. Earlier state: NOT-FIRED, NOT approved, CONDITIONAL on three inputs not yet in (§0). Built on Will's word "ok approved go ahead", 12/08 15:58 ET in PROME's chat, which PROME reads as card-building for angles A, B and D of WILL_QUEUE row 868 (`inbox/processed/2026-12-08_from-PROME_will-ruling-row-868-build-A-B-D.md`). That word asks for the card; it approves no order, venue, size or entry.
 **Thesis owner:** HENRY (HEN-66, registered 12/08: a January hike 0.40). The odds are ORACLE's.
 **Thesis reference:** `inbox/processed/2026-12-08_from-HENRY_fed-hiking-into-weakness-forward-look.md`; memo `PROME/inbox/2026-12-08_from-HENRY_forward-look-12-08.md` § 3; `AGENTS/HENRY/workbook/PREDICTIONS.tsv` HEN-66; KB ML-HEN-305/306.
 **Terry verdict:** CONDITIONAL. The only angle of the six where the owner's number sits clear of the price. The edge rests on one desk's unscored history (n = 6).
@@ -140,10 +140,16 @@ Book independence:
   - The pause and reserve branches (45%) push NO above 48, perhaps for good.
   - Row CAL-0019.
 
+## 8c. After the 12/09 statement (TERRY 2026-12-09 15:5x ET from `date`; WQ-870 REWORK; no term changed on this card)
+- **The kill line (line 33) has two wordings.** The card says the statement must keep further-firming language WITH a dot above 4.125; HENRY, who owns the test, grades leg 1 on the dot alone (4.625, MET) and names one kill figure, a 2027 dot above 4.125 (HENRY packet 12/09 14:1x ET). The CPI leg prints 12/10. Not fired today under either reading.
+- **The odds line names no venue and no read time.** Kalshi 69 is above 65 (since 14:02 ET); Polymarket 64.5 is not; ORACLE's 10:15 ET daily read (54.5 / 58) is not. TERRY reads an ambiguous guard the way that blocks: VOID as built on Kalshi. On the narrow reading ORACLE's 12/10 10:15 ET read decides.
+- **No term on this card is changed here.** The one reconciled cancellation rule, the re-priced payoff, the costs and the futures-against-venues explanation go to Will through PROME as the rework (DOCKET line 1560), after the CPI. Draft: `research/2026-12-09_fed-card-rework/NOTE.md`.
+- **CAL-0019 (0.60) is unchanged** and grades at its own date and wording.
+
 ## 9. Trigger log
 | Date / time | Statement read | CPI read | January +25 YES (ORACLE) | Kill fired? | Result |
 |---|---|---|---|---|---|
-| (12/09–12/10) | — | — | — | — | first check after 12/10 08:30 ET |
+| 12/09 14:00–14:08 ET | +25 bp to 4.00–4.25, 12-0; no further-firming sentence; 2027 median dot 4.625 (HENRY, ORACLE, PROME reads) | pending 12/10 08:30 ET | Kalshi 69 (above 65 since 14:02 ET); Polymarket 64.5; ORACLE's 10:15 ET daily read 54.5 / 58 | HENRY's kill: NOT fired (CPI leg pending; HENRY grades the dot leg MET, the card's wording leg is not met by its letter). Odds line: MET on Kalshi on the fail-safe reading; not on Polymarket nor on the 10:15 ET read | VOID as built on the fail-safe reading; no order exists; the card is in REWORK (§8c) |
 
 ## 10. Decision
 - [ ] APPROVE: buy NO on the January 26–27 +25 bp leg on [venue], about 1,000 contracts at 48¢ or less, total cost and fees ≤ $500, entry from 12/10 08:30 ET to 1/26/2027 16:00 ET only with HENRY's kill not fired. Held to resolution. Fresh capital against X1, by Will's choice on this card only.
