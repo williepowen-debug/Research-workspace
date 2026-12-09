@@ -1,0 +1,35 @@
+RESEARCH-INTAKE scan — 2026-12-09 00:35Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-08T15:38:45Z (1 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 139 (trailing median 72 over 10 batches)
+  OK   data/2026-12-08/news.json: 3 of 170 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+
+[news batches scanned — 1: 2026-12-08..2026-12-08]  (catch-up from last_marked_batch data/2026-12-08/news.json)
+
+[NEW breaches to ROUTE — 0]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  (none — gate quiet)
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 0 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  (none open)
+
+[suppressed — still-true, already seen — 8]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=355.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=355bps [red] >280 X1-trigger reading (strictly abo)
+  news:NEW_ALERT:data/2026-12-08/news.json  (3 NEW_ALERT item(s) — read data/2026-12-08/news.json)
+  news:NEW_WATCH:data/2026-12-08/news.json  (8 NEW_WATCH item(s) — read data/2026-12-08/news.json)
+  news:DEVELOPMENT:9f152d3d330e  (Royal Caribbean Guests Rejoice Over Return To Suspended Destination Af)
+  news:WATCH_HIT:5ad56fd09932  (Nvidia's longtime CFO and now former interim CEO Colette Kress was lef)
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-08/news.json  deb27899c906
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-08/news.json --receipt cba6791ac2e1

@@ -13,7 +13,7 @@ confidence: 0.65
 confidence_language: "two NYT emails read; the MSS finding rests on unnamed US intelligence; article bodies not read"
 resources: 1
 safety_net: "clear"
-cluster: "AI_CAPEX"
+cluster: "AI_INFRA_CAPEX"
 domain: "AI_CAPEX"
 entities: ["Nvidia", "NVDA", "Jensen Huang", "Tim Teter", "Megaspeed", "Alice Huang", "Ministry of State Security", "Mellanox", "SIG-W-20261208-004", "SIG-W-20261207-017"]
 word_count: 317
