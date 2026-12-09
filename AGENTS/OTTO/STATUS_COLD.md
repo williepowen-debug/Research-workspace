@@ -1124,3 +1124,7 @@ CRITICAL TIMELINE rows rotated at s057 (verbatim):
 ## 35. December 7 s058 rotation (verbatim; hot STATUS wins)
 
 > **s057 (12/05, PROME catch-up wake):** Will ruled WQ-808 **A** (verified, WILL_QUEUE row 808). Read 3's three blocking findings repaired at **4c90cf2acb** (start date a ruled constant, 2026-02-25 → test 2027-08-25; a case counted in error is removed); held byte-stable for PROME's one read; **nothing encoded.** FB McHenry still no winner (Dkt 4200, ML-433); Chu dates hold (ML-434). Inbox 3 drained. No score moved; composite 32. Older pointers cold §34.
+
+## 36. December 9 s059 rotation (verbatim; hot STATUS wins)
+
+> **s058 (12/07, PROME due-row wake D:L1365):** WINTERKORN ran (T-3, no Verita, no EDGAR; run log `research/2026-12-07_winterkorn/`): **the James status conference moved 12/11 → Tue 12/08 10:30 ET** (ECF 180, read by OTTO); Chu FPTC 12/09 holds; ECF 208 names no NPA witness; McHenry still no winner through Dkt 4201. **THESIS v1.7: the break rule is encoded** (WQ-808 A, read 4 CLEAN; F1 test date 2027-08-25). Inbox 2 drained. No score moved; composite 32. s057 pointer cold §35.

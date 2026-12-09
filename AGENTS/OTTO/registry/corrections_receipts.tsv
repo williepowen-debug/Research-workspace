@@ -13,3 +13,4 @@ receipt_date	correction_id	action	note
 2026-11-27T23:05Z	COR-20261127-01	NO-OP	scope=SoftBank OpenAI junk-bond item is SAM and LIQUID lane, never cited in any OTTO file, nothing to correct; 
 2026-12-02T05:37Z	COR-20261202-01	APPLIED	artifact=AGENTS/OTTO/workbook/ML.tsv#ML-OTTO-415; validation_ref=NONE; 
 2026-12-04T15:37Z	COR-20261202-02	APPLIED	artifact=AGENTS/OTTO/workbook/ML.tsv#ML-OTTO-429; validation_ref=PROME/reports/2026-12-02_dewey-loan-level-independent-read.md#Bridgecrest; 
+2026-12-09T20:56Z	COR-20261208-21	NO-OP	scope=OTTO never wrote the MLNK ticker or an 8-K ask and no OTTO file cites card 021's listing claim (grep 2026-12-09 s059); 
