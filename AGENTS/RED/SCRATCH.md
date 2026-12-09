@@ -64,3 +64,11 @@ Waiting on others (not RED's to do): Will to rule WILL_QUEUE row 871 (does a cam
 - **Done:** Oracle tree re-dated and O7 held (title, date note, O7 cell, STRONG rule, odds note); CATALYSTS 12/15 row notes and CALENDAR 12/15 row updated; CHG-RED-057 Resolution prefixed with the hold. No weight, grade, trigger or prediction moved: HOLD 72, net-bear 68.
 - **Next:** unchanged. Thu 12/10 wake (Nvidia 10-Q, CPI, FOMC grade, re-derivation). 12/15 wake reads the 12/14 Oracle print on the tree, O7 held unless row 871 is ruled.
 
+## S79-f addendum 2026-12-08 19:2x ET (Will: "close out"; addendum closeout)
+
+- **Inbox 2 → 0:** DEWEY ack (RED-25 spec accepted unchanged; not run today, no saved 10/01 script; target on or before 12/22; unrun at 12/31 = NO-VERDICT) and VULCAN's Oracle obligations map (`AGENTS/VULCAN/reports/2026-12-08_oracle-obligations-map.md`, KB-VULCAN-556 to -559).
+- **Own error fixed:** Oracle tree O3 baseline said vendor and customer financing were not disclosed; they are (non-GAAP capex table, 9/10 8-K). O3 now reads the Q2 change in those two lines. O1 baseline made qualitative. Both per VULCAN at EDGAR, NOT re-read by RED: re-read the 9/10 8-K ex. 99.1 at the 12/15 wake before grading.
+- **Held for 12/15, not yet in the tree:** VULCAN's O4 point (the 11/4 $10B notes plus $10B stock spent Oracle's whole $20B FY27-FY30 market-raise pledge in a week; any new raise before FY31, refinancing excluded, breaks the pledge) and the guarantee line ($2.2B → $3.3B → absent from 8/31; outcome not established).
+- **Seen, not RED's:** PROME asked TERRY about a bearish Oracle trade; TERRY answered NO CARD before the 12/14 print.
+- **Next:** unchanged. Thu 12/10 wake, then the 12/15 Oracle read (O7 held, row 871).
+
