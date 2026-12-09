@@ -1,0 +1,20 @@
+QQQ correction episodes (ATH close -> lowest close before next ATH, >=10%), peak on/after 2017-12-29; current episode placed separately
+peak       low          depth   SI peak->low (M)     SI % of fund   net flow peak..low month  capitulation sign?
+2018-01-26 2018-02-08  -10.2%    64.3 ->  65.9 (+3%)          UNKNOWN                    UNKNOWN  UNKNOWN  [SI rose >1pt: None; redemptions: None]
+2018-03-12 2018-04-02  -10.7%    66.4 ->  61.0 (-8%)          UNKNOWN                    UNKNOWN  UNKNOWN  [SI rose >1pt: None; redemptions: None]
+2018-08-29 2018-12-24  -23.2%    60.7 ->  75.0 (+24%)          UNKNOWN                    UNKNOWN  UNKNOWN  [SI rose >1pt: None; redemptions: None]
+2019-05-03 2019-06-03  -11.0%    47.0 ->  57.2 (+22%)          UNKNOWN                    UNKNOWN  UNKNOWN  [SI rose >1pt: None; redemptions: None]
+2020-02-19 2020-03-16  -28.6%    52.8 ->  68.5 (+30%)   12.9% -> 16.7%             $+6.1B (+7.0%)  YES  [SI rose >1pt: True; redemptions: False]
+2020-09-02 2020-09-23  -12.7%    60.9 ->  68.3 (+12%)   13.2% -> 14.7%             $+3.1B (+2.7%)  YES  [SI rose >1pt: True; redemptions: False]
+2021-02-12 2021-03-08  -10.9%    68.4 ->  85.0 (+24%)   14.1% -> 17.6%             $+3.2B (+2.1%)  YES  [SI rose >1pt: True; redemptions: False]
+2021-11-19 2022-12-28  -35.6%    72.9 ->  65.2 (-11%)   14.3% -> 11.8%             $+8.8B (+4.8%)  NO  [SI rose >1pt: False; redemptions: False]
+2024-07-10 2024-08-07  -13.6%    44.9 ->  51.3 (+14%)     7.5% -> 8.5%             $+2.0B (+0.7%)  YES  [SI rose >1pt: True; redemptions: False]
+2025-02-19 2025-04-08  -22.9%    48.0 ->  46.8 (-3%)     7.7% -> 7.4%             $+0.3B (+0.1%)  NO  [SI rose >1pt: False; redemptions: False]
+2025-10-29 2026-03-30  -12.2%    56.9 ->  58.9 (+4%)     8.9% -> 8.9%             $+1.1B (+0.3%)  NO  [SI rose >1pt: False; redemptions: False]
+2026-06-02 2026-07-29  -11.3%    66.4 ->  67.0 (+1%)   10.3% -> 10.1% $+92.7B (+24.9%) ⚠️ incl. UNVERIFIED July 2026 creations (A4)  NO  [SI rose >1pt: False; redemptions: False]
+cases: 12; signs: NO 4, UNKNOWN 4, YES 4
+
+CURRENT: peak 2026-10-06 759.66; low close so far 2026-11-20 608.45 (-19.9%)
+  at the 11/20 low: short interest 2026-09-30 70.5M (10.4% of 9/30 shares) -> 2026-11-13 75.9M (11.3% of 9/30 shares; 11.0% of 12/07 issuer shares)
+  at 12/08: short interest 2026-09-30 70.5M (10.4% of 9/30 shares) -> 2026-11-13 75.9M (11.3% of 9/30 shares; 11.0% of 12/07 issuer shares)
+  shares: 9/30 quarter-end 674.6M -> 12/07 issuer 691.9M (+2.56%, net CREATIONS); at 11/20: UNKNOWN (no daily share count)
