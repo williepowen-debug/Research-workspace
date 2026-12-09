@@ -1523,3 +1523,72 @@ Still live from it: **FRED 12/04 HY 355 (+7, every tier wider), VIX 12/04 settle
 
 **Still live from 12/07:** DISCRETIONARY odds to the 12/02 grading order 80 / 5 / 10 / 5 and the 12/11 forward view (about 25 / 20 / 55): unchanged at this read; today's close (12/08) and the 12/9 close grade them; the 12/9 HY cell, or the latest posted by 12/11, settles the repair leg.
 
+
+
+## ROT-12/09b — verbatim from STATUS.md at the 12/09 closeout (read-cap rotation; the 12/02 grading order was graded RANGE at the 12/09 close, § WED 12/09 CLOSE in STATUS)
+
+## WED 12/09 BOOT — FRED CATCH-UP BEFORE THE FOMC (read 12:37–12:39 ET; FRED fredgraph.csv; vendor tape 12:37 ET)
+
+| Item | Value [source] | So what |
+|---|---|---|
+| S&P 12/08 close | **7,257.08 (+0.48%)** [FRED SP500 12/08] | No close under 7,000 from 12/02 through 12/08 (low close 7,222.54 on 12/07): the 12/02 grading order stays out of the break buckets; 12/9 close settles range vs repair (repair needs over 7,450, RSP over 218.59, HY cell at or under 350) |
+| VIX settles | **12/07 23.26 = the provisional figure** (YELLOW confirmed, 0.26 over 23); **12/08 21.83** (under 23) [FRED VIXCLS] | Vol-control leg back under on 12/08 |
+| HY OAS | **12/07 363 (+8), 12/08 360**; BB 217 / 214, B 399 / 397, CCC 1,364 / 1,359, CCC−BB 1,147 / 1,145 [FRED, first published] | Broadening marker (HY over 376 on an RSP-down day): **NOT FIRED 12/07 (RSP fell, HY 363) and NOT FIRED 12/08 (HY 360)**. YELLOW, 17 under the 2026 high 377 [11/25] |
+| Tape 12:37 ET (vendor, intraday, not closes) | S&P 7,239.62 (−0.24%), VIX 21.54, VIX9D 23.61 over VIX3M 22.57 (front end bid into the decision), 10Y 4.97, KRE 65.28, USD/JPY 161.18, RSP 217.84, SMH +1.54% | Context only |
+| Gamma, boot fast-pull (vendor chain, 14-day, NOT PUBLISHED, non-primary) | flip about 7,355, spot about 110 under, net about −29B per 1%; put wall 7,000, call wall 7,400 (`--both` not run) | Negative gamma, same as 12/08 (flip about 7,339) |
+| FOMC 14:00 ET (HEN-63) | ORACLE 10:15 ET: Polymarket +25 **98.05**, Kalshi H25 **98**; January hike 54.5 / 56 mid (ORACLE owns the figures, `PROME/inbox/processed/2026-12-09_from-ORACLE_1015-read-12-09.md`) | My stated mind-changer (10:15 read well off 97) **did not fire**; DISCRETIONARY about 90 and branch table 45 / 33 / 12 / 8 / 2 unchanged. HEN-63 **DUE today, not gradable before 14:00 ET**: graded at the statement |
+| Harp email (WALTER 20261209-002; CNBC, two unnamed sources, pages unread) | A White House aide reportedly emailed governors demanding cuts during blackout | Fed-independence data point; read at the statement (a dissent for a hold, or "independence" language in the press conference, would show it); no branch odds moved |
+| ⛔ **Own correction (PROME packet 12/09 item 3)** | My 12/08 memo § 5 said HEN-66 is proved wrong early by "a 2027 dot above **4.375**"; the branch table (A) and the TERRY packet say **above 4.125**. **The one figure is: 2027 median dot above 4.125** (after a hike to 4.00–4.25, 4.125 = no further hike; above it = 4.375 or higher = at least one more). § 5's 4.375 was a slip that made my own kill test harder to trigger. TERRY's card uses 4.125: unchanged | Correction to be carried in the post-statement packets to PROME and TERRY |
+| HEN-66 repo leg (PROME item 4, NEXUS J2) | I cited the 11/30 standing-repo draw $41.67B as stress; LIQUID owns the figure and grades it a calendar jam (about 80%), facility $106M on 12/08 | **Leg withdrawn** from my HEN-66 reasons; the 0.40 is re-marked after the statement, not on this |
+| Intake | WALTER lane 6 → 0 (018, 025, 027, 029, 20261209-002, -006); general inbox 1 → 0 (ORACLE CPI basis: Kalshi settles on the NSA one-decimal 12-month change; above 3.7 means 3.8 or more; crowd 15 on 3.8+, my flat-SA arithmetic lands near 3.8); corrections check rc 0 | |
+
+## TUE 12/08 AFTERNOON FORWARD LOOK AND TUE 12/08 PRE-OPEN — rotated verbatim to `STATUS_COLD.md` § ROT-12/09a (read-cap rotation, 12/09 boot)
+
+Still live from them: **12/09 branch table (DISCRETIONARY, unscored): hawkish hike 45 / hike with pause signal 33 / reserves-led hike 12 / hold 8 / 50bp 2** (memo `PROME/inbox/2026-12-08_from-HENRY_forward-look-12-08.md` § 3); **HEN-63 scored 0.70, re-marked 0.55 on 12/04, DISCRETIONARY about 90**; **HEN-66 January hike 0.40** (resolves 2027-01-27); CPI 12/10 above / at / below the priced centre 30 / 45 / 25; Nvidia 10-Q by 17:30 ET 12/9 on time about 55% (VULCAN grades); funding ends 12/11 (P.L. 119-103 Sec. 106(3)), lapse-exposed PPI 12/15, GDP and PCE 12/23 (KB ML-HEN-302); 12/07 odds 80 / 5 / 10 / 5 and the 12/11 view 25 / 20 / 55.
+
+## MON 12/07 CLOSE AND MIDDAY — rotated verbatim to `STATUS_COLD.md` § ROT-12/08a (read-cap rotation, 12/08)
+
+Still live from them: **DISCRETIONARY odds to the 12/02 grading order 80 / 5 / 10 / 5 (range / credit-led break / break without credit leading / repair); forward view to Fri 12/11: a close under 7,000 about 25%, a 12/11 close over the 200-day about 20%, range about 55% (both unscored).** Mind-changers: a FRED HY cell over 376 on an RSP-down day; a VIX settle over 28; an S&P close over 7,367 with SMH up; a close under 7,200 with RSP down. FRED HY 12/04 355 (+7, every tier wider); 12/07 close tests NOT MET (FRED SP500 12/07 7,222.54).
+
+## FRI 12/04 CLOSE — PAYROLLS COLD, YIELDS DOWN, AI LED THE INDEX DOWN WHILE THE AVERAGE STOCK HELD; CELL C; NO BREAK (read 19:15–19:18 ET, henry-579b)
+
+**12/04 close detail, the Nvidia NT 10-Q read and the THU 12/03 blocks:** their pointer lines rotated verbatim to `STATUS_COLD.md` § ROT-12/07g, which names where each body lives (§ ROT-12/07b, § ROT-12/04, § ROT-12/03b). 12/04 cell C ⇒ graded view 50 / 5 / 10 / 35; the 10-Q is due Wed 12/9.
+
+**DISCRETIONARY re-mark 70 / 5 / 10 / 15 (12/04) and its mind-changers:** superseded by the 12/07 close re-mark (80 / 5 / 10 / 5); rotated verbatim to `STATUS_COLD.md` § ROT-12/07c.
+
+## WED 12/02 MIDDAY — VIEW RE-CUT WITH A RATES-LED BUCKET: 55 / 5 / 10 / 30, ⛔ odds moved to 50 / 5 / 10 / 35 at the 12/02 close, § WED 12/02 CLOSE; grading order below stays live (FRED read 11:56 ET; written 11:58 ET, Will's question)
+
+**Grading order (written 12:07 ET 12/02; mutually exclusive and exhaustive; S&P = FRED SP500 first published, vendor close if FRED has not posted by 12/11; HY = FRED BAMLH0A0HYM2 first published for the same session):**
+1. **Any close under 7,000.00 from 12/2 to 12/9 ⇒ a BREAK, and the break WINS:** a later recovery, even a 12/9 close over 7,450, does not move it out (recorded as 'break, recovered'). Classified once, at the FIRST such close, by that session's HY cell: **over 376 ⇒ credit-led (5)**; **at or under 376 ⇒ break without credit leading (10)**, labelled rates-led if that session's 10Y par close is over 5.06, equity-led otherwise. HY cell unpublished by 12/11 ⇒ break, cause UNKNOWN.
+2. **No break, and the 12/9 close over 7,450.00, RSP 12/9 close over 218.59 and the 12/9 HY cell at or under 350 ⇒ REPAIR (30).** If the 12/9 HY cell is unpublished by 12/11, use the latest published cell and say so.
+3. **Anything else ⇒ RANGE (55)**, including a close of exactly 7,000.00 or 7,450.00.
+Why the break wins: the buckets ask whether the 7,000 floor failed and what drove it; a drop through it that bounces still happened, and it is the event a position would have paid on. ⚠️ 7,000 and 7,450 are the 11/25 range edges, not tested levels. Odds unchanged by the ordering (the break buckets were already path tests); unscored.
+
+**Earlier blocks (WED 12/02 MORNING, TUE 12/01 CLOSE, MON 11/30 CLOSE) and older VOL, credit, release and cross-desk rows:** pointers and rows in `STATUS_COLD.md` § ROT-12/04b.
+
+
+### Superseded VOL REGIME and CREDIT blocks (through 12/07 and 12/04)
+
+## VOL REGIME / TAPE INPUTS — THROUGH THE 12/04 CLOSE (VIX = FRED VIXCLS where posted, else Cboe VIX_History.csv, else vendor; the delayed-quote JSON is disabled in HENRY's scripts since 11/30; VIX9D and VIX3M vendor closes; VIOLET grades the broadcast)
+
+| Session | SPX close | VIX settle | VIX9D | VIX3M | Term structure |
+|---|---:|---:|---:|---:|---|
+| 11/20 – 12/01 | rotated verbatim to `STATUS_COLD.md` § ROT-12/03 and § ROT-12/04b (11/20 close 6,910.39, VIX 35.89; 12/01 VIX 19.26) | | | | |
+| 12/02 – 12/03 | rotated verbatim to `STATUS_COLD.md` § ROT-12/07e (12/02 7,401.26, VIX 18.38; 12/03 7,405.98, VIX 18.46, both FRED/Cboe settled) | | | | |
+| **12/04 close (vendor bars, read 19:15 ET; VIX settle from FRED VIXCLS read 12/07; FRED SP500 not posted at 13:35 ET 12/07)** | **7,297.07 (−1.47%)**, high 7,372.14, low 7,269.20 | **21.67 SETTLE (+17.4%; FRED VIXCLS = vendor bar)**, high 22.42 | 22.55 | 22.54 | contango (1.04, VIX3M/VIX) but **VIX9D over VIX: the front end bid** |
+| **12/07 close (vendor bars, read 17:27 ET; FRED SP500 and VIXCLS 12/07 not yet posted)** | **7,222.54 (−1.02%)**, high 7,265.63, low 7,200.67 | **23.26 PROVISIONAL (+7.3%; vendor 16:15 bar = daily bar; PROME 16:17 ET read 23.46)**, high 24.71 | 25.38 | 23.80 | VIX3M/VIX 1.02, **VIX9D over VIX (1.09): front end bid** |
+
+**Cascade conditions:** vol-control (VIX over 23–24) met on every settle 11/17–11/25 (28.29), not since 11/25 on a settle, **back over 23 on the 12/07 provisional settle 23.26** (21.67 on 12/04 was under); short-term CTA (SPX under its 50-day, 7,550.57 on 12/07) met; S&P under its 200-day on every close 11/17–11/30, over on 12/01–12/03, **back under on 12/04 (7,297.07 vs 7,367.26) and 12/07 (7,222.54 vs 7,368.83)**; medium and long triggers have no sourced level and the dollar sizes are unsourced; GEX at the crossing (§ GAMMA MAP, unpublished). VVIX 101.44 (vendor 12/04); SKEW 155.07 [Cboe 12/03], 152.23 vendor 12/04.
+
+## CREDIT EARLY-WARNING MONITOR — FRED THROUGH 12/04 (read 13:35 ET 12/07; 11/20, 11/23 and 11/24 columns dropped, in git history)
+
+| Series | 11/25 | 11/27 | 11/30 | 12/01 | 12/02 | 12/03 | 12/04 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| HY OAS | 377bp | 368bp | 360bp | 351bp | 348bp | 348bp | **355bp** |
+| BB OAS | 228bp | 219bp | 213bp | 206bp | 204bp | 204bp | **210bp** |
+| B OAS | 413bp | 404bp | 395bp | 386bp | 381bp | 381bp | **388bp** |
+| CCC OAS | 1,417bp | 1,409bp | 1,371bp | 1,353bp | 1,346bp | 1,350bp | **1,358bp** |
+| CCC−BB | 1,189bp | 1,190bp | 1,158bp | 1,147bp | 1,142bp | 1,146bp | **1,148bp** |
+
+**12/04 cell:** HY 355 (+7), every tier wider on the AI selloff day while the junk funds were flat; back over REG-T-04's 350 line (REGINALD grades). 12/07 cell not posted at 09:25 ET 12/08 (HYG −0.25%, JNK −0.25% vendor 12/07). Full note rotated verbatim to `STATUS_COLD.md` § ROT-12/07f. H4: a quiet credit tape is no all-clear.
+
