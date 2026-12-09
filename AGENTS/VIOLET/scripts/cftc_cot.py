@@ -34,6 +34,10 @@ import requests
 SCRIPT_DIR = Path(__file__).resolve().parent
 VIOLET_DIR = SCRIPT_DIR.parent
 COT_TSV = VIOLET_DIR / "workbook" / "COT_VIX.tsv"
+# Blocked sites (root CLAUDE.md, WQ-847 B): www.cftc.gov is on the fleet stop list
+# (PROME/registry/SITE_STOPS.md, "CFTC flat file": Cloudflare bot challenge to SAM 11/30).
+# While this file exists, no mode of this script contacts cftc.gov. Never delete it to retry.
+STOP_FILE = VIOLET_DIR / "workbook" / "CFTC_SOURCE_STOP.txt"
 
 WEEKLY_URL = "https://www.cftc.gov/dea/newcot/FinFutWk.txt"
 ANNUAL_URL = "https://www.cftc.gov/files/dea/history/fut_fin_txt_{year}.zip"
@@ -301,6 +305,13 @@ def main(argv=None):
         rows = normalize_loaded(existing)
         print_summary(rows)
         return 0
+
+    if STOP_FILE.exists():
+        print("COT VIX: cftc.gov STOPPED for good (" + STOP_FILE.read_text().splitlines()[0][:120] + "); no fetch.")
+        existing = load_existing()
+        if existing:
+            print_summary(normalize_loaded(existing))
+        return 2
 
     if args.backfill:
         print(f"Backfilling CFTC TFF VIX history {2023}→{date.today().year}...")

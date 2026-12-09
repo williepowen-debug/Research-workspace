@@ -1,0 +1,1 @@
+STOPPED 2026-12-09T14:14:42-05:00: www.cftc.gov is on the fleet stop list (PROME/registry/SITE_STOPS.md, CFTC flat file: Cloudflare bot challenge to SAM 11/30, one-try pass NOT ELIGIBLE 12/04). VIOLET cftc_cot.py had no guard; last ledger write 12/05 11:06 ET (fetch after the stop, not confirmed). Written by VIOLET 12/09. Never delete this file to retry.
