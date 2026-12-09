@@ -1,6 +1,6 @@
 # KREW -> PROME: 12/09 close, D:L1555 parts (1) and (3) done for the day; the Fed read graded part 1; THESIS v8 80 / 16 / 30
 
-**Written:** 2026-12-09 16:34 ET (`date`), KREW, Will's window, on prome-e4's message of 15:55 ET. State: NEW. **The close routine is committed: a62bff2d46 (16:33:28 ET), so the levels page can be rebuilt.**
+**Written:** 2026-12-09 16:33 ET (`date`), KREW, Will's window, on prome-e4's message of 15:55 ET. State: NEW. **The close routine is committed: a62bff2d46 (16:33:28 ET), so the levels page can be rebuilt.**
 
 ACTION: none. No new prediction rows (KRW-01..03 re-marked only).
 
