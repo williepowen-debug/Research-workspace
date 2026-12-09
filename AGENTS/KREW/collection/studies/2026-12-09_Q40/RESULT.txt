@@ -1,0 +1,14 @@
+Q40 run. Rolling 60-session base; usable 2026-01-30 to 2026-12-08; comparison sets: KRE return within ±0.75 pts, episodes left out
+December episode:
+  creation order day     2026-12-07 KRE -1.57% | L_h 1.025 (pct  51; 75th 1.112, 90th 1.241) | L_c 0.967 | R 1.060 (pct  59; 90th 1.265) | set n 39
+  session after          2026-12-08 KRE -0.14% | L_h 1.094 (pct  78; 75th 1.080, 90th 1.235) | L_c 1.370 | R 0.799 (pct   7; 90th 1.380) | set n 97
+November episode:
+  creation order day 1   2026-11-20 KRE -1.36% | L_h 1.253 (pct  92; 75th 1.102, 90th 1.176) | L_c 1.471 | R 0.852 (pct  15; 90th 1.252) | set n 52
+  creation order day 2   2026-11-23 KRE +1.79% | L_h 0.906 (pct  10; 75th 1.222, 90th 1.388) | L_c 0.964 | R 0.940 (pct  12; 90th 1.342) | set n 40
+  session after          2026-11-24 KRE +0.32% | L_h 0.795 (pct  10; 75th 1.084, 90th 1.250) | L_c 0.949 | R 0.837 (pct  11; 90th 1.381) | set n 90
+Calibration (redemption order days):
+  redemption 12/03       2026-12-03 KRE -2.09% | L_h 1.482 (pct  95; 75th 1.234, 90th 1.263) | L_c 0.952 | R 1.556 (pct 100; 90th 1.271) | set n 20
+  redemption 11/19       2026-11-19 KRE -1.79% | L_h 1.130 (pct  74; 75th 1.134, 90th 1.241) | L_c 0.892 | R 1.267 (pct  89; 90th 1.266) | set n 38
+  redemption 11/17       2026-11-17 KRE -1.86% | L_h 1.027 (pct  43; 75th 1.153, 90th 1.249) | L_c 0.932 | R 1.101 (pct  54; 90th 1.267) | set n 35
+LABEL December (12/07, 12/08): INCONCLUSIVE
+LABEL November (11/20, 11/23, 11/24): INCONCLUSIVE

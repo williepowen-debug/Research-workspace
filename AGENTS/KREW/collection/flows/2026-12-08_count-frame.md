@@ -60,3 +60,5 @@ The 12:26 ET 12/08 print is **NOT ON THE TAPE** (OBS-KRW-114: Nasdaq 36.34M and 
 ## The count, read 2026-12-09 01:18 ET (State Street file sha256 045b3f3f…, saved in `../2026-12-09_count-1208/source/`)
 
 **12/08: 53,552,585 shares (+7,900,000, +17.3%; NAV 65.575959). Class: REFILL, leg FAILS** (≥ 52.15M). Ordered 12/07 (Q34), on a −1.57% day; about $519M; 99.8th percentile of one-day changes since 2012. The 11/20 form again: two-way swings around a low, not an exit. Readings A and B (§ addendum) apply to falls and are not needed. KBE, the other State Street bank fund, did not refill (20.40M → 20.10M). OBS-KRW-119; THESIS v7.
+
+**How the frame carries REFILL after Q40 (2026-12-09 01:2x ET):** REFILL names what the share count did, the wrapper coming back; it does not by itself show money returning to bank stocks. Q40 found no buying footprint specific to KRE's banks on the refill days (weak evidence: the test also misses two of three redemption days). Read REFILL as "not an exit from the fund", never as "buyers back in banks".
