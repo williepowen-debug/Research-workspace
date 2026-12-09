@@ -171,32 +171,67 @@ BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 
 
+SITE_STOPS = __import__("pathlib").Path(__file__).resolve().parents[3] / "PROME" / "registry" / "SITE_STOPS.md"
+BLOCK_MARKERS = ("captcha", "access denied", "are you a robot", "challenge-platform",
+                 "cf-chl", "request blocked", "bot activity")
+
+
+def _host_stopped(host):
+    """True if the fleet stop list names this host under NEVER or STOPPED (read-only)."""
+    try:
+        txt = SITE_STOPS.read_text(encoding="utf-8")
+    except OSError:
+        return False
+    live = []
+    for sec in txt.split("\n## ")[1:]:
+        if sec.startswith(("NEVER", "STOPPED")):
+            live.append(sec.lower())
+    return any(host in sec for sec in live)
+
+
 def issuer_distributions(ticker):
     """{date: amount} from the issuer page's Ex-Date and Total Distribution arrays.
-    Returns ({}, reason) when unavailable; never raises."""
+    Returns ({}, reason) when unavailable; never raises (independent read 12/09: the parse
+    loop sat outside the try). A block or challenge page is reported as a possible STOP."""
     import html as _html
+    import math as _math
     import re as _re
     from datetime import date as _date
     url = ISHARES_PAGES.get(ticker)
     if not url:
         return {}, "no issuer reader for this fund"
+    if _host_stopped("ishares.com"):
+        return {}, "ishares.com is on PROME/registry/SITE_STOPS.md; not contacted"
     try:
-        r = subprocess.run(["curl", "-s", "-L", "--max-time", "20", "-A", BROWSER_UA, url],
+        r = subprocess.run(["curl", "-s", "-L", "--max-time", "20", "-A", BROWSER_UA,
+                            "-w", "\n__HTTP__%{http_code}", url],
                            capture_output=True, timeout=30)
-        t = _html.unescape(r.stdout.decode("utf-8", "replace"))
-    except Exception as e:  # noqa: BLE001
-        return {}, f"issuer fetch failed: {e}"
-    def arr(label):
-        m = _re.search(r'"(?:label|name|title)"\s*:\s*"' + label + r'"[^{}]*?"value"\s*:\s*(\[[^\]]*\])', t)
-        return json.loads(m.group(1)) if m else None
-    ex, amt = arr("Ex-Date"), arr("Total Distribution")
-    if not ex or not amt or len(ex) != len(amt):
-        return {}, "issuer page carried no readable distribution arrays"
-    out = {}
-    for d, a in zip(ex, amt):
-        d = str(d)
-        out[_date(int(d[:4]), int(d[4:6]), int(d[6:8]))] = float(a)
-    return out, None
+        raw = r.stdout.decode("utf-8", "replace")
+        body, sep, code = raw.rpartition("\n__HTTP__")
+        if not sep:  # no status trailer: status unknown, page judged on its content alone
+            body, code = raw, "unknown"
+        if (code not in ("200", "unknown")
+                or (len(body) < 200000 and any(m in body[:20000].lower() for m in BLOCK_MARKERS))):
+            return {}, (f"issuer page refused or challenged (HTTP {code}): POSSIBLE STOP, "
+                        "name it in GAPS for SITE_STOPS")
+        t = _html.unescape(body)
+
+        def arr(label):
+            m = _re.search(r'"(?:label|name|title)"\s*:\s*"' + label + r'"[^{}]*?"value"\s*:\s*(\[[^\]]*\])', t)
+            return json.loads(m.group(1)) if m else None
+        ex, amt = arr("Ex-Date"), arr("Total Distribution")
+        if not ex or not amt or len(ex) != len(amt):
+            return {}, "issuer page carried no readable distribution arrays"
+        out = {}
+        for d, a in zip(ex, amt):
+            d = str(d)
+            v = float(a)
+            if not _math.isfinite(v) or v <= 0:
+                return {}, f"issuer amount not a positive number ({a!r}); issuer table ignored"
+            out[_date(int(d[:4]), int(d[4:6]), int(d[6:8]))] = v
+        return out, None
+    except Exception as e:  # noqa: BLE001 — any parse failure falls back; the month check fails closed
+        return {}, f"issuer page unreadable ({type(e).__name__}: {e})"
 
 
 def total_return_stats(dates, closes, divs):
@@ -241,7 +276,15 @@ def build_flows():
         closes = [float(c) for c in hist["Close"]]
         divs = {d: float(v) for d, v in zip(dates, hist["Dividends"]) if v and v == v}
         issuer, why = issuer_distributions(ticker)
-        divs.update({d: v for d, v in issuer.items() if d in set(dates)})  # issuer wins
+        # sanity: a monthly distribution above 5% of the price is not one (wrong table read)
+        if issuer and any(v > 0.05 * closes[-1] for v in issuer.values()):
+            issuer, why = {}, "issuer amounts implausible (over 5% of price); issuer table ignored"
+        if issuer:
+            # issuer wins by MONTH, not by date: one payment dated differently by vendor and
+            # issuer must not count twice (independent read 12/09, imprecise 2)
+            months = {(d.year, d.month) for d in issuer}
+            divs = {d: v for d, v in divs.items() if (d.year, d.month) not in months}
+            divs.update({d: v for d, v in issuer.items() if d in set(dates)})
         tr, unknown = total_return_stats(dates, closes, divs)
         d1, r1 = window_pct(dates, tr, unknown, 1)
         d5, r5 = window_pct(dates, tr, unknown, 5)
@@ -251,7 +294,8 @@ def build_flows():
         notes = [r for r in (r1, r5) if r and r != "short history"]
         return {"price": round(closes[-1], 2), "d1_pct": d1, "d5_pct": d5,
                 "vol_x_20d": vol_x, "basis": "total return (issuer distributions first)",
-                "dist_source": "issuer" if issuer else f"vendor only ({why})",
+                "dist_source": (f"issuer, latest ex-date {max(issuer).isoformat()}" if issuer
+                                else f"vendor only ({why})"),
                 "window_notes": sorted(set(notes)), "_tr": tr, "_dates": dates,
                 "_unknown": unknown}
 
@@ -304,6 +348,8 @@ def run(days=140):  # ≈95 trading obs — enough for the 63-obs (~3mo) bifurca
             failures.append(f"{t}: {s['error']}")
         elif p is None or p != p:  # NaN check
             failures.append(f"{t}: price missing/NaN")
+        if "POSSIBLE STOP" in str(s.get("dist_source", "")):
+            failures.append(f"{t}: {s['dist_source']}")
         for n in s.get("window_notes", []):
             failures.append(f"{t}: {n}")
     if flows.get("hyg_lqd_note"):
