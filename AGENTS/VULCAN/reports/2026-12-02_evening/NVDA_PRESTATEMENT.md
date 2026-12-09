@@ -81,3 +81,21 @@ The text above stands as committed; this narrows how the close is graded, and th
 - **Item 3 (payer capex silent)** cannot fail on a non-earnings day, so it is reported but carries no weight in a one-day grade.
 - **Item 4 and the "what would change this reading" HYG line:** on a rates-rally day a raw HYG price hides spread widening. The test is now **duration-adjusted HYG = HYG return minus (SHY + 0.21 × (IEF − SHY))** (HYG duration about 3, an ASSUMPTION). The line is crossed at **−0.5% or below** (about 17bp of HY widening), **or at LIQUID's HY OAS +15bp or more on the day**. The raw "HYG at or below −0.5%" line is withdrawn for rally days. RSP losing to SPY stays as written.
 - **Label:** today's fall sorts by OpenAI exposure in both the payer tier and the chip tier (KB-529). A break of that shape is tenant-weighted, not purely supplier-led. It sits closer to the S1 capex branch and the S5 financing letters than the reference days did, and the grade will say so.
+
+## Graded 2026-12-09 17:11:50 EST (after the 10-Q; text above unchanged)
+
+**Filing:** 10-Q acc 0001045810-26-000101, accepted 16:41:29 ET 12/09, read whole at sec.gov through scripts/sec_contact.py [KB-561..565].
+
+| Item | Read at the 10-Q | Against the 12/02 expectation (unscored) |
+|---|---|---|
+| A1 | China incl. HK $11,050M of $115,844M = 9.54% (my arithmetic); US $72,899M, Taiwan $30,295M, Other $1,600M; non-US 37% | inside 5-12% (0.70): occurred |
+| A2 | no billing-location table; Other (incl. Singapore) under 1% | absent (0.90): occurred |
+| A3 | three direct customers 14%, 11%, 11%; indirect 'one AI research and deployment company' unquantified | first read, no baseline |
+| A4 | no new China charge (the $0.4B H200 charge is the first-half one); Hopper China revenue $2.4B in the quarter (2.07%) | new charge (0.15): did not occur |
+| A5 | grand jury subpoena (N.D. Cal., Dec 2025) on Megaspeed; SEC, DOJ, Commerce and states investigating incl. Nvidia's controls, board decisions and public disclosures; export fines 'reasonably possible and could be material', not estimable | specific naming (0.30): occurred |
+| A6 | new risk factors: CEO resignation and reinstatement; material weaknesses; neoclouds 'have experienced ... delays or changes in planned capital raising' | recorded |
+| A7 | $11B new investments 10/26-12/07; derivative suits to 12/08; no licence revocation, settlement or customer termination | none expected: none |
+
+**Late-filing addendum:** the outcome was the 12b-25 branch with the 10-Q filed inside the extension (12/09), with new legal, control and contingency language: the governance-led reading stands; Part IV(3)'s fear (the 11/17 numbers moving) did NOT happen: receivables $81,033M and revenue $115,844M match the 8-K, and Nvidia states no misstatement.
+
+**Market test:** the filing came after the 12/09 close (NVDA +2.28%, SMH +3.04%, RSP beat SPY by 0.17 pp, HYG +0.17%: no break signature). The 12/10 session is the first close that contains it; grade it on items 1 to 4 and the duration-adjusted HYG line above.
