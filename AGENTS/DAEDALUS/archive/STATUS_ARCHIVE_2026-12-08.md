@@ -42,3 +42,20 @@ Blocks replaced at the 12/08 boot write-back, moved verbatim. crc32 is of the bl
 - **DELIVERY:** packets consumed by PROME (scorecard, WQ-851 word and install) and WALTER (answer, install; basis re-bound, archive done). Sent, consumption not yet seen: PROME (L1410 residue), QUBE (docstring), MIDAS and BRENT (confirm-read), PROME (session delivery). Push receipt in chat.
 - **OPEN:** WALTER item D and E diffs and the charter draft, to read when sent (not before 12/10); REGINALD's confirmation of the exclusion (PROME, D:L1467); OTTO, AEOLUS, HOMER confirm-reads (no owner closeout yet); HOMER's sweep reply; `registry/basis-hashes.json` line 12 stale for `scripts/read_cap_check.py` until the next re-attestation; EVOLUTION.md at 71 percent of budget; `dark_window_check.py` cadence unconfirmed; the 12/02 OPEN list stands (`archive/STATUS_ARCHIVE_2026-12-02.md`, crc32 bd0e2915).
 ````
+
+## STATUS.md header line, 12/08 boot (crc32 5c8f26b7)
+
+````
+**Last Updated: 2026-12-08 09:17 ET (`date`) — boot session on Will's prompt (09:14 ET), Claude Code, Opus 5.5; root `CLAUDE.md` and this charter taken as read under WQ-822 A (launched from the desk directory, both in context); `AGENTS.md`, `USER.md`, `OPERATIONS.md` read explicitly. Delivery: `PROME/inbox/2026-12-08_from-DAEDALUS_boot-dispositions.md`. Replaced 12/05 lines: `archive/STATUS_ARCHIVE_2026-12-08.md`.**
+````
+
+## BOTTOM LINE 2026-12-08 boot (crc32 006610ac)
+
+````
+## BOTTOM LINE — 2026-12-08 (boot session, active at 09:17 ET)
+
+- **WORK:** boot complete: charter set read, gate run (rc 0; one DUE, my own map row, re-cut and directory regenerated). Four inbox packets dispositioned and filed: PROME (verify row committed, closeout step 9 changed), OTTO (gap 1 verified), HOMER (sweep #4 replies 11 of 11, verified at the file), BOND (composite 17/35, deferred to the 12/16 review as BOND asked). Session ACTIVE, waiting on Will.
+- **CHECKS:** boot gate rc 0 (CLEAN 3, DUE 1, ENUMERATED 2); `sweeps_due.py` none due after the self-row re-cut; docket hop check 11 cited, 0 uncited. Closeout battery NOT run (session not closing).
+- **DELIVERY:** boot commits are local; push at closeout. PROME packet written and committed (carve-out ①); consumption not yet seen.
+- **OPEN:** five confirm-reads now readable (MIDAS, BRENT, HOMER, OTTO, AEOLUS); WALTER items D and E diffs not before 12/10; scorecard 12/11; Production Review 12 on 12/16 (with the BOND re-cut and a reader on the four 12/02 profiles); REGINALD's exclusion confirmation (D:L1467, PROME's); `registry/basis-hashes.json` line 12 stale for `scripts/read_cap_check.py` until re-attestation; EVOLUTION.md at 71 percent of budget; `dark_window_check.py` cadence unconfirmed; the 12/02 OPEN list stands (`archive/STATUS_ARCHIVE_2026-12-02.md`, crc32 bd0e2915). `AGENTS/TERRY/PAPER_BOOK.tsv` dirty and foreign, not touched.
+````

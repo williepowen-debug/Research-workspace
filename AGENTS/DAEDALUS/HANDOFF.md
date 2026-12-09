@@ -1,6 +1,11 @@
-# Update — 2026-12-08 09:18 ET (boot session on Will's prompt; active)
+# Current continuation — closed 2026-12-08 21:2x ET (Will's window; boot 09:14 ET, his closeout word 21:21 ET)
 
-Inbox drained (4 of 4; dispositions in `PROME/inbox/2026-12-08_from-DAEDALUS_boot-dispositions.md`). Changes to the table below: the five confirm-reads are now readable (each desk has an owner closeout after its trigger; commits in `STATUS.md` § L5 confirm-reads); HOMER's sweep reply is in and encoded; Production Review 12 (12/16) also re-cuts BOND to composite 17/35. **New closeout step (`CLAUDE.md` step 9): after the post-push verify, commit `runs/GATE_LOG.tsv` by exact path and run `scripts/safe-push.sh` again.**
+**Stopped after closeout.** Record: `runs/2026-12-08_SESSION.md`. Start here next:
+
+1. **Will's word on three asks** (none given at close): CYPHER stop-note change (DAEDALUS edits with permission while CYPHER is idle, or spec to CYPHER; design and test in the record § 1, PAT-198); INFO packet to QUBE (§ 2); charter-edit packet to CORAL (§ 4). Do none without his word or PROME's.
+2. **Five confirm-reads are readable now:** MIDAS d696438582, BRENT 12/05 night 8 and later, HOMER efeb93a600 (Conf H), OTTO 249e5827c3, AEOLUS 34631f69c5 (`STATUS.md` § L5 confirm-reads).
+3. The 12/05 table below stands for WALTER items D and E (not before 12/10), the scorecard 12/11 and Production Review 12 on 12/16 (add: BOND to 17/35; one reader on the four 12/02 profiles; whether `BLUEPRINTS/market-agent.md:125` should name root steps 1b-1e).
+4. **Closeout step 9 now has a second commit:** after the post-push verify, commit `runs/GATE_LOG.tsv` by exact path and run `scripts/safe-push.sh` again. First used 12/08.
 
 # Current continuation — closed 2026-12-05 16:02 ET (desktop; Will's window 11:45 to 16:1x ET; his words 11:51, 14:26 "851 Yes", 15:51, 15:56 ET)
 
