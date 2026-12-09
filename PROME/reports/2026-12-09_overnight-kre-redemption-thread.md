@@ -7,14 +7,14 @@
 | Desk | Id | Question | State |
 |---|---|---|---|
 | KREW | K1 | Which trading day a share-count change belongs to | DONE 00:49 ET: the prior session |
-| KREW | K2 | Was 12/04 KRE alone (sister and neighbour funds) | ASSIGNED 00:46 ET |
+| KREW | K2 | Was 12/04 KRE alone (sister and neighbour funds) | DONE 00:53 ET: both State Street bank funds; broad financials ordinary; small companies UNAVAILABLE |
 | KREW | K3 | Footprint of selling in the underlying bank stocks | ASSIGNED 00:46 ET |
 | KREW | K4 | Who sold on the break: FINRA daily short-sale share | DONE 00:50 ET: leans shorts, thin |
 | KREW | K5 | Pre-Fed read for KRE, before 14:00 ET 12/09 | ASSIGNED 00:48 ET |
 | KREW | K6 | The 12/08 block (19.95M shares) against the counts | OPEN: first whether the print is real |
 | QUBE | Q-A | QQQ positioning beside KRE's | ASSIGNED 00:46 ET |
 | QUBE | Q-B | A scored call from pattern P12 | DONE 00:49 ET |
-| QUBE | Q-C | Read KREW's K2 result | WAITS for K2 |
+| QUBE | Q-C | Read KREW's K2 result | SENT to QUBE 00:52 ET |
 | QUBE | Q-D | QQQ after KRE's largest redemptions | ASSIGNED 00:48 ET |
 
 ## Results
@@ -52,3 +52,19 @@
 
 - PROME told Will at 00:5x ET that KREW had recorded a single 19.95M-share trade. KREW's own row says it is one vendor's 1-minute bar, that the same vendor's daily bar leaves it out, and that it "could be ... a data error". PROME omitted that caveat.
 - K4 adds: FINRA's off-exchange venues reported 11.35M KRE shares in all on 12/08. A block that size would normally print there. KREW is asked to settle whether the print is real before relating it to any count.
+
+### K2 (KREW Q35, 00:53 ET 12/09): not KRE alone; the other State Street bank fund was redeemed on the same orders
+
+| Fund | Count dated 12/04 (orders of 12/03) | Against its own one-day history since 2012 |
+|---|---|---|
+| KRE | −13.0M shares, −22.22%, about $869M | lowest on record |
+| KBE (broader bank fund) | −950,000 shares, −4.48%, about $58M | below its 1st percentile |
+| XLF (all financials) | −0.74% | 16th percentile, ordinary |
+| IAT (iShares regional banks) | −0.46% from 12/02 to 12/08, two dates only | no history |
+| KBWB, QABA, IWM | UNAVAILABLE | no dated share history in a source KREW uses |
+
+- KREW's reading: a bank-fund exit on the break day, not a swap into a sister fund and not a broad financials cut. By the letter of KREW's pre-set classes "change of wrapper" applies, only because KBE's count dated 12/03 rose 1.92%, which by K1 is orders of 12/02, before the break; KREW reports the letter and the substance separately.
+- **Not answered:** whether small companies were cut too. IWM has no daily share count in KREW's sources, so "broad risk cut" is untested on the small-company side.
+- Scale: KRE's redemption was fifteen times KBE's in dollars. KBE had also lost shares on the two counts before (−1.83%, −2.80%).
+- **PROME checked (2026-12-09 00:52 ET):** KBE's figures re-derived from KREW's saved State Street file by PROME's own script: −950,000, −4.48%, percentile 0.9; match. Side finding: KBE's file fails the assets = NAV × shares check on exactly one row, **2014-10-07**, the same date as KRE's misprint. The error was State Street's across funds that day, which corroborates OBS-KRW-112.
+- Source: `AGENTS/KREW/collection/studies/2026-12-09_Q35/`; KREW 4ea75d1381.
