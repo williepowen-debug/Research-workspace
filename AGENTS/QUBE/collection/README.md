@@ -30,7 +30,7 @@ The collection rules are in `AGENTS/QUBE/CLAUDE.md` § THE WORK. The first one c
 
 ## Additions
 
-New studies, script runs and Will's images go in dated folders here (`YYYY-MM-DD_<slug>/`), each with a manifest line: date, source, sha256.
+New studies, script runs and Will's images go in dated folders here (`YYYY-MM-DD_<slug>/`), each with a manifest line: date, source, sha256. A study that fetches vendor data runs through `scripts/study_capture.py`, which saves the frames it used in the study folder (`inputs/`) so `scripts/study_replay.py` can reproduce it later (from CATO's review, 2026-12-08).
 
 | Date | Folder | Source | sha256 |
 |---|---|---|---|

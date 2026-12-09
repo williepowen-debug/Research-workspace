@@ -1,0 +1,4 @@
+# captured 2026-12-08T22:24:19-05:00 running q20.py
+call	ticker	args	rows	first	last	file	sha256
+1	QQQ	[('auto_adjust', True), ('end', '2026-12-08'), ('start', '2003-12-01')]	5791	2003-12-01 00:00:00-05:00	2026-12-07 00:00:00-05:00	frame1_QQQ_auto_adjust-True_end-2026-12-08_start-2003-12-01.csv	9c2cc282bdbc0efbca628f7fd3cdc4f5e8e78aeea85e5ec9ca0d35e7f42a68c6
+2	QQQ	[('interval', '1h'), ('period', '730d')]	5073	2024-01-11 09:30:00-05:00	2026-12-08 15:30:00-05:00	frame2_QQQ_interval-1h_period-730d.csv	415094563ca60077262cad6715b805da393c0e5d3c7b1d662df9870ef56feec9
