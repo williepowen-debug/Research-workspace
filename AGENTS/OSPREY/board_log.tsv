@@ -262,3 +262,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-09T22:29Z	SIG-W-20261208-025	logged	WALTER	House CR to March 19 unveiled 12/8, Senate on a broader package, lapse 12 a.m. Sat 12/12: context for KB-379; lapse odds are HAWK's, not graded here.
 2026-12-09T22:29Z	SIG-W-20261208-028	no-action	WALTER	DOL 401(k) rule: not this theatre (BROCK).
 2026-12-09T22:29Z	SIG-W-20261209-003	logged	WALTER	Row 18 (Russia considers converting fuel export terminals into import facilities) read at Moscow Times/Kommersant, KB-382a. Others other desks.
+2026-12-09T22:32Z	SIG-W-20261209-012	logged	WALTER	Rows 2 and 6 (Russian diesel exports stall; Black Sea exports -75% monitor claim vs seaborne three-week high; Indian fuel home) logged KB-383 (titles only). Others other desks. Arrived after the 10-item drain; the card file is not yet committed by WALTER, so it is consumed and logged here but NOT filed to processed (no git mv on an untracked file of WALTER's).
