@@ -1,0 +1,3 @@
+# LIVE — Last real data refresh: 2026-12-08 (ledger created; no band yet) | Next: the first band after a settled close
+# APPEND-ONLY. Rules: collection/expected_move/README.md (written 2026-12-08 19:4x ET before any band). Kind BAND = written once, never edited; Kind GRADE = a new row citing the BAND ID in Ref. Honest target for every source: 68.3% INSIDE. Descriptive only: never a gate, trigger or rule; moves no THESIS odds.
+ID	Kind	Ref	Written_ET	Horizon	Source	Base_Date	Base_Close	Target_Date	Sessions	Expiry	N_Expiry	Band_pct	Band_Low	Band_High	Raw	Basis	Outcome	Target_Close	Move_pct	Move_sd	Notes
