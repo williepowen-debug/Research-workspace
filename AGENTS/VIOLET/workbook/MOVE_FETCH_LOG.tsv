@@ -3,3 +3,4 @@ time_local	url	status	bytes	verdict
 2026-12-07T09:31:43-05:00	https://www.investing.com/indices/ice-bofaml-move-historical-data	200	849862	OK data store, 20 rows
 2026-12-07T09:32:12-05:00	https://www.investing.com/indices/ice-bofaml-move-historical-data	200	849782	OK data store, 20 rows
 2026-12-09T12:38:27-05:00	https://www.investing.com/indices/ice-bofaml-move-historical-data	200	855433	OK data store, 20 rows
+2026-12-09T12:41:19-05:00	https://www.investing.com/indices/ice-bofaml-move-historical-data	200	853395	OK data store, 20 rows
