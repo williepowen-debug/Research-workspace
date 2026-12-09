@@ -11,11 +11,9 @@
 - **HY OAS strictly <260.0 bp on TWO CONSECUTIVE published observations** → credit-thesis kill (canonical letter `workbook/KILL_MEMO_HY_OAS_260.md:47`; that letter governs) ⛔ **CORRECTED 2026-09-17 — this was a SECOND copy of the same wrong condition in this same file.** DAEDALUS's Production Review #6 named only line 29; I fixed the named line and found this neighbour by sweeping the file rather than trusting the named row. **A review is a SAMPLE, not a census** — `[[finding_hand_fixing_named_rows_is_not_fixing_the_class]]`
 - **APO >$130 for 3 sessions** (raw closes only) → reassessment trigger (its June home, HEARTBEAT line 80, no longer exists; pointer retired 2026-12-09, the trigger survives only as the KILL_MEMO Trigger C precondition below). **FIRED 6/11** (closes 6/9-6/11: 132.70/131.14/133.91) — **NOT Trigger C**: escalation requires concurrent HY OAS *compression*, and HY widened 274→280 through the window. Reassess resolved 6/12 (equity/mark-decoupling read → BROCK). Re-fires as Trigger C precondition only if a ≥3-close streak coincides with HY compression. May history: ten straight closes 5/8–5/21, broke 5/22. **6/25: APO BROKE <$130 (~$122) on the AI/alts-crack — the >$130 recovery co-trigger is moot; the FALL is bear-confirming (PC→public transmission candidate). HY widened to 276 (not compressing) → still NOT Trigger C.**
 - Read funding pressure against same-date IORB, registered persistence, SOFR dispersion and GATE-LIQ-079. The fixed SOFR >3.70% display is obsolete after policy-rate changes; it supplies no independent escalation.
-- SOFR-IORB sustained positive for ≥3 sessions on non-tax-day, non-quarter-end catalyst
 - SRF usage >$50B sustained
 - Auction BTC <2.0x on any coupon maturity OR indirect bid <55% sustained
 - Private-credit redemption stress: consume BROCK’s registered `GATE-BRK-R2`; the second-fund coarse count was retired and repointed September12. LIQUID keeps no independent gate count.
-- 10Y sustained >4.50% with TLT confirming (KB-LIQ-052 — ⚠️ framing under re-derivation 6/12: duration is currently a 5.00-pivot oscillation, NOT sustained; this escalation line keys off a genuine re-establishment, ≥5 consecutive closes)
 - 10Y single-session move >10bps (acute repricing within duration regime — 5/18 +12bps is the canonical example)
 
 ### When to Hold / Monitor
