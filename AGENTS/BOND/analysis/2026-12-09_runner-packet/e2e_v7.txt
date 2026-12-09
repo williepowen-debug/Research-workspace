@@ -1,0 +1,21 @@
+=== E0: control record+live
+  expected=FINDINGS v7=FINDINGS v6=FINDINGS rc=1  
+  v7 reason: 1 hit(s) on live BOND surfaces
+=== E0b: control record only
+  expected=RAN v7=RAN v6=RAN rc=0  
+  v7 reason: 
+=== E3: sibling 'CLOSEOUT_LOG.tsv:13  [x].md'
+  expected=FINDINGS v7=FINDINGS v6=FINDINGS rc=1  
+  v7 reason: 1 hit(s) on live BOND surfaces
+=== E4: LF in dir names (author/reader E4)
+  expected=FINDINGS v7=FINDINGS v6=FINDINGS rc=1  
+  v7 reason: 2 name(s) under AGENTS/BOND/ carry a control character or line separator, e.g. '/tmp/claude-1000/s/794362340135/scratchpad/v7read/tmpt27q0etn/AGENTS/BOND/registry/closeout_runs/q:1  [x]\nz\n        AGENTS': the hit list cannot be trusted, fail closed
+=== E5: CR in dir names
+  expected=FINDINGS v7=FINDINGS v6=FINDINGS rc=1  
+  v7 reason: 2 name(s) under AGENTS/BOND/ carry a control character or line separator, e.g. '/tmp/claude-1000/s/794362340135/scratchpad/v7read/tmpfi8trl4a/AGENTS/BOND/registry/closeout_runs/q:1  [x]\rz\r        AGENTS': the hit list cannot be trusted, fail closed
+=== X1: LF-injected path whose tail begins with a TEXT-shaped line (after-block check sees no hit)
+  expected=FINDINGS v7=FINDINGS v6=RAN rc=1  
+  v7 reason: 2 name(s) under AGENTS/BOND/ carry a control character or line separator, e.g. '/tmp/claude-1000/s/794362340135/scratchpad/v7read/tmpjnmesy6l/AGENTS/BOND/registry/closeout_runs/q:1  [x]\n           z\n        AGENTS': the hit list cannot be trusted, fail closed
+=== X2: X1 with CR
+  expected=FINDINGS v7=FINDINGS v6=RAN rc=1  
+  v7 reason: 2 name(s) under AGENTS/BOND/ carry a control character or line separator, e.g. '/tmp/claude-1000/s/794362340135/scratchpad/v7read/tmpd2gkt6vj/AGENTS/BOND/registry/closeout_runs/q:1  [x]\r           z\r        AGENTS': the hit list cannot be trusted, fail closed

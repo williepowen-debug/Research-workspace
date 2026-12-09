@@ -68,6 +68,14 @@ v6 2026-12-09 (DOCKET L1321; the one independent read of v5,
      spaces, a shape report() cannot print (it prints 11 spaces + stripped text); its producer
      form stays RAN, the 8-space form now fails closed.
 
+v7 2026-12-09 (DOCKET L1321; third read of the repair, PROME/reports/2026-12-09_runner-v6-read/LEDGER.md
+  cases X1/X2; UNREVIEWED: the review budget for this repair is spent):
+ 15. a longer line-feed or carriage-return injection in a name under closeout_runs/ left a TEXT-shaped
+     line after the n pairs, so the v6 guard stayed quiet and a live hit after it was never read. No
+     output-shape rule can close that class, because the name controls the shape. Now: the runner checks
+     the precondition itself; if any file or directory name under AGENTS/BOND/ carries a control
+     character or a line separator, the runner-record exemption is refused and the self scan is FINDINGS.
+
   THIS SCRIPT DOES NOT CERTIFY THE CLOSEOUT. It certifies that the mechanical
   steps EXECUTED, what they returned, and that nothing moved between the run and
   the commit. Whether STATUS says something true is judgement, listed as such.
@@ -212,12 +220,29 @@ def self_hits_split(out: str):
     return runner, other, complete
 
 
-def classify_self_consumer(rc, out) -> tuple[str, str]:
+_ODD_NAME = re.compile("[\x00-\x1f\x7f\x85\u2028\u2029]")   # v7: control characters and line separators
+
+
+def odd_names(root: Path) -> list:
+    """v7: every file or directory name under root that carries a control character or a line
+       separator. Such a name can rewrite the producer's output shape, so with any present the
+       runner-record exemption is not trusted. Symlinks are not followed."""
+    bad = []
+    for dp, dns, fns in os.walk(root):
+        bad += [os.path.join(dp, n) for n in dns + fns if _ODD_NAME.search(n)]
+    return bad
+
+
+def classify_self_consumer(rc, out, odd=()) -> tuple[str, str]:
     """--self form after v4: rc 1 is RAN only when EVERY parsed 🔴 hit is a runner record and the
-       parse is complete; any other hit, or an incomplete parse, is FINDINGS (never acknowledgeable)."""
+       parse is complete; any other hit, or an incomplete parse, is FINDINGS (never acknowledgeable).
+       v7: `odd` = odd_names(BOND); any entry refuses the exemption (fail closed)."""
     oc = classify_consumer(rc, out, False, "self")
     if oc != "FINDINGS":
         return oc, ""
+    if odd:
+        return "FINDINGS", (f"{len(odd)} name(s) under AGENTS/BOND/ carry a control character or line separator, "
+                            f"e.g. {odd[0]!r}: the hit list cannot be trusted, fail closed")
     runner, other, complete = self_hits_split(out)
     if not complete:
         return "FINDINGS", f"hit list not parsed completely ({len(runner) + len(other)} paths parsed) — fail closed"
@@ -403,7 +428,7 @@ def main() -> int:
                 rc, out = sh([sys.executable, "scripts/consumer_check.py", "--agent", "BOND", "--strict", *extra, "--old", old, "--new", new])
                 why = ""
                 if form == "self":
-                    oc, why = classify_self_consumer(rc, out)
+                    oc, why = classify_self_consumer(rc, out, odd_names(BOND))
                 else:
                     oc = classify_consumer(rc, out, bool(a.consumer_ack), form)
                 ctx = context_lines(out, "🔴", 3)
@@ -685,9 +710,27 @@ FIXTURES = [
 ]
 
 
+def _odd_names_test() -> list:
+    """v7: odd_names() on a real directory tree, and the exemption it refuses."""
+    out = []
+    with tempfile.TemporaryDirectory() as td:
+        t = Path(td); (t / "registry" / "closeout_runs" / "ok").mkdir(parents=True)
+        out.append(("v7: a tree with plain names → no odd names", odd_names(t) == []))
+        (t / "registry" / "closeout_runs" / "q:1  [x]\n           z\n        r:1  [x]\nzz").mkdir()
+        (t / "registry" / "closeout_runs" / "ok" / "a\rb.md").write_text("x")
+        out.append(("REAL reader X1/X2: LF and CR inside names under closeout_runs/ are both found", len(odd_names(t)) == 2))
+        rec_only = _cc_block([(_REC, "t")])
+        out.append(("v7: records-only output with an odd name present → FINDINGS (exemption refused)",
+                    classify_self_consumer(1, rec_only, odd_names(t))[0] == "FINDINGS"))
+        out.append(("v7: rc 0 with an odd name present stays RAN (no exemption was used)",
+                    classify_self_consumer(0, "✓ clean", odd_names(t))[0] == "RAN"))
+    out.append(("v7: records-only output with no odd name → RAN (unchanged)", classify_self_consumer(1, _cc_block([(_REC, "t")]), [])[0] == "RAN"))
+    return out
+
+
 def selftest() -> int:
     bad = 0
-    fx = list(FIXTURES) + _producer_format_test() + _tmp_repo_digest_test()
+    fx = list(FIXTURES) + _producer_format_test() + _tmp_repo_digest_test() + _odd_names_test()
     print(f"  closeout_run SELFTEST — {len(fx)} fixtures (pure classifiers + real producer format + isolated-repo digest)")
     for name, ok in fx:
         print(f"  {'✅' if ok else '❌'} {name}")
