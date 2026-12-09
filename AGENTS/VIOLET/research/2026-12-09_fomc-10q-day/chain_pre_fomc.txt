@@ -1,0 +1,35 @@
+$^VXN: possibly delisted; no price data found  (period=1d)
+$^OVX: possibly delisted; no price data found  (period=1d)
+$^SKEW: possibly delisted; no price data found  (period=1d)
+pulled Wed Dec  9 12:40:02 EST 2026
+
+NVDA spot 132.32 (1m bar 12:39ET)
+  2026-12-09 K 132: C bid/ask 2.19/2.23 OI 5847 vol 45804.0 IV 74.1 lt 12:24ET | P bid/ask 1.41/1.43 OI 1371 vol 49313.0 IV 57.0 lt 12:24ET | straddle mid 3.63 = 2.74% (bid 3.60 / ask 3.66)
+  2026-12-09 K 133: C bid/ask 1.7/1.72 OI 4987 vol 59631.0 IV 73.3 lt 12:24ET | P bid/ask 1.9/1.92 OI 5917 vol 29172.0 IV 55.8 lt 12:24ET | straddle mid 3.62 = 2.74% (bid 3.60 / ask 3.64)
+  2026-12-11 K 132: C bid/ask 5.0/5.1 OI 3370 vol 8495.0 IV 102.3 lt 12:24ET | P bid/ask 4.15/4.2 OI 3947 vol 6512.0 IV 90.7 lt 12:24ET | straddle mid 9.23 = 6.97% (bid 9.15 / ask 9.30)
+  2026-12-11 K 133: C bid/ask 4.45/4.55 OI 2721 vol 9481.0 IV 100.7 lt 12:23ET | P bid/ask 4.65/4.7 OI 1440 vol 2485.0 IV 90.2 lt 12:24ET | straddle mid 9.18 = 6.93% (bid 9.10 / ask 9.25)
+  2026-12-18 K 132: C bid/ask 7.55/7.6 OI 4229.0 vol 1243.0 IV 85.1 lt 12:21ET | P bid/ask 6.5/6.55 OI 4952 vol 2479.0 IV 76.6 lt 12:24ET | straddle mid 14.10 = 10.66% (bid 14.05 / ask 14.15)
+  2026-12-18 K 133: C bid/ask 7.0/7.1 OI 3721.0 vol 1476.0 IV 84.4 lt 12:23ET | P bid/ask 7.0/7.1 OI 1545 vol 2189.0 IV 76.6 lt 12:22ET | straddle mid 14.10 = 10.66% (bid 14.00 / ask 14.20)
+
+QQQ spot 650.41 (1m bar 12:39ET)
+  2026-12-09 K 650: C bid/ask 4.04/4.05 OI 5422 vol 33697.0 IV 28.2 lt 12:24ET | P bid/ask 2.72/2.73 OI 4015 vol 105888.0 IV 21.7 lt 12:25ET | straddle mid 6.77 = 1.04% (bid 6.76 / ask 6.78)
+  2026-12-09 K 651: C bid/ask 3.48/3.49 OI 1271 vol 45591.0 IV 27.7 lt 12:24ET | P bid/ask 3.16/3.17 OI 749 vol 76384.0 IV 21.2 lt 12:25ET | straddle mid 6.65 = 1.02% (bid 6.64 / ask 6.66)
+  2026-12-11 K 650: C bid/ask 8.88/8.92 OI 4821 vol 4840.0 IV 37.0 lt 12:24ET | P bid/ask 7.31/7.35 OI 12331 vol 7972.0 IV 32.2 lt 12:24ET | straddle mid 16.23 = 2.50% (bid 16.19 / ask 16.27)
+  2026-12-11 K 651: C bid/ask 8.36/8.4 OI 1408 vol 996.0 IV 36.9 lt 12:24ET | P bid/ask 7.74/7.78 OI 601 vol 2187.0 IV 31.8 lt 12:24ET | straddle mid 16.14 = 2.48% (bid 16.10 / ask 16.18)
+
+SPY spot 722.87 (1m bar 12:40ET)
+  2026-12-09 K 722: C bid/ask 3.5/3.51 OI 2660 vol 22571.0 IV 20.2 lt 12:25ET | P bid/ask 1.91/1.92 OI 6011 vol 116899 IV 15.5 lt 12:25ET | straddle mid 5.42 = 0.75% (bid 5.41 / ask 5.43)
+  2026-12-09 K 723: C bid/ask 2.92/2.93 OI 5981 vol 51472.0 IV 19.8 lt 12:25ET | P bid/ask 2.27/2.28 OI 4181 vol 129143 IV 14.7 lt 12:25ET | straddle mid 5.20 = 0.72% (bid 5.19 / ask 5.21)
+  2026-12-11 K 722: C bid/ask 6.89/6.91 OI 1655 vol 733.0 IV 24.7 lt 12:24ET | P bid/ask 4.96/4.98 OI 2617 vol 2902.0 IV 20.7 lt 12:22ET | straddle mid 11.87 = 1.64% (bid 11.85 / ask 11.89)
+  2026-12-11 K 723: C bid/ask 6.28/6.31 OI 2792 vol 3298.0 IV 24.4 lt 12:24ET | P bid/ask 5.38/5.4 OI 9118 vol 2412.0 IV 20.4 lt 12:23ET | straddle mid 11.69 = 1.62% (bid 11.66 / ask 11.71)
+
+KRE spot 65.24 (1m bar 12:40ET)
+  2026-12-11 K 65: C bid/ask 0.81/0.99 OI 409 vol 524.0 IV 36.7 lt 15:39ET | P bid/ask 0.46/0.5 OI 7102 vol 2348.0 IV 26.0 lt 12:05ET | straddle mid 1.38 = 2.12% (bid 1.27 / ask 1.49)
+  2026-12-11 K 65.5: C bid/ask 0.56/0.64 OI 252 vol 15.0 IV 32.3 lt 12:16ET | P bid/ask 0.65/0.72 OI 1788 vol 82.0 IV 24.6 lt 12:00ET | straddle mid 1.29 = 1.97% (bid 1.21 / ask 1.36)
+^VIX: 21.49 at 2026-12-09 12:25ET; day hi 23.10 lo 20.61
+^VIX9D: 23.53 at 2026-12-09 12:25ET; day hi 23.94 lo 22.23
+^VIX3M: 22.56 at 2026-12-09 12:25ET; day hi 22.93 lo 22.10
+^VVIX: 102.80 at 2026-12-09 12:25ET; day hi 108.58 lo 101.67
+^VXN ERR single positional indexer is out-of-bounds
+^OVX ERR single positional indexer is out-of-bounds
+^SKEW ERR single positional indexer is out-of-bounds
