@@ -237,3 +237,9 @@ Day 0 is the order day (count date minus one session, per K1). Ordinary QQQ sinc
 3. **What the share count is worth as a signal:** little, in either direction. KREW gives it weight 0, and tonight shows why: the same number moved 22% down and 17% up in three sessions for different reasons.
 4. **Odds:** no desk line moved. KREW 70% under $65, 14% under $60, 40% back at $68.32 by 12/31. QUBE's new QUB-05: QQQ at or under $608.45 by 2027-02-25, 50%.
 5. **Unknown:** who sold on 12/03 and why; who created on 12/07; what short sellers did (FINRA about 12/23); whether small companies were cut too.
+
+## Close of the night (2026-12-09 06:07 ET)
+
+- Nothing arrived from either desk between 01:23 and 06:07 ET (PROME inbox census 0; both windows idle). No assignment was made after 01:21 ET.
+- Nvidia's 10-Q: NOT FILED at 06:07:14 ET 12/09 (SEC submissions index, CIK 1045810). Newest entries: a Form 144 dated 12/07 and the NT 10-Q dated 12/04. `PROME/DOCKET.tsv` line 322.
+- Calendar: line 1553 RESOLVED; follow-on rows 1554, 1555, 1551.
