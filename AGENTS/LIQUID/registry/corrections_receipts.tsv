@@ -96,3 +96,5 @@ receipt_date	correction_id	action	note
 2026-12-04T15:04Z	COR-20261203-02	NO-OP	scope=LIQUID never carried card 001's no-safety-net-crossing clause, card 010 logged noted in board_log.tsv 2026-12-03T15:18 with no LIQUID leg, no LIQUID figure or state depends on it; 
 2026-12-07T18:38Z	COR-20261207-05	NO-OP	scope=LIQUID surfaces carry no Huang hearing date (grep of AGENTS/LIQUID outside inbox 12/07 found none); 
 2026-12-07T18:38Z	COR-20261207-10	NO-OP	scope=corrects WALTER card 007 row 1 hull names and Sinokor ownership - FALCON and BRENT lane - no LIQUID surface carries it (grep 12/07); 
+2026-12-09T16:15Z	COR-20261208-20	NO-OP	scope=LIQUID logged card 20261207-010 info-only and holds no claim on Riyadh tower hits, no war-risk quote or funding line rests on it; 
+2026-12-09T16:15Z	COR-20261208-24	NO-OP	scope=LIQUID holds no record of card 20261208-019 figures, Kingdom Tower casualties touch no LIQUID gate, funding line or dated war-risk quote; 

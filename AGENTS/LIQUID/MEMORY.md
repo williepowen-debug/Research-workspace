@@ -2,17 +2,23 @@
 
 ## Session Notes
 
-### CURRENT SESSION — 2026-12-08 15:13 ET start 15:05 ET, PROME prome-92 launch on Will's word (15:03 ET "Lets look into this as well", D:L1525, is credit right to be calm), desktop, Claude Code / Opus 5.5
+### CURRENT SESSION — 2026-12-09 11:19 ET (start 11:13 ET), PROME prome-e4 wake on D:L1527 (Tier 1, C6), desktop, Claude Code / Opus 5.5
+
+- **Context:** spawned from `PROME/`; four boot files read with the bounded reader to eof (root 4 pages, AGENTS 1, USER 3, charter 4). No pull, no push (brief). Inbox 3 + 4 → 0 + 0. Corrections COR-20261208-20 and -24 receipted NO-OP.
+- **Delivered:** 12/08 cell graded (HY 360, BB 214, CCC 1,359, all tighter): 069 L1 NOT FIRED (6 bp), RED's decoupling test NOT MET (BB −3 on an S&P +0.48% day while ^SOX −0.65%); REKILL, 079 (+9), 076 W3 not met. Funding 12/08 quiet (SRF $0.106B). WQ-864 lines not tripped (STRC 89.79, 4-week bill 4.10). → `research/2026-12-09_due-row/NOTE.md`. Correction to CREED (KB-LIQ-090 mis-cited); Oracle filing-basis debt added to the L5 map (VULCAN). STATUS rotated to 70% of budget.
+- **Lesson:** the launch framed 12/08 as a test of credit following the chips, but the chips fell that day while the S&P rose; check which index moved before accepting a test's framing. Also: a slice between two headings must be bounded AFTER any heading rename, or it comes back empty (caught here; MEMORY restored from HEAD and redone).
+
+### NEXT SESSION
+
+**STATUS §3 is the list.** Thu 12/10 (D:L1497): the DTCC 12/07 file once; the FOMC 12/09 implementation note (reserve purchases or a standing-repo change, NEXUS J3; not read 12/09); 069 and RED's test on the 12/09 cell; 076 W2 as-of 12/02, W1 as-of 12/08 Fri 12/11; 079 to the 12/15 settlement (review 12/16); H.4.1 Thu 12/10. Funding lapse from 12/12 makes TIC 12/15 and later CFTC prints CONDITIONAL. WQ-864: two lines only (STRC < $87.06; bills beyond hike pricing). Prior block rotated verbatim (crc32 f69e45f9, `archive/status_snapshots/STATUS_rotated_2026-12-09.md`).
+
+### PRIOR SESSION — 2026-12-08 15:13 ET start 15:05 ET, PROME prome-92 launch on Will's word (15:03 ET "Lets look into this as well", D:L1525, is credit right to be calm), desktop, Claude Code / Opus 5.5
 
 - **Context:** spawned from `PROME/`; four boot files read with the bounded reader (root 4 pages, AGENTS 1, USER 3, charter 4) plus COMPLETION_SPEC 4. No pull, no push. Inbox 1 + 8 → 0 + 0. (The 12/07 session left no MEMORY entry; its record is the 12/07 STATUS rotation and memo.)
 - **Delivered:** 12/07 cell graded (HY 363, BB 217, B 399, CCC 1,364, IG 96): 069 L1 3 bp from firing with CCC flat; L4, decoupling, 079, 076 W3 not met. History study: HY prices the broad-market fall (103 bp over its low vs median 100 for an S&P −5 to −9%), not the chip crash (17th percentile) → `research/2026-12-08_is-credit-calm/NOTE.md`, KB-LIQ-172, combo KB-LIQ-173. Lapse-conditional rows marked. TERRY packet; memo to PROME.
 - **Lesson:** the "calm credit" framing came from HYG's flat day; the level series says HY is 103 bp off its low. Read the level history before accepting a calm/not-calm frame.
 
-### NEXT SESSION
-
-**STATUS §3 is the list.** Thu 12/10 (D:L1497): the DTCC 12/07 file once; 069 on the 12/08 cell (first: BB above 220 with CCC flat fires L1; BB wider on the 12/08 S&P up day meets RED's test); 076 W2 as-of 12/02, W1 as-of 12/08 Fri 12/11; 079 to the 12/15 settlement (review 12/16); H.4.1 Thu 12/10. Funding lapse from 12/12 makes TIC 12/15 and later CFTC prints CONDITIONAL. CoreWeave loan: no watch (WQ-831 C). Prior block rotated verbatim (crc32 1e4fcf7c, `archive/status_snapshots/STATUS_rotated_2026-12-08.md`).
-
-### PRIOR SESSION — 2026-12-05 (Sat) 23:39 ET, liquid-e705, PROME ruling-encode wave (session 6b63fab7; brief `PROME/reports/2026-12-05_rulings-encode/BRIEF.md`; D:L1485), laptop, Claude Code / Opus 5.5
+### EARLIER SESSION — 2026-12-05 (Sat) 23:39 ET, liquid-e705, PROME ruling-encode wave (session 6b63fab7; brief `PROME/reports/2026-12-05_rulings-encode/BRIEF.md`; D:L1485), laptop, Claude Code / Opus 5.5
 
 - **Context:** spawned from `PROME/`; four boot files read explicitly with the bounded reader (root 4 pages, AGENTS 1, USER 3, charter 4). No pull, no push (brief). Inbox 3 + 0 → 0 + 0.
 - **Delivered:** WQ-834 A encoded, four readings (REKILL holiday carry; 079 leg 3b ties inclusive; 076 W2 date, window, reset calendar; 069 L4 observed-name fire stands) → `research/2026-12-05_wq834-encode/NOTE.md`. `gate069_legs.py` aligned to L4 (IMPLEMENTED + TESTED, no independent read). History 9/04 to 12/04: no session had a missing name.

@@ -45,6 +45,7 @@ Major IG indices assign an issue's index rating by **combining the three agencie
 |------|--------|---------------|
 | ORCL total debt | **~$160B and rising** | S&P 7/9 (leverage >4x FY27-28; +$20B equity planned CY26, tens of $B debt over 3yr) |
 | Prior KB basis figure | ~$133B | STATUS/KB-066 — the IG-index-eligible bond face is a SUBSET of total debt |
+| **Reported total debt, filing basis (added 2026-12-09, VULCAN seam packet 12/08)** | **$125,337M at 8/31/26; $135,288M as adjusted for the $10.0B 11/4 notes** | 10-Q; 424B2 0001193125-26-445846 capitalization (VULCAN, KB-VULCAN-556 to -559). The ~$160B row above is S&P's July figure on S&P's own basis (likely lease-adjusted; inference, not read), not a filing figure. One figure for reported debt across the seam = this row |
 | **Forced-sell universe** | **~$130-160B index-eligible bonds** (precise face = bond-by-bond tally, follow-up) | order-of-magnitude only tonight |
 | Prior record fallen angels | Ford ~$36B (Mar-2020), Kraft Heinz ~$22B (Feb-2019) | Oracle at $130B+ ≈ **~4x the prior record** |
 
