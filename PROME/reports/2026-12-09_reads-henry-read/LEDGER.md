@@ -1,0 +1,34 @@
+# Independent read — HENRY READS transcription (READS.tsv lines 1094-1128)
+Counts: ❌ 0 · ⚠️ 9 · ✅ 11 (11 claims checked as ✅ groups; ⚠️ items listed separately)
+Read-only; edited nothing. All line numbers are PROME/registry/READS.tsv unless stated.
+
+| # | Claim | Artifact | Command | Observed | Verdict |
+|---|---|---|---|---|---|
+| 1 | Block = 1 comment line + 34 HENRY rows | 1094; 1095-1128 | grep -n '^# HENRY'; grep -P '^(READ\|BASIS\|ATTESTATION)\tHENRY\t' | wc | 1 comment line (1094), 34 rows contiguous, nothing after 1128 | ✅ |
+| 2 | Counts 26 READ / 7 BASIS / 1 ATTESTATION | 1094 | grep -c per kind | 26 / 7 / 1 | ✅ |
+| 3 | 8 tab cells per row, no stray tabs | 1095-1128 | awk -F'\t' '$2=="HENRY"{print NF}' | all 34 = 8 | ✅ |
+| 4 | declared_on = 2026-12-09; ATTESTATION declared_by == reader | col 7, col 6 | awk | 0 rows differ; HENRY==HENRY | ✅ |
+| 5 | Modes within the registry vocabulary | col 4 | read rows | READ: whole/scoped/summary/grep only; BASIS boot-defining; ATTESTATION manifest-complete | ✅ |
+| 6 | Coverage: 21 declared lines → 26 paths, one row per path | declaration §3 table vs 1095-1120 | count paths per line (1-5=5, 6-8=3, 9, 10, 11=2, 12, 13=4 new, 14, 15=2, 16, 17, 18=2, 19, 20) | 26 paths = 26 rows; none missing, no row for an undeclared path. Line 13's board_log.tsv shares row 1104 with line 10 (stated in both notes). Line 21 has no row; stated on 1094 and in the ATTESTATION note (1128) | ✅ |
+| 7 | Every path exists | all paths | `[ -e path ]` on all 26 + boot.py | all exist; the two globs (inbox/WALTER/*.md, inbox/*.md) have their directories, and inbox/ holds 2 .md files now | ✅ |
+| 8 | Bare names VX/FLOW/MARKET_DATA resolved to workbook/ | 1109-1111 | ls AGENTS/HENRY/workbook | the files exist only there; each row says so in a REGISTRAR NOTE | ✅ |
+| 9 | ATTESTATION quotation word for word | 1128 vs declaration §3 "Completeness, in my words" | python equality of the two strings | identical (True), backticks included | ✅ |
+| 10 | Seven BASIS rows = desk's "Files that define my boot" | 1121-1127 | compare lists | same seven: CLAUDE.md, AGENTS.md, USER.md, AGENTS/HENRY/CLAUDE.md, PROME/COMPLETION_SPEC.md, docs/GIT_WORKTREE_PROCEDURES.md, AGENTS/HENRY/scripts/boot.py — none added or dropped | ✅ |
+| 11 | Pointers in comment 1094: commit 30482d404e; DOCKET line 1196 item 8 | git cat-file; PROME/DOCKET.tsv:1196 | commit exists (2026-12-09 12:45 "HENRY: charter trims…"); DOCKET 1196 holds the "(8) … READS declaration" item with HENRY's declaration noted | ✅ |
+
+## ⚠️ items (nothing is ❌: no row misstates a declared path or mode, no non-verbatim quotation, no registry rule broken)
+| # | Row | Finding |
+|---|---|---|
+| W1 | 1112 `AGENTS/HENRY/inbox/*.md` mode summary (MODE RISK) | Charter 3d: "Open every flagged packet this session… MANDATORY". Those packets enter context whole. The desk declared "summary; each flagged packet whole", and the registrar entered only summary, saying "one mode cell". That is the dangerous direction: a whole read is registered as non-cap-bearing. Current inbox is small (1.3 KB + 5.3 KB), but the row would not catch a large packet. I would question it. |
+| W2 | 1105-1106 WATT STATUS.md / NEXUS_BRIEF.md scoped (MODE RISK) | Charter 3b says "read `AGENTS/WATT/STATUS.md` + `AGENTS/WATT/NEXUS_BRIEF.md` for the … power-cost line". The wording reads as a whole read, with the purpose limited to one line. Sizes 23,161 B + 22,549 B, 45.7 KB together. The desk declared "scoped (the power-cost line)" and flagged that it did not read them at the 12/09 boot. The note carries the caveat, so the transcription is faithful; the declared mode is still the one I would question. |
+| W3 | 1099 COMPLETION_SPEC.md scoped (MODE RISK) | 20,707 B. AGENTS/HENRY/CLAUDE.md never mentions COMPLETION_SPEC (grep found no mention other than the header line of the spec itself), so no charter step supports "scoped". Root CLAUDE.md says "load… as required by PROME/COMPLETION_SPEC.md". The same file is a BASIS row (1125). Not provable from the charter either way. |
+| W4 | 1117-1118 STATUS_COLD.md (324,587 B) / LESSONS_ARCHIVE.md (53,897 B) grep | Desk wrote "grep / scoped by pointer, never whole". Registrar picked grep and said so. Charter FILES (line 227-228) says "NEVER boot-read whole… Read on demand by pointer", which supports "scoped by pointer" at least as well as grep. Neither mode is cap-bearing, so the budget is not at risk. The pick is disclosed; the charter supports scoped just as well. |
+| W5 | 1119 ECON_CALENDAR.md scoped (12,139 B) | Charter line 234: "if today is past the rebuild-by date, rebuild it" — a rebuild implies a whole read. The size is small. The charter wording does not clearly support scoped. |
+| W6 | 1110 VX.tsv note "HENRY calls this ledger frozen" | Desk wrote "frozen `VX.tsv`, `FLOW.tsv`" (ambiguous: the adjective may cover both). The registrar attached "frozen" to VX only, FLOW's row carries no such word. This narrows the desk's phrase. boot.py step (e) still treats both as live ledgers. |
+| W7 | 1094 "HENRY corrects its own rows by a new declaration" | The desk did not say this. The desk said "if PROME judges any scoped or summary row to be whole in practice, move it up" (PROME moves it). The registry's own rule is a correction with `declared_by` unchanged. This is a claim the desk did not make. |
+| W8 | 1103 note "logged cards are moved to processed/ and are not boot reads" | Supported by charter 3a (git mv after logging), but it is the registrar's addition: the desk's line 9 says only "(each unlogged card) whole". |
+| W9 | source_boot_step cells | Several steps are registrar-chosen labels, not desk-stated or charter steps: `HENRY:SPAWN-boot` (1095-1099), BASIS 1124 `SPAWN-1-3e-and-write-back` and ATTESTATION `SPAWN-boot-to-write-back-10` (the desk gave no step for the BASIS list or the attestation). Row 1099's declared step "root § How The System Works" is replaced by SPAWN-boot (the original sits in the note). Row 1095's COMPLETION_SPEC step was likewise replaced. Real charter steps verified: SPAWN 1, 2, 3, 3a, 3b, 3c, 3d, 3e, write-back 10, and `## FILES` (charter line 221), all present. |
+
+Also noted, not graded: (a) the ATTESTATION quote says "row 11 (WATT)", but the registry has no row numbers; the note on 1105 explains it only as "declared line 11". (b) boot.py also reads the first 400 bytes of workbook/THESIS_VALIDATION.md (a banner guard, bounded) and calls fetch.py / gamma_flip.py / credit_monitor.py; none is declared, and the desk's "every file my boot and closeout read" is slightly broader than the 26 rows (an undeclared bounded read). (c) Write-only files (STATUS.md write-back, MEMORY.md, LAST_COMPLETION.md) are correctly not extra rows; STATUS.md and MEMORY.md are already rows as reads.
+
+Rows I would question for MODE: 1112 (W1) first, then 1105/1106 (W2), 1099 (W3).
