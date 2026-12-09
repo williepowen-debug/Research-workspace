@@ -7,7 +7,7 @@
 
 ## ⚠️ DATA VINTAGE — READ BEFORE QUOTING ANY ROW
 
-✅ **12/08 (Toll cards, then catch-up):** Toll FQ4 at the issuer release; HOV FQ4 secondary; LEN FQ4 date; federal-lapse rows marked. **Catch-up 12:44 ET: Trepp Nov SS, Realtor.com Nov, Redfin 11/29 read; ICE, ATTOM, LVR Nov, Texas list, Toll 10-K not out.** ✅ **12/05:** PMMS 12/03, Treasury to 12/04, construction jobs Nov, Arbor 10-Q agency table. ✅ **12/01:** Trepp Nov DQ, FMHPI Oct, Apartment List Nov. Older → `archive/STATUS_rotated_2026-12-08.md`, `…-12-05.md`, `…-11-29.md`.
+✅ **12/08 (Toll cards, then catch-up):** Toll FQ4 (issuer), HOV FQ4, LEN date, lapse rows. **Catch-up 12:44 ET: Trepp Nov SS, Realtor.com Nov, Redfin 11/29 read. 20:07–21:22 ET: Zillow Nov read; ICE, ATTOM, HUD FHA, LVR, Texas list, Toll 10-K not out.** ✅ **12/05:** PMMS 12/03, Treasury to 12/04, construction jobs Nov, Arbor 10-Q agency table. Older → `archive/STATUS_rotated_2026-12-08.md`, `…-12-05.md`, `…-11-29.md`.
 ⚠️ **YEAR TRAP (LESSONS §46 records n=3; a 4th instance was counted on STATUS 10/15 without a cold-register entry):** verify the page's publication YEAR, not just the month.
 
 ---
@@ -115,10 +115,10 @@ B1 closed 9/26 (receipt → `archive/STATUS_rotated_2026-12-08.md`); **the Trepp
 | 12/09 · 12/10 | NAR EHS Nov (HOM-09) + MBA · PMMS | A2 ≤6.50 · HOM-09 <3.65M |
 | **12/16 after close** | **LEN FQ4 (HOM-12)**; call 12/17 11:00 ET (issuer-stated, via relays) | orders vs 20,018 · guide 19.5–20.5K |
 | **from 12/12 if no law** | **Federal funding lapse:** Census starts ~12/17, new-home sales 12/23, BEA 12/23, BLS ~1/08, HUD FHA trends CONDITIONAL | FHFA 12/29 published in the 2025 lapse |
-| **by 12/12 · 12/15** | ICE First Look Oct (NOT OUT 12/08 12:41 ET); ICE Dec Monitor also not out | **C1 instrument dead ⇒ UNGRADED from 12/12; HOM-07/08 NO-VERDICT after 12/15**; 90+/FC vs 882K |
+| **by 12/12 · 12/15** | ICE First Look Oct and Dec Monitor NOT OUT (re-checked 12/08 20:07 ET) | **C1 instrument dead ⇒ UNGRADED from 12/12; HOM-07/08 NO-VERDICT after 12/15**; 90+/FC vs 882K |
 | **2027-02-20** | **Next THESIS formal grade** | early only if A1 reaches its count. **A1 answered by PROME 11/25 (§7 V6):** cure half stays unreadable; UNGRADED with halves reported if the first half is not met |
 | **~12/29–31** | Apartment List Dec | breadth row (Nov file read 12/01: 30/100) |
-| open | ATTOM Sept / Oct / **Q3** (not published at 12/08 12:44 ET; URLs 404) · Toll 10-K (not filed 12/08) | Q3 STARTS vs Yellow >100K · Toll JV write-down link to MF |
+| open | ATTOM Sept / Oct / **Q3** (URLs 404 at 12/08 20:07 ET) · Toll 10-K (not filed 20:07 ET) · HUD FHA Oct (not posted 21:22 ET) | Q3 STARTS vs Yellow >100K · Toll JV write-down link to MF |
 | Weekly | PMMS (Thu) · MBA apps (Wed) · Redfin (Thu) | state the publisher |
 
 ---
@@ -129,7 +129,7 @@ B1 closed 9/26 (receipt → `archive/STATUS_rotated_2026-12-08.md`); **the Trepp
 | ID | Call | State |
 |---|---|---|
 | **HOM-01 to HOM-06** | CLOSED: HOM-05 ❌ missed 12/01 (8.25%), HOM-06 ✅ hit 12/01 (30/100); running Brier ~0.316 over six (DERIVED) | ledger; rows → `archive/STATUS_rotated_2026-12-08.md`, `…-11-27.md` |
-| **HOM-07 · HOM-08** | ICE Oct: FC sales YoY <10.0% (55%) · FC starts YoY >0.0% (60%) | 🟡 OPEN; print NOT OUT at 12/05 21:44 ET; NO-VERDICT if none by 12/15 |
+| **HOM-07 · HOM-08** | ICE Oct: FC sales YoY <10.0% (55%) · FC starts YoY >0.0% (60%) | 🟡 OPEN; print NOT OUT at 12/08 20:07 ET; NO-VERDICT if none by 12/15 |
 | **HOM-09** | NAR Nov EHS first print <3.65M (88% = model, unshaded) | 🟡 OPEN, 12/09 |
 | **HOM-12** | LEN FQ4 new orders <20,018 homes (65%; guide midpoint 20.0K ≈ flat) | 🟡 OPEN, 12/16 |
 | **HOM-10 · HOM-11** | Case-Shiller Oct ≤+2.0% (60%) · Freddie MF Nov ≥0.62% (60%) | 🟡 OPEN, ~12/29 · ~12/22–30 |
@@ -141,4 +141,4 @@ B1 closed 9/26 (receipt → `archive/STATUS_rotated_2026-12-08.md`); **the Trepp
 
 ## BOTTOM LINE
 
-**2026-12-08 ~12:30 ET, PROME wake on WALTER's two Toll cards (homer, one bounded session).** ① **Builder orders broke in Aug–Oct across price tiers, on the rate rise:** Toll ~+5% YoY through July, then −14.7% (homes) as PMMS went 6.66% → 7.40%; HOV, DHI, LEN down too; NAHB 25. ② **The split is real but narrower than the card said:** on like bases cancellations were Toll 8.4% of signed contracts (flat), HOV 19%, DHI 23%. Luxury buyers defer; entry-level buyers walk. ③ **Still a margin story, not credit:** land and JV impairments rose (~$120M), but Toll's net debt/cap is 10.9%. Land marks reach REGINALD's A&D lane; no new mortgage or MF credit evidence. ④ Pause or lasting? Unproven: the test is orders at a flat ~7.2% rate (LEN 12/16, HOM-12 65%; NAHB Dec). ⑤ Toll's Florida strength is top-tier mix (South +5% $ on −8% homes; FL not separated) → CORAL informed. Inbox 6 → 0. No band, gate, kill count or score moved. **Will decision required: none.**
+**2026-12-08 PM, catch-up on PROME's relay of Will's 12:39 ET ask, then an evening sweep (homer).** ① **Apartment CMBS loans keep moving to special servicing:** Trepp Nov 9.31% (+9bp, +116bp YoY), a 2026 high again; one loan (Blackjack, ~69bp, status not stated) may carry much of the level: slow worsening, not a break. ② **Asking prices fall mostly by mix:** Realtor.com Nov median −3.0%, $/sqft −1.4%; listings +8.2% from homes sitting. ③ **Demand weak, maybe past its worst pace:** Redfin pending −14.7% YoY (47 of 48 metros); Zillow newly pending −15.6% (Oct −16.8%). ④ **Landlords pay in free months:** Zillow Nov concessions 40.9% (most since Feb-2025) with ZORI +3.1%. ⑤ **Not out at 20:07–21:22 ET:** ICE Oct First Look and Dec Monitor, ATTOM Q3/Sept/Oct, HUD FHA Oct, Toll 10-K, LVR Nov, Texas list. New stop: investors.zillowgroup.com (403). Prior bottom line → `archive/STATUS_rotated_2026-12-08.md`. No band, gate, kill count or score moved. **Will decision required: none.**

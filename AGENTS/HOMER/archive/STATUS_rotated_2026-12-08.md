@@ -144,3 +144,10 @@ Closed-item receipts → `archive/STATUS_rotated_2026-11-24.md`.
 ## BOTTOM LINE
 
 **2026-12-05 ~23:40 ET, ruling-encode session for PROME (homer-e705).** ① **WQ-853 B encoded** (Will 23:29 ET): THESIS.md §7 V7 to V10 and §3 C2 Fannie line. Every GSE channel kill is now checked against Fannie's MF credit provision (no 0.50% precondition; Will's choice against HOMER's recommendation); the provision quarter is the one holding the run's third month, UNGRADED if its filing is not out. No past grade re-graded; C2 GSE stays **0 / 3** (Oct 0.65%). Note: provision rose Q3 ($446M vs $259M), so a kill on a Q3-ending run would grade HALF. ② Inbox 3 → 0 (Treasury-link correction: no old-form use since 12/01; Citizens board 12/09, CORAL's). Prior session's state (ICE Oct First Look not out, C1 UNGRADED from 12/12; Arbor DUS; PMMS 7.21%) stands: `archive/STATUS_rotated_2026-12-05.md`. Thesis 0 of 5 legs, 🔴 holds. No band or level moved. **Will decision required: none.**
+
+
+---
+
+## BOTTOM LINE rotated 2026-12-08 PM (verbatim, the 12:30 ET Toll-cards session)
+
+**2026-12-08 ~12:30 ET, PROME wake on WALTER's two Toll cards (homer, one bounded session).** ① **Builder orders broke in Aug–Oct across price tiers, on the rate rise:** Toll ~+5% YoY through July, then −14.7% (homes) as PMMS went 6.66% → 7.40%; HOV, DHI, LEN down too; NAHB 25. ② **The split is real but narrower than the card said:** on like bases cancellations were Toll 8.4% of signed contracts (flat), HOV 19%, DHI 23%. Luxury buyers defer; entry-level buyers walk. ③ **Still a margin story, not credit:** land and JV impairments rose (~$120M), but Toll's net debt/cap is 10.9%. Land marks reach REGINALD's A&D lane; no new mortgage or MF credit evidence. ④ Pause or lasting? Unproven: the test is orders at a flat ~7.2% rate (LEN 12/16, HOM-12 65%; NAHB Dec). ⑤ Toll's Florida strength is top-tier mix (South +5% $ on −8% homes; FL not separated) → CORAL informed. Inbox 6 → 0. No band, gate, kill count or score moved. **Will decision required: none.**

@@ -56,4 +56,5 @@ Each row is the LAST observation, dated. Reachability changes; re-test before ca
 | MBA (mba.org) | 403 site-wide | `newslink.mba.org`; CalculatedRisk verbatim copies (SECONDARY) |
 | National Mortgage News · American Banker | headline and bullets only (subscription) | sister titles by one author: never two sources |
 | The Real Deal · Las Vegas Realtors | 403 (9/29) · 429 (11/11) | CRE Daily or Yahoo copies · Fox5/News3LV (SECONDARY) |
+| Zillow (zillow.com research · investors.zillowgroup.com) | investors.zillowgroup.com refused the browser-style client 12/08 21:22 ET (HTTP 403) = STOP for that host (WQ-847 B); zillow.com research pages 403 to shell earlier | verbatim release reprints (6ix.com read 12/08) — label the reprint |
 | BEA GDP PDF | no residential row in its text | FRED series; NAHB |
