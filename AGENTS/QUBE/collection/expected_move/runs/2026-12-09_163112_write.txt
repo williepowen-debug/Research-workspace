@@ -1,0 +1,22 @@
+QUBE expected moves, run 2026-12-09T16:31:12-05:00; QQQ.csv last bar 2026-12-09 close 653.69; ledger 14 rows
+  nothing to grade
+
+Head to head (Score reading rule v1: interval-score gap A minus B on common dates; floor DAY 40, WEEK 20; paired t with Holm + Wilcoxon):
+  DAY  STRADDLE vs RV20: 2 common dates, mean gap -1.57 pts | TOO FEW TO SAY (2 of 40); gap NOT READ
+  DAY  STRADDLE vs RV252: 2 common dates, mean gap +0.72 pts | TOO FEW TO SAY (2 of 40); gap NOT READ
+  DAY  RV20 vs RV252: 2 common dates, mean gap +2.29 pts | TOO FEW TO SAY (2 of 40); gap NOT READ
+
+Record (reading rule v2: exact binomial vs 68.3%; DAY floor 20 grades, WEEK 12; continuous grades beside):
+  DAY  STRADDLE 2/2 inside (100%), exact p 1.00, 95% CI 16-100%, detect 55%: 0%, 80%: 0% | mean |sd| 0.40 (0.80), median 0.40 (0.67), beyond 2 sd 0% (4.6%), interval score 3.71 pts | TOO FEW TO SAY (2 of 20)
+  DAY  RV20     2/2 inside (100%), exact p 1.00, 95% CI 16-100%, detect 55%: 0%, 80%: 0% | mean |sd| 0.28 (0.80), median 0.28 (0.67), beyond 2 sd 0% (4.6%), interval score 5.28 pts | TOO FEW TO SAY (2 of 20)
+  DAY  RV252    2/2 inside (100%), exact p 1.00, 95% CI 16-100%, detect 55%: 0%, 80%: 0% | mean |sd| 0.49 (0.80), median 0.49 (0.67), beyond 2 sd 0% (4.6%), interval score 2.99 pts | TOO FEW TO SAY (2 of 20)
+
+Bands from base 2026-12-09 close 653.69; targets: DAY 2026-12-10
+  DAY  STRADDLE -> 2026-12-10 (N=1): ±2.19%  639.35 .. 668.03  [MID]  | straddle $11.45 (raw ±1.75%) strike 654 exp 2026-12-10; call 5.23/5.62 put 5.86/6.18
+  DAY  VXN      -> 2026-12-10 (N=1): UNAVAILABLE  | no ^VXN bar for 2026-12-09 (last 2026-12-08)
+  DAY  RV20     -> 2026-12-10 (N=1): ±2.58%  636.80 .. 670.58  [REALIZED]  | daily sd 2.584% over 20 log returns to 2026-12-09 x sqrt(1)
+  DAY  RV252    -> 2026-12-10 (N=1): ±1.50%  643.91 .. 663.47  [REALIZED]  | daily sd 1.497% over 252 log returns to 2026-12-09 x sqrt(1)
+  HELD (not written): DAY VXN, its base bar has not posted; re-run --write before 20:00, or after 19:45 it is written UNAVAILABLE
+
+appended 3 BAND rows (1 already present)
+  scorecard rebuilt: collection/expected_move/SCORECARD.md

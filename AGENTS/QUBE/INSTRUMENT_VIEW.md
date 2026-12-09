@@ -1,37 +1,32 @@
 # QQQ — instrument view for TERRY
 
-**State: ODDS RE-ANCHORED 2026-12-08 22:3x ET (THESIS v1, 12/08 close) and a 12/09 pre-event read added; call, levels and invalidation unchanged** (prior views verbatim in `archive/INSTRUMENT_VIEW_history.md`). Yahoo daily bars, unadjusted, regular session, unless named. Odds are set in `THESIS.md`, restated here.
+**State: LEAN RESTATED 2026-12-09 17:06 ET after the 12/09 close and Nvidia's 10-Q; call, horizon and invalidation unchanged; odds re-anchor tonight once ^VXN posts** (prior views verbatim in `archive/INSTRUMENT_VIEW_history.md`). Yahoo daily bars, unadjusted, regular session, unless named. Odds are set in `THESIS.md`, restated here.
 
-**Page line (UNSCORED, dated 2026-12-08 16:31 ET):** Still a range of about 640 to 700 to 1/15, near its floor: QQQ closed 649.73 (+0.86%), filling Monday's gap but stalling under the 651 to 653 gap and its 20-day average (657.69). Trend still lower highs; Fed decision Wed 2 p.m. Wrong: a close under 640 as rates or credit break.
+**Page line (UNSCORED, dated 2026-12-09 17:06 ET):** Still a range of about 640 to 700 to 1/15. QQQ closed 653.69 (+0.61%) after a Fed-day swing to 641.40, filling the last gap under the 200-day. Nvidia filed late with material weaknesses, no restatement: the lower-half lean stays. Wrong: a close under 640 as rates or credit break.
 
-**Implies.** The 12/07 drop was chips and Tesla, the other 82 names about flat (OBS-QUB-086); QQQ still trades as a chip fund (P4, SEEN). Since 10/01 seven alternating 3%+ swings, each low lower (OBS-QUB-087, SEEN). QUBE expects the range to hold to 1/15 with the lower half likelier until Nvidia files; Odds (THESIS v1, rule v1 on the 12/08 close 649.73 at ^VXN 30.50): QUB-01 (a 1/15 close at or above 650) 60% (v0 55%); by 12/31 a close at or under 633.93 55% (QUB-02, v0 65%), at or under 608.45 25% (QUB-03, v0 30%), at or above 672.16 55% (QUB-04, v0 45%). ⚠️ At this volatility a close under the range floor before year-end is more likely than not; the view breaks only on a close under 640 as rates or credit break, or any close under 608.45. Alternative: Will's, a lower trend; he plans to add puts into a bounce (construction TERRY's).
+**Implies.** QQQ still trades as a chip fund (P4, SEEN): chips carried the last 40 minutes (OBS-QUB-110). Fed as priced (BOND 16:09 ET): no net direction, the 10-year down 5 bp. **Nvidia** (10-Q 16:41 ET, 0001045810-26-000101; VULCAN grades it): by the pre-event read's own terms an ADVERSE filing (material weaknesses), so the lower-half lean stays; direction is graded at the 12/10 close. ⚠️ After hours ran the other way: QQQ 640.13–657.80, 655.70 at 17:06 ET; Nvidia 123–137 (thin, not a close). Odds (THESIS v1 on the 12/08 close; re-anchor pending): QUB-01 60%; by 12/31 ≤633.93 55% (QUB-02), ≤608.45 25% (QUB-03), ≥672.16 55% (QUB-04); ≤608.45 by 2/25 50% (QUB-05). A filing is rung 4: it sets the regime, it does not move a line. Alternative: Will's, a lower trend (construction TERRY's).
 
-**Horizon.** To 2027-01-15. Box: Nvidia 10-Q by 12/09, FOMC 12/09, CPI 12/10, Nasdaq-100 reconstitution 12/11 (effective 12/21).
-
-**Pre-event read (written 12/08 22:3x ET, before both events; `collection/events/pre-event/2026-12-09_fed-and-nvidia.md`):** a clean Nvidia 10-Q ends the lower-half lean (neutral in the range); an adverse filing or a missed deadline keeps it, and a chip-only fall is not invalidation above 608.45. A Fed hike as priced leaves the view intact; hawkish guidance breaks it only through the down invalidator below.
+**Horizon.** To 2027-01-15. Box: CPI 12/10 08:30 ET; Nasdaq-100 reconstitution 12/11 (effective 12/21).
 
 **Levels** (descriptive; none is a gate or trigger):
 
 | Level | What | Kind |
 |---|---|---|
-| 694.55 | 50-day average, 12/08 | tracked |
-| 685.65 | 200-day average, 12/08 | tracked |
-| ~660 | QUBE positioning flip, 12/08 close run (vendor proxy) | tracked |
-| 657.69 | 20-day average, 12/08; under it since 12/07 | tracked |
-| 651.34–653.39 | unfilled gap CM-QUB-010 (12/08 high 652.18); CM-QUB-017 FILLED 12/08 | frozen |
-| 649.73 | 12/08 close (low 643.97) | frozen |
+| 692.87 | 50-day average, 12/09 | tracked |
+| 685.88 | 200-day average, 12/09 | tracked |
+| 668.03 / 639.35 | 12/10 straddle band edges (±2.19%), the market's price, written 16:31 ET before the filing | tracked |
+| ~659–660 | QUBE positioning flip, 12/09 close run (proxy) | tracked |
+| 656.64 | 20-day average, 12/09 | tracked |
+| 653.69 | 12/09 close (low 641.40); gap CM-QUB-010 FILLED 12/09 | frozen |
+| 650 | largest put strike (12/09 close run) | tracked |
 | 640 | floor of QUBE's range | frozen |
 | 633.93 | 11/25 higher-low close (line A) | frozen |
-| 608.45 | selloff low close, 2026-11-20 (line B) | frozen |
+| 608.45 | selloff low close, 11/20 (line B) | frozen |
 
-**Would invalidate it.** Up: closes over the 200-day with chips leading and the 10-year under 5%. Down: a close under 640 on a day the 10-year is over 5.10 or high-yield spreads widen, before the Fed; under 608.45 the range view is wrong. A chip-only break with rates and credit calm is the P4 branch, not invalidation, until 608.45.
+**Would invalidate it.** Up: closes over the 200-day with chips leading and the 10-year under 5%. Down: a close under 640 on a day the 10-year is over 5.10 or high-yield spreads widen; under 608.45 the range view is wrong. A chip-only break with rates and credit calm is P4, not invalidation, until 608.45.
 
-**Unknown.** Nvidia's 10-Q (VULCAN's). Whether options are cheap (VIOLET's). One vendor; base rates overlap.
+**Unknown.** How the regular session takes the filing, with CPI the same morning; whether options are cheap (VIOLET's). One vendor.
 
-**Evidence, QUBE's own:** positioning 12/08 16:32 ET: NEGATIVE gamma at both horizons, flip ~660, call wall 680, put wall 650 (`collection/positioning/2026-12-08_close/`; ⚠️ free-chain proxy, flip and sign only). Stack 12/08: 2 of 4 DOWN, 0 UP, no fire. Equal weight beat cap weight +4.95% over 63 sessions (^NDXE/^NDX, OBS-QUB-101). 12/09 straddle band ±1.92% (637.24–662.22), the market's price.
+**Evidence, QUBE's own:** positioning 12/09 close: NEGATIVE gamma, flip ~659–660, walls 680 / 650 (`collection/positioning/2026-12-09_close/`; ⚠️ proxy, flip and sign only). Stack 12/08: 2 of 4 DOWN, no fire.
 
-**Research reads used, each the owner's:**
-- **VULCAN** 12/07 10:10 ET (KB-542): FBI report graded, no move; KB-VULCAN-535 (12/04, NT 10-Q, adverse) stands.
-- **VIOLET** 12/07 10:25 ET: RISING_VOL confirmed on Cboe 12/04 (VIX 21.67); event hump into 12/09.
-- **HENRY** QQQ map 2026-11-19 (Cboe): flip 668/669, NEGATIVE; QUBE's read beside it, not merged.
-- **Rates:** 10-year 5.01 (Treasury 12/07, via HENRY STATUS); BOND not consulted.
+**Research reads used, each the owner's:** VULCAN KB-535 (12/04, NT 10-Q, adverse) stands, filing grade pending; BOND 12/09 16:09 ET (dots as priced); VIOLET 12/09 13:0x ET (skew: Nvidia event priced as size, not direction); HENRY QQQ map 11/19 (flip 668/669), beside, not merged.

@@ -1,22 +1,21 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-09 09:2x EST (closeout: evening and overnight session; THESIS v1, pre-event read, overnight R1/R2, QUB-05).** Prior: 2026-12-08 22:3x EST (evening checkpoint). Settled close 649.73 (+0.86%). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.
+**Last Updated: 2026-12-09 17:0x EST (Will's window: Fed-day close work, Nvidia 10-Q filed 16:41 ET; odds re-anchor pending ^VXN).** Prior: 2026-12-09 09:2x EST (closeout). Settled close 653.69 (+0.61%). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.
 
 ## Current judgment
 
-**12/08: QQQ closed 649.73 (+0.86%) [Yahoo daily bar, regular session, settled], filling Monday's gap (CM-QUB-017 FILLED, CM-QUB-018) but stalling under the 651.34–653.39 gap (CM-QUB-010; high 652.18) and the 20-day average (657.69).** The day: a small gap up, a rejection at 652.18 by 09:50, a low 643.97 at 11:04 above Monday's 642.15, then a climb carried by Microsoft, Meta and Amazon, chips joining after 14:20 (OBS-QUB-090..092, -096).
+**12/09: QQQ closed 653.69 (+0.61%) [Yahoo daily bar, settled] after a Fed-day swing: 651.85 at 13:55, 641.40 at 15:21 on heavy volume, then +1.9% into the bell, chips leading (OBS-QUB-110). Gap CM-QUB-010 FILLED (CM-QUB-019). Fed +25 bp, 12-0, 2027 median 4.6: AS PRICED (BOND 16:09 ET); 10-year 4.94. Nvidia 10-Q filed 16:41 ET: material weaknesses, no restatement (ADVERSE by the pre-event read's terms); after hours QQQ 640.13–657.80, 655.70 at 17:06 ET.** 12/08: closed 649.73 (+0.86%).
 
 - **What QUBE expects (to 2027-01-15):** unchanged, a range of roughly 640 to 700, near its floor, lower highs still the trend. Odds re-anchored 22:3x ET on the 12/08 close (THESIS v1, below).
 - **Why:** history from this depth leans up (^NDX 10–15% under the high: 21 sessions later higher 66%, median +2.5%, n 844 overlapping); the selling is chips, not the market: corrected inside-Nasdaq breadth, equal weight over cap weight +4.95% over 63 sessions (96th pctile, ^NDXE/^NDX, OBS-QUB-101), SMH/QQQ 63-session −18.81% (0th pctile); the stack does not fire.
 - **The meaningful alternative (Will's, 12/07 16:47 ET):** the trend continues lower; he expects a bounce first and plans to add puts into it (construction TERRY's).
 - **What would change QUBE's mind:** up, closes over the 200-day (685.65) with chips leading and the 10-year under 5%; down, a close under 640 as rates or credit break, and under 608.45 the range view is wrong.
-- **Box:** Fed decision Wed 12/09 14:00 ET (Q20: the 13:30-to-close stretch on decision days about twice the usual size over 23 meetings, TOO FEW TO SAY, OBS-QUB-098); Nvidia 10-Q by 12/09; CPI 12/10; reconstitution 12/11.
-- **Pre-event read (written 22:3x ET 12/08, before both events, commit adca549b4e; `collection/events/pre-event/2026-12-09_fed-and-nvidia.md`):** clean 10-Q: up next session, chips leading, the lower-half lean lapses; adverse filing: down, chips leading, view intact above 608.45 unless rates or credit break; missed deadline: down modestly, lean stays. Fed hike as priced: no net direction, a large late swing; hawkish guidance or a half point: down, the view breaks only on a close under 640 with the 10-year over 5.10% or credit widening; a hold: up.
-- **Not known:** Nvidia's 10-Q (VULCAN's; not on EDGAR at 22:32:57 ET 12/08, QUBE check); whether options are cheap (VIOLET's). One vendor. Tesla's 12/07 fall: resolved, company-specific (8-Ks, OBS-QUB-088; DOCKET line 1506 RESOLVED, no owner).
+- **Box:** CPI Thu 12/10 08:30 ET (with the Nvidia reaction, the same session); Nasdaq-100 reconstitution announced Fri 12/11 after the close. The 12/09 pre-event read is graded in `collection/events/pre-event/2026-12-09_GRADE.md`: Fed half RIGHT (row 1, as priced); Nvidia half ADVERSE, direction PENDING to the 12/10 close.
+- **Not known:** how the regular session takes the filing (VULCAN grades the filing; after-hours moves are thin); whether options are cheap (VIOLET's). One vendor.
 
 **Base case and odds (`THESIS.md` v1, re-anchored 2026-12-08 22:3x ET by rule v1 on the settled 12/08 close 649.73 at ^VXN 30.50; Will 2026-12-07 15:11 ET):** by 12/31 a close at or under 633.93 **55%** (QUB-02, v0 65%), at or under 608.45 **25%** (QUB-03, v0 30%), at or above 672.16 **55%** (QUB-04, v0 45%); QUB-01 (1/15 at or above 650) **60%** (v0 55%, first 65%). New 12/09 00:5x ET (overnight R1, PROME on Will's 00:44 ET word): **QUB-05**, a close at or under 608.45 by 2027-02-25 (P12's window) **50%**, P12's 70.6% beside at weight 0. Per-view figures `collection/odds/RESULT_2026-12-08.txt`. ⚠️ A judgment rule, not a calibrated forecast. **Own miss, corrected:** the rule re-anchors at each settled close (KREW does it daily); the 12/08 re-anchor was skipped at the 20:4x closeout and run at 22:31 ET. The routine order below now carries it.
 
-**Expected moves (Will 2026-12-07 10:35/10:36 ET, option A):** first grades 12/08 all INSIDE (straddle +0.48 sd, RV20 +0.32, RV252 +0.58; one day, one move). 12/09 bands: straddle ±1.92% (637.24–662.22), RV20 ±2.58%, RV252 ±1.50%; VXN UNAVAILABLE (EM-QUB-0011: bar posted after the 19:45 cutoff). **Scorecard** `collection/expected_move/SCORECARD.md`, rebuilt from the ledger by every run (Will 19:37 ET). **Score reading rule v1** (Will 20:04 ET "yes"): sources ranked head to head only after 40 common days (20 weeks), paired t with Holm plus Wilcoxon; QQQ's own history showed 20-day stretches point the wrong way about a quarter of the time (`collection/studies/2026-12-08_score-readability/`). Coverage floor still 20 DAY grades (about 1/6).
+**Expected moves (Will 2026-12-07 10:35/10:36 ET, option A):** 12/09 bands all INSIDE (move +0.61%: straddle +0.32 sd, RV20 +0.24, RV252 +0.41); record 2 of 2 inside per source, TOO FEW TO SAY. **12/10 bands** (base 653.69, written 16:31 ET, before the filing): straddle ±2.19% (639.35–668.03), RV20 ±2.58%, RV252 ±1.50%; VXN HELD for its bar. **Day-by-day straddle split** (new, descriptive, never graded; PROME 170de28971; `collection/expected_move/term_split.py`): 12/10 alone ±1.75%, 12/11 adds ±1.53%, to 12/14 adds ±1.66% (weekend and the reconstitution announcement). Scorecard `collection/expected_move/SCORECARD.md`; reading rule v1 (40 common days) and the 20-grade coverage floor unchanged.
 
 ## Chart and relationships (SET 1, 2026-12-02; ledger `workbook/CHART_MARKS.tsv`, readings `workbook/RELATIONSHIPS.tsv`)
 
@@ -24,7 +23,7 @@
 
 ## Options positioning (QUBE's own read; runs in `collection/positioning/`)
 
-**12/08 close run, 16:32 ET (`collection/positioning/2026-12-08_close/`):** NEGATIVE at both horizons (≤14 days −2.0 $B per 1%, ≤35 days −2.3), flip ~660 (from 663–664 on 12/07), call wall 680, put wall 650 with spot at it. Run 6 (12/07 close): flip 663–664. ⚠️ Vendor-chain proxy (Cboe blocked since 11/20): flip and sign only. Older runs in `archive/STATUS_history.md`.
+**12/09 close run, 16:06 ET (`collection/positioning/2026-12-09_close/`):** NEGATIVE at both horizons (−1.2 $B per 1% each, about half the 12/09 midday read), flip ~659–660, put wall 650 clean, call wall 680 (14d near-tie band 650–680). Run 7 (12/09 12:41 ET, intraday): flip 662–663. Run 6 (12/08 close): flip ~660. ⚠️ Vendor-chain proxy (Cboe blocked since 11/20): flip and sign only.
 
 ## Patterns forming
 
@@ -97,9 +96,9 @@ Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUE
 
 ## Next trigger
 
-**Next session (written 2026-12-08 20:4x EST):**
-- **12/09 after the close (Fed day):** routine.py, options_daily.py, positioning, stack, **re-anchor the odds (`collection/odds/base_odds.py 15 633.93 608.45 672.16 --at 25 650`, once ^VXN posts; new version if a line moves 5 points)**, `expected_move.py --grade` then `--write` (the scorecard rebuilds itself; the VXN band needs its bar by 19:45). Bands are graded inside or outside and by miss size only, never direction (PROME correction 22:32 ET); direction is graded against the pre-event read. Choose the next question from what the events leave unexplained (CATO). WEEK bands after Friday 12/11's close.
-- **Nvidia 10-Q by 12/09; FOMC 12/09 14:00 ET; CPI Thu 12/10; Nasdaq-100 reconstitution Fri 12/11 (4A grades 12/11 and 12/22).** Re-read the view after the 10-Q.
+**Tonight and next session (written 2026-12-09 17:0x EST):**
+- **Tonight, once ^VXN posts its 12/09 bar (last night after 19:45 ET):** routine.py (as-of 12/09: marking states, readings, charts), the stack, the odds re-anchor (`collection/odds/base_odds.py 15 633.93 608.45 672.16 --at 25 650`, plus line D), and `expected_move.py --write` for the held VXN band before 20:00 ET (after 19:45 it is written UNAVAILABLE).
+- **12/10 after the close:** grade the Nvidia half of the pre-event read (direction, against the 12/10 close; CPI the same morning) and the 12/10 bands; term split again. **12/11 after the close:** WEEK bands; the reconstitution announcement (4A grade).
 - Still open: Q2 blocked; Direxion refused (Cloudflare challenge, 12/08): blocked for good, QQQE's index tie rests on vendor prices only.
 - Offers to Will unanswered: a plain-English base-case page; the research report as a browser page; testing the Zarattini VWAP paper on QQQ with costs (his word needed); registering his bounce view as his own scored call.
 - **Whiteboard for Will:** https://claude.ai/artifact/XJbBfxUmFe6UA46T9vET9n (not yet moved past 12/07).
