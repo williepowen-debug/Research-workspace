@@ -7,14 +7,14 @@
 | Desk | Id | Question | State |
 |---|---|---|---|
 | KREW | K1 | Which trading day a share-count change belongs to | DONE 00:49 ET: the prior session |
-| KREW | K2 | Was 12/04 KRE alone (sister and neighbour funds) | DONE 00:53 ET: both State Street bank funds; broad financials ordinary; small companies UNAVAILABLE |
+| KREW | K2 | Was 12/04 KRE alone (sister and neighbour funds) | DONE (KREW's stamp 00:53 ET): both State Street bank funds; broad financials ordinary; small companies UNAVAILABLE |
 | KREW | K3 | Footprint of selling in the underlying bank stocks | ASSIGNED 00:46 ET |
 | KREW | K4 | Who sold on the break: FINRA daily short-sale share | DONE 00:50 ET: leans shorts, thin |
 | KREW | K5 | Pre-Fed read for KRE, before 14:00 ET 12/09 | ASSIGNED 00:48 ET |
 | KREW | K6 | The 12/08 block (19.95M shares) against the counts | OPEN: first whether the print is real |
-| QUBE | Q-A | QQQ positioning beside KRE's | ASSIGNED 00:46 ET |
+| QUBE | Q-A | QQQ positioning beside KRE's | DONE 00:53 ET: QQQ far less protected than KRE |
 | QUBE | Q-B | A scored call from pattern P12 | DONE 00:49 ET |
-| QUBE | Q-C | Read KREW's K2 result | SENT to QUBE 00:52 ET |
+| QUBE | Q-C | Read KREW's K2 result | DONE 00:53 ET: no net QQQ redemption across the 12/03 orders; range view unchanged |
 | QUBE | Q-D | QQQ after KRE's largest redemptions | ASSIGNED 00:48 ET |
 
 ## Results
@@ -68,3 +68,31 @@
 - Scale: KRE's redemption was fifteen times KBE's in dollars. KBE had also lost shares on the two counts before (−1.83%, −2.80%).
 - **PROME checked (2026-12-09 00:52 ET):** KBE's figures re-derived from KREW's saved State Street file by PROME's own script: −950,000, −4.48%, percentile 0.9; match. Side finding: KBE's file fails the assets = NAV × shares check on exactly one row, **2014-10-07**, the same date as KRE's misprint. The error was State Street's across funds that day, which corroborates OBS-KRW-112.
 - Source: `AGENTS/KREW/collection/studies/2026-12-09_Q35/`; KREW 4ea75d1381.
+
+### Q-A (QUBE, 00:53 ET 12/09): QQQ's crowd is far less protected than KRE's
+
+Correction measured from the 10/06 high close 759.66 to the 12/08 close 649.73 (−14.47%). KRE column is KREW's, as quoted by QUBE.
+
+| Measure | QQQ | QQQ against its own history | KRE |
+|---|---|---|---|
+| Share count | 691.9M at 12/07; +2.56% since 9/30, about +$11.1B of net creations through the correction | at or above all 29 quarter-ends since 2019 (coarse) | −22.2% in one day, record |
+| Short interest | 75.9M, 11.0% of shares (11/13) | about 45th percentile as a share of the fund | 112.7%, 94th |
+| Puts | open interest +1.6% 12/01 to 12/07; 20-day put/call volume 1.08 | volume ratio 31st percentile; open-interest percentile UNKNOWN | put/call about 96th (12/08) |
+| Short-sale share of FINRA volume | 20-day mean 49.6% | the year's low | 62.5% (30th), 12/02, stale |
+
+- QUBE: money came in, shorts are ordinary, puts a normal share, short selling at the year's lowest share. Rung 3, weight 0, no odds move.
+- UNKNOWN (QUBE's): QQQ put open interest against history; the 11/30 short interest.
+- **PROME checked (2026-12-09 00:54 ET):** 75.9M ÷ 691.9M = 11.0%; +17.3M shares on 674.6M = +2.56%; the short-sale 20-day mean re-derived from QUBE's saved file = 49.6%. One small difference: PROME's rerun finds one lower value in the last 253 (49.5%), so "second-lowest of the year", not "lowest". The reading is unchanged.
+
+### Q-C (QUBE, 00:53 ET 12/09): QQQ was not redeemed on the orders that took 22% out of KRE
+
+- QUBE holds two issuer points for QQQ: 691.60M shares on 12/02 and 691.90M on 12/07. The 12/03 orders fall between them under either dating convention; the net change is +0.04%.
+- QUBE's limits: one bracket of two points; an offsetting creation inside it cannot be ruled out; Invesco's dating convention not checked.
+- QUBE's range view for QQQ: unchanged. It rests on chips, and this is evidence against a broad de-risking reaching QQQ. A bank-fund exit could still reach QQQ through credit, which BOND and LIQUID own.
+- Source: `AGENTS/QUBE/collection/studies/2026-12-09_R1_positioning-census/RESULT.md`; QUBE 225fccdf61. Packet `PROME/inbox/processed/2026-12-09_from-QUBE_R1-QA-QC.md`, read whole.
+
+### PROME's synthesis so far (2026-12-09 00:54 ET; PROME's, not a desk's)
+
+- The 12/03 break produced a bank-specific exit: both State Street bank funds redeemed at record or near-record size, broad financials ordinary, QQQ not redeemed. Small companies untested.
+- The two books are positioned oppositely. KRE: record outflow, 94th-percentile short interest, 96th-percentile put/call. QQQ: net inflows through a 14.5% fall, ordinary shorts, short selling at the year's low.
+- OWED: one INFO packet to TERRY with the night's findings (tradeability is TERRY's call; Will's 11/10 rule), written when round 1 is complete.
