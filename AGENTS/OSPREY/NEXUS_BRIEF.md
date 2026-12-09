@@ -2,7 +2,7 @@
 
 **Status:** Elevated, active Russia/Ukraine energy campaign. **2026-12-05: scores 5 / 4 / ⚪1 — C2 stepped down 5→4, dated 11/25, on Will's WQ-835 A.** 2026-12-04: C2 step-down price test MET (Bloomberg 4-wk 3.92 to 11/22). Refinery strikes resumed (TANECO 12/03); Temryuk port 12/04 (provisional C2). S&P: >60% of refining offline end-November.**
 **Domain:** Russia/Ukraine military and energy-infrastructure evidence; prices owned by BRENT.
-**As of:** 2026-12-07 (Mon) 09:37 EST (from `date`) (osprey-36de, due-row wake D:L1208 on PROME prome-01) | **STATUS commit: `98ff21a2d0`**
+**As of:** 2026-12-07 (Mon) 09:37 EST (from `date`) (osprey-36de, due-row wake D:L1208 on PROME prome-01) | **STATUS commit: `2886f07663`**
 🆕 **2026-12-07 (osprey-36de) — no mark, band, gate or threshold moved; +0 strike rows; swept mark stays 11/29 BOUNDED (Palaemon 30 Nov–6 Dec unpublished):**
 1. **HAWK — OSP-12 RESOLVED CONFIRMED (KB-372):** on HAWK's 11/27 limb-2 grade ((c), eaad1fcb4d) and the C3 kill written that day; scored 60% (first call 50%). Letter defect: "HAWK writes" names the wrong scribe; strict reading = unscored, never FAILED. Packet sent 12/07.
 2. **BRENT/HAWK — claims, scoring nothing (KB-374, KB-375):** Ukraine's C-in-C 12/06: 57% of refining offline (belligerent, not an aggregate) and oil production named as the next target set; Navy spokesman 12/07: Azov ports virtually cut off. No new Russian oil-asset strike found 12/05–12/07.
