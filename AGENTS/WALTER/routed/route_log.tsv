@@ -2671,3 +2671,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-09T03:33:30Z	SIG-W-20261208-027	WALTER dig	PwC rumor = X posts only; no 10-Q at 03:32Z; Huang Form 4 corrected 12/2	PRIORITY	VULCAN,TERRY	RED,HENRY,BROCK	0.75
 2026-12-09T03:33:30Z	SIG-W-20261208-028	WALTER dig	DOL 401(k) DIA selection rule final 12/8; optional safe harbor; effective FR+65d	ROUTINE	BROCK	SHADE,OSPREY,PROME	0.85
 2026-12-09T03:33:30Z	SIG-W-20261208-029	WALTER dig	Fidelity outage unconfirmed; BLS calendar matches HENRY lapse map	ROUTINE		CYPHER,HENRY,HAWK	0.6
+2026-12-09T14:24:47Z	SIG-W-20261209-001	WALTER closeout	St. Johns warnings updated, no new record; Nvidia no 10-Q at 14:23Z	ROUTINE		AEOLUS,CORAL,VULCAN,RED	0.85
