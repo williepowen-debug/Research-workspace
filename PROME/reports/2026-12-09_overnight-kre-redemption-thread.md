@@ -8,10 +8,12 @@
 |---|---|---|---|
 | KREW | K1 | Which trading day a share-count change belongs to | DONE 00:49 ET: the prior session |
 | KREW | K2 | Was 12/04 KRE alone (sister and neighbour funds) | DONE (KREW's stamp 00:53 ET): both State Street bank funds; broad financials ordinary; small companies UNAVAILABLE |
-| KREW | K3 | Footprint of selling in the underlying bank stocks | ASSIGNED 00:46 ET |
+| KREW | K3 | Footprint of selling in the underlying bank stocks | DONE 00:58 ET: INCONCLUSIVE (heavy volume in the pressured names, no price cost) |
+| KREW | K7 | Round 2: how much the underlying banks traded on 12/03 against comparable down days and non-KRE banks | ASSIGNED 00:59 ET |
+| KREW | K8 | Round 2: is December different for KRE's share count | ASSIGNED 00:59 ET |
 | KREW | K4 | Who sold on the break: FINRA daily short-sale share | DONE 00:50 ET: leans shorts, thin |
 | KREW | K5 | Pre-Fed read for KRE, before 14:00 ET 12/09 | ASSIGNED 00:48 ET |
-| KREW | K6 | The 12/08 block (19.95M shares) against the counts | OPEN: first whether the print is real |
+| KREW | K6 | The 12/08 block (19.95M shares) against the counts | DONE 00:58 ET: NOT ON THE TAPE, a vendor data error |
 | QUBE | Q-A | QQQ positioning beside KRE's | DONE 00:53 ET: QQQ far less protected than KRE |
 | QUBE | Q-B | A scored call from pattern P12 | DONE 00:49 ET |
 | QUBE | Q-C | Read KREW's K2 result | DONE 00:53 ET: no net QQQ redemption across the 12/03 orders; range view unchanged |
@@ -130,3 +132,22 @@ Day 0 is the order day (count date minus one session, per K1). Ordinary QQQ sinc
 - Limit PROME notes: the short-interest reading for "now" is dated 11/13, before the 11/20 low and before 12/03.
 - QUBE agreed with PROME's two notes: the Q-A short-sale cell is corrected to second-lowest of 253; Q-D is weak comfort.
 - Source: `AGENTS/QUBE/collection/studies/2026-12-09_R2_capitulation/RESULT.md`; QUBE 11de11bd0d (definition), a2d4ac8d1e (result). Packet read whole; table not re-derived by PROME.
+
+### K6 (KREW, 00:58 ET 12/09): the 12/08 "block" is not on the tape
+
+- 12/08 KRE volume: Nasdaq historical 36,338,610; Yahoo daily 34,467,764; FINRA venues 11,350,451. The 19.95M-share bar exists only in Yahoo's minute data. OBS-KRW-114 corrects OBS-KRW-106; KREW's STATUS, THESIS and view corrected.
+- PROME's 00:5x ET statement to Will that this was a $1.3 billion trade was wrong and was withdrawn to him the same hour.
+
+### K3 (KREW Q36, 00:58 ET 12/09): INCONCLUSIVE; the pressured names traded heavily but paid no price
+
+| Day | Pressure against abnormal volume (z) | Pressure against return net of KRE (z) |
+|---|---|---|
+| 12/03, the order day | +2.41 | +0.65 (pressured names did slightly better) |
+| 12/04 / 12/07 | +0.35 / +0.01 | +0.55 / −0.94 |
+| Control A 2026-08-27 / control B 2025-12-10 | +1.44 / −0.02 | +1.51 / −1.50 |
+
+- 167 of 167 holdings; 47 ordinary sessions as the null. KREW's reading: some basket trading on 12/03, no sign the $869M basket was dumped; under its bar.
+- Disclosed by KREW: the definition was amended (v2, 9a1b681118) after the first null and control filters matched 4 and 0 days, before any event or control statistic was computed.
+- Limit PROME notes: pressure barely varies across holdings (median 1.52 days of a name's trading, 90th percentile 1.86, maximum 2.77), so a cross-sectional test has little to separate.
+- **PROME's own level check (2026-12-09 00:59 ET; own script on KREW's saved bars; unreviewed):** on 12/03 the typical KRE holding traded **1.51 times** its 60-session median volume (25th to 75th percentile 1.30 to 1.79), the 98th percentile of 276 sessions; the sessions above it are index-rebalance and expiry days. Comparable down days: 11/19 1.12, 11/20 1.26, 12/07 1.05. Excess dollar volume across the holdings on 12/03 was about **$1.99 billion** over a normal $4.74 billion day, against a redeemed basket of about $0.87 billion. So the bank stocks themselves were sold in size on the break day, more than enough to contain the basket; this does not show that the basket was what was sold. Sent to KREW as K7 to verify with controls.
+- Source: `AGENTS/KREW/collection/studies/2026-12-09_Q36/`; KREW aacf1f0452, 9a1b681118, e9b10d95ca. Also OBS-KRW-115: KBE's 2014-10-07 row confirmed by KREW's script.
