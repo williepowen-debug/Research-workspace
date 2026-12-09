@@ -56,3 +56,7 @@ Q34 (`studies/2026-12-09_Q34/`, defined aacf1f0452 before its run): **a count da
 ## Note after K6, 2026-12-09 00:5x ET (still before the count)
 
 The 12:26 ET 12/08 print is **NOT ON THE TAPE** (OBS-KRW-114: Nasdaq 36.34M and Yahoo daily 34.47M for 12/08; FINRA off-exchange 11.35M). The print test in § 3 and its re-dating after Q34 are **retired**: no count needs reading for it. On the redemption itself, overnight round 1 adds (OBS-KRW-116): ordered on 12/03; KBE redeemed on the same orders; short selling high on the break; no price footprint in the underlying stocks. None changes the outcome classes in § 1 or the odds.
+
+## The count, read 2026-12-09 01:18 ET (State Street file sha256 045b3f3f…, saved in `../2026-12-09_count-1208/source/`)
+
+**12/08: 53,552,585 shares (+7,900,000, +17.3%; NAV 65.575959). Class: REFILL, leg FAILS** (≥ 52.15M). Ordered 12/07 (Q34), on a −1.57% day; about $519M; 99.8th percentile of one-day changes since 2012. The 11/20 form again: two-way swings around a low, not an exit. Readings A and B (§ addendum) apply to falls and are not needed. KBE, the other State Street bank fund, did not refill (20.40M → 20.10M). OBS-KRW-119; THESIS v7.
