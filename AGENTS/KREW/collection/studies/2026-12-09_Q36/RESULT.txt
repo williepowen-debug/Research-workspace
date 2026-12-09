@@ -1,0 +1,14 @@
+Q36 run. 167 of 167 holdings usable; base window 2026-08-20 to 2026-11-12 (60 sessions)
+Pressure (KRE slice / median daily dollar volume): median 1.52 days of trading, 90th pct 1.86, max 2.77 (CWBC)
+Null: 47 ordinary sessions; S_vol mean +0.013 sd 0.162; S_ret mean +0.057 sd 0.177
+Control A (ordinary): 2026-08-27 (KRE volume 10.8M); control B (heaviest trading, no redemption): 2025-12-10 (KRE volume 25.0M)
+  EVENT      2026-12-03  KRE -2.09% vol  47.4M | S_vol +0.405 z +2.41 | S_ret +0.172 z +0.65
+  EVENT      2026-12-04  KRE -0.37% vol  27.7M | S_vol +0.070 z +0.35 | S_ret +0.156 z +0.55
+  EVENT      2026-12-07  KRE -1.57% vol  17.5M | S_vol +0.014 z +0.01 | S_ret -0.109 z -0.94
+  descr.     2026-12-08  KRE -0.14% vol  34.5M | S_vol +0.003 z -0.06 | S_ret +0.050 z -0.04
+  11/20 ctrl 2026-11-19  KRE -1.79% vol  25.3M | S_vol +0.123 z +0.68 | S_ret +0.303 z +1.39
+  11/20 ctrl 2026-11-20  KRE -1.36% vol  21.1M | S_vol +0.262 z +1.53 | S_ret +0.283 z +1.28
+  11/20 ctrl 2026-11-23  KRE +1.79% vol  21.1M | S_vol +0.025 z +0.07 | S_ret -0.222 z -1.58
+  control A  2026-08-27  KRE -0.31% vol  10.8M | S_vol +0.247 z +1.44 | S_ret +0.325 z +1.51
+  control B  2025-12-10  KRE +3.46% vol  25.0M | S_vol +0.011 z -0.02 | S_ret -0.208 z -1.50
+LABEL: INCONCLUSIVE

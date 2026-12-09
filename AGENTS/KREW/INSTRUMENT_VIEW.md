@@ -27,7 +27,7 @@ Dealer positioning: none (HENRY's). Implied volatility: not read (VIOLET's).
 
 **What would invalidate the view:** a close above $68.54 by the 12/10 close (the break was noise). KRE rising on yield-up days more than once. **Shares falling with price and KBWB without refilling (an exit): first leg met 12/04; 12/07 count no refill; the 12/08 count (~12/09) decides it** (the 11/20 drop refilled within two counts). The KRE–KBWB correlation under 0.75 (0.892 at 12/08). A bank-specific event (REGINALD): these odds do not cover it.
 
-**What remains unknown:** who redeemed and why (a State Street count cannot say; a single holder, a hedge unwind or dealer activity around share lending would look the same); a 19.95M-share print at 12:26 ET 12/08 that Yahoo's daily bar leaves out (unverified); whether put openers bought or sold; the 12/18 rebalance names.
+**What remains unknown:** who redeemed and why (a State Street count cannot say; a single holder, a hedge unwind or dealer activity around share lending would look the same); whether put openers bought or sold; the 12/18 rebalance names.
 
 **Inputs, named:** REGINALD 12/05 21:48 ET: no bank cause; bank credit absent through 12/11 about 70% (its unscored view). HENRY 12/02: bands NOT FIRED.
 

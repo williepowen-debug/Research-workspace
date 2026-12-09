@@ -52,3 +52,7 @@ Q34 (`studies/2026-12-09_Q34/`, defined aacf1f0452 before its run): **a count da
 - The 12/04 count's −13.0M is the orders of **12/03**, the break day (relative volume 2.93).
 - The 12/07 count (+0.15M) is the orders of 12/04; the **12/08 count is the orders of 12/07**. The refill test still reads "two counts after the redemption", unchanged.
 - **The 12:26 ET 12/08 print test above is misdated:** a creation or redemption tied to a 12/08 trade would appear in the count dated **12/09** (posted about 12/10), not 12/08. The print test moves to that count with the same cuts (a change of 15M or more either way consistent; under 5M not; between UNDECIDED). The 12/08 count says nothing about the print.
+
+## Note after K6, 2026-12-09 00:5x ET (still before the count)
+
+The 12:26 ET 12/08 print is **NOT ON THE TAPE** (OBS-KRW-114: Nasdaq 36.34M and Yahoo daily 34.47M for 12/08; FINRA off-exchange 11.35M). The print test in § 3 and its re-dating after Q34 are **retired**: no count needs reading for it. On the redemption itself, overnight round 1 adds (OBS-KRW-116): ordered on 12/03; KBE redeemed on the same orders; short selling high on the break; no price footprint in the underlying stocks. None changes the outcome classes in § 1 or the odds.
