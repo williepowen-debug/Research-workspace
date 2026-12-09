@@ -1,0 +1,49 @@
+RESEARCH-INTAKE scan — 2026-12-09 14:53Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-09T14:53:09Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 144 (trailing median 72 over 10 batches)
+  OK   data/2026-12-09/news.json: 0 of 164 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-09/news.json was rewritten by the collector after --mark (fingerprint b6cd64ea2680 -> 5d776c5b083e): re-scanning it whole; read its ordinary headlines too
+
+[news batches scanned — 1: 2026-12-09..2026-12-09]  (catch-up from last_marked_batch data/2026-12-09/news.json)
+
+[NEW breaches to ROUTE — 3]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [1 NEW_ALERT]
+      1 NEW_ALERT item(s) — read data/2026-12-09/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [7 NEW_WATCH]
+      7 NEW_WATCH item(s) — read data/2026-12-09/news.json
+  PRIORITY  ACTION -> SHADE  [WATCH_HIT [SHADE:'Clear Spring Life']]
+      Delaware Life, Clear Spring Annuity Class Action Lawsuit - openclassactions.com
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 4 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:796dbd31e1e5  1 row(s), 2026-12-09..2026-12-09
+      Boost Run: Why This 90% Crash Is A Value Trap, Not A Turnaround Play - Seeking Alpha
+      https://news.google.com/rss/articles/CBMitAFBVV95cUxNVWNJTkUxMWw0Nmtpd1VwNjFRTWd2UVFsamxrWTdlYU9IWnVXTl9pRmJoa0hsQ1p0OFR4NGlySF9qWEpPWnVWa0VZSFJoWFNWRG05bFFDbGpNcXFzb05odWo4Z0FYdjVoVmlJdjZ4TzN3WFI1RmpLaE96SUg4T2U0TGNEWHljZjVBUlN0alUxWjZCRzVMMzR4MjRNXzJBSUpENXZBNlN3OVNYZUVZcUpNUzFpRmo?oc=5
+  gpu:06874f52d62c  1 row(s), 2026-12-09..2026-12-09
+      Strong Demand Keeps Hyperscalers in Buildout Mode | Morningstar Nordics - Morningstar
+      https://news.google.com/rss/articles/CBMirAFBVV95cUxPUDJwOEVoVkxpbUc0U1hsSmtVMklTS2J2amJiNjRwWGp3bEhMYVBMUWVRamhZZW9uTGozMDJOZ0ZjOXhtQVZtTE44Z3M4UEdwNDQwWVZIOEZNeXBLU19DLW9GOVowQVZSb200TzJVZmU3S1VVUHZIa1dDUWxLQ0psNm5YWG5JYlIxNHA4N1lIV1dpaERaVEl0b1B1NkNjWVBocXN3OVM4T01mb3pa?oc=5
+  gpu:fe3136742f13  1 row(s), 2026-12-09..2026-12-09
+      CoreWeave Shares Fall to About $48 as Debt Concerns Persist - www.tokenpost.com
+      https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hLU4wNVBvTU9hWDRjdDAzUWg4YVRxTW5OM1FJMDV0Y0o5dTJ4d2x3ZE5Xak9Xc19wZm42U2xMcGZnTVhxQ1ZUT1drZ1ZSOUtZc1BfS19lRTU?oc=5
+  gpu:da4aea16698d  1 row(s), 2026-12-09..2026-12-09
+      VinFast sets up 41st shop in PH - Zig Wheels
+      https://news.google.com/rss/articles/CBMic0FVX3lxTE15UUdrMEFBTnBDcGg3R21RMkdSX2x4eTJaUTRlbUtzLWNQeTVTQjl3OXlid3RjMXpvUDB1b0dsNVRwdWJBQndCczJpVE5iTTUxVV9DSnBfeXppVmRKa3dNS1BwRElycnBocUFXdXRMd21xdEk?oc=5
+
+[suppressed — still-true, already seen — 5]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=363.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=363bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:META_2026_12_08_5_02_  (META 2026-12-08 ['5.02'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-09/news.json  5d776c5b083e
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-09/news.json --receipt e9b9784dc632

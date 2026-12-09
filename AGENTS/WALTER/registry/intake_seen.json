@@ -6,14 +6,10 @@
     "edgar:META_2026_12_08_5_02_": "2026-12-09T01:44:11Z",
     "news:NEW_ALERT:data/2026-12-09/news.json": "2026-12-09T01:44:11Z",
     "news:NEW_WATCH:data/2026-12-09/news.json": "2026-12-09T01:44:11Z",
-    "news:WATCH_HIT:20d93f284313": "2026-12-09T01:44:11Z",
-    "news:WATCH_HIT:3d458fa4f2bc": "2026-12-09T01:44:11Z",
-    "news:WATCH_HIT:a3f393251c43": "2026-12-09T01:44:11Z",
-    "news:WATCH_HIT:939e7ff6699b": "2026-12-09T01:44:11Z",
-    "news:WATCH_HIT:4157c9b77cca": "2026-12-09T01:44:11Z"
+    "news:WATCH_HIT:87f3cfdebbb8": "2026-12-09T14:58:46Z"
   },
-  "updated": "2026-12-09T01:44:11Z",
+  "updated": "2026-12-09T14:58:46Z",
   "last_marked_batch": "data/2026-12-09/news.json",
-  "last_marked_sha": "b6cd64ea2680",
-  "last_marked_commit": "35dc2791f5f0af3bff6059fc6689f0ec9283fbca"
+  "last_marked_sha": "5d776c5b083e",
+  "last_marked_commit": "508230cc65a7a0e3d527ff7fb7e03c879dc4c277"
 }

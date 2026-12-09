@@ -1,0 +1,21 @@
+{
+ "schema": 2,
+ "staged_at": 1796827890.9993513,
+ "items": [
+  {
+   "id": "2130652936279884060",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2130259018320896377",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  }
+ ],
+ "stage_id": "bdd52ce18dd045aebd603ea86feb3d16"
+}

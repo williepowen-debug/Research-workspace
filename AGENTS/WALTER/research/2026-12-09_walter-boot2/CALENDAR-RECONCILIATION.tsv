@@ -1,0 +1,4 @@
+series	period	release_utc	source	state	evidence
+China NBS CPI and PPI	Nov 2026	2026-12-09T01:30Z (ZHAO STATUS line 127; unconfirmed)	ZHAO STATUS	NOT FOUND AT ISSUER	NBS English press-release page read 2026-12-09 ~14:51Z (helper, HTTP 200): newest item 12/04, no November CPI/PPI; 2025 analog released 12/10; carried, re-check at next pass
+MBA weekly mortgage applications	w/e 2026-12-04	2026-12-09T12:00Z	PROME DOCKET (HOMER wake row)	UNKNOWN	not read by WALTER; HOMER's 12/09 wake reads it (DOCKET HOMER WAKE row)
+Nvidia Q3 FY27 10-Q	Q3 FY27	due by 2026-12-09 17:30 ET	RED/VIOLET catalysts, DOCKET L322	NOT YET FILED	EDGAR submissions read 2026-12-09T14:51:08Z: newest Form 144 12/07, NT 10-Q 12/04; no 10-Q, no 8-K
