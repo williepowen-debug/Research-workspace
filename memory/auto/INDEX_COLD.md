@@ -227,6 +227,7 @@
 - finding_live_claim_in_a_closed_container_is_invisible — container status wins BOTH ways; CLOSED under Live manufactures work
 - finding_ask_which_surface_the_reader_travels_not_where_the_fact_belongs — which surface does the reader consult? (n=6, 5 desks, 9/2)
 - finding_correction_to_the_sequence_survives_every_fact_check — facts re-verify clean while the ORDER inverts the call
+- user_no_prediction_market_account_monitor_only — Will trades on no prediction venue; a card needing one is unplaceable
 
 ## Demoted 2026-10-15 — flow-rule pass (hot 19,339 B = 75% → under 70%; PROME prome-81 closeout; settled/predictable-trigger rows; hooks trimmed to ≤80 chars on the move; slug union proven in the commit body)
 - finding_rederived_signal_loses_the_senders_caveats — caveats don't survive a hop; carry the sender's wording
