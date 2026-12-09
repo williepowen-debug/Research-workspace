@@ -14,3 +14,5 @@
 | `reports/2026-07-11_threads-sweep.md` | `AGENTS/DAEDALUS/sweeps/FALSIFICATION_SWEEP.md` (conservative) |
 
 Appendix B (19 files cited only by KB/TSV/scripts) was not moved: those citations are live.
+
+**Second batch, same session (12/02 sweep A26, B15):** `LAST_COMPLETION.md` (FROZEN since 2026-09-24; delivery moved to dated memos 8/13) and `workbook/T3_DECOUPLING_TEST_A_DRYRUN.md` (8/28 dry run; banner aligned to the VOID token before the move). No live reference to either. Kept in place because a live surface still points at them: `CATCHUP_PUNCHLIST.md` (KILL_MEMO, KB.tsv), `CREDIT_THRESHOLDS.md` (CLAUDE.md FILES table, CLOSEOUT), `workbook/DEMAND_HOLE_AUCTION_PREREG_2026-07.md` and `workbook/PRE_STAGED_RESHAPE_WAKEUP_BRIEF_2026-07-29.md` (KB.tsv rows; the latter now carries its outcome line).
