@@ -1,0 +1,17 @@
+files: 28 (top-level: 26 )
+2026-10-01.transcript.md hitshaped 196 v6 0 12 False v5 0 12 False
+2026-10-14.transcript.md hitshaped 35 v6 11 17 False v5 11 17 False
+2026-10-15.transcript.md hitshaped 13 v6 0 0 False v5 0 0 False
+2026-10-29.transcript.md hitshaped 35 v6 0 13 False v5 0 13 False
+2026-11-05.transcript.md hitshaped 23 v6 0 0 False v5 0 0 False
+2026-11-12.transcript.md hitshaped 27 v6 14 13 False v5 14 13 False
+2026-11-13.transcript.md hitshaped 20 v6 0 5 False v5 0 5 False
+2026-11-18.transcript.md hitshaped 20 v6 5 12 False v5 5 12 False
+2026-11-25.transcript.md hitshaped 112 v6 62 13 False v5 62 13 False
+2026-11-29.transcript.md hitshaped 5 v6 3 2 False v5 3 2 False
+2026-12-02.transcript.md hitshaped 495 v6 459 36 False v5 459 36 False
+2026-12-05.transcript.md hitshaped 350 v6 260 2 False v5 260 2 False
+2026-12-07.transcript.md hitshaped 4143 v6 3991 32 False v5 3991 32 False
+2026-11-05_pre-final-2.transcript.md hitshaped 24 v6 0 1 False v5 0 1 False
+2026-11-05_pre-final.transcript.md hitshaped 105 v6 43 0 False v5 43 0 False
+{'files_with_hdr': 14, 'hitshaped': 5603, 'v6_rec': 4848, 'v6_other': 158, 'v6_incomplete': 14, 'v5_rec': 4848, 'v5_other': 158, 'v5_incomplete': 14}

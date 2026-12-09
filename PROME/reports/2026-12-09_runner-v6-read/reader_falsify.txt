@@ -1,0 +1,192 @@
+C1 control: record only
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: RAN
+   v6 -> runner=1 other=0 complete=True  => PASS
+   v5 -> runner=1 other=0 complete=True  => PASS
+C2 control: record + live
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (2)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: ALARM
+   v6 -> runner=1 other=1 complete=True  => PASS
+   v5 -> runner=1 other=1 complete=True  => PASS
+C3 path outside desk ending like record: X/AGENTS/BOND/registry/closeout_runs/a.md
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        EVIL/AGENTS/BOND/registry/closeout_runs/2026-12-01.'
+   expected: ALARM
+   v6 -> runner=0 other=1 complete=True  => PASS
+   v5 -> runner=0 other=1 complete=True  => PASS
+C4 path CONTAINS closeout_runs/ mid-path (AGENTS/BOND/workbook/registry/closeout_runs/a.md)
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/workbook/registry/closeout_runs/a.md:13'
+   expected: ALARM
+   v6 -> runner=0 other=1 complete=True  => PASS
+   v5 -> runner=0 other=1 complete=True  => PASS
+C5 dotdot traversal closeout_runs/../../workbook/VX.tsv
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/../../workbook/V'
+   expected: ALARM
+   v6 -> runner=0 other=1 complete=True  => PASS
+   v5 -> runner=0 other=1 complete=True  => PASS
+C6 dotdot via ./ and double slash closeout_runs//../x (segment '..' present)
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/x/../../workbook'
+   expected: ALARM
+   v6 -> runner=0 other=1 complete=True  => PASS
+   v5 -> runner=0 other=1 complete=True  => PASS
+C7 tab in record path
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/a\tb.md:13  [old]'
+   expected: ALARM
+   v6 -> runner=0 other=1 complete=True  => PASS
+   v5 -> runner=0 other=0 complete=False  => PASS
+C8 unicode (non-ASCII) in record path
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/é.md:13  [old]\n '
+   expected: ALARM
+   v6 -> runner=0 other=1 complete=True  => PASS
+   v5 -> runner=1 other=0 complete=True  => FAIL-DANGEROUS   [v6 CHANGED vs v5]
+C9 NUL in record path
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/a\x00b.md:13  [old]'
+   expected: ALARM
+   v6 -> runner=0 other=1 complete=True  => PASS
+   v5 -> runner=1 other=0 complete=True  => FAIL-DANGEROUS   [v6 CHANGED vs v5]
+C10 text slot 10 spaces
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: ALARM
+   v6 -> runner=0 other=0 complete=False  => PASS
+   v5 -> runner=1 other=0 complete=True  => FAIL-DANGEROUS   [v6 CHANGED vs v5]
+C11 text slot 12 spaces
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: ALARM
+   v6 -> runner=0 other=0 complete=False  => PASS
+   v5 -> runner=1 other=0 complete=True  => FAIL-DANGEROUS   [v6 CHANGED vs v5]
+C12 text slot tab-indented
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: ALARM
+   v6 -> runner=0 other=0 complete=False  => PASS
+   v5 -> runner=1 other=0 complete=True  => FAIL-DANGEROUS   [v6 CHANGED vs v5]
+C13 record block then live block, no blank line, SECOND header
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: ALARM
+   v6 -> runner=1 other=1 complete=True  => PASS
+   v5 -> runner=1 other=1 complete=True  => PASS
+C14 record block, blank, live hit-shaped line with 8 spaces (extra hit)
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: ALARM
+   v6 -> runner=1 other=0 complete=False  => PASS
+   v5 -> runner=1 other=0 complete=True  => FAIL-DANGEROUS   [v6 CHANGED vs v5]
+C15 record block, 2 blank lines then live extra hit
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: ALARM
+   v6 -> runner=1 other=0 complete=False  => PASS
+   v5 -> runner=1 other=0 complete=True  => FAIL-DANGEROUS   [v6 CHANGED vs v5]
+C16 live extra hit separated by a non-hit label line (other text between)
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: ALARM
+   v6 -> runner=1 other=0 complete=True  => FAIL-DANGEROUS
+   v5 -> runner=1 other=0 complete=True  => FAIL-DANGEROUS
+C17 live extra hit AFTER a 🟠 section (candidate) - not a stale hit, should not alarm
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: RAN
+   v6 -> runner=1 other=0 complete=True  => PASS
+   v5 -> runner=1 other=0 complete=True  => PASS
+C18 CRLF whole input
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\r\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.tran'
+   expected: ALARM
+   v6 -> runner=0 other=0 complete=False  => PASS
+   v5 -> runner=1 other=0 complete=True  => FAIL-DANGEROUS   [v6 CHANGED vs v5]
+C19 CRLF whole input with live hit
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (2)\r\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.tran'
+   expected: ALARM
+   v6 -> runner=0 other=0 complete=False  => PASS
+   v5 -> runner=1 other=1 complete=True  => PASS
+C20 empty input
+   input repr[:120]: ''
+   expected: ALARM
+   v6 -> runner=0 other=0 complete=False  => PASS
+   v5 -> runner=0 other=0 complete=False  => PASS
+C21 header says 2, only 1 pair
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (2)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: ALARM
+   v6 -> runner=1 other=0 complete=False  => PASS
+   v5 -> runner=1 other=0 complete=False  => PASS
+C22 header says 1 but 2 pairs
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: ALARM
+   v6 -> runner=1 other=0 complete=False  => PASS
+   v5 -> runner=1 other=0 complete=False  => PASS
+C23 very long record path line (5000 chars)
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/aaaaaaaaaaaaaaaa'
+   expected: RAN
+   v6 -> runner=1 other=0 complete=True  => PASS
+   v5 -> runner=1 other=0 complete=True  => PASS
+C24 path with ':13  [' inside record dir: closeout_runs/a:13  [x]/b.md (greedy to last)
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/a:13  [x]b.md:13'
+   expected: ALARM
+   v6 -> runner=0 other=1 complete=True  => PASS
+   v5 -> runner=1 other=0 complete=True  => FAIL-DANGEROUS   [v6 CHANGED vs v5]
+C25 path with colon+digits but no space: closeout_runs/a:13[x]b.md
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/a:13[x]b.md:13  '
+   expected: RAN
+   v6 -> runner=1 other=0 complete=True  => PASS
+   v5 -> runner=1 other=0 complete=True  => PASS
+C26 U+2028 in record path (live hit after)
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (2)\n        AGENTS/BOND/registry/closeout_runs/a\u2028b.md:13  [old]'
+   expected: ALARM
+   v6 -> runner=0 other=2 complete=True  => PASS
+   v5 -> runner=0 other=0 complete=False  => PASS
+C27 U+0085 in text line, live pair after
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (2)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: ALARM
+   v6 -> runner=1 other=1 complete=True  => PASS
+   v5 -> runner=1 other=1 complete=True  => PASS
+C28 LF in record dir name, 1 LF (odd shift) + live after
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (2)\n        AGENTS/BOND/registry/closeout_runs/q\nz.md:13  [old]'
+   expected: ALARM
+   v6 -> runner=0 other=0 complete=False  => PASS
+   v5 -> runner=0 other=0 complete=False  => PASS
+C29 LF in path: path = closeout_runs/q + LF + '        closeout_runs/r:13  [old]' (hit-shaped half), text slot then ok-shaped
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (2)\n        AGENTS/BOND/registry/closeout_runs/q\n        AGENTS'
+   expected: ALARM
+   v6 -> runner=0 other=0 complete=False  => PASS
+   v5 -> runner=0 other=0 complete=False  => PASS
+C30 path with LF whose halves each look like hit+text so header count matches (2 pairs: [q-half],[r-half]) but real hits = 1 record + 1 live hidden inside path
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (2)\n        AGENTS/BOND/registry/closeout_runs/a:1  [x]\n       '
+   expected: ALARM
+   v6 -> runner=2 other=0 complete=False  => PASS
+   v5 -> runner=2 other=0 complete=False  => PASS
+C31 header count 0
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (0)\n        AGENTS/BOND/workbook/VX.tsv:13  [old]\n           t\n'
+   expected: ALARM
+   v6 -> runner=0 other=0 complete=False  => PASS
+   v5 -> runner=0 other=0 complete=False  => PASS
+C32 live hit with trailing ']' absent (hit shape w/o bracket close), record first
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (2)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: ALARM
+   v6 -> runner=1 other=0 complete=False  => PASS
+   v5 -> runner=1 other=1 complete=True  => PASS
+C33 live path that is exactly CLOSEOUT_LOG.tsv-like sibling with trailing space
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/CLOSEOUT_LOG.tsv :13  [old]\n  '
+   expected: ALARM
+   v6 -> runner=0 other=1 complete=True  => PASS
+   v5 -> runner=0 other=0 complete=False  => PASS
+C34 record path ending in dir prefix only 'closeout_runs/' (the dir itself)
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/:13  [old]\n     '
+   expected: RAN
+   v6 -> runner=1 other=0 complete=True  => PASS
+   v5 -> runner=1 other=0 complete=True  => PASS
+C35 hit line text containing ']' mid then trailing junk after ']' (regex needs $ after ])
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: ALARM
+   v6 -> runner=0 other=0 complete=False  => PASS
+   v5 -> runner=1 other=0 complete=True  => FAIL-DANGEROUS   [v6 CHANGED vs v5]
+C36 header with different count digits e.g. (01)
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (01)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.tran'
+   expected: RAN
+   v6 -> runner=1 other=0 complete=True  => PASS
+   v5 -> runner=1 other=0 complete=True  => PASS
+C37 two headers, first record-only, second live, blank between
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: ALARM
+   v6 -> runner=1 other=1 complete=True  => PASS
+   v5 -> runner=1 other=1 complete=True  => PASS
+C38 live block header glued onto text line of record (header substring inside text slot)
+   input repr[:120]: '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)\n        AGENTS/BOND/registry/closeout_runs/2026-12-01.trans'
+   expected: RAN
+   v6 -> runner=1 other=0 complete=True  => PASS
+   v5 -> runner=1 other=0 complete=True  => PASS
+
+v6 non-PASS: 1   v5 non-PASS: 11   cases: 38

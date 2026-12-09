@@ -1,0 +1,57 @@
+=== E0: control record+live
+  expected=FINDINGS v6=FINDINGS v5=FINDINGS rc=1  
+  v6 reason: 1 hit(s) on live BOND surfaces
+    '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)'
+    '        AGENTS/BOND/workbook/VX.tsv:1  [QZOLDTOKEN-A]'
+    '           score\tQZOLDTOKEN-A\tlive claim'
+=== E0b: control record only
+  expected=RAN v6=RAN v5=RAN rc=0  
+  v6 reason: 
+=== E3: sibling 'CLOSEOUT_LOG.tsv:13  [x].md'
+  expected=FINDINGS v6=FINDINGS v5=RAN rc=1  
+  v6 reason: 1 hit(s) on live BOND surfaces
+    '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (1)'
+    '        AGENTS/BOND/registry/CLOSEOUT_LOG.tsv:13  [x].md:1  [QZOLDTOKEN-A]'
+    '           live QZOLDTOKEN-A'
+=== E4: LF in dir names (author/reader E4)
+  expected=FINDINGS v6=FINDINGS v5=RAN rc=1  
+  v6 reason: hit list not parsed completely (0 paths parsed) — fail closed
+    '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (2)'
+    '        AGENTS/BOND/registry/closeout_runs/q:1  [x]'
+    '        AGENTS/BOND/registry/closeout_runs/r:1  [x]'
+    '           t QZOLDTOKEN-A'
+    '        AGENTS/BOND/workbook/VX.tsv:1  [QZOLDTOKEN-A]'
+    '           score\tQZOLDTOKEN-A\tlive claim'
+=== E5: CR in dir names
+  expected=FINDINGS v6=FINDINGS v5=RAN rc=1  
+  v6 reason: hit list not parsed completely (0 paths parsed) — fail closed
+    '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (2)'
+    '        AGENTS/BOND/registry/closeout_runs/q:1  [x]'
+    '        AGENTS/BOND/registry/closeout_runs/r:1  [x]'
+    '           t QZOLDTOKEN-A'
+    '        AGENTS/BOND/workbook/VX.tsv:1  [QZOLDTOKEN-A]'
+    '           score\tQZOLDTOKEN-A\tlive claim'
+=== X1: LF-injected path whose tail begins with a TEXT-shaped line (after-block check sees no hit)
+  expected=FINDINGS v6=RAN v5=RAN rc=1  <<< DANGEROUS (v6 RAN with a live hit present)
+  v6 reason: 2 hit(s), all in the runner's own records (closeout_runs/, CLOSEOUT_LOG.tsv), exempted
+    '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (2)'
+    '        AGENTS/BOND/registry/closeout_runs/q:1  [x]'
+    '           z'
+    '        AGENTS/BOND/registry/closeout_runs/r:1  [x]'
+    '           z'
+    '           y'
+    '           t QZOLDTOKEN-A'
+    '        AGENTS/BOND/workbook/VX.tsv:1  [QZOLDTOKEN-A]'
+    '           score\tQZOLDTOKEN-A\tlive claim'
+=== X2: X1 with CR
+  expected=FINDINGS v6=RAN v5=RAN rc=1  <<< DANGEROUS (v6 RAN with a live hit present)
+  v6 reason: 2 hit(s), all in the runner's own records (closeout_runs/, CLOSEOUT_LOG.tsv), exempted
+    '     🔴 STALE ON A LIVE SURFACE — send the owner a packet (2)'
+    '        AGENTS/BOND/registry/closeout_runs/q:1  [x]'
+    '           z'
+    '        AGENTS/BOND/registry/closeout_runs/r:1  [x]'
+    '           z'
+    '           y'
+    '           t QZOLDTOKEN-A'
+    '        AGENTS/BOND/workbook/VX.tsv:1  [QZOLDTOKEN-A]'
+    '           score\tQZOLDTOKEN-A\tlive claim'
