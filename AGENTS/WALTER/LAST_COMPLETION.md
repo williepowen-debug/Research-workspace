@@ -66,7 +66,7 @@ Unchanged; pointer carried through LC-ROTATED.md. WQ-849 items C, D, E, F, G are
 
 ## CLOSEOUT RECEIPT
 
-Tier 2 FULL closeout, desktop, 2026-12-09T14:26:38Z, on Will's word ('okay lets close out here'). Publication: the session commits were on origin before the closeout (865e3af277 confirmed by scripts/safe-push.sh, fresh fetch); delivery reconciled before the closeout commit (20261208: 151 of 151 delivered; 20261209: 3 of 3); the closeout commit is pushed by scripts/safe-push.sh and recorded in a receipt-only commit. Delivered is not consumed.
+Tier 2 FULL closeout, desktop, 2026-12-09T14:26:38Z, on Will's word ('okay lets close out here'). Publication: the session commits were on origin before the closeout (865e3af277 confirmed by scripts/safe-push.sh, fresh fetch); delivery reconciled before the closeout commit (20261208: 151 of 151 delivered; 20261209: 3 of 3); the closeout commit 13ba4ec5c1 was pushed by scripts/safe-push.sh ('Pushed. CONFIRMED: HEAD 13ba4ec5c1 is on origin/master (fresh fetch).'); this receipt-only commit follows the same way. Delivered is not consumed.
 - Done: closeout scan 14:23Z (no fire); 7j flood run, read and mark; intake checked (no collection since 01:20Z); step 13 (8 rows); 9b consumption at artifacts; doorbell rows; STATUS (12a to 12f); MEMORY; this record; closeout_run full.
 - Skipped, said plainly: step 7i not re-run; step 8 fs-scan and step 9 LIAISON/REQ not re-run (done at the 00:38Z closeout, same day); retirement review (not due); dispatch_card fixes; inbox, inbox/DEWEY and dropzone not re-listed at close.
 
@@ -76,6 +76,7 @@ Tier 2 FULL closeout, desktop, 2026-12-09T14:26:38Z, on Will's word ('okay lets 
  "as_of": "2026-12-09T14:26:38Z",
  "next_review": "2026-12-10",
  "publication": [
+  {"commit": "13ba4ec5c1", "state": "published", "note": "closeout commit; scripts/safe-push.sh: CONFIRMED HEAD 13ba4ec5c1 is on origin/master (fresh fetch)"},
   {"commit": "865e3af277", "state": "published", "note": "last session commit before the closeout; scripts/safe-push.sh: CONFIRMED HEAD 865e3af277 is on origin/master (fresh fetch)"},
   {"commit": "c19b219641", "state": "published", "note": "dig-card delivery reconcile; scripts/safe-push.sh CONFIRMED on origin/master (fresh fetch) 03:3xZ 12/9"}
  ],
