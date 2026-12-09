@@ -4555,3 +4555,58 @@ ts	slug	label	tier	yes_prob	volume	liquidity	d1	d7	end	thin
 2026-12-08T19:29Z	us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130	US-Iran no-strike continues thru 1/31/27	T2	0.22	106621.99743599999	21818.6454	0.055	-0.015	2027-01-31	False
 2026-12-08T19:29Z	us-announces-end-of-iranian-blockade-byptptpt-20260713152715080	US announces end of Iran blockade (by-date)	T1	0.385	1178453.8955080002	138247.501	None	-0.01	2027-04-01	False
 2026-12-08T19:29Z	us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857	US announces end of Iran blockade by 12/31	T1	0.074	8083011.1437099995	89377.76744	-0.022	0.0035	2027-01-01	False
+2026-12-09T15:15Z	us-recession-by-end-of-2026	US recession 2026	T1	0.02	2619151.2430380005	43062.27141	0.0015	0.0005	2027-01-31	False
+2026-12-09T15:15Z	will-no-fed-rate-cuts-happen-in-2026	Fed: NO cuts 2026	T1	0.987	10148402.049777001	166998.14661	-0.0025	-0.0055	2027-01-01	False
+2026-12-09T15:15Z	will-1-fed-rate-cut-happen-in-2026	Fed: 1 cut 2026	T1	0.0045	4242029.975558999	79081.94868	0.0005	0.003	2027-01-01	False
+2026-12-09T15:15Z	another-fed-rate-hike-in-2026	Fed: ANOTHER hike in 2026	T1	0.988	4422372.081638	300095.65888	0.0015	0.0035	2026-12-10	False
+2026-12-09T15:15Z	will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635	Fed: NO change at Dec mtg	T1	0.0095	41526433.277187	865247.36523	-0.004	-0.001	2026-12-09	False
+2026-12-09T15:15Z	how-many-fed-rate-hikes-in-2026-20260623190717369	Fed: how many hikes in 2026 (ladder)	T1	0.9815	366027.189826	42259.77981	0.003	0.0375	2026-12-31	False
+2026-12-09T15:15Z	will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636	Fed: HIKE at Dec mtg (specific)	T1	0.9805	31718924.929224003	744583.83034	0.004	0.034	2026-12-09	False
+2026-12-09T15:15Z	will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637	Fed: HIKE 50+ at Dec mtg	T1	0.0055	29594487.782608002	922523.99642	-0.0025	-0.038	2026-12-09	False
+2026-12-09T15:15Z	will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815506	Fed: HIKE 25 at Jan 2027 mtg	T1	0.545	2054352.0903670003	119085.7573	0.01	-0.07	2027-01-28	False
+2026-12-09T15:15Z	will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505	Fed: NO change at Jan 2027 mtg	T1	0.415	1493252.7700940003	172547.5793	-0.02	0.075	2027-01-28	False
+2026-12-09T15:15Z	will-the-10-year-treasury-yield-hit-5pt4-before-2027	10Y hits 5.4% before 2027	T1	0.045	121759.253774	12426.9424	-0.005	-0.04	2027-01-01	False
+2026-12-09T15:15Z	major-us-bank-bailout-before-2027	Major bank bailout before 2027	T1	0.03	6149.327353000001	1723.76143	None	-0.006	2027-01-01	True
+2026-12-09T15:15Z	us-defaults-on-debt-by-2027	US debt default by 2027	T2	0.0045	20882.746544	6508.0131	-0.0005	-0.001	2027-01-01	False
+2026-12-09T15:15Z	ai-industry-downturn-by-december-31-2026-857	AI bubble burst 2026	T2	0.3385	4029617.7018830017	24495.51899	0.049	0.2115	2027-01-01	False
+2026-12-09T15:15Z	will-microstrategy-announce-bankruptcy-before-2027	MicroStrategy bankruptcy by 2027	T2	0.0205	234879.765218	20708.90681	None	0.011	2027-01-01	False
+2026-12-09T15:15Z	nothing-ever-happens-2026	Nothing Ever Happens 2026	T3	0.9685	980505.6449690001	40117.18454	0.004	-0.003	2027-01-01	False
+2026-12-09T15:15Z	what-will-the-fed-rate-be-at-the-end-of-2026	Fed funds rate end-2026 (dist)	T1	0.976	647677.78633	24687.03372	0.0095	0.032	2027-01-01	False
+2026-12-09T15:15Z	will-inflation-reach-more-than-5-in-2026-282-763	US inflation >5% in 2026	T1	0.0145	406333.115286	39568.23129	-0.0025	-0.006	2027-01-01	False
+2026-12-09T15:15Z	how-high-will-us-unemployment-go-in-2026	US unemployment ladder 2026	T1	0.017	38814.89816700001	3168.62109	0.0065	0.0075	2027-02-01	True
+2026-12-09T15:15Z	strait-of-hormuz-traffic-returns-to-normal-by-december-31	Hormuz traffic normal by Dec 31	T1	0.012	18804997.490284998	211317.61033	0.0005	-0.005	2027-01-01	False
+2026-12-09T15:15Z	strait-of-hormuz-traffic-returns-to-normal-by-january-31-2027	Hormuz traffic normal by Jan 31 2027	T2	0.035	74465.18026000001	88242.68279	0.0005	None	2027-02-01	False
+2026-12-09T15:15Z	strait-of-hormuz-traffic-returns-to-normal-by-june-30-2027	Hormuz traffic normal by Jun 30 2027	T2	0.155	66928.07404	53863.8194	0.005	-0.035	2027-07-01	False
+2026-12-09T15:15Z	will-the-us-invade-iran-before-2027	US invade Iran before 2027	T2	0.0335	83018744.05003302	182630.14386	-0.004	None	2027-01-01	False
+2026-12-09T15:15Z	will-the-iranian-regime-fall-by-the-end-of-2026	Iranian regime fall before 2027	T2	0.0145	31824759.366269995	439347.01138	-0.002	None	2027-01-01	False
+2026-12-09T15:15Z	delcy-rodrguez-out-as-leader-of-venezuela-by-december-31-2026-148-853	Venezuela: Delcy out as leader by Dec 31	T2	0.0295	205931.10766500002	42114.96814	0.007	-0.0035	2027-01-01	False
+2026-12-09T15:15Z	will-venezuelan-crude-oil-production-reach-barrels-per-day-in-2026	Venezuela crude production 2026 (ladder)	T2	0.36	11969.609787000001	213.1993	-0.02	None	2027-03-01	True
+2026-12-09T15:15Z	will-another-country-leave-opec-in-2026	OPEC: another country exits 2026	T2	0.022	227523.25164499998	8143.47552	0.002	-0.038	2026-12-31	False
+2026-12-09T15:15Z	us-imports-russian-diesel-by-march-31	US imports Russian diesel by 3/31/27 (context)	T2	0.105	163917.91692999998	14730.5433	None	None	2027-04-01	False
+2026-12-09T15:15Z	russia-x-ukraine-ceasefire-agreement-by-december-31-2026	Russia-Ukraine ceasefire by Dec 31	T2	0.055	3899394.063470001	59973.8746	None	-0.02	2027-01-01	False
+2026-12-09T15:15Z	will-china-invade-taiwan-before-2027	China invade Taiwan before 2027	T1	0.0105	48430854.12883801	202723.6439	0.001	0.003	2027-01-01	False
+2026-12-09T15:15Z	china-annual-gdp-growth-2026	China annual GDP growth 2026	T1	0.9755	283048.5060749999	5101.14809	0.001	-0.01	2027-01-31	False
+2026-12-09T15:15Z	bank-of-japan-increases-interest-rates-by-25-bps-after-the-december-2026-meeting-20260918	BOJ Dec: hike 25bp	T2	0.987	92273.701793	8357.20225	0.002	0.0255	2026-12-18	False
+2026-12-09T15:15Z	bitcoin-vs-gold-vs-sp-500-in-2026	Best asset 2026 (SP/Gold/BTC)	T3	0.967	242449.47297600002	33927.17091	-0.0005	0.007	2027-01-01	False
+2026-12-09T15:15Z	will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959	BTC dip to $40K by 12/31	T2	0.224	6637450.1723070005	110814.87264	-0.2045	0.167	2027-01-01	False
+2026-12-09T15:15Z	will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237	BTC dip to $30K by 12/31	T3	0.0485	2324833.1472030003	99435.69246	-0.041	0.0315	2027-01-01	False
+2026-12-09T15:15Z	clarity-act-signed-into-law-in-2026	Clarity Act signed into law 2026	T2	0.0075	26726735.418681	265754.13116	-0.0085	0.002	2027-01-01	False
+2026-12-09T15:15Z	will-any-category-4-hurricane-make-landfall-in-the-us-in-before-2027	FL: Cat-4 hurricane by 2027	T3	0.0175	354179.625373	2131.85928	None	-0.0015	2027-01-01	True
+2026-12-09T15:15Z	will-any-category-5-hurricane-make-landfall-in-the-us-in-before-2027	FL: Cat-5 hurricane by 2027	T3	0.0045	145347.069486	4023.48587	-0.002	-0.0025	2027-01-01	True
+2026-12-09T15:15Z	iran-agrees-to-end-enrichment-of-uranium-by-december-31-1	Iran ends enrichment by Dec 31	T2	0.0115	2262884.227004	94901.29443	-0.001	-0.006	2027-01-01	False
+2026-12-09T15:15Z	what-will-be-in-a-us-iran-deal-in-2026-20260624150226501	US-Iran deal 2026 (components)	T2	0.033	166346.19393700003	44627.34041	-0.0005	0.002	2027-01-01	False
+2026-12-09T15:15Z	which-banks-will-fail-by-end-of-2026	Which banks fail by EOY 2026	T1	0.022	646.0745900000001	212.08918	None	0.0015	2027-05-01	True
+2026-12-09T15:15Z	us-bank-failure-by-december-31-2026-20261128	US bank failure by Dec 31 2026 (any bank, relist 11/28)	T1	0.385	1539.589445	308.3348	0.06	0.195	2027-01-01	True
+2026-12-09T15:15Z	avgpt-of-ships-transiting-strait-of-hormuz-end-of-november	Hormuz avg daily transits end-Nov	T2	1.0	9869.438543999999	None	0.019	0.021	2026-12-01	False
+2026-12-09T15:15Z	will-ships-transit-the-strait-of-hormuz-on-any-day-by-november-30	Hormuz ships-any-day ladder by Nov30	T2	0.0	13177.175076000001	None	-0.0125	-0.015	2026-12-01	False
+2026-12-09T15:15Z	0-ships-transit-hormuz-on-any-date-byptpt-20260626172559966	Hormuz 0-ships closure (by-date)	T2	1.0	529115.2748769999	None	0.955	0.9295	2026-08-01	False
+2026-12-09T15:15Z	will-the-us-officially-declare-war-on-iran-by-december-31-2026-746	US declares war on Iran by Dec 31	T2	0.011	1016649.2396130001	86490.27064	None	-0.0015	2027-01-01	False
+2026-12-09T15:15Z	bab-el-mandeb-strait-effectively-closed-by	Bab el-Mandeb closed (by-date)	T2	0.0235	2420753.431094	107296.20992	0.0005	-0.0105	2027-01-01	False
+2026-12-09T15:15Z	us-x-iran-diplomatic-meeting-by-december-31-2026-20260922	US-Iran senior diplomatic meeting by 12/31	T2	0.085	1068140.297543	38824.5587	0.02	-0.01	2026-12-31	False
+2026-12-09T15:15Z	us-x-iran-effective-ceasefire-by-november-30-20261108	US-Iran 2-week pause begins by 11/30	T2	0.873	959979.136801	15380.6716	0.0225	-0.0865	2026-11-30	False
+2026-12-09T15:15Z	us-x-iran-effective-ceasefire-by-december-31-20261108	US-Iran 2-week pause begins by 12/31	T2	0.9075	757799.27889	57706.56939	-0.001	-0.078	2026-12-31	False
+2026-12-09T15:15Z	us-x-iran-effective-ceasefire-continues-through-december-15-20261130	US-Iran no-strike continues thru 12/15	T2	0.785	175435.93916100002	10877.1598	0.11	0.18	2026-12-15	False
+2026-12-09T15:15Z	us-x-iran-effective-ceasefire-continues-through-december-31-20261130	US-Iran no-strike continues thru 12/31	T2	0.51	77790.87794800001	18533.5093	0.16	0.155	2026-12-31	False
+2026-12-09T15:15Z	us-x-iran-effective-ceasefire-continues-through-january-31-2027-20261130	US-Iran no-strike continues thru 1/31/27	T2	0.34	109561.72993599999	24483.3624	0.13	0.105	2027-01-31	False
+2026-12-09T15:15Z	us-announces-end-of-iranian-blockade-byptptpt-20260713152715080	US announces end of Iran blockade (by-date)	T1	0.375	1183039.374701	147127.836	-0.01	-0.04	2027-04-01	False
+2026-12-09T15:15Z	us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857	US announces end of Iran blockade by 12/31	T1	0.0655	8105004.827386001	87227.17434	-0.015	-0.012	2027-01-01	False
