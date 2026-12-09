@@ -19,7 +19,7 @@
 - **Nvidia:** 10-Q accepted **16:41:29 ET** (0001045810-26-000101); 8-K Item 5.02 16:39:34 ET (event 12/07). 12/11 implied move ±7.20% at the close, priced before the filing; after hours 123.00 to 135.67, 134.00 at 16:43. Options re-price at the 12/10 open.
 - **MOVE:** 12/07 94.25, 12/08 93.51 (investing.com, yfinance agrees exactly 11/30-12/08); **12/09 88.88 yfinance only, UNCORROBORATED**. 12/02 (89.43) was never missing. Second-source candidate: CNBC quote page, untried, not fetched.
 - **Pin:** NEXUS brief rewritten this closeout (figures changed) and pinned to my STATUS HEAD.
-- **Cboe revisions:** no graded or open row flips here, at LIQUID 076 W3 (12/01, 12/02 still under 20), at HENRY (FRED carries the same values) or RED (none of its rows reads these four dates, by my search of my own record only: RED's ledger not read).
+- **Cboe revisions:** no graded or open row flips here, at LIQUID 076 W3 (12/01, 12/02 still under 20), at HENRY (FRED carries the same values) or RED (searched RED's live files 16:5x ET: its STATUS line 80 soft watch WL-01 VIX over 23 cites 23.81 [11/27 vendor]; revised 23.76 is still over 23, so no flip; the other hits are rotated briefs and a receipt).
 
 **Stops (GAPS):** investing.com contacted by VIOLET 12:38 and 12:41 ET (already on your list); **www.cftc.gov**: `cftc_cot.py` had no guard and last wrote 12/05 11:06 ET; guard and stop file now in place. No new stop found today.
 
