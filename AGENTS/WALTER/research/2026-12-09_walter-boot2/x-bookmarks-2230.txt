@@ -1,0 +1,124 @@
+X-BOOKMARK scan — Will's new bookmarks
+================================================================
+
+Fetched 32 new bookmark ID(s) in this scan segment; see the review/coverage receipt below.
+
+[NEW bookmarks to ROUTE — 32]  source: x-bookmark  (Will-originated — do not kill on Novelty without reading the body)
+
+  1. 2130764835923378178  @gamesblazer06  2026-12-09T20:41:39.000Z
+     │ Interesting… https://t.co/4REgZUXWZY
+
+  2. 2130777230099841352  @HormuzLetter  2026-12-09T21:30:54.000Z
+     │ BREAKING: HashiCorp cloud service, used by JPMorgan Chase, World Bank, Walmart, Duke Energy, Northrop Grumman and more, as well as the US Air Force and DoD, hit by cyberattack, suspending all of its services.
+
+  3. 2130651950488473983  @rcwhalen  2026-12-09T13:13:05.000Z
+     │ "Nationally aggregated inventory is up +8.3% on a year-over-year basis between November 30, 2025 and November 30, 2026. That marks five straight months with year-over-year inventory growth accelerating again." And home prices are not falling (a lot).....
+
+  4. 2130741771344961590  @PolymarketMoney  2026-12-09T19:10:00.000Z
+     │ BREAKING: Bank of America sees investment banking fees down -10% this quarter.
+
+  5. 2130741180006904159  @zerohedge  2026-12-09T19:07:39.000Z  [DIG: media]
+     │ Fed SEP now expects 2 more full hikes in 2027 raising Fed Funds to 4.6% by year end, vs 4.1% before. This is expected to lower core PCE from 3.4% to 2.5% (vs 3.3% to 2.7% before). Fed in full-blown inflation fighting mode https://t.co/miR04BTTvq https://t.co/clMNVzTIex
+     🖼  photo: https://pbs.twimg.com/media/HZHpzkCXYAAv0l2.jpg
+
+  6. 2130621864263217474  @rickjeff78  2026-12-09T11:13:32.000Z  [DIG: media]
+     │ Oracle CDS has blown out past 400 bps.  Velocity of a meltdown like this doesn't recover without a massive flood of new liquidity. https://t.co/RMvzA9cZOS
+     🖼  photo: https://pbs.twimg.com/media/HZF9SxcWUAADlz0.jpg
+
+  7. 2130716607903387777  @cred_iq  2026-12-09T17:30:00.000Z
+     │ This year someone bought an 817K SF Manhattan office tower that is 70% leased.  Appraised at $289M. About $354 a foot.  The lender put up $175M. 60% LTV, 13.6% debt yield, 10-year term.  Somebody is betting on Manhattan office at today's price. So is their lender.
+
+  8. 2130744972836307235  @FirstSquawk  2026-12-09T19:22:43.000Z
+     │ THE FED RAISES RATES 25 BASIS POINTS TO 4.00%-4.25% IN A UNANIMOUS VOTE, ITS SECOND HIKE IN THREE MONTHS, WITH MOST OFFICIALS PENCILING IN TWO OR THREE MORE QUARTER-POINT INCREASES NEXT YEAR TO SUPPORT A "TIMELIER" DECLINE IN INFLATION, WSJ REPORTS.  THE DECISION CAME DAYS AFTER TRUMP PRIVATELY PRESSED FED GOVERNORS TO CUT RATES IN AN EMAIL, WHICH COULD REVIVE CONCERNS ABOUT FED INDEPENDENCE, WHILE ECONOMISTS WARN THAT HOLDING RATES DOWN TO HELP FINANCE DEFICITS RISKS FUELING INFLATION.  THE FED'S PREFERRED UNDERLYING INFLATION GAUGE IS UP 3.3% FROM A YEAR EARLIER, WITH NOVEMBER CPI DUE THURSDAY, AND MORTGAGE RATES HAVE MOVED ABOVE 7% IN ANTICIPATION OF FURTHER HIKES.
+
+  9. 2130744961520013458  @KobeissiLetter  2026-12-09T19:22:40.000Z  [DIG: media]
+     │ BREAKING: The US Dollar Index surges to its highest level since March 2025 after the Fed signals 2 more rate hikes in 2027. https://t.co/J1Ozc95EIn
+     🖼  photo: https://pbs.twimg.com/media/HZHtPQrWsAAO0Pe.png
+
+  10. 2130700699302514887  @edels0n  2026-12-09T16:26:47.000Z  [DIG: media]
+     │ Probably nothing https://t.co/zFLGBOUcWS
+     🖼  photo: https://pbs.twimg.com/media/HZHE9YMX0AAl-9A.png
+
+  11. 2130680275248333185  @KevRGordon  2026-12-09T15:05:38.000Z
+     │ NAR Chief Economist Lawrence Yun: “Home prices are no longer rising nationwide, and sellers are recognizing that they may need to lower their asking price if a home has been on the market for a while and they need to sell” https://t.co/8u3g2boaIO
+
+  12. 2130714553692381192  @kieranwgoodwin  2026-12-09T17:21:51.000Z  [DIG: media]
+     │ Public BDC's Trading Below 80% NAV  % of NAV is the last column.  Tax lossing selling has been crushing public BDC's.
+     🖼  photo: https://pbs.twimg.com/media/HZHNfIIXQAA3PhJ.png
+
+  13. 2130687041784721544  @jimmydean197  2026-12-09T15:32:31.000Z
+     │ The housing collapse is here. Median SP down. GFC level sales. Unemployment in residential construction began months ago and will only pick up speed. Be safe my friends, this will be a long and very difficult time for many. https://t.co/VbAOmyLjZ8
+
+  14. 2130644961636888837  @thecredaily  2026-12-09T12:45:18.000Z
+     │ 1/ JLL expects most CRE repricing to be finished by the first half of 2027, but capital won’t necessarily get cheaper.
+
+  15. 2130548228407885849  @HormuzLetter  2026-12-09T06:20:55.000Z
+     │ BREAKING: NBC News hit by major cyberattack, shutting down its main system and forcing the network to scramble onto backup infrastructure to keep broadcasts running, per Status.
+
+  16. 2130370940798210192  @zerohedge  2026-12-08T18:36:27.000Z  [DIG: link, pointer]
+     │ Strong 10Y Auction Stops Through As Dealers Drop To Second Lowest On Record https://t.co/Y8eAcoY3Lb
+     🔗 https://www.zerohedge.com/markets/strong-10y-auction-stops-through-dealers-drop-second-lowest-record?utm_source=x&utm_medium=social&utm_campaign=zerohedge&utm_content=auto-1135455
+
+  17. 2130741340677853217  @dirtcheapbanks  2026-12-09T19:08:17.000Z
+     │ Fed raising rates. It appears that banks who went long duration are about to take even more losses.
+
+  18. 2130744550557659433  @zerohedge  2026-12-09T19:21:02.000Z  [DIG: media]
+     │ Fed summary:   In September the 2027 median dot was 4.125%, which meant today's hike and then nothing. Not a single official had rates above 4.375% at the end of next year. Here is what that distribution looks like now:  The new median is 4.625%, or two more hikes in 2027. But the median undersells it:  17 of 18 participants see at least two more hikes next year.  8 of 18 see three, taking the funds rate to 4.75%-5.00%.  Nobody is at one hike, the outcome Goldman's economists, Deutsche Bank and the Bloomberg survey median were all expecting. Nobody is at zero either.  One lonely dove (presumably Bowman) still has rates at 3.625%, two cuts below where they are as of this afternoon.  Put differently, the lowest of those seventeen dots now sits above the highest dot from September. And had just one more official gone from two hikes to three, the median would have landed at 4.75%, halfway between the two. That is how close this was to the "very hawkish shock" Goldman's Delta-One desk warned about.
+     🖼  photo: https://pbs.twimg.com/media/HZHs11MWUAIAfsz.jpg
+     🖼  photo: https://pbs.twimg.com/media/HZHs4BxXUAAdV8v.jpg
+
+  19. 2130734020288037347  @OddStats  2026-12-09T18:39:12.000Z  [DIG: media]
+     │ Here's a QQQ chart for 2026 showing all the FOMC Decision dates.  Remember: → You're the only one who can't spot the pattern → Really, you don't see it? → LOL. What's wrong with you? https://t.co/a6sFcQdv97
+     🖼  photo: https://pbs.twimg.com/media/HZHgerWXwAAiXwM.png
+
+  20. 2130414619122696426  @cred_iq  2026-12-08T21:30:01.000Z
+     │ A 1M SF office complex in Hollywood.  Appraised at $668M in 2019. Reappraised in September: $208M.  Down 69%.  $384M of CMBS debt against it. 49% occupied. 0.69x DSCR.  The loan matured in July. The borrower is still paying interest. A complaint has now been filed on the guaranty.
+
+  21. 2130357882851844123  @Barchart  2026-12-08T17:44:34.000Z  [DIG: media]
+     │ BREAKING 🚨: Housing Market  Home Sellers now outnumber Home Buyers by 70%, the largest margin ever recorded 🤯 👀 https://t.co/FW9jdDJwKK
+     🖼  photo: https://pbs.twimg.com/media/HZCNNJIW4AA6LDo.jpg
+
+  22. 2130435172625784884  @OilHeadlineNews  2026-12-08T22:51:41.000Z
+     │ API  Crude +2.231 million  gasoline +5.146 million Distillates +5.064 million  Cushing -420,000  SPR actual -3.4million @JuliOnTwtr
+
+  23. 2130588272258621783  @Kalshi  2026-12-09T09:00:03.000Z
+     │ BREAKING: Megaport confirms hackers breached 5 servers at its Solana validator host and drained crypto wallets
+
+  24. 2130713787091001512  @TylerHardt  2026-12-09T17:18:48.000Z
+     │ $PRU and $MET are in serious trouble. There books are loaded with Private Credit Loans, AI Data Center Loans, and most troubling...Multi-family Mortgages and Properties. It's going to get really bad. https://t.co/NdQ1JTHKYM
+
+  25. 2130711842125430997  @NickNemo17  2026-12-09T17:11:04.000Z  [DIG: media]
+     │ In another life we may have been friends https://t.co/GOQC5qBcur
+     🖼  photo: https://pbs.twimg.com/media/HZHPIA6WcAEDddz.jpg
+
+  26. 2130730768406331739  @HormuzReport  2026-12-09T18:26:16.000Z
+     │ BREAKING: Iran has now reportedly launched at least five missiles from its coastline near Jask, targeting U.S. Navy-escorted vessels and ships involved in ship-to-ship oil transfers, with multiple explosions reported in initial accounts.  Iran is now significantly escalating attacks on U.S.-escorted vessels, specifically targeting Fujairah, the UAE’s major oil export and ship-to-ship transfer hub outside the Strait of Hormuz.  Bloomberg reports that five tankers have been attacked near Fujairah in recent days, while multiple supertankers have turned away from the oil hub.
+
+  27. 2130683368115466502  @wallstengine  2026-12-09T15:17:55.000Z
+     │ JPMORGAN $JPM CFO ON AI FINANCING:   THE BANK IS "VERY HAPPY TO GIVE UP SHARE FOR DEALS THAT WE DON'T LIKE"; THIS IS THE KIND OF MARKET WHERE LENDERS CHASE DEALS AND END UP MAKING BAD RISK DECISIONS
+
+  28. 2130654487643869298  @VolSignals  2026-12-09T13:23:10.000Z  [DIG: media]
+     │ NEGATIVE GAMMA. EVERYWHERE. https://t.co/a4FkU4cEds
+     🖼  photo: https://pbs.twimg.com/media/HZGa9dGXUAAQM72.jpg
+
+  29. 2130703219294957845  @Kalshi  2026-12-09T16:36:48.000Z
+     │ JUST IN: Apple is down again https://t.co/XOtiUzuydj
+
+  30. 2130673944927555879  @MHaas2020  2026-12-09T14:40:29.000Z
+     │ New loan out of Kissimmee, FL, just south of Orlando.  A 309-unit apartment community that finished construction in 2025 got a $70.5M floating-rate bridge loan in early November. About $55.7M of it is funded so far. It went right into a new CRE CLO later that month.  That works out to about $228K a unit, at roughly 6.4% with an initial term of just under two years.  Good to see lenders still financing new supply in Central Florida. Occupancy and cash flow aren't reported yet, so this is one I'll keep an eye on.
+
+  31. 2130421426675237191  @RobinWigg  2026-12-08T21:57:04.000Z  [DIG: media, link]
+     │ Oracle bonds are now trading like junk, and not strong junk either. If it does get downgraded then the Ellisons — father and son — might make up about 10% of the entire US junk bond market. https://t.co/J7VXivL5S3 https://t.co/eiQf4HVh3D
+     🖼  photo: https://pbs.twimg.com/media/HZDG_TvXcAA2Uly.jpg
+     🔗 https://www.ft.com/content/4f5ecd17-c590-4bcc-9d8f-7762ee707d30?shareType=nongift
+
+  32. 2130613954384683374  @WSJ  2026-12-09T10:42:06.000Z  [DIG: link]
+     │ Exclusive: Private-equity firm Clearlake Capital has agreed to buy Troon Golf, one of the largest operators of golf courses, in a deal valued at nearly $2 billion, according to people familiar with the matter https://t.co/01w61DxAqa
+     🔗 https://on.wsj.com/4tP9b9d
+
+
+Bookmark receipt — 2026-12-09T22:28:04Z
+Fetched 32 item(s); review is not yet recorded.
+Returned traversal complete through its recorded head check; this is not owner consumption or a remote snapshot guarantee.
+Latest head check: 2026-12-09T22:28:04Z
+After routing: create --review-template <new-file.json>, fill read states/dispositions, then --mark --review <file.json>.

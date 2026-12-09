@@ -1,0 +1,42 @@
+RESEARCH-INTAKE scan — 2026-12-09 22:27Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-09T18:01:05Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 68 (trailing median 72 over 10 batches)
+  OK   data/2026-12-09/news.json: 2 of 78 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-09/news.json was rewritten by the collector after --mark (fingerprint 5d776c5b083e -> 410071f8f69e): re-scanning it whole; read its ordinary headlines too
+
+[news batches scanned — 1: 2026-12-09..2026-12-09]  (catch-up from last_marked_batch data/2026-12-09/news.json)
+
+[NEW breaches to ROUTE — 5]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  ROUTINE   INFO   -> (per-item agents field)  [1 NEW_WATCH]
+      1 NEW_WATCH item(s) — read data/2026-12-09/news.json
+  ROUTINE   INFO   -> BRENT,TERRY,HENRY,SAM  [DEVELOPMENT [known entity Hormuz + escalation qualifier]]
+      Persian Gulf diesel exports return to prewar levels as loadings east of Hormuz hit record - Baird Maritime
+  PRIORITY  ACTION -> BRENT  [WATCH_HIT [BRENT:'Russia diesel export']]
+      Russian Diesel Exports Stall in December, Squeezing Global Supplies - Energy Intelligence
+  PRIORITY  ACTION -> FLG  [WATCH_HIT [FLG:'upholds rent freeze']]
+      Judge upholds Rent Guidelines Board’s rent freeze vote - Brick Underground
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 22 days before collection]]
+      Nvidia’s longtime CFO faces hot seat in interim CEO debut - CFO Dive
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 0 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  (none open)
+
+[suppressed — still-true, already seen — 5]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=360.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=360bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:META_2026_12_08_5_02_  (META 2026-12-08 ['5.02'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-09/news.json  410071f8f69e
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-09/news.json --receipt eb92e35d1e91

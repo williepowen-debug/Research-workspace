@@ -1136,3 +1136,8 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-09	SHADE	SIG-W-20261209-005	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: DEWEY stub already delivered; ROUTINE theme item	NA	NA		no time-critical ask
 2026-12-09	VULCAN	SIG-W-20261209-008	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: no VULCAN-authored commit found today by my search; IMMEDIATE filing; wake recommendation goes to PROME (BOARD + Will brief); no direct relay tool used	NA	NA		filed 16:41 ET after the close; next session 12/10 09:30 ET
 2026-12-09	TERRY	SIG-W-20261209-008	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: TERRY BOARD-only, orch touch 16:17 ET today; PROME carries TERRY wakes	NA	NA		
+2026-12-09	CYPHER	SIG-W-20261209-010	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: CYPHER on its 12/10 rows (PROME); PRIORITY, no bank outage reported	NA	NA		
+2026-12-09	HAWK	SIG-W-20261209-011	NONE	IN-FLIGHT	NO	NOT DOORBELLED: hawk-e4 launched by PROME 17:24 ET draining its whole WALTER lane (PROME message, commit 0c1726ab9c)	NA	NA		
+2026-12-09	SHADE	SIG-W-20261209-012	NONE	IN-FLIGHT	NO	NOT DOORBELLED: SHADE running under PROME (WQ-875 B, PROME message 17:24 ET)	NA	NA		
+2026-12-09	BRENT	SIG-W-20261209-012	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: title-only watch hit; BRENT routines run on schedule	NA	NA		
+2026-12-09	FLG	SIG-W-20261209-012	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: title-only watch hit, no deadline	NA	NA		

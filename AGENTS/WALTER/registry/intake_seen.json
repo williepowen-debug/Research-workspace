@@ -4,12 +4,14 @@
     "fred:MORTGAGE30US:red": "2026-10-22T19:20:42Z",
     "fred:BAMLH0A0HYM2:red": "2026-10-22T19:20:42Z",
     "edgar:META_2026_12_08_5_02_": "2026-12-09T01:44:11Z",
-    "news:NEW_ALERT:data/2026-12-09/news.json": "2026-12-09T01:44:11Z",
     "news:NEW_WATCH:data/2026-12-09/news.json": "2026-12-09T01:44:11Z",
-    "news:WATCH_HIT:87f3cfdebbb8": "2026-12-09T14:58:46Z"
+    "news:DEVELOPMENT:a127a11913b8": "2026-12-09T22:32:23Z",
+    "news:WATCH_HIT:b5e9de9624c5": "2026-12-09T22:32:23Z",
+    "news:WATCH_HIT:cc77a58c6c89": "2026-12-09T22:32:23Z",
+    "news:WATCH_HIT:6abaf93b778b": "2026-12-09T22:32:23Z"
   },
-  "updated": "2026-12-09T14:58:46Z",
+  "updated": "2026-12-09T22:32:23Z",
   "last_marked_batch": "data/2026-12-09/news.json",
-  "last_marked_sha": "5d776c5b083e",
-  "last_marked_commit": "508230cc65a7a0e3d527ff7fb7e03c879dc4c277"
+  "last_marked_sha": "410071f8f69e",
+  "last_marked_commit": "1bc6edac3e95d7c84ab9f7256589eb63959611d4"
 }
