@@ -50,6 +50,8 @@
 | direxion.com · investors.zillowgroup.com | named as known stops in the 12/09 launch brief; the refusal's form was not re-read at this compilation | 12/08 | KREW, HOMER | `PROME/reports/2026-12-09_wednesday-due-rows/BRIEF.md` line 26 |
 | gulfbusiness.com | security block page (403) | 12/09 | FALCON | PROME/inbox/processed/2026-12-09_from-FALCON_due-row-12-09.md |
 | cutoday.info · maine.gov attorney-general breach list · veritaglobal.net | block page each | 12/09 | DEWEY | PROME/inbox/processed/2026-12-09_from-DEWEY_due-row-12-09.md |
+| www.forbes.com | DataDome CAPTCHA page (403) | 12/09 | SHADE | PROME/inbox/processed/2026-12-09_from-SHADE_insurers-ai-campus-debt.md |
+| www.reinsurancene.ws | 403 to the browser-style name | 12/09 | SHADE | same |
 | autofinancenews.net · isdown.app | bot challenge each | 12/09 | DEWEY | same memo |
 | beckershospitalreview.com | CAPTCHA | 12/09 | DEWEY | same memo |
 
