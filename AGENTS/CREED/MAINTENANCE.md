@@ -11,6 +11,11 @@ Reverse-chronological log of **structural** changes to CREED's docs, folders, sc
 
 ---
 
+## 2026-12-08 — `T-06b` D3 interpretive ruling; STATUS rotation; `PRED-002` resolution terms fixed (on a reviewer's assessment Will relayed into CREED's window)
+- **D3** (THRESHOLDS `T-06b` cell): a vehicle predominantly in real-estate LOANS is outside `T-06b` and is S8b lender-capital evidence; a reading of the WQ-100 text, not an amendment; Will may overrule. ⚠️ The other reading would have made the count 2 (MA Financial).
+- **STATUS rotation:** four settled BOTTOM LINE blocks → `archive/STATUS_ROTATION_2026-12-08.md` (verbatim, crc32), 31.5 KB → 26.3 KB.
+- **`PRED-002`:** resolution terms fixed in the row from the 7/27 registration's own source list (July–December 2026 data-month reports), before any December figure exists. Lesson for new rows: name the period as DATA month or PUBLICATION date at registration.
+
 ## 2026-11-29 — `scripts/absee_county_screen.py` added (DOCKET L1283, Will's standing Florida-thread permission 2026-11-23)
 
 A county screen over the same ABS-EE tape cache as `absee_office_screen.py` (imports its parsers and misfiled-tape repair). It reads every property of every live loan (the office screen reads the first property only) and places Florida properties by the tape's `propertyCounty`, with a city fallback. Built for one registered row, not a recurring report; re-run only on an amended declaration. Outputs: `research/data/2026-11-29_dr4956_absee_county_*`. Record `catchups/2026-11-29.md`, KB-CREED-140. Also new: `registry/BASE_RATING_T-08a_2026-11-29.md`, the first per-band base-rating memo under THRESHOLDS_NOTES header (D).
