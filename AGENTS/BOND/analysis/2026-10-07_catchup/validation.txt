@@ -1,4 +1,4 @@
-==========================================================================
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · ==========================================================================
   BOND CLOSEOUT PASS · 2026-10-07 18:48 local
   workbook conformance + numeric drift + stale assertions + mirror sync · one fetch · one verdict
 ==========================================================================

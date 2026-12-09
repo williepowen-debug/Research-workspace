@@ -1,4 +1,4 @@
-# BOND — owed work, missing work and gaps
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND — owed work, missing work and gaps
 
 **Audit:** October20,2026 12:53 ET, at Will's request. Repository evidence audit; no market refresh, research-rule amendment or repair performed. Read current SCRATCH, docket, prediction ledger, live monitors, grader code, L410 acceptance record and September28 scope ruling. This separates current evidence catch-up from unresolved legacy work. Inbox and WALTER lane are empty at inspection; BND32 is registered and not yet due.
 

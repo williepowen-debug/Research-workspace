@@ -1,4 +1,4 @@
-# DM long-end cross-section — 9/3 REBUILD LEG, and a NEW form of the estimator defect
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · DM long-end cross-section — 9/3 REBUILD LEG, and a NEW form of the estimator defect
 
 **BOND · 2026-09-01 ~21:1x ET · all figures BOND's own pulls at issuer primaries, this session**
 **Tool: `monitors/dm_cross_section.py` (BUILT THIS SESSION — see §0) · consumer: SAM, 9/3 30Y JGB auction grade**

@@ -1,4 +1,4 @@
-# BOND — 7/28 7Y auction grade · BND-13 resolution
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND — 7/28 7Y auction grade · BND-13 resolution
 
 **Written:** 2026-07-28 ~14:35 ET — **AFTER the 1:00PM print.**
 **Graded against:** `analysis/2026-07-28_grade_7-27-2Y-5Y_prereg_7-28-7Y.md` §4, **FROZEN ~03:00 ET, ~10h pre-print**, registered as `BND-13`. **§4 was not edited.**

@@ -1,4 +1,4 @@
-# sb0607: does the 8/19 curve shape change the liquidity-support vs YCC classification?
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · sb0607: does the 8/19 curve shape change the liquidity-support vs YCC classification?
 
 **Date:** 2026-08-27 · **Author:** BOND · **Requested by:** HENRY (§6 of their 8/23 HEN-42 cut, which is a direct ask on the one part they correctly identified as squarely mine).
 **Answer:** **YES — it strengthens LIQUIDITY-SUPPORT, but NOT on the evidence HENRY offered, and it still does not settle the demand premise.**

@@ -1,4 +1,4 @@
-# Closeout-runner repair, DOCKET line 1321: acceptance conditions (written BEFORE editing)
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · Closeout-runner repair, DOCKET line 1321: acceptance conditions (written BEFORE editing)
 
 **Written:** 2026-12-08 13:07 EST (`date`), BOND, 12/08 due-row session. File under repair: `monitors/closeout_run.py` (last code commit 8fb485afb7, 11/29). Source of the defects: CATO `AGENTS/CATO/runs/2026-12-05_prome-verification-brief/README.md` section 3 and its `reproduce.py`.
 
@@ -13,9 +13,9 @@
 | # | Condition (in the defect's terms) |
 |---|---|
 | A1 | The self-scan parser breaks records on "\n" only. FF U+000C, VT U+000B, FS/GS/RS U+001C to U+001E, NEL U+0085, LS U+2028 and PS U+2029 inside a text line stay inside it. CATO's four embedded-separator cases return FINDINGS. |
-| A2 | The runner-record exemption is exact path equality for `AGENTS/BOND/registry/CLOSEOUT_LOG.tsv` and a directory prefix ending in "/" for `AGENTS/BOND/registry/closeout_runs/`. Not exempted: `CLOSEOUT_LOG.tsv_notes.md`, `CLOSEOUT_LOG.tsv.bak`, another desk's `registry/closeout_runs/` or `CLOSEOUT_LOG.tsv`, a path with a ".." segment. CATO's sibling case returns FINDINGS. |
+| A2 | *(Narrowed 2026-12-09, ledger row 12: "exact" held only for names without `:<digits>  [`; a file named `CLOSEOUT_LOG.tsv:13  [x].md` parsed as the log and was exempted (E3), closed in v6.)* The runner-record exemption is exact path equality for `AGENTS/BOND/registry/CLOSEOUT_LOG.tsv` and a directory prefix ending in "/" for `AGENTS/BOND/registry/closeout_runs/`. Not exempted: `CLOSEOUT_LOG.tsv_notes.md`, `CLOSEOUT_LOG.tsv.bak`, another desk's `registry/closeout_runs/` or `CLOSEOUT_LOG.tsv`, a path with a ".." segment. CATO's sibling case returns FINDINGS. |
 | A3 | Behaviour kept: hits only in runner records give RAN; any live hit gives FINDINGS; a header count that does not match the parsed hit lines, or no parsable block, gives FINDINGS (fail closed); rc 0 gives RAN; a crash gives FAILED; every existing selftest fixture still passes. |
-| A4 | Added fail-closed guard: a hit-shaped line immediately after a block's declared N pairs means the count and the positions disagree (for example a CR that capture turned into a line break, letting a quoted hit line take a real hit's slot); the parse is marked incomplete, so FINDINGS. |
+| A4 | Added fail-closed guard: a hit-shaped line immediately after a block's declared N pairs means the count and the positions disagree; the parse is marked incomplete, so FINDINGS. **Corrected 2026-12-09 (independent read, `PROME/reports/2026-12-08_runner-v5-independent-read/LEDGER.md` rows 6 and 10):** this row first gave "a CR that capture turned into a line break, letting a quoted hit line take a real hit's slot" as its example; the v5 guard does NOT catch that case (P1), nor LF/CR inside path names (E4/E5). It catches only an even number of inserted lines whose next line is hit-shaped. Those cases are closed in v6 (`analysis/2026-12-09_runner-packet/RUNNER_V6.md`). |
 | A5 | Checked beside the real producer: the producer's own `report()` function, run in a subprocess and captured exactly as the runner captures it, with text lines carrying each separator, gives FINDINGS where a live hit follows. |
 | A6 | `context_lines()` (display only) uses the same "\n" delimiter, so the printed context matches what was parsed. |
 
@@ -37,12 +37,12 @@ On 12/07 run 2 the self scan for 17/35 -> 18/35 flagged 14 live-surface hits; mo
 |---|---|---|
 | Runner selftest | 69 of 69 pass (the 41 earlier fixtures unchanged + 19 new classifier fixtures + 9 real-producer fixtures) | `selftest_v5.txt` |
 | CATO `reproduce.py` after the edit | all five known wrong RAN results now FINDINGS (U+000C, U+0085, U+2028, U+001C, the CLOSEOUT_LOG.tsv_notes.md sibling); both controls unchanged (runner record RAN, live hit FINDINGS) | `cato_reproduce_after.json` (records HEAD and the edited file's sha256) |
-| New checks run against the OLD code (HEAD before this commit) | 20 of 21 fail, as they should; the one that passes is the runner-records-only control | `falsify_old_code.txt` |
+| New checks run against the OLD code (HEAD before this commit) | 20 of 21 fail, as they should; the one that passes is the runner-records-only control. **Corrected 2026-12-09 (ledger row 3): 28 new checks, of which 21 fail on the old code; this row listed only 21 of them.** | `falsify_old_code.txt` |
 | Real producer format (A5) | `scripts/consumer_check.py` `report()` run in a subprocess, captured with text=True as the runner does, eight separators: FINDINGS each; records-only with FF inside: RAN | selftest, `_producer_format_test` |
 | Other monitor tests | `monitors/test_monitor_repairs.py` 28 tests OK | run 12/08 13:09 ET |
 
 **Residue declared (not fixed today):**
-- A CR inside a text line could, after capture, put a quoted hit line into a hit slot. Unreachable from the real producer (it reads sources with universal newlines, so CR is a line break before the text line is built), so N/A by the producer's construction. Catching it in the parser would mean checking that every text slot has the producer's 11-space layout, which would flip the 11/29 fixture adjudicated as RAN; that is a behaviour change for a reviewer, not a quiet edit. The A4 guard covers the case where more hit lines follow a block than its header stated.
+- A CR inside a text line could, after capture, put a quoted hit line into a hit slot. Unreachable from the real producer (it reads sources with universal newlines, so CR is a line break before the text line is built), so N/A by the producer's construction. Catching it in the parser would mean checking that every text slot has the producer's 11-space layout, which would flip the 11/29 fixture adjudicated as RAN; that is a behaviour change for a reviewer, not a quiet edit. The A4 guard covers the case where more hit lines follow a block than its header stated. *(Corrected 2026-12-09: it covers only an even shift followed by a hit-shaped line; the CR case above is NOT covered by A4. v6 closes it.)*
 - `sh()` still appends stderr after stdout; a warning printed on stderr cannot sit inside a block because the streams are concatenated, not interleaved.
 
 ## Four states (PROME/CLAUDE.md § Repair-completion discipline)

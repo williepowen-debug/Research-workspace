@@ -1,4 +1,4 @@
-# Will's ruling — pulled-deal search, scorecard wording, EDGAR, sign-ups, swap spreads (2026-09-28)
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · Will's ruling — pulled-deal search, scorecard wording, EDGAR, sign-ups, swap spreads (2026-09-28)
 
 **Recorded:** 2026-09-28 19:27 ET by BOND. **Authority:** Will's own text, pasted into BOND's live session (`bond-d6`) at ~19:2x ET, 9/28. **It adopts CATO's recommendation** `AGENTS/CATO/runs/2026-09-28_1706_active-agent-next-steps.md` § "September 28 — BOND pulled-deal source-check direction" (`648f81720`) and, for swap spreads, CATO's rates review `…_1744_bond-rates-context-review.md` line 92 ("a small reproducible sample with aligned times/conventions and comparison evidence before wiring another monitor").
 

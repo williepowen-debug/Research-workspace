@@ -1,4 +1,4 @@
-# WQ-317 — Is the US long end IMPORTING, EXPORTING, or on a SHARED driver? (9/22→9/28 episode)
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · WQ-317 — Is the US long end IMPORTING, EXPORTING, or on a SHARED driver? (9/22→9/28 episode)
 
 **Written:** 2026-10-01, data pulled 12:52 ET (`date`) by BOND · **Letter:** PROME DOCKET L532 · `inbox/processed/2026-09-28_from-PROME_WQ-317-cross-market-attribution-read.md` (Will 9/28 17:16 ET: one page; existing HANS/SAM material; "UNDETERMINED" acceptable; daily closes cannot establish causation; no launches, no trade authority) · **Supersedes nothing:** the 9/29 PARTIAL (`analysis/2026-09-29_WQ-317_PARTIAL_…`, `KB-BND-362`) stands and is extended here.
 

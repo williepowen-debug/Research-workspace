@@ -1,4 +1,4 @@
-# Q3 · FORUM-7 §7 — "What changes if FORUM-7 says PREMIUM rather than PATH?" · BOND's rows (co-writer; HENRY leads §7)
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · Q3 · FORUM-7 §7 — "What changes if FORUM-7 says PREMIUM rather than PATH?" · BOND's rows (co-writer; HENRY leads §7)
 
 **Packet:** `inbox/2026-09-25_from-PROME_will-directed-six-questions-BOND.md` (`c29e4ca60`; Will 02:55 ET *"Please direct agents to investigate these"*; DOCKET L477). **Written 2026-09-25 ~03:1x ET, before ACM 9/24, KW 9/21+ and FR2004 as-of 9/23 were read by BOND** (ACM file frontier 9/23, downloaded 01:06 ET). The FORUM-7 rule text (§1–§6) is untouched. Verdict set per §3; qualifier per §BOND (-ABSORPTION / -NO-FOOTPRINT / -D3-GAP).
 

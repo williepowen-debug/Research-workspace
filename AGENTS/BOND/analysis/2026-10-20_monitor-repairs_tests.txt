@@ -1,4 +1,4 @@
-test_bad_old_print_does_not_block_pending_reopening (test_monitor_repairs.GraderPaths.test_bad_old_print_does_not_block_pending_reopening) ... ok
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · test_bad_old_print_does_not_block_pending_reopening (test_monitor_repairs.GraderPaths.test_bad_old_print_does_not_block_pending_reopening) ... ok
 test_bad_snapshots_fail_closed (test_monitor_repairs.GraderPaths.test_bad_snapshots_fail_closed) ... ok
 test_both_loaders_exclude_and_report_bad_rows_each_load (test_monitor_repairs.GraderPaths.test_both_loaders_exclude_and_report_bad_rows_each_load) ... ok
 test_date_names_corrupt_neighbour_while_grading_clean (test_monitor_repairs.GraderPaths.test_date_names_corrupt_neighbour_while_grading_clean) ... ok

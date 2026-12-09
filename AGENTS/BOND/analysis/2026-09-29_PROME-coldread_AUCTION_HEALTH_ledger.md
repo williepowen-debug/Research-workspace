@@ -1,4 +1,4 @@
-COLDREADER · AGENTS/BOND/monitors/AUCTION_HEALTH.md · 48987 B (wc -c, 203 lines) · 49 claims
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · COLDREADER · AGENTS/BOND/monitors/AUCTION_HEALTH.md · 48987 B (wc -c, 203 lines) · 49 claims
 SCORE: 17/49 ✅ · 21 ⚠️ · 11 ❌
 VERDICT (spawner form): PARTLY REPRODUCIBLE — 17 ✅ / 21 ⚠️ / 11 ❌. The 9/23 5Y verdict holds on every bar the document prints, but the file cannot reproduce which bar governs, the OLD pool's basis, or the kill rule that will be graded 10/1.
 (Scratchpad dirs .../5e36fb51-...-81b4-.../scratchpad and ...-99b6-... do not exist → this fallback path.)

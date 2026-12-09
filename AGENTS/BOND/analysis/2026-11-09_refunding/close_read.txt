@@ -1,4 +1,4 @@
-frontier 2026-11-09 2026-11-09
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · frontier 2026-11-09 2026-11-09
 Date   2026-11-05  2026-11-06  2026-11-09
 2 Yr         4.46        4.51        4.56
 3 Yr         4.53        4.59        4.58

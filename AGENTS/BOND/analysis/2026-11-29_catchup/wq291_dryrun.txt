@@ -1,4 +1,4 @@
-[wq291] PDPOSGSC-G3L6 (SBN2024) n=125 latest as-of 2026-11-18 = $45.931B
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · [wq291] PDPOSGSC-G3L6 (SBN2024) n=125 latest as-of 2026-11-18 = $45.931B
           as-of 2026-10-14  $49.388B
           as-of 2026-10-21  $47.923B
           as-of 2026-10-28  $44.974B

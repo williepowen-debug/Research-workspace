@@ -1,4 +1,4 @@
-# FR2004 long-end dealer positions ($B) | series break SBN2024 (resolved at runtime)
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · FR2004 long-end dealer positions ($B) | series break SBN2024 (resolved at runtime)
 as-of            7-11Y    11-21Y      >21Y    LONG-END      w/w
 2026-10-14       40.7B     59.7B     51.0B      151.4B       --
 2026-10-21       37.5B     60.7B     39.8B      138.0B    -13.4

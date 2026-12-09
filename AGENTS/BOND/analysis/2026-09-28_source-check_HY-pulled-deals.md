@@ -1,4 +1,4 @@
-# Source check: junk-bond pulled/postponed/flexed deals + issuance volume (Will: "Lets do the source check" → pulled deals, item 6)
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · Source check: junk-bond pulled/postponed/flexed deals + issuance volume (Will: "Lets do the source check" → pulled deals, item 6)
 
 **Written:** 2026-09-28 19:03 ET by BOND · follows item 6 of `analysis/2026-09-28_coverage-gap-review.md` · **KB:** `KB-BND-358` · no build, no spend, no sign-up done.
 

@@ -1,4 +1,4 @@
-# BOND — Status
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND — Status
 
 **Agent:** BOND · **Domain:** US bond-market structure. **Last session update:** 2026-10-08T16:46:23-04:00 — ninth wake (WQ-390, PROME `prome-7c`): 30Y reopening, F2 buyback, FR2004 9/30, PMMS, official 10/8 curve, whole WALTER lane drained. **Last real data refresh: 2026-10-08.**
 

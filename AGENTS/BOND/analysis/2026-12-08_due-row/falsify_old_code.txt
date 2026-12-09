@@ -1,4 +1,4 @@
-fixtures added in v5: 19 + producer-format 9
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · fixtures added in v5: 19 + producer-format 9
 FAIL sep U+000B
 FAIL sep U+000C
 FAIL sep U+001C

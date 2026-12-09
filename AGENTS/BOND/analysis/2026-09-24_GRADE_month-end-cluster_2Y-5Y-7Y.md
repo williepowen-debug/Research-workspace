@@ -1,4 +1,4 @@
-# GRADE — September month-end coupon cluster: 2Y 9/22 · 5Y 9/23 · 7Y 9/24
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · GRADE — September month-end coupon cluster: 2Y 9/22 · 5Y 9/23 · 7Y 9/24
 
 **Graded:** 2026-09-24 13:0x–13:1x ET (BOND `bond-b0`). ⚠️ **The 2Y and 5Y are graded LATE — 2 days and ~24h after the print — because BOND had no session 9/18–9/23. Nobody else on the fleet graded the 5Y (VERIFIED ABSENT: recursive grep for `91282CRN3` over `AGENTS/` (BOND excluded), `PROME/*.md|*.tsv`, repo-root `HEARTBEAT.md` and `memory/auto/` at ~13:0x found no grade; PROME re-grepped root `HEARTBEAT.md` independently 9/24 and concurs).**
 **Instrument:** `monitors/grade_auction.py --cusip` (venv; `--selftest` 21/21 at 13:0x), print re-verified field-by-field at the TreasuryDirect `TA_WS/securities/search?cusip=` primary. Percentages = % of COMPETITIVE ACCEPTED. **No tail computed** (retired 2026-07-28; wire tails are `[med-conf]` and fire nothing).

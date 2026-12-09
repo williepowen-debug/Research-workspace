@@ -1,4 +1,4 @@
-   ✅ 9/10 accepted total = $5,187,000,000 (details sum == ops row)
+   FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · ✅ 9/10 accepted total = $5,187,000,000 (details sum == ops row)
    ✅ 9/10 legacy (coupon<=2.50) share = 75.09%
    ✅ 9/10 top-3 share = 71.39%
    ✅ 9/10 23 of 40 accepted

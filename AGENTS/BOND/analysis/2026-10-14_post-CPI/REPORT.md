@@ -1,4 +1,4 @@
-# October14 post-CPI rates and Treasury functioning
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · October14 post-CPI rates and Treasury functioning
 
 **BOND · written October14, 2026 · intraday evidence cutoff 13:59 EDT; Beige Book added after14:00.** Authorization: Will's October14 own-terminal assignment plus existing desk obligations. No trade, new threshold, source purchase or external send. Existing WQ-400 definition encoded as ruled, prospectively. Raw captures and arithmetic: `raw/manifest.json`, `raw/derived.json`; runtime/ownership: `BOOT.md`.
 

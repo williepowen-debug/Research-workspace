@@ -1,4 +1,4 @@
-COLDREADER · AGENTS/BOND/CLOSEOUT.md · 5291 B · 39 claims
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · COLDREADER · AGENTS/BOND/CLOSEOUT.md · 5291 B · 39 claims
 SCORE: 10/39 ✅ · 25 ⚠️ · 4 ❌
 ❌ 10 L16 "Standard ... | Steps C1–C12" vs L36 "C11. Charter check (Heavy)." — Standard includes a step labelled Heavy-only; a reader cannot tell whether C11 runs at Standard.
 ❌ 12 L18 "Addendum | Any ending after the first in the same day | Floor A1–A3 + the conditionals" vs L20 "End-of-day runs at least Standard." — an end-of-day ending that is not the day's first is both Addendum (floor only) and >=Standard. Tiers are keyed on three different axes (restart time / session content / ordinal in day) with no precedence.

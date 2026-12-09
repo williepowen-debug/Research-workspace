@@ -53,6 +53,21 @@ v5 2026-12-08 (DOCKET L1321; CATO AGENTS/CATO/runs/2026-12-05_prome-verification
      CLOSEOUT_LOG.tsv_notes.md). Now: the log is matched exactly, closeout_runs/ by directory
      prefix, and a path with a ".." segment is never exempted.
 
+v6 2026-12-09 (DOCKET L1321; the one independent read of v5,
+  PROME/reports/2026-12-08_runner-v5-independent-read/LEDGER.md rows 6, 7, 10, 12; record
+  AGENTS/BOND/analysis/2026-12-09_runner-packet/RUNNER_V6.md). All were also wrong RANs on v4:
+ 13. E3: the lazy hit-line path capture stopped at the FIRST ":<digits>  [", so a sibling file named
+     "CLOSEOUT_LOG.tsv:13  [x].md" parsed as the exact log path and was exempted. Now: the hit line
+     must match the producer's whole layout and the path is captured up to the LAST ":<digits>  [";
+     and only a plain path (printable ASCII, no space) can be a runner record.
+ 14. E4/E5 (and P1, P6): a line feed or carriage return inside a path, or a CR inside a text line,
+     shifted the pair positions; the v5 guard caught only an even shift followed by a hit-shaped
+     line. Now: every text slot must have the producer's layout (11 spaces, then text), and the
+     first non-blank line after a block must not be hit-shaped; either failure is incomplete,
+     fail closed. Re-adjudicated: the 11/29 night fixture quoted a hit line in a text slot with 8
+     spaces, a shape report() cannot print (it prints 11 spaces + stripped text); its producer
+     form stays RAN, the 8-space form now fails closed.
+
   THIS SCRIPT DOES NOT CERTIFY THE CLOSEOUT. It certifies that the mechanical
   steps EXECUTED, what they returned, and that nothing moved between the run and
   the commit. Whether STATUS says something true is judgement, listed as such.
@@ -148,7 +163,11 @@ def classify_claim(rc, out, acked: bool) -> str:
 # entry is an EXACT path. A sibling such as CLOSEOUT_LOG.tsv_notes.md is no longer exempted.
 RUNNER_RECORDS = ("AGENTS/BOND/registry/closeout_runs/", "AGENTS/BOND/registry/CLOSEOUT_LOG.tsv")
 _STALE_HDR = re.compile(r"🔴 STALE ON A LIVE SURFACE.*\((\d+)\)")
-_HIT_LINE = re.compile(r"^ {8}(\S+?):(\d+)  \[")     # consumer_check report(): 8 spaces, path:line, 2 spaces, [
+_HIT_LINE = re.compile(r"^ {8}(\S+?):(\d+)  \[")     # consumer_check report(): 8 spaces, path:line, 2 spaces, [ (shape test)
+# v6: the whole 🔴 hit line as report() prints it, path captured GREEDILY up to the LAST ":<digits>  [" (E3)
+_HIT_FULL = re.compile(r"^ {8}(.+):(\d+)  \[[^\n]*\]$")
+_TEXT_SLOT = re.compile(r"^ {11}\S")                 # report() text line: 11 spaces + stripped source text (v6)
+_PLAIN_PATH = re.compile(r"[\x21-\x7e]+")              # a runner record is a plain path: printable ASCII, no space (v6)
 
 
 def self_hits_split(out: str):
@@ -171,18 +190,21 @@ def self_hits_split(out: str):
         n = int(m.group(1)); stated += n
         for k in range(n):
             j = i + 1 + 2 * k
-            h = _HIT_LINE.match(lines[j]) if j < len(lines) else None
-            if not h:
-                ok = False
+            h = _HIT_FULL.match(lines[j]) if j < len(lines) else None
+            if not h or j + 1 >= len(lines) or not _TEXT_SLOT.match(lines[j + 1]):
+                ok = False                            # v6: a text slot off the producer layout = a shifted pair
                 break
             paths.append(h.group(1))
         i += 1 + 2 * n
-        if ok and i < len(lines) and _HIT_LINE.match(lines[i]):
+        nxt = i
+        while nxt < len(lines) and not lines[nxt].strip():
+            nxt += 1                                  # v6 (P6): skip blank lines before the after-block test
+        if ok and nxt < len(lines) and _HIT_LINE.match(lines[nxt]):
             ok = False                                # more hit lines than the header stated
 
     def is_record(p):
-        if ".." in p.split("/"):
-            return False
+        if ".." in p.split("/") or not _PLAIN_PATH.fullmatch(p):
+            return False                              # v6: an odd name is never a runner record (fail closed)
         return any(p.startswith(r) if r.endswith("/") else p == r for r in RUNNER_RECORDS)
     runner = [p for p in paths if is_record(p)]
     other = [p for p in paths if not is_record(p)]
@@ -608,9 +630,12 @@ FIXTURES = [
      self_hits_split(_CC_MIXED)[0] == ["AGENTS/BOND/registry/closeout_runs/2026-11-29.transcript.md"]),
     ("self: a CLOSEOUT_LOG.tsv hit is a runner record → RAN",
      classify_self_consumer(1, _CC_RUNS_ONLY.replace("closeout_runs/2026-11-29.transcript.md:600", "CLOSEOUT_LOG.tsv:40"))[0] == "RAN"),
-    ("REAL 11/29 night counterexample: a transcript TEXT line quoting another desk's hit line is not a hit → RAN",
+    ("REAL 11/29 night counterexample, producer form (11 spaces): a transcript TEXT line quoting another desk's hit line is not a hit → RAN",
      classify_self_consumer(1, _CC_RUNS_ONLY.replace("           args: superseded=[['MIN at 2+ auctions inside 30 days', 'MIN at one or more']]",
-                                                     "        AGENTS/DAEDALUS/runs/2026-08-28_WIRING_SWEEP/leg17.md:50  [MIN at 2+ auctions inside 30 days]"))[0] == "RAN"),
+                                                     "           AGENTS/DAEDALUS/runs/2026-08-28_WIRING_SWEEP/leg17.md:50  [MIN at 2+ auctions inside 30 days]"))[0] == "RAN"),
+    ("v6 re-adjudication: the same quote with 8 spaces in a TEXT slot (report() cannot print it) → FINDINGS, fail closed",
+     classify_self_consumer(1, _CC_RUNS_ONLY.replace("           args: superseded=[['MIN at 2+ auctions inside 30 days', 'MIN at one or more']]",
+                                                     "        AGENTS/DAEDALUS/runs/2026-08-28_WIRING_SWEEP/leg17.md:50  [MIN at 2+ auctions inside 30 days]"))[0] == "FINDINGS"),
     # v5 (L1321): CATO 12/05 defects, their neighbours, and the kept behaviour
     *[(f"REAL CATO 12/05 defect 1: U+{ord(s):04X} inside a runner-record text line, live hit after → FINDINGS",
        classify_self_consumer(1, _sep_case(s))[0] == "FINDINGS") for s in _SEPARATORS],
@@ -634,6 +659,25 @@ FIXTURES = [
      classify_self_consumer(1, _cc_block([(_REC, "t"), (_REC, "t")], stated=1))[0] == "FINDINGS"),
     ("self: output cut before a stated hit (header 2, one pair) → FINDINGS",
      classify_self_consumer(1, _cc_block([(_REC, "t")], stated=2))[0] == "FINDINGS"),
+    # v6 (L1321): the independent reader's counterexamples (PROME/reports/2026-12-08_runner-v5-independent-read/LEDGER.md)
+    ("REAL reader E3: a sibling FILE named 'CLOSEOUT_LOG.tsv:13  [x].md' is not the runner log → FINDINGS",
+     classify_self_consumer(1, _cc_block([("AGENTS/BOND/registry/CLOSEOUT_LOG.tsv:13  [x].md", "t")]))[0] == "FINDINGS"),
+    ("REAL reader E3 parse: the path is captured to the LAST ':<digits>  ['",
+     self_hits_split(_cc_block([("AGENTS/BOND/registry/CLOSEOUT_LOG.tsv:13  [x].md", "t")]))[1] == ["AGENTS/BOND/registry/CLOSEOUT_LOG.tsv:13  [x].md"]),
+    ("self: a 'CLOSEOUT_LOG.tsv:1' name with no space is not the log → FINDINGS (reader X10)",
+     classify_self_consumer(1, _cc_block([("AGENTS/BOND/registry/CLOSEOUT_LOG.tsv:1", "t")]))[0] == "FINDINGS"),
+    ("self: a runner-record path with a space or a tab is not exempted → FINDINGS",
+     classify_self_consumer(1, _cc_block([(_REC.replace("example", "ex ample"), "t")]))[0] == "FINDINGS"),
+    *[(f"REAL reader E{n}: {nm} inside closeout_runs/ directory names, live hit after → FINDINGS",
+       classify_self_consumer(1, _cc_block([("AGENTS/BOND/registry/closeout_runs/q:1  [x]" + nl + "z" + nl + "        AGENTS/BOND/registry/closeout_runs/r:1  [x]" + nl + "z" + nl + "zz.md", "t"),
+                                            (_LIVE, "live")], stated=2).replace("\r", "\n"))[0] == "FINDINGS")
+      for n, nm, nl in ((4, "LF", "\n"), (5, "CR", "\r"))],
+    ("REAL reader P1: CR inside a text line puts a quoted hit line in a hit slot, live hit after → FINDINGS",
+     classify_self_consumer(1, _cc_block([(_REC, "quoted\r        " + _REC + ":13  [old]"), (_LIVE, "live")]).replace("\r", "\n"))[0] == "FINDINGS"),
+    ("REAL reader P6: header 1, a record pair, a BLANK line, then a live pair → FINDINGS",
+     classify_self_consumer(1, _cc_block([(_REC, "t")]) + "\n" + "        " + _LIVE + ":13  [old]\n           live\n")[0] == "FINDINGS"),
+    ("self: a block followed by a blank line and the next ── label stays complete → RAN",
+     classify_self_consumer(1, _cc_block([(_REC, "t")]) + "\n  ── value · superseded a → current b\n")[0] == "RAN"),
     ("self: rc 0 → RAN", classify_self_consumer(0, "✓ clean")[0] == "RAN"),
     ("self: crash → FAILED", classify_self_consumer(None, "")[0] == "FAILED"),
     ("ordering: older surface lags", lags(100.0, 50.0) is True),

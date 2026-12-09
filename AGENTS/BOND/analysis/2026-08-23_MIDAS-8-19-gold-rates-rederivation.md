@@ -1,4 +1,4 @@
-# BOND — NON-AUTHOR RE-DERIVATION OF MIDAS'S 8/19 GOLD/REAL-RATE ATTRIBUTION
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND — NON-AUTHOR RE-DERIVATION OF MIDAS'S 8/19 GOLD/REAL-RATE ATTRIBUTION
 
 **Written:** 2026-08-23 (Sun ~12:0x ET, markets CLOSED — every figure is a final-for-week print, none live) · **Session:** PROME-spawned orch, full-owner · **Owner:** BOND
 **Subject:** MIDAS published "≈89% of the 8/19 gold move unexplained by real rates," then SELF-RETRACTED to a two-factor 61–69% band. That retraction now sits on HEARTBEAT §8, a boot-loaded fleet surface, verified for EXISTENCE only. Nobody had re-run it. This is the re-run, at BOND's own instruments.

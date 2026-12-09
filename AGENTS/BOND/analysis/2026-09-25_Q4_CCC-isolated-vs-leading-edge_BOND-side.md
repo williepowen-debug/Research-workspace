@@ -1,4 +1,4 @@
-# Q4 · Is CCC weakness isolated, or the leading edge of broad repricing? · BOND's side (dealer inventory + sovereign/real-yield driver)
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · Q4 · Is CCC weakness isolated, or the leading edge of broad repricing? · BOND's side (dealer inventory + sovereign/real-yield driver)
 
 **Packet:** `inbox/2026-09-25_from-PROME_will-directed-six-questions-BOND.md` (`c29e4ca60`; Will 02:55 ET; DOCKET L477, needed by Sat 9/26). **Lead: LIQUID** (`AGENTS/LIQUID/reports/2026-09-25_Q4_ccc-isolated-vs-leading-edge.md`). **Deconflicted 9/25 ~03:2x:** LIQUID owns the ICE tier structure — **cite LIQUID's tier figures; BOND publishes none**. BOND covers (1) dealer inventory and (2) the sovereign/real-yield driver, plus what the fleet holds on issuance. Existing gates only; no new thresholds; no trade. Reproducible: `analysis/2026-09-25_Q4_tier_and_dealer_pull.py`.
 

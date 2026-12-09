@@ -1,4 +1,4 @@
-# BOND outbox delivery audit — 2026-09-28 13:30 ET (Will-directed housekeeping)
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND outbox delivery audit — 2026-09-28 13:30 ET (Will-directed housekeeping)
 
 **Rule applied (BOND CLAUDE.md §MAIL):** a packet moves to `outbox/delivered/` only after its CONTENT is verified at the recipient. That means one of: a copy in their inbox under any filename (the fleet often renamed `to-X` to `from-BOND`), git history of such a copy, or the recipient's own record carrying the packet's substance. A missing filename was never read as non-delivery.
 

@@ -1,4 +1,4 @@
-# FR2004 — SBN2022/SBN2024 bucket comparability probe + the true ceiling
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · FR2004 — SBN2022/SBN2024 bucket comparability probe + the true ceiling
 
 **BOND · 2026-09-14 ~13:0x ET** · WQ-157 leg ② / DOCKET L271 premise work, ahead of the **2026-09-18** deliverable.
 **Status: the two OPEN premises are CLOSED. The join itself is UNBUILT.**

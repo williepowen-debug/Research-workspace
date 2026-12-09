@@ -1,4 +1,4 @@
-=== BOND CDX-basis PROXY (free) — HYG/IEF credit-excess ===
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · === BOND CDX-basis PROXY (free) — HYG/IEF credit-excess ===
             HYG/IEF  HYG/IEF_z20  LQD/IEF  LQD/IEF_z20
 Date                                                  
 2026-11-13   0.8545       1.6336   1.1418       0.3642

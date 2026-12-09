@@ -1,4 +1,4 @@
-# PRE-PRINT RECORD — 9/17 10Y TIPS-R `91282CRE3` · SEP-vs-path grade (`KB-BND-283` falsifier) · F2 per-op carrier scope
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · PRE-PRINT RECORD — 9/17 10Y TIPS-R `91282CRE3` · SEP-vs-path grade (`KB-BND-283` falsifier) · F2 per-op carrier scope
 
 **Written 2026-09-17 08:2x–08:4x ET — BEFORE the 1:00PM ET TIPS print. Committed pre-print deliberately.**
 **Author:** BOND · **Driver:** PROME WQ-184 L0 Tier-1 spawn (`prome-ae`) on `PROME/DOCKET.tsv` **L404** (dated today) + **L401** (9/16); inbox item `2026-09-16_from-PROME_morning-decision-work.md` (SEP assessment + F2 carrier).

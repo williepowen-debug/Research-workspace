@@ -1,4 +1,4 @@
-[docket_check] requested window 2026-10-20 -> 2026-11-10 (21d)
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · [docket_check] requested window 2026-10-20 -> 2026-11-10 (21d)
 [docket_check] feed sees through NOTHING  |  coupon auctions in reference set: 0  |  docketed: 0  |  MISSING: 0
 
 [docket_check] ⚠️ COVERAGE IS PARTIAL — VERIFIED ONLY THROUGH (nothing).

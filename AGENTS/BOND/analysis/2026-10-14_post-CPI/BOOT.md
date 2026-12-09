@@ -1,4 +1,4 @@
-# BOND boot receipt — October14,2026
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND boot receipt — October14,2026
 
 Runtime Codex CLI/OpenAI, model `gpt-6.1-sol`, reasoning `high`, verified at Will-launched host PID330017 command. Session `01a13b8c-bf81-7d83-9731-47f494922784` from CODEX_THREAD_ID, exact cwd and read-only stored metadata corroborated. Repo/worktree `/home/willi/Research-workspace`; desk `/home/willi/Research-workspace/AGENTS/BOND`.
 

@@ -1,4 +1,4 @@
-# BOND pre-auction read, 2026-11-10: CPI and Waller on the curve
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND pre-auction read, 2026-11-10: CPI and Waller on the curve
 
 **Written 2026-11-10 11:4x ET** (desktop, Claude Code, `claude-opus-5-5`; launched by PROME prome-07 on Will's 11:38 ET word). $0. No score, band, gate, threshold or card moved.
 

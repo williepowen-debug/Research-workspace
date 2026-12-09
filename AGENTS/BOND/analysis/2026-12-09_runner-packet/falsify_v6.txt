@@ -1,0 +1,12 @@
+new fixtures: 11; FAIL on v5 code: 7; pass on v5 code: 4
+pass REAL 11/29 night counterexample, producer form (11 spaces): a transcript TEXT line quoting another desk's hit line is not a hit → RAN
+FAIL v6 re-adjudication: the same quote with 8 spaces in a TEXT slot (report() cannot print it) → FINDINGS, fail closed
+FAIL REAL reader E3: a sibling FILE named 'CLOSEOUT_LOG.tsv:13  [x].md' is not the runner log → FINDINGS
+FAIL REAL reader E3 parse: the path is captured to the LAST ':<digits>  ['
+pass self: a 'CLOSEOUT_LOG.tsv:1' name with no space is not the log → FINDINGS (reader X10)
+pass self: a runner-record path with a space or a tab is not exempted → FINDINGS
+FAIL REAL reader E4: LF inside closeout_runs/ directory names, live hit after → FINDINGS
+FAIL REAL reader E5: CR inside closeout_runs/ directory names, live hit after → FINDINGS
+FAIL REAL reader P1: CR inside a text line puts a quoted hit line in a hit slot, live hit after → FINDINGS
+FAIL REAL reader P6: header 1, a record pair, a BLANK line, then a live pair → FINDINGS
+pass self: a block followed by a blank line and the next ── label stays complete → RAN

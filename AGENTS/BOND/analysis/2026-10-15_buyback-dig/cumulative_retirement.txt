@@ -1,4 +1,4 @@
-Cumulative buyback retirement, long bonds, all ops 2024-01-01 -> 2026-10-15 (FiscalData details; issued = MSPD 9/30 tranche sum)
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · Cumulative buyback retirement, long bonds, all ops 2024-01-01 -> 2026-10-15 (FiscalData details; issued = MSPD 9/30 tranche sum)
 cusip      cpn    maturity    retired$B  issued$B  %issued  last op
 912810TH1  3.250 2042-05-15    14.07     49.84   28.2%  2026-10-15
 912810RV2  3.000 2047-02-15     6.92     40.83   17.0%  2026-06-03

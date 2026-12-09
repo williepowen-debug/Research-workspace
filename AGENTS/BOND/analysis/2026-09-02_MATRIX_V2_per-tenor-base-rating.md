@@ -1,4 +1,4 @@
-# MATRIX_V2 `I'` — PER-TENOR BASE-RATING (owed 9/4, delivered 9/2)
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · MATRIX_V2 `I'` — PER-TENOR BASE-RATING (owed 9/4, delivered 9/2)
 
 **Session:** BOND 2026-09-02 (Wed) ~19:3x–20:xx ET, PROME-spawned Tier-1 (bond-28) · **Obligation:** Will-ruled 2026-08-20 (MATRIX_V2 adoption) + 2026-08-27 (`PROME/proposals/2026-08-27_matrix-v2-kill-scope-RULED.md`) — *"the 9/4 base-rating MUST report hit-rate and separation PER TENOR"* (`KB-BND-174`) · **Tool:** `monitors/matrix_v2_base_rate.py` (new, no fitted parameters; run under `.venv`) · **Inputs:** `data/auction_history_v2_prome-spawned.csv` (390 rows, 2023-01-10 → 2026-08-13) + TA_WS overlay (5 prints to 8/27) via `grade_auction.load()`; TLT unadjusted closes via yfinance 2022-12-01 → 2026-09-02 (n=940).
 **Position impact:** NONE. Nothing here moves a threshold — the ruled dual-print stands until the kill next evaluates 9/8–9/10; **one Will-gated question is raised in §5 and NOT answered here.**

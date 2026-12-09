@@ -1,4 +1,4 @@
-# Live refresh — consumer and watcher dispositions
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · Live refresh — consumer and watcher dispositions
 Written 2026-10-05.
 
 Paramount estimate 12.4 → final second-lien 11.4: the series-qualified cross scan found three BOARD references; a named correction is delivered to WALTER under root carve-out 1. Unrelated numeric candidates are not certified and were not packeted. Self scan identified dated snapshots and three KB rows: original snapshot bodies were preserved byte-for-byte under explicit FROZEN historical wrappers (original-body crc32/SHA256 recorded); KB launch figures were annotated SUPERSEDED adjacent to the value. No threshold, band, score or capital rule changed.

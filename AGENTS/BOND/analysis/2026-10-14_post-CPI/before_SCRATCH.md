@@ -1,4 +1,4 @@
-# BOND SCRATCH — 2026-10-08T16:47:41-04:00
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND SCRATCH — 2026-10-08T16:47:41-04:00
 
 > STATE AT WRITING: WQ357 LATER/path C to October14; WQ280 NO-ADD. TLT October16 82P ×1 / TBT10 per October7 capture; no fill inferred. Operational kill MET recommendation, execution deferred; 9/23 window closed (first-published MET), 9/30 3–6Y unwind −$7.194B reported not graded. Composite17/35=5+4+2+3+1+1+1; auction counter2. OPEN predictions0. Official Treasury frontierOctober8, ICE creditOctober7.
 

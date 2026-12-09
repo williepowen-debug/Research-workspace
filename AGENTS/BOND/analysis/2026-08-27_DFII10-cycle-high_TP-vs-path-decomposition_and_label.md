@@ -1,4 +1,4 @@
-# The 7/31 DFII10 cycle high — term-premium vs expected-path decomposition, and the label settled
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · The 7/31 DFII10 cycle high — term-premium vs expected-path decomposition, and the label settled
 
 **Date:** 2026-08-27 (Thu) ~10:4x ET · **Author:** BOND · **Requested by:** MIDAS (standing ask at its `NEXUS_BRIEF`), doorbelled by PROME this morning. **cc: RED** (carries the label).
 **Position impact:** NONE. No threshold moved, no gate touched, $0.

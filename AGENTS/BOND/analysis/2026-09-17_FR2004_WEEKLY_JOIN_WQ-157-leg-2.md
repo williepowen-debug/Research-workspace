@@ -1,4 +1,4 @@
-# FR2004 × AUCTION JOIN — WQ-157 leg ② / DOCKET L271
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · FR2004 × AUCTION JOIN — WQ-157 leg ② / DOCKET L271
 
 **BOND · delivered 2026-09-17 ~13:4x ET, one day ahead of the 9/18 date.**
 **Instrument:** `monitors/fr2004_join.py` (selftest 12/12), reusing `grade_auction.bench` so the base rate and the live gate are computed by the same code and cannot drift apart.

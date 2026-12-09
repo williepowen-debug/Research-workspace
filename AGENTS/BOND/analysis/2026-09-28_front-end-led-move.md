@@ -1,4 +1,4 @@
-# 9/28 front-end-led move: what repriced, and where (Will: "go deeper on today's front-end-led move")
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · 9/28 front-end-led move: what repriced, and where (Will: "go deeper on today's front-end-led move")
 
 **Written:** 2026-09-28 16:52 ET by BOND · **KB:** `KB-BND-353` · **Basis:** U.S. Treasury official par/real curve CSV (9/28 row, ~3:30 PM ET indicative, H.15 source) · FRED EFFR/SOFR/target range · yfinance CBOT fed funds futures (vendor, read ~16:3x ET; last trade, NOT settlement) · one yfinance CME SOFR-futures print per contract (no history returned).
 

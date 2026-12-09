@@ -1,4 +1,4 @@
-# BOND — 60-DTE REVIEW (OVERDUE) + does Will's 7/16 NO-ADD need revisiting?
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND — 60-DTE REVIEW (OVERDUE) + does Will's 7/16 NO-ADD need revisiting?
 
 **Date:** 2026-08-20 (Thu) · **Author:** BOND · **Trigger:** Will asked in-session — *"'Will's 7/16 NO-ADD stands' — should we revisit this? It is now 8/20."*
 **Instrument:** `TRY-FIRE-004` — 25× TLT Sep-30-2026 77P. **TERRY owns the card, the roll, the harvest and the sizing. BOND owns the channel read only.**

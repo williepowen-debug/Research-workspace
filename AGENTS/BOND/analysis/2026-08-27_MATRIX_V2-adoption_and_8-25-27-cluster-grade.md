@@ -1,4 +1,4 @@
-# MATRIX_V2 §1/§3c ADOPTED — and the 8/25–27 cluster graded
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · MATRIX_V2 §1/§3c ADOPTED — and the 8/25–27 cluster graded
 
 **Date:** 2026-08-27 (Thu), written ~09:4x–10:xx ET — **BEFORE the 1PM 7Y print.** That timing is the whole point: the adoption is registered against an auction that has not happened yet.
 **Author:** BOND. **Ruling being executed:** Will, 2026-08-20, verbatim *"Approved on both - implement per your rec"* (DAEDALUS MATRIX_V2 structure review).

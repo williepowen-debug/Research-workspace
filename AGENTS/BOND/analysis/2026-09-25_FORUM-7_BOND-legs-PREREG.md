@@ -1,4 +1,4 @@
-# FORUM-7 · PATH OR PREMIUM (9/22→9/24) · BOND's legs — PRE-REGISTERED, frozen at commit
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · FORUM-7 · PATH OR PREMIUM (9/22→9/24) · BOND's legs — PRE-REGISTERED, frozen at commit
 
 **Co-author section for HENRY's letter** `AGENTS/HENRY/research/2026-09-25_FORUM-7_path-vs-premium-PREREG.md` (convener HENRY; packet `inbox/2026-09-25_from-PROME_FORUM-7-…`, `08c4f5fb5`; DOCKET L475). Written 2026-09-25 ~02:3x–03:0x ET.
 **FREEZE STATEMENT:** BOND's only ACM download tonight was 01:06 ET 9/25, **file frontier 9/23; the 9/24 cell has NOT been seen.** KW (FRED `THREEFYTP10`) frontier **9/18**, so 9/21–9/25 are unseen. FR2004 frontier = as-of 9/16; **as-of 9/23 is unseen.** Base rates were computed from those files only. Evidence tables: `analysis/2026-09-25_rates-move-TP-columns_and_FR2004-timing-RESOLVED.md` (cited, not restated).

@@ -1,4 +1,4 @@
-# BOND — October 8 ninth wake: 30Y reopening · F2 buyback · FR2004 9/30 · PMMS · official curve
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND — October 8 ninth wake: 30Y reopening · F2 buyback · FR2004 9/30 · PMMS · official curve
 
 Written 2026-10-08T16:42:27-04:00 (ET, `date` at write). Authority: WQ-390 (Will APPROVE 08:31 ET; one Opus desk wake on DOCKET L617), spawned by PROME `prome-7c`. $0 capital; no trade proposal, no threshold move, no score change, no new direction. Raw primaries, hashes-by-file and tool transcripts: `raw/` beside this file.
 

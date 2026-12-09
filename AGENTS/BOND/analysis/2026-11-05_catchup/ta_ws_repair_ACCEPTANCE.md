@@ -1,4 +1,4 @@
-# ta_ws_schema repair: acceptance conditions, written before any edit
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · ta_ws_schema repair: acceptance conditions, written before any edit
 
 DOCKET L859, WQ-229. Reader HOLD: `inbox/2026-11-05_from-PROME_ta-ws-schema-read-HOLD.md` (85a57fec0). Findings verified at the code by BOND before writing this. No level, operator or bar moves. No new tool or checker: the guards go into the three existing files.
 

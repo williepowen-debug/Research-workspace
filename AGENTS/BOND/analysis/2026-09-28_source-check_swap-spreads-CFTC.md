@@ -1,4 +1,4 @@
-# Source check: swap spreads + CFTC positioning (Will: "do the source check on swap spreads and CFTC")
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · Source check: swap spreads + CFTC positioning (Will: "do the source check on swap spreads and CFTC")
 
 **Written:** 2026-09-28 18:04 ET by BOND · follows items 4–5 of `analysis/2026-09-28_coverage-gap-review.md` · **KB:** `KB-BND-355`
 

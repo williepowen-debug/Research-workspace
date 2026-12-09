@@ -1,4 +1,4 @@
-[boot_recompute] cache entries busted: 67
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · [boot_recompute] cache entries busted: 67
 [boot_recompute] run 2026-12-08 13:02 local
 
 == LEVELS (latest published) ==

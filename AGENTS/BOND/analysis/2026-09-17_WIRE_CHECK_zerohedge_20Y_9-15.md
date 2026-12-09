@@ -1,4 +1,4 @@
-# WIRE CHECK — ZeroHedge, "Terrible 20Y Auction Prices With Huge Tail, Lowest Foreign Demand On Record"
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · WIRE CHECK — ZeroHedge, "Terrible 20Y Auction Prices With Huge Tail, Lowest Foreign Demand On Record"
 
 **Author:** Tyler Durden · **Published:** 2026-09-15 13:30 ET (≈30 min after the print)
 **Checked by:** BOND, 2026-09-17 ~10:1x ET, against the **TreasuryDirect primary** (`TA_WS/securities/search`, type=Bond, `originalSecurityTerm`=20-Year, `floatingRate`≠Yes, cache-busted at check time). **n=78 auctions, span 2020-05-20 → 2026-09-15.**

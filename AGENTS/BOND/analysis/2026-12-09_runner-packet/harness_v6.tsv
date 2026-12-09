@@ -1,0 +1,21 @@
+P1	CR inside a record text line that then carries a hit-shaped quote; live hit after (report() + text=True translation)	FINDINGS	FINDINGS	RAN	NO: txt comes from path.read_text() (universal newlines), CR is already a line break	hit list not parsed completely (1 paths parsed) — fail closed
+P2	CRLF inside a record text line, quote after; live hit after	FINDINGS	FINDINGS	RAN	NO: same as P1	hit list not parsed completely (1 paths parsed) — fail closed
+P3	record text line is itself an exact 🔴 header with count (5); live hit after	FINDINGS	FINDINGS	FINDINGS	YES: a transcript line under closeout_runs/ can quote a header and carry the needle	1 hit(s) on live BOND surfaces; 1 runner-record hit(s) exempted
+P4	record text slot empty (hand-built; producer txt always non-empty since it contains the needle)	FINDINGS	FINDINGS	FINDINGS	NO: txt holds the needle, never empty	hit list not parsed completely (0 paths parsed) — fail closed
+P5	trailing whitespace on hit lines and text lines; records only	RAN	FINDINGS	RAN	NO for hit lines (print adds none); harmless	hit list not parsed completely (0 paths parsed) — fail closed
+P6	header count 1, record pair, a BLANK line, then a live pair (A4 checks only the next line)	FINDINGS (malformed)	FINDINGS	RAN	NO by itself: report() never prints a non-hit line between a block's pairs; reachable only via C7 below	hit list not parsed completely (1 paths parsed) — fail closed
+P7	fake header (3) in a 🟠 text line; 🔴 holds only a record; 🟠 hits are live paths	RAN (🟠 is not certified) — FINDINGS here is a false alarm, safe direction	FINDINGS	FINDINGS	YES (needs a 🟠 line quoting a header)	hit list not parsed completely (1 paths parsed) — fail closed
+P8	fake header (1) in a 🟠 text line whose next 🟠 hit is a record; 🔴 holds a LIVE hit	FINDINGS	FINDINGS	FINDINGS	YES	hit list not parsed completely (1 paths parsed) — fail closed
+P9	U+2028 inside a RECORD path (a filename), live hit after	FINDINGS	FINDINGS	FINDINGS	YES if such a filename exists	2 hit(s) on live BOND surfaces
+X1	a FILE named closeout_runs (no slash): 'AGENTS/BOND/registry/closeout_runs'	FINDINGS	FINDINGS	FINDINGS	see note	1 hit(s) on live BOND surfaces
+X2	sibling dir: 'AGENTS/BOND/registry/closeout_runs_old/x.md'	FINDINGS	FINDINGS	FINDINGS	see note	1 hit(s) on live BOND surfaces
+X3	leading ./: './AGENTS/BOND/registry/CLOSEOUT_LOG.tsv'	FINDINGS (or RAN; producer never emits ./)	FINDINGS	FINDINGS	see note	1 hit(s) on live BOND surfaces
+X4	'..' escape: 'AGENTS/BOND/registry/closeout_runs/x/../../STATUS.md'	FINDINGS	FINDINGS	FINDINGS	see note	1 hit(s) on live BOND surfaces
+X5	absolute: '/home/willi/Research-workspace/AGENTS/BOND/registry/CLOSEOUT_LOG.tsv'	FINDINGS (or RAN; never emitted)	FINDINGS	FINDINGS	see note	1 hit(s) on live BOND surfaces
+X6	different case (ext4 case-sensitive: a different file): 'AGENTS/BOND/registry/closeout_log.tsv'	FINDINGS	FINDINGS	FINDINGS	see note	1 hit(s) on live BOND surfaces
+X7	Windows separators (on Linux: one file name in repo root): 'AGENTS\\BOND\\registry\\CLOSEOUT_LOG.tsv'	FINDINGS	FINDINGS	FINDINGS	see note	1 hit(s) on live BOND surfaces
+X8	'.' segment inside the records dir: 'AGENTS/BOND/registry/closeout_runs/./x.md'	RAN	RAN	RAN	see note	1 hit(s), all in the runner's own records (closeout_runs/, CLOSEOUT_LOG.tsv), exempted
+X9	double slash: 'AGENTS/BOND/registry//closeout_runs/x.md'	FINDINGS (never emitted)	FINDINGS	FINDINGS	see note	1 hit(s) on live BOND surfaces
+X10	sibling file named CLOSEOUT_LOG.tsv:1 (regex backtracks correctly): 'AGENTS/BOND/registry/CLOSEOUT_LOG.tsv:1'	FINDINGS	FINDINGS	FINDINGS	see note	1 hit(s) on live BOND surfaces
+X11	sibling file literally named 'CLOSEOUT_LOG.tsv:13  [x].md' (spaces/colon/bracket are legal in Linux names)	FINDINGS	FINDINGS	RAN	YES: rel is printed raw; non-greedy (\S+?) stops at the first ':13  ['	1 hit(s) on live BOND surfaces
+X12	trailing space in path 'CLOSEOUT_LOG.tsv '	FINDINGS	FINDINGS	FINDINGS	YES (legal name)	1 hit(s) on live BOND surfaces

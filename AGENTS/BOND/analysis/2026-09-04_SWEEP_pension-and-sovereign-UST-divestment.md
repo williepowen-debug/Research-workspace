@@ -1,4 +1,4 @@
-# Pension / sovereign-fund UST divestment — news sweep
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · Pension / sovereign-fund UST divestment — news sweep
 **BOND · 2026-09-04 ~09:4x ET · run on Will's ask ("news sweep for other pension programs dropping treasuries or similar")**
 
 > ## 🔴 HEADLINE CORRECTION TO THIS DESK'S OWN 9/4 EARLIER READ

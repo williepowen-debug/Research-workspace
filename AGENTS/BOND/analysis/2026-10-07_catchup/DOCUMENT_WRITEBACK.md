@@ -1,4 +1,4 @@
-# October 7 findings-to-document verification
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · October 7 findings-to-document verification
 
 Checked 2026-10-07T19:48:50.620577-04:00 under PROME/tasks/2026-10-07_catchup/DOCUMENT_WRITEBACK.md. Existing evidence only; no new source sweep or full closeout. Research commit fd84bb90d; archive d2f034178; sender2144da1ad. Exact document-update commit reported in task output to avoid a self-referential hash.
 

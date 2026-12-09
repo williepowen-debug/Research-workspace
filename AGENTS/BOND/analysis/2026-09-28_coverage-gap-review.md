@@ -1,4 +1,4 @@
-# BOND coverage-gap review (Will: "Do you see any gaps in our coverage of bonds that we should work on?")
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND coverage-gap review (Will: "Do you see any gaps in our coverage of bonds that we should work on?")
 
 **Written:** 2026-09-28 17:18 ET by BOND · **Method:** keyword sweep of BOND's own files (excluding `domain/sources/`) + a check of what `boot_recompute.py` / STATUS pull live, then a fleet-wide STATUS/CLAUDE.md sweep, so that a topic another desk covers is not called absent. **Scope limit:** the sweep finds topics that are absent or not pulled live. It cannot judge whether a covered topic is covered WELL.
 

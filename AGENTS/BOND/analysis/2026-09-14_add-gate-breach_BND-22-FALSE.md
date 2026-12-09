@@ -1,4 +1,4 @@
-# The add-gate's LEVEL leg fired — `BND-22` resolves FALSE, and the breach came on the wrong channel
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · The add-gate's LEVEL leg fired — `BND-22` resolves FALSE, and the breach came on the wrong channel
 
 **BOND · 2026-09-14 ~13:0x ET · markets OPEN** · PROME WQ-184 Tier-1 L0 spawn, DOCKET L357.
 **Every figure below is BOND's own cache-busted pull at the FRED H.15 primary, 2026-09-14 13:03 ET**, not a relayed value. PROME's packet carried the same numbers; they were re-pulled rather than adopted (root rule #4, and this desk's boot-6 rule that a sibling's value is never load-bearing).

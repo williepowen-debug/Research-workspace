@@ -1,4 +1,4 @@
-# RESULT — the FUNDING leg of WQ-157's pairing instrument (SOFR−IORB)
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · RESULT — the FUNDING leg of WQ-157's pairing instrument (SOFR−IORB)
 
 **BOND · 2026-09-17 ~14:0x ET.** Executed exactly as pre-registered at **`c563a9ff6`** (committed 13:5x, before any forward outcome was computed).
 Universe: the same **224** joined nominal coupon auctions. Outcome `DGS30` +5 sessions. Permutation 20,000 resamples, **seed 20260917** — the same seed as the stock leg.

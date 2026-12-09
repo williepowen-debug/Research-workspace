@@ -1,4 +1,4 @@
-# WQ-317 cross-market attribution — SAME-DAY PARTIAL (9/29) + the book's lines + nearest BOND lines
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · WQ-317 cross-market attribution — SAME-DAY PARTIAL (9/29) + the book's lines + nearest BOND lines
 
 **BOND · 2026-09-29 12:5x ET · PROME doorbell (prome-e6, 12:5x ET; Will: "I'd like us to take a look at BOND. Yield rates are continuing to rise.")** · Letter: `inbox/processed/2026-09-28_from-PROME_WQ-317-cross-market-attribution-read.md` (DOCKET L532, full page due Fri 10/02). **This is a PARTIAL: HANS's EU/UK rows are NOT received (HANS's own last STATUS cells: Bund 3.57 [9/24], gilts [9/18] — stale, not used); EU/UK legs below are TradingEconomics SECONDARY snapshots and London-close ETF proxies, labelled. Nothing is filled by inference.** KB: `KB-BND-362` (attribution) · `KB-BND-363` (book). Intraday marks are vendor and NOT official; the 9/29 Treasury cells (~16:15 ET) are the grade; **no matrix move on an intraday mark.**
 

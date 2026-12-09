@@ -1,4 +1,4 @@
-[grade] ⚠️ FRN list pull failed (<urlopen error _ssl.c:983: The handshake operation timed out>); using cached frn_cusips_ta_ws.json
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · [grade] ⚠️ FRN list pull failed (<urlopen error _ssl.c:983: The handshake operation timed out>); using cached frn_cusips_ta_ws.json
 [grade] corpus: 45 FRN row(s) EXCLUDED from the 2Y pool (floating-rate notes are not nominal 2Y)
 [grade] ⚠️ TA_WS returned 250 rows = AT CAP. Its date filter is inoperative; this feed is used for RECENT PRINTS ONLY, never for benchmarks.
 [grade] corpus: 360 rows through 2026-09-24 | +16 newer print(s) overlaid from TA_WS

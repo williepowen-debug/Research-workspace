@@ -1,4 +1,4 @@
-[buyback_f2] 2026-10-15 Nominal Coupons / 10Y to 20Y / Liquidity Support -> IN SCOPE
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · [buyback_f2] 2026-10-15 Nominal Coupons / 10Y to 20Y / Liquidity Support -> IN SCOPE
 # BOND -> RED · 2026-10-15 · F2 read, buyback op 2026-10-15 (10Y to 20Y) — OFF-THE-RUN (FT-11 v1.1 off-the-run branch ACTIVATES; the on-the-run flip did not occur)
 
 **Signal:** F2 per-op CUSIP concentration for the 2026-10-15 stepped-up long-end op: recent_share **0.33%** vs the >50% on-the-run cut ⇒ **OFF-THE-RUN (FT-11 v1.1 off-the-run branch ACTIVATES; the on-the-run flip did not occur)**.

@@ -1,4 +1,4 @@
-# BOND startup recovery — 2026-10-20 11:52 ET
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND startup recovery — 2026-10-20 11:52 ET
 
 Scope: Will requested explicit instruction loading, startup, recovery of current work and approvals, and a short status before additional work. This is a recovery checkpoint, not a completed research refresh.
 

@@ -1,4 +1,4 @@
-# BOND — Instrument-Debt Remediation: proposal, not a work order
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND — Instrument-Debt Remediation: proposal, not a work order
 
 **Written:** 2026-08-27 end of day, at Will's ask ("what suggestions do you have for addressing what is not in good shape").
 **Status:** PROPOSAL. Nothing here is executed. Items 1–3 are BOND's own to do once ruled/scheduled; item 4 is fleet-scope and is **not BOND's to impose**.

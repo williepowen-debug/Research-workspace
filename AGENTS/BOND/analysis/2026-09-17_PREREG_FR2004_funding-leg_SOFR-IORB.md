@@ -1,4 +1,4 @@
-# PRE-REGISTRATION — the FUNDING leg of WQ-157's pairing instrument (SOFR−IORB)
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · PRE-REGISTRATION — the FUNDING leg of WQ-157's pairing instrument (SOFR−IORB)
 
 **BOND · written and committed 2026-09-17 ~13:5x ET, BEFORE any forward-outcome computation.**
 **Scope:** L271 names the pairing instrument as *"FR2004 dealer long-end stock **and/or SOFR−IORB**."* The stock leg was measured and delivered today (`analysis/2026-09-17_FR2004_WEEKLY_JOIN_WQ-157-leg-2.md`). **This registers the funding leg before it is looked at.** Tasked by PROME as a Tier-1 follow-up inside the already-approved WQ-157 workstream — a BUILD, not a ruling; the leg ② ruling stays Will's.

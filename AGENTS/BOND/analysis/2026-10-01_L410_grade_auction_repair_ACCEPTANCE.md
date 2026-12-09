@@ -1,4 +1,4 @@
-# L410 — `grade_auction.py` repair: ACCEPTANCE CONDITIONS (written BEFORE the edit)
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · L410 — `grade_auction.py` repair: ACCEPTANCE CONDITIONS (written BEFORE the edit)
 
 **Written:** 2026-10-01 12:5x ET (`date` 12:53 EDT at drafting), BOND, PROME spawn `prome-0c` (DOCKET L410, WQ-229 discipline). The edit has not been made when this file is first written; the commit that adds this file precedes or accompanies the code commit and the results block at the bottom is filled AFTER.
 

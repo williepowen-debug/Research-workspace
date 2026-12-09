@@ -1,4 +1,4 @@
-# What the Treasury curve prices for the PATH — not the decision
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · What the Treasury curve prices for the PATH — not the decision
 
 **BOND · 2026-09-14 ~14:0x ET** · answers WALTER/PROME's reframing: *the hike is ~85% priced and close to settled; what is priced for the SEP, the dot plot and the path BEYOND Wednesday?* Nothing on the fleet board held that. This does — at a stated confidence and with stated limits.
 

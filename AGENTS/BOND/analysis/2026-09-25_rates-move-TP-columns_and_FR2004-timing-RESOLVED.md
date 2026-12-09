@@ -1,4 +1,4 @@
-# BOND — 2026-09-25 (Fri ~01:0x–02:xx ET) · PROME item 2 (Will-directed, 01:01 ET): FR2004 settlement timing RESOLVED · rates-move columns for the HENRY matched-date table
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND — 2026-09-25 (Fri ~01:0x–02:xx ET) · PROME item 2 (Will-directed, 01:01 ET): FR2004 settlement timing RESOLVED · rates-move columns for the HENRY matched-date table
 
 **Packet:** `inbox/2026-09-25_from-PROME_bounded-follow-up-explain-the-rates-move-with-HENRY-and-settle-the-FR2004-timing-question.md` (`40915c8c0`). **Peer:** HENRY builds the joint table at `AGENTS/HENRY/research/2026-09-25_rates-move-and-hike-alignment.md` and cites these columns. Nothing here is a trade or a gate change.
 

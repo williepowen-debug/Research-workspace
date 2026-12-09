@@ -1,4 +1,4 @@
-  closeout_run SELFTEST — 69 fixtures (pure classifiers + real producer format + isolated-repo digest)
+  FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · closeout_run SELFTEST — 69 fixtures (pure classifiers + real producer format + isolated-repo digest)
   ✅ classify: advisory tool crashed (rc None) → FAILED
   ✅ classify: advisory tool traceback with rc 0 → FAILED (orphan_check exits 0 unconditionally)
   ✅ classify: advisory tool rc 1 with output → RAN

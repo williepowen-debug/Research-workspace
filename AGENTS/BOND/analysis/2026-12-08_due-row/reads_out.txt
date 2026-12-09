@@ -1,4 +1,4 @@
-run 2026-12-08_1304 local
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · run 2026-12-08_1304 local
 par current-month HTTP 200
 real current-month HTTP 200
 date        2Y    5Y   10Y   20Y   30Y | R5   R10  R30 | BE10  2s10s 5s30s

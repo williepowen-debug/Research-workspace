@@ -1,4 +1,4 @@
-# October 20 monitor repairs — acceptance before editing
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · October 20 monitor repairs — acceptance before editing
 
 Authorized by Will: “yes lets fix this now”, following `reports/2026-10-20_owed-work-and-gaps.md`.
 

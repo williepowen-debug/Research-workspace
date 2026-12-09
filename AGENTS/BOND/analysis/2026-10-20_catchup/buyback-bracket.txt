@@ -1,5 +1,5 @@
 
-== 2026-07-01 10Y to 20Y accepted 2.000B of offered 15.72B, 2/38 issues
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · == 2026-07-01 10Y to 20Y accepted 2.000B of offered 15.72B, 2/38 issues
    912810TC2 2.000 2041-11-15    1661M ( 83.0%) px  69.008 ytm 4.892  par@15.4y 4.703 [2026-06-30]  spread +18.9bp
    912810TK4 3.375 2042-08-15     339M ( 17.0%) px  83.156 ytm 4.898  par@16.1y 4.74 [2026-06-30]  spread +15.8bp
 

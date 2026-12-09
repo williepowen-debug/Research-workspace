@@ -1,4 +1,4 @@
-# Fed-Path Pricing Map — FOMC 7/28-29 · the arm's falsifier, quantified
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · Fed-Path Pricing Map — FOMC 7/28-29 · the arm's falsifier, quantified
 **Author:** BOND · **Date:** 2026-07-18 (Sat eve, PROME-spawned; markets closed) · **Purpose:** convert the corrected TRY-FIRE-004 falsifier ("real-rate / higher-for-longer policy-path channel falsifies on a dovish Fed repricing") from an assertion into **pre-registered, numbered thresholds** — plus the Will-facing "arm-eligible re-fire day" rule for the banked $500.
 
 > **Data vintage — all [as-of] stamped; markets closed Sat 7/18.** FRED obs 7/16; CME FedWatch pull 7/16 (via web 7/18); Fedspeak window 7/16-17 (last before blackout 7/18-30).

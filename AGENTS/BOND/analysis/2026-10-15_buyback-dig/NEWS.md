@@ -1,4 +1,4 @@
-# BOND — 2026-10-15 news sweep: "are bonds being propped up?" + auctions
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND — 2026-10-15 news sweep: "are bonds being propped up?" + auctions
 
 Will asked 15:08 ET. Web search + fetches 15:08–15:25 ET. KB-BND-472..474; docket row 2026-10-16 added.
 

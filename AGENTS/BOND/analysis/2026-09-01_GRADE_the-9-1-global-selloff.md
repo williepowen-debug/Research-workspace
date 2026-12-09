@@ -1,4 +1,4 @@
-# GRADE — the 2026-09-01 synchronised sovereign selloff
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · GRADE — the 2026-09-01 synchronised sovereign selloff
 
 **BOND · 2026-09-01 ~22:4x ET · all figures BOND's own cache-busted pulls at the FRED / ECB / BoE / MOF primaries this session**
 **Trigger:** WALTER `SIG-W-20260901-006`, which put **BOND on ACTION** and stated explicitly that *"BOND owns the decomposition."* This is that decomposition.

@@ -1,4 +1,4 @@
-# BOND — 2026-10-15 (Thu) boot catch-up: CPI-day official close, PPI-day rally, credit, bars
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND — 2026-10-15 (Thu) boot catch-up: CPI-day official close, PPI-day rally, credit, bars
 
 **Session:** Claude Code, Opus 5.5 (claude-opus-5-5), Will-launched, boot 13:49 ET. Capture `capture.py` → `raw/` (manifest in `raw/manifest.json`). Boot receipts: `docket_check` rc=0 (verified only through 10/22, blind span 10/23→11/05 UNVERIFIED) · `boot_recompute` rc=0 · corrections rc=1 → COR-20261014-36 receipted NO-OP · root pull not needed (HEAD == origin/master at boot fetch; foreign dirty WALTER/TERRY paths untouched).
 

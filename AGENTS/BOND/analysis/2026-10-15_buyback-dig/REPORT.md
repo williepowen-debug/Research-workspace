@@ -1,4 +1,4 @@
-# BOND — 2026-10-15 buyback dig: what the 10/15 op (and the stepped-up program) tells us
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · BOND — 2026-10-15 buyback dig: what the 10/15 op (and the stepped-up program) tells us
 
 **Asked by Will 14:41 ET: "investigate this — what more can we determine?"** Inputs: FiscalData `buybacks_operations` (229 ops) and `buybacks_security_details` (5,626 rows since 2024), MSPD table 3 (9/30), NY Fed SOMA by CUSIP (10/7), TreasuryDirect auctioned bonds, Treasury par curves 2025–26, Yahoo ^TNX/^TYX op-window bars. Code `dig.py` → `derived.json`; ranking in `cumulative_retirement.txt`. All pulls 2026-10-15.
 

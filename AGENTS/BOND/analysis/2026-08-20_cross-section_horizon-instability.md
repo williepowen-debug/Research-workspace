@@ -1,4 +1,4 @@
-# DM long-end cross-section — RANK INSTABILITY ACROSS HORIZONS
+# FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · DM long-end cross-section — RANK INSTABILITY ACROSS HORIZONS
 
 **BOND · 2026-08-20 (~11:2x ET) · all figures BOND's own pulls from issuer primaries**
 

@@ -1,0 +1,81 @@
+  closeout_run SELFTEST — 79 fixtures (pure classifiers + real producer format + isolated-repo digest)
+  ✅ classify: advisory tool crashed (rc None) → FAILED
+  ✅ classify: advisory tool traceback with rc 0 → FAILED (orphan_check exits 0 unconditionally)
+  ✅ classify: advisory tool rc 1 with output → RAN
+  ✅ classify: advisory tool rc 0 but NO output → FAILED (did it run?)
+  ✅ classify: strict tool rc 1 → FAILED
+  ✅ consumer cross: rc 1 unacked → FINDINGS (blocking)
+  ✅ consumer cross: rc 1 acked → RAN
+  ✅ consumer SELF: rc 1 with a CROSS ack → still FINDINGS (CATO BC2: ack must not clear own files)
+  ✅ consumer SELF: rc 0 → RAN
+  ✅ consumer: rc 2 → FAILED
+  ✅ claim: rc 1 unacked → FINDINGS (a flag is a prompt to LOOK, not a hard block)
+  ✅ claim: rc 1 with documented disposition → RAN
+  ✅ claim: crash → FAILED
+  ✅ context: path lines AFTER the 🔴 line are kept (CATO BC2)
+  ✅ verify: digest UNKNOWN (git read failed) → refuse
+  ✅ verify: last run logged UNKNOWN digest → refuse
+  ✅ verify: REAL v1 defect — last run FAILED must not say 'commit now'
+  ✅ verify: last run RAN + same digest → commit
+  ✅ verify: last run RAN + different digest → MOVED
+  ✅ verify: no log → refuse
+  ✅ REAL 11/29 defect (runs 1-2): self hits only in closeout_runs/ transcripts → RAN
+  ✅ self: a hit on a live BOND surface beside transcript hits → FINDINGS
+  ✅ self: header says 3, two paths parsed → FINDINGS (fail closed)
+  ✅ self: rc 1 with no parsable STALE block → FINDINGS (fail closed)
+  ✅ self: a 🟠 CANDIDATE line in a runner record is not counted as a 🔴 hit
+  ✅ self: a CLOSEOUT_LOG.tsv hit is a runner record → RAN
+  ✅ REAL 11/29 night counterexample, producer form (11 spaces): a transcript TEXT line quoting another desk's hit line is not a hit → RAN
+  ✅ v6 re-adjudication: the same quote with 8 spaces in a TEXT slot (report() cannot print it) → FINDINGS, fail closed
+  ✅ REAL CATO 12/05 defect 1: U+000B inside a runner-record text line, live hit after → FINDINGS
+  ✅ REAL CATO 12/05 defect 1: U+000C inside a runner-record text line, live hit after → FINDINGS
+  ✅ REAL CATO 12/05 defect 1: U+001C inside a runner-record text line, live hit after → FINDINGS
+  ✅ REAL CATO 12/05 defect 1: U+001D inside a runner-record text line, live hit after → FINDINGS
+  ✅ REAL CATO 12/05 defect 1: U+001E inside a runner-record text line, live hit after → FINDINGS
+  ✅ REAL CATO 12/05 defect 1: U+0085 inside a runner-record text line, live hit after → FINDINGS
+  ✅ REAL CATO 12/05 defect 1: U+2028 inside a runner-record text line, live hit after → FINDINGS
+  ✅ REAL CATO 12/05 defect 1: U+2029 inside a runner-record text line, live hit after → FINDINGS
+  ✅ REAL CATO 12/05 defect 2: CLOSEOUT_LOG.tsv_notes.md is NOT the runner log → FINDINGS
+  ✅ self: CLOSEOUT_LOG.tsv.bak is not exempted → FINDINGS
+  ✅ self: a directory merely starting with closeout_runs (closeout_runs_old/) is not exempted → FINDINGS
+  ✅ self: another desk's closeout_runs/ and CLOSEOUT_LOG.tsv are not BOND's records → FINDINGS
+  ✅ self: a '..' path that starts with closeout_runs/ is not exempted → FINDINGS
+  ✅ self: the exact CLOSEOUT_LOG.tsv and a nested closeout_runs/archive/ file stay exempted → RAN
+  ✅ self: ordinary runner-record block → RAN (CATO control)
+  ✅ self: ordinary live hit → FINDINGS (CATO control)
+  ✅ self: FF inside a runner-record text line with NO live hit → RAN (the separator alone is not a finding)
+  ✅ self: header states 1, two record pairs follow → hit line after the block, incomplete, FINDINGS
+  ✅ self: output cut before a stated hit (header 2, one pair) → FINDINGS
+  ✅ REAL reader E3: a sibling FILE named 'CLOSEOUT_LOG.tsv:13  [x].md' is not the runner log → FINDINGS
+  ✅ REAL reader E3 parse: the path is captured to the LAST ':<digits>  ['
+  ✅ self: a 'CLOSEOUT_LOG.tsv:1' name with no space is not the log → FINDINGS (reader X10)
+  ✅ self: a runner-record path with a space or a tab is not exempted → FINDINGS
+  ✅ REAL reader E4: LF inside closeout_runs/ directory names, live hit after → FINDINGS
+  ✅ REAL reader E5: CR inside closeout_runs/ directory names, live hit after → FINDINGS
+  ✅ REAL reader P1: CR inside a text line puts a quoted hit line in a hit slot, live hit after → FINDINGS
+  ✅ REAL reader P6: header 1, a record pair, a BLANK line, then a live pair → FINDINGS
+  ✅ self: a block followed by a blank line and the next ── label stays complete → RAN
+  ✅ self: rc 0 → RAN
+  ✅ self: crash → FAILED
+  ✅ ordering: older surface lags
+  ✅ ordering: dirty surface (now) never lags
+  ✅ REAL producer report() output, U+000B inside a text line, live hit after → FINDINGS
+  ✅ REAL producer report() output, U+000C inside a text line, live hit after → FINDINGS
+  ✅ REAL producer report() output, U+001C inside a text line, live hit after → FINDINGS
+  ✅ REAL producer report() output, U+001D inside a text line, live hit after → FINDINGS
+  ✅ REAL producer report() output, U+001E inside a text line, live hit after → FINDINGS
+  ✅ REAL producer report() output, U+0085 inside a text line, live hit after → FINDINGS
+  ✅ REAL producer report() output, U+2028 inside a text line, live hit after → FINDINGS
+  ✅ REAL producer report() output, U+2029 inside a text line, live hit after → FINDINGS
+  ✅ REAL producer report() output, runner records only (FF inside) → RAN
+  ✅ REAL v1 defect: untracked-file CONTENT edit changes the digest
+  ✅ REAL v1 defect: outgoing packet outside AGENTS/BOND is in the freeze
+  ✅ tracked-file edit changes the digest
+  ✅ appending the runner's own log does NOT change the digest
+  ✅ a new transcript file does NOT change the digest
+  ✅ REAL 11/29 defect (runs 3-4): another desk's commit outside scope does NOT change the digest
+  ✅ committing an in-scope file changes the digest
+  ✅ an in-scope commit from a clean tree to a clean tree (e.g. a pull) changes the digest
+  ✅ a recipient moving BOND's packet to processed/ changes the digest (fail closed; restart C12)
+  ✅ REAL CATO BC1 residual: a failed git read (a directory that is not a repo) yields None, not a digest
+  ALL PASS

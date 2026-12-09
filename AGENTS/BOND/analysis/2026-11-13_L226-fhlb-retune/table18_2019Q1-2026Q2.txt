@@ -1,4 +1,4 @@
-2019Q1 adv_all   670.9B oth_all  158.2B coll_all  2665.4B ratio_all 3.21 ratio_lg 2.67
+FROZEN 2026-12-09 — dated record, not maintained; STATUS is canonical · 2019Q1 adv_all   670.9B oth_all  158.2B coll_all  2665.4B ratio_all 3.21 ratio_lg 2.67
 2019Q2 adv_all   686.5B oth_all  159.9B coll_all  2725.8B ratio_all 3.22 ratio_lg 2.73
 2019Q3 adv_all   654.9B oth_all  162.7B coll_all  2757.4B ratio_all 3.37 ratio_lg 2.92
 2019Q4 adv_all   638.9B oth_all  171.5B coll_all  2729.2B ratio_all 3.37 ratio_lg 2.87
