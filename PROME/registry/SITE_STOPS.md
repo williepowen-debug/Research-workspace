@@ -24,7 +24,7 @@
 | opec.org | Cloudflare 403 on the root page and the press-release list since 11/01; single release pages are inside the stop (PROME's reading, 12/05) | 12/05 | BRENT | D:L1465 state cell, 12/05 16:11 ET |
 | saudiexchange.sa | Akamai Access Denied page | 12/05 | BRENT | PROME/inbox/processed/2026-12-05_from-BRENT_ghawar-night7-count.md |
 | ukmto.org | Cloudflare block page | 12/05 | FALCON | PROME/inbox/processed/2026-12-05_from-FALCON_f16-fujairah-card-001.md |
-| centcom.mil | Akamai Access Denied page | 12/05 | FALCON | same memo |
+| centcom.mil | Akamai Access Denied page; contacted again in error by WALTER 12/09 22:29Z (helper 403, then one browser-name try, 'Access Denied'; card SIG-W-20261209-011) | 12/05 | FALCON | same memo |
 | futunn.com | redirected to a block page ("too many visits") | 12/05 | WALTER | PROME/inbox/processed/2026-12-05_from-WALTER_card-006-corrects-001-doorbell-FALCON-two-new-site-stops.md |
 | freemalaysiatoday.com | bot challenge page | 12/05 | WALTER | same memo |
 | spglobal.com | 403 Security Controls Triggered | 12/05 | SHADE | D:L1465 state cell, 12/05 21:56 ET |
@@ -42,7 +42,7 @@
 | insurancenewsnet.com | 403 to the browser-style name | 12/08 | SHADE | same |
 | investing.com | 403 to the browser-style name (HOMER, 12:00 ET 12/08). ⚠️ Contacted again by GIBBS at 11:15 ET 12/09 (403), which had not been told. One MOVE page answered on 12/04 before the stop. ⚠️ Contacted twice more by VIOLET's MOVE script at 12:38 and 12:41 ET 12/09 (normal data, no challenge; the script had been re-enabled 12/05 with its own stop guard, which did not know of HOMER's stop); VIOLET wrote a permanent stop file (`AGENTS/VIOLET/workbook/MOVE_SOURCE_STOP.txt`, VIOLET 2ed5179ee1) and MOVE is Yahoo only, UNCORROBORATED. The stop is for the whole site, whatever one page returns. | 12/08 | HOMER | same; PROME/inbox/processed/2026-12-09_from-GIBBS_due-row-12-09.md |
 | thehawk.in | 403 to the browser-style name | 12/08 | FALCON | D:L1465 note cell, 12/08 |
-| thehill.com | CAPTCHA block page (403) | 12/08 | HAWK | same |
+| thehill.com | CAPTCHA block page (403); contacted once more in error by OSPREY 12/09 (403, not retried) | 12/08 | HAWK | same |
 | dos.fl.gov · results.elections.myflorida.com · files.floridados.gov · flaccb.org | bot-challenge page each; a Florida state-artifact read needs Will's browser | 12/08 | MARCO | same |
 | retailbankerinternational.com | 403 to the browser-style name | 12/08 | CYPHER | same |
 | investor.brighthousefinancial.com | Access Denied block page (403) | 12/08 | SHADE | same |
@@ -52,6 +52,7 @@
 | cutoday.info · maine.gov attorney-general breach list · veritaglobal.net | block page each | 12/09 | DEWEY | PROME/inbox/processed/2026-12-09_from-DEWEY_due-row-12-09.md |
 | www.forbes.com | DataDome CAPTCHA page (403) | 12/09 | SHADE | PROME/inbox/processed/2026-12-09_from-SHADE_insurers-ai-campus-debt.md |
 | www.reinsurancene.ws | 403 to the browser-style name | 12/09 | SHADE | same |
+| intellinews.com | 403 with a challenge page | 12/09 | OSPREY | PROME/inbox/processed/2026-12-09_from-OSPREY_lapse-card-and-due-rows.md |
 | autofinancenews.net · isdown.app | bot challenge each | 12/09 | DEWEY | same memo |
 | beckershospitalreview.com | CAPTCHA | 12/09 | DEWEY | same memo |
 
@@ -81,4 +82,5 @@ Claude Code's WebFetch tool sends a plain client name (`Claude-User (claude-code
 | FERC file download | refuses this box (WATT, a known wall). |
 | Miami-Dade records application | untested; the host answered 200 with a placeholder page (DEWEY 12/05). |
 | EIA legacy weekly petroleum files | 403 "outside of a release window", EIA's own page, while the modernized files answered 200 (BRENT's routine 12/09). BRENT classes it (D:L1565). |
+| oilprice.com | answered 200 with a page carrying a challenge marker (OSPREY 12/09, not retried; PROME/inbox/processed/2026-12-09_from-OSPREY_lapse-card-and-due-rows.md). Not classed a stop by OSPREY; the next desk that needs it reads the page it gets and classes it before relying on it. |
 | NOAA tide service · api.nasdaq.com · api.bls.gov | a rate limit after a burst, a timeout, a site that wants a contact string: not refusals (12/04 one-try pass). The BLS website itself (www.bls.gov) is STOPPED since 12/09 (above); api.bls.gov is a separate host, not contacted 12/09. |
