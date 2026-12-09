@@ -1,21 +1,13 @@
 {
-  "kind": "marked",
-  "checked_at": "2026-12-09T14:58:57Z",
-  "items": 2,
+  "kind": "fetched",
+  "checked_at": "2026-12-09T15:21:45Z",
+  "items": 0,
   "scan": {
-    "checked_at": "2026-12-09T14:51:30Z",
-    "head_checked_at": "2026-12-09T14:51:30Z",
+    "checked_at": "2026-12-09T15:21:45Z",
+    "head_checked_at": "2026-12-09T15:21:45Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 3
+    "attempts": 1
   },
-  "review_recorded": true,
-  "read_counts": {
-    "fully_read": 2
-  },
-  "dispositions": {
-    "FOLD": 2
-  },
-  "follow_ups": [],
-  "requests": []
+  "review_recorded": false
 }
