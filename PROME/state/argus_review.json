@@ -2,8 +2,8 @@
   "schema": 3,
   "verdict": "FROZEN",
   "baseline": "761d56fc796ea29cbc3cde947975609220ac6aa2",
-  "head": "023162ed365b418f0da389d3947d11ed6cbc0b75",
-  "recorded_at": "2026-12-09T14:33:42.993359+00:00",
+  "head": "26fed46a0666f74215dc7286977e3918bcf73edd",
+  "recorded_at": "2026-12-09T14:36:11.557968+00:00",
   "contract": {
     "policy": {
       "language": "argus-path-v1",
@@ -187,7 +187,7 @@
       ]
     },
     "baseline": "761d56fc796ea29cbc3cde947975609220ac6aa2",
-    "anchor": "023162ed365b418f0da389d3947d11ed6cbc0b75",
+    "anchor": "26fed46a0666f74215dc7286977e3918bcf73edd",
     "delivered": {
       ".gitattributes": {
         "sha256": "3fbbd6c54f0e2459949a33479e537d69b0217891c85d17c1907e9bd510ce027b",
@@ -658,7 +658,7 @@
       },
       "PROME/DOCKET.tsv": {
         "sha256": "2555f5119ad51d627bce9b240fcf731c50be9cc62674cad03e93ec550849456b",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 0d0ca9034 PROME: QUB-02 to QUB-04 resolution rows, QUB-01 re-mark; QUBE and DAED; c564f9589 PROME: mirror TERRY's 12/07 CoreWeave grade (NOT FIRED); KREW row 1504; c9d192b13 PROME: DOCKET line 517 (Plaza Continental) re-dated 12/10 on DEWEY's r; 5a9423e90 PROME: DOCKET line 867 (WATT-13) re-dated 12/15: not woken, blocked on; +94 more PROME commits; pending at freeze",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 0d0ca9034 PROME: QUB-02 to QUB-04 resolution rows, QUB-01 re-mark; QUBE and DAED; c564f9589 PROME: mirror TERRY's 12/07 CoreWeave grade (NOT FIRED); KREW row 1504; c9d192b13 PROME: DOCKET line 517 (Plaza Continental) re-dated 12/10 on DEWEY's r; 5a9423e90 PROME: DOCKET line 867 (WATT-13) re-dated 12/15: not woken, blocked on; +95 more PROME commits",
         "versions": {
           "0d0ca903434249ce97b8a87ddffc9586c44879e4": "5d5e369fe22beda890201a4cee69cae6f25c2493f5ed57799b06866b3806ed50",
           "c564f95899e2b5341e8b440bad6aca32e9497202": "6db40b251774bd377c6c32235214ded3612a92904bf0e9e01e8d44f0b5f61066",
@@ -757,7 +757,8 @@
           "7492b1de2d2365f4f52ea275b9d715879d3cb5a2": "98b4fba4a281218eaf47ec30d0b66cd24ec7364dd2cce4160252228db196d412",
           "c01fbbb7f809f7ce35de5fdc0477d5229382a954": "68bc41f82837a3b0bbff372124f89e05a39173559cf9ba28841b81e071be925b",
           "13c478c9f81832f37c0193c505d98877587ce449": "863fb0d8e7d51d8de8dc211277df66525a77c4084ad781d8ecbbba3e1b135d39",
-          "21f7872c7d7e2ee4816f46d99624338287f9afc8": "93583ce7fbd6e4214bbe2b205f539bda8205742d8fb3ad15e36cf464cfc88cd6"
+          "21f7872c7d7e2ee4816f46d99624338287f9afc8": "93583ce7fbd6e4214bbe2b205f539bda8205742d8fb3ad15e36cf464cfc88cd6",
+          "26fed46a0666f74215dc7286977e3918bcf73edd": "2555f5119ad51d627bce9b240fcf731c50be9cc62674cad03e93ec550849456b"
         }
       },
       "PROME/GATES.tsv": {
@@ -773,7 +774,7 @@
       },
       "PROME/SCRATCH.md": {
         "sha256": "4df08de1106a4d473d4639038242a965b88d6acdd6b77a6d0af4fd0cbeb5e738",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): f4ab11406 PROME: boot marks 12/08 (desktop): session header, calendar, board cur; a23f0a211 PROME: WILL_QUEUE 860 registered (SEC contact is a personal address); ; 9d4a0090e PROME: restart checkpoint 12/08 11:07 ET: NOW page current, daily note; 6df3bf470 PROME: pick-up after the 11:07 ET checkpoint; ISHM woken on its FT-900; +18 more PROME commits; pending at freeze",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): f4ab11406 PROME: boot marks 12/08 (desktop): session header, calendar, board cur; a23f0a211 PROME: WILL_QUEUE 860 registered (SEC contact is a personal address); ; 9d4a0090e PROME: restart checkpoint 12/08 11:07 ET: NOW page current, daily note; 6df3bf470 PROME: pick-up after the 11:07 ET checkpoint; ISHM woken on its FT-900; +19 more PROME commits",
         "versions": {
           "f4ab1140679e3d664677c1872a04d18f586c5654": "a012df3068d0d41590c66d91e22ab4720fff646534741b3ada36d6ba3b0c342f",
           "a23f0a2119c50c7e34aed685ae1ceb0a04702b95": "1b729c7af3bf5c033f517ef1771ce7effd300ad439d6de70033f4239e9196d49",
@@ -796,7 +797,8 @@
           "4a0ffbe9778925fcadb9bfa7d43185b2e2654e71": "89e9a7ffa724d07c19bb8cd9d58b915521c5c868f2365e6f7ab2af8b46c27f16",
           "0d0df8a7d6b7423d99a7eb9a016bfd74d923f8d0": "9f0ef4b45afd3e6018fccba8e03c912634fe9775d156b415a49d2216e91fa3a0",
           "311c4312f6759d69d9b96a5d34dff0979ab2f9c3": "701094eb20569e8a300ec00b9b0dcc6aecf8203385b7143e6074029539739c7c",
-          "10802d9f1ffa89c9a553009b78eb9ef90d232d3b": "ff31ac4e629b620f2e09cd9d949970639d9f885049ad9008a355b6fdc2e2d909"
+          "10802d9f1ffa89c9a553009b78eb9ef90d232d3b": "ff31ac4e629b620f2e09cd9d949970639d9f885049ad9008a355b6fdc2e2d909",
+          "26fed46a0666f74215dc7286977e3918bcf73edd": "4df08de1106a4d473d4639038242a965b88d6acdd6b77a6d0af4fd0cbeb5e738"
         }
       },
       "PROME/STATUS.md": {
@@ -1405,6 +1407,15 @@
           "13c478c9f81832f37c0193c505d98877587ce449": null
         }
       },
+      "PROME/inbox/2026-12-09_from-KREW_closeout.md": {
+        "sha256": null,
+        "provenance": "auto (WQ-583 AC6, PROME commit subject): 26fed46a0 PROME: intra-day closeout 12/09 (12/08 working session); audit deferre; 2 non-PROME commit(s)",
+        "versions": {
+          "4f8d23d7a089d15dd6616be1429704bca4e262c7": "2d29bc76f12f9abde2a12732b5eab27162fea16acb4c65a37d27f52ea9789c36",
+          "88fb17d34b249669b98e7ad1b4bf4bb99b1fe7b3": "8b84e396af8b26e8a1110fce8684ad66c364ef9b546a1d57b908c5b61c6a3a73",
+          "26fed46a0666f74215dc7286977e3918bcf73edd": null
+        }
+      },
       "PROME/inbox/2026-12-09_from-KREW_overnight-K1-count-timing.md": {
         "sha256": null,
         "provenance": "auto (WQ-583 AC6, PROME commit subject): c39c4df8a PROME: overnight K1 and K4 filed; count dates re-read on line 1504; re; 1 non-PROME commit(s)",
@@ -1485,6 +1496,14 @@
         "versions": {
           "9505fec2d363555085d5ea2b564fc3c947aeeb9c": "43bea0b92487366aadf5271782e3e096fd1fd9ac3b1a8cf5900d3b7ce439694e",
           "38d84be0211d58716b516d4223e2192fe7897564": null
+        }
+      },
+      "PROME/inbox/2026-12-09_from-QUBE_closeout.md": {
+        "sha256": null,
+        "provenance": "auto (WQ-583 AC6, PROME commit subject): 26fed46a0 PROME: intra-day closeout 12/09 (12/08 working session); audit deferre; 1 non-PROME commit(s)",
+        "versions": {
+          "327238c74af61ab9f54eeb6e05018219f051f029": "547bb909515bb870ca748f946e17f5aea748ec93a328d076346dfb5ba6c8453f",
+          "26fed46a0666f74215dc7286977e3918bcf73edd": null
         }
       },
       "PROME/inbox/processed/2026-12-08_from-BOND_10y-auction-12-08.md": {
@@ -1970,6 +1989,13 @@
           "13c478c9f81832f37c0193c505d98877587ce449": "7f2aeb7f2050d2599650202d6e92253ad6b608627ccfb3b593fd103aced58af5"
         }
       },
+      "PROME/inbox/processed/2026-12-09_from-KREW_closeout.md": {
+        "sha256": "8b84e396af8b26e8a1110fce8684ad66c364ef9b546a1d57b908c5b61c6a3a73",
+        "provenance": "auto (WQ-583 AC6, PROME commit subject): 26fed46a0 PROME: intra-day closeout 12/09 (12/08 working session); audit deferre",
+        "versions": {
+          "26fed46a0666f74215dc7286977e3918bcf73edd": "8b84e396af8b26e8a1110fce8684ad66c364ef9b546a1d57b908c5b61c6a3a73"
+        }
+      },
       "PROME/inbox/processed/2026-12-09_from-KREW_overnight-K1-count-timing.md": {
         "sha256": "e331e3b7c70379b4e9ccc409de98aa0329378a989bc7afed1c8e9e5d01d62e0e",
         "provenance": "auto (WQ-583 AC6, PROME commit subject): c39c4df8a PROME: overnight K1 and K4 filed; count dates re-read on line 1504; re",
@@ -2038,6 +2064,13 @@
         "provenance": "auto (WQ-583 AC6, PROME commit subject): 38d84be02 PROME: overnight Q-E filed; report updated; QUBE released for the even",
         "versions": {
           "38d84be0211d58716b516d4223e2192fe7897564": "43bea0b92487366aadf5271782e3e096fd1fd9ac3b1a8cf5900d3b7ce439694e"
+        }
+      },
+      "PROME/inbox/processed/2026-12-09_from-QUBE_closeout.md": {
+        "sha256": "547bb909515bb870ca748f946e17f5aea748ec93a328d076346dfb5ba6c8453f",
+        "provenance": "auto (WQ-583 AC6, PROME commit subject): 26fed46a0 PROME: intra-day closeout 12/09 (12/08 working session); audit deferre",
+        "versions": {
+          "26fed46a0666f74215dc7286977e3918bcf73edd": "547bb909515bb870ca748f946e17f5aea748ec93a328d076346dfb5ba6c8453f"
         }
       },
       "PROME/plans/2026-12-08_heartbeat-50th-dashboard-pull.txt": {
@@ -2230,7 +2263,7 @@
       },
       "PROME/state/CALENDAR.md": {
         "sha256": "68145f0076d0b84496a974e5cb3adc22533bdefa73ab3384699daddd20c2f1ba",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): f4ab11406 PROME: boot marks 12/08 (desktop): session header, calendar, board cur; 0d0ca9034 PROME: QUB-02 to QUB-04 resolution rows, QUB-01 re-mark; QUBE and DAED; c564f9589 PROME: mirror TERRY's 12/07 CoreWeave grade (NOT FIRED); KREW row 1504; c9d192b13 PROME: DOCKET line 517 (Plaza Continental) re-dated 12/10 on DEWEY's r; +39 more PROME commits; pending at freeze",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): f4ab11406 PROME: boot marks 12/08 (desktop): session header, calendar, board cur; 0d0ca9034 PROME: QUB-02 to QUB-04 resolution rows, QUB-01 re-mark; QUBE and DAED; c564f9589 PROME: mirror TERRY's 12/07 CoreWeave grade (NOT FIRED); KREW row 1504; c9d192b13 PROME: DOCKET line 517 (Plaza Continental) re-dated 12/10 on DEWEY's r; +40 more PROME commits",
         "versions": {
           "f4ab1140679e3d664677c1872a04d18f586c5654": "ba5b1d48ea9cdfa588d79bae6a6ebac5e532b70172e97b08fb452c8f84326cd3",
           "0d0ca903434249ce97b8a87ddffc9586c44879e4": "b1683599ca16a4330f54f5521eb9b043559cf939839f43617b9cfde5da903fe9",
@@ -2274,7 +2307,8 @@
           "7492b1de2d2365f4f52ea275b9d715879d3cb5a2": "b4f78acfb54eb16c92a11eea98307b8e82809d5aff8bcaa8cc4194bc24344d66",
           "c01fbbb7f809f7ce35de5fdc0477d5229382a954": "e6419fd073c705fc5194d6a72ac189cf7b6676d8ed6b64d1b722e73de6328cf0",
           "13c478c9f81832f37c0193c505d98877587ce449": "de66e3c4ba95de21d3756d17f00bc56c4ba146137fdd5d5e1ee1143b675ba96c",
-          "21f7872c7d7e2ee4816f46d99624338287f9afc8": "7e64f4fe462be2e0f0ef7ecb2b8426643ab2d24688d38bcb8a0ab3e49d40c906"
+          "21f7872c7d7e2ee4816f46d99624338287f9afc8": "7e64f4fe462be2e0f0ef7ecb2b8426643ab2d24688d38bcb8a0ab3e49d40c906",
+          "26fed46a0666f74215dc7286977e3918bcf73edd": "68145f0076d0b84496a974e5cb3adc22533bdefa73ab3384699daddd20c2f1ba"
         }
       },
       "PROME/state/ORCH_INFLIGHT.md": {
@@ -2485,7 +2519,9 @@
       "memory/2026-12-09.md": {
         "sha256": "38d5ee0ffbc39bf6c1a057fb2fd34c3494eb39213f0ac6ceca4f5d5093a484b6",
         "provenance": "PROME's daily note: the closeout account of the 12/08 working session, written by context e287ef16 at the 09:24 ET 12/09 closeout",
-        "versions": {}
+        "versions": {
+          "26fed46a0666f74215dc7286977e3918bcf73edd": "38d5ee0ffbc39bf6c1a057fb2fd34c3494eb39213f0ac6ceca4f5d5093a484b6"
+        }
       },
       "memory/2026-12-08.md": {
         "sha256": "2c6ca89466f45adc1284c296ede2ca919172e3ab48d09d31422ea34c48030d32",
@@ -2728,7 +2764,7 @@
     },
     "reused": {}
   },
-  "contract_sha256": "729e1f733d6608685f0130fc20d97cbb8fc2c212e9bb5d25c5333802c96956e7",
+  "contract_sha256": "008bc0846cd1f5f2a755c455445f5160932058039d86f900b7c76c0e081ccc12",
   "observed": {},
   "inventory": {
     ".gitattributes": {
@@ -19365,13 +19401,12 @@
         "7492b1de2d2365f4f52ea275b9d715879d3cb5a2",
         "c01fbbb7f809f7ce35de5fdc0477d5229382a954",
         "13c478c9f81832f37c0193c505d98877587ce449",
-        "21f7872c7d7e2ee4816f46d99624338287f9afc8"
+        "21f7872c7d7e2ee4816f46d99624338287f9afc8",
+        "26fed46a0666f74215dc7286977e3918bcf73edd"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "2555f5119ad51d627bce9b240fcf731c50be9cc62674cad03e93ec550849456b",
-      "commit_sha256": "93583ce7fbd6e4214bbe2b205f539bda8205742d8fb3ad15e36cf464cfc88cd6"
+      "commit_sha256": "2555f5119ad51d627bce9b240fcf731c50be9cc62674cad03e93ec550849456b"
     },
     "PROME/GATES.tsv": {
       "commits": [
@@ -19408,13 +19443,12 @@
         "4a0ffbe9778925fcadb9bfa7d43185b2e2654e71",
         "0d0df8a7d6b7423d99a7eb9a016bfd74d923f8d0",
         "311c4312f6759d69d9b96a5d34dff0979ab2f9c3",
-        "10802d9f1ffa89c9a553009b78eb9ef90d232d3b"
+        "10802d9f1ffa89c9a553009b78eb9ef90d232d3b",
+        "26fed46a0666f74215dc7286977e3918bcf73edd"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "4df08de1106a4d473d4639038242a965b88d6acdd6b77a6d0af4fd0cbeb5e738",
-      "commit_sha256": "ff31ac4e629b620f2e09cd9d949970639d9f885049ad9008a355b6fdc2e2d909"
+      "commit_sha256": "4df08de1106a4d473d4639038242a965b88d6acdd6b77a6d0af4fd0cbeb5e738"
     },
     "PROME/STATUS.md": {
       "commits": [
@@ -20098,13 +20132,12 @@
     "PROME/inbox/2026-12-09_from-KREW_closeout.md": {
       "commits": [
         "4f8d23d7a089d15dd6616be1429704bca4e262c7",
-        "88fb17d34b249669b98e7ad1b4bf4bb99b1fe7b3"
+        "88fb17d34b249669b98e7ad1b4bf4bb99b1fe7b3",
+        "26fed46a0666f74215dc7286977e3918bcf73edd"
       ],
-      "pending": [
-        " D"
-      ],
+      "pending": [],
       "working_sha256": null,
-      "commit_sha256": "8b84e396af8b26e8a1110fce8684ad66c364ef9b546a1d57b908c5b61c6a3a73"
+      "commit_sha256": null
     },
     "PROME/inbox/2026-12-09_from-KREW_overnight-K1-count-timing.md": {
       "commits": [
@@ -20200,13 +20233,12 @@
     },
     "PROME/inbox/2026-12-09_from-QUBE_closeout.md": {
       "commits": [
-        "327238c74af61ab9f54eeb6e05018219f051f029"
+        "327238c74af61ab9f54eeb6e05018219f051f029",
+        "26fed46a0666f74215dc7286977e3918bcf73edd"
       ],
-      "pending": [
-        " D"
-      ],
+      "pending": [],
       "working_sha256": null,
-      "commit_sha256": "547bb909515bb870ca748f946e17f5aea748ec93a328d076346dfb5ba6c8453f"
+      "commit_sha256": null
     },
     "PROME/inbox/processed/2026-12-08_from-BOND_10y-auction-12-08.md": {
       "commits": [
@@ -20761,12 +20793,12 @@
       "commit_sha256": "7f2aeb7f2050d2599650202d6e92253ad6b608627ccfb3b593fd103aced58af5"
     },
     "PROME/inbox/processed/2026-12-09_from-KREW_closeout.md": {
-      "commits": [],
-      "pending": [
-        "R "
+      "commits": [
+        "26fed46a0666f74215dc7286977e3918bcf73edd"
       ],
+      "pending": [],
       "working_sha256": "8b84e396af8b26e8a1110fce8684ad66c364ef9b546a1d57b908c5b61c6a3a73",
-      "commit_sha256": null
+      "commit_sha256": "8b84e396af8b26e8a1110fce8684ad66c364ef9b546a1d57b908c5b61c6a3a73"
     },
     "PROME/inbox/processed/2026-12-09_from-KREW_overnight-K1-count-timing.md": {
       "commits": [
@@ -20849,12 +20881,12 @@
       "commit_sha256": "43bea0b92487366aadf5271782e3e096fd1fd9ac3b1a8cf5900d3b7ce439694e"
     },
     "PROME/inbox/processed/2026-12-09_from-QUBE_closeout.md": {
-      "commits": [],
-      "pending": [
-        "R "
+      "commits": [
+        "26fed46a0666f74215dc7286977e3918bcf73edd"
       ],
+      "pending": [],
       "working_sha256": "547bb909515bb870ca748f946e17f5aea748ec93a328d076346dfb5ba6c8453f",
-      "commit_sha256": null
+      "commit_sha256": "547bb909515bb870ca748f946e17f5aea748ec93a328d076346dfb5ba6c8453f"
     },
     "PROME/plans/2026-12-08_heartbeat-50th-dashboard-pull.txt": {
       "commits": [
@@ -21111,13 +21143,12 @@
         "7492b1de2d2365f4f52ea275b9d715879d3cb5a2",
         "c01fbbb7f809f7ce35de5fdc0477d5229382a954",
         "13c478c9f81832f37c0193c505d98877587ce449",
-        "21f7872c7d7e2ee4816f46d99624338287f9afc8"
+        "21f7872c7d7e2ee4816f46d99624338287f9afc8",
+        "26fed46a0666f74215dc7286977e3918bcf73edd"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "68145f0076d0b84496a974e5cb3adc22533bdefa73ab3384699daddd20c2f1ba",
-      "commit_sha256": "7e64f4fe462be2e0f0ef7ecb2b8426643ab2d24688d38bcb8a0ab3e49d40c906"
+      "commit_sha256": "68145f0076d0b84496a974e5cb3adc22533bdefa73ab3384699daddd20c2f1ba"
     },
     "PROME/state/ORCH_INFLIGHT.md": {
       "commits": [
@@ -21356,12 +21387,12 @@
       "commit_sha256": "2c6ca89466f45adc1284c296ede2ca919172e3ab48d09d31422ea34c48030d32"
     },
     "memory/2026-12-09.md": {
-      "commits": [],
-      "pending": [
-        "??"
+      "commits": [
+        "26fed46a0666f74215dc7286977e3918bcf73edd"
       ],
+      "pending": [],
       "working_sha256": "38d5ee0ffbc39bf6c1a057fb2fd34c3494eb39213f0ac6ceca4f5d5093a484b6",
-      "commit_sha256": null
+      "commit_sha256": "38d5ee0ffbc39bf6c1a057fb2fd34c3494eb39213f0ac6ceca4f5d5093a484b6"
     }
   },
   "attributed_by_commit": {
@@ -27924,57 +27955,7 @@
       ]
     ]
   },
-  "foreign_at_freeze": {
-    "PROME/inbox/2026-12-09_from-KREW_closeout.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [
-          "4f8d23d7a089d15dd6616be1429704bca4e262c7",
-          "88fb17d34b249669b98e7ad1b4bf4bb99b1fe7b3"
-        ],
-        "pending": [
-          " D"
-        ],
-        "working_sha256": null,
-        "commit_sha256": "8b84e396af8b26e8a1110fce8684ad66c364ef9b546a1d57b908c5b61c6a3a73"
-      }
-    },
-    "PROME/inbox/2026-12-09_from-QUBE_closeout.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [
-          "327238c74af61ab9f54eeb6e05018219f051f029"
-        ],
-        "pending": [
-          " D"
-        ],
-        "working_sha256": null,
-        "commit_sha256": "547bb909515bb870ca748f946e17f5aea748ec93a328d076346dfb5ba6c8453f"
-      }
-    },
-    "PROME/inbox/processed/2026-12-09_from-KREW_closeout.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          "R "
-        ],
-        "working_sha256": "8b84e396af8b26e8a1110fce8684ad66c364ef9b546a1d57b908c5b61c6a3a73",
-        "commit_sha256": null
-      }
-    },
-    "PROME/inbox/processed/2026-12-09_from-QUBE_closeout.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          "R "
-        ],
-        "working_sha256": "547bb909515bb870ca748f946e17f5aea748ec93a328d076346dfb5ba6c8453f",
-        "commit_sha256": null
-      }
-    }
-  },
+  "foreign_at_freeze": {},
   "paths": {
     ".gitattributes": "3fbbd6c54f0e2459949a33479e537d69b0217891c85d17c1907e9bd510ce027b",
     "AGENTS/BOND/inbox/2026-12-08_from-PROME_funding-lapse-date-confirmed.md": null,
@@ -28115,6 +28096,7 @@
     "PROME/inbox/2026-12-08_from-ZHAO_due-row-12-08.md": null,
     "PROME/inbox/2026-12-09_from-KREW_D-L1504-12-08-count-REFILL.md": null,
     "PROME/inbox/2026-12-09_from-KREW_K5-pre-Fed-read.md": null,
+    "PROME/inbox/2026-12-09_from-KREW_closeout.md": null,
     "PROME/inbox/2026-12-09_from-KREW_overnight-K1-count-timing.md": null,
     "PROME/inbox/2026-12-09_from-KREW_overnight-K2-sister-funds.md": null,
     "PROME/inbox/2026-12-09_from-KREW_overnight-K3-K6.md": null,
@@ -28125,6 +28107,7 @@
     "PROME/inbox/2026-12-09_from-QUBE_R1-QB-qub05.md": null,
     "PROME/inbox/2026-12-09_from-QUBE_R1-QD.md": null,
     "PROME/inbox/2026-12-09_from-QUBE_R2-QE.md": null,
+    "PROME/inbox/2026-12-09_from-QUBE_closeout.md": null,
     "PROME/inbox/processed/2026-12-08_from-BOND_10y-auction-12-08.md": "3ca69408bcd28780db80ccfd1b20d2278c8e209a3b73d5ad8d418cad6cec28c4",
     "PROME/inbox/processed/2026-12-08_from-BRENT_ghawar-night11-count.md": "80c476d41fc515f5f56c833b3cc571c13f10faf07ddaca5a695cd48a0b5040e6",
     "PROME/inbox/processed/2026-12-08_from-BROCK_forward-look-12-08.md": "bc798636f5d373b24b2004b5dadcccf11956c0f19e6776da030edd9f6c9d9023",
@@ -28194,6 +28177,7 @@
     "PROME/inbox/processed/2026-12-08_from-ZHAO_due-row-12-08.md": "332ce0b19c6fe0889252726f9e0e2737c1b9f9a0be738a68b9d29b5cdad55f98",
     "PROME/inbox/processed/2026-12-09_from-KREW_D-L1504-12-08-count-REFILL.md": "b95ef28f266c7b458e06c886e1440fa8fd1b710911eba11d95ccd338f454df61",
     "PROME/inbox/processed/2026-12-09_from-KREW_K5-pre-Fed-read.md": "7f2aeb7f2050d2599650202d6e92253ad6b608627ccfb3b593fd103aced58af5",
+    "PROME/inbox/processed/2026-12-09_from-KREW_closeout.md": "8b84e396af8b26e8a1110fce8684ad66c364ef9b546a1d57b908c5b61c6a3a73",
     "PROME/inbox/processed/2026-12-09_from-KREW_overnight-K1-count-timing.md": "e331e3b7c70379b4e9ccc409de98aa0329378a989bc7afed1c8e9e5d01d62e0e",
     "PROME/inbox/processed/2026-12-09_from-KREW_overnight-K2-sister-funds.md": "07ac51efa72bd24da6f612a7eb5735fd2a095166421a81c11e34c58a8800a6c1",
     "PROME/inbox/processed/2026-12-09_from-KREW_overnight-K3-K6.md": "0760c5dbb12c1abec4d434bd8f352e6c6e5f21ec7c132c81b944dbb8e4568beb",
@@ -28204,6 +28188,7 @@
     "PROME/inbox/processed/2026-12-09_from-QUBE_R1-QB-qub05.md": "caef9bb0ea76d4051c42eb3c31cc6c42d73c7afc39c4cc3666edf134f010b450",
     "PROME/inbox/processed/2026-12-09_from-QUBE_R1-QD.md": "5ebcea95a8cfdacac4fe2ee63f7f48cb1d2a915776483ae682f22585701e11e1",
     "PROME/inbox/processed/2026-12-09_from-QUBE_R2-QE.md": "43bea0b92487366aadf5271782e3e096fd1fd9ac3b1a8cf5900d3b7ce439694e",
+    "PROME/inbox/processed/2026-12-09_from-QUBE_closeout.md": "547bb909515bb870ca748f946e17f5aea748ec93a328d076346dfb5ba6c8453f",
     "PROME/plans/2026-12-08_heartbeat-50th-dashboard-pull.txt": "794b01c81d4a58384e5b02e9cd994a53a02980fdc492a4e9bf7b7d34302b40c1",
     "PROME/plans/2026-12-08_heartbeat-50th-rebase-CANDIDATE.md": "8d33c830159fb9820b52c6b1b2ed38a3f965119081f6b81d60abc33f61f8edf6",
     "PROME/plans/2026-12-08_heartbeat-50th-rebase-PLAN.md": "2293d26d98d63ca380c0cbc31fdbf9580f9840338694867a6d0d499353bae408",
@@ -28243,7 +28228,7 @@
     "memory/2026-12-08.md": "2c6ca89466f45adc1284c296ede2ca919172e3ab48d09d31422ea34c48030d32"
   },
   "candidate": {
-    "sha": "10b4b95b04bda322463823ec766267e3fe201182",
+    "sha": "ddb9f29a1a162b27e631027867f6f0d9620c3bc2",
     "ref": "refs/prome/argus-candidate",
     "paths": {
       ".gitattributes": "3fbbd6c54f0e2459949a33479e537d69b0217891c85d17c1907e9bd510ce027b",
@@ -28385,6 +28370,7 @@
       "PROME/inbox/2026-12-08_from-ZHAO_due-row-12-08.md": null,
       "PROME/inbox/2026-12-09_from-KREW_D-L1504-12-08-count-REFILL.md": null,
       "PROME/inbox/2026-12-09_from-KREW_K5-pre-Fed-read.md": null,
+      "PROME/inbox/2026-12-09_from-KREW_closeout.md": null,
       "PROME/inbox/2026-12-09_from-KREW_overnight-K1-count-timing.md": null,
       "PROME/inbox/2026-12-09_from-KREW_overnight-K2-sister-funds.md": null,
       "PROME/inbox/2026-12-09_from-KREW_overnight-K3-K6.md": null,
@@ -28395,6 +28381,7 @@
       "PROME/inbox/2026-12-09_from-QUBE_R1-QB-qub05.md": null,
       "PROME/inbox/2026-12-09_from-QUBE_R1-QD.md": null,
       "PROME/inbox/2026-12-09_from-QUBE_R2-QE.md": null,
+      "PROME/inbox/2026-12-09_from-QUBE_closeout.md": null,
       "PROME/inbox/processed/2026-12-08_from-BOND_10y-auction-12-08.md": "3ca69408bcd28780db80ccfd1b20d2278c8e209a3b73d5ad8d418cad6cec28c4",
       "PROME/inbox/processed/2026-12-08_from-BRENT_ghawar-night11-count.md": "80c476d41fc515f5f56c833b3cc571c13f10faf07ddaca5a695cd48a0b5040e6",
       "PROME/inbox/processed/2026-12-08_from-BROCK_forward-look-12-08.md": "bc798636f5d373b24b2004b5dadcccf11956c0f19e6776da030edd9f6c9d9023",
@@ -28464,6 +28451,7 @@
       "PROME/inbox/processed/2026-12-08_from-ZHAO_due-row-12-08.md": "332ce0b19c6fe0889252726f9e0e2737c1b9f9a0be738a68b9d29b5cdad55f98",
       "PROME/inbox/processed/2026-12-09_from-KREW_D-L1504-12-08-count-REFILL.md": "b95ef28f266c7b458e06c886e1440fa8fd1b710911eba11d95ccd338f454df61",
       "PROME/inbox/processed/2026-12-09_from-KREW_K5-pre-Fed-read.md": "7f2aeb7f2050d2599650202d6e92253ad6b608627ccfb3b593fd103aced58af5",
+      "PROME/inbox/processed/2026-12-09_from-KREW_closeout.md": "8b84e396af8b26e8a1110fce8684ad66c364ef9b546a1d57b908c5b61c6a3a73",
       "PROME/inbox/processed/2026-12-09_from-KREW_overnight-K1-count-timing.md": "e331e3b7c70379b4e9ccc409de98aa0329378a989bc7afed1c8e9e5d01d62e0e",
       "PROME/inbox/processed/2026-12-09_from-KREW_overnight-K2-sister-funds.md": "07ac51efa72bd24da6f612a7eb5735fd2a095166421a81c11e34c58a8800a6c1",
       "PROME/inbox/processed/2026-12-09_from-KREW_overnight-K3-K6.md": "0760c5dbb12c1abec4d434bd8f352e6c6e5f21ec7c132c81b944dbb8e4568beb",
@@ -28474,6 +28462,7 @@
       "PROME/inbox/processed/2026-12-09_from-QUBE_R1-QB-qub05.md": "caef9bb0ea76d4051c42eb3c31cc6c42d73c7afc39c4cc3666edf134f010b450",
       "PROME/inbox/processed/2026-12-09_from-QUBE_R1-QD.md": "5ebcea95a8cfdacac4fe2ee63f7f48cb1d2a915776483ae682f22585701e11e1",
       "PROME/inbox/processed/2026-12-09_from-QUBE_R2-QE.md": "43bea0b92487366aadf5271782e3e096fd1fd9ac3b1a8cf5900d3b7ce439694e",
+      "PROME/inbox/processed/2026-12-09_from-QUBE_closeout.md": "547bb909515bb870ca748f946e17f5aea748ec93a328d076346dfb5ba6c8453f",
       "PROME/plans/2026-12-08_heartbeat-50th-dashboard-pull.txt": "794b01c81d4a58384e5b02e9cd994a53a02980fdc492a4e9bf7b7d34302b40c1",
       "PROME/plans/2026-12-08_heartbeat-50th-rebase-CANDIDATE.md": "8d33c830159fb9820b52c6b1b2ed38a3f965119081f6b81d60abc33f61f8edf6",
       "PROME/plans/2026-12-08_heartbeat-50th-rebase-PLAN.md": "2293d26d98d63ca380c0cbc31fdbf9580f9840338694867a6d0d499353bae408",
