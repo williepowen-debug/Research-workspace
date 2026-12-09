@@ -6,7 +6,7 @@ VIX-linked positions and trade framework.
 
 ## ACTIVE POSITIONS
 
-**Current holdings reference: `FORGE/STATUS.md`, last reconciled to the October 30 intraday broker capture and stale between exports.** No VIOLET-owned VIX position is established there; `TRY-VIOLET-VIXCS` closed July 30. Broker capture/fill times and working orders are UNKNOWN; position truth remains off-repo. Will chose PASS on the pre-CPI card under WQ-418, recorded October 11 and consumed October 14. That event window ended October 14 at 08:30 ET. No new proposal or trade instruction.
+**Current holdings reference: `FORGE/STATUS.md` (its own header carries the reconcile vintage: 12/02 intraday captures as read 12/09 16:2x ET), stale between exports.** No VIX-linked line (VIX, VX, UVXY, VXX) appears there on the 12/09 read; no VIOLET-owned VIX position is established; `TRY-VIOLET-VIXCS` closed July 30. Broker capture/fill times and working orders are UNKNOWN; position truth remains off-repo. Will chose PASS on the pre-CPI card under WQ-418, recorded October 11 and consumed October 14. That event window ended October 14 at 08:30 ET. No new proposal or trade instruction.
 
 ---
 
