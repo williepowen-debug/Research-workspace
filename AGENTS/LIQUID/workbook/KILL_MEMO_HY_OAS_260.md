@@ -8,7 +8,7 @@
 
 **Prior attribution and adjudication remain binding context:** July’s HY widening was attributed chiefly to broad beta, not bank/CRE recognition (KB-LIQ-091). BROCK’s August28 adjudication ruled that an absolute BDC mark card cannot satisfy X1’s relative wrapper-versus-manager half; its registered re-arm paths and the complete ruling remain in the original preserved block and the BROCK owner record. No re-arm declared here. The scoped funding-seizure path is separate from X1, opens no X1 sizing gate, and its FIRE legs were banded under WQ-535 A October 29 (grade only on ARMED non-calendar days). Use the live GATE079 ARM read in STATUS; do not reuse August’s spread.
 
-**Trigger source:** HEARTBEAT line 80 (*"Reassess if APO >$130 for 3 sessions or HY OAS <260 sustained"*) + the X1 decoupling conjunction (KB-LIQ-062: wrapper-leads [BROCK] **AND** HY>280 [LIQUID]).
+**Trigger source:** HEARTBEAT as of 2026-05/06, text since removed from that file (*"Reassess if APO >$130 for 3 sessions or HY OAS <260 sustained"*) + the X1 decoupling conjunction (KB-LIQ-062: wrapper-leads [BROCK] **AND** HY>280 [LIQUID]).
 **Why this exists:** one shock day touches a level; the memo fires *before* the breach so execution is calm — on either side.
 
 ---

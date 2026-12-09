@@ -88,6 +88,8 @@ A move in HY from here is only "recognition of the closure" if it carries the **
 
 **What would settle it:** the gap holding **>850 through mid-September** with **no rebalance date in the window** — a clean-tape persistence test that the 7/31 artifact cannot reach. **Registered here as the successor test.**
 
+✅ **SUCCESSOR TEST GRADED 2026-12-09 (85 days late; 12/02 file sweep B3): MET.** CCC − BB gap (FRED BAMLH0A3HYC − BAMLH0A1HYBB, **as first published**, `fetch.fred_fetch_vintage`) above 850 bp on **17 of 17** observations 8/24 to 9/15 (low **875** [8/26]); on the clean window after the 8/31 rebalance, 9/01 to 9/15, **11 of 11** (low **897** [9/01], high 926 [9/11]). The 8/31 month-turn is inside the 8/24 start, so the strict reading is the 9/01 to 9/15 window; both readings pass. The CCC-leads widening was therefore not the 7/31 rebalance artifact. It is history now: the gap was 1,145 [12/08], and this grade moves no gate, band or score. The energy-sector leg stays CANNOT-FIRE.
+
 **Routed:** BRENT (Brent **$93.62** is theirs, and the energy-HY sector figure remains owed — this grade is blocked on it) · NEXUS (recognition = M-08 liquidity-channel datum) · PROME.
 
 ---
