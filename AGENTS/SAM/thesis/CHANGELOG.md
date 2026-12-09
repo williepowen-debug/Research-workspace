@@ -8,6 +8,11 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-12-09 (17:3x EST) — THESIS § OIL-IN-YEN: WQ-863 A encoded; TIMELINE: FOMC 12/9 resolved (v1.7 unchanged)
+
+- Old view: VECTOR-5 leg (b) read on the proxy basis alone, with the landed-cost gap noted and the re-base question with PROME. New view: Will ruled 12/9 11:09 ET to keep leg (b) as written and show Japan's landed import cost beside every reading; after the 12/16 release SAM reports the gap and the further prints it would want; one print is not conclusive. No level, operator or instrument moved.
+- TIMELINE: FOMC 12/9 resolved (+25bp, 2027 dot 4.625); USD/JPY 161.682 high, reversed; six completed closes above 160. Paths to 12/18 unchanged. Record `../research/outputs/2026-12-09_after-fed/READ.md`.
+
 ## 2026-12-08 (12:5x EST) — THESIS § OIL-IN-YEN: proxy repaired (v1.7 unchanged)
 
 - Old view: the oil-in-yen proxy priced Brent futures against a slate that is ~37% US crude; the +22% implied premium was flagged, unattributed, and the repair NOT STARTED. New view: proxy and landed cost kept side by side (`workbook/OIL_IN_YEN.tsv`); about a third of the low-ME excess is the futures-vs-physical gap; the WTI-benchmark explanation is excluded on sign; the remaining excess (freight, war risk, timing) is still confounded and the +22% stays uncitable. Forward: the oil bill peaks in the 12/16 November print (UNSCORED ~$120–128/bbl landed) and fades from January; not a yen driver at 160. No gate, band, probability or prediction moved; VECTOR-5's ¥18,000 basis question returned to PROME. Record: `research/outputs/2026-12-08_oil-in-yen/PROXY.md`.

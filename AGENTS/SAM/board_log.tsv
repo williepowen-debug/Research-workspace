@@ -475,3 +475,9 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-08T14:24:34+00:00	SIG-W-20261207-018	acted	INBOX_WALTER	#4 Japan Q3 GDP direction: SAM resolved DOWN to -0.8% annualized from -0.1% (Nikkei, Xinhua, Reuters relays 12/8) in KB-SAM-263; 30Y relay 3.920 logged KB-SAM-266 (quote basis). Rest not SAM's
 2026-12-08T14:24:34+00:00	SIG-W-20261208-004	noted	INBOX_WALTER	#7 combo: Japan Oct current account 1.90 tril. yen (Kyodo title) logged in KB-SAM-263. Rest not SAM's
 2026-12-08T17:51:03+00:00	SIG-W-20261208-014	noted	INBOX_WALTER	#4 combo: Japan homecoming-trade title (Bloomberg 12/7, title only), TMGM 10Y 2.73% quote, 30Y pre-auction fall logged in KB-SAM-266 (combo:japan-fiscal-supply). Rest not SAM's (CCLFX, CRE, Granite Point, shutdown, Amendment 3, WAL, repeats)
+2026-12-09T22:13:51+00:00	SIG-W-20261208-019	info-only	INBOX_WALTER	Riyadh missiles/tower 12/8, Sidi Kerir loadings titles: FALCON/BRENT lane; no Japan threshold touched (oil-yen context only).
+2026-12-09T22:13:51+00:00	SIG-W-20261208-020	info-only	INBOX_WALTER	CORRECTION of 20261207-010 (Saudi side confirmed Riyadh tower hits 12/3, 12/6): FALCON lane; nothing of SAM's cited the old wording.
+2026-12-09T22:13:51+00:00	SIG-W-20261208-022	noted	INBOX_WALTER	#15 combo: Bloomberg title 'Japan rewrites its playbook for defending the yen' (title only) logged in KB-SAM-265. Rest not SAM's.
+2026-12-09T22:13:51+00:00	SIG-W-20261208-024	info-only	INBOX_WALTER	Kingdom Tower hit 12/9 local, 13 wounded: FALCON lane; commercial landmark, not an energy asset; no SAM threshold.
+2026-12-09T22:13:51+00:00	SIG-W-20261208-026	noted	INBOX_WALTER	#1 Asia open 12/8 night: Nikkei -1.0%, USD/JPY 160.8 vendor (context; 12/8 session graded on own bars, C 160.750). Rest not SAM's.
+2026-12-09T22:13:51+00:00	SIG-W-20261209-003	noted	INBOX_WALTER	#10 combo: Amadeus Japan flight outage logged KB-SAM-264; #17 USD/JPY 161.2 09:45 ET logged KB-SAM-265 (vendor, not a session). Rest not SAM's.

@@ -61,3 +61,5 @@ receipt_date	correction_id	action	note
 2026-12-02T22:00Z	COR-20261202-04	NO-OP	scope=028 NGF27 plus 3.8 pct figure never logged in a SAM file (board_log 028 row notes the supersession); 
 2026-12-08T14:24Z	COR-20261205-08	NO-OP	scope=Citizens Property Insurance board date is CORAL domain - SAM never carried the 12/7 date (no Citizens line in AGENTS/SAM outside inbox); 
 2026-12-08T14:24Z	COR-20261207-10	NO-OP	scope=Card 007 row 1 hull names and Sinokor ownership are FALCON domain - SAM logged 007 info-only and carried no row 1 claim; 
+2026-12-09T22:18Z	COR-20261208-20	NO-OP	scope=Riyadh tower confirmations are FALCON lane - no SAM artifact cited card 20261207-010 kinetic row (board_log info-only); 
+2026-12-09T22:18Z	COR-20261208-24	NO-OP	scope=Kingdom Tower figures supersede card 019 - no SAM artifact carried card 019 figures (board_log info-only); 

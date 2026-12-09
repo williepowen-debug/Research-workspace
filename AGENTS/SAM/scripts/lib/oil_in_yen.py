@@ -275,18 +275,44 @@ def write_ledger(rows, refreshed, spot_last, path=LEDGER_PATH):
 
 # ------------------------------------------------------------ CLI report
 def live_quotes():
-    """Vendor last prices for the forward proxy: the named Brent front month
-    (BRENT's reference rule: nearest unexpired named month, AGENTS/BRENT/STATUS.md),
-    WTI front and USDJPY. Intraday until the close; returns {} on failure."""
+    """Vendor last prices for the forward proxy: the PINNED named Brent month
+    (BRENT's graded-contract rule, resolved by AGENTS/BRENT/scripts/brent_pin.py),
+    WTI front and USDJPY. Intraday until the close; returns {} on failure.
+
+    2026-12-09 repair: this read the continuous BZ=F ticker while the docstring said
+    "named front month"; the vendor rolled BZ=F to March (BZH27) on 12/9 while BRENT's
+    pin is February (BZG27) to 12/30, so the proxy silently switched contracts. Now the
+    pin is resolved; if it cannot be named, Brent is UNAVAILABLE (no BZ=F fallback,
+    BRENT's L23 rule), and the reason is returned under "BZ_reason"."""
     out = {}
     try:
+        import importlib.util
+        root = pathlib.Path(__file__).resolve().parents[4]
+        spec = importlib.util.spec_from_file_location(
+            "brent_pin", root / "AGENTS" / "BRENT" / "scripts" / "brent_pin.py")
+        bp = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(bp)
+        info, why = bp.resolve()
+    except Exception as e:
+        info, why = None, f"pin resolver failed: {e}"
+    try:
         import yfinance as yf
-        for sym in ("BZ=F", "CL=F", "USDJPY=X"):
-            info = yf.Ticker(sym).fast_info
-            out[sym] = float(info["last_price"])
+        if info:
+            out["BZ_symbol"] = info["symbol"]
+            out["BZ"] = float(yf.Ticker(info["symbol"]).fast_info["last_price"])
+        else:
+            out["BZ_reason"] = why
+        for sym in ("CL=F", "USDJPY=X"):
+            out[sym] = float(yf.Ticker(sym).fast_info["last_price"])
     except Exception:
         return out
     return out
+
+
+def latest_landed(rows):
+    """The newest realized landed-cost row (MOF customs) for display beside every
+    VECTOR-5 leg (b) reading (WQ-863 A, Will 2026-12-09 11:09 ET)."""
+    return rows[-1] if rows else None
 
 
 def report(write=False, refreshed=None):
@@ -315,19 +341,25 @@ def report(write=False, refreshed=None):
                 sd = f"{st['sd'] * 100:.1f}" if st["sd"] is not None else "-"
                 print(f"  {key:8s} {reg:7s} n={st['n']:2d} mean {st['mean'] * 100:+5.1f}% sd {sd}pp")
     q = live_quotes()
-    bz, fx = q.get("BZ=F"), q.get("USDJPY=X")
+    bz, fx = q.get("BZ"), q.get("USDJPY=X")
+    last = latest_landed(rows)
+    landed_txt = (f"Japan landed import cost {last['month']} ({last['stage']}, MOF customs): "
+                  f"¥{last['yen_bbl']:,.0f}/bbl (${last['usd_bbl']:.1f})" if last else
+                  "Japan landed import cost: UNAVAILABLE")
     if bz and fx:
         lo = stats.get(("dev_fut", "LOW_ME"))
         hi = stats.get(("dev_fut", "HIGH_ME"))
         fw = forward(bz, fx, {"high-ME wedge": hi and hi["mean"],
                               "low-ME wedge": lo and lo["mean"]})
-        print(f"  Forward proxy now (vendor last, intraday until the close): Brent front "
+        print(f"  Forward proxy now (vendor last, intraday until the close): Brent {q['BZ_symbol']} "
               f"${bz:.2f} x USDJPY {fx:.2f} = ¥{fw['proxy_yen_bbl']:,.0f}/bbl "
               f"(VECTOR-5 leg (b) line ¥18,000 is on THIS basis)")
+        print(f"    beside it (WQ-863 A): {landed_txt}")
         for k, v in fw["landed"].items():
             print(f"    landed-cost equivalent at the {k}: ¥{v:,.0f}/bbl")
     else:
-        print("  Forward proxy: live quotes UNAVAILABLE")
+        print(f"  Forward proxy: live quotes UNAVAILABLE ({q.get('BZ_reason') or 'vendor'})")
+        print(f"    beside it (WQ-863 A): {landed_txt}")
     if write:
         p = write_ledger(rows, refreshed or "UNKNOWN", spot_last)
         print(f"  Ledger written: {p}")
