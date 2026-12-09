@@ -16,3 +16,9 @@
 If the 12/07 close is itself at or beyond a level, that line is registered anyway with the base noted (a line already met at the base is not registered: it would grade itself).
 
 Anchor (rung 0) = QQQ's own rate since 2004-01-01 (the charter's default excludes 1999–2003, `collection/RESEARCH.md` § 1), with a volatility-matched rate beside it (21-session realized volatility within ±25% of today's), as KREW's. ^NDX since 1987 ex 1999–2003 printed as a longer check only.
+
+## Line D (added 2026-12-09 00:5x ET, before its anchor is computed; overnight round 1, Q-B)
+
+| Line | Level | Why this level |
+|---|---|---|
+| D | close at or under **$608.45** from 2026-12-09 through the 63rd session after 2026-11-23 | P12 (Q14): today's HIGH-VOL rebound episode began 11/23 with its low at QQQ 608.45; P12's outcome is a close under that low within 63 sessions. Same level as line B over P12's longer window. Definition: `collection/studies/2026-12-09_R1_positioning-census/README.md` § Q-B |
