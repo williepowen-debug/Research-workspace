@@ -224,3 +224,13 @@ QUB-01 resolves 2027-01-15. Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027
 - **DELIVERY:** PROME after-close memo (D:L1435, committed, rung); PROME levels page rebuilt on QUBE's rows (PROME c86cbe4648); TERRY: view revised + Will's plan verbatim + six captures; closeout packet to PROME.
 - **OPEN:** odds and QUB-02..04 before the 12/08 open; first band grades 12/08; Nvidia 10-Q by 12/09; FOMC 12/09; CPI 12/10; reconstitution 12/11; QUB-01 2027-01-15.
 
+
+## BOTTOM LINE moved verbatim 2026-12-09 09:2x EST (closeout)
+
+## BOTTOM LINE — 2026-12-08 20:4x EST (live session, Will's window)
+
+- **WORK:** Will's window all day: open read, explainer, rest-of-day view, into-the-close over one and two months, five intraday looks (OBS-QUB-090..097, 097 corrects 095); PROME's C9 in its order: overnight fix, Q20 Fed days, Q21 corrections overnight, Q22 first hour (OBS-098..100), item 4 QQEW vs QQQE (OBS-101 resolves -037; routine reads ^NDXE/^NDX); close: CM-QUB-018, Page line, first expected-move grades (all INSIDE), 12/09 bands, options, positioning, stack (no fire), routine as-of 12/08; expected-move scorecard and Score reading rule v1 with a history check; view levels refreshed.
+- **CHECKS:** QQQ 649.73 [12/08 settled, Yahoo daily bar]. routine selftest PASS 9. Closeout 20:3x ET: corrections 0 OK, ledger_staleness quiet, read_cap rc 0 (13 reads), claim_check clean, orphan check: nothing of QUBE's (WALTER and PROME paths flagged, not mine), consumer_check flip 663→660: 0 certified stale. ⚠️ SKIPPED: participation rows (no member refresh); the 12/09 VXN DAY band (UNAVAILABLE by rule).
+- **DELIVERY:** PROME: page-build commit 18c9038721 by 16:32 ET (prome-92), C9 packets (Fed day and two studies; item 4), closeout packet; TERRY: equal-weight reading corrected, levels refresh packet; Will's three trade captures (earlier, to TERRY).
+- **OVERNIGHT R1 (12/09 00:46–00:54 ET, PROME-directed):** Q-A QQQ's crowd far less protected than KRE's (shares +2.56% since 9/30, short interest 11.0% of shares ~45th, put/call volume 31st, short-sale share 0th); Q-B QUB-05; Q-C KREW's bank-fund exit changes nothing (QQQ +0.04% across the 12/03 orders); Q-D QQQ fine after 4 of 4 KRE record redemptions (but today is already past their worst point). R2 Q-E: MIXED, 4 of 7 readable correction lows had a short-interest jump, none had net redemptions; now neither (`collection/studies/2026-12-09_R2_capitulation/`). `collection/studies/2026-12-09_R1_positioning-census/RESULT.md`.
+- **OPEN:** Fed 12/09; Nvidia 10-Q by 12/09; CPI 12/10; reconstitution 12/11; QUB-02/03/04 resolve 2026-12-31; QUB-01 2027-01-15; QUB-05 2027-02-25; expected-move readings: coverage at 20 DAY grades (about 1/6), head to head at 40 (about 2/4).
