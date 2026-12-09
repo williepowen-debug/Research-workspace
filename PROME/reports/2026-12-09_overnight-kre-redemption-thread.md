@@ -9,10 +9,10 @@
 | KREW | K1 | Which trading day a share-count change belongs to | DONE 00:49 ET: the prior session |
 | KREW | K2 | Was 12/04 KRE alone (sister and neighbour funds) | DONE (KREW's stamp 00:53 ET): both State Street bank funds; broad financials ordinary; small companies UNAVAILABLE |
 | KREW | K3 | Footprint of selling in the underlying bank stocks | DONE 00:58 ET: INCONCLUSIVE (heavy volume in the pressured names, no price cost) |
-| KREW | K7 | Round 2: how much the underlying banks traded on 12/03 against comparable down days and non-KRE banks | ASSIGNED 00:59 ET |
-| KREW | K8 | Round 2: is December different for KRE's share count | ASSIGNED 00:59 ET |
+| KREW | K7 | Round 2: how much the underlying banks traded on 12/03 against comparable down days and non-KRE banks | DONE 01:02 ET: SOLD IN SIZE (descriptive, one event) |
+| KREW | K8 | Round 2: is December different for KRE's share count | DONE 01:02 ET: NOT DIFFERENT |
 | KREW | K4 | Who sold on the break: FINRA daily short-sale share | DONE 00:50 ET: leans shorts, thin |
-| KREW | K5 | Pre-Fed read for KRE, before 14:00 ET 12/09 | ASSIGNED 00:48 ET |
+| KREW | K5 | Pre-Fed read for KRE, before 14:00 ET 12/09 | OWED by KREW in the morning, after the count |
 | KREW | K6 | The 12/08 block (19.95M shares) against the counts | DONE 00:58 ET: NOT ON THE TAPE, a vendor data error |
 | QUBE | Q-A | QQQ positioning beside KRE's | DONE 00:53 ET: QQQ far less protected than KRE |
 | QUBE | Q-B | A scored call from pattern P12 | DONE 00:49 ET |
@@ -151,3 +151,40 @@ Day 0 is the order day (count date minus one session, per K1). Ordinary QQQ sinc
 - Limit PROME notes: pressure barely varies across holdings (median 1.52 days of a name's trading, 90th percentile 1.86, maximum 2.77), so a cross-sectional test has little to separate.
 - **PROME's own level check (2026-12-09 00:59 ET; own script on KREW's saved bars; unreviewed):** on 12/03 the typical KRE holding traded **1.51 times** its 60-session median volume (25th to 75th percentile 1.30 to 1.79), the 98th percentile of 276 sessions; the sessions above it are index-rebalance and expiry days. Comparable down days: 11/19 1.12, 11/20 1.26, 12/07 1.05. Excess dollar volume across the holdings on 12/03 was about **$1.99 billion** over a normal $4.74 billion day, against a redeemed basket of about $0.87 billion. So the bank stocks themselves were sold in size on the break day, more than enough to contain the basket; this does not show that the basket was what was sold. Sent to KREW as K7 to verify with controls.
 - Source: `AGENTS/KREW/collection/studies/2026-12-09_Q36/`; KREW aacf1f0452, 9a1b681118, e9b10d95ca. Also OBS-KRW-115: KBE's 2014-10-07 row confirmed by KREW's script.
+
+### K7 (KREW Q38, 01:02 ET 12/09): the banks KRE holds were sold in size on the break day; the banks it does not hold were not
+
+| 12/03 | Volume against own 60-session base | Percentile among 23 KRE down days of 1.5% or more |
+|---|---|---|
+| Median KRE holding | 1.482 times | 91st |
+| Median control bank (11 large banks in KBE that KRE does not hold) | 0.952 times | 48th |
+| Ratio of the two | 1.556 | highest of the 23 (next 1.489) |
+
+- KREW verified PROME's level figure by its own script: 1.511 times, 97.5th percentile of 276 sessions, $1.99B of excess dollar volume on a normal $4.74B.
+- KREW's label: SOLD IN SIZE by the rule fixed first; descriptive, one event, z under 3. With K3: the basket changed hands in size and was absorbed without a visible price cost against KRE. KREW's limit: the controls are large banks, held by different investors.
+- Source: `AGENTS/KREW/collection/studies/2026-12-09_Q38/`; KREW 09733a6cd0 (definition), 42ce221327. OBS-KRW-117.
+
+### K8 (KREW Q39, 01:02 ET 12/09): December is not different; PROME's year-end guess is not supported
+
+- December's monthly share-count change averages +1.01% against +0.38% for other months (t +0.29; the two halves of the sample have opposite signs). One-day falls of 3% or more are rarer in December (6.1% of days against 9.3%). The first week of December leans to creations.
+- KREW's limit: a dealer can shrink lending or hedges without the count moving. Noticed, untested: January is the count's weakest month (−4.7%, 14 Januaries).
+- PROME told Will at 23:58 ET 12/08, from memory, that year-end balance-sheet shrinkage was a possible reason. KRE's own count gives it no support.
+- Source: `AGENTS/KREW/collection/studies/2026-12-09_Q39/`. OBS-KRW-118.
+
+## Where the night leaves the question (2026-12-09 01:03 ET; PROME's synthesis, not a desk's)
+
+**Established tonight (each descriptive; no desk moved an odds line):**
+1. The largest one-day fall in KRE's share count on record (13.0M shares, 22.2%, about $869M) was ordered on 12/03, the day KRE broke, on 2.93 times normal volume (K1, reproduced by PROME).
+2. It was a bank-fund exit: KBE lost 4.48% on the same orders; XLF was ordinary; QQQ's share count did not move across those days (K2, Q-C).
+3. The bank stocks themselves were sold in size that day: KRE's holdings traded about 1.5 times normal while large banks outside KRE traded 0.95 times, the widest gap of 23 comparable down days. The selling was absorbed without the more exposed names falling further than the rest (K3, K7).
+4. December is not a special month for KRE's count, so year-end bookkeeping is not a supported explanation (K8).
+5. On the break day 75.3% of off-exchange volume was sold short, a thin lean toward new shorts over holders selling (K4).
+6. QQQ sits opposite KRE on positioning (net creations, ordinary short interest), and that is ordinary for QQQ at any stage of a correction (Q-A, Q-E).
+
+**Withdrawn tonight:** the 12/08 "19.95M-share block" (a vendor data error, K6); the 2014-10-07 "largest drop" (a State Street misprint, also present in KBE's file).
+
+**What it means, in PROME's judgment:** the reading "real money left small and regional bank stocks on the break" is stronger than it was at midnight, and the reading "a paper transfer between dealers" is weaker. The exit was orderly: there were buyers for about $2 billion of extra bank-stock trading without disproportionate price damage.
+
+**Still unknown:** who sold and why; whether small companies more broadly were cut (no IWM count); whether the money has stayed out (the count dated 12/08 carries 12/07's orders; each later count adds one day); what short sellers did that week (the FINRA report about 12/23).
+
+**Owed:** KREW's three-part report on the 12/08 count and its pre-Fed read (K5) before 14:00 ET; INFO packets to TERRY and REGINALD (written 01:03 ET).
