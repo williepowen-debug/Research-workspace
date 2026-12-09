@@ -45,3 +45,5 @@ receipt_date	correction_id	action	note
 2026-12-06T02:43Z	COR-20261205-06	APPLIED	artifact=AGENTS/FALCON/domain/vessel-incidents/VESSELS.tsv#VI-2026-0125; validation_ref=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-634; Mehr withdrawal already carried 12/05 (KB-625); injured-crew conflict marked on VI-0125 and VI-0128, not merged; commit 3a33005673
 2026-12-08T17:47Z	COR-20261208-13	APPLIED	artifact=AGENTS/FALCON/domain/vessel-incidents/VESSELS.tsv#VI-2026-0132; validation_ref=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-654; 
 2026-12-08T17:47Z	COR-20261207-10	APPLIED	artifact=AGENTS/FALCON/domain/vessel-incidents/VESSELS.tsv#VI-2026-0118; validation_ref=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-654; 
+2026-12-09T14:56Z	COR-20261208-20	APPLIED	artifact=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-662; validation_ref=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-661; 
+2026-12-09T14:56Z	COR-20261208-24	APPLIED	artifact=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-661; validation_ref=AGENTS/FALCON/domain/casualties/CASUALTIES.tsv#CAS-2026-046; 
