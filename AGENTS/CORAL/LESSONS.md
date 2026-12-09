@@ -96,6 +96,10 @@
 **Mistake pattern (near-miss 2026-07-21):** a research pull based on the NHC Tropical Weather Outlook (MIATWOAT) carried TS Bertha as "45 kt, S of Panama City" with no track — reading it alone would have left the FL-landfall trigger question open. The full public advisory (MIATCPAT2) showed 60 mph, moving W AWAY from FL toward MS/LA, weakening — trigger question closed in one fetch.
 **Rule:** any time a named storm exists, the advisory (position/intensity/track/watches) is the load-bearing document; the outlook is only a formation-odds product. Verify trigger-adjacent storm claims against the advisory before writing dispositions.
 
+### [Process] — "Recorded Nowhere" Is a Claim About My Search Terms
+**Mistake (2026-12-08, caught by a reviewer Will relayed):** at the CALENDAR prune I wrote that the 11/03 reserve-fund result was in no fleet file, and recorded ~59.3% yes from one press outlet. CORAL had read the state's page on 11/06 and written "Amendment 1 (BSF cap) failed 40.9%". My git grep searched "HJR 5019" and "Budget Stabilization Fund … pass/fail" and never "Amendment 1". The press figure then replaced a primary one.
+**Rule:** before writing "not recorded" or "first time", search every name the object goes by (ballot number, bill number, plain name, ticker or docket number) and the figure itself. An absence found by one name is not an absence. When a new secondary figure disagrees with an older one, look for the older one's source before replacing it.
+
 ---
 
-*Last reviewed: **2026-08-23** (added the non-discriminating-test rule — n=2 in one session, both caught by HOMER; sits beside the scope-label rule as its inference-side twin). Prior: 2026-07-21 (scope-label + NHC-advisory rules). Seeded 2026-06-19 during spinout from REGINALD/OZK LESSONS.*
+*Last reviewed: **2026-12-08** (added the absence-claim rule: "recorded nowhere" is a claim about my search terms). Prior: **2026-08-23** (added the non-discriminating-test rule — n=2 in one session, both caught by HOMER; sits beside the scope-label rule as its inference-side twin). Prior: 2026-07-21 (scope-label + NHC-advisory rules). Seeded 2026-06-19 during spinout from REGINALD/OZK LESSONS.*

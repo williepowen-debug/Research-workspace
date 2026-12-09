@@ -1,6 +1,6 @@
 # CORAL — SCRATCH (ephemeral session handoff)
 
-**Session:** 2026-12-08 (Tue), boot 12:2x ET, sweep 15:04 → ~15:1x ET (stamps from `date`). **coral-1208**, Opus 5.5 in Claude Code, launched from `AGENTS/CORAL/`. Boot: root CLAUDE.md and charter (WQ-822 A already-loaded), AGENTS.md, USER.md, STATUS, SCRATCH, THESIS, LESSONS, CALENDAR, MEMORY read; corrections rc 1 → COR-20261208-11 NO-OP. Will 15:04 ET: "make sure CORAL is caught up to speed on the latest data and news ... do a sweep".
+**Session:** 2026-12-08 (Tue), boot 12:2x ET, sweep 15:04 → ~15:1x ET, CATO fixes 16:1x, audit 17:3x, CALENDAR prune 19:3x, correction 19:4x, STATUS trim + brief 20:1x, **closeout 20:3x ET on Will's word "lets close out here"** (stamps from `date`). **coral-1208**, Opus 5.5 in Claude Code, launched from `AGENTS/CORAL/`. Boot: root CLAUDE.md and charter (WQ-822 A already-loaded), AGENTS.md, USER.md, STATUS, SCRATCH, THESIS, LESSONS, CALENDAR, MEMORY read; corrections rc 1 → COR-20261208-11 NO-OP. Will 15:04 ET: "make sure CORAL is caught up to speed on the latest data and news ... do a sweep".
 **Previous:** 2026-12-05 23:40, coral-e705 (ruling encode).
 
 ## CHANGES SINCE 12/05 23:5x ET (what the world did)
@@ -55,4 +55,4 @@
 
 ## MAIL STATE
 
-`inbox/` top-level: empty after this session's moves · `inbox/WALTER/`: empty at 15:04 ET · outbound: none.
+`inbox/` top-level: empty · `inbox/WALTER/`: empty at 20:34 ET · outbound: none. Closeout checks 20:34 ET: orphan clean; corrections rc 0; consumer check on 59.3% → 48 hits, none about the amendment (SEC filing text), no packet; ledger nudge = KB only changed (others untouched, nothing to refresh); weekday claim check clean.
