@@ -1064,3 +1064,30 @@ BASIS	ZHAO	AGENTS/ZHAO/CLAUDE.md	boot-defining	ZHAO:SPAWN 1-3c and CLOSEOUT 2b-5
 BASIS	ZHAO	AGENTS/ZHAO/scripts/boot.py	boot-defining	ZHAO:SPAWN-1b	ZHAO	2026-12-08	REGISTRAR-DERIVED from declared line 6: run at boot; its output enters context, not its source.
 BASIS	ZHAO	scripts/corrections_boot_check.py	boot-defining	ZHAO:SPAWN-3c	ZHAO	2026-12-08	REGISTRAR-DERIVED from declared line 11: output only.
 ATTESTATION	ZHAO	AGENTS/ZHAO/CLAUDE.md	manifest-complete	ZHAO:SPAWN boot to CLOSEOUT-5	ZHAO	2026-12-08	ZHAO's own words: 'One line per boot read' (15 lines, PROME/inbox/processed/2026-12-05_from-ZHAO_catch-up.md, section READS declaration, 2026-12-05) and, on 2026-12-08, 'It still matches today's boot' (PROME/inbox/processed/2026-12-08_from-ZHAO_due-row-12-08.md line 32). Transcribed by PROME (registrar) 2026-12-09 12:06 ET: lines 5, 6 and 12 split to one path per row; SCRIPT transcribed to summary; the three BASIS rows are the registrar's and are ZHAO's to correct at its next session. ZHAO's own check on 12/05: charter 32,796 B, STATUS 27,524 B (over the 75% rotate line, under the cap).
+# LIQUID — appended 2026-12-09 14:26 ET by PROME (prome-e4): a byte-for-byte copy of the data rows of AGENTS/LIQUID/registry/READS_DECLARATION.tsv at LIQUID da30731efb (LIQUID's own first filing and attestation; DOCKET line 1196 item 8). PROME changed no cell; LIQUID corrects its own rows by a new declaration.
+READ	LIQUID	CLAUDE.md	whole	LIQUID:SPAWN-boot	LIQUID	2026-12-09	Root rules. Read explicitly under COMPLETION_SPEC, or taken as read under WQ-822 A when launched from AGENTS/LIQUID/ in Claude Code with it confirmed in context (12/09 session).
+READ	LIQUID	AGENTS.md	whole	LIQUID:SPAWN-boot	LIQUID	2026-12-09	Read explicitly every session (COMPLETION_SPEC).
+READ	LIQUID	USER.md	whole	LIQUID:SPAWN-boot	LIQUID	2026-12-09	Root USER.md; read explicitly every session.
+READ	LIQUID	AGENTS/LIQUID/CLAUDE.md	whole	LIQUID:SPAWN-boot	LIQUID	2026-12-09	My charter; explicit read, or WQ-822 A when launched from the desk directory.
+READ	LIQUID	AGENTS/LIQUID/USER.md	whole	LIQUID:SPAWN-boot	LIQUID	2026-12-09	Desk USER file; charter FILES table calls it a boot doc.
+READ	LIQUID	AGENTS/LIQUID/IDENTITY.md	whole	LIQUID:SPAWN-boot	LIQUID	2026-12-09	Charter FILES table: boot doc.
+READ	LIQUID	PROME/COMPLETION_SPEC.md	scoped	LIQUID:SPAWN-boot	LIQUID	2026-12-09	The spawn-brief and WQ-822 A already-loaded paragraphs only; whole only when a PROME task letter asks.
+READ	LIQUID	docs/GIT_WORKTREE_PROCEDURES.md	scoped	LIQUID:SPAWN-0	LIQUID	2026-12-09	Before pulling at SPAWN 0; Before committing and At session end at closeout (root Git Protocol pointers).
+READ	LIQUID	AGENTS/LIQUID/STATUS.md	whole	LIQUID:SPAWN-1	LIQUID	2026-12-09	Primary memory, six sections; also read whole by NEXUS.
+READ	LIQUID	AGENTS/LIQUID/MEMORY.md	scoped	LIQUID:SPAWN-1	LIQUID	2026-12-09	CURRENT SESSION and NEXT SESSION blocks (top of file) only.
+READ	LIQUID	AGENTS/LIQUID/CALENDAR.md	scoped	LIQUID:SPAWN-1	LIQUID	2026-12-09	Cold boot only, forward rows; the event set is the twin of workbook/CATALYSTS.tsv. Since 12/09 it holds today-forward rows only.
+READ	LIQUID	AGENTS/LIQUID/workbook/CATALYSTS.tsv	summary	LIQUID:SPAWN-1b	LIQUID	2026-12-09	Read by scripts/boot.py; only the 60-day countdown lines enter context.
+READ	LIQUID	AGENTS/LIQUID/workbook/PREDICTIONS.tsv	summary	LIQUID:SPAWN-1b	LIQUID	2026-12-09	Read by scripts/boot.py; only one truncated line per due or overdue OPEN row enters context. Whole only when a row is graded or registered (then it is a task read, not boot).
+READ	LIQUID	AGENTS/LIQUID/alerts/HY_OAS_STATE	summary	LIQUID:SPAWN-1b	LIQUID	2026-12-09	Read by scripts/boot.py; one line enters context.
+READ	LIQUID	AGENTS/LIQUID/inbox/WALTER/	scoped	LIQUID:SPAWN-2	LIQUID	2026-12-09	Unconsumed files found by grep against board_log.tsv; each unconsumed file read whole.
+READ	LIQUID	AGENTS/LIQUID/board_log.tsv	grep	LIQUID:SPAWN-2	LIQUID	2026-12-09	COLD-class: grep -qF per signal id; never read whole (charter).
+READ	LIQUID	AGENTS/LIQUID/inbox/	scoped	LIQUID:SPAWN-2	LIQUID	2026-12-09	Top-level file names listed at boot; packets read whole only on an inbox task or a PROME task letter (charter MAIL rule).
+READ	LIQUID	AGENTS/WALTER/registry/CORRECTIONS.tsv	summary	LIQUID:SPAWN-2a	LIQUID	2026-12-09	Read by scripts/corrections_boot_check.py; one result line (plus named rows on rc 1) enters context.
+READ	LIQUID	AGENTS/LIQUID/registry/corrections_receipts.tsv	summary	LIQUID:SPAWN-2a	LIQUID	2026-12-09	Read by scripts/corrections_boot_check.py.
+READ	LIQUID	AGENTS/LIQUID/CLOSEOUT.md	whole	LIQUID:SPAWN-6	LIQUID	2026-12-09	Closeout procedure, read at write-back.
+READ	LIQUID	AGENTS/LIQUID/NEXUS_BRIEF.md	whole	LIQUID:SPAWN-6	LIQUID	2026-12-09	Closeout only, when a figure, threshold, send or wait it carries changed (CLOSEOUT Chunk 1); pin check otherwise via scripts/brief_pin_check.py (summary).
+BASIS	LIQUID	CLAUDE.md	boot-defining	LIQUID:SPAWN-boot	LIQUID	2026-12-09	Root canon; Git Protocol and Data Hygiene steps.
+BASIS	LIQUID	AGENTS/LIQUID/CLAUDE.md	boot-defining	LIQUID:SPAWN-0-6	LIQUID	2026-12-09	My charter; defines SPAWN steps 0 to 6 and the MAIL rule.
+BASIS	LIQUID	AGENTS/LIQUID/scripts/boot.py	boot-defining	LIQUID:SPAWN-1b	LIQUID	2026-12-09	Decides which ledger rows reach context at boot.
+BASIS	LIQUID	AGENTS/LIQUID/CLOSEOUT.md	boot-defining	LIQUID:SPAWN-6	LIQUID	2026-12-09	Defines the write-back reads.
+ATTESTATION	LIQUID	AGENTS/LIQUID/CLAUDE.md	manifest-complete	LIQUID:SPAWN-0-6	LIQUID	2026-12-09	First filing. METHOD: walked my charter SPAWN steps 0, 1, 1b, 2, 2a, 3 to 6 and the MAIL rule at charter commit 3082ee980d, against what this 12/09 session (Will's window) actually ran: four explicit boot files, STATUS whole, MEMORY top blocks, boot.py, the WALTER lane by grep, the corrections check, and at closeout CLOSEOUT and the brief. Step 3 (execute) reads task files, not boot files. I believe this list is complete for boot and closeout; not independently read.
