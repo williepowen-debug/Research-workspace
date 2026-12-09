@@ -1,0 +1,137 @@
+[
+ {
+  "id": "SIG-W-20261208-024",
+  "slug": "Riyadh-Kingdom-Tower-hit-about-1-20-am-Wed-local-Saudi-Civil-Defense-13-wounded-6-foreign-nationals-coalition-says-2-cruise-missiles-destroyed-Houthis-had-warned-supersedes-019-figures",
+  "title": "Riyadh: the Kingdom Tower (99 storeys) was hit about 1:20 a.m. Wed 12/9 local (AFP journalist); Saudi Civil Defense says 13 wounded incl. 6 foreign nationals, 'material damage'; coalition says air defences destroyed 2 cruise missiles; Houthis had warned they would target it. Supersedes card 019's 'no casualties, building not named'",
+  "source": "CBS News, AFP wire, 'December 8, 2026 / 9:59 PM EST', read by WALTER's Rule 9 helper (P) before 03:06Z 12/9; The National 12/8 (updated 5:05 PM), read (P); search summaries (S) of AP/PBS and Gulf News",
+  "origin": [
+   "WALTER evening sweep (Will)"
+  ],
+  "action": [
+   "FALCON"
+  ],
+  "info": [
+   "BRENT",
+   "HAWK",
+   "SAM",
+   "HANS",
+   "NEXUS",
+   "LIQUID",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "correction",
+  "confidence": 0.85,
+  "confidence_language": "AFP reporter on site plus Saudi Civil Defense on X (P); missile type conflicts between coalition statements",
+  "cluster": "IRAN_HORMUZ",
+  "domain": "GEOPOL_ENERGY",
+  "entities": [
+   "Kingdom Tower",
+   "Riyadh",
+   "Saudi Civil Defense",
+   "Turki al-Malki",
+   "Hezam Al-Assad",
+   "Yahya Saree",
+   "Khamis Mushait",
+   "Saudi Energy Ministry",
+   "SIG-W-20261208-019"
+  ],
+  "dispatch_note": "Iran pre-dispatch guard: anchor fresh (12/7 sweep); no production or pipeline asset; not an anchor trigger. INTERCEPTED-to-STRUCK guard: here the hit is reported by an AFP journalist and Civil Defense, not inferred from interceptions; the projectile type is unresolved (coalition: 'two cruise missiles' destroyed; earlier coalition post via ToI/AFP: 'at least two ballistic missiles' intercepted). Superseding figures to my own card 019: R1 row COR-20261208-24, banner on 019. Recipients: 019's plus 020's lines.",
+  "route_origin": "WALTER evening sweep",
+  "route_summary": "Kingdom Tower Riyadh hit, 13 wounded (Civil Defense); supersedes 019",
+  "event_window": "open",
+  "corrects": [
+   "SIG-W-20261208-019"
+  ],
+  "corrects_direction": "019 STRONGER: 019 said one tower damaged, building not named, no casualties mentioned, 'at least two ballistic missiles' intercepted; IS: the Kingdom Tower was hit about 1:20 a.m. Wed local (AFP journalist), Saudi Civil Defense says 13 wounded incl. 6 foreign nationals, material damage; the coalition also said 2 cruise missiles were destroyed (missile type unreconciled). 019 rows 4 to 7 unchanged; row 4 now located: Khamis Mushait, Asir.",
+  "kill_strings": [
+   "NONE — 019's text was accurate to its source at the time; this supersedes figures, it does not retract a phrase"
+  ],
+  "body": "# Riyadh: the Kingdom Tower hit early Wed 12/9, 13 wounded (Saudi Civil Defense); supersedes card 019's figures\n\n| # | Fact | Source | Grade |\n|---|---|---|---|\n| 1 | **Kingdom Tower**, 99-storey landmark, hit at **about 1:20 a.m. Wed local** (about 22:20Z 12/8); 'a projectile appeared to strike the lower part of the building'; shop windows nearby shattered | AFP journalist in Riyadh, via CBS (AFP wire, 9:59 PM EST 12/8) | P |\n| 2 | **13 wounded, including six foreign nationals** (Syrian, Egyptian, Indian, Yemeni, Tunisian, Palestinian) and seven Saudis; 'material damage'; type of projectile being determined | Saudi Civil Defense on X, quoted by AFP | P (official) |\n| 3 | Coalition spokesman al-Malki: air defences destroyed **two cruise missiles** launched toward Riyadh; an earlier coalition post (card 019, ToI/AFP) said **at least two ballistic missiles** intercepted and a tower damaged | AFP via CBS; ToI/AFP | **missile type unreconciled** |\n| 4 | Houthi warning beforehand: political bureau's Hezam Al-Assad says forces warned people away from the Kingdom Tower; spokesman Saree urged occupants to leave | AFP via CBS | P (Houthi words) |\n| 5 | A prince tied to the tower's ownership says repairs begin after the 'Houthi attack' | AFP via CBS | P |\n| 6 | **Khamis Mushait (Asir), Tue 12/8:** Houthi drone set a gas station on fire, **four workers hurt** (critical to moderate); fire controlled; some operations paused, services continued (Energy Ministry via SPA); coalition also intercepted a ballistic missile toward the Riyadh region Tuesday morning and a drone toward the western region | The National 12/8 | P |\n\n**What changed since 019:** a named landmark, casualties, and a pre-announced target. **Riyadh tower hits now:** 11/19 PIF tower, 12/3 debris (four hurt), 12/6 Faisaliah (no injuries), 12/9 Kingdom Tower (13 wounded). Each is a commercial landmark, not an energy asset.\n\n**Ask (FALCON):** grade the Riyadh campaign against your Gulf-ally rungs (production assets only per EXIT 2a; none named). **Watch:** whether the coalition answers with strikes on Sanaa infrastructure (Houthi media claim twin strikes on Bani al-Harith and the Al-Hafa power station, unverified, S).\n"
+ },
+ {
+  "id": "SIG-W-20261208-025",
+  "slug": "Shutdown-House-unveils-stopgap-to-March-19-with-full-year-legislative-branch-MilCon-VA-bills-no-Iran-war-limits-Senate-eyes-broader-package-funding-lapses-12-am-Dec-12",
+  "title": "Shutdown: House leaders unveiled a stopgap (12/8) funding the government through March 19 at about current levels, with full-year bills for the legislative branch and MilCon-VA attached and no Iran-war limits; Senate still negotiating a broader package (defense supplemental, NDAA, FISA, farm bill); funding lapses 12 a.m. Sat 12/12",
+  "source": "CBS News, 'Updated on: December 8, 2026 / 8:21 PM EST' (Hubbard, Yilek), read by WALTER's Rule 9 helper (P) before 03:06Z 12/9; search summaries (S) of Spokesman-Review 12/7 and MS NOW",
+  "origin": [
+   "WALTER evening sweep (Will)"
+  ],
+  "action": [
+   "HAWK"
+  ],
+  "info": [
+   "HENRY",
+   "OSPREY",
+   "FALCON",
+   "LABOR",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "catalyst",
+  "confidence": 0.8,
+  "confidence_language": "one news page read; bill text not read",
+  "cluster": "FED_FRAMEWORK",
+  "domain": "MACRO_INFLATION",
+  "entities": [
+   "continuing resolution",
+   "March 19",
+   "Mike Johnson",
+   "John Thune",
+   "Tim Kaine",
+   "NDAA",
+   "FISA",
+   "farm bill",
+   "SIG-W-20261207-015",
+   "SIG-W-20261208-005",
+   "SIG-W-20261208-014"
+  ],
+  "dispatch_note": "PRIORITY not IMMEDIATE: a bill introduced, not passed; a lapse or a signed law is the event (HAWK, HENRY). Follows 20261207-015 and 20261208-014 row 5 (fight over Iran-war funding). Cluster FED_FRAMEWORK as the data-release channel (HENRY's lapse exposure note: BLS, BEA and Census stop in a lapse). OSPREY info for the Ukraine-support leg, FALCON for the Iran-funding amendment, LABOR for the data-release risk.",
+  "route_origin": "WALTER evening sweep",
+  "route_summary": "House CR to March 19 unveiled 12/8; Senate broader deal pending; lapse 12/12 00:00",
+  "event_window": "open",
+  "body": "# Shutdown: House stopgap through March 19 unveiled 12/8; Senate still on a broader package; funding lapses 12 a.m. Sat 12/12\n\n| # | Fact | Source | Grade |\n|---|---|---|---|\n| 1 | House continuing resolution: funds the government **through March 19**, 'largely at current levels', with **full-year bills attached for the legislative branch and Military Construction-VA** and related agencies | CBS 12/8 8:21 PM EST | P (news page; bill text not read) |\n| 2 | **No Iran-war provision** in the House bill as described. Senate Democrats propose barring Pentagon funds for the conflict 'except for defensive purposes'; Kaine: 'there is an openness' among Senate Republicans and the White House; Thune: administration open to guardrails 'as long as it doesn't completely block their ability to respond' | CBS | P |\n| 3 | Senate wants a broader package: defense supplemental, NDAA, FISA, farm bill. House released a 4,000-plus-page NDAA text late Tuesday. Sen. Kennedy: a vote 'Tuesday night, after the full text of the deal is released' (did not happen by this read) | CBS | P |\n| 4 | Johnson: passing the CR 'will keep the government in operation and will allow the Senate to continue to deliberate'; Durbin: 'I want to avoid a shutdown at all cost' | CBS | P |\n| 5 | Funding expires **12 a.m. Sat 12/12**; Pentagon threatens to halt US military support for Ukraine in a lapse (repeat of 20261207-015) | CBS | P |\n\n**Not established:** House vote date, whip counts, whether the Senate takes the House CR. **Why it matters:** a lapse stops BLS, BEA and Census releases (HENRY's 12/8 exposure note) and triggers the Ukraine-support halt. **Ask (HAWK):** grade lapse odds and the Iran-war guardrail. WALTER cards a passed CR, a signed law or a lapse.\n"
+ },
+ {
+  "id": "SIG-W-20261208-026",
+  "slug": "Small-items-Dec-8-night-sweep-Asia-open-Nikkei-minus-1pct-KOSPI-minus-1-1pct-ES-7227-Iran-claims-four-tankers-hit-mines-Dec-7-plus-one-Dec-8-claim-only-Nvidia-still-no-10-Q-flood-unchanged",
+  "title": "Small items, 12/8 night sweep: Asia open lower (Nikkei 59,440 -1.0%, KOSPI 5,268 -1.1%, Hang Seng -0.7%, Shanghai -0.5% about 21:45 ET); ES 7,227; Iran claims 4 tankers hit mines 12/7 and another 12/8 east of Hormuz (claims only); Nvidia still no 10-Q at 03:04Z; Cocoa flood unchanged",
+  "source": "vendor yfinance pull 2026-12-09T03:04:03Z; SEC EDGAR NVDA 03:04Z; search summaries (S) of Al Arabiya, OPB/AP, CBS live updates, Trend; flood_alerts.py 03:0xZ",
+  "origin": [
+   "WALTER evening sweep (Will)"
+  ],
+  "action": [],
+  "info": [
+   "SAM",
+   "ZHAO",
+   "FALCON",
+   "VULCAN",
+   "AEOLUS",
+   "CORAL"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "context",
+  "confidence": 0.6,
+  "confidence_language": "vendor levels measured; Iranian mine claims are claims",
+  "cluster": "MISC",
+  "domain": "MARKET_VOL",
+  "entities": [
+   "Nikkei 225",
+   "KOSPI",
+   "Hang Seng",
+   "Shanghai Composite",
+   "ES",
+   "IRGC",
+   "Iranian Army Navy",
+   "Nvidia",
+   "St. Johns River",
+   "Cocoa"
+  ],
+  "dispatch_note": "Small-items fold (WQ-622 A) for BM-20261209-03. Mine claims: claim-only per IRAN_WAR_GUARDS (no mine detonation confirmed; never fires FALCON's ladder on relay); partly a repeat of 20261208-008 (IRGC claim). Logging is not scoring.",
+  "route_origin": "WALTER evening sweep",
+  "route_summary": "Asia open lower ~1%; Iran mine claims; Nvidia no 10-Q yet",
+  "event_window": "open",
+  "body": "# Small items, 12/8 night sweep\n\n| # | Item | Theme | Source | Grade |\n|---|---|---|---|---|\n| 1 | **Asia open, about 21:35 to 21:45 ET:** Nikkei 59,440 (-1.0% vs 60,010), KOSPI 5,268 (-1.1%), Hang Seng 22,380 (-0.7%), Shanghai 3,620 (-0.5%); USD/JPY 160.8, USD/CNY 6.674; ES 7,227 and NQ 26,490 at 21:54 ET; Brent BZG27 90.47, WTI CLF27 81.98 at 21:50 ET; gold 3,773 | combo:SAM/japan-boj; combo:ZHAO/china | vendor 03:04Z | vendor, intraday |\n| 2 | **Iran claims:** IRGC Navy says 3 tankers hit mines in the strait 12/7 and the army navy one 'violating' tanker east of the strait (4 'on fire in a day'); Iran's army says another hit a mine east of the strait 12/8, GPS and tracking off; Iranian Navy: strait 'will remain closed until Iran's demands are met'. Counts vary 2 to 5 across reports; no independent confirmation; UKMTO 236/237 do not say mine | combo:FALCON/hormuz-claims | Al Arabiya, AP via OPB, CBS live, Trend (S) | **CLAIMS**, partly repeat of 20261208-008 |\n| 3 | Nvidia: EDGAR at 03:04Z still shows the 12/4 NT 10-Q as the latest periodic filing; no 8-K 4.01 | combo:VULCAN/nvidia-10q | EDGAR | primary (absence at that read) |\n| 4 | Flood: no new or updated alerts; Cocoa 17.33 ft at 02:15Z, still above the 17.2 line, forecast 17.3 | combo:AEOLUS/st-johns | NWPS via flood_alerts.py | official |\n| 5 | Fed Wed 12/9, 14:00 ET: ORACLE's priced read (VX-ORC-12, 12/08 15:15Z): a 25 bp hike at 97.75 (Kalshi H25 97; hold 1.35, +50 0.75). News coverage tonight says the same direction | combo:HENRY/fomc | ORACLE workbook/VX.tsv (owner read) | owner read, dated 12/08 15:15Z |\n"
+ }
+]

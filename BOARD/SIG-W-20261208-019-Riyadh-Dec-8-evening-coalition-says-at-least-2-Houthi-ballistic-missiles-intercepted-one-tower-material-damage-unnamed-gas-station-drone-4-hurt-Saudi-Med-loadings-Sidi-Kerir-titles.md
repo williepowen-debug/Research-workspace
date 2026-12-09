@@ -22,6 +22,8 @@ event_window: "open"
 ---
 # Riyadh, evening 12/8: Saudi-led coalition spokesman al-Malki (on X, via AFP) says at least 2 Houthi ballistic missiles fired at Riyadh were intercepted and 'one of the towers sustained material damage' (building not named); also 12/8 titles: Houthi drone hits a Saudi gas station, 4 hurt; Saudi crude loadings to resume from Egypt's Sidi Kerir
 
+> **⚠️ SUPERSEDED FIGURES 2026-12-09 by `SIG-W-20261208-024` (STRONGER):** the damaged tower is the **Kingdom Tower**, hit about 1:20 a.m. Wed local (AFP journalist); Saudi Civil Defense says **13 wounded** incl. six foreign nationals; the coalition also said **two cruise missiles** were destroyed (vs 'at least two ballistic missiles' here, unreconciled). Row 4's gas station is in Khamis Mushait (Asir). R1 row COR-20261208-24.
+
 # Riyadh, evening 12/8: coalition says at least two Houthi ballistic missiles intercepted and one tower damaged; three more Gulf titles
 
 | # | Fact | Source | Grade |
