@@ -1,35 +1,40 @@
 # VIOLET — session handoff
 
-**As of:** December 7, 2026 (Monday), 10:23 ET (from `date`). **PROME due-row wake, D:L1462 part b** (desktop, context 36de6670); brief `PROME/reports/2026-12-07_monday-due-rows/BRIEF.md`.
-- **Task this session:** Nvidia's implied-vol response and the Gulf open in Monday's session; drain the inbox; state D:L1463/L1464 without grading.
-- **Limits:** $0; no band, threshold or letter change; no pull, no push (PROME pushes); no sub-agents.
-- **Canonical numbers:** [STATUS](STATUS.md). KB-VIO-427 to 428. Report `research/2026-12-07_nvda-gulf-open/REPORT.md`.
+**As of:** December 9, 2026 (Wednesday), 16:5x ET (from `date` 16:43 at start of closeout). Desk-launched by Will (desktop, Claude Code, Opus 5.5, explicit reads under WQ-822 A). PROME packet `inbox/processed/2026-12-09_from-PROME_owed-today-and-this-week.md` (items 1-5 done; memo to PROME).
+- **Canonical numbers:** [STATUS](STATUS.md). KB-VIO-429 to 432. Day record `research/2026-12-09_fomc-10q-day/CATCHUP.md`.
 
-## CHANGES SINCE (12/05 21:47 ET → 12/07 10:23 ET)
+## CHANGES SINCE (12/07 10:23 ET → 12/09 12:37 ET)
 
-- Gulf weekend: six tanker attacks off the UAE east coast in about 48 hours (Marisks), first reported seafarer death (Nave Andromeda, JMIC unconfirmed), Desh Viraat hit, CENTCOM disabled the blockade runner Fogas; F-16 cause on record (incorrect targeting by another U.S. aircraft).
-- Nvidia: FBI/FARA report on Alice Huang (CBS, not charged); open −7%; 10-Q not on EDGAR at about 10:05 ET; Huang's classified House Intelligence hearing Thu 12/10.
+- Cboe History 12/07 23.26 (9D/VIX 1.0911), 12/08 21.83 (1.0705): RISING_VOL; front over 1.05 on two closes. Cboe revised four earlier VIX closes down 0.05-0.18 (KB-VIO-429).
+- HY 363 [12/07], 360 [12/08]. Riyadh Kingdom Tower hit; Qatar LNG carrier Umm Slal hit; OVX/VIX 1.77 CALM. PwC-resignation claim unsupported (X posts only); NYT Megaspeed/MSS report.
+- PROME compiled one fleet stop list (`PROME/registry/SITE_STOPS.md`, 12:05 ET 12/09).
 
 ## WHAT I DID
 
-- 10:20 ET chain read (trades 10:00-10:05): NVDA 12/09 straddle ±6.42% vs ±7.33% Friday (fell after a −6.2% gap); 12/11 ±8.60% flat; VIX 22.84, VIX9D/VIX 1.106 intraday, 3M/VIX 1.017, VVIX 104.92, COR1M 17.33; oil flat, USO-IV OVX proxy about 38.4, OVX/VIX proxy 1.69 CALM.
-- 4 WALTER cards drained (12/06-001, 12/07-001, -003, -005); COR-20261205-08 receipted NO-OP; catalyst 12/10 Huang hearing added (LOW).
-- implied_corr.py at the 09:32 boot copied 12/04 COR values into a 12/07 TICK row (defect item 4); superseded by a live read at 10:21.
+- Boot, backfill (12/07, 12/08 SETTLE), inbox 5 drained, COR-20261207-05 APPLIED.
+- FOMC: VIX 21.38 → 22.80 high → 21.08 TICK (−3.4%); FOMC premium out late, 10-Q and CPI premium in (KB-VIO-431).
+- Skew series (25-delta RR) at 12:58, 13:58, 14:10, close for NVDA/QQQ/SPY; two packets to QUBE. NVDA 12/11 RR 8.3 → 10.8.
+- ⛔ investing.com contacted twice (12:38, 12:41) after its 12/08 fleet stop: stop file written. cftc.gov: guard added to cftc_cot.py, stop file written (KB-VIO-432, MAINTENANCE 12/09).
+- Cheap-tail 12/04, 12/07, 12/08 regraded `--as-of` (DORMANT 2/4). Charter line 118 fixed on Will's "yes" 15:53 ET. TRADE.md reference line refreshed. MOVE 12/09 88.88 yfinance only.
+- 10-Q accepted 16:41:29 ET (8-K 5.02 at 16:39:34). After hours 123.00-135.67, 134.00 at 16:43.
 
 ## NEXT SESSION
 
-1. **On Cboe History 12/07 (posts evening):** VIX9D/VIX close vs 1.05 (intraday 1.106); regime (TICK 22.84, RISING_VOL); COR1M; OVX/VIX; run backfill so 12/07 row is SETTLE. Front-curve convergence 3 → 4 candidate if 9D/VIX closes over 1.05.
-2. **Wed 12/09:** FOMC 14:00 ET; Nvidia 10-Q by 17:30 ET (EDGAR acceptance time). If filed after 16:00, the 12/10 close carries the 10-Q reaction and CPI together. Re-read NVDA 12/11 and 12/18 straddles after the filing.
-3. **Thu 12/10:** CPI 08:30; Huang classified hearing; grade VIO-PRED-12 on History (D:L1463). **Fri 12/11:** grade VIO-PRED-13 on History (D:L1464).
-4. Will's three studies from 12/03, carried. 12/16 SOQ + VIO-PRED-11 + L441; coiled-spring window 12/16 to 12/22; tool defect item 4.
+1. **Before the 12/10 open:** backfill Cboe History 12/09 (TICK 21.08); read each file's last row.
+2. **12/10 open (read at 10:20 for 10:00-10:05 trades; quotes lag about 15 min):** NVDA 12/11 and 12/18 straddles and `skew.py` (same script) vs ±7.20% and RR 10.8. CPI 08:30 shares the session. QQQ and SPY same.
+3. **12/10 close on History: grade VIO-PRED-12** (under 20.00; made at 40%; my unscored view about 30%) by GRADE.md §6 (D:L1463). Re-read History at grade time (KB-VIO-429).
+4. **12/11:** grade VIO-PRED-13 (D:L1464). Funding lapse 00:00 12/12.
+5. Second MOVE source and CFTC replacement: name candidates to PROME; check the stop list first.
+6. 12/16 SOQ + VIO-PRED-11 + L441; coiled-spring window 12/16-12/22; Will's three studies; tool defect queue item 6.
 
 ## CARRY-FORWARD
 
-- Vendor option `lastTradeDate` is UTC; yfinance index 1m bars run about 15 minutes late (a 10:02 pull showed 09:47 quotes). Read at 10:20 for a post-10:00 surface.
-- MOVE: investing.com primary; a challenge or refusal writes `workbook/MOVE_SOURCE_STOP.txt` and ends the source for good (tell PROME). Never delete that file to retry.
-- CFE quotes endpoint repeats Z6's settlement on the weekly VX rows: read monthly contracts only. Z6's overnight low 19.60 is untrusted.
-- `workbook/KB.tsv` mixed line endings: append in binary mode with CRLF. Epistemic allows EMPIRICAL, ESTIMATE, ASSUMPTION only.
+- ⛔ Read `PROME/registry/SITE_STOPS.md` before any script's first fetch of the day; a desk's own stop guard does not know other desks' stops.
+- Vendor quotes lag about 15 minutes: a 14:13 pull showed 13:58 quotes. Background `sleep` ended early twice today (14:13 instead of 14:20; 16:11 instead of 16:22): stamp every pull with `date`, never with the planned time.
+- Option IVs: solve from mids on the parity forward (`skew.py`); the vendor IV field mixes stale option quotes with live spot.
+- MOVE: yfinance only (UNCORROBORATED). CFE quotes endpoint: read monthly contracts only.
+- `workbook/KB.tsv` mixed line endings: append in binary with CRLF; DerivedFrom separator is a comma.
 
 ## OPEN HYPOTHESES (unscored unless registered)
 
-Registered: VIO-PRED-12 40%, VIO-PRED-13 25%, VIO-PRED-11 frozen 50% (my view about 5%). Unscored current view: -12 about 30%, -13 about 30%. Front stays bid into 12/09 then sold, VIX 20-22 by 12/10 about 60%; 10-Q with revenue effects or a missed deadline, VIX 24-26 about 30%.
+Registered: VIO-PRED-12 40%, VIO-PRED-13 25%, VIO-PRED-11 frozen 50% (my view about 5%). Unscored: -12 about 30%, -13 about 20%. 12/10 branches: 10-Q read flat and CPI at the centre, VIX 19.5-21 (about 55%); weak 10-Q read or core CPI 0.4, VIX 23-25 (about 25%); between (about 20%).
