@@ -1,0 +1,109 @@
+# January 2027 FOMC read after November CPI, 2026-12-10 (ORACLE). Raw outputs: kalshi signed API, Polymarket Gamma+CLOB, yfinance (Yahoo last trades, not settlements).
+KALSHI start 15:15:52Z / 10:15:52 ET
+{"ticker": "KXFEDDECISION-27JAN-H25", "status": "active", "result": "", "expiration_value": "", "last_price_dollars": "0.7200", "yes_bid_dollars": "0.7200", "yes_ask_dollars": "0.7400", "previous_price_dollars": "0.5700", "open_interest_fp": "368510.02", "volume_fp": "726091.44", "volume_24h_fp": "193426.44", "close_time": "2027-01-27T18:59:00Z", "settlement_ts": null}
+{"ticker": "KXFEDDECISION-27JAN-H0", "status": "active", "result": "", "expiration_value": "", "last_price_dollars": "0.2500", "yes_bid_dollars": "0.2400", "yes_ask_dollars": "0.2500", "previous_price_dollars": "0.4200", "open_interest_fp": "239840.23", "volume_fp": "399906.26", "volume_24h_fp": "92411.82", "close_time": "2027-01-27T18:59:00Z", "settlement_ts": null}
+{"ticker": "KXFEDDECISION-27JAN-H26", "status": "active", "result": "", "expiration_value": "", "last_price_dollars": "0.0300", "yes_bid_dollars": "0.0200", "yes_ask_dollars": "0.0300", "previous_price_dollars": "0.0300", "open_interest_fp": "132548.67", "volume_fp": "160302.13", "volume_24h_fp": "48003.08", "close_time": "2027-01-27T18:59:00Z", "settlement_ts": null}
+{"ticker": "KXFEDDECISION-27JAN-C25", "status": "active", "result": "", "expiration_value": "", "last_price_dollars": "0.0100", "yes_bid_dollars": "0.0000", "yes_ask_dollars": "0.0100", "previous_price_dollars": "0.0300", "open_interest_fp": "163817.13", "volume_fp": "201049.07", "volume_24h_fp": "29325.69", "close_time": "2027-01-27T18:59:00Z", "settlement_ts": null}
+{"ticker": "KXFEDDECISION-27JAN-C26", "status": "active", "result": "", "expiration_value": "", "last_price_dollars": "0.0100", "yes_bid_dollars": "0.0000", "yes_ask_dollars": "0.0100", "previous_price_dollars": "0.0100", "open_interest_fp": "91637.36", "volume_fp": "107287.28", "volume_24h_fp": "14419.19", "close_time": "2027-01-27T18:59:00Z", "settlement_ts": null}
+KXFEDDECISION-27JAN-H25 bestYESbid ['0.7200', '50052.54'] bestNObid ['0.2600', '33111.02'] YESask=1- 0.2600 depth_y_top3 [['0.7000', '21.91'], ['0.7100', '2177.08'], ['0.7200', '50052.54']] depth_n_top3 [['0.2400', '55377.26'], ['0.2500', '5936.43'], ['0.2600', '33111.02']]
+KXFEDDECISION-27JAN-H0 bestYESbid ['0.2400', '2501.00'] bestNObid ['0.7500', '56403.40'] YESask=1- 0.7500 depth_y_top3 [['0.2200', '2124.95'], ['0.2300', '50507.00'], ['0.2400', '2501.00']] depth_n_top3 [['0.7300', '2028.89'], ['0.7400', '292.01'], ['0.7500', '56403.40']]
+PM start 15:15:54Z / 10:15:54 ET
+event vol 9582893 liq 938359
+50+ bps decrease | bid/ask 0.009 0.01 last 0.009 CLOB mid 0.0095 liq 199258 vol24 266919 Δ1d -0.001
+25 bps decrease | bid/ask 0.007 0.008 last 0.007 CLOB mid 0.0075 liq 250923 vol24 310734 Δ1d -0.012
+No change | bid/ask 0.25 0.26 last 0.27 CLOB mid 0.255 liq 267758 vol24 682411 Δ1d -0.16
+25 bps increase | bid/ask 0.72 0.73 last 0.72 CLOB mid 0.725 liq 165618 vol24 628604 Δ1d 0.18
+50+ bps increase | bid/ask 0.012 0.013 last 0.012 CLOB mid 0.0125 liq 138708 vol24 293812 Δ1d -0.001
+end 15:15:55Z / 10:15:55 ET
+
+## futures (Yahoo 1-minute last trades)
+ZQF27.CBT last 95.835 at 2026-12-10 10:05 EST | 08:29 ET bar (np.float64(95.84), '12-10 08:29')
+ZQG27.CBT last 95.665 at 2026-12-10 10:05 EST | 08:29 ET bar (np.float64(95.68), '12-10 08:29')
+ZQZ26.CBT last 95.935 at 2026-12-10 10:05 EST | 08:29 ET bar (np.float64(95.935), '12-10 08:29')
+base 4.1398 move 19.5bp = 78% of 25bp
+
+## Kalshi H25 1-minute candles 13:20Z-13:50Z (end_period close, bid close, ask close, vol)
+2026-12-10T13:20Z close None bidc 0.6600 askc 0.6700 vol 0.00 oi 347856.94
+2026-12-10T13:23Z close 0.6700 bidc 0.6600 askc 0.6700 vol 7.29 oi 347864.23
+2026-12-10T13:24Z close None bidc 0.6600 askc 0.6700 vol 0.00 oi 347864.23
+2026-12-10T13:25Z close 0.6600 bidc 0.6600 askc 0.6700 vol 281.12 oi 348145.35
+2026-12-10T13:29Z close 0.6700 bidc 0.6600 askc 0.6700 vol 4.35 oi 348149.70
+2026-12-10T13:31Z close 0.6600 bidc 0.6600 askc 0.6700 vol 15711.36 oi 363848.44
+2026-12-10T13:32Z close None bidc 0.6600 askc 0.6800 vol 0.00 oi 363848.44
+2026-12-10T13:33Z close 0.6800 bidc 0.6700 askc 0.6800 vol 35.14 oi 363843.44
+2026-12-10T13:34Z close None bidc 0.6700 askc 0.6800 vol 0.00 oi 363843.44
+2026-12-10T13:35Z close None bidc 0.6700 askc 0.6800 vol 0.00 oi 363843.44
+2026-12-10T13:36Z close None bidc 0.6700 askc 0.6800 vol 0.00 oi 363843.44
+2026-12-10T13:37Z close None bidc 0.6700 askc 0.6800 vol 0.00 oi 363843.44
+2026-12-10T13:38Z close 0.6900 bidc 0.6800 askc 0.6900 vol 1003.87 oi 364845.31
+2026-12-10T13:39Z close 0.6900 bidc 0.6800 askc 0.6900 vol 92.20 oi 364845.33
+2026-12-10T13:40Z close 0.6800 bidc 0.6800 askc 0.6900 vol 2.98 oi 364845.33
+2026-12-10T13:41Z close None bidc 0.6800 askc 0.6900 vol 0.00 oi 364845.33
+2026-12-10T13:42Z close None bidc 0.6800 askc 0.6900 vol 0.00 oi 364845.33
+2026-12-10T13:43Z close None bidc 0.6800 askc 0.6900 vol 0.00 oi 364845.33
+2026-12-10T13:45Z close 0.6900 bidc 0.6800 askc 0.6900 vol 1000.00 oi 364845.33
+2026-12-10T13:48Z close 0.6900 bidc 0.6900 askc 0.7000 vol 14189.73 oi 365262.34
+2026-12-10T13:49Z close 0.7000 bidc 0.6900 askc 0.7000 vol 2.79 oi 365265.13
+2026-12-10T13:50Z close None bidc 0.6900 askc 0.7000 vol 0.00 oi 365265.13
+## Kalshi H25 hourly 12/09 20Z to 12/10 15Z
+2026-12-09T20:00Z close 0.6600 bidc 0.6700 askc 0.6900 vol 109202.94 oi 338538.89
+2026-12-09T21:00Z close 0.6900 bidc 0.6800 askc 0.6900 vol 2922.54 oi 338776.89
+2026-12-09T22:00Z close 0.6800 bidc 0.6800 askc 0.6900 vol 4141.53 oi 340812.83
+2026-12-09T23:00Z close 0.6800 bidc 0.6800 askc 0.6900 vol 4858.61 oi 342579.13
+2026-12-10T00:00Z close 0.6900 bidc 0.6800 askc 0.6900 vol 138.72 oi 342706.77
+2026-12-10T01:00Z close 0.6900 bidc 0.6800 askc 0.6900 vol 128.99 oi 342828.76
+2026-12-10T02:00Z close 0.6800 bidc 0.6800 askc 0.6900 vol 2528.65 oi 345320.72
+2026-12-10T03:00Z close 0.6900 bidc 0.6800 askc 0.6900 vol 209.75 oi 345513.93
+2026-12-10T04:00Z close 0.6800 bidc 0.6700 askc 0.6800 vol 3086.40 oi 347170.82
+2026-12-10T05:00Z close 0.6800 bidc 0.6700 askc 0.6800 vol 381.32 oi 347483.13
+2026-12-10T06:00Z close 0.6800 bidc 0.6700 askc 0.6800 vol 4.31 oi 347487.44
+2026-12-10T07:00Z close 0.6600 bidc 0.6600 askc 0.6700 vol 356.41 oi 347605.59
+2026-12-10T08:00Z close 0.6700 bidc 0.6600 askc 0.6700 vol 29.17 oi 347634.76
+2026-12-10T09:00Z close None bidc 0.6600 askc 0.6700 vol 0.00 oi 347634.76
+2026-12-10T11:00Z close 0.6700 bidc 0.6600 askc 0.6700 vol 44.58 oi 347679.34
+2026-12-10T12:00Z close 0.6700 bidc 0.6600 askc 0.6700 vol 26.23 oi 347705.57
+2026-12-10T13:00Z close 0.6600 bidc 0.6600 askc 0.6700 vol 115.37 oi 347820.94
+2026-12-10T14:00Z close 0.7100 bidc 0.7100 askc 0.7200 vol 32501.10 oi 365389.40
+2026-12-10T15:00Z close 0.7400 bidc 0.7300 askc 0.7400 vol 14224.47 oi 367714.72
+## PM +25 CLOB 30-min 12/09 19Z to 12/10 15:20Z
+12-09T19:00Z 0.585
+12-09T19:30Z 0.695
+12-09T20:30Z 0.675
+12-09T21:00Z 0.655
+12-09T21:30Z 0.665
+12-09T22:00Z 0.665
+12-09T22:30Z 0.665
+12-09T23:00Z 0.665
+12-09T23:30Z 0.675
+12-10T00:00Z 0.675
+12-10T00:30Z 0.665
+12-10T01:00Z 0.665
+12-10T01:30Z 0.665
+12-10T02:00Z 0.665
+12-10T02:30Z 0.675
+12-10T03:00Z 0.665
+12-10T03:30Z 0.665
+12-10T04:00Z 0.665
+12-10T04:30Z 0.665
+12-10T05:00Z 0.665
+12-10T05:30Z 0.665
+12-10T06:00Z 0.665
+12-10T06:30Z 0.665
+12-10T07:00Z 0.665
+12-10T07:30Z 0.665
+12-10T08:00Z 0.665
+12-10T08:30Z 0.665
+12-10T09:00Z 0.665
+12-10T09:30Z 0.665
+12-10T10:00Z 0.665
+12-10T10:30Z 0.665
+12-10T11:00Z 0.665
+12-10T11:30Z 0.675
+12-10T12:00Z 0.675
+12-10T12:30Z 0.665
+12-10T13:00Z 0.665
+12-10T13:30Z 0.665
+12-10T14:00Z 0.695
+12-10T14:30Z 0.705
+12-10T15:00Z 0.71
+12-10T15:15Z 0.725
