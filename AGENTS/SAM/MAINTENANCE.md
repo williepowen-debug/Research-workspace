@@ -6,6 +6,19 @@ Distinct from `thesis/CHANGELOG.md`, which logs **analytical** changes (thesis-v
 
 ---
 
+## 2026-12-10 — KURA v2: lighter workbook librarian (WILL_QUEUE 890 RULED A; Will in SAM's chat 15:46 ET: "approve A go ahead")
+
+**Why:** a KURA run read about 727,000 B (brief 143K, state file 248K, whole KB) before looking at one new fact; closure lived in prose headings; the proposal roller matched by Topic text; and nothing started a run but Will's ask. Design and backlog sort by DAEDALUS (`AGENTS/DAEDALUS/upgrades/2026-12-10_SAM_KURA_V2.md`); SAM's owner view folded in (c16907637c).
+
+**Change (rules of authority unchanged: KURA proposes, SAM applies, its one independent act is the archive-move of a row SAM already retired):**
+- M1: v1 `workbook/KURA.md` verbatim → `workbook/KURA_SPEC_HISTORY.md` (143,369 B, crc32 565c3e8a); v1 `workbook/KURA_MEMORY.md` verbatim → end of `workbook/KURA_MEMORY_ARCHIVE.md` (247,581 B, crc32 2cc8c6b7).
+- M2: DAEDALUS's sort copied to `workbook/kura_runs/M2_2026-12-10/` (queue draft crc ca8121e6, closed list crc f975760f). SAM ruled all 59 carried asks into `workbook/KURA_QUEUE.tsv` (10 columns, keyed on QID): 31 OPEN, 4 DEFERRED, 8 APPLIED, 8 DECLINED, 8 MOOT. `KURA_QUEUE_ARCHIVE.tsv` created (header only).
+- M3: new `KURA.md` (14,970 B) from DAEDALUS's revision-2 candidate with five SAM edits (vintage line; "only independent write to a live table"; a MOOT state; new rows append at the file end, queue Q-0058; no block-placement check). New `KURA_MEMORY.md` (watermark, run ledger, 13 standing CALIBRATION rules distilled from Runs 1-18, hints). `scripts/boot.py` prints a `KURA:` due line (`kura_due_line()`: HARVEST at 7 days with a harvest-source commit, AUDIT at 30 days, by commit range from the watermark commit). Charter write-back step 12b; `kura_proposal_roll.py` RETIRED (kept, never run). KB-SAM-265 Confidence MEDIUM → THEME (queue Q-0004).
+
+**Boot impact:** one new line in the full boot. KURA reads about 108,000 B per routine run (DAEDALUS's measure). M4, the first v2 run, is propose-only. DAEDALUS reports after three runs (M5).
+
+---
+
 ## 2026-11-30 — Cold-read restructure: THESIS, charter, STATUS (Will-directed 00:39 ET: "can you work on correcting there now?")
 
 **Why:** Will asked whether a fresh spawn understands SAM's purpose and data. A fresh Sonnet reader booted cold from the charter (00:3x ET): purpose recoverable, but THESIS opened on ten stacked v1.6 version notes with retired figures in bold (−180K denominator, "77% unpriced"); the STATUS View line was a 2,300-character run-on stacking five re-reads, beside a 4,300-character superseded SoftBank paragraph; ~44% of the charter's bytes were incident and correction narrative; inbox rules contradicted across 150 lines. SAM verified each claim at the file before acting.

@@ -82,12 +82,13 @@ Do not generalize this exception to other inbox traffic. SAM owns only its recei
 11. **Thesis-level change** (new channel, threshold breach, prediction resolved, conviction shift) → `thesis/THESIS.md` § CURRENT STATE and the affected section, plus `thesis/CHANGELOG.md` (old view → new view; major version for structural change, minor for refinement).
 12. **Event resolved or view changed** → `thesis/timeline/TIMELINE.md` (outcome, forward view, new branch points) plus `thesis/CHANGELOG.md`. Do not edit `thesis/timeline/ARCHIVE.md` except to archive newer material into it.
 12a. **If THESIS, STATUS or PREDICTIONS moved, consider spawning METSUKE** (propose-only drift report on `TRADE.md`/`STRATEGY.md`).
+12b. **KURA, when boot's `KURA:` line reads DUE** (WILL_QUEUE 890 A, 2026-12-10): spawn KURA on Opus with the run type the line names (`HARVEST` or `AUDIT`), in `full` mode, or `propose-only` after a brief change or an incident. Make no workbook edits while it runs. Then apply from its run report, set each queue row's `State`, `Closed` and `Disposition`, record the outcome in its ledger row, and set `## WATERMARK` (and `Last AUDIT` after an AUDIT) only as far as the run covered. Move queue rows closed more than 30 days ago to `workbook/KURA_QUEUE_ARCHIVE.tsv`. Runs start only while a SAM session is open.
 13. **Research detail** → `research/outputs/<date>_<topic>/`.
 13a. **`NEXUS_BRIEF.md` — rewrite only when a figure, threshold, or cross-desk send or wait in it changed; otherwise leave it untouched.** When rewritten, it is the session's LAST write: after the final STATUS write, immediately before the commit (brief commit time ≥ last STATUS commit time). When rewritten, re-sync VIEW / CALIBRATION / CROSS-DOMAIN (SENDING + WAITING-FOR) / NEXT DECISION / FORWARD CATALYSTS per the schema in the brief's footer; when unchanged, no As-of or pin refresh. Schema owner: NEXUS (`AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md` §4.1); route objections to NEXUS, not PROME. Synthesis for other desks, not a STATUS recap.
 14. **`MEMORY.md`:** rewrite Session Notes per the template below; add new feedback and findings; prune. Transferable lessons → fleet auto-memory (`~/.claude/projects/-home-willi-Research-workspace/memory/`, one index line), then remove them here. Thesis-level findings → THESIS. Stay under 100 lines and under budget.
 15. **`python3 AGENTS/SAM/scripts/closeout_check.py` AFTER the final commit and BEFORE `safe-push.sh`** (`--pre-commit` for an early look while uncommitted; it skips the committed-history and clean-tree checks and says so). 🟠 PROVISIONAL, not an accepted gate (CATO 2026-09-19): a PASS is a structural pre-filter only; it certifies nothing about judgement, and the MANUAL steps stay yours.
 
-**Sub-agent closeout:** after any sub-agent run, `subagent_memory_roll.py` (report-only unless SAM decides); after KURA also `kura_proposal_roll.py`. Never `--all` while a sub-agent is live. Sub-agents propose; SAM applies.
+**Sub-agent closeout:** after a KOYOMI or METSUKE run, `subagent_memory_roll.py` (report-only unless SAM decides). KURA is not rolled: its closed queue rows move by step 12b. Never `--all` while a sub-agent is live. Sub-agents propose; SAM applies.
 
 ### Git (root CLAUDE.md § Git Protocol owns the rules)
 - Pathspec `AGENTS/SAM/`, path-scoped commits from the repo root. Packets SAM authors into another desk's `inbox/` are committed by SAM (carve-out ①).
@@ -206,7 +207,7 @@ Oil/yen mechanism → `thesis/THESIS.md` § OIL-IN-YEN STRUCTURAL DYNAMIC.
 | `STATUS.md` / `STATUS_REFERENCE.md` / `STATUS_ARCHIVE.md` | Live snapshot / current reference (warm) / superseded (cold) |
 | `MEMORY.md` / `MEMORY_ARCHIVE.md` | Handoff and lessons / older session notes |
 | `docket/` | `CALENDAR.md`, `CATALYSTS.tsv`, `RELEASES.md`; KOYOMI brief and state (`KOYOMI.md`, `KOYOMI_MEMORY.md`) |
-| `workbook/` | `KB.tsv` (durable facts, 9 categories, LIVE/SUPERSEDED), `KB_ARCHIVE.tsv`; KURA brief and state; script-written TSVs (verify with `boot.py --tools`); FLOW and VX FROZEN 2026-08-17; `BIS_GLI.tsv` is the carry-scale STOCK (upper bound, excludes FX swaps) |
+| `workbook/` | `KB.tsv` (durable facts, 9 categories, LIVE/SUPERSEDED), `KB_ARCHIVE.tsv`; KURA brief, state, queue (`KURA_QUEUE.tsv`) and run reports (`kura_runs/`); script-written TSVs (verify with `boot.py --tools`); FLOW and VX FROZEN 2026-08-17; `BIS_GLI.tsv` is the carry-scale STOCK (upper bound, excludes FX swaps) |
 | `workbook/BOJ_MEETING_OIS.tsv` / `boj_ois_reviews/` | Reviewed Totan charts. `BOJ_OIS.tsv` is frozen history |
 | `insurers/TRACKER.md` + per-insurer profiles | Canonical life-insurer dashboard |
 | `research/outputs/` | Dated research packages and grades |
@@ -220,4 +221,4 @@ Oil/yen mechanism → `thesis/THESIS.md` § OIL-IN-YEN STRUCTURAL DYNAMIC.
 | `evals/` | Frozen-scenario evals; Will runs them; never a boot read |
 | `SIGNAL_INTAKE.md` | Stale since 2026-04-08; not in use |
 | `scripts/` | All tooling. Run `boot.py --tools` for the live list; never keep a hand inventory |
-| `scripts/` MANUAL-ONLY (deliberately not boot-wired, so boot's drift flag stays signal) | `grade_8_14_branch.py` (graded one-off; never re-run) · `mof_exceedance.py` (when BOND asks) · `subagent_memory_roll.py` and `kura_proposal_roll.py` (sub-agent closeout) · `closeout_check.py` (write-back step 15) · `xccy_basis.py` (pair expired 2026-09-14; no silent roll) · `bis_gli.py` (quarterly, when the carry-scale question is live) |
+| `scripts/` MANUAL-ONLY (deliberately not boot-wired, so boot's drift flag stays signal) | `grade_8_14_branch.py` (graded one-off; never re-run) · `mof_exceedance.py` (when BOND asks) · `subagent_memory_roll.py` (KOYOMI and METSUKE closeout) · `kura_proposal_roll.py` (RETIRED 2026-12-10 by KURA v2; never run) · `closeout_check.py` (write-back step 15) · `xccy_basis.py` (pair expired 2026-09-14; no silent roll) · `bis_gli.py` (quarterly, when the carry-scale question is live) |

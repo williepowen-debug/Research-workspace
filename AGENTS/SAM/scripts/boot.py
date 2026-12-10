@@ -27,7 +27,7 @@ import subprocess
 import re
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 # Explicit context modes must not create __pycache__ during their local import.
@@ -40,6 +40,45 @@ WORKBOOK = SAM_DIR / "workbook"
 VENV_PYTHON = WORKSPACE / ".venv" / "bin" / "python3"
 
 FXY_OPTIONS_TSV = WORKBOOK / "FXY_OPTIONS.tsv"
+KURA_MEMORY = WORKBOOK / "KURA_MEMORY.md"
+# KURA's harvest sources (workbook/KURA.md, WHAT EARNS A NEW ROW) plus KB.tsv for hand-filed rows.
+KURA_SOURCES = ['STATUS.md', 'thesis/timeline/TIMELINE.md', 'thesis/CHANGELOG.md', 'research/outputs',
+                'thesis/PREDICTIONS.tsv', 'insurers/TRACKER.md', 'workbook/KB.tsv']
+
+
+def kura_due_line(memory=KURA_MEMORY, today=None):
+    """KURA start rule (WILL_QUEUE 890 A, 2026-12-10). Read-only.
+
+    HARVEST is due at 7+ days since the watermark with 1+ commit to a harvest
+    source; AUDIT is due at 30+ days since the last AUDIT. The commit count is
+    by commit range from the watermark commit, never by a bare --since date.
+    """
+    try:
+        text = Path(memory).read_text(encoding='utf-8')
+    except OSError as exc:
+        return f'KURA: UNKNOWN, cannot read {Path(memory).name}: {exc}'
+    w = re.search(r'^Watermark: (\d{4}-\d{2}-\d{2}) ([0-9a-f]{7,40})\b', text, re.M)
+    a = re.search(r'^Last AUDIT: (\d{4}-\d{2}-\d{2})\b', text, re.M)
+    if not w or not a:
+        return 'KURA: UNKNOWN, the Watermark or Last AUDIT line is missing from KURA_MEMORY.md'
+    today = today or datetime.now().date()
+    wdays = (today - date.fromisoformat(w[1])).days
+    adays = (today - date.fromisoformat(a[1])).days
+    try:
+        out = subprocess.run(['git', 'rev-list', '--count', f'{w[2]}..HEAD', '--', *KURA_SOURCES],
+                             cwd=SAM_DIR, capture_output=True, text=True, check=True, timeout=20)
+        commits = int(out.stdout.strip())
+    except (subprocess.SubprocessError, OSError, ValueError) as exc:
+        return f'KURA: UNKNOWN, git could not count commits since {w[2]}: {exc}'
+    if adays >= 30:
+        state = 'AUDIT DUE'
+    elif wdays >= 7 and commits >= 1:
+        state = 'HARVEST DUE'
+    else:
+        state = 'not due'
+    return (f'KURA: {state} | {wdays} days since watermark {w[1]} ({w[2]}); {commits} commits to harvest '
+            f'sources since | {adays} days since last AUDIT {a[1]} | rule: HARVEST at 7 days with a commit, '
+            f'AUDIT at 30 days; spawn a due run at closeout (WQ-890 A)')
 
 
 def _has_today_row(tsv_path):
@@ -354,6 +393,9 @@ def main(argv=None):
             report=f'ERROR: prediction reader could not evaluate: {exc}';issues=[report]
         print('\n'+report)
         log.write(json.dumps(dict(prediction_report=report,issues=issues),ensure_ascii=False)+'\n')
+        kura=kura_due_line()
+        print('\n'+kura)
+        log.write(json.dumps(dict(kura=kura),ensure_ascii=False)+'\n')
         orphans,missing=print_tool_inventory(full=False)
         failed=sum(not r['success'] for r in results)
         print(f'\nBOOT SUMMARY: {len(results)-failed}/{len(results)} executed scripts completed; {failed} failed.')
