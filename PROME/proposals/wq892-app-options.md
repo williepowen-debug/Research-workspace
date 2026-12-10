@@ -6,7 +6,7 @@ Question, options, context and conditions are decision terms. Queue Notes are op
 {
   "schema_version": "decisions-options/3",
   "wq_id": "892",
-  "queue_terms_sha256": "58db08bae4105abe6446025aedf65cb979980811f05a680d5d5e3ff952a475cd",
+  "queue_terms_sha256": "c84824443a27f4436f34e100ddb842f98497f838af2d92f36b5ab19b42de61ce",
   "choices": [
     {
       "id": "A",
@@ -27,11 +27,12 @@ Question, options, context and conditions are decision terms. Queue Notes are op
       "consequence": "As you state."
     }
   ],
-  "recommended_choice_id": "B",
+  "recommended_choice_id": "A",
   "context": "At 15:46 ET on 12/10 you told AEOLUS to tidy three exit tests. One is done (row 891). The other two could not be written as recommended: dropping the insurance non-renewal leg would leave only a catastrophe-loss test that is already met (71.9% against a 110% line), and a river-only Rhine test is the 'European low water ended' condition already recorded on 11/27. Each would fire the day it was written, which AEOLUS's charter forbids. The error was in AEOLUS's own recommendation and was caught before writing.",
   "conditions": [
     "Until you choose, both tests stay as they were, so neither channel's kill can fire on these legs.",
-    "AEOLUS has given no new recommendation since it caught the error.",
+    "AEOLUS, the owner, recommends A: no new rule, no score change; a river-only Rhine test would duplicate the 'European low water ended' rule you already have; an insurance test on catastrophe losses alone would read one quiet storm year as the thesis dying.",
+    "What A costs: the insurance channel keeps an exit test that cannot fire, labelled so.",
     "The Rhine test has an older open note: no free freight-rate source exists for its second leg.",
     "If you answer in AEOLUS's window, your word there governs.",
     "No money, trade, position, score or gate moves under any choice."
