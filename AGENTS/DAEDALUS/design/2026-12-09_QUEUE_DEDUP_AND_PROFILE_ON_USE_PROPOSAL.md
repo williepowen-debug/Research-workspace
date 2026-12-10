@@ -32,7 +32,7 @@ Observed: step 3b ran on 12/02 (`upgrades/PRODUCTION_REVIEW_2026-12-02.md:46`) a
 | A1 | Retire the three rows `Queue: check-registry`, `Queue: unwired-checks`, `Queue: invocation-mapping`. Step 3b keeps the three questions and asks them at every SECOND Production Review (28 d), stated in the playbook; the review record says "3b register questions: run" or "not this review". | 3 x 17.4 + 26 = 78 to 13 |
 | A2 | Retire `Queue: roster-health`. The generator's own guard is the check, and it already runs at every map change. | 17.4 to 0 |
 | A3 | `Prose-Remedy Census`: status `paused`, run on Will's or PROME's ask only. Run #3's 17 open PROSE-REMEDY items stay where they are recorded (`runs/2026-11-25_PROSE_REMEDY_CENSUS_03.md`), and the registry row's findings cell names that file as the live list. 13 of the 17 are the 250-line cap wording, already on PROME's ideas list (2026-10-30). | 17.4 to 0 scheduled |
-| Total | active recurring rows 15 to 10 | about 113 fewer of about 275 |
+| Total | active recurring rows 15 to 10 | about 100 fewer of about 275 (65 + 17.4 + 17.4; first written as 113, an addition error corrected the same evening) |
 
 ### Deliberately NOT in this proposal
 
