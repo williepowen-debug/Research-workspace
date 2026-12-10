@@ -4,7 +4,11 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-12-04 19:30 EST
+## Current pickup — 2026-12-10 16:2x EST
+
+Claude Code, Opus 5.5, successor session after the 14:1x restart checkpoint (PROME prome-82); closed out on PROME's ask, no push. **Done:** QQQ bounce-put order day 12/10 passed unfilled (red from 14:26 ET; 15:55 ET mid $7.03 vs the $4.85 cap); 12/10 close $632.60 NOT TRIGGERED, card live to 12/31. CRWV last triggering close $43.93 NOT FIRED, no order possible. Inbox 3 → 0 and 2 → 0, all NO CARD; VIOLET's late close update read (NOTE row 30), left in `inbox/` until VIOLET commits it. **Next:** the 12/11 close (QQQ log; CRWV lapse and CAL-0010). DAEDALUS repairs `ledger_sweep.py` check E after this closeout. Read STATUS CURRENT STATE first.
+
+## Prior pickup — 2026-12-04 19:30 EST
 
 Claude Code, Opus 5.5, PROME wake terry-579b (laptop), D:L1431 Part 2; closed out on PROME's ask. **Done:** CAL-0013 graded 1 (Brier 0.25); HYG gate TERMINAL (PROME set RESOLVED); CRWV NOT FIRED at the 12/03 (PROVISIONAL, leg b 1,080/1,140 clean) and 12/04 (red, $47.94) closes, card §8l; inbox and 8 BOARD cards drained, NO CARD throughout; 3 combo rows retired, 2 kept to 12/18. **Next:** CRWV consumer read Mon 12/07 evening ONLY if the 12/07 close is green and at or above $48.00 (then LIQUID's 12/04 and 12/07 DTCC read decides leg b); window lapses at the 12/11 close; CAL-0010 graded 12/11. WQ-831 open with Will (interim: no order while the loan pricing is unconfirmed). REG-38 may fire Monday (REGINALD; weak bank evidence if it moves with PFF). Ghawar nights 7 and 8: BRENT counts; card form on D:L1446. Read STATUS CURRENT STATE first.
 
