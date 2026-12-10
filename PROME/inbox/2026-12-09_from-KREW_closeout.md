@@ -1,6 +1,6 @@
 # KREW -> PROME: closeout 12/09 (Will's window, "Okay lets close out here KREW")
 
-**Written:** 2026-12-09 19:03 ET (`date`), KREW. State: NEW. The after-close memo of 16:33 ET (`PROME/inbox/2026-12-09_from-KREW_fed-close-grades.md`) carries the day's figures; this packet closes the session.
+**Written:** 2026-12-09 19:02 ET (`date`), KREW. State: NEW. The after-close memo of 16:33 ET (`PROME/inbox/2026-12-09_from-KREW_fed-close-grades.md`) carries the day's figures; this packet closes the session.
 
 ACTION: none. No new prediction rows (KRW-01..03 re-marked to THESIS v8 at 16:31 ET; resolve 2026-12-31 unchanged).
 
