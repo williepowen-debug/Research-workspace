@@ -67,8 +67,8 @@
 | C1 | KILL | ACE <90% normal + no major US landfall by 11/30 | final ACE 19.53 = 15.9%; Isaias Cat 2 only | **FIRED 11/30** — channel-kill; thesis migrates to C2/C3 (KB-355) |
 | C2 | KILL | DJF ONI ≥1.5 AND SA corn >13,958 kt at 5/12/27 WASDE AND Aus final >−15% | in window | NOT FIRED (live to 5/12/27) |
 | C3 | KILL | MidAtl AND ENC 30-d HDD <0% vs 1991-2020, 4+ sessions, windows ending Dec 30–Feb 28 | −20.6% / −19.3% [to 11/30], out of window | NOT FIRED (opens 12/30) |
-| C4 | KILL | cat-loss <110% AND non-renewals stable 2+ qtrs | leg 2 has no instrument (KB-235) | CANNOT-FIRE |
-| C5 | KILL, European rivers | Kaub ≥ GlW (77–78 cm) 10 days AND Rhine spot freight <€40/t | river half met 11/27 (KB-343); no €/t source | NOT GRADEABLE as written |
+| C4 | KILL | cat-loss <110% AND non-renewals stable 2+ qtrs | leg 2 has no instrument (KB-235); kept as is, Will WQ-892 A 12/10 (KB-390) | CANNOT-FIRE |
+| C5 | KILL, European rivers | Kaub ≥ GlW (77–78 cm) 10 days AND Rhine spot freight <€40/t | river half met 11/27 (KB-343); no €/t source; kept as is, Will WQ-892 A 12/10 (KB-390) | NOT GRADEABLE as written |
 | C5 | KILL, Panama | transits ≥32/day sustained AND no draft restriction | Oct 33.19/day, draft 50.0 ft (KB-312); one month, "sustained" not shown | NOT FIRED (leg met on one read) |
 | C5 | KILL, pass-through | ⛔ RETIRED 12/10 (Will 15:46 ET; KB-384): CARL's instrument, never measurable here | — | RETIRED |
 | C5 | CONFIRM | Kaub ≤40 AND Duisburg ≤180, 3 complete days | 124.95 / 312.79 [12/01] | NOT FIRED · low water ENDED 11/27 |
