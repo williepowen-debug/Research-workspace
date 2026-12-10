@@ -15,7 +15,7 @@
 - Correction: a Microsoft–Nscale UK exit I named as a candidate cause is the 10/18 Telegraph item (WALTER 929034d583); removed (4c8c653c20).
 - Close read: VIX 26.3-26.39 (+27%), VIX3M/VIX 0.98, VX Z6 24.79 vs F7 23.41 (backwardation), VVIX 115.7, COR1M 26.19, S&P −2.93%. KB-VIO-434. Convergence 28 → 31/50 PROVISIONAL on TICK.
 - CPI and Huang rows fired (CATALYSTS, CALENDAR; `research/2026-12-10_vix-flash/catalysts-fired.tsv`).
-- VIO-PRED-12: Cboe History 12/10 not posted at 16:17 ET; see the memo for the 18:00 look.
+- VIO-PRED-12: Cboe `VIX_History.csv` had no 12/10 row at 16:17 or 18:00 ET (VIX9D 28.34 and VIX6M 25.84 had posted): PENDING.
 
 ## NEXT SESSION
 

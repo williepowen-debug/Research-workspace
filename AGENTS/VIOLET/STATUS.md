@@ -15,7 +15,7 @@
 - **Not joined:** MOVE 86.07 (−3%, yfinance only), 10-year yield down about 2bp, TLT up all day, HYG −0.5%. CPI did not start it (core +0.24% m/m, PROME's BLS read; yields fell).
 - S&P 500 **7,045.79 (−2.93%)**, NVDA **125.51 (−5.5%)**; NVDA 12/11 put skew 10.8 → 3.9 by 14:33 (the downside premium was spent). SPY 12/11 ATM vol 32 vs 12/18 25.6: another large day priced for Friday (funding deadline midnight).
 
-**VIO-PRED-12 (close under 20.00, 40%): PENDING on Cboe History** (12/10 row not posted at 16:17 ET; one more look 18:00 ET). The vendor close says FALSE; a vendor tick is not the grade.
+**VIO-PRED-12 (close under 20.00, 40%): PENDING on Cboe History.** Looked 16:17 and 18:00 ET: `VIX_History.csv` still ends at 12/09 (file last modified 21:11 ET 12/09); VIX9D and VIX6M already carry 12/10 (VIX9D close **28.34**, VIX6M 25.84). Grades at the 12/11 boot; NO-VERDICT if no row by 12/14. The vendor close says FALSE; a vendor tick is not the grade.
 
 **Forward view (unscored, to the 12/16 expiry close):** fade to 21-23 **about 45%** (my record: inversion with flat credit marks peaks, KB-VIO-034); hold 23-28 **about 40%** (raised from 35% at 14:35: Z6 settled 24.79, so the market does not price a fast fade); close 30 or higher **about 15%**. VIO-PRED-13 (any close ≥ 25.00, 12/07-12/11) is very likely TRUE on History tonight (grades 12/11, D:L1464).
 
@@ -90,7 +90,7 @@ Position truth is off-repo (Will and the broker), with the separately dated FORG
 
 ## RESEARCH QUEUE AND OPERATING LIMITS
 
-1. **12/10 18:00 ET:** one more look at Cboe History for the 12/10 row; grade VIO-PRED-12 if posted (D:L1463), else PENDING with the time. NO-VERDICT if no row by 12/14.
+1. **12/11 boot:** grade VIO-PRED-12 on Cboe History 12/10 (D:L1463; PENDING after looks at 16:17 and 18:00 ET 12/10). NO-VERDICT if no row by 12/14.
 2. **12/11:** backfill History 12/10 (TICK → SETTLE; correct the matrix); grade VIO-PRED-13 (D:L1464); the +30%-in-5-days and inversion lines on History (FRED HY 12/10 for the credit leg); NVDA 12/11 expiry vs its implied move. Funding lapses 00:00 12/12.
 3. **12/16:** December expiry (Z6 SOQ vs 24.79 settle 12/10), VIO-PRED-11 resolves (D:L1228), L441 M1:M2 recheck.
 4. **Sources owed (KB-VIO-432):** a second MOVE source; a CFTC VIX positioning replacement. Check `PROME/registry/SITE_STOPS.md` first.
