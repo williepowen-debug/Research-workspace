@@ -32,7 +32,7 @@
     "authorization.py": "904b774adc1390f350150ab2f2f16e6f37600e1dd35998de9da99601357d5645",
     "notifications.py": "907cbae198854df6c6cdc102e812821a5b222ac161a63c6690086d5223014b52",
     "notification_hook.py": "ef895e59ffdc764ddea2f9becd1a45b71c4fe10de7945e2fa082f56724efb4d1",
-    "PROME/tools/willq_view.py": "e98326f71ef854c7f48099de2e6c5b63cdadabc81838990938c055952d362023",
+    "PROME/tools/willq_view.py": "84c07d43d74a90df123b97dc508ee8c484bb19c431cf002ca85397ac71987f62",
     "AGENTS/CATO/prototypes/decisions/comparison/render.py": "45f55b5d828877090a4ea44f805826ca48be16392878b3f859f1ee46c4b6b229",
     "scripts/safe-push.sh": "6a1add8851c8ddfd288a71fa78c2fd648f4b74b7c0387512d6e19f8ec89dcb14",
     "scripts/install-git-hooks.sh": "2ce133fe85d42a414d974c8683a171c61e10edad37b6df03af1dcf2515841cd1",
@@ -41,7 +41,7 @@
     "AGENTS/CATO/decisions/.gitignore": "8fea49ee73987cc6cffd9a61c4503191d0192d628a127118f7c940ca0e5129ff",
     "AGENTS/CATO/prototypes/decisions/mvp/.gitignore": "846685ed73e5dc3656136665b69926430ef42810bc63c15eabdccb546ac6c838",
     "scripts/githooks/commit-msg": "287ffeb0e9154fc6a1988a61ae59f4563bb5c630d30bdc20029c36a8d694da25",
-    "scripts/githooks/pre-commit": "71bea43fa0cada41832cd21d83e68aca20b824d0940f80d20e00dd839b4ac0e1",
+    "scripts/githooks/pre-commit": "65bd65a30ef79b34ab49a6b044a32ae0c1b1946948a8128c9cb114b14f28b79c",
     "scripts/githooks/pre-push": "84fb1307ba206bc50c9d1b611d2e04ce7e1f7c5a17c954a6525d657f959b5e30",
     "scripts/account_guard.py": "f8186a8f0facf5fe0b9e63bde2416812dafa09344600b6f79dad914c032e8d39"
   },
@@ -66,6 +66,13 @@
       "quote": "okay go ahead",
       "scope": "Finish startup and install the approved Decisions card writer; owner custody confirmed separately in the same Codex chat.",
       "record": "memory/2026-11-11.md"
+    },
+    {
+      "by": "Will",
+      "date": "2026-12-10",
+      "quote": "is my decisions app updated?  If not can you do that now?",
+      "scope": "Re-pin two build hashes only (PROME/tools/willq_view.py, changed 2026-11-14, a66ac23090; scripts/githooks/pre-commit, changed 2026-11-20, 8a12808e4f). Replies had read unavailable since the first change. No application file changed. Matching chat confirmation retained; app_only_enabled stays false. Author-tested by PROME (the non-browser suites pass on the current files); no independent read of this re-pin.",
+      "record": "PROME/WILL_QUEUE.md and memory/2026-12-10.md (PROME session prome-82, 2026-12-10 12:27 ET)"
     }
   ],
   "prior_independent_reviews": [
