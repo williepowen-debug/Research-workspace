@@ -1,0 +1,58 @@
+{
+ "asof": "2026-12-10",
+ "qqq_close": 632.6,
+ "depth_vs_252_high": -0.1673,
+ "price": {
+  "family": "DOWN",
+  "trend": "DOWN",
+  "close": 632.6,
+  "sma200": 685.95,
+  "sma50": 690.73,
+  "sma50_10ago": 707.05,
+  "leadership": "DOWN",
+  "smh_qqq_vs_50d": -0.1115,
+  "smh_qqq_20d": -0.1099,
+  "flows": "DOWN",
+  "vol_down_over_up_20d": 1.251
+ },
+ "positioning_vol": {
+  "family": "DOWN",
+  "gamma": "NEGATIVE",
+  "gamma_src": "AGENTS/QUBE/collection/positioning/2026-12-10_close/qqq_run.txt",
+  "vix_asof": "2026-12-10",
+  "vix": 26.23,
+  "vix3m": 25.83,
+  "vix3m_over_vix": 0.985
+ },
+ "credit": {
+  "family": "NEUTRAL",
+  "hy_oas_bp": 365.0,
+  "hy_asof": "2026-12-09",
+  "hy_10obs_change_bp": -12.0,
+  "hy_10obs_ago": "2026-11-25",
+  "ten_year": 4.92,
+  "ten_asof": "2026-12-09"
+ },
+ "events": {
+  "family": "DOWN",
+  "src": "VULCAN STATUS 2026-12-09 17:13 ET (dd90d4d019, KB-561..564): Nvidia 10-Q graded adverse by the 12/04 notice's terms (four material weaknesses, no restatement), inside the past 5 sessions; VULCAN 2026-12-10 09:18 ET Nscale Monarch pause graded with no score moved (neutral, cited beside)"
+ },
+ "votes": {
+  "PRICE": "DOWN",
+  "POSITIONING_VOL": "DOWN",
+  "CREDIT": "NEUTRAL",
+  "EVENTS": "DOWN"
+ },
+ "stack": "3 of 4 DOWN, 0 of 4 UP",
+ "state": "FIRE_DOWN",
+ "prev_state_used": "NONE",
+ "prev_state_source": "2026-12-09",
+ "fire": true,
+ "baseline": {
+  "bucket": "15-20",
+  "n_days": 413,
+  "share_down": 0.337,
+  "share_up": 0.663,
+  "median_21d": 0.0277
+ }
+}

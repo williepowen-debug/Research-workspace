@@ -1,0 +1,11 @@
+QQQ settled close 632.60 on 2026-12-10; 21-session realized volatility 41.6% (annualized)
+ANCHOR QQQ since 2004: windows 5751 (volatility-matched 424), horizon 21 sessions
+  touch 608.45 (-3.82%): unconditional 32.4% | volatility-matched 55.9%
+  close at session 21 >= 632.60 (+0.00%): unconditional 64.0% | volatility-matched 59.4% (windows 5751, matched 424)
+CHECK ^NDX since 1987 ex 1999-2003 (distances from QQQ's close; NDX's own 21-session vol 41.1%): windows 8785 (volatility-matched 637), horizon 21 sessions
+  touch 608.45 (-3.82%): unconditional 33.0% | volatility-matched 46.6%
+  close at session 21 >= 632.60 (+0.00%): unconditional 63.6% | volatility-matched 64.5% (windows 8785, matched 637)
+
+ANCHOR v1 = mean(unconditional, volatility-matched, model at ^VXN 34.14 on 2026-12-10); model = driftless lognormal, Broadie-Glasserman-Kou daily-close correction
+  touch 608.45: unconditional 32.4% | matched 55.9% | model 61.7% -> anchor 50.0% (rounded 50%)
+  close at session 21 >= 632.60: unconditional 64.0% | matched 59.4% | model 48.0% -> anchor 57.2% (rounded 55%)

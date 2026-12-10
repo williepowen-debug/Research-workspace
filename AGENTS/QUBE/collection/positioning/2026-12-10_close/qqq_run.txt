@@ -1,0 +1,29 @@
+spot 632.60 (12/10 regular-session close, Yahoo daily bar)
+7b514b1d92
+277503f0f99aa30f70feedee4a144acd0f6047fbb87673c10a05dae14ced39c7  AGENTS/HENRY/scripts/gamma_flip.py
+===== QQQ GAMMA FLIP  (asof 2026-12-10, <= 14d, 1,811 contracts, src=yfinance) =====
+  ⛔ NOT THE CANONICAL CHAIN (cboe not selected): sign, flip and walls here are unreliable, publish nothing.
+  QQQ spot        632.60   (--spot override; feed price 632.60)
+  Net GEX @ spot  -4.8 $B/1%   -> NEGATIVE (dealers AMPLIFY)
+  Zero-gamma FLIP ~657
+                  spot is -24 pts BELOW (neg-gamma) the flip
+  Call wall       660  ⚠️ NEAR-TIE (5% over #2) — report the BAND 650-660, not this strike
+  Put wall       640  (clean #1, +31% over #2)  <- QQQ BELOW put wall (intensified downside feedback)
+  (FREE-TIER proxy: absolute $B assumes long-call/short-put dealer gamma; the FLIP + sign are the robust reads)
+
+===== QQQ GAMMA FLIP  (asof 2026-12-10, <= 35d, 2,420 contracts, src=yfinance) =====
+  ⛔ NOT THE CANONICAL CHAIN (cboe not selected): sign, flip and walls here are unreliable, publish nothing.
+  QQQ spot        632.60   (--spot override; feed price 632.60)
+  Net GEX @ spot  -5.2 $B/1%   -> NEGATIVE (dealers AMPLIFY)
+  Zero-gamma FLIP ~656
+                  spot is -24 pts BELOW (neg-gamma) the flip
+  Call wall       680  (clean #1, +15% over #2)
+  Put wall       640  (clean #1, +33% over #2)  <- QQQ BELOW put wall (intensified downside feedback)
+  (FREE-TIER proxy: absolute $B assumes long-call/short-put dealer gamma; the FLIP + sign are the robust reads)
+
+===== CROSS-HORIZON CHECK (audit E2) =====
+  Flip band       656-657  (14d ~657 · 35d ~656)
+  Regime          14d NEGATIVE · 35d NEGATIVE
+  Call  wall      ⛔ WITHHOLD: 14d 660 vs 35d 680 — horizons disagree
+  Put   wall      ✓ PUBLISH: 640 at both horizons (clean at both)
+  PUBLISHED.tsv NOT written (pass --publish to record this read)
