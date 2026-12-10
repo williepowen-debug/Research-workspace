@@ -1,0 +1,25 @@
+# Blind read: WQ-876 B draft (PROME/proposals/2026-12-09_wq876-RULED.md)
+
+Verdict: **NOT READY TO INSTALL. 3 ❌, 8 ⚠️.** Both OLD strings occur exactly once. The NEW text conflicts with two untouched sentences and is looser than "routine" in one place.
+
+| # | Q | Text (file:line) | Check | Finding | V | Minimal repair |
+|---|---|---|---|---|---|---|
+| 1 | 1,5 | RULED:19 "One read: a routine wording change that moves none of those" | ruled words; own counterexamples | The draft defines "routine" as "moves none of the five". A change that is not routine but moves none of the five (e.g. changing a surface's owner or a route in root CLAUDE.md, or the 32,550 B read cap) drops from two reads to one. The reader can confirm "moves none", so the fallback never fires. VERIFIED | ❌ | "a routine wording change that changes no rule's meaning and moves none of those"; fallback "cannot confirm both" |
+| 2 | 2,3 | CLAUDE.md:67 "cold-read THERE (the plan read) … the result read may force AT MOST ONE further edit" | compare | The untouched canon-drafts bullet still requires a plan read for any canon-file amendment. NEW gives a routine canon wording change one read "wherever it sits". Two live instructions; the stricter one cancels the ruled saving. VERIFIED | ❌ | Edit 1 add: "For a canon file on the one-read path, the canon-drafts bullet's record read is not required." |
+| 3 | 3 | CLAUDE.md:65 "WQ-178 governs its classes: one plan read, one result read, and a third ONLY when … for rotations and archival splits as for canon" | compare | Untouched, it still gives rotations and archival splits plan and result reads. NEW makes them one-read. Contradiction. VERIFIED | ❌ | "…its classes: the reads named above, and one more ONLY when…" |
+| 4 | 1,3 | RULED:19 "(… a pointer or stamp repair)" vs CLAUDE.md:65 "a byte count, a stamp or a pointer form never earns a read" | compare | NEW gives these one read; the untouched sentence says never (probably meant "no extra read"). Tighter than today. INFERRED | ⚠️ | drop ", a pointer or stamp repair" |
+| 5 | 1 | RULED:19 "never by the file it is in" | read | No scope floor. Read literally, every wording change anywhere (SCRATCH, DOCKET notes) needs a blind read, and a gate-tool fix needs a plan read beyond WQ-229's one reader. Matches Will's literal words, far tighter than today. Raise with Will. INFERRED | ⚠️ | — |
+| 6 | 1,2 | RULED:19 "any registry-wide transformation or broad batch of ledger rows" | read | Two reads kept by TYPE, not consequence. That is added to the ruled words, but it is today's rule, so no new permission. "Broad batches" narrowed to ledger rows: a broad prose batch across manuals drops to one read. VERIFIED | ⚠️ | disclose |
+| 7 | 2 | class mapping | text | Canon: by consequence (conflicts with #2). Registry-wide: two. Split, rotation, move: one. Broad batch: two for ledger rows only. VERIFIED | ⚠️ | — |
+| 8 | 1,5 | "a verbatim move of text between files" | counterexample: move the non-ff recovery recipe out of root CLAUDE.md to a non-boot-read file | Trim batch excludes a sentence that is the only home of a rule; the one-read path has no such guard. Its examples call a verbatim move routine, which pre-empts the fallback. #1 partly covers this. INFERRED | ⚠️ | — |
+| 9 | 3 | CLAUDE.md:65 "takes the ordinary path" | text | "Ordinary path" is now undefined. "Meaning-neutral" is not the same test as "moves none". VERIFIED | ⚠️ | — |
+| 10 | 1 | RULED:19 "two-read path before it is installed or kept" | read | On the one-read path the edit is already installed. The draft does not say how the plan read happens (revert?). Three reads would then be used: the ceiling. INFERRED | ⚠️ | — |
+| 11 | 3 | both OLD strings | `grep -cF` = 1 each (lines 65, 66) | Edit 2's "two-read class … above" resolves to Edit 1's "Two reads:". "(the bullet below)" is removed cleanly. VERIFIED | ✅ | — |
+| 12 | 3 | RULED:33 Edit 3 | read | No OLD span is quoted (presumably "2026-11-16 (…RULED.md`)" before " History:"). Nested backticks break the code span. VERIFIED | ⚠️ | quote OLD span |
+| 13 | 4 | CLOSEOUT_PROCEDURES.md:12; coldread SKILL.md (both) steps 2/4/5; tests/README.md:43; tools, tests *.py; BOOT*, AUTONOMY | grep for Pre-edit, cold read, WQ-178, read budget, plan read, Review budget | No test or tool pins the old sentence. Hits cite "§ Review budget" generically and stay true. The WQ-178 citations are historical acceptance records. VERIFIED | ✅ | — |
+| 14 | 6 | RULED:37–41 | edit spans vs lines 46, 65–67, 72 | Every invariant is byte-untouched. But the Reads sentence and the canon-drafts bullet change in effect (#2, #3). The card's "history-only trim" is not done; the record discloses this. VERIFIED | ⚠️ | — |
+
+Q5, and whether the fallback resolves each:
+1. Deleting a sentence that restates a root permission: partly resolved (only if the reader is unsure).
+2. Rewording "≥24,412 B ⇒ rotate" as "above ~24 KB": the operator changes, but "no gate" is confirmable. Not resolved.
+3. Moving a recovery step verbatim: the draft calls it routine. Not resolved (#8).
