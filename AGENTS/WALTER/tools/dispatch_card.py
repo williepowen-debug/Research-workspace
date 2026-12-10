@@ -187,6 +187,71 @@ def body_lines(body):
     return [ln for ln in body.strip().splitlines() if ln.strip() and not ln.lstrip().startswith("#")]
 
 
+def is_small_items(card):
+    """A card is small-items when it says so (card key small_items) or, by default, when its title starts
+    'Small items'. small_items: false sends a 'Small items' card whole."""
+    if "small_items" in card:
+        return bool(card["small_items"])
+    return str(card.get("title", "")).strip().lower().startswith("small items")
+
+
+def _cells(line):
+    return [c.strip() for c in line.strip().strip("|").split("|")]
+
+
+def small_items_slices(card, root, board_rel):
+    """WQ-849 E (Will 2026-12-05 12:39 ET; BOARD_CONSUMPTION_SPEC, handoff content): for a small-items card, the body of
+    each INFO recipient's copy holds the text before and after the owner table, a line 'rows N of M; whole card
+    at /BOARD/<file>', the table header and only that desk's rows. Returns (errors, {recipient: body}). A
+    recipient missing from the dict gets the whole card: every ACTION recipient, and a desk that owns no row.
+    Refuses (fail closed): no table with an Owner column; a row with the wrong cell count; an owner cell
+    naming a desk that is not on the card's action or info line; an owner cell naming no desk and not
+    marked none (combo:none rows stay on the BOARD card and go to no inbox)."""
+    if "\r" in card["body"]:
+        return ["small-items body holds a carriage return (CRLF); save it with LF line ends (DAEDALUS E1)"], {}
+    lines = card["body"].strip().split("\n")
+    hi = next((i for i, ln in enumerate(lines[:-1]) if ln.lstrip().startswith("|")
+               and any(c.lower() == "owner" for c in _cells(ln))
+               and re.fullmatch(r"\|?[\s:|-]+\|?", lines[i + 1].strip())), None)
+    if hi is None:
+        return ["small-items card has no table with an Owner column; fix the table or set small_items: false"], {}
+    head = _cells(lines[hi])
+    oc = [c.lower() for c in head].index("owner")
+    end = hi + 2
+    while end < len(lines) and lines[end].lstrip().startswith("|"):
+        end += 1
+    rows = lines[hi + 2:end]
+    if any(ln.lstrip().startswith("|") for ln in lines[end:]):
+        return ["small-items card has a table line after the owner table ends (a blank line inside the table,"
+                " or a second table); only one unbroken owner table can be sliced (DAEDALUS E2)"], {}
+    recips = set(card["action"]) | set(card["info"])
+    desks = {p.name for p in (root / "AGENTS").iterdir() if p.is_dir()} | {"PROME"}
+    errs, owners = [], []
+    for n, row in enumerate(rows, 1):
+        cells = _cells(row)
+        if len(cells) != len(head):
+            errs.append(f"small-items row {n} has {len(cells)} cells, the header has {len(head)}")
+            owners.append(set())
+            continue
+        named = {t for t in re.findall(r"\b[A-Z][A-Z0-9_-]+\b", cells[oc]) if t in desks}
+        for t in sorted(named - recips):
+            errs.append(f"small-items row {n} names owner {t}, who is not on the action or info line")
+        if not named and "none" not in cells[oc].lower():
+            errs.append(f"small-items row {n} owner cell names no desk; name one or write combo:none")
+        owners.append(named)
+    if errs:
+        return errs, {}
+    out, m = {}, len(rows)
+    for r in card["info"]:
+        mine = [i for i in range(m) if r in owners[i]]
+        if not mine:
+            continue
+        label = ", ".join("#" + (_cells(rows[i])[0] or str(i + 1)) for i in mine)
+        out[r] = "\n".join([f"rows {len(mine)} of {m} ({label}); whole card at /{board_rel}", ""] + lines[:hi]
+                           + lines[hi:hi + 2] + [rows[i] for i in mine] + lines[end:]).strip()
+    return [], out
+
+
 def plan(card, root, runtime):
     """(errors, plan dict). No file is touched."""
     errs = [f"missing key {k}" for k in REQUIRED if k not in card]
@@ -233,6 +298,10 @@ def plan(card, root, runtime):
         errs.append(f"BOARD filename is {len(board_rel.split('/')[-1].encode())} bytes; shorten the slug (limit 240)")
     if list((root / "BOARD").glob(f"{sid}-*.md")):
         errs.append(f"a BOARD card for {sid} already exists")
+    slices = {}
+    if is_small_items(card) and body_lines(body):
+        e, slices = small_items_slices(card, root, board_rel)
+        errs += e
     handoffs = []
     for r, role in recips:
         if r in BOARD_ONLY or (r in PULL_INFO_ONLY and role == "INFO") or (r == "PROME" and role == "INFO"):
@@ -245,7 +314,8 @@ def plan(card, root, runtime):
             note = NOTE
         if (root / rel).exists():
             errs.append(f"handoff exists: {rel}")
-        handoffs.append((r, role, rel, f"{runtime}; {note}"))
+        handoffs.append((r, role, rel, f"{runtime}; {note}" + (" Small-items slice." if r in slices else ""),
+                         slices.get(r)))
     return errs, dict(card=card, board_rel=board_rel, handoffs=handoffs)
 
 
@@ -266,11 +336,11 @@ def write(p, root):
     fm.append("---")
     (root / p["board_rel"]).write_text("\n".join(fm) + f"\n# {c['title']}\n\n{body}\n", encoding="utf-8")
     rows = []
-    for r, role, rel, note in p["handoffs"]:
+    for r, role, rel, note, piece in p["handoffs"]:
         hp = root / rel
         hp.parent.mkdir(parents=True, exist_ok=True)
         hp.write_text(f"# {c['id']} — {c['title']}\nBOARD: /{p['board_rel']}\nPriority: {c['precedence']}\n"
-                      f"Role: {role}\nFrom: WALTER\nDate: {ts[:10]}\n\n{body}\n", encoding="utf-8")
+                      f"Role: {role}\nFrom: WALTER\nDate: {ts[:10]}\n\n{piece or body}\n", encoding="utf-8")
         rows.append("\t".join([ts, c["id"], r, role, "CLAUDE_CODE", c["precedence"], rel,
                                "written_not_delivered_pending_push", note]))
     route = "\t".join([ts, c["id"], c["route_origin"], c["route_summary"], c["precedence"],
@@ -281,13 +351,17 @@ def write(p, root):
     if rows:
         with open(routed / "delivery_log.tsv", "a", encoding="utf-8") as f:
             f.write("\n".join(rows) + "\n")
-    # post-write verification: every handoff carries the card's body verbatim (11/13 header-only failure)
+    # post-write verification: every handoff carries the card's body verbatim (11/13 header-only failure),
+    # or, for a small-items slice, exactly its planned slice, and each slice's rows are rows of the BOARD card
     board_text = (root / p["board_rel"]).read_text(encoding="utf-8")
     board_body = board_text.split("\n---\n", 1)[1].split("\n\n", 1)[1]
-    for _, _, rel, _ in p["handoffs"]:
+    board_rows = {ln for ln in board_body.splitlines() if ln.lstrip().startswith("|")}
+    for _, _, rel, _, piece in p["handoffs"]:
         hb = (root / rel).read_text(encoding="utf-8").split("\n\n", 1)[1]
-        if hb != board_body:
-            raise RuntimeError(f"handoff body differs from the BOARD card: {rel}")
+        if hb != (piece + "\n" if piece else board_body):
+            raise RuntimeError(f"handoff body differs from the BOARD card or its planned slice: {rel}")
+        if piece and not {ln for ln in hb.splitlines() if ln.lstrip().startswith("|")} <= board_rows:
+            raise RuntimeError(f"small-items slice holds a row that is not on the BOARD card: {rel}")
     return ts, [h[2] for h in p["handoffs"]]
 
 

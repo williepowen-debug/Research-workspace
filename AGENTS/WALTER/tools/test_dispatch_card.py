@@ -39,7 +39,7 @@ def card(n=1, **kw):
     return c
 
 
-class Dispatch(unittest.TestCase):
+class Base(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name)
@@ -69,6 +69,8 @@ class Dispatch(unittest.TestCase):
     def rows(self, name):
         return (self.root / "AGENTS/WALTER/routed" / name).read_text().splitlines()[1:]
 
+
+class Dispatch(Base):
     def test_D1_card_handoffs_rows_and_bodies(self):
         rc, out = self.run_cards([card()])
         self.assertEqual(rc, 0, out)
@@ -284,6 +286,125 @@ class Dispatch(unittest.TestCase):
         self.assertIn("  AGENTS/CYPHER/inbox/WALTER/SIG-W-20991231-001.md", out)
         self.assertIn("  BOARD/SIG-W-20991231-001-", out)
         self.assertIn("AGENTS/WALTER/routed/route_log.tsv AGENTS/WALTER/routed/delivery_log.tsv BOARD/INDEX.md", out)
+
+SMALL_BODY = """# Small items, fixture
+
+All titles only: reported, page not read.
+
+| # | Item | Source | Owner | Note |
+|---|---|---|---|---|
+| 1 | Alpha item | FT | GIBBS | a |
+| 2 | Beta item | BBC | HENRY, VIOLET | b |
+| 3 | Gamma item | FT | combo:none | c |
+| 4 | Delta item | FT | VIOLET (GIBBS) | d |
+
+Footer note for every desk."""
+
+
+def small(n=1, **kw):
+    base = dict(title=f"Small items fixture {n}", body=SMALL_BODY, action=["CYPHER"], info=["GIBBS", "HENRY", "VIOLET"])
+    base.update(kw)
+    return card(n, **base)
+
+
+class SmallItems(Base):
+    """WQ-849 E acceptance tests (CUTOVER.md, 'Item E, tests the card tool must pass')."""
+
+    def handoff(self, desk, n=1):
+        return (self.root / f"AGENTS/{desk}/inbox/WALTER/SIG-W-20991231-{n:03d}.md").read_text()
+
+    def table_rows(self, text):
+        return [ln for ln in text.splitlines() if ln.startswith("| ") and not ln.startswith("| #")]
+
+    def test_E1_each_owner_gets_header_slice_line_and_only_its_rows(self):
+        rc, out = self.run_cards([small()])
+        self.assertEqual(rc, 0, out)
+        g = self.handoff("GIBBS")
+        self.assertIn("rows 2 of 4 (#1, #4); whole card at /BOARD/SIG-W-20991231-001-", g)
+        self.assertIn("All titles only", g)
+        self.assertIn("| # | Item | Source | Owner | Note |", g)
+        self.assertIn("Footer note for every desk.", g)
+        self.assertEqual([r.split("|")[1].strip() for r in self.table_rows(g)], ["1", "4"])
+        self.assertEqual([r.split("|")[1].strip() for r in self.table_rows(self.handoff("HENRY"))], ["2"])
+
+    def test_E2_row_for_two_owners_goes_to_both(self):
+        rc, out = self.run_cards([small()])
+        self.assertEqual(rc, 0, out)
+        self.assertIn("Beta item", self.handoff("HENRY"))
+        self.assertIn("Beta item", self.handoff("VIOLET"))
+        self.assertIn("Delta item", self.handoff("GIBBS"))
+        self.assertIn("Delta item", self.handoff("VIOLET"))
+
+    def test_E3_combo_none_row_in_no_copy_and_on_board(self):
+        rc, out = self.run_cards([small()])
+        self.assertEqual(rc, 0, out)
+        for desk in ("GIBBS", "HENRY", "VIOLET"):
+            self.assertNotIn("Gamma item", self.handoff(desk))
+        self.assertIn("Gamma item", next((self.root / "BOARD").glob("SIG-W-20991231-001-*.md")).read_text())
+
+    def test_E4_action_recipient_gets_whole_card(self):
+        rc, out = self.run_cards([small()])
+        self.assertEqual(rc, 0, out)
+        c = self.handoff("CYPHER")
+        for item in ("Alpha", "Beta", "Gamma", "Delta"):
+            self.assertIn(f"{item} item", c)
+        self.assertNotIn("rows ", c.split("\n\n", 1)[1].splitlines()[0])
+
+    def test_E5_union_of_copies_plus_none_rows_equals_board_rows(self):
+        rc, out = self.run_cards([small(action=["TERRY"])])
+        self.assertEqual(rc, 0, out)
+        board = next((self.root / "BOARD").glob("SIG-W-20991231-001-*.md")).read_text()
+        seen = set()
+        for desk in ("GIBBS", "HENRY", "VIOLET"):
+            seen |= set(self.table_rows(self.handoff(desk)))
+        none_rows = {r for r in self.table_rows(board) if "combo:none" in r}
+        self.assertEqual(seen | none_rows, set(self.table_rows(board)))
+
+    def test_E6_ordinary_card_written_whole_to_every_recipient(self):
+        rc, out = self.run_cards([card(body=SMALL_BODY)])
+        self.assertEqual(rc, 0, out)
+        for desk in ("CYPHER", "GIBBS"):
+            self.assertIn("Gamma item", self.handoff(desk))
+            self.assertNotIn("whole card at", self.handoff(desk))
+
+    def test_E7_owner_not_on_recipient_lines_refuses_the_batch(self):
+        rc, out = self.run_cards([card(2), small(info=["GIBBS", "HENRY"])])
+        self.assertEqual(rc, 2, out)
+        self.assertIn("names owner VIOLET, who is not on the action or info line", out)
+        self.assertEqual(self.files(), ["AGENTS/WALTER/routed/delivery_log.tsv", "AGENTS/WALTER/routed/route_log.tsv",
+                                        "PROME/ROSTER.md"])
+
+    def test_E8_unowned_row_and_missing_table_refuse(self):
+        rc, out = self.run_cards([small(body=SMALL_BODY.replace("combo:none", "someone"))])
+        self.assertEqual(rc, 2, out)
+        self.assertIn("names no desk; name one or write combo:none", out)
+        rc, out = self.run_cards([small(body="Small items with no table at all.")])
+        self.assertEqual(rc, 2, out)
+        self.assertIn("no table with an Owner column", out)
+        rc, out = self.run_cards([small(body="Small items with no table at all.", small_items=False)])
+        self.assertEqual(rc, 0, out)
+
+    def test_E10_crlf_body_refused_before_anything_is_written(self):
+        rc, out = self.run_cards([small(body=SMALL_BODY.replace("\n", "\r\n"))])
+        self.assertEqual(rc, 2, out)
+        self.assertIn("carriage return", out)
+        self.assertEqual(self.files(), ["AGENTS/WALTER/routed/delivery_log.tsv", "AGENTS/WALTER/routed/route_log.tsv",
+                                        "PROME/ROSTER.md"])
+
+    def test_E11_blank_line_inside_owner_table_refused(self):
+        rc, out = self.run_cards([small(body=SMALL_BODY.replace("| 2 | Beta", "\n| 2 | Beta"))])
+        self.assertEqual(rc, 2, out)
+        self.assertIn("table line after the owner table ends", out)
+
+    def test_E9_desk_with_no_rows_gets_whole_card(self):
+        rc, out = self.run_cards([small(info=["GIBBS", "HENRY", "VIOLET", "CARL"])])
+        self.assertEqual(rc, 0, out)  # CARL is INFO by BOARD: no copy at all
+        rc, out = self.run_cards([small(2, info=["GIBBS", "HENRY", "VIOLET", "CYPHER"], action=["TERRY"])])
+        self.assertEqual(rc, 0, out)  # CYPHER on INFO owns no row: whole card, no slice line
+        c = self.handoff("CYPHER", 2)
+        self.assertIn("Gamma item", c)
+        self.assertNotIn("whole card at", c)
+
 
 import unittest.mock  # noqa: E402
 

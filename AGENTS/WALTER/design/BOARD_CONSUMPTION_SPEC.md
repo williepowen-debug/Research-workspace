@@ -1,6 +1,6 @@
 # BOARD Delivery + Consumption Spec
 
-**Version:** v0.37
+**Version:** v0.38
 **Created:** 2026-04-20 (v0.1 consumption-only) · **Extended:** 2026-06-17 (v0.2 delivery layer) · **Clarified:** 2026-06-18 (v0.3–v0.5 Quick-WALTER tightening) · **Collapsed:** 2026-06-26 (v0.6 single-machine platform-collapse — OpenClaw cut)
 **Owner:** WALTER
 
@@ -71,6 +71,8 @@ Related signals, paired dispatches, thresholds, anchor files.
 ```
 
 The kernel is a self-contained summary so the recipient can act without round-tripping to BOARD; the `BOARD:` line is the pointer to full detail.
+
+**Small-items slices (v0.38, WQ-849 E, Will 2026-12-05 12:39 ET; DAEDALUS's five recipient-side conditions adopted).** For a small-items card only, an INFO recipient's copy holds the card's text before and after its owner table, the table header, the line `rows N of M (#..); whole card at /BOARD/<file>`, and only the rows whose Owner cell names that desk. The BOARD card stays whole. (1) The card tool makes the slice, never a hand (`tools/dispatch_card.py`, tests E1 to E9). (2) A row whose Owner cell names two desks goes to both. (3) A `combo:none` row goes to no inbox and stays on the BOARD card. (4) An ACTION recipient gets the whole card, and so does an INFO desk that owns no row. (5) A correction to a row reaches every recipient of the corrected card (§3.6). The tool refuses the batch when the card has no Owner table, a row has the wrong cell count, an Owner cell names a desk not on the card's action or info line, or an Owner cell names no desk and is not marked none, the body holds a carriage return, or a table line follows the owner table (only one unbroken owner table is sliced). A card with `small_items: false` is sent whole.
 
 **🆕 PREVENTION-CLASS FINDINGS — the ASK names the durable home (v0.22, 2026-09-01; WQ-111 RULED by Will, the NO-FIELD variant).** When the thing being dispatched is a **RULE** — a finding whose value is that it PREVENTS a recurrence, as opposed to a CONCLUSION about the world — the ACTION recipient's `## Requested action` line names **(a) the durable AUTO-LOADING home** the rule should live in (a hot memory-index row · a boot step · a charter line — a surface the recipient will read WITHOUT deciding to) **and (b) who owns putting it there.** Zero schema: no `finding_class:` field, no enum; the convention is the sentence. Applies from the next dispatch, never retro-filled. *Why the home must be auto-loading: a rule filed where it must be sought is a pointer nobody travels* (`[[finding_required_field_satisfied_by_a_pointer_passes_every_presence_audit]]`). *Whether hot-index residency is what actually does the preventing went to DAEDALUS as a measurement ask (RULE-class vs CONCLUSION-class rows) — no tier change until it answers.*
 
@@ -661,6 +663,7 @@ Auto-memory `[[project_messaging_overhaul]]` ("don't patch inbox/outbox/HERMES h
 
 ## Version History
 
+- **v0.38 — December 10, 2026:** §3.2 small-items slices (WQ-849 E, Will 2026-12-05 12:39 ET "Okay approved go ahead in order"; cut-over 12/10). Dependents: `tools/dispatch_card.py` and its tests; charter Rule 10 pointer; STATE.md §1. Reader: DAEDALUS (diff).
 - **v0.37 — November 6, 2026:** Will's word 17:01 ET: drop the foreign-dirty hold on WALTER pushes. §3.4 and §7 no longer need a clean tree; WALTER pushes at closeout like other desks. Dependents: charter step 16, CHECKLIST Phase 3.5 wording, BOOT_PROTOCOL §16, MEMORY #50. No delivery-proof, exemption, correction or ledger-enum change.
 
 - **v0.36 — October 31, 2026:** reconcile operative transport/runtime wording with root October 5 runtime rules and Will’s October 27 Telegram retirement. No delivery-proof, exemption, correction, push-authority or ledger-enum change.
