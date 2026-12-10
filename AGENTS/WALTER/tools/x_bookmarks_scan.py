@@ -389,8 +389,8 @@ def stop_match(url, rows):
     """(row cell, strength) for the stop-list row a link falls under, or None.
     'STOP': the link's host is a host token in the row (or under it), or the link's site label
     ('bloomberg' in bloomberg.com) equals a site name in the row. 'CHECK': the label only starts
-    with a row name of 3+ characters ('cmegroup' and the NEVER row 'CME'); the reader checks
-    the row before fetching. Advisory text for the session; it blocks nothing by itself."""
+    with a row name of 3+ characters, or a row with no web address has a name starting with the
+    label ('ffiec' and 'FFIEC website'); the reader checks the row before fetching. Advisory text for the session; it blocks nothing by itself."""
     host = _host_of(url)
     if not host or not rows:
         return None
@@ -400,6 +400,11 @@ def stop_match(url, rows):
         if any(host == h or host.endswith("." + h) for h in hosts) or label in names:
             return cell, "STOP"
         if loose is None and any(len(n) >= 3 and label.startswith(n) for n in names):
+            loose = (cell, "CHECK")
+        # A row naming a site with no web address ('Federal Register site', 'FFIEC website',
+        # 'Cboe quote service'): the row name STARTS with the link's label. CHECK only, and only
+        # for rows without hosts, so a host-bearing row never over-flags by name (2026-12-10).
+        if loose is None and not hosts and len(label) >= 3 and any(n.startswith(label) for n in names):
             loose = (cell, "CHECK")
     return loose
 

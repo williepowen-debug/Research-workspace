@@ -47,6 +47,7 @@ STOPS_FIXTURE = """# stop list fixture
 | Bloomberg | paywall | 12/02 |
 | www.cftc.gov (THE WHOLE HOST) | challenge | 11/30 |
 | thehill.com | CAPTCHA | 12/08 |
+| Federal Register site · Cboe quote service | challenge | 12/04 |
 
 ## ONE LOGGED TRY STILL OPEN (the owning desk's, once)
 
@@ -361,6 +362,11 @@ class PureLogic(unittest.TestCase):
         self.assertIsNone(xbm.stop_match("https://www.reuters.com/x", rows))
         self.assertIsNone(xbm.stop_match("https://open.example.org/x", rows))
         self.assertIsNone(xbm.stop_match("https://www.reuters.com/x", None))
+        # name-only row: the row name starts with the link's label -> CHECK, never STOP
+        self.assertEqual(xbm.stop_match("https://www.federalregister.gov/d/x", rows)[1], "CHECK")
+        self.assertEqual(xbm.stop_match("https://www.cboe.com/us/x", rows)[1], "CHECK")
+        # a host-bearing row never matches by that reverse name rule
+        self.assertIsNone(xbm.stop_match("https://www.thehi.com/x", rows))
 
     def test_save_media_saves_x_images_only_and_stops_on_refusal(self):
         d = Path(tempfile.mkdtemp(prefix="xbm_media_"))
