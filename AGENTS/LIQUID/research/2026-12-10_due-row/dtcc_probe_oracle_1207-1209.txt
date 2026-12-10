@@ -1,0 +1,49 @@
+Thu Dec 10 09:06:50 EST 2026
+2026-12-07: 1116 SEC credit rows
+2026-12-08: 4292 SEC credit rows
+2026-12-09: 3423 SEC credit rows
+'ORACLE': 44 live trades after corrections and cancels (4 cancelled); 0 BATCH (excluded); files read: 2026-12-07, 2026-12-08, 2026-12-09
+  2026-12-07T15:07Z exp 2031-12-20     280,000 | cpn 100 upfront 11.86pts ~par 411bp (approx) | ORACLE CORPORATION | file 2026-12-07
+  2026-12-07T17:14Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 12.02pts ~par 417bp (approx) | ORACLE CORPORATION | file 2026-12-07
+  2026-12-07T17:28Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 12.02pts ~par 417bp (approx) | ORACLE CORPORATION | file 2026-12-07
+  2026-12-07T18:07Z exp 2031-12-20  5,000,000+ | MODI | spread 2bp (disseminated) | ORACLE CORPORATION | file 2026-12-07
+  2026-12-07T19:24Z exp 2031-12-20   3,000,000 | cpn 100 upfront 12.09pts ~par 419bp (approx) | ORACLE CORPORATION | file 2026-12-07
+  2026-12-07T19:31Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 12.09pts ~par 419bp (approx) | ORACLE CORPORATION | file 2026-12-07
+  2026-12-07T20:25Z exp 2027-03-20  5,000,000+ | cpn 100 upfront 0.17pts ~par 171bp (approx) | ORACLE CORPORATION | file 2026-12-07
+  2026-12-07T20:56Z exp 2027-03-20  5,000,000+ | cpn 100 upfront 0.17pts ~par 171bp (approx) | ORACLE CORPORATION | file 2026-12-07
+  2026-12-07T20:56Z exp 2027-03-20  5,000,000+ | cpn 100 upfront 0.17pts ~par 171bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-07T21:17Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 12.02pts ~par 417bp (approx) | ORACLE CORPORATION | file 2026-12-07
+  2026-12-08T12:27Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 11.85pts ~par 411bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T12:43Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 11.72pts ~par 407bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T12:48Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 11.75pts ~par 408bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T13:14Z exp 2031-12-20   3,000,000 | cpn 100 upfront 11.31pts ~par 395bp (approx) | Oracle Corporation | file 2026-12-08
+  2026-12-08T13:16Z exp 2027-12-20  5,000,000+ | spread 175bp (disseminated) | Oracle Corporation | file 2026-12-08
+  2026-12-08T13:25Z exp 2031-12-20  5,000,000+ | CORR | cpn 100 upfront 11.78pts ~par 409bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T13:35Z exp 2027-12-20  5,000,000+ | cpn 100 upfront 0.63pts ~par 166bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T14:25Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 11.55pts ~par 402bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T15:24Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 11.58pts ~par 403bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T15:34Z exp 2027-12-20  5,000,000+ | cpn 100 upfront 0.48pts ~par 150bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T15:46Z exp 2027-12-20   3,000,000 | cpn 100 upfront 0.48pts ~par 150bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T15:46Z exp 2028-12-20   3,000,000 | cpn 100 upfront 3.24pts ~par 278bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T15:59Z exp 2027-12-20  5,000,000+ | spread 175bp (disseminated) | Oracle Corporation | file 2026-12-08
+  2026-12-08T15:59Z exp 2027-12-20  5,000,000+ | spread 175bp (disseminated) | Oracle Corporation | file 2026-12-08
+  2026-12-08T16:00Z exp 2027-12-20  5,000,000+ | spread 175bp (disseminated) | Oracle Corporation | file 2026-12-08
+  2026-12-08T16:05Z exp 2028-12-20   3,000,000 | cpn 100 upfront 3.24pts ~par 278bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T16:29Z exp 2030-12-20  5,000,000+ | cpn 100 upfront 8.99pts ~par 378bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T16:43Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 11.58pts ~par 403bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T17:18Z exp 2031-12-20  5,000,000+ | CORR | cpn 100 upfront 11.58pts ~par 403bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T17:43Z exp 2031-06-20  5,000,000+ | cpn 100 upfront 9.88pts ~par 378bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T17:52Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 11.65pts ~par 405bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T17:57Z exp 2027-12-20  5,000,000+ | spread 185bp (disseminated) | Oracle Corporation | file 2026-12-08
+  2026-12-08T18:00Z exp 2030-12-20  5,000,000+ | cpn 100 upfront 8.93pts ~par 376bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T18:02Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 11.48pts ~par 400bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T19:45Z exp 2027-12-20  5,000,000+ | spread 185bp (disseminated) | Oracle Corporation | file 2026-12-08
+  2026-12-08T21:19Z exp 2027-12-20  5,000,000+ | cpn 100 upfront 0.80pts ~par 184bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-08T21:47Z exp 2027-12-20  5,000,000+ | cpn 100 upfront 0.63pts ~par 166bp (approx) | ORACLE CORPORATION | file 2026-12-08
+  2026-12-09T12:19Z exp 2031-12-20  5,000,000+ | no level field | Oracle Corporation | file 2026-12-09
+  2026-12-09T13:29Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 11.67pts ~par 406bp (approx) | ORACLE CORPORATION | file 2026-12-09
+  2026-12-09T16:02Z exp 2028-09-20   2,000,000 | cpn 100 upfront 2.83pts ~par 276bp (approx) | ORACLE CORPORATION | file 2026-12-09
+  2026-12-09T20:45Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 11.40pts ~par 398bp (approx) | ORACLE CORPORATION | file 2026-12-09
+  2026-12-09T21:02Z exp 2026-12-20  5,000,000+ | spread 50bp (disseminated) | Oracle Corporation | file 2026-12-09
+  2026-12-09T21:32Z exp 2027-12-20  5,000,000+ | cpn 100 upfront 0.83pts ~par 186bp (approx) | ORACLE CORPORATION | file 2026-12-09
+  2026-12-09T22:28Z exp 2030-12-20   4,000,000 | spread 3bp (disseminated) | ORACLE CORPORATION | file 2026-12-09
