@@ -38,7 +38,7 @@ STOPS_FIXTURE = """# stop list fixture
 
 | Site | Why |
 |---|---|
-| CME | asked in writing |
+| CME (cmegroup.com and every host under it) | asked in writing |
 
 ## STOPPED (a CAPTCHA)
 
@@ -47,6 +47,9 @@ STOPS_FIXTURE = """# stop list fixture
 | Bloomberg | paywall | 12/02 |
 | www.cftc.gov (THE WHOLE HOST) | challenge | 11/30 |
 | thehill.com | CAPTCHA | 12/08 |
+| kalshi.com (the website, fee schedule PDF included) | challenge | 12/09 |
+| www.bls.gov (the BLS website; schedule pages) | 403 | 12/09 |
+| cutoday.info · maine.gov attorney-general breach list | block page | 12/09 |
 | Federal Register site · Cboe quote service | challenge | 12/04 |
 
 ## ONE LOGGED TRY STILL OPEN (the owning desk's, once)
@@ -345,7 +348,7 @@ class PureLogic(unittest.TestCase):
         f.write_text(STOPS_FIXTURE)
         rows = xbm.load_site_stops(f)
         cells = [c for c, _, _ in rows]
-        self.assertIn("CME", cells)
+        self.assertIn("CME (cmegroup.com and every host under it)", cells)
         self.assertIn("Bloomberg", cells)
         self.assertIn("www.cftc.gov (THE WHOLE HOST)", cells)
         self.assertNotIn("open.example.org", " ".join(cells))     # ONE LOGGED TRY section excluded
@@ -357,8 +360,24 @@ class PureLogic(unittest.TestCase):
         rows = xbm.load_site_stops(f)
         self.assertEqual(xbm.stop_match("https://www.bloomberg.com/news/x", rows)[1], "STOP")
         self.assertEqual(xbm.stop_match("https://www.cftc.gov/dea/x", rows)[1], "STOP")
-        self.assertEqual(xbm.stop_match("https://sub.thehill.com/x", rows)[1], "STOP")
-        self.assertEqual(xbm.stop_match("https://www.cmegroup.com/x", rows)[1], "CHECK")
+        self.assertEqual(xbm.stop_match("https://thehill.com/x", rows)[1], "STOP")
+        self.assertEqual(xbm.stop_match("https://www.thehill.com/x", rows)[1], "STOP")   # www. = bare
+        # CATO 2026-12-10: a stopped host does not swallow separately identified hosts
+        self.assertIsNone(xbm.stop_match("https://sub.thehill.com/x", rows))
+        self.assertIsNone(xbm.stop_match("https://publicreporting.cftc.gov/x", rows))
+        self.assertEqual(xbm.stop_match("https://cftc.gov/x", rows)[1], "STOP")
+        self.assertIsNone(xbm.stop_match("https://api.bls.gov/x", rows))
+        self.assertEqual(xbm.stop_match("https://www.bls.gov/x", rows)[1], "STOP")
+        self.assertIsNone(xbm.stop_match("https://api.elections.kalshi.com/x", rows))
+        self.assertEqual(xbm.stop_match("https://kalshi.com/fees.pdf", rows)[1], "STOP")
+        # ... unless the row says every host under it (CME)
+        for u in ("https://www.cmegroup.com/x", "https://cmegroup.com/x", "https://data.cmegroup.com/x"):
+            self.assertEqual(xbm.stop_match(u, rows)[1], "STOP")
+        # a row naming a page beside the host is CHECK; a named site's subdomain is CHECK
+        self.assertEqual(xbm.stop_match("https://www.maine.gov/ag/x", rows)[1], "CHECK")
+        self.assertEqual(xbm.stop_match("https://cutoday.info/x", rows)[1], "STOP")
+        self.assertEqual(xbm.stop_match("https://news.bloomberg.com/x", rows)[1], "CHECK")
+        self.assertEqual(xbm.stop_match("https://bloombergtax.com/x", rows)[1], "CHECK")
         self.assertIsNone(xbm.stop_match("https://www.reuters.com/x", rows))
         self.assertIsNone(xbm.stop_match("https://open.example.org/x", rows))
         self.assertIsNone(xbm.stop_match("https://www.reuters.com/x", None))

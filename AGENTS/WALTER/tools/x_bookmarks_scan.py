@@ -360,11 +360,24 @@ def _parse_quoted(item, users_by_id, media_by_key, warn, key="_quoted", label="Q
             "media": _media_of(q, media_by_key), "links": _collect_links(q)}
 
 
+HOST_RE = re.compile(r"[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+")
+FAMILY_RE = re.compile(r"(?i)every host under|all hosts|every subdomain|and subdomains")
+
+
+def _bare(host):
+    host = host.lower()
+    return host[4:] if host.startswith("www.") else host
+
+
 def load_site_stops(path=None):
-    """Rows of the NEVER and STOPPED sections of the fleet stop list, as (site cell, hosts,
-    names). Hosts are the domain-shaped tokens in the cell; names are the cell's words with
-    spaces removed (for rows that name a site, such as 'Bloomberg'). Returns None if the
-    file cannot be read: the caller must say links went UNCHECKED, never imply clean."""
+    """Rows of the NEVER and STOPPED sections of the fleet stop list, as (site cell,
+    {host: scope}, names). Scope follows the row's own words (CATO review 2026-12-10):
+    'exact' = that host only (www. and bare count as one site); 'family' = the host and every
+    host under it, only when the row says so ('every host under it', CME); 'check' = the row
+    names a page or part of a site beside the host ('maine.gov attorney-general breach list'),
+    so the reader checks the row. Names are the cell's segments with spaces removed, for rows
+    that name a site ('Bloomberg'). Returns None if the file cannot be read: the caller must
+    say links went UNCHECKED, never imply clean."""
     try:
         text = Path(path or SITE_STOPS).read_text(encoding="utf-8")
     except Exception:  # noqa
@@ -379,7 +392,15 @@ def load_site_stops(path=None):
         cell = line.split("|")[1].strip()
         if not cell or cell.lower() == "site":
             continue
-        hosts = {h.lower().removeprefix("www.") for h in re.findall(r"[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+", cell)}
+        hosts = {}
+        for seg in re.split(r"\u00b7", cell):
+            family = bool(FAMILY_RE.search(seg))
+            outside = re.sub(r"\([^)]*\)?", " ", seg)          # words outside parentheses
+            found = HOST_RE.findall(seg)                          # hosts anywhere ('CME (cmegroup.com ...)')
+            rest = HOST_RE.sub(" ", outside)                      # a page or part named outside them?
+            for h in found:
+                scope = "family" if family else ("check" if re.search(r"[A-Za-z]", rest) else "exact")
+                hosts[_bare(h)] = scope
         names = {re.sub(r"[^a-z0-9]", "", part.lower()) for part in re.split(r"[\u00b7(]", cell)}
         rows.append((cell, hosts, {n for n in names if n}))
     return rows
@@ -387,23 +408,35 @@ def load_site_stops(path=None):
 
 def stop_match(url, rows):
     """(row cell, strength) for the stop-list row a link falls under, or None.
-    'STOP': the link's host is a host token in the row (or under it), or the link's site label
-    ('bloomberg' in bloomberg.com) equals a site name in the row. 'CHECK': the label only starts
-    with a row name of 3+ characters, or a row with no web address has a name starting with the
-    label ('ffiec' and 'FFIEC website'); the reader checks the row before fetching. Advisory text for the session; it blocks nothing by itself."""
-    host = _host_of(url)
+    'STOP': the link's host is an 'exact' host of the row (www. and bare alike), or falls under
+    a 'family' host, or its site label ('bloomberg' in www.bloomberg.com) equals a site name in
+    the row and the link is that site's main host (a subdomain of a named site is CHECK: the
+    row does not say it covers separate hosts). 'CHECK': a 'check'-scope host; a label starting
+    with a row name of 3+ characters ('cmegroup' and a bare 'CME'); or a row with no web
+    address whose name starts with the label ('ffiec' and 'FFIEC website'). A separately
+    identified host (publicreporting.cftc.gov, api.bls.gov, api.elections.kalshi.com) is NOT
+    swallowed by a stopped www host. Advisory text for the session; it blocks nothing."""
+    host = _bare(_host_of(url) or "")
     if not host or not rows:
         return None
-    label = host.split(".")[-2] if "." in host else host
+    parts = host.split(".")
+    label = parts[-2] if len(parts) >= 2 else host
+    main_host = len(parts) == 2
     loose = None
     for cell, hosts, names in rows:
-        if any(host == h or host.endswith("." + h) for h in hosts) or label in names:
-            return cell, "STOP"
+        for h, scope in hosts.items():
+            if host == h and scope in ("exact", "family"):
+                return cell, "STOP"
+            if scope == "family" and host.endswith("." + h):
+                return cell, "STOP"
+            if scope == "check" and (host == h or host.endswith("." + h)) and loose is None:
+                loose = (cell, "CHECK")
+        if label in names:
+            if main_host:
+                return cell, "STOP"
+            loose = loose or (cell, "CHECK")
         if loose is None and any(len(n) >= 3 and label.startswith(n) for n in names):
             loose = (cell, "CHECK")
-        # A row naming a site with no web address ('Federal Register site', 'FFIEC website',
-        # 'Cboe quote service'): the row name STARTS with the link's label. CHECK only, and only
-        # for rows without hosts, so a host-bearing row never over-flags by name (2026-12-10).
         if loose is None and not hosts and len(label) >= 3 and any(n.startswith(label) for n in names):
             loose = (cell, "CHECK")
     return loose
