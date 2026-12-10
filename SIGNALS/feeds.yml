@@ -25,7 +25,7 @@ feeds:
     tags: ["filings", "sec"]
     enabled: true
     headers:
-      User-Agent: "SENTRY-fleet williepowen@gmail.com"
+      User-Agent: "SENTRY-fleet [address removed, WQ-884]"
     include_types:
       # Material events
       - "8-K"
