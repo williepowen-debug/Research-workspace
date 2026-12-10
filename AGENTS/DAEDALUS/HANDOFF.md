@@ -1,4 +1,4 @@
-# DAEDALUS handoff — one current block (rewritten 2026-12-09 20:18 ET, `date`; Will's window, laptop `WilliePOwen`; session active)
+# DAEDALUS handoff — one current block (rewritten 2026-12-09 20:1x ET, last edited 21:03 ET at closeout, `date`; Will's window, laptop `WilliePOwen`; session closed)
 
 This page holds ONE block. At each closeout it is rewritten whole and the prior text goes verbatim to `archive/HANDOFF_ARCHIVE_<date>.md`. Dated work and its state live in `STATUS.md`; this page carries what STATUS does not: the order to start in, and standing cautions. The 18 earlier blocks (11/09 to 12/09) were reconciled item by item on 12/09 before archiving: `archive/HANDOFF_ARCHIVE_2026-12-09.md`.
 
@@ -12,7 +12,7 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 | 4 | WALTER item D and item E diffs; charter draft v2 when marked READY | when WALTER sends them, not before 12/10 | `AGENTS/WALTER/research/2026-12-05_walter-process-proposal/CUTOVER.md` (E's seven tests) |
 | 5 | FERT confirm-read | after its 12/10 CPI wake | FLEET_MAP row |
 | 6 | Weekly scorecard, week ending 12/11 | Fri 12/11 | `scripts/scorecard.py --week-ending 2026-12-11`, in a pinned clone; WQ-656 B applies (CRL-15 ungradeable, no Brier); the column-5 rulings parser repair is still owed (D:L290) |
-| 7 | Production Review 12 and the wiring read (run 6) | Wed 12/16 | adds: the `3b register questions` run with the new mechanical legs (this review is the first under WQ-877 A); banner profiles past their clocks; re-cut the 22 FLEET_MAP cells whose next step is keyed to a whole profile refresh (VIOLET's Conf leg among them), unreachable under WQ-877 B; BOND to 17/35; one independent reader on the four 12/02 profiles (GIBBS, CYPHER, ISHM, YURI); the `BLUEPRINTS/market-agent.md:125` question; desk replies to the 11/25 packets are run 6's treatment evidence |
+| 7 | Production Review 12 and the wiring read (run 6) | Wed 12/16 | adds: the `3b register questions` run with the new mechanical legs (this review is the first under WQ-877 A); banner profiles past their clocks; re-cut the 24 marked FLEET_MAP cells (23 marked 0fd5251077, FALCON's added after the second read) whose next step is keyed to a whole profile refresh (VIOLET's Conf leg among them), unreachable under WQ-877 B; BOND to 17/35; one independent reader on the four 12/02 profiles (GIBBS, CYPHER, ISHM, YURI); the `BLUEPRINTS/market-agent.md:125` question; desk replies to the 11/25 packets are run 6's treatment evidence |
 | 8 | D:L1396 CYPHER cite count | 12/17 | STATUS row |
 | 9 | KREW and QUBE `routine.py`: selftest PASS seen 12/05; a whole read against the twelve ACTION items of the 12/02 packets is NOT on record | next touch of either desk | `runs/2026-12-05_HOUSEKEEPING.md:22-23` |
 | 10 | Four Production Review queues; KREW and QUBE to L3 at a first resolved call | 12/26; KRW-01 to -03 by 12/31, QUB-01 2027-01-15 | `sweeps/REGISTRY.tsv` |
