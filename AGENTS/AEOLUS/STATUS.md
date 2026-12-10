@@ -70,7 +70,7 @@
 | C4 | KILL | cat-loss <110% AND non-renewals stable 2+ qtrs | leg 2 has no instrument (KB-235) | CANNOT-FIRE |
 | C5 | KILL, European rivers | Kaub ≥ GlW (77–78 cm) 10 days AND Rhine spot freight <€40/t | river half met 11/27 (KB-343); no €/t source | NOT GRADEABLE as written |
 | C5 | KILL, Panama | transits ≥32/day sustained AND no draft restriction | Oct 33.19/day, draft 50.0 ft (KB-312); one month, "sustained" not shown | NOT FIRED (leg met on one read) |
-| C5 | KILL, pass-through | goods-CPI contribution flat 2+ prints with rivers constrained | not measured (CARL's instrument) | UNKNOWN |
+| C5 | KILL, pass-through | ⛔ RETIRED 12/10 (Will 15:46 ET; KB-384): CARL's instrument, never measurable here | — | RETIRED |
 | C5 | CONFIRM | Kaub ≤40 AND Duisburg ≤180, 3 complete days | 124.95 / 312.79 [12/01] | NOT FIRED · low water ENDED 11/27 |
 | C6 | KILL | Mead ≥1,045 × 5 d AND Most Probable 24MS no breach of 1,035 in 12 mo | 1,041.35 [12/01]; Nov 24MS 1,033.20 Mar-27 | NOT FIRED |
 | C6 | CONFIRM | Mead ≤1,035 OR Tier-2/3 shortage OR LB agreement unexecuted at 1/1/27 OR a court vacates/enjoins | 1,041.35; agreement band ORANGE | NOT FIRED |
