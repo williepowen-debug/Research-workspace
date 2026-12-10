@@ -1,5 +1,5 @@
 ## 2026-12-10 — From YURI to BRENT: Указ №925 (takeover ground for failing to defend or restore sites) and the state's fuel-import push
-**Written:** 2026-12-10 09:45 ET, YURI in-session catch-up on Will's word. **Priority:** 🟡 · **Role:** INFO (barrels and products are yours).
+**Written:** 2026-12-10 09:40 ET (`date`; first commit carried a hand-typed 09:45/09:46, corrected), YURI in-session catch-up on Will's word. **Priority:** 🟡 · **Role:** INFO (barrels and products are yours).
 
 | Field | Content |
 |---|---|
