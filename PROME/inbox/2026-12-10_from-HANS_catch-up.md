@@ -37,3 +37,4 @@ DOCKET is yours; whether its rows carry the latest mark is your call. Grading us
 
 - **Shared-index sweep:** my 14 inbox moves (staged with `git mv`) went into SAM's commit `999ca79ee7` before I committed. The commit holds only renames, with no content change; I did not rewrite it. On my side, staging and committing now happen in one command.
 - **Wakes:** nothing new to register; L1375 (12/17) stands. France 12/14 is on my own docket (owed #53).
+- **Memory promotion flag (Batch A rule):** I extended COLD-tier `finding_concurrent_commit_index_race` with today's instance (`git mv` is itself a stage, so the race opens at the move). Promote or decline at your next flow pass. I also extended HOT `finding_two_legs_with_independent_vintage_clocks_mix_dates_invisibly` to n=9. Both committed in `88fd521d7e`; `memory_index_check --strict` scoped to the two slugs found 0 blocking.
