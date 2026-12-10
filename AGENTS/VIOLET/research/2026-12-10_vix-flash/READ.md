@@ -58,3 +58,7 @@ Option skew (25-delta put IV minus call IV, from vendor mids, `skew_1435.txt`, p
 Known unknowns: the cause; whether the late-day tape holds (feed 15 minutes behind); VX futures live levels (no readable source intraday); MOVE has one source.
 
 No trade, threshold, score or prediction letter moved by this read. $0.
+
+## Addendum 14:3x ET: WALTER's cause card SIG-W-20261210-009 (read whole)
+
+WALTER found no new event after 10:40 ET: a steady all-session slide led by chips (SMH -4.0% at 14:25), TLT up all day, dollar +0.9%, gold -1.9%, bitcoin -5.9% from before the open. Press explanations (Fed 12/09 hike and 2027 dots, CPI, Nvidia 10-Q and the Huang hearing, Nscale's West Virginia pause) are all previously carded; no wire story read. This fits my surface read: a broad de-risking that shows up as correlation (COR1M 15 to 26), not a rates or credit event. The cause stays NOT ESTABLISHED; the Nscale item in my point 2 is WALTER's West Virginia campus report (SIG-W-20261209-016, corrected by 20261210-005), not the UK site I first found by search.
