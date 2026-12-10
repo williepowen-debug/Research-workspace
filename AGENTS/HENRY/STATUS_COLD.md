@@ -1592,3 +1592,26 @@ Why the break wins: the buckets ask whether the 7,000 floor failed and what drov
 
 **12/04 cell:** HY 355 (+7), every tier wider on the AI selloff day while the junk funds were flat; back over REG-T-04's 350 line (REGINALD grades). 12/07 cell not posted at 09:25 ET 12/08 (HYG −0.25%, JNK −0.25% vendor 12/07). Full note rotated verbatim to `STATUS_COLD.md` § ROT-12/07f. H4: a quiet credit tape is no all-clear.
 
+
+
+## ROT-12/10a — verbatim from STATUS.md at the 12/10 due-row session (read-cap rotation; the 12/09 14:00 ET FOMC block; its futures cells already carry the 12/10 correction marks). Payload 3009 B · crc32 8642681d.
+
+## WED 12/09 14:00 ET — THE FED HIKED TO 4.00–4.25 (12–0); DOTS SAY TWO MORE IN 2027; HEN-63 HIT; BRANCH A BY THE DOT TEST (statement, note and projections read 14:00–14:03 ET at federalreserve.gov; KB ML-HEN-308)
+
+| Item | Read [source] | So what |
+|---|---|---|
+| Decision | **+25bp to 4–4¼, vote 12–0**; IORB 4.15, standing repo 4.25, ON RRP 4.00 from 12/10 [statement, implementation note] | **HEN-63 RESOLVED-HIT, Brier 0.09** at the scored 0.70 (0.55 re-mark would score 0.2025) |
+| Statement wording | **No forward guidance at all**: no "further firming", no "extent and timing". Activity "expanding at a strong pace"; job gains "kept pace with the workforce"; "The Committee will deliver price stability." | Guidance-free text, hawkish tone; nothing on Fed independence or the reported White House email (SIG-W-20261209-002). Press conference: row below |
+| Dots | **2027 median 4.625 (Sep 4.1)**: 8 of 18 at 4.875, 9 at 4.625, 1 at 3.625; 2028 4.1; longer run 3.4 (Sep 3.2). GDP 2026 2.9 (Sep 2.3), unemployment 2027 4.2, core PCE 2026 3.3 / 2027 2.7 (Sep 3.4 / 2.5) [projections table] | **Branch A (hawkish) by its dot test** (2027 median above 4.125); the statement-wording leg of A ("keeps further firming") did NOT occur: the text dropped guidance rather than adding firming. B (pause signal) did not occur. **C (reserves-led): NOT observed** in the note: bill-purchase language unchanged ("when appropriate"), no new purchases. D, E did not occur |
+| HEN-66 (January hike, registered 0.40) | Early-kill leg 1 (2027 dot above 4.125) **MET**; leg 2 (core CPI 0.4 on 12/10) **NOT MET 12/10 (core 0.2): leg (a) does not fire; figure now 0.42, § THU 12/10** | **DISCRETIONARY re-mark 0.55** (scored stays 0.40); after CPI: 0.4+ → about 0.70, 0.3 → about 0.58, 0.2 or less → about 0.42. Packet to TERRY |
+| Futures (vendor last trades 14:0x ET, not settlements) | ZQF27 95.83 (4.17), ZQG27 95.68 (4.32), ZQH27 95.60 (4.40); post-hike EFFR assumed about 4.14 | ~~January contract 3bp over 4.14 … about 60% net~~ **Corrected 12/10: Feb − Jan = 15bp ÷ 21.77bp = about 69%** (January carries the hike for 4 of 31 days, so its excess is not all drift); venues 54.5–58 pre-statement (ORACLE) |
+| Press conference 14:30 ET (secondary reports only, no transcript read) | "No January promise"; pointed to the Jackson Hole standard and the 1/27 meeting [fattail.ai]; CNBC headline "two more 2027 hikes despite Trump's protests". Email to governors: NOT ESTABLISHED | January odds unchanged at DISCRETIONARY 0.55. **TERRY packet 16:0x ET: ONE kill rule = 2027 dot above 4.125 (MET) AND core CPI 0.4+ on 12/10; wording leg dropped (disclosed: chosen after seeing it, and it makes the kill easier to fire against my own view)** |
+| First tape 14:01 ET (vendor, about 10 minutes behind) | S&P 7,219 (−0.52%), KRE 64.78 (−1.30%, intraday under the $65 yellow line; bands grade on closes), 10Y 4.97, 5Y 4.82, USD/JPY 161.43, VIX 21.45 | Not graded; the close grades the 12/02 order |
+
+
+
+## ROT-12/10b — verbatim from STATUS.md at the 12/10 due-row session (read-cap rotation; three dated CROSS-DESK bullets). Payload 1089 B · crc32 74cb0406. ⚠️ The 'Still open' clause inside the first bullet stayed live in STATUS as its own bullet.
+
+- **Closed 12/09 (housekeeping):** the 'breadth rerun' carry (since 11/06) is RETIRED, not run: L616 was delivered 10/31, no desk or Will asked for a rerun, and the RSP and SMH legs of the 12/02 grading order carry the breadth read now; a rerun is a fresh ask. The 'register the broadening letter' carry (since 11/25) is RETIRED: the 12/02 grading order enumerates the outcome space for this window, and the marker stays a dated observation, not a scored letter. MSTR rebalance-flow card (11/29 sweep row 4) closed unrevisited (board_log). **Still open:** MARKET_DATA Brent, gas and USD/JPY cells blank (BRENT, SAM own); `PUBLISHED.tsv` last rows 11/19 12:17 ET and no further publication possible until a permitted chain source exists.
+- **Session logs 12/01–12/03** (12/01 morning and close, 12/02 boot and close, 12/03 boot and evening): rotated verbatim to `STATUS_COLD.md` § ROT-12/04.
+- **Sessions 12/08 (due-row wake ca0249d1; forward look d963e778, prome-92):** HEN-65 resolved, HEN-66 registered, D:L1507 and D:L1531 answered; detail in `git log -p -- AGENTS/HENRY/STATUS.md`.
