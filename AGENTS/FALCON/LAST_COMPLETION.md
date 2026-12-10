@@ -1,3 +1,5 @@
+> **FROZEN 2026-12-10 — not maintained.** The completion record moved to dated outbox memos (PROME/COMPLETION_SPEC.md, 2026-08-13 re-key). This file is the 12/02 record only; current state is STATUS.md and SCRATCH.md.
+
 ## COMPLETION — FALCON — 2026-12-02
 STATUS: ✅ DONE (bounded scope; carried items named in GAPS)
 CHANGED: AGENTS/FALCON/{STATUS.md, SCRATCH.md, board_log.tsv, workbook/KB.tsv, domain/vessel-incidents/VESSELS.tsv, domain/tankermap/2026-12-02_bab_daily_bars.csv, domain/sources/STATUS_archive_2026-12-02_1201section-header-bl.md, registry/corrections_receipts.tsv, inbox 13 -> processed}; packets to TERRY, DAEDALUS, ORACLE; this memo

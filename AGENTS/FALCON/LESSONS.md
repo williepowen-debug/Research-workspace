@@ -24,21 +24,9 @@
 
 ## FALCON-AUTHORED, FULL TEXT (recent — still actively re-encountered)
 
-## FAL-08 (2026-09-07) — **AN APPROVED-BUT-UNAPPLIED REPAIR IS A LIABILITY THAT COMES DUE ON THE EXACT EVENT IT WAS WRITTEN FOR**
+## FAL-08 (2026-09-07) — CLAIM LINE ONLY (full text verbatim → `archive/LESSONS_archive_2026-12-10.md`)
 
-**What happened.** On 2026-08-10 I caught a defect in my own instrument and routed it rather than applying it: `VX-FALCON-SUNK-01` **scores on hull class alone across four live belligerent axes**, so *"a Houthi USV sinking a dhow"* and *"an IRGC missile hitting an ADNOC VLCC"* score identically — **it needs an attacker-identity axis.** Will **APPROVED the repair on 2026-08-17**. I **deferred it on 8/20 with cause** (base-rate-before-registration canon, and the cause was good). **It was still unapplied on 2026-09-05, when a US strike sank an Iranian tanker — the single event class the missing axis exists to distinguish.**
-
-**The cost, stated precisely.** The gate fired **correctly on its letter** and the fire is **analytically ambiguous**, and I could not resolve the ambiguity because the resolving instrument had been approved and not built. I had to ship an adjudication that says, in effect, *"FIRED, and here is why you should distrust it."* **A desk that had done the repair would have shipped a clean verdict.**
-
-**Why the 8/20 deferral was still right — and what was wrong.** The deferral reasoning holds: shipping an un-base-rated threshold to hit a window reproduces the defect the canon exists to prevent. **The error was not deferring. The error was deferring into a system with no clock on the deferral.** The approval sat in a `board_log` row and a SCRATCH bullet — **neither of which any boot step reads as an obligation with a date.** Compare `WARRISK.tsv`, which fires a 7-day alarm because someone gave it a content clock and an affordance.
-
-**⚠️ AND THIS IS THE SECOND TIME IN THREE WEEKS.** The same session had to tell WALTER that its Sirik question exposed a **real** gap: D-indicator #5 was **retired as written** on 8/10, its replacement casualty-ratchet instrument was **approved 8/17**, and it was **never built** — so a civilian mass-casualty event attributed to a US munition engaged **no registered trigger at all**. **Two approved repairs, one ruling date, twenty-one days, both surfaced by OUTSIDE desks (BRENT and WALTER, plus DAEDALUS on `EXIT_PROTOCOL`'s twice-fired rewrite trigger) rather than by any instrument of mine.**
-
-**The generalisation, and it is the transferable half.** **A retirement leaves a HOLE with no staleness affordance.** A stale *value* announces itself — a reader sees an old date. **A retired tell announces nothing: the row is struck through, the successor does not exist, and no check anywhere asks "what is standing in for this?"** The whole class of "approved, not yet built" lives in exactly that blind spot.
-
-**FORWARD RULE, adopted.** **Every Will-approved build I defer gets a DATED row on a surface a boot step actually reads**, with the trigger it is standing in for named. **A `board_log` disposition and a SCRATCH bullet are a RECORD, not a CLOCK.** ⇒ Corollary earned the same day, from `EXIT_PROTOCOL`: **a dated trigger inside a file that nothing greps is not a trigger** — that file's own rewrite trigger fired **twice** (8/20 and 9/1) and was surfaced by DAEDALUS, not by me. **When you write a dated condition, name the reader that will see it fire, or you have written a wish.**
-
-*(Related: `[[finding_a_check_that_only_advises_is_overridden_the_control_is_downstream]]` · `[[finding_a_ruling_governs_the_next_write_not_the_existing_state]]` · `[[finding_dated_carry_item_has_no_expiry_check]]`. This entry is the FALCON-side instance and the first where the cost was paid on the record.)*
+**An approved-but-unapplied repair comes due on the exact event it was written for.** Every Will-approved build I defer gets a DATED row on a surface a boot step actually reads, with the trigger it stands in for named; a board_log disposition or a SCRATCH bullet is a record, not a clock.
 
 ## FAL-09 (2026-09-07) — **FIXING A LINE CAP CAN BREACH A BYTE CAP, AND THE FIRST PASS LOOKED LIKE PROGRESS**
 
@@ -54,7 +42,7 @@ DAEDALUS PR#5 flagged `STATUS.md` at **253 lines** against a 250-line cap (YEY-0
 
 **Why it bites.** Both failures look, from the outside, like the *edit did not happen* — an empty artifact and an assertion error — which is the benign-looking face of a destructive edit. The first was caught by `wc -c` printing `0`; the second was caught by an assertion whose purpose was anchor uniqueness, not truncation — **luck, not design.** A no-op that touches the working string is not a no-op; a chain that can fail mid-way can leave an artifact that is *present and empty*. Same family as `[[finding_anchor_splice_deletes_everything_between_nested_anchors]]` and `[[finding_record_of_an_action_is_not_the_action]]`.
 
-**Rule.** Every scripted write to a live surface asserts a **structural invariant of the whole file** immediately before writing — the count of top-level section headings, or a byte floor as a fraction of the file's prior size — and the shell side never `cp`s an assembled file without a non-empty check (`[ "$B" -gt <floor> ] && cp …`). A step described as a no-op in a comment is either deleted or proven inert. And when several anchors "cannot be found" in a row, **suspect the STRING, not the anchors** — print `len(s)` before chasing characters.
+**Rule.** Every scripted write to a live surface asserts a **structural invariant of the whole file** immediately before writing — the count of top-level section headings, or a byte floor as a fraction of the file's prior size — and the shell side never `cp`s an assembled file without a non-empty check (`[ "$B" -gt <floor> ] && cp …`). A step described as a no-op in a comment is either deleted or proven inert. And when several anchors "cannot be found" in a row, **suspect the STRING, not the anchors** — print `len(s)` before chasing characters. **Typed values are guesses too (12/10, two in one session):** a time stamp comes from `date` in the same command, and an ID comes from the file, never from memory; both were caught only by checks (fleet `finding_a_stamp_written_from_narrative_drifts_from_the_wall_clock`).
 
 ## FAL-11 (2026-09-11) — **A SOURCE CAN BE DIRECTIONALLY RIGHT AND SPECIFICALLY WRONG ON EVERY CHECKABLE PARTICULAR — AND THE PARTICULARS ARE WHAT MADE IT CREDIBLE**
 

@@ -1,6 +1,6 @@
-# HAWK SCRATCH — [DATE]
+# FALCON SCRATCH — [DATE]
 
-**Purpose:** Ephemeral session handoff — the canonical "where are we / what next" file. Read at boot (SPAWN PROTOCOL step 2), rewritten in full at closeout (step 13). Disposable: rewritten every session, not appended to. Persistent learnings live in `MEMORY.md`; the cross-agent twin is `NEXUS_BRIEF.md`; this file is the bridge between HAWK sessions.
+**Purpose:** Ephemeral session handoff — the canonical "where are we / what next" file. Read at boot (SPAWN PROTOCOL step 2), rewritten in full at closeout (step 13). Disposable: rewritten every session, not appended to. Persistent learnings live in `MEMORY.md`; the cross-agent twin is `NEXUS_BRIEF.md`; this file is the bridge between FALCON sessions.
 
 **How to use:** copy this block, fill every section, delete any `[...]` prompts. If a section is empty this session, write "none" — don't leave the prompt text.
 
@@ -10,10 +10,10 @@
 - Scenario: B __% / C __% (BASE) / D __% · Convergence __/50 · Kinetic risk 🟢/🟡/🟠/🔴 · Brent ref ~$__ [defer price to BRENT]
 
 ## CHANGES SINCE LAST SESSION
-- [3-5 lines: what moved in the kinetic / diplomatic / chokepoint / energy-infra picture while HAWK was offline — from web_search deltas + STATUS.md mtime vs today. NOT a recap of current STATUS values; this is the "what's new in the world" delta.]
+- [3-5 lines: what moved in the kinetic / diplomatic / chokepoint / energy-infra picture while FALCON was offline — from web_search deltas + STATUS.md mtime vs today. NOT a recap of current STATUS values; this is the "what's new in the world" delta.]
 
 ## WHAT I DID THIS SESSION
-- [What HAWK actually did — re-marks made, signals processed, predictions resolved, scenario shifts. One bullet per meaningful action.]
+- [What FALCON actually did — re-marks made, signals processed, predictions resolved, scenario shifts. One bullet per meaningful action.]
 
 ## NEXT SESSION (dated, future-verifiable)
 1. [Specific, checkable action item. Every item carries a date. Before carrying one forward, check the date is still in the future — if it passed, resolve or reclassify, don't re-paste.]
