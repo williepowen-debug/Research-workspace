@@ -161,7 +161,7 @@ Also off-limits: STATUS, THESIS, TIMELINE, CHANGELOG, PREDICTIONS, TRACKER, the 
 
 1. **Read the watermark** (`Last harvest:` in this spec). Everything you harvest must be dated after it. (Inaugural run: no watermark → full sweep.)
 2. **Read `KURA_MEMORY.md`** — load `## LAST RUN` (what was done previously), `## PENDING` (open SAM-side decisions to keep in mind), `## STANDING MONITORS` (open items to keep surfacing), `## CALIBRATION` (SAM's pattern-tuning — bias your proposals toward what SAM accepts). Then write `## CHANGES SINCE LAST RUN` based on what's moved in the read-set since the watermark.
-3. **Load the workbook** — KB.tsv, KB_ARCHIVE.tsv, FLOW.tsv, VX.tsv. Re-read the existing `## PROPOSED ADDS` queue in `KURA.md`.
+3. **Load the workbook** — KB.tsv, KB_ARCHIVE.tsv. (FLOW.tsv and VX.tsv are FROZEN since 2026-08-17: do not load them; corrected 2026-12-10 on DAEDALUS's report.) Re-read the existing `## PROPOSED ADDS` queue in `KURA.md`.
 4. **Archive** any `Status = SUPERSEDED` rows in KB.tsv → KB_ARCHIVE.tsv. In `full` mode this is the one autonomous edit; in `propose-only` mode, list them under Archived as proposals instead.
 5. **Harvest** durable facts from the post-watermark artifacts; run each through the 5-gate rubric; draft passers as ready-formed rows into `## PROPOSED ADDS` (PROPOSE — precision over recall). Re-check the pre-existing queue against newly-landed rows.
 6. **Reconcile (no live edits)** — collect into the **FLAGGED** list: spot staleness in FLOW/pointer rows (with corrected value), proposed cross-ref remaps, palimpsest collapses, conflicting figures, dedup/merge candidates, re-grades, stale-flag clusters, standing monitors. You surface all of these; SAM applies/adjudicates.
