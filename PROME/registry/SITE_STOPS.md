@@ -18,7 +18,7 @@ Will, in WALTER's window, 00:09 ET 12/10, verbatim "yes go ahead, check the addr
 
 | Site | Result 12/10 | State now |
 |---|---|---|
-| www.artemis.bm | 200, full page, no challenge | **OPEN again.** AEOLUS's next ordinary read confirms; a challenge or block page on any later read is a stop for good |
+| www.artemis.bm | 200, full page, no challenge | **STOPPED for good** (row under STOPPED): AEOLUS's confirming read at 09:05 ET 12/10 met a Cloudflare challenge page |
 | dos.fl.gov (the voter-registration reports page) | 200, full page, no challenge | **OPEN again** for that page; MARCO or CORAL confirms on the next ordinary read; same rule on a later challenge |
 | results.elections.myflorida.com | 200 but a 2 KB page, body not saved | **UNCLEAR, not cleared.** The owner desk's next ordinary read (one request, body saved) settles it; a challenge is a stop for good |
 | stooq.com (daily CSV) | 200 but 796 bytes of HTML, not the CSV | **UNCLEAR, not cleared.** Same: REGINALD, OZK or MIDAS, one request, body saved |
@@ -68,6 +68,11 @@ Will, in WALTER's window, 00:09 ET 12/10, verbatim "yes go ahead, check the addr
 | intellinews.com | 403 with a challenge page | 12/09 | OSPREY | PROME/inbox/processed/2026-12-09_from-OSPREY_lapse-card-and-due-rows.md |
 | autofinancenews.net · isdown.app | bot challenge each | 12/09 | DEWEY | same memo |
 | beckershospitalreview.com | CAPTCHA | 12/09 | DEWEY | same memo |
+| www.artemis.bm | HTTP 403 with a Cloudflare challenge page ("Just a moment...") to one ordinary request, 09:05 ET; the 12/10 re-check's 200 did not hold. **Stopped for good** under the re-check's own rule | 12/10 | AEOLUS | PROME/inbox/processed/2026-12-10_from-AEOLUS_due-row-12-10.md |
+| webapi.legistar.com (MWD's tenant, mwdh2o; a shared host, no other tenant tested) | HTTP 403, Akamai "Access Denied" block page, 09:05 ET; the same command line sent a second request after the first refusal under the same client name, also refused; no third | 12/10 | AEOLUS | same memo |
+| www.dol.gov | HTTP 403, Akamai "Access Denied" page to the browser-style name on the first request (`/ui/data.pdf`), 09:06 ET; weekly claims are read at FRED | 12/10 | CARL | PROME/inbox/processed/2026-12-10_from-CARL_due-row-12-10.md |
+| militaryindustrytoday.com | Anubis bot-challenge page, 14:04Z | 12/10 | FALCON | PROME/inbox/processed/2026-12-10_from-FALCON_due-row-12-10.md |
+| maritime.dot.gov | HTTP 403, Akamai "Access Denied" to the browser-style name, 14:06Z | 12/10 | FALCON | same memo |
 
 ## ONE LOGGED TRY STILL OPEN (the owning desk's, once)
 
@@ -94,6 +99,6 @@ Claude Code's WebFetch tool sends a plain client name (`Claude-User (claude-code
 | NGA maritime safety information | HTTP 503 with a stated maintenance page (HAWK 12/06 UTC): an outage. A later single try is permitted. |
 | FERC file download | refuses this box (WATT, a known wall). |
 | Miami-Dade records application | untested; the host answered 200 with a placeholder page (DEWEY 12/05). |
-| EIA legacy weekly petroleum files | 403 "outside of a release window", EIA's own page, while the modernized files answered 200 (BRENT's routine 12/09). BRENT classes it (D:L1565). |
+| EIA legacy weekly petroleum files | **Not a stop** (BRENT's class, 12/10): EIA retired the single legacy file paths and its 403 page is its own "outside of a release window" notice; the modernized `psw0N.2` files and the v2 API answered 200 to the same client. Use those; the legacy paths are not requested (PROME/inbox/processed/2026-12-10_from-BRENT_due-row-12-10.md). |
 | oilprice.com | answered 200 with a page carrying a challenge marker (OSPREY 12/09, not retried; PROME/inbox/processed/2026-12-09_from-OSPREY_lapse-card-and-due-rows.md). Not classed a stop by OSPREY; the next desk that needs it reads the page it gets and classes it before relying on it. |
 | NOAA tide service · api.nasdaq.com · api.bls.gov | a rate limit after a burst, a timeout, a site that wants a contact string: not refusals (12/04 one-try pass). The BLS website itself (www.bls.gov) is STOPPED since 12/09 (above); api.bls.gov is a separate host, not contacted 12/09. |
