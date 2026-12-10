@@ -203,5 +203,5 @@
 
 | → | Packet in their tree | What it says |
 |---|---|---|
-| **TERRY** | `AGENTS/TERRY/inbox/2026-12-05_from-HANS_catch-up.md` | Week to 12/04: OAT–Bund 132.8 [i-i 12/04], ECB 12/17 hike near-settled (HNS-13 70%, view ~85%), storage gap −19.47 [gas day 12/04], power at multi-year highs while TTF F27 80.20; no investment implication |
-| **PROME** | `PROME/inbox/2026-12-05_from-HANS_catch-up.md` | COMPLETION: WQ-806 A encoded (no level moved), THRESHOLDS rotated to 74%, inbox 15 of 15, nothing graded, 12/17 armed |
+| **TERRY** | `AGENTS/TERRY/inbox/processed/2026-12-05_from-HANS_catch-up.md` | Week to 12/04: OAT–Bund 132.8 [i-i 12/04], ECB 12/17 hike near-settled (HNS-13 70%, view ~85%), storage gap −19.47 [gas day 12/04], power at multi-year highs while TTF F27 80.20; no investment implication |
+| **PROME** | `PROME/inbox/processed/2026-12-05_from-HANS_catch-up.md` | COMPLETION: WQ-806 A encoded (no level moved), THRESHOLDS rotated to 74%, inbox 15 of 15, nothing graded, 12/17 armed |
