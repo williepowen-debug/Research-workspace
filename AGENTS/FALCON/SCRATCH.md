@@ -47,6 +47,7 @@ FAL-08 75%, FAL-09 40% (2 of 5), FAL-10 12%, FAL-11 20%, FAL-12 10%, all 12/31. 
 
 ## MAIL STATE
 Inbox 2 top-level + 4 WALTER (09:02 ET census) -> 0 / 0 after filing (card 20261210-004 arrived mid-session, logged and filed). Cards 011 acted; 013 noted; 003 filed (integrated 12/09, KB-667); 20261210-001 and -004 info-only. Packets out: HAWK, BRENT, TERRY; PROME memo.
+Closeout 17:50 ET: card 20261210-016 arrived (row 14 FALCON: a 3/3 Reuters tanker-insurance story re-dated 12/9, KILL as new; no quote, no WARRISK re-open); noted and filed. Inbox 0 / 0.
 
 ## PENDING PUSH / GIT
-Commits by exact path. 12/10 sweep + process-review commits are LOCAL, not pushed (push at closeout via safe-push; WALTER dirty files block pull --rebase, origin was level at 09:2x fetch).
+Commits by exact path. All 12/10 FALCON commits reached origin (other desks' pushes carried them; last c39dc76a86 NEXUS fold). Closeout commit pushed via safe-push.
