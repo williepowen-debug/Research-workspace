@@ -1,11 +1,19 @@
 # CORAL — NEXUS Brief
 
-**Status:** 🟠 ELEVATED — thesis split holds: **household/condo stress confirmed; bank-loss transmission NOT confirmed.** Bank rail **NOT met, NOT armed** (Q3 frame FINAL 11/06, REGINALD: NO TRANSMISSION; SBCF, SSB, AMTB HOLDS; BKU MIXED). Supply-side MSI leg **🟠 since 9/13**; reading #17 (12/01) **2-of-5**, Cape Coral 5.67, re-fire fails (narrowest of 17 readings). Falsify grade 11/15 run 11/16: 1.5 of 6, 🟠 holds. **GSE financing leg: "not yet" — CORAL-02 FALSE (11/17).** Next: MSI #18 by 12/10; FL Realtors Nov 12/16.
+**Status:** 🟠 ELEVATED — thesis split holds: **household/condo stress confirmed; bank-loss transmission NOT confirmed.** Bank rail **NOT met, NOT armed** (Q3 frame FINAL 11/06, REGINALD: NO TRANSMISSION; SBCF, SSB, AMTB HOLDS; BKU MIXED). Supply-side MSI leg **🟠 since 9/13**; reading #18 (data 12/09) **2-of-5**, Cape Coral 5.63, re-fire fails; the fall is national, not Florida (12/10). Falsify grade 11/15 run 11/16: 1.5 of 6, 🟠 holds. **GSE financing leg: "not yet" — CORAL-02 FALSE (11/17).** Next: MSI #18 by 12/10; FL Realtors Nov 12/16.
 **Domain:** Whole-Florida stress surface — condo/SF/CRE real estate, insurance, FL banks, migration/tourism, state fiscal/property-tax, labor/construction, coastal/climate
 **Thesis version:** Coral Bleaching v1.1 — rails `thesis/THESIS.md`; changelog `thesis/CHANGELOG.md` (9/28 entry)
-**As of:** 2026-12-08 20:1x ET (coral-1208 evening; CHANGED: 12/08 block row 6 added, governor result and reserve-fund amendment) · prior 2026-12-08 15:1x ET (coral-1208 sweep; CHANGED: 12/08 block added — Citizens papers carry no rate item, Seminole and Volusia household aid, Amendment 3 certified as reported; forward watch rows updated) · prior 2026-12-05 late (coral-e705 ruling encode; CHANGED: VIEW and CROSS-DOMAIN NEXUS row corrected from four of five to two of five MSI metros above 6.00 at #17; MSI letter gained the WQ-834 A build rule, no level moved) · prior 2026-12-05 (Sat night, coral-2026-12-05, PROME Saturday catch-up; CHANGED: 12/05 block added (crests all in, first FEMA inspections, Citizens board 12/09, one-basis bank loss rates); WATCH rows re-dated; 11/17–11/19 blocks rotated) | STATUS commit: see `git log -1 -- AGENTS/CORAL/STATUS.md` (prior: 1733e792e1)
+**As of:** 2026-12-10 09:3x ET (coral-1210 due-row wake; CHANGED: 12/10 block added — association lenders, MSI #18, flood re-size 1; 11/23 block rotated) · prior 2026-12-08 20:1x ET (coral-1208 evening; CHANGED: 12/08 block row 6 added, governor result and reserve-fund amendment) · prior 2026-12-08 15:1x ET (coral-1208 sweep; CHANGED: 12/08 block added — Citizens papers carry no rate item, Seminole and Volusia household aid, Amendment 3 certified as reported; forward watch rows updated) · prior 2026-12-05 late (coral-e705 ruling encode; CHANGED: VIEW and CROSS-DOMAIN NEXUS row corrected from four of five to two of five MSI metros above 6.00 at #17; MSI letter gained the WQ-834 A build rule, no level moved) · prior 2026-12-05 (Sat night, coral-2026-12-05, PROME Saturday catch-up; CHANGED: 12/05 block added (crests all in, first FEMA inspections, Citizens board 12/09, one-basis bank loss rates); WATCH rows re-dated; 11/17–11/19 blocks rotated) | STATUS commit: see `git log -1 -- AGENTS/CORAL/STATUS.md` (prior: 1733e792e1)
 
 ⚠️ Prior dated blocks (9/13, 8/23) are superseded by the one below; verbatim in git history at `cd8da96a9`. **One 9/13 instruction is RETRACTED: "Parcl listings render a literal 0 with no backing field" — the counts ARE in `__NEXT_DATA__ seo.totalCount/nCutting`; the visible `0` is still a placeholder, but do not repeat "no field exists".**
+
+## 2026-12-10 — ASSOCIATION LENDERS ARE MOSTLY LISTED BANKS, POPULAR FIRST · MSI #18 2-OF-5, A NATIONAL FALL · FLOOD RE-SIZE 1 (no colour moves; evidence `STATUS_DETAIL.md` § AX; research `research/2026-12-10_association-lenders-and-seller-gauge.md`)
+
+| # | Fact (dated, sourced) | So what |
+|---|---|---|
+| 1 | **UCC sample, 80 Miami-Dade + Broward condo associations (state registry, data to 12/07): listed banks file 23 of 24 non-equipment filings since 2021; Popular 9 (38%), Truist 4, Valley 3, Western Alliance 2; 0 City National, credit unions, private lenders.** Two of three images read are assessment-backed loans (Popular 9/2026, Western Alliance 11/2025). County records: Broward and Miami-Dade both bot-challenged (stops) | REGINALD, TERRY: the bank half of the theory has an address (Popular U.S. C&I $2.62B, "mostly community association loans", nonaccrual 0.32% at 9/30). No sizes, no performance: exposure, not loss. First test Popular Q4, late Jan 2027 |
+| 2 | **MSI #18 (data 12/09): Tampa 6.80 · Lakeland 6.09 · North Port 5.90 · Punta Gorda 5.84 · Cape Coral 5.63; 2-of-5, re-fire fails.** 89.5% of 927 US metros fell on the month; fall in every segment | Not a Florida signal; seasonal vs firming not separated until late Jan–Feb 2027. #19 on 12/17 |
+| 3 | **Flood re-size 1: ~6,400 homes (3,300–10,700), ~$0.4B ($0.13–1.1B).** IHP 12/10: 19,233 regs, 2,751 flood-damaged of 9,779 inspected, $16.9M; PA 0; NFIP file still 11/16. Cocoa 17.21 (12/10), forecast under the homes line 12/12 | AEOLUS, HOMER: one figure. TERRY: no card. NFIP lapses with federal funding at midnight 12/11 unless the stopgap carries it (not established) |
 
 ## 2026-12-08 — CITIZENS PAPERS: NO RATE ITEM · HOUSEHOLD AID FOR SEMINOLE AND VOLUSIA · AMENDMENT 3 CERTIFIED AS REPORTED (no colour moves; evidence `STATUS_DETAIL.md` § AW; supersedes rows 2, 3 and 5 of the 12/05 block)
 
@@ -66,17 +74,7 @@
 | 4 | **MSI #16 (data 11/24): 4 of 5 > 6.00, Cape Coral 5.78** ⇒ re-fire fails; next #17 by 12/03 | PROME (GATES) |
 | 5 | **United Fidelity Bank, fsb (IN) failed 11/27 (FDIC, P1):** Florida 3 of 22 branches, $668.2M deposits; $597.9M of 2021–23 apartment loans in nine counties, none in the St. Johns flood counties; FL impairment UNKNOWN; receiver-kept loans NOT FOUND (§ AQ1) | Not a watchlist bank, not condo: no FL transmission shown. Figures sent to REGINALD for one number; TERRY facts packet, no card asked |
 
-## 2026-11-23 evening — FLOOD SWEEP: MOSTLY UNINSURED · FIRST NFIP FIGURE · RIVER NOT FALLING · THE 12/31 AND 1/1 DATES (no colour moves; evidence `STATUS_DETAIL.md` § AL; research `research/2026-11-23_florida-flood-transmission-sweep.md`)
-| # | What | So what / who |
-|---|---|---|
-| 1 | **NFIP claims FL, loss 11/01–11/12: 1,157; Brevard 745; $4.84M building paid** (OpenFEMA data 11/16, P1). Take-up Brevard 11.8%, Seminole 4.0%, FL 13.7% (FEMA 8/03). HO/Citizens exclude flood | ⚠️ corrected 11/23 17:2x (FF23-2): uninsured share is a HYPOTHESIS — take-up is county-wide, private cover and flooded-home count UNKNOWN → CARL (consumer), REGINALD (mortgage), SHADE (insurers: not an HO event) |
-| 2 | **St. Johns at Cocoa high 18.77 ft 11/21, 18.58 ft 11/23, flat to 11/28; Lake Harney past record; DeLand fc 6.1 ft 11/27** (NWPS P1). New Flood Watches SE FL, Brevard–Martin 11/24–25. Federal declaration NONE | AEOLUS (hazard), WALTER (declaration watch), PROME (L784) |
-| 3 | **Citizens flood mandate for ALL remaining wind-covering personal policies from 1/1/2027** (627.351(6)(aa), P1); Citizens PIF 196,511 (11/20) | The household flood cost arrives as a 2027 premium → CARL, TERRY |
-| 4 | **SIRS 'in no event' after 12/31/2026; association flood cover optional; Fannie 15% reserve test 1/4/2027** (statutes P1) | Condo stack = mechanism, no named flood-hit association → HOMER, REGINALD (Avidia association book; USCB's $66.252M is a "Condo commercial" table label, not an association book — corrected 11/23) |
-| 5 | County home values flat (Zillow Oct); 2017 record flood left no county mark in Brevard | HOMER owns ZIP-level read |
-| 6 | TERRY: **no supported implication** (WQ-696); FL banks track KRE since 10/30 | TERRY |
-
-*Blocks 11/17 to 11/19 midday rotated verbatim → `archive/NEXUS_BRIEF_ROTATED_20261205.md`.*
+*Block 11/23 evening rotated verbatim → `archive/NEXUS_BRIEF_ROTATED_20261210.md`. Blocks 11/17 to 11/19 midday rotated verbatim → `archive/NEXUS_BRIEF_ROTATED_20261205.md`.*
 
 ## VIEW
 

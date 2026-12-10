@@ -1,0 +1,2012 @@
+[
+ {
+  "ma": "MA71116",
+  "name": "ONE PARAISO CONDO ASSN INC",
+  "county": "Dade",
+  "units": 273,
+  "projects": 1,
+  "recorded": "07/25/2014",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "202201852233",
+    "status": "Filed",
+    "fileDate": "2022-06-06",
+    "exp": "2027-06-06",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "POPULAR BANK"
+    ],
+    "debtorAddr": "3131 NORTHEAST 7TH AVENUE, MANAGEMENT OFFICE",
+    "city": "MIAMI"
+   }
+  ]
+ },
+ {
+  "ma": "MA00019932",
+  "name": "OCEANIA II CONDO ASSN INC",
+  "county": "Dade",
+  "units": 165,
+  "projects": 1,
+  "recorded": "09/14/1993",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "200602721340",
+    "status": "Lapsed",
+    "fileDate": "2006-05-24",
+    "exp": "2011-05-24",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "COLONIAL BANK NA"
+    ],
+    "debtorAddr": "16445 COLLINS AVENUE",
+    "city": "SUNNY ISLES BEACH"
+   },
+   {
+    "ucc": "201804699045",
+    "status": "Filed",
+    "fileDate": "2018-04-02",
+    "exp": "2028-04-02",
+    "docType": "UCC1",
+    "events": 3,
+    "secured": [
+     "TRUIST BANK, FORMERLY KNOWN AS BRANCH BANKING AND TRUST COMPANY"
+    ],
+    "debtorAddr": "4901 NC 17TH WAY STE. 404",
+    "city": "FORT LAUDERDALE"
+   }
+  ]
+ },
+ {
+  "ma": "MA66208",
+  "name": "TREASURES ON THE BAY II CONDO ASSOC, INC",
+  "county": "Dade",
+  "units": 170,
+  "projects": 1,
+  "recorded": "11/09/2005",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "20080772306X",
+    "status": "Lapsed",
+    "fileDate": "2008-02-26",
+    "exp": "2013-02-26",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "ASSOCIATION FINANCIAL SERVICES, LC"
+    ],
+    "debtorAddr": "7501 EAST TREASURES DRIVE",
+    "city": "NORTH BAY VILLAGE"
+   },
+   {
+    "ucc": "201309301350",
+    "status": "Lapsed",
+    "fileDate": "2013-06-24",
+    "exp": "2018-06-24",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "ASSOCIATION FINANCIAL SERVICES, LC"
+    ],
+    "debtorAddr": "7501 EAST TREASURE DRIVE SUITE 102",
+    "city": "NORTH BAY VILLAGE"
+   },
+   {
+    "ucc": "202201199327",
+    "status": "Filed",
+    "fileDate": "2022-04-14",
+    "exp": "2032-04-14",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "POPULAR BANK"
+    ],
+    "debtorAddr": "7501 EAST TREASURE DRIVE, #102",
+    "city": "NORTH BAY VILLAGE"
+   }
+  ]
+ },
+ {
+  "ma": "MA65509",
+  "name": "500 BRICKELL WEST CONDO ASSN, INC",
+  "county": "Dade",
+  "units": 313,
+  "projects": 1,
+  "recorded": "04/30/2008",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "201907952258",
+    "status": "Filed",
+    "fileDate": "2019-03-06",
+    "exp": "2029-03-06",
+    "docType": "UCC1",
+    "events": 2,
+    "secured": [
+     "POPULAR BANK"
+    ],
+    "debtorAddr": "55 SOUTHEAST 6 STREET SUITE 1104",
+    "city": "MIAMI"
+   }
+  ]
+ },
+ {
+  "ma": "MA00014584",
+  "name": "ARBORGATE #83 AT KENDALL LAKES EAST ASSN INC",
+  "county": "Dade",
+  "units": 2,
+  "projects": 1,
+  "recorded": "04/23/1982",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00008669",
+  "name": "ABBOTT BY THE SEA ASSN INC",
+  "county": "Dade",
+  "units": 31,
+  "projects": 1,
+  "recorded": "12/03/1981",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00024836",
+  "name": "VILLA CALABRIA CONDO ASSN, INC",
+  "county": "Dade",
+  "units": 35,
+  "projects": 1,
+  "recorded": "04/08/2004",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00020481",
+  "name": "LAKE BEACH CLUB CONDO ASSOC., INC.",
+  "county": "Dade",
+  "units": 42,
+  "projects": 1,
+  "recorded": "10/05/1992",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00018669",
+  "name": "WEST GABLES ESTATES CONDO #19/4 ASSN INC",
+  "county": "Dade",
+  "units": 2,
+  "projects": 1,
+  "recorded": "04/06/1977",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00006319",
+  "name": "TWIN CHALETS AT INT'L GARDENS 22-21 ASSN",
+  "county": "Dade",
+  "units": 2,
+  "projects": 1,
+  "recorded": "09/26/1979",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00022644",
+  "name": "EAST VISTA CONDO ASSN INC",
+  "county": "Dade",
+  "units": 36,
+  "projects": 1,
+  "recorded": "11/07/1997",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA70607",
+  "name": "FIRST DECO CONDO ASSN INC",
+  "county": "Dade",
+  "units": 16,
+  "projects": 1,
+  "recorded": "04/29/2019",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00007611",
+  "name": "ROSAMI TWIN HOMES # 3",
+  "county": "Dade",
+  "units": 2,
+  "projects": 1,
+  "recorded": "01/01/1980",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00009643",
+  "name": "MARTIGIL CONDO INC",
+  "county": "Dade",
+  "units": 2,
+  "projects": 1,
+  "recorded": "01/01/1981",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA64591",
+  "name": "MEDITERRANEA (MIAMI) CONDO ASSN INC",
+  "county": "Dade",
+  "units": 185,
+  "projects": 1,
+  "recorded": "10/04/2006",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA70880",
+  "name": "PELORO CONDO ASSN INC",
+  "county": "Dade",
+  "units": 114,
+  "projects": 1,
+  "recorded": "03/11/2016",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "202002031868",
+    "status": "Filed",
+    "fileDate": "2020-06-05",
+    "exp": "2030-06-05",
+    "docType": "UCC1",
+    "events": 2,
+    "secured": [
+     "TRUIST BANK"
+    ],
+    "debtorAddr": "8200 NW 33RD ST STE 300",
+    "city": "DORAL"
+   }
+  ]
+ },
+ {
+  "ma": "MA00003395",
+  "name": "SEA WASH CONDO ASSN",
+  "county": "Dade",
+  "units": 24,
+  "projects": 1,
+  "recorded": "07/18/1979",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA67278",
+  "name": "MILFRED CONDO ASSN, INC",
+  "county": "Dade",
+  "units": 16,
+  "projects": 1,
+  "recorded": "02/06/2006",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA71176",
+  "name": "3401 MIDTOWN CONDO ASSN INC",
+  "county": "Dade",
+  "units": 930,
+  "projects": 1,
+  "recorded": "11/12/2014",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00003673",
+  "name": "AVILA SOUTH CONDO ASSOC., INC.",
+  "county": "Dade",
+  "units": 196,
+  "projects": 1,
+  "recorded": "12/27/1973",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "200304243106",
+    "status": "Lapsed",
+    "fileDate": "2003-06-18",
+    "exp": "2008-06-18",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "COLONIAL BANK"
+    ],
+    "debtorAddr": "200-210 172ND STREET",
+    "city": "MIAMI BEACH"
+   },
+   {
+    "ucc": "200407379094",
+    "status": "Lapsed",
+    "fileDate": "2004-07-12",
+    "exp": "2014-07-12",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "COLONIAL BANK"
+    ],
+    "debtorAddr": "200-210 172ND STREET",
+    "city": "MIAMI BEACH"
+   },
+   {
+    "ucc": "200602265205",
+    "status": "Lapsed",
+    "fileDate": "2006-04-03",
+    "exp": "2016-04-03",
+    "docType": "UCC1",
+    "events": 2,
+    "secured": [
+     "BRANCH BANKING AND TRUST COMPANY"
+    ],
+    "debtorAddr": "200 172ND STREET",
+    "city": "SUNNY ISLES"
+   },
+   {
+    "ucc": "202108151437",
+    "status": "Lapsed",
+    "fileDate": "2021-08-18",
+    "exp": "2026-08-18",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "TRUIST BANK"
+    ],
+    "debtorAddr": "200-210 172ND STREET",
+    "city": "SUNNY ISLES BEACH"
+   },
+   {
+    "ucc": "202401089428",
+    "status": "Filed",
+    "fileDate": "2024-04-24",
+    "exp": "2029-04-24",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "TRUIST BANK"
+    ],
+    "debtorAddr": "200-210 172 ST",
+    "city": "SUNNY ISLES"
+   }
+  ]
+ },
+ {
+  "ma": "MA00011139",
+  "name": "STANTON HOUSE ASSOC INC",
+  "county": "Dade",
+  "units": 106,
+  "projects": 1,
+  "recorded": "01/01/1973",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "201308962647",
+    "status": "Lapsed",
+    "fileDate": "2013-05-06",
+    "exp": "2018-05-06",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "EXECUTIVE NATIONAL BANK"
+    ],
+    "debtorAddr": "6900 BAY DRIVE",
+    "city": "MIAMI BEACH"
+   },
+   {
+    "ucc": "202203545070",
+    "status": "Filed",
+    "fileDate": "2022-11-07",
+    "exp": "2027-11-07",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "NAVITAS CREDIT CORP."
+    ],
+    "debtorAddr": "6900 BAY DR",
+    "city": "MIAMI BEACH"
+   },
+   {
+    "ucc": "20260046671X",
+    "status": "Filed",
+    "fileDate": "2026-02-18",
+    "exp": "2031-02-18",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "VALLEY NATIONAL BANK"
+    ],
+    "debtorAddr": "6900 BAY DR",
+    "city": "MIAMI BEACH"
+   }
+  ]
+ },
+ {
+  "ma": "MA00021990",
+  "name": "MILLENNIUM CONDO ASSN INC",
+  "county": "Dade",
+  "units": 118,
+  "projects": 1,
+  "recorded": "03/29/1999",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00004382",
+  "name": "KING'S LAKE CONDO. ASSN., INC.",
+  "county": "Dade",
+  "units": 202,
+  "projects": 4,
+  "recorded": "10/31/1979",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00015188",
+  "name": "EMERALD OAKS CONDO ASSN INC",
+  "county": "Dade",
+  "units": 205,
+  "projects": 28,
+  "recorded": "12/05/1986",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "200100002310",
+    "status": "Lapsed",
+    "fileDate": "2001-01-04",
+    "exp": "2006-01-04",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "SUNTRUST BANK"
+    ],
+    "debtorAddr": "2950 N 28TH TERRACE",
+    "city": "HOLLYWOOD"
+   },
+   {
+    "ucc": "200200141722",
+    "status": "Lapsed",
+    "fileDate": "2002-01-22",
+    "exp": "2007-01-22",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "KISLAK NATIONAL BANK, A NATIONAL BANKING ASSOCIATION"
+    ],
+    "debtorAddr": "C/O GOLDMAN JUDA MARTIN 8211 WEST BROWARD BOULEVARD,PENTHOUSE I",
+    "city": "AVENTURE"
+   }
+  ]
+ },
+ {
+  "ma": "MA00019555",
+  "name": "TRAIL HEIGHTS GARDENS CONDO ASSN., INC.",
+  "county": "Dade",
+  "units": 135,
+  "projects": 1,
+  "recorded": "08/04/1989",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00022230",
+  "name": "MUTINY ON THE BAY CONDO ASSN., INC.",
+  "county": "Dade",
+  "units": 172,
+  "projects": 1,
+  "recorded": "05/18/1998",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "990000234740",
+    "status": "Lapsed",
+    "fileDate": "1999-10-15",
+    "exp": "2004-10-15",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "GEMCO LEASING"
+    ],
+    "debtorAddr": "2951 SOUTH BAYSHORE DRIVE",
+    "city": "COCONUT GROVE"
+   }
+  ]
+ },
+ {
+  "ma": "MA72513",
+  "name": "ONE PARK BY TURNBERRY CONDO ASSN INC",
+  "county": "Dade",
+  "units": 292,
+  "projects": 1,
+  "recorded": "06/03/2026",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00000263",
+  "name": "KENLAND BEND NORTH CONDO ASSN INC",
+  "county": "Dade",
+  "units": 240,
+  "projects": 1,
+  "recorded": "02/23/1982",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "200000150753",
+    "status": "Lapsed",
+    "fileDate": "2000-06-29",
+    "exp": "2005-06-29",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "EXECUTIVE NATIONAL BANK"
+    ],
+    "debtorAddr": "13320 SW 128TH ST",
+    "city": "MIAMI"
+   }
+  ]
+ },
+ {
+  "ma": "MA00019624",
+  "name": "MYSTIC POINTE TOWER 600 CONDO ASSN INC",
+  "county": "Dade",
+  "units": 251,
+  "projects": 1,
+  "recorded": "08/07/1991",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "990000140331",
+    "status": "Lapsed",
+    "fileDate": "1999-06-21",
+    "exp": "2004-06-21",
+    "docType": "UCC1",
+    "events": 2,
+    "secured": [
+     "KISLAK NATIONAL BANK"
+    ],
+    "debtorAddr": "3400 NE 192 STREET",
+    "city": "AVENTURA"
+   },
+   {
+    "ucc": "201003655570",
+    "status": "Filed",
+    "fileDate": "2010-12-01",
+    "exp": "2030-12-01",
+    "docType": "UCC1",
+    "events": 3,
+    "secured": [
+     "BANCO POPULAR NORTH AMERICA"
+    ],
+    "debtorAddr": "3400 N.E. 192ND STREET",
+    "city": "AVENTURA"
+   }
+  ]
+ },
+ {
+  "ma": "MA00024976",
+  "name": "PARC CONDO ASSN INC",
+  "county": "Dade",
+  "units": 111,
+  "projects": 1,
+  "recorded": "12/07/2005",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00019576",
+  "name": "DAVID WILLIAM HOTEL CONDO ASSN., INC.",
+  "county": "Dade",
+  "units": 210,
+  "projects": 1,
+  "recorded": "01/03/1990",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "202200542052",
+    "status": "Filed",
+    "fileDate": "2022-02-18",
+    "exp": "2027-02-18",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "POPULAR BANK"
+    ],
+    "debtorAddr": "700 BILTMORE WAY",
+    "city": "CORAL GABLES"
+   },
+   {
+    "ucc": "202403177413",
+    "status": "Filed",
+    "fileDate": "2024-12-04",
+    "exp": "2029-12-04",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "POPULAR BANK"
+    ],
+    "debtorAddr": "700 BILTMORE WAY",
+    "city": "CORAL GABLES"
+   }
+  ]
+ },
+ {
+  "ma": "MA00014771",
+  "name": "5050 CONDO ASSN, INC",
+  "county": "Dade",
+  "units": 138,
+  "projects": 1,
+  "recorded": "01/01/1979",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "20240110088X",
+    "status": "Filed",
+    "fileDate": "2024-04-25",
+    "exp": "2029-04-25",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "POPULAR BANK"
+    ],
+    "debtorAddr": "C/O TAMICAP SERVICES, LLC 5050 NW 7TH STREET",
+    "city": "MIAMI"
+   }
+  ]
+ },
+ {
+  "ma": "MA00021289",
+  "name": "PAVILION CONDO ASSN., INC., THE",
+  "county": "Dade",
+  "units": 350,
+  "projects": 1,
+  "recorded": "05/16/1994",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00012862",
+  "name": "COMMODORE PLAZA CONDO ASSOC., INC.",
+  "county": "Dade",
+  "units": 654,
+  "projects": 1,
+  "recorded": "01/01/1970",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "980000106446",
+    "status": "Lapsed",
+    "fileDate": "1998-05-15",
+    "exp": "2008-05-15",
+    "docType": "UCC1",
+    "events": 3,
+    "secured": [
+     "BANK OF AMERICA, N.A."
+    ],
+    "debtorAddr": "2780 NE 183RD STREET",
+    "city": "AVENTURA"
+   },
+   {
+    "ucc": "980000243926",
+    "status": "Lapsed",
+    "fileDate": "1998-11-02",
+    "exp": "2003-11-02",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "NATIONSBANK N A"
+    ],
+    "debtorAddr": "2780 NE 183RD ST",
+    "city": "AVENTURA"
+   },
+   {
+    "ucc": "940000137029",
+    "status": "Lapsed",
+    "fileDate": "1994-07-05",
+    "exp": "1999-07-05",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "UNITED NATIONAL BANK"
+    ],
+    "debtorAddr": "2780 NE 183RD ST",
+    "city": "N MIAMI BEACH"
+   },
+   {
+    "ucc": "200202629935",
+    "status": "Lapsed",
+    "fileDate": "2002-11-13",
+    "exp": "2007-11-13",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "BANK OF AMERICA, N.A."
+    ],
+    "debtorAddr": "2780 NE 183RD STREET",
+    "city": "AVENTURA"
+   },
+   {
+    "ucc": "20050095463X",
+    "status": "Lapsed",
+    "fileDate": "2005-10-17",
+    "exp": "2010-10-17",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "CITY NATIONAL BANK OF FLORIDA"
+    ],
+    "debtorAddr": "2780 N.E. 183RD STREET",
+    "city": "AVENTURA"
+   },
+   {
+    "ucc": "200500954621",
+    "status": "Lapsed",
+    "fileDate": "2005-10-17",
+    "exp": "2010-10-17",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "CITY NATIONAL BANK OF FLORIDA"
+    ],
+    "debtorAddr": "2780 N.E. 183RD STREET",
+    "city": "AVENTURA"
+   },
+   {
+    "ucc": "200602136332",
+    "status": "Lapsed",
+    "fileDate": "2006-03-16",
+    "exp": "2011-03-16",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "CITY NATIONAL BANK OF FLORIDA"
+    ],
+    "debtorAddr": "2780 N.E. 183RD STREET",
+    "city": "AVENTURA"
+   },
+   {
+    "ucc": "201308358847",
+    "status": "Lapsed",
+    "fileDate": "2013-02-01",
+    "exp": "2018-02-01",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "MARLIN BUSINESS BANK"
+    ],
+    "debtorAddr": "2780 183RD ST",
+    "city": "AVENTURA"
+   },
+   {
+    "ucc": "202108938643",
+    "status": "Lapsed",
+    "fileDate": "2021-10-28",
+    "exp": "2026-10-28",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "MARLIN BUSINESS BANK"
+    ],
+    "debtorAddr": "2780 NE 183RD STREET",
+    "city": "AVENTURA"
+   }
+  ]
+ },
+ {
+  "ma": "MA00021021",
+  "name": "LOS ARBOLES CONDO ASSOC., INC.",
+  "county": "Dade",
+  "units": 187,
+  "projects": 1,
+  "recorded": "05/03/1994",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "201105428840",
+    "status": "Lapsed",
+    "fileDate": "2011-10-05",
+    "exp": "2016-10-05",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "LM FUNDING, LLC."
+    ],
+    "debtorAddr": "1900 WEST 68TH CONDO OFFICE",
+    "city": "HIALEAH"
+   },
+   {
+    "ucc": "202107903680",
+    "status": "Lapsed",
+    "fileDate": "2021-07-29",
+    "exp": "2026-07-29",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "LM FUNDING LLC"
+    ],
+    "debtorAddr": "1900 WEST 68TH STREET",
+    "city": "HIALEAH"
+   }
+  ]
+ },
+ {
+  "ma": "MA00014772",
+  "name": "LAKE LAURA CONDO ASSN INC",
+  "county": "Dade",
+  "units": 103,
+  "projects": 1,
+  "recorded": "07/07/1972",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "20170041186X",
+    "status": "Lapsed",
+    "fileDate": "2017-02-27",
+    "exp": "2022-02-27",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "U.S. CENTURY BANK"
+    ],
+    "debtorAddr": "13883 SW 84TH STREET",
+    "city": "MIAMI"
+   }
+  ]
+ },
+ {
+  "ma": "MA00025148",
+  "name": "VENETIA GARDENS CONDO ASSN INC",
+  "county": "Dade",
+  "units": 264,
+  "projects": 1,
+  "recorded": "06/23/2003",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "200706017135",
+    "status": "Lapsed",
+    "fileDate": "2007-07-12",
+    "exp": "2017-07-12",
+    "docType": "UCC1",
+    "events": 2,
+    "secured": [
+     "BRANCH BANKING AND TRUST COMPANY"
+    ],
+    "debtorAddr": "7953 NW 53RD ST TIMBERLAKE MANAGEMENT",
+    "city": "DORAL"
+   }
+  ]
+ },
+ {
+  "ma": "MA00020655",
+  "name": "DORAL HOUSE 1 CONDO ASSOC INC",
+  "county": "Dade",
+  "units": 104,
+  "projects": 1,
+  "recorded": "02/08/1994",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00001355",
+  "name": "CEDAR GLENN CONDO APTS, INC",
+  "county": "Dade",
+  "units": 106,
+  "projects": 1,
+  "recorded": "01/01/1974",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "200304075459",
+    "status": "Lapsed",
+    "fileDate": "2003-05-29",
+    "exp": "2008-05-29",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "KISLAK NATIONAL BANK, A NATIONAL BANKING ASSOCIATION"
+    ],
+    "debtorAddr": "671 NE 195 STREET",
+    "city": "NORTH MIAMI BEACH"
+   },
+   {
+    "ucc": "20070551061X",
+    "status": "Lapsed",
+    "fileDate": "2007-05-10",
+    "exp": "2012-05-10",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "BANCO POPULAR NORTH AMERICA"
+    ],
+    "debtorAddr": "671 NE 195 ST",
+    "city": "NORTH MIAMI BEACH"
+   },
+   {
+    "ucc": "20100314309X",
+    "status": "Lapsed",
+    "fileDate": "2010-09-01",
+    "exp": "2015-09-01",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "TCF EQUIPMENT FINANCE, INC."
+    ],
+    "debtorAddr": "671 NE 195 STREET",
+    "city": "NORTH MIAMI BEAH"
+   },
+   {
+    "ucc": "201504534539",
+    "status": "Lapsed",
+    "fileDate": "2015-07-28",
+    "exp": "2025-07-28",
+    "docType": "UCC1",
+    "events": 2,
+    "secured": [
+     "BANCO POPULAR NORTH AMERICA"
+    ],
+    "debtorAddr": "671 NORTHEAST 195TH STREET",
+    "city": "MIAMI"
+   }
+  ]
+ },
+ {
+  "ma": "MA00015672",
+  "name": "COURTYARDS OF THE GROVE CONDO ASSN",
+  "county": "Dade",
+  "units": 114,
+  "projects": 1,
+  "recorded": "03/10/1980",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "940000205530",
+    "status": "Lapsed",
+    "fileDate": "1994-10-10",
+    "exp": "1999-10-10",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "COCONUT GROVE BANK"
+    ],
+    "debtorAddr": "3240 MARY ST",
+    "city": "MIAMI"
+   },
+   {
+    "ucc": "200200781780",
+    "status": "Lapsed",
+    "fileDate": "2002-04-03",
+    "exp": "2007-04-03",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "BANKATLANTIC"
+    ],
+    "debtorAddr": "12079 S.W. 131 AVENUE",
+    "city": "MIAMI"
+   },
+   {
+    "ucc": "201400650508",
+    "status": "Lapsed",
+    "fileDate": "2014-01-28",
+    "exp": "2019-01-28",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "LANDMARK BANK, N.A."
+    ],
+    "debtorAddr": "5805 BLUE LAGOON DRIVE SUITE 310",
+    "city": "MIAMI"
+   },
+   {
+    "ucc": "201900091370",
+    "status": "Filed",
+    "fileDate": "2019-11-06",
+    "exp": "2029-11-06",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "POPULAR BANK"
+    ],
+    "debtorAddr": "3242 MARY STREET ASSOCIATION OFFICE, 2ND FLOOR SOUTH BUILDING",
+    "city": "MIAMI"
+   }
+  ]
+ },
+ {
+  "ma": "MA00012268",
+  "name": "RICHMOND E CONDO ASSN, INC",
+  "county": "Broward",
+  "units": 56,
+  "projects": 1,
+  "recorded": "10/17/1977",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "202202624443",
+    "status": "Filed",
+    "fileDate": "2022-08-12",
+    "exp": "2027-08-12",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "VALLEY NATIONAL BANK"
+    ],
+    "debtorAddr": "135 RICHMOND E",
+    "city": "DEERFIELD BEACH"
+   }
+  ]
+ },
+ {
+  "ma": "MA63783",
+  "name": "VILLA MEDICI ASSN, INC",
+  "county": "Broward",
+  "units": 118,
+  "projects": 1,
+  "recorded": "12/14/2004",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "201401650374",
+    "status": "Lapsed",
+    "fileDate": "2014-06-19",
+    "exp": "2019-06-19",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "MARLIN BUSINESS BANK"
+    ],
+    "debtorAddr": "1033 NE 17 WAY",
+    "city": "FORT LAUDERDALE"
+   },
+   {
+    "ucc": "20230264878X",
+    "status": "Filed",
+    "fileDate": "2023-09-27",
+    "exp": "2028-09-27",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "BARRINGTON BANK & TRUST COMPANY, N.A."
+    ],
+    "debtorAddr": "1033 NE 17TH WAY",
+    "city": "FORT LAUDERDALE"
+   }
+  ]
+ },
+ {
+  "ma": "MA00007185",
+  "name": "SUNRISE VILLAS CONDO NO 4 ASSOC",
+  "county": "Broward",
+  "units": 6,
+  "projects": 1,
+  "recorded": "01/01/1963",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00006363",
+  "name": "ISLEWOOD B CONDO ASSN INC",
+  "county": "Broward",
+  "units": 24,
+  "projects": 1,
+  "recorded": "04/01/1977",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00003709",
+  "name": "ADMIRALTY TOWERS CONDO ASSN INC",
+  "county": "Broward",
+  "units": 175,
+  "projects": 1,
+  "recorded": "05/12/1970",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "200407699439",
+    "status": "Lapsed",
+    "fileDate": "2004-08-20",
+    "exp": "2014-08-20",
+    "docType": "UCC1",
+    "events": 2,
+    "secured": [
+     "KISLAK NATIONAL BANK, A NATIONAL BANKING ASSOCIATION"
+    ],
+    "debtorAddr": "750 N OCEAN BOULEVARD",
+    "city": "POMPANO BEACH"
+   },
+   {
+    "ucc": "201208027776",
+    "status": "Lapsed",
+    "fileDate": "2012-12-12",
+    "exp": "2022-12-12",
+    "docType": "UCC1",
+    "events": 2,
+    "secured": [
+     "BANCO POPULAR NORTH AMERICA"
+    ],
+    "debtorAddr": "C/O LION PROPERTY MANAGEMENT PO BOX 8463",
+    "city": "CORAL SPRINGS"
+   },
+   {
+    "ucc": "201909737966",
+    "status": "Filed",
+    "fileDate": "2019-09-24",
+    "exp": "2029-09-24",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "POPULAR BANK"
+    ],
+    "debtorAddr": "750 NORTH OCEAN BOULEVARD",
+    "city": "POMPANO BEACH"
+   },
+   {
+    "ucc": "202300941609",
+    "status": "Filed",
+    "fileDate": "2023-04-07",
+    "exp": "2028-04-07",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "POPULAR BANK"
+    ],
+    "debtorAddr": "750 NORTH OCEAN BOULEVARD",
+    "city": "POMPANO BEACH"
+   },
+   {
+    "ucc": "202602914051",
+    "status": "Filed",
+    "fileDate": "2026-09-18",
+    "exp": "2031-09-18",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "POPULAR BANK"
+    ],
+    "debtorAddr": "C/O CASTLE GROUP 750 N. OCEAN BLVD.",
+    "city": "POMPANO BEACH"
+   }
+  ]
+ },
+ {
+  "ma": "MA00015385",
+  "name": "KAPA WOOD CONDO, INC.",
+  "county": "Broward",
+  "units": 4,
+  "projects": 1,
+  "recorded": "10/27/1983",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00008784",
+  "name": "YORKDALE'S CARALLTON ISLE ASSOCIATION INC",
+  "county": "Broward",
+  "units": 29,
+  "projects": 1,
+  "recorded": "01/01/1969",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "202200402274",
+    "status": "Filed",
+    "fileDate": "2022-02-07",
+    "exp": "2027-02-07",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "TRUIST BANK"
+    ],
+    "debtorAddr": "419 GOLDEN ISLES DR.",
+    "city": "HALLANDALE BEACH"
+   },
+   {
+    "ucc": "202503014508",
+    "status": "Filed",
+    "fileDate": "2025-07-25",
+    "exp": "2030-07-25",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "TRUIST BANK"
+    ],
+    "debtorAddr": "419 GOLDEN ISLES DR",
+    "city": "HALLANDALE BEACH"
+   }
+  ]
+ },
+ {
+  "ma": "MA00011281",
+  "name": "FARNHAM H CONDO ASSN CENTURY VILLAGE",
+  "county": "Broward",
+  "units": 24,
+  "projects": 1,
+  "recorded": "07/08/1974",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00003213",
+  "name": "HARWOOD J CONDO ASSN, INC",
+  "county": "Broward",
+  "units": 24,
+  "projects": 1,
+  "recorded": "08/27/1974",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00008692",
+  "name": "SAVOY EAST ASSN INC",
+  "county": "Broward",
+  "units": 48,
+  "projects": 1,
+  "recorded": "06/14/1972",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00004646",
+  "name": "DURHAM A CONDO. ASSN. INC.",
+  "county": "Broward",
+  "units": 96,
+  "projects": 1,
+  "recorded": "01/01/1975",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "200809002688",
+    "status": "Lapsed",
+    "fileDate": "2008-08-22",
+    "exp": "2013-08-22",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "COLONIAL BANK, N.A."
+    ],
+    "debtorAddr": "2021 DURHAM A",
+    "city": "DEERFIELD BEACH"
+   }
+  ]
+ },
+ {
+  "ma": "MA00014266",
+  "name": "FLANDERS C CONDO ASSN INC",
+  "county": "Broward",
+  "units": 48,
+  "projects": 1,
+  "recorded": "05/06/1977",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00000505",
+  "name": "FAIRWAYS RIVIERA NORTH ASSN INC",
+  "county": "Broward",
+  "units": 91,
+  "projects": 1,
+  "recorded": "02/25/1970",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "920000139510",
+    "status": "Lapsed",
+    "fileDate": "1992-07-10",
+    "exp": "1997-07-10",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "BARNETT BANK OF SOUTH FLORIDA NA"
+    ],
+    "debtorAddr": "250 DIPLOMAT PKY",
+    "city": "HALLANDALE"
+   },
+   {
+    "ucc": "200602415444",
+    "status": "Lapsed",
+    "fileDate": "2006-04-19",
+    "exp": "2021-04-19",
+    "docType": "UCC1",
+    "events": 3,
+    "secured": [
+     "BANCO POPULAR NORTH AMERICA"
+    ],
+    "debtorAddr": "8211 WEST BROWARD BOULEVARD SUITE PH-1",
+    "city": "PLANTATION"
+   },
+   {
+    "ucc": "20240264574X",
+    "status": "Filed",
+    "fileDate": "2024-10-04",
+    "exp": "2029-10-04",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "POPULAR BANK"
+    ],
+    "debtorAddr": "400 DIPLOMAT PARKWAY",
+    "city": "HALLANDALE"
+   }
+  ]
+ },
+ {
+  "ma": "MA00012791",
+  "name": "FAIRBANKS NORTH CONDOMINIUM ASSOC., INC.",
+  "county": "Broward",
+  "units": 32,
+  "projects": 1,
+  "recorded": "11/10/1964",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "200603778141",
+    "status": "Lapsed",
+    "fileDate": "2006-09-29",
+    "exp": "2011-09-29",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "U.S. SMALL BUSINESS ADMINISTRATION"
+    ],
+    "debtorAddr": "1111 NORTH RIVERSIDE DRIVE",
+    "city": "POMPANO BEACH"
+   }
+  ]
+ },
+ {
+  "ma": "MA00015422",
+  "name": "VILLA MAR ASSN INC",
+  "county": "Broward",
+  "units": 14,
+  "projects": 1,
+  "recorded": "09/24/1971",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00014115",
+  "name": "PANAMA APTS INC",
+  "county": "Broward",
+  "units": 10,
+  "projects": 1,
+  "recorded": "05/12/1978",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00013363",
+  "name": "CEDAR LANDING AT JACARANDA ASSOC. INC.",
+  "county": "Broward",
+  "units": 58,
+  "projects": 1,
+  "recorded": "03/23/1979",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00015056",
+  "name": "PINEWOOD CONDO APTS INC",
+  "county": "Broward",
+  "units": 36,
+  "projects": 1,
+  "recorded": "12/06/1971",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00006292",
+  "name": "GARDEN ISLE VILLAS CONDO ASSOC.",
+  "county": "Broward",
+  "units": 32,
+  "projects": 1,
+  "recorded": "01/01/1979",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "200604133438",
+    "status": "Lapsed",
+    "fileDate": "2006-11-13",
+    "exp": "2011-11-13",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "BANKATLANTIC"
+    ],
+    "debtorAddr": "308 SE 10TH AVENUE",
+    "city": "POMPANO"
+   },
+   {
+    "ucc": "202202062455",
+    "status": "Filed",
+    "fileDate": "2022-06-23",
+    "exp": "2027-06-23",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "SEACOAST NATIONAL BANK"
+    ],
+    "debtorAddr": "C/O APMG 1711 WORTHINGTON RD, STE 103",
+    "city": "WEST PALM BEACH"
+   },
+   {
+    "ucc": "202602130174",
+    "status": "Filed",
+    "fileDate": "2026-07-23",
+    "exp": "2031-07-23",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "WESTERN ALLIANCE BANK"
+    ],
+    "debtorAddr": "321 SE 11TH AVENUE",
+    "city": "POMPANO BEACH"
+   }
+  ]
+ },
+ {
+  "ma": "MA00005747",
+  "name": "UPMINSTER B CONDO ASSN INC CENTURY VILLAGE EAST",
+  "county": "Broward",
+  "units": 24,
+  "projects": 1,
+  "recorded": "08/02/1976",
+  "stratum": "random",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00000622",
+  "name": "SEASONS CONDO ASSN OF FT LAUDERDALE INC THE",
+  "county": "Broward",
+  "units": 134,
+  "projects": 1,
+  "recorded": "01/13/1981",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00004445",
+  "name": "TIVOLI TRACE CONDO ASSN INC",
+  "county": "Broward",
+  "units": 184,
+  "projects": 1,
+  "recorded": "07/23/1986",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "202501570039",
+    "status": "Filed",
+    "fileDate": "2025-05-28",
+    "exp": "2030-05-28",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "PACIFIC PREMIER BANK, N.A."
+    ],
+    "debtorAddr": "3540 US 78 STE., 104",
+    "city": "LOGANVILLE"
+   }
+  ]
+ },
+ {
+  "ma": "MA00005057",
+  "name": "COLONY POINT 3 CONDO ASSN INC",
+  "county": "Broward",
+  "units": 110,
+  "projects": 1,
+  "recorded": "01/01/1980",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00023891",
+  "name": "PRESERVE AT WALNUT CREEK CONDO ASSN INC",
+  "county": "Broward",
+  "units": 200,
+  "projects": 1,
+  "recorded": "05/03/2001",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "200808329551",
+    "status": "Lapsed",
+    "fileDate": "2008-05-16",
+    "exp": "2013-05-16",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "BRANCH BANKING AND TRUST COMPANY"
+    ],
+    "debtorAddr": "C/O ALLIANCE PROPERTY SYSTEMS 8360 W OAKLAND PARK BLVD. #301",
+    "city": "SUNRISE"
+   }
+  ]
+ },
+ {
+  "ma": "MA00009095",
+  "name": "GARDEN-AIRE VILLAGE CONDO, INC.",
+  "county": "Broward",
+  "units": 128,
+  "projects": 1,
+  "recorded": "07/01/1968",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "200900914619",
+    "status": "Lapsed",
+    "fileDate": "2009-07-22",
+    "exp": "2014-07-22",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "BRANCH BANKING AND TRUST COMPANY"
+    ],
+    "debtorAddr": "2601 NE 14TH STREET",
+    "city": "POMPANO BEACH"
+   }
+  ]
+ },
+ {
+  "ma": "MA00003574",
+  "name": "ROYAL PARK GARDENS CONDO #1 ASSN",
+  "county": "Broward",
+  "units": 171,
+  "projects": 1,
+  "recorded": "01/01/1973",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00024371",
+  "name": "COURTYARDS AT NAUTICA CONDO ASSN INC",
+  "county": "Broward",
+  "units": 336,
+  "projects": 4,
+  "recorded": "05/09/2002",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "200602584823",
+    "status": "Lapsed",
+    "fileDate": "2006-05-08",
+    "exp": "2011-05-08",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "BANCO POPULAR NORTH AMERICA"
+    ],
+    "debtorAddr": "1941 NW 150TH AVENUE",
+    "city": "PEMBROKE PINES"
+   },
+   {
+    "ucc": "202202873841",
+    "status": "Filed",
+    "fileDate": "2022-09-02",
+    "exp": "2027-09-02",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "U.S. CENTURY BANK"
+    ],
+    "debtorAddr": "C/O REALMANAGE 9050 PINES BLVD., SUITE 480",
+    "city": "PEMBROKE PINES"
+   }
+  ]
+ },
+ {
+  "ma": "MA00003969",
+  "name": "CYPRESS CLUB CONDO INC.",
+  "county": "Broward",
+  "units": 256,
+  "projects": 1,
+  "recorded": "01/01/1972",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00011079",
+  "name": "DESOTO PARK CONDO ASSN INC",
+  "county": "Broward",
+  "units": 549,
+  "projects": 1,
+  "recorded": "12/04/1974",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "202202947807",
+    "status": "Filed",
+    "fileDate": "2022-09-12",
+    "exp": "2027-09-12",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "POPULAR BANK"
+    ],
+    "debtorAddr": "75 I THREE ISLAND BLVD",
+    "city": "HALLANDALE"
+   }
+  ]
+ },
+ {
+  "ma": "MA00001840",
+  "name": "GRANADA HOUSE ASSN INC",
+  "county": "Broward",
+  "units": 152,
+  "projects": 1,
+  "recorded": "11/25/1970",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "201402101897",
+    "status": "Lapsed",
+    "fileDate": "2014-08-28",
+    "exp": "2024-08-28",
+    "docType": "UCC1",
+    "events": 2,
+    "secured": [
+     "1ST UNITED BANK, A FLORIDA BANKING CORPORATION"
+    ],
+    "debtorAddr": "C/O INTEGRITY PROPERTY MANAGEMENT 5665 CORAL RIDGE DRIVE",
+    "city": "CORAL SPRINGS"
+   },
+   {
+    "ucc": "202200332945",
+    "status": "Filed",
+    "fileDate": "2022-02-01",
+    "exp": "2027-02-01",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "VALLEY NATIONAL BANK"
+    ],
+    "debtorAddr": "C/O ANGEL PROPERTY MANAGEMENT & REAL ESTATE",
+    "city": "TAMARAC"
+   }
+  ]
+ },
+ {
+  "ma": "MA00020580",
+  "name": "IVANHOE EAST AT CENTURY VLG CONDO #111 ASSN INC",
+  "county": "Broward",
+  "units": 280,
+  "projects": 1,
+  "recorded": "07/21/1992",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00001963",
+  "name": "DELPHI TOWERS CONDO ASSN INC",
+  "county": "Broward",
+  "units": 106,
+  "projects": 1,
+  "recorded": "01/01/1974",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00025079",
+  "name": "PINE CREST VILLAGE I CONDO ASSOC., INC.",
+  "county": "Broward",
+  "units": 139,
+  "projects": 1,
+  "recorded": "04/07/2003",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "202402694627",
+    "status": "Filed",
+    "fileDate": "2024-10-10",
+    "exp": "2029-10-10",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "FIRST-CITIZENS BANK & TRUST COMPANY"
+    ],
+    "debtorAddr": "C/O FIRSTSERVICES FINANCIAL INC, 151 NE 16TH AVE",
+    "city": "FT. LAUDERDALE"
+   }
+  ]
+ },
+ {
+  "ma": "MA00003134",
+  "name": "PALM SPRINGS III CONDO ASSN INC",
+  "county": "Broward",
+  "units": 348,
+  "projects": 1,
+  "recorded": "10/16/1978",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "200601990291",
+    "status": "Filed",
+    "fileDate": "2006-02-28",
+    "exp": "2031-02-28",
+    "docType": "UCC1",
+    "events": 4,
+    "secured": [
+     "BANCO POPULAR NORTH AMERICA"
+    ],
+    "debtorAddr": "7390 NW 18 STREET",
+    "city": "MARGATE"
+   },
+   {
+    "ucc": "201309037122",
+    "status": "Lapsed",
+    "fileDate": "2013-05-16",
+    "exp": "2018-05-16",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "LM FUNDING, LLC."
+    ],
+    "debtorAddr": "7390 NW 18TH ST",
+    "city": "MARGATE"
+   },
+   {
+    "ucc": "202504196081",
+    "status": "Filed",
+    "fileDate": "2025-11-10",
+    "exp": "2030-11-10",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "WESTERN ALLIANCE BANK "
+    ],
+    "debtorAddr": "7390 NW 18TH ST",
+    "city": "MARGATE "
+   }
+  ]
+ },
+ {
+  "ma": "MA68361",
+  "name": "COLONNADE RESIDENCES CONDO ASSN INC",
+  "county": "Broward",
+  "units": 390,
+  "projects": 1,
+  "recorded": "10/02/2006",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA72661",
+  "name": "CIRC RESIDENCES CONDO ASSN INC",
+  "county": "Broward",
+  "units": 382,
+  "projects": 1,
+  "recorded": "02/20/2025",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00007249",
+  "name": "PARADISE VILLAS CONDO ASSOC",
+  "county": "Broward",
+  "units": 132,
+  "projects": 1,
+  "recorded": "12/07/1979",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "990000283554",
+    "status": "Lapsed",
+    "fileDate": "1999-12-17",
+    "exp": "2004-12-17",
+    "docType": "UCC1",
+    "events": 2,
+    "secured": [
+     "KISLAK NATIONAL BANK"
+    ],
+    "debtorAddr": "501 BLUE HERON DRIVE",
+    "city": "HALLANDALE"
+   },
+   {
+    "ucc": "200100074864",
+    "status": "Lapsed",
+    "fileDate": "2001-04-05",
+    "exp": "2006-04-05",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "BANKUNITED FSB"
+    ],
+    "debtorAddr": "601 BLUE HERON DR #322-A",
+    "city": "HALLANDALE"
+   },
+   {
+    "ucc": "201805203914",
+    "status": "Filed",
+    "fileDate": "2018-05-14",
+    "exp": "2028-05-14",
+    "docType": "UCC1",
+    "events": 3,
+    "secured": [
+     "TRUIST BANK, FORMERLY KNOWN AS BRANCH BANKING AND TRUST COMPANY"
+    ],
+    "debtorAddr": "501 BLUE HERON DR APT 322A",
+    "city": "HALLANDALE BEACH"
+   }
+  ]
+ },
+ {
+  "ma": "MA00011795",
+  "name": "MANOR GROVE VILLAGE ONE, INC.",
+  "county": "Broward",
+  "units": 152,
+  "projects": 1,
+  "recorded": "11/25/1970",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "200602355581",
+    "status": "Lapsed",
+    "fileDate": "2006-04-12",
+    "exp": "2016-04-12",
+    "docType": "UCC1",
+    "events": 2,
+    "secured": [
+     "SUN TRUST BANK"
+    ],
+    "debtorAddr": "12 NE 19TH COURT A221",
+    "city": "WILTON MANOR"
+   },
+   {
+    "ucc": "201805288170",
+    "status": "Lapsed",
+    "fileDate": "2018-05-21",
+    "exp": "2023-05-21",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "IBERIABANK"
+    ],
+    "debtorAddr": "3049 NORTH FEDERAL HWY",
+    "city": "FORT LAUDERDALE"
+   },
+   {
+    "ucc": "201805310397",
+    "status": "Lapsed",
+    "fileDate": "2018-05-23",
+    "exp": "2023-05-23",
+    "docType": "UCC1",
+    "events": 0,
+    "secured": [
+     "IBERIABANK"
+    ],
+    "debtorAddr": "3049 NORTH FEDERAL HWY",
+    "city": "FORT LAUDERDALE"
+   }
+  ]
+ },
+ {
+  "ma": "MA65978",
+  "name": "REGENT PARK CONDO ASSN INC",
+  "county": "Broward",
+  "units": 253,
+  "projects": 1,
+  "recorded": "06/20/2005",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": []
+ },
+ {
+  "ma": "MA00004773",
+  "name": "TRELLISES ASSN, INC",
+  "county": "Broward",
+  "units": 131,
+  "projects": 10,
+  "recorded": "06/30/1977",
+  "stratum": "100plus",
+  "n_rows_returned": 20,
+  "hits": [
+   {
+    "ucc": "980000104662",
+    "status": "Lapsed",
+    "fileDate": "1998-05-13",
+    "exp": "2003-05-13",
+    "docType": "UCC1",
+    "events": 1,
+    "secured": [
+     "COLONIAL BANK"
+    ],
+    "debtorAddr": "9703 NEW RIVER CORAL ROAD",
+    "city": "PLANTATION"
+   },
+   {
+    "ucc": "201105910987",
+    "status": "Filed",
+    "fileDate": "2011-12-29",
+    "exp": "2026-12-29",
+    "docType": "UCC1",
+    "events": 3,
+    "secured": [
+     "BANCO POPULAR NORTH AMERICA"
+    ],
+    "debtorAddr": "9731 N. NEW RIVER CANAL ROAD",
+    "city": "PLANTATION"
+   }
+  ]
+ }
+]

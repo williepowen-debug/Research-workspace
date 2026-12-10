@@ -296,3 +296,14 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-08T12:23:52-05:00	SIG-W-20261208-011	noted	INBOX_WALTER	Toll names Florida stronger (call summary); HOMER packet 12/08 frames it as weak evidence on FL whole, fair on top tier -> KB ML-CORAL-233
 2026-12-08T12:23:52-05:00	SIG-W-20261208-014	noted	INBOX_WALTER	row 6 Governor's office circulating Amendment 3 implementing drafts (snippet) -> KB ML-CORAL-233; feeds 3/2/2027 session row
 2026-12-08T21:20:50-05:00	SIG-W-20261208-022	noted	INBOX_WALTER	row 16 Brevard school closures/layoffs on budget shortfall (titles) -> KB ML-CORAL-236, rival: enrollment not Amendment 3 (schools excluded); rate decreases already ML-CORAL-234; other 21 rows other desks'
+2026-12-10T09:18:37-05:00	SIG-W-20261208-026	noted	INBOX_WALTER	row 4 Cocoa 17.33 above homes line, superseded by 12/10 gauge read (STATUS_DETAIL AX3); other rows other desks'
+2026-12-10T09:18:37-05:00	SIG-W-20261209-001	noted	INBOX_WALTER	row 1 St. Johns warnings, NWS rain may slow the fall -> KB ML-CORAL-240; no new record
+2026-12-10T09:18:37-05:00	SIG-W-20261209-003	info-only	INBOX_WALTER	row 26 flood standing state; no CORAL item otherwise
+2026-12-10T09:18:37-05:00	SIG-W-20261209-006	info-only	INBOX_WALTER	NAR Nov EHS 3.49M (HOMER-graded); national, no CORAL grade
+2026-12-10T09:18:37-05:00	SIG-W-20261209-007	noted	INBOX_WALTER	FOMC +25bp, higher 2027 dot: mortgage-rate path for the FL housing read -> KB ML-CORAL-240
+2026-12-10T09:18:37-05:00	SIG-W-20261209-012	noted	INBOX_WALTER	row 17 Kissimmee 309-unit $70.5M bridge loan into CRE CLO -> KB ML-CORAL-240 combo:CORAL/fl-multifamily; row 27 flood unchanged
+2026-12-10T09:18:37-05:00	SIG-W-20261209-014	info-only	INBOX_WALTER	row 2 St. Johns warnings reissued, no new record; Texas CRE case not CORAL's
+2026-12-10T09:18:37-05:00	SIG-W-20261210-001	acted	INBOX_WALTER	source re-check: Broward records stopped for good (used: lender sample on UCC instead); dos.fl.gov open, files.floridados.gov test is MARCO's per PROME
+2026-12-10T09:18:37-05:00	SIG-W-20261210-002	noted	INBOX_WALTER	Cocoa 17.24 ft 04:15Z; superseded by 13:15Z 17.21 read (STATUS_DETAIL AX3)
+2026-12-10T09:18:37-05:00	SIG-W-20261210-004	noted	INBOX_WALTER	row 5 super El Nino title (AEOLUS's); row 7 Cocoa 17.21 matches CORAL's read -> KB ML-CORAL-240
+2026-12-10T09:18:37-05:00	2026-12-10_from-AEOLUS_cpc-enso-12-10-strength-unchanged	noted	INBOX_LEGACY	AEOLUS: CPC strong El Nino likely through JFM; wet-winter lean stands -> KB ML-CORAL-240; no reply owed (re-size figure sent by packet)
