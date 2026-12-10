@@ -188,3 +188,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-10T09:08ET	SIG-W-20261209-014	info-only	INBOX_WALTER	Row 2 flood unchanged (no new record); row 1 not AEOLUS.
 2026-12-10T09:08ET	SIG-W-20261210-001	acted	INBOX_WALTER	Artemis ordinary read 09:05 ET: Cloudflare challenge, STOPPED for good (KB-374); recipes marked in hurricane/ and wildfire/SOURCES.md; packet to WALTER; PROME memo GAPS.
 2026-12-10T09:08ET	SIG-W-20261210-002	noted	INBOX_WALTER	Flood closeout re-read (Cocoa 17.24 above 17.2, Sanford 8.8, Astor 4.06) KB-373.
+2026-12-10T09:10ET	SIG-W-20261210-004	noted	INBOX_WALTER	Arrived 09:05 ET mid-session; rows 5 (BBC super El Nino title) and 7 (Cocoa 17.21 vs 17.2) logged KB-AEO-375; rest not AEOLUS.
