@@ -97,7 +97,7 @@ Copy this into `setups/YYYY-MM-DD_<ticker>_<structure>.md` for every actionable 
 
 ## 8b. Trigger forecast — REQUIRED for future cards with a dated falsifier (WQ-493 A)
 Write all four fields BEFORE the outcome:
-- **Trigger event:** [one clearly defined event, in one sentence]
+- **Trigger event:** [one clearly defined event, in one sentence. It carries every "Do NOT trade if" line of §2, or names the line it omits. CAL-0019, 2026-12-10: written without the card's odds line, it graded 1 on price while the card was void on that line.]
 - **Deadline:** [the falsifier date, including time/timezone when relevant]
 - **Resolution basis:** [the observation that decides the event and the exact source/locator]
 - **Probability:** [one number from 0 to 1 that the trigger fires before the deadline; label a subjective estimate "subjective"; name the model for a model-derived estimate]
