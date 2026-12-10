@@ -1,6 +1,6 @@
 {
   "boot_step_range": "RED:0-9e",
-  "declared_on": "2026-12-05",
+  "declared_on": "2026-12-10",
   "desk": "RED",
   "hashes": {
     "AGENTS/RED/CLAUDE.md": "4a6ed58ed56de8c688c55ecad45fca26315e9199a4d0006089589c77e9853bb3",
@@ -13,7 +13,7 @@
     "AGENTS/RED/scripts/schema_check.py": "a3dabbba359ba2a2e30079010f1688ac50f9bd0e4498b52cf7c2207b45631538",
     "AGENTS/RED/scripts/status_mirrors.py": "cb58ccc4f4d87a6aa5159fda2f376e76e1a685d078ef5235e91cfbd82c2f79e8",
     "AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md": "74603baff6d688742beb400ce2f08d47692aeedec90119a0abe5f7f2397dd7fe",
-    "CLAUDE.md": "4bc61e7f1356dc9e4eb32e39f6f744265a5477fcefeaf4a435cdff09c14020af",
+    "CLAUDE.md": "d41452ef25bf181365b6d1085a3709990e63613b585f98547d8d22a273824700",
     "FORGE/tools/market-data/fetch.py": "fce4cd1215edfcd5cc5d035b61e20ff1d6bdf34365d066f5f6699e27e3baed4a",
     "scripts/corrections_boot_check.py": "a749691422abaa51afdf4c57f3f715910211e81e6312aa824c633e8782cf6d04",
     "scripts/ledger_staleness.py": "bfff9fd5f281e373791bcee230700398a0f4c18fe5cc273d4b12b8ac63f1931e"
@@ -204,6 +204,13 @@
       "moved": [
         "CLAUDE.md",
         "FORGE/tools/market-data/fetch.py"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "note": "S80 12/10: root CLAUDE.md WQ-860 B amendment (SEC contact exception) read whole via the bounded reader this session; no RED rule affected",
+      "moved": [
+        "CLAUDE.md"
       ]
     }
   ],

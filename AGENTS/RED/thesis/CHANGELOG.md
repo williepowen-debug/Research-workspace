@@ -4,6 +4,13 @@
 
 ---
 
+## S80 — 2026-12-10 09:1x ET (from `date`; desktop, PROME prome-82 due-row wake, D:L1455 / L949 / L1561) — **NO HYPOTHESIS WEIGHT MOVED (post-CPI discretionary re-derivation ran and held). HOLD 72 · net-bear 68. One prediction resolved; one challenge letter revised by Will's ruling.**
+
+- **FT-08 / RED-28:** Old view: "3.66 at Oct; exits at 12/10 only on Nov core ≤0.0; RED-28 18%." New view: "Nov core +0.2 (+0.245, api.bls.gov 09:04 ET), Sep/Oct unrevised; 3-mo 3.25 Table A, 3.56 index: FT-08 HOLDS; RED-28 EVENT FALSE, CORRECT (modal 82pct). The January print exits only on Dec core ≤0.1."
+- **Re-derivation (owed after the CPI):** Old view: "Stag 33 · Managed 25 · Acute 20 · War 15 · Soft 4 · Rescue 3; next run after the 12/10 CPI." New view: "the same weights, DISCRETIONARY hold: CPI tree II pre-stated none on CPI alone and the −1 Stag allowance is not taken (3-mo still 3.25, Fed's 2027 core PCE up to 2.7, two more hikes in the dots); FOMC 12/09 branch A (2027 dot 4.625) pre-stated none; the Nvidia 10-Q nets to none on the AI-supplier root; Class 8 orders not taken alone." Report § 5.
+- **CHG-RED-057:** Old view (S78/S79-e): "MODERATE; a tenant-backed campus loan is HELD pending WQ-871." New view: "MODERATE unchanged at the 10-Q (O3 SPLIT: Nvidia states a new guarantee-accounting policy, 'initial fair value attributable to a related commercial agreement', $450M asset, no related counterparty); WQ-871 A encoded as Revision 1 (tenant-backed AI campus loans count; label unsold-bank-loan vs borrower-losing-funding; reporting limits kept); Nscale Monarch pause logged as CLAIM, a borrower failing to obtain funding, not a stall on the letter."
+- Report: `reports/2026-12-10_S80_CPI_10Q_FOMC_grades_and_WQ871_encode.md`.
+
 ## S79-d — 2026-12-08 15:4x ET (from `date`; desktop, Will's "go" after the owed-work sweep) — **RECESSION NUMBER 4–12% → 2–8%. No hypothesis weight moved; HOLD 72 · net-bear 68 unchanged.**
 
 - **P(NBER recession beginning in calendar 2026):** Old view (S60 11/06): "4–12%, two forces straddle it; re-derive at the 12/04 jobs report." New view: "2–8%, no point estimate. With 23 days left the number is a dating question: payrolls peaked in October on this vintage (Nov −6K, 3-mo 47K; BLS 12/04 via LABOR) and HY 363, CCC 1,364 [12/07] still meet the 9/6 table's credit clause, against claims 181K [w/e 11/28], U-3 4.0 and T10Y3M +0.67 [12/04]." The re-derivation was owed since 12/04 and missed at S76-b; found at the S79-b sweep. Crowd (PM 2.8, Kalshi 3.0, different definitions) read after the judgment. KB-RED-092.

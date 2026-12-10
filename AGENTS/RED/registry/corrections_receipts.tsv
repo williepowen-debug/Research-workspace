@@ -154,3 +154,5 @@ receipt_date	correction_id	action	note
 2026-12-06T03:03Z	COR-20261205-05	NO-OP	scope=no RED surface carries the 9 to 11 bps five-bank range (grep of AGENTS/RED md and tsv, 2026-12-05 S78); 
 2026-12-08T14:15Z	COR-20261207-05	NO-OP	scope=no RED surface carries the Huang hearing calendar, noted in the S79 board_log only; 
 2026-12-08T14:15Z	COR-20261207-10	NO-OP	scope=no RED surface carries the 11/22 hull names, the STATUS War row cites Iran's 11/1 Sinokor notice and is unaffected; 
+2026-12-10T14:12Z	COR-20261208-20	NO-OP	scope=RED carries no live claim on Riyadh tower hits, only a processed ORACLE packet (a record), and War 15 was not argued on card 010; 
+2026-12-10T14:12Z	COR-20261208-24	NO-OP	scope=RED carries no live claim on the Kingdom Tower figures and War 15 was not argued on card 019, FALCON owns the kinetic grade; 

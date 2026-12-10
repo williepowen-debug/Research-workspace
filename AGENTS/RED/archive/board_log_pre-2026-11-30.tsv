@@ -1,0 +1,21 @@
+# FROZEN - rows rotated VERBATIM from board_log.tsv by scripts/board_log_append.py --rotate; read-only history. boot.py section 5 reads this file.
+timestamp_read	signal_id	disposition	source	notes
+2026-11-29T22:58:07-05:00	SIG-W-20261129-015	noted	BOARD	S72: Houthi gas-plant claims CLAIM ONLY (FALCON); ML-RED-343 associated-gas coupling question, packet FALCON
+2026-11-29T22:58:07-05:00	SIG-W-20261129-007	noted	BOARD	S72: St. Johns records; into the Florida counter-case input list (CORAL confirmed at NWPS 21:30 ET 11/29)
+2026-11-29T22:58:07-05:00	SIG-W-20261130-002	noted	BOARD	S72: St. Johns NWS 19:35 ET update; Florida input list
+2026-11-29T22:58:07-05:00	SIG-W-20261129-008	info-only	BOARD	S72: United Fidelity bookmarks; title triage; REGINALD and DEWEY own; KB-RED-110 already carries the failure
+2026-11-30T01:05:45-05:00	2026-11-23_from-PROME_florida-flood-argue-the-other-side	acted	INBOX_GENERAL	S73: counter-case written, reports/2026-11-30_S73_florida-flood-counter-case.md; memo PROME/inbox/2026-11-30_from-RED_flood-argue-the-other-side.md (D:L1316)
+2026-11-30T01:05:45-05:00	2026-11-29_from-PROME_WQ-760-RULED-B	acted	INBOX_GENERAL	S73: precondition met (re-read done, corrected 00:58 ET 11/30); case argued on the corrected base
+2026-11-30T01:05:45-05:00	2026-11-29_from-PROME_florida-flood-reread-done	acted	INBOX_GENERAL	S73: superseded where it differs by the 11/30 corrected packet; A4 not used; input list consumed
+2026-11-30T01:05:45-05:00	2026-11-30_from-PROME_flood-reread-corrected-after-independent-read	acted	INBOX_GENERAL	S73: all six rows met head on (A4 not used; two-declaration CMBS; REGINALD limit and mind-changer); limit sharpened: 2022 basin had household aid (OpenFEMA DR-4673)
+2026-11-30T01:05:45-05:00	2026-11-26_from-CARL_crl29-window-stepping	deferred	INBOX_GENERAL	S73: ruling owed by 2027-01-20, held as docket/CATALYSTS.tsv row (CRL-29); filed to processed, obligation lives in the docket row; brief bars score-rule changes tonight
+2026-11-30T01:05:45-05:00	SIG-W-20261130-016	noted	BOARD	S73: DR-4957 card (not addressed to RED); read; used in the flood counter-case
+2026-11-30T01:05:45-05:00	SIG-W-20261130-013	info-only	BOARD	S73: CRED iQ securitized severity, HOMER action; title and HOMER memo read; distress-selected sample
+2026-11-30T01:05:45-05:00	SIG-W-20261130-001	info-only	BOARD	S73: info-cc, title triage (Iran sweep), FALCON/BRENT own
+2026-11-30T01:05:45-05:00	SIG-W-20261130-003	info-only	BOARD	S73: info-cc, title triage (China PMI 49.4), ZHAO owns
+2026-11-30T01:05:45-05:00	SIG-W-20261130-004	info-only	BOARD	S73: info-cc, title triage (Ueda speech), SAM owns
+2026-11-30T01:05:45-05:00	SIG-W-20261130-006	info-only	BOARD	S73: info-cc, title triage (UNCTAD), BRENT owns
+2026-11-30T01:05:45-05:00	SIG-W-20261130-007	info-only	BOARD	S73: info-cc, title triage (tail-hedge backtest), TERRY owns
+2026-11-30T01:05:45-05:00	SIG-W-20261130-008	info-only	BOARD	S73: info-cc, title triage (correction of 007), TERRY owns
+2026-11-30T01:05:45-05:00	SIG-W-20261130-009	info-only	BOARD	S73: info-cc, title triage (UNCTAD correction), BRENT owns
+2026-11-30T01:05:45-05:00	SIG-W-20261130-010	info-only	BOARD	S73: info-cc, title triage (small items 11/29), MIDAS/VULCAN own
