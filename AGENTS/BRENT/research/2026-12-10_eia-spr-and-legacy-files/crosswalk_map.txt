@@ -1,0 +1,13 @@
+WCESTUS1 -> ('psw09.xls', 'Data 6', '=>', 'psw02.2.xlsx', 'Data 6')
+WCSSTUS1 -> ('psw09.xls', 'Data 6', '=>', 'psw02.2.xlsx', 'Data 6')
+W_EPC0_SAX_YCUOK_MBBL -> ('psw09.xls', 'Data 6', '=>', 'psw02.2.xlsx', 'Data 6')
+WGTSTUS1 -> ('psw09.xls', 'Data 6', '=>', 'psw02.2.xlsx', 'Data 6')
+WDISTUS1 -> ('psw09.xls', 'Data 6', '=>', 'psw02.2.xlsx', 'Data 6')
+WPULEUS3 -> ('psw09.xls', 'Data 13', '=>', 'psw02.2.xlsx', 'Data 13')
+WGFUPUS2 -> ('psw09.xls', 'Data 20', '=>', 'psw02.2.xlsx', 'Data 20')
+WCREXUS2 -> ('psw09.xls', 'Data 18', '=>', 'psw02.2.xlsx', 'Data 18')
+WCRFPUS2 -> ('psw09.xls', 'Data 12', '=>', 'psw02.2.xlsx', 'Data 12')
+WCRIMUS2 -> ('psw09.xls', 'Data 17', '=>', 'psw02.2.xlsx', 'Data 17')
+old files: [('psw09.xls', 919), ('psw02.xls', 132), ('psw01.xls', 93), ('psw03.xls', 82), ('psw07.xls', 70), ('psw06.xls', 69), ('psw05a.xls', 39), ('psw05.xls', 36), ('psw04.xls', 26), ('psw08.xls', 20)]
+new files: [('psw02.2.xlsx', 1373), ('psw01.2.xlsx', 93), ('psw03.2.xlsx', 20)]
+unmapped new: 0
