@@ -1,7 +1,15 @@
-# FALCON SCRATCH — 2026-12-10 09:11 EST (`date` at write; PROME wake prome-82, due-row session on D:L1575, Claude Code, Opus 5.5, desktop)
+# FALCON SCRATCH — 2026-12-10 10:57 EST (`date` at write; Will-directed catch-up sweep in FALCON's own window, Claude Code, Opus 5.5, desktop; prior write 09:11 EST due-row session D:L1575)
 
 ## CURRENT MARKS
 B 1 / C 14 / D 85 HELD; convergence 43/50; census of losses 7. FAL-08..12 OPEN to 12/31; FAL-09 2 of 5 (11/17, 11/29, 12/03), 40%; FAL-12 NOT ENGAGED. GATE-FALCON-001 LIVE, leg 2 NOT MET through the 12/08 print-day (116.2%, KB-663). Thesis-kill 0/7. Brent is BRENT's.
+
+## CATCH-UP SWEEP 12/10 10:46-10:57 ET (Will: "catch up on all recent data and news")
+- KB-673..677 added; nothing moves; STRIKES mark -> 12/09. STATUS section "December 10, late morning".
+- New: US London forum 12/09 urges MORE Hormuz transits, no added protection in strait or Bab, possible Gulf of Oman STS cover (FT/Lloyd's List). Trump 12/09 "another one to do — Pickaxe Mount", no decision. Cooper 12/10 blockade >$35bn + Iron Gate (relay only). Ratcliffe 12/05 "strategic patience". Iraq FM plan (12/06, 12/09), January at earliest; Eslami 12/07 no leader permission for nuclear talks.
+- Late intake I had missed: Reuters 12/04 Khasab smugglers' cove; JMIC 17 tankers since 11/01; Bloomberg 12/09 shuttling shifts toward Oman.
+- New stop candidate: splash247.com article body 403 via WebFetch (headline readable on search page). Not logged as a stop: one 403, no retry made; read relays instead.
+- Tradeability: no card. Nothing here changes a trigger; the London push is policy intent, not flow.
+- Not done: NEXUS_BRIEF (no figure, threshold, send or wait changed); no packets; no push.
 
 ## CHANGES SINCE LAST SESSION (12/9 09:57 -> 12/10 due-row)
 - Jask claim (@HormuzReport 18:26Z 12/09, cards 011/013) graded UNCONFIRMED as stated (KB-668): one OSINT-logged launch at that minute; no authority, IMO or wire record of a hit; oil no spike. Odds: launch 80%, five missiles 35%, hull damaged 15%.
@@ -34,4 +42,4 @@ FAL-08 75%, FAL-09 40% (2 of 5), FAL-10 12%, FAL-11 20%, FAL-12 10%, all 12/31. 
 Inbox 2 top-level + 4 WALTER (09:02 ET census) -> 0 / 0 after filing (card 20261210-004 arrived mid-session, logged and filed). Cards 011 acted; 013 noted; 003 filed (integrated 12/09, KB-667); 20261210-001 and -004 info-only. Packets out: HAWK, BRENT, TERRY; PROME memo.
 
 ## PENDING PUSH / GIT
-Commits by exact path; NO push (PROME pushes).
+Commits by exact path. 12/10 sweep commit is LOCAL, not pushed (push at closeout via safe-push; WALTER dirty files block pull --rebase, origin was level at 09:2x fetch).
