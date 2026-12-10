@@ -41,7 +41,7 @@ Built from: boot 12/10 (live pull, §[4]–§[7]), `STATUS.md` (12/05), `workboo
 | ID | State | Action |
 |---|---|---|
 | `HNS-13` ECB ≥2.75 on 12/17 (70%) | grade 12/17 | none before then |
-| `HNS-12` EU storage ≥53% on 12/31 (45%) | 59.39% [12/08] needs ≤0.28pp/d; running −0.67 → ~44% | record the near-certain miss honestly; no re-mark rule exists |
+| `HNS-12` EU storage ≥53% on 12/31 (45%) | 59.39% [12/08] needs ≤0.28pp/d; running −0.67 → ~44% | ~~record the near-certain miss honestly; no re-mark rule exists~~ **CORRECTED 12/10 (CATO review, verified at `FORGE/PREDICTION_DISCIPLINE.md` § Grading & re-marking, WQ-112):** a dated pre-resolution mark in the machine field IS permitted and governs scoring; original 45% kept. "No rule" was my own desk habit (re-mark only on a pre-committed rule, from `HNS-07`), not a fleet rule. The straight-line figure is a scenario, not near-certainty: refresh the scenarios, then mark with date and reason; prose views of 12/05 are not backdated |
 | `HNS-16` TTF ≥ €100 by 12/30 (35%) | €77.99 needs +28% | re-assess after A2 |
 | `HNS-15` Germany ≥15% on 3/31 (55%) | input 13 days old | B2 |
 | `HNS-08`, `HNS-11` | far from triggers | A3 for `HNS-11` |
@@ -59,3 +59,17 @@ Built from: boot 12/10 (live pull, §[4]–§[7]), `STATUS.md` (12/05), `workboo
 ## F. Inbox
 
 14 unread: CYPHER (A6), FALCON (A2), 12 WALTER cards 12/06–12/09. Processing them is the vehicle for A2, A4–A10.
+
+## G. CATO review 12/10 (`AGENTS/CATO/runs/2026-12-10_1050_hans-review.md`, commit 14a4facbed) — HANS's read
+
+| CATO point | Verified at | HANS position |
+|---|---|---|
+| HR1 re-marks are permitted (WQ-112) | `FORGE/PREDICTION_DISCIPLINE.md` § Grading & re-marking | **Accept.** "No rule" also stands in STATUS (`HNS-13` row) and `PREDICTIONS.tsv` notes — correct them; find the dated-mark field convention before encoding |
+| HR2 storage figure is a scenario | arithmetic re-checked (0.2778, 43.98) | **Accept.** Re-run `KB-156` scenarios on fresh EU + DE fills first |
+| HR2 `HNS-16` / `HNS-11` are any-day barriers | row letters | **Accept.** Read every daily close / i-i row since 12/04, not only today's |
+| HR3 Fed feed: bounds, midpoint, both dates; effective 12/10 | — | **Accept.** Reuse `fetch.py fred DFEDTARL/DFEDTARU` |
+| HR3 Germany feed via `agsi_eu()`, no EU norm on DE | `fetch_eu.py` | **Accept** |
+| HR4 `KB-024` current claim on Q2 evidence | KB row read: "No European bank stress" + Q2 Deutsche + "sector index has doubled" | **Accept.** Split history from current claim; no blanket re-date |
+| HR4 charter PMI-driver line is present tense on August evidence | charter § PMI → ISM | **Accept.** Charter edit needs Will's word (own charter, but a standing instruction) |
+| French Senate adopted 188–123 on 12/09; joint committee (CMP) reported failed | CATO read; HANS not yet | **Verify.** A failed CMP sends the bill back to the Assembly — more important for `T-10` than the Senate vote itself |
+| Priority: gas, France, policy gap before housekeeping | — | **Accept**; matches A → B order |
