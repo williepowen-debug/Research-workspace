@@ -1,0 +1,30 @@
+X-BOOKMARK scan — Will's new bookmarks
+================================================================
+
+Fetched 3 new bookmark ID(s) in this scan segment; see the review/coverage receipt below.
+
+[media] 4 image(s) saved under /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache (gitignored; open them to read charts)
+
+[NEW bookmarks to ROUTE — 3]  source: x-bookmark  (Will-originated — do not kill on Novelty without reading the body)
+
+  1. 2131079991840412112  @wisdomandboats  2026-12-10T17:33:58.000Z  [DIG: media, quote]
+     │ Some interesting stuff is happening especially with this recent CENTCOM meeting so I’ll get into some specifics here:  To start this is kind of a difficult question to answer since there’s so much opaqueness right now and AIS manipulation. Yes it does look like ballast and Laden VLCCs in the region has declined, but the number of Laden vessels with AIS off for more than 3 days has increased substantially to the highest recorded in the region. (1st graph)  But all the while the number of Ballast VLCCs that could arrive in fujairah within 15 days has pushed higher since the mid september low. Which shows that a lot more VLCCs could arrive soon . (2nd graph)  Inside the AG is tougher to gauge since so many vessels don’t transmit AIS data, but with AIS available it looks like the number of ballast crude tanker has steadily declined for months now. (3rd graph) And this highlights the bottle neck of available Shuttle tankers to pass through the Strait which I think is the primary bottle neck recently.  Vessel supply for STS is not nearly as constrained as it was 1-2 months ago and this at least partially due to Hormuz flows decreasing and STS transfers decreasing in Fujairah.   It pretty clear now flows from the AG have fallen ≈4 mbpd since a peak in november, but this isn’t because of a lack of vessels by any means, it’s due to the ever rising risk of attack and increasing number of attacks. Which brings us to the recent CENTCOM meeting.   I don’t know all the details, but from wh…
+     🖼  photo: https://pbs.twimg.com/media/HZMVeyqWAAAFGLW.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-10/2131079991840412112_1.jpg
+     🖼  photo: https://pbs.twimg.com/media/HZMVeypWcAAwm9w.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-10/2131079991840412112_2.jpg
+     🖼  photo: https://pbs.twimg.com/media/HZMd9B3WoAE7Qpj.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-10/2131079991840412112_3.jpg
+     ↳ QUOTING @CRUDEOIL231  2026-12-10T11:45:29.000Z  (2130992294446952529)
+       │ @wisdomandboats Imo Ur way more of an expert on this than me—looks like PG ballast tanker availability is tightening up. Thoughts?
+
+  2. 2131029920927113696  @BobEUnlimited  2026-12-10T14:15:00.000Z  [DIG: media]
+     │ Many folks have never been through a credit crunch. A key thing to know is once the momentum starts it becomes self reinforcing.   That's because once credit costs rise it starts to impair the ability to generate the cash flow needed to pay off the existing credit. https://t.co/fM9lBReRQP
+     🖼  photo: https://pbs.twimg.com/media/HZLvcg5WwAAySYF.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-10/2131029920927113696_1.jpg
+
+  3. 2131040490409587040  @unusual_whales  2026-12-10T14:57:00.000Z
+     │ Austin, Texas, has the worst-performing housing market of America's 50 largest metros, per Zillow.  Home values are down 4.1% over the past year, and 26.7% from their 2022 peak.
+
+
+Bookmark receipt — 2026-12-10T23:50:18Z
+Fetched 3 item(s); review is not yet recorded.
+Returned traversal complete through its recorded head check; this is not owner consumption or a remote snapshot guarantee.
+Latest head check: 2026-12-10T23:50:17Z
+After routing: create --review-template <new-file.json>, fill read states/dispositions, then --mark --review <file.json>.

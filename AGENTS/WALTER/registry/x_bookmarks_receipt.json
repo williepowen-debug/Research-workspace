@@ -1,38 +1,35 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-10T23:19:10Z",
-  "items": 4,
+  "checked_at": "2026-12-10T23:52:21Z",
+  "items": 3,
   "scan": {
-    "checked_at": "2026-12-10T23:15:03Z",
-    "head_checked_at": "2026-12-10T23:15:03Z",
+    "checked_at": "2026-12-10T23:50:17Z",
+    "head_checked_at": "2026-12-10T23:50:17Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 4
+    "fully_read": 3
   },
   "dispositions": {
-    "FOLD": 3,
-    "DISPATCH": 1
+    "DISPATCH": 1,
+    "DUP": 1,
+    "FOLD": 1
   },
   "follow_ups": [
     {
-      "id": "2130704070394392830",
-      "ref": "BOARD/SIG-W-20261210-019-Small-items-Dec-10-evening-sweep-Alceon-redemption-freeze-claimed-CRED-iQ-40.9B-apartment-loans-short-no-funding-bill-moved-Dec-10-Nvidia-CFO-10b5-1-sale-Vanke-vote-not-found-flood.md"
+      "id": "2131079991840412112",
+      "ref": "BOARD/SIG-W-20261210-020-Hormuz-tanker-analyst-Dec-10-laden-VLCCs-dark-over-3-days-at-2026-high-Gulf-flows-down-about-4-mbd-from-Nov-peak-CENTCOM-shipowner-meeting-hearsay-not-found-BRENT.md"
     },
     {
-      "id": "2131081179038159280",
-      "ref": "BOARD/SIG-W-20261210-019-Small-items-Dec-10-evening-sweep-Alceon-redemption-freeze-claimed-CRED-iQ-40.9B-apartment-loans-short-no-funding-bill-moved-Dec-10-Nvidia-CFO-10b5-1-sale-Vanke-vote-not-found-flood.md"
+      "id": "2131029920927113696",
+      "ref": "BOARD/SIG-W-20261210-021-Small-items-Dec-10-night-Austin-home-values-down-4.1pct-yy-Zillow-relay-Oracle-CDS-405-repeat-flood-re-read.md"
     },
     {
-      "id": "2130915109539033361",
-      "ref": "BOARD/SIG-W-20261210-018-Cyber-follow-up-Dec-10-Microsoft-out-of-band-fix-for-actively-exploited-critical-IIS-flaw-CVE-2026-105519-CISA-KEV-due-Dec-13-Mercury-wires-still-delayed-Finzly-ransomware-claim-unconfirmed-Principal-still-offline.md"
-    },
-    {
-      "id": "2131143881781567935",
-      "ref": "BOARD/SIG-W-20261210-018-Cyber-follow-up-Dec-10-Microsoft-out-of-band-fix-for-actively-exploited-critical-IIS-flaw-CVE-2026-105519-CISA-KEV-due-Dec-13-Mercury-wires-still-delayed-Finzly-ransomware-claim-unconfirmed-Principal-still-offline.md"
+      "id": "2131040490409587040",
+      "ref": "BOARD/SIG-W-20261210-021-Small-items-Dec-10-night-Austin-home-values-down-4.1pct-yy-Zillow-relay-Oracle-CDS-405-repeat-flood-re-read.md"
     }
   ],
   "requests": []

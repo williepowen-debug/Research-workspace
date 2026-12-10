@@ -2708,3 +2708,5 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-10T22:05:55Z	SIG-W-20261210-017	VULCAN correction packet	Nscale termination clause: 005 overstated; not refuted, exact right unknown	ROUTINE		VULCAN,BROCK,SHADE,WATT,LIQUID,RED,HENRY,PROME	0.85
 2026-12-10T23:18:55Z	SIG-W-20261210-018	WALTER evening sweep	IIS zero-day patched; wire delays continue; ransomware claim unconfirmed	PRIORITY	CYPHER	LIQUID,REGINALD,SHADE,VULCAN,RED,PROME	0.8
 2026-12-10T23:18:55Z	SIG-W-20261210-019	WALTER evening sweep	Alceon, CRED iQ, funding, Kress 144, Vanke, flood	ROUTINE		BROCK,HOMER,CREED,HAWK,HENRY,LABOR,VULCAN,ZHAO,CORAL,AEOLUS,PROME	0.75
+2026-12-10T23:52:10Z	SIG-W-20261210-020	WALTER night boot bookmarks	Hormuz tanker analyst: laden-dark VLCCs, flows down, CENTCOM meeting hearsay	ROUTINE	BRENT	FALCON,HAWK,SAM,RED	0.5
+2026-12-10T23:52:10Z	SIG-W-20261210-021	WALTER night boot bookmarks	Austin Zillow, Oracle CDS repeat, flood	ROUTINE		HOMER,LIQUID,CORAL,AEOLUS	0.7

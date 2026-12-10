@@ -1,0 +1,28 @@
+{
+ "schema": 2,
+ "staged_at": 1796946618.382272,
+ "items": [
+  {
+   "id": "2131079991840412112",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261210-020-Hormuz-tanker-analyst-Dec-10-laden-VLCCs-dark-over-3-days-at-2026-high-Gulf-flows-down-about-4-mbd-from-Nov-peak-CENTCOM-shipowner-meeting-hearsay-not-found-BRENT.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131029920927113696",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261210-021-Small-items-Dec-10-night-Austin-home-values-down-4.1pct-yy-Zillow-relay-Oracle-CDS-405-repeat-flood-re-read.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131040490409587040",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261210-021-Small-items-Dec-10-night-Austin-home-values-down-4.1pct-yy-Zillow-relay-Oracle-CDS-405-repeat-flood-re-read.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "aa754c623ad2441bab5300235962123f"
+}
