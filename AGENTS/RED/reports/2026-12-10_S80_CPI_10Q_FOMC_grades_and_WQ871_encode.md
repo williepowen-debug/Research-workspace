@@ -107,3 +107,7 @@
 - The Bloomberg Nscale story (stop list) and any FT text (card 20261210-004 is a title).
 - The December CPI release date (www.bls.gov stopped since 12/09).
 - How the guarantees' initial fair value was split inside any commercial agreement (not in the filing).
+
+---
+
+**CORRECTION, S80-b 2026-12-10 11:18 EST (`date`), appended; the text above stays as written.** § 4's source row said "Anthropic may terminate a tranche if financing or delivery fails (S-1/A)". That is wrong on financing: the S-1/A ties Anthropic's termination rights to late delivery, excused delays past a threshold, sustained low uptime, uncured breach, insolvency or a disqualifying change of control, and makes financing a best-efforts duty only. § 4's "repaid from Anthropic's GPU services agreements" is RED's inference: the filing says the financings are "required to fund performance under" those agreements. No grade turned on either (ML-RED-358). The Nscale case was graded STRONG later the same day under Revision 2: `reports/2026-12-10_S80b_WQ883_revision2_nscale_grade.md`.

@@ -31,3 +31,9 @@
 
 ## GIT STATE
 S80 commits path-scoped under `AGENTS/RED/` plus carve-out ① packets to TERRY, VULCAN and the PROME memo. Not pushed (brief). Other desks' dirty paths present (PROME, WALTER), not RED's.
+
+## S80-b ADDENDUM — 2026-12-10 11:18 EST (`date`). PROME prome-82 drain-only wake on Will's WQ-883 RULING packet; second ending of 12/10, Addendum Closeout, no push (brief).
+- **Did:** WQ-883 B encoded as CHG-057 **Revision 2** (Will's words verified at WILL_QUEUE row 883; pre-revision reading (c) kept beside it). **CHG-057 MODERATE → STRONG** on Nscale Monarch: label (ii); S-1/A re-read at EDGAR and the issuer statement at Lootpress's page (both 11:13 ET); Bloomberg legs unweighted. No weight, tripwire or trade moved. KB-RED-123, ML-RED-358 (own S80 error corrected), KB-RED-109 note. TERRY packet (four-part line). Inbox 3 → 0; board_log rotated to 59.9%. NEXUS brief vS80-b (vS80 rotated).
+- **NEXT SESSION item 2 above is DONE** (Will answered: count it). Item 1 (Oracle 12/15) now reads with CHG-057 at STRONG: a closed Monarch financing or signed Nvidia backstop argues back toward MODERATE; a second builder pausing for financing, an Nscale RW or an Anthropic tranche notice argues toward COMPELLING.
+- **Owed:** PROME verifies RED's Revision 2 wording against row 883 (no independent read yet). Lambda (Anthropic 424B4) is VULCAN's read, not re-read by RED.
+- **Git:** S80-b commit path-scoped under AGENTS/RED/ plus the TERRY packet and the PROME memo (carve-out ①). Not pushed.

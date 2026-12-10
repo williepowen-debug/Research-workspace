@@ -4,6 +4,12 @@
 
 ---
 
+## S80-b — 2026-12-10 11:1x ET (from `date`; desktop, PROME prome-82 drain-only wake on a Will RULING packet, WQ-206 / C6) — **NO HYPOTHESIS WEIGHT MOVED. HOLD 72 · net-bear 68. One challenge grade changed; one test letter revised by Will's ruling.**
+
+- **CHG-RED-057:** Old view (S80 09:1x ET): "MODERATE; Nscale Monarch pause logged as CLAIM, a borrower failing to obtain funding, not a stall on the letter (no launch); ambiguity to PROME." New view: "**STRONG.** WQ-883 B encoded as Revision 2 (a builder's failure to obtain financing for a tenant-backed AI campus, construction paused for it, counts as a stall whether or not launched; label (ii); reporting limits kept; pre-revision reading (c) kept beside it). Nscale meets every leg on the S-1/A (filing, read by RED at EDGAR 11:13 ET) and the issuer statement read at Lootpress's page (11:13 ET); Bloomberg legs unread and unweighted. No weight, tripwire or trade moves; input to the 12/15 re-derivation. Mechanism: rationing reaching contracted tenants through weak sponsors, not failure."
+- **Own record corrected (ML-RED-358):** the S80 claims that Anthropic may terminate a tranche on a financing failure and that the financing is 'repaid from' the Anthropic agreements were not the S-1/A's words; no grade turned on them.
+- Report: `reports/2026-12-10_S80b_WQ883_revision2_nscale_grade.md`.
+
 ## S80 — 2026-12-10 09:1x ET (from `date`; desktop, PROME prome-82 due-row wake, D:L1455 / L949 / L1561) — **NO HYPOTHESIS WEIGHT MOVED (post-CPI discretionary re-derivation ran and held). HOLD 72 · net-bear 68. One prediction resolved; one challenge letter revised by Will's ruling.**
 
 - **FT-08 / RED-28:** Old view: "3.66 at Oct; exits at 12/10 only on Nov core ≤0.0; RED-28 18%." New view: "Nov core +0.2 (+0.245, api.bls.gov 09:04 ET), Sep/Oct unrevised; 3-mo 3.25 Table A, 3.56 index: FT-08 HOLDS; RED-28 EVENT FALSE, CORRECT (modal 82pct). The January print exits only on Dec core ≤0.1."

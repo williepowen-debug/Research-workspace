@@ -1,0 +1,7 @@
+# FROZEN - rows rotated VERBATIM from board_log.tsv by scripts/board_log_append.py --rotate; read-only history. boot.py section 5 reads this file.
+timestamp_read	signal_id	disposition	source	notes
+2026-11-30T01:05:45-05:00	SIG-W-20261130-011	info-only	BOARD	S73: info-cc, title triage (Starlink correction), FALCON owns
+2026-11-30T01:05:45-05:00	SIG-W-20261130-012	info-only	BOARD	S73: info-cc, title triage (small items), HENRY/VULCAN own
+2026-11-30T17:53:26-05:00	2026-11-30_from-PROME_settle-two-wordings-in-flood-counter-case	acted	INBOX_GENERAL	S74: item 1 conjunction governs (either alone ~20%), item 2 moderate at best governs; report line 96 settled; memo 2026-11-30 four-conclusions s7
+2026-11-30T17:53:26-05:00	2026-11-30_from-PROME_softbank-sp-read-at-source	acted	INBOX_GENERAL	S74: KB-RED-109 reworded to S&P threshold for considering a downgrade on S&P measure; NEXUS brief vS74
+2026-12-01T21:44:50-05:00	SIG-W-20261130-005	info-only	BOARD	S75: info-cc title triage (office auction), REGINALD owns
