@@ -4,6 +4,14 @@
 
 ---
 
+## Fold 2026-12-10T15:45Z, partial — rotated out 2026-12-10 10:58 ET (verbatim; only these lines changed)
+
+**As of:** 2026-12-10T15:45Z (10:45 EST Thu 12/10; `date`), SAM file audit on Will's ask (desktop). Changed only the cross-domain lines: TERRY's reads of the 12/2–12/9 packets were found done (wrongly listed as awaited at 14:30Z); packet paths now point at `processed/`. Figures unchanged from the 14:30Z boot fold. Prior lines → `NEXUS_BRIEF_ARCHIVE.md`.
+
+| Dec-23 / ~Dec-25 / Dec-30 | BOJ October minutes · FY2027 budget and JGB issuance plan (date not announced) · MOF monthly intervention total (est.) |
+
+---
+
 ## Fold 2026-12-10T14:30Z (09:30 ET 12/10), partial — rotated out 2026-12-10 10:4x ET (verbatim; only these three lines changed)
 
 **As of:** 2026-12-10T14:30Z (09:30 EST Thu 12/10; `date`), SAM boot on Will's launch (desktop). Rewritten: seventh close above 160, US CPI in line, Totan 12/10, official 12/9 gap, MOF weekly. Prior fold (12/9 22:18Z) → `NEXUS_BRIEF_ARCHIVE.md`.

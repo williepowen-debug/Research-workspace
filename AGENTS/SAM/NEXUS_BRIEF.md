@@ -1,6 +1,6 @@
 # SAM — NEXUS Brief
 
-**As of:** 2026-12-10T15:45Z (10:45 EST Thu 12/10; `date`), SAM file audit on Will's ask (desktop). Changed only the cross-domain lines: TERRY's reads of the 12/2–12/9 packets were found done (wrongly listed as awaited at 14:30Z); packet paths now point at `processed/`. Figures unchanged from the 14:30Z boot fold. Prior lines → `NEXUS_BRIEF_ARCHIVE.md`.
+**As of:** 2026-12-10T15:58Z (10:58 EST Thu 12/10; `date`), SAM after KOYOMI Run 26 and KURA Run 20. Changed: FORWARD CATALYSTS only (Ueda 12/24, January BOJ 1/22 with Outlook, investor-type 1/12). Figures unchanged from the 14:30Z boot fold; cross-domain lines as of 15:45Z. Prior lines → `NEXUS_BRIEF_ARCHIVE.md`.
 
 ## VIEW
 
@@ -40,6 +40,7 @@ No Will ruling needed from SAM. Next forks: CFTC 12/11; Diet end 12/12; Tankan 1
 | Dec-11 / Dec-12 | CFTC as-of 12/8 · Diet session end: food-tax cut bill in the Upper House |
 | Dec-14 / Dec-16 | Tankan (Dec.) · Japan November trade balance (VECTOR-5 gap read); BOJ 25Y+ purchase |
 | Dec-17–18 | 20Y auction · **BOJ MPM decision**, National November CPI |
-| Dec-23 / ~Dec-25 / Dec-30 | BOJ October minutes · FY2027 budget and JGB issuance plan (date not announced) · MOF monthly intervention total (est.) |
+| Dec-23 / Dec-24 / ~Dec-25 / Dec-30 | BOJ October minutes · **Ueda at Keidanren, first words after the decision** · FY2027 budget and JGB issuance plan (date not announced) · MOF monthly intervention total (est.) |
+| Jan-12 / Jan-22 | MOF investor-type, December · **BOJ MPM decision with Outlook Report** (if 12/18 holds, the next chance; no SAM prediction covers it yet) |
 
 [STATUS](STATUS.md) · [12/10 boot read](research/outputs/2026-12-10_boot/READ.md) · [12/9 after-Fed read](research/outputs/2026-12-09_after-fed/READ.md) · [Intervention playbook](research/outputs/2026-12-02_evening/INTERVENTION_PLAYBOOK_2026.md) · [Why rises have not lifted the yen](research/outputs/2026-12-02_evening/WHY_HIKES_DID_NOT_LIFT_YEN.md) · [Day Tokyo acts](research/outputs/2026-12-02_evening/DAY_TOKYO_ACTS.md) · [Funding stack](research/outputs/2026-11-06_softbank/SOFTBANK_FUNDING_STACK.md). Schema owner NEXUS (`AGENTS/NEXUS/templates/NEXUS_BRIEF_SCHEMA.md` §4.1). Neither local nor remote persistence certifies recipient consumption.
