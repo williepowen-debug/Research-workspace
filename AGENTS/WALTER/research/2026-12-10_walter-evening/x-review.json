@@ -1,0 +1,49 @@
+{
+ "schema": 2,
+ "staged_at": 1796939256.2068179,
+ "items": [
+  {
+   "id": "2131055695541801355",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261210-016-Small-items-Dec-10-evening-FR2004-long-end-fell-Delaware-Life-cut-to-BBB-plus-three-named-CRE-foreclosure-cases-Atlanta-apartments-TSMC-China-halt-QQQ-analog-Speaker-Johnson-Russia-fuel-flood-re-read-date-trap.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131049958505939226",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261210-016-Small-items-Dec-10-evening-FR2004-long-end-fell-Delaware-Life-cut-to-BBB-plus-three-named-CRE-foreclosure-cases-Atlanta-apartments-TSMC-China-halt-QQQ-analog-Speaker-Johnson-Russia-fuel-flood-re-read-date-trap.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131083623281672333",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261210-015-State-unemployment-insurance-systems-hit-by-AI-assisted-attacks-in-at-least-17-states-since-Dec-4-nine-portals-offline-Maryland-no-new-claims-state-payrolls-hit-DOL-criminal-investigation-Cyber-Command-breach-reported.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131066370729124047",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261210-015-State-unemployment-insurance-systems-hit-by-AI-assisted-attacks-in-at-least-17-states-since-Dec-4-nine-portals-offline-Maryland-no-new-claims-state-payrolls-hit-DOL-criminal-investigation-Cyber-Command-breach-reported.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131076627899502987",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261210-015-State-unemployment-insurance-systems-hit-by-AI-assisted-attacks-in-at-least-17-states-since-Dec-4-nine-portals-offline-Maryland-no-new-claims-state-payrolls-hit-DOL-criminal-investigation-Cyber-Command-breach-reported.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131030169032729074",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261210-016-Small-items-Dec-10-evening-FR2004-long-end-fell-Delaware-Life-cut-to-BBB-plus-three-named-CRE-foreclosure-cases-Atlanta-apartments-TSMC-China-halt-QQQ-analog-Speaker-Johnson-Russia-fuel-flood-re-read-date-trap.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "d25b1e40bf82428d936f481f7c6d7c1e"
+}

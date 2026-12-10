@@ -1,0 +1,136 @@
+[
+ {
+  "id": "SIG-W-20261210-014",
+  "slug": "US-wire-delays-since-Dec-8-Mercury-partner-bank-Choice-manual-domestic-wires-Coinbase-Exchange-Fedwire-delays-Bullish-USD-wires-Finzly-blamed-secondhand-cause-not-established",
+  "title": "US wire delays across several institutions since 12/8: Mercury's partner bank Choice on manual domestic wires, Coinbase Exchange Fedwire delays (resolved 12/10), Bullish USD wires delayed; vendor Finzly blamed secondhand; cause not established",
+  "body": "# US wire delays across several institutions since Tue 12/8: Mercury's partner bank Choice on manual domestic wires, Coinbase Exchange Fedwire delays 12/8 to 12/10, Bullish USD wires delayed; vendor Finzly blamed secondhand; cause and cyber link not established\n\n| Platform | Status page [P] |\n|---|---|\n| Mercury (Choice accounts) | opened 12/8 12:24 PM; 12/10 1:59 PM: domestic wires manual, \"no confirmed time for full restoration\"; incoming backlog; checks affected |\n| Coinbase Exchange | 12/8 16:26 PST \"Some Fedwire deposits and withdrawals are delayed. Your funds are safe.\"; resolved 12/10 09:43 PST |\n| Bullish | 12/9 10:56 AM: USD wire delay, \"Investigating\" when read |\n\nThe Defiant (12/10 17:21 UTC [P]) relays Jason Mikula: disruption attributed to Finzly (payments middleware); his post not read. Context, not a link: American Banker 10/30 [P] reported an extortion group leaked Finzly keys and firewall map; Finzly clients share one ACH/Fedwire/FedNow connection.\n\n**Not established:** root cause; cyber vs outage; any Fedwire-side failure (Fedwire status page not read); Coinbase and Bullish partner banks; institution count; end times. No customer loss reported.\n\nPrecedence: ROUTING_TABLE CYBER row v0.49, multi-institution payment outage of 1+ business day.\n",
+  "source": "Mercury, Coinbase Exchange and Bullish status pages [P]; The Defiant 12/10 [P]; TNW 12/9 [P]; American Banker 10/30 [P, context]",
+  "origin": [
+   "Research-Intake 12/10 batch (The Defiant title)"
+  ],
+  "action": [
+   "CYPHER"
+  ],
+  "info": [
+   "LIQUID",
+   "REGINALD",
+   "SHADE",
+   "VULCAN",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "IMMEDIATE",
+  "signal_type": "context",
+  "confidence": 0.75,
+  "confidence_language": "three status pages read; vendor attribution secondhand; Fedwire status not read",
+  "cluster": "CYBER",
+  "domain": "CYBER",
+  "entities": [
+   "Finzly",
+   "Choice Financial Group",
+   "Mercury",
+   "Coinbase Exchange",
+   "Bullish",
+   "Fedwire",
+   "Customers Bank"
+  ],
+  "dispatch_note": "IMMEDIATE per ROUTING_TABLE CYBER row v0.49 (Will 10/29): multi-institution payment outage of 1+ business day. CYPHER action; LIQUID info for payments plumbing; REGINALD info for community-bank exposure. Credit-union clients not listed (guardrail).",
+  "route_origin": "WALTER evening boot, Research-Intake titles",
+  "route_summary": "Multi-day US wire delays; Finzly blamed secondhand",
+  "event_window": "open"
+ },
+ {
+  "id": "SIG-W-20261210-015",
+  "slug": "State-unemployment-insurance-systems-hit-by-AI-assisted-attacks-in-at-least-17-states-since-Dec-4-nine-portals-offline-Maryland-no-new-claims-state-payrolls-hit-DOL-criminal-investigation-Cyber-Command-breach-reported",
+  "title": "State unemployment systems hit by 'AI-assisted' attacks in at least 17 states since 12/4 (AP); 9 portals offline 12/9; Maryland takes no new claims since 12/8; Arizona and Wyoming payrolls hit; DOL criminal investigation; NBC reports a Cyber Command breach",
+  "body": "# State unemployment-insurance systems hit by \"AI-assisted\" attacks in at least 17 states since 12/4 (AP, unnamed official); 9 portals offline Wednesday evening; Maryland takes no new claims since 12/8; state payrolls hit (Arizona, Wyoming); DOL calls it \"an open criminal investigation\". Separately, NBC: Cyber Command networks breached\n\n## State systems (pages read)\n\n| Fact | Source |\n|---|---|\n| At least 17 states' UI systems attacked since Fri 12/4 (\"AI-assisted\", unnamed state official); at least 7 took portals offline | AP via ABC7 Chicago 12/10 7:00 PM [P]; StateScoop 12/10 [P] |\n| Offline Wed evening 12/9 per AP: Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas, Wisconsin; AP: unclear every outage is attack-related | AP via ABC7 [P] |\n| Maryland BEACON offline since the evening of 12/8, \"temporarily stopped accepting new unemployment claims\"; about 90% of claimants filed before and will be paid; backdated claims taken on return | WBOC [P]; Baltimore Banner 12/10 14:01 ET [P] |\n| Wisconsin portal taken offline \"to protect claimants' information\"; claims by phone [S] | AP via WPR [P] |\n| South Carolina: names, partial SSNs and wage data of about 2,400 workers accessed; New Jersey offline since 12/2 after unusual single-sign-on activity (112 people) | AP [P]; StateScoop [P] |\n| Payroll: Arizona re-running the payroll of two weeks ago; Wyoming payroll down since Mon 12/7; Illinois and Iowa: vendor CGI took websites down | AP via NBC12 12/10 14:08 ET [P] |\n| DOL: \"an open criminal investigation\"; Inspector General investigating | Baltimore Banner [P]; AP [P] |\n\n**Not established:** a common vendor (CGI named only for Illinois and Iowa, unconfirmed as attacked); attribution (no group or state named); which states were attacked versus shut as a precaution; restoration dates; any quantified effect on weekly claims.\n\n**Claims-data reading (WALTER's inference, not reported):** Maryland taking no new claims from 12/8 with backdating later points to an undercount in the week ending 12/12 (released Thu 12/17) and a catch-up after; Wisconsin and New Jersey take claims by phone [S]; reported spikes in fraudulent filings push the other way. LABOR grades.\n\n## Federal (Will's X bookmarks 12/10; search snippets only, pages not read)\n\n- NBC, two sources: a foreign adversary breached two internal US Cyber Command networks; no country named; not confirmed by the Pentagon or Cyber Command [S].\n- Reuters: the Air Force restricted access to its Platform One software system after an AI firm (American Intelligence) found Chinese-developed code; the Pentagon calls the suspension a planned security upgrade [S].\n- NYT (relayed): China-linked hackers likely behind attacks on the FBI, CIA and other agencies, reportedly using AI tools [S]. Whether these and the state attacks are one campaign is not established.\n\nNot on the BOARD by my search ('Cyber Command', 'Platform One', UI-portal terms).\n",
+  "source": "AP via ABC7 and NBC12 12/10 [P]; Baltimore Banner 12/10 [P]; WBOC [P]; StateScoop [P]; WPR [P]; WLWT [P]; Will's X bookmarks @DeItaone, @HormuzLetter, @FirstSquawk 12/10 with search snippets [S]",
+  "origin": [
+   "Research-Intake 12/10 batch (Wisconsin Examiner, WBOC, WLWT titles)",
+   "Will's X bookmarks 12/10 (Cyber Command, Platform One)"
+  ],
+  "action": [
+   "CYPHER",
+   "LABOR"
+  ],
+  "info": [
+   "CARL",
+   "HENRY",
+   "HAWK",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "context",
+  "confidence": 0.75,
+  "confidence_language": "state facts read at six pages; attribution unnamed; federal items snippet only",
+  "cluster": "CYBER",
+  "domain": "CYBER",
+  "entities": [
+   "US Department of Labor",
+   "Maryland BEACON",
+   "Wisconsin DWD",
+   "CGI",
+   "US Cyber Command",
+   "Platform One",
+   "US Air Force"
+  ],
+  "dispatch_note": "PRIORITY leg (2): bears on LABOR's registered claims lines (T-01, graded on the weekly initial-claims count, w/e 12/12 card frozen) through possible undercounting while portals are down. CYPHER owns the event; CARL info (state-local payroll); HAWK info (federal/state-actor channel).",
+  "route_origin": "WALTER evening boot, Research-Intake titles and Will's bookmarks",
+  "route_summary": "State UI and payroll systems attacked; claims count at risk; Cyber Command breach reported",
+  "event_window": "open"
+ },
+ {
+  "id": "SIG-W-20261210-016",
+  "slug": "Small-items-Dec-10-evening-FR2004-long-end-fell-Delaware-Life-cut-to-BBB-plus-three-named-CRE-foreclosure-cases-Atlanta-apartments-TSMC-China-halt-QQQ-analog-Speaker-Johnson-Russia-fuel-flood-re-read-date-trap",
+  "title": "Small items, Thu 12/10 evening: FR2004 long end fell (BOND), Delaware Life cut to BBB+ (SHADE), three named CRE foreclosure cases (CREED), Atlanta apartment loans, TSMC China halt, QQQ analog, Speaker Johnson report, Russia fuel titles, flood re-read, one date trap",
+  "body": "# Small items, Thu 12/10 evening: FR2004 long end fell (BOND), Delaware Life cut to BBB+ by Fitch (SHADE), three named CRE foreclosure cases (CREED), Atlanta apartment loans, TSMC China halt detail, QQQ analog, Speaker Johnson report, Russia fuel titles, flood re-read, one date trap\n\nRows are logged, not scored. Owners grade. \"Not found by my search\" means the BOARD search, not disproof.\n\n| # | Item | Source (date) | Owner | Note |\n|---|---|---|---|---|\n| 1 | FR2004 as-of 12/02: long end (7-11Y + 11-21Y + >21Y) $148.910B, -$4.875B from $153.785B [11/25]; 11-21Y + >21Y $116.001B, -$4.300B; 3-6Y $50.564B (+$1.514B) | NY Fed markets API pd/get/asof 2026-12-02 and 2026-11-25, read 21:5xZ 12/10 [P] (research/2026-12-10_walter-evening/fr2004-read.txt) | BOND | WALTER's reading: no second build, so VX-BND-04's upgrade leg is not met on either of BOND's two long-end definitions (its VX instrument note says 11-21Y + >21Y; its $153.8B figure is three buckets); BND-36 (at least $156.8B on as-of 12/9) is $7.9B short. BOND grades |\n| 2 | Fitch cut Delaware Life to BBB+, Rating Watch Negative kept (S&P cut to BBB+ on 12/2) | Delaware Life disclosure page, entry 12/9 [P]; Bloomberg 12/10 (IFS BBB+, IDR BBB; reasons: unwinding lending to Mark Walter affiliates, oversight) [S] | SHADE | Follows the 12/8 DOJ-probe row (20261208-010). Fitch release not read |\n| 3 | case: JPMorgan Chase v. SoLa Impact Fund II, Los Angeles County: foreclosure on 72 loans, about $74M, 60+ apartment properties; payments stopped May 2026; asks for a receiver | The American Developer 12/10 citing The Real Deal [P]; The Real Deal 12/9 [S, 403] | CREED, HOMER | Filed 12/1 per the relay; court and case number not read. Allegations, no ruling |\n| 4 | case: 331 Fairchild Dr., Mountain View (87,900 sq ft, vacant office): Mesa West affiliate took title 12/4 by deed in lieu, not more than $59.2M; Goldman Sachs affiliate bought it for $75.9M in 2020 with a $58.7M Mesa West loan | WiseVoter 12/9 citing county filings [P]; Mercury News title 12/9 (not read) | CREED | Probably the Mercury News 'seizes tech offices' story, not confirmed; 'foreclosure' in its title vs deed in lieu in the filing |\n| 5 | case: Hild-owned Manchester (Richmond VA) properties sold at a court foreclosure auction about 12/9 for about $4.9M (Hull St. buildings and a Bainbridge St. lot $4.8M; 2010 Maury St. $160K) vs the lender's $6.2M claim; court approval hearing Jan 21 | Richmond BizSense 12/10 [P] | CREED | Lender is a credit union; shortfall about $1.3M before costs |\n| 6 | Atlanta apartments: a 167-unit Decatur agency loan 90+ days late at 0.62x DSCR after a fire (occupancy 61%), modification talks; two 2021 CRE CLO bridge loans (Roswell, Sandy Springs; 540 units, $91M) matured unpaid, special servicer filed foreclosure on both | Will's X bookmark @MHaas2020 12/10 15:57Z (post read; loans not named, not checked) | HOMER, CREED | Properties unnamed in the post, so no case entry |\n| 7 | TSMC halted shipments to certain Chinese customers pending US licences; first-quarter 2027 wafer starts at risk; Xiaomi and Chinese auto-chip designers named (Nikkei); Taiwanese design houses exposed | TrendForce 12/8 [P] | VULCAN, ZHAO | The halt itself was first reported 11/20 (FT, Reuters); new: names and the 1Q27 risk. Not on the BOARD by my search |\n| 8 | QQQ: 4 prior cases of a post-FOMC gap-down filled mid-day yet closing down at least 1%; all 4 higher 1, 3, 6 and 12 months later | Will's X bookmark @OddStats 12/10 15:34Z (not checked) | QUBE | Tape analog, n=4 |\n| 9 | Speaker Johnson: MS NOW (four GOP sources) says he told Republicans he will not finish his next term; Johnson: 'not an accurate report', no decision | Will's X bookmark @DMichaelTripi 12/10 14:15Z; Washington Examiner, YourNews 12/10 [S] | combo:none | House majority has no owner. No bearing found on the Fri 12/11 funding deadline (HAWK's) |\n| 10 | Russia extends its jet fuel export ban to March 2027; Russian oil exports to Turkey halve (LSEG data) | Jordan news agency 12/9 and TradingView/Marine News 12/10, titles only | OSPREY, YURI | Titles only; pages not read |\n| 11 | Dell'Oro: data center capex +95% in 3Q26; TrendForce: top-10 foundry revenue a record $60.94B in 3Q26 (+13.9% q/q) | PR Newswire and TrendForce 12/10, titles only | VULCAN | Titles only |\n| 12 | Yen: Bloomberg 'BOJ risks fueling yen weakness as intervention worries grow'; USDJPY 161.6 at 16:40 ET 12/10 (vendor) | Bloomberg 12/10 title; yfinance | SAM | combo:SAM/usdjpy-160-intervention |\n| 13 | Flood re-read: Cocoa 17.14 ft (21:15Z) under its 17.2 line, forecast max 17.2; Sanford 8.74, Astor 4.07; no new or updated alert | flood_alerts.py 21:4xZ 12/10 | CORAL, AEOLUS | Unchanged; marked |\n| 14 | Date trap: 'US considering oil tanker insurance support' (EnergyNow, dated 12/9 in the intake feed) is the Reuters story of March 3, 2026 | BOE Report Reuters text 2026-03-03 10:11 [P] | FALCON | KILL as new; no December plan found by search [S] |\n",
+  "source": "NY Fed markets API; Delaware Life; The American Developer; WiseVoter; Richmond BizSense; TrendForce; Will's X bookmarks 12/10; Research-Intake 12/10 titles; flood_alerts.py; BOE Report",
+  "origin": [
+   "WALTER evening boot: Research-Intake 12/10 batch, Will's X bookmarks 12/10, NY Fed FR2004, flood scan"
+  ],
+  "action": [],
+  "info": [
+   "BOND",
+   "SHADE",
+   "CREED",
+   "HOMER",
+   "VULCAN",
+   "ZHAO",
+   "QUBE",
+   "OSPREY",
+   "YURI",
+   "SAM",
+   "CORAL",
+   "AEOLUS",
+   "FALCON",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "small-items",
+  "confidence": 0.75,
+  "confidence_language": "rows 1-5, 7, 14 read at a page; 6, 8 posts read, not checked; 9 snippets; 10-12 titles only",
+  "cluster": "MISC",
+  "domain": "MULTI",
+  "entities": [
+   "FR2004",
+   "Delaware Life",
+   "Fitch",
+   "JPMorgan Chase",
+   "SoLa Impact",
+   "Mesa West",
+   "Hild",
+   "TSMC",
+   "QQQ",
+   "Mike Johnson",
+   "Dell'Oro",
+   "USDJPY",
+   "St. Johns River"
+  ],
+  "dispatch_note": "Small-items (WQ-622 A); ROUTINE, no PRIORITY leg. Rows 3 to 5 carry case: for CREED's named-case feed (CHECKLIST 10.8). Row 9 combo:none stays on the BOARD.",
+  "route_origin": "WALTER evening boot 12/10",
+  "route_summary": "FR2004, Delaware Life, CRE cases, TSMC, QQQ analog, Johnson, Russia fuel, flood, date trap",
+  "event_window": "closed",
+  "small_items": true
+ }
+]

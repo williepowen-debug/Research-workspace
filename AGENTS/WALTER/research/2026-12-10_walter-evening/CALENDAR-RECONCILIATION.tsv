@@ -1,0 +1,5 @@
+release	period	scheduled	source	BOARD_or_owner_record	outcome
+Fed H.4.1	w/e 12/09	2026-12-10 16:30 ET	DOCKET REGINALD wake (L1476)	REGINALD STATUS 12/10 after-close row: primary credit $8.859B, mind-changer not met (f3b5f6c815)	OWNER-COMPLETED (REGINALD); no routing owed
+NY Fed FR2004 primary dealer positions	as-of 12/02	2026-12-10 about 16:15 ET	BOND STATUS (VX-BND-04 upgrade leg, BND-36)	read by WALTER at the NY Fed markets API 21:5xZ (fr2004-read.txt); no BOND record yet	CARDED (SIG-W-20261210-016 row 1; BOND grades)
+House Intelligence hearing, Jensen Huang (classified)	-	2026-12-10 14:00 ET	VIOLET CATALYSTS; carried from the afternoon closeout	CNBC 11:55 ET written statement, AP 16:21 ET read via helper	CARDED (SIG-W-20261210-011)
+Vanke 22 MTN004 vote result	-	2026-12-10	ZHAO STATUS	not found by my search at 21:5xZ; ZHAO last 14:55 ET header	UNKNOWN (ZHAO grades; carried)

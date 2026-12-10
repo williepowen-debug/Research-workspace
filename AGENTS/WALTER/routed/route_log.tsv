@@ -2699,3 +2699,9 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-10T19:30:14Z	SIG-W-20261210-008	WALTER resumption refresh 14:29 ET	VIX +5 safety net crossed 13:05 ET; high 26.53; S&P -2.5%; cause unknown	FLASH	VIOLET,TERRY	HENRY,LIQUID,RED,PROME	0.9
 2026-12-10T19:34:41Z	SIG-W-20261210-009	WALTER on PROME's 14:32 ET ask	No new cause found; steady chip-led slide; reported causes already carded	ROUTINE	VIOLET,TERRY	HENRY,LIQUID,RED,PROME	0.6
 2026-12-10T20:00:09Z	SIG-W-20261210-010	WALTER afternoon closeout 12/10	Capital rules, 30Y auction, China prices, flood re-read, site stops, card-rule notices	ROUTINE		LIQUID,BOND,HENRY,CORAL,AEOLUS,VIOLET,RED,PROME	0.8
+2026-12-10T21:53:26Z	SIG-W-20261210-011	WALTER evening boot, Research-Intake titles	Huang apology and diversion admission; Nvidia rental model proposal	PRIORITY	VULCAN	ZHAO,HAWK,BROCK,LIQUID,HENRY,RED,PROME	0.8
+2026-12-10T21:53:26Z	SIG-W-20261210-012	WALTER evening boot, Research-Intake titles	Nscale board weighs Monarch sale; Nvidia backstop sought; IPO to 2027	PRIORITY	VULCAN,BROCK,RED	LIQUID,SHADE,WATT,HENRY,PROME	0.65
+2026-12-10T21:53:26Z	SIG-W-20261210-013	WALTER evening boot close scan	BKX bear market on closes; OZK below its 45 band	ROUTINE	OZK,REGINALD	KREW,GIBBS,RED,HENRY,PROME	0.85
+2026-12-10T21:53:26Z	SIG-W-20261210-014	WALTER evening boot, Research-Intake titles	Multi-day US wire delays; Finzly blamed secondhand	IMMEDIATE	CYPHER	LIQUID,REGINALD,SHADE,VULCAN,RED,PROME	0.75
+2026-12-10T21:53:26Z	SIG-W-20261210-015	WALTER evening boot, Research-Intake titles and Will's bookmarks	State UI and payroll systems attacked; claims count at risk; Cyber Command breach reported	PRIORITY	CYPHER,LABOR	CARL,HENRY,HAWK,RED,PROME	0.75
+2026-12-10T21:53:26Z	SIG-W-20261210-016	WALTER evening boot 12/10	FR2004, Delaware Life, CRE cases, TSMC, QQQ analog, Johnson, Russia fuel, flood, date trap	ROUTINE		BOND,SHADE,CREED,HOMER,VULCAN,ZHAO,QUBE,OSPREY,YURI,SAM,CORAL,AEOLUS,FALCON,PROME	0.75

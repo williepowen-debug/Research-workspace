@@ -1,29 +1,46 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-10T14:25:37Z",
-  "items": 2,
+  "checked_at": "2026-12-10T21:54:56Z",
+  "items": 6,
   "scan": {
-    "checked_at": "2026-12-10T14:23:17Z",
-    "head_checked_at": "2026-12-10T14:23:17Z",
+    "checked_at": "2026-12-10T21:47:36Z",
+    "head_checked_at": "2026-12-10T21:47:35Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 2
+    "attempts": 3
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 2
+    "fully_read": 6
   },
   "dispositions": {
-    "DISPATCH": 2
+    "FOLD": 3,
+    "DISPATCH": 3
   },
   "follow_ups": [
     {
-      "id": "2130763918012240317",
-      "ref": "BOARD/SIG-W-20261210-007-CLAIM-PNC-CEO-Demchak-at-Goldman-conference-Dec-9-some-AI-data-center-contracts-now-pay-only-once-capacity-runs-tied-to-permits-and-power-the-X-post-no-longer-guaranteeing-payment-not-found-in-any-source-read.md"
+      "id": "2131055695541801355",
+      "ref": "BOARD/SIG-W-20261210-016-Small-items-Dec-10-evening-FR2004-long-end-fell-Delaware-Life-cut-to-BBB-plus-three-named-CRE-foreclosure-cases-Atlanta-apartments-TSMC-China-halt-QQQ-analog-Speaker-Johnson-Russia-fuel-flood-re-read-date-trap.md"
     },
     {
-      "id": "2130812418733531463",
-      "ref": "BOARD/SIG-W-20261210-006-Japan-November-corporate-goods-prices-plus-7-7pct-yy-plus-0-6pct-mm-BOJ-October-revised-up-to-7-4pct-from-7-1pct-import-prices-plus-2-1pct-mm-on-crude-LNG-naphtha-expectations-7-1pct-in-the-X-post-unverified.md"
+      "id": "2131049958505939226",
+      "ref": "BOARD/SIG-W-20261210-016-Small-items-Dec-10-evening-FR2004-long-end-fell-Delaware-Life-cut-to-BBB-plus-three-named-CRE-foreclosure-cases-Atlanta-apartments-TSMC-China-halt-QQQ-analog-Speaker-Johnson-Russia-fuel-flood-re-read-date-trap.md"
+    },
+    {
+      "id": "2131083623281672333",
+      "ref": "BOARD/SIG-W-20261210-015-State-unemployment-insurance-systems-hit-by-AI-assisted-attacks-in-at-least-17-states-since-Dec-4-nine-portals-offline-Maryland-no-new-claims-state-payrolls-hit-DOL-criminal-investigation-Cyber-Command-breach-reported.md"
+    },
+    {
+      "id": "2131066370729124047",
+      "ref": "BOARD/SIG-W-20261210-015-State-unemployment-insurance-systems-hit-by-AI-assisted-attacks-in-at-least-17-states-since-Dec-4-nine-portals-offline-Maryland-no-new-claims-state-payrolls-hit-DOL-criminal-investigation-Cyber-Command-breach-reported.md"
+    },
+    {
+      "id": "2131076627899502987",
+      "ref": "BOARD/SIG-W-20261210-015-State-unemployment-insurance-systems-hit-by-AI-assisted-attacks-in-at-least-17-states-since-Dec-4-nine-portals-offline-Maryland-no-new-claims-state-payrolls-hit-DOL-criminal-investigation-Cyber-Command-breach-reported.md"
+    },
+    {
+      "id": "2131030169032729074",
+      "ref": "BOARD/SIG-W-20261210-016-Small-items-Dec-10-evening-FR2004-long-end-fell-Delaware-Life-cut-to-BBB-plus-three-named-CRE-foreclosure-cases-Atlanta-apartments-TSMC-China-halt-QQQ-analog-Speaker-Johnson-Russia-fuel-flood-re-read-date-trap.md"
     }
   ],
   "requests": []

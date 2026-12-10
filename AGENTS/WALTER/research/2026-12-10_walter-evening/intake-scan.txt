@@ -1,0 +1,60 @@
+RESEARCH-INTAKE scan — 2026-12-10 21:45Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-10T19:51:37Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 270 (trailing median 72 over 10 batches)
+  OK   data/2026-12-10/news.json: 1 of 299 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-10/news.json was rewritten by the collector after --mark (fingerprint c47e8f3e68ae -> 0375f6affd32): re-scanning it whole; read its ordinary headlines too
+
+[news batches scanned — 1: 2026-12-10..2026-12-10]  (catch-up from last_marked_batch data/2026-12-10/news.json)
+
+[NEW breaches to ROUTE — 4]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  ROUTINE   INFO   -> (per-item agents field)  [7 NEW_WATCH]
+      7 NEW_WATCH item(s) — read data/2026-12-10/news.json
+  ROUTINE   INFO   -> CRUISE  [DEVELOPMENT [known entity Norwegian Cruise + escalation qualifier]]
+      Norwegian Cruise Line: More Pain In 2027 - Swing-Trade Downside Reversal Ahead (Rating Downgrade) - Seeking Alpha
+  ROUTINE   INFO   -> SAM  [DEVELOPMENT [known entity BOJ + escalation qualifier]]
+      BOJ Risks Fueling Yen Weakness as Intervention Worries Grow - Bloomberg
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 22 days before collection]]
+      Prediction: Colette Kress Is More Vital to Nvidia’s Future Than Her Interim CEO Title Implies - The Motley Fool
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 7 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:ab1b4d84066a  1 row(s), 2026-12-10..2026-12-10
+      Kenny Polcari on Nvidia, 2027 and stock picks - Opening Bell Daily
+      https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN2NsYjdYbk84SWVjRGJLMUhNWTdGdnMtbU54WDdtRU1pLUlZSGljeWZjTnFnZXFLWUVWMHhvUkJLMDZ0RExlNFhMWUdRdi1RQmVjaVJyQkxieHZDaDgyRXVhYjByOEh2dFI5bDNWMjAzSHU2ZWt5NUhmalUzRHIwRjZyM25DMGNleDN6RDQ5cVZabE1CbE5Gb05FYzFXR0ZjUU1nQ0c3TzRuQ00wS1V6RVdKcHU3NnZNSlNr?oc=5
+  gpu:39985392f72e  1 row(s), 2026-12-10..2026-12-10
+      GPU-backed debt faces valuation and technology obsolescence risks - Beinsure
+      https://news.google.com/rss/articles/CBMilwFBVV95cUxQVXpRbDQzczA5cndsYjJCdHNnY2JMQ1E4T0dNb3J1SlVRM2VoWUhvazI2MXVxb2FMcTdSQ1hJY3N1NGVxT0JoZkh3dlRmak85dmpQa2szRmFtdHhoNlhUYVpZUkNCeGpwOEcxdmx3WGdwZzV4NXpoS1BqaUVVUGx6ajl6LUt3dW5wMHZYaDBhRFY5cFl5bzRJ?oc=5
+  gpu:40d4d832656f  1 row(s), 2026-12-10..2026-12-10
+      Strong Demand Keeps Hyperscalers in Buildout Mode | Morningstar UK - Morningstar
+      https://news.google.com/rss/articles/CBMirAFBVV95cUxNVjZPYV9yeS12eHpxa3RZNjNxSW9ISTlETnpyYUtPcDUtUHgzcVNraWl1dGExdlF4azJxb1lLWGxiU0xuaHBQTUVvVTZmSENFSjVmS2c0OW95a3M2WTJtSjhHeGk1Tkd2Z0tCTnlpQ2Q0cEdVeTFjZlhnZ3VVenlNZ184NUlqbmNDV0tlbjBvWUw1dWdBNlhDWXJhWDFpWjEtcG56aDFCc3pQTWtW?oc=5
+  gpu:37984bffeb38  1 row(s), 2026-12-10..2026-12-10
+      Why AI's Debt Boom Looks Like Dot-Com—With A Contagion Twist - Forbes
+      https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcl9YcWQtQ196aEpvRFFWOUd0RUYwWkJrVUtzMVhkYkJPLTdubi1tQ1E3cTVQN3UwdzZCcE00Z1Y4ZFRXMUxabUZybFNUYVZIeVZTMzdILUh3ZDFRc3lLb1dmN3VJcDdBQ2ZxVFlXdldxZm9fX1pLb3hHQzVQZGdXU3ZPc1FwOEt1ck5lNDdYMFpXaEpEczV2ZldtTXlZNVVIYWpIaUhWMERGYy1iTlZZWEo4NlNkMDNxOGlXYUZYckRJaGM?oc=5
+  gpu:1836eeffbe08  1 row(s), 2026-12-10..2026-12-10
+      MPs want residual value guarantee for used electric commercial vehicles - Fleet News
+      https://news.google.com/rss/articles/CBMipwFBVV95cUxON2ZVMTBYVHh3cHdhOEhJek9lUDRlWVJVRThxSDdIMGZBbDFkeFdKZnYwRVlCbEhPSzJUenRUTm54bmtWMlR2TUd6dWRrUWZuTHd3MTlreG5kQndCNGR0RG5TNEJsRHJoWnVGYm1YYkxqQWdlUXpXZnZnWm1YbWwzZU9hb1ZKclF4eG9iT0hCWGhuTXhpWlkxUWs1VHhGYzJ3XzhJc2RmTQ?oc=5
+  gpu:eb287c5dfea3  1 row(s), 2026-12-10..2026-12-10
+      Broadcom (AVGO) Q4 2026 Earnings Call Transcript - The Globe and Mail
+      https://news.google.com/rss/articles/CBMizgFBVV95cUxOZVB2dVNTeVNqV1hVSjVWMnFQTmJVU1NxWmFFZlNNamxjS3dBRENyV1I3a2R0ampvYmdidHk4VGtkQ3pxVVRNTXFRNGFCd1liZDh3RXMwOTVDOTRUSmo2VU1saDNGM1hBYXR3ZDN3Y0lySngycWVKNUxtTGFRdEVQY1AyZnp1YmxialZPdE9HdTM3a1Z1UVRuOFNrUEZHY1dXMlpFX1l1SkVFcDdXZmp5eURWMEVHd2lCZ29nN3hIWGQ0emI5TFI5MkJhSEVBZw?oc=5
+  gpu:b3ae43725332  1 row(s), 2026-12-10..2026-12-10
+      VinFast addresses EV barriers - PressReader
+      https://news.google.com/rss/articles/CBMilAFBVV95cUxQSkpqWlF1d01fdTBBZ3phaTFzbUZuUFZBUWRqTVFwOW1xdTd5clZ0d041S2lfbTRJMUpXOVh1YS1VN05RTTZHd2ZmcTlBTjE2WlJKUjVvVjlHQ1VCOFZNbTBYQVd5WW5mS01WczVhc19KcXhOMjNVNVVobnBzaU1wb2t2TDIyNnVxYVBYMWFmY1I0NGhM?oc=5
+
+[suppressed — still-true, already seen — 5]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.23 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=365.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=365bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:META_2026_12_08_5_02_  (META 2026-12-08 ['5.02'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-10/news.json  0375f6affd32
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-10/news.json --receipt f172e32eb754

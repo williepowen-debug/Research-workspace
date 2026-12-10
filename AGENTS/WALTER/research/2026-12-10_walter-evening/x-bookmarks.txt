@@ -1,0 +1,33 @@
+X-BOOKMARK scan — Will's new bookmarks
+================================================================
+
+Fetched 6 new bookmark ID(s) in this scan segment; see the review/coverage receipt below.
+
+[media] 0 image(s) saved under /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache (gitignored; open them to read charts)
+
+[NEW bookmarks to ROUTE — 6]  source: x-bookmark  (Will-originated — do not kill on Novelty without reading the body)
+
+  1. 2131055695541801355  @MHaas2020  2026-12-10T15:57:25.000Z
+     │ Atlanta apartments. The CRED, the bad and the ugly.  The CRED:  A 318-unit community in Smyrna, built in 2014, got a new $41.7M Freddie Mac loan at the end of September. Fixed at 5.41% for five years, 51% LTV, 1.91x DSCR, 96% occupied. A really solid loan.  The Bad:  A 167-unit complex in Decatur on an Agency loan. A fire last year took two buildings offline, and occupancy fell from 96% at underwriting to 61%. Coverage dropped to 0.62x, the loan is 90+ days late, and the borrower told the special servicer it can't support the property anymore. They're now talking about a modification.  The Ugly:  Two bridge loans in Roswell and Sandy Springs, both from the same 2021 CRE CLO. 540 units and $91M combined. Both properties are about 90% occupied and still can't cover their debt, at 0.68x and 0.43x. Both matured this summer without paying off, and the special servicer has filed for foreclosure on each.  Same metro. A lot of the difference comes down to when the loan was made and how it was structured.
+
+  2. 2131049958505939226  @OddStats  2026-12-10T15:34:37.000Z
+     │ You probably won't believe this any more than I did, but there have been 4 times in history that QQQ gapped down the day after a FOMC, filled that gap mid-day, but still closed down at least -1%.  All 4 times? QQQ was higher 1mo, 3mo, 6mo, and 1yr later.
+
+  3. 2131083623281672333  @FirstSquawk  2026-12-10T17:48:24.000Z
+     │ US AIR FORCE SHUTS DOWN ITS 'PLATFORM ONE' SOFTWARE DELIVERY SYSTEM AFTER AN AI COMPANY DISCOVERED CHINESE CODE EMBEDDED IN THE PLATFORM, RAISING CYBERSECURITY CONCERNS, ACCORDING TO SOURCES.
+
+  4. 2131066370729124047  @DeItaone  2026-12-10T16:39:50.000Z
+     │ US CYBER COMMAND HACKED BY FOREIGN ADVERSARY: NBC  HACK INVOLVED TWO INTERNAL US CYBER COMMAND NETWORKS: NBC
+
+  5. 2131076627899502987  @HormuzLetter  2026-12-10T17:20:36.000Z
+     │ BREAKING: US Cyber Command hit by major cyberattack from a "foreign adversary" targeting critical Pentagon software platforms, per NBC.
+
+  6. 2131030169032729074  @DMichaelTripi  2026-12-10T14:15:59.000Z
+     │ NEW: Speaker of the House Mike Johnson to resign early before his term is over according to MSNOW.
+
+
+Bookmark receipt — 2026-12-10T21:47:36Z
+Fetched 6 item(s); review is not yet recorded.
+Returned traversal complete through its recorded head check; this is not owner consumption or a remote snapshot guarantee.
+Latest head check: 2026-12-10T21:47:35Z
+After routing: create --review-template <new-file.json>, fill read states/dispositions, then --mark --review <file.json>.

@@ -2211,6 +2211,69 @@
         "2026-12-09"
       ],
       "closed": "2026-12-09T14:58:46Z"
+    },
+    "gpu:eb287c5dfea3": {
+      "title": "Broadcom (AVGO) Q4 2026 Earnings Call Transcript - The Globe and Mail",
+      "disposition": "DUP",
+      "ref": "SIG-W-20261209-009 row 1 (Broadcom FQ4 8-K read); transcript title only",
+      "days": [
+        "2026-12-10"
+      ],
+      "closed": "2026-12-10T21:54:36Z"
+    },
+    "gpu:ab1b4d84066a": {
+      "title": "Kenny Polcari on Nvidia, 2027 and stock picks - Opening Bell Daily",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; Opening Bell Daily interview, opinion",
+      "days": [
+        "2026-12-10"
+      ],
+      "closed": "2026-12-10T21:54:36Z"
+    },
+    "gpu:39985392f72e": {
+      "title": "GPU-backed debt faces valuation and technology obsolescence risks - Beinsure",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; Beinsure explainer on GPU-backed debt risk, no event",
+      "days": [
+        "2026-12-10"
+      ],
+      "closed": "2026-12-10T21:54:37Z"
+    },
+    "gpu:40d4d832656f": {
+      "title": "Strong Demand Keeps Hyperscalers in Buildout Mode | Morningstar UK - Morningstar",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; Morningstar UK opinion on hyperscaler buildout",
+      "days": [
+        "2026-12-10"
+      ],
+      "closed": "2026-12-10T21:54:37Z"
+    },
+    "gpu:37984bffeb38": {
+      "title": "Why AI's Debt Boom Looks Like Dot-Com—With A Contagion Twist - Forbes",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; Forbes opinion (forbes.com on the fleet stop list, not opened)",
+      "days": [
+        "2026-12-10"
+      ],
+      "closed": "2026-12-10T21:54:37Z"
+    },
+    "gpu:1836eeffbe08": {
+      "title": "MPs want residual value guarantee for used electric commercial vehicles - Fleet News",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; UK electric-van residual values, not GPU",
+      "days": [
+        "2026-12-10"
+      ],
+      "closed": "2026-12-10T21:54:38Z"
+    },
+    "gpu:b3ae43725332": {
+      "title": "VinFast addresses EV barriers - PressReader",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; VinFast EV, not GPU",
+      "days": [
+        "2026-12-10"
+      ],
+      "closed": "2026-12-10T21:54:38Z"
     }
   }
 }
