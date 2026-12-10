@@ -68,7 +68,7 @@ Unchanged; pointer carried through LC-ROTATED.md. WQ-849 items C, D, E, F, G are
 
 ## CLOSEOUT RECEIPT
 
-Tier 2 FULL closeout, desktop, 2026-12-10T00:06:51Z, on Will's word ('Okay please do full close out WALTER'). Publication: the session commits through 494976d615 were on origin before the closeout (carried by later desks' pushes; `git branch -r --contains 494976d615` showed origin/master at 00:0xZ 12/10); the closeout commit and its push are recorded in the receipt-only commit that follows. Delivered is not consumed.
+Tier 2 FULL closeout, desktop, 2026-12-10T00:06:51Z, on Will's word ('Okay please do full close out WALTER'). Publication: the session commits through 494976d615 were on origin before the closeout (carried by later desks' pushes; `git branch -r --contains 494976d615` showed origin/master at 00:0xZ 12/10); the closeout commit e5bf1b44f7 was pushed by scripts/safe-push.sh ('Pushed. CONFIRMED: HEAD e5bf1b44f7 is on origin/master (fresh fetch).'); this receipt-only commit follows the same way. Root session-end steps: 1b orphan check advisory (foreign BOND and PROME files only, not swept); 1c no superseded figure; 1c-bis no kill owed; 1d no auto-memory written; 1e weekdays PASS. Delivered is not consumed.
 - Done: flood run 00:03Z (no change); step 13 (21 rows); 9b consumption at artifacts; doorbell rows; STATUS (12a to 12f); MEMORY; this record; closeout_run full.
 - Skipped, said plainly: step 7i not re-run at closeout; step 8 fs-scan and step 9 LIAISON/REQ not re-run (done at the 12/9 00:38Z closeout); retirement review (not due); dispatch_card fixes; a closing market scan (last 21:59Z, after the close).
 
@@ -78,6 +78,7 @@ Tier 2 FULL closeout, desktop, 2026-12-10T00:06:51Z, on Will's word ('Okay pleas
  "as_of": "2026-12-10T00:06:51Z",
  "next_review": "2026-12-10",
  "publication": [
+  {"commit": "e5bf1b44f7", "state": "published", "note": "closeout commit; scripts/safe-push.sh: CONFIRMED HEAD e5bf1b44f7 is on origin/master (fresh fetch)"},
   {"commit": "494976d615", "state": "published", "note": "last session commit before the closeout; on origin/master per git branch -r --contains after a fresh fetch 00:0xZ 12/10"},
   {"commit": "d1c5e57bbf", "state": "published", "note": "IMMEDIATE card 008; scripts/safe-push.sh: CONFIRMED HEAD d1c5e57bbf is on origin/master (fresh fetch)"},
   {"commit": "254f691901", "state": "published", "note": "packet to PROME; scripts/safe-push.sh: CONFIRMED HEAD 254f691901 is on origin/master (fresh fetch)"}
