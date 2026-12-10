@@ -94,7 +94,8 @@ Parse `tau == 0` rows, dedupe by timestamp, apply the same status/≥34 kt filte
 
 > 🔴 **RE-CUT 2026-09-18 after the hurricane worker's gap #4: this section listed four PUBLISHER NAMES and no COMMANDS, while the peril leg above carries copy-paste commands throughout.** A worker cannot execute a publisher name, so **every loss figure was being reached by ad-hoc search rather than by a verified instrument — and that asymmetry is the structural reason the loss leg keeps going stale between vintages.** One command below is now verified; the rest are honestly marked as unresolved rather than left as names implying a route exists.
 
-### ✅ VERIFIED — cat-bond insurance risk spread (the MID-CYCLE surface) · added 2026-09-18
+### ⛔ STOPPED 2026-12-10 — artemis.bm answered a Cloudflare challenge (HTTP 403, "Just a moment...") to one ordinary read at 09:05 ET 12/10, after Will's one-time re-check had shown it open; a stop for good under WQ-847 B (KB-AEO-374). Do not run the command below. AEO-03's resolving instrument (Guy Carpenter's 1/1 briefing) is unaffected.
+### (was) ✅ VERIFIED — cat-bond insurance risk spread (the MID-CYCLE surface) · added 2026-09-18
 **This is AEO-03's SEARCH instrument (KB-AEO-121). It is NOT the resolving instrument — that stays the Jan-1-2027 renewal ROL print.**
 ```bash
 curl -s -A "Mozilla/5.0" -L "https://www.artemis.bm/catastrophe-bond-market-yield/"

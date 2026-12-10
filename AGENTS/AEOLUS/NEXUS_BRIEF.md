@@ -2,16 +2,16 @@
 
 **Purpose:** curated synthesis writeback, rewritten at closeout only when a figure, threshold, or cross-desk send or wait in it changed (NEXUS schema §4.1, WQ-719 A). Compact routing-first variant (NEXUS Amendment 9, Will-approved 7/31). `outbox/` is 🔴-crisis-only.
 
-**Last writeback: 2026-12-05 21:52 ET (PROME Saturday catch-up, Will 21:36 ET: St. Johns crests in, MWD 12/08 letter asks conditional authority, Memphis rose, FAO November; KB-362…369; no score moved; folded with STATUS.)** Prior: 2026-12-02 11:16 ET.
+**Last writeback: 2026-12-10 09:10 ET (PROME due-row wake D:L1013: AEO-14 MISS; MWD voted a conditional contribution 12/08; CPC 12/10 historic odds 1 in 4; Artemis and Legistar stopped; KB-370…374; no score moved; folded with STATUS.)** Prior: 2026-12-05 21:52 ET.
 **WAITING-FOR:**
-- **12/07–08:** MWD vote on CONDITIONAL authority to execute the Lower Basin Interim Operating Plan Agreement 2027–28 (KB-363) · **12/10:** federal answer in *Nevada v. Burgum*, CPC ENSO, WASDE · **after 12/07:** re-judge C5 3 or 2 on observed Memphis (observed ROSE to +5.75 [12/06]; forecast crest 11.8 on 12/13, then low −4.4 on 1/02/27) · **~mid-Dec:** December 24-Month Study · **12/17:** CPC seasonal
-- **to 12/13+:** St. Johns crests all in: Sanford 9.24 (12/01–03) vs 8.96 record, DeLand 6.51 (12/02–04) vs 6.33, Astor 4.47 (11/27), Cocoa 18.77 (11/21); now 9.15 / 6.48 / 4.23 / 17.57 [20:30–21:15 ET 12/05]; all in NWS major stage through 12/13; Cocoa back to its 17.2 homes line about 12/11; Sanford Landing Apartments line 9.5 ft never reached; no warning names an apartment or condo; DR-4957 PA only in Volusia + Seminole, Lake none [OpenFEMA 12/02] (KB-362; one figure with CORAL, packet 12/05; hazard side KB-367) · **California:** 12/01 burn-scar flash floods, no loss figure (KB-354) · **by 12/22:** West Coast residual re-read before the 12/23–25 king tides · **12/11:** AEO-18 MWD vote grade · PROME: DOCKET rows for AEO-18/19 and AEO-17's re-date (D:L1250)
+- **12/10 (not read this session):** federal answer in *Nevada v. Burgum*, WASDE 12:00 ET · **after 12/07:** re-judge C5 3 or 2 on observed Memphis (observed ROSE to +5.75 [12/06]; forecast crest 11.8 on 12/13, then low −4.4 on 1/02/27) · **~mid-Dec:** December 24-Month Study · **12/17:** CPC seasonal
+- **to 12/13+:** St. Johns crests all in: Sanford 9.24 (12/01–03) vs 8.96 record, DeLand 6.51 (12/02–04) vs 6.33, Astor 4.47 (11/27), Cocoa 18.77 (11/21); now 9.15 / 6.48 / 4.23 / 17.57 [20:30–21:15 ET 12/05]; all in NWS major stage through 12/13; Cocoa back to its 17.2 homes line about 12/11; Sanford Landing Apartments line 9.5 ft never reached; no warning names an apartment or condo; DR-4957 PA only in Volusia + Seminole, Lake none [OpenFEMA 12/02] (KB-362; one figure with CORAL, packet 12/05; hazard side KB-367) · **California:** 12/01 burn-scar flash floods, no loss figure (KB-354) · **by 12/22:** West Coast residual re-read before the 12/23–25 king tides · **12/11:** AEO-18 MWD vote grade (its Legistar instrument is stopped since 12/10; question with PROME) · PROME: DOCKET rows for AEO-18/19 and AEO-17's re-date (D:L1250)
 
 ---
 
 ## 🔴 C6 — COLORADO: the cut starts 1/1 signed or not; power is the dated consequence (score 4)
 - **November 24-Month Study (11/16):** Mead below 1,035 ft from **March 2027**, low **1,014.00** (Jul 2027); Hoover capacity printed **~309 MW May–Sep 2027** vs ~1,300 MW summer 2026 (KB-280/281). Realised Mead **1,041.33** [11/22] (physical band ORANGE, 6.33 ft above 1,035); realised 1,041.35 [12/01]; **agreement band ORANGE since 12/02** (unexecuted 30 days out, KB-356), Powell **3,540.62** [11/19]. Leg 2 NOT FIRED (min above 1,000 and 1,010). AEO-16 MISS.
-- **Deal unsigned [12/05]; MWD 12/08 item 8-7 now asks CONDITIONAL authority to execute (MWD cap 818,400 af of CA's 880,000; LB 2.5 maf over 2027–28); terms not final, talks continue past 12/08, intra-CA terms in January** (KB-363). Red (unexecuted at 1/1/27) ~75% unscored. Unsigned on 1/1: Secretary sets the split (§5.3.A.3); no new ICS after 12/31 (§5.4); Arizona's banked-water make-whole lapses. Interior's FEIS priority model: **AZ −1,161,018 af · NV −88,982 · CA 0** vs the deal's 760/50/440 (KB-292). ⚠️ The ROD says the model does not decide the split; Arizona disputes it.
+- **Deal unsigned [12/10]; MWD's board voted 12/08 to contribute 818,000 af over 2027–28, contingent on the Lower Basin agreement's terms (Mead ICS access, no-precedent confirmation, a seat at later talks); MWD 409,000 + CVWD 31,000 af/yr = CA's 440,000** (MWD release dated 12/09, KB-371; staff letter KB-363). Red (unexecuted at 1/1/27) ~65% unscored (was ~75%). Unsigned on 1/1: Secretary sets the split (§5.3.A.3); no new ICS after 12/31 (§5.4); Arizona's banked-water make-whole lapses. Interior's FEIS priority model: **AZ −1,161,018 af · NV −88,982 · CA 0** vs the deal's 760/50/440 (KB-292). ⚠️ The ROD says the model does not decide the split; Arizona disputes it.
 - WQ-704 doc: `research/2026-11-19_lake-mead-jan-1-2027-unsigned-agreement.md`. Routed: TERRY (handoff, no vehicle named), WATT (Hoover capacity).
 
 ## 🟠 C5 — RHINE LOW WATER ENDED, MISSISSIPPI AUTUMN LOW OBSERVED (score 3 since 11/22)
@@ -30,12 +30,12 @@
 | C3 | 2 🟡 | CPC 11/19 still warm; vortex rebuilt |
 | C4 | 2 🟡 | rain and tide not band inputs |
 | C5 | 3 🟠 | Rhine low water ended 11/27; Memphis rose to +5.75 [12/06], forecast low −4.4 on 1/02/27; Kaub 96 cm falling |
-| C6 | 4 🔴 | deal unsigned, agreement band ORANGE 12/02; MWD 12/08 = conditional authority; Mead path below 1,035 from March |
+| C6 | 4 🔴 | deal unsigned, agreement band ORANGE 12/02; MWD voted a conditional contribution 12/08; Mead path below 1,035 from March |
 **Composite 14/30 · kill rules fired 1 (C1), confirm rules 0 · moved since 11/19: C5 4→3 (11/22), C1 2→1 (12/02).**
 
 ## WHAT NEXUS/PROME SHOULD KNOW
 - **Ownership (Will 11/23, KB-322):** AEOLUS carries El Niño and hurricane-season outlooks; CORAL keeps El Niño's effect on Florida and storms threatening Florida (WALTER routing v0.53). Food-CPI routes to CARL.
-- **Predictions (11/24, Will's WQ-741/743 A):** AEO-17 now reads at the first OND print (NO-VERDICT 1/20/27); AEO-18 MWD vote 50%; AEO-19 FL Dec–Feb rain ≥9.78 in 75%. Rule 'European low water ended' (Kaub ≥77 cm, 10 days) RECORDED 11/27 (KB-343).
+- **Predictions (11/24, Will's WQ-741/743 A):** AEO-17 now reads at the first OND print (NO-VERDICT 1/20/27); AEO-18 MWD vote 50%; AEO-14 AO graded MISS 12/10 (KB-370); CPC 12/10 cut historic (RONI ≥2.5) NDJ odds to 1 in 4 (KB-372, AEO-17 frozen at 40%); AEO-19 FL Dec–Feb rain ≥9.78 in 75%. Rule 'European low water ended' (Kaub ≥77 cm, 10 days) RECORDED 11/27 (KB-343).
 - Root independence: C5-Rhine (European basin) · C5-Mississippi (US-interior drought, shared with C2) · ENSO cluster (C1/C2/C3/C5-Panama/C6) · coastal (wind + sea level) are separate roots.
 - **The Hoover consequence does not depend on the signature; the water split does.** Count them as one C6 root, two legs.
 - **Nothing here is a trade**; TERRY holds the WQ-704 handoff and the 11/22 C5 handoff.

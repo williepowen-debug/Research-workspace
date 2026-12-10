@@ -52,7 +52,7 @@ Drought was originally filed in this folder because it was the instrument I was 
 | Source | What it gives |
 |---|---|
 | **Gallagher Re** / **Munich Re** / **Aon** cat reports | H1 and full-year insured nat-cat tallies vs 10-yr average — **the RED-band instrument** |
-| **Artemis.bm** | reinsurance ROL, renewal pricing, cat-bond issuance |
+| ⛔ **Artemis.bm** (STOPPED 2026-12-10, Cloudflare challenge; KB-AEO-374) | reinsurance ROL, renewal pricing, cat-bond issuance |
 | **Climate Central** | the NCEI successor for event-loss framing |
 | **CA DOI** / **CA FAIR Plan** | non-renewal rates, residual-pool enrollment, assessments |
 | State insurance departments (WA, CO, OR, TX) | non-renewal + carrier-exit filings in newly-repricing states |

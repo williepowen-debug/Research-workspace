@@ -173,3 +173,18 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-05T21:51ET	SIG-W-20261204-013	noted	INBOX_WALTER	Flood re-read; Cocoa 17.66 slow fall; matches.
 2026-12-05T21:51ET	SIG-W-20261205-004	noted	INBOX_WALTER	Row 9 El Nino titles (UN 'through 2027' conflicts with WMO 'to March', unread) and row 10 FL flood/insurance titles: KB-368.
 2026-12-05T21:51ET	SIG-W-20261205-007	noted	INBOX_WALTER	Rows 15 (El Nino and SE FL estuaries title) and 18 (flood re-read 22:50Z) logged KB-368/362.
+2026-12-10T09:08ET	2026-12-09_from-DAEDALUS_L5-confirm-read-of-12-05-closeout	deferred	INBOX_DIRECT	ACTION 1 (re-key or retire exit legs C4 non-renewals, C5 Rhine freight, C5 pass-through) deferred: today's brief forbids instrument or rule changes; returned to PROME in memo 2026-12-10_from-AEOLUS_due-row-12-10. ACTION 2 done: cards drained, AEO-14 graded (KB-374).
+2026-12-10T09:08ET	SIG-W-20261206-003	noted	INBOX_WALTER	Row 10 El Nino/Florida title and row 12 flood re-read logged KB-373.
+2026-12-10T09:08ET	SIG-W-20261207-002	noted	INBOX_WALTER	Rows 16 (El Nino winter storms title) and 17 (flood re-read) logged KB-373.
+2026-12-10T09:08ET	SIG-W-20261207-011	noted	INBOX_WALTER	Row 1 flood re-read (Cocoa 17.44, no line newly crossed) KB-373.
+2026-12-10T09:08ET	SIG-W-20261207-014	noted	INBOX_WALTER	Row 6 flood re-read KB-373; rest not AEOLUS.
+2026-12-10T09:08ET	SIG-W-20261207-018	noted	INBOX_WALTER	Row 15 Florida wet-stretch forecast opinion KB-373 (AEO-19 context); rest not AEOLUS.
+2026-12-10T09:08ET	SIG-W-20261208-009	noted	INBOX_WALTER	Row 11 flood re-read KB-373.
+2026-12-10T09:08ET	SIG-W-20261208-022	noted	INBOX_WALTER	Rows 7 (ERCOT winter storm, WATT) and 18 (Ecuador El Nino) KB-373; row 16 FL rate cuts CORAL's.
+2026-12-10T09:08ET	SIG-W-20261208-026	noted	INBOX_WALTER	Row 4 flood unchanged KB-373.
+2026-12-10T09:08ET	SIG-W-20261209-001	noted	INBOX_WALTER	Row 1 NWS: rain next week may slow the St. Johns fall, slight rise possible; row 2 Cocoa KB-373.
+2026-12-10T09:08ET	SIG-W-20261209-003	noted	INBOX_WALTER	Row 26 flood KB-373; rest not AEOLUS.
+2026-12-10T09:08ET	SIG-W-20261209-012	noted	INBOX_WALTER	Rows 22 (El Nino titles) and 27 (Cocoa 17.26) KB-373; row 1 Rowan insurer claim noted for C1 (SHADE's).
+2026-12-10T09:08ET	SIG-W-20261209-014	info-only	INBOX_WALTER	Row 2 flood unchanged (no new record); row 1 not AEOLUS.
+2026-12-10T09:08ET	SIG-W-20261210-001	acted	INBOX_WALTER	Artemis ordinary read 09:05 ET: Cloudflare challenge, STOPPED for good (KB-374); recipes marked in hurricane/ and wildfire/SOURCES.md; packet to WALTER; PROME memo GAPS.
+2026-12-10T09:08ET	SIG-W-20261210-002	noted	INBOX_WALTER	Flood closeout re-read (Cocoa 17.24 above 17.2, Sanford 8.8, Astor 4.06) KB-373.

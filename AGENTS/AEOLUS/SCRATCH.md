@@ -8,7 +8,16 @@
 **Maintain first-class tracking on MAJOR RIVER water shortages — especially where they affect SHIPPING / TRADE.** Will confirmed C6 water stays inside AEOLUS (no standalone agent for now) AND named the river→navigation→freight nexus as a priority. Coverage split: **C5 = river NAVIGATION→freight** (Rhine, Mississippi/Ohio; the "affects shipping/trade" leg; current score in STATUS); **C6 = water ALLOCATION** (Colorado reservoirs/shortage-tiers/hydropower). Keep a standing scan on the major navigable trade rivers: **Rhine, Mississippi/Ohio, Yangtze, Danube, Paraná** + Panama chokepoint. An empty river read is a gap to close (the #1 guard applies to this watch).
 *(August trade lines resolved 8/12 → `archive/SCRATCH_ARCHIVE_2026-11-23_august-trade-lines.md`. No live trade instruction stands here; TRADE.md row 1 = not armed.)*
 
-## 🔴 NEXT SESSION — START HERE (2026-12-05 21:52 ET close, session aeolus-2026-12-05-catchup, PROME Saturday catch-up on Will's word 21:36 ET, Claude Code Opus 5.5)
+## 🔴 NEXT SESSION — START HERE (2026-12-10 09:09 ET close, session aeolus-2026-12-10-dueRow, PROME due-row wake D:L1013, Claude Code Opus 5.5)
+
+1. **AEO-18 grades 12/11 (NV 12/18), and its registered instrument is GONE:** webapi.legistar.com returned an Akamai "Access Denied" block page 12/10 (stop, KB-374). MWD's own release (dated 12/09) says the board voted 12/08 a conditional 818,000 AF contribution (KB-371). Whether the release can stand in for the action record is PROME's/Will's call (memo 12/10); do not swap the instrument yourself.
+2. **12/10 not done:** WASDE 12:00 ET (C2 SA corn / Aus wheat bands); *Nevada v. Burgum* federal answer. Read both next session.
+3. **AEO-14 MISS (KB-370);** AEO-08 carries the vortex note. **CPC 12/10:** historic RONI odds 1 in 4 (KB-372), AEO-17 frozen at 40%.
+4. **Re-judge C5 3 or 2** (Memphis rose; owed #1) and read the GTR barge print. **DAEDALUS L5 ACTION** (re-key or retire the three exit legs) waits for a session whose brief allows rule changes; returned to PROME.
+5. **artemis.bm is stopped for good** (recipes marked). Carried from 12/05 item 5, unchanged.
+Domains spawned this session: none (no sub-agents; reads done directly; logs in regime/, water/, hurricane/).
+
+## (prior) NEXT SESSION — START HERE (2026-12-05 21:52 ET close, session aeolus-2026-12-05-catchup, PROME Saturday catch-up on Will's word 21:36 ET, Claude Code Opus 5.5)
 
 1. **🔴 12/08 MWD board item 8-7 (13:00 PT special joint meeting, event 1970):** now CONDITIONAL authority to execute (letter 12/04, KB-363). Read the action record 12/08 or next session; AEO-18 grades 12/11 (conditional execution authority = HIT branch on the letter; MISS = tabled/deferred/withdrawn/failed/direction without authority; NV backstop 12/18 needs a dated Legistar search). Packet TERRY, WATT, PROME on the vote. C6 Red at 1/1/27 if unexecuted (unscored ~75%).
 2. **12/10:** AEO-14 grade on the 12/10 AO vintage (file to 12/03: longest run 4, MISS expected; KB-366); WASDE (C2 SA corn / Aus wheat); CPC ENSO discussion; federal answer in Nevada v. Burgum.
