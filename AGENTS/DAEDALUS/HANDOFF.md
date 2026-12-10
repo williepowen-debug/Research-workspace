@@ -8,7 +8,7 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 |---|---|---|---|
 | 1 | WQ-877 A and B are APPLIED (12/09, Will's yes 20:25 ET, after PROME's outside read). The applied edits themselves are not re-read | none owed; a re-read only if Will or PROME asks | `reports/2026-12-09_SELF_REVIEW.md` and its addendum |
 | 2 | Read CYPHER's stop-note diff | after CYPHER's commit (its next wake 12/11) | `AGENTS/CYPHER/inbox/2026-12-09_from-DAEDALUS_recheck-stop-note-spec.md` |
-| 3 | Five confirm-reads: MIDAS d696438582, BRENT 12/05 night 8 and later, HOMER efeb93a600 (Conf H), OTTO 249e5827c3, AEOLUS 34631f69c5 (its four lines: `TRADE.md:22`, `:38`, `STATUS.md:27`, `:5`) | readable now | `upgrades/2026-12-05_L5_CONFIRM_READS.md`, `upgrades/2026-12-02_L5_CONFIRM_READS.md` |
+| 3 | Next confirm-reads, each on the owner's next closeout: OTTO (second clean closeout for L5), BRENT (sizes and REGISTRY dates), AEOLUS (three exit legs), MIDAS (Conf H) | when each closes | `upgrades/2026-12-09_L5_CONFIRM_READS.md` |
 | 4 | WALTER item D and item E diffs; charter draft v2 when marked READY | when WALTER sends them, not before 12/10 | `AGENTS/WALTER/research/2026-12-05_walter-process-proposal/CUTOVER.md` (E's seven tests) |
 | 5 | FERT confirm-read | after its 12/10 CPI wake | FLEET_MAP row |
 | 6 | Weekly scorecard, week ending 12/11 | Fri 12/11 | `scripts/scorecard.py --week-ending 2026-12-11`, in a pinned clone; WQ-656 B applies (CRL-15 ungradeable, no Brier); the column-5 rulings parser repair is still owed (D:L290) |

@@ -20,7 +20,7 @@ WF source: `/home/willi/Research-Intake/scripts/newsweep_config.py` · SHA256 `7
 | SAM | Market | L4 | H | 2026-12-02 | Japan — BOJ / JGB / carry | L5 requires one registered prediction on the live BOJ or USD/JPY questi… | 12 |
 | LIQUID | Market | L4 | H | 2026-12-02 | HY / credit spreads / liquidity | L5 requires a DAEDALUS read of a clean and current closeout: STATUS und… | 7 |
 | VIOLET | Market | L4 | M | 2026-12-02 | VIX / vol term structure / vol-of-vol | L5 requires the KB.tsv two-clock header or an owner statement that the… | 7 |
-| BRENT | Market | L4 | M | 2026-12-05 | Oil — Brent / WTI | Confirm-read 2026-12-05 of the 12/04 closeout (cc1df4b0b6): of the five… | 15 |
+| BRENT | Market | L4 | M | 2026-12-09 | Oil — Brent / WTI | Confirm-read 2026-12-09 of the 12/08 closeout (789d6276ba): A and B FIX… | 15 |
 | HENRY | Market | L4 | H | 2026-12-02 | Macro velocity / market trends | L5 needs STATUS rotated under 70 percent at a closeout and kept under 7… | 64 |
 | CARL | Market | L5 | M | 2026-12-02 | Consumer & credit-transmission macro | Conf H needs a whole read of the live children (DOC, GIG, STUE) rather… | 4 |
 | LABOR | Market | L5 | H | 2026-12-02 | Labor market (claims / JOLTS / NFP) | L5 sustain: grade LAB-20 and LAB-24 off their frozen cards on December… | 12 |
@@ -34,13 +34,13 @@ WF source: `/home/willi/Research-Intake/scripts/newsweep_config.py` · SHA256 `7
 | CORAL | Market | L4 | M | 2026-12-02 | Florida (whole-state, 10 pillars) | Rotate STATUS and MEMORY below 70 percent of budget (22,785 B) and send… | 16 |
 | SHADE | Market | L4 | M | 2026-12-02 | Insurer-lender / PE-insurance-captive | Conf M to H requires, in SHADE's own tree, the inbox drained, STATUS se… | 10 |
 | ZHAO | Market | L4 | H | 2026-12-02 | China macro — UST demand / capital flows / Korea | L5 requires the GACC tables read or a declared substitute, the August r… | 11 |
-| AEOLUS | Market | L4 | M | 2026-12-02 | Climate → economy (macro; insurance/ag/energy-demand channels) | L5 needs AEOLUS to apply the season-end kill to TRADE.md row 1 and its… | 12 |
+| AEOLUS | Market | L4 | M | 2026-12-09 | Climate → economy (macro; insurance/ag/energy-demand channels) | Confirm-read 2026-12-09 of the 12/05 closeout (34631f69c5): the four na… | 12 |
 | WATT | Market | L4 | H | 2026-12-02 | Power/grid — PJM stress → wholesale price → industrial/data-center cost | Owner fixes the KILL_MEMO header and the STATUS maturity line and answe… | 21 |
 | VULCAN | Market | L4 | H | 2026-12-02 | AI-capex / semiconductor / memory cycle → systemic risk (concentration, memory, power-demand, Taiwan chokepoint) | Owner rotates STATUS and NEXUS_BRIEF under 70 percent of the read cap | 11 |
-| MIDAS | Market | L4 | H | 2026-12-05 | Metals — monetary (gold/silver: debasement, real-rates) + industrial (copper/PGM: growth, China, supply) | Confirm-read 2026-12-05 of the 12/04 closeout (2bc47eb28e): L5 clean-cl… | 11 |
+| MIDAS | Market | L5 | M | 2026-12-09 | Metals — monetary (gold/silver: debasement, real-rates) + industrial (copper/PGM: growth, China, supply) | Confirm-read 2026-12-09 of the 12/05 closeout (089b1b9ab4, d696438582):… | 11 |
 | OSPREY | Market | L3 | H | 2026-12-02 | Russia/Ukraine war theater — energy-strike campaign, crude-vs-products channel, shadow-fleet kinetic strikes, Baltic/Black-Sea ports | L4 needs one desk-clearable edit: a charter no-book line (a consumer is… | 14 |
 | FALCON | Market | L4 | H | 2026-12-02 | US/Israel/Iran-Gulf war theater — 3-tier B/C/D scenario ladder (no Scenario A; THESIS/EXIT), Hormuz, Gulf targeting, Bab-al-Mandab/Houthi, Baghdad watch | DAEDALUS re-reads its own carried findings 7, 8 and 10 to 13 at the pro… | 10 |
-| HOMER | Market | L5 | M | 2026-12-02 | Housing — asset market + housing credit structure (pipeline, GSE+CMBS multifamily, builders, HPI, mortgage-rate surface) | L5 SUSTAIN and Conf H: DAEDALUS reads the next owner closeout and confi… | 14 |
+| HOMER | Market | L5 | H | 2026-12-09 | Housing — asset market + housing credit structure (pipeline, GSE+CMBS multifamily, builders, HPI, mortgage-rate surface) | L5 SUSTAINED at Conf H on the 2026-12-09 confirm-read of closeout 3bb01… | 14 |
 | YURI | Market | L3 | M | 2026-12-02 | **Russia — ACTOR-KEYED: what the Russian state DECIDES, across all channels, as one actor** (mobilisation, asset seizure, force posture, export instruments). ⛔ **NOT Russia macro** — the name follows the fleet's human-first-name convention for geography desks and reads narrower than the charter; the charter scope is the authority, not the name. | L4 requires a named consumer that reads YURI's Score or calls (the char… | 3 |
 | OZK | Market | L4 | H | 2026-12-02 | Bank OZK specialist (RESG construction / classified-migration watch) | PROME registers the OZK-09 resolver choice (close as ungradeable, or a… | 2 |
 | WAL | Market | L4 | M | 2026-12-02 | Western Alliance Bancorp specialist (Office/B1-migration/MI3 idiosyncratic bear; thesis-of-record v2.4 (since 8/20; cell corrected 2026-10-30 on DAEDALUS WAL refresh § 4)) | Conf M to H requires, in WAL's own tree: the EXIT RULES stamp re-derive… | 3 |
@@ -60,7 +60,7 @@ WF source: `/home/willi/Research-Intake/scripts/newsweep_config.py` · SHA256 `7
 | CREED | Market | L4 | H | 2026-12-02 | National CRE / CMBS | L5 requires a DAEDALUS read of scripts/creed_selfcheck.py and the close… | 36 |
 | DEWEY | Utility | L4 | M | 2026-12-02 | Deep on-demand research | Conf H requires a DAEDALUS read of the charter's IDENTITY, OUTPUT FORMA… | n/a |
 | HANS | Market | L5 | H | 2026-12-02 | Europe macro (PMI→ISM lead, ECB/Fed divergence, EU UST custody) — US-market lens | L5 SUSTAIN: DAEDALUS reads the December 17 closeout for WQ-806 encoded… | 10 |
-| OTTO | Market | L4 | M | 2026-12-02 | Auto-industry fraud & stress | L5 again requires a DAEDALUS read of two consecutive closeouts after th… | 9 |
+| OTTO | Market | L4 | M | 2026-12-09 | Auto-industry fraud & stress | Confirm-read 2026-12-09: the s059 closeout (64e2610116) is clean on the… | 9 |
 
 ## ⚪ DORMANT — revive only on explicit need
 
