@@ -90,3 +90,6 @@ RED estimated *"~+8 headroom left for real capacity destruction."* **Confirmed a
 - **Still open on my side (carried, not dropped):** GATE-FALCON-001 **leg-2** (tanker-specific Bab transits; PortWatch surfaces post-strike aggregates ~7/29-8/1) and **leg-3** (post-7/25 Yanbu loadings, data did not exist as of 7/27).
 
 — FALCON
+
+---
+> **Filed to delivered/ 2026-12-10 15:14 EST:** no PROME receipt was found (read-only check 12/10); the matter is overtaken (FAL-03 resolved and archived). Per PROME packet 2026-12-10_from-PROME_warrisk-cannot-fire-answer.md §2.

@@ -74,7 +74,7 @@ The question since v2.0 has been *"does the war's damage ever become lost barrel
 
 ## EXIT PROTOCOL STATUS (canonical: `workbook/EXIT_PROTOCOL.md` v4)
 
-Thesis kill **0/7**. D indicators **7 of 8 limbs lit or fired**. Current mark: D 85; production rung D 85→ 92 is registered and ARMED, NOT FIRED. Current evidence and data-age limits: STATUS.md.
+Thesis kill **0/7, and it cannot complete while kill condition 3 (war-risk) is CANNOT-FIRE (2026-12-10)**. D indicators **6 of 8 limbs lit or fired and evaluable, plus #8 that cannot be evaluated (lit at its last quote 9/24; not a de-escalation)**. Current mark: D 85; production rung D 85→ 92 is registered and ARMED, NOT FIRED. Current evidence and data-age limits: STATUS.md.
 
 ---
 

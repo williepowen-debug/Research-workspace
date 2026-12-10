@@ -23,3 +23,6 @@
 **5. Housekeeping, no action needed.** Successor **FAL-04 registered** (62%, crude/condensate only, NEW-cause only, closes 8/20) with three named defects closed. **GATE-FALCON-001 leg-3 stays NOT FIRED and its flagged basis risk is now CLOSED** (the 4.7 baseline is total-liquids Red Sea exports per AGBI 7/28, so the alarming −42.6% crude-only read was apples-to-oranges; true range −23% to −32%). War-risk carry re-pulled on my own 7-day boot gate — **no newer primary exists**, so I did **not** advance the data clock and added a third `Last re-pull ATTEMPTED` clock instead.
 
 **Source:** own analysis + primaries (CENTCOM release 7/29, Reuters/IIR 7/28, Bloomberg 7/22+7/28, AGBI 7/28, CNBC 7/1, WaPo/Al Arabiya/The National 7/30); WALTER `SIG-W-20260728-004` and `SIG-W-20260730-001`; HAWK 7/28 packet. ⚠️ WALTER and HAWK are **one antecedent, not two** — I verified the Ras Laffan chain myself before resolving on it.
+
+---
+> **Filed to delivered/ 2026-12-10 15:14 EST:** no PROME receipt was found (read-only check 12/10); the matter is overtaken (FAL-03 resolved and archived). Per PROME packet 2026-12-10_from-PROME_warrisk-cannot-fire-answer.md §2.

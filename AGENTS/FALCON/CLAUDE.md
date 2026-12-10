@@ -47,6 +47,7 @@ Geopolitical risk is binary in ways domestic stress isn't. Wars start on specifi
     ```
     surface any ⚠️ stale-ledger alert; freeze-or-refresh at closeout (root CLAUDE.md Data Hygiene).
 5a-2. **War-risk carry staleness check (TIGHT 7-day gate — built 2026-07-27)** — run:
+    ⛔ **FROZEN 2026-12-10 — DO NOT RUN AT BOOT** (WQ-298 item 3, PROME packet `inbox/processed/2026-12-10_from-PROME_warrisk-cannot-fire-answer.md`, class C4): every war-risk leg is CANNOT-FIRE and filed on `PROME/registry/UNREACHABLE_MEASUREMENTS.tsv`; `WARRISK.tsv` carries the FROZEN banner. **Re-open:** a war-risk premium quote met in the ordinary course (a WALTER card, a Reuters or Insurance Journal piece read for another reason) re-opens the row: re-pull per the text below, then unfreeze this step. A substitute instrument or a paid source is Will's. The text below is kept for that re-open.
     ```
     python3 "$(git rev-parse --show-toplevel)/scripts/ledger_staleness.py" FALCON --glob 'workbook/WARRISK.tsv' --days 7
     ```
@@ -61,6 +62,7 @@ Geopolitical risk is binary in ways domestic stress isn't. Wars start on specifi
     Direct pull of IMF PortWatch's `Daily_Chokepoints_Data` FeatureServer (official series behind the unscrapable Hub page). **⚠️ FIRE LOGIC RE-SPECIFIED 2026-08-10 — the script now alerts on a BAND TRANSITION, not a level cross.** rc 0 = no band change, rc 1 = **the newest print's band differs from the last logged band** — YOUR disposition call, rc 2 = fetch failure (fall back to the last-known vintage in FRESH_LEG_BASELINE.md, never assume unchanged). Bands (frozen; canonical = the script's `BAND_EDGES = (10, 14, 18)`, 8/10 re-spec, mirrored in `domain/FRESH_LEG_BASELINE.md` row 2; WQ-753 A, Will 11/25: 18 is a judgment and not a finding): **`<10/day` = DEEPENING · `10-14` = BYPASS-CARRIES [modal] · `14-18` = MIXED · `>18` = LEAKING.** Dataset lags ~5-8d — the script reports print age. **Never substitute a stale print as fresh — cite the newest available print date.**
     [H4] **MIDAS 90d-vs-3wk class: the number did not drift, the world moved past it. Do not re-introduce a bare level bar without re-deriving it against the current series.** *(Built 2026-07-12 round-2 session; re-specified 2026-08-10 self-audit item 4, Will-approved via PROME — a script-local grading bar, NOT a registered GATES.tsv number.)*
 5a-3. **WARRISK PER-ROW expiry check (added 2026-08-10, self-audit item 3)** — run:
+    ⛔ **FROZEN 2026-12-10 — DO NOT RUN AT BOOT:** same freeze, authority and re-open as step 5a-2 above.
     ```
     python3 "$(git rev-parse --show-toplevel)/AGENTS/FALCON/scripts/warrisk_row_staleness.py"
     ```

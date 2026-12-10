@@ -7,7 +7,7 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; census of losses 7. FAL-08..12 OPEN t
 - VX ISR-01 + GASLNG-01 re-checked and stamped 12/10 (KB-678..679); nothing moves. Commit 5772939817.
 - Small fixes d68b2fe0d0; Baghdad step 5b a5b586d8d5; outbox 20 -> delivered/ (3 left: 7/20 self-sweep, 7/27 FAL-03 registered, 7/30 FAL-03 failed); charter trim e33698a7ef (H15-H25, cold read 3/7/0, three pieces restored); archive pass 7e53a42085 (39 files; Yanbu leg-3 set and 4 borderline kept).
 - Combo-tag fix NOT made: my finding was wrong (theme rows end a sentence; grep reads unaffected).
-- War-risk freeze STOPPED: packet PROME/inbox/2026-12-10_from-FALCON_process-review-first-list-and-warrisk-stop.md (37fb15ac08). Await PROME/Will before touching 5a-2/5a-3 or EXIT lines 33/87.
+- War-risk: PROME answered 15:12 ET (WQ-298 item 3 covers it). Done 15:14: EXIT kill 3 CANNOT-FIRE (kill cannot complete), D indicator 8 CANNOT-EVALUATE (6 + 1 wording), THESIS line 77, WARRISK FROZEN banner, charter 5a-2/5a-3 frozen with re-open line, KB-680, list packet to PROME. Three July memos filed to delivered/. Substitute instrument or paid source = Will's.
 - Not done (not in the approved order): VX row-length cap; STRIKES header PRIOR-chain rotation; charter TIMELINE row says "through War Day 193" (TIMELINE regenerated 10/29) — fix next charter touch.
 
 ## CATCH-UP SWEEP 12/10 10:46-10:57 ET (Will: "catch up on all recent data and news")
@@ -35,7 +35,7 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; census of losses 7. FAL-08..12 OPEN t
 2. **12/14, 12/15, 12/16** grade the unscored views. A UKMTO or IMO naming of a 12/09-12/10 hull re-opens KB-668.
 3. **12/15** weekly review + GATE-FALCON-001 grade (data through 12/14). **12/16** combo review. **12/20** Israeli window. **12/31** FAL-08..12, EXIT rewrite + charter pass.
 4. Facility sweep mark 12/09 (advanced 12/10): sweep 12/10 onward at the 12/15 review.
-5. LESSONS rotated 12/10 (66%). MEMORY (73%) near the rotate trigger: rotate before the next append. 6. PROME reply on the war-risk freeze.
+5. LESSONS rotated 12/10 (66%). MEMORY (73%) near the rotate trigger: rotate before the next append. 6. Re-open the war-risk row only on a quote met in the ordinary course.
 
 ## OPEN THREADS / WATCHES
 - 🔴 Hull campaign at the Fujairah/Musandam STS anchorages; JMIC threat SUBSTANTIAL; Iranian launches from Jask continuing.
