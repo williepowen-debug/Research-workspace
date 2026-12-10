@@ -1,11 +1,12 @@
 # BROCK catch-ups — INDEX
 
-**CURRENT:** `catchups/2026-12-09.md` (PROME prome-e4 after-close session, D:L1498 pulled forward: Nvidia 10-Q neocloud capital-raising language and $118.0B guarantees · Cable One 12/9 deadline, no outcome public · BDC median discount 31.93% · inbox 17/17 · FLOW cadence declared · KB-BRK-594 to 600; no score change)
+**CURRENT:** `catchups/2026-12-10.md` (PROME prome-82 due-row wake D:L1498: Cable One NOTHING PUBLIC after the 12/9 deadline, odds 30/45/25 · Car-Mart hearing not public, 10-Q not filed 09:04 ET · BRK-32 grade as written PERSISTS, to Will under L716 · KB-BRK-603 to 605; no score change)
 
 
 **Rule (since the 2026-10-02 split):** ONE FILE PER DAY — a later session the same day appends its own `## <time> session` section to that day's file. Each session's narrative — stamps, superseded BOTTOM LINEs, closed calendar rows, pre-grade records — goes to `catchups/YYYY-MM-DD.md`, never into STATUS. Mark the new file CURRENT here and move the previous line to *Superseded*. STATUS keeps only current state.
 
 ## Superseded catch-ups
+- `catchups/2026-12-09.md` (PROME prome-e4 after-close session, D:L1498 pulled forward: Nvidia 10-Q neocloud capital-raising language and $118.0B guarantees · Cable One 12/9 deadline, no outcome public · BDC median discount 31.93% · inbox 17/17 · FLOW cadence declared · KB-BRK-594 to 600; no score change)
 - `catchups/2026-12-08.md` (PROME prome-92 forward look 1 of 4, D:L1528: AI-lender map and marking calendar, first forced line-item mark OBDC 10-K ~2/18 · xAI BDC loans repaid 3/2026 · Cliffwater Q3 15.98% at primary, BRK-32 not graded · ADS figures to SHADE · inbox 11/11 · KB-BRK-586 to 593; no score change)
 - `catchups/2026-12-07.md` (PROME prome-01 due-row wake D:L1141: Cable One hearing held 12/4, NO RULING, deal deadline 12/9; 8-K 12/7 special payment date 12/15 · R2 review HELD (P17), next 2027-01-11 · VX review moved to 12/14 · inbox 7/7 · KB-BRK-581 to 585; no score change)
 - `catchups/2026-12-05.md` (PROME prome-ba Saturday catch-up: inbox 8/8 · CoreWeave re-widen a one-name day for my lenders · Cliffwater Q3 ~16% requested, press only, BRK-32 not graded · KB-BRK-575 to 580; no score change · 23:43 ET section: WQ-834 A encoded (R2 satisfaction basis; OTIC S(ii) dollars-only UNMEASURED), RED correction to KB-BRK-575, inbox 2/2)
