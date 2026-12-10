@@ -3,7 +3,7 @@
 **Status:** ELEVATED. 12/10: **no measured net crude loss in either war; willingness UNMEASURED.** US funding: the Senate blocked its own package 45-50 (5:48 PM 12/09, over the Iran limit); the only vehicle now is the House's clean stopgap to March 19, 2027, tree filled, cloture ripens Fri 12/11; **HAWK lapse from Sat 12/12 about 35% (was 30%), mostly short, unscored**; Iran-war funding limit in law by 12/19 about 8% (was 15%). Hegseth draft still unsigned; conditional grade unchanged (Ukraine leg MATERIAL, products-bearish; Europe leg no band event). VEN GREEN (tripwire needs a stated sanctions or enforcement cause, WQ-862 A). Ghawar 12 elevated nights, rising (BRENT), crude hubs cold. Jask claim UNCONFIRMED (FALCON). Russia 5 / 4 / ⚪1. HAW-23..26 NOT MET.
 **Domain:** Cross-war synthesis and dormant geopolitical book.
 **As of:** December 10, 2026, 09:28 EST (from `date`), HAWK session on Will's launch (boot and recovery; D:L1507 watch); owner evidence FALCON brief `f00659f602` (12/10 09:11 ET), OSPREY STRIKES `2886f07663` (12/09 17:31 ET; brief body 12/07), BRENT night 12 (12/10 09:04 ET), WALTER cards to 20261210-004. Prior as-of: December 9, 17:35 EST, STATUS `bd45dc5658`.
-**STATUS commit:** `PENDING` (12/10)
+**STATUS commit:** `5f0ca62bf6` (12/10)
 
 | Consumer | Material result | Limitation |
 |---|---|---|
