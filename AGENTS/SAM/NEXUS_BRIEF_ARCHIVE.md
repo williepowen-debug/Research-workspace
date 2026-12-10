@@ -4,6 +4,16 @@
 
 ---
 
+## Fold 2026-12-10T14:30Z (09:30 ET 12/10), partial — rotated out 2026-12-10 10:4x ET (verbatim; only these three lines changed)
+
+**As of:** 2026-12-10T14:30Z (09:30 EST Thu 12/10; `date`), SAM boot on Will's launch (desktop). Rewritten: seventh close above 160, US CPI in line, Totan 12/10, official 12/9 gap, MOF weekly. Prior fold (12/9 22:18Z) → `NEXUS_BRIEF_ARCHIVE.md`.
+
+**SENDING:** nothing new 12/10 (in-line CPI moved no path). Standing 12/9: TERRY `AGENTS/TERRY/inbox/2026-12-09_from-SAM_after-fed-yen.md`; PROME `PROME/inbox/2026-12-09_from-SAM_after-fed-12-09.md`; the day-Tokyo-acts page with LIQUID's and BOND's halves (`research/outputs/2026-12-02_evening/DAY_TOKYO_ACTS.md`).
+
+**WAITING-FOR:** each completed session vs 160; second-rung wording, a rate check or an operation; BOND's official curve after CPI; TERRY's reads of the 12/2–12/9 packets; an offshore basis instrument, still absent.
+
+---
+
 ## Fold 2026-12-09T22:18Z (17:18 ET 12/9) — rotated out 2026-12-10 (verbatim)
 
 **As of:** 2026-12-09T22:18Z (17:18 EST Wed 12/9; `date`), PROME prome-e4 after-Fed launch (desktop, DOCKET lines 1519, 1562). Rewritten: sixth close above 160, the Fed and the rate gap, Totan 12/9, WQ-863 A, oil in yen at the close. Prior fold (12/8 14:28Z) → `NEXUS_BRIEF_ARCHIVE.md`.

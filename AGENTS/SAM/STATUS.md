@@ -77,7 +77,7 @@ August 7 **7d~3 / 30d~8 / 60d~13** is a **historical decomposed assessment**, no
 |---|---|
 | Dec-1 to Dec-9 | ✅ Sessions 12/1–12/8 graded: all CLOSE above 160 (six). ✅ Totan 12/2 (95), 12/4 (94), 12/8 (96), 12/9 (96) reviewed. ✅ Katayama 12/2, Takaichi 12/7: first rung; 12/9 official 'no immediate need' (Reuters, SECONDARY). ✅ 12/3 Bessent call: mention, not support. ✅ 10Y 12/3 orderly; 30Y 12/8 AMBIGUOUS. ✅ End-Nov reserves. ✅ Q3 GDP −0.8%. ✅ CFTC 12/1 +90,615. ✅ **FOMC 12/9: +25bp, 2027 dot 4.625; US 5Y −7bp on the day (vendor); USD/JPY spike to 161.682 then reversed.** ✅ WQ-863 A encoded. |
 | Dec-10 | ✅ 12/9 close graded (161.083, seventh) · ✅ MOF weekly 11/29–12/5 · ✅ US CPI in line · ✅ 5Y auction · ✅ Totan 12/10 (97) · US 30Y auction 13:00 ET (HENRY/BOND) · 12/10 session close 19:00 ET |
-| Dec-11 | CFTC as-of 12/8 (Fri) · MOF November investor-type (~12/8–12/10, INFERRED) |
+| Dec-11 | CFTC positions as of Tue 12/8, released Fri 12/11 · MOF November investor-type (~12/8–12/10, INFERRED) |
 | Dec-12 | Diet session end (food-tax bill in the Upper House) |
 | Dec-14 / Dec-16 / Dec-17–18 | Tankan (12/14) · November trade balance, SAM-33 25Y+ op (12/16) · 20Y auction (12/17) · **BOJ MPM decision and National Nov CPI (12/18)** |
 | Dec-25 / Dec-28 / Dec-30 | FY2027 budget and issuance plan (date not announced, ~12/25 INFERRED); BOJ Jan–Mar purchase plan 12/25 17:00 JST; Tokyo Dec CPI · SoO · MOF monthly intervention total |

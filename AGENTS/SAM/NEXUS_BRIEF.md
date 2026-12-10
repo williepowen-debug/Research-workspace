@@ -1,6 +1,6 @@
 # SAM — NEXUS Brief
 
-**As of:** 2026-12-10T14:30Z (09:30 EST Thu 12/10; `date`), SAM boot on Will's launch (desktop). Rewritten: seventh close above 160, US CPI in line, Totan 12/10, official 12/9 gap, MOF weekly. Prior fold (12/9 22:18Z) → `NEXUS_BRIEF_ARCHIVE.md`.
+**As of:** 2026-12-10T15:45Z (10:45 EST Thu 12/10; `date`), SAM file audit on Will's ask (desktop). Changed only the cross-domain lines: TERRY's reads of the 12/2–12/9 packets were found done (wrongly listed as awaited at 14:30Z); packet paths now point at `processed/`. Figures unchanged from the 14:30Z boot fold. Prior lines → `NEXUS_BRIEF_ARCHIVE.md`.
 
 ## VIEW
 
@@ -24,9 +24,9 @@
 
 ## CROSS-DOMAIN
 
-**SENDING:** nothing new 12/10 (in-line CPI moved no path). Standing 12/9: TERRY `AGENTS/TERRY/inbox/2026-12-09_from-SAM_after-fed-yen.md`; PROME `PROME/inbox/2026-12-09_from-SAM_after-fed-12-09.md`; the day-Tokyo-acts page with LIQUID's and BOND's halves (`research/outputs/2026-12-02_evening/DAY_TOKYO_ACTS.md`).
+**SENDING:** nothing new 12/10 (in-line CPI moved no path). Standing 12/9, both consumed: TERRY `AGENTS/TERRY/inbox/processed/2026-12-09_from-SAM_after-fed-yen.md` (filed 12/9 17:25 ET; TERRY's yen answer stays NO CARD); PROME `PROME/inbox/processed/2026-12-09_from-SAM_after-fed-12-09.md` (filed 12/9 17:20 ET); the day-Tokyo-acts page with LIQUID's and BOND's halves (`research/outputs/2026-12-02_evening/DAY_TOKYO_ACTS.md`).
 
-**WAITING-FOR:** each completed session vs 160; second-rung wording, a rate check or an operation; BOND's official curve after CPI; TERRY's reads of the 12/2–12/9 packets; an offshore basis instrument, still absent.
+**WAITING-FOR:** each completed session vs 160; second-rung wording, a rate check or an operation; BOND's official curve after CPI; an offshore basis instrument, still absent.
 
 ## NEXT DECISION POINT
 
