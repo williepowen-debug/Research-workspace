@@ -8,6 +8,12 @@ Tracks all changes to THESIS.md and PREDICTIONS.tsv. Reverse chronological. Each
 
 ---
 
+## 2026-12-10 — November CPI cell for CRL-10; RED S49b graded (no version, score, rule or prediction-confidence change)
+
+- **CRL-10 (food CPI y/y >4.0%, Q4 2026):** November cell 3.381% (CUUR0000SAF1 353.273 vs 341.721; BLS API 12/10). Not over the bar. December needs +1.21% NSA in one month. Confidence 1% → 1% (unchanged); resolves at the December print (docket 2027-01-14, CONDITIONAL on federal funding). KB-CARL-681.
+- **RED S49b (pre-registered 10/01, narrative leg, no CRL row):** leg 1 fails (AXP, SYF and COF write-offs all fell QoQ in Q3); all three legs required, so the premium cohort is NOT converging downward. Old view: UNREVIEWED. New view: graded, not converging; not the strict K-holding signature either. KB-CARL-684, research/2026-12-10_due-rows/READ.md §3.
+- **V12:** FOMC 12/9 hike 25bp; un-fire count stays 0 of 2; score 5. KB-CARL-683. **V6:** claims 193K w/e 12/05, holds 4. Score 52/70 v2.6.8 unchanged.
+
 ## 2026-12-05 (late) — V5 step-down instrument re-pointed to EIA weekly on Will's ruling WQ-852 A (v2.6.7 → v2.6.8; no score change)
 
 - **Ruling:** Will, PROME's chat, 2026-12-05 23:29 ET, verbatim "I approve all those recs for those decisions", approving option A of WILL_QUEUE 852 as the row words it (verified at `PROME/WILL_QUEUE.md` § RECENTLY DONE, row 852; packet `inbox/processed/2026-12-05_from-PROME_RULING-wq852-A.md`; DOCKET line 1491).
