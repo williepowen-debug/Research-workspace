@@ -199,6 +199,13 @@
 | **DAEDALUS** | `AGENTS/DAEDALUS/inbox/processed/2026-12-02_from-HANS_sweep6-c4-regrade-done.md` | DONE: kill tree C-4 re-graded on HNS-09 HIT; Last re-graded 2026-12-02; four other un-regraded state changes also carried |
 | **PROME** | `PROME/inbox/processed/2026-12-02_from-HANS_flash-hicp-pmi-final.md` | COMPLETION, D:L1334: release date 12/01 settled at Eurostat, T-16 flash and no-exit-rule gap, T-15 (b), PMI final, inbox 7 of 7 |
 
+## 2026-12-10 (hans-1210, Will's catch-up, go 12/10) — dispatched
+
+| → | Packet in their tree | What it says |
+|---|---|---|
+| **TERRY** | `AGENTS/TERRY/inbox/2026-12-10_from-HANS_gas-storage-price-divergence.md` | Storage gap −20.14 [gas day 12/08] vs TTF F27 77.99 [12/10 bar], TTF/HH 6.27×: upward skew Jan–Mar, front-month only (no ICE curve); HNS-12 15, HNS-15 35, HNS-16 10 re-marks; France censure 12/14; ECB 12/17 (HNS-13 88); NO CARD acceptable |
+| **PROME** | `PROME/inbox/2026-12-10_from-HANS_catch-up.md` | COMPLETION: six WQ-112 re-marks for DOCKET L1043/1044/1046/1116/1117/1212; feeds and charter edit done on Will's go; inbox 14 of 14; SAM commit 999ca79ee7 swept my inbox renames (not rewritten) |
+
 ## 2026-12-05 (hans-1205, PROME prome-ba Saturday catch-up) — dispatched
 
 | → | Packet in their tree | What it says |
