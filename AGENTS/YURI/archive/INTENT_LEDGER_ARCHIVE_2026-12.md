@@ -41,3 +41,61 @@ OPEN — in-window candidate, mixed (YURI 2026-11-19 review, research/2026-11-19
 ```
 OPEN — registered 2026-11-19; baseline vow 81305 (19.11) is out of window and future-tense · YURI 2026-11-20 review: no naming; kremlin.ru 20.11 items 0 hits for Крымск/ответ; MoD posts on the 19→20.11 strike (bridges incl.) carry no «ответ» (research/2026-11-20_SIG-005-011_poland-embassies-state-read.md §1) · YURI 2026-11-27 review: kremlin.ru 20.11→27.11 0 hits «Крымск»; 81337 (24.11) 'ответные действия ... неизбежны' is future tense and tied to refinery strikes, names no executed act; not a YES · YURI 2026-11-29 review: kremlin.ru news 20.11→29.11 (no item dated 28.11 or 29.11) 0 hits «Крымск» outside 81305 (19.11); 27.11 Severodvinsk items 81370/81371 speak of strike capability in general, name no response; not a YES · YURI 2026-12-03 due-date read (research/2026-12-03_L1207_YUR-010-read-and-drain.md §1; sources/2026-12-03/FETCH_LOG.md; fetch 15:32–15:33Z = 18:32–18:33 Moscow 03.12, window open to the end of 03.12 Moscow): all 30 events/president/news items dated 20.11→03.12 (81308→81456), transcripts 81343/81344/81415 and 20 greetings full-text scanned: 0 «Крымск»; the only «Крым» is 81426 (energy repair coordination in Crimea). Transcripts read, not only scanned: 81318 (20.11 Kusturica interview) says Ukraine fell apart 'not in recent weeks under the retaliatory strikes of the Russian missile forces' (past tense, general, no bridge, no identified act; not recorded on 11/20; not a YES); 81337 future tense (as 11/27); 81426 and 81430 (02.12) name no response. Reading: NOT-DECIDED · PERIMETER PARTIAL. Unread: items still to be dated 03.12 and the letter's 05.12 late-publication re-read ⇒ stays OPEN; NO grade (expected MISS, Brier 0.2025) completes 05.12 · YURI 2026-12-05 final late-publication re-read (research/2026-12-05_L1207_YUR-010_GRADE-and-drain.md §1; sources/2026-12-05/FETCH_LOG.md; fetch 16:20–16:29Z = 19:20–19:29 Moscow 05.12): events/president/news items dated 20.11→03.12 are the same 30 ids as on 03.12 (81308→81456), none added; transcripts 81343/81344/81415 and 27 greetings 20.11→03.12 full-text scanned: 0 «Крымск»; wider pass (Керч, Крымск* мост, в ответ на, ответн* удар/мер/действ, возмезд, Орешник and others) finds only 81318 (general, past), 81337 (future) and 81370 (capability); Administration items 20.11→03.12 (6, no Ushakov item) 0 hits. Reading: NOT-DECIDED · PERIMETER COMPLETE
 ```
+
+## Rotation 8 — 2026-12-10 (76 percent of budget after YUR-005 was restored whole on PROME's word)
+
+Cell history only: the reading, kill_on_sight and if_confirmed_route cells of three resolved rows, moved verbatim. Each row stays live with its claim, instrument test, status, outcome, resolved date and probability, so the forecast report still scores it. crc32 is of the cell text, UTF-8, no newline.
+
+### YUR-005 reading cell (crc32 195101844)
+
+```
+DECIDED (EXTEND, by REMOVAL) · instrument located and body read 2/2 (YURI 2026-10-31T13:27Z): Постановление Правительства РФ от 31.10.2026 № 1436, publication.pravo.gov.ru 0001202610310001 published 31.10.2026, in force 31.10 — ¶1(а) №954 ¶2(г) declared void; ¶1(б) ¶4 restated "в силу с 1 августа 2026 г. и действует до 31 января 2027 г. включительно"; ¶1(в) ¶5 declared void (by-catch: ¶2(в) intergovernmental/EAEU exemption loses its 31.10 end, now runs to 31.01.2027 — logged, not graded); ¶2 voids sub "б" of ¶1 of №1097 and №1252. Corroborated government.ru/docs/60326 (31.10 14:00 Moscow). Record: research/2026-10-31_L771_YUR-005_GRADE.md
+```
+
+### YUR-005 kill_on_sight cell (crc32 3412528552)
+
+```
+a press/wire "ban extended" or "ban lifted" headline read as the act · Novak/Minenergo statements of intent read as the resolution · the 10.10 500 kt partial-permission announcement read as a lapse of the ban · gasoline-ban news (separate code range, runs to 31.01.2027) read as the diesel producer decision · a draft act on regulation.gov.ru read as signed · the ¶2(в) EAEU exemption decision read as this claim
+```
+
+### YUR-005 if_confirmed_route cell (crc32 1184193896)
+
+```
+BRENT (supply consequence) + DEWEY (delivery evidence) + OSPREY (shipping/export throughput) — one decision event, one consequence read (charter decision-class rule); HANS INFO (EU diesel). SIG-YURI-WALTER-* in the same commit as the grade. DOCKET 2026-10-31 row (PROME 49952635c) is the calendar mirror.
+```
+
+### YUR-006 reading cell (crc32 4020933507)
+
+```
+DECIDED (yes) · PERIMETER COMPLETE for the claim (YURI 2026-11-11 review, fetches 14:37–14:39Z): Указ №817 (signed 05.11, pub 05.11, eo 0001202611050002, body 3/3) adds items IV-93..99 and Указ №832 (signed 06.11, pub 06.11, eo 0001202611060040, body 2/2) adds III-57, IV-100..101 — seven JTI (Japan Tobacco) Russian companies under АО «Промышленные активы»; Kremlin acts 81186/81193 corroborate. Disposal/buyer clause (logged, not graded): NONE in either body. Record research/2026-11-11_L772_YUR-006_GRADE-and-catchup.md §2.
+```
+
+### YUR-006 kill_on_sight cell (crc32 3869472422)
+
+```
+"Russia nationalised $120bn in European assets" (aggregator) · a press report of a seizure without the decree · a court-ordered or Rosimushchestvo seizure under another legal basis read as a №302 amendment · ЕГРЮЛ manager entries (registry lag — Auchan LEV entry 21.10 for a 17.09 decree) read as a new decision · counting №738 or earlier acts
+```
+
+### YUR-006 if_confirmed_route cell (crc32 1206423366)
+
+```
+HANS (Europe) + HAWK (EU/national reaction incl. its null) + PROME (ownership routing for any verified listed parent; European single names UNOWNED per ROSTER — flag, never route into a hole). SIG-YURI-WALTER-* with any HIT. DOCKET 2026-11-15 row (PROME 49952635c) is the calendar mirror.
+```
+
+### YUR-007 reading cell (crc32 3594367417)
+
+```
+DECIDED-YES · COMPLETE for the claim (YURI 2026-11-20 review, re-read 16:53:57Z, research/2026-11-20_SIG-005-011_poland-embassies-state-read.md §4): kremlin 81303 (19.11 11:30) «По итогам встречи принята Декларация глав государств России, Китая и США о мире»; text kremlin.ru/supplement/6618 dated 19 ноября 2026 года, three heads of state as parties, 200 and intact at re-read. Not the APEC all-economies text (acts 81304). 11/19 reading: same text found 16:52Z, grade held per PROME letter.
+```
+
+### YUR-007 kill_on_sight cell (crc32 1298205782)
+
+```
+a press or wire 'joint statement agreed/expected' read as the text · FT 11/16 'Russia aims for a joint statement' read as adoption · the APEC all-economies declaration read as trilateral · a Chinese chair's summary read as a joint document · a White House fact sheet alone read as the Russian instrument
+```
+
+### YUR-007 if_confirmed_route cell (crc32 1463307737)
+
+```
+HANS (its KB-197 fact 4, a joint statement on European security) + HAWK (reaction incl. its null) + ZHAO INFO + PROME. SIG-YURI-WALTER-* with any HIT.
+```
