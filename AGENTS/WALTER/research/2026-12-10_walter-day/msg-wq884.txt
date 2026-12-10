@@ -1,0 +1,7 @@
+WALTER: WQ-884 A, operator address masked in two WALTER files (1 and 4 replaced, count now 0)
+
+Ran PROME/tools/mask_operator_address.py per PROME's ruling packet (Will 09:35 ET 12/10, "okay go
+ahead then A"); counts printed only. BOARD_CONSUMPTION_SPEC.md boot-basis hash re-attested
+(placeholder only). Packet moved to processed with its consume declaration.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

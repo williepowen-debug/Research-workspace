@@ -483,7 +483,7 @@ timestamp_read	signal_id	disposition	source	notes
 
 Commit `9be6a5ee6` (2026-07-10, *"WALTER 7/11: BOARD-consumption cleanup — archive stale/aware handoffs"*) moved **six items out of TERRY's inbox into TERRY's `processed/`**: `SIG-W-20260627-002`, `-20260628-004`, `-008`, `-009`, `-010`, `-20260702-001`. **A WALTER session filed TERRY's mail.** None of the six appears on any TERRY surface. Under the redefinition all six would read as TERRY consumption — and this is worse than the §3.5.2 spawned-instance case, because there at least *somebody read the item*.
 
-**It cannot be filtered by authorship, structurally:** every agent in this fleet commits as the same git identity (`williepowen-debug <williepowen@gmail.com>`, verified on that commit). `git log --author` cannot separate a WALTER sweep from a TERRY consumption **anywhere in this repo**. The only remaining discriminator is prose in the commit subject — a recogniser over free text, which is the class that recurs.
+**It cannot be filtered by authorship, structurally:** every agent in this fleet commits as the same git identity (`williepowen-debug <[address removed, WQ-884]>`, verified on that commit). `git log --author` cannot separate a WALTER sweep from a TERRY consumption **anywhere in this repo**. The only remaining discriminator is prose in the commit subject — a recogniser over free text, which is the class that recurs.
 
 **Therefore, binding on any future build of the git-derived record:**
 
