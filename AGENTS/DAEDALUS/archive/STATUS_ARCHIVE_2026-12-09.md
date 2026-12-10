@@ -1,4 +1,4 @@
-# STATUS archive — 2026-12-09 (boot write-back 19:55 ET)
+# STATUS archive — 2026-12-09 (boot write-back 19:49 ET)
 
 Verbatim lines replaced in or rotated out of `STATUS.md` at the 12/09 boot write-back. crc32 is of the text inside each fence, UTF-8, no trailing newline.
 
