@@ -21,7 +21,9 @@ class T(unittest.TestCase):
     def test_new_then_seen_then_update_of_seen_then_upgrade(self):
         self.assertTrue(fa.rows([alert("a")], "FL", {})[0][0])
         self.assertFalse(fa.rows([alert("a")], "FL", {"a": []})[0][0])
-        self.assertFalse(fa.rows([alert("b", refs=["a"])], "FL", {"a": []})[0][0])
+        # WQ-809 D (Will 2026-12-02, fbff7a02ff): an Update of a seen alert is printed even with no flag word,
+        # because an update can raise a forecast silently; this line expected the pre-12/02 silence until 12/09.
+        self.assertEqual(fa.rows([alert("b", refs=["a"])], "FL", {"a": []})[0][0], "UPDATE")
         self.assertTrue(fa.rows([alert("b", desc="flash flood emergency", refs=["a"])], "FL", {"a": []})[0][0])
 
     def test_near_record_then_past_record_update_is_shown(self):

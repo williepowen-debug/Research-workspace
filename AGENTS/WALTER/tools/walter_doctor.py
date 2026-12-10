@@ -651,6 +651,39 @@ def _delivery_roles():
     return out
 
 
+def _misrouted_paths():
+    """{handoff_path: note} for delivery_log rows closed as mis-routes (note begins 'MIS-ROUTED').
+
+    2026-12-09: seven copies sent to desks that do not run (CATO 10/19; YEYOU and BARON 11/24-25) were
+    closed by WALTER's own log rows on PROME's authority 2026-12-04 (DOCKET line 1333), the copies left
+    in place as the record. The unconsumed check kept counting them as a MED at every boot. The caller
+    excludes a path only when the recipient is ALSO a desk the roster says never runs, so a revived desk's
+    copy comes back into the count (fail closed)."""
+    out = {}
+    log = WALTER / "routed" / "delivery_log.tsv"
+    try:
+        rows = log.read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return out
+    for ln in rows[1:]:
+        c = ln.split("\t")
+        if len(c) >= 9 and c[8].strip().startswith("MIS-ROUTED") and c[6].strip():
+            out[c[6].strip()] = c[8].strip()
+    return out
+
+
+def _roster_never_route():
+    """dispatch_card.roster_never_route(REPO), or None when the roster cannot be read (then nothing is excluded)."""
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("dispatch_card", Path(__file__).with_name("dispatch_card.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        return mod.roster_never_route(REPO)
+    except Exception:
+        return None
+
+
 def _delivery_routed_dates():
     """{(signal_id, RECIPIENT_UPPER): date} from delivery_log.tsv `timestamp_routed`.
 
@@ -909,9 +942,14 @@ def check_delivered_but_unconsumed():
     delivery_roles = _delivery_roles()
     roles_seen, unknown_role = {}, 0
     non_dispatch = []
+    misrouted_log, never = _misrouted_paths(), _roster_never_route()
+    misrouted = []
     for p, recipient, relpath in files:
         if _sync_state(relpath, origin) != "on_origin":
             continue  # not delivered yet → written_but_undelivered owns it
+        if relpath in misrouted_log and never is not None and recipient.upper() in never:
+            misrouted.append(recipient.upper())
+            continue  # closed as a mis-route in delivery_log; the desk never runs (roster, read now)
         stem = p.name[:-3] if p.name.endswith(".md") else p.name
         sig = _bare_sig(stem)
         sig_base, sig_variant = _sig_variant(stem)
@@ -971,6 +1009,13 @@ def check_delivered_but_unconsumed():
     # Pull-complete recipients (WALTER skips delivery, §3.5) — residual handoffs are a
     # one-time to-ARCHIVE cleanup by PROME, NOT a consume-gap (+ a re-delivery tripwire).
     pc = []
+    if misrouted:
+        m = {}
+        for r in misrouted:
+            m[r] = m.get(r, 0) + 1
+        pc.append((INFO, f"{len(misrouted)} copies at desks the roster says never run, closed as MIS-ROUTED in "
+                   "delivery_log (PROME 2026-12-04, DOCKET line 1333; copies left as the record), excluded: "
+                   + ", ".join(f"{r} {n}" for r, n in sorted(m.items()))))
     if consumed_not_filed:
         c = {}
         for r, _s, _a in consumed_not_filed:
