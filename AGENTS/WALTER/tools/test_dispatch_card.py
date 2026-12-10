@@ -236,6 +236,55 @@ class Dispatch(unittest.TestCase):
         self.assertEqual(rc, 0, out)
         self.assertIn("rows for this batch are UNKNOWN", out)
 
+    # 2026-12-09: the tool dropped corrects, kill_strings and corrects_direction from correction cards
+    # (cards 20261208-020, -023, 20261209-013 had them inserted by hand; LAST_COMPLETION carry 3b).
+    def correction(self, **kw):
+        c = card(2, signal_type="correction", corrects=["SIG-W-20991231-001"],
+                 kill_strings=["now a stop", "$2.6B"], corrects_direction="HOLDS claim leg — wording only")
+        c.update(kw)
+        return c
+
+    def test_D18_correction_fields_reach_front_matter_and_index_parser(self):
+        rc, out = self.run_cards([self.correction()])
+        self.assertEqual(rc, 0, out)
+        text = next((self.root / "BOARD").glob("SIG-W-20991231-002-*.md")).read_text()
+        fm = text.split("\n---\n", 1)[0]
+        self.assertIn('corrects: ["SIG-W-20991231-001"]', fm)
+        self.assertIn('kill_strings: ["now a stop", "$2.6B"]', fm)
+        self.assertIn('corrects_direction: "HOLDS claim leg — wording only"', fm)
+        self.assertLess(fm.index("signal_type:"), fm.index("corrects:"))
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("gbi", Path(__file__).with_name("gen_board_index.py"))
+        gbi = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(gbi)
+        parsed = gbi.parse_front(text)   # the index generator's own reader of the card
+        self.assertNotIn(parsed.get("kill_strings", "").strip(), ("", "[]", '""', "''", "null", "~"))
+        self.assertEqual(gbi.re.findall(r"SIG-W-\d{8}-\d{3}", parsed["corrects"]), ["SIG-W-20991231-001"])
+        self.assertTrue(parsed["corrects_direction"].startswith('"HOLDS'))
+
+    def test_D19_correction_without_kill_strings_or_corrects_refused(self):
+        for kw, frag in ((dict(kill_strings=None), "needs kill_strings"), (dict(corrects=None), "needs corrects"),
+                         (dict(kill_strings=[]), "non-empty list"), (dict(corrects=["SIG-W-20991231-002"]), "not another card"),
+                         (dict(extra_fm={"kill_strings": ["x"]}), "both as a card key")):
+            c = self.correction(**kw)
+            for k in [k for k, v in kw.items() if v is None]:
+                c.pop(k)
+            rc, out = self.run_cards([c])
+            self.assertEqual(rc, 2, (kw, out))
+            self.assertIn(frag, out)
+        self.assertEqual(list((self.root / "BOARD").glob("*.md")), [])
+
+    def test_D20_non_correction_card_unchanged_and_commit_paths_printed(self):
+        rc, out = self.run_cards([card()])
+        self.assertEqual(rc, 0, out)
+        fm = next((self.root / "BOARD").glob("SIG-W-20991231-001-*.md")).read_text().split("\n---\n", 1)[0]
+        self.assertNotIn("kill_strings", fm)
+        self.assertNotIn("corrects", fm)
+        self.assertIn("Commit paths (new files", out)
+        self.assertIn("  AGENTS/CYPHER/inbox/WALTER/SIG-W-20991231-001.md", out)
+        self.assertIn("  BOARD/SIG-W-20991231-001-", out)
+        self.assertIn("AGENTS/WALTER/routed/route_log.tsv AGENTS/WALTER/routed/delivery_log.tsv BOARD/INDEX.md", out)
+
 import unittest.mock  # noqa: E402
 
 if __name__ == "__main__":

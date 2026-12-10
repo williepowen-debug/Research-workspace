@@ -10,7 +10,10 @@ CARDS.json is a list of card objects (keys below). Write the JSON with a QUOTED 
 
 Card keys: id, slug, title, body, source, origin, action, info, precedence, signal_type, confidence,
 confidence_language, cluster, domain, entities, dispatch_note, route_origin, route_summary;
-optional safety_net, event_window, extra_fm {key: value}.
+optional safety_net, event_window, extra_fm {key: value}; and the correction fields corrects (list of
+SIG-W ids), kill_strings (list) and corrects_direction (string), written to the front matter after signal_type.
+A card with signal_type "correction" must carry corrects and kill_strings (FORMAT_SPEC v0.22; gen_board_index.py
+fails closed without kill_strings; until 2026-12-09 this tool dropped all three and they were inserted by hand).
 
 Refusals (nothing is written for ANY card in the batch if one card is refused):
   * empty body, or a body with no line other than headings (11/13: handoffs shipped header-only)
@@ -23,6 +26,8 @@ Refusals (nothing is written for ANY card in the batch if one card is refused):
     A name in a live table (ACTIVE or TIER-2) is never refused. No roster, or no § DORMANT or § RETIRED
     heading in it, refuses every card: the check fails closed. A revival is Will's word written into ROSTER.
   * TERRY on the INFO line (TERRY is BOARD-only; Rule 10)
+  * a correction card without corrects (SIG-W ids, not its own) or without kill_strings (a non-empty list; use
+    ["NONE — <why>"] when there is no literal), or a correction field also given in extra_fm
   * a recipient with no AGENTS/<NAME>/ directory, a duplicate recipient, or an existing card/handoff path
   * a BOARD filename over 240 bytes (2026-11-18: a 300-byte slug raised ENAMETOOLONG at the first write;
     a long slug on a later card in a batch would have left earlier cards written)
@@ -31,7 +36,8 @@ Refusals (nothing is written for ANY card in the batch if one card is refused):
     "Thu Nov 13", a Friday). The test is the fleet's scripts/claim_check.py weekday check; a bare M/D takes
     the card id's year. The checker guesses years and can be wrong: override with the card key
     "weekday_override": "<stated reason, 10+ characters>", which is printed and written to the front matter.
-After writing, every handoff's body is re-read and must equal the BOARD card's body.
+After writing, every handoff's body is re-read and must equal the BOARD card's body, and the exact paths to commit
+are printed (new files for git add; modified logs; BOARD/INDEX.md after gen_board_index).
 Doorbell prompt (WQ-757 A item 5, Will 2026-11-27 16:02 ET; the only check that ruling added): after --check
 or a write, every ACTION recipient with no registry/DOORBELL_LOG.tsv row for that card is listed with a row
 template. It prompts and never refuses; WALTER writes the row unless step 9b shows the desk live
@@ -99,6 +105,32 @@ DAMAGE = [
 ]
 NOTE = "walter Claude Code; create-only; no recipient state edits. Delivered != consumed."
 WEEKDAY_FIELDS = ("title", "body", "route_summary", "source", "dispatch_note")
+CORRECTION_FIELDS = ("corrects", "corrects_direction", "kill_strings")
+
+
+def correction_problems(card):
+    """Errors for the correction front-matter fields (FORMAT_SPEC v0.20 and v0.22)."""
+    out, sid = [], card.get("id", "")
+    for k in CORRECTION_FIELDS:
+        if k in card.get("extra_fm", {}):
+            out.append(f"{k} given both as a card key and in extra_fm; use the card key")
+    cor, ks = card.get("corrects"), card.get("kill_strings")
+    if cor is not None and (not isinstance(cor, list) or not all(isinstance(x, str) for x in cor)):
+        out.append("corrects must be a list of SIG-W ids")
+    elif cor is not None:
+        bad = [x for x in cor if not re.fullmatch(r"SIG-W-\d{8}-\d{3}", x) or x == sid]
+        if bad:
+            out.append(f"corrects has an entry that is not another card's SIG-W id: {bad}")
+    if ks is not None and (not isinstance(ks, list) or not ks or not all(isinstance(x, str) and x.strip() for x in ks)):
+        out.append('kill_strings must be a non-empty list of non-empty strings (["NONE — <why>"] if no literal)')
+    if "corrects_direction" in card and not str(card["corrects_direction"]).strip():
+        out.append("corrects_direction is empty; omit it or state HOLDS/WEAKENS/FLIPS")
+    if card.get("signal_type") == "correction":
+        if not cor:
+            out.append("a correction card needs corrects: [the SIG-W id(s) it corrects]")
+        if not ks:
+            out.append("a correction card needs kill_strings (FORMAT_SPEC v0.22; gen_board_index refuses without it)")
+    return out
 
 
 def _claim_check():
@@ -178,6 +210,7 @@ def plan(card, root, runtime):
                 print(f"WEEKDAY OVERRIDDEN {sid}: {w} (reason: {override})")
         elif wk:
             errs += [f"weekday mismatch, {w} (fix it, or set weekday_override with a stated reason)" for w in wk]
+    errs += correction_problems(card)
     recips = [(r, "ACTION") for r in card["action"]] + [(r, "INFO") for r in card["info"]]
     names = [r for r, _ in recips]
     for r in sorted({n for n in names if names.count(n) > 1}):
@@ -221,8 +254,9 @@ def write(p, root):
     body = c["body"].strip()
     fm = ["---", f"signal_id: {q(c['id'])}", f"date: {q(ts[:10])}", f"timestamp: {q(ts)}", f"dispatched: {q(ts)}",
           f"source: {q(c['source'])}", f"origin: {q(c['origin'])}", f"action: {q(c['action'])}",
-          f"info: {q(c['info'])}", f"precedence: {q(c['precedence'])}", f"signal_type: {q(c['signal_type'])}",
-          f"confidence: {c['confidence']}", f"confidence_language: {q(c['confidence_language'])}",
+          f"info: {q(c['info'])}", f"precedence: {q(c['precedence'])}", f"signal_type: {q(c['signal_type'])}"]
+    fm += [f"{k}: {q(c[k])}" for k in CORRECTION_FIELDS if k in c]
+    fm += [f"confidence: {c['confidence']}", f"confidence_language: {q(c['confidence_language'])}",
           "resources: 1", f"safety_net: {q(c.get('safety_net', 'clear'))}", f"cluster: {q(c['cluster'])}",
           f"domain: {q(c['domain'])}", f"entities: {q(c['entities'])}", f"word_count: {len(body.split())}",
           f"dispatch_note: {q(c['dispatch_note'])}", f"event_window: {q(c.get('event_window', 'open'))}"]
@@ -288,16 +322,25 @@ def main(argv=None):
         for line in doorbell_prompt(cards, root):
             print(line)
         return 0
-    out = []
+    out, new = [], []
     for p in plans:
         ts, hs = write(p, root)
         print(f"{p['card']['id']} {ts} {p['board_rel']} handoffs: {len(hs)}")
         out.append([p["board_rel"], hs])
+        new += [p["board_rel"]] + hs
     if a.out:
         Path(a.out).write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
     for line in doorbell_prompt(cards, root):
         print(line)
     print("Next: python3 AGENTS/WALTER/tools/gen_board_index.py --write BOARD/INDEX.md --cutover")
+    logs = ["AGENTS/WALTER/routed/route_log.tsv"]
+    if any(p["handoffs"] for p in plans):
+        logs.append("AGENTS/WALTER/routed/delivery_log.tsv")
+    print("Commit paths (new files, git add then commit by path):")
+    for rel in new:
+        print("  " + rel)
+    print("Commit paths (modified): " + " ".join(logs + ["BOARD/INDEX.md"]))
+    print("Also commit by path any DOORBELL_LOG.tsv row, correction banner or registry/CORRECTIONS.tsv row this batch needs.")
     return 0
 
 
