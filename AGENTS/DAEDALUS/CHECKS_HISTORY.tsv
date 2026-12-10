@@ -178,3 +178,4 @@ scripts/check_memory_length.sh	Invoked_by	2026-12-05	Root CLAUDE.md closeout ste
 AGENTS/DAEDALUS/scripts/walter_route_check.py	Invoked_by	2026-12-05	On demand at the Wiring Sweep route-census leg (sweeps/WIRING_SWEEP.md run sections 2026-08-28 / 09-04 / 09-17); no boot or closeout step names it
 scripts/brief_pin_check.py	Invoked_by	2026-12-05	NEXUS CLAUDE.md:51 digest-reader boot check, adopted October8; never a domain-desk closeout step.
 AGENTS/RED/scripts/status_mirrors.py	Invoked_by	2026-12-05	RED CLAUDE.md:65,74 --write; standalone --check documented, not directly invoked by closeout wrapper
+AGENTS/DAEDALUS/scripts/prose_remedy_candidates.py	State	2026-12-09	WIRED-SINGLE-INVOKER

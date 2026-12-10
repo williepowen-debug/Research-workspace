@@ -1,6 +1,6 @@
 # DAEDALUS Upgrade Protocol — section-at-a-time
 
-> Note (2026-07-22): profiles may carry a **Δ refresh-at-touch banner** (Production Review playbook path) — deltas banked in the review report, full refresh deferred to the next firming touch. A Δ-bannered profile is NOT a Step-0 violation; read profile + banked deltas together.
+> Note (2026-07-22): profiles may carry a **Δ refresh-at-touch banner** (Production Review playbook path) — deltas banked in the review report, full refresh deferred to the next firming touch. ~~A Δ-bannered profile is NOT a Step-0 violation; read profile + banked deltas together.~~ **Replaced 2026-12-09 (WQ-877 B, Will): a profile that carries a Δ or STALE banner, or is past its own declared clock, is WHOLE-refreshed at Step 0 before upgrade, build or section work on that desk; reading it as-is there IS a Step-0 violation. Outside Step 0 it may be read with its banner, and any output that relies on it states its vintage date.**
 
 > Profile clock clarification (2026-09-08, Will-approved repair): `Profile vintage: YYYY-MM-DD` records the last whole-profile build/refresh, including an explicit re-verification of every carried section. A receipt, partial Δ, checkpoint, source publication, or git commit does not reset it. Legacy labeled build/body/refresh fields remain readable; ambiguous declarations return CANNOT-EVALUATE. STATUS-stamp-relative triggers require the named owner-stamp comparison and are not wall-clock certifications. This is the cheap calendar check only; a valid Δ disposition remains valid even when the old body's calendar clock still alerts. Template and checker use this same contract; no mass date reset.
 
@@ -20,7 +20,7 @@
 
 ## Step 0 — COMPREHEND first (prerequisite for heavy agents)
 
-**You cannot section-task an agent you don't understand, and you can't hold a heavy agent in one context.** Before any upgrade work, build (or refresh) the agent's **Profile** — `profiles/<AGENT>.md` (template: `profiles/_TEMPLATE.md`). It maps the labyrinth: file anatomy, where the richness lives, how the agent expresses each dimension in its own words, and what not to touch.
+**You cannot section-task an agent you don't understand, and you can't hold a heavy agent in one context.** Before any upgrade, build or section work, build (or WHOLE-refresh, if it is bannered or past its own declared clock) the agent's **Profile** — `profiles/<AGENT>.md` (template: `profiles/_TEMPLATE.md`). It maps the labyrinth: file anatomy, where the richness lives, how the agent expresses each dimension in its own words, and what not to touch.
 
 - **How to build one on a heavy agent:** fan-out readers over file-clusters (Mode-A), each returning a structured profile-slice → synthesize into one compressed, faithful Profile. (Same method as the best-practices harvest.)
 - **Then every section-task reads the relevant Profile slice**, not the raw heavy agent — the Profile is the durable understanding that makes section-by-section feasible at scale.

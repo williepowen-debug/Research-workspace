@@ -50,7 +50,7 @@
 
 ## H-4. A remedy carried as PROSE for two sessions is a defect of the class it describes — the "prose remedy → code" census
 
-**RULE.** A fix that is already specified on a surface (a CANARY_MAP contract, a SCRATCH "next session" line, a STATUS caveat, a peer's packet) and carried ≥2 sessions is treated as a tool defect in its own right, not as a queue item: the diagnosis is done and the remaining cost is the hour of typing. Each desk's closeout, and the fleet sweep registered below, asks not *"is there a rule?"* but *"is there a line of code that computes it?"* The census is agent-judged off a mechanical candidate list (playbook `sweeps/PROSE_REMEDY_SWEEP.md`; registry row `Prose-Remedy Census`).
+**RULE.** A fix that is already specified on a surface (a CANARY_MAP contract, a SCRATCH "next session" line, a STATUS caveat, a peer's packet) and carried ≥2 sessions is treated as a tool defect in its own right, not as a queue item: the diagnosis is done and the remaining cost is the hour of typing. Each desk's closeout, and the fleet sweep registered below (paused to on-demand 2026-12-09, WQ-877 A; the rule stands), asks not *"is there a rule?"* but *"is there a line of code that computes it?"* The census is agent-judged off a mechanical candidate list (playbook `sweeps/PROSE_REMEDY_SWEEP.md`; registry row `Prose-Remedy Census`).
 
 **Proven on:** VIOLET `SCRATCH.md:78` + KB-VIO-240 (*"five queued tool defects built — none needed new analysis"*), commit `ec5d05b69`: COT staleness spec written in full on CANARY_MAP; holiday-table gap in SCRATCH; phantom `move.py` leg on STATUS *with its KB id*; both `^SKEW` modes in RED's packet. Carried between 2 days and 7 weeks.
 

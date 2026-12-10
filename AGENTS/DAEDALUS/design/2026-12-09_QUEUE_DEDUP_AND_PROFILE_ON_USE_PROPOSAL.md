@@ -1,6 +1,6 @@
 # PROPOSAL — queue deduplication, and profile refresh on use
 
-**Written:** 2026-12-09 20:19 ET (`date`), DAEDALUS, Will's window (laptop `WilliePOwen`). **State: PROPOSED. Nothing here is implemented.** Basis: Will's approval 2026-12-09 20:16 ET of the sequence in `reports/2026-12-09_SELF_REVIEW.md` (addendum), step 2: "as a written proposal first". CATO's conditions (commit 1d2f8f9262, as pasted by Will): actual subtraction; unresolved findings preserved; "when needed" includes DAEDALUS's own uses; the profile change is a deliberate change to WQ-654 A.
+**Written:** 2026-12-09 20:19 ET (`date`), DAEDALUS, Will's window (laptop `WilliePOwen`). **State: APPLIED 2026-12-09 20:35 ET with the outside reader's amendments (table at the end). The body below is the proposal as Will saw it and is not rewritten.** Basis: Will's approval 2026-12-09 20:16 ET of the sequence in `reports/2026-12-09_SELF_REVIEW.md` (addendum), step 2: "as a written proposal first". CATO's conditions (commit 1d2f8f9262, as pasted by Will): actual subtraction; unresolved findings preserved; "when needed" includes DAEDALUS's own uses; the profile change is a deliberate change to WQ-654 A.
 
 **Limits.** Solo design. Read for this: `sweeps/REGISTRY.tsv` whole, `sweeps/PRODUCTION_REVIEW.md` lines 1-70 and its queue mentions, `PROME/proposals/2026-11-07_wq654-RULED.md` whole, `upgrades/PRODUCTION_REVIEW_2026-12-02.md` by grep, `scripts/falsification_scan.py` lines 41-76 by grep. Not read: the other sweep playbooks whole, `scripts/sweeps_due.py` whole, `scripts/profile_clock_check.py`. Counts are scheduled occurrences per year at the stated cadence (365 / cadence), not sessions and not time; no time cost is measured.
 
@@ -127,3 +127,26 @@ Window: 2026-11-09 to 2026-12-09 (30 days). Method: files I added under `upgrade
 1. On the narrow reading Part B replaces 34 clock-driven Opus refreshes per 60-day cycle with about 4 to 8 on-use refreshes per 30 days, so roughly 8 to 16 per cycle: a saving of about 18 to 26 drafter runs per cycle. On the broad reading it saves nothing.
 2. So the saving depends entirely on B1's second clause, "before DAEDALUS sends any finding that rests on the profile's own text". As written it is too loose to rule on. **B1 is narrowed here to:** a whole refresh before upgrade, build or section work on a desk (Step 0), and nowhere else. Sweep packets rest on the desk's own files read in that sweep; where a sweep used the profile's section 3 as its map, B4's dated delta applies.
 3. Not established: whether I actually refreshed OTTO's and WALTER's profiles before that work in the window. If I did not, Step 0 was skipped under the present rule, and that is a finding about my practice, separate from this proposal.
+
+---
+
+## Applied — 2026-12-09 20:35 ET (`date`)
+
+Will's word: "yes", 2026-12-09 20:25 ET, on WILL_QUEUE 877 (A yes; B yes as narrowed in the addendum; reader a PROME reader on Opus). Outside read: `inbox/processed/2026-12-09_from-PROME_wq877-outside-read-result.md` (PROME ed8a28c1fa), one Opus reader, 2 blocking and 7 caution findings. Both blockers were verified by DAEDALUS at the cited lines before any edit.
+
+| Reader finding | What was applied instead of the proposal's text |
+|---|---|
+| ❌ A1: step 3b did not contain the invoker cite-check; the 12/02 review missed the 6 stale cells the 12/05 queue found, so my "a 28-day clock would have found them" was wrong | The cite-check of every `Invoked_by` cell, the 10-column check and the missing-file check are written into step 3b as leg 0 before the rows were retired |
+| ⚠️ "every second review" had no mechanical marker and would have caught the two other 3b scripts | Scoped to the three register questions; the review record carries a `3b register questions: run / not this review` line; they also run at once when root boot or session-end text moves |
+| ⚠️ arithmetic mixed perimeters | Correct statement: 87 of 276 registry occurrences a year removed, and the step-3b register questions go from 26 to 13 |
+| ⚠️ A2 did not name the backstop | Registry note and step 3b name `sweeps_due.py` DIRECTORY-STALE |
+| ⚠️ A3 left three surfaces saying the census runs | `CHECKS.tsv` row State to MANUAL-BY-DESIGN (old cell in `CHECKS_HISTORY.tsv`); paused line in the playbook; pointer in `BLUEPRINTS/DESK_HARDENING_PATTERNS.md` (H-4 unchanged) |
+| ❌ B1/B2: three live instructions contradicted the change | `OPERATIONS.md` Job 3b, `UPGRADE_PROTOCOL.md` line 3 note and Step 0, `sweeps/PRODUCTION_REVIEW.md` profile-clock paragraph and profile-trigger step rewritten in the same edit |
+| ⚠️ B2 banner forms can collide with the clock parser | Banner form fixed as a blockquote, never on a metadata-labelled line; banner only new alerts |
+| ⚠️ B3 "older than 60 days" misses profiles with shorter clocks | "past its own declared clock" |
+| ⚠️ B4 named the wrong section and an unsafe delta form | §3b; delta written as `Body: …, §3b refreshed <date>` |
+| ⚠️ rc 1 becomes permanent; 22 map cells keyed to a whole refresh become unreachable | HANDOFF caution 7 rewritten; the 22 cells are re-cut at Production Review 12 (12/16), not tonight |
+
+**Added to "What this gives up" (reader):** clock refreshes also produced routed findings (the 10/30 DOCKET rows; four map-cell errors on 12/02); that by-product stops.
+
+**Not done:** the applied edits are not independently re-read. `registry/basis-hashes.json` is now stale for `OPERATIONS.md` as well as lines 12 and 15. Pre-existing and found while checking: two `CHECKS.tsv` rows have 9 columns, not 10 (unchanged by this edit); the new leg 0 will meet them on 12/16.

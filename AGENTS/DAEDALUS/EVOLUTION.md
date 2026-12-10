@@ -6,6 +6,10 @@
 
 ## Changelog
 
+### 2026-12-09 — Four recurring queue rows retired into Production Review step 3b; prose-remedy census on demand; profiles whole-refreshed at Step 0 only (WQ-877 A and B)
+
+**What changed:** `sweeps/REGISTRY.tsv` (4 rows retired, 1 paused; 15 active to 10); `sweeps/PRODUCTION_REVIEW.md` step 3b gains the mechanical cite-check and column legs and a every-second-review clock for the register questions, and its profile step banners instead of refreshing; `OPERATIONS.md` Job 3b, `UPGRADE_PROTOCOL.md` Step 0 and its 7/22 note, `sweeps/FALSIFICATION_SWEEP.md` item 4, `sweeps/PROSE_REMEDY_SWEEP.md`, `BLUEPRINTS/DESK_HARDENING_PATTERNS.md` (pointer only; H-4 unchanged). **Why:** self-review `reports/2026-12-09_SELF_REVIEW.md`, corrected by CATO's review; proposal and on-use count `design/2026-12-09_QUEUE_DEDUP_AND_PROFILE_ON_USE_PROPOSAL.md`. **Word:** Will 2026-12-09 20:25 ET "yes" on WILL_QUEUE 877; this changes WQ-654 A item 1. **Review:** one Opus reader through PROME before application (2 blocking, 7 caution findings, all applied); the applied edits are not re-read.
+
 ### 2026-12-02 (b) — Instrument-desk variant note (market-agent § 6d) and its ledger words (STATE_VOCABULARY Class 15 pointer rows) (PAIRING RECORDED LATE d10512ee8f: the two blueprint edits committed without this entry)
 
 **What changed:** `BLUEPRINTS/market-agent.md` gains § 6d: a desk for one instrument holds no thesis, gate or book, and is built with the research-desk program in its charter from the first commit. `BLUEPRINTS/STATE_VOCABULARY.md` Class 15 gains two pointer rows (marking status; pattern labels), local canon at each desk's ledger header and charter. No existing token changed meaning. **Why:** KREW and QUBE received the program by packet eight hours after their build and ran one session with it in no boot read (PAT-195; `upgrades/2026-12-02_KREW_QUBE_ARCHITECTURE_READ.md`). **Heading:** a third instrument desk is built from § 6d; a full blueprint variant is written only if a third is asked for.

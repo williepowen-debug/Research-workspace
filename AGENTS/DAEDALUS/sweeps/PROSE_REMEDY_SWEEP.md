@@ -3,6 +3,8 @@
 **Registry row:** `sweeps/REGISTRY.tsv` "Prose-Remedy Census" (21d; `resolve_by` 2026-09-25 for run #1). **Commission:** PROME packet 2026-09-04 16:5x (Will-directed), deliverable ②. **Canon this sweep enforces:** H-4 — a remedy carried as prose for ≥2 sessions is a defect of the class it describes; the remaining cost is the hour of typing. **Run #0 (the evidence):** VIOLET 2026-09-04, five remedies carried 2 days to 7 weeks, all typed in one pass (`ec5d05b69`, KB-VIO-240) — and one of the five typed wrong (`717c8f9a0` #1), which is why step 3 exists.
 
 ## When to run
+> **PAUSED 2026-12-09 (WQ-877 A, Will 20:25 ET): no 21-day clock. Runs on Will's or PROME's ask only. The live list of open items is `runs/2026-11-25_PROSE_REMEDY_CENSUS_03.md`. The H-4 rule itself is unchanged.** The cadence sentence below is the pre-pause text.
+
 Every 21d, or on demand after a desk reports a boot warning it has read and not actioned twice. Run #1 by **2026-09-25**.
 
 ## Perimeter (self-inclusion: DAEDALUS IN scope)
