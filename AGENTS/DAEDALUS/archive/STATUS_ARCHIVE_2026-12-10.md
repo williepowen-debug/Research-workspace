@@ -18,3 +18,15 @@ Verbatim lines replaced in `STATUS.md` at the 12/10 boot write-back. crc32 is of
 - **DELIVERY:** one packet to PROME (`PROME/inbox/2026-12-09_from-DAEDALUS_reads-reattest-and-l1410-trigger.md`), consumption UNKNOWN; push receipt in chat.
 - **OPEN:** PROME transcribes the READS row. WALTER items D and E from 12/10; FERT confirm-read after its 12/10 CPI wake; CYPHER applies or declines the stop-note spec (wake 12/11, Will has not ruled); scorecard 12/11; Production Review 12 on 12/16, the first under WQ-877 (new 3b legs, profile banners, 24 marked map cells, two 9-column `CHECKS.tsv` rows, BOND re-cut, one reader on the four 12/02 profiles, the `market-agent.md:125` question); CYPHER cite count 12/17; `dark_window_check.py` cadence unconfirmed; WQ-877 part C is RULED (no blind pass either way); the 12/02 OPEN list (`archive/STATUS_ARCHIVE_2026-12-02.md`, crc32 bd0e2915).
 ````
+
+## seven phrases replaced 2026-12-10 10:42 ET on PROME's dispositions (five in STATUS.md, two in HANDOFF.md; one per line) — crc32 618c8f9b
+
+````
+(CYPHER's own edit; Will has not ruled)
+CYPHER's own edit; Will has not answered and his word governs
+CYPHER applies or declines the stop-note spec (wake 12/11, Will has not ruled)
+the DECLARED FLAT recogniser change waits for Will's word through PROME
+is `proposed, not approved` in `PROME/ideas/list.tsv`, unchanged since;
+- **Will, through PROME:** the DECLARED FLAT recogniser. If yes:
+- **Will's explicit yes only:** a test for OTTO's `panel_10d.py` (asked 12/01 22:47 ET; he chose the checkpoint stop). Do not build it.
+````

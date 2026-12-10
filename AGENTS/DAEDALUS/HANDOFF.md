@@ -22,8 +22,9 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 
 - **PROME:** the seven D:L1410 residue lines stay DECLINED (12/05); re-open only on a row key PROME sends. Trigger last checked 12/09: NOT FIRED.
 - **PROME:** a blind counterpart pass over the 12/09 self-review is owed under `UPGRADE_PROTOCOL.md:74` (rule 1); CATO's review was informed by the report and is not it. Not DAEDALUS's to schedule.
-- **Will, through PROME:** the DECLARED FLAT recogniser. If yes: additive patch to `scripts/ledger_staleness.py`, one capable and one clean case watched, the fleet diff must show exactly two flips (CORAL and MARCO `TRADE.md`).
-- **Will's explicit yes only:** a test for OTTO's `panel_10d.py` (asked 12/01 22:47 ET; he chose the checkpoint stop). Do not build it.
+- **Will, WILL_QUEUE 886 (registered by PROME 12/10 10:41 ET; items: the DECLARED FLAT recogniser, the wiring sweep's sample percentage, a no-verdict rule; build nothing until he rules):** the DECLARED FLAT recogniser; PROME's condition is a dated mark that lapses. If yes: additive patch to `scripts/ledger_staleness.py`, one capable and one clean case watched, the fleet diff must show exactly two flips (CORAL and MARCO `TRADE.md`).
+- **Not an open ask (PROME 12/10):** a test for OTTO's `panel_10d.py` (asked 12/01 22:47 ET; Will chose the checkpoint stop). Not built. Raise it again only with a wrong number it would have caught.
+- **PROME's go-ahead, TERRY idle first:** fix `AGENTS/TERRY/scripts/ledger_sweep.py` check E (terms in `STATUS.md` BOTTOM LINE, OPEN).
 - **REGINALD:** confirms or withdraws its read-cap exclusion (D:L1467, PROME's).
 
 ## Standing cautions (none of these is in STATUS)
