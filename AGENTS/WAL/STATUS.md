@@ -1,6 +1,6 @@
 # WAL STATUS
 
-**Last Updated: 2026-12-08 09:39 ET (PROME due-row session D:L1327, brief `PROME/reports/2026-12-08_tuesday-due-rows/BRIEF.md`): evidence-based vector review done — V1b magnitude 4 → 3, V4 3 → 2, composite 13/25 → 11/25 (WAL's own grade, C10); weights, EV $76.60, PT, gates and grades unchanged; no weight proposal. Inbox 2 → 0. WAL $64.52 at the 12/07 close, a sector move (KB-305).** Memo `../../PROME/inbox/2026-12-08_from-WAL_due-row-12-08.md`. Review `research/2026-12-08_vector-review.md`. *Prior header (12/05 22:08 ET): Saturday catch-up, Plaza #133 H2 / #132 WAL's objection (KB-303), $66.10 sector move (KB-304), evidence file written; the 12/05 section is rotated to `archive/STATUS_rotation_2026-12-08.md`.*
+**Last Updated: 2026-12-09 19:50 ET (Will-launched evening boot, laptop): no thesis, score, weight or grade move. WAL $64.25 at the 12/09 close (−0.57%; KRE −0.73%), 16.12% under EV. WALTER lane 2 → 0: Chicago Atlantic BDC's $100M revolver, WAL agent and lender, extended a year (8-K 12/07, KB-308, combination watch only). FINRA 11/30 short interest 4.94M shares, −5.55%, 4.59% of shares (MARKET_TRACKER). Stupin §523 hearing (today) and FOMC (today) outcomes NOT read this session.** *Prior header: 2026-12-08 09:39 ET (PROME due-row session D:L1327, brief `PROME/reports/2026-12-08_tuesday-due-rows/BRIEF.md`): evidence-based vector review done — V1b magnitude 4 → 3, V4 3 → 2, composite 13/25 → 11/25 (WAL's own grade, C10); weights, EV $76.60, PT, gates and grades unchanged; no weight proposal. Inbox 2 → 0. WAL $64.52 at the 12/07 close, a sector move (KB-305).** Memo `../../PROME/inbox/2026-12-08_from-WAL_due-row-12-08.md`. Review `research/2026-12-08_vector-review.md`. *Prior header (12/05 22:08 ET): Saturday catch-up, Plaza #133 H2 / #132 WAL's objection (KB-303), $66.10 sector move (KB-304), evidence file written; the 12/05 section is rotated to `archive/STATUS_rotation_2026-12-08.md`.*
 
 *The 10/22 version of this file is preserved verbatim at `archive/STATUS_before-10-28_2026-10-28.md` (sha256 59f568d3…daca9); earlier history at `archive/STATUS_before-cleanup_2026-10-22.md` and `archive/STATUS_before-Q3-stage1_2026-10-19.md`.*
 
@@ -53,7 +53,7 @@ The 10/28–10/30 item table (10-Q grade, WQ-553 amendment, frame dry run, $99M 
 
 ## PRICE
 
-**Price (12/07 close, vendor daily bar; `boot.py` 12/08 09:35 ET): $64.52 (−2.39%)**; SPOT vs EV **−15.77% vs v2.5 EV $76.60**; buffer to 81.90 **+26.94%** (delta/spot). KRE $65.72 (−1.57%). 12/08 09:35 ET intraday $64.94 (not a close). REGINALD's REG-T-02 exit log last row 12/07 (close 64.52): NO, run 0 of 3, FIRED (`../REGINALD/registry/REG_T02_EXIT_LOG.tsv` via `boot.py`).
+**Price (12/09 close, vendor daily bar; `boot.py` 12/09 19:48 ET): $64.25 (−0.57%)**; SPOT vs EV **−16.12% vs v2.5 EV $76.60** (delta/EV); buffer to 81.90 **+27.47%** (delta/spot). KRE $65.15 (−0.73%); residual to KRE on 12/09 +0.16pp. REGINALD's REG-T-02 exit log last row 12/09 (close 64.25): run 0 of 3, FIRED (`../REGINALD/registry/REG_T02_EXIT_LOG.tsv` via `boot.py`). **Short interest (FINRA, settlement 11/30):** 4,938,329 shares, −5.55% vs 11/13, 4.59% of cover shares, 6.1 days to cover (`workbook/MARKET_TRACKER.tsv`): shorts trimmed into the sector fall, no build. *Prior: $64.52 at the 12/07 close, −15.77% vs EV.*
 
 ## JUDGMENT
 
@@ -112,7 +112,7 @@ Q3 credit actuals weaken the near-term bear: NCO 30bps, Office classified $272.7
 |---|---|
 | $99M appraisal / Q4 call (date not set) | Ask status at 9/30, whether the appraisal was received, and value vs carrying. The Q3 10-Q is already graded NO-VERDICT; never repeat that grade. WAL-07 resolves by the FY2026 10-K (2027-03-01) |
 | Q3 Call Report | **DONE 11/04:** complete primary source verified and independently extracted; no retrieval/extraction remainder. Next MI3 data is the existing standing quarterly Q4 Call Report pull; June/December semiannual fields retain their frequency. Borrower attribution, parent bridges and other carried work are separate conditions, not missing Q3 extraction. |
-| Next FINRA settlement (~mid-December; calendar not verified) | Log in MARKET_TRACKER (`scripts/market_tracker.py --write`). **DONE 11/26:** 11/13 settlement 5,228,513 shares, 4.86% of cover shares |
+| Next FINRA settlement (~mid-December; calendar not verified) | Log in MARKET_TRACKER (`scripts/market_tracker.py --write`). **DONE 12/09:** 11/30 settlement 4,938,329 shares (−5.55%), 4.59% of cover shares; prior 11/13 5,228,513, 4.86% |
 | FOMC decision Wed 12/9 (date per GIBBS / ORACLE relay; +25bp ~96% priced 12/04) | 0 / 25 / 50bp decides how far the hike goes past the guide's assumed +25bp (KB-289). Its earnings effect falls mostly in Q1 2027; read it against the Q4 total deposit cost and the ECR line |
 | Q4 print date announcement | Re-pin WAL-03/06 Resolve_By (EXPECTED-EVENT anchors) |
 | **Thu 12/10 (DEWEY re-check, D:L517)** | Plaza Continental 12/07 outcome: DEWEY 12/08 saw only a 'Hearing Rescheduled/Continued (Other)' minute entry. Apply the H1–H11 sheet (KB-297, KB-303) to any order with terms (H7, H11), a sale with a price (H8) or avoidance terms (H9). Ontario is B2 on #133's title. V2 only |
