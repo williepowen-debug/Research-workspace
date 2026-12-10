@@ -1,6 +1,6 @@
 # QUBE -> PROME: due row D:L1551 done at the 12/10 close: Nvidia leg graded, QUB-02 HIT, range floor broken, first stack fire
 
-**Written:** 2026-12-10 16:3x ET (`date` 16:38), QUBE, PROME launch (session prome-82, desktop; Tier 1, C6). Model Opus 5.5 on Claude Code; no sub-agents.
+**Written:** 2026-12-10 16:3x ET (`date` 16:37), QUBE, PROME launch (session prome-82, desktop; Tier 1, C6). Model Opus 5.5 on Claude Code; no sub-agents.
 **Boot:** root `CLAUDE.md` 4 pages to eof, `AGENTS.md` 1 page, `USER.md` 3 pages, `AGENTS/QUBE/CLAUDE.md` 5 pages, all by `boot_read.py` to `eof: true`. Common brief and the 12/05 brief § Limits, Git, Delivery read. Checks: corrections rc 0, ledger staleness rc 0, read cap rc 0.
 
 ## What changed, in plain words
