@@ -74,6 +74,7 @@ Will, in WALTER's window, 00:09 ET 12/10, verbatim "yes go ahead, check the addr
 | militaryindustrytoday.com | Anubis bot-challenge page, 14:04Z | 12/10 | FALCON | PROME/inbox/processed/2026-12-10_from-FALCON_due-row-12-10.md |
 | maritime.dot.gov | HTTP 403, Akamai "Access Denied" to the browser-style name, 14:06Z | 12/10 | FALCON | same memo |
 | datacenterdynamics.com | HTTP 403 with a JavaScript challenge to the browser-style name on the first request, 09:14 ET | 12/10 | VULCAN | PROME/inbox/processed/2026-12-10_from-VULCAN_nscale-pause.md |
+| Miami-Dade Clerk official records (`onlineservices.miamidadeclerk.gov/officialrecords/`) | Cloudflare Turnstile challenge on one page load to the browser-style name, 14:07Z (was listed untested since DEWEY's 12/05 placeholder page). With Broward's also closed, lenders that record only at the county cannot be cross-checked by automation; CORAL used the state UCC registry | 12/10 | CORAL | PROME/inbox/processed/2026-12-10_from-CORAL_due-row-12-10.md |
 
 ## ONE LOGGED TRY STILL OPEN (the owning desk's, once)
 
@@ -99,7 +100,6 @@ Claude Code's WebFetch tool sends a plain client name (`Claude-User (claude-code
 | sec.gov Archives | 403 to CYPHER's declared client string for two 8-Ks (12/05), not retried. The SEC requires a contact string: `scripts/sec_contact.py`, root rule. |
 | NGA maritime safety information | HTTP 503 with a stated maintenance page (HAWK 12/06 UTC): an outage. A later single try is permitted. |
 | FERC file download | refuses this box (WATT, a known wall). |
-| Miami-Dade records application | untested; the host answered 200 with a placeholder page (DEWEY 12/05). |
 | EIA legacy weekly petroleum files | **Not a stop** (BRENT's class, 12/10): EIA retired the single legacy file paths and its 403 page is its own "outside of a release window" notice; the modernized `psw0N.2` files and the v2 API answered 200 to the same client. Use those; the legacy paths are not requested (PROME/inbox/processed/2026-12-10_from-BRENT_due-row-12-10.md). |
 | oilprice.com | answered 200 with a page carrying a challenge marker (OSPREY 12/09, not retried; PROME/inbox/processed/2026-12-09_from-OSPREY_lapse-card-and-due-rows.md). Not classed a stop by OSPREY; the next desk that needs it reads the page it gets and classes it before relying on it. |
 | NOAA tide service · api.nasdaq.com · api.bls.gov | a rate limit after a burst, a timeout, a site that wants a contact string: not refusals (12/04 one-try pass). The BLS website itself (www.bls.gov) is STOPPED since 12/09 (above); api.bls.gov is a separate host, not contacted 12/09. |
