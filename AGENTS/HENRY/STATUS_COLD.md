@@ -1615,3 +1615,8 @@ Why the break wins: the buckets ask whether the 7,000 floor failed and what drov
 - **Closed 12/09 (housekeeping):** the 'breadth rerun' carry (since 11/06) is RETIRED, not run: L616 was delivered 10/31, no desk or Will asked for a rerun, and the RSP and SMH legs of the 12/02 grading order carry the breadth read now; a rerun is a fresh ask. The 'register the broadening letter' carry (since 11/25) is RETIRED: the 12/02 grading order enumerates the outcome space for this window, and the marker stays a dated observation, not a scored letter. MSTR rebalance-flow card (11/29 sweep row 4) closed unrevisited (board_log). **Still open:** MARKET_DATA Brent, gas and USD/JPY cells blank (BRENT, SAM own); `PUBLISHED.tsv` last rows 11/19 12:17 ET and no further publication possible until a permitted chain source exists.
 - **Session logs 12/01–12/03** (12/01 morning and close, 12/02 boot and close, 12/03 boot and evening): rotated verbatim to `STATUS_COLD.md` § ROT-12/04.
 - **Sessions 12/08 (due-row wake ca0249d1; forward look d963e778, prome-92):** HEN-65 resolved, HEN-66 registered, D:L1507 and D:L1531 answered; detail in `git log -p -- AGENTS/HENRY/STATUS.md`.
+
+
+## ROT-12/10c — verbatim from STATUS.md at the 12/10 due-row session (read-cap rotation; the yen row of § WED 12/09 CLOSE). Payload 121 B · crc32 aa4c7f52. USD/JPY stays live in § ACTIVE THRESHOLDS.
+
+| Yen | USD/JPY 161.10 (vendor last, +0.5%) | Dollar up against the yen, as A said; 2-day move far under SAM's 2% line |

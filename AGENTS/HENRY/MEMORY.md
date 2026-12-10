@@ -33,6 +33,8 @@
 
 - [2026-12-09] **A stop is per HOST; I told Will and TERRY the whole agency was closed.** www.bls.gov is stopped; api.bls.gov is a separate host and was never stopped (SITE_STOPS line 86, and my own References row 2026-11-06 said the API works). Caught in the evening read-through. Before telling anyone a data route is closed, read the stop row's host scope.
 
+- [2026-12-10] **A futures-to-odds conversion that nets out the near contract's excess double-counts when the near contract also holds the meeting.** On 12/09 I subtracted ZQF27's whole excess over the assumed rate as drift, but January carries a 1/27 hike for 4 of 31 days, so I understated the odds by 27/31 (sent 60 and 68; correct 69 and 78; ORACLE had 78 all along). Use (far − near) ÷ (size × (1 − days after the meeting in the near month ÷ days in that month)), here 16.5 ÷ (25 × 27/31) = 76%: it cancels the base and the common drift. Cross-check against the base-rate method; when a peer's figure differs from mine, check mine first.
+
 ## Findings
 
 - [2026-04-17] When oil shocks reverse on unilateral headlines, regional-bank beta (KRE, APO) gives back most of the AM rally by close — conviction bid is small vs beta bid.
@@ -71,19 +73,17 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-09 FOMC day (henry-8b; desktop, Claude Code, Opus 5.5; launched by Will in his window, 12:37 ET to closeout)
+### CHANGES SINCE — 2026-12-10 CPI morning (henry-82; PROME due-row spawn prome-82, D:L1560; desktop, Claude Code, Opus 5.5)
 
-- **FOMC 12/9: +25bp to 4.00–4.25, 12–0, guidance dropped; 2027 median dot 4.625.** HEN-63 RESOLVED-HIT (Brier 0.09 at 0.70), KB ML-HEN-308. Branch A by its dot test; A's wording leg and A's tape both failed (2Y −5bp, 10Y −9bp to 4.92, back to ORANGE). Press conference read from secondary reports only (fattail.ai: "no January promise"); the email to governors NOT ESTABLISHED.
-- **HEN-66 (January hike, scored 0.40): DISCRETIONARY 0.55;** CPI conditionals 0.4+ → ~0.70, 0.3 → ~0.58, ≤0.2 → ~0.42. **TERRY got ONE kill rule:** 2027 dot above 4.125 (MET) AND Nov core CPI m/m ≥0.4 (first published 12/10); wording leg dropped, disclosed (chosen after seeing it; makes the kill easier to fire). PROME told TERRY (a subagent in PROME's session; unreachable by message) to show Will both versions.
-- **12/02 grading order: RANGE** at the 12/09 close (S&P 7,258.07 vendor; FRED SP500 12/09 to confirm).
-- `credit_monitor.py`: total-return repair, then PROME's independent read applied (1 wrong fixed; imprecise 1, 2, 6 fixed; 3, 4, 7 known limits; 5 partly fixed; MAINTENANCE 12/09). Charter trims K38–K52 (30,653 B). ECON_CALENDAR rebuilt (rebuild before 2027-01-22). bls.gov = STOP (403 to browser UA); reported to PROME.
-- Dashboard v9 published (same URL, version 1796851480-5518; template now has DOCTYPE and search meta). STATUS rotated to § ROT-12/09b.
+- **November CPI (api.bls.gov index levels, 09:03 ET):** core +0.245% (0.2; Oct 0.296, Sep 0.335), headline −0.083%, 3.677% y/y NSA; shelter +0.41, services less rent of shelter +0.23, core goods −0.11, food at home +0.65. KB ML-HEN-309.
+- **Cancellation rule leg (a) NOT MET** (dot MET, core 0.4+ not met). **HEN-66 DISCRETIONARY 0.42** (the 12/09 pre-print conditional applied as written); scored 0.40 unchanged.
+- **Own correction:** 12/09 futures odds were understated (see Feedback 12/10); futures about 76% at 08:56 ET 12/10. TERRY packet 92fae9ad0a (with doorbell to terry-82); NEXUS_BRIEF rewritten.
+- Inbox: WALTER lane 4 → 0 and top-level 1 → 0 (FERT food at home, agrees). STATUS rotated to under 70% of budget (ROT-12/10a, b, c). Dashboard NOT RUN.
 
 ### NEXT SESSION
 
-1. **Thu 12/10 08:30 ET CPI:** core m/m SA from **api.bls.gov** (separate host, NOT stopped, SITE_STOPS line 86; series CUSR0000SA0L1E, m/m from the index, one decimal), cross-check FRED CPILFESL; BLS's published one-decimal figure governs the kill leg (quote a wire or Will's read beside it). Grade kill leg 2; send TERRY the second dated January figure (packet, carve-out ①); log the release row in STATUS § RELEASES.
-2. FRED catch-up: SP500 and VIXCLS 12/09 (confirm RANGE and the 20.66 settle), HY/CCC 12/09 cells into MARKET_DATA notes.
-3. **Fri 12/11 funding deadline** (BEA/OMB, not bls.gov; D:L1507). PPI 12/15 only if funded. Nvidia 10-Q is VULCAN's grade.
-4. PROME's owed-today packet is in `inbox/processed/`; its this-week items are 1–3 above.
-5. **READS mode questions (PROME 12/09 16:00 ET, `inbox/processed/...reads-declaration-registered-mode-questions-yours.md`; "at a session with room, not tonight"):** answer six rows by a corrected declaration memo; first: `inbox/*.md` is read whole when flagged (step 3d), so declare it scoped with that note; then WATT 3b (honoured how, or stale step), COMPLETION_SPEC paragraphs, ECON_CALENDAR whole on rebuild day, STATUS_COLD / LESSONS_ARCHIVE mode, `boot.py`'s 400-byte read of THESIS_VALIDATION.
-6. Intake at close 12/09: LIQUID (implementation note: no reserve-purchase restart, all administered rates +25bp; branch C NO, agrees with mine); TERRY (one rule ADOPTED as leg (a); its own Kalshi odds leg read 69 at 14:08 ET, over 65, so the card as built is void on that leg; Will chooses whether it stays); both noted.
+1. **ORACLE's 10:15 ET 12/10 post-CPI venue read** and TERRY's rework packet (due Fri 12/11, D:L1560): check that my 0.42 and the 76% futures figure travelled as written; reconcile if ORACLE's futures figure differs.
+2. FRED catch-up: SP500 and VIXCLS 12/09 (confirm RANGE, settle the 20.66 / 20.73 / 21.08 VIX reads), HY and CCC 12/09–12/10, CPILFESL November (cross-check of 0.245%). 30-year reopening 12/10 13:00 ET result against my forward view (STATUS § THU 12/10: quiet, 10Y 4.88–5.00; alternative 30Y over 5.35 on a weak auction).
+3. **Fri 12/11 funding deadline** (D:L1507): a lapse from Sat 12/12 stops PPI 12/15, PCE and GDP 12/23, and could blank payrolls 1/8 and CPI 1/13 before the 1/27 FOMC (HEN-66).
+4. **READS mode questions (PROME 12/09 16:00 ET, `inbox/processed/...reads-declaration-registered-mode-questions-yours.md`; at a session with room):** answer six rows by a corrected declaration memo; first: `inbox/*.md` is read whole when flagged (step 3d), so declare it scoped with that note; then WATT 3b (honoured how, or stale step), COMPLETION_SPEC paragraphs, ECON_CALENDAR whole on rebuild day, STATUS_COLD / LESSONS_ARCHIVE mode, `boot.py`'s 400-byte read of THESIS_VALIDATION.
+5. Republish the dashboard (same URL) at the next desk session; Nvidia 10-Q Other income line.
