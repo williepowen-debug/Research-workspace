@@ -2,7 +2,7 @@
 
 STATUS: NOT COMPLETED. Quartr MCP refused access.
 
-Error from search_companies("MRNA"): `subscription_required` - "A Quartr Pro subscription is required to use MCP tools." Signed in as williepowen@gmail.com, currentPlan: none.
+Error from search_companies("MRNA"): `subscription_required` - "A Quartr Pro subscription is required to use MCP tools." Signed in as [address removed, WQ-884], currentPlan: none.
 
 ## What is missing (all of it)
 - Q2 2026 and Q1 2026 transcripts, event IDs, Q&A
