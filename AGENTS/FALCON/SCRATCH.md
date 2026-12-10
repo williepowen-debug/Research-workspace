@@ -1,4 +1,4 @@
-# FALCON SCRATCH — 2026-12-10 10:57 EST (`date` at write; Will-directed catch-up sweep in FALCON's own window, Claude Code, Opus 5.5, desktop; prior write 09:11 EST due-row session D:L1575)
+# FALCON SCRATCH — 2026-12-10 10:53 EST (`date` at write; Will-directed catch-up sweep in FALCON's own window, Claude Code, Opus 5.5, desktop; prior write 09:11 EST due-row session D:L1575)
 
 ## CURRENT MARKS
 B 1 / C 14 / D 85 HELD; convergence 43/50; census of losses 7. FAL-08..12 OPEN to 12/31; FAL-09 2 of 5 (11/17, 11/29, 12/03), 40%; FAL-12 NOT ENGAGED. GATE-FALCON-001 LIVE, leg 2 NOT MET through the 12/08 print-day (116.2%, KB-663). Thesis-kill 0/7. Brent is BRENT's.
