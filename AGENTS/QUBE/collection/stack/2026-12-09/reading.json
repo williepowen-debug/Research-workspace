@@ -1,0 +1,58 @@
+{
+ "asof": "2026-12-09",
+ "qqq_close": 653.69,
+ "depth_vs_252_high": -0.1395,
+ "price": {
+  "family": "DOWN",
+  "trend": "DOWN",
+  "close": 653.69,
+  "sma200": 685.88,
+  "sma50": 692.87,
+  "sma50_10ago": 708.47,
+  "leadership": "DOWN",
+  "smh_qqq_vs_50d": -0.0981,
+  "smh_qqq_20d": -0.0699,
+  "flows": "DOWN",
+  "vol_down_over_up_20d": 1.264
+ },
+ "positioning_vol": {
+  "family": "NEUTRAL",
+  "gamma": "NEGATIVE",
+  "gamma_src": "AGENTS/QUBE/collection/positioning/2026-12-09_close/qqq_run.txt",
+  "vix_asof": "2026-12-09",
+  "vix": 20.73,
+  "vix3m": 22.08,
+  "vix3m_over_vix": 1.065
+ },
+ "credit": {
+  "family": "NEUTRAL",
+  "hy_oas_bp": 360.0,
+  "hy_asof": "2026-12-08",
+  "hy_10obs_change_bp": -12.0,
+  "hy_10obs_ago": "2026-11-24",
+  "ten_year": 5.01,
+  "ten_asof": "2026-12-08"
+ },
+ "events": {
+  "family": "DOWN",
+  "src": "VULCAN KB-VULCAN-535 2026-12-04 (Nvidia NT 10-Q, adverse) stands; VULCAN STATUS 2026-12-09 17:13 ET (dd90d4d019, KB-561..564) graded the 10-Q: the same four material weaknesses as the 12/04 notice, no restatement, no score, band or letter moved"
+ },
+ "votes": {
+  "PRICE": "DOWN",
+  "POSITIONING_VOL": "NEUTRAL",
+  "CREDIT": "NEUTRAL",
+  "EVENTS": "DOWN"
+ },
+ "stack": "2 of 4 DOWN, 0 of 4 UP",
+ "state": "NONE",
+ "prev_state_used": "NONE",
+ "prev_state_source": "2026-12-08",
+ "fire": false,
+ "baseline": {
+  "bucket": "10-15",
+  "n_days": 844,
+  "share_down": 0.342,
+  "share_up": 0.658,
+  "median_21d": 0.0252
+ }
+}

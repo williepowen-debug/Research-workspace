@@ -13,13 +13,13 @@
 - **Box:** CPI Thu 12/10 08:30 ET (with the Nvidia reaction, the same session); Nasdaq-100 reconstitution announced Fri 12/11 after the close. The 12/09 pre-event read is graded in `collection/events/pre-event/2026-12-09_GRADE.md`: Fed half RIGHT (row 1, as priced); Nvidia half ADVERSE, direction PENDING to the 12/10 close.
 - **Not known:** how the regular session takes the filing (VULCAN grades the filing; after-hours moves are thin); whether options are cheap (VIOLET's). One vendor.
 
-**Base case and odds (`THESIS.md` v1, re-anchored 2026-12-08 22:3x ET by rule v1 on the settled 12/08 close 649.73 at ^VXN 30.50; Will 2026-12-07 15:11 ET):** by 12/31 a close at or under 633.93 **55%** (QUB-02, v0 65%), at or under 608.45 **25%** (QUB-03, v0 30%), at or above 672.16 **55%** (QUB-04, v0 45%); QUB-01 (1/15 at or above 650) **60%** (v0 55%, first 65%). New 12/09 00:5x ET (overnight R1, PROME on Will's 00:44 ET word): **QUB-05**, a close at or under 608.45 by 2027-02-25 (P12's window) **50%**, P12's 70.6% beside at weight 0. Per-view figures `collection/odds/RESULT_2026-12-08.txt`. ⚠️ A judgment rule, not a calibrated forecast. **Own miss, corrected:** the rule re-anchors at each settled close (KREW does it daily); the 12/08 re-anchor was skipped at the 20:4x closeout and run at 22:31 ET. The routine order below now carries it.
+**Base case and odds (`THESIS.md` v2, re-anchored 2026-12-09 19:0x ET by rule v1 on the settled 12/09 close 653.69 at ^VXN 28.87; Will 2026-12-07 15:11 ET):** by 12/31 a close at or under 633.93 **50%** (QUB-02, v1 55%), at or under 608.45 **20%** (QUB-03, v1 25%), at or above 672.16 **55%** (QUB-04, unchanged); QUB-01 (1/15 at or above 650) **60%** (unchanged); QUB-05 (at or under 608.45 by 2027-02-25) **45%** (registered 50%). Per-view figures `collection/odds/RESULT_2026-12-09.txt`. The Nvidia 10-Q moves no line (rung 4). ⚠️ A judgment rule, not a calibrated forecast.
 
 **Expected moves (Will 2026-12-07 10:35/10:36 ET, option A):** 12/09 bands all INSIDE (move +0.61%: straddle +0.32 sd, RV20 +0.24, RV252 +0.41); record 2 of 2 inside per source, TOO FEW TO SAY. **12/10 bands** (base 653.69, written 16:31 ET, before the filing): straddle ±2.19% (639.35–668.03), RV20 ±2.58%, RV252 ±1.50%; VXN HELD for its bar. **Day-by-day straddle split** (new, descriptive, never graded; PROME 170de28971; `collection/expected_move/term_split.py`): 12/10 alone ±1.75%, 12/11 adds ±1.53%, to 12/14 adds ±1.66% (weekend and the reconstitution announcement). Scorecard `collection/expected_move/SCORECARD.md`; reading rule v1 (40 common days) and the 20-grade coverage floor unchanged.
 
 ## Chart and relationships (SET 1, 2026-12-02; ledger `workbook/CHART_MARKS.tsv`, readings `workbook/RELATIONSHIPS.tsv`)
 
-**12/08 (routine as-of 12/08, run 20:36 ET once ^VXN posted 30.50; `collection/routine/2026-12-08/`):** 0 of 12 OPEN markings changed state; CM-QUB-017 FILLED by hand (CM-QUB-018), CM-QUB-010 NOT FILLED (high 652.18 under 653.39). Readings REL-QUB-063..069: QQQ/SPY 63s −4.53% (7th pctile); NDXE/NDX 63s +4.95% (96th), 20s +2.24% (93rd), the first rows on the index pair (QQEW retired from the routine, OBS-QUB-101); SMH/QQQ 63s −18.81% (0th), 20s −9.28% (1st). Participation rows skipped (no member refresh). **In words:** QQQ sits at 649.73, under every average, just under the last unfilled gap (651.34–653.39) and the 20-day (657.69); below are the 640 floor, the 11/25 higher low (633.93) and the 11/20 low (608.45).
+**12/09 (routine as-of 12/09, run 19:01 ET once ^VXN posted 28.87; `collection/routine/2026-12-09/`):** 0 of 11 OPEN markings changed state; CM-QUB-010 FILLED by hand (CM-QUB-019). Readings REL-QUB-070..077: QQQ/SPY 63s −3.55% (12th pctile); NDXE/NDX 63s +5.04% (96th); SMH/QQQ 63s −15.68% (1st), 20s −6.99% (3rd). **In words:** QQQ sits at 653.69, just over the filled 651–653 gap and under the 20-day (656.64), the positioning flip (~659–660) and the 200-day (685.88); below are the 650 put strike, the 640 floor, the 11/25 higher low (633.93) and the 11/20 low (608.45).
 
 ## Options positioning (QUBE's own read; runs in `collection/positioning/`)
 
@@ -70,7 +70,7 @@ The charter's existing observation-log line already carries the `combo:` rule; n
 
 ## The stack (Q19; rules committed 9fbc24319e before the first reading; one row per family per session in `workbook/RELATIONSHIPS.tsv`)
 
-Fires at 3 of 4 voting families the same way; a fire registers a 21-session call with the history baseline beside it. Price counts once. Latest: **2026-12-08 close, 2 of 4 DOWN, 0 UP, no fire** (`collection/stack/2026-12-08/`; REL-QUB-058..062). Prior: 12/07, 2 DOWN, 1 UP (REL-QUB-045..049).
+Fires at 3 of 4 voting families the same way; a fire registers a 21-session call with the history baseline beside it. Price counts once. Latest: **2026-12-09 close, 2 of 4 DOWN, 0 UP, no fire** (`collection/stack/2026-12-09/`; REL-QUB-078..082): PRICE DOWN (flows 1.264), POSITIONING_VOL NEUTRAL (VIX3M/VIX 1.065), CREDIT NEUTRAL (HY 360 bp [12/08], −12 over 10), EVENTS DOWN (VULCAN KB-535 stands; VULCAN graded the 10-Q 12/09 17:13 ET with no score moved). The table below is the 12/08 reading. Prior: 12/08, 2 DOWN.
 
 | Family | Lean | Reading (12/08 unless dated) |
 |---|---|---|
@@ -97,7 +97,7 @@ Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUE
 ## Next trigger
 
 **Tonight and next session (written 2026-12-09 17:0x EST):**
-- **Tonight, once ^VXN posts its 12/09 bar (last night after 19:45 ET):** routine.py (as-of 12/09: marking states, readings, charts), the stack, the odds re-anchor (`collection/odds/base_odds.py 15 633.93 608.45 672.16 --at 25 650`, plus line D), and `expected_move.py --write` for the held VXN band before 20:00 ET (after 19:45 it is written UNAVAILABLE).
+- **Done 19:0x ET 12/09:** routine as-of 12/09, stack, odds v2, the VXN band for 12/10 (±1.82%, 641.80–665.58).
 - **12/10 after the close:** grade the Nvidia half of the pre-event read (direction, against the 12/10 close; CPI the same morning) and the 12/10 bands; term split again. **12/11 after the close:** WEEK bands; the reconstitution announcement (4A grade).
 - Still open: Q2 blocked; Direxion refused (Cloudflare challenge, 12/08): blocked for good, QQQE's index tie rests on vendor prices only.
 - Offers to Will unanswered: a plain-English base-case page; the research report as a browser page; testing the Zarattini VWAP paper on QQQ with costs (his word needed); registering his bounce view as his own scored call.
