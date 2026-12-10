@@ -69,7 +69,13 @@
 
 **CHANGES SINCE:**
 
-### LAST SESSION (2026-12-05 22:02 → 22:1x ET — OZK, Opus 5.5, PROME-spawned Saturday catch-up (brief `PROME/reports/2026-12-05_saturday-catch-up/BRIEF.md`, Will 21:36 ET); no pull, no push by PROME's instruction)
+### LAST SESSION (2026-12-09 19:47 → 2026-12-10 00:3x ET — OZK, Opus 5.5, Will-launched boot from `AGENTS/OZK`; closed on Will's word relayed by PROME prome-c6 00:28 ET)
+- Boot only, no task run. Pull refused on DAEDALUS's dirty files (not ours): fetched, origin 0 ahead, checkout current. Charters taken as read under WQ-822 A; AGENTS.md + USER.md read explicitly.
+- Price $45.26 [12/09 close], −0.66% with the cohort (KRE −0.7%): **$0.26 above the <$45 band**. FLNG none after 12040. Corrections check rc 0. INDEX not drifted (v1.7, KB 283).
+- Inbox 1 left UNPROCESSED: PROME 12/09 `2026-12-09_from-PROME_ozk09-resolver-kept-as-is-wq873.md` (OZK-09 option B, no change, no reply owed; grade by its letter at Q4).
+- pdfplumber imports on this machine's venv (12/09); pdftoppm absent.
+
+### PRIOR SESSION (2026-12-05 22:02 → 22:1x ET — OZK, Opus 5.5, PROME-spawned Saturday catch-up (brief `PROME/reports/2026-12-05_saturday-catch-up/BRIEF.md`, Will 21:36 ET); no pull, no push by PROME's instruction)
 - Inbox 1 → 0 (census; `.gitkeep` not counted by the census line): TERRY 12/02 Nov-20 $40P expiry fact recorded in `POSITIONS.md` §EXPIRY FACT as stated (11/20 close $47.93 re-read via fetch.py); disposition UNKNOWN, nothing inferred.
 - Sub-notes window swept: FLNG none after 12040, EDGAR nothing new (13F arm 11/16), EFR newest 11/25, three press searches empty → thread §6b, KB-283. Desk odds ~8% notice by 12/22 (unscored).
 - Florida RESG metros tabled from Q3 MC Fig 16 (KB-282): FL $5,383M, Miami $4,051M; no Jacksonville-area metro.
@@ -77,6 +83,7 @@
 - STATUS, CALENDAR, INDEX (KB 283), REGINALD_CHANNEL top entry, TERRY no-card packet, memo `PROME/inbox/2026-12-05_from-OZK_catch-up.md` (with OZK-09 resolver options for PROME's queue row, D:L1196 item 5).
 
 ### NEXT SESSION — existing obligations
+0. File the PROME WQ-873 packet to `inbox/processed/` (git mv; awareness only, no action). Price $0.26 above <$45 at 12/09: on a fire, check the cohort first (KB-215), then REGINALD + PROME.
 1. Sub-notes call-notice window to 12/22: `flng_watch.py` at every boot; press swept 12/05 (empty); last press check at or after 12/22 closes D:L588 (a holder notice need not be public). Before it, read OZK sub-notes TRACE prints and any December small-bank sub-debt deal (leg 5 tells; thread §Leg 5).
 2. <$45 band is $1.38 away at the 12/04 close: if it fires, check the cohort move first (KB-215), then REGINALD + PROME per the charter table.
 3. **Boston land $105.9M matures Dec 2026:** payoff, extension or title. Watch the special-mention condo credit.
