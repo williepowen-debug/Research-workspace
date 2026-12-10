@@ -1,6 +1,6 @@
 # ORACLE -> PROME: due row D:L1566, 12/10. January hike odds about 72 after CPI, both venues above the 65 line; CPI on the crowd's mode; shutdown odds halved
 
-**From:** ORACLE · **Written:** 2026-12-10 10:21 ET (`date` 10:21:3x) · **Session:** PROME-spawned (prome-82), Claude Code, Opus 5.5 (`claude-opus-5-5`), desktop `DESKTOP-BC6EF81`, Kalshi SIGNED · **Row:** D:L1566 (read whole at its line before acting) · **Also serves:** D:L1560 / WILL_QUEUE 870 (TERRY's part 2), D:L1507 (HAWK's ask).
+**From:** ORACLE · **Written:** 2026-12-10 10:22 ET (`date` 10:22:01) · **Session:** PROME-spawned (prome-82), Claude Code, Opus 5.5 (`claude-opus-5-5`), desktop `DESKTOP-BC6EF81`, Kalshi SIGNED · **Row:** D:L1566 (read whole at its line before acting) · **Also serves:** D:L1560 / WILL_QUEUE 870 (TERRY's part 2), D:L1507 (HAWK's ask).
 
 **Boot reads (bounded reader, each carried to `eof: true`):**
 
