@@ -1,0 +1,34 @@
+pulled Thu Dec 10 14:33:44 EST 2026
+
+NVDA spot 126.56 (1m bar 14:33 ET)
+  2026-12-11 T=1.06d F 126.27 ATM IV 89.7 | 25d put K 122 IV 93.3 (d -0.24) $0.92 | 25d call K 131 IV 89.4 (d 0.23) $0.80 | RR put-call +3.9 vol pts = +0.04 of ATM
+     5% OTM: put K 120 $0.57 IV 97.8 vs call K 133 $0.47 IV 91.1; put/call price 1.21x
+     10% OTM: put K 114 $0.14 IV 112.1 vs call K 139 $0.14 IV 104.5; put/call price 1.00x
+  2026-12-18 T=8.06d F 126.47 ATM IV 76.8 | 25d put K 117 IV 82.2 (d -0.24) $2.35 | 25d call K 137 IV 74.2 (d 0.25) $1.98 | RR put-call +7.9 vol pts = +0.10 of ATM
+     5% OTM: put K 120 $3.20 IV 80.6 vs call K 133 $3.08 IV 75.0; put/call price 1.04x
+     10% OTM: put K 114 $1.69 IV 83.8 vs call K 139 $1.59 IV 74.3; put/call price 1.06x
+  2027-01-15 T=36.06d F 126.93 ATM IV 64.8 | 25d put K 110 IV 70.0 (d -0.22) $4.00 | 25d call K 145 IV 61.5 (d 0.28) $3.80 | RR put-call +8.4 vol pts = +0.13 of ATM
+     5% OTM: put K 120 $7.07 IV 66.0 vs call K 135 $6.70 IV 62.6; put/call price 1.06x
+     10% OTM: put K 115 $5.38 IV 67.9 vs call K 140 $5.10 IV 62.1; put/call price 1.05x
+
+QQQ spot 636.28 (1m bar 14:33 ET)
+  2026-12-11 T=1.06d F 634.61 ATM IV 46.8 | 25d put K 623 IV 50.1 (d -0.24) $2.49 | 25d call K 645 IV 44.4 (d 0.25) $2.27 | RR put-call +5.7 vol pts = +0.12 of ATM
+     5% OTM: put K 604 $0.34 IV 54.3 vs call K 666 $0.11 IV 43.8; put/call price 2.96x
+     10% OTM: put K 580 $0.04 IV 67.0 vs call K 678 $0.04 IV 49.1; put/call price 1.29x
+  2026-12-18 T=8.06d F 634.98 ATM IV 36.5 | 25d put K 610 IV 40.6 (d -0.24) $5.70 | 25d call K 657 IV 32.7 (d 0.25) $4.46 | RR put-call +8.0 vol pts = +0.22 of ATM
+     5% OTM: put K 604.78 $4.68 IV 41.5 vs call K 667 $2.21 IV 31.1; put/call price 2.12x
+     10% OTM: put K 570 $1.31 IV 48.8 vs call K 698 $0.18 IV 30.0; put/call price 7.28x
+  2027-01-15 T=36.06d F 636.03 ATM IV 30.6 | 25d put K 595 IV 35.0 (d -0.25) $11.23 | 25d call K 675 IV 26.2 (d 0.25) $7.40 | RR put-call +8.8 vol pts = +0.29 of ATM
+     5% OTM: put K 605 $13.65 IV 33.9 vs call K 670 $8.91 IV 26.7; put/call price 1.53x
+     10% OTM: put K 570 $6.98 IV 38.1 vs call K 700 $2.46 IV 24.1; put/call price 2.84x
+
+SPY spot 707.21 (1m bar 14:33 ET)
+  2026-12-11 T=1.06d F 705.68 ATM IV 32.0 | 25d put K 697 IV 34.6 (d -0.25) $1.99 | 25d call K 713 IV 29.9 (d 0.26) $1.81 | RR put-call +4.7 vol pts = +0.15 of ATM
+     5% OTM: put K 670 $0.11 IV 46.2 vs call K 740 $0.04 IV 36.3; put/call price 3.29x
+     10% OTM: put K 650 $0.04 IV 59.4 vs call K 740 $0.04 IV 36.3; put/call price 1.00x
+  2026-12-18 T=8.06d F 704.45 ATM IV 25.6 | 25d put K 685 IV 29.9 (d -0.26) $4.95 | 25d call K 721 IV 22.3 (d 0.25) $3.37 | RR put-call +7.6 vol pts = +0.30 of ATM
+     5% OTM: put K 670 $2.68 IV 33.0 vs call K 740 $0.33 IV 19.0; put/call price 8.12x
+     10% OTM: put K 635 $0.82 IV 41.9 vs call K 775 $0.04 IV 24.4; put/call price 23.43x
+  2027-01-15 T=36.06d F 706.26 ATM IV 21.5 | 25d put K 670 IV 26.2 (d -0.25) $8.93 | 25d call K 735 IV 17.6 (d 0.24) $5.49 | RR put-call +8.6 vol pts = +0.40 of ATM
+     5% OTM: put K 670 $8.93 IV 26.2 vs call K 740 $4.12 IV 17.1; put/call price 2.16x
+     10% OTM: put K 635 $4.50 IV 30.9 vs call K 775 $0.32 IV 15.0; put/call price 14.05x
