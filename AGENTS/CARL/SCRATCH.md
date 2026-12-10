@@ -1,8 +1,8 @@
 # CARL SCRATCH
-**Last session:** 2026-12-10 09:04–09:1x ET (`date`); Claude Code, Opus 5.5 (claude-opus-5-5), spawned by PROME prome-82 (desktop) for the due-row wake D:L1275 and D:L861 plus WALTER IMMEDIATE card SIG-W-20261210-003 (brief `PROME/reports/2026-12-10_thursday-due-rows/BRIEF.md`). Git: commit by exact path; no pull, no push (PROME pushes).
+**Last session:** 2026-12-10 09:04–09:1x ET, plus a 12:02–12:1x ET re-wake for D:L861 (`date`); Claude Code, Opus 5.5 (claude-opus-5-5), spawned by PROME prome-82 (desktop) for the due-row wake D:L1275 and D:L861 plus WALTER IMMEDIATE card SIG-W-20261210-003 (brief `PROME/reports/2026-12-10_thursday-due-rows/BRIEF.md`). Git: commit by exact path; no pull, no push (PROME pushes).
 **Type:** bounded due-row session: four instruction files to eof (root CLAUDE 4 pages, AGENTS 1, USER 3, CARL charter 8), November CPI verified at the primary, docket rows due 12/09–12/10 worked, inbox drained, closeout.
 
-**PRIORITY-1:** **Z.1 / DFA Q3 (released 12:00 ET 12/10, after this session closed): the CRL-32 cohort read, D:L861, still PENDING** (baseline in the docket row). Then Fri 12/11 funding deadline and BFS (POP read); Mon 12/14 EIA print (V5 count); 12/15–12/18 releases CONDITIONAL on federal funding.
+**PRIORITY-1:** **DFA Q3 cohort read (D:L861, CRL-32, descriptive) on or after Thu 12/17 12:00 ET**: Z.1 Q3 came out 12/10 noon but the DFA was NOT updated (page Last Update 9/18; re-wake 12:03 ET, `research/2026-12-10_dfa-q3/READ.md`, KB-CARL-686). Expect an SCF 2025 re-base: compare within the new vintage only; if the page still says 9/18, re-date one week. Then Fri 12/11 funding deadline and BFS (POP read); Mon 12/14 EIA print (V5 count); 12/15–12/18 releases CONDITIONAL on federal funding.
 
 ---
 
@@ -34,7 +34,7 @@
 ## NEXT SESSION SHOULD
 
 ### IMMEDIATE (24-72 hours)
-- **Z.1/DFA Q3** (D:L861, descriptive; bottom-40 minus top-20 deposits y/y vs −1.91pp Q2 baseline, within one vintage). **Fri 12/11** BFS (POP); funding deadline. **Mon 12/14** EIA print (V5 count 1 of 4).
+- **DFA Q3 now ~12/17** (D:L861, descriptive; bottom-40 minus top-20 deposits y/y vs −1.91pp Q2 baseline, within one vintage; Z.1 aggregate read 12/10, KB-686). **Fri 12/11** BFS (POP); funding deadline. **Mon 12/14** EIA print (V5 count 1 of 4).
 
 ### UPCOMING (next 4 weeks)
 - **12/15** PPI*; **12/16** retail sales*, ABS rating actions; **12/17** import prices*, claims*; **12/18** FSA*, Sweet v. McMahon, state employment*, Michigan final; **12/23** income and outlays*; **12/28** January docket rows; **12/29** V5 check; **12/30** EART November 10-Ds; **12/31** sub-desk cluster (now incl. DOC-P10). **~2027-01-08** December NFP*; **~2027-01-14** December CPI* (CRL-10 resolves). (* = CONDITIONAL on federal funding.)
@@ -56,9 +56,9 @@ SIG-W-20261210-003 and FERT's 12/10 packet integrated and filed (census 0+1 at b
 ## WORKBOOK HEALTH
 | TSV | Rows | Note |
 |---|---|---|
-| KB.tsv | 682 lines; KB-CARL-680 to 685 added 12/10 | LIVE |
+| KB.tsv | 683 lines; KB-CARL-680 to 686 added 12/10 | LIVE |
 | PREDICTIONS.tsv | 12 OPEN | CRL-10 note appended, confidence unchanged |
-| Docket | CATALYSTS 30 = CALENDAR 30 | Z.1 12/10 row PENDING |
+| Docket | CATALYSTS 30 = CALENDAR 30 | DFA row re-dated 12/10 → 12/17 (12:06 ET re-wake) |
 
 ## URGENT
 - CRL-36 stays 70% as registered; do not re-mark without Will's word.
