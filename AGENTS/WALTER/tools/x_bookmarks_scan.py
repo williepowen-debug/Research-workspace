@@ -91,6 +91,14 @@ if _TEST_MODE:
 else:
     ENV_PATH = WALTER / ".env"
     SEEN = WALTER / "registry" / "x_bookmarks_seen.json"
+# Chart images saved at scan time (Will 2026-12-09 23:22 ET, "yes build 1, 2 and 3"). The
+# folder matches research/*/.cache/ in AGENTS/WALTER/.gitignore: images are reading inputs
+# for the session, never committed. Test mode keeps them beside the test seen-file.
+MEDIA_DIR = (SEEN.parent / "media") if _TEST_MODE else (WALTER / "research" / "x-media" / ".cache")
+MEDIA_HOSTS = ("pbs.twimg.com",)       # X's public image server only; no other host is fetched
+MEDIA_MAX_BYTES = 15 * 1024 * 1024
+# The fleet stop list (root CLAUDE.md, Blocked sites, WQ-847 B). Read, never copied.
+SITE_STOPS = WALTER.parent.parent / "PROME" / "registry" / "SITE_STOPS.md"
 
 # --- OAuth2 / API constants ---------------------------------------------------
 AUTHORIZE_URL = "https://x.com/i/oauth2/authorize"
@@ -315,10 +323,11 @@ def attach_quoted(data, includes):
     for item in data if isinstance(data, list) else []:
         refs = item.get("referenced_tweets") if isinstance(item, dict) else None
         for r in refs if isinstance(refs, list) else []:
-            if isinstance(r, dict) and r.get("type") == "quoted":
+            kind = r.get("type") if isinstance(r, dict) else None
+            key = {"quoted": "_quoted", "replied_to": "_reply_to"}.get(kind)
+            if key and key not in item:
                 q = by_id.get(r.get("id"))
-                item["_quoted"] = q if q is not None else {"id": r.get("id"), "missing": True}
-                break
+                item[key] = q if q is not None else {"id": r.get("id"), "missing": True}
     return data
 
 
@@ -333,15 +342,15 @@ def _media_of(obj, media_by_key):
     return media
 
 
-def _parse_quoted(item, users_by_id, media_by_key, warn):
-    q = item.get("_quoted")
+def _parse_quoted(item, users_by_id, media_by_key, warn, key="_quoted", label="QUOTED POST"):
+    q = item.get(key)
     if not isinstance(q, dict):
         return None
     qid = str(q.get("id")) if q.get("id") else None
     note = q.get("note_tweet")
     qtext = (note.get("text") if isinstance(note, dict) else None) or q.get("text")
     if q.get("missing") or not qtext:
-        warn.append(f"QUOTED POST NOT RETURNED by X (id={qid}; deleted, protected or withheld): "
+        warn.append(f"{label} NOT RETURNED by X (id={qid}; deleted, protected or withheld): "
                     "open the bookmark itself or ask Will")
         return None
     qauthor = q.get("author_id")
@@ -349,6 +358,95 @@ def _parse_quoted(item, users_by_id, media_by_key, warn):
             "username": users_by_id.get(qauthor) if qauthor else None,
             "created_at": q.get("created_at"), "text": str(qtext).strip(),
             "media": _media_of(q, media_by_key), "links": _collect_links(q)}
+
+
+def load_site_stops(path=None):
+    """Rows of the NEVER and STOPPED sections of the fleet stop list, as (site cell, hosts,
+    names). Hosts are the domain-shaped tokens in the cell; names are the cell's words with
+    spaces removed (for rows that name a site, such as 'Bloomberg'). Returns None if the
+    file cannot be read: the caller must say links went UNCHECKED, never imply clean."""
+    try:
+        text = Path(path or SITE_STOPS).read_text(encoding="utf-8")
+    except Exception:  # noqa
+        return None
+    rows, live = [], False
+    for line in text.splitlines():
+        if line.startswith("## "):
+            live = line.startswith("## NEVER") or line.startswith("## STOPPED")
+            continue
+        if not live or not line.startswith("|") or set(line) <= set("|- "):
+            continue
+        cell = line.split("|")[1].strip()
+        if not cell or cell.lower() == "site":
+            continue
+        hosts = {h.lower().removeprefix("www.") for h in re.findall(r"[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+", cell)}
+        names = {re.sub(r"[^a-z0-9]", "", part.lower()) for part in re.split(r"[\u00b7(]", cell)}
+        rows.append((cell, hosts, {n for n in names if n}))
+    return rows
+
+
+def stop_match(url, rows):
+    """(row cell, strength) for the stop-list row a link falls under, or None.
+    'STOP': the link's host is a host token in the row (or under it), or the link's site label
+    ('bloomberg' in bloomberg.com) equals a site name in the row. 'CHECK': the label only starts
+    with a row name of 3+ characters ('cmegroup' and the NEVER row 'CME'); the reader checks
+    the row before fetching. Advisory text for the session; it blocks nothing by itself."""
+    host = _host_of(url)
+    if not host or not rows:
+        return None
+    label = host.split(".")[-2] if "." in host else host
+    loose = None
+    for cell, hosts, names in rows:
+        if any(host == h or host.endswith("." + h) for h in hosts) or label in names:
+            return cell, "STOP"
+        if loose is None and any(len(n) >= 3 and label.startswith(n) for n in names):
+            loose = (cell, "CHECK")
+    return loose
+
+
+def save_media(bookmarks, media_dir=None, get=None):
+    """Download each image of the bookmarks (and of their quoted or replied-to posts) from
+    X's public image server into media_dir/<UTC date>/. No X credentials are sent. On the
+    first refusal of any kind the run STOPS downloading (root CLAUDE.md, Blocked sites) and
+    says so. Returns (saved_count, stop_message or None); sets m['saved'] on each saved item."""
+    day = time.strftime("%Y-%m-%d", time.gmtime())
+    out = Path(media_dir or MEDIA_DIR) / day
+    saved = 0
+    for b in bookmarks:
+        groups = [("", b.get("media", []))]
+        for tag in ("quoted", "reply_to"):
+            if isinstance(b.get(tag), dict):
+                groups.append((tag + "_", b[tag].get("media", [])))
+        for prefix, media in groups:
+            for n, m in enumerate(media, 1):
+                url = m.get("url")
+                if not url or _host_of(url) not in MEDIA_HOSTS:
+                    continue
+                ext = Path(urllib.parse.urlparse(url).path).suffix.lower()
+                ext = ext if ext in (".png", ".jpg", ".jpeg", ".gif", ".webp") else ".img"
+                dest = out / f"{b.get('id') or b['dedup_key']}_{prefix}{n}{ext}"
+                if dest.exists():
+                    m["saved"] = str(dest)
+                    continue
+                if get is None:                   # resolved only when an image is due
+                    get = _require_requests().get
+                try:
+                    r = get(url, timeout=20)
+                    code = getattr(r, "status_code", None)
+                    ctype = (getattr(r, "headers", {}) or {}).get("Content-Type", "")
+                    body = getattr(r, "content", b"") or b""
+                except Exception as exc:  # noqa
+                    return saved, f"image download failed ({type(exc).__name__}); stopped, remaining images not saved"
+                if code != 200 or not str(ctype).startswith("image/"):
+                    return saved, (f"image server refused (HTTP {code}, {ctype or 'no type'}) on {url}: "
+                                   "stopped for this run under the Blocked sites rule; report it, do not retry")
+                if len(body) > MEDIA_MAX_BYTES:
+                    continue
+                out.mkdir(parents=True, exist_ok=True)
+                dest.write_bytes(body)
+                m["saved"] = str(dest)
+                saved += 1
+    return saved, None
 
 
 def parse_bookmark(item, users_by_id, media_by_key=None):
@@ -380,8 +478,10 @@ def parse_bookmark(item, users_by_id, media_by_key=None):
     media_by_key = media_by_key if isinstance(media_by_key, dict) else {}
     media = _media_of(item, media_by_key)
     links = _collect_links(item)
-    quoted = _parse_quoted(item, users_by_id if isinstance(users_by_id, dict) else {},
-                           media_by_key, warn)
+    users_ok = users_by_id if isinstance(users_by_id, dict) else {}
+    quoted = _parse_quoted(item, users_ok, media_by_key, warn)
+    reply_to = _parse_quoted(item, users_ok, media_by_key, warn,
+                             key="_reply_to", label="REPLIED-TO POST")
     body_wo_links = re.sub(r"https?://\S+", "", full_text).strip()
     dig = []
     if media:
@@ -397,7 +497,7 @@ def parse_bookmark(item, users_by_id, media_by_key=None):
     return {"id": pid, "dedup_key": _dedup_key(raw_id, author_id, created_at, text.strip()),
             "author_id": author_id, "username": username, "created_at": created_at,
             "text": text.strip(), "full_text": full_text, "media": media, "links": links,
-            "quoted": quoted, "dig": dig, "warn": warn}
+            "quoted": quoted, "reply_to": reply_to, "dig": dig, "warn": warn}
 
 
 def select_new(bookmarks, seen_ids, _unused=None):
@@ -590,6 +690,20 @@ def do_authorize():
     return 0
 
 
+def _print_media_links(b, pad, stops):
+    for m in b.get("media", []):
+        saved = f"  → saved {m['saved']}" if m.get("saved") else ""
+        print(f"{pad}🖼  {m.get('type') or 'media'}: {m.get('url') or '(no url — expand media.fields)'}{saved}")
+    for ln in b.get("links", []):
+        hit = stop_match(ln, stops)
+        flag = ""
+        if hit and hit[1] == "STOP":
+            flag = f"  ⛔ STOP-LISTED (SITE_STOPS: {hit[0][:60]}): headline only, do not fetch"
+        elif hit:
+            flag = f"  ⚠️ possible stop-list match (SITE_STOPS: {hit[0][:60]}): read the row before any fetch"
+        print(f"{pad}🔗 {ln}{flag}")
+
+
 # ============================================================================
 def main(argv=None):
     ap = argparse.ArgumentParser(description="Read Will's new X bookmarks for routing.")
@@ -598,6 +712,7 @@ def main(argv=None):
     ap.add_argument("--review", type=Path, help="completed exact-ID review used with --mark")
     ap.add_argument("--review-template", type=Path, help="create an ID-only template for the staged scan")
     ap.add_argument("--receipt", action="store_true", help="show last receipt without a scan or token read")
+    ap.add_argument("--no-media", action="store_true", help="do not download images (default: save them)")
     args = ap.parse_args(argv)
 
     if sum([args.authorize, args.mark, args.receipt, args.review_template is not None]) > 1:
@@ -690,6 +805,14 @@ def main(argv=None):
         print("[NEW bookmarks — 0]  (no new IDs in this segment; see coverage above)")
         return 0
 
+    stops = load_site_stops()
+    if stops is None:
+        print(f"\n⚠️  Stop list not readable ({SITE_STOPS}): links below are UNCHECKED against it.")
+    if not args.no_media:
+        n_saved, stop_msg = save_media(new)
+        print(f"\n[media] {n_saved} image(s) saved under {MEDIA_DIR} (gitignored; open them to read charts)")
+        if stop_msg:
+            print(f"⚠️  [media] {stop_msg}")
     print(f"\n[NEW bookmarks to ROUTE — {n}]  source: x-bookmark  (Will-originated — "
           "do not kill on Novelty without reading the body)\n")
     for i, b in enumerate(new, 1):
@@ -700,20 +823,15 @@ def main(argv=None):
             print(f"     ⚠️  {w}")
         body = (b.get("full_text") or b["text"]).replace("\n", " ")
         print(f"     │ {body[:1500]}{'…' if len(body) > 1500 else ''}")
-        for m in b.get("media", []):
-            print(f"     🖼  {m.get('type') or 'media'}: {m.get('url') or '(no url — expand media.fields)'}")
-        for ln in b.get("links", []):
-            print(f"     🔗 {ln}")
-        q = b.get("quoted")
-        if q:
-            qwho = f"@{q['username']}" if q.get("username") else f"author_id:{q.get('author_id')}"
-            qbody = q["text"].replace("\n", " ")
-            print(f"     ↳ QUOTING {qwho}  {q.get('created_at') or '—'}  ({q.get('id')})")
-            print(f"       │ {qbody[:1500]}{'…' if len(qbody) > 1500 else ''}")
-            for m in q.get("media", []):
-                print(f"       🖼  {m.get('type') or 'media'}: {m.get('url') or '(no url)'}")
-            for ln in q.get("links", []):
-                print(f"       🔗 {ln}")
+        _print_media_links(b, "     ", stops)
+        for tag, head in (("reply_to", "IN REPLY TO"), ("quoted", "QUOTING")):
+            q = b.get(tag)
+            if q:
+                qwho = f"@{q['username']}" if q.get("username") else f"author_id:{q.get('author_id')}"
+                qbody = q["text"].replace("\n", " ")
+                print(f"     ↳ {head} {qwho}  {q.get('created_at') or '—'}  ({q.get('id')})")
+                print(f"       │ {qbody[:1500]}{'…' if len(qbody) > 1500 else ''}")
+                _print_media_links(q, "       ", stops)
         print()
 
     receipt = workflow.stage(SEEN, [b["dedup_key"] for b in new],

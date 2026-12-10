@@ -33,6 +33,34 @@ def bm(pid, author="a1", text="hello", created="2026-10-03T00:00:00Z"):
                               {"a1": "qtr"})
 
 
+STOPS_FIXTURE = """# stop list fixture
+## NEVER
+
+| Site | Why |
+|---|---|
+| CME | asked in writing |
+
+## STOPPED (a CAPTCHA)
+
+| Site | What it returned | First recorded |
+|---|---|---|
+| Bloomberg | paywall | 12/02 |
+| www.cftc.gov (THE WHOLE HOST) | challenge | 11/30 |
+| thehill.com | CAPTCHA | 12/08 |
+
+## ONE LOGGED TRY STILL OPEN (the owning desk's, once)
+
+| Site | What it returned |
+|---|---|
+| open.example.org | bare 403 |
+"""
+
+
+class FakeResp:
+    def __init__(self, code, ctype, content):
+        self.status_code, self.headers, self.content = code, {"Content-Type": ctype}, content
+
+
 class PureLogic(unittest.TestCase):
     def tmp(self, name):
         return str(Path(tempfile.mkdtemp(prefix="xbm_")) / name)
@@ -281,7 +309,18 @@ class PureLogic(unittest.TestCase):
         xbm.ENV_PATH, xbm.SEEN = d / ".env", d / "seen.json"
         (d / ".env").write_text("X_BOOKMARK_ACCESS_TOKEN=t\nX_USER_ID=1\n")
         xbm.save_seen({"consumed": [], "pilot_start_id": None}, d / "seen.json")
+        p["quoted"]["links"] = ["https://www.bloomberg.com/news/articles/x?accessToken=1"]
         xbm.fetch_new_bookmarks = lambda env, seen: xbm.select_new([p], seen["consumed"])
+        stops = d / "SITE_STOPS.md"
+        stops.write_text(STOPS_FIXTURE)
+        orig_stops, orig_get = xbm.SITE_STOPS, xbm._require_requests
+        xbm.SITE_STOPS = stops
+
+        class FakeRequests:                      # no network in tests
+            @staticmethod
+            def get(url, timeout=None):
+                return FakeResp(200, "image/png", b"PNG")
+        xbm._require_requests = lambda: FakeRequests
         out = io.StringIO()
         try:
             with redirect_stdout(out):
@@ -289,11 +328,77 @@ class PureLogic(unittest.TestCase):
         finally:
             xbm.fetch_new_bookmarks = orig_fetch
             xbm.ENV_PATH, xbm.SEEN = orig_env, orig_seen
+            xbm.SITE_STOPS, xbm._require_requests = orig_stops, orig_get
         text = out.getvalue()
         self.assertIn("QUOTING @macropaperr", text)
         self.assertIn("ENTERED A BEAR MARKET", text)
         self.assertIn("https://pbs.twimg.com/media/bkx.png", text)
         self.assertIn("DIG: quote, media", text)
+        self.assertIn("[media] 1 image(s) saved", text)
+        self.assertIn("2130764835923378178_quoted_1.png", text)     # saved path shown beside the chart
+        self.assertIn("STOP-LISTED (SITE_STOPS: Bloomberg)", text)
+
+    # 2026-12-10 items 1-3 (Will 23:22 ET 12/9 "yes build 1, 2 and 3") ------------------
+    def test_load_site_stops_reads_never_and_stopped_only(self):
+        f = Path(self.tmp("SITE_STOPS.md"))
+        f.write_text(STOPS_FIXTURE)
+        rows = xbm.load_site_stops(f)
+        cells = [c for c, _, _ in rows]
+        self.assertIn("CME", cells)
+        self.assertIn("Bloomberg", cells)
+        self.assertIn("www.cftc.gov (THE WHOLE HOST)", cells)
+        self.assertNotIn("open.example.org", " ".join(cells))     # ONE LOGGED TRY section excluded
+        self.assertIsNone(xbm.load_site_stops(Path(self.tmp("absent.md"))))
+
+    def test_stop_match_strengths(self):
+        f = Path(self.tmp("SITE_STOPS.md"))
+        f.write_text(STOPS_FIXTURE)
+        rows = xbm.load_site_stops(f)
+        self.assertEqual(xbm.stop_match("https://www.bloomberg.com/news/x", rows)[1], "STOP")
+        self.assertEqual(xbm.stop_match("https://www.cftc.gov/dea/x", rows)[1], "STOP")
+        self.assertEqual(xbm.stop_match("https://sub.thehill.com/x", rows)[1], "STOP")
+        self.assertEqual(xbm.stop_match("https://www.cmegroup.com/x", rows)[1], "CHECK")
+        self.assertIsNone(xbm.stop_match("https://www.reuters.com/x", rows))
+        self.assertIsNone(xbm.stop_match("https://open.example.org/x", rows))
+        self.assertIsNone(xbm.stop_match("https://www.reuters.com/x", None))
+
+    def test_save_media_saves_x_images_only_and_stops_on_refusal(self):
+        d = Path(tempfile.mkdtemp(prefix="xbm_media_"))
+        b = {"id": "1", "dedup_key": "1",
+             "media": [{"type": "photo", "url": "https://pbs.twimg.com/media/a.jpg"},
+                       {"type": "photo", "url": "https://evil.example.com/b.png"}],
+             "quoted": {"media": [{"type": "photo", "url": "https://pbs.twimg.com/media/c.png"}]},
+             "reply_to": None}
+        calls = []
+
+        def ok(url, timeout=None):
+            calls.append(url)
+            return FakeResp(200, "image/jpeg", b"JPG")
+        n, msg = xbm.save_media([b], d, get=ok)
+        self.assertEqual((n, msg), (2, None))
+        self.assertNotIn("https://evil.example.com/b.png", calls)      # only X's image server
+        self.assertTrue(b["media"][0]["saved"].endswith("1_1.jpg"))
+        self.assertTrue(b["quoted"]["media"][0]["saved"].endswith("1_quoted_1.png"))
+        b2 = {"id": "2", "dedup_key": "2", "media": [{"url": "https://pbs.twimg.com/media/x.png"},
+                                                      {"url": "https://pbs.twimg.com/media/y.png"}]}
+        seen = []
+
+        def refuse(url, timeout=None):
+            seen.append(url)
+            return FakeResp(403, "text/html", b"challenge")
+        n, msg = xbm.save_media([b2], d, get=refuse)
+        self.assertEqual(n, 0)
+        self.assertIn("HTTP 403", msg)
+        self.assertEqual(len(seen), 1)                                   # stops at the first refusal
+        self.assertNotIn("saved", b2["media"][0])
+
+    def test_reply_parent_attached(self):
+        data = [{"id": "5", "author_id": "a1", "text": "@bob yes, this",
+                 "referenced_tweets": [{"type": "replied_to", "id": "4"}]}]
+        xbm.attach_quoted(data, {"tweets": [{"id": "4", "author_id": "a2", "text": "the parent claim"}]})
+        p = xbm.parse_bookmark(data[0], {"a1": "u", "a2": "bob"})
+        self.assertEqual((p["reply_to"]["username"], p["reply_to"]["text"]), ("bob", "the parent claim"))
+        self.assertIsNone(p["quoted"])
 
     def test_attach_quoted_and_parse_tolerate_malformed_shapes(self):
         for data, inc in [([{"id": "1", "text": "t", "referenced_tweets": "oops"}], {}),
