@@ -51,7 +51,7 @@ WALTER's controls mostly work: its 22 test files pass, corrections are issued an
 
 **Option (needs Will's word, because it changes what the card tool accepts):** extend the existing card tool, not a new checker, so that a card cannot carry a claim graded S (search summary only) as a fact. Such a row must say "reported, page not read" or the tool refuses the card. This is the single largest recurring cause. Trade-off: some cards go out a few minutes later, or with more visible uncertainty. Expected effect: unknown until counted; a two-week count of corrections by cause, before and after, would show it.
 
-### F2. Seven handoffs stranded at desks that do not run (CORRECTED 2026-12-10 ~10:15 ET)
+### F2. Seven handoffs stranded at desks that do not run (CORRECTED 2026-12-10, commit 25bdb59265 10:04:36 ET)
 
 Six handoffs from 11/24 and 11/25 sit unread in the inboxes of YEYOU (retired 2026-09-05 by Will, WQ-181) and BARON (dormant since 5/08), plus one from 10/19 in CATO's (Will's manual adviser, no routing eligibility).
 
