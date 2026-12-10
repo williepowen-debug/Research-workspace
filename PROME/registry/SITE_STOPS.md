@@ -73,6 +73,7 @@ Will, in WALTER's window, 00:09 ET 12/10, verbatim "yes go ahead, check the addr
 | www.dol.gov | HTTP 403, Akamai "Access Denied" page to the browser-style name on the first request (`/ui/data.pdf`), 09:06 ET; weekly claims are read at FRED. LABOR's memo of the same morning says it read the claims release "at the PDF" and met a 404 on another dol.gov page; its memo gives no time or client name for those requests, which came before this row existed | 12/10 | CARL | PROME/inbox/processed/2026-12-10_from-CARL_due-row-12-10.md |
 | militaryindustrytoday.com | Anubis bot-challenge page, 14:04Z | 12/10 | FALCON | PROME/inbox/processed/2026-12-10_from-FALCON_due-row-12-10.md |
 | maritime.dot.gov | HTTP 403, Akamai "Access Denied" to the browser-style name, 14:06Z | 12/10 | FALCON | same memo |
+| datacenterdynamics.com | HTTP 403 with a JavaScript challenge to the browser-style name on the first request, 09:14 ET | 12/10 | VULCAN | PROME/inbox/processed/2026-12-10_from-VULCAN_nscale-pause.md |
 
 ## ONE LOGGED TRY STILL OPEN (the owning desk's, once)
 
