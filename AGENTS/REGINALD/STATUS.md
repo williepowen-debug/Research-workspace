@@ -1,6 +1,6 @@
 # REGINALD STATUS
 
-**Last Updated:** 2026-12-09 16:19 ET: D:L1501 after-close, FOMC day (PROME prome-e4 wake): REG-38 window ending 12/09 **−0.55%**, not TRUE (PFF −0.44%); HY 360 [12/08] `REG-T-04` exit run 0; SOFR−IORB +1 [12/08] `REG-T-08` run 0; WAL $64.25, `REG-T-02` run 0; KRE $65.15. Inbox 13 → 0. Nothing moved (KB ML-REG-382 to 385). Prior stamp → `archive/STATUS_rotation_2026-12-09.md` BLOCK T112, crc32 `f9e5cd8d`.
+**Last Updated:** 2026-12-09 19:52 ET: evening boot (Will's direct launch, laptop): FLG ladder re-read, $9.70 [12/08] settled; CUBI CEO bought 5,000 shares 12/07 and a $50M buyback 12/09 (KB ML-REG-386, matrix 1, nothing moved); WALTER 010 and 012 filed. Prior stamp (16:19 ET, D:L1501 after-close) → `git log -p -- AGENTS/REGINALD/STATUS.md`.
 
 ## NOW: read this first (as of Tue 2026-12-08 after the close)
 
@@ -52,7 +52,7 @@ This desk instruments **2 channels**: CRE and Hidden CRE (MI3, `workbook/MI3_COH
 
 > **Matrix detail (method notes, runway/reserve legs, per-bank narrative rows) → `STATUS_MATRIX.md` — COLD, on-demand, NOT a boot read; split verbatim 2026-09-24, crc-stamped.** Scores below are the live line; ⚠️ a `0` means clean on the scored channels only, not a clean bill of health. Method + full table → `BANK_EXPOSURE_MATRIX.md`.
 > **🔴 FLG 6** *(was LAST)* · **🟠 EGBN 5** · **🟠 AMTB 5** *(absent from v1 entirely)* · VLY 3 · **OZK/WAL/SSB/BKU/SBCF 2** *(WAL was 1st=)* · ZION/MTB/CUBI 1 · **CFG/HBAN 0** *(CFG was 3rd)*.
-> 🔴 **FLG price ladder `VX-REG-6.03` RED since 10/7**, ladder exhausted; last graded settled close $10.15 [12/02] (−28.7% vs FROZEN $14.24); not re-read since 12/03 (`vx_ladder_check.py` not run on scoped wakes). Insider buys KB ML-REG-318, 306, 254. Full line → `archive/STATUS_rotation_2026-12-09.md` BLOCK T130, crc32 `d25007fe`.
+> 🔴 **FLG price ladder `VX-REG-6.03` RED since 10/7**, ladder exhausted; last graded settled close **$9.70 [12/08]** (−31.9% vs FROZEN $14.24; `vx_ladder_check.py` rc 0, read 2026-12-09 19:52 ET); 12/09 vendor bar $9.57 not graded by the script (today's bar). Prior: $10.15 [12/02]. Insider buys KB ML-REG-318, 306, 254. Full line → `archive/STATUS_rotation_2026-12-09.md` BLOCK T130, crc32 `d25007fe`.
 
 
 

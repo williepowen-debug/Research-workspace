@@ -44,7 +44,7 @@ Original contiguous blocks B01–B08 → `archive/2026-10-20_organisation-cleanu
 *12/01 entries (Will-window 14:00 to 18:55 ET; wake 10:27 ET) → `archive/MEMORY_rotation_2026-12-02.md` BLOCK M49, crc32 `d68041e3`. 11/30 16:03 ET session entry → `archive/MEMORY_rotation_2026-12-01.md` BLOCK M48, crc32 `0ba0e764`. *11/29 21:14 ET LAST SESSION entry → `archive/MEMORY_rotation_2026-11-30.md` BLOCK M47, crc32 `3405b8ab`. Older session entries (11/29 14:08 ET back to 10/28) → `archive/MEMORY_rotation_2026-11-30.md` BLOCK M43 (the 11/29 afternoon entry, crc32 `6acc4b7c`) and BLOCK M44 (the index of BLOCKS M13 to M41, crc32 `634b5c7a`). Open lesson candidates from 11/16 (BLOCK M25) are still undecided for LESSONS.*
 
 ### CHANGES SINCE LAST SESSION
-*(blank for the next boot)*
+*(boot 2026-12-09 19:52 ET, Will's direct launch on the laptop)* Prices unchanged from the 12/09 settled grades (KRE $65.15, WAL $64.25; no move over 3%). FLG ladder $9.70 [12/08] settled, RED. CUBI: CEO open-market buy 5,000 at $71.97 on 12/07 and a $50M buyback 8-K 12/09 (KB ML-REG-386). WALTER 010 (HashiCorp, KB ML-REG-387) and 012 filed. General inbox: BOND 12/09 packet answers NEXT 1's open question (2s10s 18 → 14bp, a BULL flattener: 2Y −5bp, 10Y −9bp on Treasury par), not yet processed. OZK Form 4 alert is Kenny's 11/25 sale already in ML-REG-330. No pull needed (0 behind origin).
 
 ### NEXT SESSION
 Dated items for this week live in `CALENDAR.md` § THIS WEEK only. Prior list verbatim → `archive/MEMORY_rotation_2026-11-30.md` BLOCK M45, crc32 `fd1fa9cc`.
