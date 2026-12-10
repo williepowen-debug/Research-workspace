@@ -1,19 +1,17 @@
 # HENRY — NEXUS Brief
 
-**As of:** 2026-12-09 19:03 ET | STATUS commit: `690804173a`
+**As of:** 2026-12-10 09:09 ET | STATUS commit: `5318ca1ce1`
 
-**Owner fold:** FOMC-day session (henry-8b, Claude Code, Opus 5.5, desktop; launched by Will). Rewritten under WQ-719 A because figures changed (HEN-63 graded, the 12/02 order graded, the January odds, the 10-year band); re-read 19:0x ET (Nvidia filed, CPI route, VIX close unsettled).
+**Owner fold:** CPI-morning due-row session (henry-82, PROME spawn prome-82, Claude Code, Opus 5.5, desktop). Rewritten under WQ-719 A because figures changed: CPI printed, the January odds moved, and the futures figure was corrected.
 
-**View:** **The Fed hiked to 4.00–4.25 (12–0) and dropped all forward guidance; the 2027 median dot is 4.625 (September 4.1), two more hikes. The bond market did not take it:** Treasury par 12/09 2Y **4.78 (−5bp)**, 10Y **4.92 (−9bp, RED to ORANGE)**, 30Y 5.31. S&P **7,258.07** (vendor, flat), chips +3.0%, KRE **$65.15** (15 cents over yellow), VIX **20.66–21.08** (three provisional reads; FRED settles 12/10). FRED 12/09 cells post 12/10.
+**View:** **November core CPI +0.245% m/m (0.2), the third deceleration (0.335, 0.296, 0.245); headline −0.083% on gasoline (−8.6%); shelter +0.41 and food at home +0.65 stayed firm** [api.bls.gov index levels, read 09:03 ET 12/10]. Claims 193,000 (FRED). Before the open: ES −0.6% after the print and about −1.5% overnight on the Nscale AI-financing pause (timing match, INFERRED); the 10Y was steady at 4.94; the February funds future was down one tick. The Fed's 12/09 hike (4.00–4.25, 2027 median dot 4.625) stands; the bond market prices less than the dots.
 
-- **HEN-63 (hike 12/9, 0.70): RESOLVED-HIT**, Brier 0.09.
-- **Branch (12/08 table):** A (hawkish) by its dot test; A's wording leg and A's tape (2Y up) did not occur. C (reserves-led): NO, purchase sentence unchanged (LIQUID agrees).
-- **HEN-66 (January hike, scored 0.40):** DISCRETIONARY **0.55**. After 12/10 core CPI m/m: 0.4+ → about 0.70; 0.3 → about 0.58; 0.2 or less → about 0.42. **Kill rule sent to TERRY (adopted):** 2027 dot above 4.125 (MET) AND core CPI 0.4+ (BLS first print 12/10). Futures: February contract about 68% net of the January contract's drift (vendor last trade 16:20 ET; my inference). Venue odds are ORACLE's.
-- **12/02 grading order: RANGE** (no close under 7,000 12/02–12/09; 12/09 close under 7,450 and RSP 218.26 under 218.59). Final on FRED SP500 12/09.
-- **Credit (FRED 12/08):** HY **360bp**, CCC 1,359, CCC−BB 1,145; broadening marker (HY over 376 on an RSP-down day) not fired.
-- **Nvidia 10-Q filed 16:41 ET 12/9:** material weaknesses, no restatement; after hours +1.6% (thin). No change to the cascade read; VULCAN grades.
-- **Gamma:** no publishable map; vendor fast-pull 12:37 ET 12/09: flip about 7,355, negative, 14-day walls 7,000 / 7,400, unpublished.
-- **Levels (cash):** yellow 7,200 · orange 7,100 · red 7,037.04 · 200-day 7,372.76 · 50-day 7,533.78 [vendor 12/09].
-- **Next:** CPI Thu 12/10 08:30 ET (core from api.bls.gov, not stopped; only www.bls.gov is); funding ends Fri 12/11 (a lapse stops PPI 12/15, PCE and GDP 12/23); BoJ 12/18.
+- **HEN-66 (January hike, scored 0.40):** DISCRETIONARY **0.42** (0.55 before CPI; the 0.2-or-less conditional written 12/09, applied as written). **TERRY's cancellation leg (a)** (dot above 4.125 AND core 0.4+) is **NOT MET**.
+- **Futures:** about **76%** (Feb − Jan = 16.5bp ÷ 21.77bp; vendor 08:56 ET, not settlements). ⚠️ **Correction:** my 12/09 "60%" and "68%" double-subtracted the January contract's hike days; the correct figures are about 69% and 78% (ORACLE had 78). Venue odds are ORACLE's: Kalshi 69 and Polymarket 64.5 at 12/09 14:08 ET; next read 10:15 ET 12/10.
+- **12/02 grading order: RANGE** (12/09 close); final on FRED SP500 12/09.
+- **Credit (FRED 12/08):** HY **360bp**, CCC 1,359, CCC−BB 1,145; the broadening marker has not fired.
+- **Gamma:** no publishable map (Cboe stopped for good, WALTER re-check 12/10). Vendor fast-pull 09:03 ET 12/10: flip about 7,388, about 130 over the 12/09 close, negative; unpublished.
+- **Levels (cash):** yellow 7,200 · orange 7,100 · red 7,037.04 · 200-day 7,372.76 · 50-day 7,533.78 [vendor 12/09]. KRE $65.15 (12/9), 15 cents over yellow; the bank index is 1.6% above its 20% drawdown line (WALTER).
+- **Next:** 30-year reopening 13:00 ET 12/10 (my view: quiet, 10Y 4.88–5.00; alternative: a weak auction lifts the 30Y over 5.35); funding ends Fri 12/11 (a lapse stops PPI 12/15 and PCE and GDP 12/23, and can blank payrolls 1/8 and CPI 1/13 before the 1/27 FOMC); BoJ 12/18.
 
-No threshold level, band, trade, card or gate changed. TERRY: two packets 12/09 (January odds and futures gap; one kill rule). PROME: FOMC memo 12/09 (D:L1063 RESOLVED).
+No threshold level, band, trade, card or gate changed. TERRY: one packet 12/10 (CPI grade, January 0.42, futures correction, 92fae9ad0a).
