@@ -1,7 +1,14 @@
-# FALCON SCRATCH — 2026-12-10 10:53 EST (`date` at write; Will-directed catch-up sweep in FALCON's own window, Claude Code, Opus 5.5, desktop; prior write 09:11 EST due-row session D:L1575)
+# FALCON SCRATCH — 2026-12-10 15:08 EST (`date` at write; Will-directed process review; prior write 10:53 EST catch-up sweep in FALCON's own window, Claude Code, Opus 5.5, desktop; prior write 09:11 EST due-row session D:L1575)
 
 ## CURRENT MARKS
 B 1 / C 14 / D 85 HELD; convergence 43/50; census of losses 7. FAL-08..12 OPEN to 12/31; FAL-09 2 of 5 (11/17, 11/29, 12/03), 40%; FAL-12 NOT ENGAGED. GATE-FALCON-001 LIVE, leg 2 NOT MET through the 12/08 print-day (116.2%, KB-663). Thesis-kill 0/7. Brent is BRENT's.
+
+## PROCESS REVIEW 12/10 afternoon (Will "go" 14:55 ET; PROME review points 1-10 via cross-session message)
+- VX ISR-01 + GASLNG-01 re-checked and stamped 12/10 (KB-678..679); nothing moves. Commit 5772939817.
+- Small fixes d68b2fe0d0; Baghdad step 5b a5b586d8d5; outbox 20 -> delivered/ (3 left: 7/20 self-sweep, 7/27 FAL-03 registered, 7/30 FAL-03 failed); charter trim e33698a7ef (H15-H25, cold read 3/7/0, three pieces restored); archive pass 7e53a42085 (39 files; Yanbu leg-3 set and 4 borderline kept).
+- Combo-tag fix NOT made: my finding was wrong (theme rows end a sentence; grep reads unaffected).
+- War-risk freeze STOPPED: packet PROME/inbox/2026-12-10_from-FALCON_process-review-first-list-and-warrisk-stop.md (37fb15ac08). Await PROME/Will before touching 5a-2/5a-3 or EXIT lines 33/87.
+- Not done (not in the approved order): VX row-length cap; STRIKES header PRIOR-chain rotation; charter TIMELINE row says "through War Day 193" (TIMELINE regenerated 10/29) — fix next charter touch.
 
 ## CATCH-UP SWEEP 12/10 10:46-10:57 ET (Will: "catch up on all recent data and news")
 - KB-673..677 added; nothing moves; STRIKES mark -> 12/09. STATUS section "December 10, late morning".
@@ -27,8 +34,8 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; census of losses 7. FAL-08..12 OPEN t
 1. **12/12** last day the 11/29 FAL-09 span can reach 5; watch for on-record US statements on Jask strikes (12/04, 12/07, 12/10); statements dated 12/12+ conditional (funding lapse 00:00 12/12 unless a CR passes).
 2. **12/14, 12/15, 12/16** grade the unscored views. A UKMTO or IMO naming of a 12/09-12/10 hull re-opens KB-668.
 3. **12/15** weekly review + GATE-FALCON-001 grade (data through 12/14). **12/16** combo review. **12/20** Israeli window. **12/31** FAL-08..12, EXIT rewrite + charter pass.
-4. Facility sweep mark still 12/08: sweep 12/09 onward at the 12/15 review.
-5. LESSONS (75%) and MEMORY (73%) near the rotate trigger: rotate before the next append to either.
+4. Facility sweep mark 12/09 (advanced 12/10): sweep 12/10 onward at the 12/15 review.
+5. LESSONS rotated 12/10 (66%). MEMORY (73%) near the rotate trigger: rotate before the next append. 6. PROME reply on the war-risk freeze.
 
 ## OPEN THREADS / WATCHES
 - 🔴 Hull campaign at the Fujairah/Musandam STS anchorages; JMIC threat SUBSTANTIAL; Iranian launches from Jask continuing.
@@ -42,4 +49,4 @@ FAL-08 75%, FAL-09 40% (2 of 5), FAL-10 12%, FAL-11 20%, FAL-12 10%, all 12/31. 
 Inbox 2 top-level + 4 WALTER (09:02 ET census) -> 0 / 0 after filing (card 20261210-004 arrived mid-session, logged and filed). Cards 011 acted; 013 noted; 003 filed (integrated 12/09, KB-667); 20261210-001 and -004 info-only. Packets out: HAWK, BRENT, TERRY; PROME memo.
 
 ## PENDING PUSH / GIT
-Commits by exact path. 12/10 sweep commit is LOCAL, not pushed (push at closeout via safe-push; WALTER dirty files block pull --rebase, origin was level at 09:2x fetch).
+Commits by exact path. 12/10 sweep + process-review commits are LOCAL, not pushed (push at closeout via safe-push; WALTER dirty files block pull --rebase, origin was level at 09:2x fetch).
