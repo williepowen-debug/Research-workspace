@@ -1,4 +1,4 @@
-# DAEDALUS handoff — one current block (rewritten 2026-12-09 20:1x ET, last edited 21:03 ET at closeout, `date`; Will's window, laptop `WilliePOwen`; session closed)
+# DAEDALUS handoff — one current block (rewritten 2026-12-09 23:58 ET, `date`; Will's window, laptop `WilliePOwen`; late-evening leftovers session of 12/09)
 
 This page holds ONE block. At each closeout it is rewritten whole and the prior text goes verbatim to `archive/HANDOFF_ARCHIVE_<date>.md`. Dated work and its state live in `STATUS.md`; this page carries what STATUS does not: the order to start in, and standing cautions. The 18 earlier blocks (11/09 to 12/09) were reconciled item by item on 12/09 before archiving: `archive/HANDOFF_ARCHIVE_2026-12-09.md`.
 
@@ -20,6 +20,7 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 
 ## Waiting on someone else
 
+- **PROME:** the seven D:L1410 residue lines stay DECLINED (12/05); re-open only on a row key PROME sends. Trigger last checked 12/09: NOT FIRED.
 - **PROME:** a blind counterpart pass over the 12/09 self-review is owed under `UPGRADE_PROTOCOL.md:74` (rule 1); CATO's review was informed by the report and is not it. Not DAEDALUS's to schedule.
 - **Will, through PROME:** the DECLARED FLAT recogniser. If yes: additive patch to `scripts/ledger_staleness.py`, one capable and one clean case watched, the fleet diff must show exactly two flips (CORAL and MARCO `TRADE.md`).
 - **Will's explicit yes only:** a test for OTTO's `panel_10d.py` (asked 12/01 22:47 ET; he chose the checkpoint stop). Do not build it.
@@ -36,5 +37,5 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 7. `profile_clock_check.py` rc 1 is expected since WQ-877 B (12/09): unworked profiles stay in alert once past their clocks (BROCK, CREED, REGINALD about 12/14; the 34 bodies of 12/02 about 2027-01-31), plus retired YEYOU. At a review, banner each NEW alert in the blockquote form; never refresh there.
 8. Count trigger days before proposing a remedy that moves a read or a check (PAT-196).
 9. KREW build: the BOND, LIQUID and VIOLET seams are unverified (`builds/KREW_BUILD_2026-12-02.md:79`). The instrument-desk form is in no blueprint: write one before a third such desk is built.
-10. `registry/basis-hashes.json` lines 12 (`scripts/read_cap_check.py`), 15 (`scripts/daedalus_gate.py`, changed 12/09) and the `OPERATIONS.md` entry (changed 12/09) are stale until the next re-attestation.
+10. `registry/basis-hashes.json` was refreshed 12/09 23:57 ET (`runs/2026-12-09_LEFTOVERS.md` § 3). `reads_check.py --agent DAEDALUS` reads ATTESTATION STALE until PROME transcribes `registry/2026-12-09_READS_REATTEST_DELTA.tsv`, and goes stale again at the next charter commit. Its red finding on `inbox/WALTER/*.md` is a drained conditional class, not an orphan row.
 11. Closeout: the post-push verify writes no tree file since 12/09 (a28e945253). After it, `git status -- AGENTS/DAEDALUS/` from the repository root must print nothing.
