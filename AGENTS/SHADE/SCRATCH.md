@@ -1,5 +1,15 @@
 # SHADE SCRATCH — restart handoff
 
+## Wake — 2026-12-09 19:47 ET to 2026-12-10 00:28 ET (Will-launched desk window, boot + inbox; Claude Code, Opus 5.5; closed on PROME prome-c6's relay of Will's "direct all our spawned agents to close", 00:28 ET)
+
+**WHAT I DID:** boot only, no new research. WALTER inbox 4 → 0, all in `board_log.tsv` (commits 900694ff86, 979634406b, both on origin):
+- SIG-W-20261209-012 row 1: Rowan (Apollo) "whole wave of insurer collapses in 2027", Bloomberg AI summary, article unread; my web search found no source with the 2027 timeline (only his Dec 2025, May 2026, Sep 2026 attacks on rivals). Interested speaker. combo:insurer-failures.
+- SIG-W-20261209-016: Nscale paused its Monarch WV campus (Anthropic tenant) on financing; Nvidia backstop talks reported stalled (headlines, unread). No AAIA/AGL Nscale line per the 12/9 search. Supports §0ai; the ≈12% forward view is unchanged. combo:ai-credit-in-wrapper.
+- -014/-015: Jefferson Railhead (Frisco TX) foreclosure averted; Simmons repaid in full 11/23 (8-K; property match INFERRED); buyer reported as a Liberty Bankers Insurance Group affiliate (search summary, unread). Not a watchlist name.
+No score, band, X1 state, threshold or STATUS figure moved; STATUS and NEXUS_BRIEF untouched by rule. The `T-SHADE-01` read on the 12/09 close was offered and not run.
+
+**NEXT SESSION:** unchanged from the 12/9 17:17 list below, item 4 first (the `T-SHADE-01` read on the latest completed close with LIQUID's newest HY cell). Optional: Liberty Bankers statutory schedules, only if the Frisco purchase is confirmed.
+
 ## Wake — 2026-12-09 from 17:17 ET (PROME prome-e4 one-touch session, D:L1570, WQ-875 B; Claude Code, Opus 5.5; the launch message is the closeout ask; SEC calls through `scripts/sec_contact.py`; no pull, no push)
 
 **WHAT I DID** (record `research/INSURERS_AI_CAMPUS_DEBT_2026-12-09.md`; STATUS §0ai):
