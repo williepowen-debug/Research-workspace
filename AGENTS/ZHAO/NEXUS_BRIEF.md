@@ -1,9 +1,9 @@
 # ZHAO — NEXUS Brief
 
-**Status:** 🟠 **29/60 ELEVATED (unchanged since 11/06).** ★ **12/10 — for NEXUS: three of four waits resolved, none moves the score.** (1) November PPI −0.3% m/m (+5.3% YoY), consumer goods at the factory gate −0.4%: FLOW-13 letter met on the consumer-goods leg, logged not scored; ⚠️ the fall is mostly mining/oil while purchase prices rose +0.4% m/m, a margin squeeze, not aggregate deflation (NBS primary, KB-348). (2) Nvidia's 10-Q names Commerce and DOJ as investigating export-control compliance ⇒ enforcement branch by ZHAO's letter; no dollar figure, no self-report; H200 shipments to China stopped in November (EDGAR primary, KB-349). (3) Central Economic Work Conference held 12/09–10; full readout not out at 09:29 ET, no RMB figure yet (KB-350). (4) **Vanke 22 MTN004 vote closed 12/10 04:00 ET; result not published at 09:27 ET** (cninfo, KB-351): ZHA-27 (12%) waits. LGFV AA(2) 3Y spread 88.8bp (12/10, ChinaBond, YELLOW, flat), CGB 10Y 1.5245%. Second Vanke note (RMB 2.2B, due 12/28) votes by 12/23 (KB-342). Older status text → `archive/NEXUS_BRIEF_COLD_20261210.md`.
+**Status:** 🟠 **29/60 ELEVATED (unchanged since 11/06).** ★ **12/10 — for NEXUS: three of four waits resolved, none moves the score.** (1) November PPI −0.3% m/m (+5.3% YoY), consumer goods at the factory gate −0.4%: FLOW-13 letter met on the consumer-goods leg, logged not scored; ⚠️ the fall is mostly mining/oil while purchase prices rose +0.4% m/m, a margin squeeze, not aggregate deflation (NBS primary, KB-348). (2) Nvidia's 10-Q names Commerce and DOJ as investigating export-control compliance ⇒ enforcement branch by ZHAO's letter; no dollar figure, no self-report; H200 shipments to China stopped in November (EDGAR primary, KB-349). (3) Central Economic Work Conference held 12/09–10; full readout not out at 09:29 ET, no RMB figure yet (KB-350). (4) **Vanke 22 MTN004 vote closed 12/10 04:00 ET; result not published at 09:27 ET** (cninfo, KB-351): ZHA-27 (12%) waits. LGFV AA(2) 3Y spread 88.8bp (12/10, ChinaBond, YELLOW, flat), CGB 10Y 1.5245%. Second Vanke note (RMB 2.2B, due 12/28) votes by 12/23 (KB-342). **12/10 late morning, file review (Will):** V8 energy shock re-measured, HELD 4 (TTF €80.20 ORANGE; 4→5 closed, 4→3 not indicated; KB-354) · ZHA-07 and ZHA-10 STUCK, no measurable letter, no mass (KB-355) · land-sale revenue Jan–Oct −25.8% (narrower than H1 −31.5%; KB-357). Older status text → `archive/NEXUS_BRIEF_COLD_20261210.md`.
 **Domain:** China macro → U.S. transmission — SAFE-reported Treasury-line selling (Belgium proxy falsified 8/21), PBOC/CNY, property·LGFV·fiscal, HK peg, trade war, Taiwan (econ), Korea contagion, India oil. Edges: **→LIQUID** (UST demand hole), **→SAM** (Korea/Asia flows), **→HAWK/BRENT** (energy), **→HENRY** (10Y/term premium), **→HANS** (Euroclear custody).
 **Thesis framing:** China-macro-transmission (no version stamp; no position — research/signal agent). **Pivot history 2026-07-04→08-21 (superseded figures) → `archive/NEXUS_BRIEF_PIVOT_HISTORY_20260919.md`; the `Status:` line above is canonical.**
-**As of:** **2026-12-10 09:33 ET (by `date`)** — due-row session (PROME message, D:L1473): November CPI/PPI (KB-348), Nvidia 10-Q export layer (KB-349), CEWC (KB-350), Vanke result check (KB-351), ChinaBond and live set (KB-352), inbox (KB-353). | STATUS commit: NONE (folded in the same commit as STATUS) || Prior as-of: 2026-12-08 09:28 ET.
+**As of:** **2026-12-10 10:55 ET (by `date`)** — file review and fixes (KB-354..357), after the 09:33 ET due-row session (PROME message, D:L1473): November CPI/PPI (KB-348), Nvidia 10-Q export layer (KB-349), CEWC (KB-350), Vanke result check (KB-351), ChinaBond and live set (KB-352), inbox (KB-353). | STATUS commit: NONE (folded in the same commit as STATUS) || Prior as-of: 2026-12-08 09:28 ET.
 
 ---
 
@@ -44,19 +44,20 @@
 
 | To | Signal | Priority | Mechanism it triggers |
 |----|--------|----------|-----------------------|
-| **LIQUID** | HK peg OFF the weak edge 12/04 (USD/HKD 7.8341, 1M HIBOR 3.53%, HIBOR-SOFR −40bp GREEN), no HKMA activity through 12/04 · Q3 China+Korea −$25.9B: the >$50B route NOT met; China Q3 −$35.4B · Sep official holdings −$80.9B but official LT bought +$27.6B | 🟡 | peg-defence drain → HKD liquidity; UST demand hole |
-| **HENRY** | Nov PPI −0.3% m/m, consumer goods −0.4% YoY: FLOW-13 consumer-goods leg firmed, margin squeeze not aggregate deflation (packet 12/10, KB-348) · PBOC holding the yuan BACK (fix +0.643% weaker than market, 20-fix mean 12/10) · PBOC main rate 1.25% overnight since 11/02 · CGB 1.5245% (12/10, ChinaBond) = weak credit demand, not foreign haven · China-US 10Y gap ~345bp (12/08), widening on the US leg, directional only | 🟡 | term premium; risk-off read must not lean on the yuan |
+| **LIQUID** | HK peg OFF the weak edge 12/10 (USD/HKD 7.8337, 1M HIBOR 3.645% and rising, HIBOR-SOFR −26.5bp GREEN), no HKMA activity through 12/10 · Q3 China+Korea −$25.9B: the >$50B route NOT met; China Q3 −$35.4B · Sep official holdings −$80.9B but official LT bought +$27.6B | 🟡 | peg-defence drain → HKD liquidity; UST demand hole |
+| **HENRY** | Nov PPI −0.3% m/m, consumer goods −0.4% YoY: FLOW-13 consumer-goods leg firmed, margin squeeze not aggregate deflation (packet 12/10, KB-348) · PBOC holding the yuan BACK (fix +0.643% weaker than market, 20-fix mean 12/10) · PBOC main rate 1.25% overnight since 11/02 · CGB 1.5245% (12/10, ChinaBond) = weak credit demand, not foreign haven · China-US 10Y gap ~341bp (12/10), moves are the US leg, directional only | 🟡 | term premium; risk-off read must not lean on the yuan |
 | **VULCAN · TERRY** | Nvidia 10-Q: Commerce and DOJ named investigating export-control compliance ⇒ enforcement branch; no figure; H200 China shipments stopped (packet 12/10, KB-349) | 🟡 | binds the control on China harder via transit-hub enforcement; no ZHAO score |
 | **VULCAN · WATT · HAWK** | All 11/10 clocks re-suspended 11/9 to ~1/10 (KB-246..249); WATT T1 re-dates to 1/10, does not open 11/11. ⚠️ 2026年第58号 ≠ 2025年第58号 | 🟠 | perimeter widening deferred to the 1/9-1/11 cluster |
 | **HANS** | Belgium $507.9B, first print above $500B (FYI level only, rho +0.048 n=44); out of ZHAO's thesis kill | 🟢 | hub tables citing the ZHAO kill-leg are stale |
-| **MIDAS** | PBOC gold +0.74 Moz ≈ 23 t in Sep (largest since Sep-2023) | 🟡 | WQ-451 L3-SAFE leg |
+| **MIDAS** | PBOC gold +0.64 Moz ≈ 19.9 t in Nov, 25th straight month (Oct +0.83 Moz; secondaries relaying SAFE, KB-344) | 🟡 | WQ-451 L3-SAFE leg |
 
 **WAITING FOR:**
 
 | From | Input | Expected by | Why it matters |
 |------|-------|-------------|----------------|
 | **Treasury TIC** | October print, about mid-December (date unconfirmed) | ~2026-12-17 | fifth month of China coupon selling or a stop; residual cause |
-| **VULCAN** | Does your entity/supply map resolve **0.1% materials content**, or only ownership? | next VULCAN session | Decides whether the map is wrong in a 2nd independent way on 11/10 |
+| **BRENT · HAWK** | Current Gulf inputs (export volumes, Hormuz status, infrastructure outages): V10/V11 rest on 7/04 values (packet 12/10) | next BRENT/HAWK session | re-measure or freeze 4 points of the score |
+| **VULCAN** | Does your entity/supply map resolve **0.1% materials content**, or only ownership? (open since 11/10) | next VULCAN session | Decides whether the map is wrong in a 2nd independent way on 11/10 |
 | **LIQUID** | ⚠️ **RE-POINTED 9/19 — the JUNE split this ask was built on REVERSED in July.** June: official −$45.4B / private +$23.2B (private absorbing). **July: official +$25.5B / private −$29.1B — official sector NET BOUGHT coupons while private sold.** ⇒ the live question is **whether the absorbing bid is now OFFICIAL, not private** — the opposite structure from the one asked | next LIQUID session | ⛔ **Do not answer the June-shaped question; it is stale. China sold inside a bucket that net BOUGHT** · KB-149 |
 
 ---
@@ -73,7 +74,7 @@
 
 | Date | Event | Threshold / Signal |
 |------|-------|--------------------|
-| Sat Nov 7 | SAFE Oct reserves + PBOC gold | fall beyond valuation = intervention; gold ≥10 t (MIDAS WQ-451) |
+| ✅ Sat Nov 7 | SAFE Oct reserves + PBOC gold (KB-251; Nov in KB-344) | fall beyond valuation = intervention; gold ≥10 t (MIDAS WQ-451) |
 | ✅ Mon Nov 9 | All four 11/10 clocks re-suspended (BIS, MOFCOM, USTR ships, MoT, Hanwha) | KB-246..249 |
 | ✅ Tue Nov 10 | ZHA-19 / ZHA-20 graded YES at the primaries | KB-255 |
 | ✅ Nov 13–16 | Oct credit (loans −RMB 100B) and activity (retail +0.4%, FAI −8.1% YTD) graded | KB-270, 271; V5 already 5 |
@@ -91,7 +92,7 @@
 | Wed Dec 23 17:00 Beijing (primary) | Vanke 22 MTN005 vote closes, RMB 2.2B due 12/28 | rejection with no grace ⇒ 12/28 tests the Shenzhen backstop (logged; not ZHA-27) (KB-342) |
 | Jan 5 / Jan 25 | US s.301 comments / hearing | 40% branch or Chinese numbered measure ⇒ HAWK, HENRY (KB-290) |
 
-⚠️ **ONE UNPRICED BINARY (VULCAN/HAWK):** a BIS Entity-List package naming CXMT / YMTC / SMIC subsidiaries is reportedly prepared but unpublished since June 2026. Re-checked 11/2; next 11/9 (CATALYSTS). It would invalidate every published CXMT capacity forecast. Full text → `archive/NEXUS_BRIEF_COLD_20261029.md`.
+⚠️ **ONE UNPRICED BINARY (VULCAN/HAWK):** a BIS Entity-List package naming CXMT / YMTC / SMIC subsidiaries is reportedly prepared but unpublished since June 2026. Re-checked **12/10 at the Federal Register: still unpublished** (three BIS Entity-List rules since 11/01, none names them; the 11/25 rule lists 7 entities in Malaysia, Singapore, Thailand; KB-357). It would invalidate every published CXMT capacity forecast. Full text → `archive/NEXUS_BRIEF_COLD_20261029.md`.
 
 ⚠️ **CARRIED, UN-RUN:** the China copper-imports −41% decomposition. The −41% is June CRUDE imports, not copper; the answer packet to MIDAS of 10/16 was never relayed (flagged to PROME 10/29).
 
