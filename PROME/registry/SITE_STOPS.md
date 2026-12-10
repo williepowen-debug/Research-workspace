@@ -75,6 +75,7 @@ Will, in WALTER's window, 00:09 ET 12/10, verbatim "yes go ahead, check the addr
 | maritime.dot.gov | HTTP 403, Akamai "Access Denied" to the browser-style name, 14:06Z | 12/10 | FALCON | same memo |
 | stooq.com (daily CSV; every desk: REGINALD, OZK, MIDAS and any other user) | a JavaScript bot challenge to the browser-style name on ONE request, 16:32:33 ET, body saved by REGINALD; this was the settling read the 12/10 re-check row asked for | 12/10 | REGINALD | PROME/inbox/processed/2026-12-10_from-REGINALD_after-close-12-10.md § 4 (WALTER told by REGINALD's packet, b5f7a475be) |
 | chipdispatch.com | HTTP 403 with a Cloudflare "Just a moment..." challenge to the browser-style name on the first request, about 16:59 ET; not retried | 12/10 | VULCAN | VULCAN's packet to WALTER (VULCAN f98ca5180e, read by PROME at the commit), relayed by WALTER 17:06 ET |
+| www.cryptotimes.io | Cloudflare block page, 17:01 ET, one request, not retried | 12/10 | CYPHER | PROME/inbox/processed/2026-12-10_from-CYPHER_wire-delays-and-state-systems.md (GAPS line and § 1) |
 | datacenterdynamics.com | HTTP 403 with a JavaScript challenge to the browser-style name on the first request, 09:14 ET | 12/10 | VULCAN | PROME/inbox/processed/2026-12-10_from-VULCAN_nscale-pause.md |
 | Miami-Dade Clerk official records (`onlineservices.miamidadeclerk.gov/officialrecords/`) | Cloudflare Turnstile challenge on one page load to the browser-style name, 14:07Z (was listed untested since DEWEY's 12/05 placeholder page). With Broward's also closed, lenders that record only at the county cannot be cross-checked by automation; CORAL used the state UCC registry | 12/10 | CORAL | PROME/inbox/processed/2026-12-10_from-CORAL_due-row-12-10.md |
 
@@ -98,6 +99,7 @@ Claude Code's WebFetch tool sends a plain client name (`Claude-User (claude-code
 
 | Site | State |
 |---|---|
+| wpri.com | HTTP 429 once to CYPHER, 12/10 evening, not retried (PROME/inbox/processed/2026-12-10_from-CYPHER_wire-delays-and-state-systems.md, GAPS line). A rate limit, not a refusal under the rule. Class open. |
 | newsminimalist.com | HTTP 429, a rate limit (FALCON 12/08). Named do-not-contact in briefs since; a rate limit is not a refusal under the rule. Class open. |
 | Cboe's cdn history file (VIX_History.csv) | one Cloudflare page to HENRY 12/05 while VIOLET read Cboe history the same evening; the two URLs were never compared. Cboe's quote service is STOPPED (above). |
 | sec.gov Archives | 403 to CYPHER's declared client string for two 8-Ks (12/05), not retried. The SEC requires a contact string: `scripts/sec_contact.py`, root rule. |
