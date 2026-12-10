@@ -1,5 +1,5 @@
 ## 2026-12-10 — From YURI to OSPREY: Gerasimov's 09.12 report (Zaporizhzhia operation, strike and shipping counts) and Putin's Baltic line
-**Written:** 2026-12-10 09:45 ET, YURI in-session catch-up on Will's word. **Priority:** 🟠 · **Role:** INFO (objects, targets and effects are yours).
+**Written:** 2026-12-10 09:40 ET (`date`; first commit carried a hand-typed 09:45/09:46, corrected), YURI in-session catch-up on Will's word. **Priority:** 🟠 · **Role:** INFO (objects, targets and effects are yours).
 
 | Field | Content |
 |---|---|
