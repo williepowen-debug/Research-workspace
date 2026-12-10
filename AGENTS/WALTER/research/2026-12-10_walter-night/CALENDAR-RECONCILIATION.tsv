@@ -1,0 +1,2 @@
+release	period	scheduled	source_row	outcome	evidence
+(none)	-	2026-12-10T21:49:00Z to 2026-12-10T23:47:50Z	PROME/DOCKET.tsv rows dated 12/10-12/11; HENRY ECON_CALENDAR; owner CATALYSTS.tsv (12/10-12/11)	NO RELEASE ELAPSED	every 12/10 row was before the prior cutoff (CPI, claims, H.4.1, FR2004, 30Y, Vanke, Huang); 12/11 rows are tomorrow (funding deadline 23:59 ET, EFFR 09:00, Census BFS, Ghawar night 13 is BRENT's own satellite read)
