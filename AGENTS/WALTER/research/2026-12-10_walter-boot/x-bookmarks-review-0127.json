@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "staged_at": 1796865857.2772968,
+  "items": [
+    {
+      "id": "2130819848154550593",
+      "disposition": "DISPATCH",
+      "read_state": "fully_read",
+      "follow_up": "BOARD/SIG-W-20261209-016-Nscale-pauses-construction-of-Monarch-Compute-Campus-West-Virginia-for-Anthropic-to-address-project-financing-Nvidia-backstop-talks-stalled-Anyscale-deal-terminated-Bloomberg-Dec-9.md",
+      "ask_user": null
+    },
+    {
+      "id": "2130811609748832460",
+      "disposition": "DISPATCH",
+      "read_state": "partly_read",
+      "follow_up": "BOARD/SIG-W-20261209-016-Nscale-pauses-construction-of-Monarch-Compute-Campus-West-Virginia-for-Anthropic-to-address-project-financing-Nvidia-backstop-talks-stalled-Anyscale-deal-terminated-Bloomberg-Dec-9.md",
+      "ask_user": null
+    },
+    {
+      "id": "2130815894372733230",
+      "disposition": "DISPATCH",
+      "read_state": "partly_read",
+      "follow_up": "BOARD/SIG-W-20261209-017-Small-items-X-bookmark-US-options-volume-record-71-5M-contracts-a-day-2026-November-78-2M-Kobeissi-claim-OCC-not-read.md",
+      "ask_user": null
+    }
+  ],
+  "stage_id": "44e59787a63949cdb9d5d632521e008a"
+}

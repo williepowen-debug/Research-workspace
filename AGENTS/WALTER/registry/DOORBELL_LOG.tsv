@@ -1142,3 +1142,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-09	BRENT	SIG-W-20261209-012	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: title-only watch hit; BRENT routines run on schedule	NA	NA		
 2026-12-09	FLG	SIG-W-20261209-012	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: title-only watch hit, no deadline	NA	NA		
 2026-12-09	HAWK	SIG-W-20261209-013	NONE	IN-FLIGHT	NO	NOT DOORBELLED: hawk-e4 running under PROME; PROME relays 011	NA	NA		
+2026-12-09	VULCAN	SIG-W-20261209-016	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: PRIORITY research, no deadline; no live VULCAN session on the laptop (ListAgents before 01:26Z); last IN-FLIGHT touch 12/09 subagent under PROME drained 0	NA	NA		

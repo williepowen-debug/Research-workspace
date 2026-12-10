@@ -1,0 +1,24 @@
+X-BOOKMARK scan — Will's new bookmarks
+================================================================
+
+Fetched 3 new bookmark ID(s) in this scan segment; see the review/coverage receipt below.
+
+[NEW bookmarks to ROUTE — 3]  source: x-bookmark  (Will-originated — do not kill on Novelty without reading the body)
+
+  1. 2130819848154550593  @Polymarket  2026-12-10T00:20:15.000Z
+     │ JUST IN: Nscale pauses construction of a major data center for Anthropic in West Virginia amid financing difficulties.
+
+  2. 2130811609748832460  @BrodyFord_  2026-12-09T23:47:30.000Z  [DIG: link, pointer]
+     │ This doesn't look good. Nscale is pausing construction on a major data center for Anthropic due to financing issues. https://t.co/mUR4qEdBNX
+     🔗 https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njg2MDA0MSwiZXhwIjoxNzk3NDY0ODQxLCJhcnRpY2xlSWQiOiJUUFNWSTVLSkg2VjQwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9.gkOTadlINLKjoqZyRf-t5yqLnFPWuyKI4wQqfvCIQQ8
+
+  3. 2130815894372733230  @KobeissiLetter  2026-12-10T00:04:32.000Z  [DIG: media]
+     │ US options trading volume is skyrocketing:  Average daily options trading volume is up to 71.5 million contracts so far in 2026, the highest level on record in data going back to 1973.  This figure has more than doubled since 2020 and has more than tripled since 2019.  By comparison, during the 2021 meme stock frenzy, US options trading volume averaged 39.2 million contracts per day, -45% lower than this year’s average.  In November alone, options trading volume averaged 78.2 million contracts per day, the highest monthly reading on record.  This represents an increase of +19.4 million contracts per day since December 2025.  Investor appetite for risk has never been stronger.
+     🖼  photo: https://pbs.twimg.com/media/HZGyAK8WQAAz6M5.png
+
+
+Bookmark receipt — 2026-12-10T01:24:17Z
+Fetched 3 item(s); review is not yet recorded.
+Returned traversal complete through its recorded head check; this is not owner consumption or a remote snapshot guarantee.
+Latest head check: 2026-12-10T01:24:16Z
+After routing: create --review-template <new-file.json>, fill read states/dispositions, then --mark --review <file.json>.

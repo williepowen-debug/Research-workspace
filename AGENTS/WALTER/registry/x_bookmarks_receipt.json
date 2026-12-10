@@ -1,32 +1,35 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-09T22:32:22Z",
-  "items": 32,
+  "checked_at": "2026-12-10T01:27:13Z",
+  "items": 3,
   "scan": {
-    "checked_at": "2026-12-09T22:28:04Z",
-    "head_checked_at": "2026-12-09T22:28:04Z",
+    "checked_at": "2026-12-10T01:24:17Z",
+    "head_checked_at": "2026-12-10T01:24:16Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 3
+    "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "unread": 1,
-    "fully_read": 28,
-    "partly_read": 3
+    "fully_read": 1,
+    "partly_read": 2
   },
   "dispositions": {
-    "NOTE": 2,
-    "DISPATCH": 2,
-    "FOLD": 18,
-    "DUP": 5,
-    "NO-ACTION": 5
+    "DISPATCH": 3
   },
-  "follow_ups": [],
-  "requests": [
+  "follow_ups": [
     {
-      "id": "2130764835923378178",
-      "request": "Bookmark 1 (@gamesblazer06 'Interesting...', 20:41Z) is a bare link I could not open; paste what it shows if it matters."
+      "id": "2130819848154550593",
+      "ref": "BOARD/SIG-W-20261209-016-Nscale-pauses-construction-of-Monarch-Compute-Campus-West-Virginia-for-Anthropic-to-address-project-financing-Nvidia-backstop-talks-stalled-Anyscale-deal-terminated-Bloomberg-Dec-9.md"
+    },
+    {
+      "id": "2130811609748832460",
+      "ref": "BOARD/SIG-W-20261209-016-Nscale-pauses-construction-of-Monarch-Compute-Campus-West-Virginia-for-Anthropic-to-address-project-financing-Nvidia-backstop-talks-stalled-Anyscale-deal-terminated-Bloomberg-Dec-9.md"
+    },
+    {
+      "id": "2130815894372733230",
+      "ref": "BOARD/SIG-W-20261209-017-Small-items-X-bookmark-US-options-volume-record-71-5M-contracts-a-day-2026-November-78-2M-Kobeissi-claim-OCC-not-read.md"
     }
-  ]
+  ],
+  "requests": []
 }
