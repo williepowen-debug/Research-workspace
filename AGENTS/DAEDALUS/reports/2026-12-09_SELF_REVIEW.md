@@ -48,3 +48,19 @@
 | WQ-654 A (2026-11-07) | Retired the separate profile-refresh queue; whole refreshes still ran inside Production Review 11. |
 | Backlog prune (Will 2026-11-12 12:28 ET) | 16 carry lines closed; same method would apply to finding 6. |
 | Ideas list 2026-11-25 and 2026-12-02 | Prose-remedy on demand, and the DECLARED FLAT recogniser: both "for discussion; not approved". |
+
+## Addendum — CATO's review of this report (Will pasted it 20:13 ET 2026-12-09; CATO commit 1d2f8f9262, not read at the file by DAEDALUS)
+
+CATO's review was informed by this report, so it is not the blind counterpart of `UPGRADE_PROTOCOL.md:74` (rule 1). Checked by DAEDALUS at the files:
+
+| CATO's point | Checked at | Result |
+|---|---|---|
+| Only the legacy post-push `verify` writes the tracked log row; `candidate-verify --delivery` does not; the charter says both do | `scripts/daedalus_gate.py:707-714` (no log write), `:1451-1454` and `:773-780` (legacy path logs); `CLAUDE.md` step 9 | TRUE by code read, not run. My charter sentence of 12/08 is wrong for `--delivery`. Finding 1's remedy narrows to the legacy path plus the sentence. |
+| "Keep only steps that have ever fired" should be rejected | n/a | ACCEPTED. Withdrawn. |
+| 38 percent UNKNOWN is disclosed uncertainty, not failure | `runs/GATE_LOG.tsv` | ACCEPTED. The count stands; "least reliable" overstated it. |
+| Folding 21-day queues into a 14-day review raises their frequency by half unless something is subtracted | `sweeps/REGISTRY.tsv` | ACCEPTED. I named no subtraction; I have not read the playbooks whole. |
+| About 275 a year counts scheduled checks, not sessions or time | my arithmetic | ACCEPTED. No time cost was measured; my "largest standing cost" ranking is withdrawn. |
+| Profiles and `CHECKS.tsv` have inside uses; WQ-654 A retained profile clocks | `sweeps/PRODUCTION_REVIEW.md:26`, `UPGRADE_PROTOCOL.md`, `sweeps/FALSIFICATION_SWEEP.md` | TRUE. "Refresh on use" would be a deliberate change to WQ-654 A. Zero outside readers was weak evidence. |
+| Existing rules already cover outside reads and reject a standing reviewer cadence | `UPGRADE_PROTOCOL.md:74-79` (rules 1, 3, 4, 4a) | TRUE. My monthly-review suggestion contradicted my own rules 1 and 3, and I offered it without checking them. Withdrawn. The open question is whether rules 1 and 4 are being followed. |
+| The newest handoff block points to earlier blocks for open obligations | `HANDOFF.md` item 4 | TRUE. Reconcile before archiving. |
+| One timestamp incident does not show lessons fail in general | this session | ACCEPTED. Narrowed to that mistake; the "refuse instead of warn" suggestion is withdrawn pending a false-positive count. |
