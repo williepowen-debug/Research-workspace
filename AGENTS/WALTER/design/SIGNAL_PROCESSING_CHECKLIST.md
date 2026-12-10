@@ -1,5 +1,5 @@
 # WALTER Signal Processing Checklist
-**Version:** 0.58 | **Date:** November 29, 2026 — Will-approved WQ-P2 ("approve both", 19:55 ET; record `research/2026-11-29_walter-5b/PROPOSALS-two-carried.md` P-2, from MEMORY finding 73): Phase 1.5 field 2 now marks each locator P (page read) or S (search summary only); an S-only result cannot be CONFIRMED or FALSE. No new field; scan behavior unchanged. Prior v0.57 (October 31, 2026): Will-approved verdict F1/F2 amendment: source-specific mixed limitations and conflicting-primary reconciliation. THRESHOLD_SCAN lockstep. Prior v0.56 retired the burst-window procedure.
+**Version:** 0.59 | **Date:** December 10, 2026: PRIORITY row points at SIGNAL_FORMAT_SPEC v0.31 PRIORITY test (WQ-849 D). Prior **0.58**, November 29, 2026 — Will-approved WQ-P2 ("approve both", 19:55 ET; record `research/2026-11-29_walter-5b/PROPOSALS-two-carried.md` P-2, from MEMORY finding 73): Phase 1.5 field 2 now marks each locator P (page read) or S (search summary only); an S-only result cannot be CONFIRMED or FALSE. No new field; scan behavior unchanged. Prior v0.57 (October 31, 2026): Will-approved verdict F1/F2 amendment: source-specific mixed limitations and conflicting-primary reconciliation. THRESHOLD_SCAN lockstep. Prior v0.56 retired the burst-window procedure.
 
 Previous header/version narrative is preserved in git at c7f5230ac; older dated examples below are historical.
 
@@ -226,7 +226,7 @@ See FORMAT_SPEC v0.6 Multi-Origin Signals section for full combine rule, origin 
 |-------|----------|--------|
 | FLASH | Portfolio damage imminent, system-threatening | Immediate |
 | IMMEDIATE | Thesis-critical, threshold breach, confirmed catalyst | <30 min |
-| PRIORITY | Meaningful new information, requires agent analysis | Next agent boot |
+| PRIORITY | Meaningful new information that passes the PRIORITY test in SIGNAL_FORMAT_SPEC § Precedence Levels (held position named; registered line, gate or prediction named by ID; or a new kind of event with the owner state named). The dispatch note says which leg. Otherwise ROUTINE | Next agent boot |
 | ROUTINE | Background context, monitoring update | Archive only |
 
 **Confidence** — how much to trust. TWO bound fields, both required:

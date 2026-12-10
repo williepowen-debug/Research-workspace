@@ -64,3 +64,7 @@ Prior: **v0.48 (October 23, evening)** — **the `CYBER` row stops filtering on 
 ## Moved 2026-12-03 — v0.53 'Current:' entry from `ROUTING_TABLE.md` line 10, verbatim (v0.54 bump, 2026-12-03T02:54:57Z)
 
 Prior: **v0.53 (2026-11-23, Will 17:18 ET in the WALTER terminal)** — edit 4 (El Niño state and season outlooks: AEOLUS ACTION, CORAL info on every one) and the secondhand-release rule below the domain table.
+
+## Moved 2026-12-10 — v0.54 'Current:' entry from `ROUTING_TABLE.md` line 12, verbatim (v0.55 bump, 2026-12-10T15:59:38Z)
+
+**Current: v0.54 (2026-12-02, Will in the WALTER terminal, answer recorded by 21:55 ET, AskUserQuestion 'Yes, as recommended', on PROME's packet of his 21:26 ET word)** — instrument-desk INFO route to KREW (KRE) and QUBE (QQQ), carve-out section 24. Prior: v0.53 and v0.52 are verbatim in the history file. Prior: v0.51, v0.50 and v0.49 moved verbatim to the history file (§ Moved 2026-11-23). Earlier entries, verbatim in [`history/ROUTING_TABLE_VERSION_HISTORY.md`](history/ROUTING_TABLE_VERSION_HISTORY.md): § "Moved 2026-10-29" (v0.48 → v0.45) and § "Moved 2026-10-23" (v0.44 → v0.32).

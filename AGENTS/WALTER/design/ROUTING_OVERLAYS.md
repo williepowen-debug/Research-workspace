@@ -1,4 +1,6 @@
-# WALTER Routing Overlays v0.54
+# WALTER Routing Overlays v0.55
+
+*v0.55 (2026-12-10): version lockstep with ROUTING_TABLE v0.55 (WQ-849 D, PRIORITY test); overlay content unchanged.*
 
 **Read this file WHOLE at boot immediately after `ROUTING_TABLE.md`.** This is the second part of that spec, not optional background. The parent owns domain defaults; this file owns the following type/tag, boundary, convergence, safety-net, escalation and MINIMIZE rules. Both apply at dispatch; `ROUTING_CARVEOUTS.md` remains the per-agent dispatch consult.
 

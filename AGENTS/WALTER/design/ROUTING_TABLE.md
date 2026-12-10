@@ -1,4 +1,4 @@
-# WALTER Routing Table v0.54
+# WALTER Routing Table v0.55
 
 Default routing rules. WALTER uses this table to determine recipients and precedence when classifying incoming information. These are defaults — WALTER can override based on context, safety net triggers, or MINIMIZE state.
 
@@ -7,7 +7,7 @@ Default routing rules. WALTER uses this table to determine recipients and preced
 **Canonical domain vocabulary:** The `Domain` column uses codes from `SIGNAL_FORMAT_SPEC.md` Domain Vocabulary section (v0.3, Apr 11). Don't invent new domain codes here without updating FORMAT_SPEC first per the canonical-source rule in `WALTER/CLAUDE.md`.
 
 
-**Version history → [`history/ROUTING_TABLE_VERSION_HISTORY.md`](history/ROUTING_TABLE_VERSION_HISTORY.md)** (v0.1 → v0.31, moved verbatim 2026-08-30; `git log -p -- AGENTS/WALTER/design/ROUTING_TABLE.md` is the other copy). **Current: v0.54 (2026-12-02, Will in the WALTER terminal, answer recorded by 21:55 ET, AskUserQuestion 'Yes, as recommended', on PROME's packet of his 21:26 ET word)** — instrument-desk INFO route to KREW (KRE) and QUBE (QQQ), carve-out section 24. Prior: v0.53 and v0.52 are verbatim in the history file. Prior: v0.51, v0.50 and v0.49 moved verbatim to the history file (§ Moved 2026-11-23). Earlier entries, verbatim in [`history/ROUTING_TABLE_VERSION_HISTORY.md`](history/ROUTING_TABLE_VERSION_HISTORY.md): § "Moved 2026-10-29" (v0.48 → v0.45) and § "Moved 2026-10-23" (v0.44 → v0.32).
+**Version history → [`history/ROUTING_TABLE_VERSION_HISTORY.md`](history/ROUTING_TABLE_VERSION_HISTORY.md)** (v0.1 → v0.31, moved verbatim 2026-08-30; `git log -p -- AGENTS/WALTER/design/ROUTING_TABLE.md` is the other copy). **Current: v0.55 (2026-12-10, WQ-849 D, Will 2026-12-05 12:39 ET "Okay approved go ahead in order"; DAEDALUS diff read 12/10):** a "PRIORITY" default below is the most a card gets; it is PRIORITY only if it passes the PRIORITY test in SIGNAL_FORMAT_SPEC § Precedence Levels (v0.31), otherwise ROUTINE. IMMEDIATE and FLASH defaults unchanged. A row that sets its own PRIORITY minimum (the `CYBER` row: a named bank, core processor or payment system, Will-approved 10/29) keeps it; that card names the row as its leg (2). WQ-849 D. Prior: v0.54 moved verbatim to the history file (§ Moved 2026-12-10).
 
 > **Size re-trigger (split 2026-09-08):** measure both boot files at every Tier-2 closeout and after an append; apply READ_CAP.md rotation tiers. Calendar size check completed 2026-10-16; receipt: `../research/2026-10-16_instruction-fixes/RESULT.md`. Both halves remain on the boot path: this controls per-read size, not total context. Exact pre-split record: `history/ROUTING_TABLE_BEFORE_SPLIT_2026-09-08.md`; obligation/byte receipt: `../research/2026-09-08_boot-maintenance/rotation-receipt.json`.
 

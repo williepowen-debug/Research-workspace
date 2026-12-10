@@ -1,4 +1,6 @@
-# WALTER Signal Format Specification v0.30
+# WALTER Signal Format Specification v0.31
+
+**v0.31 (2026-12-10):** § Precedence Levels gains the PRIORITY test (three legs, else ROUTINE). WQ-849 D, Will 2026-12-05 12:39 ET "Okay approved go ahead in order"; cut-over 12/10; reader DAEDALUS (diff). Two-week count of cards per leg reported at each closeout.
 
 **v0.30 (2026-11-27):** `confidence_language` is written **one keyword first, then optional free text**: one of `confirmed` / `reports` / `assessed` / `unconfirmed`, then, if wanted, `: ` and a caveat line (`reports: NWS primary read directly; a forecast`). Will ruled WQ-757 A, 2026-11-27 16:02 ET (record `PROME/proposals/2026-11-27_wq757-758-RULED.md`; source `research/2026-11-26_night-boot/FILTER-REVIEW-2026-11-26.md` option 2: 169 of 228 cards 11/12 to 11/26 began with something else). A writing rule, not a check: no script validates the field, and the ruling added no checker for it. Forward-only from 2026-11-28; earlier values are vintage, never re-filled. Field type, the four keywords and the band mapping are unchanged.
 
@@ -189,6 +191,8 @@ After adjustments, snap the language tier to the resulting numerical band.
 | **IMMEDIATE** | <30 min | 200 words | Thesis-critical. Threshold breach, convergence confirmed, major catalyst. |
 | **PRIORITY** | <3 hours | Unlimited | Significant but not time-critical. Research, position review, deep analysis. |
 | **ROUTINE** | <6 hours | Unlimited | Background. Monitoring updates, periodic data, context building. |
+
+**PRIORITY test (v0.31, WQ-849 D):** A card is PRIORITY only if at least one of these is true, and the dispatch note says which: (1) it names a position held in the position mirror; (2) it bears on a line, gate or prediction an owner has registered, named by its ID; (3) it is a new kind of event for which no owner has a line, and the note names the owner state it could change. A card that meets none of the three is ROUTINE. FLASH and IMMEDIATE are unchanged. A Will-originated item is still never killed on Novelty; this test sets its precedence, not whether it is carded. Routing-table "Default Precedence" values of PRIORITY are the most a card gets, not a floor.
 
 **Rule:** If you can't say it in 200 words at FLASH/IMMEDIATE, you don't understand it yet. Distill first, elaborate in a follow-up PRIORITY signal if needed.
 
