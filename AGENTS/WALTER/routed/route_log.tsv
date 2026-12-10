@@ -2688,3 +2688,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-10T01:05:52Z	SIG-W-20261209-015	REGINALD	Follow-up 014: SFNC 8-K: Texas multifamily loan repaid in full 11/23 (match inferred); Q4 provision 50-60M vs 12.2M	ROUTINE	REGINALD	CREED,HOMER,SHADE	0.85
 2026-12-10T01:26:57Z	SIG-W-20261209-016	WALTER	Nscale pauses Monarch WV build for Anthropic on financing; Nvidia backstop talks stalled; Anyscale deal off	PRIORITY	VULCAN,BROCK	SHADE,WATT,LIQUID,RED,PROME	0.75
 2026-12-10T01:26:57Z	SIG-W-20261209-017	WALTER	Small items: options ADV 71.5M 2026 YTD, Nov 78.2M record (Kobeissi claim; OCC YTD 70.6M thru Sept by search)	ROUTINE		HENRY,LIQUID,QUBE	0.6
+2026-12-10T04:03:02Z	SIG-W-20261209-018	WALTER	BKX 157.63 12/9, -18.7% from 8/14 close peak (20% close line 155.13); bear-market claim is intraday basis	ROUTINE	REGINALD	KREW,LIQUID,RED,HENRY,PROME	0.85
