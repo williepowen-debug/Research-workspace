@@ -1,6 +1,6 @@
 # HAWK SCRATCH — December 10, 2026
 
-**As of:** written 09:29 EST 12/10, updated 10:25 EST (from `date`) for the ORACLE answer and YURI slot; session start 09:24 EST. HAWK session on Will's launch (boot and recovery; no new DOCKET wake; D:L1507 watch). Claude Code / Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. Research only: zero dollars, no order. No mark, band, score, gate or letter moved; funding odds re-cut (judgement, unscored). Persistent learnings live in `LESSONS.md` and `memory/auto/`; the cross-agent twin is `NEXUS_BRIEF.md`.
+**As of:** written 09:29 EST 12/10, updated 10:25 EST and at closeout 18:16 EST (from `date`); session start 09:24 EST. HAWK session on Will's launch (boot and recovery; no new DOCKET wake; D:L1507 watch). Claude Code / Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. Research only: zero dollars, no order. No mark, band, score, gate or letter moved; funding odds re-cut (judgement, unscored). Persistent learnings live in `LESSONS.md` and `memory/auto/`; the cross-agent twin is `NEXUS_BRIEF.md`.
 
 ## CURRENT MARKS (one line)
 
@@ -11,6 +11,7 @@
 - **Funding:** Senate roll call 300, 5:48 PM 12/09: cloture on its package (H.R. 2913) REJECTED 45-50; Thune put up the House clean stopgap (H.R. 1520 message), filled the tree, filed cloture, ripens Fri 12/11 (KB-616).
 - **Gulf:** Ghawar night 12 ELEVATED, Uthmaniyah episode high (BRENT); Jask claim UNCONFIRMED as stated (FALCON); JMIC Gulf of Oman SUBSTANTIAL (KB-617).
 - **10:2x:** ORACLE priced the lapse 12 / 13.5 → HAWK 35 → about 20% (KB-620); YURI: Putin ordered Kaliningrad reinforced 10.12, reaction slot dated null (KB-621).
+- **Afternoon:** FALCON froze WARRISK FROZEN-CANNOT-FIRE 15:14 (Gulf war-risk legs unreachable; last quotes only); FALCON STRIKES +0 rows through 12/09. WALTER 011: Huang says Nvidia chips 'diverted to China' (KB-622). No Senate evening record found (wrap-up 404 at 18:16).
 - **Ukraine politics:** Rubio 'ungrateful' title, UNVERIFIED; Ukraine postwar defence up to $900bn title (KB-618).
 
 ## WHAT I DID THIS SESSION
@@ -20,9 +21,9 @@
 
 ## NEXT SESSION (dated, future-verifiable)
 
-1. **Thu 12/10 to Fri 12/11:** any consent or time agreement on the H.R. 1520 motion to concur (democrats.senate.gov floor page, senate.gov votes); Friday cloture vote and final passage; signature by midnight Friday. **Sat 12/12:** outcome on D:L1507 (funded, patched or lapsed). If a lapse: the signed memo at a primary (DoD, EUCOM, Ukrainian government, Congress notification), then hand any tempo effect to OSPREY. ORACLE re-reads both venues Fri 12/11 about 09:05 ET (DOCKET row): compare with my 20%.
+1. **Fri 12/11:** read the 12/10 wrap-up and 12/11 schedule on democrats.senate.gov (404 at 18:16 12/10); any consent or time agreement on the H.R. 1520 motion to concur (democrats.senate.gov floor page, senate.gov votes); Friday cloture vote and final passage; signature by midnight Friday. **Sat 12/12:** outcome on D:L1507 (funded, patched or lapsed). If a lapse: the signed memo at a primary (DoD, EUCOM, Ukrainian government, Congress notification), then hand any tempo effect to OSPREY. ORACLE re-reads both venues Fri 12/11 about 09:05 ET (DOCKET row): compare with my 20%.
 2. **Fri 12/11:** Kaliningrad reaction re-check (Vilnius, Warsaw, NATO, Paris, London; the Lithuanian two-route transit claim at a primary) for YURI's slot (KB-621). **07:00 ET:** Ghawar night 13 (BRENT); **Sat 12/12 07:00 ET** night 14, the earliest settle.
-3. **12/16:** IRAQ / FININFRA / SULPHUR backstops; EURMIL native 14-day check; full FALSIFICATION re-read (step 13b; owed since 12/09). **12/18:** OFAC GL 5AA CITGO-pledge date. **2027-01-22:** VEN, TWN, CODIF 45-day backstop.
+3. **12/16:** IRAQ / FININFRA / SULPHUR backstops; EURMIL native 14-day check; full FALSIFICATION re-read (step 13b; owed since 12/09, deferred at the 12/10 closeout to 12/16: session spent on D:L1507 and inbox; no FLOW/VX/letter moved 12/10, so no registered reading changed). **12/18:** OFAC GL 5AA CITGO-pledge date. **2027-01-22:** VEN, TWN, CODIF 45-day backstop.
 4. Dec 15-21 HAW-22 final search; Dec 22 resolve. Dec 31 late ET: HAW-23..26 dated searches. End-December: QatarEnergy's next notice. FLOW-21 Q4 prints Jan-Feb 2027 on WQ-772 terms. 94 KB rows past Stale_By (none cited by STATUS): at sessions with room.
 
 ## OPEN THREADS / WATCHES
@@ -37,8 +38,8 @@
 
 ## MAIL STATE (one line per surface)
 
-- Inbox: clear (census 0 at 10:25 EST, after ORACLE and YURI packets; ZHAO request answered 12:31). WALTER lane: clear through SIG-W-20261210-004. Outbox: none. Packets 12/10 to PROME and TERRY (twice each); ZHAO at 12:31 (input 2: Hormuz transit and war-risk cover, values only).
+- Inbox: clear (census 0 at 10:25 EST, after ORACLE and YURI packets; ZHAO request answered 12:31). WALTER lane: clear through SIG-W-20261210-015 (011 noted, 015 info-only; census 0 at closeout). Outbox: none. Packets 12/10 to PROME and TERRY (twice each); ZHAO at 12:31 (input 2: Hormuz transit and war-risk cover, values only).
 
 ## PENDING PUSH / GIT (if any)
 
-- The 09:xx commits are on origin (pushed by others' safe-push). The 10:2x commits are local; push via safe-push at closeout if Will runs one.
+- Closeout on Will's word 18:16: commit then safe-push (receipt in the closeout report).
