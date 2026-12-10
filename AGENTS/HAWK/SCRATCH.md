@@ -37,7 +37,7 @@
 
 ## MAIL STATE (one line per surface)
 
-- Inbox: clear (census 0 at 10:25 EST, after ORACLE and YURI packets). WALTER lane: clear through SIG-W-20261210-004. Outbox: none. Packets 12/10 to PROME and TERRY (twice each).
+- Inbox: clear (census 0 at 10:25 EST, after ORACLE and YURI packets; ZHAO request answered 12:31). WALTER lane: clear through SIG-W-20261210-004. Outbox: none. Packets 12/10 to PROME and TERRY (twice each); ZHAO at 12:31 (input 2: Hormuz transit and war-risk cover, values only).
 
 ## PENDING PUSH / GIT (if any)
 
