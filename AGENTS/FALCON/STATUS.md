@@ -1,6 +1,6 @@
 # FALCON STATUS
 
-**Updated:** 2026-12-09 09:56 EST (`date`; due-row session, DOCKET D:L1474 remainder, PROME wake prome-e4; Claude Code, Opus 5.5, desktop): **nothing moves on my ladder. B 1 / C 14 / D 85, convergence 43/50, FAL-08 to FAL-12 and the gates hold by their letters.** What changed since 12/08: the Houthis hit Riyadh's Kingdom Tower at 01:27 local 12/09 (22:27Z 12/08), 13 injured (Saudi Civil Defence), after warning occupants; the 14:09Z 12/08 flight hold is closed with no established cause; Bab el-Mandeb 12/08 print-day graded, leg 2 NOT MET (116.2%); both older forward views closed. The 12/08 weekly review stands for everything else. Full pre-rotation STATUS of 12/08, verbatim: [archive](domain/sources/STATUS_archive_2026-12-08_weekly-review_full-pre-rotation.md).
+**Updated:** 2026-12-10 09:10 EST (`date`; due-row session, DOCKET D:L1575, PROME wake prome-82; Claude Code, Opus 5.5, desktop): **nothing moves on my ladder. B 1 / C 14 / D 85, convergence 43/50, FAL-08 to FAL-12 and the gates hold by their letters.** What changed since 12/09: the claim that Iran fired at least five missiles from near Jask at US-escorted ships on 12/09 is **UNCONFIRMED as stated** (one launch logged by an OSINT feed at the same minute; Iran's navy claims two tankers exploded at a ship-to-ship transfer; no UKMTO, JMIC, CENTCOM, IMO or wire record of a hit; oil did not move); JMIC raised the Gulf of Oman threat level to substantial. Prior header (12/09) and the 12/08 weekly review stand for everything else. Full pre-rotation STATUS of 12/08, verbatim: [archive](domain/sources/STATUS_archive_2026-12-08_weekly-review_full-pre-rotation.md).
 
 ## Current marks and authority
 
@@ -18,7 +18,19 @@
 | WARRISK | All 5 rows EXPIRED. WQ-298 standing rule: CANNOT-FIRE. Re-pull search 12/08: no December matched quote (KB-658) |
 | EXIT / prices | **12/09: thesis-kill 0/7.** BZ=F $89.10 at 09:43 ET 12/09, intraday, own fetch.py (day change withheld by the tool: contract roll): kill #4 NOT MET. PortWatch transit newest 12/06 = 2 of 88, no new print 12/09, DEEPENING (AIS-visible slice; UKMTO basis about a third of pre-war, KB-612). Bypass HOLDING 140,444 vs floor 37,690 t/d (print 12/04). EXIT v4; rewrite trigger FAL-08 resolving or 12/31. BRENT owns oil; HENRY VIX; LIQUID credit. No live settle clock; step 12b no-op. Trade construction TERRY |
 
-## December 9: due-row remainder and Riyadh (current)
+## December 10: the Jask missile claim, DOCKET D:L1575 (current)
+
+Reads 14:02-14:08Z 12/10. Memo `PROME/inbox/2026-12-10_from-FALCON_due-row-12-10.md`; packets HAWK, BRENT, TERRY.
+
+| Object | Reading |
+|---|---|
+| Jask claim (@HormuzReport 18:26Z 12/09; cards 011, 013) | **UNCONFIRMED as stated (KB-668).** An OSINT launch-logger (FromIran) recorded ONE missile launched toward the sea from Jask at 18:26Z 12/09, the same minute as the post; no log or report of five. No UKMTO, JMIC or CENTCOM notice of a 12/09 hull hit found; no Reuters, AP, Bloomberg or AFP report; IMO table as at 10 December: 156 incidents, 26 seafarer deaths, newest row 7 December (own fetch 14:06Z). Oil: no spike (Brent Feb 89.23-91.41 on 12/09, WALTER; BZ=F $90.35 +0.72% at 09:07 ET 12/10, overnight session, own fetch.py). **Odds (mine): a launch that evening about 80%; five missiles about 35%; a merchant hull damaged by it about 15%.** Moves no mark even if confirmed |
+| Iranian claims 12/09 | IRGC Navy: two tankers exploded at a ship-to-ship transfer east of Hormuz; Artesh: one tanker hit a mine. Unnamed, CLAIM ONLY, FAL-12 NOT ENGAGED (KB-669) |
+| Jask launchers | OSINT logs launches from Jask through 12/10 (05:18Z to 13:41Z) and reports likely US strikes on Jask launchers 12/04, 12/07, 12/10; **none on record** by CENTCOM, DoD or two wires that I can find. FAL-09 not moved (40%, 2 of 5). ⚠️ If all three were put on record, the 11/29-12/12 span would hold five days and FAL-09 would CONFIRM (KB-670) |
+| JMIC | Gulf of Oman threat level raised to SUBSTANTIAL from MODERATE; Fujairah anchorage down by more than 40 ships 12/03-12/06, about 120 remain (Bloomberg 12/08 via reprints; KB-671). Risk statement, not a loss |
+| Inbox | 2 top-level + 4 WALTER (09:02 ET census) plus card 20261210-004 on arrival -> 0. ORACLE: crowd's year-end US-strike odds about 49% (12/09) vs my view to 12/15 about 15% (KB-672). COR-20261209-11 NO-OP |
+
+## December 9: due-row remainder and Riyadh
 
 Reads 14:50-14:53Z 12/09. Memo `PROME/inbox/2026-12-09_from-FALCON_due-row-12-09.md`; packet TERRY.
 
@@ -51,10 +63,10 @@ Scores retained; no vector crossed its threshold column at the 12/08 weekly revi
 
 | Vector | Score | Current State | Threshold → Next Level | Last Updated |
 |---|---:|---|---|---|
-| Hormuz status |5| Not closed: about a third of pre-war on UKMTO's basis, mostly escorted with AIS off (KB-612); PortWatch AIS-visible slice 2 of 88 on 12/06, DEEPENING. Hulls hit 12/07 (two) off Khasab; Iranian mine claims daily, none named by a neutral authority | Verified operational reopening + sustained recovery → down | December 8 (KB-654, KB-658) |
+| Hormuz status |5| Not closed: about a third of pre-war on UKMTO's basis, mostly escorted with AIS off (KB-612); PortWatch AIS-visible slice 2 of 88 on 12/06, DEEPENING. Hulls hit 12/07 (two) off Khasab; Iranian claims 12/09 (two tankers at an STS transfer, one mine) and the 12/09 Jask salvo claim UNCONFIRMED; IMO newest row 12/07; JMIC Gulf of Oman threat SUBSTANTIAL | Verified operational reopening + sustained recovery → down | December 10 (KB-668, KB-671) |
 | Iran/proxy operations |5| Houthi fire on Saudi Arabia: gas plant 12/01, Farasan 12/05-12/06, Riyadh towers 12/06 (Faisaliah) and 12/09 local (Kingdom Tower, 13 injured, Civil Defence), LPG station 12/08 (four injured), Riyadh missiles intercepted 12/07 and 12/08; IRGC and army mine claims 12/06-12/08 | One week two-sided quiet incl proxies →3 | December 9 (KB-661, KB-662) |
-| US-Iran direct kinetic |5| CENTCOM sea-drone strikes 11/29 and 12/03; FOGAS disabled 12/06 (blockade); F-16 12/04 friendly fire; no US strike on Iranian land found 12/04-12/08 (coverage only); Vance 12/07: no major combat warranted | Formal ceasefire + blockade lifted →2 | December 8 (KB-659) |
-| Energy tape |5| BZ=F $89.10 at 09:43 ET 12/09, intraday (own fetch.py); BRENT's owner fade test last run 11/4 (NOT MET). ⚠️ Not met does not mean the tape agrees with the ladder | Registered owner fade test, BRENT input | December 9 (fetch.py) |
+| US-Iran direct kinetic |5| CENTCOM sea-drone strikes 11/29 and 12/03; FOGAS disabled 12/06 (blockade); F-16 12/04 friendly fire; no US strike on Iranian land found ON RECORD 12/04-12/10 (coverage only); OSINT reports likely US strikes on Jask launchers 12/04, 12/07, 12/10, unconfirmed (KB-670); Vance 12/07: no major combat warranted | Formal ceasefire + blockade lifted →2 | December 10 (KB-670) |
+| Energy tape |5| BZ=F $90.35 (+0.72%) at 09:07 ET 12/10, overnight-session intraday (own fetch.py); no move on the 12/09 Jask claim; BRENT's owner fade test last run 11/4 (NOT MET). ⚠️ Not met does not mean the tape agrees with the ladder | Registered owner fade test, BRENT input | December 10 (fetch.py) |
 | Gulf production/bypass |5| No production-class hit established; bypass HOLDING (print 12/04); Ghawar heat never counts | Registered production rung needs IN-class facility/source | December 8 (KB-655) |
 | Diplomacy |3| Qatar MOFA names Iran for UMM SLAL, 'all necessary measures', mediation continuing; Qatar letter to the UN 12/08 calls it aggression; no summons or suspension found; no Iranian reply found (KB-651, KB-659) | Dated executed framework →2; actual breakdown event →4 | December 9 (KB-665) |
 | Shipping/insurance |5| Census 7; IMO 155 / 26 as at 8 Dec; all 5 insurance rows expired | At ceiling; no mine attribution inferred | December 8 (KB-654) |
@@ -77,6 +89,8 @@ Scores retained; no vector crossed its threshold column at the 12/08 weekly revi
 - Carried builds remain: KB-168 Yanbu proxy, baseline hot/cold split, archive-content guard, EXIT boot reader. baghdad_watch.py WITHDRAWN in code 12/1. Band re-key WQ-753 A ENCODED 11/27.
 
 ## BOTTOM LINE
+
+**December 10:** Nothing moves on my ladder (B 1 / C 14 / D 85) and nothing fired by my written rules. The claim that Iran fired at least five missiles from Jask at US-escorted ships on the evening of 12/09 is unconfirmed: one launch from Jask was logged by an open-source tracker at that exact minute, and Iran's navy says two tankers blew up at a ship-to-ship transfer, but no shipping authority, no US statement and no wire service has reported a ship hit, the IMO's confirmed list has nothing after 12/07, and oil did not move. Launches from Jask continued through the morning of 12/10, with unconfirmed reports of US strikes on the launchers. Watch: whether any of those US strikes is put on record (three on record would complete my sustained-campaign prediction, FAL-09), and whether UKMTO or the IMO names a ship hit on 12/09 or 12/10.
 
 **December 9:** Nothing moves on my ladder (B 1 / C 14 / D 85) and nothing fired by my written rules. The new fact is in Riyadh: a Houthi projectile hit the Kingdom Tower, one of the capital's best-known skyscrapers, at 01:27 local on 12/09 (late 12/08 US time), injuring 13 by Saudi Civil Defence's count, after the Houthis had told people to leave it. That is the fourth Riyadh tower hit in 17 days and the worst injury toll there since October, but it is a commercial landmark, not oil production, which is what my next rung needs. The flight hold on the afternoon of 12/08 never got an explanation and is closed. Red Sea tanker traffic is steady (79 in the week to 12/08). Watch: whether the Houthis carry out their threat against Aramco's Riyadh headquarters, and whether any strike reaches a production site.
 

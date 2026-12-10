@@ -47,3 +47,4 @@ receipt_date	correction_id	action	note
 2026-12-08T17:47Z	COR-20261207-10	APPLIED	artifact=AGENTS/FALCON/domain/vessel-incidents/VESSELS.tsv#VI-2026-0118; validation_ref=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-654; 
 2026-12-09T14:56Z	COR-20261208-20	APPLIED	artifact=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-662; validation_ref=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-661; 
 2026-12-09T14:56Z	COR-20261208-24	APPLIED	artifact=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-661; validation_ref=AGENTS/FALCON/domain/casualties/CASUALTIES.tsv#CAS-2026-046; 
+2026-12-10T14:10Z	COR-20261209-11	NO-OP	scope=FALCON never carried card 011 wording that centcom.mil was newly stopped, the stop is my own 12/05 entry and was not contacted this session (KB-668); 
