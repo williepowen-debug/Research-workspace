@@ -609,3 +609,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-09T17:11:35-05:00	SIG-W-20261209-008	acted	INBOX_WALTER	Nvidia 10-Q read at EDGAR: new neocloud capital-raising language, $118.0B guarantees -> KB-BRK-595, FLOW-BRK-012, memo and TERRY packet
 2026-12-09T17:11:35-05:00	SIG-W-20261209-009	info-only	INBOX_WALTER	Broadcom VULCAN's; HY 3.60 vs LIQUID 3.76 marker LIQUID's; close scan read, nothing fired
 2026-12-09T17:32:13-05:00	SIG-W-20261209-012	noted	INBOX_WALTER	rows 1, 9, 10, 11 -> KB-BRK-601 (BDC table matches my 12/09 file; Rowan claim unverified, SHADE owns insurer solvency); rest other desks'
+2026-12-09T20:30:23-05:00	SIG-W-20261209-016	acted	INBOX_WALTER	Nscale Monarch pause graded on the AI-lender map -> KB-BRK-602; GPU Financing Facility = Blue Owl loan (S-1/A primary); no score moved; forward view 35->45%; TERRY packet
