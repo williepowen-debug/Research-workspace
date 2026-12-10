@@ -147,3 +147,31 @@ Arithmetic re-run in python at freeze: `776,000/4 = 194,000`; trio 574,000; boun
 ## §9 — GRADE (write 2026-12-10 off this frozen card — never re-read a band)
 
 *Blank until print. Order: ① regenerate the four §4 quantities on the as-published vintage · ② grade §2 · §5a · §5b · §5c · §5d separately · ③ write into `STATUS.md` (KEY THRESHOLDS, matrix v13 if band C+ or R13-a, score, calendar) · ④ `git mv` to `docket/graded/` and build the next card the same session (w/e Dec 12, Thu 12/17 — the first print at risk in a funding lapse).*
+
+**Graded 2026-12-10 09:07 ET (`date`), LABOR on PROME wake prome-82 (D:L1475).** Primary: DOL/ETA advance release, Thu 2026-12-10 08:30 ET, `https://www.dol.gov/ui/data.pdf`, fetched through `scripts/fetch_primary.py` (client `research-bot/1.0`, HTTP 200, 540,169 B, sha256 `200151ff70864c30`), text-extracted; `--expect` 193,000 · 1,661,000 · 191,750 all FOUND. FRED ICSA / IC4WSA / CCSA agree (read 09:05 ET).
+
+**① The four quantities, regenerated on the as-published vintage (L-02):** the window did NOT revise (DOL: "the previous week's unrevised level of 181,000"; "unrevised average of 194,000"), so `R = 202,000` and the trio `574,000` stand.
+- ΔMA ✅ `(193,000 − 202,000)/4 = −2,250` = DOL's published "decrease of 2,250" exactly.
+- MA ✅ `(202,000 + 191,000 + 181,000 + 193,000)/4 = 767,000/4 = 191,750` = DOL's published MA.
+- T-01 bound re-solved `1,000,000 − 574,000 = 426,000`, unchanged.
+- R13-c minimum: FRED IC4WSA, the 52 weeks w/e 2025-12-06 to 2026-11-28 (52 observations), minimum **194,000 (w/e 2026-11-28)**, unchanged.
+
+**② Grades, each axis separately:**
+
+| Axis | Print | Cell | Assignment applied |
+|---|---|---|---|
+| §2 single print | **193,000** | **B** (186,000–229,000) | **NO ACTION.** Kill B does not advance: **1 of 5 stands, not advanced.** Whether this band-B print resets it to 0 is the question the letter does not answer (flagged 12/3, not decided here; it becomes live only if a later print is ≤185,000) |
+| §5a T-01 MA axis | 193,000 | **T01-a** (≤426,000) | MA 191,750 ≤ 250,000 ⇒ T-01 does not fire; `250,000 − 191,750 = 58,250` away |
+| §5b v13 run | 193,000 | **V13-a** (≤199,000) | trailing w/e Nov 28 still 181,000 (unrevised) ⇒ run **2 → 3**, record only, no score change |
+| §5c CC w/e Nov 28 | **1,661,000** | **CC-1** (<1,750,000) | w/e Nov 21 revised 1,730,000 → **1,712,000**, still <1,750,000 ⇒ run **2 → 3**, record only. `1,750,000 − 1,661,000 = 89,000` inside |
+| §5d R13-c | MA 191,750 | **R13-b** | `rel = 191,750 / 194,000 = 0.98840` < 1.15 ⇒ no action |
+
+**Score: no vector moves; total stays 24/80.** T-02 `300,000 − 193,000 = 107,000` away.
+
+**§4 holiday line, checked against the print (record, not attribution):** the post-Thanksgiving rise was `193,000 − 181,000 = +12,000`, under the 15,000–19,000 range of the four late-Thanksgiving years read (n = 4, revised data). NSA rose 82,175 where the seasonal factors expected 65,524 (DOL), so the SA rise came from a larger-than-normal NSA rebound. NSA 264,267 vs 314,915 in the comparable 2025 week: `264,267 / 314,915 − 1 = −16.1%`. No holiday story is attributed either way. WARN: Workday 142 ⇒ `142 / 193,000 = 0.07%` of the week, state-level only (L-08).
+
+**Other release lines (record):** insured unemployment rate 1.1% (w/e Nov 28, unchanged); CC 4-week MA 1,712,750; UCFE initial claims 521 (w/e Nov 28, −360); no state on Extended Benefits. State comments for w/e Nov 28 (holiday week): largest decreases California −13,941, Texas −5,145.
+
+**My unscored forward view (12/4 PROME memo) against the print:** I said about 195,000–201,000 and an MA near 193,000; the print was 193,000, `195,000 − 193,000 = 2,000` below the low end, and the MA 191,750. Direction right, range missed low by 2,000. The 215,000–230,000 alternative (my roughly 1 in 10) did not occur.
+
+**③ Written into STATUS 2026-12-10 · ④ moved to `docket/graded/` this session; next card `docket/GRADING_CARD_20261217_claims.md`.**
