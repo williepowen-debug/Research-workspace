@@ -262,3 +262,15 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-06T03:00Z	SIG-W-20261204-010	noted	INBOX_WALTER	Mine: row 2 Nagel and Radev hike talk -> KB-HANS-247 (T-11 not near: EUR/USD 1.0813 [12/04 bar], 3.1 figures above 1.05); row 3 Europe power 4-year high on a cold snap -> KB-HANS-246; row 7 European yields fell after payrolls -> KB-HANS-244. Rest not mine
 2026-12-06T03:00Z	SIG-W-20261205-004	noted	INBOX_WALTER	Mine: row 6 Druzhba restart and 20+ nations to step up shadow-fleet boardings -> KB-HANS-251; row 7 Moscow summons UK and French envoys -> KB-HANS-251; row 17 UK state pension sites back online after a cyberattack -> KB-HANS-248. Rest not mine
 2026-12-06T03:00Z	SIG-W-20261205-007	noted	INBOX_WALTER	Mine: row 13 French yields fall on Lisnard -> KB-HANS-243; row 9 Greece tax site offline (cyberattack) -> KB-HANS-248. Principal Financial outage is US (CYPHER, SHADE). Rest not mine
+2026-12-10T16:43Z	SIG-W-20261206-003	noted	INBOX_WALTER	Mine: row 3 Moulin 'hike probably necessary' -> KB-HANS-255 (T-04 graded at the 12/17 release). Rest not mine
+2026-12-10T16:43Z	SIG-W-20261207-002	noted	INBOX_WALTER	Mine: row 5 Nagel 'shouldn't come as a surprise', Bank of France chief on another hike -> KB-HANS-255. Rest not mine
+2026-12-10T16:43Z	SIG-W-20261207-004	noted	INBOX_WALTER	Mine (info): row 3 Greece tax portal cyberattack, unverified -> KB-HANS-258 combo:europe-operational-disruption. Rest not mine
+2026-12-10T16:43Z	SIG-W-20261207-010	noted	INBOX_WALTER	Mine (info): Pumping Station 10 Houthi claim, no Saudi or Aramco word -> KB-HANS-259, HANS-T-15 leg (a) NOT-MET. Rest not mine
+2026-12-10T16:43Z	SIG-W-20261207-011	noted	INBOX_WALTER	Not mine: US HY 3.55 [12/04] used only as the US leg beside euro HY in KB-HANS-260
+2026-12-10T16:43Z	SIG-W-20261208-008	noted	INBOX_WALTER	Mine: Umm Slal hit, Qatar MOFA blames Iran, no export pause, Ras Laffan trains back 2029 -> KB-HANS-254 (TTF +6.6% on the day, 12/09 gave most back). Rest not mine
+2026-12-10T16:43Z	SIG-W-20261208-009	noted	INBOX_WALTER	Mine: row 6 AfD first state premier -> KB-HANS-257 combo:europe-politics-defence; row 1 Pentagon Europe troop pull (repeat) -> KB-HANS-257. Rest not mine
+2026-12-10T16:43Z	SIG-W-20261208-020	noted	INBOX_WALTER	Mine (info): Riyadh tower hits confirmed by the Saudi side; commercial buildings, not energy assets -> KB-HANS-259. Rest not mine
+2026-12-10T16:43Z	SIG-W-20261208-022	noted	INBOX_WALTER	Mine: row 17 'EU gas storage retreat leaves Europe exposed to LNG prices' -> KB-HANS-261; row 10 ECB frontier-AI cyber review -> KB-HANS-258. Rest not mine
+2026-12-10T16:43Z	SIG-W-20261208-024	noted	INBOX_WALTER	Mine (info): Kingdom Tower 12/9, Khamis Mushait gas station -> KB-HANS-259; no production asset named. Rest not mine
+2026-12-10T16:43Z	SIG-W-20261209-003	noted	INBOX_WALTER	Mine: row 4 Sidi Kerir restart -> KB-HANS-259; row 15 Reuters poll unanimous, Nagel -> KB-HANS-255. Rest not mine
+2026-12-10T16:43Z	SIG-W-20261209-012	noted	INBOX_WALTER	Mine: row 24 ECB poll and AfD -> KB-HANS-255, KB-HANS-257; row 13 Hargreaves Lansdown (title) -> KB-HANS-258. Rest not mine

@@ -20,6 +20,20 @@ This is the twin of the 2026-09-05 `DISPATCH_LOG.md` split: **a whole CATEGORY m
 
 ---
 
+## 🆕 SESSION 2026-12-10 (hans-1210) — Will's catch-up; CATO review; "go" 12/10
+
+- **Boot:** rc1; R1 rc1 → five NO-OP receipts → rc0 (the CLI refused `;` in `--scope` again; commas passed). `git pull --rebase` refused by other desks' dirty files; nothing stashed, 0 behind origin.
+- **Punch list first** (`research/2026-12-10_CATCHUP_PUNCHLIST.md`). It said "no re-mark rule exists"; **wrong** — WQ-112 permits dated pre-resolution marks (`FORGE/PREDICTION_DISCIPLINE.md` § Grading & re-marking). CATO caught it; struck in place. Also from CATO: "near-certain miss" on `HNS-12` was too strong → recast as a same-window base rate (2 of 5 years, `KB-261`), and no blanket renewal of the bank facts.
+- **Re-marks (WQ-112 form, `asmade_audit` SAME 12 / MISMATCH 0):** HNS-13 70→88, HNS-11 75→95, HNS-08 70→97, HNS-12 45→15, HNS-15 55→35, HNS-16 35→10; HNS-07's 10/21 mark put into the same form. All six moved WITH the current trend — the calibration bias this desk already names.
+- **Reconcile defects caught by doc_audit, not by re-reading:** 13 findings on the first run (VX-4.03, 3.07, 3.09 left behind; KB-244/246 still asserting old values; KB-255 quoting the old 137.5; C3 registry-vs-VX mismatches), then one (STATUS:31) cleared by the rewrite. KB-253 shipped with two unsourced background claims and a hand-typed stamp; relabelled and re-stamped from `date`.
+- **Feeds:** the first live run of `policy_gap()` mixed FRED's 12/09 row with the ECB's 12/10 row ("latest vs latest"). Now same-date legs only, with a test. AGSI on a weekday: newest gas day 12/08 = D+2 (one observation).
+- **Search helper vs primary:** on Umm Slal the helper's snippets conflicted with FALCON's primary reads (mofa.gov.qa, UKMTO 237); the primary governs.
+- **Shared-index sweep:** my 14 `git mv` inbox moves were staged and swept into SAM's commit `999ca79ee7` before I committed. Renames only; not rewritten. Lesson: stage and commit in the same command.
+- **KB housekeeping:** 20 expired rows dispositioned one by one: 9 re-dated with a stated reason (Q3 bank results until Q4; ECB private-credit figures pending the Nov FSR check, owed #51), 11 retired or superseded; `KB-262` is the current bank read replacing `KB-024`'s Q2-based claim.
+- **doc_audit C6** prints the charter at 75% of 32,550 B, but the root rule sets 50,000 B for desk charters; informational, not a finding — the audit's constant predates the exception.
+
+---
+
 ## 🆕 SESSION 2026-11-29 (hans-1129) — PROME catch-up launch on Will's word of 11/29 01:07 ET (prome-e3)
 
 - **No pull, no push** (PROME's brief: several desks in one checkout). Boot rc1; corrections rc1 → 5 receipted → rc0. The corrections CLI refused two `--scope` values for a semicolon, a third time; full stops passed.

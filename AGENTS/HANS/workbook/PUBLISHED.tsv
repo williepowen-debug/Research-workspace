@@ -249,3 +249,19 @@ GERMAN_SERVICES_PMI	55.1	2026-12-03	CURRENT - Nov FINAL (flash 54.0), S&P via TE
 GERMAN_COMPOSITE_PMI	55.9	2026-12-03	CURRENT - Nov FINAL (flash 55.0), S&P via TE, read 12/05; T-03 basis. Supersedes 53.4 [Oct final].	
 SPAIN_GERMANY_10Y_SPREAD_BP	54.5	2026-12-04	CURRENT cross-check - TE Spain 3.7695 - Bund 3.2248 [12/04]; ECB monthly Oct 65.0 governs VX-HANS-3.03. Supersedes 53.7 [11/30].	VX-HANS-3.03
 EURO_HY_OAS_BP	351	2026-12-03	CURRENT - ICE BofA via FRED BAMLHE00EHYIOAS 12/03 (US HY 348 same day). Supersedes 359 [11/27].	HANS-T-14
+GERMAN_10Y_BUND_PCT	3.1486	2026-12-10	CURRENT - TE GDBR10 INTRADAY 12/10 (not the session's last quote), read 12/10; i-i Bund leg 3.17 [12/09]. Supersedes 3.2248 [12/04].	VX-HANS-3.05
+UK_10Y_GILT_PCT	5.1130	2026-12-10	CURRENT - TE GUKG10 INTRADAY 12/10. Supersedes 5.1774 [12/04].	VX-HANS-3.06
+UK_30Y_GILT_PCT	5.5580	2026-12-10	CURRENT - TE GUKG30 INTRADAY 12/10. Supersedes 5.6216 [12/04].	VX-HANS-3.08
+TTF_FRONT_MONTH_EUR_MWH	77.99	2026-12-10	CURRENT - TTFF27.NYM Yahoo bar 12/10 (intraday, vendor last). Closes since: 74.51 [12/07], 79.44 [12/08], 75.95 [12/09]. Supersedes 80.20 [12/04].	VX-HANS-8.01
+EU_STORAGE_FILL_PCT	59.39	2026-12-08	CURRENT - GIE AGSI+ gas day 12/08. Supersedes 61.89 [gas day 12/04].	VX-HANS-8.02
+EU_STORAGE_GAP_TO_5YR_NORM_PP	-20.14	2026-12-08	CURRENT - GIE AGSI+ gas day 12/08, mean norm 79.53 (median basis -22.65). Supersedes -19.47 [gas day 12/04].	VX-HANS-8.07
+GERMANY_STORAGE_FILL_PCT	45.98	2026-12-08	CURRENT - GIE AGSI+ country=DE gas day 12/08 (HNS-15 input). First row in this ledger; predecessor carried in STATUS 52.99 [gas day 11/27].	
+FRANCE_10Y_OAT_PCT	4.47	2026-12-09	CURRENT - ideal-investisseur OAT leg 12/09 (under 4.50 since 12/07). Supersedes 4.57 [12/04].	VX-HANS-3.02
+FRANCE_GERMANY_10Y_SPREAD_BP	129.5	2026-12-09	CURRENT - ideal-investisseur daily row 12/09 (governing basis). Supersedes 132.8 [12/04].	VX-HANS-3.02
+ITALY_10Y_BTP_PCT	4.18	2026-12-10	CURRENT - TE GBTPGR10 INTRADAY 12/10. Supersedes 4.2362 [12/04].	VX-HANS-3.01
+ITALY_GERMANY_10Y_SPREAD_BP	103.1	2026-12-10	CURRENT - TE-derived intraday 4.18 - 3.1486 [12/10]. Supersedes 101.1 [12/04].	VX-HANS-3.01
+SPAIN_GERMANY_10Y_SPREAD_BP	55.6	2026-12-10	CURRENT cross-check - TE intraday 3.705 - 3.1486 [12/10]; ECB monthly Nov 59.5 governs VX-HANS-3.03. Supersedes 54.5 [12/04].	VX-HANS-3.03
+EURUSD	1.08	2026-12-10	CURRENT - Yahoo EURUSD=X bar 12/10, fetch.py rounds to 2dp. Supersedes 1.0813 [12/04].	VX-HANS-2.01
+FED_ECB_DEPOSIT_DIFFERENTIAL_BP	162.5	2026-12-10	CURRENT - Fed 4.00-4.25 announced 12/09, EFFECTIVE 12/10 (Fed implementation note) midpoint 4.125 minus ECB deposit 2.50; FRED DFEDTARL/U still 3.75/4.00 at the 12/09 observation (own pull 12/10). Supersedes 137.5 [11/27]. Back to 137.5 if the ECB hikes 25bp on 12/17.	HANS-T-04
+EURO_HY_OAS_BP	359	2026-12-08	CURRENT - ICE BofA via FRED BAMLHE00EHYIOAS 12/08 (US HY 360 same day). Supersedes 351 [12/03].	HANS-T-14
+EURO_STOXX_BANKS_SX7E	280.67	2026-12-10	CURRENT - own pull SX7E.Z bar 12/10. Supersedes 313.44 [09/18] in this ledger (STATUS carried 280.09 [12/04]).	VX-HANS-5.01
