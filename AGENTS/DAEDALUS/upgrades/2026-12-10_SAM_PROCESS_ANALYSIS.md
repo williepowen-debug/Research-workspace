@@ -23,6 +23,8 @@ SAM's core routine works: every session writes its state back, the calendar and 
 | 9 | One board card sat unlogged | `inbox/WALTER/SIG-W-20261210-006.md` arrived 09:25 ET in the commit that carried -007; `board_log.tsv` has 0 rows for it at 11:36 ET | WALTER's routing record | SAM logs it at its next step | SAM |
 | 10 | `docket/CALENDAR.md` is 172 B under the read cap | 32,378 B vs 32,550 B (12/10). SAM reads only its forward rows, so this is not a breach | None today | Prune resolved rows at the next KOYOMI run | SAM |
 
+**Correction to finding 5 (a) and (b), 2026-12-10 11:42 ET:** PROME confirmed that the skipped pulls and absent pushes are its launch terms, not a SAM defect. Its common brief for a day when other desks share the checkout says "Do not pull and do not push; PROME pushes for everyone" (`PROME/reports/2026-12-10_thursday-due-rows/BRIEF.md:30`, read by DAEDALUS). SAM's charter lines 40 and 94 stand for a session Will launches from `AGENTS/SAM`. The open part is one optional sentence in SAM's charter saying a launch brief may suspend both; that edit is SAM's own. The METSUKE question is WILL_QUEUE row 887 (PROME, 12/10). SAM logged the WALTER card (finding 9) at 11:41 ET (9d9f6d6781).
+
 ## What works (with the measure)
 
 | Process | Evidence |
