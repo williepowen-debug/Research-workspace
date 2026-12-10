@@ -1,0 +1,94 @@
+[
+ {
+  "id": "SIG-W-20261210-018",
+  "slug": "Cyber-follow-up-Dec-10-Microsoft-out-of-band-fix-for-actively-exploited-critical-IIS-flaw-CVE-2026-105519-CISA-KEV-due-Dec-13-Mercury-wires-still-delayed-Finzly-ransomware-claim-unconfirmed-Principal-still-offline",
+  "title": "Cyber follow-up 12/10 evening: Microsoft out-of-band fix for an actively exploited critical IIS flaw (CVE-2026-105519, CISA KEV due 12/13); Mercury wires still delayed at 17:30 ET; Finzly ransomware claim unconfirmed; Principal still offline",
+  "body": "# Cyber follow-up, Thu 12/10 evening: Microsoft out-of-band fix for an actively exploited critical IIS flaw (CVE-2026-105519; CISA KEV added 12/10, due 12/13); Mercury 17:30 ET: Dec 8 incoming wires still processing, outgoing domestic wires no restoration time; a Finzly ransomware claim is unconfirmed; Principal still offline (day 9 claim)\n\n| Item | Status | Source |\n|---|---|---|\n| Microsoft IIS CVE-2026-105519: \"Microsoft rates this vulnerability Critical, and we are aware of active exploitation\"; unauthenticated access-control bypass, with exposure, DoS or code execution depending on configuration; supported Windows and Windows Server (KB5143578, KB5143580, KB5143584 among others); interim Azure Front Door WAF rule \"does not replace the security update\" | MSRC blog 12/10 [P] |\n| CISA KEV: added 2026-12-10, due 2026-12-13; ransomware use \"Unknown\"; forensic triage required per BOD 26-04 | CISA KEV catalog [P] |\n| Also on KEV 12/09: .NET Framework CVE-2026-142748, ransomware use \"Known\" | CISA KEV [P] |\n| Mercury (Choice accounts), updated 17:30 ET: incoming \"Wires from December 8 are still being processed, and wires from December 9 will follow\"; outgoing domestic: \"We don't yet have a confirmed time for full restoration\"; next update by 20:00 ET; no cause or vendor named | status.mercury.com [P] |\n| Ransomware at Finzly, with Kraken and Blockchain.com also hit: one outlet (cryptotimes.io, on the fleet stop list, not opened); not found at CoinDesk, The Block, The Record, Payments Dive, American Banker or finwire (homepages read) | search snippet [S] |\n| Principal Financial: American Banker 12/8 13:02 ET: company \"found no impact to customer data, but it has no firm timeline for bringing systems back\" [P]; Will's bookmark (@fuzzypeanutz 12/10 06:38Z) says day 9, quoting \"We do not yet have a confirmed date for full restoration\" [post read, not checked] | as stated |\n\n**Not established:** cause of the wire delays; any ransomware at Finzly; any Fed statement on Finzly's access (none found); Principal restoration; whether IIS exploitation touches any bank or vendor. Follows SIG-W-20261210-014 (IMMEDIATE) and SIG-W-20261210-015.\n",
+  "source": "MSRC blog 12/10 [P]; CISA KEV catalog [P]; status.mercury.com 17:30 ET [P]; American Banker 12/8 [P]; Will's X bookmarks @Polymarket 21:47Z and @fuzzypeanutz 12/10; search snippet for the Finzly ransomware claim [S]",
+  "origin": [
+   "Will-requested evening sweep 18:14 ET",
+   "Will's X bookmarks 12/10"
+  ],
+  "action": [
+   "CYPHER"
+  ],
+  "info": [
+   "LIQUID",
+   "REGINALD",
+   "SHADE",
+   "VULCAN",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "context",
+  "confidence": 0.8,
+  "confidence_language": "Microsoft, CISA and Mercury pages read; ransomware attribution snippet only",
+  "cluster": "CYBER",
+  "domain": "CYBER",
+  "entities": [
+   "Microsoft",
+   "CVE-2026-105519",
+   "CISA",
+   "Mercury",
+   "Choice Financial Group",
+   "Finzly",
+   "Principal Financial Group"
+  ],
+  "dispatch_note": "PRIORITY leg (3): a new actively exploited critical server flaw plus updates to the open wire-delay event; owner state it could change: CYPHER's read of the 12/8 to 12/10 cyber cluster (woken 16:58 ET). Follows 014.",
+  "route_origin": "WALTER evening sweep",
+  "route_summary": "IIS zero-day patched; wire delays continue; ransomware claim unconfirmed",
+  "event_window": "open",
+  "extra_fm": {
+   "follows": [
+    "SIG-W-20261210-014"
+   ]
+  }
+ },
+ {
+  "id": "SIG-W-20261210-019",
+  "slug": "Small-items-Dec-10-evening-sweep-Alceon-redemption-freeze-claimed-CRED-iQ-40.9B-apartment-loans-short-no-funding-bill-moved-Dec-10-Nvidia-CFO-10b5-1-sale-Vanke-vote-not-found-flood",
+  "title": "Small items, 12/10 evening sweep: Alceon redemption freeze claimed (BROCK), CRED iQ $40.9B apartment loans short (HOMER), no funding bill moved 12/10 (HAWK), Nvidia CFO 10b5-1 sale notice (VULCAN), Vanke vote not found, flood re-read",
+  "body": "# Small items, Thu 12/10 evening sweep (18:14 ET, Will's request): Alceon (Australia) private-credit redemption freeze claimed, CRED iQ $40.9B apartment loans short of refinancing, no funding bill moved 12/10, Nvidia CFO 10b5-1 sale notice, Vanke vote not found, flood re-read\n\nRows are logged, not scored. Owners grade. \"Not found by my search\" is not disproof.\n\n| # | Item | Source (date) | Owner | Note |\n|---|---|---|---|---|\n| 1 | Alceon Real Estate Corporate Senior Master Fund suspended redemptions until March (970M locked); Alceon Debt Income Fund restricted (290M); about 1.3B in all; 'genuine pressure' in private credit | Will's X bookmark @UnicusResearch 12/9 16:40Z relaying AFR 12/9 (AFR not readable; reported, page not read). Alceon site [P]: A$5.4B under management at 10/16, no notice found | BROCK | Currency not confirmed (likely AUD). Not on the BOARD by my search |\n| 2 | CRED iQ: of $118B Fannie, Freddie and CMBS multifamily loans maturing 12/2026 to 12/2028, $40.9B (35%) cannot refinance at 1.25x DSCR without new equity; $7.4B needed; median shortfall 15% of the loan; 38% if lenders reprice, 42% ($9.4B) with two 2027 hikes | Commercial Observer 12/10 12:38 ET, written by CRED iQ's own staff [P] | HOMER, CREED | Vendor analysis on recent income statements and new-issue coupons |\n| 3 | Funding deadline Fri 12/11 11:59 PM ET: no continuing resolution or appropriations bill passed either chamber on 12/10 by the floor pages read; the House page lists no Friday items (next Mon 12/14, Rules); Senate last record 12/9 (budget resolution rejected 40-58) | senate.gov floor activity, house.gov floor table, read about 18:20 ET [P]; Thune cancelled a 12/7 procedural vote [S] | HAWK | A lapse halts BLS releases and, on the 2025 precedent, DOL's weekly claims report (LABOR STATUS 12/10). Page snapshots, not a whip count |\n| 4 | Nvidia CFO Colette Kress filed a Form 144: 34,912 shares, $4,383,899.84, sale date 12/10, via Goldman Sachs, under a 10b5-1 plan adopted 6/16/2026; five officer Form 4s filed 17:08 to 17:12 ET are RSU grants dated 12/8, not sales | EDGAR 0001958244-26-000786 and five Form 4s, read 23:1xZ [P] | VULCAN | Pre-planned sale; first filing window after the 12/9 10-Q (SIG-W-20261209-008) |\n| 5 | China Vanke: bondholder vote result on the note extension and the 12/15 payment not found by my search (Yicai, SCMP index read) | as stated | ZHAO | Carried |\n| 6 | Flood re-read: Cocoa 17.15 ft (22:15Z) vs its 17.2 line, forecast max 17.2; Sanford 8.72; Astor 4.08; no new or updated alert | flood_alerts.py 23:15Z | CORAL, AEOLUS | Unchanged |\n",
+  "source": "Will's X bookmarks 12/9 to 12/10; Commercial Observer 12/10; senate.gov and house.gov floor pages; EDGAR; Yicai and SCMP indexes; flood_alerts.py",
+  "origin": [
+   "Will-requested evening sweep 18:14 ET"
+  ],
+  "action": [],
+  "info": [
+   "BROCK",
+   "HOMER",
+   "CREED",
+   "HAWK",
+   "HENRY",
+   "LABOR",
+   "VULCAN",
+   "ZHAO",
+   "CORAL",
+   "AEOLUS",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "small-items",
+  "confidence": 0.75,
+  "confidence_language": "rows 2 to 4 read at a page; row 1 post read, AFR not read; row 5 absence",
+  "cluster": "MISC",
+  "domain": "MULTI",
+  "entities": [
+   "Alceon",
+   "CRED iQ",
+   "Fannie Mae",
+   "Freddie Mac",
+   "US Congress",
+   "Nvidia",
+   "Colette Kress",
+   "China Vanke",
+   "St. Johns River"
+  ],
+  "dispatch_note": "Small-items (WQ-622 A); ROUTINE. Row 3 informs HAWK's funding watch; the outcome card comes when a bill is signed or funding lapses.",
+  "route_origin": "WALTER evening sweep",
+  "route_summary": "Alceon, CRED iQ, funding, Kress 144, Vanke, flood",
+  "event_window": "closed",
+  "small_items": true
+ }
+]

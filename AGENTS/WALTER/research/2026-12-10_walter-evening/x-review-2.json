@@ -1,0 +1,35 @@
+{
+ "schema": 2,
+ "staged_at": 1796944503.7383626,
+ "items": [
+  {
+   "id": "2130704070394392830",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261210-019-Small-items-Dec-10-evening-sweep-Alceon-redemption-freeze-claimed-CRED-iQ-40.9B-apartment-loans-short-no-funding-bill-moved-Dec-10-Nvidia-CFO-10b5-1-sale-Vanke-vote-not-found-flood.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131081179038159280",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261210-019-Small-items-Dec-10-evening-sweep-Alceon-redemption-freeze-claimed-CRED-iQ-40.9B-apartment-loans-short-no-funding-bill-moved-Dec-10-Nvidia-CFO-10b5-1-sale-Vanke-vote-not-found-flood.md",
+   "ask_user": null
+  },
+  {
+   "id": "2130915109539033361",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261210-018-Cyber-follow-up-Dec-10-Microsoft-out-of-band-fix-for-actively-exploited-critical-IIS-flaw-CVE-2026-105519-CISA-KEV-due-Dec-13-Mercury-wires-still-delayed-Finzly-ransomware-claim-unconfirmed-Principal-still-offline.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131143881781567935",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261210-018-Cyber-follow-up-Dec-10-Microsoft-out-of-band-fix-for-actively-exploited-critical-IIS-flaw-CVE-2026-105519-CISA-KEV-due-Dec-13-Mercury-wires-still-delayed-Finzly-ransomware-claim-unconfirmed-Principal-still-offline.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "d8d685c3f97541169bbf3ea8b7d2961a"
+}

@@ -1,46 +1,38 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-10T21:54:56Z",
-  "items": 6,
+  "checked_at": "2026-12-10T23:19:10Z",
+  "items": 4,
   "scan": {
-    "checked_at": "2026-12-10T21:47:36Z",
-    "head_checked_at": "2026-12-10T21:47:35Z",
+    "checked_at": "2026-12-10T23:15:03Z",
+    "head_checked_at": "2026-12-10T23:15:03Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 3
+    "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 6
+    "fully_read": 4
   },
   "dispositions": {
     "FOLD": 3,
-    "DISPATCH": 3
+    "DISPATCH": 1
   },
   "follow_ups": [
     {
-      "id": "2131055695541801355",
-      "ref": "BOARD/SIG-W-20261210-016-Small-items-Dec-10-evening-FR2004-long-end-fell-Delaware-Life-cut-to-BBB-plus-three-named-CRE-foreclosure-cases-Atlanta-apartments-TSMC-China-halt-QQQ-analog-Speaker-Johnson-Russia-fuel-flood-re-read-date-trap.md"
+      "id": "2130704070394392830",
+      "ref": "BOARD/SIG-W-20261210-019-Small-items-Dec-10-evening-sweep-Alceon-redemption-freeze-claimed-CRED-iQ-40.9B-apartment-loans-short-no-funding-bill-moved-Dec-10-Nvidia-CFO-10b5-1-sale-Vanke-vote-not-found-flood.md"
     },
     {
-      "id": "2131049958505939226",
-      "ref": "BOARD/SIG-W-20261210-016-Small-items-Dec-10-evening-FR2004-long-end-fell-Delaware-Life-cut-to-BBB-plus-three-named-CRE-foreclosure-cases-Atlanta-apartments-TSMC-China-halt-QQQ-analog-Speaker-Johnson-Russia-fuel-flood-re-read-date-trap.md"
+      "id": "2131081179038159280",
+      "ref": "BOARD/SIG-W-20261210-019-Small-items-Dec-10-evening-sweep-Alceon-redemption-freeze-claimed-CRED-iQ-40.9B-apartment-loans-short-no-funding-bill-moved-Dec-10-Nvidia-CFO-10b5-1-sale-Vanke-vote-not-found-flood.md"
     },
     {
-      "id": "2131083623281672333",
-      "ref": "BOARD/SIG-W-20261210-015-State-unemployment-insurance-systems-hit-by-AI-assisted-attacks-in-at-least-17-states-since-Dec-4-nine-portals-offline-Maryland-no-new-claims-state-payrolls-hit-DOL-criminal-investigation-Cyber-Command-breach-reported.md"
+      "id": "2130915109539033361",
+      "ref": "BOARD/SIG-W-20261210-018-Cyber-follow-up-Dec-10-Microsoft-out-of-band-fix-for-actively-exploited-critical-IIS-flaw-CVE-2026-105519-CISA-KEV-due-Dec-13-Mercury-wires-still-delayed-Finzly-ransomware-claim-unconfirmed-Principal-still-offline.md"
     },
     {
-      "id": "2131066370729124047",
-      "ref": "BOARD/SIG-W-20261210-015-State-unemployment-insurance-systems-hit-by-AI-assisted-attacks-in-at-least-17-states-since-Dec-4-nine-portals-offline-Maryland-no-new-claims-state-payrolls-hit-DOL-criminal-investigation-Cyber-Command-breach-reported.md"
-    },
-    {
-      "id": "2131076627899502987",
-      "ref": "BOARD/SIG-W-20261210-015-State-unemployment-insurance-systems-hit-by-AI-assisted-attacks-in-at-least-17-states-since-Dec-4-nine-portals-offline-Maryland-no-new-claims-state-payrolls-hit-DOL-criminal-investigation-Cyber-Command-breach-reported.md"
-    },
-    {
-      "id": "2131030169032729074",
-      "ref": "BOARD/SIG-W-20261210-016-Small-items-Dec-10-evening-FR2004-long-end-fell-Delaware-Life-cut-to-BBB-plus-three-named-CRE-foreclosure-cases-Atlanta-apartments-TSMC-China-halt-QQQ-analog-Speaker-Johnson-Russia-fuel-flood-re-read-date-trap.md"
+      "id": "2131143881781567935",
+      "ref": "BOARD/SIG-W-20261210-018-Cyber-follow-up-Dec-10-Microsoft-out-of-band-fix-for-actively-exploited-critical-IIS-flaw-CVE-2026-105519-CISA-KEV-due-Dec-13-Mercury-wires-still-delayed-Finzly-ransomware-claim-unconfirmed-Principal-still-offline.md"
     }
   ],
   "requests": []

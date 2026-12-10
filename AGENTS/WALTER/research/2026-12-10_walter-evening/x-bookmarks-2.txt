@@ -1,0 +1,30 @@
+X-BOOKMARK scan — Will's new bookmarks
+================================================================
+
+Fetched 4 new bookmark ID(s) in this scan segment; see the review/coverage receipt below.
+
+[media] 1 image(s) saved under /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache (gitignored; open them to read charts)
+
+[NEW bookmarks to ROUTE — 4]  source: x-bookmark  (Will-originated — do not kill on Novelty without reading the body)
+
+  1. 2130704070394392830  @UnicusResearch  2026-12-09T16:40:11.000Z  [DIG: link]
+     │ 🚩Alceon suspends redemptions amid 'genuine pressure' in private credit.   The Alceon Real Estate Corporate Senior Master Fund has suspended redemptions until MARCH. $970 million locked away.   The Alceon Debt Income Fund is also restricted. A further $290 million locked away.   $1.3 billion of client assets are now restricted until MARCH!   https://t.co/Fl32IYLrnL
+     🔗 https://www.afr.com/markets/debt-markets/alceon-suspends-redemptions-amid-genuine-pressure-in-private-credit-20261209-p61l0g
+
+  2. 2131081179038159280  @commobserver  2026-12-10T17:38:41.000Z  [DIG: link, pointer]
+     │ Fed’s Latest Hike Leaves $40.9 Billion of Apartment Loans Needing New Capital https://t.co/9c1OEiwQt5
+     🔗 https://trib.al/fqzf6D5
+
+  3. 2130915109539033361  @fuzzypeanutz  2026-12-10T06:38:47.000Z  [DIG: media]
+     │ 🚨 DAY 9: Principal Financial 401(k) customers are STILL locked out of their retirement accounts.  The website, app, portals and call centers have been down since Dec. 2 after "suspicious activity."  When's it back? Principal's own answer: "We do not yet have a confirmed date for full restoration."  Their plans cover 11.3 million savers, two weeks before Christmas.  Still locked out? Drop a 👇
+     🖼  photo: https://pbs.twimg.com/media/HZKH-xCW0AAZ7Bt.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-10/2130915109539033361_1.jpg
+
+  4. 2131143881781567935  @Polymarket  2026-12-10T21:47:50.000Z
+     │ BREAKING: Microsoft issues emergency security update to fix a critical Windows vulnerability that hackers are “actively exploiting.”
+
+
+Bookmark receipt — 2026-12-10T23:15:03Z
+Fetched 4 item(s); review is not yet recorded.
+Returned traversal complete through its recorded head check; this is not owner consumption or a remote snapshot guarantee.
+Latest head check: 2026-12-10T23:15:03Z
+After routing: create --review-template <new-file.json>, fill read states/dispositions, then --mark --review <file.json>.

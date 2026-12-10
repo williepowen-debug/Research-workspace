@@ -1,0 +1,23 @@
+== 0001958244-26-000786 https://www.sec.gov/Archives/edgar/data/1045810/000195824426000786/primary_doc.xml
+ 144 ['Colette Kress', '\n            '] []
+== 0001243821-26-000009 https://www.sec.gov/Archives/edgar/data/1045810/000124382126000009/wk-form4_1796940724.xml
+ owner ['GAWEL SCOTT'] title ['Principal Accounting Officer'] dir ['0']
+  ND ['2026-12-08'] ['A'] [] [] ['A'] after ['58791']
+  ND ['2026-12-08'] ['A'] [] [] ['A'] after ['130951']
+  fn ['The restricted stock units (&quot;RSUs&quot;) shall vest as to 12.5% of the shares on March 17, 2027 and 12.5% of the shares every three months thereafter, such that the shares are fully vested on approximately the two (2) year anniversary of the date of grant.', 'The shares represent RSUs that were received as an award, for no consideration.', 'The RSUs shall vest as to 6.25% of the shares on March 17, 2027 and 6.25% of the shares every three months thereafter, such that the shares are fully vested on approximately the four (4) year anniversary of the date of grant.']
+== 0001696841-26-000018 https://www.sec.gov/Archives/edgar/data/1045810/000169684126000018/wk-form4_1796940679.xml
+ owner ['Teter Timothy S.'] title ['EVP, General Counsel and Sec'] dir ['0']
+  ND ['2026-12-08'] ['A'] [] [] ['A'] after ['358215']
+  fn ['The restricted stock units (&quot;RSUs&quot;) shall vest as to 12.5% of the shares on March 17, 2027 and 12.5% of the shares every three months thereafter, such that the shares are fully vested on approximately the two (2) year anniversary of the date of grant.', 'The shares represent RSUs that were received as an award, for no consideration.', 'Shares held by The Horne Teter Family Living Trust, dated 02/01/2019, of which the Reporting Person is trustee.']
+== 0001283854-26-000012 https://www.sec.gov/Archives/edgar/data/1045810/000128385426000012/wk-form4_1796940636.xml
+ owner ['Shoquist Debora'] title ['EVP, Operations'] dir ['0']
+  ND ['2026-12-08'] ['A'] [] [] ['A'] after ['389405']
+  fn ['The restricted stock units (&quot;RSUs&quot;) shall vest as to 12.5% of the shares on March 17, 2027 and 12.5% of the shares every three months thereafter, such that the shares are fully vested on approximately the two (2) year anniversary of the date of grant.', 'The shares represent RSUs that were received as an award, for no consideration.', 'The shares are held by the Debora C. Shoquist Revocable Living Trust, of which the Reporting Person is a trustee.']
+== 0002152188-26-000009 https://www.sec.gov/Archives/edgar/data/1045810/000215218826000009/wk-form4_1796940574.xml
+ owner ['Parker Nicholas P.'] title ['Chief Commercial Officer'] dir ['0']
+  ND ['2026-12-08'] ['A'] [] [] ['A'] after ['250395']
+  fn ['The restricted stock units (&quot;RSUs&quot;) shall vest as to 12.5% of the shares on March 17, 2027 and 12.5% of the shares every three months thereafter, such that the shares are fully vested on approximately the two (2) year anniversary of the date of grant.', 'The shares represent RSUs that were received as an award, for no consideration.']
+== 0001588670-26-000016 https://www.sec.gov/Archives/edgar/data/1045810/000158867026000016/wk-form4_1796940517.xml
+ owner ['Kress Colette'] title ['EVP &amp; Chief Financial Officer'] dir ['0']
+  ND ['2026-12-08'] ['A'] [] [] ['A'] after []
+  fn ['The restricted stock units (&quot;RSUs&quot;) shall vest as to 12.5% of the shares on March 17, 2027 and 12.5% of the shares every three months thereafter, such that the shares are fully vested on approximately the two (2) year anniversary of the date of grant.', 'The shares represent RSUs that were received as an award, for no consideration.', 'Reflects a transfer of 442,520 shares by the Grantor Retained Annuity Trust 1 to the Reporting Person to satisfy annuity payments.']

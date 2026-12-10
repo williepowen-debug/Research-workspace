@@ -1,0 +1,36 @@
+RESEARCH-INTAKE scan — 2026-12-10 23:15Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-10T19:51:37Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 270 (trailing median 72 over 10 batches)
+  OK   data/2026-12-10/news.json: 1 of 299 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+
+[news batches scanned — 1: 2026-12-10..2026-12-10]  (catch-up from last_marked_batch data/2026-12-10/news.json)
+
+[NEW breaches to ROUTE — 0]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  (none — gate quiet)
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 0 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  (none open)
+
+[suppressed — still-true, already seen — 9]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.23 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=365.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=365bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:META_2026_12_08_5_02_  (META 2026-12-08 ['5.02'])
+  news:NEW_WATCH:data/2026-12-10/news.json  (7 NEW_WATCH item(s) — read data/2026-12-10/news.json)
+  news:DEVELOPMENT:d59d313cc4dc  (Norwegian Cruise Line: More Pain In 2027 - Swing-Trade Downside Revers)
+  news:DEVELOPMENT:8d812f5d9425  (BOJ Risks Fueling Yen Weakness as Intervention Worries Grow - Bloomber)
+  news:WATCH_HIT:4f7be1a284d1  (Prediction: Colette Kress Is More Vital to Nvidia’s Future Than Her In)
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-10/news.json  0375f6affd32
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-10/news.json --receipt 5deb61613c6c
