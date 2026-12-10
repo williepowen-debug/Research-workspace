@@ -23,13 +23,13 @@ Will, in WALTER's window, 00:09 ET 12/10, verbatim "yes go ahead, check the addr
 | results.elections.myflorida.com | 200 but a 2 KB page, body not saved | **UNCLEAR, not cleared.** The owner desk's next ordinary read (one request, body saved) settles it; a challenge is a stop for good |
 | stooq.com (daily CSV) | 200 but 796 bytes of HTML, not the CSV | **UNCLEAR, not cleared.** Same: REGINALD, OZK or MIDAS, one request, body saved |
 | files.floridados.gov | 400 storage error at the bare root | **INCONCLUSIVE, not cleared.** The test is one real file path, by MARCO or CORAL |
-| Cboe quote service (cdn.cboe.com) · ukmto.org · Broward County official records · flaccb.org · fldoe.org · Baker Hughes rig count | block or challenge page again | **STOPPED for good**; their rows under STOPPED stand |
+| Cboe quote service (cdn.cboe.com) · ukmto.org · Broward County official records (officialrecords.broward.org) · flaccb.org · fldoe.org · Baker Hughes rig count (rigcount.bakerhughes.com) | block or challenge page again | **STOPPED for good**; their rows under STOPPED stand |
 
 ## STOPPED (a CAPTCHA, challenge or block page, or a refusal of the browser-style name)
 
 | Site | What it returned | First recorded | Desk | Record |
 |---|---|---|---|---|
-| Fannie Mae · CFTC flat file · Cboe quote service · UKMTO · Federal Register site · FFIEC website · FEMA · S&P Global · Baker Hughes | challenge, CAPTCHA, block page or a browser-style refusal on record, each cited in the pass's `ELIGIBILITY.md` | 12/04 | per the report | `PROME/reports/2026-12-04_one-try-pass/REPORT.md` |
+| Fannie Mae · CFTC flat file · Cboe quote service · UKMTO · Federal Register site · FFIEC website · FEMA · S&P Global · Baker Hughes rig count (rigcount.bakerhughes.com) | challenge, CAPTCHA, block page or a browser-style refusal on record, each cited in the pass's `ELIGIBILITY.md` | 12/04 | per the report | `PROME/reports/2026-12-04_one-try-pass/REPORT.md` |
 | Bloomberg | paywall, and a direct 403 | 12/02 | OSPREY, LIQUID | `PROME/reports/2026-12-04_refusal-list/REPORT.md` row 10 |
 | kalshi.com (the website, fee schedule PDF included) | HTTP 429 with a "Vercel Security Checkpoint" page (a bot challenge) to the client name `research-bot/1.0`, one logged try, 14:08 ET | 12/09 | ORACLE | `PROME/inbox/processed/2026-12-09_from-ORACLE_postfed-touch2-12-09.md` § 3. The signed trading API host `api.elections.kalshi.com` is a separate host and answers. Kalshi's fees: its CFTC self-certification of 2026-10-14, already saved by ORACLE |
 | www.cftc.gov (THE WHOLE HOST, not only the flat file) | Cloudflare challenge on `deafut.txt` to SAM, 11/30. PROME 12/09: a challenge closes the site, so every page on this host is closed. ⚠️ ORACLE fetched two Kalshi filings here at 14:09 ET 12/09 (HTTP 200, no challenge) before reading this list; not contacted again | 11/30 | SAM | same memo § 3; VIOLET already treats the host as stopped (VIOLET e3cbcae3e0). Other CFTC hosts (publicreporting.cftc.gov) are separate hosts, not classed here |
@@ -44,7 +44,7 @@ Will, in WALTER's window, 00:09 ET 12/10, verbatim "yes go ahead, check the addr
 | AAA's gas price page | 403 to the plain name, then a Cloudflare challenge | 12/05 | CARL | same |
 | euromaidanpress.com | Cloudflare challenge | 12/05 | OSPREY | PROME/inbox/processed/2026-12-05_from-OSPREY_catch-up.md |
 | neowin.net | bot challenge | 12/05 | CYPHER | D:L1465 state cell, 12/05 22:03 ET |
-| Broward County official records | Cloudflare bot challenge | 12/05 | DEWEY | PROME/inbox/processed/2026-12-05_from-DEWEY_catch-up.md |
+| Broward County official records (officialrecords.broward.org) | Cloudflare bot challenge | 12/05 | DEWEY | PROME/inbox/processed/2026-12-05_from-DEWEY_catch-up.md |
 | tsa.gov | 403 Access Denied to the browser-style name | 12/05 | MARCO | D:L1465 state cell, 12/05 22:11 ET |
 | qz.com | Cloudflare challenge page (403) | 12/07 | BROCK | PROME/inbox/processed/2026-12-07_from-BROCK_due-row-12-07.md |
 | theedgesingapore.com | refused the browser-style name | 12/08 | CYPHER | D:L1465 note cell, 12/08 |
