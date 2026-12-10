@@ -35,8 +35,11 @@ Fed hike 25 at Jan 2027 mtg (decision)	market	KXFEDDECISION-27JAN-H25	T1	HENRY,L
 # September CPI YoY >3.5%	market	KXCPIYOY-26SEP-T3.5	T1	HENRY
 # September CPI YoY >3.6%	market	KXCPIYOY-26SEP-T3.6	T1	HENRY
 # ★ PINNED 2026-11-26 (carried since 11/04 as 'after HENRY's view'; HENRY has no registered November CPI row, so the rung choice is ORACLE's): November 2026 CPI YoY, prints 12/10 (after the 12/9 FOMC). Read 2026-11-26T20:4xZ: >3.5 94 · >3.6 69 (OI 165.7K) · >3.7 25 (OI 76.5K) · >3.8 4 (OI 125.0K) => implied 3.6 or lower 31 / 3.7 44 / 3.8 21 / 3.9+ 4; mode 3.7 (September's print). October YoY does not exist (KB-ORC-136), so this is the next YoY print. KB-ORC-159.
-November CPI YoY >3.6%	market	KXCPIYOY-26NOV-T3.6	T1	HENRY
-November CPI YoY >3.7%	market	KXCPIYOY-26NOV-T3.7	T1	HENRY
+# ROLLED 2026-12-10 (ORACLE, D:L1566): November CPI ladder FINALIZED 14:13:26Z, expiration_value 3.7 (>3.6 YES, >3.7 NO); print on the mode (KB-ORC-223). Rolled to the December event KXCPIYOY-26DEC (prints 2027-01-13). Entry read 2026-12-10T15:21Z, wide post-print spreads: >3.3 75 (sp7) · >3.4 72 last / mid 65.5 (sp9, OI 13.6K) · >3.5 39 last / mid 29.5 (sp17, OI 20.5K) · >3.6 12 · >3.7 6. Never mark on one print while spreads are this wide.
+# November CPI YoY >3.6%	market	KXCPIYOY-26NOV-T3.6	T1	HENRY
+# November CPI YoY >3.7%	market	KXCPIYOY-26NOV-T3.7	T1	HENRY
+December CPI YoY >3.4%	market	KXCPIYOY-26DEC-T3.4	T1	HENRY
+December CPI YoY >3.5%	market	KXCPIYOY-26DEC-T3.5	T1	HENRY
 # September CPI YoY >3.7%	market	KXCPIYOY-26SEP-T3.7	T1	HENRY
 # ★ ROLLED 2026-09-04 — July U3 finalized 8/07. Skipped straight past August, which **CLOSED ON TODAY'S 08:30 PRINT**: KXU3-26AUG-T4.2 last-traded 24.0% and closed with the book collapsed to bid 0.0 / ask 1.0 ⇒ **settling NO, i.e. U-3 came in at or below 4.2%** (T4.3 1.0%, T4.4 1.0%). Labor did NOT weaken — the hawkish leg of today's repricing. Pinned the live SEPTEMBER event (prints 2026-10-02).
 # ⚠️ ENTRY READ: >4.2% last 49.0% but the book is 9¢ wide — **cite the MID 41.5** (KB-ORC-069; the ⚠mid marker fired). >4.3% 19.0% on a 3¢ book. → LABOR, HENRY

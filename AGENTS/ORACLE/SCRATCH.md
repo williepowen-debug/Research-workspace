@@ -21,6 +21,7 @@
 
 - **🔴 Fri 12/11 about 09:00 ET:** NY Fed EFFR for 12/10 vs IORB 4.15 (KB-ORC-225): 4.14 => no drift in the futures base; tell TERRY (WQ-870 gap). Shutdown re-read (Kalshi tests 10:00 AM ET Sat 12/12; PM by 11:59 PM Sat): Senate cloture on H.R. 1520 ripens Friday.
 - **🟠 Sat 12/12 – Mon 12/14:** shutdown markets resolve; grade against HAWK's 35 (unscored, so context only). No-strike through-12/15 leg (68.0 at 12/10, -10.5 in 48h).
+- **🟡 Roll-watch:** Kalshi November CPI pins rolled to December T3.4/T3.5 on 12/10 (entry read in `kalshi_watchlist.tsv`, wide spreads). Still pulling as finalized dead weight: `KXFED-26DEC-T4.25`/`T4.00` (settled 12/09) and `KXU3-26NOV-T4.1`/`T4.2` (settled 12/04): retire with resolution records next session.
 - **🟠 Laptop session (whenever next):** move the laptop crontab to minute 45 (WQ-859 A change 2; `SCHEDULED_RUNS.md`); watch for the first live NO PUSH / PUSH REFUSED line.
 - **🟡 12/15:** coverage sweep (last 12/08); strike-vs-oil, diplomacy-drift, ai-unwind-read, venue-legal-risk (KB-ORC-226) reviews; Kalshi gap-fill re-check (WQ-305). **About 12/25:** January WTI ladder ($110 relist restarts the spread series). **Before 2027-01-01:** 2027 NYSE holidays into `NYSE_CLOSED` (`tools/routine_check.py`).
 - **🟡 Open with others:** January Fed gate: none encoded (a successor is PROME's/Will's ask); WQ-599 daily-grading owner; band-scan repair 327035ec7f independent read (PROME DOCKET L1332); stablecoin legs (WQ-864 watch, last 12/09).
