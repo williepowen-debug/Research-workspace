@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "recorded_at": "2026-12-09T22:35:06.787801+00:00",
+  "recorded_at": "2026-12-10T14:29:30.104096+00:00",
   "products": {
     "AGENTS/HAWK/domain/energy-strikes/CROSS_WAR_SUMMARY.md": {
-      "sha256": "2995e59fd4bbf88ea5e1c174cdaa39147648113dd929aacb851ff126580db843",
+      "sha256": "a130919df425047f1db1c4bc706685c306074d8c02d9143f411140690e69d780",
       "inputs": {
         "AGENTS/OSPREY/domain/energy-strikes/STRIKES.tsv": "9d711e0e738316da0b2dee256d0d720c1c294582740f5979b96e25c902409ce4",
         "AGENTS/FALCON/domain/energy-strikes/STRIKES.tsv": "e6ad4b686788b4c9c60921ae4fdb9ac8ac32a1032c254309b3ba538846c0d2bd",
@@ -11,16 +11,16 @@
         "AGENTS/FALCON/reports/2026-09-16_cross-war-oil-review.md": "2c461cbb97aaef8bf2a5b98ea859f111ecfed0a49cf222566dd53b250a377480",
         "AGENTS/FALCON/domain/vessel-incidents/VESSELS.tsv": "935d655a51239a89c0d4c9ba96e70e36cd59f686cfba9a7023f54155f9d582c4",
         "AGENTS/OSPREY/NEXUS_BRIEF.md": "16dcb827495025a6df3eeeb67e38d237a0f133c3b364b950a60d2d633922d355",
-        "AGENTS/FALCON/NEXUS_BRIEF.md": "3f9ff69c7eaba3cb10644553e870f652924d2c7964e3ea4ef711234cbda24157"
+        "AGENTS/FALCON/NEXUS_BRIEF.md": "57686ba72c6647ca084ac3206ad39bbe6a9c147328ac88b58e14dec7b0dbb128"
       }
     },
     "AGENTS/HAWK/domain/war-risk/CROSS_THEATER_WAR_RISK.md": {
-      "sha256": "79a5a2847ef560bac9d1fe7e466b5a1646c50c7677a3d4d9fff13c5af5e96760",
+      "sha256": "a11fb6c1e2d8f6680f22e2bf6cc85304234a28fbf57a6f6882c5ad2fb5f5a191",
       "inputs": {
         "AGENTS/OSPREY/workbook/WARRISK.tsv": "50817297e6b7262a491b9b8c53c144629771a9e06f7356f19d7a89340c8e4fa3",
         "AGENTS/FALCON/workbook/WARRISK.tsv": "244a91435c7d7e15a995a9f8423d8cf8088440804ce5c19108ba9456aaf90932",
         "AGENTS/OSPREY/NEXUS_BRIEF.md": "16dcb827495025a6df3eeeb67e38d237a0f133c3b364b950a60d2d633922d355",
-        "AGENTS/FALCON/NEXUS_BRIEF.md": "3f9ff69c7eaba3cb10644553e870f652924d2c7964e3ea4ef711234cbda24157"
+        "AGENTS/FALCON/NEXUS_BRIEF.md": "57686ba72c6647ca084ac3206ad39bbe6a9c147328ac88b58e14dec7b0dbb128"
       }
     }
   }

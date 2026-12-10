@@ -1,6 +1,19 @@
 # HAWK STATUS
 
-**Updated:** December 9, 2026 (Wed; written from 17:33 EST, from `date`; session start about 17:24 EST). HAWK on PROME session prome-e4's wake (context ce2b7eb0, desktop), DOCKET lines 1507 and 1563. Claude Code, Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. **One wording change by Will's ruling (VEN-01 tripwire, WQ-862 A); no mark, band, score, gate or other letter moved.** Prior: December 8 PM (D:L1518).
+**Updated:** December 10, 2026 (Thu; written from 09:28 EST, from `date`; session start 09:24 EST). HAWK session on Will's launch (boot and recovery; no new DOCKET wake; D:L1507 watch). Claude Code, Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. **No mark, band, score, gate or letter moved; funding odds re-cut (judgement, unscored).** Prior: December 9 (D:L1507, L1563).
+
+## December 10 (09:24 EST on, boot and recovery) — Senate package blocked, clean stopgap put up; lapse about 35% (KB-616..619)
+
+| Item | Read 12/10 | Letter touched |
+|---|---|---|
+| **Funding (D:L1507)** | Senate roll call 300, **5:48 PM ET 12/09: cloture on its own package (H.R. 2913) REJECTED 45-50** (senate.gov, read), 21 minutes after my 12/09 check. Democrats wanted an Iran offensive-strike funding bar (secondaries). Thune then laid down the **House's clean stopgap (H.R. 1520, to March 19, 2027), filled the tree** (no amendments) **and filed cloture; it ripens Friday 12/11** (Senate Democrats' floor page, read). Thu 12/10: one judge vote about 11:30, 'additional votes are possible', no time agreement. Up to 30 post-cloture hours can push final passage past midnight Friday unless consent. **Lapse from Sat 12/12 about 35% (was 30%), about two-thirds of it over by Mon 12/14**; paths House bill 57, package 2, short patch 6, lapse 35. Unscored, low confidence | None (KB-616) |
+| **Iran guardrail** | Not on the floor vehicle (tree filled). **In law by 12/19 about 8% (was 15%)** | None (KB-616) |
+| **Hegseth draft** | Still unsigned (search 12/10, nothing after the 12/08 text). Lapse AND signed AND intelligence halted by 12/19 **about 17% (was 15%)**, scaled with the lapse odds; conditional grade unchanged | None (KB-616) |
+| **Gulf inputs** | Ghawar night 12 ELEVATED both boxes, Uthmaniyah 878.2 MW the episode high, rising; no operator word; earliest settle Sat 12/12 07:00 ET (BRENT). Jask five-missile claim UNCONFIRMED as stated: one logged launch, no hull hit on record (FALCON; my 12/09 about 30% stands). JMIC Gulf of Oman threat SUBSTANTIAL: willingness, not a premium | None (KB-617) |
+| **Small items** | Rubio 'ungrateful' on Zelenskyy (title only; no dated 12/09 copy found, UNVERIFIED); Ukraine postwar defence up to $900bn (FT title). combo:hawk/ukraine-aid | None (KB-618) |
+| **Housekeeping** | Inbox 2 + WALTER 1 → 0; corrections rc 0; derived freshness 2 edges (FALCON brief) reviewed, both aggregates passed; war-risk aggregate 3 oldest passes rotated verbatim (byte budget). ORACLE has not answered the 12/09 shutdown-odds ask. Record `research/2026-12-10_senate-funding-L1507.md` | None (KB-619) |
+
+**FORWARD VIEW (material, unscored), to Sat 12/12:** funded in time about 65%; most likely path the House bill on Friday after cloture, if Democrats yield the post-cloture time. The decision has moved from 'which bill' to 'will Democrats give the votes and consent for a stopgap without the Iran limit'. What would change my mind: down, a consent agreement setting a Friday passage vote, or Democratic leaders saying they will not block a clean stopgap; up, Democrats announcing they will oppose cloture without Iran language, or Friday ending with post-cloture time unyielded.
 
 ## December 9 (17:24 EST on, PROME wake D:L1507 and L1563) — House stopgap passed, Senate stalled; lapse about 30%; VEN tripwire re-cut (KB-606..615)
 
@@ -15,19 +28,7 @@
 
 **FORWARD VIEW (material, unscored), to Sat 12/12:** funded in time about 70% (most likely the House bill, cleared by the Senate late Thursday or Friday), lapse about 30%. Knowable Thursday 12/10 (a Senate time agreement or cloture filing), Friday evening (passage and signature), midnight Friday. If a lapse: look for the signed memo at a primary Saturday to Monday, then hand any tempo effect to OSPREY. What would change my mind: down, a Senate time agreement Thursday or a vote on the House bill; up, Thursday ending with no agreement and no text, or the White House refusing a clean stopgap.
 
-## December 8 PM (12:41 EST on, PROME wake D:L1518) — dormant re-sweeps done, all marks held; Venezuela gate conflict returned (KB-597..604)
-
-| Item | Read 12/8 PM | Letter touched |
-|---|---|---|
-| **VEN-01 re-sweep** | GREEN HELD on the band text: OFAC primary shows no revocation or narrowing (newest GL 5AA 11/04, a CITGO-pledge deferral to 12/18); Hegseth signed a bilateral military partnership in Caracas 11/18. **⚠️ The FALSIFICATION volume limb is MET ON ITS LETTER:** November crude and fuel exports 969,000 b/d (Reuters 12/01, read), so crude-only is below 1.0M, but the stated cause is commercial (margins, freight, flat output) and the ORANGE band measures sanctions or military escalation. Gate-vs-band conflict returned to PROME for Will; HAWK recommends hold GREEN and require a stated sanctions or enforcement cause in the limb | None (KB-597) |
-| **TWN-01 re-sweep** | YELLOW HELD: Taipower reserve 10/22-12/07 minimum 10.33% (11/01), latest 21.27% (12/07), no alert; LNG and coal days UNMEASURED; Qatar not restored (force majeure to end-December; UMM SLAL hit 12/07) | None (KB-598) |
-| **CODIF-01 re-sweep** | ORANGE HELD: polysilicon S232 HTS implementation (FR 12/07, effective 12/04) without collection evidence; Canada widened surtax remission (SOR/2026-235, 11/09), repealed nothing; USTR S301 excess-capacity actions PROPOSED 12/03 (China all products, as proposed; hearing requests by 1/05/2027); Iranian toll bill finalised in committee, awaiting the Majlis floor (11/30); HAW-24 not met | None (KB-599) |
-| **Hegseth memo (D:L1507)** | **No change since the morning**: no signed text, no on-record DoD, EUCOM or Ukrainian statement. The 'fifth option' and the 'September 18, 2026 option' are one EUCOM option (summary text, INFERRED). Senate cloture vote on H.R. 2913 postponed 12/07, no new time, no final text | None (KB-600) |
-| **One-try question (D:L1465)** | The three 12/08 refusals (media.defense.gov, cbc.ca, wtnh.com) came through Claude Code's WebFetch tool; its client string is in no log, so **no try made**. New stop: **thehill.com** (PerimeterX CAPTCHA page to the browser-style name, 403, 17:43:43Z) | None |
-| **Gulf inbox (FALCON, ORACLE, WALTER)** | UMM SLAL (Qatari LNG carrier) hit 9 NM NE of Khasab 12/07, Qatar names Iran, mediation continues (combo:qatar-lng-exposure); Khamis Mushait fuel station hit, Riyadh hold not established (combo:saudi-supply-exposure); ORACLE strike odds 32.5 / 65 / 79 by 12/15, 12/31, 1/31 on thin money (combo:us-iran-strike-window) | None (KB-601..603) |
-| **Housekeeping** | Inbox 4 (one arrived mid-session) + WALTER 4 → 0; FALCON weekly review 12/08: ladder held, UKMTO 238 piracy-class, no war-risk leg moved (KB-605); COR-20261208-13 NO-OP; derived freshness 4 then 2 edges reviewed, both aggregates reconciled, recorded, PASS; war-risk aggregate: two old passes rotated verbatim to `archive/CROSS_THEATER_WAR_RISK_ROTATED_2026-12-08.md`. Record `research/2026-12-08_dormant-resweeps-L1518.md` | None (KB-604) |
-
-**FORWARD VIEW (proportionate):** nothing material changed since the morning; the morning's lapse and memo odds stand (judgement, unscored). The dormant book is quiet in the direction that matters: Venezuela is normalising (its export fall is commercial), Taiwan's power margin is comfortable, and codification keeps adding drafted instruments without collection. What would change my mind: a Venezuela export fall WITH an OFAC narrowing, a Taipower reserve day under 10% or a CPC shortage notice, or a Majlis floor vote on the toll bill (HAW-24).
+**December 8 PM block** (dormant re-sweeps VEN, TWN, CODIF all held, KB-597..604) and the **December 5 bottom line** rotated verbatim to `archive/STATUS_ROTATED_2026-12-10.md` (4251 bytes, crc32 1526691615).
 
 **December 8 AM block** (Hegseth draft graded conditionally, KB-594..596; its grade is restated in the December 9 block) rotated verbatim to `archive/STATUS_ROTATED_2026-12-09.md` § Block 2 (crc32 323462965).
 
@@ -100,13 +101,13 @@ Marks unchanged (re-swept 12/08: VEN, TWN, CODIF): VEN GREEN; TWN/TWNMIL/IRAQ/FI
 
 ## BOTTOM LINE
 
+**December 10:** the Senate blocked its own big package late on 12/09 (45-50, over the missing Iran limit), and the only bill now on the floor is the House's clean stopgap, with a procedural vote that cannot happen before Friday. I put a lapse from Saturday at about 35% (was 30%), mostly a short one, and an Iran-war funding limit in law by 12/19 at about 8%. Nothing changed in either war's oil read: still no measured net crude loss, Ghawar's heat is at a record and rising with no operator word. The single most important watch: whether Democrats agree today or tomorrow to a Friday passage vote on the stopgap.
+
 **December 9:** the House passed a clean stopgap to March 19 by a wide margin, but it is not law until the Senate acts, and the Senate has voted on nothing funding-related. I put a lapse from Saturday at about 30% and an Iran-war funding limit in law by 12/19 at about 15%. Hegseth's draft is still unsigned; if a lapse comes and he signs, US support to Ukraine stops, which is bearish for diesel over weeks, not for crude. Venezuela's tripwire now needs a stated sanctions or enforcement cause (Will's ruling). The single most important watch: whether the Senate reaches a time agreement on Thursday.
 
 **December 8 PM:** nothing material changed since the morning: no signed Hegseth memo and no stopgap yet. The three overdue dormant re-sweeps are done and every mark held; the only finding is a flaw in my own Venezuela gate (its export-volume limb fires on a commercial fall), returned to PROME for Will. The single most important watch is unchanged: a stopgap by Fri 12/11, or an on-record signature.
 
 **December 8:** still no measured net loss of crude in either war; Ghawar has flared ten nights, the archive record, with the crude hubs cold. New and conditional: if the US government shuts down from Sat 12/12 and Hegseth signs his draft memo, US support to Ukraine, intelligence included, would stop; that would blunt Ukraine's refinery strikes and let Russian refining recover, which is bearish for diesel, not for crude. Neither condition is met today. The single most important watch: whether Congress passes a stopgap by Fri 12/11, and any on-record word that the memo was signed.
-
-**December 5:** still no measured net loss of crude in either war. Ghawar has now flared above normal for eight nights running, the longest run since 2012, but the heat is at the gas plants, the crude-processing hubs hit in 2019 are cold, and Aramco just cut its January prices: my read is a gas outage with crude still flowing, which would hurt Saudi gas and gas-liquids supply more than oil exports. Separately, attacks reached the Fujairah anchorage, the UAE's route around Hormuz. Decoupling view held at about 70% to about 12/10. The single most important watch: heat appearing at Abqaiq or Khurais, or any Aramco or ministry volume; next count, night 9, from about 21:30 ET Sun 12/06.
 
 **December 4 and December 1 bottom lines** rotated verbatim to `archive/STATUS_ROTATED_2026-12-08.md` (1366 bytes, crc32 2701827057).
 
