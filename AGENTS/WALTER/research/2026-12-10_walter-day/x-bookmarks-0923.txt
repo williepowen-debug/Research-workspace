@@ -1,0 +1,23 @@
+X-BOOKMARK scan — Will's new bookmarks
+================================================================
+
+Fetched 2 new bookmark ID(s) in this scan segment; see the review/coverage receipt below.
+
+[media] 2 image(s) saved under /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache (gitignored; open them to read charts)
+
+[NEW bookmarks to ROUTE — 2]  source: x-bookmark  (Will-originated — do not kill on Novelty without reading the body)
+
+  1. 2130763918012240317  @PolymarketMoney  2026-12-09T20:38:00.000Z
+     │ BREAKING: PNC CEO warns Big Tech is no longer guaranteeing payment on AI data centers.
+
+  2. 2130812418733531463  @BullTheoryio  2026-12-09T23:50:43.000Z  [DIG: media]
+     │ BREAKING: 🇯🇵 Japan PPI came in at 7.7%.  Expectations: 7.1% https://t.co/oom49i0w0G
+     🖼  photo: https://pbs.twimg.com/media/HZIqgjpaoAAyj5W.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-10/2130812418733531463_1.jpg
+     🖼  photo: https://pbs.twimg.com/media/HZIqh9IaEAApRoa.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-10/2130812418733531463_2.jpg
+
+
+Bookmark receipt — 2026-12-10T14:23:17Z
+Fetched 2 item(s); review is not yet recorded.
+Returned traversal complete through its recorded head check; this is not owner consumption or a remote snapshot guarantee.
+Latest head check: 2026-12-10T14:23:17Z
+After routing: create --review-template <new-file.json>, fill read states/dispositions, then --mark --review <file.json>.

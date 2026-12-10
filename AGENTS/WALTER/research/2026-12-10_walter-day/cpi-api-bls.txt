@@ -19,3 +19,11 @@ CUUR0000SA0L1E Nov yy 2.888 Oct yy NA
 CUSR0000SETB01 Nov mm -8.584 Oct mm 1.038
 CUSR0000SEHA Nov mm 0.217 Oct mm 0.202
 CUSR0000SEHC Nov mm 0.26 Oct mm 0.319
+pull 2026-12-10T14:14:29Z core SA 3-mo annualized (RED-FT-08 basis, index-level arithmetic)
+M07 336.789
+M08 337.765
+M09 338.896
+M10 339.9
+M11 340.732
+3mo ann Nov 3.56 | Oct 3.75
+mm Sep Oct Nov [0.335, 0.296, 0.245]

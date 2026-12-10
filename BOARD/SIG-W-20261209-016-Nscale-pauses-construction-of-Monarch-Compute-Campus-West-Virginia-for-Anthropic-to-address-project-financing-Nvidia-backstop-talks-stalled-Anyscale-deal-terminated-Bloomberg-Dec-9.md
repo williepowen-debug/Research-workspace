@@ -20,6 +20,8 @@ word_count: 470
 dispatch_note: "Routing follows the 11/04 Nscale precedent (card 040: VULCAN and BROCK action). SHADE info: its 12/9 work on insurers' AI-campus debt vs Nvidia guarantees. TERRY reads the BOARD (BOARD-only); tradeability is the action owners referral. Will-originated bookmarks, read beyond the lede. BROCK and SHADE live, told by message; VULCAN not live, doorbell row."
 event_window: "open"
 ---
+> **⚠️ CORRECTED 2026-12-10 by `SIG-W-20261210-005`:** the line 'Anthropic can terminate if Nscale fails to secure financing' is not supported by the filings (VULCAN read Nscale's S-1/A and Anthropic's 424B4): termination is tied to delivery, availability, uncured breach or insolvency; financing is a best-efforts duty. The pause, now a company statement, and the rest of this card stand.
+
 # Nscale pauses construction of its Monarch Compute Campus in West Virginia (built to serve Anthropic) while it resolves project financing; Bloomberg says Nvidia credit-backstop talks have stalled, Nscale is delaying contractor payments, and it has terminated its $1.65B all-stock Anyscale acquisition (Bloomberg 12/9 via Techmeme; Will's X bookmarks)
 
 # Nscale pauses the Monarch campus build on financing (12/9)
