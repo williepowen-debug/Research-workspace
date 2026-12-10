@@ -2,6 +2,10 @@
 
 Cold history; not a boot read.
 
+## 2026-12-08 (09:20 ET) — LAST SESSION note rotated out 2026-12-10 09:2x ET (verbatim)
+
+- **2026-12-08 09:20–09:27 ET (`date`), desktop, PROME prome-92 due-row wake (DOCKET line 1400), Opus 5.5, $0, no sub-agents, no pull/push:** boot (reader to eof, four files); boot refresh; **30Y 12/8 graded ⚪ AMBIGUOUS** at MOF primary (BTC 4.432×, tail 1.3bp, FIRM tail missed by 0.3bp, not precision-limited); 12/7 graded (CLOSE 160.339); Totan 12/8 reviewed and ingested (Dec 96); end-Nov reserves read at MOF (e0811 vs e0810); GDP and Takaichi by search (SECONDARY); KB-263/265/266 members; inbox 8 → 0; BOND and TERRY packets; STATUS rotated (12/5 rows → STATUS_ARCHIVE); docket 3 rows resolved. Record `research/outputs/2026-12-08_due-row/READ.md`. Row 1400 pieces (1) and (3) were already DONE (12/2, 12/5): the launch message listed them as open; the row's own cells say otherwise. ⚠️ `corrections_boot_check.py --scope` refuses ';' in the value: use ' - '.
+
 ## 2026-12-05 — LAST SESSION note rotated out 2026-12-09 17:2x ET (verbatim)
 
 - **2026-12-05 21:42–21:50 ET (`date`), desktop, PROME prome-ba catch-up launch (Will 12/5 21:36 ET), Opus 5.5, $0, no sub-agents, no pull/push (PROME pushes):** CATO RC05-2 corrected FIRST (yen note + TIMELINE narrowed to two of three rises with recorded pre-pricing; TERRY correction packet; a464ce0dc7); boot refresh; 12/3, 12/4 graded (CLOSE above 160); Treasury readout read at treasury.gov (sb0703); Totan 12/4 reviewed and ingested; paths re-marked (op before 12/18 ~15%, unscored); STATUS rotated (old sections → STATUS_ARCHIVE 12/5); LIQUID's half merged; KB-265/266 members; inbox 12 → 0; TERRY packet. All in `research/outputs/2026-12-05_catchup/READ.md`. ⚠️ Launch message named DOCKET line 1302 for the funding question; 1302 is a LIQUID wake row; the question's registered text is at line 1183.

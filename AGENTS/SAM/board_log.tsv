@@ -481,3 +481,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-09T22:13:51+00:00	SIG-W-20261208-024	info-only	INBOX_WALTER	Kingdom Tower hit 12/9 local, 13 wounded: FALCON lane; commercial landmark, not an energy asset; no SAM threshold.
 2026-12-09T22:13:51+00:00	SIG-W-20261208-026	noted	INBOX_WALTER	#1 Asia open 12/8 night: Nikkei -1.0%, USD/JPY 160.8 vendor (context; 12/8 session graded on own bars, C 160.750). Rest not SAM's.
 2026-12-09T22:13:51+00:00	SIG-W-20261209-003	noted	INBOX_WALTER	#10 combo: Amadeus Japan flight outage logged KB-SAM-264; #17 USD/JPY 161.2 09:45 ET logged KB-SAM-265 (vendor, not a session). Rest not SAM's.
+2026-12-10T14:26:57+00:00	SIG-W-20261210-004	noted	INBOX_WALTER	#6 FT Japan omni-flation (title only) logged KB-SAM-263 combo:boj-december-path. Rest not SAM's.

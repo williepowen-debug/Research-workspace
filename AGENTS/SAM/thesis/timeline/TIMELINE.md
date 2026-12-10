@@ -1,5 +1,13 @@
 # SAM TIMELINE
 
+## 2026-12-10 (ET; block written 09:2x EST, boot) — ✅ RESOLVED: US CPI lands in line; a seventh close above 160 and December at 97%
+
+The 12/9 session closed at 161.083, the seventh completed close above 160 in a row on SAM's own hourly bars (high 161.682 on the Fed statement). US November CPI came in line: core +0.25% m/m, 2.9% y/y; headline −0.08% m/m, 3.7% y/y (BLS API via WALTER's pull), against a core consensus split between 0.2% and 0.3%. USD/JPY traded 161.2–161.4 after the print. The first Totan chart after the Fed prices December at 97% and a cumulative 2.07 hikes by June 2027. Non-residents bought ¥1.94T of Japanese long-term bonds in the week to 12/5, a top-2.5% week; residents' foreign-bond selling (−¥0.79T) stayed inside the stress bar. No new Tokyo wording found.
+
+**Why it matters:** the print removed one branch point without moving any path; the yen sits about 1.3 yen above 160 with the markers that preceded the 2026 operations still absent, so the next fork is Tokyo's words or the BOJ itself, not US data.
+
+**Forward (unscored, unchanged):** hike with no operation first ~70%, operation before 12/18 ~15%, hold ~15%; a close under 160 before 12/18 ~30%. Branch points: CFTC 12/11, Diet end 12/12, Tankan 12/14, customs 12/16 (VECTOR-5 gap read, WQ-863 A), 20Y 12/17, BOJ 12/18. → `../../research/outputs/2026-12-10_boot/READ.md`.
+
 ## 2026-12-08 to 12-09 (ET; block written 12/9 17:3x EST, after-Fed wake) — ✅ RESOLVED: the Fed hikes and lifts its 2027 dot; the yen spikes to a four-month low and gives it back
 
 The 12/8 session closed at 160.750, the sixth completed close above 160 in a row on SAM's own hourly bars. On 12/9 the yen weakened in Asian and European hours (160.73 → 161.2) before the Fed; the decision (+25bp to 4.00–4.25%, 12-0, 2027 median dot 4.625 against 4.125 in September, no guidance sentence; PROME's read of the Fed's pages) drove USD/JPY to 161.682 at 14:15 ET, the highest session high since the 7/30 operation day, and the press-conference rally in Treasuries took it back to 160.94 by 15:05 ET (161.05 at 17:00 ET; the session completes 19:00 ET, not graded here). US 5Y closed −7.0bp and 10Y −6.7bp on vendor bars, so the traded US–Japan gap narrowed about 5–7bp while the expected policy gap widened on the dots. An official told Reuters conditions do not yet require immediate action; Mimura has stayed quiet; no rate check. Totan 12/9 (pre-Fed): December 96%.

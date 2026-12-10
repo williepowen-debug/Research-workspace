@@ -1,5 +1,7 @@
 # SAM CALENDAR
 
+**Updated December 10, 2026 09:2x EST (SAM boot, Will's launch): both Dec-10 rows resolved and removed, in sync with `CATALYSTS.tsv`.** 5Y auction (#190) BTC 3.409×, tail 1.4bp (descriptive, MOF). US CPI November IN LINE: core +0.25% m/m SA, 2.9% y/y; headline −0.08% m/m, 3.7% y/y (BLS API via WALTER's pull 14:02Z) against a core consensus split 0.2/0.3: no branch fired. Record `research/outputs/2026-12-10_boot/READ.md`.
+
 **Updated December 9, 2026 17:3x EST (SAM after-Fed wake, PROME prome-e4, DOCKET lines 1519, 1562): FOMC row resolved and removed; 12/16 and 12/10 rows amended; in sync with `CATALYSTS.tsv`.** FOMC 12/9: +25bp to 4.00–4.25%, 12-0, 2027 median dot 4.625 (PROME's read of the Fed's pages); US 5Y −7.0bp on the day (vendor); USD/JPY spiked to 161.682 on the statement and reversed. 12/16 row now carries the WQ-863 A report to PROME. Record `research/outputs/2026-12-09_after-fed/READ.md`.
 
 **Updated December 8, 2026 09:27 EST (SAM due-row wake, PROME prome-92, DOCKET line 1400): three rows resolved and removed, in sync with `CATALYSTS.tsv`.** End-November reserves (MOF 12/7, PRIMARY): $1,168,458M (−$10,661M); deposits $151,645M (+$972M), securities $831,063M (−$3,492M). 30Y auction 12/8 (#92): BTC 4.432×, tail 1.3bp ⇒ AMBIGUOUS on the 9/11 bars (MOF). Q3 GDP 2nd prelim −0.8% annualized (prelim −0.1%; Nikkei, Xinhua, Reuters relays). Record: `../research/outputs/2026-12-08_due-row/READ.md`.
@@ -26,13 +28,11 @@
 
 | Date | Event | What to Check | Threshold / Signal | Who Cares |
 |---|---|---|---|---|
-| 🟡 Thu Dec 10 2026 | JGB 5Y auction | BTC, tail | Descriptive *(OBSERVED)* | SAM |
-| 🟠 Thu Dec 10 2026 | US CPI, November, 08:30 ET | Headline / core | US leg of the differential; each side mapped in `research/outputs/2026-12-09_after-fed/READ.md` §6 (hot + second-rung words → op-before-12/18 ~40%, hot alone ~15–20%; cool → close under 160 ~45%; unscored) *(date SECONDARY: BLS 403 to automation; re-verify)* | SAM,HENRY |
 | 🟠 Sat Dec 12 2026 | Diet session end: food consumption-tax cut bill in the Upper House | Upper House vote, a Lower House two-thirds override, or carry-over | Unfunded ~¥10T over two years; passed the Lower House 11/6 *(session end and enact-by target: Jiji via nippon.com; seat arithmetic SECONDARY)* | SAM,BOND |
 | 🟠 Mon Dec 14 2026 | BOJ Tankan (Dec.), 08:50 JST | Large-manufacturer DI, price and wage expectations | Input to the 12/18 decision *(OBSERVED, BOJ calendar)* | SAM |
 | 🟠 Wed Dec 16 2026 | Japan trade balance, November, 08:50 JST | Balance, crude volume, ME crude share; crude landed unit cost, then `trade_balance_japan.py --oil-in-yen --write`; **then report to PROME (`PROME/inbox/`) the gap between VECTOR-5 leg (b)'s proxy and the landed cost, and the further prints wanted before any re-base (WQ-863 A, Will 12/9: one print is not conclusive; DOCKET line 1562)** | Volume not value; ME share 79.6% in October *(OBSERVED, Customs)*. Landed cost vs SAM's UNSCORED $120–128/bbl (futures basis, central $124; physical basis ~$134): ≥~$130 favours the physical reference, ≤~$126 the futures one (`research/outputs/2026-12-08_oil-in-yen/PROXY.md`) | SAM,BRENT |
 | 🟠 Thu Dec 17 2026 | JGB 20Y auction (MPM day 1) | BTC, tail vs frozen bars | 20Y 10/20 FIRM, 11/18 SOFT *(OBSERVED)* | SAM,BOND |
-| 🔴 Fri Dec 18 2026 | **BOJ MPM decision (Dec 17-18, no Outlook)**, statement time undecided | Hold 1.25% or hike to 1.5%; votes; guidance | Compare with the latest reviewed Totan chart (Dec 95% on 12/2 15:15 JST; 87% on 11/30 15:15 JST, after the press conference; 76% on 11/27). A policy-rate move is not a SAM-33 capping op *(OBSERVED)* | SAM,PROME,HENRY,BOND,LIQUID |
+| 🔴 Fri Dec 18 2026 | **BOJ MPM decision (Dec 17-18, no Outlook)**, statement time undecided | Hold 1.25% or hike to 1.5%; votes; guidance | Compare with the latest reviewed Totan chart (Dec 97% on 12/10 15:15 JST; 95% on 12/2; 87% on 11/30 after the press conference; 76% on 11/27). A policy-rate move is not a SAM-33 capping op *(OBSERVED)* | SAM,PROME,HENRY,BOND,LIQUID |
 | 🟡 Fri Dec 18 2026 | National CPI, November | Headline / core / core-core, 2025 base | 2025-BASE ONLY. Same day as the decision *(OBSERVED)* | SAM |
 | 🟡 Wed Dec 23 2026 | BOJ MPM minutes, Oct 29-30 meeting, 08:50 JST | October hold discussion | Context after 12/18 *(OBSERVED, BOJ MPM schedule)* | SAM |
 | 🟡 Thu Dec 24 2026 | JGB 2Y auction | BTC, tail | Front end after the decision *(OBSERVED)* | SAM,LIQUID |

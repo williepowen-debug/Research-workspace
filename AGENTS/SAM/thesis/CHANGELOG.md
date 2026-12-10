@@ -8,6 +8,10 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-12-10 (09:2x EST) — TIMELINE: US CPI 12/10 resolved in line (v1.7 unchanged)
+
+- TIMELINE: US November CPI in line (core +0.25% m/m vs 0.2/0.3 split); seventh completed close above 160 (12/9 161.083); Totan December 97%. Old view → new view: none; the pre-stated in-line branch is no change. Record `../research/outputs/2026-12-10_boot/READ.md`.
+
 ## 2026-12-09 (17:3x EST) — THESIS § OIL-IN-YEN: WQ-863 A encoded; TIMELINE: FOMC 12/9 resolved (v1.7 unchanged)
 
 - Old view: VECTOR-5 leg (b) read on the proxy basis alone, with the landed-cost gap noted and the re-base question with PROME. New view: Will ruled 12/9 11:09 ET to keep leg (b) as written and show Japan's landed import cost beside every reading; after the 12/16 release SAM reports the gap and the further prints it would want; one print is not conclusive. No level, operator or instrument moved.
