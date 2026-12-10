@@ -51,11 +51,12 @@ WALTER's controls mostly work: its 22 test files pass, corrections are issued an
 
 **Option (needs Will's word, because it changes what the card tool accepts):** extend the existing card tool, not a new checker, so that a card cannot carry a claim graded S (search summary only) as a fact. Such a row must say "reported, page not read" or the tool refuses the card. This is the single largest recurring cause. Trade-off: some cards go out a few minutes later, or with more visible uncertainty. Expected effect: unknown until counted; a two-week count of corrections by cause, before and after, would show it.
 
-### F2. Handoffs still go to a retired desk and a dormant one
+### F2. Seven handoffs stranded at desks that do not run (CORRECTED 2026-12-10 ~10:15 ET)
 
-Six handoffs from 11/24 and 11/25 sit unread in the inboxes of YEYOU (retired 2026-09-05 by Will, WQ-181) and BARON (dormant since 5/08), plus one in CATO's (Will's manual adviser, no routing eligibility). Nobody will ever read them, and if they carried an ask, it was lost.
+Six handoffs from 11/24 and 11/25 sit unread in the inboxes of YEYOU (retired 2026-09-05 by Will, WQ-181) and BARON (dormant since 5/08), plus one from 10/19 in CATO's (Will's manual adviser, no routing eligibility).
 
-**Fix (instance, within existing authority):** the card tool already refuses some recipients (it refused TERRY on an info line this morning). Adding the ROSTER's retired and dormant desks to that same refusal is an extension of an existing check, not a new one. The seven stranded copies are listed for PROME, which owns those directories.
+**Correction to the first version of this finding:** it said the card tool should be made to refuse these recipients. It already does: commit e6dfcd83bf (2026-12-04, on PROME's yes) makes dispatch_card.py read PROME/ROSTER.md at every run and refuse retired, dormant, archive, tool-class, off-fleet and non-routing special names, failing closed; the same commit marked all seven delivery rows MIS-ROUTED. No mis-route has been written since. The only open item is the seven copies themselves, which PROME has on a DOCKET row for 12/11 (reads each card, records a live owner or NO OWNER). This review missed the 12/04 fix because it counted inbox files without checking the tool's history: the "not checking existing work before proposing" pattern, in the review itself.
+
 
 ### F3. A warning that is always on hid the day it was true
 
@@ -95,7 +96,7 @@ The third is the F1 pattern again, one day after its line was written.
 |---|---|---|---|
 | 1 | Land WQ-849 B to G as already ruled, starting today | No (ruled 12/05) | a few hours across the week; DAEDALUS reads two diffs |
 | 2 | Card tool refuses a search-summary-only claim stated as fact (F1) | **Yes**: it changes what a card may say | small tool change and test; some cards slower or more hedged |
-| 3 | Card tool refuses retired and dormant recipients (F2) | No: extends an existing refusal | small; PROME clears the 7 stranded copies |
+| 3 | ~~Card tool refuses retired and dormant recipients (F2)~~ Already in place since 12/04 (e6dfcd83bf); PROME disposes of the 7 old copies (DOCKET row 12/11) | No | none for WALTER |
 | 4 | Doctor's feed warning keyed to the batch actually being empty (F3) | No: fixes an existing check | small |
 | 5 | Count corrections by cause each week for two weeks, to see whether 2 to 4 work | No: a measurement, not a rule | a few minutes a week |
 | 6 | Retire stale design files at the next review (F4) | No: existing rule | an hour |
@@ -114,3 +115,9 @@ If items 1 to 4 land this week, I expect the correction rate to stay near 12% fo
 ## 8. Commands used
 
 Card and correction counts: a Python pass over BOARD/SIG-W-2026*.md from 20261110 reading precedence and signal_type. Register: registry/CORRECTIONS.tsv rows with corrector WALTER since 2026-11-10. Handoffs: glob AGENTS/*/inbox/WALTER/SIG-W-*.md (unprocessed) and processed/. Delivery: routed/delivery_log.tsv since 2026-11-10. Feed health: Research-Intake data/*/news.json item counts by source, 11/29 to 12/10. Tests: each tools/test_*.py run with the repository Python. Doctor: tools/walter_doctor.py output lines by level. Sizes: wc -c.
+
+## 9. Updates after the first version
+
+- 2026-12-10T15:04:29Z: F2 corrected in place (the refusal already existed since 12/04; see F2).
+- 2026-12-10T15:04:29Z: F3 fixed. walter_doctor.py check_intake_liveness now reads each leg's request counts: MED when a leg failed outright (nothing succeeded, or half or more failed) or when no counts exist (fails closed); LOW when a leg lost a few requests. Today's line reads "feed newsweep degraded: google_news 0 of 68 requests succeeded". New test tools/test_doctor_feed_degraded.py (5 cases); all 23 WALTER test files pass. Boot-basis hash for the doctor re-attested.
+- Google News 0 of 68 (PROME's question whether it is a site stop): the collector records only the exception class (HTTPError x68), no status code or body, from GitHub-hosted runners, so the kind of refusal cannot be determined. Recorded as UNKNOWN; not retried. The 11 runs before it failed 0 to 4 of 68 each.

@@ -314,9 +314,28 @@ def check_intake_liveness():
                         f"(exception-only; boot 7e re-pulls, this is the on-disk backstop)"))
     if live.get("status") not in ("ok", None):
         out.append((MED, f"lane status={live.get('status')}"))
-    degraded = [f for f, j in live.get("jobs", {}).items() if j.get("status") not in ("ok", None)]
-    if degraded:
-        out.append((MED, f"feed(s) degraded: {', '.join(degraded)}"))
+    # A feed's "degraded" status is set by ANY failed request; read the per-leg request counts so a
+    # leg that lost a few of its requests is LOW and a leg that failed outright (half or more failed,
+    # or nothing succeeded) is MED. Without counts the feed stays MED (fail closed). WALTER 12/10:
+    # the always-on MED for 1-4 of 68 failures (12/03 to 12/09) looked identical to 0 of 68 on 12/10.
+    for f, j in live.get("jobs", {}).items():
+        if j.get("status") in ("ok", None):
+            continue
+        legs = j.get("legs") if isinstance(j.get("legs"), dict) else {}
+        bad, minor = [], []
+        for name, leg in legs.items():
+            req = (leg or {}).get("requests") or {}
+            att, ok, fail = req.get("attempted"), req.get("succeeded"), req.get("failed")
+            if not all(isinstance(x, int) for x in (att, ok, fail)) or att <= 0:
+                continue
+            if fail == 0:
+                continue
+            (bad if ok == 0 or fail * 2 >= att else minor).append(f"{name} {ok} of {att} requests succeeded")
+        if bad or not (bad or minor):
+            why = "; ".join(bad) if bad else "no per-leg request counts"
+            out.append((MED, f"feed {f} degraded: {why}"))
+        else:
+            out.append((LOW, f"feed {f} partly degraded: {'; '.join(minor)}"))
     if not seen.exists():
         out.append((LOW, "intake_seen.json missing — onset-dedup baseline not seeded "
                         "(run the intake scan, then the exact --mark --receipt command it prints; first boot would push all still-true conditions)"))

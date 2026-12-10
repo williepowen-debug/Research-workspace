@@ -14,7 +14,7 @@
 "AGENTS/WALTER/tools/intake_cadence.py": "5863bb1ae09cd8abb87370233a748b0862c055585a77f24b4effe24f89df9053",
 "AGENTS/WALTER/tools/intake_scan.py": "82b758c2bda7a165c2ae18c3bd9fe3d7042e497f2b70f8465235dca5236394a1",
 "AGENTS/WALTER/tools/version_drift_check.py": "c9c4c4a69ceb6f819df03fd5a4ed1b6a8b6eb9699c6e37202d8fc71d0607ac12",
-"AGENTS/WALTER/tools/walter_doctor.py": "1a8747ac34376aee6c3e3e49da6bab53750b9c287c67e8e33e25f1e7cd986c7d",
+"AGENTS/WALTER/tools/walter_doctor.py": "692fcced5dc3c2acad4b2b2eadf5faae5def8f4db86bfe94ee642d54a7679f58",
 "AGENTS/WALTER/tools/x_bookmarks_scan.py": "e76567e7df6f1fb0cab6e5855b63c2c894364ce18991dcd088dc11616595076d",
 "CLAUDE.md": "d41452ef25bf181365b6d1085a3709990e63613b585f98547d8d22a273824700",
 "FORGE/tools/market-data/dashboard.py": "51f4fc702991b6d94a8917cd144535240eac53952ea08119ec502e8237707ec7",
