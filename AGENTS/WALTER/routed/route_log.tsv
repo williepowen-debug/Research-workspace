@@ -2696,3 +2696,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-10T14:24:30Z	SIG-W-20261210-005	WALTER	CORRECTION 016: Anthropic termination right on Nscale financing failure not in filings	ROUTINE		VULCAN,BROCK,SHADE,WATT,LIQUID,RED,PROME	0.9
 2026-12-10T14:25:31Z	SIG-W-20261210-006	WALTER	Japan Nov CGPI +7.7% y/y, +0.6% m/m (BOJ); Oct revised 7.4%; 'beat' unverified	PRIORITY	SAM	HENRY,LIQUID,BOND,RED	0.8
 2026-12-10T14:25:31Z	SIG-W-20261210-007	WALTER	CLAIM: PNC's Demchak says some AI DC contracts pay only on running capacity; 'guarantee' wording not found	PRIORITY	GIBBS	VULCAN,BROCK,REGINALD,RED	0.45
+2026-12-10T19:30:14Z	SIG-W-20261210-008	WALTER resumption refresh 14:29 ET	VIX +5 safety net crossed 13:05 ET; high 26.53; S&P -2.5%; cause unknown	FLASH	VIOLET,TERRY	HENRY,LIQUID,RED,PROME	0.9
