@@ -8,7 +8,14 @@
 **Maintain first-class tracking on MAJOR RIVER water shortages — especially where they affect SHIPPING / TRADE.** Will confirmed C6 water stays inside AEOLUS (no standalone agent for now) AND named the river→navigation→freight nexus as a priority. Coverage split: **C5 = river NAVIGATION→freight** (Rhine, Mississippi/Ohio; the "affects shipping/trade" leg; current score in STATUS); **C6 = water ALLOCATION** (Colorado reservoirs/shortage-tiers/hydropower). Keep a standing scan on the major navigable trade rivers: **Rhine, Mississippi/Ohio, Yangtze, Danube, Paraná** + Panama chokepoint. An empty river read is a gap to close (the #1 guard applies to this watch).
 *(August trade lines resolved 8/12 → `archive/SCRATCH_ARCHIVE_2026-11-23_august-trade-lines.md`. No live trade instruction stands here; TRADE.md row 1 = not armed.)*
 
-## 🔴 NEXT SESSION — START HERE (2026-12-10 16:0x ET close, catch-up pass on Will's word 15:46 ET, Claude Code Opus 5.5)
+## 🔴 NEXT SESSION — START HERE (2026-12-10 17:0x ET close, five domain workers on Will's word 16:50 ET, Claude Code Opus 5.5)
+
+1. All five dossiers refreshed 12/10 (Sonnet workers; adjudicated KB-391…395). **Kilauea S-5 met (WATCH/ORANGE since 12/08 23:43Z): log + watch; check whether it exits** (same test failing). AEO-17 unscored ~15% (RONI SON +2.15). CSU first 2027 forecast 4/8/27; Isaias TCR not yet posted.
+2. Worker archives landed in water/archive/ and regime/archive/ (inside their folders): accepted there.
+3. Then the 16:0x block below (AEO-18 on MWD summary first).
+Domains spawned this session (second round): hurricane, wildfire, seismic, water, regime — reason: every dossier last refreshed 11/05 (seismic 10/29), past instrument cadence.
+
+## (prior) NEXT SESSION — START HERE (2026-12-10 16:0x ET close, catch-up pass on Will's word 15:46 ET, Claude Code Opus 5.5)
 
 1. **AEO-18:** grade on MWD's Board Summary Report for 12/08 (WQ-882 C) — check the board page first thing (block 12:5x item 1 below).
 2. **Will owes an answer on two exit tests (KB-384):** C4 kill without the non-renewal leg would FIRE at write time (cat-loss 71.9% < 110%); C5 Rhine kill re-keyed to "low water ended" is already met (11/27). AEOLUS RECOMMENDS A (leave both as they are, labeled not gradeable), told to Will in chat ~16:1x ET 12/10: no new rule, no score change, and a river-only Rhine kill would duplicate the WQ-741 rule. **WQ-892 RULED A by Will 16:46 ET ('go with your rec'), KB-390: both kept as written; packet to PROME.** Pass-through kill RETIRED (Will 15:46 ET; WQ-891 receipt). If Will answers here: one packet to PROME.

@@ -1389,3 +1389,321 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-12-09	contargo_lws_duisburg_20ft	0	EUR_per_container	CONTARGO-KWZ	2026-12-10 15:48 ET	Ruhrort 235 cm -> above the 180 cm top of the Ruhrort schedule, no row applies; DE page table dated 10.12.2026; 0 = no schedule row, not a printed zero
 2026-12-10	contargo_lws_duisburg_20ft	0	EUR_per_container	CONTARGO-KWZ	2026-12-10 15:48 ET	Ruhrort 239 cm -> above the 180 cm top of the Ruhrort schedule, no row applies; DE page table dated 10.12.2026; 0 = no schedule row, not a printed zero
 2026-12-10	danube_stations_below_lkv	0	count	OVF-LKV-ARCGIS	2026-12-10 15:48 ET	44 Danube stations queried (HTTP 200); LKV_viszony=+1 at all 44, 0 at -1; 0 null Vizallas; smallest margin Apatin -40 vs LKV -49 (+9 cm), Kienstock 127 vs 112 (+15), Bogojevo -47 vs -66 (+19); Budapest 46 vs LKV -2; Baja 24 vs -50; Mohacs 41 vs -36 (LKV values re-set vs 9/18 read; see LOG); local datums, negatives normal; no as-of timestamp requested in outFields
+2026-11-05	lees_ferry_q	6790	cfs	USGS-09380000-00060	2026-12-10 16:54 ET	USGS NWIS dv, provisional (P); days 11/07-10, 11/15-19, 11/23, 11/27-12/02, 12/04-07, 12/09-10 absent from the service return, not zero
+2026-11-06	lees_ferry_q	6780	cfs	USGS-09380000-00060	2026-12-10 16:54 ET	USGS NWIS dv, provisional (P); days 11/07-10, 11/15-19, 11/23, 11/27-12/02, 12/04-07, 12/09-10 absent from the service return, not zero
+2026-11-11	lees_ferry_q	6820	cfs	USGS-09380000-00060	2026-12-10 16:54 ET	USGS NWIS dv, provisional (P); days 11/07-10, 11/15-19, 11/23, 11/27-12/02, 12/04-07, 12/09-10 absent from the service return, not zero
+2026-11-12	lees_ferry_q	6820	cfs	USGS-09380000-00060	2026-12-10 16:54 ET	USGS NWIS dv, provisional (P); days 11/07-10, 11/15-19, 11/23, 11/27-12/02, 12/04-07, 12/09-10 absent from the service return, not zero
+2026-11-13	lees_ferry_q	6780	cfs	USGS-09380000-00060	2026-12-10 16:54 ET	USGS NWIS dv, provisional (P); days 11/07-10, 11/15-19, 11/23, 11/27-12/02, 12/04-07, 12/09-10 absent from the service return, not zero
+2026-11-14	lees_ferry_q	6800	cfs	USGS-09380000-00060	2026-12-10 16:54 ET	USGS NWIS dv, provisional (P); days 11/07-10, 11/15-19, 11/23, 11/27-12/02, 12/04-07, 12/09-10 absent from the service return, not zero
+2026-11-20	lees_ferry_q	6790	cfs	USGS-09380000-00060	2026-12-10 16:54 ET	USGS NWIS dv, provisional (P); days 11/07-10, 11/15-19, 11/23, 11/27-12/02, 12/04-07, 12/09-10 absent from the service return, not zero
+2026-11-21	lees_ferry_q	6810	cfs	USGS-09380000-00060	2026-12-10 16:54 ET	USGS NWIS dv, provisional (P); days 11/07-10, 11/15-19, 11/23, 11/27-12/02, 12/04-07, 12/09-10 absent from the service return, not zero
+2026-11-22	lees_ferry_q	6840	cfs	USGS-09380000-00060	2026-12-10 16:54 ET	USGS NWIS dv, provisional (P); days 11/07-10, 11/15-19, 11/23, 11/27-12/02, 12/04-07, 12/09-10 absent from the service return, not zero
+2026-11-24	lees_ferry_q	6840	cfs	USGS-09380000-00060	2026-12-10 16:54 ET	USGS NWIS dv, provisional (P); days 11/07-10, 11/15-19, 11/23, 11/27-12/02, 12/04-07, 12/09-10 absent from the service return, not zero
+2026-11-25	lees_ferry_q	6830	cfs	USGS-09380000-00060	2026-12-10 16:54 ET	USGS NWIS dv, provisional (P); days 11/07-10, 11/15-19, 11/23, 11/27-12/02, 12/04-07, 12/09-10 absent from the service return, not zero
+2026-11-26	lees_ferry_q	6820	cfs	USGS-09380000-00060	2026-12-10 16:54 ET	USGS NWIS dv, provisional (P); days 11/07-10, 11/15-19, 11/23, 11/27-12/02, 12/04-07, 12/09-10 absent from the service return, not zero
+2026-12-03	lees_ferry_q	6820	cfs	USGS-09380000-00060	2026-12-10 16:54 ET	USGS NWIS dv, provisional (P); days 11/07-10, 11/15-19, 11/23, 11/27-12/02, 12/04-07, 12/09-10 absent from the service return, not zero
+2026-12-08	lees_ferry_q	6860	cfs	USGS-09380000-00060	2026-12-10 16:54 ET	USGS NWIS dv, provisional (P); days 11/07-10, 11/15-19, 11/23, 11/27-12/02, 12/04-07, 12/09-10 absent from the service return, not zero
+2026-11-05	powell_inflow	47909	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-06	powell_inflow	40740	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-07	powell_inflow	22209	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-08	powell_inflow	16463	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-09	powell_inflow	15800	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-10	powell_inflow	13710	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-11	powell_inflow	13097	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-12	powell_inflow	12427	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-13	powell_inflow	11700	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-14	powell_inflow	9339	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-15	powell_inflow	11761	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-16	powell_inflow	11765	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-17	powell_inflow	11086	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-18	powell_inflow	14517	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-19	powell_inflow	12104	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-20	powell_inflow	11761	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-21	powell_inflow	11414	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-22	powell_inflow	10054	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-23	powell_inflow	9343	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-24	powell_inflow	8702	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-25	powell_inflow	9719	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-26	powell_inflow	8327	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-27	powell_inflow	9012	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-28	powell_inflow	9369	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-29	powell_inflow	8323	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-30	powell_inflow	8325	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-12-01	powell_inflow	10682	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-12-02	powell_inflow	6874	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-12-03	powell_inflow	7919	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-12-04	powell_inflow	9652	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-12-05	powell_inflow	7575	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-12-06	powell_inflow	8274	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-12-07	powell_inflow	7564	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-12-08	powell_inflow	7611	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-12-09	powell_inflow	7624	cfs	USBR-919-29	2026-12-10 16:54 ET	USBR hydrodata 919/29 csv tail; daily; rounded to whole cfs; 11/04 53,324 peak of second storm pulse (earlier row in LOG)
+2026-11-11	vicksburg_stage	7.130	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-12	vicksburg_stage	7.293	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-13	vicksburg_stage	7.491	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-14	vicksburg_stage	7.913	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-15	vicksburg_stage	8.552	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-16	vicksburg_stage	9.025	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-17	vicksburg_stage	9.463	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-18	vicksburg_stage	9.969	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-19	vicksburg_stage	10.195	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-20	vicksburg_stage	10.112	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-21	vicksburg_stage	10.035	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-22	vicksburg_stage	9.802	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-23	vicksburg_stage	9.231	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-24	vicksburg_stage	8.619	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-25	vicksburg_stage	8.139	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-26	vicksburg_stage	7.806	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-27	vicksburg_stage	7.308	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-28	vicksburg_stage	6.565	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-29	vicksburg_stage	5.795	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-30	vicksburg_stage	5.231	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-01	vicksburg_stage	4.865	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=22); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-02	vicksburg_stage	5.213	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-03	vicksburg_stage	6.204	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-04	vicksburg_stage	7.769	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-05	vicksburg_stage	9.485	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-06	vicksburg_stage	11.245	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-07	vicksburg_stage	13.383	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-08	vicksburg_stage	15.405	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-09	vicksburg_stage	16.978	ft	NOAA-NWPS-VCKM6	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 0.8 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-11	cairo_stage	16.492	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-13	cairo_stage	17.200	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-14	cairo_stage	16.973	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-15	cairo_stage	15.820	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-16	cairo_stage	15.552	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=22); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-17	cairo_stage	15.811	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-18	cairo_stage	14.712	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-19	cairo_stage	13.826	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-20	cairo_stage	13.730	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-21	cairo_stage	14.012	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-22	cairo_stage	12.770	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-23	cairo_stage	11.428	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-24	cairo_stage	10.473	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-25	cairo_stage	9.925	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-26	cairo_stage	11.056	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-27	cairo_stage	12.943	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-28	cairo_stage	15.023	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-29	cairo_stage	16.360	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-30	cairo_stage	18.062	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-01	cairo_stage	19.805	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-02	cairo_stage	20.879	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-03	cairo_stage	21.625	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-04	cairo_stage	22.027	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-05	cairo_stage	22.290	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-06	cairo_stage	22.772	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-07	cairo_stage	24.048	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-08	cairo_stage	26.197	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-12-09	cairo_stage	28.265	ft	NOAA-NWPS-CIRI2	2026-12-10 16:54 ET	BASIS=DAILY_MEAN of hourly obs, UTC calendar day (n=24); observed level only, NO GRADE; NWPS lowThreshold 10.3 ft; NWPS observed window begins 11/10 (30 d)
+2026-11-05	stlouis_stage	5.26	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-06	stlouis_stage	5.94	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-07	stlouis_stage	8.95	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-08	stlouis_stage	10.86	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-09	stlouis_stage	12.68	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-10	stlouis_stage	12.71	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-11	stlouis_stage	12.55	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-12	stlouis_stage	11.38	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-13	stlouis_stage	10.57	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-14	stlouis_stage	10.60	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-15	stlouis_stage	10.35	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-16	stlouis_stage	9.50	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-17	stlouis_stage	7.79	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-18	stlouis_stage	7.36	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-19	stlouis_stage	6.78	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-20	stlouis_stage	6.03	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-21	stlouis_stage	4.31	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-22	stlouis_stage	3.67	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-23	stlouis_stage	4.78	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-24	stlouis_stage	4.67	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-25	stlouis_stage	4.60	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-26	stlouis_stage	4.30	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-27	stlouis_stage	4.48	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-28	stlouis_stage	4.13	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-29	stlouis_stage	3.76	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-30	stlouis_stage	4.59	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-12-01	stlouis_stage	4.49	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-12-02	stlouis_stage	4.73	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-12-03	stlouis_stage	3.93	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-12-04	stlouis_stage	3.93	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-12-05	stlouis_stage	3.59	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-12-06	stlouis_stage	3.71	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-12-07	stlouis_stage	5.79	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-12-08	stlouis_stage	8.06	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-12-09	stlouis_stage	10.01	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-12-10	stlouis_stage	9.90	ft	USGS-07010000-00065	2026-12-10 16:54 ET	BASIS=OBSERVATION_AT_0800 (USGS statistic optionCode 30800) -- NOT a daily mean; provisional. NO reference plane found for this gauge: CARRY WITH NO ADJECTIVE
+2026-11-10	maxau_q	472.7	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-11	maxau_q	593.9	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-12	maxau_q	604.8	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-13	maxau_q	522.3	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-14	maxau_q	605.6	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-15	maxau_q	500.5	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-16	maxau_q	492.3	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-17	maxau_q	566.3	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-18	maxau_q	696.4	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-19	maxau_q	869.8	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-20	maxau_q	1063.5	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-21	maxau_q	1177.1	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-22	maxau_q	1229.1	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-23	maxau_q	1323.0	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-24	maxau_q	1492.3	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-25	maxau_q	1279.4	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-26	maxau_q	1109.0	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-27	maxau_q	1036.2	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-28	maxau_q	934.2	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-29	maxau_q	822.7	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-30	maxau_q	773.8	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-01	maxau_q	755.5	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-02	maxau_q	725.9	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-03	maxau_q	687.0	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-04	maxau_q	657.1	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-05	maxau_q	674.0	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-06	maxau_q	617.2	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-07	maxau_q	594.7	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-08	maxau_q	641.0	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-09	maxau_q	596.7	m3_s	WSV-PEGELONLINE-MAXAU-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-10	worms_q	418.2	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-11	worms_q	509.0	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-12	worms_q	616.4	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-13	worms_q	630.6	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-14	worms_q	581.5	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-15	worms_q	600.5	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-16	worms_q	567.5	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-17	worms_q	581.9	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-18	worms_q	691.4	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-19	worms_q	805.8	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-20	worms_q	956.0	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-21	worms_q	1188.0	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-22	worms_q	1310.4	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-23	worms_q	1306.2	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-24	worms_q	1399.8	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-25	worms_q	1499.2	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-26	worms_q	1337.2	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-27	worms_q	1175.5	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-28	worms_q	1068.3	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-29	worms_q	959.3	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-30	worms_q	852.0	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-01	worms_q	787.9	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-02	worms_q	770.3	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-03	worms_q	736.6	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-04	worms_q	705.8	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-05	worms_q	686.8	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-06	worms_q	684.6	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-07	worms_q	652.7	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-08	worms_q	630.7	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-09	worms_q	653.1	m3_s	WSV-PEGELONLINE-WORMS-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-10	mainz_q	472.0	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-11	mainz_q	520.1	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-12	mainz_q	657.9	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-13	mainz_q	743.4	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-14	mainz_q	713.8	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-15	mainz_q	689.5	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-16	mainz_q	691.6	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-17	mainz_q	742.6	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-18	mainz_q	874.7	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-19	mainz_q	997.0	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-20	mainz_q	1125.3	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-21	mainz_q	1382.0	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-22	mainz_q	1568.0	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-23	mainz_q	1605.3	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-24	mainz_q	1629.8	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-25	mainz_q	1719.5	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-26	mainz_q	1598.1	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-27	mainz_q	1388.8	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-28	mainz_q	1276.2	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-29	mainz_q	1162.7	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-30	mainz_q	1069.5	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-01	mainz_q	985.7	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-02	mainz_q	942.5	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-03	mainz_q	905.9	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-04	mainz_q	869.1	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-05	mainz_q	840.0	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-06	mainz_q	806.9	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-07	mainz_q	798.6	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-08	mainz_q	757.5	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-09	mainz_q	771.3	m3_s	WSV-PEGELONLINE-MAINZ-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-10	kaub_q	494.2	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-11	kaub_q	510.0	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-12	kaub_q	603.7	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-13	kaub_q	721.2	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-14	kaub_q	742.2	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-15	kaub_q	694.4	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-16	kaub_q	699.0	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-17	kaub_q	726.6	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-18	kaub_q	860.6	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-19	kaub_q	978.5	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-20	kaub_q	1111.1	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-21	kaub_q	1354.6	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-22	kaub_q	1576.0	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-23	kaub_q	1627.7	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-24	kaub_q	1630.0	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-25	kaub_q	1718.9	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-26	kaub_q	1665.0	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-27	kaub_q	1465.0	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-28	kaub_q	1338.2	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-29	kaub_q	1221.1	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-30	kaub_q	1120.8	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-01	kaub_q	1023.1	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-02	kaub_q	967.5	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-03	kaub_q	933.8	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-04	kaub_q	903.0	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-05	kaub_q	869.5	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-06	kaub_q	828.4	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-07	kaub_q	824.2	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-08	kaub_q	787.2	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-09	kaub_q	770.4	m3_s	WSV-PEGELONLINE-KAUB-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-10	duisburg_ruhrort_q	627.0	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-11	duisburg_ruhrort_q	637.7	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-12	duisburg_ruhrort_q	663.7	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-13	duisburg_ruhrort_q	681.6	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-14	duisburg_ruhrort_q	746.3	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-15	duisburg_ruhrort_q	842.9	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-16	duisburg_ruhrort_q	885.4	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-17	duisburg_ruhrort_q	935.1	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-18	duisburg_ruhrort_q	1150.8	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-19	duisburg_ruhrort_q	1471.6	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-20	duisburg_ruhrort_q	1788.1	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-21	duisburg_ruhrort_q	2114.4	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-22	duisburg_ruhrort_q	2322.3	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-23	duisburg_ruhrort_q	2470.1	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-24	duisburg_ruhrort_q	2347.7	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-25	duisburg_ruhrort_q	2208.8	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-26	duisburg_ruhrort_q	2146.7	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-27	duisburg_ruhrort_q	2087.8	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-28	duisburg_ruhrort_q	1926.8	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-29	duisburg_ruhrort_q	1732.4	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-30	duisburg_ruhrort_q	1609.3	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-01	duisburg_ruhrort_q	1481.1	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-02	duisburg_ruhrort_q	1368.0	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-03	duisburg_ruhrort_q	1278.8	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-04	duisburg_ruhrort_q	1225.6	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-05	duisburg_ruhrort_q	1187.2	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-06	duisburg_ruhrort_q	1140.0	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-07	duisburg_ruhrort_q	1091.7	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-08	duisburg_ruhrort_q	1056.6	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-09	duisburg_ruhrort_q	1053.9	m3_s	WSV-PEGELONLINE-DUISBURG-RUHRORT-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-14	emmerich_q	695.9	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-15	emmerich_q	772.6	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-16	emmerich_q	854.3	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-17	emmerich_q	906.3	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-18	emmerich_q	1026.1	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-19	emmerich_q	1279.1	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-20	emmerich_q	1558.0	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-21	emmerich_q	1891.8	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-22	emmerich_q	2146.4	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-23	emmerich_q	2328.4	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-24	emmerich_q	2344.2	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-25	emmerich_q	2213.4	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-26	emmerich_q	2102.7	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-27	emmerich_q	2065.7	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-28	emmerich_q	1970.4	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-29	emmerich_q	1811.4	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-11-30	emmerich_q	1663.3	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-01	emmerich_q	1544.5	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-02	emmerich_q	1422.4	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-03	emmerich_q	1318.9	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-04	emmerich_q	1240.7	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-05	emmerich_q	1196.6	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-06	emmerich_q	1156.6	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-07	emmerich_q	1109.5	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-08	emmerich_q	1073.8	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-09	emmerich_q	1056.8	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D

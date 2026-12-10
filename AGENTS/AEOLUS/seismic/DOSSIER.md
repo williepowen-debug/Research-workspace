@@ -1,8 +1,30 @@
 # AEOLUS · SEISMIC — baseline dossier
 
-**First read: 2026-08-13** (folder created same day). **Status: 🟡 event-triggered watch — no trigger currently fired.**
+**First read: 2026-08-13** (folder created same day). **Status: 🟡 event-triggered watch — no trigger fired by AEOLUS; S-5 letter met on 2026-12-08 (Kilauea), awaiting AEOLUS grade.**
 
-> **Last real data refresh: 2026-10-29**  ·  **Gap scan 9/28→10/29 run 2026-10-29 (worker; full report `RUN_REPORT.md`)**
+> **Last real data refresh: 2026-12-10**  ·  **Gap scan 10/29→12/10** (worker; full report `RUN_REPORT.md`)
+
+---
+
+## 🟠 GAP SCAN 2026-10-29 → 2026-12-10 (worker observation, pulled 2026-12-10 16:51 ET; AEOLUS grades)
+
+**Current state: one trigger's LETTER is met NOW (S-5, Kilauea). Nothing else met. The worker fires nothing.**
+
+| Trigger | Gap result | Letter |
+|---|---|---|
+| **S-5** | **Kilauea ADVISORY/YELLOW -> WATCH/ORANGE on 2026-12-08 23:43:35Z** (`codeChangeDate`), NVEWS **Very High Threat**, still WATCH/ORANGE at the 2026-12-10 notice (alertDate 20:01:19). HVO: precursory activity for episode 58 began Dec 8, episode likely Dec 10-12. GVP weekly (to 12/1) still had Advisory/Yellow, consistent with a change on 12/8. | **BOTH LEGS MET NOW (current, not historical)** - not fired by worker. WQ-731: alert-only events are log-only for the promotion count. |
+| S-2 | FDSN 10/29-12/10: M6.0+ = 19, **M7.0+ = 1**: M7.4 295 km ESE of Attu Station, Alaska 11/30 (PAGER green, tsunami=1 flag only, remote Aleutians). PAGER red/orange = 0. Largest others M6.8 (Nueva Palestina Mexico 11/30, depth 139 km, green; Timor-Leste 11/21, green). Side note: M5.01 Manhattan Beach CA 11/28 (LA area, green, below any threshold). | not met (OR table reading; no insured estimate in pulled sources) |
+| S-1 | GVP RSS HTTP 200 this time (edition 12/2, week 11/26-12/2): new eruptive activity **Pelorus Reef, Tonga** (submarine, from 11/20; pumice rafts; aviation Yellow, maritime Red). No VEI, no stratospheric SO2 reported; no SO2 command registered. | not evidenced |
+| S-3 | no closure reported in GVP; no VAAC command registered | not evidenced (instrument gap) |
+| S-4 | no named energy asset in pulled USGS content; no registered instrument | not evidenced (instrument gap) |
+
+**Coverage caveats:** (1) GVP RSS holds ONE edition, so weeks 10/29-11/25 are not visible through the registered command. (2) `volcanoApi/elevated` returns only the latest alert change, so any Kilauea WATCH episode between 10/17 and 12/8 would not show; the only evidence on that span is the prior-state field (ADVISORY/YELLOW immediately before 12/8) and GVP to 12/1. (3) The `hansApi` notice link returned `[]`; the HVO synopsis above is from the `elevated` record itself.
+
+**Counts:** 30-day significant feed 24 (max M7.4), elevated US volcanoes 3 (Kilauea and Great Sitkin WATCH/ORANGE, Ahyi ADVISORY/YELLOW; Shishaldin no longer listed), GVP items 23. Dormancy clock (README) unchanged by the worker; AEOLUS decides whether the S-5 state matters to it.
+
+---
+
+> *(superseded header) **Last real data refresh: 2026-10-29**  ·  **Gap scan 9/28→10/29 run 2026-10-29 (worker; full report `RUN_REPORT.md`)***
 
 ---
 

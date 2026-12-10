@@ -48,3 +48,11 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-11-20	nifc_preparedness_level	1	level	NIFC-NFN	2026-11-23 14:04 ET	PL 1 since 10/14
 2026-11-20	nifc_acres_ytd	9498549	acres	NIFC-NFN	2026-11-23 14:04 ET	1/1-11/20; NFN page (statistics page not read); 10-yr avg 6521188
 2026-11-20	nifc_fires_ytd	70127	count	NIFC-NFN	2026-11-23 14:04 ET	1/1-11/20; NFN page; 10-yr avg 54083
+2026-12-04	nifc_preparedness_level	1	level	NIFC-NFN	2026-12-10 16:51 ET	NFN banner 'as of October 14, 2026 at 7:30 a.m. MDT'; report dated Dec 4 (updated Fridays); narrative 'remains at 1'. PL1 since 10/14
+2026-12-04	nifc_acres_ytd	9513043	acres	NIFC-NFN	2026-12-10 16:51 ET	NFN 2026 (1/1-12/04); 10-yr avg 2016-2025 = 6,716,207; +14,494 vs NFN 11/20 (9,498,549)
+2026-12-04	nifc_fires_ytd	71271	count	NIFC-NFN	2026-12-10 16:51 ET	NFN 1/1-12/04; 10-yr avg 55,818; +1,144 vs NFN 11/20
+2026-12-04	nifc_acres_pct_10yr_avg	142	pct	NIFC-NFN	2026-12-10 16:51 ET	ACREAGE - NOT the cat-loss band. Computed 9,513,043/6,716,207 = 141.64% (NFN publishes no pct; computed here); fires 71,271/55,818 = 127.7%
+2026-12-04	nifc_large_fires_uncontained	0	count	NIFC-NFN	2026-12-10 16:51 ET	NFN table 'Total number of large fires' 0, but the same page narrative names THREE large uncontained fires (Dugger AL, Little Ridge VA, Apperson OK); the two NFN fields disagree; 196 personnel in narrative
+2026-12-10	nifc_acres_ytd	9518894	acres	NIFC-statistics	2026-12-10 16:51 ET	Statistics page 'Year-to-date Acres Burned', Last Updated Thursday Dec 10 2026 06:34; +5,851 vs NFN 12/04; 'Acres Burned on Large Fires' 12,318
+2026-12-10	nifc_fires_ytd	71580	count	NIFC-statistics	2026-12-10 16:51 ET	Statistics page 'Year-to-date Wildfires' Last Updated 2026-12-10 06:34; +309 vs NFN 12/04
+2026-12-10	nifc_large_fires_uncontained	0	count	NIFC-statistics	2026-12-10 16:51 ET	Statistics page 'Total Number of Large Fires Being Suppressed' 0 (agrees with NFN table 0; NFN narrative 12/04 said 3); New Large Fires 0; Personnel Assigned 116

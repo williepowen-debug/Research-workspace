@@ -1,8 +1,31 @@
 # AEOLUS · WILDFIRE — live dossier
 
-**As-of: 2026-10-28.** Consolidated from KB-AEO-030/031/032/037/056 + the 2026-08-21, 2026-08-27, 2026-09-18, 2026-09-28, 2026-10-09 and 2026-10-29 worker runs. **The 9/28 refresh and the 9/18 body (§1–§6) were rotated to archive 10/10 — pointer below. The 10/29 block is the live peril + loss state; the 10/09 block still carries the October-outlook AEO-09 table (no newer outlook exists).**
+**As-of: 2026-12-10 (worker refresh; older blocks below kept as history).** Consolidated from KB-AEO-030/031/032/037/056 + the 2026-08-21, 2026-08-27, 2026-09-18, 2026-09-28, 2026-10-09 and 2026-10-29 worker runs. **The 9/28 refresh and the 9/18 body (§1–§6) were rotated to archive 10/10 — pointer below. The 10/29 block is the live peril + loss state; the 10/09 block still carries the October-outlook AEO-09 table (no newer outlook exists).**
 
-> **Last real data refresh: 2026-11-05**  ·  **Dossier written: 2026-11-05**
+> **Last real data refresh: 2026-12-10**  ·  **Dossier written: 2026-12-10**
+
+### 🆕 2026-12-10 WORKER REFRESH — supersedes the 10/29 peril figures (older blocks below are history)
+
+| Instrument | Value | As-of / surface | Delta |
+|---|---|---|---|
+| **Preparedness Level** | **1 of 5**, "as of October 14, 2026 at 7:30 a.m. MDT" | NFN report dated 12/04 (updated Fridays) | unchanged since 10/14 |
+| **Acres YTD** | **9,513,043** (NFN 12/04) · **9,518,894** (statistics, Last Updated 12/10 06:34) · **9,506,248** (outlook, to 11/30) | three surfaces, three dates | +14,494 NFN 11/20 to 12/04 |
+| **Fires YTD** | **71,271** (NFN 12/04) · **71,580** (statistics 12/10) · **71,040** (outlook, 11/30) | | +1,144 vs NFN 11/20 |
+| **10-yr avg YTD 2016-2025 (12/04)** | **55,818 fires · 6,716,207 ac**; computed 141.64% acres / 127.7% fires (NFN prints no pct) | NFN 12/04 | outlook states 143% / 128% to 11/30 |
+| **Large fires** | statistics 12/10: **0**; NFN table 12/04: **0**; NFN narrative 12/04 names **3** (Dugger AL, Little Ridge VA, Apperson OK) | | the two NFN fields disagree |
+| Personnel | 116 (statistics 12/10) · 196 (NFN narrative 12/04) | | |
+
+ACREAGE, NOT LOSS: 142% is an acreage percentage; it is not the cat-loss band. The last loss vintage in this folder is Gallagher Re 9M 2026 at 71.9% (global, secondary, 10/21).
+
+**Outlook issued 12/01 (next 1/1/2027; Last-Modified 12/01 20:01:41 GMT):** through 11/30, 143% acres / 128% fires; November activity very low; PL1. Significant fire potential NORMAL across most of the country. Below normal: NE AZ to NW NM (Dec-Jan), Florida peninsula (Jan) spreading to the northern Gulf and SE coast by March. Above normal in March: central Montana, parts of central and south Texas. Southern Area text names Texas above normal only for March; Oklahoma is not named. Outlook text: just over 40% of the country in drought as of 11/24 (drought is owned by `../water/`; AEOLUS figure CONUS D1-D4 34.06% valid 12/08, KB-AEO-388, not re-pulled). AEO-09 not graded here; December current-month panel does not name TX or OK above normal (map panels not extracted this run, text only).
+
+**Insured-loss leg:** no new tally. **Spokane:** still no WA state EOC final structure tally (now 5+ runs). WebSearch 12/10 (secondary): Cotality preliminary $1.0-1.3B stands; Insurance Journal / Claims Journal 11/12 headline ~$1B WA claims (not opened); Insurance Journal 9/08 ">$600M" (not reconciled). County assessor said a fuller tally was expected within ~6 weeks (snippet undated). Structure counts (~900, 833) remain unverified and not averaged. Nothing near the >$10B C4 line, no carrier insolvency found.
+
+**California 12/01 burn-scar flows (flood/post-fire, noted only):** WebSearch secondary: LA city evacuation orders ~215-217 properties near burn scars; >115 flood reports including 7 debris-flow reports; a Ventura County debris flow hit a home. No Palisades/Franklin damage count and no NWS/county primary damage figure retrieved; no insured-loss figure. See LOG 12/02 and 12/10.
+
+**Worker note:** Artemis.bm remains STOPPED (WQ-847 B), so no Artemis read was attempted. CAL FIRE and the Gallagher Re primary were not pulled.
+
+---
 
 ### 11/05 AEOLUS DIRECT PASS (no worker)
 **NIFC outlook issued 11/02:** November Southern Area NORMAL, largely on low confidence; above normal confined to PR/USVI; below normal builds over the FL peninsula Jan–Feb. **AEO-09 HIT, weaker on mechanism** (KB-239). PL 1 since 10/14.
