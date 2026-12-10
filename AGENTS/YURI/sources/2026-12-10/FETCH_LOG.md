@@ -15,3 +15,10 @@ Raw HTML, PDFs and page renders are kept off-repo in the session scratchpad; ext
 **Secondary sources, labelled as secondary (WebSearch about 14:36Z, result summaries only, no pages opened):** Euronews 09.12, "Norway tracks Russian convoy in Baltic that turned back after Ukrainian strike"; Army Recognition and OCCRP (dates unclear) on heavy machine guns on the Kaliningrad LNG carrier Marshal Vasilevskiy. No Western coverage of the 10.12 broadcast was indexed at search time.
 
 **Not requested (known blocks, unchanged):** mid.ru, tass.ru, mil.ru. **Not read:** the remainder of the 81516 transcript (not yet published at 14:32Z); Peskov's daily briefings; Zakharova's 09.12 briefing transcript (97882, headline list only).
+
+**Re-fetch after CATO's review (Will's paste 10:44 ET), same client string, no block, challenge or refusal:**
+
+| Time | Request | Result |
+|---|---|---|
+| 15:45:51Z | kremlin.ru events/president/transcripts/81516 (http) | 200, 319,531 B (sha256 538d2934…f8966). A second part is published, about 24,000 characters of text more than at 14:32Z; it still ends «Продолжение следует». New part keyword-scanned: 0 «Калининград», 0 «мораторий», 0 «перемир», 0 «Трамп», 0 «Искандер», 0 «Орешник»; «энергетик» once (nuclear energy with Iran). Read: Putin on Lukashenko's offer to come to Moscow with Zelensky, «Пусть приезжает» |
+| 15:45:52Z | t.me/s/mod_russia?q=Калининград (Defence Ministry public preview, search) | 200, 217,832 B (sha256 2bb1aaf7…f9e7). 20 results, 2024-07-08 to 2026-12-10, newest post 69765 (10.12 09:40Z) relays Putin's Kaliningrad line («Россия усилит военную составляющую для обороны региона») and names no system or unit. Channel reachable and searchable: added to YUR-011's fixed channel set |
