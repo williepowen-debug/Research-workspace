@@ -31,6 +31,8 @@
 
 - [2026-12-08] **A resolution note's closing sentence named a non-session as the low.** I wrote that 'the 11/21 close' was the window's bottom; 11/21 was a Saturday and outside the window (the low was the 11/20 anchor, 6,910.39). Caught before commit. A sentence summarising a series gets the same date check as the series itself (Feedback 12/03 shape).
 
+- [2026-12-09] **A stop is per HOST; I told Will and TERRY the whole agency was closed.** www.bls.gov is stopped; api.bls.gov is a separate host and was never stopped (SITE_STOPS line 86, and my own References row 2026-11-06 said the API works). Caught in the evening read-through. Before telling anyone a data route is closed, read the stop row's host scope.
+
 ## Findings
 
 - [2026-04-17] When oil shocks reverse on unilateral headlines, regional-bank beta (KRE, APO) gives back most of the AM rally by close — conviction bid is small vs beta bid.
@@ -79,7 +81,7 @@
 
 ### NEXT SESSION
 
-1. **Thu 12/10 08:30 ET CPI:** read the BLS figure via a wire or Will (bls.gov is a STOP), cross-check FRED CPILFESL; grade the kill rule's leg 2; send TERRY the second dated January figure (packet, carve-out ①); log the release row in STATUS § RELEASES.
+1. **Thu 12/10 08:30 ET CPI:** core m/m SA from **api.bls.gov** (separate host, NOT stopped, SITE_STOPS line 86; series CUSR0000SA0L1E, m/m from the index, one decimal), cross-check FRED CPILFESL; BLS's published one-decimal figure governs the kill leg (quote a wire or Will's read beside it). Grade kill leg 2; send TERRY the second dated January figure (packet, carve-out ①); log the release row in STATUS § RELEASES.
 2. FRED catch-up: SP500 and VIXCLS 12/09 (confirm RANGE and the 20.66 settle), HY/CCC 12/09 cells into MARKET_DATA notes.
 3. **Fri 12/11 funding deadline** (BEA/OMB, not bls.gov; D:L1507). PPI 12/15 only if funded. Nvidia 10-Q is VULCAN's grade.
 4. PROME's owed-today packet is in `inbox/processed/`; its this-week items are 1–3 above.

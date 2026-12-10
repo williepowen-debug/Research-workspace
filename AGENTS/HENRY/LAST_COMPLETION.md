@@ -1,6 +1,6 @@
 # HENRY — 2026-12-09 (Wed), FOMC day (Claude Code, Opus 5.5, desktop; launched by Will in his own window, session henry-8b)
 
-**Status:** COMPLETE. Boot 12:37 ET; Fed read 14:00–14:05 ET; close and closeout 16:20–16:4x ET.
+**Status:** COMPLETE. Boot 12:37 ET; Fed read 14:00–14:05 ET; close and closeout 16:20–16:4x ET; after-close update 17:0x ET (Will via PROME); key-file read-through 19:0x ET (Will's ask).
 
 ## CHANGED
 `STATUS.md` (FOMC block, close block, thresholds, vol and credit blocks; rotated to 68% of budget) · `STATUS_COLD.md` (§ ROT-12/09a, ROT-12/09b) · `workbook/PREDICTIONS.tsv` (HEN-63) · `workbook/KB.tsv` (ML-HEN-308) · `workbook/MARKET_DATA.tsv` (12/08, 12/09 rows) · `scripts/credit_monitor.py` · `MAINTENANCE.md` · `CLAUDE.md` (trims K38–K52) · `domain/ECON_CALENDAR.md` (rebuilt) · `board_log.tsv` · `dashboard/*` (v9) · `NEXUS_BRIEF.md` · `MEMORY.md` · packets to TERRY (2), PROME (2).
@@ -19,15 +19,17 @@ The Fed hiked to 4.00–4.25% with two more hikes in its 2027 projections; HEN-6
 | credit_monitor.py | Total-return repair; PROME's independent read applied (1 wrong fixed, 3 imprecise fixed, 1 partly, 3 stated as limits) |
 | Housekeeping | Charter 38.3 → 30.7 KB; calendar rebuilt to 1/29; bls.gov recorded as a STOP; WALTER lane 6 → 0, inbox → 0 |
 | Dashboard | v9 at the same URL https://claude.ai/artifact/W7ALXXxkW4mGJHLHjrbeyr |
+| After close (17:0x ET) | Nvidia 10-Q filed 16:41 ET, no restatement; no change to the cascade read. VIX close unsettled: 20.66 → 20.73 (vendor bar) vs VIOLET 21.08; FRED settles 12/10. Memo to PROME |
+| Read-through (19:0x ET) | STATUS stale cells refreshed (thesis triad, CCC, USD/JPY, 200-day and 50-day, Next list); charter now says Cboe is unreachable and gamma is unpublished; **CPI route corrected: only www.bls.gov is stopped, api.bls.gov is not**; VULCAN's Nvidia facts filed; NEXUS brief re-pinned |
 
 ## Honest scope
 The press conference was not read from a transcript (secondary reports only); whether the email to governors came up is NOT ESTABLISHED. The 12/09 closes are vendor bars until FRED posts. The futures-implied odds rest on an assumed post-hike effective rate (4.14) and my reading of the January contract's 2–3bp as drift, not a measurement. Gamma is an unpublished vendor 14-day read. The Nvidia 10-Q was not checked (VULCAN's).
 
 ## GAPS / still pending
-FRED 12/09 cells; CPI 12/10 (bls.gov is a STOP: wire or Will); PROME's six READS mode questions (asked for a later session); funding outcome 12/11.
+FRED 12/09 cells; CPI 12/10 (from api.bls.gov, a host that is not stopped; I wrongly said earlier that you or a wire were the only route); PROME's six READS mode questions (asked for a later session); funding outcome 12/11.
 
 ## COMMITS
-`19136e8c81` FOMC STATUS block · `0dc78fac73` PROME memo · `96a0ce4a46` TERRY one rule · `c962c1f9fd` close, rotation, dashboard v9 · plus the credit_monitor, charter, calendar and boot commits earlier today · this file in the final commit.
+`19136e8c81` FOMC STATUS block · `0dc78fac73` PROME memo · `96a0ce4a46` TERRY one rule · `c962c1f9fd` close, rotation, dashboard v9 · plus the credit_monitor, charter, calendar and boot commits earlier today · after-close `d1cf942b1d` · read-through and this file in the final commits.
 
 ## NEXT SESSION FOLLOW-UP
 **Thu 12/10 08:30 ET: November CPI** (core 0.4%+ completes the kill on my no-January-hike call) · **Fri 12/11: federal funding runs out** (a lapse stops PPI 12/15, PCE and GDP 12/23) · Fri 12/18 Bank of Japan · Tue–Wed 1/26–1/27 FOMC (HEN-66).
