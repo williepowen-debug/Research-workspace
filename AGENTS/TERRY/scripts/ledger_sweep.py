@@ -830,9 +830,31 @@ def today_tokens(now: datetime) -> tuple[str, ...]:
     return (now.strftime("%Y-%m-%d"), f"{now.month}/{now.day}", now.strftime("%m/%d"))
 
 
+# Token-boundary repair (DAEDALUS 2026-12-10, PROME's permission of that date, DOCKET
+# line 1592; defect found by TERRY 2026-12-03, research/2026-12-03_session/NOTE.md:61).
+# Today's date was found by plain substring search, so on 12/03 the token "12/3"
+# matched inside "12/31" ("Thu 12/31 15:00 ET", a time stop on setups/INDEX.md) and
+# check E reported a future stamp. The same false fire recurs on the left side from
+# January: "1/15" inside "11/15". Now a token counts as today's date only when no digit
+# touches it on either side. Residue, stated: a US-style "3/1/26" read on 1/26 still
+# matches (a "/" on the left is allowed, because "2026/1/26" is today's date); none of
+# TERRY's ledgers used that form on 2026-12-10.
+# Half-padded forms of today's date are searched for by name. The plain substring
+# search found "01/5" through the unpadded token "1/5", and with boundaries it would
+# not, so that form is kept. "1/05" was NOT found before and is found now: new
+# detection of a true stamp, not preserved detection.
+# Residue that this repair does not touch (each fired before it and still fires;
+# independent read 2026-12-10): today's month/day in ANOTHER year ("12/3/2025 12:20"
+# read on 2026-12-03), a range that starts today ("12/3-12/5 16:20", where the time
+# belongs to 12/5), and fraction- or version-like text ("1/2/3 12:20" read on 2/3).
+def today_date_ends(line: str, now: datetime) -> list[int]:
+    forms = set(today_tokens(now)) | {f"{now.month:02d}/{now.day}", f"{now.month}/{now.day:02d}"}
+    return [m.end() for t in sorted(forms)
+            for m in re.finditer(rf"(?<!\d){re.escape(t)}(?!\d)", line)]
+
+
 def check_future_stamps(surfaces: dict[str, str], now: datetime) -> list[str]:
     findings: list[str] = []
-    toks = today_tokens(now)
     cutoff = now.hour * 60 + now.minute + STAMP_SKEW_TOLERANCE_MIN
     for name, text in surfaces.items():
         for lineno, raw in enumerate(text.splitlines(), 1):
@@ -845,7 +867,7 @@ def check_future_stamps(surfaces: dict[str, str], now: datetime) -> list[str]:
             if any(w in low for w in FUTURE_EVENT_WORDS):
                 continue
             # Every position where today's date ends, so adjacency can be tested.
-            date_ends = [m.end() for t in toks for m in re.finditer(re.escape(t), line)]
+            date_ends = today_date_ends(line, now)
             if not date_ends:
                 continue
             for tm in TIME_RE.finditer(line):
@@ -1485,6 +1507,51 @@ def selftest() -> int:
        len(check_future_stamps({"S": f"**Updated:** {_d} Tue **12:20-12:45 ET**"}, _now)) == 1)
     ok("a time glued to letters stays unmatched, as before ('12:30ET')",
        check_future_stamps({"S": f"**Updated:** {_d} 12:30ET"}, _now) == [])
+
+    # -------- check E token-boundary repair (DAEDALUS 2026-12-10). The founding defect,
+    # found by TERRY on 2026-12-03: today's "12/3" matched inside "12/31".
+    _n3 = datetime(2026, 12, 3, 10, 33)
+    # Verbatim setups/INDEX.md line 68 as it stood on 2026-12-03 (commit 64bea8373e).
+    _real_1203 = (
+        "| **MGMT-KRE65P-DEC31** | CONDITIONAL — current state declaration; prior dated details follow. "
+        "🟡 **MANAGEMENT NOTE, 2026-10-01 — recorded, Will's hand (TRY-COND-KREADD read NO FILL the same day; not re-litigated); "
+        "sell-or-roll by Thu 12/31 15:00 ET.** Rolled 9/30 out of the Sep-30 60P (strike 60 → 65). "
+        "4.9% OTM at 11:09; 2.00/2.28, OI 83 — work a limit. "
+        "| MGMT | KRE Dec-31 65P ×2 (bought 9/30 @ $1.68, $337.33) | Thu 12/31 15:00 ET | REGINALD; Will's hand | `USO150C-KRE65P_roll-management-notes_2026-10-01.md` § B |")
+    ok("★★ NO FP: the real 12/03 line - '12/3' must not match inside '12/31' (a time stop)",
+       check_future_stamps({"INDEX.md": _real_1203}, _n3) == [])
+    ok("NO FP: a short rebuilt line of the same shape ('time stop Thu 12/31 15:00 ET')",
+       check_future_stamps({"INDEX.md": "| QQQ-BOUNCE | time stop Thu 12/31 15:00 ET | "
+                                        "updated on the trigger log |"}, _n3) == [])
+    ok("★ a true future stamp on today's short date still fires ('REVISED 12/3 12:20')",
+       len(check_future_stamps({"INDEX.md": "🔴 **REVISED 12/3 12:20 — BRENT RULED**"}, _n3)) == 1)
+    ok("NO FP: '12/1' does not match inside '12/10' (every 12/10 to 12/19 line, read on 12/1)",
+       check_future_stamps({"S": "updated: order day 12/10 15:55 ET"},
+                           datetime(2026, 12, 1, 10, 0)) == [])
+    ok("★ NO FP on the LEFT side: '1/15' does not match inside '11/15' (January reads)",
+       check_future_stamps({"S": "graded 11/15 16:20 ET"}, datetime(2027, 1, 15, 10, 0)) == [])
+    ok("NO FP: the zero-padded token '01/15' does not match inside '01/150'",
+       check_future_stamps({"S": "updated: row 01/150 16:20"}, datetime(2027, 1, 15, 10, 0)) == [])
+    ok("NO FP: the ISO token does not match inside a longer digit run",
+       check_future_stamps({"S": "updated: id 2026-12-031 12:20"}, _n3) == [])
+    ok("today's short date followed by a comma still counts ('12/3, 12:20')",
+       len(check_future_stamps({"S": "Updated 12/3, 12:20 ET"}, _n3)) == 1)
+    ok("today's short date at the start of a line and in parentheses still counts",
+       len(check_future_stamps({"S": "12/3 12:20 updated"}, _n3)) == 1
+       and len(check_future_stamps({"S": "Updated (12/3 12:20)"}, _n3)) == 1)
+    ok("today's date written with slashes and a year still counts ('2026/12/3 12:20')",
+       len(check_future_stamps({"S": "Updated 2026/12/3 12:20"}, _n3)) == 1)
+    ok("the zero-padded short date still counts ('12/03 12:20')",
+       len(check_future_stamps({"S": "Updated 12/03 12:20"}, _n3)) == 1)
+    _j5 = datetime(2027, 1, 5, 10, 0)
+    ok("the half-padded form '01/5' still counts, as it did before the repair",
+       len(check_future_stamps({"S": "Updated 01/5 12:20"}, _j5)) == 1)
+    ok("the half-padded form '1/05' counts (new detection: it was missed before the repair)",
+       len(check_future_stamps({"S": "Updated 1/05 12:20"}, _j5)) == 1)
+    ok("NO FP: on 1/5 neither '11/5' nor '1/50' is today's date, nor '11/05' (guards the new '1/05' form)",
+       check_future_stamps({"S": "graded 11/5 16:20 ET"}, _j5) == []
+       and check_future_stamps({"S": "updated: row 1/50 16:20"}, _j5) == []
+       and check_future_stamps({"S": "graded 11/05 16:20 ET"}, _j5) == [])
 
     # -------- check H: contract count (added 2026-08-19) — the doctored pre-fix
     # state IS the test: these are the verbatim strings that stood on the live
