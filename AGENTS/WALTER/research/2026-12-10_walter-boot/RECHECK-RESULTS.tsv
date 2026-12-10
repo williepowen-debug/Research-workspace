@@ -1,0 +1,12 @@
+site	url	utc	http	content_type	bytes_read	marker	verdict
+Cboe delayed-quote service	https://cdn.cboe.com/api/global/delayed_quotes/options/_SPX.json	2026-12-10T05:12:17Z	403	text/html; charset=UTF-8	4545	Attention Required	STOPPED (final https://cdn-api.cboe.com/api/global/delayed_quotes/options/_SPX.json)
+Stooq	https://stooq.com/q/d/l/?s=kre.us&i=d	2026-12-10T05:12:18Z	200	text/html; charset=utf-8	796		OPEN
+UKMTO	https://www.ukmto.org/recent-incidents	2026-12-10T05:12:18Z	403	text/html; charset=UTF-8	4546	Attention Required	STOPPED
+Broward County official records	https://officialrecords.broward.org/	2026-12-10T05:12:18Z	403	text/html; charset=UTF-8	5662	Attention Required	STOPPED
+Florida Dept of State	https://dos.fl.gov/elections/data-statistics/voter-registration-statistics/voter-registration-reports/	2026-12-10T05:12:19Z	200	text/html; charset=utf-8	33390		OPEN
+Florida election results	https://results.elections.myflorida.com/	2026-12-10T05:12:19Z	200	text/html	2043		OPEN
+Florida DOS files	https://files.floridados.gov/	2026-12-10T05:12:19Z	400	application/xml	341		OTHER
+flaccb.org	https://www.flaccb.org/	2026-12-10T05:12:19Z	403	text/html; charset=UTF-8	5038	Just a moment	STOPPED
+Florida Dept of Education	https://www.fldoe.org/	2026-12-10T05:12:20Z	403	text/html	367	Access Denied	STOPPED
+Baker Hughes rig count	https://rigcount.bakerhughes.com/	2026-12-10T05:12:20Z	403	text/html	378	Access Denied	STOPPED
+Artemis	https://www.artemis.bm/	2026-12-10T05:12:20Z	200	text/html; charset=UTF-8	70570		OPEN

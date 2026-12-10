@@ -19,3 +19,27 @@ Blocked sites (WQ-847 B), allowing a re-check of stopped sites, with these limit
 No repository record holds the public address of either machine (searched MACHINE_LOCAL, SITE_STOPS, the
 12/04 reports and memory/auto). Most stops were recorded on the desktop. Whether the laptop shares the
 desktop's public address depends on whether both use the same home connection: asked of Will.
+
+**Address check, answered:** Will, 00:1x ET 12/10, to WALTER's question: "Yes, same home Wi-Fi": the laptop
+leaves through the same home connection as the desktop, so the re-check ran from the laptop.
+
+## Results (one request each, client name research-bot/1.0, 05:12:17Z to 05:12:20Z 12/10; RECHECK-RESULTS.tsv)
+
+| Site | Result | Verdict |
+|---|---|---|
+| Cboe delayed-quote service (cdn.cboe.com, _SPX.json) | 403, Cloudflare 'Attention Required' page | STILL STOPPED |
+| UKMTO (/recent-incidents) | 403, Cloudflare 'Attention Required' | STILL STOPPED |
+| Broward County official records | 403, Cloudflare 'Attention Required' | STILL STOPPED |
+| flaccb.org | 403, Cloudflare 'Just a moment' challenge | STILL STOPPED |
+| Florida Department of Education (fldoe.org) | 403 'Access Denied' | STILL STOPPED |
+| Baker Hughes rig count | 403 'Access Denied' | STILL STOPPED |
+| Artemis (www.artemis.bm) | 200, 70,570 bytes of page, no challenge marker | OPEN |
+| Florida Department of State (voter registration reports page) | 200, 33,390 bytes, no challenge marker | OPEN |
+| Stooq (KRE daily CSV request) | 200 but 796 bytes of HTML, not the CSV asked for; body not saved | UNCLEAR: no challenge marker, but not the data either |
+| Florida election results (root) | 200, 2,043 bytes of HTML; body not saved | UNCLEAR: small page, content not read |
+| files.floridados.gov (root, no file path) | 400 XML (a storage error for a bare root, not a block page) | INCONCLUSIVE: the right test is a real file path |
+
+Limits: the marker test is a word match on the first 64 KB; bodies were not saved (a WALTER design gap: a second
+request would exceed the one-try limit, so the UNCLEAR rows stay unclear). The STOPPED rows are stopped for good
+under WQ-847 B. The owner desk's next ordinary read settles OPEN and UNCLEAR rows: Artemis AEOLUS, Florida State
+and elections MARCO and CORAL, Stooq REGINALD and OZK (or MIDAS). PROME updates SITE_STOPS.
