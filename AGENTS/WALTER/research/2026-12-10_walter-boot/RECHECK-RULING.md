@@ -20,7 +20,7 @@ No repository record holds the public address of either machine (searched MACHIN
 12/04 reports and memory/auto). Most stops were recorded on the desktop. Whether the laptop shares the
 desktop's public address depends on whether both use the same home connection: asked of Will.
 
-**Address check, answered:** Will, 00:1x ET 12/10, to WALTER's question: "Yes, same home Wi-Fi": the laptop
+**Address check, answered:** Will, answer received before 00:12 ET 12/10, to WALTER's question: "Yes, same home Wi-Fi": the laptop
 leaves through the same home connection as the desktop, so the re-check ran from the laptop.
 
 ## Results (one request each, client name research-bot/1.0, 05:12:17Z to 05:12:20Z 12/10; RECHECK-RESULTS.tsv)

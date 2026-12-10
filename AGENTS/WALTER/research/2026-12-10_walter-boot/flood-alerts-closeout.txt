@@ -1,0 +1,9 @@
+5 watched alert(s) live, 2 new or updated since the last mark
+FL | UPDATE | Flood Warning | Lake, FL; Volusia, FL | 2026-12-09T19:51 | Update | None | 
+FL | UPDATE | Flood Warning | Seminole, FL | 2026-12-09T19:49 | Update | None | RECORD
+5 registered line(s) live
+LINE |  | SNFF1 St. Johns River near Sanford | AEOLUS wake line: NWS impact table as read 2026-11-27 (water encroaches on Sanford Landing Apartments) | line 9.5 ft | obs 8.8 2026-12-10T04:30 | forecast max 8.8 2026-12-10T06:00 | not reached
+LINE |  | ASTF1 St. Johns River at Astor | AEOLUS homes flood: NWS impact table (water surrounds and enters homes on Riverview Drive and Claire Street) | line 4.5 ft | obs 4.06 2026-12-10T04:30 | forecast max 4.1 2026-12-10T06:00 | not reached
+LINE |  | COCF1 St. Johns River near Cocoa | AEOLUS homes flood: NWS impact table (water enters homes, Lake Poinsett, Silver Pines, Shakespeare Park) | line 17.2 ft | obs 17.24 2026-12-10T04:15 | forecast max 17.3 2026-12-10T06:00 | OBSERVED FORECAST
+LINE |  | SNFF1 St. Johns River near Sanford | CORAL wake line: Sanford Landing Apartments (water encroaches 9.5, enters 10.0; NWS impact table as read 2026-11-25 to 11-27; rows above 9.0 no longer published 2026-12-02 16:55 ET) | line 9.5 ft | obs 8.8 2026-12-10T04:30 | forecast max 8.8 2026-12-10T06:00 | not reached
+LINE |  | ASTF1 St. Johns River at Astor | CORAL wake line: homes flood (most low-lying homes uninhabitable; water enters homes on Riverview Drive and Claire Street; NWS impact table live 2026-12-02 16:55 ET) | line 4.5 ft | obs 4.06 2026-12-10T04:30 | forecast max 4.1 2026-12-10T06:00 | not reached

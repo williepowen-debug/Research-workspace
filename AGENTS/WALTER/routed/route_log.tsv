@@ -2690,3 +2690,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-10T01:26:57Z	SIG-W-20261209-017	WALTER	Small items: options ADV 71.5M 2026 YTD, Nov 78.2M record (Kobeissi claim; OCC YTD 70.6M thru Sept by search)	ROUTINE		HENRY,LIQUID,QUBE	0.6
 2026-12-10T04:03:02Z	SIG-W-20261209-018	WALTER	BKX 157.63 12/9, -18.7% from 8/14 close peak (20% close line 155.13); bear-market claim is intraday basis	ROUTINE	REGINALD	KREW,LIQUID,RED,HENRY,PROME	0.85
 2026-12-10T05:14:52Z	SIG-W-20261210-001	WALTER	12/10 re-check: Artemis, FL voter-reg page open; Stooq, FL results unclear; Cboe, UKMTO, Broward, fldoe, Baker Hughes stopped	ROUTINE	AEOLUS,MARCO,REGINALD	CORAL,OZK,MIDAS,HENRY,VIOLET,FALCON,DEWEY,BRENT,PROME	0.9
+2026-12-10T05:28:03Z	SIG-W-20261210-002	WALTER	Closeout flood fold: St. Johns reissues, no new record; Cocoa 17.24 ft above 17.2 line	ROUTINE		CORAL,AEOLUS	0.9
