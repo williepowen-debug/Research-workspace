@@ -38,12 +38,17 @@ Refusals (nothing is written for ANY card in the batch if one card is refused):
     "weekday_override": "<stated reason, 10+ characters>", which is printed and written to the front matter.
   * a figure sourced only to a search summary without the label (WILL_QUEUE 889 A, Will 2026-12-10 18:49 ET,
     "889-A yes"; packet inbox/processed/2026-12-10_from-PROME_RULING-wq889-A.md): a title or body line that
-    cites a search summary ([S], (S), "snippet", "search summary") and carries a digit, and does not say the
-    page was not read ("reported, page not read" is the canonical label; "not read", "not opened", "unread",
-    "reported", "unconfirmed", "unverified", "summary only", "S only", "killed", "not found", "not
-    established" also pass). Digits in SIG-W ids, clock stamps, BM- ids, row numbers and a table's leading
-    row-number cell are ignored; dates count. No override: open the page and mark it [P], or add the label.
-    Measured at install on the 280 BOARD cards of 11/26 to 12/10: 33 cards (39 lines) would have been refused.
+    cites a search summary and carries a digit, and does not say the page was not read. Marks: a bracket grade
+    [S] (also (S), {S}, [ S ], [S1], full-width; case-sensitive, so a plural "(s)" is not one) always counts;
+    the words "snippet", "search summary/summarised", "search result" count unless the line carries a [P].
+    Labels that pass: "reported, page not read" (canonical), "page/article/statement/text not read or not
+    opened", "not read", "unread", "summary/snippet/title only", "S only" (case-sensitive, not a possessive).
+    Digits in SIG-W ids, clock stamps, BM- ids, row numbers and a table's leading 1-2 digit row-number cell
+    are ignored; dates count. No override: open the page and mark it [P], or add the label. Not caught (by
+    design, reader cautions declined 2026-12-10): figures written in words; a figure and its [S] on different
+    lines; a label on the line that belongs to another claim on it. Fixed 2026-12-10 after PROME's reader:
+    ordinary words ("reported", "killed", "unverified") no longer pass a line. Measured after the fix on the 280 BOARD cards
+    of 11/26 to 12/10: 52 cards (67 lines) would have been refused (33 and 39 before the fix).
 After writing, every handoff's body is re-read and must equal the BOARD card's body, and the exact paths to commit
 are printed (new files for git add; modified logs; BOARD/INDEX.md after gen_board_index).
 Doorbell prompt (WQ-757 A item 5, Will 2026-11-27 16:02 ET; the only check that ruling added): after --check
@@ -159,14 +164,28 @@ def weekday_problems(card):
     return out
 
 
-SEARCH_MARK = re.compile(r"\[S\]|\(S\)|\bsnippets?\b|\bsearch[- ]summar(?:y|ies)\b", re.I)
+# Bracket marks are the P/S grade itself (CHECKLIST Phase 1.5 field 2): case-sensitive, so a plural "(s)" is not
+# one; variants {S}, [ S ], [S1] and full-width brackets count. Word marks name a search summary in prose.
+SEARCH_BRACKET = re.compile(r"[\[\{(（［]\s*S\d*\s*[\]\})）］]")
+SEARCH_WORDS = re.compile(r"\bsnippets?\b|\bsearch[- ](?:summar(?:y|ies|i[sz]ed)|results?)\b", re.I)
+# Fix 2026-12-10 (PROME's reader on d5a1c523e0): only page-state phrases pass. Ordinary words ("reported",
+# "killed", "unverified") and a bare "s only" (the possessive in "Moody's only") no longer switch the check off.
 SEARCH_LABEL = re.compile(
-    r"\bpages? not read\b|\bnot read\b|\bnot opened\b|\bunread\b|\breported\b|\bunconfirmed\b|\bunverified\b"
-    r"|\b(?:snippets?|summary|summaries|titles?)[- ]only\b|\bS\**\s+only\b|\bkilled\b|\bnot found\b"
-    r"|\bnot established\b", re.I)
+    r"\b(?:pages?|articles?|statements?|text) not (?:read|opened)\b|\bnot read\b|\bunread\b"
+    r"|\b(?:snippets?|summary|summaries|titles?)[- ]only\b", re.I)
+SEARCH_LABEL_S_ONLY = re.compile(r"(?<![\w'’])\**S\**\s+only\b")  # "**S** only" / "S only", case-sensitive
 SEARCH_IGNORE = re.compile(
-    r"SIG-W-\d{8}-\d{3}|\[[SP]\]|\([SP]\)|\b\d{4}-\d\d-\d\dT[\d:]+Z|\b\d{1,2}:\d[\dx](?::\d\d)?\s*(?:Z|ET|UTC|EST)?"
-    r"|\bBM-\d{8}-\d+|\brows? \d+(?:[-–, ]+\d+)*|\bRule \d+|^\s*\|\s*\d+\s*\|", re.I)
+    r"SIG-W-\d{8}-\d{3}|[\[\{(（［]\s*[SP]\d*\s*[\]\})）］]|\b\d{4}-\d\d-\d\dT[\d:]+Z"
+    r"|\b\d{1,2}:\d[\dx](?::\d\d)?\s*(?:Z|ET|UTC|EST)?"
+    r"|\bBM-\d{8}-\d+|\brows? \d+(?:[-–, ]+\d+)*|\bRule \d+|^\s*\|\s*\d{1,2}\s*\|", re.I)
+
+
+def _search_marked(line):
+    """A bracket [S] always marks the line. A word mark ("search summary", "snippet") marks it unless the line
+    also carries a [P] grade: prose about a search beside a read page is not a search-sourced figure."""
+    if SEARCH_BRACKET.search(line):
+        return True
+    return bool(SEARCH_WORDS.search(line)) and "[P]" not in line and "(P)" not in line
 
 
 def search_summary_problems(card):
@@ -174,7 +193,8 @@ def search_summary_problems(card):
     out = []
     for field in ("title", "body"):
         for n, line in enumerate(str(card.get(field, "")).splitlines(), 1):
-            if (SEARCH_MARK.search(line) and not SEARCH_LABEL.search(line)
+            labelled = SEARCH_LABEL.search(line) or SEARCH_LABEL_S_ONLY.search(line)
+            if (_search_marked(line) and not labelled
                     and re.search(r"\d", SEARCH_IGNORE.sub("", line))):
                 out.append(f"{field} line {n}: a figure sourced to a search summary without 'reported, page not"
                            f" read' (open the page and mark it [P], or add the label): {line.strip()[:160]!r}")

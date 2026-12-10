@@ -423,7 +423,8 @@ class SearchSummaryLabel(Base):
 
     def test_S3_labelled_line_passes(self):
         for body in ("Yen at 160.63 [S], reported, page not read", "Yen at 160.63 (search summary; page not read)",
-                     "Yen at 160.63, snippet only", "Claim, unverified: yen at 160.63 [S]"):
+                     "Yen at 160.63, snippet only", "| Yen 160.63 | Bloomberg | **S** only |",
+                     "Statement: pause until Q1 2027 | S only; statement text not read |"):
             rc, out = self.run_cards([card(body=body)], "--check")
             self.assertEqual(rc, 0, (body, out))
 
@@ -439,6 +440,31 @@ class SearchSummaryLabel(Base):
         rc, out = self.run_cards([card(title="Yen 160.63 per a search summary")], "--check")
         self.assertEqual(rc, 2, out)
         self.assertIn("title line 1", out)
+
+    def test_S7_ordinary_words_do_not_pass_an_unlabelled_line(self):
+        """PROME's reader on d5a1c523e0, blocking cases 1 to 4 (2026-12-10 18:57 ET)."""
+        for body in ("The company reported revenue of $5B [S]", "Strike killed 12 people [S]",
+                     "Oracle CDS 405 [S], rated by Moody's only", "Oracle CDS 405 [S]; downgrade rumour unverified",
+                     "Claim, unverified: yen at 160.63 [S]", "Oracle CDS 405 [S]; not found elsewhere"):
+            rc, out = self.run_cards([card(body=body)], "--check")
+            self.assertEqual(rc, 2, (body, out))
+
+    def test_S8_mark_variants_and_table_first_cell_refused(self):
+        """Reader cautions 7 and 8, taken."""
+        for body in ("Oracle CDS 405 {S}", "Oracle CDS 405 [ S ]", "Oracle CDS 405 [S1]", "Oracle CDS 405 ［S］",
+                     "Oracle CDS 405 per a search result", "Oracle CDS 405, search-summarised",
+                     "| 405 | Oracle CDS [S] |"):
+            rc, out = self.run_cards([card(body=body)], "--check")
+            self.assertEqual(rc, 2, (body, out))
+
+    def test_S9_plural_s_and_word_marks_beside_P_pass(self):
+        """Reader cautions 9 (plural half), 10 and 11, taken; a ticker '(S)' stays a mark (declined)."""
+        for body in ("Bank(s) cut 50 jobs, per filing [P]", "Oracle CDS 405 [P]; search summaries had it wrong",
+                     "Code snippet published 2026-12-10 [P]"):
+            rc, out = self.run_cards([card(body=body)], "--check")
+            self.assertEqual(rc, 0, (body, out))
+        rc, out = self.run_cards([card(body="Oracle CDS 405 [P]; Moody's cut reported 12/7 [S]")], "--check")
+        self.assertEqual(rc, 2, out)
 
     def test_S6_one_unlabelled_card_blocks_the_batch(self):
         before = self.files()
