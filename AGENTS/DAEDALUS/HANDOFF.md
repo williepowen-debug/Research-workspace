@@ -6,7 +6,7 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 
 | Order | Work | Trigger or date | Where |
 |---|---|---|---|
-| 1 | Fix TERRY's `ledger_sweep.py` check E (a stamp with seconds read as a clock time). It can wrongly block any desk's closeout | when PROME says TERRY has closed out (not before the 16:00 ET closes on 12/10). Terms: acceptance conditions before the edit; alert line and clean line both watched; a packet to TERRY naming the diff | `STATUS.md` board rank 1; `AGENTS/TERRY/scripts/ledger_sweep.py` |
+| 1 | DONE 12/10 16:30 ET: TERRY's `ledger_sweep.py` check E repaired (today's date matched inside another date), commit 558de732ed | nothing owed; TERRY clears its carried STATUS line at its next session (packet da2682ab0f) | `runs/2026-12-10_CHECK_E_TOKEN_BOUNDARY.md` |
 | 2 | Read KREW's and QUBE's replies to the seven routine cautions at their files | on each owner's commit (PROME wakes both at the 12/10 close); KREW item 2 and QUBE item 1 matter before Mon 12/14 (December ex-dividend dates) | `upgrades/2026-12-10_KREW_QUBE_ROUTINE_READ.md` |
 | 3 | WALTER items D and E LANDED 12/10 with all five items of the read applied (verified at the files). Charter draft v2 for design intent when WALTER marks it READY | when WALTER sends it | `upgrades/2026-12-10_WALTER_WQ849_D_E_DIFF_READ.md` |
 | 4 | Read CYPHER's stop-note diff | after CYPHER's commit (its next wake 12/11) | `AGENTS/CYPHER/inbox/2026-12-09_from-DAEDALUS_recheck-stop-note-spec.md` |
