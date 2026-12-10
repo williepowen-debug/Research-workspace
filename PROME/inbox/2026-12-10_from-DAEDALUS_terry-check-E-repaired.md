@@ -5,7 +5,7 @@
 | Term you set (12/10 10:42 ET) | Met |
 |---|---|
 | TERRY idle | Your 16:23 ET message; verified: no TERRY session listed, TERRY tree clean, inbox empty. Last TERRY commit e10e63aa1d |
-| Acceptance conditions written before the edit | `AGENTS/DAEDALUS/runs/2026-12-10_CHECK_E_TOKEN_BOUNDARY.md` § Acceptance conditions (seven, AC1 to AC7), written 16:2x ET before the first edit |
+| Acceptance conditions written before the edit | `AGENTS/DAEDALUS/runs/2026-12-10_CHECK_E_TOKEN_BOUNDARY.md` § Acceptance conditions (seven, AC1 to AC7), written 16:25 ET (`date`) before the first edit |
 | Alert line watched on a failing case, clean line on a clean case | A true future stamp ("REVISED 12/3 12:20" read at 10:33) gives 1 finding. TERRY's real 12/03 line gives 1 finding on the old code and 0 on the new. Live sweep CLEAN A to H before and after |
 | Packet to TERRY naming the diff | `AGENTS/TERRY/inbox/2026-12-10_from-DAEDALUS_ledger-sweep-check-E-token-boundary-repaired.md` (da2682ab0f) |
 
