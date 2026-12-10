@@ -141,7 +141,7 @@ curl -s "https://www.pegelonline.wsv.de/webservices/rest-api/v2/stations/KAUB/W.
 | **Kaub** | **25** | **65** | 208 | **77** | 190 |
 | **Duisburg-Ruhrort** | **153** | **201** | 394 | **227** | 280 |
 
-🔴🔴 **C5 →5 keys to Kaub 40 / Duisburg-Ruhrort 180 since 2026-10-31** (WQ-562, Will-ruled; AEOLUS levels base-rated on the WSV 2000→ series, KB-AEO-236). They are NOT WSV characteristic values, so a republication never moves them. *Superseded, verbatim:* "**C5 →5 keys to `NNW` Kaub 25 / Duisburg 153 FROZEN 2026-08-13 — NEVER re-point at the live field** (WSV rewrites `NNW` on a record, so a live key cannot fire on one). Re-read only to DETECT republication." `NNW` stays a descriptive record-low marker.
+🔴🔴 **C5 →5 keys to Kaub 40 / Duisburg-Ruhrort 180 since 2026-10-31** (WQ-562, Will-ruled; AEOLUS levels base-rated on the WSV 2000→ series, KB-AEO-236). They are NOT WSV characteristic values, so a republication never moves them. *(Superseded 25/153 wording → `SOURCES_ARCHIVE.md` § 2026-12-10.)* `NNW` stays a descriptive record-low marker.
 🔑 `NNW` = lowest known **daily mean** ⇒ **grade on UNROUNDED daily means.** Kaub `NW` 25.0 is not an independent witness.
 ✅ `GlW` verified 9/18 (Kaub 77.0 · Duisburg 227.0, `validFrom` 2023-01-01) = stage undercut ~20 ice-free days/yr; re-check `validFrom`. GlW as the →5 key was REJECTED 10/31 (met in 11 of 26 years, and met at write time); the 40/180 re-key was RULED and encoded 10/31 (WQ-562, KB-236).
 ✅ **LONG SERIES FROM 2000: route RESOLVED 2026-10-31 (KB-230).** Run `bash "$(git rev-parse --show-toplevel)/AGENTS/AEOLUS/sources/2026-10-31_rhine-long-series/pull_wsv_long_series.sh" <outdir> [start] [end]`. It POSTs `/gast/download/prepare` (uuid × 2, `parameter=W`, `format=csv`), gets JSON `downloadUrl`, then GETs the zip: 15-min W in local time (MEZ/MESZ), `quality=unchecked`, licence DL-DE->Zero-2.0. The full 2000→ pull took seconds, 7.2 MB. It reproduces the REST daily means to ≤0.020 cm. **This is the base-rate source. REST (~31 d) remains the live-grading source.**
@@ -231,13 +231,7 @@ curl -s "https://terkeptar.vizugy.hu/server/rest/services/Vizugy_hu/LKV_folyok/M
 
 ### ✅ PARANÁ — gap closed 2026-08-13
 ⛔ **2026-11-23: `fich.unl.edu.ar` served a bot-detection page: STOP, do not retry by automation. No working replacement yet** (prefecturanaval.gob.ar did not answer).
-```bash
-curl -sL "https://fich.unl.edu.ar/cim/rios/parana/alturas"
-```
-Ships its own ALERT / EVACUATION levels. **Rosario** (grain ports) 3.02 m on 8/13, alert 5.00.
-```bash
-curl -sL "https://fich.unl.edu.ar/cim/rios/historico/39"     # 39 = Rosario; 366 daily records
-```
+(Dead commands, site stopped 11/23 → `SOURCES_ARCHIVE.md` § 2026-12-10.)
 Trailing year to 13/08/2026: min 1.08 · **P10 1.40** · median 2.14 · max 3.03. **Use P10 ≈ 1.40 m as the low-water reference.** ⚠️ One year is a SHORT base.
 
 ### ✅ MISSISSIPPI — INSTRUMENT GAP CLOSED 2026-08-27
@@ -287,27 +281,10 @@ head -1 gatun.csv; tail -3 gatun.csv     # header: DATE_LOG,GATUN_LAKE_LEVEL(FEE
 ```
 83.80 ft (8/26); normal **82–87 ft**. ⚠️ **Cite the ADVISORY for step dates**, not the projection CSV. No lake band yet — base-rate first.
 
-### ⬇️ SUPERSEDED — the 8/21 "UNRESOLVED" entry
-→ archive. ⛔ The Tableau `GatunWaterLevel` dashboard is cert-broken + JS-rendered — use the CSV.
-
 ### ✅ PANAMA — VERIFIED URLs AND THE PATTERN (2026-08-21)
 HTTP 200: **`curl -sLk` + browser UA, then pdfminer** (it warns on a no-extract flag and proceeds).
 
-| Advisory | Content | URL tail (prefix `https://pancanal.com/wp-content/uploads/`) |
-|---|---|---|
-| **A-29-2026** | slot cap + draft postponement (8/20) | `2026/08/ADV-29-2026-Additional-Measures-to-Address-Reduced-Precipitation-in-the-Canal-Watershed.pdf` |
-| **A-33-2026** | postpones 10/01 47.5 ft step; 48.0 ft stays (9/4; PDF metadata date wrong) | `2026/09/ADV-33-2026-Postponement-of-Maximum-Authorized-Draft-Adjustment-in-the-Neopanamax-Locks.pdf` |
-| **A-34-2026** | Monthly Ops Aug 2026 | `2026/09/adv-34-2026-monthly-canal-operations-summary-august-2026.pdf` |
-| A-22-2026 | Draft adjustment (7/01) | `2026/04/ADV-22-2026-Draft-adjustment-in-the-Neopanamax-Locks.pdf` |
-| A-09/14/19/23/26 -2026 | Monthly Mar–Jul 2026 | `2026/04/…March-2026.pdf` · `2026/04/…April-2026-.pdf` · `2026/06/…May-2026.pdf` · `2026/07/…June-2026.pdf` · `2026/08/…July-2026.pdf` |
-
-🔴 **NO usable path pattern — never construct a URL**; use the index below or `PANAMA_SERIES.md` §10.
-
-### ⚠️ CORRECTED 2026-08-21 — MY "THREE THINGS IT DOES NOT CONTAIN" WAS WRONG AT CORPUS SCALE
-APPENDIX prose (not the table) carries max draft (2023-24 trough **44.0 ft**). Scope a negative to what you scanned.
-
-### 🔑 GATUN LAKE ELEVATION — one primary figure exists
-A-27-2024: **85.02 ft** — a spot reading, not a series.
+(Past-advisory URL table → `SOURCES_ARCHIVE.md` § 2026-12-10.) 🔴 **NO usable path pattern — never construct a URL**; use the index below or `PANAMA_SERIES.md` §10.
 
 ### ✅ THE COMPLETE ADVISORY ARCHIVE — a WORKING path beside the known-bad one
 ⚠️ PLURAL `advisories-to-shipping/` truncates at A-46-2024. ✅ SINGULAR = complete (1,005 PDFs):
@@ -325,10 +302,6 @@ The fixed-schema statistics table (n=33) has: ❌ **TONNAGE** (derive transits �
 #### 🔴 DO NOT SCRAPE THE ADVISORIES INDEX — it is silently stale
 ⚠️ `pancanal.com/en/advisories-to-shipping/` is JS-rendered; curl + WebFetch agreeing is NOT corroboration. **Discover, then fetch:** search `"Monthly Canal Operations Summary" pancanal <month> 2026`.
 
-#### AEO-04 resolution — spec tightened
-Resolves on a binding RESTRICTION, not a scheduled draft step-down: its own Advisory, or transits **≤32 Yellow · ≤27 Orange · ≤22 Red**.
-
----
 
 ## KNOWN-BAD / DO-NOT-USE
 
@@ -341,12 +314,6 @@ Resolves on a binding RESTRICTION, not a scheduled draft step-down: its own Advi
 
 ### ⚠️ ACP'S OWN ARITHMETIC DISAGREES WITH ITSELF IN THREE MONTHS
 Sep-2025 prints **95.34%** (computes 98.31%) · Aug-2025 96.18% (96.71%) · May-2025 973 vs 974. **Store `available`/`used`; report AS PRINTED.**
-
-### 🆕 NOTES FROM THE 2026-11-05 WORKER RUN
-- `bj.admin.ch` serves Swiss federal releases to WebFetch; `www.admin.ch` returns 403 to curl. Hapag-Lloyd's page returns 403 to both.
-- `rhine_freight_eur_t` still has no verified free source; BargeINSIGHTS is paid.
-- To probe next pass, not verified: ELWIS "rechnerisch verfügbare Fahrrinnentiefen" (closest free primary to loadable depth) and `parameter=Q` on the WSV bulk route.
-- ⚠️ `cjh.com.cn` timed out three times on 2026-11-05 from this box: a fact about this method on that day.
 
 ## COASTAL AND FLOOD ALERTS — command registered 2026-11-23 (L-52, n=2)
 ```bash

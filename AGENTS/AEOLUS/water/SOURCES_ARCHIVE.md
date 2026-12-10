@@ -492,3 +492,51 @@ Verified across **thirty-three** advisories: **the fixed-schema statistics table
 Moved verbatim by AEOLUS 2026-11-29 (Sunday-night drain session, KB-AEO-352): it contradicted the line directly above it in HOT ("LONG SERIES FROM 2000: route RESOLVED 2026-10-31 (KB-230)"), leaving two live instructions.
 
 🔴 REST caps at ~31 days. A raw-data route back to 2000 exists, unresolved (paths in archive) — retry; never re-close from REST alone (L-35).
+
+### 2026-12-10 — rotation from HOT to get SOURCES.md under 70% of the read budget (AEOLUS, KB-AEO-389)
+
+Moved verbatim by AEOLUS 2026-12-10 (boot-and-recover session; Will 15:46 ET 'do all of this in order'). HOT was 25,140 B (77%). Each block below is byte-for-byte from HOT as of commit 75d6510a87 (`git show 75d6510a87:AGENTS/AEOLUS/water/SOURCES.md`, 25,140 B), with its HOT line range and crc32 of the block text.
+
+#### HOT L290-L292 — superseded 8/21 entry (its own header says superseded) · crc32 2289745415 · 158 B
+### ⬇️ SUPERSEDED — the 8/21 "UNRESOLVED" entry
+→ archive. ⛔ The Tableau `GatunWaterLevel` dashboard is cert-broken + JS-rendered — use the CSV.
+
+#### HOT L296-L303 — Panama: the 8/21 table of specific past-advisory URLs (history; the live rules stay in HOT: browser-UA pattern line and never-construct line) · crc32 367841791 · 887 B
+| Advisory | Content | URL tail (prefix `https://pancanal.com/wp-content/uploads/`) |
+|---|---|---|
+| **A-29-2026** | slot cap + draft postponement (8/20) | `2026/08/ADV-29-2026-Additional-Measures-to-Address-Reduced-Precipitation-in-the-Canal-Watershed.pdf` |
+| **A-33-2026** | postpones 10/01 47.5 ft step; 48.0 ft stays (9/4; PDF metadata date wrong) | `2026/09/ADV-33-2026-Postponement-of-Maximum-Authorized-Draft-Adjustment-in-the-Neopanamax-Locks.pdf` |
+| **A-34-2026** | Monthly Ops Aug 2026 | `2026/09/adv-34-2026-monthly-canal-operations-summary-august-2026.pdf` |
+| A-22-2026 | Draft adjustment (7/01) | `2026/04/ADV-22-2026-Draft-adjustment-in-the-Neopanamax-Locks.pdf` |
+| A-09/14/19/23/26 -2026 | Monthly Mar–Jul 2026 | `2026/04/…March-2026.pdf` · `2026/04/…April-2026-.pdf` · `2026/06/…May-2026.pdf` · `2026/07/…June-2026.pdf` · `2026/08/…July-2026.pdf` |
+
+#### HOT L306-L311 — Panama: 8/21 correction note and the A-27-2024 spot reading (superseded by the Gatun CSV) · crc32 3168748455 · 337 B
+### ⚠️ CORRECTED 2026-08-21 — MY "THREE THINGS IT DOES NOT CONTAIN" WAS WRONG AT CORPUS SCALE
+APPENDIX prose (not the table) carries max draft (2023-24 trough **44.0 ft**). Scope a negative to what you scanned.
+
+### 🔑 GATUN LAKE ELEVATION — one primary figure exists
+A-27-2024: **85.02 ft** — a spot reading, not a series.
+
+#### HOT L328-L331 — AEO-04 resolution spec (AEO-04 resolved earlier) · crc32 2332949041 · 192 B
+#### AEO-04 resolution — spec tightened
+Resolves on a binding RESTRICTION, not a scheduled draft step-down: its own Advisory, or transits **≤32 Yellow · ≤27 Orange · ≤22 Red**.
+
+---
+
+#### HOT L345-L350 — notes from the 2026-11-05 worker run (dated history) · crc32 3920997120 · 542 B
+### 🆕 NOTES FROM THE 2026-11-05 WORKER RUN
+- `bj.admin.ch` serves Swiss federal releases to WebFetch; `www.admin.ch` returns 403 to curl. Hapag-Lloyd's page returns 403 to both.
+- `rhine_freight_eur_t` still has no verified free source; BargeINSIGHTS is paid.
+- To probe next pass, not verified: ELWIS "rechnerisch verfügbare Fahrrinnentiefen" (closest free primary to loadable depth) and `parameter=Q` on the WSV bulk route.
+- ⚠️ `cjh.com.cn` timed out three times on 2026-11-05 from this box: a fact about this method on that day.
+
+#### HOT § 5 WSV characteristic values — superseded 25/153 sentence · crc32 1878348807
+*Superseded, verbatim:* "**C5 →5 keys to `NNW` Kaub 25 / Duisburg 153 FROZEN 2026-08-13 — NEVER re-point at the live field** (WSV rewrites `NNW` on a record, so a live key cannot fire on one). Re-read only to DETECT republication."
+#### HOT § PARANÁ — the two fich.unl.edu.ar commands and the alert-level line (site stopped for good 2026-11-23, WQ-847 B) · crc32 3715059871 · 273 B
+```bash
+curl -sL "https://fich.unl.edu.ar/cim/rios/parana/alturas"
+```
+Ships its own ALERT / EVACUATION levels. **Rosario** (grain ports) 3.02 m on 8/13, alert 5.00.
+```bash
+curl -sL "https://fich.unl.edu.ar/cim/rios/historico/39"     # 39 = Rosario; 366 daily records
+```

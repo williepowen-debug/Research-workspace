@@ -1348,3 +1348,44 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-12-08	usda_barge_rate_pct	428.125	pct_of_1976_tariff	USDA-AMS-deqi-uken	2026-12-10 12:41 ET	Cairo-Memphis; = $13.44/ton (benchmark 3.14); 12/01 419.38
 2026-12-09	kaub_daily_mean	76.29	cm	PEGELONLINE-KAUB	2026-12-10 12:41 ET	n=96, unrounded; 12/06-12/08: 88.27/87.43/79.76; 12/10 partial 83.07 (n=75), turning up; Duisburg-Ruhrort 235.34 [12/09]; 40/180 NOT FIRED
 2026-12-09	mead_elev	1041.55	ft	USBR-921	2026-12-10 12:41 ET	6.55 ft above Hoover 1,035; 12/06-12/08: 1041.56/1041.53/1041.51; Powell 3541.77 [12/09]
+2026-11-24	usdm_conus_none	35.84	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-11-24
+2026-11-24	usdm_conus_d0d4	64.16	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-11-24
+2026-11-24	usdm_conus_d1d4	40.19	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-11-24
+2026-11-24	usdm_conus_d2d4	20.0	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-11-24
+2026-11-24	usdm_conus_d3d4	9.24	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-11-24
+2026-11-24	usdm_conus_d4	2.57	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-11-24
+2026-12-01	usdm_conus_none	41.85	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-12-01
+2026-12-01	usdm_conus_d0d4	58.15	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-12-01
+2026-12-01	usdm_conus_d1d4	37.83	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-12-01
+2026-12-01	usdm_conus_d2d4	17.76	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-12-01
+2026-12-01	usdm_conus_d3d4	8.16	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-12-01
+2026-12-01	usdm_conus_d4	2.88	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-12-01
+2026-12-08	usdm_conus_none	45.42	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-12-08; latest release (Thu 12/10)
+2026-12-08	usdm_conus_d0d4	54.58	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-12-08; latest release (Thu 12/10)
+2026-12-08	usdm_conus_d1d4	34.06	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-12-08; latest release (Thu 12/10)
+2026-12-08	usdm_conus_d2d4	15.88	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-12-08; latest release (Thu 12/10)
+2026-12-08	usdm_conus_d3d4	6.81	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-12-08; latest release (Thu 12/10)
+2026-12-08	usdm_conus_d4	1.72	pct	USDM-API-CONUS	2026-12-10 15:48 ET	CONUS (not Total); mapDate 2026-12-08; latest release (Thu 12/10)
+2026-11-23	gatun_elev	86.54	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-11-24	gatun_elev	86.50	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-11-25	gatun_elev	86.44	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-11-26	gatun_elev	86.38	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-11-27	gatun_elev	86.34	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-11-28	gatun_elev	86.28	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-11-29	gatun_elev	86.22	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-11-30	gatun_elev	86.18	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-12-01	gatun_elev	86.28	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-12-02	gatun_elev	86.26	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-12-03	gatun_elev	86.36	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-12-04	gatun_elev	86.39	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-12-05	gatun_elev	86.42	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-12-06	gatun_elev	86.54	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-12-07	gatun_elev	86.59	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-12-08	gatun_elev	86.59	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV
+2026-12-09	gatun_elev	86.58	ft	ACP-GATUN-CSV	2026-12-10 15:48 ET	ACP history CSV; last row in file 2026-12-09 (HTTP 200)
+2026-12-27	panama_max_draft_ft	49.0	feet	ACP-ADVISORY	2026-12-10 15:48 ET	A-44-2026 dated 2026-12-02: Neopanamax max authorized draft 14.94 m (49.0 ft) TFW SCHEDULED effective 2026-12-27 (cut from 50.0 ft in force since A-42 11/09); ACP cites Gatun levels and low November 2026 precipitation. DRAFT, not slots or transits. Not yet in force at pull
+2026-12-09	contargo_lws_kaub_20ft	300	EUR_per_container	CONTARGO-KWZ	2026-12-10 15:48 ET	Kaub 75 cm (Contargo table, departure date) -> row 80-71 cm (40: EUR 380); DE page table dated 10.12.2026
+2026-12-10	contargo_lws_kaub_20ft	0	EUR_per_container	CONTARGO-KWZ	2026-12-10 15:48 ET	Kaub 85 cm -> above the 81 cm schedule start, no row applies (surcharge schedule begins below 81 cm); DE page table dated 10.12.2026; 0 = no schedule row, not a printed zero
+2026-12-09	contargo_lws_duisburg_20ft	0	EUR_per_container	CONTARGO-KWZ	2026-12-10 15:48 ET	Ruhrort 235 cm -> above the 180 cm top of the Ruhrort schedule, no row applies; DE page table dated 10.12.2026; 0 = no schedule row, not a printed zero
+2026-12-10	contargo_lws_duisburg_20ft	0	EUR_per_container	CONTARGO-KWZ	2026-12-10 15:48 ET	Ruhrort 239 cm -> above the 180 cm top of the Ruhrort schedule, no row applies; DE page table dated 10.12.2026; 0 = no schedule row, not a printed zero
+2026-12-10	danube_stations_below_lkv	0	count	OVF-LKV-ARCGIS	2026-12-10 15:48 ET	44 Danube stations queried (HTTP 200); LKV_viszony=+1 at all 44, 0 at -1; 0 null Vizallas; smallest margin Apatin -40 vs LKV -49 (+9 cm), Kienstock 127 vs 112 (+15), Bogojevo -47 vs -66 (+19); Budapest 46 vs LKV -2; Baja 24 vs -50; Mohacs 41 vs -36 (LKV values re-set vs 9/18 read; see LOG); local datums, negatives normal; no as-of timestamp requested in outFields

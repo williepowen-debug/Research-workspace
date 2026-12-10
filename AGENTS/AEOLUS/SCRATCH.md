@@ -8,7 +8,16 @@
 **Maintain first-class tracking on MAJOR RIVER water shortages — especially where they affect SHIPPING / TRADE.** Will confirmed C6 water stays inside AEOLUS (no standalone agent for now) AND named the river→navigation→freight nexus as a priority. Coverage split: **C5 = river NAVIGATION→freight** (Rhine, Mississippi/Ohio; the "affects shipping/trade" leg; current score in STATUS); **C6 = water ALLOCATION** (Colorado reservoirs/shortage-tiers/hydropower). Keep a standing scan on the major navigable trade rivers: **Rhine, Mississippi/Ohio, Yangtze, Danube, Paraná** + Panama chokepoint. An empty river read is a gap to close (the #1 guard applies to this watch).
 *(August trade lines resolved 8/12 → `archive/SCRATCH_ARCHIVE_2026-11-23_august-trade-lines.md`. No live trade instruction stands here; TRADE.md row 1 = not armed.)*
 
-## 🔴 NEXT SESSION — START HERE (2026-12-10 12:5x ET close, boot-and-recover launch 12:39 ET, Claude Code Opus 5.5)
+## 🔴 NEXT SESSION — START HERE (2026-12-10 16:0x ET close, catch-up pass on Will's word 15:46 ET, Claude Code Opus 5.5)
+
+1. **AEO-18:** grade on MWD's Board Summary Report for 12/08 (WQ-882 C) — check the board page first thing (block 12:5x item 1 below).
+2. **Will owes an answer on two exit tests (KB-384):** C4 kill without the non-renewal leg would FIRE at write time (cat-loss 71.9% < 110%); C5 Rhine kill re-keyed to "low water ended" is already met (11/27). Offered: keep both labeled not-gradeable, or new wording. Pass-through kill RETIRED (Will 15:46 ET). PROME packet sent.
+3. **Panama:** A-44 draft 49.0 ft from 12/27 (KB-387); AEO-12 registered 55%, unscored ~65%. Watch Gatún and any further advisory; November Monthly Ops Summary not found (search, don't scrape the index).
+4. **Swiss Re 2026 preliminary cat estimate ~mid-Dec** (owed #9); December 24MS ~12/15; CPC 12/17; West Coast residual before 12/22.
+5. Done today: SCRATCH and water/SOURCES.md rotated (22,727 B); workers' proposals adjudicated (Danube LKV reset noted; Contargo zero = no row). Not done: hurricane #13, water #19, CDD re-spec.
+Domains spawned this session: water (stale reads), regime (stale reads), plus one read-only research worker (CAP, cat losses) — all on Will's 'do all of this'.
+
+## (prior) NEXT SESSION — START HERE (2026-12-10 12:5x ET close, boot-and-recover launch 12:39 ET, Claude Code Opus 5.5)
 
 1. **AEO-18: WQ-882 RULED C by Will 15:13 ET 12/10 (KB-383).** Grade on MWD's own **Board Summary Report** for the 12/08 meeting (mwdh2o.com/board/board-of-directors/, 'board-summary-report' PDF), item 8-7 sentence, per the amended row. Not posted at 15:14 ET 12/10 (only November's). Check the board page first thing; NO-VERDICT if none by 12/18. Legistar blocked 4 times today, also under a browser name on Will's permission (KB-380/381): never again. PROME packet sent.
 2. **Done 12/10 noon:** WASDE NOT FIRED (KB-377); **C5 3→2** (Memphis +11.08 rising, fc 15.4 on 12/14 then +0.9 by 12/24; barge 506.6% easing; KB-378), TERRY packet sent; Mead 1,041.55 / Powell 3,541.77 [12/09]; *Nevada v. Burgum* answer: no report found by search (KB-379). Composite 13/30.
