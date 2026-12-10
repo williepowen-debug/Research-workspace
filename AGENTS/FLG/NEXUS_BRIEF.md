@@ -6,9 +6,9 @@
 
 **Thesis version:** v1.0.6 (`THESIS.md`; 11/25 wording fix only)
 
-**Recent change:** 12/05 Saturday catch-up — **the "bank apartment delinquency highest since 2013" headline is United Fidelity's RISE on Flagstar's LEVEL** (FDIC API, all banks, 9/30): United Fidelity is 88.3% of the rise in bank multifamily noncurrent (1.09% → 1.44%); Flagstar alone holds $2,175M = **22.3% of all US bank multifamily noncurrent on 3.8% of the loans**; outside the two the rate is 0.84%, +3bp in Q3 — a Flagstar-and-one-failure story, not a sector one (KB-135). No Flagstar 8-K or 10-Q since 11/06; insiders bought near $10 on 11/10 and 11/20 (KB-136). FDIC API reproduces SR 07-1 322.11% with no FFIEC token (KB-138). **FLG-04 registered:** 45% that multifamily non-accrual rises above $2,125M at 12/31. Prior 11/29: United Fidelity's signature (non-accrual jump with no past-due stage) NOT present at Flagstar; T-12 graded (freeze upheld 11/25, KB-130).
+**Recent change:** 12/09 owner boot: nothing moved; the 12/9 "judge upholds rent freeze" headline is the 11/25 ruling, no appeal found by search (KB-139); WSJ's "Flagstar 42% apartment debt" ties to FLG's 9/30 primaries (KB-140). Before that, 12/05 Saturday catch-up — **the "bank apartment delinquency highest since 2013" headline is United Fidelity's RISE on Flagstar's LEVEL** (FDIC API, all banks, 9/30): United Fidelity is 88.3% of the rise in bank multifamily noncurrent (1.09% → 1.44%); Flagstar alone holds $2,175M = **22.3% of all US bank multifamily noncurrent on 3.8% of the loans**; outside the two the rate is 0.84%, +3bp in Q3 — a Flagstar-and-one-failure story, not a sector one (KB-135). No Flagstar 8-K or 10-Q since 11/06; insiders bought near $10 on 11/10 and 11/20 (KB-136). FDIC API reproduces SR 07-1 322.11% with no FFIEC token (KB-138). **FLG-04 registered:** 45% that multifamily non-accrual rises above $2,125M at 12/31. Prior 11/29: United Fidelity's signature (non-accrual jump with no past-due stage) NOT present at Flagstar; T-12 graded (freeze upheld 11/25, KB-130).
 
-**As of:** 2026-12-05 | STATUS commit: `ea8b744721` — event-driven desk; this brief stands until the next print or owner session.
+**As of:** 2026-12-09 | STATUS commit: `28bdcf6d20` — event-driven desk; this brief stands until the next print or owner session.
 
 ---
 
