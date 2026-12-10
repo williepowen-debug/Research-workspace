@@ -40,6 +40,15 @@ STOPS_FIXTURE = """# stop list fixture
 |---|---|
 | CME (cmegroup.com and every host under it) | asked in writing |
 
+## RE-CHECKED 2026-12-10 (Will's one-time exception)
+
+| Site | Result 12/10 | State now |
+|---|---|---|
+| www.artemis.bm | 200, full page | **OPEN again.** next read confirms |
+| stooq.com (daily CSV) | 200 but HTML | **UNCLEAR, not cleared.** owner reads once |
+| files.floridados.gov | 400 at root | **INCONCLUSIVE, not cleared.** |
+| Cboe quote service (cdn.cboe.com) · ukmto.org | block page again | **STOPPED for good** |
+
 ## STOPPED (a CAPTCHA)
 
 | Site | What it returned | First recorded |
@@ -378,6 +387,12 @@ class PureLogic(unittest.TestCase):
         self.assertEqual(xbm.stop_match("https://cutoday.info/x", rows)[1], "STOP")
         self.assertEqual(xbm.stop_match("https://news.bloomberg.com/x", rows)[1], "CHECK")
         self.assertEqual(xbm.stop_match("https://bloombergtax.com/x", rows)[1], "CHECK")
+        # PROME's RE-CHECKED section: OPEN clears, UNCLEAR/INCONCLUSIVE flag CHECK, STOPPED stops
+        self.assertIsNone(xbm.stop_match("https://www.artemis.bm/news/x", rows))
+        self.assertEqual(xbm.stop_match("https://stooq.com/q/d/l/?s=kre.us", rows)[1], "CHECK")
+        self.assertEqual(xbm.stop_match("https://files.floridados.gov/a.pdf", rows)[1], "CHECK")
+        self.assertEqual(xbm.stop_match("https://cdn.cboe.com/api/x.json", rows)[1], "STOP")
+        self.assertEqual(xbm.stop_match("https://www.ukmto.org/x", rows)[1], "STOP")
         self.assertIsNone(xbm.stop_match("https://www.reuters.com/x", rows))
         self.assertIsNone(xbm.stop_match("https://open.example.org/x", rows))
         self.assertIsNone(xbm.stop_match("https://www.reuters.com/x", None))

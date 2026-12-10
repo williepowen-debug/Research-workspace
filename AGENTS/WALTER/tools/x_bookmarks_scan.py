@@ -370,7 +370,7 @@ def _bare(host):
 
 
 def load_site_stops(path=None):
-    """Rows of the NEVER and STOPPED sections of the fleet stop list, as (site cell,
+    """Rows of the NEVER, RE-CHECKED and STOPPED sections of the fleet stop list, as (site cell,
     {host: scope}, names). Scope follows the row's own words (CATO review 2026-12-10):
     'exact' = that host only (www. and bare count as one site); 'family' = the host and every
     host under it, only when the row says so ('every host under it', CME); 'check' = the row
@@ -382,27 +382,43 @@ def load_site_stops(path=None):
         text = Path(path or SITE_STOPS).read_text(encoding="utf-8")
     except Exception:  # noqa
         return None
-    rows, live = [], False
+    rows, live, rechecked = [], False, False
     for line in text.splitlines():
         if line.startswith("## "):
-            live = line.startswith("## NEVER") or line.startswith("## STOPPED")
+            rechecked = line.startswith("## RE-CHECKED")
+            live = line.startswith("## NEVER") or line.startswith("## STOPPED") or rechecked
             continue
         if not live or not line.startswith("|") or set(line) <= set("|- "):
             continue
-        cell = line.split("|")[1].strip()
+        cols = line.split("|")
+        cell = cols[1].strip()
         if not cell or cell.lower() == "site":
             continue
+        # RE-CHECKED rows (PROME 2026-12-10) carry their own state in the last column: OPEN rows
+        # are cleared (skipped), UNCLEAR/INCONCLUSIVE rows flag as CHECK, STOPPED rows stop.
+        force_check = False
+        if rechecked:
+            state = cols[-2].upper() if len(cols) >= 3 else ""
+            if "UNCLEAR" in state or "INCONCLUSIVE" in state:
+                force_check = True
+            elif "STOPPED" not in state:
+                continue
         hosts = {}
         for seg in re.split(r"\u00b7", cell):
             family = bool(FAMILY_RE.search(seg))
             outside = re.sub(r"\([^)]*\)?", " ", seg)          # words outside parentheses
             found = HOST_RE.findall(seg)                          # hosts anywhere ('CME (cmegroup.com ...)')
+            out_hosts = set(HOST_RE.findall(outside))
             rest = HOST_RE.sub(" ", outside)                      # a page or part named outside them?
             for h in found:
-                scope = "family" if family else ("check" if re.search(r"[A-Za-z]", rest) else "exact")
-                hosts[_bare(h)] = scope
+                # A host inside parentheses is the address OF the named thing ('Cboe quote service
+                # (cdn.cboe.com)'): exact. A host outside them followed by more words names a page
+                # or part of that host ('maine.gov attorney-general breach list'): check.
+                page = h in out_hosts and re.search(r"[A-Za-z]", rest)
+                scope = "family" if family else ("check" if page else "exact")
+                hosts[_bare(h)] = "check" if force_check else scope
         names = {re.sub(r"[^a-z0-9]", "", part.lower()) for part in re.split(r"[\u00b7(]", cell)}
-        rows.append((cell, hosts, {n for n in names if n}))
+        rows.append((cell, hosts, set() if force_check else {n for n in names if n}))
     return rows
 
 
