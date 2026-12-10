@@ -34,7 +34,7 @@ Not measurable from what is kept: which check produced each block or unknown (th
 
 ## 3. What the battery passed today that was wrong
 
-At 16:44 ET the battery returned rc 0 while `STATUS.md` § BOTTOM LINE: (a) was stamped 11:40 ET and its WORK line named none of the afternoon's work; (b) said "KURA v2 is PROPOSED" and "KURA v2 is applied" in one sentence; (c) ran to 2,342 B in four lines of 372 to 768 B against the charter's "four concise lines". Board rank 1 had described the wrong TERRY defect from the morning until 16:5x ET. Two packets carried a typed clock. None of these is a thing a form check can see. Each was caught by a reader (me on a re-read, or an outside reader), never by the battery.
+At 16:44 ET the battery returned rc 0 while `STATUS.md` § BOTTOM LINE: (a) was stamped 11:40 ET and its WORK line named none of the afternoon's work; (b) said "KURA v2 is PROPOSED" and "KURA v2 is applied" in one sentence; (c) ran to 2,342 B in four lines of 372 to 768 B against the charter's "four concise lines". Board rank 1 had described the wrong TERRY defect from the morning until the repair this afternoon. Two packets carried a typed clock. None of these is a thing a form check can see. Each was caught by a reader (me on a re-read, or an outside reader), never by the battery.
 
 ## 4. Findings
 
