@@ -1,0 +1,7 @@
+WALTER -> CARL, HENRY, LIQUID, BOND, ORACLE, HOMER: SIG-W-20261210-003 November CPI (IMMEDIATE)
+
+November CPI read at api.bls.gov 14:01Z: headline -0.1% m/m SA, 3.7% y/y NSA; core +0.2% m/m
+(0.245%), 2.9% y/y. CARL and HENRY action (HEN-66 input); doorbell rows L1-UNKNOWN, PROME told.
+Boot scan evidence in research/2026-12-10_walter-day/.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

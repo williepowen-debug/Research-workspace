@@ -1,0 +1,21 @@
+REQUEST_SUCCEEDED []
+CUUR0000SA0 [('2026', 'M11', '336.040'), ('2026', 'M10', '337.511'), ('2026', 'M09', '336.940')] yr-ago: [('2025', 'M11', '324.122')]
+CUSR0000SA0 [('2026', 'M11', '337.196'), ('2026', 'M10', '337.476'), ('2026', 'M09', '336.298')] yr-ago: [('2025', 'M11', '325.063')]
+CUSR0000SA0L1E [('2026', 'M11', '340.732'), ('2026', 'M10', '339.900'), ('2026', 'M09', '338.896')] yr-ago: [('2025', 'M11', '331.043')]
+CUUR0000SA0L1E [('2026', 'M11', '339.968'), ('2026', 'M10', '339.921'), ('2026', 'M09', '339.287')] yr-ago: [('2025', 'M11', '330.425')]
+CUSR0000SAH1 [('2026', 'M11', '434.992'), ('2026', 'M10', '433.224'), ('2026', 'M09', '431.908')] yr-ago: [('2025', 'M11', '419.431')]
+CUSR0000SAF11 [('2026', 'M11', '324.625'), ('2026', 'M10', '322.535'), ('2026', 'M09', '321.111')] yr-ago: [('2025', 'M11', '315.000')]
+CUSR0000SA0E [('2026', 'M11', '324.690'), ('2026', 'M10', '340.197'), ('2026', 'M09', '337.834')] yr-ago: [('2025', 'M11', '284.648')]
+CUSR0000SASLE [('2026', 'M11', '451.759'), ('2026', 'M10', '450.247'), ('2026', 'M09', '448.723')] yr-ago: [('2025', 'M11', '435.903')]
+<stdin>:2: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+pull 2026-12-10T14:02:32Z
+REQUEST_SUCCEEDED
+Traceback (most recent call last):
+  File "<stdin>", line 8, in <module>
+ValueError: could not convert string to float: '-'
+pull 2026-12-10T14:02:37Z
+CUUR0000SA0 Nov yy 3.677 Oct yy NA
+CUUR0000SA0L1E Nov yy 2.888 Oct yy NA
+CUSR0000SETB01 Nov mm -8.584 Oct mm 1.038
+CUSR0000SEHA Nov mm 0.217 Oct mm 0.202
+CUSR0000SEHC Nov mm 0.26 Oct mm 0.319
