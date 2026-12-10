@@ -1050,3 +1050,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-09T17:07:22-0500	SIG-W-20261209-007	info-only	INBOX_WALTER	FOMC hike; LIQUID read the implementation note itself at 14:00 ET (J3 NO), consistent
 2026-12-09T17:07:22-0500	SIG-W-20261209-008	acted	INBOX_WALTER	Nvidia 10-Q: neocloud wording and $118.0B guarantee table verified at EDGAR; NVIDIA probe added to Thu DTCC read (STATUS §3); CoreWeave grade rule unchanged; member of KB-LIQ-153
 2026-12-09T17:07:22-0500	SIG-W-20261209-009	noted	INBOX_WALTER	HY-yield 2007 chart = opinion; spread 3.60 [12/08] vs 3.76 marker stands in STATUS; logged as KB-LIQ-175 (context, not adopted)
+2026-12-09T19:01:55-0500	SIG-W-20261209-012	noted	INBOX_WALTER	Item 8 Oracle 5Y CDS 404.9 [12/08] screenshot -> KB-LIQ-158 note + Thu DTCC check (STATUS §3); item 14 10Y auction is BOND's; rest other desks
