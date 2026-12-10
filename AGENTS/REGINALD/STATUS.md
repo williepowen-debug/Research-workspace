@@ -1,6 +1,6 @@
 # REGINALD STATUS
 
-**Last Updated:** 2026-12-09 19:52 ET: evening boot (Will's direct launch, laptop): FLG ladder re-read, $9.70 [12/08] settled; CUBI CEO bought 5,000 shares 12/07 and a $50M buyback 12/09 (KB ML-REG-386, matrix 1, nothing moved); WALTER 010 and 012 filed. Prior stamp (16:19 ET, D:L1501 after-close) → `git log -p -- AGENTS/REGINALD/STATUS.md`.
+**Last Updated:** 2026-12-10 00:29 ET: closeout of the 12/09 evening session (Will's word via PROME): WALTER 014 and 015 (Simmons loan repaid in full 11/23; Q4 provision $50M–60M; KB ML-REG-388, no trade), 018 (BKX −18.71% on closes, changes no read) and 20261210-001 (Stooq re-test at the 12/10 close) filed; CUBI insider buy and buyback (KB ML-REG-386); no threshold, score or prediction moved. Fed final capital rules meeting 10:00 ET 12/10 (CALENDAR). Prior stamp (19:52 ET boot) → `git log -p -- AGENTS/REGINALD/STATUS.md`.
 
 ## NOW: read this first (as of Tue 2026-12-08 after the close)
 
