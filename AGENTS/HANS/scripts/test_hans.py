@@ -1668,5 +1668,151 @@ class TestHNS09Grader(unittest.TestCase):
         self.assertEqual(self.g.grade(rows)[0] in ("CANNOT-GRADE", "HIT", "MISS"), True)
 
 
+class TestFeedsAdded20261210(unittest.TestCase):
+    """CATO review 2026-12-10: Germany storage + Fed/ECB policy gap. Each test INJECTS the defect.
+    Acceptance: correct geography/dates on usable data; missing, stale, non-numeric, inverted or
+    mismatched inputs yield NO derived figure; a failed pull reaches boot's failures; EU intact."""
+
+    class _R:
+        def __init__(s, b): s.b = b
+        def __enter__(s): return s
+        def __exit__(s, *a): return False
+        def read(s): return s.b
+
+    def setUp(self):
+        import importlib, fetch_eu
+        self.fe = importlib.reload(fetch_eu)
+        self.fe._agsi_key = lambda: "k"
+        self.today = date.today().isoformat()
+
+    def _serve(self, payload):
+        import urllib.request
+        orig = urllib.request.urlopen
+        urllib.request.urlopen = lambda *a, **k: TestFeedsAdded20261210._R(payload)
+        self.addCleanup(lambda: setattr(urllib.request, "urlopen", orig))
+
+    # ---- Germany storage -----------------------------------------------------------
+    def test_de_reads_a_german_record(self):
+        self._serve(('{"data":[{"code":"DE","name":"Germany","gasDayStart":"%s","full":"45.98","trend":"-0.65"}]}'
+                     % self.today).encode())
+        st, err = self.fe.agsi_de()
+        self.assertIsNone(err)
+        self.assertEqual(st[1], 45.98)
+
+    def test_de_refuses_another_geographys_record(self):
+        """An EU-aggregate record must never be relabelled Germany."""
+        self._serve(('{"data":[{"code":"eu","name":"EU","gasDayStart":"%s","full":"59.39"}]}' % self.today).encode())
+        st, err = self.fe.agsi_de()
+        self.assertIsNone(st)
+        self.assertIn("refusing to relabel", err)
+
+    def test_de_refuses_a_stale_gas_day(self):
+        old = (date.today() - timedelta(days=self.fe.MAX_OBS_AGE_DAYS + 1)).isoformat()
+        self._serve(('{"data":[{"code":"DE","gasDayStart":"%s","full":"45.98"}]}' % old).encode())
+        st, err = self.fe.agsi_de()
+        self.assertIsNone(st)
+        self.assertIn("FAILURE", err)
+
+    def test_de_refuses_NaN_through_the_shared_validator(self):
+        self._serve(('{"data":[{"code":"DE","gasDayStart":"%s","full":"NaN"}]}' % self.today).encode())
+        self.assertIsNone(self.fe.agsi_de()[0])
+
+    def test_eu_path_unchanged_needs_no_code_and_has_no_age_limit(self):
+        """The EU aggregate's behaviour must not change: old fixtures carry no 'code' field."""
+        old = (date.today() - timedelta(days=self.fe.MAX_OBS_AGE_DAYS + 5)).isoformat()
+        self._serve(('{"data":[{"gasDayStart":"%s","full":"61.00"}]}' % old).encode())
+        st, err = self.fe.agsi_eu()
+        self.assertIsNone(err)
+        self.assertEqual(st[1], 61.0)
+
+    def test_the_de_query_is_country_DE_and_the_eu_query_is_type_EU(self):
+        seen = []
+        import urllib.request
+        orig = urllib.request.urlopen
+        def fake(req, *a, **k):
+            seen.append(req.full_url)
+            return TestFeedsAdded20261210._R(('{"data":[{"code":"DE","gasDayStart":"%s","full":"40"}]}' % self.today).encode())
+        urllib.request.urlopen = fake
+        self.addCleanup(lambda: setattr(urllib.request, "urlopen", orig))
+        self.fe.agsi_eu(); self.fe.agsi_de()
+        self.assertIn("type=EU", seen[0])
+        self.assertIn("country=DE", seen[1])
+
+    # ---- Fed / ECB policy gap --------------------------------------------------------
+    def _gap(self, lo, hi, ecbrow):
+        self.fe._fred_latest = lambda s: {"DFEDTARL": lo, "DFEDTARU": hi}[s]
+        self.fe.ecb = lambda series, n=1: ecbrow
+        return self.fe.policy_gap()
+
+    def test_gap_on_good_inputs_is_midpoint_minus_deposit(self):
+        d = date.today()
+        g, err = self._gap([(d, 4.00)], [(d, 4.25)], [(d.isoformat(), 2.50)])
+        self.assertIsNone(err)
+        self.assertEqual(g[3], 4.125)
+        self.assertEqual(g[6], 162.5)
+
+    def test_gap_refuses_bounds_on_different_dates(self):
+        d = date.today()
+        g, err = self._gap([(d, 4.00)], [(d - timedelta(days=1), 4.00)], [(d.isoformat(), 2.50)])
+        self.assertIsNone(g)
+        self.assertIn("DIFFERENT dates", err)
+
+    def test_gap_refuses_an_inverted_range(self):
+        d = date.today()
+        g, err = self._gap([(d, 4.25)], [(d, 4.00)], [(d.isoformat(), 2.50)])
+        self.assertIsNone(g)
+        self.assertIn("inverted", err)
+
+    def test_gap_refuses_a_stale_fed_observation(self):
+        d = date.today() - timedelta(days=self.fe.MAX_OBS_AGE_DAYS + 1)
+        g, err = self._gap([(d, 3.75)], [(d, 4.00)], [(date.today().isoformat(), 2.50)])
+        self.assertIsNone(g)
+        self.assertIn("stale", err)
+
+    def test_gap_refuses_a_stale_or_missing_ecb_leg(self):
+        d = date.today()
+        old = (d - timedelta(days=self.fe.MAX_OBS_AGE_DAYS + 1)).isoformat()
+        self.assertIsNone(self._gap([(d, 4.0)], [(d, 4.25)], [(old, 2.50)])[0])
+        self.assertIsNone(self._gap([(d, 4.0)], [(d, 4.25)], [])[0])
+
+    def test_gap_takes_the_ecb_leg_on_the_fed_legs_date_never_across_days(self):
+        """First live run 12/10: FRED newest 12/09, ECB newest 12/10 — a latest-vs-latest gap mixed days."""
+        d = date.today()
+        y = d - timedelta(days=1)
+        g, err = self._gap([(y, 3.75)], [(y, 4.00)], [(d.isoformat(), 2.75), (y.isoformat(), 2.50)])
+        self.assertIsNone(err)
+        self.assertEqual(g[4], y)
+        self.assertEqual(g[6], 137.5)
+        g2, err2 = self._gap([(y, 3.75)], [(y, 4.00)], [(d.isoformat(), 2.50)])
+        self.assertIsNone(g2)
+        self.assertIn("not computed across days", err2)
+
+    def test_fred_reader_refuses_a_non_numeric_row(self):
+        """fetch.py returns strings; a '.'-style or NaN value must empty the result, not skip ahead."""
+        import subprocess, json as _j
+        orig = subprocess.run
+        class _P: stdout = _j.dumps({"observations": [{"date": date.today().isoformat(), "value": "NaN"},
+                                                      {"date": date.today().isoformat(), "value": "4.00"}]})
+        subprocess.run = lambda *a, **k: _P()
+        self.addCleanup(lambda: setattr(subprocess, "run", orig))
+        self.assertEqual(self.fe._fred_latest("DFEDTARU"), [])
+
+    # ---- wiring: a failed pull reaches the failures list boot consumes ---------------
+    def test_failed_de_and_gap_pulls_reach_main_failures(self):
+        fe = self.fe
+        d = date.today().isoformat()
+        fe.ecb = lambda series, n=1: [(d, 3.0)]
+        fe.agsi_eu = lambda: ((d, 60.0, "-0.6"), None)
+        fe.agsi_norm = lambda gd, years=5: (80.0, 80.0, 5, [(2021, 80.0)])
+        fe.boe = lambda code, days=14: None
+        fe.agsi_de = lambda: (None, "AGSI returned an EMPTY data array — test")
+        fe.policy_gap = lambda: (None, "FRED target-range pull failed — test")
+        import io, contextlib
+        with contextlib.redirect_stdout(io.StringIO()):
+            r = fe.main()
+        self.assertTrue(any("Germany storage" in f for f in r["failures"]), r["failures"])
+        self.assertTrue(any("Policy gap" in f for f in r["failures"]), r["failures"])
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

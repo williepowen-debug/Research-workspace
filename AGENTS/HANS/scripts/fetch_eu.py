@@ -10,9 +10,13 @@ Checking the primary before declaring an instrument unreachable is the lesson.
   [[finding_unfetched_is_not_unavailable]]
 
 SOURCES, all primary:
-  ECB Data Portal  data-api.ecb.europa.eu   no key      daily + monthly
-  GIE AGSI+        agsi.gie.eu/api          FREE key    daily storage
+  ECB Data Portal  data-api.ecb.europa.eu   no key      daily + monthly (incl. the deposit rate)
+  GIE AGSI+        agsi.gie.eu/api          FREE key    daily storage, EU aggregate AND Germany
                    -> set AGSI_API_KEY in FORGE/tools/market-data/.env
+  FRED             via FORGE fetch.py       fleet key   Fed target range bounds (DFEDTARL/U),
+                   called as a subprocess so its key, cache and retries are reused, not copied
+                   (added 2026-12-10 on CATO's review: the 12/9 FOMC hike sat unabsorbed in
+                   STATUS because the Fed leg of the policy gap was hand-carried)
 
 STILL UNREACHABLE and honestly named (do not let this file imply coverage):
   UK gilt 10Y/30Y — no free DAILY source found. FRED IRLTLT01GBM156N is MONTHLY
@@ -32,6 +36,10 @@ UA = "research-bot/1.0"
 AAA10Y = "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y"
 # long-term rate for convergence purposes, per country (MONTHLY)
 CTRY = {c: f"IRS/M.{c}.L.L40.CI.0000.EUR.N.Z" for c in ("DE", "IT", "FR", "ES")}
+# ECB deposit facility rate, DAILY level (keyless). The DECISION is still event-driven
+# (HANS-T-04 grades on the press release); this is the dated level for the policy gap.
+ECB_DFR = "FM/D.U2.EUR.4F.KR.DFR.LEV"
+FETCH_PY = Path(__file__).resolve().parents[3] / "FORGE/tools/market-data/fetch.py"
 
 
 def _get(url):
@@ -206,6 +214,28 @@ def _obs_date(text, fmts=("%Y-%m-%d", "%d %b %Y")):
 
 def agsi_eu():
     """EU aggregate storage fill %. Needs a FREE key; returns None without one."""
+    # ⚠️ `country=EU` returns total=0 — there is NO 'EU' country code. The EU
+    # aggregate is `type=EU` (equivalently /api/data/eu). Found 2026-08-28 by
+    # testing rather than assuming; the wrong form fails SILENTLY with an empty
+    # data array and a 200, which reads as "no data today" rather than "wrong query".
+    # Behaviour unchanged by the 2026-12-10 refactor: no geography check, no age limit.
+    return _agsi_fill("type=EU")
+
+
+def agsi_de():
+    """GERMANY storage fill % — the HNS-15 input (added 2026-12-10 on CATO's review).
+
+    Same reader, same key, same validation as the EU aggregate. NO German 5-yr norm is
+    computed, on purpose: the EU norm must never be applied to a German fill, and the
+    forecast that consumes this needs only the level. The record must NAME Germany
+    (code DE); a record for any other geography is refused, never relabelled. An
+    observation older than MAX_OBS_AGE_DAYS is a failure, not a quiet old number.
+    """
+    return _agsi_fill("country=DE", expect_code="DE", max_age=MAX_OBS_AGE_DAYS)
+
+
+def _agsi_fill(query, expect_code=None, max_age=None):
+    """Shared AGSI+ reader: ((gasDayStart, fill, trend), None) or (None, why)."""
     # ONE key path for the whole module. This block used to be duplicated here and in
     # _agsi_key(), which is two resolution orders that can silently diverge — caught
     # 2026-09-19 when an injection test poisoned the env var and only ONE of the two
@@ -214,11 +244,7 @@ def agsi_eu():
     if not key:
         return None, "no AGSI_API_KEY — free signup at agsi.gie.eu/account"
     try:
-        # ⚠️ `country=EU` returns total=0 — there is NO 'EU' country code. The EU
-        # aggregate is `type=EU` (equivalently /api/data/eu). Found 2026-08-28 by
-        # testing rather than assuming; the wrong form fails SILENTLY with an empty
-        # data array and a 200, which reads as "no data today" rather than "wrong query".
-        req = urllib.request.Request("https://agsi.gie.eu/api?type=EU&size=1",
+        req = urllib.request.Request(f"https://agsi.gie.eu/api?{query}&size=1",
                                      headers={"x-key": key, "User-Agent": UA})
         with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
             d = json.load(r)
@@ -232,6 +258,9 @@ def agsi_eu():
             # its checkpoint, correctly by the letter, forever.
             return None, f"AGSI returned an EMPTY data array — {_agsi_why_empty(key)}"
         rec = recs[0]
+        if expect_code is not None and str(rec.get("code", "")).upper() != expect_code:
+            return None, (f"AGSI returned a record for {rec.get('code')!r}/{rec.get('name')!r}, "
+                          f"not {expect_code} — refusing to relabel another geography's fill")
         # 🔴 VALIDATE BEFORE TRUSTING. `full=NaN` used to parse and publish as a level, and
         # a 1999 gas day used to pass — either would have produced a coloured gap from
         # invalid data, which is worse than no gap because it looks answered.
@@ -249,7 +278,15 @@ def agsi_eu():
             # A weekend publication schedule explains it equally well and ONE Saturday
             # observation cannot separate the two. CHECK ON A WEEKDAY. If still D+2 then,
             # this comment is wrong and anything keyed to D+1 freshness is a day optimistic.
+            # ➜ WEEKDAY OBSERVATION 2026-12-10 (Thu, 09:24 and ~11:30 ET): newest gas day 12-08
+            #   = D+2 on a weekday, for both type=EU and country=DE. One weekday, not a schedule.
             return None, f"AGSI gas day {rec.get('gasDayStart')} has no 'full' value yet (lag D+1, possibly D+2 — unresolved)"
+        if max_age is not None:
+            from datetime import date as _date
+            _n = (_date.today() - _d).days
+            if _n > max_age:
+                return None, (f"AGSI {expect_code or query} gas day {_d} is {_n}d old (> {max_age}) "
+                              f"— a stale level is a FAILURE, not a quiet old number")
         return (rec.get("gasDayStart"), _v, rec.get("trend")), None
     except Exception as e:
         return None, f"AGSI pull failed: {str(e)[:60]}"
@@ -364,6 +401,67 @@ def agsi_norm(gas_day, years=5):
     return mean, median, n, got
 
 
+def _fred_latest(series, periods=5):
+    """[(date, value)] newest-first for a FRED series, via the fleet's fetch.py (its key,
+    cache and retries — reused, not re-implemented). [] on ANY failure or ANY unusable row:
+    one bad row is a reason to show nothing, never a reason to show the next row."""
+    import subprocess
+    try:
+        out = subprocess.run([sys.executable, str(FETCH_PY), "fred", series, "--json",
+                              "--periods", str(periods)],
+                             capture_output=True, text=True, timeout=90)
+        d = json.loads(out.stdout)
+        rows = []
+        for o in d.get("observations", []):
+            if "error" in o:
+                return []
+            v, dt = _finite(o.get("value"), lo=0.0, hi=25.0), _obs_date(o.get("date"))
+            if v is None or dt is None:
+                return []
+            rows.append((dt, v))
+        return sorted(rows, reverse=True)
+    except Exception:
+        return []
+
+
+def policy_gap():
+    """Fed target-range MIDPOINT minus the ECB deposit rate, both legs DATED.
+
+    ((fed_date, lower, upper, mid, ecb_date, dfr, gap_bp), None) or (None, why).
+    Added 2026-12-10 on CATO's review. Refuses — never computes — when the two Fed bounds
+    are on different dates, the range is inverted or zero-width, or either leg is older
+    than MAX_OBS_AGE_DAYS. FRED dates are EFFECTIVE dates: a decision announced on day D
+    usually appears from D+1, and FRED posts with a lag, so this is NOT an announcement
+    feed — the caller says so beside the number. Context only: no HANS threshold grades it.
+    """
+    from datetime import date as _date
+    lo, hi = _fred_latest("DFEDTARL"), _fred_latest("DFEDTARU")
+    if not lo or not hi:
+        return None, "FRED target-range pull failed or returned an unusable row (DFEDTARL/DFEDTARU via fetch.py)"
+    (dl, vl), (du, vu) = lo[0], hi[0]
+    if dl != du:
+        return None, f"target-range bounds observed on DIFFERENT dates ({dl} vs {du}) — no midpoint from mismatched days"
+    if not vu > vl:
+        return None, f"target range inverted or zero-width ({vl}/{vu}) — refusing a midpoint"
+    if (_date.today() - dl).days > MAX_OBS_AGE_DAYS:
+        return None, f"FRED target range last observed {dl} — stale; not presented as current policy"
+    # SAME-DAY LEGS: the ECB leg is taken on the Fed observation's own date. Found on the first
+    # live run 2026-12-10: FRED's newest row was 12-09 and the ECB's 12-10, so a "latest vs
+    # latest" gap mixed two days [[finding_two_legs_with_independent_vintage_clocks_mix_dates_invisibly]].
+    e = ecb(ECB_DFR, 10)
+    if not e:
+        return None, "ECB deposit rate pull failed (ECB Data Portal FM DFR)"
+    same = [(d_, v_) for d_, v_ in e if _obs_date(d_) == dl]
+    if not same:
+        return None, f"no ECB deposit observation dated {dl} (the Fed leg's date) — legs not computed across days"
+    ed, ev = same[0]
+    ev, edd = _finite(ev, lo=-2.0, hi=25.0), _obs_date(ed)
+    if ev is None or edd is None:
+        return None, f"ECB deposit observation unusable ({ed!r})"
+    mid = (vl + vu) / 2
+    return (dl, vl, vu, mid, edd, ev, round((mid - ev) * 100, 1)), None
+
+
 def main():
     """Prints the report AND returns structured status so a caller can act on it.
 
@@ -455,6 +553,19 @@ def main():
         print(f"     🔑 {err}")
         failures.append(f"AGSI+ EU storage ({err[:40]})")
 
+    sd, derr = agsi_de()
+    if sd:
+        try:
+            dtr = f" trend {float(sd[2]):+.2f}pp/d"
+        except (TypeError, ValueError):
+            dtr = ""
+        print(f"     Germany {sd[1]:.2f}% full  [gas day {sd[0]}]{dtr}   ✅ PRIMARY (AGSI+ country=DE) — HNS-15 input")
+        print(f"     ⚠️  NO German norm or gap: the EU norm is never applied to a German fill.")
+        obs.append(("AGSI:DE", sd[1], sd[0]))
+    else:
+        print(f"     ⚠️  Germany storage — {derr}")
+        failures.append(f"AGSI+ Germany storage ({derr[:40]})")
+
     print("\n  UK — Bank of England IADB (DAILY, keyless):")
     for label, code, tag, bands in BOE_SERIES:
         got = boe(code)
@@ -496,6 +607,21 @@ def main():
         obs.append((f"BOE:{code}", v, d))
     print("     ⚠️  NOMINAL PAR YIELDS — a different basis from a benchmark/spot quote;")
     print("        expect a few bp against TradingEconomics. Name the basis, never average.")
+
+    print("\n  POLICY GAP — Fed target range (FRED via fetch.py) vs ECB deposit rate (ECB Data Portal):")
+    pg, perr = policy_gap()
+    if pg:
+        from datetime import date as _date
+        dl, vl, vu, mid, ed, ev, gap = pg
+        print(f"     Fed target range {vl:.2f}-{vu:.2f}%  mid {mid:.3f}  [FRED obs {dl}, {(_date.today() - dl).days}d old]")
+        print(f"     ECB deposit rate {ev:.2f}%              [ECB obs {ed}, {(_date.today() - ed).days}d old]")
+        print(f"     Fed-ECB gap {gap:+.1f}bp AS OF {dl}   VX-HANS-4.03 (context — no HANS threshold grades it)")
+        print("     ⚠️  EFFECTIVE dates, not announcements: an FOMC or ECB decision shows here from the day it")
+        print("        takes effect, after FRED/ECB post it. HENRY reads the Fed; HANS-T-04 grades the ECB release.")
+        obs.append(("FED_ECB_GAP_BP", gap, str(dl)))
+    else:
+        print(f"     ⚠️  POLICY GAP NOT COMPUTED — {perr}")
+        failures.append(f"Policy gap ({perr[:50]})")
 
     print("\n  🔴 STILL MANUAL — named so this file cannot imply coverage:")
     print("     UK 30Y gilt (HANS-T-13) — IADB publishes 5/10/20y par yields and NO 30y.")
