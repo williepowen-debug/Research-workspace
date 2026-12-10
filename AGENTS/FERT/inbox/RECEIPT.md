@@ -1,23 +1,22 @@
-# Inbox Processing Receipt — 2026-12-09 10:03 ET (due-row wake D:L1379, PROME session prome-e4)
+# Inbox Processing Receipt — 2026-12-10 09:07 ET (due-row wake D:L1102, PROME session prome-82)
 ## Agent: FERT
 
-Prior receipt (12/05 ruling encode): `git show HEAD:AGENTS/FERT/inbox/RECEIPT.md` at the commit before this one.
+Prior receipt (12/09 due-row wake): `git show 87cd343aaf:AGENTS/FERT/inbox/RECEIPT.md`.
 
 ### Signals Processed
-| # | Item | Action | KB Entries | VX/FLOW Changes |
-|---|------|--------|-----------|-----------------|
-| 1 | 2026-12-08_from-PROME_funding-lapse-date-confirmed.md (root; PROME fleet notice, DOCKET line 1507) | INTEGRATE (acted): FERT rows depending on a federal release dated 12/12 or later marked CONDITIONAL, none pre-graded: T2 ERS Food Price Outlook 12/23; BLS CPI 1/13/27 and 2/11/27 reads (transmission window, FERT-05) | KB-FERT-177 | none |
+None. The inbox held no packets: only the two standing files (`PROTOCOL.md`, `RECEIPT.md`). No `board_log.tsv` row (nothing consumed).
 
-Census (`PROME/tools/inbox_census.py FERT`): before (PROME's count 09:54 ET; FERT's 09:55 ET) top-level 3 (packet + PROTOCOL.md + RECEIPT.md), WALTER/ 0. After (10:03 ET) top-level 2 standing files, WALTER/ 0. Row in `board_log.tsv` (agent root).
+Census (`PROME/tools/inbox_census.py FERT`): before (PROME's count 09:02 ET; FERT's 09:03 ET) top-level 2 standing files, WALTER/ 0. After (09:07 ET) top-level 2 standing files, WALTER/ 0.
 
 ### STATUS.md Changes
-- G5: state ABOVE at the 12/09 read (MAP $1,003). G3: 9th re-read NOT FIRED; floor date INFERRED June. NFL tender closing moved to 12/10. T2 and January CPI reads CONDITIONAL. No score, vector, threshold or gate letter moved.
+- T3 graded: November food at home +0.648% m/m SA index-derived; transmission question stays OPEN; fresh window to Will via PROME. VX-06 ORANGE -> RED on its own band; score held at 2. NFL tender closing moved to 12/15 (Corrigendum No. 2). No threshold, gate letter or score moved.
 
 ### Outbox / packets written
-- to-PROME: `PROME/inbox/2026-12-09_from-FERT_due-row-12-09.md`. to-TERRY: `AGENTS/TERRY/inbox/2026-12-09_from-FERT_tradeability-phosphate-urea.md`. CARL: none (food-cost read did not move).
+- to-PROME: `PROME/inbox/2026-12-10_from-FERT_due-row-12-10.md`. to-CARL: `AGENTS/CARL/inbox/2026-12-10_from-FERT_november-food-at-home-second-month-above-line.md`. to-HENRY (cc): `AGENTS/HENRY/inbox/2026-12-10_from-FERT_cc-november-food-at-home-second-month-above-line.md`. to-TERRY: `AGENTS/TERRY/inbox/2026-12-10_from-FERT_tradeability-food-at-home-and-india-tender-slip.md`.
 
 ### Files Modified
-STATUS.md, board_log.tsv, inbox/RECEIPT.md, workbook/KB.tsv, workbook/TRIGGERS.tsv, workbook/GATE_GRADES.md, workbook/PREDICTIONS.tsv, inbox move.
+STATUS.md, inbox/RECEIPT.md, workbook/KB.tsv, workbook/VX.tsv, workbook/TRIGGERS.tsv.
 
 ### Skipped / Issues
-- data/FARM_ECONOMICS.tsv still +41d stale per boot.py (outside this session's scope; ERS 12/02 update not read).
+- BLS published one-decimal and 12-month food-at-home figures not read: www.bls.gov is on the fleet stop list (12/09). Grade rests on index levels from api.bls.gov (PRIMARY); the result does not depend on rounding.
+- data/FARM_ECONOMICS.tsv still +44d stale per boot.py (outside this session's scope).
