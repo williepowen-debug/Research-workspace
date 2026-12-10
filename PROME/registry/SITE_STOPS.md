@@ -88,6 +88,7 @@ A bare refusal of the plain client name gets ONE logged try under the browser-st
 | US Embassy Baghdad | FALCON | the 403 carried a 659 KB body nobody scanned |
 | IBorrowDesk | TERRY | no record of what the refusal looked like |
 | media.defense.gov · cbc.ca · wtnh.com | HAWK | refused the plain name through WebFetch on 12/08; bodies not kept. HAWK's try is at its 12/11 session (D:L1507) |
+| invezz.com | WALTER | answered a bare 403 to the fetch tool on its first try, 12/10 about 14:33 ET, during the sell-off cause search (WALTER's message to PROME, card SIG-W-20261210-009); not retried; exact page and body not on record |
 
 Claude Code's WebFetch tool sends a plain client name (`Claude-User (claude-code/...)`, established 12/08 at a header-echo page). A refusal met only through WebFetch is a plain-name refusal.
 
