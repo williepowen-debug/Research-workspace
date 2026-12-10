@@ -34,3 +34,5 @@ receipt_date	correction_id	action	note
 2026-12-06T03:24Z	COR-20261202-01	APPLIED	artifact=AGENTS/NEXUS/STATUS.md#R3; validation_ref=AGENTS/NEXUS/research/2026-12-01_otto_review/RECORD.md#C3; 
 2026-12-06T03:24Z	COR-20261202-02	NO-OP	scope=NEXUS carries no DEWEY border-state figure or repossession-flag claim, cards 009 and 016 logged noted; 
 2026-12-08T14:15Z	COR-20261207-10	NO-OP	scope=WALTER card 007 row 1 hull names and belonging-to wording. No NEXUS surface carries the hull names or Sinokor-managed: STATUS T-10/T-29 says only Sinokor action. grep 2026-12-08; 
+2026-12-10T23:15Z	COR-20261208-20	APPLIED	artifact=AGENTS/NEXUS/STATUS.md#M-06; validation_ref=NONE; scope=M-06 and R2 rows rewritten in the D:L1572 pass; 
+2026-12-10T23:15Z	COR-20261208-24	APPLIED	artifact=AGENTS/NEXUS/STATUS.md#M-06; validation_ref=NONE; scope=M-06 and R2 rows rewritten in the D:L1572 pass; 
