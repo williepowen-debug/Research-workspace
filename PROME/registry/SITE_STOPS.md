@@ -10,7 +10,7 @@
 
 | Site | Why |
 |---|---|
-| CME | It asked in writing; Will promised it no automated access. Never contacted, under any client name. |
+| CME (cmegroup.com and every host under it) | It asked in writing; Will promised it no automated access. Never contacted, under any client name. |
 
 ## STOPPED (a CAPTCHA, challenge or block page, or a refusal of the browser-style name)
 
