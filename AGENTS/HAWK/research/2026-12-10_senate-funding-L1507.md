@@ -48,3 +48,25 @@ A lapse matters to HAWK's book only through the Hegseth draft: if signed, US sup
 - https://www.democrats.senate.gov/2026/12/09/wrap-up-for-wednesday-december-9-2026
 - https://www.democrats.senate.gov/2026/12/09/schedule-for-thursday-december-10-2026
 - Secondaries (search summaries, not read at text): washingtonpost.com 12/09 (403 to WebFetch, bare refusal, not retried), thebostonreport.com 12/10 (AI-assisted), thehill.com (a stop since 12/08, not fetched), news-usa.today, particle.news
+
+## Revision, 12/10 10:25 EST (`date`): after ORACLE's priced read (KB-HAWK-620)
+
+| Fact | Source, as read |
+|---|---|
+| Kalshi `KXGOVTSHUTDOWN-26DEC12` **12** (OI 1.58M; tests the state at 10:00 AM ET Sat 12/12); Polymarket by 12/12 **13.5** (volume $609K; tests a shutdown begun by 11:59 PM ET Sat); Polymarket by 12/31 15.5. Read 10:04 to 10:05 ET 12/10 | ORACLE packet 12/10 10:08 ET (KB-ORC-222) |
+| Both venues stood at 31 to 34 at midday 12/09 and fell in two steps, 16:00 to 22:00 ET 12/09, after the 45-50 vote (17:48 ET) and around the cloture filing on H.R. 1520. ORACLE does not know which news moved them | same |
+| No market on the length of a lapse. No market on an Iran funding limit; nearest is a war-powers resolution by 12/31 at 20.5 on a $2.5K event (thin, different basis) | same |
+| No consent or time agreement on H.R. 1520 reported by about 10:25 ET 12/10 | web search 12/10 (NBC live blog; The Boston Report 12/10) |
+
+**Why I moved.** The venues and I read the same 12/09 evening news in opposite directions: they fell from about 32 to 12-13.5, I rose from 30 to 35. My rise rested on the 30 post-cloture hours, a public rule that deep books (Kalshi OI 1.58M) can price. I cannot name a fact the venues lack, so my 35% was a disagreement without a reason. I keep a premium above the venues for the one live risk they may under-weight: no consent agreement found by 10:25 ET, from a Democratic bloc that has already spent procedure on the Iran limit. Basis: Polymarket's rule (a shutdown begun by 11:59 PM Sat) is nearer mine (a lapse from 12:00 a.m. Sat with agencies acting) than Kalshi's (the state at 10:00 AM Sat).
+
+| Path to Sat 12/12 00:00 ET | 12/10 09:27 | 12/10 10:25 |
+|---|---|---|
+| House bill (H.R. 1520 message) cleared and signed before midnight Friday | 57 | 72 |
+| Senate package | 2 | 2 |
+| Short patch (days) | 6 | 6 |
+| Lapse | 35 (two-thirds over by Mon 12/14) | **20 (about three-quarters over by Mon 12/14)** |
+
+- Iran-war funding limit in law by 12/19: about 8%, unchanged.
+- Lapse AND memo signed AND intelligence halted by 12/19: **about 9% (was 17%)**, scaled with the lapse and lower again because a short lapse is less likely to reach a halt.
+- Remaining gap to the venues: 6.5 to 8 points (was 21 to 23). Unscored, low confidence. Test: ORACLE's Fri 12/11 09:05 ET re-read and the Saturday outcome.

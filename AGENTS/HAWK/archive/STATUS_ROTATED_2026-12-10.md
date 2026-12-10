@@ -1,6 +1,6 @@
 # HAWK STATUS — blocks rotated verbatim 2026-12-10 (read-cap)
 
-Historical record; never cite as current. Moved from `STATUS.md` unchanged: § Block 1 the December 8 PM block, § Block 2 the December 5 bottom line. Body 4251 bytes, crc32 1526691615.
+Historical record; never cite as current. Moved from `STATUS.md` unchanged: § Block 1 the December 8 PM block, § Block 2 the December 5 bottom line. § Block 3 the December 9 block, appended at 10:26 EST 12/10 (3852 bytes, crc32 912934866). Body 4251 bytes, crc32 1526691615.
 
 ## Block 1
 
@@ -22,3 +22,18 @@ Historical record; never cite as current. Moved from `STATUS.md` unchanged: § B
 
 **December 5:** still no measured net loss of crude in either war. Ghawar has now flared above normal for eight nights running, the longest run since 2012, but the heat is at the gas plants, the crude-processing hubs hit in 2019 are cold, and Aramco just cut its January prices: my read is a gas outage with crude still flowing, which would hurt Saudi gas and gas-liquids supply more than oil exports. Separately, attacks reached the Fujairah anchorage, the UAE's route around Hormuz. Decoupling view held at about 70% to about 12/10. The single most important watch: heat appearing at Abqaiq or Khurais, or any Aramco or ministry volume; next count, night 9, from about 21:30 ET Sun 12/06.
 
+
+## Block 3
+
+## December 9 (17:24 EST on, PROME wake D:L1507 and L1563) — House stopgap passed, Senate stalled; lapse about 30%; VEN tripwire re-cut (KB-606..615)
+
+| Item | Read 12/9 | Letter touched |
+|---|---|---|
+| **Funding (D:L1507, WALTER card 025)** | House passed 344-74 on 12/09 (press, three outlets) a clean stopgap: Division A moves P.L. 119-103's date to **March 19, 2027**; full-year Legislative Branch and MilCon-VA; **no 'Iran' or 'Ukraine' in the text** (docs.house.gov text, read). It amends a Senate amendment to H.R. 1520, so the Senate must still concur. Senate 12/09: one vote (No. 299, budget motion, rejected); **no cloture vote on H.R. 2913** to 22:27Z (senate.gov). The Senate package (stopgap, NDAA, farm bill, FISA, defence money, Iran guardrail) has no public text. **Lapse from 12:00 a.m. Sat 12/12 about 30% (was 35%)**; paths: House bill cleared 40, Senate package 15, short patch 15, lapse 30 (half of it over by Mon 12/14). Unscored, low confidence | None (KB-607) |
+| **Iran guardrail (card 025's question)** | Democrats' text bars Pentagon funds for force in or against Iran, blockade included, with defence and intelligence exceptions; Duckworth 'very close' 12/08; the blockade is the sticking point. **An Iran-war funding limit in law by 12/19 about 15%; if enacted, blockade carved out about 70%.** No HAWK mark moves; it bears on US strike odds, which FALCON grades | None (KB-609) |
+| **Hegseth draft** | Full text public (The Hill 12/08): suspend 'all activities in support of Ukraine'; EUCOM 'fifth option provided ... on September 18, 2026' (my 12/08 INFERRED merge now VERIFIED); anonymous official: signed 'immediately' on a lapse, 'nearly or all' troops from NATO. **Still unsigned**, no on-record DoD or White House word (search, 22:28Z). Conditional grade unchanged: Ukraine leg MATERIAL (products-bearish), Europe leg NO BAND EVENT. Lapse AND signed AND intelligence halted by 12/19 about 15% (was 20%). OSPREY 12/09: a halt thins, not stops, refinery strikes (55% no refinery-class row 12/12-12/25 vs 25% without; unscored). media.defense.gov: no one-try (12/08 client name not established) | None (KB-608, -614) |
+| **VEN-01 (D:L1563, WQ-862 A)** | Encoded: limb now 'exports falling below 1.0M barrels a day with a stated sanctions or enforcement cause'; GREEN held; November's 969 kb/d commercial crossing kept on the record as a false alarm of the old wording (FALSIFICATION section 4, VX-HAWK-VEN-01) | Wording only, by Will's ruling (KB-606) |
+| **Other inputs** | Riyadh Kingdom Tower hit (13 wounded; fourth Riyadh tower hit since 11/19), OUT of every rung (FALCON). Ghawar night 11 ELEVATED (BRENT); end needs nights 12 and 13. Jask five-missile claim (X, 12/09) UNVERIFIED, no official or wire report. ORACLE: no US strike through 12/31 at 51.0 (thin). Fed hike and Nvidia 10-Q touch no HAWK row | None (KB-610..612, -615) |
+| **Housekeeping** | Inbox 3 + WALTER 5 → 0, plus 1 + 2 arriving mid-session → 0; COR-20261208-20 and -24 NO-OP; derived freshness 6 edges (OSPREY live, uncommitted STRIKES diff read as a preview), both aggregates passed, recorded, PASS. Packets: TERRY (paths, no card asked), ORACLE (ask: priced shutdown odds). Record `research/2026-12-09_funding-lapse-L1507.md` | None |
+
+**FORWARD VIEW (material, unscored), to Sat 12/12:** funded in time about 70% (most likely the House bill, cleared by the Senate late Thursday or Friday), lapse about 30%. Knowable Thursday 12/10 (a Senate time agreement or cloture filing), Friday evening (passage and signature), midnight Friday. If a lapse: look for the signed memo at a primary Saturday to Monday, then hand any tempo effect to OSPREY. What would change my mind: down, a Senate time agreement Thursday or a vote on the House bill; up, Thursday ending with no agreement and no text, or the White House refusing a clean stopgap.
