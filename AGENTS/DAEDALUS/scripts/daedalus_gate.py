@@ -8,7 +8,8 @@ It ORCHESTRATES. Each child runs as a direct subprocess (list argv, no shell, no
 CHECK_STANDARD §14(b)), its NATIVE rc is kept, and rc → class uses THAT child's own
 documented contract. It never commits, pushes, regenerates or rotates. It writes only:
   · a receipt JSON + per-step logs in the receipt dir (scratchpad; not committed)
-  · one appended row in AGENTS/DAEDALUS/runs/GATE_LOG.tsv (the committed trace)
+  · one appended row in AGENTS/DAEDALUS/runs/GATE_LOG.tsv (the committed trace) — boot and closeout only;
+    the post-push `verify` and `candidate-verify` write no tree file (2026-12-09)
 
 Classes (kept distinct — DUE is neither clean nor failed):
   CLEAN · DUE · ADVISORY · BLOCKING · UNKNOWN · NOT-APPLICABLE · ENUMERATED · DECLARED
@@ -1451,7 +1452,12 @@ def main():
     if a.mode == "verify":
         if not a.subject:
             print("❓ CANNOT-CERTIFY: verify needs --subject"); return 2
-        return run("verify", verify_registry(ctx), ctx, a.receipt_dir)
+        # 2026-12-09 (Will-approved, CATO-reviewed): verify runs AFTER the push, so a row appended here can sit in no
+        # commit and blocks other sessions' pulls (12/02, 12/05). The receipt JSON is the trace; no tree write.
+        rc = run("verify", verify_registry(ctx), ctx, a.receipt_dir, log_row=False)
+        print("  not logged: verify runs after the push, so it writes no GATE_LOG row (tree left clean); "
+              "the receipt above is its only trace")
+        return rc
     ap.print_help()
     return 2
 

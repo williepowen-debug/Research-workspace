@@ -6,7 +6,7 @@
 
 ## 1. What it is, and is not
 - An ORCHESTRATOR. It invokes the checks the charter already names, each as a direct subprocess (no shell, no pipe), captures each child's **native rc** and log, maps rc → a **class** using that child's OWN documented contract, and writes a receipt. It adds two read-only checks of its own that no child covers (PATTERNS_HOT conservation; STATUS stamped today) and records two declarations (consumer-check scope; rule-declared-this-session).
-- It does **not** commit, push, regenerate, rotate, or edit any file outside its receipt directory and `runs/GATE_LOG.tsv` (one appended row per real run). Commit and push stay separate, by hand, per root Git Protocol.
+- It does **not** commit, push, regenerate, rotate, or edit any file outside its receipt directory and `runs/GATE_LOG.tsv` (one appended row per real boot or closeout run; since 2026-12-09 the post-push `verify` appends none, because a row written after the push sits in no commit and blocked other sessions' pulls on 12/02 and 12/05; `candidate-verify` never wrote one). Commit and push stay separate, by hand, per root Git Protocol.
 - A green aggregate is not its output. Its output is the per-step table plus a §2 perimeter line.
 
 ## 2. Classes (five, kept distinct — CATO's requirement)

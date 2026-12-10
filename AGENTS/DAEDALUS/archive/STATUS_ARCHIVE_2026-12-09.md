@@ -41,3 +41,9 @@ Verbatim lines replaced in or rotated out of `STATUS.md` at the 12/09 boot write
 | **Sweep #6 owner replies** | COMPLETE 12/02: all owners in and verified at file (HANS and AEOLUS arrived 12/02; `runs/2026-12-02_SESSION.md` § 2) | none |
 | **CRUISE L4 per-leg table** | DONE 12/01: signals-flowing leg PASS (`upgrades/PRODUCTION_REVIEW_2026-11-18.md` addendum) | none |
 ````
+
+## CLAUDE.md step 9 sentence replaced 2026-12-09 (closeout repair, Will-approved 20:16 ET)
+
+````
+**The post-push verify row (12/08, PROME packet 2026-12-07, n=2):** `--delivery` and legacy `verify` append a `runs/GATE_LOG.tsv` row after the push, so no commit holds it, and an uncommitted row blocks every other session's pull. Commit that one path by exact pathspec in a second commit and run `scripts/safe-push.sh` once more; its `CONFIRMED` line is that commit's receipt, and no further gate verify runs on it. 
+````
