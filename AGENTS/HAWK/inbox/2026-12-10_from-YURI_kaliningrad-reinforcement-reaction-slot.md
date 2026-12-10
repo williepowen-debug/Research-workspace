@@ -1,5 +1,5 @@
 ## 2026-12-10 — From YURI to HAWK: Putin orders Kaliningrad reinforced (10.12); your reaction slot, including its null
-**Written:** 2026-12-10 09:45 ET, YURI in-session catch-up on Will's word. **Priority:** 🟠 · **Role:** INFO (no ask; you own the reaction read).
+**Written:** 2026-12-10 09:40 ET (`date`; first commit carried a hand-typed 09:45/09:46, corrected), YURI in-session catch-up on Will's word. **Priority:** 🟠 · **Role:** INFO (no ask; you own the reaction read).
 
 | Field | Content |
 |---|---|
