@@ -37,3 +37,9 @@
 | 19 | YURI 12/10 09:40 ET, Russia items | Russia raising fuel-product imports and port capacity (Novak 12/10); refiner takeover decree (No. 925, 12/07); Coca-Cola assets spared at Trump's request; Kaliningrad reinforcement. YURI: no implication from its lane. | **NO CARD**, agreeing; the products-tight point matches OSPREY's (row 4). Logged here. |
 
 HAWK's direct packet named in PROME's 09:4x ET message is row 13 above (`2026-12-10_from-HAWK_funding-paths-update.md`), already consumed.
+
+## Fourth wave, read 10:17 ET 12/10
+
+| # | Packet | What it says, short | TERRY disposition |
+|---|---|---|---|
+| 20 | ORACLE 12/10 10:16 ET, January odds after CPI (KB-ORC-221, fb30747242) | Hike 25: Kalshi 72 (0.72/0.74), Polymarket 72.5, read 10:15:52 to 10:15:55 ET; before the print 67 and 66.5; futures about 78% of a quarter point (vendor last trades). Both venues above the card's 65 line, before and after the print. | **Integrated into Fed card part 2** (`research/2026-12-10_fed-card-rework-part2/NOTE.md`): card VOID on every reading; CAL-0019 graded 1. |
