@@ -33,6 +33,32 @@ TICKERS = {"QQQ": "QQQ", "NDX": "^NDX", "SPY": "SPY", "RSP": "RSP", "SMH": "SMH"
 # NDXE.csv was seeded by hand on 2026-12-08 (collection/studies/2026-12-08_qqew-vs-qqqe/README.md), so the seed branch never runs for it.
 COLS = ["Open", "High", "Low", "Close", "Volume"]
 MET_TOL, BREAK_TOL, HOLD_SESSIONS = 0.005, 0.010, 5   # mirror the marking test in CHART_MARKS.tsv header line 3 (2026-12-02)
+# 2026-12-10 (DAEDALUS packet, caution Q2): the three numbers above are checked against the ledger header at every run;
+# a header that names different numbers, or cannot be read, STOPS the run (rc 2) instead of grading by stale numbers.
+HEADER_TEST = {"MET_TOL": (r"within ([\d.]+)% of a level", lambda x: float(x) / 100),
+               "BREAK_TOL": (r"more than ([\d.]+)% beyond", lambda x: float(x) / 100),
+               "HOLD_SESSIONS": (r"in the next (\d+) sessions", int)}
+
+def header_test_numbers(text):
+    """Read the marking-test numbers from the CHART_MARKS.tsv header line that starts '# Marking test'.
+    Returns (dict or None, message). None = the line or a number could not be read."""
+    line = next((l for l in text.split("\n") if l.startswith("# Marking test")), None)
+    if line is None: return None, "no '# Marking test' header line"
+    got = {}
+    for k, (pat, conv) in HEADER_TEST.items():
+        m = re.findall(pat, line)
+        if len(m) != 1: return None, f"{k}: pattern {pat!r} found {len(m)} times in the header (need exactly 1)"
+        got[k] = conv(m[0])
+    return got, "read"
+
+def check_header(text, typed=None):
+    """(True, msg) when the header's numbers equal the typed ones; (False, msg) otherwise."""
+    typed = typed or dict(MET_TOL=MET_TOL, BREAK_TOL=BREAK_TOL, HOLD_SESSIONS=HOLD_SESSIONS)
+    got, why = header_test_numbers(text)
+    if got is None: return False, f"STOP: marking-test header unreadable ({why})"
+    diff = [f"{k} header {got[k]} vs script {typed[k]}" for k in typed if abs(got[k] - typed[k]) > 1e-12]
+    if diff: return False, "STOP: marking-test header and script disagree: " + "; ".join(diff)
+    return True, f"marking-test numbers match the header (met {got['MET_TOL']:.1%}, break {got['BREAK_TOL']:.1%}, hold {got['HOLD_SESSIONS']} sessions)"
 LEDGER_COLS = ["ID", "Date_Read", "Relationship", "Measure", "Value", "As_Of", "Context", "Source", "Basis", "Notes"]
 arg = lambda k: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else None
 ordn = lambda x: f"{int(round(x))}{'th' if 10 <= int(round(x)) % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(int(round(x)) % 10, 'th')}"
@@ -161,7 +187,14 @@ def selftest():
         g, msg = append_rows(p, [dict(row, As_Of="2026-01-02"), dict(row, Measure="M2", As_Of="2026-01-02")], "2026-01-04")
         t = p.read_text(); good = g and "REL-QUB-009\t2026-01-04\tr\tM2" in t and "REL-QUB-008 (2026-01-02" in msg and t.count("\tM1\t") == 2; ok &= good
         print(f"  {'PASS' if good else 'FAIL'} mixed append (one duplicate, one new): {msg}")
-    print(f"SELFTEST {'PASS' if ok else 'FAIL'} (9 checks)")
+    # 6 header check (2026-12-10): the live header agrees; a changed number and a missing line both stop
+    live = MARKS.read_text(); g, msg = check_header(live); ok &= g
+    print(f"  {'PASS' if g else 'FAIL'} live header agrees with the script: {msg}")
+    g, msg = check_header(live.replace("within 0.5% of a level", "within 0.7% of a level")); good = (not g) and "MET_TOL" in msg; ok &= good
+    print(f"  {'PASS' if good else 'FAIL'} changed header number stops: {msg}")
+    g, msg = check_header("\n".join(l for l in live.split("\n") if not l.startswith("# Marking test"))); good = (not g) and "unreadable" in msg; ok &= good
+    print(f"  {'PASS' if good else 'FAIL'} missing header line stops: {msg}")
+    print(f"SELFTEST {'PASS' if ok else 'FAIL'} (12 checks)")
     return 0 if ok else 1
 
 # ---------------------------------------------------------------- prices
@@ -220,7 +253,7 @@ def readings(px, asof, folder, refresh_members):
         for n in (20, 63):
             ch = (r / r.shift(n) - 1) * 100; v = ch.iloc[-1]; pct = (ch.dropna() < v).mean() * 100
             row(name, f"{lbl} ratio, {n}-session % change", f"{v:+.2f}%", r.index[-1], f"{ordn(pct)} pctile of all {n}-session changes since {r.index[0].date()} (n={ch.notna().sum()} overlapping)",
-                "Yahoo daily closes (running file collection/prices/)", "REPRODUCED (one vendor)")
+                "Yahoo daily closes (running file collection/prices/)", "REPRODUCED (one vendor); PRICE-ONLY ratio (closes, no dividends: an ex-date drop shows as a step)")
             lines.append(f"  {lbl} {n}-session {v:+.2f}% ({ordn(pct)} pctile) as of {r.index[-1].date()}")
     y, _ = fred("DGS10", folder); y = y[:asof]
     j = pd.concat([Q.pct_change(fill_method=None) * 100, y.diff() * 100], axis=1, keys=["q", "dy"], sort=True).dropna(); j = j[j.index >= "2004-01-01"]
@@ -305,7 +338,10 @@ def main():
     folder.mkdir(parents=True, exist_ok=True)
     out = [f"routine run {dt.datetime.now().isoformat(timespec='seconds')} ET box; as-of {asof.date()}"]
     def say(s): print(s); out.append(s)
-    # markings
+    # markings (the header's test numbers are checked first; a disagreement stops the run before anything is graded)
+    hok, hmsg = check_header(MARKS.read_text()); say(f"\n{hmsg}")
+    if not hok:
+        (folder / "summary.txt").write_text("\n".join(out) + "\n"); print("Run NOT complete (no inputs.txt): fix the header or the script, then re-run."); return 2
     marks = parse_marks(pd.read_csv(MARKS, sep="\t", comment="#", dtype=str))
     q = px["QQQ"][:asof].dropna(subset=["Close"])
     say(f"\nMARKINGS ({len(marks)} OPEN in workbook/CHART_MARKS.tsv; test = header line 3; tested against closes after each Date_Drawn, to {asof.date()}):")
