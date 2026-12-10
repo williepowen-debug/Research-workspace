@@ -7,7 +7,7 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 | Order | Work | Trigger or date | Where |
 |---|---|---|---|
 | 1 | DONE 12/10 16:30 ET: TERRY's `ledger_sweep.py` check E repaired (today's date matched inside another date), commit 558de732ed | nothing owed; TERRY clears its carried STATUS line at its next session (packet da2682ab0f) | `runs/2026-12-10_CHECK_E_TOKEN_BOUNDARY.md` |
-| 2 | Read KREW's and QUBE's replies to the seven routine cautions at their files | on each owner's commit (PROME wakes both at the 12/10 close); KREW item 2 and QUBE item 1 matter before Mon 12/14 (December ex-dividend dates) | `upgrades/2026-12-10_KREW_QUBE_ROUTINE_READ.md` |
+| 2 | DONE 12/10 18:17 ET: KREW's and QUBE's replies read and verified at their files (KREW 720b8e5c09 items 1 to 4; QUBE 33153d52c8 items 1 and 2) | QUBE item 3 (member list re-pull) after the reconstitution takes effect, about 12/21, the owner's | `upgrades/2026-12-10_KREW_QUBE_ROUTINE_READ.md` |
 | 3 | WALTER items D and E LANDED 12/10 with all five items of the read applied (verified at the files). Charter draft v2 for design intent when WALTER marks it READY | when WALTER sends it | `upgrades/2026-12-10_WALTER_WQ849_D_E_DIFF_READ.md` |
 | 4 | Read CYPHER's stop-note diff | after CYPHER's commit (its next wake 12/11) | `AGENTS/CYPHER/inbox/2026-12-09_from-DAEDALUS_recheck-stop-note-spec.md` |
 | 5 | Weekly scorecard, week ending 12/11 | Fri 12/11 | `scripts/scorecard.py --week-ending 2026-12-11`, in a pinned clone; WQ-656 B applies (CRL-15 ungradeable, no Brier); the column-5 rulings parser repair is still owed (D:L290) |
@@ -15,7 +15,7 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 | 7 | Production Review 12 and wiring run 6 | Wed 12/16 | The review record's FIRST line: how many routed upgrades owners applied (Will 12/10); a small number means cutting cadences further. Then: the `3b register questions` run (first under WQ-877 A); banner profiles past their clocks; BOND to 17/35; one independent reader on the four 12/02 profiles (GIBBS, CYPHER, ISHM, YURI); the `BLUEPRINTS/market-agent.md:125` question; the CRU-13 lead. Wiring run 6 is the flag read only: re-read the 11/25 packets' flags at the owners' files; no sample, no percentage |
 | 8 | D:L1396 CYPHER cite count | 12/17 | STATUS row |
 | 9 | Next confirm-reads, each on the owner's next closeout: FERT (rotation), OTTO (second clean closeout for L5), BRENT (sizes and REGISTRY dates), AEOLUS (three exit legs), MIDAS (Conf H) | when each closes | `upgrades/2026-12-09_L5_CONFIRM_READS.md`, `upgrades/2026-12-10_FERT_CONFIRM_READ.md` |
-| 10 | Four Production Review queues; KREW and QUBE to L3 at a first resolved call | 12/26; KRW-01 to -03 by 12/31, QUB-01 2027-01-15 | `sweeps/REGISTRY.tsv` |
+| 10 | Four Production Review queues; KREW and QUBE L3 read: TRIGGERED 12/10 (KRW-01 HIT, QUB-02 HIT, each desk's first resolved call) | L3 read at the 12/16 review; queues 12/26; KRW-02, -03 by 12/31, QUB-01 2027-01-15 | `sweeps/REGISTRY.tsv` |
 | 11 | Harness audit detection date | 2027-01-02 | `last_run` stays 2026-10-04; own 28 optional trims (incl. RAV charter) deferred since 11/12 |
 
 ## Waiting on someone else

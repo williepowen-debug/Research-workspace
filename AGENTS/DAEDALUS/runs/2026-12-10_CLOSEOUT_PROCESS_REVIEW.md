@@ -59,3 +59,14 @@ At 16:44 ET the battery returned rc 0 while `STATUS.md` § BOTTOM LINE: (a) was 
 | R5 | No closeout helper sub-agent now. If one piece were ever delegated, it is a fresh reader of the BOTTOM LINE against the day's commits (PROME has one, ARGUS). Wait for KURA's three-run report | Will's | none now |
 
 Not done in this review: no second reader on this record; the 16 scripts behind the battery were not re-read; the root session-end procedure was read, not tested; PROME's and other desks' closeouts were not compared.
+
+## 6. PROME's second read (packet 9007819740, made at Will's ask; read 18:17 ET) and what it changes here
+
+PROME recounted five claims at my files: all VERIFIED (run counts one run later, 147 and 61; the log header; the `*.tsv` glob; the 1,519 B passage; the 11:40 ET stamp over later work). Not checked by PROME: the duty count, 88 of 399 commits, the 5-second run, the episode counts, last use of the candidate path. Its four findings are reviewer findings, not rulings; each is accepted:
+
+| Thought | PROME's finding | Effect on § 5 |
+|---|---|---|
+| R2 | Quiet the item with a true basis, never by taking the registers out of the glob: that trades an always-on alarm for none. A change inside the shared `scripts/ledger_staleness.py` is a shared-contract repair and takes an independent reader with its own counterexample | R2's second option ("stop declaring them ledgers") is WITHDRAWN. R2 is the true-basis fix only |
+| R3 | Keep the attempt count when the log goes to one row per closeout (F6 exists only because of it); add the two stamps that give Will's-word-to-push time | R3 now reads: one row per closeout, naming the checks that were not clean, the number of attempts, and the two stamps. That also closes the first "not measurable" item of § 2 |
+| R4 | A verbatim move of the candidate-delivery passage with a one-line pointer is an own-charter edit PROME verifies. Restating the everyday path is different: "not candidate-commit acceptance" is an evidence caveat and must survive in substance. Will's word in my window settles both halves; PROME reads the diff | R4 splits: (a) verbatim move, (b) any restating keeps the caveat. Neither is done; no word from Will in my window yet |
+| R1 | The free test: at the next three closeouts, is the BOTTOM LINE heading stamped inside the closeout, and can a reader source every line from the day's `git log`. PROME reads it when it consumes my closeout packet | R1 carries this test; first of three is this session's closeout |
