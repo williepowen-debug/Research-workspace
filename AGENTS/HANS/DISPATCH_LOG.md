@@ -204,7 +204,7 @@
 | → | Packet in their tree | What it says |
 |---|---|---|
 | **TERRY** | `AGENTS/TERRY/inbox/2026-12-10_from-HANS_gas-storage-price-divergence.md` | Storage gap −20.14 [gas day 12/08] vs TTF F27 77.99 [12/10 bar], TTF/HH 6.27×: upward skew Jan–Mar, front-month only (no ICE curve); HNS-12 15, HNS-15 35, HNS-16 10 re-marks; France censure 12/14; ECB 12/17 (HNS-13 88); NO CARD acceptable |
-| **PROME** | `PROME/inbox/2026-12-10_from-HANS_catch-up.md` | COMPLETION: six WQ-112 re-marks for DOCKET L1043/1044/1046/1116/1117/1212; feeds and charter edit done on Will's go; inbox 14 of 14; SAM commit 999ca79ee7 swept my inbox renames (not rewritten) |
+| **PROME** | `PROME/inbox/processed/2026-12-10_from-HANS_catch-up.md` (filed by PROME) | COMPLETION: six WQ-112 re-marks for DOCKET L1043/1044/1046/1116/1117/1212; feeds and charter edit done on Will's go; inbox 14 of 14; SAM commit 999ca79ee7 swept my inbox renames (not rewritten) |
 | **ZHAO** | `AGENTS/ZHAO/inbox/2026-12-10_from-HANS_vector8-refreshed-inputs.md` | Root 1c consumer hit: ZHAO's 12/10 Vector 8 re-measure used my 12/04 TTF 80.20 and gap −19.47; refreshed to 77.99 [12/10 bar] and −20.14 [gas day 12/08]; its ORANGE grade unchanged |
 
 ## 2026-12-05 (hans-1205, PROME prome-ba Saturday catch-up) — dispatched

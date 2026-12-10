@@ -31,6 +31,7 @@ This is the twin of the 2026-09-05 `DISPATCH_LOG.md` split: **a whole CATEGORY m
 - **Shared-index sweep:** my 14 `git mv` inbox moves were staged and swept into SAM's commit `999ca79ee7` before I committed. Renames only; not rewritten. Lesson: stage and commit in the same command.
 - **KB housekeeping:** 20 expired rows dispositioned one by one: 9 re-dated with a stated reason (Q3 bank results until Q4; ECB private-credit figures pending the Nov FSR check, owed #51), 11 retired or superseded; `KB-262` is the current bank read replacing `KB-024`'s Q2-based claim.
 - **doc_audit C6** prints the charter at 75% of 32,550 B, but the root rule sets 50,000 B for desk charters; informational, not a finding — the audit's constant predates the exception.
+- **CATO's second review (after the Will brief):** three qualifications, all accepted and applied. (1) "The price isn't showing it" overstated: a soft January price beside thin storage is a question, not shown underpricing (January may price offsetting supply, demand or weather; Feb/Mar unseen). (2) The bank read went out without its coverage limit (funding spreads, EUR–USD basis, undrawn private-credit commitments unmeasured), in the brief and in TERRY's packet item 4. (3) Six with-trend re-marks do not by themselves prove bias; five winters are scenarios, not calibration. Fixed in STATUS (gas line, calibration line) and a dated addendum on the TERRY packet (unread by TERRY at the time). The git point: exact-file commits are the protection, and I already use them; nothing new needed.
 
 ---
 

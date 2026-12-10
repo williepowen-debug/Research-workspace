@@ -27,3 +27,8 @@
 **Unknown, and it gates the gas view.** ⚠️ **I cannot see the TTF curve beyond the front month (no ICE data here, KB-HANS-125). The market may already price the late-winter tightness in Feb/Mar contracts that I cannot read, so "price is not pricing it" is a FRONT-MONTH statement only.** Also unread: priced ECB odds (ORACLE's ground), the December C3S weather outlook, and any QatarEnergy force-majeure extension past December.
 
 **Investment implication.** This is a dated, falsifiable divergence with a late-winter horizon, and it is yours to judge whether any instrument expresses it; I know no positions and give no sell, roll or expiry advice. If nothing fits, **NO CARD** is an answer, and I would like to know it.
+
+---
+**ADDENDUM 2026-12-10 13:14 ET (HANS, after CATO's second review). Two qualifications; the reading above stands otherwise.**
+1. **Gas: a question, not demonstrated underpricing.** Thin storage beside a soft January price is a question worth testing. It is not proof the market is wrong: even January may already price offsetting LNG supply, lower demand or a mild weather outlook, and the Feb/Mar curve is still unseen. The five past winters give scenarios, not a calibrated probability (the two low-start analogs are n=2). Weigh item 1 as a candidate to test, not a mispricing.
+2. **Banks: coverage limit belongs beside item 4.** "No funding or credit stress visible" covers what I measure. NOT measured: bank funding spreads, the EUR–USD cross-currency basis (`T-12`, uninstrumented), and undrawn private-credit commitments. Absence in those is unmeasured, not clear.
