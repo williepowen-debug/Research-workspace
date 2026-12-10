@@ -105,6 +105,7 @@ DEWEY's REQ-008 recommended **a mechanical watch run by WALTER, not a standing d
 - **While a wave is open, every `ARMED` or `NOT-FIRED` row is re-checked within 7 days** — boot.py flags any such row whose `State_As_Of` is older. `UNOBSERVABLE` / `CANNOT-FIRE` rows carry no clock (nothing to re-check until the instrument changes); `FIRED` / `STOOD-DOWN` are terminal.
 - **A FIRED row goes to its consequence owner by packet, P1, the same session.** The owner decides the consequence. You record the hand-off in the row's Notes.
 - **Closing a wave** = every row `STOOD-DOWN` with a dated reason (e.g. "no named victim by disclosure +60d; KEV-listed, patched"). Never close a wave by letting its rows go stale.
+- **Incident re-check stop note** (`boot.py` leg 5; DAEDALUS spec 2026-12-09, built 2026-12-10): only CYPHER may take a `REPORTED` or `ATTEMPTS-ONLY` incident off the 14-day re-check, by a `RECHECK-STOP@YYYY-MM-DD` token in `Watch_Keys` plus `RECHECK-STOP reason: …; reopen: …` (both filled) in `Notes`; `Event_State` stays as it is, the row is listed on every boot run, and it returns to the clock when the named reopen event happens (form: `INCIDENTS.tsv` header).
 
 ---
 

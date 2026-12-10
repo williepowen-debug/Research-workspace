@@ -207,6 +207,53 @@ class BootDrills(unittest.TestCase):
         rid = self.first_row(d, "workbook/INCIDENTS.tsv", "Event_State", "REPORTED")
         self.assertBoot(d, 1, "REPORTED/ATTEMPTS-ONLY row(s) last checked >14d ago", rid, today="2026-11-06")
 
+    # Stop note (DAEDALUS spec 2026-12-09, T1-T3)
+    STOP_NOTE = "RECHECK-STOP reason: no named source can confirm or refute; reopen: a victim or vendor statement"
+
+    @staticmethod
+    def leg5(out):
+        """Lines of leg 5 only (leg 4 prints its own RE-CHECK DUE lines)."""
+        seg = out.split("--- 5. incidents", 1)[1]
+        return seg.split("--- 6.", 1)[0]
+
+    def test_incident_stop_note_complete_leaves_clock(self):          # T1
+        d = self.clean_copy()
+        rid = self.first_row(d, "workbook/INCIDENTS.tsv", "Event_State", "REPORTED")
+        self.set_cell(d, "workbook/INCIDENTS.tsv", rid, "Watch_Keys", "RECHECK-STOP@2026-11-01")
+        self.set_cell(d, "workbook/INCIDENTS.tsv", rid, "Notes", self.STOP_NOTE)
+        out = self.assertBoot(d, None, f"re-check stopped by CYPHER's note: 1 row(s): {rid}", today="2026-11-06")
+        due = [l for l in self.leg5(out).splitlines() if "RE-CHECK DUE" in l]
+        self.assertTrue(all(rid + " " not in l for l in due), out)
+        # alone on the clock, the stopped row leaves leg 5 clean
+        d2 = self.clean_copy()
+        for row in [l.split("\t")[0] for l in (d2 / "workbook/INCIDENTS.tsv").read_text(encoding="utf-8").split("\n")
+                    if "\tREPORTED\t" in l or "\tATTEMPTS-ONLY\t" in l]:
+            self.set_cell(d2, "workbook/INCIDENTS.tsv", row, "Watch_Keys", "RECHECK-STOP@2026-11-01")
+            self.set_cell(d2, "workbook/INCIDENTS.tsv", row, "Notes", self.STOP_NOTE)
+        out2 = self.assertBoot(d2, None, "✓ enums valid", "re-check stopped by CYPHER's note:", today="2026-11-06")
+        self.assertNotIn("RE-CHECK DUE", self.leg5(out2), out2)
+
+    def test_incident_stop_note_missing_reopen_alerts(self):          # T2
+        d = self.clean_copy()
+        rows = [l.split("\t")[0] for l in (d / "workbook/INCIDENTS.tsv").read_text(encoding="utf-8").split("\n")
+                if "\tREPORTED\t" in l or "\tATTEMPTS-ONLY\t" in l]
+        rid = rows[0]
+        for row in rows[1:]:   # every other clock row complete, so the incomplete one is alone in RE-CHECK DUE
+            self.set_cell(d, "workbook/INCIDENTS.tsv", row, "Watch_Keys", "RECHECK-STOP@2026-11-01")
+            self.set_cell(d, "workbook/INCIDENTS.tsv", row, "Notes", self.STOP_NOTE)
+        self.set_cell(d, "workbook/INCIDENTS.tsv", rid, "Watch_Keys", "RECHECK-STOP@2026-11-01")
+        self.set_cell(d, "workbook/INCIDENTS.tsv", rid, "Notes", "RECHECK-STOP reason: nothing left to read")
+        out = self.assertBoot(d, 1, f"{rid}: incomplete RECHECK-STOP note", "RE-CHECK DUE: 1 ", today="2026-11-06")
+        due = [l for l in self.leg5(out).splitlines() if "RE-CHECK DUE" in l]
+        self.assertIn(rid, due[0], out)
+
+    def test_incident_stop_token_on_confirmed_row_alerts(self):      # T3
+        d = self.clean_copy()
+        rid = self.first_row(d, "workbook/INCIDENTS.tsv", "Event_State", "CONFIRMED")
+        self.set_cell(d, "workbook/INCIDENTS.tsv", rid, "Watch_Keys", "RECHECK-STOP@2026-11-01")
+        self.set_cell(d, "workbook/INCIDENTS.tsv", rid, "Notes", self.STOP_NOTE)
+        self.assertBoot(d, 1, f"{rid}: RECHECK-STOP token on a CONFIRMED row")
+
     def test_incident_blank_date_on_confirmed_row(self):
         d = self.clean_copy()   # 2026-10-29 fix: a CONFIRMED row with no Last_Checked used to pass silently
         rid = self.first_row(d, "workbook/INCIDENTS.tsv", "Event_State", "CONFIRMED")

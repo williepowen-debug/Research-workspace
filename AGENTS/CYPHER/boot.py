@@ -15,7 +15,10 @@ Legs:
      non-terminal row re-checked within WATCH_STALE_DAYS.
   5. incidents        — workbook/INCIDENTS.tsv: enums valid; every live row (not FALSE /
      SUPERSEDED) carries a parsable Last_Checked; REPORTED / ATTEMPTS-ONLY rows re-checked within
-     INCIDENT_RECHECK_DAYS.
+     INCIDENT_RECHECK_DAYS, unless CYPHER has recorded a complete stop note (Watch_Keys token
+     RECHECK-STOP@YYYY-MM-DD plus 'RECHECK-STOP reason: ...; reopen: ...' in Notes; Event_State
+     unchanged). An incomplete note, or a token on a row of another state, alerts; stopped rows
+     are listed on every run.
   6. matrix + map     — workbook/VX.tsv scores are 1-5 or UNKNOWN (UNKNOWN = scoring owed, REVIEW);
      Kind MECHANISM/THERMOMETER; composite = MECHANISM rows only. workbook/FLOW.tsv states valid
      and every row keyed to an existing VX vector.
@@ -299,7 +302,7 @@ def incidents():
         return fail
     if not rows:
         return 1, ["  ⚠️ 0 incident rows — an empty ledger certifies nothing (PAT-155)"]
-    out, stale = [], []
+    out, stale, stopped = [], [], []
     for r in rows:
         iid = (r.get("ID") or "?").strip()
         for col, allowed in (("Class", CLASSES), ("Event_State", EVENT_STATES), ("Basis", BASES)):
@@ -307,18 +310,54 @@ def incidents():
                 out.append(f"  ⚠️ {iid}: {col} '{(r.get(col) or '').strip()[:30]}' is not in the declared enum")
         state = _token(r.get("Event_State"))
         when = _date(r.get("Last_Checked"))
+        stop = _recheck_stop(r)          # None = no token; True = complete note; str = what is missing
+        if stop is not None and state not in RECHECK_STATES:
+            out.append(f"  ⚠️ {iid}: RECHECK-STOP token on a {state} row — left over; remove it")
+            stop = None
+        elif isinstance(stop, str):
+            out.append(f"  ⚠️ {iid}: incomplete RECHECK-STOP note ({stop}) — row stays on the {INCIDENT_RECHECK_DAYS}-day clock")
+            stop = None
         if state not in EVENT_DEAD and when is None:
             out.append(f"  ⚠️ {iid}: blank or unparsable Last_Checked on a {state} row — cannot tell when it was last checked")
+        elif stop is True:
+            stopped.append(iid)          # CYPHER's recorded decision to stop re-searching; state unchanged
         elif state in RECHECK_STATES and (TODAY - when).days > INCIDENT_RECHECK_DAYS:
             stale.append((when, f"{iid} ({state}, {when})"))
     if stale:
         stale.sort()
         out.append(f"  ⚠️ RE-CHECK DUE: {len(stale)} REPORTED/ATTEMPTS-ONLY row(s) last checked >{INCIDENT_RECHECK_DAYS}d ago: "
                    + " · ".join(s for _, s in stale[:5]) + (" …" if len(stale) > 5 else ""))
+    stop_line = (f"  ℹ️ re-check stopped by CYPHER's note: {len(stopped)} row(s)"
+                 + (": " + " · ".join(stopped) if stopped else ""))
     if out:
-        return 1, out + [f"  ({len(rows)} incident row(s) scanned)"]
+        return 1, out + [stop_line, f"  ({len(rows)} incident row(s) scanned)"]
     return 0, [f"  ✓ enums valid; every live row dated; no REPORTED/ATTEMPTS-ONLY row older than "
-               f"{INCIDENT_RECHECK_DAYS}d — {len(rows)} row(s)"]
+               f"{INCIDENT_RECHECK_DAYS}d — {len(rows)} row(s)", stop_line]
+
+
+STOP_REASON_RE = re.compile(r"RECHECK-STOP reason:\s*(.*?)\s*;\s*reopen:\s*(.*?)\s*(?:\||$)")
+
+
+def _recheck_stop(r):
+    """Stop note on the 14-day re-check (DAEDALUS spec 2026-12-09, built by CYPHER 2026-12-10).
+    Token `RECHECK-STOP@YYYY-MM-DD` as one ';'-part of Watch_Keys; Notes must hold
+    `RECHECK-STOP reason: <why>; reopen: <named event>` with both parts non-empty.
+    Returns None (no token), True (complete) or a string naming what is missing."""
+    parts = [p.strip() for p in (r.get("Watch_Keys") or "").split(";")]
+    toks = [p for p in parts if p.startswith("RECHECK-STOP")]
+    if not toks:
+        return None
+    tok = toks[0]
+    if not tok.startswith("RECHECK-STOP@") or _date(tok.split("@", 1)[1]) is None:
+        return "token date missing or unparsable"
+    m = STOP_REASON_RE.search(r.get("Notes") or "")
+    if not m:
+        return "no 'RECHECK-STOP reason: ...; reopen: ...' in Notes"
+    if not m.group(1).strip():
+        return "reason empty"
+    if not m.group(2).strip():
+        return "reopen empty"
+    return True
 
 
 def matrix_and_flow():
