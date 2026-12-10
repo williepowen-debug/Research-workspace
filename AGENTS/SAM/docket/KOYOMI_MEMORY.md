@@ -10,10 +10,25 @@ State file for the docket-steward sub-agent. Spec is in [`KOYOMI.md`](KOYOMI.md)
 
 ## CHANGES SINCE LAST RUN
 
+Run 26 — December 10, 2026 (10:46 EST, 00:46 JST 12/11): ten days since Run 25. SAM applied the Run 25 PENDING rows 11/30 and kept the docket current on 11/30, 12/5, 12/8, 12/9 and 12/10 (all in CALENDAR Updated notes). Resolved since: Ueda press conference and transcript, BOJ December purchase dates, MOF 11/30 total ¥0, 10Y 12/3, end-November reserves, 30Y 12/8 AMBIGUOUS, Q3 GDP 2nd prelim −0.8%, FOMC 12/9 +25bp, US CPI 12/10 in line, 5Y 12/10. USD/JPY closed above 160 on seven sessions 12/1–12/9 (STATUS). Totan Dec 97% on 12/10. SAM-43 registered 12/2. Two inherited defects found: TSV out of date order (12/28 before 12/25) and the 12/18 TSV row one Totan chart behind CALENDAR.
+
 Run 25 — November 30, 2026 (00:1x ET, 14:1x JST): six weeks since Run 24. SAM already added the December rows 11/29; resolved since: BOJ Oct 30 hold, MOF monthly Oct total (zero), Oct/Nov auctions through the 11/30 2Y (BTC 3.478x), Tokyo Nov CPI, 11/12-13 160 touches, SoftBank Q2, Ueda speech text. Pending today: Ueda press conference 13:30 JST, BOJ December purchase dates 17:00 JST, MOF monthly total ~19:00 JST, CFTC 11/24.
 
-Run 24 — October 20, 2026: owner sweep at ad61cfd51 / brief b3235a59c supersedes September state. October 20 20Y is FIRM; reviewed OIS source-age expiry is October 24 15:15 JST. No prediction/trade change. September resolved tables are >7d; October first-run monthly baseline is owed despite September prefetch and is performed below.
 ## LAST RUN
+
+### Run 26 — 2026-12-10 ET (monthly baseline Dec+Jan + docket sync; clock from `date`: 10:46 EST = 00:46 JST 12/11)
+
+Runtime: Claude Code sub-agent (Opus 5.5), spawned by SAM (teammate message). Read spec, memory by mapped sections (CHANGES, Run 25/24, PENDING Run 25/24, MONITORS, HINTS, CALIBRATION), CATALYSTS/CALENDAR whole, STATUS top/INTERVENTION/THRESHOLDS/WATCH/PREDICTIONS, RELEASES table tail, countdown. Edited only CALENDAR, CATALYSTS, RELEASES (append-only) and this file. No pull/stash/add/commit/push.
+
+**Pruned:** CALENDAR RESOLVED December 1 and November 30 blocks (9–10 days, >7d) and the 11/6 recently-resolved note, replaced by one-line prune notes with record paths. No TSV row was past (SAM had already removed the 12/10 rows). **Fixed:** TSV date order (FY2027 budget 12/25 row sat after 12/28 SoO; stable re-sort) and the matching CALENDAR row order; TSV 12/18 BOJ framing brought to the Dec 97% chart (12/10 15:15 JST) that CALENDAR already carried. **Refreshed stale pointers:** open predictions (SAM-42 FAILED 10/31; SAM-33 and SAM-43 open, per STATUS), INTERVENTION WATCH pointer (11/30 total resolved ¥0; 12/9 leg LIVE not FIRED, wording as STATUS), Channel 1 30Y line (12/8 AMBIGUOUS; next 20Y 12/17, next 30Y 1/7). 13 forward rows, CALENDAR equal to TSV row by row (date, weekday, priority, routing; checked by script). Countdown rc0 (holiday warning still fires, table not yet extended).
+
+**Baseline audit FIRED (first December run; Dec+Jan).** Sources read raw 10:47–10:48 EST: MOF 2612e/2701e (both alteration pages 404), BOJ MPM table (**2027 table now published: Jan 21–22 with Outlook**), BOJ release calendar (last update 12/4), Fed calendar (2027: Jan 26–27), Stats Bureau 1582, Customs calendar, MOF ITS index + release schedule + monthb3.csv, NYSE holidays page. BLS not tried (refuses automation from this box); US CPI 1/13 from a search summary, SECONDARY. December universe: all in the TSV, 0 gaps. **January: 12 gaps (propose-only, in PENDING).** Declined classes: none. RELEASES: 8 rows appended. No CAPTCHA, block page or refusal at any site.
+
+**MOF November investor-type:** released **12/8** (OBSERVED, MOF release schedule + index + CSV update stamp), not ~12/8–12/10 INFERRED; December data 1/12/2027. STATUS line is SAM's to fix (escalated).
+
+**2027 US market holidays:** confirmed at NYSE, equal to the Run 25 rule-derived list; ready-to-apply holiday list in PENDING.
+
+**Roller report-only receipt (10:51 EST):** would roll Run 23, 22, 21, 20 history (25+30+62+22 lines) and CLOSED PENDING-from-Run 23 (34): 736 to 558 lines, 146K to 103K (−42K, −29%). --apply NOT used; known closure-matching defect unchanged. Calendar 29,013 B, under the 32,550 B cap.
 
 ### Run 25 — 2026-11-30 ET (monthly baseline Nov+Dec + docket sync; clock from `date`: 00:10 EST = 14:10 JST)
 
@@ -438,6 +453,32 @@ CALIBRATION declined-classes checked first: none declined. Sources fetched: MOF 
 
 ## PENDING (escalations SAM hasn't yet resolved)
 
+### PENDING from Run 26 — December 10, 2026 — SAM DISPOSITIONED 2026-12-10 10:5x ET: all 12 January rows ACCEPTED as proposed into both files (FOMC Jan kept 🟡); supplementals (a) 12/16 25Y+ op sam-internal, (b) 12/24 Ueda Keidanren 🟠, (d) 1/12 investor-type ACCEPTED; (c) 12/25 purchase plan, (e) 1/27 minutes, (f) 2/1 SoO DECLINED for now (28 forward rows, sync checked); 2027 holiday table APPLIED to `catalyst_countdown.py` (coverage warning cleared, MAX_YEAR still derived); escalation 1 APPLIED (November investor-type read: life insurers −¥132.8B; STATUS row replaced); 2, 3 noted for the successor frame after 12/18; 4, 5, 6 carried (monthly Dec+Jan baseline: 12 January gaps, propose-only · 6 supplemental · 2027 holiday list ready · 6 escalations)
+
+- **Mandatory-universe gaps, proposed TSV rows (NOT APPLIED; all dates OBSERVED 12/10 unless marked):**
+  - `2027-01-05	JGB 10Y auction	BTC, tail	Descriptive; first coupon auction of 2027	🟡	SAM,BOND	MOF Jan calendar OBSERVED 12/10	external`
+  - `2027-01-07	JGB 30Y auction	BTC, tail vs frozen bars	30Y 11/10 SOFT, 12/8 AMBIGUOUS	🟠	SAM,BOND	MOF Jan calendar OBSERVED 12/10	external`
+  - `2027-01-13	JGB 5Y auction	BTC, tail	Descriptive	🟡	SAM	MOF Jan calendar OBSERVED 12/10	external`
+  - `2027-01-13	US CPI, December, 08:30 ET	Headline/core vs consensus	Descriptive; US-leg input to the differential	🟡	SAM,HENRY	Date SECONDARY: search summary quoting BLS (BLS not tried; refuses automation)	external`
+  - `2027-01-19	JGB 20Y auction	BTC, tail vs frozen bars	20Y 10/20 FIRM, 11/18 SOFT, 12/17 pending	🟠	SAM,BOND	MOF Jan calendar OBSERVED 12/10	external`
+  - `2027-01-21	Japan trade balance, December (whole month), 08:50 JST	Balance, crude volume, ME crude share, landed unit cost	Descriptive; crude volume not value	🟡	SAM,BRENT	OBSERVED Customs table 12/10	external` (whether this is the second print SAM wants for the WQ-863 A landed-cost comparison is SAM's call)
+  - `2027-01-22	BOJ MPM decision (Jan 21-22, Outlook Report)	Decision, votes, guidance, Outlook Bank's View	Next decision after 12/18	🔴	SAM,PROME,HENRY,BOND,LIQUID	BOJ 2027 MPM table OBSERVED 12/10 (first published since 11/30)	external`
+  - `2027-01-22	National CPI, December	Headline / core / core-core, 2025 base	2025-BASE ONLY	🟡	SAM	Stats Bureau schedule OBSERVED 12/10	external`
+  - `2027-01-26	JGB 40Y auction	BTC, highest yield	Descriptive only; no frozen bar at this tenor	🟡	SAM,BOND	MOF Jan calendar OBSERVED 12/10	external`
+  - `2027-01-27	FOMC decision (Jan 26-27, no SEP)	Rate decision, statement, dissents	Fed path context for the differential	🟡	SAM,HENRY,LIQUID	Fed 2027 calendar OBSERVED 12/10	external` (non-SEP: 🟠/🟡 is SAM's call; the Dec row was 🟠)
+  - `2027-01-28	JGB 2Y auction	BTC, tail	Front end	🟡	SAM,LIQUID	MOF Jan calendar OBSERVED 12/10	external`
+  - `2027-01-29	Tokyo CPI, January (preliminary)	Headline / core / core-core, 2025 base	2025-BASE ONLY	🟡	SAM	Stats Bureau schedule OBSERVED 12/10	external`
+- **Supplemental (outside the universe; SAM relevance call):** (a) 2026-12-16 BOJ 25Y+ outright purchase (SAM-33 audit date, per SAM's own `mpr261130a.pdf` read; would be `sam-internal` under the TSV-scope precedent if SAM counts the audit as action-forcing); (b) 2026-12-24 Ueda speech at the Keidanren Councillors meeting, time undecided (BOJ calendar OBSERVED; first post-decision words); (c) 2026-12-25 BOJ January–March purchase plan 17:00 JST (SAM's source; NOT on the BOJ release calendar as of its 12/4 update); (d) 2027-01-12 MOF investor-type, December data (MOF schedule OBSERVED; STATUS already tracks the class in WHAT TO WATCH); (e) 2027-01-27 BOJ minutes of the Dec 17-18 MPM, 08:50 JST (same family as the accepted Oct-minutes row); (f) 2027-02-01 Summary of Opinions for the January MPM (beyond the window).
+- **2027 holiday table for `catalyst_countdown.py`, READY TO APPLY (script outside KOYOMI write-set):** Japan 2027 (Cabinet Office CSV, OBSERVED 11/30): `2027-01-01, 01-11, 02-11, 02-23, 03-21, 03-22, 04-29, 05-03, 05-04, 05-05, 07-19, 08-11, 09-20, 09-23, 10-11, 11-03, 11-23`; JPX year-end `2027-12-31` (Jan 2–3, 2027 fall on a weekend, so no extra JPX day in early January). US 2027 (NYSE, https://www.nyse.com/markets/hours-calendars, OBSERVED 2026-12-10 10:47 EST): `2027-01-01, 01-18, 02-15, 03-26, 05-31, 06-18, 07-05, 09-06, 11-25, 12-24` (early close Nov 26 is not a holiday). Keep `HOLIDAY_COVERAGE_MAX_YEAR` derived so the guard fires again for 2028.
+- **Escalations (noticed, not acted on):**
+  1. MOF November investor-type was released **12/8** (OBSERVED), so STATUS's Dec-11 line "(~12/8–12/10, INFERRED)" and the LIVE MARKET DATA note are stale and the life-insurer figure is unread by SAM as far as STATUS shows.
+  2. The BOJ 2027 schedule is out: if 12/18 holds, the next decision is Jan 22 **with an Outlook Report**; SAM-43 resolves 12/31, so the January meeting carries no open prediction.
+  3. Ueda speaks to Keidanren 12/24 (BOJ calendar), six days after the decision: a guidance event for any post-hold branch.
+  4. CALENDAR Channel 1 header still names "Norinchukin interim ~Nov 2026 · H2 FY2026 plans Oct-Nov 2026" as next reads; both windows are past. Whether they were read is SAM's question; KOYOMI did not edit the retired-channel text.
+  5. STATUS WHAT TO WATCH Dec-25 cites the BOJ Jan–Mar purchase plan 12/25 17:00 JST; the BOJ release calendar (12/4 update) does not list it. Not a contradiction (operation notices may not appear there), but the date rests on SAM's own read.
+  6. The parsed Fed 2027 calendar ends at Nov 16-17 with no December meeting listed. Irrelevant to this window; re-read the page before adding any late-2027 FOMC row.
+- **Runway after this run:** furthest row 1/25 (46 days); 8 events in the next 14 days (through 12/24); longest consecutive gap 12/30 → 1/25 = 26 days, closed if the January rows above are applied.
+
 ### PENDING from Run 25 — November 30, 2026 — SAM DISPOSITIONED 2026-11-30 00:1x ET: FOMC 12/9, US CPI 12/10 (date SECONDARY, re-verify), Nov trade 12/16 and BOJ Oct minutes 12/23 ACCEPTED into both files (21 forward rows, sync checked); Flow of Funds 12/17 DECLINED (no open SAM question turns on it); 2027 holiday table DEFERRED to a SAM script session (Japan list accepted as sourced; US 2027 dates still need NYSE); roller stays report-only
 
 - **Mandatory-universe gaps, proposed TSV rows (NOT APPLIED):**
@@ -632,7 +673,7 @@ It proposed rolling **Run 17** again. Run 20 already diagnosed it — the termin
 ## STANDING MONITORS (surface each run)
 
 - Derive counts, runway and consecutive gaps from TSV every run; no hand-carried cluster counts. Current far-horizon discontinuity is recorded in Run24, not assumed fixed by a distant deadline.
-- Monthly audit due first run of each month: current+following month. October obligation discharged Run24; November run owes Nov+Dec. September prefetch was not a substitute.
+- Monthly audit due first run of each month: current+following month. November discharged Run 25, December Run 26. A prefetch is not a substitute.
 - Full schedule tables and raw header/cell pairing before asserting absence. Alteration pages recheck on audit trigger; current HTTP404 is timestamped, not permanent.
 - Validate 8 columns, strict dates/order, external/sam-internal type tokens and CALENDAR equality. Preserve JGB + auction event tokens.
 - BOJ pricing source: reviewed BOJ_MEETING_OIS; current source-age expiry Oct24 15:15 JST. Never conflate incremental equivalents with cumulative hikes. Source changes require SAM review.
@@ -643,19 +684,20 @@ It proposed rolling **Run 17** again. Run 20 already diagnosed it — the termin
 - Routine MOF weekly/CFTC prints excluded; specific live preregistered gates follow CALIBRATION.
 - Memory roller report-only: known body-wide closure false-positive remains unresolved. Preserve live PENDING and SAM-owned CALIBRATION. Never anchor edits on an unqualified heading substring; line-start match + uniqueness/assert preserved history.
 - BLS pages return HTTP 403 to automation (2026-11-30, again); never change identity to get past it; use a secondary and label it SECONDARY.
-- Monthly audit: December run owes Dec+Jan; January BOJ MPM dates unpublished as of 11/30.
+- Monthly audit: December obligation discharged Run 26 (Dec+Jan); the first January run owes Jan+Feb. BOJ 2027 MPM table published (observed 12/10).
+- MOF monthly investor-type has a published release schedule (`itn_transactions_in_securities/schedule.htm`): read it, never infer the date.
 - Date-basis flags: Nov10 BLS and Oct21/Nov18 trade now OBSERVED Run24. Other old RELEASES claims keep original provenance; ticks alone never authenticate observation.
 
 ## NEXT RUN HINTS
 
-Updated Run25, November 30 ET.
+Updated Run 26, December 10 ET.
 
-1. Today's pending prints to migrate after SAM reads them: Ueda press conference, BOJ December purchase dates (17:00 JST), MOF monthly total (window 10/29-11/26; ~19:00 JST estimate; a no-show is RESOLVED-LATER), CFTC 11/24. Read outcomes from STATUS before pruning; the 12/30 MOF row follows the same estimate rule.
-2. Apply SAM's rulings on the Run 25 PENDING rows (FOMC 12/9, US CPI 12/10, Nov trade 12/16; minutes 12/23; FoF 12/17) first, then re-derive counts from the TSV.
-3. 2027 holiday table: apply to `catalyst_countdown.py` (sourced Japan list in PENDING; verify US 2027 dates at NYSE). The countdown warns on every run until then.
-4. December audit owes Dec+Jan: January set is already source-confirmed in RELEASES; check BOJ 2027 MPM dates once published, and US CPI primary if BLS allows automation.
-5. The Nov 30 resolved block is not prune-eligible until after 12/7 (>7d rule).
-6. Run roller report-only; never --apply. CALIBRATION unchanged. Anchor edits on line-start regex only.
+1. Apply SAM's rulings on the Run 26 PENDING rows (12 January rows; 6 supplementals) first, then re-derive counts from the TSV.
+2. Holiday table: if SAM has applied the 2027 list, confirm the countdown warning is gone; if not, the list is ready in PENDING Run 26.
+3. Prune by the >7d rule: rows resolving 12/12–12/18 become prune-eligible from 12/20–12/26. The 12/18 BOJ decision and CPI rows need the outcome from STATUS before moving to a RESOLVED block.
+4. FY2027 budget/issuance plan (12/25 INFERRED): re-date when the cabinet date is announced (MOF primary-dealer meeting mid-December is the precedent preview).
+5. First January run owes the Jan+Feb audit (MOF 2702e, BOJ calendar, Q4 GDP 1st prelim mid-Feb at ESRI, Feb CPI dates, Fed none in Feb, US CPI Feb 11 SECONDARY).
+6. Run the roller report-only; never --apply. CALIBRATION unchanged. Anchor edits on line-start regex only.
 
 ## CALIBRATION (SAM-owned — declined release classes + scope rulings; KOYOMI reads, never writes)
 

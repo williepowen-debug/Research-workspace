@@ -8,6 +8,16 @@
 
 ---
 
+## 🧊 STATUS LIVE MARKET DATA MOF October investor-type row and WHAT TO WATCH Dec-11 row as of 2026-12-10 10:4x ET — rotated out 2026-12-10 at the file audit (verbatim, no edits; superseded, not current)
+
+| Instrument / release | Level and observation date | Assessment / limit |
+|---|---|---|
+| MOF **October** investor-type (`monthb3.csv`, Nov-10) | Life insurers **+¥62.3B net BUYING**; banks (banking acct) −¥833.5B; all sectors +¥457.2B | Channel 1 test untouched (RETIRED). November release ~12/8–12/10 (INFERRED). |
+
+| Date / clock | Next observation |
+|---|---|
+| Dec-11 | CFTC positions as of Tue 12/8, released Fri 12/11 · MOF November investor-type (~12/8–12/10, INFERRED) |
+
 ## 🧊 STATUS header, View/Waiting/BOJ rows, LIVE MARKET DATA (USD/JPY, crosses, OIS, JGB, auctions, MOF weekly, differential, Brent), KEY THRESHOLDS (160, fast move, JGB 10Y/30Y, 30Y 4.5%, weekly selling, VECTOR-5), WHAT TO WATCH Dec-9/Dec-10 row and the PREDICTIONS count line as of 2026-12-09 17:3x ET — rotated out 2026-12-10 at the boot (verbatim, no edits; superseded, not current)
 
 **Last written: 2026-12-09 17:3x EST (`date` 17:14 at start), AFTER-FED WAKE (DOCKET lines 1519, 1562), desktop, PROME prome-e4 launch (context ce2b7eb0) on Will's 17:03/17:08 ET words, Opus 5.5, $0, no sub-agents:** 🆕 **12/8 graded: SIXTH completed close above 160 (160.750).** 12/9 live, not scored (completes 19:00 ET): high **161.682 at 14:15 ET on the Fed statement, the highest session high since 7/30**, then 160.94–161.1. Fed +25bp to 4.00–4.25%, 2027 dot 4.625 (PROME's read): the traded US–JP gap NARROWED ~5–7bp on the day (vendor US close, INFERRED), the expected policy gap widened; no second-rung words (an official, per Reuters 12/9: no immediate need). Totan 12/9 Dec 96 reviewed. **WQ-863 A encoded** (VECTOR-5 leg b unchanged, landed cost beside every reading). Oil-in-yen ¥14,507 (BZG27 $90.11 × 160.99) vs landed Oct ¥17,981; tool repaired (was reading the rolled BZ=F). Inbox 7 drained. Detail → `research/outputs/2026-12-09_after-fed/READ.md`. Prior write 2026-12-08 12:5x ET (→ `STATUS_ARCHIVE.md`, 12/9 rotation). Each table row keeps its own source clock. Reference detail → `STATUS_REFERENCE.md`.

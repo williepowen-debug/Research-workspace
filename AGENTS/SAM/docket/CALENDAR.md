@@ -1,5 +1,9 @@
 # SAM CALENDAR
 
+**Updated December 10, 2026 10:5x EST (SAM applied KOYOMI Run 26): 15 rows added in sync with `CATALYSTS.tsv` (12 January rows; 12/16 25Y+ op, 12/24 Ueda Keidanren, 1/12 investor-type); 28 forward rows.**
+
+**KOYOMI Run 26, December 10, 2026 10:4x EST (00:4x JST 12/11): synced to `CATALYSTS.tsv` (13 forward rows, same set). TSV re-sorted (FY2027 budget row was after the 12/28 row; table below re-ordered to match); 12/18 TSV row brought to the Dec 97% chart already here. Resolved blocks for 11/30 and 12/1 pruned (>7d). Stale pointers refreshed (MOF 11/30 total, next 30Y, intervention pointer, open predictions). Monthly audit fired (Dec+Jan): the January rows are proposed in KOYOMI_MEMORY PENDING, not applied.**
+
 **Updated December 10, 2026 09:2x EST (SAM boot, Will's launch): both Dec-10 rows resolved and removed, in sync with `CATALYSTS.tsv`.** 5Y auction (#190) BTC 3.409×, tail 1.4bp (descriptive, MOF). US CPI November IN LINE: core +0.25% m/m SA, 2.9% y/y; headline −0.08% m/m, 3.7% y/y (BLS API via WALTER's pull 14:02Z) against a core consensus split 0.2/0.3: no branch fired. Record `research/outputs/2026-12-10_boot/READ.md`.
 
 **Updated December 9, 2026 17:3x EST (SAM after-Fed wake, PROME prome-e4, DOCKET lines 1519, 1562): FOMC row resolved and removed; 12/16 and 12/10 rows amended; in sync with `CATALYSTS.tsv`.** FOMC 12/9: +25bp to 4.00–4.25%, 12-0, 2027 median dot 4.625 (PROME's read of the Fed's pages); US 5Y −7.0bp on the day (vendor); USD/JPY spiked to 161.682 on the statement and reversed. 12/16 row now carries the WQ-863 A report to PROME. Record `research/outputs/2026-12-09_after-fed/READ.md`.
@@ -24,41 +28,44 @@
 
 ## OCTOBER–JANUARY — forward event set synchronized with CATALYSTS.tsv
 
-✅ **September 18 read order EXECUTED:** National CPI (1.9 / 1.7 / 1.9, 2025 base) → BOJ decision (**hiked to 1.25%, 7–2, both dissents DOVISH**) → ✅ **SAM-28/31 GRADED 2026-09-19** (SAM-28 **QUALIFIED / NO-VERDICT** after the PM CATO R4 ruling; SAM-31 **FALSE, interpretive owner judgement with strict single-episode qualification and OPEN Sep-8/9 attribution; matched intraday evidence may reopen the row — see STATUS**) on the terms frozen in `2026-09-18_SAM28_SAM31_ADJUDICATION_PREP.md` (record: `2026-09-19_SAM28_SAM31_GRADE.md`). Prediction terms were never changed. **Two predictions remain open:** SAM-33 to Dec-31 and SAM-42 to Oct-31 JST (registered September 29). Quarterly report estimates remain estimates. September 29 uniform-price 40Y auction resolved descriptive-only (BTC 3.096×; see RESOLVED September 25–29); September 15 20Y resolved AMBIGUOUS (record pruned 9/29 — narrative in TIMELINE 2026-09-15 and `../reports/2026-09-15_news-sweep.md`). Recurring releases below are the near-term watch set, not a complete annual calendar.
+✅ **September 18 read order EXECUTED:** National CPI (1.9 / 1.7 / 1.9, 2025 base) → BOJ decision (**hiked to 1.25%, 7–2, both dissents DOVISH**) → ✅ **SAM-28/31 GRADED 2026-09-19** (SAM-28 **QUALIFIED / NO-VERDICT** after the PM CATO R4 ruling; SAM-31 **FALSE, interpretive owner judgement with strict single-episode qualification and OPEN Sep-8/9 attribution; matched intraday evidence may reopen the row — see STATUS**) on the terms frozen in `2026-09-18_SAM28_SAM31_ADJUDICATION_PREP.md` (record: `2026-09-19_SAM28_SAM31_GRADE.md`). Prediction terms were never changed. **Open predictions (STATUS 12/10): SAM-33 to Dec-31 and SAM-43 (BOJ hike by 12/31, registered 12/2).** SAM-42 FAILED 10/31. Quarterly report estimates remain estimates. September 29 uniform-price 40Y auction resolved descriptive-only (BTC 3.096×; see RESOLVED September 25–29); September 15 20Y resolved AMBIGUOUS (record pruned 9/29 — narrative in TIMELINE 2026-09-15 and `../reports/2026-09-15_news-sweep.md`). Recurring releases below are the near-term watch set, not a complete annual calendar.
 
 | Date | Event | What to Check | Threshold / Signal | Who Cares |
 |---|---|---|---|---|
 | 🟠 Sat Dec 12 2026 | Diet session end: food consumption-tax cut bill in the Upper House | Upper House vote, a Lower House two-thirds override, or carry-over | Unfunded ~¥10T over two years; passed the Lower House 11/6 *(session end and enact-by target: Jiji via nippon.com; seat arithmetic SECONDARY)* | SAM,BOND |
 | 🟠 Mon Dec 14 2026 | BOJ Tankan (Dec.), 08:50 JST | Large-manufacturer DI, price and wage expectations | Input to the 12/18 decision *(OBSERVED, BOJ calendar)* | SAM |
 | 🟠 Wed Dec 16 2026 | Japan trade balance, November, 08:50 JST | Balance, crude volume, ME crude share; crude landed unit cost, then `trade_balance_japan.py --oil-in-yen --write`; **then report to PROME (`PROME/inbox/`) the gap between VECTOR-5 leg (b)'s proxy and the landed cost, and the further prints wanted before any re-base (WQ-863 A, Will 12/9: one print is not conclusive; DOCKET line 1562)** | Volume not value; ME share 79.6% in October *(OBSERVED, Customs)*. Landed cost vs SAM's UNSCORED $120–128/bbl (futures basis, central $124; physical basis ~$134): ≥~$130 favours the physical reference, ≤~$126 the futures one (`research/outputs/2026-12-08_oil-in-yen/PROXY.md`) | SAM,BRENT |
+| 🟡 Wed Dec 16 2026 | BOJ 25Y+ outright JGB purchase (SAM-33 audit date) | Offer amount vs the purchase plan; any cut, skip or unscheduled add | SAM-33 falsifier check (terms in thesis/PREDICTIONS.tsv); audit only, no grade *(Date per SAM's own mpr261130a.pdf read; KOYOMI Run 26 supplemental, SAM accepted 12/10)* | SAM |
 | 🟠 Thu Dec 17 2026 | JGB 20Y auction (MPM day 1) | BTC, tail vs frozen bars | 20Y 10/20 FIRM, 11/18 SOFT *(OBSERVED)* | SAM,BOND |
 | 🔴 Fri Dec 18 2026 | **BOJ MPM decision (Dec 17-18, no Outlook)**, statement time undecided | Hold 1.25% or hike to 1.5%; votes; guidance | Compare with the latest reviewed Totan chart (Dec 97% on 12/10 15:15 JST; 95% on 12/2; 87% on 11/30 after the press conference; 76% on 11/27). A policy-rate move is not a SAM-33 capping op *(OBSERVED)* | SAM,PROME,HENRY,BOND,LIQUID |
 | 🟡 Fri Dec 18 2026 | National CPI, November | Headline / core / core-core, 2025 base | 2025-BASE ONLY. Same day as the decision *(OBSERVED)* | SAM |
 | 🟡 Wed Dec 23 2026 | BOJ MPM minutes, Oct 29-30 meeting, 08:50 JST | October hold discussion | Context after 12/18 *(OBSERVED, BOJ MPM schedule)* | SAM |
 | 🟡 Thu Dec 24 2026 | JGB 2Y auction | BTC, tail | Front end after the decision *(OBSERVED)* | SAM,LIQUID |
+| 🟠 Thu Dec 24 2026 | Ueda speech at the Keidanren Councillors meeting, time undecided | First words after the 12/18 decision; guidance on the next rise | Guidance event for any branch after 12/18, above all a hold *(BOJ calendar OBSERVED 12/10 (KOYOMI Run 26 supplemental, SAM accepted))* | SAM,PROME,HENRY |
 | 🟡 Fri Dec 25 2026 | Tokyo CPI, December | 2025 base | *(OBSERVED)* | SAM |
-| 🟡 Mon Dec 28 2026 | BOJ Summary of Opinions, December MPM | Board views on pace | *(OBSERVED)* | SAM |
 | 🟠 ~Fri Dec 25 2026 | FY2027 draft budget and MOF JGB issuance plan (date NOT announced) | Total and super-long issuance vs FY2026 plan | Long-end supply path *(date INFERRED: FY2026 precedent 12/26 for both, previewed at the mid-Dec MOF primary-dealer meeting; re-date when announced)* | SAM,BOND,LIQUID |
+| 🟡 Mon Dec 28 2026 | BOJ Summary of Opinions, December MPM | Board views on pace | *(OBSERVED)* | SAM |
 | 🔴 Wed Dec 30 2026 | MOF monthly intervention total (11/27 to about 12/25), date est. | Yen-buying amount | Zero = none in window; RED CH-012 grades on the Dec-30 close *(date and window INFERRED)* | SAM,PROME,BOND,LIQUID |
+| 🟡 Tue Jan 5 2027 | JGB 10Y auction | BTC, tail | Descriptive; first coupon auction of 2027 *(MOF Jan calendar OBSERVED 12/10)* | SAM,BOND |
+| 🟠 Thu Jan 7 2027 | JGB 30Y auction | BTC, tail vs frozen bars | 30Y 11/10 SOFT, 12/8 AMBIGUOUS *(MOF Jan calendar OBSERVED 12/10)* | SAM,BOND |
+| 🟡 Tue Jan 12 2027 | MOF investor-type securities flows, December | Life insurers' and trust banks' net foreign bond purchases | Descriptive; the monthly cross-check on the weekly flows *(MOF schedule OBSERVED 12/10 (KOYOMI Run 26 supplemental, SAM accepted))* | SAM,LIQUID |
+| 🟡 Wed Jan 13 2027 | JGB 5Y auction | BTC, tail | Descriptive *(MOF Jan calendar OBSERVED 12/10)* | SAM |
+| 🟡 Wed Jan 13 2027 | US CPI, December, 08:30 ET | Headline/core vs consensus | Descriptive; US-leg input to the differential *(Date SECONDARY: search summary quoting BLS (BLS refuses automation; not tried))* | SAM,HENRY |
+| 🟠 Tue Jan 19 2027 | JGB 20Y auction | BTC, tail vs frozen bars | 20Y 10/20 FIRM, 11/18 SOFT, 12/17 pending *(MOF Jan calendar OBSERVED 12/10)* | SAM,BOND |
+| 🟡 Thu Jan 21 2027 | Japan trade balance, December (whole month), 08:50 JST | Balance, crude volume, ME crude share, landed unit cost | Descriptive; crude volume not value. Second landed-cost print for the WQ-863 A comparison *(Customs table OBSERVED 12/10)* | SAM,BRENT |
+| 🔴 Fri Jan 22 2027 | BOJ MPM decision (Jan 21-22, Outlook Report) | Decision, votes, guidance, Outlook Bank's View | Next decision after 12/18; no open SAM prediction covers it (SAM-43 resolves 12/31) *(BOJ 2027 MPM table OBSERVED 12/10)* | SAM,PROME,HENRY,BOND,LIQUID |
+| 🟡 Fri Jan 22 2027 | National CPI, December | Headline / core / core-core, 2025 base | 2025-BASE ONLY. Same day as the decision *(Stats Bureau schedule OBSERVED 12/10)* | SAM |
 | 🟠 Mon Jan 25 2027 | NBIM/GPFG bond-index restructure — expert-group report due (JGB weight 4.6% -> 7.4%) | Does the expert group endorse the JGB leg? Any mandate language on phasing | PROPOSAL, not executed flows: JGB benchmark 4.6% to 7.4%; no tenor-specific allocation or implementation date established. Earlier nothing-lands-in-2026 inference withdrawn. | SAM, BOND, LIQUID |
+| 🟡 Tue Jan 26 2027 | JGB 40Y auction | BTC, highest yield | Descriptive only; no frozen bar at this tenor *(MOF Jan calendar OBSERVED 12/10)* | SAM,BOND |
+| 🟡 Wed Jan 27 2027 | FOMC decision (Jan 26-27, no SEP) | Rate decision, statement, dissents | Fed path context for the differential *(Fed 2027 calendar OBSERVED 12/10)* | SAM,HENRY,LIQUID |
+| 🟡 Thu Jan 28 2027 | JGB 2Y auction | BTC, tail | Front end *(MOF Jan calendar OBSERVED 12/10)* | SAM,LIQUID |
+| 🟡 Fri Jan 29 2027 | Tokyo CPI, January (preliminary) | Headline / core / core-core, 2025 base | 2025-BASE ONLY *(Stats Bureau schedule OBSERVED 12/10)* | SAM |
 
 ---
 
-## ✅ RESOLVED December 1
+## ✅ RESOLVED — pruned (outcomes in STATUS_ARCHIVE, TIMELINE and Git history)
 
-| Original event / obligation | Outcome |
-|---|---|
-| Dec 1 USD/JPY London session vs 160 (completes 19:00 ET; WALTER card SIG-W-20261201-036) | 🔴 **TOUCH YES H 160.896 · CLOSE YES ≈160.715** (graded 19:01 ET, WQ-162 basis; 20 hourly bars + 1-minute fill, gap low 160.676). First close above 160 since 9/1; intervention leg LIVE; signal via WALTER (`../research/outputs/2026-12-01_usdjpy160/GRADE_160_20261201.md`). Dec 30 MOF total row stays forward. |
-
-## ✅ RESOLVED November 30
-
-| Original event / obligation | Outcome |
-|---|---|
-| Dec 1 BOJ transcript of the 11/30 press conference (`kk261201a.pdf`) | READ 12/1 (PRIMARY): walk-back confirmed in substance; band H2 ~75% stands, no TERRY correction (`../research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md` §10). |
-| Nov 30 JGB 2Y auction (#491) | BTC 3.478x, lowest 1.831% / average 1.820%, tail 1.1bp, orderly (STATUS, MOF). |
-| Nov 30 Ueda Nagoya speech 10:05 JST | Text read 11/29 ET (BOJ ko261130a1): graded H1 low edge, PROVISIONAL; press conference still governs (STATUS, `research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md`). |
-| Nov 30 Ueda Nagoya press conference 13:30 JST | December date signal walked back ("aren't intended to signal anything on December", investingLive 14:26 JST, REPORTED, single English source); band H2, about 75% (SAM, unscored) → `../research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md` §9.5. |
-| Dec 1 / Dec 2 USD/JPY sessions vs 160 | Both CLOSED above 160 (≈160.715 / ≈160.627; H 160.896 / 161.478); first closes above 160 since 9/1; no operation reported (GRADE_160_20261201.md, GRADE_160_20261202.md). |
+*Pruned December 10 (KOYOMI Run 26, >7d): the RESOLVED December 1 block (12/1 session CLOSE above 160, ≈160.715, H 160.896) and the RESOLVED November 30 block (12/1 press-conference transcript read, H2 ~75% stands; 11/30 2Y BTC 3.478x; Ueda Nagoya speech and press conference; 12/1-12/2 closes above 160). Records: `../research/outputs/2026-12-01_usdjpy160/GRADE_160_20261201.md`, `GRADE_160_20261202.md`, `../research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md`, STATUS, TIMELINE.*
 
 *Pruned November 30 (KOYOMI Run 25, >7d): the October 20 and October 29 resolved tables (Oct 16/19/20 MOF-CFTC-OIS-20Y FIRM; Oct 21 trade -¥556.5B, BOJ purchases at schedule, Oct 23 CPI 2.1/2.1/2.4, Oct 24 OIS expiry, Oct 28 FOMC hold 10-2, Oct 29 2Y BTC 4.031x). Later resolutions (BOJ Oct 30 hold 1.25% 8-1; MOF monthly 9/29-10/28 zero; November auctions; Tokyo Nov CPI; 11/12-13 160 touches; SoftBank Q2) are recorded in the dated Updated notes above and in STATUS/TIMELINE; this file's prior text is in Git history.*
 
@@ -69,7 +76,7 @@ The January NBIM deadline is in the synchronized table above; no separate confli
 
 ## INTERVENTION WATCH — September 9 follow-through
 
-**Current live state is NOT this section — it is `../STATUS.md` § INTERVENTION STATUS** (October 20 owner sweep: no new intervention or rate check established; current ladder and qualifications live there). The dated hard-evidence rows are in the forward table: MOF monthly total **11/30** (window 10/29-11/26, date an estimate, pending) and **~12/30** (estimate). MOF quarterly (Nov 9-10) and FRBNY Q3 (Nov 12-13) are resolved, see the Updated notes. *(Pointer added KOYOMI Run 23; the section body below is the Sep-9 record.)*
+**Current live state is NOT this section — it is `../STATUS.md` § INTERVENTION STATUS** (12/9: leg LIVE, not FIRED; no rate check or operation reported; ladder and qualifications live there). MOF monthly total 11/30 resolved ¥0 (window 10/29-11/26); the next dated hard-evidence row is **~12/30** (date and window estimates) in the forward table. MOF quarterly (Nov 9-10) and FRBNY Q3 (Nov 12-13) are resolved, see the Updated notes. *(Pointer added KOYOMI Run 23; the section body below is the Sep-9 record.)*
 
 Independent broker baseline found; Sep-9 FINAL −¥3,590B = provisional, +¥10B vs the Ueda Sep-3 forecast — the Sep-9 leg is closed as anticipated fiscal. Sep-8 residual remains unexplained; see `../reports/2026-09-10_news-catchup.md` §2 and `../reports/2026-09-09_followthrough.md`.
 
@@ -92,7 +99,7 @@ Live observations belong in STATUS; evidence and source limits in `../reports/20
 
 | Indicator | Threshold | Significance |
 |---|---|---|
-| JGB 30Y | **4.0% = demand FLOOR with a named bid under it** (Meiji Yasuda) — not a clean disorderly trigger | SAM-26 trap / CH-014. Aggregate auction strength does not identify named buyers; use the current JGB supply/demand owner assessment. **20Y: 10/20 FIRM, 11/18 SOFT; 30Y 11/10 SOFT. Next 30Y: December 8, frozen bars and precision ruling unchanged.** |
+| JGB 30Y | **4.0% = demand FLOOR with a named bid under it** (Meiji Yasuda) — not a clean disorderly trigger | SAM-26 trap / CH-014. Aggregate auction strength does not identify named buyers; use the current JGB supply/demand owner assessment. **20Y: 10/20 FIRM, 11/18 SOFT; next 20Y December 17. 30Y: 11/10 SOFT, 12/8 AMBIGUOUS (BTC 4.432×, tail 1.3bp); next 30Y January 7, 2027 (MOF calendar). Frozen bars and precision ruling unchanged.** |
 | JGB 30Y | **4.5% disorderly** | v1.6.7 J-GAAP statutory-impairment **TAIL** — mid-cap impairment-mechanism watch; precursor only, not an entry trigger. Fukoku now plans H2 20Y/30Y buying; do not carry ongoing 30Y avoidance (STATUS October 20) |
 | JGB 10Y | >2.40% = stress crossover | Structural watch only; current level and applicability belong in STATUS. |
 | Lifer long-end demand | absence = J-ICS amplifier active | DOMESTIC mechanism; **not** transmitting to foreign-asset selling — that is the whole reason Ch1 retired |
@@ -129,7 +136,7 @@ Track documented supply and delivery disruption separately from statements, clos
 
 ## ✅ RECENTLY RESOLVED (pruned next update)
 
-*Resolved 2026-11-06: Nov-5 10Y auction BTC 3.213×, tail 3.2bp, no frozen bar at this tenor. Outlook full text (Nov-2) and September minutes (Nov-5) passed UNREAD and stay carried in STATUS and MEMORY.*
+*Pruned 2026-12-10 (KOYOMI Run 26, >7d): the 11/6 note (Nov-5 10Y BTC 3.213×, tail 3.2bp; Outlook text and September minutes then unread). Prior text in Git history.*
 
 *Pruned 2026-09-29 (KOYOMI Run-23 ✂️, >7d rule, by event date): the whole **September 16–18 RESOLVED block** (11–13d — Sep-16 BOJ 25Y+ op / FOMC hike / August trade balance; Sep-17 Flow of Funds / MOF weekly +¥1,082.9B; Sep-18 BOJ hike to 1.25% / National CPI / CFTC / SAM-28 QUALIFIED-NO-VERDICT + SAM-31 FALSE) and, from this section, Sep-15 20Y (14d, AMBIGUOUS) · Sep-14 fixed CME proxy (15d — the UNWIRE action it carried is DONE: `xccy_basis.py` is absent from `boot.py` BOOT_SEQUENCE and listed MANUAL-ONLY in `../CLAUDE.md`) · Sep-11 CGPI / US CPI / CFTC (18d) · Sep-10/Sep-9 catch-up bullets (19–20d) · Sep-8 GDP/wages + the Sep-8 check (21d) · Sep-3 30Y SOFT + CH-016 NO-VERDICT (26d) · Sep-1 10Y (28d). Narrative preserved in: `../thesis/timeline/TIMELINE.md` (2026-09-08 → 2026-09-19 PM blocks) · STATUS / `../STATUS_REFERENCE.md` · `2026-09-19_SAM28_SAM31_GRADE.md` + `2026-09-19_CATO-R4-RULING.md` (this directory) · `../reports/2026-09-15_news-sweep.md`, `../reports/2026-09-18_boj-mpm-grade.md`, `../reports/2026-09-18_me-crude-substitution.md` · `../workbook/JGB_AUCTIONS.tsv` (9/1, 9/3, 9/15 rows) · `../workbook/MOF_FLOWS.tsv` (2026.9.6–9.12 = 1.083) · `../research/outputs/2026-09-09_followthrough/ACTIVATION_DECISION_2026-09-11.md` · `../thesis/CURVE_ATTRIBUTION_2026-08-17_PREREGISTRATION.md`. **NOT yet eligible (≤7d today):** the Sep 21–24 block (Sep-22 OIS expiry is exactly 7d; Sep-23/24 under) and the Sep 25–29 block.*
 *Pruned 2026-09-02 (KOYOMI Run-19 ✂️, >7d rule): Thu Aug-20 JGB 20Y auction AMBIGUOUS/NO-VERDICT (13d — BTC 3.982×/tail 1.5bp on the frozen CH-016 bars; that grade is what made the whole discriminator UNREACHABLE, ruled 9/1) · Thu Aug-20 Japan July trade balance −¥634.5B (13d — deficit WIDENED, crude value +87.8% YoY on volume +5.5% ⇒ supply-destruction inversion NOT operating; revised to −¥638.3B in the Sep-1 read) · Fri Aug-21 Japan National July CPI first 2025-base print (12d — headline 1.9/core 1.8/core-core 1.9, KB-169 re-measurement fired retiring the "Tokyo ABOVE national" read as a base artifact, CORE-CORE-only scope) · Fri Aug-21 CFTC COT vintage #3 (12d — B0 NO-VERDICT, net −52,893, KILL SPEC #3 did not fire) — all narrative preserved in STATUS 9/1 block + `workbook/JGB_AUCTIONS.tsv` + `workbook/CFTC_JPY.tsv` + STATUS KEY THRESHOLDS. **NOT yet eligible (≤7d today):** the 4 new 8/28 rows above (5d) + the 9/1 10Y row (1d).*
