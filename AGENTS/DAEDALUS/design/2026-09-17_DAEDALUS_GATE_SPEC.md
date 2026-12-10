@@ -74,3 +74,15 @@ Before/after candidate, dependency and context snapshots must match; missing inp
 **Eligibility (fixed, not caller-configurable):** all BLOCKING rows remain blockers even alongside UNKNOWN. All missing boundary/review/input information withholds assurance. UNKNOWN results for C0 (cadence/profile maintenance) and C3 (ledger nudge) alone are disclosed maintenance limitations; all other UNKNOWN results withhold candidate eligibility. This never certifies C0/C3 clean, waives maintenance, or permits an actual BLOCKING row to be reclassified. DUE remains owed, ADVISORY remains advisory, DECLARED/NOT-APPLICABLE retain their reasons. `checks` reports every result, blocker and unknown; `eligibility` is separately CLEAN / WITH-DEBT / BLOCKING / UNKNOWN. rc2 if any required assurance is UNKNOWN; else rc1 if any BLOCKING; else rc0 (possibly WITH-DEBT). An rc0 is still not approval, consumer acceptance or whole-sweep completion. If a maintenance dependency itself is unreadable, its input assurance remains UNKNOWN; no blanket exemption for missing boundary evidence.
 
 **Acceptance:** extend the existing `--selftest` with isolated repositories, no live owner systems. Cover all proposal cases (including CATO's three), malformed/legacy receipts, bad scope/review, commit parent/content/path/mode/deletion mismatches, history/context drift and fresh-origin membership/failure. Record commands, raw outputs, code hashes, independent patch/caller review and later author edits in the dated build record. No activation claim from fixtures alone.
+
+## 8. Candidate delivery: the charter passage, moved here verbatim 2026-12-10
+
+Moved from `AGENTS/DAEDALUS/CLAUDE.md` § SPAWN PROTOCOL step 9 on Will's word ("okay go ahead", 2026-12-10 18:20 ET, after `runs/2026-12-10_CLOSEOUT_PROCESS_REVIEW.md` R4 and PROME's read 9007819740). Reason: the path was last used in October and the charter is read at every boot. No capability, authority, route or threshold changed; the four sentences below are byte-for-byte the charter's. The charter keeps, also byte-for-byte, the post-push rule of 12/09, the clean-tree rule, the "Legacy-only delivery" sentence with its caveat ("limited historical heuristics, not candidate-commit acceptance") and the root Git Protocol sentence. Moved 2026-12-10 18:23 ET.
+
+**Candidate delivery:** `daedalus_gate.py candidate-verify <v2-receipt> --review <review.json>` before commit; commit exact authorized paths; capture the actual full commit ID from the commit output; run the same command with `--commit <id>` **before push**, then `scripts/safe-push.sh`, then add `--delivery` to fetch origin and verify that named commit.
+
+Record all dimensions, including maintenance UNKNOWN/DUE; rc0 may mean WITH-DEBT, never whole-work completion.
+
+On scope/dependency changes, recapture and obtain applicable review; no subject/tip equality substitute.
+
+Later delivery-only facts name the frozen revision in a separately scoped follow-up; they neither expand its review nor contain their own eventual commit hash.
