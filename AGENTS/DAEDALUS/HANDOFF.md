@@ -20,7 +20,8 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 
 ## Waiting on someone else
 
-- **PROME:** its word that TERRY has closed out (order 1); the READS row (D:L1581, 12/11); a promotion call on the cold memory row `feedback_number_every_decision_by_will_queue_row` at its closeout flow pass. Its own check of the DECLARED FLAT form PASSED 12/10 (0268e1fdc5).
+- **SAM:** ten ACTION lines from the 12/10 process analysis (`upgrades/2026-12-10_SAM_PROCESS_ANALYSIS.md`; packet in SAM's inbox); read SAM's changes at its files, no reply owed. Do not act on METSUKE before Will's ruling.
+- **PROME:** a queue row on METSUKE and its word on SAM's pull and push terms (packet 12/10); its word that TERRY has closed out (order 1); the READS row (D:L1581, 12/11); a promotion call on the cold memory row `feedback_number_every_decision_by_will_queue_row` at its closeout flow pass. Its own check of the DECLARED FLAT form PASSED 12/10 (0268e1fdc5).
 - **CORAL, MARCO, SHADE:** each re-dates its DECLARED FLAT line to stay quiet past 2026-12-27, 2027-01-08 and 2027-02-27. Not DAEDALUS's to do.
 - **PROME:** the seven D:L1410 residue lines stay DECLINED (12/05); re-open only on a row key PROME sends. Trigger last checked 12/09: NOT FIRED.
 - **PROME:** a blind counterpart pass over the 12/09 self-review is owed under `UPGRADE_PROTOCOL.md:74` (rule 1); CATO's review was informed by the report and is not it. Not DAEDALUS's to schedule.
