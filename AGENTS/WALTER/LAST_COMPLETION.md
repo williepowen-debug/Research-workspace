@@ -4,6 +4,8 @@
 
 ## RESUME (do these first)
 
+**Update 2026-12-10T01:04Z (laptop boot after this closeout, Will's 'lets have you work on housekeeping' 19:56 ET; commits 09dd30e5d9, be7a1c0245, 2b117a1934, 7a9ee8e721, 35ced156f1, local until the next push):** items 3 and 5 below DONE; item 4's Frisco case entry DONE (card 20261209-014, REGINALD action, told live); item 2 rows re-checked (research/2026-12-10_walter-boot/CALENDAR-RECONCILIATION.tsv: JGB 30Y, construction employment, CFTC owner-completed; API superseded by EIA; ICI and NFIB still UNKNOWN). Doctor MED delivered_but_unconsumed cleared: the seven MIS-ROUTED copies (closed 12/04) are excluded when the roster says the desk never runs; 4 INFO copies over 2 days remain (HANS, AEOLUS, LABOR, MIDAS). Stale flood test fixed. X bookmarks: laptop token needs Will's --authorize. Boot receipt: research/2026-12-10_walter-boot/BOOT-RECEIPT.md.
+
 **Sweep state at close:** BOARD 12/09 run **20261209-001 to -013**. Research-Intake marked through the **18:01Z 12/9** collection (78 titles, BM-20261209-07); 18:01Z onward not collected; the next scheduled run is 04:17Z 12/10, the first on PROME's edited Gulf and housing queries (f889dc7). Bookmarks marked through the 22:28Z fetch (BM-20261209-08, 32 items); **bookmark 1 (@gamesblazer06 'Interesting...', a bare link) unread, asked of Will.** Flood marked 22:28Z; re-run 00:03Z 12/10, no new or updated alerts. Inbox, inbox/DEWEY and dropzone empty at 22:27Z.
 
 **Time-bound:**
@@ -20,10 +22,10 @@
 - **Offers still open to Will:** read the full Bloomberg story on the Megaspeed accusation; read Reuters on Citi; pull the HY spread when FRED posts 12/09.
 
 1. **Handoffs not consumed (ACTION), checked at the recipients' inbox top level at closeout:** CYPHER 20261208-017, -021, 20261209-004, -010 (its 12/10 rows); SHADE, BRENT, FLG 20261209-012. Every other ACTION handoff of 12/08 and 12/09 has left the top level. INFO waiting at many desks. Delivered is not consumed.
-2. **Calendar (step 7i):** UNKNOWN rows carried: API weekly crude 12/8; HOMER residential construction employment; LIQUID's CFTC positioning as of 12/01; ICI money-fund weekly to 12/02; NFIB November (12/8); Japan 30-year JGB auction (SAM). China November CPI/PPI NOT FOUND AT ISSUER at 14:51Z 12/9. MBA weekly w/e 12/04: HOMER records it (MBA NewsLink) in its 12/09 STATUS.
-3. **dispatch_card fixes: NOT DONE; carried an eighth day.** (a) print the exact paths to commit; (b) carry corrects, kill_strings and corrects_direction into correction-card frontmatter (today inserted by hand for 013; gen_board_index fails closed without kill_strings). Test in test_dispatch_card.py.
-4. **Carried, unchanged:** cyber 029 Wells Fargo; ADP calendar gap to HENRY and PROME; the Frisco named-CRE case entry (card 20261203-012 row 13). CATO's stale handoff from SIG-W-20261019-012: CATO's lane is Will's own; PROME is telling Will.
-5. **Read budgets:** STATUS.md 23,561 B; MEMORY.md 24,205 B, 207 B under the 24,412 B trigger: rotate the oldest session note before the next addition.
+2. **Calendar (step 7i):** UNKNOWN rows carried: ICI money-fund weekly to 12/02 (LIQUID); NFIB November (12/8; CARL, not found by search 12/10). Closed 12/10: API (superseded by EIA), HOMER construction employment, LIQUID CFTC 12/01, SAM 30-year JGB (owner-completed). China November CPI/PPI NOT FOUND AT ISSUER at 14:51Z 12/9. MBA weekly w/e 12/04: HOMER records it (MBA NewsLink) in its 12/09 STATUS.
+3. **dispatch_card fixes: DONE 2026-12-10 (be7a1c0245, tests D18 to D20; first real use card 014).** Was: (a) print the exact paths to commit; (b) carry corrects, kill_strings and corrects_direction into correction-card frontmatter (today inserted by hand for 013; gen_board_index fails closed without kill_strings). Test in test_dispatch_card.py.
+4. **Carried, unchanged:** cyber 029 Wells Fargo; ADP calendar gap to HENRY and PROME. (Frisco case entry DONE: card 20261209-014.) CATO's stale handoff from SIG-W-20261019-012: CATO's lane is Will's own; PROME is telling Will.
+5. **Read budgets:** STATUS.md 23,561 B; MEMORY.md 23,777 B after the 12/10 rotation (7a9ee8e721; next size check 12/17).
 6. **Retirement review:** done 12/07; next due at a Tier 2 closeout after about 1/8.
 
 Calendar coverage cutoff: 2026-12-09T22:05Z, approximate (the boot's step 7i run at about 14:5xZ plus the release rows added through the day: NAR, EIA, FOMC, Nvidia 10-Q, Broadcom; research/2026-12-09_walter-boot2/CALENDAR-RECONCILIATION.tsv, 8 rows; not re-run at closeout).

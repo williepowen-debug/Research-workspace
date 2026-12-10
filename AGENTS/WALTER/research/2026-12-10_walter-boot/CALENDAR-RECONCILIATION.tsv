@@ -4,3 +4,9 @@ Window 2026-12-09T22:05Z to 2026-12-10T00:49Z: other scheduled releases	-	-	HENR
 China November CPI/PPI (NBS)	Nov	unconfirmed; 2025 came 12/10 09:30 Beijing (01:30Z)	ZHAO STATUS (its 12/09 date unconfirmed)	not yet elapsed at 00:49Z	PENDING (recheck after 01:30Z)
 Vanke 22 MTN004 vote close	-	2026-12-10 17:00 Beijing (04:00 ET)	ZHAO STATUS (Vanke notice 2026-102)	not yet elapsed	PENDING (ZHAO grades)
 US November CPI; real earnings; claims; BEA state PCE	Nov / w/e 12/05 / 2025	2026-12-10 08:30 ET	HENRY ECON_CALENDAR lines 21-23	not yet elapsed	PENDING (HENRY, LABOR grade)
+Japan 30-year JGB auction (carried UNKNOWN)	12/8	2026-12-08	SAM STATUS	SAM records 30Y 12/8 BTC 4.432x (AMBIGUOUS)	OWNER-COMPLETED
+Residential construction employment (carried UNKNOWN)	Nov	2026-12-04 payrolls	HOMER STATUS	HOMER records Nov -3.7K, Oct revised -16.4K to about -9.0K	OWNER-COMPLETED
+CFTC positioning as of 12/01 (carried UNKNOWN)	as of 12/01	2026-12-05	LIQUID STATUS GATE-LIQ row	LIQUID W1 as-of 12/01 NOT MET (SOFR-3M leveraged net -2,452,730); SAM yen 12/1 +90,615	OWNER-COMPLETED
+ICI money-fund weekly to 12/02 (carried UNKNOWN)	w/e 12/02	2026-12-03	LIQUID STATUS	LIQUID still measured through w/e 11/24	UNKNOWN (carried; LIQUID owns)
+API weekly crude (carried UNKNOWN)	w/e 12/04	2026-12-08	BRENT STATUS	no BRENT record; superseded by the official EIA w/e 12/04 print BRENT graded 12/09 (card 20261209-006)	SUPERSEDED BY OFFICIAL PRINT (no card owed)
+NFIB small business optimism (carried UNKNOWN)	Nov	2026-12-08	CARL STATUS (latest NFIB Sept 97.9)	not found by my search before 01:03Z 12/10 (October 97.8 found, Dow Jones 11/10); nfib.com not opened	UNKNOWN (carried; CARL owns)
