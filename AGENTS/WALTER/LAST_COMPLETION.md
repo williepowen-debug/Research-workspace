@@ -104,8 +104,8 @@ Tier 2 FULL closeout, desktop, 2026-12-10T23:22:20Z, on Will's word. Publication
  "delivery": {
   "signal_date": "20261210",
   "total": 112,
-  "delivered": 91,
-  "note": "at writing (awk over delivery_log.tsv): 001 to 016 delivered (91 rows); 017 (6), 018 (5), 019 (10) written_not_delivered_pending_push until reconcile_delivery_log --apply after the closeout push; delivered is not consumed"
+  "delivered": 112,
+  "note": "all 112 handoff rows for 20261210-001 to -019 delivered after reconcile_delivery_log --apply following the closeout push (06100fc787; reconcile commit pushed 6cb1612b3f); delivered is not consumed"
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
