@@ -70,7 +70,7 @@ Will, in WALTER's window, 00:09 ET 12/10, verbatim "yes go ahead, check the addr
 | beckershospitalreview.com | CAPTCHA | 12/09 | DEWEY | same memo |
 | www.artemis.bm | HTTP 403 with a Cloudflare challenge page ("Just a moment...") to one ordinary request, 09:05 ET; the 12/10 re-check's 200 did not hold. **Stopped for good** under the re-check's own rule | 12/10 | AEOLUS | PROME/inbox/processed/2026-12-10_from-AEOLUS_due-row-12-10.md |
 | webapi.legistar.com (MWD's tenant, mwdh2o; a shared host, no other tenant tested) | HTTP 403, Akamai "Access Denied" block page, 09:05 ET; the same command line sent a second request after the first refusal under the same client name, also refused; no third | 12/10 | AEOLUS | same memo |
-| www.dol.gov | HTTP 403, Akamai "Access Denied" page to the browser-style name on the first request (`/ui/data.pdf`), 09:06 ET; weekly claims are read at FRED | 12/10 | CARL | PROME/inbox/processed/2026-12-10_from-CARL_due-row-12-10.md |
+| www.dol.gov | HTTP 403, Akamai "Access Denied" page to the browser-style name on the first request (`/ui/data.pdf`), 09:06 ET; weekly claims are read at FRED. LABOR's memo of the same morning says it read the claims release "at the PDF" and met a 404 on another dol.gov page; its memo gives no time or client name for those requests, which came before this row existed | 12/10 | CARL | PROME/inbox/processed/2026-12-10_from-CARL_due-row-12-10.md |
 | militaryindustrytoday.com | Anubis bot-challenge page, 14:04Z | 12/10 | FALCON | PROME/inbox/processed/2026-12-10_from-FALCON_due-row-12-10.md |
 | maritime.dot.gov | HTTP 403, Akamai "Access Denied" to the browser-style name, 14:06Z | 12/10 | FALCON | same memo |
 
