@@ -1151,3 +1151,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-10	GIBBS	SIG-W-20261210-007	NONE	IN-FLIGHT	NO	NOT DOORBELLED: PROME wakes GIBBS about 10:20 ET for the same conference (PROME 09:04 ET); PROME told	NA	NA		
 2026-12-10	VIOLET	SIG-W-20261210-008	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: FLASH relayed to PROME by message for wake triage (WALTER has no launch grant); VIOLET grades VIO-PRED-12 at the close	NA	NA		
 2026-12-10	TERRY	SIG-W-20261210-008	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: TERRY BOARD-only (pull-complete); FLASH shown to Will in session 14:3x ET; PROME told	NA	NA		
+2026-12-10	VIOLET	SIG-W-20261210-009	NONE	IN-FLIGHT	NO	NOT DOORBELLED: VIOLET in session as PROME violet-82 (launched 14:31 ET, PROME message 14:32 ET); PROME told	NA	NA		
+2026-12-10	TERRY	SIG-W-20261210-009	NONE	IN-FLIGHT	NO	NOT DOORBELLED: TERRY in session as PROME terry-82b (PROME message 14:32 ET); BOARD-only; PROME told	NA	NA		
