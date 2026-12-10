@@ -16,13 +16,14 @@
 - Skew series (25-delta RR) at 12:58, 13:58, 14:10, close for NVDA/QQQ/SPY; two packets to QUBE. NVDA 12/11 RR 8.3 → 10.8.
 - ⛔ investing.com contacted twice (12:38, 12:41) after its 12/08 fleet stop: stop file written. cftc.gov: guard added to cftc_cot.py, stop file written (KB-VIO-432, MAINTENANCE 12/09).
 - Cheap-tail 12/04, 12/07, 12/08 regraded `--as-of` (DORMANT 2/4). Charter line 118 fixed on Will's "yes" 15:53 ET. TRADE.md reference line refreshed. MOVE 12/09 88.88 yfinance only.
-- 10-Q accepted 16:41:29 ET (8-K 5.02 at 16:39:34). After hours 123.00-135.67, 134.00 at 16:43.
+- 10-Q accepted 16:41:29 ET (8-K 5.02 at 16:39:34). After hours 123.00-135.67, 134.00 at 16:43; **134.76 (+1.35%) at 17:31**. Content (WALTER 20261209-008, KB-VIO-433): material weaknesses, no restatement; VULCAN owns.
+- 17:35 ET: both Will-facing pages refreshed post-FOMC and post-10-Q (cheat-sheet seq 23, operating picture seq 24 + fix seq 25); `claude:search` meta added (server now requires it). STATUS and NEXUS synced to the 10-Q content and the 35% view (9f33decb6a, 9c570d779d); memory files e555b8d5c8.
 
 ## NEXT SESSION
 
 1. **Before the 12/10 open:** backfill Cboe History 12/09 (TICK 21.08); read each file's last row.
 2. **12/10 open (read at 10:20 for 10:00-10:05 trades; quotes lag about 15 min):** NVDA 12/11 and 12/18 straddles and `skew.py` (same script) vs ±7.20% and RR 10.8. CPI 08:30 shares the session. QQQ and SPY same.
-3. **12/10 close on History: grade VIO-PRED-12** (under 20.00; made at 40%; my unscored view about 30%) by GRADE.md §6 (D:L1463). Re-read History at grade time (KB-VIO-429).
+3. **12/10 close on History: grade VIO-PRED-12** (under 20.00; made at 40%; my unscored view about 35%) by GRADE.md §6 (D:L1463). Re-read History at grade time (KB-VIO-429).
 4. **12/11:** grade VIO-PRED-13 (D:L1464). Funding lapse 00:00 12/12.
 5. Second MOVE source and CFTC replacement: name candidates to PROME; check the stop list first.
 6. 12/16 SOQ + VIO-PRED-11 + L441; coiled-spring window 12/16-12/22; Will's three studies; tool defect queue item 6.
@@ -32,6 +33,7 @@
 - ⛔ Read `PROME/registry/SITE_STOPS.md` before any script's first fetch of the day; a desk's own stop guard does not know other desks' stops.
 - Vendor quotes lag about 15 minutes: a 14:13 pull showed 13:58 quotes. Background `sleep` ended early twice today (14:13 instead of 14:20; 16:11 instead of 16:22): stamp every pull with `date`, never with the planned time.
 - Option IVs: solve from mids on the parity forward (`skew.py`); the vendor IV field mixes stale option quotes with live spot.
+- Pages: if Cboe History 12/09 differs materially from the 21.08 TICK on the pages, correct both pages (edit_version, then the repo source).
 - MOVE: yfinance only (UNCORROBORATED). CFE quotes endpoint: read monthly contracts only.
 - `workbook/KB.tsv` mixed line endings: append in binary with CRLF; DerivedFrom separator is a comma.
 

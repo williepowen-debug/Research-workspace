@@ -3,7 +3,7 @@
 **Status:** 🟠 **RISING_VOL on Cboe History 12/04, 12/07, 12/08** (21.67, 23.26, 21.83). Fed day 12/09: VIX 21.08 (TICK 15:57), −3.4%; the FOMC premium came out in a late rally, the Nvidia 10-Q and CPI premium did not.
 **Domain:** Volatility term structure, tail pricing and credit-to-vol timing.
 **Thesis version:** v4.1.14 (12/05). No live gate moved.
-**As of:** 2026-12-09 17:37 ET (from `date`) | **STATUS commit:** `9f33decb6a`.
+**As of:** 2026-12-09 17:36 ET (from `date`) | **STATUS commit:** `9f33decb6a`.
 Canonical numbers: [STATUS](STATUS.md). KB-VIO-429 to 432. 12/09 figures are vendor TICK until Cboe History posts.
 
 ## CROSS-DOMAIN
