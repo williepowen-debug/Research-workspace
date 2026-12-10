@@ -23,6 +23,8 @@ word_count: 247
 dispatch_note: "Self-correction under WALTER's corrections rule (Will 12/3), told to Will after. R1 row COR-20261210-05 same commit; banner on 016. Recipients = 016's lines. Process: the S-graded row on 016 named the S-1 as its source while the S-1 had not been reopened; a search summary that names a filing is not a read of the filing. VULCAN is the owner and has graded the pause; no VULCAN action is asked."
 event_window: "open"
 ---
+> **⚠️ CORRECTED 2026-12-10 by `SIG-W-20261210-017`:** the line 'Financing is a best-efforts duty on Nscale, not a termination trigger' (and this card's title) overstated the filings. VULCAN re-read the 424B4: whether Anthropic can end the contract when the financing period passes is NOT REFUTED and NOT STATED; the exact right is UNKNOWN. The rest of this card stands.
+
 # CORRECTION of 20261209-016: the line 'Anthropic can terminate if Nscale fails to secure financing' (WALTER's search summary, graded S) is NOT supported by the filings; VULCAN read Nscale's S-1/A and Anthropic's 424B4: termination is tied to delivery, availability, uncured breach or insolvency, and financing is a best-efforts duty; Anthropic pays only for capacity delivered and accepted; the pause itself is now a company statement (managed ramp-down from 12/09, financing close expected Q1 2027)
 
 # CORRECTION of 20261209-016

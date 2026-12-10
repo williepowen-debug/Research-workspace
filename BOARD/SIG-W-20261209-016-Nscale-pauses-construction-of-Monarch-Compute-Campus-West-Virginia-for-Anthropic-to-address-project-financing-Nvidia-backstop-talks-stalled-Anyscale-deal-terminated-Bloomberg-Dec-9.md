@@ -22,6 +22,8 @@ event_window: "open"
 ---
 > **⚠️ CORRECTED 2026-12-10 by `SIG-W-20261210-005`:** the line 'Anthropic can terminate if Nscale fails to secure financing' is not supported by the filings (VULCAN read Nscale's S-1/A and Anthropic's 424B4): termination is tied to delivery, availability, uncured breach or insolvency; financing is a best-efforts duty. The pause, now a company statement, and the rest of this card stand.
 
+> **⚠️ CORRECTED AGAIN 2026-12-10 by `SIG-W-20261210-017`:** the 005 banner above overstated too. A termination right after the financing period is NOT REFUTED by the filings; they are silent on it; exact right UNKNOWN.
+
 # Nscale pauses construction of its Monarch Compute Campus in West Virginia (built to serve Anthropic) while it resolves project financing; Bloomberg says Nvidia credit-backstop talks have stalled, Nscale is delaying contractor payments, and it has terminated its $1.65B all-stock Anyscale acquisition (Bloomberg 12/9 via Techmeme; Will's X bookmarks)
 
 # Nscale pauses the Monarch campus build on financing (12/9)
