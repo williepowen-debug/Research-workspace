@@ -545,8 +545,11 @@ def declared_quiet(path, now):
       SCHEDULED with next_due in the future -> ('SCHEDULED', 'next_due YYYY-MM-DD')
       EXEMPT-BY-CHARTER with a clause        -> ('EXEMPT-BY-CHARTER', clause)
       EVENT-DRIVEN with a re-pull clock      -> ('EVENT-DRIVEN', 're-pull YYYY-MM-DD')
+      DECLARED FLAT, dated, unlapsed, on a trade surface (WQ-886 A)
+                                             -> ('DECLARED-FLAT', 'dated D, lapses D+90d')
     A MISDECLARED form (bad next_due, bare exemption, event-driven with no re-pull clock) or a
-    SCHEDULED date that has PASSED returns None — the ledger stays flagged (negative control)."""
+    SCHEDULED date that has PASSED returns None — the ledger stays flagged (negative control).
+    So does an undated, lapsed, future-dated or mis-formed DECLARED FLAT mark."""
     sch = scheduled_next_due(path)
     if sch is not None:
         if sch[0] == "ok":
@@ -568,6 +571,72 @@ def declared_quiet(path, now):
     if is_event_driven(path):
         rp = repull_date(path)
         return ("EVENT-DRIVEN", f"re-pull {rp}") if rp else None
+    fl = declared_flat(path, now)
+    if fl is not None:
+        return ("DECLARED-FLAT", f"dated {fl[0]}, lapses {fl[1]}")
+    return None
+
+
+# DECLARED FLAT on a trade surface (WQ-886 A, Will 2026-12-10; conditions and tests:
+# AGENTS/DAEDALUS/builds/declared_flat_2026-12-10/). A desk with no position by design marks
+# its trade page "DECLARED FLAT — YYYY-MM-DD"; before this the page printed STALE at every
+# sweep (CORAL and MARCO, three runs). The mark is a FORM, like a dead banner or a self-flag:
+# uppercase, and it is the page's FIRST content line (blank lines and at most ONE `#` heading,
+# the page title, may precede it, inside the first FLAT_SCAN_LINES lines), with its date
+# straight after the phrase and no other digit and no strike-through on its line. It
+# LAPSES: FLAT_LAPSE_DAYS after its date the page prints stale again until the owner re-dates
+# the mark (PROME's condition on the ruling). Fail closed: no date, an impossible or
+# out-of-range date, a future date, lowercase, mid-line prose, a word between the phrase and
+# the date ("LIFTED", "until"), a struck, nested-quoted, commented or table-cell mark, or any
+# other line standing above it (an ACTIVE banner, a second heading, a code fence), any other
+# digit on the mark's line ("ENDED 2026-12-01", "REOPENED Dec 1") or a strike-through there
+# never quiets a page. The prefix and the gap are allow-lists, not deny-lists (independent reader
+# 12/10, findings F1 to F3, then B1 to B3). Known limit, bounded by the lapse date: a page
+# stays quiet when its owner opens a position and (a) leaves the mark line untouched, (b) ends
+# it in words with no digit ("no longer flat"), (c) writes the new state as the page's only
+# heading above the mark, or (d) hides the mark in a comment opened on the title line. Trade surfaces only; a workbook ledger cannot
+# use it. The 90 is the script's own absolute-floor number (abs_days); the builder chose it,
+# the ruling did not.
+FLAT_LAPSE_DAYS = 90
+FLAT_SCAN_LINES = 12
+FLAT_SURFACE_NAMES = {"TRADE.md", "TRADE_BOOK.md", "POSITIONS.md"}
+FLAT_VOID_RE = re.compile(r"~~|\d")   # a strike or ANY digit elsewhere on the mark's line
+DECLARED_FLAT_RE = re.compile(
+    "^\ufeff?[ \\t]*(?:>[ \\t]*)?(?:#{1,6}[ \\t]+)?(?:\\*\\*)?[ \\t]*(?:\u2b1c[ \\t]*)?DECLARED FLAT\\b"
+    "[ \\t\u00a0\u2014\u2013:.,(*_-]{0,12}(\\d{4}-\\d{2}-\\d{2})(?!\\d)")
+
+
+def declared_flat(path, now):
+    """(mark_date, lapse_date) as YYYY-MM-DD strings when `path` is a trade surface carrying a
+    dated, unlapsed DECLARED FLAT mark; else None (the page stays flagged)."""
+    if os.path.basename(path) not in FLAT_SURFACE_NAMES:
+        return None
+    try:
+        with open(path, "r", encoding="utf-8", errors="replace") as f:
+            lines = [f.readline() for _ in range(FLAT_SCAN_LINES)]
+    except OSError:
+        return None
+    headings = 0
+    for line in lines:
+        m = DECLARED_FLAT_RE.match(line)
+        if not m:
+            head = line.lstrip("\ufeff \t")
+            if not head.strip():
+                continue          # a blank line may stand above the mark
+            headings += head.startswith("#")
+            if head.startswith("#") and headings == 1:
+                continue          # so may one heading, the page title
+            return None           # any other line above it: the page does not open flat
+        if FLAT_VOID_RE.search(line[:m.start(1)]) or FLAT_VOID_RE.search(line[m.end(1):]):
+            return None           # struck, or another digit: the mark's own line ends it
+        try:
+            d = datetime.datetime.strptime(m.group(1), "%Y-%m-%d")
+            lapse = d + datetime.timedelta(days=FLAT_LAPSE_DAYS)
+            if d.timestamp() > now or now >= lapse.timestamp():
+                return None
+        except (ValueError, OverflowError, OSError):
+            return None           # impossible or out-of-range date: flagged, never a crash
+        return (m.group(1), lapse.date().isoformat())
     return None
 
 
@@ -898,6 +967,68 @@ def selftest():
              (lambda fp: (open(fp, "w", encoding="utf-8").write("# Last real data refresh: 2026-09-14 | Last real data refresh: 2026-04-20\nA\tB\n"),
                           datetime.date.fromtimestamp(content_time(fp)).isoformat())[1])(os.path.join(td, "ct.tsv")), "2026-04-20"),
         ]
+        # DECLARED FLAT drills (WQ-886 A, 2026-12-10): builds/declared_flat_2026-12-10/ACCEPTANCE.md
+        # A1 to A8 and A10. `fnow` is fixed so the lapse arithmetic cannot drift with the calendar.
+        fnow = datetime.datetime(2026, 12, 10, 12, 0).timestamp()
+        def _flat(text, fname="TRADE.md"):
+            d = os.path.join(td, "flat"); os.makedirs(d, exist_ok=True)
+            fp = os.path.join(d, fname); open(fp, "w", encoding="utf-8").write(text)
+            return declared_quiet(fp, fnow)
+        _body = "\n\n## Why flat\nNo confirmed bridge to express.\n"
+        drills += [
+            ("FLAT A1 dated mark 73d old on TRADE.md (CORAL shape) -> quiet, lapse date printed",
+             _flat("# CORAL — TRADE surface\n\n> **⬜ DECLARED FLAT — 2026-09-28. No position, by design.**" + _body),
+             ("DECLARED-FLAT", "dated 2026-09-28, lapses 2026-12-27")),
+            ("FLAT A1 plain form, mark dated the same day -> quiet",
+             _flat("DECLARED FLAT 2026-12-10" + _body), ("DECLARED-FLAT", "dated 2026-12-10, lapses 2027-03-10")),
+            ("FLAT A1 boundary: 89 days old -> quiet", _flat("> DECLARED FLAT — 2026-09-12" + _body),
+             ("DECLARED-FLAT", "dated 2026-09-12, lapses 2026-12-11")),
+            ("FLAT A2 boundary: lapse date reached (90 days and 12 hours) -> stays flagged", _flat("> DECLARED FLAT — 2026-09-11" + _body), None),
+            ("FLAT A2 mark 101 days old -> stays flagged", _flat("> **DECLARED FLAT — 2026-08-31.**" + _body), None),
+            ("FLAT A3 no date on the mark's line -> stays flagged", _flat("> **DECLARED FLAT. No position, by design.**\n> since 2026-12-01" + _body), None),
+            ("FLAT A3 a date too far along the line is not the mark's date", _flat("> DECLARED FLAT, no position by design, thesis v3.2 ruled 2026-12-01" + _body), None),
+            ("FLAT A4 phrase mid-line in prose -> stays flagged", _flat("# TRADE\n\nThis page was DECLARED FLAT — 2026-12-01 by the owner." + _body), None),
+            ("FLAT A5 lowercase -> stays flagged", _flat("> declared flat — 2026-12-01" + _body), None),
+            ("FLAT A6 a workbook ledger cannot use the mark", _flat("# DECLARED FLAT — 2026-12-01\nA\tB\n1\t2\n", "KB.tsv"), None),
+            ("FLAT A7 impossible date -> stays flagged", _flat("> DECLARED FLAT — 2026-99-99" + _body), None),
+            ("FLAT A8 future date -> stays flagged", _flat("> DECLARED FLAT — 2026-12-25" + _body), None),
+            ("FLAT A10 mark below line 12 -> stays flagged", _flat("# TRADE\n" + "\n" * 11 + "> DECLARED FLAT — 2026-12-01" + _body), None),
+            ("FLAT A10 mark on line 12 under the title and blank lines -> quiet", _flat("# TRADE\n" + "\n" * 10 + "> DECLARED FLAT — 2026-12-01" + _body),
+             ("DECLARED-FLAT", "dated 2026-12-01, lapses 2027-03-01")),
+            ("FLAT B1 and B3 any other digit or a strike on the mark's line ends the mark",
+             tuple(_flat("# T\n\n" + x + _body) for x in ("> **DECLARED FLAT — 2026-10-10 — ENDED 2026-12-01: long KRE puts opened.**",
+                   "> **DECLARED FLAT — 2026-10-10.** ~~No position.~~ REOPENED: long KRE puts", "> DECLARED FLAT — 2026-10-10. Reopened 12/01, long puts",
+                   "> ~~x~~ DECLARED FLAT — 2026-10-10", "> **DECLARED FLAT — 2026-10-10 — ENDED Dec 1: long KRE puts opened.**",
+                   "> DECLARED FLAT — 2026-10-10 — ENDED 1 December", "> DECLARED FLAT — 2026-10-10 — ENDED 20261201")), (None,) * 7),
+            ("FLAT B2 a second heading above the mark (an ACTIVE banner written as a heading) -> stays flagged",
+             (_flat("# X — TRADE surface\n\n## ⚠️ ACTIVE — long KRE puts opened\n\n> DECLARED FLAT — 2026-10-10." + _body),
+              _flat("# ~~DECLARED FLAT — 2026-08-01~~\n# REOPENED: long puts\n> DECLARED FLAT — 2026-10-10" + _body)), (None, None)),
+            ("FLAT live shape: title, blank line, mark with prose after the date -> quiet",
+             _flat("# MARCO — TRADE\n\n> **DECLARED FLAT — 2026-10-10. No position, by design. Not stale: this is the maintained state.**" + _body),
+             ("DECLARED-FLAT", "dated 2026-10-10, lapses 2027-01-08")),
+            ("FLAT F1 a word between the phrase and the date cancels the mark (LIFTED)", _flat("> **DECLARED FLAT — LIFTED 2026-12-01; long KRE puts opened.**" + _body), None),
+            ("FLAT F1 an END date is not a mark date (until)", _flat("> DECLARED FLAT until 2026-11-01, then KRE puts" + _body), None),
+            ("FLAT F1 ENDED, REVOKED, question form, glued suffix",
+             tuple(_flat(x + _body) for x in ("DECLARED FLAT ENDED 2026-12-01", "DECLARED FLAT — REVOKED 2026-12-01", "DECLARED FLAT? NO — 2026-12-01 we hold puts", "DECLARED FLAT-PENDING 2026-12-01")),
+             (None, None, None, None)),
+            ("FLAT F2 an old mark kept under an ACTIVE banner -> stays flagged",
+             _flat("# TRADE\n\n> **ACTIVE — position opened 2026-11-20.**\n> Previous banner, kept for history:\n> DECLARED FLAT — 2026-10-10." + _body), None),
+            ("FLAT F2 struck, nested-quoted, commented, table-cell, cross-marked",
+             tuple(_flat(x + _body) for x in ("> ~~**DECLARED FLAT — 2026-10-10.**~~ REOPENED 2026-12-01", "> > DECLARED FLAT — 2026-10-10.", "<!-- DECLARED FLAT — 2026-12-01 -->\nACTIVE: long puts",
+                                              "| DECLARED FLAT — 2026-12-01 | x |", "> ❌ DECLARED FLAT — 2026-12-01 (revoked, see ACTIVE)", "DECLARED FLAT ~~2026-12-01~~")),
+             (None,) * 6),
+            ("FLAT F2 the mark inside a code fence or a multi-line comment -> stays flagged",
+             (_flat("# TRADE\n```\n> DECLARED FLAT — 2026-12-01\n```\nACTIVE" + _body), _flat("<!--\n> DECLARED FLAT — 2026-12-01\n-->\nACTIVE" + _body)), (None, None)),
+            ("FLAT F3 out-of-range dates are flagged, never a crash",
+             (_flat("> DECLARED FLAT — 9999-12-31" + _body), _flat("> DECLARED FLAT — 0001-01-01" + _body)), (None, None)),
+            ("FLAT forms that must still work: BOM, tab, heading, bold without the box, NBSP before the date",
+             tuple(_flat(x + _body) is not None for x in ("\ufeff> **DECLARED FLAT — 2026-12-01.**", "\t> DECLARED FLAT — 2026-12-01", "# T\n## DECLARED FLAT — 2026-12-01", "**DECLARED FLAT: 2026-12-01**", "> DECLARED FLAT\u00a02026-12-01")),
+             (True,) * 5),
+            ("FLAT glued token DECLARED FLATTENED is not the mark", _flat("> DECLARED FLATTENED — 2026-12-01" + _body), None),
+            ("FLAT a lapsed first mark is not rescued by a later fresh one", _flat("> DECLARED FLAT — 2026-08-31\n> DECLARED FLAT — 2026-12-01" + _body), None),
+            ("FLAT TRADE_BOOK.md and POSITIONS.md are trade surfaces",
+             (_flat("> DECLARED FLAT — 2026-12-01" + _body, "TRADE_BOOK.md") is not None, _flat("> DECLARED FLAT — 2026-12-01" + _body, "POSITIONS.md") is not None), (True, True)),
+        ]
         for name, got, want in drills:
             ok = got == want
             fails += not ok
@@ -906,7 +1037,7 @@ def selftest():
     if fails:
         print(f"LEDGER-STALENESS SELFTEST ✗ {fails}/{total} case(s) FAILED — do not trust is_frozen / attention_info / content_clocks")
         return 1
-    print(f"LEDGER-STALENESS SELFTEST ✓ {total}/{total} cases behaved [is_frozen + G1 attention aliases + G2 clocks]")
+    print(f"LEDGER-STALENESS SELFTEST ✓ {total}/{total} cases behaved [is_frozen + G1 attention aliases + G2 clocks + DECLARED FLAT]")
     return 0
 
 
@@ -1112,7 +1243,7 @@ def _quiet_decl(name, rows):
     dq = [r for r in rows if r.get("declared_quiet")]
     if dq:
         items = ", ".join(f"{os.path.basename(r['file'])} ({r['declared_quiet'][0]} {r['declared_quiet'][1]})" for r in dq)
-        print(f"ℹ️  [{name}] {len(dq)} declared-quiet ledger(s) not counted stale (Cadence: declaration, WQ-147): {items}")
+        print(f"ℹ️  [{name}] {len(dq)} declared-quiet ledger(s) not counted stale (Cadence: or DECLARED FLAT declaration; WQ-147, WQ-886): {items}")
 
 
 def report(name, status_t, rows, quiet):
