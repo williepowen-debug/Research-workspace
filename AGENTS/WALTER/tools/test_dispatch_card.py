@@ -406,6 +406,47 @@ class SmallItems(Base):
         self.assertNotIn("whole card at", c)
 
 
+class SearchSummaryLabel(Base):
+    """WILL_QUEUE 889 A (Will 2026-12-10 18:49 ET): an unlabelled search-summary figure is refused."""
+
+    def test_S1_unlabelled_search_summary_figure_refused_nothing_written(self):
+        before = self.files()
+        rc, out = self.run_cards([card(body="| 1 | Citigroup IB revenue to fall about 10% y/y | search summaries of Reuters |")])
+        self.assertEqual(rc, 2, out)
+        self.assertIn("reported, page not read", out)
+        self.assertEqual(self.files(), before)
+
+    def test_S2_each_mark_form_refused(self):
+        for body in ("Yen at 160.63 [S]", "Yen at 160.63 (S)", "Snippet: yen at 160.63", "A search summary gives 160.63"):
+            rc, out = self.run_cards([card(body=body)], "--check")
+            self.assertEqual(rc, 2, (body, out))
+
+    def test_S3_labelled_line_passes(self):
+        for body in ("Yen at 160.63 [S], reported, page not read", "Yen at 160.63 (search summary; page not read)",
+                     "Yen at 160.63, snippet only", "Claim, unverified: yen at 160.63 [S]"):
+            rc, out = self.run_cards([card(body=body)], "--check")
+            self.assertEqual(rc, 0, (body, out))
+
+    def test_S4_page_read_figure_and_figure_free_snippet_pass(self):
+        for body in ("Yen at 160.63 [P]", "Ransomware at Finzly claimed | search snippet [S] |",
+                     "Follows SIG-W-20261210-014 [S]", "| 3 | search run 14:30 ET [S] |"):
+            rc, out = self.run_cards([card(body=body)], "--check")
+            self.assertEqual(rc, 0, (body, out))
+
+    def test_S5_date_counts_as_a_figure_and_title_is_checked(self):
+        rc, out = self.run_cards([card(body="Thune cancelled a 12/7 procedural vote [S]")], "--check")
+        self.assertEqual(rc, 2, out)
+        rc, out = self.run_cards([card(title="Yen 160.63 per a search summary")], "--check")
+        self.assertEqual(rc, 2, out)
+        self.assertIn("title line 1", out)
+
+    def test_S6_one_unlabelled_card_blocks_the_batch(self):
+        before = self.files()
+        rc, out = self.run_cards([card(1), card(2, body="Oracle CDS 405 [S]")])
+        self.assertEqual(rc, 2, out)
+        self.assertEqual(self.files(), before)
+
+
 import unittest.mock  # noqa: E402
 
 if __name__ == "__main__":

@@ -36,6 +36,14 @@ Refusals (nothing is written for ANY card in the batch if one card is refused):
     "Thu Nov 13", a Friday). The test is the fleet's scripts/claim_check.py weekday check; a bare M/D takes
     the card id's year. The checker guesses years and can be wrong: override with the card key
     "weekday_override": "<stated reason, 10+ characters>", which is printed and written to the front matter.
+  * a figure sourced only to a search summary without the label (WILL_QUEUE 889 A, Will 2026-12-10 18:49 ET,
+    "889-A yes"; packet inbox/processed/2026-12-10_from-PROME_RULING-wq889-A.md): a title or body line that
+    cites a search summary ([S], (S), "snippet", "search summary") and carries a digit, and does not say the
+    page was not read ("reported, page not read" is the canonical label; "not read", "not opened", "unread",
+    "reported", "unconfirmed", "unverified", "summary only", "S only", "killed", "not found", "not
+    established" also pass). Digits in SIG-W ids, clock stamps, BM- ids, row numbers and a table's leading
+    row-number cell are ignored; dates count. No override: open the page and mark it [P], or add the label.
+    Measured at install on the 280 BOARD cards of 11/26 to 12/10: 33 cards (39 lines) would have been refused.
 After writing, every handoff's body is re-read and must equal the BOARD card's body, and the exact paths to commit
 are printed (new files for git add; modified logs; BOARD/INDEX.md after gen_board_index).
 Doorbell prompt (WQ-757 A item 5, Will 2026-11-27 16:02 ET; the only check that ruling added): after --check
@@ -148,6 +156,28 @@ def weekday_problems(card):
     for field in WEEKDAY_FIELDS:
         for n, line in enumerate(str(card.get(field, "")).splitlines(), 1):
             out += [f"{field} line {n}: {f[3]}" for f in cc.weekday_flags(field, n, line, year)]
+    return out
+
+
+SEARCH_MARK = re.compile(r"\[S\]|\(S\)|\bsnippets?\b|\bsearch[- ]summar(?:y|ies)\b", re.I)
+SEARCH_LABEL = re.compile(
+    r"\bpages? not read\b|\bnot read\b|\bnot opened\b|\bunread\b|\breported\b|\bunconfirmed\b|\bunverified\b"
+    r"|\b(?:snippets?|summary|summaries|titles?)[- ]only\b|\bS\**\s+only\b|\bkilled\b|\bnot found\b"
+    r"|\bnot established\b", re.I)
+SEARCH_IGNORE = re.compile(
+    r"SIG-W-\d{8}-\d{3}|\[[SP]\]|\([SP]\)|\b\d{4}-\d\d-\d\dT[\d:]+Z|\b\d{1,2}:\d[\dx](?::\d\d)?\s*(?:Z|ET|UTC|EST)?"
+    r"|\bBM-\d{8}-\d+|\brows? \d+(?:[-–, ]+\d+)*|\bRule \d+|^\s*\|\s*\d+\s*\|", re.I)
+
+
+def search_summary_problems(card):
+    """Title/body lines with a figure sourced to a search summary and no page-not-read label (WQ-889 A)."""
+    out = []
+    for field in ("title", "body"):
+        for n, line in enumerate(str(card.get(field, "")).splitlines(), 1):
+            if (SEARCH_MARK.search(line) and not SEARCH_LABEL.search(line)
+                    and re.search(r"\d", SEARCH_IGNORE.sub("", line))):
+                out.append(f"{field} line {n}: a figure sourced to a search summary without 'reported, page not"
+                           f" read' (open the page and mark it [P], or add the label): {line.strip()[:160]!r}")
     return out
 
 
@@ -276,6 +306,7 @@ def plan(card, root, runtime):
         elif wk:
             errs += [f"weekday mismatch, {w} (fix it, or set weekday_override with a stated reason)" for w in wk]
     errs += correction_problems(card)
+    errs += search_summary_problems(card)
     recips = [(r, "ACTION") for r in card["action"]] + [(r, "INFO") for r in card["info"]]
     names = [r for r, _ in recips]
     for r in sorted({n for n in names if names.count(n) > 1}):
