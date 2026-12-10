@@ -8,16 +8,17 @@ State file for KURA, SAM's workbook librarian. The brief is `KURA.md`. Open work
 
 ## WATERMARK
 
-Watermark: 2026-12-10 dd8381918c (SAM set 2026-12-10 on Run 20's coverage)
+Watermark: 2026-12-10 8bee2bc6c9 (SAM set 2026-12-10 15:5x ET on Run 21's coverage)
 Last AUDIT: 2026-12-10 (Run 20, a v1 run that read the whole table)
 
-The harvest window is `dd8381918c..HEAD`. Never find the window with `--since=<bare date>`.
+The harvest window is `8bee2bc6c9..HEAD`. Never find the window with `--since=<bare date>`.
 
 ## RUN LEDGER
 
 | Run | Date | Type | Mode | Model | Window | Bytes read | Archived | Queue rows opened | Report | SAM outcome |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1-20 | 2026-06-01 to 2026-12-10 | v1 | mixed | not recorded | to dd8381918c | about 727,000 at Run 20 | see archive | v1 prose; 59 still-open asks carried as Q-0001 to Q-0059 | `KURA_MEMORY_ARCHIVE.md`, `KURA_SPEC_HISTORY.md` | M2 sort ruled 2026-12-10: 31 OPEN, 4 DEFERRED, 8 APPLIED, 8 DECLINED, 8 MOOT |
+| 21 | 2026-12-10 | HARVEST | propose-only | Opus | dd8381918c..8bee2bc6c9 | 148,756 measured (plus an unmeasured remainder estimated under 20,000) | none (propose-only; no SUPERSEDED rows) | 6 CORRECT: Q-0060 (answers MONITOR Q-0041), Q-0061 K1-VELOCITY, Q-0062 and Q-0063 RUN20-RESIDUE, Q-0064 and Q-0065 MOF-SPRING-SUM; 0 ADD | `kura_runs/RUN_21_2026-12-10.md` | SAM 2026-12-10: 6 of 6 applied as drafted, 0 declined; errors caught 3 (stale Run 20 text on KB-269/270, a false sum on KB-170/269, a contested claim on KB-229); KURA errors found 0; SAM found the same residue class on KB-246 (Q-0066). Read 148,756 B measured, over the ~108,000 B design estimate (step 4 diff 16,757 B) |
 
 ## CALIBRATION (SAM's standing rules; distilled 2026-12-10 from the v1 notes on Runs 1 to 18)
 
@@ -37,8 +38,12 @@ The harvest window is `dd8381918c..HEAD`. Never find the window with `--since=<b
 
 ## NEXT RUN HINTS
 
-1. Run 21 is the first v2 run: HARVEST, `propose-only` (the rule after a brief change). Report the bytes you actually read; M4 compares your catches with Run 20's.
-2. The window starts at `dd8381918c`. SAM applied Run 20 in full on 2026-12-10 (KB-269 and KB-270 promoted, the spring-intervention fixes on KB-170, 182, 184 and 214). Do not re-propose them.
-3. The spring intervention record is 4/30 ¥6,278.7B · 5/4 ¥780.2B · 5/6 ¥4,675.9B = ¥11,734.9B (MOF Q2 quarterly, 2026-08-07). Never re-cite ~¥5.48T, ~¥4.3T or "twice".
-4. After 12/18, a proposal to collapse the December and 160 theme rows (Q-0001) waits for SAM's own outcome entry.
-5. The 12/16 customs figures are script-fed (`OIL_IN_YEN.tsv`, `TRADE_BALANCE.tsv`). Harvest only SAM's gap read, and never as a re-base (WQ-863 A).
+1. Run 21 (the first v2 run, propose-only) opened six CORRECT asks (Q-0060 to Q-0065) and no ADDs. Check their State cells before proposing anything on KB-170, 173, 229, 269 or 270.
+2. The window starts at the watermark SAM sets. Run 21 proposed `8bee2bc6c9`.
+3. Spring intervention: 4/30 ¥6,278.7B · 5/4 ¥780.2B · 5/6 ¥4,675.9B. MOF's stated total is ¥11,734.9B, but the components sum to ¥11,734.8B (rounding). Never write it as an equation, and never re-cite ~¥5.48T, ~¥4.3T or "twice". The 2026 total is ¥27,134.2B.
+4. Velocity (1.5–2%/day) is no longer SAM's strike-watch marker (KB-210 Notes, 2026-12-10). Flag any row that states it as current.
+5. After 12/18: the Q-0001 collapse of the combo rows (fold KB-265's "fast range" matters-if line into it); grade the BOJ outcome from the statement, never Totan; KB-270's fourth point uses the same horizons and basis.
+6. The 12/16 customs figures are script-fed. Harvest only SAM's gap read, never as a re-base (WQ-863 A). The November Middle East share answers Q-0038.
+7. 12/12 Diet end: the food-tax bill outcome answers Q-0039 on KB-260.
+8. The monthly lifer flow series lives in KB-173's Notes (Q-0060). December investor-type data arrive 2027-01-12.
+9. Bytes: for step 4, a field-level old-vs-new diff of hand-changed rows costs about 17K for 18 rows. Do not load the full rows.
