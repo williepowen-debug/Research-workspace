@@ -11,7 +11,13 @@ sequentially into the run folder for the participation rows) · --no-fetch (use 
 --seed <multi-ticker snapshot csv> (one time: create collection/prices/ from a saved snapshot, then exit).
 
 Writes only: collection/routine/<asof>/ (refuses if it holds a completed run), collection/prices/<TICKER>.csv (appends bars newer than the last row),
-and with --append, workbook/RELATIONSHIPS.tsv (refuses rows whose Relationship, Measure and As_Of are already present, and names them).
+and with --append, workbook/RELATIONSHIPS.tsv (refuses rows whose Relationship, Measure and As_Of are already present, and names them;
+moves line 1's "Last real data refresh" to the newest As_Of in the ledger; new IDs continue from the highest existing REL-KRW number).
+Re-pull check (2026-12-10, DAEDALUS's packet items 1-2): every run re-pulls the last 10 stored sessions per ticker and prints each stored
+Close, High, Low or Dividends cell that differs from the vendor's (DIFF lines; "RE-PULL clean" when none). Close, High and Low are never
+rewritten: a difference is printed for the owner to judge. ONE exception, decided 2026-12-10 before the first December ex-date: a
+Dividends cell stored as 0 where the vendor now shows a dividend IS patched in place and printed as DIVIDEND PATCHED, because a missing
+dividend makes every total-return reading treat the ex-date price drop as a loss. A stored non-zero dividend is never changed.
 Never writes workbook/CHART_MARKS.tsv: outcome rows are written by hand from the printed states. Never writes a dated snapshot folder.
 Returns: total return per day = (close + dividend paid on that ex-date) / previous close - 1, from unadjusted closes; an ex-date price drop is not a return.
 """
@@ -142,6 +148,43 @@ def update_prices():
         log.append(f"{t}: appended {len(new)} bars {new.index[0].date()} to {new.index[-1].date()}" + (f"; dividend {new.Dividends[new.Dividends > 0].to_dict()}" if (new.Dividends > 0).any() else ""))
         time.sleep(0.4)
     return log
+
+REPULL_N = 10
+
+def repull_diffs(old, fresh, n=REPULL_N, tol=0.0051):
+    """Compare the last n stored sessions with a fresh vendor pull. Returns (diff lines, dividend patches {date: value}).
+    tol is half a cent plus float slack: a difference must reach a full cent to print."""
+    lines, patch = [], {}
+    for d in old.index[-n:]:
+        if d not in fresh.index: lines.append(f"DIFF {d.date()} stored bar not in the vendor's re-pull"); continue
+        for col in ("Close", "High", "Low", "Dividends"):
+            a = float(old.at[d, col]) if col in old else 0.0
+            b = float(fresh.at[d, col]) if col in fresh and pd.notna(fresh.at[d, col]) else 0.0
+            if abs(a - b) > tol:
+                if col == "Dividends" and a == 0.0 and b > 0: patch[d] = b; lines.append(f"DIVIDEND PATCHED {d.date()} stored 0 -> vendor {b:g}")
+                else: lines.append(f"DIFF {d.date()} {col}: stored {a:g}, vendor {b:g}")
+    return lines, patch
+
+def repull_check():
+    import yfinance as yf
+    out = []
+    for t in TICKERS:
+        old = load_px(t); start = old.index[-REPULL_N]
+        try:
+            df = yf.download(t, start=start.strftime("%Y-%m-%d"), end=(old.index[-1] + pd.Timedelta(days=1)).strftime("%Y-%m-%d"),
+                             auto_adjust=False, actions=True, progress=False)
+        except Exception as e: out.append(f"{t}: RE-PULL FAILED ({str(e)[:60]}): stored cells NOT checked"); continue
+        if df is None or df.empty: out.append(f"{t}: RE-PULL returned nothing: stored cells NOT checked"); continue
+        if isinstance(df.columns, pd.MultiIndex): df.columns = df.columns.get_level_values(0)
+        if "Dividends" not in df: df["Dividends"] = 0.0
+        lines, patch = repull_diffs(old, df)
+        if patch:
+            for d, v in patch.items(): old.at[d, "Dividends"] = v
+            old.round(6).to_csv(PRICES / f"{t}.csv")
+        out.append(f"{t}: RE-PULL clean, last {REPULL_N} sessions ({old.index[-REPULL_N].date()} to {old.index[-1].date()})" if not lines
+                   else f"{t}: " + "; ".join(lines))
+        time.sleep(0.4)
+    return out
 
 def tr_returns(px):
     return (px.Close + px.Dividends) / px.Close.shift(1) - 1
@@ -275,13 +318,16 @@ def append_rows(rows, ledger, date_read):
     if not ledger.exists(): ledger.write_text(REL_HEADER.format(d=date_read))
     ex = pd.read_csv(ledger, sep="\t", comment="#", dtype=str)
     have = {(r, m, a): i for i, r, m, a in zip(ex.ID, ex.Relationship, ex.Measure, ex.As_Of)}
-    k = len(ex[ex.ID.str.startswith("REL-KRW-")]); add, refused = [], []
+    nums = ex.ID[ex.ID.str.startswith("REL-KRW-")].str.extract(r"REL-KRW-(\d+)$")[0].dropna().astype(int)
+    k = int(nums.max()) if len(nums) else 0; add, refused = [], []
     for row in rows:
         key = (row[0], row[1], row[3])
         if key in have: refused.append(f"{have[key]} ({row[0]} | {row[1][:60]}, As_Of {row[3]})")
         else: k += 1; add.append("\t".join([f"REL-KRW-{k:03d}", date_read] + [str(x) for x in row])); have[key] = f"REL-KRW-{k:03d}"
     if add:
         with open(ledger, "a") as f: f.write("\n".join(add) + "\n")
+    newest = max(list(ex.As_Of.dropna()) + [a.split(chr(9))[5] for a in add], default=date_read)
+    lines = ledger.read_text().split("\n"); lines[0] = REL_HEADER.format(d=newest).split("\n")[0]; ledger.write_text("\n".join(lines))
     msgs = []
     if refused: msgs.append(f"REFUSED {len(refused)} rows already in the ledger with the same Relationship, Measure and As_Of: " + "; ".join(refused))
     msgs.append(f"APPENDED {len(add)} rows" + (f" ({add[0].split(chr(9))[0]} to {add[-1].split(chr(9))[0]})" if add else ": nothing new to append"))
@@ -362,6 +408,20 @@ def selftest():
         check("second identical append refuses both", (n_add, n_ref), (0, 2))
         msgs, n_add, n_ref = append_rows([("R2", "M1", "1", "2030-01-01", "", "", "", "")], L, "2030-01-02")
         check("same Measure under a different Relationship is not a duplicate", (n_add, n_ref), (1, 0))
+        check("line 1 carries the newest As_Of and the routine's name", (L.read_text().split(chr(10))[0].split("refresh: ")[1][:10], "scripts/routine.py" in L.read_text().split(chr(10))[0]), ("2030-01-01", True))
+        L.write_text(L.read_text() + "REL-KRW-007\t2030-01-03\tR3\tM1\t1\t2030-01-03\t\t\t\t\n")
+        msgs, n_add, n_ref = append_rows([("R4", "M1", "1", "2030-01-04", "", "", "", "")], L, "2030-01-04")
+        check("next ID continues from the highest existing number, not the row count", msgs[-1].split("(")[1][:11], "REL-KRW-008")
+        check("line 1 moves to the newest As_Of after an append", L.read_text().split(chr(10))[0].split("refresh: ")[1][:10], "2030-01-04")
+    d3 = pd.bdate_range("2030-01-01", periods=3)
+    old = pd.DataFrame({"Close": [10.0, 11.0, 12.0], "High": [10.5, 11.5, 12.5], "Low": [9.5, 10.5, 11.5], "Dividends": [0.0, 0.0, 0.3]}, index=d3)
+    new = old.copy(); new.at[d3[1], "Dividends"] = 0.25; new.at[d3[0], "High"] = 10.6; new.at[d3[2], "Dividends"] = 0.31; new.at[d3[2], "Close"] = 12.004
+    lines, patch = repull_diffs(old, new)
+    check("re-pull: a dividend on a stored 0 is patched", patch, {d3[1]: 0.25})
+    check("re-pull: High difference printed, stored non-zero dividend printed not patched, sub-cent Close ignored",
+          sorted(l.split()[0] + " " + l.split()[2] for l in lines), ["DIFF Dividends:", "DIFF High:", "DIVIDEND 2030-01-02"])
+    check("re-pull: exactly three lines (High, the patched dividend, the changed non-zero dividend)", len(lines), 3)
+    check("re-pull: identical data is clean", repull_diffs(old, old.copy()), ([], {}))
     print("SELFTEST", "PASS" if ok else "FAIL"); return ok
 
 # ---------------------------------------------------------------- main
@@ -369,7 +429,7 @@ def main():
     if "--selftest" in argv: sys.exit(0 if selftest() else 1)
     if "--seed" in argv: seed(arg("--seed")); return
     if not PRICES.exists(): sys.exit("STOP: collection/prices/ does not exist; seed it once with --seed <snapshot csv>")
-    log = [] if "--no-fetch" in argv else update_prices()
+    log = [] if "--no-fetch" in argv else repull_check() + update_prices()
     last = {t: load_px(t).index[-1] for t in TICKERS}; common = min(last.values())
     asof = pd.Timestamp(arg("--asof", str(common.date())))
     print(f"AS-OF {asof.date()} (last date with a settled close in every price input: {common.date()}; per ticker: {', '.join(f'{t} {d.date()}' for t, d in last.items())})")

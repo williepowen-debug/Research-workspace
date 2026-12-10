@@ -1,0 +1,51 @@
+# Real-run evidence, DAEDALUS 12/02 packet item 10 and 12/10 packet items 1-4. First run: routine.py --append at 2026-12-10 16:31 EST (see below, the clean APPENDED line and the re-pull lines); second run: --append-only --no-fetch (the refusal line).
+## First run
+AS-OF 2026-12-10 (last date with a settled close in every price input: 2026-12-10; per ticker: KRE 2026-12-10, KBWB 2026-12-10, KBE 2026-12-10, XLF 2026-12-10, IWM 2026-12-10, SPY 2026-12-10)
+  prices: KRE: DIFF 2026-12-04 Low: stored 66.42, vendor 66.4; DIFF 2026-12-07 High: stored 67.21, vendor 67.37; DIFF 2026-12-08 High: stored 65.99, vendor 66.04; DIFF 2026-12-08 Low: stored 64.83, vendor 64.82
+  prices: KBWB: DIFF 2026-12-04 High: stored 84.19, vendor 84.27; DIFF 2026-12-09 High: stored 82.96, vendor 82.98
+  prices: KBE: DIFF 2026-12-04 High: stored 62.59, vendor 62.62; DIFF 2026-12-08 High: stored 61.11, vendor 61.14
+  prices: XLF: RE-PULL clean, last 10 sessions (2026-11-25 to 2026-12-09)
+  prices: IWM: DIFF 2026-12-03 Low: stored 273.64, vendor 273.63
+  prices: SPY: DIFF 2026-12-09 High: stored 727.615, vendor 727.64
+  prices: KRE: appended 1 bars 2026-12-10 to 2026-12-10
+  prices: KBWB: appended 1 bars 2026-12-10 to 2026-12-10
+  prices: KBE: appended 1 bars 2026-12-10 to 2026-12-10
+  prices: XLF: appended 1 bars 2026-12-10 to 2026-12-10
+  prices: IWM: appended 1 bars 2026-12-10 to 2026-12-10
+  prices: SPY: appended 1 bars 2026-12-10 to 2026-12-10
+MARKINGS
+  marking test (from the ledger header): MET within 0.5% of a level or inside a zone; BROKE more than 1% beyond; HELD after 5 sessions
+  CM-KRW-001 zone: NOT MET — 6 closes since 2026-12-02, approached from below
+  CM-KRW-002: has an outcome row; not re-tested
+  CM-KRW-003 zone: NOT MET — 6 closes since 2026-12-02, approached from below
+  CM-KRW-004 trend line: NOT MET — 6 closes since 2026-12-02, approached from below
+  CM-KRW-005 low: NOT MET — 6 closes since 2026-12-02, approached from above
+  CM-KRW-006 high: NOT MET — 6 closes since 2026-12-02, approached from below
+  CM-KRW-007 low: NOT MET — 6 closes since 2026-12-02, approached from above
+  0 OPEN markings MET, HELD, BROKE or FILLED: 6 markings tested against up to 6 closes after their drawing dates (nothing to write in the ledger this session)
+READINGS
+  KRE vs KBWB (the decoupling) | 21-session correlation of daily adj returns: 0.882 (as of 2026-12-10)
+  KRE vs KBWB (the decoupling) | KRE/KBWB adj ratio, 21-session % change: -0.80% (as of 2026-12-10)
+  KRE vs KBWB (the decoupling) | KRE/KBWB adj ratio, 63-session % change: +6.06% (as of 2026-12-10)
+  KRE vs SPY (bank-specific or small-cap) | KRE/SPY adj ratio, 63-session % change: -5.98% (as of 2026-12-10)
+  KRE vs SPY (bank-specific or small-cap) | 63-session correlation of daily adj returns: 0.486 (as of 2026-12-10)
+  KRE vs IWM (bank-specific or small-cap) | KRE/IWM adj ratio, 63-session % change: -5.36% (as of 2026-12-10)
+  KRE vs IWM (bank-specific or small-cap) | 63-session correlation of daily adj returns: 0.645 (as of 2026-12-10)
+  KRE on 10-year moves | 63-session beta of KRE daily % return to daily DGS10 change (%/bp): -0.036 (as of 2026-12-09)
+  KRE on 10-year moves | last 21 sessions: KRE mean % on DGS10-up days vs down days: up -0.22% (n=8); down -0.82% (n=10) (as of 2026-12-09)
+  Yield curve | DGS10 minus DGS2 (percentage points): +0.14 (as of 2026-12-09)
+  Shares outstanding vs NAV | 21-session % change: shares; NAV: shares +1.11%; NAV -11.31% (DIVERGENT) (as of 2026-12-09)
+  Short interest | FINRA short interest as % of shares outstanding: 155.4% (as of 2026-11-30)
+  Options open interest | put/call open-interest ratio, all expiries (plain counts): 3.60 (as of 2026-12-08)
+  note: FRED DGS10 last observation 2026-12-09, DGS2 2026-12-09
+  note: State Street workbook downloaded 2026-12-10 16:31 ET; last date 2026-12-09
+  note: short interest: newest held 2026-12-09_short-interest, settlement 2026-11-30 (refresh with that folder's build.py)
+  note: options open interest: OCC 2026-12-08 close from options/2026-12-08_2 (OLDER than 2026-12-10: fetch the newer file)
+  note: SKIPPED participation rows: constituent closes are refreshed only with --refresh-members (sequential pull of about 170 tickers); run with it to add them
+CHARTS kre_daily_1y.png, kre_weekly_5y.png; averages on 2026-12-10: {20: 68.83, 50: 70.29, 200: 70.97}; last close 63.75
+REFUSED 1 rows already in the ledger with the same Relationship, Measure and As_Of: REL-KRW-085 (Options open interest | put/call open-interest ratio, all expiries (plain counts), As_Of 2026-12-08)
+APPENDED 12 rows (REL-KRW-086 to REL-KRW-097)
+## Second run
+AS-OF 2026-12-10 (last date with a settled close in every price input: 2026-12-10; per ticker: KRE 2026-12-10, KBWB 2026-12-10, KBE 2026-12-10, XLF 2026-12-10, IWM 2026-12-10, SPY 2026-12-10)
+REFUSED 13 rows already in the ledger with the same Relationship, Measure and As_Of: REL-KRW-086 (KRE vs KBWB (the decoupling) | 21-session correlation of daily adj returns, As_Of 2026-12-10); REL-KRW-087 (KRE vs KBWB (the decoupling) | KRE/KBWB adj ratio, 21-session % change, As_Of 2026-12-10); REL-KRW-088 (KRE vs KBWB (the decoupling) | KRE/KBWB adj ratio, 63-session % change, As_Of 2026-12-10); REL-KRW-089 (KRE vs SPY (bank-specific or small-cap) | KRE/SPY adj ratio, 63-session % change, As_Of 2026-12-10); REL-KRW-090 (KRE vs SPY (bank-specific or small-cap) | 63-session correlation of daily adj returns, As_Of 2026-12-10); REL-KRW-091 (KRE vs IWM (bank-specific or small-cap) | KRE/IWM adj ratio, 63-session % change, As_Of 2026-12-10); REL-KRW-092 (KRE vs IWM (bank-specific or small-cap) | 63-session correlation of daily adj returns, As_Of 2026-12-10); REL-KRW-093 (KRE on 10-year moves | 63-session beta of KRE daily % return to daily DGS10 change , As_Of 2026-12-09); REL-KRW-094 (KRE on 10-year moves | last 21 sessions: KRE mean % on DGS10-up days vs down days, As_Of 2026-12-09); REL-KRW-095 (Yield curve | DGS10 minus DGS2 (percentage points), As_Of 2026-12-09); REL-KRW-096 (Shares outstanding vs NAV | 21-session % change: shares; NAV, As_Of 2026-12-09); REL-KRW-097 (Short interest | FINRA short interest as % of shares outstanding, As_Of 2026-11-30); REL-KRW-085 (Options open interest | put/call open-interest ratio, all expiries (plain counts), As_Of 2026-12-08)
+APPENDED 0 rows: nothing new to append

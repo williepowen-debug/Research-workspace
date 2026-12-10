@@ -1,21 +1,21 @@
 # KRE record — brief for REGINALD
 
-**Dated 2026-12-09 16:34 ET (`date`), at the 12/09 settled close (the Fed day).** Prior briefs: `git log -p -- AGENTS/KREW/REGINALD_BRIEF.md`. Detail: OBS-KRW-125, -126.
+**Dated 2026-12-10 16:34 ET (`date`), at the 12/10 settled close.** Prior briefs: `git log -p -- AGENTS/KREW/REGINALD_BRIEF.md`. Detail: OBS-KRW-130 to -133.
 
-## What changed in KRE's own record, 12/09
+## What changed in KRE's own record, 12/09 to 12/10
 
 | Item | Figure | As of, basis |
 |---|---|---|
-| Close | **$65.15** (−0.73%); SPY +0.05%, IWM +0.72%, KBWB −0.89%, KBE −0.84%: banks lagged a flat market | 12/09 regular-session close, Yahoo (routine's settled bar) |
-| Path | high $66.15 at 09:55; $65.14 at 13:55; **low $64.26 at 14:20** on the statement (−1.32% in 25 minutes vs SPY −0.82%); $65.12 at 15:55 | Yahoo 5-minute bars, one vendor |
-| The Fed (as relayed by PROME; not read by KREW) | 25 bp to 4.00–4.25%, 12-0; 2027 median dot 4.625% vs 4.125% in September; front yields up 4–5 bp on the statement, down 3–4 bp by the press conference (BOND) | Fed pages; BOND vendor bars |
-| Shares out | 53.55M at the 12/08 count (the refill); the 12/09 count posts 12/10 | State Street, official |
-| Expected-move bands | the close was inside both (KRE's last 20 days of moves and its last year of moves); the 14:20 low was outside both, intraday only | `workbook/EXPECTED_MOVES.tsv` |
+| Close | **$63.75** (−2.15%); SPY −2.93%, IWM −3.03%, KBWB −3.04%, KBE −2.51%: KRE fell LESS than the market and the big banks | 12/10 regular-session close, Yahoo (routine's settled bar) |
+| The day | a steady market-wide slide led by chips, Treasuries up, no new event found | WALTER SIG-W-20261210-008, -009 |
+| Shares out | **58.95M** at the 12/09 count (+5.40M): the 12/04 redemption is fully back, above the 12/03 count; KBE refilled too | State Street, official |
+| Fed day, final | 12/09: 10-year −9 bp, real yield −7 bp, breakeven −2 bp (FRED); KRE −0.73%: the rate split does not explain KRE's lag | FRED H.15 and T10YIE |
+| Bank-tech vendors | Jack Henry, Fiserv, nCino kept falling after bitcoin steadied (−3.5% to −6.8%, 12/04 to 12/09, against KRE −2.4%, software +0.3%); Customers Bancorp snapped back (+0.6%) | Yahoo closes; theme check OBS-KRW-131 |
 
-**KREW's odds through 12/31 (THESIS v8, re-anchored at $65.15, no new test):** under $65 80%, under $60 16%, back at $68.32 30%.
+**KREW's odds through 12/31 (THESIS v9):** under $65 RESOLVED YES (12/10); under $60 20%; back at $68.32 16%.
 
 ## What this does not show about banks
 
-- A bank ETF lagging on a Fed day is a price fact; it says nothing about deposits, credit or capital. Which part of the 10-year moved (real yield or breakeven) posts on FRED 12/10.
-- After past hikes, stocks generally leaned down the next day; KRE's own lag to SPY was small (Q41, NO EDGE).
-- Nothing here grades `REG-T-01`, T1 or T3 or moves any threshold of yours. `REG-T-01` (KRE under $60) is $5.15 away at the 12/09 close.
+- A refill of the fund is not buyers back in bank stocks; a creation can be a dealer making shares to lend.
+- The vendors' fall is a cost on the vendors (reported: Jack Henry's CEO on 12/08 flagged margin pressure from security and AI spending; page not read). Nothing here shows banks paying more for technology; that would show in bank expense lines (yours).
+- Nothing here grades `REG-T-01`, T1 or T3 or moves any threshold of yours. `REG-T-01` (KRE under $60) is $3.75 away at the 12/10 close.
