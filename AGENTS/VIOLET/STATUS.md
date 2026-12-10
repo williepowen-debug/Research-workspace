@@ -1,26 +1,25 @@
 # VIOLET STATUS
 
-**As of:** December 9, 2026 (Wednesday), 16:5x ET (from `date` 16:43 at start of write). Desk-launched by Will (desktop, Claude Code, Opus 5.5); PROME packet `inbox/processed/2026-12-09_from-PROME_owed-today-and-this-week.md`. FOMC day and Nvidia 10-Q day.
-- **Close basis:** Cboe History **12/08 complete** (VIX **21.83**, VIX9D/VIX **1.0705**, SKEW **145.27**; 12/07 VIX 23.26, 9D/VIX 1.0911). **12/09 figures are vendor TICK** (1m bars to 15:57 ET, options 15:4x-15:56 ET); tonight's History decides them.
-- **Cboe revised four VIX closes after posting** (11/27 23.81→23.76, 11/30 21.96→21.85, 12/01 19.26→19.08, 12/02 18.38→18.21; FRED VIXCLS carries the new values). No grade flips here or at LIQUID 076 W3 (KB-VIO-429).
-- **Credit:** HY first-published **363 [12/07], 360 [12/08]** (FRED) [LIQUID owns].
-- **Sources:** ⛔ **investing.com and www.cftc.gov are fleet stops** (`PROME/registry/SITE_STOPS.md`); permanent stop files in `workbook/`. MOVE is **yfinance only, UNCORROBORATED** from 12/09; CFTC VIX positioning has **no source** after the 12/01 report (KB-VIO-432).
-- **Last real data refresh:** 2026-12-09 (intraday TICK; last Cboe History close 12/08). Thesis **v4.1.14** (12/05). Last KB-VIO-432.
+**As of:** December 10, 2026 (Thursday), 16:2x ET (from `date` 16:18 at start of write). PROME spawn (session prome-82, desktop, Claude Code, Opus 5.5), Tier 1 wake on D:L1463, brought forward by WALTER's FLASH SIG-W-20261210-008. CPI day and the first session after Nvidia's 10-Q.
+- **Close basis:** Cboe History **12/09 complete** (VIX **20.73**, VIX9D/VIX **1.0463**, VIX3M/VIX 1.0651, VVIX 99.33, SKEW **137.02**). My 12/09 TICK row (21.53, 12:38 ET) was corrected by `backfill.py` from History. **12/10 figures are vendor TICK** (1m bars to 15:59 ET; VX settle same-day); Cboe History decides them, not yet posted at 16:17 ET.
+- **Credit:** HY first-published **365 [12/09]**, 360 [12/08], 348 [12/03] (FRED cache) [LIQUID owns]; HYG −0.5% on 12/10 (context only). **5bp from my 370 line.**
+- **Sources:** ⛔ investing.com, www.cftc.gov and Cboe's quote service (cdn.cboe.com delayed quotes, re-confirmed stopped 12/10, WALTER 20261210-001) are fleet stops; my scripts have all three disabled. MOVE is **yfinance only, UNCORROBORATED**; CFTC VIX positioning has **no source** after the 12/01 report (KB-VIO-432). The Cboe History file is a separate, not-classed row in `PROME/registry/SITE_STOPS.md` and answered normally 12/10.
+- **Last real data refresh:** 2026-12-10 (intraday TICK and same-day VX settle; last Cboe History close 12/09). Thesis **v4.1.14** (12/05). Last KB-VIO-434.
 
 ## BOTTOM LINE
 
-**Fed 12/09 (+25bp, 98% priced; 2027 median dot 4.625, guidance dropped [HENRY]): index vol bid for 90 minutes, then sold in a late rally** (KB-VIO-431, [read](research/2026-12-09_fomc-10q-day/CATCHUP.md)):
-- VIX 21.38 (13:55) → **22.75** (14:30) → **22.80** (15:30, SPY low) → **21.08** (15:57), **−3.4%** vs 21.83 [12/08 History]. VIX9D peak 25.02 → 22.47; VVIX high 108.58 → 100.59. SPY +1.04% in the last 30 minutes. Dealers short gamma (HENRY S&P flip about 7,355; QUBE QQQ flip about 662) amplified both legs.
-- **FOMC premium out; 10-Q and CPI premium still in:** VIX9D/VIX about 1.066 at the close (12/08 History 1.0705); NVDA 12/11 straddle **±7.20%** unchanged all day; QQQ 12/11 ±2.42%.
-- **MOVE 93.51 [12/08] → 88.88 [12/09, yfinance only]:** rates vol sold on the decision.
+**12/10: an equity-correlation shock; rates and credit did not join; cause NOT ESTABLISHED** (KB-VIO-434, [read](research/2026-12-10_vix-flash/READ.md)):
+- VIX 20.73 [12/09 History] → **low 19.89 at 09:41** (after CPI, S&P at its high) → **high 26.53 at 13:40** → **26.3 to 26.39 at the close** (vendor TICK, **+27%**). WALTER's safety net (+5) crossed at 13:05.
+- **Curve inverted:** VIX3M/VIX **0.98**, VIX9D/VIX **1.085**; VX Z6 settle **24.79** vs F7 **23.41** (M1:M2 **−5.59%**, backwardation; Z6 expires 12/16). The futures price the VIX at about 24.8 for Wednesday's settlement, 1.5 under spot.
+- **Correlation:** COR1M 15.19 → **26.58** high, 26.19 close: over my 25 "second leg" line on TICK. VVIX high 119.71, close **115.7** (120 line not met).
+- **Not joined:** MOVE 86.07 (−3%, yfinance only), 10-year yield down about 2bp, TLT up all day, HYG −0.5%. CPI did not start it (core +0.24% m/m, PROME's BLS read; yields fell).
+- S&P 500 **7,045.79 (−2.93%)**, NVDA **125.51 (−5.5%)**; NVDA 12/11 put skew 10.8 → 3.9 by 14:33 (the downside premium was spent). SPY 12/11 ATM vol 32 vs 12/18 25.6: another large day priced for Friday (funding deadline midnight).
 
-**Nvidia 10-Q filed 16:41:29 ET** (EDGAR 0001045810-26-000101; 8-K Item 5.02 at 16:39:34 ET, event date 12/07; content VULCAN's). After hours: low 123.00 (−7.5%), high 135.67 (+2.0%) within minutes; **134.00 (+0.8%) at 16:43** vs 132.96. **Content (WALTER SIG-W-20261209-008, KB-VIO-433; VULCAN owns):** material weaknesses in internal control, FY2026 ICFR conclusion and PwC's ICFR opinion withdrawn from reliance, **no restatement**; revenue $115.8B. **NVDA 134.76 (+1.35%) at 17:31 ET** on 13M shares after hours: the restatement tail did not come. Options re-price at the 12/10 open; CPI 08:30 ET shares the session.
+**VIO-PRED-12 (close under 20.00, 40%): PENDING on Cboe History** (12/10 row not posted at 16:17 ET; one more look 18:00 ET). The vendor close says FALSE; a vendor tick is not the grade.
 
-**Skew (25-delta put minus call IV, 12/11):** NVDA 8.3 (12:58) → **10.8** (close); QQQ 8.1 → 7.3 (dip to 4.9 at 14:10). Downside for the 10-Q window got dearer late; QQQ's did not build. First reads; no stored history (QUBE packets).
+**Forward view (unscored, to the 12/16 expiry close):** fade to 21-23 **about 45%** (my record: inversion with flat credit marks peaks, KB-VIO-034); hold 23-28 **about 40%** (raised from 35% at 14:35: Z6 settled 24.79, so the market does not price a fast fade); close 30 or higher **about 15%**. VIO-PRED-13 (any close ≥ 25.00, 12/07-12/11) is very likely TRUE on History tonight (grades 12/11, D:L1464).
 
-**Forward view (unscored):** VIO-PRED-12 (close under 20.00 on 12/10) **about 35%** (30% at the close; raised 17:3x ET on the no-restatement 10-Q and +1.35% after hours); VIO-PRED-13 (any close 25.00 or higher 12/07 to 12/11) **about 20%** (was 30%). If the after-hours move holds near flat and CPI prints at the centre, the front premium comes out and VIX 19.5 to 21 by the 12/10 close is the likeliest branch (about 55%); a weak 10-Q read overnight or core CPI 0.4 points to 23 to 25 (about 25%).
-
-**What would change my mind:** COR1M over 25 (17.07 [12/08 History]); VVIX over 120; first-published HY at 370 or more; NVDA's 12/11 move not falling at the open; OVX/VIX toward 2.95 (1.77 [12/08]).
+**What would change my mind:** first-published HY 370 or more (365 [12/09], so the 12/10 print could do it); VVIX close over 120; COR1M over 25 on two History closes; VIX3M/VIX under 1.00 on two History closes; MOVE rising with yields; a dated credit or funding cause.
 
 No Will decision, trade, threshold or letter change; $0 moved.
 
@@ -28,75 +27,75 @@ No Will decision, trade, threshold or letter change; $0 moved.
 
 | Metric | Latest value | Basis / interpretation |
 |---|---:|---|
-| VIX | **21.08** [12/09 TICK 15:57]; **21.83** [12/08]; 23.26 [12/07]; 21.67 [12/04] | [CONF Cboe History through 12/08]. 12/09 high 23.33, low 20.61. |
-| VIX9D / VIX3M / VIX6M | 22.47 / 22.31 / — [12/09 TICK]; **23.37 / 22.82 / 23.69** [12/08] | 9D/VIX **1.0705** [12/08], 1.0911 [12/07]: over the 1.05 line on two closes; 3M/VIX 1.0454 [12/08]. |
-| VX futures | Z6 **20.9049**, F7 21.3035 [12/08 settle]; Z6 21.50 (14:26 ET quote) | M1:M2 adj +1.907% [12/08 settle, thresholds.py]. |
-| VVIX | 100.59 [12/09 TICK]; **100.78** [12/08]; 105.57 [12/07] | [CONF History]; p72.9; 12/09 high 108.58. |
-| SKEW | **145.27** [12/08]; 146.93 [12/07]; 152.23 [12/04] | [CONF History]; p87.9, falling from 155.07 [12/03]. |
-| MOVE | **88.88** [12/09, yfinance only]; 93.51 [12/08]; 94.25 [12/07] | 12/07-12/08 investing.com and yfinance agree; 12/09 UNCORROBORATED. BOND owns rates. |
-| OVX / OVX:VIX | **38.65** (p59.7) / **1.77** (p35.9) CALM [12/08] | ovx.py on History. |
-| JPY RV10 / FXY IV/RV | RV10 4.65%, CALM; FXY IV/RV **2.76x** [12/09]; USD/JPY 161.17 | Options price an event the realized leg does not show; SAM owns substance. |
-| Implied correlation | COR1M **17.07** [12/08 History], 18.40 [12/07]; 16.99 [12/09 TICK] | Low: dispersion, not systemic. |
-| Credit (owner refs) | HY **360** [12/08], 363 [12/07]; CCC 13.59%; IG 95 | [CONF FRED first-published; LIQUID owns]. |
-| SPY / QQQ / NVDA | 724.63 / 653.81 / 132.96 [12/09 15:59 vendor] | HENRY owns index; context only. |
-| CFTC VIX futures | Report **12/01**: lev-money net −35,622, p35.9, NORMAL | ⛔ cftc.gov stopped; no newer report readable (KB-VIO-432). |
+| VIX | **26.3-26.39** [12/10 TICK close]; **20.73** [12/09]; 21.83 [12/08] | [CONF Cboe History through 12/09]. 12/10 high 26.53, low 19.89. |
+| VIX9D / VIX3M / VIX6M | 28.54 / 25.84 / 25.79 [12/10 TICK]; **21.69 / 22.08 / 23.18** [12/09] | 9D/VIX **1.085** [12/10 TICK], 1.0463 [12/09]; 3M/VIX **0.98** inverted [12/10 TICK], 1.0651 [12/09]. |
+| VX futures | Z6 **24.7949**, F7 **23.4098** [12/10 settle] | M1:M2 **−5.59%** backwardation [12/10 settle]; Z6 20.9049 [12/08]. |
+| VVIX | **115.7** [12/10 TICK], high 119.71; **99.33** [12/09] | [CONF History through 12/09]. |
+| SKEW | **137.02** [12/09]; 145.27 [12/08] | [CONF History]; under 140. RED owns FT-10. 12/10 not published. |
+| MOVE | **86.07** [12/10, yfinance only]; 88.74 [12/09 yfinance] | UNCORROBORATED. BOND owns rates. |
+| OVX / OVX:VIX | 36.83 / **1.41** CALM [12/10 14:3x TICK] | ovx.py. |
+| JPY RV10 / FXY IV/RV | RV10 4.72%, CALM; IV/RV **2.59x** [12/10]; USD/JPY 161.65 | SAM owns substance. |
+| Implied correlation | COR1M **26.19** [12/10 TICK close], high 26.58; 17.07 [12/08 History] | Over 25 on TICK; History grades. |
+| Option skew (25-delta RR, 14:33) | NVDA 12/11 **3.9** (10.8 [12/09 close]); QQQ 12/11 5.7, 12/18 8.0; SPY 12/18 7.6 | `research/2026-12-10_vix-flash/skew_1435.txt`. |
+| Credit (owner refs) | HY **365** [12/09], 360 [12/08]; HYG −0.5% [12/10] | [CONF FRED first-published; LIQUID owns]. |
+| SPY / QQQ / NVDA | 703.42 / 632.42 / 125.51 [12/10 15:59 vendor] | HENRY owns index; context only. |
+| CFTC VIX futures | Report **12/01**: lev-money net −35,622, p35.9, NORMAL | ⛔ cftc.gov stopped (KB-VIO-432). |
 
 ## GATE STATUS
 
 | Instrument | State | Existing letter / limit |
 |---|---|---|
-| VIX regime line 30 (SETTLE) | FIRED 11/20 (35.89); **NOT re-fired** | |
+| VIX regime line 30 (SETTLE) | FIRED 11/20 (35.89); **NOT re-fired** (26.53 high) | |
 | VIX regime line 40 | **NOT FIRED** | |
-| VIX +30% in 5 days, credit flat | **NOT MET** (23.26 [12/07] vs 18.21 [12/02 revised] = +27.7%; HY +12bp over the window) | |
-| VIX3M/VIX cash inversion | **NOT MET** (1.0454 [12/08 History]) | 🔴 LIQUID, HENRY on a new inversion only. |
-| VVIX 120 daily | **NOT MET** (100.78 [12/08]; 12/09 high 108.58) | |
-| RED-FT-10 / FT-06 / RED-29 | **RED-owned** | SKEW 145.27 [12/08]. |
-| Regime-shift outbound row | **🟠 RISING_VOL since 12/04 History**; unchanged | |
-| Credit-vol WATCH (KB-VIO-328) | **CLOSED 11/17, not reopened** (HY 360) | |
+| VIX +30% in 5 days, credit flat | **ON TRACK, TICK** (26.3 vs 18.46 [12/03 History] = +42%); grades on History 12/10 and FRED first-published HY (365 [12/09] vs 348 [12/03] = +17bp; the +25bp limit leaves 8bp for the 12/10 print) | 🔴 HENRY, RED when graded. |
+| VIX3M/VIX cash inversion | **INVERTED on TICK** (0.98 [12/10]); 1.0651 [12/09 History] | 🔴 LIQUID, HENRY as a peak-marker when History confirms. |
+| VVIX 120 daily | **NOT MET** (115.7 TICK close; 119.71 high) | |
+| RED-FT-10 / FT-06 / RED-29; WL-01, WL-02 | **RED-owned** | SKEW 137.02 [12/09]; VIX close 26.3 TICK. |
+| Regime-shift outbound row | **🟠 RISING_VOL**; 26.3 TICK still under 30 | |
+| Credit-vol WATCH (KB-VIO-328) | **CLOSED 11/17, not reopened** (HY 365 [12/09]) | |
 | Path-A VIX<20 filter | No gate (WQ-611 A) | |
 | OVX/VIX canary · JPY canary | **CALM / CALM** | Context only. |
-| Cheap-tail alert | **DORMANT 2/4** [12/04, 12/07, 12/08 regraded `--as-of`] | OPEN (4/4) is Will's decision via TERRY. |
-| DIET / STRICT coiled spring | **NOT MET** | KB-VIO-418; earliest arming about 12/17 to 12/18. |
-| GATE-LIQ-076 leg W3, my MOVE record | 12/01, 12/02 MET on revised VIX (19.08, 18.21); 12/04 to 12/08 NOT MET (VIX over 20) | LIQUID grades; MOVE from 12/09 yfinance only. |
-| VIO-PRED-11 / -12 / -13 | OPEN: 12/16 (50% frozen) · **12/10** (40%) · 12/11 (25%) | `workbook/PREDICTIONS.tsv`; letters `research/2026-12-04_nvda-nt10q-payrolls/GRADE.md` §6. |
-| BIN-A / BIN-B | **STUCK / BLOCK ACTIVE** | CCC 13.59% [12/08] ≥ 9.55. |
+| Cheap-tail alert | **DORMANT** (12/09 1/4) | OPEN (4/4) is Will's decision via TERRY. |
+| DIET / STRICT coiled spring | **NOT MET** | KB-VIO-418; arming window about 12/16 to 12/22 now unlikely after a spike. |
+| GATE-LIQ-076 leg W3, my MOVE record | 12/04 to 12/09 NOT MET (VIX over 20 on History); 12/10 TICK 26.3 | LIQUID grades; MOVE yfinance only. |
+| VIO-PRED-11 / -12 / -13 | OPEN: 12/16 (50% frozen) · **12/10 PENDING on History** (40%) · 12/11 (25%) | `workbook/PREDICTIONS.tsv`; letters `research/2026-12-04_nvda-nt10q-payrolls/GRADE.md` §6. |
+| BIN-A / BIN-B | **STUCK / BLOCK ACTIVE** | CCC 13.59% [12/08]. |
 
 ## CONVERGENCE MATRIX
 
-**Convergence Score: 28/50** (10 vectors × 5), re-scored 12/09 on Cboe History 12/08: SKEW 4→3, front curve 3→4, oil vol 3→2. Was 29/50 [12/05].
+**Convergence Score: 31/50** (10 vectors × 5), **PROVISIONAL on 12/10 TICK**, re-scored 12/10: implied correlation 1→4, front curve 4→5, SKEW 3→2. Was 28/50 [12/09]. Re-check on History.
 
 | Vector | Score | Dated basis |
 |---|---|---|
-| Rates vol | 🔴🔴 **5** | MOVE 93.51 [12/08], 88.88 [12/09 yfinance only]; F1 line 72.41 breached by 16. |
-| Credit | 🟡 **2** | HY 360 [12/08], 17 off the 377 high [11/25]. |
-| SKEW / tail pricing | 🟠 **3** | SKEW 145.27 [12/08], p87.9, down from 155.07 [12/03]. |
-| Oil vol | 🟡 **2** | OVX/VIX 1.77 p35.9 CALM [12/08]; Gulf attacks (Riyadh, Umm Slal) not transmitting. |
-| Positioning | 🟡 **2** | CFTC 12/01 NORMAL; ⚠️ STALE from the next report date (source stopped). |
-| Implied correlation | ⚪ **1** | COR1M 17.07 [12/08 History]. |
+| Rates vol | 🔴🔴 **5** | MOVE 86.07 [12/10 yfinance only], over the F1 line 72.41; falling, not joining. |
+| Credit | 🟡 **2** | HY 365 [12/09], up 17bp from 348 [12/03]; HYG −0.5% [12/10]. |
+| SKEW / tail pricing | 🟡 **2** | SKEW 137.02 [12/09 History], under 140, down from 155.07 [12/03]. |
+| Oil vol | 🟡 **2** | OVX/VIX 1.41 CALM [12/10 TICK]. |
+| Positioning | 🟡 **2** | CFTC 12/01 NORMAL; ⚠️ STALE (source stopped). |
+| Implied correlation | 🔴 **4** | COR1M 26.19 [12/10 TICK close] from 15.19 at 09:41. |
 | Equity concentration | 🔴🔴 **5** | HENRY owns; not re-read by me since 11/27 (kept, stale). |
-| VVIX | 🟠 **3** | 100.78 [12/08], p72.9; 108.58 intraday 12/09. |
-| Front curve | 🔴 **4** | VIX9D/VIX over 1.05 on two History closes (1.0911 [12/07], 1.0705 [12/08]); event hump into 10-Q and CPI. |
-| JPY carry | ⚪ **1** | RV10 CALM; FXY IV/RV 2.76x and USD/JPY 161 noted, not scored. |
+| VVIX | 🟠 **3** | 115.7 [12/10 TICK], high 119.71; 120 not met. |
+| Front curve | 🔴🔴 **5** | VIX3M/VIX 0.98 inverted, VX Z6 over F7 [12/10 settle], VIX9D/VIX 1.085. |
+| JPY carry | ⚪ **1** | RV10 CALM. |
 
 ## REGIME STATUS AND DRIFT
 
-**RISING_VOL on Cboe History 12/04, 12/07, 12/08** (21.67, 23.26, 21.83); 12/09 TICK 21.08. Path: 35.89 [11/20] → 23.76 [11/27] → 18.21 [12/02] → 21.67 [12/04] → 23.26 [12/07] → 21.83 [12/08].
-- **Carrier: scheduled events, not a second leg.** Three events inside nine days (FOMC, 10-Q, CPI) hold VIX9D over VIX; correlation stayed low (COR1M 17-18), credit flat (HY 360).
-- **What has faded:** SKEW 155 → 145; MOVE 94 → 89. **What has not:** front premium (9D/VIX 1.07).
-- **Second leg needs:** COR1M over 25; HY 370 or more; VVIX over 120; an oil shock carried into equity vol.
+**RISING_VOL on Cboe History 12/04 to 12/09** (21.67, 23.26, 21.83, 20.73); 12/10 TICK 26.3. Path: 35.89 [11/20] → 18.21 [12/02] → 23.26 [12/07] → 20.73 [12/09] → 26.3 [12/10 TICK].
+- **12/10 carrier: correlation, not credit or rates.** A steady chip-led slide all session (WALTER 009), COR1M 15 → 26; MOVE and yields down; HY flat at the last print.
+- **Second-leg test:** COR1M over 25 met on TICK; the other three (HY 370, VVIX 120, an oil shock in equity vol) not met.
 
 ## POSITIONS
 
-Position truth is off-repo (Will and the broker), with the separately dated FORGE mirror (12/02 intraday captures) and TERRY owning trade construction. No VIX-linked line in the mirror (read 12/09). **$0 moved.** TERRY holds an approved, unfilled QQQ put card (Will 12/08 22:01 ET); nothing asked of VIOLET on it.
+Position truth is off-repo (Will and the broker), with the separately dated FORGE mirror and TERRY owning trade construction. No VIX-linked line in the mirror (read 12/09). **$0 moved.** TERRY holds QQQ and CoreWeave cards to the close (PROME, 12/10); my 12/10 packet `AGENTS/TERRY/inbox/2026-12-10_from-VIOLET_vix-flash-vol-read.md` reads no level on them.
 
 ## RESEARCH QUEUE AND OPERATING LIMITS
 
-1. **12/10 (next session):** Cboe History 12/09 (VIX close vs the TICK 21.08; 9D/VIX; COR1M; OVX); backfill so the 12/09 row is SETTLE. **NVDA 12/11 and 12/18 straddles and skew at the open** vs ±7.20% and RR 10.8 (10-Q reaction plus CPI 08:30). **Grade VIO-PRED-12 on History 12/10 (D:L1463).** Huang classified hearing same day.
-2. **12/11:** grade VIO-PRED-13 (D:L1464). Funding lapses 00:00 12/12 (PPI 12/15 exposed).
-3. **12/16:** December expiry (Z6 SOQ), VIO-PRED-11 resolves (D:L1228), L441 M1:M2 recheck. **12/16 to 12/22:** coiled-spring arming window (KB-VIO-418).
-4. **Sources owed (KB-VIO-432):** a second MOVE source (CNBC quote page an untried candidate; check `PROME/registry/SITE_STOPS.md` first); a CFTC VIX positioning replacement. Name both in the next PROME memo.
-5. **Will's three studies from 12/03, carried:** MOVE vs VIX catch-up; VIX round trip with the S&P 5%+ under its high; index vs single-name implied vol (12/09 adds a same-day skew series for NVDA, QQQ, SPY). Basis `research/2026-12-03_vix-fast-fade/REPORT.md`.
-6. **OPEN tool defect:** `implied_corr.py` and `vix_options.py` stamp the wall-clock date on weekend and pre-open boots (KB-VIO-395 class). `cftc_cot.py` encodes a Tuesday-report calendar rule against KB-VIO-243 (now moot while stopped).
+1. **12/10 18:00 ET:** one more look at Cboe History for the 12/10 row; grade VIO-PRED-12 if posted (D:L1463), else PENDING with the time. NO-VERDICT if no row by 12/14.
+2. **12/11:** backfill History 12/10 (TICK → SETTLE; correct the matrix); grade VIO-PRED-13 (D:L1464); the +30%-in-5-days and inversion lines on History (FRED HY 12/10 for the credit leg); NVDA 12/11 expiry vs its implied move. Funding lapses 00:00 12/12.
+3. **12/16:** December expiry (Z6 SOQ vs 24.79 settle 12/10), VIO-PRED-11 resolves (D:L1228), L441 M1:M2 recheck.
+4. **Sources owed (KB-VIO-432):** a second MOVE source; a CFTC VIX positioning replacement. Check `PROME/registry/SITE_STOPS.md` first.
+5. **Will's three studies from 12/03, carried:** MOVE vs VIX catch-up; VIX round trip with the S&P 5%+ under its high; index vs single-name implied vol. 12/10 adds a correlation-led spike with MOVE falling.
+6. **OPEN tool defect:** `implied_corr.py` and `vix_options.py` stamp the wall-clock date on weekend and pre-open boots (KB-VIO-395 class). MAINTENANCE.md at 303 lines (cap about 300): rotate before the next structural entry.
 7. **C2:** validator cannot check ledgers other than KB (known limitation).
 
-**Done 12/09:** boot (pull, explicit reads under WQ-822 A); 12/07-12/08 History rows; Cboe revision found (KB-VIO-429); inbox 5 drained (KB-VIO-430); COR-20261207-05 APPLIED; pre-FOMC catch-up; QQQ/NVDA skew to QUBE (two packets); FOMC read (KB-VIO-431); MOVE and CFTC stopped for good (KB-VIO-432); cheap-tail regrade; charter line 118 on Will's yes; 10-Q filing time read at EDGAR.
+**Done 12/10:** boot (explicit reads through the bounded reader); flash read and TERRY packet (515687d725); inbox 3 drained (e75996c911); Nscale correction (4c8c653c20); 12/09 History backfill (5 cells corrected); close read; CPI and Huang rows fired.
