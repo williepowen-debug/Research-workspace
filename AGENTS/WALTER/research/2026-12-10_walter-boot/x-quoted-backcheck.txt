@@ -1,0 +1,21 @@
+2130764835923378178 @gamesblazer06 2026-12-09T20:41 | own: 'Interesting… https://t.co/4REgZUXWZY'
+   quoting @macropaperr: '🚨 US BANK INDEX HAS NOW ENTERED A BEAR MARKET.\n\nKBW Nasdaq Bank Index is now down 20% from its peak, its biggest drawdown since the 2025 tariff crash. https://t'
+   handled: ('2026-12-09_walter-boot2', 'NOTE', 'unread', "Bookmark 1 (@gamesblazer06 'Interesting...', 20:41Z) is a bare link I could not open; past")
+2130741180006904159 @zerohedge 2026-12-09T19:07 | own: 'Fed SEP now expects 2 more full hikes in 2027 raising Fed Funds to 4.6'
+   quoting @zerohedge: 'Statement redline: virtually no changes, just removal of text that "The accumulation of more information will help the Committee determine the policy stance app'
+   handled: ('2026-12-09_walter-boot2', 'DUP', 'partly_read', '')
+2130680275248333185 @KevRGordon 2026-12-09T15:05 | own: 'NAR Chief Economist Lawrence Yun: “Home prices are no longer rising na'
+   quoting @KevRGordon: 'Existing home sales plunged to 3.49M annualized in November … in the history of the data, there is only one month with a lower number: July 2010 https://t.co/VR'
+   handled: ('2026-12-09_walter-boot2', 'DUP', 'fully_read', '')
+2130687041784721544 @jimmydean197 2026-12-09T15:32 | own: 'The housing collapse is here. Median SP down. GFC level sales. Unemplo'
+   quoting @m3_melody: '🚨 Lookie Lookie - existing home sales went downtown\n\nAnnnnnnnnndddddddd median sales prices down -0.10% YoY\n\nPer NAR https://t.co/25Uqd74HOY'
+   handled: ('2026-12-09_walter-boot2', 'NO-ACTION', 'fully_read', '')
+2130744550557659433 @zerohedge 2026-12-09T19:21 | own: 'Fed summary: \n\nIn September the 2027 median dot was 4.125%, which mean'
+   quoting @zerohedge: '8 Fed officials see 3 rate hikes in 2027\n9 see 2 hikes in 2027\n1 sees 2 cuts in 2027 https://t.co/k3BD329tzV https://t.co/F2XV6CvZaH'
+   handled: ('2026-12-09_walter-boot2', 'DUP', 'partly_read', '')
+2130713787091001512 @TylerHardt 2026-12-09T17:18 | own: '$PRU and $MET are in serious trouble. There books are loaded with Priv'
+   quoting @NickNemo17: 'In another life we may have been friends https://t.co/GOQC5qBcur'
+   handled: ('2026-12-09_walter-boot2', 'NO-ACTION', 'fully_read', '')
+2130703219294957845 @Kalshi 2026-12-09T16:36 | own: 'JUST IN: Apple is down again https://t.co/XOtiUzuydj'
+   quoting @Kalshi: 'BREAKING: Apple is down'
+   handled: ('2026-12-09_walter-boot2', 'FOLD', 'fully_read', '')

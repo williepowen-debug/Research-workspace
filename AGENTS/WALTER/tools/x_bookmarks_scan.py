@@ -304,6 +304,53 @@ def _collect_links(item):
     return links
 
 
+def attach_quoted(data, includes):
+    """Copy each quoted post from includes.tweets onto its bookmark as `_quoted` (pure; never
+    raises). A quote whose post X did not return (deleted, protected, withheld) gets a stub
+    {"id": ..., "missing": True}, so parse_bookmark warns instead of passing it silently."""
+    inc = includes if isinstance(includes, dict) else {}
+    tweets = inc.get("tweets")
+    by_id = {t.get("id"): t for t in (tweets if isinstance(tweets, list) else [])
+             if isinstance(t, dict) and t.get("id")}
+    for item in data if isinstance(data, list) else []:
+        refs = item.get("referenced_tweets") if isinstance(item, dict) else None
+        for r in refs if isinstance(refs, list) else []:
+            if isinstance(r, dict) and r.get("type") == "quoted":
+                q = by_id.get(r.get("id"))
+                item["_quoted"] = q if q is not None else {"id": r.get("id"), "missing": True}
+                break
+    return data
+
+
+def _media_of(obj, media_by_key):
+    att = obj.get("attachments") if isinstance(obj, dict) else None
+    mkeys = att.get("media_keys") if isinstance(att, dict) else None
+    media = []
+    for k in (mkeys if isinstance(mkeys, list) else []):
+        m = media_by_key.get(k) if isinstance(k, (str, int)) and not isinstance(k, bool) else None
+        m = m if isinstance(m, dict) else {}
+        media.append({"type": m.get("type"), "url": m.get("url") or m.get("preview_image_url")})
+    return media
+
+
+def _parse_quoted(item, users_by_id, media_by_key, warn):
+    q = item.get("_quoted")
+    if not isinstance(q, dict):
+        return None
+    qid = str(q.get("id")) if q.get("id") else None
+    note = q.get("note_tweet")
+    qtext = (note.get("text") if isinstance(note, dict) else None) or q.get("text")
+    if q.get("missing") or not qtext:
+        warn.append(f"QUOTED POST NOT RETURNED by X (id={qid}; deleted, protected or withheld): "
+                    "open the bookmark itself or ask Will")
+        return None
+    qauthor = q.get("author_id")
+    return {"id": qid, "author_id": qauthor,
+            "username": users_by_id.get(qauthor) if qauthor else None,
+            "created_at": q.get("created_at"), "text": str(qtext).strip(),
+            "media": _media_of(q, media_by_key), "links": _collect_links(q)}
+
+
 def parse_bookmark(item, users_by_id, media_by_key=None):
     """Normalize one API tweet object. NEVER raises for content reasons (CX4b). An id of
     0/''/None is MALFORMED (id=None) but still gets a stable `dedup_key` so it can be
@@ -331,14 +378,10 @@ def parse_bookmark(item, users_by_id, media_by_key=None):
     full_text = (note.get("text") if isinstance(note, dict) else None) or text
     full_text = str(full_text).strip()
     media_by_key = media_by_key if isinstance(media_by_key, dict) else {}
-    att = item.get("attachments")
-    mkeys = att.get("media_keys") if isinstance(att, dict) else None
-    media = []
-    for k in (mkeys if isinstance(mkeys, list) else []):
-        m = media_by_key.get(k) if isinstance(k, (str, int)) and not isinstance(k, bool) else None
-        m = m if isinstance(m, dict) else {}
-        media.append({"type": m.get("type"), "url": m.get("url") or m.get("preview_image_url")})
+    media = _media_of(item, media_by_key)
     links = _collect_links(item)
+    quoted = _parse_quoted(item, users_by_id if isinstance(users_by_id, dict) else {},
+                           media_by_key, warn)
     body_wo_links = re.sub(r"https?://\S+", "", full_text).strip()
     dig = []
     if media:
@@ -347,10 +390,14 @@ def parse_bookmark(item, users_by_id, media_by_key=None):
         dig.append("link")
     if links and len(body_wo_links) < 120:
         dig.append("pointer")   # headline+link: the signal lives behind the link, not the text
+    if quoted:
+        dig.append("quote")     # the signal is often the QUOTED post, not the bookmark's own text
+        if quoted["media"] and "media" not in dig:
+            dig.append("media")
     return {"id": pid, "dedup_key": _dedup_key(raw_id, author_id, created_at, text.strip()),
             "author_id": author_id, "username": username, "created_at": created_at,
             "text": text.strip(), "full_text": full_text, "media": media, "links": links,
-            "dig": dig, "warn": warn}
+            "quoted": quoted, "dig": dig, "warn": warn}
 
 
 def select_new(bookmarks, seen_ids, _unused=None):
@@ -378,8 +425,13 @@ def _require_requests():
 def api_get_bookmarks(user_id, token, pagination_token=None):
     requests = _require_requests()
     params = {"max_results": PAGE_SIZE,
-              "tweet.fields": "created_at,author_id,note_tweet,entities",
-              "expansions": "author_id,attachments.media_keys",
+              "tweet.fields": "created_at,author_id,note_tweet,entities,referenced_tweets,attachments",
+              # referenced_tweets.* (2026-12-10): a quote-post's own text is often one word
+              # ('Interesting...') and its link to the quoted post is an x.com link the link
+              # filter drops, so without the quoted post the bookmark reaches WALTER unreadable
+              # (bookmark 2130764835923378178, 12/9: a bank-index bear-market claim).
+              "expansions": ("author_id,attachments.media_keys,referenced_tweets.id,"
+                             "referenced_tweets.id.author_id,referenced_tweets.id.attachments.media_keys"),
               "media.fields": "url,preview_image_url,type",
               "user.fields": "username"}
     if pagination_token:
@@ -391,7 +443,9 @@ def api_get_bookmarks(user_id, token, pagination_token=None):
     inc = j.get("includes", {})
     users = {u["id"]: u["username"] for u in inc.get("users", [])}
     media = {m["media_key"]: m for m in inc.get("media", []) if m.get("media_key")}
-    return j.get("data", []), users, media, j.get("meta", {})
+    data = j.get("data", [])
+    attach_quoted(data, inc)
+    return data, users, media, j.get("meta", {})
 
 
 def refresh_access_token(client_id, refresh_token, client_secret=None):
@@ -650,6 +704,16 @@ def main(argv=None):
             print(f"     🖼  {m.get('type') or 'media'}: {m.get('url') or '(no url — expand media.fields)'}")
         for ln in b.get("links", []):
             print(f"     🔗 {ln}")
+        q = b.get("quoted")
+        if q:
+            qwho = f"@{q['username']}" if q.get("username") else f"author_id:{q.get('author_id')}"
+            qbody = q["text"].replace("\n", " ")
+            print(f"     ↳ QUOTING {qwho}  {q.get('created_at') or '—'}  ({q.get('id')})")
+            print(f"       │ {qbody[:1500]}{'…' if len(qbody) > 1500 else ''}")
+            for m in q.get("media", []):
+                print(f"       🖼  {m.get('type') or 'media'}: {m.get('url') or '(no url)'}")
+            for ln in q.get("links", []):
+                print(f"       🔗 {ln}")
         print()
 
     receipt = workflow.stage(SEEN, [b["dedup_key"] for b in new],

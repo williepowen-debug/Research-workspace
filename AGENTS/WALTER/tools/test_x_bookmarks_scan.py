@@ -229,6 +229,92 @@ class PureLogic(unittest.TestCase):
             self.assertIsInstance(p["links"], list)
             self.assertIsInstance(p["media"], list)
 
+    # 2026-12-10 quoted posts (bookmark 2130764835923378178: 'Interesting...' quoting a
+    # bank-index bear-market claim reached WALTER as one word plus a dropped x.com link) -----
+    def _quote_page(self, with_quoted=True):
+        data = [{"id": "2130764835923378178", "author_id": "a1",
+                 "created_at": "2026-12-09T20:41:39.000Z",
+                 "text": "Interesting… https://t.co/4REgZUXWZY",
+                 "referenced_tweets": [{"type": "quoted", "id": "777"}],
+                 "entities": {"urls": [{"expanded_url": "https://x.com/macropaperr/status/777"}]}}]
+        inc = {"users": [{"id": "a1", "username": "gamesblazer06"},
+                         {"id": "a2", "username": "macropaperr"}],
+               "media": [{"media_key": "mq", "type": "photo", "url": "https://pbs.twimg.com/media/bkx.png"}],
+               "tweets": ([{"id": "777", "author_id": "a2", "created_at": "2026-12-09T19:40:00.000Z",
+                            "text": "US BANK INDEX HAS NOW ENTERED A BEAR MARKET. KBW Nasdaq Bank Index is now down 20% from its peak",
+                            "attachments": {"media_keys": ["mq"]}}] if with_quoted else [])}
+        return data, inc
+
+    def test_quoted_post_text_author_and_chart_reach_the_bookmark(self):
+        data, inc = self._quote_page()
+        xbm.attach_quoted(data, inc)
+        users = {u["id"]: u["username"] for u in inc["users"]}
+        media = {m["media_key"]: m for m in inc["media"]}
+        p = xbm.parse_bookmark(data[0], users, media)
+        self.assertIsNotNone(p["quoted"])
+        self.assertIn("BEAR MARKET", p["quoted"]["text"])
+        self.assertEqual(p["quoted"]["username"], "macropaperr")
+        self.assertEqual(p["quoted"]["media"], [{"type": "photo", "url": "https://pbs.twimg.com/media/bkx.png"}])
+        self.assertIn("quote", p["dig"])
+        self.assertIn("media", p["dig"])                        # the quoted chart is a dig input
+        self.assertEqual(p["links"], [])                        # the x.com quote link stays filtered
+        self.assertEqual(p["warn"], [])
+        plain = xbm.parse_bookmark({"id": "2130764835923378178", "author_id": "a1",
+                                    "created_at": "2026-12-09T20:41:39.000Z",
+                                    "text": "Interesting… https://t.co/4REgZUXWZY"}, users)
+        self.assertEqual(p["dedup_key"], plain["dedup_key"])    # seen/mark set unchanged
+
+    def test_quoted_post_missing_from_includes_warns(self):
+        data, inc = self._quote_page(with_quoted=False)
+        xbm.attach_quoted(data, inc)
+        p = xbm.parse_bookmark(data[0], {"a1": "gamesblazer06"}, {})
+        self.assertIsNone(p["quoted"])
+        self.assertTrue(any("QUOTED POST NOT RETURNED" in w for w in p["warn"]))
+
+    def test_quoted_rendered_in_scan_output(self):
+        data, inc = self._quote_page()
+        xbm.attach_quoted(data, inc)
+        p = xbm.parse_bookmark(data[0], {"a1": "gamesblazer06", "a2": "macropaperr"},
+                               {"mq": inc["media"][0]})
+        d = Path(tempfile.mkdtemp(prefix="xbm_quote_"))
+        orig_env, orig_seen, orig_fetch = xbm.ENV_PATH, xbm.SEEN, xbm.fetch_new_bookmarks
+        xbm.ENV_PATH, xbm.SEEN = d / ".env", d / "seen.json"
+        (d / ".env").write_text("X_BOOKMARK_ACCESS_TOKEN=t\nX_USER_ID=1\n")
+        xbm.save_seen({"consumed": [], "pilot_start_id": None}, d / "seen.json")
+        xbm.fetch_new_bookmarks = lambda env, seen: xbm.select_new([p], seen["consumed"])
+        out = io.StringIO()
+        try:
+            with redirect_stdout(out):
+                xbm.main([])
+        finally:
+            xbm.fetch_new_bookmarks = orig_fetch
+            xbm.ENV_PATH, xbm.SEEN = orig_env, orig_seen
+        text = out.getvalue()
+        self.assertIn("QUOTING @macropaperr", text)
+        self.assertIn("ENTERED A BEAR MARKET", text)
+        self.assertIn("https://pbs.twimg.com/media/bkx.png", text)
+        self.assertIn("DIG: quote, media", text)
+
+    def test_attach_quoted_and_parse_tolerate_malformed_shapes(self):
+        for data, inc in [([{"id": "1", "text": "t", "referenced_tweets": "oops"}], {}),
+                          ([{"id": "2", "text": "t", "referenced_tweets": [None, {"type": "quoted"}]}], {"tweets": "bad"}),
+                          ([{"id": "3", "text": "t", "referenced_tweets": [{"type": "replied_to", "id": "9"}]}],
+                           {"tweets": [{"id": "9", "text": "parent"}]}),
+                          ("notalist", None)]:
+            xbm.attach_quoted(data, inc)                         # must not raise
+            for item in data if isinstance(data, list) else []:
+                p = xbm.parse_bookmark(item, {})
+                self.assertIsNone(p["quoted"]) if item["id"] == "3" else None
+        p = xbm.parse_bookmark({"id": "4", "text": "t", "_quoted": "notadict"}, {})
+        self.assertIsNone(p["quoted"])
+
+    def test_request_asks_x_for_quoted_posts(self):
+        import inspect
+        src = inspect.getsource(xbm.api_get_bookmarks)
+        for needed in ("referenced_tweets.id", "referenced_tweets.id.author_id",
+                       "referenced_tweets.id.attachments.media_keys", "attach_quoted("):
+            self.assertIn(needed, src)
+
     # A9 --------------------------------------------------------------------
     def test_boot_line_shape(self):
         self.assertEqual(xbm.format_boot_line(3, 2), "3 new bookmarks since last launch, 2 dispatched")
