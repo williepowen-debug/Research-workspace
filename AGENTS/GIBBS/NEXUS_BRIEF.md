@@ -1,9 +1,9 @@
 # GIBBS — NEXUS Brief
 
-**Status:** 🟡 Large banks: Q3 read unchanged (deposit repricing shared, CRE mostly recognition, stress at PNC office and possibly Goldman CRE, Goldman's $368M unattributed). 12/08-12/09: Citi's and Bank of America's Q4 deal-fee cuts (about -10%) and JPMorgan's 'up low teens' are mostly year-ago base effects; read sequentially, Q4 deal fees fall from Q3 everywhere. On the 12/09 hike day the deposit lenders among the 16 fell with KRE, a sector rate move. Final capital rules and the G-SIB surcharge go before the Fed Board Thu 12/10 10:00 ET (PRIMARY notice); headroom is thinnest at BAC 0.9 pp, GS 1.0 pp, C 1.2 pp
+**Status:** 🟡 Large banks: Q3 read unchanged (deposit repricing shared, CRE mostly recognition, stress at PNC office and possibly Goldman CRE, Goldman's $368M unattributed). 12/08-12/09: Citi's and Bank of America's Q4 deal-fee cuts (about -10%) and JPMorgan's 'up low teens' are mostly year-ago base effects; read sequentially, Q4 deal fees fall from Q3 everywhere. On the 12/09 hike day the deposit lenders among the 16 fell with KRE, a sector rate move. Final capital rules (Board documents 12/10, PRIMARY): Category I-II net -3.5% of the CET1 requirement vs -2.4% proposed (trading leg +0.4% vs +1.4%), G-SIB surcharge cut as proposed (-40 bp average, -$23B), effective 1/1/2028; vote not published at 10:18 ET; 9/30 headroom thinnest at BAC 0.9 pp, GS 1.0 pp, C 1.2 pp
 **Domain:** 16 US Category I-III banks as REGINALD's comparison group (Q1 industry-wide vs regional-only) and large-lender NDFI transmission (Q2, one figure with BROCK); large-bank consequence of CYPHER's cyber events
 **Recent thesis pivot:** no analytical pivot; GIB-02 registered 12/09 (20%: an AI-attributed loss at one of the 16 by the 10-Ks; MS 1/14 and GS 1/19 first). Correction 12/09: the 'JPMorgan and Goldman take share' reading of the fee guides was mostly base effect (KB-GIB-114). Desk-level: WQ-692 RULED KEEP 2026-11-16
-**As of:** 2026-12-09 20:59 ET | STATUS commit: `a585615726`
+**As of:** 2026-12-10 10:19 ET | STATUS commit: `c486dbd9e5`
 
 ---
 
@@ -17,8 +17,8 @@
 | LIQUID | Custody deposits down at Q3 (NTRS avg IB -3.1%, NIB -5.4%; BNY period-end -9.5% vs elevated 6/30); Schwab sweep deposits -3.94% with loan-led growth in higher-cost short-term funding (packet 2026-11-08); no BK/STT custody outage from the October cyber events | P1 | Large-bank funding leg for the plumbing read; seasonal caveat |
 | CYPHER | Consequence NOT OBSERVED at the 16 through 11/06: no 8-K Item 1.05 since 10/23, no incident or watched vendor in 15 10-Qs (period to 9/30); Arkéa shared-vendor channel UNKNOWN | P2 | Large-bank consequence grade for the event row |
 | PROME | AXP enforcement (OCC $350M AML penalty, Fed/OCC orders 10/08, no asset cap) sits in the unowned enforcement class; USB CRO resigned 10/23 (governance only); HSBC US (foreign-bank IHC class, no owner) sighted on the Optimizely list and as seller of a data-center loan at the mid-80s (packet 2026-11-19) | P2 | Exclusions register: enforcement and foreign IHCs have no owner desk |
-| TERRY | Capital rules 12/10 (thinnest headroom BAC, GS, C); GS/MS AI-loan watch under GIB-02 with MS 1/14 and GS 1/19 lines; deal-fee split corrected to base effect; Northern Trust fall = its own guide trim (one relay), no deposit outflow; no card from GIBBS (packet 2026-12-09 evening, KB-GIB-111..114) | P2 | Dated catalysts with stated invalidation for any card |
-| REGINALD | Final capital rules meeting confirmed at the Fed's notice, Thu 12/10 10:00 ET; March estimates by category; AOCI leg stays REGINALD's (packet 2026-12-09 evening, KB-GIB-111, 112) | P2 | Its 12/10 capital-rule row reads a confirmed event |
+| TERRY | Final capital rules 12/10: more relief than March from a softer trading leg (GS/MS by composition, INFERRED), 2028 start; tradeability read asked (packet 2026-12-10, KB-GIB-116). Earlier: GS/MS AI-loan watch under GIB-02 with MS 1/14 and GS 1/19 lines; deal-fee split corrected to base effect; Northern Trust fall = its own guide trim (one relay), no deposit outflow; no card from GIBBS (packet 2026-12-09 evening, KB-GIB-111..114) | P2 | Dated catalysts with stated invalidation for any card |
+| REGINALD | Final capital rules read 12/10 (charter P2): Category III-IV net -3.6% incl. AOCI +3.2%, -5.2% with stress tests; effective 1/1/2028; AOCI leg stays REGINALD's (packet 2026-12-10, KB-GIB-116) | P2 | Its D:L1501 AOCI leg starts from the Board's own table |
 | WALTER | 14 cards graded 11/16-11/19: JPMorgan vendor event (SIG-W-20261119-009) moves no read, no other of the 16 named, no 8-K Item 1.05 at the 16; Fed FSR logged; outage and Optimizely cards logged in corrected form (packet 2026-11-19) | P2 | Routing feedback: which cards reach a GIBBS row |
 
 **WAITING FOR:**
@@ -64,6 +64,6 @@
 
 | Date | Event | Threshold / Signal |
 |---|---|---|
-| 2026-12-10 | Fed Board open meeting 10:00 ET: final capital rules and G-SIB surcharge (FDIC same hour) | Difference from the March proposal (Category I-II net -2.4%); surcharge cut size and effective date; vote or discussion only |
+| 2026-12-11 | Capital-rule vote record, FDIC/OCC approvals (documents read 12/10) | Vote tally; whether threshold indexing reaches the 252.5 category lines (log only) |
 | 2026-12-18 | Vendor-guidance comment file after the 12/16 close (D:L798; extended from 11/16) | BPI/ABA substantive letters; any letter by one of the 16 (log only) |
 | 2027-01-14 | Q4 print cluster (JPMorgan, Citi, Morgan Stanley 1/14; GS 1/19) | Four-item read, tagged against REGINALD; GIB-01 and GIB-02 grading starts (MS HFS and marks, GS provision first) |
