@@ -41,6 +41,33 @@ SAM's core routine works: every session writes its state back, the calendar and 
 
 Where sessions went (16 sessions, classified by headline task, INFERRED): about 12 market reads and gradings, about 4 script repair or maintenance, all four in the last 16 days.
 
+## Read against Will's direction of 11:51 ET (written 2026-12-10 11:53 ET)
+
+Will, verbatim: "I think the ultatmite goal or future is having these agents like SAM having their mundane/repeatable actions tied to sub agents.  The idea is to keep the main analytical agent freed up to handle research, analysis, synthesis." Memory: `memory/auto/feedback_subagents_carry_repeatable_work_main_desk_analyses.md`. This section is DAEDALUS's reading of the 12/10 measurements under that goal. It proposes no build.
+
+**Where SAM stands.** By lines written since 11/10, research and thesis are about 71% of SAM's output (10,952 of 15,438 lines; reader's `git log --numstat` count). By files touched, upkeep is about 79% (516 of 652 touches: status, notes and their archives 141; workbook 115; calendar 40; board log 33; inbox moves 187; against research 101 and thesis 35). Touches are not time; the two figures bracket the answer and neither measures attention.
+
+| Repeatable work | Done now by | Measure (12/10) | Under the direction |
+|---|---|---|---|
+| Calendar upkeep | KOYOMI when it runs; SAM by hand between runs | KOYOMI ran 10/20, 11/30, 12/10; calendar files in 8 SAM commits 12/02 to 12/10 | KOYOMI, on a trigger that is not Will's ask |
+| Knowledge-base filing and corrections | KURA when it runs; SAM by hand between runs | KURA ran the same three dates; `KB.tsv` in 8 SAM commits 12/02 to 12/10 | KURA, same |
+| Trade-document check | METSUKE | Run 26 on 11/30 | As now (Will, WILL_QUEUE 887 C) |
+| Daily Bank of Japan pricing chart review | SAM, every session | 28 review files; the cause of 32 of 33 failed boots | Candidate: a sub-agent prepares the review, SAM signs it |
+| Grading the prior dollar-yen session against 160 | SAM, every session 12/1 to 12/10 | Session notes | Candidate |
+| Bank of Japan operations audit for prediction SAM-33 | SAM | 11/18, 11/30, 12/8, 12/9 | Candidate |
+| Logging WALTER's news cards | SAM at boot | 459 processed; 1 missed for 2 hours on 12/10 | Candidate |
+| Status-page rotation under the size limit | SAM | 5 rotations in 10 days | Candidate |
+| Session notes, archive moves, closeout checks | SAM | Every session | Candidate in part; the closeout check is already a script |
+
+**What the 12/10 findings mean under this goal.**
+1. Finding 2 becomes the main one. A sub-agent that starts only when Will asks leaves the repeatable work with SAM between runs. The trigger is part of the design.
+2. Finding 3 is the enabler, for the sub-agents that would run more often. KURA reads 390,856 B before any work; that is acceptable occasionally and costly every session. (METSUKE is settled and not part of this point.)
+3. The propose-then-apply rule already keeps judgment with SAM and is the part to copy: both recent batches were applied in the same session.
+4. DAEDALUS's blueprint treats a desk's sub-agents only as a file layer to keep tidy (`BLUEPRINTS/market-agent.md` § 6c). It says nothing about which work belongs on a sub-agent. That is the gap in the standard under this goal.
+5. DAEDALUS's own recommendation to stop METSUKE counted the sub-agent's cost and not the attention it frees. Will ruled the other way.
+
+**Next step in DAEDALUS's lane:** at Production Review 12 (12/16), list each market desk's repeatable work and its carrier, with SAM as the worked case and SAM's own view asked first. Any new sub-agent duty, trigger or blueprint text comes to Will as a queue row through PROME.
+
 ## Limits
 
 - Each reader made one pass and neither read the other's report. DAEDALUS re-checked 19 claims, not all of them.

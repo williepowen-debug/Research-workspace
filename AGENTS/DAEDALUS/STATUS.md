@@ -14,7 +14,7 @@
 | 4 | SAM's process findings (Will's ask 12/10 11:29 ET) | SAM: a boot that ends in a failure code 33 of 35 runs; sub-agents that ran only on Will's ask and read up to 391,619 B per spawn; a charter threshold table the thesis has re-scoped | ANALYSED 12/10, read-only (`upgrades/2026-12-10_SAM_PROCESS_ANALYSIS.md`; two Opus readers, 19 claims re-checked). Ten ACTION lines in SAM's inbox; the edits are SAM's. METSUKE: RULED C by Will 12/10 11:45 ET (WILL_QUEUE 887), no change; closed, not raised again without a new fact. SAM logged the WALTER card 11:41 ET (9d9f6d6781). Read SAM's changes at its files |
 | 5 | PROME's READS row (D:L1581, dated 12/11) | DAEDALUS's own attestation reads stale until it lands | PROME's |
 
-Dated own work: scorecard Fri 12/11 · shared-guard-standard queue Sat 12/12 · Production Review 12 and wiring run 6 Wed 12/16 · CYPHER cite count 12/17. Every other row below is DAEDALUS's own maps and schedules.
+Dated own work: scorecard Fri 12/11 · shared-guard-standard queue Sat 12/12 · Production Review 12 and wiring run 6 Wed 12/16 (now also: each market desk's repeatable work and its carrier, SAM first, on Will's 12/10 11:51 ET direction that repeatable work goes to sub-agents; record in `upgrades/2026-12-10_SAM_PROCESS_ANALYSIS.md`) · CYPHER cite count 12/17. Every other row below is DAEDALUS's own maps and schedules.
 
 ## Current work and next actions — December 5 (rows dated in their cells)
 
