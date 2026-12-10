@@ -12,11 +12,24 @@
 |---|---|
 | CME (cmegroup.com and every host under it) | It asked in writing; Will promised it no automated access. Never contacted, under any client name. |
 
+## RE-CHECKED 2026-12-10 (Will's one-time exception; rows written 2026-12-10 00:13 ET, `date`)
+
+Will, in WALTER's window, 00:09 ET 12/10, verbatim "yes go ahead, check the address first", to WALTER's proposal of ONE request per stopped site under the same honest client name, from the same home connection as the original stops, CME excluded. Record and results: `AGENTS/WALTER/research/2026-12-10_walter-boot/RECHECK-RULING.md` and `RECHECK-RESULTS.tsv` beside it (WALTER's test; PROME read the record, did not repeat any request). **This was one exception, used. It is not a standing right to re-test a stopped site: the next re-check needs Will's word again.**
+
+| Site | Result 12/10 | State now |
+|---|---|---|
+| www.artemis.bm | 200, full page, no challenge | **OPEN again.** AEOLUS's next ordinary read confirms; a challenge or block page on any later read is a stop for good |
+| dos.fl.gov (the voter-registration reports page) | 200, full page, no challenge | **OPEN again** for that page; MARCO or CORAL confirms on the next ordinary read; same rule on a later challenge |
+| results.elections.myflorida.com | 200 but a 2 KB page, body not saved | **UNCLEAR, not cleared.** The owner desk's next ordinary read (one request, body saved) settles it; a challenge is a stop for good |
+| stooq.com (daily CSV) | 200 but 796 bytes of HTML, not the CSV | **UNCLEAR, not cleared.** Same: REGINALD, OZK or MIDAS, one request, body saved |
+| files.floridados.gov | 400 storage error at the bare root | **INCONCLUSIVE, not cleared.** The test is one real file path, by MARCO or CORAL |
+| Cboe quote service (cdn.cboe.com) · ukmto.org · Broward County official records · flaccb.org · fldoe.org · Baker Hughes rig count | block or challenge page again | **STOPPED for good**; their rows under STOPPED stand |
+
 ## STOPPED (a CAPTCHA, challenge or block page, or a refusal of the browser-style name)
 
 | Site | What it returned | First recorded | Desk | Record |
 |---|---|---|---|---|
-| Fannie Mae · CFTC flat file · Cboe quote service · UKMTO · Federal Register site · Stooq · FFIEC website · FEMA · S&P Global · Baker Hughes | challenge, CAPTCHA, block page or a browser-style refusal on record, each cited in the pass's `ELIGIBILITY.md` | 12/04 | per the report | `PROME/reports/2026-12-04_one-try-pass/REPORT.md` |
+| Fannie Mae · CFTC flat file · Cboe quote service · UKMTO · Federal Register site · FFIEC website · FEMA · S&P Global · Baker Hughes | challenge, CAPTCHA, block page or a browser-style refusal on record, each cited in the pass's `ELIGIBILITY.md` | 12/04 | per the report | `PROME/reports/2026-12-04_one-try-pass/REPORT.md` |
 | Bloomberg | paywall, and a direct 403 | 12/02 | OSPREY, LIQUID | `PROME/reports/2026-12-04_refusal-list/REPORT.md` row 10 |
 | kalshi.com (the website, fee schedule PDF included) | HTTP 429 with a "Vercel Security Checkpoint" page (a bot challenge) to the client name `research-bot/1.0`, one logged try, 14:08 ET | 12/09 | ORACLE | `PROME/inbox/processed/2026-12-09_from-ORACLE_postfed-touch2-12-09.md` § 3. The signed trading API host `api.elections.kalshi.com` is a separate host and answers. Kalshi's fees: its CFTC self-certification of 2026-10-14, already saved by ORACLE |
 | www.cftc.gov (THE WHOLE HOST, not only the flat file) | Cloudflare challenge on `deafut.txt` to SAM, 11/30. PROME 12/09: a challenge closes the site, so every page on this host is closed. ⚠️ ORACLE fetched two Kalshi filings here at 14:09 ET 12/09 (HTTP 200, no challenge) before reading this list; not contacted again | 11/30 | SAM | same memo § 3; VIOLET already treats the host as stopped (VIOLET e3cbcae3e0). Other CFTC hosts (publicreporting.cftc.gov) are separate hosts, not classed here |
@@ -43,7 +56,7 @@
 | investing.com | 403 to the browser-style name (HOMER, 12:00 ET 12/08). ⚠️ Contacted again by GIBBS at 11:15 ET 12/09 (403), which had not been told. One MOVE page answered on 12/04 before the stop. ⚠️ Contacted twice more by VIOLET's MOVE script at 12:38 and 12:41 ET 12/09 (normal data, no challenge; the script had been re-enabled 12/05 with its own stop guard, which did not know of HOMER's stop); VIOLET wrote a permanent stop file (`AGENTS/VIOLET/workbook/MOVE_SOURCE_STOP.txt`, VIOLET 2ed5179ee1) and MOVE is Yahoo only, UNCORROBORATED. The stop is for the whole site, whatever one page returns. | 12/08 | HOMER | same; PROME/inbox/processed/2026-12-09_from-GIBBS_due-row-12-09.md |
 | thehawk.in | 403 to the browser-style name | 12/08 | FALCON | D:L1465 note cell, 12/08 |
 | thehill.com | CAPTCHA block page (403); contacted once more in error by OSPREY 12/09 (403, not retried) | 12/08 | HAWK | same |
-| dos.fl.gov · results.elections.myflorida.com · files.floridados.gov · flaccb.org | bot-challenge page each; a Florida state-artifact read needs Will's browser | 12/08 | MARCO | same |
+| flaccb.org | bot-challenge page 12/08; challenged AGAIN on the 12/10 re-check (stopped for good). The other three hosts of this row as it stood 12/08 (dos.fl.gov, results.elections.myflorida.com, files.floridados.gov) moved to § RE-CHECKED 2026-12-10 | 12/08 | MARCO | same; `AGENTS/WALTER/research/2026-12-10_walter-boot/RECHECK-RULING.md` |
 | retailbankerinternational.com | 403 to the browser-style name | 12/08 | CYPHER | same |
 | investor.brighthousefinancial.com | Access Denied block page (403) | 12/08 | SHADE | same |
 | investor.oracle.com | 403 with a Cloudflare page | 10/25 | TERRY | PROME/inbox/processed/2026-10-25_from-TERRY_boot-PRD1-3-WQ493.md |
