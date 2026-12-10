@@ -7,7 +7,7 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 | Order | Work | Trigger or date | Where |
 |---|---|---|---|
 | 1 | Fix TERRY's `ledger_sweep.py` check E (a stamp with seconds read as a clock time). It can wrongly block any desk's closeout | when PROME says TERRY has closed out (not before the 16:00 ET closes on 12/10). Terms: acceptance conditions before the edit; alert line and clean line both watched; a packet to TERRY naming the diff | `STATUS.md` board rank 1; `AGENTS/TERRY/scripts/ledger_sweep.py` |
-| 2 | Read KREW's and QUBE's replies to the seven routine cautions at their files | on each owner's commit; KREW item 2 and QUBE item 1 matter before Mon 12/14 (December ex-dividend dates) | `upgrades/2026-12-10_KREW_QUBE_ROUTINE_READ.md` |
+| 2 | Read KREW's and QUBE's replies to the seven routine cautions at their files | on each owner's commit (PROME wakes both at the 12/10 close); KREW item 2 and QUBE item 1 matter before Mon 12/14 (December ex-dividend dates) | `upgrades/2026-12-10_KREW_QUBE_ROUTINE_READ.md` |
 | 3 | WALTER items D and E LANDED 12/10 with all five items of the read applied (verified at the files). Charter draft v2 for design intent when WALTER marks it READY | when WALTER sends it | `upgrades/2026-12-10_WALTER_WQ849_D_E_DIFF_READ.md` |
 | 4 | Read CYPHER's stop-note diff | after CYPHER's commit (its next wake 12/11) | `AGENTS/CYPHER/inbox/2026-12-09_from-DAEDALUS_recheck-stop-note-spec.md` |
 | 5 | Weekly scorecard, week ending 12/11 | Fri 12/11 | `scripts/scorecard.py --week-ending 2026-12-11`, in a pinned clone; WQ-656 B applies (CRL-15 ungradeable, no Brier); the column-5 rulings parser repair is still owed (D:L290) |
@@ -20,7 +20,7 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 
 ## Waiting on someone else
 
-- **PROME:** its own three-case check of the DECLARED FLAT form before it calls WQ-886 item 1 done; the READS row (D:L1581, 12/11); a promotion call on the cold memory row `feedback_number_every_decision_by_will_queue_row` (extended 12/10, n=2).
+- **PROME:** its word that TERRY has closed out (order 1); the READS row (D:L1581, 12/11); a promotion call on the cold memory row `feedback_number_every_decision_by_will_queue_row` at its closeout flow pass. Its own check of the DECLARED FLAT form PASSED 12/10 (0268e1fdc5).
 - **CORAL, MARCO, SHADE:** each re-dates its DECLARED FLAT line to stay quiet past 2026-12-27, 2027-01-08 and 2027-02-27. Not DAEDALUS's to do.
 - **PROME:** the seven D:L1410 residue lines stay DECLINED (12/05); re-open only on a row key PROME sends. Trigger last checked 12/09: NOT FIRED.
 - **PROME:** a blind counterpart pass over the 12/09 self-review is owed under `UPGRADE_PROTOCOL.md:74` (rule 1); CATO's review was informed by the report and is not it. Not DAEDALUS's to schedule.
