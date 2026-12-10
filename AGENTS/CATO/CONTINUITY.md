@@ -2,7 +2,7 @@
 
 ## Next session
 
-**Orient and await Will.** December 9 reviews/discussion and context reconciliation complete. No CATO repair, send, acceptance audit or recurring observation pending. Existing owner work is not an automatic CATO assignment.
+**Orient and await Will.** December 9 [PROME pickup assessment](runs/2026-12-09_2019_prome-process-plan-review.md#december-9-2154-est--pickup-usefulness-assessment) complete: candid but overlong accounting; PROME owns missing launch records, bookmark disposition and D:L1577 reconciliation (still lists completed D as owed). No new audit/program recommended. No CATO repair, send, acceptance audit or recurring observation pending. Existing owner work is not an automatic CATO assignment.
 
 **Latest owner disposition, read December 9:** [PROME reconciliation](runs/2026-12-09_2019_prome-process-plan-review.md#december-9--session-reconciliation): A/B/D/E1 recorded implemented/committed; B installed after WQ-878's explicitly authorized fourth text read, with declared residue and benefit unproved. Post-read A/E1 edits retain their limits. Decisions-app/levels-page use remains Will's question; both duties active. PROME owns the December 17 comparison. [DAEDALUS reconciliation](runs/2026-12-09_2009_daedalus-self-review.md#december-9--session-reconciliation): published changes and first-use closeout benefit reported; nine final repairs not independently re-read. DAEDALUS owns December 16's first revised review and 24 map-entry reconciliation. **WQ-877 C is ruled: the two December 9 reciprocal self-review passes are waived once, not a general exemption.** These are owner/reader records, not CATO acceptance of final implementations. No monthly CATO review or standing extra-read grant.
 
