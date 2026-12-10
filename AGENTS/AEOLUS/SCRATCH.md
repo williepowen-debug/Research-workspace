@@ -10,7 +10,7 @@
 
 ## 🔴 NEXT SESSION — START HERE (2026-12-10 12:5x ET close, boot-and-recover launch 12:39 ET, Claude Code Opus 5.5)
 
-1. **AEO-18 grades 12/11; WQ-882 (how: A NO-VERDICT recommended, B MWD's release) was UNRULED at 12:50 ET 12/10.** Grade only on Will's ruling; if none by 12/11, say so and hold to the 12/18 backstop. Do not swap the instrument.
+1. **AEO-18: WQ-882 RULED C by Will 15:13 ET 12/10 (KB-383).** Grade on MWD's own **Board Summary Report** for the 12/08 meeting (mwdh2o.com/board/board-of-directors/, 'board-summary-report' PDF), item 8-7 sentence, per the amended row. Not posted at 15:14 ET 12/10 (only November's). Check the board page first thing; NO-VERDICT if none by 12/18. Legistar blocked 4 times today, also under a browser name on Will's permission (KB-380/381): never again. PROME packet sent.
 2. **Done 12/10 noon:** WASDE NOT FIRED (KB-377); **C5 3→2** (Memphis +11.08 rising, fc 15.4 on 12/14 then +0.9 by 12/24; barge 506.6% easing; KB-378), TERRY packet sent; Mead 1,041.55 / Powell 3,541.77 [12/09]; *Nevada v. Burgum* answer: no report found by search (KB-379). Composite 13/30.
 3. **Next dates:** ~12/15 December 24-Month Study (24Month_12.pdf at usbr.gov/uc was still the 2025 edition 12/10); 12/17 CPC JFM outlook; by 12/22 West Coast residual re-read (owed #18); 12/30 C3 winter window opens.
 4. Still carried: DAEDALUS L5 ACTION (re-key/retire three exit legs) needs a brief that allows rule changes; CAP 12/03 outcome; Contargo; Panama; Danube/Paraná/Yangtze; regime/DOSSIER.md at 72% of read budget (no rotation owed unless it breached 75%).

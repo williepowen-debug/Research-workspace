@@ -79,7 +79,7 @@
 
 ---
 ## PREDICTIONS
-Canonical: `workbook/PREDICTIONS.tsv` (states dated in each row). **OPEN (10):** AEO-02 Niño-3.4 ≥1.5 NDJ 99% (12/31) · AEO-03 1/1/27 ROL ≤+5% 90% (1/15/27) · AEO-07 PJM DJF mean above normal 70% (3/15/27) · AEO-08 ≥1 PJM cold alert 65% (3/1/27) · AEO-10 Mead no breach of 1,035 by 12/31 80% · AEO-12 Panama draft ≤47.0 ft Jan–Apr 55% (4/30/27) · AEO-13 SA maize ≤13,958 kt 65% (5/12/27) · AEO-17 RONI OND ≥+2.50 40% (first OND print; NV 1/20/27) · AEO-18 MWD authorizes 12/08 50% (12/11; NV 12/18; the board voted a conditional contribution 12/08 per MWD's release, KB-371, but the registered instrument, Legistar, is now stopped: instrument question with PROME) · AEO-19 FL DJF rain ≥9.78 in 75% (~3/10/27). **RESOLVED:** AEO-14 MISS (12/10, longest AO run 4 days, KB-370); AEO-01 HIT (12/02, KB-355); AEO-15 HIT, AEO-16 MISS (11/19); AEO-04/05/06/09/11 earlier.
+Canonical: `workbook/PREDICTIONS.tsv` (states dated in each row). **OPEN (10):** AEO-02 Niño-3.4 ≥1.5 NDJ 99% (12/31) · AEO-03 1/1/27 ROL ≤+5% 90% (1/15/27) · AEO-07 PJM DJF mean above normal 70% (3/15/27) · AEO-08 ≥1 PJM cold alert 65% (3/1/27) · AEO-10 Mead no breach of 1,035 by 12/31 80% · AEO-12 Panama draft ≤47.0 ft Jan–Apr 55% (4/30/27) · AEO-13 SA maize ≤13,958 kt 65% (5/12/27) · AEO-17 RONI OND ≥+2.50 40% (first OND print; NV 1/20/27) · AEO-18 MWD authorizes 12/08 50% (12/11; NV 12/18; **grades on MWD's Board Summary Report for 12/08, WQ-882 RULED C by Will 15:13 ET 12/10, KB-383**; not posted at 15:14 ET) · AEO-19 FL DJF rain ≥9.78 in 75% (~3/10/27). **RESOLVED:** AEO-14 MISS (12/10, longest AO run 4 days, KB-370); AEO-01 HIT (12/02, KB-355); AEO-15 HIT, AEO-16 MISS (11/19); AEO-04/05/06/09/11 earlier.
 
 ---
 ## OPEN / NEXT — the OWED REGISTER
@@ -87,7 +87,7 @@ Canonical: `workbook/PREDICTIONS.tsv` (states dated in each row). **OPEN (10):**
 |---|---|---|---|
 | 1 | C5 →5 watch on 40/180 each session (low water ENDED recorded 11/27, KB-343); observed Memphis vs the NWPS path and the weekly GTR barge print (re-judged 12/10: C5 3→2, KB-378; →3 line in the matrix) | each session | 🟡 LIVE |
 | 3 | December 24-Month Study: re-grade leg 2 and AEO-10 | ~mid-Dec | OPEN |
-| 4 | Colorado execution watch: ORANGE recorded 12/02 (KB-356); CAP 12/03 (outcome not found by search); MWD 12/08 voted conditional contribution (KB-371; AEO-18 12/11, instrument stopped, grading method with Will as WQ-882, unruled at 12:50 ET 12/10); federal answer 12/10 (no report found by search, KB-379); AZ legislature ~1/11 | 1/1/27 | 🔴 OPEN |
+| 4 | Colorado execution watch: ORANGE recorded 12/02 (KB-356); CAP 12/03 (outcome not found by search); MWD 12/08 voted conditional contribution (KB-371; AEO-18 grades on MWD's Board Summary Report, WQ-882 RULED C 15:13 ET 12/10, KB-383); federal answer 12/10 (no report found by search, KB-379); AZ legislature ~1/11 | 1/1/27 | 🔴 OPEN |
 | 9 | Q3 cat tally: Aon PDF unread; Swiss Re 9M not found | ~Dec | PARTIAL |
 | 10 | Paraná and Yangtze reads (blocked); on PROME's 12/07 list | 12/07 | BLOCKED |
 | 12 | regime: IOD instrument unregistered; CPC 12/10 read (KB-372); next 1/14/27 | 1/14/27 | LIVE |
