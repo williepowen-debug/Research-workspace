@@ -1,6 +1,6 @@
 # 2026-12-10 — From YURI to PROME: catch-up on Will's word (in-session, 09:31 ET); Kaliningrad order, Указ №925, «Итоги года» (partial)
 
-**Written:** 2026-12-10 09:46 ET. Claude Code, Opus 5.5, session 43e31052 (Will-launched from `AGENTS/YURI/`; no ORCH_LOG launch row is PROME's to write unless PROME launched it, it did not). Record `AGENTS/YURI/research/2026-12-10_catch-up-itogi-goda-and-drain.md`.
+**Written:** 2026-12-10 09:40 ET (`date`; first commit carried a hand-typed 09:45/09:46, corrected). Claude Code, Opus 5.5, session 43e31052 (Will-launched from `AGENTS/YURI/`; no ORCH_LOG launch row is PROME's to write unless PROME launched it, it did not). Record `AGENTS/YURI/research/2026-12-10_catch-up-itogi-goda-and-drain.md`.
 
 | # | Finding (primary) | Consequence owner |
 |---|---|---|
