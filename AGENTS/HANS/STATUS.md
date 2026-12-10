@@ -47,7 +47,7 @@ Leg (a) NOT-MET through 12/10: no Aramco, SPA or buyer notice on European alloca
 | EA HICP (Nov) **FLASH** | **3.7e**, core **2.4e**, energy −1.5e m/m, services 3.1e. Published **Tue 12/01** | Eurostat `2-01122026-ap` ✓ primary |
 | CP0722 liquid fuels (`T-15` b) | Oct **−1.5 m/m**, +30.2 y/y; Nov at the final 12/17 | Eurostat `prc_hicp_minr` ✓ primary 12/05 |
 | Next HICP | Nov **final 12/17**; Dec flash **2027-01-06** | Eurostat ✓ |
-| EA Q3 GDP | preliminary +0.4 (`KB-168` retired 12/10: later estimates not read) | TE (secondary) |
+| EA Q3 GDP | **+0.4** q/q (Q2 revised 0.7) | Eurostat `namq_10_gdp` ✓ primary 12/10 (updated 12/09) |
 
 🔴 **FIVE REFUTATIONS OF MY BELOW-CONSENSUS GROWTH LEG (Sept) — the leg is wrong and the ISM-weakness transmission it fed is dead.** → `KB-HANS-067`
 
@@ -119,14 +119,13 @@ Leg (a) NOT-MET through 12/10: no Aramco, SPA or buyer notice on European alloca
 | 51 | **Nov-2026 ECB FSR:** did it update the private-credit exposure figure (`KB-041`–`043`, re-dated to 1/15 on that condition)? | 2027-01-15 |
 | 37 | **`KB-004`** drivers: the HCOB or S&P text; TE's Nov finals name none; S&P refuses this box | 🟠 |
 | 46 | **Spain:** confirm seats at the 12/04 formal count | 🟠 |
-| 38 | Stale with no new print read: `VX-1.08` · `1.09` · `4.07` · `4.09` · `7.07` · `10.07` · `11.03` (#14) | 🟠 |
-| 52 | Re-grade `thesis/KILL_TREE.md` (last 12/02; C-1 FX row now FALSE on the Bund leg) | 🟠 |
+| 38 | Stale with no new print read: `VX-1.08` · `4.07` · `4.09` · `7.07` · `11.03` (#14). Not re-dated without a new print: TIC October and the next FSR are the movers | 🟠 |
 | 5 | 🟡 **UK 10Y basis:** gate ≥5 verified-close pairs; 3 held (`KB-124`) | accrues |
 | 14 | **Split `VX-HANS-11.03`** into German annual outlay + a real EU issuance series | 🟠 |
 | 23 | `ML.tsv` legacy key collision — `C12` guards new ones; not renumbered → `ML-HANS-473` | 🟠 |
 | 22 | Empty-key discriminator is vendor-quirk-dependent — re-verify | **2026-12-19** |
 
-Closed 12/10: **#50** (expired KB facts dispositioned one by one: 9 re-dated with a stated reason, 11 retired or superseded, `KB-262` added) · **#29** (`T-15` (a) re-graded, NOT-MET) · the 12/05 `VX-8.04` ratio item (re-computed 6.27×).
+Closed 12/10: **#50** (expired KB facts dispositioned one by one: 9 re-dated with a stated reason, 11 retired or superseded, `KB-262` added) · **#29** (`T-15` (a) re-graded, NOT-MET) · the 12/05 `VX-8.04` ratio item (re-computed 6.27×) · **#52** kill tree re-graded 12/10 (C-1 FX row FALSE again) · `VX-1.09` and `VX-10.07` refreshed at primary (TIC Sept, Eurostat).
 
 ## TWO-SENTENCE SUMMARY
 
