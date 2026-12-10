@@ -1,0 +1,74 @@
+[
+ {
+  "id": "SIG-W-20261210-006",
+  "slug": "Japan-November-corporate-goods-prices-plus-7-7pct-yy-plus-0-6pct-mm-BOJ-October-revised-up-to-7-4pct-from-7-1pct-import-prices-plus-2-1pct-mm-on-crude-LNG-naphtha-expectations-7-1pct-in-the-X-post-unverified",
+  "title": "Japan's November corporate goods price index (its PPI) +7.7% y/y and +0.6% m/m (Bank of Japan release 08:50 JST 12/10, read); October revised up to +7.4% y/y from a first-published 7.1%; import prices +2.1% m/m in contract currency, led by crude, LNG and naphtha; the X post's 'expectations 7.1%' is unverified and looks like October's first print, not a consensus",
+  "source": "Bank of Japan, Monthly Report on the Corporate Goods Price Index, November 2026 preliminary (boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf), read by a Rule 9 helper 14:2xZ 12/10 (P; y/y values read from the extracted series in column order); Reuters relay of October data via nst.com.my (S); Will's X bookmark @BullTheoryio 2026-12-09T23:50Z",
+  "origin": [
+   "Will's X bookmark (x-bookmark), verified at the issuer"
+  ],
+  "action": [
+   "SAM"
+  ],
+  "info": [
+   "HENRY",
+   "LIQUID",
+   "BOND",
+   "RED"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "context",
+  "confidence": 0.8,
+  "confidence_language": "Headline and m/m read in the BOJ PDF text; the y/y figures sit in a table that extracted as a column dump, read by position, not label; consensus not found",
+  "cluster": "ASIA_CHINA",
+  "cluster_secondary": "INFLATION_TRANSMISSION",
+  "domain": "JAPAN_BOJ",
+  "entities": [
+   "Bank of Japan",
+   "CGPI",
+   "Japan PPI",
+   "import prices"
+  ],
+  "dispatch_note": "verify_research_verdict: CORRECTED-FRAMING (the beat is unverified; the level holds). Rule 9 helper read the BOJ PDF and release index (P); no consensus found at Reuters, Bloomberg, Nikkei or MNI; the only 2026 Reuters relay (S) gives October's first print 7.1% vs a 6.5% median, so the post likely mislabels October as the expectation. 7.7% appears twice earlier in the series, so it may equal an earlier reading rather than set a high (not verified). SAM owns yen and BOJ; USDJPY 161.3 at 09:00 ET 12/10 (vendor), the seventh session near or above 160. Images on the post: a photo of PM Takaichi and a decorative chart, no data. Not a stopped host (boj.or.jp).",
+  "route_origin": "WALTER",
+  "route_summary": "Japan Nov CGPI +7.7% y/y, +0.6% m/m (BOJ); Oct revised 7.4%; 'beat' unverified",
+  "event_window": "open",
+  "body": "# Japan November corporate goods prices +7.7% y/y\n\n**Bank of Japan release, 08:50 JST 12/10 (read by a Rule 9 helper, P):**\n\n| Series | November | October |\n|---|---|---|\n| Domestic corporate goods prices (PPI), y/y | +7.7% | +7.4% revised (first published 7.1%) |\n| Domestic, m/m | +0.6% | +1.0% revised (first published +0.7%, Reuters relay, S) |\n| Import prices, m/m, contract currency | +2.1% (crude, LNG and naphtha contribute +2.46 points) | |\n| Export prices, m/m, contract currency | +0.1% | |\n\n⚠️ The y/y figures were read from the PDF's extracted series by position, not from a labelled table. The yen-basis import y/y could not be assigned reliably and is not carried.\n\n**What the X post gets wrong:** 'Expectations: 7.1%' is not a consensus anyone was found publishing; 7.1% is October's first print. A consensus beat is not established. Whether 7.7% is a record: not found by my search (it appears twice earlier in the series).\n\n**For SAM:** a 7.7% producer-price print with import prices still rising on energy, alongside USDJPY at 161.3 (09:00 ET, vendor). **For HENRY, LIQUID and BOND:** Japan's cost pressure is still rising, not peaking. Context: FT title 'Japan grapples with omni-flation' (card 004 item 6).\n"
+ },
+ {
+  "id": "SIG-W-20261210-007",
+  "slug": "CLAIM-PNC-CEO-Demchak-at-Goldman-conference-Dec-9-some-AI-data-center-contracts-now-pay-only-once-capacity-runs-tied-to-permits-and-power-the-X-post-no-longer-guaranteeing-payment-not-found-in-any-source-read",
+  "title": "CLAIM, framing corrected: PNC CEO Demchak, at the Goldman Sachs financial services conference 10:40 ET 12/9, reportedly said some AI data-center contracts now pay only once computing capacity is running, dependent on permits and power; the X post's 'Big Tech no longer guaranteeing payment' was not found in any source read; reports are secondary paraphrases (no verbatim quote); webcast replay not read",
+  "source": "PNC investor-relations event page (investor.pnc.com, read, P: Demchak and CFO Reilly at the Goldman Sachs Financial Services Conference, 12/9 10:40 ET, webcast replay 30 days); Crypto Briefing 12/9 11:02 ET, Wisevoter 12/9 11:17 ET, TokenPost 12/9 21:12 ET (read, P, paraphrase only); Investing.com snippet (S, stopped host, not opened); Will's X bookmark @PolymarketMoney 2026-12-09T20:38Z",
+  "origin": [
+   "Will's X bookmark (x-bookmark), Rule 9 verify"
+  ],
+  "action": [
+   "GIBBS"
+  ],
+  "info": [
+   "VULCAN",
+   "BROCK",
+   "REGINALD",
+   "RED"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "context",
+  "confidence": 0.45,
+  "confidence_language": "Event confirmed at PNC's own page; the remark itself only in three secondary paraphrases with no verbatim quote and no tier-1 report; the headline's 'guarantee' wording not found",
+  "cluster": "AI_INFRA_CAPEX",
+  "cluster_secondary": "BANK_COLLATERAL",
+  "domain": "BANK_CRE",
+  "entities": [
+   "PNC",
+   "William Demchak",
+   "Goldman Sachs Financial Services Conference",
+   "AI data centers"
+  ],
+  "dispatch_note": "verify_research_verdict: CORRECTED-FRAMING (INDETERMINATE on the exact words). Pay-on-delivery is not the same as a guarantee being withdrawn; no read page says he mentioned hyperscaler guarantees, credit support, tenants or PNC's own exposure (one S snippet says PNC is not part of those structures). GIBBS ACTION because PNC is in its perimeter (Category III) and GIBBS is reading the same conference today (BofA remarks, PROME wake about 10:20 ET); the decisive read is PNC's webcast replay (pnc.com/investorevents), which neither WALTER nor the helper heard. Combination: VULCAN's 12/10 primary read of Anthropic's Nscale contract (pays only as capacity is delivered and accepted; card 005) is the same contract shape. 'Big Tech no longer guaranteeing payment' must not travel as Demchak's words.",
+  "route_origin": "WALTER",
+  "route_summary": "CLAIM: PNC's Demchak says some AI DC contracts pay only on running capacity; 'guarantee' wording not found",
+  "event_window": "open",
+  "body": "# CLAIM: PNC's CEO on AI data-center contract terms\n\n**The X post (@PolymarketMoney, 20:38Z 12/9):** 'PNC CEO warns Big Tech is no longer guaranteeing payment on AI data centers.'\n\n**What can be shown:**\n\n| Point | Grade | Source |\n|---|---|---|\n| Demchak and CFO Robert Reilly spoke at the Goldman Sachs Financial Services Conference, Wed 12/9 10:40 ET; replay on pnc.com/investorevents for 30 days | P | PNC investor-relations page |\n| He said some AI data-center contracts now pay only once computing capacity is running, dependent on permits and power being in place | P, but secondary paraphrase, no verbatim quote | Crypto Briefing 11:02 ET, Wisevoter 11:17 ET, TokenPost 21:12 ET, all 12/9 |\n| Contrast with take-or-pay terms | writers' framing, not his | same |\n| 'No longer guaranteeing payment' / any guarantee or credit-support withdrawal | NOT FOUND in any source read | — |\n| PNC is not part of those structures | S only (Investing.com snippet; stopped host, not opened) | — |\n\nNo tier-1 outlet (Reuters, Bloomberg, CNBC, American Banker) carried the remark in the helper's search. Not found by my search is not disproof.\n\n**For GIBBS:** the replay is the primary; whether he spoke of PNC's own book or the market is open. **For VULCAN and BROCK:** pay-on-delivery shifts construction-period risk from the tenant to the developer and its lenders; the Nscale filings show the same shape (card 005).\n"
+ }
+]

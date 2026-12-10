@@ -1,34 +1,29 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-10T01:27:13Z",
-  "items": 3,
+  "checked_at": "2026-12-10T14:25:37Z",
+  "items": 2,
   "scan": {
-    "checked_at": "2026-12-10T01:24:17Z",
-    "head_checked_at": "2026-12-10T01:24:16Z",
+    "checked_at": "2026-12-10T14:23:17Z",
+    "head_checked_at": "2026-12-10T14:23:17Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 1,
-    "partly_read": 2
+    "fully_read": 2
   },
   "dispositions": {
-    "DISPATCH": 3
+    "DISPATCH": 2
   },
   "follow_ups": [
     {
-      "id": "2130819848154550593",
-      "ref": "BOARD/SIG-W-20261209-016-Nscale-pauses-construction-of-Monarch-Compute-Campus-West-Virginia-for-Anthropic-to-address-project-financing-Nvidia-backstop-talks-stalled-Anyscale-deal-terminated-Bloomberg-Dec-9.md"
+      "id": "2130763918012240317",
+      "ref": "BOARD/SIG-W-20261210-007-CLAIM-PNC-CEO-Demchak-at-Goldman-conference-Dec-9-some-AI-data-center-contracts-now-pay-only-once-capacity-runs-tied-to-permits-and-power-the-X-post-no-longer-guaranteeing-payment-not-found-in-any-source-read.md"
     },
     {
-      "id": "2130811609748832460",
-      "ref": "BOARD/SIG-W-20261209-016-Nscale-pauses-construction-of-Monarch-Compute-Campus-West-Virginia-for-Anthropic-to-address-project-financing-Nvidia-backstop-talks-stalled-Anyscale-deal-terminated-Bloomberg-Dec-9.md"
-    },
-    {
-      "id": "2130815894372733230",
-      "ref": "BOARD/SIG-W-20261209-017-Small-items-X-bookmark-US-options-volume-record-71-5M-contracts-a-day-2026-November-78-2M-Kobeissi-claim-OCC-not-read.md"
+      "id": "2130812418733531463",
+      "ref": "BOARD/SIG-W-20261210-006-Japan-November-corporate-goods-prices-plus-7-7pct-yy-plus-0-6pct-mm-BOJ-October-revised-up-to-7-4pct-from-7-1pct-import-prices-plus-2-1pct-mm-on-crude-LNG-naphtha-expectations-7-1pct-in-the-X-post-unverified.md"
     }
   ],
   "requests": []

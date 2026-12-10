@@ -1,0 +1,21 @@
+{
+  "schema": 2,
+  "staged_at": 1796912597.820264,
+  "items": [
+    {
+      "id": "2130763918012240317",
+      "disposition": "DISPATCH",
+      "read_state": "fully_read",
+      "follow_up": "BOARD/SIG-W-20261210-007-CLAIM-PNC-CEO-Demchak-at-Goldman-conference-Dec-9-some-AI-data-center-contracts-now-pay-only-once-capacity-runs-tied-to-permits-and-power-the-X-post-no-longer-guaranteeing-payment-not-found-in-any-source-read.md",
+      "ask_user": null
+    },
+    {
+      "id": "2130812418733531463",
+      "disposition": "DISPATCH",
+      "read_state": "fully_read",
+      "follow_up": "BOARD/SIG-W-20261210-006-Japan-November-corporate-goods-prices-plus-7-7pct-yy-plus-0-6pct-mm-BOJ-October-revised-up-to-7-4pct-from-7-1pct-import-prices-plus-2-1pct-mm-on-crude-LNG-naphtha-expectations-7-1pct-in-the-X-post-unverified.md",
+      "ask_user": null
+    }
+  ],
+  "stage_id": "2879283e8a2248c8a8bc607b00bfd7af"
+}

@@ -2694,3 +2694,5 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-10T14:03:19Z	SIG-W-20261210-003	WALTER	Nov CPI -0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y (BLS API)	IMMEDIATE	CARL,HENRY	LIQUID,BOND,ORACLE,HOMER,RED	0.95
 2026-12-10T14:05:42Z	SIG-W-20261210-004	WALTER	Small items 12/10 morning: Nscale $45bn (FT), Ukraine $900bn, Rubio, Iran, El Nino, Japan; Cocoa 17.21 ft	ROUTINE		VULCAN,OSPREY,HAWK,FALCON,AEOLUS,CORAL,SAM	0.5
 2026-12-10T14:24:30Z	SIG-W-20261210-005	WALTER	CORRECTION 016: Anthropic termination right on Nscale financing failure not in filings	ROUTINE		VULCAN,BROCK,SHADE,WATT,LIQUID,RED,PROME	0.9
+2026-12-10T14:25:31Z	SIG-W-20261210-006	WALTER	Japan Nov CGPI +7.7% y/y, +0.6% m/m (BOJ); Oct revised 7.4%; 'beat' unverified	PRIORITY	SAM	HENRY,LIQUID,BOND,RED	0.8
+2026-12-10T14:25:31Z	SIG-W-20261210-007	WALTER	CLAIM: PNC's Demchak says some AI DC contracts pay only on running capacity; 'guarantee' wording not found	PRIORITY	GIBBS	VULCAN,BROCK,REGINALD,RED	0.45

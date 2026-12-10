@@ -1147,3 +1147,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-10	MARCO	SIG-W-20261210-001	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: ROUTINE source-access notice, no deadline; no live MARCO session (ListAgents before 05:14Z)	NA	NA		
 2026-12-10	CARL	SIG-W-20261210-003	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: no live CARL session (ListAgents 14:01Z shows PROME only); PROME live, told by SendMessage with a wake recommendation for the CPI row	NA	NA		
 2026-12-10	HENRY	SIG-W-20261210-003	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: no live HENRY session (ListAgents 14:01Z shows PROME only); PROME live, told by SendMessage with a wake recommendation for HEN-66	NA	NA		
+2026-12-10	SAM	SIG-W-20261210-006	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: PRIORITY data, no deadline; SAM not in PROME launch list (PROME 09:04 ET) and DOCKET has a SAM wake row for 12/10; PROME told	NA	NA		
+2026-12-10	GIBBS	SIG-W-20261210-007	NONE	IN-FLIGHT	NO	NOT DOORBELLED: PROME wakes GIBBS about 10:20 ET for the same conference (PROME 09:04 ET); PROME told	NA	NA		
