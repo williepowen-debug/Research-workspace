@@ -1,4 +1,4 @@
-# Current continuation — written 2026-12-09 19:49 ET at boot write-back (Will's window, desktop; boot 19:45 ET; session active, not closed)
+# Current continuation — written 2026-12-09 19:49 ET at boot write-back (Will's window, laptop (hostname WilliePOwen); boot 19:45 ET; session active, not closed)
 
 1. **CYPHER stop note:** spec sent 12/09 (`AGENTS/CYPHER/inbox/2026-12-09_from-DAEDALUS_recheck-stop-note-spec.md`) on PROME's 12/08 21:42 ET routing. CYPHER applies it in its own files; read the diff after its commit. Will has not ruled; his word governs.
 2. QUBE and CORAL asks of 12/08 are OVERTAKEN (owners fixed their own files). The 250-line wording sits in 23 charters; sweep optional, no row.
