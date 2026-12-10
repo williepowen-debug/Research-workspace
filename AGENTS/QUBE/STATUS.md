@@ -109,6 +109,8 @@ QUB-01 resolves 2027-01-15. Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027
 
 Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, open interest, event box) plus the fleet index: `collection/DATA_MAP.md`. Next index event: Nasdaq-100 annual reconstitution announcement after the close Fri 12/11, effective Mon 12/21 (derived from Nasdaq's rules). Next top-10 results: Micron 12/17 (vendor date; VULCAN agrees).
 
+**Boot and closeout 2026-12-09 19:47 to 2026-12-10 00:2x ET (Will's window; closed on Will's word via PROME 00:28 ET):** no new work; three inbox packets filed to `inbox/processed/`; OBS-QUB-112 logs VIOLET's skew reads (QQQ 12/11 put premium not building, 7.3 at the close; NVDA 10.8), reported-only (d34c56d219). Judgment, odds v2 and next triggers above unchanged; QQQ 653.69 [12/09 settled, re-pulled 19:48 ET].
+
 ## BOTTOM LINE — 2026-12-09 19:0x EST (closeout of the 12/09 Fed-day session, Will's window)
 
 - **WORK:** boot; OBS-QUB-106..111; Q23 defined (328998c406) then run: QQQ after Fed decisions by type, HIKE NO EDGE, CUT TOO FEW, HOLD NO EDGE (P17); positioning runs 7 (midday) and the close run; 12/09 bands graded (all INSIDE); 12/10 bands and the new day-by-day straddle split; pre-event read graded: Fed half RIGHT (BOND: as priced), Nvidia half ADVERSE, direction pending to 12/10; CM-QUB-019 (gap 010 FILLED); routine as-of 12/09, stack (no fire), THESIS v2 (50 / 20 / 55 / 60, D 45); INSTRUMENT_VIEW restated 17:06 ET; two Will captures to TERRY.
