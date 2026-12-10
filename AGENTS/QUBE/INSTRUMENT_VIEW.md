@@ -1,32 +1,29 @@
 # QQQ — instrument view for TERRY
 
-**State: LEAN RESTATED 2026-12-09 17:06 ET after the 12/09 close and Nvidia's 10-Q; call, horizon and invalidation unchanged; odds re-anchored 19:0x ET (THESIS v2)** (prior views verbatim in `archive/INSTRUMENT_VIEW_history.md`). Yahoo daily bars, unadjusted, regular session, unless named. Odds are set in `THESIS.md`, restated here.
+**State: UNDER INVALIDATION TEST 2026-12-10 16:3x ET: the 12/10 close is under the range floor; whether the view is wrong waits on the 12/10 high-yield spread (FRED, posts 12/11)** (prior views verbatim in `archive/INSTRUMENT_VIEW_history.md`). Yahoo daily bars, unadjusted, regular session, unless named. Odds are set in `THESIS.md` (v3), restated here.
 
-**Page line (UNSCORED, dated 2026-12-09 17:06 ET):** Still a range of about 640 to 700 to 1/15. QQQ closed 653.69 (+0.61%) after a Fed-day swing to 641.40, filling the last gap under the 200-day. Nvidia filed late with material weaknesses, no restatement: the lower-half lean stays. Wrong: a close under 640 as rates or credit break.
+**Page line (UNSCORED, dated 2026-12-10 16:3x ET):** QQQ fell 3.23% to 632.60, its low of the day, under the 640 floor and the 11/25 higher low. The whole market fell with chips leading, on no new event found. The 640-700 range is broken on the close; it is formally wrong if high-yield spreads widened 12/10. Next floor 608.45.
 
-**Implies.** QQQ still trades as a chip fund (P4, SEEN): chips carried the last 40 minutes (OBS-QUB-110). Fed as priced (BOND 16:09 ET): no net direction, the 10-year down 5 bp. **Nvidia** (10-Q 16:41 ET, 0001045810-26-000101; VULCAN grades it): by the pre-event read's own terms an ADVERSE filing (material weaknesses), so the lower-half lean stays; direction is graded at the 12/10 close. ⚠️ After hours ran the other way: QQQ 640.13–657.80, 655.70 at 17:06 ET; Nvidia 123–137 (thin, not a close). Odds (THESIS v2 on the 12/09 close at ^VXN 28.87): QUB-01 60%; by 12/31 ≤633.93 50% (QUB-02), ≤608.45 20% (QUB-03), ≥672.16 55% (QUB-04); ≤608.45 by 2/25 45% (QUB-05). A filing is rung 4: it sets the regime, it does not move a line. Alternative: Will's, a lower trend (construction TERRY's).
+**Implies.** A broad de-risking day, not the chip-only fall the 12/09 read expected (direction graded RIGHT, mechanism WRONG): SPY -2.93%, RSP -2.75%, SMH -5.11%, Nvidia -5.46%; Treasuries up (10-year 4.93), HYG -0.51%. QUB-02 (a close at or under 633.93) HIT. Odds (THESIS v3 on the 12/10 close at ^VXN 34.14): by 12/31 <=608.45 40% (QUB-03), >=672.16 25% (QUB-04); 1/15 >=650 45% (QUB-01); <=608.45 by 2/25 60% (QUB-05). The stack fired DOWN (3 of 4): QUB-06, a 1/12 close under 632.60, 45% (history 33.7%). Alternative: VIOLET's record reads today's VIX curve inversion as a peak marker; a snap-back toward the flip (~657) is the meaningful other path.
 
-**Horizon.** To 2027-01-15. Box: CPI 12/10 08:30 ET; Nasdaq-100 reconstitution 12/11 (effective 12/21).
+**Horizon.** To 2027-01-15. Box: FRED HY spread 12/11; federal funding lapse 12/11 midnight; Nasdaq-100 reconstitution 12/11 (effective 12/21); December expiry 12/18; QQQ ex-dividend about 12/21-12/22.
 
 **Levels** (descriptive; none is a gate or trigger):
 
 | Level | What | Kind |
 |---|---|---|
-| 692.87 | 50-day average, 12/09 | tracked |
-| 685.88 | 200-day average, 12/09 | tracked |
-| 668.03 / 639.35 | 12/10 straddle band edges (±2.19%), the market's price, written 16:31 ET before the filing | tracked |
-| ~659–660 | QUBE positioning flip, 12/09 close run (proxy) | tracked |
-| 656.64 | 20-day average, 12/09 | tracked |
-| 653.69 | 12/09 close (low 641.40); gap CM-QUB-010 FILLED 12/09 | frozen |
-| 650 | largest put strike (12/09 close run) | tracked |
-| 640 | floor of QUBE's range | frozen |
-| 633.93 | 11/25 higher-low close (line A) | frozen |
-| 608.45 | selloff low close, 11/20 (line B) | frozen |
+| 685.95 / 690.73 | 200-day / 50-day, 12/10 | tracked |
+| ~656-657 | QUBE positioning flip, 12/10 close run (proxy) | tracked |
+| 647.21 / 617.99 | 12/11 straddle band (±2.31%), the market's price | tracked |
+| 640 | old range floor; largest put strike both horizons (12/10 run) | frozen |
+| 632.60 | 12/10 close (low 631.67) | frozen |
+| 627.61-635.77 | 2025-26 resistance zone CM-QUB-005, MET 12/10 | frozen |
+| 608.45 | selloff low close, 11/20 (QUB-03, -05) | frozen |
 
-**Would invalidate it.** Up: closes over the 200-day with chips leading and the 10-year under 5%. Down: a close under 640 on a day the 10-year is over 5.10 or high-yield spreads widen; under 608.45 the range view is wrong. A chip-only break with rates and credit calm is P4, not invalidation, until 608.45.
+**Would invalidate it.** Down: the 12/10 HY OAS above 365 bp (12/09) makes the range view wrong by its own line (close under 640 with spreads widening); any close under 608.45. Up: closes over the 200-day with chips leading and the 10-year under 5%: NOT MET 12/10.
 
-**Unknown.** How the regular session takes the filing, with CPI the same morning; whether options are cheap (VIOLET's). One vendor.
+**Unknown.** The cause of the fall (none found by WALTER); the 12/10 credit print; whether options are cheap (VIOLET's). One vendor.
 
-**Evidence, QUBE's own:** positioning 12/09 close: NEGATIVE gamma, flip ~659–660, walls 680 / 650 (`collection/positioning/2026-12-09_close/`; ⚠️ proxy, flip and sign only). Stack 12/08: 2 of 4 DOWN, no fire.
+**Evidence, QUBE's own:** positioning 12/10 close: NEGATIVE both horizons, flip ~656-657, put wall 640 (QQQ under it), call wall withheld (650-660 vs 680); ⚠️ proxy, flip and sign only. Stack 12/10: FIRE DOWN (REL-QUB-095).
 
-**Research reads used, each the owner's:** VULCAN KB-535 (12/04, NT 10-Q, adverse) stands, filing grade pending; BOND 12/09 16:09 ET (dots as priced); VIOLET 12/09 13:0x ET (skew: Nvidia event priced as size, not direction); HENRY QQQ map 11/19 (flip 668/669), beside, not merged.
+**Research reads used, each the owner's:** VIOLET 12/10 14:35 ET (correlation shock; rates and credit calm); WALTER SIG-W-20261210-009 (no new event); VULCAN 10-Q grade 12/09 and Nscale 12/10 09:18 ET; HENRY QQQ map 11/19, beside, not merged.
