@@ -1,22 +1,25 @@
-# Inbox Processing Receipt — 2026-12-10 09:07 ET (due-row wake D:L1102, PROME session prome-82)
+# Inbox Processing Receipt — 2026-12-10 10:53 ET (housekeeping session, Will's word 10:46 ET, in FERT's own window)
 ## Agent: FERT
 
-Prior receipt (12/09 due-row wake): `git show 87cd343aaf:AGENTS/FERT/inbox/RECEIPT.md`.
+Prior receipt (12/10 09:07 ET, due-row wake D:L1102): `git show 210c762d2c:AGENTS/FERT/inbox/RECEIPT.md`.
 
 ### Signals Processed
-None. The inbox held no packets: only the two standing files (`PROTOCOL.md`, `RECEIPT.md`). No `board_log.tsv` row (nothing consumed).
+| # | Signal File | Action | KB Entries Created | VX/FLOW Changes |
+|---|-------------|--------|-------------------|-----------------|
+| 1 | 2026-12-10_from-DAEDALUS_confirm-read-of-12-10-cpi-wake.md (aaf6b4077d) | INTEGRATE (acted: all three items done) | KB-FERT-180 (ERS December 2 farm income, the item 2 refresh) | FLOW FL-02/03/04/05/06 evidence re-cut (housekeeping, no grade changed); VX none |
 
-Census (`PROME/tools/inbox_census.py FERT`): before (PROME's count 09:02 ET; FERT's 09:03 ET) top-level 2 standing files, WALTER/ 0. After (09:07 ET) top-level 2 standing files, WALTER/ 0.
+Census (`PROME/tools/inbox_census.py FERT`): before (09:28 ET) top-level 3 (2 standing files + 1 packet), WALTER/ 0. After (10:53 ET) top-level 2 standing files, WALTER/ 0. `board_log.tsv` row appended (source INBOX_ROOT).
 
 ### STATUS.md Changes
-- T3 graded: November food at home +0.648% m/m SA index-derived; transmission question stays OPEN; fresh window to Will via PROME. VX-06 ORANGE -> RED on its own band; score held at 2. NFL tender closing moved to 12/15 (Corrigendum No. 2). No threshold, gate letter or score moved.
+- Header: ERS December 2 farm income (2026F net farm income $143.58B, -9.3% vs September forecast; fertilizer spend $39.92B, +16.3% y/y). Situation Tier rewritten shorter (no state change). Kill rail transmission bullet now names WQ-879. BOTTOM LINE rewritten. Rotation: 26,726 B -> 22,775 B, history verbatim to `archive/STATUS_rotated_2026-12-10.md`. One stale cell corrected: Instrument Gaps NOLA row named the 11/25 level as "latest" while the panel carries 12/04.
 
-### Outbox / packets written
-- to-PROME: `PROME/inbox/2026-12-10_from-FERT_due-row-12-10.md`. to-CARL: `AGENTS/CARL/inbox/2026-12-10_from-FERT_november-food-at-home-second-month-above-line.md`. to-HENRY (cc): `AGENTS/HENRY/inbox/2026-12-10_from-FERT_cc-november-food-at-home-second-month-above-line.md`. to-TERRY: `AGENTS/TERRY/inbox/2026-12-10_from-FERT_tradeability-food-at-home-and-india-tender-slip.md`.
+### Outbox Signals Written
+- to-PROME: `PROME/inbox/2026-12-10_from-FERT_housekeeping-12-10.md` (DOCKET L1416 FERT leg done; WQ-879 unchanged).
 
 ### Files Modified
-STATUS.md, inbox/RECEIPT.md, workbook/KB.tsv, workbook/VX.tsv, workbook/TRIGGERS.tsv.
+STATUS.md, board_log.tsv, DATA_ROUTES.md, data/FARM_ECONOMICS.tsv, workbook/KB.tsv, workbook/FLOW.tsv, workbook/TRIGGERS.tsv, inbox/RECEIPT.md; new: archive/STATUS_rotated_2026-12-10.md, archive/TRIGGERS_notes_rotated_2026-12-10.md, research/2026-12-10_housekeeping/ (ERS snapshot + SOURCE_INDEX.md).
 
 ### Skipped / Issues
-- BLS published one-decimal and 12-month food-at-home figures not read: www.bls.gov is on the fleet stop list (12/09). Grade rests on index levels from api.bls.gov (PRIMARY); the result does not depend on rounding.
-- data/FARM_ECONOMICS.tsv still +44d stale per boot.py (outside this session's scope).
+- No score, vector, threshold, gate letter, trigger date or prediction moved.
+- KB group remap went wider than DAEDALUS's item 3: FERTILIZER_P is not in `AGENTS/VOCABULARIES.tsv`, so all 11 rows carrying it were remapped (3 to FOOD_CPI, 8 to PHOSPHATE), not just the two CPI rows named.
+- FLOW.tsv was refreshed, not given a cadence declaration: it stays on boot.py's staleness alarm by choice.

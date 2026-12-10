@@ -1,0 +1,100 @@
+# FERT STATUS rotation — 2026-12-10 (verbatim)
+
+Rotated under read-cap rule 5 (STATUS.md 26,726 B before, 82% of the 32,550 B budget; DAEDALUS confirm-read 2026-12-10 item 1). Each block below is exactly as it stood in `AGENTS/FERT/STATUS.md` at commit 210c762d2c, then was replaced or shortened in the live file. History only, never current. Full prior file: `git show 210c762d2c:AGENTS/FERT/STATUS.md`.
+
+## Header: Last real data refresh (was line 5)
+
+**Last real data refresh:** 2026-12-10 09:05 ET (due-row wake D:L1102, PROME prome-82): **November CPI food at home +0.648% m/m SA** index-derived (324.625 vs 322.535, api.bls.gov PRIMARY; BLS one-decimal not read, rounds to +0.6), T3 graded: window month at or above +0.4, transmission question stays OPEN, fresh window to Will (`KB-FERT-178`); **NFL tender closing moved again, to 12/15** by NFL Corrigendum No. 2 (`KB-FERT-179`, PRIMARY). Prior: 2026-12-09 10:01 ET (due-row wake D:L1379, PROME prome-e4): **DTN 12/09 read** (data wk Nov 30–Dec 4; MAP $1,003, DAP $946; G5 state ABOVE, `KB-FERT-172`); **NFL tender closing moved to 12/10** by NFL Corrigendum No. 1 dated 12/07 (`KB-FERT-171`, PRIMARY); AFC w/e 04.12 (`KB-FERT-173/174/175`); G3 9th re-read NOT FIRED, floor date INFERRED June (`KB-FERT-176`); funding-lapse CONDITIONAL rows (`KB-FERT-177`). Prior STATUS text: `git show 87cd343aaf:AGENTS/FERT/STATUS.md`; older → `archive/STATUS_2026-11-29_snapshot_ROTATED.md`. **Last price refresh:** DTN retail 2026-12-09 (next 12/16); AFC w/e 04.12 (published 12/06–12/07); Green Markets headlines 12/04; Pink Sheet 12/02 (next 1/05/27). `data/FARM_ECONOMICS.tsv` stays at the ERS 9/03 vintage (boot.py flags it +41d).
+
+## Header: Session wall clock (was line 6)
+
+**Session wall clock:** 2026-12-10 09:03 Thursday (boot.py). Due-row wake D:L1102 (Claude Code, Opus 5.5; spawned by PROME prome-82, desktop): T3 November CPI graded, NFL Corrigendum No. 2 found; inbox: no packets (2 standing files). Prior session: 2026-12-09 09:55 Wednesday (due-row wake D:L1379).
+
+## GATE-FERT-G3 paragraph (was line 43)
+
+**GATE-FERT-G3 — NOT FIRED (both legs; 9th re-read 2026-12-09, on review_by 12/09; next 12/16, T10).** Letter: *China 2026 urea export quota revised **DOWN**, OR a guidance floor reimposed **ABOVE prevailing intl FOB***. **Leg 1:** no downward revision found; AFC w/e 04.12 asks only whether China will release an ADDITIONAL quota before India's tender (an up move cannot fire leg 1); Jan–Oct exports **4.92 Mt** (AFC w/e 20.11, `KB-FERT-157`). "3.3 Mt" = China's urea **IMPORT** quota (`KB-FERT-117`). **Leg 2:** no floor reimposition found; China prilled $340–350/mt FOB, about $334–335 into a separate Indian tender, granular $400–405 [AFC w/e 04.12]. `KB-FERT-176`. ⚠️ Absence rests on free sources. **WQ-834 A RULED 2026-12-05:** definition pointer and leg 1 wording approved as FERT proposed (letter home is the GATES cell; returned to PROME 12/05); **leg 2 HELD.** **Floor-setting date check 12/09: narrowed from UNRESOLVED (6/09–9/10) to INFERRED June 2026** — a Chinese fertilizer company's page dated 2026-07-03 (Keyuan, MIRROR) says the $430/$440 non-India floors were set "a few days" after the industry association removed the $660/$670 floors on June 6. If June holds, the drafted leg-2 wording would **not** read as already fired by these floors. One source, own displayed date, no archive copy reachable, and it repeats the 3.3 Mt export-quota mislabel, so it is not settled: leg 2 returns to Will via PROME. ⛔ The $660 floor was lifted in early June; never a live constraint. **Grade for PROME's GATES mirror (review_by 12/09): NOT FIRED, both legs.** Working → `workbook/GATE_GRADES.md` § G3.
+
+## Current Work 12/09 entry (was line 67)
+
+- **12/09 from 09:55 ET (boot.py), due-row wake D:L1379 (PROME prome-e4):** DTN 12/09 read (T4 consumed): **G5 state ABOVE**, MAP $1,003 (`KB-FERT-172`). **NFL tender closing moved to 12/10 11:00 IST** by NFL Corrigendum No. 1 dated 12/07 (`KB-FERT-171`, PRIMARY): FERT-15 not gradeable, no offer opened (T1 re-dated 12/16). AFC w/e 04.12: urea softening, India L1 expected about $360/mt CFR; phosphates softening, Middle East sulfur −$165–190; ammonia firm (`KB-FERT-173/174`); potash triage (`KB-FERT-175`, PROME flagged). **G3 9th re-read NOT FIRED** (T10 consumed); floor-setting date narrowed to INFERRED June 2026 on one MIRROR (`KB-FERT-176`); leg 2 back to Will via PROME. Inbox: PROME's funding-lapse notice acted: T2 (ERS 12/23) and the January CPI reads marked CONDITIONAL (`KB-FERT-177`). Pink Sheet December edition was already read 12/05 (`KB-FERT-166`): nothing new. Combo rows 130/131/132/134 extended. CF $118.96 (vendor quote 12/09 ~10:01 ET, intraday, not a close). No score, vector, threshold or gate letter moved.
+
+## Current Work 12/05 entry (was line 68)
+
+- **12/05 (Saturday catch-up + ruling encode):** Pink Sheet December edition (FERT-14 MISS, rock $130.0); Green Markets 12/04; FALCON Hormuz basis; WQ-834 A encoded (G5 fire-once; G3 leg 2 held).
+
+## Named Blind Spots: potash triage row (was line 93)
+
+| **Potash supply shock** | ⚠️ **FERT owns it at TRIAGE DEPTH ONLY** (Will-ruled 2026-08-18) | KB row + PROME flag. **No deep-dive, no comparison, no trend adjective.** *Live triage cells: DTN retail potash **$507/ton** [wk Nov 30–Dec 4, DTN 12/09]; AFC w/e 04.12: Brazil granular MOP **$360–375/mt CFR**, Pupuk Indonesia 150,000 t standard MOP tender expected marginally above **$400/mt CFR**, BHP Jansen first output mid-2027 (`KB-FERT-175`); AFC w/e 27.11: China 2027 standard MOP import contract **$355/mt CFR** (+$7, concluded 11/20), Brazil granular MOP **$350–375/mt CFR**, SE Asia standard MOP **$360–400/mt CFR**, China port stocks above 5.07 Mt; Nutrien investor day 11/30 (summaries via WALTER): potash output +about 1.3 Mt by 2029, Longview, Washington export hub without FID (`KB-FERT-165`); earlier reads `KB-FERT-158`, `KB-FERT-150`; Pink Sheet potassium chloride granular CFR Brazil **$354.3/mt** [Nov, Pink Sheet 12/02, `KB-FERT-169`].* ✅ CBP's §338 Canada enumeration carries **zero Chapter 31 lines** (`KB-FERT-030`) |
+
+## Situation Tier (rewritten)
+
+**Situation Tier:** 🟠 ELEVATED (phosphate retail level) — **retail MAP $1,003 / DAP $946 [DTN 12/09, wk Nov 30–Dec 4]**: **GATE-FERT-G5 FIRED 11/25, state ABOVE the line** (third read above); next read DTN 12/16. **New 12/10:** November food at home **+0.648% m/m SA** (index-derived; second month in a row at or above +0.4), so the transmission question **cannot close in the Nov–Jan window** and stays OPEN; VX-06 RED on its own band; a fresh end window goes to Will via PROME. India's NFL tender moved **again**, closing **12/15 11:00 IST** (Corrigendum No. 2), no offer yet. Urea kept softening into it: China granular $400–405/mt FOB (−$10), prilled $334–350/mt FOB, Brazil low $440s/mt CFR; AFC expects the tender's lowest offer about **$360/mt CFR** (expectation). Phosphate wholesale softening: India DAP about $880/mt CFR, Middle East December sulfur cut **$165–190/mt** (Qatar $570, Kuwait $530 FOB). Ammonia firm (Tampa $690, NW Europe $800–850/mt CFR). G3 NOT FIRED; the $430/$440 floor now dates to **June** on one source. A federal funding lapse from 12/12 would hold ERS 12/23 (T2 CONDITIONAL) and the December CPI 1/13/27 (T3 CONDITIONAL).
+
+## GATE-FERT-G5 paragraph (fire-once clause shortened to a pointer)
+
+**GATE-FERT-G5 — 🔴 FIRED 2026-11-25; state ABOVE the line at the 2026-12-09 read (print 17).** Letter (home = `workbook/TRIGGERS.tsv` **T4**): *DTN retail **DAP OR MAP > $1,000/ton***, US national average as printed, strictly greater at whole-dollar precision (WQ-351). DTN 12/09 (data wk Nov 30–Dec 4), first-party: **MAP $1,003** (−$1, $3 over), DAP $946 ($54 under). `KB-FERT-172`; working in `workbook/GATE_GRADES.md`. ⛔ Never Pink Sheet $/mt, never NOLA $/st. **Fire-once clause RULED 2026-12-05 (WQ-834 A), encoded at the T4 letter:** the gate fires once; each later DTN print is reported as the state; a print at or below $1,000 does not un-fire it; a re-cross is not a new fire and does not re-send the consequence; re-arms only on Will's word; first-published vintage; the data week dates the observation, the publication date is the grade date. Consequence done 11/25 (CARL, HENRY cc, PROME); not re-sent. Watch-only: **no capital path; any threshold move is Will's.** **Grade for PROME's GATES mirror (review_by 12/09): FIRED, state ABOVE ($1,003, DTN 12/09). Next owner state read: 12/16 DTN.**
+
+## Open Predictions line (resolved detail)
+
+❌ **FERT-14 MISS 12/05** (58%; Pink Sheet urea November $414.4/mt, not above $420.0; Brier 0.336; post-mortem on the row). ✅ FERT-13 HIT 11/25 (55%; MAP $1,004). **OPEN (3):** **FERT-15** 42%, next India tender L1 > $375/mt CFR on either coast, resolve 1/08 (the NFL tender, closing moved to **12/15**, is the candidate; ⚠️ AFC now expects about $360, an expectation, not a grade; FERT's forward view: a MISS is the more likely outcome) · **FERT-16** 40%, DTN anhydrous > $1,050/ton by 12/31 (now $1,011, $39 under, moving down) · **FERT-17** 40%, China calendar-2026 urea exports ≥ 7.0 Mt, resolve 2/15/27 (needs ~2.08 Mt Nov–Dec, `KB-FERT-157`). ❌ FERT-12 MISS 10/14 · ✅ FERT-11 HIT 10/07. Calibration → `workbook/PREDICTIONS_SCOREBOARD.md` (**n=4 resolved, mean Brier 0.306**). ⚠️ **FERT-05** (March charter) is a provisional MISS with its window open to 12/31: final grade after the December CPI (mid-Jan 2027); the boot scan cannot see it. *Letters and post-mortems: `workbook/PREDICTIONS.tsv`.*
+
+## Vector 3 Hormuz row
+
+| 3 | Hormuz transit | **About a third of pre-war traffic on UKMTO's basis** (38–46 transits/day, weeks to 11/18), mostly US-escorted with AIS off; PortWatch's 1–4/day is the AIS-visible slice only [FALCON KB-612, 12/02; ⚠️ the US-facilitated share is a party's number UKMTO cannot verify; no cargo-type split, so fertilizer's share is UNKNOWN]. Urea still exits: eleven non-Iranian urea vessels left Hormuz in November, second-highest month of the conflict [Kpler via AFC w/e 27.11]. **12/04–12/05:** four UKMTO tanker reports at anchor off Fujairah and Dibba, F-16 lost [WALTER 20261205-001/-006]; **no fertilizer price or shipment figure after the events yet** — through 12/04 urea was softer (NOLA low $395–405/st), Tampa ammonia $690 set late November (`KB-FERT-168`). UN fertilizer corridor not activated (`KB-FERT-076`) | 🔴 but **priced** | 3 | Med (BRENT/HAWK own the theater) | via OSPREY/FALCON · AFC w/e 04.12 |
+
+## Vector 6 row (group detail)
+
+| 6 | Food-CPI transmission | **November** food at home **+0.648% m/m SA** index-derived (324.625 vs 322.535, BLS API PRIMARY 12/10; BLS one-decimal not read, rounds to +0.6); NSA +3.06% y/y index-derived. Groups (index-derived): produce +1.45, other food at home +0.95, beverages +0.63, **cereals and bakery +0.50** (Oct 0.0), meats/poultry/fish/eggs +0.35 (beef +1.37, eggs −1.33), dairy −0.67; all items −0.08 (`KB-FERT-178`). October +0.443% (`KB-FERT-138`). ERS **11/24**: FAH 2027 **1.9%** (up from 1.0%), **no input cited** → T2 **NOT FIRING** (`KB-FERT-146`) | 🔴 RED on its own band (≥0.4 ×2 consecutive) — broad, not grain-led; fertilizer causation NOT ESTABLISHED | **2** — HELD: no written rule moves the score | High | T3 Dec CPI **1/13/27** · T2 ERS **12/23** (both CONDITIONAL on the funding lapse, `KB-FERT-177`) |
+
+## Price panel India CFR row
+
+| India CFR, **lowest OFFER per coast** | **$/mt CFR** | Last tender (IPL 1.7 Mt, closed 10/07): **$352.10 east / $356.25 west**, ~410,000 t secured, awarded CFR NOT STATED (`KB-FERT-080`). **Next tender: NFL/UREA/2026-27/02, 1.5 Mt (0.7 East, 0.8 West), issued 11/27; closing MOVED twice: to 12/10 (Corrigendum No. 1, 12/07), then to 12/15 11:00 IST (Corrigendum No. 2, dated 12/09, posted 12/10); offer validity to 12/28, shipment by 2/07/27** (PRIMARY, `KB-FERT-161`, `KB-FERT-171`, `KB-FERT-179`). No offer opened yet. AFC expects L1 about $360 (not a bid) | offers 10/07/26 · corrigendum 12/09/26 | MIRROR (offers) · PRIMARY (tender) |
+
+## Vector 5 India row
+
+| 5 | India import demand | Last tender: IPL 1.7 Mt, offers $352.10 East / $356.25 West CFR (10/07), ~410,000 t secured, **awarded CFR NOT STATED** (`KB-FERT-080`). ⛔ A counter is a bid, not an award. **NFL 1.5 Mt tender** (0.7 East, 0.8 West): closing and technical bid opening **moved to 12/15 11:00 IST** by NFL Corrigendum No. 2 dated 12/09 (No. 1 had moved it to 12/10), offer validity to 12/28, shipment by 2/07/27 (PRIMARY, `KB-FERT-171`, `KB-FERT-179`); no offer opened yet. AFC expects the L1 about **$360/mt CFR** (expectation); Chinese prilled about $334–335/mt FOB into a separate 30,000 t Indian tender. FERT-15 grades on the L1. Re-open line = **G2 = AWARDED CFR > $600/mt** (`EXIT_PROTOCOL.md` §1A) | 🟢 *(level; ~41% below the $600 RED edge)* | 2 — HELD: no stated award price | High | T1 **12/16** |
+
+## Kill rail: transmission bullet
+
+- **Transmission question — OPEN, not a carried prediction.** The ruled window (Nov 2026–Jan 2027, WQ-665 B + WQ-666 A) **can no longer close it: November printed +0.648% index-derived** (`KB-FERT-178`), a window month at or above +0.4. Per the letter FERT brings Will a fresh end window with November's composition (memo 12/10, PROME registers the ask); **no automatic roll**, and until Will rules there is no live close window. Oct +0.443, Nov +0.648: two months at the line, broad (produce, snacks, beef; cereals and bakery +0.50), fertilizer causation not established. ERS 11/24 up but no inputs cited (`KB-FERT-146`).
+
+## Current Work 12/10 09:03 entry
+
+- **12/10 from 09:03 ET (boot.py), due-row wake D:L1102 (PROME prome-82):** T3 consumed: **November food at home +0.648% m/m SA** index-derived (api.bls.gov PRIMARY; one-decimal not read, `www.bls.gov` stopped) → window month at or above +0.4 → **transmission question stays OPEN**; fresh end window returned to Will via PROME (memo). VX-06 ORANGE → RED on its own band; score held at 2; G4 declined, nothing fires (`KB-FERT-178`). **NFL Corrigendum No. 2:** closing 12/15 11:00 IST, validity 12/28, shipment 2/07/27 (`KB-FERT-179`); FERT-15 still OPEN. Inbox: 0 packets (census 2 standing files before and after). Packets: CARL + HENRY (charter transmission route), TERRY (tradeability read). No threshold, gate letter or score moved.
+
+## BOTTOM LINE (prior)
+
+November food at home rose +0.65% on the month (BLS index, released 12/10), the second month in a row at or above the +0.4% line, so the ruled November–January window can no longer close the fertilizer-to-food-price question: it stays open and a fresh end window goes to Will through PROME; the rise is broad (produce, snacks, beef) and fertilizer is not shown to be the cause, though the grain-heavy cereals and bakery group rose this time (+0.5%) after a flat October. Retail MAP is still just above $1,000 a ton ($1,003, DTN week of Nov 30–Dec 4), gate G5 stays fired, and upstream phosphate keeps easing. India's NFL urea tender was pushed again, to 12/15, so FERT-15 has no lowest offer yet. Next wakes: the next FERT wake **12/16** (tender offers, DTN, China), ERS **12/23** and December CPI **1/13/27** if the government stays funded.
+
+## Header line as first rewritten this session
+
+**Last real data refresh:** 2026-12-10 10:47 ET (housekeeping session in FERT's own window, Will's word): **USDA ERS farm income, December 2 release** loaded into `data/FARM_ECONOMICS.tsv` (2026F net farm income $143.58B, −9.3% vs the September forecast; fertilizer spend $39.92B, +16.3% y/y; `KB-FERT-180`, PRIMARY). Prior: 2026-12-10 09:05 ET (due-row wake D:L1102, PROME prome-82): November CPI food at home +0.648% m/m SA index-derived, T3 graded (`KB-FERT-178`); NFL tender closing moved to 12/15 (`KB-FERT-179`). Older header text and the 12/09 and 12/05 work entries: `archive/STATUS_rotated_2026-12-10.md`; full prior file `git show 210c762d2c:AGENTS/FERT/STATUS.md`. **Last price refresh:** DTN retail 2026-12-09 (next 12/16); AFC w/e 04.12 (published 12/06–12/07); Green Markets headlines 12/04; Pink Sheet 12/02 (next 1/05/27); ERS farm income 12/02 (next 2/04/27).
+
+## Vector 2 row
+
+| 2 | **Phosphate tight leg** | Retail DAP **$946** / MAP **$1,003** [DTN 12/09, wk Nov 30–Dec 4], both −$1 to −$2 w/w — **G5 FIRED 11/25, state ABOVE** (third read above $1,000). **Wholesale and inputs softening:** AFC w/e 04.12 processed phosphates 'softening', India DAP about $880/mt CFR, Brazil MAP $830–850/mt CFR; Middle East December sulfur cut **$165–190/mt** (Qatar $570, Kuwait $530 FOB) (`KB-FERT-174`); NOLA DAP barge about $755/st [AFC w/e 27.11]; Pink Sheet rock **$130.0/mt Nov** (from $170.0; ⚠️ single source), Pink Sheet DAP $779.8, NOLA TSP $650–660/st (`KB-FERT-166/167`). **Supply exits persist:** Nutrien White Springs shuts Q2 2027 (`KB-FERT-154`); Mosaic curtailments and South Fort Meade suspended; OCP Q3 EBITDA −85%, Moroccan phosphate exports Jan–Oct −16%; Chinese phosphate plants about 35% of capacity [AFC relays] | 🔴 RED on its own band (VX-02 >1000) *(retail level)* — wholesale and root softening | **3** — HELD: no written rule moves the score | Med | T4 **12/16** · T11 **1/05/27** · T12 **12/31** |
+
+## Vector 8 row
+
+| 8 | European and other production economics | CF 8-K 11/04: an estimated **37%** of Europe's nameplate ammonia capacity "reportedly" offline or reduced in October; about 35% of Trinidad ammonia permanently shutting; Nutrien Trinidad indefinite shutdown 10/05 (Nutrien 6-K). **New (AFC, MIRROR):** Egypt gas supply cut 33% to MOPCO, Abu Qir and EFC (4.82 Mt/yr urea nameplate) and 20% to four others (2.24 Mt/yr); Egypt gas $8.50 → $12.50/MMBtu for ~67% of output; Fertiberia Huelva suspended; TTF ~EUR 85/MWh. ⚠️ Nameplate under a cut is not lost tonnes. Yara 10/22: 25–28% consultants (`KB-FERT-104`). FERT's own margin calc stays withdrawn (`KB-FERT-090`) | 🟡 → curtailment EVIDENCED, wider | 2 — HELD by card | Med | on BRENT gas signal |
+
+## Price panel NOLA urea row
+
+| NOLA granular urea barge FOB | **$/st** | **$395–405, "traded at a low of"** [Green Markets 12/04 headline; 11/25 $410–420]. Intermittent headline levels, not a weekly series. ⚠️ AFC "US/NOLA February barge $455–460 PMT equivalent" (w/e 27.11) is AFC's basis and unit, **not** this $/st FOB benchmark. 🧊 Advanced Turf = FROZEN 8/7 vintage | 12/04/26 | MIRROR headline — Green Markets `KB-FERT-167` |
+
+## Instrument gaps: NOLA row (its "latest" level was stale: 11/25, the panel carries 12/04)
+
+| **NOLA $/st weekly LEVEL (T5)** | **🧊 RETIRED-PENDING-REPLACEMENT — WQ-257, Will 2026-09-26** | Headlines give a level only when quoted (latest $410–420/st, Green Markets 11/25). CME/Barchart/Yahoo refuse this box |
+
+## Named Blind Spots: clean-ammonia row
+
+| Clean-ammonia / ammonia-as-fuel demand | NO OWNER | KB row + PROME flag. Sightings: CF low-carbon premium a little over $20/ton (`KB-FERT-136`); CF to evaluate CO2 capture at Faustina (`KB-FERT-155`) |
+
+## Current Work NEXT bullet
+
+- **⏭ NEXT:** **Tue 12/15** — NFL tender closes and technical bids open 11:00 IST (00:30 ET). **Wed 12/16** — next FERT wake asked (memo 12/09): NFL L1 per coast for FERT-15 (first dated report), DTN (T4, G5 state), China re-read (T10, G3), with the TRADE / EXIT re-look already due (D:L1151). **Wed 12/23** — ERS (T2, CONDITIONAL). **Thu 12/31** — FERT-16 resolves. **Wed 1/13/27** — December CPI (T3, CONDITIONAL; FERT-05 final grade). **Tue 1/05/27** — Pink Sheet January edition (T11; rock leg 2 of 2).
+
+## Vector 1 row
+
+| 1 | **China export regime** | Jan–Oct exports **4.92 Mt**, highest for the period since 2016 [AFC w/e 20.11, MIRROR, `KB-FERT-157`]. CF 8-K 11/04: exports 2–4 Mt above 2025. Floors **not binding**: prilled $334–350/mt FOB, granular $400–405 [AFC w/e 04.12]; 500,000–600,000 t granular at Chinese ports; market asks whether China releases MORE quota before India's tender. G3 9th re-read NOT FIRED (`KB-FERT-176`). Fire path (AFC 10/12, conditional): a domestic urea price rise "could prompt renewed intervention" | 🟢→🟡 supply RETURNED and large | **1** | High | **every wake** (T10 → 12/16) |
+
