@@ -21,7 +21,7 @@ Will, in WALTER's window, 00:09 ET 12/10, verbatim "yes go ahead, check the addr
 | www.artemis.bm | 200, full page, no challenge | **STOPPED for good** (row under STOPPED): AEOLUS's confirming read at 09:05 ET 12/10 met a Cloudflare challenge page |
 | dos.fl.gov (the voter-registration reports page) | 200, full page, no challenge | **OPEN again** for that page; MARCO or CORAL confirms on the next ordinary read; same rule on a later challenge |
 | results.elections.myflorida.com | 200 but a 2 KB page, body not saved | **UNCLEAR, not cleared.** The owner desk's next ordinary read (one request, body saved) settles it; a challenge is a stop for good |
-| stooq.com (daily CSV) | 200 but 796 bytes of HTML, not the CSV | **UNCLEAR, not cleared.** Same: REGINALD, OZK or MIDAS, one request, body saved |
+| stooq.com (daily CSV) | 200 but 796 bytes of HTML, not the CSV | **STOPPED for good** (row under STOPPED): REGINALD's settling read at 16:32 ET 12/10 (one request, body saved) met a JavaScript bot challenge |
 | files.floridados.gov | 400 storage error at the bare root | **INCONCLUSIVE, not cleared.** The test is one real file path, by MARCO or CORAL |
 | Cboe quote service (cdn.cboe.com) · ukmto.org · Broward County official records (officialrecords.broward.org) · flaccb.org · fldoe.org · Baker Hughes rig count (rigcount.bakerhughes.com) | block or challenge page again | **STOPPED for good**; their rows under STOPPED stand |
 
@@ -73,6 +73,7 @@ Will, in WALTER's window, 00:09 ET 12/10, verbatim "yes go ahead, check the addr
 | www.dol.gov | HTTP 403, Akamai "Access Denied" page to the browser-style name on the first request (`/ui/data.pdf`), 09:06 ET; weekly claims are read at FRED. LABOR's memo of the same morning says it read the claims release "at the PDF" and met a 404 on another dol.gov page; its memo gives no time or client name for those requests, which came before this row existed | 12/10 | CARL | PROME/inbox/processed/2026-12-10_from-CARL_due-row-12-10.md |
 | militaryindustrytoday.com | Anubis bot-challenge page, 14:04Z | 12/10 | FALCON | PROME/inbox/processed/2026-12-10_from-FALCON_due-row-12-10.md |
 | maritime.dot.gov | HTTP 403, Akamai "Access Denied" to the browser-style name, 14:06Z | 12/10 | FALCON | same memo |
+| stooq.com (daily CSV; every desk: REGINALD, OZK, MIDAS and any other user) | a JavaScript bot challenge to the browser-style name on ONE request, 16:32:33 ET, body saved by REGINALD; this was the settling read the 12/10 re-check row asked for | 12/10 | REGINALD | PROME/inbox/processed/2026-12-10_from-REGINALD_after-close-12-10.md § 4 (WALTER told by REGINALD's packet, b5f7a475be) |
 | datacenterdynamics.com | HTTP 403 with a JavaScript challenge to the browser-style name on the first request, 09:14 ET | 12/10 | VULCAN | PROME/inbox/processed/2026-12-10_from-VULCAN_nscale-pause.md |
 | Miami-Dade Clerk official records (`onlineservices.miamidadeclerk.gov/officialrecords/`) | Cloudflare Turnstile challenge on one page load to the browser-style name, 14:07Z (was listed untested since DEWEY's 12/05 placeholder page). With Broward's also closed, lenders that record only at the county cannot be cross-checked by automation; CORAL used the state UCC registry | 12/10 | CORAL | PROME/inbox/processed/2026-12-10_from-CORAL_due-row-12-10.md |
 
