@@ -1,6 +1,6 @@
 # BOND Monitor — Credit Primary Market Function
 
-## Current Read — 2026-11-05 (weekly rows extended 2026-11-29: weeks to 11/13, 11/20; HY 377 [11/25], KB-BND-603)
+## Current Read — 2026-11-05 (weekly rows extended 2026-11-29: weeks to 11/13, 11/20; 2026-12-09: week to 12/4; HY 377 [11/25], KB-BND-603, 668)
 
 **October's new-issue market slowed sharply on borrower absence; the week of 11/2 reopened, nearly $10B, including on the 11/5 selloff; no failed deal is established.** HY 348bp [11/5], 2bp below 350. KB-BND-540, 551.
 
@@ -18,6 +18,7 @@
 | 11/13 | not stated; Thu 11/12 'no new bond sales launched or priced' (one day, CAM 280) | not counted | risk aversion 'froze the primary market' that day; HY 320 [11/12]; KB-BND-603 |
 | 11/20 | more than $7B; four deals $3.25B on Thu 11/19; November more than $19B through 11/19 (CAM 281) | not counted | priced through the selloff; HY 352 [11/19] crossed 350; no pulled deal named; KB-BND-603 |
 | 11/27 | no post at 11/29 01:2x ET (Thanksgiving week) | not counted | |
+| 12/4 | $6.4B, three deals 'this week'; December month to date $4.4B; Thu 12/3 'no new bond sales launched' (CAM post 12/4, read 19:0x ET 12/9) | not counted | above the $3B freeze line; no pulled or postponed deal named; 'primary calendar is expected to grow steadily over the next week'; HY 355 [12/04]; written 5 days late (the Friday step was missed); KB-BND-668 |
 
 ⚠️ Limits: the volume column is a repost of Bloomberg, not a census, and posts skip weeks. EDGAR mixes investment grade with high yield and cannot see private 144A issuers. **Pulled deals: not observable from free sources.** Seven candidate 8-Ks were read and all were boilerplate. Absence of a reported failure is not zero failures. Do not grade Bloomberg figures against ICE lines.
 

@@ -2,6 +2,10 @@
 
 Version history for `thesis/THESIS.md`. Newest first. Bump rules: **major (X.0)** = regime change / conviction reversal / channel restructure; **minor (X.Y)** = refinement, threshold update, prediction resolution. Every entry logs old view → new view.
 
+**2026-12-09 maintenance (no version change, v1.2.13 stands):** current evidence legs 1–3, channel rows 1–4 and the prediction-ledger line brought from 12/1 to 12/09: official close 12/09 (2Y/10Y/30Y 4.78/4.92/5.31, bull flattener, KB-BND-667); 12/09 hike to 4.00–4.25% with 2027 dot 4.625 (KB-BND-666); December 3Y and 10Y-R registered clean, counter 3 (KB-BND-652, 655); HY 360 [12/08], three closes above 350; week-to-12/4 issuance $6.4B (KB-BND-668); ledger OPEN 3. No regime, gate, threshold, score or position change. The superseded legs are kept verbatim at `analysis/2026-12-09_checkpoint/THESIS_evidence_legs_as_of_2026-12-01.md`.
+
+---
+
 ## v1.2.13 — 2026-11-05 (**November QRA graded; auction health 4→3**)
 - **Old view → new view:** F1 and F3 were open until the 11/4 QRA → **both NOT FIRED** (`KB-BND-528`): every coupon size unchanged; long-end buybacks stay $6B an op in the same two buckets; the guided $38B→$70B is the 8/19 step carried for a full quarter. The sb0607 reading stands: liquidity support on the letter, yield-reactive in timing, not YCC.
 - **What weakened:** the dated-window ground for rejecting YCC. The step-up outlived its 11/4 end on a new quarterly schedule. F1 has no number; this is a judgement, and a reader using the $70B headline as the size test would disagree.

@@ -1,23 +1,23 @@
 # BOND — Trade Recommendations
 
-**Last Updated:** 2026-12-02 15:0x ET — WQ-814 A written into the credit-equity row · earlier 12/2 — credit-equity row corrected (it read 'Inactive watch 1/5' since the 10/29 move to 2); no gate, position or token change · prior 2026-11-05 — November QRA graded (F1/F3 NOT FIRED), auction health 4→3, WQ-592 decline confirmed at Treasury's statement; no new card, threshold or trade proposal.
+**Last Updated:** 2026-12-09 19:0x ET — 'The view' and 'Next Review' brought from 11/5 to 12/09 (official 12/09 close, the 12/09 hike, December refunding 3Y and 10Y-R clean, HY 360 [12/08], ten of ten buybacks off-the-run), predictions line to OPEN 3; no gate, position, posture or token change · prior 2026-12-02 15:0x ET — WQ-814 A written into the credit-equity row · earlier 12/2 — credit-equity row corrected (it read 'Inactive watch 1/5' since the 10/29 move to 2); no gate, position or token change · prior 2026-11-05 — November QRA graded (F1/F3 NOT FIRED), auction health 4→3, WQ-592 decline confirmed at Treasury's statement; no new card, threshold or trade proposal.
 **Regime:** 🟠 ELEVATED — `thesis/THESIS.md` **v1.2.13** (November QRA graded, auction health 3) (C-36 TWO-PART, ruled 9/1: policy-path channel alive · term premium drove the July delta) · STATUS carries the same. *(This line read "🟡 WATCH escalating · v1.2.3" until 9/29 — a stale header, not a disagreement.)*
 <!-- bond-state: thesis=v1.2.13; regime=C-36-TWO-PART@2026-09-01; gate_a=MET@2026-09-10; rearm=MET@2026-09-23; add=DECLINED@WQ-280; kill=MET-REC@2026-10-01; posture=FLAT@2026-10-30 -->
 
 **Position reconciliation November 2:** WQ-357 RESOLVED (Will 10/29); FORGE 10/30 reconcile shows **TBT ×10 SOLD 10/30** (Will had rebought 5→10 first), no live TBT line. TLT82P closed 10/12. **BOND's duration-short sleeve is FLAT.** WQ280 NO-ADD stands. WQ339 authorized drafting only; WQ360 old put card LAPSED UNAPPROVED October14. USER October20 permits NOT-FIRED ideas through TERRY/Will, not automatic entries; no expiry reminders.
-**Registered predictions:** OPEN 4 (corrected 2026-11-18; this line read OPEN 5 after BND-33 resolved TRUE on 11/9, I′ fired on the 3Y): BND-34 to BND-37, registered 11/5 under WQ-596, in the ledger. Earlier: BND-32 RESOLVED FALSE 10/29 (2s30s steepened +10bp on the 10/28 FOMC vs a 65% non-steepening call); ledger thesis/PREDICTIONS.tsv.
+**Registered predictions:** OPEN 3 (corrected 2026-12-09; this line read OPEN 4 after BND-34 resolved TRUE, recorded 11/25): BND-35 to BND-37, registered 11/5 under WQ-596, resolve 12/17–12/31, in the ledger. Earlier: BND-32 RESOLVED FALSE 10/29 (2s30s steepened +10bp on the 10/28 FOMC vs a 65% non-steepening call); ledger thesis/PREDICTIONS.tsv.
 
 ---
 
-## The view (November 5; dated evidence home `analysis/2026-11-05_catchup/`)
+## The view (December 9; dated evidence homes `analysis/2026-12-09_fomc-curve/`, `analysis/2026-12-08_due-row/`; the 11/5 view is kept at `analysis/2026-12-09_checkpoint/TRADE_view_as_of_2026-11-05.md`)
 
-**Operational letter:** WQ291 kill recommendation remains MET; unusual net inventory is not auction-warehousing proof, funding window UNGRADED, no predictive claim. WQ357 is resolved and the sleeve is flat (TBT sold 10/30, FORGE). Existing NO-ADD stands; a new expression would be a new TERRY card on Will's word.
+**Operational letter:** WQ291 kill recommendation remains MET; unusual net inventory is not auction-warehousing proof, funding window UNGRADED, no predictive claim. The sleeve is flat (TBT sold 10/30, FORGE). Existing NO-ADD stands; a new expression would be a new TERRY card on Will's word.
 
-**Rates:** The 10/28 hawkish-dissent hold bear-steepened the curve (2Y −3, 30Y +7), then 2s30s flattened to 70bp [11/4], steepened to 79bp on the 11/5 selloff and flattened to 75bp on the 11/6 payroll session: 2Y 4.51, 10Y 4.86, 30Y 5.26 [11/6]. No decomposition identifies buyback causation.
+**Rates:** The Fed raised 25bp to 4.00–4.25% on 12/09 and lifted the 2027 median dot to 4.625 (KB-BND-666). The curve rallied into the close: Treasury par 2Y/10Y/30Y 4.78/4.92/5.31 [12/09], −5/−9/−7bp on the day; 2s10s 14bp, 4bp flatter (a bull flattener); 5s30s 53, unchanged; the 10Y fall mostly real yield (KB-BND-667). No decomposition identifies buyback causation.
 
-**Official demand:** Seven of seven F2 buybacks OFF-THE-RUN (11/4 10–20Y: recent share 0.22%, cap filled). Registered 10/21 20Y-R and 10/22 TIPS clean; 10/26 2Y record bid substitution on audit-only grading. F1 and F3 NOT FIRED at the 11/4 QRA (KB-BND-528); WQ-592 RULED B, and Treasury's statement confirms no same-tenor increase (10Y $42B, 30Y $25B). Guidance dropped "at least"; TBAC expects coupon increases later in FY27 (KB-BND-529).
+**Auctions and official demand:** December refunding 3Y (12/07) and 10Y-R (12/08) REGISTERED CLEAN, counter 3 (KB-BND-652, 655); the 30Y-R on 12/10 ($22B, I′ 63.89) is the harder test. Ten of ten stepped-up buybacks OFF-THE-RUN through 12/08; on 12/08 Treasury accepted $0.910B of the $6B cap (KB-BND-661). F1 and F3 NOT FIRED at the 11/4 QRA; next read 2/3/2027.
 
-**Credit:** HY 332 [11/4], 348 [11/5], 2bp under 350; CCC 1356 3-year-window high [10/23], 1320 [11/5]. Upgrade not met, one of four band sessions under VIX 20. October issuance about $15B, week of 11/2 nearly $10B (KB-BND-540, 551); pulled deals not observable. X1 CLOSED/DONT-SIZE stays with its owners.
+**Credit:** HY 360 [12/08], three closes above 350, VX-BND-02 4 (WQ-761 A); CCC 1359, IG 95. Issuance $6.4B in the week to 12/4, no pulled deal named (KB-BND-668). X1 CLOSED/DONT-SIZE stays with its owners.
 
 **Holdings:** none on this thesis. FORGE 10/30 reconcile: TBT ×10 sold 10/30, no live TBT line; TLT82P closed 10/12. BOND executes nothing.
 
@@ -85,7 +85,7 @@
 
 ## Next Review — existing obligations only
 
-- 10/29 7Y `91282CRV5` graded 11/2 AUDIT ONLY: clean (indirect 57.77 vs I′ 57.43, +0.34pp; dealer 9.41; BTC 2.46).
-- ✅ Refunding bars FROZEN 11/2 (`registry/auction_bars/2026-11-09_91282CRW3.json`, `2026-11-10_91282CRX1.json`, `2026-11-12_912810UY2.json`). Grade each print with `--frozen-bars` (Git-root-relative) and the repo `.venv` python (system python lacks numpy, so I′ is not computed there).
-- 11/12–11/17 freeze the 11/18 20Y and 11/19 10Y TIPS bars; 11/19 freeze the month-end 2Y, 5Y and 7Y bars; 2/3/2027 QRA.
+- Thu 12/10 1:00 PM ET: grade 30Y-R `912810UY2` ($22B) with `--frozen-bars AGENTS/BOND/registry/auction_bars/2026-12-10_912810UY2.json` (Git-root-relative) and the repo `.venv` python (system python lacks numpy).
+- 12/17: freeze the 20Y-R 12/22 and 5Y TIPS-R 12/23 bars after Treasury's announcement (CONDITIONAL on a funding lapse from 12/12, KB-BND-659); BND-36 resolves on FR2004 as-of 12/9.
+- 12/31: BND-35 and BND-37 resolve. 2/3/2027: February QRA (F1/F3).
 - Live holdings/approvals remain FORGE/TERRY/PROME records. No expiry-reminder duty under USER October20.
