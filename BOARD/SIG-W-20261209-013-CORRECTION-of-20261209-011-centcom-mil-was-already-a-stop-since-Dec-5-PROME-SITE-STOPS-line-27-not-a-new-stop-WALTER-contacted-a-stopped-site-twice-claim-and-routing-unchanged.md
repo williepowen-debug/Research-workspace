@@ -15,7 +15,7 @@ confidence: 0.95
 confidence_language: "read at the stop list"
 resources: 1
 safety_net: "clear"
-cluster: "IRAN_WAR"
+cluster: "IRAN_HORMUZ"
 domain: "GEOPOLITICS"
 entities: ["CENTCOM", "centcom.mil", "SITE_STOPS"]
 word_count: 98

@@ -13,7 +13,7 @@ confidence: 0.95
 confidence_language: "primary filings read by WALTER; passages quoted; grading is VULCAN's"
 resources: 1
 safety_net: "clear"
-cluster: "AI_INFRA"
+cluster: "AI_INFRA_CAPEX"
 domain: "AI_INFRA"
 entities: ["NVIDIA", "Jen-Hsun Huang", "Megaspeed", "Colette Kress", "PricewaterhouseCoopers", "Ajay K. Puri", "Super Micro Computer"]
 word_count: 517

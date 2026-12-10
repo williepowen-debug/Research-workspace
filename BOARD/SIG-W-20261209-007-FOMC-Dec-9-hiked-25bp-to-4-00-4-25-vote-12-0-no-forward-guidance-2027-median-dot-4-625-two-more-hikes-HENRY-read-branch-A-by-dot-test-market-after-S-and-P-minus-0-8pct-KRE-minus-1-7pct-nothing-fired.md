@@ -13,7 +13,7 @@ confidence: 0.9
 confidence_language: "Fed's own documents as read by the owner HENRY; WALTER did not re-read them; market levels are vendor last trades, not closes"
 resources: 1
 safety_net: "clear"
-cluster: "MONETARY_POLICY"
+cluster: "FED_FRAMEWORK"
 domain: "FED"
 entities: ["FOMC", "Federal Reserve", "HEN-63", "HEN-66", "ZQF27", "ZQG27"]
 word_count: 296

@@ -21,7 +21,7 @@
   "signal_type": "context",
   "confidence": 0.9,
   "confidence_language": "Fed's own documents as read by the owner HENRY; WALTER did not re-read them; market levels are vendor last trades, not closes",
-  "cluster": "MONETARY_POLICY",
+  "cluster": "FED_FRAMEWORK",
   "domain": "FED",
   "entities": [
    "FOMC",

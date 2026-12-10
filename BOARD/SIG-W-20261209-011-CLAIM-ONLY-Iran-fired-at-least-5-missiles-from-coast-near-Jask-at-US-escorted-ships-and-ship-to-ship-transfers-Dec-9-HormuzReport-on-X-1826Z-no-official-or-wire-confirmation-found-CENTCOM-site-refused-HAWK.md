@@ -13,7 +13,7 @@ confidence: 0.2
 confidence_language: "single social aggregator, no named source, no confirmation found; absence is 'not found by my search', not disproof"
 resources: 1
 safety_net: "clear"
-cluster: "IRAN_WAR"
+cluster: "IRAN_HORMUZ"
 domain: "GEOPOLITICS"
 entities: ["Iran", "Jask", "IRGC", "CENTCOM", "Strait of Hormuz", "Gulf of Oman"]
 word_count: 213

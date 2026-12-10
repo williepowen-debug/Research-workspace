@@ -20,7 +20,7 @@
   "signal_type": "claim",
   "confidence": 0.2,
   "confidence_language": "single social aggregator, no named source, no confirmation found; absence is 'not found by my search', not disproof",
-  "cluster": "IRAN_WAR",
+  "cluster": "IRAN_HORMUZ",
   "domain": "GEOPOLITICS",
   "entities": [
    "Iran",
