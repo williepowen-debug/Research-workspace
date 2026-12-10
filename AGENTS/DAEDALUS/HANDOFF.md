@@ -1,4 +1,4 @@
-# DAEDALUS handoff — one current block (rewritten 2026-12-10 11:06 ET, `date`; Will's window, desktop `DESKTOP-BC6EF81`; session of 12/10, still open at this stamp)
+# DAEDALUS handoff — one current block (rewritten 2026-12-10 18:33 ET, `date`, at the 12/10 closeout; Will's window, desktop `DESKTOP-BC6EF81`; session of 12/10 CLOSED)
 
 This page holds ONE block. At each closeout it is rewritten whole and the prior text goes verbatim to `archive/HANDOFF_ARCHIVE_<date>.md`. Dated work and its state live in `STATUS.md`; this page carries what STATUS does not: the order to start in, and standing cautions. Prior block: `archive/HANDOFF_ARCHIVE_2026-12-10.md`.
 
@@ -6,17 +6,19 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 
 | Order | Work | Trigger or date | Where |
 |---|---|---|---|
-| 1 | DONE 12/10 16:30 ET: TERRY's `ledger_sweep.py` check E repaired (today's date matched inside another date), commit 558de732ed | nothing owed; TERRY clears its carried STATUS line at its next session (packet da2682ab0f) | `runs/2026-12-10_CHECK_E_TOKEN_BOUNDARY.md` |
-| 2 | DONE 12/10 18:17 ET: KREW's and QUBE's replies read and verified at their files (KREW 720b8e5c09 items 1 to 4; QUBE 33153d52c8 items 1 and 2) | QUBE item 3 (member list re-pull) after the reconstitution takes effect, about 12/21, the owner's | `upgrades/2026-12-10_KREW_QUBE_ROUTINE_READ.md` |
+| 1 | Run log, the small version: add ONE cell, `not_clean`, to each row `scripts/daedalus_gate.py` appends (it names the steps that were DUE, ADVISORY, BLOCKING or UNKNOWN). Append only: no fold, no read of HEAD, no rewrite, no `--asked-at`. The folding design was built twice on 12/10 and REJECTED twice by independent readers (each ran a case that deleted committed rows) | next session with time for one reader on the diff; not urgent. Do NOT apply `runs/2026-12-10_GATE_RUN_LOG_REWORK.patch`: it is the record of what failed. Decide the header (mixed 6 and 7 cells, or roll the old file to `archive/`) before writing code | `runs/2026-12-10_CLOSEOUT_PROCESS_REVIEW.md` § 8 |
+| 2 | KURA v2 trial: read Runs 22 and 23 at SAM's files, then the three-run report to Will through PROME (bytes read, asks applied and declined, errors caught and introduced, SAM's hand commits). Run 21 proposed no new entry, so the shortened index is untested for duplicates | next HARVEST due 12/17 (`AGENTS/SAM/workbook/KURA_MEMORY.md` ledger) | `upgrades/2026-12-10_SAM_KURA_V2.md` § M5 |
 | 3 | WALTER items D and E LANDED 12/10 with all five items of the read applied (verified at the files). Charter draft v2 for design intent when WALTER marks it READY | when WALTER sends it | `upgrades/2026-12-10_WALTER_WQ849_D_E_DIFF_READ.md` |
 | 4 | Read CYPHER's stop-note diff | after CYPHER's commit (its next wake 12/11) | `AGENTS/CYPHER/inbox/2026-12-09_from-DAEDALUS_recheck-stop-note-spec.md` |
 | 5 | Weekly scorecard, week ending 12/11 | Fri 12/11 | `scripts/scorecard.py --week-ending 2026-12-11`, in a pinned clone; WQ-656 B applies (CRL-15 ungradeable, no Brier); the column-5 rulings parser repair is still owed (D:L290) |
 | 6 | Shared-guard-standard queue | Sat 12/12 (45 days from 10/28) | `sweeps/REGISTRY.tsv` |
-| 7 | Production Review 12 and wiring run 6 | Wed 12/16 | The review record's FIRST line: how many routed upgrades owners applied (Will 12/10); a small number means cutting cadences further. Then: the `3b register questions` run (first under WQ-877 A); banner profiles past their clocks; BOND to 17/35; one independent reader on the four 12/02 profiles (GIBBS, CYPHER, ISHM, YURI); the `BLUEPRINTS/market-agent.md:125` question; the CRU-13 lead. Wiring run 6 is the flag read only: re-read the 11/25 packets' flags at the owners' files; no sample, no percentage |
+| 7 | Production Review 12 and wiring run 6 | Wed 12/16 | Also: the always-owed ledger nudge, two ways forward (`runs/2026-12-10_CLOSEOUT_PROCESS_REVIEW.md` § 7); KREW and QUBE L3 read (both resolved a first call 12/10). The review record's FIRST line: how many routed upgrades owners applied (Will 12/10); a small number means cutting cadences further. Then: the `3b register questions` run (first under WQ-877 A); banner profiles past their clocks; BOND to 17/35; one independent reader on the four 12/02 profiles (GIBBS, CYPHER, ISHM, YURI); the `BLUEPRINTS/market-agent.md:125` question; the CRU-13 lead. Wiring run 6 is the flag read only: re-read the 11/25 packets' flags at the owners' files; no sample, no percentage |
 | 8 | D:L1396 CYPHER cite count | 12/17 | STATUS row |
 | 9 | Next confirm-reads, each on the owner's next closeout: FERT (rotation), OTTO (second clean closeout for L5), BRENT (sizes and REGISTRY dates), AEOLUS (three exit legs), MIDAS (Conf H) | when each closes | `upgrades/2026-12-09_L5_CONFIRM_READS.md`, `upgrades/2026-12-10_FERT_CONFIRM_READ.md` |
 | 10 | Four Production Review queues; KREW and QUBE L3 read: TRIGGERED 12/10 (KRW-01 HIT, QUB-02 HIT, each desk's first resolved call) | L3 read at the 12/16 review; queues 12/26; KRW-02, -03 by 12/31, QUB-01 2027-01-15 | `sweeps/REGISTRY.tsv` |
 | 11 | Harness audit detection date | 2027-01-02 | `last_run` stays 2026-10-04; own 28 optional trims (incl. RAV charter) deferred since 11/12 |
+
+**Closeout habit under test (R1, PROME's free test):** at this and the next two closeouts the STATUS BOTTOM LINE is written fresh inside the closeout, the battery run once after the writing, and every line traceable to the day's `git log`. This closeout is 1 of 3.
 
 ## Waiting on someone else
 

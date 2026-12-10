@@ -1,0 +1,379 @@
+diff --git a/AGENTS/DAEDALUS/design/2026-09-17_DAEDALUS_GATE_SPEC.md b/AGENTS/DAEDALUS/design/2026-09-17_DAEDALUS_GATE_SPEC.md
+index c31ea1ed26..108333b78b 100644
+--- a/AGENTS/DAEDALUS/design/2026-09-17_DAEDALUS_GATE_SPEC.md
++++ b/AGENTS/DAEDALUS/design/2026-09-17_DAEDALUS_GATE_SPEC.md
+@@ -6,7 +6,7 @@
+ 
+ ## 1. What it is, and is not
+ - An ORCHESTRATOR. It invokes the checks the charter already names, each as a direct subprocess (no shell, no pipe), captures each child's **native rc** and log, maps rc → a **class** using that child's OWN documented contract, and writes a receipt. It adds two read-only checks of its own that no child covers (PATTERNS_HOT conservation; STATUS stamped today) and records two declarations (consumer-check scope; rule-declared-this-session).
+-- It does **not** commit, push, regenerate, rotate, or edit any file outside its receipt directory and `runs/GATE_LOG.tsv` (one appended row per real boot or closeout run; since 2026-12-09 the post-push `verify` appends none, because a row written after the push sits in no commit and blocked other sessions' pulls on 12/02 and 12/05; `candidate-verify` never wrote one). Commit and push stay separate, by hand, per root Git Protocol.
++- It does **not** commit, push, regenerate, rotate, or edit any file outside its receipt directory and `runs/GATE_LOG.tsv` (one row per real boot run and one row per closeout, § 4 run log; since 2026-12-09 the post-push `verify` appends none, because a row written after the push sits in no commit and blocked other sessions' pulls on 12/02 and 12/05; `candidate-verify` never wrote one). Commit and push stay separate, by hand, per root Git Protocol.
+ - A green aggregate is not its output. Its output is the per-step table plus a §2 perimeter line.
+ 
+ ## 2. Classes (five, kept distinct — CATO's requirement)
+@@ -30,7 +30,9 @@ VERIFY (post-push): `verify_push.sh "<subject>"` → content check: every path o
+ ## 4. Receipt
+ **October 9 reporting repair:** native child rc is retained. B4/C7 use the existing `--charter-mode explicit` option because the charter now requires explicit root/local reads, including while owner application of READS is pending. A successful read-cap child must emit exactly one final `READ-CAP-RESULT v1` line with mode=agent, desk=DAEDALUS, rc=0, assessed=1 and nonnegative integer rotation_due. Missing, malformed, duplicate or mismatched results are UNKNOWN; additional keys are allowed. Native rc1/2 retain their previous class mappings. All actionable warning blocks, including indented continuations, survive in receipt findings and console without line-count or 160-character clipping; only secondary context is capped. Git fetch failure names its actual error and labels ahead/behind CACHED, preserving the foreign-dirty pull hold. Dated sweep obligations use Eastern dates: today is DUE TODAY, earlier is RESOLVE_BY PASSED; the due rc remains 1.
+ 
+-`<receipt-dir>/<UTC-stamp>_<mode>.json` + `logs/<step>.txt`. Fields: mode · ts · HEAD · **fingerprint** (sha256 over HEAD + `git diff HEAD -- AGENTS/DAEDALUS scripts` + sorted untracked list under AGENTS/DAEDALUS + sha256 of the runner file) · steps[] {id, name, cmd, rc, class, reason, log, finding lines} · counts by class · perimeter line. `verify-receipt <path>` recomputes the fingerprint: `VALID` or `INVALIDATED (head|tree|runner changed)`. Default receipt-dir = the session scratchpad (`$CLAUDE_SCRATCHPAD` or `/tmp/claude-1000/daedalus-gate/`); receipts are NOT committed — the one-row `runs/GATE_LOG.tsv` append is the committed trace (date · mode · HEAD7 · rc · counts · receipt sha8).
++`<receipt-dir>/<UTC-stamp>_<mode>.json` + `logs/<step>.txt`. Fields: mode · ts · HEAD · **fingerprint** (sha256 over HEAD + `git diff HEAD -- AGENTS/DAEDALUS scripts` + sorted untracked list under AGENTS/DAEDALUS + sha256 of the runner file) · steps[] {id, name, cmd, rc, class, reason, log, finding lines} · counts by class · perimeter line. `verify-receipt <path>` recomputes the fingerprint: `VALID` or `INVALIDATED (head|tree|runner changed)`. Default receipt-dir = the session scratchpad (`$CLAUDE_SCRATCHPAD` or `/tmp/claude-1000/daedalus-gate/`); receipts are NOT committed — the `runs/GATE_LOG.tsv` row is the committed trace.
++
++**Run log (2026-12-10, Will "okay go ahead" 18:20 ET on `runs/2026-12-10_CLOSEOUT_PROCESS_REVIEW.md` R3, with PROME's read 9007819740).** Eleven tab-separated cells: `date_utc · mode · head · rc · counts · receipt_sha8 · not_clean · attempts · first_attempt_utc · earlier_attempts · asked_at`. `not_clean` names every step whose class was DUE, ADVISORY, BLOCKING or UNKNOWN (`C3:DUE,C7:BLOCKING`; `-` when none). A closeout has ONE row: a repeat closeout run made before the log is committed replaces the earlier attempt's row and keeps the attempt count, the first attempt's stamp, and each earlier attempt's rc and not-clean steps in order (`rc1[C7:BLOCKING] > rc0[C3:DUE]`). "Before the commit" is decided against HEAD's copy of the log: rows HEAD holds are never touched; uncommitted rows of other modes are kept; a working log that does not extend HEAD's copy line for line is not folded (the row is appended and the run says so). A closeout run made after its row was committed starts a new row at attempt 1: the count is of attempts before the commit. `asked_at` is DECLARED (`--asked-at HH:MM`, Eastern, from the prompt hook's clock line), `-` when not given; with the time of the commit that carries the row it gives ask-to-push time. Rows through 2026-12-10 (six cells, one per attempt) are kept verbatim in `archive/GATE_LOG_2026-09-18_to_2026-12-10.tsv`.
+ 
+ ## 5. Acceptance set — each item names its drill; §3(a)/(b)/(e) real cases named by path
+ | # | Requirement (CATO) | Drill | Expected |
+diff --git a/AGENTS/DAEDALUS/scripts/daedalus_gate.py b/AGENTS/DAEDALUS/scripts/daedalus_gate.py
+index 9c37b64f6e..44c04acabe 100644
+--- a/AGENTS/DAEDALUS/scripts/daedalus_gate.py
++++ b/AGENTS/DAEDALUS/scripts/daedalus_gate.py
+@@ -8,7 +8,9 @@ It ORCHESTRATES. Each child runs as a direct subprocess (list argv, no shell, no
+ CHECK_STANDARD §14(b)), its NATIVE rc is kept, and rc → class uses THAT child's own
+ documented contract. It never commits, pushes, regenerates or rotates. It writes only:
+   · a receipt JSON + per-step logs in the receipt dir (scratchpad; not committed)
+-  · one appended row in AGENTS/DAEDALUS/runs/GATE_LOG.tsv (the committed trace) — boot and closeout only;
++  · one row in AGENTS/DAEDALUS/runs/GATE_LOG.tsv (the committed trace) — boot and closeout only. A closeout
++    has ONE row: a repeat run before the commit replaces the earlier attempt's row and carries the attempt
++    count, the first attempt's stamp and what each earlier attempt found (2026-12-10);
+     the post-push `verify` and `candidate-verify` write no tree file (2026-12-09)
+ 
+ Classes (kept distinct — DUE is neither clean nor failed):
+@@ -715,6 +717,117 @@ def verify_candidate(path, root, review=None, commit=None, delivery=False):
+ 
+ 
+ # ---------------------------------------------------------------- runner
++# ---------------------------------------------------------------- run log (2026-12-10, Will "okay go ahead" 18:20 ET)
++# Before this date the log held one row per ATTEMPT with class counts only. Reviewing 146 closeout rows, it
++# could not say which check had blocked (runs/2026-12-10_CLOSEOUT_PROCESS_REVIEW.md F4), and repeat runs made
++# a fifth of this desk's commits. Now: every row names the steps that were not clean, and a closeout has one
++# row. A repeat closeout run made before the commit REPLACES the earlier attempt's row and keeps its facts:
++# the attempt count, the first attempt's stamp, and each earlier attempt's rc and not-clean steps (PROME's
++# read 9007819740: the attempt count is evidence, never drop it). "Before the commit" is decided against
++# HEAD's copy of the log: rows HEAD already holds are never touched. A working log that does not extend
++# HEAD's copy is not folded; the row is appended and the run says so.
++LOG_COLUMNS = ("date_utc", "mode", "head", "rc", "counts", "receipt_sha8",
++               "not_clean", "attempts", "first_attempt_utc", "earlier_attempts", "asked_at")
++LOG_HEADER = "\t".join(LOG_COLUMNS) + "\n"
++NOT_CLEAN_CLASSES = (DUE, ADVISORY, BLOCKING, UNKNOWN)
++
++# Rework after the independent read of 2026-12-10 (REJECT, six findings; runs/2026-12-10_CLOSEOUT_PROCESS_REVIEW.md § 8).
++# The log is handled as BYTES. Bytes HEAD holds are never rewritten: an ordinary write is an append, and the
++# one rewrite (folding uncommitted attempts) rebuilds the file as HEAD's exact bytes + the kept uncommitted
++# lines + the new row, through a temporary file and an atomic replace. Folding needs every condition to hold;
++# on any doubt (git cannot read HEAD, the file does not extend HEAD's copy, a carriage return or undecodable
++# byte in the uncommitted part, a missing final newline) nothing is folded and the row is appended.
++
++
++def committed_log(root):
++    """HEAD's copy of the run log as bytes: b'' ONLY when HEAD resolves and holds no such file; None whenever
++    git cannot say, a HEAD that does not resolve included (fail closed: None means do not fold)."""
++    try:
++        git = lambda *a: subprocess.run(["git", "-C", root, *a], stdout=subprocess.PIPE, stderr=subprocess.PIPE)  # noqa: E731
++        if git("rev-parse", "-q", "--verify", "HEAD^{commit}").returncode != 0:
++            return None
++        tree = git("ls-tree", "HEAD", "--", CANDIDATE_LOG)
++        if tree.returncode != 0:
++            return None
++        if not tree.stdout.strip():
++            return b""
++        show = git("show", "HEAD:" + CANDIDATE_LOG)
++        return show.stdout if show.returncode == 0 else None
++    except OSError:
++        return None
++
++
++def log_cell(value):
++    """One cell: no tab, carriage return or newline can reach the file from any caller."""
++    return re.sub(r"[\t\r\n]+", " ", str(value)).strip() or "-"
++
++
++def write_log_row(root, mode, stamp, head, rc, summary, rsha, results, asked_at=None):
++    """Write this run's row. Returns (path, attempts, notes). Raises OSError when the log cannot be written."""
++    lp = os.path.join(root, CANDIDATE_LOG)
++    not_clean = ",".join(f"{r['id']}:{r['class']}" for r in results if r["class"] in NOT_CLEAN_CLASSES)
++    cur = b""
++    if os.path.exists(lp):
++        with open(lp, "rb") as f:
++            cur = f.read()
++    attempts, first, earlier, asked, notes, fold = 1, stamp, [], None, [], None
++    if cur and cur.split(b"\n", 1)[0] + b"\n" != LOG_HEADER.encode():
++        notes.append("the log's first line is not the current 11-column header; row appended under it as found")
++    if mode == "closeout" and cur:
++        base = committed_log(root)
++        refuse = None
++        if base is None:
++            refuse = "git could not read HEAD's copy of the log"
++        elif not cur.startswith(base) or (base and not base.endswith(b"\n")) or not cur.endswith(b"\n"):
++            refuse = "the working log does not extend HEAD's copy line for line"
++        else:
++            tail = cur[len(base):]
++            try:
++                lines = tail.decode("utf-8").split("\n")[:-1]
++            except UnicodeDecodeError:
++                lines, refuse = [], "the uncommitted part of the log is not valid UTF-8"
++            if refuse is None and "\r" in tail.decode("utf-8"):
++                refuse = "the uncommitted part of the log holds a carriage return"
++        if refuse:
++            notes.append(f"attempts NOT folded: {refuse}; this row is appended and counts as attempt 1")
++        else:
++            keep, prior = [], []
++            for line in lines:
++                cells = line.split("\t")
++                (prior if len(cells) >= 6 and cells[1] == "closeout" else keep).append(line)
++            for line in prior:
++                cells = line.split("\t") + [""] * len(LOG_COLUMNS)
++                attempts += int(cells[7]) if re.fullmatch(r"[1-9][0-9]{0,5}", cells[7]) else 1
++                if cells[9] not in ("", "-"):
++                    earlier.append(cells[9])
++                earlier.append(f"rc{cells[3]}[{cells[6] or '?'}]")
++                first = min(first, cells[8] or cells[0])
++                if asked is None and cells[10] not in ("", "-"):
++                    asked = cells[10]
++            if prior:
++                fold = cur[:len(base)] + "".join(line + "\n" for line in keep).encode("utf-8")
++    if asked is not None and asked_at is not None and log_cell(asked_at) != asked:
++        notes.append(f"asked_at {log_cell(asked_at)} differs from the first attempt's {asked}; the first is kept")
++    row = ("\t".join(log_cell(c) for c in (stamp, mode, head[:9] if head else "?", rc, summary, rsha, not_clean, attempts,
++                                           first, " > ".join(earlier), asked if asked is not None else asked_at))
++           + "\n").encode("utf-8")
++    if fold is not None:
++        fd, tmp = tempfile.mkstemp(dir=os.path.dirname(lp), prefix=".GATE_LOG.", suffix=".tmp")
++        try:
++            with os.fdopen(fd, "wb") as f:
++                f.write(fold + row)
++            os.replace(tmp, lp)
++        except OSError:
++            if os.path.exists(tmp):
++                os.unlink(tmp)
++            raise
++    else:
++        lead = b"" if not cur or cur.endswith(b"\n") else b"\n"
++        with open(lp, "ab") as f:
++            f.write((LOG_HEADER.encode() if not cur else lead) + row)
++    return lp, attempts, notes
++
++
+ def run(mode, steps, ctx, receipt_dir, log_row=True):
+     root = ctx["root"]
+     os.makedirs(os.path.join(receipt_dir, "logs"), exist_ok=True)
+@@ -772,13 +885,16 @@ def run(mode, steps, ctx, receipt_dir, log_row=True):
+         print("  ❓ fingerprint unavailable (git unreadable) — receipt cannot be re-verified; rc raised to 2")
+         rc = 2
+     if log_row:
+-        lp = os.path.join(root, AGENT_DIR, "runs", "GATE_LOG.tsv")
+-        new = not os.path.exists(lp)
+-        with open(lp, "a", encoding="utf-8") as f:
+-            if new:
+-                f.write("date_utc\tmode\thead\trc\tcounts\treceipt_sha8\n")
+-            f.write(f"{stamp}\t{mode}\t{head[:9] if head else '?'}\t{rc}\t{summary}\t{rsha}\n")
+-        print(f"  logged: {lp} (the only tree write this runner makes)")
++        try:
++            lp, attempts, notes = write_log_row(root, mode, stamp, head, rc, summary, rsha, results,
++                                                getattr(ctx.get("args"), "asked_at", None))
++            print(f"  logged: {lp} (the only tree write this runner makes)"
++                  + (f" — attempt {attempts} of this closeout, one row" if mode == "closeout" else ""))
++            for note in notes:
++                print(f"  ⚠️  run log: {note}")
++        except OSError as e:
++            print(f"  ❓ run log NOT written ({e}) — the committed trace of this run is missing; rc raised to 2")
++            rc = 2
+     return rc
+ 
+ 
+@@ -1320,6 +1436,166 @@ def candidate_selftest():
+     return 1 if failures else 0
+ 
+ 
++# ---------------------------------------------------------------- run-log selftest (2026-12-10; disposable repository)
++def run_log_selftest(py):
++    import contextlib
++    import io
++    fails = []
++    fx = lambda code, text: [py, "-c", f"import sys; print({text!r}); sys.exit({code})"]  # noqa: E731
++    clean = child_step("T0", "clean child", fx(0, "ok"), {0: CLEAN, 1: BLOCKING, 2: UNKNOWN})
++    due = child_step("T1", "DUE child", fx(1, "DUE: x"), {0: CLEAN, 1: DUE, 2: UNKNOWN})
++    block = child_step("T3", "blocking child", fx(1, "bad"), {0: CLEAN, 1: BLOCKING, 2: UNKNOWN})
++    with tempfile.TemporaryDirectory() as td:
++        repo = os.path.join(td, "repo")
++        os.makedirs(os.path.join(repo, AGENT_DIR, "runs"))
++        git = lambda *a: subprocess.run(["git", "-C", repo, *a], check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)  # noqa: E731
++        subprocess.run(["git", "init", "-q", "-b", "master", repo], check=True)
++        git("config", "user.email", "t@t"); git("config", "user.name", "t")
++        open(os.path.join(repo, AGENT_DIR, "f.txt"), "w").write("a\n")
++        git("add", "-A"); git("commit", "-q", "-m", "init")
++        lp = os.path.join(repo, CANDIDATE_LOG)
++
++        class Args:
++            candidate = None; asked_at = None
++        ctx = {"root": repo, "today": "2026-01-01", "args": Args()}
++
++        def go(mode, steps):
++            buf = io.StringIO()
++            with contextlib.redirect_stdout(buf):
++                rc = run(mode, steps, ctx, os.path.join(td, "rcpt"))
++            return rc, buf.getvalue()
++
++        def rows():
++            lines = open(lp, encoding="utf-8").read().split("\n")
++            return lines[0], [l.split("\t") for l in lines[1:] if l]
++
++        checks = [0]
++
++        def want(ok, label):
++            checks[0] += 1
++            if not ok:
++                fails.append("run log: " + label)
++
++        Args.asked_at = "21:21"
++        rc, _ = go("closeout", [clean, block])
++        head, rs = rows()
++        want(head == LOG_HEADER.rstrip("\n"), "new file starts with the 11-column header")
++        want(len(rs) == 1 and len(rs[0]) == 11, "first attempt writes one 11-cell row")
++        want(rc == 1 and rs[0][3] == "1" and rs[0][6] == "T3:BLOCKING", f"★ the row NAMES the blocking step, got {rs[0][6:7]}")
++        want(rs[0][7] == "1" and rs[0][8] == rs[0][0] and rs[0][9] == "-" and rs[0][10] == "21:21", "attempt 1: first stamp is its own, no earlier attempts, asked_at kept")
++        first_stamp = rs[0][0]
++        Args.asked_at = None
++        import time
++        time.sleep(1.1)  # stamps are to the second: without this the first-stamp check passes on equal stamps
++        go("boot", [clean])
++        rc, out = go("closeout", [clean, due])
++        head, rs = rows()
++        co = [r for r in rs if r[1] == "closeout"]
++        want(len(co) == 1, f"★ a repeat closeout run before the commit leaves ONE closeout row, got {len(co)}")
++        want(len([r for r in rs if r[1] == "boot"]) == 1, "an uncommitted boot row is kept, not folded")
++        want(rc == 0 and co[0][3] == "0" and co[0][6] == "T1:DUE", "the row carries the LAST attempt's rc and its owed step")
++        want(co[0][7] == "2" and co[0][8] == first_stamp and co[0][0] > first_stamp,
++             "★ attempt count 2 and the FIRST attempt's stamp survive beside a later row stamp")
++        want(co[0][9] == "rc1[T3:BLOCKING]", f"★ what the earlier attempt found survives, got {co[0][9]!r}")
++        want(co[0][10] == "21:21", "asked_at carries forward from the first attempt")
++        want("attempt 2 of this closeout" in out, "the console says which attempt this is")
++        go("closeout", [clean])
++        head, rs = rows()
++        co = [r for r in rs if r[1] == "closeout"]
++        want(len(co) == 1 and co[0][7] == "3" and co[0][6] == "-" and co[0][9] == "rc1[T3:BLOCKING] > rc0[T1:DUE]",
++             f"three attempts fold in order; a fully clean last attempt prints '-', got {co[0][6:10] if co else co}")
++        git("add", "-A"); git("commit", "-q", "-m", "closeout")
++        committed = open(lp, encoding="utf-8").read()
++        rc, _ = go("closeout", [clean, due])
++        after = open(lp, encoding="utf-8").read()
++        head, rs = rows()
++        want(after.startswith(committed), "★ rows HEAD already holds are never rewritten")
++        want(len([r for r in rs if r[1] == "closeout"]) == 2 and rs[-1][7] == "1" and rs[-1][9] == "-",
++             "a closeout after the commit is a new row, attempt 1")
++        # a working log that does not extend HEAD's copy: refuse to fold, append, say so
++        open(lp, "w", encoding="utf-8").write(LOG_HEADER + after.split("\n")[-2] + "\n")
++        before_lines = open(lp, encoding="utf-8").read().count("\n")
++        rc, out = go("closeout", [clean])
++        want(open(lp, encoding="utf-8").read().count("\n") == before_lines + 1 and "attempts NOT folded" in out,
++             "★ a log that does not extend HEAD's copy is appended to, never folded, and the run says so")
++        # ---- cases from the independent read of 2026-12-10 (each was a defect of the first version)
++        raw = lambda: open(lp, "rb").read()  # noqa: E731
++        git("checkout", "-q", "--", CANDIDATE_LOG)
++        held = raw()
++        head_file = os.path.join(repo, ".git", "HEAD")
++        saved = open(head_file, "rb").read()
++        open(head_file, "wb").write(b"garbage\n")
++        try:
++            rc, out = go("closeout", [clean])
++        finally:
++            open(head_file, "wb").write(saved)
++        want(raw().startswith(held) and raw().count(b"\n") == held.count(b"\n") + 1 and "attempts NOT folded" in out,
++             "★★ git cannot read HEAD: committed rows stay byte for byte, the row is appended, the run says so")
++        git("checkout", "-q", "--", CANDIDATE_LOG)
++        open(lp, "wb").write(held.rstrip(b"\n"))
++        git("add", "-A"); git("commit", "-q", "-m", "log without final newline")
++        held = raw()
++        rc, out = go("closeout", [clean])
++        want(raw().startswith(held + b"\n") and raw().count(b"\n") == held.count(b"\n") + 2
++             and all(len(l.split(b"\t")) in (6, 11) for l in raw().split(b"\n") if l),
++             "★ a committed log with no final newline: the new row goes on its OWN line, no glued row")
++        open(lp, "wb").write(held.replace(b"\n", b"\r\n") + b"\r\n")
++        git("add", "-A"); git("commit", "-q", "-m", "CRLF log")
++        held = raw()
++        go("boot", [clean])
++        rc, out = go("closeout", [clean])
++        want(raw().startswith(held) and b"\r\n" in raw(), "★ a CRLF log keeps every committed line ending (boot and closeout)")
++        go("closeout", [clean])
++        want(raw().startswith(held), "a repeat closeout on a CRLF log still rewrites no committed byte")
++        open(lp, "wb").write(LOG_HEADER.encode())
++        git("add", "-A"); git("commit", "-q", "-m", "fresh log")
++        open(lp, "ab").write(b"20260101T000000Z\tcloseout\tabc\t0\t\xff\xfe bad bytes\tdeadbeef\n")
++        held = raw()
++        rc, out = go("closeout", [clean])
++        want(raw().startswith(held) and "not valid UTF-8" in out, "invalid UTF-8 in an uncommitted row: no crash, no fold, appended")
++        git("checkout", "-q", "--", CANDIDATE_LOG)
++        open(lp, "ab").write(b"20260101T000000Z\tcloseout\tabc\t0\tCLEAN 1\tdeadbeef\r\n")
++        held = raw()
++        rc, out = go("closeout", [clean])
++        want(raw().startswith(held) and "carriage return" in out, "an uncommitted row with a carriage return is not folded")
++        for bad in ("\u00b2", "0", "-3", "9999999"):
++            git("checkout", "-q", "--", CANDIDATE_LOG)
++            open(lp, "ab").write(("20260101T000000Z\tcloseout\tabc\t0\tCLEAN 1\tdeadbeef\t-\t" + bad + "\t20260101T000000Z\t-\t-\n").encode())
++            rc, out = go("closeout", [clean])
++            head, rs = rows()
++            want(len(rs) == 1 and rs[0][7] == "2", f"an attempts cell of {bad!r} counts as one attempt, no crash, got {rs[-1][7:8]}")
++        git("checkout", "-q", "--", CANDIDATE_LOG)
++        Args.asked_at = "20:00"
++        go("closeout", [clean])
++        Args.asked_at = "20:45"
++        rc, out = go("closeout", [clean])
++        head, rs = rows()
++        want(rs[-1][10] == "20:00" and "the first is kept" in out, "a later asked_at never silently replaces the first; the run says so")
++        Args.asked_at = None
++        git("checkout", "-q", "--", CANDIDATE_LOG)
++        write_log_row(repo, "boot", "20260101T000000Z", "abc", 0, "CLEAN\t1", "dead\nbeef", [], "a\tb")
++        head, rs = rows()
++        want(len(rs) == 1 and len(rs[0]) == 11, f"a tab or newline in any cell cannot change the cell count, got {len(rs[0]) if rs else rs}")
++        git("checkout", "-q", "--", CANDIDATE_LOG)
++        open(lp, "wb").write(b"date_utc\tmode\thead\trc\tcounts\treceipt_sha8\n")
++        rc, out = go("boot", [clean])
++        want("not the current 11-column header" in out, "an old 6-column header is reported, not silently written under")
++        os.unlink(lp)
++        os.makedirs(lp)
++        rc, out = go("closeout", [clean])
++        want(rc == 2 and "run log NOT written" in out, "★ an unwritable log path: no exception, the run returns rc 2 and says the trace is missing")
++        os.rmdir(lp)
++        # a legacy 6-cell uncommitted closeout row folds as one attempt
++        git("checkout", "-q", "--", CANDIDATE_LOG)
++        open(lp, "a", encoding="utf-8").write("20260101T000000Z\tcloseout\tabc\t2\tUNKNOWN 1\tdeadbeef\n")
++        go("closeout", [clean])
++        head, rs = rows()
++        want(rs[-1][7] == "2" and rs[-1][8] == "20260101T000000Z" and rs[-1][9] == "rc2[?]",
++             f"a legacy 6-cell attempt row folds as one attempt with unknown steps, got {rs[-1][7:10]}")
++        print(f"RUN-LOG SELFTEST: {checks[0]} checks, {len(fails)} failed")
++    return fails
++
++
+ # ---------------------------------------------------------------- selftest (fixture-driven; never touches real files)
+ def selftest():
+     fails = []
+@@ -1404,6 +1680,7 @@ def selftest():
+         bad = vreg["V2"].fn(ctx)
+         if bad[0] != BLOCKING:
+             fails.append(f"A12: diverged origin should be BLOCKING, got {bad[:2]}")
++    fails += run_log_selftest(py)
+     # First real run 2026-09-17: the hot-conservation regex missed PAT-074b (letter-suffixed ID) and this
+     # selftest verified receipts against the CWD repo, not the fixture — both fixed; PAT-146 in the author's own hand.
+     print("\nSELFTEST " + ("PASS — A1 A3 A4 A5 A8 A12 + class map exercised (fixtures; §3e real cases are in the build record)" if not fails else "FAIL:\n  " + "\n  ".join(fails)))
+@@ -1411,6 +1688,12 @@ def selftest():
+     return 1 if fails or candidate_rc else 0
+ 
+ 
++def asked_at_arg(value):
++    if not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", value):
++        raise argparse.ArgumentTypeError("--asked-at takes a 24-hour clock time, HH:MM")
++    return value
++
++
+ def main():
+     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+     ap.add_argument("mode", nargs="?", choices=["boot", "closeout", "verify", "verify-receipt", "candidate-verify"])
+@@ -1425,6 +1708,9 @@ def main():
+     ap.add_argument("--slug", action="append", default=[])
+     ap.add_argument("--no-memory", action="store_true")
+     ap.add_argument("--rule-declared", help="<path>|none")
++    ap.add_argument("--asked-at", type=asked_at_arg, metavar="HH:MM",
++                    help="closeout: the Eastern clock time Will asked for the closeout, from the prompt hook's NOW line "
++                         "(recorded as declared in the run log; with the commit time it gives ask-to-push time)")
+     ap.add_argument("--complete-since", help="closeout: pass a range start to complete_check (the §3e BLOCKING drill uses 2026-08-17)")
+     ap.add_argument("--receipt-dir", default=os.environ.get("DAEDALUS_GATE_DIR") or os.path.join(tempfile.gettempdir(), "claude-1000", "daedalus-gate"))
+     ap.add_argument("--selftest", action="store_true")
