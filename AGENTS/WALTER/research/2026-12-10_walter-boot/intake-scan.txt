@@ -1,0 +1,37 @@
+RESEARCH-INTAKE scan — 2026-12-10 00:47Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-09T18:01:05Z (1 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 68 (trailing median 72 over 10 batches)
+  OK   data/2026-12-09/news.json: 2 of 78 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+
+[news batches scanned — 1: 2026-12-09..2026-12-09]  (catch-up from last_marked_batch data/2026-12-09/news.json)
+
+[NEW breaches to ROUTE — 0]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  (none — gate quiet)
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 0 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  (none open)
+
+[suppressed — still-true, already seen — 10]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=360.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=360bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:META_2026_12_08_5_02_  (META 2026-12-08 ['5.02'])
+  news:NEW_WATCH:data/2026-12-09/news.json  (1 NEW_WATCH item(s) — read data/2026-12-09/news.json)
+  news:DEVELOPMENT:a127a11913b8  (Persian Gulf diesel exports return to prewar levels as loadings east o)
+  news:WATCH_HIT:b5e9de9624c5  (Russian Diesel Exports Stall in December, Squeezing Global Supplies - )
+  news:WATCH_HIT:cc77a58c6c89  (Judge upholds Rent Guidelines Board’s rent freeze vote - Brick Undergr)
+  news:WATCH_HIT:6abaf93b778b  (Nvidia’s longtime CFO faces hot seat in interim CEO debut - CFO Dive)
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-09/news.json  410071f8f69e
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-09/news.json --receipt 421760f3cab6
