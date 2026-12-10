@@ -1,0 +1,10 @@
+# WALTER correction cards by week (weeks start Thursday), BOARD SIG-W from 2026-11-05; written 2026-12-10T15:46:45Z
+# caught_by from each correction card's origin line: keyword classification (approximate) for weeks before 12/03; week 12/03 hand-checked
+# week 12/10 is partial (morning only). Next update: Thu 12/17 closeout, then Thu 12/24.
+week_from_thu	cards	corrections	share_pct	caught_owner	caught_self	caught_prome_or_will	method
+2026-11-05	46	6	13.0	3	0	3	keyword
+2026-11-12	85	14	16.5	13	0	1	keyword
+2026-11-19	135	19	14.1	9	2	8	keyword
+2026-11-26	168	20	11.9	13	0	7	keyword
+2026-12-03	122	9	7.4	3	3	3	hand (LABOR, CORAL, VULCAN-via-PROME owner; June card, 019 self-check, evening sweep self; prome-58, EDGAR, 12/09 finding PROME)
+2026-12-10	7	1	14.3	1	0	0	hand, partial week (VULCAN's read relayed by PROME)
