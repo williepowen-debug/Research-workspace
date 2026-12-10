@@ -1,0 +1,9 @@
+release	period	scheduled	source	BOARD_or_owner_record	outcome
+US CPI; real earnings	Nov	2026-12-10 08:30 ET	HENRY ECON_CALENDAR line 21; RED CATALYSTS (RED-28); VIOLET CATALYSTS	SIG-W-20261210-003 (read at api.bls.gov 14:01Z); no owner record at 14:02Z	CARDED (published, unreviewed; CARL, HENRY action; RED-28 and VIO-PRED-12 are their owners grades)
+Initial claims	w/e 12/05	2026-12-10 08:30 ET	HENRY ECON_CALENDAR; DOCKET LABOR wake	FRED ICSA 193K (from 181K) read 14:02Z; folded into SIG-W-20261210-003 dispatch note; LABOR grades its frozen card	PUBLISHED, owner LABOR not yet graded (DOCKET wake)
+BEA state PCE	2025	2026-12-10 08:30 ET	HENRY ECON_CALENDAR	not read	UNKNOWN (low priority; CARL)
+China CPI/PPI (NBS)	Nov	unconfirmed (2025 came 12/10)	ZHAO STATUS	NBS English Latest Releases read 14:03:59Z (nbs-pressrelease.html): latest CPI item is October (11/11); November not listed	NOT YET PUBLISHED on the English list at 14:04Z (Chinese site not checked)
+Vanke 22 MTN004 vote close	-	2026-12-10 04:00 ET	ZHAO STATUS	not found by my search; no ZHAO commit since 12/09	UNKNOWN (ZHAO grades)
+ICI money-fund weekly (carried)	w/e 12/02	2026-12-03	LIQUID STATUS	unchanged	UNKNOWN (carried; LIQUID owns)
+NFIB small business (carried)	Nov	2026-12-08	CARL STATUS	unchanged	UNKNOWN (carried; CARL owns)
+House Intelligence hearing, Jensen Huang (classified)	-	2026-12-10 time not found	VIOLET CATALYSTS	not yet held or not reported at 14:04Z	PENDING
