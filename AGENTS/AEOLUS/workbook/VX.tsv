@@ -58,3 +58,4 @@ VX-AEO-54	2026-11-23	Stratospheric polar vortex, 10 hPa 60N (C3 input)	C3	Second
 VX-AEO-55	2026-11-23	Coastal and inland flooding FL and CA (C4)	C4	October tide event	LIVE: FL flood watches 11/24-25, St. Johns major at 4 gauges; CA coastal warnings to 11/26-27	2	no band input	KB-318, KB-321
 VX-AEO-56	2026-11-23	El Nino winter rain (C4/C6)	C4/C6	not carried	CPC DJF wet odds FL 70%, S. Calif 60%; strong El Nino FL 6 of 7 wettest third	n/a	none	KB-319, KB-320
 VX-AEO-57	2026-11-23	Wildfire peril leg (C4)	C4	PL2 [9/22]	PL1 since 10/14; 9,498,549 acres YTD to 11/20	2	Q3 cat tally >=110% OR >$10B event OR PL>=4	KB-309
+VX-AEO-58	2026-12-10	Mississippi low water (C5)	C5	FORECAST FALL [11/23]; ROSE to +5.75 [12/06]	NOT DEVELOPING: Memphis +11.08 [12/10] rising to fc 15.4 on 12/14, low +0.9 by 12/24; St. Louis barge 506.6% easing	2	none (rule 9/18: levels only, no grade); judgment line met	KB-378. Channel score 3->2; composite 14->13

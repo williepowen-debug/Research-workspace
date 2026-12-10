@@ -2,9 +2,9 @@
 
 **Purpose:** curated synthesis writeback, rewritten at closeout only when a figure, threshold, or cross-desk send or wait in it changed (NEXUS schema §4.1, WQ-719 A). Compact routing-first variant (NEXUS Amendment 9, Will-approved 7/31). `outbox/` is 🔴-crisis-only.
 
-**Last writeback: 2026-12-10 09:10 ET (PROME due-row wake D:L1013: AEO-14 MISS; MWD voted a conditional contribution 12/08; CPC 12/10 historic odds 1 in 4; Artemis and Legistar stopped; KB-370…374; no score moved; folded with STATUS.)** Prior: 2026-12-05 21:52 ET.
+**Last writeback: 2026-12-10 12:5x ET (boot-and-recover launch: December WASDE NOT FIRED; C5 3→2; composite 14→13; KB-376…379; folded with STATUS.)** Prior: 2026-12-10 09:10 ET (AEO-14 MISS; MWD conditional contribution 12/08; CPC historic odds 1 in 4; KB-370…374).
 **WAITING-FOR:**
-- **12/10 (not read this session):** federal answer in *Nevada v. Burgum*, WASDE 12:00 ET · **after 12/07:** re-judge C5 3 or 2 on observed Memphis (observed ROSE to +5.75 [12/06]; forecast crest 11.8 on 12/13, then low −4.4 on 1/02/27) · **~mid-Dec:** December 24-Month Study · **12/17:** CPC seasonal
+- **12/10 done:** WASDE NOT FIRED (SA corn −8.65%, Aus wheat −5.98%, unchanged; KB-377); *Nevada v. Burgum* federal answer: no report found by search, not docket-verified (KB-379); C5 re-judged 3→2 (KB-378) · **~mid-Dec:** December 24-Month Study · **12/17:** CPC seasonal
 - **to 12/13+:** St. Johns crests all in: Sanford 9.24 (12/01–03) vs 8.96 record, DeLand 6.51 (12/02–04) vs 6.33, Astor 4.47 (11/27), Cocoa 18.77 (11/21); now 9.15 / 6.48 / 4.23 / 17.57 [20:30–21:15 ET 12/05]; all in NWS major stage through 12/13; Cocoa back to its 17.2 homes line about 12/11; Sanford Landing Apartments line 9.5 ft never reached; no warning names an apartment or condo; DR-4957 PA only in Volusia + Seminole, Lake none [OpenFEMA 12/02] (KB-362; one figure with CORAL, packet 12/05; hazard side KB-367) · **California:** 12/01 burn-scar flash floods, no loss figure (KB-354) · **by 12/22:** West Coast residual re-read before the 12/23–25 king tides · **12/11:** AEO-18 MWD vote grade (its Legistar instrument is stopped since 12/10; question with PROME) · PROME: DOCKET rows for AEO-18/19 and AEO-17's re-date (D:L1250)
 
 ---
@@ -14,9 +14,9 @@
 - **Deal unsigned [12/10]; MWD's board voted 12/08 to contribute 818,000 af over 2027–28, contingent on the Lower Basin agreement's terms (Mead ICS access, no-precedent confirmation, a seat at later talks); MWD 409,000 + CVWD 31,000 af/yr = CA's 440,000** (MWD release dated 12/09, KB-371; staff letter KB-363). Red (unexecuted at 1/1/27) ~65% unscored (was ~75%). Unsigned on 1/1: Secretary sets the split (§5.3.A.3); no new ICS after 12/31 (§5.4); Arizona's banked-water make-whole lapses. Interior's FEIS priority model: **AZ −1,161,018 af · NV −88,982 · CA 0** vs the deal's 760/50/440 (KB-292). ⚠️ The ROD says the model does not decide the split; Arizona disputes it.
 - WQ-704 doc: `research/2026-11-19_lake-mead-jan-1-2027-unsigned-agreement.md`. Routed: TERRY (handoff, no vehicle named), WATT (Hoover capacity).
 
-## 🟠 C5 — RHINE LOW WATER ENDED, MISSISSIPPI AUTUMN LOW OBSERVED (score 3 since 11/22)
+## 🟡 C5 — RHINE LOW WATER ENDED, MISSISSIPPI FALL DID NOT COME (score 2 since 12/10; 3 from 11/22)
 - **Rhine: "European low water ended" RECORDED 11/27** (WQ-741 A: Kaub ≥77 cm daily mean on 10 complete days 11/18–11/27; KB-343); Kaub now falling, 177.6 [11/28], 152 at 19:30 CET 11/29; Contargo (page of 11/19) forecast no surcharge tier from 11/21 (KB-297). **Panama eased:** draft 49.0→**50.0 ft**, slots 34/day (A-42, 11/09); Oct transits 33.19/day; Gatún 86.58 ft [11/22]. **AEO-12 (draft ≤47.0 ft Jan–Apr 2027) 45→55%:** limit = lake minus ~36 ft, so 47.0 needs about 82.1–83.2 ft (KB-312). Routed: CARL, TERRY.
-- **Mississippi:** Memphis observed new autumn low **−5.79 ft [21Z 11/27]**, then ROSE to **+5.75 [02Z 12/06]** against a forecast fall; NWPS full run (16:53Z 12/05) **crest 11.8 on 12/13, then −4.4 on 1/02/27** (KB-365); only ~48 h of rain counted (KB-346); levels only, never graded (rule 9/18). St. Louis barge 519.6% = $20.73/t [wk 11/24], easing 3 weeks. Routed: TERRY 11/29 (no investment implication stated).
+- **Mississippi:** Memphis observed autumn low **−5.79 ft [21Z 11/27]**, then ROSE 8 days to **+11.08 [17Z 12/10]**; NWPS fc (15:41Z 12/10) **crest 15.4 on 12/14, then +0.9 by 12/24** vs the −8 low reference; levels only, never graded (rule 9/18). St. Louis barge **506.6% = $20.21/t [wk 12/08]** (519.6 [11/24]; same week 2025 453.6). **C5 3→2 12/10 (judgment, KB-378);** back to 3 on an observed Memphis fall toward −5 with barge rates turning up, or a Rhine relapse. Kaub 76.29 [12/09] turning up; Duisburg 235.34. Routed: TERRY 11/29 (no investment implication stated).
 
 ## 🟡 ENSO / VORTEX / C1 / C2 / C4
 - **ENSO:** CPC 11/12 historic (RONI ≥2.5) **~60%** for OND/NDJ (from 83/70); weekly Niño-3.4 **+3.4** [25NOV] (KB-357). **Vortex rebuilt:** 10 hPa 60N **+23.22** [11/23 00Z] (KB-309).
@@ -29,9 +29,9 @@
 | C2 | 2 🟡 | SA corn −8.65%, short of −15% |
 | C3 | 2 🟡 | CPC 11/19 still warm; vortex rebuilt |
 | C4 | 2 🟡 | rain and tide not band inputs |
-| C5 | 3 🟠 | Rhine low water ended 11/27; Memphis rose to +5.75 [12/06], forecast low −4.4 on 1/02/27; Kaub 96 cm falling |
+| C5 | 2 🟡 | Rhine low water ended 11/27; Memphis +11.08 [12/10] rising, fc +0.9 by 12/24; barge 506.6% easing; Kaub 76 cm turning up |
 | C6 | 4 🔴 | deal unsigned, agreement band ORANGE 12/02; MWD voted a conditional contribution 12/08; Mead path below 1,035 from March |
-**Composite 14/30 · kill rules fired 1 (C1), confirm rules 0 · moved since 11/19: C5 4→3 (11/22), C1 2→1 (12/02).**
+**Composite 13/30 · kill rules fired 1 (C1), confirm rules 0 · moved since 11/19: C5 4→3 (11/22), C1 2→1 (12/02), C5 3→2 (12/10).**
 
 ## WHAT NEXUS/PROME SHOULD KNOW
 - **Ownership (Will 11/23, KB-322):** AEOLUS carries El Niño and hurricane-season outlooks; CORAL keeps El Niño's effect on Florida and storms threatening Florida (WALTER routing v0.53). Food-CPI routes to CARL.

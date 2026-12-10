@@ -1343,3 +1343,8 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-12-05	duisburg_daily_mean	260.90	cm	PEGELONLINE-DUISBURG-RUHRORT	2026-12-05 21:49 ET	n=96; 12/01-12/04: 312.79/293.29/277.57/267.62
 2026-12-04	mead_elev	1041.44	ft	USBR-921	2026-12-05 21:49 ET	6.44 ft above Hoover 1,035; 12/01-12/03: 1041.35/1041.46/1041.46
 2026-12-04	powell_elev	3541.65	ft	USBR-919	2026-12-05 21:49 ET	31.65 ft above 3,510
+2026-12-10	memphis_stage	11.08	ft	NWPS-MEMT1	2026-12-10 12:41 ET	17:00Z 12/10; rising (UTC-day means 12/06-12/09: 6.21/7.21/7.65/8.74); fc issued 15:41Z 12/10 crest 15.4 on 12/14 12Z, then 0.9 by 12/24 (combined stageflow, 14-day); lowThreshold -8; LEVELS ONLY, NO GRADE
+2026-12-08	stlouis_barge_rate	506.5625	pct_tariff	USDA-AMS-GTR	2026-12-10 12:41 ET	= $20.21/ton (benchmark 3.99); 12/01 515.94; same week 2025 453.61, 2024 391.88, 2022 805.56
+2026-12-08	usda_barge_rate_pct	428.125	pct_of_1976_tariff	USDA-AMS-deqi-uken	2026-12-10 12:41 ET	Cairo-Memphis; = $13.44/ton (benchmark 3.14); 12/01 419.38
+2026-12-09	kaub_daily_mean	76.29	cm	PEGELONLINE-KAUB	2026-12-10 12:41 ET	n=96, unrounded; 12/06-12/08: 88.27/87.43/79.76; 12/10 partial 83.07 (n=75), turning up; Duisburg-Ruhrort 235.34 [12/09]; 40/180 NOT FIRED
+2026-12-09	mead_elev	1041.55	ft	USBR-921	2026-12-10 12:41 ET	6.55 ft above Hoover 1,035; 12/06-12/08: 1041.56/1041.53/1041.51; Powell 3541.77 [12/09]
