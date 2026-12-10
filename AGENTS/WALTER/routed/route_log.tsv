@@ -2685,3 +2685,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-09T22:31:49Z	SIG-W-20261209-012	WALTER	Evening sweep small items: Rowan insurer-wave claim, watch hits, Oracle CDS, BDCs	PRIORITY	SHADE,BRENT,FLG	REGINALD,KREW,VULCAN,LIQUID,BROCK,CYPHER,BOND,HOMER,CREED,CORAL,OSPREY,HAWK,WATT,AEOLUS,ZHAO,HANS,ORACLE,LABOR,RED	0.55
 2026-12-09T22:33:47Z	SIG-W-20261209-013	WALTER	CORRECTION 011: centcom.mil already a stop since 12/05; claim unchanged	ROUTINE	HAWK	BRENT,FALCON,PROME	0.95
 2026-12-10T01:02:35Z	SIG-W-20261209-014	WALTER	Small items: Jefferson Railhead Frisco $133M Simmons loans, foreclosure reported averted by sale (case); St. Johns no new record	ROUTINE	REGINALD	CREED,HOMER,SHADE,CORAL,AEOLUS	0.6
+2026-12-10T01:05:52Z	SIG-W-20261209-015	REGINALD	Follow-up 014: SFNC 8-K: Texas multifamily loan repaid in full 11/23 (match inferred); Q4 provision 50-60M vs 12.2M	ROUTINE	REGINALD	CREED,HOMER,SHADE	0.85
