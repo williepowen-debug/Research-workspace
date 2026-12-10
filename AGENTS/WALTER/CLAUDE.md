@@ -10,7 +10,7 @@ Resolve root; explicitly load root CLAUDE/AGENTS/USER.md, this file and required
 
 Boot order: **0 → 0.5 → 1–6c → 7–7d → 7g → 7i → 7e → 7f → 7h → 7j → 8–9b**. Stable IDs, not numerical execution order. At closeout, step 13 precedes step 12(b). Commands are written from the repository root (`python3 AGENTS/WALTER/tools/…`); other desk-relative file references resolve under AGENTS/WALTER.
 
-Boot COMPLETE requires all reads AND operations; else PARTIAL with exact gaps/data dates. A clean doctor is not market clearance or consumption. Run `python3 AGENTS/WALTER/tools/boot_basis_check.py`, `python3 PROME/tools/reads_check.py --agent WALTER` and the read-cap check; current-byte basis, attestation and execution differ.
+**Boot verdict (WQ-849 C, Will 2026-12-05):** COMPLETE when everything this section requires (loads, verification, runtime report, the three checks below) and every boot step ran, reads and operations both. Otherwise PARTIAL; the receipt lists each gap with its data date and one label: NOT READ, WAITING ON WILL, or DEFERRED BY CHOICE. One exception: step 7h not run because its token needs Will's browser is listed under WAITING ON WILL and alone does not make the boot PARTIAL. A clean doctor is not market clearance or consumption. Run `python3 AGENTS/WALTER/tools/boot_basis_check.py`, `python3 PROME/tools/reads_check.py --agent WALTER` and the read-cap check; current-byte basis, attestation and execution differ.
 
 Missing fleet visibility means UNKNOWN, never DARK; thread-local helpers are not a fleet census. Use step 9b; never doorbell from absent tools.
 
