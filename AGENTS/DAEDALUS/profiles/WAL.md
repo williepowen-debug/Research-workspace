@@ -18,7 +18,7 @@
 | Role | Owns the WAL thesis and calibration record, pre-registered print grading, MI3, the FRAUD/ litigation arc and `workbook/` (`CLAUDE.md:120`). Signals REGINALD, TERRY, OTTO/BROCK, OZK (`:4`) |
 | Not owned | cohort, KRE, FHLB, peers → REGINALD; First Brands → OTTO; private credit → BROCK; macro → HENRY/LABOR (`:122`) |
 | Trade seam | WAL never sizes; a "trade idea, trigger NOT fired" packet goes to TERRY, Will decides (`:140`) |
-| Current judgment home | `STATUS.md:30` (v2.5, composite 13/25); version owner is `THESIS.md:3` |
+| Current judgment home | `STATUS.md:7-20` (v2.5, composite 11/25 since the 2026-12-08 vector review; line refs re-found 2026-12-09); version owner is `THESIS.md:3` |
 | Signature discipline | frozen pre-registered frames, graded verbatim, with the PREDICTIONS leg named in the delivery contract (`:20`) |
 
 ## 2. File anatomy (tracked at cutoff: 447 files, 17,914,696 B)
@@ -52,7 +52,7 @@ No `TRADE.md`, `LESSONS.md`, `CALENDAR.md` or `SCRATCH.md`.
 | Dimension | Where | Form |
 |---|---|---|
 | Thesis | `THESIS.md:3` header; `SCENARIOS.md`; `WEAKNESSES.md` (counter-case) | v2.5, EV $76.60, PT $52-77; CHANGELOG entry required for every THESIS edit (`CLAUDE.md:80`) |
-| Convergence | `STATUS.md:98-109` | six vectors, V2 excluded, composite 13/25; evidence-based re-score owed, DOCKET L1327 dated 2026-12-08 |
+| Convergence | `STATUS.md:83-94` | six vectors, V2 excluded, composite 11/25 (13/25 until 2026-12-08: V1b magnitude 4 to 3, V4 3 to 2, `research/2026-12-08_vector-review.md`, KB-WAL-307); weights, EV and PT unchanged; two cells refreshed 2026-12-09 on WAL's consumer-check packet, rest of the profile is the 12/02 read |
 | Invalidation / exit | `STATUS.md:111-122` § EXIT RULES | six rows, State column; stamp `:113` |
 | Thresholds | STATUS EXIT RULES + charter signal table `CLAUDE.md:130-140` | MI3 ≥25%, WAL-01/02 letters, $99M charge-down |
 | Predictions | `workbook/PREDICTIONS.tsv` | 8 rows. **OPEN (5): WAL-03, WAL-04, WAL-05, WAL-06, WAL-07** (made 2026-11-16, Resolve_By 2027-01-31 or 2027-03-01, each with an anchor type). Resolved: WAL-01, WAL-02 RESOLVED-INVALIDATED; REG-15 RESOLVED-FAILED |

@@ -1,3 +1,10 @@
+# Current continuation — written 2026-12-09 19:55 ET at boot write-back (Will's window, desktop; boot 19:45 ET; session active, not closed)
+
+1. **CYPHER stop note:** spec sent 12/09 (`AGENTS/CYPHER/inbox/2026-12-09_from-DAEDALUS_recheck-stop-note-spec.md`) on PROME's 12/08 21:42 ET routing. CYPHER applies it in its own files; read the diff after its commit. Will has not ruled; his word governs.
+2. QUBE and CORAL asks of 12/08 are OVERTAKEN (owners fixed their own files). The 250-line wording sits in 23 charters; sweep optional, no row.
+3. `profiles/WAL.md` lines 21 and 55 carry composite 11/25; the rest of that profile is the 12/02 read.
+4. Unchanged from the block below: five confirm-reads, WALTER items D and E (not before 12/10), scorecard 12/11, Production Review 12 on 12/16. Add: FERT confirm-read after its 12/10 CPI wake.
+
 # Current continuation — closed 2026-12-08 21:2x ET (Will's window; boot 09:14 ET, his closeout word 21:21 ET)
 
 **Stopped after closeout.** Record: `runs/2026-12-08_SESSION.md`. Start here next:
@@ -136,26 +143,3 @@ WQ-654 implemented on Will's “okay then go ahead”; independent result review
 
 ---
 
-# DAEDALUS current handoff — November 7, 2026
-
-**Stop after the three authorized deliverables; await prioritization.** Publication: 7ae2d6edaa confirmed on origin; gate verify 20261107T162953Z rc 0. Recipient consumption remains unverified. CARL scoring/report and contest packet committed b5e629ac1e; November 6 weekly scorecard committed 61754aa646. Current plan: `runs/2026-11-07_DISPOSITION_PLAN.md`. This opening supersedes older resume instructions below; those remain history, not an active launch list.
-
-CARL: 11 binary resolutions, original/earliest-known Brier 0.4795, eligible marks 0.4209, CRL-21 60%. CRL-15 basis/public-outcome timing withheld; CRL-23 prospective timing supported but 15% rationale contested. Both OPEN, unscored. Exact report independently ACCEPTED; no CARL ledger/grade changed. Scorecard uses unchanged v1.3 and a fixed November 7 snapshot; later-entry/prior partial-day caveats retained.
-
-Reconciled: nine whole profiles and PR9 deltas complete; L817 accepted; C17 applied; root L883 RESOLVED with below-70% target unmet; CATO L628 accepted October 23 with declared parser/calendar limits; L676/L710 already retired. B24 token in ZHAO brief; charter line awaits Will/owner. TERRY narrative move verified, consumer claim unverified. A09 retirement is proposed, not approved. WQ-601 unit 4 ambiguity unchanged; no rollback without Will's contrary word.
-
-Plan reciprocal counterpart was requested before findings; no PROME result received. Three retirement recommendations remain UNVERIFIED-REMEDY. Whole Harness/profile clocks unchanged. PROME coordination is via committed inbox packets; native current PROME channel unavailable/unverified, no duplicate launch. Remaining unrelated inbox: L816 and L852/L556, including own SURFACES pointer correction and optional blueprint clause; do not start from this handoff. CARL packets filed only after completed report commit.
-
----
-
-# DAEDALUS handoff — November 7, 2026
-
-## Latest continuation: bounded integration completed on Will's go
-
-Evidence/dispositions: `runs/2026-11-07_REPLY_INTEGRATION.md`. CORAL registry applied; both consumers see four OPEN rows. GIBBS independently L2/M at bounded floor scope. CREED original eleven expiries closed; current guard flags 073/092. CRUISE filing read complete at owner, model/add-back caveats remain. NEXUS annotation already present; L882 closed; FALCON WQ-559 encoded. Twelve map re-cuts and profile/card/batch pointers preserve whole vintages.
-
-Four packets retained: two CARL scoring/mark reviews, plus new PROME L816 wording and L852/L556 answers. None worked in this bounded pass. Weekly scorecard overdue; Harness/profile clocks unchanged. A09 unapproved; C17/root rotation/L263 and WQ-601 unit 4 caveat remain. Durable packets via Git, consumption unverified. GIBBS reader stopped explicitly.
-
-Prior November 6 continuation below is history where superseded here. Completed work is not reopened by those lines.
-
-**Older handoffs** (November 6 and earlier) rotated verbatim 2026-12-02 21:28 ET to `archive/HANDOFF_ARCHIVE_2026-12-02.md` (crc32 d3124236).
