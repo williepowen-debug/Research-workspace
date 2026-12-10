@@ -52,11 +52,7 @@ Geopolitical risk is binary in ways domestic stress isn't. Wars start on specifi
     ```
     Grades `workbook/WARRISK.tsv` — the named war-risk surface — on its **PAT-044 `# Last real data refresh:` content clock**, NOT on git/edit time. **⚠️ The 30-day default is deliberately overridden to 7**: the failure this exists to prevent cost real accuracy at **TWELVE days** (Hormuz carried at ~5% while the market was 7.5-10% — half the level — because the figure lived as a KB row and a STATUS table cell, neither of which has a staleness affordance; caught by HAWK reading a live source, not by any mechanism of mine). At `--days 7` that miss fires on day 7. [H1]
     **On ⚠️ STALE: re-pull the premia at primaries (Marsh/Platts, Reuters/Insurance Journal, Al Jazeera, JWC), update the row's `Value` + `As_Of` + `Prior_*`, recompute the derived spread row, and ONLY THEN advance `# Last real data refresh:`.** Editing prose in the file does **not** make the data fresh — never advance the data clock without a re-pulled figure. **Do not paper over a stale carry by widening `--days`.**
-5b. **Baghdad/Green-Zone alert check** — run:
-    ```
-    python3 "$(git rev-parse --show-toplevel)/AGENTS/FALCON/scripts/baghdad_watch.py"
-    ```
-    US Embassy Baghdad alert-feed diff for the unfired CONFIRM-D discriminator #5 (PMF/Kataib Hezbollah backlash). Flag-not-fire: rc 0 = quiet/generic, rc 1 = new REVIEW-flagged alert(s) — YOUR disposition call, rc 2 = fetch failure (verify channel manually, never assume quiet). *(Inherited from HAWK 2026-07-12 via git mv — script + state JSON live at `AGENTS/FALCON/scripts/`, smoke-tested rc 0 at move time; build-time 404 caveat removed same-day, cross-model review catch.)* **⚠️ [7/18 re-source] The embassy feed is a confirmed dead false-quiet channel (34d silent, ordered-departure) — DEMOTED to a positive-alert backstop only (silence ≠ evidence). The PRIMARY Iraq/PMF read is now `web_search` on CTP/ISW Iran Update (daily) + Shafaq (`domain/IRAQ_PMF_DISCRIMINATOR_REVIEW.md`); watch = the US-Iraq disarmament standoff.**
+5b. **Baghdad/Iraq PMF read — NO AUTOMATED WATCH since 2026-12-01.** `scripts/baghdad_watch.py` is WITHDRAWN (`SOURCE_WITHDRAWN = True`: the embassy feed refused the honest client; PROME packet 2026-11-30, WQ-735 rule); do not run it. **CONFIRM-D discriminator #5 (PMF/Kataib Hezbollah backlash) now has no automated watch:** the read is `web_search` on CTP/ISW Iran Update (daily) + Shafaq (`domain/IRAQ_PMF_DISCRIMINATOR_REVIEW.md`); watch = the US-Iraq disarmament standoff. *(Step removed 2026-12-10, Will-directed process review; prior text in git history.)*
 **▸ PortWatch script triad (5b-2/5b-3/5b-4) — run transit + bypass together; kharg optional, not load-bearing: gate retired 2026-08-20.** One source (IMF PortWatch ArcGIS), all lag ~5-8d, each reports its own print age. Transit = the fresh-leg count; bypass = the shuttle-breakage tell; kharg = the strand VETO. **Two are rc-INVERTED (bypass, kharg) — read each script's rc block below before dispositioning.**
 5b-2. **Hormuz transit-count pull** — run:
     ```
@@ -244,7 +240,7 @@ Full falsification detail (thesis-kill 7-condition table, scenario downgrade/upg
 - Bab al-Mandab / Houthi activity
 - Gulf-state direct targeting (Qatar/UAE/Bahrain/Kuwait/Saudi) and Gulf production/bypass infra status
 - Iran energy sanctions
-- Baghdad/Iraq PMF-Kataib Hezbollah backlash discriminator (`baghdad_watch.py`) — this is a **political-kinetic** discriminator, distinct from `VX-HAWK-IRAQ-01` (Iraq oil-*production* vector, stays HAWK-dormant per build spec §2 — do not conflate the two Iraq-adjacent assets)
+- Baghdad/Iraq PMF-Kataib Hezbollah backlash discriminator (read by `web_search`, boot step 5b; no automated watch since 2026-12-01) — this is a **political-kinetic** discriminator, distinct from `VX-HAWK-IRAQ-01` (Iraq oil-*production* vector, stays HAWK-dormant per build spec §2 — do not conflate the two Iraq-adjacent assets)
 - War risk insurance premiums **specific to the Hormuz/Gulf theater** (global war-risk-insurance/shadow-fleet-enforcement synthesis is HAWK's, not yours)
 
 **You do NOT own:**
@@ -332,7 +328,7 @@ Every STATUS.md update must end with a `## BOTTOM LINE` section: 2-4 sentences. 
 | `templates/SCRATCH.template.md` | SCRATCH.md template. Copied verbatim from HAWK. |
 | `inbox/` | Inbound signals from other agents. `inbox/processed/`, `inbox/WALTER/processed/` — fresh, `.gitkeep` at spinout. |
 | `outbox/` | Outbound signals. `outbox/delivered/` — fresh, `.gitkeep` at spinout. |
-| `scripts/baghdad_watch.py` | Boot-time (step 5b) US Embassy Baghdad alert-feed monitor. **Present + live** (git-mv'd from HAWK at spinout). **[7/18] DEMOTED to a positive-alert backstop** — the embassy feed is a confirmed dead false-quiet channel; the PRIMARY Iraq/PMF read is `web_search` on CTP/ISW + Shafaq (boot step 5b note; `domain/IRAQ_PMF_DISCRIMINATOR_REVIEW.md`). State: `scripts/baghdad_watch_state.json` (committed, cross-machine). |
+| `scripts/baghdad_watch.py` | **WITHDRAWN 2026-12-01** (`SOURCE_WITHDRAWN = True`, PROME packet 2026-11-30, WQ-735 rule): prints WITHDRAWN and exits; not a boot step. Kept for the record with its state file. The Iraq/PMF read is `web_search` on CTP/ISW + Shafaq (boot step 5b; `domain/IRAQ_PMF_DISCRIMINATOR_REVIEW.md`). |
 | **REFERENCE — frozen under HAWK, not copied (pointers only):** | |
 | `AGENTS/HAWK/DECK_EVIDENCE.md` | 17KB Will-facing Iran/Gulf evidence deck (Mar 13 2026) — still-citable slide-ready sentences (Hormuz 97% traffic drop, Maersk suspension, 13Mbpd gap, Qatar LNG strike). Frozen per build spec §2; consult, don't restate. |
 | `AGENTS/HAWK/REMARK_20260628.md` | SUPERSEDED 6/28 Iran vertical-kinetic re-mark — historical calibration snapshot, frozen. |
