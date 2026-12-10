@@ -4,7 +4,7 @@
 **Domain:** U.S. consumer financial stress and household transmission; ISHM owns manufacturing/freight, REGINALD bank credit.
 **Thesis version:** v2.6.8
 **Recent thesis pivot:** 12/05 late, v2.6.8 (no score change): V5's step to 2 re-pointed off AAA to EIA weekly via FRED on Will's ruling WQ-852 A: GASREGW under $3.50 on four weekly prints in a row AND diesel (GASDESW) normalized, no number for diesel; count 0 of 4 (11/30 $3.505). 12/05 earlier: November NFP −6K with −78K revisions reset V16's drop-back to 0 of 2 and started its escalate-to-5 count at 1 of 2 (December print decides); DG Q3 showed the trade-down signature out of sample by a thin margin. 11/25 v2.6.7: V5 Gas Squeeze 4→3 on its registered AAA rule (below $4.00 every observed day 11/10–11/25), 53→52/70. 11/06: masking framework's intermediate falsifier CRL-21 MISSED: Ally FY2025 −38.0 bp vs FY2023 at the same age, FY2026 −5.0 bp; outer falsifier CRL-20 at 1%. Mechanism not killed: FY2026 early delinquency is above FY2023, one nine-month reading. Aggregate buffer drawdown (saving 3.8%) stands.
-**As of:** 2026-12-10 09:11 ET | STATUS commit: `ad82382fe4`
+**As of:** 2026-12-10 12:06 ET | STATUS commit: `b0476bfa0d`
 **Position:** No capital authority. Seven paper rows CLOSED 10/28 at the 10/27 opening-print fallback (+$313.57 paper); scoring gates shut, no performance claim.
 
 ## CROSS-DOMAIN
@@ -77,7 +77,7 @@
 
 ## NEXT DECISION POINT
 
-- **What:** Z.1/DFA 12/10 12:00 ET (descriptive), retail sales 12/16, December CPI mid-January (CRL-10 resolution), then the December payroll print (V16 escalate 1 of 2). V5's step-to-2 count on EIA weekly (1 of 4; earliest completion the 12/28 print). ⚠️ Federal funding ends 12/11 (P.L. 119-103, HENRY 12/08): a lapse from 12/12 would stop PPI, retail sales, the 12/23 saving rate and possibly December payrolls; those rows are CONDITIONAL, not pre-graded (KB-679). The 11/10 kill-rule divergence sits with Will via PROME; CARL proposes nothing.
+- **What:** DFA Q3 cohort split about 12/17 (descriptive; Z.1 came out 12/10 but the DFA was not updated, KB-686), retail sales 12/16, December CPI mid-January (CRL-10 resolution), then the December payroll print (V16 escalate 1 of 2). V5's step-to-2 count on EIA weekly (1 of 4; earliest completion the 12/28 print). ⚠️ Federal funding ends 12/11 (P.L. 119-103, HENRY 12/08): a lapse from 12/12 would stop PPI, retail sales, the 12/23 saving rate and possibly December payrolls; those rows are CONDITIONAL, not pre-graded (KB-679). The 11/10 kill-rule divergence sits with Will via PROME; CARL proposes nothing.
 - **When:** 12/10, 12/16; January 2027.
 - **What would falsify the trigger:** card flow fell a second quarter (6.87%), which already weakens the card-credit leg; the official kill still needs a cumulative 100bp decline. No frozen letter changes.
 
@@ -85,7 +85,7 @@
 
 | Date | Event | Threshold / Signal |
 |---|---|---|
-| 12/10 | Z.1 / DFA | Descriptive cohort read of who drew down in Q3 |
+| ~12/17 (INFERRED; Z.1 out 12/10, DFA not updated) | DFA Q3 | Descriptive cohort read of who drew down in Q3; likely SCF 2025 re-base |
 | 12/23 08:30 ET | November income and outlays | Unscored saving-rate forward view |
 | mid-December / ~12/30 | SDART / EART November 10-Ds | V2 qualifying month 1 at the earliest |
 | ~2027-01-14 | December CPI | CRL-10 resolves (needs +1.21% food m/m) |
