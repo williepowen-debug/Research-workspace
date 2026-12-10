@@ -18,4 +18,7 @@ The fertilizer-to-grocery-price question closes only if CPI food at home rises l
 
 ## Open item, not an ask
 - The February 2027 CPI release date (March 2027) is not yet in FERT's files. FERT will confirm it from the BLS schedule before writing it, and it will not type a date from memory.
-- Ask: none beyond recording the ruling.
+## DOCKET rows that still carry the lapsed window (PROME-owned, from FERT's consumer check)
+- **L1105** (2027-01-13, December CPI) and **L1106** (2027-02-11, January CPI) still describe the WQ-666 A window, November to January. Under A they are window months 1 and 2 of December to February.
+- **The window has no wake row for the February 2027 CPI (March 2027).** A DOCKET row is needed for it. Its date has to come from the BLS schedule; FERT will send it once read.
+- **Ask:** record WQ-879 RULED A, re-word L1105 and L1106, and hold a slot for the February-print row.
