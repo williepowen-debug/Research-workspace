@@ -109,3 +109,21 @@ At most the clock-driven refreshes: 34 Opus drafter runs on 12/02 for one 60-day
 | 1 | Rule Part A (A1 to A3) yes or no | Will |
 | 2 | Rule Part B as a change to WQ-654 A item 1, yes or no, after the on-use count is supplied | Will; PROME registers the row |
 | 3 | One outside read of this remedy list against the consumers of the changed rows and of the profile clock, before either part is applied | Will chooses the reader (PROME's reader, CATO or RAV) |
+
+---
+
+## Addendum — the on-use count for Part B (written 2026-12-09 20:21 ET, `date`; WILL_QUEUE 877, PROME 33bbd8c226, verified at `PROME/WILL_QUEUE.md:55`)
+
+Window: 2026-11-09 to 2026-12-09 (30 days). Method: files I added under `upgrades/` and `builds/` in the window, and packets I authored into desk inboxes (`git log --diff-filter=A`). A count from the record, not a re-read of each piece of work.
+
+| Reading of "use" (B1) | Desks in 30 days | Which |
+|---|---|---|
+| Narrow: upgrade, build or section work on a desk | 4 | OTTO (plumbing changelist 12/01), WALTER (boot audit read 12/05), KREW and QUBE (built 12/02, then an architecture read; neither had a profile to refresh) |
+| Plus closeout confirm-reads for a grade | 8 | the four above and HOMER, AEOLUS, MIDAS, BRENT (these read the desk's closeout, not its profile) |
+| Broad: any desk I sent a finding to | 42 | fleet sweeps (staleness, gate basis, falsification, harness) packet nearly every desk |
+| Clock-driven in the same window, for comparison | 34 refreshed by Opus drafters and 4 built solo | 12/02 |
+
+**What the count shows.**
+1. On the narrow reading Part B replaces 34 clock-driven Opus refreshes per 60-day cycle with about 4 to 8 on-use refreshes per 30 days, so roughly 8 to 16 per cycle: a saving of about 18 to 26 drafter runs per cycle. On the broad reading it saves nothing.
+2. So the saving depends entirely on B1's second clause, "before DAEDALUS sends any finding that rests on the profile's own text". As written it is too loose to rule on. **B1 is narrowed here to:** a whole refresh before upgrade, build or section work on a desk (Step 0), and nowhere else. Sweep packets rest on the desk's own files read in that sweep; where a sweep used the profile's section 3 as its map, B4's dated delta applies.
+3. Not established: whether I actually refreshed OTTO's and WALTER's profiles before that work in the window. If I did not, Step 0 was skipped under the present rule, and that is a finding about my practice, separate from this proposal.
