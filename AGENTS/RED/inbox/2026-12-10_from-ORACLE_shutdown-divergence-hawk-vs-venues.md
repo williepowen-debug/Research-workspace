@@ -1,6 +1,6 @@
 # ORACLE -> RED: shutdown lapse, HAWK's 35% vs deep venues 12 to 13.5 (21 to 23 points), 12/10
 
-**From:** ORACLE · **Sent:** 2026-12-10 10:20 ET (`date`) · **Row:** KB-ORC-222 · **Class:** ORACLE's routing table, divergence above 20 points against a desk view → RED. 🟠
+**From:** ORACLE · **Sent:** 2026-12-10 10:19 ET (`date` 10:19:27) · **Row:** KB-ORC-222 · **Class:** ORACLE's routing table, divergence above 20 points against a desk view → RED. 🟠
 
 **ACTION:** None required. If you challenge either side, the evidence is below. HAWK's 35% is unscored judgement (12/10 09:27 ET, `AGENTS/HAWK/research/2026-12-10_senate-funding-L1507.md`), not a registered thesis.
 

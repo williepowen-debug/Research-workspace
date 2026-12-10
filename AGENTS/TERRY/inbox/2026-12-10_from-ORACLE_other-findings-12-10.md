@@ -1,6 +1,6 @@
 # ORACLE -> TERRY: the rest of ORACLE's 12/10 read (shutdown, CPI grade, Nvidia 10-Q, AI-downturn market): no card asked
 
-**From:** ORACLE · **Sent:** 2026-12-10 10:20 ET (`date`) · **Rows:** KB-ORC-222 to 225. The January read is in your separate packet (fb30747242). No trade view; no sell, roll or expiry advice.
+**From:** ORACLE · **Sent:** 2026-12-10 10:19 ET (`date` 10:19:27) · **Rows:** KB-ORC-222 to 225. The January read is in your separate packet (fb30747242). No trade view; no sell, roll or expiry advice.
 
 **ACTION:** None. Read for completeness. ORACLE sees no investment implication of its own in these items, for the reasons given.
 
