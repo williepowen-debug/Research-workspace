@@ -6,7 +6,7 @@ Keep this load-bearing: append a Durable Finding only when it survives the episo
 
 ## Current pickup — 2026-12-10 16:2x EST
 
-Claude Code, Opus 5.5, successor session after the 14:1x restart checkpoint (PROME prome-82); closed out on PROME's ask, no push. **Done:** QQQ bounce-put order day 12/10 passed unfilled (red from 14:26 ET; 15:55 ET mid $7.03 vs the $4.85 cap); 12/10 close $632.60 NOT TRIGGERED, card live to 12/31. CRWV last triggering close $43.93 NOT FIRED, no order possible. Inbox 3 → 0 and 2 → 0, all NO CARD; VIOLET's late close update read (NOTE row 30), left in `inbox/` until VIOLET commits it. **Next:** the 12/11 close (QQQ log; CRWV lapse and CAL-0010). DAEDALUS repairs `ledger_sweep.py` check E after this closeout. Read STATUS CURRENT STATE first.
+Claude Code, Opus 5.5, successor session after the 14:1x restart checkpoint (PROME prome-82); closed out on PROME's ask, no push. **Done:** QQQ bounce-put order day 12/10 passed unfilled (red from 14:26 ET; 15:55 ET mid $7.03 vs the $4.85 cap); 12/10 close $632.60 NOT TRIGGERED, card live to 12/31. CRWV last triggering close $43.93 NOT FIRED, no order possible. Inbox 3 → 0 and 2 → 0, all NO CARD; VIOLET's late close update read (NOTE row 30) and filed after VIOLET's commit; inbox 0. **Next:** the 12/11 close (QQQ log; CRWV lapse and CAL-0010). DAEDALUS repairs `ledger_sweep.py` check E after this closeout. Read STATUS CURRENT STATE first.
 
 ## Prior pickup — 2026-12-04 19:30 EST
 
