@@ -98,7 +98,7 @@ Canonical: `workbook/PREDICTIONS.tsv` (states dated in each row). **OPEN (10):**
 | 20 | Gatún at 1/1 and on each ACP draft advisory: **A-44 cuts draft to 49.0 ft from 12/27** (KB-387); AEO-12 unscored view ~65% (registered 55%) | 1/1 | 🟡 WATCH |
 | 22 | Summer CDD re-spec | 5/1/27 | OPEN |
 | 23 | NorCal 11/25 highs ✅ confirmed 11/27 on complete-day data (KB-338); residue: CO-OPS verified (q=v) values | ~12/31 | ✅ DONE (PRELIMINARY data) |
-| 24 | St. Johns: all four crests in (Sanford 9.24, DeLand 6.51, Astor 4.47, Cocoa 18.77); slow fall, all in major stage through 12/13 (KB-362; one figure with CORAL, packet 12/05). Lines on WALTER's flood list (KB-361): Sanford 9.5 wake YES (9.15 at 20:30 ET 12/05, not forecast), Astor 4.5 and Cocoa 17.2 wake NO (Cocoa back to 17.2 about 12/11). Hazard side for CORAL's ledger delivered 12/05 (KB-367) | 12/13 | 🟠 WATCH |
+| 24 | St. Johns: all four crests in (Sanford 9.24, DeLand 6.51, Astor 4.47, Cocoa 18.77); slow fall, all in major stage through 12/13 (KB-362; one figure with CORAL, packet 12/05). Lines on WALTER's flood list (KB-361): Sanford 9.5 wake YES (9.15 at 20:30 ET 12/05, not forecast), Astor 4.5 and Cocoa 17.2 wake NO (Cocoa back to 17.2 about 12/11; it was 17.12–17.15, under the line, on 12/10, WALTER relay, KB-396). Hazard side for CORAL's ledger delivered 12/05 (KB-367) | 12/13 | 🟠 WATCH |
 | 25 | Alert-vs-measurement pass ✅ DONE 11/29 (KB-348): gaps named at Rhine NfB, Mississippi notices, C3 NWS cold + PJM (AEO-08 resolver has no machine read), C2 FEWS/GEOGLAM; no new rule | 3/1/27 (AEO-08) | ✅ DONE, residue |
 
 Closed rows (#2, #5–8, #14, #16, #21) → archives named in the 11/27 full-file rotation.

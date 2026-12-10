@@ -12,6 +12,7 @@
 
 1. All five dossiers refreshed 12/10 (Sonnet workers; adjudicated KB-391…395). **Kilauea S-5 met (WATCH/ORANGE since 12/08 23:43Z): log + watch; check whether it exits** (same test failing). AEO-17 unscored ~15% (RONI SON +2.15). CSU first 2027 forecast 4/8/27; Isaias TCR not yet posted.
 2. Worker archives landed in water/archive/ and regime/archive/ (inside their folders): accepted there.
+2b. Closed 18:2x ET on Will's word. Three evening WALTER cards (010/016/019) drained: St. Johns re-reads only; Cocoa under 17.2 on 12/10 (KB-396).
 3. Then the 16:0x block below (AEO-18 on MWD summary first).
 Domains spawned this session (second round): hurricane, wildfire, seismic, water, regime — reason: every dossier last refreshed 11/05 (seismic 10/29), past instrument cadence.
 
