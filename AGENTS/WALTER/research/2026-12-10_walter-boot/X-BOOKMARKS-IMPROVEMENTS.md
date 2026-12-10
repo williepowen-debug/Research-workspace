@@ -18,18 +18,17 @@ with bodies), one live read of page 1 (50 bookmarks, between 04:05Z and 04:14Z 1
 
 ## Findings, ranked
 
-1. **Rule conflict to put before Will (not WALTER's call):** MACHINE_LOCAL row 29 records a Bright Data
-   unlocker key (WQ-383, 10/04) for 'WALTER's bot-walled bookmark links', with the dig falling back to
-   fetch-only on 403s. Root CLAUDE.md, Blocked sites (WQ-847 B, Will 12/04), says: never rotate an
-   address, use a proxy, or vary the client name to get past a stop. An unlocker is that kind of tool. The
-   WQ-847 record does not mention Bright Data (not found by my search). WALTER has not used it this
-   session and should not until Will says whether WQ-383 survives WQ-847 B. Owner of the answer: Will;
-   PROME owns MACHINE_LOCAL.
+1. ~~Rule conflict to put before Will~~ **WITHDRAWN 2026-12-10 (correction): already ruled.** Will retired the
+   Bright Data unblocker on 2026-11-17 13:33 ET in WALTER's window, verbatim "ok 708 A go ahead"
+   (PROME/archive/WILL_QUEUE_ROWS_2026-12-04_rolloff.md row 708), and design/X_BOOKMARKS_ACCEPTANCE.md
+   § Tool ladder step 4 already says stop at the block. WALTER's error: it read PROME/MACHINE_LOCAL.md row 29
+   (stale; now bannered retired by PROME) and did not check its own ladder or the rulings before asking Will.
+   Caught by PROME (packet 2026-12-09_from-PROME_bright-data-already-retired-wq708.md).
 2. **Charts: save the images at scan time.** 31% of bookmarks carry a chart and the scan prints only a URL;
    in big batches the charts go unread ('chart not read' on the 12/07 card). A `--save-media DIR` option
    would download each image (X's own CDN, pbs.twimg.com) into the session folder so WALTER can open it
    directly. Cost: no X API calls. Value: the most common partly-read cause the tool can address.
-3. **Stop-listed links: say so in the scan.** Mark any link whose site is on PROME/registry/SITE_STOPS.md
+3. **Stop-listed links: say so in the scan.** Mark any link whose site is on PROME/registry/SITE_STOPS.md (read that file, no second list)
    (Bloomberg tonight) as 'STOP-LISTED: headline only', so no session spends a fetch or a helper on it.
    Small; reads one file.
 4. **Reply parents: free with tonight's fix.** The referenced_tweets expansion already returns the post a
