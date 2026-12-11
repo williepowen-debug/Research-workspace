@@ -1,0 +1,34 @@
+# FEED WINDOW: 30 entries, oldest 2026-11-05 — https://www.courtlistener.com/docket/72203330/feed/
+# ⚠ AT THE 30-ENTRY CAP: older entries are NOT in this feed. 'Not found here' covers only entries dated 2026-11-05 or later.
+# raw saved: /home/willi/.cache/dewey_recap/raw/5c523bd6b0e5a58fe2e12d5e3a2265c29eaf5515f250c281642df2ab01e52d41.xml (fetched fresh, never served from cache)
+# date	title	summary	link
+2026-12-09	Minute entry from 2026-12-09 in United States v. JAMES, 1:26-cr-00029	Status Conference AND ~Util - Set/Reset Deadlines/Hearings	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#minute-entry-488422458
+2026-12-09	Entry #189 in United States v. JAMES, 1:26-cr-00029	Transcript	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-189
+2026-12-09	Entry #188 in United States v. JAMES, 1:26-cr-00029	Memo Endorsement AND ~Util - Set/Reset Deadlines	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-188
+2026-12-09	Entry #187 in United States v. JAMES, 1:26-cr-00029	Order to Continue - Interest of Justice AND ~Util - Set/Reset Deadlines/Hearings AND ~Util - Terminate Motions	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-187
+2026-12-08	Entry #186 in United States v. JAMES, 1:26-cr-00029	Letter	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-186
+2026-12-08	Entry #185 in United States v. JAMES, 1:26-cr-00029	Letter	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-185
+2026-12-07	Entry #184 in United States v. JAMES, 1:26-cr-00029	Quash	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-184
+2026-12-04	Entry #183 in United States v. JAMES, 1:26-cr-00029	Memo Endorsement	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-183
+2026-12-03	Entry #182 in United States v. JAMES, 1:26-cr-00029	Letter	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-182
+2026-12-02	Entry #181 in United States v. JAMES, 1:26-cr-00029	MEMO ENDORSEMENT as to Edward James (2) granting 178 LETTER MOTION addressed to Judge Valerie E. Caproni from Seth D. DuCharme dated Decembe	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-181
+2026-12-02	Entry #180 in United States v. JAMES, 1:26-cr-00029	Memo Endorsement AND ~Util - Set/Reset Deadlines/Hearings	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-180
+2026-12-01	Entry #179 in United States v. JAMES, 1:26-cr-00029	Reply Memorandum of Law in Support of Motion	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-179
+2026-12-01	Entry #178 in United States v. JAMES, 1:26-cr-00029	Letter Motion	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-178
+2026-12-01	Entry #177 in United States v. JAMES, 1:26-cr-00029	Letter	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-177
+2026-12-01	Entry #176 in United States v. JAMES, 1:26-cr-00029	Letter	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-176
+2026-11-30	Entry #175 in United States v. JAMES, 1:26-cr-00029	Memo Endorsement	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-175
+2026-11-24	Entry #172 in United States v. JAMES, 1:26-cr-00029	Memorandum in Opposition to Motion	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-172
+2026-11-24	Entry #171 in United States v. JAMES, 1:26-cr-00029	Letter	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-171
+2026-11-24	Entry #170 in United States v. JAMES, 1:26-cr-00029	Order AND ~Util - Set/Reset Deadlines/Hearings	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-170
+2026-11-20	Entry #169 in United States v. JAMES, 1:26-cr-00029	Response (non-motion)	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-169
+2026-11-10	Entry #167 in United States v. JAMES, 1:26-cr-00029	Memorandum in Opposition to Motion	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-167
+2026-11-09	Entry #166 in United States v. JAMES, 1:26-cr-00029	Memorandum in Opposition to Motion	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-166
+2026-11-09	Entry #165 in United States v. JAMES, 1:26-cr-00029	Letter	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-165
+2026-11-09	Entry #164 in United States v. JAMES, 1:26-cr-00029	Declaration in Support of Motion	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-164
+2026-11-09	Entry #163 in United States v. JAMES, 1:26-cr-00029	Take Deposition	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-163
+2026-11-09	Entry #162 in United States v. JAMES, 1:26-cr-00029	Letter Motion	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-162
+2026-11-06	Entry #161 in United States v. JAMES, 1:26-cr-00029	Order on Motion to Seal Document	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-161
+2026-11-05	Entry #160 in United States v. JAMES, 1:26-cr-00029	Letter Motion	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-160
+2026-11-05	Entry #159 in United States v. JAMES, 1:26-cr-00029	Seal Document	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-159
+2026-11-05	Entry #158 in United States v. JAMES, 1:26-cr-00029	Letter	https://www.courtlistener.com/docket/72203330/united-states-v-james/?order_by=desc#entry-158

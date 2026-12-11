@@ -1128,3 +1128,7 @@ CRITICAL TIMELINE rows rotated at s057 (verbatim):
 ## 36. December 9 s059 rotation (verbatim; hot STATUS wins)
 
 > **s058 (12/07, PROME due-row wake D:L1365):** WINTERKORN ran (T-3, no Verita, no EDGAR; run log `research/2026-12-07_winterkorn/`): **the James status conference moved 12/11 → Tue 12/08 10:30 ET** (ECF 180, read by OTTO); Chu FPTC 12/09 holds; ECF 208 names no NPA witness; McHenry still no winner through Dkt 4201. **THESIS v1.7: the break rule is encoded** (WQ-808 A, read 4 CLEAN; F1 test date 2027-08-25). Inbox 2 drained. No score moved; composite 32. s057 pointer cold §35.
+
+## 37. December 11 s060 rotation (verbatim; hot STATUS wins)
+
+> **s059 (12/09, PROME due-row wake D:L76):** the **Chu final pretrial conference (Castel, 2:00 PM ET today) has NO public outcome yet**: the three CourtListener feeds, fetched 15:55 ET, end at ECF 214 (12/01), nothing dated 12/02–12/09, no minute entry; no press report at 15:56 ET (ML-436). Trial 1/25/27 stands only as last set; the row stays PENDING, next feed checks 12/10 and 12/11. Inbox 8 drained (LG Energy and MeridianLink logged as new theme combo:auto-vendor-outages, ML-437; NEXUS brief repaired). No score moved; composite 32. s058 pointer cold §36.

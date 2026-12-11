@@ -13,6 +13,17 @@ changes (those live in `MAINTENANCE.md`).
 
 **Format:** reverse-chronological. Each entry: `### YYYY-MM-DD — headline`, then **Was → Is**, **Trigger**, **Touches**, and any calibration note. *(Un-fused from the first entry heading 2026-08-14 — the sentence had been concatenated onto an entry title since the v1.2 pass, so the newest entry always inherited the words "Format: reverse-chronological. Each entry:" as part of its heading.)*
 
+### 2026-12-11 — s060 OTTO-33 has no live candidate left: 70% → 15% (current estimate)
+
+**Was → Is:**
+- **OTTO-33 current estimate:** 70% (set 11/05 on the Rule 2004 campaign) → **15%**. The as-made 60% stays the scored probability.
+- **Live candidates:** the Frost funds and St. Bernard Opportunity Fund I (first named in the state-court amendment of 8/21/2026) → **none.** All three were already plaintiffs in the federal noteholder suit's First Amended Complaint, 1:26-cv-01622-JSR ECF 86, filed 4/16/2026, before the 7/25 window (ML-OTTO-441).
+- **No score, colour, threshold or thesis line moved.** V3 stays 5. If OTTO-33 resolves FALSIFIED at 12/31, V3's registered downgrade trigger fires then; it is not anticipated here.
+
+**Trigger:** the plaintiff list, read from free CourtListener sources (API with the existing token, RECAP PDF of ECF 86): `research/2026-12-11_fptc/READOUT.md` §4. Answers the ask parked on WILL_QUEUE 858 (plaintiff-list half).
+
+**Touches:** `thesis/PREDICTIONS.tsv` OTTO-33 (Confidence, Notes); STATUS § PREDICTIONS and the V3 trigger cell; ML-OTTO-441.
+
 ### 2026-12-07 — s058 THESIS v1.7: the break condition re-derived, one test per forward claim (WQ-807 A, WQ-808 A)
 
 **Was → Is:**
