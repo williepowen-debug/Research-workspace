@@ -14,7 +14,7 @@ Prior SCRATCH (12/10) is in git: `git log -p -- AGENTS/BOND/SCRATCH.md`.
 - **Funding deadline** read with D:L1507 (HAWK's outcome). KB-BND-680.
 - **VX-BND-08 state cell** refreshed (was 11/25): December prints 70 to 73 above its 60 line; held 2 (no written step-down rule).
 - **Docket:** FRN-R `91282CRS2` CUSIP added to the 12/23 row (docket_check MISSING → 0). H.4.1 row closed.
-- **WALTER lane 2 → 0** (KB-BND-681; board_log rows).
+- **WALTER lane 3 → 0** (KB-BND-681, 682; board_log rows). 006 says Senate cloture on the House stopgap about 11:45 ET; not waited for.
 - **FR2004 vintage drift** repaired by pattern on STATUS, NEXUS_BRIEF, SCRATCH, THESIS (evidence only), DEALER_CAPACITY, AUCTION_HEALTH, CATALYSTS row 3.
 - Packets: TERRY (no new implication; one construction fact; one condition half met), HOMER (VX-BND-17).
 
@@ -47,4 +47,4 @@ FLAT on this thesis. BOND executes nothing; no expiry reminders.
 
 ## MAIL
 
-Inbox 0 top-level, WALTER 2 → 0. Packets out today: TERRY, HOMER, PROME (delivery memo).
+Inbox 0 top-level, WALTER 3 → 0 (one arrived mid-session). Packets out today: TERRY, HOMER, PROME (delivery memo).
