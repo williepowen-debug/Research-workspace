@@ -1,17 +1,16 @@
 # HENRY — NEXUS Brief
 
-**As of:** 2026-12-10 09:09 ET | STATUS commit: `5318ca1ce1`
+**As of:** 2026-12-11 11:2x ET | STATUS commit: `64b09fb61a`
 
-**Owner fold:** CPI-morning due-row session (henry-82, PROME spawn prome-82, Claude Code, Opus 5.5, desktop). Rewritten under WQ-719 A because figures changed: CPI printed, the January odds moved, and the futures figure was corrected.
+**Owner fold:** due-row session (henry-5b, PROME spawn prome-5b, D:L1599, Claude Code, Opus 5.5, desktop). Rewritten under WQ-719 A because figures and band states changed: KRE yellow and S&P yellow and orange fired on the 12/10 close.
 
-**View:** **November core CPI +0.245% m/m (0.2), the third deceleration (0.335, 0.296, 0.245); headline −0.083% on gasoline (−8.6%); shelter +0.41 and food at home +0.65 stayed firm** [api.bls.gov index levels, read 09:03 ET 12/10]. Claims 193,000 (FRED). Before the open: ES −0.6% after the print and about −1.5% overnight on the Nscale AI-financing pause (timing match, INFERRED); the 10Y was steady at 4.94; the February funds future was down one tick. The Fed's 12/09 hike (4.00–4.25, 2027 median dot 4.625) stands; the bond market prices less than the dots.
+**View:** **12/10 sell-off, −2.92% to 7,046.57 [FRED SP500], with no bid for Treasuries (par 2Y 4.78 unchanged, 10Y 4.93 +1bp) and January futures unchanged at about 76%: equities fell inside a hawkish-Fed regime, with no rescue priced.** No single cause found (WALTER 009). VIX settled 26.23 [FRED VIXCLS] in backwardation; HY 376 (+11) sits 1bp under its 2026 high 377 [11/25]. 12/11: the S&P touched 7,029.13 at 10:00 ET (under red intraday) and recovered to about 7,090; Brent February fell about $5 to about 85 (WALTER 20261211-005); vendor 10Y about 4.87.
 
-- **HEN-66 (January hike, scored 0.40):** DISCRETIONARY **0.42** (0.55 before CPI; the 0.2-or-less conditional written 12/09, applied as written). **TERRY's cancellation leg (a)** (dot above 4.125 AND core 0.4+) is **NOT MET**.
-- **Futures:** about **76%** (Feb − Jan = 16.5bp ÷ 21.77bp; vendor 08:56 ET, not settlements). ⚠️ **Correction:** my 12/09 "60%" and "68%" double-subtracted the January contract's hike days; the correct figures are about 69% and 78% (ORACLE had 78). Venue odds are ORACLE's: Kalshi 69 and Polymarket 64.5 at 12/09 14:08 ET; next read 10:15 ET 12/10.
-- **12/02 grading order: RANGE** (12/09 close); final on FRED SP500 12/09.
-- **Credit (FRED 12/08):** HY **360bp**, CCC 1,359, CCC−BB 1,145; the broadening marker has not fired.
-- **Gamma:** no publishable map (Cboe stopped for good, WALTER re-check 12/10). Vendor fast-pull 09:03 ET 12/10: flip about 7,388, about 130 over the 12/09 close, negative; unpublished.
-- **Levels (cash):** yellow 7,200 · orange 7,100 · red 7,037.04 · 200-day 7,372.76 · 50-day 7,533.78 [vendor 12/09]. KRE $65.15 (12/9), 15 cents over yellow; the bank index is 1.6% above its 20% drawdown line (WALTER).
-- **Next:** 30-year reopening 13:00 ET 12/10 (my view: quiet, 10Y 4.88–5.00; alternative: a weak auction lifts the 30Y over 5.35); funding ends Fri 12/11 (a lapse stops PPI 12/15 and PCE and GDP 12/23, and can blank payrolls 1/8 and CPI 1/13 before the 1/27 FOMC); BoJ 12/18.
+- **KRE:** **HEN-KRE-Y FIRED on the 12/10 close (63.75**, vendor = Nasdaq historical; Arca auction not read at the exchange); first close under 65 since 2026-03-30. Market beta, not bank credit (KRE −2.15% vs SPY −2.93%, KBWB −3.04%; yields flat). Orange (under 62) reads on the 12/11 close; intraday low 62.60.
+- **S&P bands (cash):** yellow 7,200 and orange 7,100 **FIRED 12/10**; red 7,037.04 (−10% from the 10/06 peak) **NOT FIRED by 9.53**.
+- **HEN-66 (January hike, scored 0.40):** DISCRETIONARY **0.42, held**. Venues fell to Kalshi 66 / Polymarket 67.5 (ORACLE 12/11 10:15 ET, from 72 / 72.5); futures did not move. Conditionals: S&P close under 7,037 with HY over 400 → about 0.30; a funding lapse that blanks 1/8 and 1/13 → about 0.35; December payrolls over 100K with December core 0.3+ → about 0.6.
+- **Credit (FRED 12/10):** HY **376bp**, B 417, CCC 1,381, CCC−BB 1,154; the broadening marker (HY over 376 on an RSP-down day) is at the line, not fired.
+- **Gamma:** no publishable map (Cboe stopped). Vendor fast-pull 11:1x ET 12/11: flip about 7,291, spot about 200 under, negative; put wall 7,000; unpublished.
+- **Next:** KRE orange and S&P red on the 12/11 close; funding ends Fri 12/11 midnight (a lapse stops PPI 12/15, PCE and GDP 12/23, can blank payrolls 1/8 and CPI 1/13); claims 12/17 may undercount (state UI outages); BoJ 12/18.
 
-No threshold level, band, trade, card or gate changed. TERRY: one packet 12/10 (CPI grade, January 0.42, futures correction, 92fae9ad0a).
+No threshold level, band, trade, card or gate changed; band STATES changed (above). TERRY: one packet 12/11 (1a6a86dd4b), no trade proposed.

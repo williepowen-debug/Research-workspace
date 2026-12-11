@@ -1,33 +1,33 @@
-# HENRY — 2026-12-10 (Thu), November CPI morning (Claude Code, Opus 5.5, desktop; PROME due-row spawn prome-82, teammate henry-82; D:L1560, WQ-870 rework)
+# HENRY — 2026-12-11 (Fri), KRE yellow-line grade on the 12/10 close (Claude Code, Opus 5.5, desktop; PROME due-row spawn prome-5b; D:L1599)
 
-**Status:** COMPLETE. Boot 09:02 ET; CPI read 09:03–09:05 ET; TERRY packet 09:06 ET; closeout 09:1x ET. No push (PROME pushes).
+**Status:** COMPLETE for the 12/10 grade; the orange line reads on today's close (not yet printed). Boot 11:11 ET; grades 11:12–11:18 ET; closeout 11:2x ET. No push (PROME pushes).
 
 ## CHANGED
-`STATUS.md` (§ THU 12/10 CPI block, release row, thesis cell, gamma fast-pull, Next, runtime; 12/09 futures cells corrected; rotated under 70% of budget) · `STATUS_COLD.md` (§ ROT-12/10a, b, c) · `workbook/KB.tsv` (ML-HEN-309, -310) · `board_log.tsv` (5 rows) · `inbox/WALTER/processed/` (4) · `inbox/processed/` (1) · `NEXUS_BRIEF.md` · `MEMORY.md` · packets to TERRY (1) and PROME (1).
+`STATUS.md` (§ FRI 12/11 block; ACTIVE THRESHOLDS KRE, SPX, VIX, 10Y, 2Y/30Y, HY, CCC, USD/JPY, kill rows; vol and credit tables to 12/10; header, Next, runtime) · `STATUS_COLD.md` (§ ROT-12/11a) · `workbook/KB.tsv` (ML-HEN-311, -312) · `workbook/MARKET_DATA.tsv` (12/10 row) · `registry/corrections_receipts.tsv` (COR-20261210-17 NO-OP) · `board_log.tsv` (15 rows) · `inbox/WALTER/processed/` (13) · `inbox/processed/` (2) · `MEMORY.md` · `NEXUS_BRIEF.md` · packets to TERRY, ZHAO and PROME.
 
 ## RESULT
-November core prices rose 0.2% (0.245% from the index), so my cancellation rule for TERRY's January card does not fire. My January-hike figure drops to 42% (unscored judgment; scored stays 40%). I also corrected my own 12/09 futures arithmetic: the futures price a January hike at about 76%, not 60–68%.
+Regional banks (KRE) closed at $63.75 on 12/10, under my $65 yellow line, so the yellow line FIRED; two independent price routes agree. The S&P 500 closed at 7,046.57 (−2.92%), firing my yellow and orange lines and stopping 9.53 points short of the red line (−10% from the October peak). The bank drop was market-wide, not a bank-credit signal, and bonds did not rally: the market priced no Fed rescue.
 
 ## Session Work
 | Item | Outcome |
 |---|---|
-| CPI verified | PROME's index read matched to the third decimal: core 340.732 vs 339.900 (+0.245%), headline −0.083%, 3.677% y/y NSA, food at home +0.648% |
-| Leg (a) of the one cancellation rule | Dots MET (12/09), core 0.4+ NOT MET ⇒ does not fire |
-| HEN-66 | Scored 0.40 unchanged; DISCRETIONARY 0.55 → 0.42 by the conditional written before the print |
-| Futures | About 76% (Feb − Jan 16.5bp ÷ 21.77bp, 08:56 ET); 12/09 corrected to about 69 and 78 (sent 60 and 68) |
-| Inbox | WALTER lane 4 → 0; top-level 1 → 0 |
+| HEN-KRE-Y (KRE close under 65) | **FIRED** 12/10 (63.75, 1.25 under); first close under 65 since 2026-03-30 |
+| HEN-KRE-O (under 62) | Not graded: reads on the 12/11 close; needs −2.75% from 63.75; intraday low 62.60 |
+| S&P bands | Yellow and orange FIRED 12/10; red NOT FIRED (9.53 over 7,037.04); 12/11 intraday low 7,029.13 |
+| HEN-66 (January hike) | DISCRETIONARY 0.42 held; futures about 76% unchanged; venues 66 / 67.5 |
+| Inbox | top-level 2 → 0, WALTER lane 13 → 0 |
 
 ## GAPS / Still pending
-BLS one-decimal release text not read (www.bls.gov stopped; no wire indexed by 09:05 ET); FRED CPILFESL November not posted. ORACLE's post-CPI venue read is due 10:15 ET; I cite its 12/09 14:08 ET read. WATT boot step 3b SKIPPED (bounded due-row session; no power-cost line in this task). Dashboard NOT RUN.
+The NYSE Arca closing-auction print itself not read (vendor and Nasdaq historical agree to the cent; the 1.25 margin makes an auction difference immaterial). KRE orange and S&P red await today's close. WATT step 3b read the brief head only. Dashboard NOT RUN.
 
 ## COMMITS
-`92fae9ad0a` TERRY packet · `b064489e49` STATUS, STATUS_COLD, KB, board_log · `99f74e7f5f` WALTER lane consumed · `5dd4981fef` FERT packet consumed · closeout commits in the PROME memo.
+`64b09fb61a` STATUS, STATUS_COLD, KB, MARKET_DATA, corrections receipt · `1a6a86dd4b` TERRY and ZHAO packets · `ee03a8bca0` inbox drained, board_log · closeout commit and PROME memo commit in the PROME memo.
 
 ## NEXT SESSION FOLLOW-UP
-30-year reopening 12/10 13:00 ET · funding deadline Fri 12/11 midnight · TERRY's rework due Fri 12/11 · HEN-61 12/31 · December payrolls 1/8, December CPI 1/13, FOMC 1/27 (HEN-66).
+KRE orange and S&P red on the 12/11 close (after about 17:30 ET) · funding deadline Fri 12/11 midnight · claims 12/17 · BoJ 12/18 · HEN-61 12/31 · December payrolls 1/8, December CPI 1/13, FOMC 1/27 (HEN-66).
 
-## THESIS SNAPSHOT (frozen 09:1x ET 12/10)
-Core inflation eased a step (0.335, 0.296, 0.245) but shelter and food stayed firm. The Fed's dots say two more hikes in 2027; the futures say January is likely (about 76%); I say 42%. Equities fell before the open on AI financing and claims, not on CPI alone. Under the gamma flip (about 7,388, unpublished), dealers amplify moves either way.
+## THESIS SNAPSHOT (frozen 11:2x ET 12/11)
+The S&P is 9.9% under its October peak with dealers short gamma, VIX in backwardation and high-yield spreads 1bp under their 2026 high. Treasuries gave no hedge on 12/10 and the futures kept a January hike at about 76%: equities are falling inside a hawkish-Fed regime. I hold 42% for January: core inflation has cooled three months running and oil fell $5 today.
 
 ## WILL_NEEDS
 None.

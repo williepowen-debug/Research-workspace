@@ -35,6 +35,8 @@
 
 - [2026-12-10] **A futures-to-odds conversion that nets out the near contract's excess double-counts when the near contract also holds the meeting.** On 12/09 I subtracted ZQF27's whole excess over the assumed rate as drift, but January carries a 1/27 hike for 4 of 31 days, so I understated the odds by 27/31 (sent 60 and 68; correct 69 and 78; ORACLE had 78 all along). Use (far − near) ÷ (size × (1 − days after the meeting in the near month ÷ days in that month)), here 16.5 ÷ (25 × 27/31) = 76%: it cancels the base and the common drift. Cross-check against the base-rate method; when a peer's figure differs from mine, check mine first.
 
+- [2026-12-11] **Two drafting slips caught before commit, one shape: a number written from the sentence, not from the record.** (1) 'vol-control MET for the first time since 11/25' — the 12/07 settle 23.26 already sat in the 23–24 zone (a 'first' with no series query, LESSONS § superlatives). (2) A forward view gave the alternative 'about 40%' beside my own 0.42 mark for the same event: the alternative's odds are the complement of my mark, or they are a different event. Read each figure in a forward view against the mark it restates.
+
 ## Findings
 
 - [2026-04-17] When oil shocks reverse on unilateral headlines, regional-bank beta (KRE, APO) gives back most of the AM rally by close — conviction bid is small vs beta bid.
@@ -73,17 +75,17 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-10 CPI morning (henry-82; PROME due-row spawn prome-82, D:L1560; desktop, Claude Code, Opus 5.5)
+### CHANGES SINCE — 2026-12-11 due row (henry-5b; PROME spawn prome-5b, D:L1599; desktop, Claude Code, Opus 5.5)
 
-- **November CPI (api.bls.gov index levels, 09:03 ET):** core +0.245% (0.2; Oct 0.296, Sep 0.335), headline −0.083%, 3.677% y/y NSA; shelter +0.41, services less rent of shelter +0.23, core goods −0.11, food at home +0.65. KB ML-HEN-309.
-- **Cancellation rule leg (a) NOT MET** (dot MET, core 0.4+ not met). **HEN-66 DISCRETIONARY 0.42** (the 12/09 pre-print conditional applied as written); scored 0.40 unchanged.
-- **Own correction:** 12/09 futures odds were understated (see Feedback 12/10); futures about 76% at 08:56 ET 12/10. TERRY packet 92fae9ad0a (with doorbell to terry-82); NEXUS_BRIEF rewritten.
-- Inbox: WALTER lane 4 → 0 and top-level 1 → 0 (FERT food at home, agrees). STATUS rotated to under 70% of budget (ROT-12/10a, b, c). Dashboard NOT RUN.
+- **HEN-KRE-Y FIRED on the 12/10 close:** KRE 63.75 on two routes (vendor bar = Nasdaq historical, `AGENTS/REGINALD/scripts/settled_bars.py KRE`, rc 0; that is my official-close check now, the Arca auction itself is not readable here). First close under 65 since 2026-03-30. Beta, not credit (KRE −2.15% vs SPY −2.93%).
+- **S&P yellow and orange FIRED on 12/10** (7,046.57 FRED), red NOT FIRED by 9.53; 12/11 intraday low 7,029.13 (under red intraday). VIX settle 26.23 (backwardation). HY 376 (+11), at the broadening line, not over. Treasury par 12/10 flat (2Y 4.78, 10Y 4.93): no duration bid.
+- **HEN-66 DISCRETIONARY 0.42 held** (futures about 76% unchanged; venues 66 / 67.5 from 72 / 72.5). New conditionals: S&P close under 7,037 with HY over 400 → about 0.30; lapse blanking 1/8 and 1/13 → about 0.35; payrolls over 100K with December core 0.3+ → about 0.6. HEN-61 DISCRETIONARY about 2%.
+- Packets: TERRY (tradeability, no trade) and ZHAO (US core goods −0.114%), 1a6a86dd4b. Inbox 2 → 0, WALTER lane 13 → 0. COR-20261210-17 NO-OP. STATUS § WED 12/09 CLOSE → STATUS_COLD § ROT-12/11a. Dashboard NOT RUN.
 
 ### NEXT SESSION
 
-1. **ORACLE's 10:15 ET 12/10 post-CPI venue read** and TERRY's rework packet (due Fri 12/11, D:L1560): check that my 0.42 and the 76% futures figure travelled as written; reconcile if ORACLE's futures figure differs.
-2. FRED catch-up: SP500 and VIXCLS 12/09 (confirm RANGE, settle the 20.66 / 20.73 / 21.08 VIX reads), HY and CCC 12/09–12/10, CPILFESL November (cross-check of 0.245%). 30-year reopening 12/10 13:00 ET result against my forward view (STATUS § THU 12/10: quiet, 10Y 4.88–5.00; alternative 30Y over 5.35 on a weak auction).
-3. **Fri 12/11 funding deadline** (D:L1507): a lapse from Sat 12/12 stops PPI 12/15, PCE and GDP 12/23, and could blank payrolls 1/8 and CPI 1/13 before the 1/27 FOMC (HEN-66).
-4. **READS mode questions (PROME 12/09 16:00 ET, `inbox/processed/...reads-declaration-registered-mode-questions-yours.md`; at a session with room):** answer six rows by a corrected declaration memo; first: `inbox/*.md` is read whole when flagged (step 3d), so declare it scoped with that note; then WATT 3b (honoured how, or stale step), COMPLETION_SPEC paragraphs, ECON_CALENDAR whole on rebuild day, STATUS_COLD / LESSONS_ARCHIVE mode, `boot.py`'s 400-byte read of THESIS_VALIDATION.
-5. Republish the dashboard (same URL) at the next desk session; Nvidia 10-Q Other income line.
+1. **Grade KRE orange (under 62) and S&P red (under 7,037.04) on the 12/11 close** if not yet graded: KRE through `settled_bars.py` after about 17:30 ET; S&P on FRED SP500 12/11. A KRE red close (under 60) is a WALTER signal (charter § CROSS-AGENT SIGNALS: REGINALD, PROME 🔴); S&P −10% is too (CARL, PROME 🔴).
+2. **Funding deadline Fri 12/11 23:59 ET** (D:L1507): a lapse stops PPI 12/15, PCE and GDP 12/23 and can blank payrolls 1/8 and CPI 1/13 before the 1/27 FOMC (HEN-66 conditional → about 0.35).
+3. Claims week ending 12/12 (released Thu 12/17) may undercount on Maryland's UI stop (WALTER 015; LABOR grades). BoJ 12/18 (SAM).
+4. **READS mode questions (PROME 12/09, `inbox/processed/...reads-declaration-registered-mode-questions-yours.md`):** six rows, still unanswered; first: `inbox/*.md` read whole when flagged (step 3d).
+5. Republish the dashboard (same URL); Nvidia 10-Q Other income line.
