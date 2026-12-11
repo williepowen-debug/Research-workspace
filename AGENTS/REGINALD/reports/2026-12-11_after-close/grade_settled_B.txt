@@ -1,0 +1,132 @@
+pulled 2026-12-11 16:33:27 ET
+
+=== window 2026-12-01 -> 2026-12-04
+ZIONP   16.425 -> 16.217 div 0.0000 -1.268% vol_end 4978
+WAL-PA  24.380 -> 24.470 div 0.0000 +0.369% vol_end 40180
+OZKAP   14.390 -> 14.560 div 0.0000 +1.181% vol_end 26100
+VLYPO   23.450 -> 23.300 div 0.0000 -0.640% vol_end 22700
+VLYPP   24.400 -> 24.120 div 0.0000 -1.148% vol_end 12900
+CFG-PE  17.340 -> 16.650 div 0.0000 -3.979% vol_end 116809
+HBANL   24.860 -> 24.690 div 0.0000 -0.684% vol_end 24100
+HBANM   18.690 -> 18.410 div 0.0000 -1.498% vol_end 27700
+KEY-PI  24.970 -> 24.965 div 0.0000 -0.020% vol_end 70963
+TFC-PR  16.520 -> 16.260 div 0.0000 -1.574% vol_end 208631
+n=10 counted=True mean -0.9259% rounded -0.93% TRUE=False
+PFF  27.87 -> 27.53 -1.22%
+HYG  76.24 -> 76.35 +0.14%
+KRE  68.89 -> 66.77 -3.08%
+SPY  739.05 -> 728.08 -1.48%
+
+=== window 2026-12-02 -> 2026-12-07
+ZIONP   16.460 -> 16.030 div 0.0000 -2.612% vol_end 4928
+WAL-PA  24.430 -> 24.480 div 0.0000 +0.205% vol_end 40873
+OZKAP   14.560 -> 14.530 div 0.0000 -0.206% vol_end 63000
+VLYPO   23.350 -> 23.110 div 0.0000 -1.028% vol_end 14900
+VLYPP   24.370 -> 24.120 div 0.0000 -1.026% vol_end 8000
+CFG-PE  17.490 -> 16.650 div 0.0000 -4.803% vol_end 90685
+HBANL   24.900 -> 24.900 div 0.0000 +0.000% vol_end 35200
+HBANM   18.910 -> 18.200 div 0.0000 -3.755% vol_end 42500
+KEY-PI  24.970 -> 24.970 div 0.0000 +0.000% vol_end 68186
+TFC-PR  16.650 -> 16.020 div 0.0000 -3.784% vol_end 219354
+n=10 counted=True mean -1.7009% rounded -1.70% TRUE=False
+PFF  27.93 -> 27.39 -1.93%
+HYG  76.33 -> 76.16 -0.22%
+KRE  68.45 -> 65.72 -3.99%
+SPY  738.86 -> 721.14 -2.40%
+
+=== window 2026-12-03 -> 2026-12-08
+ZIONP   16.310 -> 16.029 div 0.0000 -1.722% vol_end 5075
+WAL-PA  24.510 -> 24.400 div 0.0000 -0.449% vol_end 31592
+OZKAP   14.400 -> 14.250 div 0.0000 -1.042% vol_end 53900
+VLYPO   23.310 -> 23.150 div 0.0000 -0.686% vol_end 13200
+VLYPP   24.210 -> 24.080 div 0.0000 -0.537% vol_end 9100
+CFG-PE  17.070 -> 16.530 div 0.0000 -3.163% vol_end 135473
+HBANL   24.750 -> 24.650 div 0.0000 -0.404% vol_end 46600
+HBANM   18.450 -> 18.070 div 0.0000 -2.060% vol_end 46100
+KEY-PI  24.960 -> 24.970 div 0.0000 +0.040% vol_end 122860
+TFC-PR  16.360 -> 15.720 div 0.0000 -3.912% vol_end 327092
+n=10 counted=True mean -1.3934% rounded -1.39% TRUE=False
+PFF  27.73 -> 27.26 -1.69%
+HYG  76.33 -> 76.21 -0.16%
+KRE  67.02 -> 65.63 -2.07%
+SPY  739.18 -> 724.36 -2.00%
+
+=== window 2026-12-04 -> 2026-12-09
+ZIONP   16.217 -> 15.990 div 0.0000 -1.399% vol_end 4050
+WAL-PA  24.470 -> 24.290 div 0.0000 -0.736% vol_end 44125
+OZKAP   14.560 -> 14.500 div 0.0000 -0.412% vol_end 40000
+VLYPO   23.300 -> 23.150 div 0.0000 -0.644% vol_end 18400
+VLYPP   24.120 -> 24.090 div 0.0000 -0.124% vol_end 10600
+CFG-PE  16.650 -> 16.850 div 0.0000 +1.201% vol_end 127049
+HBANL   24.690 -> 24.740 div 0.0000 +0.203% vol_end 39800
+HBANM   18.410 -> 18.205 div 0.0000 -1.114% vol_end 21200
+KEY-PI  24.965 -> 24.980 div 0.0000 +0.060% vol_end 85130
+TFC-PR  16.260 -> 15.850 div 0.0000 -2.522% vol_end 225215
+n=10 counted=True mean -0.5486% rounded -0.55% TRUE=False
+PFF  27.53 -> 27.41 -0.44%
+HYG  76.35 -> 76.34 -0.01%
+KRE  66.77 -> 65.15 -2.43%
+SPY  728.08 -> 724.75 -0.46%
+
+=== window 2026-12-07 -> 2026-12-10
+ZIONP   16.030 -> 15.780 div 0.0000 -1.560% vol_end 12278
+WAL-PA  24.480 -> 24.000 div 0.0000 -1.961% vol_end 64307
+OZKAP   14.530 -> 14.460 div 0.0000 -0.482% vol_end 55800
+VLYPO   23.110 -> 23.150 div 0.0000 +0.173% vol_end 4700
+VLYPP   24.120 -> 24.190 div 0.0000 +0.290% vol_end 10000
+CFG-PE  16.650 -> 16.730 div 0.0000 +0.480% vol_end 181264
+HBANL   24.900 -> 24.630 div 0.0000 -1.084% vol_end 20900
+HBANM   18.200 -> 17.970 div 0.0000 -1.264% vol_end 44500
+KEY-PI  24.970 -> 24.970 div 0.0000 +0.000% vol_end 32654
+TFC-PR  16.020 -> 15.680 div 0.0000 -2.122% vol_end 842856
+n=10 counted=True mean -0.7529% rounded -0.75% TRUE=False
+PFF  27.39 -> 27.03 -1.31%
+HYG  76.16 -> 75.95 -0.28%
+KRE  65.72 -> 63.75 -3.00%
+SPY  721.14 -> 703.50 -2.45%
+
+=== window 2026-12-08 -> 2026-12-11
+ZIONP   16.029 -> 15.990 div 0.0000 -0.245% vol_end 4819
+WAL-PA  24.400 -> 24.100 div 0.0000 -1.230% vol_end 48288
+OZKAP   14.250 -> 14.470 div 0.0000 +1.544% vol_end 50961
+VLYPO   23.150 -> 23.350 div 0.0000 +0.863% vol_end 4636
+VLYPP   24.080 -> 24.380 div 0.0000 +1.246% vol_end 10663
+CFG-PE  16.530 -> 16.800 div 0.0000 +1.633% vol_end 119118
+HBANL   24.650 -> 24.250 div 0.0000 -1.623% vol_end 43065
+HBANM   18.070 -> 18.070 div 0.0000 +0.000% vol_end 55569
+KEY-PI  24.970 -> 24.980 div 0.0000 +0.040% vol_end 49247
+TFC-PR  15.720 -> 15.540 div 0.0000 -1.145% vol_end 282425
+n=10 counted=True mean +0.1085% rounded +0.11% TRUE=False
+PFF  27.26 -> 27.00 -0.95%
+HYG  76.21 -> 76.12 -0.12%
+KRE  65.63 -> 62.54 -4.71%
+SPY  724.36 -> 705.29 -2.63%
+
+=== day 12/10 -> 12/11 per name
+ZIONP   +1.331%
+WAL-PA  +0.417%
+OZKAP   +0.069%
+VLYPO   +0.863%
+VLYPP   +0.785%
+CFG-PE  +0.418%
+HBANL   -1.543%
+HBANM   +0.556%
+KEY-PI  +0.040%
+TFC-PR  -0.893%
+basket day mean +0.204% (n=10)
+
+KRE   last 2026-12-11 close 62.540 prev 63.750 day -1.90% vol 35844943
+WAL   last 2026-12-11 close 61.650 prev 63.020 day -2.17% vol 2351260
+SPY   last 2026-12-11 close 705.290 prev 703.500 day +0.25% vol 60063307
+IWM   last 2026-12-11 close 263.250 prev 264.130 day -0.33% vol 28517389
+KBWB  last 2026-12-11 close 77.900 prev 78.830 day -1.18% vol 3770852
+KBE   last 2026-12-11 close 57.790 prev 58.660 day -1.48% vol 3691718
+XLF   last 2026-12-11 close 54.310 prev 54.670 day -0.66% vol 39703010
+PFF   last 2026-12-11 close 27.000 prev 27.030 day -0.11% vol 6136429
+HYG   last 2026-12-11 close 76.120 prev 75.950 day +0.22% vol 38144369
+^VIX  last 2026-12-11 close 23.250 prev 26.230 day -11.36% vol 0
+^TNX  last 2026-12-11 close 4.883 prev 4.929 day -0.93% vol 0
+
+=== Nasdaq witness (secondaryData = 4:00 PM close)
+KRE {"primary": {"lastSalePrice": "$62.58", "netChange": "+0.06", "percentageChange": "+0.10%", "deltaIndicator": "up", "lastTradeTimestamp": "Dec 11, 2026 4:33 PM ET", "isRealTime": true, "bidPrice": "$62.55", "askPrice": "$62.65", "bidSize": "3", "askSize": "100", "volume": "35,898,176.208900", "currency": null}, "secondary": {"lastSalePrice": "$62.52", "netChange": "-1.23", "percentageChange": "-1.93%", "deltaIndicator": "down", "lastTradeTimestamp": "Closed at Dec 11, 2026 4:00 PM ET", "isRealTime": false, "bidPrice": "", "askPrice": "", "bidSize": "", "askSize": "", "volume": "", "currency": null}, "status": "Global Trading Session"}
+WAL {"primary": {"lastSalePrice": "$62.4284", "netChange": "+0.8084", "percentageChange": "+1.31%", "deltaIndicator": "up", "lastTradeTimestamp": "Dec 11, 2026 4:33 PM ET", "isRealTime": true, "bidPrice": "$60.58", "askPrice": "$68.26", "bidSize": "20", "askSize": "100", "volume": "2,351,270.383881", "currency": null}, "secondary": {"lastSalePrice": "$61.62", "netChange": "-1.40", "percentageChange": "-2.22%", "deltaIndicator": "down", "lastTradeTimestamp": "Closed at Dec 11, 2026 4:00 PM ET", "isRealTime": false, "bidPrice": "", "askPrice": "", "bidSize": "", "askSize": "", "volume": "", "currency": null}, "status": "Global Trading Session"}
