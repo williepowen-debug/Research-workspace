@@ -1,5 +1,23 @@
 # SHADE SCRATCH — restart handoff
 
+## Wake — 2026-12-11 11:24 ET to 11:30 ET (PROME prome-5b one-touch session on WALTER SIG-W-20261211-007, PRIORITY; Claude Code, Opus 5.5; the launch message is the closeout ask; SEC calls through `scripts/sec_contact.py`; no pull, no push)
+
+**WHAT I DID** (record `research/PRINCIPAL_DAY9_DISCOUNT_AND_INBOX_2026-12-11.md`; STATUS §0ak):
+- Answered WALTER: PFG -5.32% ($92.89) vs life basket -1.58% from the 12/10 close to 11:25 ET 12/11 (intraday) = -3.74 pts, the first outage-specific discount; -2.06 since 12/02. About $0.5B to $0.8B relative (INFERRED). Equity read changes; insurer read (capital, liquidity, ratings) does not; not a wrapper event.
+- EDGAR 16:25Z: no Principal 8-K (two routine director phantom-stock Form 4s); five 5.04 blackout 8-Ks, no sixth. Amex's Feb 2, 2027 is its regular trading window, not an outage estimate (8-K text): corrects the "weeks, not days" inference.
+- Forward UNSCORED: restore by 12/31 60% (was 70%); 8-K by 12/31 45% (was 40%); data by 1/31 35%; outlook by 3/31 7%. No investment implication within SHADE's thesis; facts to TERRY.
+- WALTER 008: Dubitsky's $15B AMAPS at AAIA is under my consolidated floor ($17,013M six named, 9/30). **Own correction:** STATUS §3 and REFERENCE §2 had carried the 6/30 $13.515B as live; fixed.
+- Inbox 1+3 → 0+0. STATUS §0aj rotated (crc32 `37539da6`). MEMORY lesson not added (MEMORY 74% of budget, 192 B to trigger); candidate: *a date in a filing is bounded by its clause: Amex's Feb 2 bounded the officers' window, not the outage.*
+
+**NEXT SESSION, in order:**
+1. Confirm the PFG discount on the 12/11 close (my 12/10 marker: more than about 3 points behind the basket over a window with a disclosure); then only on movement: Principal 8-K, data notice, restore date, rating outlook.
+2. `T-SHADE-01` read on the latest completed close with LIQUID's newest HY cell (still not run, 12/10 and 12/11).
+3. AAIA Q3 2026 Schedule D: AMAPS lines by name, to test Dubitsky's $15B-at-AAIA claim.
+4. DAEDALUS: re-date the `TRADE.md` DECLARED FLAT line at a session before 2027-02-27 if still flat.
+5. The 12/9 list below (FY2026 annuals 2027-03-01, Nvidia 10-K, AANY/ALRe/USL/VALIC, SHD-04, Delaware Life AM Best and DOI), unchanged.
+
+**Mail state:** memo `PROME/inbox/2026-12-11_from-SHADE_principal-day9-discount.md`; packet `AGENTS/TERRY/inbox/2026-12-11_from-SHADE_principal-day9-discount.md` (bc08f0953d). No new site stops.
+
 ## Wake — 2026-12-10 22:51 ET to 23:03 ET (PROME prome-59 one-touch session on WALTER SIG-W-20261211-002, PRIORITY, Will's request; Claude Code, Opus 5.5; the launch message is the closeout ask; no pull, no push)
 
 **WHAT I DID** (record `research/PRINCIPAL_DAY8_AND_INBOX_2026-12-10.md`; STATUS §0aj):
@@ -18,15 +36,7 @@
 
 **Mail state:** memo `PROME/inbox/2026-12-10_from-SHADE_principal-day8-and-inbox.md`; packet `AGENTS/CYPHER/inbox/2026-12-10_from-SHADE_principal-day8-peer-8k-sweep.md`. New stops 12/10: napa-net.org (403), psca.org (403), ecfr.gov (unblock page; use Cornell LII).
 
-## Wake — 2026-12-09 19:47 ET to 2026-12-10 00:28 ET (Will-launched desk window, boot + inbox; Claude Code, Opus 5.5; closed on PROME prome-c6's relay of Will's "direct all our spawned agents to close", 00:28 ET)
-
-**WHAT I DID:** boot only, no new research. WALTER inbox 4 → 0, all in `board_log.tsv` (commits 900694ff86, 979634406b, both on origin):
-- SIG-W-20261209-012 row 1: Rowan (Apollo) "whole wave of insurer collapses in 2027", Bloomberg AI summary, article unread; my web search found no source with the 2027 timeline (only his Dec 2025, May 2026, Sep 2026 attacks on rivals). Interested speaker. combo:insurer-failures.
-- SIG-W-20261209-016: Nscale paused its Monarch WV campus (Anthropic tenant) on financing; Nvidia backstop talks reported stalled (headlines, unread). No AAIA/AGL Nscale line per the 12/9 search. Supports §0ai; the ≈12% forward view is unchanged. combo:ai-credit-in-wrapper.
-- -014/-015: Jefferson Railhead (Frisco TX) foreclosure averted; Simmons repaid in full 11/23 (8-K; property match INFERRED); buyer reported as a Liberty Bankers Insurance Group affiliate (search summary, unread). Not a watchlist name.
-No score, band, X1 state, threshold or STATUS figure moved; STATUS and NEXUS_BRIEF untouched by rule. The `T-SHADE-01` read on the 12/09 close was offered and not run.
-
-**NEXT SESSION:** unchanged from the 12/9 17:17 list below, item 4 first (the `T-SHADE-01` read on the latest completed close with LIQUID's newest HY cell). Optional: Liberty Bankers statutory schedules, only if the Frisco purchase is confirmed.
+**Prior handoff** (12/9 19:47 boot-only window, WALTER 4 → 0) → `git show d86f1f4bff:AGENTS/SHADE/SCRATCH.md`.
 
 ## Wake — 2026-12-09 from 17:17 ET (PROME prome-e4 one-touch session, D:L1570, WQ-875 B; Claude Code, Opus 5.5; the launch message is the closeout ask; SEC calls through `scripts/sec_contact.py`; no pull, no push)
 

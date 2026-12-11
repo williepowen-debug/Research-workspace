@@ -328,3 +328,8 @@ Structural-change log for SHADE architecture: docs/scripts/protocol/schema chang
 
 - Rotated STATUS §0ai (12/9 AI-campus debt) and the prior-bottom-line pointer chain → `archive/STATUS_ROTATED_SECTIONS_2026-12-10.md` (crc32 `664cc3b7`, `tail -n +5`, recomputed from the archived copy); STATUS 69% of budget after (`scripts/read_cap_check.py --agent SHADE`, rc 0). New §0aj.
 - New research record `research/PRINCIPAL_DAY8_AND_INBOX_2026-12-10.md`. Two correction receipts (COR-20261210-05, -17, NO-OP) in `registry/corrections_receipts.tsv`. Retirement scan (10a) not run this session (one-touch, late); the 12/9 candidate stands.
+
+## 2026-12-11 — Principal day 9 session (PROME prome-5b, WALTER SIG-W-20261211-007): STATUS rotation, new record
+
+- Rotated STATUS §0aj (12/10 Principal day 8, Fitch) and the 12/08 late and 12/08 pm pointer bullets → `archive/STATUS_ROTATED_SECTIONS_2026-12-11.md` (crc32 `37539da6`, `tail -n +5`, recomputed from the archived copy); STATUS 70% of budget after, under the 22,785 B stop (`scripts/read_cap_check.py --agent SHADE`, rc 0). New §0ak.
+- New research record `research/PRINCIPAL_DAY9_DISCOUNT_AND_INBOX_2026-12-11.md`. REFERENCE §2 AMAPS row carried forward to the 9/30 figure from my own 11/6 record. Retirement scan (10a) not run (one-touch session); the 12/9 candidate stands.
