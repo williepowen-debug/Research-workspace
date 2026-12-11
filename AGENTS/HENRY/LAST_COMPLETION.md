@@ -1,33 +1,33 @@
-# HENRY — 2026-12-11 (Fri), KRE yellow-line grade on the 12/10 close (Claude Code, Opus 5.5, desktop; PROME due-row spawn prome-5b; D:L1599)
+# HENRY — 2026-12-11 (Fri) post-close, KRE orange and S&P red graded on the 12/11 close (Claude Code, Opus 5.5, desktop; PROME due-row spawn prome-5b; D:L1610)
 
-**Status:** COMPLETE for the 12/10 grade; the orange line reads on today's close (not yet printed). Boot 11:11 ET; grades 11:12–11:18 ET; closeout 11:2x ET. No push (PROME pushes).
+**Status:** COMPLETE. Boot 17:27 ET; closing prints pulled 17:32 ET (`date`); closeout 17:3x ET. No push (PROME pushes).
 
 ## CHANGED
-`STATUS.md` (§ FRI 12/11 block; ACTIVE THRESHOLDS KRE, SPX, VIX, 10Y, 2Y/30Y, HY, CCC, USD/JPY, kill rows; vol and credit tables to 12/10; header, Next, runtime) · `STATUS_COLD.md` (§ ROT-12/11a) · `workbook/KB.tsv` (ML-HEN-311, -312) · `workbook/MARKET_DATA.tsv` (12/10 row) · `registry/corrections_receipts.tsv` (COR-20261210-17 NO-OP) · `board_log.tsv` (15 rows) · `inbox/WALTER/processed/` (13) · `inbox/processed/` (2) · `MEMORY.md` · `NEXUS_BRIEF.md` · packets to TERRY, ZHAO and PROME.
+`STATUS.md` (§ FRI 12/11 CLOSE; ACTIVE THRESHOLDS SPX, KRE, VIX, 10Y, 2Y/30Y; vol table 12/11 row; header, session, Next) · `workbook/KB.tsv` (ML-HEN-313 to 315) · `workbook/MARKET_DATA.tsv` (12/11 row) · `board_log.tsv` (7 rows) · `registry/corrections_receipts.tsv` (COR-20261211-09 NO-OP) · `inbox/processed/` (1) · `inbox/WALTER/processed/` (6) · `NEXUS_BRIEF.md` · `MEMORY.md` · packets to TERRY and PROME.
 
 ## RESULT
-Regional banks (KRE) closed at $63.75 on 12/10, under my $65 yellow line, so the yellow line FIRED; two independent price routes agree. The S&P 500 closed at 7,046.57 (−2.92%), firing my yellow and orange lines and stopping 9.53 points short of the red line (−10% from the October peak). The bank drop was market-wide, not a bank-credit signal, and bonds did not rally: the market priced no Fed rescue.
+Regional banks (KRE) closed at $62.52 on 12/11 (official 4:00 PM close; the vendor shows $62.54), 52 cents above my $62 orange line, so orange did NOT fire. The S&P 500 closed at 7,066.17, 29 points above the red line (10% under the October peak), so red did NOT fire. Banks fell for a tenth straight day, 1.9% on a day the S&P rose and Treasury yields fell, while junk bonds and bank preferreds rose: selling of bank shares only, cause unknown.
 
 ## Session Work
 | Item | Outcome |
 |---|---|
-| HEN-KRE-Y (KRE close under 65) | **FIRED** 12/10 (63.75, 1.25 under); first close under 65 since 2026-03-30 |
-| HEN-KRE-O (under 62) | Not graded: reads on the 12/11 close; needs −2.75% from 63.75; intraday low 62.60 |
-| S&P bands | Yellow and orange FIRED 12/10; red NOT FIRED (9.53 over 7,037.04); 12/11 intraday low 7,029.13 |
-| HEN-66 (January hike) | DISCRETIONARY 0.42 held; futures about 76% unchanged; venues 66 / 67.5 |
-| Inbox | top-level 2 → 0, WALTER lane 13 → 0 |
+| HEN-KRE-O (KRE close under 62) | **NOT FIRED** 12/11 (62.52 Nasdaq / 62.54 vendor; 0.52 over); red (under 60) 2.52 away |
+| S&P red (close under 7,037.04) | **NOT FIRED** (7,066.17 vendor, 29.13 over; FRED pending); still under yellow and orange |
+| HEN-66 (January hike) | DISCRETIONARY 0.42 held (no new read; its S&P-and-HY conditional did not occur) |
+| Funding deadline | One search, no final-passage report found: outcome UNKNOWN to me |
+| Inbox | top-level 1 → 0, WALTER lane 6 → 0; COR-20261211-09 NO-OP |
 
 ## GAPS / Still pending
-The NYSE Arca closing-auction print itself not read (vendor and Nasdaq historical agree to the cent; the 1.25 margin makes an auction difference immaterial). KRE orange and S&P red await today's close. WATT step 3b read the brief head only. Dashboard NOT RUN.
+S&P close on one route until FRED SP500 12/11 posts. KRE routes differ by $0.02 (Nasdaq historical had no 12/11 row at 17:32 ET). VIX 23.25 is the vendor figure, not the settle. SKIPPED: boot step 3b (WATT read) and 3c (`boot.py`; the closes were pulled at their routes directly) in this bounded due-row session. Dashboard NOT RUN.
 
 ## COMMITS
-`64b09fb61a` STATUS, STATUS_COLD, KB, MARKET_DATA, corrections receipt · `1a6a86dd4b` TERRY and ZHAO packets · `ee03a8bca0` inbox drained, board_log · closeout commit and PROME memo commit in the PROME memo.
+`cb8ecd0bf0` STATUS, KB, MARKET_DATA, board_log, receipt, inbox moves · `33d56a090b` TERRY packet · `620fade5cd` NEXUS_BRIEF · closeout commit and PROME memo commit in the PROME memo.
 
 ## NEXT SESSION FOLLOW-UP
-KRE orange and S&P red on the 12/11 close (after about 17:30 ET) · funding deadline Fri 12/11 midnight · claims 12/17 · BoJ 12/18 · HEN-61 12/31 · December payrolls 1/8, December CPI 1/13, FOMC 1/27 (HEN-66).
+FRED confirmation of the 12/11 S&P and VIX (about 12/14) · funding outcome (lapse would stop PPI 12/15, PCE and GDP 12/23) · claims 12/17 · BoJ 12/18 · H.8 12/18 · HEN-61 12/31 · December payrolls 1/8, December CPI 1/13, FOMC 1/27 (HEN-66).
 
-## THESIS SNAPSHOT (frozen 11:2x ET 12/11)
-The S&P is 9.9% under its October peak with dealers short gamma, VIX in backwardation and high-yield spreads 1bp under their 2026 high. Treasuries gave no hedge on 12/10 and the futures kept a January hike at about 76%: equities are falling inside a hawkish-Fed regime. I hold 42% for January: core inflation has cooled three months running and oil fell $5 today.
+## THESIS SNAPSHOT (frozen 17:3x ET 12/11)
+The S&P is 9.6% under its October peak and held above its red line on the close after trading under it in the morning. Regional banks have fallen ten sessions in a row and now fall even on up days with falling yields, which no longer looks like market beta; credit (junk funds, bank preferreds) does not confirm it. I hold 42% for a January hike.
 
 ## WILL_NEEDS
 None.

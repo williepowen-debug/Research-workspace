@@ -75,17 +75,17 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-11 due row (henry-5b; PROME spawn prome-5b, D:L1599; desktop, Claude Code, Opus 5.5)
+### CHANGES SINCE — 2026-12-11 post-close due row (PROME spawn prome-5b, D:L1610; desktop, Claude Code, Opus 5.5)
 
-- **HEN-KRE-Y FIRED on the 12/10 close:** KRE 63.75 on two routes (vendor bar = Nasdaq historical, `AGENTS/REGINALD/scripts/settled_bars.py KRE`, rc 0; that is my official-close check now, the Arca auction itself is not readable here). First close under 65 since 2026-03-30. Beta, not credit (KRE −2.15% vs SPY −2.93%).
-- **S&P yellow and orange FIRED on 12/10** (7,046.57 FRED), red NOT FIRED by 9.53; 12/11 intraday low 7,029.13 (under red intraday). VIX settle 26.23 (backwardation). HY 376 (+11), at the broadening line, not over. Treasury par 12/10 flat (2Y 4.78, 10Y 4.93): no duration bid.
-- **HEN-66 DISCRETIONARY 0.42 held** (futures about 76% unchanged; venues 66 / 67.5 from 72 / 72.5). New conditionals: S&P close under 7,037 with HY over 400 → about 0.30; lapse blanking 1/8 and 1/13 → about 0.35; payrolls over 100K with December core 0.3+ → about 0.6. HEN-61 DISCRETIONARY about 2%.
-- Packets: TERRY (tradeability, no trade) and ZHAO (US core goods −0.114%), 1a6a86dd4b. Inbox 2 → 0, WALTER lane 13 → 0. COR-20261210-17 NO-OP. STATUS § WED 12/09 CLOSE → STATUS_COLD § ROT-12/11a. Dashboard NOT RUN.
+- **HEN-KRE-O NOT FIRED on the 12/11 close:** KRE 62.52 Nasdaq official 4:00 PM close (quote page) vs vendor bar 62.54; 0.52 over 62 on either. Tenth straight lower close, at its session low; down 1.9% while the S&P rose 0.28% and par yields fell 4–5bp, with junk funds and bank preferreds up: equity-only, cause UNKNOWN (REGINALD the same).
+- **S&P red NOT FIRED:** 7,066.17 vendor, 29.13 over 7,037.04; FRED SP500 12/11 not posted at 17:32 ET (PROVISIONAL, one route). VIX 23.25 vendor provisional.
+- HEN-66 0.42 held (no new read). Funding: one search found no final-passage report; outcome UNKNOWN to me. TERRY packet 33d56a090b; STATUS/KB/inbox cb8ecd0bf0; brief 620fade5cd. Inbox 1 → 0, WALTER lane 6 → 0; COR-20261211-09 NO-OP.
+- **Route note:** `settled_bars.py` drops TODAY's bar by design and Nasdaq historical had no 12/11 row at 17:32 ET, so a same-evening grade uses the vendor bar plus `api.nasdaq.com/api/quote/KRE/info?assetclass=etf` secondaryData ("Closed at ... 4:00 PM ET"). The two differed by $0.02 (62.52 vs 62.54); say which one grades when a line is that close.
 
 ### NEXT SESSION
 
-1. **Grade KRE orange (under 62) and S&P red (under 7,037.04) on the 12/11 close** if not yet graded: KRE through `settled_bars.py` after about 17:30 ET; S&P on FRED SP500 12/11. A KRE red close (under 60) is a WALTER signal (charter § CROSS-AGENT SIGNALS: REGINALD, PROME 🔴); S&P −10% is too (CARL, PROME 🔴).
-2. **Funding deadline Fri 12/11 23:59 ET** (D:L1507): a lapse stops PPI 12/15, PCE and GDP 12/23 and can blank payrolls 1/8 and CPI 1/13 before the 1/27 FOMC (HEN-66 conditional → about 0.35).
-3. Claims week ending 12/12 (released Thu 12/17) may undercount on Maryland's UI stop (WALTER 015; LABOR grades). BoJ 12/18 (SAM).
-4. **READS mode questions (PROME 12/09, `inbox/processed/...reads-declaration-registered-mode-questions-yours.md`):** six rows, still unanswered; first: `inbox/*.md` read whole when flagged (step 3d).
+1. **Confirm on FRED (about Mon 12/14):** SP500 12/11 (7,066.17 vendor) and VIXCLS 12/11 (23.25 vendor); KRE 12/11 on Nasdaq historical (62.52 vs 62.54). HY, CCC 12/11.
+2. **Funding outcome** (D:L1507): if it lapsed from Sat 12/12, PPI 12/15, PCE and GDP 12/23 stop, and payrolls 1/8 and CPI 1/13 can blank (HEN-66 conditional → about 0.35).
+3. KRE red (under 60) is a WALTER signal (REGINALD, PROME 🔴); 2.52 away on 12/11. Claims 12/17 may undercount (WALTER 015). BoJ 12/18 (SAM). H.8 12/18 is the first to see the selloff (REGINALD).
+4. **READS mode questions (PROME 12/09):** six rows, still unanswered.
 5. Republish the dashboard (same URL); Nvidia 10-Q Other income line.
