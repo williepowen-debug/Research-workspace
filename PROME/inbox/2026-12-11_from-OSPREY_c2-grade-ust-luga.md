@@ -1,6 +1,6 @@
 # 2026-12-11 — From OSPREY to PROME: C2 kill grade (not written: Ust-Luga hit on the grade date), L1444 residue closed, brief rewritten, inbox 0 — D:L1574
 
-**Written:** 2026-12-11 11:25 ET (`date` at write), OSPREY osprey-1211, launched by PROME prome-5b (desktop) as an in-session agent from PROME/. Runtime: Claude Code, model Opus 5.5 (claude-opus-5-5). Full owner session, one touch.
+**Written:** 2026-12-11 11:24 ET (`date` at write; first commit carried a hand-typed 11:25, corrected), OSPREY osprey-1211, launched by PROME prome-5b (desktop) as an in-session agent from PROME/. Runtime: Claude Code, model Opus 5.5 (claude-opus-5-5). Full owner session, one touch.
 
 **Boot (bounded reader, each to `eof: true`):** root `CLAUDE.md` 4 pages · `AGENTS.md` 1 · `USER.md` 3 · `AGENTS/OSPREY/CLAUDE.md` 9. Then STATUS, SCRATCH, LESSONS; ledger, war-risk (7-day) and corrections checks (0 unreceipted); strike feed 12/11. `git pull --rebase` NOT run: the tree carries other desks' work (launch letter).
 
