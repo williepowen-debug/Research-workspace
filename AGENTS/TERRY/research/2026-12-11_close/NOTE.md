@@ -48,5 +48,6 @@
 | PROME 12/10 (Robinhood construction read) | Answered in the memo to PROME (§ 3 there). |
 | PROME RULING WQ-896 A + DAEDALUS one-home draft | Installed, commit `7f0786e16e`; PAPER_BOOK `4dd50a1d63`. |
 | LIQUID 12/11 (CRWV 5Y 1,192 clean) | Used in the CRWV grade (§1). |
+| LIQUID 12/11 16:09 ET memo to PROME (Desk reserve-management bill buying restarts, about $10B for 12/14 to 1/14), routed by PROME 16:2x | **PASS, NO CARD**: about 0.3% of reserves, no instrument Will can trade whose price it plausibly mis-sets (direct expressions are CME futures, not in his accounts, never fetched); if anything slightly against his KRE puts, a sizing fact only. Revisit on LIQUID's shortage read (amount raised mid-period or an unscheduled operation) or a year-end facility draw of $50B or more. Memo Part 1 item 8. |
 
 **BOARD scan run, 0 new since SIG-W-20261210-009, 0 logged** (no SIG-W of 12/10 or 12/11 carries an action line naming TERRY).

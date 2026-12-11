@@ -20,6 +20,14 @@ Prices are settled vendor daily bars re-pulled at 16:16 ET 12/11; option figures
    - **Forward view:** the March bank put is the only one of the four lines with time for a thesis to work. The others are timing bets. Rows added to the KRE and QQQ position histories (K16, QQQ 89), and KREW and QUBE told.
 7. **Paper book:** row PB-0012 added: the Ghawar USO card Will declined on 12/05, tracked as the "what if" of that pass. ⚠️ It is entered at today's close quote ($1.04). The price on the first eligible day (12/07) cannot be recovered from this feed; my model puts it near $2.48. So the row understates what passing saved, and it is flagged. The QQQ row I said was missing is not owed: the card's $4.85 cap is its no-chase guard and was never met (the lowest fill-side quote was $5.09, 12/10 09:52 ET). My earlier "missing" claim was wrong.
 
+8. **The New York Fed restarts its reserve-management bill buying (added on PROME's 16:2x ask; source LIQUID's memo, `PROME/inbox/processed/2026-12-11_from-LIQUID_desk-rmp-restart-and-076-w1.md` §1, NY Fed page read 16:04 ET 12/11): NO CARD, recommendation PASS.** The Desk plans about $10 billion of bill purchases from 12/14/2026 to 1/14/2027; it bought none from 8/14 to 12/11.
+   - **Cause:** the Desk acting suggests it sees bank reserves near the floor of "ample" (LIQUID: INFERRED from the act, unscored), with reverse repo nearly empty ($2.645B [12/10]).
+   - **Why consider:** it is a funding-stress tell. If LIQUID's shortage read follows (the Desk raises the amount mid-period, or adds an unscheduled operation), year-end funding and bank stocks would be the place to look.
+   - **Cost / instrument:** none found. $10 billion over a month is about 0.3% of reserves ($2,992.3B [12/09]), and too small to move any price Will can trade. The direct expressions are front-end rate futures and funding spreads. Those are exchange futures that are not in Will's accounts, and CME is never contacted by automation. A bill ETF (BIL $91.51, +0.03% [12/11 close]) has no payoff from this. Bank stocks (KRE $62.54, −1.90%) are driven by credit, not by a $10 billion reserve add.
+   - **How it loses:** there is no price for the claim to be right or wrong about. LIQUID's own view moved only a few points (year-end facility draw of $25B or more: about 45%, was about 50%).
+   - **Held on the same bet:** Will's KRE puts (bank credit; K16 Mar-19-2027 60P and older lines). If the restart had any sign, it would be slightly against them, because more reserves mean easier bank funding. At this size it is a sizing fact, not a reason to act on them (no sell or roll advice).
+   - **Recommendation: PASS.** Reason (left column): no instrument whose price the news plausibly mis-sets, and the size is too small for any edge. Revisit if LIQUID reports the shortage read (an amount raised or an unscheduled operation) or a year-end facility draw of $50B or more.
+   - **Order of work:** this ask arrived at 16:21 ET, after the install (`7f0786e16e`) and the paper book (`4dd50a1d63`) were already committed. It changes nothing in Part 2.
 ## Part 2. WQ-896 A installed (install commit `7f0786e16e`, rule files only)
 
 Installed from DAEDALUS's one-home draft, with CATO's qualifications. Line numbers are those after the commit. The paper-book rows are in a separate commit, `4dd50a1d63` (Part 1 item 5 below).
@@ -129,7 +137,7 @@ So the reason meant this: "there is already a small, mostly spent bet on KRE fal
 ## COMPLETION — TERRY — 2026-12-11
 STATUS: ✅ DONE
 CHANGED: AGENTS/TERRY rule files (7f0786e16e); PAPER_BOOK.tsv (4dd50a1d63); cards, ledgers, NOTE (eba54aea56); inbox 17 filed (1adedc5267); KREW 85fcfcd69e, QUBE 9be0f79a1a; STATUS + this memo (closeout commit, sha in the message to PROME)
-RESULT: CRWV card LAPSED UNFIRED (12/11 $40.75 red; CAL-0010 = 0). QQQ NOT TRIGGERED ($640.57), terms unchanged; QUBE range view retired. APLD PASS; Brent WAIT; QQQ re-test spread WAIT, priced. WQ-896 A installed, one home RISK_SCORING.md § 1b.
+RESULT: CRWV card LAPSED UNFIRED (12/11 $40.75 red; CAL-0010 = 0). QQQ NOT TRIGGERED ($640.57), terms unchanged; QUBE range view retired. APLD PASS; Brent WAIT; QQQ re-test spread WAIT, priced; Fed bill-buying restart PASS, NO CARD. WQ-896 A installed, one home RISK_SCORING.md § 1b.
 GAPS: daily option mark not built (next session); PB-0012 entry understates a 12/07 entry; CARD_LEDGER rows for the QQQ and Fed cards still owed; install diff not yet independently read
 WILL_NEEDS: "gaining momentum" = price alone or evidence (seam 2), TERRY recommends evidence; no words installed
 FOLLOW-UP: PROME arranges the diff-only read of 7f0786e16e; TERRY checks the QQQ close 12/14; Brent WAIT resolves after MOMR 12/14
