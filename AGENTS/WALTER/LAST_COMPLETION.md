@@ -67,7 +67,7 @@ WQ-849 G is decided (approved as amended 12/05) and waits for a quiet market and
 
 ## CLOSEOUT RECEIPT
 
-Tier 2 FULL closeout, desktop, 2026-12-11T04:47:31Z, on Will's word. Publication: d5a1c523e0, cb39cdc452, 056c47ae52, 554d992f79, 8ea2192d17, 9c590b3e34 and 5114721374 reached origin by another desk's push (git branch -r --contains after a fresh fetch at 04:5xZ 12/11); the closeout commit is pushed by scripts/safe-push.sh, then reconcile_delivery_log --apply; the receipt line is reported to Will. Root session-end steps: 1b orphan check per closeout_run; 1c no superseded figure (no correction card); 1c-bis ledger nudge per closeout_run; 1d no auto-memory written; 1e claim_check weekday on STATUS and LAST_COMPLETION per closeout_run.
+Tier 2 FULL closeout, desktop, 2026-12-11T04:47:31Z, on Will's word. Publication: d5a1c523e0, cb39cdc452, 056c47ae52, 554d992f79, 8ea2192d17, 9c590b3e34 and 5114721374 reached origin by another desk's push (git branch -r --contains after a fresh fetch at 04:5xZ 12/11); the closeout commit 4e0c5a6197 was pushed by scripts/safe-push.sh ('Pushed. CONFIRMED: HEAD 4e0c5a6197 is on origin/master (fresh fetch).'), then reconcile_delivery_log --apply flipped 23 rows to delivered (3 known KREW orphans left); this receipt-only commit is pushed the same way. Root session-end steps: 1b orphan check per closeout_run; 1c no superseded figure (no correction card); 1c-bis ledger nudge per closeout_run; 1d no auto-memory written; 1e claim_check weekday on STATUS and LAST_COMPLETION per closeout_run.
 
 **WQ-849 trial, day 1 (12/10) final and day 2 (12/11) to date:**
 | Number | Value | Basis |
@@ -120,13 +120,18 @@ Tier 2 FULL closeout, desktop, 2026-12-11T04:47:31Z, on Will's word. Publication
    "commit": "5114721374",
    "state": "published",
    "note": "card 20261211-003; on origin/master likewise"
+  },
+  {
+   "commit": "4e0c5a6197",
+   "state": "published",
+   "note": "closeout commit incl. card 20261211-004; safe-push receipt 'Pushed. CONFIRMED: HEAD 4e0c5a6197 is on origin/master (fresh fetch).'"
   }
  ],
  "delivery": {
   "signal_date": "20261211",
   "total": 15,
-  "delivered": 0,
-  "note": "handoffs for 20261211-001 (5), -002 (4), -003 (4), -004 (2); -001 to -003 are on origin, -004 goes out with the closeout commit; reconcile_delivery_log --apply after the push flips them; delivered is not consumed (SHADE moved -002 to processed)"
+  "delivered": 15,
+  "note": "all 15 handoff rows for 20261211-001 to -004 delivered after reconcile_delivery_log --apply following the closeout push 4e0c5a6197 (23 rows flipped, incl. 8 for 20261210-020 and -021); 3 known KREW orphans left as-is; delivered is not consumed (SHADE moved -002 to processed)"
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
