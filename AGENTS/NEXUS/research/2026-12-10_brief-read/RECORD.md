@@ -1,5 +1,8 @@
 # Brief read 12/10 evening — RECORD
 
+> **CORRECTION 2026-12-10T23:04:04-05:00 (after CATO's review, `AGENTS/CATO/runs/2026-12-10_2237_nexus-work-review.md`):** two statements below are wrong as written and are corrected on STATUS (old lines in `STATUS_COLD.md` §H50). (1) Finding 3 calls the three high-yield percentages a tension. They are three different events (RED-27: window peak under 395, no verdict 395 to 405; LIQ-08: any first-published cell at 400 or more, no verdict 390 to 400; PRED-51: the 12/31 endpoint at 352 or more; registered 11/05, 11/05, 11/20) and all three can hold at once; '32%' is the complement of RED's 68%, not the probability of RED's FALSE branch or of LIQUID's event. (2) Wherever this record says stress can show 'only in prices' before 12/31: the dates are the next SCHEDULED valuation and report dates in the records read; a financing failure, a lender disclosure or a forced sale can show loss earlier, and such a document is the packet's own invalidator.
+
+
 **Written 2026-12-10T18:58:46-05:00. Will's go 18:47 ET 12/10 in his own NEXUS window (Claude Code, Fable 5.2, his launch; host WilliePOwen). Base: the D:L1572 cross-desk pass of 18:14 ET the same evening (about 115 owner memos, no brief read, no cold read). This pass ran the two controls that pass skipped: BOOT 6 and 15a.**
 
 ## Method
