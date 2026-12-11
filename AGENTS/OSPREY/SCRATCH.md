@@ -1,39 +1,40 @@
-# OSPREY SCRATCH — 2026-12-09 (Wed) · osprey-1209 · PROME prome-e4 launch: D:L1444 + D:L1208 pulled forward from 12/10 on the US funding-lapse card; closeout under the launch letter (no pull, no push)
+# OSPREY SCRATCH — 2026-12-11 (Fri) · osprey-1211 · PROME prome-5b due-row wake D:L1574 (C2 kill grade, L1444 residue, NEXUS brief rewrite, lapse watch, card 012, Brent cause, inbox); one-touch session, PROME pushes
 
-*Rewritten in full (template). Written 2026-12-09 17:31 EST (`date`). The 12/07 SCRATCH is in git history.*
+*Rewritten in full (template). The 12/09 SCRATCH is in git history.*
 
 ## CURRENT MARKS (one line)
-- Refineries/products **5** (6/30 from TANECO 12/03; leg A earliest **12/17**; leg B NOT MET) · crude-export terminals **4** (28/30 from Ust-Luga 11/11; **kill grade on or after 12/11**) · tankers **⚪1 KILLED 11/27** (64 days from RIO 10/6) · band ~30% [EST] STALE (OWED-52, Will) · Brent: BRENT's.
+- Refineries/products **5** (8/30 from TANECO 12/03; leg A earliest **12/17**; leg B NOT MET) · crude-export terminals **4** (**12/11 kill NOT WRITTEN**; Ust-Luga 12/11 class with Will: COUNT ⇒ 0/30, earliest kill 2027-01-10; NOT COUNT ⇒ kill dated 12/11) · tankers **⚪1 KILLED 11/27** (66 days from RIO 10/6) · band ~30% [EST] STALE (OWED-52, Will) · Brent: BRENT's.
 
-## CHANGES SINCE LAST SESSION (12/07 09:36 ET → 12/09)
-- US funding lapses 12:00 a.m. Sat 12/12 unless Congress acts; an unsigned Hegseth draft would halt US intelligence, logistics and munitions support to Ukraine (HAWK 12/08). House CR to March 19 unveiled 12/8 (WALTER 025).
-- Palaemon 30 Nov–6 Dec published: no qualifying tanker; ro-ro off Tuapse 12/06 (excluded).
-- Krasnodar depots hit 12/08 (Dinskaya, Rosneft; Edelweiss-95). Reuters 12/08: half of primary capacity sits at struck plants; December western-port crude +~0.5 M bpd. Kommersant: export terminals → import.
+## CHANGES SINCE LAST SESSION (12/09 17:30 ET → 12/11)
+- Ust-Luga struck overnight 12/10–11 (governor: port-area fire, 1 injured; GS: Novatek complex, products pumping station). No loading halt reported.
+- Bloomberg 4-wk 3.96 M bpd to 12/06 read at ua.news. IEA 12/11: Russian output −760 kb/d in November to 8.06 M bpd.
+- Brent −~5% to ~$85 on Iran de-escalation hopes (not my lane). Taganrog 12/09: 14 killed (no oil asset).
+- House passed CR to 3/19; Senate cloture ~11:45 ET 12/11, outcome not known at writing.
 
 ## WHAT I DID THIS SESSION
-- Boot: root CLAUDE.md (4 pages), AGENTS.md (1), USER.md (3), own charter (9), each to eof with boot_read.py; launch brief + Saturday brief limits. Pull skipped (launch letter).
-- KB-376…382. STRIKES +3 rows, mark 11/29 → 12/06 BOUNDED. Temryuk SETTLED not-established (KB-378). OSP-12 WQ-857 A encoded (KB-377). Theatre read of a US support halt (KB-379).
-- Inbox 10 → 0. Packets HAWK, TERRY. STATUS rotated (12/05 blocks → archive/STATUS_ROTATED_2026-12-09.md). NEXUS brief pin corrected only.
+- Boot: root CLAUDE.md (4 pages), AGENTS.md (1), USER.md (3), own charter (9), each to eof with boot_read.py; STATUS, SCRATCH, LESSONS; staleness, war-risk, corrections (0 unreceipted) checks; feed 12/11 25/25 dispositioned. Pull not run (tree carries other desks' work; launch letter).
+- KB-384…391; STRIKES +1 live row (Ust-Luga 12/11) + 2 backfills (Temryuk 5/29, Volna 6/13); mark stays 12/06 BOUNDED.
+- C2 grade: not written, class to Will (KB-385). L1444 residue closed (KB-390, map v2). NEXUS brief rewritten (A12 order; old verbatim in archive). Inbox 4 → 0. Packets BRENT, HAWK, TERRY.
 
 ## NEXT SESSION (dated, future-verifiable)
-1. **On or after 12/11:** C2 kill grade — fresh mechanism-level sweep (refineries, terminals, tankers, pipeline; one name-free query), limb 2 (3.8 to 11/29 read; 3.96 to 12/06 a lead). Write "kill" only if both legs hold.
-2. **12/12–12/19 if lapse + signature:** first-week watch (KB-379 list).
-3. **D:L1444 residue:** Temryuk backfills 5/29, 6/13 · terminal map v2 capacities · re-reads Perm, Syzran, Kuibyshev, Slavyansk.
-4. **12/13** combination review · **12/17** C1 leg A · **12/18** OSP-11 + GATE-OSPREY-001 · **by 12/22** Bloomberg 4-wk to 12/06 at a page (WQ-836) · **by 12/27** §5 re-read.
+1. **On Will's word:** encode the Ust-Luga class: NOT COUNT ⇒ write the C2 kill dated 12/11 (limb 1 only on the 30 days; limb 2 met: 3.96/3.8, no export shut-in), C2 → dormant-armed; COUNT ⇒ one clock, earliest kill 2027-01-10.
+2. **12/12–12/19 if lapse + signature:** KB-379 watch.
+3. **~12/16:** Ust-Luga re-read (loadings, Novatek, a Russian statement naming the operator) + Bloomberg 4-wk to 12/13.
+4. **12/13** combination review · **12/17** C1 leg A · **12/18** OSP-11 + GATE-OSPREY-001 · **by 12/27** §5 re-read.
 
 ## OPEN THREADS / WATCHES
-- 🔴 Lapse 12/12 and the memo's signature (HAWK owns the path).
-- 🟠 Azov depots 11/16 class: still not established (favours my mark if it were; Will's word). Band stale (OWED-52).
-- 🟡 Drapatyi's oil-production target set: first upstream strike.
+- 🟠 Ust-Luga 12/11 class (Will). 🔴 Lapse 12/12 (HAWK owns). 🟠 Azov depots 11/16 class still not established. Band stale (OWED-52).
+- 🟡 Retaliation after Taganrog 12/09; Drapatyi's oil-production target set.
 
 ## PREDICTIONS DUE / DECISIONS PENDING
-- OSP-12 closed (hit stands, flaw marked). OSP-11 ≥12/18. OSP-10/13 wait on EA November (by 12/31). OSP-14 December runs. OSP-09 earliest 12/17. No decision for Will.
+- None due today. OSP-11 ≥12/18. OSP-10/13 wait on EA November. OSP-14 December runs. OSP-09 ≥2027-01-04. My 12/09 unscored ~70% that a kill is written at the 12/11–12/14 grade: unscored, not graded.
+- Will: Ust-Luga 12/11 C2 class (via PROME; rec COUNT).
 
-## §12 FALSIFICATION CHECK (12/09)
-- No kill, re-arm or step fired: C1 6/30 · C2 28/30 (kill grade possible 12/11) · C3 killed, no qualifying tanker · theater clock not running · model-falsification no.
+## §12 FALSIFICATION CHECK (12/11)
+- No kill, re-arm or step fired: C1 8/30 · C2 kill held for Will's class ruling · C3 killed, no qualifying tanker · theater clock not running · model-falsification no (no Upgrade Trigger fired).
 
 ## MAIL STATE
-- Inbox 10 → 0 (1 PROME + 9 WALTER). Sent: HAWK (theatre read + Temryuk), TERRY (facts, levels, dates).
+- Inbox 4 → 0 (YURI + 3 WALTER). Card 20261209-012 already filed 12/09. Sent: BRENT, HAWK, TERRY.
 
 ## PENDING PUSH / GIT
 - Committed locally by exact path; PROME pushes (launch letter).
