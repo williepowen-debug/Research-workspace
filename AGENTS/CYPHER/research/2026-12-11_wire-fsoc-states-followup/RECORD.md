@@ -184,3 +184,13 @@ Read at source 2026-12-11 16:13Z (11:13 ET):
 - MSRC blog not read by CYPHER (WALTER's quote stands).
 - Items in §6 "Not reached".
 - No new site stop this session: every host answered (two 403s carried the agencies' own notices, as on 12/10).
+
+---
+
+## 12. Late arrivals during the session (drained)
+
+| Item | Disposition |
+|---|---|
+| WALTER SIG-W-20261211-006 (ROUTINE, INFO; rows 18-19 for CYPHER) | logged: FSOC titles already covered (§2); Australia cyber reassurance title only, board_log note; row 10 Missouri UI claims resume (KMOV title, LABOR's row) into 120 Notes, not confirmed by CYPHER's search |
+| LIQUID 2026-12-11 packet (wire delays vs plumbing) | logged into 119 Notes: nothing at LIQUID's aggregates; operational, not liquidity |
+| Filing note | The first filing commit (9732ed01f7) named only destination paths; the deletion side was committed separately (85e1886808). No content lost; noted so a reader of the history is not misled |
