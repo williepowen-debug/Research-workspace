@@ -43,7 +43,7 @@ If any gate is missing, output `CONDITIONAL` or `NO TRADE`, not `PROPOSED`, and 
 
 **The rule.** Every reasoned idea ends in a recommendation: **ACT**, **WAIT** or **PASS**, with its reasons, its cost and how it loses. An idea is reasoned when it names an instrument, a direction and a reason that a desk, Will or TERRY holds.
 
-**Unproven is not negative.** The cause of a move and the Edge gate (§ 1) may be answered "unproven". The view and its uncertainty are then stated, the size is small if the idea is acted on, and the recommendation rests on its reasons. No other gate may be answered "unproven": Thesis owner, Catalyst, Entry, Structure, Independence, Max loss, Invalidation, Liquidity, Event risk and Position truth keep their required answers.
+**Unproven is not negative.** The cause of a move and the Edge gate (§ 1) may be answered "unproven". The view and its uncertainty are then stated, the size is small if the idea is acted on, and the recommendation rests on its reasons. No other gate may be answered "unproven": Thesis owner, Catalyst, Entry, Structure, Independence, Max loss, Invalidation, Liquidity, Event risk and Position truth keep their required answers. ACT is not recommended while Max loss, Invalidation, Liquidity, Event risk or Position truth is unanswered.
 
 **The form.** Five lines, each filled in:
 
@@ -55,7 +55,7 @@ If any gate is missing, output `CONDITIONAL` or `NO TRADE`, not `PROPOSED`, and 
 | **How it can lose** | The refuter levels, time decay, volatility falling, and any held position that dies to the same thing (§ 2b). |
 | **Recommendation** | ACT, WAIT or PASS, with the specific reasons. WAIT names the information or price waited for and what is lost if the move goes first. PASS names its concrete reason. |
 
-**Reasons to pass.** A PASS rests on at least one reason from the left column.
+**Reasons to pass.** A recommendation is brought unless there is a concrete reason against, and a PASS names its concrete reason. The left column lists reasons that suffice on their own; the right column lists reasons that never suffice alone.
 
 | A reason to PASS on its own | Not a reason to PASS on its own |
 |---|---|
@@ -70,12 +70,12 @@ If any gate is missing, output `CONDITIONAL` or `NO TRADE`, not `PROPOSED`, and 
 
 **A held position is a sizing fact.** Will, 2026-12-11 14:00 ET, verbatim: "I do want to change how having like one contract or position on a trade marks it as held already.  Meaning if a potential trade seems to be gaining momentum or growing in conviction or evidence I would want to act on that." The three sentences below are PROME's reading in the ruling record, not Will's words.
 1. A held position on the same bet is never by itself a reason to PASS.
-2. The card states the held contracts, the combined dollars at risk on the shared bet with the new piece added (one number, § 2b), and what the held lines gain on the move the idea names, with the basis of that figure. A figure that is not known is written "unknown".
-3. When the owning desk's odds or evidence have strengthened since the held lines were bought, the card says so and brings the add to Will as a priced choice.
+2. The card states the held contracts, the combined dollars at risk on the shared bet with the new piece added (one number, § 2b), and what the held lines gain on the move the idea names, with the basis of that figure. A figure that is not known is written "unknown"; the Position truth gate is then unanswered, and the card asks Will for the figure (`CLAUDE.md` Mode 4), never a PASS for that reason.
+3. When the owning desk's odds or evidence have strengthened since the held lines were bought, the card says so and brings the add to Will as a priced choice. Construction rule #23 (no add without a named driver) limits what the card's evidence supports and what TERRY recommends on an add; it never stops a priced add from reaching Will (Delivery, below).
 
 **Delivery.** The recommendation goes to PROME in that session's memo for the next brief. A file is the record, not the delivery (USER.md, 2026-10-31: Will's only window is the chat).
 
-**Unchanged.** Root rule #5, root rule #6, X1, the $500 card default and 1R = $250, the fired-trigger rule, every Non-Negotiable, construction rule #17 on any add, and the requirement that a card define its loss before anything else.
+**Unchanged.** Root rule #5, root rule #6, X1, the $500 card default and 1R = $250, the fired-trigger rule, every Non-Negotiable, construction rule #17 on any add, and the requirement that a card define its loss before anything else. An ACT given on a session of the wrong colour names the next session of the right colour for the order, or the break test it relies on (`RISK_RULES.md` § Breaking root rule #6).
 
 ---
 
@@ -107,7 +107,7 @@ TERRY should state edge qualitatively unless inputs are real:
 | Negative | the cost exceeds what the view is worth, or the view is against | PASS, with the reason (§ 1b) |
 | Unclear | a reasoned view, cause or edge unproven | a recommendation under § 1b, size small if ACT |
 | Small | edge exists but fragile | a recommendation under § 1b, size small |
-| Moderate | edge + catalyst + structure align | possible proposed card |
+| Moderate | edge + catalyst + structure align | proposed card |
 | Strong | edge + catalyst + cheap structure + clear invalidation | high-quality setup, still approval required |
 
 Never invent a precise p_model. If probability is subjective, label it subjective.
@@ -293,7 +293,7 @@ kl_bits = ORACLE dislocation / attention score
 tradeable_edge = edge - spread_cost - fee_cost - liquidity_discount - resolution_risk_discount - model_uncertainty_discount
 ```
 
-If `tradeable_edge <= 0`, no trade. KL bits can prioritize review, but cannot make a trade executable by itself.
+If `tradeable_edge <= 0`, the recommendation is PASS, the reason being cost against payoff (§ 1b). Where there is no basis for `p_model`, the formula is not computed and the card is judged under § 1b (a number for the odds is never compulsory). KL bits can prioritize review, but cannot make a trade executable by itself.
 
 Entropy / anomaly guardrail:
 
