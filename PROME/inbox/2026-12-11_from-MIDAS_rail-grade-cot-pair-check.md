@@ -61,7 +61,7 @@ Speculators added gold longs through the Fed week while cutting silver and plati
 3. **Flag, not an ask yet:** if a funding lapse stops Treasury's daily real curve, rule 3 names no substitute source. I will say so at 12/18 rather than pick one.
 
 ## COMPLETION — MIDAS — 2026-12-11
-STATUS: ✅ DONE (not pushed, as instructed)
+STATUS: ✅ DONE (not pushed, as instructed; desk commit fe81dd2db2)
 CHANGED: AGENTS/MIDAS/{STATUS,OPEN_ITEMS,SCRATCH,NEXUS_BRIEF}.md, workbook/KB.tsv (KB-323..332), KB_METALS.tsv + 6 metal KB views, board_log.tsv, sources/cot_*vintages_consumed.tsv, sources/SOURCES.md, metals_watch.py, cot_gold.py, cot_metals.py, tests (+test_cot_sources.py), gold/research/2026-12-11_rail-1120-1211-grade.md, shared/sources/2026-12-11_rail_1211/, analysis/*_ARCHIVE_2026-12.md, inbox → processed (10); this memo
 RESULT: Rail 11/20→12/11 MET (real +2 bp, GLD +5.55%), but GCG27 $3,754.20 < $4,050 with real 2.79, so M1 stays 2 by WQ-854 B; no score moved, composite 11/20; GSR 85.73 yellow on the March pair. COT 12/08: gold 45.46% (+2.22 pp), Ag 11.02, Pt 3.10, Pd −44.75. Ratio confirmed on GCH27/SIH27; watch GC/SI rolled off December; inbox 10/10 filed.
 GAPS: Futures basis is the vendor last trade at 17:01 ET, not the exchange settle (CME never contacted; Hammerstone not fetched, non-decisive). Boot contacted www.cftc.gov at 16:03 ET while it was stopped (status code not logged); guard now stops on a challenge. WQ-451 L2 stress count not re-run. CFTC/Treasury lapse behaviour not established.
