@@ -20,7 +20,7 @@ Prior SCRATCH (12/10) is in git: `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
 ## NOT DONE (PENDING, with times)
 
-- **HY weekly count, week to 12/11:** CAM's post not up at 11:14 ET (last week's 13:33 ET Friday); one news search, nothing. Read at the next BOND session; write the row in `monitors/CREDIT_PRIMARY_MARKET.md`. A second week under $3B would move VX-BND-02 to 5.
+- **HY weekly count, week to 12/11:** CAM's post not up at 11:14 ET (last week's 13:33 ET Friday); one news search, nothing. Read at the next BOND session; write the row in `monitors/CREDIT_PRIMARY_MARKET.md`. VX-BND-02 goes to 5 only on two consecutive weeks under $3B (or a pulled-deal cluster); the week to 12/4 was $6.4B, so the issuance route cannot fire before the week to 12/18.
 - **Funding outcome:** HAWK grades it after midnight (D:L1507). If a lapse starts 12/12, re-check the CONDITIONAL rows (KB-BND-659).
 - **Closeout runner:** not edited (third read, D:L1321, due 12/16).
 
@@ -40,6 +40,10 @@ Two weeks to 12/22: 10Y official 4.80–5.00 about 55%; back to 5.00 or higher a
 - VX-BND-04 instrument cell wording (two buckets named, 7–11Y key cited, three-bucket column used): to PROME.
 - WQ (offered, not opened): whether two consecutive refunding I′ fires should move the auction-health score; whether VX-BND-08 should have a written step-down.
 - KB-BND-619 non-month-end repo-draw leg; true CDX and the pulled-deal census (GAP).
+
+## CLOSEOUT (standard tier, 12/11)
+
+C1 STATUS written (header, judgment, dashboard, gates, matrix, catalysts, bottom line; rotation to `archive/2026-12-11_STATUS_rotation.md`) · C2 KB-BND-675 to 682, VX-BND-02/04/07/08/17, 26 rows past Stale_By flipped; FLOW no-op (no channel learned) · C3 no-op (no prediction DUE) · C4 THESIS evidence lines only (FR2004), no version or token move · C5 CATALYSTS: FRN CUSIP, H.4.1 closed, FR2004 recurring row, row 3 marked history · C6 TRADE no-op (no gate state or position change) · C7 this file · C8 RECEIPT overwritten, three board_log rows · C9 no promotion (no new durable lesson) · C10 not this tier · C11 NEXUS_BRIEF rewritten (figures changed), touched last · C12 runner below; declared `--superseded VX-BND-17=1 VX-BND-17=2`.
 
 ## POSITION
 
