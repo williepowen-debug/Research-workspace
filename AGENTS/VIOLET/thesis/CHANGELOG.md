@@ -6,6 +6,13 @@ Trigger to log here: any closeout that updates `thesis/VIX_THESIS.md`.
 
 ---
 
+## December 11, 2026 — v4.1.15: two registered calls resolved; a correlation spike that credit joined late
+
+**Basis:** Cboe History CSVs pulled 16:03 ET 12/11 (12/10 VIX 26.23, VIX3M 25.83, VIX9D 28.34, VVIX 115.52, SKEW 140.11, COR1M 26.25); `backfill.py` 2,892 cells agreed, 6 TICK cells corrected, row SETTLE; FRED HY 376 [12/10] read 16:04 ET 12/11. KB-VIO-435, `research/2026-12-11_history-grade/GRADE.md`. No ruling needed: prediction resolutions and a refinement; no line, gate, threshold or size moved.
+**Resolved:** VIO-PRED-12 FALSIFIED (close under 20.00 on 12/10, forecast 40%, Brier 0.16); VIO-PRED-13 CONFIRMED (any close ≥ 25.00 12/07-12/11, forecast 25%, Brier 0.5625).
+**Old view → new view (12/10 carrier):** an equity-correlation shock with rates and credit calm (12/10 TICK read, KB-VIO-434) → **correlation first, credit joined modestly**: HY +11bp on the day to 376, +28bp over five sessions, so the +30% credit-flat (Path B) row is NOT MET though VIX rose 42.09%. Not a Path A credit event (size condition +100bp). VIX3M/VIX inverted on one History close (0.9848); the 12/11 tick (1.0417) undid it, consistent with the peak-marker reading (KB-VIO-034).
+**Unchanged:** RISING_VOL on History; the DIET/STRICT conditioning note of v4.1.13.
+
 ## December 5, 2026 — v4.1.14: RISING_VOL on History
 
 **Basis:** Cboe History 12/04 read 21:40 ET 12/05 (VIX 21.67, high 22.42, equal to the vendor close; VIX9D 22.55, VIX3M 22.54, VVIX 101.44, SKEW 152.23); `backfill.py` 2,874 cells agreed, 0 corrected, row SETTLE. KB-VIO-424. No ruling needed: a regime classification change; no line, gate, threshold or size moved.

@@ -65,3 +65,4 @@ date	cor1m	cor3m	cor30d	vix	constituent_vol_est	cor1m_prev_close	basis	source_ts
 2026-12-07	17.33	16.62	12.07	22.78	54.7		TICK	2026-12-07T15:21:06+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-12-09	16.99	15.83	11.75	21.5	52.2		TICK	2026-12-09T17:41:28+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-12-10	25.35	21.48	16.23	26.05	51.7		TICK	2026-12-10T19:32:48+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-12-11	22.11	19.6	14.91	23.25	49.4		SETTLE	2026-12-11T21:32:12+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY

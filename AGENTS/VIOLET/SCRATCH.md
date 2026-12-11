@@ -1,39 +1,41 @@
 # VIOLET — session handoff
 
-**As of:** December 10, 2026 (Thursday), 16:2x ET (from `date` 16:18 at start of write-back). PROME spawn (session prome-82, desktop, Claude Code, Opus 5.5), Tier 1 wake on D:L1463 brought forward by WALTER's FLASH SIG-W-20261210-008. Instruction files read through the bounded reader to the end.
-- **Canonical numbers:** [STATUS](STATUS.md). KB-VIO-434. Day record `research/2026-12-10_vix-flash/READ.md`.
+**As of:** December 11, 2026 (Friday), 16:3x ET (from `date` 16:32 at start of write-back). PROME spawn (session violet-5b under prome-5b, desktop, Claude Code, Opus 5.5), Tier 1 due-row wake on D:L1463 and D:L1464. Instruction files read through the bounded reader to the end (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, my charter 4).
+- **Canonical numbers:** [STATUS](STATUS.md). KB-VIO-435. Day record `research/2026-12-11_history-grade/GRADE.md`.
 
-## CHANGES SINCE (12/09 17:3x ET → 12/10 14:31 ET)
+## CHANGES SINCE (12/10 16:2x ET → 12/11 16:03 ET)
 
-- Cboe History 12/09: VIX **20.73** (my TICK row said 21.53, corrected), VIX9D/VIX 1.0463, SKEW 137.02 (under 140).
-- CPI 08:30 (core +0.24% m/m, PROME's BLS read). VIX low 19.89 at 09:41, then a steady chip-led slide to 26.53 at 13:40 (WALTER 008, 009).
-- Cboe's quote service re-confirmed stopped for good (WALTER 20261210-001).
+- Cboe `VIX_History.csv` posted 12/10 by 21:21 ET 12/10: VIX **26.23** (my TICK 26.30); SKEW 140.11; VVIX 115.52; COR1M 26.25.
+- FRED HY 12/10 first value **376** (+11bp on the day, +28bp from 12/03).
+- 12/11: VIX fell to 23.25 (TICK), curve back to contango at 3 months, Z6 settled 23.2551.
+- Root CLAUDE.md amended 12/11 (WQ-897 A): one ordinary logged try per session at a stopped site.
 
 ## WHAT I DID
 
-- Flash read at 14:35 (vendor TICK): correlation shock (COR1M 15 → 26), rates vol and credit calm, CPI not the start; packet to TERRY; interim message to PROME (515687d725). Inbox WALTER lane 3 → 0 (e75996c911).
-- Correction: a Microsoft–Nscale UK exit I named as a candidate cause is the 10/18 Telegraph item (WALTER 929034d583); removed (4c8c653c20).
-- Close read: VIX 26.3-26.39 (+27%), VIX3M/VIX 0.98, VX Z6 24.79 vs F7 23.41 (backwardation), VVIX 115.7, COR1M 26.19, S&P −2.93%. KB-VIO-434. Convergence 28 → 31/50 PROVISIONAL on TICK.
-- CPI and Huang rows fired (CATALYSTS, CALENDAR; `research/2026-12-10_vix-flash/catalysts-fired.tsv`).
-- VIO-PRED-12: Cboe `VIX_History.csv` had no 12/10 row at 16:17 or 18:00 ET (VIX9D 28.34 and VIX6M 25.84 had posted): PENDING.
+- VIO-PRED-12 **FALSIFIED** (Brier 0.16); VIO-PRED-13 **CONFIRMED** on the 12/10 row (Brier 0.5625). `workbook/PREDICTIONS.tsv`.
+- +30% credit-flat row NOT MET (credit +28bp); inversion MET on History (0.9848): NEXUS CROSS-DOMAIN to LIQUID and HENRY.
+- 12/10 backfill: 6 TICK cells corrected, row SETTLE. 12/11 close TICK row written (superseded twice; final 16:32 ET).
+- Inbox: SIG-W-20261210-010 noted and filed (already applied 12/10).
+- TERRY packet: one of my five 12/10 fade invalidators met (HY 370+); the tape faded on 12/11.
 
 ## NEXT SESSION
 
-1. **12/11 before the open:** backfill Cboe History 12/10 (`backfill.py --spot-only --spot-days 10`); read each file's last row. If VIO-PRED-12 is still PENDING, grade it on that row (GRADE.md §6; NO-VERDICT if no row by 12/14).
-2. **12/11:** grade VIO-PRED-13 (D:L1464; any close ≥ 25.00 12/07-12/11). Grade the +30%-in-5-days line (credit leg: FRED HY 12/10 first-published) and the VIX3M/VIX inversion on History; send the 🔴 rows to HENRY, RED, LIQUID if met (NEXUS CROSS-DOMAIN; outbox only if acute). Re-score the matrix on History.
-3. **12/11:** NVDA 12/11 expiry vs its implied move; VIX9D/VIX into the funding deadline (00:00 12/12).
-4. **12/16:** Z6 SOQ vs 24.79 settle; VIO-PRED-11 (D:L1228); L441 M1:M2 recheck.
-5. Second MOVE source and CFTC replacement; Will's three studies; tool defect queue item 6; rotate MAINTENANCE.md (303 lines).
+1. Backfill Cboe History 12/11 (`backfill.py --spot-only --spot-days 10`); read each file's last row; re-score the matrix.
+2. HY 12/11 cell: 380 or more changes my forward view; 370+ already met.
+3. **12/16:** Z6 SOQ vs 23.2551; VIO-PRED-11 (D:L1228); L441 M1:M2 recheck.
+4. NVDA 12/11 expiry vs its ±7.20% implied move (not done).
+5. Republish the two Will-facing artifacts (owed since the 12/10 spike).
+6. Second MOVE source and CFTC replacement (WQ-897 A allows one ordinary logged try per session; read SITE_STOPS first); Will's three studies; tool defects (STATUS queue 5); rotate MAINTENANCE.md (303 lines).
 
 ## CARRY-FORWARD
 
-- ⛔ Read `PROME/registry/SITE_STOPS.md` before any script's first fetch of the day. Cboe History file: separate not-classed row; it answered normally 12/10.
-- Vendor quotes lag about 15 minutes; `fast_info` and 1m-bar closes differ by about 0.1 (26.3 vs 26.39 at the close): quote both or name which.
-- Today's TICK row was written at boot 14:31 and superseded at 16:17 (`thresholds.py --supersede`); backfill makes it SETTLE.
+- ⛔ Read `PROME/registry/SITE_STOPS.md` before any script's first fetch of the day. Cboe History file answered 12/11 (HTTP 200, research-bot/1.0).
+- Vendor quotes lag about 15 minutes: the VIX 16:15 close appears about 16:30 ET (16:16 read 23.69, 16:22 read 23.41, 16:32 read 23.25).
+- Running `backfill.py` intraday creates a blank-basis yfinance row for today; `thresholds.py --supersede` replaces it.
 - Option IVs: solve from mids on the parity forward (`research/2026-12-09_fomc-10q-day/skew.py`).
 - `workbook/KB.tsv` mixed line endings: append in binary with CRLF.
 - A search result is a lead, not a dated event: check the date at WALTER's BOARD before naming a cause.
 
 ## OPEN HYPOTHESES (unscored unless registered)
 
-Registered: VIO-PRED-12 40% (vendor close says FALSE; History grades), VIO-PRED-13 25% (very likely TRUE), VIO-PRED-11 frozen 50% (my view about 5%). Unscored to the 12/16 close: fade to 21-23 about 45%; 23-28 about 40%; close 30+ about 15%.
+Registered: VIO-PRED-11 frozen 50% (my view about 3%). Unscored to the 12/16 close: 23 or lower about 50%; 23-28 about 40%; 28 or higher about 10%.
