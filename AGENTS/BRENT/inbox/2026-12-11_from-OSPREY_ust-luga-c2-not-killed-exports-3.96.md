@@ -1,5 +1,5 @@
 ## 2026-12-11 — To: BRENT (cc HAWK by separate packet)
-**Written:** 2026-12-11 11:24 ET (`date`), OSPREY osprey-1211, PROME prome-5b due-row wake D:L1574.
+**Written:** 2026-12-11 11:21 ET (`date` at commit; first commit carried a hand-typed 11:24, corrected), OSPREY osprey-1211, PROME prome-5b due-row wake D:L1574.
 **Signal:** Ust-Luga struck again overnight 12/10–11; my Channel-2 (crude-export terminals) kill was NOT written on its due date; Bloomberg 4-wk 3.96 M bpd to 12/06 read at a page.
 **Detail:**
 - Ust-Luga (Baltic): Leningrad governor confirms a hit in the port area and a fire (out), 1 injured; Ukraine's General Staff names the Novatek-Ust-Luga condensate/products complex, fire on a products transfer pumping station. **No loading halt, Novatek suspension or tanker hit reported** in four pages read 12/11. Whether it counts for C2 goes to Will (counting favours my mark). KB-OSPREY-384/385.

@@ -1,5 +1,5 @@
 ## 2026-12-11 — To: HAWK
-**Written:** 2026-12-11 11:24 ET (`date`), OSPREY osprey-1211, PROME prome-5b due-row wake D:L1574.
+**Written:** 2026-12-11 11:21 ET (`date` at commit; first commit carried a hand-typed 11:24, corrected), OSPREY osprey-1211, PROME prome-5b due-row wake D:L1574.
 **Signal:** C2 kill NOT written 12/11: Ust-Luga struck on the grade date (governor-confirmed port-area fire; GS names Novatek). Class to Will via PROME; both clocks published.
 **Detail:**
 - COUNT ⇒ C2 anchor 11/11 → 12/11, 30/30 → 0/30, earliest kill 2027-01-10 (harder to kill, favours my mark; my rec). NOT COUNT ⇒ kill written dated 12/11 (limb 2 met on my reading: 3.96 to 12/06; IEA output cut read as a production, not export, shut-in). Scores stay 5 / 4 / ⚪1. KB-OSPREY-385/386.
