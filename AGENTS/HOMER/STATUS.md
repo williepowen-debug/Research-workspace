@@ -7,7 +7,7 @@
 
 ## ⚠️ DATA VINTAGE — READ BEFORE QUOTING ANY ROW
 
-✅ **12/09 (due-row wake):** **NAR EHS Nov 3.49M (issuer, 10:00 ET), HOM-09 HIT;** MBA wk 12/04 (MBA NewsLink). ICE First Look Oct, ICE Monitor Dec, ATTOM, HUD FHA Oct, Toll 10-K, LVR Nov, Texas list still not out at 09:56–09:58 ET. ✅ **12/08:** Toll FQ4, HOV, Trepp Nov SS, Realtor.com Nov, Redfin 11/29, Zillow Nov. Older → `archive/STATUS_rotated_2026-12-09.md` (verbatim pre-edit), `…-12-08.md`, `…-12-05.md`.
+✅ **12/11 (due-row wake, D:L1559):** **PMMS 7.23% [12/10]**, spread ~231bp; Treasury 12/10; LVR Nov (Fox5). ICE First Look Oct, ICE Monitor Dec, ATTOM Q3/Sept/Oct, HUD FHA Oct, Toll 10-K still not out at 11:14–11:15 ET. ✅ **12/09:** NAR EHS Nov 3.49M, HOM-09 HIT; MBA wk 12/04. Older → `archive/STATUS_rotated_2026-12-11.md` (verbatim pre-edit), `…-12-09.md`.
 ⚠️ **YEAR TRAP (LESSONS §46 records n=3; a 4th instance was counted on STATUS 10/15 without a cold-register entry):** verify the page's publication YEAR, not just the month.
 
 ---
@@ -48,8 +48,8 @@
 ### Mortgage Rates / Demand *(HOMER-owned surface, ★ ruling)*
 | Metric | Value (as of) | Band |
 |---|---|---|
-| **★★★ 30-Yr PMMS** | **7.21% [12/03] (unchanged)** · 7.21 [11/25] · 7.28 [11/19]; 15Y 6.50%. Issuer CSV | 🔴 **RED, 21bps through; no uncrossed rung.** A2 kill 0/4 (**71bp away**) |
-| **★★ 10Y-FRM spread** | **~214bps [12/03]** = 7.21% − 5.07% (Wed 12/02 10Y, survey-matched). Prior ~230 [11/25] · ~221 [11/19] | 🟠 −16bp: 10Y rose 16bp, the survey rate did not move (lag may reverse). Not MBS OAS |
+| **★★★ 30-Yr PMMS** | **7.23% [12/10] (+2bp)** · 7.21 [12/03] · 7.21 [11/25]; 15Y 6.51%. Issuer CSV; survey mostly before the 12/09 hike | 🔴 **RED, 23bps through; no uncrossed rung.** A2 kill 0/4 (**73bp away**) |
+| **★★ 10Y-FRM spread** | **~231bps [12/10]** = 7.23% − 4.92% (Wed 12/09 10Y, survey-matched). Prior ~214 [12/03] · ~230 [11/25]. 10Y 4.93% [12/10] | 🟠 +17bp: the 10Y fell 15bp (FOMC day) and mortgages did not follow; the 12/03 narrowing reversed. Not MBS OAS |
 | **★★ MBA weekly apps** | **wk 12/04: composite −0.8%, purchase −4% SA and −18% YoY, refi +8%; MBA 30Y 7.35% (+7bp); ARM share 11.8%, highest since Sept 2025** (MBA NewsLink 12/09, issuer text) · wk 11/27: composite −3.6%, purchase +2.2% (holiday) | 🟠 purchase still well below a year ago |
 | **Existing home sales (SAAR)** | **3.49M NOVEMBER (−6.2% MoM, −14.7% YoY)**, NAR issuer 12/09 10:00 ET; **Oct REVISED 3.75 → 3.72M**; all four regions down (West −21.3% YoY); 5.2 months (4.2 a year ago); inventory 1.50M (−3.2% MoM, +4.2% YoY); **median $409,400, −0.1% YoY, NAR: second straight yearly decline (Oct revised to −0.2%; the first-print +0.4% and "40th gain" are erased)**; distressed 3% (2%); DOM 39. NAR: "lowest since July 2010" (first-print superlative, NAR's) | 🔴 **RED (<4.0M) crossed by 510K**; no uncrossed rung. **HOM-09 HIT.** Median is mix-affected, not an HPI |
 | **Pending home sales (NAR)** | **63.0 OCT (−4.7% MoM, −16.7% YoY)**, all regions down; South −18.7%, West −20.3% YoY (rel 11/18; index level secondary) · Sept 66.0 | **second straight record low, NAR's own words** — points to weaker Nov/Dec closings |
@@ -81,7 +81,7 @@
 | FL | **Condo/TH median — CORAL owns statewide** | **CORAL's figure.** Florida Realtors Oct release address handed to CORAL 11/23; $298K/+2.8% is historical only | ⚪ HOMER publishes none |
 | FL | H1 FC rate *(CORAL-canonical)* | **#1: 0.27% (1-in-373), +32.7% YoY** — ⚠️ rank ≠ level | 🟠 level; speed is the anomaly |
 | FL | **METRO — HOMER-owned** | Punta Gorda 0.50% (#1 US metro, H1) · **#2 US metro in AUGUST (1 in 1,249)** · Lakeland 0.48% · **Miami-Dade condo OCT: 12.7mo; median $397,500 −0.63% YoY; sales −9.6%; inventory 11,989 −5.3%; cash 48.4%** (SF 5.4mo, $706K +3.5%; issuer 11/16). Sept 12.3mo/$417K as originally published · Tampa $/sqft −5.6% YoY · Cape Coral HPI −2.3% YoY (ICE, Aug) | sub-statewide |
-| **NV** *(lane built 10/28)* | Las Vegas fallthrough · LVR · NY Fed | **Fallthrough 20.26% OCT (#2 of 50; highest since Aug 2023; Sept restated 18.75)** · NY Fed NV mortgage 90+ 1.98% Q3 (doubled YoY) · LVR Oct: median $475K +0.1%, sales −11.9% (SECONDARY) · FHFA Q3 −3.5%, Case-Shiller −0.8% | 🟠 observation, no band — worsening |
+| **NV** *(lane built 10/28)* | Las Vegas fallthrough · LVR · NY Fed | **LVR NOV: SF median $476K, −2.7% YoY (first YoY fall; Oct +0.1%), sales −15.5%, ~7 months' supply (5), distressed 1.3% (0.5%)** (Fox5 12/08, SECONDARY) · Fallthrough 20.26% OCT (#2 of 50) · NY Fed NV mortgage 90+ 1.98% Q3 (doubled YoY) · FHFA Q3 −3.5%, Case-Shiller −0.8% | 🟠 observation, no band — worsening; price now slipping |
 | **CA** *(lane built 10/28)* | C.A.R. · ICE · fire-zone | **Oct sales 246,830, −12.7% YoY (lowest in nearly 3 years); median $886,760, flat YoY**; SoCal sales −18.9% · ICE non-current 2.4% (Sept) · LA fire-ZIP serious DQ 'more than double' pre-fire (no number) | 🟡 volume broke, price held. Insurance = AEOLUS |
 | FL | **★ FLOOD BASIN (sub-statewide), 11/23–11/26** | Pre-crest county ZHVI Oct (Lake −1.71%, Orange −0.62%; USA +1.08%), DR-4956-FL and DR-4957-FL, FHA moratorium to ~2027-02-21/24 (19.5% of FL homes, DERIVED) → `STATE_HSG.tsv`, `PIPELINE.tsv` (DR-4957 row), `PRICING.tsv` (FMHPI FL metros); full row → `archive/STATUS_rotated_2026-12-09.md`. **Punta Gorda −16.20% from 2022 peak (FMHPI Oct SA): 3.8pp from the −20% HENRY edge** | 🟠 watch county ZHVI Nov/Dec; HENRY trigger NOT crossed |
 
@@ -112,13 +112,13 @@ B1 closed 9/26 (receipt → `archive/STATUS_rotated_2026-12-08.md`); **the Trepp
 
 | Date | Event | Watch |
 |---|---|---|
-| 12/10 · 12/16 | PMMS · MBA wk 12/11 | A2 ≤6.50 |
+| 12/16 · 12/17 | MBA wk 12/11 · PMMS | A2 ≤6.50 (7.23% [12/10]) |
 | **12/16 after close** | **LEN FQ4 (HOM-12)**; call 12/17 11:00 ET (issuer-stated, via relays) | orders vs 20,018 · guide 19.5–20.5K |
 | **from 12/12 if no law** | **Federal funding lapse:** Census starts ~12/17, new-home sales 12/23, BEA 12/23, BLS ~1/08, HUD FHA trends CONDITIONAL | FHFA 12/29 published in the 2025 lapse |
-| **by 12/12 · 12/15** | ICE First Look Oct and Dec Monitor NOT OUT (re-checked 12/09 09:57 ET) | **C1 instrument dead ⇒ UNGRADED from 12/12; HOM-07/08 NO-VERDICT after 12/15**; 90+/FC vs 882K |
+| **by 12/12 · 12/15** | ICE First Look Oct and Dec Monitor NOT OUT (re-checked 12/11 11:14 ET) | **C1 instrument dead ⇒ UNGRADED from 12/12; HOM-07/08 NO-VERDICT after 12/15**; 90+/FC vs 882K |
 | **2027-02-20** | **Next THESIS formal grade** | early only if A1 reaches its count. **A1 answered by PROME 11/25 (§7 V6):** cure half stays unreadable; UNGRADED with halves reported if the first half is not met |
 | **~12/29–31** | Apartment List Dec | breadth row (Nov file read 12/01: 30/100) |
-| open | ATTOM Sept / Oct / **Q3** (URLs 404 at 12/09 09:56 ET) · Toll 10-K (not filed 09:57 ET) · HUD FHA Oct (not posted 09:57 ET) · LVR Nov, Texas Dec list (not found 09:58 ET; Texas row rolled to January) | Q3 STARTS vs Yellow >100K · Toll JV write-down link to MF |
+| open | ATTOM Sept / Oct / **Q3** (404 and RSS newest August, 12/11 11:14 ET) · Toll 10-K (not filed 11:15 ET) · HUD FHA Oct (not posted 11:14 ET) · Texas list rolled to January | Q3 STARTS vs Yellow >100K · Toll JV write-down link to MF |
 | Weekly | PMMS (Thu) · MBA apps (Wed) · Redfin (Thu) | state the publisher |
 
 ---
@@ -140,4 +140,4 @@ B1 closed 9/26 (receipt → `archive/STATUS_rotated_2026-12-08.md`); **the Trepp
 
 ## BOTTOM LINE
 
-**2026-12-09, due-row wake (homer).** ① **Resale volume broke lower:** NAR November existing-home sales 3.49M a year, −6.2% on October and −14.7% on a year ago, NAR's lowest since July 2010 (first-print claim); October revised down to 3.72M; all four regions fell. **HOM-09 HIT** (below 3.65M, 88%). ② **The national median stopped rising:** $409,400, −0.1% on the year, NAR's second straight yearly decline after October was revised to −0.2%. It is a median of a changing mix, not a price index; Case-Shiller October (~12/29) is the test. ③ **Demand has not turned:** MBA purchase applications −4% on the week and −18% on the year (week to 12/04); MBA rate 7.35%. Distressed sales 3% (2%), a whole-percent step. ④ **Still not out at 09:56–09:58 ET:** ICE October First Look (C1 UNGRADED from 12/12; HOM-07/08 NO-VERDICT after 12/15), ICE December Monitor, ATTOM, HUD FHA October, Toll 10-K, LVR November, Texas list. TERRY packet sent (6f2aa2f35a). Forward view (unscored): December closings stay below 3.65M, about 70%; the test is November pending sales on 12/17. Prior bottom line → `archive/STATUS_rotated_2026-12-09.md`. No band level, gate, kill count or score moved. **Will decision required: none.**
+**2026-12-11, due-row wake (homer, D:L1559).** ① **The Fed hike did not reach mortgages, and neither did the Treasury fall:** PMMS 7.23% [12/10], +2bp, survey mostly before the 12/09 hike; the 10Y fell 15bp to 4.92% on FOMC day, so the spread widened to ~231bp (~214). A2 73bp from its kill. ② **Thursday's sell-off was risk appetite, not housing:** SPY −2.9%, ITB −3.9%, LEN −4.3%, DHI −3.4% on 12/10 with the 10Y flat at 4.93% (vendor closes; chips-led); ③ **Las Vegas prices slip:** LVR Nov SF median $476K, −2.7% YoY, the first fall in this run; sales −15.5%, ~7 months' supply; distressed 1.3% (0.5%) (Fox5, SECONDARY). ④ **Still not out at 11:14–11:15 ET:** ICE October First Look (C1 UNGRADED from 12/12 if nothing today; HOM-07/08 NO-VERDICT after 12/15), ICE December Monitor, ATTOM Q3/Sept/Oct (RSS newest August), HUD FHA October, Toll 10-K. ⑤ **Forward view (unscored):** PMMS 7.00–7.45% through the 1/14 print, ~75%; alternative ~20% a risk-off 10Y near 4.6% takes PMMS to ~6.9%; ~5% above 7.45% on a January hike. Changes my mind: two prints ≤7.05% or the spread under 210bp. HOM-12 (LEN 12/16) unchanged at 65%. NEXUS brief rotated under its tier (DAEDALUS 12/09); THESIS.md not rotated (rule-bearing; carried). TERRY packet sent. Prior bottom line → `archive/STATUS_rotated_2026-12-11.md`. No band level, gate, kill count or score moved. **Will decision required: none.**
