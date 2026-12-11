@@ -1,18 +1,18 @@
 {
-  "attested_on": "2026-12-09",
+  "attested_on": "2026-12-11",
   "attester": "DAEDALUS",
-  "declaration": "PROME/registry/READS.tsv DAEDALUS rows + delta AGENTS/DAEDALUS/registry/2026-12-09_READS_REATTEST_DELTA.tsv",
+  "declaration": "PROME/registry/READS.tsv DAEDALUS rows + delta AGENTS/DAEDALUS/registry/2026-12-11_READS_REATTEST_DELTA.tsv",
   "review_scope": "Boot input/mode/invocation coverage; not a full implementation or closeout dependency audit. See runs/2026-10-09_BOOT_RELIABILITY.md. Hashes identify versions, not correctness.",
   "publication_at_capture": "PROME live registry delta pending owner application",
   "sha256": {
     "CLAUDE.md": "d41452ef25bf181365b6d1085a3709990e63613b585f98547d8d22a273824700",
-    "AGENTS/DAEDALUS/CLAUDE.md": "c9f73f9e5fa586c3b947d9779d23b70c47dfcf851f86776d5e6030bdae5bd042",
+    "AGENTS/DAEDALUS/CLAUDE.md": "f6fcd7513551c1a7efe6cb5060dafd1fccbbe4e4f3f0614a43993b199faf2e02",
     "AGENTS/DAEDALUS/scripts/sweeps_due.py": "e0a8d9b0ca193e6133096e1a4f0245c20aa477d53755213cf8fd8d3b8f2bc5d1",
     "scripts/corrections_boot_check.py": "a749691422abaa51afdf4c57f3f715910211e81e6312aa824c633e8782cf6d04",
     "scripts/read_cap_check.py": "5f47888cc854cdcca2540cc888d3509d5f4ca320706ab677fcd9c201951c11e3",
     "AGENTS/DAEDALUS/scripts/complete_check.py": "828600819964b34bca7c0f78641f84996a3874bc33983344b661275b962b8cae",
     "AGENTS/DAEDALUS/scripts/verify_push.sh": "53c57c6eb10bac7998658f7558510e8c50a63becfa3358d49467b6db920513f3",
-    "AGENTS/DAEDALUS/scripts/daedalus_gate.py": "8a2a4113ff9f548628e4b98d20e7398e6cc230cbd65609de55fd6d84f3eef6e0",
+    "AGENTS/DAEDALUS/scripts/daedalus_gate.py": "9b3fa509a97c03796d3049b17341ecd023353ce2b9ba7809e50822883cfc2984",
     "AGENTS/DAEDALUS/scripts/render_directory.py": "666110836dee09c1ba7b9c3d1ed9fd2490013a5ed3e273978cea33db0e313a00",
     "AGENTS/DAEDALUS/scripts/regen_patterns_hot.py": "5271d0b4ca5070f4ce24ae3fc6edca18504254201e47e45fb05fc45ebf3892a1",
     "PROME/ROSTER.md": "e70a7b55a2d0263cf9d6006af5e4c28397f0c6e8e86573455c4224f4825acf8a",
@@ -22,7 +22,7 @@
     "PROME/ORCHESTRATION_PLAYBOOK.md": "7bae92bc446ad05094ac1668f129a9c63fe5b94c88b69a8edd6d25b0ac1340b0",
     "AGENTS/DAEDALUS/scripts/docket_owed.py": "684eb8968d162a07da7fc2ab2a3bde5ef1fc077bef1bbac77248f8f7c58ee0e4",
     "scripts/docket_view.py": "f212875380c90c78f63cb8d7a4e63e7574e4cb90ec6d588c8c3a996634896a58",
-    "AGENTS/DAEDALUS/OPERATIONS.md": "9821feff6b4bda9a5fd55dc982a87552cf4f59e0670123ca9ca8e6f8938a437c",
+    "AGENTS/DAEDALUS/OPERATIONS.md": "28e6720f1af65a08f8ca0de3238e73f952d54658c4097052f00147ff19cdd5bd",
     "docs/GIT_WORKTREE_PROCEDURES.md": "c24cf8be99ae3b79dafc875a921b3107dca137fa222fa4333754d4f5b9af761e"
   },
   "charter_identity_update": "2026-10-09: Will-approved preservation split into mandatory CLAUDE.md and OPERATIONS.md; only these instruction identities refreshed/added. Other hashes retain their prior reviewed snapshots. Additive owner delta: registry/2026-10-09_READS_SPLIT_DELTA.tsv; live application not inferred.",
@@ -37,5 +37,6 @@
   "wq678_update": "2026-11-12: CLAUDE.md:93 and OPERATIONS.md:14 citation fixes (WQ-678 A18); only these two identities refreshed; no boot read added or removed. Later 2026-11-12: OPERATIONS.md lines 14 and 16 pre-approval text removed (WQ-678 addendum); identity refreshed.",
   "wq679_update": "2026-11-12 ~10:55 ET: identities refreshed after PROME 212347d3a2 (WQ-678 A3-A7/A16) and 9d43dd3cdc (WQ-679 A root rows): CLAUDE.md, AGENTS.md, USER.md, PROME/ORCHESTRATION_PLAYBOOK.md, docs/GIT_WORKTREE_PROCEDURES.md. Path-token diff vs dc6e26e3d2 adds only a ruling-record pointer; no boot read added or removed, attestation stands.",
   "reattestation_2026-12-02": "Full re-enumeration at HEAD aaf4a3bd2e against the 2026-11-12 base 3733dd8ee4 (method: runs/2026-12-02_SESSION.md, READS section; path-token diff of the 12 moved surfaces, then each new token read in context). No SPAWN 0 to 9 or runtime-boot read added or removed. Three task-time reads that the charter and root already required are declared for the first time: BLUEPRINTS/STRICT_TEXT.md (scoped, at packet send), BLUEPRINTS/STATE_VOCABULARY.md (grep, at state-cell write), MESSAGING/CROSS_SESSION_MESSAGING.md (whole, before first cross-session message). All identities refreshed. Hashes identify versions, not correctness. PROME transcription pending owner application.",
-  "reattestation_2026-12-09": "2026-12-09 23:57 ET (`date`): re-enumeration at HEAD 3e5dc9ff52 against the 2026-12-02 base aaf4a3bd2e (method: runs/2026-12-02_SESSION.md section 12; record runs/2026-12-09_LEFTOVERS.md). 7 of 19 identities had moved and are refreshed: CLAUDE.md, AGENTS/DAEDALUS/CLAUDE.md, scripts/read_cap_check.py, AGENTS/DAEDALUS/scripts/daedalus_gate.py, USER.md, PROME/COMPLETION_SPEC.md, AGENTS/DAEDALUS/OPERATIONS.md. Path-token diff of the five instruction files, each new token read in context: no SPAWN 0 to 9, runtime-boot or closeout read added or removed. WQ-822 A (PROME/COMPLETION_SPEC.md, 2026-12-03) lets a Claude Code session launched at the desk directory take root CLAUDE.md and the desk charter as read from context; both stay declared whole. The two tool identities changed by removal only (read_cap_check.py imports no desk tool since WQ-851; daedalus_gate.py verify writes no tracked row since a28e945253). Hashes identify versions, not correctness. PROME transcription of the one ATTESTATION row pending owner application."
+  "reattestation_2026-12-09": "2026-12-09 23:57 ET (`date`): re-enumeration at HEAD 3e5dc9ff52 against the 2026-12-02 base aaf4a3bd2e (method: runs/2026-12-02_SESSION.md section 12; record runs/2026-12-09_LEFTOVERS.md). 7 of 19 identities had moved and are refreshed: CLAUDE.md, AGENTS/DAEDALUS/CLAUDE.md, scripts/read_cap_check.py, AGENTS/DAEDALUS/scripts/daedalus_gate.py, USER.md, PROME/COMPLETION_SPEC.md, AGENTS/DAEDALUS/OPERATIONS.md. Path-token diff of the five instruction files, each new token read in context: no SPAWN 0 to 9, runtime-boot or closeout read added or removed. WQ-822 A (PROME/COMPLETION_SPEC.md, 2026-12-03) lets a Claude Code session launched at the desk directory take root CLAUDE.md and the desk charter as read from context; both stay declared whole. The two tool identities changed by removal only (read_cap_check.py imports no desk tool since WQ-851; daedalus_gate.py verify writes no tracked row since a28e945253). Hashes identify versions, not correctness. PROME transcription of the one ATTESTATION row pending owner application.",
+  "reattestation_2026-12-11": "2026-12-11 12:45 ET (`date`), desktop DESKTOP-BC6EF81: re-enumeration at HEAD b76118eb05 against the 2026-12-09 base 3e5dc9ff52 (method: runs/2026-12-02_SESSION.md section 12; DOCKET line 1619). 3 of 19 identities had moved and are refreshed: AGENTS/DAEDALUS/CLAUDE.md (6145c351da, step 9 candidate-delivery sentences moved to the gate spec), AGENTS/DAEDALUS/OPERATIONS.md (d166f661d7, SURFACES.tsv row marked FROZEN), AGENTS/DAEDALUS/scripts/daedalus_gate.py (90cf9923b6, run log gains a 7th cell; the tool appends to runs/GATE_LOG.tsv and no log content enters context). Path-token diff of the two instruction files, each new token read in context: ONE read added. Charter step 9 now says to read design/2026-09-17_DAEDALUS_GATE_SPEC.md section 8 before any --candidate run; before 12/10 the same sentences sat in the charter and the spec was a pointer. Declared as a scoped, task-time READ row in the delta. No SPAWN 0 to 9, runtime-boot or ordinary closeout read added or removed; SURFACES.tsv was never a declared read. Hashes identify versions, not correctness. PROME transcription of the two delta rows pending owner application."
 }
