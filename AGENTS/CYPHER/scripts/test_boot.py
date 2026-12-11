@@ -81,6 +81,10 @@ def _md5s():
             for p in sorted(DESK.rglob("*")) if p.is_file() and "__pycache__" not in p.parts}
 
 
+def l_join(fields):
+    return "\t".join(fields)
+
+
 class BootDrills(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -218,10 +222,17 @@ class BootDrills(unittest.TestCase):
 
     def test_incident_stop_note_complete_leaves_clock(self):          # T1
         d = self.clean_copy()
-        rid = self.first_row(d, "workbook/INCIDENTS.tsv", "Event_State", "REPORTED")
+        # 2026-12-11: the live ledger now carries real stop notes (005, 019); pick a REPORTED row without one
+        # and expect the live count plus one, so the drill does not depend on which rows CYPHER has stopped
+        live = [l.split("\t") for l in (d / "workbook/INCIDENTS.tsv").read_text(encoding="utf-8").split("\n")]
+        pre = [f[0] for f in live if len(f) > 6 and "RECHECK-STOP@" in l_join(f)]
+        rid = next(f[0] for f in live if len(f) > 6 and f[0].startswith("CYB-INC-") and f[6] == "REPORTED"
+                   and "RECHECK-STOP@" not in l_join(f))
         self.set_cell(d, "workbook/INCIDENTS.tsv", rid, "Watch_Keys", "RECHECK-STOP@2026-11-01")
         self.set_cell(d, "workbook/INCIDENTS.tsv", rid, "Notes", self.STOP_NOTE)
-        out = self.assertBoot(d, None, f"re-check stopped by CYPHER's note: 1 row(s): {rid}", today="2026-11-06")
+        out = self.assertBoot(d, None, f"re-check stopped by CYPHER's note: {len(pre) + 1} row(s):", today="2026-11-06")
+        stopped = [l for l in self.leg5(out).splitlines() if "re-check stopped by CYPHER's note" in l]
+        self.assertTrue(stopped and rid in stopped[0], out)
         due = [l for l in self.leg5(out).splitlines() if "RE-CHECK DUE" in l]
         self.assertTrue(all(rid + " " not in l for l in due), out)
         # alone on the clock, the stopped row leaves leg 5 clean
