@@ -60,7 +60,7 @@ The piece of v2 that fits this gap is one sentence in the worked example: "If yo
 |---|---|
 | Distinct rule lines in `RISK_RULES.md`, `RISK_RULES_CONSTRUCTION.md`, `RISK_SCORING.md`, the standing rules in `STATUS.md` and the charter | 102 |
 | Of those, restrict a new entry / widen it / govern management / neutral | 67 / 5 / 27 / 3 |
-| Rule lines that always bind a small first entry on an unproven idea | 43, which are about eight requirements (approval, defined loss, invalidation, entry and no-chase, live data, position truth, fired trigger, size cap), each written in two to eight places |
+| Rule lines that always bind a small first entry on an unproven idea | 43, which are about eight requirements (approval, defined loss, invalidation, entry and no-chase, live data, position truth, fired trigger, size cap), each written in several places (approval in eight or nine, by the scan's two counts) |
 | Rules whose text cites a loss or an error as origin | 18 (9 of them restrict entry) |
 | Rules whose text cites a missed opportunity, a late entry or a costly block as origin | 0 |
 | The five widening rules, by date | 7/27 (the root rule #6 break test), 10/20 (twice), 12/03, one undated |
@@ -101,4 +101,4 @@ PROME said mistakes are written down and passes are not; CATO said that is plaus
 
 ## 8. Limits
 
-Counts in section 6 are keyword searches. Section 2's quotes are from TERRY's and KREW's committed files, read at the lines named. No statement here is about whether any trade would have made money. The two helper scans are Opus sub-agents' classifications, spot-checked as stated beside each.
+Counts in section 6 are keyword searches. The forecast census carries the helper's own limits (its closing notice, 13:51 ET): 88 of the 404 rows were classed with low confidence; physical and survey commodity prices were classed as reported figures, and moving them would shift 11 rows to the price class; 44 rows have no made date (38 at HENRY, 6 placeholders at BROCK), so the since-June columns undercount price and rate forecasts; VIOLET's rows hold an outcome summary, not the original forecast. None of these changes the KRE finding (no ledger row between 2/23 and 12/03) or the direction of the shares. Section 2's quotes are from TERRY's and KREW's committed files, read at the lines named. No statement here is about whether any trade would have made money. The two helper scans are Opus sub-agents' classifications, spot-checked as stated beside each.
