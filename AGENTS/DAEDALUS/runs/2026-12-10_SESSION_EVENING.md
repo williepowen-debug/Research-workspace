@@ -44,3 +44,7 @@ Built in the small form of `runs/2026-12-10_CLOSEOUT_PROCESS_REVIEW.md` § 8: on
 | After the fixes | selftest PASS L1 to L8, candidate 66 of 66; 13 mutants, 12 caught by a named case, 1 equivalent |
 | Live run | boot 20261211T044348Z rc 0, row ends `\tnone`, 7 cells; old rows byte-identical to HEAD by `cmp`. The not-clean form is first seen live at the next closeout (fixture-tested only) |
 | Residue (accepted) | two simultaneous runs on an empty log can put the header after the other run's row (no byte altered); a directory at the log path raises, as before; a `--candidate` attempt whose start fails writes no row (pre-existing, now stated in spec § 9) |
+
+## Closeout (Will 23:44 ET "yes lets close out")
+
+STATUS header, judgment and BOTTOM LINE written fresh inside the closeout (R1 test, 2 of 3); four closed rows rotated (archive crc32 eb6be743; old top block ed63a97b); STATUS 20,895 B; docket_owed rc 0 after the rotation. HANDOFF rewritten, prior block archived (crc32 4c573dad). Packet `PROME/inbox/2026-12-10_from-DAEDALUS_evening-run-log-delivery.md`. Battery once after the writing: closeout 20261211T044653Z rc 0, CLEAN 7, DECLARED 1, DUE 2, NOT-APPLICABLE 1; its log row is the first live not-clean cell: `C1 DUE · C3 DUE` (C1 = the packet, committed next; C3 = the standing ledger nudge, no ledger data changed). Root research-retirement step SKIPPED.
