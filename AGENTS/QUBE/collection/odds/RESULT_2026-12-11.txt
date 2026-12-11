@@ -1,0 +1,40 @@
+# base_odds.py RESULT on the 2026-12-11 settled base (THESIS v5, rule v1).
+# Run: 2026-12-11 16:51 EST (date), commands: .venv/bin/python -I AGENTS/QUBE/collection/odds/base_odds.py 13 608.45 672.16 --at 23 650 ; base_odds.py 50 608.45 (line D, QUB-05) ; base_odds.py 20 608.45 --at 20 632.60 (QUB-06 beside, not a THESIS line); repo HEAD at run 097d904f73
+# Inputs: collection/prices/QQQ.csv 12/11 Close 640.57 and VXN.csv 12/11 Close 31.02, appended by routine.py (16:49 ET 12/11)
+QQQ settled close 640.57 on 2026-12-11; 21-session realized volatility 40.9% (annualized)
+ANCHOR QQQ since 2004: windows 5760 (volatility-matched 463), horizon 13 sessions
+  touch 608.45 (-5.01%): unconditional 16.3% | volatility-matched 36.1%
+  touch 672.16 (+4.93%): unconditional 18.5% | volatility-matched 40.0%
+  close at session 23 >= 650.00 (+1.47%): unconditional 53.2% | volatility-matched 52.3% (windows 5750, matched 453)
+CHECK ^NDX since 1987 ex 1999-2003 (distances from QQQ's close; NDX's own 21-session vol 40.5%): windows 8794 (volatility-matched 693), horizon 13 sessions
+  touch 608.45 (-5.01%): unconditional 16.4% | volatility-matched 30.6%
+  touch 672.16 (+4.93%): unconditional 21.9% | volatility-matched 44.3%
+  close at session 23 >= 650.00 (+1.47%): unconditional 53.2% | volatility-matched 58.4% (windows 8784, matched 683)
+
+ANCHOR v1 = mean(unconditional, volatility-matched, model at ^VXN 31.02 on 2026-12-11); model = driftless lognormal, Broadie-Glasserman-Kou daily-close correction
+  touch 608.45: unconditional 16.3% | matched 36.1% | model 38.4% -> anchor 30.3% (rounded 30%)
+  touch 672.16: unconditional 18.5% | matched 40.0% | model 38.6% -> anchor 32.4% (rounded 30%)
+  close at session 23 >= 650.00: unconditional 53.2% | matched 52.3% | model 42.0% -> anchor 49.2% (rounded 50%)
+
+## line D (QUB-05)
+QQQ settled close 640.57 on 2026-12-11; 21-session realized volatility 40.9% (annualized)
+ANCHOR QQQ since 2004: windows 5723 (volatility-matched 450), horizon 50 sessions
+  touch 608.45 (-5.01%): unconditional 38.5% | volatility-matched 57.3%
+CHECK ^NDX since 1987 ex 1999-2003 (distances from QQQ's close; NDX's own 21-session vol 40.5%): windows 8757 (volatility-matched 681), horizon 50 sessions
+  touch 608.45 (-5.01%): unconditional 38.2% | volatility-matched 48.6%
+
+ANCHOR v1 = mean(unconditional, volatility-matched, model at ^VXN 31.02 on 2026-12-11); model = driftless lognormal, Broadie-Glasserman-Kou daily-close correction
+  touch 608.45: unconditional 38.5% | matched 57.3% | model 67.0% -> anchor 54.3% (rounded 55%)
+
+## QUB-06 beside (close 2027-01-12, 20 sessions, below 632.60 = 1 minus the at-or-above figure)
+QQQ settled close 640.57 on 2026-12-11; 21-session realized volatility 40.9% (annualized)
+ANCHOR QQQ since 2004: windows 5753 (volatility-matched 456), horizon 20 sessions
+  touch 608.45 (-5.01%): unconditional 23.6% | volatility-matched 44.3%
+  close at session 20 >= 632.60 (-1.24%): unconditional 72.2% | volatility-matched 65.1% (windows 5753, matched 456)
+CHECK ^NDX since 1987 ex 1999-2003 (distances from QQQ's close; NDX's own 21-session vol 40.5%): windows 8787 (volatility-matched 686), horizon 20 sessions
+  touch 608.45 (-5.01%): unconditional 23.5% | volatility-matched 37.3%
+  close at session 20 >= 632.60 (-1.24%): unconditional 71.9% | volatility-matched 70.3% (windows 8787, matched 686)
+
+ANCHOR v1 = mean(unconditional, volatility-matched, model at ^VXN 31.02 on 2026-12-11); model = driftless lognormal, Broadie-Glasserman-Kou daily-close correction
+  touch 608.45: unconditional 23.6% | matched 44.3% | model 48.7% -> anchor 38.9% (rounded 40%)
+  close at session 20 >= 632.60: unconditional 72.2% | matched 65.1% | model 54.0% -> anchor 63.8% (rounded 65%)

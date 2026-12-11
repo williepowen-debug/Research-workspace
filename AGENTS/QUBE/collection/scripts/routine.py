@@ -67,11 +67,14 @@ sha = lambda p: hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()
 # ---------------------------------------------------------------- marking test (pure functions; selftest covers them)
 def parse_marks(df):
     """OPEN markings not yet resolved by a later outcome row (TESTED-*, RETIRED or FILLED citing the ID).
-    A 'MET <date> close <x>' row (Kind outcome, WILL_QUEUE 828 A form) does not resolve a marking."""
+    A 'MET <date> close <x>' row (Kind outcome, WILL_QUEUE 828 A form) does not resolve a marking.
+    The marking an outcome row resolves is the one its Anchors names ('cites CM-QUB-NNN'); Cites may also list
+    context IDs (CM-QUB-020 cites 005 as MET only). Fix 2026-12-11: Cites alone dropped CM-QUB-005 from the 12/11 run."""
     df = df.fillna("")
     done = set()
     for _, r in df.iterrows():
-        if re.match(r"(TESTED|RETIRED|FILLED)", r.Status): done |= set(re.findall(r"CM-QUB-\d+", r.Cites))
+        if re.match(r"(TESTED|RETIRED|FILLED)", r.Status):
+            done |= set(re.findall(r"CM-QUB-\d+", r.Anchors if r.Anchors.startswith("cites ") else r.Cites))
     out = []
     for _, r in df.iterrows():
         if not (r.ID.startswith("CM-") and r.Status.startswith("OPEN")) or r.ID in done: continue

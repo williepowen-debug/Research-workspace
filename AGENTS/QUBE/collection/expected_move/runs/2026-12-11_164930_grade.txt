@@ -1,0 +1,31 @@
+QUBE expected moves, run 2026-12-11T16:49:30-05:00; QQQ.csv last bar 2026-12-11 close 640.57; ledger 26 rows
+  GRADE EM-QUB-0023 DAY STRADDLE base 2026-12-10 -> 2026-12-11: move +1.26% vs band ±2.31% = INSIDE (+0.55 sd)
+  GRADE EM-QUB-0024 DAY VXN     base 2026-12-10 -> 2026-12-11: move +1.26% vs band ±2.15% = INSIDE (+0.59 sd)
+  GRADE EM-QUB-0025 DAY RV20    base 2026-12-10 -> 2026-12-11: move +1.26% vs band ±2.61% = INSIDE (+0.48 sd)
+  GRADE EM-QUB-0026 DAY RV252   base 2026-12-10 -> 2026-12-11: move +1.26% vs band ±1.51% = INSIDE (+0.83 sd)
+  appended 4 GRADE rows
+
+Head to head (Score reading rule v1: interval-score gap A minus B on common dates; floor DAY 40, WEEK 20; paired t with Holm + Wilcoxon):
+  DAY  STRADDLE vs VXN: 2 common dates, mean gap -0.65 pts | TOO FEW TO SAY (2 of 40); gap NOT READ
+  DAY  STRADDLE vs RV20: 4 common dates, mean gap -0.51 pts | TOO FEW TO SAY (4 of 40); gap NOT READ
+  DAY  STRADDLE vs RV252: 4 common dates, mean gap +0.01 pts | TOO FEW TO SAY (4 of 40); gap NOT READ
+  DAY  VXN vs RV20: 2 common dates, mean gap +1.19 pts | TOO FEW TO SAY (2 of 40); gap NOT READ
+  DAY  VXN vs RV252: 2 common dates, mean gap -0.05 pts | TOO FEW TO SAY (2 of 40); gap NOT READ
+  DAY  RV20 vs RV252: 4 common dates, mean gap +0.52 pts | TOO FEW TO SAY (4 of 40); gap NOT READ
+
+Record (reading rule v2: exact binomial vs 68.3%; DAY floor 20 grades, WEEK 12; continuous grades beside):
+  DAY  STRADDLE 3/4 inside (75%), exact p 1.00, 95% CI 19-99%, detect 55%: 4%, 80%: 0% | mean |sd| 0.71 (0.80), median 0.52 (0.67), beyond 2 sd 0% (4.6%), interval score 5.74 pts | TOO FEW TO SAY (4 of 20)
+  DAY  VXN      1/2 inside (50%), exact p 0.53, 95% CI 1-99%, detect 55%: 0%, 80%: 0% | mean |sd| 1.18 (0.80), median 1.18 (0.67), beyond 2 sd 0% (4.6%), interval score 8.42 pts | TOO FEW TO SAY (2 of 20)
+  DAY  RV20     3/4 inside (75%), exact p 1.00, 95% CI 19-99%, detect 55%: 4%, 80%: 0% | mean |sd| 0.57 (0.80), median 0.40 (0.67), beyond 2 sd 0% (4.6%), interval score 6.25 pts | TOO FEW TO SAY (4 of 20)
+  DAY  RV252    3/4 inside (75%), exact p 1.00, 95% CI 19-99%, detect 55%: 4%, 80%: 0% | mean |sd| 1.00 (0.80), median 0.70 (0.67), beyond 2 sd 25% (4.6%), interval score 5.73 pts | TOO FEW TO SAY (4 of 20)
+
+Bands from base 2026-12-11 close 640.57; targets: DAY 2026-12-14, WEEK 2026-12-18
+  DAY  STRADDLE -> 2026-12-14 (N=1): ±2.02%  627.63 .. 653.51  [MID]  | straddle $10.32 (raw ±1.61%) strike 641 exp 2026-12-14; call 5.31/5.45 put 4.9/4.99
+  DAY  VXN      -> 2026-12-14 (N=1): ±1.95%  628.05 .. 653.09  [INDEX]  | ^VXN 31.02 on 2026-12-11 x sqrt(1/252)
+  DAY  RV20     -> 2026-12-14 (N=1): ±2.63%  623.70 .. 657.44  [REALIZED]  | daily sd 2.633% over 20 log returns to 2026-12-11 x sqrt(1)
+  DAY  RV252    -> 2026-12-14 (N=1): ±1.51%  630.88 .. 650.26  [REALIZED]  | daily sd 1.513% over 252 log returns to 2026-12-11 x sqrt(1)
+  WEEK STRADDLE -> 2026-12-18 (N=5): ±4.31%  612.93 .. 668.21  [MID]  | straddle $22.05 (raw ±3.44%) strike 641 exp 2026-12-18; call 11.34/11.52 put 10.55/10.69
+  WEEK VXN      -> 2026-12-18 (N=5): ±4.37%  612.58 .. 668.56  [INDEX]  | ^VXN 31.02 on 2026-12-11 x sqrt(5/252)
+  WEEK RV20     -> 2026-12-18 (N=5): ±5.89%  602.85 .. 678.29  [REALIZED]  | daily sd 2.633% over 20 log returns to 2026-12-11 x sqrt(5)
+  WEEK RV252    -> 2026-12-18 (N=5): ±3.38%  618.90 .. 662.24  [REALIZED]  | daily sd 1.513% over 252 log returns to 2026-12-11 x sqrt(5)
+  scorecard rebuilt: collection/expected_move/SCORECARD.md

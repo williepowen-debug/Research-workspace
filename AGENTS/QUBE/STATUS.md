@@ -1,31 +1,28 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-11 14:0x EST (Will's window, boot and the credit print).** Prior: 2026-12-10 16:3x EST (PROME launch prome-82, D:L1551: the 12/10 close work). Settled close 632.60 (-3.23%). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.
+**Last Updated: 2026-12-11 16:5x EST (Will's window: the 12/11 close routine, PROME doorbell L1601).** Prior: 2026-12-11 14:0x EST (boot and the credit print, range view WRONG). Settled close 640.57 (+1.26%). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.
 
 ## Current judgment
 
-**12/11 14:0x ET: the 640-700 range view is WRONG by its own line.** FRED posted the 12/10 HY spread at 376 bp (+11 from 365; level with 2026's highs, 377 on 11/25-11/26): a close under 640 with spreads widening (OBS-QUB-117). View re-cut (`INSTRUMENT_VIEW.md`, THESIS v4, range call retired as RC-1): **a broken range that more likely than not re-tests 608.45 by 2/25, on a two-way, high-volatility path.** Changes toward repair on two closes over ~657 with VIX3M/VIX over 1.00 and HY back under 365; lower than the view on a close under 600.41. Odds unchanged until today's settled close. TERRY told (packet 2026-12-11). QQQ 642.96 (+1.64%) at 13:56 ET, intraday. The 50-day crosses under the 200-day about 12/14-12/15 by arithmetic (OBS-QUB-119). The 12/10 block below is kept as written; where it conflicts, this paragraph governs.
+**12/11 close: QQQ 640.57 (+1.26%) [Yahoo daily bar, settled], back over 640 but under the flip (~656-659); inside every 12/11 band. The 640-700 range view is WRONG by its own line (graded 14:0x ET on the 12/10 HY print, 376 bp, +11, level with 2026's highs; OBS-QUB-117) and retired (THESIS RC-1).**
 
-**12/10: QQQ closed 632.60 (-3.23%) [Yahoo daily bar, settled], at its low, under the 640 range floor and the 11/25 higher low (633.93). A broad, chip-led slide on no new event found (WALTER SIG-W-20261210-009): SPY -2.93%, RSP -2.75%, SMH -5.11%, Nvidia -5.46%; Treasuries up (10-year 4.93), HYG -0.51%; ^VXN 34.14, VIX curve inverted (VIX3M/VIX 0.985); VIOLET reads a correlation shock (OBS-QUB-113).** 12/09: 653.69 (+0.61%).
+- **What QUBE expects (to 2027-02-25):** a broken range that more likely than not re-tests the 11/20 low close 608.45, on a two-way, high-volatility path (`INSTRUMENT_VIEW.md` 12/11, THESIS v4 call, v5 odds).
+- **Why:** credit joined the 12/10 fall; QQQ trades as a chip fund (P4, SEEN; SMH/QQQ 63s 2nd pctile 12/11); dealers short gamma (proxy); the history from 15-20% under the high leans up over 21 sessions (^NDX lower 33.7%, n 413), so a re-test is about even, not a crash call.
+- **The meaningful alternative:** VIOLET's peak-marker reading of the 12/10 VIX curve inversion; the curve un-inverted on 12/11 (VIX3M/VIX 1.042), one of the three repair conditions.
+- **What would change QUBE's mind:** toward repair, two closes over ~657 with VIX3M/VIX over 1.00 (met 12/11) and the HY spread back under 365 bp; lower than the view, a close under 600.41 (bottom of CM-QUB-006).
+- **Not known:** the cause of the 12/10 fall; whether credit keeps widening (12/11 HY posts Mon 12/14); the reconstitution list (not out at 16:04 ET); the federal funding lapse at 00:00 12/12; whether options are cheap (VIOLET's). One vendor.
 
-- **What QUBE expects (to 2027-01-15):** the 640-700 range is broken on the close and is UNDER INVALIDATION TEST: wrong by its own line if the 12/10 high-yield spread (FRED, posts 12/11; 12/09 365 bp) widened, which QUBE infers likely (INFERRED). Next floor 608.45. Rule-v1 odds below carry the forward view.
-- **Why:** QQQ fell with the whole market, chips leading; the history from 15-20% under the high still leans up over 21 sessions (^NDX lower 33.7%, n 413 overlapping), but volatility is high (RV21 41.6%), so a re-test of 608.45 is about even by 2/25.
-- **The meaningful alternative:** VIOLET's record reads a cash VIX curve inversion as a peak marker (12/10 14:35 ET): a snap-back toward the flip (~657) with credit flat. Will's view (12/07): the trend continues lower.
-- **What would change QUBE's mind:** toward the range holding, a close back over 640 and the flip (~657) with VIX3M/VIX back over 1.00 and the HY spread not wider; toward lower, a close under 621.33 (CM-QUB-005 broken) or under 608.45 (the view wrong for good).
-- **Graded today:** the 12/09 pre-event read's Nvidia half: direction RIGHT (down, chips leading), mechanism WRONG (the broad tape did not stay firm); attribution to the filing NOT ESTABLISHED (`collection/events/pre-event/2026-12-09_GRADE.md`). QUB-02 HIT (Brier 0.250). All four 12/10 bands OUTSIDE-DOWN.
-- **Not known:** the cause of the fall; the 12/10 credit print; the federal funding lapse at midnight 12/11; whether options are cheap (VIOLET's). One vendor.
+**Base case and odds (`THESIS.md` v5, re-anchored 2026-12-11 16:5x ET by rule v1 on the settled 12/11 close 640.57 at ^VXN 31.02):** by 12/31 at or under 608.45 **30%** (QUB-03, was 40), at or above 672.16 **30%** (QUB-04, was 25); QUB-01 (1/15 at or above 650) **50%** (was 45); QUB-05 (at or under 608.45 by 2/25) **55%** (was 60); QUB-06 (the 1/12 close below 632.60, Q19's call, not a THESIS line) held at **45%**, its anchor 36.2% beside, history 33.7%. QUB-02 HIT 12/10. Per-view figures `collection/odds/RESULT_2026-12-11.txt`. ⚠️ A judgment rule, not a calibrated forecast.
 
-**Base case and odds (`THESIS.md` v3, re-anchored 2026-12-10 16:3x ET by rule v1 on the settled 12/10 close 632.60 at ^VXN 34.14):** QUB-02 (a close at or under 633.93 by 12/31) **HIT**; by 12/31 at or under 608.45 **40%** (QUB-03, was 20), at or above 672.16 **25%** (QUB-04, was 55); QUB-01 (1/15 at or above 650) **45%** (was 60); QUB-05 (at or under 608.45 by 2/25) **60%** (was 45); **QUB-06** (new, the stack's first fire: the 2027-01-12 close below 632.60) **45%**, history 33.7% beside. Per-view figures `collection/odds/RESULT_2026-12-10.txt`. ⚠️ A judgment rule, not a calibrated forecast.
-
-**Expected moves:** 12/10 bands all OUTSIDE-DOWN on a -3.23% move: straddle ±2.19% (-1.47 sd), RV20 ±2.58% (-1.25), RV252 ±1.50% (-2.16), VXN ±1.82% (-1.77). The day-by-day split had put 12/10 alone at ±1.75% (descriptive). The miss is one of SIZE: bands carry no direction; the direction was graded separately (above) and was right. Record 2 of 3 inside per straddle/RV source, 0 of 1 VXN: TOO FEW TO SAY. **12/11 bands** (base 632.60): straddle ±2.31% (617.99-647.21), VXN ±2.15%, RV20 ±2.61%, RV252 ±1.51%. Split: 12/11 ±1.84%, to 12/14 ±2.75% cumulative, to 12/17 ±4.00% (`collection/expected_move/term_split/2026-12-10_1631.txt`). Scorecard `collection/expected_move/SCORECARD.md`.
+**Expected moves:** 12/11 DAY bands all INSIDE on +1.26%: straddle ±2.31% (+0.55 sd), VXN ±2.15% (+0.59), RV20 ±2.61% (+0.48), RV252 ±1.51% (+0.83). Record DAY: straddle, RV20, RV252 3 of 4 inside, VXN 1 of 2: TOO FEW TO SAY. **12/14 DAY** (base 640.57): straddle ±2.02% (627.63-653.51), VXN ±1.95%, RV20 ±2.63%, RV252 ±1.51%. **First WEEK bands, to 12/18:** straddle ±4.31% (612.93-668.21), VXN ±4.37%, RV20 ±5.89%, RV252 ±3.38%. Split: 12/14 ±1.61% raw, to 12/18 ±3.44% raw cumulative, about even per day (`collection/expected_move/term_split/2026-12-11_1649.txt`). Scorecard `collection/expected_move/SCORECARD.md`.
 
 ## Chart and relationships (SET 1, 2026-12-02; ledger `workbook/CHART_MARKS.tsv`, readings `workbook/RELATIONSHIPS.tsv`)
 
-**12/10 (routine as-of 12/10, run 16:31 ET; `collection/routine/2026-12-10/`):** marking-test header check passed; CM-QUB-009 (11/25-11/27 gap) FILLED (CM-QUB-020); CM-QUB-005 (zone 627.61-635.77) MET, HELD needs 5 sessions with no close under 621.33. Readings REL-QUB-083..090 (ratio rows now labelled price-only): QQQ/SPY 63s -3.86% (11th pctile); NDXE/NDX 63s +5.36% (97th); SMH/QQQ 63s -17.81% (1st), 20s -10.99% (1st). **In words:** QQQ sits at 632.60 inside the old 2025-26 resistance zone, under the 640 put strike, the flip (~657), the 20-day and the 200-day (685.95); below are the zone's bottom 627.61 and the 11/20 low 608.45. Q-advance (routine step 3) SKIPPED this session (bounded launch).
+**12/11 (routine as-of 12/11, run 16:49 ET; `collection/routine/2026-12-11/`):** marking-test header check passed. ⚠️ Own defect fixed: the first 12/11 run dropped CM-QUB-005 because CM-QUB-020 lists it in Cites as context; `routine.py` now takes the resolved marking from Anchors ('cites CM-QUB-NNN'), selftest 12/12 PASS, the faulty run set aside unused (never committed). CM-QUB-005 (zone 627.61-635.77) MET 12/10, 1 of 5 sessions, HELD needs no close under 621.33 through 12/17; no outcome row due. Readings REL-QUB-096..103: QQQ/SPY 63s -2.56% (18th pctile); NDXE/NDX 63s +4.10% (94th); SMH/QQQ 63s -12.69% (2nd), 20s -8.56% (1st); ^VXN 31.02. **In words:** QQQ closed 640.57, just over the 640 put strike and the old zone's top (635.77), under the flip (~656-659), the 50-day (688.70) and the 200-day (686.11); the 50-day crosses under the 200-day about 12/14-12/15 by arithmetic (OBS-QUB-119). Below: 632.60 (12/10 close), 627.61, then 608.45. Q-advance (routine step 3) SKIPPED: the only open question, Q2, is blocked; no new question was defined this session.
 
 ## Options positioning (QUBE's own read; runs in `collection/positioning/`)
 
-**12/10 close run, 16:3x ET (`collection/positioning/2026-12-10_close/`, Yahoo chain, Cboe not contacted):** NEGATIVE at both horizons (-4.8 / -5.2 $B per 1%, about four times the 12/09 close read), flip ~657 (14d) / ~656 (35d), put wall 640 clean at both (QQQ under it), call wall withheld (14d band 650-660 vs 35d 680). 12/09 close: flip ~659-660. ⚠️ Vendor-chain proxy: flip and sign only.
+**12/11 close run, 16:49 ET (`collection/positioning/2026-12-11_close/`, Yahoo chain, OI = 12/10 trading, Cboe not contacted):** NEGATIVE at both horizons (-2.6 / -3.8 $B per 1%, smaller than 12/10's -4.8 / -5.2), flip ~656 (14d) / ~659 (35d), put wall 640 at both (35d near-tie band 640-650), call wall withheld (14d 650 vs 35d 680). 12/10 close: flip ~656-657. ⚠️ Vendor-chain proxy: flip and sign only. Options snapshot `collection/options/2026-12-11_1650/`: volume put/call 1.27 (12/11 session; 0DTE 6.2M of 8.6M contracts).
 
 ## Patterns forming
 
@@ -72,7 +69,7 @@ The charter's existing observation-log line already carries the `combo:` rule; n
 
 ## The stack (Q19; rules committed 9fbc24319e before the first reading; one row per family per session in `workbook/RELATIONSHIPS.tsv`)
 
-Fires at 3 of 4 voting families the same way; a fire registers a 21-session call with the history baseline beside it. Price counts once. Latest: **2026-12-10 close, 3 of 4 DOWN, FIRST FIRE (DOWN)** (`collection/stack/2026-12-10/`; REL-QUB-091..095): PRICE DOWN, POSITIONING_VOL DOWN (NEGATIVE gamma and VIX3M/VIX 0.985), CREDIT NEUTRAL (HY 365 bp [12/09], -12 over 10), EVENTS DOWN (VULCAN's 10-Q grade). Call registered by Q19: QUB-06 45%, baseline 33.7%. The table below is the 12/08 reading. Prior: 12/09, 2 DOWN.
+Fires at 3 of 4 voting families the same way; a fire registers a 21-session call with the history baseline beside it. Price counts once. Latest: **2026-12-11 close, 2 of 4 DOWN, NO FIRE** (`collection/stack/2026-12-11/`; REL-QUB-104..108): PRICE DOWN, POSITIONING_VOL NEUTRAL (NEGATIVE gamma, but VIX3M/VIX 1.042, the curve un-inverted), CREDIT NEUTRAL (HY 376 bp [12/10], -1 over 10 from a 377 base), EVENTS DOWN (VULCAN's 10-Q grade, in the past-5 window to 12/16). Prior: **12/10 FIRST FIRE DOWN** (REL-QUB-091..095), call QUB-06 45%, baseline 33.7%; the fire lasted one session. The table below is the 12/08 reading.
 
 | Family | Lean | Reading (12/08 unless dated) |
 |---|---|---|
@@ -98,10 +95,12 @@ Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUE
 
 ## Next trigger
 
-**Written 2026-12-10 16:3x EST; first item done 2026-12-11 14:0x EST:**
-- ✅ **12/11 morning item DONE:** HY OAS 12/10 376 bp, range view WRONG, view re-cut, TERRY told; ^VXN 12/10 34.14 confirmed on FRED VXNCLS.
-- **12/11 after the close:** grade the 12/11 DAY bands; WEEK bands; reconstitution announcement (4A grade); routine and odds as usual.
-- **After 12/21 (reconstitution effective), before the next `--refresh-members` run:** re-pull the member list (DAEDALUS item 3).
+**Written 2026-12-11 16:5x EST:**
+- **Tonight, once, about 18:30 ET (if this window is open):** Nasdaq's annual Nasdaq-100 list; grade 1 of the frozen 4A table (DOCKET L1420; not out at 16:04 ET, memo 7517f236fd). Under WQ-897 A ir.nasdaq.com may get ONE ordinary logged try this session. Else at the Mon 12/14 boot, before anything else.
+- **Mon 12/14 morning:** FRED HY OAS for 12/11 (376 [12/10]); with two closes over ~657 and VIX3M/VIX over 1.00 it decides the repair line.
+- **Mon 12/14 after the close:** grade the 12/14 DAY bands; routine, positioning, options snapshot, stack, odds (THESIS re-anchor); CM-QUB-005 session 2 of 5; the 50/200-day cross (OBS-QUB-119).
+- **Fri 12/18 after the close:** grade the first WEEK bands (EM-QUB-0035..0038) and write the next.
+- **Tue 12/22:** 4A grade 2 (post-effective holdings). **After 12/21, before the next `--refresh-members` run:** re-pull the member list (DAEDALUS item 3).
 - QUB-03, -04 2026-12-31; QUB-06 2027-01-12; QUB-01 2027-01-15; QUB-05 2027-02-25. Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027-01-04.
 - Carried: Q2 blocked; Direxion stopped (12/08); offers to Will unanswered (plain-English base-case page, research report page, the Zarattini VWAP test, his bounce view as a scored call); whiteboard https://claude.ai/artifact/XJbBfxUmFe6UA46T9vET9n not moved past 12/07.
 
@@ -109,9 +108,9 @@ Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUE
 
 Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, open interest, event box) plus the fleet index: `collection/DATA_MAP.md`. Next index event: Nasdaq-100 annual reconstitution announcement after the close Fri 12/11, effective Mon 12/21 (derived from Nasdaq's rules). Next top-10 results: Micron 12/17 (vendor date; VULCAN agrees).
 
-## BOTTOM LINE — 2026-12-10 16:3x EST (PROME launch prome-82, D:L1551)
+## BOTTOM LINE — 2026-12-11 16:5x EST (Will's window; PROME doorbells L1420, L1601)
 
-- **WORK:** boot (four instruction files by the bounded reader); Nvidia half graded (direction RIGHT, mechanism WRONG); 12/10 bands graded (all OUTSIDE-DOWN), 12/11 bands and split written; routine as-of 12/10 (CM-QUB-020; REL-QUB-083..090); positioning close run; options snapshot; stack FIRE DOWN (REL-QUB-091..095) and QUB-06 registered; QUB-02 HIT; THESIS v3; INSTRUMENT_VIEW re-cut (UNDER INVALIDATION TEST); OBS-QUB-113..116; DAEDALUS items 1-2 in routine.py.
-- **CHECKS:** QQQ 632.60 [12/10 settled, read 16:15 ET]; corrections, ledger staleness, read cap rc 0; routine selftest 12/12. ⚠️ SKIPPED: Q-advance (routine step 3); whiteboard.
-- **DELIVERY:** TERRY packet (2848310fef); DAEDALUS reply (5e8ddf40ca); PROME memo `PROME/inbox/2026-12-10_from-QUBE_due-row-12-10.md`.
-- **OPEN:** the 12/10 HY spread (12/11) decides the range view; 12/11 bands and reconstitution; QUB-03/04 12/31, QUB-06 1/12, QUB-01 1/15, QUB-05 2/25.
+- **WORK:** boot; 12/10 HY print 376 bp graded the range view WRONG, view re-cut, THESIS v4 (RC-1 retired); close routine as-of 12/11 (REL-QUB-096..103), routine.py marking-parse fix; 12/11 bands graded (all INSIDE), 12/14 DAY and first WEEK bands, term split; positioning close run; options snapshot; stack 2 of 4 (REL-QUB-104..108); THESIS v5 (B 30, C 30, QUB-01 50, D 55); OBS-QUB-117..120; WALTER cards 20261210-016, 20261211-008 filed.
+- **CHECKS:** QQQ 640.57 [12/11 settled, Yahoo, read 16:49 ET]; corrections rc 0, ledger staleness rc 0, read cap rc 0; routine selftest 12/12. ⚠️ SKIPPED: Q-advance (no open question runnable); whiteboard.
+- **DELIVERY:** TERRY packet (cf814c7d89); PROME L1420 memo (7517f236fd) and doorbell; routine commit id to PROME by doorbell.
+- **OPEN:** 4A grade 1 (tonight once or 12/14); 12/11 HY (12/14); QUB-03/04 12/31, QUB-06 1/12, QUB-01 1/15, QUB-05 2/25. Not pushed: closeout on Will's word.
