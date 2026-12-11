@@ -1,5 +1,23 @@
 # SHADE SCRATCH — restart handoff
 
+## Wake — 2026-12-10 22:51 ET to ~23:10 ET (PROME prome-59 one-touch session on WALTER SIG-W-20261211-002, PRIORITY, Will's request; Claude Code, Opus 5.5; the launch message is the closeout ask; no pull, no push)
+
+**WHAT I DID** (record `research/PRINCIPAL_DAY8_AND_INBOX_2026-12-10.md`; STATUS §0aj):
+- Principal Financial day 8, answered for Will: RIS fees ($472.0M Q3 2026) accrue on invested assets, so the cost is make-whole, the Culp ERISA suit (S.D. Iowa 4:26-cv-00537), data if confirmed and 2027 attrition; absorbable vs Principal Life C&S $4,802.3M and PFG equity $11,850.3M. No 8-K (03:52Z 12/11); no peer 8-K since 12/1. PFG -10.02% vs life basket -11.34% 12/2→12/10: no outage discount. No card.
+- Year-end RMDs (built on WALTER card 003): 12/31 deadline real for 73+ retirees, cannot be met from another account; exposed count cannot be established; sponsor-level VCP waiver exists (Rev. Proc. 2021-30 §6.09(2)); no outage-relief precedent found; payroll remittance status NOT established.
+- Forward view UNSCORED: 70% transactions back by 12/31; 40% an 8-K by 12/31; 35% personal data confirmed by 1/31; 7% rating outlook change by 3/31.
+- Fitch cut Delaware Life to BBB+ Negative Watch 12/9, verified at the issuer page; ladder rung (2); my unscored ~60% Fitch-cut view resolved yes early. SHD-03 already HIT.
+- NEXUS owner note: $2,074.5M (AAIA VCI, INFERRED roll-forward) and $2,075.0M (AGL DC lines, PRIMARY) are two holdings; INFERRED label added to the rotated bottom-line pointer.
+- Inbox 2+9 → 0+0 (WALTER 003 and DEWEY arrived mid-session); corrections COR-20261210-05 and -17 receipted NO-OP. CYPHER packet (peer 8-K sweep, Principal Bank, continuity goal). STATUS §0ai rotated (crc32 `664cc3b7`).
+
+**NEXT SESSION, in order:**
+1. `T-SHADE-01` read on the latest completed close with LIQUID's newest HY cell (not run tonight; 12/10 was a sector-wide down day, APO -5.77%, ARES -4.63%, KIE -3.12%).
+2. Principal: 8-K, data-loss notice, restore date, Q4 results (~early Feb 2027), FY2026 10-K Item 1C (~2027-02-18); only if CYPHER or WALTER reports movement.
+3. DAEDALUS packet: re-date the `TRADE.md` DECLARED FLAT line at a session before 2027-02-27 if still flat.
+4. The 12/9 list below (FY2026 annuals 2027-03-01, Nvidia 10-K, AANY/ALRe/USL/VALIC statements, SHD-04, Delaware Life AM Best and DOI), unchanged.
+
+**Mail state:** memo `PROME/inbox/2026-12-10_from-SHADE_principal-day8-and-inbox.md`; packet `AGENTS/CYPHER/inbox/2026-12-10_from-SHADE_principal-day8-peer-8k-sweep.md`. New stops 12/10: napa-net.org (403), psca.org (403), ecfr.gov (unblock page; use Cornell LII).
+
 ## Wake — 2026-12-09 19:47 ET to 2026-12-10 00:28 ET (Will-launched desk window, boot + inbox; Claude Code, Opus 5.5; closed on PROME prome-c6's relay of Will's "direct all our spawned agents to close", 00:28 ET)
 
 **WHAT I DID:** boot only, no new research. WALTER inbox 4 → 0, all in `board_log.tsv` (commits 900694ff86, 979634406b, both on origin):

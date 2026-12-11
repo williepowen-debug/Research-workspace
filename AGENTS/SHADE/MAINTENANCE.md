@@ -323,3 +323,8 @@ Structural-change log for SHADE architecture: docs/scripts/protocol/schema chang
 
 - Rotated STATUS §0ah (12/8 dig) and the 12/08, 12/05 and 11/29-night pointer bullets → `archive/STATUS_ROTATED_SECTIONS_2026-12-09.md` (crc32 `c330cc85`, `tail -n +5`, recomputed from the archived copy); STATUS 69% of budget after (`scripts/read_cap_check.py --agent SHADE` rc 0).
 - New research record `research/INSURERS_AI_CAMPUS_DEBT_2026-12-09.md`. Retirement scan (10a): no file moved; `research/FABN_PEER_CANARY_INDEPENDENT_2026-07-27.md` is referenced only from this log and the 8/4 grade card, a candidate for the next session's scan (not moved in a one-touch session).
+
+## 2026-12-10 — Principal day 8 session (PROME prome-59, WALTER SIG-W-20261211-002): STATUS rotation, new record
+
+- Rotated STATUS §0ai (12/9 AI-campus debt) and the prior-bottom-line pointer chain → `archive/STATUS_ROTATED_SECTIONS_2026-12-10.md` (crc32 `664cc3b7`, `tail -n +5`, recomputed from the archived copy); STATUS 69% of budget after (`scripts/read_cap_check.py --agent SHADE`, rc 0). New §0aj.
+- New research record `research/PRINCIPAL_DAY8_AND_INBOX_2026-12-10.md`. Two correction receipts (COR-20261210-05, -17, NO-OP) in `registry/corrections_receipts.tsv`. Retirement scan (10a) not run this session (one-touch, late); the 12/9 candidate stands.
