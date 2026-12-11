@@ -1,0 +1,56 @@
+2026-12-11T16:10:12Z
+
+ HY OAS                            3.76 (2026-12-10)
+                                   3.65 (2026-12-09)
+                                    3.6 (2026-12-08)
+                                   3.63 (2026-12-07)
+                                   3.55 (2026-12-04)
+ Ticker     Name                        Price     Change              As-of        Volume
+ ---------------------------------------------------------------------------------------
+ ^VIX       VIX                        $23.84     -9.11%         2026-12-11             0
+ ^GSPC      ^GSPC                    7,090.07     +0.62%         2026-12-11   819,209,074
+ KRE        Regional Banks ETF         $63.32     -0.67%         2026-12-11    15,859,503
+ WAL        Western Alliance           $62.71     -0.49%         2026-12-11       539,047
+ ZION       ZION                       $56.43     -0.87%         2026-12-11       547,491
+ OZK        Bank OZK                   $44.50     +0.43%         2026-12-11       298,330
+ ^SKEW      ^SKEW                     $140.11     -0.00%  2026-12-10 ⚠stale             0
+ EURUSD=X   EURUSD=X                    $1.08     +0.24%         2026-12-11             0
+ JPY=X      USD/JPY                   $161.25     -0.22%         2026-12-11             0
+ ^TNX       10Y Treasury Yield          $4.88     -1.05%         2026-12-11             0
+ BZG27.NYM  BZG27.NYM                  $85.05     -5.69%         2026-12-11        22,874
+            └─ contract: UNKNOWN (name-cut-inferred-from-width-at-31:'Brent Crude Oil Last Day Financ')
+ BZH27.NYM  BZH27.NYM                  $83.33     -5.49%         2026-12-11        25,356
+            └─ contract: UNKNOWN (name-cut-inferred-from-width-at-31:'Brent Crude Oil Last Day Financ')
+ CLF27.NYM  CLF27.NYM                  $76.94     -6.07%         2026-12-11       177,556
+            └─ contract: Jan 2027 (CLF27)
+ CLG27.NYM  CLG27.NYM                  $76.38     -6.02%         2026-12-11        98,701
+            └─ contract: Feb 2027 (CLG27)
+ GC=F       GC=F                     3,717.00     -0.77%         2026-12-11        96,773
+            └─ contract: Feb 2027 (GCG27)
+ HYG        HY Bond ETF                $76.14     +0.25%         2026-12-11     9,077,351
+ ⚠ vendor futures quotes run about 10 minutes behind (median, measured 2026-11-05, L925)
+2026-12-11T16:10:20Z
+
+ BAMLH0A3HYC                      13.81 (2026-12-10)
+                                  13.69 (2026-12-09)
+                                  13.59 (2026-12-08)
+
+ VIXCLS                           26.23 (2026-12-10)
+                                  20.73 (2026-12-09)
+                                  21.83 (2026-12-08)
+
+ SOFR                              4.15 (2026-12-10)
+                                   3.91 (2026-12-09)
+                                   3.91 (2026-12-08)
+
+ IORB                              4.15 (2026-12-11)
+                                   4.15 (2026-12-10)
+                                    3.9 (2026-12-09)
+
+ T5YIFR                            2.12 (2026-12-10)
+                                   2.08 (2026-12-09)
+                                   2.13 (2026-12-08)
+
+ Initial Claims                 193,000 (2026-12-05)
+                                181,000 (2026-11-28)
+                                191,000 (2026-11-21)

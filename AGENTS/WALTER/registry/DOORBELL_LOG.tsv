@@ -1167,3 +1167,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-11	CYPHER	SIG-W-20261211-001	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents 03:45Z; ROUTINE follow-up to 014 and 018, no deadline; 018 still unconsumed; PROME told by message	NA	NA		
 2026-12-11	CYPHER	SIG-W-20261211-002	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents 03:50Z; PRIORITY, no deadline tonight (CYPHER 12/11 wake row already lists Principal 107); PROME told by message	NA	NA		
 2026-12-11	SHADE	SIG-W-20261211-002	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents 03:50Z; PRIORITY, no deadline tonight (CYPHER 12/11 wake row already lists Principal 107); PROME told by message	NA	NA		
+2026-12-11	BRENT	SIG-W-20261211-005	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents 16:14Z (only PROME, busy); no BRENT row in ORCH_INFLIGHT 12/11 spawns; PRIORITY, BRENT grades MKT-BZ-F-BELOW-85 at settlement; PROME told by message	NA	NA		
+2026-12-11	FALCON	SIG-W-20261211-005	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents 16:14Z (only PROME, busy); no FALCON row in ORCH_INFLIGHT 12/11 spawns; PRIORITY; PROME told by message	NA	NA		
