@@ -36,3 +36,17 @@ RESULT: B1, B2, B3, N2, N4 and N6 fixed in words; N3 declared, with the colour t
 GAPS: the fix commit has not been read; it awaits your one bounded diff read
 WILL_NEEDS: model_uncertainty_discount limited to measured error (TERRY: yes); momentum (row 898) unchanged
 FOLLOW-UP: PROME reads 76560429e8 (diff only)
+
+## Second addendum, 2026-12-11 16:3x EST: the fix read of 76560429e8, declared residue (deletion commit 0c38c3cd25)
+
+**Struck (fix-read BLOCKING-1), commit `0c38c3cd25`, a deletion only:** at `RISK_SCORING.md:296`, "Where there is no basis for `p_model`, the formula is not computed and the card is judged under § 1b (a number for the odds is never compulsory)." The first sentence of the reword stays. What a card with no probability estimate gets now goes to Will, together with the discount question, as one decision that PROME registers. No words for either until he answers; this replaces the WILL_NEEDS item above.
+
+**Declared residue: the six notes of the fix read (PROME's reader, scratch ledger `fix_read_896.md`). No rule edit tonight. Each line gives the note and TERRY's reading.**
+1. **NOTE-1 (:46 and :73 against :36):** when Position truth is unanswered, the text does not name the ending, and :36 still offers NO TRADE. TERRY's reading: the ending is WAIT, naming the held figure waited for. In practice that is the same action, ask Will with no ACT.
+2. **NOTE-2 (:74):** "what the card's evidence supports" is undefined. TERRY's reading: on an add with no named driver, TERRY recommends no ACT on that card's evidence, and the add still reaches Will priced. What counts as a driver stays with row 898 (momentum).
+3. **NOTE-3 (Event risk):** an event date not taken from a primary source is both a left-column PASS reason and an ACT block. TERRY's reading: WAIT when the primary date can be had before the move, otherwise PASS, with the reason named either way.
+4. **NOTE-4 (:78):** the wrong-colour sentence sits under "Unchanged" although it adds a duty. TERRY's reading: the duty binds as written; moving it under "Not fired" or into its own sentence is wording only, for a later episode.
+5. **NOTE-5 (`PAPER_BOOK_DESIGN.md:126`):** for "the next session that is", the fill time and any horizon are not stated. TERRY's reading: that session's open, by the same rule as a row written after the close. No horizon is set: a row that never reaches the colour side gets no paper row.
+6. **NOTE-6 (:296 against :172):** where a subjective `p_model` exists, `model_uncertainty_discount` can still force a PASS by formula, now labelled cost against payoff. TERRY's reading: this is the term question in the WILL_NEEDS above (TERRY recommends limiting the discount to measured error). Changing the term is barred under this ruling.
+
+**Episode closed on TERRY's side:** no further edit to these files in this episode. PROME checks the deletion at the diff.
